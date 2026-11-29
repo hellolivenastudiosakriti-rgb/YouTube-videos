@@ -11,12 +11,12 @@ Source: `01_Cast_and_Look_Bible.md` · generator: `tools/mbx.py census`
 | **Reference sheets to make** (group sheet = 1) | 132 | 90 | 93 | **239** |
 | VFX design boards (no face sheet) | 1 | 2 | 0 | **2** |
 | Extras crowd-type sheets | 22 | 25 | 23 | **36** |
-| Creature / animal / emblem sheets | 19 | 12 | 20 | **32** |
+| Creature / animal / emblem sheets | 19 | 12 | 21 | **33** |
 | Tier T1 characters | 18 | 18 | 18 | **18** |
 | Tier T2 characters | 32 | 31 | 33 | **52** |
 | Tier T3 characters | 35 | 21 | 26 | **74** |
 
-**Grand total reference images (characters + extras + creatures): 307** (+ 2 VFX design boards).
+**Grand total reference images (characters + extras + creatures): 308** (+ 2 VFX design boards).
 
 ## 2. Production order — sheets that must exist BEFORE each part starts
 
@@ -793,7 +793,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 ```
 **VID_C · Mahātmā (forest) · age ~95 · P3**
 ```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: slender man of medium height, calm intelligent face, deep-set kind eyes, prominent cheekbones, thin beard; always dressed simply; skeleton-thin, naked but for a loincloth, matted white hair, leaning on a tree. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: slender man of medium height, calm intelligent face, deep-set kind eyes, prominent cheekbones, thin beard; always dressed simply; skeleton-thin, matted white hair, a pebble in his mouth, smeared with forest dust, leaning on a tree; CE says digvāsā (naked, 15.33.17) — shown with a strip of bark cloth and framed with restraint. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; royal crown.
 ```
 </details>
@@ -1980,7 +1980,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 
 **CRV_A · — · age ageless · P3**
 ```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: rākṣasa disguised as a brahmin, shrieking; brahmin's garb. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: rākṣasa disguised as a brahmin, shrieking; a wandering mendicant's form (12.39.23): ochre rags, a single tuft of hair (śikhī), a triple staff (tridaṇḍa), bold unafraid eyes. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 </details>
@@ -2207,6 +2207,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 * `CR_DONKEY` (P1) — Donkeys: `photoreal wildlife reference, natural light: donkeys braying (omen); side, front and 3/4 views.`
 * `CR_COW` (P1, P2, P3) — Cattle: `photoreal wildlife reference, natural light: humped zebu cattle; side, front and 3/4 views.`
 * `CR_WHITE_SERPENT` (P3) — Serpent leaving Balarāma: `photoreal wildlife reference, natural light: great white serpent sliding into the sea; side, front and 3/4 views.`
+* `CR_IRON_BHIMA` (P3) — The iron Bhīma: `photoreal wildlife reference, natural light: a life-size statue of dark hammered iron in Bhīma's exact likeness and build, made long ago for Duryodhana's mace practice (9.32.4, 11.11.27); side, front and 3/4 views.`
 * `CR_GATE_BEING` (P3) — The being at the camp gate: `photoreal wildlife reference, natural light: a colossal figure blocking the camp gate, lit as if by sun and moon at once; a tiger skin dripping blood, a black antelope skin over one shoulder, a living serpent for a sacred thread, great snakes coiled as armlets on long thick arms holding many weapons; a fanged gaping mouth, the face ringed by tongues of real fire, countless eyes over the body; out of its blaze step many dark-skinned men holding conch, discus and mace (10.6.3–9); side, front and 3/4 views.`
 * `CR_APE_BANNER` (P1, P2, P3) — Ape on Arjuna's banner: `photoreal wildlife reference, natural light: a fierce ape figure with a lion's tail atop the banner pole (the banner "roars"); side, front and 3/4 views.`
 * `CR_GARUDA_BANNER` (P1, P3) — Kṛṣṇa's Garuḍa banner: `photoreal wildlife reference, natural light: golden Garuḍa emblem on Kṛṣṇa's own chariot; side, front and 3/4 views.`

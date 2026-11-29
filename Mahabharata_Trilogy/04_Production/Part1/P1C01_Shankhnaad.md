@@ -64,7 +64,7 @@
 - **LOC:** LOC_SARPASATTRA (dusk)
 - **CAST:** JAN_A, SUT_A, AST_A, X_PRIEST_BLACK, CR_SNAKES_SATTRA
 - **CE:** 1.47.10–25; 18.5.29
-- **HOOK:** Aag mein girte saanp — yeh raja kaun hai, aur itni nafrat kyon? Bheed ke kinare ek baalak — kisi ko dikhta nahi. (Payoff P3C09.)
+- **HOOK:** Aag mein girte saanp — yeh raja kaun hai, aur itni nafrat kyon? Bheed ke kinare ek baalak — kisi ko dikhta nahi. (Payoff P3C10.)
 - **MUSIC:** MUS_P1C01_C (THM_FRAME)
 - **AMB:** SFX_AMB_SATTRA, SFX_SACRIFICE_FIRE
 - **SFX:** SFX_SNAKES_SCREAM

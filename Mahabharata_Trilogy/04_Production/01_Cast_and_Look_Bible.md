@@ -254,7 +254,7 @@
 | SHK_B | CH_SHAKUNI | Saubala | 55–75 | P1,P2,P3 | full | P1C06–P1C07, P2C04, P2C07, P3C02–P3C07 | grey pointed beard, dark wool shawl over black silk, silver rings, dice pouch at the belt |
 | VID_A | CH_VIDURA | Yuvā | 22–30 | P1 | full | P1C02 | plain white cotton, short beard, a minister's simple shawl |
 | VID_B | CH_VIDURA | Kṣattā (minister) | 45–76 | P1,P2 | full | P1C03–P1C07, P2C01, P2C07 | greying beard, plain white cotton, brown shawl |
-| VID_C | CH_VIDURA | Mahātmā (forest) | ~95 | P3 | full | P3C09 | skeleton-thin, naked but for a loincloth, matted white hair, leaning on a tree |
+| VID_C | CH_VIDURA | Mahātmā (forest) | ~95 | P3 | full | P3C09 | skeleton-thin, matted white hair, a pebble in his mouth, smeared with forest dust, leaning on a tree; CE says digvāsā (naked, 15.33.17) — shown with a strip of bark cloth and framed with restraint |
 | DRO_A | CH_DRONA | Young (flashback) | ~18 | P1 | single | P1C03 | thin dark young brahmin, āśrama cotton |
 | DRO_B | CH_DRONA | Poor brahmin | ~50 | P1 | full | P1C03 | gaunt, dark, threadbare white cloth, sacred thread, a bundle of reeds |
 | DRO_C | CH_DRONA | Ācārya | 54–72 | P1,P2 | full | P1C03–P1C07, P2C07 | grey hair, dark skin, white cotton, sacred thread, bow, deerskin over the shoulder |
@@ -410,7 +410,7 @@
 | VDK_A | CH_VRIDDHAKSHATRA | — | ~90 | P3 | single | P3C04 | white robes, praying |
 | UTM_A | CH_UTTAMAUJAS | — | ~30 | P3 | group:GRP_PANCHALA | P3C08 | armour |
 | YDM_A | CH_YUDHAMANYU | — | ~30 | P3 | group:GRP_PANCHALA | P3C08 | armour |
-| CRV_A | CH_CHARVAKA | — | ageless | P3 | single | P3C09 | brahmin's garb |
+| CRV_A | CH_CHARVAKA | — | ageless | P3 | single | P3C09 | a wandering mendicant's form (12.39.23): ochre rags, a single tuft of hair (śikhī), a triple staff (tridaṇḍa), bold unafraid eyes |
 | PKT_A | CH_PARIKSHIT | Yuvā rājā | ~36 | P3 | single | P3C09 | gold diadem, white silk |
 | BBV_A | CH_BABHRUVAHANA | — | ~25 | P3 | single | P3C09 | Maṇalūra armour |
 | SMB_A | CH_SAMBA | — | ~22 | P3 | single | P3C09 | disguised as a pregnant woman (state); Yādava silks |
@@ -512,6 +512,7 @@
 | CR_DONKEY | Donkeys | P1 | donkeys braying (omen) |
 | CR_COW | Cattle | P1,P2,P3 | humped zebu cattle |
 | CR_WHITE_SERPENT | Serpent leaving Balarāma | P3 | great white serpent sliding into the sea |
+| CR_IRON_BHIMA | The iron Bhīma | P3 | a life-size statue of dark hammered iron in Bhīma's exact likeness and build, made long ago for Duryodhana's mace practice (9.32.4, 11.11.27) |
 | CR_GATE_BEING | The being at the camp gate | P3 | a colossal figure blocking the camp gate, lit as if by sun and moon at once; a tiger skin dripping blood, a black antelope skin over one shoulder, a living serpent for a sacred thread, great snakes coiled as armlets on long thick arms holding many weapons; a fanged gaping mouth, the face ringed by tongues of real fire, countless eyes over the body; out of its blaze step many dark-skinned men holding conch, discus and mace (10.6.3–9) |
 | CR_APE_BANNER | Ape on Arjuna's banner | P1,P2,P3 | a fierce ape figure with a lion's tail atop the banner pole (the banner "roars") |
 | CR_GARUDA_BANNER | Kṛṣṇa's Garuḍa banner | P1,P3 | golden Garuḍa emblem on Kṛṣṇa's own chariot |

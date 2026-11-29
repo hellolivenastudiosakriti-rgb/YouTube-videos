@@ -277,16 +277,19 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P3C09_E | Teachings on the arrow-bed | FLOW | THM_DHARMA through seasons | 2:30 |
 | MUS_P3C09_F | The 58th night | FLOW | THM_BHISHMA final statement into THM_GANGA | 2:30 |
 | MUS_P3C09_G | The mongoose | FLOW | parable cue | 1:30 |
-| MUS_P3C09_H | Elders to the forest, Vidura | FLOW | THM_VAN | 1:30 |
-| MUS_P3C09_I | Night of the dead | FLOW | THM_MAIN on a single soft bansuri | 3:00 |
-| MUS_P3C09_J | Forest fire | FLOW | calm acceptance cue | 0:40 |
-| MUS_P3C09_K | Mausala | FLOW | drunken revelry into chaos | 2:00 |
-| MUS_P3C09_L | Kṛṣṇa's foot | FLOW | THM_KRISHNA final, almost silent | 2:00 |
-| MUS_P3C09_M | Dvārakā sinks, the robbers | FLOW | loss cue | 1:30 |
-| MUS_P3C09_N | Mahāprasthāna | FLOW | THM_VAN with THM_DHARMA, wind | 2:30 |
-| MUS_P3C09_O | Heaven and hell | FLOW | THM_KALA | 2:00 |
-| MUS_P3C09_P | "Ūrdhvabāhur virauṁy eṣa" | ELM | ancient solo male chant of the Sanskrit verse over a low drone, then a vast choir echo | 1:00 |
-| MUS_P3C09_Z | End credits — the trilogy | FLOW | THM_MAIN grand suite with every leitmotif, ending on the soft chorus syllables | 4:00 |
+| MUS_P3C09_H | Gāndhārī's curse | FLOW | THM_KALA very low under a single female voice; Kṛṣṇa's faint smile answered by one THM_KRISHNA pluck | 0:50 |
+| MUS_P3C09_I | Parikṣit breathes | FLOW | THM_KRISHNA warm and slow, a newborn hush, one rising phrase as the child stirs | 1:00 |
+| MUS_P3C09_J | A son's arrow; Ulūpī's jewel | FLOW | THM_ARJUNA broken off mid-phrase, silence, then a shimmering low nāga drone resolving upward | 1:00 |
+| MUS_P3C10_A | Elders to the forest, Vidura | FLOW | THM_VAN | 1:30 |
+| MUS_P3C10_B | Night of the dead | FLOW | THM_MAIN on a single soft bansuri | 3:00 |
+| MUS_P3C10_C | Forest fire | FLOW | calm acceptance cue | 0:40 |
+| MUS_P3C10_D | Mausala | FLOW | drunken revelry into chaos | 2:00 |
+| MUS_P3C10_E | Kṛṣṇa's foot | FLOW | THM_KRISHNA final, almost silent | 2:00 |
+| MUS_P3C10_F | Dvārakā sinks, the robbers | FLOW | loss cue | 1:30 |
+| MUS_P3C10_G | Mahāprasthāna | FLOW | THM_VAN with THM_DHARMA, wind | 2:30 |
+| MUS_P3C10_H | Heaven and hell | FLOW | THM_KALA | 2:00 |
+| MUS_P3C10_I | "Ūrdhvabāhur virauṁy eṣa" | ELM | ancient solo male chant of the Sanskrit verse over a low drone, then a vast choir echo | 1:00 |
+| MUS_P3C10_Z | End credits — the trilogy | FLOW | THM_MAIN grand suite with every leitmotif, ending on the soft chorus syllables | 4:00 |
 
 ---
 ## 3. SOUND EFFECTS LIBRARY (ElevenLabs SFX v2 — max 30 s; LOOP = seamless-loop option)
@@ -565,6 +568,8 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | VOX_U40 | Kaurava soldier / messenger | panicked soldier | Creative · 0.8 · 0.4 |
 | VOX_U41 | Yama | deep stern unhurried bass, cold as stone | Robust · 0.85 · 0.15 |
 | VOX_U42 | Dāruka | steady low voice of an old charioteer, few words | Natural · 0.85 · 0.25 |
+| VOX_U43 | The half-golden mongoose | a small, dry, precise voice with a human ring, a faint echo | Creative · 0.8 · 0.35 |
+| VOX_U44 | Ugraśravas Sauti (the Sūta) | the oldest storyteller of all: warm, unhurried, a smile in the voice — heard only in the last scene | Natural · 0.85 · 0.2 |
 | VOX_CROWD | Crowd lines ("धिक्!", "भीष्म!", "अर्जुन!") | build from 12 different utility voices, each line generated 3× with slight variation, layered and panned | — |
 
 ---

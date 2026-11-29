@@ -120,7 +120,8 @@ MBH/
 | P3 | C06 | सूर्यपुत्र | 25 | Kuntī jaanti hai kaunsa beta mara |
 | P3 | C07 | गदा | 21 | Aśvatthāmā senāpati — raat ke andhere mein uska siṁhanād; Duryodhana akela, khoon mein |
 | P3 | C08 | सौप्तिक | 22 | "Tīn hazaar varsh" — maṇi Yudhiṣṭhira ke maathe par |
-| P3 | C09 | शान्त | 30 | Vyāsa ki ūrdhvabāhu pukaar; raakh par safed shankh |
+| P3 | C09 | शान्त | 23 | Yudhiṣṭhira ke mahāyajña par aadha-sone ka nevla: "yeh ek mutthi sattu ke barabar bhi nahi" |
+| P3 | C10 | स्वर्गारोहण | 30 | Vyāsa ki ūrdhvabāhu pukaar — "koi nahi sunta" — aur sarpasattra ki aag bujhti hai |
 
 ---
 ## 9. ENVIRONMENT & ISOLATION (aapki shart: "is project ko pichhle sessions se mix mat karna")
