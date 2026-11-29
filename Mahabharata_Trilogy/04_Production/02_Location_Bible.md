@@ -95,7 +95,7 @@
 | LOC_PANDAVA_CAMP_NIGHT | पांडव शिविर (सौप्तिक) | P3 | the Pāṇḍava camp at night: gate, sleeping tents, horse lines | night; fire; ashes at dawn |
 | LOC_DVAIPAYANA_LAKE | द्वैपायन सरोवर | P3 | a forest lake with tall reed banks and a muddy shore, its surface unnaturally still and hard-looking where Duryodhana has "stiffened" the water (9.30.2–3), hunters' tracks in the mud | afternoon; the water breaking as he rises |
 | LOC_SAMANTAPANCHAKA | समन्तपञ्चक (गदा-युद्ध भूमि) | P3 | the holy ground of Kurukṣetra, "Prajāpati's northern altar" (9.54.5–7): a vast level field of pale trampled earth for the mace duel, a ring of seated kings and chariots, old trees, five still dark pools beyond (1.2.4–7) | afternoon; dusk; night (Duryodhana alone, beasts circling); grey dawn |
-| LOC_OGHAVATI | ओघवती नदी का तट | P3 | the bank of the holy Oghavatī river (9.61.37): wide pale sand, a few small fires, unyoked horses, the victors sleeping in the open, far from their camp | night |
+| LOC_OGHAVATI | ओघवती नदी का तट | P3 | the bank of the holy Oghavatī river (9.61.37): wide pale sand, a few small fires, unyoked horses, the victors sleeping in the open, far from their camp | night; grey dawn |
 | LOC_GANGA_VYASA | गंगा तट — व्यास का आश्रम | P3 | a Gaṅgā bank near Vyāsa's hermitage | dawn; two suns of fire |
 | LOC_STRI_FIELD | स्त्री-पर्व का रणक्षेत्र | P3 | the battlefield after the war: endless dead, broken chariots, jackals and vultures, widows searching | grey day; smoke |
 | LOC_GANGA_TIRTHA | गंगा तीर्थ (तर्पण) | P3 | broad sacred steps on the Gaṅgā for offerings to the dead | dusk; night of the dead |

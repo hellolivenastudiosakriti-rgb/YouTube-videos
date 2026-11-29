@@ -1,4 +1,4 @@
-# P3C07 · गदा — भाग ३, अध्याय ७ (≈125:20 – 153:35)
+# P3C07 · गदा — भाग ३, अध्याय ७ (≈125:20 – 153:50)
 **Logline:** Aṭhārahvāṁ din. Śalya aur Śakuni girte hain; hamara sutradhaar Sañjaya khud talwaar ke neeche aata hai; Duryodhana jheel ka paani thaam kar chhip jaata hai — aur Yudhiṣṭhira ek vachan se jeeta hua yuddh phir juye par rakh dete hain. Gadā-yuddh, Arjuna ki ek thapki, tooti jaangh, Balarāma ka krodh, haare hue raja ke aarop — aur aasmaan se phool. Kṛṣṇa maante hain: "ye upaay maine hi rache." Raat ko teen bache yoddha aate hain; ek brāhmaṇ senāpati banta hai.
 **Chapter hook (end):** Khoon mein lipta raja akela pada hai, siyaar ek kadam aur paas aate hain — aur andhere mein Aśvatthāmā ka siṁhanād dishaon mein goonjta hai.
 > **CE note:** Gadā-yuddh jheel par nahi, **Samantapañcaka** mein hua — Duryodhana ke kehne par (9.54.4–7). Jaangh par prahaar ka ishaara **Arjuna ne apni jaangh thapthapa kar** diya (9.57.18), Kṛṣṇa ki baat sunkar. Haare hue Duryodhana par aasmaan se phool barse (9.60.51), aur Kṛṣṇa ne khud kaha — "ye upaay maine hi rache, warna Pāṇḍavon ki kahin jeet na hoti" (9.60.58). Gāndhārī ko dheeraj dete hue hi Kṛṣṇa ko Aśvatthāmā ki raat wali yojana ka aabhaas hua (9.62.66–68).
@@ -331,36 +331,40 @@
 
 ---
 
-## P3C07S12 · INT. HASTINAPURA — NIGHT — "AAPKE JAISI KOI STREE NAHI" · ⏱ 2:15
-- **LOC:** LOC_HASTINAPURA_ROAD (night), LOC_HASTINAPURA_CHAMBERS (one lamp), LOC_OGHAVATI (shot 10)
-- **CAST:** KRS_B, DRK_A, GAN_C, DHR_C, VYA_B, YUD_H, ARJ_H, CR_HORSE_SAINYA_SUGRIVA
-- **CE:** 9.61.38–40 (the Pāṇḍavas send Kṛṣṇa with Dāruka: "console Gāndhārī"); 9.62.9–12 (Yudhiṣṭhira's fear: "her mind's fire will burn us to ash"); 9.62.29–30 (Dāruka readies the chariot); 9.62.56–60 (Kṛṣṇa to Gāndhārī: "where dharma is, there is victory — your own words"); 9.62.61–64 (Gāndhārī: "my mind wavered; now it is steady… you are the refuge"; she covers her face and weeps); 9.62.66–70 (Kṛṣṇa perceives Drauṇi's intention: "tonight"; Dhṛtarāṣṭra: "go quickly, protect the Pāṇḍavas"); 9.62.73 (he reaches the Pāṇḍavas at night and tells them)
+## P3C07S12 · EXT. OGHAVATĪ → INT. HASTINAPURA — NIGHT — "AAPKE JAISI KOI STREE NAHI" · ⏱ 2:30
+- **LOC:** LOC_OGHAVATI (night), LOC_HASTINAPURA_ROAD (night), LOC_HASTINAPURA_CHAMBERS (one lamp)
+- **CAST:** YUD_H, KRS_C, KRS_B, DRK_A, GAN_C, DHR_C, VYA_B, ARJ_H, CR_HORSE_SAINYA_SUGRIVA
+- **CE:** 9.61.38–40 (Sañjaya: they send Kṛṣṇa with Dāruka); 9.62.1–4 (Janamejaya: "why send Kṛṣṇa again?"); 9.62.9–10, 9.62.22–25 (Yudhiṣṭhira's fear: "she will burn us — who but you can face her?"); 9.62.29–30 (Dāruka readies the chariot); 9.62.56–60 (Kṛṣṇa to Gāndhārī: "where dharma is, there is victory — your own words"); 9.62.61–64 (Gāndhārī: "my mind wavered; now it is steady… you are the refuge"; she covers her face and weeps); 9.62.66–70 (Kṛṣṇa perceives Drauṇi's intention: "tonight"; Dhṛtarāṣṭra: "go quickly, protect the Pāṇḍavas"); 9.62.73 (he reaches the Pāṇḍavas at night and tells them)
 - **HOOK:** Shok mein doobi maa ko samjhaate-samjhaate Kṛṣṇa achaanak uth khade hote hain — "aaj raat…"
-- **MUSIC:** MUS_P3C07_H (THM_KRISHNA low; one THM_KALA pulse at shot 07)
-- **AMB:** SFX_AMB_PALACE_NIGHT
+- **MUSIC:** MUS_P3C07_H (THM_KRISHNA low; one THM_KALA pulse at shot 09)
+- **AMB:** SFX_AMB_PALACE_NIGHT (shots 04–11)
 - **SFX:** SFX_CHARIOT_ROLL, SFX_LAMP_GUTTER
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | KRS_B, DRK_A, CR_HORSE_SAINYA_SUGRIVA | tracking, night — Dāruka drives Kṛṣṇa's chariot hard along the royal road | — | L01 | SFX_CHARIOT_ROLL |
-| 02 | 8 | ING | KRS_B, DHR_C, GAN_C, VYA_B | wide — one lamp; the blind king; the blindfolded queen in white; the old sage | — | — | — |
-| 03 | 8×2 | F2V | KRS_B, GAN_C | two-shot — he kneels before her | — | L02 | — |
-| 04 | 8 | F2V | KRS_B | MCU — almost a plea | — | L03 | — |
-| 05 | 8×2 | F2V | GAN_C | MCU — the folded blindfold; her lips held steady with effort | — | L04 | — |
-| 06 | 6 | F2V | GAN_C | MS — she covers her face with her cloth and weeps | — | — | — |
-| 07 | 6 | F2V | KRS_B | CU — mid-comfort, he stops; his eyes go far away | — | — | SFX_LAMP_GUTTER |
-| 08 | 8 | F2V | KRS_B, VYA_B | MS — he rises quickly and touches his head to Vyāsa's feet | — | L05 | — |
-| 09 | 6 | F2V | DHR_C | MCU — the blind king, frightened | — | L06 | — |
-| 10 | 6 | ING | KRS_B, YUD_H, ARJ_H | night, the Oghavatī sand — Kṛṣṇa arrives and sits down among them; the fires are low | — | L07 | — |
+| 01 | 8 | ING | YUD_H, KRS_C, ARJ_H | wide, night — small fires on the Oghavatī sand; the victors do not sleep | — | L01, L02 | — |
+| 02 | 8×2 | F2V | YUD_H, KRS_C | two-shot by a low fire — the king, afraid of one woman | — | L03 | — |
+| 03 | 8 | ING | KRS_B, DRK_A, CR_HORSE_SAINYA_SUGRIVA | tracking, night — Dāruka drives Kṛṣṇa's chariot hard along the royal road | — | — | SFX_CHARIOT_ROLL |
+| 04 | 8 | ING | KRS_B, DHR_C, GAN_C, VYA_B | wide — one lamp; the blind king; the blindfolded queen in white; the old sage | — | — | — |
+| 05 | 8×2 | F2V | KRS_B, GAN_C | two-shot — he kneels before her | — | L04 | — |
+| 06 | 8 | F2V | KRS_B | MCU — almost a plea | — | L05 | — |
+| 07 | 8×2 | F2V | GAN_C | MCU — the folded blindfold; her lips held steady with effort | — | L06 | — |
+| 08 | 6 | F2V | GAN_C | MS — she covers her face with her cloth and weeps | — | — | — |
+| 09 | 6 | F2V | KRS_B | CU — mid-comfort, he stops; his eyes go far away | — | — | SFX_LAMP_GUTTER |
+| 10 | 8 | F2V | KRS_B, VYA_B | MS — he rises quickly and touches his head to Vyāsa's feet | — | L07 | — |
+| 11 | 6 | F2V | DHR_C | MCU — the blind king, frightened | — | L08 | — |
+| 12 | 6 | ING | KRS_B, YUD_H, ARJ_H | night, the Oghavatī sand — Kṛṣṇa arrives and sits down among them; the fires are low | — | L09 | — |
 
 **DIALOGUE**
-- L01 · SNJ_B (V.O.) · VOX_20 · "पुत्रों का वध सुनकर तपस्विनी गान्धारी मन की आग से हमें भस्म कर देगी" — यह सोचकर युधिष्ठिर भय से भर गए; और उन्होंने वासुदेव को हस्तिनापुर भेजा — "पुत्रहीना, यशस्विनी गान्धारी को धीरज दो।" {CE 9.61.38–39, 9.62.9–12}
-- L02 · KRS_B · VOX_13 · सुबलपुत्री, सुनिए — आज इस लोक में आपके समान कोई स्त्री नहीं। मैं जानता हूँ, रानी — सभा में मेरे सामने आपने दोनों पक्षों के हित की, धर्म और अर्थ से भरी बात कही थी; आपके पुत्रों ने नहीं सुनी। विजय चाहने वाले दुर्योधन से आपने कठोर वचन कहा था — "सुन, मूढ़: जहाँ धर्म है, वहीं विजय है।" वही आपका वचन आज सत्य हुआ। {CE 9.62.56–59}
-- L03 · KRS_B · VOX_13 · [almost pleading] यह जानकर शोक में मन मत डुबोइए — और पाण्डवों के विनाश की बात आपके मन में कभी न आए। आप चाहें, तो तप के बल से, क्रोध से जलती दृष्टि द्वारा, चर-अचर सहित पृथ्वी को जला सकती हैं। {CE 9.62.59–60}
-- L04 · GAN_C · VOX_17 · [very steady, then breaking] ऐसा ही है, केशव, जैसा आप कहते हैं। मानसिक पीड़ाओं से जलते-जलते मेरी बुद्धि डगमगा गई थी; आपकी बात सुनकर वह फिर टिक गई। इस अंधे, बूढ़े, पुत्रहीन राजा के लिए — उन वीर पाण्डवों के साथ — अब आप ही सहारा हैं। {CE 9.62.61–63}
-- L05 · KRS_B · VOX_13 · [urgent] आज्ञा दीजिए, कुरुश्रेष्ठ — शोक में मन मत डुबोइए। द्रोणपुत्र के मन में पाप है, इसीलिए मैं सहसा उठा हूँ। उसने रात में पाण्डवों के वध की ठानी है। {CE 9.62.68}
-- L06 · DHR_C · VOX_02 · [frightened] शीघ्र जाओ, महाबाहु — पाण्डवों की रक्षा करो। जनार्दन, मैं तुमसे फिर शीघ्र मिलूँगा। {CE 9.62.70}
-- L07 · SNJ_B (V.O.) · VOX_20 · रात में शिविर पहुँचकर वासुदेव पाण्डवों से मिले, उन्हें सब बताया — और उन्हीं के साथ रहे। {CE 9.62.73}
+- L01 · JAN_A (V.O.) · VOX_19 · दुर्योधन मारा गया, पृथ्वी पर पाण्डव का कोई शत्रु न बचा — फिर धर्मराज ने वासुदेव को दोबारा गान्धारी के पास क्यों भेजा, ब्रह्मन्? {CE 9.62.1, 9.62.3–4}
+- L02 · VAI_A (V.O.) · VOX_00 · दुर्योधन को अन्याय से मारा गया देख युधिष्ठिर में बड़ा भय समा गया। वे उस महाभागा, तपस्विनी गान्धारी को सोचने लगे — घोर तप वाली, जो त्रिलोक को भी जला दे। {CE 9.62.9–10}
+- L03 · YUD_H · VOX_05 · [afraid, low] गान्धारी के क्रोध को समझो, माधव। उग्र तप से सूखी वह महाभागा पुत्रों-पौत्रों का वध सुनकर निश्चय ही हमें जला देगी। क्रोध से जलती आँखों वाली, पुत्र-शोक से सूखी उसे तुम्हारे सिवा कौन देख सकता है, पुरुषोत्तम? उसे शांत करने तुम्हारा जाना ही उचित है। {CE 9.62.22–25}
+- L04 · KRS_B · VOX_13 · सुबलपुत्री, सुनिए — आज इस लोक में आपके समान कोई स्त्री नहीं। मैं जानता हूँ, रानी — सभा में मेरे सामने आपने दोनों पक्षों के हित की, धर्म और अर्थ से भरी बात कही थी; आपके पुत्रों ने नहीं सुनी। विजय चाहने वाले दुर्योधन से आपने कठोर वचन कहा था — "सुन, मूढ़: जहाँ धर्म है, वहीं विजय है।" वही आपका वचन आज सत्य हुआ। {CE 9.62.56–59}
+- L05 · KRS_B · VOX_13 · [almost pleading] यह जानकर शोक में मन मत डुबोइए — और पाण्डवों के विनाश की बात आपके मन में कभी न आए। आप चाहें, तो तप के बल से, क्रोध से जलती दृष्टि द्वारा, चर-अचर सहित पृथ्वी को जला सकती हैं। {CE 9.62.59–60}
+- L06 · GAN_C · VOX_17 · [very steady, then breaking] ऐसा ही है, केशव, जैसा आप कहते हैं। मानसिक पीड़ाओं से जलते-जलते मेरी बुद्धि डगमगा गई थी; आपकी बात सुनकर वह फिर टिक गई। इस अंधे, बूढ़े, पुत्रहीन राजा के लिए — उन वीर पाण्डवों के साथ — अब आप ही सहारा हैं। {CE 9.62.61–63}
+- L07 · KRS_B · VOX_13 · [urgent] आज्ञा दीजिए, कुरुश्रेष्ठ — शोक में मन मत डुबोइए। द्रोणपुत्र के मन में पाप है, इसीलिए मैं सहसा उठा हूँ। उसने रात में पाण्डवों के वध की ठानी है। {CE 9.62.68}
+- L08 · DHR_C · VOX_02 · [frightened] शीघ्र जाओ, महाबाहु — पाण्डवों की रक्षा करो। जनार्दन, मैं तुमसे फिर शीघ्र मिलूँगा। {CE 9.62.70}
+- L09 · VAI_A (V.O.) · VOX_00 · रात में शिविर पहुँचकर वासुदेव पाण्डवों से मिले, उन्हें सब बताया — और उन्हीं के साथ रहे। {CE 9.62.73}
 
 ---
 

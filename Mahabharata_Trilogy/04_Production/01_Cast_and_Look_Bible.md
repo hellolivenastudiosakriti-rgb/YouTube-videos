@@ -449,7 +449,7 @@
 | X_COURTIER | Hastinapura court | P1,P2,P3 | courtiers and ministers in white and saffron cotton |
 | X_CITIZEN | Townsfolk | P1,P2,P3 | men, women and children of an Iron-Age town, hand-loom cotton, bare feet |
 | X_FISHERFOLK | Dāśa settlement | P1 | fishermen and women, nets, shell ornaments |
-| X_MAID | Palace maids | P1,P2 | maids in plain coloured cotton, braided hair |
+| X_MAID | Palace maids | P1,P2,P3 | maids in plain coloured cotton, braided hair |
 | X_SERVANT | Male servants | P1,P2,P3 | servants with water-pots, fans, torches |
 | X_SOLDIER_KURU | Kaurava infantry | P1,P2,P3 | foot soldiers in red-and-black cloth, leather and bronze, spears and shields |
 | X_SOLDIER_PANDAVA | Pāṇḍava infantry | P1,P2,P3 | foot soldiers in white-and-ochre cloth, leather and bronze, spears and bows |
