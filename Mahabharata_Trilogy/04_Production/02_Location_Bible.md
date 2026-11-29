@@ -56,7 +56,7 @@
 | LOC_INDRAPRASTHA_HALL | पांडव-सभा (इंद्रप्रस्थ) | P1 | the Pāṇḍavas' first hall and armoury: timber, lamps, weapons on racks | night |
 | LOC_NAGA_PALACE | नागलोक — कौरव्य का प्रासाद | P1 | a palace of shell and wet stone beneath the river, filtered blue light | underwater-lit |
 | LOC_MANALURA | मणलूर | P1,P3 | an eastern-coast city of timber and shell beside the sea past the Mahendra hills | day |
-| LOC_TIRTHA_FORDS | पाँच तीर्थ | P1 | five sacred river fords with crocodiles in the shallows | day |
+| LOC_TIRTHA_FORDS | पाँच तीर्थ | P1,P2 | five sacred river fords with crocodiles in the shallows | day |
 | LOC_PRABHASA | प्रभास | P1,P3 | a wild western sea-shore with dunes and tall eraka reeds | day; drunken dusk |
 | LOC_RAIVATAKA | रैवतक पर्वत | P1 | a hill festival above Dvārakā: music, dancing Yādavas, a shrine | festival day |
 | LOC_DVARAKA_SUDHARMA | सुधर्मा सभा, द्वारका | P1,P2 | the Yādava assembly hall: carved timber, sea light, wine and food | day |
@@ -72,7 +72,7 @@
 | LOC_GANGA_EXILE | गंगा — वनवास का आरंभ | P2 | the Gaṅgā at the edge of the forest at dawn, the exiles' camp | dawn; molten-gold sunrise |
 | LOC_DVAITAVANA | द्वैतवन सरोवर | P2 | a lake surrounded by forest, the exiles' bark huts, a herd-counting camp nearby | evening; day; battle |
 | LOC_SAUBHA | सौभ — उड़ता लोहनगर | P2 | an ancient iron fortress floating in the sky over a coastal city, siege smoke | day (flash) |
-| LOC_HIMALAYA | हिमालय — इंद्रकील | P2 | snow, thin air, pine forest and a frozen stream, high peaks | dawn; snowmelt fight; peaks with clouds parting |
+| LOC_HIMALAYA | हिमालय — इंद्रकील | P1,P2,P3 | snow, thin air, pine forest and a frozen stream, high peaks | dawn; snowmelt fight; peaks with clouds parting |
 | LOC_AMARAVATI | अमरावती | P2 | the city of the gods built at impossible scale but of stone, gold leaf and cloth, cloud-gardens, music halls | soft high light |
 | LOC_NIVATAKAVACHA | समुद्र-दुर्ग / हिरण्यपुर | P2 | an underwater stone fortress in deep blue water; a city floating in the sky | underwater; sky battle |
 | LOC_GANDHAMADANA | गंधमादन | P2 | Himalayan passes in storm, alpine meadows, a banana grove with a broad stone slab, Kubera's lotus lake | storm; day |
@@ -86,7 +86,7 @@
 | LOC_VIRATA_PLAINS | मत्स्य के मैदान | P2 | open grazing plains with huge herds of cattle; a northern plain with dust from the Kuru host | day |
 | LOC_UPAPLAVYA | उपप्लव्य | P2 | a Pāṇḍava town near Virāṭa's kingdom: council hall, wedding pavilion | day |
 | LOC_SHALYA_ROAD | शल्य के मार्ग के मंडप | P2 | roadside pavilions with lavish feasts | night |
-| LOC_TAPOVANA | तपोवन | P2 | a forest of ascetics, fires and huts | day; night; a fire pit |
+| LOC_TAPOVANA | तपोवन | P2,P3 | a forest of ascetics, fires and huts | day; night; a fire pit |
 | LOC_HIRANVATI_CAMP | हिरण्वती तट शिविर | P2,P3 | the Pāṇḍava camp on the Hiraṇvatī: tents, horse lines, smiths, fires | day; night |
 | LOC_KAURAVA_CAMP | कौरव शिविर | P2,P3 | the vast Kaurava camp: richer tents, elephants, banners; later empty and silent | night; dusk with jackals |
 | LOC_BHISHMA_TENT | भीष्म का शिविर | P3 | a large plain white tent, a low seat, weapons on a stand, one lamp | night |
@@ -101,7 +101,7 @@
 | LOC_FOREST_HERMITAGE | वन का आश्रम (वृद्धजन) | P3 | a forest hermitage of the elders: huts, a tree where Vidura leans | day; wildfire |
 | LOC_KRISHNA_FOREST | कृष्ण का वन | P3 | a quiet forest with dappled light where Kṛṣṇa lies in yoga | late afternoon |
 | LOC_WEST_ROAD | पश्चिम का मार्ग | P3 | a long road with a column of women and old men, robbers on the ridges | day |
-| LOC_SEA_SHORE | लौहित्य सागर-तट [CE 17.1.31] | P3 | a wide shore of a red-tinged ocean (the Lauhitya) at dawn, iron-red sand, where Agni stands in the path like a mountain in human form | dawn |
+| LOC_SEA_SHORE | लौहित्य सागर-तट [CE 17.1.31] | P2,P3 | a wide shore of a red-tinged ocean (the Lauhitya) at dawn, iron-red sand, where Agni stands in the path like a mountain in human form | dawn |
 | LOC_HIMALAYA_SNOW | हिमालय — महाप्रस्थान | P3 | high snow ridges, wind, a single path | day; blizzard |
 | LOC_SVARGA | स्वर्ग | P3 | heaven: a bright open hall of stone and cloth under a high sky, thrones | soft high light |
 | LOC_NARAKA_ROAD | नरक का मार्ग | P3 | a road of corpses, razor-leaved trees, a boiling river, darkness | darkness, smoke |

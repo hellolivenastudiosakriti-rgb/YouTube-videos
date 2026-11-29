@@ -4,7 +4,7 @@
 |---|---|---|---|---|
 | भाग १ — प्रतिज्ञा और सभा | 7 | 180 min 35 s | 1785 | 33,680 |
 | भाग २ — वन और शंख | 8 | 185 min 05 s | 1812 | 45,002 |
-| भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | 3 | 58 min 40 s | 593 | 18,047 |
+| भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | 4 | 82 min 55 s | 841 | 24,366 |
 
 ## P1C01 · शंखनाद — भाग १, अध्याय १ (0:00 – 24:00) — 21:05 · 212 clips (47 auto alt-takes)
 
@@ -316,6 +316,21 @@
 | P3C03S06 | EXT. KURUKṢETRA — DAY TWELVE — THE SAṀŚAPTAKA OATH | 1:45 | LOC_KURU_PLAIN | SSM_A X_SAMSHAPTAKA ARJ_H YUD_H | 7.16.17–39 (the brothers and their thousands 7.16.17–21; fire, kuśa-grass garments, ghee 7.16.22–27; the oath 7.16.28–36; the challenge to the south 7.16.37; "challenged, I do not turn back" 7.16.38–39) | Hazaaron yoddha aag mein havan kar ke apni maut ki shapath lete hain — sirf Arjuna ko Yudhiṣṭhira se door le jaane ke liye. |
 | P3C03S07 | EXT. KURUKṢETRA — DAY TWELVE — BHAGADATTA AND SUPRATĪKA — VAIJAYANTĪ | 3:00 | LOC_KURU_PLAIN | BGD_A CR_SUPRATIKA ARJ_H KRS_C | 7.28.14–44 (bow cut, seventy-two arrows 7.28.15; the goad charged with the Vaiṣṇava weapon 7.28.16; Kṛṣṇa takes it on his chest 7.28.17; Vaijayantī 7.28.18; Arjuna's protest 7.28.19–21; the four forms and the boon to Earth 7.28.22–35; Supratīka killed 7.28.37–39; Bhagadatta's heart 7.28.40–43) | (chapter end) Jo astra teenon lokon mein kisi ko nahi chhodta — Kṛṣṇa ki chhaati par phoolon ki maala ban jaata hai. |
 
+## P3C04 · चक्रव्यूह — भाग ३, अध्याय ४ (≈58:40 – 82:55) — 24:15 · 248 clips (168 auto alt-takes)
+
+| Scene | Heading | Dur | LOC | Cast | CE | Hook |
+|---|---|---|---|---|---|---|
+| P3C04S01 | EXT. KURUKṢETRA — DAWN, DAY THIRTEEN — THE WHEEL | 2:30 | LOC_KURU_PLAIN | YUD_H ABH_A BHM_H DHD_B SYK_A DRO_D | 7.34.12–24 (the burden on Saubhadra 7.34.12–17; "taught to break it, not to come out" 7.34.18–19; "make us an opening" 7.34.20–21; Bhīma 7.34.22–23; "like a moth into fire" 7.34.24) | Sirf chaar log is vyūh ko tod sakte hain — teen yahan nahi hain. Chautha solah saal ka hai. |
+| P3C04S02 | EXT. THE CAKRAVYŪHA — THE BREACH; JAYADRATHA SEALS IT | 2:00 | LOC_KURU_PLAIN | ABH_A JYD_B YUD_H BHM_H SYK_A DHD_B VRT_B DRU_C | 7.41.3–20 (the Pāṇḍavas follow 7.41.3–4; Jayadratha rushes in and holds them 7.41.5–7; the boon — "all but Arjuna; the four" 7.41.11–17; one man holds the host 7.41.18–20) | Ladka andar ghus gaya. Darwaza phir band ho gaya — usi aadmi ne jise Bhīma ne Draupadī ke apaharan par ganja kiya tha. |
+| P3C04S03 | INSIDE THE WHEEL — LAKṢMAṆA; "HIS BOW — THEN FROM BEHIND" | 3:00 | LOC_KURU_PLAIN | ABH_A LKM_A DUR_E DRO_D KRP_B KRN_E ASW_B KTV_A | 7.45.16–20 (Lakṣmaṇa's head 7.45.16–17; Duryodhana: "kill him!" 7.45.18; six chariots surround him 7.45.19–20); 7.47.17–33 (Karṇa asks; Droṇa's admiration and advice; Karṇa cuts the bow; horses and drivers killed; six on one) | Droṇa ko ladke par garv hai — aur wahi batate hain use kaise maarna hai. |
+| P3C04S04 | INSIDE THE WHEEL — SWORD, WHEEL AND MACE | 2:30 | LOC_KURU_PLAIN | ABH_A DRO_D KRN_E ASW_B DSN_A | 7.47.34–40 (sword and shield, the leap 7.47.34–36; Droṇa cuts the sword at the hilt, Karṇa the shield 7.47.37; the chariot-wheel raised "like Vāsudeva" 7.47.38–40); 7.48.1–16 (the wheel cut to pieces 7.48.3; the mace 7.48.4–8; Dauḥśāsani 7.48.9–12; the fall 7.48.13–16) | Ek baalak ke haath mein rath ka pahiya — Day 3 ke chakra ki goonj. |
+| P3C04S05 | EXT. PĀṆḌAVA CAMP — EVENING — "ABHIMANYU KAHAN HAI?" | 3:00 | LOC_HIRANVATI_CAMP | ARJ_H KRS_C YUD_H BHM_H SUB_B UTA_B | 7.50.14–24, 7.50.52–54 (the silent camp; the questions); 7.51.18–43 (the vow; the fire; Pāñcajanya and Devadatta) | Koi aankh nahi milaata. Phir ek pita ke munh se poori kasam — aur suryast ki shart. |
+| P3C04S06 | DREAM — THE WHITE MOUNTAIN | 2:00 | LOC_HIMALAYA | ARJ_H KRS_C SHV_B | 7.57 (Kṛṣṇa comes in the dream; Arjuna rises and gives him the seat 7.57.1–4; the Pāśupata 7.57.15–18; the White Mountain in the north 7.57.23; the lake, the two serpents become bow and arrow, the mantra 7.57.70–77; the boon and the vow's fulfilment granted 7.57.78–80) | Raat bhar ki neend mein ek yatra — aur Pāśupata phir se haath mein. |
+| P3C04S07 | EXT. KURUKṢETRA — DAY FOURTEEN — AROUND THE GURU | 1:45 | LOC_KURU_PLAIN | ARJ_H KRS_C DRO_D | 7.66.5–8 (Arjuna asks; "without conquering me…"); 7.66.30–33 (Kṛṣṇa: leave him; the circling; "you are my guru, not my enemy") | Guru ko haraana nahi — unki pradakshina kar ke aage nikal jaana. |
+| P3C04S08 | EXT. MID-BATTLE — THE HORSES BATHED | 2:00 | LOC_KURU_PLAIN | ARJ_H KRS_C | 7.74.36–58 (the horses wounded and tired 7.74.36–38; "I will hold back all the armies" 7.74.40; on foot like a mountain 7.74.41–53; "no water here" — a lake from an arrow 7.74.55–56; the house of arrows 7.74.57; "excellent!" 7.74.58) | Ranbhoomi ke beech ek shaant tapu — saarathi ghodon ke teer nikaal raha hai, dhanurdhar akela ek sagar rok raha hai. |
+| P3C04S09 | EXT. KURUKṢETRA — SĀTYAKI AND BHŪRIŚRAVAS | 3:00 | LOC_KURU_PLAIN | SYK_A BHU_A ARJ_H KRS_C | 7.117.48–62 (Kṛṣṇa urges; Bhūriśravas drags Sātyaki by the hair, kicks his chest, raises the sword 7.117.51–53; "your disciple" 7.117.55–56; Arjuna honours him in his heart 7.117.57–59; the arm cut 7.117.61–62); 7.118.1–39 (the reproach 7.118.3–15; prāya 7.118.16–18; the army blames 7.118.19–20; Arjuna's answer 7.118.22–30; the beheading despite all 7.118.31–37) | Dharma ki ek aur ganth — jo baad mein Prabhāsa mein Yādavon ka gala ghontegi. |
+| P3C04S10 | EXT. KURUKṢETRA — SUNSET — THE FLYING HEAD | 2:30 | LOC_KURU_PLAIN LOC_TAPOVANA | ARJ_H KRS_C JYD_B VDK_A | 7.121.12–40 (charioteer and boar-banner down 7.121.12–14; "the sun is going" 7.121.15–16; Vṛddhakṣatra's curse 7.121.17–24; "into his lap" 7.121.25–29; the arrow like a hawk 7.121.30–32; the head carried by arrows outside Samantapañcaka 7.121.33–34; the lap, the rising, the hundred pieces 7.121.35–39; Kṛṣṇa praises him 7.121.40) | (chapter end) Sir zameen par gira — to maarne wale ka sir sau tukde. Isliye use girne nahi diya. |
+
 ## Audio totals (from 03_Audio_Bible.md + scripts)
 
 | Item | Count | Minutes |
@@ -326,4 +341,4 @@
 | THEME-FLOW | 17 | 46:00 |
 | ElevenLabs SFX defined (of which seamless loops) | 136 (45) | — |
 | Voices defined (VOX) | 129 | — |
-| Dialogue + narration lines | 928 | 96,729 characters for TTS/STS |
+| Dialogue + narration lines | 972 | 103,048 characters for TTS/STS |

@@ -397,6 +397,7 @@ def cmd_compile(check_only=False):
     index = []
     cue_rows, sfx_use, vo_all = [], defaultdict(list), []
     look_use = defaultdict(set)
+    loc_use = defaultdict(set)
     style_master = style.get('STY_MASTER', '')
     neg_master = style.get('STY_NEGATIVE', '')
     for ch in chapters:
@@ -414,6 +415,8 @@ def cmd_compile(check_only=False):
             for lid in loc_ids:
                 if lid not in locs:
                     problems.append(f"{sc['id']}: unknown location {lid}")
+                else:
+                    loc_use[lid].add(ch['id'][:2])
             cast_ids = re.findall(r'\b[A-Z][A-Z0-9]*_[A-Z0-9]+\b', sc['meta']['CAST'])
             for cid in cast_ids:
                 if cid not in looks and cid not in extras and cid not in creatures:
@@ -535,6 +538,11 @@ def cmd_compile(check_only=False):
     for k in sorted(sfx_use):
         if k not in sfx:
             problems.append(f"SFX {k}: used in {', '.join(sfx_use[k][:5])} but not defined in 03_Audio_Bible.md")
+    for lid in sorted(loc_use):
+        missing = sorted(p for p in loc_use[lid] if p not in locs[lid]['parts'])
+        if missing:
+            problems.append(f"LOC {lid}: used in {', '.join(missing)} but PARTS="
+                            f"{','.join(locs[lid]['parts']) or '—'} in 02_Location_Bible.md")
     # zero-drift census guard: every LOOK used in a part must list that part in the
     # Cast & Look Bible, otherwise the census under-counts the sheets that part needs
     for lid in sorted(look_use):
