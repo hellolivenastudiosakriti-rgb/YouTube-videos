@@ -188,6 +188,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C07_H | Hastinapura welcomes Kṛṣṇa | FLOW | festive city cue | 1:30 |
 | MUS_P2C07_I | The embassy | FLOW | minimal; low strings under the speech | 2:00 |
 | MUS_P2C07_J | The plot and the cosmic form | FLOW | THM_KALA full with roaring choir | 2:30 |
+| MUS_P2C07_K | "The time has come" — Kuntī's message; Karṇa in the chariot | FLOW | THM_KUNTI solo bansuri over a low THM_KARNA pulse, ends unresolved | 1:00 |
 | MUS_P2C08_A | Kṛṣṇa and Karṇa in the chariot | FLOW | THM_KRISHNA and THM_KARNA in dialogue | 3:00 |
 | MUS_P2C08_B | The sacrifice of weapons | FLOW | THM_KALA ritual pulse | 1:00 |
 | MUS_P2C08_C | Omens | FLOW | celestial dread | 1:00 |

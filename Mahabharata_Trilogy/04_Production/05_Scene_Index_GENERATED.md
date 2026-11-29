@@ -3,7 +3,7 @@
 | Part | Chapters | Runtime | Clips to generate (incl. auto alt-takes) | VO characters (ElevenLabs) |
 |---|---|---|---|---|
 | भाग १ — प्रतिज्ञा और सभा | 7 | 180 min 35 s | 1785 | 33,680 |
-| भाग २ — वन और शंख | 6 | 130 min 05 s | 1266 | 22,965 |
+| भाग २ — वन और शंख | 7 | 160 min 50 s | 1570 | 33,596 |
 
 ## P1C01 · शंखनाद — भाग १, अध्याय १ (0:00 – 24:00) — 21:05 · 212 clips (47 auto alt-takes)
 
@@ -242,14 +242,33 @@
 | P2C06S14 | INT. VIRĀṬA'S HALL — THE DROP OF BLOOD | 2:15 | LOC_VIRATA_COURT | VRT_A YUD_F DRP_E | 4.63 (Kaṅka on dice 4.63.33–35; "see what my son did" 4.63.36; Bṛhannaḍā 4.63.37; Virāṭa's anger 4.63.38–40; Indra and the Maruts 4.63.41–42; the strike 4.63.43–45; the golden vessel 4.63.46–47; the whisper 4.63.52–54) | Dharti par ek boond giri — to Bṛhannaḍā raja ko zinda nahi chhodegi. |
 | P2C06S15 | INT. VIRĀṬA'S HALL — THE THIRD DAY — FIVE MEN ON THE THRONES | 2:00 | LOC_VIRATA_COURT | YUD_G BHM_G ARJ_I NAK_G SAH_G DRP_F VRT_A UTA_A | 4.65–4.67 (bathed, in white, on the kings' seats 4.65.1–3; "why on the throne?" 4.65.5–6; "worthy of Indra's seat" 4.65.7–9; "which is Arjuna?" 4.66.1–2; Arjuna names them 4.66.3–9; "like beings in the womb" 4.66.10; Uttarā as daughter-in-law 4.67.1–6) | (chapter end) Pehchaan — aur ek beti jo bahu banegi. |
 
+## P2C07 · शांतिदूत — भाग २, अध्याय ७ (≈130:05 – 160:50) — 30:45 · 304 clips (181 auto alt-takes)
+
+| Scene | Heading | Dur | LOC | Cast | CE | Hook |
+|---|---|---|---|---|---|---|
+| P2C07S01 | EXT. UPAPLAVYA — THE WEDDING | 2:00 | LOC_UPAPLAVYA | ABH_A UTA_A ARJ_I YUD_G KRS_B BAL_B VRT_A SDS_A DRP_F DRU_C X_YADAVA X_MUSICIAN | 4.67.14–38 (thirteenth year over 4.67.14; the allies arrive 4.67.15–24; Kṛṣṇa's gifts 4.67.25; conches and drums 4.67.26; Kṛṣṇā outshines all 4.67.30; Uttarā "like Indra's daughter" 4.67.31; Arjuna accepts her for Saubhadra 4.67.32–34; Virāṭa's dowry 4.67.35) | Ek ladka aur ek ladki — dono solah ke. Darshak inhe pyaar karne lagein; Part III mein inhe kya dekhna hai, yeh hum jaante hain. |
+| P2C07S02 | INT. VIRĀṬA'S HALL — THE COUNCIL | 2:00 | LOC_VIRATA_COURT | KRS_B BAL_B SYK_A YUD_G VRT_A DRU_C ARJ_I BHM_G | 5.1–5.3 (Kṛṣṇa 5.1.10–14; Balarāma 5.2.9–12; Sātyaki 5.3.1–4) | Kṛṣṇa ke bade bhai kehte hain — dosh Yudhiṣṭhira ka tha, Śakuni ka nahi. Aur sabha mein ek yoddha uchhal padta hai. |
+| P2C07S03 | INT. DVĀRAKĀ — KṚṢṆA'S CHAMBER — DAWN — THE CHOICE | 3:00 | LOC_DVARAKA_CHAMBER | KRS_B DUR_D ARJ_I BAL_B KTV_A | 5.7 (at the head / at the feet 5.7.5–7; Arjuna seen first 5.7.8; Duryodhana's claim 5.7.9–12; the offer 5.7.13–18; Arjuna chooses 5.7.19; Duryodhana delighted 5.7.20; Balarāma stands aside 5.7.21–28; Kṛtavarman's akṣauhiṇī 5.7.29; "why me?" 5.7.31–35) | Ek sota hua devta. Sirhane ek raja, paitane ek dhanurdhar. Aankh khulte hi jo pehle dikhe… |
+| P2C07S04 | EXT. THE ROAD TO UPAPLAVYA — ŚALYA TRAPPED | 2:00 | LOC_SHALYA_ROAD LOC_UPAPLAVYA | SHL_B DUR_D YUD_G X_SERVANT | 5.8 (jewelled halls on the road 5.8.6–9; "who made these?" 5.8.10; Duryodhana steps out 5.8.11; the boon 5.8.12–13; Yudhiṣṭhira's request 5.8.25–27; Śalya's promise 5.8.29–31) | Mama Pāṇḍavon ki or ja rahe the — ek daawat ne unhe Kauravon ka bana diya. Par woh Karṇa ke liye ek zeher ki sui chhupa lete hain. |
+| P2C07S05 | EXT. UPAPLAVYA — SAÑJAYA AND THE FIVE VILLAGES | 2:00 | LOC_UPAPLAVYA | SNJ_A YUD_G KRS_B BHM_G ARJ_I NAK_G SAH_G DRP_F | 5.27 ("better to beg" 5.27.2); 5.31 (the five villages 5.31.19–20; "brother follow brother" 5.31.21–22; "fit for peace and for war" 5.31.23) | Dūt kehta hai — yuddh se achha hai bheekh maangna. Yudhiṣṭhira poore samrajya ke badle paanch gaon maangte hain. |
+| P2C07S06 | INT. DHṚTARĀṢṬRA'S CHAMBER — NIGHT — A SLEEPLESS KING | 2:15 | LOC_HASTINAPURA_CHAMBERS | DHR_C VID_B SNT_A | 5.33–5.42 (sleeplessness 5.33.11–12; who cannot sleep 5.33.13–14; the word-dart 5.34.75–76; forest and tigers 5.37.41–42; "born of a śūdra womb" 5.41.5; Sanatsujāta summoned by thought 5.41.8; heedlessness is death 5.42.4) | Andha raja so nahi pata. Vidura use batata hai kyon. |
+| P2C07S07 | INT. HASTINAPURA COURT — THE NEEDLE'S POINT | 1:00 | LOC_HASTINAPURA_COURT | DUR_D DHR_C KRN_D SHK_B DUH_B BHS_C VID_B SNJ_A | 5.57.17–19 | Paanch gaon? Sui ki nok bhar bhi nahi. |
+| P2C07S08 | INT. UPAPLAVYA — "BHĪMA? ŚĀNTI?" | 2:00 | LOC_UPAPLAVYA | BHM_G KRS_B YUD_G ARJ_I | 5.72–5.74 (Bhīma's plea 5.72.1–2; Kṛṣṇa's taunt 5.73.1–4, 5.73.13–15, 5.73.18; Bhīma's answer 5.74.2–4, 5.74.7–10) | Jo Bhīma gada chhoo kar kasam khaata tha — aaj shaanti ki baat karta hai. Kṛṣṇa use waise bhadkaate hain jaise hawa aag ko. |
+| P2C07S09 | INT. UPAPLAVYA — DRAUPADĪ'S HAIR — EMOTIONAL ELEVATION | 2:30 | LOC_UPAPLAVYA | DRP_F KRS_B YUD_G BHM_G ARJ_I | 5.80 (seized by the hair, made a slave 5.80.24–26; "shame on Bhīma's strength" 5.80.31; the hair in her left hand 5.80.33–35; "remember this" 5.80.36; father and sons will fight 5.80.37–38; Duḥśāsana's arm 5.80.39; thirteen years 5.80.40; Bhīma's word-dart 5.80.41; Kṛṣṇa's vow 5.80.44–49) | Sab shaanti ki baat kar rahe hain. Ek stri apne khule kesh haath mein utha leti hai. |
+| P2C07S10 | EXT./INT. HASTINAPURA — THE CITY, KUNTĪ, THE FEAST REFUSED | 3:00 | LOC_HASTINAPURA_CITY LOC_HASTINAPURA_CHAMBERS LOC_VIDURA_HOUSE | KRS_B KUN_D VID_B DHR_C DUR_D KRN_D X_CITIZEN | 5.85 (Vidura: "he cannot be bought" 5.85.9–14); 5.88 (Kuntī 5.88.70–76); 5.89 (the feast refused 5.89.13–32) | Raja ne Kṛṣṇa ko kharidne ke liye ratnon ke dher lagaye. Kṛṣṇa Vidura ke ghar ka saada bhojan chunte hain. |
+| P2C07S11 | INT. THE GREAT HALL — THE EMBASSY — ELEVATION #6 | 3:15 | LOC_HASTINAPURA_COURT | KRS_B DHR_C DUR_D KRN_D SHK_B DUH_B BHS_C DRO_C VID_B SYK_A KTV_A X_KING X_RISHI | 5.93 (opening 5.93.1–3; dharma pierced 5.93.49; "release them from death's noose" 5.93.52–53; Yudhiṣṭhira did not swerve 5.93.58; ready to serve or to fight 5.93.61; silence 5.93.62); 5.125.25–26 (the needle again); 5.126.19–27 (Kṛṣṇa's retort; Duḥśāsana's warning; the walk-out); 5.126.47–49 (bind the four) | Shaanti ka aakhri prastaav — aur pehli baar Kṛṣṇa ki aawaaz mein aag: "kul ke liye ek purush ko tyag do." |
+| P2C07S12 | INT. THE GREAT HALL — GĀNDHĀRĪ | 1:30 | LOC_HASTINAPURA_COURT | GAN_B DHR_C DUR_D VID_B | 5.127 (Vidura sent for her 5.127.2–6; "he has walked out" 5.127.7–8; Gāndhārī to her husband 5.127.10–11; to her son 5.127.19–23) | Ek maa jisne kabhi apne bete ko dekha nahi — sabke saamne pehle pati ko, phir bete ko aaina dikhati hai. |
+| P2C07S13 | INT. THE GREAT HALL — THE PLOT AND THE FORM | 3:00 | LOC_HASTINAPURA_COURT | KRS_B DUR_D KRN_D SHK_B DUH_B SYK_A KTV_A DHR_C BHS_C DRO_C VID_B SNJ_A X_KING X_RISHI | 5.128–5.129 (the four conspire 5.128.1–8; Sātyaki reads the signs 5.128.9–12; Kṛṣṇa to Dhṛtarāṣṭra 5.128.24–29; "you think me alone" 5.129.1–3; the laugh and the form 5.129.4–11; the kings shut their eyes 5.129.12; divine sight 5.129.13; drums, flowers, earth and ocean 5.129.14–15; withdrawn 5.129.16; out with Sātyaki and Kṛtavarman 5.129.17) | Unhone socha Kṛṣṇa akele hain. |
+| P2C07S14 | EXT. VIDURA'S HOUSE / CITY GATE — "THE TIME HAS COME" | 1:15 | LOC_VIDURA_HOUSE LOC_HASTINAPURA_ROAD | KUN_D KRS_B KRN_D SYK_A BHS_C | 5.135 (the message again 5.135.9; "protect my sons" 5.135.22; Kṛṣṇa circles her, leaves "with a lion's gait" 5.135.23; dismisses the elders, takes Karṇa onto his chariot 5.135.24) | (chapter end) Kṛṣṇa Karṇa ko apne rath par bitha lete hain — akele. |
+
 ## Audio totals (from 03_Audio_Bible.md + scripts)
 
 | Item | Count | Minutes |
 |---|---|---|
 | ELM | 4 | 3:25 |
-| FLOW | 228 | 377:20 |
+| FLOW | 229 | 378:20 |
 | SIL | 10 | 0:00 |
 | THEME-FLOW | 17 | 46:00 |
 | ElevenLabs SFX defined (of which seamless loops) | 136 (45) | — |
 | Voices defined (VOX) | 129 | — |
-| Dialogue + narration lines | 676 | 56,645 characters for TTS/STS |
+| Dialogue + narration lines | 747 | 67,276 characters for TTS/STS |
