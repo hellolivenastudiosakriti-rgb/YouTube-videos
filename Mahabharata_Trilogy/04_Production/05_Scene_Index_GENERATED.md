@@ -4,7 +4,7 @@
 |---|---|---|---|---|
 | भाग १ — प्रतिज्ञा और सभा | 7 | 180 min 35 s | 1785 | 33,680 |
 | भाग २ — वन और शंख | 8 | 185 min 05 s | 1812 | 45,002 |
-| भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | 4 | 82 min 55 s | 841 | 24,366 |
+| भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | 5 | 103 min 55 s | 1053 | 29,486 |
 
 ## P1C01 · शंखनाद — भाग १, अध्याय १ (0:00 – 24:00) — 21:05 · 212 clips (47 auto alt-takes)
 
@@ -331,6 +331,19 @@
 | P3C04S09 | EXT. KURUKṢETRA — SĀTYAKI AND BHŪRIŚRAVAS | 3:00 | LOC_KURU_PLAIN | SYK_A BHU_A ARJ_H KRS_C | 7.117.48–62 (Kṛṣṇa urges; Bhūriśravas drags Sātyaki by the hair, kicks his chest, raises the sword 7.117.51–53; "your disciple" 7.117.55–56; Arjuna honours him in his heart 7.117.57–59; the arm cut 7.117.61–62); 7.118.1–39 (the reproach 7.118.3–15; prāya 7.118.16–18; the army blames 7.118.19–20; Arjuna's answer 7.118.22–30; the beheading despite all 7.118.31–37) | Dharma ki ek aur ganth — jo baad mein Prabhāsa mein Yādavon ka gala ghontegi. |
 | P3C04S10 | EXT. KURUKṢETRA — SUNSET — THE FLYING HEAD | 2:30 | LOC_KURU_PLAIN LOC_TAPOVANA | ARJ_H KRS_C JYD_B VDK_A | 7.121.12–40 (charioteer and boar-banner down 7.121.12–14; "the sun is going" 7.121.15–16; Vṛddhakṣatra's curse 7.121.17–24; "into his lap" 7.121.25–29; the arrow like a hawk 7.121.30–32; the head carried by arrows outside Samantapañcaka 7.121.33–34; the lap, the rising, the hundred pieces 7.121.35–39; Kṛṣṇa praises him 7.121.40) | (chapter end) Sir zameen par gira — to maarne wale ka sir sau tukde. Isliye use girne nahi diya. |
 
+## P3C05 · रात्रि और द्रोण — भाग ३, अध्याय ५ (≈82:55 – 103:55) — 21:00 · 212 clips (146 auto alt-takes)
+
+| Scene | Heading | Dur | LOC | Cast | CE | Hook |
+|---|---|---|---|---|---|---|
+| P3C05S01 | EXT. KURUKṢETRA — NIGHT FOURTEEN — THE LAMPS | 2:00 | LOC_KURU_PLAIN | DUR_E | 7.138.12–24 (Duryodhana orders the foot-soldiers to hold blazing lamps; the host lit "like a forest on fire"; the Pārthas do the same) | Niyam toot-ta hai — pehli baar suryast ke baad bhi yuddh. |
+| P3C05S02 | EXT. KURUKṢETRA — MIDNIGHT — GHAṬOTKACA AND THE ŚAKTI | 3:30 | LOC_KURU_PLAIN | GHT_A KRN_E DUR_E | 7.154.44–63 (Karṇa unbewildered by the illusions 7.154.44; the śataghnī kills his horses 7.154.46–47; "kill him with the Śakti!" 7.154.48–50; the Śakti kept for years for Phalguna 7.154.51–53; hurled like Death's sister 7.154.54; he swells to a Vindhya's size 7.154.55; it pierces his heart and rises among the stars 7.154.56–57; dying, he falls on the Kaurava host 7.154.59–61) | Ek hi baar chal sakne wala astra — galat dushman par. |
+| P3C05S03 | EXT. PĀṆḌAVA LINES — KṚṢṆA DANCES | 2:30 | LOC_KURU_PLAIN | KRS_C ARJ_H BHM_H YUD_H | 7.155.1–30 (the Pāṇḍavas weep 7.155.1; Kṛṣṇa roars, embraces Arjuna, dances "like a tree shaken by wind" 7.155.2–4; Arjuna: "out of place" 7.155.5–10; the reason 7.155.11–23; why "Vṛṣa" 7.155.24; "now he is a man" 7.155.27; the wheel will sink 7.155.28; Jarāsaṁdha, Śiśupāla, Ekalavya 7.155.29–30) | Sab ro rahe hain — aur Kṛṣṇa hans rahe hain, naach rahe hain. |
+| P3C05S04 | EXT. KURUKṢETRA — DAY FIFTEEN — DRUPADA AND VIRĀṬA FALL | 1:30 | LOC_KURU_PLAIN | DRO_D DRU_C VRT_B | 7.161.31–35 (Drupada's three grandsons; the Cedis, Kekayas, Sṛñjayas, Matsyas; two broad arrows for Drupada and Virāṭa) | Bachpan ka mitra, jisne "mitrata" ka apmaan kiya tha — usi guru ke do baanon se. |
+| P3C05S05 | EXT. KURUKṢETRA — DAY FIFTEEN — "AŚVATTHĀMĀ HATAḤ" | 3:30 | LOC_KURU_PLAIN | KRS_C ARJ_H YUD_H BHM_H DRO_D DHD_B X_RISHI | 7.164.64–75 (Kṛṣṇa's "means" 7.164.67–69; Arjuna refuses, Yudhiṣṭhira barely 7.164.70; the elephant named Aśvatthāman 7.164.71–73; Droṇa doubts 7.164.74–75); 7.164.84–94 (the sages: "your time is complete" 7.164.86–92); 7.164.95–110 (Droṇa asks the one who never lies 7.164.95–96; Kṛṣṇa 7.164.97–99; Bhīma 7.164.100–104; "hataḥ kuñjaraḥ" — indistinct 7.164.105–106; the chariot touches earth 7.164.107; Droṇa breaks 7.164.108–110) | Jisne kabhi jhooth nahi bola — uske munh se aadha sach. Aur rath, jo chaar angul upar chalta tha, zameen chhoo leta hai. |
+| P3C05S06 | EXT. DROṆA'S CHARIOT — DROṆA IN YOGA — THE HEAD TAKEN | 3:00 | LOC_KURU_PLAIN | DRO_D BHM_H DHD_B ARJ_H KRS_C YUD_H KRP_B | 7.165.27–52 (Bhīma's words 7.165.27–32; "Karṇa! Kṛpa! Duryodhana!" — weapons down 7.165.33–35; Dhṛṣṭadyumna leaps down 7.165.36; "hā hā… shame!" 7.165.37–38; the light rises, "two suns" 7.165.39–41; seen by five 7.165.42–45; the head of a body already empty 7.165.46–47; the roar 7.165.48; eighty-five, fighting like sixteen 7.165.49; "bring him alive!" 7.165.50–52) | Sir kaata gaya — par aatma pehle hi ja chuki thi. |
+| P3C05S07 | EXT. PĀṆḌAVA LINES — "SATYA KA KAVACH" | 1:45 | LOC_KURU_PLAIN | ARJ_H YUD_H KRS_C DHD_B | 7.167.31–40 (Arjuna to Yudhiṣṭhira: the hair seized; "you told a lie wearing the armour of truth"; "now protect Pārṣata, if you can") | Pāṇḍav shivir khud par hi toot padta hai. |
+| P3C05S08 | EXT. KURUKṢETRA — THE NĀRĀYAṆA WEAPON | 3:15 | LOC_KURU_PLAIN | ASW_B KRS_C ARJ_H BHM_H YUD_H | 7.170.15 (Drauṇi releases the Nārāyaṇa weapon); 7.170.37–61 (Kṛṣṇa: "lay down weapons, get down" 7.170.38–42; Bhīma refuses 7.170.44–51; he charges; the weapon grows 7.170.52–58; all get down; the fire falls on Bhīma 7.170.59–61); 7.171.1–20 (Arjuna's Vāruṇa weapon; Kṛṣṇa and Arjuna enter the fire, drag him down; the weapon dies; the sky clears) | (chapter end) Poori sena ne shastra daal diye — sirf ek ko zabardasti rath se utaarna pada. |
+
 ## Audio totals (from 03_Audio_Bible.md + scripts)
 
 | Item | Count | Minutes |
@@ -341,4 +354,4 @@
 | THEME-FLOW | 17 | 46:00 |
 | ElevenLabs SFX defined (of which seamless loops) | 136 (45) | — |
 | Voices defined (VOX) | 129 | — |
-| Dialogue + narration lines | 972 | 103,048 characters for TTS/STS |
+| Dialogue + narration lines | 1005 | 108,168 characters for TTS/STS |
