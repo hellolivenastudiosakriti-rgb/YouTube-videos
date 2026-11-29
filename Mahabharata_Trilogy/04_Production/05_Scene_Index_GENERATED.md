@@ -3,7 +3,7 @@
 | Part | Chapters | Runtime | Clips to generate (incl. auto alt-takes) | VO characters (ElevenLabs) |
 |---|---|---|---|---|
 | भाग १ — प्रतिज्ञा और सभा | 7 | 180 min 35 s | 1785 | 33,680 |
-| भाग २ — वन और शंख | 7 | 160 min 50 s | 1570 | 33,596 |
+| भाग २ — वन और शंख | 8 | 185 min 05 s | 1812 | 45,002 |
 
 ## P1C01 · शंखनाद — भाग १, अध्याय १ (0:00 – 24:00) — 21:05 · 212 clips (47 auto alt-takes)
 
@@ -261,6 +261,21 @@
 | P2C07S13 | INT. THE GREAT HALL — THE PLOT AND THE FORM | 3:00 | LOC_HASTINAPURA_COURT | KRS_B DUR_D KRN_D SHK_B DUH_B SYK_A KTV_A DHR_C BHS_C DRO_C VID_B SNJ_A X_KING X_RISHI | 5.128–5.129 (the four conspire 5.128.1–8; Sātyaki reads the signs 5.128.9–12; Kṛṣṇa to Dhṛtarāṣṭra 5.128.24–29; "you think me alone" 5.129.1–3; the laugh and the form 5.129.4–11; the kings shut their eyes 5.129.12; divine sight 5.129.13; drums, flowers, earth and ocean 5.129.14–15; withdrawn 5.129.16; out with Sātyaki and Kṛtavarman 5.129.17) | Unhone socha Kṛṣṇa akele hain. |
 | P2C07S14 | EXT. VIDURA'S HOUSE / CITY GATE — "THE TIME HAS COME" | 1:15 | LOC_VIDURA_HOUSE LOC_HASTINAPURA_ROAD | KUN_D KRS_B KRN_D SYK_A BHS_C | 5.135 (the message again 5.135.9; "protect my sons" 5.135.22; Kṛṣṇa circles her, leaves "with a lion's gait" 5.135.23; dismisses the elders, takes Karṇa onto his chariot 5.135.24) | (chapter end) Kṛṣṇa Karṇa ko apne rath par bitha lete hain — akele. |
 
+## P2C08 · कर्ण — भाग २, अध्याय ८ (≈160:50 – 185:05) — 24:15 · 242 clips (143 auto alt-takes)
+
+| Scene | Heading | Dur | LOC | Cast | CE | Hook |
+|---|---|---|---|---|---|---|
+| P2C08S01 | EXT. THE ROAD OUT OF HASTINAPURA — KṚṢṆA'S CHARIOT — "TUM PĀṆḌU KE PUTRA HO" | 3:15 | LOC_HASTINAPURA_ROAD | KRS_B KRN_D SYK_A | 5.138 (the śāstra 5.138.6–9; the feet 5.138.11–13; the sixth time 5.138.15; the consecration 5.138.18–21, 27); 5.139.1–23 (Karṇa's answer) | Duniya ka sabse bada prastaav — ek rath mein, do logon ke beech. |
+| P2C08S02 | EXT. KṚṢṆA'S CHARIOT — THE SACRIFICE OF WEAPONS | 2:00 | LOC_HASTINAPURA_ROAD | KRN_D KRS_B ARJ_H BHM_H YUD_H GAN_B X_WIDOW | 5.139.29–57 (the roles 5.139.29–34; posts, skulls, blood 5.139.37–39; the burning words 5.139.45; re-piling, soma, conclusion, completion 5.139.46–49; the final bath 5.139.50–51; "the brahmins will tell" 5.139.55–57) | Karṇa apni maut ka yajña padh kar sunata hai — shaant, jaise koi purohit. |
+| P2C08S03 | EXT. KṚṢṆA'S CHARIOT — OMENS AND FAREWELL | 1:45 | LOC_HASTINAPURA_ROAD | KRS_B KRN_D SYK_A | 5.140.2–3; 5.141 (omens 5.141.5–11; the dream 5.141.27–34; Kṛṣṇa 5.141.43–44; "in heaven" 5.141.45–46; the parting 5.141.47–49) | "Jahan dharma hai, wahin jay hai" — yeh vaakya Karṇa ke munh se. |
+| P2C08S04 | EXT. GAṄGĀ BANK — NOON — KUNTĪ AND KARṆA — EMOTIONAL PEAK OF PART II | 4:00 | LOC_GANGA_HASTINAPURA | KRN_D KUN_D SUR_A | 5.142.26–30 (she waits in the shade of his upper cloth until his back burns); 5.143.1–11; 5.144.1–26 | Ek maa apne bete ki chaadar ki chhaaya mein khadi hai — aur beta Sūrya ki taraf munh kiye jap kar raha hai. |
+| P2C08S05 | EXT. HIRAṆVATĪ CAMP / KAURAVA CAMP — THE COMMANDERS | 2:45 | LOC_HIRANVATI_CAMP LOC_KAURAVA_CAMP | YUD_H ARJ_H BHM_H KRS_C DHD_B SKH_A DRU_C SYK_A BAL_B DUR_D BHS_D DRO_D KRN_D | 5.149.24–36 (Arjuna for Dhṛṣṭadyumna; Bhīma for Śikhaṇḍin; "whom Kṛṣṇa names"); 5.149.73 (the Hiraṇvatī); 5.154.10–14 (seven leaders; Dhṛṣṭadyumna over all; Arjuna over them; Janārdana his charioteer); 5.154.26–34 (Balarāma leaves); 5.153.18–26 (Bhīṣma's terms; Karṇa's refusal; the anointing); 5.165.5–6, 10–11, 14, 24–25 (ardharatha) | Ek pitamah jo Pāṇḍavon ko maarega nahi — aur ek Karṇa jo unke jeete-ji ladega nahi. |
+| P2C08S06 | EXT. HIRAṆVATĪ CAMP — ULŪKA | 1:30 | LOC_HIRANVATI_CAMP | ULK_A ARJ_H KRS_C YUD_H BHM_H | 5.157.1; 5.158.28–34 (Duryodhana's message); 5.160.1–8, 13 (Arjuna's answer) | Ek dūt, ek apmaan — "bina tel ke til". Aur Arjuna ka jawab: "kal suryoday par." |
+| P2C08S07 | INLAY — AMBĀ (I) — THE REJECTED BRIDE; RĀMA AGAINST BHĪṢMA | 2:30 | LOC_KAURAVA_CAMP LOC_KURU_PLAIN | BHS_D DUR_D AMB_A SLV_A BHS_B PRM_A | 5.169.19–21 (the frame: "I will not fight one who was a woman"); 5.172.4–7 (Śālva's rejection); 5.178.10–11, 21–22 (Bhīṣma refuses Rāma); 5.183.27 (twenty days and three more); 5.186.8 (Rāma: "I am defeated") | Ek rajkumari jise na pati ne apnaya, na apaharan karne wale ne — aur uske liye ek guru apne shishya se 23 din lada. |
+| P2C08S08 | INLAY — AMBĀ (II) — THE FIRE | 2:00 | LOC_TAPOVANA LOC_KAURAVA_CAMP | AMB_B SHV_B SKH_A STK_A BHS_D DUR_D X_RISHI | 5.188.5–18 (the vow; Śiva's boon; the pyre on the Yamunā bank); 5.190.8–14 (married to the Daśārṇa king's daughter); 5.192.20–21, 5.193.2 (the yakṣa Sthūṇākarṇa); 5.193.59–64 (Bhīṣma's vow) | "Bhīṣma ke vadh ke liye" — kehkar woh aag mein utar jaati hai. |
+| P2C08S09 | EXT. KURUKṢETRA — PRE-DAWN, DAY ONE — THE CONCHES | 2:00 | LOC_KURU_PLAIN | BHS_D DUR_D KRS_C ARJ_H BHM_H YUD_H NAK_H SAH_H DHD_B SKH_A DRU_C SYK_A ABH_A | 6.23.12–19 | Part I ka cold open — ab chehron ke saath. |
+| P2C08S10 | EXT. BETWEEN THE ARMIES — GĀṆḌĪVA FALLS — PART II END | 2:30 | LOC_KURU_PLAIN | ARJ_H KRS_C BHS_D DRO_D KRP_B ASW_B DUR_D | 6.23.20–30, 6.23.46–47 | (Part II end) Gāṇḍīva haath se gir jaata hai. Kṛṣṇa mud kar dekhte hain. |
+
 ## Audio totals (from 03_Audio_Bible.md + scripts)
 
 | Item | Count | Minutes |
@@ -271,4 +286,4 @@
 | THEME-FLOW | 17 | 46:00 |
 | ElevenLabs SFX defined (of which seamless loops) | 136 (45) | — |
 | Voices defined (VOX) | 129 | — |
-| Dialogue + narration lines | 747 | 67,276 characters for TTS/STS |
+| Dialogue + narration lines | 814 | 78,682 characters for TTS/STS |

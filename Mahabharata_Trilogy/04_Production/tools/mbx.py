@@ -532,6 +532,14 @@ def cmd_compile(check_only=False):
         ch['runtime'] = t_ch
         ch['clips'] = len(shots_csv)
         ch['vo_chars'] = sum(len(r[6]) for r in vo_csv)
+    # zero-drift census guard: every LOOK used in a part must list that part in the
+    # Cast & Look Bible, otherwise the census under-counts the sheets that part needs
+    for lid in sorted(look_use):
+        if lid in looks:
+            missing = sorted(p for p in look_use[lid] if p not in looks[lid]['parts'])
+            if missing:
+                problems.append(f"LOOK {lid}: used in {', '.join(missing)} but PARTS="
+                                f"{','.join(looks[lid]['parts']) or '—'} in 01_Cast_and_Look_Bible.md")
     if not check_only:
         with open(os.path.join(BUILD, 'cue_sheet.csv'), 'w', encoding='utf-8', newline='') as f:
             cw = csv.writer(f); cw.writerow(['CHAPTER', 'SCENE', 'CUE', 'TOOL', 'NOTE']); cw.writerows(cue_rows)
