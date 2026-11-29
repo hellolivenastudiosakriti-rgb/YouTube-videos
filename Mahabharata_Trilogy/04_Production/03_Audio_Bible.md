@@ -210,7 +210,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P3C01_H | Yudhiṣṭhira's barefoot walk | FLOW | THM_DHARMA | 2:30 |
 | MUS_P3C01_I | Yuyutsu crosses | FLOW | single brave phrase | 0:40 |
 | MUS_P3C02_A | Day 1 — the collision | FLOW | THM_WAR full | 2:30 |
-| MUS_P3C02_B | Uttara and Śveta fall | FLOW | short elegy | 1:00 |
+| MUS_P3C02_B | Uttara falls; Śaṅkha rescued | FLOW | short elegy | 1:00 |
 | MUS_P3C02_C | Day 2 — Bhīma and the Kaliṅgas | FLOW | THM_BHIMA as battle percussion | 2:00 |
 | MUS_P3C02_D | Day 3 — the discus | FLOW | THM_KRISHNA furious, then THM_BHISHMA opening its arms | 2:00 |
 | MUS_P3C02_E | Days 4–8 | FLOW | THM_WAR variations montage | 3:00 |

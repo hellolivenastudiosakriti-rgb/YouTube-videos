@@ -532,6 +532,9 @@ def cmd_compile(check_only=False):
         ch['runtime'] = t_ch
         ch['clips'] = len(shots_csv)
         ch['vo_chars'] = sum(len(r[6]) for r in vo_csv)
+    for k in sorted(sfx_use):
+        if k not in sfx:
+            problems.append(f"SFX {k}: used in {', '.join(sfx_use[k][:5])} but not defined in 03_Audio_Bible.md")
     # zero-drift census guard: every LOOK used in a part must list that part in the
     # Cast & Look Bible, otherwise the census under-counts the sheets that part needs
     for lid in sorted(look_use):

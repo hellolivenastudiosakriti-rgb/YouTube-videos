@@ -137,7 +137,7 @@
 | CH_PARASHURAMA | परशुराम | T2 | ancient massive warrior-ascetic, white matted hair, fierce eyes, axe | — | 5.176–186; Karṇa's curse 8.29 | VOX_51 |
 | CH_STHUNAKARNA | स्थूणाकर्ण (यक्ष) | T3 | kindly forest yakṣa | — | 5.193 | VOX_U27 |
 | CH_SANATSUJATA | सनत्सुजात | T3 | eternal boy-sage with an old man's eyes | — | 5.41–45 | VOX_U28 |
-| CH_SHVETA | श्वेत (विराट-पुत्र) | T3 | tall young Matsya prince | — | 6.45 | — |
+| CH_SHANKHA | शंख (विराट-पुत्र) | T3 | tall young Matsya prince | — | 6.45.43–52 (Śveta's duel is App. I No. 4 — NOT CE) | — |
 | CH_BHURISHRAVAS | भूरिश्रवा | T2 | dignified elder Kuru warrior, grey beard | — | 7.117–118; sacrificial-post banner 7.80.22 | VOX_69 |
 | CH_IRAVAT | इरावान | T3 | laughing young Nāga-born son of Arjuna | — | 6.86 | VOX_U29 |
 | CH_ALAMBUSHA | अलंबुष | T3 | rākṣasa warrior in black armour, red eyes | — | 6.86 | — |
@@ -397,7 +397,7 @@
 | PRM_A | CH_PARASHURAMA | — | ancient | P2,P3 | full | P2C08, P3C06 | black deerskin, axe, bow, ash |
 | STK_A | CH_STHUNAKARNA | — | ageless | P2 | single | P2C08 | forest-yakṣa garb |
 | SNT_A | CH_SANATSUJATA | — | ageless | P2 | single | P2C07 | a boy's body, an old man's eyes, bark cloth |
-| SVT2_A | CH_SHVETA | — | ~25 | P3 | single | P3C02 | Matsya armour |
+| SNK_A | CH_SHANKHA | — | ~25 | P3 | single | P3C02 | Matsya armour |
 | BHU_A | CH_BHURISHRAVAS | — | ~70 | P3 | full | P3C02, P3C04 | armour; banner of a golden sacrificial post |
 | IRV_A | CH_IRAVAT | — | ~20 | P3 | single | P3C02 | light armour |
 | ALM_A | CH_ALAMBUSHA | — | ageless | P3 | single | P3C02, P3C05 | black armour |

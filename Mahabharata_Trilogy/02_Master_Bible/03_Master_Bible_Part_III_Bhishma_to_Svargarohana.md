@@ -23,7 +23,7 @@ Tags: `[CE]` constituted text · `[NOT CE]` apparatus / later tradition.
 ### A3. The days (6.42–6.103)
 | Day | Key events (CE) |
 |---|---|
-| 1 | Grim duels; **Uttara, Virāṭa's son, killed by Śalya**; his brother **Śveta** killed by Bhīṣma (6.45) |
+| 1 | Grim duels; **Uttara, Virāṭa's son, killed by Śalya** (6.45.35–41); his brother **Śaṅkha** attacks Śalya and is saved by Arjuna (6.45.43–52). *(Śveta's duel with Bhīṣma is Appendix I No. 4 — NOT CE.)* |
 | 2 | Arjuna vs Bhīṣma; **Bhīma slaughters the Kaliṅgas** (6.50) |
 | 3 | Bhīṣma's carnage; Arjuna fights half-heartedly; **Kṛṣṇa leaps from the chariot with the razor-edged discus (Sudarśana)**; Bhīṣma: *"Come, lord of the world, holder of the bow and discus — be killed by you, I am honoured"*; **Arjuna grabs his legs and stops him at the tenth step**, swearing to fight in earnest (6.55.83–101) |
 | 4–8 | Bhīma kills many sons of Dhṛtarāṣṭra; Ghaṭotkaca's terror; **Bhūriśravas kills Sātyaki's ten sons** (6.70); **Irāvat, son of Arjuna and Ulūpī, killed by the rākṣasa Alambuṣa** (6.86) |

@@ -4,7 +4,7 @@
 |---|---|---|---|---|
 | भाग १ — प्रतिज्ञा और सभा | 7 | 180 min 35 s | 1785 | 33,680 |
 | भाग २ — वन और शंख | 8 | 185 min 05 s | 1812 | 45,002 |
-| भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | 1 | 19 min 25 s | 192 | 6,003 |
+| भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | 2 | 40 min 25 s | 409 | 11,543 |
 
 ## P1C01 · शंखनाद — भाग १, अध्याय १ (0:00 – 24:00) — 21:05 · 212 clips (47 auto alt-takes)
 
@@ -291,6 +291,19 @@
 | P3C01S08 | EXT. BETWEEN THE ARMIES — YUDHIṢṬHIRA'S BAREFOOT WALK | 3:30 | LOC_KURU_PLAIN | YUD_H ARJ_H BHM_H NAK_H SAH_H KRS_C BHS_D DRO_D SHL_B | 6.41 (armour off, on foot 6.41.7–8; the brothers 6.41.9–15; Kṛṣṇa explains 6.41.16–19; the jeers 6.41.20–25; Bhīṣma 6.41.33–38, 6.41.42–43; Droṇa 6.41.45–46, 51; Śalya 6.41.80–82) | Yuddh ke pehle kshan — raja kavach utaar kar, haath jode, akela shatru ki or chal padta hai. |
 | P3C01S09 | EXT. THE BATTLEFIELD — KṚṢṆA AND KARṆA; YUYUTSU CROSSES | 2:00 | LOC_KURU_PLAIN | KRS_C KRN_D YUD_H YUY_B DUR_E | 6.41.84–98 (Kṛṣṇa to Karṇa 6.41.84–86; Karṇa 6.41.87; "whoever chooses us" 6.41.89; Yuyutsu 6.41.90–95; armour on again, drums 6.41.96–98) | (chapter end) Ek Kaurav bhai dundubhi bajaata hua shatru-sena mein chala jaata hai. Yudhiṣṭhira phir kavach pehente hain — **yuddh shuru.** |
 
+## P3C02 · नौ दिन — भाग ३, अध्याय २ (≈19:25 – 40:25) — 21:00 · 217 clips (144 auto alt-takes)
+
+| Scene | Heading | Dur | LOC | Cast | CE | Hook |
+|---|---|---|---|---|---|---|
+| P3C02S01 | EXT. KURUKṢETRA — DAY ONE — THE COLLISION | 2:30 | LOC_KURU_PLAIN | UTR_A SNK_A SHL_B KTV_A BHS_D ARJ_H KRS_C | 6.45.35–52 (Uttara on his elephant 6.45.35–37; Śalya's spear 6.45.38–39; the trunk cut 6.45.40–41; Śaṅkha blazes 6.45.43–45; Bhīṣma at Śaṅkha 6.45.47–48; Arjuna shields him 6.45.49; he reaches Arjuna's chariot 6.45.51–52) | Camera ka niyam — 3 second se zyada bina saaf bhoogol ke nahi. Pehli maut ek ladke ki — jo Part II mein ped se laash samajh kar dhanush utaarne se dar raha tha. |
+| P3C02S02 | EXT. KURUKṢETRA — DAY ONE, SUNSET — "BHĪṢMA KO KAUN JEETE?" | 1:30 | LOC_KURU_PLAIN LOC_HIRANVATI_CAMP | BHS_D DRU_C YUD_H KRS_C | 6.45.53–62 (Bhīṣma like the midday sun; "like cows in the cold"); 6.46.3–11 (Yudhiṣṭhira's despair) | Pehli shaam — aur Dharmarāja van laut jaane ki baat karte hain. |
+| P3C02S03 | EXT. KURUKṢETRA — DAY TWO — BHĪMA AND THE KALIṄGAS | 2:30 | LOC_KURU_PLAIN | BHM_H X_KALINGA | 6.50.20–40 (Śakradeva and the mace 6.50.20–22; sword and bull-hide shield 6.50.24–25; arrow and lances cut 6.50.27–30; the roar 6.50.32–33; up the tusks, Bhānumat cut in two 6.50.34–37; on foot, "a whirling wheel of fire" 6.50.38–40) | Film ka sabse shareerik drishya — gada chhod kar talwaar, aur haathi ke daanton par chadh kar ek rajkumar ke do tukde. |
+| P3C02S04 | EXT. KURUKṢETRA — DAY THREE — THE DISCUS — ELEVATION #2 OF PART III | 3:00 | LOC_KURU_PLAIN | KRS_C ARJ_H BHS_D SYK_A | 6.55.82–102 (Kṛṣṇa to Sātyaki 6.55.82–85; reins dropped, the discus raised 6.55.86–87; yellow cloth like lightning 6.55.88; the lotus on the arm-stalk 6.55.89; all beings cry out 6.55.91; Bhīṣma: "come, come" 6.55.93–95; Arjuna grabs him, ten steps 6.55.96–98; the oath 6.55.99–100; Pāñcajanya 6.55.101–102) | Jisne kaha tha "shastra nahi uthaunga" — woh chakra utha kar daud padta hai. |
+| P3C02S05 | EXT. KURUKṢETRA — DAYS FOUR TO EIGHT — MONTAGE | 3:00 | LOC_KURU_PLAIN LOC_KURU_PLAIN | BHM_H DUR_E BHU_A SYK_A GHT_A BHS_D | 6.60.24–35 (Bhīma kills eight sons of Dhṛtarāṣṭra); 6.70.11–26 (Bhūriśravas kills Sātyaki's ten sons); 6.87.2–4 (Ghaṭotkaca's roar) | Ek-ek kar ke bhai girte hain — aur Duryodhana ka chehra har baar thoda aur toot-ta hai. |
+| P3C02S06 | EXT. KURUKṢETRA — DAY EIGHT — IRĀVAT | 2:15 | LOC_KURU_PLAIN | IRV_A ALM_A ARJ_H KRS_C X_NAGA | 6.86.6–12 (who he was; "I am Irāvat, your son"); 6.86.64–71 (the illusion battle; the beheading); 6.86.75 (Arjuna fights on, not knowing); 6.92.1–8 (Arjuna learns — "shame on wealth") | Ek ladka jo Indralok mein pita se pehli baar mila tha — aaj pita ko pata bhi nahi ki woh gir gaya. |
+| P3C02S07 | EXT. KURUKṢETRA — DAY NINE — THE WHIP | 2:15 | LOC_KURU_PLAIN | KRS_C ARJ_H BHS_D | 6.102.48–70 (Arjuna's "soft" fighting 6.102.50; reins dropped 6.102.53; whip in hand 6.102.54; "Bhīṣma is slain!" 6.102.56; "come, come" 6.102.59–61; the tenth step 6.102.62–64; "people will call you a liar" 6.102.65–69; silent, angry, back on the chariot 6.102.70) | Is baar haath mein chakra bhi nahi — sirf ghodon ka chaabuk. |
+| P3C02S08 | INT. BHĪṢMA'S TENT — NIGHT NINE — "PITĀMAHA, AAPKO KAISE MAAREIN?" | 4:00 | LOC_KAURAVA_CAMP | BHS_D YUD_H ARJ_H BHM_H NAK_H SAH_H KRS_C | 6.103.50–101 (Kṛṣṇa's counsel 6.103.51; unarmed to his tent 6.103.53–54; "welcome" 6.103.55–56; the question 6.103.58–64; "strike me — I permit you" 6.103.65–67; whom he will not fight 6.103.70–74; Śikhaṇḍin in front 6.103.75–82; Arjuna's grief 6.103.84–89; Kṛṣṇa 6.103.90–96; Arjuna's resolve 6.103.97–100) | (chapter end) Yuddh ka sabse vinaashkaari shaant drishya — shatru apni maut ka raasta khud batata hai. |
+
 ## Audio totals (from 03_Audio_Bible.md + scripts)
 
 | Item | Count | Minutes |
@@ -301,4 +314,4 @@
 | THEME-FLOW | 17 | 46:00 |
 | ElevenLabs SFX defined (of which seamless loops) | 136 (45) | — |
 | Voices defined (VOX) | 129 | — |
-| Dialogue + narration lines | 858 | 84,685 characters for TTS/STS |
+| Dialogue + narration lines | 888 | 90,225 characters for TTS/STS |

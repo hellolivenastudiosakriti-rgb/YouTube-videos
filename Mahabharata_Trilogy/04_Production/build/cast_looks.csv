@@ -232,7 +232,7 @@ ULK_A,CH_ULUKA,उलूक,—,~35,P2,single,P2C08,VOX_U26,"Śakuni's son, shar
 PRM_A,CH_PARASHURAMA,परशुराम,—,ancient,P2 P3,full,"P2C08, P3C06",VOX_51,"ancient massive warrior-ascetic, white matted hair, fierce eyes, axe; black deerskin, axe, bow, ash",—
 STK_A,CH_STHUNAKARNA,स्थूणाकर्ण (यक्ष),—,ageless,P2,single,P2C08,VOX_U27,kindly forest yakṣa; forest-yakṣa garb,—
 SNT_A,CH_SANATSUJATA,सनत्सुजात,—,ageless,P2,single,P2C07,VOX_U28,"eternal boy-sage with an old man's eyes; a boy's body, an old man's eyes, bark cloth",—
-SVT2_A,CH_SHVETA,श्वेत (विराट-पुत्र),—,~25,P3,single,P3C02,—,tall young Matsya prince; Matsya armour,—
+SNK_A,CH_SHANKHA,शंख (विराट-पुत्र),—,~25,P3,single,P3C02,—,tall young Matsya prince; Matsya armour,—
 BHU_A,CH_BHURISHRAVAS,भूरिश्रवा,—,~70,P3,full,"P3C02, P3C04",VOX_69,"dignified elder Kuru warrior, grey beard; armour; banner of a golden sacrificial post",—
 IRV_A,CH_IRAVAT,इरावान,—,~20,P3,single,P3C02,VOX_U29,laughing young Nāga-born son of Arjuna; light armour,—
 ALM_A,CH_ALAMBUSHA,अलंबुष,—,ageless,P3,single,"P3C02, P3C05",—,"rākṣasa warrior in black armour, red eyes; black armour",—

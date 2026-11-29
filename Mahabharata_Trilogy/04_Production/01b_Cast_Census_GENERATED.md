@@ -256,7 +256,7 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T3 | `CH_SHATANIKA` | शतानीक | `UPP_STN` | — |
 | T3 | `CH_SHRUTASENA` | श्रुतसेन | `UPP_SSN` | — |
 | T3 | `CH_SUSHARMAN` | सुशर्मा (त्रिगर्त) | `SSM_A` | VOX_U25 |
-| T3 | `CH_SHVETA` | श्वेत (विराट-पुत्र) | `SVT2_A` | — |
+| T3 | `CH_SHANKHA` | शंख (विराट-पुत्र) | `SNK_A` | — |
 | T3 | `CH_IRAVAT` | इरावान | `IRV_A` | VOX_U29 |
 | T3 | `CH_ALAMBUSHA` | अलंबुष | `ALM_A` | — |
 | T3 | `CH_LAKSHMANA_K` | लक्ष्मण (दुर्योधन-पुत्र) | `LKM_A` | — |
@@ -1884,9 +1884,9 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 ```
 </details>
 
-<details><summary><b>CH_SHVETA</b> — श्वेत (विराट-पुत्र) (T3, 1 looks)</summary>
+<details><summary><b>CH_SHANKHA</b> — शंख (विराट-पुत्र) (T3, 1 looks)</summary>
 
-**SVT2_A · — · age ~25 · P3**
+**SNK_A · — · age ~25 · P3**
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: tall young Matsya prince; Matsya armour. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.

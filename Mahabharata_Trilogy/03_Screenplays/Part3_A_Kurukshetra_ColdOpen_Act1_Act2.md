@@ -44,7 +44,7 @@ He kneels before **Bhīṣma**, then **Droṇa**, **Kṛpa**, **Śalya** — ask
 (Droṇa, Kṛpa, Śalya — the same, in their own words.) On the way back Yudhiṣṭhira calls out: *"जो हमारे साथ आना चाहे — आए।"* **YUYUTSU** crosses the field to the Pāṇḍavas — the Kaurava ranks hiss `[CE 6.41]`.
 
 ### SEQ 3 — पहले नौ दिन (22:00 – 42:00) — *war montage built around five set-pieces*
-**DAY 1** `[CE 6.42–6.45]` — the first collision (camera rule: never more than 3 seconds without a clear geography); **Prince Uttara**, Virāṭa's son, killed by Śalya; his brother **Śveta** cuts through the Kauravas until Bhīṣma kills him. Pāṇḍava despair at sunset.
+**DAY 1** `[CE 6.42–6.45]` — the first collision (camera rule: never more than 3 seconds without a clear geography); **Prince Uttara**, Virāṭa's son, killed by Śalya; his brother **Śaṅkha** attacks Śalya and is saved by Arjuna `[CE 6.45.43–52]`. `[v2 CORRECTION: Śveta cutting through the Kauravas until Bhīṣma kills him is Appendix I No. 4 — NOT CE.]` Pāṇḍava despair at sunset.
 **DAY 2** `[CE 6.46–6.51]` — **Bhīma vs the Kaliṅgas**: on foot against elephant-lines, a mace and a sword, an elephant's tusk torn out — the most physical sequence in the film.
 **DAY 3 — "चक्र"** `[CE 6.52–6.55]` — **RAJAMOULI ELEVATION #2**
 Bhīṣma is a storm; Arjuna fights softly — *he cannot kill his grandfather*. **Kṛṣṇa** turns to Arjuna; then, without a word, **lets go of the reins, leaps from the chariot, and runs at Bhīṣma** with the **razor-edged discus raised** `[CE 6.55.86]` — the Sudarśana "shining like a lotus on the stalk of his arm" `[CE 6.55.89]`. Kṛṣṇa roars `[CE 6.55.91]`.

@@ -68,7 +68,7 @@
 ### Death ledger (CE) — mara hua character baad ke shot mein nahi dikhna chahiye
 | When | Who dies | By | CE |
 |---|---|---|---|
-| Day 1 | Uttara (Virāṭa's son) · Śveta | Śalya · Bhīṣma | 6.44 · 6.45 |
+| Day 1 | Uttara (Virāṭa's son) — his brother Śaṅkha is rescued by Arjuna; Śveta's death is App. I No. 4, NOT CE | Śalya | 6.45.35–52 |
 | Day 5 | Sātyaki's ten sons | Bhūriśravas | 6.70 (Day 6 begins 6.71.1) |
 | Day 8 | Irāvat | Alambuṣa | 6.86 |
 | Day 10 | Bhīṣma falls (dies 58 nights later) | Arjuna behind Śikhaṇḍin | 6.114; 13.153–154 |
