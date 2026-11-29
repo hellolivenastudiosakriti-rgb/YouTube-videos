@@ -66,7 +66,7 @@
 | LOC_KHANDAVA | खांडव वन | P1 | an immense primeval forest of tangled trees, lakes and animals | burning dusk → night; Indra's storm; charcoal aftermath |
 | LOC_MAYA_SABHA | मय-सभा | P1 | a vast hall of polished stone floors that look like water, crystal panels, a lotus pond with beryl leaves and jewel stalks that looks like floor, doors that seem open but are shut | day; Rājasūya (packed) |
 | LOC_GIRIVRAJA | गिरिव्रज | P1 | Jarāsaṁdha's hill-ringed capital, sacred hill with war-drums, an arena for wrestling | days and nights (14) |
-| LOC_HASTINAPURA_ROAD | हस्तिनापुर का मार्ग | P1,P2 | a dusty royal road through fields and groves | dusk; night; pre-dawn |
+| LOC_HASTINAPURA_ROAD | हस्तिनापुर का मार्ग | P1,P2,P3 | a dusty royal road through fields and groves | dusk; night; pre-dawn |
 | LOC_VIDURA_HOUSE | विदुर का घर | P1,P2 | a simple house with a clean courtyard and a doorstep | pre-dawn; day |
 | LOC_KAMYAKA | काम्यक वन | P2 | a vast wet forest, bark huts, a hermitage with fire altar | rain-black night; day; hunting |
 | LOC_GANGA_EXILE | गंगा — वनवास का आरंभ | P2 | the Gaṅgā at the edge of the forest at dawn, the exiles' camp | dawn; molten-gold sunrise |
@@ -84,7 +84,7 @@
 | LOC_VIRATA_COURT | विराट की सभा | P2 | Virāṭa's court hall: painted timber pillars, a dice board, thrones | day |
 | LOC_VIRATA_PALACE | विराट का अंतःपुर / रसोई / नृत्यशाला | P2 | the queen's palace, the royal kitchen with a sleeping cook, the dance hall with a bed in the centre | day; midnight darkness |
 | LOC_VIRATA_PLAINS | मत्स्य के मैदान | P2 | open grazing plains with huge herds of cattle; a northern plain with dust from the Kuru host | day |
-| LOC_UPAPLAVYA | उपप्लव्य | P2 | a Pāṇḍava town near Virāṭa's kingdom: council hall, wedding pavilion | day |
+| LOC_UPAPLAVYA | उपप्लव्य | P2,P3 | a Pāṇḍava town near Virāṭa's kingdom: council hall, wedding pavilion | day |
 | LOC_SHALYA_ROAD | शल्य के मार्ग के मंडप | P2 | roadside pavilions with lavish feasts | night |
 | LOC_TAPOVANA | तपोवन | P2,P3 | a forest of ascetics, fires and huts | day; night; a fire pit |
 | LOC_HIRANVATI_CAMP | हिरण्वती तट शिविर | P2,P3 | the Pāṇḍava camp on the Hiraṇvatī: tents, horse lines, smiths, fires | day; night |
@@ -93,7 +93,9 @@
 | LOC_DREAM_KAILASA | स्वप्न — श्वेत पर्वत | P3 | a white mountain with a lake of nectar, seen in a dream | dream dawn |
 | LOC_BANYAN_NIGHT | वटवृक्ष (रात्रि) | P3 | a huge banyan in a forest, thousands of sleeping crows | night |
 | LOC_PANDAVA_CAMP_NIGHT | पांडव शिविर (सौप्तिक) | P3 | the Pāṇḍava camp at night: gate, sleeping tents, horse lines | night; fire; ashes at dawn |
-| LOC_DVAIPAYANA_LAKE | द्वैपायन सरोवर / गदा-युद्ध भूमि | P3 | a lake with reed banks and a level field for the mace duel | day; dusk |
+| LOC_DVAIPAYANA_LAKE | द्वैपायन सरोवर | P3 | a forest lake with tall reed banks and a muddy shore, its surface unnaturally still and hard-looking where Duryodhana has "stiffened" the water (9.30.2–3), hunters' tracks in the mud | afternoon; the water breaking as he rises |
+| LOC_SAMANTAPANCHAKA | समन्तपञ्चक (गदा-युद्ध भूमि) | P3 | the holy ground of Kurukṣetra, "Prajāpati's northern altar" (9.54.5–7): a vast level field of pale trampled earth for the mace duel, a ring of seated kings and chariots, old trees, five still dark pools beyond (1.2.4–7) | afternoon; dusk; night (Duryodhana alone, beasts circling); grey dawn |
+| LOC_OGHAVATI | ओघवती नदी का तट | P3 | the bank of the holy Oghavatī river (9.61.37): wide pale sand, a few small fires, unyoked horses, the victors sleeping in the open, far from their camp | night |
 | LOC_GANGA_VYASA | गंगा तट — व्यास का आश्रम | P3 | a Gaṅgā bank near Vyāsa's hermitage | dawn; two suns of fire |
 | LOC_STRI_FIELD | स्त्री-पर्व का रणक्षेत्र | P3 | the battlefield after the war: endless dead, broken chariots, jackals and vultures, widows searching | grey day; smoke |
 | LOC_GANGA_TIRTHA | गंगा तीर्थ (तर्पण) | P3 | broad sacred steps on the Gaṅgā for offerings to the dead | dusk; night of the dead |

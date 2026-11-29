@@ -262,28 +262,31 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P3C07_E | "Mujhse achchhā ant kiska?" | FLOW | THM_DURYODHANA as a noble requiem, heavenly voices | 2:00 |
 | MUS_P3C07_F | The chariot burns | FLOW | THM_KALA | 1:00 |
 | MUS_P3C07_G | Aśvatthāman anointed | FLOW | dark low cue | 0:40 |
-| MUS_P3C07_H | The owl, the gate, the massacre | SIL | NO MUSIC — breath, cloth, bodies | 0:00 |
-| MUS_P3C07_I | Śiva at the gate | FLOW | THM_KALA | 1:00 |
-| MUS_P3C07_J | Draupadī's fast | FLOW | THM_DRAUPADI | 1:00 |
-| MUS_P3C07_K | Brahmaśiras over the Gaṅgā | FLOW | THM_KALA with choir, two suns | 2:00 |
-| MUS_P3C07_L | The curse | FLOW | judgement cue | 1:00 |
-| MUS_P3C08_A | The iron Bhīma | FLOW | short dread cue | 0:40 |
-| MUS_P3C08_B | Field of women | FLOW | wordless female choir lament | 3:00 |
-| MUS_P3C08_C | "Karṇa ko bhī jal do" | FLOW | THM_KUNTI into THM_KARNA | 1:30 |
-| MUS_P3C08_D | Coronation, Cārvāka | FLOW | hollow regal cue | 1:00 |
-| MUS_P3C08_E | Teachings on the arrow-bed | FLOW | THM_DHARMA through seasons | 2:30 |
-| MUS_P3C08_F | The 58th night | FLOW | THM_BHISHMA final statement into THM_GANGA | 2:30 |
-| MUS_P3C08_G | The mongoose | FLOW | parable cue | 1:30 |
-| MUS_P3C08_H | Elders to the forest, Vidura | FLOW | THM_VAN | 1:30 |
-| MUS_P3C08_I | Night of the dead | FLOW | THM_MAIN on a single soft bansuri | 3:00 |
-| MUS_P3C08_J | Forest fire | FLOW | calm acceptance cue | 0:40 |
-| MUS_P3C08_K | Mausala | FLOW | drunken revelry into chaos | 2:00 |
-| MUS_P3C08_L | Kṛṣṇa's foot | FLOW | THM_KRISHNA final, almost silent | 2:00 |
-| MUS_P3C08_M | Dvārakā sinks, the robbers | FLOW | loss cue | 1:30 |
-| MUS_P3C08_N | Mahāprasthāna | FLOW | THM_VAN with THM_DHARMA, wind | 2:30 |
-| MUS_P3C08_O | Heaven and hell | FLOW | THM_KALA | 2:00 |
-| MUS_P3C08_P | "Ūrdhvabāhur virauṁy eṣa" | ELM | ancient solo male chant of the Sanskrit verse over a low drone, then a vast choir echo | 1:00 |
-| MUS_P3C08_Z | End credits — the trilogy | FLOW | THM_MAIN grand suite with every leitmotif, ending on the soft chorus syllables | 4:00 |
+| MUS_P3C07_H | Gāndhārī; Kṛṣṇa senses the night | FLOW | THM_KRISHNA low and slow, a hummed female line for Gāndhārī's grief, ends on one THM_KALA pulse | 1:00 |
+| MUS_P3C08_A | The owl and the massacre | SIL | NO MUSIC — breath, cloth, bodies | 0:00 |
+| MUS_P3C08_B | Śiva at the gate | FLOW | THM_KALA | 1:00 |
+| MUS_P3C08_C | Duryodhana's last breath; Sañjaya's sight goes dark | FLOW | THM_DURYODHANA on one lone reed over low strings, dissolving into dawn wind | 0:50 |
+| MUS_P3C08_D | Draupadī's fast | FLOW | THM_DRAUPADI | 1:00 |
+| MUS_P3C08_E | Brahmaśiras over the Gaṅgā | FLOW | THM_KALA with choir, two suns | 2:00 |
+| MUS_P3C08_F | The curse | FLOW | judgement cue | 1:00 |
+| MUS_P3C08_G | The jewel on Yudhiṣṭhira's head | FLOW | THM_DRAUPADI sarangi resolving into the THM_DHARMA ālāp, ends on a single tanpura note | 1:00 |
+| MUS_P3C09_A | The iron Bhīma | FLOW | short dread cue | 0:40 |
+| MUS_P3C09_B | Field of women | FLOW | wordless female choir lament | 3:00 |
+| MUS_P3C09_C | "Karṇa ko bhī jal do" | FLOW | THM_KUNTI into THM_KARNA | 1:30 |
+| MUS_P3C09_D | Coronation, Cārvāka | FLOW | hollow regal cue | 1:00 |
+| MUS_P3C09_E | Teachings on the arrow-bed | FLOW | THM_DHARMA through seasons | 2:30 |
+| MUS_P3C09_F | The 58th night | FLOW | THM_BHISHMA final statement into THM_GANGA | 2:30 |
+| MUS_P3C09_G | The mongoose | FLOW | parable cue | 1:30 |
+| MUS_P3C09_H | Elders to the forest, Vidura | FLOW | THM_VAN | 1:30 |
+| MUS_P3C09_I | Night of the dead | FLOW | THM_MAIN on a single soft bansuri | 3:00 |
+| MUS_P3C09_J | Forest fire | FLOW | calm acceptance cue | 0:40 |
+| MUS_P3C09_K | Mausala | FLOW | drunken revelry into chaos | 2:00 |
+| MUS_P3C09_L | Kṛṣṇa's foot | FLOW | THM_KRISHNA final, almost silent | 2:00 |
+| MUS_P3C09_M | Dvārakā sinks, the robbers | FLOW | loss cue | 1:30 |
+| MUS_P3C09_N | Mahāprasthāna | FLOW | THM_VAN with THM_DHARMA, wind | 2:30 |
+| MUS_P3C09_O | Heaven and hell | FLOW | THM_KALA | 2:00 |
+| MUS_P3C09_P | "Ūrdhvabāhur virauṁy eṣa" | ELM | ancient solo male chant of the Sanskrit verse over a low drone, then a vast choir echo | 1:00 |
+| MUS_P3C09_Z | End credits — the trilogy | FLOW | THM_MAIN grand suite with every leitmotif, ending on the soft chorus syllables | 4:00 |
 
 ---
 ## 3. SOUND EFFECTS LIBRARY (ElevenLabs SFX v2 — max 30 s; LOOP = seamless-loop option)
@@ -400,6 +403,8 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | SFX_ARMOUR_PEEL | Karṇa cuts his armour | EL | a blade slowly sliding under living metal skin, wet, restrained, water around | 6s |
 | SFX_TIMBER_GROAN | Structure groans | EL | timber lattice groaning under pressure | 3s |
 | SFX_HOOVES_GROUND | Chariot touches the earth | EL | a sound like a bone breaking under the earth, then hooves hitting ground | 3s |
+| SFX_WATER_RISE | Duryodhana rises from the lake | EL | a big armoured man rising slowly out of a still lake, water pouring off bronze and a heavy iron mace, a long angry breath | 5s |
+| SFX_JEWEL_TEAR | The jewel given up | EL | a small wet tearing of skin and a click of stone, very close, then a held breath let out | 3s |
 | SFX_AMB_KURU_DAWN | Kurukṣetra waiting | EL | endless plain at pre-dawn, wind, distant horses, armour creak of a huge army | 30s LOOP |
 | SFX_AMB_BATTLE_NEAR | Battle — close | EL | close battle: clashing bronze, screams, hooves, chariots | 30s LOOP |
 | SFX_AMB_BATTLE_FAR | Battle — distant | EL | a huge battle heard from far away, rumble | 30s LOOP |
@@ -559,6 +564,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | VOX_U39 | Herald / crier | loud ceremonial herald | Natural · 0.85 · 0.35 |
 | VOX_U40 | Kaurava soldier / messenger | panicked soldier | Creative · 0.8 · 0.4 |
 | VOX_U41 | Yama | deep stern unhurried bass, cold as stone | Robust · 0.85 · 0.15 |
+| VOX_U42 | Dāruka | steady low voice of an old charioteer, few words | Natural · 0.85 · 0.25 |
 | VOX_CROWD | Crowd lines ("धिक्!", "भीष्म!", "अर्जुन!") | build from 12 different utility voices, each line generated 3× with slight variation, layered and panned | — |
 
 ---

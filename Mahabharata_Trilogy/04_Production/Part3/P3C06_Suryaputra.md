@@ -234,5 +234,5 @@
 ### P3C06 — NOT-CE guardrails
 * **Draupadī ka Duḥśāsana ke rakt se kesh dhona — nahi** (Veṇīsaṁhāra). Bhīma ka "tere kanth se rakt" Duḥśāsana se hai (8.61.11), Duryodhana ke dhwaj se nahi.
 * **Bhūdevī ka shaap; Karṇa ka sone ka daant daan karna — nahi.** CE mein do hi shaap: Rāma ka aur brāhmaṇ ka (8.29.3–7, 8.29.31–33).
-* Serpent ka naam (Aśvasena) CE 8.66 mein nahi liya gaya — "Khāṇḍava mein jiski maa mari" (8.66.23); look ID CR_ASHVASENA wahi hai.
+* Serpent ka naam 8.66 mein nahi liya gaya — wahan sirf "Khāṇḍava mein jiski maa mari" (8.66.23); naam **Aśvasena, nāgarāj ka putra** CE mein Duryodhana leta hai (9.60.35, P3C07S10). Look ID CR_ASHVASENA wahi hai.
 * Kuntī wala drishya — CREATIVE; koi samvaad nahi.

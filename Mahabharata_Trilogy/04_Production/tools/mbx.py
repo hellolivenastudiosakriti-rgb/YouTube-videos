@@ -417,7 +417,7 @@ def cmd_compile(check_only=False):
                     problems.append(f"{sc['id']}: unknown location {lid}")
                 else:
                     loc_use[lid].add(ch['id'][:2])
-            cast_ids = re.findall(r'\b[A-Z][A-Z0-9]*_[A-Z0-9]+\b', sc['meta']['CAST'])
+            cast_ids = re.findall(r'\b[A-Z][A-Z0-9]*(?:_[A-Z0-9]+)+\b', sc['meta']['CAST'])
             for cid in cast_ids:
                 if cid not in looks and cid not in extras and cid not in creatures:
                     problems.append(f"{sc['id']}: unknown cast id {cid}")
@@ -459,7 +459,7 @@ def cmd_compile(check_only=False):
             ch['alts'] = ch.get('alts', 0) + sum(alt.values())
             for idx, sh in enumerate(sc['shots']):
                 secs, n = expand_secs(sh['SEC'])
-                sh_cast = re.findall(r'\b[A-Z][A-Z0-9]*_[A-Z0-9]+\b', sh['CAST'])
+                sh_cast = re.findall(r'\b[A-Z][A-Z0-9]*(?:_[A-Z0-9]+)+\b', sh['CAST'])
                 dna_parts, refs = [], []
                 for cid in sh_cast:
                     if cid in looks:
@@ -470,9 +470,11 @@ def cmd_compile(check_only=False):
                     elif cid in extras:
                         dna_parts.append(f"[{cid}] {extras[cid]['dna']}")
                         refs.append(cid)
+                        look_use[cid].add(ch['id'][:2])
                     elif cid in creatures:
                         dna_parts.append(f"[{cid}] {creatures[cid]['dna']}")
                         refs.append(cid)
+                        look_use[cid].add(ch['id'][:2])
                     else:
                         problems.append(f"{sc['id']}-{sh['SHOT']}: unknown cast id {cid}")
                 lids = line_ids(sh['LINES'], sc['lines'])
@@ -546,11 +548,12 @@ def cmd_compile(check_only=False):
     # zero-drift census guard: every LOOK used in a part must list that part in the
     # Cast & Look Bible, otherwise the census under-counts the sheets that part needs
     for lid in sorted(look_use):
-        if lid in looks:
-            missing = sorted(p for p in look_use[lid] if p not in looks[lid]['parts'])
-            if missing:
-                problems.append(f"LOOK {lid}: used in {', '.join(missing)} but PARTS="
-                                f"{','.join(looks[lid]['parts']) or '—'} in 01_Cast_and_Look_Bible.md")
+        for kind, table in (('LOOK', looks), ('EXTRA', extras), ('CREATURE', creatures)):
+            if lid in table:
+                missing = sorted(p for p in look_use[lid] if p not in table[lid]['parts'])
+                if missing:
+                    problems.append(f"{kind} {lid}: used in {', '.join(missing)} but PARTS="
+                                    f"{','.join(table[lid]['parts']) or '—'} in 01_Cast_and_Look_Bible.md")
     if not check_only:
         with open(os.path.join(BUILD, 'cue_sheet.csv'), 'w', encoding='utf-8', newline='') as f:
             cw = csv.writer(f); cw.writerow(['CHAPTER', 'SCENE', 'CUE', 'TOOL', 'NOTE']); cw.writerows(cue_rows)

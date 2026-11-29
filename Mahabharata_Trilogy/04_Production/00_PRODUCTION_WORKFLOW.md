@@ -60,7 +60,7 @@
 - [ ] Chehra sheet se match: face shape, nose, eyes, brow, beard pattern, skin tone (Yudhiṣṭhira gaur 15.32.5; Bhīma dhoop-tapa sunehra — CE mein 15.32.6 'gaur' aur 1.139.14 'śyāma' dono; Arjuna–Kṛṣṇa–Draupadī saanwle — 15.32.7 / 6.102.57 / 1.155.42)
 - [ ] Umar sahi LOOK ki (BOY / YOUTH / PRINCE / EXILE / WAR / OLD)
 - [ ] Poshak, gehne, hathiyaar, dhvaj, shankh bible ke hisaab se
-- [ ] **Never list** follow hui: Kṛṣṇa ke paas mor-pankh nahi · Gāndhārī ki patti kabhi nahi hatti · Śakuni langdata nahi · shankh asli seashell · chariot ke pahiye spoked · Karṇa ka kavach P2C05 tak, uske baad kabhi nahi · Draupadī ke baal Sabhā ke baad khule · Aśvatthāman ki mani P3C07 tak, phir ghaav
+- [ ] **Never list** follow hui: Kṛṣṇa ke paas mor-pankh nahi · Gāndhārī ki patti kabhi nahi hatti · Śakuni langdata nahi · shankh asli seashell · chariot ke pahiye spoked · Karṇa ka kavach P2C05 tak, uske baad kabhi nahi · Draupadī ke baal Sabhā ke baad khule · Aśvatthāman ki maṇi P3C08 (Gaṅgā tat) tak, phir maathe par khula nishaan (CE sirf "pradāya maṇiṁ" kehta hai, 10.16.19)
 **QC-B (har video clip):** haath/ungliyan theek · aankhein sahi disha mein (Dhṛtarāṣṭra ki aankhein kabhi focus nahi) · left/right geography (180° rule) · rath kis taraf se aaya · shot ke andar chehra badla to reject
 **QC-C (audio):** VOX ID sahi · lip-sync · loudness · SIL cues par sach mein khaamoshi · Sanskrit uchchāraṇ
 **QC-D (kahani):** `[NOT CE]` wali koi cheez screen par nahi aayi (list: Fact-Check report §7 + har script ke NOT-CE notes)
@@ -118,8 +118,9 @@ MBH/
 | P3 | C04 | चक्रव्यूह | 26 | sir Vṛddhakṣatra ki god mein — raat ka yuddh shuru |
 | P3 | C05 | रात्रि और द्रोण | 23 | Karṇa senāpati |
 | P3 | C06 | सूर्यपुत्र | 25 | Kuntī jaanti hai kaunsa beta mara |
-| P3 | C07 | गदा और रात्रि | 20 | "Tīn hazaar varsh" — mani Yudhiṣṭhira ke maathe par |
-| P3 | C08 | शान्त | 30 | Vyāsa ki ūrdhvabāhu pukaar; raakh par safed shankh |
+| P3 | C07 | गदा | 21 | Aśvatthāmā senāpati — raat ke andhere mein uska siṁhanād; Duryodhana akela, khoon mein |
+| P3 | C08 | सौप्तिक | 22 | "Tīn hazaar varsh" — maṇi Yudhiṣṭhira ke maathe par |
+| P3 | C09 | शान्त | 30 | Vyāsa ki ūrdhvabāhu pukaar; raakh par safed shankh |
 
 ---
 ## 9. ENVIRONMENT & ISOLATION (aapki shart: "is project ko pichhle sessions se mix mat karna")
