@@ -4,7 +4,7 @@
 |---|---|---|---|---|
 | भाग १ — प्रतिज्ञा और सभा | 7 | 180 min 35 s | 1785 | 33,680 |
 | भाग २ — वन और शंख | 8 | 185 min 05 s | 1812 | 45,002 |
-| भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | 2 | 40 min 25 s | 409 | 11,543 |
+| भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | 3 | 58 min 40 s | 593 | 18,047 |
 
 ## P1C01 · शंखनाद — भाग १, अध्याय १ (0:00 – 24:00) — 21:05 · 212 clips (47 auto alt-takes)
 
@@ -304,6 +304,18 @@
 | P3C02S07 | EXT. KURUKṢETRA — DAY NINE — THE WHIP | 2:15 | LOC_KURU_PLAIN | KRS_C ARJ_H BHS_D | 6.102.48–70 (Arjuna's "soft" fighting 6.102.50; reins dropped 6.102.53; whip in hand 6.102.54; "Bhīṣma is slain!" 6.102.56; "come, come" 6.102.59–61; the tenth step 6.102.62–64; "people will call you a liar" 6.102.65–69; silent, angry, back on the chariot 6.102.70) | Is baar haath mein chakra bhi nahi — sirf ghodon ka chaabuk. |
 | P3C02S08 | INT. BHĪṢMA'S TENT — NIGHT NINE — "PITĀMAHA, AAPKO KAISE MAAREIN?" | 4:00 | LOC_KAURAVA_CAMP | BHS_D YUD_H ARJ_H BHM_H NAK_H SAH_H KRS_C | 6.103.50–101 (Kṛṣṇa's counsel 6.103.51; unarmed to his tent 6.103.53–54; "welcome" 6.103.55–56; the question 6.103.58–64; "strike me — I permit you" 6.103.65–67; whom he will not fight 6.103.70–74; Śikhaṇḍin in front 6.103.75–82; Arjuna's grief 6.103.84–89; Kṛṣṇa 6.103.90–96; Arjuna's resolve 6.103.97–100) | (chapter end) Yuddh ka sabse vinaashkaari shaant drishya — shatru apni maut ka raasta khud batata hai. |
 
+## P3C03 · शरशय्या — भाग ३, अध्याय ३ (≈40:25 – 58:40) — 18:15 · 184 clips (122 auto alt-takes)
+
+| Scene | Heading | Dur | LOC | Cast | CE | Hook |
+|---|---|---|---|---|---|---|
+| P3C03S01 | EXT. KURUKṢETRA — DAY TEN — ŚIKHAṆḌIN IN FRONT | 3:00 | LOC_KURU_PLAIN | BHS_D SKH_B ARJ_H KRS_C DUH_C X_RISHI | 6.114.28–62 (the spear cut 6.114.28–29; Bhīṣma's two reasons 6.114.30–33; the Vasus speak 6.114.34–35; wind, drums, flowers 6.114.36–37; heard only by Bhīṣma and Sañjaya 6.114.38; he does not attack Arjuna 6.114.40; Śikhaṇḍin in front 6.114.53; the refrain to Duḥśāsana 6.114.54–61) | Ek yoddha jo poori Pāṇḍava sena ko akele dhanush se maar sakta tha — dhanush neeche kar deta hai. |
+| P3C03S02 | EXT. KURUKṢETRA — SUNSET — THE FALL | 2:30 | LOC_KURU_PLAIN | BHS_E ARJ_H DUR_E | 6.114.80–98 (not a finger's breadth unpierced 6.114.80; falls head-east before sunset 6.114.81; "hā hā" in heaven 6.114.82–83; does not touch the earth 6.114.84; rain, the earth trembles 6.114.86; the sky-voice and "sthito 'smi" 6.114.87–89; Gaṅgā's swans 6.114.90–95; "I will hold my breath till the sun turns north" 6.114.96–98) | Pitamah girte hain — aur dharti tak nahi pahunchte. |
+| P3C03S03 | EXT. THE ARROW-BED — DUSK — THE PILLOW AND THE WATER | 3:00 | LOC_KURU_PLAIN | BHS_E ARJ_H DUR_E YUD_H X_KING X_SERVANT | 6.115.30–50 (the pillow); 6.116.9–26 (the water); 6.116.44–51 (to Duryodhana) | Raja makhmal ke takiye laate hain — pitamah muskurate hain: "veer ki shayya par yeh shobha nahi dete." |
+| P3C03S04 | EXT. THE ARROW-BED — NIGHT — KARṆA | 3:00 | LOC_KURU_PLAIN | KRN_D BHS_E | 6.117.2–34 (he comes, falls at the feet 6.117.2–5; the embrace 6.117.6–8; "Kaunteya, not Rādheya" 6.117.9; why the harsh words 6.117.10–14; "join your brothers" 6.117.18–20; Karṇa's answer 6.117.21–28; the permission 6.117.29–33) | Jise pitamah ne kabhi "ardharathi" kaha tha — usi ko ek baah se, pita ki tarah, gale lagaate hain. |
+| P3C03S05 | INT. KAURAVA CAMP — DAY ELEVEN — DROṆA'S VOW | 2:00 | LOC_KAURAVA_CAMP LOC_HIRANVATI_CAMP | DRO_D DUR_E KRN_E DUH_C YUD_H ARJ_H | 7.11.4–20 (the boon; "capture him alive"; the second dice game; Droṇa's condition); 7.12.7–12 (Arjuna's guard) | Duryodhana Yudhiṣṭhira ki maut nahi maangta — usse bura kuch maangta hai: phir se jua. |
+| P3C03S06 | EXT. KURUKṢETRA — DAY TWELVE — THE SAṀŚAPTAKA OATH | 1:45 | LOC_KURU_PLAIN | SSM_A X_SAMSHAPTAKA ARJ_H YUD_H | 7.16.17–39 (the brothers and their thousands 7.16.17–21; fire, kuśa-grass garments, ghee 7.16.22–27; the oath 7.16.28–36; the challenge to the south 7.16.37; "challenged, I do not turn back" 7.16.38–39) | Hazaaron yoddha aag mein havan kar ke apni maut ki shapath lete hain — sirf Arjuna ko Yudhiṣṭhira se door le jaane ke liye. |
+| P3C03S07 | EXT. KURUKṢETRA — DAY TWELVE — BHAGADATTA AND SUPRATĪKA — VAIJAYANTĪ | 3:00 | LOC_KURU_PLAIN | BGD_A CR_SUPRATIKA ARJ_H KRS_C | 7.28.14–44 (bow cut, seventy-two arrows 7.28.15; the goad charged with the Vaiṣṇava weapon 7.28.16; Kṛṣṇa takes it on his chest 7.28.17; Vaijayantī 7.28.18; Arjuna's protest 7.28.19–21; the four forms and the boon to Earth 7.28.22–35; Supratīka killed 7.28.37–39; Bhagadatta's heart 7.28.40–43) | (chapter end) Jo astra teenon lokon mein kisi ko nahi chhodta — Kṛṣṇa ki chhaati par phoolon ki maala ban jaata hai. |
+
 ## Audio totals (from 03_Audio_Bible.md + scripts)
 
 | Item | Count | Minutes |
@@ -314,4 +326,4 @@
 | THEME-FLOW | 17 | 46:00 |
 | ElevenLabs SFX defined (of which seamless loops) | 136 (45) | — |
 | Voices defined (VOX) | 129 | — |
-| Dialogue + narration lines | 888 | 90,225 characters for TTS/STS |
+| Dialogue + narration lines | 928 | 96,729 characters for TTS/STS |
