@@ -4,7 +4,7 @@
 |---|---|---|---|---|
 | भाग १ — प्रतिज्ञा और सभा | 7 | 180 min 35 s | 1785 | 33,680 |
 | भाग २ — वन और शंख | 8 | 185 min 05 s | 1812 | 45,002 |
-| भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | 5 | 103 min 55 s | 1053 | 29,486 |
+| भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | 6 | 125 min 20 s | 1274 | 35,505 |
 
 ## P1C01 · शंखनाद — भाग १, अध्याय १ (0:00 – 24:00) — 21:05 · 212 clips (47 auto alt-takes)
 
@@ -344,6 +344,20 @@
 | P3C05S07 | EXT. PĀṆḌAVA LINES — "SATYA KA KAVACH" | 1:45 | LOC_KURU_PLAIN | ARJ_H YUD_H KRS_C DHD_B | 7.167.31–40 (Arjuna to Yudhiṣṭhira: the hair seized; "you told a lie wearing the armour of truth"; "now protect Pārṣata, if you can") | Pāṇḍav shivir khud par hi toot padta hai. |
 | P3C05S08 | EXT. KURUKṢETRA — THE NĀRĀYAṆA WEAPON | 3:15 | LOC_KURU_PLAIN | ASW_B KRS_C ARJ_H BHM_H YUD_H | 7.170.15 (Drauṇi releases the Nārāyaṇa weapon); 7.170.37–61 (Kṛṣṇa: "lay down weapons, get down" 7.170.38–42; Bhīma refuses 7.170.44–51; he charges; the weapon grows 7.170.52–58; all get down; the fire falls on Bhīma 7.170.59–61); 7.171.1–20 (Arjuna's Vāruṇa weapon; Kṛṣṇa and Arjuna enter the fire, drag him down; the weapon dies; the sky clears) | (chapter end) Poori sena ne shastra daal diye — sirf ek ko zabardasti rath se utaarna pada. |
 
+## P3C06 · सूर्यपुत्र — भाग ३, अध्याय ६ (≈103:55 – 125:20) — 21:25 · 221 clips (154 auto alt-takes)
+
+| Scene | Heading | Dur | LOC | Cast | CE | Hook |
+|---|---|---|---|---|---|---|
+| P3C06S01 | INT. KAURAVA CAMP — NIGHT — "BRAHMĀ BHI SAARATHI BANE THE" | 2:00 | LOC_KAURAVA_CAMP | DUR_E KRN_E SHL_B ASW_B KRP_B | 8.6.34 (Karṇa accepts the command); 8.25.1–11 (Brahmā drove Rudra's chariot; Śalya's condition; Karṇa's plea; Śalya's self-praise) | Mahārathī ko saarathi chahiye — aur saarathi ki shart: "jo kahoon, sehna padega." |
+| P3C06S02 | EXT. THE RIDE OUT — DAY SEVENTEEN — THE CROW AND THE TWO CURSES | 3:00 | LOC_KURU_PLAIN LOC_TAPOVANA | KRN_E SHL_B PRM_A X_BRAHMIN CR_COW | 8.28.14–20, 8.28.55 (the crow fed on leftovers who challenged the swans; "so you, fed by the Dhārtarāṣṭras' leftovers"); 8.29.3–7 (the insect was Indra; "a sūta"; the curse); 8.29.31–36 (the wheel; the homa-cow's calf; gifts refused) | Saarathi ka zeher — aur Karṇa ka dheemi aawaaz mein apne do shaapon ka sach. |
+| P3C06S03 | INT. YUDHIṢṬHIRA'S TENT — THE BROTHERS' QUARREL | 3:30 | LOC_HIRANVATI_CAMP | YUD_H ARJ_H KRS_C | 8.48.10–15 (Yudhiṣṭhira: "you fled from Karṇa… give the bow to Keśava… better you had not been born"); 8.49.1, 8.49.8–12 (the sword; the secret vow); 8.49.64–70 (Kṛṣṇa: say "tvam" — that is his death); 8.49.85–92 (the harsh words; the sword turned on himself; "praise yourself"); 8.49.99–104 (the feet; Yudhiṣṭhira: "cut off my head, I go to the forest"); 8.50.1–4 (Kṛṣṇa: "dharma is hard to know") | Wo drishya jo koi serial nahi dikhata — Arjuna apne bade bhai par talwaar uthata hai. |
+| P3C06S04 | EXT. KURUKṢETRA — DAY SEVENTEEN — DUḤŚĀSANA — HORROR ELEVATION | 2:30 | LOC_KURU_PLAIN | BHM_H DUH_C KRS_C ARJ_H | 8.61.3–17 (the mace throws him ten bow-lengths 8.61.3–4; remembering 8.61.5; foot on the throat, chest cut, the warm blood 8.61.6; "sweeter than mother's milk" 8.61.7; men fall, eyes shut — "not a man!" 8.61.8–10; "say 'cow, cow' again" 8.61.11; the list of sorrows 8.61.12–14; "the second offering — Duryodhana" 8.61.15–16; he dances 8.61.17) | Sabha ki pratigya ka pehla hissa poora — aur log aankhein band kar ke cheekhte hain. |
+| P3C06S05 | EXT. KURUKṢETRA — THE FIELD CLEARS | 1:15 | LOC_KURU_PLAIN | KRN_E ARJ_H KRS_C SHL_B | 8.63.31–37 (gods, demons and all beings take sides: the starry sky with Karṇa, the earth — his mother — with Pārtha; rivers, mountains and trees with Arjuna; asuras and the birds of the air with Karṇa) | Do yoddha. Do senaayein peechhe hat-ti hain. Aasmaan aur dharti paksh chunte hain. |
+| P3C06S06 | EXT. KURUKṢETRA — KARṆA AND ARJUNA — THE SERPENT | 3:00 | LOC_KURU_PLAIN | KRN_E ARJ_H KRS_C SHL_B CR_ASHVASENA | 8.66.5–24 (the serpent-mouthed arrow kept for years 8.66.5–6; Śalya: "aim again" — "Karṇa never fits an arrow twice" 8.66.7–8; "you are dead, Phalguna!" 8.66.9; Kṛṣṇa presses the chariot into the earth, the horses kneel 8.66.10–11; the diadem taken 8.66.12–17; the white cloth 8.66.19; the serpent: "my mother" 8.66.20–23; cut down 8.66.24) | Ek baan jo sir ke liye tha — Kṛṣṇa ke pairon ne rath ko dharti mein dhansa diya. |
+| P3C06S07 | EXT. KURUKṢETRA — THE WHEEL — "TAB DHARMA KAHĀN GAYĀ THĀ?" | 3:00 | LOC_KURU_PLAIN | KRN_E ARJ_H KRS_C SHL_B | 8.66.56–64 (Kṛṣṇa: "strike!"; the earth swallows the wheel; tears of anger; "wait a moment… heroes do not strike one in distress"); 8.67.1–12 ("fortunately you remember dharma"; the four questions; fire from Arjuna's pores; brahmāstra; fire and Vāruṇa; Vāyavya; the elephant-rope banner) | Pahiya dharti mein. Ek yoddha jo kehta hai "dharma". Ek saarathi jo chaar baar poochhta hai "tab?" |
+| P3C06S08 | EXT. KURUKṢETRA — SUNSET — THE AÑJALIKA | 2:30 | LOC_KURU_PLAIN | ARJ_H KRN_E KRS_C | 8.67.17–28, 8.67.33 (the arrow; Arjuna's truth-vow 8.67.19–20; release 8.67.21–23; the head like the setting sun 8.67.24; the soul leaves "as a lord leaves a rich house" 8.67.25; the body falls 8.67.26; a radiance enters the sky 8.67.27; the Somakas dance 8.67.28; "cut by the añjalika" 8.67.33) | Sooraj ka beta — sooraj ke saath doobta hai. |
+| P3C06S09 | INT. HASTINAPURA — KUNTĪ | 0:40 | LOC_HASTINAPURA_CHAMBERS | KUN_D | CREATIVE (Kuntī's knowledge is shown, not stated; her public grief comes in 11.27) | (chapter end) Door se shankh — ek maa jaanti hai kaun-sa beta mara. Woh ro bhi nahi sakti. |
+
 ## Audio totals (from 03_Audio_Bible.md + scripts)
 
 | Item | Count | Minutes |
@@ -354,4 +368,4 @@
 | THEME-FLOW | 17 | 46:00 |
 | ElevenLabs SFX defined (of which seamless loops) | 136 (45) | — |
 | Voices defined (VOX) | 129 | — |
-| Dialogue + narration lines | 1005 | 108,168 characters for TTS/STS |
+| Dialogue + narration lines | 1044 | 114,187 characters for TTS/STS |
