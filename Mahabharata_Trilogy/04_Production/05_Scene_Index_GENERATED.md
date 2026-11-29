@@ -4,6 +4,7 @@
 |---|---|---|---|---|
 | भाग १ — प्रतिज्ञा और सभा | 7 | 180 min 35 s | 1785 | 33,680 |
 | भाग २ — वन और शंख | 8 | 185 min 05 s | 1812 | 45,002 |
+| भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | 1 | 19 min 25 s | 192 | 6,003 |
 
 ## P1C01 · शंखनाद — भाग १, अध्याय १ (0:00 – 24:00) — 21:05 · 212 clips (47 auto alt-takes)
 
@@ -276,6 +277,20 @@
 | P2C08S09 | EXT. KURUKṢETRA — PRE-DAWN, DAY ONE — THE CONCHES | 2:00 | LOC_KURU_PLAIN | BHS_D DUR_D KRS_C ARJ_H BHM_H YUD_H NAK_H SAH_H DHD_B SKH_A DRU_C SYK_A ABH_A | 6.23.12–19 | Part I ka cold open — ab chehron ke saath. |
 | P2C08S10 | EXT. BETWEEN THE ARMIES — GĀṆḌĪVA FALLS — PART II END | 2:30 | LOC_KURU_PLAIN | ARJ_H KRS_C BHS_D DRO_D KRP_B ASW_B DUR_D | 6.23.20–30, 6.23.46–47 | (Part II end) Gāṇḍīva haath se gir jaata hai. Kṛṣṇa mud kar dekhte hain. |
 
+## P3C01 · गीता — भाग ३, अध्याय १ (≈0:00 – 19:25) — 19:25 · 192 clips (128 auto alt-takes)
+
+| Scene | Heading | Dur | LOC | Cast | CE | Hook |
+|---|---|---|---|---|---|---|
+| P3C01S01 | INT. DHṚTARĀṢṬRA'S CHAMBER — NIGHT, DAY TEN — "BHĪṢMA GIR GAYE" | 1:45 | LOC_HASTINAPURA_CHAMBERS | DHR_C SNJ_B | 6.14.1–7; 6.15.1, 6.15.4 | Part III shuru hota hai ant se — pitamah gir chuke hain. |
+| P3C01S02 | FLASHBACK — THE SAME ROOM, WEEKS EARLIER — VYĀSA'S GIFT | 1:15 | LOC_HASTINAPURA_CHAMBERS | VYA_B DHR_C SNJ_B | 6.2.4–13 | Raja ne dekhne se inkaar kiya — isliye ek saarathi ko poori duniya dekhne ki aankh mili. |
+| P3C01S03 | TITLE | 0:25 | LOC_KURU_PLAIN |  | CREATIVE |  |
+| P3C01S04 | EXT. BETWEEN THE ARMIES — THE CHARIOT — "MAIN NAHI LADOONGA" | 2:30 | LOC_KURU_PLAIN | ARJ_H KRS_C | 6.23.32, 6.23.35, 6.23.47; 6.24.1–9 (Gītā 1.32–2.9) | Jahan Part II khatm hua tha — Gāṇḍīva rath ke farsh par. Aur Kṛṣṇa ka pehla vaakya thappad jaisa. |
+| P3C01S05 | EXT. THE CHARIOT — THE TEACHING | 3:30 | LOC_KURU_PLAIN | KRS_C ARJ_H BHS_D DRO_D | 6.24.11–12, 6.24.20, 6.24.22, 6.24.47; 6.26.7–8 (Gītā 2.11–12, 2.20, 2.22, 2.47; 4.7–8) | Do senaon ke beech, ek rath par — insaan ke itihaas ki sabse lambi baatcheet. |
+| P3C01S06 | EXT. THE CHARIOT — THE FORM OF TIME — ELEVATION #1 OF PART III | 3:00 | LOC_KURU_PLAIN | KRS_C ARJ_H BHS_D DRO_D KRN_D DUR_E | 6.33 (Gītā 11: "I wish to see" 11.3; divine eye 11.8; a thousand suns 11.12; the mouths 11.26–29; "kālo 'smi" 11.32; "nimittamātram" 11.33; "slain by me" 11.34; the plea 11.45–46; the gentle form 11.50–51) | Trilogy ki sabse badi chhavi — neela devta nahi, **Kaal**. |
+| P3C01S07 | EXT. THE CHARIOT — "NAṢṬO MOHAḤ" — GĀṆḌĪVA LIFTED | 1:30 | LOC_KURU_PLAIN | KRS_C ARJ_H | 6.40.66, 6.40.73, 6.40.78 (Gītā 18.66, 18.73, 18.78) | Moh nasht hua — aur Gāṇḍīva ki tankaar dono senaon par ludhakti hai. |
+| P3C01S08 | EXT. BETWEEN THE ARMIES — YUDHIṢṬHIRA'S BAREFOOT WALK | 3:30 | LOC_KURU_PLAIN | YUD_H ARJ_H BHM_H NAK_H SAH_H KRS_C BHS_D DRO_D SHL_B | 6.41 (armour off, on foot 6.41.7–8; the brothers 6.41.9–15; Kṛṣṇa explains 6.41.16–19; the jeers 6.41.20–25; Bhīṣma 6.41.33–38, 6.41.42–43; Droṇa 6.41.45–46, 51; Śalya 6.41.80–82) | Yuddh ke pehle kshan — raja kavach utaar kar, haath jode, akela shatru ki or chal padta hai. |
+| P3C01S09 | EXT. THE BATTLEFIELD — KṚṢṆA AND KARṆA; YUYUTSU CROSSES | 2:00 | LOC_KURU_PLAIN | KRS_C KRN_D YUD_H YUY_B DUR_E | 6.41.84–98 (Kṛṣṇa to Karṇa 6.41.84–86; Karṇa 6.41.87; "whoever chooses us" 6.41.89; Yuyutsu 6.41.90–95; armour on again, drums 6.41.96–98) | (chapter end) Ek Kaurav bhai dundubhi bajaata hua shatru-sena mein chala jaata hai. Yudhiṣṭhira phir kavach pehente hain — **yuddh shuru.** |
+
 ## Audio totals (from 03_Audio_Bible.md + scripts)
 
 | Item | Count | Minutes |
@@ -286,4 +301,4 @@
 | THEME-FLOW | 17 | 46:00 |
 | ElevenLabs SFX defined (of which seamless loops) | 136 (45) | — |
 | Voices defined (VOX) | 129 | — |
-| Dialogue + narration lines | 814 | 78,682 characters for TTS/STS |
+| Dialogue + narration lines | 858 | 84,685 characters for TTS/STS |
