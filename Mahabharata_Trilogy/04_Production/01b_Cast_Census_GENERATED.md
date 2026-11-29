@@ -7,8 +7,8 @@ Source: `01_Cast_and_Look_Bible.md` · generator: `tools/mbx.py census`
 |---|---|---|---|---|
 | Named characters / beings (on screen) | 85 | 70 | 77 | **144** |
 | …of which speaking (own voice ID) | 70 | 60 | 63 | **109** |
-| Looks (age + costume states) | 139 | 98 | 99 | **255** |
-| **Reference sheets to make** (group sheet = 1) | 132 | 90 | 93 | **239** |
+| Looks (age + costume states) | 139 | 98 | 100 | **256** |
+| **Reference sheets to make** (group sheet = 1) | 132 | 90 | 94 | **240** |
 | VFX design boards (no face sheet) | 1 | 2 | 0 | **2** |
 | Extras crowd-type sheets | 22 | 25 | 23 | **36** |
 | Creature / animal / emblem sheets | 19 | 12 | 21 | **33** |
@@ -16,7 +16,7 @@ Source: `01_Cast_and_Look_Bible.md` · generator: `tools/mbx.py census`
 | Tier T2 characters | 32 | 31 | 33 | **52** |
 | Tier T3 characters | 35 | 21 | 26 | **74** |
 
-**Grand total reference images (characters + extras + creatures): 308** (+ 2 VFX design boards).
+**Grand total reference images (characters + extras + creatures): 309** (+ 2 VFX design boards).
 
 ## 2. Production order — sheets that must exist BEFORE each part starts
 
@@ -24,7 +24,7 @@ Source: `01_Cast_and_Look_Bible.md` · generator: `tools/mbx.py census`
 |---|---|---|
 | भाग १ — प्रतिज्ञा और सभा | **132** | 0 |
 | भाग २ — वन और शंख | **60** | 30 |
-| भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | **47** | 46 |
+| भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | **48** | 46 |
 
 Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supporting (full sheet) · **T3** cameo (single sheet or group sheet).
 
@@ -195,7 +195,7 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T3 | `CH_STHUNAKARNA` | स्थूणाकर्ण (यक्ष) | `STK_A` | VOX_U27 |
 | T3 | `CH_SANATSUJATA` | सनत्सुजात | `SNT_A` | VOX_U28 |
 
-### भाग ३ — कुरुक्षेत्र और स्वर्गारोहण — 77 characters · 99 looks · 93 sheets
+### भाग ३ — कुरुक्षेत्र और स्वर्गारोहण — 77 characters · 100 looks · 94 sheets
 
 | Tier | CHAR | नाम | Looks in this part | Voice |
 |---|---|---|---|---|
@@ -203,7 +203,7 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T1 | `CH_KRISHNA` | कृष्ण वासुदेव | `KRS_B` · `KRS_C` · `KRS_D` | VOX_13 |
 | T1 | `CH_ARJUNA` | अर्जुन | `ARJ_H` · `ARJ_I` · `ARJ_J` | VOX_07 |
 | T1 | `CH_KARNA` | कर्ण (वसुषेण, वैकर्तन) | `KRN_D` · `KRN_E` | VOX_09 |
-| T1 | `CH_DRAUPADI` | द्रौपदी (कृष्णा, याज्ञसेनी) | `DRP_G` · `DRP_H` | VOX_12 |
+| T1 | `CH_DRAUPADI` | द्रौपदी (कृष्णा, याज्ञसेनी) | `DRP_G` · `DRP_H` · `DRP_I` | VOX_12 |
 | T1 | `CH_YUDHISHTHIRA` | युधिष्ठिर | `YUD_G` · `YUD_H` · `YUD_I` | VOX_05 |
 | T1 | `CH_BHIMA` | भीम (वृकोदर) | `BHM_G` · `BHM_H` · `BHM_I` | VOX_06 |
 | T1 | `CH_NAKULA` | नकुल | `NAK_G` · `NAK_H` · `NAK_I` | VOX_08N |
@@ -429,7 +429,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 ```
 </details>
 
-<details><summary><b>CH_DRAUPADI</b> — द्रौपदी (कृष्णा, याज्ञसेनी) (T1, 8 looks)</summary>
+<details><summary><b>CH_DRAUPADI</b> — द्रौपदी (कृष्णा, याज्ञसेनी) (T1, 9 looks)</summary>
 
 **DRP_A · Yājñasenī (fire-born, bride) · age ~18 · P1**
 ```text
@@ -469,6 +469,11 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 **DRP_H · Mahāprasthāna · age ~83 · P3**
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: dark-skinned woman with a blue-lotus hue (śyāmā), very large long eyes shaped like lotus petals, strong dark brows, full lips, high forehead, extremely long black curling hair reaching the knees; white hair still long, bark-cloth garments, frail but upright. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; fair skin, straight hair, sindoor, modern sari drape.
+```
+**DRP_I · Śrī (svarga) · age ageless · P3**
+```text
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: dark-skinned woman with a blue-lotus hue (śyāmā), very large long eyes shaped like lotus petals, strong dark brows, full lips, high forehead, extremely long black curling hair reaching the knees; young again and ageless, garlands of lotus and blue water-lily, a radiance made only of sunlight on skin and silk (18.4.7, 18.4.9). layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; fair skin, straight hair, sindoor, modern sari drape.
 ```
 </details>

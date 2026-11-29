@@ -198,6 +198,7 @@
 | DRP_F | CH_DRAUPADI | Udyoga | 48–49 | P2 | full | P2C06–P2C08 | royal again: dark-blue silk with a gold border, gold ornaments, but her long hair held loose; she holds a lock of it in her left hand |
 | DRP_G | CH_DRAUPADI | Putrahīnā (mourning) | ~50 | P3 | full | P3C08–P3C09 | white mourning cotton, hair loose and dusted with ash, hollow eyes, no ornaments |
 | DRP_H | CH_DRAUPADI | Mahāprasthāna | ~83 | P3 | full | P3C09 | white hair still long, bark-cloth garments, frail but upright |
+| DRP_I | CH_DRAUPADI | Śrī (svarga) | ageless | P3 | single | P3C10 | young again and ageless, garlands of lotus and blue water-lily, a radiance made only of sunlight on skin and silk (18.4.7, 18.4.9) |
 | YUD_A | CH_YUDHISHTHIRA | Bālaka | ~14 | P1 | full | P1C02–P1C03 | serious golden-fair boy, hair in a knot, white cotton |
 | YUD_B | CH_YUDHISHTHIRA | Yuvā | 18–21 | P1 | full | P1C03–P1C04 | first beard, hair tied with a white band, white cotton with a thin gold border, spear |
 | YUD_C | CH_YUDHISHTHIRA | Vipra disguise | ~22 | P1 | full | P1C04–P1C05 | short beard, brahmin's hair-knot, black deerskin upper wrap, white lower cloth, sacred thread, ash marks |
