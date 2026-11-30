@@ -26,6 +26,10 @@
   * Wahan ke Claude se zip / MD manga hai.
   * Aate hi `kathadeep_bridge/` mein milaana hai: kaunse characters bane, teaser mein kya bacha.
 
+## Look v2 — Indian (Captain: v1 "Roman" lag raha tha)
+* `jobs/TEASER60/_build/look_india.py`: har pātra / jagah / vastu Indian vocabulary mein (dhoti, uttarīya, mukuṭa, kuṇḍala, keyūra, kavaca, sabhā-maṇḍapa); Roman / Greek naam se mana. Draupadī glamorous (crimson-gold silk, temple jewellery). Chehre Kathadeep ke locked.
+* Shot board v2 usi link par; purane portraits / frames na lein — 0 se. Film bible (`04_Production`) abhi nahi badla — Captain OK ke baad.
+
 ## Teaser build (Claude) — `kathadeep_bridge/jobs/TEASER60/BUILD_STATUS.md`
 * Tool `jobs/TEASER60/_build/teaser.py`: fetch → sts → build. v01 animatic bana: 60.00 s, −14 LUFS, abhi slates + temp TTS.
 * v2 takes mein English tag bola gaya hai; cut mein hata diya, `el_generate vo` theek kiya.
