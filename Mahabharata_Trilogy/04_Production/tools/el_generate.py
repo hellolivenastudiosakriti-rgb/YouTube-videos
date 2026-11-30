@@ -46,10 +46,36 @@ def load_cast():
     cast = {r['VOX']: r for r in csv.DictReader(open(os.path.join(ROOT, 'Audio', 'VOICE_CASTING_LIBRARY.csv'), encoding='utf-8'))}
     loc = os.path.join(ROOT, 'Audio', 'voice_ids.local.csv')
     if not os.path.exists(loc):
-        raise SystemExit('Audio/voice_ids.local.csv missing - put VOX,VOICE_ID rows there (private, not in git)')
+        return cast_from_history(cast)
     for r in csv.DictReader(open(loc, encoding='utf-8')):
         if r['VOX'] in cast:
             cast[r['VOX']]['VOICE_ID'] = r['VOICE_ID']
+    return cast
+
+
+def cast_from_history(cast):
+    """No local ID file (fresh machine): take each VOX's voice from the ElevenLabs history item its ledger row
+    points to - the voice that line was actually generated with. Held in memory only, never written to disk."""
+    seen = {}
+    for r in csv.DictReader(open(os.path.join(ROOT, 'Audio', 'ledgers', 'TRL01_vo_ledger.csv'), encoding='utf-8')):
+        vox, hid = r['ASSET'].split()[0], r['HISTORY_ITEM_ID']
+        if vox in cast and hid and '_layer' not in r['FILE'] and 'amix' not in r['TOOL']:
+            seen.setdefault(vox, hid)
+        elif vox in cast and hid and '_layer' in r['FILE']:
+            seen.setdefault(vox + '#layers', []).append(hid)
+    for vox, c in cast.items():
+        hids = seen.get(vox + '#layers') or ([seen[vox]] if vox in seen else [])
+        vids = []
+        for hid in hids:
+            h = json.loads(call(f'/v1/history/{hid}')[0])
+            vid = h.get('voice_id') or ((h.get('dialogue') or [{}])[0].get('voice_id'))
+            if vid:
+                vids.append(vid)
+        if vids:
+            c['VOICE_ID'] = '+'.join(vids)
+    missing = [v for v, c in cast.items() if not c.get('VOICE_ID')]
+    if missing:
+        print('no voice for (no ledger history):', ' '.join(missing), file=sys.stderr)
     return cast
 
 
@@ -90,7 +116,8 @@ def cmd_vo(out, model, lines_csv):
         if not c:
             print('no casting for', ln['VOX'], k)
             continue
-        text = (ln['TAGS'] + ' ' + ln['TEXT']).strip()
+        # [audio tags] work only on v3 / v4; Multilingual v2 reads them aloud ("Whispers slowly..."), so drop them there
+        text = (ln['TAGS'] + ' ' + ln['TEXT']).strip() if re.match(r'eleven_v[34]', model) else ln['TEXT'].strip()
         ids = c['VOICE_ID'].split('+')
         layers = []
         for i, vid in enumerate(ids):

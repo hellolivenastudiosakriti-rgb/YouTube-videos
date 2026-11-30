@@ -26,6 +26,12 @@
   * Wahan ke Claude se zip / MD manga hai.
   * Aate hi `kathadeep_bridge/` mein milaana hai: kaunse characters bane, teaser mein kya bacha.
 
+## Teaser build (Claude) — `kathadeep_bridge/jobs/TEASER60/BUILD_STATUS.md`
+* Tool `jobs/TEASER60/_build/teaser.py`: fetch → sts → build. v01 animatic bana: 60.00 s, −14 LUFS, abhi slates + temp TTS.
+* v2 takes mein English tag bola gaya hai; cut mein hata diya, `el_generate vo` theek kiya.
+* ⚠ 6 lines shot se lambi hain (table BUILD_STATUS mein). Timing Captain tay karein.
+* Chahiye: clips (`T06.mp4`…), SFX zip, `M01_teaser.wav`.
+
 ## Agla kaam
 * Captain: teaser ki character list Kathadeep se milaana; portraits / plates / frames banana; 5 Dec ke baad Vids clips.
 * Claude: clips aate hi STS (`tools/el_generate.py sts`), speech-to-text jaanch, SFX / music mix, 60 s build, review page.
