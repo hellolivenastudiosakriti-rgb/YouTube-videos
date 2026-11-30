@@ -1,4 +1,4 @@
-# P1C05 · अग्निकन्या — भाग १, अध्याय ५ (≈98:00 – 125:00)
+# P1C05 · अग्निकन्या — भाग १, अध्याय ५ (≈94:40 – 126:25)
 **Logline:** "Mare hue" Pāṇḍav jungle mein rākṣasoṁ se ladte hain, ek nagari ko bachate hain, aur ek kahani sunte hain — aag se janmi ek kanya ki. Phir woh kanya unki ho jaati hai — paanchon ki. Indraprastha banta hai, ek niyam banta hai, aur Arjuna barah saal ke liye nikalta hai… Subhadrā ko lekar lautne ke liye.
 **Chapter hook (end):** Yamunā ke kinare aag jaisa ek brāhmaṇ — *"mujhe bhojan do."*
 

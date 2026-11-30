@@ -1,4 +1,4 @@
-# P2C01 · किर्मीर — भाग २, अध्याय १ (0:00 – ≈20:00)
+# P2C01 · किर्मीर — भाग २, अध्याय १ (≈0:00 – 17:30)
 **Logline:** Van ki pehli raat ek rākṣas raasta rokta hai. Sūrya bhojan ka vardaan deta hai. Hastinapura mein Vidura nikaala jaata hai aur Duryodhana apni jaangh par haath maar kar ek aur shaap kama leta hai. Aur van mein Kṛṣṇa aate hain — Draupadī ke aansuon ke saamne ek vachan dene.
 **Chapter hook (end):** Dvaitavana ki shaam — Draupadī Yudhiṣṭhira ki or mudti hai: *"tumhe krodh kyon nahi aata?"*
 

@@ -1,4 +1,4 @@
-# P1C02 · टूटता वंश — भाग १, अध्याय २ (≈24:00 – 47:00)
+# P1C02 · टूटता वंश — भाग १, अध्याय २ (≈21:05 – 47:00)
 **Logline:** Pratigya ne sinhasan bachaya, par vansh ek-ek karke toot-ta hai — ek bhai gandharva se marta hai, doosra rog se; ek rani nadi ke hawale karti hai apna pehla beta; ek rani patthar jaisa garbh tod deti hai; aur jis raja ko shaap mila tha, woh vasant mein mar jaata hai.
 **Chapter hook (end):** Satyavatī van ki or chali jaati hai — aur mahal ki chhat se ek baalak, Duryodhana, paanch naye aaye ladkon ko ghoorta hai.
 

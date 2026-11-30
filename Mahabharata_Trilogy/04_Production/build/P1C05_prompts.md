@@ -1,4 +1,4 @@
-# P1C05 · अग्निकन्या — भाग १, अध्याय ५ (≈98:00 – 125:00) — COMPILED CLIP PROMPTS (auto-generated)
+# P1C05 · अग्निकन्या — भाग १, अध्याय ५ (≈94:40 – 126:25) — COMPILED CLIP PROMPTS (auto-generated)
 
 Paste each block into Google Flow. Attach the listed reference sheets as Ingredients. Line text is for lip-shape only; final voice = ElevenLabs (see _vo.csv).
 

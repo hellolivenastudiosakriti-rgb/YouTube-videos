@@ -1,4 +1,4 @@
-# P1C01 · शंखनाद — भाग १, अध्याय १ (0:00 – 24:00)
+# P1C01 · शंखनाद — भाग १, अध्याय १ (≈0:00 – 21:05)
 **Logline:** Yuddh ke pehle shankh se shuru karke hum 140 saal peeche jaate hain — ek nadi jo apne bachche doobati hai, ek beta jo nadi rok deta hai, aur ek pratigya jo poore vansh ka bhagya likh deti hai.
 **Chapter hook (end):** Śaṁtanu ka vardan — *"pratigya ne sinhasan bacha liya… par vansh?"*
 **Format:** `## SCENE · heading · ⏱ m:ss` → meta → shot table (`SEC` `8×3` = teen 8-sec takes) → dialogue lines (`L01 · LOOK · VOX · [tags] text {CE ref}`). Compile: `python3 tools/mbx.py compile`.

@@ -1,4 +1,4 @@
-# P2C04 · अजगर, गंधर्व, जयद्रथ — भाग २, अध्याय ४ (≈68:00 – 94:00) — COMPILED CLIP PROMPTS (auto-generated)
+# P2C04 · अजगर, गंधर्व, जयद्रथ — भाग २, अध्याय ४ (≈56:15 – 81:50) — COMPILED CLIP PROMPTS (auto-generated)
 
 Paste each block into Google Flow. Attach the listed reference sheets as Ingredients. Line text is for lip-shape only; final voice = ElevenLabs (see _vo.csv).
 

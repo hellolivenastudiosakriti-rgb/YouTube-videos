@@ -1,4 +1,4 @@
-# P1C07 · द्यूत — भाग १, अध्याय ७ (≈151:00 – 172:00) · PART I CLIMAX
+# P1C07 · द्यूत — भाग १, अध्याय ७ (≈151:50 – 180:35) · PART I CLIMAX
 **Logline:** Ek khel jismein rajya, bhai, apna aap — aur ek patni — haare jaate hain. Ek prashn jiska jawab koi nahi deta. Ek vastra jo khatm nahi hota. Aur chaar pratigyaein jo agle do filmon ka itihaas likhengi.
 **Chapter hook (end):** Khaali sabhā, ek deepak bujhta hai — teraah saal door se ek shankh.
 **Dice design:** Sabhā Parva mein paason ka padārth nahi diya gaya. Trilogy default = **gahre vibhītaka beej** (Vedic paramparā); vikalp = sone-vaiḍūrya jaise (cf. 4.6.1). *(Captain ka final faisla pending.)*

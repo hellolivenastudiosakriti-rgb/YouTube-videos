@@ -1,4 +1,4 @@
-# P1C02 · टूटता वंश — भाग १, अध्याय २ (≈24:00 – 47:00) — COMPILED CLIP PROMPTS (auto-generated)
+# P1C02 · टूटता वंश — भाग १, अध्याय २ (≈21:05 – 47:00) — COMPILED CLIP PROMPTS (auto-generated)
 
 Paste each block into Google Flow. Attach the listed reference sheets as Ingredients. Line text is for lip-shape only; final voice = ElevenLabs (see _vo.csv).
 

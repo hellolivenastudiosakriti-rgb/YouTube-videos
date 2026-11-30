@@ -1,4 +1,4 @@
-# P1C01 · शंखनाद — भाग १, अध्याय १ (0:00 – 24:00) — COMPILED CLIP PROMPTS (auto-generated)
+# P1C01 · शंखनाद — भाग १, अध्याय १ (≈0:00 – 21:05) — COMPILED CLIP PROMPTS (auto-generated)
 
 Paste each block into Google Flow. Attach the listed reference sheets as Ingredients. Line text is for lip-shape only; final voice = ElevenLabs (see _vo.csv).
 

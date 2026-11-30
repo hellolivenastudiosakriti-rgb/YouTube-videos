@@ -1,4 +1,4 @@
-# P2C05 · कवच और यक्ष — भाग २, अध्याय ५ (≈94:00 – 112:00)
+# P2C05 · कवच और यक्ष — भाग २, अध्याय ५ (≈81:50 – 99:20)
 **Logline:** Sūrya apne bete ko sapne mein chetaata hai — par Karṇa ka vachan devtaon se bada hai; woh muskurate hue apna jīvit kavach kaat deta hai. Van ke ant mein ek shaant jheel chaar bhaiyon ki jaan le leti hai — aur paanchva ek-ek prashn ka uttar deta hai.
 **Chapter hook (end):** Virāṭa ke mahal mein — Kīcaka ki nazar Sairandhrī par padti hai.
 > **CE correction (v1 screenplay):** "kim āścaryam? ahany ahani bhūtāni…" aur "mahājano yena gataḥ sa panthāḥ" **CE mein nahi hain** — yeh Āraṇyaka Appendix I No. 32 (03_032_0059–0068) hai. Yahan sirf CE 3.297 ke prashn.

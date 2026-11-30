@@ -95,33 +95,33 @@ MBH/
 
 ---
 ## 8. CHAPTER DIVISION (YouTube episodes = chapters; teeno films inhi se joD kar)
-| Part | Chapter | Title | ≈ min | End hook (cliffhanger) |
+| Part | Chapter | Title | Runtime (from scripts) | End hook (cliffhanger) |
 |---|---|---|---|---|
-| P1 | C01 | शंखनाद | 24 | Śaṁtanu ka vardan — "pratigya ne rajya bachaya… par vansh?" |
-| P1 | C02 | टूटता वंश | 23 | Satyavatī van mein; mahal ki chhat se baalak Duryodhana Pāṇḍavon ko dekhta hai |
-| P1 | C03 | विष और अंगूठा | 22 | Rangabhūmi mein Karṇa ka pravesh — "Pārtha!" → black |
-| P1 | C04 | रंगभूमि और लाक्षागृह | 28 | Hastinapura shok mein; Vidura ki aankh; jungle mein do laal aankhein khulti hain |
-| P1 | C05 | अग्निकन्या | 27 | Yamunā tat par aag jaisa brāhmaṇ: "mujhe bhojan do… yah Khāṇḍava" |
-| P1 | C06 | खांडव और मय-सभा | 26 | "Sabhā mein lalkāra gaya to main kabhi peechhe nahi hat-ta" + bheri |
-| P1 | C07 | द्यूत | 22 | khaali sabhā, deepak bujhta hai, door ek shankh |
-| P2 | C01 | किर्मीर | 22 | Kṛṣṇa ka vachan — aur Draupadī ka sawaal: "tumhe krodh kyon nahi aata?" |
-| P2 | C02 | क्रोध और तप | 24 | Pāśupata — aasmaan se Mātali ka rath utarta hai |
-| P2 | C03 | अमरावती और हनुमान | 26 | "Main Arjuna ki dhvaja par baithunga…" |
-| P2 | C04 | अजगर, गंधर्व, जयद्रथ | 28 | Śiva: "ek din — Arjuna ko chhod kar — sab ko rok sakoge" |
-| P2 | C05 | कवच और यक्ष | 18 | Virāṭa ke mahal mein Kīcaka ki nazar Sairandhrī par |
-| P2 | C06 | कीचक और बृहन्नला | 25 | Virāṭa ke sinhasanon par paanch purush — pehchaan |
-| P2 | C07 | शांतिदूत | 24 | Viśvarūpa — andha raja sab sunta hai, dekhta kuch nahi |
-| P2 | C08 | कर्ण | 25 | Gāṇḍīva haath se girta hai — THUD |
-| P3 | C01 | गीता | 22 | "Naṣṭo mohaḥ" — pehla tīr |
-| P3 | C02 | नौ दिन | 20 | "Śikhaṇḍī ko aage karo" |
-| P3 | C03 | शरशय्या | 24 | Droṇa chakravyūha bichhata hai |
-| P3 | C04 | चक्रव्यूह | 26 | sir Vṛddhakṣatra ki god mein — raat ka yuddh shuru |
-| P3 | C05 | रात्रि और द्रोण | 23 | Karṇa senāpati |
-| P3 | C06 | सूर्यपुत्र | 25 | Kuntī jaanti hai kaunsa beta mara |
-| P3 | C07 | गदा | 21 | Aśvatthāmā senāpati — raat ke andhere mein uska siṁhanād; Duryodhana akela, khoon mein |
-| P3 | C08 | सौप्तिक | 22 | "Tīn hazaar varsh" — maṇi Yudhiṣṭhira ke maathe par |
-| P3 | C09 | शान्त | 23 | Yudhiṣṭhira ke mahāyajña par aadha-sone ka nevla: "yeh ek mutthi sattu ke barabar bhi nahi" |
-| P3 | C10 | स्वर्गारोहण | 30 | Vyāsa ki ūrdhvabāhu pukaar — "koi nahi sunta" — aur sarpasattra ki aag bujhti hai |
+| P1 | C01 | शंखनाद | 21:05 | Śaṁtanu ka vardan — "pratigya ne rajya bachaya… par vansh?" |
+| P1 | C02 | टूटता वंश | 25:55 | Satyavatī van mein; mahal ki chhat se baalak Duryodhana Pāṇḍavon ko dekhta hai |
+| P1 | C03 | विष और अंगूठा | 23:35 | Rangabhūmi mein Karṇa ka pravesh — "Pārtha!" → black |
+| P1 | C04 | रंगभूमि और लाक्षागृह | 24:05 | Hastinapura shok mein; Vidura ki aankh; jungle mein do laal aankhein khulti hain |
+| P1 | C05 | अग्निकन्या | 31:45 | Yamunā tat par aag jaisa brāhmaṇ: "mujhe bhojan do… yah Khāṇḍava" |
+| P1 | C06 | खांडव और मय-सभा | 25:25 | "Sabhā mein lalkāra gaya to main kabhi peechhe nahi hat-ta" + bheri |
+| P1 | C07 | द्यूत | 28:45 | khaali sabhā, deepak bujhta hai, door ek shankh |
+| P2 | C01 | किर्मीर | 17:30 | Kṛṣṇa ka vachan — aur Draupadī ka sawaal: "tumhe krodh kyon nahi aata?" |
+| P2 | C02 | क्रोध और तप | 18:45 | Pāśupata — aasmaan se Mātali ka rath utarta hai |
+| P2 | C03 | अमरावती और हनुमान | 20:00 | "Main Arjuna ki dhvaja par baithunga…" |
+| P2 | C04 | अजगर, गंधर्व, जयद्रथ | 25:35 | Śiva ka vardaan: "Arjuna ko chhod kar, sab Pāṇḍavon ko yuddh mein rok sakoge" (3.256.25–29 — "ek din" CE mein yahan nahi) |
+| P2 | C05 | कवच और यक्ष | 17:30 | Virāṭa ke mahal mein Kīcaka ki nazar Sairandhrī par |
+| P2 | C06 | कीचक और बृहन्नला | 30:45 | Virāṭa ke sinhasanon par paanch purush — pehchaan |
+| P2 | C07 | शांतिदूत | 30:45 | Viśvarūpa — andha raja sab sunta hai, dekhta kuch nahi |
+| P2 | C08 | कर्ण | 24:15 | Gāṇḍīva haath se girta hai — THUD |
+| P3 | C01 | गीता | 19:25 | "Naṣṭo mohaḥ" — pehla tīr |
+| P3 | C02 | नौ दिन | 21:00 | "Śikhaṇḍī ko aage karo" |
+| P3 | C03 | शरशय्या | 18:15 | Droṇa chakravyūha bichhata hai |
+| P3 | C04 | चक्रव्यूह | 24:15 | sir Vṛddhakṣatra ki god mein — raat ka yuddh shuru |
+| P3 | C05 | रात्रि और द्रोण | 21:00 | Karṇa senāpati |
+| P3 | C06 | सूर्यपुत्र | 21:25 | Kuntī jaanti hai kaunsa beta mara |
+| P3 | C07 | गदा | 28:30 | Aśvatthāmā senāpati — raat ke andhere mein uska siṁhanād; Duryodhana akela, khoon mein |
+| P3 | C08 | सौप्तिक | 29:15 | "Tīn hazaar varsh" — maṇi Yudhiṣṭhira ke maathe par |
+| P3 | C09 | शान्त | 22:45 | Yudhiṣṭhira ke mahāyajña par aadha-sone ka nevla: "yeh ek mutthi sattu ke barabar bhi nahi" |
+| P3 | C10 | स्वर्गारोहण | 32:15 | Vyāsa ki ūrdhvabāhu pukaar — "koi nahi sunta" — aur sarpasattra ki aag bujhti hai |
 
 ---
 ## 9. ENVIRONMENT & ISOLATION (aapki shart: "is project ko pichhle sessions se mix mat karna")

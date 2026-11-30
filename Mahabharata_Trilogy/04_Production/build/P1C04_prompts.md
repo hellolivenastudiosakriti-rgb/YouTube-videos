@@ -1,4 +1,4 @@
-# P1C04 · रंगभूमि और लाक्षागृह — भाग १, अध्याय ४ (≈70:00 – 98:00) — COMPILED CLIP PROMPTS (auto-generated)
+# P1C04 · रंगभूमि और लाक्षागृह — भाग १, अध्याय ४ (≈70:35 – 94:40) — COMPILED CLIP PROMPTS (auto-generated)
 
 Paste each block into Google Flow. Attach the listed reference sheets as Ingredients. Line text is for lip-shape only; final voice = ElevenLabs (see _vo.csv).
 

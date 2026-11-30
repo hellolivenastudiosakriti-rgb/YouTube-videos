@@ -1,4 +1,4 @@
-# P2C01 · किर्मीर — भाग २, अध्याय १ (0:00 – ≈20:00) — COMPILED CLIP PROMPTS (auto-generated)
+# P2C01 · किर्मीर — भाग २, अध्याय १ (≈0:00 – 17:30) — COMPILED CLIP PROMPTS (auto-generated)
 
 Paste each block into Google Flow. Attach the listed reference sheets as Ingredients. Line text is for lip-shape only; final voice = ElevenLabs (see _vo.csv).
 

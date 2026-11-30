@@ -1,4 +1,4 @@
-# P1C03 · विष और अंगूठा — भाग १, अध्याय ३ (≈47:00 – 70:00)
+# P1C03 · विष और अंगूठा — भाग १, अध्याय ३ (≈47:00 – 70:35)
 **Logline:** Bachpan ka khel zeher ban jaata hai; ek garib brāhmaṇ guru banta hai aur ek vachan maangta hai; ek van-baalak apna angootha de deta hai; aur jis din raajkumaar apni vidya dikhate hain, usi din darwaze se ek ajnabi andar aata hai.
 **Chapter hook (end):** Rangabhūmi mein Karṇa ki pehli awaaz — *"Pārtha!"* — black.
 

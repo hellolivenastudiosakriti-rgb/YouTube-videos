@@ -6,7 +6,7 @@
 | भाग २ — वन और शंख | 8 | 185 min 05 s | 1812 | 45,002 |
 | भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | 10 | 238 min 05 s | 2417 | 97,866 |
 
-## P1C01 · शंखनाद — भाग १, अध्याय १ (0:00 – 24:00) — 21:05 · 212 clips (47 auto alt-takes)
+## P1C01 · शंखनाद — भाग १, अध्याय १ (≈0:00 – 21:05) — 21:05 · 212 clips (47 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -24,7 +24,7 @@
 | P1C01S12 | EXT. DĀŚA'S ASSEMBLY — TWILIGHT — THE VOW | 4:00 | LOC_DASA_SETTLEMENT | BHS_A DAS_A SVT_A X_KING X_FISHERFOLK | 1.94.67–92 (Satyavatī present 1.94.91; vow before kings 1.94.77, 86) | Woh kya chhodne ko taiyaar hai jo koi aur kabhi na chhode? |
 | P1C01S13 | INT. HASTINAPURA COURT — NIGHT — THE BOON | 1:30 | LOC_HASTINAPURA_COURT | SHN_B BHS_A SVT_A X_KING X_COURTIER | 1.94.92–94 | (chapter end) Yeh vardan use teer ki shayya par 58 raatein zinda rakhega. — "pratigya ne sinhasan bacha liya… par vansh?" |
 
-## P1C02 · टूटता वंश — भाग १, अध्याय २ (≈24:00 – 47:00) — 25:55 · 252 clips (118 auto alt-takes)
+## P1C02 · टूटता वंश — भाग १, अध्याय २ (≈21:05 – 47:00) — 25:55 · 252 clips (118 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -48,7 +48,7 @@
 | P1C02S18 | EXT. RIVER STEPS — SATYAVATĪ LEAVES | 1:30 | LOC_GANGA_HASTINAPURA | VYA_B SVT_C AMK_A AML_A | 1.119.5–12 | Jisne yeh sab shuru kiya, woh ant dekhne se pehle chali jaati hai. |
 | P1C02S19 | EXT. HASTINAPURA PALACE ROOF — DUSK (CHAPTER HOOK) | 0:30 | LOC_HASTINAPURA_CITY | DUR_A YUD_A BHM_A ARJ_A NAK_A SAH_A | CREATIVE (sets up 1.119.14–27) | (chapter end) Ek baalak ki aankhon mein pehli baar nafrat. |
 
-## P1C03 · विष और अंगूठा — भाग १, अध्याय ३ (≈47:00 – 70:00) — 23:35 · 236 clips (134 auto alt-takes)
+## P1C03 · विष और अंगूठा — भाग १, अध्याय ३ (≈47:00 – 70:35) — 23:35 · 236 clips (134 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -68,7 +68,7 @@
 | P1C03S14 | EXT. TOURNAMENT ARENA — AFTERNOON — THE DISPLAY | 2:45 | LOC_RANGABHUMI | DHR_B GAN_B BHS_C KRP_A VID_B KUN_C DRO_C ASW_A BHM_B DUR_B ARJ_B YUD_B NAK_B SAH_B X_CITIZEN X_MUSICIAN | 1.124–1.125 (mace display stopped by Aśvatthāman 1.125.3–5; Droṇa's introduction 1.125.7; golden armour 1.125.9; iron boar and cow-horn 1.125.23–24) | Ek khel jo asli yudh banne wala tha. |
 | P1C03S15 | EXT. ARENA — THE ENTRY | 1:30 | LOC_RANGABHUMI | KRN_B DRO_C KRP_A ARJ_B DUR_B KUN_C X_CITIZEN | 1.126.1–9 | (chapter end) Bheed khud raasta deti hai. Ek parvat chal kar aata hai. Aur ek bhai apne anjaan bhai ko lalkaarta hai. |
 
-## P1C04 · रंगभूमि और लाक्षागृह — भाग १, अध्याय ४ (≈70:00 – 98:00) — 24:05 · 236 clips (137 auto alt-takes)
+## P1C04 · रंगभूमि और लाक्षागृह — भाग १, अध्याय ४ (≈70:35 – 94:40) — 24:05 · 236 clips (137 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -89,7 +89,7 @@
 | P1C04S15 | EXT. FOREST BEYOND THE MOAT — NIGHT — ELEVATION #4 "THE RUN" | 1:15 | LOC_FOREST_NIGHT | BHM_B KUN_C YUD_B ARJ_B NAK_B SAH_B | 1.136.15–19 |  |
 | P1C04S16 | EXT. FOREST CLEARING / INT. HASTINAPURA — DAWN | 1:30 | LOC_FOREST_NIGHT LOC_HASTINAPURA_COURT | YUD_B BHM_B KUN_C DHR_B VID_B DUR_C X_COURTIER | 1.137.1–2, 15–18 | (chapter end) Shahar sach maan leta hai. Vidura nahi. Aur jungle mein koi jaag raha hai. |
 
-## P1C05 · अग्निकन्या — भाग १, अध्याय ५ (≈98:00 – 125:00) — 31:45 · 306 clips (184 auto alt-takes)
+## P1C05 · अग्निकन्या — भाग १, अध्याय ५ (≈94:40 – 126:25) — 31:45 · 306 clips (184 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -113,7 +113,7 @@
 | P1C05S18 | INT. SUDHARMĀ HALL, DVĀRAKĀ — BALARĀMA'S FURY | 1:45 | LOC_DVARAKA_SUDHARMA | BAL_A KRS_A X_YADAVA | 1.212.9–31; 1.213.1–10 | Ek bhai jo poori prithvi Kauravon se khaali karna chahta hai — aur doosra jo muskurata hai. |
 | P1C05S19 | BIRTHS — AND A GUEST (CHAPTER HOOK) | 1:00 | LOC_INDRAPRASTHA_HALL LOC_YAMUNA_GROVE | SUB_A DRP_B X_NEWBORN KRS_A ARJ_D AGN_A | 1.213.55–75 (Abhimanyu; Draupadī's sons — names 1.57.102); 1.214 | (chapter end) Garmi ki dopahar, do mitra — aur ek brāhmaṇ jiski tvacha garmi ki lehron jaisi kaanpti hai. |
 
-## P1C06 · खांडव और मय-सभा — भाग १, अध्याय ६ (≈125:00 – 151:00) — 25:25 · 251 clips (155 auto alt-takes)
+## P1C06 · खांडव और मय-सभा — भाग १, अध्याय ६ (≈126:25 – 151:50) — 25:25 · 251 clips (155 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -131,7 +131,7 @@
 | P1C06S12 | EXT. ROAD / INT. DHṚTARĀṢṬRA'S CHAMBER — THE LIE | 3:00 | LOC_HASTINAPURA_ROAD LOC_HASTINAPURA_CHAMBERS | DUR_C SHK_B DHR_B VID_B | 2.43.13–2.51 (Duryodhana's lie 2.46.27–31; Śakuni 2.44–2.45, 2.45.40) | Ek beta jo pita se jhooth bolta hai — aur ek mama jo sach jaanta hai, par chup rehta hai. |
 | P1C06S13 | INT. INDRAPRASTHA — NIGHT — THE INVITATION | 1:30 | LOC_INDRAPRASTHA_HALL | VID_B YUD_D BHM_D ARJ_D DRP_B | 2.52.11–16 | (chapter end) "Main lalkaar se kabhi peechhe nahi hat-ta" — aur ek maut ka nagaada. |
 
-## P1C07 · द्यूत — भाग १, अध्याय ७ (≈151:00 – 172:00) · PART I CLIMAX — 28:45 · 292 clips (156 auto alt-takes)
+## P1C07 · द्यूत — भाग १, अध्याय ७ (≈151:50 – 180:35) · PART I CLIMAX — 28:45 · 292 clips (156 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -148,7 +148,7 @@
 | P1C07S11 | EXT. HASTINAPURA STREETS — PRE-DAWN — THE DEPARTURE | 3:00 | LOC_HASTINAPURA_CITY LOC_VIDURA_HOUSE LOC_DYUTA_SABHA | KUN_D VID_B YUD_E BHM_E ARJ_E SAH_E NAK_E DRP_D DHM_A NRD_A X_CITIZEN X_RISHI | 2.69–2.71 (Vidura's description 2.71.3–22; Draupadī's prophecy 2.71.18–20; omens 2.71.25–28; Nārada 2.71.29–30) | Woh vidaai jo kisi film ne nahi dikhayi. |
 | P1C07S12 | INT. EMPTY HALL — NIGHT — "काल उलटा दिखाता है" | 1:45 | LOC_HASTINAPURA_CHAMBERS | DHR_B SNJ_A | 2.72.3–18 | (chapter end) Deepak bujhta hai. Andhera. Teraah saal door se ek shankh. |
 
-## P2C01 · किर्मीर — भाग २, अध्याय १ (0:00 – ≈20:00) — 17:30 · 170 clips (106 auto alt-takes)
+## P2C01 · किर्मीर — भाग २, अध्याय १ (≈0:00 – 17:30) — 17:30 · 170 clips (106 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -164,7 +164,7 @@
 | P2C01S10 | FLASHBACK — SAUBHA, THE FLYING IRON CITY | 2:30 | LOC_SAUBHA LOC_DVARAKA_CITY | KRS_B SLV_A X_YADAVA X_DANAVA | 3.14–3.23 ("I would have come uninvited" 3.14.1–3) | Kṛṣṇa kahan the jab sabha mein yeh sab hua? Ek udte lohe ke nagar se lad rahe the. |
 | P2C01S11 | EXT. DVAITAVANA LAKE — EVENING (CHAPTER HOOK) | 0:35 | LOC_DVAITAVANA | DRP_D YUD_E | 3.28.1–3 | (chapter end) Mahakāvya ki sabse badi bahas shuru hone wali hai. |
 
-## P2C02 · क्रोध और तप — भाग २, अध्याय २ (≈20:00 – 44:00) — 18:45 · 184 clips (128 auto alt-takes)
+## P2C02 · क्रोध और तप — भाग २, अध्याय २ (≈17:30 – 36:15) — 18:45 · 184 clips (128 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -177,7 +177,7 @@
 | P2C02S07 | EXT. HIMĀLAYA — RECOGNITION — PĀŚUPATA | 2:30 | LOC_HIMALAYA | SHV_B UMA_A ARJ_E | 3.40.52–3.41.20 (Pāśupata 3.41.7–15) | "Tum prāchīn ṛṣi ho." |
 | P2C02S08 | EXT. HIMĀLAYAN PEAKS — THE WORLD-GUARDIANS | 1:45 | LOC_HIMALAYA | YAM_A VRN_A KUB_A IND_B ARJ_E MTL_A | 3.42–3.43 | (chapter end) Aasmaan se Mātali ka rath utarta hai. |
 
-## P2C03 · अमरावती और हनुमान — भाग २, अध्याय ३ (≈44:00 – 68:00) — 20:00 · 193 clips (132 auto alt-takes)
+## P2C03 · अमरावती और हनुमान — भाग २, अध्याय ३ (≈36:15 – 56:15) — 20:00 · 193 clips (132 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -192,7 +192,7 @@
 | P2C03S09 | EXT. BANANA GROVE — THE FORM | 1:45 | LOC_GANDHAMADANA | HAN_A BHM_E | 3.149–3.150 (promise 3.150.15) | (chapter promise) Yeh vachan Part III mein Arjuna ke rath ke jalne tak nibhaaya jayega. |
 | P2C03S10 | EXT. KUBERA'S LAKE / FOREST — LOTUSES AND A FALSE BRAHMIN | 2:00 | LOC_GANDHAMADANA LOC_FOREST_NIGHT | BHM_E X_YAKSHA_GUARD JTS_A YUD_E NAK_E SAH_E DRP_D | 3.151–3.152; 3.154 | (chapter end) Jo brāhmaṇ unke saath reh raha tha, woh rākṣas nikla. |
 
-## P2C04 · अजगर, गंधर्व, जयद्रथ — भाग २, अध्याय ४ (≈68:00 – 94:00) — 25:35 · 244 clips (167 auto alt-takes)
+## P2C04 · अजगर, गंधर्व, जयद्रथ — भाग २, अध्याय ४ (≈56:15 – 81:50) — 25:35 · 244 clips (167 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -210,7 +210,7 @@
 | P2C04S12 | EXT. FOREST — FIVE TUFTS | 1:45 | LOC_KAMYAKA | BHM_E JYD_A YUD_E DRP_D ARJ_F | 3.255–3.256.21 (five tufts 3.256.9; "say you are a slave" 3.256.11; release 3.256.16–21) |  |
 | P2C04S13 | EXT. HIMĀLAYA — ŚIVA'S BOON (CHAPTER HOOK) | 1:30 | LOC_HIMALAYA | JYD_A SHV_B | 3.256.25–29 (no "one day" in CE here — the boon is to hold back the Pāṇḍavas, except Arjuna, who is protected by Kṛṣṇa) | (chapter end) Yeh vardaan Part III mein chakravyūha ke dwaar par khulega. |
 
-## P2C05 · कवच और यक्ष — भाग २, अध्याय ५ (≈94:00 – 112:00) — 17:30 · 171 clips (108 auto alt-takes)
+## P2C05 · कवच और यक्ष — भाग २, अध्याय ५ (≈81:50 – 99:20) — 17:30 · 171 clips (108 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|

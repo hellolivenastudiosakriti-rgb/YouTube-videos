@@ -1,4 +1,4 @@
-# P1C04 · रंगभूमि और लाक्षागृह — भाग १, अध्याय ४ (≈70:00 – 98:00)
+# P1C04 · रंगभूमि और लाक्षागृह — भाग १, अध्याय ४ (≈70:35 – 94:40)
 **Logline:** Ek ajnabi raja banta hai, ek boodha saarathi ro padta hai, ek maa chupke muskurati hai — aur jo bhai jeet gaye the, unhe lākh ke ghar mein zinda jalane ki taiyaari hoti hai.
 **Chapter hook (end):** Hastinapura "mare hue" Pāṇḍavon ka shok manata hai — Vidura jalte aasmaan ko dekhta hai — aur door jungle ke andhere mein do peeli aankhein khulti hain.
 
