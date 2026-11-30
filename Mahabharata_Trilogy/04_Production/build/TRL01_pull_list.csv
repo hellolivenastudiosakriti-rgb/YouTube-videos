@@ -1,0 +1,65 @@
+FILM_CLIP,PROMPT_FILE,TRAILER_CLIPS,TRAILER_TC,CAST,FILM_SHOT
+P1C01S12-09.3,build/P1C01_prompts.md,TRL01S02-01,0:24.0–0:28.5,BHS_A,"slow push-in from MCU to ECU, granite stillness — the vow"
+P1C01S12-11,build/P1C01_prompts.md,TRL01S02-02,0:28.5–0:30.0,—,"wide: every flame in the settlement leans the same way; reeds flatten in a downdraft — the air pressure drops, STY_DIVINE"
+P1C01S12-12,build/P1C01_prompts.md,TRL01S02-03,0:30.0–0:33.5,"BHS_A, X_KING","high angle, real white flowers falling slowly and thickly on his shoulders, the river, the kings' upturned faces — the flower-rain"
+P1C02S08-04,build/P1C02_prompts.md,TRL01S02-04,0:33.5–0:36.0,GAN_A,ECU — she ties it over her eyes — her resolve
+P1C02S11-04,build/P1C02_prompts.md,TRL01S02-05,0:36.0–0:38.0,—,aerial following the basket downstream; seasons of rivers — Aśva → Carmaṇvatī → Yamunā → Gaṅgā
+P1C03S15-02,build/P1C03_prompts.md,TRL01S02-06,0:38.0–0:39.5,KRN_B,"low angle, golden dust, slow walk — through the dust walks Karṇa — like a mountain walking: bow in hand, sword at hip, the golden armour living on his chest, earrings lighting his face"
+P1C03S15-06,build/P1C03_prompts.md,TRL01S02-07,0:39.5–0:44.0,KRN_B,slow push-in to ECU; voice deep as a thundercloud — the challenge
+P1C05S06-04,build/P1C05_prompts.md,TRL01S02-09,0:45.5–0:49.5,DRP_A,"120 fps — from the altar itself — a dark, lotus-eyed maiden with black curling hair rises; a scent of blue lotus spreads"
+P1C05S08-04,build/P1C05_prompts.md,TRL01S02-10,0:49.5–0:51.0,"KRS_A, BAL_A","MCU — dark, calm, in yellow, beside a giant — Kṛṣṇa's eyes find five men ""like fires under ash"""
+P1C06S02-04,build/P1C06_prompts.md,TRL01S02-11,0:51.0–0:52.5,ARJ_D,"MS — he circles the chariot, bows, mounts — and strings Gāṇḍīva"
+P1C06S03-07,build/P1C06_prompts.md,TRL01S02-12,0:52.5–0:54.0,KRS_A,MS — the discus screams out and returns to Kṛṣṇa's hand
+P1C06S11-01,build/P1C06_prompts.md,TRL01S02-13,0:54.0–0:55.5,"DUR_C, SHK_B","wide, the empty hall — Duryodhana sees ""water"" on a crystal floor and hitches up his cloth — dry stone"
+P1C06S11-02,build/P1C06_prompts.md,TRL01S02-14,0:55.5–0:56.5,DUR_C,"MS — he steps onto ""crystal"" — a real pool; he goes in fully clothed"
+P1C06S11-04,build/P1C06_prompts.md,TRL01S02-15,0:56.5–0:57.5,"BHM_D, ARJ_D, NAK_D, SAH_D","MS — Bhīma, Arjuna and the twins laugh too"
+P1C06S11-08,build/P1C06_prompts.md,TRL01S02-16,0:57.5–0:59.0,DUR_C,ECU — kindness hurts more
+P1C06S12-02.2,build/P1C06_prompts.md,TRL01S03-01,0:59.0–1:02.0,SHK_B,"MCU, silky — the plan"
+P1C07S01-01,build/P1C07_prompts.md,TRL01S03-03,1:03.0–1:05.5,"X_KING, BHS_C, DRO_C, KRP_A, VID_B, DHR_B","wide, a new hall of timber pillars, smoke from lamps hanging in the air — packed kings; at the edges, like statues: Bhīṣma, Droṇa, Kṛpa, Vidura; the blind king forward on his seat"
+P1C07S01-02,build/P1C07_prompts.md,TRL01S01-02,0:02.0–0:05.0,SHK_B,ECU on hands — dark vibhītaka dice rolling between long fingers — Śakuni
+P1C07S01-04,build/P1C07_prompts.md,TRL01S01-03,0:05.0–0:06.5,—,ECU on the board — CLACK — like a gunshot
+P1C07S01-05,build/P1C07_prompts.md,TRL01S03-04,1:05.5–1:06.5,SHK_B,"CU, soft"
+P1C07S01-09.3,build/P1C07_prompts.md,TRL01S03-05,1:06.5–1:08.5,"YUD_D, ARJ_D, BHM_D","CU per brother — Arjuna, Bhīma — then the king's own face"
+P1C07S01-10.2,build/P1C07_prompts.md,TRL01S03-06,1:08.5–1:11.5,SHK_B,slow push-in MCU — the last wager
+P1C07S01-11,build/P1C07_prompts.md,TRL01S03-08,1:15.0–1:16.0,"BHS_C, DRO_C, KRP_A","MS — a hiss through the hall; Bhīṣma, Droṇa and Kṛpa break into sweat"
+P1C07S01-12.2,build/P1C07_prompts.md,TRL01S03-07,1:11.5–1:15.0,YUD_D,"MCU, hollow — describing her as if reciting a prayer"
+P1C07S01-13,build/P1C07_prompts.md,TRL01S08-01,2:48.0–2:50.5,DHR_B,"CU — the blind king leaning forward, unable to hide his glee"
+P1C07S01-14,build/P1C07_prompts.md,TRL01S03-09,1:16.0–1:16.5,—,ECU on the board — CLACK
+P1C07S01-15,build/P1C07_prompts.md,TRL01S03-10,1:16.5–1:18.0,SHK_B,CU
+P1C07S02-03.3,build/P1C07_prompts.md,TRL01S03-11,1:18.0–1:24.0,DRP_C,"MCU — in a single garment, in her period, absolutely still — the questions"
+P1C07S02-06,build/P1C07_prompts.md,TRL01S03-12,1:24.0–1:25.5,YUD_D,"CU — motionless, as if dead"
+P1C07S06-02,build/P1C07_prompts.md,TRL01S03-13,1:25.5–1:27.0,"DUH_B, DRP_C","the same framing, faster each time — the cloth comes away in his hands — and she is still covered by another just like it; again; again; the cloth piles at his feet"
+P1C07S06-05.2,build/P1C07_prompts.md,TRL01S03-15,1:28.5–1:34.0,BHM_D,"MCU — lips trembling, grinding hand into hand, standing among the kings — Bhīma's oath"
+P1C07S06-06,build/P1C07_prompts.md,TRL01S03-14,1:27.0–1:28.5,DUH_B,"wide — a mountain of crimson, ochre and ivory cloth; Duḥśāsana, exhausted and ashamed, sits down"
+P2C02S06-03,build/P2C02_prompts.md,TRL01S04-01,1:34.0–1:35.5,"SHV_A, UMA_A, X_BHUTA","out of the trees — an immense hunter radiant like a golden tree, a hunter-woman beside him, strange beings and many women behind"
+P2C02S06-05,build/P2C02_prompts.md,TRL01S04-02,1:35.5–1:36.5,"ARJ_E, SHV_A",STY_ACTION — Arjuna's arrows vanish into the hunter's body as into a mountain; the hunter laughs
+P2C03S09-02,build/P2C03_prompts.md,TRL01S04-03,1:36.5–1:38.5,HAN_A,forced perspective and a cloud shadow sweeping the valley — the form that leapt the ocean; no glowing CGI — Hanumān grows until his shadow covers the valley
+P2C07S07-02.1,build/P2C07_prompts.md,TRL01S04-06,1:43.5–1:48.0,DUR_D,"MCU, very calm"
+P2C07S09-03,build/P2C07_prompts.md,TRL01S04-04,1:38.5–1:39.5,DRP_F,"ECU — the hair: soft, curling at the tips, blue-black, fragrant, glossy as a great serpent"
+P2C07S09-04.1,build/P2C07_prompts.md,TRL01S04-05,1:39.5–1:43.5,DRP_F,"MCU, tears"
+P2C08S04-02,build/P2C08_prompts.md,TRL01S04-07,1:48.0–1:49.0,KUN_D,"MS — an old woman in white, wilting in the heat like a lotus garland, standing in the shade of his upper cloth"
+P2C08S04-10.2,build/P2C08_prompts.md,TRL01S04-08,1:49.0–1:56.0,KRN_D,MCU — softer — the gift
+P2C08S09-01,build/P2C08_prompts.md,TRL01S05-02,1:57.5–1:59.5,"X_SOLDIER_KURU, X_SOLDIER_PANDAVA",wide aerial — two oceans of men in grey pre-dawn light
+P2C08S09-02,build/P2C08_prompts.md,TRL01S05-03,1:59.5–2:01.5,BHS_D,"ECU → MCU — the same white conch as the Part I cold open; now his face: ancient, sad, magnificent; a lion's roar, then the conch"
+P2C08S09-04,build/P2C08_prompts.md,TRL01S05-04,2:01.5–2:03.0,"KRS_C, ARJ_H, CR_HORSE_WHITE_ARJUNA",MS — the great chariot with white horses; Kṛṣṇa holds the reins; two divine conches
+P2C08S09-05,build/P2C08_prompts.md,TRL01S05-05,2:03.0–2:04.0,BHM_H,MCU — Pauṇḍra
+P2C08S10-06,build/P2C08_prompts.md,TRL01S06-01,2:19.0–2:21.0,ARJ_H,120 fps insert — Gāṇḍīva slips from his fingers onto the chariot floor
+P2C08S10-08,build/P2C08_prompts.md,TRL01S06-03,2:25.0–2:27.0,KRS_C,CU — Kṛṣṇa turns and looks at him
+P3C01S01-01,build/P3C01_prompts.md,TRL01S01-06,0:16.0–0:18.0,DHR_C,"wide — the blind king alone among low lamps, listening to a far rumble he cannot see"
+P3C01S01-04,build/P3C01_prompts.md,TRL01S01-07,0:18.0–0:21.0,DHR_C,CU — a sound that is not a word
+P3C01S02-04,build/P3C01_prompts.md,TRL01S01-04,0:06.5–0:11.0,SNJ_B,ECU — push into the pupil → it becomes the plain of Kurukṣetra at dawn
+P3C01S03-01,build/P3C01_prompts.md,TRL01S01-05,0:11.0–0:16.0,—,"from Sañjaya's pupil: grey dawn, two oceans of men, an empty strip between them"
+P3C01S04-02.1,build/P3C01_prompts.md,TRL01S06-02,2:21.0–2:25.0,ARJ_H,"MCU, tears"
+P3C01S06-03,build/P3C01_prompts.md,TRL01S06-04,2:27.0–2:30.5,KRS_C,"STY_DIVINE — the sky over Kurukṣetra fills with a vast shape of fire, faces, teeth and stars; light like a thousand suns rising at once (only Arjuna sees; the armies below see nothing)"
+P3C01S06-05.1,build/P3C01_prompts.md,TRL01S06-05,2:30.5–2:32.5,KRS_C,STY_DIVINE — the voice from everywhere
+P3C01S07-03,build/P3C01_prompts.md,TRL01S06-06,2:32.5–2:34.0,ARJ_H,"120 fps — he picks up Gāṇḍīva, strings it"
+P3C01S07-04,build/P3C01_prompts.md,TRL01S06-07,2:34.0–2:36.0,"ARJ_H, CR_APE_BANNER, X_SOLDIER_KURU, X_SOLDIER_PANDAVA",wide — the twang rolls across both armies; the ape on the banner seems to stir
+P3C03S07-01,build/P3C03_prompts.md,TRL01S05-09,2:12.0–2:13.5,"BGD_A, CR_SUPRATIKA, X_SOLDIER_PANDAVA",wide — an ancient king on a colossal painted elephant scatters the Pāṇḍava host
+P3C04S01-01,build/P3C04_prompts.md,TRL01S05-07,2:05.0–2:07.0,"DRO_D, X_SOLDIER_KURU","high wide — the Kaurava host turning slowly into a vast revolving wheel of chariots, rim within rim"
+P3C04S01-03,build/P3C04_prompts.md,TRL01S05-08,2:07.0–2:12.0,ABH_A,"MCU — bright, fearless"
+P3C05S01-02,build/P3C05_prompts.md,TRL01S05-10,2:13.5–2:15.0,X_SOLDIER_KURU,"wide, high — in a moment the whole Kaurava host is lit like a forest on fire"
+P3C05S02-01,build/P3C05_prompts.md,TRL01S05-11,2:15.0–2:16.0,"GHT_A, X_SOLDIER_KURU","STY_ACTION, night — a giant in the sky rains rocks, weapons and illusions; Kaurava lines dissolve"
+P3C06S05-02,build/P3C06_prompts.md,TRL01S05-12,2:16.0–2:17.0,—,"STY_DIVINE — the sky splits: one side storm-dark with stars, one side gold over the earth (cloud-banks, no figures)"
+P3C06S05-03,build/P3C06_prompts.md,TRL01S05-13,2:17.0–2:17.5,"KRN_E, SHL_B",MS
+P3C06S05-04,build/P3C06_prompts.md,TRL01S05-14,2:17.5–2:18.0,"ARJ_H, KRS_C",MS
+P3C07S06-05,build/P3C07_prompts.md,TRL01S05-15,2:18.0–2:19.0,"BHM_H, DUR_E","STY_ACTION — two bulls circling, maces swinging in looping arcs, sparks where iron meets iron"

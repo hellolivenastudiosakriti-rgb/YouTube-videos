@@ -302,7 +302,7 @@ def mmss(x):
 def audio_totals(cues, sfx, vox):
     t = defaultdict(lambda: [0, 0])
     for c in cues.values():
-        key = ('THEME-' if c['id'].startswith('THM_') else '') + c['tool']
+        key = ('THEME-' if c['id'].startswith('THM_') else 'TRAILER-' if c['id'].startswith('MUS_TRL_') else '') + c['tool']
         t[key][0] += 1
         t[key][1] += mmss(c['dur'])
     loops = sum(1 for x in sfx.values() if 'LOOP' in x.get('len', ''))
@@ -323,11 +323,14 @@ def load_audio():
 
 
 # ---------------------------------------------------------------- shooting scripts
-SCENE_RE = re.compile(r'^##\s+(P[123]C\d\dS\d\d)\s*·\s*(.+?)\s*·\s*⏱\s*(\d+):(\d\d)\s*$')
-CH_RE = re.compile(r'^#\s+(P[123]C\d\d)\s*·\s*(.+)$')
+SCENE_RE = re.compile(r'^##\s+((?:P[123]C|TRL)\d\dS\d\d)\s*·\s*(.+?)\s*·\s*⏱\s*(\d+):(\d\d)\s*$')
+CH_RE = re.compile(r'^#\s+((?:P[123]C|TRL)\d\d)\s*·\s*(.+)$')
 LINE_RE = re.compile(r'^-\s*(L\d{2,3})\s*·\s*([A-Z0-9_]+|VO|SFX)\s*(?:\(([^)]*)\))?\s*·\s*(VOX_[A-Z0-9_]+|—)\s*·\s*((?:\[[^\]]*\]\s*)*)(.*)$')
 META_RE = re.compile(r'^-\s*\*\*(LOC|CAST|CE|HOOK|MUSIC|AMB|SFX|NOTE|BEAT|NOT CE)\s*:?\s*\*\*\s*:?\s*(.*)$')
 CE_TAG_RE = re.compile(r'\s*\{((?:CE|CREATIVE|NOT CE)[^}]*)\}\s*$')
+SUB_RE = re.compile(r'^-\s*(L\d{2,3})\s*·\s*(EN|HI)\s*·\s*(.+)$')
+VO_REF_RE = re.compile(r'VO\s*=\s*(P[123]C\d\dS\d\d)\s+(L\d{2,3})')
+TC_RE = re.compile(r'^(\d+):(\d\d(?:\.\d+)?)\s*[–-]\s*(\d+):(\d\d(?:\.\d+)?)$')
 SHOT_HDR = ['SHOT', 'SEC', 'MODE', 'CAST', 'CAMERA', 'ACTION', 'LINES', 'SOUND']
 
 
@@ -344,7 +347,7 @@ def parse_chapter(path):
             m = SCENE_RE.match(ln)
             if m:
                 sc = dict(id=m.group(1), head=m.group(2), dur=int(m.group(3)) * 60 + int(m.group(4)),
-                          meta=defaultdict(str), shots=[], lines=OrderedDict())
+                          meta=defaultdict(str), shots=[], lines=OrderedDict(), subs={})
                 ch['scenes'].append(sc)
                 continue
             if sc is None:
@@ -352,6 +355,10 @@ def parse_chapter(path):
             m = META_RE.match(ln)
             if m:
                 sc['meta'][m.group(1)] += (' ' if sc['meta'][m.group(1)] else '') + m.group(2).strip()
+                continue
+            m = SUB_RE.match(ln)
+            if m:
+                sc['subs'][(m.group(1), m.group(2))] = m.group(3).strip()
                 continue
             m = LINE_RE.match(ln)
             if m:
@@ -365,7 +372,11 @@ def parse_chapter(path):
                 continue
             c = cells(ln)
             if c and len(c) >= 8 and re.match(r'^\d{2}[a-z]?$', c[0]):
-                sc['shots'].append(dict(zip(SHOT_HDR, c[:8])))
+                sh = dict(zip(SHOT_HDR, c[:8]))
+                # trailer tables carry two more columns: TC (screen in–out) and SOURCE (film clip)
+                sh['TC'] = c[8] if len(c) > 8 else ''
+                sh['SRC'] = c[9] if len(c) > 9 else ''
+                sc['shots'].append(sh)
     return ch
 
 
@@ -395,6 +406,261 @@ def line_ids(spec, scene_lines):
     return ids
 
 
+# ---------------------------------------------------------------- trailer (TRL##): every frame and every word is the film's own
+def on_camera(sc, lid):
+    ln_ = sc['lines'].get(lid)
+    return (bool(ln_) and ln_['who'] not in ('VO', 'SFX') and ln_['mod'].strip().upper() not in ('V.O.', 'VO', 'O.S.')
+            and ln_['vox'] != '—' and not ln_['who'].startswith('X_'))
+
+
+def film_tables(chapters):
+    shots, lines = {}, {}
+    for c_ in chapters:
+        if c_['id'] and not c_['id'].startswith('TRL'):
+            for s_ in c_['scenes']:
+                for h_ in s_['shots']:
+                    shots[f"{s_['id']}-{h_['SHOT']}"] = (s_, h_)
+                for l_, ln_ in s_['lines'].items():
+                    lines[(s_['id'], l_)] = ln_
+    return shots, lines
+
+
+def tc_secs(m, s):
+    return int(m) * 60 + float(s)
+
+
+def fmt_tc(t):
+    return f"{int(t // 60)}:{t % 60:04.1f}"
+
+
+def srt_tc(t):
+    ms = int(round(t * 1000))
+    return f"{ms // 3600000:02d}:{ms // 60000 % 60:02d}:{ms // 1000 % 60:02d},{ms % 1000:03d}"
+
+
+def words(s):
+    return re.sub(r'[…—–\-,।॥!?;:"\'“”‘’()\[\]{}.]', ' ', s).split()
+
+
+def is_excerpt(part, whole):
+    it = iter(words(whole))
+    return all(w in it for w in words(part))
+
+
+def trailer_row(sc, sh, film_shots, problems):
+    clip = f"{sc['id']}-{sh['SHOT']}"
+    mode = sh['MODE'].strip().upper()
+    tc = sh['TC'].strip()
+    row = dict(clip=clip, scene=sc['id'], tc=tc, tin=None, tout=None, mode=mode, src='', cast='', picture='',
+               lines=line_ids(sh['LINES'], sc['lines']), sound=sh['SOUND'], card='', card_en='', note=sh['CAMERA'],
+               film_secs=0)
+    if tc.lower() != 'layer':
+        m = TC_RE.match(tc)
+        if not m:
+            problems.append(f"{clip}: TC '{tc}' is not 'm:ss.s–m:ss.s'")
+        else:
+            row['tin'], row['tout'] = tc_secs(m.group(1), m.group(2)), tc_secs(m.group(3), m.group(4))
+            if row['tout'] <= row['tin']:
+                problems.append(f"{clip}: TC ends before it starts")
+    cam = [l for l in row['lines'] if on_camera(sc, l)]
+    if mode == 'PULL':
+        src = sh['SRC'].strip()
+        fs = film_shots.get(src)
+        if not fs:
+            problems.append(f"{clip}: PULL source '{src}' is not a shot in any chapter")
+            return row
+        fsc, fsh = fs
+        fcam = [l for l in line_ids(fsh['LINES'], fsc['lines']) if on_camera(fsc, l)]
+        fsec, fn = expand_secs(fsh['SEC'])
+        takes = max(fn, len(fcam))
+        take = ''
+        for l in cam:
+            mm = VO_REF_RE.search(sc['lines'][l]['ce'])
+            if not mm or mm.group(1) != fsc['id'] or mm.group(2) not in fcam:
+                problems.append(f"{clip}: on-camera line {l} is not the line spoken in film clip {src} — lips would not match")
+            else:
+                take = f".{fcam.index(mm.group(2)) + 1}" if takes > 1 else ''
+        if not cam and fcam:
+            problems.append(f"{clip}: film clip {src} is a lip-sync take ({', '.join(fcam)}) but the trailer plays no line on it")
+        act = fsh['ACTION'].strip()
+        row.update(src=src + take, cast=fsh['CAST'], film_secs=fsec,
+                   picture=fsh['CAMERA'] + (f" — {act}" if act not in ('', '—') else ''))
+    elif mode == 'GFX':
+        m = re.search(r'CARD\s*“([^”]*)”(?:\s*‖\s*EN\s*“([^”]*)”)?', sh['ACTION'])
+        if m:
+            row['card'], row['card_en'] = m.group(1), (m.group(2) or '')
+        row.update(src='GFX', picture=sh['CAMERA'])
+        if cam:
+            problems.append(f"{clip}: on-camera line on a graphics card")
+    else:
+        row.update(src='NEW', cast=sh['CAST'], picture=sh['CAMERA'])
+        if cam:
+            problems.append(f"{clip}: on-camera line {', '.join(cam)} in a newly generated shot — PULL the film clip that speaks it")
+    return row
+
+
+def trailer_outputs(ch, rows, film_lines, problems, check_only):
+    cid = ch['id']
+    t, acc, ends = 0.0, 0, {}
+    for sc in ch['scenes']:
+        acc += sc['dur']
+        ends[sc['id']] = acc
+    for r in rows:
+        if r['tin'] is None:
+            continue
+        if abs(r['tin'] - t) > 0.01:
+            problems.append(f"{r['clip']}: starts at {fmt_tc(r['tin'])} but the previous shot ends at {fmt_tc(t)}")
+        t = r['tout']
+    for sc in ch['scenes']:
+        last = [r['tout'] for r in rows if r['scene'] == sc['id'] and r['tin'] is not None]
+        if last and abs(max(last) - ends[sc['id']]) > 0.01:
+            problems.append(f"{sc['id']}: last shot ends at {fmt_tc(max(last))}, ⏱ puts the scene end at {fmt_tc(ends[sc['id']])}")
+    en, hi = [], []
+    for sc in ch['scenes']:
+        for lid, ln in sc['lines'].items():
+            m = VO_REF_RE.search(ln['ce'])
+            if not m:
+                problems.append(f"{sc['id']} {lid}: no 'VO = <scene> <line>' source — the trailer would need a new voice take")
+            else:
+                fl = film_lines.get((m.group(1), m.group(2)))
+                if not fl:
+                    problems.append(f"{sc['id']} {lid}: VO source {m.group(1)} {m.group(2)} does not exist")
+                elif fl['vox'] != ln['vox'] or fl['who'] != ln['who']:
+                    problems.append(f"{sc['id']} {lid}: {ln['who']}/{ln['vox']} but the film line is {fl['who']}/{fl['vox']}")
+                elif not is_excerpt(ln['text'], fl['text']):
+                    problems.append(f"{sc['id']} {lid}: not an excerpt of {m.group(1)} {m.group(2)} — the film take cannot be cut to it")
+            span = [r for r in rows if r['scene'] == sc['id'] and lid in r['lines'] and r['tin'] is not None]
+            if not span:
+                problems.append(f"{sc['id']} {lid}: not placed on any shot")
+                continue
+            a, b = min(r['tin'] for r in span), max(r['tout'] for r in span)
+            if (lid, 'EN') in sc['subs']:
+                en.append((a, b, sc['subs'][(lid, 'EN')]))
+            else:
+                problems.append(f"{sc['id']} {lid}: no EN subtitle")
+            if (lid, 'HI') in sc['subs']:
+                hi.append((a, b, sc['subs'][(lid, 'HI')]))
+    for r in rows:
+        if r['mode'] == 'GFX' and r['card']:
+            if r['card_en']:
+                en.append((r['tin'], r['tout'], r['card_en']))
+            else:
+                problems.append(f"{r['clip']}: card has no EN text")
+    # cut-downs: Trailer/TRL_CUTDOWNS.md — every row must be a trailer shot, every cut must add up
+    cut_rows = []
+    cpath = os.path.join(ROOT, 'Trailer', 'TRL_CUTDOWNS.md')
+    by_clip = {r['clip']: r for r in rows}
+    if os.path.exists(cpath):
+        cut, target, t = None, 0, 0.0
+        def close():
+            if cut and abs(t - target) > 0.01:
+                problems.append(f"{cut}: adds up to {t:.1f} s, target {target} s")
+        for ln in open(cpath, encoding='utf-8'):
+            m = re.match(r'^##\s+(CUT_\d+)\s*·.*⏲\s*(\d+)', ln)
+            if m:
+                close()
+                cut, target, t = m.group(1), int(m.group(2)), 0.0
+                continue
+            c = cells(ln.rstrip('\n'))
+            if cut and c and len(c) >= 4 and re.match(r'^\d{2}$', c[0]):
+                if c[1] not in by_clip:
+                    problems.append(f"{cut} row {c[0]}: {c[1]} is not a trailer shot")
+                    continue
+                try:
+                    d = float(c[2])
+                except ValueError:
+                    problems.append(f"{cut} row {c[0]}: DUR '{c[2]}' is not a number")
+                    continue
+                r = by_clip[c[1]]
+                cut_rows.append([cut, c[0], c[1], r['src'], fmt_tc(t), fmt_tc(t + d), f'{d:.1f}', c[3]])
+                t += d
+        close()
+    if check_only:
+        return
+    def srt(items):
+        return '\n'.join(f"{i}\n{srt_tc(a)} --> {srt_tc(b)}\n{txt}\n" for i, (a, b, txt) in enumerate(sorted(items), 1))
+    with open(os.path.join(BUILD, f'{cid}_subtitles_en.srt'), 'w', encoding='utf-8') as f:
+        f.write(srt(en))
+    with open(os.path.join(BUILD, f'{cid}_subtitles_hi.srt'), 'w', encoding='utf-8') as f:
+        f.write(srt(hi))
+    sc_of = {sc['id']: sc for sc in ch['scenes']}
+    def say(r):
+        sc = sc_of[r['scene']]
+        return ' / '.join(f"{l} {sc['lines'][l]['who']}: {sc['lines'][l]['text']}" for l in r['lines'] if l in sc['lines'])
+    with open(os.path.join(BUILD, f'{cid}_EDL.csv'), 'w', encoding='utf-8', newline='') as f:
+        cw = csv.writer(f)
+        cw.writerow(['CLIP', 'TC_IN', 'TC_OUT', 'DUR', 'MODE', 'SOURCE', 'CAST', 'PICTURE', 'TRAILER_USE', 'LINES', 'SOUND', 'MUSIC'])
+        for r in rows:
+            cw.writerow([r['clip'], fmt_tc(r['tin']) if r['tin'] is not None else 'layer',
+                         fmt_tc(r['tout']) if r['tout'] is not None else 'layer',
+                         f"{r['tout'] - r['tin']:.1f}" if r['tin'] is not None else '', r['mode'], r['src'], r['cast'],
+                         r['picture'], r['note'] if r['mode'] == 'PULL' else (r['card'] or ''), say(r), r['sound'],
+                         sc_of[r['scene']]['meta']['MUSIC']])
+    md = [f"# {cid} · {ch['title']} — EDL (auto-generated by `tools/mbx.py compile`)\n",
+          'Har PULL row film ka asli clip hai (SOURCE = film clip ID + take). Trailer ke liye dobara generate NAHI hota — '
+          'pehle film ka wahi clip banaiye (`build/<chapter>_prompts.md`), phir yahan cut kijiye. GFX = edit mein bana title card.\n']
+    for sc in ch['scenes']:
+        md.append(f"\n## {sc['id']} · {sc['head']} · ⏱ {sc['dur']//60}:{sc['dur']%60:02d} · MUSIC {sc['meta']['MUSIC']}\n")
+        md.append('| TC | DUR | CLIP | SOURCE | PICTURE | LINE | SOUND |')
+        md.append('|---|---|---|---|---|---|---|')
+        for r in rows:
+            if r['scene'] != sc['id']:
+                continue
+            tc = f"{fmt_tc(r['tin'])}–{fmt_tc(r['tout'])}" if r['tin'] is not None else 'layer'
+            dur = f"{r['tout'] - r['tin']:.1f}" if r['tin'] is not None else '—'
+            pic = r['picture'] + (f" · **use:** {r['note']}" if r['mode'] == 'PULL' and r['note'].strip() not in ('', '—', '=') else '')
+            if r['card']:
+                pic = f"**{r['card']}** · {r['card_en']}"
+            md.append(f"| {tc} | {dur} | {r['clip']} | `{r['src']}` | {pic} | {say(r) or '—'} | {r['sound']} |")
+    with open(os.path.join(BUILD, f'{cid}_EDL.md'), 'w', encoding='utf-8') as f:
+        f.write('\n'.join(md) + '\n')
+    pulls = sorted({r['src'] for r in rows if r['mode'] == 'PULL'})
+    with open(os.path.join(BUILD, f'{cid}_pull_list.csv'), 'w', encoding='utf-8', newline='') as f:
+        cw = csv.writer(f)
+        cw.writerow(['FILM_CLIP', 'PROMPT_FILE', 'TRAILER_CLIPS', 'TRAILER_TC', 'CAST', 'FILM_SHOT'])
+        for src in pulls:
+            us = [r for r in rows if r['src'] == src]
+            cw.writerow([src, f"build/{src[:5]}_prompts.md", ' '.join(r['clip'] for r in us),
+                         ' '.join(r['tc'] for r in us), us[0]['cast'], us[0]['picture']])
+    with open(os.path.join(BUILD, f'{cid}_vo_pull.csv'), 'w', encoding='utf-8', newline='') as f:
+        cw = csv.writer(f)
+        cw.writerow(['TRAILER_SCENE', 'TRAILER_LINE', 'TC', 'FILM_SCENE', 'FILM_LINE', 'WHO', 'VOX', 'CUT_TO', 'FULL_FILM_LINE'])
+        for sc in ch['scenes']:
+            for lid, ln in sc['lines'].items():
+                m = VO_REF_RE.search(ln['ce'])
+                fl = film_lines.get((m.group(1), m.group(2))) if m else None
+                span = [r for r in rows if r['scene'] == sc['id'] and lid in r['lines'] and r['tin'] is not None]
+                tc = f"{fmt_tc(min(r['tin'] for r in span))}–{fmt_tc(max(r['tout'] for r in span))}" if span else ''
+                cw.writerow([sc['id'], lid, tc, m.group(1) if m else '', m.group(2) if m else '', ln['who'], ln['vox'],
+                             ln['text'], fl['text'] if fl else ''])
+    # CE source sheet: every word and every card on screen, with its verse and the film take it is cut from
+    ce = [f"# {cid} — CE SOURCES (auto-generated) · har shabd aur har card ka shlok\n",
+          '| TC | Kaun | Trailer mein | English subtitle | CE | Film take |', '|---|---|---|---|---|---|']
+    items = []
+    for sc in ch['scenes']:
+        for lid, ln in sc['lines'].items():
+            span = [r for r in rows if r['scene'] == sc['id'] and lid in r['lines'] and r['tin'] is not None]
+            if not span:
+                continue
+            m = VO_REF_RE.search(ln['ce'])
+            cites = re.sub(r'\s*·\s*VO\s*=.*$', '', ln['ce'])
+            items.append((min(r['tin'] for r in span), f"| {fmt_tc(min(r['tin'] for r in span))} | {ln['who']}"
+                          + (f" ({ln['mod']})" if ln['mod'] else '') + f" | {ln['text']} | {sc['subs'].get((lid, 'EN'), '')} | "
+                          f"{cites} | {m.group(1) + ' ' + m.group(2) if m else '—'} |"))
+    for r in rows:
+        if r['card']:
+            items.append((r['tin'], f"| {fmt_tc(r['tin'])} | card | **{r['card']}** | {r['card_en']} | see TRAILER_BIBLE §6 | — |"))
+    ce += [t for _, t in sorted(items)]
+    with open(os.path.join(BUILD, f'{cid}_CE_sources.md'), 'w', encoding='utf-8') as f:
+        f.write('\n'.join(ce) + '\n')
+    if cut_rows:
+        with open(os.path.join(BUILD, f'{cid}_cutdowns.csv'), 'w', encoding='utf-8', newline='') as f:
+            cw = csv.writer(f)
+            cw.writerow(['CUT', 'ROW', 'TRAILER_CLIP', 'SOURCE', 'TC_IN', 'TC_OUT', 'DUR', 'NOTE'])
+            cw.writerows(cut_rows)
+    ch['pulls'] = len(pulls)
+
+
 def cmd_compile(check_only=False):
     chars, looks, groups, extras, creatures = load_cast()
     locs = load_locations()
@@ -402,13 +668,15 @@ def cmd_compile(check_only=False):
     cues, sfx, vox = load_audio()
     os.makedirs(BUILD, exist_ok=True)
     chapters = []
-    for part_dir in ('Part1', 'Part2', 'Part3'):
+    for part_dir in ('Part1', 'Part2', 'Part3', 'Trailer'):
         d = os.path.join(ROOT, part_dir)
         if not os.path.isdir(d):
             continue
         for fn in sorted(os.listdir(d)):
-            if re.match(r'^P[123]C\d\d.*\.md$', fn):
+            if re.match(r'^(P[123]C|TRL)\d\d.*\.md$', fn):
                 chapters.append(parse_chapter(os.path.join(d, fn)))
+    film_shots, film_lines = film_tables(chapters)
+    trailer_rows = defaultdict(list)
     problems = []
     index = []
     cue_rows, sfx_use, vo_all = [], defaultdict(list), []
@@ -420,6 +688,7 @@ def cmd_compile(check_only=False):
         if not ch['id']:
             problems.append(f"{ch['path']}: missing '# P#C## · title' header")
             continue
+        is_trl = ch['id'].startswith('TRL')
         prompts_md, shots_csv, vo_csv = [], [], []
         prompts_md.append(f"# {ch['id']} · {ch['title']} — COMPILED CLIP PROMPTS (auto-generated)\n")
         prompts_md.append("Paste each block into Google Flow. Attach the listed reference sheets as Ingredients. "
@@ -432,13 +701,13 @@ def cmd_compile(check_only=False):
                 if lid not in locs:
                     problems.append(f"{sc['id']}: unknown location {lid}")
                 else:
-                    loc_use[lid].add(ch['id'][:2])
+                    loc_use[lid].add(ch['id'][:2]) if ch['id'][:2] in PARTS else None
             cast_ids = re.findall(r'\b[A-Z][A-Z0-9]*(?:_[A-Z0-9]+)+\b', sc['meta']['CAST'])
             for cid in cast_ids:
                 if cid not in looks and cid not in extras and cid not in creatures:
                     problems.append(f"{sc['id']}: unknown cast id {cid}")
                 else:
-                    look_use[cid].add(ch['id'][:2])
+                    look_use[cid].add(ch['id'][:2]) if ch['id'][:2] in PARTS else None
             for k in ('MUSIC',):
                 for cue in re.findall(r'\b(?:MUS|THM)_[A-Z0-9_]+\b', sc['meta'][k]):
                     if cue not in cues:
@@ -464,7 +733,7 @@ def cmd_compile(check_only=False):
                 base_secs += s0 * max(n0, len(c0))
             # auto-coverage: alternate takes until generated footage >= 1.25 x screen time
             alt = defaultdict(int)
-            elig = [i for i, sh in enumerate(sc['shots']) if sh['MODE'].strip().upper() != 'INS']
+            elig = [i for i, sh in enumerate(sc['shots']) if sh['MODE'].strip().upper() not in ('INS', 'PULL', 'GFX')]
             deficit = int(1.25 * sc['dur']) - base_secs
             ai = 0
             while deficit > 0 and elig:
@@ -475,6 +744,24 @@ def cmd_compile(check_only=False):
             ch['alts'] = ch.get('alts', 0) + sum(alt.values())
             for idx, sh in enumerate(sc['shots']):
                 secs, n = expand_secs(sh['SEC'])
+                if is_trl:
+                    row = trailer_row(sc, sh, film_shots, problems)
+                    trailer_rows[ch['id']].append(row)
+                    if row['mode'] in ('PULL', 'GFX'):
+                        for lid in row['lines']:
+                            if lid not in sc['lines']:
+                                problems.append(f"{sc['id']}-{sh['SHOT']}: line {lid} not defined in scene")
+                        if row['mode'] == 'PULL':
+                            prompts_md.append(f"**{row['clip']}** · PULL ← `{row['src'] or '?'}` · screen {row['tc']} · "
+                                              f"generate it from `build/{row['src'][:5]}_prompts.md`, do not regenerate here"
+                                              + (f" · use: {sh['CAMERA']}" if sh['CAMERA'].strip() not in ('', '—', '=') else ''))
+                            shot_secs += row['film_secs']
+                        else:
+                            prompts_md.append(f"**{row['clip']}** · GFX card — made in the edit over the title plate, not generated · "
+                                              f"screen {row['tc']}" + (f" · “{row['card']}” / {row['card_en']}" if row['card'] else ''))
+                            if row['tin'] is not None:
+                                shot_secs += row['tout'] - row['tin']
+                        continue
                 sh_cast = re.findall(r'\b[A-Z][A-Z0-9]*(?:_[A-Z0-9]+)+\b', sh['CAST'])
                 dna_parts, refs = [], []
                 for cid in sh_cast:
@@ -482,15 +769,15 @@ def cmd_compile(check_only=False):
                         lk = looks[cid]
                         dna_parts.append(f"[{cid}] {look_dna(lk, chars)}")
                         refs.append(cid if not lk['sheet'].startswith('group:') else lk['sheet'][6:])
-                        look_use[cid].add(ch['id'][:2])
+                        look_use[cid].add(ch['id'][:2]) if ch['id'][:2] in PARTS else None
                     elif cid in extras:
                         dna_parts.append(f"[{cid}] {extras[cid]['dna']}")
                         refs.append(cid)
-                        look_use[cid].add(ch['id'][:2])
+                        look_use[cid].add(ch['id'][:2]) if ch['id'][:2] in PARTS else None
                     elif cid in creatures:
                         dna_parts.append(f"[{cid}] {creatures[cid]['dna']}")
                         refs.append(cid)
-                        look_use[cid].add(ch['id'][:2])
+                        look_use[cid].add(ch['id'][:2]) if ch['id'][:2] in PARTS else None
                     else:
                         problems.append(f"{sc['id']}-{sh['SHOT']}: unknown cast id {cid}")
                 lids = line_ids(sh['LINES'], sc['lines'])
@@ -540,7 +827,8 @@ def cmd_compile(check_only=False):
                 if ln['vox'] != '—' and ln['vox'] not in vox:
                     problems.append(f"{sc['id']} {ln['id']}: unknown voice {ln['vox']}")
                 vo_csv.append([sc['id'], ln['id'], ln['who'], ln['mod'], ln['vox'], ln['tag'], ln['text'], ln['ce']])
-                vo_all.append([ch['id'], sc['id'], ln['id'], ln['who'], ln['vox'], ln['tag'], ln['text'], ln['ce']])
+                if not (is_trl and VO_REF_RE.search(ln['ce'])):   # trailer lines cut from the film's own takes are not new TTS
+                    vo_all.append([ch['id'], sc['id'], ln['id'], ln['who'], ln['vox'], ln['tag'], ln['text'], ln['ce']])
         if not check_only:
             with open(os.path.join(BUILD, f"{ch['id']}_prompts.md"), 'w', encoding='utf-8') as f:
                 f.write('\n'.join(prompts_md) + '\n')
@@ -552,7 +840,11 @@ def cmd_compile(check_only=False):
                 cw.writerows(vo_csv)
         ch['runtime'] = t_ch
         ch['clips'] = len(shots_csv)
-        ch['vo_chars'] = sum(len(r[6]) for r in vo_csv)
+        ch['vo_chars'] = sum(len(r[6]) for r in vo_csv if not (is_trl and VO_REF_RE.search(r[7])))
+        ch['vo_reuse'] = sum(1 for r in vo_csv if is_trl and VO_REF_RE.search(r[7]))
+    for ch in chapters:
+        if ch['id'] and ch['id'].startswith('TRL'):
+            trailer_outputs(ch, trailer_rows[ch['id']], film_lines, problems, check_only)
     for k in sorted(sfx_use):
         if k not in sfx:
             problems.append(f"SFX {k}: used in {', '.join(sfx_use[k][:5])} but not defined in 03_Audio_Bible.md")
@@ -587,8 +879,15 @@ def cmd_compile(check_only=False):
                 tot[ch['id'][:2]] += ch.get('runtime', 0)
         out.append('| Part | Chapters | Runtime | Clips to generate (incl. auto alt-takes) | VO characters (ElevenLabs) |')
         out.append('|---|---|---|---|---|')
-        for p in PARTS:
+        trl = [c for c in chapters if c['id'] and c['id'].startswith('TRL')]
+        for p in PARTS + (('TRL',) if trl else ()):
             chs = [c for c in chapters if c['id'] and c['id'].startswith(p)]
+            if p == 'TRL':
+                rt = sum(c.get('runtime', 0) for c in chs)
+                out.append(f"| ट्रेलर (Trailer) | {len(chs)} | {rt//60} min {rt%60:02d} s | "
+                           f"{sum(c['clips'] for c in chs)} new + {sum(c.get('pulls', 0) for c in chs)} film clips pulled | "
+                           f"{sum(c['vo_chars'] for c in chs):,} new ({sum(c.get('vo_reuse', 0) for c in chs)} lines cut from film takes) |")
+                continue
             if chs:
                 out.append(f"| {PART_NAME[p]} | {len(chs)} | {tot[p]//60} min {tot[p]%60:02d} s | "
                            f"{sum(c['clips'] for c in chs)} | {sum(c['vo_chars'] for c in chs):,} |")
@@ -690,6 +989,32 @@ def cmd_audit(fix=False):
             for ln in sc['lines'].values():
                 voice[ln['who']].add(ch['id'])
                 vox_use[ln['vox']].add(ch['id'])
+    # the trailer may only show faces, creatures and places the film itself shows
+    trl_problems = []
+    tdir = os.path.join(ROOT, 'Trailer')
+    if os.path.isdir(tdir):
+        for fn in sorted(os.listdir(tdir)):
+            if re.match(r'^TRL\d\d.*\.md$', fn):
+                tch = parse_chapter(os.path.join(tdir, fn))
+                for sc in tch['scenes']:
+                    # trailer-only music, SFX and voices count as used — they are generated for the trailer
+                    for k in re.findall(r'\b(?:MUS|THM)_[A-Z0-9_]+\b', sc['meta']['MUSIC']):
+                        cue_use[k].add(tch['id'])
+                    for k in re.findall(r'\bSFX_[A-Z0-9_]+\b', sc['meta']['SFX'] + ' ' + sc['meta']['AMB']):
+                        sfx_use[k].add(tch['id'])
+                    for ln in sc['lines'].values():
+                        vox_use[ln['vox']].add(tch['id'])
+                    ids = set(CAST_ID_RE.findall(sc['meta']['CAST']))
+                    for sh in sc['shots']:
+                        ids |= set(CAST_ID_RE.findall(sh['CAST']))
+                        for k in re.findall(r'\bSFX_[A-Z0-9_]+\b', sh['SOUND']):
+                            sfx_use[k].add(tch['id'])
+                    for cid in sorted(ids):
+                        if (cid in looks or cid in extras or cid in creatures) and not use.get(cid):
+                            trl_problems.append(f"{sc['id']}: `{cid}` appears in no chapter — the trailer would need a sheet the film does not")
+                    for lid in re.findall(r'LOC_[A-Z0-9_]+', sc['meta']['LOC']):
+                        if lid in locs and not loc_use.get(lid):
+                            trl_problems.append(f"{sc['id']}: `{lid}` appears in no chapter")
     rep, edits = [], {}
     w = rep.append
     w('# ZERO-DRIFT AUDIT — AUTO-GENERATED (`tools/mbx.py audit`)\n')
@@ -742,11 +1067,14 @@ def cmd_audit(fix=False):
     for k in vox:
         if not vox_use.get(k):
             w(f'* voice `{k}` ({vox[k]["who"]}) not used')
+    w(f'\n## Trailer: {len(trl_problems)} sheets or places the film itself does not use\n')
+    rep.extend(f'* {t}' for t in trl_problems)
     os.makedirs(BUILD, exist_ok=True)
     with open(os.path.join(BUILD, 'usage_audit.md'), 'w', encoding='utf-8') as f:
         f.write('\n'.join(rep) + '\n')
     print(f'audit: {len(unused)} looks never on screen, {len(drift)} look rows drifted, '
-          f'{sum(1 for v in edits.values() if v[1] is None)} extra/creature/location PARTS drifted -> build/usage_audit.md')
+          f'{sum(1 for v in edits.values() if v[1] is None)} extra/creature/location PARTS drifted, '
+          f'{len(trl_problems)} trailer-only sheets -> build/usage_audit.md')
     if fix and edits:
         for path, kinds in ((CAST_MD, 'cast'), (LOC_MD, 'loc')):
             lines = open(path, encoding='utf-8').read().split('\n')

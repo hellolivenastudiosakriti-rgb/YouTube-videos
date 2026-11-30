@@ -19,3 +19,6 @@ Har look / extra / creature / location ka asli istemaal (CAST + shot tables) vs 
 
 ## Audio: 0 scene cues never placed · 0 SFX never used · 0 voices never used
 
+
+## Trailer: 0 sheets or places the film itself does not use
+

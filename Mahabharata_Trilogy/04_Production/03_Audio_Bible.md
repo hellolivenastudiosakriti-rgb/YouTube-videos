@@ -291,6 +291,21 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P3C10_I | "Ūrdhvabāhur virauṁy eṣa" | ELM | ancient solo male chant of the Sanskrit verse over a low drone, then a vast choir echo | 1:00 |
 | MUS_P3C10_Z | End credits — the trilogy | FLOW | THM_MAIN grand suite with every leitmotif, ending on the soft chorus syllables | 4:00 |
 
+### 2b. TRAILER CUES — `Trailer/TRL01_Trailer.md` (2:54). Sab FLOW; har cue apne theme master ko upload → remix/extend karke (film jaisi hi dhun). Title par film ka apna chant `MUS_P1C01_D` (koi nayi ELM generation nahi).
+| CUE | Moment | TOOL | PROMPT (base theme + trailer shape) | DUR |
+|---|---|---|---|---|
+| MUS_TRL_S1 | 0:00–0:06.5 — black, only a die rolling | SIL | NO MUSIC — dice and room tone only | 0:00 |
+| MUS_TRL_A | 0:06.5–0:24 — "प्रश्न": the blind king's question | FLOW | THM_KALA and THM_FRAME masters reduced to almost nothing: a sub-bass pulse every four seconds, a low tanpura drone, dry wooden clicks as sparse percussion, a distant male choir breathing without words; no melody; at the end one long conch-like low-brass swell that cuts dead | 0:20 |
+| MUS_TRL_B | 0:24–0:59 — "प्रतिज्ञा": vows and faces | FLOW | THM_MAIN as a trailer build in three steps: pakhawaj heartbeat at 72 BPM with one deep hit (earth drum and a short choir stab) on every new face; at 0:12 a string ostinato; at 0:22 chenda rolls and low brass; sixty-voice male chorus on open vowels at the peak; stops dead on one dry hit at 0:31 | 0:40 |
+| MUS_TRL_C | 0:59–1:18 — "सभा": the dice engine | FLOW | THM_SHAKUNI turned into a trailer engine: rattling dice-like wooden percussion is the groove, 84 BPM accelerating to 132 BPM across the cue, dry pizzicato strings, the creeping santoor chromatic motif, a sub-hit on every accent; ends on a hard stop with no tail | 0:25 |
+| MUS_TRL_S2 | 1:18–1:25.5 — Draupadī's question | SIL | MUSIC TO ZERO — only her voice and the hall's room tone | 0:00 |
+| MUS_TRL_D | 1:25.5–1:34 — the cloth, Bhīma's vow | FLOW | THM_DRAUPADI: a raw sarangi cry over a full orchestral swell with frame drums, building for eight seconds and ending on one gigantic drum hit | 0:15 |
+| MUS_TRL_E | 1:34–1:56 — forest, the needle, Karṇa | FLOW | THM_VAN strings with mountain wind into THM_KARNA: the solo bansuri in Marwa-like phrases over a slow low pulse, rising into a held radiant brass chord, noon heat | 0:25 |
+| MUS_TRL_F | 1:56–2:19 — "शंख": the war | FLOW | THM_WAR at 138 BPM as the trailer climax: massed dhol, nagara, chenda and pakhawaj rolls, low brass stabs, horn calls, a dissonant male choir, a hit on every bar; dips to a low pulse for four seconds in the middle, then slams back; ends on a rising riser and a hard cut | 0:25 |
+| MUS_TRL_S3 | 2:19–2:27 — Gāṇḍīva slips, Arjuna's question | SIL | MUSIC TO ZERO — only the thud, a heartbeat, his voice | 0:00 |
+| MUS_TRL_G | 2:27–2:36 — "काल": the form of Time | FLOW | THM_KALA at its largest: overtone throat-singing drone, a vast wordless choir and a sub-bass bloom, slow cymbal swells, the biggest sound of the trailer; ends abruptly where a bowstring twang takes over | 0:15 |
+| MUS_TRL_S4 | 2:48–2:54 — stinger | SIL | NO MUSIC — room tone, one die, one whisper | 0:00 |
+
 ---
 ## 3. SOUND EFFECTS LIBRARY (ElevenLabs SFX v2 — max 30 s; LOOP = seamless-loop option)
 | SFX | Sound | TOOL | PROMPT (ElevenLabs SFX v2) | LEN |
@@ -433,6 +448,16 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | SFX_AMB_CREMATION | Cremation ground | EL | cremation ground at dusk, pyre crackle, jackals far off | 30s LOOP |
 | SFX_AMB_STRI_FIELD | Field of the dead | EL | wind over a battlefield of the dead, crows, distant wailing | 30s LOOP |
 | SFX_AMB_ROOM_TONE | Silent hall | EL | room tone of a large timber hall with hundreds of people holding their breath | 30s LOOP |
+
+### Trailer hits (TRL01) — film ke apne vaadya (shankh, earth drum, shehnai) se bane, koi generic "Hollywood braam" nahi
+| SFX | Sound | TOOL | PROMPT (ElevenLabs SFX v2) | LEN |
+|---|---|---|---|---|
+| SFX_TRL_BRAAM | Card hit — conch braam | EL | a colossal cinematic low hit: a seashell conch blast and low brass layered on a single earth-drum strike, six-second decay into a sub rumble | 6s |
+| SFX_TRL_RISER | Riser into the hard cut | EL | a rising tension riser: a shehnai-like reed and strings sliding upward over a reversed cymbal swell, accelerating, ending abruptly at the peak | 6s |
+| SFX_TRL_SUBDROP | Sub drop | EL | a deep sub-bass drop with a dry wooden knock on top, chest-shaking, then silence | 3s |
+| SFX_TRL_WHOOSH | Fire whoosh (cards) | EL | a burst of fire passing close to the listener from left to right, ember crackle tail | 2s |
+| SFX_TRL_DICE_SLOW | One die, slow motion | EL | a single wooden die tumbling across a hard wooden board in extreme slow motion, every bounce a huge resonant knock with a long room tail, then dead stillness | 5s |
+| SFX_TRL_GOLD_FORM | Title forms | EL | molten metal hiss and ember crackle as glowing metal letters form, a low resonant shimmer underneath | 4s |
 
 ---
 ## 4. VOICE CASTING — locked voices (ElevenLabs Voice Design → save as "VOX_xx Name")

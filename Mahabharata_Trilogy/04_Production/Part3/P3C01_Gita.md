@@ -23,7 +23,7 @@
 **DIALOGUE**
 - L01 · SNJ_B · VOX_20 · [hoarse] मैं संजय हूँ, महाराज — आपको प्रणाम। शांतनुनंदन भीष्म मारे गए — भरतों के पितामह, सब योद्धाओं के शिखर, सब धनुर्धरों के आश्रय… आज कुरुपितामह शरशय्या पर लेटे हैं। {CE 6.14.3–4}
 - L02 · SNJ_B · VOX_20 · [low] जिनके बल के भरोसे आपके पुत्र ने जुआ खेला था — वे रण में शिखंडी के हाथों गिरे पड़े हैं। जिन्होंने काशी में अकेले रथ से सारे राजाओं को जीता, जो जामदग्न्य राम से लड़कर भी न मरे — वे आज शिखंडी के हाथों मारे गए। {CE 6.14.5–7}
-- L03 · DHR_C · VOX_02 · [broken] शिखंडी ने कुरुओं के वृषभ भीष्म को कैसे मारा? इन्द्र जैसे मेरे पिता रथ से कैसे गिरे? …भयंकर पीड़ा मुझमें समा रही है। शुरू से बताओ, संजय — सब कुछ। {CE 6.15.1, 6.15.4}
+- L03 · DHR_C · VOX_02 · [broken] शिखंडी ने कुरुओं के वृषभ भीष्म को कैसे मारा? इन्द्र जैसे मेरे पिता रथ से कैसे गिरे? …भयंकर पीड़ा मुझमें समा रही है। वहाँ जो कुछ हुआ, संजय — मुझे सब कुछ बताओ। {CE 6.15.1, 6.15.4, 6.15.72}
 
 ---
 
@@ -48,17 +48,22 @@
 
 ---
 
-## P3C01S03 · TITLE · ⏱ 0:25
+## P3C01S03 · "DHARMAKṢETRE…" — TITLE · ⏱ 0:25
 - **LOC:** LOC_KURU_PLAIN (pre-dawn)
 - **CAST:** —
-- **CE:** CREATIVE
-- **MUSIC:** MUS_P1C01_D (reuse the Part I chant stem — no new generation)
+- **CE:** 6.23.1 (Gītā 1.1); title card CREATIVE
+- **HOOK:** Andhe raja ka prashn — "unhone kya kiya, Sañjaya?" — poora Part III isi ka uttar hai.
+- **MUSIC:** MUS_P1C01_D (reuse the Part I chant stem — no new generation; chant enters only after L01 ends)
 - **SFX:** SFX_CONCH_FAR
+- **NOTE:** L01 ke saath screen par Hindi subtitle — "धर्मक्षेत्र कुरुक्षेत्र में, युद्ध की इच्छा से इकट्ठे हुए मेरे और पांडु के पुत्रों ने क्या किया, संजय?" (Sanskrit shlok sirf phusphusaahat mein; arth bola nahi jaata).
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | T2V | — | from Sañjaya's pupil: grey dawn, two oceans of men, an empty strip between them | — | — | SFX_CONCH_FAR (the Part I shell) |
+| 01 | 8 | T2V | — | from Sañjaya's pupil: grey dawn, two oceans of men, an empty strip between them | — | L01 | SFX_CONCH_FAR (the Part I shell) |
 | 02 | 8×2 | INS | — | title card | "महाभारत — भाग ३: कुरुक्षेत्र और स्वर्गारोहण" | — | chorus "म… हा… भा… र… त…" |
+
+**DIALOGUE**
+- L01 · DHR_C (V.O.) · VOX_02 · [whispers, slowly] धर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः। मामकाः पाण्डवाश्चैव किमकुर्वत संजय॥ {CE 6.23.1}
 
 ---
 

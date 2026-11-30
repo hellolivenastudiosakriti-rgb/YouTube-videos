@@ -4,7 +4,8 @@
 |---|---|---|---|---|
 | भाग १ — प्रतिज्ञा और सभा | 7 | 180 min 35 s | 1785 | 33,680 |
 | भाग २ — वन और शंख | 8 | 185 min 05 s | 1812 | 45,002 |
-| भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | 10 | 238 min 05 s | 2417 | 97,866 |
+| भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | 10 | 238 min 05 s | 2417 | 97,958 |
+| ट्रेलर (Trailer) | 1 | 2 min 54 s | 4 new + 64 film clips pulled | 0 new (25 lines cut from film takes) |
 
 ## P1C01 · शंखनाद — भाग १, अध्याय १ (≈0:00 – 21:05) — 21:05 · 212 clips (47 auto alt-takes)
 
@@ -283,7 +284,7 @@
 |---|---|---|---|---|---|---|
 | P3C01S01 | INT. DHṚTARĀṢṬRA'S CHAMBER — NIGHT, DAY TEN — "BHĪṢMA GIR GAYE" | 1:45 | LOC_HASTINAPURA_CHAMBERS | DHR_C SNJ_B | 6.14.1–7; 6.15.1, 6.15.4 | Part III shuru hota hai ant se — pitamah gir chuke hain. |
 | P3C01S02 | FLASHBACK — THE SAME ROOM, WEEKS EARLIER — VYĀSA'S GIFT | 1:15 | LOC_HASTINAPURA_CHAMBERS | VYA_B DHR_C SNJ_B | 6.2.4–13 | Raja ne dekhne se inkaar kiya — isliye ek saarathi ko poori duniya dekhne ki aankh mili. |
-| P3C01S03 | TITLE | 0:25 | LOC_KURU_PLAIN |  | CREATIVE |  |
+| P3C01S03 | "DHARMAKṢETRE…" — TITLE | 0:25 | LOC_KURU_PLAIN |  | 6.23.1 (Gītā 1.1); title card CREATIVE | Andhe raja ka prashn — "unhone kya kiya, Sañjaya?" — poora Part III isi ka uttar hai. |
 | P3C01S04 | EXT. BETWEEN THE ARMIES — THE CHARIOT — "MAIN NAHI LADOONGA" | 2:30 | LOC_KURU_PLAIN | ARJ_H KRS_C CR_HORSE_WHITE_ARJUNA CR_APE_BANNER | 6.23.32, 6.23.35, 6.23.47; 6.24.1–9 (Gītā 1.32–2.9) | Jahan Part II khatm hua tha — Gāṇḍīva rath ke farsh par. Aur Kṛṣṇa ka pehla vaakya thappad jaisa. |
 | P3C01S05 | EXT. THE CHARIOT — THE TEACHING | 3:30 | LOC_KURU_PLAIN | KRS_C ARJ_H BHS_D DRO_D X_SOLDIER_KURU X_SOLDIER_PANDAVA | 6.24.11–12, 6.24.20, 6.24.22, 6.24.47; 6.26.7–8 (Gītā 2.11–12, 2.20, 2.22, 2.47; 4.7–8) | Do senaon ke beech, ek rath par — insaan ke itihaas ki sabse lambi baatcheet. |
 | P3C01S06 | EXT. THE CHARIOT — THE FORM OF TIME — ELEVATION #1 OF PART III | 3:00 | LOC_KURU_PLAIN | KRS_C ARJ_H BHS_D DRO_D KRN_D DUR_E X_SOLDIER_KURU X_SOLDIER_PANDAVA | 6.33 (Gītā 11: "I wish to see" 11.3; divine eye 11.8; a thousand suns 11.12; the mouths 11.26–29; "kālo 'smi" 11.32; "nimittamātram" 11.33; "slain by me" 11.34; the plea 11.45–46; the gentle form 11.50–51) | Trilogy ki sabse badi chhavi — neela devta nahi, **Kaal**. |
@@ -429,6 +430,19 @@
 | P3C10S11 | EXT. THE SNAKE SACRIFICE — "ŪRDHVABĀHUR VIRAUMY EṢA" | 2:15 | LOC_SARPASATTRA | VAI_A JAN_A AST_A VYA_B X_PRIEST_BLACK X_BRAHMIN CR_SNAKES_SATTRA | 18.5.25 (Vaiśampāyana: "I have told you all of it"); 18.5.26–29 (the Sūta: Janamejaya, amazed; the rite completed; Āstīka pleased, having freed the serpents; the brahmins leave; the king returns from Takṣaśilā to Hāstinapura); 18.5.38 ("what is here is found elsewhere; what is not here is nowhere"); 18.5.46–50 (Vyāsa's four ślokas to Śuka: "thousands of mothers and fathers… with arms raised I cry, and no one hears me: from dharma come artha and kāma — why is it not followed?… dharma is eternal") | (film end) Uthi hui bhujaayein — aur koi nahi sunta. Yajña ki aakhri chingaari bujhti hai. |
 | P3C10S12 | END TITLES — THE TRILOGY | 4:00 | LOC_SARPASATTRA LOC_GANGA_TIRTHA LOC_KURU_PLAIN |  | CREATIVE (end titles; no dialogue) | — |
 
+## TRL01 · महाभारत — घोषणा ट्रेलर "प्रश्न" (0:00 – 2:54) — 2:54 · 4 clips (0 auto alt-takes)
+
+| Scene | Heading | Dur | LOC | Cast | CE | Hook |
+|---|---|---|---|---|---|---|
+| TRL01S01 | ACT 0 — प्रश्न — "KIM AKURVATA, SAÑJAYA?" | 0:24 |  |  | 6.23.1; 6.15.72; card 1.2.9 | Andhere mein ek paasa ludhakta hai; ek andha raja poochhta hai — "unhone kya kiya?" Aur Sañjaya ki aankh ki putli mein Kurukṣetra khul jaata hai. |
+| TRL01S02 | ACT I — प्रतिज्ञा — VOWS AND FACES | 0:35 |  |  | 1.94.88, 1.94.90; 1.103.13; 1.104.13 (the basket, image only); 1.126.9; 1.155.41–44; 1.216 (image only); 2.43 (image only) | Har chehra ek vachan ke saath aata hai — aur har vachan ke saath ek dhamaka. |
+| TRL01S03 | ACT II — सभा — "जितम्" | 0:35 |  |  | 2.44.18–19; 2.54.3; 2.58.26–27, 2.58.31, 2.58.37, 2.58.43; 2.60.7; 2.61.40–41 (image only); 2.61.45–46 | Paase ki taal tez hoti jaati hai — "jitam… jitam… jitam!" — aur phir ek aurat ka sawaal poori sabha ko chup kara deta hai. |
+| TRL01S04 | ACT IIb — वन से संधि तक — "SUĪ KĪ NOK" | 0:22 |  |  | 3.40 (image only); 3.149 (image only); 5.80.36; 5.57.18; 5.142 (image only); 5.144.22 | Devta se bhidant, pahaad jitna Hanumān — aur phir teen vaakya jo yuddh ko tay kar dete hain: ek kesh, ek suī, ek maa. |
+| TRL01S05 | ACT III — शंख — KURUKṢETRA | 0:23 |  |  | cards 1.2.10, 11.13.8 / 15.16.3; 6.23.12–15 (image only); 7.34.19; 7.28 (image only); 7.138.12–14 (image only); 7.154 (image only); 8.63.31–34 (image only); 9.55–57 (image only) | Shankh. Aur phir woh sab jo is dharti ne kabhi ek saath nahi dekha — chakravyūha upar se, parvat jaisa haathi, raat mein hazaaron deepak, aakaash mein ek rākṣasa, do rath aamne-saamne. |
+| TRL01S06 | ACT IIIb — काल — "KĀLO 'SMI" | 0:17 |  |  | 6.23.30 (image only); 6.23.32; 6.33.12 (image only); 6.33.32; 6.40.73 (image only — Gāṇḍīva lifted) | Duniya ka sabse bada dhanurdhar dhanush gira deta hai. Ek prashn. Phir aakaash mein hazaar sooraj — aur uttar. |
+| TRL01S07 | TITLE — "महाभारत" | 0:12 |  |  | 1.56.33; title cards CREATIVE | Paanch akshar, paanch hathode — "म… हा… भा… र… त". |
+| TRL01S08 | STINGER — "क्या जीता?" | 0:06 | LOC_DYUTA_SABHA |  | 2.58.41; 2.58.4–10 | Title ke baad — andha raja aage jhukta hai: "kya jeeta?" Paasa ghoomta hai… aur ruknne se pehle andhera. |
+
 ## Audio totals (from 03_Audio_Bible.md + scripts)
 
 | Item | Count | Minutes |
@@ -437,6 +451,8 @@
 | FLOW | 235 | 384:00 |
 | SIL | 10 | 0:00 |
 | THEME-FLOW | 17 | 46:00 |
-| ElevenLabs SFX defined (of which seamless loops) | 138 (45) | — |
+| TRAILER-FLOW | 7 | 2:45 |
+| TRAILER-SIL | 4 | 0:00 |
+| ElevenLabs SFX defined (of which seamless loops) | 144 (45) | — |
 | Voices defined (VOX) | 109 | — |
-| Dialogue + narration lines | 1357 | 176,548 characters for TTS/STS |
+| Dialogue + narration lines | 1358 | 176,640 characters for TTS/STS |

@@ -45,6 +45,8 @@
 | `T2V` | Text to Video | bina character ke shots: landscape, VFX, inserts | Quality tier par 4/6/8/10 s. |
 | `EXT` | Extend (pichhle clip ke last second se) | ek lamba continuous move (dam, charge) | 8 s clips, Lite se extend. Audio continuity sirf last second tak. |
 | `INS` | Image only (still / inset / title card) | title cards, shadow-puppet inlays ke still frames | edit mein Ken-Burns |
+| `PULL` | — (kuch generate nahi) | **sirf trailer:** film ka bana hua clip (SOURCE column) | compiler jaanchta hai ki clip film mein hai aur lip-sync take sahi hai (`P1C01S12-09.3`) |
+| `GFX` | — (edit mein) | **sirf trailer:** title card, title plate ke upar | text kabhi Veo prompt mein nahi jaata |
 
 **Shot ka sec column:** `8` = ek 8-second generation · `8×4` = chaar alag 8-second takes (dialogue lines alag-alag, ya coverage) · edit mein in clips ko kaat kar 2–5 sec ke shots banenge.
 
@@ -91,6 +93,7 @@ MBH/
   03_voices/  VOX_xx_test.wav                 04_music/  THM_*/  MUS_*/  (stems)
   05_sfx/     SFX_*.wav
   P1/ P1C01/ keyframes/  clips/  dx/  mx/  fx/  edit/  P1C01_master.mov
+  TRL/ TRL01/ pulls/ (film clips, naam wahi — P1C07S02-03.3.mov)  new/  mx/  fx/  gfx/  TRL01_master.mov  cutdowns/
 ```
 
 ---
@@ -129,8 +132,20 @@ MBH/
 * Cloud environment ka naam ab **"Mahabharata-Trilogy"** hai — personal, sirf is project ke liye; BORI e-text ke hosts allowed; iski setup script har naye session mein CE text `/opt/bori_ce` mein download karti hai. Aapke purane environments ("Akriti", "Default") aur unke sessions se iska koi lena-dena nahi.
 * BORI lookup tool: `04_Production/tools/mbh.py` (`python3 tools/mbh.py v 1.94.88`, `g REGEX`, `star 2 544`) — text © BORI repo mein nahi rakha; setup script se aata hai.
 
-## 10. AAPSE CHAHIYE (pending)
+## 10. TRAILER (TRL01 "प्रश्न", 2:54) — trailer pehle, film ke saath
+* Script `Trailer/TRL01_Trailer.md`, design `Trailer/TRAILER_BIBLE.md`, cut-downs `Trailer/TRL_CUTDOWNS.md` (60 · 30 · 15 · 6 s).
+* **Har frame film ka clip hai** (64 PULL) aur **har shabd film ka VO take** (25 lines, nayi TTS 0) — isliye trailer ke liye alag se generation lagbhag nahi (sirf title plate + ek slow-motion paasa = 4 clips).
+* Kram:
+  1. `build/TRL01_pull_list.csv` ke 64 film clips sabse pehle, sabse zyada takes ke saath (TRAILER_BIBLE §8 ka QC).
+  2. `build/TRL01_vo_pull.csv` ki 25 film lines ki VO.
+  3. 7 Flow Music cues (Audio Bible §2b) + 6 trailer hits.
+  4. `build/TRL01_EDL.md` par edit.
+  5. 8 cards, grade, mix, subtitles (`build/TRL01_subtitles_en.srt`, `_hi.srt`), cut-downs.
+* Yeh clips film mein dobara generate nahi hote — wahi takes film ke chapters mein lagte hain.
+
+## 11. AAPSE CHAHIYE (pending)
 1. **12 bane hue characters** ki images + naam → main unhe LOOK IDs se map karke DNA text unke hisaab se lock karunga.
 2. **Kathadeep workflow MD** (merge ke liye).
 3. **Prologue file** (Part I cold open se jodne ke liye).
-4. Paase ka final design: vibhītaka (Vedic) ya sone-vaiḍūrya jaise (Virāṭa 4.6.1) — default: **dark vibhītaka nuts** (Sabhā mein material CE mein nahi).
+4. Paase ka final design: vibhītaka (Vedic) ya sone-vaiḍūrya jaise (Virāṭa 4.6.1) — default: **dark vibhītaka nuts** (Sabhā mein material CE mein nahi). Trailer ka pehla aur aakhri shot bhi yahi paasa hai.
+5. Trailer ka release card "समीक्षित संस्करण (Critical Edition) पर आधारित" kehta hai; BORI ka naam card/credits mein lagane se pehle BORI se attribution wording confirm karein.
