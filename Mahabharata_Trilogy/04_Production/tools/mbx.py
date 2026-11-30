@@ -483,7 +483,7 @@ def trailer_row(sc, sh, film_shots, problems):
         if not cam and fcam:
             problems.append(f"{clip}: film clip {src} is a lip-sync take ({', '.join(fcam)}) but the trailer plays no line on it")
         act = fsh['ACTION'].strip()
-        row.update(src=src + take, cast=fsh['CAST'], film_secs=fsec,
+        row.update(src=src + take, cast=fsh['CAST'], film_secs=fsec, loc=' '.join(re.findall(r'LOC_[A-Z0-9_]+', fsc['meta']['LOC'])),
                    picture=fsh['CAMERA'] + (f" — {act}" if act not in ('', '—') else ''))
     elif mode == 'GFX':
         m = re.search(r'CARD\s*“([^”]*)”(?:\s*‖\s*EN\s*“([^”]*)”)?', sh['ACTION'])
@@ -493,7 +493,7 @@ def trailer_row(sc, sh, film_shots, problems):
         if cam:
             problems.append(f"{clip}: on-camera line on a graphics card")
     else:
-        row.update(src='NEW', cast=sh['CAST'], picture=sh['CAMERA'])
+        row.update(src='NEW', cast=sh['CAST'], picture=sh['CAMERA'], loc=' '.join(re.findall(r'LOC_[A-Z0-9_]+', sc['meta']['LOC'])))
         if cam:
             problems.append(f"{clip}: on-camera line {', '.join(cam)} in a newly generated shot — PULL the film clip that speaks it")
     return row
@@ -658,6 +658,45 @@ def trailer_outputs(ch, rows, film_lines, problems, check_only):
             cw = csv.writer(f)
             cw.writerow(['CUT', 'ROW', 'TRAILER_CLIP', 'SOURCE', 'TC_IN', 'TC_OUT', 'DUR', 'NOTE'])
             cw.writerows(cut_rows)
+    # every sheet and plate the trailer's clips need, in the order the trailer first needs them
+    chars, looks, groups, extras, creatures = load_cast()
+    locs = load_locations()
+    need, where = [], defaultdict(list)
+    for r in rows:
+        for xid in CAST_ID_RE.findall(r.get('cast', '')):
+            unit = sheet_unit(looks[xid]) if xid in looks else xid
+            if unit and unit not in need:
+                need.append(unit)
+            if unit:
+                where[unit].append(r['clip'])
+        for lid in r.get('loc', '').split():
+            if lid not in need:
+                need.append(lid)
+            where[lid].append(r['clip'])
+    md = [f"# {cid} — SHEETS & PLATES NEEDED (auto-generated) · pehle yeh images, phir clips\n",
+          'Har character look ki **pehli approved sheet** ko us character ki baaki sheets mein face-reference banaiye '
+          '(00_PRODUCTION_WORKFLOW.md niyam 2–3). Ek bhi sheet badli to uske saare clips dobara.\n']
+    nl = sum(1 for u in need if u in looks or u in groups)
+    md.append(f"**{nl} character / group sheets · {sum(1 for u in need if u in extras)} extras · "
+              f"{sum(1 for u in need if u in creatures)} creatures · {sum(1 for u in need if u in locs)} location plates**\n")
+    for u in need:
+        if u in looks:
+            l = looks[u]
+            md.append(f"\n### `{u}` — {chars.get(l['char'], {}).get('name', l['char'])} · {l['name']} · {l['age']}\n"
+                      f"Trailer: {', '.join(where[u])}\n```text\n{STYLE_SHEET}. Subject: {look_dna(l, chars)}. {SHEET_LAYOUT}.\n"
+                      f"Avoid: {SHEET_NEG}.\n```")
+        elif u in groups:
+            md.append(f"\n### `{u}` — group sheet\nTrailer: {', '.join(where[u])} · prompt: `01b_Cast_Census_GENERATED.md` §5")
+        elif u in extras:
+            md.append(f"\n### `{u}` — extras\nTrailer: {', '.join(where[u])}\n```text\n{STYLE_SHEET}. Crowd type sheet: "
+                      f"{extras[u]['dna']}; six varied individuals, full body.\n```")
+        elif u in creatures:
+            md.append(f"\n### `{u}` — creature\nTrailer: {', '.join(where[u])}\n```text\n{STYLE_SHEET}. Creature sheet: "
+                      f"{creatures[u]['dna']}.\n```")
+        elif u in locs:
+            md.append(f"\n### `{u}` — location plate\nTrailer: {', '.join(where[u])}\n```text\n{locs[u]['dna']}\n```")
+    with open(os.path.join(BUILD, f'{cid}_sheets_needed.md'), 'w', encoding='utf-8') as f:
+        f.write('\n'.join(md) + '\n')
     ch['pulls'] = len(pulls)
 
 

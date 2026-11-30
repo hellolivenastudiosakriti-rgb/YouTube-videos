@@ -74,8 +74,13 @@ Totals regenerate in `04_Production/05_Scene_Index_GENERATED.md` → "Audio tota
 | `04_Production/Trailer/TRAILER_BIBLE.md` | Trailer ka design: concept, beat sheet, hit map, music map, title cards, colour script, "5000-crore look" ke 12 niyam, mix/delivery, cut-downs, spoiler + CE guardrails, production order, launch kit |
 | `04_Production/Trailer/TRL01_Trailer.md` | Trailer ki shooting script — har shot ka TC aur film-clip SOURCE, har line ka `VO =` film take, EN/HI subtitles |
 | `04_Production/Trailer/TRL_CUTDOWNS.md` | 60 · 30 · 15 · 6 s cut-downs (wahi shots) |
+| `04_Production/Trailer/RUN_TRAILER_NOW.md` | **Trailer abhi banao** — 70 images → 68 clips → VO / SFX (bane hue) → Flow Music → edit → mix → upload, step by step |
+| `04_Production/Audio/` | `VOICE_CASTING_LIBRARY.csv` (har trailer voice ka ElevenLabs Voice Library ID + 2 vikalp), `ledgers/` (har bani VO / SFX file ka janm-praman) |
+| `04_Production/Legal/` | `RIGHTS_AND_PROVENANCE.md` (subscription, terms, ledger, authorship — kya sambhaalna hai), `DISCLAIMERS.md` (trailer 5 s, har episode 10 s, YouTube description, credits) |
 | `04_Production/build/` | Compiled output (neeche ki table) |
 | `04_Production/tools/mbx.py` | Compiler + census + zero-drift audit + trailer checks (sirf Python standard library) |
+| `04_Production/tools/el_generate.py` | ElevenLabs: VO (`vo`), SFX (`sfx`), Voice Changer (`sts`) — har file ki ledger row ke saath |
+| `04_Production/tools/provenance.py` | Flow / Flow Music se download hui files ka ledger (prompt + hash + plan + tareekh) |
 | `04_Production/tools/mbh.py` | BORI CE lookup (`v 9.62.68`, `ch 10.8`, `g REGEX 10`) — BORI ka text repo mein nahi rakha (© BORI); `SOURCES.md` dekhein |
 
 **`04_Production/build/`**
@@ -93,6 +98,7 @@ Totals regenerate in `04_Production/05_Scene_Index_GENERATED.md` → "Audio tota
 | `TRL01_subtitles_en.srt`, `TRL01_subtitles_hi.srt` | subtitles |
 | `TRL01_CE_sources.md` | har line aur card ka shlok |
 | `TRL01_cutdowns.csv` | cut-downs |
+| `TRL01_sheets_needed.md` | trailer ke 70 reference images, prompts ke saath, pehli zaroorat ke kram mein |
 
 ## Rebuild / check
 ```bash
