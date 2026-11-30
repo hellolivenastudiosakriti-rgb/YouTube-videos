@@ -1,0 +1,28 @@
+# NOW — naye chat mein sabse pehle yeh padho (1 Dec 2026)
+**Project:** Mahābhārata trilogy (BORI CE). Branch `ccr-43a322cd-rcdqbs`. Sab kuch repo mein hai; Captain se Hinglish mein, chhote jawaab.
+
+## Ab tak
+* 25 chapter scripts, bibles, compiler (`04_Production/tools/mbx.py all` / `audit` = 0 problems).
+* Trailer 2:54 (`04_Production/Trailer/`). Teaser 60 s = trailer ka CUT_60.
+* **Kathadeep bridge:** `kathadeep_bridge/` — MASTER + APPENDIX, `ANALYSIS_01Dec2026.md`, `MAHABHARAT_HANDOFF.md`, `jobs/TEASER60/`.
+* **Audio bana hua (ElevenLabs Creator):** trailer ki 25 lines (v4), teaser ki 5 OFF lines (Multilingual v2), 43 SFX.
+  * Files zip mein Captain ke paas; ledgers `04_Production/Audio/ledgers/`.
+* **Legal:** `04_Production/Legal/` (rights, disclaimers).
+
+## Captain ke faisle (1 Dec)
+1. Look: 5000-crore, ultra hyper-realistic; Iron Age sirf disclaimer mein. STY_MASTER update ho chuka.
+2. Pehle Hindi.
+3. Kṛṣṇa = Kathadeep ki Rāma wali awaaz (Arjun); Kathadeep ki baaki awaazein bhi; bache hue nayi.
+4. Google Vids 1080p, Omni 1.2 (5 Dec) ke baad video; tab tak frames / chehre / jagahen. Jagah ki continuity sakht.
+5. Poora trailer banega; pehle teaser (Captain manually).
+6. voice_id repo mein nahi: `04_Production/Audio/voice_ids.local.csv` (git-ignored, Captain ke paas copy).
+7. Kathadeep ke locked chehre wahi.
+
+## Agla kaam
+* Captain: teaser ki character list Kathadeep se milaana; portraits / plates / frames banana; 5 Dec ke baad Vids clips.
+* Claude: clips aate hi STS (`tools/el_generate.py sts`), speech-to-text jaanch, SFX / music mix, 60 s build, review page.
+* **Pending:**
+  * awaazon par Captain ka kaan (`jobs/TEASER60/audio.md` §2);
+  * kaunsa Google khaata;
+  * Flow Music terms ka PDF;
+  * BORI attribution wording.

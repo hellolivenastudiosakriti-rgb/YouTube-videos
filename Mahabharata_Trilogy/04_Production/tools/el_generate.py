@@ -41,6 +41,18 @@ def plan():
     return f"{d.get('tier')} ({d.get('status')}); used {d.get('character_count')}/{d.get('character_limit')}"
 
 
+def load_cast():
+    # names live in the repo; voice IDs only in the private, git-ignored Audio/voice_ids.local.csv (never zipped)
+    cast = {r['VOX']: r for r in csv.DictReader(open(os.path.join(ROOT, 'Audio', 'VOICE_CASTING_LIBRARY.csv'), encoding='utf-8'))}
+    loc = os.path.join(ROOT, 'Audio', 'voice_ids.local.csv')
+    if not os.path.exists(loc):
+        raise SystemExit('Audio/voice_ids.local.csv missing - put VOX,VOICE_ID rows there (private, not in git)')
+    for r in csv.DictReader(open(loc, encoding='utf-8')):
+        if r['VOX'] in cast:
+            cast[r['VOX']]['VOICE_ID'] = r['VOICE_ID']
+    return cast
+
+
 def ledger(out, row):
     path = os.path.join(out, 'ledger.csv')
     new = not os.path.exists(path)
@@ -62,7 +74,7 @@ def save(out, name, data, meta):
 
 
 def cmd_vo(out, model, lines_csv):
-    cast = {r['VOX']: r for r in csv.DictReader(open(os.path.join(ROOT, 'Audio', 'VOICE_CASTING_LIBRARY.csv'), encoding='utf-8'))}
+    cast = load_cast()
     vo = {(r['SCENE'], r['LINE']): r for r in csv.DictReader(open(os.path.join(ROOT, 'build', 'vo_all.csv'), encoding='utf-8'))}
     want, seen = [], set()
     for r in csv.DictReader(open(os.path.join(ROOT, lines_csv), encoding='utf-8')):
@@ -89,7 +101,7 @@ def cmd_vo(out, model, lines_csv):
             data, h = call(f'/v1/text-to-speech/{vid}?output_format=mp3_44100_192',
                            {'text': text, 'model_id': model, 'voice_settings': settings})
             layers.append(save(out, name, data, dict(
-                TOOL='ElevenLabs Text to Speech', ENDPOINT='/v1/text-to-speech', MODEL=model, VOICE_ID=vid,
+                TOOL='ElevenLabs Text to Speech', ENDPOINT='/v1/text-to-speech', MODEL=model, VOICE_ID='(local)',
                 VOICE_NAME=c['LIBRARY_NAME'], ACCOUNT_PLAN=acct, ASSET=f"{ln['VOX']} {k[0]} {k[1]}",
                 TEXT_OR_PROMPT=text, SETTINGS=json.dumps(settings), REQUEST_ID=h.get('request-id', ''),
                 HISTORY_ITEM_ID=h.get('history-item-id', ''), CHARACTER_COST=h.get('character-cost', ''))))
@@ -100,7 +112,7 @@ def cmd_vo(out, model, lines_csv):
                            + ['-filter_complex', f'amix=inputs={len(layers)}:normalize=1', os.path.join(out, mix)], check=True)
             data = open(os.path.join(out, mix), 'rb').read()
             os.remove(os.path.join(out, mix))
-            save(out, mix, data, dict(TOOL='ffmpeg amix (own edit)', ENDPOINT='—', MODEL=model, VOICE_ID=c['VOICE_ID'],
+            save(out, mix, data, dict(TOOL='ffmpeg amix (own edit)', ENDPOINT='—', MODEL=model, VOICE_ID='(local)',
                                       VOICE_NAME=c['LIBRARY_NAME'], ACCOUNT_PLAN=acct, ASSET=f"{ln['VOX']} {k[0]} {k[1]}",
                                       TEXT_OR_PROMPT=text, SETTINGS='layers: ' + ' '.join(os.path.basename(l) for l in layers),
                                       REQUEST_ID='', HISTORY_ITEM_ID='', CHARACTER_COST='0'))
@@ -132,7 +144,7 @@ def cmd_sfx(out, ids):
 
 
 def cmd_sts(out, vox_id, files):
-    cast = {r['VOX']: r for r in csv.DictReader(open(os.path.join(ROOT, 'Audio', 'VOICE_CASTING_LIBRARY.csv'), encoding='utf-8'))}
+    cast = load_cast()
     c = cast[vox_id]
     vid = c['VOICE_ID'].split('+')[0]
     acct = plan()
@@ -152,7 +164,7 @@ def cmd_sts(out, vox_id, files):
             data, h = r.read(), {k.lower(): v for k, v in r.headers.items()}
         save(out, f'{base}_{vox_id}_sts.mp3', data, dict(
             TOOL='ElevenLabs Voice Changer (speech to speech)', ENDPOINT='/v1/speech-to-speech',
-            MODEL='eleven_multilingual_sts_v2', VOICE_ID=vid, VOICE_NAME=c['LIBRARY_NAME'], ACCOUNT_PLAN=acct,
+            MODEL='eleven_multilingual_sts_v2', VOICE_ID='(local)', VOICE_NAME=c['LIBRARY_NAME'], ACCOUNT_PLAN=acct,
             ASSET=f'{vox_id} {base}', TEXT_OR_PROMPT=f'source: {os.path.basename(src)} sha256 {hashlib.sha256(audio).hexdigest()}',
             SETTINGS='{}', REQUEST_ID=h.get('request-id', ''), HISTORY_ITEM_ID=h.get('history-item-id', ''),
             CHARACTER_COST=h.get('character-cost', '')))

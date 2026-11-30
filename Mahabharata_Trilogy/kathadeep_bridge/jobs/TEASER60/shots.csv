@@ -1,0 +1,24 @@
+shot,adhyay,script_lines,kind,speaker,speaker_hi,text,source,frame,frame_status,est_s,start,music,note
+T00,teaser,,MU,,,disclaimer card (Legal/DISCLAIMERS.md §1),,GFX,,5,-0:05,silence,before 0:00; not counted in 60 s
+T01,teaser,,MU,,,black; first bounce of a die,,GFX,,1.0,0:00.0,silence,SFX_TRL_DICE_SLOW
+T02,teaser,TRL01S01-02,MU,—,—,,CE 2.54 (image),prompts/frames/T02.txt,todo,2.0,0:01.0,silence,"Vids 6 s; refs: SHK_B, OBJ_DICE, LOC_DYUTA_SABHA; DHR_C (OFF): धर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः। मामकाः पाण्डवाश्चैव किमकुर्वत संजय॥ (CE 6.23.1) — runs over T02–T05"
+T03,teaser,TRL01S01-03,MU,—,—,,CE 2.54 (image),prompts/frames/T03.txt,todo,1.5,0:03.0,silence,"Vids 4 s; refs: OBJ_DICE, OBJ_DICE_BOARD, LOC_DYUTA_SABHA"
+T04,teaser,TRL01S01-04,MU,—,—,,CE 6.2.9–12,prompts/frames/T04.txt,todo,3.5,0:04.5,MUS_TEASER [0:05],"Vids 8 s; refs: SNJ_B, LOC_HASTINAPURA_CHAMBERS"
+T05,teaser,TRL01S01-05,MU,—,—,,CE 6.23.1; 1.2.10,prompts/frames/T05.txt,todo,3.0,0:08.0,MUS_TEASER,"Vids 8 s; refs: X_SOLDIER_KURU, X_SOLDIER_PANDAVA, LOC_KURU_PLAIN"
+T06,teaser,TRL01S02-01,ON,BHS_A,देवव्रत,अद्य प्रभृति मे दाश ब्रह्मचर्यं भविष्यति।,CE 1.94.88,prompts/frames/T06.txt,todo,4.0,0:11.0,MUS_TEASER hit,"Vids 8 s; refs: BHS_A, LOC_DASA_SETTLEMENT"
+T07,teaser,TRL01S02-03,OFF,VO (sky),आकाशवाणी,भीष्म… यह भीष्म है… भीष्म…,CE 1.94.90,prompts/frames/T07.txt,todo,2.0,0:15.0,MUS_TEASER choir,"Vids 6 s; refs: BHS_A, X_KING, LOC_DASA_SETTLEMENT"
+T08,teaser,TRL01S02-07,ON,KRN_B,कर्ण,पार्थ! जो कुछ तुमने किया है — वह सब मैं इन सबके सामने उससे बढ़कर करूँगा।,CE 1.126.9,prompts/frames/T08.txt,todo,5.0,0:17.0,MUS_TEASER hit,"Vids 8 s; refs: KRN_B, LOC_RANGABHUMI"
+T09,teaser,TRL01S02-09,MU,—,—,,CE 1.155.41–44,prompts/frames/T09.txt,todo,3.0,0:22.0,MUS_TEASER swell,"Vids 6 s; refs: DRP_A, OBJ_FIRE_ALTAR, LOC_DRUPADA_ALTAR"
+T10,teaser,TRL01S03-04,ON,SHK_B,शकुनि,जितम्।,CE 2.54.3,prompts/frames/T10.txt,todo,1.0,0:25.0,MUS_TEASER dice,"Vids 4 s; refs: SHK_B, LOC_DYUTA_SABHA"
+T11,teaser,TRL01S03-07,ON,YUD_D,युधिष्ठिर,"ऐसी पांचाली से — मैं यह दाँव खेलता हूँ, सौबल।",CE 2.58.37,prompts/frames/T11.txt,todo,3.0,0:26.0,MUS_TEASER,"Vids 6 s; refs: YUD_D, LOC_DYUTA_SABHA"
+T12,teaser,TRL01S03-10,ON,SHK_B,शकुनि,जितम्!,CE 2.58.43,prompts/frames/T12.txt,todo,1.5,0:29.0,hard stop,"Vids 4 s; refs: SHK_B, OBJ_DICE, LOC_DYUTA_SABHA"
+T13,teaser,TRL01S03-11,ON,DRP_C,द्रौपदी,"सभा में उस जुआरी से पूछो — पहले तुमने किसे हारा था — स्वयं को, या मुझे?",CE 2.60.7,prompts/frames/T13.txt,todo,6.0,0:30.5,silence,"Vids 8 s; refs: DRP_C, LOC_WOMENS_QUARTERS"
+T14,teaser,TRL01S03-15,ON,BHM_D,भीम,"यदि युद्ध में इस पापी, कुलकलंक भारत की छाती बलपूर्वक चीरकर मैं इसका रक्त न पीऊँ!",CE 2.61.45–46,prompts/frames/T14.txt,todo,5.5,0:36.5,MUS_TEASER build,"Vids 8 s; refs: BHM_D, LOC_DYUTA_SABHA"
+T15,teaser,TRL01S05-03,MU,—,—,,CE 6.23.12,prompts/frames/T15.txt,todo,2.0,0:42.0,MUS_TEASER war,"Vids 6 s; refs: BHS_D, OBJ_CONCH_BHISHMA, LOC_KURU_PLAIN"
+T16,teaser,TRL01S05-07,MU,—,—,,CE 7.33–34,prompts/frames/T16.txt,todo,1.5,0:44.0,MUS_TEASER war,"Vids 6 s; refs: X_SOLDIER_KURU, LOC_KURU_PLAIN"
+T17,teaser,TRL01S05-10,MU,—,—,,CE 7.138.12–14,prompts/frames/T17.txt,todo,1.0,0:45.5,MUS_TEASER war,"Vids 6 s; refs: X_SOLDIER_KURU, LOC_KURU_PLAIN"
+T18,teaser,TRL01S06-01,MU,—,—,,CE 6.23.30,prompts/frames/T18.txt,todo,2.0,0:46.5,silence,"Vids 6 s; refs: ARJ_H, OBJ_GANDIVA, LOC_KURU_PLAIN"
+T19,teaser,TRL01S06-04,OFF,KRS_C,कृष्ण,कालोऽस्मि लोकक्षयकृत् प्रवृद्धः —,CE 6.33.12; 6.33.32,prompts/frames/T19.txt,todo,3.0,0:48.5,MUS_TEASER Kāla,"Vids 8 s; refs: CR_HORSE_WHITE_ARJUNA, LOC_KURU_PLAIN"
+T20,teaser,TRL01S06-07,MU,—,—,,CE 6.40.73,prompts/frames/T20.txt,todo,2.0,0:51.5,twang → black,"Vids 6 s; refs: ARJ_H, CR_APE_BANNER, CR_HORSE_WHITE_ARJUNA, LOC_KURU_PLAIN"
+T21,teaser,,MU,,,GFX: महाभारत — molten-gold title (TRAILER_BIBLE §6) + Flow Music choir,,GFX,,4.0,0:53.5,title,
+T22,teaser,,OFF,VAI_A,वैशंपायन,GFX: भाग १ — प्रतिज्ञा और सभा · जल्द · समीक्षित संस्करण (Critical Edition) पर आधारित,CE 1.56.33,GFX,,2.5,0:57.5,title,"VAI_A (OFF): जो यहाँ है, वही अन्यत्र है; जो यहाँ नहीं, वह कहीं नहीं। (CE 1.56.33)"
