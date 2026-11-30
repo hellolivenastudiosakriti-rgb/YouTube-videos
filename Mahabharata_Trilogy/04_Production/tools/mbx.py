@@ -10,6 +10,7 @@ Commands (run from anywhere):
                                      build/<chapter>_vo.csv, build/cue_sheet.csv,
                                      build/sfx_usage.csv, 05_Scene_Index_GENERATED.md
   python3 tools/mbx.py check      -> validation only (unknown IDs, missing DNA, timing)
+  python3 tools/mbx.py audit [--fix] -> build/usage_audit.md: unused looks/locations/cues, PARTS and USED IN drift
   python3 tools/mbx.py all        -> census + locations + compile
 """
 import csv, os, re, sys
@@ -118,11 +119,26 @@ def cmd_census():
             ps.update(looks[lid]['parts'])
         return [p for p in PARTS if p in ps]
 
+    # who actually speaks in each part — counted from the dialogue lines of the scripts
+    # (a character with a voice who never speaks in a part needs no voice work there)
+    spoken = defaultdict(set)
+    vox2char = {c['vox']: cid for cid, c in chars.items() if c['vox'] not in ('—', '')}
+    for ch in all_chapters():
+        for sc in ch['scenes']:
+            for ln in sc['lines'].values():
+                if ln['vox'] == '—':
+                    continue
+                if ln['who'] in looks:
+                    spoken[ch['id'][:2]].add(looks[ln['who']]['char'])
+                elif ln['vox'] in vox2char:
+                    spoken[ch['id'][:2]].add(vox2char[ln['vox']])
+    spoken['ALL'] = set().union(*[spoken[p] for p in PARTS])
+
     stats = {}
     for p in PARTS + ('ALL',):
         sel = [l for l in looks.values() if p == 'ALL' or p in l['parts']]
         cset = OrderedDict((l['char'], 1) for l in sel)
-        speaking = [c for c in cset if chars.get(c, {}).get('vox', '—') not in ('—', '')]
+        speaking = sorted(spoken[p])
         tiers = defaultdict(int)
         for c in cset:
             tiers[chars[c]['tier']] += 1
@@ -609,6 +625,154 @@ def cmd_compile(check_only=False):
     return problems
 
 
+
+# ---------------------------------------------------------------- audit (zero drift)
+CAST_ID_RE = re.compile(r'\b[A-Z][A-Z0-9]*(?:_[A-Z0-9]+)+\b')
+
+
+def all_chapters():
+    chapters = []
+    for part_dir in ('Part1', 'Part2', 'Part3'):
+        d = os.path.join(ROOT, part_dir)
+        if not os.path.isdir(d):
+            continue
+        for fn in sorted(os.listdir(d)):
+            if re.match(r'^P[123]C\d\d.*\.md$', fn):
+                chapters.append(parse_chapter(os.path.join(d, fn)))
+    return [c for c in chapters if c['id']]
+
+
+def compact_chapters(chs):
+    chs = sorted(set(chs))
+    out, i = [], 0
+    while i < len(chs):
+        j = i
+        while j + 1 < len(chs) and chs[j + 1][:3] == chs[i][:3] and int(chs[j + 1][3:]) == int(chs[j][3:]) + 1:
+            j += 1
+        out.append(chs[i] if i == j else f'{chs[i]}–{chs[j]}')
+        i = j + 1
+    return ', '.join(out)
+
+
+def expand_used(s):
+    res = set()
+    for a, b in re.findall(r'(P[123]C\d\d)(?:\s*[–-]\s*(P[123]C\d\d))?', s):
+        if b and a[:3] == b[:3]:
+            for n in range(int(a[3:]), int(b[3:]) + 1):
+                res.add(f'{a[:3]}{n:02d}')
+        else:
+            res.add(a)
+    return res
+
+
+def cmd_audit(fix=False):
+    """Every look / extra / creature / location must be used where the bibles say it is —
+    no more, no less — so the census counts exactly the sheets production needs."""
+    chars, looks, groups, extras, creatures = load_cast()
+    locs = load_locations()
+    cues, sfx, vox = load_audio()
+    use, voice, loc_use, cue_use, sfx_use, vox_use = (defaultdict(set) for _ in range(6))
+    for ch in all_chapters():
+        for sc in ch['scenes']:
+            for cid in CAST_ID_RE.findall(sc['meta']['CAST']):
+                use[cid].add(ch['id'])
+            for sh in sc['shots']:
+                for cid in CAST_ID_RE.findall(sh['CAST']):
+                    use[cid].add(ch['id'])
+                for k in re.findall(r'\bSFX_[A-Z0-9_]+\b', sh['SOUND']):
+                    sfx_use[k].add(ch['id'])
+            for lid in re.findall(r'LOC_[A-Z0-9_]+', sc['meta']['LOC']):
+                loc_use[lid].add(ch['id'])
+            for k in re.findall(r'\b(?:MUS|THM)_[A-Z0-9_]+\b', sc['meta']['MUSIC']):
+                cue_use[k].add(ch['id'])
+            for k in re.findall(r'\bSFX_[A-Z0-9_]+\b', sc['meta']['SFX'] + ' ' + sc['meta']['AMB']):
+                sfx_use[k].add(ch['id'])
+            for ln in sc['lines'].values():
+                voice[ln['who']].add(ch['id'])
+                vox_use[ln['vox']].add(ch['id'])
+    rep, edits = [], {}
+    w = rep.append
+    w('# ZERO-DRIFT AUDIT — AUTO-GENERATED (`tools/mbx.py audit`)\n')
+    w('Har look / extra / creature / location ka asli istemaal (CAST + shot tables) vs bible ke PARTS aur USED IN.\n')
+    # looks
+    unused = [l for l in looks if not use.get(l)]
+    w(f'## 1. Looks never on screen: {len(unused)}\n')
+    for l in unused:
+        vo = sorted(voice.get(l, ()))
+        w(f"* `{l}` ({looks[l]['char']}) — PARTS {','.join(looks[l]['parts'])}"
+          + (f" — voice only in {compact_chapters(vo)}" if vo else ' — not used at all'))
+    drift = []
+    for l, lk in looks.items():
+        act = use.get(l)
+        if not act:
+            continue
+        act_parts = [p for p in PARTS if any(c.startswith(p) for c in act)]
+        if expand_used(lk['used']) != act or act_parts != lk['parts']:
+            drift.append((l, lk, act, act_parts))
+    w(f'\n## 2. Looks whose PARTS / USED IN differ from the scripts: {len(drift)}\n')
+    for l, lk, act, act_parts in drift:
+        w(f"* `{l}` PARTS {','.join(lk['parts'])} → {','.join(act_parts)} · USED IN `{lk['used']}` → `{compact_chapters(act)}`")
+        edits[l] = (','.join(act_parts), compact_chapters(act))
+    # extras / creatures / locations
+    for title, table in (('Extras', extras), ('Creatures', creatures), ('Locations', locs)):
+        src = loc_use if title == 'Locations' else use
+        un = [k for k in table if not src.get(k)]
+        dr = []
+        for k, v in table.items():
+            act = src.get(k)
+            if act:
+                ap = [p for p in PARTS if any(c.startswith(p) for c in act)]
+                if ap != v['parts']:
+                    dr.append((k, v['parts'], ap))
+                    edits[k] = (','.join(ap), None)
+        w(f'\n## {title}: {len(un)} never used, {len(dr)} with wrong PARTS\n')
+        for k in un:
+            w(f"* unused `{k}` — PARTS {','.join(table[k]['parts'])}")
+        for k, old, new in dr:
+            w(f"* `{k}` PARTS {','.join(old)} → {','.join(new)}")
+    # audio
+    w(f"\n## Audio: {len([k for k in cues if k.startswith('MUS_') and not cue_use.get(k)])} scene cues never placed · "
+      f"{len([k for k in sfx if not sfx_use.get(k)])} SFX never used · {len([k for k in vox if not vox_use.get(k)])} voices never used\n")
+    for k in cues:
+        if k.startswith('MUS_') and not cue_use.get(k):
+            w(f'* cue `{k}` not placed in any scene')
+    for k in sfx:
+        if not sfx_use.get(k):
+            w(f'* SFX `{k}` not used')
+    for k in vox:
+        if not vox_use.get(k):
+            w(f'* voice `{k}` ({vox[k]["who"]}) not used')
+    os.makedirs(BUILD, exist_ok=True)
+    with open(os.path.join(BUILD, 'usage_audit.md'), 'w', encoding='utf-8') as f:
+        f.write('\n'.join(rep) + '\n')
+    print(f'audit: {len(unused)} looks never on screen, {len(drift)} look rows drifted, '
+          f'{sum(1 for v in edits.values() if v[1] is None)} extra/creature/location PARTS drifted -> build/usage_audit.md')
+    if fix and edits:
+        for path, kinds in ((CAST_MD, 'cast'), (LOC_MD, 'loc')):
+            lines = open(path, encoding='utf-8').read().split('\n')
+            for i, ln in enumerate(lines):
+                c = ln.split('|')
+                if len(c) < 5:
+                    continue
+                k = c[1].strip()
+                if k not in edits:
+                    continue
+                parts, used = edits[k]
+                if k in looks and kinds == 'cast':
+                    c[5] = f' {parts} '
+                    notes = dict(re.findall(r'(P[123]C\d\d)\s*(\([^)]*\))', lk_used := looks[k]['used']))
+                    toks = [t + (' ' + notes[t] if t in notes else '') for t in used.split(', ')]
+                    c[7] = f" {', '.join(toks)} "
+                elif (k in extras or k in creatures) and kinds == 'cast':
+                    c[3] = f' {parts} '
+                elif k in locs and kinds == 'loc':
+                    c[3] = f' {parts} '
+                else:
+                    continue
+                lines[i] = '|'.join(c)
+            open(path, 'w', encoding='utf-8').write('\n'.join(lines))
+        print('fixed PARTS / USED IN in the bibles')
+
 if __name__ == '__main__':
     cmd = sys.argv[1] if len(sys.argv) > 1 else 'all'
     if cmd == 'census':
@@ -619,6 +783,8 @@ if __name__ == '__main__':
         cmd_compile()
     elif cmd == 'check':
         cmd_compile(check_only=True)
+    elif cmd == 'audit':
+        cmd_audit(fix='--fix' in sys.argv)
     elif cmd == 'all':
         cmd_census(); cmd_locations(); cmd_compile()
     else:

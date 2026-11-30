@@ -438,5 +438,5 @@
 | SIL | 10 | 0:00 |
 | THEME-FLOW | 17 | 46:00 |
 | ElevenLabs SFX defined (of which seamless loops) | 138 (45) | — |
-| Voices defined (VOX) | 132 | — |
+| Voices defined (VOX) | 109 | — |
 | Dialogue + narration lines | 1357 | 176,548 characters for TTS/STS |

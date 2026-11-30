@@ -1,0 +1,21 @@
+# ZERO-DRIFT AUDIT — AUTO-GENERATED (`tools/mbx.py audit`)
+
+Har look / extra / creature / location ka asli istemaal (CAST + shot tables) vs bible ke PARTS aur USED IN.
+
+## 1. Looks never on screen: 0
+
+
+## 2. Looks whose PARTS / USED IN differ from the scripts: 0
+
+
+## Extras: 0 never used, 0 with wrong PARTS
+
+
+## Creatures: 0 never used, 0 with wrong PARTS
+
+
+## Locations: 0 never used, 0 with wrong PARTS
+
+
+## Audio: 0 scene cues never placed · 0 SFX never used · 0 voices never used
+

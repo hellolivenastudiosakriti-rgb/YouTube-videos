@@ -20,7 +20,7 @@
 | LOC_SARPASATTRA | सर्पसत्र मंडप, तक्षशिला | P1,P2,P3 | vast open sacrificial pavilion of sal timber posts and woven-mat roof on a mud-brick platform, a deep brick-lined fire altar with flames twenty feet high, ghee pots, kuśa grass, rows of priests, smoke rising into the sky, the stone city of Takṣaśilā on hills behind | dusk; night (fire banked); grey dawn (fire dying); ridge above the empty pavilion |
 | LOC_KURU_PLAIN | कुरुक्षेत्र (हिरण्वती तट सहित) | P1,P2,P3 | an endless flat plain of red-brown earth beside the small Hiraṇvatī river, scattered thorn trees, two vast armies of chariots, elephants and infantry facing each other across an empty strip, forests of banner poles, dust | pre-dawn mist; sunrise; harsh noon; sunset; night with torches; aftermath (strewn with dead); Hiraṇvatī bank in fog (Citrāṅgada's 3-year duel, 1.95.8) |
 | LOC_KURU_ARROWBED | शरशय्या स्थल | P3 | a cleared patch of the battlefield where Bhīṣma lies on arrows, a ring of guards and low cloth tents around him, banners lowered, an arrow-spring of water in the earth | sunset day 10; night; changing seasons over 58 nights (dry → misty winter → Māgha bright fortnight) |
-| LOC_GANGA_HASTINAPURA | गंगा तट, हस्तिनापुर | P1,P2,P3 | a broad grey-green Gaṅgā with black river-stones, sand bars, reed beds and bathing steps of packed earth and stone, sal forest on the far bank | blue fog pre-dawn; noon glare (Karṇa's prayer); dusk; night of the dead (moon on water) |
+| LOC_GANGA_HASTINAPURA | गंगा तट, हस्तिनापुर | P1,P2 | a broad grey-green Gaṅgā with black river-stones, sand bars, reed beds and bathing steps of packed earth and stone, sal forest on the far bank | blue fog pre-dawn; noon glare (Karṇa's prayer); dusk; night of the dead (moon on water) |
 | LOC_GANGA_ARROWDAM | गंगा — बाणों का बाँध | P1 | a stretch of the Gaṅgā shrunk to a trickle over wet sand with flapping fish; upstream a wall-lattice of thousands of arrows across the riverbed holding back a bulging mass of water | late-afternoon golden backlight; spray; dam-burst |
 | LOC_HASTINAPURA_CITY | हस्तिनापुर नगर | P1,P2,P3 | an Iron-Age capital: mud-brick ramparts with timber palisades and a moat, tall timber gates, streets of packed earth, houses of mud-brick and sal timber with thatch and tiled roofs, the palace compound on a rise | morning crowds; festival decoration (P2 Kṛṣṇa's arrival); pre-dawn departure; omens (eclipse, storm) |
 | LOC_HASTINAPURA_COURT | हस्तिनापुर राजसभा | P1,P2,P3 | the great royal assembly hall: rows of carved sal-timber pillars, lime-plastered walls with ochre paintings, raised throne platform with lion-footed seats, oil-lamp niches, high clerestory light | day; night councils; embassy day (packed with kings); coronation (P3) |
@@ -39,7 +39,7 @@
 | LOC_STOREROOM | कोठार (घी के घड़े) | P1 | a cold palace storeroom with rows of 101 clay ghee-pots on straw | lamp light |
 | LOC_PRAMANAKOTI | प्रमाणकोटि | P1 | a Gaṅgā pleasure ground: pavilions of coloured cloth and blankets, a feast laid out, a high bank over a deep fast current | day; moonlit night; underwater |
 | LOC_PALACE_GROUNDS | राजोद्यान / क्रीड़ा-भूमि | P1 | palace grounds with fruit trees, a dusty wrestling and play field, a dry stone-lined well | day |
-| LOC_PALACE_KITCHEN | राजकीय रसोई / भोजनशाला | P1,P2 | a big kitchen of clay hearths and copper pots, smoke, servers; a long dining hall of mats | day |
+| LOC_PALACE_KITCHEN | राजकीय रसोई / भोजनशाला | P1 | a big kitchen of clay hearths and copper pots, smoke, servers; a long dining hall of mats | day |
 | LOC_DRONA_ASHRAMA | द्रोण का आश्रम | P1 | a training ground with a tall tree, target posts, a thatched hut with a clay lamp | dawn; night |
 | LOC_SAL_FOREST | शाल वन | P1 | a dense sal forest with shafts of light; Ekalavya's clearing with a clay image of Droṇa under a tree | day; morning |
 | LOC_GANGA_SHALLOWS | गंगा का उथला जल | P1 | warm shallows of the Gaṅgā with sandbanks | day |
@@ -59,7 +59,7 @@
 | LOC_TIRTHA_FORDS | पाँच तीर्थ | P1,P2 | five sacred river fords with crocodiles in the shallows | day |
 | LOC_PRABHASA | प्रभास | P1,P3 | a wild western sea-shore with dunes and tall eraka reeds | day; drunken dusk |
 | LOC_RAIVATAKA | रैवतक पर्वत | P1 | a hill festival above Dvārakā: music, dancing Yādavas, a shrine | festival day |
-| LOC_DVARAKA_SUDHARMA | सुधर्मा सभा, द्वारका | P1,P2 | the Yādava assembly hall: carved timber, sea light, wine and food | day |
+| LOC_DVARAKA_SUDHARMA | सुधर्मा सभा, द्वारका | P1 | the Yādava assembly hall: carved timber, sea light, wine and food | day |
 | LOC_DVARAKA_CITY | द्वारका नगरी | P2,P3 | a coastal city behind sea-walls, white-plastered houses | day; the sea swallowing the city |
 | LOC_DVARAKA_CHAMBER | कृष्ण का शयनकक्ष | P2 | Kṛṣṇa's chamber: a bed with a seat at its head and space at its foot | dawn |
 | LOC_YAMUNA_GROVE | यमुना तट उपवन | P1 | a shady grove by the Yamunā on a hot afternoon | afternoon; the river darkening into a column of mist |
@@ -89,8 +89,6 @@
 | LOC_TAPOVANA | तपोवन | P2,P3 | a forest of ascetics, fires and huts | day; night; a fire pit |
 | LOC_HIRANVATI_CAMP | हिरण्वती तट शिविर | P2,P3 | the Pāṇḍava camp on the Hiraṇvatī: tents, horse lines, smiths, fires | day; night |
 | LOC_KAURAVA_CAMP | कौरव शिविर | P2,P3 | the vast Kaurava camp: richer tents, elephants, banners; later empty and silent | night; dusk with jackals |
-| LOC_BHISHMA_TENT | भीष्म का शिविर | P3 | a large plain white tent, a low seat, weapons on a stand, one lamp | night |
-| LOC_DREAM_KAILASA | स्वप्न — श्वेत पर्वत | P3 | a white mountain with a lake of nectar, seen in a dream | dream dawn |
 | LOC_BANYAN_NIGHT | वटवृक्ष (रात्रि) | P3 | a huge banyan in a forest, thousands of sleeping crows | night |
 | LOC_PANDAVA_CAMP_NIGHT | पांडव शिविर (सौप्तिक) | P3 | the Pāṇḍava camp at night: gate, sleeping tents, horse lines | night; fire; ashes at dawn |
 | LOC_DVAIPAYANA_LAKE | द्वैपायन सरोवर | P3 | a forest lake with tall reed banks and a muddy shore, its surface unnaturally still and hard-looking where Duryodhana has "stiffened" the water (9.30.2–3), hunters' tracks in the mud | afternoon; the water breaking as he rises |

@@ -447,15 +447,10 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | VOX_03 | Vidura | razor-sharp calm mid-baritone, crystalline diction, warm | Natural · 0.9 · 0.2 |
 | VOX_04A | Kuntī (15) | girl of fifteen, soft, curious, frightened | Natural · 0.85 · 0.3 |
 | VOX_04 | Kuntī | woman 35–70, soft-spoken alto with steel underneath, restrained grief | Natural · 0.9 · 0.3 |
-| VOX_05K | Yudhiṣṭhira (boy) | serious gentle boy of fourteen | Natural · 0.85 · 0.2 |
 | VOX_05 | Yudhiṣṭhira | mild warm baritone, measured and truthful, can turn flat and stone-cold | Natural · 0.9 · 0.2 |
-| VOX_05B | Yudhiṣṭhira (old) | very old man, quiet, serene | Natural · 0.9 · 0.2 |
-| VOX_06K | Bhīma (boy) | boy of twelve with a huge chesty voice, laughing | Natural · 0.85 · 0.35 |
 | VOX_06 | Bhīma | giant man, booming chesty bass, laughs loudly, roars in rage | Creative · 0.85 · 0.4 |
-| VOX_07K | Arjuna (boy) | bright eager boy of twelve | Natural · 0.85 · 0.25 |
 | VOX_07Y | Arjuna (16–19) | proud youth, clear light baritone, hurt easily | Natural · 0.85 · 0.3 |
 | VOX_07 | Arjuna | focused baritone, quiet intensity, can break | Natural · 0.9 · 0.3 |
-| VOX_07B | Arjuna (85) | old man of eighty-five, tired, gentle | Natural · 0.9 · 0.2 |
 | VOX_08N | Nakula | smooth aristocratic tenor, warm | Natural · 0.85 · 0.3 |
 | VOX_08S | Sahadeva | sharp intense tenor, clipped, can hiss | Natural · 0.85 · 0.35 |
 | VOX_09 | Karṇa | deep resonant baritone like distant thunder, proud and wounded, slows when hurt | Natural · 0.9 · 0.3 |
@@ -464,7 +459,6 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | VOX_11 | Śakuni | silky ice-cold tenor, soft, amused, every word deliberate | Natural · 0.9 · 0.3 |
 | VOX_12 | Draupadī | low clear mezzo, razor-sharp royal fire, dignity that breaks but never bends | Natural · 0.9 · 0.35 |
 | VOX_13 | Kṛṣṇa | warm velvety baritone with a smile in it, playful, then bottomlessly still | Natural · 0.9 · 0.3 |
-| VOX_13B | Kṛṣṇa (85) | the same voice aged to eighty-five, quieter, breathier | Natural · 0.9 · 0.2 |
 | VOX_14 | Droṇa | dry steel-edged elder baritone, military precision | Natural · 0.9 · 0.25 |
 | VOX_15E | Ekalavya | pure serene youthful tenor | Natural · 0.85 · 0.3 |
 | VOX_15V | Vikarṇa | young baritone trembling with courage | Natural · 0.85 · 0.35 |
@@ -481,7 +475,6 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | VOX_23 | Gaṅgā | timeless calm woman, voice echoing like a cave under water | Robust · 0.9 · 0.2 |
 | VOX_24 | Ākāśavāṇī (sky-voice) | soft layered chorus of male and female whispers in perfect unison | Robust · 0.85 · 0.1 |
 | VOX_25 | Ambā | young woman, fierce and proud | Natural · 0.85 · 0.35 |
-| VOX_26 | Pāṇḍu | gentle melancholic baritone | Natural · 0.85 · 0.25 |
 | VOX_27 | Adhiratha | simple warm charioteer, older | Natural · 0.85 · 0.25 |
 | VOX_28 | Mādrī | sweet young woman, resolute | Natural · 0.85 · 0.3 |
 | VOX_29 | Yuyutsu | calm honest voice | Natural · 0.85 · 0.2 |
@@ -489,13 +482,10 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | VOX_31 | Aśvatthāman | fierce wild baritone that becomes grief-mad | Creative · 0.85 · 0.45 |
 | VOX_32 | Drupada | proud king, bitter | Natural · 0.85 · 0.3 |
 | VOX_33 | Dhṛṣṭadyumna | commanding young warrior baritone | Natural · 0.85 · 0.3 |
-| VOX_34 | Śikhaṇḍin | clear androgynous voice | Natural · 0.85 · 0.3 |
 | VOX_35 | Dhaumya | calm priestly baritone, able to chant | Robust · 0.9 · 0.2 |
 | VOX_36 | Śalya | big proud sardonic voice | Natural · 0.85 · 0.35 |
 | VOX_37 | Nārada | bright melodious ageless voice, knowing | Natural · 0.85 · 0.3 |
 | VOX_38 | Ulūpī | low silky female voice with a slight breathy hiss | Natural · 0.85 · 0.3 |
-| VOX_39 | Citrāṅgadā | frank strong young woman | Natural · 0.85 · 0.3 |
-| VOX_40 | Subhadrā | bright fearless young woman | Natural · 0.85 · 0.3 |
 | VOX_41 | Abhimanyu | bright fearless boy-warrior of sixteen | Natural · 0.85 · 0.35 |
 | VOX_42 | Sūrya | radiant deep male voice with fatherly warmth | Robust · 0.9 · 0.2 |
 | VOX_43 | Agni | huge crackling deep voice | Natural · 0.85 · 0.35 |
@@ -528,20 +518,15 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | VOX_70 | Bhagadatta | ancient fierce voice | Natural · 0.85 · 0.3 |
 | VOX_71 | Balarāma | loud big voice, quick to anger | Natural · 0.85 · 0.4 |
 | VOX_U01 | Sūtradhāra | nervous old man | Natural · 0.85 · 0.3 |
-| VOX_U02 | Āstīka | calm boy | Natural · 0.85 · 0.2 |
 | VOX_U03 | Dāśarāja | hard shrewd middle-aged man | Natural · 0.85 · 0.3 |
 | VOX_U05 | Śālva | proud cruel king | Natural · 0.85 · 0.35 |
 | VOX_U06 | Durvāsas | thunderous irritable ascetic | Natural · 0.85 · 0.4 |
-| VOX_U07 | Rādhā | warm motherly woman | Natural · 0.85 · 0.3 |
 | VOX_U08 | Elder ṛṣi | serene old man | Natural · 0.85 · 0.2 |
 | VOX_U09 | Aṅgāraparṇa | arrogant gandharva | Natural · 0.85 · 0.35 |
 | VOX_U10 | Old brahmin | anxious old man | Natural · 0.85 · 0.3 |
 | VOX_U11 | Young brahmin | eager young man | Natural · 0.85 · 0.3 |
 | VOX_U12 | Robbed brahmin | wailing old man | Creative · 0.8 · 0.4 |
 | VOX_U13 | Citravāhana | dignified king | Natural · 0.85 · 0.25 |
-| VOX_U14 | Vargā | soft apsaras | Natural · 0.85 · 0.3 |
-| VOX_U15 | Prativindhya | calm young man | Natural · 0.85 · 0.25 |
-| VOX_U16 | Purocana | oily charming | Natural · 0.85 · 0.35 |
 | VOX_U17 | Miner | gruff whisper | Natural · 0.85 · 0.3 |
 | VOX_U18 | Ekacakrā brahmin | frightened man | Natural · 0.85 · 0.35 |
 | VOX_U19 | Brahmin wife | brave weeping woman | Natural · 0.85 · 0.35 |
@@ -552,22 +537,14 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | VOX_U24 | Araṇī brahmin | worried man | Natural · 0.85 · 0.3 |
 | VOX_U25 | Suśarman | grim warrior | Natural · 0.85 · 0.3 |
 | VOX_U26 | Ulūka | sharp-tongued young man | Natural · 0.85 · 0.4 |
-| VOX_U27 | Sthūṇākarṇa | kindly yakṣa | Natural · 0.85 · 0.3 |
 | VOX_U28 | Sanatsujāta | boy's voice with an old soul | Natural · 0.85 · 0.2 |
-| VOX_U29 | Irāvat | laughing young man | Natural · 0.85 · 0.35 |
 | VOX_U30 | Cārvāka | shrieking false brahmin | Creative · 0.8 · 0.5 |
-| VOX_U31 | Babhruvāhana | young king | Natural · 0.85 · 0.3 |
-| VOX_U32 | Sāmba | mischievous youth | Natural · 0.85 · 0.4 |
 | VOX_U33 | Viśvāmitra | fierce old sage | Natural · 0.85 · 0.35 |
-| VOX_U34 | Kaṇva | grave old sage | Natural · 0.85 · 0.25 |
-| VOX_U35 | Jarā (hunter) | frightened forest hunter | Natural · 0.85 · 0.35 |
-| VOX_U36 | Devadūta | plain flat voice | Robust · 0.85 · 0.1 |
 | VOX_U37 | The four chicks | four tiny high child voices in unison, trembling | Creative · 0.8 · 0.4 |
 | VOX_U38 | Kindama (dying deer) | a dying man's voice coming from an animal, breathy | Creative · 0.8 · 0.4 |
-| VOX_U39 | Herald / crier | loud ceremonial herald | Natural · 0.85 · 0.35 |
 | VOX_U40 | Kaurava soldier / messenger | panicked soldier | Creative · 0.8 · 0.4 |
 | VOX_U41 | Yama | deep stern unhurried bass, cold as stone | Robust · 0.85 · 0.15 |
-| VOX_U42 | Dāruka | steady low voice of an old charioteer, few words | Natural · 0.85 · 0.25 |
+| VOX_U45 | Dauśāsani | young, brutal, breathless from the fight | Natural · 0.85 · 0.4 |
 | VOX_U43 | The half-golden mongoose | a small, dry, precise voice with a human ring, a faint echo | Creative · 0.8 · 0.35 |
 | VOX_U44 | Ugraśravas Sauti (the Sūta) | the oldest storyteller of all: warm, unhurried, a smile in the voice — heard only in the last scene | Natural · 0.85 · 0.2 |
 | VOX_CROWD | Crowd lines ("धिक्!", "भीष्म!", "अर्जुन!") | build from 12 different utility voices, each line generated 3× with slight variation, layered and panned | — |
