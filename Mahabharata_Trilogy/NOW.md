@@ -18,6 +18,14 @@
 6. voice_id repo mein nahi: `04_Production/Audio/voice_ids.local.csv` (git-ignored, Captain ke paas copy).
 7. Kathadeep ke locked chehre wahi.
 
+## 1 Dec raat
+* **Mobile shot board:** https://claude.ai/artifact/JCdoJW9ACb33532Kbab2vW (copy `kathadeep_bridge/jobs/TEASER60/teaser-dashboard.html`). Generator: `jobs/TEASER60/_build/` (`gen.py` → prompts, `dash.py` → page).
+* 19 shots, Flow Omni 1.1 Flash: 128 s, 204 credits for one take each.
+* **Audio:** saari 24 film lines (trailer ki 25) dono models mein bani — v4 aur Multilingual v2. Captain dono sunkar chunenge.
+* Captain ke dusre account (Kathadeep) ka "mahabharat" folder / prologue / bane characters: link (cshk_…) 403 — dusre account ka hai.
+  * Wahan ke Claude se zip / MD manga hai.
+  * Aate hi `kathadeep_bridge/` mein milaana hai: kaunse characters bane, teaser mein kya bacha.
+
 ## Agla kaam
 * Captain: teaser ki character list Kathadeep se milaana; portraits / plates / frames banana; 5 Dec ke baad Vids clips.
 * Claude: clips aate hi STS (`tools/el_generate.py sts`), speech-to-text jaanch, SFX / music mix, 60 s build, review page.

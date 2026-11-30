@@ -1,0 +1,125 @@
+<title>Teaser Shot Board</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work tool for the phone, used on set
+   IDEA a director's shot board: one card per shot, copy the prompt, tick it off
+   PICTURE the 60 s strip at the top, one segment per shot, filled as frames and clips get done
+   COLOUR black ground, molten gold for actions, green for done
+   TYPE Tiro Devanagari Hindi for lines + Source Sans 3
+   LAYOUT phone first: strip, filter tabs, then cards stacked; on laptop cards in two columns */
+:root{color-scheme:dark;--bg:#09090c;--panel:#141419;--line:#2b2b34;--ink:#efe9dd;--mute:#a69f92;--gold:#ffb23f;--ok:#7fd08a}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 "Source Sans 3",system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:20px;padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font:400 clamp(30px,5vw,44px)/1.1 "Tiro Devanagari Hindi",serif;color:var(--gold);margin:0}
+.sub{color:var(--mute);margin:6px 0 0;font-size:15px}
+.figs{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:12px;font-size:14px;color:var(--mute)}
+.figs b{color:var(--ink);font-size:18px;font-variant-numeric:tabular-nums}
+.strip{display:flex;height:34px;margin-top:14px;border:1px solid var(--line)}
+.strip a{display:block;border-right:1px solid var(--bg);background:#262630;color:transparent;font-size:0}
+.strip a.f{background:#7a5a22}.strip a.c{background:var(--ok)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.tabs button{font:600 15px "Source Sans 3",sans-serif;background:var(--panel);color:var(--ink);border:1px solid var(--line);padding:9px 14px;min-height:44px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--gold);color:#140c02;border-color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);padding:14px}
+.card.done{border-color:var(--ok)}
+.hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.hd b{font-size:22px;color:var(--gold)}
+.meta{font-size:14px;color:var(--mute)}
+.meta span{white-space:nowrap}
+.emo{margin:8px 0;font-size:15px}
+.line{font:400 19px/1.4 "Tiro Devanagari Hindi",serif;margin:8px 0;border-left:3px solid var(--gold);padding-left:10px}
+.refs{font-size:14px;margin:6px 0}
+.refs code{background:#202028;padding:1px 5px;font-size:13px}
+details{margin-top:8px;border-top:1px solid var(--line);padding-top:8px}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.45 "Source Sans 3",sans-serif;background:#0e0e12;border:1px solid var(--line);padding:10px;margin:8px 0}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.btn{font:600 15px "Source Sans 3",sans-serif;background:var(--gold);color:#140c02;border:0;padding:10px 14px;min-height:44px;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.chk{display:flex;align-items:center;gap:8px;font-size:15px;min-height:44px}
+.chk input{width:22px;height:22px}
+.toast{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--gold);color:#140c02;padding:10px 16px;font-weight:700}
+.rules{font-size:15px;color:var(--ink)}
+.rules li{margin-bottom:6px}
+</style>
+
+<div class="band"><div class="wrap">
+  <h1>महाभारत · 60s टीज़र — Shot Board</h1>
+  <p class="sub">Pehle portraits aur jagahen lock, phir frames (Flow image, muft), phir Omni 1.1 Flash clip. Har card mein copy button. Tick aapke phone par yaad rehta hai.</p>
+  <div class="figs" id="figs"></div>
+  <div class="strip" id="strip" aria-label="60 second strip"></div>
+  <div class="tabs" role="tablist">
+    <button id="tShots" aria-pressed="true">Shots (19)</button>
+    <button id="tRefs" aria-pressed="false">Portraits &amp; jagahen</button>
+    <button id="tRules" aria-pressed="false">Niyam</button>
+  </div>
+</div></div>
+
+<div class="band" style="padding-top:0"><div class="wrap">
+  <div id="vShots" class="grid"></div>
+  <div id="vRefs" class="grid" hidden></div>
+  <div id="vRules" hidden><div class="card rules">
+    <h3 style="margin-top:0">Har shot ka kram</h3>
+    <ol>
+      <li>Flow → <b>Image</b> (Nano Banana, 0 credits), 16:9, x4. "Refs" mein likhi tasveeren usi kram mein attach (pehli = character, aakhri = jagah).</li>
+      <li>Frame prompt paste → 4 mein se best: chehra portrait jaisa, kapde, haath ki ungliyan, koi text / kaali patti nahi.</li>
+      <li>Video → Frames → <b>Omni 1.1 Flash</b> → 16:9 → x1 → card ki duration. Start frame paste (end frame nahi) → video prompt paste → credit padh kar send.</li>
+      <li>Download → <b>1080p Upscaled</b>. File ka naam shot ID: <code>T06.mp4</code>. Mujhe bhejiye — awaaz main lagaunga.</li>
+    </ol>
+    <h3>Dhyaan</h3>
+    <ul>
+      <li>Omni 1.1 <b>5 Dec</b> ko hatega — abhi ke credits isi par: 6 s = 10, 8 s = 12 credits.</li>
+      <li>Bolne wale shot (ON): video prompt mein line likhi hai; clip ki awaaz baad mein locked awaaz se badlegi. Hoth line ke saath chalen, yahi zaroori.</li>
+      <li>Jagah ek baar bani to wahi plate har baar attach — sabha, maidan, kaksh sab same dikhein.</li>
+      <li>"Unusual activity" aaye to us khaate par turant ruk jaiye.</li>
+      <li>Flow page par video bante samay kuch mat chhediye.</li>
+    </ul>
+  </div></div>
+</div></div>
+<div class="toast" id="toast" hidden>Copied</div>
+
+<script>
+{
+const D=__DATA__;
+const store=(()=>{try{return JSON.parse(localStorage.getItem('t60')||'{}')}catch(e){return{}}})();
+const save=()=>{try{localStorage.setItem('t60',JSON.stringify(store))}catch(e){}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const toast=document.getElementById('toast');
+let tt;const flash=m=>{toast.textContent=m;toast.hidden=false;clearTimeout(tt);tt=setTimeout(()=>toast.hidden=true,1300)};
+const copy=async t=>{try{await navigator.clipboard.writeText(t);flash('Copied')}catch(e){flash('Copy nahi hua — text daba ke chuniye')}};
+const tot=D.shots.reduce((a,s)=>a+s.cr,0),secs=D.shots.reduce((a,s)=>a+s.dur,0);
+const figs=()=>{const f=D.shots.filter(s=>store[s.id+'f']).length,c=D.shots.filter(s=>store[s.id+'c']).length;
+ document.getElementById('figs').innerHTML=`<span><b>${f}/19</b> frames</span><span><b>${c}/19</b> clips</span><span><b>${secs}s</b> generate</span><span><b>${tot}</b> credits (1 take)</span><span><b>60.0s</b> teaser</span>`;
+ document.getElementById('strip').innerHTML=D.shots.map(s=>`<a href="#${s.id}" style="flex:${s.screen}" class="${store[s.id+'c']?'c':store[s.id+'f']?'f':''}">${s.id}</a>`).join('');};
+const kind={ON:'bolta / bolti hai',OFF:'awaaz parde ke bahar',MU:'bina sanvaad'};
+document.getElementById('vShots').innerHTML=D.shots.map(s=>`<article class="card" id="${s.id}">
+ <div class="hd"><b>${s.id}</b><span class="meta"><span>Flow ${s.dur}s · ${s.cr} cr</span> · <span>teaser mein ${s.screen}s</span> · <span>${kind[s.kind]}</span></span></div>
+ <div class="emo"><b>Bhaav:</b> ${esc(s.emo)}</div>
+ ${s.line?`<div class="line">${esc(s.who)}: ${esc(s.line)}<div class="meta">${esc(s.src)}</div></div>`:`<div class="meta">${esc(s.src)}</div>`}
+ <div class="refs"><b>Attach (isi kram mein):</b> ${s.refs.map(r=>`<code>${esc(r)}</code>`).join(' ')}</div>
+ <div class="row"><button class="btn" data-c="f:${s.id}">Frame prompt copy</button><button class="btn" data-c="v:${s.id}">Video prompt copy</button></div>
+ <details><summary>Frame prompt padhein</summary><pre>${esc(s.frame)}</pre></details>
+ <details><summary>Video prompt padhein (Omni 1.1, ${s.dur}s)</summary><pre>${esc(s.video)}</pre></details>
+ <div class="row"><label class="chk"><input type="checkbox" id="${s.id}f" ${store[s.id+'f']?'checked':''}> Frame OK</label><label class="chk"><input type="checkbox" id="${s.id}c" ${store[s.id+'c']?'checked':''}> Clip OK</label></div>
+</article>`).join('');
+document.getElementById('vRefs').innerHTML=D.refs.map(r=>`<article class="card" id="R_${r.id}">
+ <div class="hd"><b>${esc(r.id)}</b><span class="meta">${esc(r.name)}</span></div>
+ <div class="row"><button class="btn" data-c="p:${r.id}">${r.id.startsWith('LOC_')?'Plate':'Portrait'} prompt copy</button>${r.full?`<button class="btn ghost" data-c="b:${r.id}">Full-body copy</button>`:''}</div>
+ <details><summary>Prompt padhein</summary><pre>${esc(r.p)}</pre>${r.full?`<pre>${esc(r.full)}</pre>`:''}</details>
+ <label class="chk"><input type="checkbox" id="R${r.id}" ${store['R'+r.id]?'checked':''}> Locked</label>
+</article>`).join('');
+document.body.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;const[t,id]=b.dataset.c.split(':');
+ if(t==='f'||t==='v'){const s=D.shots.find(x=>x.id===id);copy(t==='f'?s.frame:s.video)}else{const r=D.refs.find(x=>x.id===id);copy(t==='p'?r.p:r.full)}});
+document.body.addEventListener('change',e=>{const i=e.target;if(i.type!=='checkbox')return;
+ const k=i.id.startsWith('R')&&!/^T\d/.test(i.id)?i.id:i.id;store[k]=i.checked;save();figs();
+ const card=i.closest('.card');if(card&&card.id.startsWith('T'))card.classList.toggle('done',!!store[card.id+'c']);});
+D.shots.forEach(s=>{if(store[s.id+'c'])document.getElementById(s.id).classList.add('done')});
+const tabs={tShots:'vShots',tRefs:'vRefs',tRules:'vRules'};
+Object.keys(tabs).forEach(t=>document.getElementById(t).addEventListener('click',()=>{Object.entries(tabs).forEach(([a,v])=>{document.getElementById(a).setAttribute('aria-pressed',a===t);document.getElementById(v).hidden=a!==t})}));
+figs();
+}
+</script>
