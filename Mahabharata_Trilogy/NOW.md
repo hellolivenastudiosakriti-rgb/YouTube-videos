@@ -36,6 +36,11 @@
 * ⚠ 6 lines shot se lambi hain (table BUILD_STATUS mein). Timing Captain tay karein.
 * Chahiye: clips (`T06.mp4`…), SFX zip, `M01_teaser.wav`.
 
+## MB: Production Brain (4 Dec)
+* The Kathadeep laptop sent MB1 (the prompt) and MB2 (context). They are in `kathadeep_bridge/MB/inbox/`; the MB2 copy has names replaced by [owner] and W1-W4.
+* **Stage A is ready:** `kathadeep_bridge/MB/STAGE_A/` A0–A3, 2,492 words. Waiting for the owner's "NEXT"; Stage B1 comes after that.
+* ⚠ The repo is **public**. Older files (MASTER/APPENDIX, `jobs/TEASER60/audio.md`, `character_bible.md`, `dash.py`) contain the owner's and account names. Removing them is the owner's call.
+
 ## Agla kaam
 * Captain: teaser ki character list Kathadeep se milaana; portraits / plates / frames banana; 5 Dec ke baad Vids clips.
 * Claude: clips aate hi STS (`tools/el_generate.py sts`), speech-to-text jaanch, SFX / music mix, 60 s build, review page.
