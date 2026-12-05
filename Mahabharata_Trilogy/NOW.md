@@ -41,6 +41,16 @@
 * **Stage A is ready:** `kathadeep_bridge/MB/STAGE_A/` A0–A3, 2,492 words. Waiting for the owner's "NEXT"; Stage B1 comes after that.
 * ⚠ The repo is **public**. Older files (MASTER/APPENDIX, `jobs/TEASER60/audio.md`, `character_bible.md`, `dash.py`) contain the owner's and account names. Removing them is the owner's call.
 
+## Owner ke faisle (5 Dec) — 1 Dec wali list nahi badli, yeh naye hain
+1. Pehle poore Mahābhārata (CE) ka Hindi anuvaad hoga: `01_Research/anuvad_hi/` (README, PROGRESS.csv). 1.1 ho gaya. CE ke bahar wale moments ka faisla anuvaad ke baad.
+2. Film Hindi mein hogi. Sanskrit sirf zaroori jagah, aur hamesha uske arth ke saath. Dubbing hogi: English aur doosri bhashayein.
+3. Lagbhag poora Mahābhārata dikhana hai: facts sahi, aur film jaisa touch (action, emotion, drama, humour).
+4. Locked sirf Kṛṣṇa ka roop hai (1 Dec ke #7 ko owner ne khud seemit kiya). Baaki sab characters CE se naye banenge: poori list, har detail.
+5. Sabse pehle teaser aur trailer par poori mehnat. Unki reach dekh kar owner Google AI Ultra le sakte hain.
+6. Agents ko zaroorat ke tools milenge (jaise SOUND ko ElevenLabs). Browser sirf DIRECTOR ke paas rahega.
+7. Sab tayyar hone ke baad files laptop wale Claude ko jaayengi. Brain ki salaah hai do handoff: pehle teaser aur trailer kit, phir films.
+* Stage A v1.1 mein yeh sab hai (A0 coverage, A1 U1–U7, A2 Q3, A3 tracks).
+
 ## Agla kaam
 * Captain: teaser ki character list Kathadeep se milaana; portraits / plates / frames banana; 5 Dec ke baad Vids clips.
 * Claude: clips aate hi STS (`tools/el_generate.py sts`), speech-to-text jaanch, SFX / music mix, 60 s build, review page.

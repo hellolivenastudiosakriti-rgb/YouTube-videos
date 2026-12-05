@@ -1,20 +1,19 @@
 # A3_PLAN: stages, files, first calendar, agent roster
-id: MB-A3 · version: 1.0 · date: 2026-12-04 · status: READY
+id: MB-A3 · version: 1.1 · date: 2026-12-05 · status: READY
 
-## 1. Stages (one reply each, ending "NEXT?")
-| Stage | Files |
-|---|---|
-| A | A0-A3 |
-| B1 canon, story | CANON_POLICY.md, COVERAGE_MAP.csv (grows parva by parva), STRUCTURE.md, structure.csv, lexicon.csv |
-| B2 people, world | CHARACTERS.md, assets.csv, voices.csv, WORLD_BIBLE.md, continuity.csv |
-| B3 craft | LOOK_BIBLE.md, SOUND_BIBLE.md, ACTION_BIBLE.md |
-| B4 machine | CAPACITY_PLAN.md, QC_SPEC.md, BUILD_SPEC.md, RISK_REGISTER.md, BRAIN_SEED/, MANIFEST.csv |
-| B5 crew | AGENTS/ (00_ROSTER, 00_DIRECTOR, BRAIN_PROTOCOL, SPAWN_BRIEFS, 01-11), AGENT_TASK_MAP.csv |
-| C | DAY0_TESTS.md, START_HERE.md |
-| D | SEQ_TEASER/, cut-downs, release notes |
-| E, F, G | 3-8 min sequence packs: about 33 / 34 / 43; the Brain stays 2 packs ahead |
+## 1. Two tracks, two handoffs (owner update 5 Dec)
+| Track | Step | Files |
+|---|---|---|
+| **T: teaser and trailer (Handoff 1)** | T1 | CANON_POLICY, the cast and assets of the teaser and trailer (all except Kṛṣṇa newly designed), voices, LOOK, SOUND and ACTION essentials |
+| | T2 | AGENTS/ (00_ROSTER, 00_DIRECTOR, BRAIN_PROTOCOL, SPAWN_BRIEFS, 01-11), AGENT_TASK_MAP.csv |
+| | T3 | DAY0_TESTS.md, START_HERE.md |
+| | T4 | SEQ_TEASER/ (90 s), SEQ_TRAILER/ (TRL01), cut-downs, dub scripts, release notes |
+| **R: research (here)** | R1 | full Hindi translation `01_Research/anuvad_hi/`, in parva order: Film 1's source (Ādi, Sabhā) first |
+| | R2 | full character register (CE speakers, named persons, roles, animals) |
+| | R3 | script strengthening per film once its source is translated |
+| **Handoff 2: films** | B, E, F, G | remaining foundations, then 3-8 min sequence packs in production order (about 33 / 34 / 43 at today's runtime) |
 
-Only `shots.csv` may exceed 12 KB.
+Only `shots.csv` and the translation files may exceed 12 KB.
 
 ## 2. First calendar (MB2 calculator) [E]
 **Monthly capacity**
@@ -48,6 +47,13 @@ Only `shots.csv` may exceed 12 KB.
 
 **Day-0 updates:** c, Vids charging, action r, u for 3-4 s cuts, operator clips per hour. CAPACITY_PLAN recomputes all of this.
 
+**If Ultra is bought:**
+- Months = raw seconds needed ÷ (5,333 + Ultra credits ÷ 3) per month.
+- Example: 25,000 extra credits a month [?] gives 13,667 raw s a month, so the 3 films take about 4.7 months instead of 12.
+- Every extra hour of war action costs about 2.5 months at today's capacity, or about 1 month with that Ultra example [E].
+
+**Teaser and trailer budget:** generous, with 3-4 takes per hero shot, about 4,000-6,000 credits in December [E]. They are real film shots and are reused in the films.
+
 ## 3. Proposed agent roster (11 + DIRECTOR)
 | # | Agent | Mission | Model | Called when |
 |---|---|---|---|---|
@@ -66,4 +72,10 @@ Only `shots.csv` may exceed 12 KB.
 
 - **Makers and checkers:** 01 checks 02; 09 checks 03, 04 and 05; 08 checks 06 and 07.
 - **Limits:** at most 2 heavy jobs at once, and no agent gets browser tools.
+- **Access (U7):** 06 SOUND and 08 QC call ElevenLabs only through a local wrapper with a character cap per task and a ledger. Flow, Vids and Flow Music stay with the DIRECTOR.
+- **Install:**
+  1. The Brain writes the files (T2).
+  2. The owner copies `AGENTS/` to `D:\KathaDeep\.claude\agents\`.
+  3. Claude Code loads them in a new session; `/agents` lists them.
+  4. The DIRECTOR runs each agent's smoke test.
 - **Why 11 agents:** 11 merges two roles that share the same files and trigger. Veto cost: split into two haiku agents.

@@ -1,6 +1,38 @@
 # A1_DECISIONS: independent decisions of the Production Brain
-id: MB-A1 · version: 1.0 · date: 2026-12-04 · status: READY
-Each item: decision · why · rejected · veto cost. The owner's 1 Dec decisions [O] are kept unchanged.
+id: MB-A1 · version: 1.1 · date: 2026-12-05 · status: READY
+Each item gives the decision, why, what was rejected, and what a veto costs. The owner's 1 Dec decisions [O] are kept unchanged.
+
+## Owner updates, 5 Dec (these override the items below)
+- **U1. Translate first (replaces D14).**
+  - Every CE unit is translated into Hindi, in parva order, in `01_Research/anuvad_hi/`.
+  - Each parva's script is strengthened only after that parva is translated.
+  - Q1 (moments outside the CE) is decided after the translation.
+- **U2. "Almost the whole Mahābhārata" (extends D2).**
+  - The trilogy carries every important event of the main story, and the war books grow most.
+  - Brain's recommendation:
+    - Embedded stories: the ones that mirror the main story are told inside the films. Examples are Nala after the dice, Sāvitrī and Rāma during the exile, and Śakuntalā and Yayāti in the lineage.
+    - The other embedded stories become companion films.
+    - The Śānti and Anuśāsana teachings become a "शरशय्या" series framed by Bhīṣma on the arrow-bed.
+  - Runtimes are fixed only after the translation.
+- **U3. Only Kṛṣṇa's look is locked (narrows D5 and A0 §4).**
+  - There is no size limit on the cast: a full register is built from the CE (370 speaker names [V]), plus named non-speakers, functional roles and animals.
+- **U4. Teaser and trailer first, with full effort (extends D9, D12 and D13).**
+  - Their reach decides the pace. The owner may buy a Google AI Ultra plan after the trailer; this replaces MB2 rule 11 for that one purchase only.
+- **U5. Sanskrit always with its meaning (extends D10).**
+  - For a key verse, the same voice speaks the Hindi meaning right after the Sanskrit.
+  - A single ritual word gets a subtitle.
+  - In every dub the Sanskrit stays and the meaning is spoken in that language.
+- **U6 (new). Dubbing.**
+  - Hindi is the original.
+  - Dub order:
+    1. English, Telugu, Tamil.
+    2. Bengali, Marathi, Kannada, Malayalam.
+    3. Indonesian.
+  - Dubs are added as audio tracks on the same YouTube video where the channel has that feature [?].
+  - The teaser and trailer are dubbed first, because they are cheap. Their reach per language decides the film dubs.
+- **U7 (new). Agent access.**
+  - SOUND and QC_INSPECTOR call ElevenLabs through a local wrapper with a character cap per task and a ledger. The key stays in its key file.
+  - No agent gets the browser. Flow, Vids and Flow Music stay with the DIRECTOR.
 
 **D1 Canon and adaptation.**
 - The CE constituted text is the only source of story fact.
