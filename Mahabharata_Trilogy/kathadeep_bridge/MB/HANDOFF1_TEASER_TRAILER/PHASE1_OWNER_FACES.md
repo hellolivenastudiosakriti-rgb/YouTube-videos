@@ -1,5 +1,5 @@
 # PHASE1_OWNER_FACES: the owner's own faces for ten looks
-id: HT1-PHASE1-OWNER-FACES · version: 1.2 · date: 2026-12-05 · status: READY
+id: HT1-PHASE1-OWNER-FACES · version: 1.3 · date: 2026-12-05 · status: READY
 
 The owner's order (5 Dec, night; B27): some characters keep the faces the owner made earlier on the laptop. Their reference pictures are made again with the kit's realistic prompts, with the owner's photo attached as the face reference. The rest of Phase 1 does not change.
 
@@ -29,7 +29,8 @@ The owner's order (5 Dec, night; B27): some characters keep the faces the owner 
 | 10 | 223924 | (not used) | The owner, 5 Dec: Arjuna's war look (ARJ_H), like every age look, is made from the LOCKED ARJ_D portrait with the kit prompt (B34) | not used |
 
 ## DIRECTOR: once
-1. Save the photos in `media\owner_refs\` under the "saved as" names. They never go into the repo, and are never edited, cropped or upscaled.
+1. The owner has uploaded the photos to the Flow project "HT1 references" (5 Dec, night). In the owner-face rounds, attach them from there, matched by name or number to the table. Also save a copy of each in `media\owner_refs\` under its "saved as" name, for the record: download it from Flow, or copy the original if it is on the laptop. They never go into the repo, and are never edited, cropped or upscaled. If you cannot tell which photo is which character: STOP and ask the owner.
+   - These photos are face references only: never use one for a frame or a clip. A Flow Character named by an asset id (for example BHM_D) holds only that look's LOCKED portrait (`PHASE1_REFERENCES.md` step 7). If a photo was saved as a Flow Character, rename it OWNER_<asset id>, for example OWNER_BHM_D.
 2. Run `git restore .`, then `git pull --ff-only`. `tools\review_pack.py` must show version 1.2 or later.
 3. Apply the five ready files:
    - `python tools\review_pack.py apply B01 PHASE1_VERDICTS\OF_B01.txt`

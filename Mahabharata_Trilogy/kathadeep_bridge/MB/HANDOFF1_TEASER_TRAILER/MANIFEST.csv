@@ -19,7 +19,7 @@ AGENTS/subagents/10_production-office.md,agent crew,T2,1.1,READY,2748
 AGENTS/subagents/11_librarian.md,agent crew,T2,1.1,READY,3104
 BRAIN_SEED/ASSETS.csv,shared memory seed,T2,1.0,READY,130632
 BRAIN_SEED/CANON.md,shared memory seed,T2,1.1,READY,2833
-BRAIN_SEED/CHANGELOG.md,shared memory seed,T2,1.6,READY,3710
+BRAIN_SEED/CHANGELOG.md,shared memory seed,T2,1.7,READY,3995
 BRAIN_SEED/DECISIONS.md,shared memory seed,T2,1.6,READY,11950
 BRAIN_SEED/DIARY.md,shared memory seed,T2,1.0,READY,493
 BRAIN_SEED/GLOSSARY.csv,shared memory seed,T2,1.0,READY,3299
@@ -66,7 +66,7 @@ GATES_REPORT.md,MB1 §10 quality gates,T4,1.1,READY,10097
 LOOK_BIBLE.md,"look, grades, type",T1,1.1,READY,7937
 MANIFEST.csv,this list,T4,1.0,READY,8687
 PHASE1_BATCHES.csv,Phase 1 references: runbook and batch list,T3,1.2,READY,29683
-PHASE1_OWNER_FACES.md,Phase 1 references: runbook and batch list,T3,1.2,READY,4957
+PHASE1_OWNER_FACES.md,Phase 1 references: runbook and batch list,T3,1.3,READY,5607
 PHASE1_REFERENCES.md,Phase 1 references: runbook and batch list,T3,1.3,READY,7769
 PHASE1_SELF_PICK.md,Phase 1 references: runbook and batch list,T3,1.0,READY,3950
 PHASE1_VERDICTS/OF_B01.txt,Phase 1 references: runbook and batch list,T3,1.0,READY,8043
@@ -138,7 +138,7 @@ SEQ_WAR/shots.csv,shot rows with final prompts,T4,1.0,READY,41188
 SEQ_WAR/sound.csv,sounds,T4,1.0,READY,3396
 SOUND_BIBLE.md,"voices, sound, music, mix",T1,1.1,READY,6926
 START_HERE.md,first actions of the DIRECTOR,T3,1.3,READY,11625
-TEASER_NOW.md,kit file,T4,1.0,READY,8972
+TEASER_NOW.md,kit file,T4,1.1,READY,9072
 assets.csv,"cast, objects, places (prompts)",T1,1.0,READY,130605
 cards.csv,card texts,T1,1.0,READY,3904
 continuity.csv,continuity per scene,T1,1.0,READY,4342

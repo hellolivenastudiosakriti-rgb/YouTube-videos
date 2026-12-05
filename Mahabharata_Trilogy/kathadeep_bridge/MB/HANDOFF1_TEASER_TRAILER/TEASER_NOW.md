@@ -1,5 +1,5 @@
 # TEASER_NOW: make the teaser now, start to finish
-id: HT1-TEASER-NOW · version: 1.0 · date: 2026-12-05 · status: READY
+id: HT1-TEASER-NOW · version: 1.1 · date: 2026-12-05 · status: READY
 
 The owner's order (5 Dec, night; B39, B41): the script is OK (G1 passed), the voices are picked, so make the teaser now. This page is the whole path for the DIRECTOR, in order. It replaces the earlier chat messages and the "next five actions" in `BRAIN_SEED/STATE.md`. The trailer waits. Where this page is silent, `START_HERE.md` and the files it names still hold.
 
@@ -13,7 +13,7 @@ The owner's flow: pick all the pictures → make the owner-face pictures → loc
 
 ## 1. Pictures: the 63 TEASER rows of Phase 1
 Wave 1 is made (53 rows, 212 images). The teaser needs 63 rows: 26 in wave 1, 22 in wave 2, 13 in wave 3, 2 in wave 4.
-1. **Owner faces first.** `PHASE1_OWNER_FACES.md`, "DIRECTOR: once", steps 1-6: the photos into `media\owner_refs\`, the five OF_ files, `next`, the new rounds. Round 1 of those rows needs no pick.
+1. **Owner faces first.** `PHASE1_OWNER_FACES.md`, "DIRECTOR: once", steps 1-6: the photos are in the Flow project "HT1 references" (attach them from there; a copy into `media\owner_refs\`; never in a frame or clip), the five OF_ files, `next`, the new rounds. Round 1 of those rows needs no pick.
 2. **Self-pick all of wave 1** by `PHASE1_SELF_PICK.md` (owner-face rows from the new round): verdict file, `apply`, `pack`, counts to the owner. Do not wait for an answer. A change from the owner is applied the same way.
 3. **Waves 2-4, teaser rows only.** Loop `python tools\review_pack.py next --tier TEASER` → make the rounds → self-pick → `apply` → `pack`, until it lists nothing.
 4. Add each LOCKED portrait, and each LOCKED sheet, to Flow Characters under its asset id (`PHASE1_REFERENCES.md` step 7).

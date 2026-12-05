@@ -1,8 +1,9 @@
 # BRAIN · CHANGELOG
-id: HT1-BRAIN-CHANGELOG · version: 1.6 · date: 2026-12-05 · status: READY
+id: HT1-BRAIN-CHANGELOG · version: 1.7 · date: 2026-12-05 · status: READY
 
 Kept by the librarian. Newest first. One line per change: date · what · files.
 
+- 2026-12-05 · The owner's face photos are in the Flow project "HT1 references": attached from there, a copy kept in `media\owner_refs\`, never used for a frame or clip; a photo saved as a Flow Character is renamed OWNER_<asset id> · `PHASE1_OWNER_FACES.md` 1.3, `TEASER_NOW.md` 1.1
 - 2026-12-05 · Teaser now (B39-B43): `TEASER_NOW.md`; G1 passed; six voices locked by name, Dhṛtarāṣṭra re-audition; voices by age; Flow credits 4,000 not 10,000, prices and budget per Part; disclaimer voice wording; facts file only words of a cut · `TEASER_NOW.md`, `voices.csv`, `tools\el_capped.py` 1.1, `tools\build_edit.py` 1.3, `tools\storyboard.py` 1.1, `tools\review_pack.py` 1.3, `tools\make_facts.py` 1.1, `COSTS.md` 1.2, `cost_ledger.csv` 1.2, `CAPACITY_T.md`, `GATES_REPORT.md` 1.1, `RELEASE.md` 1.2, `PROOF\`
 - 2026-12-05 · Śakuni's smile and laugh after "जितम्" from the CE (B38): beats in TT-HALL-02 and TT-HALL-05, L01 re-cited to 2.54.11, "our reading" in the facts file; S4 voice costs corrected to the per-call ledger · `_gen\`, `SEQ_HALL\`, `lines.csv`, `EDIT_*`, `CANON_POLICY.md` 1.2, `RELEASE.md` 1.1, `BRAIN_SEED\CANON.md` R07-R08, `tools\make_facts.py`, `PROOF\HT1_FACTS.md`, `COSTS.md` 1.1, `cost_ledger.csv` 1.1, `04_Production/Audio/ledgers/S4_brain_el_ledger.csv`
 - 2026-12-05 · The DIRECTOR picks Phase 1 itself; beauty within canon; photo 10 not used; proof and facts file; cost log and token tool; ad-break plan for the 25 chapters (B32-B37) · `PHASE1_SELF_PICK.md`, `PROOF\`, `COSTS.md`, `cost_ledger.csv`, `tools\make_facts.py`, `tools\token_usage.py`, `PHASE1_OWNER_FACES.md` 1.2, `04_Production/06_Ad_Breaks_GENERATED.md`
