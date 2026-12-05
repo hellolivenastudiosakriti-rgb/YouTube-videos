@@ -1,21 +1,21 @@
 ﻿# id: HT1-CUTDOWNS · version: 1.0 · date: 2026-12-05 · status: READY
 cut,title,order,item,src,start,dur,speed,transition,take,lcut,over,vertical,lines,fx,letterbox,v_crop_x,card_text,runtime,target
 TZ_60,Teaser 60 s (16:9),1,OPEN,BLACK,0:00.0,0.5,1.0,cut,new,-,-,-,-,SFX_DICE@0:00.1,-,0.5,-,60.0,60
-TZ_60,Teaser 60 s (16:9),2,dice,TT-HALL-01,0:00.5,3.0,1.0,cut,new,-,-,-,-,-,2.39,0.5,-,60.0,60
-TZ_60,Teaser 60 s (16:9),3,the stake,TT-HALL-03,0:03.5,6.5,1.0,cut,new,-,-,-,L02@0:03.8,-,2.39,0.5,-,60.0,60
-TZ_60,Teaser 60 s (16:9),4,won,TT-HALL-05,0:10.0,2.0,1.0,cut,new,-,-,-,L03@0:10.3,-,2.39,0.5,-,60.0,60
-TZ_60,Teaser 60 s (16:9),5,the question,TT-HALL-06,0:12.0,5.5,1.0,cut,new,-,-,-,L04b@0:12.3,-,2.39,0.5,-,60.0,60
-TZ_60,Teaser 60 s (16:9),6,no answer,TT-HALL-07,0:17.5,7.5,1.0,cut,new,-,-,-,L05@0:17.8,-,2.39,0.5,-,60.0,60
-TZ_60,Teaser 60 s (16:9),7,the vow,TT-HALL-08,0:25.0,7.5,1.0,cut,new,-,-,-,L06@0:25.3,-,2.39,0.5,-,60.0,60
-TZ_60,Teaser 60 s (16:9),8,armies,TT-FLD-01,0:32.5,1.5,1.0,cut,new,-,-,-,-,-,16:9,0.5,-,60.0,60
-TZ_60,Teaser 60 s (16:9),9,grandsire,TT-FLD-02,0:34.0,2.0,1.0,cut,new,-,-,-,-,SFX_CONCH_BHISHMA@0:34.1,2.39,0.5,-,60.0,60
-TZ_60,Teaser 60 s (16:9),10,bow slips,TT-FLD-04,0:36.0,2.0,1.0,cut,new,-,-,-,-,SFX_HEARTBEAT@0:36.0,2.39,0.5,-,60.0,60
-TZ_60,Teaser 60 s (16:9),11,light,TT-FLD-07,0:38.0,4.0,1.0,cut,new,-,-,-,L08@0:38.3,-,2.39,0.5,-,60.0,60
-TZ_60,Teaser 60 s (16:9),12,thousand suns,TT-FLD-08,0:42.0,3.5,1.0,cut,new,-,-,-,L09@0:42.2,-,16:9,0.5,-,60.0,60
-TZ_60,Teaser 60 s (16:9),13,he rises,TT-FLD-09,0:45.5,1.5,1.0,cut,new,-,-,-,-,-,2.39,0.5,-,60.0,60
-TZ_60,Teaser 60 s (16:9),14,title,TITLE,0:47.0,3.5,1.0,cut,new,-,-,-,-,SFX_TITLE_HITS@0:47.0,16:9,0.5,महाभारत,60.0,60
-TZ_60,Teaser 60 s (16:9),15,release,CARD-5,0:50.5,2.5,1.0,cut,new,-,-,-,L10@0:50.7,-,-,0.5,भाग १ — जल्द,60.0,60
-TZ_60,Teaser 60 s (16:9),16,stinger,TT-NGT-03,0:53.0,7.0,1.0,cut,new,-,-,-,L11@0:54.8,-,2.39,0.5,-,60.0,60
+TZ_60,Teaser 60 s (16:9),2,dice,TT-HALL-01,0:00.5,2.4,1.0,cut,new,-,-,-,-,-,2.39,0.5,-,60.0,60
+TZ_60,Teaser 60 s (16:9),3,the stake,TT-HALL-03,0:02.9,6.5,1.0,cut,new,-,-,-,L02@0:03.2,-,2.39,0.5,-,60.0,60
+TZ_60,Teaser 60 s (16:9),4,won,TT-HALL-05,0:09.4,2.0,1.0,cut,new,-,-,-,L03@0:09.7,-,2.39,0.5,-,60.0,60
+TZ_60,Teaser 60 s (16:9),5,the question,TT-HALL-06,0:11.4,5.5,1.0,cut,new,-,-,-,L04b@0:11.7,-,2.39,0.5,-,60.0,60
+TZ_60,Teaser 60 s (16:9),6,no answer,TT-HALL-07,0:16.9,7.5,1.0,cut,new,-,-,-,L05@0:17.2,-,2.39,0.5,-,60.0,60
+TZ_60,Teaser 60 s (16:9),7,the vow,TT-HALL-08,0:24.4,7.5,1.0,cut,new,-,-,-,L06@0:24.7,-,2.39,0.5,-,60.0,60
+TZ_60,Teaser 60 s (16:9),8,armies,TT-FLD-01,0:31.9,1.5,1.0,cut,new,-,-,-,-,-,16:9,0.5,-,60.0,60
+TZ_60,Teaser 60 s (16:9),9,grandsire,TT-FLD-02,0:33.4,2.0,1.0,cut,new,-,-,-,-,SFX_CONCH_BHISHMA@0:33.5,2.39,0.5,-,60.0,60
+TZ_60,Teaser 60 s (16:9),10,bow slips,TT-FLD-04,0:35.4,2.0,1.0,cut,new,-,-,-,-,SFX_HEARTBEAT@0:35.4,2.39,0.5,-,60.0,60
+TZ_60,Teaser 60 s (16:9),11,light,TT-FLD-07,0:37.4,3.5,1.0,cut,new,-,-,-,L08@0:37.7,-,2.39,0.5,-,60.0,60
+TZ_60,Teaser 60 s (16:9),12,thousand suns,TT-FLD-08,0:40.9,3.5,1.0,cut,new,-,-,-,L09@0:41.1,-,16:9,0.5,-,60.0,60
+TZ_60,Teaser 60 s (16:9),13,he rises,TT-FLD-09,0:44.4,1.5,1.0,cut,new,-,-,-,-,-,2.39,0.5,-,60.0,60
+TZ_60,Teaser 60 s (16:9),14,title,TITLE,0:45.9,3.5,1.0,cut,new,-,-,-,L10@0:48.4,SFX_TITLE_HITS@0:45.9,16:9,0.5,महाभारत,60.0,60
+TZ_60,Teaser 60 s (16:9),15,release,CARD-5,0:49.4,3.2,1.0,cut,new,-,-,-,-,-,-,0.5,भाग १ — जल्द,60.0,60
+TZ_60,Teaser 60 s (16:9),16,stinger,TT-NGT-03,0:52.6,7.4,1.0,cut,new,-,-,-,L11@0:54.3,-,2.39,0.5,-,60.0,60
 TZ_30,Teaser 30 s (16:9),1,OPEN,BLACK,0:00.0,1.0,1.0,cut,new,-,-,-,-,SFX_DICE@0:00.3,-,0.5,-,30.0,30
 TZ_30,Teaser 30 s (16:9),2,won,TT-HALL-05,0:01.0,1.5,1.0,cut,new,-,-,-,L03@0:01.2,-,2.39,0.5,-,30.0,30
 TZ_30,Teaser 30 s (16:9),3,the question,TT-HALL-06,0:02.5,5.5,1.0,cut,new,-,-,-,L04b@0:02.8,-,2.39,0.5,-,30.0,30

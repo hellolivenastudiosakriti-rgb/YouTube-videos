@@ -69,3 +69,5 @@ utc,task,cmd,asset,model,voice_name,est,cost,out,sha256,request_id,status
 2026-12-05T21:35:46Z,S4-AUD-DHR2,tts-audition-v3,DHR_C L10+L11+TL01,eleven_v3,Dr. Sahni,205,90.0,voice/audition/dhr2_5.mp3,02e2de4302231c15,,ok
 2026-12-05T21:35:47Z,S4-AUD-DHR2,stt,dhr2_4,scribe_v2,,0,5.0,stt/dhr2_4.json,14e51884e0a42126,,ok
 2026-12-05T21:35:47Z,S4-AUD-DHR2,stt,dhr2_5,scribe_v2,,0,5.0,stt/dhr2_5.json,165a6600cb130ebd,,ok
+2026-12-05T22:12:50Z,S4-DHR-CHECK,tts,L10,eleven_v3,Old Blind King B - Designed,79,35.0,voice/takes/L10_t1.mp3,32a79e26678bac26,,ok
+2026-12-05T22:12:50Z,S4-DHR-CHECK,stt,L10_t1,scribe_v2,,0,2.0,stt/L10_t1.json,b79d053d216a1daa,,ok

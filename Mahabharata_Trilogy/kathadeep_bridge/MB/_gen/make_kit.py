@@ -272,9 +272,14 @@ def en_sub(lid):
 
 
 def lines_csv():
-    cols = ['id', 'speaker', 'kind', 'text_hi', 'source', 'flag', 'delivery', 'est_s', 'words', 'subtitle', 'subtitle_en', 'tts_text', 'used_in', 'notes']
+    cols = ['id', 'speaker', 'kind', 'text_hi', 'source', 'flag', 'delivery', 'est_s', 'words', 'subtitle', 'subtitle_en', 'tts_text', 'tts_v3', 'used_in', 'notes']
     rows = []
     lexmap = {x[1]: x[2] for x in LEX}
+    v3_voices = {v[0] for v in VOX if 'eleven_v3' in v[-1]}   # B44: LOCKED voices that run on eleven_v3
+
+    def v3_tag(d):   # the delivery column as one v3 direction tag: no refrain mark, no CE note, no Hindi
+        d = re.sub(r'\s*\([^)]*\)', '', re.sub(r'^R\d+:\s*', '', d)).replace(';', ',')
+        return ', '.join(p.strip() for p in d.split(',') if p.strip() and not re.search('[\u0900-\u097F]', p))
     for x in L:
         r = dict(x); r['est_s'] = est(x['id']); r['words'] = len(words(x['text_hi'])); r['subtitle_en'] = en_sub(x['id'])
         t = x['text_hi']
@@ -282,6 +287,12 @@ def lines_csv():
             if k in t and x['kind'] in ('OFF', 'WALLA'):
                 t = t.replace(k, v)
         r['tts_text'] = t if x['kind'] in ('OFF', 'WALLA') else '(ON: model speech, then STS)'
+        v3 = ''
+        if x['kind'] == 'OFF' and x['speaker'] in v3_voices:
+            v3 = x.get('v3') or '[%s] %s' % (v3_tag(x['delivery']), x['text_hi'])
+            for k, v in lexmap.items():
+                v3 = v3.replace(k, v)
+        r['tts_v3'] = v3
         u = sorted({'%s %s' % (en, tc(a)) for en, (_, sp, _) in EDITS.items() for a, b, lid, i, s in sp if lid == x['id']})
         r['used_in'] = '; '.join(u) or 'ALT / spare'
         rows.append(r)

@@ -1,5 +1,5 @@
 # BRAIN · LESSONS
-id: HT1-BRAIN-LESSONS · version: 1.1 · date: 2026-12-05 · status: READY
+id: HT1-BRAIN-LESSONS · version: 1.2 · date: 2026-12-05 · status: READY
 
 One line per lesson: what went wrong → the rule. Any agent proposes; the DIRECTOR appends.
 
@@ -40,3 +40,5 @@ One line per lesson: what went wrong → the rule. Any agent proposes; the DIREC
 | B12 | the kit assumed 10,000 Flow credits a month; the plan gives 1,000 per AI Pro account → read the plan's terms before any capacity sum, and tag the figure [V plan terms] or [E] |
 | B13 | Voice Design answers without a cost, and the account counter lags → read the counter a few minutes after the run and log the difference as that call's cost |
 | B14 | a library voice's name changed ("Gentle" became "Soothing") → find voices by their current account name and need exactly one match before any spend |
+| B15 | the owner picked a v3 take with direction tags, but el_capped sent every line on multilingual_v2 → a LOCKED voice names its model in `settings`, and production uses the audition's model and text (el_capped 1.2) |
+| B16 | the locked old voice ran 5.6 s where the words/pace estimate gave 3.8 s → time a cut from a measured take before its slots are final; stt checks every take against its slot (el_capped 1.3) |

@@ -15,13 +15,13 @@ id: HT1-TEASER-README · version: 1.0 · date: 2026-12-05 · status: READY
 
 - 0:00.0 hear first: two dice rattle in a hand on black
 - 0:00.5 slow motion: the hand opens, the dice fly at the lens; "जितम्।"; the whole hall; the stake
-- 0:15.2 "जितम्!" after the pillar wipe (music stops dead)
-- 0:17.2 Draupadī's question: on her, on the five, back on her for "स्वयं को, या मुझे?"
-- 0:26.8 Bhīṣma: "धर्म सूक्ष्म है…" over her standing alone; card 1; Bhīma's vow (hold); card 2
-- 0:45.0 Kurukṣetra: the dive into dust, the conch in slow motion, the conches, card 3, the bow slips
-- 0:57.0 "राज्य से हमें क्या, गोविंद?" lands on Kṛṣṇa's face
-- 1:04.0 "कालोऽस्मि…", a flash into a thousand suns and the meaning; he rises; the draw; a flash; the arrow
-- 1:16.5 title, release card, the king's whisper, black
+- 0:14.9 "जितम्!" after the pillar wipe (music stops dead)
+- 0:16.9 Draupadī's question: on her, on the five, back on her for "स्वयं को, या मुझे?"
+- 0:26.5 Bhīṣma: "धर्म सूक्ष्म है…" over her standing alone; card 1; Bhīma's vow (hold); card 2
+- 0:44.7 Kurukṣetra: the dive into dust, the conch in slow motion, the conches, card 3, the bow slips
+- 0:56.7 "राज्य से हमें क्या, गोविंद?" lands on Kṛṣṇa's face
+- 1:03.7 "कालोऽस्मि…", a flash into a thousand suns and the meaning; he rises; the draw; a flash; the arrow
+- 1:15.9 title, release card, the king's whisper, black
 - 1:30.0 disclaimer card (5 s, not counted in the runtime)
 
 ## The owner checks

@@ -1,11 +1,15 @@
 #!/usr/bin/env python3
 """el_capped.py: the only way agents call ElevenLabs (owner decision U7): a per-task cap, an account reserve and a ledger.
-id: HT1-TOOL-EL · version: 1.1 · date: 2026-12-05 · status: READY
+id: HT1-TOOL-EL · version: 1.3 · date: 2026-12-05 · status: READY
 
 The key is read from ELEVENLABS_API_KEY, or from the file named by ELEVENLABS_KEY_FILE (or --key-file). It is never printed,
 logged or written anywhere. A voice is found by its NAME: the speaker's row in the local cast file (voice_ids.local.csv, never
 committed or zipped) if there is one, else its LOCKED row in the kit's voices.csv (v1.1). The id is looked up at run time and
 kept in memory only; no file needs an id. The ledger records the voice NAME, never the id.
+v1.2: a LOCKED row may name its model in `settings` ("model eleven_v3"); an OFF line of such a voice is sent as its tts_v3
+text (v3 direction tags, the way the owner heard it in the audition), with only stability and similarity.
+v1.3: stt on a line take (L10_t2.mp3, voice_temp/L10.mp3) prints its speech length, first word to last word, against the
+line's slot (est_s in lines.csv). LONGER: make another take; if three takes are longer, STOP and send the lengths to the Brain.
 
   python el_capped.py quota
   python el_capped.py tts L09 --task S8-L09 --cap 600 --takes 3        -> <media>/voice/takes/L09_t1.mp3 ...
@@ -146,6 +150,9 @@ class EL:
                 raise SystemExit('Speaker %s has no LOCKED voice yet (S4): the owner picks by ear first.' % speaker)
             row = dict(speaker=speaker, voice_name=k['candidates'].strip(), voice_id='', model='')
             row.update({m.group(1): m.group(2) for m in re.finditer(r'(stability|similarity|style|speed)\s+([\d.]+)', k['settings'])})
+            mm = re.search(r'model\s+(eleven_\w+)', k['settings'])   # v1.2: the model the owner heard
+            if mm:
+                row['model'] = mm.group(1)
         if not row.get('voice_id'):
             row = dict(row, voice_id=self.voice_id(row['voice_name']))   # memory only: never written, logged or printed
         return row
@@ -169,6 +176,8 @@ class EL:
 
     @staticmethod
     def settings(v):
+        if (v.get('model') or '') == 'eleven_v3':   # v1.2: as auditioned; v3 takes no style or speaker boost
+            return dict(stability=float(v.get('stability') or 0.5), similarity_boost=float(v.get('similarity') or 0.8))
         s = dict(stability=float(v.get('stability') or 0.4), similarity_boost=float(v.get('similarity') or 0.8),
                  style=float(v.get('style') or 0.3), use_speaker_boost=True)
         if v.get('speed'):
@@ -182,9 +191,9 @@ class EL:
         temp = getattr(self.a, 'temp', False)
         if x['kind'] not in ('OFF', 'WALLA') and not temp:
             raise SystemExit('%s is an ON line: use sts on the chosen take instead (or --temp for an animatic voice).' % line_id)
-        text = x['text_hi'] if x['kind'] == 'ON' else x['tts_text']
         v = self.voice(x['speaker'])
         model = v.get('model') or 'eleven_multilingual_v2'
+        text = x['text_hi'] if x['kind'] == 'ON' else ((x.get('tts_v3') or x['tts_text']) if model == 'eleven_v3' else x['tts_text'])
         for k in range(1, (1 if temp else self.a.takes) + 1):
             before = self.guard(len(text))
             body = dict(text=text, model_id=model, voice_settings=self.settings(v))
@@ -194,7 +203,7 @@ class EL:
             sha = self.save(out, data)
             self.log(task=self.a.task, cmd='tts-temp' if temp else 'tts', asset=line_id, model=model, voice_name=v['voice_name'], est=len(text),
                      cost=self.actual(h, before), out=str(out.relative_to(self.media)), sha256=sha, request_id=h.get('request-id', ''), status='ok')
-            print('ok', out.name)
+            print('ok', out.name, '| file %.2f s (stt gives the speech length)' % self.audio_seconds(out))
 
     def audio_seconds(self, f):
         p = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', str(f)], stdout=subprocess.PIPE, text=True)
@@ -239,7 +248,15 @@ class EL:
         sha = self.save(out, data)
         self.log(task=self.a.task, cmd='stt', asset=stem, model=self.a.stt_model, est=0, cost=self.actual(h, before),
                  out=str(out.relative_to(self.media)), sha256=sha, request_id=h.get('request-id', ''), status='ok')
-        print('ok', out.name, '|', json.loads(data).get('text', '')[:160])
+        js = json.loads(data)
+        print('ok', out.name, '|', js.get('text', '')[:160])
+        lid = stem.split('_t')[0]   # v1.3: a line take: its speech length against the slot the edit was timed with
+        line = {r['id']: r for r in read_csv(self.kit / 'lines.csv')}.get(lid)
+        ws = [w for w in js.get('words', []) if w.get('type') == 'word']
+        if line and ws and line.get('est_s'):
+            sec, slot = ws[-1]['end'] - ws[0]['start'], float(line['est_s'])
+            print('speech %.2f s, slot %.2f s: %s' % (sec, slot, 'OK' if sec <= slot + 0.1 else
+                  'LONGER than its slot. Make another take; if three takes are longer, STOP and send the lengths to the Brain.'))
 
     def sfx(self, sid):
         snd = {r['id']: r for r in read_csv(self.kit / 'sounds.csv')}

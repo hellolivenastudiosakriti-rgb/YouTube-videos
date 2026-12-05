@@ -1,5 +1,5 @@
 # START_HERE: Handoff 1, teaser "प्रश्न" and trailer "यदाश्रौषम्"
-id: HT1-START · version: 1.3 · date: 2026-12-05 · status: READY
+id: HT1-START · version: 1.4 · date: 2026-12-05 · status: READY
 
 For the DIRECTOR (Claude Code on the owner's laptop). Everything needed to make the teaser (90 s), the trailer (2:49.3), eight cut-downs and three 9:16 reels is in this folder. Nothing has to be researched or invented. Where a file and this page disagree, the CSV wins; tell the owner.
 
@@ -16,13 +16,14 @@ For the DIRECTOR (Claude Code on the owner's laptop). Everything needed to make 
 - **Day-0 gains K5-K10** (44 s on Flow) before any of those shots is made (`DAY0_TESTS.md`).
 - **Music is our own AI music:** Flow Music first; ElevenLabs Music by hand is the option; never another creator's track (`SOUND_BIBLE.md` §7).
 - After `git pull`, run `python tools\check_kit.py` (v1.1): it must say READY.
-- **Memory:** append the lines B20-B43 of `BRAIN_SEED\DECISIONS.md` and the top six lines of `BRAIN_SEED\CHANGELOG.md` that your `<MB>\BRAIN\` copies do not have yet; never overwrite your own lines.
+- **Memory:** append the lines B20-B45 of `BRAIN_SEED\DECISIONS.md` and the top six lines of `BRAIN_SEED\CHANGELOG.md` that your `<MB>\BRAIN\` copies do not have yet; never overwrite your own lines.
 - **Owner faces (5 Dec, night):** follow `PHASE1_OWNER_FACES.md` once, before the next pick.
 - **Picks (5 Dec, night; B33):** the DIRECTOR picks Phase 1 takes itself by `PHASE1_SELF_PICK.md` and tells the owner the counts. Keep every file for the proof (`PROOF/README.md`) and log costs (`COSTS.md`).
 
 ## v1.3: the teaser now (5 Dec, night; B39-B43)
 - **Follow `TEASER_NOW.md` from its step 0.** G1 passed and the voices are locked by name. The teaser is made first and fast: teaser pictures, frames, storyboard and animatic (STOP for the owner), Day-0 teaser tests, clips on Vids, build. It replaces the earlier chat messages; the trailer waits.
 - Flow credits are about 4,000 a month (1,000 per AI Pro account), not 10,000 (`COSTS.md`).
+- v1.4 (B44-B45): all seven teaser voices are locked (Dhṛtarāṣṭra: take 5, eleven_v3); the teaser end is re-timed for his real voice; `el_capped.py` 1.3 checks each take's length.
 
 ## What is in the kit
 | Need | File |

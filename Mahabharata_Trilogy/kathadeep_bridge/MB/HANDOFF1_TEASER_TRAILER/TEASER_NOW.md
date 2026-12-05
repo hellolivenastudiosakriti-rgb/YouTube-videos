@@ -1,5 +1,5 @@
 # TEASER_NOW: make the teaser now, start to finish
-id: HT1-TEASER-NOW · version: 1.1 · date: 2026-12-05 · status: READY
+id: HT1-TEASER-NOW · version: 1.2 · date: 2026-12-05 · status: READY
 
 The owner's order (5 Dec, night; B39, B41): the script is OK (G1 passed), the voices are picked, so make the teaser now. This page is the whole path for the DIRECTOR, in order. It replaces the earlier chat messages and the "next five actions" in `BRAIN_SEED/STATE.md`. The trailer waits. Where this page is silent, `START_HERE.md` and the files it names still hold.
 
@@ -8,7 +8,7 @@ The owner's flow: pick all the pictures → make the owner-face pictures → loc
 ## 0. Start (every session)
 1. `cd <ROOT>\HT1`, then `git restore .`, then `git pull --ff-only`. Once the repo is private, Git asks for a GitHub sign-in. Sign in once, in the browser window, with the owner's GitHub; Git Credential Manager keeps it. Never put a token in chat or in a file.
 2. `python tools\check_kit.py` must say READY. If not: STOP.
-3. Memory: append to `<MB>\BRAIN\` the lines B20-B43 of `BRAIN_SEED\DECISIONS.md` and the top lines of `BRAIN_SEED\CHANGELOG.md` that your copies lack. Never overwrite your own lines. Read `STATE.md` and `LESSONS.md` before work.
+3. Memory: append to `<MB>\BRAIN\` the lines B20-B45 of `BRAIN_SEED\DECISIONS.md` and the top lines of `BRAIN_SEED\CHANGELOG.md` that your copies lack. Never overwrite your own lines. Read `STATE.md` and `LESSONS.md` before work.
 4. `python tools\review_pack.py status`.
 
 ## 1. Pictures: the 63 TEASER rows of Phase 1
@@ -21,8 +21,8 @@ Wave 1 is made (53 rows, 212 images). The teaser needs 63 rows: 26 in wave 1, 22
 6. Send the owner the assets page, `python tools\storyboard.py --assets all --embed`. It is a glance: do not wait.
 
 ## 2. Voices: locked by name, no ids anywhere
-- LOCKED in `voices.csv` (B40): VAI (narrator), KRISHNA, SHK_B, YUD_D, DRP_C, BHS_C, BHM_D, ARJ_H. `el_capped.py` v1.1 finds a LOCKED voice by its name in the account and keeps the id in memory only. A row in `voice_ids.local.csv` still wins.
-- DHR_C (L10, L11): the owner is choosing between five old voices (audition page, takes 4-8). Until the Brain locks one, L10 and L11 stay silent in the animatic and the draft. Never pick it yourself.
+- LOCKED in `voices.csv`: VAI (narrator), KRISHNA, SHK_B, YUD_D, DRP_C, BHS_C, BHM_D, ARJ_H (B40), and DHR_C (B44: take 5, a Voice Design voice). `el_capped.py` v1.3 finds a LOCKED voice by its name in the account and keeps the id in memory only. A row in `voice_ids.local.csv` still wins.
+- DHR_C runs on the model the owner heard (eleven_v3, from its `settings` cell): its OFF lines are sent as their `tts_v3` text, with the direction tags. Nothing to set by hand.
 - If `el_capped.py` finds 0 or 2 voices for a name: STOP and send the name to the Brain.
 
 ## 3. Frames (Flow image mode, free)
@@ -39,8 +39,9 @@ Wave 1 is made (53 rows, 212 images). The teaser needs 63 rows: 26 in wave 1, 22
 ## 4. Storyboard and animatic (STOP for the owner)
 1. Install 07 editorial-post (Phase 3) and run its smoke test (`AGENTS/SPAWN_BRIEFS.md` §0).
 2. `python tools\storyboard.py --cut TEASER --embed` → `media\pages\STORYBOARD_TEASER.html`: the cut in order, with time, frame, card, lines, music and joins.
-3. Temp voices for L01-L09, one take each, about 400 characters. They are for the animatic only, never a draft or a final:
-   `python tools\el_capped.py tts L01 --task S6-TEMP --cap 900 --temp`, and the same for L02 … L09.
+3. Temp voices for L01-L11, one take each, about 530 characters. They are for the animatic only, never a draft or a final:
+   `python tools\el_capped.py tts L01 --task S6-TEMP --cap 1000 --temp`, and the same for L02 … L11.
+   For the OFF lines (L08-L11), also `python tools\el_capped.py stt <media>\voice_temp\L08.mp3 --task S6-TEMP`: it prints the speech length against the line's slot. LONGER: one more temp take; still LONGER: tell the Brain with the numbers (the animatic still goes ahead).
 4. `python tools\build_edit.py TEASER --mode animatic` → the 90 s animatic mp4.
 5. **STOP.** Send the owner the page and the mp4 (1-2 lines, Hinglish). No Vids second is spent before the owner's OK. A change comes back as a verdict per shot id.
 
@@ -61,7 +62,7 @@ Install 06 sound and 08 qc-inspector (Phase 2); smoke tests first. Every test is
 - **Each clip** starts from its approved frame, with the `motion_prompt` exactly. Submit a scene's shots together (Vids runs them side by side), then judge each take.
 - **QC each take:** `python tools\qc_clip.py media\clips\<shot>_t<n>.mp4 --shot <shot> --sheet --log media\qc_log.csv`, and look at the sheet. Keep every take.
 - **ON lines (L01-L07):** `el_capped.py sts <shot>` on the chosen take → `el_capped.py stt` on its wav → `qc_clip.py ... --stt media\stt\<shot>.json`. The words must match the line.
-- **OFF lines:** L08 and L09 now (3 candidates and 2 retakes). L10 and L11 once DHR_C is locked.
+- **OFF lines:** L08-L11, `el_capped.py tts <line> --takes 5` (3 candidates and 2 retakes), then `el_capped.py stt` on each take. A take is a candidate only when the words match and stt says OK (speech within its slot); the owner picks among the candidates at the draft review (`QC_SPEC.md`). If three takes are LONGER: STOP, send the lengths to the Brain. The king's slots (B44): L10 5.6 s, L11 5.5 s; one L10 take already measured 5.58 s.
 - **Sound:** reuse the 30 Nov sounds first (`sounds.csv`); new ones via `el_capped.py sfx`. Music: TZ-M1 to TZ-M4, made by the owner in Flow Music (`EDIT_TEASER/music.csv`).
 - Install 10 production-office and 11 librarian (Phase 4); smoke tests first.
 
@@ -87,7 +88,7 @@ Tell the owner in 1-2 lines (Hinglish), with the path.
 4. A Day-0 result the table does not cover; any spend above `CAPACITY_T.md` by more than 20%.
 5. An "unusual activity" warning: stop that account.
 6. A shot that fails after its fallback; a canon or faith question.
-7. A voice name with 0 or 2 matches; DHR_C still open when the draft is ready.
+7. A voice name with 0 or 2 matches; three takes of an OFF line LONGER than its slot.
 8. The draft review, and the release.
 
 ## 10. Numbers [E]
@@ -95,6 +96,6 @@ Tell the owner in 1-2 lines (Hinglish), with the path.
 |---|---|---|
 | Vids | 34 s Day-0 + at most 542 s of clips (expect about 400 s) | 2,000 s (500 per account) |
 | Flow credits | about 234 (Day-0 and GFX); frames are free | about 4,000 (1,000 per AI Pro account) [V plan terms] |
-| ElevenLabs | about 400 (temp) + about 950 (L08-L11, 5 takes each) + STS by audio length | 195,378 characters left, resets 29 Dec [V] |
+| ElevenLabs | about 530 (temp) + about 1,170 (L08-L11, 5 takes each) + STT about 2 a take + STS by audio length | about 195,300 characters left, resets 29 Dec [V 5 Dec] |
 
 Target: the teaser about 20 Dec (`START_HERE.md`) [E].

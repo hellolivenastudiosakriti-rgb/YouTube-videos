@@ -126,3 +126,12 @@
 * Disclaimer: "koi aawaz asli insaan ki nahi" hataya — library aawazein voice-artists ki licensed AI aawazein hain. Ab: koi chehra asli insaan ka nahi; kuch aawazein voice-artists ki licensed AI aawazein.
 * Repo private: owner kal tak karega. Uske baad laptop par `git pull` ek baar GitHub sign-in maangega (browser mein; token kabhi chat ya file mein nahi).
 * Brain ke faisle B39–B43: `BRAIN_SEED/DECISIONS.md`.
+
+## Dhṛtarāṣṭra LOCK aur pāse ki detail (5 Dec, raat, ekdam aakhir mein) — upar ke faisle nahi badle
+* Owner: Dhṛtarāṣṭra ke liye 5 number. LOCK: "Old Blind King B - Designed" (Voice Design, sirf text description se, kisi asli insaan ki nahi), eleven_v3 par, jaisa audition mein suna. Saaton teaser aawazein ab LOCK.
+* Jaanch: laptop wala tool asli line L10 par chalaya: shabd sahi, 5.58 s, 37 characters [V]. Tool ab woh model aur v3 text bhejta hai jo owner ne suna tha.
+* Asli aawaz plan se dheemi (L10 5.6 s, plan 3.8 s). Isliye teaser ka ant naya: title ke drum ke baad L10, card ke upar tak; L11 king ke chehre par. "the hall" aur "the draw" 0.3 s chhote. 60 s cut bhi aise hi. Teaser 90.0 s, 0 problems [V].
+* Pāsa: CE mein Śakuni koi number nahi bolta; pāse uthata hai aur sirf "जितम्" kehta hai (2.53.25; phir 2.54.3, 2.54.7, 2.54.11). Hamare pāse vibhītaka ke beej hain, bina nishaan. Isliye "6" na bola jayega, na dikhega. Par detail usi level ki: jo pakka chahiye woh still frame mein (do pāse, teen angoothiyan), nateeja alag insert ya Flow ke "first and last frame" se, aur CE ka shabd sahi pal par.
+* Kai kirdaar ek frame mein: pehle frame Flow image mode mein refs ke saath, phir video usi frame se. Isliye Vids/Flow ki 3-ingredient seema chehron ko nahi rokti. Day-0 V4 (teen buzurg) naapega; fail ho to ek frame mein do chehre.
+* Wan.video: 5 references tak [V web], par naya account chahiye; START_HERE: naya account ya kharid nahi. Sirf owner ke faisle se, aur tab jab koi kai-chehron wala test fallback ke baad bhi do baar fail ho.
+* Brain ke faisle B44–B45: `BRAIN_SEED/DECISIONS.md` (B01–B19 ab `DECISIONS_1.md` mein, bina badlaav).

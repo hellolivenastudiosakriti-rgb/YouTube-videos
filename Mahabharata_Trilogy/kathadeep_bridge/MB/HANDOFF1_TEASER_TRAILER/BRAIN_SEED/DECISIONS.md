@@ -1,5 +1,5 @@
 # BRAIN · DECISIONS
-id: HT1-BRAIN-DECISIONS · version: 1.6 · date: 2026-12-05 · status: READY
+id: HT1-BRAIN-DECISIONS · version: 1.7 · date: 2026-12-05 · status: READY
 
 Append-only; the DIRECTOR writes. One line each: date · id · decision · reason. Never edit an old line; a change is a new line that names the one it replaces.
 
@@ -8,25 +8,7 @@ Append-only; the DIRECTOR writes. One line each: date · id · decision · reaso
 ## The Brain's decisions for Handoff 1 (the owner may veto any by id)
 | Date | Id | Decision | Reason |
 |---|---|---|---|
-| 2026-12-05 | B01 | Teaser "प्रश्न" 90 s and trailer "यदाश्रौषम्" 2:51.5, plus 8 cut-downs | U4: teaser and trailer first, at full effort |
-| 2026-12-05 | B02 | Story told through questions (dice → Draupadī's question → Kurukshetra); no answers in the teaser | P6 and P7: a hook in 5 s, curiosity over exposition |
-| 2026-12-05 | B03 | Disclaimer card after the last frame, not before (veto: `build_edit.py --disc first`) | the first seconds decide retention; the card runs 5 s in cuts of 45 s and more, 2 s in 15-30 s cuts, none in the 6 s bumper |
-| 2026-12-05 | B04 | TT-HALL-06 is set in the antaḥpura, not the hall | CE 2.60.7: Draupadī sends the messenger to ask in the hall |
-| 2026-12-05 | B05 | Every shot names size, angle, lens and one move from the 75-term camera library; 14 static, 7 push-ins | "cinematic" tells the model nothing; push-in monotony |
-| 2026-12-05 | B06 | Light per scene DNA from a 47-style library; 6 modern styles rejected, 12 adapted to the period | the light must have a source that existed then |
-| 2026-12-05 | B07 | 17 turnaround sheets for every non-locked character in 2 or more shots | faces and costumes drift without a sheet in the stack |
-| 2026-12-05 | B08 | Scene master first, then make order; frame stacks of up to 14 images in a fixed order | continuity across cuts (owner's screenshot request) |
-| 2026-12-05 | B09 | Joins M, J0, J1, J2; never a last frame as a start frame; never Extend | MB2 §8: drift compounds |
-| 2026-12-05 | B10 | Camera tests K1-K4 on Day-0 before those moves are spent on | spiral, rack focus, drift and Dutch angle are unproven on the generators |
-| 2026-12-05 | B11 | Realism tails on every frame, motion and portrait prompt (large-format camera, pores, grain, motivated light) | AI tells: plastic skin, flat light |
-| 2026-12-05 | B12 | Grade per DNA, approved per-shot trims from seam_check, film finish only in the final | one look per scene; seams measured, not guessed |
-| 2026-12-05 | B13 | Cards and burned subtitles typeset by headless Chrome | libass misplaces Devanagari matras |
-| 2026-12-05 | B14 | One sequence = one platform and one account | the same model version within a scene keeps the look |
-| 2026-12-05 | B15 | 11 agents; a maker never checks its own work; opus only for judgement | MB1 §7B; token economy |
-| 2026-12-05 | B16 | v1.1: Phase 1 = every reference for teaser and trailer first (134 prompts, 4 waves); owner picks, Brain verdict locks; no video before "Phase 1 closed" | owner, 5 Dec night |
-| 2026-12-05 | B17 | v1.1: the laptop automates only; the Brain judges pictures, words, canon and gates; judgement agents (01-05, 09) not installed | owner: "udhar sirf automation, review sab Brain" |
-| 2026-12-05 | B18 | v1.1: agents installed per phase, at most 2 at once, never talking to each other; model and effort set in each agent file | owner: tokens must not be wasted |
-| 2026-12-05 | B19 | v1.1: kit in its own sparse clone (`<ROOT>\HT1`) inside the owner's Mahabharat folder; prologue untouched; laptop never commits or pushes | owner: new session in the existing folder |
+| 2026-12-05 | B01-B19 | Moved unchanged to `DECISIONS_1.md` (5 Dec, B44), so this file stays under 12 KB | file size |
 | 2026-12-05 | B20 | v1.2 Craft v2: five joins (cut, flash, whip, wipe, dissolve), set per edit row; never a dip to black | MB2 rule 8 (no black blinks, 0.6 s dissolves); the reference reels' energy without cheap effects |
 | 2026-12-05 | B21 | Slow motion only at peaks (`SP_SLOWMO`: 10 shots and their twins), never in dialogue; edit speed 0.87-3.0x, no frame blending, no freeze. Replaces LOOK_BIBLE rule 9 "four times" | owner OK, 5 Dec night; MB2 edit rule (at most 1.15x slower) |
 | 2026-12-05 | B22 | Hidden joins: six shots end on an in-camera fill (dust, pillar, body, flare); four inserts HALL-13, FLD-10, FLD-11, WAR-14 (arrow-cam); all gated by Day-0 K5-K10 | joins the viewer does not see; punctuation for the cut |
@@ -51,3 +33,5 @@ Append-only; the DIRECTOR writes. One line each: date · id · decision · reaso
 | 2026-12-05 | B41 | Teaser first and fast (`TEASER_NOW.md`): teaser rows only, Phase 1 closed for the teaser by rule, self-picked frames, storyboard and animatic (STOP), Day-0 teaser tests, clips on Vids; daily memory page for the Brain. Flow credits corrected to 1,000 a month per AI Pro account (about 4,000) [V plan terms]: Parts 4.2, 4.2 and 5.4 months [E]; prices in `COSTS.md` | owner: "teaser turant ban paye"; prices 5 Dec |
 | 2026-12-05 | B42 | Voices by age: a character keeps one timbre across his looks; age is acted through v3 tags (OFF) and the video performance with STS (ON); a look 20+ years apart gets its own audition within that timbre family; a very old look must sound old on a phone speaker | owner: "age wise voice ka bhi dhyan rakhna hoga" |
 | 2026-12-05 | B43 | Disclaimer: "no voice belongs to a real person" is removed, because library voices are licensed AI voices of voice artists; the cards and descriptions now say so (`04_Production/Legal/DISCLAIMERS.md`) | Brain (`PROOF/README.md` fix before use); the owner may change the wording |
+| 2026-12-05 | B44 | DHR_C LOCKED: take 5, "Old Blind King B - Designed" (Voice Design from a text description, no real person), on eleven_v3 as auditioned. A LOCKED row names its model; OFF lines of a v3 voice go as their `tts_v3` text with the direction tags; `el_capped.py` 1.3 also checks each take's speech length against its slot. The real voice is slower than the plan (L10 5.58 s, not 3.8 s): L10 now starts after the title hits and runs over the card, L11 sits on the king's face (stinger 7.4 s), "the hall" and "the draw" give 0.3 s each; TZ_60 the same way. Slots: L10 5.6 s, L11 5.5 s. The trailer's king lines get the same re-time before trailer voices | owner: "Dhritarashtra ke liye 5 number lock karo" |
+| 2026-12-05 | B45 | Exact detail, inside the CE: Śakuni calls no number; he takes up the dice and says only "जितम्" (2.53.25; again 2.54.3, 2.54.7, 2.54.11), and our dice are unmarked vibhītaka nuts, so no "six" and no pips. What must be exact lives in a still frame, never in motion: counts in the frame and its qc (two dice, three rings), a result as its own insert or as Flow's last frame ("Frames to Video: first and last"), and the CE word on its beat (the dice rest → "जितम्" → the sweep: HALL-13 → HALL-01 → HALL-02). Many faces: frame-first (Flow image mode with the refs; the clip starts from that frame), so a video tool's 3-ingredient limit does not cap the faces; Day-0 V4 measures it, fallback two named faces a frame. Wan (up to 5 references) needs a new account: only by the owner's decision (START_HERE: no new accounts, no purchases), and only if a many-face test fails twice after its fallback | owner: "shakuni jb pasa fheke aur 6 keh ke fheke … Vids ya flow pe ho payega … like wan.video" |

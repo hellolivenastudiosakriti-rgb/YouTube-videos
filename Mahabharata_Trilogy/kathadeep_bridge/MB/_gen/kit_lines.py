@@ -4,9 +4,9 @@
 # pace: words per second used for timing checks (OFF lament 1.8; ON slow drama 1.6; whisper 1.4)
 
 L = []
-def line(id_, spk, kind, text, src, flag, delivery, pace=1.6, sub=None, note=''):
+def line(id_, spk, kind, text, src, flag, delivery, pace=1.6, sub=None, note='', v3=''):
     L.append(dict(id=id_, speaker=spk, kind=kind, text_hi=text, source=src, flag=flag, delivery=delivery,
-                  pace=pace, subtitle=sub or '', notes=note))
+                  pace=pace, subtitle=sub or '', notes=note, v3=v3))
 
 # ---------- TEASER "प्रश्न" ----------
 line('L01', 'SHK_B', 'ON', 'जितम्।', '2.54.11', 'V', 'soft, silky, almost bored; an early win; then a thin wicked half-smile and one low chuckle through the nose (2.54.11 prahasann iva: as if laughing)', 1.2,
@@ -31,9 +31,9 @@ line('L08', 'KRISHNA', 'OFF', 'कालोऽस्मि लोकक्षय
 line('L09', 'KRISHNA', 'OFF', 'मैं काल हूँ — लोकों का नाश करने वाला, बढ़ा हुआ।', '6.33.32', 'V',
      'same voice and space as L08, a touch closer', 2.0, note='Hindi meaning of L08 in the same voice (U5).')
 line('L10', 'DHR_C', 'OFF', 'धर्मक्षेत्रे कुरुक्षेत्रे… किमकुर्वत, संजय?', '6.23.1', 'V',
-     'a dry old whisper, close to the microphone', 1.2, note='Abridged verse (pādas a, b, d).')
+     'a dry old whisper, close to the microphone', 0.78, note='Abridged verse (pādas a, b, d). Pace from the locked voice: the tool take ran 5.6 s; keep a take of 5.6 s or less (B44).')
 line('L11', 'DHR_C', 'OFF', 'धर्मक्षेत्र, कुरुक्षेत्र में… उन्होंने क्या किया, संजय?', '6.23.1', 'V',
-     'the same whisper, breaking on "क्या किया"', 1.6, note='Hindi meaning of L10 in the same voice (U5).')
+     'the same whisper, breaking on "क्या किया"', 1.4, note='Hindi meaning of L10 in the same voice (U5). Pace from the locked voice: the audition take ran 6.0 s; keep a take of 5.5 s or less (B44).')
 line('W01', 'X_KINGS', 'WALLA', 'धिक्… धिक्…', '2.58.38', 'V', 'three or four old men, low, overlapping, under the picture', 1.0,
      note='Layer of 3-4 elder voices (TTS), at -30 LUFS under HALL-04.')
 
@@ -98,3 +98,15 @@ card('DISC', DISC_HI + '\n\n' + DISC_EN, '-', 'NR',
 card('DISC-S', 'महाभारत (समीक्षित संस्करण) का नाट्य-रूपांतर · AI उपकरणों की सहायता से निर्मित\n'
      'A dramatisation of the Mahābhārata (Critical Edition) · made with AI tools', '-', 'NR',
      '2 s card for the 15 s and 30 s cuts; the full text goes in the description. The 6 s bumper has no card: platform AI label + description.')
+
+
+# eleven_v3 text for OFF lines whose LOCKED voice runs on eleven_v3 (B44). make_kit builds the rest from the delivery column
+# ("[delivery] text"); these three need a tag inside the line or match the take the owner picked (audition take 5, B40).
+V3_EXACT = {
+    'L10': '[a dry old whisper, trembling] धर्मक्षेत्रे कुरुक्षेत्रे… किमकुर्वत, संजय?',
+    'L11': '[voice breaking] धर्मक्षेत्र, कुरुक्षेत्र में, उन्होंने क्या किया, संजय?',   # a comma, not the ellipsis: the take must fit 5.5 s
+    'TL09': '[heavy] तभी, संजय… [a long pause] मुझे विजय की आशा न रही।',
+}
+for _x in L:
+    if _x['id'] in V3_EXACT:
+        _x['v3'] = V3_EXACT[_x['id']]

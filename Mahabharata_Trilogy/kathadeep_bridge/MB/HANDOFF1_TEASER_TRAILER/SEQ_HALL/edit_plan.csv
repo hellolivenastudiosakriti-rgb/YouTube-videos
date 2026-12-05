@@ -2,48 +2,48 @@
 shot,edit,order,start,dur,speed,transition,letterbox,grade_tag,note
 TT-HALL-01,TEASER,3,0:02.5,2.5,1.0,cut,2.39,HALL_AMBER,Slow-motion fall; land on the cut.
 TT-HALL-01,TRAILER,11,0:26.0,2.0,1.0,cut,2.39,HALL_AMBER,
-TT-HALL-01,TZ_60,2,0:00.5,3.0,1.0,cut,2.39,HALL_AMBER,
+TT-HALL-01,TZ_60,2,0:00.5,2.4,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-01,TZ_V45,2,0:00.5,2.5,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-01,TZ_RQ,3,0:02.8,2.5,1.0,cut,-,HALL_AMBER,
 TT-HALL-02,TEASER,4,0:05.0,2.0,1.0,cut,2.39,HALL_AMBER,
-TT-HALL-03,TEASER,6,0:08.8,3.4,1.0,cut,2.39,HALL_AMBER,L-cut: his last words run on under the elders.
-TT-HALL-03,TZ_60,3,0:03.5,6.5,1.0,cut,2.39,HALL_AMBER,
-TT-HALL-04,TEASER,7,0:12.2,3.0,1.0,cut,2.39,HALL_AMBER,The kings half rise; the pillar wipe hands over to Shakuni.
+TT-HALL-03,TEASER,6,0:08.5,3.4,1.0,cut,2.39,HALL_AMBER,L-cut: his last words run on under the elders.
+TT-HALL-03,TZ_60,3,0:02.9,6.5,1.0,cut,2.39,HALL_AMBER,
+TT-HALL-04,TEASER,7,0:11.9,3.0,1.0,cut,2.39,HALL_AMBER,The kings half rise; the pillar wipe hands over to Shakuni.
 TT-HALL-04,TRAILER,12,0:28.0,2.0,1.0,cut,2.39,HALL_AMBER,The pillar wipe hands over to Shakuni.
-TT-HALL-05,TEASER,8,0:15.2,2.0,1.0,wipe,2.39,HALL_AMBER,Music stops dead on the word.
+TT-HALL-05,TEASER,8,0:14.9,2.0,1.0,wipe,2.39,HALL_AMBER,Music stops dead on the word.
 TT-HALL-05,TRAILER,13,0:30.0,2.0,1.0,wipe,2.39,HALL_AMBER,Music stops dead.
-TT-HALL-05,TZ_60,4,0:10.0,2.0,1.0,cut,2.39,HALL_AMBER,
+TT-HALL-05,TZ_60,4,0:09.4,2.0,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-05,TZ_30,2,0:01.0,1.5,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-05,TZ_V45,3,0:03.0,2.0,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-05,TR_60,3,0:05.5,2.0,1.0,cut,2.39,HALL_AMBER,
-TT-HALL-06,TEASER,9,0:17.2,3.6,1.0,cut,2.39,HALL_AMBER,HERO. L-cut: her words run on over the five.
-TT-HALL-06,TEASER,11,0:23.0,3.8,1.0,cut,2.39,HALL_AMBER,"Back on her, the same take: ""स्वयं को, या मुझे?"" Silence under her: only the lattice wind."
+TT-HALL-06,TEASER,9,0:16.9,3.6,1.0,cut,2.39,HALL_AMBER,HERO. L-cut: her words run on over the five.
+TT-HALL-06,TEASER,11,0:22.7,3.8,1.0,cut,2.39,HALL_AMBER,"Back on her, the same take: ""स्वयं को, या मुझे?"" Silence under her: only the lattice wind."
 TT-HALL-06,TRAILER,16,0:38.7,5.5,1.0,cut,2.39,HALL_AMBER,Hold. Start the take at the first dash.
-TT-HALL-06,TZ_60,5,0:12.0,5.5,1.0,cut,2.39,HALL_AMBER,
+TT-HALL-06,TZ_60,5,0:11.4,5.5,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-06,TZ_30,3,0:02.5,5.5,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-06,TZ_15,1,0:00.0,5.5,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-06,TZ_V45,4,0:05.0,10.0,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-06,TR_60,4,0:07.5,5.5,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-06,TR_30,1,0:00.0,5.5,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-06,TR_06,1,0:00.0,3.5,1.0,cut,2.39,HALL_AMBER,
-TT-HALL-07,TEASER,12,0:26.8,3.0,1.0,cut,2.39,HALL_AMBER,L-cut: his answer runs on over her.
-TT-HALL-07,TEASER,14,0:32.0,2.6,1.0,cut,2.39,HALL_AMBER,"Back on him, the same take: he lifts his eyes on the last words."
-TT-HALL-07,TZ_60,6,0:17.5,7.5,1.0,cut,2.39,HALL_AMBER,
+TT-HALL-07,TEASER,12,0:26.5,3.0,1.0,cut,2.39,HALL_AMBER,L-cut: his answer runs on over her.
+TT-HALL-07,TEASER,14,0:31.7,2.6,1.0,cut,2.39,HALL_AMBER,"Back on him, the same take: he lifts his eyes on the last words."
+TT-HALL-07,TZ_60,6,0:16.9,7.5,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-07,TZ_30,4,0:08.0,7.5,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-07,TZ_V45,5,0:15.0,7.5,1.0,cut,2.39,HALL_AMBER,
-TT-HALL-08,TEASER,16,0:36.1,7.4,1.0,cut,2.39,HALL_AMBER,Hold. Fist to chest on the last word; smash to the card.
+TT-HALL-08,TEASER,16,0:35.8,7.4,1.0,cut,2.39,HALL_AMBER,Hold. Fist to chest on the last word; smash to the card.
 TT-HALL-08,TRAILER,18,0:46.2,7.4,1.0,wipe,2.39,HALL_AMBER,Hold.
-TT-HALL-08,TZ_60,7,0:25.0,7.5,1.0,cut,2.39,HALL_AMBER,
+TT-HALL-08,TZ_60,7,0:24.4,7.5,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-08,TZ_V45,6,0:22.5,7.5,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-08,TR_60,5,0:13.0,7.5,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-08,TR_30,2,0:05.5,7.5,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-09,TRAILER,17,0:44.2,2.0,1.0,cut,2.39,HALL_AMBER,A courtier crosses the lens: body wipe into the vow.
-TT-HALL-10,TEASER,13,0:29.8,2.2,1.0,cut,2.39,HALL_AMBER,She stands alone in the hall while he answers.
+TT-HALL-10,TEASER,13,0:29.5,2.2,1.0,cut,2.39,HALL_AMBER,She stands alone in the hall while he answers.
 TT-HALL-10,TRAILER,14,0:32.0,4.0,1.0,cut,16:9,HALL_AMBER,
-TT-HALL-11,TEASER,10,0:20.8,2.2,1.0,cut,2.39,HALL_AMBER,Her question lands on the five brothers.
+TT-HALL-11,TEASER,10,0:20.5,2.2,1.0,cut,2.39,HALL_AMBER,Her question lands on the five brothers.
 TT-HALL-11,TRAILER,15,0:36.0,2.7,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-11,TZ_RQ,6,0:10.9,2.2,1.0,cut,-,HALL_AMBER,
-TT-HALL-12,TEASER,5,0:07.0,1.8,1.0,cut,2.39,HALL_AMBER,Scale: the whole sabha watches.
+TT-HALL-12,TEASER,5,0:07.0,1.5,1.0,cut,2.39,HALL_AMBER,Scale: the whole sabha watches.
 TT-HALL-12,TRAILER,9,0:22.0,2.5,1.0,cut,16:9,HALL_AMBER,Scale first: the whole sabha; R1 ends over it.
 TT-HALL-13,TEASER,2,0:00.5,2.0,1.0,cut,2.39,HALL_AMBER,Slow motion: the hand opens and the dice fly at the lens. Match cut on the dice.
 TT-HALL-13,TRAILER,10,0:24.5,1.5,1.0,cut,2.39,HALL_AMBER,Slow motion.

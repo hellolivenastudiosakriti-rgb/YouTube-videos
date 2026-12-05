@@ -173,7 +173,7 @@ shot('TT-HALL-13', 'SQ_HALL', 'S1 the throw', 'AC', 'SHK_B;OBJ_DICE;LOC_DYUTA_SA
      motion(6, "the ringed fingers roll the two dice slowly inside the loose fist, the silver rings glinting in the sunbeam", "the hand opens toward the lens and the two dice fly out in slow motion straight toward the camera, turning over and over in the sunbeam", "Static shot: the camera holds perfectly still; only the hand and the dice move", "two dice clicking in a closed hand, then a soft whoosh"),
      6, 3, 'Vids W1', 'HALL_AMBER', HALL_CONT + '; the hand over the board', 'one right hand, five fingers, three silver rings; exactly two dice; slow motion; the dice fly toward the lens',
      risk='med: fingers (count them); fallback: start with the dice already in the air', amb='AMB_HALL', fx='SFX_DICE_RATTLE@0.5',
-     notes='Craft v2 insert: the first picture of the teaser. Match cut on the flying dice into HALL-01. Shakuni throws for Duryodhana (Sabha Parvan, the game).', hero=True)
+     notes='Craft v2 insert: the first picture of the teaser. Match cut on the flying dice into HALL-01. Shakuni throws for Duryodhana (Sabha Parvan, the game). CE 2.53.25: he takes up the dice, then says only "jitam"; no number is called (B45).', hero=True)
 
 # ======================= SQ_FIELD (Vids, W2) =======================
 FLD_CONT = "Kurukshetra, grey dawn, sun rising screen-right behind the Kaurava host; Pandavas left facing right"

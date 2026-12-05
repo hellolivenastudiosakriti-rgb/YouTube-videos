@@ -1,5 +1,5 @@
 # BRAIN · INDEX: what is where
-id: HT1-BRAIN-INDEX · version: 1.2 · date: 2026-12-05 · status: READY
+id: HT1-BRAIN-INDEX · version: 1.3 · date: 2026-12-05 · status: READY
 
 Kept by the librarian. One line per place. "kit" = `<MB>\HANDOFF1_TEASER_TRAILER\` with `<MB>` = `<ROOT>\HT1\Mahabharata_Trilogy\kathadeep_bridge\MB` (v1.1 layout, START_HERE); read-only except by check_kit.py.
 
@@ -28,6 +28,7 @@ Kept by the librarian. One line per place. "kit" = `<MB>\HANDOFF1_TEASER_TRAILER
 |---|---|
 | `STATE.md` | stage, done, blocked, next five actions (≤ 3 KB) |
 | `DECISIONS.md` | decisions with date and reason |
+| `DECISIONS_1.md` | B01-B19, moved unchanged from `DECISIONS.md` |
 | `CANON.md` | canon policy, source tags, licence, translation QA, rulings |
 | `ASSETS.csv` | every asset with its status |
 | `LESSONS.md` | failure catalogue (MB2 §8) plus our lessons |
