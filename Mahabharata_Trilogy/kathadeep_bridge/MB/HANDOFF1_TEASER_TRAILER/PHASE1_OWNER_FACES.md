@@ -1,16 +1,17 @@
 # PHASE1_OWNER_FACES: the owner's own faces for ten looks
-id: HT1-PHASE1-OWNER-FACES · version: 1.0 · date: 2026-12-05 · status: READY
+id: HT1-PHASE1-OWNER-FACES · version: 1.1 · date: 2026-12-05 · status: READY
 
 The owner's order (5 Dec, night; B27): some characters keep the faces the owner made earlier on the laptop. Their reference pictures are made again with the kit's realistic prompts, with the owner's photo attached as the face reference. The rest of Phase 1 does not change.
 
 ## What comes from where
-- **From the owner's photo:** the face, skin tone, build, hair and beard, and the signature things it shows: Bhīma's red band, Śakuni's turban, Karṇa's golden scale armour and sun mark, Bhīṣma's war dress.
+- **From the owner's photo:** the face, skin tone, build, hair and beard, and the signature things it shows: Bhīma's red band, Śakuni's turban, Karṇa's golden scale armour and sun mark, Bhīṣma's war dress, Sañjaya's small gold hoop earrings.
 - **From the kit's prompt:** the reference format (waist-up, plain grey background, even light), photo-real skin and cloth, the age of each look, and the CE must-haves.
 - **Kit choices kept over the photo.** The owner may switch any of them; the Brain then writes a new verdict line.
   - DRP_C keeps one plain unbleached cotton garment over both shoulders and no ornaments (CE 2.60: a single garment). The photo's maroon saree is not used.
   - DRP_B keeps the heavy braid with jasmine (the empress, before the dice). Her hair is loose only from the dice hall on.
   - KRN_C is aged to about 45, because Karṇa is older than Yudhiṣṭhira (36). The photo looks about 28.
   - BHS_C (court) is bareheaded with a white topknot and no armour. The photo shows his war look (BHS_D).
+  - SNJ_B keeps the white turban with a small gold jewel and the white tunic with the orange-and-gold sash, because the shot prompts name him by the turban (TT-NGT-06). The photo's ash mark, bead necklaces, armband and red-bordered cloth are not used.
 - **Canon flag C3** (`CANON_POLICY.md` §5): the CE calls Arjuna śyāma (dark), and the owner's photo is lighter. The kit's Yudhiṣṭhira is golden-fair, and the owner's photo is darker. The owner's faces win.
 
 ## The photos
@@ -21,7 +22,7 @@ The owner's order (5 Dec, night; B27): some characters keep the faces the owner 
 | 3 | 223914 | `DRP_B.png` | Draupadī as empress; also a second view of her face for DRP_C | ready |
 | 4 | 223913 | `KRN_C.png` | Karṇa (also the face of KRN_E) | ready |
 | 5 | 223912 | `ARJ_D.png` | Arjuna: the face of every Arjuna look | ready |
-| 6 | 223911 | `DRO_C.png` | Droṇa [E: the Brain's guess] | HOLD until the owner confirms |
+| 6 | 223911 | `SNJ_B.png` | Sañjaya (the owner's word, 5 Dec; the Brain had guessed Droṇa) | ready |
 | 7 | 223910 | `SHK_B.png` | Śakuni | ready |
 | 8 | 223921 | `DRP_C.png` | Draupadī in the dice hall: the face of every Draupadī look | ready |
 | 9 | 223923 | `BHS_D.png` | Bhīṣma: the face for BHS_C and the look for BHS_D | ready |
@@ -30,12 +31,14 @@ The owner's order (5 Dec, night; B27): some characters keep the faces the owner 
 ## DIRECTOR: once
 1. Save the photos in `media\owner_refs\` under the "saved as" names. They never go into the repo, and are never edited, cropped or upscaled.
 2. Run `git restore .`, then `git pull --ff-only`. `tools\review_pack.py` must show version 1.2.
-3. Apply the four ready files:
+3. Apply the five ready files:
    - `python tools\review_pack.py apply B01 PHASE1_VERDICTS\OF_B01.txt`
    - `python tools\review_pack.py apply B02 PHASE1_VERDICTS\OF_B02.txt`
+   - `python tools\review_pack.py apply B02 PHASE1_VERDICTS\OF_B02_SNJ_B.txt`
    - `python tools\review_pack.py apply B10 PHASE1_VERDICTS\OF_B10.txt`
    - `python tools\review_pack.py apply B12 PHASE1_VERDICTS\OF_B12.txt`
-   Apply `OF_B01_DRO_C.txt` and `OF_B09_ARJ_H.txt` only after the owner confirms photos 6 and 10.
+   Apply `OF_B09_ARJ_H.txt` only after the owner confirms photo 10. Apply each file once only.
+   If photo 6 was already saved as `DRO_C.png`, rename it to `SNJ_B.png`. Droṇa (DRO_C) has no owner photo: his round 1 goes the usual way, with the kit prompt.
 4. Run `python tools\review_pack.py next`. The owner-face rows of B01 and B02 show a new round with "Brain file" and "attach: Brain: owner_refs\...".
 5. Make them the usual way:
    - use the prompt file's text exactly;
@@ -51,3 +54,4 @@ The owner's order (5 Dec, night; B27): some characters keep the faces the owner 
 - The age and the CE must-haves are right.
 - There is no star mark, text or watermark.
 - The two Draupadī photos give one face, and every Arjuna look keeps the ARJ_D face.
+- Droṇa (DRO_C) does not look like the Sañjaya photo. Both are lean, grey-bearded elders, so the faces must differ.

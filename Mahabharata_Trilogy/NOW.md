@@ -93,3 +93,9 @@
 * Laptop aur Brain alag accounts par hain. Status aur review folders owner haath se laata hai. Brain ke verdicts aur nayi prompt files git se jaati hain (`PHASE1_VERDICTS\`); laptop sirf `git pull` karta hai.
 * Voice audition: teaser ke 7 characters, har ek ki 3 library voices, 585 characters kharch. Owner sun kar chunega. Voice ids sirf laptop ki local file mein.
 * Brain ke faisle B27–B29: `BRAIN_SEED/DECISIONS.md`.
+
+## Photo 6 = Sañjaya aur Brain ki voice picks (5 Dec, raat, aur baad mein) — upar ke faisle nahi badle
+* Owner: photo 6 Sañjaya hai (jise divya drishti mili). Brain ka Droṇa wala andaaza galat tha: `OF_B01_DRO_C.txt` hata diya, naya `OF_B02_SNJ_B.txt`. Chehra, daadhi, body aur sone ki baaliyan photo se; kit ki safed pagdi (chhota sone ka jewel) aur kesariya-sunehri patka rahega, kyunki shots mein usse pagdi se pehchana jaata hai. Droṇa ab normal raste se, kit ke prompt par.
+* Awaaz ka rang har kirdaar ka ek; emotion har line ke saath badlega. Camera par boli lines: video ka abhinay, phir STS. Peeche se aane wali lines: eleven_v3 ke direction tags.
+* Brain ki pasand (naap kar, sun kar nahi; owner ka kaan aakhri): Śakuni 3 Kabir R, Yudhiṣṭhira 1 Viraj, Draupadī 2 Riya Rao, Bhīṣma 3 Shardul K, Bhīma 2 Taksh, Arjuna 1 Vikram, Dhṛtarāṣṭra 3 Sanjay. 14 situation takes, 971 characters; ElevenLabs mein 1,96,166 bache (29 Dec ko reset).
+* Brain ke faisle B30–B31: `BRAIN_SEED/DECISIONS.md`.

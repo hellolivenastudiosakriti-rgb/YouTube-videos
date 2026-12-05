@@ -1,5 +1,5 @@
 # BRAIN · DECISIONS
-id: HT1-BRAIN-DECISIONS · version: 1.2 · date: 2026-12-05 · status: READY
+id: HT1-BRAIN-DECISIONS · version: 1.3 · date: 2026-12-05 · status: READY
 
 Append-only; the DIRECTOR writes. One line each: date · id · decision · reason. Never edit an old line; a change is a new line that names the one it replaces.
 
@@ -37,3 +37,5 @@ Append-only; the DIRECTOR writes. One line each: date · id · decision · reaso
 | 2026-12-05 | B27 | Owner faces: ten looks take the face from the owner's earlier photos (`media\owner_refs\`), made again with the kit's prompts as REDO rounds (`PHASE1_OWNER_FACES.md`, `PHASE1_VERDICTS\OF_*.txt`); kit costume kept for DRP_C, DRP_B braid, KRN_C age 45, BHS_C at court. Replaces "the MB2 image is a candidate only; the CE design wins" for these looks; canon flag C3 | owner, 5 Dec night |
 | 2026-12-05 | B28 | The laptop and the Brain run on different accounts: status and review folders come by hand through the owner; verdicts and Brain prompt files go to the laptop by git only (`PHASE1_VERDICTS\`); `review_pack.py` v1.2 adds `+attach` | the DIRECTOR's three routes; the owner's go |
 | 2026-12-05 | B29 | S4 teaser audition: 7 characters × 3 voices already in the account, chosen by name; 21 takes, multilingual v2, one setting, 585 characters; ids looked up at run time and never written; candidates in `S4_AUDITION_TEASER.csv` | owner: "haan, voice audition shuru karo" |
+| 2026-12-05 | B30 | Photo 6 is Sañjaya (SNJ_B), not Droṇa: `OF_B02_SNJ_B.txt` takes his face, beard, build and gold hoop earrings from the photo and keeps the kit's white turban with a small gold jewel and the orange-and-gold sash (the shots name him by the turban); `OF_B01_DRO_C.txt` is withdrawn and DRO_C goes the usual way. Corrects the Brain's guess in B27 | owner, 5 Dec night: "Photo 6 sanjay hai" |
+| 2026-12-05 | B31 | One timbre per character; the emotion changes per line: ON lines take it from the video performance through STS, OFF lines from eleven_v3 English direction tags written from the `delivery` column. Brain picks for the owner's ear, by measurement (pitch, depth, roughness, timing), not by ear: SHK 3 Kabir R, YUD 1 Viraj, DRP 2 Riya Rao, BHS 3 Shardul K, BHM 2 Taksh, ARJ 1 Vikram, DHR 3 Sanjay (time: Grandpa Danish is truer to 90 but 46% slower than the plan). 14 situation takes, 971 characters (`S4_AUDITION_TEASER.csv` rows `<n>v3`). The owner confirms; then `pick` is filled | owner: "har situation ke hisaab se ... tm chun ke btao" |
