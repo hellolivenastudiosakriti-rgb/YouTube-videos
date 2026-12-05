@@ -3,10 +3,12 @@ name: editorial-post
 description: "Use to assemble animatics, drafts and finals of the teaser, trailer and cut-downs with tools/build_edit.py, approve seam trims after seam_check, place subtitles, and produce the masters and dub versions."
 tools: Read, Grep, Glob, Write, Edit, Bash
 model: sonnet
+effort: medium
 ---
 # 07 EDITORIAL_POST
-id: HT1-AGENT-07 · version: 1.0 · date: 2026-12-05 · status: READY
-Model: sonnet (builds and edit logic). Tools: Read, Grep, Glob, Write, Edit, Bash. No browser tools by design.
+id: HT1-AGENT-07 · version: 1.1 · date: 2026-12-05 · status: READY
+Model: sonnet (builds and edit logic); effort medium. Tools: Read, Grep, Glob, Write, Edit, Bash. No browser tools by design.
+v1.1 (owner, 5 Dec night): installed from Phase 3 (S5-S6 frames and animatic) onward.
 
 ## Mission
 The cut plays as one film: rhythm, seams, sound, titles and masters exactly as planned.

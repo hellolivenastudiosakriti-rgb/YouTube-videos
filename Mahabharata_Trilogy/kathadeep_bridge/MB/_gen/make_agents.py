@@ -179,11 +179,21 @@ AGENTS = [
 ]
 
 
+EFFORT = {'opus': 'high', 'sonnet': 'medium'}   # haiku: no effort line (inherits); frontmatter effort is honoured only where the Claude Code version supports it
+PHASE_V11 = {'06': 'Phase 2 (S4 voices, Day-0) onward', '08': 'Phase 2 (Day-0) onward', '07': 'Phase 3 (S5-S6 frames and animatic) onward',
+             '10': 'Phase 4 (S7-S9 clips, voices, sound) onward', '11': 'Phase 4 onward, or when the disk or the BRAIN gets messy'}
+
+
 def render(a):
-    fm = ('---\nname: %s\ndescription: "%s"\ntools: %s\nmodel: %s\n---\n' % (a['name'], a['desc'].replace('"', '\\"'), a['tools'], a['model']))
+    eff = EFFORT.get(a['model'])
+    fm = ('---\nname: %s\ndescription: "%s"\ntools: %s\nmodel: %s\n%s---\n' % (a['name'], a['desc'].replace('"', '\\"'), a['tools'], a['model'],
+                                                                         ('effort: %s\n' % eff) if eff else ''))
+    v11 = PHASE_V11.get(a['n'])
     body = ['# %s %s' % (a['n'], a['name'].upper().replace('-', '_')),
-            'id: HT1-AGENT-%s · version: 1.0 · date: 2026-12-05 · status: READY' % a['n'],
-            'Model: %s (%s). Tools: %s. No browser tools by design.' % (a['model'], a['why'], a['tools']), '',
+            'id: HT1-AGENT-%s · version: 1.1 · date: 2026-12-05 · status: READY' % a['n'],
+            'Model: %s (%s)%s. Tools: %s. No browser tools by design.' % (a['model'], a['why'], ('; effort %s' % eff) if eff else '', a['tools']),
+            'v1.1 (owner, 5 Dec night): %s.' % (('installed from ' + v11) if v11 else
+                                                'NOT installed; the Brain (the owner\'s cloud Claude session) does this work. Install only if the owner says so'), '',
             '## Mission', a['mission'], '', '## Authority and veto', a['authority'], '',
             '## Reading list (only these, in this order)'] + ['%d. `%s`' % (i + 1, r) if not r.startswith('`') else '%d. %s' % (i + 1, r) for i, r in enumerate(a['reading'])] + [
             '', '## Outputs'] + ['- ' + o for o in a['outputs']] + [

@@ -23,3 +23,7 @@ Append-only; the DIRECTOR writes. One line each: date · id · decision · reaso
 | 2026-12-05 | B13 | Cards and burned subtitles typeset by headless Chrome | libass misplaces Devanagari matras |
 | 2026-12-05 | B14 | One sequence = one platform and one account | the same model version within a scene keeps the look |
 | 2026-12-05 | B15 | 11 agents; a maker never checks its own work; opus only for judgement | MB1 §7B; token economy |
+| 2026-12-05 | B16 | v1.1: Phase 1 = every reference for teaser and trailer first (134 prompts, 4 waves); owner picks, Brain verdict locks; no video before "Phase 1 closed" | owner, 5 Dec night |
+| 2026-12-05 | B17 | v1.1: the laptop automates only; the Brain judges pictures, words, canon and gates; judgement agents (01-05, 09) not installed | owner: "udhar sirf automation, review sab Brain" |
+| 2026-12-05 | B18 | v1.1: agents installed per phase, at most 2 at once, never talking to each other; model and effort set in each agent file | owner: tokens must not be wasted |
+| 2026-12-05 | B19 | v1.1: kit in its own sparse clone (`<ROOT>\HT1`) inside the owner's Mahabharat folder; prologue untouched; laptop never commits or pushes | owner: new session in the existing folder |

@@ -1,36 +1,36 @@
 ﻿# id: HT1-MANIFEST · version: 1.0 · date: 2026-12-05 · status: READY
 file,purpose,stage,version,status,bytes
 ACTION_BIBLE.md,action grammar and set-pieces,T1,1.0,READY,9343
-AGENTS/00_DIRECTOR.md,agent crew,T2,1.0,READY,5360
-AGENTS/00_ROSTER.md,agent crew,T2,1.0,READY,4857
+AGENTS/00_DIRECTOR.md,agent crew,T2,1.1,READY,5988
+AGENTS/00_ROSTER.md,agent crew,T2,1.1,READY,7409
 AGENTS/AGENT_TASK_MAP.csv,agent crew,T2,1.0,READY,5039
-AGENTS/BRAIN_PROTOCOL.md,agent crew,T2,1.0,READY,3117
-AGENTS/SPAWN_BRIEFS.md,agent crew,T2,1.0,READY,4442
-AGENTS/subagents/01_canon-keeper.md,agent crew,T2,1.0,READY,3647
-AGENTS/subagents/02_story-dialogue.md,agent crew,T2,1.0,READY,3248
-AGENTS/subagents/03_prompt-smith.md,agent crew,T2,1.0,READY,3489
-AGENTS/subagents/04_action-unit.md,agent crew,T2,1.0,READY,3040
-AGENTS/subagents/05_look-design.md,agent crew,T2,1.0,READY,3368
-AGENTS/subagents/06_sound.md,agent crew,T2,1.0,READY,3019
-AGENTS/subagents/07_editorial-post.md,agent crew,T2,1.0,READY,3038
-AGENTS/subagents/08_qc-inspector.md,agent crew,T2,1.0,READY,2963
-AGENTS/subagents/09_red-team.md,agent crew,T2,1.0,READY,2873
-AGENTS/subagents/10_production-office.md,agent crew,T2,1.0,READY,2661
-AGENTS/subagents/11_librarian.md,agent crew,T2,1.0,READY,2974
+AGENTS/BRAIN_PROTOCOL.md,agent crew,T2,1.1,READY,3142
+AGENTS/SPAWN_BRIEFS.md,agent crew,T2,1.1,READY,4653
+AGENTS/subagents/01_canon-keeper.md,agent crew,T2,1.1,READY,3811
+AGENTS/subagents/02_story-dialogue.md,agent crew,T2,1.1,READY,3412
+AGENTS/subagents/03_prompt-smith.md,agent crew,T2,1.1,READY,3657
+AGENTS/subagents/04_action-unit.md,agent crew,T2,1.1,READY,3204
+AGENTS/subagents/05_look-design.md,agent crew,T2,1.1,READY,3536
+AGENTS/subagents/06_sound.md,agent crew,T2,1.1,READY,3126
+AGENTS/subagents/07_editorial-post.md,agent crew,T2,1.1,READY,3154
+AGENTS/subagents/08_qc-inspector.md,agent crew,T2,1.1,READY,3029
+AGENTS/subagents/09_red-team.md,agent crew,T2,1.1,READY,3037
+AGENTS/subagents/10_production-office.md,agent crew,T2,1.1,READY,2748
+AGENTS/subagents/11_librarian.md,agent crew,T2,1.1,READY,3104
 BRAIN_SEED/ASSETS.csv,shared memory seed,T2,1.0,READY,130106
 BRAIN_SEED/CANON.md,shared memory seed,T2,1.0,READY,2383
-BRAIN_SEED/CHANGELOG.md,shared memory seed,T2,1.0,READY,1040
-BRAIN_SEED/DECISIONS.md,shared memory seed,T2,1.0,READY,2881
+BRAIN_SEED/CHANGELOG.md,shared memory seed,T2,1.0,READY,1341
+BRAIN_SEED/DECISIONS.md,shared memory seed,T2,1.0,READY,3663
 BRAIN_SEED/DIARY.md,shared memory seed,T2,1.0,READY,493
 BRAIN_SEED/GLOSSARY.csv,shared memory seed,T2,1.0,READY,3299
 BRAIN_SEED/INBOX.md,shared memory seed,T2,1.0,READY,358
-BRAIN_SEED/INDEX.md,shared memory seed,T2,1.0,READY,2373
+BRAIN_SEED/INDEX.md,shared memory seed,T2,1.1,READY,2635
 BRAIN_SEED/LESSONS.md,shared memory seed,T2,1.0,READY,3473
-BRAIN_SEED/STATE.md,shared memory seed,T2,1.0,READY,1769
+BRAIN_SEED/STATE.md,shared memory seed,T2,1.1,READY,1910
 BUILD_SPEC.md,"edit, titles, subtitles, masters",T1,1.0,READY,5235
 CANON_POLICY.md,"canon, flags, guardrails",T1,1.0,READY,7236
 CAPACITY_T.md,seconds and credits,T1,1.0,READY,2019
-CHECK_REPORT.md,readiness test result,T4,1.0,READY,1296
+CHECK_REPORT.md,readiness test result,T4,1.0,READY,1392
 CINEMA_CRAFT/CONTINUITY_PROTOCOL.md,kit file,T4,1.0,READY,7302
 CINEMA_CRAFT/README.md,unit summary,T4,1.0,READY,8580
 CINEMA_CRAFT/REALISM_PLAYBOOK.md,kit file,T4,1.0,READY,5111
@@ -63,7 +63,9 @@ EDIT_TRAILER/subtitles_en.srt,subtitles,T4,1.0,READY,1440
 EDIT_TRAILER/subtitles_hi.srt,subtitles,T4,1.0,READY,2438
 GATES_REPORT.md,MB1 §10 quality gates,T4,1.0,READY,8898
 LOOK_BIBLE.md,"look, grades, type",T1,1.0,READY,7362
-MANIFEST.csv,this list,T4,1.0,READY,7493
+MANIFEST.csv,this list,T4,1.0,READY,7705
+PHASE1_BATCHES.csv,Phase 1 references: runbook and batch list,T3,1.1,READY,29687
+PHASE1_REFERENCES.md,Phase 1 references: runbook and batch list,T3,1.1,READY,7258
 QC_SPEC.md,acceptance checks,T1,1.0,READY,4553
 RELEASE.md,publishing plan,T4,1.0,READY,6523
 RISK_REGISTER.md,risks and pre-mortem,T1,1.0,READY,7744
@@ -124,18 +126,19 @@ SEQ_WAR/screenplay.md,script,T4,1.0,READY,7102
 SEQ_WAR/shots.csv,shot rows with final prompts,T4,1.0,READY,34659
 SEQ_WAR/sound.csv,sounds,T4,1.0,READY,3187
 SOUND_BIBLE.md,"voices, sound, music, mix",T1,1.0,READY,6536
-START_HERE.md,first actions of the DIRECTOR,T3,1.0,READY,7991
+START_HERE.md,first actions of the DIRECTOR,T3,1.1,READY,9781
 assets.csv,"cast, objects, places (prompts)",T1,1.0,READY,130079
 cards.csv,card texts,T1,1.0,READY,3726
 continuity.csv,continuity per scene,T1,1.0,READY,4342
 lexicon.csv,TTS respellings,T1,1.0,READY,2458
 lines.csv,every spoken line,T1,1.0,READY,13438
 sounds.csv,kit file,T4,1.0,READY,11785
-tools/README.md,unit summary,T4,1.0,READY,3050
+tools/README.md,unit summary,T4,1.1,READY,3433
 tools/build_edit.py,scripts,T4,1.0,READY,45774
-tools/check_kit.py,scripts,T4,1.0,READY,18705
+tools/check_kit.py,scripts,T4,1.0,READY,20792
 tools/el_capped.py,scripts,T4,1.0,READY,15454
 tools/qc_clip.py,scripts,T4,1.0,READY,9814
+tools/review_pack.py,scripts,T4,1.1,READY,17785
 tools/seam_check.py,scripts,T4,1.0,READY,8461
 tools/storyboard.py,scripts,T4,1.0,READY,8796
 voices.csv,voice casting,T1,1.0,READY,2893

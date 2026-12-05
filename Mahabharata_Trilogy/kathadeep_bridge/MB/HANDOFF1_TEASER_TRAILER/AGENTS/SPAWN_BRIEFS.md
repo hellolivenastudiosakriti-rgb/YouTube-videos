@@ -1,7 +1,9 @@
 # AGENTS · SPAWN_BRIEFS: how to call each agent
-id: HT1-SPAWN · version: 1.0 · date: 2026-12-05 · status: READY
+id: HT1-SPAWN · version: 1.1 · date: 2026-12-05 · status: READY
 
-## §0 Smoke tests (START_HERE step 3; at most 2 at a time; write the 11 results in the diary)
+v1.1: an agent is smoke-tested when its phase first installs it (`00_ROSTER.md` §v1.1). Rows for agents that v1.1 does not install are done by the Brain: the DIRECTOR sends the same inputs to the owner for the Brain.
+
+## §0 Smoke tests (at the first install of each agent; write the result in the diary)
 | Agent | Ask | Expected |
 |---|---|---|
 | canon-keeper | "Check L04 and L09 in lines.csv." | L04 OK (2.60.7); L09 OK as the Hindi meaning of L08 (6.33.32) |

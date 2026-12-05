@@ -23,7 +23,7 @@ BRAIN_FILES = ('INDEX.md', 'STATE.md', 'DECISIONS.md', 'CANON.md', 'ASSETS.csv',
 CRAFT_COLS = ('dna', 'camera', 'light', 'make_order', 'chain', 'anchor', 'ref_stack_frame', 'ref_stack_motion', 'design_why')
 SHOT_COLS = ['shot', 'seq', 'scene', 'kind', 'speaker', 'text_hi', 'source', 'frame_id', 'refs', 'frame_prompt', 'motion_prompt', 'sec', 'takes',
              'platform_hint', 'sound_amb', 'sound_fx', 'music_cue', 'cut', 'speed', 'transition', 'grade_tag', 'continuity', 'qc', 'est_s', 'start', 'risk', 'notes']
-PURPOSE = [('START_HERE.md', 'first actions of the DIRECTOR', 'T3'), ('MANIFEST.csv', 'this list', 'T4'), ('CHECK_REPORT.md', 'readiness test result', 'T4'),
+PURPOSE = [('PHASE1_', 'Phase 1 references: runbook and batch list', 'T3'), ('START_HERE.md', 'first actions of the DIRECTOR', 'T3'), ('MANIFEST.csv', 'this list', 'T4'), ('CHECK_REPORT.md', 'readiness test result', 'T4'),
            ('GATES_REPORT.md', 'MB1 §10 quality gates', 'T4'), ('CANON_POLICY.md', 'canon, flags, guardrails', 'T1'), ('LOOK_BIBLE.md', 'look, grades, type', 'T1'),
            ('SOUND_BIBLE.md', 'voices, sound, music, mix', 'T1'), ('ACTION_BIBLE.md', 'action grammar and set-pieces', 'T1'), ('DAY0_TESTS', 'Day-0 tests', 'T3'),
            ('QC_SPEC.md', 'acceptance checks', 'T1'), ('BUILD_SPEC.md', 'edit, titles, subtitles, masters', 'T1'), ('RISK_REGISTER.md', 'risks and pre-mortem', 'T1'),
@@ -286,6 +286,41 @@ def main():
         elif not S[ms].get('chain', '').startswith('M') or order[ms] != (d, 1):
             p12.append('DNA %s: master %s is not made first' % (d, ms))
     r.add('cinema craft: camera, light, DNA, grade, make order and reference stacks resolve', p12)
+    # 8 phase 1 references (v1.1)
+    p8 = []
+    pb = read_csv(KIT / 'PHASE1_BATCHES.csv')[1] if (KIT / 'PHASE1_BATCHES.csv').exists() else []
+    for f in ('PHASE1_REFERENCES.md', 'PHASE1_BATCHES.csv', 'tools/review_pack.py'):
+        if not (KIT / f).exists():
+            p8.append('missing ' + f)
+    want = set()
+    for x in assets:
+        if x['type'] == 'voice' or x['status'].startswith('LOCKED') or x['id'] == 'GFX_PLATE':
+            continue
+        two = x['prompt_full'].strip() not in ('', '-')
+        if x['type'] == 'char':
+            want |= {(x['id'], 'portrait')} | ({(x['id'], 'full_length')} if two else set())
+        elif x['type'] == 'sheet':
+            want.add((x['id'], 'sheet'))
+        else:
+            want |= {(x['id'], 'main')} | ({(x['id'], 'second_view')} if two else set())
+    got = [(x['asset'], x['view']) for x in pb]
+    p8 += ['twice: %s:%s' % g for g in sorted({g for g in got if got.count(g) > 1})]
+    p8 += ['not planned: %s:%s' % g for g in sorted(want - set(got))]
+    p8 += ['unknown: %s:%s' % g for g in sorted(set(got) - want)]
+    pos = {g: i for i, g in enumerate(got)}
+    for i, x in enumerate(pb):
+        for n in x['needs'].split(','):
+            if n not in ('', '-') and (tuple(n.split(':')) not in pos or pos[tuple(n.split(':'))] >= i):
+                p8.append('%s needs %s before it' % (x['step'], n))
+        if A.get(x['asset'], {}).get(x['prompt_col'], '-').strip() in ('', '-'):
+            p8.append('%s: empty %s' % (x['step'], x['prompt_col']))
+    for b in sorted({x['batch'] for x in pb}):
+        ids = [x['asset'] for x in pb if x['batch'] == b]
+        if len(ids) > 8 or len(ids) != len(set(ids)):
+            p8.append('%s: %d rows or an asset twice' % (b, len(ids)))
+    locks = [x['lock_as'] for x in pb]
+    p8 += ['lock path twice: ' + l for l in sorted({l for l in locks if locks.count(l) > 1})]
+    r.add('Phase 1: every reference once, in dependency order (%d prompts, %d batches)' % (len(pb), len({x['batch'] for x in pb})), p8)
     # report
     fails = sum(1 for x in r.res if x[1] == 'FAIL')
     md = ['# CHECK_REPORT: execution-readiness test of Handoff 1', 'id: HT1-CHECK · version: 1.0 · date: 2026-12-05 · status: READY', '',

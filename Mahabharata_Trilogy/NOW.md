@@ -68,3 +68,11 @@
 * Brain ke faisle B01–B15: `BRAIN_SEED/DECISIONS.md` (owner kisi ko bhi veto kar sakte hain).
 * Owner ke liye: repo private (manual); e-book se pehle BORI permission; Telugu/Tamil native check; awaazein kaan se (S4).
 * Kit dobara banane ke liye: `python3 kathadeep_bridge/MB/_gen/make_kit.py` aur `make_agents.py`, phir `tools/check_kit.py`.
+
+## Operating model v1.1 (5 Dec, raat) — upar ke faisle nahi badle
+* Owner ka order: pehle teaser + trailer ke saare references (kirdar, cheezein, jagah, bheed), owner chunenge, Brain review karega; tab asli kaam.
+* Phase 1 = `PHASE1_REFERENCES.md` + `PHASE1_BATCHES.csv`: 134 prompts, 83 assets, 20 batches, 4 waves; sirf Flow image mode (free). `tools/review_pack.py`: next, pack, pick, apply, status.
+* Laptop sirf automation; review sab Brain (yeh cloud session). Judgement agents (01–05, 09) install nahi honge.
+* Agents phase-wise: Phase 1 mein zero; ek saath max 2; aapas mein baat nahi; har agent file mein `model:` aur `effort:`.
+* Laptop layout: owner ke Mahabharat folder mein alag `HT1\` (sparse git clone); prologue ko haath nahi; laptop se commit/push nahi.
+* Brain ke faisle B16–B19: `BRAIN_SEED/DECISIONS.md`. Batch list dobara: `python3 kathadeep_bridge/MB/_gen/make_phase1.py`.

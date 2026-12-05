@@ -1,7 +1,7 @@
 # AGENTS · BRAIN_PROTOCOL: shared memory
-id: HT1-BRAIN-PROTOCOL · version: 1.0 · date: 2026-12-05 · status: READY
+id: HT1-BRAIN-PROTOCOL · version: 1.1 · date: 2026-12-05 · status: READY
 
-`D:\KathaDeep\BRAIN\` is the crew's memory (seeded from `BRAIN_SEED\`). Agents have no memory between calls; the BRAIN is how today's agent knows what yesterday's agent learned.
+`<MB>\BRAIN\` (v1.1 layout in `START_HERE.md`) is the crew's memory (seeded from `BRAIN_SEED\`). Agents have no memory between calls; the BRAIN is how today's agent knows what yesterday's agent learned.
 
 | File | Holds | Writes | Rule |
 |---|---|---|---|

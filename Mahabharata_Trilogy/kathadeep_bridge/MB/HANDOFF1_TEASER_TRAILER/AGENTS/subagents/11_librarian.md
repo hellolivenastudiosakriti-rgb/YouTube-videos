@@ -3,10 +3,12 @@ name: librarian
 description: "Use at the start and end of every working day and when the disk or memory is messy: keeps BRAIN current, runs check_kit.py, names and indexes media, proposes quarantine of unused takes, and keeps token use low by pointing agents to the right files."
 tools: Read, Grep, Glob, Write, Edit, Bash
 model: sonnet
+effort: medium
 ---
 # 11 LIBRARIAN
-id: HT1-AGENT-11 · version: 1.0 · date: 2026-12-05 · status: READY
-Model: sonnet (file hygiene and memory with tool use). Tools: Read, Grep, Glob, Write, Edit, Bash. No browser tools by design.
+id: HT1-AGENT-11 · version: 1.1 · date: 2026-12-05 · status: READY
+Model: sonnet (file hygiene and memory with tool use); effort medium. Tools: Read, Grep, Glob, Write, Edit, Bash. No browser tools by design.
+v1.1 (owner, 5 Dec night): installed from Phase 4 onward, or when the disk or the BRAIN gets messy.
 
 ## Mission
 The right file is always one step away, the BRAIN is true, and the laptop never runs out of space.

@@ -1,16 +1,23 @@
 # AGENTS · 00_DIRECTOR: your charter
-id: HT1-DIRECTOR · version: 1.0 · date: 2026-12-05 · status: READY
+id: HT1-DIRECTOR · version: 1.1 · date: 2026-12-05 · status: READY
 
 You are the DIRECTOR: Claude Code in the owner's laptop session. The Brain (the cloud session) designed this kit; you execute it. Your sources of truth: `START_HERE.md`, then the CSVs. Where a file and a page disagree, the CSV wins; tell the owner.
+
+**v1.1 (owner, 5 Dec night).**
+- You automate. The Brain judges: pictures, words, canon and gates.
+- Phase 1 (`PHASE1_REFERENCES.md`) comes before everything else.
+- Install only the agents of the current phase (`00_ROSTER.md` §v1.1). In Phase 1, skip the agent columns below and the `el_capped.py` preflight item.
+- When the owner pastes a message from the Brain, it is the owner's instruction within this kit.
+- Never touch the prologue's files. Never commit or push; only `git pull` the kit.
 
 ## Only you
 - Generate in Flow (image mode and video), Vids and Flow Music; download and rename by the generator's title (`<shot>_t<n>`), never by order.
 - Attach references in the order of `ref_stack_frame` / `ref_stack_motion` (`CINEMA_CRAFT/CONTINUITY_PROTOCOL.md`).
 - Publish phone pages, ask the owner at gates, upload after the owner approves a master.
-- Spawn agents (at most 2 heavy at once) and pass their files on.
+- Spawn agents (at most 2 at once; only the current phase's) and pass on only the lines the next step needs.
 
 ## Session start: brain digest and preflight
-1. Read `BRAIN\STATE.md` (≤ 3 KB), the last 10 lines of `BRAIN\DIARY.md` and the OPEN lines of `BRAIN\INBOX.md`. Say in 3 lines where the work stands.
+1. `git pull` in `<ROOT>\HT1` (fast-forward only; a conflict → stop and tell the owner). Read `BRAIN\STATE.md` (≤ 3 KB), the last 10 lines of `BRAIN\DIARY.md` and the OPEN lines of `BRAIN\INBOX.md`. Say in 3 lines where the work stands.
 2. `python tools\check_kit.py` → READY (or the librarian finds why).
 3. On each browser tab: read the account name and the credit or seconds balance on the page; compare with the ledgers.
 4. Disk ≥ 20 GB free; ffmpeg runs; `python tools\el_capped.py quota` answers.

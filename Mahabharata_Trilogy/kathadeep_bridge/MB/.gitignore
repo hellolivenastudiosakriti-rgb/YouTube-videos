@@ -2,3 +2,6 @@
 __pycache__/
 *.pyc
 _gen/last_problems.txt
+# laptop working folders (v1.1 layout): media and the BRAIN copy live next to the kit and are never committed
+media/
+BRAIN/

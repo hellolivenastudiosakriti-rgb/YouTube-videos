@@ -1,7 +1,7 @@
 # AGENTS · 00_ROSTER: the crew of Handoff 1
-id: HT1-ROSTER · version: 1.0 · date: 2026-12-05 · status: READY
+id: HT1-ROSTER · version: 1.1 · date: 2026-12-05 · status: READY
 
-The DIRECTOR (Claude Code on the owner's laptop, main session) runs the line and is the only one who touches browsers, generators and uploads. Eleven subagents do the rest from files. Install: copy `AGENTS/subagents/*.md` to `D:\KathaDeep\.claude\agents\`, start a new session, `/agents` lists 11.
+The DIRECTOR (Claude Code on the owner's laptop, main session) runs the line and is the only one who touches browsers, generators and uploads. Eleven subagents are defined; v1.1 (below) says which are installed in which phase. Install one by copying its file from `AGENTS/subagents/` to `<ROOT>\.claude\agents\` and starting a new session; `/agents` lists it.
 
 | # | Agent | Model | Makes | Checked by | Tools | Call it when |
 |---|---|---|---|---|---|---|
@@ -17,6 +17,29 @@ The DIRECTOR (Claude Code on the owner's laptop, main session) runs the line and
 | 09 | red-team | opus | reviews with block/fix/note | (makes nothing) | Read Grep Glob Write | before every gate and release |
 | 10 | production-office | haiku | ledgers, STATE, licence log | DIRECTOR | Read Grep Glob Write Edit | after each session; spend questions |
 | 11 | librarian | sonnet | BRAIN index, hygiene, quarantine | DIRECTOR | Read Grep Glob Write Edit Bash | morning and evening; disk or memory mess |
+
+## v1.1 (owner, 5 Dec night): the Brain judges, agents only automate, one phase at a time
+The owner's rules: the laptop does automation only; all review is the Brain's (the owner's cloud Claude session); run only the agents a phase needs, so that tokens are not wasted.
+
+| Phase | Work | Agents installed | Who judges |
+|---|---|---|---|
+| 1 References (S3) | 134 Flow image prompts (`PHASE1_REFERENCES.md`) | **none** | owner picks, Brain verdict |
+| G1 Screenplay | punch-up and canon pass | none (done in the Brain) | Brain, then owner |
+| 2 Voices + Day-0 (S4, Day-0) | auditions via `el_capped.py`; V1-V5 on Vids (Omni 1.2, 1080p); C, K tests | 06 sound, 08 qc-inspector | Brain reads `EXEC_REPORT` |
+| 3 Frames + animatic (S5-S6) | frames with stacks; animatic | + 07 editorial-post | Brain (frame packs), owner (timing) |
+| 4 Clips, voices, sound (S7-S9) | clips per sequence | + 10 production-office, 11 librarian | Brain on FLAGs, owner |
+| 5 Build, review, release (S10-S12) | drafts, seams, finals, cut-downs | the same | Brain, then owner |
+
+- **Not installed in v1.1:** 01 canon-keeper, 02 story-dialogue, 03 prompt-smith, 04 action-unit, 05 look-design, 09 red-team. The Brain does their work. Where `AGENT_TASK_MAP.csv` or `SPAWN_BRIEFS.md` names one of them, the DIRECTOR packs the same inputs for the owner to send to the Brain. Install one only if the owner says so.
+- **Running agents:**
+  - At most 2 at a time, never two heavy jobs together.
+  - One brief, one reply of at most 300 words, then the agent is done; it is not kept running.
+- **No talking between agents.**
+  - Never enable agent teams, and never let one agent message another.
+  - The DIRECTOR passes on only the lines a next agent needs, never a whole reply.
+  - Agents write only to their own `media\<dept>\` folder and never read `DIARY.md` or another agent's folder.
+- **Model and effort per agent** are set in its file's frontmatter: `model:` (opus, sonnet or haiku) and `effort:` (opus high, sonnet medium, none for haiku). Model is honoured by every version. Effort is honoured only where the installed Claude Code version supports it. Check it once at the first install, and never set the variable `CLAUDE_CODE_EFFORT_LEVEL`, which overrides it.
+- **The DIRECTOR's own session:** Opus at effort high; medium for long repetitive browser loops once they run cleanly; never max (the judging is done in the Brain). Keep the `<ROOT>` `CLAUDE.md` short, because every turn and every agent pays for it.
 
 ## Org chart
 ```

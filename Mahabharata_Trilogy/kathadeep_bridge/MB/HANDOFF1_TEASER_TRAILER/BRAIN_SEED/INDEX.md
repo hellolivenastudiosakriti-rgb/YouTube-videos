@@ -1,7 +1,7 @@
 # BRAIN · INDEX: what is where
-id: HT1-BRAIN-INDEX · version: 1.0 · date: 2026-12-05 · status: READY
+id: HT1-BRAIN-INDEX · version: 1.1 · date: 2026-12-05 · status: READY
 
-Kept by the librarian. One line per place. "kit" = `D:\KathaDeep\MB\HANDOFF1_TEASER_TRAILER\` (read-only except by check_kit.py).
+Kept by the librarian. One line per place. "kit" = `<MB>\HANDOFF1_TEASER_TRAILER\` with `<MB>` = `<ROOT>\HT1\Mahabharata_Trilogy\kathadeep_bridge\MB` (v1.1 layout, START_HERE); read-only except by check_kit.py.
 
 | Need | Where |
 |---|---|
@@ -13,9 +13,10 @@ Kept by the librarian. One line per place. "kit" = `D:\KathaDeep\MB\HANDOFF1_TEA
 | Risks and gates | kit `RISK_REGISTER.md`, `GATES_REPORT.md`, `CHECK_REPORT.md` |
 | Money | kit `CAPACITY_T.md`; ledgers in `media\` (vids, flow, elevenlabs) |
 | Tests | kit `DAY0_TESTS.md` and `.csv` (30 tests) |
-| Crew | kit `AGENTS\` (roster, charter, protocol, briefs, task map); installed in `D:\KathaDeep\.claude\agents\` |
+| Crew | kit `AGENTS\` (roster, charter, protocol, briefs, task map); installed per phase in `<ROOT>\.claude\agents\` (`00_ROSTER.md` §v1.1) |
 | Tools | kit `tools\` (check_kit, build_edit, seam_check, storyboard, qc_clip, el_capped; README) |
-| Media | `D:\KathaDeep\MB\media\`: portraits, sheets, plates, frames, clips, voice, stt, sfx, music, builds, seams, pages; picks.csv, qc_log.csv, grade_trims.csv |
+| Phase 1 | kit `PHASE1_REFERENCES.md`, `PHASE1_BATCHES.csv`; `tools\review_pack.py`; takes in `media\refs\`, packs and verdicts in `media\review\` |
+| Media | `<MB>\media\`: refs, review, portraits, sheets, plates, frames, clips, voice, stt, sfx, music, builds, seams, pages; picks.csv, qc_log.csv, grade_trims.csv |
 | Agent outputs | `media\` canon, lines, look, prompts, action, redteam, qc (logged in `INBOX.md`) |
 | Quarantine | `media\_quarantine\<date>\NOTE.md` (never deleted without the owner) |
 | Local secrets | `media\voice_ids.local.csv` and the key file: local only, never read by agents, never zipped |

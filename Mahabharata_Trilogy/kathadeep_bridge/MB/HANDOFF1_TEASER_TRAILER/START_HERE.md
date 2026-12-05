@@ -1,7 +1,14 @@
 # START_HERE: Handoff 1, teaser "प्रश्न" and trailer "यदाश्रौषम्"
-id: HT1-START · version: 1.0 · date: 2026-12-05 · status: READY
+id: HT1-START · version: 1.1 · date: 2026-12-05 · status: READY
 
 For the DIRECTOR (Claude Code on the owner's laptop). Everything needed to make the teaser (90 s), the trailer (2:51.5) and eight cut-downs is in this folder. Nothing has to be researched or invented. Where a file and this page disagree, the CSV wins; tell the owner.
+
+## v1.1: how the owner runs this kit now (5 Dec, night)
+- **Phase 1 comes first: references only.** Follow `PHASE1_REFERENCES.md` (134 prompts in `PHASE1_BATCHES.csv`, bookkeeping by `tools\review_pack.py`). No frame, clip, voice or credit is spent until the Brain writes "Phase 1 closed".
+- **The Brain reviews; the laptop automates.** The Brain is the owner's cloud Claude session. Review packs reach it through the owner, and verdicts come back the same way. Where this kit names a judgement agent (canon-keeper, story-dialogue, prompt-smith, action-unit, look-design, red-team), read "the Brain".
+- **Agents are installed per phase, never all at once** (`AGENTS/00_ROSTER.md` §v1.1). Phase 1 uses none. At most 2 run at a time, and they never talk to each other.
+- **Your own effort level.** Opus at effort *high* is enough; the judging happens in the Brain.
+- **The prologue stays untouched.** The kit lives in its own folder inside the owner's Mahabharat folder (layout below). The laptop never commits or pushes; it only pulls.
 
 ## What is in the kit
 | Need | File |
@@ -18,22 +25,25 @@ For the DIRECTOR (Claude Code on the owner's laptop). Everything needed to make 
 | Tools | `tools/` build_edit, el_capped, qc_clip, seam_check, storyboard, check_kit (README there) |
 | Index | `MANIFEST.csv`; proof: `CHECK_REPORT.md`, `GATES_REPORT.md` |
 
-## Laptop layout (create once)
+## Laptop layout (v1.1; create once)
+`<ROOT>` is the owner's Mahabharat folder, the one the Claude Code session opens. The prologue lives there: never move, change or delete anything already in it.
 ```
-D:\KathaDeep\MB\HANDOFF1_TEASER_TRAILER\   this folder, read-only except by check_kit.py
-D:\KathaDeep\MB\media\                     clips\ frames\ voice\ stt\ sfx\ music\ plate\ pages\  picks.csv status.csv qc_log.csv
-D:\KathaDeep\MB\media\voice_ids.local.csv  locked voices with ids: LOCAL ONLY, never committed, zipped or pasted
-D:\KathaDeep\BRAIN\                        copy of BRAIN_SEED\ (shared memory)
-D:\KathaDeep\.claude\agents\               copy of AGENTS\subagents\*.md (only these 11 files)
+<ROOT>\HT1\                                  sparse git clone of the kit's branch: update with git pull; never commit or push
+<ROOT>\HT1\Mahabharata_Trilogy\kathadeep_bridge\MB\HANDOFF1_TEASER_TRAILER\   this folder (KIT), read-only except by check_kit.py
+<MB>\media\        refs\ review\ portraits\ sheets\ plates\ frames\ clips\ voice\ stt\ sfx\ music\ pages\  picks.csv status.csv qc_log.csv
+<MB>\media\voice_ids.local.csv               locked voices with ids: LOCAL ONLY, never committed, zipped or pasted
+<MB>\BRAIN\                                  copy of BRAIN_SEED\ (shared memory)
+<ROOT>\.claude\agents\                       only the agents of the current phase (none in Phase 1); never overwrite a file already there
 ```
+`<MB>` = `<ROOT>\HT1\Mahabharata_Trilogy\kathadeep_bridge\MB`. `media\` and `BRAIN\` are git-ignored, so `git pull` never touches them. The tools find `media\` next to the kit by default.
 Name every file by id: a frame `frames\TT-HALL-06.png`, a take `clips\TT-HALL-06_t2.mp4`, the chosen take `clips\TT-HALL-06.mp4` (or a `picks.csv` row). Map downloads by the generator's title, never by order (MB2 §8).
 
 ## The first 10 actions, in order
-1. **Install.** Copy the folders above. Copy `AGENTS\subagents\*.md` into `.claude\agents\`, start a new Claude Code session, run `/agents`: 11 agents listed. Copy `BRAIN_SEED\` to `D:\KathaDeep\BRAIN\`.
+1. **Install.** Make the layout above and copy `BRAIN_SEED\` to `<MB>\BRAIN\`. Install no agents now (v1.1): each phase installs only its own agents (`AGENTS/00_ROSTER.md` §v1.1).
 2. **Preflight (no spend).** `python tools\check_kit.py` → verdict READY. `python tools\build_edit.py TR_06 --selftest` → a 6 s file with a gold "महाभारत" (proves ffmpeg + Chrome). `python tools\el_capped.py quota` → characters left (proves the key file works; nothing is spent).
-3. **Smoke tests.** Run the smoke test of each agent (`AGENTS/SPAWN_BRIEFS.md` §0), at most 2 at a time. Each must return its expected result; write the 11 results in the BRAIN diary. An agent that fails is not used until fixed.
-4. **Gate G1, screenplay.** CANON_KEEPER signs the 16 lines flagged T (`lines.csv`). Publish `EDIT_TEASER/screenplay.md` and `EDIT_TRAILER/screenplay.md` as phone pages. The owner answers OK or gives notes by line id. STORY_DIALOGUE repairs, CANON_KEEPER re-signs.
-5. **S3 portraits and plates (free, Flow image mode).** Order: Day-0 needs, then NIGHT, HALL, FIELD, RISE, EXILE, WAR (`SEQ_*/assets_needed.csv`). Use the `prompt` column of `assets.csv`, plain mid-grey background; variants say "same person as the attached X reference". Then the 17 turnaround sheets (`SHEET_*`, portrait and full length attached) and the location plates. KRISHNA: use the locked images, never regenerate, no sheet. Save pictures as `media\portraits\<id>.png` (sheets in `media\sheets\`, places and objects in `media\plates\`); `python tools\storyboard.py --assets char --embed` (then `sheet`, `place`, `object`) makes the approval page. Owner OK → status LOCKED in `BRAIN\ASSETS.csv`. Read `CINEMA_CRAFT/CONTINUITY_PROTOCOL.md` first.
+3. **Smoke tests (v1.1: per agent, at its first install).** When a phase installs an agent, run its smoke test (`AGENTS/SPAWN_BRIEFS.md` §0) before its first real task and write the result in the BRAIN diary. An agent that fails is not used until it is fixed.
+4. **Gate G1, screenplay (v1.1: the Brain does the punch-up and the canon pass; the owner says OK).** CANON_KEEPER signs the 16 lines flagged T (`lines.csv`). Publish `EDIT_TEASER/screenplay.md` and `EDIT_TRAILER/screenplay.md` as phone pages. The owner answers OK or gives notes by line id. STORY_DIALOGUE repairs, CANON_KEEPER re-signs.
+5. **S3 portraits and plates (free, Flow image mode). v1.1: this is Phase 1; follow `PHASE1_REFERENCES.md`, which replaces the rest of this step.** Order: Day-0 needs, then NIGHT, HALL, FIELD, RISE, EXILE, WAR (`SEQ_*/assets_needed.csv`). Use the `prompt` column of `assets.csv`, plain mid-grey background; variants say "same person as the attached X reference". Then the 17 turnaround sheets (`SHEET_*`, portrait and full length attached) and the location plates. KRISHNA: use the locked images, never regenerate, no sheet. Save pictures as `media\portraits\<id>.png` (sheets in `media\sheets\`, places and objects in `media\plates\`); `python tools\storyboard.py --assets char --embed` (then `sheet`, `place`, `object`) makes the approval page. Owner OK → status LOCKED in `BRAIN\ASSETS.csv`. Read `CINEMA_CRAFT/CONTINUITY_PROTOCOL.md` first.
 6. **S4 voices.** SOUND runs auditions: three candidates per speaking character (`voices.csv`, own line), the owner picks by ear, the pick goes into `voice_ids.local.csv` (local). VAI and KRISHNA are already locked.
 7. **Day-0 (DAY0_TESTS.md).** V1-V5 on Vids (W1, W3), the ember plate GFX-01, C1-C18 and the camera tests K1-K4 on Flow Omni 1.2, C1v/C5v/C10v on Vids. Write `EXEC_REPORT_<date>.md` with the numbers. The results switch routes (Vids or Flow for ON lines and for war), never the story.
 8. **S5 frames + S6 animatic.** Frames for every main shot (free), scene by scene in `make_order` (`CINEMA_CRAFT/shot_design.csv`): the scene master first, then each frame with its `ref_stack_frame` attached in order. `python tools\storyboard.py --seq SEQ_HALL --embed` per unit → phone page → owner OK. Then `python tools\build_edit.py TEASER --mode animatic` (and TRAILER) with temp TTS of the OFF lines: the owner approves the timing before any clip spend.
