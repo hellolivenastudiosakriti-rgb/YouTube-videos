@@ -1,0 +1,4 @@
+# generated files: Python caches and the problems list written by _gen/make_kit.py
+__pycache__/
+*.pyc
+_gen/last_problems.txt
