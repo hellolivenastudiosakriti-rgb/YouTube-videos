@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """check_kit.py: the execution-readiness test (MB2 §6) re-run from the files on disk, plus a secrets scan and the manifest.
-id: HT1-TOOL-CHECK · version: 1.0 · date: 2026-12-05 · status: READY
+id: HT1-TOOL-CHECK · version: 1.1 · date: 2026-12-05 · status: READY
 
   python check_kit.py              -> CHECK_REPORT.md and MANIFEST.csv in the kit folder; exit 1 if any FAIL
 Run it after every edit of the kit (by hand or by an agent). Needs only Python.
+v1.1 (Craft v2): joins, speeds, continued takes, L-cuts, overlays, native 9:16 twins, the slow-motion list, reel targets.
 """
 import csv, io, os, re, sys
 from collections import Counter
@@ -12,6 +13,8 @@ from pathlib import Path
 KIT = Path(__file__).resolve().parent.parent
 FRAME_TAIL = 'Ancient royal India, no modern objects.'
 MOTION_HEAD = 'Start from this exact picture'
+JOINS = ('cut', 'flash', 'whip', 'wipe', 'dissolve')   # Craft v2; no dips to black (MB2: shots blend, no black blinks)
+SPEED_MIN, SPEED_MAX = 0.87, 3.0                        # MB2: slow a clip at most 1.15x; no frame blending
 PLACEHOLDER = re.compile(r'\b(TBD|TODO|FIXME|XXX|placeholder|same as before|as above|lorem)\b|\?\?\?', re.I)
 SECRET = [('api key', re.compile(r'\bsk_[A-Za-z0-9]{20,}')), ('key header', re.compile(r'xi-api-key\s*[:=]\s*[A-Za-z0-9]{16,}', re.I)),
           ('e-mail', re.compile(r'[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+\.[A-Za-z]{2,}')),
@@ -156,7 +159,8 @@ def main():
     for x in cut:
         tot[x['cut']] += float(x['dur'])
     for k, v in tot.items():
-        want = int(re.sub(r'\D', '', k.split('_')[1]) or 0)
+        tg = next((x.get('target') for x in cut if x['cut'] == k and x.get('target')), None)
+        want = float(tg) if tg else int(re.sub(r'\D', '', k.split('_')[1]) or 0)
         if abs(v - want) > 0.01:
             p7.append('%s runtime %.2f, target %d' % (k, v, want))
     r.add('edit plans and cut-downs add up; every line and sound exists', p7)
@@ -239,10 +243,12 @@ def main():
     dna = {x['dna']: x for x in read_csv(cc / 'scene_dna.csv')[1]}
     grades = {x['grade'] for x in read_csv(cc / 'grades.csv')[1]}
     design = {x['shot']: x for x in read_csv(cc / 'shot_design.csv')[1]}
-    order = {}
+    order, twin_of = {}, {}
     for s in shots:
-        m = re.match(r'(\S+) (\d+)/(\d+)$', s.get('make_order', ''))
+        m = re.match(r'(\S+) (\d+)/(\d+)(?: twin \(after (\S+)\))?$', s.get('make_order', ''))
         order[s['shot']] = (m.group(1), int(m.group(2))) if m else None
+        if m and m.group(4):
+            twin_of[s['shot']] = m.group(4)
     for s in shots:
         sid = s['shot']
         for c in CRAFT_COLS:
@@ -270,7 +276,7 @@ def main():
                 src = x[2:]
                 if src not in S:
                     p12.append('%s: stack frame %s is not a shot' % (sid, x))
-                elif src != sid and order[src] and order[sid] and (order[src][0] != order[sid][0] or order[src][1] >= order[sid][1]):
+                elif src not in (sid, twin_of.get(sid)) and order[src] and order[sid] and (order[src][0] != order[sid][0] or order[src][1] >= order[sid][1]):
                     p12.append('%s: stack frame %s is not made earlier in the same scene' % (sid, x))
             elif x not in A:
                 p12.append('%s: stack image %s not in assets.csv' % (sid, x))
@@ -321,9 +327,81 @@ def main():
     locks = [x['lock_as'] for x in pb]
     p8 += ['lock path twice: ' + l for l in sorted({l for l in locks if locks.count(l) > 1})]
     r.add('Phase 1: every reference once, in dependency order (%d prompts, %d batches)' % (len(pb), len({x['batch'] for x in pb})), p8)
+    # 9 craft v2: joins, speeds, continued takes, L-cuts, overlays, 9:16 twins, slow motion (v1.1)
+    p13 = []
+    cards = {x['id'] for x in read_csv(KIT / 'cards.csv')[1]}
+    vert = {x['cut'] for x in cut if x.get('vertical') == 'yes'}
+    twin = {s['shot'] for s in shots if s['platform_hint'].endswith(' 9:16')}
+    plans = [('EDIT_' + ed, read_csv(KIT / ('EDIT_%s' % ed) / 'edit_plan.csv')[1]) for ed in ('TEASER', 'TRAILER')]
+    plans += [(k, [x for x in cut if x['cut'] == k]) for k in sorted(tot)]
+
+    def num(v):
+        v = str(v).strip()
+        return 0.0 if v in ('', '-') else float(v)
+    for name, rows in plans:
+        last = {}
+        for i, x in enumerate(rows):
+            tag, src, j = '%s %s' % (name, x['item']), x['src'], x.get('transition', 'cut')
+            on = [t for t in x['lines'].split() if t != '-' and L.get(t.split('@')[0], {}).get('kind') == 'ON']
+            if j not in JOINS:
+                p13.append('%s: join "%s" is not one of %s' % (tag, j, ', '.join(JOINS)))
+            elif j in ('wipe', 'dissolve') and (src not in S or i == 0 or rows[i - 1]['src'] not in S):
+                p13.append('%s: a %s joins two shots only' % (tag, j))
+            try:
+                sp = [float(v) for v in str(x.get('speed') or '1.0').split('>')]
+                if len(sp) > 2 or min(sp) < SPEED_MIN - 1e-9 or max(sp) > SPEED_MAX + 1e-9:
+                    p13.append('%s: speed %s outside %.2f-%.1f' % (tag, x['speed'], SPEED_MIN, SPEED_MAX))
+            except ValueError:
+                p13.append('%s: speed "%s" is not a number or a ramp a>b' % (tag, x.get('speed'))); sp = [1.0]
+            try:
+                lc = num(x.get('lcut', '-'))
+            except ValueError:
+                p13.append('%s: lcut "%s"' % (tag, x.get('lcut'))); lc = 0.0
+            take = x.get('take') or 'new'
+            if take not in ('new', 'cont'):
+                p13.append('%s: take "%s" is not new or cont' % (tag, take))
+            if (on or lc or take == 'cont') and any(abs(v - 1) > 1e-9 for v in sp):
+                p13.append('%s: speed must be 1.0 with an ON line, an L-cut or a continued take' % tag)
+            if lc and not on:
+                p13.append('%s: an L-cut needs an ON line on the row' % tag)
+            if take == 'cont':
+                p = last.get(src)
+                if p is None:
+                    p13.append('%s: a continued take needs an earlier row of %s' % (tag, src))
+                elif abs(sum(float(y['dur']) for y in rows[p + 1:i]) - num(rows[p].get('lcut', '-'))) > 0.011:
+                    p13.append('%s: the cutaway does not match the L-cut of %s' % (tag, rows[p]['item']))
+            if src in S:
+                last[src] = i
+            if (x.get('over') or '-') != '-' and x['over'] not in cards:
+                p13.append('%s: overlay %s is not a card' % (tag, x['over']))
+            if src in twin and name not in vert:
+                p13.append('%s: the 9:16 twin %s is in a 16:9 cut' % (tag, src))
+    slow = set()
+    for x in read_csv(cc / 'camera_library.csv')[1]:
+        if x['id'] == 'SP_SLOWMO':
+            slow = set(re.findall(r'\b([A-Z]{2,4}-\d\d)\b', ' '.join(x.values())))
+    if not slow:
+        p13.append('camera_library.csv: SP_SLOWMO lists no shots')
+    for s in shots:
+        sid = s['shot']
+        m = re.match(r'TT-([A-Z]+-\d\d)V?$', sid)
+        if re.search(r'slow[- ]motion', s['motion_prompt'], re.I):
+            if s['kind'] == 'ON':
+                p13.append('%s: slow motion in a dialogue (ON) shot' % sid)
+            elif slow and (not m or m.group(1) not in slow):
+                p13.append('%s: slow motion outside the SP_SLOWMO list' % sid)
+        if sid in twin:
+            src = twin_of.get(sid)
+            if not src or src not in S or sid != src + 'V':
+                p13.append('%s: a 9:16 twin needs its 16:9 source (make_order "... twin (after X)")' % sid)
+            elif s['refs'] != S[src]['refs'] or s['kind'] != S[src]['kind'] or 'F-' + src not in s['ref_stack_frame'].split(';'):
+                p13.append('%s: refs, kind or anchor frame differ from %s' % (sid, src))
+            if '9:16' not in s['frame_prompt']:
+                p13.append('%s: the twin frame prompt does not ask for 9:16' % sid)
+    r.add('craft v2: joins, speeds, continued takes, L-cuts, overlays, 9:16 twins and slow motion follow the rules', p13)
     # report
     fails = sum(1 for x in r.res if x[1] == 'FAIL')
-    md = ['# CHECK_REPORT: execution-readiness test of Handoff 1', 'id: HT1-CHECK · version: 1.0 · date: 2026-12-05 · status: READY', '',
+    md = ['# CHECK_REPORT: execution-readiness test of Handoff 1', 'id: HT1-CHECK · version: 1.1 · date: 2026-12-05 · status: READY', '',
           'Written by `tools/check_kit.py` from the files on disk. %d files; %d shots, %d lines, %d assets, %d sounds.' % (len(files), len(shots), len(lines), len(assets), len(sounds)), '',
           '| check | result | problems |', '|---|---|---|']
     for name, res, probs, n in r.res:

@@ -13,6 +13,21 @@ Medium shot, 35 mm lens, of the white-bearded grandsire in white armour standing
 **TT-WAR-02** · AC · 8 s × 2 · Vids W3
 Wide shot, 24 mm lens, of the left-hand army's front line of infantry on the dusty plain raising large round shields above their heads as a dark cloud of thousands of arrows arcs down toward them from screen-right, darkening the sun; dust; harsh midday top light burning through thick drifting dust, the sun a pale disc, the light amber and soft-edged in the dust, a bleached sky. Keep the set, the light direction, the time of day, the colour palette and every costume and ornament exactly as in the attached earlier frames of this scene.
 
+**TT-WAR-11** · AC · 6 s × 2 · Vids W3
+Low-angle wide shot, 24 mm lens, of a line of six colossal war elephants with bronze-capped tusks and red-and-gold caparisons charging toward the camera across the dusty plain, two archers in each howdah, a huge cloud of dust behind them; harsh midday top light burning through thick drifting dust, the sun a pale disc, the light amber and soft-edged in the dust, a bleached sky. Keep the set, the light direction, the time of day, the colour palette and every costume and ornament exactly as in the attached earlier frames of this scene.
+
+**TT-WAR-12** · AC · 6 s × 2 · Vids W3
+Wide shot from behind, 35 mm lens, of a long line of archers of the left-hand army standing shoulder to shoulder on the dusty plain, drawing tall bamboo longbows aimed high toward the distant enemy host under its banners; harsh morning sun.
+
+**TT-WAR-13** · AC · 6 s × 2 · Vids W3
+Low ground-level close-up, 24 mm lens, of a spoked wooden chariot wheel with a bronze rim racing past through the dust toward screen-right, the hooves of horses blurred at the edge of frame, dust and small stones flying; harsh midday top light burning through thick drifting dust, the sun a pale disc, the light amber and soft-edged in the dust, a bleached sky. Keep the set, the light direction, the time of day, the colour palette and every costume and ornament exactly as in the attached earlier frames of this scene.
+
+**TT-WAR-14** · AC · 6 s × 3 · Vids W3
+Point-of-view shot riding just behind the grey feathers of one long arrow in flight, 24 mm lens, the arrow shaft sharp in the lower centre of the frame, flying low over the dusty plain of Kurukshetra toward the distant enemy host under forests of banners, the ground streaking past below in motion blur; harsh midday top light burning through thick drifting dust, the sun a pale disc, the light amber and soft-edged in the dust, a bleached sky. Keep the set, the light direction, the time of day, the colour palette and every costume and ornament exactly as in the attached earlier frames of this scene.
+
+**TT-WAR-14V** · AC · 6 s × 2 · Vids W3 9:16
+Native 9:16 twin of TT-WAR-14: the same action, composed for the full vertical frame (prompts in shots.csv). Made only after TT-WAR-14 is approved; used only by the reels.
+
 ## S3 the wheel
 
 **TT-WAR-03** · AC · 8 s × 3 · Vids W3
@@ -31,7 +46,7 @@ Low-angle wide shot, 24 mm lens, of the giant warrior with a bald shining head a
 
 ## S5 sunset
 
-**TT-WAR-07** (ALT) · AC · 6 s × 2 · Vids W3
+**TT-WAR-07** · AC · 6 s × 2 · Vids W3
 Wide silhouette shot, 50 mm lens, of a single war chariot with four horses and a streaming banner racing along a low ridge toward screen-right against an enormous deep ember-orange setting sun, an archer standing tall in it with a drawn bow, dust trailing behind and glowing red.
 
 ## S6 the duel
@@ -46,14 +61,3 @@ Medium close-up, 50 mm lens, of the archer-prince in war dress standing in the g
 
 **TT-WAR-10** · AC · 6 s × 3 · Vids W3
 Close-up, 50 mm lens, of two huge iron maces, one with a ribbed round head swinging in from screen-left and one with a gold-chased round head swinging in from screen-right, an instant before they meet in the air, the powerful forearms of two warriors at the edges of frame; dust and harsh light; the background a blur of a dusty field. Keep the set, the light direction, the time of day, the colour palette and every costume and ornament exactly as in the attached earlier frames of this scene.
-
-## S2 the storm
-
-**TT-WAR-11** · AC · 6 s × 2 · Vids W3
-Low-angle wide shot, 24 mm lens, of a line of six colossal war elephants with bronze-capped tusks and red-and-gold caparisons charging toward the camera across the dusty plain, two archers in each howdah, a huge cloud of dust behind them; harsh midday top light burning through thick drifting dust, the sun a pale disc, the light amber and soft-edged in the dust, a bleached sky. Keep the set, the light direction, the time of day, the colour palette and every costume and ornament exactly as in the attached earlier frames of this scene.
-
-**TT-WAR-12** · AC · 6 s × 2 · Vids W3
-Wide shot from behind, 35 mm lens, of a long line of archers of the left-hand army standing shoulder to shoulder on the dusty plain, drawing tall bamboo longbows aimed high toward the distant enemy host under its banners; harsh morning sun.
-
-**TT-WAR-13** (ALT) · AC · 6 s × 2 · Vids W3
-Low ground-level close-up, 24 mm lens, of a spoked wooden chariot wheel with a bronze rim racing past through the dust toward screen-right, the hooves of horses blurred at the edge of frame, dust and small stones flying; harsh midday top light burning through thick drifting dust, the sun a pale disc, the light amber and soft-edged in the dust, a bleached sky. Keep the set, the light direction, the time of day, the colour palette and every costume and ornament exactly as in the attached earlier frames of this scene.

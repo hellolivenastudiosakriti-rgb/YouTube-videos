@@ -75,12 +75,15 @@ CAM = [
  ('LF_PORTRAIT', 'lens', '85 mm', 'film grammar', '85 mm portrait lens, compressed background', 'intimacy', 'close-ups', 'ok'),
  ('LF_TELE', 'lens', '200 mm telephoto', 'film grammar', '200 mm telephoto lens: rows of soldiers compressed together, heat shimmer', 'massed armies, inevitability', 'Film 3 armies; R2 option for FLD', 'ok'),
  ('LF_MACRO', 'lens', '100 mm macro', 'film grammar', '100 mm macro lens', 'the tiny thing that decides everything', 'HALL-01, FLD-04, NGT-03', 'ok'),
- ('SP_SLOWMO', 'speed', 'Slow motion', 'MB2 rule', 'in slow motion', 'weight of a moment', 'only HALL-01, FLD-04, EXL-04, WAR-11', 'everything slows: name what is slow'),
- ('SP_RAMP', 'speed', 'Speed ramp', 'edit', 'done in the edit (speed column), never prompted', 'impact', 'war montage hits', 'n/a'),
+ ('SP_SLOWMO', 'speed', 'Slow motion', 'Craft v2 (5 Dec)', 'in slow motion', 'weight of a moment', 'native, at action and emotion peaks only: HALL-01, HALL-13, FLD-04, FLD-10, FLD-11, EXL-04, RISE-03, WAR-10, WAR-11, WAR-14; never in an ON (dialogue) shot', 'everything slows: name what is slow'),
+ ('SP_RAMP', 'speed', 'Speed ramp', 'edit', 'done in the edit (speed column: 1.3, or a ramp 1.0>2.2), never prompted', 'impact, acceleration', 'arrow-cam, war montage', 'never slower than 0.87 (MB2: at most 1.15x slower, no frame blending); never on an ON row'),
  ('ED_180', 'edit', '180-degree line', 'film grammar', 'rule, not a prompt', 'the audience never loses sides', 'Pandavas left facing right, Kauravas right facing left (CE 6.20.5)', 'flipped takes are rejected'),
  ('ED_EYELINE', 'edit', 'Eyeline match', 'film grammar', 'rule: if he looks screen-right at her, she looks screen-left in the reverse', 'they truly see each other', 'HALL-06/07, NGT-04/06', 'ok'),
  ('ED_ACTION', 'edit', 'Cut on action', 'film grammar', 'rule: cut in the middle of a movement; the next clip starts in the same phase', 'invisible cut', 'HALL-01 to HALL-02, FLD-04 to FLD-05', 'see join J2'),
  ('ED_MATCH', 'edit', 'Match cut', 'film grammar', 'rule: two shots joined by the same shape or motion', 'meaning across time', 'dice (round) to the rising sun; lamp out to black', 'plan both frames together'),
+ ('ED_WIPE', 'edit', 'Hidden wipe (element or body)', 'Craft v2 (reference reels)', 'rule: in the last second of shot A dust, a pillar or a body fills the whole lens; the edit blends 0.33 s into shot B', 'energy without a visible cut', 'FLD-01 to FLD-02, HALL-04 to HALL-05, HALL-09 to HALL-08, EXL-01 to EXL-03', 'the fill must cover the whole frame for 6 frames (Day-0 K7, K8)'),
+ ('ED_FLASH', 'edit', 'Flash cut', 'Craft v2 (reference reels)', 'rule: a few white frames at a release or a divine light; the clip ends in a white flare, the edit adds the white', 'a release of force or light', 'FLD-07 to FLD-08, FLD-11 to WAR-14', 'at most three per edit; never on a face mid-word'),
+ ('ED_WHIP', 'edit', 'Whip join', 'Craft v2', 'rule: a 4-frame horizontal blur on each side of the cut, made in the edit (MV_WHIP stays out of prompts)', 'momentum between war shots', 'war montage', 'only between action shots, never on dialogue'),
  ('ED_JL', 'edit', 'J / L cut', 'film grammar', 'rule: the sound of the next shot starts early (J) or the last sound trails (L)', 'flow; anticipation', 'conches heard over the vow card; the whisper over black', 'build_edit places fx by time'),
 ]
 
@@ -289,7 +292,7 @@ CONT_SENTENCE = ('Keep the set, the light direction, the time of day, the colour
 CHAIN_C2 = {'TT-HALL-02': 'TT-HALL-01', 'TT-FLD-05': 'TT-FLD-04', 'TT-FLD-08': 'TT-FLD-07', 'TT-FLD-09': 'TT-FLD-08', 'TT-EXL-09': 'TT-EXL-08'}
 
 MOVE_KEYS = [  # order matters
- ('static shot', 'MV_STATIC'), ('creeps', 'MV_CREEP'), ('spirals', 'MV_SPIRAL'), ('pedestal', 'MV_PED_UP'), ('drifts slowly sideways', 'MV_DRIFT'),
+ ('flies with', 'MV_FPV'), ('static shot', 'MV_STATIC'), ('creeps', 'MV_CREEP'), ('spirals', 'MV_SPIRAL'), ('pedestal', 'MV_PED_UP'), ('drifts slowly sideways', 'MV_DRIFT'),
  ('breathing sway', 'MV_HAND_SUBTLE'), ('jolts', 'MV_HAND_KINETIC'), ('backward ahead', 'MV_TRACK_REV'), ('crane up and back', 'MV_CRANE_OUT'),
  ('crane down', 'MV_CRANE_DOWN'), ('crane up', 'MV_CRANE_UP'), ('pull back', 'MV_PULL_OUT'), ('pull-back', 'MV_PULL_OUT'), ('tilt up', 'MV_TILT_UP'),
  ('tilt down', 'MV_TILT_DOWN'), ('descending aerial', 'MV_OVERHEAD_DIVE'), ('aerial glide', 'MV_AERIAL'), ('arc', 'MV_ARC'), ('circle', 'MV_ARC'),

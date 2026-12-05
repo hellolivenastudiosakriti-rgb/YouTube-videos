@@ -83,3 +83,56 @@ TT-FLD-09,S1,Arjuna draws right,true in the chosen take
 TT-FLD-09,S2,Krishna in front,true in the chosen take
 TT-FLD-09,S3,bow gold bosses,true in the chosen take
 TT-FLD-09,S4,one arrow,true in the chosen take
+TT-FLD-10,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-FLD-10,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-FLD-10,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-FLD-10,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-FLD-10,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-FLD-10,FREEZE,"slow motion is motion, not a freeze",no frozen frames > 0.3 s
+TT-FLD-10,S1,white seashell conch with a copper band,true in the chosen take
+TT-FLD-10,S2,"two hands, ten fingers",true in the chosen take
+TT-FLD-10,S3,white beard,true in the chosen take
+TT-FLD-10,S4,slow motion,true in the chosen take
+TT-FLD-10,S5,the blast moves the dust,true in the chosen take
+TT-FLD-11,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-FLD-11,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-FLD-11,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-FLD-11,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-FLD-11,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-FLD-11,FREEZE,"slow motion is motion, not a freeze",no frozen frames > 0.3 s
+TT-FLD-11,S1,one bowstring,true in the chosen take
+TT-FLD-11,S2,one arrow,true in the chosen take
+TT-FLD-11,S3,"one hand, five fingers",true in the chosen take
+TT-FLD-11,S4,gold bosses on the bow,true in the chosen take
+TT-FLD-11,S5,slow motion,true in the chosen take
+TT-FLD-10V,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-FLD-10V,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-FLD-10V,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-FLD-10V,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-FLD-10V,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-FLD-10V,FREEZE,"slow motion is motion, not a freeze",no frozen frames > 0.3 s
+TT-FLD-10V,S1,white seashell conch with a copper band,true in the chosen take
+TT-FLD-10V,S2,"two hands, ten fingers",true in the chosen take
+TT-FLD-10V,S3,white beard,true in the chosen take
+TT-FLD-10V,S4,slow motion,true in the chosen take
+TT-FLD-10V,S5,the blast moves the dust,true in the chosen take
+TT-FLD-07V,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-FLD-07V,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-FLD-07V,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-FLD-07V,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-FLD-07V,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-FLD-07V,S1,Arjuna face,true in the chosen take
+TT-FLD-07V,S2,light comes from the right,true in the chosen take
+TT-FLD-07V,S3,tears,true in the chosen take
+TT-FLD-07V,S4,hand rises,true in the chosen take
+TT-FLD-11V,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-FLD-11V,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-FLD-11V,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-FLD-11V,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-FLD-11V,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-FLD-11V,FREEZE,"slow motion is motion, not a freeze",no frozen frames > 0.3 s
+TT-FLD-11V,S1,one bowstring,true in the chosen take
+TT-FLD-11V,S2,one arrow,true in the chosen take
+TT-FLD-11V,S3,"one hand, five fingers",true in the chosen take
+TT-FLD-11V,S4,gold bosses on the bow,true in the chosen take
+TT-FLD-11V,S5,slow motion,true in the chosen take

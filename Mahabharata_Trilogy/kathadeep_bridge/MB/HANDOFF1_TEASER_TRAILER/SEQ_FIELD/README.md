@@ -6,11 +6,11 @@ id: HT1-SQ_FIELD-README · version: 1.0 · date: 2026-12-05 · status: READY
 | | |
 |---|---|
 | Production order | 3 (0 = first, made with the Day-0 tests; 6 = last) |
-| Platform and account | Vids W2 (one sequence = one platform + one account) |
-| Shots | 9 main + 0 ALT; HERO: TT-FLD-01 TT-FLD-02 TT-FLD-03 TT-FLD-04 TT-FLD-06 TT-FLD-07 TT-FLD-08 TT-FLD-09 |
-| Raw seconds | 216 main + 0 ALT (sec × takes, upper bound) |
+| Platform and account | Vids W2, Vids W2 9:16 (one sequence = one platform + one account) |
+| Shots | 14 main + 0 ALT; HERO: TT-FLD-01 TT-FLD-02 TT-FLD-03 TT-FLD-04 TT-FLD-06 TT-FLD-07 TT-FLD-08 TT-FLD-09 TT-FLD-10 TT-FLD-11 |
+| Raw seconds | 292 main + 0 ALT (sec × takes, upper bound) |
 | Spectacle level | 5 of 5 |
-| Used in | TEASER, TRAILER, TZ_60, TZ_30, TZ_15, TZ_V45, TR_60, TR_30 |
+| Used in | TEASER, TRAILER, TZ_60, TZ_30, TZ_15, TZ_V45, TR_60, TR_30, TZ_RK, TR_RW |
 
 ## What the owner looks for on the phone page
 
@@ -23,6 +23,8 @@ id: HT1-SQ_FIELD-README · version: 1.0 · date: 2026-12-05 · status: READY
 
 - **TT-FLD-03**: med: horse count and canopy drift; attach the chariot plate
 - **TT-FLD-08**: med: model may invent a deity figure; fallback: crop to the banner and light
+- **TT-FLD-11**: med: fingers and string (count them); fallback: FLD-09 alone
+- **TT-FLD-11V**: med: fingers and string (count them); fallback: FLD-09 alone
 
 ## Files
 

@@ -6,20 +6,21 @@ id: HT1-TEASER-README · version: 1.0 · date: 2026-12-05 · status: READY
 | | |
 |---|---|
 | Runtime | 1:30.0 (90.0 s) + 5 s disclaimer |
-| Rows | 25 (18 shots, 6 cards) |
+| Rows | 34 (27 shots, 6 cards) |
 | Spoken lines | 11 (L01 L02 L03 L04 L05 L06 L07 L08 L09 L10 L11) |
 | Music cues | TZ-M1 TZ-M2 TZ-M3 TZ-M4 |
 | Spectacle level | 5 of 5 |
 
 ## Beats (times computed from edit_plan.csv)
 
-- 0:00.0 hear first: one die on black
-- 0:01.0 the dice, the stake, "जितम्!" (music stops dead)
-- 0:15.5 10 s of near silence under Draupadī's question
-- 0:25.5 Bhīṣma: "धर्म सूक्ष्म है…"; card 1; Bhīma's vow; card 2
-- 0:44.0 Kurukṣetra: armies, conches, card 3, the bow slips
-- 0:56.5 "राज्य से हमें क्या, गोविंद?"
-- 1:06.5 "कालोऽस्मि…" and its meaning; a thousand suns; he rises
+- 0:00.0 hear first: two dice rattle in a hand on black
+- 0:00.5 slow motion: the hand opens, the dice fly at the lens; "जितम्।"; the whole hall; the stake
+- 0:15.2 "जितम्!" after the pillar wipe (music stops dead)
+- 0:17.2 Draupadī's question: on her, on the five, back on her for "स्वयं को, या मुझे?"
+- 0:26.8 Bhīṣma: "धर्म सूक्ष्म है…" over her standing alone; card 1; Bhīma's vow (hold); card 2
+- 0:45.0 Kurukṣetra: the dive into dust, the conch in slow motion, the conches, card 3, the bow slips
+- 0:57.0 "राज्य से हमें क्या, गोविंद?" lands on Kṛṣṇa's face
+- 1:04.0 "कालोऽस्मि…", a flash into a thousand suns and the meaning; he rises; the draw; a flash; the arrow
 - 1:16.5 title, release card, the king's whisper, black
 - 1:30.0 disclaimer card (5 s, not counted in the runtime)
 

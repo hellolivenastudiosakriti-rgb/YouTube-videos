@@ -14,7 +14,7 @@ DATE, VER = '2026-12-05', '1.0'
 from kit_assets import A
 from kit_lines import L, C
 from kit_shots import S
-from kit_edit import TEASER, TRAILER, TRAILER_ALT, CUTS, CUT_TARGET, SND, MUS, VOX, LEX, CONT, DAY0, GRADES
+from kit_edit import TEASER, TRAILER, TRAILER_ALT, CUTS, CUT_TARGET, VERTICAL_CUTS, SND, MUS, VOX, LEX, CONT, DAY0, GRADES
 from kit_dubs import D
 from kit_docs import SEQ_DOC, EDIT_DOC
 from kit_assets import PHOTO
@@ -23,6 +23,8 @@ import kit_craft as CR
 CRAFT_PROBLEMS = CR.apply_craft(S, A, PHOTO, FRAME_TAIL, LOOK, [[r['src'] for r in TEASER], [r['src'] for r in TRAILER]] +
                                 [[r['src'] for r in v[1]] for v in CUTS.values()])
 
+from kit_shots import VERTICAL, vertical_twin
+S.extend(vertical_twin(next(x for x in S if x['shot'] == sid)) for sid in VERTICAL)   # Craft v2: reels
 LINES = {x['id']: x for x in L}
 CARDS = {x['id']: x for x in C}
 SHOTS = {x['shot']: x for x in S}
@@ -78,6 +80,27 @@ def srt_tc(s):
 
 
 # ---------------------------------------------------------------- timelines
+JOINS = ('cut', 'flash', 'whip', 'wipe', 'dissolve')   # Craft v2; no dips to black (MB2 rule 8)
+SPEED_MIN, SPEED_MAX = 0.87, 3.0                        # MB2: at most 1.15x slower, no frame blending
+
+
+def speed_pair(sp):
+    sp = str(sp).strip()
+    a, b = sp.split('>', 1) if '>' in sp else (sp, sp)
+    return float(a), float(b)
+
+
+def covered(out, i):
+    """Seconds of the take of row i that the cut plays: the row, its L-cut and a continued row right after the L-cut."""
+    r = out[i]
+    cover, cov, j = r['dur'] + r['lcut'], 0.0, i + 1
+    while j < len(out) and cov < r['lcut'] - 1e-6:
+        cov += out[j]['dur']; j += 1
+    if r['lcut'] and j < len(out) and out[j]['src'] == r['src'] and out[j]['take'] == 'cont':
+        cover += out[j]['dur']
+    return cover
+
+
 def timeline(name, rows, target=None):
     t, out, spoken = 0.0, [], []
     names = [r['item'] for r in rows]
@@ -85,23 +108,63 @@ def timeline(name, rows, target=None):
         PROBLEMS.append('%s: item names not unique' % name)
     for i, r in enumerate(rows):
         r = dict(r); r['start'] = round(t, 2); r['end'] = round(t + r['dur'], 2); r['order'] = i + 1
+        r.setdefault('take', 'new'); r.setdefault('lcut', 0.0); r.setdefault('over', '-')
         src = r['src']
         r['kind'] = 'shot' if src in SHOTS else ('card' if src in CARDS or src in ('TITLE', 'DISC') else 'black')
-        for lid, off in r['lines']:
-            a = round(t + off, 2); b = round(a + est(lid), 2)
-            spoken.append((a, b, lid, r['item'], src))
-            if LINES[lid]['kind'] == 'ON':
-                if src not in SHOTS or SHOTS[src]['line'] not in (lid, lid[:3]):
-                    PROBLEMS.append('%s %s: ON line %s is not the line of %s' % (name, r['item'], lid, src))
-                if off + est(lid) > r['dur'] - 0.35 + 1e-6:
-                    PROBLEMS.append('%s %s: ON %s needs %.2f s, row has %.2f (rule: voice + 0.35)' % (name, r['item'], lid, off + est(lid) + 0.35, r['dur']))
-        if src in SHOTS:
-            raw = SHOTS[src]['sec']
-            if r['dur'] > raw - 0.6 + 1e-6:
-                PROBLEMS.append('%s %s: %.1f s used from a %d s clip (keep 0.3 s handles)' % (name, r['item'], r['dur'], raw))
         out.append(r)
         if r['src'] != 'DISC':
             t += r['dur']
+    last = {}
+    for i, r in enumerate(out):
+        src, tag = r['src'], '%s %s' % (name, r['item'])
+        if r['trans'] not in JOINS:
+            PROBLEMS.append('%s: join "%s" is not one of %s' % (tag, r['trans'], ', '.join(JOINS)))
+        if r['trans'] in ('wipe', 'dissolve') and (r['kind'] != 'shot' or i == 0 or out[i - 1]['kind'] != 'shot'):
+            PROBLEMS.append('%s: a %s joins two shots only' % (tag, r['trans']))
+        try:
+            s0, s1 = speed_pair(r['speed'])
+        except ValueError:
+            PROBLEMS.append('%s: speed "%s" is not a number or a ramp a>b' % (tag, r['speed'])); s0 = s1 = 1.0
+        if min(s0, s1) < SPEED_MIN - 1e-9 or max(s0, s1) > SPEED_MAX + 1e-9:
+            PROBLEMS.append('%s: speed %s outside %.2f-%.1f (never slower than 1.15x, no frame blending)' % (tag, r['speed'], SPEED_MIN, SPEED_MAX))
+        on = [l for l, off in r['lines'] if LINES[l]['kind'] == 'ON']
+        if (on or r['take'] == 'cont' or r['lcut']) and (abs(s0 - 1) > 1e-9 or abs(s1 - 1) > 1e-9):
+            PROBLEMS.append('%s: speed must be 1.0 on a row with an ON line, an L-cut or a continued take' % tag)
+        if r['lcut']:
+            if not on:
+                PROBLEMS.append('%s: an L-cut needs an ON line on the row' % tag)
+            cov, j = 0.0, i + 1
+            while j < len(out) and cov < r['lcut'] - 1e-6:
+                if any(LINES[l]['kind'] == 'ON' for l, _ in out[j]['lines']):
+                    PROBLEMS.append('%s: its L-cut runs under the ON line of %s' % (tag, out[j]['item']))
+                cov += out[j]['dur']; j += 1
+            if cov < r['lcut'] - 1e-6:
+                PROBLEMS.append('%s: the L-cut runs past the end' % tag)
+        span = r['dur'] * (s0 + s1) / 2
+        if r['take'] == 'cont':
+            p = last.get(src)
+            if p is None:
+                PROBLEMS.append('%s: a continued take needs an earlier row of %s' % (tag, src))
+            else:
+                gap = sum(x['dur'] for x in out[p + 1:i])
+                if abs(gap - out[p]['lcut']) > 0.011:
+                    PROBLEMS.append('%s: the cutaway is %.2f s but the L-cut of %s is %.2f s' % (tag, gap, out[p]['item'], out[p]['lcut']))
+                span = r['end'] - out[p]['start']
+        if r['kind'] == 'shot':
+            last[src] = i
+        for lid, off in r['lines']:
+            a = round(r['start'] + off, 2); b = round(a + est(lid), 2)
+            spoken.append((a, b, lid, r['item'], src))
+            if LINES[lid]['kind'] == 'ON':
+                if src not in SHOTS or SHOTS[src]['line'] not in (lid, lid[:3]):
+                    PROBLEMS.append('%s: ON line %s is not the line of %s' % (tag, lid, src))
+                cover = covered(out, i)
+                if off + est(lid) > cover - 0.35 + 1e-6:
+                    PROBLEMS.append('%s: ON %s needs %.2f s, the take plays %.2f (rule: voice + 0.35)' % (tag, lid, off + est(lid) + 0.35, cover))
+        if src in SHOTS:
+            raw = SHOTS[src]['sec']
+            if span > raw - 0.6 + 1e-6:
+                PROBLEMS.append('%s: %.1f s used from a %d s clip (keep 0.3 s handles)' % (tag, span, raw))
     spoken.sort()
     for (a1, b1, l1, i1, _), (a2, b2, l2, i2, _) in zip(spoken, spoken[1:]):
         if a2 < b1 + 0.2:
@@ -113,6 +176,26 @@ def timeline(name, rows, target=None):
     if target is not None and abs(end_pic - target) > 0.01:
         PROBLEMS.append('%s: runtime %.2f s, target %.1f' % (name, end_pic, target))
     return out, spoken, round(end_pic, 2)
+
+
+def cut_rule(rows, k):
+    """How EDITORIAL picks the in-point of row k (build_edit reads the first words)."""
+    r = rows[k]
+    s = SHOTS[r['src']]
+    s0, s1 = speed_pair(r['speed'])
+    join_out = s['transition'].startswith('out:')
+    nxt = rows[k + 1] if k + 1 < len(rows) else None
+    ln = [l for l, off in r['lines'] if LINES[l]['kind'] == 'ON']
+    if r['take'] == 'cont':
+        p = max(j for j in range(k) if rows[j]['src'] == r['src'])
+        return 'continue the take of row %d: in = its in + %.2f s' % (rows[p]['order'], r['start'] - rows[p]['start'])
+    if ln:
+        tail = '; the take runs on %.2f s under the next rows (L-cut)' % r['lcut'] if r['lcut'] else ''
+        return 'word-led around %s: start 0.3 s before its first word%s' % (ln[0], tail)
+    if join_out and nxt is not None and nxt['trans'] in ('wipe', 'flash', 'dissolve'):
+        return 'end on the join out (%s): the last %.1f s of the clip, out 0.25 s before its end' % (s['transition'][5:], r['dur'] * (s0 + s1) / 2)
+    lim = s['sec'] - (1.2 if join_out else 0.3)
+    return 'best %.1f s inside 0.3-%.1f (avoid the last %s s%s)' % (r['dur'] * (s0 + s1) / 2, lim, '1.2' if join_out else '0.3', ': the join-out fill' if join_out else '')
 
 
 EDITS = OrderedDict()
@@ -351,38 +434,45 @@ def seq_packs():
         md = ['# %s screenplay' % folder, 'id: HT1-%s-SP · version: %s · date: %s · status: READY' % (sq, VER, DATE), '']
         md.append('Shoot unit: every shot below is generated once and used by the teaser, trailer and cut-downs (see edit_plan.csv). '
                   'Spoken lines are Devanagari with speaker, CE source and delivery.')
-        scene = None
-        for s in shots:
-            if s['scene'] != scene:
-                scene = s['scene']; md += ['', '## %s' % scene]
-            pr = '' if not s['alt'] else ' (ALT)'
-            md.append('')
-            md.append('**%s**%s · %s · %d s × %d · %s' % (s['shot'], pr, s['kind'], s['sec'], s['takes'], s['platform_hint']))
-            desc = re.sub(r'\s*\[[A-Z0-9_]+\]', '', s['frame_prompt'].split('. One single continuous shot')[0])
-            md.append('%s.' % desc.rstrip('.'))
-            if s['line'] != '-':
-                x = LINES[s['line']]
-                md.append('> **%s** (%s, CE %s, %s): "%s"  \n> *Delivery:* %s' % (x['speaker'], s['line'], x['source'], x['flag'], x['text_hi'], x['delivery']))
+        twins = {s['shot'][:-1]: s for s in shots if s['platform_hint'].endswith(' 9:16')}
+        body = [s for s in shots if not s['platform_hint'].endswith(' 9:16')]
+        scenes = []
+        for s in body:
+            if s['scene'] not in scenes:
+                scenes.append(s['scene'])
+        scenes.sort(key=lambda sc: int(re.match(r'S(\d+)', sc).group(1)) if re.match(r'S(\d+)', sc) else 99)
+        for sc in scenes:              # one heading per scene; story order inside it; a 9:16 twin right under its source
+            md += ['', '## %s' % sc]
+            for s in [x for x in body if x['scene'] == sc]:
+                pr = '' if not s['alt'] else ' (ALT)'
+                md.append('')
+                md.append('**%s**%s · %s · %d s × %d · %s' % (s['shot'], pr, s['kind'], s['sec'], s['takes'], s['platform_hint']))
+                desc = re.sub(r'\s*\[[A-Z0-9_]+\]', '', s['frame_prompt'].split('. One single continuous shot')[0])
+                md.append('%s.' % desc.rstrip('.'))
+                if s['line'] != '-':
+                    x = LINES[s['line']]
+                    md.append('> **%s** (%s, CE %s, %s): "%s"  \n> *Delivery:* %s' % (x['speaker'], s['line'], x['source'], x['flag'], x['text_hi'], x['delivery']))
+                v = twins.get(s['shot'])
+                if v:
+                    md += ['', '**%s** · %s · %d s × %d · %s' % (v['shot'], v['kind'], v['sec'], v['takes'], v['platform_hint']),
+                           'Native 9:16 twin of %s: the same action%s, composed for the full vertical frame (prompts in shots.csv). '
+                           'Made only after %s is approved; used only by the reels.' % (s['shot'], ' and line' if s['line'] != '-' else '', s['shot'])]
         wtext(folder + '/screenplay.md', '\n'.join(md) + '\n')
 
 
 # ---------------------------------------------------------------- EDIT packs
 def edit_pack(name, folder, label):
     rows, spoken, runtime = EDITS[name]
-    cols = ['order', 'item', 'src', 'kind', 'start', 'dur', 'end', 'cut_rule', 'speed', 'transition', 'letterbox', 'grade_tag', 'lines', 'fx', 'music', 'card_text', 'note']
+    cols = ['order', 'item', 'src', 'kind', 'start', 'dur', 'end', 'cut_rule', 'speed', 'transition', 'take', 'lcut', 'over', 'letterbox', 'grade_tag', 'lines', 'fx', 'music', 'card_text', 'note']
     out = []
     cl = CUES.get(name, [])
-    for r in rows:
+    for k, r in enumerate(rows):
         src = r['src']
         o = dict(order=r['order'], item=r['item'], src=src, kind=r['kind'], start=tc(r['start']), dur=r['dur'], end=tc(r['end']),
-                 speed=r['speed'], transition=r['trans'], letterbox=r['lb'], note=r['note'])
+                 speed=r['speed'], transition=r['trans'], take=r['take'], lcut=r['lcut'] or '-', over=r['over'], letterbox=r['lb'], note=r['note'])
         if src in SHOTS:
             s = SHOTS[src]; o['grade_tag'] = s['grade_tag']
-            ln = [l for l, off in r['lines'] if LINES[l]['kind'] == 'ON']
-            if ln:
-                o['cut_rule'] = 'word-led around %s: start 0.3 s before its first word' % ln[0]
-            else:
-                o['cut_rule'] = 'best %.1f s inside 0.3-%.1f (avoid the last 0.3 s)' % (r['dur'], s['sec'] - 0.3)
+            o['cut_rule'] = cut_rule(rows, k)
         else:
             o['grade_tag'] = 'TITLE_GOLD' if r['kind'] == 'card' else '-'
             o['cut_rule'] = 'ember plate TT-GFX-01 behind the type' if r['kind'] == 'card' else 'pure black'
@@ -416,6 +506,7 @@ def edit_pack(name, folder, label):
          ('LUFS', 'integrated loudness', '-14 LUFS ± 0.5; true peak ≤ -1 dBTP'),
          ('VOICE', 'every line audible over music', 'voice about -17 LUFS short-term; music ducked'),
          ('BLACK', 'black frames', 'only at the open and after the last frame'),
+         ('JOIN', 'every flash, whip, wipe and dissolve (Craft v2)', 'on the row the plan names, its planned frames; never a black frame between shots (MB2)'),
          ('FREEZE', 'no frozen picture', 'none > 0.3 s except title holds'),
          ('WORDS', 'every spoken line matches lines.csv', 'STT of the final mix'),
          ('CARDS', 'card spelling and Devanagari shaping', 'matches cards.csv; no broken conjuncts'),
@@ -428,11 +519,16 @@ def edit_pack(name, folder, label):
     wcsv(folder + '/qc.csv', ['check_id', 'check', 'pass_condition'], [dict(check_id=a, check=b, pass_condition=c) for a, b, c in q], 'HT1-%s-QC' % name)
     # screenplay with timecodes
     md = ['# %s — %s' % (folder, label), 'id: HT1-%s-SP · version: %s · date: %s · status: READY' % (name, VER, DATE), '',
-          'Runtime %s (%.1f s) + 5 s disclaimer. Time = start of the row.' % (tc(runtime), runtime), '']
+          'Runtime %s (%.1f s) + 5 s disclaimer. Time = start of the row. **[flash] [whip] [wipe]** = the join into that row (Craft v2); '
+          '"same take" = back on the take after a cutaway; L-cut = the voice runs on under the next rows.' % (tc(runtime), runtime), '']
     md.append('| time | picture | sound and words |'); md.append('|---|---|---|')
     for r in rows:
         if r['src'] in SHOTS:
             pic = '%s · %s' % (r['src'], r['item'])
+            if r['take'] == 'cont':
+                pic += ' (same take)'
+            if str(r['speed']) not in ('1.0', '1'):
+                pic += ' · speed %s' % r['speed']
         elif r['src'] in CARDS:
             pic = 'CARD "%s"' % CARDS[r['src']]['text']
         else:
@@ -445,6 +541,10 @@ def edit_pack(name, folder, label):
             bits.append('fx: ' + ', '.join(f for f, o in r['fx']))
         if r['note']:
             bits.append('*' + r['note'] + '*')
+        if r['lcut']:
+            bits.append('*L-cut %.2f s*' % r['lcut'])
+        if r['trans'] != 'cut':
+            pic = '**[%s]** %s' % (r['trans'], pic)
         md.append('| %s | %s | %s |' % (tc(r['start']), pic, ' · '.join(bits) or '-'))
     if name == 'TRAILER':
         md += ['', '## ALT inserts (only if Day-0 passes and the runtime allows)', '']
@@ -470,17 +570,19 @@ def cutdowns():
         tl, sp, rt = EDITS[k]
         for r in tl:
             rows.append(dict(cut=k, title=title, order=r['order'], item=r['item'], src=r['src'], start=tc(r['start']), dur=r['dur'],
+                             speed=r['speed'], transition=r['trans'], take=r['take'], lcut=r['lcut'] or '-', over=r['over'],
+                             vertical='yes' if k in VERTICAL_CUTS else '-',
                              lines=' '.join('%s@%s' % (l, tc(r['start'] + o)) for l, o in r['lines']) or '-',
                              fx=' '.join('%s@%s' % (f, tc(r['start'] + o)) for f, o in r['fx']) or '-', letterbox=r['lb'], v_crop_x=r.get('vx', 0.5),
-                             card_text=CARDS[r['src']]['text'] if r['src'] in CARDS else '-', runtime=rt))
-    wcsv('CUTDOWNS/cutdowns.csv', ['cut', 'title', 'order', 'item', 'src', 'start', 'dur', 'lines', 'fx', 'letterbox', 'v_crop_x', 'card_text', 'runtime'], rows, 'HT1-CUTDOWNS')
+                             card_text=CARDS[r['src']]['text'] if r['src'] in CARDS else '-', runtime=rt, target=CUT_TARGET[k]))
+    wcsv('CUTDOWNS/cutdowns.csv', ['cut', 'title', 'order', 'item', 'src', 'start', 'dur', 'speed', 'transition', 'take', 'lcut', 'over', 'vertical', 'lines', 'fx', 'letterbox', 'v_crop_x', 'card_text', 'runtime', 'target'], rows, 'HT1-CUTDOWNS')
 
 
 # ---------------------------------------------------------------- capacity
 def capacity():
     acc = defaultdict(lambda: [0, 0]); seq = OrderedDict()
     for s in S:
-        k = s['platform_hint']; cost = s['sec'] * s['takes']
+        k = s['platform_hint'].replace(' 9:16', ''); cost = s['sec'] * s['takes']
         acc[k][1 if s['alt'] else 0] += cost
         d = seq.setdefault(s['seq'], [0, 0, 0, 0]); d[0] += 1; d[1 if not s['alt'] else 2] += cost; d[3] += s['sec']
     c_tests = sum(SHOTS[t[3]]['sec'] for t in DAY0 if t[1].startswith('Flow'))
@@ -512,7 +614,7 @@ def capacity():
         '## Flow credits (about 3 credits per second on Omni 1.2 [E])', '',
         '| Item | Seconds | Credits [E] |', '|---|---|---|',
         '| GFX ember plate (2 takes) | %d | %d |' % (gfx, gfx * 3),
-        '| Day-0 C1-C18 and K1-K4 (one take each) | %d | %d |' % (c_tests, c_tests * 3),
+        '| Day-0 C1-C18 and K1-K%d (one take each) | %d | %d |' % (max(int(t[0][1:]) for t in DAY0 if re.match(r'K\d+$', t[0])), c_tests, c_tests * 3),
         '| Fallback if V3 fails: all ON rows of HALL, FIELD, NIGHT, EXILE on Flow | %d | %d |' % (on_fallback // 3, on_fallback),
         '| Fallback if V5 fails: SQ_WAR on Flow | %d | %d |' % (war_fallback // 3, war_fallback),
         '', 'Worst case (both fallbacks): about %d credits of about 10,000 a month. Frames in Flow image mode are free (4 variants per prompt).' % (gfx * 3 + c_tests * 3 + on_fallback + war_fallback), '',
@@ -521,7 +623,8 @@ def capacity():
         '- Auditions: 12 characters × 3 voices × their own line: about 3,000 characters.',
         '- STS for %d ON lines × 2 takes and STT readbacks: billed by audio length (a few thousand credits) [E].' % len([x for x in L if x['kind'] == 'ON']),
         '- New sounds: %d (reuse %d made on 30 Nov). About %d s of generation [E].' % (len([x for x in SND if x['reuse'].startswith('NEW')]), len([x for x in SND if not x['reuse'].startswith('NEW')]), int(sum(float(x['sec']) for x in SND if x['reuse'].startswith('NEW')))),
-        '', 'Music: Flow Music, %d cues (teaser %d, trailer %d), owner generates in the browser.' % (len(MUS), len(CUES['TEASER']), len(CUES['TRAILER']))]
+        '', 'Music: our own AI music, %d cues (teaser %d, trailer %d): Flow Music first; ElevenLabs Music as the option, made by hand in its app '
+        '(el_capped.py has no music command). Never another creator\'s music.' % (len(MUS), len(CUES['TEASER']), len(CUES['TRAILER']))]
     wtext('CAPACITY_T.md', '\n'.join(lines) + '\n')
     return tot_main, vids_total
 

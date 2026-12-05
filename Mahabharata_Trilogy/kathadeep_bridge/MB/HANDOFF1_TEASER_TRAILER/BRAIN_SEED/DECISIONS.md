@@ -1,5 +1,5 @@
 # BRAIN · DECISIONS
-id: HT1-BRAIN-DECISIONS · version: 1.0 · date: 2026-12-05 · status: READY
+id: HT1-BRAIN-DECISIONS · version: 1.1 · date: 2026-12-05 · status: READY
 
 Append-only; the DIRECTOR writes. One line each: date · id · decision · reason. Never edit an old line; a change is a new line that names the one it replaces.
 
@@ -27,3 +27,10 @@ Append-only; the DIRECTOR writes. One line each: date · id · decision · reaso
 | 2026-12-05 | B17 | v1.1: the laptop automates only; the Brain judges pictures, words, canon and gates; judgement agents (01-05, 09) not installed | owner: "udhar sirf automation, review sab Brain" |
 | 2026-12-05 | B18 | v1.1: agents installed per phase, at most 2 at once, never talking to each other; model and effort set in each agent file | owner: tokens must not be wasted |
 | 2026-12-05 | B19 | v1.1: kit in its own sparse clone (`<ROOT>\HT1`) inside the owner's Mahabharat folder; prologue untouched; laptop never commits or pushes | owner: new session in the existing folder |
+| 2026-12-05 | B20 | v1.2 Craft v2: five joins (cut, flash, whip, wipe, dissolve), set per edit row; never a dip to black | MB2 rule 8 (no black blinks, 0.6 s dissolves); the reference reels' energy without cheap effects |
+| 2026-12-05 | B21 | Slow motion only at peaks (`SP_SLOWMO`: 10 shots and their twins), never in dialogue; edit speed 0.87-3.0x, no frame blending, no freeze. Replaces LOOK_BIBLE rule 9 "four times" | owner OK, 5 Dec night; MB2 edit rule (at most 1.15x slower) |
+| 2026-12-05 | B22 | Hidden joins: six shots end on an in-camera fill (dust, pillar, body, flare); four inserts HALL-13, FLD-10, FLD-11, WAR-14 (arrow-cam); all gated by Day-0 K5-K10 | joins the viewer does not see; punctuation for the cut |
+| 2026-12-05 | B23 | Teaser v2 90.0 s and trailer v2 2:49.3, with same-take returns, L-cuts and overlays. Replaces the runtimes in B01; B01's story stays | the G1 "dhamakedar" pass |
+| 2026-12-05 | B24 | Instagram: teaser and trailer turned 90° full screen (`--rotate`), plus reels TZ_RQ 30 s, TZ_RK 25 s, TR_RW 20 s from 8 native 9:16 twins (2 takes each, about 120 Vids s, made only after the 16:9 shot is approved) | owner, 5 Dec night |
+| 2026-12-05 | B25 | Music is our own AI music: Flow Music first, ElevenLabs Music by hand as the option; instrumental; never another creator's track; the reference reels teach craft only | owner, 5 Dec night: "music hmara khud ka AI generated hoga" |
+| 2026-12-05 | B26 | Phase 1 batches are pinned: a re-run of `make_phase1.py` keeps every step and batch; new rows go to new batches (`--fresh` renumbers) | the DIRECTOR is in the middle of wave 1 |

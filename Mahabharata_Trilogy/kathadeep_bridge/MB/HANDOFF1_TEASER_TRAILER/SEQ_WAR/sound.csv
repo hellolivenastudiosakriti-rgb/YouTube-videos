@@ -1,9 +1,10 @@
 ﻿# id: HT1-SQ_WAR-SOUND · version: 1.0 · date: 2026-12-05 · status: READY
 id,type,prompt,sec,loop,reuse,level_lufs,used_at,notes
-AMB_BATTLE_DAY,AMB,"Ancient battlefield bed: distant clashing metal, far war drums, hooves, wind full of dust. High-end cinema sound design, clean, wide stereo, no music, no voices.",20,yes,NEW,-28,TT-WAR-01 TT-WAR-02 TT-WAR-03 TT-WAR-04 TT-WAR-08 TT-WAR-09 TT-WAR-11 TT-WAR-12 TT-WAR-13,
+AMB_BATTLE_DAY,AMB,"Ancient battlefield bed: distant clashing metal, far war drums, hooves, wind full of dust. High-end cinema sound design, clean, wide stereo, no music, no voices.",20,yes,NEW,-28,TT-WAR-01 TT-WAR-02 TT-WAR-03 TT-WAR-04 TT-WAR-08 TT-WAR-09 TT-WAR-11 TT-WAR-12 TT-WAR-13 TT-WAR-14 TT-WAR-14V,
 AMB_BATTLE_NIGHT,AMB,"Night battle bed: crackling torches, distant clashing metal, elephants far away, wind. High-end cinema sound design, clean, wide stereo, no music, no voices.",20,yes,SFX_TORCH + new,-28,TT-WAR-05 TT-WAR-06,
 AMB_PLAIN_DUSK,AMB,"Evening wind over a wide plain with distant hooves. High-end cinema sound design, clean, wide stereo, no music, no voices.",20,yes,NEW,-30,TT-WAR-07,
 SFX_BOW_DRAW,SFX,"A great horn-and-wood bow drawn slowly to full tension: deep creaking wood and a stretching twisted string. High-end cinema sound design, clean, wide stereo, no music, no voices.",3,no,SFX_BOW_DRAW,-24,TT-WAR-08@1.0 TT-WAR-09@1.0,
+SFX_ARROW_WHISTLE,SFX,"A single arrow whistling upward, fast and away. High-end cinema sound design, clean, wide stereo, no music, no voices.",1.5,no,NEW,-24,TT-WAR-14@0.0 TT-WAR-14V@0.0,
 SFX_ARROWS_RAPID,SFX,"A master archer shooting in rapid succession: a fast rhythm of bowstring twangs and arrow whooshes. High-end cinema sound design, clean, wide stereo, no music, no voices.",4,no,NEW,-24,TT-WAR-01@0.5 TT-WAR-04@1.0,
 SFX_CHARIOT_RUN,SFX,"An ancient war chariot racing past: galloping horses, rattling wooden wheels with bronze rims, creaking harness. High-end cinema sound design, clean, wide stereo, no music, no voices.",5,no,SFX_CHARIOT_ROLL,-24,TT-WAR-04@0.0 TT-WAR-07@0.0 TT-WAR-13@0.0,
 SFX_ARROW_CLOUD,SFX,"Thousands of arrows in the air at once: a rising, swelling whistle like a storm wind. High-end cinema sound design, clean, wide stereo, no music, no voices.",4,no,SFX_ARROW_VOLLEY,-24,TT-WAR-02@0.0,

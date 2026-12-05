@@ -1,5 +1,5 @@
 # RISK_REGISTER: pre-mortem and risks of Handoff 1
-id: HT1-RISK · version: 1.0 · date: 2026-12-05 · status: READY
+id: HT1-RISK · version: 1.1 · date: 2026-12-05 · status: READY
 
 ## 1. Pre-mortem: "It is 15 January and the teaser and trailer failed. Why?"
 | # | Failure | Fix built into the kit |
@@ -9,7 +9,7 @@ id: HT1-RISK · version: 1.0 · date: 2026-12-05 · status: READY
 | P3 | The war looked like a video game | Day-0 C-tests first; real-texture prompt tails; dust, sound and editing carry violence; spare types from the grammar |
 | P4 | Vids quota ran out half-way | teaser first (about 480 s); hero takes stop at the first pass; ALT shots only after the main cut; Flow fallback priced |
 | P5 | A filter refused key shots (war, Draupadī, divine light) | soften twice, then the written fallback; no tricks; C13/C14 tested on Day-0 |
-| P6 | The teaser was boring in the first 5 seconds | sound on black, then the dice in slow motion and the first "जितम्" by 0:04 |
+| P6 | The teaser was boring in the first 5 seconds | dice rattling on black, then from 0:00.5 the slow-motion hand opening and the dice flying at the lens; the first "जितम्" at 0:05.4 and the whole hall at 0:07 (Craft v2) |
 | P7 | Viewers did not understand who is who | cuts built on questions, not exposition; names in the description and pinned comment; the lament explains the trailer |
 | P8 | Faith audience offended (Draupadī, Kṛṣṇa, Śiva) | CANON_POLICY §4, RED_TEAM pass before every gate and release, no disrobing, no Viśvarūpa, no statues |
 | P9 | Music sounded generic or had vocals | instrument palettes per character, "instrumental, no vocals, no lyrics", owner picks by ear, hard stops |
@@ -26,6 +26,7 @@ id: HT1-RISK · version: 1.0 · date: 2026-12-05 · status: READY
 | P20 | A banned word slipped into a prompt ("tripod", "locked off", "blood") and its object appeared | positive "static shot" wording; check_kit scans frame and motion prompts for every spelling |
 | P21 | A take's last frame was used to start the next clip and the faces drifted | never: a last frame is only a pose reference for a new frame (join J2); no Extend |
 | P22 | A shot was staged in the wrong place for its CE line | location of every line checked against the CE before design (HALL-06 antaḥpura 2.60.7; EXL-13 Hastinapura 1.1.120) |
+| P23 | The new joins and speed ramps looked like cheap video effects | five joins only, each short and motivated: flash only into light or a release, whip only inside the war montage, wipes only out of in-camera fills; no dips to black; ramps only on action; the owner sees the draft on a phone page (G1) |
 
 ## 2. Risk register
 L = likelihood, I = impact (1 low … 3 high). Owner = the agent that watches it.
@@ -53,5 +54,7 @@ L = likelihood, I = impact (1 low … 3 high). Owner = the agent that watches it
 | R20 | Someone claims the music or a voice | 1 | 2 | claim notice | licence log with dates and plans | replace the cue | PRODUCTION_OFFICE |
 | R21 | Viewer backlash on a creative choice (look of Kṛṣṇa, Draupadī glamour) | 2 | 2 | comments | CE references in the pinned comment; respectful tone | answer with sources; adjust Film 1 | DIRECTOR + owner |
 | R22 | Story spoilers in cut-downs | 1 | 1 | review | spoiler rule (CANON_POLICY §6) | recut | EDITORIAL_POST |
-| R23 | The trailer is too long for some viewers (2:51) | 2 | 1 | retention graph | TR_60 and TR_30 cuts ready on day one | promote the 60 s | EDITORIAL_POST |
+| R23 | The trailer is too long for some viewers (2:49) | 2 | 1 | retention graph | TR_60 and TR_30 cuts ready on day one | promote the 60 s | EDITORIAL_POST |
 | R24 | Repository is public with older personal names and voice ids in history | 3 | 2 | already true | new files are clean (check_kit); owner makes the repo private | history rewrite only with the owner's permission | owner |
+| R25 | The arrow-cam (WAR-14), the join-out fills or the native 9:16 twins do not come out on Omni 1.2 | 2 | 2 | Day-0 K5-K10 | test before any spend on those shots | WAR-14: the draw flashes straight into the title or the volley; fills: a plain cut; twins: reels crop the 16:9 takes | DIRECTOR |
+| R26 | Our own AI music sounds like someone else's track | 1 | 2 | the owner's ear; a claim notice | prompts name instruments, tempo and mood only, never an artist, a title or another creator's track; the reference reels' music is never used | regenerate the cue | SOUND |

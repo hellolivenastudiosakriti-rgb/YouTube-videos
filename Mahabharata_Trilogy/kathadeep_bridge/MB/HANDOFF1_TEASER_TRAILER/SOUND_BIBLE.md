@@ -1,5 +1,5 @@
 # SOUND_BIBLE: voices, sound design, music and mix
-id: HT1-SOUND · version: 1.0 · date: 2026-12-05 · status: READY
+id: HT1-SOUND · version: 1.1 · date: 2026-12-05 · status: READY
 
 ## 1. Principles
 1. **Hear, then see.** Each cut opens on sound over black: the teaser on one die striking wood; the trailer on a lamp hiss and a far jackal. Important lines pre-lap the picture (TL09 over the sand, TL12 before Arjuna listens).
@@ -50,24 +50,25 @@ L04b and L04c are not new recordings: they are later parts of the L04 take (the 
 | Title | five ceremonial drum hits (SFX_TITLE_HITS), one per akshara |
 All cues are instrumental: no vocals, no lyrics, no choir.
 
-## 7. Music cues (S9; the owner generates in Flow Music)
+## 7. Music cues (S9): our own AI music
+Owner, 5 Dec: the music is ours, made with AI. Flow Music first; ElevenLabs Music by hand in the browser is the option (`el_capped.py` has no music command). Instrumental only. Prompts name instruments, tempo and mood, never an artist, a song title or another creator's track. The reference reels taught pacing; their music is never used.
 | Cue | Edit | Span | Role |
 |---|---|---|---|
-| TZ-M1 | teaser | dice → "जितम्!" (14.5 s) | tension that stops dead |
+| TZ-M1 | teaser | the hand → "जितम्!" (16.7 s) | tension that stops dead |
 | TZ-M2 | teaser | no answer → card 2 | sarangi lament, then drums to one hit |
-| TZ-M3 | teaser | armies → title | war anthem, drop at the bow, swell at the suns, five hits |
+| TZ-M3 | teaser | armies → title | war anthem, drop at the bow, swell to the release flash, five hits |
 | TZ-M4 | teaser | release → stinger | one drone fading to nothing |
 | TR-M1 | trailer | prologue | hushed drone and bansuri breath |
 | TR-M2 | trailer | Act I rise | bright heroic cue, peak on the target |
-| TR-M3 | trailer | the hall → "जितम्!" (8 s) | dice percussion, hard stop |
+| TR-M3 | trailer | the hall → "जितम्!" (10 s) | dice percussion, hard stop |
 | TR-M4 | trailer | laughter → her eyes | shehnai over dhol, sarangi lament |
 | TR-M5 | trailer | Act III | mystical, hush for the riddle, luminous swell |
-| TR-M6 | trailer | card A → mace spark (43 s) | war cue, drop, swell, battle rhythm, dead stop |
+| TR-M6 | trailer | card A → mace spark (45.6 s) | war cue, drop, swell, battle rhythm, dead stop |
 | TR-M7 | trailer | finale | elegy, silence, five hits, dark tail |
 Exact in and out times, fades and prompts: `EDIT_*/music.csv`. Flow Music returns about a minute per prompt; the build cuts it to the span. Downloads from automation did not land on 5 Dec, so the owner downloads the cues once.
 
-## 8. The war soundscape (trailer montage, 19.5 s)
-Volley: hundreds of bows creak, then one huge snap and whoosh → arrow cloud hissing down onto shields → rapid arrows around the grandsire → elephant trumpets and thundering footfalls → the wheel formation: drums under wind → a single chariot's wheels and hooves → night battle: torches roaring, distant drums → stone rain from the dark sky → a bowstring drawn (Karṇa), then another (Arjuna) → two maces meet: one spark and **total silence**.
+## 8. The war soundscape (trailer montage, 20.5 s)
+The arrow-cam: one arrow whistling past the ear → volley: hundreds of bows creak, then one huge snap and whoosh → arrow cloud hissing down onto shields → rapid arrows around the grandsire → elephant trumpets and thundering footfalls → the wheel formation: drums under wind → a single chariot's wheels and hooves → night battle: torches roaring, distant drums → stone rain from the dark sky → a bowstring drawn (Karṇa), then another (Arjuna) → two maces meet: one spark and **total silence**.
 
 ## 9. Mix and stems
 `build_edit.py` mixes four buses: voice, ambience, SFX, music (music ducked by the voice bus), then normalises to -14 LUFS. `--stems` keeps the four bus files next to the master: the music-and-effects bed (ambience + SFX + music) is what every dub is mixed on (`DUBS/README.md`).

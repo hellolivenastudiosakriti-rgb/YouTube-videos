@@ -1,5 +1,5 @@
 # REALISM_PLAYBOOK: frames that do not look like AI
-id: HT1-REALISM · version: 1.0 · date: 2026-12-05 · status: READY
+id: HT1-REALISM · version: 1.1 · date: 2026-12-05 · status: READY
 
 The kit's prompts already follow this page. Use it for every new prompt, retake or remake.
 
@@ -29,7 +29,7 @@ Hand-woven silk and cotton with weave, creases and frayed hems; hammered gold wi
 - One camera move per shot; arcs under 90 degrees; no passes through solid objects.
 
 ## 6. Motion physics
-Weight and inertia in every body; cloth and hair moving with the air and the body; breathing; blinking; micro-expressions before the line. Horses with a real gait; wheel spokes turning at the speed of the chariot; arrows in an arc, not a laser line; maces with mass (the swing slows before impact). Slow motion only in HALL-01, FLD-04, EXL-04, WAR-11.
+Weight and inertia in every body; cloth and hair moving with the air and the body; breathing; blinking; micro-expressions before the line. Horses with a real gait; wheel spokes turning at the speed of the chariot; arrows in an arc, not a laser line; maces with mass (the swing slows before impact). Slow motion only at the peaks listed in `SP_SLOWMO` (`camera_library.csv`), never in a dialogue shot; name what is slow (dice, dust, sparks, the string).
 
 ## 7. Crowds and armies
 Give a crowd shape (tiers, ranks, rows, banners) and variety (ages, builds, costume colours inside the palette). Keep faces small in wides. Never clones: write "men of different ages and builds". Armies have depth layers: near warriors, middle chariots, far dust.

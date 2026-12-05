@@ -1,7 +1,7 @@
 # START_HERE: Handoff 1, teaser "प्रश्न" and trailer "यदाश्रौषम्"
-id: HT1-START · version: 1.1 · date: 2026-12-05 · status: READY
+id: HT1-START · version: 1.2 · date: 2026-12-05 · status: READY
 
-For the DIRECTOR (Claude Code on the owner's laptop). Everything needed to make the teaser (90 s), the trailer (2:51.5) and eight cut-downs is in this folder. Nothing has to be researched or invented. Where a file and this page disagree, the CSV wins; tell the owner.
+For the DIRECTOR (Claude Code on the owner's laptop). Everything needed to make the teaser (90 s), the trailer (2:49.3), eight cut-downs and three 9:16 reels is in this folder. Nothing has to be researched or invented. Where a file and this page disagree, the CSV wins; tell the owner.
 
 ## v1.1: how the owner runs this kit now (5 Dec, night)
 - **Phase 1 comes first: references only.** Follow `PHASE1_REFERENCES.md` (134 prompts in `PHASE1_BATCHES.csv`, bookkeeping by `tools\review_pack.py`). No frame, clip, voice or credit is spent until the Brain writes "Phase 1 closed".
@@ -9,6 +9,14 @@ For the DIRECTOR (Claude Code on the owner's laptop). Everything needed to make 
 - **Agents are installed per phase, never all at once** (`AGENTS/00_ROSTER.md` §v1.1). Phase 1 uses none. At most 2 run at a time, and they never talk to each other.
 - **Your own effort level.** Opus at effort *high* is enough; the judging happens in the Brain.
 - **The prologue stays untouched.** The kit lives in its own folder inside the owner's Mahabharat folder (layout below). The laptop never commits or pushes; it only pulls.
+
+## v1.2: Craft v2 (5 Dec, night)
+- **Phase 1 is unchanged.** The same 134 prompts in the same 20 batches (pinned): only the `tier` of NAK_D and SAH_D moved to TEASER and the `shots` counts grew. Carry on with the batch you are on.
+- **New in the cut:** five join types (cut, flash, whip, wipe, dissolve; never a dip to black), hidden joins, slow motion at peaks, speed ramps, four inserts (HALL-13, FLD-10, FLD-11, WAR-14) and eight native 9:16 twins for three reels (`CINEMA_CRAFT/README.md` §2b). They need no new reference pictures.
+- **Day-0 gains K5-K10** (44 s on Flow) before any of those shots is made (`DAY0_TESTS.md`).
+- **Music is our own AI music:** Flow Music first; ElevenLabs Music by hand is the option; never another creator's track (`SOUND_BIBLE.md` §7).
+- After `git pull`, run `python tools\check_kit.py` (v1.1): it must say READY.
+- **Memory:** append the lines B20-B26 of `BRAIN_SEED\DECISIONS.md` and the top line of `BRAIN_SEED\CHANGELOG.md` to your `<MB>\BRAIN\` copies; never overwrite your own lines.
 
 ## What is in the kit
 | Need | File |
@@ -18,8 +26,8 @@ For the DIRECTOR (Claude Code on the owner's laptop). Everything needed to make 
 | Cast, objects, places | `assets.csv` (87 rows: portraits, 17 turnaround sheets, plates), `continuity.csv` |
 | Camera, light, continuity | `CINEMA_CRAFT/`: camera and lighting libraries, scene DNA, shot design with reference stacks, `CONTINUITY_PROTOCOL.md`, `REALISM_PLAYBOOK.md` |
 | Words | `lines.csv` (34 lines, CE source + flag), `cards.csv`, `lexicon.csv`, `voices.csv` |
-| Sound and music | `sounds.csv` (51), music cues in `EDIT_*/music.csv` (11) |
-| Tests and money | `DAY0_TESTS.md` + `.csv` (30 tests), `CAPACITY_T.md` |
+| Sound and music | `sounds.csv` (52), music cues in `EDIT_*/music.csv` (11) |
+| Tests and money | `DAY0_TESTS.md` + `.csv` (36 tests), `CAPACITY_T.md` |
 | Rules | `CANON_POLICY`, `LOOK_BIBLE`, `SOUND_BIBLE`, `ACTION_BIBLE`, `QC_SPEC`, `BUILD_SPEC`, `RISK_REGISTER`, `RELEASE` |
 | Crew and memory | `AGENTS/` (roster, your charter, 11 subagents), `BRAIN_SEED/` |
 | Tools | `tools/` build_edit, el_capped, qc_clip, seam_check, storyboard, check_kit (README there) |

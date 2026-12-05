@@ -1,14 +1,14 @@
 # CINEMA_CRAFT: camera, light and continuity
-id: HT1-CRAFT · version: 1.0 · date: 2026-12-05 · status: READY
+id: HT1-CRAFT · version: 1.1 · date: 2026-12-05 · status: READY
 
 This folder turns the teaser and trailer from "good AI clips" into one film: every shot has a named camera grammar, a scene-correct light, and a reference stack that keeps faces, costumes, sets and light identical from clip to clip. The data is generated with the rest of the kit; the prompts in `SEQ_*/shots.csv` already contain it.
 
 | File | What it is | Who uses it |
 |---|---|---|
-| `camera_library.csv` | 75 camera terms: shot sizes, angles, compositions, moves, lens and focus, speed, edit rules. Each has the exact prompt phrase, what it says, where we use it, the AI risk and its fix | DIRECTOR, PROMPT_SMITH, ACTION_UNIT |
+| `camera_library.csv` | 78 camera terms: shot sizes, angles, compositions, moves, lens and focus, speed, edit rules. Each has the exact prompt phrase, what it says, where we use it, the AI risk and its fix | DIRECTOR, PROMPT_SMITH, ACTION_UNIT |
 | `lighting_library.csv` | 47 lighting styles: period status (yes, adapt, no), our period version, prompt phrase, mood, where we use it | LOOK_DESIGN, PROMPT_SMITH |
 | `scene_dna.csv` | 17 scene DNAs: place, time, key and fill light, practicals, atmosphere, palette, lenses, camera language, face lighting, **what must not change**, grade, master shot | everyone; QC checks against `must_not_change` |
-| `shot_design.csv` | the 63 shots in making order: join type (M, J0, J1, J2), camera (size · angle · lens · move), lights, anchors, frame and motion reference stacks, why | DIRECTOR (making), QC (checking) |
+| `shot_design.csv` | the 75 shots (63, 4 inserts, 8 native 9:16 twins) in making order: join type (M, J0, J1, J2), camera (size · angle · lens · move), lights, anchors, frame and motion reference stacks, why | DIRECTOR (making), QC (checking) |
 | `grades.csv` | ffmpeg grade per scene + the shared film finish | `build_edit.py` |
 | `CONTINUITY_PROTOCOL.md` | how the reference stacks, join types and seam checks work | read before S3 |
 | `REALISM_PLAYBOOK.md` | how frames stop looking like AI | read before writing any new prompt |
@@ -16,7 +16,7 @@ This folder turns the teaser and trailer from "good AI clips" into one film: eve
 ## 1. What the owner's five screenshots gave us
 | Screenshot | What we took | What we changed |
 |---|---|---|
-| 12 camera moves (painterly 3D) | Dolly in, dolly out, crane, follow, close-up, overhead dive, ground skim, counter-motion, rising spiral → `MV_*` | FPV and pendulum swing: Day-0 test only, never in drama. Snap zoom rejected: it reads as an old TV serial |
+| 12 camera moves (painterly 3D) | Dolly in, dolly out, crane, follow, close-up, overhead dive, ground skim, counter-motion, rising spiral → `MV_*` | FPV: one arrow-cam (WAR-14) after Day-0 K5, never in drama; pendulum swing: Day-0 test only. Snap zoom rejected: it reads as an old TV serial |
 | The same post's **character sheet + location plate** | The real secret of their consistency: every shot is made from the same turnaround sheet and the same location plate | 17 new `SHEET_*` turnaround sheets (five views + four expressions) in `assets.csv`; location master and reverse plates were already there |
 | 24 camera shots | Every size, angle and composition → `SZ_*`, `AN_*`, `CO_*`; frame within a frame and reflection shot are now used (NGT-02, EXL-08) | Each shot now names size, angle, lens and move |
 | 12 storytelling moves (2D) + male/female sheets | Pan, push-in, OTS, side tracking, S-curve, low angle, POV, push-out, reverse tracking, two-shot, crane out | Reverse tracking (EXL-02), crane out (HALL-10, EXL-01) used; whip pan moved to the edit |
@@ -29,7 +29,16 @@ This folder turns the teaser and trailer from "good AI clips" into one film: eve
 - **A real error fixed.** HALL-06 (the question) happens in the women's quarters, not the dice hall (CE 2.60.7): it now has its own DNA, its own light (sun through a jali) and no dice-hall anchors.
 - **Realism.** New tails for frames, motions and portraits: visible pores, fine lines, unevenness, wear on gold and cloth, light motivated by a visible source, haze, vignette, 35 mm grain, 24 fps motion blur, real weight. See `REALISM_PLAYBOOK.md`.
 - **Continuity.** Every frame prompt asks the model to keep the set, light direction, time of day, palette and costumes of the attached earlier frames; every shot has an ordered reference stack (up to 14) and a join type (J2 cuts on continuing action); `tools/seam_check.py` measures every cut.
-- **Tests.** Day-0 K1–K4 (28 s on Flow) prove the risky moves before they cost real takes; each has a fallback.
+- **Tests.** Day-0 K1–K4 (28 s on Flow) prove the risky moves before they cost real takes; each has a fallback. Craft v2 adds K5–K10 (44 s).
+
+## 2b. Craft v2 (5 Dec, night; owner OK)
+What the owner's reference reels taught (pacing, peaks, joins), rebuilt in our own way. Their music, shots and look are never used.
+- **Joins.** Five, named in the `transition` column of every edit row (the join into the row): `cut`; `flash` (2 frames to white, 6 from white) into light or a release; `whip` (horizontal blur over 4 frames on each side) only inside the war montage; `wipe` (an 8-frame blend on real handles) out of an in-camera fill; `dissolve` (14 frames, MB2's 0.6 s). Never a dip to black. Library rows `ED_FLASH`, `ED_WHIP`, `ED_WIPE`.
+- **Hidden joins.** Six shots end on a fill (dust, pillar, body, flare; `LOOK_BIBLE.md` rule 13). The last second of the motion prompt asks for it, and when the next row wipes, flashes or dissolves out of it, the edit takes the end of that take (`cut_rule`); otherwise it stays clear of the fill.
+- **Inserts.** Four new close details give the cut its punctuation: HALL-13 the hand and the dice, FLD-10 the conch blown, FLD-11 the string drawn and released, WAR-14 the arrow-cam (`MV_FPV`, Day-0 K5). They use reference pictures that Phase 1 already makes.
+- **Speed.** Native slow motion at peaks (`SP_SLOWMO`); ramps in the edit (`SP_RAMP`, for example 1.0>2.2 on the arrow) between 0.87x and 3x; rows with a spoken line, an L-cut or a continued take stay at 1.0.
+- **Same take, L-cuts, overlays.** `take=cont` returns to the same take after a cutaway; `lcut` lets a line run on under the next rows; `over` sets a card over the picture.
+- **Native 9:16 twins.** Eight hero shots get a `<shot>V` twin composed for the tall frame (2 takes, made only after the 16:9 shot is approved; Day-0 K9) for the reels TZ_RQ (30 s), TZ_RK (25 s) and TR_RW (20 s). The 16:9 teaser and trailer are also delivered turned 90° (`build_edit.py --rotate`) for Instagram full screen.
 
 ## 3. The twelve laws
 1. The frame carries continuity; the video only animates it. No clip starts from text alone.
@@ -41,7 +50,7 @@ This folder turns the teaser and trailer from "good AI clips" into one film: eve
 7. Light has a source you could point to; its direction does not change inside a scene.
 8. The line is sacred: Pāṇḍavas screen-left facing right, Kauravas screen-right facing left; never flip a take.
 9. Krishna is never moved by the camera and never in underlight; his look is locked.
-10. Slow motion only in the four places MB2 allows; speed ramps in the edit.
+10. Slow motion only at the peaks in `SP_SLOWMO`, never in dialogue; speed changes in the edit stay within 0.87-3.0x (MB2: never slower than 1.15x plainly, never a freeze).
 11. Check every seam (`seam_check.py`) before the owner sees a draft.
 12. One grade per scene and one grain over everything: the glue between clips.
 

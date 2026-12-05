@@ -5,8 +5,8 @@ id: HT1-TRAILER-README · version: 1.0 · date: 2026-12-05 · status: READY
 
 | | |
 |---|---|
-| Runtime | 2:51.5 (171.5 s) + 5 s disclaimer |
-| Rows | 56 (50 shots, 4 cards) |
+| Runtime | 2:49.3 (169.3 s) + 5 s disclaimer |
+| Rows | 62 (56 shots, 4 cards) |
 | Spoken lines | 18 (TL01 TL02 TL03 TL05 L03 TL07 L04b L06 TL09 TL10 TL11 TL12 L08 L09 TL15 TL16 TL17 TL19) |
 | Music cues | TR-M1 TR-M2 TR-M3 TR-M4 TR-M5 TR-M6 TR-M7 |
 | Spectacle level | 5 of 5 |
@@ -15,12 +15,13 @@ id: HT1-TRAILER-README · version: 1.0 · date: 2026-12-05 · status: READY
 
 - 0:00.0 prologue: "मैं अंधा हूँ, संजय।"
 - 0:07.5 Act I rise: arena, bow, target, bride, empress (R1)
-- 0:26.0 Act II dice: the hall, "जितम्!", Draupadī alone, her question, the vow, exile (R2)
-- 1:08.0 Act III gods: the boar, the hunter, the gift, the Yakṣa's riddle, the embassy light
-- 1:28.0 Act IV Kurukṣetra: card, armies, conches, "कालोऽस्मि", a thousand suns
-- 1:53.0 war montage (19.5 s): volley to the mace spark, stopping dead into silence
-- 2:12.5 finale: "केवल दस बचे", "काल प्राणियों को पकाता है", R3 broken, lamp out, title, Duryodhana's needle, one conch on black
-- 2:51.5 disclaimer card (5 s, not counted in the runtime)
+- 0:22.0 Act II dice: the hall, "जितम्!", Draupadī alone, her question, the vow, exile (R2)
+- 1:05.1 Act III gods: the boar, the hunter, the gift, the Yakṣa's riddle, the embassy light
+- 1:24.8 Act IV Kurukṣetra: card, the dive into dust, the conch in slow motion, "कालोऽस्मि", a flash into a thousand suns
+- 1:48.8 Gita to war: he rises, the draw, a flash into the arrow-cam
+- 1:50.8 war montage (19 s): arrow, whips and ramps, wheel to wheel, to the slow-motion mace spark, stopping dead into silence
+- 2:11.3 finale: "केवल दस बचे", "काल प्राणियों को पकाता है" running on over the sunset chariot, R3 broken, lamp out, title, Duryodhana's needle, one conch on black
+- 2:49.3 disclaimer card (5 s, not counted in the runtime)
 
 ## The owner checks
 

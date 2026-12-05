@@ -1,8 +1,9 @@
 # BRAIN · CHANGELOG
-id: HT1-BRAIN-CHANGELOG · version: 1.0 · date: 2026-12-05 · status: READY
+id: HT1-BRAIN-CHANGELOG · version: 1.1 · date: 2026-12-05 · status: READY
 
 Kept by the librarian. Newest first. One line per change: date · what · files.
 
+- 2026-12-05 · v1.2 Craft v2: five joins, hidden joins, slow motion at peaks, speed ramps, same-take returns, L-cuts, overlays; inserts HALL-13, FLD-10, FLD-11, WAR-14; 8 native 9:16 twins and 3 reels; `--rotate`; teaser v2 and trailer v2; Day-0 K5-K10; own AI music; check_kit v1.1; Phase 1 pinned (B20-B26) · `_gen\`, `tools\build_edit.py`, `tools\check_kit.py`, `EDIT_*`, `SEQ_*`, `CUTDOWNS\`, `DAY0_TESTS.*`, `CINEMA_CRAFT\`, bibles, `START_HERE.md`
 - 2026-12-05 · v1.1 operating model: Phase 1 references (runbook, 134-prompt batch list, review_pack tool), agents per phase with effort lines, layout inside the owner's folder · `PHASE1_REFERENCES.md`, `PHASE1_BATCHES.csv`, `tools\review_pack.py`, `START_HERE.md`, `AGENTS\`, `_gen\make_phase1.py`
 - 2026-12-05 · gates run (GATES_REPORT): 11 MB2 §8 fixes, EXL-13 moved to Hastinapura (DNA KUNTI), static wording, R128 loudness trim · `_gen\`, `tools\build_edit.py`, `tools\check_kit.py`
 - 2026-12-05 · BRAIN seeded (INDEX, STATE, DECISIONS, CANON, ASSETS, LESSONS, GLOSSARY, CHANGELOG, DIARY, INBOX) · `BRAIN_SEED\`

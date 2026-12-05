@@ -154,6 +154,16 @@ shot('TT-HALL-12', 'SQ_HALL', 'S0 the hall', 'AC', 'X_KINGS;OBJ_DICE_BOARD;LOC_D
      8, 2, 'Vids W1', 'HALL_AMBER', HALL_CONT, 'scale: a thousand-pillar feel; two groups at the board; sun shafts',
      amb='AMB_HALL', notes='Scale reference shot (LOOK_BIBLE rule 1). CE 2.51.17-19.')
 
+shot('TT-HALL-13', 'SQ_HALL', 'S1 the throw', 'AC', 'SHK_B;OBJ_DICE;LOC_DYUTA_SABHA',
+     "Extreme close-up insert, 100 mm macro lens, of the lean Gandhara prince's right hand [SHK_B] held palm-down a hand's breadth "
+     "above the dark polished gaming board, long pale fingers with three silver rings closed loosely around two dark wrinkled "
+     "vibhitaka-nut dice [OBJ_DICE], one slanting late-afternoon sunbeam through drifting lamp smoke lighting the hand gold; behind "
+     "it a soft dark blur of golden pillars and brass lamps in " + HALL_PLACE,
+     motion(6, "the ringed fingers roll the two dice slowly inside the loose fist, the silver rings glinting in the sunbeam", "the hand opens toward the lens and the two dice fly out in slow motion straight toward the camera, turning over and over in the sunbeam", "Static shot: the camera holds perfectly still; only the hand and the dice move", "two dice clicking in a closed hand, then a soft whoosh"),
+     6, 3, 'Vids W1', 'HALL_AMBER', HALL_CONT + '; the hand over the board', 'one right hand, five fingers, three silver rings; exactly two dice; slow motion; the dice fly toward the lens',
+     risk='med: fingers (count them); fallback: start with the dice already in the air', amb='AMB_HALL', fx='SFX_DICE_RATTLE@0.5',
+     notes='Craft v2 insert: the first picture of the teaser. Match cut on the flying dice into HALL-01. Shakuni throws for Duryodhana (Sabha Parvan, the game).', hero=True)
+
 # ======================= SQ_FIELD (Vids, W2) =======================
 FLD_CONT = "Kurukshetra, grey dawn, sun rising screen-right behind the Kaurava host; Pandavas left facing right"
 CHARIOT_A = ("the golden-brown carved war chariot [OBJ_CHARIOT_ARJUNA] with a small tiered gold-dome canopy, a tall pole flying an "
@@ -230,6 +240,24 @@ shot('TT-FLD-09', 'SQ_FIELD', 'S5 he rises', 'AC', 'ARJ_H;KRISHNA;OBJ_GANDIVA;OB
      motion(8, "he draws an arrow, nocks it and pulls the string back to his ear in one strong movement", "he releases and the arrow flies out of frame to screen-right while the charioteer snaps the reins", "Slow push-in", "the creak of a drawn bow, the twang of the string, the whoosh of an arrow and wind"),
      8, 3, 'Vids W2', 'FIELD_DAWN', FLD_CONT, 'Arjuna draws right; Krishna in front; bow gold bosses; one arrow', amb='AMB_PLAIN_DAWN',
      fx='SFX_BOW_DRAW@1.5;SFX_BOW_TWANG@4.5', notes='CE 6.40.73 (moha gone).', hero=True)
+
+shot('TT-FLD-10', 'SQ_FIELD', 'S2 conches', 'AC', 'BHS_D;OBJ_CONCH_BHISHMA;LOC_KURU_PLAIN',
+     "Extreme close-up, 100 mm lens, from the side, of the white-bearded grandsire's [BHS_D] weathered hands and long white beard "
+     "as he holds a large white seashell conch with a copper band [OBJ_CONCH_BHISHMA] to his lips, the spiral mouth of the conch "
+     "pointing screen-left; the rising sun directly behind him draws a golden rim along the conch, his knuckles and the beard; fine "
+     "dust and thin mist hanging in the air",
+     motion(6, "his chest swells and he blows the conch in slow motion, his cheeks filling and his beard trembling in the blast", "the dust hanging in front of the mouth of the conch shivers and blows away in a slow wave across the frame", "Static shot: the camera holds perfectly still; only his breath, the beard and the dust move", "a deep breath and wind"),
+     6, 3, 'Vids W2', 'FIELD_DAWN', FLD_CONT + '; Bhishma faces screen-left', 'white seashell conch with a copper band; two hands, ten fingers; white beard; slow motion; the blast moves the dust',
+     amb='AMB_PLAIN_DAWN', fx='SFX_CONCH_BHISHMA@0.8', notes='Craft v2 insert: slow motion at a peak. CE 6.23.12. Same conch and light as FLD-02.', hero=True)
+shot('TT-FLD-11', 'SQ_FIELD', 'S5 he rises', 'AC', 'ARJ_H;OBJ_GANDIVA;LOC_KURU_PLAIN',
+     "Extreme close-up, 100 mm lens, of the archer-prince's right hand [ARJ_H] with a leather finger guard drawing the taut string "
+     "of the very tall dark bow with small gold bosses [OBJ_GANDIVA] back to his cheek, facing screen-right, his eye sharp in focus "
+     "beside the string, the grey feathers of one long arrow between his fingers, a bronze armguard on the bow arm; dawn light from "
+     "screen-right, the plain and the banners a soft blur behind",
+     motion(6, "the string comes back the last inch in slow motion, the bow creaking and the feathers trembling against his cheek", "his fingers open, the string snaps forward and shivers in slow motion as the arrow leaves the frame to screen-right", "Static shot: the camera holds perfectly still; only the string, the arrow and his eye move", "a creaking bowstring, a sharp twang and a whoosh"),
+     6, 3, 'Vids W2', 'FIELD_DAWN', FLD_CONT + '; Arjuna aims screen-right', 'one bowstring; one arrow; one hand, five fingers; gold bosses on the bow; slow motion',
+     risk='med: fingers and string (count them); fallback: FLD-09 alone', amb='AMB_PLAIN_DAWN', fx='SFX_BOW_DRAW@0.5;SFX_BOW_TWANG@4.0',
+     notes='Craft v2 insert: the release that flashes into the title (teaser) and the arrow-cam (trailer). CE 6.40.73.', hero=True)
 
 # ======================= SQ_NIGHT (Vids, W2) =======================
 NGT_PLACE = "the low dark palace chamber at night [LOC_DHR_CHAMBER] with carved sal-wood pillars and lime-plastered walls"
@@ -313,7 +341,7 @@ shot('TT-RISE-03', 'SQ_RISE', 'S1 the svayamvara', 'AC', 'OBJ_YANTRA_TARGET',
      "Low-angle close shot, 50 mm lens, looking straight up at the ornate wooden-and-bronze aerial device with one small round "
      "aperture high on its carved poles, a small gleaming golden target just beyond the aperture [OBJ_YANTRA_TARGET], against a "
      "clear blue noon sky; the bright sky stays plain",
-     motion(6, "a swift arrow flashes up through the small round aperture and strikes the golden target", "the golden target breaks free and falls down through the aperture, spinning and glinting in the sun", "Slow tilt down following the falling target", "the whistle of an arrow, a sharp metallic strike and wind"),
+     motion(6, "a swift arrow flashes up through the small round aperture and strikes the golden target", "the golden target breaks free and falls down through the aperture in slow motion, spinning and glinting in the sun", "Slow tilt down following the falling target", "the whistle of an arrow, a sharp metallic strike and wind"),
      6, 3, 'Vids W3', 'RISE_NOON', 'Arena, noon, looking up', 'one aperture; target falls THROUGH the aperture; plain sky', amb='-',
      fx='SFX_ARROW_WHISTLE@0.5;SFX_TARGET_HIT@2.6', risk='med: arrow path physics; Day-0 C10', notes='CE 1.179.16.', hero=True)
 shot('TT-RISE-04', 'SQ_RISE', 'S1 the svayamvara', 'AC', 'DRP_A;X_KINGS;LOC_SVAYAMVARA_ARENA',
@@ -516,7 +544,7 @@ shot('TT-WAR-07', 'SQ_WAR', 'S5 sunset', 'AC', 'OBJ_CHARIOT_ARJUNA',
      "bow, dust trailing behind and glowing red",
      motion(6, "the chariot races across the face of the setting sun", "the dust billows behind it, glowing red in the low light", "Slow pan right following the chariot", "galloping hooves, rattling wheels and wind"),
      6, 2, 'Vids W3', 'WAR_SUNSET', 'Kurukshetra, sunset; races right', 'four horses in silhouette; huge sun; one archer', amb='AMB_PLAIN_DUSK',
-     fx='SFX_CHARIOT_RUN@0.0', alt=True)
+     fx='SFX_CHARIOT_RUN@0.0', notes='Craft v2: in the trailer finale under TL16 (Time destroys all peoples).')
 shot('TT-WAR-08', 'SQ_WAR', 'S6 the duel', 'AC', 'KRN_E;OBJ_CHARIOT_KARNA;LOC_KURU_PLAIN',
      "Medium close-up, 50 mm lens, of the tall golden-bronze warrior in bronze-scaled armour [KRN_E] standing on his dark "
      "bronze-and-gold chariot [OBJ_CHARIOT_KARNA] under a golden elephant-rope banner, facing screen-left, drawing a great bow to "
@@ -535,7 +563,7 @@ shot('TT-WAR-10', 'SQ_WAR', 'S7 the maces', 'AC', 'OBJ_MACE_BHIMA;OBJ_MACE_DURYO
      "Close-up, 50 mm lens, of two huge iron maces, one with a ribbed round head [OBJ_MACE_BHIMA] swinging in from screen-left and "
      "one with a gold-chased round head [OBJ_MACE_DURYODHANA] swinging in from screen-right, an instant before they meet in the air, "
      "the powerful forearms of two warriors at the edges of frame; dust and harsh light; the background a blur of a dusty field",
-     motion(6, "the two maces swing toward each other", "they collide with a burst of bright sparks and the arms recoil", "Slow push-in", "two maces whooshing and one huge metallic clang"),
+     motion(6, "the two maces swing toward each other", "they collide in slow motion with a burst of bright sparks hanging in the air, and the arms recoil", "Slow push-in", "two maces whooshing and one huge metallic clang"),
      6, 3, 'Vids W3', 'WAR_DUST', 'Battlefield, day; left mace = Bhima, right = Duryodhana', 'two maces; sparks on impact; no faces',
      amb='-', fx='SFX_MACE_CLASH@3.0', risk='med: Day-0 C6', notes='The trailer cuts on the spark into silence.', hero=True)
 shot('TT-WAR-11', 'SQ_WAR', 'S2 the storm', 'AC', 'CR_ELEPHANT_WAR;X_ARMY;LOC_KURU_PLAIN',
@@ -556,7 +584,16 @@ shot('TT-WAR-13', 'SQ_WAR', 'S2 the storm', 'AC', 'LOC_KURU_PLAIN',
      "screen-right, the hooves of horses blurred at the edge of frame, dust and small stones flying; " + WAR_LIGHT,
      motion(6, "the wheel thunders past close to the lens, throwing up dust and stones", "the dust cloud swirls in its wake", "Fast pan right following the wheel", "a rattling wheel, hooves and flying stones"),
      6, 2, 'Vids W3', 'WAR_DUST', WAR_CONT, 'one wheel, spokes stable; moves right', amb='AMB_BATTLE_DAY', fx='SFX_CHARIOT_RUN@0.0',
-     risk='low', alt=True, notes='ALT: montage spare; also usable as a Virata insert (same light).')
+     risk='low', notes='Craft v2: in the war montage after the wheel formation (wheel to wheel). Also usable as a Virata insert.')
+
+shot('TT-WAR-14', 'SQ_WAR', 'S2 the storm', 'AC', 'X_ARMY;LOC_KURU_PLAIN',
+     "Point-of-view shot riding just behind the grey feathers of one long arrow in flight, 24 mm lens, the arrow shaft sharp in the "
+     "lower centre of the frame, flying low over the dusty plain of Kurukshetra [LOC_KURU_PLAIN] toward the distant enemy host "
+     "[X_ARMY] under forests of banners, the ground streaking past below in motion blur; " + WAR_LIGHT,
+     motion(6, "the arrow flies fast and low in slow motion over the plain, its feathers trembling, the ground streaking past below", "it rises over the first ranks of the enemy host as dust and banners rush toward the lens", "The camera flies with the arrow, just behind its feathers", "the hiss of an arrow in flight and rushing wind"),
+     6, 3, 'Vids W3', 'WAR_DUST', WAR_CONT + '; the arrow flies screen-right', 'one arrow; feathers stay the same; no modern look; it never strikes a person',
+     risk='high: FPV flights morph (MV_FPV); Day-0 K5; fallback: WAR-12 volley rising', amb='AMB_BATTLE_DAY', fx='SFX_ARROW_WHISTLE@0.0',
+     notes='Craft v2 insert: arrow-cam, at most once in a montage, never in drama. Speed ramp in the edit only.')
 
 # ======================= SQ_GFX (Flow) =======================
 shot('TT-GFX-01', 'SQ_GFX', 'cards', 'MU', 'GFX_PLATE',
@@ -565,3 +602,64 @@ shot('TT-GFX-01', 'SQ_GFX', 'cards', 'MU', 'GFX_PLATE',
      motion(8, "molten-gold embers drift slowly upward through thin smoke", "one slow horizontal amber flare crosses the centre once and fades", "Very slow push-in", "a soft low wind"),
      8, 2, 'Flow (Omni 1.2)', 'TITLE_GOLD', 'Plate behind every card; centre stays empty for type', 'no text; embers; centre empty; no stars',
      amb='-', fx='SFX_EMBER_CRACKLE@0.0', notes='Cards are typeset in post on this plate (BUILD_SPEC).')
+
+
+# ======================= Craft v2 (5 Dec, night): joins made in camera, and native 9:16 twins =======================
+# A join out: the last second of the clip hands the cut to the next shot (dust, a pillar, a body, a light flare).
+# The edit joins them with the matching transition in edit_plan.csv (wipe = 0.33 s blend; flash = white frames).
+JOIN_OUT = {
+    'TT-FLD-01': ('dust', "the camera tips down and dives into a drifting wall of dust until the dust fills the whole frame"),
+    'TT-HALL-04': ('pillar', "a carved golden pillar slides close past the lens and fills the whole frame"),
+    'TT-HALL-09': ('body', "a courtier in dark silk crosses close in front of the lens from left to right and fills the whole frame"),
+    'TT-EXL-01': ('dust', "a gust of wind sweeps a cloud of grey dust across the lens until it fills the whole frame"),
+    'TT-FLD-07': ('flare', "the white-gold light flares until the whole frame burns white"),
+    'TT-FLD-11': ('flare', "a flare of dawn light sweeps across the lens and the whole frame burns white"),
+}
+
+
+def _join_out(s, kind, text):
+    import re as _re
+    mp, sec = s['motion_prompt'], s['sec']
+    m = _re.search(r'\[00:(\d\d)-00:%02d\]' % sec, mp)
+    a = mp.find(' ' + LOOK)
+    pre = mp[:a].rstrip().rstrip('.')
+    cam = pre.rsplit('. ', 1)[-1]
+    mp = mp.replace(m.group(0), ts(int(m.group(1)), sec - 1), 1)
+    mp = mp.replace(' %s. %s' % (cam, LOOK), ' %s %s. %s. %s' % (ts(sec - 1, sec), text[0].upper() + text[1:], cam, LOOK), 1)
+    s['motion_prompt'] = mp
+    s['transition'] = 'out: ' + kind
+    s['notes'] = (s['notes'] + ' ' if s['notes'] else '') + 'Craft v2 join out (%s) in the last second.' % kind
+
+
+for _s in S:
+    if _s['shot'] in JOIN_OUT:
+        _join_out(_s, *JOIN_OUT[_s['shot']])
+
+# Native 9:16 twins for the Instagram reels: the same moment composed for a tall frame (frame and clip made again in 9:16).
+VERTICAL = ['TT-HALL-13', 'TT-HALL-05', 'TT-HALL-06', 'TT-HALL-08', 'TT-FLD-10', 'TT-FLD-07', 'TT-FLD-11', 'TT-WAR-14']
+V_COMPOSE = ("Composed for a tall vertical 9:16 frame: the subject fills the centre column, the eyes or the key object in the upper "
+             "third, with headroom kept for subtitles at the bottom. ")
+
+
+def vertical_twin(s):
+    """Called by make_kit.py after the craft pass, so the twin inherits the finished prompts and design columns."""
+    v = dict(s)
+    v['shot'] = s['shot'] + 'V'
+    v['frame_id'] = 'F-' + v['shot']
+    fp = s['frame_prompt']
+    if fp:
+        fp = fp.replace('full-bleed 16:9', 'full-bleed vertical 9:16')
+        i = fp.find('One single continuous shot showing one moment')
+        fp = fp[:i] + V_COMPOSE + fp[i:]
+    v['frame_prompt'] = fp
+    v['takes'] = 2
+    v['platform_hint'] = s['platform_hint'] + ' 9:16'
+    v['hero'] = False
+    v['transition'] = 'cut'
+    v['make_order'] = s['make_order'] + ' twin (after %s)' % s['shot']
+    v['anchor'] = 'F-' + s['shot']
+    v['ref_stack_frame'] = ';'.join(['F-' + s['shot']] + [x for x in s['ref_stack_frame'].split(';') if x != 'F-' + s['shot']])[:400]
+    v['ref_stack_motion'] = s['ref_stack_motion'].replace('START=F-' + s['shot'], 'START=F-' + v['shot'])
+    v['chain'] = 'V native 9:16 twin of %s' % s['shot']
+    v['notes'] = 'Native 9:16 twin of %s for the reels (Craft v2): same refs, light and moment, composed for a tall frame. Make after %s is approved.' % (s['shot'], s['shot'])
+    return v

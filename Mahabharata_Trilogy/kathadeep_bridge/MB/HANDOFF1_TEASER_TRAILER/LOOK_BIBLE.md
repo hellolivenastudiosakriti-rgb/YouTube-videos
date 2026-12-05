@@ -1,5 +1,5 @@
 # LOOK_BIBLE: picture rules for the teaser and trailer
-id: HT1-LOOK · version: 1.0 · date: 2026-12-05 · status: READY
+id: HT1-LOOK · version: 1.1 · date: 2026-12-05 · status: READY
 
 Standard: a colossal-budget live-action Indian epic. Real actors, real silk, cotton, gold and carved stone, motivated light, deep atmosphere. Every prompt in `shots.csv` already follows these rules; this page is for checking frames and for any repair.
 
@@ -12,10 +12,11 @@ Standard: a colossal-budget live-action Indian epic. Real actors, real silk, cot
 6. **Screen direction** (CE 6.20.5): Pāṇḍavas screen-left facing right; Kauravas screen-right facing left; the sun rises screen-right behind the Kauravas. The dice hall keeps the same sides. A turn is shown as a profile, never a back (MB2 §8).
 7. **Lens language.** 24 mm for scale; 35 mm for action and groups; 50 mm for two people; 85 mm for faces; 100 mm macro for objects (dice, the hand on the bow). Never a fish-eye.
 8. **One camera move per shot,** agreeing with the end picture: slow push-in for a revelation, crane for scale, track along rows, a slow pull back to reveal, static for a small far figure (a push toward a tiny figure turned it into a deity picture, MB2 §8). Never "tripod" or "locked-off".
-9. **Slow motion only four times:** HALL-01 (dice), FLD-04 (the bow slips), EXL-04 (sand through fingers), WAR-11 (elephants). Rarity keeps it powerful.
+9. **Slow motion only at peaks** (Craft v2, owner OK 5 Dec): HALL-01 (dice), HALL-13 (the hand), FLD-04 (the bow slips), FLD-10 (the conch), FLD-11 (the draw), EXL-04 (sand), RISE-03 (the target), WAR-10 (maces), WAR-11 (elephants), WAR-14 (the arrow), and their 9:16 twins; never in a dialogue shot. Each plays 1.5-2.5 s in the cut, so it still lands as a peak. The list is `SP_SLOWMO` in `CINEMA_CRAFT/camera_library.csv`; `check_kit.py` enforces it.
 10. **Colour script** (grade tags, §2): warm amber hall → cool dawn → white-gold vision → black-ember night → bright rise → grey exile → white-gold embassy → bleached war dust → orange night battle → molten-gold title.
 11. **Letterbox** 2.39:1 for drama; it opens to full 16:9 on scale and vision shots (`letterbox` column), the way large-format moments open up. Cards and the title are full frame. Vertical masters have no letterbox.
 12. **Identity is sacred.** Plates attached to every frame that shows a character, a chariot, a bow, a conch or a banner (counts drift without them). Locked faces never change across shots or ages.
+13. **Hidden joins** (Craft v2): six shots end on an in-camera fill: dust (FLD-01, EXL-01), a pillar (HALL-04), a body crossing the lens (HALL-09), a light flare (FLD-07, FLD-11). The next shot wipes or flashes out of it. The edit never dips to black (MB2: no black blinks).
 
 ## 2. Grade tags (the look each unit must match)
 | Tag | Look | Units |

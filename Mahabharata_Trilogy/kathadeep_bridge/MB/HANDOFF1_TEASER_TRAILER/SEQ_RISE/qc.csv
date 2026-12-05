@@ -21,6 +21,7 @@ TT-RISE-03,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in
 TT-RISE-03,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
 TT-RISE-03,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
 TT-RISE-03,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-RISE-03,FREEZE,"slow motion is motion, not a freeze",no frozen frames > 0.3 s
 TT-RISE-03,S1,one aperture,true in the chosen take
 TT-RISE-03,S2,target falls THROUGH the aperture,true in the chosen take
 TT-RISE-03,S3,plain sky,true in the chosen take

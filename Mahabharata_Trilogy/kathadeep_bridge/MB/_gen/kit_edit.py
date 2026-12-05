@@ -2,97 +2,118 @@
 # An edit row: (item, src, dur, lines, fx, note)  src = shot id | CARD id | BLACK | GFX ; lines = [(line_id, offset_s)]
 # Offsets are from the start of that row; a line may run on over the next rows (OFF only). The checker proves the timing.
 
-def R(item, src, dur, lines=(), fx=(), note='', trans='cut', speed='1.0', lb='2.39', vx=0.5):
+def R(item, src, dur, lines=(), fx=(), note='', trans='cut', speed='1.0', lb='2.39', vx=0.5, take='new', lcut=0.0, over='-'):
+    # trans: how this row is joined FROM the previous row: cut | flash | whip | wipe | dissolve (Craft v2; no dips to black, MB2 rule 8)
+    # speed: 1.0, a constant (1.3) or a ramp (1.0>2.2); never below 0.87 and never on an ON row
+    # take: 'cont' = the same take as the last row with this src, continued in time (a cutaway sits between them)
+    # lcut: seconds the ON voice of this row runs on under the next rows (L-cut); the timing check counts it
+    # over: a card id typeset over the picture (chapter or credit line)
     # vx: centre of the 9:16 crop as a share of the frame width (vertical masters only); EDITORIAL corrects it from the chosen take
-    return dict(item=item, src=src, dur=dur, lines=list(lines), fx=list(fx), note=note, trans=trans, speed=speed, lb=lb, vx=vx)
+    return dict(item=item, src=src, dur=dur, lines=list(lines), fx=list(fx), note=note, trans=trans, speed=speed, lb=lb, vx=vx,
+                take=take, lcut=lcut, over=over)
 
-# ---------------- TEASER "प्रश्न" 90.0 s + 5 s disclaimer ----------------
+# ---------------- TEASER "प्रश्न" 90.0 s + 5 s disclaimer (Craft v2, 5 Dec night) ----------------
 TEASER = [
-    R('OPEN', 'BLACK', 1.0, fx=[('SFX_DICE', 0.3)], note='Hear first: one die strikes wood on black.', lb='-'),
-    R('dice', 'TT-HALL-01', 2.5, note='Slow-motion fall; land on the cut.'),
+    R('OPEN', 'BLACK', 0.5, fx=[('SFX_DICE_RATTLE', 0.0)], note='Hear first: two dice rattle in a closed hand on black.', lb='-'),
+    R('the hand', 'TT-HALL-13', 2.0, note='Slow motion: the hand opens and the dice fly at the lens. Match cut on the dice.'),
+    R('dice', 'TT-HALL-01', 2.5, fx=[('SFX_DICE', 2.1)], note='Slow-motion fall; land on the cut.'),
     R('first win', 'TT-HALL-02', 2.0, [('L01', 0.4)]),
-    R('the stake', 'TT-HALL-03', 6.5, [('L02', 0.3)]),
-    R('elders', 'TT-HALL-04', 1.5, fx=[('W01', 0.0)]),
-    R('won', 'TT-HALL-05', 2.0, [('L03', 0.3)], note='Music stops dead on the word.'),
-    R('the question', 'TT-HALL-06', 10.0, [('L04', 0.4)], note='Silence under her: only the lattice wind.'),
-    R('no answer', 'TT-HALL-07', 7.5, [('L05', 0.3)]),
-    R('card 1', 'CARD-1', 2.0, fx=[('SFX_SUB_HIT', 0.0)], lb='-'),
-    R('the vow', 'TT-HALL-08', 7.5, [('L06', 0.3)], fx=[('SFX_CHEST_HIT', 6.6)]),
+    R('the hall', 'TT-HALL-12', 1.8, note='Scale: the whole sabha watches.'),
+    R('the stake', 'TT-HALL-03', 3.4, [('L02', 0.3)], lcut=2.85, note='L-cut: his last words run on under the elders.'),
+    R('elders', 'TT-HALL-04', 3.0, fx=[('W01', 2.5)], note='The kings half rise; the pillar wipe hands over to Shakuni.'),
+    R('won', 'TT-HALL-05', 2.0, [('L03', 0.3)], trans='wipe', note='Music stops dead on the word.'),
+    R('the question', 'TT-HALL-06', 3.6, [('L04', 0.4)], lcut=2.2, note='HERO. L-cut: her words run on over the five.'),
+    R('the five', 'TT-HALL-11', 2.2, note='Her question lands on the five brothers.'),
+    R('yourself or me', 'TT-HALL-06', 3.8, take='cont', note='Back on her, the same take: "स्वयं को, या मुझे?" Silence under her: only the lattice wind.'),
+    R('no answer', 'TT-HALL-07', 3.0, [('L05', 0.3)], lcut=2.2, note='L-cut: his answer runs on over her.'),
+    R('alone', 'TT-HALL-10', 2.2, note='She stands alone in the hall while he answers.'),
+    R('cannot answer', 'TT-HALL-07', 2.6, take='cont', note='Back on him, the same take: he lifts his eyes on the last words.'),
+    R('card 1', 'CARD-1', 1.5, fx=[('SFX_SUB_HIT', 0.0)], lb='-'),
+    R('the vow', 'TT-HALL-08', 7.4, [('L06', 0.3)], fx=[('SFX_CHEST_HIT', 6.6)], note='Hold. Fist to chest on the last word; smash to the card.'),
     R('card 2', 'CARD-2', 1.5, fx=[('SFX_SUB_HIT', 0.0)], lb='-'),
-    R('armies', 'TT-FLD-01', 3.0, note='Letterbox opens to full 16:9 (scale shot).', lb='16:9'),
-    R('grandsire', 'TT-FLD-02', 3.0, fx=[('SFX_CONCH_BHISHMA', 0.2)]),
+    R('armies', 'TT-FLD-01', 2.5, note='Letterbox opens to full 16:9 (scale). The camera dives into the dust.', lb='16:9'),
+    R('grandsire', 'TT-FLD-02', 2.0, fx=[('SFX_CONCH_BHISHMA', 0.3)], trans='wipe', note='He rises out of the dust.'),
+    R('the conch', 'TT-FLD-10', 1.5, note='Slow motion: the blast moves the dust.'),
     R('conches', 'TT-FLD-03', 2.0, fx=[('SFX_CONCH_PANCAJANYA', 0.1), ('SFX_CONCH_DEVADATTA', 0.5)]),
-    R('card 3', 'CARD-3', 2.0, fx=[('SFX_SUB_HIT', 0.0)], lb='-'),
-    R('bow slips', 'TT-FLD-04', 2.5, fx=[('SFX_HEARTBEAT', 0.0), ('SFX_BOW_DROP', 1.8)], note='Music drops to one drone.'),
-    R('why fight', 'TT-FLD-05', 7.0, [('L07', 0.3)]),
-    R('the answer', 'TT-FLD-06', 3.0),
-    R('light', 'TT-FLD-07', 4.0, [('L08', 0.3)], fx=[('SFX_RISER_LIGHT', 0.0)]),
-    R('thousand suns', 'TT-FLD-08', 3.5, [('L09', 0.2)], fx=[('SFX_SUB_SWELL', 0.5)], lb='16:9'),
-    R('he rises', 'TT-FLD-09', 2.5, fx=[('SFX_BOW_TWANG', 1.6)]),
+    R('card 3', 'CARD-3', 1.5, fx=[('SFX_SUB_HIT', 0.0)], lb='-'),
+    R('bow slips', 'TT-FLD-04', 2.5, fx=[('SFX_HEARTBEAT', 0.0), ('SFX_BOW_DROP', 1.8)], note='Slow motion. Music drops to one drone.'),
+    R('why fight', 'TT-FLD-05', 3.6, [('L07', 0.3)], lcut=3.4, note='L-cut: his question lands on Krishna.'),
+    R('the answer', 'TT-FLD-06', 3.4, note='Krishna listens; the calm smile is the answer.'),
+    R('light', 'TT-FLD-07', 3.5, [('L08', 0.3)], fx=[('SFX_RISER_LIGHT', 0.0)], note='The light flares white at the end.'),
+    R('thousand suns', 'TT-FLD-08', 3.5, [('L09', 0.2)], fx=[('SFX_SUB_SWELL', 0.5)], lb='16:9', trans='flash'),
+    R('he rises', 'TT-FLD-09', 2.0, note='He lifts Gandiva; no release here.'),
+    R('the draw', 'TT-FLD-11', 2.0, fx=[('SFX_BOW_DRAW', 0.0), ('SFX_BOW_TWANG', 1.7)], note='Slow motion: the string comes back; release into the flare.'),
+    R('arrow', 'TT-WAR-14', 1.5, fx=[('SFX_ARROW_WHISTLE', 0.0)], trans='flash', speed='1.0>2.2', lb='16:9', note='Arrow-cam: slow, then the ramp; cut before anything is struck.'),
     R('title', 'TITLE', 4.0, fx=[('SFX_TITLE_HITS', 0.0)], lb='16:9'),
     R('release', 'CARD-5', 2.5, [('L10', 0.2)], lb='-'),
     R('stinger', 'TT-NGT-03', 7.0, [('L11', 1.8)], note='Whisper; the tear runs on the last words.'),
     R('disclaimer', 'DISC', 5.0, lb='-', note='Not counted in the 90 s.'),
 ]
 
-# ---------------- TRAILER "यदाश्रौषम्" ~170 s + 5 s disclaimer ----------------
+# ---------------- TRAILER "यदाश्रौषम्" ~170 s + 5 s disclaimer (Craft v2, 5 Dec night) ----------------
 TRAILER = [
     R('OPEN', 'BLACK', 1.0, fx=[('AMB_NIGHT_ROOM', 0.0), ('SFX_JACKAL', 0.4)], note='Hear first: lamp hiss and a far jackal on black.', lb='-'),
     R('the king', 'TT-NGT-02', 3.5, [('TL01', 0.4)]),
     R('his eyes', 'TT-NGT-03', 3.0, [('TL02', 0.2)], note='TL02 runs into Act I (L-cut).'),
     # ACT I - rise
-    R('arena', 'TT-RISE-01', 3.5, [('TL03', 1.6)], lb='16:9'),
-    R('the bow', 'TT-RISE-02', 3.5, fx=[('SFX_BOW_STRING', 0.5)]),
-    R('the target', 'TT-RISE-03', 2.5, fx=[('SFX_ARROW_WHISTLE', 0.2), ('SFX_TARGET_HIT', 0.9)], note='Music hit on the strike.'),
-    R('the bride', 'TT-RISE-04', 3.5),
-    R('the empress', 'TT-RISE-07', 5.5, [('TL05', 0.3)], note='R1 quiet.'),
+    R('arena', 'TT-RISE-01', 3.0, [('TL03', 1.6)], lb='16:9'),
+    R('the bow', 'TT-RISE-02', 3.0, fx=[('SFX_BOW_STRING', 0.5)]),
+    R('the target', 'TT-RISE-03', 2.5, fx=[('SFX_ARROW_WHISTLE', 0.2), ('SFX_TARGET_HIT', 0.9)], note='Music hit on the strike; the target falls in slow motion.'),
+    R('the bride', 'TT-RISE-04', 3.0),
+    R('the empress', 'TT-RISE-07', 3.0, [('TL05', 0.3)], note='R1 quiet; it runs on over the hall.'),
     # ACT II - the dice
-    R('the hall', 'TT-HALL-12', 2.0, lb='16:9', note='Scale first: the whole sabha, then the dice.'),
-    R('dice', 'TT-HALL-01', 2.5, fx=[('SFX_DICE', 1.6)]),
-    R('elders', 'TT-HALL-04', 1.5, fx=[('W01', 0.0)]),
-    R('won', 'TT-HALL-05', 2.0, [('L03', 0.3)], note='Music stops dead.'),
+    R('the hall', 'TT-HALL-12', 2.5, lb='16:9', note='Scale first: the whole sabha; R1 ends over it.'),
+    R('the hand', 'TT-HALL-13', 1.5, fx=[('SFX_DICE_RATTLE', 0.0)], note='Slow motion.'),
+    R('dice', 'TT-HALL-01', 2.0, fx=[('SFX_DICE', 1.5)]),
+    R('elders', 'TT-HALL-04', 2.0, fx=[('W01', 0.0)], note='The pillar wipe hands over to Shakuni.'),
+    R('won', 'TT-HALL-05', 2.0, [('L03', 0.3)], trans='wipe', note='Music stops dead.'),
     R('alone', 'TT-HALL-10', 4.0, [('TL07', 0.3)], lb='16:9'),
-    R('the five', 'TT-HALL-11', 3.0),
-    R('the question', 'TT-HALL-06', 5.5, [('L04b', 0.3)], note='Start the take at the first dash.'),
-    R('laughter', 'TT-HALL-09', 2.0, fx=[('WALLA_LAUGH', 0.2)]),
-    R('the vow', 'TT-HALL-08', 7.5, [('L06', 0.3)], fx=[('SFX_CHEST_HIT', 6.6)]),
-    R('exile', 'TT-EXL-01', 3.0),
-    R('arms', 'TT-EXL-03', 2.0),
+    R('the five', 'TT-HALL-11', 2.7),
+    R('the question', 'TT-HALL-06', 5.5, [('L04b', 0.3)], note='Hold. Start the take at the first dash.'),
+    R('laughter', 'TT-HALL-09', 2.0, fx=[('WALLA_LAUGH', 0.2)], note='A courtier crosses the lens: body wipe into the vow.'),
+    R('the vow', 'TT-HALL-08', 7.4, [('L06', 0.3)], fx=[('SFX_CHEST_HIT', 6.6)], trans='wipe', note='Hold.'),
+    R('exile', 'TT-EXL-01', 3.0, note='Dust sweeps the lens at the end.'),
+    R('arms', 'TT-EXL-03', 2.0, trans='wipe'),
     R('sand', 'TT-EXL-04', 2.0, [('TL09', 1.0)], note='R2 pre-laps under the sand.'),
-    R('her eyes', 'TT-EXL-02', 5.0),
+    R('her eyes', 'TT-EXL-02', 4.5),
     # ACT III - gods and riddles
-    R('the boar', 'TT-EXL-05', 2.5, [('TL10', 0.3)], fx=[('SFX_BOAR_CHARGE', 0.0)]),
+    R('the boar', 'TT-EXL-05', 2.5, [('TL10', 0.6)], fx=[('SFX_BOAR_CHARGE', 0.0)]),
     R('the hunter', 'TT-EXL-06', 2.5, fx=[('SFX_ARROWS_RAPID', 0.2)]),
     R('the gift', 'TT-EXL-07', 2.5, fx=[('SFX_RISER_LIGHT', 0.0)]),
     R('the lake', 'TT-EXL-08', 3.0, [('TL11', 0.5)]),
     R('he listens', 'TT-EXL-09', 2.0, [('TL12', 1.5)], note='TL12 pre-laps (hear, then see).'),
-    R('the embassy', 'TT-EXL-12', 7.5, fx=[('SFX_SUB_SWELL', 0.5)], lb='16:9'),
+    R('the embassy', 'TT-EXL-12', 7.2, fx=[('SFX_SUB_SWELL', 0.5)], lb='16:9'),
     # ACT IV - Kurukshetra
     R('card A', 'CARD-A', 2.0, fx=[('SFX_SUB_HIT', 0.0)], lb='-'),
-    R('armies', 'TT-FLD-01', 3.0, lb='16:9'),
-    R('grandsire', 'TT-FLD-02', 3.0, fx=[('SFX_CONCH_BHISHMA', 0.2)]),
+    R('armies', 'TT-FLD-01', 2.5, lb='16:9', note='The camera dives into the dust.'),
+    R('grandsire', 'TT-FLD-02', 2.0, fx=[('SFX_CONCH_BHISHMA', 0.3)], trans='wipe'),
+    R('the conch', 'TT-FLD-10', 1.5, note='Slow motion: the blast moves the dust.'),
     R('conches', 'TT-FLD-03', 1.5, fx=[('SFX_CONCH_PANCAJANYA', 0.1), ('SFX_CONCH_DEVADATTA', 0.4)]),
     R('bow slips', 'TT-FLD-04', 2.5, fx=[('SFX_HEARTBEAT', 0.0), ('SFX_BOW_DROP', 1.8)]),
     R('the answer', 'TT-FLD-06', 3.0),
-    R('light', 'TT-FLD-07', 4.0, [('L08', 0.3)], fx=[('SFX_RISER_LIGHT', 0.0)]),
-    R('thousand suns', 'TT-FLD-08', 3.5, [('L09', 0.2)], lb='16:9'),
-    R('he rises', 'TT-FLD-09', 2.5, fx=[('SFX_BOW_TWANG', 1.6)]),
+    R('light', 'TT-FLD-07', 3.5, [('L08', 0.3)], fx=[('SFX_RISER_LIGHT', 0.0)]),
+    R('thousand suns', 'TT-FLD-08', 3.5, [('L09', 0.2)], lb='16:9', trans='flash'),
+    R('he rises', 'TT-FLD-09', 2.0),
+    R('the draw', 'TT-FLD-11', 2.0, fx=[('SFX_BOW_DRAW', 0.0), ('SFX_BOW_TWANG', 1.7)], note='Release into the flare.'),
     # WAR montage (music and sound only)
+    R('arrow', 'TT-WAR-14', 1.5, fx=[('SFX_ARROW_WHISTLE', 0.0)], trans='flash', speed='1.0>2.2', lb='16:9', note='Arrow-cam; cut before anything is struck.'),
     R('volley', 'TT-WAR-12', 1.5, fx=[('SFX_VOLLEY', 0.0)], note='Day-0 V5 clip if it passes.'),
-    R('arrow storm', 'TT-WAR-02', 2.0, fx=[('SFX_ARROW_CLOUD', 0.0)]),
-    R('grandsire fights', 'TT-WAR-01', 1.5, fx=[('SFX_ARROWS_RAPID', 0.0)]),
-    R('elephants', 'TT-WAR-11', 2.0, fx=[('SFX_ELEPHANT_CHARGE', 0.0)]),
-    R('the wheel', 'TT-WAR-03', 2.5, lb='16:9'),
-    R('the boy', 'TT-WAR-04', 1.5, fx=[('SFX_CHARIOT_RUN', 0.0)]),
-    R('night battle', 'TT-WAR-05', 1.5, lb='16:9'),
+    R('arrow storm', 'TT-WAR-02', 1.5, fx=[('SFX_ARROW_CLOUD', 0.0)], trans='whip'),
+    R('grandsire fights', 'TT-WAR-01', 1.5, fx=[('SFX_ARROWS_RAPID', 0.0)], speed='1.2'),
+    R('elephants', 'TT-WAR-11', 2.0, fx=[('SFX_ELEPHANT_CHARGE', 0.0)], note='Slow motion.'),
+    R('the wheel', 'TT-WAR-03', 2.0, lb='16:9', trans='whip'),
+    R('wheel dash', 'TT-WAR-13', 1.0, fx=[('SFX_CHARIOT_RUN', 0.0)], speed='1.3', note='Wheel to wheel.'),
+    R('the boy', 'TT-WAR-04', 1.5, speed='1.0>1.6'),
+    R('night battle', 'TT-WAR-05', 1.5, lb='16:9', trans='whip'),
     R('the giant', 'TT-WAR-06', 2.0, fx=[('SFX_STONE_RAIN', 0.0)]),
-    R('Karna draws', 'TT-WAR-08', 2.0, fx=[('SFX_BOW_DRAW', 0.0)]),
-    R('Arjuna draws', 'TT-WAR-09', 2.0),
-    R('maces', 'TT-WAR-10', 1.0, fx=[('SFX_MACE_CLASH', 0.6)], note='Cut on the spark into total silence.'),
+    R('Karna draws', 'TT-WAR-08', 1.5, fx=[('SFX_BOW_DRAW', 0.0)]),
+    R('Arjuna draws', 'TT-WAR-09', 1.5),
+    R('maces', 'TT-WAR-10', 1.5, fx=[('SFX_MACE_CLASH', 0.6)], note='Slow-motion sparks; cut on the spark into total silence.'),
     # FINALE
-    R('ten', 'TT-NGT-05', 5.5, [('TL15', 0.3)]),
-    R('time', 'TT-NGT-06', 7.5, [('TL16', 0.3)]),
-    R('no hope', 'TT-NGT-04', 7.5, [('TL17', 0.3)], note='R3 broken, on screen.'),
+    R('ten', 'TT-NGT-05', 5.2, [('TL15', 0.3)]),
+    R('time', 'TT-NGT-06', 3.6, [('TL16', 0.3)], lcut=3.7, note='L-cut: "काल प्रजाओं का संहार करता है" runs on over the sunset.'),
+    R('sunset', 'TT-WAR-07', 3.7, note='The lone chariot against the blood-orange sun.'),
+    R('no hope', 'TT-NGT-04', 7.0, [('TL17', 0.3)], note='Hold. R3 broken, on screen.'),
     R('lamp out', 'TT-NGT-07', 2.5, fx=[('SFX_LAMP_OUT', 0.6)]),
     R('title', 'TITLE', 4.0, fx=[('SFX_TITLE_HITS', 0.0)], lb='16:9'),
     R('release', 'CARD-R', 2.0, lb='-'),
@@ -106,7 +127,6 @@ TRAILER_ALT = [
     ('TT-EXL-10 (+ TT-EXL-11)', 'Virata charge, music only, before the embassy (adds 3.5-6 s).'),
     ('TT-NGT-01 + TL20', 'Alternative prologue: the king pleads "मुझमें दोष मत ढूँढो" (replaces NGT-02).'),
     ('TT-EXL-13', 'Kunti before the chariot, under TL12 (1.1.120).'),
-    ('TT-WAR-07', 'Sunset chariot inside the montage.'),
     ('TL18 over TT-NGT-07 + ember plate', 'Narrator line before the title (adds about 4 s).'),
     ('TL13 / TL14', 'Lament lines for the Gita and the war if the owner wants more of the king.'),
 ]
@@ -208,8 +228,50 @@ CUTS = {
         R('the question', 'TT-HALL-06', 3.5, [('L04c', 0.3)]),
         R('title', 'TITLE', 2.5, fx=[('SFX_TITLE_HITS', 0.0)]),
     ]),
+    # Instagram reels (Craft v2): built with --vertical; *V shots are native 9:16 twins, the rest are 9:16 crops at vx
+    'TZ_RQ': ('Reel "प्रश्न" 30 s (9:16)', [
+        R('OPEN', 'BLACK', 0.3, fx=[('SFX_DICE_RATTLE', 0.0)], lb='-'),
+        R('the hand', 'TT-HALL-13V', 2.5, lb='-'),
+        R('dice', 'TT-HALL-01', 2.5, fx=[('SFX_DICE', 2.1)], lb='-'),
+        R('won', 'TT-HALL-05V', 2.0, [('L03', 0.3)], lb='-'),
+        R('the question', 'TT-HALL-06V', 3.6, [('L04', 0.4)], lcut=2.2, lb='-'),
+        R('the five', 'TT-HALL-11', 2.2, lb='-', vx=0.45),
+        R('yourself or me', 'TT-HALL-06V', 3.8, take='cont', lb='-'),
+        R('the vow', 'TT-HALL-08V', 7.4, [('L06', 0.3)], fx=[('SFX_CHEST_HIT', 6.6)], lb='-'),
+        R('title', 'TITLE', 3.7, fx=[('SFX_TITLE_HITS', 0.0)], lb='-'),
+        R('release', 'CARD-5', 2.0, lb='-'),
+    ]),
+    'TZ_RK': ('Reel "काल" 25 s (9:16)', [
+        R('OPEN', 'BLACK', 0.3, fx=[('SFX_HEARTBEAT', 0.0)], lb='-'),
+        R('bow slips', 'TT-FLD-04', 2.5, fx=[('SFX_BOW_DROP', 1.8)], lb='-', vx=0.55),
+        R('why fight', 'TT-FLD-05', 3.6, [('L07', 0.3)], lcut=3.4, lb='-', vx=0.45),
+        R('the answer', 'TT-FLD-06', 3.4, lb='-', vx=0.5),
+        R('light', 'TT-FLD-07V', 3.5, [('L08', 0.3)], fx=[('SFX_RISER_LIGHT', 0.0)], lb='-'),
+        R('thousand suns', 'TT-FLD-08', 3.5, [('L09', 0.2)], trans='flash', lb='-', vx=0.5),
+        R('the draw', 'TT-FLD-11V', 2.0, fx=[('SFX_BOW_DRAW', 0.0), ('SFX_BOW_TWANG', 1.7)], lb='-'),
+        R('arrow', 'TT-WAR-14V', 1.5, trans='flash', speed='1.0>2.2', lb='-'),
+        R('title', 'TITLE', 3.2, fx=[('SFX_TITLE_HITS', 0.0)], lb='-'),
+        R('release', 'CARD-5', 1.5, lb='-'),
+    ]),
+    'TR_RW': ('Reel "युद्ध" 20 s (9:16)', [
+        R('the conch', 'TT-FLD-10V', 1.6, fx=[('SFX_CONCH_BHISHMA', 0.0)], lb='-'),
+        R('conches', 'TT-FLD-03', 1.5, fx=[('SFX_CONCH_PANCAJANYA', 0.1)], lb='-', vx=0.5),
+        R('the draw', 'TT-FLD-11V', 2.0, fx=[('SFX_BOW_DRAW', 0.0), ('SFX_BOW_TWANG', 1.7)], lb='-'),
+        R('arrow', 'TT-WAR-14V', 1.5, fx=[('SFX_ARROW_WHISTLE', 0.0)], trans='flash', speed='1.0>2.2', lb='-'),
+        R('volley', 'TT-WAR-12', 1.5, fx=[('SFX_VOLLEY', 0.0)], lb='-', vx=0.5),
+        R('elephants', 'TT-WAR-11', 1.6, fx=[('SFX_ELEPHANT_CHARGE', 0.0)], trans='whip', lb='-', vx=0.5),
+        R('wheel dash', 'TT-WAR-13', 1.0, fx=[('SFX_CHARIOT_RUN', 0.0)], speed='1.3', lb='-', vx=0.6),
+        R('the giant', 'TT-WAR-06', 1.5, fx=[('SFX_STONE_RAIN', 0.0)], trans='whip', lb='-', vx=0.5),
+        R('Karna draws', 'TT-WAR-08', 1.3, lb='-', vx=0.55),
+        R('Arjuna draws', 'TT-WAR-09', 1.3, lb='-', vx=0.45),
+        R('maces', 'TT-WAR-10', 1.4, fx=[('SFX_MACE_CLASH', 0.6)], lb='-', vx=0.5),
+        R('title', 'TITLE', 2.8, fx=[('SFX_TITLE_HITS', 0.0)], lb='-'),
+        R('release', 'CARD-R', 1.0, lb='-'),
+    ]),
 }
-CUT_TARGET = {'TZ_60': 60, 'TZ_30': 30, 'TZ_15': 15, 'TZ_V45': 45, 'TR_60': 60, 'TR_30': 30, 'TR_15': 15, 'TR_06': 6}
+CUT_TARGET = {'TZ_60': 60, 'TZ_30': 30, 'TZ_15': 15, 'TZ_V45': 45, 'TR_60': 60, 'TR_30': 30, 'TR_15': 15, 'TR_06': 6,
+              'TZ_RQ': 30, 'TZ_RK': 25, 'TR_RW': 20}
+VERTICAL_CUTS = ('TZ_V45', 'TZ_RQ', 'TZ_RK', 'TR_RW')
 
 # ---------------- SOUND (ElevenLabs sound generation; reuse = file already made on 30 Nov, in the owner's SFX zip) ----------------
 SFX_TAIL = 'High-end cinema sound design, clean, wide stereo, no music, no voices.'
@@ -233,6 +295,7 @@ snd('AMB_BATTLE_DAY', 'AMB', 'Ancient battlefield bed: distant clashing metal, f
 snd('AMB_BATTLE_NIGHT', 'AMB', 'Night battle bed: crackling torches, distant clashing metal, elephants far away, wind', 20, 'SFX_TORCH + new', True, '-28', 'SQ_WAR')
 snd('AMB_PLAIN_DUSK', 'AMB', 'Evening wind over a wide plain with distant hooves', 20, 'NEW', True, '-30', 'SQ_WAR (ALT)')
 snd('SFX_DICE', 'SFX', 'Two small hard wooden nuts used as dice striking a polished hardwood board, one bounce and a short roll to rest, close and crisp, in a large stone hall with a long reverb tail', 3, 'SFX_DICE_CLACK / SFX_TRL_DICE_SLOW', seqs='SQ_HALL')
+snd('SFX_DICE_RATTLE', 'SFX', 'Two small hard wooden nut dice rattled slowly in a closed hand, close and intimate, then released with a soft whoosh', 2, seqs='SQ_HALL')
 snd('SFX_DICE_SWEEP', 'SFX', 'Long fingers sweeping two small wooden dice across polished wood: a soft dry slide and a click', 2, 'SFX_DICE_RATTLE (check)', seqs='SQ_HALL')
 snd('SFX_DICE_CLICK', 'SFX', 'Two small wooden dice clicking together in a palm, intimate and close', 1.5, 'SFX_DICE_RATTLE (check)', seqs='SQ_HALL')
 snd('SFX_CHEST_HIT', 'SFX', "A huge man's fist striking his own broad chest: a deep heavy thump with a short boom in a stone hall", 1.5, seqs='SQ_HALL')
@@ -271,34 +334,35 @@ snd('WALLA_LAUGH', 'WALLA', 'Two deep male voices laughing loudly and mockingly 
 SND.append(dict(id='W01', type='WALLA', prompt='TTS chorus (see lines.csv W01): three or four elder voices say "धिक्… धिक्…" softly and overlapping; pan them apart; -30 LUFS.',
                 sec=2.5, loop='no', reuse='NEW (TTS)', level_lufs='-30', seqs='SQ_HALL', notes='CE 2.58.38 dhig dhig.'))
 
-# ---------------- MUSIC (Flow Music; owner generates; instrumental only) ----------------
+# ---------------- MUSIC (our own AI music: Flow Music first, ElevenLabs Music by hand as the option; instrumental only) ----------------
+# The reference reels taught craft only; no music, sample or track of any other creator is ever used.
 MUS_TAIL = 'instrumental, no vocals, no lyrics'
 MUS = []
 def cue(id_, edit, a_item, a_off, b_item, b_off, prompt, note=''):
     MUS.append(dict(id=id_, edit=edit, in_item=a_item, in_off=a_off, out_item=b_item, out_off=b_off, prompt=prompt, notes=note))
-cue('TZ-M1', 'TEASER', 'dice', 0.0, 'won', 2.0,
-    'Dark, tense Indian cinematic underscore: a low tanpura drone, one deep frame drum beating like a slow heartbeat, sparse plucked rudra veena notes and a creeping low string ostinato that tightens and climbs over 15 seconds, then stops dead; 15 seconds; ' + MUS_TAIL, 'Hard stop on "जितम्!". Then 10 s of silence under Draupadi.')
+cue('TZ-M1', 'TEASER', 'the hand', 0.0, 'won', 2.0,
+    'Dark, tense Indian cinematic underscore: a low tanpura drone, one deep frame drum beating like a slow heartbeat, sparse plucked rudra veena notes and a creeping low string ostinato that tightens and climbs over 17 seconds, then stops dead; 17 seconds; ' + MUS_TAIL, 'Hard stop on "जितम्!". Then 10 s of silence under Draupadi.')
 cue('TZ-M2', 'TEASER', 'no answer', 0.0, 'card 2', 1.5,
     'Grave, aching Indian cinematic cue: a solo sarangi lament over a low drone for 8 seconds, then deep dhol and nagara drums enter and build in power for 10 seconds into one massive hit; 19 seconds; ' + MUS_TAIL)
 cue('TZ-M3', 'TEASER', 'armies', 0.0, 'title', 4.0,
-    'Epic Indian war anthem: thunderous dhol, nagara and pakhawaj, low brass and a driving string ostinato rising for 9 seconds; a sudden drop to a single drone for 11 seconds; then a vast swell of strings, brass and shimmering cymbals rising to a blinding peak for 11 seconds; ending on five huge separate drum hits with a long tail; 37 seconds; ' + MUS_TAIL,
-    'Drop on "bow slips"; peak on "thousand suns"; the five hits may be the SFX_TITLE_HITS layer instead.')
+    'Epic Indian war anthem: thunderous dhol, nagara and pakhawaj, low brass and a driving string ostinato rising for 9 seconds; a sudden drop to a single drone for 10 seconds; then a vast swell of strings, brass and shimmering cymbals rising to a blinding peak for 12 seconds; ending on five huge separate drum hits with a long tail; 36 seconds; ' + MUS_TAIL,
+    'Drop on "bow slips"; the swell peaks on the release flash (arrow); the five hits may be the SFX_TITLE_HITS layer instead.')
 cue('TZ-M4', 'TEASER', 'release', 0.0, 'stinger', 7.0,
     'A single low tanpura drone with a faint high bowed shimmer, still and ominous, fading to nothing; 10 seconds; ' + MUS_TAIL)
 cue('TR-M1', 'TRAILER', 'OPEN', 0.0, 'his eyes', 3.0,
     'Hushed dark Indian underscore: a low tanpura drone, a faint bansuri breath and a deep soft frame-drum pulse; 8 seconds; ' + MUS_TAIL)
-cue('TR-M2', 'TRAILER', 'arena', 0.0, 'the empress', 5.5,
-    'Bright, rising Indian heroic cue: a sitar arpeggio and a soaring bansuri melody over warm strings and tabla, building to a joyful peak at 9 seconds, then settling into a soft wistful sarangi line with strings for the last 9 seconds; 18 seconds; ' + MUS_TAIL, 'Peak on the target strike.')
+cue('TR-M2', 'TRAILER', 'arena', 0.0, 'the hall', 1.0,
+    'Bright, rising Indian heroic cue: a sitar arpeggio and a soaring bansuri melody over warm strings and tabla, building to a joyful peak at 7 seconds, then settling into a soft wistful sarangi line with strings for the last 8 seconds; 15 seconds; ' + MUS_TAIL, 'Peak on the target strike.')
 cue('TR-M3', 'TRAILER', 'the hall', 0.0, 'won', 2.0,
-    'Tense percussive Indian cue: a deep low drone with one slow frame-drum heartbeat for 2 seconds, then tabla and pakhawaj ticking like rolling dice over tightening strings, stopping dead at 8 seconds; 8 seconds; ' + MUS_TAIL, 'Hard stop on "जितम्!".')
-cue('TR-M4', 'TRAILER', 'laughter', 0.0, 'her eyes', 5.0,
+    'Tense percussive Indian cue: a deep low drone with one slow frame-drum heartbeat for 3 seconds, then tabla and pakhawaj ticking like rolling dice over tightening strings, stopping dead at 10 seconds; 10 seconds; ' + MUS_TAIL, 'Hard stop on "जितम्!".')
+cue('TR-M4', 'TRAILER', 'laughter', 0.0, 'her eyes', 4.5,
     'Anguished Indian cue: a low drone, then a crying shehnai over slow heavy dhol for 10 seconds, falling into a lonely sarangi lament for 11 seconds; 21 seconds; ' + MUS_TAIL, 'Under the vow, the exile and R2.')
-cue('TR-M5', 'TRAILER', 'the boar', 0.0, 'the embassy', 7.5,
+cue('TR-M5', 'TRAILER', 'the boar', 0.0, 'the embassy', 7.2,
     'Mystical Indian cue: rudra veena and santoor shimmer over a deep drone, a slow rising pulse, a sudden hush at 8 seconds for a riddle, then a vast luminous swell of strings and low brass for the last 9 seconds; 20 seconds; ' + MUS_TAIL)
 cue('TR-M6', 'TRAILER', 'card A', 0.0, 'maces', 0.6,
-    'Epic Indian war cue: a huge hit, then thunderous dhol, nagara and pakhawaj with low brass rising for 8 seconds; a drop to a single heartbeat drone for 6 seconds; a blinding swell of strings and brass for 7 seconds; then a relentless driving battle rhythm with brass stabs and string runs for 21 seconds that stops dead; 43 seconds; ' + MUS_TAIL, 'Stops dead on the mace spark.')
+    'Epic Indian war cue: a huge hit, then thunderous dhol, nagara and pakhawaj with low brass rising for 9 seconds; a drop to a single heartbeat drone for 6 seconds; a blinding swell of strings and brass for 11 seconds; then a relentless driving battle rhythm with brass stabs and string runs for 20 seconds that stops dead; 46 seconds; ' + MUS_TAIL, 'Stops dead on the mace spark.')
 cue('TR-M7', 'TRAILER', 'ten', 0.5, 'release', 2.0,
-    'Elegy: a solo sarangi lament over a tanpura drone for 20 seconds, the lament breaking, then silence, then five huge drum hits and a long dark tail; 29 seconds; ' + MUS_TAIL, 'Silence under the stinger; one conch on black ends it.')
+    'Elegy: a solo sarangi lament over a tanpura drone for 20 seconds, the lament breaking, then silence, then five huge drum hits and a long dark tail; 28 seconds; ' + MUS_TAIL, 'Silence under the stinger; one conch on black ends it.')
 
 # ---------------- VOICES (library names only; no voice_id anywhere) ----------------
 VOX = [
@@ -408,6 +472,13 @@ DAY0 = [
     ('K3', 'Flow Omni 1.2', 'W4', 'TT-NGT-05', 'Camera craft: lateral drift past a soft foreground flame (parallax) while he speaks', 'Parallax reads; the face and lips stay stable', 'Keep MV_DRIFT', 'Creep-in instead', 'drift rule'),
     ('K4', 'Flow Omni 1.2', 'W1', 'TT-HALL-09', 'Camera craft: Dutch angle held for the whole clip', 'The tilt stays about ten degrees and does not level out', 'Keep AN_DUTCH', 'Tilt in the edit (rotate 8 degrees and crop) instead', 'dutch rule'),
     ('C10v', 'Vids', 'W3', 'TT-RISE-03', 'Same as C10 on Vids', 'As C10', 'Pick the better platform', '-', 'spectacle route'),
+    # Craft v2 (5 Dec night): hidden joins, native slow motion, arrow-cam and native 9:16 (Flow Omni 1.2 credits, one take each)
+    ('K5', 'Flow Omni 1.2', 'W3', 'TT-WAR-14', 'Arrow-cam: a POV riding behind one arrow low over the plain', 'One arrow, the feathers stay the same, no morphing, no modern look; nothing is struck', 'Keep WAR-14 in the trailer, the teaser and the war reel', 'Drop WAR-14: the draw flashes straight into the title (teaser) or the volley (trailer)', 'arrow-cam route'),
+    ('K6', 'Flow Omni 1.2', 'W2', 'TT-FLD-11', 'Slow-motion ECU: the string drawn and released, ending in a white flare', 'One string, one arrow, five fingers; true slow motion; the flare covers the frame in the last second', 'Keep the flash joins', 'Use FLD-09 alone; the edit makes the white frames', 'flash joins'),
+    ('K7', 'Flow Omni 1.2', 'W2', 'TT-FLD-01', 'Join out: the aerial dives into dust that fills the frame in the last second', 'The dust covers the whole frame for at least 6 frames', 'Keep the dust wipes (FLD-01, EXL-01)', 'Hard cut; take the dust ending out of the prompt', 'element-wipe rule'),
+    ('K8', 'Flow Omni 1.2', 'W1', 'TT-HALL-09', 'Join out: a courtier crosses close to the lens (body wipe) in the last second', 'The body covers the whole frame for at least 6 frames; the three faces before it stay right', 'Keep the body and pillar wipes (HALL-09, HALL-04)', 'Hard cut; take the crossing out of the prompt', 'body-wipe rule'),
+    ('K9', 'Flow Omni 1.2', 'W1', 'TT-HALL-06V', 'Native 9:16: the hero ON shot composed for a tall frame', 'Face, garment and all 15 words hold to the end in 9:16', 'Make the 9:16 twins for the reels', 'Reels use 9:16 crops of the 16:9 masters only (no twins)', 'reel route'),
+    ('K10', 'Flow Omni 1.2', 'W1', 'TT-HALL-13', 'Slow-motion hand: the fingers open and two dice fly at the lens', 'Five fingers, three rings, exactly two dice; true slow motion', 'Keep the hand as the first picture of the teaser', 'Open on HALL-01 as in v1', 'slow-motion hands'),
 ]
 
 GRADES = {

@@ -76,3 +76,13 @@
 * Agents phase-wise: Phase 1 mein zero; ek saath max 2; aapas mein baat nahi; har agent file mein `model:` aur `effort:`.
 * Laptop layout: owner ke Mahabharat folder mein alag `HT1\` (sparse git clone); prologue ko haath nahi; laptop se commit/push nahi.
 * Brain ke faisle B16–B19: `BRAIN_SEED/DECISIONS.md`. Batch list dobara: `python3 kathadeep_bridge/MB/_gen/make_phase1.py`.
+
+## Craft v2 (5 Dec, raat) — upar ke faisle nahi badle
+* Owner ka OK: reference reels se sirf craft seekhna (pacing, peaks, joins); unka music, shots ya look kabhi nahi.
+* Joins: cut, flash, whip, wipe, dissolve; black dip kabhi nahi. 6 shots ke end mein "hidden join" (dhool, khamba, aadmi, flare).
+* Slow motion sirf peaks par (10 shots + unke twins), dialogue mein kabhi nahi; edit mein speed 0.87–3.0x.
+* Naye inserts: Shakuni ka haath (HALL-13), Bhishma ka shankh (FLD-10), Gandiva ki pratyancha (FLD-11), arrow-cam (WAR-14). Naye reference pictures nahi chahiye.
+* Teaser v2 90.0 s, trailer v2 2:49.3. Instagram: dono 90° ghuma kar full screen (`build_edit.py --rotate`), aur 3 reels (30, 25, 20 s) 8 native 9:16 twins se (~120 Vids s).
+* Music hamara apna AI music: pehle Flow Music, option ElevenLabs Music (haath se). Kisi aur creator ka music kabhi nahi.
+* Day-0 mein K5–K10 (44 s, Flow). Phase 1 ke 134 prompts aur 20 batches wahi hain (pinned): laptop chalta rahe.
+* Brain ke faisle B20–B26: `BRAIN_SEED/DECISIONS.md`. Baaki: owner ka G1 OK (phone page).

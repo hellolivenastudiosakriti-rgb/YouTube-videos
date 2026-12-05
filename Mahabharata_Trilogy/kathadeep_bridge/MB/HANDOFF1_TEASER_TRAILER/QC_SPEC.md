@@ -1,5 +1,5 @@
 # QC_SPEC: acceptance of frames, clips, voices and builds
-id: HT1-QC · version: 1.0 · date: 2026-12-05 · status: READY
+id: HT1-QC · version: 1.1 · date: 2026-12-05 · status: READY
 
 Principle: machines check everything, eyes check what machines flag plus every hero shot's last third, and nobody checks their own work (MB1 §7B). QC_INSPECTOR runs the tools and flags; RED_TEAM judges taste, canon and faith; the owner approves at the gates.
 
@@ -23,7 +23,7 @@ Every FLAG, plus every HERO take before it is chosen. The per-shot checks are in
 - ID identity matches the plates in every third; BODY no morphing or extra limbs; LAST the last third as clean as the first;
 - MATCH light, place, costume, screen direction against `continuity.csv` and the neighbours; TEXT no letters or modern objects;
 - ON shots: LIPS match the STS voice (no slip over 2 frames), SILENT everyone else keeps lips closed;
-- slow-motion shots: FREEZE it moves, it does not freeze;
+- slow-motion shots (`SP_SLOWMO`): FREEZE it moves, it does not freeze; join-out shots: FILL the dust, pillar, body or flare really covers the frame in the last second;
 - S1…Sn: the shot's own checks (counts, banners, marks) from `shots.csv` `qc`.
 A take that fails any is retaken (at most the planned takes + 1), then the shot's fallback is used (risk column) and RED_TEAM is told.
 
@@ -39,9 +39,9 @@ Best identity first, then performance, then motion. Write the choice in `<media>
 | Music cue | instrumental, no vocals; length covers its span (`EDIT_*/music.csv`); hard stops land on the frame |
 
 ## 6. Builds (S10)
-`python tools/qc_clip.py TEASER_final.mp4 --build TEASER` then the 13 checks in `EDIT_TEASER/qc.csv` (same for the trailer):
-RUN runtime ±0.04 s · LUFS -14 ±0.5, true peak ≤ -1 dBTP · VOICE every line clear over music · BLACK only at the open and after the last frame · FREEZE none except title holds · WORDS STT of the mix equals the lines · CARDS spelling and Devanagari shaping · HITS title letters on the five hits · DIR screen direction · DISC present and verbatim · SUBS in sync, Sanskrit with meaning · CANON sign-off · FAITH RED_TEAM pass.
-Cut-downs: the same checks against `CUTDOWNS/cutdowns.csv`; vertical masters also: faces inside the 9:16 crop (fix `v_crop_x`), subtitles clear of the platform buttons.
+`python tools/qc_clip.py TEASER_final.mp4 --build TEASER` then the 14 checks in `EDIT_TEASER/qc.csv` (same for the trailer):
+RUN runtime ±0.04 s · LUFS -14 ±0.5, true peak ≤ -1 dBTP · VOICE every line clear over music · BLACK only at the open and after the last frame · JOIN every flash, whip, wipe and dissolve where the plan puts it, never a black frame between shots · FREEZE none except title holds · WORDS STT of the mix equals the lines · CARDS spelling and Devanagari shaping · HITS title letters on the five hits · DIR screen direction · DISC present and verbatim · SUBS in sync, Sanskrit with meaning · CANON sign-off · FAITH RED_TEAM pass.
+Cut-downs: the same checks against `CUTDOWNS/cutdowns.csv`; vertical masters also: faces inside the 9:16 crop (fix `v_crop_x`), subtitles clear of the platform buttons. Reels: every twin matches its 16:9 source (face, costume, light, action). Rotated masters (`--rotate`) are turned 90° clockwise like the reference reels: upright when the phone is turned a quarter to the left; check the title.
 
 ## 7. Owner review (S11)
 A phone page per build: the video, the timecoded screenplay, and the list of FLAGs that were fixed. The owner answers with row items or shot ids ("the vow: longer pause"). Changes go back through the same checks.

@@ -79,6 +79,7 @@ TT-WAR-10,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in 
 TT-WAR-10,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
 TT-WAR-10,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
 TT-WAR-10,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-WAR-10,FREEZE,"slow motion is motion, not a freeze",no frozen frames > 0.3 s
 TT-WAR-10,S1,two maces,true in the chosen take
 TT-WAR-10,S2,sparks on impact,true in the chosen take
 TT-WAR-10,S3,no faces,true in the chosen take
@@ -105,3 +106,23 @@ TT-WAR-13,MATCH,"light, place, costume and screen direction match continuity.csv
 TT-WAR-13,TEXT,"no letters, logos or modern objects anywhere",none visible
 TT-WAR-13,S1,"one wheel, spokes stable",true in the chosen take
 TT-WAR-13,S2,moves right,true in the chosen take
+TT-WAR-14,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-WAR-14,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-WAR-14,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-WAR-14,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-WAR-14,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-WAR-14,FREEZE,"slow motion is motion, not a freeze",no frozen frames > 0.3 s
+TT-WAR-14,S1,one arrow,true in the chosen take
+TT-WAR-14,S2,feathers stay the same,true in the chosen take
+TT-WAR-14,S3,no modern look,true in the chosen take
+TT-WAR-14,S4,it never strikes a person,true in the chosen take
+TT-WAR-14V,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-WAR-14V,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-WAR-14V,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-WAR-14V,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-WAR-14V,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-WAR-14V,FREEZE,"slow motion is motion, not a freeze",no frozen frames > 0.3 s
+TT-WAR-14V,S1,one arrow,true in the chosen take
+TT-WAR-14V,S2,feathers stay the same,true in the chosen take
+TT-WAR-14V,S3,no modern look,true in the chosen take
+TT-WAR-14V,S4,it never strikes a person,true in the chosen take

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """build_edit.py: build an animatic, draft or final of any Handoff-1 edit straight from the kit's CSV files.
-id: HT1-TOOL-BUILD · version: 1.0 · date: 2026-12-05 · status: READY
+id: HT1-TOOL-BUILD · version: 1.2 · date: 2026-12-05 · status: READY
 
 Needs Python 3.9+, ffmpeg and ffprobe on PATH, and Chrome or Edge (Devanagari cards are typeset by headless Chrome).
 No network, no keys. It only reads the kit and the media folder and writes the output file and a report.
@@ -9,8 +9,14 @@ No network, no keys. It only reads the kit and the media folder and writes the o
   python build_edit.py TRAILER --mode draft
   python build_edit.py TZ_V45  --vertical --subs hi --mode final
   python build_edit.py TR_06   --selftest            (synthetic media: proves ffmpeg + Chrome work; 1-3 min)
+  python build_edit.py TEASER  --mode final --rotate  (also writes the master turned 90° clockwise: Instagram full screen)
+  python build_edit.py TZ_RQ   --mode draft           (reels are 9:16 by themselves; *V shots are native 9:16 twins)
 
-Edits: TEASER TRAILER TZ_60 TZ_30 TZ_15 TZ_V45 TR_60 TR_30 TR_15 TR_06
+Edits: TEASER TRAILER TZ_60 TZ_30 TZ_15 TZ_V45 TR_60 TR_30 TR_15 TR_06 and the reels TZ_RQ TZ_RK TR_RW
+Craft v2 columns: transition = the join INTO a row: cut | flash (white frames) | whip (horizontal blur, 4 frames each side)
+       | wipe (0.33 s blend; the clip before ends filled with dust, a pillar or a body) | dissolve (0.6 s blend, MB2);
+       speed 1.3 or a ramp 1.0>2.2 (frames are dropped, never invented); take=cont continues the take after a cutaway;
+       lcut = seconds the ON voice runs on under the next rows; over = a card typeset over the picture.
 Modes: animatic = frames (stills) where clips are missing, else slates; Hindi subtitles burned in (S6 gate; never published)
        draft    = clips where present, slates elsewhere; temp native clip audio for ON rows without an STS file
        final    = every clip, voice, sound and cue must exist, otherwise it stops and lists what is missing
@@ -27,7 +33,10 @@ from pathlib import Path
 
 FPS = 24
 LEVELS = {'voice': -17.0, 'amb': -30.0, 'music': -25.0, 'walla': -30.0}
-EDITS = ['TEASER', 'TRAILER', 'TZ_60', 'TZ_30', 'TZ_15', 'TZ_V45', 'TR_60', 'TR_30', 'TR_15', 'TR_06']
+EDITS = ['TEASER', 'TRAILER', 'TZ_60', 'TZ_30', 'TZ_15', 'TZ_V45', 'TR_60', 'TR_30', 'TR_15', 'TR_06', 'TZ_RQ', 'TZ_RK', 'TR_RW']
+JOIN_FRAMES = {'wipe': 8, 'dissolve': 14}   # blends: half of the frames come from each side (handles)
+FLASH_IN, FLASH_OUT = 6, 2                   # frames from white after a flash join / to white before it
+WHIP = [110, 60, 30, 12]                     # horizontal blur in px (at 1920 wide) on the 4 frames nearest a whip join
 AUDIO_EXT = ('.wav', '.mp3', '.m4a', '.flac')
 TITLE_AKSHARAS = ['म', 'हा', 'भा', 'र', 'त']
 WARN = []
@@ -50,6 +59,26 @@ def tc(x):
         m, s = x.split(':')
         return int(m) * 60 + float(s)
     return float(x)
+
+
+def parse_speed(v):
+    v = str(v or '1').strip()
+    a, b = v.split('>', 1) if '>' in v else (v, v)
+    return float(a), float(b)
+
+
+def num(v, d=0.0):
+    try:
+        return float(v)
+    except (TypeError, ValueError):
+        return d
+
+
+def row(r, kind, vx):
+    s0, s1 = parse_speed(r.get('speed'))
+    return dict(item=r['item'], src=r['src'], kind=kind, start=tc(r['start']), dur=float(r['dur']), s0=s0, s1=s1,
+                trans=(r.get('transition') or 'cut'), take=(r.get('take') or 'new'), lcut=num(r.get('lcut')), over=(r.get('over') or '-'),
+                rule=r.get('cut_rule') or '', lb=r['letterbox'], lines=events(r['lines']), fx=events(r['fx']), vx=vx)
 
 
 def events(cell):
@@ -138,7 +167,10 @@ class Typesetter:
         cmd = [self.chrome, '--headless=new', '--disable-gpu', '--no-sandbox', '--hide-scrollbars', '--no-first-run', '--mute-audio',
                '--force-device-scale-factor=1', '--window-size=%d,%d' % (self.w, self.h), '--default-background-color=00000000',
                '--virtual-time-budget=6000', '--user-data-dir=%s' % self.prof, '--screenshot=%s' % out, src.resolve().as_uri()]
-        subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=120)
+        env = dict(os.environ)
+        if os.name != 'nt' and len(env.get('TMPDIR', '')) > 60:
+            env['TMPDIR'] = '/tmp'   # Linux: Chrome's socket path must stay under 108 characters
+        subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=120, env=env)
         if not out.exists():
             raise SystemExit('Chrome did not write %s; try --chrome with another browser path.' % out)
         return out
@@ -182,6 +214,11 @@ class Typesetter:
             return [self.png(page('<div class="t">%s</div>' % lines, css, self.w, self.h, '#000'))]
         return [self.png(page('<div class="t">%s</div>%s' % (lines, extra), css, self.w, self.h))]
 
+    def over(self, text, vertical):
+        css = ('.c{justify-content:flex-end;padding-bottom:%dpx;box-sizing:border-box}.o{font:400 %dpx "Tiro Devanagari Hindi","Noto Serif Devanagari","Nirmala UI",serif;'
+               'color:#EBC57A;letter-spacing:4px;text-shadow:0 0 4px #000,0 2px 10px rgba(0,0,0,.9)}') % ((560, 54) if vertical else (190, 46))
+        return self.png(page('<div class="o">%s</div>' % text.replace('\n', '<br>'), css, self.w, self.h))
+
     def slate(self, r, line_text, why):
         css = ('.k{font:600 64px "Noto Sans","Segoe UI",sans-serif;color:#e8e8e8}.i{font:400 34px "Noto Sans",sans-serif;color:#9aa;margin-top:10px}'
                '.l{font:400 40px "Noto Sans Devanagari","Nirmala UI",sans-serif;color:#f5d48a;margin-top:36px;width:80%}'
@@ -216,8 +253,7 @@ class Kit:
     def plan(self, edit):
         if edit in ('TEASER', 'TRAILER'):
             rows = read_csv(self.root / ('EDIT_%s' % edit) / 'edit_plan.csv')
-            plan = [dict(item=r['item'], src=r['src'], kind=r['kind'], start=tc(r['start']), dur=float(r['dur']), speed=float(r['speed'] or 1),
-                         trans=r['transition'], lb=r['letterbox'], lines=events(r['lines']), fx=events(r['fx']), vx=0.5) for r in rows]
+            plan = [row(r, r['kind'], 0.5) for r in rows]
             cues = []
             for c in read_csv(self.root / ('EDIT_%s' % edit) / 'music.csv'):
                 hard = bool(re.search(r'hard stop|stops dead', c['notes'], re.I))
@@ -229,10 +265,14 @@ class Kit:
         plan = []
         for r in rows:
             kind = 'shot' if r['src'] in self.shots else ('black' if r['src'] == 'BLACK' else 'card')
-            plan.append(dict(item=r['item'], src=r['src'], kind=kind, start=tc(r['start']), dur=float(r['dur']), speed=1.0, trans='cut',
-                             lb=r['letterbox'], lines=events(r['lines']), fx=events(r['fx']), vx=float(r.get('v_crop_x') or 0.5)))
+            plan.append(row(r, kind, float(r.get('v_crop_x') or 0.5)))
         main_plan, main_cues = self.plan('TEASER' if edit.startswith('TZ') else 'TRAILER')
         return plan, conform(plan, main_plan, main_cues)
+
+    def vertical(self, edit):
+        if edit in ('TEASER', 'TRAILER'):
+            return False
+        return any((r.get('vertical') or '').lower() == 'yes' for r in read_csv(self.root / 'CUTDOWNS' / 'cutdowns.csv') if r['cut'] == edit)
 
 
 def conform(plan, main_plan, main_cues):
@@ -395,8 +435,8 @@ class Builder:
             cid = 'DISC' if runtime >= 44.5 else ('DISC-S' if runtime >= 14.5 else None)
             if cid is None:
                 return
-            has = [dict(item='disclaimer', src=cid, kind='card', start=runtime, dur=5.0 if cid == 'DISC' else 2.0, speed=1.0, trans='cut',
-                        lb='-', lines=[], fx=[], vx=0.5)]
+            has = [dict(item='disclaimer', src=cid, kind='card', start=runtime, dur=5.0 if cid == 'DISC' else 2.0, s0=1.0, s1=1.0, trans='cut',
+                        take='new', lcut=0.0, over='-', rule='', lb='-', lines=[], fx=[], vx=0.5)]
             self.plan.append(has[0])
         if mode == 'first':
             d = has[0]
@@ -445,25 +485,72 @@ class Builder:
     def enc(self, n):
         return ['-an', '-c:v', 'libx264', '-preset', self.a.preset, '-crf', '18', '-pix_fmt', 'yuv420p', '-r', str(FPS), '-frames:v', str(n)]
 
-    def seg_still(self, img, dur, out, vx=0.5, lb='-', look=()):
-        n = int(round(dur * FPS))
+    def seg_still(self, img, dur, out, vx=0.5, lb='-', look=(), n=None):
+        n = n or int(round(dur * FPS))
         vf = ','.join(self.vf_base(vx, lb, look) + ['format=yuv420p'])
         run(['ffmpeg', '-y', '-v', 'error', '-loop', '1', '-framerate', str(FPS), '-i', str(img), '-vf', vf] + self.enc(n) + [str(out)])
 
-    def seg_clip(self, clip, in_s, r, out):
-        n = int(round(r['dur'] * FPS))
-        src_len = r['dur'] * r['speed']
+    def seg_clip(self, clip, in_s, r, out, head=0, tail=0):
+        """Row r from in_s, plus head/tail handle frames for blends. Speed: constant (setpts) or a linear ramp s0 -> s1 over the row;
+        fps=24 then drops frames (never invents them)."""
+        n = r.get('nf') or int(round(r['dur'] * FPS))
+        n += head + tail
+        s0, s1, D = r['s0'], r['s1'], r['dur']
+        h_src = head / FPS * s0
+        start = in_s - h_src
+        if start < 0:
+            WARN.append('%s: %.2f s of head handle missing (in %.2f); the blend starts early' % (r['src'], -start, in_s))
+            start = 0.0
+        need = in_s + D * (s0 + s1) / 2 + tail / FPS * s1
         have = probe_dur(clip)
-        if in_s + src_len > have - 0.04:
-            WARN.append('%s: needs %.2f-%.2f s but the clip has %.2f s (end padded)' % (r['src'], in_s, in_s + src_len, have))
+        if need > have - 0.04:
+            WARN.append('%s: needs %.2f-%.2f s but the clip has %.2f s (end padded)' % (r['src'], in_s, need, have))
         f = []
-        if abs(r['speed'] - 1.0) > 1e-3:
-            f.append('setpts=PTS/%s' % r['speed'])
+        if abs(s1 - s0) > 1e-6:
+            k = (s1 - s0) / (2 * D)
+            U = '(T-%.4f)' % (in_s - start)
+            f.append("setpts='(if(lt(%s,0),%s/%.4f,(-%.4f+sqrt(%.6f+%.6f*%s))/%.6f)+%.4f)/TB'" % (U, U, s0, s0, s0 * s0, 4 * k, U, 2 * k, (in_s - start) / s0))
+        elif abs(s0 - 1.0) > 1e-3:
+            f.append('setpts=PTS/%s' % s0)
         f += self.vf_base(r['vx'], r['lb'], self.look(r['src'])) + ['tpad=stop_mode=clone:stop_duration=1', 'format=yuv420p']
-        run(['ffmpeg', '-y', '-v', 'error', '-ss', '%.3f' % in_s, '-i', str(clip), '-vf', ','.join(f)] + self.enc(n) + [str(out)])
+        run(['ffmpeg', '-y', '-v', 'error', '-ss', '%.3f' % start, '-i', str(clip), '-vf', ','.join(f)] + self.enc(n) + [str(out)])
+
+    def join_fx(self, i, frames):
+        """Filters for the joins that live inside one piece: flash (white frames) and whip (blur), at its start and its end."""
+        P, f = self.plan, []
+        tin = P[i].get('trans', 'cut') if i > 0 else 'cut'
+        tout = P[i + 1].get('trans', 'cut') if i + 1 < len(P) else 'cut'
+        sc = self.W / 1920.0
+        if tin == 'flash':
+            f.append('fade=t=in:start_frame=0:nb_frames=%d:color=white' % min(FLASH_IN, frames))
+        if tout == 'flash':
+            f.append('fade=t=out:start_frame=%d:nb_frames=%d:color=white' % (max(0, frames - FLASH_OUT), FLASH_OUT))
+        if tin == 'whip':
+            f += ["avgblur=sizeX=%d:sizeY=1:enable='eq(n,%d)'" % (max(1, int(px * sc)), k) for k, px in enumerate(WHIP)]
+        if tout == 'whip':
+            f += ["avgblur=sizeX=%d:sizeY=1:enable='eq(n,%d)'" % (max(1, int(px * sc)), frames - len(WHIP) + k) for k, px in enumerate(reversed(WHIP))]
+        return f
+
+    def cut_piece(self, seg, first, frames, fx, over, out):
+        trim = 'trim=start_frame=%d:end_frame=%d,setpts=PTS-STARTPTS' % (first, first + frames)
+        if over and over != '-':
+            c = self.kit.cards.get(over, {})
+            png = self.type.over(c.get('text', over), self.a.vertical)
+            end = max(0.6, min(frames / FPS - 0.3, 2.6))
+            g = ('[0:v]%s[b];[1:v]format=rgba,fade=t=in:st=0.25:d=0.3:alpha=1,fade=t=out:st=%.2f:d=0.3:alpha=1[o];'
+                 '[b][o]overlay=0:0:shortest=1,format=yuv420p[v]') % (','.join([trim] + fx), end)
+            run(['ffmpeg', '-y', '-v', 'error', '-i', str(seg), '-loop', '1', '-framerate', str(FPS), '-i', str(png), '-filter_complex', g, '-map', '[v]']
+                + self.enc(frames) + [str(out)])
+        else:
+            run(['ffmpeg', '-y', '-v', 'error', '-i', str(seg), '-vf', ','.join([trim] + fx + ['format=yuv420p'])] + self.enc(frames) + [str(out)])
+
+    def blend(self, sa, a0, sb, b0, frames, out):
+        g = ('[0:v]trim=start_frame=%d:end_frame=%d,setpts=PTS-STARTPTS[a];[1:v]trim=start_frame=%d:end_frame=%d,setpts=PTS-STARTPTS[b];'
+             '[a][b]xfade=transition=fade:duration=%.4f:offset=0,format=yuv420p[v]') % (a0, a0 + frames, b0, b0 + frames, frames / FPS)
+        run(['ffmpeg', '-y', '-v', 'error', '-i', str(sa), '-i', str(sb), '-filter_complex', g, '-map', '[v]'] + self.enc(frames) + [str(out)])
 
     def seg_card(self, r, out, idx):
-        n = int(round(r['dur'] * FPS))
+        n = r.get('nf') or int(round(r['dur'] * FPS))
         c = self.kit.cards.get(r['src'], {})
         pngs = self.type.card(r['src'], c.get('text', r['src']), self.a.vertical)
         plate = None if r['src'] in ('DISC', 'DISC-S') else self.media.plate()
@@ -501,42 +588,80 @@ class Builder:
         return ' / '.join(self.kit.lines[i]['text_hi'] for i, t in r['lines'] if i in self.kit.lines)
 
     def picture(self):
-        segs = []
-        for i, r in enumerate(self.plan):
+        P, N = self.plan, len(self.plan)
+        half = [0] * (N + 1)   # half the frames of the blend INTO row i (wipe, dissolve); only between two shots
+        for i, r in enumerate(P):
+            fr = JOIN_FRAMES.get(r.get('trans', 'cut'), 0)
+            if fr and i > 0 and r['kind'] == 'shot' and P[i - 1]['kind'] == 'shot':
+                half[i] = fr // 2
+            elif fr:
+                WARN.append('%s: a %s needs two shots; cut instead' % (r['item'], r['trans']))
+        for r in P:
+            r['nf'] = int(round((r['start'] + r['dur']) * FPS)) - int(round(r['start'] * FPS))
+        segs, last = [], {}
+        for i, r in enumerate(P):
             out = self.tmp / ('seg_%03d.mp4' % i)
+            head, tail = half[i], half[i + 1]
+            n = r['nf']
             used = ''
             if r['kind'] == 'black' or r['src'] == 'BLACK':
-                run(['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'color=c=black:s=%dx%d:r=%d' % (self.W, self.H, FPS)] + self.enc(int(round(r['dur'] * FPS))) + [str(out)])
+                run(['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'color=c=black:s=%dx%d:r=%d' % (self.W, self.H, FPS)] + self.enc(n + head + tail) + [str(out)])
                 used = 'black'
             elif r['kind'] == 'card':
                 self.seg_card(r, out, i); used = 'card'
+                head = tail = 0
             else:
                 clip, in_s = self.media.clip(r['src'], r['item'])
                 if clip and self.a.mode != 'animatic' or (clip and self.a.mode == 'animatic' and self.a.clips_in_animatic):
+                    if in_s is None and r.get('take') == 'cont' and r['src'] in last:
+                        p_in, p_start = last[r['src']]
+                        in_s = p_in + (r['start'] - p_start)
                     if in_s is None:
                         on = [l for l, t in r['lines'] if self.kit.lines.get(l, {}).get('kind') == 'ON']
                         if on:
                             off = on and next(t for l, t in r['lines'] if l == on[0]) - r['start']
                             in_s = self.media.stt_in(r['src'], self.kit.lines[on[0]]['text_hi'], off)
+                    if in_s is None and r.get('rule', '').startswith('end on the join'):
+                        in_s = max(0.0, probe_dur(clip) - r['dur'] * (r['s0'] + r['s1']) / 2 - 0.25)
                     in_s = 0.3 if in_s is None else in_s
                     r['in_s'] = in_s
-                    self.seg_clip(clip, in_s, r, out); used = 'clip %s @%.2f' % (clip.name, in_s)
+                    last[r['src']] = (in_s, r['start'])
+                    self.seg_clip(clip, in_s, r, out, head, tail); used = 'clip %s @%.2f' % (clip.name, in_s)
                 else:
                     sh = self.kit.shots.get(r['src'], {})
                     fr = self.media.frame(r['src'], sh.get('frame_id'))
                     if fr and self.a.mode == 'animatic':
-                        self.seg_still(fr, r['dur'], out, r['vx'], r['lb'], self.look(r['src'])); used = 'frame %s' % fr.name
+                        self.seg_still(fr, r['dur'], out, r['vx'], r['lb'], self.look(r['src']), n=n + head + tail); used = 'frame %s' % fr.name
                     else:
                         if self.a.mode == 'final':
                             self.missing.append('clip %s' % r['src'])
                         why = 'MISSING CLIP' if self.a.mode != 'animatic' else 'NO FRAME YET'
-                        self.seg_still(self.type.slate(r, self.line_text(r), why), r['dur'], out); used = 'slate'
+                        self.seg_still(self.type.slate(r, self.line_text(r), why), r['dur'], out, n=n + head + tail); used = 'slate'
                         if self.a.mode != 'final':
                             self.missing.append('%s %s' % ('frame' if self.a.mode == 'animatic' else 'clip', r['src']))
+            if r.get('trans', 'cut') != 'cut' and i > 0:
+                used += ' · join in: %s' % r['trans']
+            if abs(r['s0'] - 1) > 1e-6 or abs(r['s1'] - 1) > 1e-6:
+                used += ' · speed %s' % (r['s0'] if r['s0'] == r['s1'] else '%s>%s' % (r['s0'], r['s1']))
             self.report.append((r, used))
-            segs.append(out)
+            segs.append((out, head, n))
+        pieces = []
+        for i, (f, head, n) in enumerate(segs):
+            a, b = half[i], half[i + 1]
+            fx = self.join_fx(i, n - a - b)
+            ov = P[i].get('over', '-')
+            if head or a or b or fx or ov != '-':
+                p = self.tmp / ('piece_%03d.mp4' % i)
+                self.cut_piece(f, head + a, n - a - b, fx, ov, p)
+            else:
+                p = f
+            pieces.append(p)
+            if b:
+                x = self.tmp / ('blend_%03d.mp4' % i)
+                self.blend(f, head + n - b, segs[i + 1][0], segs[i + 1][1] - b, 2 * b, x)
+                pieces.append(x)
         lst = self.tmp / 'segs.txt'
-        lst.write_text(''.join("file '%s'\n" % s.name for s in segs), encoding='utf-8')
+        lst.write_text(''.join("file '%s'\n" % p.name for p in pieces), encoding='utf-8')
         video = self.tmp / 'video.mp4'
         run(['ffmpeg', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', lst.name, '-c', 'copy', video.name], cwd=str(self.tmp))
         return video
@@ -567,21 +692,33 @@ class Builder:
 
     def sound(self):
         V, A, S, M = [], [], [], []
+        take_v = {}   # src -> the voice piece of its take, so a continued take extends it (no seam)
         for r in self.plan:
-            # ON rows: the STS file of the chosen take, cut with the picture
+            # ON rows: the STS file of the chosen take, cut with the picture; an L-cut runs it on under the next rows
             on = [l for l, t in r['lines'] if self.kit.lines.get(l, {}).get('kind') == 'ON']
             dub = self.a.lang != 'hi'
             if dub and on and not all(self.kit.kept(l) for l in on):
                 on = []   # a dubbed ON line is placed like an OFF line from voice_<lang>/
-            if r['kind'] == 'shot' and on:
+            cont = r.get('take') == 'cont' and r['src'] in take_v
+            if cont:
+                p = take_v[r['src']]
+                if abs(p['at'] + p['len'] - r['start']) < 0.02:
+                    p['len'] += r['dur'] + r.get('lcut', 0.0)
+                else:
+                    V.append(dict(p, src_in=r.get('in_s', p['src_in']), len=r['dur'] + r.get('lcut', 0.0), at=r['start']))
+                    take_v[r['src']] = V[-1]
+            elif r['kind'] == 'shot' and on:
                 f = self.media.audio('voice', r['src'])
                 in_s = r.get('in_s', 0.3)
+                ln = r['dur'] + r.get('lcut', 0.0)
                 if f:
-                    V.append(dict(file=f, src_in=in_s, len=r['dur'], at=r['start'], gain=self.loud.gain(f, LEVELS['voice']), fi=0.02, fo=0.05))
+                    V.append(dict(file=f, src_in=in_s, len=ln, at=r['start'], gain=self.loud.gain(f, LEVELS['voice']), fi=0.02, fo=0.05))
+                    take_v[r['src']] = V[-1]
                 else:
                     clip = self.media.clip(r['src'], r['item'])[0]
                     if clip and self.a.mode == 'draft' and has_audio(clip):
-                        V.append(dict(file=clip, src_in=in_s, len=r['dur'], at=r['start'], gain=self.loud.gain(clip, LEVELS['voice']), fi=0.02, fo=0.05))
+                        V.append(dict(file=clip, src_in=in_s, len=ln, at=r['start'], gain=self.loud.gain(clip, LEVELS['voice']), fi=0.02, fo=0.05))
+                        take_v[r['src']] = V[-1]
                         WARN.append('%s: TEMP native clip audio (no voice/%s.wav yet)' % (r['src'], r['src']))
                     else:
                         self.missing.append('voice/%s (STS of the take)' % r['src'])
@@ -716,6 +853,15 @@ class Builder:
         v = self.picture()
         a = self.sound()
         out = self.mux(v, a)
+        if self.a.rotate:
+            if self.a.vertical:
+                WARN.append('--rotate ignored: this master is already 9:16')
+            else:
+                rot = Path(str(out)[:-4] + '_rot9x16.mp4')
+                # turned 90 degrees clockwise: the viewer turns the phone to the left (as in the reference reels)
+                run(['ffmpeg', '-y', '-v', 'error', '-i', str(out), '-vf', 'transpose=1,format=yuv420p', '-c:v', 'libx264', '-preset', self.a.preset,
+                     '-crf', '18', '-c:a', 'copy', '-movflags', '+faststart', str(rot)])
+                print('wrote %s (Instagram full screen, 1080x1920)' % rot.name)
         d = probe_dur(out)
         rep = ['# Build report: %s %s' % (self.edit, self.a.mode), '', 'file: %s' % out.name, 'duration: %.2f s (plan %.2f s)' % (d, self.T),
                'loudness: %s' % self.loudness, '', '| row | src | dur | used |', '|---|---|---|---|']
@@ -750,7 +896,8 @@ def selftest_media(kit_root, edit, folder):
     for r in plan:
         if r['kind'] == 'shot' and not (root / 'clips' / (r['src'] + '.mp4')).exists():
             sec = float(kit.shots[r['src']]['sec'])
-            run(['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=s=1280x720:r=24:d=%.1f' % sec, '-f', 'lavfi', '-i', 'sine=frequency=220:duration=%.1f' % sec,
+            size = '720x1280' if r['src'].endswith('V') else '1280x720'
+            run(['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=s=%s:r=24:d=%.1f' % (size, sec), '-f', 'lavfi', '-i', 'sine=frequency=220:duration=%.1f' % sec,
                  '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-shortest', str(root / 'clips' / (r['src'] + '.mp4'))])
             amb = kit.shots[r['src']].get('sound_amb', '-')
             if amb and amb != '-' and not (root / 'sfx' / (amb + '.wav')).exists():
@@ -784,7 +931,8 @@ def main():
     ap.add_argument('--kit', default=str(here.parent), help='the HANDOFF1_TEASER_TRAILER folder (default: parent of tools/)')
     ap.add_argument('--media', default=None, help='media folder (default: <kit>/../media)')
     ap.add_argument('--mode', choices=['animatic', 'draft', 'final'], default='draft')
-    ap.add_argument('--vertical', action='store_true', help='9:16 master (uses v_crop_x of the cut-down rows)')
+    ap.add_argument('--vertical', action='store_true', help='9:16 master (uses v_crop_x of the cut-down rows); the reels are 9:16 by themselves')
+    ap.add_argument('--rotate', action='store_true', help='also write <out>_rot9x16.mp4: the 16:9 master turned 90 degrees clockwise (Instagram full screen)')
     ap.add_argument('--lang', default='hi', help='dub language (en, te, ta, bn, mr, kn, ml, id): voices from <media>/voice_<lang>/; Sanskrit lines reuse the Hindi audio')
     ap.add_argument('--stems', action='store_true', help='also write the voice, ambience, sfx and music buses (the M&E bed for dubs)')
     ap.add_argument('--subs', default=None, help='burn subtitles (default: hi in animatic, none otherwise; .srt files are always written)')
@@ -803,6 +951,9 @@ def main():
         selftest_media(a.kit, a.edit, a.media)
         a.out = a.out or str(Path(a.media) / ('%s_selftest.mp4' % a.edit))
     a.media = a.media or str(Path(a.kit).resolve().parent / 'media')
+    if not a.vertical and Kit(a.kit).vertical(a.edit):
+        a.vertical = True
+        print('%s is a 9:16 cut: building vertical' % a.edit)
     if not shutil.which('ffmpeg') or not shutil.which('ffprobe'):
         raise SystemExit('ffmpeg and ffprobe must be on PATH.')
     return Builder(a).build()

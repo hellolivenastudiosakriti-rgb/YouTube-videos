@@ -93,3 +93,12 @@ Run on the files on disk on 5 Dec. [V] = measured by a script or checked against
   2. E-book: BORI's permission or legal advice first.
   3. A native speaker checks the Telugu and Tamil dubs.
   4. Pick the voices by ear (S4).
+
+## 8. Re-check after Craft v2 (5 Dec, night)
+- `make_kit.py`: 0 problems; teaser 90.0 s, trailer 169.3 s; the 8 cut-downs and 3 reels exact (TZ_RQ 30, TZ_RK 25, TR_RW 20 s). [V]
+- `check_kit.py` v1.1: READY. Its new check (joins, speeds, same-take returns, L-cuts, overlays, twins, slow motion) caught all six errors injected into a copy. [V]
+- `build_edit.py` v1.2 selftests: TEASER 95.00 s and TRAILER 174.29 s (with the 5 s disclaimer), -14.0 LUFS, 0 warnings, `--rotate` 1080×1920; reels TZ_RK and TR_RW; flash, whip, wipe and ramp frames checked on strips. [V]
+- MB2 against Craft v2: no black between shots; dissolves 14 frames (0.6 s); never slower than 1.15x, no frame blending, no freeze; slow motion only where `SP_SLOWMO` says, never in dialogue. [V, check_kit]
+- Phase 1: 134 prompts and 20 batches; every step, batch and prompt unchanged (pinned). [V]
+- Capacity: Vids 1352 s main of 2000 (was 1136): +120 twins, +72 inserts, +24 for WAR-07 and WAR-13 now in the main cut; W2 keeps 38 s spare. Flow worst case about 2530 credits. [E, plan]
+- G1 (the owner's OK on the screenplays) is asked again on a phone page for v2.

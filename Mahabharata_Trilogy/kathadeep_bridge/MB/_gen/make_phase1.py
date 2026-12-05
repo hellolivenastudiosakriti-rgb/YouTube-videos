@@ -12,12 +12,14 @@ One row = one prompt in Flow image mode (4 variants). Waves follow the dependenc
   wave 4  turnaround sheets of variant characters
 Tier = the earliest use of the asset: TEASER, then DAY0 (Day-0 tests), then TRAILER, then ALT (made only when the owner says).
 A batch = one wave and one kind (faces, objects, places, sheets), at most 8 prompts: one review pack for the owner and the Brain.
+Pinned (v1.2): when PHASE1_BATCHES.csv exists, every (asset, view) already in it keeps its step and batch, so a re-run never
+reshuffles batches the DIRECTOR is making; new rows get new batches after the last one. --fresh numbers everything again.
 """
 import csv, io, math, os, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 KIT = os.path.join(os.path.dirname(HERE), 'HANDOFF1_TEASER_TRAILER')
-DATE, VER = '2026-12-05', '1.1'
+DATE, VER = '2026-12-05', '1.2'
 TIERS = ('TEASER', 'DAY0', 'TRAILER', 'ALT')
 KIND = {'char': 'faces', 'sheet': 'sheets', 'crowd': 'places', 'place': 'places',
         'object': 'objects', 'weapon': 'objects', 'vehicle': 'objects', 'animal': 'objects'}
@@ -127,9 +129,40 @@ def main():
             b += 1
             for s in items[i:i + size]:
                 rows.append(s | {'batch': 'B%02d' % b, 'group': 'wave %d %s' % key})
-    seen = {}
     for i, r in enumerate(rows, 1):
         r['step'] = 'P%03d' % i
+    out_path = os.path.join(KIT, 'PHASE1_BATCHES.csv')
+    if os.path.exists(out_path) and '--fresh' not in sys.argv:
+        old = read_csv('PHASE1_BATCHES.csv')
+        fresh = {(r['asset'], r['view']): r for r in rows}
+        pinned = []
+        for o in old:
+            k = (o['asset'], o['view'])
+            if k in fresh:
+                r = fresh.pop(k)
+                r['step'], r['batch'] = o['step'], o['batch']
+                pinned.append(r)
+            else:
+                print('NOTE %s:%s left the plan; its old step %s is kept out' % (k[0], k[1], o['step']))
+        new = [r for r in rows if (r['asset'], r['view']) in fresh]
+        b = max(int(r['batch'][1:]) for r in pinned) if pinned else 0
+        n = max(int(r['step'][1:]) for r in pinned) if pinned else 0
+        grp = []
+        for r in new:
+            key = r['group']
+            if not grp or grp[-1][0] != key or len(grp[-1][1]) >= MAX_BATCH:
+                grp.append((key, []))
+            grp[-1][1].append(r)
+        for key, items in grp:
+            b += 1
+            for r in items:
+                n += 1
+                r['batch'], r['step'] = 'B%02d' % b, 'P%03d' % n
+        rows = pinned + new
+        if new:
+            print('pinned %d rows; %d new rows in new batches' % (len(pinned), len(new)))
+    seen = {}
+    for i, r in enumerate(rows, 1):
         seen['%s:%s' % (r['asset'], r['view'])] = i
     for i, r in enumerate(rows, 1):
         for need in filter(None, r['needs'].split(',')):
@@ -146,13 +179,13 @@ def main():
         w.writerow([r['step'], r['batch'], r['wave'], r['tier'], r['group'], r['asset'], r['view'], r['prompt_col'], r['attach'],
                     r['needs'] or '-', 'refs\\%s\\%s_r<round>_<A-D>.png' % (r['asset'], r['view']), lock_path(r['asset'], r['view']),
                     r['n'], r['note'][:160] or '-'])
-    with open(os.path.join(KIT, 'PHASE1_BATCHES.csv'), 'w', encoding='utf-8', newline='') as f:
+    with open(out_path, 'w', encoding='utf-8', newline='') as f:
         f.write(buf.getvalue())
     by_wave = {}
     for r in rows:
         by_wave.setdefault(r['wave'], set()).add(r['batch'])
     print('PHASE1_BATCHES.csv: %d prompts, %d batches, %d assets; waves %s; skipped %s' % (
-        len(rows), b, len({r['asset'] for r in rows}),
+        len(rows), len({r['batch'] for r in rows}), len({r['asset'] for r in rows}),
         ', '.join('%d: %d batches' % (k, len(v)) for k, v in sorted(by_wave.items())), ', '.join(SKIP)))
     for p in problems:
         print('PROBLEM', p)

@@ -16,6 +16,12 @@ Medium-wide shot, 35 mm lens, of the white-bearded grandsire in white armour and
 **TT-FLD-03** · AC · 8 s × 3 · Vids W2
 Medium-wide shot, 35 mm lens, of the golden-brown carved war chariot with a small tiered gold-dome canopy, a tall pole flying an orange banner with an ape emblem, yoked to four white horses at the front of the left-hand army facing screen-right; the charioteer seated at the front holds the white reins in one hand and a milk-white seashell conch with a gold band at his lips, and the archer-prince in war dress standing behind him holds a white seashell conch with a silver band at his lips; the rising sun in front of them lights both faces gold; dust and thin mist. The rising sun ahead of them lights their faces warm gold: they face the dawn. Keep the set, the light direction, the time of day, the colour palette and every costume and ornament exactly as in the attached earlier frames of this scene.
 
+**TT-FLD-10** · AC · 6 s × 3 · Vids W2
+Extreme close-up, 100 mm lens, from the side, of the white-bearded grandsire's weathered hands and long white beard as he holds a large white seashell conch with a copper band to his lips, the spiral mouth of the conch pointing screen-left; the rising sun directly behind him draws a golden rim along the conch, his knuckles and the beard; fine dust and thin mist hanging in the air. Keep the set, the light direction, the time of day, the colour palette and every costume and ornament exactly as in the attached earlier frames of this scene.
+
+**TT-FLD-10V** · AC · 6 s × 2 · Vids W2 9:16
+Native 9:16 twin of TT-FLD-10: the same action, composed for the full vertical frame (prompts in shots.csv). Made only after TT-FLD-10 is approved; used only by the reels.
+
 ## S3 the bow slips
 
 **TT-FLD-04** · AC · 6 s × 3 · Vids W2
@@ -34,6 +40,9 @@ Medium close-up, 50 mm lens, of the charioteer seated at the front of the golden
 **TT-FLD-07** · AC · 8 s × 3 · Vids W2
 Close-up, 85 mm lens, of the archer-prince in war dress standing in his chariot, facing screen-right, his face washed by an intense white-gold light coming from screen-right, tears on his cheeks, eyes wide with awe, his hair and the white cloth on his head blowing back in a strong wind; behind him the dawn sky over the plain. Keep the set, the light direction, the time of day, the colour palette and every costume and ornament exactly as in the attached earlier frames of this scene.
 
+**TT-FLD-07V** · AC · 8 s × 2 · Vids W2 9:16
+Native 9:16 twin of TT-FLD-07: the same action, composed for the full vertical frame (prompts in shots.csv). Made only after TT-FLD-07 is approved; used only by the reels.
+
 **TT-FLD-08** · AC · 8 s × 3 · Vids W2
 Low-angle wide shot, 24 mm lens, from the floor of the golden-brown chariot looking up past the tall pole with its orange ape banner into the sky above the plain, where an overwhelming white-gold radiance like a thousand suns rising at once fills the whole sky; the sky holds only pure light; the banner streams in a strong wind; dust glowing in the air. Keep the set, the light direction, the time of day, the colour palette and every costume and ornament exactly as in the attached earlier frames of this scene.
 
@@ -41,3 +50,9 @@ Low-angle wide shot, 24 mm lens, from the floor of the golden-brown chariot look
 
 **TT-FLD-09** · AC · 8 s × 3 · Vids W2
 Medium shot, 35 mm lens, of the archer-prince in war dress standing tall in the golden-brown chariot, facing screen-right, lifting the very tall dark bow with small gold bosses in his left hand, his right hand at the quiver on his back, his face resolute; in front of him the charioteer gathers the white reins; dawn light from screen-right, dust and banners behind. The low sun ahead of him lights his face and the arrowhead. Keep the set, the light direction, the time of day, the colour palette and every costume and ornament exactly as in the attached earlier frames of this scene.
+
+**TT-FLD-11** · AC · 6 s × 3 · Vids W2
+Extreme close-up, 100 mm lens, of the archer-prince's right hand with a leather finger guard drawing the taut string of the very tall dark bow with small gold bosses back to his cheek, facing screen-right, his eye sharp in focus beside the string, the grey feathers of one long arrow between his fingers, a bronze armguard on the bow arm; dawn light from screen-right, the plain and the banners a soft blur behind. Keep the set, the light direction, the time of day, the colour palette and every costume and ornament exactly as in the attached earlier frames of this scene.
+
+**TT-FLD-11V** · AC · 6 s × 2 · Vids W2 9:16
+Native 9:16 twin of TT-FLD-11: the same action, composed for the full vertical frame (prompts in shots.csv). Made only after TT-FLD-11 is approved; used only by the reels.

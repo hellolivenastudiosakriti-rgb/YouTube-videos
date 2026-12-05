@@ -6,11 +6,11 @@ id: HT1-SQ_WAR-README · version: 1.0 · date: 2026-12-05 · status: READY
 | | |
 |---|---|
 | Production order | 6 (0 = first, made with the Day-0 tests; 6 = last) |
-| Platform and account | Vids W3 (one sequence = one platform + one account) |
-| Shots | 11 main + 2 ALT; HERO: TT-WAR-01 TT-WAR-02 TT-WAR-03 TT-WAR-04 TT-WAR-05 TT-WAR-06 TT-WAR-08 TT-WAR-09 TT-WAR-10 TT-WAR-11 |
-| Raw seconds | 188 main + 24 ALT (sec × takes, upper bound) |
+| Platform and account | Vids W3, Vids W3 9:16 (one sequence = one platform + one account) |
+| Shots | 15 main + 0 ALT; HERO: TT-WAR-01 TT-WAR-02 TT-WAR-03 TT-WAR-04 TT-WAR-05 TT-WAR-06 TT-WAR-08 TT-WAR-09 TT-WAR-10 TT-WAR-11 |
+| Raw seconds | 242 main + 0 ALT (sec × takes, upper bound) |
 | Spectacle level | 5 of 5 |
-| Used in | TRAILER, TR_60, TR_30, TR_15 |
+| Used in | TEASER, TRAILER, TR_60, TR_30, TR_15, TZ_RK, TR_RW |
 
 ## What the owner looks for on the phone page
 
@@ -29,6 +29,8 @@ id: HT1-SQ_WAR-README · version: 1.0 · date: 2026-12-05 · status: READY
 - **TT-WAR-10**: med: Day-0 C6
 - **TT-WAR-11**: med: Day-0 C7
 - **TT-WAR-12**: med: combat filter; Day-0 V5
+- **TT-WAR-14**: high: FPV flights morph (MV_FPV); Day-0 K5; fallback: WAR-12 volley rising
+- **TT-WAR-14V**: high: FPV flights morph (MV_FPV); Day-0 K5; fallback: WAR-12 volley rising
 
 ## Files
 

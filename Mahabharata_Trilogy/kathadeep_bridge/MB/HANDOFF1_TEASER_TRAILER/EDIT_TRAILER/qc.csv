@@ -1,9 +1,10 @@
 ﻿# id: HT1-TRAILER-QC · version: 1.0 · date: 2026-12-05 · status: READY
 check_id,check,pass_condition
-RUN,runtime of the master (without disclaimer),171.5 s ± 0.04
+RUN,runtime of the master (without disclaimer),169.3 s ± 0.04
 LUFS,integrated loudness,-14 LUFS ± 0.5; true peak ≤ -1 dBTP
 VOICE,every line audible over music,voice about -17 LUFS short-term; music ducked
 BLACK,black frames,only at the open and after the last frame
+JOIN,"every flash, whip, wipe and dissolve (Craft v2)","on the row the plan names, its planned frames; never a black frame between shots (MB2)"
 FREEZE,no frozen picture,none > 0.3 s except title holds
 WORDS,every spoken line matches lines.csv,STT of the final mix
 CARDS,card spelling and Devanagari shaping,matches cards.csv; no broken conjuncts
