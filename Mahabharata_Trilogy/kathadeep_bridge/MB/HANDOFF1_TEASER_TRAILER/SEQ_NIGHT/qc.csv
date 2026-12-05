@@ -1,0 +1,73 @@
+﻿# id: HT1-SQ_NIGHT-QC · version: 1.0 · date: 2026-12-05 · status: READY
+shot,check_id,check,pass_condition
+TT-NGT-01,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-NGT-01,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-NGT-01,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-NGT-01,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-NGT-01,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-NGT-01,WORDS,speech-to-text of the STS output equals the line,every word exact (lexicon respellings allowed)
+TT-NGT-01,LIPS,lips match the STS voice,no visible slip > 2 frames
+TT-NGT-01,SILENT,everyone else keeps lips closed,yes
+TT-NGT-01,S1,eyes open and clouded,true in the chosen take
+TT-NGT-01,S2,white beard,true in the chosen take
+TT-NGT-01,S3,lamp light from right,true in the chosen take
+TT-NGT-01,S4,8 words exact,true in the chosen take
+TT-NGT-02,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-NGT-02,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-NGT-02,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-NGT-02,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-NGT-02,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-NGT-02,S1,exactly two men,true in the chosen take
+TT-NGT-02,S2,one lamp,true in the chosen take
+TT-NGT-02,S3,shadows on wall,true in the chosen take
+TT-NGT-02,S4,dark plain ceiling,true in the chosen take
+TT-NGT-03,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-NGT-03,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-NGT-03,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-NGT-03,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-NGT-03,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-NGT-03,S1,"eyes open, clouded, drifting",true in the chosen take
+TT-NGT-03,S2,one tear,true in the chosen take
+TT-NGT-03,S3,lamp reflections,true in the chosen take
+TT-NGT-04,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-NGT-04,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-NGT-04,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-NGT-04,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-NGT-04,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-NGT-04,WORDS,speech-to-text of the STS output equals the line,every word exact (lexicon respellings allowed)
+TT-NGT-04,LIPS,lips match the STS voice,no visible slip > 2 frames
+TT-NGT-04,SILENT,everyone else keeps lips closed,yes
+TT-NGT-04,S1,eyes open,true in the chosen take
+TT-NGT-04,S2,hands drop on last words,true in the chosen take
+TT-NGT-04,S3,7 words exact,true in the chosen take
+TT-NGT-05,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-NGT-05,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-NGT-05,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-NGT-05,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-NGT-05,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-NGT-05,WORDS,speech-to-text of the STS output equals the line,every word exact (lexicon respellings allowed)
+TT-NGT-05,LIPS,lips match the STS voice,no visible slip > 2 frames
+TT-NGT-05,SILENT,everyone else keeps lips closed,yes
+TT-NGT-05,S1,ten fingers visible,true in the chosen take
+TT-NGT-05,S2,eyes open,true in the chosen take
+TT-NGT-05,S3,8 words exact,true in the chosen take
+TT-NGT-06,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-NGT-06,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-NGT-06,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-NGT-06,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-NGT-06,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-NGT-06,WORDS,speech-to-text of the STS output equals the line,every word exact (lexicon respellings allowed)
+TT-NGT-06,LIPS,lips match the STS voice,no visible slip > 2 frames
+TT-NGT-06,SILENT,everyone else keeps lips closed,yes
+TT-NGT-06,S1,Sanjaya turban and sash,true in the chosen take
+TT-NGT-06,S2,looks left,true in the chosen take
+TT-NGT-06,S3,8 words exact,true in the chosen take
+TT-NGT-07,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-NGT-07,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-NGT-07,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-NGT-07,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-NGT-07,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-NGT-07,S1,one lamp,true in the chosen take
+TT-NGT-07,S2,flame really goes out,true in the chosen take
+TT-NGT-07,S3,smoke rises,true in the chosen take
+TT-NGT-07,S4,no new light source,true in the chosen take

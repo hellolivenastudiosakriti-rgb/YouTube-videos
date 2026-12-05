@@ -1,0 +1,18 @@
+﻿# id: HT1-SQ_WAR-ASSETS · version: 1.0 · date: 2026-12-05 · status: READY
+asset,type,status,name_en,shots
+BHS_D,char,TO_MAKE,Bhishma at war,TT-WAR-01
+OBJ_CHARIOT_BHISHMA,vehicle,TO_MAKE,Bhishma's chariot,TT-WAR-01
+CR_HORSE_WHITE,animal,TO_MAKE,Four white war horses,TT-WAR-01
+LOC_KURU_PLAIN,place,TO_MAKE,Kurukshetra,TT-WAR-01 TT-WAR-02 TT-WAR-03 TT-WAR-04 TT-WAR-05 TT-WAR-06 TT-WAR-08 TT-WAR-09 TT-WAR-11 TT-WAR-12 TT-WAR-13
+X_ARMY,crowd,TO_MAKE,Soldiers of both hosts,TT-WAR-02 TT-WAR-03 TT-WAR-05 TT-WAR-06 TT-WAR-11 TT-WAR-12
+OBJ_CHARIOT_ABHIMANYU,vehicle,TO_MAKE,Abhimanyu's chariot,TT-WAR-03 TT-WAR-04
+ABH_A,char,TO_MAKE,Abhimanyu,TT-WAR-04
+GHT_A,char,TO_MAKE,Ghatotkacha,TT-WAR-06
+OBJ_CHARIOT_ARJUNA,vehicle,CANDIDATE,Arjuna's chariot,TT-WAR-07 TT-WAR-09
+KRN_E,char,TO_MAKE,Karna at war,TT-WAR-08
+OBJ_CHARIOT_KARNA,vehicle,TO_MAKE,Karna's chariot,TT-WAR-08
+ARJ_H,char,TO_MAKE,Arjuna at war (Kirīṭī),TT-WAR-09
+OBJ_GANDIVA,weapon,CANDIDATE,Gandiva,TT-WAR-09
+OBJ_MACE_BHIMA,weapon,TO_MAKE,Bhima's mace,TT-WAR-10
+OBJ_MACE_DURYODHANA,weapon,TO_MAKE,Duryodhana's mace,TT-WAR-10
+CR_ELEPHANT_WAR,animal,TO_MAKE,War elephant,TT-WAR-11

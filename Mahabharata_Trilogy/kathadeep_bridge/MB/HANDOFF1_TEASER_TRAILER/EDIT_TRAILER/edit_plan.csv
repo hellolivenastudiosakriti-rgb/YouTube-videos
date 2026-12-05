@@ -1,0 +1,64 @@
+﻿# id: HT1-TRAILER-EDIT · version: 1.0 · date: 2026-12-05 · status: READY
+order,item,src,kind,start,dur,end,cut_rule,speed,transition,letterbox,grade_tag,lines,fx,music,card_text,note
+1,OPEN,BLACK,black,0:00.0,1.0,0:01.0,pure black,1.0,cut,-,-,-,AMB_NIGHT_ROOM@0:00.0 SFX_JACKAL@0:00.4,TR-M1,-,Hear first: lamp hiss and a far jackal on black.
+2,the king,TT-NGT-02,shot,0:01.0,3.5,0:04.5,best 3.5 s inside 0.3-7.7 (avoid the last 0.3 s),1.0,cut,2.39,NIGHT_EMBER,TL01@0:01.4,-,TR-M1,-,
+3,his eyes,TT-NGT-03,shot,0:04.5,3.0,0:07.5,best 3.0 s inside 0.3-7.7 (avoid the last 0.3 s),1.0,cut,2.39,NIGHT_EMBER,TL02@0:04.7,-,TR-M1,-,TL02 runs into Act I (L-cut).
+4,arena,TT-RISE-01,shot,0:07.5,3.5,0:11.0,best 3.5 s inside 0.3-7.7 (avoid the last 0.3 s),1.0,cut,16:9,RISE_NOON,TL03@0:09.1,-,TR-M2,-,
+5,the bow,TT-RISE-02,shot,0:11.0,3.5,0:14.5,best 3.5 s inside 0.3-7.7 (avoid the last 0.3 s),1.0,cut,2.39,RISE_NOON,-,SFX_BOW_STRING@0:11.5,TR-M2,-,
+6,the target,TT-RISE-03,shot,0:14.5,2.5,0:17.0,best 2.5 s inside 0.3-5.7 (avoid the last 0.3 s),1.0,cut,2.39,RISE_NOON,-,SFX_ARROW_WHISTLE@0:14.7 SFX_TARGET_HIT@0:15.4,TR-M2,-,Music hit on the strike.
+7,the bride,TT-RISE-04,shot,0:17.0,3.5,0:20.5,best 3.5 s inside 0.3-7.7 (avoid the last 0.3 s),1.0,cut,2.39,RISE_NOON,-,-,TR-M2,-,
+8,the empress,TT-RISE-07,shot,0:20.5,5.5,0:26.0,best 5.5 s inside 0.3-7.7 (avoid the last 0.3 s),1.0,cut,2.39,MAYA_GOLD,TL05@0:20.8,-,TR-M2,-,R1 quiet.
+9,the hall,TT-HALL-12,shot,0:26.0,2.0,0:28.0,best 2.0 s inside 0.3-7.7 (avoid the last 0.3 s),1.0,cut,16:9,HALL_AMBER,-,-,TR-M3,-,"Scale first: the whole sabha, then the dice."
+10,dice,TT-HALL-01,shot,0:28.0,2.5,0:30.5,best 2.5 s inside 0.3-5.7 (avoid the last 0.3 s),1.0,cut,2.39,HALL_AMBER,-,SFX_DICE@0:29.6,TR-M3,-,
+11,elders,TT-HALL-04,shot,0:30.5,1.5,0:32.0,best 1.5 s inside 0.3-5.7 (avoid the last 0.3 s),1.0,cut,2.39,HALL_AMBER,-,W01@0:30.5,TR-M3,-,
+12,won,TT-HALL-05,shot,0:32.0,2.0,0:34.0,word-led around L03: start 0.3 s before its first word,1.0,cut,2.39,HALL_AMBER,L03@0:32.3,-,TR-M3,-,Music stops dead.
+13,alone,TT-HALL-10,shot,0:34.0,4.0,0:38.0,best 4.0 s inside 0.3-5.7 (avoid the last 0.3 s),1.0,cut,16:9,HALL_AMBER,TL07@0:34.3,-,silence,-,
+14,the five,TT-HALL-11,shot,0:38.0,3.0,0:41.0,best 3.0 s inside 0.3-5.7 (avoid the last 0.3 s),1.0,cut,2.39,HALL_AMBER,-,-,silence,-,
+15,the question,TT-HALL-06,shot,0:41.0,5.5,0:46.5,word-led around L04b: start 0.3 s before its first word,1.0,cut,2.39,HALL_AMBER,L04b@0:41.3,-,silence,-,Start the take at the first dash.
+16,laughter,TT-HALL-09,shot,0:46.5,2.0,0:48.5,best 2.0 s inside 0.3-5.7 (avoid the last 0.3 s),1.0,cut,2.39,HALL_AMBER,-,WALLA_LAUGH@0:46.7,TR-M4,-,
+17,the vow,TT-HALL-08,shot,0:48.5,7.5,0:56.0,word-led around L06: start 0.3 s before its first word,1.0,cut,2.39,HALL_AMBER,L06@0:48.8,SFX_CHEST_HIT@0:55.1,TR-M4,-,
+18,exile,TT-EXL-01,shot,0:56.0,3.0,0:59.0,best 3.0 s inside 0.3-7.7 (avoid the last 0.3 s),1.0,cut,2.39,EXILE_GREY,-,-,TR-M4,-,
+19,arms,TT-EXL-03,shot,0:59.0,2.0,1:01.0,best 2.0 s inside 0.3-5.7 (avoid the last 0.3 s),1.0,cut,2.39,EXILE_GREY,-,-,TR-M4,-,
+20,sand,TT-EXL-04,shot,1:01.0,2.0,1:03.0,best 2.0 s inside 0.3-5.7 (avoid the last 0.3 s),1.0,cut,2.39,EXILE_GREY,TL09@1:02.0,-,TR-M4,-,R2 pre-laps under the sand.
+21,her eyes,TT-EXL-02,shot,1:03.0,5.0,1:08.0,best 5.0 s inside 0.3-5.7 (avoid the last 0.3 s),1.0,cut,2.39,EXILE_GREY,-,-,TR-M4,-,
+22,the boar,TT-EXL-05,shot,1:08.0,2.5,1:10.5,best 2.5 s inside 0.3-5.7 (avoid the last 0.3 s),1.0,cut,2.39,HIMALAYA_COLD,TL10@1:08.3,SFX_BOAR_CHARGE@1:08.0,TR-M5,-,
+23,the hunter,TT-EXL-06,shot,1:10.5,2.5,1:13.0,best 2.5 s inside 0.3-5.7 (avoid the last 0.3 s),1.0,cut,2.39,HIMALAYA_COLD,-,SFX_ARROWS_RAPID@1:10.7,TR-M5,-,
+24,the gift,TT-EXL-07,shot,1:13.0,2.5,1:15.5,best 2.5 s inside 0.3-5.7 (avoid the last 0.3 s),1.0,cut,2.39,HIMALAYA_COLD,-,SFX_RISER_LIGHT@1:13.0,TR-M5,-,
+25,the lake,TT-EXL-08,shot,1:15.5,3.0,1:18.5,best 3.0 s inside 0.3-7.7 (avoid the last 0.3 s),1.0,cut,2.39,LAKE_DUSK,TL11@1:16.0,-,TR-M5,-,
+26,he listens,TT-EXL-09,shot,1:18.5,2.0,1:20.5,best 2.0 s inside 0.3-5.7 (avoid the last 0.3 s),1.0,cut,2.39,LAKE_DUSK,TL12@1:20.0,-,TR-M5,-,"TL12 pre-laps (hear, then see)."
+27,the embassy,TT-EXL-12,shot,1:20.5,7.5,1:28.0,best 7.5 s inside 0.3-9.7 (avoid the last 0.3 s),1.0,cut,16:9,EMBASSY_LIGHT,-,SFX_SUB_SWELL@1:21.0,TR-M5,-,
+28,card A,CARD-A,card,1:28.0,2.0,1:30.0,ember plate TT-GFX-01 behind the type,1.0,cut,-,TITLE_GOLD,-,SFX_SUB_HIT@1:28.0,TR-M6,अठारह अक्षौहिणी।,
+29,armies,TT-FLD-01,shot,1:30.0,3.0,1:33.0,best 3.0 s inside 0.3-7.7 (avoid the last 0.3 s),1.0,cut,16:9,FIELD_DAWN,-,-,TR-M6,-,
+30,grandsire,TT-FLD-02,shot,1:33.0,3.0,1:36.0,best 3.0 s inside 0.3-7.7 (avoid the last 0.3 s),1.0,cut,2.39,FIELD_DAWN,-,SFX_CONCH_BHISHMA@1:33.2,TR-M6,-,
+31,conches,TT-FLD-03,shot,1:36.0,1.5,1:37.5,best 1.5 s inside 0.3-7.7 (avoid the last 0.3 s),1.0,cut,2.39,FIELD_DAWN,-,SFX_CONCH_PANCAJANYA@1:36.1 SFX_CONCH_DEVADATTA@1:36.4,TR-M6,-,
+32,bow slips,TT-FLD-04,shot,1:37.5,2.5,1:40.0,best 2.5 s inside 0.3-5.7 (avoid the last 0.3 s),1.0,cut,2.39,FIELD_DAWN,-,SFX_HEARTBEAT@1:37.5 SFX_BOW_DROP@1:39.3,TR-M6,-,
+33,the answer,TT-FLD-06,shot,1:40.0,3.0,1:43.0,best 3.0 s inside 0.3-5.7 (avoid the last 0.3 s),1.0,cut,2.39,FIELD_DAWN,-,-,TR-M6,-,
+34,light,TT-FLD-07,shot,1:43.0,4.0,1:47.0,best 4.0 s inside 0.3-7.7 (avoid the last 0.3 s),1.0,cut,2.39,FIELD_VISION,L08@1:43.3,SFX_RISER_LIGHT@1:43.0,TR-M6,-,
+35,thousand suns,TT-FLD-08,shot,1:47.0,3.5,1:50.5,best 3.5 s inside 0.3-7.7 (avoid the last 0.3 s),1.0,cut,16:9,FIELD_VISION,L09@1:47.2,-,TR-M6,-,
+36,he rises,TT-FLD-09,shot,1:50.5,2.5,1:53.0,best 2.5 s inside 0.3-7.7 (avoid the last 0.3 s),1.0,cut,2.39,FIELD_DAWN,-,SFX_BOW_TWANG@1:52.1,TR-M6,-,
+37,volley,TT-WAR-12,shot,1:53.0,1.5,1:54.5,best 1.5 s inside 0.3-5.7 (avoid the last 0.3 s),1.0,cut,2.39,WAR_DUST,-,SFX_VOLLEY@1:53.0,TR-M6,-,Day-0 V5 clip if it passes.
+38,arrow storm,TT-WAR-02,shot,1:54.5,2.0,1:56.5,best 2.0 s inside 0.3-7.7 (avoid the last 0.3 s),1.0,cut,2.39,WAR_DUST,-,SFX_ARROW_CLOUD@1:54.5,TR-M6,-,
+39,grandsire fights,TT-WAR-01,shot,1:56.5,1.5,1:58.0,best 1.5 s inside 0.3-5.7 (avoid the last 0.3 s),1.0,cut,2.39,WAR_DUST,-,SFX_ARROWS_RAPID@1:56.5,TR-M6,-,
+40,elephants,TT-WAR-11,shot,1:58.0,2.0,2:00.0,best 2.0 s inside 0.3-5.7 (avoid the last 0.3 s),1.0,cut,2.39,WAR_DUST,-,SFX_ELEPHANT_CHARGE@1:58.0,TR-M6,-,
+41,the wheel,TT-WAR-03,shot,2:00.0,2.5,2:02.5,best 2.5 s inside 0.3-7.7 (avoid the last 0.3 s),1.0,cut,16:9,WAR_DUST,-,-,TR-M6,-,
+42,the boy,TT-WAR-04,shot,2:02.5,1.5,2:04.0,best 1.5 s inside 0.3-5.7 (avoid the last 0.3 s),1.0,cut,2.39,WAR_DUST,-,SFX_CHARIOT_RUN@2:02.5,TR-M6,-,
+43,night battle,TT-WAR-05,shot,2:04.0,1.5,2:05.5,best 1.5 s inside 0.3-7.7 (avoid the last 0.3 s),1.0,cut,16:9,WAR_NIGHT,-,-,TR-M6,-,
+44,the giant,TT-WAR-06,shot,2:05.5,2.0,2:07.5,best 2.0 s inside 0.3-5.7 (avoid the last 0.3 s),1.0,cut,2.39,WAR_NIGHT,-,SFX_STONE_RAIN@2:05.5,TR-M6,-,
+45,Karna draws,TT-WAR-08,shot,2:07.5,2.0,2:09.5,best 2.0 s inside 0.3-5.7 (avoid the last 0.3 s),1.0,cut,2.39,WAR_DUST,-,SFX_BOW_DRAW@2:07.5,TR-M6,-,
+46,Arjuna draws,TT-WAR-09,shot,2:09.5,2.0,2:11.5,best 2.0 s inside 0.3-5.7 (avoid the last 0.3 s),1.0,cut,2.39,WAR_DUST,-,-,TR-M6,-,
+47,maces,TT-WAR-10,shot,2:11.5,1.0,2:12.5,best 1.0 s inside 0.3-5.7 (avoid the last 0.3 s),1.0,cut,2.39,WAR_DUST,-,SFX_MACE_CLASH@2:12.1,TR-M6,-,Cut on the spark into total silence.
+48,ten,TT-NGT-05,shot,2:12.5,5.5,2:18.0,word-led around TL15: start 0.3 s before its first word,1.0,cut,2.39,NIGHT_EMBER,TL15@2:12.8,-,TR-M7,-,
+49,time,TT-NGT-06,shot,2:18.0,7.5,2:25.5,word-led around TL16: start 0.3 s before its first word,1.0,cut,2.39,NIGHT_EMBER,TL16@2:18.3,-,TR-M7,-,
+50,no hope,TT-NGT-04,shot,2:25.5,7.5,2:33.0,word-led around TL17: start 0.3 s before its first word,1.0,cut,2.39,NIGHT_EMBER,TL17@2:25.8,-,TR-M7,-,"R3 broken, on screen."
+51,lamp out,TT-NGT-07,shot,2:33.0,2.5,2:35.5,best 2.5 s inside 0.3-5.7 (avoid the last 0.3 s),1.0,cut,2.39,NIGHT_EMBER,-,SFX_LAMP_OUT@2:33.6,TR-M7,-,
+52,title,TITLE,card,2:35.5,4.0,2:39.5,ember plate TT-GFX-01 behind the type,1.0,cut,16:9,TITLE_GOLD,-,SFX_TITLE_HITS@2:35.5,TR-M7,महाभारत,
+53,release,CARD-R,card,2:39.5,2.0,2:41.5,ember plate TT-GFX-01 behind the type,1.0,cut,-,TITLE_GOLD,-,-,TR-M7,महाभारत · भाग १ · जल्द,
+54,stinger,TT-EXL-14,shot,2:41.5,8.5,2:50.0,word-led around TL19: start 0.3 s before its first word,1.0,cut,2.39,COURT_COLD,TL19@2:41.8,-,silence,-,
+55,conch on black,BLACK,black,2:50.0,1.5,2:51.5,pure black,1.0,cut,-,-,-,SFX_CONCH_FINAL@2:50.0,silence,-,After the last frame: black + one conch.
+56,disclaimer,DISC,card,2:51.5,5.0,2:56.5,ember plate TT-GFX-01 behind the type,1.0,cut,-,TITLE_GOLD,-,-,silence,"यह महाभारत का एक नाट्य-रूपांतर है, जो महाभारत के समीक्षित संस्करण (Critical Edition) पर आधारित है।
+इसके दृश्य, संगीत और आवाज़ें AI (कृत्रिम बुद्धि) उपकरणों की सहायता से बनाई गई हैं; कोई भी आवाज़ या चेहरा किसी वास्तविक व्यक्ति का नहीं है।
+इसका उद्देश्य किसी की धार्मिक भावना को ठेस पहुँचाना नहीं है।
+
+A dramatisation of the Mahābhārata, based on its Critical Edition.
+Visuals, music and voices were created with the help of AI tools; no voice or face belongs to a real person.
+No offence to any faith or sentiment is intended.",Not counted in the runtime.

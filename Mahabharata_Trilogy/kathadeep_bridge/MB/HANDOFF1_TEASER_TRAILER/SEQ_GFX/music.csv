@@ -1,0 +1,3 @@
+﻿# id: HT1-SQ_GFX-MUSIC · version: 1.0 · date: 2026-12-05 · status: READY
+cue,edit,t_in,t_out,length,shots,prompt
+none,-,-,-,0,-,No music cue touches this unit (sound only).

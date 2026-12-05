@@ -1,0 +1,15 @@
+﻿# id: HT1-TEASER-QC · version: 1.0 · date: 2026-12-05 · status: READY
+check_id,check,pass_condition
+RUN,runtime of the master (without disclaimer),90.0 s ± 0.04
+LUFS,integrated loudness,-14 LUFS ± 0.5; true peak ≤ -1 dBTP
+VOICE,every line audible over music,voice about -17 LUFS short-term; music ducked
+BLACK,black frames,only at the open and after the last frame
+FREEZE,no frozen picture,none > 0.3 s except title holds
+WORDS,every spoken line matches lines.csv,STT of the final mix
+CARDS,card spelling and Devanagari shaping,matches cards.csv; no broken conjuncts
+HITS,five title hits land on the five letters,within 1 frame
+DIR,screen direction,Pandavas left facing right; Kauravas right facing left
+DISC,disclaimer card,"present, 5 s, text verbatim from DISCLAIMERS.md §1"
+SUBS,Hindi and English subtitles,in sync; Sanskrit lines carry the Hindi meaning
+CANON,CANON_KEEPER sign-off on lines.csv flags T and NR,signed in BRAIN_SEED/DECISIONS.md
+FAITH,RED_TEAM faith and policy pass,"no deity mockery, no gore, dignity rules kept"

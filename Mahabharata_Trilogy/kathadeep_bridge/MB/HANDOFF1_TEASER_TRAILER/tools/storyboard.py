@@ -1,0 +1,136 @@
+#!/usr/bin/env python3
+"""storyboard.py: one phone page per gate (S5 frames, S7 clips) from the kit's shots.csv files.
+id: HT1-TOOL-SB · version: 1.0 · date: 2026-12-05 · status: READY
+
+  python storyboard.py --seq SEQ_HALL                     -> <media>/pages/SEQ_HALL.html (frames, lines, status)
+  python storyboard.py --seq all --embed                  -> one self-contained page (thumbnails inlined) to publish
+  python storyboard.py --assets char --embed              -> portrait/sheet approval page (S3); also sheet, place, object, all
+Status comes from <media>/status.csv (shot,status,note; status = TODO / FRAME OK / CLIP OK / REDO / LOCKED) and the
+latest qc_log.csv row per shot. The owner answers with shot ids ("TT-HALL-06 redo: eyes"). Needs ffmpeg for --embed.
+"""
+import argparse, base64, csv, html, io, subprocess, sys, tempfile
+from pathlib import Path
+
+
+def read_csv(path):
+    with open(path, encoding='utf-8-sig') as f:
+        text = f.read()
+    if text.startswith('#'):
+        text = text.split('\n', 1)[1]
+    return list(csv.DictReader(io.StringIO(text)))
+
+
+def thumb(p, embed):
+    if not p:
+        return ''
+    if not embed:
+        return p.as_uri()
+    out = Path(tempfile.gettempdir()) / ('sb_' + p.stem + '.jpg')
+    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', str(p), '-vf', 'scale=640:-2', '-q:v', '5', str(out)])
+    return 'data:image/jpeg;base64,' + base64.b64encode(out.read_bytes()).decode() if out.exists() else ''
+
+
+CSS = ('<style>body{margin:0;background:#111;color:#eee;font:15px/1.45 "Noto Sans","Nirmala UI",sans-serif}h1{font-size:18px;padding:12px 16px;margin:0}'
+       'section{margin:10px 12px 18px;background:#1c1c1c;border-radius:10px;overflow:hidden}.img img{width:100%;display:block}'
+       '.nf{padding:40px;text-align:center;color:#888;background:#222}.b{padding:10px 12px}.m{color:#9a9a9a;font-size:12.5px;margin:4px 0}'
+       '.st{padding:1px 8px;border-radius:9px;font-size:12px;color:#fff}.d{color:#cfcfcf;margin:6px 0}</style>')
+
+
+def assets_page(a, kit, media):
+    rows = read_csv(kit / 'assets.csv')
+    want = a.assets
+    status = {r['shot']: r for r in read_csv(media / 'status.csv')} if (media / 'status.csv').exists() else {}
+    cards = []
+    for r in rows:
+        if r['type'] == 'voice' or (want != 'all' and r['type'] != want):
+            continue
+        pic = None
+        for folder in ('portraits', 'sheets', 'plates', 'plate', 'frames'):
+            for ext in ('.png', '.jpg', '.jpeg', '.webp'):
+                p = media / folder / (r['id'] + ext)
+                if p.exists():
+                    pic = p; break
+            if pic:
+                break
+        st = status.get(r['id'], {}).get('status') or r['status']
+        col = {'LOCKED': '#2e7d32', 'REDO': '#c62828'}.get(st, '#616161')
+        img = thumb(pic, a.embed)
+        cards.append('<section><div class="img">%s</div><div class="b"><b>%s</b> <span class="st" style="background:%s">%s</span> %s · %s'
+                     '<p class="d">%s</p><p class="m">used in: %s</p><p class="m">%s</p></div></section>' % (
+                         '<img src="%s" loading="lazy">' % img if img else '<div class="nf">not made yet</div>', html.escape(r['id']), col,
+                         html.escape(st), html.escape(r['name_hi']), html.escape(r['name_en']), html.escape(r['visual_spec']),
+                         html.escape(r['used_in']), html.escape(r['notes'])))
+    title = 'Assets %s' % want
+    page = ('<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
+            '<title>%s</title>%s</head><body><h1>%s · %d · answer with ids ("SHEET_DRP_C redo: earrings")</h1>%s</body></html>') % (
+        html.escape(title), CSS, html.escape(title), len(cards), ''.join(cards))
+    out = Path(a.out) if a.out else media / 'pages' / ('ASSETS_%s.html' % want)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(page, encoding='utf-8')
+    print('wrote %s (%d assets, %.0f KB)' % (out, len(cards), out.stat().st_size / 1024))
+
+
+def main():
+    here = Path(__file__).resolve().parent
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument('--seq', default='all')
+    ap.add_argument('--kit', default=str(here.parent))
+    ap.add_argument('--media', default=None)
+    ap.add_argument('--embed', action='store_true')
+    ap.add_argument('--out', default=None)
+    ap.add_argument('--assets', default=None, help='asset approval page: char, sheet, place, object, weapon, vehicle, animal, crowd or all')
+    a = ap.parse_args()
+    kit = Path(a.kit); media = Path(a.media or kit.resolve().parent / 'media')
+    if a.assets:
+        return assets_page(a, kit, media)
+    seqs = sorted(kit.glob('SEQ_*')) if a.seq == 'all' else [kit / a.seq]
+    lines = {r['id']: r for r in read_csv(kit / 'lines.csv')}
+    status = {r['shot']: r for r in read_csv(media / 'status.csv')} if (media / 'status.csv').exists() else {}
+    qc = {}
+    if (media / 'qc_log.csv').exists():
+        with open(media / 'qc_log.csv', encoding='utf-8') as f:
+            for r in csv.DictReader(f):
+                qc[r['shot']] = r
+    cards = []
+    for sq in seqs:
+        for s in read_csv(sq / 'shots.csv'):
+            fr = None
+            for stem in (s['frame_id'], s['shot']):
+                for ext in ('.png', '.jpg', '.jpeg', '.webp'):
+                    p = media / 'frames' / (stem + ext)
+                    if p.exists():
+                        fr = p; break
+                if fr:
+                    break
+            st = status.get(s['shot'], {})
+            q = qc.get(s['shot'], {})
+            ln = lines.get(s['line_id']) if s.get('line_id') and s['line_id'] != '-' else None
+            col = {'LOCKED': '#2e7d32', 'CLIP OK': '#2e7d32', 'FRAME OK': '#1565c0', 'REDO': '#c62828'}.get(st.get('status', ''), '#616161')
+            img = thumb(fr, a.embed)
+            cards.append(
+                '<section><div class="img">%s</div><div class="b"><div class="h"><b>%s</b> <span class="st" style="background:%s">%s</span> '
+                '<span class="m">%s · %s s × %s · %s · %s</span></div>%s<p class="d">%s</p>%s<p class="m">qc: %s %s</p><p class="m">%s</p></div></section>' % (
+                    '<img src="%s" loading="lazy">' % img if img else '<div class="nf">frame not made yet</div>',
+                    html.escape(s['shot']), col, html.escape(st.get('status', 'TODO')), html.escape(s['kind']), s['sec'], s['takes'],
+                    html.escape(s['platform_hint']), html.escape(s['priority']),
+                    ('<p class="ln">%s <span class="m">(%s · CE %s · %s)</span></p>' % (html.escape(ln['text_hi']), html.escape(ln['speaker']), ln['source'], ln['flag'])) if ln else '',
+                    html.escape(s['frame_prompt'].split('. One single continuous shot')[0])[:420] + ('<br><span class="m">camera: %s · light: %s · %s · %s</span>' % (
+                        html.escape(s.get('camera', '-')), html.escape(s.get('light', '-')), html.escape(s.get('chain', '-')), html.escape(s.get('make_order', '-'))) if s.get('camera') else ''),
+                    ('<p class="m">note: %s</p>' % html.escape(st['note'])) if st.get('note') else '',
+                    html.escape(q.get('result', '-')), html.escape(q.get('flags', '')), html.escape('used in: ' + s['used_in'])))
+    title = 'Storyboard %s' % (a.seq if a.seq != 'all' else 'Handoff 1')
+    page = ('<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>%s</title>'
+            '<style>body{margin:0;background:#111;color:#eee;font:15px/1.45 "Noto Sans","Nirmala UI",sans-serif}h1{font-size:18px;padding:12px 16px;margin:0}'
+            'section{margin:10px 12px 18px;background:#1c1c1c;border-radius:10px;overflow:hidden}.img img{width:100%%;display:block}'
+            '.nf{padding:40px;text-align:center;color:#888;background:#222}.b{padding:10px 12px}.h{display:flex;flex-wrap:wrap;gap:6px;align-items:center}'
+            '.st{padding:1px 8px;border-radius:9px;font-size:12px;color:#fff}.m{color:#9a9a9a;font-size:12.5px;margin:4px 0}'
+            '.ln{font-size:18px;color:#f3d28a;margin:8px 0}.d{color:#cfcfcf;margin:6px 0}</style></head><body><h1>%s · %d shots</h1>%s</body></html>') % (
+        html.escape(title), html.escape(title), len(cards), ''.join(cards))
+    out = Path(a.out) if a.out else media / 'pages' / ('%s.html' % (a.seq if a.seq != 'all' else 'HANDOFF1'))
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(page, encoding='utf-8')
+    print('wrote %s (%d shots, %.0f KB)' % (out, len(cards), out.stat().st_size / 1024))
+
+
+if __name__ == '__main__':
+    sys.exit(main())

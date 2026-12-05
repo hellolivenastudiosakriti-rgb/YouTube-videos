@@ -1,0 +1,32 @@
+﻿# id: HT1-SQ_EXILE-ASSETS · version: 1.0 · date: 2026-12-05 · status: READY
+asset,type,status,name_en,shots
+YUD_D,char,TO_MAKE,"Yudhishthira, king (dice hall)",TT-EXL-01
+BHM_D,char,TO_MAKE,"Bhima, prince (dice hall)",TT-EXL-01 TT-EXL-03 TT-EXL-08
+ARJ_D,char,TO_MAKE,"Arjuna, prince (dice hall, Khandava)",TT-EXL-01 TT-EXL-04
+NAK_D,char,TO_MAKE,Nakula (dice hall),TT-EXL-01 TT-EXL-08
+SAH_D,char,TO_MAKE,Sahadeva (dice hall),TT-EXL-01 TT-EXL-08
+DRP_C,char,TO_MAKE,"Draupadi, single garment (dice hall)",TT-EXL-01 TT-EXL-02
+DHM_A,char,TO_MAKE (full-length only),"Dhaumya, family priest",TT-EXL-01
+X_CITIZENS,crowd,TO_MAKE,Citizens of Hastinapura,TT-EXL-01
+LOC_HASTINAPURA_GATE,place,TO_MAKE,Gate and royal road of Hastinapura,TT-EXL-01
+ARJ_E,char,TO_MAKE,"Arjuna in the forest (Kirata, Yaksha lake)",TT-EXL-05 TT-EXL-06 TT-EXL-07 TT-EXL-08
+SHV_A,char,TO_MAKE,The radiant hunter (Kirata),TT-EXL-05 TT-EXL-06
+CR_BOAR,animal,TO_MAKE,The giant boar (Muka),TT-EXL-05
+OBJ_GANDIVA,weapon,CANDIDATE,Gandiva,TT-EXL-05 TT-EXL-06 TT-EXL-10
+LOC_INDRAKILA,place,TO_MAKE,Indrakila in the Himalaya,TT-EXL-05 TT-EXL-06 TT-EXL-07
+YUD_E,char,TO_MAKE,Yudhishthira in the forest (Yaksha lake),TT-EXL-08 TT-EXL-09
+CR_CRANE,animal,TO_MAKE,White crane at the lake,TT-EXL-08
+LOC_DVAITA_LAKE,place,TO_MAKE,The lake of the Yaksha,TT-EXL-08 TT-EXL-09
+ARJ_G,char,TO_MAKE,Arjuna at the Virata cattle raid,TT-EXL-10
+UTR_A,char,TO_MAKE,"Uttara, prince of Matsya (charioteer)",TT-EXL-10
+X_ARMY,crowd,TO_MAKE,Soldiers of both hosts,TT-EXL-10 TT-EXL-11
+LOC_VIRATA_PLAINS,place,TO_MAKE,Plains of Matsya,TT-EXL-10 TT-EXL-11
+KRS_B,char,TO_MAKE,"Krishna, envoy (Udyoga)",TT-EXL-12 TT-EXL-13
+BHS_C,char,TO_MAKE,"Bhishma at court (dice hall, embassy)",TT-EXL-12
+DRO_C,char,TO_MAKE,Drona at court,TT-EXL-12
+VID_B,char,TO_MAKE,Vidura,TT-EXL-12
+SNJ_B,char,TO_MAKE,"Sanjaya, bard (lament, embassy)",TT-EXL-12
+X_KINGS,crowd,TO_MAKE,Kings and nobles,TT-EXL-12
+LOC_HASTINAPURA_COURT,place,TO_MAKE,Royal assembly hall of Hastinapura,TT-EXL-12 TT-EXL-14
+KUN_D,char,TO_MAKE (only if EXL-13 is made),"Kunti, queen mother (ALT shot)",TT-EXL-13
+DUR_D,char,TO_MAKE,"Duryodhana, king (Udyoga)",TT-EXL-14

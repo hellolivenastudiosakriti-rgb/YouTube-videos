@@ -1,0 +1,15 @@
+﻿# id: HT1-SQ_RISE-ASSETS · version: 1.0 · date: 2026-12-05 · status: READY
+asset,type,status,name_en,shots
+X_KINGS,crowd,TO_MAKE,Kings and nobles,TT-RISE-01 TT-RISE-04
+OBJ_GREAT_BOW,weapon,TO_MAKE,The svayamvara bow,TT-RISE-01 TT-RISE-02
+OBJ_YANTRA_TARGET,object,TO_MAKE,Svayamvara device and golden target,TT-RISE-01 TT-RISE-03
+LOC_SVAYAMVARA_ARENA,place,TO_MAKE,"Svayamvara arena, Kampilya",TT-RISE-01 TT-RISE-02 TT-RISE-04
+ARJ_C,char,TO_MAKE,Arjuna as young brahmin (svayamvara),TT-RISE-02
+DRP_A,char,TO_MAKE,"Draupadi, bride (svayamvara)",TT-RISE-04
+OBJ_CHARIOT_ARJUNA,vehicle,CANDIDATE,Arjuna's chariot,TT-RISE-05 TT-RISE-06
+LOC_KHANDAVA,place,TO_MAKE,Khandava forest burning,TT-RISE-05 TT-RISE-06
+ARJ_D,char,TO_MAKE,"Arjuna, prince (dice hall, Khandava)",TT-RISE-06
+KRS_A,char,TO_MAKE,"Krishna, young prince (Khandava)",TT-RISE-06
+OBJ_GANDIVA,weapon,CANDIDATE,Gandiva,TT-RISE-06
+DRP_B,char,TO_MAKE,"Draupadi, empress of Indraprastha",TT-RISE-07
+LOC_MAYA_SABHA,place,TO_MAKE,"Maya Sabha, Indraprastha",TT-RISE-07

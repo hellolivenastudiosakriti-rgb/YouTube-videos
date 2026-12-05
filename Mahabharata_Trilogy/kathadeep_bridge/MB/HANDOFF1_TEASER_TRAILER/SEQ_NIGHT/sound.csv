@@ -1,0 +1,5 @@
+﻿# id: HT1-SQ_NIGHT-SOUND · version: 1.0 · date: 2026-12-05 · status: READY
+id,type,prompt,sec,loop,reuse,level_lufs,used_at,notes
+AMB_NIGHT_ROOM,AMB,"Small stone room at night: the soft hiss and flutter of one oil lamp flame, crickets outside, very quiet. High-end cinema sound design, clean, wide stereo, no music, no voices.",20,yes,SFX_AMB_PALACE_NIGHT,-32,TT-NGT-01 TT-NGT-02 TT-NGT-03 TT-NGT-04 TT-NGT-05 TT-NGT-06 TT-NGT-07,
+SFX_JACKAL,SFX,"A single jackal howling far away in the night, lonely. High-end cinema sound design, clean, wide stereo, no music, no voices.",3,no,NEW,-24,TT-NGT-02@5.0,
+SFX_LAMP_OUT,SFX,"A small oil-lamp flame guttering and going out with a tiny soft puff, then silence. High-end cinema sound design, clean, wide stereo, no music, no voices.",2,no,NEW,-24,TT-NGT-07@3.2,

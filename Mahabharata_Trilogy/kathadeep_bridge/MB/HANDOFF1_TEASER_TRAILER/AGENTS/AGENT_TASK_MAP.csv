@@ -1,0 +1,32 @@
+﻿# id: HT1-AGENT-TASK-MAP · version: 1.0 · date: 2026-12-05 · status: READY
+task,stage,trigger,maker,checker,inputs,outputs,gate,token_class
+T01,G1,kit received; a line or card changes,canon-keeper,OWNER,lines.csv; cards.csv; SEQ_*/screenplay.md,media\canon\signoff_<date>.csv,G1: every line and card OK before any frame,medium
+T02,G1 S8,"a line misses its slot, fails canon or fails STT",story-dialogue,canon-keeper,lines.csv row; media\stt\<shot>.json,media\lines\repairs_<date>.csv,canon-keeper OK,small
+T03,DUB,Hindi master approved,story-dialogue,canon-keeper,DUBS/dub_script.csv; lines.csv,media\lines\native_check_<lang>.md,owner: native speaker for te and ta,large
+T04,S3,before S3,look-design,red-team,assets.csv; CINEMA_CRAFT/CONTINUITY_PROTOCOL.md; LOOK_BIBLE.md,media\look\s3_requests_<date>.csv,red-team review,medium
+T05,S3,S3 requests reviewed,DIRECTOR,look-design,media\look\s3_requests_<date>.csv,media\portraits; media\sheets; media\plates,owner on storyboard --assets pages,small
+T06,S4,portraits approved,sound,qc-inspector,voices.csv; lines.csv; lexicon.csv; SOUND_BIBLE.md,media\voice\<line>_t<n>.wav (3 candidates per speaker),owner picks by ear,medium
+T07,DAY0,kit READY and S3 approved,DIRECTOR,qc-inspector,DAY0_TESTS.csv; DAY0_TESTS.md,media\day0\*; EXEC_REPORT_<date>.md,owner reads the report,medium
+T08,DAY0,Day-0 spend done,production-office,DIRECTOR,media\ledger_vids.csv; media\ledger_flow.csv,BRAIN\STATE.md numbers; CAPACITY update note,-,small
+T09,S5,"per scene after S3: master first, then make_order",DIRECTOR,look-design,CINEMA_CRAFT/shot_design.csv; SEQ_*/shots.csv frame_prompt; ref_stack_frame,media\frames\F-<shot>_v<n>.png,owner on storyboard --seq pages,small
+T10,S5,each frame downloaded,look-design,red-team,CINEMA_CRAFT/scene_dna.csv; CINEMA_CRAFT/shot_design.csv; the frame,media\look\frame_check_<date>.csv,red-team before the owner,medium
+T11,S5 S7,"a prompt is new, refused or changed",prompt-smith,red-team,SEQ_*/shots.csv row; CINEMA_CRAFT/REALISM_PLAYBOOK.md; CINEMA_CRAFT/camera_library.csv,media\prompts\changes_<date>.csv; edited shots.csv,red-team; check_kit READY,small
+T12,S7,an action take fails twice; a set-piece changes,action-unit,red-team,ACTION_BIBLE.md; SEQ_WAR/shots.csv; media\qc_log.csv,media\action\<shot>_plan.md,red-team,medium
+T13,S6,voices picked and frames approved,editorial-post,qc-inspector,EDIT_*/edit_plan.csv; media\frames; temp TTS,media\builds\HT1_<EDIT>_hi_1920x1080_v<n>.mp4 (animatic),owner approves timing,medium
+T14,S7,frame approved,DIRECTOR,qc-inspector,SEQ_*/shots.csv motion_prompt; ref_stack_motion,media\clips\<shot>_t<n>.mp4,qc-inspector PASS,small
+T15,S7,every take downloaded,qc-inspector,-,media\clips; QC_SPEC.md; SEQ_*/qc.csv,media\qc_log.csv rows; contact sheets,only FLAG takes viewed by eye,small
+T16,S7,all takes of a scene pass QC,look-design,red-team,CINEMA_CRAFT/scene_dna.csv; contact sheets,media\look\frame_check_<date>.csv (takes vs DNA),-,small
+T17,S8,ON take picked,sound,qc-inspector,media\picks.csv; voices.csv; lexicon.csv,media\voice\<line>_t<n>.wav (STS); media\stt\<shot>.json,STT matches the line,medium
+T18,S9,picture of a unit locked,sound,qc-inspector,sounds.csv; SEQ_*/music.csv; SOUND_BIBLE.md,media\sfx\<id>.wav; stems,owner by ear,medium
+T19,S10,every shot of the edit picked,editorial-post,qc-inspector,media\picks.csv; EDIT_*/edit_plan.csv; media\grade_trims.csv,media\builds\HT1_<EDIT>_hi_1920x1080_v<n>.mp4 (draft),owner review page,large
+T20,S10,draft built,qc-inspector,-,the draft; EDIT_*/edit_plan.csv,media\seams\<EDIT>_seams.html and .csv; suggested trims,-,small
+T21,S10,the seam page shows flags,editorial-post,qc-inspector,media\seams\<EDIT>_seams.csv; media\grade_trims.csv,approved trims; rebuilt draft,seams re-checked,small
+T22,S10,draft and seams ready,red-team,OWNER,the draft; seams page; CANON_POLICY.md; RISK_REGISTER.md,media\redteam\S10_<date>.md,no open block,medium
+T23,S11,owner approves the draft,editorial-post,qc-inspector,draft notes; BUILD_SPEC.md,final masters + en and hi .srt,owner approves the master,large
+T24,CUT,masters approved,editorial-post,qc-inspector,CUTDOWNS/cutdowns.csv,TZ_60 TZ_30 TZ_15 TZ_V45 TR_60 TR_30 TR_15 TR_06 masters,owner,medium
+T25,S12,master approved,production-office,red-team,RELEASE.md; media\licence_log.csv,release checklist; licence log rows,owner,small
+T26,S12,"titles, descriptions or thumbnails drafted",DIRECTOR,red-team,RELEASE.md; CANON_POLICY.md,thumbnails; titles; descriptions,owner,small
+T27,S12,owner says go,DIRECTOR,OWNER,masters; RELEASE.md,uploads (scheduled),owner,small
+T28,ALL,after each submit batch,production-office,DIRECTOR,spend notes from the DIRECTOR,media\ledger_vids.csv; media\ledger_flow.csv; BRAIN\STATE.md,-,small
+T29,ALL,session start and end; disk below 20 GB,librarian,DIRECTOR,BRAIN\*; MANIFEST.csv; media listing,BRAIN\INDEX.md; BRAIN\CHANGELOG.md; media\_quarantine\<date>\NOTE.md,-,small
+T30,ALL,after any edit of the kit,librarian,DIRECTOR,the kit,CHECK_REPORT.md; MANIFEST.csv,verdict READY,small

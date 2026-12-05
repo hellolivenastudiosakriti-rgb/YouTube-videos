@@ -1,0 +1,13 @@
+﻿# id: HT1-SQ_EXILE-SOUND · version: 1.0 · date: 2026-12-05 · status: READY
+id,type,prompt,sec,loop,reuse,level_lufs,used_at,notes
+AMB_HALL,AMB,"Vast royal stone hall in the late afternoon: a soft airy room tone, faint rustle of silk, an occasional creak of a wooden seat, the soft hiss of distant oil lamps, nobody speaking. High-end cinema sound design, clean, wide stereo, no music, no voices.",20,yes,SFX_AMB_ROOM_TONE (check),-30,TT-EXL-14,
+AMB_ROAD_GREY,AMB,"A dusty road outside an ancient city on a grey morning: low wind, shuffling footsteps on dust, distant birds. High-end cinema sound design, clean, wide stereo, no music, no voices.",20,yes,NEW,-30,TT-EXL-01 TT-EXL-02 TT-EXL-03 TT-EXL-04,
+AMB_SNOW_WIND,AMB,"High Himalayan slope: cold whistling wind through pines, fine snow hiss, vast silence. High-end cinema sound design, clean, wide stereo, no music, no voices.",20,yes,SFX_AMB_HIMALAYA,-30,TT-EXL-05 TT-EXL-06 TT-EXL-07,
+AMB_LAKE_DUSK,AMB,"A still forest lake at dusk: gentle water lapping, crickets, frogs, a soft breeze in reeds. High-end cinema sound design, clean, wide stereo, no music, no voices.",20,yes,NEW,-32,TT-EXL-08 TT-EXL-09,
+AMB_PLAIN_NOON,AMB,"Open grazing plain at noon: dry wind, cattle lowing far away, insects. High-end cinema sound design, clean, wide stereo, no music, no voices.",20,yes,NEW,-30,TT-EXL-10 TT-EXL-11 TT-EXL-13,
+SFX_RISER_LIGHT,SFX,"A slow cinematic riser of air and shimmering high harmonics growing into a vast bright roar, like a dawn exploding. High-end cinema sound design, clean, wide stereo, no music, no voices.",6,no,SFX_SUN_BLAZE / SFX_VISHVARUPA,-24,TT-EXL-07@1.0 TT-EXL-12@0.0,
+SFX_SUB_SWELL,SFX,"A deep sub-bass swell rising and blooming, felt more than heard. High-end cinema sound design, clean, wide stereo, no music, no voices.",4,no,SFX_PRESSURE_BOOM,-24,TT-EXL-12@0.5,
+SFX_ARROWS_RAPID,SFX,"A master archer shooting in rapid succession: a fast rhythm of bowstring twangs and arrow whooshes. High-end cinema sound design, clean, wide stereo, no music, no voices.",4,no,NEW,-24,TT-EXL-06@0.5,
+SFX_BOAR_CHARGE,SFX,"A huge wild boar charging through deep snow: heavy thundering hooves, snorting breath, crunching snow. High-end cinema sound design, clean, wide stereo, no music, no voices.",3,no,NEW,-24,TT-EXL-05@0.0,
+SFX_TWO_ARROWS,SFX,"Two arrows striking a heavy animal at the same instant, a double thud, then a heavy body falling into deep snow. High-end cinema sound design, clean, wide stereo, no music, no voices.",2,no,NEW,-24,TT-EXL-05@3.2,
+SFX_CHARIOT_RUN,SFX,"An ancient war chariot racing past: galloping horses, rattling wooden wheels with bronze rims, creaking harness. High-end cinema sound design, clean, wide stereo, no music, no voices.",5,no,SFX_CHARIOT_ROLL,-24,TT-EXL-10@0.0,

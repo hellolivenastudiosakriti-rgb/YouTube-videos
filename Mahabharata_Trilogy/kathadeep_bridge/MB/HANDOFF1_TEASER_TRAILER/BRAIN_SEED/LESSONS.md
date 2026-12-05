@@ -1,0 +1,39 @@
+# BRAIN · LESSONS
+id: HT1-BRAIN-LESSONS · version: 1.0 · date: 2026-12-05 · status: READY
+
+One line per lesson: what went wrong → the rule. Any agent proposes; the DIRECTOR appends.
+
+## From the failure catalogue (MB2 §8)
+| Id | Lesson |
+|---|---|
+| F01 | "then" in a picture prompt makes two moments → one picture, one moment |
+| F02 | missing light or weather drifts between shots → state both in every frame; restate place, people and light in every shot of a scene |
+| F03 | "no X" brings X; a named unwanted object appears → positive wording; never name what you do not want |
+| F04 | busy plate backgrounds leak into video → character plates on a plain background |
+| F05 | chariots, bows, thrones and banners drift (six horses, wrong canopy) → a locked object plate attached to every frame that shows it |
+| F06 | a back view plus "turns" invents a face → show a profile and say which way he turns |
+| F07 | a push-in on a tiny far figure became a deity picture → static shot |
+| F08 | a plain black sky grows stars → "the dark sky stays plain" |
+| F09 | battle or fire words in a calm place turn it into a battlefield → keep them out |
+| F10 | motion: time the beats; the action ends inside the line; strong visible actions; one move that agrees with the end picture; never "tripod" or "locked-off"; write counts; key shots 6-8 s; inspect the last third |
+| F11 | a clip made from the last frame of another drifts more each time → never |
+| F12 | harmless prompts get refused (a child, a dark ocean) → soften twice, then change the shot |
+| F13 | the model drops, repeats or swaps words and mispronounces Sanskrit → 8-15 words per 8-15 s; STT readback; trim, TTS splice or retake; echo → isolate first |
+| F14 | native audio is unreliable → ambience only for what is seen; no stray bells |
+| F15 | edit: shot = voice + 0.35-0.5 s; slow at most 1.15× plain, 2× with frame blending; never freeze |
+| F16 | operations: map downloads by the generator's title; log every spend; a missing file is usually a blocked download; read the account and balance on the page before submitting |
+
+## Added by the Brain (5 Dec)
+| Id | Lesson |
+|---|---|
+| B01 | libass misplaces Devanagari matras → cards and subtitles typeset by headless Chrome |
+| B02 | `background-clip:text` on a parent paints hidden letters → the gold gradient sits on each akshara |
+| B03 | a take shorter than its row breaks the cut → 0.3 s handles inside every raw clip; short takes are flagged, never frozen |
+| B04 | "cinematic" tells the model nothing → name size, angle, lens, one move and the light source |
+| B05 | too many push-ins made the cut monotonous → mix static, lateral, crane, arc; push-ins kept for the turns of the story |
+| B06 | a line was staged in the wrong room → check the CE location of every line before designing its shot |
+| B07 | the same code meant three things (C1 = Day-0 test, canon conflict, chain) → one code family per thing (J for joins) |
+| B08 | modern light words (neon, fluorescent, flash) pull modern looks → the period versions in `lighting_library.csv` |
+| B09 | a word search for a move matched "archer" as "arc" → edit the camera sentence as a whole, never by keyword |
+| B10 | a test build left files in `tools\` → builds go to `media\builds\` only |
+| B11 | loudnorm read -14.0 but the R128 meter read -13.2 on a 6 s cut → build_edit trims the gain to the R128 meter (the one QC and platforms use) |

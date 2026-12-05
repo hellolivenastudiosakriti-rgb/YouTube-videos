@@ -1,0 +1,812 @@
+#!/usr/bin/env python3
+"""build_edit.py: build an animatic, draft or final of any Handoff-1 edit straight from the kit's CSV files.
+id: HT1-TOOL-BUILD · version: 1.0 · date: 2026-12-05 · status: READY
+
+Needs Python 3.9+, ffmpeg and ffprobe on PATH, and Chrome or Edge (Devanagari cards are typeset by headless Chrome).
+No network, no keys. It only reads the kit and the media folder and writes the output file and a report.
+
+  python build_edit.py TEASER  --kit <HANDOFF1 folder> --media <media folder> --mode animatic
+  python build_edit.py TRAILER --mode draft
+  python build_edit.py TZ_V45  --vertical --subs hi --mode final
+  python build_edit.py TR_06   --selftest            (synthetic media: proves ffmpeg + Chrome work; 1-3 min)
+
+Edits: TEASER TRAILER TZ_60 TZ_30 TZ_15 TZ_V45 TR_60 TR_30 TR_15 TR_06
+Modes: animatic = frames (stills) where clips are missing, else slates; Hindi subtitles burned in (S6 gate; never published)
+       draft    = clips where present, slates elsewhere; temp native clip audio for ON rows without an STS file
+       final    = every clip, voice, sound and cue must exist, otherwise it stops and lists what is missing
+Media folder, everything named by id (BUILD_SPEC.md §2):
+  picks.csv           optional: shot,file,in_s[,edit,item]   (chosen take and in-point; edit/item rows override)
+  clips/<shot>.mp4    chosen take when picks.csv has no row     frames/<frame_id or shot>.png|jpg  (animatic)
+  voice/<line>.wav    OFF and WALLA lines (picked TTS take)     voice/<shot>.wav  ON shots: STS of the chosen take, full length
+  stt/<shot>.json     optional STT words (ElevenLabs or Whisper JSON): sets ON in-points automatically
+  sfx/<id>.wav|mp3    sounds and ambience beds                  music/<cue>.wav|mp3  music cues
+  plate/TT-GFX-01.mp4 optional ember plate (else the clip of TT-GFX-01)
+"""
+import argparse, csv, glob, hashlib, io, json, math, os, re, shutil, struct, subprocess, sys, tempfile, wave
+from pathlib import Path
+
+FPS = 24
+LEVELS = {'voice': -17.0, 'amb': -30.0, 'music': -25.0, 'walla': -30.0}
+EDITS = ['TEASER', 'TRAILER', 'TZ_60', 'TZ_30', 'TZ_15', 'TZ_V45', 'TR_60', 'TR_30', 'TR_15', 'TR_06']
+AUDIO_EXT = ('.wav', '.mp3', '.m4a', '.flac')
+TITLE_AKSHARAS = ['म', 'हा', 'भा', 'र', 'त']
+WARN = []
+
+
+# ------------------------------------------------------------------ small helpers
+def read_csv(path):
+    with open(path, encoding='utf-8-sig') as f:
+        text = f.read()
+    if text.startswith('#'):
+        text = text.split('\n', 1)[1]
+    return list(csv.DictReader(io.StringIO(text)))
+
+
+def tc(x):
+    x = (x or '').strip()
+    if not x or x == '-':
+        return 0.0
+    if ':' in x:
+        m, s = x.split(':')
+        return int(m) * 60 + float(s)
+    return float(x)
+
+
+def events(cell):
+    out = []
+    for tok in (cell or '').split():
+        if '@' in tok:
+            i, t = tok.split('@')
+            out.append((i, tc(t)))
+    return out
+
+
+def run(cmd, cwd=None, quiet=True):
+    p = subprocess.run(cmd, cwd=cwd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, encoding='utf-8', errors='replace')
+    if p.returncode != 0:
+        sys.stderr.write('\nCOMMAND FAILED:\n%s\n%s\n' % (' '.join(map(str, cmd)), p.stderr[-3000:]))
+        raise SystemExit(2)
+    return p.stderr if quiet else p.stdout
+
+
+def probe_dur(path):
+    out = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', str(path)],
+                         stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+    try:
+        return float(out.stdout.strip())
+    except ValueError:
+        return 0.0
+
+
+def has_audio(path):
+    out = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'a', '-show_entries', 'stream=index', '-of', 'csv=p=0', str(path)],
+                         stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+    return bool(out.stdout.strip())
+
+
+def find(folder, stem, exts):
+    for e in exts:
+        p = Path(folder) / (stem + e)
+        if p.exists():
+            return p
+    return None
+
+
+def norm_tok(w):
+    return re.sub(r'[\s\.,;:!?\'"“”‘’।॥—–…\-\u200c\u200d]', '', w).lower()
+
+
+# ------------------------------------------------------------------ chrome typesetting
+def find_chrome(arg):
+    cands = [arg, os.environ.get('CHROME_PATH')]
+    if os.name == 'nt':
+        for base in (os.environ.get('PROGRAMFILES', r'C:\Program Files'), os.environ.get('PROGRAMFILES(X86)', r'C:\Program Files (x86)'),
+                     os.environ.get('LOCALAPPDATA', '')):
+            cands += [os.path.join(base, r'Google\Chrome\Application\chrome.exe'), os.path.join(base, r'Microsoft\Edge\Application\msedge.exe')]
+    else:
+        cands += sorted(glob.glob('/opt/pw-browsers/chromium-*/chrome-linux64/chrome'), reverse=True)
+        cands += [shutil.which(x) for x in ('google-chrome', 'google-chrome-stable', 'chromium', 'chromium-browser', 'microsoft-edge')]
+        cands += ['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome']
+    for c in cands:
+        if c and os.path.exists(c):
+            return c
+    raise SystemExit('Chrome or Edge not found: pass --chrome PATH (it typesets the Devanagari cards).')
+
+
+FONTS = ("@import url('https://fonts.googleapis.com/css2?family=Rozha+One&family=Tiro+Devanagari+Hindi&family=Noto+Sans+Devanagari:wght@400;600&display=block');")
+
+
+def page(body, css, w, h, bg='transparent'):
+    return ('<!doctype html><html><head><meta charset="utf-8"><style>%s html,body{margin:0;width:%dpx;height:%dpx;overflow:hidden;background:%s}'
+            '.c{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}%s</style></head>'
+            '<body><div class="c">%s</div></body></html>') % (FONTS, w, h, bg, css, body)
+
+
+class Typesetter:
+    def __init__(self, chrome, tmp, w, h):
+        self.chrome, self.dir, self.w, self.h = chrome, Path(tmp) / 'type', w, h
+        self.dir.mkdir(parents=True, exist_ok=True)
+        self.prof = Path(tmp) / 'chrome-profile'
+
+    def png(self, html):
+        key = hashlib.sha1(html.encode('utf-8')).hexdigest()[:16]
+        out = self.dir / (key + '.png')
+        if out.exists():
+            return out
+        src = self.dir / (key + '.html')
+        src.write_text(html, encoding='utf-8')
+        cmd = [self.chrome, '--headless=new', '--disable-gpu', '--no-sandbox', '--hide-scrollbars', '--no-first-run', '--mute-audio',
+               '--force-device-scale-factor=1', '--window-size=%d,%d' % (self.w, self.h), '--default-background-color=00000000',
+               '--virtual-time-budget=6000', '--user-data-dir=%s' % self.prof, '--screenshot=%s' % out, src.resolve().as_uri()]
+        subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=120)
+        if not out.exists():
+            raise SystemExit('Chrome did not write %s; try --chrome with another browser path.' % out)
+        return out
+
+    def sub(self, text, vertical):
+        size, bottom = (58, 470) if vertical else (40, 30)
+        css = ('.c{justify-content:flex-end;padding-bottom:%dpx;box-sizing:border-box}.s{font:500 %dpx "Noto Sans Devanagari","Nirmala UI","Mangal",sans-serif;'
+               'color:#f4f4f4;width:%s;line-height:1.3;text-shadow:0 0 3px #000,0 0 3px #000,0 2px 6px rgba(0,0,0,.9)}') % (bottom, size, '88%' if vertical else '80%')
+        return self.png(page('<div class="s">%s</div>' % text.replace('\n', '<br>'), css, self.w, self.h))
+
+    def card(self, cid, text, vertical):
+        big = 1.0 if not vertical else 0.8
+        if cid == 'DISC':
+            hi, en = (text.split('\n\n', 1) + [''])[:2]
+            body = '<div class="d hi">%s</div><div class="d en">%s</div>' % (hi.replace('\n', '<br>'), en.replace('\n', '<br>'))
+            css = ('.d{color:#f2f2f2;width:78%%;line-height:1.55}.hi{font:400 %dpx "Noto Sans Devanagari","Nirmala UI","Mangal",sans-serif;margin-bottom:34px}'
+                   '.en{font:400 %dpx "Noto Sans","Segoe UI",sans-serif;color:#cfcfcf}') % (int(36 * big), int(30 * big))
+            return [self.png(page(body, css, self.w, self.h, '#000'))]
+        gold = ('background:linear-gradient(180deg,#FFE3A6 0%,#FFB23F 45%,#C9741E 75%,#8A4B12 100%);-webkit-background-clip:text;'
+                'background-clip:text;color:transparent;filter:drop-shadow(0 0 18px rgba(255,150,40,.45)) drop-shadow(0 0 2px rgba(255,190,90,.9));')
+        if cid == 'TITLE':
+            pngs = []
+            for k in range(1, len(TITLE_AKSHARAS) + 1):
+                # the gradient sits on each akshara: background-clip:text on the parent would paint hidden letters too
+                spans = ''.join('<span class="g"%s>%s</span>' % ('' if i < k else ' style="visibility:hidden"', a) for i, a in enumerate(TITLE_AKSHARAS))
+                css = ('.t{font:400 %dpx "Rozha One","Tiro Devanagari Hindi","Nirmala UI",serif;letter-spacing:2px;'
+                       'filter:drop-shadow(0 0 18px rgba(255,150,40,.45)) drop-shadow(0 0 2px rgba(255,190,90,.9))}.g{%s}') % (int(250 * big), gold.split('filter:')[0])
+                pngs.append(self.png(page('<div class="t">%s</div>' % spans, css, self.w, self.h)))
+            return pngs
+        size = 104 if len(text) < 22 else 80
+        if cid in ('CARD-5', 'CARD-R'):
+            size = 70
+        lines = text.replace('\n', '<br>')
+        css = '.t{font:400 %dpx "Tiro Devanagari Hindi","Noto Serif Devanagari","Nirmala UI",serif;%s width:84%%;line-height:1.35}' % (int(size * big), gold)
+        extra = ''
+        if cid == 'CARD-5':
+            extra = '<div class="s">महाभारत के समीक्षित संस्करण (BORI) पर आधारित</div>'
+            css += '.s{margin-top:28px;font:400 %dpx "Noto Sans Devanagari","Nirmala UI",sans-serif;color:#c9a36a}' % int(26 * big)
+        if cid == 'DISC-S':
+            css = '.t{font:400 %dpx "Noto Sans Devanagari","Nirmala UI",sans-serif;color:#eee;width:86%%;line-height:1.5}' % int(40 * big)
+            return [self.png(page('<div class="t">%s</div>' % lines, css, self.w, self.h, '#000'))]
+        return [self.png(page('<div class="t">%s</div>%s' % (lines, extra), css, self.w, self.h))]
+
+    def slate(self, r, line_text, why):
+        css = ('.k{font:600 64px "Noto Sans","Segoe UI",sans-serif;color:#e8e8e8}.i{font:400 34px "Noto Sans",sans-serif;color:#9aa;margin-top:10px}'
+               '.l{font:400 40px "Noto Sans Devanagari","Nirmala UI",sans-serif;color:#f5d48a;margin-top:36px;width:80%}'
+               '.w{font:600 26px "Noto Sans",sans-serif;color:#ff9b3d;margin-top:30px;letter-spacing:3px}')
+        body = '<div class="k">%s</div><div class="i">%s · %.1f s</div><div class="l">%s</div><div class="w">%s</div>' % (
+            r['src'], r['item'], r['dur'], line_text or '', why)
+        return self.png(page(body, css, self.w, self.h, '#161616'))
+
+
+# ------------------------------------------------------------------ kit loading
+class Kit:
+    def __init__(self, root):
+        self.root = Path(root)
+        self.lines = {r['id']: r for r in read_csv(self.root / 'lines.csv')}
+        self.cards = {r['id']: r for r in read_csv(self.root / 'cards.csv')}
+        self.shots, self.sounds = {}, {}
+        for p in sorted(self.root.glob('SEQ_*/shots.csv')):
+            for r in read_csv(p):
+                self.shots[r['shot']] = r
+        self.sounds = {r['id']: r for r in read_csv(self.root / 'sounds.csv')}
+        dp = self.root / 'DUBS' / 'dub_script.csv'
+        self.dubs = {r['id']: r for r in read_csv(dp)} if dp.exists() else {}
+        gp = self.root / 'CINEMA_CRAFT' / 'grades.csv'
+        g = read_csv(gp) if gp.exists() else []
+        self.grades = {r['grade']: ('' if r['ffmpeg_vf'] == '-' else r['ffmpeg_vf']) for r in g}
+        self.finish = g[0]['finish'] if g else 'noise=c0s=6:c0f=t,vignette=angle=PI/5'
+
+    def kept(self, lid):
+        # Sanskrit lines stay Sanskrit in every dub (U5): the Hindi master audio is reused
+        return (self.dubs.get(lid, {}).get('en', '') or '').startswith('[Sanskrit kept')
+
+    def plan(self, edit):
+        if edit in ('TEASER', 'TRAILER'):
+            rows = read_csv(self.root / ('EDIT_%s' % edit) / 'edit_plan.csv')
+            plan = [dict(item=r['item'], src=r['src'], kind=r['kind'], start=tc(r['start']), dur=float(r['dur']), speed=float(r['speed'] or 1),
+                         trans=r['transition'], lb=r['letterbox'], lines=events(r['lines']), fx=events(r['fx']), vx=0.5) for r in rows]
+            cues = []
+            for c in read_csv(self.root / ('EDIT_%s' % edit) / 'music.csv'):
+                hard = bool(re.search(r'hard stop|stops dead', c['notes'], re.I))
+                cues.append(dict(id=c['cue'], t_in=tc(c['t_in']), t_out=tc(c['t_out']), src_in=0.0, fi=2.0, fo=0.05 if hard else 2.5))
+            return plan, cues
+        rows = [r for r in read_csv(self.root / 'CUTDOWNS' / 'cutdowns.csv') if r['cut'] == edit]
+        if not rows:
+            raise SystemExit('No rows for %s in CUTDOWNS/cutdowns.csv' % edit)
+        plan = []
+        for r in rows:
+            kind = 'shot' if r['src'] in self.shots else ('black' if r['src'] == 'BLACK' else 'card')
+            plan.append(dict(item=r['item'], src=r['src'], kind=kind, start=tc(r['start']), dur=float(r['dur']), speed=1.0, trans='cut',
+                             lb=r['letterbox'], lines=events(r['lines']), fx=events(r['fx']), vx=float(r.get('v_crop_x') or 0.5)))
+        main_plan, main_cues = self.plan('TEASER' if edit.startswith('TZ') else 'TRAILER')
+        return plan, conform(plan, main_plan, main_cues)
+
+
+def conform(plan, main_plan, main_cues):
+    """Cut-down music: each row borrows the music that plays under the same item in the main edit (draft music edit)."""
+    by = {r['item']: r for r in main_plan}
+    pieces = []
+    for r in plan:
+        m = by.get(r['item'])
+        if not m:
+            continue
+        ms, me = m['start'], m['start'] + r['dur']
+        for c in main_cues:
+            a, b = max(ms, c['t_in']), min(me, c['t_out'])
+            if b - a > 0.05:
+                src_in = c['src_in'] + a - c['t_in']
+                at_end = abs(b - c['t_out']) < 0.05
+                pieces.append(dict(id=c['id'], t_in=r['start'] + a - ms, t_out=r['start'] + b - ms, src_in=src_in,
+                                   fi=2.0 if src_in < 0.01 else 0.15, fo=(c['fo'] if at_end else 0.3)))
+    merged = []
+    for p in pieces:
+        q = merged[-1] if merged else None
+        if q and q['id'] == p['id'] and abs(q['t_out'] - p['t_in']) < 0.02 and abs(q['src_in'] + q['t_out'] - q['t_in'] - p['src_in']) < 0.02:
+            q['t_out'], q['fo'] = p['t_out'], p['fo']
+        else:
+            merged.append(dict(p))
+    return merged
+
+
+# ------------------------------------------------------------------ media
+class Media:
+    def __init__(self, root, edit):
+        self.root = Path(root)
+        self.picks = {}
+        pk = self.root / 'picks.csv'
+        if pk.exists():
+            for r in read_csv(pk):
+                key = (r.get('edit') or '*', r.get('item') or '*', r['shot'])
+                self.picks[key] = (self.root / r['file'] if not os.path.isabs(r['file']) else Path(r['file']), float(r.get('in_s') or 0.3))
+        self.edit = edit
+
+    def clip(self, shot, item):
+        for key in ((self.edit, item, shot), ('*', '*', shot)):
+            if key in self.picks and self.picks[key][0].exists():
+                return self.picks[key]
+        p = find(self.root / 'clips', shot, ('.mp4', '.mov', '.webm'))
+        return (p, None) if p else (None, None)
+
+    def frame(self, shot, frame_id):
+        for stem in (frame_id, shot):
+            p = find(self.root / 'frames', stem, ('.png', '.jpg', '.jpeg', '.webp')) if stem else None
+            if p:
+                return p
+        return None
+
+    def audio(self, folder, stem):
+        return find(self.root / folder, stem, AUDIO_EXT)
+
+    def plate(self):
+        p = find(self.root / 'plate', 'TT-GFX-01', ('.mp4', '.mov'))
+        return p or self.clip('TT-GFX-01', '-')[0]
+
+    def stt_in(self, shot, line_text, offset):
+        p = self.root / 'stt' / (shot + '.json')
+        if not p.exists():
+            return None
+        try:
+            data = json.loads(p.read_text(encoding='utf-8'))
+        except ValueError:
+            return None
+        words = data.get('words') or [w for s in data.get('segments', []) for w in s.get('words', [])]
+        toks = [t for t in (norm_tok(x) for x in re.split(r'\s+', line_text)) if t]
+        if not toks:
+            return None
+        ws = [(norm_tok(w.get('text') or w.get('word') or ''), float(w.get('start', 0))) for w in words if (w.get('type', 'word') == 'word')]
+        for i, (t, st) in enumerate(ws):
+            if t == toks[0] and (len(toks) < 2 or (i + 1 < len(ws) and ws[i + 1][0] == toks[1])):
+                return max(0.0, st - offset)
+        return None
+
+
+# ------------------------------------------------------------------ loudness
+class Loud:
+    def __init__(self, cache):
+        self.path = Path(cache)
+        try:
+            self.db = json.loads(self.path.read_text(encoding='utf-8'))
+        except (OSError, ValueError):
+            self.db = {}
+
+    def lufs(self, f):
+        st = os.stat(f)
+        key = '%s|%d|%d' % (f, st.st_size, int(st.st_mtime))
+        if key not in self.db:
+            err = run(['ffmpeg', '-hide_banner', '-nostats', '-i', str(f), '-filter_complex', 'ebur128=framelog=quiet', '-f', 'null', '-'])
+            m = re.findall(r'I:\s+(-?[\d\.]+|-inf) LUFS', err)
+            v = float(m[-1]) if m and m[-1] != '-inf' else -70.0
+            self.db[key] = v
+            try:
+                self.path.write_text(json.dumps(self.db), encoding='utf-8')
+            except OSError:
+                pass
+        return self.db[key]
+
+    def gain(self, f, target):
+        i = self.lufs(f)
+        return 0.0 if i <= -69 else max(-30.0, min(30.0, target - i))
+
+
+def onsets(f, n=5, tmp=None):
+    """Times of the n strongest separated hits in an audio file (for the title reveal)."""
+    w = Path(tmp) / 'hits.wav'
+    run(['ffmpeg', '-y', '-v', 'error', '-i', str(f), '-ac', '1', '-ar', '8000', '-sample_fmt', 's16', str(w)])
+    with wave.open(str(w)) as wf:
+        data = wf.readframes(wf.getnframes())
+    s = struct.unpack('<%dh' % (len(data) // 2), data)
+    hop = 80
+    env = [math.sqrt(sum(x * x for x in s[i:i + hop]) / hop) for i in range(0, len(s) - hop, hop)]
+    flux = [max(0.0, env[i] - env[i - 1]) for i in range(1, len(env))]
+    order = sorted(range(len(flux)), key=lambda i: -flux[i])
+    picks = []
+    for i in order:
+        t = (i + 1) * hop / 8000.0
+        if all(abs(t - p) > 0.25 for p in picks):
+            picks.append(t)
+        if len(picks) == n:
+            break
+    return sorted(picks) if len(picks) == n else None
+
+
+# ------------------------------------------------------------------ builder
+class Builder:
+    def __init__(self, a):
+        self.a = a
+        self.kit = Kit(a.kit)
+        self.edit = a.edit
+        self.W, self.H = (1080, 1920) if a.vertical else (1920, 1080)
+        self.tmp = Path(tempfile.mkdtemp(prefix='build_%s_' % self.edit))
+        self.media = Media(a.media, self.edit)
+        self.type = Typesetter(find_chrome(a.chrome), self.tmp, self.W, self.H)
+        self.loud = Loud(Path(a.media) / '.loudness.json')
+        self.trims = {}
+        tp = Path(a.media) / 'grade_trims.csv'   # written by seam_check.py, approved by EDITORIAL_POST
+        if tp.exists():
+            for t in read_csv(tp):
+                if (t.get('approved') or '').strip().lower() in ('y', 'yes', '1', 'ok'):
+                    self.trims[t['shot']] = t
+        self.plan, self.cues = self.kit.plan(self.edit)
+        self.report, self.missing = [], []
+        self.add_disc()
+        self.T = max(r['start'] + r['dur'] for r in self.plan)
+
+    def add_disc(self):
+        has = [r for r in self.plan if r['src'] in ('DISC', 'DISC-S')]
+        mode = self.a.disc
+        runtime = sum(r['dur'] for r in self.plan if r['src'] not in ('DISC', 'DISC-S'))
+        if mode == 'none':
+            self.plan = [r for r in self.plan if r not in has]
+            return
+        if not has and mode in ('auto', 'last', 'first'):
+            cid = 'DISC' if runtime >= 44.5 else ('DISC-S' if runtime >= 14.5 else None)
+            if cid is None:
+                return
+            has = [dict(item='disclaimer', src=cid, kind='card', start=runtime, dur=5.0 if cid == 'DISC' else 2.0, speed=1.0, trans='cut',
+                        lb='-', lines=[], fx=[], vx=0.5)]
+            self.plan.append(has[0])
+        if mode == 'first':
+            d = has[0]
+            self.plan = [r for r in self.plan if r is not d]
+            for r in self.plan:
+                r['start'] += d['dur']
+                r['lines'] = [(i, t + d['dur']) for i, t in r['lines']]
+                r['fx'] = [(i, t + d['dur']) for i, t in r['fx']]
+            for c in self.cues:
+                c['t_in'] += d['dur']; c['t_out'] += d['dur']
+            d['start'] = 0.0
+            self.plan.insert(0, d)
+
+    # ---------- picture
+    def look(self, src):
+        """Scene grade + approved seam trim + shared film finish for one shot (the glue between AI clips)."""
+        f = []
+        grade_on = self.a.grade == 'on' or (self.a.grade == 'auto' and self.a.mode in ('draft', 'final'))
+        if grade_on:
+            g = self.kit.grades.get(self.kit.shots.get(src, {}).get('grade_tag', ''), '')
+            if g:
+                f.append(g)
+            t = self.trims.get(src)
+            if t:
+                num = lambda k, d: float(t.get(k) or d)
+                f.append('eq=brightness=%.3f:contrast=%.3f:saturation=%.3f:gamma=%.3f' % (num('brightness', 0), num('contrast', 1), num('saturation', 1), num('gamma', 1)))
+                w = num('warmth', 0)
+                if abs(w) > 1e-4:
+                    f.append('colorbalance=rm=%.3f:bm=%.3f' % (w, -w))
+        if self.a.finish == 'film' or (self.a.finish == 'auto' and self.a.mode == 'final'):
+            f.append(self.kit.finish)
+        return f
+
+    def vf_base(self, vx=0.5, lb='-', look=()):
+        f = []
+        if self.a.vertical:
+            f.append("crop='min(iw,ih*9/16)':ih:'max(0,min(iw-ih*9/16,iw*%.3f-ih*9/32))':0" % vx)
+        f.append('scale=%d:%d:force_original_aspect_ratio=increase:flags=lanczos,crop=%d:%d,setsar=1' % (self.W, self.H, self.W, self.H))
+        f.append('fps=%d' % FPS)
+        f += list(look)
+        if lb == '2.39' and not self.a.vertical:
+            bar = int(round((self.H - self.W / 2.39) / 2))
+            f.append('drawbox=x=0:y=0:w=iw:h=%d:color=black:t=fill,drawbox=x=0:y=ih-%d:w=iw:h=%d:color=black:t=fill' % (bar, bar, bar))
+        return f
+
+    def enc(self, n):
+        return ['-an', '-c:v', 'libx264', '-preset', self.a.preset, '-crf', '18', '-pix_fmt', 'yuv420p', '-r', str(FPS), '-frames:v', str(n)]
+
+    def seg_still(self, img, dur, out, vx=0.5, lb='-', look=()):
+        n = int(round(dur * FPS))
+        vf = ','.join(self.vf_base(vx, lb, look) + ['format=yuv420p'])
+        run(['ffmpeg', '-y', '-v', 'error', '-loop', '1', '-framerate', str(FPS), '-i', str(img), '-vf', vf] + self.enc(n) + [str(out)])
+
+    def seg_clip(self, clip, in_s, r, out):
+        n = int(round(r['dur'] * FPS))
+        src_len = r['dur'] * r['speed']
+        have = probe_dur(clip)
+        if in_s + src_len > have - 0.04:
+            WARN.append('%s: needs %.2f-%.2f s but the clip has %.2f s (end padded)' % (r['src'], in_s, in_s + src_len, have))
+        f = []
+        if abs(r['speed'] - 1.0) > 1e-3:
+            f.append('setpts=PTS/%s' % r['speed'])
+        f += self.vf_base(r['vx'], r['lb'], self.look(r['src'])) + ['tpad=stop_mode=clone:stop_duration=1', 'format=yuv420p']
+        run(['ffmpeg', '-y', '-v', 'error', '-ss', '%.3f' % in_s, '-i', str(clip), '-vf', ','.join(f)] + self.enc(n) + [str(out)])
+
+    def seg_card(self, r, out, idx):
+        n = int(round(r['dur'] * FPS))
+        c = self.kit.cards.get(r['src'], {})
+        pngs = self.type.card(r['src'], c.get('text', r['src']), self.a.vertical)
+        plate = None if r['src'] in ('DISC', 'DISC-S') else self.media.plate()
+        cmd = ['ffmpeg', '-y', '-v', 'error']
+        if plate:
+            pd = probe_dur(plate)
+            off = (idx * 1.7) % max(0.1, pd - r['dur'] - 0.1) if pd > r['dur'] + 0.2 else 0
+            cmd += ['-stream_loop', '-1', '-ss', '%.2f' % off, '-i', str(plate)]
+        else:
+            cmd += ['-f', 'lavfi', '-i', 'color=c=0x050505:s=%dx%d:r=%d' % (self.W, self.H, FPS)]
+            if r['src'] not in ('DISC', 'DISC-S'):
+                self.missing.append('plate TT-GFX-01 (cards on black)') if 'plate TT-GFX-01 (cards on black)' not in self.missing else None
+        for p in pngs:
+            cmd += ['-loop', '1', '-framerate', str(FPS), '-i', str(p)]
+        g = ['[0:v]%s[b0]' % ','.join(self.vf_base(r['vx'], '-'))]
+        times = [0.0] * len(pngs)
+        if r['src'] == 'TITLE':
+            hits = None
+            fx = self.media.audio('sfx', 'SFX_TITLE_HITS')
+            if fx:
+                hits = onsets(fx, 5, self.tmp)
+            times = hits or [0.0, 0.45, 0.9, 1.35, 1.8]
+            # the title row's sound starts at the row start (fx offset 0.0 in every plan)
+        last = 'b0'
+        for k, p in enumerate(pngs):
+            fade = 'fade=in:st=%.2f:d=%.2f:alpha=1' % (times[k], 0.12 if r['src'] == 'TITLE' else 0.25)
+            g.append('[%d:v]format=rgba,%s[t%d]' % (k + 1, fade, k))
+            en = ":enable='gte(t,%.3f)'" % times[k] if times[k] > 0 else ''
+            g.append('[%s][t%d]overlay=0:0%s[b%d]' % (last, k, en, k + 1))
+            last = 'b%d' % (k + 1)
+        g.append('[%s]format=yuv420p[v]' % last)
+        run(cmd + ['-filter_complex', ';'.join(g), '-map', '[v]'] + self.enc(n) + [str(out)])
+
+    def line_text(self, r):
+        return ' / '.join(self.kit.lines[i]['text_hi'] for i, t in r['lines'] if i in self.kit.lines)
+
+    def picture(self):
+        segs = []
+        for i, r in enumerate(self.plan):
+            out = self.tmp / ('seg_%03d.mp4' % i)
+            used = ''
+            if r['kind'] == 'black' or r['src'] == 'BLACK':
+                run(['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'color=c=black:s=%dx%d:r=%d' % (self.W, self.H, FPS)] + self.enc(int(round(r['dur'] * FPS))) + [str(out)])
+                used = 'black'
+            elif r['kind'] == 'card':
+                self.seg_card(r, out, i); used = 'card'
+            else:
+                clip, in_s = self.media.clip(r['src'], r['item'])
+                if clip and self.a.mode != 'animatic' or (clip and self.a.mode == 'animatic' and self.a.clips_in_animatic):
+                    if in_s is None:
+                        on = [l for l, t in r['lines'] if self.kit.lines.get(l, {}).get('kind') == 'ON']
+                        if on:
+                            off = on and next(t for l, t in r['lines'] if l == on[0]) - r['start']
+                            in_s = self.media.stt_in(r['src'], self.kit.lines[on[0]]['text_hi'], off)
+                    in_s = 0.3 if in_s is None else in_s
+                    r['in_s'] = in_s
+                    self.seg_clip(clip, in_s, r, out); used = 'clip %s @%.2f' % (clip.name, in_s)
+                else:
+                    sh = self.kit.shots.get(r['src'], {})
+                    fr = self.media.frame(r['src'], sh.get('frame_id'))
+                    if fr and self.a.mode == 'animatic':
+                        self.seg_still(fr, r['dur'], out, r['vx'], r['lb'], self.look(r['src'])); used = 'frame %s' % fr.name
+                    else:
+                        if self.a.mode == 'final':
+                            self.missing.append('clip %s' % r['src'])
+                        why = 'MISSING CLIP' if self.a.mode != 'animatic' else 'NO FRAME YET'
+                        self.seg_still(self.type.slate(r, self.line_text(r), why), r['dur'], out); used = 'slate'
+                        if self.a.mode != 'final':
+                            self.missing.append('%s %s' % ('frame' if self.a.mode == 'animatic' else 'clip', r['src']))
+            self.report.append((r, used))
+            segs.append(out)
+        lst = self.tmp / 'segs.txt'
+        lst.write_text(''.join("file '%s'\n" % s.name for s in segs), encoding='utf-8')
+        video = self.tmp / 'video.mp4'
+        run(['ffmpeg', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', lst.name, '-c', 'copy', video.name], cwd=str(self.tmp))
+        return video
+
+    # ---------- sound
+    def bus(self, name, ev):
+        out = self.tmp / ('bus_%s.wav' % name)
+        if not ev:
+            run(['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo', '-t', '%.3f' % self.T, str(out)])
+            return out
+        cmd, g = ['ffmpeg', '-y', '-v', 'error'], []
+        for k, e in enumerate(ev):
+            if e.get('loop'):
+                cmd += ['-stream_loop', '-1']
+            cmd += ['-i', str(e['file'])]
+            ln = max(0.05, e['len'])
+            fi, fo = min(e['fi'], ln / 2), min(e['fo'], ln / 2)
+            ms = int(round(e['at'] * 1000))
+            g.append('[%d:a]aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,atrim=start=%.3f:duration=%.3f,asetpts=PTS-STARTPTS,'
+                     'volume=%.2fdB,afade=t=in:st=0:d=%.3f,afade=t=out:st=%.3f:d=%.3f,adelay=%d:all=1[a%d]' % (
+                         k, e['src_in'], ln, e['gain'], max(0.01, fi), max(0.0, ln - fo), max(0.01, fo), ms, k))
+        g.append('%samix=inputs=%d:normalize=0:dropout_transition=0,apad=whole_dur=%.3f,atrim=duration=%.3f[o]' % (
+            ''.join('[a%d]' % k for k in range(len(ev))), len(ev), self.T, self.T))
+        script = self.tmp / ('bus_%s.txt' % name)
+        script.write_text(';\n'.join(g), encoding='utf-8')
+        run(cmd + ['-filter_complex_script', str(script), '-map', '[o]', '-ar', '48000', '-c:a', 'pcm_s16le', str(out)])
+        return out
+
+    def sound(self):
+        V, A, S, M = [], [], [], []
+        for r in self.plan:
+            # ON rows: the STS file of the chosen take, cut with the picture
+            on = [l for l, t in r['lines'] if self.kit.lines.get(l, {}).get('kind') == 'ON']
+            dub = self.a.lang != 'hi'
+            if dub and on and not all(self.kit.kept(l) for l in on):
+                on = []   # a dubbed ON line is placed like an OFF line from voice_<lang>/
+            if r['kind'] == 'shot' and on:
+                f = self.media.audio('voice', r['src'])
+                in_s = r.get('in_s', 0.3)
+                if f:
+                    V.append(dict(file=f, src_in=in_s, len=r['dur'], at=r['start'], gain=self.loud.gain(f, LEVELS['voice']), fi=0.02, fo=0.05))
+                else:
+                    clip = self.media.clip(r['src'], r['item'])[0]
+                    if clip and self.a.mode == 'draft' and has_audio(clip):
+                        V.append(dict(file=clip, src_in=in_s, len=r['dur'], at=r['start'], gain=self.loud.gain(clip, LEVELS['voice']), fi=0.02, fo=0.05))
+                        WARN.append('%s: TEMP native clip audio (no voice/%s.wav yet)' % (r['src'], r['src']))
+                    else:
+                        self.missing.append('voice/%s (STS of the take)' % r['src'])
+            for l, t in r['lines']:
+                x = self.kit.lines.get(l)
+                if not x or (x['kind'] == 'ON' and on):
+                    continue
+                f = self.media.audio('voice_%s' % self.a.lang, l) if dub and not self.kit.kept(l) else self.media.audio('voice', l)
+                if f:
+                    d = probe_dur(f)
+                    V.append(dict(file=f, src_in=0.0, len=min(d, self.T - t), at=t, gain=self.loud.gain(f, LEVELS['voice']), fi=0.01, fo=0.08))
+                else:
+                    self.missing.append('%s/%s' % ('voice_' + self.a.lang if dub and not self.kit.kept(l) else 'voice', l))
+            for i, t in r['fx']:
+                lvl = LEVELS['walla'] if i in self.kit.lines else float((self.kit.sounds.get(i, {}).get('level_lufs') or '-24').replace('+', ''))
+                f = self.media.audio('voice' if i in self.kit.lines else 'sfx', i)
+                if f:
+                    d = probe_dur(f)
+                    S.append(dict(file=f, src_in=0.0, len=min(d, self.T - t), at=t, gain=self.loud.gain(f, lvl), fi=0.005, fo=min(0.5, d / 3)))
+                else:
+                    self.missing.append(('voice/%s' if i in self.kit.lines else 'sfx/%s') % i)
+            if r['kind'] == 'shot':
+                amb = self.kit.shots.get(r['src'], {}).get('sound_amb', '-')
+                if amb and amb != '-':
+                    f = self.media.audio('sfx', amb)
+                    if f:
+                        A.append(dict(file=f, src_in=(r['start'] * 0.37) % max(0.1, probe_dur(f) - 0.1), len=r['dur'] + 0.3, at=max(0.0, r['start'] - 0.15),
+                                      gain=self.loud.gain(f, LEVELS['amb']), fi=0.3, fo=0.3, loop=True))
+                    else:
+                        self.missing.append('sfx/%s' % amb)
+        for c in self.cues:
+            f = self.media.audio('music', c['id'])
+            if f:
+                M.append(dict(file=f, src_in=c['src_in'], len=c['t_out'] - c['t_in'], at=c['t_in'], gain=self.loud.gain(f, LEVELS['music']), fi=c['fi'], fo=c['fo']))
+            else:
+                self.missing.append('music/%s' % c['id'])
+        buses = {k: self.bus(k, v) for k, v in (('voice', V), ('amb', A), ('sfx', S), ('music', M))}
+        self.buses = buses
+        mix = self.tmp / 'mix.wav'
+        g = ('[0:a]asplit=2[v][sc];[3:a][sc]sidechaincompress=threshold=0.02:ratio=8:attack=15:release=350:makeup=1[md];'
+             '[v][1:a][2:a][md]amix=inputs=4:normalize=0:dropout_transition=0[o]')
+        run(['ffmpeg', '-y', '-v', 'error', '-i', str(buses['voice']), '-i', str(buses['amb']), '-i', str(buses['sfx']), '-i', str(buses['music']),
+             '-filter_complex', g, '-map', '[o]', '-ar', '48000', '-c:a', 'pcm_s24le', str(mix)])
+        err = run(['ffmpeg', '-hide_banner', '-nostats', '-i', str(mix), '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json', '-f', 'null', '-'])
+        js = json.loads(err[err.rfind('{'):err.rfind('}') + 1])
+        final = self.tmp / 'final.wav'
+        if js['input_i'] in ('-inf', 'inf') or float(js['input_i']) < -60:
+            shutil.copy(mix, final)
+            self.loudness = 'silent mix (no audio files yet)'
+        else:
+            ln = ('loudnorm=I=-14:TP=-1.5:LRA=11:measured_I=%s:measured_TP=%s:measured_LRA=%s:measured_thresh=%s:offset=%s:linear=true:print_format=json' % (
+                js['input_i'], js['input_tp'], js['input_lra'], js['input_thresh'], js['target_offset']))
+            err = run(['ffmpeg', '-y', '-hide_banner', '-nostats', '-i', str(mix), '-af', ln, '-ar', '48000', '-c:a', 'pcm_s16le', str(final)])
+            j2 = json.loads(err[err.rfind('{'):err.rfind('}') + 1])
+            self.loudness = 'output %s LUFS, true peak %s dBTP (target -14 / -1.5)' % (j2['output_i'], j2['output_tp'])
+            # loudnorm's own meter and the EBU R128 meter (ebur128, used by qc_clip and close to what platforms measure) can
+            # disagree by up to 1 LU on short cuts; trim the gain until the R128 meter reads -14 +/- 0.2 with true peak <= -1.5
+            for _ in range(2):
+                e = run(['ffmpeg', '-hide_banner', '-nostats', '-i', str(final), '-filter_complex', 'ebur128=peak=true:framelog=quiet', '-f', 'null', '-'])
+                mi, mp = re.findall(r'I:\s+(-?[\d\.]+) LUFS', e), re.findall(r'Peak:\s+(-?[\d\.]+) dBFS', e)
+                if not mi or abs(float(mi[-1]) + 14) <= 0.2:
+                    break
+                gain = -14 - float(mi[-1])
+                af = 'volume=%.2fdB' % gain
+                if mp and float(mp[-1]) + gain > -1.5:
+                    af += ',alimiter=limit=%.4f:level=disabled' % (10 ** (-2.0 / 20))
+                trimmed = self.tmp / 'final_r128.wav'
+                run(['ffmpeg', '-y', '-v', 'error', '-i', str(final), '-af', af, '-ar', '48000', '-c:a', 'pcm_s16le', str(trimmed)])
+                shutil.move(str(trimmed), str(final))
+                self.loudness = 'R128 trimmed by %+.2f dB (loudnorm read %s LUFS)' % (gain, j2['output_i'])
+        return final
+
+    # ---------- subtitles and mux
+    def srt(self, lang, entries=None):
+        rows, n = [], 0
+        for r in self.plan:
+            for l, t in r['lines']:
+                x = self.kit.lines.get(l)
+                if not x:
+                    continue
+                if lang == 'hi':
+                    text = x['subtitle'] or x['text_hi']
+                elif lang == 'en':
+                    text = x.get('subtitle_en') or ''
+                else:
+                    d = self.kit.dubs.get(l, {}).get(lang, '')
+                    text = d.split(':', 1)[1].strip() if d.startswith('[') and ':' in d else ('' if d.startswith('[') else d)
+                    text = text or x.get('subtitle_en') or ''
+                if not text:
+                    continue
+                n += 1
+                b = min(self.T, t + max(1.0, float(x['est_s'] or 1)))
+                rows.append('%d\n%s --> %s\n%s\n' % (n, srt_tc(t), srt_tc(b), text))
+                if entries is not None:
+                    entries.append((t, b, text))
+        p = self.tmp / ('subs_%s.srt' % lang)
+        p.write_text('\n'.join(rows), encoding='utf-8')
+        return p
+
+    def mux(self, video, audio):
+        out = Path(self.a.out or ('%s_%s%s%s.mp4' % (self.edit, self.a.mode, '_9x16' if self.a.vertical else '', '' if self.a.lang == 'hi' else '_' + self.a.lang))).resolve()
+        subs = self.a.subs or ('hi' if self.a.mode == 'animatic' else 'none')
+        cmd = ['ffmpeg', '-y', '-v', 'error', '-i', video.name, '-i', audio.name]
+        if subs != 'none':
+            # burned subtitles are typeset by Chrome like the cards (libass may not shape Devanagari matras correctly)
+            ent = []
+            self.srt(subs, ent)
+            g, last = [], '0:v'
+            for k, (ta, tb, text) in enumerate(ent):
+                cmd += ['-i', str(self.type.sub(text, self.a.vertical))]
+                g.append("[%s][%d:v]overlay=0:0:enable='between(t,%.3f,%.3f)'[s%d]" % (last, k + 2, ta, tb, k))
+                last = 's%d' % k
+            if g:
+                g.append('[%s]format=yuv420p[v]' % last)
+                cmd += ['-filter_complex', ';'.join(g), '-map', '[v]', '-map', '1:a', '-c:v', 'libx264', '-preset', self.a.preset, '-crf', '18']
+            else:
+                cmd += ['-map', '0:v', '-map', '1:a', '-c:v', 'copy']
+        else:
+            cmd += ['-map', '0:v', '-map', '1:a', '-c:v', 'copy']
+        cmd += ['-c:a', 'aac', '-b:a', '320k', '-movflags', '+faststart', '-shortest', str(out)]
+        run(cmd, cwd=str(self.tmp))
+        for lang in sorted({'hi', 'en', self.a.lang}):
+            shutil.copy(self.srt(lang), str(out)[:-4] + '.%s.srt' % lang)
+        if self.a.stems:
+            d = Path(str(out)[:-4] + '_stems'); d.mkdir(exist_ok=True)
+            for k, f in self.buses.items():
+                shutil.copy(f, d / ('%s.wav' % k))
+        return out
+
+    def build(self):
+        print('building %s (%s%s) %.1f s, %d rows' % (self.edit, self.a.mode, ', 9:16' if self.a.vertical else '', self.T, len(self.plan)))
+        v = self.picture()
+        a = self.sound()
+        out = self.mux(v, a)
+        d = probe_dur(out)
+        rep = ['# Build report: %s %s' % (self.edit, self.a.mode), '', 'file: %s' % out.name, 'duration: %.2f s (plan %.2f s)' % (d, self.T),
+               'loudness: %s' % self.loudness, '', '| row | src | dur | used |', '|---|---|---|---|']
+        rep += ['| %s | %s | %.2f | %s |' % (r['item'], r['src'], r['dur'], u) for r, u in self.report]
+        miss = sorted(set(self.missing))
+        rep += ['', '## Missing (%d)' % len(miss), ''] + ['- ' + m for m in miss] + ['', '## Warnings (%d)' % len(WARN), ''] + ['- ' + w for w in WARN]
+        Path(str(out)[:-4] + '.report.md').write_text('\n'.join(rep) + '\n', encoding='utf-8')
+        if not self.a.keep_temp:
+            shutil.rmtree(self.tmp, ignore_errors=True)
+        print('wrote %s (%.2f s); %d missing, %d warnings; report next to it' % (out, d, len(miss), len(WARN)))
+        if self.a.mode == 'final' and miss:
+            print('FINAL IS INCOMPLETE: see the report.')
+            return 1
+        return 0
+
+
+def srt_tc(s):
+    ms = int(round(s * 1000))
+    h, ms = divmod(ms, 3600000); m, ms = divmod(ms, 60000); sec, ms = divmod(ms, 1000)
+    return '%02d:%02d:%02d,%03d' % (h, m, sec, ms)
+
+
+def selftest_media(kit_root, edit, folder):
+    """Synthetic clips, voices, sounds and cues for every id the edit needs (proves the toolchain; never real media)."""
+    kit = Kit(kit_root)
+    plan, cues = kit.plan(edit)
+    root = Path(folder)
+    for d in ('clips', 'voice', 'sfx', 'music', 'plate'):
+        (root / d).mkdir(parents=True, exist_ok=True)
+    def tone(path, sec, freq):
+        run(['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'sine=frequency=%d:sample_rate=48000:duration=%.2f' % (freq, sec), '-af', 'volume=0.3', str(path)])
+    for r in plan:
+        if r['kind'] == 'shot' and not (root / 'clips' / (r['src'] + '.mp4')).exists():
+            sec = float(kit.shots[r['src']]['sec'])
+            run(['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=s=1280x720:r=24:d=%.1f' % sec, '-f', 'lavfi', '-i', 'sine=frequency=220:duration=%.1f' % sec,
+                 '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-shortest', str(root / 'clips' / (r['src'] + '.mp4'))])
+            amb = kit.shots[r['src']].get('sound_amb', '-')
+            if amb and amb != '-' and not (root / 'sfx' / (amb + '.wav')).exists():
+                run(['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'anoisesrc=d=6:c=pink:a=0.05', str(root / 'sfx' / (amb + '.wav'))])
+        for l, t in r['lines']:
+            x = kit.lines[l]
+            if x['kind'] == 'ON':
+                tone(root / 'voice' / (r['src'] + '.wav'), float(kit.shots[r['src']]['sec']), 440)
+            else:
+                tone(root / 'voice' / (l + '.wav'), float(x['est_s']), 330)
+        for i, t in r['fx']:
+            p = root / ('voice' if i in kit.lines else 'sfx') / (i + '.wav')
+            if not p.exists():
+                if i == 'SFX_TITLE_HITS':
+                    run(['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', "aevalsrc='0.9*sin(2*PI*60*t)*exp(-12*mod(t,0.5))*lt(t,2.5)':s=48000:d=4", str(p)])
+                else:
+                    tone(p, 1.5, 880)
+    for c in cues:
+        p = root / 'music' / (c['id'] + '.wav')
+        if not p.exists():
+            tone(p, c['t_out'] - c['t_in'] + 1, 110)
+    if not (root / 'plate' / 'TT-GFX-01.mp4').exists():
+        run(['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'mandelbrot=s=1280x720:r=24', '-t', '8', '-vf', 'hue=s=0.4,eq=brightness=-0.25',
+             '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', str(root / 'plate' / 'TT-GFX-01.mp4')])
+
+
+def main():
+    here = Path(__file__).resolve().parent
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument('edit', choices=EDITS)
+    ap.add_argument('--kit', default=str(here.parent), help='the HANDOFF1_TEASER_TRAILER folder (default: parent of tools/)')
+    ap.add_argument('--media', default=None, help='media folder (default: <kit>/../media)')
+    ap.add_argument('--mode', choices=['animatic', 'draft', 'final'], default='draft')
+    ap.add_argument('--vertical', action='store_true', help='9:16 master (uses v_crop_x of the cut-down rows)')
+    ap.add_argument('--lang', default='hi', help='dub language (en, te, ta, bn, mr, kn, ml, id): voices from <media>/voice_<lang>/; Sanskrit lines reuse the Hindi audio')
+    ap.add_argument('--stems', action='store_true', help='also write the voice, ambience, sfx and music buses (the M&E bed for dubs)')
+    ap.add_argument('--subs', default=None, help='burn subtitles (default: hi in animatic, none otherwise; .srt files are always written)')
+    ap.add_argument('--disc', choices=['auto', 'last', 'first', 'none'], default='auto', help='disclaimer card: auto = as planned (5 s at 45 s+, 2 s at 15-30 s, none for the 6 s bumper)')
+    ap.add_argument('--clips-in-animatic', action='store_true', help='use clips that already exist inside an animatic')
+    ap.add_argument('--grade', choices=['auto', 'on', 'off'], default='auto', help='scene grade from CINEMA_CRAFT/grades.csv + approved trims from <media>/grade_trims.csv (auto = draft and final)')
+    ap.add_argument('--finish', choices=['auto', 'film', 'none'], default='auto', help='shared film grain + vignette over every shot (auto = final only)')
+    ap.add_argument('--chrome', default=None)
+    ap.add_argument('--preset', default='veryfast', help='x264 preset (veryfast on the 2-core laptop; slow for the final master)')
+    ap.add_argument('--out', default=None)
+    ap.add_argument('--keep-temp', action='store_true')
+    ap.add_argument('--selftest', action='store_true', help='make synthetic media in <tmp>/selftest_media and build from it')
+    a = ap.parse_args()
+    if a.selftest:
+        a.media = str(Path(tempfile.gettempdir()) / 'ht1_selftest_media')
+        selftest_media(a.kit, a.edit, a.media)
+        a.out = a.out or str(Path(a.media) / ('%s_selftest.mp4' % a.edit))
+    a.media = a.media or str(Path(a.kit).resolve().parent / 'media')
+    if not shutil.which('ffmpeg') or not shutil.which('ffprobe'):
+        raise SystemExit('ffmpeg and ffprobe must be on PATH.')
+    return Builder(a).build()
+
+
+if __name__ == '__main__':
+    sys.exit(main())

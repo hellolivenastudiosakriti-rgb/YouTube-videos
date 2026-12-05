@@ -1,0 +1,124 @@
+﻿# id: HT1-SQ_HALL-QC · version: 1.0 · date: 2026-12-05 · status: READY
+shot,check_id,check,pass_condition
+TT-HALL-01,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-HALL-01,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-HALL-01,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-HALL-01,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-HALL-01,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-HALL-01,FREEZE,"slow motion is motion, not a freeze",no frozen frames > 0.3 s
+TT-HALL-01,S1,exactly two dice,true in the chosen take
+TT-HALL-01,S2,vine-carved board,true in the chosen take
+TT-HALL-01,S3,sunbeam present,true in the chosen take
+TT-HALL-01,S4,dice land and stop,true in the chosen take
+TT-HALL-02,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-HALL-02,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-HALL-02,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-HALL-02,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-HALL-02,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-HALL-02,WORDS,speech-to-text of the STS output equals the line,every word exact (lexicon respellings allowed)
+TT-HALL-02,LIPS,lips match the STS voice,no visible slip > 2 frames
+TT-HALL-02,SILENT,everyone else keeps lips closed,yes
+TT-HALL-02,S1,"Shakuni face (pale, hooked nose, grey pointed beard)",true in the chosen take
+TT-HALL-02,S2,two dice,true in the chosen take
+TT-HALL-02,S3,says one word,true in the chosen take
+TT-HALL-02,S4,silver rings,true in the chosen take
+TT-HALL-03,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-HALL-03,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-HALL-03,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-HALL-03,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-HALL-03,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-HALL-03,WORDS,speech-to-text of the STS output equals the line,every word exact (lexicon respellings allowed)
+TT-HALL-03,LIPS,lips match the STS voice,no visible slip > 2 frames
+TT-HALL-03,SILENT,everyone else keeps lips closed,yes
+TT-HALL-03,S1,"Yudhishthira face (golden-fair, full beard, diadem)",true in the chosen take
+TT-HALL-03,S2,two brothers behind out of focus,true in the chosen take
+TT-HALL-03,S3,9 words exact,true in the chosen take
+TT-HALL-04,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-HALL-04,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-HALL-04,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-HALL-04,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-HALL-04,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-HALL-04,S1,three named elders distinct,true in the chosen take
+TT-HALL-04,S2,about thirty kings,true in the chosen take
+TT-HALL-04,S3,sweat on Bhishma,true in the chosen take
+TT-HALL-04,S4,Vidura holds head,true in the chosen take
+TT-HALL-05,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-HALL-05,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-HALL-05,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-HALL-05,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-HALL-05,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-HALL-05,WORDS,speech-to-text of the STS output equals the line,every word exact (lexicon respellings allowed)
+TT-HALL-05,LIPS,lips match the STS voice,no visible slip > 2 frames
+TT-HALL-05,SILENT,everyone else keeps lips closed,yes
+TT-HALL-05,S1,Shakuni face,true in the chosen take
+TT-HALL-05,S2,two dice,true in the chosen take
+TT-HALL-05,S3,whisper,true in the chosen take
+TT-HALL-05,S4,eyes flick up,true in the chosen take
+TT-HALL-06,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-HALL-06,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-HALL-06,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-HALL-06,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-HALL-06,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-HALL-06,WORDS,speech-to-text of the STS output equals the line,every word exact (lexicon respellings allowed)
+TT-HALL-06,LIPS,lips match the STS voice,no visible slip > 2 frames
+TT-HALL-06,SILENT,everyone else keeps lips closed,yes
+TT-HALL-06,S1,"Draupadi face (dusky-brown, very large lotus eyes)",true in the chosen take
+TT-HALL-06,S2,garment covers both shoulders,true in the chosen take
+TT-HALL-06,S3,15 words exact,true in the chosen take
+TT-HALL-06,S4,dignity,true in the chosen take
+TT-HALL-07,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-HALL-07,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-HALL-07,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-HALL-07,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-HALL-07,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-HALL-07,WORDS,speech-to-text of the STS output equals the line,every word exact (lexicon respellings allowed)
+TT-HALL-07,LIPS,lips match the STS voice,no visible slip > 2 frames
+TT-HALL-07,SILENT,everyone else keeps lips closed,yes
+TT-HALL-07,S1,"Bhishma face (long oval, deep-set eyes, white topknot and beard)",true in the chosen take
+TT-HALL-07,S2,10 words exact,true in the chosen take
+TT-HALL-07,S3,eyes lift at the end,true in the chosen take
+TT-HALL-08,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-HALL-08,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-HALL-08,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-HALL-08,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-HALL-08,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-HALL-08,WORDS,speech-to-text of the STS output equals the line,every word exact (lexicon respellings allowed)
+TT-HALL-08,LIPS,lips match the STS voice,no visible slip > 2 frames
+TT-HALL-08,SILENT,everyone else keeps lips closed,yes
+TT-HALL-08,S1,"Bhima giant frame, red hair band",true in the chosen take
+TT-HALL-08,S2,fist to chest on last word,true in the chosen take
+TT-HALL-08,S3,9 words exact,true in the chosen take
+TT-HALL-09,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-HALL-09,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-HALL-09,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-HALL-09,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-HALL-09,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-HALL-09,S1,three Kaurava faces distinct,true in the chosen take
+TT-HALL-09,S2,Karna golden breastplate,true in the chosen take
+TT-HALL-09,S3,three claps,true in the chosen take
+TT-HALL-10,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-HALL-10,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-HALL-10,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-HALL-10,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-HALL-10,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-HALL-10,S1,garment covers both shoulders,true in the chosen take
+TT-HALL-10,S2,she stays upright,true in the chosen take
+TT-HALL-10,S3,hair loose,true in the chosen take
+TT-HALL-10,S4,head turns left,true in the chosen take
+TT-HALL-11,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-HALL-11,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-HALL-11,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-HALL-11,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-HALL-11,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-HALL-11,S1,exactly five brothers,true in the chosen take
+TT-HALL-11,S2,twins look different,true in the chosen take
+TT-HALL-11,S3,Bhima biggest,true in the chosen take
+TT-HALL-11,S4,Arjuna dark-skinned,true in the chosen take
+TT-HALL-12,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-HALL-12,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-HALL-12,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-HALL-12,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-HALL-12,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-HALL-12,S1,scale: a thousand-pillar feel,true in the chosen take
+TT-HALL-12,S2,two groups at the board,true in the chosen take
+TT-HALL-12,S3,sun shafts,true in the chosen take

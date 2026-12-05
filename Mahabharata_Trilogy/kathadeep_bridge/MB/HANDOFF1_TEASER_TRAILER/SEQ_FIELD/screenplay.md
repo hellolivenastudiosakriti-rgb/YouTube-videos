@@ -1,0 +1,43 @@
+# SEQ_FIELD screenplay
+id: HT1-SQ_FIELD-SP · version: 1.0 · date: 2026-12-05 · status: READY
+
+Shoot unit: every shot below is generated once and used by the teaser, trailer and cut-downs (see edit_plan.csv). Spoken lines are Devanagari with speaker, CE source and delivery.
+
+## S1 two armies
+
+**TT-FLD-01** · AC · 8 s × 3 · Vids W2
+Extreme wide aerial shot, 24 mm lens, high above Kurukshetra at grey dawn: two vast ancient Indian armies of chariots, war elephants, cavalry and infantry face each other across a long empty strip of red-brown earth, the left-hand army facing screen-right and the right-hand army facing screen-left, forests of coloured banners on tall poles, thin mist lying over the ground, the orange rim of the sun just rising behind the right-hand army.
+
+## S2 conches
+
+**TT-FLD-02** · AC · 8 s × 3 · Vids W2
+Medium-wide shot, 35 mm lens, of the white-bearded grandsire in white armour and a white turban standing on his silver-white war chariot at the front of the right-hand army, facing screen-left, four white horses, a tall pole with a golden palm-tree banner with five stars; he holds a large white seashell conch with a copper band to his lips; the rising sun directly behind him outlines him in gold; dust and thin mist. The low sun rising behind him rims his white hair, beard and the conch with gold; his face stays in soft shadow. Keep the set, the light direction, the time of day, the colour palette and every costume and ornament exactly as in the attached earlier frames of this scene.
+
+**TT-FLD-03** · AC · 8 s × 3 · Vids W2
+Medium-wide shot, 35 mm lens, of the golden-brown carved war chariot with a small tiered gold-dome canopy, a tall pole flying an orange banner with an ape emblem, yoked to four white horses at the front of the left-hand army facing screen-right; the charioteer seated at the front holds the white reins in one hand and a milk-white seashell conch with a gold band at his lips, and the archer-prince in war dress standing behind him holds a white seashell conch with a silver band at his lips; the rising sun in front of them lights both faces gold; dust and thin mist. The rising sun ahead of them lights their faces warm gold: they face the dawn. Keep the set, the light direction, the time of day, the colour palette and every costume and ornament exactly as in the attached earlier frames of this scene.
+
+## S3 the bow slips
+
+**TT-FLD-04** · AC · 6 s × 3 · Vids W2
+Extreme close-up, 100 mm lens, of the archer-prince's left hand with a bronze armguard loosening on the gold-banded grip of the very tall dark bow with small gold bosses, inside the carved wooden rail of the golden-brown chariot; dawn light from screen-right, dust in the air, the orange banner a soft blur behind. Keep the set, the light direction, the time of day, the colour palette and every costume and ornament exactly as in the attached earlier frames of this scene.
+
+**TT-FLD-05** · ON · 12 s × 3 · Vids W2
+Medium close-up, 50 mm lens, of the archer-prince in war dress sitting sunk on the rear seat of the golden-brown chariot, facing screen-right toward the charioteer, whose yellow-silk shoulder is a soft out-of-focus shape at the right edge of frame; tears in his eyes, his empty hands open on his knees; the orange ape banner above, dawn light from screen-right on his face, dust in the air. Keep the set, the light direction, the time of day, the colour palette and every costume and ornament exactly as in the attached earlier frames of this scene.
+> **ARJ_H** (L07, CE 6.23.32, V): "राज्य से हमें क्या, गोविंद? भोगों से क्या — जीवन से भी क्या?"  
+> *Delivery:* breaking with grief, fast at first then slowing; hands open
+
+## S4 the answer
+
+**TT-FLD-06** · AC · 6 s × 3 · Vids W2
+Medium close-up, 50 mm lens, of the charioteer seated at the front of the golden-brown chariot, his head turned back over his right shoulder so his face is in three-quarter view toward the camera, looking down at the archer below frame with a calm, gentle smile; gold crown with one peacock feather, blue-grey skin, yellow silk, a long garland of forest flowers, white reins in his left hand; behind him the orange ape banner and the dawn sky glowing gold. Soft frontal butterfly light from the dawn sky, calm and even on his face. Keep the set, the light direction, the time of day, the colour palette and every costume and ornament exactly as in the attached earlier frames of this scene.
+
+**TT-FLD-07** · AC · 8 s × 3 · Vids W2
+Close-up, 85 mm lens, of the archer-prince in war dress standing in his chariot, facing screen-right, his face washed by an intense white-gold light coming from screen-right, tears on his cheeks, eyes wide with awe, his hair and the white cloth on his head blowing back in a strong wind; behind him the dawn sky over the plain. Keep the set, the light direction, the time of day, the colour palette and every costume and ornament exactly as in the attached earlier frames of this scene.
+
+**TT-FLD-08** · AC · 8 s × 3 · Vids W2
+Low-angle wide shot, 24 mm lens, from the floor of the golden-brown chariot looking up past the tall pole with its orange ape banner into the sky above the plain, where an overwhelming white-gold radiance like a thousand suns rising at once fills the whole sky; the sky holds only pure light; the banner streams in a strong wind; dust glowing in the air. Keep the set, the light direction, the time of day, the colour palette and every costume and ornament exactly as in the attached earlier frames of this scene.
+
+## S5 he rises
+
+**TT-FLD-09** · AC · 8 s × 3 · Vids W2
+Medium shot, 35 mm lens, of the archer-prince in war dress standing tall in the golden-brown chariot, facing screen-right, lifting the very tall dark bow with small gold bosses in his left hand, his right hand at the quiver on his back, his face resolute; in front of him the charioteer gathers the white reins; dawn light from screen-right, dust and banners behind. The low sun ahead of him lights his face and the arrowhead. Keep the set, the light direction, the time of day, the colour palette and every costume and ornament exactly as in the attached earlier frames of this scene.

@@ -59,3 +59,12 @@
   * kaunsa Google khaata;
   * Flow Music terms ka PDF;
   * BORI attribution wording.
+
+## Handoff 1 kit taiyaar (5 Dec, shaam) — upar ke faisle nahi badle
+* Kit: `kathadeep_bridge/MB/HANDOFF1_TEASER_TRAILER/` — `START_HERE.md` se shuru. `CHECK_REPORT.md` READY, `GATES_REPORT.md` PASS.
+* Teaser "प्रश्न" 90 s, trailer "यदाश्रौषम्" 2:51.5, 8 cut-downs; 63 shots, 34 lines, 87 assets (17 turnaround sheets).
+* Owner ke screenshots se cinema craft: 75 camera terms, 47 light styles, 17 scene DNA, reference stacks (≤14), `seam_check.py`, grades; Day-0 mein K1–K4 camera tests (`CINEMA_CRAFT/`).
+* Crew: 11 subagents + roster, DIRECTOR charter, BRAIN protocol, briefs, task map (`AGENTS/`); `BRAIN_SEED/`.
+* Brain ke faisle B01–B15: `BRAIN_SEED/DECISIONS.md` (owner kisi ko bhi veto kar sakte hain).
+* Owner ke liye: repo private (manual); e-book se pehle BORI permission; Telugu/Tamil native check; awaazein kaan se (S4).
+* Kit dobara banane ke liye: `python3 kathadeep_bridge/MB/_gen/make_kit.py` aur `make_agents.py`, phir `tools/check_kit.py`.

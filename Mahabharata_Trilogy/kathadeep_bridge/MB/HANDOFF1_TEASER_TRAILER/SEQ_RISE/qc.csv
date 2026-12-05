@@ -1,0 +1,61 @@
+﻿# id: HT1-SQ_RISE-QC · version: 1.0 · date: 2026-12-05 · status: READY
+shot,check_id,check,pass_condition
+TT-RISE-01,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-RISE-01,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-RISE-01,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-RISE-01,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-RISE-01,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-RISE-01,S1,one bow on stand,true in the chosen take
+TT-RISE-01,S2,device with one aperture and a golden target,true in the chosen take
+TT-RISE-01,S3,thousands of kings,true in the chosen take
+TT-RISE-02,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-RISE-02,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-RISE-02,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-RISE-02,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-RISE-02,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-RISE-02,S1,"brahmin knot, deerskin, sacred thread",true in the chosen take
+TT-RISE-02,S2,bow strung in one move,true in the chosen take
+TT-RISE-02,S3,five arrows,true in the chosen take
+TT-RISE-03,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-RISE-03,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-RISE-03,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-RISE-03,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-RISE-03,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-RISE-03,S1,one aperture,true in the chosen take
+TT-RISE-03,S2,target falls THROUGH the aperture,true in the chosen take
+TT-RISE-03,S3,plain sky,true in the chosen take
+TT-RISE-04,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-RISE-04,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-RISE-04,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-RISE-04,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-RISE-04,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-RISE-04,S1,"Draupadi face (same as DRP_C, age 18)",true in the chosen take
+TT-RISE-04,S2,white garland,true in the chosen take
+TT-RISE-04,S3,she smiles,true in the chosen take
+TT-RISE-04,S4,petals,true in the chosen take
+TT-RISE-05,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-RISE-05,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-RISE-05,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-RISE-05,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-RISE-05,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-RISE-05,S1,two chariots,true in the chosen take
+TT-RISE-05,S2,arrow canopy,true in the chosen take
+TT-RISE-05,S3,rain turns to steam,true in the chosen take
+TT-RISE-06,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-RISE-06,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-RISE-06,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-RISE-06,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-RISE-06,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-RISE-06,S1,Krishna locked face young,true in the chosen take
+TT-RISE-06,S2,one discus,true in the chosen take
+TT-RISE-06,S3,Arjuna dark-skinned,true in the chosen take
+TT-RISE-06,S4,firelight,true in the chosen take
+TT-RISE-07,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-RISE-07,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-RISE-07,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-RISE-07,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-RISE-07,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-RISE-07,S1,Draupadi face (age 30),true in the chosen take
+TT-RISE-07,S2,crimson-gold,true in the chosen take
+TT-RISE-07,S3,reflection in floor,true in the chosen take
+TT-RISE-07,S4,glamour with dignity,true in the chosen take

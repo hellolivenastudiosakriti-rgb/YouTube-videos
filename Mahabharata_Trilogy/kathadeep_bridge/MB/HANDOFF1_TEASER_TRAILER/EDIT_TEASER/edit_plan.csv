@@ -1,0 +1,33 @@
+﻿# id: HT1-TEASER-EDIT · version: 1.0 · date: 2026-12-05 · status: READY
+order,item,src,kind,start,dur,end,cut_rule,speed,transition,letterbox,grade_tag,lines,fx,music,card_text,note
+1,OPEN,BLACK,black,0:00.0,1.0,0:01.0,pure black,1.0,cut,-,-,-,SFX_DICE@0:00.3,silence,-,Hear first: one die strikes wood on black.
+2,dice,TT-HALL-01,shot,0:01.0,2.5,0:03.5,best 2.5 s inside 0.3-5.7 (avoid the last 0.3 s),1.0,cut,2.39,HALL_AMBER,-,-,TZ-M1,-,Slow-motion fall; land on the cut.
+3,first win,TT-HALL-02,shot,0:03.5,2.0,0:05.5,word-led around L01: start 0.3 s before its first word,1.0,cut,2.39,HALL_AMBER,L01@0:03.9,-,TZ-M1,-,
+4,the stake,TT-HALL-03,shot,0:05.5,6.5,0:12.0,word-led around L02: start 0.3 s before its first word,1.0,cut,2.39,HALL_AMBER,L02@0:05.8,-,TZ-M1,-,
+5,elders,TT-HALL-04,shot,0:12.0,1.5,0:13.5,best 1.5 s inside 0.3-5.7 (avoid the last 0.3 s),1.0,cut,2.39,HALL_AMBER,-,W01@0:12.0,TZ-M1,-,
+6,won,TT-HALL-05,shot,0:13.5,2.0,0:15.5,word-led around L03: start 0.3 s before its first word,1.0,cut,2.39,HALL_AMBER,L03@0:13.8,-,TZ-M1,-,Music stops dead on the word.
+7,the question,TT-HALL-06,shot,0:15.5,10.0,0:25.5,word-led around L04: start 0.3 s before its first word,1.0,cut,2.39,HALL_AMBER,L04@0:15.9,-,silence,-,Silence under her: only the lattice wind.
+8,no answer,TT-HALL-07,shot,0:25.5,7.5,0:33.0,word-led around L05: start 0.3 s before its first word,1.0,cut,2.39,HALL_AMBER,L05@0:25.8,-,TZ-M2,-,
+9,card 1,CARD-1,card,0:33.0,2.0,0:35.0,ember plate TT-GFX-01 behind the type,1.0,cut,-,TITLE_GOLD,-,SFX_SUB_HIT@0:33.0,TZ-M2,"एक प्रश्न,",
+10,the vow,TT-HALL-08,shot,0:35.0,7.5,0:42.5,word-led around L06: start 0.3 s before its first word,1.0,cut,2.39,HALL_AMBER,L06@0:35.3,SFX_CHEST_HIT@0:41.6,TZ-M2,-,
+11,card 2,CARD-2,card,0:42.5,1.5,0:44.0,ember plate TT-GFX-01 behind the type,1.0,cut,-,TITLE_GOLD,-,SFX_SUB_HIT@0:42.5,TZ-M2,जिसका उत्तर…,
+12,armies,TT-FLD-01,shot,0:44.0,3.0,0:47.0,best 3.0 s inside 0.3-7.7 (avoid the last 0.3 s),1.0,cut,16:9,FIELD_DAWN,-,-,TZ-M3,-,Letterbox opens to full 16:9 (scale shot).
+13,grandsire,TT-FLD-02,shot,0:47.0,3.0,0:50.0,best 3.0 s inside 0.3-7.7 (avoid the last 0.3 s),1.0,cut,2.39,FIELD_DAWN,-,SFX_CONCH_BHISHMA@0:47.2,TZ-M3,-,
+14,conches,TT-FLD-03,shot,0:50.0,2.0,0:52.0,best 2.0 s inside 0.3-7.7 (avoid the last 0.3 s),1.0,cut,2.39,FIELD_DAWN,-,SFX_CONCH_PANCAJANYA@0:50.1 SFX_CONCH_DEVADATTA@0:50.5,TZ-M3,-,
+15,card 3,CARD-3,card,0:52.0,2.0,0:54.0,ember plate TT-GFX-01 behind the type,1.0,cut,-,TITLE_GOLD,-,SFX_SUB_HIT@0:52.0,TZ-M3,…अठारह अक्षौहिणी ने दिया।,
+16,bow slips,TT-FLD-04,shot,0:54.0,2.5,0:56.5,best 2.5 s inside 0.3-5.7 (avoid the last 0.3 s),1.0,cut,2.39,FIELD_DAWN,-,SFX_HEARTBEAT@0:54.0 SFX_BOW_DROP@0:55.8,TZ-M3,-,Music drops to one drone.
+17,why fight,TT-FLD-05,shot,0:56.5,7.0,1:03.5,word-led around L07: start 0.3 s before its first word,1.0,cut,2.39,FIELD_DAWN,L07@0:56.8,-,TZ-M3,-,
+18,the answer,TT-FLD-06,shot,1:03.5,3.0,1:06.5,best 3.0 s inside 0.3-5.7 (avoid the last 0.3 s),1.0,cut,2.39,FIELD_DAWN,-,-,TZ-M3,-,
+19,light,TT-FLD-07,shot,1:06.5,4.0,1:10.5,best 4.0 s inside 0.3-7.7 (avoid the last 0.3 s),1.0,cut,2.39,FIELD_VISION,L08@1:06.8,SFX_RISER_LIGHT@1:06.5,TZ-M3,-,
+20,thousand suns,TT-FLD-08,shot,1:10.5,3.5,1:14.0,best 3.5 s inside 0.3-7.7 (avoid the last 0.3 s),1.0,cut,16:9,FIELD_VISION,L09@1:10.7,SFX_SUB_SWELL@1:11.0,TZ-M3,-,
+21,he rises,TT-FLD-09,shot,1:14.0,2.5,1:16.5,best 2.5 s inside 0.3-7.7 (avoid the last 0.3 s),1.0,cut,2.39,FIELD_DAWN,-,SFX_BOW_TWANG@1:15.6,TZ-M3,-,
+22,title,TITLE,card,1:16.5,4.0,1:20.5,ember plate TT-GFX-01 behind the type,1.0,cut,16:9,TITLE_GOLD,-,SFX_TITLE_HITS@1:16.5,TZ-M3,महाभारत,
+23,release,CARD-5,card,1:20.5,2.5,1:23.0,ember plate TT-GFX-01 behind the type,1.0,cut,-,TITLE_GOLD,L10@1:20.7,-,TZ-M4,भाग १ — जल्द,
+24,stinger,TT-NGT-03,shot,1:23.0,7.0,1:30.0,best 7.0 s inside 0.3-7.7 (avoid the last 0.3 s),1.0,cut,2.39,NIGHT_EMBER,L11@1:24.8,-,TZ-M4,-,Whisper; the tear runs on the last words.
+25,disclaimer,DISC,card,1:30.0,5.0,1:35.0,ember plate TT-GFX-01 behind the type,1.0,cut,-,TITLE_GOLD,-,-,silence,"यह महाभारत का एक नाट्य-रूपांतर है, जो महाभारत के समीक्षित संस्करण (Critical Edition) पर आधारित है।
+इसके दृश्य, संगीत और आवाज़ें AI (कृत्रिम बुद्धि) उपकरणों की सहायता से बनाई गई हैं; कोई भी आवाज़ या चेहरा किसी वास्तविक व्यक्ति का नहीं है।
+इसका उद्देश्य किसी की धार्मिक भावना को ठेस पहुँचाना नहीं है।
+
+A dramatisation of the Mahābhārata, based on its Critical Edition.
+Visuals, music and voices were created with the help of AI tools; no voice or face belongs to a real person.
+No offence to any faith or sentiment is intended.",Not counted in the 90 s.

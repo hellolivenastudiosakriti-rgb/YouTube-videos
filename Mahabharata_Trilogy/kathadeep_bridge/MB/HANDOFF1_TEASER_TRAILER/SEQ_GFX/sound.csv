@@ -1,0 +1,3 @@
+﻿# id: HT1-SQ_GFX-SOUND · version: 1.0 · date: 2026-12-05 · status: READY
+id,type,prompt,sec,loop,reuse,level_lufs,used_at,notes
+SFX_EMBER_CRACKLE,SFX,"A soft crackle of glowing embers and a low warm wind, intimate and quiet. High-end cinema sound design, clean, wide stereo, no music, no voices.",8,no,NEW,-24,TT-GFX-01@0.0,

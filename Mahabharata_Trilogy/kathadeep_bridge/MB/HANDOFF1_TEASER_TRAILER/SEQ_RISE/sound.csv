@@ -1,0 +1,11 @@
+﻿# id: HT1-SQ_RISE-SOUND · version: 1.0 · date: 2026-12-05 · status: READY
+id,type,prompt,sec,loop,reuse,level_lufs,used_at,notes
+AMB_ARENA,AMB,"Huge open-air arena at noon: wind, banners flapping, the vast distant hush of a crowd holding its breath. High-end cinema sound design, clean, wide stereo, no music, no voices.",20,yes,NEW,-30,TT-RISE-01 TT-RISE-02 TT-RISE-04,
+AMB_FIRE_RAIN,AMB,"An enormous forest fire roaring in a heavy rainstorm, rain hissing into steam, deep rolling thunder, crackling wood. High-end cinema sound design, clean, wide stereo, no music, no voices.",20,yes,SFX_FOREST_FIRE + new rain,-28,TT-RISE-05 TT-RISE-06,
+AMB_MAYA,AMB,"A grand crystal hall: soft lamp flames, gentle ripples in still pools, a faint shimmering airy tone. High-end cinema sound design, clean, wide stereo, no music, no voices.",20,yes,NEW,-32,TT-RISE-07,
+SFX_BOW_DRAW,SFX,"A great horn-and-wood bow drawn slowly to full tension: deep creaking wood and a stretching twisted string. High-end cinema sound design, clean, wide stereo, no music, no voices.",3,no,SFX_BOW_DRAW,-24,TT-RISE-02@5.0,
+SFX_BOW_STRING,SFX,"A huge stiff bow bent and strung in one swift motion: a groan of wood and the sharp snap of the string seating. High-end cinema sound design, clean, wide stereo, no music, no voices.",2,no,NEW,-24,TT-RISE-02@2.0,
+SFX_ARROW_WHISTLE,SFX,"A single arrow whistling upward, fast and away. High-end cinema sound design, clean, wide stereo, no music, no voices.",1.5,no,NEW,-24,TT-RISE-03@0.5,
+SFX_TARGET_HIT,SFX,"An arrow striking a small golden metal target: a bright ringing clink, then the target falling and spinning through the air. High-end cinema sound design, clean, wide stereo, no music, no voices.",2.5,no,NEW,-24,TT-RISE-03@2.6,
+SFX_THUNDER,SFX,"A massive close thunderclap and rolling thunder over a burning forest in heavy rain. High-end cinema sound design, clean, wide stereo, no music, no voices.",5,no,SFX_THUNDER_CLEAR,-24,TT-RISE-05@4.5,
+SFX_ARROWS_RAPID,SFX,"A master archer shooting in rapid succession: a fast rhythm of bowstring twangs and arrow whooshes. High-end cinema sound design, clean, wide stereo, no music, no voices.",4,no,NEW,-24,TT-RISE-06@1.0,

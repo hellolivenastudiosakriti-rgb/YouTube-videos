@@ -1,0 +1,107 @@
+﻿# id: HT1-SQ_WAR-QC · version: 1.0 · date: 2026-12-05 · status: READY
+shot,check_id,check,pass_condition
+TT-WAR-01,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-WAR-01,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-WAR-01,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-WAR-01,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-WAR-01,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-WAR-01,S1,Bhishma shoots left,true in the chosen take
+TT-WAR-01,S2,four white horses,true in the chosen take
+TT-WAR-01,S3,palm banner,true in the chosen take
+TT-WAR-02,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-WAR-02,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-WAR-02,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-WAR-02,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-WAR-02,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-WAR-02,S1,arrows come from the right,true in the chosen take
+TT-WAR-02,S2,shields up,true in the chosen take
+TT-WAR-02,S3,nobody hurt on screen,true in the chosen take
+TT-WAR-03,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-WAR-03,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-WAR-03,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-WAR-03,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-WAR-03,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-WAR-03,S1,concentric rings,true in the chosen take
+TT-WAR-03,S2,one golden chariot,true in the chosen take
+TT-WAR-03,S3,ring closes,true in the chosen take
+TT-WAR-04,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-WAR-04,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-WAR-04,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-WAR-04,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-WAR-04,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-WAR-04,S1,Abhimanyu faces right,true in the chosen take
+TT-WAR-04,S2,youthful face,true in the chosen take
+TT-WAR-04,S3,four horses,true in the chosen take
+TT-WAR-05,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-WAR-05,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-WAR-05,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-WAR-05,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-WAR-05,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-WAR-05,S1,thousands of lamps,true in the chosen take
+TT-WAR-05,S2,plain dark sky,true in the chosen take
+TT-WAR-05,S3,no gore,true in the chosen take
+TT-WAR-06,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-WAR-06,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-WAR-06,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-WAR-06,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-WAR-06,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-WAR-06,S1,one giant,true in the chosen take
+TT-WAR-06,S2,bald head,true in the chosen take
+TT-WAR-06,S3,two arms,true in the chosen take
+TT-WAR-06,S4,stones fall,true in the chosen take
+TT-WAR-06,S5,plain sky,true in the chosen take
+TT-WAR-07,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-WAR-07,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-WAR-07,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-WAR-07,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-WAR-07,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-WAR-07,S1,four horses in silhouette,true in the chosen take
+TT-WAR-07,S2,huge sun,true in the chosen take
+TT-WAR-07,S3,one archer,true in the chosen take
+TT-WAR-08,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-WAR-08,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-WAR-08,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-WAR-08,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-WAR-08,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-WAR-08,S1,"Karna bare earlobes, bronze scales",true in the chosen take
+TT-WAR-08,S2,aims left,true in the chosen take
+TT-WAR-08,S3,elephant-rope banner,true in the chosen take
+TT-WAR-09,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-WAR-09,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-WAR-09,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-WAR-09,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-WAR-09,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-WAR-09,S1,Arjuna aims right,true in the chosen take
+TT-WAR-09,S2,gold bosses on bow,true in the chosen take
+TT-WAR-09,S3,ape banner,true in the chosen take
+TT-WAR-10,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-WAR-10,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-WAR-10,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-WAR-10,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-WAR-10,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-WAR-10,S1,two maces,true in the chosen take
+TT-WAR-10,S2,sparks on impact,true in the chosen take
+TT-WAR-10,S3,no faces,true in the chosen take
+TT-WAR-11,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-WAR-11,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-WAR-11,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-WAR-11,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-WAR-11,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-WAR-11,FREEZE,"slow motion is motion, not a freeze",no frozen frames > 0.3 s
+TT-WAR-11,S1,six elephants,true in the chosen take
+TT-WAR-11,S2,two tusks each,true in the chosen take
+TT-WAR-11,S3,one trunk each,true in the chosen take
+TT-WAR-12,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-WAR-12,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-WAR-12,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-WAR-12,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-WAR-12,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-WAR-12,S1,archers seen from behind,true in the chosen take
+TT-WAR-12,S2,volley rises,true in the chosen take
+TT-WAR-13,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-WAR-13,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-WAR-13,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-WAR-13,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-WAR-13,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-WAR-13,S1,"one wheel, spokes stable",true in the chosen take
+TT-WAR-13,S2,moves right,true in the chosen take

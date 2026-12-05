@@ -1,0 +1,6 @@
+﻿# id: HT1-SQ_NIGHT-ASSETS · version: 1.0 · date: 2026-12-05 · status: READY
+asset,type,status,name_en,shots
+DHR_C,char,TO_MAKE,"Dhritarashtra, old (lament)",TT-NGT-01 TT-NGT-02 TT-NGT-03 TT-NGT-04 TT-NGT-05
+OBJ_LAMP_CLAY,object,TO_MAKE,Clay oil lamp,TT-NGT-01 TT-NGT-02 TT-NGT-07
+LOC_DHR_CHAMBER,place,TO_MAKE,Dhritarashtra's chamber at night,TT-NGT-01 TT-NGT-02 TT-NGT-03 TT-NGT-04 TT-NGT-05 TT-NGT-06 TT-NGT-07
+SNJ_B,char,TO_MAKE,"Sanjaya, bard (lament, embassy)",TT-NGT-02 TT-NGT-06

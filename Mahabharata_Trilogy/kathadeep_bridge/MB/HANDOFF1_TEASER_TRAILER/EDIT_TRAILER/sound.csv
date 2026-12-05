@@ -1,0 +1,97 @@
+﻿# id: HT1-TRAILER-SOUND · version: 1.0 · date: 2026-12-05 · status: READY
+t,type,id,speaker,what,length,level,note
+0:00.0,AMB,AMB_NIGHT_ROOM,-,"Small stone room at night: the soft hiss and flutter of one oil lamp flame, crickets outside, very quiet. High-end cinema sound design, clea",20,-32,OPEN
+0:00.4,SFX,SFX_JACKAL,-,"A single jackal howling far away in the night, lonely. High-end cinema sound design, clean, wide stereo, no music, no voices.",3,-24,OPEN
+0:01.0,AMB,AMB_NIGHT_ROOM,-,bed under TT-NGT-02 for 3.5 s,3.5,-30,crossfade 0.3 s
+0:01.4,LINE-OFF,TL01,DHR_C,"मैं अंधा हूँ, संजय।",2.86,-17 LUFS (narration above all),"flat, almost a confession"
+0:04.5,AMB,AMB_NIGHT_ROOM,-,bed under TT-NGT-03 for 3.0 s,3.0,-30,crossfade 0.3 s
+0:04.7,LINE-OFF,TL02,DHR_C,पर मैंने जो-जो सुना — वह सुनो।,4.05,-17 LUFS (narration above all),leaning in; a secret
+0:07.5,AMB,AMB_ARENA,-,bed under TT-RISE-01 for 3.5 s,3.5,-30,crossfade 0.3 s
+0:09.1,LINE-OFF,TL03,DHR_C,जब मैंने सुना कि अर्जुन ने लक्ष्य बेध दिया —,5.3,-17 LUFS (narration above all),remembering; rising wonder and envy
+0:11.0,AMB,AMB_ARENA,-,bed under TT-RISE-02 for 3.5 s,3.5,-30,crossfade 0.3 s
+0:11.5,SFX,SFX_BOW_STRING,-,A huge stiff bow bent and strung in one swift motion: a groan of wood and the sharp snap of the string seating. High-end cinema sound design,2,-24,the bow
+0:14.7,SFX,SFX_ARROW_WHISTLE,-,"A single arrow whistling upward, fast and away. High-end cinema sound design, clean, wide stereo, no music, no voices.",1.5,-24,the target
+0:15.4,SFX,SFX_TARGET_HIT,-,"An arrow striking a small golden metal target: a bright ringing clink, then the target falling and spinning through the air. High-end cinema",2.5,-24,the target
+0:17.0,AMB,AMB_ARENA,-,bed under TT-RISE-04 for 3.5 s,3.5,-30,crossfade 0.3 s
+0:20.5,AMB,AMB_MAYA,-,bed under TT-RISE-07 for 5.5 s,5.5,-30,crossfade 0.3 s
+0:20.8,LINE-OFF,TL05,DHR_C,"तभी, संजय… मुझे विजय की आशा न रही।",5.5,-17 LUFS (narration above all),"R1: quiet, almost to himself"
+0:26.0,AMB,AMB_HALL,-,bed under TT-HALL-12 for 2.0 s,2.0,-30,crossfade 0.3 s
+0:28.0,AMB,AMB_HALL,-,bed under TT-HALL-01 for 2.5 s,2.5,-30,crossfade 0.3 s
+0:29.6,SFX,SFX_DICE,-,"Two small hard wooden nuts used as dice striking a polished hardwood board, one bounce and a short roll to rest, close and crisp, in a large",3,-24,dice
+0:30.5,WALLA,W01,-,"TTS chorus (see lines.csv W01): three or four elder voices say ""धिक्… धिक्…"" softly and overlapping; pan them apart; -30 LUFS.",2.5,-30,elders
+0:30.5,AMB,AMB_HALL,-,bed under TT-HALL-04 for 1.5 s,1.5,-30,crossfade 0.3 s
+0:32.0,AMB,AMB_HALL,-,bed under TT-HALL-05 for 2.0 s,2.0,-30,crossfade 0.3 s
+0:32.3,LINE-ON,L03,SHK_B,जितम्!,0.83,-17 LUFS (narration above all),"a triumphant whisper, eyes flicking up"
+0:34.0,AMB,AMB_HALL,-,bed under TT-HALL-10 for 4.0 s,4.0,-30,crossfade 0.3 s
+0:34.3,LINE-OFF,TL07,DHR_C,जब मैंने सुना कि एक-वस्त्रा द्रौपदी को सभा में लाया गया —,6.41,-17 LUFS (narration above all),"slowing, ashamed"
+0:38.0,AMB,AMB_HALL,-,bed under TT-HALL-11 for 3.0 s,3.0,-30,crossfade 0.3 s
+0:41.0,AMB,AMB_CHAMBER,-,bed under TT-HALL-06 for 5.5 s,5.5,-30,crossfade 0.3 s
+0:41.3,LINE-ON,L04b,DRP_C,"पहले तुमने किसे हारा था — स्वयं को, या मुझे?",4.8,-17 LUFS (narration above all),"tail of L04 (same take, cut at the first dash)"
+0:46.5,AMB,AMB_HALL,-,bed under TT-HALL-09 for 2.0 s,2.0,-30,crossfade 0.3 s
+0:46.7,WALLA,WALLA_LAUGH,-,"Two deep male voices laughing loudly and mockingly in a large stone hall, one booming, one cold. High-end cinema sound design, clean, wide s",3,-26,laughter
+0:48.5,AMB,AMB_HALL,-,bed under TT-HALL-08 for 7.5 s,7.5,-30,crossfade 0.3 s
+0:48.8,LINE-ON,L06,BHM_D,इस पापी की छाती चीरकर — मैं इसका रक्त पीऊँगा!,6.73,-17 LUFS (narration above all),a roar that starts low and rises; fist strikes chest on the last word
+0:55.1,SFX,SFX_CHEST_HIT,-,"A huge man's fist striking his own broad chest: a deep heavy thump with a short boom in a stone hall. High-end cinema sound design, clean, w",1.5,-24,the vow
+0:56.0,AMB,AMB_ROAD_GREY,-,bed under TT-EXL-01 for 3.0 s,3.0,-30,crossfade 0.3 s
+0:59.0,AMB,AMB_ROAD_GREY,-,bed under TT-EXL-03 for 2.0 s,2.0,-30,crossfade 0.3 s
+1:01.0,AMB,AMB_ROAD_GREY,-,bed under TT-EXL-04 for 2.0 s,2.0,-30,crossfade 0.3 s
+1:02.0,LINE-OFF,TL09,DHR_C,"तभी, संजय… मुझे विजय की आशा न रही।",5.83,-17 LUFS (narration above all),"R2: heavy, a long pause after ""संजय"""
+1:03.0,AMB,AMB_ROAD_GREY,-,bed under TT-EXL-02 for 5.0 s,5.0,-30,crossfade 0.3 s
+1:08.0,SFX,SFX_BOAR_CHARGE,-,"A huge wild boar charging through deep snow: heavy thundering hooves, snorting breath, crunching snow. High-end cinema sound design, clean, ",3,-24,the boar
+1:08.0,AMB,AMB_SNOW_WIND,-,bed under TT-EXL-05 for 2.5 s,2.5,-30,crossfade 0.3 s
+1:08.3,LINE-OFF,TL10,DHR_C,जब मैंने सुना कि अर्जुन ने शिव को युद्ध में संतुष्ट किया —,6.97,-17 LUFS (narration above all),wonder and dread
+1:10.5,AMB,AMB_SNOW_WIND,-,bed under TT-EXL-06 for 2.5 s,2.5,-30,crossfade 0.3 s
+1:10.7,SFX,SFX_ARROWS_RAPID,-,"A master archer shooting in rapid succession: a fast rhythm of bowstring twangs and arrow whooshes. High-end cinema sound design, clean, wid",4,-24,the hunter
+1:13.0,SFX,SFX_RISER_LIGHT,-,"A slow cinematic riser of air and shimmering high harmonics growing into a vast bright roar, like a dawn exploding. High-end cinema sound de",6,-24,the gift
+1:13.0,AMB,AMB_SNOW_WIND,-,bed under TT-EXL-07 for 2.5 s,2.5,-30,crossfade 0.3 s
+1:15.5,AMB,AMB_LAKE_DUSK,-,bed under TT-EXL-08 for 3.0 s,3.0,-30,crossfade 0.3 s
+1:16.0,LINE-OFF,TL11,DHA_A,पृथ्वी से भारी क्या है?,3.57,-17 LUFS (narration above all),"deep as a cloud, slow, from everywhere; cave reverb"
+1:18.5,AMB,AMB_LAKE_DUSK,-,bed under TT-EXL-09 for 2.0 s,2.0,-30,crossfade 0.3 s
+1:20.0,LINE-OFF,TL12,DHR_C,जब मैंने सुना कि केशव ने — स्वयं को अनेक रूपों में दिखाया —,7.66,-17 LUFS (narration above all),a whisper of terror
+1:21.0,SFX,SFX_SUB_SWELL,-,"A deep sub-bass swell rising and blooming, felt more than heard. High-end cinema sound design, clean, wide stereo, no music, no voices.",4,-24,the embassy
+1:28.0,SFX,SFX_SUB_HIT,-,"A huge deep cinematic impact boom with a long dark tail. High-end cinema sound design, clean, wide stereo, no music, no voices.",3,-24,card A
+1:30.0,AMB,AMB_PLAIN_DAWN,-,bed under TT-FLD-01 for 3.0 s,3.0,-30,crossfade 0.3 s
+1:33.0,AMB,AMB_PLAIN_DAWN,-,bed under TT-FLD-02 for 3.0 s,3.0,-30,crossfade 0.3 s
+1:33.2,SFX,SFX_CONCH_BHISHMA,-,"A huge natural seashell conch blown long and loud on an open battlefield at dawn: a deep, rough, powerful horn tone rising and holding, long",6,-24,grandsire
+1:36.0,AMB,AMB_PLAIN_DAWN,-,bed under TT-FLD-03 for 1.5 s,1.5,-30,crossfade 0.3 s
+1:36.1,SFX,SFX_CONCH_PANCAJANYA,-,"A large milk-white seashell conch blown by a master: a clear, pure, ringing horn tone that swells majestically, long open-air echo. High-end",6,-24,conches
+1:36.4,SFX,SFX_CONCH_DEVADATTA,-,"A large seashell conch with a bright, brassy, piercing horn tone, blown hard, long open-air echo. High-end cinema sound design, clean, wide ",5,-24,conches
+1:37.5,SFX,SFX_HEARTBEAT,-,"A slow, deep, muffled human heartbeat, very low, as if heard from inside the chest. High-end cinema sound design, clean, wide stereo, no mus",6,-24,bow slips
+1:37.5,AMB,AMB_PLAIN_DAWN,-,bed under TT-FLD-04 for 2.5 s,2.5,-30,crossfade 0.3 s
+1:39.3,SFX,SFX_BOW_DROP,-,"A long heavy wooden bow falling onto wooden chariot floorboards: a hollow knock and one bounce. High-end cinema sound design, clean, wide st",2,-24,bow slips
+1:40.0,AMB,AMB_PLAIN_DAWN,-,bed under TT-FLD-06 for 3.0 s,3.0,-30,crossfade 0.3 s
+1:43.0,SFX,SFX_RISER_LIGHT,-,"A slow cinematic riser of air and shimmering high harmonics growing into a vast bright roar, like a dawn exploding. High-end cinema sound de",6,-24,light
+1:43.3,LINE-OFF,L08,KRISHNA,कालोऽस्मि लोकक्षयकृत् प्रवृद्धः।,2.5,-17 LUFS (narration above all),"calm, vast, unhurried; light reverb; never shouted"
+1:47.2,LINE-OFF,L09,KRISHNA,"मैं काल हूँ — लोकों का नाश करने वाला, बढ़ा हुआ।",5.3,-17 LUFS (narration above all),"same voice and space as L08, a touch closer"
+1:50.5,AMB,AMB_PLAIN_DAWN,-,bed under TT-FLD-09 for 2.5 s,2.5,-30,crossfade 0.3 s
+1:52.1,SFX,SFX_BOW_TWANG,-,"A powerful longbow releasing: a deep string twang and the fast whoosh of a heavy arrow leaving. High-end cinema sound design, clean, wide st",2,-24,he rises
+1:53.0,SFX,SFX_VOLLEY,-,"Hundreds of bows drawn together creaking, then all released at once in one huge snap and whoosh of arrows. High-end cinema sound design, cle",4,-24,volley
+1:53.0,AMB,AMB_BATTLE_DAY,-,bed under TT-WAR-12 for 1.5 s,1.5,-30,crossfade 0.3 s
+1:54.5,SFX,SFX_ARROW_CLOUD,-,"Thousands of arrows in the air at once: a rising, swelling whistle like a storm wind. High-end cinema sound design, clean, wide stereo, no m",4,-24,arrow storm
+1:54.5,AMB,AMB_BATTLE_DAY,-,bed under TT-WAR-02 for 2.0 s,2.0,-30,crossfade 0.3 s
+1:56.5,SFX,SFX_ARROWS_RAPID,-,"A master archer shooting in rapid succession: a fast rhythm of bowstring twangs and arrow whooshes. High-end cinema sound design, clean, wid",4,-24,grandsire fights
+1:56.5,AMB,AMB_BATTLE_DAY,-,bed under TT-WAR-01 for 1.5 s,1.5,-30,crossfade 0.3 s
+1:58.0,SFX,SFX_ELEPHANT_CHARGE,-,"A line of war elephants charging: heavy footfalls shaking the ground and one loud trumpet call. High-end cinema sound design, clean, wide st",5,-24,elephants
+1:58.0,AMB,AMB_BATTLE_DAY,-,bed under TT-WAR-11 for 2.0 s,2.0,-30,crossfade 0.3 s
+2:00.0,AMB,AMB_BATTLE_DAY,-,bed under TT-WAR-03 for 2.5 s,2.5,-30,crossfade 0.3 s
+2:02.5,SFX,SFX_CHARIOT_RUN,-,"An ancient war chariot racing past: galloping horses, rattling wooden wheels with bronze rims, creaking harness. High-end cinema sound desig",5,-24,the boy
+2:02.5,AMB,AMB_BATTLE_DAY,-,bed under TT-WAR-04 for 1.5 s,1.5,-30,crossfade 0.3 s
+2:04.0,AMB,AMB_BATTLE_NIGHT,-,bed under TT-WAR-05 for 1.5 s,1.5,-30,crossfade 0.3 s
+2:05.5,SFX,SFX_STONE_RAIN,-,"A shower of heavy stones falling from the sky onto armour and earth, thudding and clattering. High-end cinema sound design, clean, wide ster",4,-24,the giant
+2:05.5,AMB,AMB_BATTLE_NIGHT,-,bed under TT-WAR-06 for 2.0 s,2.0,-30,crossfade 0.3 s
+2:07.5,SFX,SFX_BOW_DRAW,-,"A great horn-and-wood bow drawn slowly to full tension: deep creaking wood and a stretching twisted string. High-end cinema sound design, cl",3,-24,Karna draws
+2:07.5,AMB,AMB_BATTLE_DAY,-,bed under TT-WAR-08 for 2.0 s,2.0,-30,crossfade 0.3 s
+2:09.5,AMB,AMB_BATTLE_DAY,-,bed under TT-WAR-09 for 2.0 s,2.0,-30,crossfade 0.3 s
+2:12.1,SFX,SFX_MACE_CLASH,-,Two huge iron maces colliding at full force: a massive deep metallic clang with a ringing tail and a burst of grinding sparks. High-end cine,2.5,-24,maces
+2:12.5,AMB,AMB_NIGHT_ROOM,-,bed under TT-NGT-05 for 5.5 s,5.5,-30,crossfade 0.3 s
+2:12.8,LINE-ON,TL15,DHR_C,हाय… युद्ध में केवल दस बचे।,4.5,-17 LUFS (narration above all),horror; hands raised as if counting
+2:18.0,AMB,AMB_NIGHT_ROOM,-,bed under TT-NGT-06 for 7.5 s,7.5,-30,crossfade 0.3 s
+2:18.3,LINE-ON,TL16,SNJ_B,काल प्राणियों को पकाता है… काल प्रजाओं का संहार करता है।,6.61,-17 LUFS (narration above all),"calm, low, merciful and merciless at once"
+2:25.5,AMB,AMB_NIGHT_ROOM,-,bed under TT-NGT-04 for 7.5 s,7.5,-30,crossfade 0.3 s
+2:25.8,LINE-ON,TL17,DHR_C,"तभी, संजय… मुझे विजय की आशा न रही।",6.21,-17 LUFS (narration above all),R3: broken into a sob
+2:33.0,AMB,AMB_NIGHT_ROOM,-,bed under TT-NGT-07 for 2.5 s,2.5,-30,crossfade 0.3 s
+2:33.6,SFX,SFX_LAMP_OUT,-,"A small oil-lamp flame guttering and going out with a tiny soft puff, then silence. High-end cinema sound design, clean, wide stereo, no mus",2,-24,lamp out
+2:35.5,SFX,SFX_TITLE_HITS,-,"Five massive ceremonial drum hits, evenly spaced about half a second apart and all within the first 2.5 seconds, each deeper and bigger than",6,-24,title
+2:41.5,AMB,AMB_HALL,-,bed under TT-EXL-14 for 8.5 s,8.5,-30,crossfade 0.3 s
+2:41.8,LINE-ON,TL19,DUR_D,सुई की नोक जितनी भूमि भी… हम पाण्डवों को नहीं देंगे।,7.38,-17 LUFS (narration above all),"cold, quiet, absolutely certain; no shouting"
+2:50.0,SFX,SFX_CONCH_FINAL,-,"One single colossal seashell conch blast in total silence, raw and close, with a vast echo. High-end cinema sound design, clean, wide stereo",4,-24,conch on black

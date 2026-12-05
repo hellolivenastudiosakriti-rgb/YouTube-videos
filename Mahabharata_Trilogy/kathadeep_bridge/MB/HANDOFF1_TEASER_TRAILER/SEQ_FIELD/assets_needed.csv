@@ -1,0 +1,14 @@
+﻿# id: HT1-SQ_FIELD-ASSETS · version: 1.0 · date: 2026-12-05 · status: READY
+asset,type,status,name_en,shots
+X_ARMY,crowd,TO_MAKE,Soldiers of both hosts,TT-FLD-01
+LOC_KURU_PLAIN,place,TO_MAKE,Kurukshetra,TT-FLD-01 TT-FLD-02 TT-FLD-03
+BHS_D,char,TO_MAKE,Bhishma at war,TT-FLD-02
+OBJ_CHARIOT_BHISHMA,vehicle,TO_MAKE,Bhishma's chariot,TT-FLD-02
+CR_HORSE_WHITE,animal,TO_MAKE,Four white war horses,TT-FLD-02 TT-FLD-03
+OBJ_CONCH_BHISHMA,object,TO_MAKE,Bhishma's conch,TT-FLD-02
+KRISHNA,char,LOCKED,"Krishna, charioteer (locked look)",TT-FLD-03 TT-FLD-05 TT-FLD-06 TT-FLD-09
+ARJ_H,char,TO_MAKE,Arjuna at war (Kirīṭī),TT-FLD-03 TT-FLD-04 TT-FLD-05 TT-FLD-07 TT-FLD-09
+OBJ_CHARIOT_ARJUNA,vehicle,CANDIDATE,Arjuna's chariot,TT-FLD-03 TT-FLD-04 TT-FLD-05 TT-FLD-06 TT-FLD-07 TT-FLD-08 TT-FLD-09
+OBJ_CONCH_PANCAJANYA,object,TO_MAKE,Panchajanya,TT-FLD-03
+OBJ_CONCH_DEVADATTA,object,TO_MAKE,Devadatta,TT-FLD-03
+OBJ_GANDIVA,weapon,CANDIDATE,Gandiva,TT-FLD-04 TT-FLD-09

@@ -1,0 +1,44 @@
+﻿# id: HT1-BRAIN-GLOSSARY · version: 1.0 · date: 2026-12-05 · status: READY
+term,kind,meaning
+OWNER,role,"the person who owns the production; decides gates, faith questions, money and release"
+DIRECTOR,role,"Claude Code in the owner's laptop session; the only one who clicks, spends, publishes and talks to the owner"
+Brain,role,the cloud Claude session that designed the kit (production brain)
+W1-W4,id,the four Google accounts used for Vids (500 s each this month)
+CE,term,BORI Critical Edition of the Mahābhārata; canon
+"MB1, MB2",doc,the owner's brief (MB1) and context pack (MB2)
+U1-U7,id,the owner's decisions of 5 Dec (NOW.md)
+B01-B15,id,the Brain's decisions (DECISIONS.md)
+R01-R06,id,canon rulings (CANON.md)
+"F01-F16, B01-B10",id,lessons (LESSONS.md)
+P1-P17,id,pre-mortem items (RISK_REGISTER.md §1)
+V1-V5,id,Day-0 tests on Vids
+C1-C18,id,"Day-0 tests on Flow Omni 1.2 (C1v, C5v, C10v: the same on Vids)"
+K1-K4,id,"Day-0 camera tests: spiral, rack focus, drift past a flame, Dutch angle"
+"C1, C2 (canon)",id,"canon conflicts in CANON_POLICY.md: Kṛṣṇa's look, Kṛṣṇa's voice"
+G1,gate,lines signed by canon-keeper and the screenplays approved by the owner
+S3-S12,stage,"portraits and plates, voices, frames, animatic, clips, voices on clips, sound and music, draft, final, release"
+TT-<SEQ>-NN,id,"a shot, for example TT-HALL-06"
+SQ_<NAME>,id,"a sequence folder (SEQ_HALL, SEQ_FIELD, SEQ_NIGHT, SEQ_RISE, SEQ_EXILE, SEQ_WAR, SEQ_GFX)"
+F-<shot>,id,the approved frame (still) of a shot; the start frame of its clip
+<shot>_t<n>,id,take n of a shot's clip
+L01-L11 …,id,"a spoken line in lines.csv (L04b, L04c: cuts of the same take)"
+"ON, OFF",term,"line spoken on screen (model speech, then STS) or as voice-over (TTS)"
+"STS, STT, TTS",term,"speech to speech (voice swap), speech to text (readback), text to speech"
+SHEET_<char>,id,turnaround sheet of a character (17)
+"LOC_, OBJ_, X_",id,"location plate, object plate, crowd or group asset"
+KRISHNA,id,"the locked look of Kṛṣṇa (the only locked look, U3)"
+DNA,term,"scene DNA: place, time, light, palette, lenses, camera language, must-not-change list (scene_dna.csv)"
+"M, J0, J1, J2",term,"join types: scene master, new scene, same scene new angle, action continues across the cut"
+ref_stack_frame,term,the ordered reference images for a frame (up to 14)
+ref_stack_motion,term,"START frame, reference sheets and portraits, and for J2 on Omni the last 3 s of the outgoing take"
+"SZ_, AN_, LF_, MV_, CO_, ED_, SP_",id,"camera library families: size, angle, lens and focus, move, composition, edit, speed"
+LT_,id,lighting library style
+grade tag,term,the colour look of a shot (grades.csv: ffmpeg chain)
+trim,term,a per-shot colour correction suggested by seam_check and approved by editorial-post
+"[V], [E]",term,checked against a source or measured / estimate or third-party claim
+"V, T, NR, M",term,"line flags: verse meaning line by line, trimmed, our own words, not checked (never shipped)"
+DISC,id,the disclaimer card
+"TZ_60, TZ_30, TZ_15, TZ_V45",id,teaser cut-downs (V = vertical)
+"TR_60, TR_30, TR_15, TR_06",id,trailer cut-downs (06 = bumper)
+"LUFS, TP",term,"loudness (master -14, voice -17) and true peak (≤ -1.5 dB)"
+Omni 1.2,term,the video model in Flow and Vids used for clips (Gemini Omni 1.2 Flash)

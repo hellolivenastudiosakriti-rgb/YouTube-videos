@@ -1,0 +1,123 @@
+﻿# id: HT1-SQ_EXILE-QC · version: 1.0 · date: 2026-12-05 · status: READY
+shot,check_id,check,pass_condition
+TT-EXL-01,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-EXL-01,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-EXL-01,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-EXL-01,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-EXL-01,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-EXL-01,S1,exactly five brothers + one woman + one priest,true in the chosen take
+TT-EXL-01,S2,each gesture visible,true in the chosen take
+TT-EXL-01,S3,deerskin,true in the chosen take
+TT-EXL-02,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-EXL-02,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-EXL-02,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-EXL-02,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-EXL-02,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-EXL-02,S1,Draupadi eyes through hair,true in the chosen take
+TT-EXL-02,S2,deerskin,true in the chosen take
+TT-EXL-02,S3,she does not cry,true in the chosen take
+TT-EXL-03,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-EXL-03,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-EXL-03,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-EXL-03,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-EXL-03,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-EXL-03,S1,Bhima arms spread,true in the chosen take
+TT-EXL-03,S2,deerskin,true in the chosen take
+TT-EXL-03,S3,"two arms, two fists",true in the chosen take
+TT-EXL-04,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-EXL-04,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-EXL-04,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-EXL-04,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-EXL-04,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-EXL-04,FREEZE,"slow motion is motion, not a freeze",no frozen frames > 0.3 s
+TT-EXL-04,S1,one fist,true in the chosen take
+TT-EXL-04,S2,sand stream,true in the chosen take
+TT-EXL-04,S3,dark skin,true in the chosen take
+TT-EXL-04,S4,forearm scars,true in the chosen take
+TT-EXL-05,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-EXL-05,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-EXL-05,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-EXL-05,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-EXL-05,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-EXL-05,S1,one boar,true in the chosen take
+TT-EXL-05,S2,two archers,true in the chosen take
+TT-EXL-05,S3,two arrows hit together,true in the chosen take
+TT-EXL-05,S4,hunter face lost in light,true in the chosen take
+TT-EXL-06,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-EXL-06,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-EXL-06,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-EXL-06,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-EXL-06,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-EXL-06,S1,hunter has no sharp face,true in the chosen take
+TT-EXL-06,S2,golden glow,true in the chosen take
+TT-EXL-06,S3,arrows vanish,true in the chosen take
+TT-EXL-06,S4,two arms each,true in the chosen take
+TT-EXL-07,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-EXL-07,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-EXL-07,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-EXL-07,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-EXL-07,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-EXL-07,S1,kneeling,true in the chosen take
+TT-EXL-07,S2,hands folded,true in the chosen take
+TT-EXL-07,S3,light column,true in the chosen take
+TT-EXL-07,S4,no other figure,true in the chosen take
+TT-EXL-08,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-EXL-08,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-EXL-08,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-EXL-08,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-EXL-08,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-EXL-08,S1,exactly four lying + one kneeling,true in the chosen take
+TT-EXL-08,S2,one crane,true in the chosen take
+TT-EXL-08,S3,still water,true in the chosen take
+TT-EXL-09,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-EXL-09,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-EXL-09,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-EXL-09,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-EXL-09,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-EXL-09,S1,"Yudhishthira face (same as YUD_D, older)",true in the chosen take
+TT-EXL-09,S2,lips do not speak,true in the chosen take
+TT-EXL-10,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-EXL-10,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-EXL-10,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-EXL-10,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-EXL-10,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-EXL-10,S1,four horses,true in the chosen take
+TT-EXL-10,S2,ape banner,true in the chosen take
+TT-EXL-10,S3,braid and bangles on Arjuna,true in the chosen take
+TT-EXL-10,S4,one young driver,true in the chosen take
+TT-EXL-11,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-EXL-11,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-EXL-11,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-EXL-11,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-EXL-11,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-EXL-11,S1,everyone slumps,true in the chosen take
+TT-EXL-11,S2,nobody hurt,true in the chosen take
+TT-EXL-12,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-EXL-12,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-EXL-12,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-EXL-12,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-EXL-12,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-EXL-12,S1,four named seers distinct,true in the chosen take
+TT-EXL-12,S2,light from Krishna,true in the chosen take
+TT-EXL-12,S3,kings shield eyes,true in the chosen take
+TT-EXL-12,S4,two arms on Krishna,true in the chosen take
+TT-EXL-13,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-EXL-13,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-EXL-13,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-EXL-13,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-EXL-13,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-EXL-13,S1,"Kunti grey hair, white",true in the chosen take
+TT-EXL-13,S2,Krishna locked look,true in the chosen take
+TT-EXL-13,S3,two people,true in the chosen take
+TT-EXL-14,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-EXL-14,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-EXL-14,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-EXL-14,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-EXL-14,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-EXL-14,WORDS,speech-to-text of the STS output equals the line,every word exact (lexicon respellings allowed)
+TT-EXL-14,LIPS,lips match the STS voice,no visible slip > 2 frames
+TT-EXL-14,SILENT,everyone else keeps lips closed,yes
+TT-EXL-14,S1,Duryodhana face (DUR_C older),true in the chosen take
+TT-EXL-14,S2,fingers almost touch,true in the chosen take
+TT-EXL-14,S3,10 words exact,true in the chosen take
+TT-EXL-14,S4,no shouting,true in the chosen take

@@ -1,0 +1,77 @@
+﻿# id: HT1-CAMERA-LIBRARY · version: 1.0 · date: 2026-12-05 · status: READY
+id,family,name,source,prompt,story,use_mb,ai_risk_fix,used_in_kit
+SZ_EST,size,Establishing shot,shots24 #1,"Establishing shot: the whole place and the time of day in one frame, people small within it",where and when; the rules of the space,"HALL-12, FLD-01, RISE-01, EXL-12","tiny faces smear: keep faces far and small, no face larger than a thumbnail",HALL-12
+SZ_EWS,size,Extreme wide,shots24 #2,"Extreme wide shot, figures tiny against the land and sky","scale, fate, loneliness","FLD-01, RISE-05, EXL-01","crowds melt: give the crowd a shape (rows, ranks, banners) and a direction",FLD-01 RISE-01 RISE-05 WAR-03
+SZ_WS,size,Wide,shots24 #3,"Wide shot, full figures with space around them",geography: who stands where,"HALL-10, EXL-05, WAR-02",ok,HALL-04 HALL-10 FLD-08 NGT-02 EXL-01 EXL-05 EXL-07 EXL-08 EXL-10 EXL-11 EXL-12 WAR-02 WAR-05 WAR-06 WAR-07 WAR-11 WAR-12
+SZ_FS,size,Full shot,shots24 #4,"Full shot, the whole figure from head to feet","body language, costume, stance","character sheets, RISE-04","feet cut off: say ""feet visible""",-
+SZ_MWS,size,Medium-wide,film grammar,"Medium-wide shot, full figures filling most of the height",action with faces still readable,"HALL-09, HALL-11, FLD-02, FLD-03",ok,HALL-09 HALL-11 FLD-02 FLD-03 RISE-06 EXL-13
+SZ_COWBOY,size,Cowboy (medium-full),shots24 #5,"Medium-full shot from mid-thigh up, the weapon at the hip in frame",readiness to fight,warriors with maces and bows (Film 1-3),ok,-
+SZ_MS,size,Medium,shots24 #6,Medium shot from the waist up,action and face together,"FLD-09, RISE-02, WAR-01",ok,HALL-08 FLD-09 RISE-02 RISE-04 RISE-07 EXL-03 WAR-01 WAR-04
+SZ_MCU,size,Medium close-up,shots24 #7,Medium close-up from mid-chest up,dialogue default; thought,all ON lines,lip sync drifts after 8 s: keep the camera simple,HALL-02 HALL-03 HALL-06 HALL-07 FLD-05 FLD-06 NGT-01 NGT-05 NGT-06 EXL-14 WAR-08 WAR-09
+SZ_CU,size,Close-up,shots24 #8,Close-up of the face from the chin to the top of the head,emotion,"FLD-07, NGT-04, EXL-09","plastic skin: ask for pores, fine lines, sweat",FLD-07 NGT-04 NGT-07 RISE-03 EXL-02 EXL-04 EXL-09 WAR-10 WAR-13
+SZ_ECU,size,Extreme close-up,shots24 #9,Extreme close-up of the eyes only,the decisive inner moment,"HALL-05, NGT-03","eyes drift apart: one eye or both eyes, never a half face",HALL-05 FLD-04 NGT-03
+SZ_OTS,size,Over-the-shoulder,shots24 #10; moves3 #3,"Over-the-shoulder shot: the back of the shoulder and head soft in the foreground, the other face sharp beyond",relationship; who faces whom,EXL-06,"the foreground head turns around: say ""seen from behind, back of the head""",EXL-06
+SZ_POV,size,POV,shots24 #11; moves3 #8,"Point-of-view shot through his eyes, his own hands at the lower edge of the frame",identification,the blind king has no POV: his POV is black with sound (Film 1 idea),hands multiply: one pair of hands only,-
+SZ_TWO,size,Two-shot,shots24 #12; moves3 #11,Two-shot: both of them in one frame,bond or conflict,"FLD-03, NGT-02, EXL-13",faces merge when touching: keep a gap,-
+SZ_INSERT,size,Insert,shots24 #13,Insert shot: the hands or the object fill the frame,the detail the story turns on,"HALL-01 dice, FLD-04 bow, NGT-07 lamp",extra fingers: count them in the prompt,HALL-01 GFX-01
+AN_EYE,angle,Eye level,shots24 #14,The camera is at his eye level,"neutral, honest",default for dialogue,ok,HALL-01 HALL-02 HALL-03 HALL-04 HALL-05 HALL-06 HALL-10 HALL-11 FLD-02 FLD-03 FLD-04 FLD-05 FLD-06 FLD-07 FLD-09 NGT-01 NGT-02 NGT-03 NGT-04 NGT-05 NGT-06 NGT-07 RISE-01 RISE-02 RISE-04 RISE-05 RISE-06 RISE-07 EXL-01 EXL-02 EXL-04 EXL-05 EXL-06 EXL-07 EXL-08 EXL-09 EXL-11 EXL-12 EXL-13 WAR-01 WAR-02 WAR-04 WAR-05 WAR-07 WAR-08 WAR-09 WAR-10 WAR-12 GFX-01
+AN_LOW,angle,Low angle,shots24 #15; moves3 #7,Low-angle shot looking up at him,"power, threat, resolve","HALL-08 vow, EXL-14 refusal",chins and nostrils dominate: keep it slight (15-20 degrees) for faces,HALL-08 FLD-08 RISE-03 EXL-03 EXL-14 WAR-06 WAR-11
+AN_HIGH,angle,High angle,shots24 #16,High-angle shot looking down at him,"smallness, defeat, judgement","HALL-07 (slight), HALL-11",ok,HALL-07 HALL-12 FLD-01
+AN_WORM,angle,Worm's-eye,shots24 #17,Worm's-eye view from the ground looking almost straight up,overwhelming force,"WAR-06 giant, WAR-11 elephants",scale breaks: name what towers and what is small,-
+AN_BIRD,angle,Bird's-eye / top shot,shots24 #18,Top-down bird's-eye view looking straight down,fate seen from above; patterns,WAR-03 the wheel formation,"perspective tilts: say ""looking straight down""",WAR-03
+AN_DUTCH,angle,Dutch angle,shots24 #19,Dutch angle: the camera is rolled about ten degrees so the pillars and the horizon lean,the moral order tilts,HALL-09 the laughter (once per film),under 6 degrees it looks like a mistake; never on Krishna or a vow,HALL-09
+AN_PROFILE,angle,Profile,shots24 #20,Profile shot: the face in exact side view,"confrontation, resolve",duel pairs WAR-08/09 (mirror them),ok,-
+AN_HIP,angle,Hip level,shots24 #21,The camera is at hip height,hands and weapons first,mace and sword moments,ok,-
+AN_GROUND,angle,Ground level,shots24 #22,"The camera is on the ground, the lens a hand's breadth above the earth","feet, wheels, dust: the earth carries the war","WAR-13, EXL-10",ok,EXL-10 WAR-13
+CO_FRAME,composition,Frame within a frame,shots24 #23,"Composition: they are seen through a frame in the foreground (between two pillars, through an arch or the spokes of a wheel)",confinement; being watched,NGT-02,"the frame object moves: say ""fixed, out of focus""",NGT-02
+CO_REFLECT,composition,Reflection shot,shots24 #24,Composition: the scene is mirrored upside down in perfectly still water (or a polished floor),"duality, the hidden truth",EXL-08 the lake,the mirror image disagrees: keep the water perfectly still,EXL-08
+CO_SIL,composition,Silhouette,lights34 #10,The figures are black silhouettes against a bright sky,"myth, anonymity, fate","WAR-07, FLD-08",ok,-
+CO_SYM,composition,Symmetry,film grammar,Perfectly centred symmetrical composition,"order, ritual, power","HALL-12, EXL-12",ok,HALL-12 EXL-12
+CO_NEG,composition,Negative space,film grammar,The figure is small at the edge of a large empty frame,"loneliness, waiting","HALL-10, EXL-08","the model fills the space: name what the space is (empty floor, still water)",-
+CO_FG,composition,Foreground occlusion,film grammar,A soft out-of-focus foreground element covers part of the frame edge,"depth; we are present, hidden","NGT-05 lamp flame, HALL-04 pillars",ok,HALL-04 NGT-02 NGT-05
+CO_LEAD,composition,Lead room and screen direction,film grammar,"He stands on the left third facing right, with open space ahead of him",where he is going; whose side he is on,"every Pandava shot faces right, every Kaurava shot faces left","mirrored takes: QC flips are rejected, never fixed by flipping",-
+MV_STATIC,move,Static shot,film grammar,Static shot: the camera holds perfectly still,"stillness, power, menace; lets the actor work","HALL-05, HALL-07, FLD-06, NGT-03, NGT-06, WAR-10","some models add drift: say what moves inside the frame (eyes, flame, mist); never write the words tripod or locked-off (MB2 §8)",HALL-01 HALL-02 HALL-05 HALL-07 HALL-09 FLD-06 NGT-02 NGT-03 NGT-06 NGT-07 EXL-03 EXL-08 EXL-14 WAR-10
+MV_CREEP,move,Creep-in,film grammar,The camera creeps forward almost imperceptibly on a dolly,pressure the audience feels but does not see,"HALL-03, NGT-01, NGT-04, EXL-09",ok; safest move for lip sync,HALL-03 NGT-01 NGT-04 EXL-09
+MV_PUSH_IN,move,Push-in / dolly-in,moves12 #6; moves3 #2,Slow dolly push-in toward his face,"realisation, decision","HALL-06 (timed), HALL-08, FLD-07, WAR-08/09",face warps when the push is fast: keep it slow; time its end to the key word,HALL-06 HALL-08 FLD-07 EXL-13 WAR-08 WAR-09 GFX-01
+MV_PULL_OUT,move,Pull-out / dolly-out,moves12 #4; moves3 #9,"Slow dolly pull-back away from him, revealing what surrounds him",isolation or reveal,"RISE-06, WAR-11",new space invented badly: describe what the reveal shows,RISE-06 WAR-11
+MV_PAN,move,Pan,moves3 #1,Slow pan to the right following him,follow through space,"EXL-05, EXL-11, WAR-07",ok,EXL-05 EXL-11 WAR-07 WAR-13
+MV_WHIP,move,Whip pan,moves3 #4,"A fast whip pan to the right, the frame smearing into motion blur",energy; a hinge between two places,"do it in the edit (blur transition) between WAR shots, not in a prompt",models smear faces: avoid in prompts,-
+MV_TILT_UP,move,Tilt up,film grammar,Slow tilt up from his feet to his face and the sky,reveal of height or power,"FLD-08, WAR-06",ok,FLD-08 WAR-06
+MV_TILT_DOWN,move,Tilt down,film grammar,Slow tilt down following the falling object,consequence,"FLD-04, RISE-03, WAR-02",ok,FLD-04 RISE-03 WAR-02
+MV_PED_UP,move,Pedestal / boom up,film grammar,The camera rises slowly straight up on a pedestal from his chest to just above his eye line,"rising, resolve",FLD-09 he rises,ok,FLD-09
+MV_CRANE_UP,move,Crane up,moves12 #12,Slow crane up over the scene,scale; an ending,"FLD-02, EXL-12, WAR-12",ok,FLD-02 RISE-05 EXL-12 WAR-12
+MV_CRANE_DOWN,move,Crane down,moves12 #12,Slow crane down from high above into the scene,entering a world,"HALL-12, RISE-01",ok,HALL-12 RISE-01
+MV_CRANE_OUT,move,Crane out,moves3 #12,"Slow crane up and back away from her, the place growing around her","isolation, a door closing","HALL-10, EXL-01",ok,HALL-10 EXL-01
+MV_TRACK_SIDE,move,Side tracking / truck,moves3 #5,The camera tracks sideways alongside him at the same speed,"journey, momentum","HALL-04, HALL-11, RISE-04, EXL-04, WAR-04",ok,HALL-04 HALL-11 RISE-04 EXL-04 EXL-10 WAR-04
+MV_TRACK_REV,move,Reverse tracking,moves3 #10,The camera moves slowly backward ahead of her as she walks toward it,"confrontation, inevitability",EXL-02,ok,EXL-02
+MV_FOLLOW,move,Follow,moves12 #3,The camera follows behind him at shoulder height,walking into the unknown,Film 1: Krishna enters the Kuru court,"the back of the head turns: keep ""seen from behind""",-
+MV_SCURVE,move,S-curve tracking,moves3 #6,"The camera glides in a slow S-curve between the pillars, keeping her in frame","grace, discovery",Film 1: Draupadi through the Maya hall,"complex; Flow hero shots only, test first",-
+MV_ARC,move,Arc / orbit,film grammar,A slow short arc of about thirty degrees around him from left to right,heroism; a shift of perspective,"FLD-03, RISE-02, RISE-07, EXL-06",over 90 degrees flips screen direction: keep arcs short,FLD-03 RISE-02 RISE-07 EXL-06
+MV_SPIRAL,move,Rising spiral,moves12 #7,The camera spirals slowly upward around him,"transcendence, a gift from above",EXL-07 (fallback: crane up),"faces morph: one hero use, Day-0 test",EXL-07
+MV_COUNTER,move,Counter-motion,moves12 #9,The camera tracks to the left while the charge moves to the right,"collision, doubled speed",Film 3 cavalry and chariot charges,ok in wides,-
+MV_GROUND_SKIM,move,Ground skim,moves12 #8,The camera skims fast and low just above the ground,"rush, speed","WAR-13 (wheel), Film 3 charges",ok,-
+MV_OVERHEAD_DIVE,move,Overhead dive,moves12 #2,"From high overhead the camera descends slowly toward them, looking down",fate closing in,WAR-03,ok,WAR-03
+MV_FPV,move,FPV flight,moves12 #10,A fast low drone flight weaving between them,"immersion, chaos",at most once in a war montage; never in drama,modern look and morphing: Day-0 test before any use,-
+MV_PENDULUM,move,Pendulum swing,moves12 #11,The camera swings in a slow pendulum arc from left to right and back,unease; fate swinging,Film 1 dice game (test),two moves in one: test first,-
+MV_SNAP_ZOOM,move,Snap zoom,moves12 #1,A sudden fast zoom-in,shock,AVOID: reads as an old TV serial; cut to a closer shot instead,n/a,-
+MV_DOLLY_ZOOM,move,Dolly zoom (vertigo),film grammar,"Dolly zoom: the camera pulls back while the lens zooms in, so her face stays the same size and the hall stretches behind her",the ground drops away,Film 1 test: Draupadi hears she has been staked,"often fails: Day-0 test, fallback creep-in",-
+MV_AERIAL,move,Aerial glide,film grammar,Slow aerial glide forward over the land,epic geography,"FLD-01, WAR-05",ok,FLD-01 WAR-05
+MV_HAND_SUBTLE,move,"Handheld, subtle",film grammar,"Handheld camera with a subtle, natural breathing sway","unease, documentary truth",FLD-05,"too much shake looks amateur: ""subtle""",FLD-05
+MV_HAND_KINETIC,move,"Handheld, kinetic",film grammar,Handheld camera with controlled shake that jolts slightly with each impact,chaos of battle,WAR-01,"blur: say ""controlled""",WAR-01
+MV_DRIFT,move,Lateral drift (parallax),film grammar,"The camera drifts slowly sideways past a soft foreground object, creating parallax",depth; quiet observation,NGT-05,ok,NGT-05
+LF_RACK,lens,Rack focus,film grammar,The focus pulls from the foreground object to his face (or the reverse),attention moves; cause and effect,HALL-02,ok,-
+LF_LAND,lens,Focus landing,film grammar,The object falls into the plane of focus and turns razor sharp,arrival of fate,HALL-01 dice,ok,HALL-01
+LF_SHALLOW,lens,Shallow depth of field,film grammar,"shallow depth of field, the background softly blurred",isolation,close-ups,ok,-
+LF_DEEP,lens,Deep focus,film grammar,deep focus: foreground and background both sharp,relationships inside one frame,HALL-04,ok,-
+LF_WIDE,lens,18-24 mm wide,film grammar,24 mm wide-angle lens with strong depth,space and scale,establishing shots,faces distort near the lens: keep faces away from frame edges,-
+LF_NORMAL,lens,35-50 mm,film grammar,"35 mm (or 50 mm) lens, natural perspective",human truth,mediums,ok,-
+LF_PORTRAIT,lens,85 mm,film grammar,"85 mm portrait lens, compressed background",intimacy,close-ups,ok,-
+LF_TELE,lens,200 mm telephoto,film grammar,"200 mm telephoto lens: rows of soldiers compressed together, heat shimmer","massed armies, inevitability",Film 3 armies; R2 option for FLD,ok,-
+LF_MACRO,lens,100 mm macro,film grammar,100 mm macro lens,the tiny thing that decides everything,"HALL-01, FLD-04, NGT-03",ok,-
+SP_SLOWMO,speed,Slow motion,MB2 rule,in slow motion,weight of a moment,"only HALL-01, FLD-04, EXL-04, WAR-11",everything slows: name what is slow,-
+SP_RAMP,speed,Speed ramp,edit,"done in the edit (speed column), never prompted",impact,war montage hits,n/a,-
+ED_180,edit,180-degree line,film grammar,"rule, not a prompt",the audience never loses sides,"Pandavas left facing right, Kauravas right facing left (CE 6.20.5)",flipped takes are rejected,-
+ED_EYELINE,edit,Eyeline match,film grammar,"rule: if he looks screen-right at her, she looks screen-left in the reverse",they truly see each other,"HALL-06/07, NGT-04/06",ok,-
+ED_ACTION,edit,Cut on action,film grammar,rule: cut in the middle of a movement; the next clip starts in the same phase,invisible cut,"HALL-01 to HALL-02, FLD-04 to FLD-05",see join J2,-
+ED_MATCH,edit,Match cut,film grammar,rule: two shots joined by the same shape or motion,meaning across time,dice (round) to the rising sun; lamp out to black,plan both frames together,-
+ED_JL,edit,J / L cut,film grammar,rule: the sound of the next shot starts early (J) or the last sound trails (L),flow; anticipation,conches heard over the vow card; the whisper over black,build_edit places fx by time,-

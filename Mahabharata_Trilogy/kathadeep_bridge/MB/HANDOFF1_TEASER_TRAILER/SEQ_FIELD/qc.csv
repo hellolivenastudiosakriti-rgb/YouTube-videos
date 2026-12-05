@@ -1,0 +1,85 @@
+﻿# id: HT1-SQ_FIELD-QC · version: 1.0 · date: 2026-12-05 · status: READY
+shot,check_id,check,pass_condition
+TT-FLD-01,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-FLD-01,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-FLD-01,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-FLD-01,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-FLD-01,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-FLD-01,S1,two armies,true in the chosen take
+TT-FLD-01,S2,empty strip,true in the chosen take
+TT-FLD-01,S3,sun behind right army,true in the chosen take
+TT-FLD-01,S4,no modern shapes,true in the chosen take
+TT-FLD-02,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-FLD-02,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-FLD-02,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-FLD-02,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-FLD-02,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-FLD-02,S1,four white horses,true in the chosen take
+TT-FLD-02,S2,palm banner with five stars,true in the chosen take
+TT-FLD-02,S3,conch is white seashell,true in the chosen take
+TT-FLD-02,S4,Bhishma white beard,true in the chosen take
+TT-FLD-03,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-FLD-03,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-FLD-03,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-FLD-03,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-FLD-03,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-FLD-03,S1,"Krishna locked look (peacock feather, blue-grey skin)",true in the chosen take
+TT-FLD-03,S2,four white horses,true in the chosen take
+TT-FLD-03,S3,ape banner,true in the chosen take
+TT-FLD-03,S4,two conchs,true in the chosen take
+TT-FLD-04,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-FLD-04,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-FLD-04,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-FLD-04,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-FLD-04,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-FLD-04,FREEZE,"slow motion is motion, not a freeze",no frozen frames > 0.3 s
+TT-FLD-04,S1,"one hand, five fingers",true in the chosen take
+TT-FLD-04,S2,bow has gold bosses,true in the chosen take
+TT-FLD-04,S3,it falls and stays down,true in the chosen take
+TT-FLD-05,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-FLD-05,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-FLD-05,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-FLD-05,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-FLD-05,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-FLD-05,WORDS,speech-to-text of the STS output equals the line,every word exact (lexicon respellings allowed)
+TT-FLD-05,LIPS,lips match the STS voice,no visible slip > 2 frames
+TT-FLD-05,SILENT,everyone else keeps lips closed,yes
+TT-FLD-05,S1,"Arjuna face (dark, short beard, white head-cloth, gold diadem)",true in the chosen take
+TT-FLD-05,S2,10 words exact,true in the chosen take
+TT-FLD-05,S3,hands empty,true in the chosen take
+TT-FLD-06,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-FLD-06,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-FLD-06,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-FLD-06,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-FLD-06,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-FLD-06,S1,locked Krishna face,true in the chosen take
+TT-FLD-06,S2,one peacock feather,true in the chosen take
+TT-FLD-06,S3,two arms,true in the chosen take
+TT-FLD-06,S4,calm smile,true in the chosen take
+TT-FLD-07,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-FLD-07,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-FLD-07,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-FLD-07,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-FLD-07,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-FLD-07,S1,Arjuna face,true in the chosen take
+TT-FLD-07,S2,light comes from the right,true in the chosen take
+TT-FLD-07,S3,tears,true in the chosen take
+TT-FLD-07,S4,hand rises,true in the chosen take
+TT-FLD-08,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-FLD-08,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-FLD-08,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-FLD-08,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-FLD-08,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-FLD-08,S1,light only,true in the chosen take
+TT-FLD-08,S2,ape banner,true in the chosen take
+TT-FLD-08,S3,no figure in the sky,true in the chosen take
+TT-FLD-08,S4,no stars,true in the chosen take
+TT-FLD-09,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-FLD-09,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-FLD-09,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-FLD-09,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-FLD-09,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-FLD-09,S1,Arjuna draws right,true in the chosen take
+TT-FLD-09,S2,Krishna in front,true in the chosen take
+TT-FLD-09,S3,bow gold bosses,true in the chosen take
+TT-FLD-09,S4,one arrow,true in the chosen take

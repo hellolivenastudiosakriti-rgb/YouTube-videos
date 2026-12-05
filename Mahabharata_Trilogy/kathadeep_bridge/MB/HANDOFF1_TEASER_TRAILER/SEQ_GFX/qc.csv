@@ -1,0 +1,11 @@
+﻿# id: HT1-SQ_GFX-QC · version: 1.0 · date: 2026-12-05 · status: READY
+shot,check_id,check,pass_condition
+TT-GFX-01,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-GFX-01,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-GFX-01,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-GFX-01,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-GFX-01,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-GFX-01,S1,no text,true in the chosen take
+TT-GFX-01,S2,embers,true in the chosen take
+TT-GFX-01,S3,centre empty,true in the chosen take
+TT-GFX-01,S4,no stars,true in the chosen take
