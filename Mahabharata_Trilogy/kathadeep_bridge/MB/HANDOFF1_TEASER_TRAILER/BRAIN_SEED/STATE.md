@@ -1,9 +1,9 @@
 # BRAIN · STATE
-id: HT1-BRAIN-STATE · version: 1.8 · date: 2026-12-05 · status: READY
+id: HT1-BRAIN-STATE · version: 1.9 · date: 2026-12-05 · status: READY
 
 Overwritten (never appended) at the end of each session: by the DIRECTOR until production-office is installed (Phase 4). At most 3 KB.
 
-**Stage:** the teaser now (`TEASER_NOW.md` 1.2, B41). G1 passed (B39). All seven teaser voices locked (B40, B44). Phase 1 wave 1 made; owner-face rounds and self-picks next.
+**Stage:** the teaser now (`TEASER_NOW.md` 1.3, B41). G1 passed (B39). All seven teaser voices locked (B40, B44). Owner-face round 2 made (8 rows, 32 takes); the wave 1 self-pick resumes with Google's ✦ mark allowed (B46).
 **Next gate:** the storyboard and animatic (owner).
 
 ## Done
@@ -20,11 +20,11 @@ Overwritten (never appended) at the end of each session: by the DIRECTOR until p
 | ElevenLabs | Brain 2,381 spent; teaser about 530 temp + 1,170 OFF takes + STT + STS | about 195,300 characters, resets 29 Dec [V 5 Dec] |
 
 ## Blocked or waiting on the owner
-- VPS price; the bills. Repo to private (owner, about a day). Flow Music terms. Telugu and Tamil native check. E-book: BORI permission or legal advice. Wan: only by the owner's decision (B45).
+- VPS price; the bills. Repo to private (owner, about a day). Flow Music terms. Telugu and Tamil native check. E-book: BORI permission or legal advice. Wan: only by the owner's decision (B45). A ✦ mark in the final cut: the owner's decision before release (B46).
 
 ## Next five actions
-1. `git restore .`, `git pull --ff-only`, `python tools\check_kit.py` (READY); append B20-B45 to `BRAIN\DECISIONS.md` (only the lines it lacks).
-2. Owner faces once (`PHASE1_OWNER_FACES.md` steps 1-6), then self-pick all of wave 1 (`PHASE1_SELF_PICK.md`).
+1. `git restore .`, `git pull --ff-only`, `python tools\check_kit.py` (READY); append the B lines from B20 on that `BRAIN\DECISIONS.md` lacks; close `FLAG_WAVE1_MARK` (B46).
+2. Self-pick all of wave 1 (`PHASE1_SELF_PICK.md` 1.1; owner-face rows from round 2), then `apply` and `pack`; counts to the owner.
 3. Waves 2-4, teaser rows only: `review_pack.py next --tier TEASER` until it lists nothing; LOCKED portraits into Flow Characters.
 4. 27 frames in make order (`TEASER_NOW.md` §3), then `storyboard.py --cut TEASER --embed` and the animatic with temp voices L01-L11 (stt on the OFF ones): STOP for the owner.
 5. After the OK: Day-0 teaser tests, then clips on Vids and the OFF takes (`TEASER_NOW.md` §5-6). Memory page for the Brain once a day (§8).

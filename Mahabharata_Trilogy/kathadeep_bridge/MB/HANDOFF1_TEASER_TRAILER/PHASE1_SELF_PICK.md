@@ -1,5 +1,5 @@
 # PHASE1_SELF_PICK: the DIRECTOR picks the references itself
-id: HT1-PHASE1-SELF-PICK · version: 1.0 · date: 2026-12-05 · status: READY
+id: HT1-PHASE1-SELF-PICK · version: 1.1 · date: 2026-12-05 · status: READY
 
 The owner's order (5 Dec, night; B33): the laptop picks the Phase 1 takes itself, by this page, and LOCKs them. The owner only looks at the pick sheets and can change any pick. The Brain sees only the FLAG rows. For Phase 1 pictures this replaces "owner picks, Brain verdict" (B17). Canon, words and gates stay with the Brain.
 
@@ -7,7 +7,7 @@ The owner's order (5 Dec, night; B33): the laptop picks the Phase 1 takes itself
 True to the CE, and as beautiful as the CE allows. Every fact in `assets.csv` `visual_spec` is fixed: age, build, skin, hair, costume, ornaments and weapons. Within those facts, pick the take with the most screen presence: the face a cinema audience cannot look away from.
 
 ## Hard checks: one fail and the take is out
-1. **Marks:** no text, letters, numbers, logos, watermark or small star mark anywhere. Look at all four corners.
+1. **Marks:** Google's own mark is allowed: one small ✦ star (or an "AI" badge) in its fixed bottom-right place, which Google puts on every image from our accounts (B46). Never crop, blur or paint it over. Anything else fails: text, letters, numbers, a logo, a second star, or a star anywhere else. Look at all four corners.
 2. **Body:**
    - two hands with five fingers each;
    - no extra or fused limbs;

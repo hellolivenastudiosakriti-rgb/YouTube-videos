@@ -135,3 +135,11 @@
 * Kai kirdaar ek frame mein: pehle frame Flow image mode mein refs ke saath, phir video usi frame se. Isliye Vids/Flow ki 3-ingredient seema chehron ko nahi rokti. Day-0 V4 (teen buzurg) naapega; fail ho to ek frame mein do chehre.
 * Wan.video: 5 references tak [V web], par naya account chahiye; START_HERE: naya account ya kharid nahi. Sirf owner ke faisle se, aur tab jab koi kai-chehron wala test fallback ke baad bhi do baar fail ho.
 * Brain ke faisle B44–B45: `BRAIN_SEED/DECISIONS.md` (B01–B19 ab `DECISIONS_1.md` mein, bina badlaav).
+
+## Flow ka ✦ mark (5 Dec, raat, sabse aakhri) — upar ke faisle nahi badle
+* Laptop ruka: Flow ki har image ke neeche-daayein kone mein chhota ✦ (kabhi "AI"), aur pick ka niyam koi bhi mark mana karta tha. 24 mein se 24 takes par mark; Flow ke apne download mein bhi [V laptop].
+* Wajah [V Google help]: India mein AI Pro account par har image aur video par dikhne wala mark apne-aap lagta hai; band karne ka switch sirf AI Ultra mein. SynthID aur Content Credentials har file mein waise bhi rehte hain.
+* Faisla (owner ki raay, B46): mark chalega — references, frames, storyboard, animatic par. Kabhi crop, blur ya paint nahi (account ka khatra [E]). Koi aur text, logo ya doosra star ho to take fail.
+* Video: Day-0 har clip mein mark note karega (frame se aaya ya platform ka, kahan, 2.39 patti ke andar ya nahi). Final cut mein mark dikhe to release se pehle owner ka faisla: rakhein, ya un shots ke liye AI Ultra (kharid).
+* Storyboard jaldi: HALL ke frames bante hi, phir FIELD ke baad, laptop owner ko storyboard page bhejega (sirf dekhne ke liye, rukna nahi).
+* Brain ka faisla B46: `BRAIN_SEED/DECISIONS.md`.

@@ -1,5 +1,5 @@
 # BRAIN · LESSONS
-id: HT1-BRAIN-LESSONS · version: 1.2 · date: 2026-12-05 · status: READY
+id: HT1-BRAIN-LESSONS · version: 1.3 · date: 2026-12-05 · status: READY
 
 One line per lesson: what went wrong → the rule. Any agent proposes; the DIRECTOR appends.
 
@@ -42,3 +42,4 @@ One line per lesson: what went wrong → the rule. Any agent proposes; the DIREC
 | B14 | a library voice's name changed ("Gentle" became "Soothing") → find voices by their current account name and need exactly one match before any spend |
 | B15 | the owner picked a v3 take with direction tags, but el_capped sent every line on multilingual_v2 → a LOCKED voice names its model in `settings`, and production uses the audition's model and text (el_capped 1.2) |
 | B16 | the locked old voice ran 5.6 s where the words/pace estimate gave 3.8 s → time a cut from a measured take before its slots are final; stt checks every take against its slot (el_capped 1.3) |
+| B17 | the pick rule failed the ✦ mark that Google puts on every image from our accounts, so no take could pass → try every new rule on a real take from the platform before it ships |

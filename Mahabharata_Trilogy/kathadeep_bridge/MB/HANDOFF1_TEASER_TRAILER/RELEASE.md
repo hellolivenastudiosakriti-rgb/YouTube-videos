@@ -1,5 +1,5 @@
 # RELEASE: publishing the teaser, the trailer and their cut-downs
-id: HT1-RELEASE · version: 1.2 · date: 2026-12-05 · status: READY
+id: HT1-RELEASE · version: 1.3 · date: 2026-12-05 · status: READY
 
 The DIRECTOR uploads only after the owner approves the final master on the phone page. Dates are proposals [E]; the owner sets them.
 
@@ -8,6 +8,7 @@ The DIRECTOR uploads only after the owner approves the final master on the phone
 - Made for kids: No. Category: Film & Animation. Video language: Hindi. Captions: upload `.hi.srt` and `.en.srt` (dub languages when ready).
 - Licence log entry first (PRODUCTION_OFFICE): Flow and Vids plan, Flow Music, ElevenLabs plan, date. The disclaimer card is in the video; the description carries the full text (`04_Production/Legal/DISCLAIMERS.md` §3).
 - No personal names, e-mails or account names anywhere in titles, descriptions, tags or comments.
+- Google's visible ✦ mark is never edited out (B46). If it shows in the final master, the owner decides before upload: keep it (the AI use is disclosed anyway), or remake those shots on an account without it (AI Ultra, a purchase).
 
 ## 2. Titles
 | Video | Title |

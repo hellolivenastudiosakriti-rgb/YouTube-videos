@@ -1,5 +1,5 @@
 # PHASE1_REFERENCES: make and lock every reference picture before any video
-id: HT1-PHASE1 · version: 1.3 · date: 2026-12-05 · status: READY
+id: HT1-PHASE1 · version: 1.4 · date: 2026-12-05 · status: READY
 
 The owner's order (5 Dec, night): first make every character, object, animal, vehicle, weapon, place and crowd that the teaser and the trailer need. The owner picks, the Brain reviews, and only then does the real work start. The laptop automates; it does not judge.
 
@@ -75,7 +75,7 @@ REDO ARJ_D:portrait +attach owner_refs\ARJ_D.png :: <prompt>   what to attach in
   - No two characters look alike. The twins NAK_D and SAH_D must differ; Sahadeva has a mole on his LEFT cheekbone.
   - No face resembles a known actor or public figure.
   - The Kṛṣṇa variants keep the locked face.
-- **Realism.** Pores and real cloth, no plastic skin, correct hands and eyes (Dhṛtarāṣṭra's are open and clouded), a plain grey background, and no text or watermark.
+- **Realism.** Pores and real cloth, no plastic skin, correct hands and eyes (Dhṛtarāṣṭra's are open and clouded), a plain grey background, and no text or watermark (Google's own ✦ corner mark excepted, B46).
 - **Dignity.** `CANON_POLICY.md` §4: Draupadī; Śiva's face dissolved in light; no cosmic forms.
 - **Continuity.** The full-length and the sheet keep the locked face exactly. A second view keeps the design of the main view.
 

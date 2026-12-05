@@ -1,5 +1,5 @@
 # TEASER_NOW: make the teaser now, start to finish
-id: HT1-TEASER-NOW · version: 1.2 · date: 2026-12-05 · status: READY
+id: HT1-TEASER-NOW · version: 1.3 · date: 2026-12-05 · status: READY
 
 The owner's order (5 Dec, night; B39, B41): the script is OK (G1 passed), the voices are picked, so make the teaser now. This page is the whole path for the DIRECTOR, in order. It replaces the earlier chat messages and the "next five actions" in `BRAIN_SEED/STATE.md`. The trailer waits. Where this page is silent, `START_HERE.md` and the files it names still hold.
 
@@ -8,7 +8,7 @@ The owner's flow: pick all the pictures → make the owner-face pictures → loc
 ## 0. Start (every session)
 1. `cd <ROOT>\HT1`, then `git restore .`, then `git pull --ff-only`. Once the repo is private, Git asks for a GitHub sign-in. Sign in once, in the browser window, with the owner's GitHub; Git Credential Manager keeps it. Never put a token in chat or in a file.
 2. `python tools\check_kit.py` must say READY. If not: STOP.
-3. Memory: append to `<MB>\BRAIN\` the lines B20-B45 of `BRAIN_SEED\DECISIONS.md` and the top lines of `BRAIN_SEED\CHANGELOG.md` that your copies lack. Never overwrite your own lines. Read `STATE.md` and `LESSONS.md` before work.
+3. Memory: append to `<MB>\BRAIN\` the lines from B20 on of `BRAIN_SEED\DECISIONS.md` and the top lines of `BRAIN_SEED\CHANGELOG.md` that your copies lack. Never overwrite your own lines. Read `STATE.md` and `LESSONS.md` before work.
 4. `python tools\review_pack.py status`.
 
 ## 1. Pictures: the 63 TEASER rows of Phase 1
@@ -34,6 +34,8 @@ Wave 1 is made (53 rows, 212 images). The teaser needs 63 rows: 26 in wave 1, 22
   - WAR-12, then WAR-14; NGT-02, then NGT-03.
 - **Each frame:** the shot's `frame_prompt` exactly, with its `ref_stack_frame` attached in order (`CINEMA_CRAFT/CONTINUITY_PROTOCOL.md`).
 - **Pick it yourself:** the hard checks of `PHASE1_SELF_PICK.md`, the shot's `qc` and `continuity` cells, and screen direction as in the scene master. Two rounds with no pass: FLAG it for the Brain.
+- **The ✦ mark (B46):** every Flow image carries Google's small corner mark. It is allowed on references and frames; never crop, blur or paint it over.
+- **Glances, no STOP:** when the HALL frames are made, and again after FIELD, send the owner `storyboard.py --cut TEASER --embed` (1 line). Do not wait for an answer.
 - **Files:** the pick as `media\frames\<frame_id>.png` (for example `F-TT-HALL-12.png`). Every variant and its prompt file stay in `media\frames\takes\`. Set the shot's status to FRAME OK.
 
 ## 4. Storyboard and animatic (STOP for the owner)
@@ -54,6 +56,7 @@ Install 06 sound and 08 qc-inspector (Phase 2); smoke tests first. Every test is
 | Flow Omni 1.2 | GFX-01 ember plate; C14 FLD-08, C15 FLD-04, C16 FLD-03, C18 FLD-01; K2 HALL-02, K5 WAR-14, K6 FLD-11, K7 FLD-01, K10 HALL-13 | 78 s, about 234 credits |
 
 - Prompts, refs and pass conditions: `DAY0_TESTS.csv`. Read the seconds and credits before and after.
+- **Marks (B46):** for every clip, note whether a mark shows (carried from the start frame, or the platform's own), where, how big, and whether the 2.39 bars cover it. One line per test in the EXEC_REPORT.
 - Apply the table in `DAY0_TESTS.md` §4 yourself (the Brain wrote it). Write `EXEC_REPORT_<date>.md` in its §5 format and send it to the Brain. Wait only for a result the table does not cover.
 - The other Day-0 tests (V5, C1-C13, C17, K1, K3, K4, K8, K9) wait for the trailer.
 
@@ -89,7 +92,7 @@ Tell the owner in 1-2 lines (Hinglish), with the path.
 5. An "unusual activity" warning: stop that account.
 6. A shot that fails after its fallback; a canon or faith question.
 7. A voice name with 0 or 2 matches; three takes of an OFF line LONGER than its slot.
-8. The draft review, and the release.
+8. The draft review (with the list of shots where a mark shows, B46), and the release.
 
 ## 10. Numbers [E]
 | Pot | Teaser | This month |

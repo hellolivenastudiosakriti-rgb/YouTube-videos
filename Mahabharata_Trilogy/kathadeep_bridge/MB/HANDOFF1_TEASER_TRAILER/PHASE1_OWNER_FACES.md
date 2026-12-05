@@ -1,5 +1,5 @@
 # PHASE1_OWNER_FACES: the owner's own faces for ten looks
-id: HT1-PHASE1-OWNER-FACES · version: 1.3 · date: 2026-12-05 · status: READY
+id: HT1-PHASE1-OWNER-FACES · version: 1.4 · date: 2026-12-05 · status: READY
 
 The owner's order (5 Dec, night; B27): some characters keep the faces the owner made earlier on the laptop. Their reference pictures are made again with the kit's realistic prompts, with the owner's photo attached as the face reference. The rest of Phase 1 does not change.
 
@@ -53,6 +53,6 @@ The owner's order (5 Dec, night; B27): some characters keep the faces the owner 
 ## What the Brain checks
 - The face matches the owner's photo.
 - The age and the CE must-haves are right.
-- There is no star mark, text or watermark.
+- There is no text or watermark; Google's own ✦ corner mark is allowed (B46).
 - The two Draupadī photos give one face, and every Arjuna look keeps the ARJ_D face.
 - Droṇa (DRO_C) does not look like the Sañjaya photo. Both are lean, grey-bearded elders, so the faces must differ.
