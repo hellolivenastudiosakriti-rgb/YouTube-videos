@@ -23,7 +23,7 @@ t,type,id,speaker,what,length,level,note
 0:28.0,WALLA,W01,-,"TTS chorus (see lines.csv W01): three or four elder voices say ""धिक्… धिक्…"" softly and overlapping; pan them apart; -30 LUFS.",2.5,-30,elders
 0:28.0,AMB,AMB_HALL,-,bed under TT-HALL-04 for 2.0 s,2.0,-30,crossfade 0.3 s
 0:30.0,AMB,AMB_HALL,-,bed under TT-HALL-05 for 2.0 s,2.0,-30,crossfade 0.3 s
-0:30.3,LINE-ON,L03,SHK_B,जितम्!,0.83,-17 LUFS (narration above all),"a triumphant whisper, eyes flicking up"
+0:30.3,LINE-ON,L03,SHK_B,जितम्!,0.83,-17 LUFS (narration above all),"a triumphant whisper, eyes flicking up; then a slow wicked smile and a soft, low laugh (2.58.43 jitakāśī madotkaṭaḥ: flushed with victory, drunk with pride; both are our reading)"
 0:32.0,AMB,AMB_HALL,-,bed under TT-HALL-10 for 4.0 s,4.0,-30,crossfade 0.3 s
 0:32.3,LINE-OFF,TL07,DHR_C,जब मैंने सुना कि एक-वस्त्रा द्रौपदी को सभा में लाया गया —,6.41,-17 LUFS (narration above all),"slowing, ashamed"
 0:36.0,AMB,AMB_HALL,-,bed under TT-HALL-11 for 2.7 s,2.7,-30,crossfade 0.3 s

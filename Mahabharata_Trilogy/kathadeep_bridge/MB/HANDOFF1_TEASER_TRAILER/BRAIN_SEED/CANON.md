@@ -1,5 +1,5 @@
 # BRAIN · CANON
-id: HT1-BRAIN-CANON · version: 1.0 · date: 2026-12-05 · status: READY
+id: HT1-BRAIN-CANON · version: 1.1 · date: 2026-12-05 · status: READY
 
 Written by canon-keeper (rulings, append-only). Full policy: kit `CANON_POLICY.md`.
 
@@ -27,3 +27,5 @@ Written by canon-keeper (rulings, append-only). Full policy: kit `CANON_POLICY.m
 | R04 | 2026-12-05 | L08 "कालोऽस्मि…" and its meaning L09 | 6.33.32 |
 | R05 | 2026-12-05 | Kṛṣṇa's look: the locked look wins over the CE's "dark" (conflict C1) | owner 5 Dec U3 |
 | R06 | 2026-12-05 | Kṛṣṇa's voice: the Katha Deep Rāma voice (conflict C2) | owner 1 Dec #3 |
+| R07 | 2026-12-05 | L01 now cites 2.54.11, where Śakuni says "जितम्" as if laughing (prahasann iva); the first win at 2.54.3 has no laugh. Replaces R03 for L01 (B38) | 2.54.11 |
+| R08 | 2026-12-05 | L03: 2.58.43 gives Śakuni's mood at "जितम्" (jitakāśī madotkaṭaḥ: flushed with victory, drunk with pride). The smile and the low laugh after it show that mood and are our reading; the facts file says so (B38) | 2.58.43 |

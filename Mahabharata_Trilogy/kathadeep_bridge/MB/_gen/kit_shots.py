@@ -27,11 +27,14 @@ def motion(sec, b1, b2, cam, sound, split=None):
     return (f"{OPENING} {ts(0, s)} {b1}. {ts(s, sec)} {b2}. {cam}. {LOOK} Sound: only {sound}; no voices, no speech. "
             "No bells, no music, no narrator, no subtitles, no text.")
 
-def dialogue(who, to, voice, line, gesture, cam, amb, she=False):
+def dialogue(who, to, voice, line, gesture, cam, amb, she=False, beat='', beat_sound=''):
+    """beat: a wordless reaction right after the line (B38: only where the CE gives it); beat_sound: its sound."""
     p, q = ('She', 'her') if she else ('He', 'his')
+    after = f"right after the line {beat}" if beat else f"after the line {q} mouth closes"
+    snd = f"only {q} voice, {beat_sound} and {amb}" if beat_sound else f"only {q} voice and {amb}"
     return (f"{OPENING} {who} speaks {to} in {voice}, in clear slow Hindi, lips moving in exact sync. {p} says exactly: "
-            f"\"{line}\" {gesture}. {p} says nothing else; after the line {q} mouth closes. Everyone else stays silent with "
-            f"closed lips. {cam}. Sound: only {q} voice and {amb}; no music. {LOOK} No bells, no narrator, no subtitles, no text.")
+            f"\"{line}\" {gesture}. {p} says nothing else; {after}. Everyone else stays silent with "
+            f"closed lips. {cam}. Sound: {snd}; no music. {LOOK} No bells, no narrator, no subtitles, no text.")
 
 S = []
 def shot(id_, seq, scene, kind, refs, frame_desc, mot, sec, takes, plat, grade, cont, qc, risk='low', speaker='-', line='-',
@@ -65,9 +68,13 @@ shot('TT-HALL-02', 'SQ_HALL', 'S1 the throw', 'ON', 'SHK_B;OBJ_DICE;OBJ_DICE_BOA
      "[OBJ_DICE_BOARD], facing screen-left, his long fingers with silver rings resting beside two dice [OBJ_DICE] on the board, a "
      "thin smile; behind him golden pillars of " + HALL_PLACE + " and out-of-focus kings on golden tiers; " + HALL_LIGHT,
      dialogue('The lean Gandhara prince', 'to the king across the board', 'a soft, silky, triumphant voice of a man of about sixty', L('L01'),
-              'He sweeps the two dice toward himself with his long ringed fingers', 'Gentle slow push-in', 'the dice sliding on wood'),
+              'He sweeps the two dice toward himself with his long ringed fingers', 'Gentle slow push-in', 'the dice sliding on wood',
+              beat='the corner of his mouth curls slowly into a thin, wicked half-smile that reaches his eyes, and one short, low chuckle '
+                   'escapes through his nose, lips closed',
+              beat_sound='that one soft chuckle'),
      6, 3, 'Vids W1', 'HALL_AMBER', HALL_CONT + '; Shakuni right of board', 'Shakuni face (pale, hooked nose, grey pointed beard); two dice; says one word; silver rings',
-     speaker='SHK_B', line='L01', amb='AMB_HALL', fx='SFX_DICE_SWEEP@2.5')
+     speaker='SHK_B', line='L01', amb='AMB_HALL', fx='SFX_DICE_SWEEP@2.5',
+     notes='The half-smile and the chuckle come from CE 2.54.11, where Saubala says the word as if laughing (B38).')
 shot('TT-HALL-03', 'SQ_HALL', 'S1 the throw', 'ON', 'YUD_D;BHM_D;ARJ_D;LOC_DYUTA_SABHA',
      "Medium close-up, 50 mm lens, of the king [YUD_D] seated on the screen-left side of the gaming board, facing screen-right, "
      "his golden-fair face hollow and pale, eyes lowered to the board, a gold diadem; behind him, softly out of focus, his giant "
@@ -91,9 +98,13 @@ shot('TT-HALL-05', 'SQ_HALL', 'S1 the throw', 'ON', 'SHK_B;OBJ_DICE;OBJ_DICE_BOA
      "his narrow light-brown eyes looking down at two dice [OBJ_DICE] under his ringed hand, a thin grey pointed beard; one "
      "slanting late-afternoon sunbeam across his face, lamp smoke drifting, dark golden pillars behind",
      dialogue('The lean Gandhara prince', 'to the king across the board', 'a soft triumphant whisper of a man of about sixty', L('L03'),
-              'His eyes flick up to look straight across the board on the word', 'Very slow push-in', 'the click of two dice'),
+              'His eyes flick up to look straight across the board on the word', 'Very slow push-in', 'the click of two dice',
+              beat='a slow, wicked smile spreads under his beard and a soft, low laugh escapes him, almost silent, while his eyes stay '
+                   'locked across the board',
+              beat_sound='his soft, low laugh'),
      6, 3, 'Vids W1', 'HALL_AMBER', HALL_CONT, 'Shakuni face; two dice; whisper; eyes flick up', speaker='SHK_B', line='L03',
-     amb='AMB_HALL', fx='SFX_DICE_CLICK@1.5', notes='Music hard-stops on this word in the teaser and trailer.', hero=True)
+     amb='AMB_HALL', fx='SFX_DICE_CLICK@1.5', notes='Music hard-stops on this word in the teaser and trailer; the low laugh plays in that silence. '
+     'CE 2.58.43 gives his mood (flushed with victory, drunk with pride); the smile and the low laugh show it and are our reading (B38).', hero=True)
 shot('TT-HALL-06', 'SQ_HALL', 'S3 the question', 'ON', 'DRP_C;LOC_ANTAHPURA',
      "Medium close-up, 85 mm lens, of the queen [DRP_C] standing in her chamber [LOC_ANTAHPURA] in one plain unbleached cotton "
      "garment draped fully over both shoulders, her knee-length black curling hair loose and wild, red-rimmed fierce eyes, "
@@ -130,7 +141,7 @@ shot('TT-HALL-09', 'SQ_HALL', 'S3 the question', 'AC', 'DUR_C;KRN_C;SHK_B;LOC_DY
      "[SHK_B] with a thin smile, all facing screen-left; " + HALL_LIGHT,
      motion(6, "the golden-breastplated king throws his head back laughing and claps his hands three times while the massive prince leans back with a hard smile", "the Gandhara prince nods slowly and strokes his thin pointed grey beard", "Slow push-in", "three hand claps and rustling silk in a stone hall"),
      6, 2, 'Vids W1', 'HALL_AMBER', HALL_CONT, 'three Kaurava faces distinct; Karna golden breastplate; three claps', speaker='-',
-     amb='AMB_HALL', fx='WALLA_LAUGH@0.4', notes='CE 2.60.38: Karna laughs and applauds, Shakuni approves. Duryodhana\'s smile is our design.')
+     amb='AMB_HALL', fx='WALLA_LAUGH@0.4', notes='CE 2.60.38: Karna laughs aloud and applauds, Shakuni approves. Duryodhana\'s smile: the CE gives it a little later (2.62.23, 2.63.10, 2.63.12).')
 shot('TT-HALL-10', 'SQ_HALL', 'S3 the question', 'AC', 'DRP_C;X_KINGS;LOC_DYUTA_SABHA',
      "Wide shot, 24 mm lens, of the queen [DRP_C] standing alone in the sunken centre of " + HALL_PLACE + ", a small upright "
      "figure in one plain cotton garment draped over both shoulders, her knee-length black hair loose and wild, surrounded by "

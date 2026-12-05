@@ -1,5 +1,5 @@
 # BRAIN · DECISIONS
-id: HT1-BRAIN-DECISIONS · version: 1.4 · date: 2026-12-05 · status: READY
+id: HT1-BRAIN-DECISIONS · version: 1.5 · date: 2026-12-05 · status: READY
 
 Append-only; the DIRECTOR writes. One line each: date · id · decision · reason. Never edit an old line; a change is a new line that names the one it replaces.
 
@@ -45,3 +45,4 @@ Append-only; the DIRECTOR writes. One line each: date · id · decision · reaso
 | 2026-12-05 | B35 | Proof from day one (`PROOF/README.md`): keep every prompt, take, verdict, ledger, invoice and terms snapshot, never delete; a facts file per release (`PROOF/HT1_FACTS.md`, `tools/make_facts.py`), shared as a view-only Drive link at release with the copyright notice and disclaimers; YouTube AI disclosure on every upload; the disclaimer line about voices to be fixed (Voice Library voices are licensed voices of real actors) | owner: proof video, facts file on Drive, copyright on our version |
 | 2026-12-05 | B36 | Costs are logged (`COSTS.md`, `cost_ledger.csv`, `tools/token_usage.py`); usage in units, money from the owner's bills; budget per Part in months of the subscription stack (video seconds are the limit: Part 1 about 2.6, Part 2 2.7, Part 3 3.4 months at today's plans [E]) | owner: "kitne cost mei hmlog sb kuch bna rhe hai" |
 | 2026-12-05 | B37 | Ad breaks: the 25 chapters are the YouTube episodes; manual mid-rolls only on scene cuts that end on a hook, about one per 8 minutes, none in the first 4 or last 3 minutes, a 1 s held beat before each; automatic slots on too (`04_Production/06_Ad_Breaks_GENERATED.md`, 53 breaks) | owner: "ad ki placing bina scene disturb kiye" |
+| 2026-12-05 | B38 | Wordless beats (a smile, a laugh, a sigh after a line) only where the CE gives the act or the mood. The beat goes in the shot's motion prompt and the line's delivery, never a CE citation inside a prompt; the facts file cites the verse and says "our reading" where the verse gives only the mood. First: Śakuni's half-smile and chuckle after L01 (2.54.11 prahasann iva; L01 now cites 2.54.11, R07) and his smile and low laugh after L03 in the music's hard stop (2.58.43, our reading, R08) | owner: "Jeetam ke baad thoda wicked smile or laugh" |

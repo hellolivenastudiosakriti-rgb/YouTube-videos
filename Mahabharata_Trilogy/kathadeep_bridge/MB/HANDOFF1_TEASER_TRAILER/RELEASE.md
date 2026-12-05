@@ -1,5 +1,5 @@
 # RELEASE: publishing the teaser, the trailer and their cut-downs
-id: HT1-RELEASE · version: 1.0 · date: 2026-12-05 · status: READY
+id: HT1-RELEASE · version: 1.1 · date: 2026-12-05 · status: READY
 
 The DIRECTOR uploads only after the owner approves the final master on the phone page. Dates are proposals [E]; the owner sets them.
 
@@ -22,7 +22,7 @@ The DIRECTOR uploads only after the owner approves the final master on the phone
 द्यूत-सभा से कुरुक्षेत्र तक — महाभारत, भाग १, जल्द।
 
 महाभारत के समीक्षित संस्करण (BORI Critical Edition) पर आधारित। इस टीज़र के हर संवाद का स्रोत:
-द्यूत 2.54.3 · 2.58.37 · 2.58.43 · द्रौपदी का प्रश्न 2.60.7 · भीष्म 2.60.40 · भीम की प्रतिज्ञा 2.61.45-46
+द्यूत 2.54.11 · 2.58.37 · 2.58.43 · द्रौपदी का प्रश्न 2.60.7 · भीष्म 2.60.40 · भीम की प्रतिज्ञा 2.61.45-46
 गीता 1.1 (6.23.1) · 1.32 (6.23.32) · 11.32 (6.33.32)
 
 —

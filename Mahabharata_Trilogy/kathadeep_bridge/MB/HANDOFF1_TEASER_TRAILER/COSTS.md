@@ -1,5 +1,5 @@
 # COSTS: what the teaser, the trailer and the film really cost
-id: HT1-COSTS · version: 1.0 · date: 2026-12-05 · status: READY
+id: HT1-COSTS · version: 1.1 · date: 2026-12-05 · status: READY
 
 The owner's order (5 Dec, night; B36): log every cost, so the owner knows what the teaser, the trailer and each Part really cost. One row per spend goes in `cost_ledger.csv`.
 
@@ -29,8 +29,10 @@ The owner's order (5 Dec, night; B36): log every cost, so the owner knows what t
 | Pot | Used | Notes |
 |---|---|---|
 | Claude, Brain cloud session (30 Nov-5 Dec) | 810 calls; 1.97 M output tokens; 4.35 M cache-write; 183 M cache-read | Covers the film scripts and HT1. Laptop sessions are not counted yet. |
-| ElevenLabs (cycle to 29 Dec) | 26,503 of 222,669 characters | 1,556 by the Brain (auditions); 5,902 on 30 Nov for the old trailer (VO 1,249 + SFX 4,653) |
+| ElevenLabs (cycle to 29 Dec) | 26,655 of 222,669 characters | 1,708 by the Brain (auditions, demos, checks; per-call ledger `04_Production/Audio/ledgers/S4_brain_el_ledger.csv`); 5,902 on 30 Nov for the old trailer (VO 1,249 + SFX 4,653) |
 | Flow, Vids | 212 Phase 1 images; no video yet | Image mode costs no credits (`CAPACITY_T.md`) |
+
+The account counter updates a few minutes late, so a reading right after a run can be short. The per-call ledger is exact; both show 1,708 for the Brain.
 
 ## Budget per Part [E]
 The real limit is video seconds, not money. The film scripts need, with alt takes:

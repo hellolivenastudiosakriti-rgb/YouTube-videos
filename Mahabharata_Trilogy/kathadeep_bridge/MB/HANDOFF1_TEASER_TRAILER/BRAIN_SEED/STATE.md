@@ -1,5 +1,5 @@
 # BRAIN · STATE
-id: HT1-BRAIN-STATE · version: 1.5 · date: 2026-12-05 · status: READY
+id: HT1-BRAIN-STATE · version: 1.6 · date: 2026-12-05 · status: READY
 
 Overwritten (never appended) at the end of each session: by the DIRECTOR until production-office is installed (Phase 4). At most 3 KB.
 
@@ -17,10 +17,10 @@ Overwritten (never appended) at the end of each session: by the DIRECTOR until p
 |---|---|---|
 | Vids W1-W4 (500 s each) | 1352 s main + 130 s ALT; W2 has 38 s spare; nothing in Phase 1 | 2000 s |
 | Flow credits | nothing in Phase 1; Day-0 about 650; worst case about 2530 | about 10,000 a month [E] |
-| ElevenLabs | audition 585 + situation takes 971 spent; about 7,500 characters + STS later | 196,166 characters, resets 29 Dec [V 5 Dec] |
+| ElevenLabs | Brain 1,708 spent (audition 681, situation takes 900, Śakuni laugh demo 86, checks 41); about 7,500 characters + STS later | 196,014 characters, resets 29 Dec [V 5 Dec] |
 
 ## Blocked or waiting on the owner
-- Voice picks by ear (Brain picks in B31). Plan prices for `COSTS.md`. Picks for every batch; G1 OK. Repo to private (manual, Settings). Flow Music terms. Telugu and Tamil native check. E-book: BORI permission or legal advice.
+- Voice picks by ear (Brain picks in B31; Śakuni laugh demo, B38). More CE beats (B38) for the owner's OK. Plan prices for `COSTS.md`. Picks for every batch; G1 OK. Repo to private (manual, Settings). Flow Music terms. Telugu and Tamil native check. E-book: BORI permission or legal advice.
 
 ## Next five actions
 1. `git restore .`, `git pull --ff-only`, `python tools\check_kit.py` (READY); append B20-B31 to `BRAIN\DECISIONS.md` (only the lines it lacks).

@@ -15,8 +15,8 @@ Extreme macro close-up, 100 mm macro lens, of two dark wrinkled vibhitaka-nut di
 
 **TT-HALL-02** · ON · 6 s × 3 · Vids W1
 Medium close-up, 50 mm lens, of the lean Gandhara prince seated on the screen-right side of the gaming board, facing screen-left, his long fingers with silver rings resting beside two dice on the board, a thin smile; behind him golden pillars of the vast dice hall with tall pillars inlaid with gold and lapis lazuli and out-of-focus kings on golden tiers; low-key chiaroscuro light: hard slanting late-afternoon sunbeams fall from high screen-right through arches of rock crystal into drifting lamp smoke as visible shafts, warm amber bounce rising from the polished floor, small flames of brass oil lamps on the pillars, deep falloff into shadow between the pillars. Short light: the lamp beyond him lights the far side of his face, the near side stays in shadow. Keep the set, the light direction, the time of day, the colour palette and every costume and ornament exactly as in the attached earlier frames of this scene.
-> **SHK_B** (L01, CE 2.54.3, V): "जितम्।"  
-> *Delivery:* soft, silky, almost bored; the first win
+> **SHK_B** (L01, CE 2.54.11, V): "जितम्।"  
+> *Delivery:* soft, silky, almost bored; an early win; then a thin wicked half-smile and one low chuckle through the nose (2.54.11 prahasann iva: as if laughing)
 
 **TT-HALL-03** · ON · 10 s × 3 · Vids W1
 Medium close-up, 50 mm lens, of the king seated on the screen-left side of the gaming board, facing screen-right, his golden-fair face hollow and pale, eyes lowered to the board, a gold diadem; behind him, softly out of focus, his giant brother gripping his knees and his dark-skinned archer brother with lowered eyes; golden pillars of the vast dice hall with tall pillars inlaid with gold and lapis lazuli; low-key chiaroscuro light: hard slanting late-afternoon sunbeams fall from high screen-right through arches of rock crystal into drifting lamp smoke as visible shafts, warm amber bounce rising from the polished floor, small flames of brass oil lamps on the pillars, deep falloff into shadow between the pillars. Keep the set, the light direction, the time of day, the colour palette and every costume and ornament exactly as in the attached earlier frames of this scene.
@@ -26,7 +26,7 @@ Medium close-up, 50 mm lens, of the king seated on the screen-left side of the g
 **TT-HALL-05** · ON · 6 s × 3 · Vids W1
 Extreme close-up, 85 mm lens, of the lean Gandhara prince leaning low over the gaming board, facing screen-left, his narrow light-brown eyes looking down at two dice under his ringed hand, a thin grey pointed beard; one slanting late-afternoon sunbeam across his face, lamp smoke drifting, dark golden pillars behind. Short light from the lamp beyond him: a thin blade of light across the far eye. Keep the set, the light direction, the time of day, the colour palette and every costume and ornament exactly as in the attached earlier frames of this scene.
 > **SHK_B** (L03, CE 2.58.43, V): "जितम्!"  
-> *Delivery:* a triumphant whisper, eyes flicking up
+> *Delivery:* a triumphant whisper, eyes flicking up; then a slow wicked smile and a soft, low laugh (2.58.43 jitakāśī madotkaṭaḥ: flushed with victory, drunk with pride; both are our reading)
 
 **TT-HALL-05V** · ON · 6 s × 2 · Vids W1 9:16
 Native 9:16 twin of TT-HALL-05: the same action and line, composed for the full vertical frame (prompts in shots.csv). Made only after TT-HALL-05 is approved; used only by the reels.

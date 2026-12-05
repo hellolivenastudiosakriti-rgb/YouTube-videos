@@ -1,0 +1,60 @@
+utc,task,cmd,asset,model,voice_name,est,cost,out,sha256,request_id,status
+2026-12-05T18:34:46Z,S4-AUD-TEASER,tts-audition,SHK_B,eleven_multilingual_v2,Anil - Calm horror narration,122,54.0,voice/audition/SHK_B_1.mp3,0ce74c4c7be54599,,ok
+2026-12-05T18:34:47Z,S4-AUD-TEASER,tts-audition,SHK_B,eleven_multilingual_v2,"Shivank - Deep, Breathy and Suspense",122,54.0,voice/audition/SHK_B_2.mp3,ca7d7de3f40eba2f,,ok
+2026-12-05T18:34:48Z,S4-AUD-TEASER,tts-audition,SHK_B,eleven_multilingual_v2,Kabir R - Thriller & Suspenseful Narrator,122,54.0,voice/audition/SHK_B_3.mp3,27763ff2cb6983bf,,ok
+2026-12-05T18:34:49Z,S4-AUD-TEASER,tts-audition,YUD_D,eleven_multilingual_v2,Viraj - Calm Devotional Narrator,51,22.0,voice/audition/YUD_D_1.mp3,7515b939d33f359c,,ok
+2026-12-05T18:34:49Z,S4-AUD-TEASER,tts-audition,YUD_D,eleven_multilingual_v2,Aaditya - Calm and Conversational,51,22.0,voice/audition/YUD_D_2.mp3,118b437f682d66d8,,ok
+2026-12-05T18:34:51Z,S4-AUD-TEASER,tts-audition,YUD_D,eleven_multilingual_v2,"Ranbir - Calm, Steady and Clear",51,22.0,voice/audition/YUD_D_3.mp3,ed265cee1908f7e7,,ok
+2026-12-05T18:34:52Z,S4-AUD-TEASER,tts-audition,DRP_C,eleven_multilingual_v2,Kanika – Confident News Anchor,71,31.0,voice/audition/DRP_C_1.mp3,dee1a95239e7c419,,ok
+2026-12-05T18:34:53Z,S4-AUD-TEASER,tts-audition,DRP_C,eleven_multilingual_v2,Riya Rao – Epic Mythology Narration,71,31.0,voice/audition/DRP_C_2.mp3,199729dafe5409b2,,ok
+2026-12-05T18:34:53Z,S4-AUD-TEASER,tts-audition,DRP_C,eleven_multilingual_v2,Monika Sogam - Hindi Modulated Voice,71,31.0,voice/audition/DRP_C_3.mp3,5ad2f90bd761616c,,ok
+2026-12-05T18:34:54Z,S4-AUD-TEASER,tts-audition,BHS_C,eleven_multilingual_v2,Rudra - Strong & Engaging Voice,59,26.0,voice/audition/BHS_C_1.mp3,fa165b60a3da3024,,ok
+2026-12-05T18:34:54Z,S4-AUD-TEASER,tts-audition,BHS_C,eleven_multilingual_v2,Danish Khan - Expressive Old Voice,59,26.0,voice/audition/BHS_C_2.mp3,7c48ad0d972e221a,,ok
+2026-12-05T18:34:58Z,S4-AUD-TEASER,tts-audition,BHS_C,eleven_multilingual_v2,Shardul K – Hindu Mythology Storyteller,59,26.0,voice/audition/BHS_C_3.mp3,a07a1dbb22280c9f,,ok
+2026-12-05T18:35:08Z,S4-AUD-TEASER,tts-audition,BHM_D,eleven_multilingual_v2,Ranga - Authoritative and Deep Hindi Voice,45,20.0,voice/audition/BHM_D_1.mp3,252d63debcfa704e,,ok
+2026-12-05T18:35:12Z,S4-AUD-TEASER,tts-audition,BHM_D,eleven_multilingual_v2,Taksh - Powerful & Commanding Voice,45,20.0,voice/audition/BHM_D_2.mp3,b919a99dc344406d,,ok
+2026-12-05T18:35:22Z,S4-AUD-TEASER,tts-audition,BHM_D,eleven_multilingual_v2,"Guru - Rich, Bass Hindi Voice",45,20.0,voice/audition/BHM_D_3.mp3,9612acfb0cd089c4,,ok
+2026-12-05T18:35:23Z,S4-AUD-TEASER,tts-audition,ARJ_H,eleven_multilingual_v2,Vikram - Gripping Documentary Host,60,26.0,voice/audition/ARJ_H_1.mp3,fe360197695e16a4,,ok
+2026-12-05T18:35:32Z,S4-AUD-TEASER,tts-audition,ARJ_H,eleven_multilingual_v2,Ruhaan – Expressive Mahabharata Storyteller,60,26.0,voice/audition/ARJ_H_2.mp3,26064063ed789d49,,ok
+2026-12-05T18:35:36Z,S4-AUD-TEASER,tts-audition,ARJ_H,eleven_multilingual_v2,Devrath - Mature & Deep Mythology,60,26.0,voice/audition/ARJ_H_3.mp3,66c044c624ca1763,,ok
+2026-12-05T18:35:40Z,S4-AUD-TEASER,tts-audition,DHR_C,eleven_multilingual_v2,Grandpa Danish - Cozy Thriller Tone,108,48.0,voice/audition/DHR_C_1.mp3,813ccdfefd8356ef,,ok
+2026-12-05T18:35:51Z,S4-AUD-TEASER,tts-audition,DHR_C,eleven_multilingual_v2,Danish K – Dramatic Old Voice,108,48.0,voice/audition/DHR_C_2.mp3,b310a508a0fac52d,,ok
+2026-12-05T18:35:55Z,S4-AUD-TEASER,tts-audition,DHR_C,eleven_multilingual_v2,Sanjay - Mature Hindi Storyteller,108,48.0,voice/audition/DHR_C_3.mp3,afd210f61a225277,,ok
+2026-12-05T19:45:52Z,S4-AUD-EMO,tts-audition-v3,DRP_C,eleven_v3,Riya Rao – Epic Mythology Narration,157,69.0,voice/audition/emo_DRP_C_2.mp3,a5f2da078b68d3b3,,ok
+2026-12-05T19:45:52Z,S4-AUD-STT,stt,emo_DRP_C_2,scribe_v2,,0,3.0,stt/emo_DRP_C_2.json,5f2a59d347619578,,ok
+2026-12-05T19:46:02Z,S4-AUD-EMO,tts-audition-v3,SHK_B,eleven_v3,Anil - Calm horror narration,224,99.0,voice/audition/emo_SHK_B_1.mp3,2715176b00707ba0,,ok
+2026-12-05T19:46:05Z,S4-AUD-EMO,tts-audition-v3,SHK_B,eleven_v3,Kabir R - Thriller & Suspenseful Narrator,224,99.0,voice/audition/emo_SHK_B_3.mp3,802bdcac3b64777c,,ok
+2026-12-05T19:46:08Z,S4-AUD-EMO,tts-audition-v3,YUD_D,eleven_v3,Viraj - Calm Devotional Narrator,118,52.0,voice/audition/emo_YUD_D_1.mp3,bd70d4eb7bb90e04,,ok
+2026-12-05T19:46:11Z,S4-AUD-EMO,tts-audition-v3,YUD_D,eleven_v3,"Ranbir - Calm, Steady and Clear",118,52.0,voice/audition/emo_YUD_D_3.mp3,92e3dd3a2ea3e609,,ok
+2026-12-05T19:46:14Z,S4-AUD-EMO,tts-audition-v3,DRP_C,eleven_v3,Kanika – Confident News Anchor,157,69.0,voice/audition/emo_DRP_C_1.mp3,6075de1683ded7c1,,ok
+2026-12-05T19:46:16Z,S4-AUD-EMO,tts-audition-v3,BHS_C,eleven_v3,Shardul K – Hindu Mythology Storyteller,98,43.0,voice/audition/emo_BHS_C_3.mp3,e232e7d0f2e6f224,,ok
+2026-12-05T19:46:18Z,S4-AUD-EMO,tts-audition-v3,BHS_C,eleven_v3,Rudra - Strong & Engaging Voice,98,43.0,voice/audition/emo_BHS_C_1.mp3,e4f79b5ae32af70b,,ok
+2026-12-05T19:46:20Z,S4-AUD-EMO,tts-audition-v3,BHM_D,eleven_v3,Taksh - Powerful & Commanding Voice,87,38.0,voice/audition/emo_BHM_D_2.mp3,c955370868e0e7a3,,ok
+2026-12-05T19:46:22Z,S4-AUD-EMO,tts-audition-v3,BHM_D,eleven_v3,"Guru - Rich, Bass Hindi Voice",87,38.0,voice/audition/emo_BHM_D_3.mp3,ab491cfaf41a4c82,,ok
+2026-12-05T19:46:24Z,S4-AUD-EMO,tts-audition-v3,ARJ_H,eleven_v3,Vikram - Gripping Documentary Host,124,55.0,voice/audition/emo_ARJ_H_1.mp3,db92fec630a02006,,ok
+2026-12-05T19:46:27Z,S4-AUD-EMO,tts-audition-v3,ARJ_H,eleven_v3,Ruhaan – Expressive Mahabharata Storyteller,124,55.0,voice/audition/emo_ARJ_H_2.mp3,f4a72227681efcb4,,ok
+2026-12-05T19:46:30Z,S4-AUD-EMO,tts-audition-v3,DHR_C,eleven_v3,Grandpa Danish - Cozy Thriller Tone,155,68.0,voice/audition/emo_DHR_C_1.mp3,a53504b1a4384026,,ok
+2026-12-05T19:46:34Z,S4-AUD-EMO,tts-audition-v3,DHR_C,eleven_v3,Sanjay - Mature Hindi Storyteller,155,68.0,voice/audition/emo_DHR_C_3.mp3,733a011ca9a95861,,ok
+2026-12-05T19:46:35Z,S4-AUD-STT,stt,emo_ARJ_H_1,scribe_v2,,0,2.0,stt/emo_ARJ_H_1.json,88604d8d74b42b09,,ok
+2026-12-05T19:46:35Z,S4-AUD-STT,stt,emo_ARJ_H_2,scribe_v2,,0,2.0,stt/emo_ARJ_H_2.json,0ecc1e4d4693e260,,ok
+2026-12-05T19:46:38Z,S4-AUD-STT,stt,emo_BHM_D_2,scribe_v2,,0,2.0,stt/emo_BHM_D_2.json,a1d330a49a449b9a,,ok
+2026-12-05T19:46:48Z,S4-AUD-STT,stt,emo_BHM_D_3,scribe_v2,,0,1.0,stt/emo_BHM_D_3.json,98db0ef35d3ca662,,ok
+2026-12-05T19:46:52Z,S4-AUD-STT,stt,emo_BHS_C_1,scribe_v2,,0,2.0,stt/emo_BHS_C_1.json,b4bc325150258bc3,,ok
+2026-12-05T19:46:56Z,S4-AUD-STT,stt,emo_BHS_C_3,scribe_v2,,0,2.0,stt/emo_BHS_C_3.json,22cdad8583f4e11b,,ok
+2026-12-05T19:47:06Z,S4-AUD-STT,stt,emo_DHR_C_1,scribe_v2,,0,4.0,stt/emo_DHR_C_1.json,952417b65670946f,,ok
+2026-12-05T19:47:09Z,S4-AUD-STT,stt,emo_DHR_C_3,scribe_v2,,0,3.0,stt/emo_DHR_C_3.json,a125764c8589bd80,,ok
+2026-12-05T19:47:19Z,S4-AUD-STT,stt,emo_DRP_C_1,scribe_v2,,0,2.0,stt/emo_DRP_C_1.json,b83b06d3851228ef,,ok
+2026-12-05T19:47:19Z,S4-AUD-STT,stt,emo_SHK_B_1,scribe_v2,,0,4.0,stt/emo_SHK_B_1.json,4dcf31412179c66b,,ok
+2026-12-05T19:47:29Z,S4-AUD-STT,stt,emo_SHK_B_3,scribe_v2,,0,5.0,stt/emo_SHK_B_3.json,200ee20802733ef7,,ok
+2026-12-05T19:47:33Z,S4-AUD-STT,stt,emo_YUD_D_1,scribe_v2,,0,2.0,stt/emo_YUD_D_1.json,054df3ca4db11e37,,ok
+2026-12-05T19:47:42Z,S4-AUD-STT,stt,emo_YUD_D_3,scribe_v2,,0,1.0,stt/emo_YUD_D_3.json,f8149af47a81b5ef,,ok
+2026-12-05T19:47:53Z,S4-AUD-EMO,tts-audition-v3,YUD_D,eleven_v3,"Ranbir - Calm, Steady and Clear",118,52.0,voice/audition/emo_YUD_D_3.mp3,fb8f2c3e945c9966,,ok
+2026-12-05T19:47:54Z,S4-AUD-STT,stt,emo_YUD_D_3,scribe_v2,,0,2.0,stt/emo_YUD_D_3.json,bc846f4031125ba4,,ok
+2026-12-05T20:50:16Z,S4-AUD-LAUGH,tts-audition-v3,SHK_B L01,eleven_v3,Kabir R - Thriller & Suspenseful Narrator,47,21.0,voice/audition/laugh_SHK_B_3_L01.mp3,53b39ef3107aabf8,,ok
+2026-12-05T20:50:17Z,S4-AUD-LAUGH,tts-audition-v3,SHK_B L03,eleven_v3,Kabir R - Thriller & Suspenseful Narrator,51,22.0,voice/audition/laugh_SHK_B_3_L03.mp3,b7f19e92838f76fd,,ok
+2026-12-05T20:50:18Z,S4-AUD-LAUGH,tts-audition-v3,SHK_B L01,eleven_v3,Anil - Calm horror narration,47,21.0,voice/audition/laugh_SHK_B_1_L01.mp3,50f5e222e472db77,,ok
+2026-12-05T20:50:20Z,S4-AUD-LAUGH,tts-audition-v3,SHK_B L03,eleven_v3,Anil - Calm horror narration,51,22.0,voice/audition/laugh_SHK_B_1_L03.mp3,369d3fd53b65aa9a,,ok
+2026-12-05T20:50:21Z,S4-AUD-LAUGH,stt,laugh_SHK_B_3_L01,scribe_v2,,0,1.0,stt/laugh_SHK_B_3_L01.json,c3413328af2d0187,,ok
+2026-12-05T20:50:21Z,S4-AUD-LAUGH,stt,laugh_SHK_B_3_L03,scribe_v2,,0,1.0,stt/laugh_SHK_B_3_L03.json,f0eb97623b538e74,,ok
+2026-12-05T20:50:21Z,S4-AUD-LAUGH,stt,laugh_SHK_B_1_L01,scribe_v2,,0,1.0,stt/laugh_SHK_B_1_L01.json,0a620fcfffd7167f,,ok
+2026-12-05T20:50:22Z,S4-AUD-LAUGH,stt,laugh_SHK_B_1_L03,scribe_v2,,0,1.0,stt/laugh_SHK_B_1_L03.json,6911581b49878318,,ok

@@ -8,7 +8,7 @@ Runtime 1:30.0 (90.0 s) + 5 s disclaimer. Time = start of the row. **[flash] [wh
 | 0:00.0 | black | fx: SFX_DICE_RATTLE · *Hear first: two dice rattle in a closed hand on black.* |
 | 0:00.5 | TT-HALL-13 · the hand | *Slow motion: the hand opens and the dice fly at the lens. Match cut on the dice.* |
 | 0:02.5 | TT-HALL-01 · dice | fx: SFX_DICE · *Slow-motion fall; land on the cut.* |
-| 0:05.0 | TT-HALL-02 · first win | **SHK_B** ON "जितम्।" |
+| 0:05.0 | TT-HALL-02 · early win | **SHK_B** ON "जितम्।" |
 | 0:07.0 | TT-HALL-12 · the hall | *Scale: the whole sabha watches.* |
 | 0:08.8 | TT-HALL-03 · the stake | **YUD_D** ON "ऐसी पांचाली को दाँव पर लगाकर — मैं खेलता हूँ, सौबल।" · *L-cut: his last words run on under the elders.* · *L-cut 2.85 s* |
 | 0:12.2 | TT-HALL-04 · elders | fx: W01 · *The kings half rise; the pillar wipe hands over to Shakuni.* |

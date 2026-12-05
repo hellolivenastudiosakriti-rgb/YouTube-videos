@@ -3,7 +3,7 @@ order,item,src,kind,start,dur,end,cut_rule,speed,transition,take,lcut,over,lette
 1,OPEN,BLACK,black,0:00.0,0.5,0:00.5,pure black,1.0,cut,new,-,-,-,-,-,SFX_DICE_RATTLE@0:00.0,silence,-,Hear first: two dice rattle in a closed hand on black.
 2,the hand,TT-HALL-13,shot,0:00.5,2.0,0:02.5,best 2.0 s inside 0.3-5.7 (avoid the last 0.3 s),1.0,cut,new,-,-,2.39,HALL_AMBER,-,-,TZ-M1,-,Slow motion: the hand opens and the dice fly at the lens. Match cut on the dice.
 3,dice,TT-HALL-01,shot,0:02.5,2.5,0:05.0,best 2.5 s inside 0.3-5.7 (avoid the last 0.3 s),1.0,cut,new,-,-,2.39,HALL_AMBER,-,SFX_DICE@0:04.6,TZ-M1,-,Slow-motion fall; land on the cut.
-4,first win,TT-HALL-02,shot,0:05.0,2.0,0:07.0,word-led around L01: start 0.3 s before its first word,1.0,cut,new,-,-,2.39,HALL_AMBER,L01@0:05.4,-,TZ-M1,-,
+4,early win,TT-HALL-02,shot,0:05.0,2.0,0:07.0,word-led around L01: start 0.3 s before its first word,1.0,cut,new,-,-,2.39,HALL_AMBER,L01@0:05.4,-,TZ-M1,-,
 5,the hall,TT-HALL-12,shot,0:07.0,1.8,0:08.8,best 1.8 s inside 0.3-7.7 (avoid the last 0.3 s),1.0,cut,new,-,-,2.39,HALL_AMBER,-,-,TZ-M1,-,Scale: the whole sabha watches.
 6,the stake,TT-HALL-03,shot,0:08.8,3.4,0:12.2,word-led around L02: start 0.3 s before its first word; the take runs on 2.85 s under the next rows (L-cut),1.0,cut,new,2.85,-,2.39,HALL_AMBER,L02@0:09.1,-,TZ-M1,-,L-cut: his last words run on under the elders.
 7,elders,TT-HALL-04,shot,0:12.2,3.0,0:15.2,"end on the join out (pillar): the last 3.0 s of the clip, out 0.25 s before its end",1.0,cut,new,-,-,2.39,HALL_AMBER,-,W01@0:14.7,TZ-M1,-,The kings half rise; the pillar wipe hands over to Shakuni.

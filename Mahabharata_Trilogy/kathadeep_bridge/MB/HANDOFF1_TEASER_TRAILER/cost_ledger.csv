@@ -1,8 +1,10 @@
-# id: HT1-COST-LEDGER · version: 1.0 · date: 2026-12-05 · status: READY
+# id: HT1-COST-LEDGER · version: 1.1 · date: 2026-12-05 · status: READY
 date,part,pot,item,units,unit,inr,proof,note
 2026-11-30,TRL01,ElevenLabs,old trailer VO (30 takes),1249,characters,,V,04_Production/Audio/ledgers/TRL01_vo_ledger.csv
 2026-11-30,TRL01,ElevenLabs,old trailer SFX (43 sounds),4653,characters,,V,04_Production/Audio/ledgers/TRL01_sfx_ledger.csv
-2026-12-05,HT1,ElevenLabs,S4 voice audition (21 takes),585,characters,,V,el_capped ledger S4-AUD
-2026-12-05,HT1,ElevenLabs,S4 situation takes (14 takes),971,characters,,V,el_capped ledger S4-AUD-EMO
+2026-12-05,HT1,ElevenLabs,S4 voice audition (21 takes),681,characters,,V,04_Production/Audio/ledgers/S4_brain_el_ledger.csv S4-AUD-TEASER; per-call cost (585 was a late account reading)
+2026-12-05,HT1,ElevenLabs,S4 situation takes (14 takes + 1 redo),900,characters,,V,04_Production/Audio/ledgers/S4_brain_el_ledger.csv S4-AUD-EMO; per-call cost (971 was a late account reading)
+2026-12-05,HT1,ElevenLabs,S4 speech-to-text checks (19),41,characters,,V,04_Production/Audio/ledgers/S4_brain_el_ledger.csv S4-AUD-STT + S4-AUD-LAUGH
+2026-12-05,HT1,ElevenLabs,Shakuni win + laugh demo (4 takes),86,characters,,V,04_Production/Audio/ledgers/S4_brain_el_ledger.csv S4-AUD-LAUGH; B38
 2026-12-05,HT1 + film,Claude,Brain cloud session 30 Nov-5 Dec,1971125,output tokens,,V,tools/token_usage.py: 810 calls; 4.35 M cache-write; 183 M cache-read
 2026-12-05,HT1,Flow,Phase 1 wave 1 images (212),0,credits,,E,image mode costs no credits (CAPACITY_T.md)

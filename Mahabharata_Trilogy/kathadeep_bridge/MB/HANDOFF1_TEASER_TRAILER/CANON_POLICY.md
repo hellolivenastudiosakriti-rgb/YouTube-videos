@@ -1,5 +1,5 @@
 # CANON_POLICY: canon, flags and guardrails for Handoff 1
-id: HT1-CANON · version: 1.1 · date: 2026-12-05 · status: READY
+id: HT1-CANON · version: 1.2 · date: 2026-12-05 · status: READY
 
 ## 1. Source and flags
 - **Canon** is the constituted text of the BORI Critical Edition (owner's decision). Every line and card carries its `parva.adhyāya.śloka` in `lines.csv` / `cards.csv`. Verse references were checked against the CE e-text on 5 Dec [V].
@@ -15,7 +15,7 @@ id: HT1-CANON · version: 1.1 · date: 2026-12-05 · status: READY
 |---|---|---|
 | L08 "कालोऽस्मि लोकक्षयकृत् प्रवृद्धः।" (6.33.32 = Gītā 11.32a) | L09 "मैं काल हूँ — लोकों का नाश करने वाला, बढ़ा हुआ।" | teaser, trailer, cut-downs |
 | L10 "धर्मक्षेत्रे कुरुक्षेत्रे… किमकुर्वत, संजय?" (6.23.1 = Gītā 1.1, pādas a b d) | L11 "धर्मक्षेत्र, कुरुक्षेत्र में… उन्होंने क्या किया, संजय?" | teaser stinger |
-| L01, L03 "जितम्" (2.54.3, 2.58.43) | subtitle "जीत लिया!" (one ritual word) | dice |
+| L01, L03 "जितम्" (2.54.11, 2.58.43) | subtitle "जीत लिया!" (one ritual word) | dice |
 | W01 "धिक्… धिक्…" (2.58.38) | understood from the scene; English subtitle "Shame… shame…" | walla |
 Dubs keep every Sanskrit line and speak its meaning in the dub language (`DUBS/`). A cut-down may not keep a Sanskrit line without its meaning; the 6 s bumper therefore has no Sanskrit.
 

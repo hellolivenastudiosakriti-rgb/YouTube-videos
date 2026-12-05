@@ -9,11 +9,11 @@ def line(id_, spk, kind, text, src, flag, delivery, pace=1.6, sub=None, note='')
                   pace=pace, subtitle=sub or '', notes=note))
 
 # ---------- TEASER "प्रश्न" ----------
-line('L01', 'SHK_B', 'ON', 'जितम्।', '2.54.3', 'V', 'soft, silky, almost bored; the first win', 1.2,
+line('L01', 'SHK_B', 'ON', 'जितम्।', '2.54.11', 'V', 'soft, silky, almost bored; an early win; then a thin wicked half-smile and one low chuckle through the nose (2.54.11 prahasann iva: as if laughing)', 1.2,
      sub='जीत लिया!', note='Single Sanskrit word: Hindi subtitle, no spoken meaning (U5).')
 line('L02', 'YUD_D', 'ON', 'ऐसी पांचाली को दाँव पर लगाकर — मैं खेलता हूँ, सौबल।', '2.58.37', 'V',
      'hollow, quiet, each word costs him; eyes lift only on "सौबल"', 1.9)
-line('L03', 'SHK_B', 'ON', 'जितम्!', '2.58.43', 'V', 'a triumphant whisper, eyes flicking up', 1.2, sub='जीत लिया!')
+line('L03', 'SHK_B', 'ON', 'जितम्!', '2.58.43', 'V', 'a triumphant whisper, eyes flicking up; then a slow wicked smile and a soft, low laugh (2.58.43 jitakāśī madotkaṭaḥ: flushed with victory, drunk with pride; both are our reading)', 1.2, sub='जीत लिया!')
 line('L04', 'DRP_C', 'ON', 'सभा में उस जुआरी से पूछो — पहले तुमने किसे हारा था — स्वयं को, या मुझे?', '2.60.7', 'V',
      'low, steady, burning; no tears; the last three words slow and separate', 2.0)
 line('L04b', 'DRP_C', 'ON', 'पहले तुमने किसे हारा था — स्वयं को, या मुझे?', '2.60.7', 'V', 'tail of L04 (same take, cut at the first dash)', 2.0,

@@ -17,7 +17,7 @@ TEASER = [
     R('OPEN', 'BLACK', 0.5, fx=[('SFX_DICE_RATTLE', 0.0)], note='Hear first: two dice rattle in a closed hand on black.', lb='-'),
     R('the hand', 'TT-HALL-13', 2.0, note='Slow motion: the hand opens and the dice fly at the lens. Match cut on the dice.'),
     R('dice', 'TT-HALL-01', 2.5, fx=[('SFX_DICE', 2.1)], note='Slow-motion fall; land on the cut.'),
-    R('first win', 'TT-HALL-02', 2.0, [('L01', 0.4)]),
+    R('early win', 'TT-HALL-02', 2.0, [('L01', 0.4)]),
     R('the hall', 'TT-HALL-12', 1.8, note='Scale: the whole sabha watches.'),
     R('the stake', 'TT-HALL-03', 3.4, [('L02', 0.3)], lcut=2.85, note='L-cut: his last words run on under the elders.'),
     R('elders', 'TT-HALL-04', 3.0, fx=[('W01', 2.5)], note='The kings half rise; the pillar wipe hands over to Shakuni.'),

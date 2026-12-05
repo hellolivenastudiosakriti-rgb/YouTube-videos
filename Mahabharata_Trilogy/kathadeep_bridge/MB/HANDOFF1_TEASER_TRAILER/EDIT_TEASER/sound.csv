@@ -5,14 +5,14 @@ t,type,id,speaker,what,length,level,note
 0:02.5,AMB,AMB_HALL,-,bed under TT-HALL-01 for 2.5 s,2.5,-30,crossfade 0.3 s
 0:04.6,SFX,SFX_DICE,-,"Two small hard wooden nuts used as dice striking a polished hardwood board, one bounce and a short roll to rest, close and crisp, in a large",3,-24,dice
 0:05.0,AMB,AMB_HALL,-,bed under TT-HALL-02 for 2.0 s,2.0,-30,crossfade 0.3 s
-0:05.4,LINE-ON,L01,SHK_B,जितम्।,0.83,-17 LUFS (narration above all),"soft, silky, almost bored; the first win"
+0:05.4,LINE-ON,L01,SHK_B,जितम्।,0.83,-17 LUFS (narration above all),"soft, silky, almost bored; an early win; then a thin wicked half-smile and one low chuckle through the nose (2.54.11 prahasann iva: as if laughing)"
 0:07.0,AMB,AMB_HALL,-,bed under TT-HALL-12 for 1.8 s,1.8,-30,crossfade 0.3 s
 0:08.8,AMB,AMB_HALL,-,bed under TT-HALL-03 for 3.4 s,3.4,-30,crossfade 0.3 s
 0:09.1,LINE-ON,L02,YUD_D,"ऐसी पांचाली को दाँव पर लगाकर — मैं खेलता हूँ, सौबल।",5.56,-17 LUFS (narration above all),"hollow, quiet, each word costs him; eyes lift only on ""सौबल"""
 0:12.2,AMB,AMB_HALL,-,bed under TT-HALL-04 for 3.0 s,3.0,-30,crossfade 0.3 s
 0:14.7,WALLA,W01,-,"TTS chorus (see lines.csv W01): three or four elder voices say ""धिक्… धिक्…"" softly and overlapping; pan them apart; -30 LUFS.",2.5,-30,elders
 0:15.2,AMB,AMB_HALL,-,bed under TT-HALL-05 for 2.0 s,2.0,-30,crossfade 0.3 s
-0:15.5,LINE-ON,L03,SHK_B,जितम्!,0.83,-17 LUFS (narration above all),"a triumphant whisper, eyes flicking up"
+0:15.5,LINE-ON,L03,SHK_B,जितम्!,0.83,-17 LUFS (narration above all),"a triumphant whisper, eyes flicking up; then a slow wicked smile and a soft, low laugh (2.58.43 jitakāśī madotkaṭaḥ: flushed with victory, drunk with pride; both are our reading)"
 0:17.2,AMB,AMB_CHAMBER,-,bed under TT-HALL-06 for 3.6 s,3.6,-30,crossfade 0.3 s
 0:17.6,LINE-ON,L04,DRP_C,"सभा में उस जुआरी से पूछो — पहले तुमने किसे हारा था — स्वयं को, या मुझे?",8.1,-17 LUFS (narration above all),"low, steady, burning; no tears; the last three words slow and separate"
 0:20.8,AMB,AMB_HALL,-,bed under TT-HALL-11 for 2.2 s,2.2,-30,crossfade 0.3 s

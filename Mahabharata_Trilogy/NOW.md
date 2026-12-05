@@ -107,3 +107,11 @@
 * Cost: `COSTS.md` + `cost_ledger.csv` + `tools/token_usage.py`. Asli limit video seconds: Part 1 ≈ 2.6, Part 2 ≈ 2.7, Part 3 ≈ 3.4 mahine aaj ke plans par [E]. Owner se plans ke daam chahiye.
 * Script: poori trilogy pehle se hai (25 chapters = YouTube episodes, ~10 ghante). Ad breaks: `04_Production/06_Ad_Breaks_GENERATED.md` (53 breaks, scene ke hook par).
 * Brain ke faisle B32–B37: `BRAIN_SEED/DECISIONS.md`.
+
+## Śakuni ki muskaan aur hansi (5 Dec, raat, aakhir mein) — upar ke faisle nahi badle
+* Owner: "जितम्" ke baad wicked smile ya laugh. CE khud deta hai: 2.54.11 mein Śakuni "जितम्" hanste hue-sa kehta hai (prahasann iva). Isliye L01 ab 2.54.11 cite karta hai; 2.54.3 wali pehli jeet mein hansi nahi hai.
+* L03 (2.58.43): verse mood deta hai — jeet se chamakta, ghamand mein choor. Muskaan aur dheemi hansi us mood ki hamari vyakhya; facts file mein "our reading" likha hai.
+* Beat video prompt mein (TT-HALL-02, TT-HALL-05); CE citation prompt mein kabhi nahi. L03 ki hansi music ke hard stop ki khamoshi mein.
+* Demo: 4 eleven_v3 takes (Kabir R, Anil), 86 characters, audition page ke Śakuni card mein.
+* ElevenLabs ka sahi hisaab: Brain ne ab tak 1,708 characters kharch kiye (per-call ledger `04_Production/Audio/ledgers/S4_brain_el_ledger.csv`). Pehle likhe 585 aur 971 account counter se the, jo der se update hota hai. Bache: 196,014.
+* Brain ke faisle B38: `BRAIN_SEED/DECISIONS.md`.
