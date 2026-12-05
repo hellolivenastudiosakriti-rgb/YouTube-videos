@@ -28,7 +28,7 @@ For the DIRECTOR (Claude Code on the owner's laptop). Everything needed to make 
 ## Laptop layout (v1.1; create once)
 `<ROOT>` is the owner's Mahabharat folder, the one the Claude Code session opens. The prologue lives there: never move, change or delete anything already in it.
 ```
-<ROOT>\HT1\                                  sparse git clone of the kit's branch: update with git pull; never commit or push
+<ROOT>\HT1\                                  sparse git clone of the kit's branch: update with `git restore .` then `git pull --ff-only`; never commit or push
 <ROOT>\HT1\Mahabharata_Trilogy\kathadeep_bridge\MB\HANDOFF1_TEASER_TRAILER\   this folder (KIT), read-only except by check_kit.py
 <MB>\media\        refs\ review\ portraits\ sheets\ plates\ frames\ clips\ voice\ stt\ sfx\ music\ pages\  picks.csv status.csv qc_log.csv
 <MB>\media\voice_ids.local.csv               locked voices with ids: LOCAL ONLY, never committed, zipped or pasted

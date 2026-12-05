@@ -17,7 +17,7 @@ You are the DIRECTOR: Claude Code in the owner's laptop session. The Brain (the 
 - Spawn agents (at most 2 at once; only the current phase's) and pass on only the lines the next step needs.
 
 ## Session start: brain digest and preflight
-1. `git pull` in `<ROOT>\HT1` (fast-forward only; a conflict → stop and tell the owner). Read `BRAIN\STATE.md` (≤ 3 KB), the last 10 lines of `BRAIN\DIARY.md` and the OPEN lines of `BRAIN\INBOX.md`. Say in 3 lines where the work stands.
+1. In `<ROOT>\HT1`: `git restore .` (only check_kit's CHECK_REPORT.md and MANIFEST.csv ever change there), then `git pull --ff-only`; if it fails, stop and tell the owner. Read `BRAIN\STATE.md` (≤ 3 KB), the last 10 lines of `BRAIN\DIARY.md` and the OPEN lines of `BRAIN\INBOX.md`. Say in 3 lines where the work stands.
 2. `python tools\check_kit.py` → READY (or the librarian finds why).
 3. On each browser tab: read the account name and the credit or seconds balance on the page; compare with the ledgers.
 4. Disk ≥ 20 GB free; ffmpeg runs; `python tools\el_capped.py quota` answers.

@@ -1,7 +1,7 @@
 ﻿# id: HT1-MANIFEST · version: 1.0 · date: 2026-12-05 · status: READY
 file,purpose,stage,version,status,bytes
 ACTION_BIBLE.md,action grammar and set-pieces,T1,1.0,READY,9343
-AGENTS/00_DIRECTOR.md,agent crew,T2,1.1,READY,5988
+AGENTS/00_DIRECTOR.md,agent crew,T2,1.1,READY,6069
 AGENTS/00_ROSTER.md,agent crew,T2,1.1,READY,7409
 AGENTS/AGENT_TASK_MAP.csv,agent crew,T2,1.0,READY,5039
 AGENTS/BRAIN_PROTOCOL.md,agent crew,T2,1.1,READY,3142
@@ -126,7 +126,7 @@ SEQ_WAR/screenplay.md,script,T4,1.0,READY,7102
 SEQ_WAR/shots.csv,shot rows with final prompts,T4,1.0,READY,34659
 SEQ_WAR/sound.csv,sounds,T4,1.0,READY,3187
 SOUND_BIBLE.md,"voices, sound, music, mix",T1,1.0,READY,6536
-START_HERE.md,first actions of the DIRECTOR,T3,1.1,READY,9781
+START_HERE.md,first actions of the DIRECTOR,T3,1.1,READY,9814
 assets.csv,"cast, objects, places (prompts)",T1,1.0,READY,130079
 cards.csv,card texts,T1,1.0,READY,3726
 continuity.csv,continuity per scene,T1,1.0,READY,4342
