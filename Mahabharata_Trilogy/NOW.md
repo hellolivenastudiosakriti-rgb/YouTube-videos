@@ -115,3 +115,14 @@
 * Demo: 4 eleven_v3 takes (Kabir R, Anil), 86 characters, audition page ke Śakuni card mein.
 * ElevenLabs ka sahi hisaab: Brain ne ab tak 1,708 characters kharch kiye (per-call ledger `04_Production/Audio/ledgers/S4_brain_el_ledger.csv`). Pehle likhe 585 aur 971 account counter se the, jo der se update hota hai. Bache: 196,014.
 * Brain ke faisle B38: `BRAIN_SEED/DECISIONS.md`.
+
+## Teaser ab, turant (5 Dec, raat, sabse aakhir mein) — upar ke faisle nahi badle
+* Owner: script OK (G1 paas). Brain 16 T lines sign karta hai. Facts file DRAFT rahegi jab tak cut final na ho, aur usmein sirf woh shabd jo kisi cut mein hain.
+* Aawazein LOCK (owner ka kaan = Brain ki pasand): Śakuni Kabir R, Yudhiṣṭhira Viraj, Draupadī Riya Rao, Bhīṣma Shardul K, Bhīma Taksh, Arjuna Vikram; Kṛṣṇa ki aawaz wahi (1 Dec #3), account mein naam ab "Arjun - Soothing Audiobook Narration". Laptop aawaz naam se dhoondhta hai; id kisi file mein nahi.
+* Dhṛtarāṣṭra: pehli teen budhi nahi lagi. Naye 5 vikalp (audition page 4-8): 3 Voice Design se (sirf text description, kisi asli insaan ki nahi) aur 2 library ki budhi Hindi aawazein. Brain ki pasand 5; owner sun kar chunega.
+* Umar ke hisaab se aawaz: ek kirdaar ka rang ek; umar abhinay se (v3 tags, video + STS); 20+ saal ka fark ho to usi rang ke parivaar mein alag audition.
+* Teaser ka poora raasta: `TEASER_NOW.md` (laptop). Storyboard + animatic par owner ka OK, phir hi Vids ka ek bhi second.
+* Daam (owner ke andaaze): Claude 2 × ₹2,000/mahina; Google AI Pro 4 × ₹3,500/saal; ElevenLabs ₹2,000/mahina; VPS abhi pata nahi. Flow credits 1,000/mahina har AI Pro account (4 accounts ≈ 4,000), 10,000 nahi. Isliye Part 1 ≈ 4.2, Part 2 ≈ 4.2, Part 3 ≈ 5.4 mahine; teeno Parts ≈ ₹99,200 + VPS [E] (`COSTS.md`).
+* Disclaimer: "koi aawaz asli insaan ki nahi" hataya — library aawazein voice-artists ki licensed AI aawazein hain. Ab: koi chehra asli insaan ka nahi; kuch aawazein voice-artists ki licensed AI aawazein.
+* Repo private: owner kal tak karega. Uske baad laptop par `git pull` ek baar GitHub sign-in maangega (browser mein; token kabhi chat ya file mein nahi).
+* Brain ke faisle B39–B43: `BRAIN_SEED/DECISIONS.md`.

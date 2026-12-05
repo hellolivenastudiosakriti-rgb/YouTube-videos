@@ -39,9 +39,9 @@ Runtime 1:30.0 (90.0 s) + 5 s disclaimer. Time = start of the row. **[flash] [wh
 | 1:20.5 | CARD "भाग १ — जल्द" | **DHR_C** OFF "धर्मक्षेत्रे कुरुक्षेत्रे… किमकुर्वत, संजय?" |
 | 1:23.0 | TT-NGT-03 · stinger | **DHR_C** OFF "धर्मक्षेत्र, कुरुक्षेत्र में… उन्होंने क्या किया, संजय?" · *Whisper; the tear runs on the last words.* |
 | 1:30.0 | CARD "यह महाभारत का एक नाट्य-रूपांतर है, जो महाभारत के समीक्षित संस्करण (Critical Edition) पर आधारित है।
-इसके दृश्य, संगीत और आवाज़ें AI (कृत्रिम बुद्धि) उपकरणों की सहायता से बनाई गई हैं; कोई भी आवाज़ या चेहरा किसी वास्तविक व्यक्ति का नहीं है।
+इसके दृश्य, संगीत और आवाज़ें AI (कृत्रिम बुद्धि) उपकरणों की सहायता से बनाई गई हैं; कोई भी चेहरा किसी वास्तविक व्यक्ति का नहीं है; कुछ आवाज़ें वॉइस-कलाकारों की लाइसेंस-प्राप्त AI आवाज़ें हैं।
 इसका उद्देश्य किसी की धार्मिक भावना को ठेस पहुँचाना नहीं है।
 
 A dramatisation of the Mahābhārata, based on its Critical Edition.
-Visuals, music and voices were created with the help of AI tools; no voice or face belongs to a real person.
+Visuals, music and voices were created with the help of AI tools; no face belongs to a real person; some voices are licensed AI voices of voice artists.
 No offence to any faith or sentiment is intended." | *Not counted in the 90 s.* |

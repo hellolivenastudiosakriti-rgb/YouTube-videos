@@ -617,7 +617,7 @@ def capacity():
         '| Day-0 C1-C18 and K1-K%d (one take each) | %d | %d |' % (max(int(t[0][1:]) for t in DAY0 if re.match(r'K\d+$', t[0])), c_tests, c_tests * 3),
         '| Fallback if V3 fails: all ON rows of HALL, FIELD, NIGHT, EXILE on Flow | %d | %d |' % (on_fallback // 3, on_fallback),
         '| Fallback if V5 fails: SQ_WAR on Flow | %d | %d |' % (war_fallback // 3, war_fallback),
-        '', 'Worst case (both fallbacks): about %d credits of about 10,000 a month. Frames in Flow image mode are free (4 variants per prompt).' % (gfx * 3 + c_tests * 3 + on_fallback + war_fallback), '',
+        '', 'Worst case (both fallbacks): about %d credits of about 4,000 a month (Google AI Pro gives 1,000 Flow credits a month per account; W1-W4 make 4,000) [V plan terms]. Unused credits do not roll over. Frames in Flow image mode are free (4 variants per prompt).' % (gfx * 3 + c_tests * 3 + on_fallback + war_fallback), '',
         '## Voice and sound (ElevenLabs Creator, 222,669 characters a month, resets 29 Dec)', '',
         '- OFF lines (TTS, 3 candidates for the pick + 2 retakes): about %d characters.' % (sum(len(x['text_hi']) for x in L if x['kind'] in ('OFF', 'WALLA')) * 5),
         '- Auditions: 12 characters × 3 voices × their own line: about 3,000 characters.',

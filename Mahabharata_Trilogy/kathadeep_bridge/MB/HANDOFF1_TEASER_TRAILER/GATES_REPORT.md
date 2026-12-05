@@ -1,5 +1,5 @@
 # GATES_REPORT: MB1 §10 quality gates for Handoff 1
-id: HT1-GATES · version: 1.0 · date: 2026-12-05 · status: READY
+id: HT1-GATES · version: 1.1 · date: 2026-12-05 · status: READY
 
 Run on the files on disk on 5 Dec. [V] = measured by a script or checked against the CE e-text; [E] = estimate. Every problem a gate found was fixed in the generators (`_gen/`), the kit was rebuilt, and the gate was run again.
 
@@ -57,7 +57,7 @@ Run on the files on disk on 5 Dec. [V] = measured by a script or checked against
 |---|---|---|
 | Vids, main | W1 250 · W2 356 · W3 294 + 20 (C1v, C5v, C10v) · W4 216 = **1136 s**; V1-V5 are the first takes of their shots | 4 × 500 = 2000 s (57 %); expected real use about 852 s [E] |
 | Vids, ALT | 154 s, only if the runtime allows | inside the 2000 s |
-| Flow | GFX-01 16 s + Day-0 C1-C18 and K1-K4 156 s = 172 s ≈ **516 credits** [E 3 per s]; worst case with both fallbacks about 2070 | about 10,000 a month [E] |
+| Flow | GFX-01 16 s + Day-0 C1-C18 and K1-K4 156 s = 172 s ≈ **516 credits** [E 3 per s]; worst case with both fallbacks about 2070 | about 4,000 a month (1,000 per AI Pro account × 4) [V plan terms; corrected 5 Dec, B41] |
 | ElevenLabs | OFF lines and auditions about 7,500 characters, plus STS and STT | 202,403 characters left, resets 29 Dec [V] |
 | Frames | free in Flow image mode | — |
 

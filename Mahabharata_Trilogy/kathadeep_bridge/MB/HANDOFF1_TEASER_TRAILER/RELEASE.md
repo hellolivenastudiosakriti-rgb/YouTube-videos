@@ -1,5 +1,5 @@
 # RELEASE: publishing the teaser, the trailer and their cut-downs
-id: HT1-RELEASE · version: 1.1 · date: 2026-12-05 · status: READY
+id: HT1-RELEASE · version: 1.2 · date: 2026-12-05 · status: READY
 
 The DIRECTOR uploads only after the owner approves the final master on the phone page. Dates are proposals [E]; the owner sets them.
 
@@ -26,8 +26,8 @@ The DIRECTOR uploads only after the owner approves the final master on the phone
 गीता 1.1 (6.23.1) · 1.32 (6.23.32) · 11.32 (6.33.32)
 
 —
-महाभारत के समीक्षित संस्करण (Critical Edition) पर आधारित नाट्य-रूपांतर। दृश्य, संगीत और आवाज़ें AI उपकरणों (Google Flow, Flow Music, ElevenLabs) की सहायता से बनाए गए; कोई भी चेहरा या आवाज़ किसी वास्तविक व्यक्ति की नहीं। किसी की धार्मिक भावना को ठेस पहुँचाने का उद्देश्य नहीं।
-A dramatisation based on the Critical Edition of the Mahābhārata. Visuals, music and voices made with AI tools (Google Flow, Flow Music, ElevenLabs); no face or voice is of a real person. No offence to any faith is intended.
+महाभारत के समीक्षित संस्करण (Critical Edition) पर आधारित नाट्य-रूपांतर। दृश्य, संगीत और आवाज़ें AI उपकरणों (Google Flow, Flow Music, ElevenLabs) की सहायता से बनाए गए; कोई भी चेहरा किसी वास्तविक व्यक्ति का नहीं; कुछ आवाज़ें वॉइस-कलाकारों की लाइसेंस-प्राप्त AI आवाज़ें हैं। किसी की धार्मिक भावना को ठेस पहुँचाने का उद्देश्य नहीं।
+A dramatisation based on the Critical Edition of the Mahābhārata. Visuals, music and voices made with AI tools (Google Flow, Flow Music, ElevenLabs); no face is of a real person; some voices are licensed AI voices of voice artists. No offence to any faith is intended.
 Script, adaptation, edit and sound design: Katha Deep. Source text: see the Bhandarkar Oriental Research Institute's Critical Edition.
 #महाभारत #Mahabharata #Krishna #Draupadi #Kurukshetra #KathaDeep
 ```

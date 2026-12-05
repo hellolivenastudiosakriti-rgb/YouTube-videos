@@ -1,18 +1,18 @@
 # BRAIN · INDEX: what is where
-id: HT1-BRAIN-INDEX · version: 1.1 · date: 2026-12-05 · status: READY
+id: HT1-BRAIN-INDEX · version: 1.2 · date: 2026-12-05 · status: READY
 
 Kept by the librarian. One line per place. "kit" = `<MB>\HANDOFF1_TEASER_TRAILER\` with `<MB>` = `<ROOT>\HT1\Mahabharata_Trilogy\kathadeep_bridge\MB` (v1.1 layout, START_HERE); read-only except by check_kit.py.
 
 | Need | Where |
 |---|---|
-| First actions | kit `START_HERE.md` |
+| First actions | kit `START_HERE.md`; the teaser path now: kit `TEASER_NOW.md` (B41) |
 | Shots, final prompts | kit `SEQ_*\shots.csv`; camera, light, stacks: kit `CINEMA_CRAFT\shot_design.csv` |
 | Continuity | kit `CINEMA_CRAFT\CONTINUITY_PROTOCOL.md`, `scene_dna.csv`; kit `continuity.csv` |
 | Words | kit `lines.csv`, `cards.csv`, `lexicon.csv`, `voices.csv`; dubs: kit `DUBS\` |
 | Rules | kit `CANON_POLICY.md`, `LOOK_BIBLE.md`, `SOUND_BIBLE.md`, `ACTION_BIBLE.md`, `QC_SPEC.md`, `BUILD_SPEC.md`, `RELEASE.md` |
 | Risks and gates | kit `RISK_REGISTER.md`, `GATES_REPORT.md`, `CHECK_REPORT.md` |
-| Money | kit `CAPACITY_T.md`; ledgers in `media\` (vids, flow, elevenlabs) |
-| Tests | kit `DAY0_TESTS.md` and `.csv` (30 tests) |
+| Money | kit `CAPACITY_T.md`, `COSTS.md`, `cost_ledger.csv`; ledgers in `media\` (vids, flow, elevenlabs) |
+| Tests | kit `DAY0_TESTS.md` and `.csv` (36 tests) |
 | Crew | kit `AGENTS\` (roster, charter, protocol, briefs, task map); installed per phase in `<ROOT>\.claude\agents\` (`00_ROSTER.md` §v1.1) |
 | Tools | kit `tools\` (check_kit, build_edit, seam_check, storyboard, qc_clip, el_capped; README) |
 | Phase 1 | kit `PHASE1_REFERENCES.md`, `PHASE1_BATCHES.csv`; `tools\review_pack.py`; takes in `media\refs\`, packs and verdicts in `media\review\` |

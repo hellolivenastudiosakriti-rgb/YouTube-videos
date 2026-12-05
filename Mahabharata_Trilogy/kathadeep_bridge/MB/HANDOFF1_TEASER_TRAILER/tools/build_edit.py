@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """build_edit.py: build an animatic, draft or final of any Handoff-1 edit straight from the kit's CSV files.
-id: HT1-TOOL-BUILD · version: 1.2 · date: 2026-12-05 · status: READY
+id: HT1-TOOL-BUILD · version: 1.3 · date: 2026-12-05 · status: READY
 
 Needs Python 3.9+, ffmpeg and ffprobe on PATH, and Chrome or Edge (Devanagari cards are typeset by headless Chrome).
 No network, no keys. It only reads the kit and the media folder and writes the output file and a report.
@@ -24,6 +24,7 @@ Media folder, everything named by id (BUILD_SPEC.md §2):
   picks.csv           optional: shot,file,in_s[,edit,item]   (chosen take and in-point; edit/item rows override)
   clips/<shot>.mp4    chosen take when picks.csv has no row     frames/<frame_id or shot>.png|jpg  (animatic)
   voice/<line>.wav    OFF and WALLA lines (picked TTS take)     voice/<shot>.wav  ON shots: STS of the chosen take, full length
+  voice_temp/<line>.mp3  temp TTS of any line (el_capped.py tts --temp): read by the animatic only, never by draft or final
   stt/<shot>.json     optional STT words (ElevenLabs or Whisper JSON): sets ON in-points automatically
   sfx/<id>.wav|mp3    sounds and ambience beds                  music/<cue>.wav|mp3  music cues
   plate/TT-GFX-01.mp4 optional ember plate (else the clip of TT-GFX-01)
@@ -699,6 +700,8 @@ class Builder:
             dub = self.a.lang != 'hi'
             if dub and on and not all(self.kit.kept(l) for l in on):
                 on = []   # a dubbed ON line is placed like an OFF line from voice_<lang>/
+            if self.a.mode == 'animatic' and on and r['kind'] == 'shot' and not self.media.audio('voice', r['src']):
+                on = []   # animatic before STS: the ON line is placed at its time like an OFF line (voice_temp/ allowed)
             cont = r.get('take') == 'cont' and r['src'] in take_v
             if cont:
                 p = take_v[r['src']]
@@ -727,6 +730,8 @@ class Builder:
                 if not x or (x['kind'] == 'ON' and on):
                     continue
                 f = self.media.audio('voice_%s' % self.a.lang, l) if dub and not self.kit.kept(l) else self.media.audio('voice', l)
+                if not f and self.a.mode == 'animatic':
+                    f = self.media.audio('voice_temp', l)   # temp TTS (el_capped.py tts --temp): animatic only, never draft or final
                 if f:
                     d = probe_dur(f)
                     V.append(dict(file=f, src_in=0.0, len=min(d, self.T - t), at=t, gain=self.loud.gain(f, LEVELS['voice']), fi=0.01, fo=0.08))

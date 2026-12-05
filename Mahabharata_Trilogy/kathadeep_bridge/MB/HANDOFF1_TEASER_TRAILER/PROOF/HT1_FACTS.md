@@ -1,11 +1,11 @@
 # HT1 facts: every word of the teaser and the trailer, with its source
-id: HT1-FACTS · version: 0.1 · date: 2026-12-05 · status: DRAFT
+id: HT1-FACTS · version: 0.2 · date: 2026-12-05 · status: DRAFT
 
 Source: the Mahābhārata, Critical Edition (Bhandarkar Oriental Research Institute, Pune). 2.60.7 means parvan 2 (Sabhā), chapter 60, verse 7 of the BORI e-text, open to anyone. "in": teaser, trailer or both. The Hindi and English are our own translation.
 
 **Fidelity:** `V` the Hindi gives the verse's meaning line by line. `T` trimmed or condensed, meaning kept; the note says what was left out. `NR` our own words (cards, joins), never shown as a quotation. A smile or laugh in a note is in its verse, unless the note says "our reading".
 
-DRAFT until the T lines are signed and the cut is final.
+DRAFT until the cut is final. The T lines were signed at G1 (5 Dec, B39). Spare lines, written but in no cut yet, are left out.
 
 ## Spoken lines
 
@@ -24,27 +24,19 @@ DRAFT until the T lines are signed and the cut is final.
 | L09 | both | Krishna | मैं काल हूँ — लोकों का नाश करने वाला, बढ़ा हुआ। | I am Time — grown mighty, the destroyer of worlds. | 6.33.32 | V | - |
 | L10 | teaser | Dhritarashtra | धर्मक्षेत्रे कुरुक्षेत्रे… किमकुर्वत, संजय? | "Dharmakṣetre kurukṣetre… kim akurvata, Sañjaya?" | 6.23.1 | V | - |
 | L11 | teaser | Dhritarashtra | धर्मक्षेत्र, कुरुक्षेत्र में… उन्होंने क्या किया, संजय? | On the field of dharma, on Kurukshetra… what did they do, Sanjaya? | 6.23.1 | V | - |
-| W01 | spare | Elders walla | धिक्… धिक्… | Shame… shame… | 2.58.38 | V | - |
 | TL01 | trailer | Dhritarashtra | मैं अंधा हूँ, संजय। | I am blind, Sanjaya. | 1.1.98 | T | "ahaṃ tv acakṣuḥ" taken out of a longer sentence |
 | TL02 | trailer | Dhritarashtra | पर मैंने जो-जो सुना — वह सुनो। | But hear all that I heard. | 1.1.101 | T | gist of the king's request; "पर" is our join |
 | TL03 | trailer | Dhritarashtra | जब मैंने सुना कि अर्जुन ने लक्ष्य बेध दिया — | When I heard that Arjuna had pierced the target — | 1.1.102 | T | the bride and the kings are in the picture, not the words |
-| TL04 | spare | Dhritarashtra | जब मैंने सुना कि अर्जुन ने इंद्र की वर्षा रोक दी — | When I heard that Arjuna held back Indra's rain — | 1.1.104 | T | condensed |
 | TL05 | trailer | Dhritarashtra | तभी, संजय… मुझे विजय की आशा न रही। | Then, Sanjaya… I lost all hope of victory. | 1.1.102 (refrain) | V | - |
-| TL06 | spare | Dhritarashtra | जब मैंने सुना कि शकुनि ने द्यूत में युधिष्ठिर का राज्य छीन लिया — | When I heard that Shakuni took Yudhishthira's kingdom at dice — | 1.1.105 | T | condensed |
 | TL07 | trailer | Dhritarashtra | जब मैंने सुना कि एक-वस्त्रा द्रौपदी को सभा में लाया गया — | When I heard that Draupadi, in a single garment, was brought into the hall — | 1.1.106 | T | "weeping", "rajasvalā" (decency) and "as if without husbands" (time) left out |
-| TL08 | spare | Dhritarashtra | जब मैंने सुना — वन को जाते पाण्डवों की तरह-तरह की चेष्टाएँ — | When I heard of the Pandavas' gestures as they went into the forest — | 1.1.107 | T | condensed |
 | TL09 | trailer | Dhritarashtra | तभी, संजय… मुझे विजय की आशा न रही। | Then, Sanjaya… I lost all hope of victory. | 1.1.107 (refrain) | V | - |
 | TL10 | trailer | Dhritarashtra | जब मैंने सुना कि अर्जुन ने शिव को युद्ध में संतुष्ट किया — | When I heard that Arjuna pleased Shiva himself in battle — | 1.1.109 | T | condensed |
 | TL11 | trailer | The Yaksha | पृथ्वी से भारी क्या है? | What is heavier than the earth? | 3.297.40 | T | first of four questions; the answer is withheld on purpose |
 | TL12 | trailer | Dhritarashtra | जब मैंने सुना कि केशव ने — स्वयं को अनेक रूपों में दिखाया — | When I heard that Keshava revealed himself in many forms — | 1.1.119 | T | the plot to seize him left out (time) |
-| TL13 | spare | Dhritarashtra | जब मैंने सुना कि कृष्ण ने अर्जुन को — अपने शरीर में सब लोक दिखाए — | When I heard that Krishna showed Arjuna all the worlds within his own body — | 1.1.124 | T | condensed |
-| TL14 | spare | Dhritarashtra | …भाइयों के उस संग्राम में — जिसका रहस्य देवताओं से भी छिपा था — | …in that war of brothers — whose secret was hidden even from the gods — | 1.1.146 | T | excerpt; Karṇa's death not said (spoiler rule) |
 | TL15 | trailer | Dhritarashtra | हाय… युद्ध में केवल दस बचे। | Alas… only ten survived the war. | 1.1.157-158 | T | "kaṣṭaṃ yuddhe daśa śeṣāḥ"; the 3 + 7 split left out |
 | TL16 | trailer | Sanjaya | काल प्राणियों को पकाता है… काल प्रजाओं का संहार करता है। | Time ripens all beings… Time destroys all peoples. | 1.1.188 | V | - |
 | TL17 | trailer | Dhritarashtra | तभी, संजय… मुझे विजय की आशा न रही। | Then, Sanjaya… I lost all hope of victory. | 1.1.102ff (refrain) | V | - |
-| TL18 | spare | Vaiśampāyana (narrator) | जो यहाँ है, वही अन्यत्र है; जो यहाँ नहीं, वह कहीं नहीं। | What is here is found elsewhere; what is not here is nowhere. | 1.56.33 | V | - |
 | TL19 | trailer | Duryodhana | सुई की नोक जितनी भूमि भी… हम पाण्डवों को नहीं देंगे। | Not even as much land as a needle's point… will we give the Pandavas. | 5.57.18 | T | "as much land as a sharp needle's tip can pierce", condensed |
-| TL20 | spare | Dhritarashtra | संजय… मेरी सारी बात सुनो। और मुझमें दोष मत ढूँढो। | Sanjaya… hear all I have to say. And do not find fault with me. | 1.1.96 | V | - |
 
 ## On-screen cards
 
@@ -58,7 +50,7 @@ DRAFT until the T lines are signed and the cut is final.
 | CARD-5 | भाग १ — जल्द | Part One — Coming soon | - | NR |
 | CARD-A | अठारह अक्षौहिणी। | Eighteen armies. | 1.2.10 | NR |
 | CARD-R | महाभारत · भाग १ · जल्द | MAHABHARATA · Part One · Coming soon | - | NR |
-| DISC | यह महाभारत का एक नाट्य-रूपांतर है, जो महाभारत के समीक्षित संस्करण (Critical Edition) पर आधारित है। इसके दृश्य, संगीत और आवाज़ें AI (कृत्रिम बुद्धि) उपकरणों की सहायता से बनाई गई हैं; कोई भी आवाज़ या चेहरा किसी वास्तविक व्यक्ति का नहीं है। इसका उद्देश्य किसी की धार्मिक भावना को ठेस पहुँचाना नहीं है।  A dramatisation of the Mahābhārata, based on its Critical Edition. Visuals, music and voices were created with the help of AI tools; no voice or face belongs to a real person. No offence to any faith or sentiment is intended. | - | - | NR |
+| DISC | यह महाभारत का एक नाट्य-रूपांतर है, जो महाभारत के समीक्षित संस्करण (Critical Edition) पर आधारित है। इसके दृश्य, संगीत और आवाज़ें AI (कृत्रिम बुद्धि) उपकरणों की सहायता से बनाई गई हैं; कोई भी चेहरा किसी वास्तविक व्यक्ति का नहीं है; कुछ आवाज़ें वॉइस-कलाकारों की लाइसेंस-प्राप्त AI आवाज़ें हैं। इसका उद्देश्य किसी की धार्मिक भावना को ठेस पहुँचाना नहीं है।  A dramatisation of the Mahābhārata, based on its Critical Edition. Visuals, music and voices were created with the help of AI tools; no face belongs to a real person; some voices are licensed AI voices of voice artists. No offence to any faith or sentiment is intended. | - | - | NR |
 | DISC-S | महाभारत (समीक्षित संस्करण) का नाट्य-रूपांतर · AI उपकरणों की सहायता से निर्मित A dramatisation of the Mahābhārata (Critical Edition) · made with AI tools | - | - | NR |
 
 ## Where our pictures differ from the text, and why
@@ -68,4 +60,3 @@ DRAFT until the T lines are signed and the cut is final.
 ## What is ours, and what is not
 - **Not ours:** the story and the verses (Vyāsa's Mahābhārata); the Critical Edition's text (BORI), which we cite and quote only in short lines.
 - **Ours:** the selection and order of scenes, the Hindi and English wording, the screenplay, the shot design, the pictures and video made with AI tools under our direction, the music, the sound and the edit.
-- Pictures, video, music and voices are made with AI tools, and every upload says so.

@@ -1,4 +1,4 @@
-# id: HT1-COST-LEDGER · version: 1.1 · date: 2026-12-05 · status: READY
+# id: HT1-COST-LEDGER · version: 1.2 · date: 2026-12-05 · status: READY
 date,part,pot,item,units,unit,inr,proof,note
 2026-11-30,TRL01,ElevenLabs,old trailer VO (30 takes),1249,characters,,V,04_Production/Audio/ledgers/TRL01_vo_ledger.csv
 2026-11-30,TRL01,ElevenLabs,old trailer SFX (43 sounds),4653,characters,,V,04_Production/Audio/ledgers/TRL01_sfx_ledger.csv
@@ -8,3 +8,9 @@ date,part,pot,item,units,unit,inr,proof,note
 2026-12-05,HT1,ElevenLabs,Shakuni win + laugh demo (4 takes),86,characters,,V,04_Production/Audio/ledgers/S4_brain_el_ledger.csv S4-AUD-LAUGH; B38
 2026-12-05,HT1 + film,Claude,Brain cloud session 30 Nov-5 Dec,1971125,output tokens,,V,tools/token_usage.py: 810 calls; 4.35 M cache-write; 183 M cache-read
 2026-12-05,HT1,Flow,Phase 1 wave 1 images (212),0,credits,,E,image mode costs no credits (CAPACITY_T.md)
+2026-12-05,HT1,ElevenLabs,Dhritarashtra re-audition: Voice Design (3 voices),160,characters,,V,account counter after the run (the call returns no cost); S4-AUD-DHR2; B40
+2026-12-05,HT1,ElevenLabs,Dhritarashtra re-audition: 5 takes + 5 speech-to-text checks,476,characters,,V,04_Production/Audio/ledgers/S4_brain_el_ledger.csv S4-AUD-DHR2 (TTS 450 + STT 26); B40
+2026-12,all,Claude,subscription (2 accounts),2,accounts,4000,E,owner's approx figure 5 Dec (about 2000 a month each); replace with the bill
+2026-12,all,Google AI Pro,subscription W1-W4 (paid yearly),4,accounts,1167,E,owner's approx figure 5 Dec: 3500 a year each x 4 = 14000 a year; replace with the bill
+2026-12,all,ElevenLabs,Creator subscription,1,account,2000,E,owner's approx figure 5 Dec; replace with the bill
+2026-12,all,VPS,subscription,1,server,,E,price not known yet (owner)

@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """review_pack.py: Phase 1 (S3 references) bookkeeping: what to make next, review packs for the owner and the Brain, picks, locks.
-id: HT1-TOOL-REVIEW · version: 1.2 · date: 2026-12-05 · status: READY
+id: HT1-TOOL-REVIEW · version: 1.3 · date: 2026-12-05 · status: READY
 
   python review_pack.py next                      -> the steps whose needs are LOCKED and that are not LOCKED yet (by batch)
+  python review_pack.py next --tier TEASER        -> the same, only the rows the teaser needs (v1.3; tiers TEASER, DAY0, TRAILER)
   python review_pack.py pack B01                  -> <media>/review/B01/: one 2x2 grid JPG per step (A top-left, B top-right,
                                                      C bottom-left, D bottom-right; the owner's pick framed in gold), the pick at
                                                      full size, a lineup of the picks (faces), REVIEW_B01.md. Send this folder to the Brain.
@@ -106,6 +107,8 @@ class Phase1:
         for r in self.rows:
             k = key(r['asset'], r['view'])
             if st.get(k, {}).get('status') == 'LOCKED' or (r['tier'] == 'ALT' and not a.alt):
+                continue
+            if getattr(a, 'tier', None) and r['tier'] not in a.tier.upper().split(','):
                 continue
             if not all(self.locked(n, st) for n in r['needs'].split(',') if n and n != '-'):
                 continue
@@ -316,6 +319,7 @@ def main():
     ap.add_argument('--media', default=None, help='media folder (default: <kit>/../media)')
     sub = ap.add_subparsers(dest='cmd', required=True)
     p = sub.add_parser('next'); p.add_argument('--alt', action='store_true', help='include ALT rows (only when the owner says)')
+    p.add_argument('--tier', default=None, help='only these tiers, e.g. TEASER or TEASER,DAY0')
     p = sub.add_parser('pack'); p.add_argument('batch')
     p = sub.add_parser('pick'); p.add_argument('batch'); p.add_argument('items', nargs='+')
     p = sub.add_parser('apply'); p.add_argument('batch'); p.add_argument('verdict')

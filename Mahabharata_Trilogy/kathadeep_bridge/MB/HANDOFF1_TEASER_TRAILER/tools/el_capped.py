@@ -1,20 +1,22 @@
 #!/usr/bin/env python3
 """el_capped.py: the only way agents call ElevenLabs (owner decision U7): a per-task cap, an account reserve and a ledger.
-id: HT1-TOOL-EL · version: 1.0 · date: 2026-12-05 · status: READY
+id: HT1-TOOL-EL · version: 1.1 · date: 2026-12-05 · status: READY
 
 The key is read from ELEVENLABS_API_KEY, or from the file named by ELEVENLABS_KEY_FILE (or --key-file). It is never printed,
-logged or written anywhere. Voice ids come only from the local cast file (voice_ids.local.csv, never committed or zipped);
-the ledger records the voice NAME, never the id.
+logged or written anywhere. A voice is found by its NAME: the speaker's row in the local cast file (voice_ids.local.csv, never
+committed or zipped) if there is one, else its LOCKED row in the kit's voices.csv (v1.1). The id is looked up at run time and
+kept in memory only; no file needs an id. The ledger records the voice NAME, never the id.
 
   python el_capped.py quota
   python el_capped.py tts L09 --task S8-L09 --cap 600 --takes 3        -> <media>/voice/takes/L09_t1.mp3 ...
+  python el_capped.py tts L02 --task S6-TEMP --cap 900 --temp          -> <media>/voice_temp/L02.mp3 (animatic only; ON lines too)
   python el_capped.py sts TT-HALL-06 --task S8-HALL06 --cap 2500        -> <media>/voice/TT-HALL-06.wav (STS of the chosen take)
   python el_capped.py stt <media>/voice/TT-HALL-06.wav --task QC-HALL06 -> <media>/stt/TT-HALL-06.json (word timings)
   python el_capped.py sfx SFX_DICE --task S9-SFX --cap 400 --takes 2    -> <media>/sfx/takes/SFX_DICE_t1.mp3 ...
   python el_capped.py isolate <file> --task S8-ISO --cap 500            -> <file>_iso.wav (echo or noise in a take)
 Exit codes: 0 ok, 3 refused by the cap or the reserve (nothing was sent), 2 API or input error.
 """
-import argparse, csv, datetime, hashlib, io, json, os, re, subprocess, sys, time, urllib.error, urllib.request
+import argparse, csv, datetime, hashlib, io, json, os, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
 API = 'https://api.elevenlabs.io'
@@ -137,12 +139,33 @@ class EL:
     # ---------- cast
     def voice(self, speaker):
         cast = Path(self.a.cast or os.environ.get('EL_CAST') or (self.media / 'voice_ids.local.csv'))
-        if not cast.exists():
-            raise SystemExit('Cast file %s not found (columns: speaker,voice_name,voice_id,model,stability,similarity,style,speed).' % cast.name)
-        for r in read_csv(cast):
-            if r['speaker'] == speaker:
-                return r
-        raise SystemExit('Speaker %s is not in the cast file: the owner has not locked this voice yet (S4).' % speaker)
+        row = next((r for r in read_csv(cast) if r['speaker'] == speaker), None) if cast.exists() else None
+        if row is None:   # v1.1: the LOCKED row of voices.csv, found by name
+            k = next((r for r in read_csv(self.kit / 'voices.csv') if r['id'] == speaker), None)
+            if not k or k['status'] != 'LOCKED':
+                raise SystemExit('Speaker %s has no LOCKED voice yet (S4): the owner picks by ear first.' % speaker)
+            row = dict(speaker=speaker, voice_name=k['candidates'].strip(), voice_id='', model='')
+            row.update({m.group(1): m.group(2) for m in re.finditer(r'(stability|similarity|style|speed)\s+([\d.]+)', k['settings'])})
+        if not row.get('voice_id'):
+            row = dict(row, voice_id=self.voice_id(row['voice_name']))   # memory only: never written, logged or printed
+        return row
+
+    def voice_id(self, name):
+        norm = lambda s: re.sub(r'\s+', ' ', re.sub('[\u2013\u2014]', '-', s)).strip().casefold()
+        if not hasattr(self, '_ids'):
+            self._ids, tok = {}, ''
+            while True:
+                d, _ = self.req('GET', '/v2/voices?page_size=100' + ('&next_page_token=' + urllib.parse.quote(tok) if tok else ''))
+                j = json.loads(d)
+                for v in j.get('voices', []):
+                    self._ids.setdefault(norm(v.get('name', '')), []).append(v['voice_id'])
+                tok = j.get('next_page_token') or ''
+                if not j.get('has_more') or not tok:
+                    break
+        hits = self._ids.get(norm(name), [])
+        if len(hits) != 1:
+            raise SystemExit('Voice "%s": %d matches in the account, need exactly 1. Add it from the Voice Library, or fix the name in voices.csv.' % (name, len(hits)))
+        return hits[0]
 
     @staticmethod
     def settings(v):
@@ -156,18 +179,20 @@ class EL:
     def tts(self, line_id):
         lines = {r['id']: r for r in read_csv(self.kit / 'lines.csv')}
         x = lines.get(line_id) or sys.exit('Unknown line %s' % line_id)
-        if x['kind'] not in ('OFF', 'WALLA'):
-            raise SystemExit('%s is an ON line: use sts on the chosen take instead.' % line_id)
-        text = x['tts_text']
+        temp = getattr(self.a, 'temp', False)
+        if x['kind'] not in ('OFF', 'WALLA') and not temp:
+            raise SystemExit('%s is an ON line: use sts on the chosen take instead (or --temp for an animatic voice).' % line_id)
+        text = x['text_hi'] if x['kind'] == 'ON' else x['tts_text']
         v = self.voice(x['speaker'])
         model = v.get('model') or 'eleven_multilingual_v2'
-        for k in range(1, self.a.takes + 1):
+        for k in range(1, (1 if temp else self.a.takes) + 1):
             before = self.guard(len(text))
             body = dict(text=text, model_id=model, voice_settings=self.settings(v))
             data, h = self.req('POST', '/v1/text-to-speech/%s?output_format=mp3_44100_192' % v['voice_id'], body)
-            out = self.media / 'voice' / 'takes' / ('%s_t%d.mp3' % (line_id, k))
+            # --temp: one take for the animatic only; build_edit reads voice_temp\ in animatic mode and never in draft or final
+            out = self.media / 'voice_temp' / ('%s.mp3' % line_id) if temp else self.media / 'voice' / 'takes' / ('%s_t%d.mp3' % (line_id, k))
             sha = self.save(out, data)
-            self.log(task=self.a.task, cmd='tts', asset=line_id, model=model, voice_name=v['voice_name'], est=len(text),
+            self.log(task=self.a.task, cmd='tts-temp' if temp else 'tts', asset=line_id, model=model, voice_name=v['voice_name'], est=len(text),
                      cost=self.actual(h, before), out=str(out.relative_to(self.media)), sha256=sha, request_id=h.get('request-id', ''), status='ok')
             print('ok', out.name)
 
@@ -252,6 +277,7 @@ def main():
     ap.add_argument('--cap', type=int, default=1000, help='credits this task may spend in total (default 1000)')
     ap.add_argument('--reserve', type=int, default=20000, help='never let the account drop below this many characters')
     ap.add_argument('--takes', type=int, default=1)
+    ap.add_argument('--temp', action='store_true', help='tts: one take into <media>/voice_temp/<line>.mp3, ON lines too (animatic only)')
     ap.add_argument('--src', default=None, help='sts: the chosen take (default <media>/clips/<shot>.mp4)')
     ap.add_argument('--stt-model', default='scribe_v2')
     ap.add_argument('--kit', default=str(here.parent))

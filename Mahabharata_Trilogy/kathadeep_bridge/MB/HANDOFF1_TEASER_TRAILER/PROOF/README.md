@@ -1,5 +1,5 @@
 # PROOF: proof of every fact, and a record of every step
-id: HT1-PROOF · version: 1.0 · date: 2026-12-05 · status: READY
+id: HT1-PROOF · version: 1.1 · date: 2026-12-05 · status: READY
 
 The owner's order (5 Dec, night; B35): keep proof of everything from the start. After the film, a proof video and a public facts file will show the audience how close we are to the Mahābhārata, and that this telling is our own. The full rights pack is `Mahabharata_Trilogy/04_Production/Legal/` (`RIGHTS_AND_PROVENANCE.md`, `DISCLAIMERS.md`). This page is the part the laptop needs.
 
@@ -29,6 +29,6 @@ Never delete. Move unwanted files to `rejected\`.
 
 ## At release, not before
 - **Copyright notice** for our version: the script, the edit, the music, and the pictures as selected and arranged. Show the rights pack to a media lawyer once.
-- **Disclaimer cards** (`DISCLAIMERS.md`). One fix before use: some voices come from the ElevenLabs Voice Library, which are licensed AI voices of real voice actors. So the line "no voice belongs to a real person" must change.
+- **Disclaimer cards** (`DISCLAIMERS.md`). Fixed on 5 Dec (B43): some voices come from the ElevenLabs Voice Library, which are licensed AI voices of real voice artists, so the cards now say that no face is of a real person and that some voices are licensed AI voices of voice artists.
 - **YouTube:** answer "yes" to the altered or synthetic content question at upload. Realistic AI video must be disclosed.
 - **The proof film:** scene → CE verse on screen → our line → the source page.

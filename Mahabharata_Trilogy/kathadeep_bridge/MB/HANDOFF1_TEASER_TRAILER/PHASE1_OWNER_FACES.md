@@ -30,7 +30,7 @@ The owner's order (5 Dec, night; B27): some characters keep the faces the owner 
 
 ## DIRECTOR: once
 1. Save the photos in `media\owner_refs\` under the "saved as" names. They never go into the repo, and are never edited, cropped or upscaled.
-2. Run `git restore .`, then `git pull --ff-only`. `tools\review_pack.py` must show version 1.2.
+2. Run `git restore .`, then `git pull --ff-only`. `tools\review_pack.py` must show version 1.2 or later.
 3. Apply the five ready files:
    - `python tools\review_pack.py apply B01 PHASE1_VERDICTS\OF_B01.txt`
    - `python tools\review_pack.py apply B02 PHASE1_VERDICTS\OF_B02.txt`

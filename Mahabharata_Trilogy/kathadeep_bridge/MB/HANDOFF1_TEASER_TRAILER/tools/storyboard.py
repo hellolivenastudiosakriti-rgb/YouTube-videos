@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """storyboard.py: one phone page per gate (S5 frames, S7 clips) from the kit's shots.csv files.
-id: HT1-TOOL-SB · version: 1.0 · date: 2026-12-05 · status: READY
+id: HT1-TOOL-SB · version: 1.1 · date: 2026-12-05 · status: READY
 
   python storyboard.py --seq SEQ_HALL                     -> <media>/pages/SEQ_HALL.html (frames, lines, status)
   python storyboard.py --seq all --embed                  -> one self-contained page (thumbnails inlined) to publish
   python storyboard.py --assets char --embed              -> portrait/sheet approval page (S3); also sheet, place, object, all
+  python storyboard.py --cut TEASER --embed               -> the cut in edit order: time, frame, line, card, music (S5-S6 gate)
 Status comes from <media>/status.csv (shot,status,note; status = TODO / FRAME OK / CLIP OK / REDO / LOCKED) and the
 latest qc_log.csv row per shot. The owner answers with shot ids ("TT-HALL-06 redo: eyes"). Needs ffmpeg for --embed.
 """
@@ -70,6 +71,74 @@ def assets_page(a, kit, media):
     print('wrote %s (%d assets, %.0f KB)' % (out, len(cards), out.stat().st_size / 1024))
 
 
+def tc(s):
+    m, _, x = (s or '').partition(':')
+    try:
+        return int(m) * 60 + float(x)
+    except ValueError:
+        return 0.0
+
+
+def cut_page(a, kit, media):
+    plan = read_csv(kit / ('EDIT_%s' % a.cut) / 'edit_plan.csv')
+    shots = {}
+    for p in kit.glob('SEQ_*/shots.csv'):
+        shots.update({r['shot']: r for r in read_csv(p)})
+    lines = {r['id']: r for r in read_csv(kit / 'lines.csv')}
+    status = {r['shot']: r for r in read_csv(media / 'status.csv')} if (media / 'status.csv').exists() else {}
+    cards, made, total = [], 0, 0.0
+    for r in plan:
+        total = max(total, tc(r['end']))
+        head = '<b>%s</b> %s–%s · %s s · %s' % (html.escape(r['order']), html.escape(r['start']), html.escape(r['end']), html.escape(r['dur']), html.escape(r['item']))
+        extra = ' · join: %s' % html.escape(r['transition']) if r['transition'] not in ('', '-', 'cut') else ''
+        extra += ' · speed %s' % html.escape(r['speed']) if r['speed'] not in ('', '-', '1.0') else ''
+        if r['kind'] == 'shot':
+            s = shots.get(r['src'], {})
+            fr = None
+            for stem in (s.get('frame_id'), r['src']):
+                for ext in ('.png', '.jpg', '.jpeg', '.webp'):
+                    p = media / 'frames' / ('%s%s' % (stem, ext))
+                    if stem and p.exists():
+                        fr = p; break
+                if fr:
+                    break
+            made += bool(fr)
+            img = thumb(fr, a.embed)
+            pic = '<img src="%s" loading="lazy">' % img if img else '<div class="nf">%s · frame not made yet</div>' % html.escape(r['src'])
+            st = status.get(r['src'], {}).get('status', 'TODO')
+            head += ' · %s <span class="st" style="background:%s">%s</span>' % (html.escape(r['src']), {'FRAME OK': '#1565c0', 'CLIP OK': '#2e7d32', 'LOCKED': '#2e7d32', 'REDO': '#c62828'}.get(st, '#616161'), html.escape(st))
+        elif r['kind'] == 'card':
+            pic = '<div class="card">%s</div>' % html.escape(r['card_text'])
+        else:
+            pic = '<div class="nf" style="background:#000">black</div>'
+        said = []
+        for x in (r['lines'] or '').split(';'):
+            lid, _, at = x.strip().partition('@')
+            ln = lines.get(lid)
+            if ln:
+                said.append('<p class="ln">%s <span class="m">%s · %s · %s · CE %s</span></p>' % (html.escape(ln['text_hi']), html.escape(ln['speaker']), html.escape(ln['kind']), html.escape(at), html.escape(ln['source'])))
+        if r['kind'] == 'shot' and r.get('over') not in (None, '', '-'):
+            said.append('<p class="m">card over the picture: %s</p>' % html.escape(r['over']))
+        cue = 'music: %s · sound: %s%s' % (html.escape(r['music'] or '-'), html.escape(r['fx'] or '-'), extra)
+        cards.append('<section><div class="img">%s</div><div class="b"><div class="h">%s</div>%s<p class="m">%s</p><p class="d">%s</p></div></section>' % (
+            pic, head, ''.join(said), cue, html.escape(r['note'] or '')))
+    n = sum(1 for r in plan if r['kind'] == 'shot')
+    title = 'Storyboard %s' % a.cut
+    page = ('<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>%s</title>'
+            '<style>body{margin:0;background:#111;color:#eee;font:15px/1.45 "Noto Sans","Nirmala UI",sans-serif}h1{font-size:18px;padding:12px 16px 4px;margin:0}'
+            '.sub{padding:0 16px;color:#9a9a9a;font-size:13px}section{margin:10px 12px 18px;background:#1c1c1c;border-radius:10px;overflow:hidden}'
+            '.img img{width:100%%;display:block}.nf{padding:40px 12px;text-align:center;color:#888;background:#222}'
+            '.card{padding:34px 16px;text-align:center;background:#0d0b08;color:#f3d28a;font-size:20px}.b{padding:10px 12px}'
+            '.h{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.st{padding:1px 8px;border-radius:9px;font-size:12px;color:#fff}'
+            '.m{color:#9a9a9a;font-size:12.5px;margin:4px 0}.ln{font-size:18px;color:#f3d28a;margin:8px 0}.d{color:#cfcfcf;margin:6px 0}</style></head>'
+            '<body><h1>%s · %d:%04.1f</h1><p class="sub">%d rows · %d shots, %d with a frame · answer by row or shot id ("TT-HALL-06 redo: eyes")</p>%s</body></html>') % (
+        html.escape(title), html.escape(title), int(total // 60), total % 60, len(plan), n, made, ''.join(cards))
+    out = Path(a.out) if a.out else media / 'pages' / ('STORYBOARD_%s.html' % a.cut)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(page, encoding='utf-8')
+    print('wrote %s (%d rows, %d of %d frames, %.0f KB)' % (out, len(plan), made, n, out.stat().st_size / 1024))
+
+
 def main():
     here = Path(__file__).resolve().parent
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -79,10 +148,13 @@ def main():
     ap.add_argument('--embed', action='store_true')
     ap.add_argument('--out', default=None)
     ap.add_argument('--assets', default=None, help='asset approval page: char, sheet, place, object, weapon, vehicle, animal, crowd or all')
+    ap.add_argument('--cut', default=None, choices=['TEASER', 'TRAILER'], help='the cut in edit order (storyboard gate)')
     a = ap.parse_args()
     kit = Path(a.kit); media = Path(a.media or kit.resolve().parent / 'media')
     if a.assets:
         return assets_page(a, kit, media)
+    if a.cut:
+        return cut_page(a, kit, media)
     seqs = sorted(kit.glob('SEQ_*')) if a.seq == 'all' else [kit / a.seq]
     lines = {r['id']: r for r in read_csv(kit / 'lines.csv')}
     status = {r['shot']: r for r in read_csv(media / 'status.csv')} if (media / 'status.csv').exists() else {}

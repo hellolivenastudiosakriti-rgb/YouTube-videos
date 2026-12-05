@@ -1,5 +1,5 @@
 # BRAIN · LESSONS
-id: HT1-BRAIN-LESSONS · version: 1.0 · date: 2026-12-05 · status: READY
+id: HT1-BRAIN-LESSONS · version: 1.1 · date: 2026-12-05 · status: READY
 
 One line per lesson: what went wrong → the rule. Any agent proposes; the DIRECTOR appends.
 
@@ -37,3 +37,6 @@ One line per lesson: what went wrong → the rule. Any agent proposes; the DIREC
 | B09 | a word search for a move matched "archer" as "arc" → edit the camera sentence as a whole, never by keyword |
 | B10 | a test build left files in `tools\` → builds go to `media\builds\` only |
 | B11 | loudnorm read -14.0 but the R128 meter read -13.2 on a 6 s cut → build_edit trims the gain to the R128 meter (the one QC and platforms use) |
+| B12 | the kit assumed 10,000 Flow credits a month; the plan gives 1,000 per AI Pro account → read the plan's terms before any capacity sum, and tag the figure [V plan terms] or [E] |
+| B13 | Voice Design answers without a cost, and the account counter lags → read the counter a few minutes after the run and log the difference as that call's cost |
+| B14 | a library voice's name changed ("Gentle" became "Soothing") → find voices by their current account name and need exactly one match before any spend |

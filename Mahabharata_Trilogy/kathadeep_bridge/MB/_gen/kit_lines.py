@@ -87,10 +87,10 @@ card('CARD-5', 'भाग १ — जल्द', '-', 'NR', 'Under it, small: "�
 card('CARD-A', 'अठारह अक्षौहिणी।', '1.2.10', 'NR')
 card('CARD-R', 'महाभारत · भाग १ · जल्द', '-', 'NR', 'Trailer release card; add the date when fixed.')
 DISC_HI = ('यह महाभारत का एक नाट्य-रूपांतर है, जो महाभारत के समीक्षित संस्करण (Critical Edition) पर आधारित है।\n'
-           'इसके दृश्य, संगीत और आवाज़ें AI (कृत्रिम बुद्धि) उपकरणों की सहायता से बनाई गई हैं; कोई भी आवाज़ या चेहरा किसी वास्तविक व्यक्ति का नहीं है।\n'
+           'इसके दृश्य, संगीत और आवाज़ें AI (कृत्रिम बुद्धि) उपकरणों की सहायता से बनाई गई हैं; कोई भी चेहरा किसी वास्तविक व्यक्ति का नहीं है; कुछ आवाज़ें वॉइस-कलाकारों की लाइसेंस-प्राप्त AI आवाज़ें हैं।\n'
            'इसका उद्देश्य किसी की धार्मिक भावना को ठेस पहुँचाना नहीं है।')
 DISC_EN = ('A dramatisation of the Mahābhārata, based on its Critical Edition.\n'
-           'Visuals, music and voices were created with the help of AI tools; no voice or face belongs to a real person.\n'
+           'Visuals, music and voices were created with the help of AI tools; no face belongs to a real person; some voices are licensed AI voices of voice artists.\n'
            'No offence to any faith or sentiment is intended.')
 card('DISC', DISC_HI + '\n\n' + DISC_EN, '-', 'NR',
      '5 s after the last frame of the teaser, trailer and the 60/45 s cuts. Verbatim from 04_Production/Legal/DISCLAIMERS.md §1. '

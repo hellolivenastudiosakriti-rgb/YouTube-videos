@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """make_facts.py: the public facts file of the teaser and the trailer, from lines.csv, cards.csv and voices.csv.
-id: HT1-TOOL-FACTS · version: 1.0 · date: 2026-12-05 · status: READY
+id: HT1-TOOL-FACTS · version: 1.1 · date: 2026-12-05 · status: READY
 
   python tools/make_facts.py            -> PROOF/HT1_FACTS.md
 
@@ -38,15 +38,17 @@ def main():
         if m:
             notes[m.group(1)] = m.group(2)
     out = ['# HT1 facts: every word of the teaser and the trailer, with its source',
-           'id: HT1-FACTS · version: 0.1 · date: 2026-12-05 · status: DRAFT', '',
+           'id: HT1-FACTS · version: 0.2 · date: 2026-12-05 · status: DRAFT', '',
            'Source: the Mahābhārata, Critical Edition (Bhandarkar Oriental Research Institute, Pune). 2.60.7 means parvan 2 (Sabhā), '
            'chapter 60, verse 7 of the BORI e-text, open to anyone. "in": teaser, trailer or both. The Hindi and English are our own translation.', '',
            '**Fidelity:** `V` the Hindi gives the verse\'s meaning line by line. `T` trimmed or condensed, meaning kept; the note says what was '
            'left out. `NR` our own words (cards, joins), never shown as a quotation. A smile or laugh in a note is in its verse, '
            'unless the note says "our reading".', '',
-           'DRAFT until the T lines are signed and the cut is final.', '',
+           'DRAFT until the cut is final. The T lines were signed at G1 (5 Dec, B39). Spare lines, written but in no cut yet, are left out.', '',
            '## Spoken lines', '', '| id | in | who | Hindi | English | CE | fidelity | note |', '|---|---|---|---|---|---|---|---|']
     for r in rows('lines.csv'):
+        if where(r['used_in']) == 'spare':   # B39: only the words of a cut
+            continue
         note = notes.get(r['id'], '') if r['flag'] == 'T' else ''
         m = re.search(r'then (.+?) \((\d+\.\d+\.\d+)[^:)]*(?::\s*([^)]+))?\)', r['delivery'])   # a wordless beat (B38)
         if m:
@@ -66,7 +68,7 @@ def main():
             '- **Not ours:** the story and the verses (Vyāsa\'s Mahābhārata); the Critical Edition\'s text (BORI), which we cite and quote only in short lines.',
             '- **Ours:** the selection and order of scenes, the Hindi and English wording, the screenplay, the shot design, the pictures and video made '
             'with AI tools under our direction, the music, the sound and the edit.',
-            '- Pictures, video, music and voices are made with AI tools, and every upload says so.', '']
+            '']
     dst = KIT / 'PROOF' / 'HT1_FACTS.md'
     dst.parent.mkdir(exist_ok=True)
     dst.write_text('\n'.join(out), encoding='utf-8')
