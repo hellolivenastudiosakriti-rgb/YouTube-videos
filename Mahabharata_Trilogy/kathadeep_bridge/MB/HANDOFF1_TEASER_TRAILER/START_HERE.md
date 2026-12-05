@@ -16,7 +16,8 @@ For the DIRECTOR (Claude Code on the owner's laptop). Everything needed to make 
 - **Day-0 gains K5-K10** (44 s on Flow) before any of those shots is made (`DAY0_TESTS.md`).
 - **Music is our own AI music:** Flow Music first; ElevenLabs Music by hand is the option; never another creator's track (`SOUND_BIBLE.md` §7).
 - After `git pull`, run `python tools\check_kit.py` (v1.1): it must say READY.
-- **Memory:** append the lines B20-B26 of `BRAIN_SEED\DECISIONS.md` and the top line of `BRAIN_SEED\CHANGELOG.md` to your `<MB>\BRAIN\` copies; never overwrite your own lines.
+- **Memory:** append the lines B20-B29 of `BRAIN_SEED\DECISIONS.md` and the top two lines of `BRAIN_SEED\CHANGELOG.md` to your `<MB>\BRAIN\` copies; never overwrite your own lines.
+- **Owner faces (5 Dec, night):** follow `PHASE1_OWNER_FACES.md` once, before the next pick.
 
 ## What is in the kit
 | Need | File |

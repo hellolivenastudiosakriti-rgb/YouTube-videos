@@ -1,5 +1,5 @@
 # tools: scripts of Handoff 1
-id: HT1-TOOLS · version: 1.2 · date: 2026-12-05 · status: READY
+id: HT1-TOOLS · version: 1.3 · date: 2026-12-05 · status: READY
 
 Python 3.9+ standard library only. ffmpeg and ffprobe on PATH. Chrome or Edge for Devanagari typesetting. Paths default to the kit folder (parent of `tools\`) and the media folder next to it (`..\media`); override with `--kit` and `--media`.
 
@@ -10,7 +10,7 @@ Python 3.9+ standard library only. ffmpeg and ffprobe on PATH. Chrome or Edge fo
 | `qc_clip.py` | resolution, duration, black, freeze, hidden cuts, loudness, words, contact sheet; builds too | QC_INSPECTOR | no |
 | `storyboard.py` | phone page per unit: frame, line, camera and light design, status, QC; `--assets` approval page for portraits, sheets and plates | DIRECTOR (publishes), any agent (writes) | no |
 | `seam_check.py` | every cut: last frame out next to first frame in, brightness, warmth and saturation jumps inside a scene, suggested trims (`<media>/grade_trims.csv`) | QC_INSPECTOR, EDITORIAL_POST | no |
-| `review_pack.py` | Phase 1 bookkeeping: next steps by dependency, 2×2 review grids with the owner's pick framed, lineup, `REVIEW_<batch>.md`, picks, the Brain's LOCK/REDO verdicts applied | DIRECTOR | no |
+| `review_pack.py` | Phase 1 bookkeeping: next steps by dependency, 2×2 review grids with the owner's pick framed, lineup, `REVIEW_<batch>.md`, picks, the Brain's LOCK/REDO verdicts applied; v1.2: `+attach` in a REDO line names what to attach in that round | DIRECTOR | no |
 | `el_capped.py` | the only ElevenLabs door for agents: TTS, STS, STT, sound, isolation, quota; cap per task, account reserve, ledger | SOUND, QC_INSPECTOR | yes, capped |
 
 ## Proven here on 5 Dec [V]
@@ -19,7 +19,7 @@ Python 3.9+ standard library only. ffmpeg and ffprobe on PATH. Chrome or Edge fo
 - `qc_clip.py`: flags a 720p clip, a missing word ("किसे" heard as "किसको"), passes the built teaser.
 - `el_capped.py quota`: read the account (no spend).
 - `seam_check.py TEASER --selftest --write-trims`: 17 seams, pairs and page written; an approved trim builds cleanly; `build_edit.py --mode final` applies the scene grade and the film finish.
-- `review_pack.py`: next → pack → pick → apply → status on synthetic takes (grid, gold frame on the pick, lineup, LOCK copies, REDO prompt files, bad lines refused).
+- `review_pack.py`: next → pack → pick → apply → status on synthetic takes (grid, gold frame on the pick, lineup, LOCK copies, REDO prompt files, bad lines refused); v1.2 `+attach` on synthetic takes (`next` and `pack` show it; rows wait for their needs).
 - Craft v2 (5 Dec, night): `build_edit.py --selftest` on TEASER v2 (95.00 s incl. the disclaimer, -14.0 LUFS, `--rotate` 1080×1920), TRAILER v2 (174.29 s incl. the disclaimer, -14.0 LUFS, `--rotate` 1080×1920), the reels TZ_RK and TR_RW (9:16); 0 warnings; the flash, whip, wipe and ramp frames checked on frame strips. `check_kit.py` v1.1: READY, and it catches injected errors (a dip join, speed 0.5, speed on a dialogue row, a twin in a 16:9 cut, slow motion in a dialogue shot, a continued take without its source).
 Not tested here: real Flow/Vids clips, real STS/STT/TTS calls (they spend), Windows paths (written for both).
 

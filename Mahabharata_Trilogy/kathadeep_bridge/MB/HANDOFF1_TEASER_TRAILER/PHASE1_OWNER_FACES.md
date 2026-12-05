@@ -1,0 +1,53 @@
+# PHASE1_OWNER_FACES: the owner's own faces for ten looks
+id: HT1-PHASE1-OWNER-FACES · version: 1.0 · date: 2026-12-05 · status: READY
+
+The owner's order (5 Dec, night; B27): some characters keep the faces the owner made earlier on the laptop. Their reference pictures are made again with the kit's realistic prompts, with the owner's photo attached as the face reference. The rest of Phase 1 does not change.
+
+## What comes from where
+- **From the owner's photo:** the face, skin tone, build, hair and beard, and the signature things it shows: Bhīma's red band, Śakuni's turban, Karṇa's golden scale armour and sun mark, Bhīṣma's war dress.
+- **From the kit's prompt:** the reference format (waist-up, plain grey background, even light), photo-real skin and cloth, the age of each look, and the CE must-haves.
+- **Kit choices kept over the photo.** The owner may switch any of them; the Brain then writes a new verdict line.
+  - DRP_C keeps one plain unbleached cotton garment over both shoulders and no ornaments (CE 2.60: a single garment). The photo's maroon saree is not used.
+  - DRP_B keeps the heavy braid with jasmine (the empress, before the dice). Her hair is loose only from the dice hall on.
+  - KRN_C is aged to about 45, because Karṇa is older than Yudhiṣṭhira (36). The photo looks about 28.
+  - BHS_C (court) is bareheaded with a white topknot and no armour. The photo shows his war look (BHS_D).
+- **Canon flag C3** (`CANON_POLICY.md` §5): the CE calls Arjuna śyāma (dark), and the owner's photo is lighter. The kit's Yudhiṣṭhira is golden-fair, and the owner's photo is darker. The owner's faces win.
+
+## The photos
+| # | owner's file | saved as | used for | status |
+|---|---|---|---|---|
+| 1 | 223920 | `BHM_D.png` | Bhīma | ready |
+| 2 | 223919 | `YUD_D.png` | Yudhiṣṭhira (also the face of YUD_E) | ready |
+| 3 | 223914 | `DRP_B.png` | Draupadī as empress; also a second view of her face for DRP_C | ready |
+| 4 | 223913 | `KRN_C.png` | Karṇa (also the face of KRN_E) | ready |
+| 5 | 223912 | `ARJ_D.png` | Arjuna: the face of every Arjuna look | ready |
+| 6 | 223911 | `DRO_C.png` | Droṇa [E: the Brain's guess] | HOLD until the owner confirms |
+| 7 | 223910 | `SHK_B.png` | Śakuni | ready |
+| 8 | 223921 | `DRP_C.png` | Draupadī in the dice hall: the face of every Draupadī look | ready |
+| 9 | 223923 | `BHS_D.png` | Bhīṣma: the face for BHS_C and the look for BHS_D | ready |
+| 10 | 223924 | `ARJ_H.png` | Arjuna at war: the look only; the face stays ARJ_D [E: the Brain's guess] | HOLD until the owner confirms |
+
+## DIRECTOR: once
+1. Save the photos in `media\owner_refs\` under the "saved as" names. They never go into the repo, and are never edited, cropped or upscaled.
+2. Run `git restore .`, then `git pull --ff-only`. `tools\review_pack.py` must show version 1.2.
+3. Apply the four ready files:
+   - `python tools\review_pack.py apply B01 PHASE1_VERDICTS\OF_B01.txt`
+   - `python tools\review_pack.py apply B02 PHASE1_VERDICTS\OF_B02.txt`
+   - `python tools\review_pack.py apply B10 PHASE1_VERDICTS\OF_B10.txt`
+   - `python tools\review_pack.py apply B12 PHASE1_VERDICTS\OF_B12.txt`
+   Apply `OF_B01_DRO_C.txt` and `OF_B09_ARJ_H.txt` only after the owner confirms photos 6 and 10.
+4. Run `python tools\review_pack.py next`. The owner-face rows of B01 and B02 show a new round with "Brain file" and "attach: Brain: owner_refs\...".
+5. Make them the usual way:
+   - use the prompt file's text exactly;
+   - attach the listed images in the listed order;
+   - generate 4 variants;
+   - save them as that round.
+6. Round 1 of these rows needs no pick, because the new round replaces it. Every other row of wave 1 goes on as before.
+7. BHS_D, DRP_B and ARJ_H appear by themselves once BHS_C, DRP_C and ARJ_D are LOCKED. Each attaches the locked portrait first and the owner's photo second.
+8. Full-length views, sheets and the other variants attach the LOCKED portraits as before, so the owner's faces carry through.
+
+## What the Brain checks
+- The face matches the owner's photo.
+- The age and the CE must-haves are right.
+- There is no star mark, text or watermark.
+- The two Draupadī photos give one face, and every Arjuna look keeps the ARJ_D face.

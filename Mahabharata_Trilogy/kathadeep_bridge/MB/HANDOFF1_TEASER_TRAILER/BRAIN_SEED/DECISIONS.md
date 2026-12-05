@@ -1,5 +1,5 @@
 # BRAIN · DECISIONS
-id: HT1-BRAIN-DECISIONS · version: 1.1 · date: 2026-12-05 · status: READY
+id: HT1-BRAIN-DECISIONS · version: 1.2 · date: 2026-12-05 · status: READY
 
 Append-only; the DIRECTOR writes. One line each: date · id · decision · reason. Never edit an old line; a change is a new line that names the one it replaces.
 
@@ -34,3 +34,6 @@ Append-only; the DIRECTOR writes. One line each: date · id · decision · reaso
 | 2026-12-05 | B24 | Instagram: teaser and trailer turned 90° full screen (`--rotate`), plus reels TZ_RQ 30 s, TZ_RK 25 s, TR_RW 20 s from 8 native 9:16 twins (2 takes each, about 120 Vids s, made only after the 16:9 shot is approved) | owner, 5 Dec night |
 | 2026-12-05 | B25 | Music is our own AI music: Flow Music first, ElevenLabs Music by hand as the option; instrumental; never another creator's track; the reference reels teach craft only | owner, 5 Dec night: "music hmara khud ka AI generated hoga" |
 | 2026-12-05 | B26 | Phase 1 batches are pinned: a re-run of `make_phase1.py` keeps every step and batch; new rows go to new batches (`--fresh` renumbers) | the DIRECTOR is in the middle of wave 1 |
+| 2026-12-05 | B27 | Owner faces: ten looks take the face from the owner's earlier photos (`media\owner_refs\`), made again with the kit's prompts as REDO rounds (`PHASE1_OWNER_FACES.md`, `PHASE1_VERDICTS\OF_*.txt`); kit costume kept for DRP_C, DRP_B braid, KRN_C age 45, BHS_C at court. Replaces "the MB2 image is a candidate only; the CE design wins" for these looks; canon flag C3 | owner, 5 Dec night |
+| 2026-12-05 | B28 | The laptop and the Brain run on different accounts: status and review folders come by hand through the owner; verdicts and Brain prompt files go to the laptop by git only (`PHASE1_VERDICTS\`); `review_pack.py` v1.2 adds `+attach` | the DIRECTOR's three routes; the owner's go |
+| 2026-12-05 | B29 | S4 teaser audition: 7 characters × 3 voices already in the account, chosen by name; 21 takes, multilingual v2, one setting, 585 characters; ids looked up at run time and never written; candidates in `S4_AUDITION_TEASER.csv` | owner: "haan, voice audition shuru karo" |

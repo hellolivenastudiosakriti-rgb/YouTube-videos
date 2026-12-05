@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """review_pack.py: Phase 1 (S3 references) bookkeeping: what to make next, review packs for the owner and the Brain, picks, locks.
-id: HT1-TOOL-REVIEW · version: 1.1 · date: 2026-12-05 · status: READY
+id: HT1-TOOL-REVIEW · version: 1.2 · date: 2026-12-05 · status: READY
 
   python review_pack.py next                      -> the steps whose needs are LOCKED and that are not LOCKED yet (by batch)
   python review_pack.py pack B01                  -> <media>/review/B01/: one 2x2 grid JPG per step (A top-left, B top-right,
@@ -16,6 +16,8 @@ candidate image). The exact prompt of each round is saved beside them as <view>_
 Verdict lines (the Brain writes them; the owner pastes them):
   LOCK ARJ_D:portrait=B          (latest round)      LOCK OBJ_GANDIVA:main=r0A      (a given round)
   REDO DRP_C:portrait :: <the exact new prompt>      REDO X_KINGS:main              (same prompt, new round)
+  REDO ARJ_D:portrait +attach owner_refs\\ARJ_D.png :: <prompt>   (v1.2: what to attach in that round, paths inside <media>,
+                                                                   several joined by "; "; `next` and `pack` show it)
 Needs ffmpeg for the JPGs. No network, no keys. The DIRECTOR never picks: picks come from the owner, locks from the verdict.
 """
 import argparse, csv, datetime, io, re, shutil, subprocess, sys
@@ -117,6 +119,7 @@ class Phase1:
                 make.append((r, 0 if r['attach'].startswith('existing candidate') else 1))
         cur = None
         for r, rnd in make:
+            af = self.refs / r['asset'] / ('%s_r%d_attach.txt' % (r['view'], rnd))
             if r['batch'] != cur:
                 cur = r['batch']
                 print('\nMAKE %s (%s)' % (cur, r['group']))
@@ -125,6 +128,7 @@ class Phase1:
                 r['step'], r['asset'], r['view'], rnd,
                 ('copy the existing candidate image as %s_r0_A' % r['view']) if rnd == 0 else
                 ('Brain file ' + str(pf)) if pf.exists() else 'assets.csv column ' + r['prompt_col'],
+                ('Brain: ' + af.read_text(encoding='utf-8').strip()) if af.exists() else
                 '-' if rnd >= 1 and r['attach'].startswith('existing candidate') else r['attach']))
         if wait:
             print('\nWAITING for the owner\'s pick and the Brain\'s verdict: ' + ', '.join(
@@ -192,14 +196,16 @@ class Phase1:
             pf = self.refs / r['asset'] / ('%s_r%d_prompt.txt' % (r['view'], rnd))
             kit_prompt = self.assets.get(r['asset'], {}).get(r['prompt_col'], '').strip()
             used = pf.read_text(encoding='utf-8').strip() if pf.exists() else None
+            af = self.refs / r['asset'] / ('%s_r%d_attach.txt' % (r['view'], rnd))
+            att = ('Brain: ' + af.read_text(encoding='utf-8').strip()) if af.exists() else r['attach']
             ptxt = 'candidate image' if rnd == 0 else ('MISSING prompt file' if used is None else ('= assets.csv ' + r['prompt_col'] if used == kit_prompt else 'CHANGED: ' + used.replace('|', '/')))
             md.append('| %s | %s | %s | %d | %d | %s | %s | %s | %s | %s |' % (
                 r['step'], r['asset'], r['view'], rnd, len(tk[rnd]), pick or '-', st.get(key(r['asset'], r['view']), {}).get('status', 'TODO'),
-                ptxt, r['attach'], r['note'].replace('|', '/')))
+                ptxt, att.replace('|', '/'), r['note'].replace('|', '/')))
         if lineup and len(lineup) > 1:
             self.grid(lineup, None, folder / ('%s_lineup.jpg' % a.batch.upper()), w=640, h=360, cols=4)
         md += ['', 'Missing: %s' % (', '.join(missing) if missing else 'none'), '',
-               'Brain: answer with verdict lines (LOCK asset:view=letter, REDO asset:view :: new prompt). Owner: paste them to the DIRECTOR.']
+               'Brain: answer with verdict lines (LOCK asset:view=letter, REDO asset:view [+attach paths] :: new prompt). Owner: paste them to the DIRECTOR.']
         (folder / ('REVIEW_%s.md' % a.batch.upper())).write_text('\n'.join(md) + '\n', encoding='utf-8')
         n = len(list(folder.glob('*.jpg')))
         print('wrote %s: %d JPGs + REVIEW_%s.md; %d of %d steps made%s' % (folder, n, a.batch.upper(), len(rows) - len(missing), len(rows),
@@ -238,7 +244,7 @@ class Phase1:
             if not line:
                 continue
             m = re.fullmatch(r'LOCK\s+([A-Z0-9_]+):([a-z_]+)\s*=\s*(?:r(\d+))?([A-D])', line)
-            n = re.fullmatch(r'REDO\s+([A-Z0-9_]+):([a-z_]+)(?:\s*::\s*(.+))?', line)
+            n = re.fullmatch(r'REDO\s+([A-Z0-9_]+):([a-z_]+)(?:\s+\+attach\s+(.+?))?(?:\s*::\s*(.+))?', line)
             if m:
                 asset, view, rnd, letter = m.group(1), m.group(2), m.group(3), m.group(4)
                 if (asset, view) not in rows:
@@ -254,7 +260,7 @@ class Phase1:
                 updates[key(asset, view)] = {'status': 'LOCKED', 'note': 'r%d%s → %s' % (rnd, letter, dst.with_suffix(src.suffix.lower()).name)}
                 done.append('LOCKED %s:%s r%d%s' % (asset, view, rnd, letter))
             elif n:
-                asset, view, prompt = n.group(1), n.group(2), (n.group(3) or '').strip()
+                asset, view, att, prompt = n.group(1), n.group(2), (n.group(3) or '').strip(), (n.group(4) or '').strip()
                 if (asset, view) not in rows:
                     bad.append(line + '  (not in this batch)'); continue
                 tk = self.takes(asset, view)
@@ -263,8 +269,10 @@ class Phase1:
                 d.mkdir(parents=True, exist_ok=True)
                 if prompt:
                     (d / ('%s_r%d_prompt.txt' % (view, nxt))).write_text(prompt + '\n', encoding='utf-8')
+                if att:
+                    (d / ('%s_r%d_attach.txt' % (view, nxt))).write_text(att + '\n', encoding='utf-8')
                 updates[key(asset, view)] = {'status': 'REDO', 'note': 'round %d: %s' % (nxt, 'new prompt from the Brain' if prompt else 'same prompt')}
-                done.append('REDO %s:%s → round %d%s' % (asset, view, nxt, ' (new prompt file)' if prompt else ''))
+                done.append('REDO %s:%s → round %d%s%s' % (asset, view, nxt, ' (new prompt file)' if prompt else '', ' (attach: %s)' % att if att else ''))
             else:
                 bad.append(line + '  (not a verdict line)')
         if updates:

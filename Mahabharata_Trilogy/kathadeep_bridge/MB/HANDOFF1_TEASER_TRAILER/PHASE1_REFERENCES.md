@@ -1,5 +1,5 @@
 # PHASE1_REFERENCES: make and lock every reference picture before any video
-id: HT1-PHASE1 · version: 1.1 · date: 2026-12-05 · status: READY
+id: HT1-PHASE1 · version: 1.2 · date: 2026-12-05 · status: READY
 
 The owner's order (5 Dec, night): first make every character, object, animal, vehicle, weapon, place and crowd that the teaser and the trailer need. The owner picks, the Brain reviews, and only then does the real work start. The laptop automates; it does not judge.
 
@@ -10,6 +10,7 @@ The owner's order (5 Dec, night): first make every character, object, animal, ve
   - Voices: S4.
   - GFX_PLATE: a moving ember plate, made on Day-0 (GFX-01) with Flow credits.
 - **ALT rows** (tier ALT: KRS_A, KUN_D, UTR_A, ARJ_G and their full-lengths): make them only when the owner says (`review_pack.py next --alt`).
+- **Owner faces (B27):** ten looks use the owner's earlier photos as the face reference. See `PHASE1_OWNER_FACES.md` and `PHASE1_VERDICTS\`.
 - **Cost: zero.** Use Flow image mode only. No Vids seconds, no Flow credits, no ElevenLabs, no subagents.
 
 ## Waves
@@ -56,12 +57,13 @@ LOCK ARJ_D:portrait=B                 the latest round, take B
 LOCK OBJ_GANDIVA:main=r0A             a given round
 REDO DRP_C:portrait :: <the exact new prompt>
 REDO X_KINGS:main                     the same prompt, a new round
+REDO ARJ_D:portrait +attach owner_refs\ARJ_D.png :: <prompt>   what to attach in that round (v1.2)
 ```
 
 ## What the DIRECTOR never does in Phase 1
 - Pick, judge or "improve" a picture. Never edit, crop, upscale or retouch one.
 - Change a prompt. Only a Brain prompt file changes a prompt.
-- Use older pictures, apart from the two round-0 candidates.
+- Use older pictures, apart from the two round-0 candidates and the owner's face photos (`PHASE1_OWNER_FACES.md`).
 - Make frames or clips, spend seconds or credits, call ElevenLabs, or install agents.
 - Touch the prologue's files or folders, or commit and push to GitHub.
 - Load pictures into its own context, apart from one quick look to confirm a download. Screenshots cost tokens.

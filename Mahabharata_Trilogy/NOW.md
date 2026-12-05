@@ -86,3 +86,10 @@
 * Music hamara apna AI music: pehle Flow Music, option ElevenLabs Music (haath se). Kisi aur creator ka music kabhi nahi.
 * Day-0 mein K5–K10 (44 s, Flow). Phase 1 ke 134 prompts aur 20 batches wahi hain (pinned): laptop chalta rahe.
 * Brain ke faisle B20–B26: `BRAIN_SEED/DECISIONS.md`. Baaki: owner ka G1 OK (phone page).
+
+## Owner faces aur voice audition (5 Dec, raat, baad mein) — upar ke faisle nahi badle
+* Owner ka order: 10 looks ke chehre owner ki purani photos se — Bhīma, Yudhiṣṭhira, Draupadī (2), Karṇa, Arjuna (2), Śakuni, Bhīṣma, aur photo 6. Photo se chehra, body, baal; kit ke realistic prompt se format, quality aur CE ki zaroori cheezein. Poori list: `PHASE1_OWNER_FACES.md`.
+* Photo 6 (Droṇa?) aur photo 10 (Arjuna war?) owner confirm karega; tab tak unki files HOLD par.
+* Laptop aur Brain alag accounts par hain. Status aur review folders owner haath se laata hai. Brain ke verdicts aur nayi prompt files git se jaati hain (`PHASE1_VERDICTS\`); laptop sirf `git pull` karta hai.
+* Voice audition: teaser ke 7 characters, har ek ki 3 library voices, 585 characters kharch. Owner sun kar chunega. Voice ids sirf laptop ki local file mein.
+* Brain ke faisle B27–B29: `BRAIN_SEED/DECISIONS.md`.
