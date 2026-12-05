@@ -1,5 +1,5 @@
 # PHASE1_OWNER_FACES: the owner's own faces for ten looks
-id: HT1-PHASE1-OWNER-FACES · version: 1.1 · date: 2026-12-05 · status: READY
+id: HT1-PHASE1-OWNER-FACES · version: 1.2 · date: 2026-12-05 · status: READY
 
 The owner's order (5 Dec, night; B27): some characters keep the faces the owner made earlier on the laptop. Their reference pictures are made again with the kit's realistic prompts, with the owner's photo attached as the face reference. The rest of Phase 1 does not change.
 
@@ -26,7 +26,7 @@ The owner's order (5 Dec, night; B27): some characters keep the faces the owner 
 | 7 | 223910 | `SHK_B.png` | Śakuni | ready |
 | 8 | 223921 | `DRP_C.png` | Draupadī in the dice hall: the face of every Draupadī look | ready |
 | 9 | 223923 | `BHS_D.png` | Bhīṣma: the face for BHS_C and the look for BHS_D | ready |
-| 10 | 223924 | `ARJ_H.png` | Arjuna at war: the look only; the face stays ARJ_D [E: the Brain's guess] | HOLD until the owner confirms |
+| 10 | 223924 | (not used) | The owner, 5 Dec: Arjuna's war look (ARJ_H), like every age look, is made from the LOCKED ARJ_D portrait with the kit prompt (B34) | not used |
 
 ## DIRECTOR: once
 1. Save the photos in `media\owner_refs\` under the "saved as" names. They never go into the repo, and are never edited, cropped or upscaled.
@@ -37,7 +37,7 @@ The owner's order (5 Dec, night; B27): some characters keep the faces the owner 
    - `python tools\review_pack.py apply B02 PHASE1_VERDICTS\OF_B02_SNJ_B.txt`
    - `python tools\review_pack.py apply B10 PHASE1_VERDICTS\OF_B10.txt`
    - `python tools\review_pack.py apply B12 PHASE1_VERDICTS\OF_B12.txt`
-   Apply `OF_B09_ARJ_H.txt` only after the owner confirms photo 10. Apply each file once only.
+   Apply each file once only. Photo 10 is not used (B34).
    If photo 6 was already saved as `DRO_C.png`, rename it to `SNJ_B.png`. Droṇa (DRO_C) has no owner photo: his round 1 goes the usual way, with the kit prompt.
 4. Run `python tools\review_pack.py next`. The owner-face rows of B01 and B02 show a new round with "Brain file" and "attach: Brain: owner_refs\...".
 5. Make them the usual way:
@@ -46,7 +46,7 @@ The owner's order (5 Dec, night; B27): some characters keep the faces the owner 
    - generate 4 variants;
    - save them as that round.
 6. Round 1 of these rows needs no pick, because the new round replaces it. Every other row of wave 1 goes on as before.
-7. BHS_D, DRP_B and ARJ_H appear by themselves once BHS_C, DRP_C and ARJ_D are LOCKED. Each attaches the locked portrait first and the owner's photo second.
+7. BHS_D and DRP_B appear by themselves once BHS_C and DRP_C are LOCKED. Each attaches the locked portrait first and the owner's photo second. ARJ_H and every other age look attach only the LOCKED portrait, with the kit prompt.
 8. Full-length views, sheets and the other variants attach the LOCKED portraits as before, so the owner's faces carry through.
 
 ## What the Brain checks

@@ -1,5 +1,5 @@
 # tools: scripts of Handoff 1
-id: HT1-TOOLS · version: 1.3 · date: 2026-12-05 · status: READY
+id: HT1-TOOLS · version: 1.4 · date: 2026-12-05 · status: READY
 
 Python 3.9+ standard library only. ffmpeg and ffprobe on PATH. Chrome or Edge for Devanagari typesetting. Paths default to the kit folder (parent of `tools\`) and the media folder next to it (`..\media`); override with `--kit` and `--media`.
 
@@ -12,6 +12,8 @@ Python 3.9+ standard library only. ffmpeg and ffprobe on PATH. Chrome or Edge fo
 | `seam_check.py` | every cut: last frame out next to first frame in, brightness, warmth and saturation jumps inside a scene, suggested trims (`<media>/grade_trims.csv`) | QC_INSPECTOR, EDITORIAL_POST | no |
 | `review_pack.py` | Phase 1 bookkeeping: next steps by dependency, 2×2 review grids with the owner's pick framed, lineup, `REVIEW_<batch>.md`, picks, the Brain's LOCK/REDO verdicts applied; v1.2: `+attach` in a REDO line names what to attach in that round | DIRECTOR | no |
 | `el_capped.py` | the only ElevenLabs door for agents: TTS, STS, STT, sound, isolation, quota; cap per task, account reserve, ledger | SOUND, QC_INSPECTOR | yes, capped |
+| `make_facts.py` | the public facts file `PROOF/HT1_FACTS.md`: every spoken line and card with its CE reference and fidelity flag, Hindi and English (B35) | Brain, DIRECTOR | no |
+| `token_usage.py` | Claude Code tokens per day and model from the local transcripts, numbers only; `--csv media\token_log.csv` for `COSTS.md` (B36) | DIRECTOR (weekly), Brain | no |
 
 ## Proven here on 5 Dec [V]
 - `check_kit.py`: verdict READY.

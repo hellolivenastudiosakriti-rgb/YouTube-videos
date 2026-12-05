@@ -99,3 +99,11 @@
 * Awaaz ka rang har kirdaar ka ek; emotion har line ke saath badlega. Camera par boli lines: video ka abhinay, phir STS. Peeche se aane wali lines: eleven_v3 ke direction tags.
 * Brain ki pasand (naap kar, sun kar nahi; owner ka kaan aakhri): Śakuni 3 Kabir R, Yudhiṣṭhira 1 Viraj, Draupadī 2 Riya Rao, Bhīṣma 3 Shardul K, Bhīma 2 Taksh, Arjuna 1 Vikram, Dhṛtarāṣṭra 3 Sanjay. 14 situation takes, 971 characters; ElevenLabs mein 1,96,166 bache (29 Dec ko reset).
 * Brain ke faisle B30–B31: `BRAIN_SEED/DECISIONS.md`.
+
+## Laptop khud chunega, proof, cost, ad breaks (5 Dec, raat, sabse baad) — upar ke faisle nahi badle
+* Owner: images gazab bani; laptop khud chunega. Niyam `PHASE1_SELF_PICK.md`: CE ke facts pakke, unke andar sabse zabardast screen presence. Owner sirf pick sheet dekhega; Brain sirf FLAG rows.
+* Photo 10 nahi: Arjuna ka yuddh look (aur har umar wala look) LOCKED portrait se, kit ke prompt par. Kit ke look choices owner ko manzoor.
+* Proof shuru se: har prompt, take, ledger, bill rakhna, kuch delete nahi (`PROOF/README.md`). Facts file `PROOF/HT1_FACTS.md` (draft) owner ki Drive par bhi (private); release par view-only link, copyright aur disclaimers ke saath.
+* Cost: `COSTS.md` + `cost_ledger.csv` + `tools/token_usage.py`. Asli limit video seconds: Part 1 ≈ 2.6, Part 2 ≈ 2.7, Part 3 ≈ 3.4 mahine aaj ke plans par [E]. Owner se plans ke daam chahiye.
+* Script: poori trilogy pehle se hai (25 chapters = YouTube episodes, ~10 ghante). Ad breaks: `04_Production/06_Ad_Breaks_GENERATED.md` (53 breaks, scene ke hook par).
+* Brain ke faisle B32–B37: `BRAIN_SEED/DECISIONS.md`.

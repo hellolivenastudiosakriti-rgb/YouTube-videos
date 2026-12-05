@@ -1,5 +1,5 @@
 # PHASE1_REFERENCES: make and lock every reference picture before any video
-id: HT1-PHASE1 · version: 1.2 · date: 2026-12-05 · status: READY
+id: HT1-PHASE1 · version: 1.3 · date: 2026-12-05 · status: READY
 
 The owner's order (5 Dec, night): first make every character, object, animal, vehicle, weapon, place and crowd that the teaser and the trailer need. The owner picks, the Brain reviews, and only then does the real work start. The laptop automates; it does not judge.
 
@@ -10,7 +10,8 @@ The owner's order (5 Dec, night): first make every character, object, animal, ve
   - Voices: S4.
   - GFX_PLATE: a moving ember plate, made on Day-0 (GFX-01) with Flow credits.
 - **ALT rows** (tier ALT: KRS_A, KUN_D, UTR_A, ARJ_G and their full-lengths): make them only when the owner says (`review_pack.py next --alt`).
-- **Owner faces (B27):** ten looks use the owner's earlier photos as the face reference. See `PHASE1_OWNER_FACES.md` and `PHASE1_VERDICTS\`.
+- **Owner faces (B27, B30, B34):** nine looks use the owner's earlier photos as the face reference. See `PHASE1_OWNER_FACES.md` and `PHASE1_VERDICTS\`.
+- **Self-pick (B33):** the DIRECTOR picks and LOCKs by `PHASE1_SELF_PICK.md`; the owner sees the pick sheets; the Brain sees the FLAG rows. Where this page says "owner picks" or "Brain verdict", read that.
 - **Cost: zero.** Use Flow image mode only. No Vids seconds, no Flow credits, no ElevenLabs, no subagents.
 
 ## Waves

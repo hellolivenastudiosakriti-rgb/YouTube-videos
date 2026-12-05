@@ -1,8 +1,9 @@
 # BRAIN · CHANGELOG
-id: HT1-BRAIN-CHANGELOG · version: 1.3 · date: 2026-12-05 · status: READY
+id: HT1-BRAIN-CHANGELOG · version: 1.4 · date: 2026-12-05 · status: READY
 
 Kept by the librarian. Newest first. One line per change: date · what · files.
 
+- 2026-12-05 · The DIRECTOR picks Phase 1 itself; beauty within canon; photo 10 not used; proof and facts file; cost log and token tool; ad-break plan for the 25 chapters (B32-B37) · `PHASE1_SELF_PICK.md`, `PROOF\`, `COSTS.md`, `cost_ledger.csv`, `tools\make_facts.py`, `tools\token_usage.py`, `PHASE1_OWNER_FACES.md` 1.2, `04_Production/06_Ad_Breaks_GENERATED.md`
 - 2026-12-05 · Photo 6 is Sañjaya: `OF_B02_SNJ_B.txt` replaces the Droṇa guess; Brain voice picks with 14 situation takes (eleven_v3) for the owner's ear (B30-B31) · `PHASE1_OWNER_FACES.md` 1.1, `PHASE1_VERDICTS\`, `S4_AUDITION_TEASER.csv` 1.1
 - 2026-12-05 · Owner faces for ten looks (REDO with the owner's photo attached), Brain-to-laptop verdicts by git, `+attach`; teaser voice audition (B27-B29) · `PHASE1_OWNER_FACES.md`, `PHASE1_VERDICTS\`, `tools\review_pack.py` v1.2, `S4_AUDITION_TEASER.csv`, `CANON_POLICY.md` C3
 - 2026-12-05 · v1.2 Craft v2: five joins, hidden joins, slow motion at peaks, speed ramps, same-take returns, L-cuts, overlays; inserts HALL-13, FLD-10, FLD-11, WAR-14; 8 native 9:16 twins and 3 reels; `--rotate`; teaser v2 and trailer v2; Day-0 K5-K10; own AI music; check_kit v1.1; Phase 1 pinned (B20-B26) · `_gen\`, `tools\build_edit.py`, `tools\check_kit.py`, `EDIT_*`, `SEQ_*`, `CUTDOWNS\`, `DAY0_TESTS.*`, `CINEMA_CRAFT\`, bibles, `START_HERE.md`
