@@ -53,6 +53,7 @@ HALL_LIGHT = ("low-key chiaroscuro light: hard slanting late-afternoon sunbeams 
               "brass oil lamps on the pillars, deep falloff into shadow between the pillars")
 HALL_PLACE = "the vast dice hall [LOC_DYUTA_SABHA] with tall pillars inlaid with gold and lapis lazuli"
 HALL_CONT = "Dice hall, late afternoon, sun shafts screen-right to left; Pandavas screen-left facing right, Kauravas screen-right facing left"
+KINGS_DRESS = ("in draped silk of many colours, bare-chested under their upper cloths, with gold crowns, collars and armlets")   # B47: name the garments, or the model dresses kings in Mughal court coats
 
 # ======================= SQ_HALL (Vids, W1) =======================
 shot('TT-HALL-01', 'SQ_HALL', 'S1 the throw', 'AC', 'OBJ_DICE;OBJ_DICE_BOARD;LOC_DYUTA_SABHA',
@@ -88,7 +89,7 @@ shot('TT-HALL-04', 'SQ_HALL', 'S2 the hall reacts', 'AC', 'BHS_C;DRO_C;VID_B;X_K
      "Wide shot, 35 mm lens, of the elders' golden tier on the screen-right side of " + HALL_PLACE + ": the very tall "
      "white-bearded grandsire [BHS_C] sitting upright with sweat on his brow and his eyes closed, the dark wiry teacher [DRO_C] "
      "beside him with his face turned aside, and the slender counsellor [VID_B] holding his head in both hands with his face "
-     "lowered; around them on the golden tiers about thirty kings [X_KINGS] half-rising from their seats with shocked faces; "
+     "lowered; around them on the golden tiers about thirty kings [X_KINGS] " + KINGS_DRESS + ", half-rising from their seats with shocked faces; "
      + HALL_LIGHT,
      motion(6, "the kings rise half out of their seats and lean toward each other with raised hands", "the white-bearded grandsire stays perfectly still with closed eyes while the counsellor slowly rocks with his head in his hands", "Slow track left along the tier", "rustling silk and creaking wooden seats in a large stone hall"),
      6, 2, 'Vids W1', 'HALL_AMBER', HALL_CONT + '; elders on the right-hand tier', 'three named elders distinct; about thirty kings; sweat on Bhishma; Vidura holds head',
@@ -145,21 +146,21 @@ shot('TT-HALL-09', 'SQ_HALL', 'S3 the question', 'AC', 'DUR_C;KRN_C;SHK_B;LOC_DY
 shot('TT-HALL-10', 'SQ_HALL', 'S3 the question', 'AC', 'DRP_C;X_KINGS;LOC_DYUTA_SABHA',
      "Wide shot, 24 mm lens, of the queen [DRP_C] standing alone in the sunken centre of " + HALL_PLACE + ", a small upright "
      "figure in one plain cotton garment draped over both shoulders, her knee-length black hair loose and wild, surrounded by "
-     "golden pillars and tiers of seated kings [X_KINGS]; " + HALL_LIGHT + ", one sunbeam falling across her",
+     "golden pillars and tiers of seated kings [X_KINGS] " + KINGS_DRESS + "; " + HALL_LIGHT + ", one sunbeam falling across her",
      motion(6, "the queen stands perfectly still and upright while the seated kings around the hall shift and lean forward", "she turns her head slowly toward screen-left and her eyes burn toward the seated brothers", "Slow crane up and back", "rustling silk and a low wind in a vast stone hall"),
      6, 3, 'Vids W1', 'HALL_AMBER', HALL_CONT + '; Draupadi centre, looks left at the Pandavas', 'garment covers both shoulders; she stays upright; hair loose; head turns left',
      amb='AMB_HALL', notes='Dignity rule: never dragged, never disrobed on screen (CANON_POLICY).', hero=True)
 shot('TT-HALL-11', 'SQ_HALL', 'S3 the question', 'AC', 'YUD_D;BHM_D;ARJ_D;NAK_D;SAH_D;LOC_DYUTA_SABHA',
      "Medium-wide shot, 35 mm lens, of five brothers seated in a row on the screen-left side of " + HALL_PLACE + ", all facing "
      "screen-right: the king [YUD_D] with lowered eyes, the giant [BHM_D] gripping his knees, the dark-skinned archer [ARJ_D] with "
-     "his jaw set, the handsome twin with long wavy hair [NAK_D] and the slighter twin with a mole on his left cheekbone [SAH_D], "
+     "his jaw set, the handsome twin with long wavy hair [NAK_D] and the slighter twin with a small mole on one cheekbone, exactly as in his reference [SAH_D], "
      "both with bowed heads; " + HALL_LIGHT,
      motion(6, "the dark-skinned archer slowly lifts his eyes toward screen-right while the giant's hands tighten on his knees", "the king keeps his eyes lowered as the twins raise their heads", "Slow track right along the row", "a faint wind in a vast stone hall"),
-     6, 2, 'Vids W1', 'HALL_AMBER', HALL_CONT, 'exactly five brothers; twins look different; Bhima biggest; Arjuna dark-skinned',
+     6, 2, 'Vids W1', 'HALL_AMBER', HALL_CONT, 'exactly five brothers; twins look different; Bhima biggest; Arjuna dark-skinned; Sahadeva\'s mole (if visible) on the same cheek as his LOCKED portrait',
      amb='AMB_HALL', risk='med: five identities in one frame; fallback crop to three')
 shot('TT-HALL-12', 'SQ_HALL', 'S0 the hall', 'AC', 'X_KINGS;OBJ_DICE_BOARD;LOC_DYUTA_SABHA',
      "High wide establishing shot, 24 mm lens, from the upper gallery of " + HALL_PLACE + ": rows of golden seats on rising tiers "
-     "packed with about two hundred kings [X_KINGS] in coloured silk and gold, a hundred doorways under crystal arches, and in the "
+     "packed with about two hundred kings [X_KINGS] " + KINGS_DRESS + ", a hundred doorways under crystal arches, and in the "
      "sunken centre two small groups of men facing each other across a dark gaming board [OBJ_DICE_BOARD]; " + HALL_LIGHT,
      motion(8, "the sunbeams shift slowly through the smoke and the crowd on the tiers stirs", "the camera reveals more of the vast hall as lamp smoke drifts across the beams", "Slow crane down from the gallery", "a low airy hall tone and distant rustling silk"),
      8, 2, 'Vids W1', 'HALL_AMBER', HALL_CONT, 'scale: a thousand-pillar feel; two groups at the board; sun shafts',
@@ -272,11 +273,11 @@ shot('TT-FLD-11', 'SQ_FIELD', 'S5 he rises', 'AC', 'ARJ_H;OBJ_GANDIVA;LOC_KURU_P
 
 # ======================= SQ_NIGHT (Vids, W2) =======================
 NGT_PLACE = "the low dark palace chamber at night [LOC_DHR_CHAMBER] with carved sal-wood pillars and lime-plastered walls"
-NGT_CONT = "Dhritarashtra's chamber, night, one clay lamp between them; king screen-left facing right, Sanjaya screen-right facing left"
+NGT_CONT = "Dhritarashtra's chamber, night, one open clay lamp (diya) between them; king screen-left facing right, Sanjaya screen-right facing left"
 shot('TT-NGT-01', 'SQ_NIGHT', 'S1 the lament', 'ON', 'DHR_C;OBJ_LAMP_CLAY;LOC_DHR_CHAMBER',
      "Medium close-up, 50 mm lens, of the old blind king [DHR_C] seated on a carved wooden seat at screen-left of " + NGT_PLACE
      + ", facing screen-right, eyes open but pale and clouded, head tilted to listen, long white beard, plain white silk; the warm "
-     "flame of one clay oil lamp [OBJ_LAMP_CLAY] at the right edge lights one side of his face; deep shadows; the dark ceiling "
+     "flame of one small open clay lamp [OBJ_LAMP_CLAY] at the right edge lights one side of his face; deep shadows; the dark ceiling "
      "stays plain",
      dialogue('The old blind king', 'to the bard seated before him', 'a deep, rasping, trembling voice of a very old man', L('TL20'),
               'He reaches one hand out into the air toward the bard', 'Gentle slow push-in', 'the soft hiss of a lamp flame'),
@@ -284,7 +285,7 @@ shot('TT-NGT-01', 'SQ_NIGHT', 'S1 the lament', 'ON', 'DHR_C;OBJ_LAMP_CLAY;LOC_DH
      speaker='DHR_C', line='TL20', amb='AMB_NIGHT_ROOM', alt=True, notes='ALT for the trailer prologue.')
 shot('TT-NGT-02', 'SQ_NIGHT', 'S1 the lament', 'AC', 'DHR_C;SNJ_B;OBJ_LAMP_CLAY;LOC_DHR_CHAMBER',
      "Wide shot, 35 mm lens, of " + NGT_PLACE + ": the old blind king [DHR_C] on a carved wooden seat at screen-left facing "
-     "screen-right, and the lean bard in a white turban [SNJ_B] on a low stool at screen-right facing him, one clay oil lamp "
+     "screen-right, and the lean bard in a white turban [SNJ_B] on a low stool at screen-right facing him, one small open clay lamp "
      "[OBJ_LAMP_CLAY] on a carved stand between them throwing huge shadows of both men on the walls; carved window screens open onto "
      "the dark night; the dark ceiling stays plain",
      motion(8, "the lamp flame flickers and the huge shadows sway on the walls", "the bard leans slowly forward with his hands on his knees and the king turns his head slightly toward him", "Slow push-in", "the soft hiss of the lamp flame and a distant jackal call in the night"),
@@ -322,7 +323,7 @@ shot('TT-NGT-06', 'SQ_NIGHT', 'S3 time', 'ON', 'SNJ_B;LOC_DHR_CHAMBER',
      12, 3, 'Vids W2', 'NIGHT_EMBER', NGT_CONT, 'Sanjaya turban and sash; looks left; 8 words exact', speaker='SNJ_B', line='TL16',
      amb='AMB_NIGHT_ROOM', hero=True)
 shot('TT-NGT-07', 'SQ_NIGHT', 'S3 time', 'AC', 'OBJ_LAMP_CLAY;LOC_DHR_CHAMBER',
-     "Close-up, 85 mm lens, of one clay oil lamp [OBJ_LAMP_CLAY] on a carved wooden stand in the dark chamber at night, its small "
+     "Close-up, 85 mm lens, of one small open clay diya [OBJ_LAMP_CLAY], a hand-pinched terracotta bowl with one spout, on a carved wooden stand in the dark chamber at night, its small "
      "flame bending in a draught; beyond it, out of focus, the dark shape of the old king's carved seat; deep shadows; the dark "
      "ceiling stays plain",
      motion(6, "the small flame bends and flickers hard in a draught", "the flame goes out and a thin thread of white smoke curls upward from the glowing wick", "Very slow push-in", "the flicker of a flame and a soft breath of wind"),
@@ -334,7 +335,7 @@ ARENA_LIGHT = ("high-key festive light: bright noon sun in a clear blue sky with
                "silk canopies that tint the faces saffron and crimson")
 shot('TT-RISE-01', 'SQ_RISE', 'S1 the svayamvara', 'AC', 'X_KINGS;OBJ_GREAT_BOW;OBJ_YANTRA_TARGET;LOC_SVAYAMVARA_ARENA',
      "Extreme wide shot, 24 mm lens, of the vast svayamvara amphitheatre [LOC_SVAYAMVARA_ARENA]: tiers of tall white pavilions "
-     "packed with thousands of kings [X_KINGS] in coloured silk and gold, garlands and banners, and in the sprinkled earth of the "
+     "packed with thousands of kings [X_KINGS] " + KINGS_DRESS + ", garlands and banners, and in the sprinkled earth of the "
      "centre a huge dark bow [OBJ_GREAT_BOW] resting on a carved stand; high above the centre, on two tall carved poles, an ornate "
      "wooden-and-bronze aerial device with one small round aperture and a small golden target beyond it [OBJ_YANTRA_TARGET] hangs "
      "still; " + ARENA_LIGHT,
@@ -476,7 +477,7 @@ shot('TT-EXL-12', 'SQ_EXILE', 'S5 the embassy', 'AC', 'KRS_B;BHS_C;DRO_C;VID_B;S
      "Wide shot, 24 mm lens, of the great royal assembly hall of Hastinapura [LOC_HASTINAPURA_COURT] in morning light: in the "
      "centre, seen from behind, the envoy in royal yellow silk with a gold crown and one peacock feather [KRS_B] stands with his "
      "arms slightly raised, and an overwhelming golden-white light pours out of his body in every direction, filling the hall; "
-     "around him dozens of kings [X_KINGS] shield their eyes with their arms and turn away; at screen-right only the white-bearded "
+     "around him dozens of kings [X_KINGS], " + KINGS_DRESS + ", shield their eyes with their arms and turn away; at screen-right only the white-bearded "
      "grandsire [BHS_C], the dark wiry teacher [DRO_C], the slender counsellor [VID_B] and the lean bard in a white turban [SNJ_B] "
      "stand gazing at him with folded hands",
      motion(10, "the golden-white light pulses outward from the envoy and fills the hall as the kings cower and cover their eyes", "the four elders stand still with folded hands, gazing into the light", "Very slow crane up", "a deep rising hum of wind rushing through the hall"),

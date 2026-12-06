@@ -1,8 +1,9 @@
 # BRAIN · CHANGELOG
-id: HT1-BRAIN-CHANGELOG · version: 1.9 · date: 2026-12-05 · status: READY
+id: HT1-BRAIN-CHANGELOG · version: 2.0 · date: 2026-12-06 · status: READY
 
 Kept by the librarian. Newest first. One line per change: date · what · files.
 
+- 2026-12-06 · Three FLAGs answered (B47-B49): X_KINGS round 3 names every garment (draped silk, gold crowns, no turbans), also in the frames with kings; Sahadeva's mole follows the LOCKED portrait (sheet round 3; HALL-11 names no side); the lamp is an open clay diya (trailer); NGT-03 made alone, 26 teaser frames; fallbacks without a STOP; B20-B33 moved to `DECISIONS_1.md` · `_gen\kit_assets.py`, `_gen\kit_shots.py`, `_gen\kit_craft.py`, `PHASE1_VERDICTS\BF_B06.txt`, `BF_B07.txt`, `BF_B19.txt`, `TEASER_NOW.md` 1.4, `PHASE1_SELF_PICK.md` 1.2, `LOOK_BIBLE.md` 1.2, `START_HERE.md` 1.6
 - 2026-12-05 · Google's ✦ corner mark allowed on references and frames, never edited out; Day-0 notes marks in clips; release rule; frame glances for the owner (B46) · `PHASE1_SELF_PICK.md` 1.1, `PHASE1_OWNER_FACES.md` 1.4, `PHASE1_REFERENCES.md` 1.4, `TEASER_NOW.md` 1.3, `RELEASE.md` 1.3, `START_HERE.md` 1.5, `BRAIN_SEED\`
 - 2026-12-05 · Dhṛtarāṣṭra LOCKED (take 5, eleven_v3); the teaser end and TZ_60 re-timed for the real voice; el_capped 1.3 checks take length; dice detail and many faces (B44-B45); B01-B19 moved to `DECISIONS_1.md` · `_gen\kit_lines.py`, `_gen\kit_edit.py`, `_gen\kit_shots.py`, `_gen\make_kit.py`, `voices.csv`, `lines.csv`, `EDIT_TEASER\`, `CUTDOWNS\`, `tools\el_capped.py` 1.3, `TEASER_NOW.md` 1.2, `S4_AUDITION_TEASER.csv` 1.3, `cost_ledger.csv` 1.3, `BRAIN_SEED\`
 - 2026-12-05 · The owner's face photos are in the Flow project "HT1 references": attached from there, a copy kept in `media\owner_refs\`, never used for a frame or clip; a photo saved as a Flow Character is renamed OWNER_<asset id> · `PHASE1_OWNER_FACES.md` 1.3, `TEASER_NOW.md` 1.1

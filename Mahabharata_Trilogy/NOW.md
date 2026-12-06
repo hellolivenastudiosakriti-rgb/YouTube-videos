@@ -143,3 +143,11 @@
 * Video: Day-0 har clip mein mark note karega (frame se aaya ya platform ka, kahan, 2.39 patti ke andar ya nahi). Final cut mein mark dikhe to release se pehle owner ka faisla: rakhein, ya un shots ke liye AI Ultra (kharid).
 * Storyboard jaldi: HALL ke frames bante hi, phir FIELD ke baad, laptop owner ko storyboard page bhejega (sirf dekhne ke liye, rukna nahi).
 * Brain ka faisla B46: `BRAIN_SEED/DECISIONS.md`.
+
+## Teen FLAG ka jawab (6 Dec) — upar ke faisle nahi badle
+* Laptop ki report [V laptop]: teaser ki Phase 1 rows mein 79 LOCK, sab prompt hash se match, 0 credits; 20 portraits Flow Characters mein; 14 frames FRAME OK (HALL-06, FIELD 01-11, WAR-12, WAR-14). Usage limit par ruka.
+* X_KINGS (raja Mughal jama mein aaye): purane prompt mein kapdon ka naam hi nahi tha, sirf "silk turbans". Round 3: lipta hua resham, nange seene par uttarīya, dhoti aur jewelled kamarband, sone ke mukut, pagdi nahi. Wahi shabd raja wale frames mein bhi. Round 3 bhi fail ho to HALL-12, 04, 10 bina plate ke banenge aur kapde frame mein hi jaanche jayenge; STOP nahi (B47).
+* SAH_D ki sheet (mole doosre gaal par): locked portrait hi side tay karta hai. Sheet ka round 3: mole aur ek baali portrait jaisi, kabhi ulti nahi. Fail ho to HALL-11 bina sheet ke; STOP nahi. Laptop ek baar batayega ki portrait mein mole tasveer ki kis taraf hai (B48).
+* Diya (har baar Roman lamp handle ke saath): ab khula mitti ka diya, ek tonti, rui ki baati, ghee, nakkashidar stand par. Trailer ke saath banega. NGT-03 (aankhon ka close-up, teaser ka aakhri shot) ab akela banega, isliye teaser ko 26 frames chahiye; NGT-02, Sañjaya ka full-length aur sheet trailer ke saath (B49).
+* Do mark wala take (Google ka, aur attach ki hui image se copy hua) fail; doosra take chuno (LESSONS B20).
+* Files: `PHASE1_VERDICTS/BF_B07.txt`, `BF_B19.txt`, `BF_B06.txt`; `TEASER_NOW.md` 1.4; faisle B47-B49 `BRAIN_SEED/DECISIONS.md`.

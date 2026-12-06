@@ -1,5 +1,5 @@
 # PHASE1_SELF_PICK: the DIRECTOR picks the references itself
-id: HT1-PHASE1-SELF-PICK · version: 1.1 · date: 2026-12-05 · status: READY
+id: HT1-PHASE1-SELF-PICK · version: 1.2 · date: 2026-12-06 · status: READY
 
 The owner's order (5 Dec, night; B33): the laptop picks the Phase 1 takes itself, by this page, and LOCKs them. The owner only looks at the pick sheets and can change any pick. The Brain sees only the FLAG rows. For Phase 1 pictures this replaces "owner picks, Brain verdict" (B17). Canon, words and gates stay with the Brain.
 
@@ -22,11 +22,12 @@ True to the CE, and as beautiful as the CE allows. Every fact in `assets.csv` `v
 4. **Canon:**
    - everything in the asset's `visual_spec` is there, and nothing contradicts it;
    - nothing modern: buttons, zips, glasses, watches, plastic, printed fabric, modern hair or make-up;
-   - nothing Roman, Greek or Persian-looking.
+   - nothing Roman, Greek or Persian-looking (Mughal or Rajput court coats and turbans count as Persian-looking, B47).
 5. **Face:**
    - Owner-face rows: the same person as the photo in `media\owner_refs\`. Pick only from the new round (B27).
    - Variants, full-length views and sheets: the same person as the LOCKED portrait.
    - Kṛṣṇa: his locked look (U3).
+   - One-sided marks (Sahadeva's mole, his single earring): the same side as in the LOCKED portrait; in a front view, the same side of the picture (B48).
 6. **Realism:**
    - real skin with pores, fine lines and natural unevenness;
    - real cloth weave and worn metal;

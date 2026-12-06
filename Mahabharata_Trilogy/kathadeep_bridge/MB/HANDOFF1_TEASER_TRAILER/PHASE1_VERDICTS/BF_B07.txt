@@ -1,0 +1,8 @@
+# id: HT1-BF-B07 · version: 1.0 · date: 2026-12-06 · status: READY
+# Apply on the laptop: python tools\review_pack.py apply B07 PHASE1_VERDICTS\BF_B07.txt
+# Brain answer to FLAG X_KINGS:main (SELF_B07_r2: the kings came out in Mughal court coats).
+# Round 3 with a new prompt: every garment named, draped silk and gold crowns, no turbans (B47).
+# If round 3 has no pass: no FLAG and no STOP. Make F-TT-HALL-12, HALL-04 and HALL-10 without the X_KINGS plate,
+# with their frame_prompt exactly (it now names the same dress), and judge the kings' dress in the frame by check 4.
+# X_KINGS then waits for the trailer.
+REDO X_KINGS:main :: Establishing plate, medium-wide crowd reference, of a crowd of forty ancient Indian kings and nobles seated on carved stone tiers, every garment draped and wrapped silk: each man bare-chested under a fine silk upper cloth over one shoulder or both, a pleated silk lower cloth wrapped at the waist under a jewelled girdle, his hair tied up in a knot under a tall gold crown or a gold diadem, broad gold collars, gold armlets and bracelets, heavy gold earrings, sandal-paste marks on the chest and arms, garlands of fresh flowers; varied faces, ages and skin tones, many beard and moustache styles, every face different. No principal characters in the foreground. Photorealistic production design of a colossal-budget live-action Indian epic: real carved stone, sal and sandal wood, lime plaster, bronze, gold and silk; motivated natural light; three planes of depth; subtle film grain; full-bleed 16:9, no black bars, no text or writing anywhere. Ancient royal India.

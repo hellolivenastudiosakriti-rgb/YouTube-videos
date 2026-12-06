@@ -1,5 +1,5 @@
 # TEASER_NOW: make the teaser now, start to finish
-id: HT1-TEASER-NOW · version: 1.3 · date: 2026-12-05 · status: READY
+id: HT1-TEASER-NOW · version: 1.4 · date: 2026-12-06 · status: READY
 
 The owner's order (5 Dec, night; B39, B41): the script is OK (G1 passed), the voices are picked, so make the teaser now. This page is the whole path for the DIRECTOR, in order. It replaces the earlier chat messages and the "next five actions" in `BRAIN_SEED/STATE.md`. The trailer waits. Where this page is silent, `START_HERE.md` and the files it names still hold.
 
@@ -8,7 +8,7 @@ The owner's flow: pick all the pictures → make the owner-face pictures → loc
 ## 0. Start (every session)
 1. `cd <ROOT>\HT1`, then `git restore .`, then `git pull --ff-only`. Once the repo is private, Git asks for a GitHub sign-in. Sign in once, in the browser window, with the owner's GitHub; Git Credential Manager keeps it. Never put a token in chat or in a file.
 2. `python tools\check_kit.py` must say READY. If not: STOP.
-3. Memory: append to `<MB>\BRAIN\` the lines from B20 on of `BRAIN_SEED\DECISIONS.md` and the top lines of `BRAIN_SEED\CHANGELOG.md` that your copies lack. Never overwrite your own lines. Read `STATE.md` and `LESSONS.md` before work.
+3. Memory: append to `<MB>\BRAIN\` the B lines of `BRAIN_SEED\DECISIONS.md` (B47 on) and the top lines of `BRAIN_SEED\CHANGELOG.md` that your copies lack. B01-B33 now sit unchanged in `DECISIONS_1.md`. Never overwrite your own lines. Read `STATE.md` and `LESSONS.md` before work.
 4. `python tools\review_pack.py status`.
 
 ## 1. Pictures: the 63 TEASER rows of Phase 1
@@ -17,8 +17,13 @@ Wave 1 is made (53 rows, 212 images). The teaser needs 63 rows: 26 in wave 1, 22
 2. **Self-pick all of wave 1** by `PHASE1_SELF_PICK.md` (owner-face rows from the new round): verdict file, `apply`, `pack`, counts to the owner. Do not wait for an answer. A change from the owner is applied the same way.
 3. **Waves 2-4, teaser rows only.** Loop `python tools\review_pack.py next --tier TEASER` → make the rounds → self-pick → `apply` → `pack`, until it lists nothing.
 4. Add each LOCKED portrait, and each LOCKED sheet, to Flow Characters under its asset id (`PHASE1_REFERENCES.md` step 7).
-5. **Phase 1 is closed for the teaser** when `next --tier TEASER` lists nothing and no FLAG row is open. No message from the Brain is needed for this. A FLAG row goes to the Brain through the owner; carry on with everything that does not need that asset.
+5. **Phase 1 is closed for the teaser** when `next --tier TEASER` lists nothing and no FLAG row is open. No message from the Brain is needed for this. A FLAG row goes to the Brain through the owner; carry on with everything that does not need that asset. A FLAG the Brain answered with a `BF_` file is closed once its new round is judged, pass or fallback.
 6. Send the owner the assets page, `python tools\storyboard.py --assets all --embed`. It is a glance: do not wait.
+7. **The Brain's answers to the three FLAGs (6 Dec, B47-B49).** Apply all three now: `review_pack.py apply B07 PHASE1_VERDICTS\BF_B07.txt`, the same for `B19 … BF_B19.txt` and `B06 … BF_B06.txt`.
+   - **X_KINGS round 3** (new prompt: draped silk, gold crowns, no turbans). Make it first: HALL-12 waits for it. No pass: make HALL-12, -04 and -10 without the X_KINGS plate, judge the kings' dress in the frame (check 4); no STOP.
+   - **SHEET_SAH_D round 3** (the mole and the single earring follow the portrait). Judge the side against `portraits\SAH_D.png`: in a front view, the same side of the picture. No pass: HALL-11 without the sheet; no STOP. In your next report, say once which side of the picture the mole is on in that portrait.
+   - **OBJ_LAMP_CLAY round 3** (an open clay diya): with the trailer rows, not now. NGT-03 no longer needs it (B49).
+   - **Not for the teaser now:** SNJ_B full-length round 2, SHEET_SNJ_B, the lamp and NGT-02. They come back with the trailer rows.
 
 ## 2. Voices: locked by name, no ids anywhere
 - LOCKED in `voices.csv`: VAI (narrator), KRISHNA, SHK_B, YUD_D, DRP_C, BHS_C, BHM_D, ARJ_H (B40), and DHR_C (B44: take 5, a Voice Design voice). `el_capped.py` v1.3 finds a LOCKED voice by its name in the account and keeps the id in memory only. A row in `voice_ids.local.csv` still wins.
@@ -26,15 +31,16 @@ Wave 1 is made (53 rows, 212 images). The teaser needs 63 rows: 26 in wave 1, 22
 - If `el_capped.py` finds 0 or 2 voices for a name: STOP and send the name to the Brain.
 
 ## 3. Frames (Flow image mode, free)
-- **27 frames:** the 25 teaser shots, plus the two masters their stacks need (F-TT-WAR-12 for WAR-14, F-TT-NGT-02 for NGT-03).
+- **26 frames:** the 25 teaser shots, plus the master F-TT-WAR-12 that WAR-14 needs. NGT-03 is made alone, without NGT-02 (B49): its stack is SHEET_DHR_C, DHR_C, LOC_DHR_CHAMBER.
 - **Order** (`CINEMA_CRAFT/shot_design.csv`, make_order):
   - HALL: 12 (master), 13, 01, 02, 03, 04, 05, 11, 07, 10, 08;
   - ANTAHPURA: HALL-06 (master);
   - FIELD: 01 (master), 02, 10, 03, 04, 05, 06, 07, 08, 09, 11;
-  - WAR-12, then WAR-14; NGT-02, then NGT-03.
+  - WAR-12, then WAR-14; NGT-03 alone.
+- **Done (6 Dec):** 14 of 26 FRAME OK (HALL-06, FIELD 01-11, WAR-12, WAR-14). Left: the 11 HALL frames and NGT-03.
 - **Each frame:** the shot's `frame_prompt` exactly, with its `ref_stack_frame` attached in order (`CINEMA_CRAFT/CONTINUITY_PROTOCOL.md`).
 - **Pick it yourself:** the hard checks of `PHASE1_SELF_PICK.md`, the shot's `qc` and `continuity` cells, and screen direction as in the scene master. Two rounds with no pass: FLAG it for the Brain.
-- **The ✦ mark (B46):** every Flow image carries Google's small corner mark. It is allowed on references and frames; never crop, blur or paint it over.
+- **The ✦ mark (B46):** every Flow image carries Google's small corner mark. It is allowed on references and frames; never crop, blur or paint it over. A second mark copied from an attached image fails check 1: pick another take.
 - **Glances, no STOP:** when the HALL frames are made, and again after FIELD, send the owner `storyboard.py --cut TEASER --embed` (1 line). Do not wait for an answer.
 - **Files:** the pick as `media\frames\<frame_id>.png` (for example `F-TT-HALL-12.png`). Every variant and its prompt file stay in `media\frames\takes\`. Set the shot's status to FRAME OK.
 

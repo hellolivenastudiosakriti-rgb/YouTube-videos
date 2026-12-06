@@ -17,7 +17,7 @@ P014,B02,1,DAY0,wave 1 faces,DUR_C,portrait,prompt,-,-,refs\DUR_C\portrait_r<rou
 P015,B02,1,DAY0,wave 1 faces,GHT_A,portrait,prompt,-,-,refs\GHT_A\portrait_r<round>_<A-D>.png,portraits\GHT_A.png,1,"CE 7.150 (stone showers 7.150.70). Real actor look, never cartoon."
 P016,B02,1,DAY0,wave 1 faces,KRN_C,portrait,prompt,-,-,refs\KRN_C\portrait_r<round>_<A-D>.png,portraits\KRN_C.png,1,Born with armour and earrings (kavaca-kundala) until 3.294.
 P017,B03,1,TEASER,wave 1 faces,NAK_D,portrait,prompt,-,-,refs\NAK_D\portrait_r<round>_<A-D>.png,portraits\NAK_D.png,3,Must look different from Sahadeva.
-P018,B03,1,TEASER,wave 1 faces,SAH_D,portrait,prompt,-,-,refs\SAH_D\portrait_r<round>_<A-D>.png,portraits\SAH_D.png,3,Mole on LEFT cheekbone is his identity key.
+P018,B03,1,TEASER,wave 1 faces,SAH_D,portrait,prompt,-,-,refs\SAH_D\portrait_r<round>_<A-D>.png,portraits\SAH_D.png,3,Mole on LEFT cheekbone is his identity key. The LOCKED portrait decides the side: every later picture matches it (B48).
 P019,B03,1,TRAILER,wave 1 faces,DHM_A,portrait,prompt,-,-,refs\DHM_A\portrait_r<round>_<A-D>.png,portraits\DHM_A.png,1,"CE 2.71.7 (walks ahead chanting, holding kusha)."
 P020,B03,1,ALT,wave 1 faces,KRS_A,portrait,prompt,locked KRISHNA images (Flow Character KRISHNA),-,refs\KRS_A\portrait_r<round>_<A-D>.png,portraits\KRS_A.png,1,Attach the locked KRISHNA images when making it; owner approves as a variant. CE 1.216 (discus given at Khandava).
 P021,B03,1,ALT,wave 1 faces,KUN_D,portrait,prompt,-,-,refs\KUN_D\portrait_r<round>_<A-D>.png,portraits\KUN_D.png,1,CE 1.1.120.
@@ -37,7 +37,7 @@ P034,B05,1,DAY0,wave 1 objects,CR_BOAR,main,prompt,-,-,refs\CR_BOAR\main_r<round
 P035,B05,1,DAY0,wave 1 objects,CR_ELEPHANT_WAR,main,prompt,-,-,refs\CR_ELEPHANT_WAR\main_r<round>_<A-D>.png,plates\CR_ELEPHANT_WAR.png,1,"Two tusks, one trunk."
 P036,B05,1,DAY0,wave 1 objects,OBJ_MACE_BHIMA,main,prompt,-,-,refs\OBJ_MACE_BHIMA\main_r<round>_<A-D>.png,plates\OBJ_MACE_BHIMA.png,1,-
 P037,B06,1,DAY0,wave 1 objects,OBJ_MACE_DURYODHANA,main,prompt,-,-,refs\OBJ_MACE_DURYODHANA\main_r<round>_<A-D>.png,plates\OBJ_MACE_DURYODHANA.png,1,-
-P038,B06,1,TRAILER,wave 1 objects,OBJ_LAMP_CLAY,main,prompt,-,-,refs\OBJ_LAMP_CLAY\main_r<round>_<A-D>.png,plates\OBJ_LAMP_CLAY.png,3,-
+P038,B06,1,TRAILER,wave 1 objects,OBJ_LAMP_CLAY,main,prompt,-,-,refs\OBJ_LAMP_CLAY\main_r<round>_<A-D>.png,plates\OBJ_LAMP_CLAY.png,3,B49: rounds 1-2 gave a Roman lamp with a handle; this open diya is the design.
 P039,B06,1,TRAILER,wave 1 objects,OBJ_GREAT_BOW,main,prompt,-,-,refs\OBJ_GREAT_BOW\main_r<round>_<A-D>.png,plates\OBJ_GREAT_BOW.png,2,CE 1.176.
 P040,B06,1,TRAILER,wave 1 objects,CR_CRANE,main,prompt,-,-,refs\CR_CRANE\main_r<round>_<A-D>.png,plates\CR_CRANE.png,1,Yaksha first speaks as a crane (CE 3.296-297).
 P041,B06,1,TRAILER,wave 1 objects,OBJ_CHARIOT_KARNA,main,prompt,-,-,refs\OBJ_CHARIOT_KARNA\main_r<round>_<A-D>.png,plates\OBJ_CHARIOT_KARNA.png,1,"Banner CE 7.6.9, 8.7.7, 8.40.81. Swan-coloured horses 8.34.3, 8.35.19."
@@ -45,7 +45,7 @@ P042,B07,1,TEASER,wave 1 places,LOC_KURU_PLAIN,main,prompt,-,-,refs\LOC_KURU_PLA
 P043,B07,1,TEASER,wave 1 places,LOC_DYUTA_SABHA,main,prompt,-,-,refs\LOC_DYUTA_SABHA\main_r<round>_<A-D>.png,plates\LOC_DYUTA_SABHA.png,15,"CE 2.51.17-19 (thousand pillars, gold and lapis, hundred doors, crystal arches)."
 P044,B07,1,TEASER,wave 1 places,X_ARMY,main,prompt,-,-,refs\X_ARMY\main_r<round>_<A-D>.png,plates\X_ARMY.png,11,Same kit on both sides; banners differ by host.
 P045,B07,1,TEASER,wave 1 places,LOC_DHR_CHAMBER,main,prompt,-,-,refs\LOC_DHR_CHAMBER\main_r<round>_<A-D>.png,plates\LOC_DHR_CHAMBER.png,7,CE 1.1.95ff (after the war).
-P046,B07,1,TEASER,wave 1 places,X_KINGS,main,prompt,-,-,refs\X_KINGS\main_r<round>_<A-D>.png,plates\X_KINGS.png,6,Every face distinct; reject cloned faces.
+P046,B07,1,TEASER,wave 1 places,X_KINGS,main,prompt,-,-,refs\X_KINGS\main_r<round>_<A-D>.png,plates\X_KINGS.png,6,"Every face distinct; reject cloned faces. Draped silk and gold crowns, never Mughal or Rajput court coats and turbans (B47: rounds 1-2 failed on that)."
 P047,B07,1,TEASER,wave 1 places,LOC_ANTAHPURA,main,prompt,-,-,refs\LOC_ANTAHPURA\main_r<round>_<A-D>.png,plates\LOC_ANTAHPURA.png,2,CE 2.60.1-15.
 P048,B07,1,DAY0,wave 1 places,LOC_SVAYAMVARA_ARENA,main,prompt,-,-,refs\LOC_SVAYAMVARA_ARENA\main_r<round>_<A-D>.png,plates\LOC_SVAYAMVARA_ARENA.png,4,"CE 1.176.10-18, 1.176.34."
 P049,B07,1,DAY0,wave 1 places,LOC_INDRAKILA,main,prompt,-,-,refs\LOC_INDRAKILA\main_r<round>_<A-D>.png,plates\LOC_INDRAKILA.png,3,CE 3.38-41.
@@ -76,7 +76,7 @@ P073,B11,2,DAY0,wave 2 faces,DUR_C,full_length,prompt_full,portraits\DUR_C.png,D
 P074,B11,2,DAY0,wave 2 faces,GHT_A,full_length,prompt_full,portraits\GHT_A.png,GHT_A:portrait,refs\GHT_A\full_length_r<round>_<A-D>.png,portraits\GHT_A_full.png,1,"CE 7.150 (stone showers 7.150.70). Real actor look, never cartoon."
 P075,B11,2,DAY0,wave 2 faces,KRN_C,full_length,prompt_full,portraits\KRN_C.png,KRN_C:portrait,refs\KRN_C\full_length_r<round>_<A-D>.png,portraits\KRN_C_full.png,1,Born with armour and earrings (kavaca-kundala) until 3.294.
 P076,B11,2,TEASER,wave 2 faces,NAK_D,full_length,prompt_full,portraits\NAK_D.png,NAK_D:portrait,refs\NAK_D\full_length_r<round>_<A-D>.png,portraits\NAK_D_full.png,3,Must look different from Sahadeva.
-P077,B11,2,TEASER,wave 2 faces,SAH_D,full_length,prompt_full,portraits\SAH_D.png,SAH_D:portrait,refs\SAH_D\full_length_r<round>_<A-D>.png,portraits\SAH_D_full.png,3,Mole on LEFT cheekbone is his identity key.
+P077,B11,2,TEASER,wave 2 faces,SAH_D,full_length,prompt_full,portraits\SAH_D.png,SAH_D:portrait,refs\SAH_D\full_length_r<round>_<A-D>.png,portraits\SAH_D_full.png,3,Mole on LEFT cheekbone is his identity key. The LOCKED portrait decides the side: every later picture matches it (B48).
 P078,B11,2,TRAILER,wave 2 faces,YUD_E,portrait,prompt,portraits\YUD_D.png,YUD_D:portrait,refs\YUD_E\portrait_r<round>_<A-D>.png,portraits\YUD_E.png,2,CE 3.297.
 P079,B11,2,TRAILER,wave 2 faces,ARJ_C,portrait,prompt,portraits\ARJ_D.png,ARJ_D:portrait,refs\ARJ_C\portrait_r<round>_<A-D>.png,portraits\ARJ_C.png,1,CE 1.179 (disguised as a brahmin).
 P080,B11,2,TRAILER,wave 2 faces,DHM_A,full_length,prompt_full,portraits\DHM_A.png,DHM_A:portrait,refs\DHM_A\full_length_r<round>_<A-D>.png,portraits\DHM_A_full.png,1,"CE 2.71.7 (walks ahead chanting, holding kusha)."
@@ -96,7 +96,7 @@ P093,B14,2,TEASER,wave 2 places,LOC_KURU_PLAIN,second_view,prompt_full,plates\LO
 P094,B14,2,TEASER,wave 2 places,LOC_DYUTA_SABHA,second_view,prompt_full,plates\LOC_DYUTA_SABHA.png,LOC_DYUTA_SABHA:main,refs\LOC_DYUTA_SABHA\second_view_r<round>_<A-D>.png,plates\LOC_DYUTA_SABHA_2.png,15,"CE 2.51.17-19 (thousand pillars, gold and lapis, hundred doors, crystal arches)."
 P095,B14,2,TEASER,wave 2 places,X_ARMY,second_view,prompt_full,plates\X_ARMY.png,X_ARMY:main,refs\X_ARMY\second_view_r<round>_<A-D>.png,plates\X_ARMY_2.png,11,Same kit on both sides; banners differ by host.
 P096,B14,2,TEASER,wave 2 places,LOC_DHR_CHAMBER,second_view,prompt_full,plates\LOC_DHR_CHAMBER.png,LOC_DHR_CHAMBER:main,refs\LOC_DHR_CHAMBER\second_view_r<round>_<A-D>.png,plates\LOC_DHR_CHAMBER_2.png,7,CE 1.1.95ff (after the war).
-P097,B14,2,TEASER,wave 2 places,X_KINGS,second_view,prompt_full,plates\X_KINGS.png,X_KINGS:main,refs\X_KINGS\second_view_r<round>_<A-D>.png,plates\X_KINGS_2.png,6,Every face distinct; reject cloned faces.
+P097,B14,2,TEASER,wave 2 places,X_KINGS,second_view,prompt_full,plates\X_KINGS.png,X_KINGS:main,refs\X_KINGS\second_view_r<round>_<A-D>.png,plates\X_KINGS_2.png,6,"Every face distinct; reject cloned faces. Draped silk and gold crowns, never Mughal or Rajput court coats and turbans (B47: rounds 1-2 failed on that)."
 P098,B14,2,TEASER,wave 2 places,LOC_ANTAHPURA,second_view,prompt_full,plates\LOC_ANTAHPURA.png,LOC_ANTAHPURA:main,refs\LOC_ANTAHPURA\second_view_r<round>_<A-D>.png,plates\LOC_ANTAHPURA_2.png,2,CE 2.60.1-15.
 P099,B14,2,DAY0,wave 2 places,LOC_SVAYAMVARA_ARENA,second_view,prompt_full,plates\LOC_SVAYAMVARA_ARENA.png,LOC_SVAYAMVARA_ARENA:main,refs\LOC_SVAYAMVARA_ARENA\second_view_r<round>_<A-D>.png,plates\LOC_SVAYAMVARA_ARENA_2.png,4,"CE 1.176.10-18, 1.176.34."
 P100,B14,2,DAY0,wave 2 places,LOC_INDRAKILA,second_view,prompt_full,plates\LOC_INDRAKILA.png,LOC_INDRAKILA:main,refs\LOC_INDRAKILA\second_view_r<round>_<A-D>.png,plates\LOC_INDRAKILA_2.png,3,CE 3.38-41.

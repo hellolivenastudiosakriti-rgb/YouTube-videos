@@ -119,7 +119,7 @@ char('NAK_D', 'Nakula (dice hall)', 'नकुल',
 char('SAH_D', 'Sahadeva (dice hall)', 'सहदेव',
      'Fair, handsome, slighter than his twin, about 33: squarer face, narrow thoughtful eyes, straight level brows, small mole on the left cheekbone, straight hair in a tight knot, close-cropped beard; white-and-ochre silk, one gold earring, sword.',
      'a fair handsome Indian man of about thirty-three, slighter than his twin, with a squarer face, narrow thoughtful eyes, straight level brows, a small mole on the left cheekbone, straight hair in a tight knot, a close-cropped beard, white-and-ochre silk garments and a single gold earring',
-     'a sword in a scabbard at his side', '-', 'TO_MAKE', 'Mole on LEFT cheekbone is his identity key.')
+     'a sword in a scabbard at his side', '-', 'TO_MAKE', 'Mole on LEFT cheekbone is his identity key. The LOCKED portrait decides the side: every later picture matches it (B48).')
 char('SHK_B', 'Shakuni (dice hall)', 'शकुनि (सौबल)',
      'Lean, sharp-featured Gandhara prince about 60: pale skin, narrow clever light-brown eyes, hooked nose, thin lips with a slight habitual smile, thin pointed grey beard, long fingers with silver rings; dark wool shawl over black silk; dice pouch at the belt; walks normally.',
      'a lean sharp-featured man of about sixty from Gandhara with pale skin, narrow clever light-brown eyes, a hooked nose, thin lips with a slight habitual smile, a thin pointed grey beard, long slender fingers with silver rings, a dark wool shawl over black silk',
@@ -192,9 +192,10 @@ add('SHV_A', 'char', 'The radiant hunter (Kirata)', 'किरात',
 
 # ---------------- CROWDS ----------------
 add('X_KINGS', 'crowd', 'Kings and nobles', 'राजा और सामंत',
-    'Ancient Indian kings and nobles of many regions, varied faces, ages and skin tones, silk turbans and gold diadems, jewelled ornaments, many beard styles.',
-    place('a crowd of forty ancient Indian kings and nobles seated on carved tiers, varied faces, ages and skin tones, silk turbans in many colours, gold diadems, jewelled ornaments, many beard and moustache styles', 'medium-wide crowd reference'),
-    place('the same crowd of kings seen from the side', 'side view'), '-', 'TO_MAKE', 'Every face distinct; reject cloned faces.')
+    'Ancient Indian kings and nobles of many regions, varied faces, ages and skin tones; draped silk only: bare-chested under an upper cloth, pleated lower cloth with a jewelled girdle; gold crowns or diadems on tied-up hair, gold collars, armlets and earrings, flower garlands; many beard styles.',
+    place('a crowd of forty ancient Indian kings and nobles seated on carved stone tiers, every garment draped and wrapped silk: each man bare-chested under a fine silk upper cloth over one shoulder or both, a pleated silk lower cloth wrapped at the waist under a jewelled girdle, his hair tied up in a knot under a tall gold crown or a gold diadem, broad gold collars, gold armlets and bracelets, heavy gold earrings, sandal-paste marks on the chest and arms, garlands of fresh flowers; varied faces, ages and skin tones, many beard and moustache styles, every face different', 'medium-wide crowd reference'),
+    place('the same crowd of kings seen from the side', 'side view'), '-', 'TO_MAKE',
+    'Every face distinct; reject cloned faces. Draped silk and gold crowns, never Mughal or Rajput court coats and turbans (B47: rounds 1-2 failed on that).')
 add('X_ARMY', 'crowd', 'Soldiers of both hosts', 'सैनिक',
     'Ancient Indian infantry, archers with tall bamboo longbows, cavalry, chariots and elephants; quilted cotton and bronze-scaled armour; varied faces; coloured banners on tall poles.',
     place('a front rank of ancient Indian soldiers: archers with tall bamboo longbows, spearmen in quilted cotton and bronze-scaled armour, varied faces and skin tones, coloured banners on tall poles', 'medium-wide crowd reference'),
@@ -269,8 +270,9 @@ add('OBJ_GREAT_BOW', 'weapon', 'The svayamvara bow', 'स्वयंवर-ध�
     'Huge stiff ancient Indian bow of dark wood and horn, taller than a man, on a carved stand.',
     plate('a huge stiff bow of dark wood and horn, taller than a man, resting on a carved wooden stand', 'front view'), '-', '-', 'TO_MAKE', 'CE 1.176.')
 add('OBJ_LAMP_CLAY', 'object', 'Clay oil lamp', 'दीपक',
-    'Single clay oil lamp with a cotton wick on a carved wooden stand.',
-    plate('a single clay oil lamp with a small flame on a cotton wick, on a carved wooden stand', 'side view'), '-', '-', 'TO_MAKE', '-')
+    'Small open clay diya: a shallow hand-pinched terracotta bowl with one pinched spout, a cotton wick, ghee, a small flame; on a low carved wooden stand. An open bowl with no handle (Indian, never a Roman lamp).',
+    plate('a small open clay diya lamp: a shallow round hand-pinched bowl of plain red-brown terracotta the size of a palm, its rim pinched into one short spout where a twisted cotton wick rests with a small steady flame, golden ghee shining in the open bowl; it stands on a low carved dark-wood lamp stand with a round flat top', 'three-quarter view from slightly above'),
+    '-', '-', 'TO_MAKE', 'B49: rounds 1-2 gave a Roman lamp with a handle; this open diya is the design.')
 
 # ---------------- PLACES ----------------
 def loc(id_, en, hi, spec, master, reverse, notes, status='TO_MAKE'):

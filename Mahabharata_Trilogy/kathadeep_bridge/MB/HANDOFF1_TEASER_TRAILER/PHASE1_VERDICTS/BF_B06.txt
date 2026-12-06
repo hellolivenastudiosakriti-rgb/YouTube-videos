@@ -1,0 +1,6 @@
+# id: HT1-BF-B06 · version: 1.0 · date: 2026-12-06 · status: READY
+# Apply on the laptop: python tools\review_pack.py apply B06 PHASE1_VERDICTS\BF_B06.txt
+# Brain answer to FLAG OBJ_LAMP_CLAY:main (SELF_B06_r2: a Roman lamp with a handle every time).
+# Round 3 with a new prompt: an open clay diya on a carved stand (B49). Tier TRAILER: the teaser does not need it,
+# because NGT-03 is now made without NGT-02 (B49). Apply this file now; make the round with the trailer rows.
+REDO OBJ_LAMP_CLAY:main :: Product-style reference plate, three-quarter view from slightly above, of a small open clay diya lamp: a shallow round hand-pinched bowl of plain red-brown terracotta the size of a palm, its rim pinched into one short spout where a twisted cotton wick rests with a small steady flame, golden ghee shining in the open bowl; it stands on a low carved dark-wood lamp stand with a round flat top, standing alone on a plain mid-grey studio background, soft even studio light, every detail of shape, material and ornament sharp. Photorealistic, real materials: carved wood, bronze, gold, horn, hide and natural shell as stated; full-bleed 16:9, no text or writing anywhere.

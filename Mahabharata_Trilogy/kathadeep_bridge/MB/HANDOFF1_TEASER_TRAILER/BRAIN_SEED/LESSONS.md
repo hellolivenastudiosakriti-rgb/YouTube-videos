@@ -1,5 +1,5 @@
 # BRAIN · LESSONS
-id: HT1-BRAIN-LESSONS · version: 1.3 · date: 2026-12-05 · status: READY
+id: HT1-BRAIN-LESSONS · version: 1.4 · date: 2026-12-06 · status: READY
 
 One line per lesson: what went wrong → the rule. Any agent proposes; the DIRECTOR appends.
 
@@ -43,3 +43,7 @@ One line per lesson: what went wrong → the rule. Any agent proposes; the DIREC
 | B15 | the owner picked a v3 take with direction tags, but el_capped sent every line on multilingual_v2 → a LOCKED voice names its model in `settings`, and production uses the audition's model and text (el_capped 1.2) |
 | B16 | the locked old voice ran 5.6 s where the words/pace estimate gave 3.8 s → time a cut from a measured take before its slots are final; stt checks every take against its slot (el_capped 1.3) |
 | B17 | the pick rule failed the ✦ mark that Google puts on every image from our accounts, so no take could pass → try every new rule on a real take from the platform before it ships |
+| B18 | the kings' crowd prompt named turbans and jewels but no garment, and two rounds came out in Mughal court coats → a prompt for people names every garment; whatever it leaves out, the model fills with its most common picture |
+| B19 | Sahadeva's sheet put his mole on the other cheek in two rounds; "left" can mean the viewer's left or his own → a one-sided mark follows the LOCKED portrait ("exactly as in the attached portrait, never mirrored"), never a side word |
+| B20 | a take made with attached images can carry a second ✦ copied from them, next to Google's own → check all four corners (check 1); a prompt the Brain writes for attached images ends with "Do not copy the small star mark from the corner of any attached image" |
+| B21 | one eye close-up waited on a scene master that needed three more unlocked rows (Sañjaya's full-length and sheet, the lamp) → a close-up that needs only a face and a light can be made alone; check the chain behind a master before a cut depends on it |

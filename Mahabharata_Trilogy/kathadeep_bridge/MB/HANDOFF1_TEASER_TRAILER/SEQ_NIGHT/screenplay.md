@@ -6,15 +6,15 @@ Shoot unit: every shot below is generated once and used by the teaser, trailer a
 ## S1 the lament
 
 **TT-NGT-01** (ALT) · ON · 10 s × 3 · Vids W2
-Medium close-up, 50 mm lens, of the old blind king seated on a carved wooden seat at screen-left of the low dark palace chamber at night with carved sal-wood pillars and lime-plastered walls, facing screen-right, eyes open but pale and clouded, head tilted to listen, long white beard, plain white silk; the warm flame of one clay oil lamp at the right edge lights one side of his face; deep shadows; the dark ceiling stays plain. Split light: the lamp lights only the side of his face toward it; the other half falls into darkness. Keep the set, the light direction, the time of day, the colour palette and every costume and ornament exactly as in the attached earlier frames of this scene.
+Medium close-up, 50 mm lens, of the old blind king seated on a carved wooden seat at screen-left of the low dark palace chamber at night with carved sal-wood pillars and lime-plastered walls, facing screen-right, eyes open but pale and clouded, head tilted to listen, long white beard, plain white silk; the warm flame of one small open clay lamp at the right edge lights one side of his face; deep shadows; the dark ceiling stays plain. Split light: the lamp lights only the side of his face toward it; the other half falls into darkness. Keep the set, the light direction, the time of day, the colour palette and every costume and ornament exactly as in the attached earlier frames of this scene.
 > **DHR_C** (TL20, CE 1.1.96, V): "संजय… मेरी सारी बात सुनो। और मुझमें दोष मत ढूँढो।"  
 > *Delivery:* pleading
 
 **TT-NGT-02** · AC · 8 s × 2 · Vids W2
-Wide shot, 35 mm lens, of the low dark palace chamber at night with carved sal-wood pillars and lime-plastered walls: the old blind king on a carved wooden seat at screen-left facing screen-right, and the lean bard in a white turban on a low stool at screen-right facing him, one clay oil lamp on a carved stand between them throwing huge shadows of both men on the walls; carved window screens open onto the dark night; the dark ceiling stays plain. Composition: frame within a frame, the two men seen between two dark carved sal-wood pillars in the soft foreground.
+Wide shot, 35 mm lens, of the low dark palace chamber at night with carved sal-wood pillars and lime-plastered walls: the old blind king on a carved wooden seat at screen-left facing screen-right, and the lean bard in a white turban on a low stool at screen-right facing him, one small open clay lamp on a carved stand between them throwing huge shadows of both men on the walls; carved window screens open onto the dark night; the dark ceiling stays plain. Composition: frame within a frame, the two men seen between two dark carved sal-wood pillars in the soft foreground.
 
 **TT-NGT-03** · AC · 8 s × 2 · Vids W2
-Extreme close-up, 100 mm lens, of the old blind king's eyes, open, pale and clouded, unfocused, deep lines around them, a tiny reflection of a lamp flame in each eye, warm flickering light from screen-right, deep darkness around. Split light: lamp on one side only, the other side of his face in darkness. Keep the set, the light direction, the time of day, the colour palette and every costume and ornament exactly as in the attached earlier frames of this scene.
+Extreme close-up, 100 mm lens, of the old blind king's eyes, open, pale and clouded, unfocused, deep lines around them, a tiny reflection of a lamp flame in each eye, warm flickering light from screen-right, deep darkness around. Split light: lamp on one side only, the other side of his face in darkness.
 
 ## S2 no hope
 
@@ -36,4 +36,4 @@ Medium close-up, 50 mm lens, of the lean bard in a white turban with a small gol
 > *Delivery:* calm, low, merciful and merciless at once
 
 **TT-NGT-07** · AC · 6 s × 2 · Vids W2
-Close-up, 85 mm lens, of one clay oil lamp on a carved wooden stand in the dark chamber at night, its small flame bending in a draught; beyond it, out of focus, the dark shape of the old king's carved seat; deep shadows; the dark ceiling stays plain. Keep the set, the light direction, the time of day, the colour palette and every costume and ornament exactly as in the attached earlier frames of this scene.
+Close-up, 85 mm lens, of one small open clay diya, a hand-pinched terracotta bowl with one spout, on a carved wooden stand in the dark chamber at night, its small flame bending in a draught; beyond it, out of focus, the dark shape of the old king's carved seat; deep shadows; the dark ceiling stays plain. Keep the set, the light direction, the time of day, the colour palette and every costume and ornament exactly as in the attached earlier frames of this scene.

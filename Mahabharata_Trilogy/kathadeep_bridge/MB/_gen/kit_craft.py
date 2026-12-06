@@ -332,7 +332,18 @@ def sheet_prompt(cid, photo):
             'skin tone, costume, jewellery and hair in every view, on one plain mid-grey background: five full-length views in a row '
             '(front, three-quarter left, left profile, three-quarter right, back) at the same scale, and below them four head-and-'
             'shoulder close-ups (neutral, anger, grief, quiet resolve). Soft even studio light, every detail of face, fabric and ornament '
-            'sharp. ' + photo + ' No labels, no numbers, no letters anywhere.')
+            'sharp. ' + photo + ' No labels, no numbers, no letters anywhere.' + (' ' + SHEET_EXTRA[cid] if cid in SHEET_EXTRA else ''))
+
+
+# B48: one-sided marks follow the LOCKED portrait, never a side word (two sheet rounds came out mirrored)
+SHEET_EXTRA = {
+    'SAH_D': ('His small cheekbone mole and his single gold earring stay on exactly the same side of his face as in the attached '
+              'portrait, in every view and every close-up; the face is never mirrored. Do not copy the small star mark from the '
+              'corner of any attached image.'),
+}
+# B49: frames made without their scene master. TT-NGT-03 is an eye close-up: the face plates and the lamp light carry it,
+# so the teaser does not wait for NGT-02 (Sanjaya's full-length and sheet, the lamp).
+NO_ANCHOR = {'TT-NGT-03': 'an eye close-up; the face plates and the lamp light carry it (B49)'}
 
 
 def _cam_id(text):
@@ -415,7 +426,7 @@ def apply_craft(S, A, photo, frame_tail, look, edits):
             if frame_tail not in s['frame_prompt']:
                 problems.append('%s: frame tail missing' % s['shot'])
             master = dn[13]
-            if s['shot'] != master:
+            if s['shot'] != master and s['shot'] not in NO_ANCHOR:
                 add = (add + ' ' + CONT_SENTENCE).strip()
             if add:
                 s['frame_prompt'] = s['frame_prompt'].replace(frame_tail, add + ' ' + frame_tail)
@@ -444,7 +455,7 @@ def apply_craft(S, A, photo, frame_tail, look, edits):
             anchors.append('F-' + ep)
         if i > 0 and lst[i - 1] != master:
             anchors.append('F-' + lst[i - 1])
-        anchors = list(dict.fromkeys(anchors))[:3]
+        anchors = [] if s['shot'] in NO_ANCHOR else list(dict.fromkeys(anchors))[:3]
         refs = [r for r in s['refs'].split(';') if r not in ('', '-')]
         chars_in = [r for r in refs if r in chars]
         locs = [l for l in re.findall(r'\[(LOC_[A-Z_]+)\]', DNA[s['dna']][0]) if l not in refs]
@@ -452,7 +463,9 @@ def apply_craft(S, A, photo, frame_tail, look, edits):
         s['make_order'] = '%s %d/%d' % (s['dna'], i + 1, len(lst))
         s['anchor'] = ';'.join(anchors) or '-'
         s['ref_stack_frame'] = ';'.join(list(dict.fromkeys(stack))[:14])
-        if s['shot'] in CHAIN_C2:
+        if s['shot'] in NO_ANCHOR:
+            s['chain'] = 'J0 made alone, without the scene master: ' + NO_ANCHOR[s['shot']]
+        elif s['shot'] in CHAIN_C2:
             s['chain'] = 'J2 continuous action from %s' % CHAIN_C2[s['shot']]
         elif s['shot'] == master:
             s['chain'] = 'M scene master (make first)'
