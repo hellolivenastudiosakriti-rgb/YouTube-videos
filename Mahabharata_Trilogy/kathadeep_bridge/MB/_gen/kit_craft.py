@@ -246,6 +246,9 @@ DESIGN = {
  'TT-HALL-09': ('Slow push-in', 'Static shot with the horizon tilted about ten degrees: the camera holds perfectly still at that tilt', '', 'Dutch angle: the camera is rolled about ten degrees so the golden pillars lean.', '', 'The only Dutch angle: the moral order tilts while he laughs.'),
  'TT-HALL-10': ('Slow crane up and back', 'Slow crane up and back away from her, the hall widening and the seated crowd shrinking around her', 'LT_THEATRICAL', '', 'A single shaft of sunlight from a high crystal arch falls on her alone like a spotlight; the crowd around her sinks into shadow.', 'Crane out + spotlight: alone in a full hall.'),
  'TT-HALL-11': ('Slow track right along the row', 'Slow lateral dolly to the right along the row at eye level, the brothers\' faces passing one by one', '', '', '', 'Five reactions in one move.'),
+ 'TT-HALL-14': (None, None, '', '', '', 'The pull (B69): only a hand and the taut cloth, never her body.'),
+ 'TT-HALL-15': (None, None, '', '', '', 'Stripped of their upper garments (CE 2.61.39): five men who cannot move.'),
+ 'TT-HALL-16': (None, None, 'LT_THEATRICAL', '', '', 'Her cry in a single shaft of light; the cut lands on the cry (B69).'),
  'TT-HALL-12': (None, None, 'LT_WINDOW', 'Perfectly centred symmetrical composition.', '', 'Scene master: set, light and positions for every HALL frame.'),
  'TT-FLD-01': (None, None, 'LT_BLUE', '', '', 'Scene master for the field.'),
  'TT-FLD-02': (None, None, 'LT_RIM', '', 'The low sun rising behind him rims his white hair, beard and the conch with gold; his face stays in soft shadow.', 'Backlit grandsire: the Kaurava side has the sun behind it.'),
@@ -370,20 +373,46 @@ _ARJ_EDIT = ("The first attached image is the current frame of this very shot: k
              "and every other person, horse and object exactly as in it, and keep the archer-prince's pose and gesture; change "
              "only the archer-prince himself, so that his face, hair, crown, armour and ornaments match his attached new reference "
              "portrait exactly: youthful, radiant and noble, never a grim soldier.")
-_ARJ_EDIT_HALL = ("The first attached image is the current frame of this very shot: keep its framing, set, light, colours and the "
-                  "other four brothers exactly as in it; change only the clean-shaven archer with the thin moustache, the third "
-                  "brother in the row, so that his face, hair, crown and ornaments match his attached new reference portrait "
-                  "exactly: youthful, radiant and noble, his jaw set.")
+_HALL_LOSS = "They lost their ornaments at the dice: no crown, diadem, earring, necklace, pearl or armlet on any of them."   # B69, CE 2.58.9-10
+_ARJ_EDIT_HALL = ("The first attached image is the current frame of this very shot: keep its framing, set, light, colours, every "
+                  "brother's pose and silk garments, and the other four brothers' faces exactly as in it; change only two things: "
+                  "the clean-shaven archer with the thin moustache, the third brother in the row, gets the face and hair of his "
+                  "attached new reference portrait exactly (youthful, radiant and noble, his jaw set); and all five brothers lose "
+                  "every crown, diadem, earring, necklace, pearl and armlet, so that they sit bare-headed with no jewellery at all. "
+                  + _HALL_LOSS)
 EDIT_OWN = {
     'TT-FLD-03': (_ARJ_EDIT, ['ARJ_H']), 'TT-FLD-05': (_ARJ_EDIT, ['ARJ_H']), 'TT-FLD-07': (_ARJ_EDIT, ['ARJ_H']),
     'TT-FLD-09': (_ARJ_EDIT, ['ARJ_H']), 'TT-FLD-11': (_ARJ_EDIT, ['ARJ_H']), 'TT-FLD-04': (_ARJ_EDIT, ['ARJ_H']),
     'TT-HALL-11': (_ARJ_EDIT_HALL, ['ARJ_D']),
+    # B69: the royals' clothing checked against the CE: ornaments lost at the dice (2.58.9-10), upper garments thrown off (2.61.39)
+    'TT-HALL-03': ("The first attached image is the current frame of this very shot: keep its framing, set, light, colours, the "
+                   "king's face, expression, pose and white silk, and the two brothers behind him exactly as in it; change only "
+                   "their ornaments: take away the king's gold diadem, his pearls and every piece of his jewellery so that he sits "
+                   "bare-headed with his own hair, and take every crown, earring, necklace and armlet off the two brothers behind "
+                   "him. " + _HALL_LOSS, []),
+    'TT-HALL-08': ("The first attached image is the current frame of this very shot: keep its framing, low camera angle, set, "
+                   "light, colours, the giant prince's face, pose, clenched fists and red cloth hair band, and every person's place "
+                   "exactly as in it; change only the clothes: the giant prince and the brothers seated behind him have thrown off "
+                   "their upper garments, so they are bare-chested in their lower garments, bare-headed, with no crown, armlet, "
+                   "necklace or any jewellery; the giant's bare body as huge and powerful as his build.", []),
     'TT-HALL-06': ("The first attached image is the current frame of this very shot: keep everything in it exactly, the framing, "
                    "light, chamber, her face, expression, garment and pose; change only her hair, binding all of it into one long, "
                    "thick, neatly plaited braid that falls forward over her right shoulder down to her knees.", []),
     'TT-HALL-10': ("The first attached image is the current frame of this very shot: keep everything in it exactly, the framing, "
                    "light, hall, kings, her garment and pose; change only her hair into one long thick braid falling forward over "
                    "her right shoulder to her knees, with a few strands torn loose around her face.", []),
+}
+
+# B69: anchors chosen by hand where the shot before in the cut is the wrong picture to copy (her garment, not bare-chested men)
+ANCHOR_FROM = {'TT-HALL-14': 'TT-HALL-10', 'TT-HALL-16': 'TT-HALL-10'}
+# B69: clips whose start frame changed the costume take no portrait in the motion stack (the LOCKED portraits still wear the ornaments)
+START_ONLY = {'TT-HALL-03', 'TT-HALL-08', 'TT-HALL-11', 'TT-HALL-15'}
+# B69: a new frame made as an edit of another shot's finished frame (same people, same places; only the change is new)
+EDIT_FROM = {
+    'TT-HALL-15': ('TT-HALL-11', "The first attached image shows these same five brothers in this same hall: keep its framing, camera, set, "
+                   "light, colours and every brother's face, hair and place exactly as in it; change only their clothes and posture: "
+                   "each has thrown off his upper garment, which lies crumpled on the floor before him, so they sit bare-chested in "
+                   "their lower garments, bare-headed, with no jewellery; heads bowed, the giant's fists clenched on his knees."),
 }
 
 
@@ -479,6 +508,8 @@ def apply_craft(S, A, photo, frame_tail, look, edits):
                 s['frame_prompt'] = s['frame_prompt'].replace(frame_tail, add + ' ' + frame_tail)
             if s['shot'] in EDIT_OWN:   # the edit instruction leads; the shot as it must look follows
                 s['frame_prompt'] = EDIT_OWN[s['shot']][0] + ' The shot as it must look: ' + s['frame_prompt']
+            elif s['shot'] in EDIT_FROM:   # B69
+                s['frame_prompt'] = EDIT_FROM[s['shot']][1] + ' The shot as it must look: ' + s['frame_prompt']
     # 3. make order, anchors, chains, reference stacks
     def key(s):
         dn = DNA[s['dna']]
@@ -499,13 +530,13 @@ def apply_craft(S, A, photo, frame_tail, look, edits):
         anchors = []
         if s['shot'] != master and master in by:
             anchors.append('F-' + master)
-        ep = CHAIN_C2.get(s['shot']) or edit_prev.get(s['shot'])
+        ep = CHAIN_C2.get(s['shot']) or ANCHOR_FROM.get(s['shot']) or edit_prev.get(s['shot'])
         if ep in NO_ANCHOR:
             ep = None  # a shot made alone in its own light never anchors another shot (B56: WAR-14 is dusk, WAR-02 midday)
         if ep and by.get(ep, {}).get('dna') == s['dna'] and ep in lst[:i]:
             anchors.append('F-' + ep)
         prev = [x for x in lst[:i] if x != master and x not in NO_ANCHOR]
-        if prev:
+        if prev and s['shot'] not in ANCHOR_FROM:
             anchors.append('F-' + prev[-1])
         anchors = [] if s['shot'] in NO_ANCHOR else list(dict.fromkeys(anchors))[:3]
         refs = [r for r in s['refs'].split(';') if r not in ('', '-')]
@@ -516,6 +547,8 @@ def apply_craft(S, A, photo, frame_tail, look, edits):
                  + [c + ':full_length' for c in chars_in if c in NO_SHEET] + [r for r in refs if r not in chars] + locs)
         if s['shot'] in EDIT_OWN:   # B64-B65: the frame itself, then only the new reference of the person who changes
             stack = ['F-' + s['shot']] + EDIT_OWN[s['shot']][1]
+        elif s['shot'] in EDIT_FROM:   # B69: only the finished frame it is an edit of
+            stack = ['F-' + EDIT_FROM[s['shot']][0]]
         s['make_order'] = '%s %d/%d' % (s['dna'], i + 1, len(lst))
         s['anchor'] = ';'.join(anchors) or '-'
         s['ref_stack_frame'] = ';'.join(list(dict.fromkeys(stack))[:14])
@@ -529,9 +562,11 @@ def apply_craft(S, A, photo, frame_tail, look, edits):
             s['chain'] = 'J1 same scene as %s' % ep
         else:
             s['chain'] = 'J0 new scene in the cut' if pos.get(s['shot']) is not None else 'J1 ALT (same scene anchors)'
+        if s['shot'] in EDIT_FROM:
+            s['chain'] = 'J1 an edit of the finished frame of %s (B69): make it after that frame' % EDIT_FROM[s['shot']][0]
         mot = ['START=F-' + s['shot']]
         refs_m = ['SHEET_' + c for c in chars_in if c in sheets and c not in NO_SHEET and c not in SHEET_STALE][:2] + chars_in[:2]
-        if refs_m:
+        if refs_m and s['shot'] not in START_ONLY:
             mot.append('REF=' + ','.join(dict.fromkeys(refs_m)))
         if s['shot'] in CHAIN_C2:
             mot.append('CLIP=last 3 s of %s (Omni only)' % CHAIN_C2[s['shot']])

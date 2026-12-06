@@ -15,7 +15,7 @@ line('L02', 'YUD_D', 'ON', 'ऐसी पांचाली को दाँव 
      'hollow, quiet, each word costs him; eyes lift only on "सौबल"', 1.9)
 line('L03', 'SHK_B', 'ON', 'जितम्!', '2.58.43', 'V', 'a triumphant whisper, eyes flicking up; then a slow wicked smile and a soft, low laugh (2.58.43 jitakāśī madotkaṭaḥ: flushed with victory, drunk with pride; both are our reading)', 1.2, sub='जीत लिया!')
 line('L04', 'DRP_C', 'ON', 'सभा में उस जुआरी से पूछो — पहले तुमने किसे हारा था — स्वयं को, या मुझे?', '2.60.7', 'V',
-     'low, steady, burning; no tears; the last three words slow and separate', 2.0)
+     'fierce and fast, her voice shaking with fury: rising to a shout on "पहले तुमने किसे हारा था", then the last three words a burning cry, slow and separate; never sobbing (B69: the owner wants it more intense)', 2.0)
 line('L04b', 'DRP_C', 'ON', 'पहले तुमने किसे हारा था — स्वयं को, या मुझे?', '2.60.7', 'V', 'tail of L04 (same take, cut at the first dash)', 2.0,
      note='Not a new recording: the edit starts the HALL-06 take at the first dash.')
 line('L04c', 'DRP_C', 'ON', 'स्वयं को, या मुझे?', '2.60.7', 'V', 'last three words of the L04 take', 2.0, note='Bumper cut.')
@@ -26,14 +26,19 @@ line('L06', 'BHM_D', 'ON', 'इस पापी की छाती चीरक
      note='The CE oath is conditional ("may I not reach my forefathers\' path if I do not..."); condensed to its promise. The full oath stays for Film 1.')
 line('L07', 'ARJ_H', 'ON', 'राज्य से हमें क्या, गोविंद? भोगों से क्या — जीवन से भी क्या?', '6.23.32', 'V',
      'breaking with grief, fast at first then slowing; hands open', 2.0)
+line('L12', 'DRP_C', 'ON', 'गोविंद!', '5.58.21', 'V',
+     'one desperate, piercing cry to the one who is far away, the voice cracking at its height; eyes shut, face lifted; never sobbing', 1.0,
+     note='B69. CE 5.58.21: Kṛṣṇa says this debt never leaves his heart, that Kṛṣṇā cried "Govinda!" to him while he was far away. '
+          'The Sabhā text does not place the cry; we place it as Duḥśāsana pulls at her garment (2.61.40). Her long prayer (2.544*) is '
+          'NOT CE and is never used; no Kṛṣṇa and no miracle on screen in the teaser.')
 line('L08', 'KRISHNA', 'OFF', 'कालोऽस्मि लोकक्षयकृत् प्रवृद्धः।', '6.33.32', 'V',
      'calm, vast, unhurried; light reverb; never shouted', 1.2)
 line('L09', 'KRISHNA', 'OFF', 'मैं काल हूँ — लोकों का नाश करने वाला, बढ़ा हुआ।', '6.33.32', 'V',
      'same voice and space as L08, a touch closer', 2.0, note='Hindi meaning of L08 in the same voice (U5).')
 line('L10', 'DHR_C', 'OFF', 'धर्मक्षेत्रे कुरुक्षेत्रे… किमकुर्वत, संजय?', '6.23.1', 'V',
-     'a dry old whisper, close to the microphone', 0.78, note='Abridged verse (pādas a, b, d). Pace from the locked voice: the tool take ran 5.6 s; keep a take of 5.6 s or less (B44).')
+     'a dry old whisper, close to the microphone', 0.78, sub='धर्मक्षेत्र, कुरुक्षेत्र में… उन्होंने क्या किया, संजय?', note='Abridged verse (pādas a, b, d). Pace from the locked voice: the tool take ran 5.6 s; keep a take of 5.6 s or less (B44). In the teasers it ends the film alone, its Hindi meaning only in the subtitle (B69, the owner: a spoken meaning drags the end).')
 line('L11', 'DHR_C', 'OFF', 'धर्मक्षेत्र, कुरुक्षेत्र में… उन्होंने क्या किया, संजय?', '6.23.1', 'V',
-     'the same whisper, breaking on "क्या किया"', 1.56, note='Hindi meaning of L10 in the same voice (U5). Pace from the locked voice: the audition take ran 6.0 s; the picked take (B66) runs 4.86 s; keep a take of 5.0 s or less (B44, B68: the sung title needs the time).')
+     'the same whisper, breaking on "क्या किया"', 1.56, note='Not in the teasers (B69, the owner): L10 ends them with its meaning in the subtitle. Hindi meaning of L10 in the same voice (U5). Pace from the locked voice: the audition take ran 6.0 s; the picked take (B66) runs 4.86 s; keep a take of 5.0 s or less (B44, B68: the sung title needs the time).')
 line('W01', 'X_KINGS', 'WALLA', 'धिक्… धिक्…', '2.58.38', 'V', 'three or four old men, low, overlapping, under the picture', 1.0,
      note='Layer of 3-4 elder voices (TTS), at -30 LUFS under HALL-04.')
 

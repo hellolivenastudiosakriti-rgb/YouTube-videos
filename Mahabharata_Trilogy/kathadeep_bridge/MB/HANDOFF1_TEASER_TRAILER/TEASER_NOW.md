@@ -1,11 +1,12 @@
 # TEASER_NOW: make the teaser now, start to finish
-id: HT1-TEASER-NOW · version: 1.9 · date: 2026-12-06 · status: READY
+id: HT1-TEASER-NOW · version: 2.0 · date: 2026-12-06 · status: READY
 
 The owner's order (5 Dec; B39, B41): the script is OK (G1), the voices are picked: make the teaser now. This page is the DIRECTOR's whole path, in order; it replaces earlier chat messages and STATE's "next five actions". The trailer waits. Where this page is silent, `START_HERE.md` holds.
 
 **6 Dec, night (B53-B58):** new faces for Draupadī and Arjuna, Arjuna's chariot fixed, scene 30 is the Māhendra arrow, the elders sit on thrones.
 **6 Dec, late night (B59-B63): the Grand Look** (`CINEMA_CRAFT/GRAND_LOOK.md`): Bhīṣma's chariot, the hosts, the plain, the dice hall and both chambers made again (§1b), then every teaser frame except FLD-08 (§3b). Run §0, §1a, §1b, §3b and §4 in one go, up to the animatic STOP; nothing on the way waits for the owner.
 **6 Dec, last (B64-B67): go on with `TEASER_PREVIEW.md`**: Arjuna's aura, Draupadī's braid, the Brain's sound pack, the whole teaser from frames, then clips. It replaces §4 and STOP 3.
+**6 Dec, later (B69): `TEASER_PREVIEW.md` v1.2**: no spoken Hindi after the last Sanskrit line, Draupadī's question fiercer, her cry "गोविंद!" as the garment is pulled (a hand and the cloth only), the Pāṇḍavas bare-headed with no jewellery after the dice; pack v2.
 
 ## 0. Start (every session)
 1. `cd <ROOT>\HT1`, `git restore .`, `git pull --ff-only`. Once the repo is private, Git asks once for a GitHub sign-in in the browser (the owner's GitHub; Git Credential Manager keeps it). Never a token in chat or in a file.

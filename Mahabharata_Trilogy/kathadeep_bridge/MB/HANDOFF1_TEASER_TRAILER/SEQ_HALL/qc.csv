@@ -30,7 +30,7 @@ TT-HALL-03,TEXT,"no letters, logos or modern objects anywhere",none visible
 TT-HALL-03,WORDS,speech-to-text of the STS output equals the line,every word exact (lexicon respellings allowed)
 TT-HALL-03,LIPS,lips match the STS voice,no visible slip > 2 frames
 TT-HALL-03,SILENT,everyone else keeps lips closed,yes
-TT-HALL-03,S1,"Yudhishthira face (golden-fair, full beard, diadem)",true in the chosen take
+TT-HALL-03,S1,"Yudhishthira face (golden-fair, full beard), bare-headed, no gold on him or his brothers (B69: ornaments lost at the dice, CE 2.58.9-10)",true in the chosen take
 TT-HALL-03,S2,two brothers behind out of focus,true in the chosen take
 TT-HALL-03,S3,9 words exact,true in the chosen take
 TT-HALL-04,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
@@ -86,7 +86,7 @@ TT-HALL-08,TEXT,"no letters, logos or modern objects anywhere",none visible
 TT-HALL-08,WORDS,speech-to-text of the STS output equals the line,every word exact (lexicon respellings allowed)
 TT-HALL-08,LIPS,lips match the STS voice,no visible slip > 2 frames
 TT-HALL-08,SILENT,everyone else keeps lips closed,yes
-TT-HALL-08,S1,"Bhima giant frame, red hair band",true in the chosen take
+TT-HALL-08,S1,"Bhima giant frame, bare-chested, no gold (B69, CE 2.61.39), red cloth hair band",true in the chosen take
 TT-HALL-08,S2,fist to chest on last word,true in the chosen take
 TT-HALL-08,S3,9 words exact,true in the chosen take
 TT-HALL-09,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
@@ -111,7 +111,7 @@ TT-HALL-11,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in
 TT-HALL-11,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
 TT-HALL-11,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
 TT-HALL-11,TEXT,"no letters, logos or modern objects anywhere",none visible
-TT-HALL-11,S1,exactly five brothers,true in the chosen take
+TT-HALL-11,S1,"exactly five brothers, bare-headed, no jewellery (B69)",true in the chosen take
 TT-HALL-11,S2,"twins look different (Nakula: long loose wavy hair, blue-and-white",true in the chosen take
 TT-HALL-11,S3,"Sahadeva: a tight knot, close-cropped beard, white-and-ochre)",true in the chosen take
 TT-HALL-11,S4,Bhima biggest,true in the chosen take
@@ -135,6 +135,37 @@ TT-HALL-13,S1,"one right hand, five fingers, three silver rings",true in the cho
 TT-HALL-13,S2,exactly two dice,true in the chosen take
 TT-HALL-13,S3,slow motion,true in the chosen take
 TT-HALL-13,S4,the dice fly toward the lens,true in the chosen take
+TT-HALL-14,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-HALL-14,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-HALL-14,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-HALL-14,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-HALL-14,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-HALL-14,S1,"one right hand, five fingers, gold rings and armlet",true in the chosen take
+TT-HALL-14,S2,"only the hand and the cloth, no body and no face",true in the chosen take
+TT-HALL-14,S3,the cloth plain unbleached cotton like her garment,true in the chosen take
+TT-HALL-15,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-HALL-15,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-HALL-15,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-HALL-15,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-HALL-15,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-HALL-15,S1,exactly five brothers with the faces and places of HALL-11,true in the chosen take
+TT-HALL-15,S2,"bare-chested, bare-headed, no jewellery",true in the chosen take
+TT-HALL-15,S3,upper garments on the floor,true in the chosen take
+TT-HALL-15,S4,twins look different,true in the chosen take
+TT-HALL-16,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-HALL-16,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-HALL-16,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-HALL-16,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-HALL-16,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-HALL-16,WORDS,speech-to-text of the STS output equals the line,every word exact (lexicon respellings allowed)
+TT-HALL-16,LIPS,lips match the STS voice,no visible slip > 2 frames
+TT-HALL-16,SILENT,everyone else keeps lips closed,yes
+TT-HALL-16,S1,Draupadi face as her LOCKED portrait,true in the chosen take
+TT-HALL-16,S2,"fully covered, garment over both shoulders, both hands holding it at her chest",true in the chosen take
+TT-HALL-16,S3,no other person and no hand in the frame,true in the chosen take
+TT-HALL-16,S4,braid over the right shoulder with loose strands (B65),true in the chosen take
+TT-HALL-16,S5,one word exact,true in the chosen take
+TT-HALL-16,S6,dignity,true in the chosen take
 TT-HALL-13V,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
 TT-HALL-13V,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
 TT-HALL-13V,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
@@ -178,6 +209,6 @@ TT-HALL-08V,TEXT,"no letters, logos or modern objects anywhere",none visible
 TT-HALL-08V,WORDS,speech-to-text of the STS output equals the line,every word exact (lexicon respellings allowed)
 TT-HALL-08V,LIPS,lips match the STS voice,no visible slip > 2 frames
 TT-HALL-08V,SILENT,everyone else keeps lips closed,yes
-TT-HALL-08V,S1,"Bhima giant frame, red hair band",true in the chosen take
+TT-HALL-08V,S1,"Bhima giant frame, bare-chested, no gold (B69, CE 2.61.39), red cloth hair band",true in the chosen take
 TT-HALL-08V,S2,fist to chest on last word,true in the chosen take
 TT-HALL-08V,S3,9 words exact,true in the chosen take

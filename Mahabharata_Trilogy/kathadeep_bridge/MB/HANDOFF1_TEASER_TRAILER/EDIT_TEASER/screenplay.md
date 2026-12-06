@@ -19,25 +19,28 @@ Runtime 1:30.0 (90.0 s) + 5 s disclaimer. Time = start of the row. **[flash] [wh
 | 0:26.5 | TT-HALL-07 · no answer | **BHS_C** ON "धर्म सूक्ष्म है… मैं तुम्हारे प्रश्न का उत्तर नहीं दे सकता।" · *L-cut: his answer runs on over her.* · *L-cut 2.20 s* |
 | 0:29.5 | TT-HALL-10 · alone | *She stands alone in the hall while he answers.* |
 | 0:31.7 | TT-HALL-07 · cannot answer (same take) | *Back on him, the same take: he lifts his eyes on the last words.* |
-| 0:34.3 | CARD "एक प्रश्न," | fx: SFX_SUB_HIT |
-| 0:35.8 | TT-HALL-08 · the vow | **BHM_D** ON "इस पापी की छाती चीरकर — मैं इसका रक्त पीऊँगा!" · fx: SFX_CHEST_HIT · *Hold. Fist to chest on the last word; smash to the card.* |
-| 0:43.2 | CARD "जिसका उत्तर…" | fx: SFX_SUB_HIT |
-| 0:44.7 | TT-FLD-01 · armies | *Letterbox opens to full 16:9 (scale). The camera dives into the dust.* |
-| 0:47.2 | **[wipe]** TT-FLD-02 · grandsire | fx: SFX_CONCH_BHISHMA · *He rises out of the dust.* |
-| 0:49.2 | TT-FLD-10 · the conch | *Slow motion: the blast moves the dust.* |
-| 0:50.7 | TT-FLD-03 · conches | fx: SFX_CONCH_PANCAJANYA, SFX_CONCH_DEVADATTA |
-| 0:52.7 | CARD "…अठारह अक्षौहिणी ने दिया।" | fx: SFX_SUB_HIT |
-| 0:54.2 | TT-FLD-04 · bow slips | fx: SFX_HEARTBEAT, SFX_BOW_DROP · *Slow motion. Music drops to one drone.* |
-| 0:56.7 | TT-FLD-05 · why fight | **ARJ_H** ON "राज्य से हमें क्या, गोविंद? भोगों से क्या — जीवन से भी क्या?" · *L-cut: his question lands on Krishna.* · *L-cut 3.40 s* |
-| 1:00.3 | TT-FLD-06 · the answer | *Krishna listens; the calm smile is the answer.* |
-| 1:03.7 | TT-FLD-07 · light | **KRISHNA** OFF "कालोऽस्मि लोकक्षयकृत् प्रवृद्धः।" · fx: SFX_RISER_LIGHT · *The light flares white at the end.* |
-| 1:07.2 | **[flash]** TT-FLD-08 · thousand suns | **KRISHNA** OFF "मैं काल हूँ — लोकों का नाश करने वाला, बढ़ा हुआ।" · fx: SFX_SUB_SWELL |
-| 1:10.7 | TT-FLD-09 · he rises | *He lifts Gandiva; no release here.* |
-| 1:12.7 | TT-FLD-11 · the draw | fx: SFX_BOW_DRAW, SFX_BOW_TWANG · *Slow motion: the string comes back; release into the flare.* |
-| 1:14.4 | **[flash]** TT-WAR-14 · arrow · speed 1.0>2.2 | fx: SFX_ARROW_WHISTLE · *The Mahendra arrow (B56): slow, then the ramp; cut on the white flash, before anything lands.* |
-| 1:15.9 | CARD "महाभारत" | **DHR_C** OFF "धर्मक्षेत्रे कुरुक्षेत्रे… किमकुर्वत, संजय?" · fx: SFX_TITLE_HITS_CHANT, VOX_TITLE · *The title sung, drawn out (B68): मा… हा… भा… रत on silence, one drum hit and one letter on each syllable (र and त together). L10 starts as the word ends, over the held title, and runs on over the card (B44).* |
-| 1:19.9 | CARD "भाग १ — जल्द" | - |
-| 1:22.6 | TT-NGT-03 · stinger | **DHR_C** OFF "धर्मक्षेत्र, कुरुक्षेत्र में… उन्होंने क्या किया, संजय?" · *He ends L10 on screen, then L11 in the same whisper; the tear runs on the last words.* |
+| 0:34.3 | TT-HALL-14 · the pull | fx: SFX_CLOTH_PULL · *B69: the pull, only a hand and the taut cloth (CANON_POLICY 4.1).* |
+| 0:35.6 | TT-HALL-15 · stripped | *B69: the five have thrown off their upper garments (CE 2.61.39) and cannot move.* |
+| 0:36.8 | TT-HALL-16 · govinda | **DRP_C** ON "गोविंद!" · *B69: her cry, fully covered, both hands on her garment (CE 5.58.21); hard cut on the cry. No Krishna and no miracle on screen.* |
+| 0:38.4 | CARD "एक प्रश्न," | fx: SFX_SUB_HIT · *B69: 0.6 s of silence after her cry, then the boom; no black frame (MB2).* |
+| 0:40.5 | TT-HALL-08 · the vow | **BHM_D** ON "इस पापी की छाती चीरकर — मैं इसका रक्त पीऊँगा!" · fx: SFX_CHEST_HIT · *Hold. Fist to chest on the last word; smash to the card.* |
+| 0:47.9 | CARD "जिसका उत्तर…" | fx: SFX_SUB_HIT |
+| 0:49.4 | TT-FLD-01 · armies | *Letterbox opens to full 16:9 (scale). The camera dives into the dust.* |
+| 0:51.9 | **[wipe]** TT-FLD-02 · grandsire | fx: SFX_CONCH_BHISHMA · *He rises out of the dust.* |
+| 0:53.9 | TT-FLD-10 · the conch | *Slow motion: the blast moves the dust.* |
+| 0:55.4 | TT-FLD-03 · conches | fx: SFX_CONCH_PANCAJANYA, SFX_CONCH_DEVADATTA |
+| 0:57.4 | CARD "…अठारह अक्षौहिणी ने दिया।" | fx: SFX_SUB_HIT |
+| 0:58.9 | TT-FLD-04 · bow slips | fx: SFX_HEARTBEAT, SFX_BOW_DROP · *Slow motion. Music drops to one drone.* |
+| 1:01.4 | TT-FLD-05 · why fight | **ARJ_H** ON "राज्य से हमें क्या, गोविंद? भोगों से क्या — जीवन से भी क्या?" · *L-cut: his question lands on Krishna.* · *L-cut 3.40 s* |
+| 1:05.0 | TT-FLD-06 · the answer | *Krishna listens; the calm smile is the answer.* |
+| 1:08.4 | TT-FLD-07 · light | **KRISHNA** OFF "कालोऽस्मि लोकक्षयकृत् प्रवृद्धः।" · fx: SFX_RISER_LIGHT · *The light flares white at the end.* |
+| 1:11.9 | **[flash]** TT-FLD-08 · thousand suns | **KRISHNA** OFF "मैं काल हूँ — लोकों का नाश करने वाला, बढ़ा हुआ।" · fx: SFX_SUB_SWELL |
+| 1:15.4 | TT-FLD-09 · he rises | *He lifts Gandiva; no release here.* |
+| 1:17.4 | TT-FLD-11 · the draw | fx: SFX_BOW_DRAW, SFX_BOW_TWANG · *Slow motion: the string comes back; release into the flare.* |
+| 1:19.1 | **[flash]** TT-WAR-14 · arrow · speed 1.0>2.2 | fx: SFX_ARROW_WHISTLE · *The Mahendra arrow (B56): slow, then the ramp; cut on the white flash, before anything lands.* |
+| 1:20.6 | CARD "महाभारत" | **DHR_C** OFF "धर्मक्षेत्रे कुरुक्षेत्रे… किमकुर्वत, संजय?" · fx: SFX_TITLE_HITS_CHANT, VOX_TITLE · *The title sung, drawn out (B68): मा… हा… भा… रत on silence, one drum hit and one letter on each syllable (र and त together). L10 starts as the word ends, over the held title, and runs on over the card (B44).* |
+| 1:24.6 | CARD "भाग १ — जल्द" | - |
+| 1:27.3 | TT-NGT-03 · stinger | *L10 ends over his eyes; the tear runs on "संजय?" and the teaser ends on the question (B69: no spoken meaning, L10 has it in the subtitle).* |
 | 1:30.0 | CARD "यह महाभारत का एक नाट्य-रूपांतर है, जो महाभारत के समीक्षित संस्करण (Critical Edition) पर आधारित है।
 इसके दृश्य, संगीत और आवाज़ें AI (कृत्रिम बुद्धि) उपकरणों की सहायता से बनाई गई हैं; कोई भी चेहरा किसी वास्तविक व्यक्ति का नहीं है; कुछ आवाज़ें वॉइस-कलाकारों की लाइसेंस-प्राप्त AI आवाज़ें हैं।
 इसका उद्देश्य किसी की धार्मिक भावना को ठेस पहुँचाना नहीं है।

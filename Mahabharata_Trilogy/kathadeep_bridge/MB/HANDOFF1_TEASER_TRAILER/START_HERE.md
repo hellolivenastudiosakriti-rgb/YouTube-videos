@@ -1,5 +1,5 @@
 # START_HERE: Handoff 1, teaser "प्रश्न" and trailer "यदाश्रौषम्"
-id: HT1-START · version: 1.8 · date: 2026-12-06 · status: READY
+id: HT1-START · version: 1.9 · date: 2026-12-06 · status: READY
 
 For the DIRECTOR (Claude Code on the owner's laptop). Everything needed to make the teaser (90 s), the trailer (2:49.3), eight cut-downs and three 9:16 reels is in this folder. Nothing has to be researched or invented. Where a file and this page disagree, the CSV wins; tell the owner.
 
@@ -83,7 +83,7 @@ Target [E]: teaser about 20 Dec, trailer end of December or early January (Vids 
 - Never design a prompt to dodge a filter: soften at most twice, then use the shot's fallback (risk column).
 - Zero purchases, no new accounts. Stop an account at an "unusual activity" warning.
 - Keys, voice ids, e-mails and passwords never go into any file you share, publish or zip. Agents call ElevenLabs only through `tools\el_capped.py`.
-- Sanskrit is always followed by its Hindi meaning in the same voice (L08→L09, L10→L11); a single word gets a subtitle (L01, L03).
+- Sanskrit is followed by its Hindi meaning in the same voice (L08→L09); in the teasers L10 ends the film alone, its meaning only in the subtitle (B69, the owner); a single word gets a subtitle (L01, L03).
 
 ## When to stop and ask the owner
 A gate (G1 screenplay, portraits, voices, frames/animatic, draft review, release); a canon or faith question CANON_KEEPER or RED_TEAM escalates; any spend above `CAPACITY_T.md` by more than 20%; a shot that fails after its fallback; anything that would change a line, a locked look or the release date.

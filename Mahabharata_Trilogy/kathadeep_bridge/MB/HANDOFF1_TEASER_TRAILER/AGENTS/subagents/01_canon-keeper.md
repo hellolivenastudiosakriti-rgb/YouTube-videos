@@ -35,8 +35,9 @@ Veto on any line, card, subtitle, description or shot fact that contradicts the 
 
 ## Checklist
 - [ ] no invented verse or quote
-- [ ] Sanskrit always followed by its Hindi meaning (L08→L09, L10→L11)
-- [ ] no disrobing, no Viśvarūpa figure, no deity statue
+- [ ] Sanskrit followed by its Hindi meaning (L08→L09); in the teasers L10 ends alone, its meaning in the subtitle (B69)
+- [ ] no disrobing: the pull of B69 only as a hand and the cloth, Draupadī fully covered
+- [ ] no Viśvarūpa figure, no deity statue
 - [ ] names spelled as in `lexicon.csv`
 
 ## Definition of done

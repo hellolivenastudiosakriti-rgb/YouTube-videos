@@ -28,7 +28,10 @@ TEASER = [
     R('no answer', 'TT-HALL-07', 3.0, [('L05', 0.3)], lcut=2.2, note='L-cut: his answer runs on over her.'),
     R('alone', 'TT-HALL-10', 2.2, note='She stands alone in the hall while he answers.'),
     R('cannot answer', 'TT-HALL-07', 2.6, take='cont', note='Back on him, the same take: he lifts his eyes on the last words.'),
-    R('card 1', 'CARD-1', 1.5, fx=[('SFX_SUB_HIT', 0.0)], lb='-'),
+    R('the pull', 'TT-HALL-14', 1.3, fx=[('SFX_CLOTH_PULL', 0.0)], note='B69: the pull, only a hand and the taut cloth (CANON_POLICY 4.1).'),
+    R('stripped', 'TT-HALL-15', 1.2, note='B69: the five have thrown off their upper garments (CE 2.61.39) and cannot move.'),
+    R('govinda', 'TT-HALL-16', 1.6, [('L12', 0.25)], note='B69: her cry, fully covered, both hands on her garment (CE 5.58.21); hard cut on the cry. No Krishna and no miracle on screen.'),
+    R('card 1', 'CARD-1', 2.1, fx=[('SFX_SUB_HIT', 0.6)], lb='-', note='B69: 0.6 s of silence after her cry, then the boom; no black frame (MB2).'),
     R('the vow', 'TT-HALL-08', 7.4, [('L06', 0.3)], fx=[('SFX_CHEST_HIT', 6.6)], note='Hold. Fist to chest on the last word; smash to the card.'),
     R('card 2', 'CARD-2', 1.5, fx=[('SFX_SUB_HIT', 0.0)], lb='-'),
     R('armies', 'TT-FLD-01', 2.5, note='Letterbox opens to full 16:9 (scale). The camera dives into the dust.', lb='16:9'),
@@ -46,7 +49,7 @@ TEASER = [
     R('arrow', 'TT-WAR-14', 1.5, fx=[('SFX_ARROW_WHISTLE', 0.0)], trans='flash', speed='1.0>2.2', lb='16:9', note='The Mahendra arrow (B56): slow, then the ramp; cut on the white flash, before anything lands.'),
     R('title', 'TITLE', 4.0, [('L10', 3.05)], fx=[('SFX_TITLE_HITS_CHANT', 0.0), ('VOX_TITLE', 0.0)], lb='16:9', note='The title sung, drawn out (B68): मा… हा… भा… रत on silence, one drum hit and one letter on each syllable (र and त together). L10 starts as the word ends, over the held title, and runs on over the card (B44).'),
     R('release', 'CARD-5', 2.7, lb='-'),
-    R('stinger', 'TT-NGT-03', 7.4, [('L11', 2.25)], note='He ends L10 on screen, then L11 in the same whisper; the tear runs on the last words.'),
+    R('stinger', 'TT-NGT-03', 2.7, note='L10 ends over his eyes; the tear runs on "संजय?" and the teaser ends on the question (B69: no spoken meaning, L10 has it in the subtitle).'),
     R('disclaimer', 'DISC', 5.0, lb='-', note='Not counted in the 90 s.'),
 ]
 
@@ -140,7 +143,10 @@ CUTS = {
         R('won', 'TT-HALL-05', 2.0, [('L03', 0.3)]),
         R('the question', 'TT-HALL-06', 5.5, [('L04b', 0.3)]),
         R('no answer', 'TT-HALL-07', 7.5, [('L05', 0.3)]),
-        R('the vow', 'TT-HALL-08', 7.5, [('L06', 0.3)]),
+        R('the pull', 'TT-HALL-14', 1.3, fx=[('SFX_CLOTH_PULL', 0.0)]),
+        R('stripped', 'TT-HALL-15', 1.2),
+        R('govinda', 'TT-HALL-16', 1.6, [('L12', 0.25)]),
+        R('the vow', 'TT-HALL-08', 8.0, [('L06', 0.3)]),
         R('armies', 'TT-FLD-01', 1.5, lb='16:9'),
         R('grandsire', 'TT-FLD-02', 2.0, fx=[('SFX_CONCH_BHISHMA', 0.1)]),
         R('bow slips', 'TT-FLD-04', 2.0, fx=[('SFX_HEARTBEAT', 0.0)]),
@@ -149,7 +155,7 @@ CUTS = {
         R('he rises', 'TT-FLD-09', 1.5),
         R('title', 'TITLE', 3.5, [('L10', 2.5)], fx=[('SFX_TITLE_HITS', 0.0)], lb='16:9'),
         R('release', 'CARD-5', 3.2, lb='-'),
-        R('stinger', 'TT-NGT-03', 7.4, [('L11', 1.7)]),
+        R('stinger', 'TT-NGT-03', 2.8),
     ]),
     'TZ_30': ('Teaser 30 s (16:9)', [
         R('OPEN', 'BLACK', 1.0, fx=[('SFX_DICE', 0.3)], lb='-'),
@@ -301,6 +307,7 @@ snd('SFX_DICE_RATTLE', 'SFX', 'Two small hard wooden nut dice rattled slowly in 
 snd('SFX_DICE_SWEEP', 'SFX', 'Long fingers sweeping two small wooden dice across polished wood: a soft dry slide and a click', 2, 'SFX_DICE_RATTLE (check)', seqs='SQ_HALL')
 snd('SFX_DICE_CLICK', 'SFX', 'Two small wooden dice clicking together in a palm, intimate and close', 1.5, 'SFX_DICE_RATTLE (check)', seqs='SQ_HALL')
 snd('SFX_CHEST_HIT', 'SFX', "A huge man's fist striking his own broad chest: a deep heavy thump with a short boom in a stone hall", 1.5, seqs='SQ_HALL')
+snd('SFX_CLOTH_PULL', 'SFX', 'A long coarse cotton garment yanked hard through a big fist: one harsh fabric rasp and a fast swish of cloth sliding, close and dry, in a vast stone hall', 2, seqs='SQ_HALL', note='B69: under the hand insert HALL-14.')
 snd('SFX_CONCH_BHISHMA', 'SFX', 'A huge natural seashell conch blown long and loud on an open battlefield at dawn: a deep, rough, powerful horn tone rising and holding, long open-air echo', 6, 'SFX_CONCH_BHISHMA', seqs='SQ_FIELD')
 snd('SFX_CONCH_PANCAJANYA', 'SFX', 'A large milk-white seashell conch blown by a master: a clear, pure, ringing horn tone that swells majestically, long open-air echo', 6, 'SFX_CONCH_PANCAJANYA', seqs='SQ_FIELD')
 snd('SFX_CONCH_DEVADATTA', 'SFX', 'A large seashell conch with a bright, brassy, piercing horn tone, blown hard, long open-air echo', 5, 'SFX_CONCH_DEVADATTA', seqs='SQ_FIELD')
@@ -347,12 +354,14 @@ def cue(id_, edit, a_item, a_off, b_item, b_off, prompt, note=''):
 cue('TZ-M1', 'TEASER', 'the hand', 0.0, 'won', 2.0,
     'Dark, tense Indian cinematic underscore: a low tanpura drone, one deep frame drum beating like a slow heartbeat, sparse plucked rudra veena notes and a creeping low string ostinato that tightens and climbs over 17 seconds, then stops dead; 17 seconds; ' + MUS_TAIL, 'Hard stop on "जितम्!". Then 10 s of silence under Draupadi.')
 cue('TZ-M2', 'TEASER', 'no answer', 0.0, 'card 2', 1.5,
-    'Grave, aching Indian cinematic cue: a solo sarangi lament over a low drone for 8 seconds, then deep dhol and nagara drums enter and build in power for 10 seconds into one massive hit; 19 seconds; ' + MUS_TAIL)
+    'Grave, aching Indian cinematic cue: a solo sarangi lament over a low drone for 12 seconds, rising in tension and stopping dead; 2 seconds of silence; then deep dhol and nagara drums enter and build in power for 7 seconds into one massive hit with a long tail; 24 seconds; ' + MUS_TAIL,
+    'B69: the lament runs on under the pull and stops dead on her cry; silence on card 1 until its boom; the drums enter with the vow and hit on the fist.')
 cue('TZ-M3', 'TEASER', 'armies', 0.0, 'title', 4.0,
     'Epic Indian war anthem: thunderous dhol, nagara and pakhawaj, low brass and a driving string ostinato rising for 9 seconds; a sudden drop to a single drone for 10 seconds; then a vast swell of strings, brass and shimmering cymbals rising to a blinding peak for 12 seconds; ending on five huge separate drum hits with a long tail; 36 seconds; ' + MUS_TAIL,
     'Drop on "bow slips"; the swell peaks on the release flash (arrow) and is cut clean there: the title is sung after it on its own four hits (VOX_TITLE, SFX_TITLE_HITS_CHANT; B68), so the take\'s end hits are not used.')
-cue('TZ-M4', 'TEASER', 'release', 0.0, 'stinger', 7.0,
-    'A single low tanpura drone with a faint high bowed shimmer, still and ominous, fading to nothing; 10 seconds; ' + MUS_TAIL)
+cue('TZ-M4', 'TEASER', 'release', 0.0, 'stinger', 2.7,
+    'A single low tanpura drone with a faint high bowed shimmer, still and ominous, fading to nothing; 6 seconds; ' + MUS_TAIL,
+    'B69: under the release card and the stinger (5.4 s); the pack cut of the 10 s take is trimmed to it.')
 cue('TR-M1', 'TRAILER', 'OPEN', 0.0, 'his eyes', 3.0,
     'Hushed dark Indian underscore: a low tanpura drone, a faint bansuri breath and a deep soft frame-drum pulse; 8 seconds; ' + MUS_TAIL)
 cue('TR-M2', 'TRAILER', 'arena', 0.0, 'the hall', 1.0,

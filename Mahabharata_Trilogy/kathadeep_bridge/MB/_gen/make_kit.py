@@ -263,7 +263,7 @@ def assets_csv():
                 PROBLEMS.append('%s: tag [%s] missing from refs' % (s['shot'], tag))
 
 
-EN_SUB = {'L01': 'Won.', 'L03': 'Won!', 'L08': '"Kālo\'smi lokakṣayakṛt pravṛddhaḥ."', 'L10': '"Dharmakṣetre kurukṣetre… kim akurvata, Sañjaya?"', 'W01': 'Shame… shame…'}
+EN_SUB = {'L01': 'Won.', 'L03': 'Won!', 'L08': '"Kālo\'smi lokakṣayakṛt pravṛddhaḥ."', 'L10': 'On the field of dharma, on Kurukshetra… what did they do, Sanjaya?', 'W01': 'Shame… shame…'}
 
 
 def en_sub(lid):

@@ -7,8 +7,8 @@ id: HT1-SQ_HALL-README · version: 1.0 · date: 2026-12-05 · status: READY
 |---|---|
 | Production order | 2 (0 = first, made with the Day-0 tests; 6 = last) |
 | Platform and account | Vids W1, Vids W1 9:16 (one sequence = one platform + one account) |
-| Shots | 17 main + 0 ALT; HERO: TT-HALL-01 TT-HALL-05 TT-HALL-06 TT-HALL-07 TT-HALL-08 TT-HALL-10 TT-HALL-13 |
-| Raw seconds | 336 main + 0 ALT (sec × takes, upper bound) |
+| Shots | 20 main + 0 ALT; HERO: TT-HALL-01 TT-HALL-05 TT-HALL-06 TT-HALL-07 TT-HALL-08 TT-HALL-10 TT-HALL-13 TT-HALL-16 |
+| Raw seconds | 378 main + 0 ALT (sec × takes, upper bound) |
 | Spectacle level | 4 of 5 |
 | Used in | TEASER, TRAILER, TZ_60, TZ_30, TZ_15, TZ_V45, TR_60, TR_30, TR_06, TZ_RQ |
 
@@ -27,6 +27,9 @@ id: HT1-SQ_HALL-README · version: 1.0 · date: 2026-12-05 · status: READY
 - **TT-HALL-06**: med: 15 words; if drift, split at the dash and retake the second half (Day-0 V2 uses this shot)
 - **TT-HALL-11**: med: five identities in one frame; fallback crop to three
 - **TT-HALL-13**: med: fingers (count them); fallback: start with the dice already in the air
+- **TT-HALL-14**: med: fingers (count them); dignity: no body in the frame
+- **TT-HALL-15**: med: five identities in one frame; made as an edit of the HALL-11 frame
+- **TT-HALL-16**: med: dignity (fully covered, no hand on her); the one word exact
 - **TT-HALL-13V**: med: fingers (count them); fallback: start with the dice already in the air
 - **TT-HALL-06V**: med: 15 words; if drift, split at the dash and retake the second half (Day-0 V2 uses this shot)
 

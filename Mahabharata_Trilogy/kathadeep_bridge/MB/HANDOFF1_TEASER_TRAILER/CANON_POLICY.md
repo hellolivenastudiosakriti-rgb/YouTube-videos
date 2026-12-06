@@ -1,5 +1,5 @@
 # CANON_POLICY: canon, flags and guardrails for Handoff 1
-id: HT1-CANON · version: 1.3 · date: 2026-12-06 · status: READY
+id: HT1-CANON · version: 1.4 · date: 2026-12-06 · status: READY
 
 ## 1. Source and flags
 - **Canon** is the constituted text of the BORI Critical Edition (owner's decision). Every line and card carries its `parva.adhyāya.śloka` in `lines.csv` / `cards.csv`. Verse references were checked against the CE e-text on 5 Dec [V].
@@ -14,10 +14,10 @@ id: HT1-CANON · version: 1.3 · date: 2026-12-06 · status: READY
 | Sanskrit | Meaning, same voice, right after | Where |
 |---|---|---|
 | L08 "कालोऽस्मि लोकक्षयकृत् प्रवृद्धः।" (6.33.32 = Gītā 11.32a) | L09 "मैं काल हूँ — लोकों का नाश करने वाला, बढ़ा हुआ।" | teaser, trailer, cut-downs |
-| L10 "धर्मक्षेत्रे कुरुक्षेत्रे… किमकुर्वत, संजय?" (6.23.1 = Gītā 1.1, pādas a b d) | L11 "धर्मक्षेत्र, कुरुक्षेत्र में… उन्होंने क्या किया, संजय?" | teaser stinger |
+| L10 "धर्मक्षेत्रे कुरुक्षेत्रे… किमकुर्वत, संजय?" (6.23.1 = Gītā 1.1, pādas a b d) | L11 "धर्मक्षेत्र, कुरुक्षेत्र में… उन्होंने क्या किया, संजय?" | teasers: L10 alone, its meaning only in the subtitle (B69, the owner: the spoken meaning drags the teaser's last beat). L11 is kept for Film 1 |
 | L01, L03 "जितम्" (2.54.11, 2.58.43) | subtitle "जीत लिया!" (one ritual word) | dice |
 | W01 "धिक्… धिक्…" (2.58.38) | understood from the scene; English subtitle "Shame… shame…" | walla |
-Dubs keep every Sanskrit line and speak its meaning in the dub language (`DUBS/`). A cut-down may not keep a Sanskrit line without its meaning; the 6 s bumper therefore has no Sanskrit.
+Dubs keep every Sanskrit line and speak its meaning in the dub language (`DUBS/`), except L10 in the teasers: its meaning there is the subtitle (B69). A cut-down may not keep a Sanskrit line without its meaning; the 6 s bumper therefore has no Sanskrit.
 
 ## 3. The T lines (CANON_KEEPER's sign-off list)
 | Line | CE | What was trimmed or condensed |
@@ -41,7 +41,7 @@ Dubs keep every Sanskrit line and speak its meaning in the dub language (`DUBS/`
 Refrains R1-R3 ("तभी, संजय… मुझे विजय की आशा न रही।") are V: "tadā nāśaṃse vijayāya saṃjaya", repeated after each verse of 1.1.102-161.
 
 ## 4. Dignity and faith guardrails (RED_TEAM checks every one)
-1. **Draupadī.** In the hall and in her chamber she wears one plain garment draped fully over both shoulders (ekavastrā, 1.1.106); no pulling, no grabbing, no disrobing, no hands on her cloth, no bare shoulders. Her strength is her question (2.60.7), spoken dry-eyed. "Rajasvalā" is never shown or said. In the Maya hall she is glamorous and dignified.
+1. **Draupadī.** In the hall and in her chamber she wears one plain garment draped fully over both shoulders (ekavastrā, 1.1.106); no grabbing, no disrobing, no hand on her body, no bare shoulders. **The pull (B69, the owner; CE 2.61.40)** is shown only as an insert of the puller's ringed hand and the taut cloth (HALL-14): she is never in that frame. In her own frames she is fully covered, both her hands hold her garment and no hand reaches her (HALL-16). The cut comes on her cry "गोविंद!" (5.58.21); no Kṛṣṇa and no miracle on screen (he was away: 3.14). Her long prayer (2.544*) is not CE and is never used. Her strength is her question (2.60.7), spoken with fury and dry-eyed, never sobbing (B69). "Rajasvalā" is never shown or said. In the Maya hall she is glamorous and dignified.
 2. **Kṛṣṇa** is the locked KRISHNA look: two arms, calm, never angry on screen. The cosmic form (Viśvarūpa) is NOT shown in Handoff 1: FLD-08 is a sky of pure light with no figure and no face. The embassy light (EXL-12) comes from his body, two arms, no extra limbs.
 3. **Śiva as the hunter** (EXL-06, EXL-07) is a real actor; his face is lost in light (SHV_A). No statue look, no glowing CGI.
 4. **The Yakṣa** is a voice only (DHA_A) over the lake and the crane. No monster design.
@@ -50,6 +50,7 @@ Refrains R1-R3 ("तभी, संजय… मुझे विजय की आ
 7. **No caste insult** is spoken. Karṇa is shown with dignity.
 8. **No real-person likeness, no copied design** from any film or serial; costumes come from `assets.csv`.
 9. **Reverent tone:** gods and elders are calm; no slapstick, no modern slang.
+10. **The Pāṇḍavas after the dice** (B69, the owner) are bare-headed and wear no jewellery: their ornaments were staked and lost (2.58.9-10; that they took off what they wore is our reading). At Karṇa's order they throw off their upper garments and sit (2.61.38-39): from the pull on (HALL-15, HALL-08) they are bare-chested in their lower garments. The crowns and gold belong to the war (ARJ_H, the field) and to the Maya hall.
 
 ## 5. Conflicts with locked assets (locked wins; MB1 §2)
 | # | Conflict | Decision |

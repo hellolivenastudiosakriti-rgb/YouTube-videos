@@ -81,12 +81,12 @@ shot('TT-HALL-02', 'SQ_HALL', 'S1 the throw', 'ON', 'SHK_B;OBJ_DICE;OBJ_DICE_BOA
      notes='The half-smile and the chuckle come from CE 2.54.11, where Saubala says the word as if laughing (B38).')
 shot('TT-HALL-03', 'SQ_HALL', 'S1 the throw', 'ON', 'YUD_D;BHM_D;ARJ_D;LOC_DYUTA_SABHA',
      "Medium close-up, 50 mm lens, of the king [YUD_D] seated on the screen-left side of the gaming board, facing screen-right, "
-     "his golden-fair face hollow and pale, eyes lowered to the board, a gold diadem; behind him, softly out of focus, his giant "
-     "brother [BHM_D] gripping his knees and his clean-shaven archer brother [ARJ_D] with a thin moustache and lowered eyes; golden pillars of "
+     "his golden-fair face hollow and pale, eyes lowered to the board, bare-headed with no crown and no jewellery at all, in his white silk with its gold border; behind him, softly out of focus, his giant "
+     "brother [BHM_D] gripping his knees and his clean-shaven archer brother [ARJ_D] with a thin moustache and lowered eyes, both bare-headed and without jewellery; golden pillars of "
      + HALL_PLACE + "; " + HALL_LIGHT,
      dialogue('The king', 'to the Gandhara prince across the board', 'a quiet, hollow, broken voice of a man of about thirty-six', L('L02'),
               'He lifts his eyes to the Gandhara prince on the last word', 'Gentle slow push-in', 'a faint airy hall tone'),
-     10, 3, 'Vids W1', 'HALL_AMBER', HALL_CONT + '; Yudhishthira left of board', 'Yudhishthira face (golden-fair, full beard, diadem); two brothers behind out of focus; 9 words exact',
+     10, 3, 'Vids W1', 'HALL_AMBER', HALL_CONT + '; Yudhishthira left of board', 'Yudhishthira face (golden-fair, full beard), bare-headed, no gold on him or his brothers (B69: ornaments lost at the dice, CE 2.58.9-10); two brothers behind out of focus; 9 words exact',
      speaker='YUD_D', line='L02', amb='AMB_HALL', risk='med: if words drift, trim to "ऐसी पांचाली को दाँव पर लगाता हूँ, सौबल।"')
 shot('TT-HALL-04', 'SQ_HALL', 'S2 the hall reacts', 'AC', 'BHS_C;DRO_C;VID_B;X_KINGS;LOC_DYUTA_SABHA',
      "Wide shot, 35 mm lens, of the elders' dais on the screen-right side of " + HALL_PLACE + ": a broad low platform of polished "
@@ -118,8 +118,8 @@ shot('TT-HALL-06', 'SQ_HALL', 'S3 the question', 'ON', 'DRP_C;LOC_ANTAHPURA',
      "facing screen-left toward a messenger who is only a soft out-of-focus shoulder at the left edge of frame; behind her carved "
      "sandalwood pillars and a tall carved lattice window throwing patterned late-afternoon light across her face, fine dust "
      "glowing in the light",
-     dialogue('The queen', 'to the messenger', 'a low, steady, intense voice of a woman of about thirty-five, controlled fury', L('L04'),
-              'She raises her chin on the last three words', 'Very slow push-in', 'a faint wind through the lattice', she=True),
+     dialogue('The queen', 'to the messenger', 'a fierce voice of a woman of about thirty-five shaking with fury, rising to a shout on "पहले तुमने किसे हारा था" and ending in a burning cry on the last three words', L('L04'),
+              'She leans toward the messenger and raises her chin on the last three words, her eyes blazing', 'Very slow push-in', 'a faint wind through the lattice', she=True),
      12, 3, 'Vids W1', 'HALL_AMBER', 'Her chamber, late afternoon, lattice light from screen-right; she faces screen-left (toward the hall side)',
      'Draupadi face as her LOCKED portrait (warm golden-brown, very large lotus eyes, blue-black hair); hair in one long braid over the right shoulder, no loose hair (B65); garment covers both shoulders; 15 words exact; dignity', speaker='DRP_C', line='L04',
      amb='AMB_CHAMBER', risk='med: 15 words; if drift, split at the dash and retake the second half (Day-0 V2 uses this shot)',
@@ -134,12 +134,12 @@ shot('TT-HALL-07', 'SQ_HALL', 'S4 no answer', 'ON', 'BHS_C;LOC_DYUTA_SABHA',
      speaker='BHS_C', line='L05', amb='AMB_HALL', notes='Day-0 test V3 (Hindi speech and lip-sync).', hero=True)
 shot('TT-HALL-08', 'SQ_HALL', 'S5 the vow', 'ON', 'BHM_D;YUD_D;ARJ_D;LOC_DYUTA_SABHA',
      "Low-angle medium shot, 35 mm lens, of the giant prince [BHM_D] risen to his full height on the screen-left side of "
-     + HALL_PLACE + ", facing screen-right, huge arms at his sides, fists clenched, eyes blazing, a red band in his thick curly "
-     "hair; behind him, out of focus, his brothers seated, among them the king [YUD_D] and the clean-shaven archer [ARJ_D]; "
+     + HALL_PLACE + ", facing screen-right, bare-chested, his upper garment thrown off, his huge bare arms at his sides, fists clenched, eyes blazing, a red cloth band in his thick curly "
+     "hair, no crown and no jewellery; behind him, out of focus, his brothers seated bare-chested and bare-headed with their upper garments thrown down on the floor, among them the king [YUD_D] and the clean-shaven archer [ARJ_D]; "
      + HALL_LIGHT,
      dialogue('The giant prince', 'across the hall', 'a huge, thundering, furious voice of a warrior of about thirty-five', L('L06'),
               'He strikes his chest hard with his right fist on the last word', 'Slow push-in', 'a faint airy hall tone'),
-     10, 3, 'Vids W1', 'HALL_AMBER', HALL_CONT + '; Bhima stands left, looks right', 'Bhima giant frame, red hair band; fist to chest on last word; 9 words exact',
+     10, 3, 'Vids W1', 'HALL_AMBER', HALL_CONT + '; Bhima stands left, looks right', 'Bhima giant frame, bare-chested, no gold (B69, CE 2.61.39), red cloth hair band; fist to chest on last word; 9 words exact',
      speaker='BHM_D', line='L06', amb='AMB_HALL', fx='SFX_CHEST_HIT@5.5', hero=True)
 shot('TT-HALL-09', 'SQ_HALL', 'S3 the question', 'AC', 'DUR_C;KRN_C;SHK_B;LOC_DYUTA_SABHA',
      "Medium-wide shot, 35 mm lens, of the Kaurava side of " + HALL_PLACE + " at screen-right: the massively built prince [DUR_C] "
@@ -155,16 +155,16 @@ shot('TT-HALL-10', 'SQ_HALL', 'S3 the question', 'AC', 'DRP_C;X_KINGS;LOC_DYUTA_
      "golden pillars and by kings [X_KINGS] " + KINGS_DRESS + ", each on his own golden seat along the raised galleries; " + HALL_LIGHT + ", one sunbeam falling across her",
      motion(6, "the queen stands perfectly still and upright while the seated kings around the hall shift and lean forward", "she turns her head slowly toward screen-left and her eyes burn toward the seated brothers", "Slow crane up and back", "rustling silk and a low wind in a vast stone hall"),
      6, 3, 'Vids W1', 'HALL_AMBER', HALL_CONT + '; Draupadi centre, looks left at the Pandavas', 'garment covers both shoulders; she stays upright; hair in its long braid over the right shoulder, a few strands loose at the face (B65); head turns left',
-     amb='AMB_HALL', notes='Dignity rule: never dragged, never disrobed on screen (CANON_POLICY). Hair (B65): the braid of HALL-06, a few strands torn loose (CE 2.60.22 seized by the hair, 2.60.28 hair scattered).', hero=True)
+     amb='AMB_HALL', notes='Dignity rule: never dragged or disrobed on screen; the pull of B69 is only a hand and the cloth (HALL-14; CANON_POLICY 4.1). Hair (B65): the braid of HALL-06, a few strands torn loose (CE 2.60.22 seized by the hair, 2.60.28 hair scattered).', hero=True)
 shot('TT-HALL-11', 'SQ_HALL', 'S3 the question', 'AC', 'YUD_D;BHM_D;ARJ_D;NAK_D;SAH_D;LOC_DYUTA_SABHA',
      "Medium-wide shot, 35 mm lens, of five brothers seated in a row on the screen-left side of " + HALL_PLACE + ", all facing "
-     "screen-right: the king [YUD_D] with lowered eyes, the giant [BHM_D] gripping his knees, the clean-shaven archer [ARJ_D] with a "
+     "screen-right, bare-headed and without any crown or jewellery: the king [YUD_D] with lowered eyes, the giant [BHM_D] gripping his knees, the clean-shaven archer [ARJ_D] with a "
      "thin moustache and his jaw set, the handsome twin [NAK_D] with long wavy hair loose on his shoulders, an elegant trimmed beard and blue-and-white silk, "
      "and the slighter twin [SAH_D] with straight hair pulled into a tight knot on top of his head, a close-cropped beard and "
      "white-and-ochre silk, a small mole on his cheekbone exactly as in his reference, "
      "both with bowed heads; " + HALL_LIGHT,
      motion(6, "the clean-shaven archer slowly lifts his eyes toward screen-right while the giant's hands tighten on his knees", "the king keeps his eyes lowered as the twins raise their heads", "Slow track right along the row", "a faint wind in a vast stone hall"),
-     6, 2, 'Vids W1', 'HALL_AMBER', HALL_CONT, 'exactly five brothers; twins look different (Nakula: long loose wavy hair, blue-and-white; Sahadeva: a tight knot, close-cropped beard, white-and-ochre); Bhima biggest; Arjuna clean-shaven with a thin moustache; Sahadeva\'s mole (if visible) on the same cheek as his LOCKED portrait',
+     6, 2, 'Vids W1', 'HALL_AMBER', HALL_CONT, 'exactly five brothers, bare-headed, no jewellery (B69); twins look different (Nakula: long loose wavy hair, blue-and-white; Sahadeva: a tight knot, close-cropped beard, white-and-ochre); Bhima biggest; Arjuna clean-shaven with a thin moustache; Sahadeva\'s mole (if visible) on the same cheek as his LOCKED portrait',
      amb='AMB_HALL', risk='med: five identities in one frame; fallback crop to three')
 shot('TT-HALL-12', 'SQ_HALL', 'S0 the hall', 'AC', 'X_KINGS;OBJ_DICE_BOARD;LOC_DYUTA_SABHA',
      "High wide establishing shot, 24 mm lens, from the upper gallery of " + HALL_PLACE + ": a hall so vast that its far end fades "
@@ -184,6 +184,47 @@ shot('TT-HALL-13', 'SQ_HALL', 'S1 the throw', 'AC', 'SHK_B;OBJ_DICE;LOC_DYUTA_SA
      6, 3, 'Vids W1', 'HALL_AMBER', HALL_CONT + '; the hand over the board', 'one right hand, five fingers, three silver rings; exactly two dice; slow motion; the dice fly toward the lens',
      risk='med: fingers (count them); fallback: start with the dice already in the air', amb='AMB_HALL', fx='SFX_DICE_RATTLE@0.5',
      notes='Craft v2 insert: the first picture of the teaser. Match cut on the flying dice into HALL-01. Shakuni throws for Duryodhana (Sabha Parvan, the game). CE 2.53.25: he takes up the dice, then says only "jitam"; no number is called (B45).', hero=True)
+
+# B69 (6 Dec, the owner): the pull and her cry, to end the hall on a question. Dignity (CANON_POLICY 4.1): the pull is only a
+# hand and the taut cloth; in her own shot she is fully covered, holding her garment, and no hand touches her; the cut lands on
+# her cry. No Krishna and no miracle on screen in the teaser (CE 3.14: he was far away and heard of it later).
+shot('TT-HALL-14', 'SQ_HALL', 'S5 the pull', 'AC', 'LOC_DYUTA_SABHA',
+     "Extreme close-up insert, 100 mm macro lens, of a big man's right hand and forearm entering from screen-right, heavy gold "
+     "rings on the thick fingers and a broad gold armlet set with rubies above the wrist, the edge of a dark crimson silk sleeve, "
+     "the fist closed hard on a bunched length of plain unbleached hand-woven cotton cloth and pulling it toward screen-right, the "
+     "coarse cloth stretched taut across the frame toward screen-left, its threads straining, fine dust lifting off it into one "
+     "slanting late-afternoon sunbeam; behind, a soft dark blur of golden pillars and brass lamps in " + HALL_PLACE,
+     motion(6, "the ringed fist tightens on the bunched cloth, the knuckles whitening", "the fist yanks the cloth hard toward screen-right in one violent pull and the coarse cloth slides fast through it", "Static shot: the camera holds perfectly still; only the hand and the cloth move", "coarse cloth rasping through a fist, a faint airy hall tone"),
+     6, 2, 'Vids W1', 'HALL_AMBER', HALL_CONT + '; the Kaurava hand enters from screen-right and pulls toward screen-right',
+     'one right hand, five fingers, gold rings and armlet; only the hand and the cloth, no body and no face; the cloth plain unbleached cotton like her garment',
+     risk='med: fingers (count them); dignity: no body in the frame', amb='AMB_HALL', fx='SFX_CLOTH_PULL@3.0',
+     notes='B69: Duḥśāsana drags at her garment in the middle of the hall (CE 2.61.40); only his hand and the cloth (CANON_POLICY 4.1).')
+shot('TT-HALL-15', 'SQ_HALL', 'S5 the pull', 'AC', 'YUD_D;BHM_D;ARJ_D;NAK_D;SAH_D;LOC_DYUTA_SABHA',
+     "Medium-wide shot, 35 mm lens, of five brothers seated in a row on the screen-left side of " + HALL_PLACE + ", all facing "
+     "screen-right, each with his upper garment thrown off and lying crumpled on the floor before him: bare-chested in their lower "
+     "garments, bare-headed, no crowns and no jewellery; the king [YUD_D] with lowered eyes, the giant [BHM_D] with his huge fists "
+     "clenched on his knees and his lips trembling with rage, the clean-shaven archer [ARJ_D] with a thin moustache and his jaw set, "
+     "the handsome twin [NAK_D] with long wavy hair loose on his shoulders and an elegant trimmed beard, and the slighter twin [SAH_D] "
+     "with straight hair pulled into a tight knot on top of his head and a close-cropped beard, a small mole on his cheekbone exactly "
+     "as in his reference, both with bowed heads; " + HALL_LIGHT,
+     motion(6, "the five sit motionless with bowed heads while the giant's bare chest heaves and his fists grind on his knees", "the clean-shaven archer lifts his burning eyes toward screen-right; the king does not move", "Very slow push-in", "a low wind in a vast stone hall"),
+     6, 2, 'Vids W1', 'HALL_AMBER', HALL_CONT + '; the same row and places as HALL-11',
+     'exactly five brothers with the faces and places of HALL-11; bare-chested, bare-headed, no jewellery; upper garments on the floor; twins look different',
+     risk='med: five identities in one frame; made as an edit of the HALL-11 frame', amb='AMB_HALL',
+     notes='B69: told to give up their garments, the Pāṇḍavas threw off their upper garments and sat down in the hall (CE 2.61.38-39); Bhīma\'s lips tremble with rage (2.61.43).')
+shot('TT-HALL-16', 'SQ_HALL', 'S5 the pull', 'ON', 'DRP_C;LOC_DYUTA_SABHA',
+     "Medium close-up, 85 mm lens, of the queen [DRP_C] standing in the sunken centre of " + HALL_PLACE + ", fully covered in her one "
+     "plain unbleached cotton garment draped over both shoulders to the ankles, the long trailing end of the garment stretched taut "
+     "away from her toward screen-right and out of frame, both her hands pressing the garment close against her chest, her "
+     "knee-length blue-black hair in its long thick braid falling forward over her right shoulder with a few strands torn loose "
+     "around her face, her eyes shut and her face lifted toward the high arches, lips parted in a cry; one shaft of sunlight from "
+     "high screen-right falls on her face; behind her a soft blur of golden pillars and seated kings; " + HALL_LIGHT,
+     dialogue('The queen', 'upward, toward the high arches,', 'a desperate, piercing cry of a woman of about thirty-five, the voice cracking at its height', L('L12'),
+              'She keeps both hands pressed on the garment at her chest as the cloth is pulled taut again from screen-right, her eyes shut', 'Static shot: the camera holds perfectly still', 'a faint airy hall tone', she=True),
+     6, 3, 'Vids W1', 'HALL_AMBER', HALL_CONT + '; Draupadi centre, the pull from screen-right (the Kaurava side)',
+     'Draupadi face as her LOCKED portrait; fully covered, garment over both shoulders, both hands holding it at her chest; no other person and no hand in the frame; braid over the right shoulder with loose strands (B65); one word exact; dignity',
+     risk='med: dignity (fully covered, no hand on her); the one word exact', speaker='DRP_C', line='L12', amb='AMB_HALL',
+     notes='B69: her cry (CE 5.58.21: Kṛṣṇa recalls that Kṛṣṇā cried "Govinda!" to him, far away), placed as Duḥśāsana pulls (2.61.40). The prayer of 2.544* is NOT CE. The teaser cuts on the cry.', hero=True)
 
 # ======================= SQ_FIELD (Vids, W2) =======================
 FLD_CONT = "Kurukshetra, grey dawn, sun rising screen-right behind the Kaurava host; Pandavas left facing right"

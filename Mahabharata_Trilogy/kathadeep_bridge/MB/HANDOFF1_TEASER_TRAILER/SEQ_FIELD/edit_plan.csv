@@ -1,50 +1,50 @@
 ﻿# id: HT1-SQ_FIELD-EDIT · version: 1.0 · date: 2026-12-05 · status: READY
 shot,edit,order,start,dur,speed,transition,letterbox,grade_tag,note
-TT-FLD-01,TEASER,18,0:44.7,2.5,1.0,cut,16:9,FIELD_DAWN,Letterbox opens to full 16:9 (scale). The camera dives into the dust.
+TT-FLD-01,TEASER,21,0:49.4,2.5,1.0,cut,16:9,FIELD_DAWN,Letterbox opens to full 16:9 (scale). The camera dives into the dust.
 TT-FLD-01,TRAILER,30,1:26.8,2.5,1.0,cut,16:9,FIELD_DAWN,The camera dives into the dust.
-TT-FLD-01,TZ_60,8,0:31.9,1.5,1.0,cut,16:9,FIELD_DAWN,
+TT-FLD-01,TZ_60,11,0:36.5,1.5,1.0,cut,16:9,FIELD_DAWN,
 TT-FLD-01,TR_60,9,0:26.5,2.5,1.0,cut,16:9,FIELD_DAWN,
-TT-FLD-02,TEASER,19,0:47.2,2.0,1.0,wipe,2.39,FIELD_DAWN,He rises out of the dust.
+TT-FLD-02,TEASER,22,0:51.9,2.0,1.0,wipe,2.39,FIELD_DAWN,He rises out of the dust.
 TT-FLD-02,TRAILER,31,1:29.3,2.0,1.0,wipe,2.39,FIELD_DAWN,
-TT-FLD-02,TZ_60,9,0:33.4,2.0,1.0,cut,2.39,FIELD_DAWN,
+TT-FLD-02,TZ_60,12,0:38.0,2.0,1.0,cut,2.39,FIELD_DAWN,
 TT-FLD-02,TZ_30,5,0:15.5,1.5,1.0,cut,2.39,FIELD_DAWN,
 TT-FLD-02,TZ_V45,7,0:30.0,2.0,1.0,cut,2.39,FIELD_DAWN,
-TT-FLD-03,TEASER,21,0:50.7,2.0,1.0,cut,2.39,FIELD_DAWN,
+TT-FLD-03,TEASER,24,0:55.4,2.0,1.0,cut,2.39,FIELD_DAWN,
 TT-FLD-03,TRAILER,33,1:32.8,1.5,1.0,cut,2.39,FIELD_DAWN,
 TT-FLD-03,TR_RW,2,0:01.6,1.5,1.0,cut,-,FIELD_DAWN,
-TT-FLD-04,TEASER,23,0:54.2,2.5,1.0,cut,2.39,FIELD_DAWN,Slow motion. Music drops to one drone.
+TT-FLD-04,TEASER,26,0:58.9,2.5,1.0,cut,2.39,FIELD_DAWN,Slow motion. Music drops to one drone.
 TT-FLD-04,TRAILER,34,1:34.3,2.5,1.0,cut,2.39,FIELD_DAWN,
-TT-FLD-04,TZ_60,10,0:35.4,2.0,1.0,cut,2.39,FIELD_DAWN,
+TT-FLD-04,TZ_60,13,0:40.0,2.0,1.0,cut,2.39,FIELD_DAWN,
 TT-FLD-04,TZ_V45,8,0:32.0,2.0,1.0,cut,2.39,FIELD_DAWN,
 TT-FLD-04,TZ_RK,2,0:00.3,2.5,1.0,cut,-,FIELD_DAWN,
-TT-FLD-05,TEASER,24,0:56.7,3.6,1.0,cut,2.39,FIELD_DAWN,L-cut: his question lands on Krishna.
+TT-FLD-05,TEASER,27,1:01.4,3.6,1.0,cut,2.39,FIELD_DAWN,L-cut: his question lands on Krishna.
 TT-FLD-05,TZ_RK,3,0:02.8,3.6,1.0,cut,-,FIELD_DAWN,
-TT-FLD-06,TEASER,25,1:00.3,3.4,1.0,cut,2.39,FIELD_DAWN,Krishna listens; the calm smile is the answer.
+TT-FLD-06,TEASER,28,1:05.0,3.4,1.0,cut,2.39,FIELD_DAWN,Krishna listens; the calm smile is the answer.
 TT-FLD-06,TRAILER,35,1:36.8,3.0,1.0,cut,2.39,FIELD_DAWN,
 TT-FLD-06,TZ_RK,4,0:06.4,3.4,1.0,cut,-,FIELD_DAWN,
-TT-FLD-07,TEASER,26,1:03.7,3.5,1.0,cut,2.39,FIELD_VISION,The light flares white at the end.
+TT-FLD-07,TEASER,29,1:08.4,3.5,1.0,cut,2.39,FIELD_VISION,The light flares white at the end.
 TT-FLD-07,TRAILER,36,1:39.8,3.5,1.0,cut,2.39,FIELD_VISION,
-TT-FLD-07,TZ_60,11,0:37.4,3.5,1.0,cut,2.39,FIELD_VISION,
+TT-FLD-07,TZ_60,14,0:42.0,3.5,1.0,cut,2.39,FIELD_VISION,
 TT-FLD-07,TZ_30,6,0:17.0,4.0,1.0,cut,2.39,FIELD_VISION,
 TT-FLD-07,TR_60,10,0:29.0,4.0,1.0,cut,2.39,FIELD_VISION,
-TT-FLD-08,TEASER,27,1:07.2,3.5,1.0,flash,16:9,FIELD_VISION,
+TT-FLD-08,TEASER,30,1:11.9,3.5,1.0,flash,16:9,FIELD_VISION,
 TT-FLD-08,TRAILER,37,1:43.3,3.5,1.0,flash,16:9,FIELD_VISION,
-TT-FLD-08,TZ_60,12,0:40.9,3.5,1.0,cut,16:9,FIELD_VISION,
+TT-FLD-08,TZ_60,15,0:45.5,3.5,1.0,cut,16:9,FIELD_VISION,
 TT-FLD-08,TZ_30,7,0:21.0,3.5,1.0,cut,16:9,FIELD_VISION,
 TT-FLD-08,TZ_15,2,0:05.5,4.0,1.0,cut,16:9,FIELD_VISION,
 TT-FLD-08,TZ_V45,9,0:34.0,4.0,1.0,cut,2.39,FIELD_VISION,
 TT-FLD-08,TR_60,11,0:33.0,3.5,1.0,cut,16:9,FIELD_VISION,
 TT-FLD-08,TR_30,3,0:13.0,3.5,1.0,cut,16:9,FIELD_VISION,
 TT-FLD-08,TZ_RK,6,0:13.3,3.5,1.0,flash,-,FIELD_VISION,
-TT-FLD-09,TEASER,28,1:10.7,2.0,1.0,cut,2.39,FIELD_DAWN,He lifts Gandiva; no release here.
+TT-FLD-09,TEASER,31,1:15.4,2.0,1.0,cut,2.39,FIELD_DAWN,He lifts Gandiva; no release here.
 TT-FLD-09,TRAILER,38,1:46.8,2.0,1.0,cut,2.39,FIELD_DAWN,
-TT-FLD-09,TZ_60,13,0:44.4,1.5,1.0,cut,2.39,FIELD_DAWN,
+TT-FLD-09,TZ_60,16,0:49.0,1.5,1.0,cut,2.39,FIELD_DAWN,
 TT-FLD-09,TZ_30,8,0:24.5,2.0,1.0,cut,2.39,FIELD_DAWN,
 TT-FLD-09,TZ_15,3,0:09.5,2.0,1.0,cut,2.39,FIELD_DAWN,
 TT-FLD-09,TZ_V45,10,0:38.0,2.0,1.0,cut,2.39,FIELD_DAWN,
-TT-FLD-10,TEASER,20,0:49.2,1.5,1.0,cut,2.39,FIELD_DAWN,Slow motion: the blast moves the dust.
+TT-FLD-10,TEASER,23,0:53.9,1.5,1.0,cut,2.39,FIELD_DAWN,Slow motion: the blast moves the dust.
 TT-FLD-10,TRAILER,32,1:31.3,1.5,1.0,cut,2.39,FIELD_DAWN,Slow motion: the blast moves the dust.
-TT-FLD-11,TEASER,29,1:12.7,1.7,1.0,cut,2.39,FIELD_DAWN,Slow motion: the string comes back; release into the flare.
+TT-FLD-11,TEASER,32,1:17.4,1.7,1.0,cut,2.39,FIELD_DAWN,Slow motion: the string comes back; release into the flare.
 TT-FLD-11,TRAILER,39,1:48.8,2.0,1.0,cut,2.39,FIELD_DAWN,Release into the flare.
 TT-FLD-10V,TR_RW,1,0:00.0,1.6,1.0,cut,-,FIELD_DAWN,
 TT-FLD-07V,TZ_RK,5,0:09.8,3.5,1.0,cut,-,FIELD_VISION,
