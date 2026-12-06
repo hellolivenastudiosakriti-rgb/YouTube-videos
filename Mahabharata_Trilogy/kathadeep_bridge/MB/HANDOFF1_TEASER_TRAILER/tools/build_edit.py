@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """build_edit.py: build an animatic, draft or final of any Handoff-1 edit straight from the kit's CSV files.
-id: HT1-TOOL-BUILD · version: 1.3 · date: 2026-12-05 · status: READY
+id: HT1-TOOL-BUILD · version: 1.4 · date: 2026-12-06 · status: READY
 
 Needs Python 3.9+, ffmpeg and ffprobe on PATH, and Chrome or Edge (Devanagari cards are typeset by headless Chrome).
 No network, no keys. It only reads the kit and the media folder and writes the output file and a report.
@@ -97,6 +97,29 @@ def run(cmd, cwd=None, quiet=True):
         sys.stderr.write('\nCOMMAND FAILED:\n%s\n%s\n' % (' '.join(map(str, cmd)), p.stderr[-3000:]))
         raise SystemExit(2)
     return p.stderr if quiet else p.stdout
+
+
+_FC = None
+
+
+def fc_args(graph_file):
+    """v1.4: the option that reads a filter graph from a file. FFmpeg 7 and later read any option's value from a file as
+    -/<option>; -filter_complex_script is gone in newer builds (the laptop's 9.0.2). Older builds know only the old name.
+    If neither works, the graph goes inline (fine below about 30,000 characters on Windows)."""
+    global _FC
+    if _FC is None:
+        probe = Path(tempfile.mkdtemp(prefix='ht1_fc_')) / 'probe.txt'
+        probe.write_text('anullsrc=r=48000:cl=mono,atrim=duration=0.05[o]', encoding='utf-8')
+        _FC = 'inline'
+        for opt in ('-/filter_complex', '-filter_complex_script'):
+            r = subprocess.run(['ffmpeg', '-hide_banner', '-v', 'error', opt, str(probe), '-map', '[o]', '-f', 'null', '-'],
+                               stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            if r.returncode == 0:
+                _FC = opt
+                break
+    if _FC == 'inline':
+        return ['-filter_complex', Path(graph_file).read_text(encoding='utf-8')]
+    return [_FC, str(graph_file)]
 
 
 def probe_dur(path):
@@ -688,7 +711,7 @@ class Builder:
             ''.join('[a%d]' % k for k in range(len(ev))), len(ev), self.T, self.T))
         script = self.tmp / ('bus_%s.txt' % name)
         script.write_text(';\n'.join(g), encoding='utf-8')
-        run(cmd + ['-filter_complex_script', str(script), '-map', '[o]', '-ar', '48000', '-c:a', 'pcm_s16le', str(out)])
+        run(cmd + fc_args(script) + ['-map', '[o]', '-ar', '48000', '-c:a', 'pcm_s16le', str(out)])
         return out
 
     def sound(self):

@@ -151,3 +151,9 @@
 * Diya (har baar Roman lamp handle ke saath): ab khula mitti ka diya, ek tonti, rui ki baati, ghee, nakkashidar stand par. Trailer ke saath banega. NGT-03 (aankhon ka close-up, teaser ka aakhri shot) ab akela banega, isliye teaser ko 26 frames chahiye; NGT-02, Sañjaya ka full-length aur sheet trailer ke saath (B49).
 * Do mark wala take (Google ka, aur attach ki hui image se copy hua) fail; doosra take chuno (LESSONS B20).
 * Files: `PHASE1_VERDICTS/BF_B07.txt`, `BF_B19.txt`, `BF_B06.txt`; `TEASER_NOW.md` 1.4; faisle B47-B49 `BRAIN_SEED/DECISIONS.md`.
+
+## Laptop ki report ka review (6 Dec, baad mein) — upar ke faisle nahi badle
+* [V laptop] X_KINGS round 3 pass aur LOCK. SAH_D sheet round 3 fail; portrait mein mole tasveer ki daayin taraf, kaan ke paas (yaani uska baaya gaal, spec jaisa). 26 mein se 25 frames FRAME OK; storyboard page owner ko bheja.
+* HALL-11 (judwa ek jaise): prompt mein ab dono ke baal, daadhi aur kapde: Nakula ke khule lehradaar baal aur neela-safed, Sahadeva ka tight joda aur safed-gerua. Sahadeva ki sheet ki jagah uska locked full-length. Fail ho to sabse alag baalon wala take; woh bhi na mile to animatic mein slate (B50).
+* Animatic nahi rukega: ffmpeg 9 wali dikkat theek (build_edit 1.4); agent 07 zaroori nahi (owner copy kare ya us ek file ki ijazat de); animatic v1 abhi bina awaaz ke, v2 temp awaaz ke saath, OK v2 par (B51).
+* ElevenLabs key: owner `ELEVENLABS_KEY_FILE` ko KathaDeep ki `Tools\elevenlabs_key.txt` par set karein (setx), Claude Code dobara kholein; key chat mein kabhi nahi. Laptop file kabhi nahi kholega.

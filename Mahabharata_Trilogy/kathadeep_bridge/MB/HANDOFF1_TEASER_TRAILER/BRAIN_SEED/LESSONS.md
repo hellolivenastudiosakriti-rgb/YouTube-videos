@@ -1,5 +1,5 @@
 # BRAIN · LESSONS
-id: HT1-BRAIN-LESSONS · version: 1.4 · date: 2026-12-06 · status: READY
+id: HT1-BRAIN-LESSONS · version: 1.5 · date: 2026-12-06 · status: READY
 
 One line per lesson: what went wrong → the rule. Any agent proposes; the DIRECTOR appends.
 
@@ -47,3 +47,5 @@ One line per lesson: what went wrong → the rule. Any agent proposes; the DIREC
 | B19 | Sahadeva's sheet put his mole on the other cheek in two rounds; "left" can mean the viewer's left or his own → a one-sided mark follows the LOCKED portrait ("exactly as in the attached portrait, never mirrored"), never a side word |
 | B20 | a take made with attached images can carry a second ✦ copied from them, next to Google's own → check all four corners (check 1); a prompt the Brain writes for attached images ends with "Do not copy the small star mark from the corner of any attached image" |
 | B21 | one eye close-up waited on a scene master that needed three more unlocked rows (Sañjaya's full-length and sheet, the lamp) → a close-up that needs only a face and a light can be made alone; check the chain behind a master before a cut depends on it |
+| B22 | the laptop's ffmpeg 9.0.2 no longer has `-filter_complex_script`, so the animatic stopped → a tool probes the CLI option it needs and keeps a fallback (build_edit 1.4: `-/filter_complex`, then the old option, then inline) |
+| B23 | twins in one frame came out alike: the prompt named only one twin's hair, and one twin had twice the reference images → name each look-alike's hair, beard and clothes, and give each the same number of references |

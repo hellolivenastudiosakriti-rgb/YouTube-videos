@@ -153,10 +153,12 @@ shot('TT-HALL-10', 'SQ_HALL', 'S3 the question', 'AC', 'DRP_C;X_KINGS;LOC_DYUTA_
 shot('TT-HALL-11', 'SQ_HALL', 'S3 the question', 'AC', 'YUD_D;BHM_D;ARJ_D;NAK_D;SAH_D;LOC_DYUTA_SABHA',
      "Medium-wide shot, 35 mm lens, of five brothers seated in a row on the screen-left side of " + HALL_PLACE + ", all facing "
      "screen-right: the king [YUD_D] with lowered eyes, the giant [BHM_D] gripping his knees, the dark-skinned archer [ARJ_D] with "
-     "his jaw set, the handsome twin with long wavy hair [NAK_D] and the slighter twin with a small mole on one cheekbone, exactly as in his reference [SAH_D], "
+     "his jaw set, the handsome twin [NAK_D] with long wavy hair loose on his shoulders, an elegant trimmed beard and blue-and-white silk, "
+     "and the slighter twin [SAH_D] with straight hair pulled into a tight knot on top of his head, a close-cropped beard and "
+     "white-and-ochre silk, a small mole on his cheekbone exactly as in his reference, "
      "both with bowed heads; " + HALL_LIGHT,
      motion(6, "the dark-skinned archer slowly lifts his eyes toward screen-right while the giant's hands tighten on his knees", "the king keeps his eyes lowered as the twins raise their heads", "Slow track right along the row", "a faint wind in a vast stone hall"),
-     6, 2, 'Vids W1', 'HALL_AMBER', HALL_CONT, 'exactly five brothers; twins look different; Bhima biggest; Arjuna dark-skinned; Sahadeva\'s mole (if visible) on the same cheek as his LOCKED portrait',
+     6, 2, 'Vids W1', 'HALL_AMBER', HALL_CONT, 'exactly five brothers; twins look different (Nakula: long loose wavy hair, blue-and-white; Sahadeva: a tight knot, close-cropped beard, white-and-ochre); Bhima biggest; Arjuna dark-skinned; Sahadeva\'s mole (if visible) on the same cheek as his LOCKED portrait',
      amb='AMB_HALL', risk='med: five identities in one frame; fallback crop to three')
 shot('TT-HALL-12', 'SQ_HALL', 'S0 the hall', 'AC', 'X_KINGS;OBJ_DICE_BOARD;LOC_DYUTA_SABHA',
      "High wide establishing shot, 24 mm lens, from the upper gallery of " + HALL_PLACE + ": rows of golden seats on rising tiers "

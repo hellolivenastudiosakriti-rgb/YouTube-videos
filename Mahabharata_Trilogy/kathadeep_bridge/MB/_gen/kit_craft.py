@@ -344,6 +344,8 @@ SHEET_EXTRA = {
 # B49: frames made without their scene master. TT-NGT-03 is an eye close-up: the face plates and the lamp light carry it,
 # so the teaser does not wait for NGT-02 (Sanjaya's full-length and sheet, the lamp).
 NO_ANCHOR = {'TT-NGT-03': 'an eye close-up; the face plates and the lamp light carry it (B49)'}
+# B50: a character whose sheet cannot be used: its LOCKED full-length (<id>:full_length) takes the sheet's place in every stack
+NO_SHEET = {'SAH_D': 'three sheet rounds came out mirrored (B48, B50)'}
 
 
 def _cam_id(text):
@@ -459,7 +461,8 @@ def apply_craft(S, A, photo, frame_tail, look, edits):
         refs = [r for r in s['refs'].split(';') if r not in ('', '-')]
         chars_in = [r for r in refs if r in chars]
         locs = [l for l in re.findall(r'\[(LOC_[A-Z_]+)\]', DNA[s['dna']][0]) if l not in refs]
-        stack = anchors + ['SHEET_' + c for c in chars_in if c in sheets] + chars_in + [r for r in refs if r not in chars] + locs
+        stack = (anchors + ['SHEET_' + c for c in chars_in if c in sheets and c not in NO_SHEET] + chars_in
+                 + [c + ':full_length' for c in chars_in if c in NO_SHEET] + [r for r in refs if r not in chars] + locs)
         s['make_order'] = '%s %d/%d' % (s['dna'], i + 1, len(lst))
         s['anchor'] = ';'.join(anchors) or '-'
         s['ref_stack_frame'] = ';'.join(list(dict.fromkeys(stack))[:14])
@@ -474,7 +477,7 @@ def apply_craft(S, A, photo, frame_tail, look, edits):
         else:
             s['chain'] = 'J0 new scene in the cut' if pos.get(s['shot']) is not None else 'J1 ALT (same scene anchors)'
         mot = ['START=F-' + s['shot']]
-        refs_m = ['SHEET_' + c for c in chars_in if c in sheets][:2] + chars_in[:2]
+        refs_m = ['SHEET_' + c for c in chars_in if c in sheets and c not in NO_SHEET][:2] + chars_in[:2]
         if refs_m:
             mot.append('REF=' + ','.join(dict.fromkeys(refs_m)))
         if s['shot'] in CHAIN_C2:

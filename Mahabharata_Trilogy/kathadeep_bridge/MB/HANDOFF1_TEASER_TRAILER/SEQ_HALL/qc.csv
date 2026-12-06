@@ -111,10 +111,11 @@ TT-HALL-11,LAST,last third of the clip is as clean as the first,"no melt, no sud
 TT-HALL-11,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
 TT-HALL-11,TEXT,"no letters, logos or modern objects anywhere",none visible
 TT-HALL-11,S1,exactly five brothers,true in the chosen take
-TT-HALL-11,S2,twins look different,true in the chosen take
-TT-HALL-11,S3,Bhima biggest,true in the chosen take
-TT-HALL-11,S4,Arjuna dark-skinned,true in the chosen take
-TT-HALL-11,S5,Sahadeva's mole (if visible) on the same cheek as his LOCKED portrait,true in the chosen take
+TT-HALL-11,S2,"twins look different (Nakula: long loose wavy hair, blue-and-white",true in the chosen take
+TT-HALL-11,S3,"Sahadeva: a tight knot, close-cropped beard, white-and-ochre)",true in the chosen take
+TT-HALL-11,S4,Bhima biggest,true in the chosen take
+TT-HALL-11,S5,Arjuna dark-skinned,true in the chosen take
+TT-HALL-11,S6,Sahadeva's mole (if visible) on the same cheek as his LOCKED portrait,true in the chosen take
 TT-HALL-12,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
 TT-HALL-12,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
 TT-HALL-12,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"

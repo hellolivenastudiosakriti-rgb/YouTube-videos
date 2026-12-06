@@ -119,7 +119,7 @@ char('NAK_D', 'Nakula (dice hall)', 'नकुल',
 char('SAH_D', 'Sahadeva (dice hall)', 'सहदेव',
      'Fair, handsome, slighter than his twin, about 33: squarer face, narrow thoughtful eyes, straight level brows, small mole on the left cheekbone, straight hair in a tight knot, close-cropped beard; white-and-ochre silk, one gold earring, sword.',
      'a fair handsome Indian man of about thirty-three, slighter than his twin, with a squarer face, narrow thoughtful eyes, straight level brows, a small mole on the left cheekbone, straight hair in a tight knot, a close-cropped beard, white-and-ochre silk garments and a single gold earring',
-     'a sword in a scabbard at his side', '-', 'TO_MAKE', 'Mole on LEFT cheekbone is his identity key. The LOCKED portrait decides the side: every later picture matches it (B48).')
+     'a sword in a scabbard at his side', '-', 'TO_MAKE', 'Mole on LEFT cheekbone is his identity key. The LOCKED portrait decides the side: every later picture matches it (B48). In it the mole is on the right side of the picture, near the ear (DIRECTOR, 6 Dec). His sheet is not used; his full-length takes its place (B50).')
 char('SHK_B', 'Shakuni (dice hall)', 'शकुनि (सौबल)',
      'Lean, sharp-featured Gandhara prince about 60: pale skin, narrow clever light-brown eyes, hooked nose, thin lips with a slight habitual smile, thin pointed grey beard, long fingers with silver rings; dark wool shawl over black silk; dice pouch at the belt; walks normally.',
      'a lean sharp-featured man of about sixty from Gandhara with pale skin, narrow clever light-brown eyes, a hooked nose, thin lips with a slight habitual smile, a thin pointed grey beard, long slender fingers with silver rings, a dark wool shawl over black silk',

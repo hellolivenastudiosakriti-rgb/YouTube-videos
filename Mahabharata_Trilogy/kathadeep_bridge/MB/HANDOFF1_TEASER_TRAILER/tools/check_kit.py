@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """check_kit.py: the execution-readiness test (MB2 §6) re-run from the files on disk, plus a secrets scan and the manifest.
-id: HT1-TOOL-CHECK · version: 1.1 · date: 2026-12-05 · status: READY
+id: HT1-TOOL-CHECK · version: 1.2 · date: 2026-12-06 · status: READY
 
   python check_kit.py              -> CHECK_REPORT.md and MANIFEST.csv in the kit folder; exit 1 if any FAIL
 Run it after every edit of the kit (by hand or by an agent). Needs only Python.
@@ -278,7 +278,7 @@ def main():
                     p12.append('%s: stack frame %s is not a shot' % (sid, x))
                 elif src not in (sid, twin_of.get(sid)) and order[src] and order[sid] and (order[src][0] != order[sid][0] or order[src][1] >= order[sid][1]):
                     p12.append('%s: stack frame %s is not made earlier in the same scene' % (sid, x))
-            elif x not in A:
+            elif x not in A and not (x.endswith(':full_length') and x.split(':')[0] in A):   # v1.2: <id>:full_length (B50)
                 p12.append('%s: stack image %s not in assets.csv' % (sid, x))
         if not s.get('ref_stack_motion', '').startswith('START=F-%s' % sid):
             p12.append('%s: motion stack does not start from its own frame' % sid)

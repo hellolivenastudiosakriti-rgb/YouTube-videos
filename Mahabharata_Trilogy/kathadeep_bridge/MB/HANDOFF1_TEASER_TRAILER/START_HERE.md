@@ -1,5 +1,5 @@
 # START_HERE: Handoff 1, teaser "प्रश्न" and trailer "यदाश्रौषम्"
-id: HT1-START · version: 1.6 · date: 2026-12-06 · status: READY
+id: HT1-START · version: 1.7 · date: 2026-12-06 · status: READY
 
 For the DIRECTOR (Claude Code on the owner's laptop). Everything needed to make the teaser (90 s), the trailer (2:49.3), eight cut-downs and three 9:16 reels is in this folder. Nothing has to be researched or invented. Where a file and this page disagree, the CSV wins; tell the owner.
 
@@ -25,7 +25,7 @@ For the DIRECTOR (Claude Code on the owner's laptop). Everything needed to make 
 - Flow credits are about 4,000 a month (1,000 per AI Pro account), not 10,000 (`COSTS.md`).
 - v1.4 (B44-B45): all seven teaser voices are locked (Dhṛtarāṣṭra: take 5, eleven_v3); the teaser end is re-timed for his real voice; `el_capped.py` 1.3 checks each take's length.
 - v1.5 (B46): Google's ✦ corner mark is allowed on references and frames, never edited out (`PHASE1_SELF_PICK.md` 1.1).
-- v1.6 (B47-B49): the three FLAGs are answered in `PHASE1_VERDICTS\BF_*.txt`; NGT-03 is made alone, so the teaser needs 26 frames.
+- v1.6-1.7 (B47-B51): FLAG answers in `PHASE1_VERDICTS\BF_*.txt`; 26 teaser frames (NGT-03 alone); build_edit 1.4 runs on ffmpeg 9.
 
 ## What is in the kit
 | Need | File |

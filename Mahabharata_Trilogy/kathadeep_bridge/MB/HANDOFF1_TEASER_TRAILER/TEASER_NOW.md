@@ -1,5 +1,5 @@
 # TEASER_NOW: make the teaser now, start to finish
-id: HT1-TEASER-NOW · version: 1.4 · date: 2026-12-06 · status: READY
+id: HT1-TEASER-NOW · version: 1.5 · date: 2026-12-06 · status: READY
 
 The owner's order (5 Dec, night; B39, B41): the script is OK (G1 passed), the voices are picked, so make the teaser now. This page is the whole path for the DIRECTOR, in order. It replaces the earlier chat messages and the "next five actions" in `BRAIN_SEED/STATE.md`. The trailer waits. Where this page is silent, `START_HERE.md` and the files it names still hold.
 
@@ -11,24 +11,17 @@ The owner's flow: pick all the pictures → make the owner-face pictures → loc
 3. Memory: append to `<MB>\BRAIN\` the B lines of `BRAIN_SEED\DECISIONS.md` (B47 on) and the top lines of `BRAIN_SEED\CHANGELOG.md` that your copies lack. B01-B33 now sit unchanged in `DECISIONS_1.md`. Never overwrite your own lines. Read `STATE.md` and `LESSONS.md` before work.
 4. `python tools\review_pack.py status`.
 
-## 1. Pictures: the 63 TEASER rows of Phase 1
-Wave 1 is made (53 rows, 212 images). The teaser needs 63 rows: 26 in wave 1, 22 in wave 2, 13 in wave 3, 2 in wave 4.
-1. **Owner faces first.** `PHASE1_OWNER_FACES.md`, "DIRECTOR: once", steps 1-6: the photos are in the Flow project "HT1 references" (attach them from there; a copy into `media\owner_refs\`; never in a frame or clip), the five OF_ files, `next`, the new rounds. Round 1 of those rows needs no pick.
-2. **Self-pick all of wave 1** by `PHASE1_SELF_PICK.md` (owner-face rows from the new round): verdict file, `apply`, `pack`, counts to the owner. Do not wait for an answer. A change from the owner is applied the same way.
-3. **Waves 2-4, teaser rows only.** Loop `python tools\review_pack.py next --tier TEASER` → make the rounds → self-pick → `apply` → `pack`, until it lists nothing.
-4. Add each LOCKED portrait, and each LOCKED sheet, to Flow Characters under its asset id (`PHASE1_REFERENCES.md` step 7).
-5. **Phase 1 is closed for the teaser** when `next --tier TEASER` lists nothing and no FLAG row is open. No message from the Brain is needed for this. A FLAG row goes to the Brain through the owner; carry on with everything that does not need that asset. A FLAG the Brain answered with a `BF_` file is closed once its new round is judged, pass or fallback.
-6. Send the owner the assets page, `python tools\storyboard.py --assets all --embed`. It is a glance: do not wait.
-7. **The Brain's answers to the three FLAGs (6 Dec, B47-B49).** Apply all three now: `review_pack.py apply B07 PHASE1_VERDICTS\BF_B07.txt`, the same for `B19 … BF_B19.txt` and `B06 … BF_B06.txt`.
-   - **X_KINGS round 3** (new prompt: draped silk, gold crowns, no turbans). Make it first: HALL-12 waits for it. No pass: make HALL-12, -04 and -10 without the X_KINGS plate, judge the kings' dress in the frame (check 4); no STOP.
-   - **SHEET_SAH_D round 3** (the mole and the single earring follow the portrait). Judge the side against `portraits\SAH_D.png`: in a front view, the same side of the picture. No pass: HALL-11 without the sheet; no STOP. In your next report, say once which side of the picture the mole is on in that portrait.
-   - **OBJ_LAMP_CLAY round 3** (an open clay diya): with the trailer rows, not now. NGT-03 no longer needs it (B49).
-   - **Not for the teaser now:** SNJ_B full-length round 2, SHEET_SNJ_B, the lamp and NGT-02. They come back with the trailer rows.
+## 1. Pictures: Phase 1 for the teaser (done, 6 Dec)
+- 79 teaser rows LOCKED; 20 portraits in Flow Characters under their ids. A Flow Character holds one image, so sheets are attached as files.
+- FLAG answers (B47-B50): X_KINGS LOCKED in round 3. SHEET_SAH_D failed round 3 and is not used: his LOCKED full-length takes its place in every stack (`SAH_D:full_length`). In his portrait the mole is on the right side of the picture. The lamp's round 3 (`BF_B06`) waits for the trailer.
+- With the trailer rows, not now: X_KINGS second view, SNJ_B full-length round 2, SHEET_SNJ_B, the lamp, NGT-02.
+- Any new round follows `PHASE1_SELF_PICK.md`. A FLAG goes to the Brain through the owner; carry on with everything that does not need that asset.
 
 ## 2. Voices: locked by name, no ids anywhere
 - LOCKED in `voices.csv`: VAI (narrator), KRISHNA, SHK_B, YUD_D, DRP_C, BHS_C, BHM_D, ARJ_H (B40), and DHR_C (B44: take 5, a Voice Design voice). `el_capped.py` v1.3 finds a LOCKED voice by its name in the account and keeps the id in memory only. A row in `voice_ids.local.csv` still wins.
 - DHR_C runs on the model the owner heard (eleven_v3, from its `settings` cell): its OFF lines are sent as their `tts_v3` text, with the direction tags. Nothing to set by hand.
 - If `el_capped.py` finds 0 or 2 voices for a name: STOP and send the name to the Brain.
+- **The key (the owner, once; B51):** `el_capped.py` reads it from the file named by `ELEVENLABS_KEY_FILE`. The owner points that at the existing key file (KathaDeep `Tools\elevenlabs_key.txt`) with `setx ELEVENLABS_KEY_FILE "<path>"` and restarts Claude Code. The DIRECTOR never opens that file. Test, no spend: `python tools\el_capped.py quota`.
 
 ## 3. Frames (Flow image mode, free)
 - **26 frames:** the 25 teaser shots, plus the master F-TT-WAR-12 that WAR-14 needs. NGT-03 is made alone, without NGT-02 (B49): its stack is SHEET_DHR_C, DHR_C, LOC_DHR_CHAMBER.
@@ -37,7 +30,8 @@ Wave 1 is made (53 rows, 212 images). The teaser needs 63 rows: 26 in wave 1, 22
   - ANTAHPURA: HALL-06 (master);
   - FIELD: 01 (master), 02, 10, 03, 04, 05, 06, 07, 08, 09, 11;
   - WAR-12, then WAR-14; NGT-03 alone.
-- **Done (6 Dec):** 14 of 26 FRAME OK (HALL-06, FIELD 01-11, WAR-12, WAR-14). Left: the 11 HALL frames and NGT-03.
+- **Done (6 Dec):** 25 of 26 FRAME OK. HALL-07, made without the missing F-TT-HALL-11, is accepted (an anchor that is not made yet is left out).
+- **HALL-11 round 3 (B50):** the new prompt names both twins' hair, beard and silk; the stack has `SAH_D:full_length` (`portraits\SAH_D_full.png`) in place of his sheet. Judge the twins first. No pass: take the best take where the twins' hair clearly differs (one loose and wavy, one in a knot). None: HALL-11 stays a slate in the animatic and its takes go to the Brain (FLAG, no STOP).
 - **Each frame:** the shot's `frame_prompt` exactly, with its `ref_stack_frame` attached in order (`CINEMA_CRAFT/CONTINUITY_PROTOCOL.md`).
 - **Pick it yourself:** the hard checks of `PHASE1_SELF_PICK.md`, the shot's `qc` and `continuity` cells, and screen direction as in the scene master. Two rounds with no pass: FLAG it for the Brain.
 - **The ✦ mark (B46):** every Flow image carries Google's small corner mark. It is allowed on references and frames; never crop, blur or paint it over. A second mark copied from an attached image fails check 1: pick another take.
@@ -45,13 +39,12 @@ Wave 1 is made (53 rows, 212 images). The teaser needs 63 rows: 26 in wave 1, 22
 - **Files:** the pick as `media\frames\<frame_id>.png` (for example `F-TT-HALL-12.png`). Every variant and its prompt file stay in `media\frames\takes\`. Set the shot's status to FRAME OK.
 
 ## 4. Storyboard and animatic (STOP for the owner)
-1. Install 07 editorial-post (Phase 3) and run its smoke test (`AGENTS/SPAWN_BRIEFS.md` §0).
-2. `python tools\storyboard.py --cut TEASER --embed` → `media\pages\STORYBOARD_TEASER.html`: the cut in order, with time, frame, card, lines, music and joins.
-3. Temp voices for L01-L11, one take each, about 530 characters. They are for the animatic only, never a draft or a final:
-   `python tools\el_capped.py tts L01 --task S6-TEMP --cap 1000 --temp`, and the same for L02 … L11.
-   For the OFF lines (L08-L11), also `python tools\el_capped.py stt <media>\voice_temp\L08.mp3 --task S6-TEMP`: it prints the speech length against the line's slot. LONGER: one more temp take; still LONGER: tell the Brain with the numbers (the animatic still goes ahead).
-4. `python tools\build_edit.py TEASER --mode animatic` → the 90 s animatic mp4.
-5. **STOP.** Send the owner the page and the mp4 (1-2 lines, Hinglish). No Vids second is spent before the owner's OK. A change comes back as a verdict per shot id.
+1. **07 editorial-post is not a gate (B51).** The owner copies `AGENTS\subagents\07_editorial-post.md` into `.claude\agents\`, or approves that one write when asked. Until then run the scripts yourself; once it is installed, its smoke test first.
+2. `build_edit.py` 1.4 works with ffmpeg 9: first `python tools\build_edit.py TR_06 --selftest` (a 6.00 s file, 0 missing).
+3. The storyboard page is made and sent (`media\pages\STORYBOARD_TEASER.html`); remake it after HALL-11.
+4. **Animatic v1 now, without voices:** `python tools\build_edit.py TEASER --mode animatic` (the lines show as subtitles; a missing frame is a slate). Send it to the owner as a glance; do not wait.
+5. **Temp voices** once the key works: `python tools\el_capped.py tts L01 --task S6-TEMP --cap 1000 --temp`, and the same for L02 … L11 (about 530 characters; for the animatic only). For L08-L11 also `el_capped.py stt <media>\voice_temp\L08.mp3 --task S6-TEMP`: LONGER means one more temp take; still LONGER, tell the Brain the numbers. Then animatic v2.
+6. **STOP** on v2: send the owner the page and the mp4 (1-2 lines, Hinglish). No Vids second is spent before the owner's OK. A change comes back as a verdict per shot id.
 
 ## 5. Day-0: the teaser tests only (after the OK)
 Install 06 sound and 08 qc-inspector (Phase 2); smoke tests first. Every test is a real teaser shot, so a take that passes is kept.

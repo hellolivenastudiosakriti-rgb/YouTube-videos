@@ -1,5 +1,5 @@
 # CONTINUITY_PROTOCOL: nothing important changes between clips
-id: HT1-CONTINUITY-PROTOCOL · version: 1.0 · date: 2026-12-05 · status: READY
+id: HT1-CONTINUITY-PROTOCOL · version: 1.1 · date: 2026-12-06 · status: READY
 
 Every AI clip is generated without memory of the clip before it. We give it memory with pictures. The rule of this kit: **the frame carries continuity; the video only animates it.**
 
@@ -24,9 +24,11 @@ Attach every image in the listed order, up to what the tool accepts (Flow image 
 2. `F-<neighbour>`: the frame this shot cuts from in the edit (eyelines, props, same moment).
 3. `F-<previous made>`: the last frame made in this scene (fresh costume and light state).
 4. `SHEET_<id>` for every named character in the frame (faces from five angles).
-5. The character portraits and full-length references.
+5. The character portraits and full-length references. An id written `<id>:full_length` is that character's LOCKED full-length (`portraits\<id>_full.png`); it stands where his sheet cannot be used (B50).
 6. Objects, animals, crowds.
 7. Location plates (master and reverse).
+
+An anchor frame that is not made yet (FLAG) is left out; the scene master carries the continuity (B50).
 The frame prompt already ends with the continuity sentence ("Keep the set, the light direction, the time of day, the colour palette and every costume and ornament exactly as in the attached earlier frames of this scene"). In Flow, name each attached character as its tag (`DRP_C` and so on) so the `[TAGS]` in the prompt point to the right image; in Vids, attach the images and delete the brackets.
 
 ## 4. The motion stack (`ref_stack_motion`)
