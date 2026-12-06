@@ -1,5 +1,5 @@
 # CINEMA_CRAFT: camera, light and continuity
-id: HT1-CRAFT · version: 1.1 · date: 2026-12-05 · status: READY
+id: HT1-CRAFT · version: 1.2 · date: 2026-12-06 · status: READY
 
 This folder turns the teaser and trailer from "good AI clips" into one film: every shot has a named camera grammar, a scene-correct light, and a reference stack that keeps faces, costumes, sets and light identical from clip to clip. The data is generated with the rest of the kit; the prompts in `SEQ_*/shots.csv` already contain it.
 
@@ -12,6 +12,7 @@ This folder turns the teaser and trailer from "good AI clips" into one film: eve
 | `grades.csv` | ffmpeg grade per scene + the shared film finish | `build_edit.py` |
 | `CONTINUITY_PROTOCOL.md` | how the reference stacks, join types and seam checks work | read before S3 |
 | `REALISM_PLAYBOOK.md` | how frames stop looking like AI | read before writing any new prompt |
+| `GRAND_LOOK.md` | the owner's Grand Look (6 Dec): scale, formations by day, chariots, halls, effects ladder L0-L2, each warrior's colour, lessons from ep08 | everyone; LOOK_DESIGN and QC check frames against it |
 
 ## 1. What the owner's five screenshots gave us
 | Screenshot | What we took | What we changed |

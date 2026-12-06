@@ -163,7 +163,7 @@ DNA = {
            '24 mm aerials and wides, 35 mm chariots, 50/85 mm faces, 100 mm bow insert',
            'epic and slow: aerial glide, crane, short arcs for heroes; Krishna held in static frames (the still centre); Arjuna handheld when he breaks',
            'Krishna butterfly light; Arjuna front light turning to divine light; Bhishma rim light',
-           'four white horses; the ape banner; Krishna on the driver\'s seat in front, Arjuna behind; Pandavas left facing right; sun on the right; mist level; divine light without any figure in it',
+           'four white horses; the ape banner; Krishna on the driver\'s seat in front, Arjuna behind; Bhishma\'s charioteer in his front box and Bhishma behind him under the white parasol (B61); in every wide the hosts fill the frame to the horizon (B60); Pandavas left facing right; sun on the right; mist level; divine light without any figure in it',
            'LT_BLUE LT_RIM LT_VOLUMETRIC LT_BUTTERFLY LT_DIVINE', 'FIELD_DAWN / FIELD_VISION', 'TT-FLD-01'),
  'NIGHT': ("Dhritarashtra's chamber [LOC_DHR_CHAMBER]", 'deep night',
            'one clay lamp between the two men, low', 'almost none: the lamp bouncing off lime-plastered walls',
@@ -203,9 +203,9 @@ DNA = {
  'KUNTI': ('Vidura\'s house, Hastinapura, where Kunti lives (CE 5.88.1; the farewell of 1.1.120)', 'morning', 'soft daylight', 'soft', 'none', 'light dust', 'warm neutral', '35 mm', 'slow push-in', 'soft light',
           'Kunti\'s plain white garment; the golden chariot and its four horses', 'LT_SOFT', 'EXILE_GREY', 'TT-EXL-13'),
  'WAR_DAY': ('Kurukshetra battle [LOC_KURU_PLAIN]', 'midday', 'harsh top light burning through dust', 'dust glow', 'none',
-             'thick drifting dust, arrows, smoke', 'bleached ochre, bronze, ember-orange accents', '24 mm wides, 35/50 mm warriors',
+             'thick drifting dust, arrows, smoke', 'storm steel, bronze and gold glints, ember-orange accents; each warrior\'s arrows in his own colour (B62)', '24 mm wides, 35/50 mm warriors',
              'kinetic but readable: handheld for warriors, side tracking with chariots, overhead dive for the formation, mirrored push-ins for the duel, a static clash',
-             'top light and rim light in dust', 'screen direction (Pandavas move and shoot screen-right); each chariot\'s banner; the sun high',
+             'top light and rim light in dust', 'screen direction (Pandavas move and shoot screen-right); each chariot\'s banner; each warrior\'s arrow colour (LOOK_BIBLE, Grand Look); the sun high',
              'LT_DUST_SUN LT_TOP LT_RIM LT_HARD LT_VOLUMETRIC', 'WAR_DUST', 'TT-WAR-12'),
  'WAR_NIGHT': ('Kurukshetra, the night battle', 'night', 'lamps and torches on chariots and elephants', 'moonlight, cold blue', 'lamps, torches, fires',
                'smoke, sparks', 'black, amber, cold blue', '24 mm', 'aerial glide, worm\'s-eye tilt', 'firelight from below on the giant',
@@ -355,6 +355,10 @@ NO_ANCHOR = {'TT-NGT-03': 'an eye close-up; the face plates and the lamp light c
 # B57: make a shot earlier than its place in the cut, so a look the owner chose carries forward as an anchor
 # (Bhishma's lion-throne in HALL-07, storyboard 14, sets the elders' dais for HALL-04, storyboard 7)
 MAKE_BEFORE = {'TT-HALL-07': 'TT-HALL-04'}
+# A frame made again in the Grand Look that keeps the owner's chosen take: its own old frame is attached first (B63).
+KEEP_OWN = {'TT-HALL-07': ("The first attached image is the owner's chosen earlier take of this very shot: keep his pose, framing, "
+                           "expression and face exactly as in it, while the hall behind him, its pillars, arches and light, follow "
+                           "the other attached frames and the hall plate.")}
 # B50: a character whose sheet cannot be used: its LOCKED full-length (<id>:full_length) takes the sheet's place in every stack
 NO_SHEET = {'SAH_D': 'three sheet rounds came out mirrored (B48, B50)'}
 
@@ -442,6 +446,8 @@ def apply_craft(S, A, photo, frame_tail, look, edits):
             if frame_tail not in s['frame_prompt']:
                 problems.append('%s: frame tail missing' % s['shot'])
             master = dn[13]
+            if s['shot'] in KEEP_OWN:
+                add = (KEEP_OWN[s['shot']] + ' ' + add).strip()
             if s['shot'] != master and s['shot'] not in NO_ANCHOR:
                 add = (add + ' ' + CONT_SENTENCE).strip()
             if add:
@@ -478,7 +484,8 @@ def apply_craft(S, A, photo, frame_tail, look, edits):
         refs = [r for r in s['refs'].split(';') if r not in ('', '-')]
         chars_in = [r for r in refs if r in chars]
         locs = [l for l in re.findall(r'\[(LOC_[A-Z_]+)\]', DNA[s['dna']][0]) if l not in refs]
-        stack = (anchors + ['SHEET_' + c for c in chars_in if c in sheets and c not in NO_SHEET] + chars_in
+        own = ['F-' + s['shot']] if s['shot'] in KEEP_OWN else []
+        stack = (own + anchors + ['SHEET_' + c for c in chars_in if c in sheets and c not in NO_SHEET] + chars_in
                  + [c + ':full_length' for c in chars_in if c in NO_SHEET] + [r for r in refs if r not in chars] + locs)
         s['make_order'] = '%s %d/%d' % (s['dna'], i + 1, len(lst))
         s['anchor'] = ';'.join(anchors) or '-'

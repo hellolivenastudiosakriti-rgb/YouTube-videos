@@ -1,7 +1,9 @@
 # LOOK_BIBLE: picture rules for the teaser and trailer
-id: HT1-LOOK · version: 1.3 · date: 2026-12-06 · status: READY
+id: HT1-LOOK · version: 1.4 · date: 2026-12-06 · status: READY
 
 Standard: a colossal-budget live-action Indian epic. Real actors, real silk, cotton, gold and carved stone, motivated light, deep atmosphere. Every prompt in `shots.csv` already follows these rules; this page is for checking frames and for any repair.
+
+**Grand Look (owner, 6 Dec; B59-B63):** real physics, mythic scale. Hosts to the horizon, formations by the CE day, chariots built for two, halls as large as the CE makes them, the effects ladder L0-L2 and each warrior's colour: `CINEMA_CRAFT/GRAND_LOOK.md`. Where an older line here is smaller, that page wins.
 
 ## 1. Twelve look rules
 1. **Scale ladder.** Each unit has one wide that shows the world: HALL-12 (the sabhā), RISE-01 (the arena), FLD-01 (two armies, aerial), EXL-12 (the court flooded with light), WAR-03 (the wheel formation from above). Intimate shots earn their power from these.

@@ -1,0 +1,11 @@
+# id: HT1-D7-B15 · version: 1.0 · date: 2026-12-06 · status: READY
+# The Grand Look (owner, 6 Dec; B59-B62). Apply on the laptop: python tools\review_pack.py apply B15 PHASE1_VERDICTS\D7_B15.txt
+# Every REDO starts a new round; `next` lists a row only once all its needs are LOCKED again, so the chain keeps its order.
+# DAY0 and TRAILER rows are bare on purpose: the new round takes its prompt from assets.csv (`next` prints
+# "assets.csv column ..."). A row never made before simply starts at round 1. Never reuse an older prompt file.
+REDO LOC_HASTINAPURA_COURT:second_view
+REDO LOC_KHANDAVA:second_view
+REDO LOC_VIRATA_PLAINS:second_view
+REDO LOC_HASTINAPURA_GATE:second_view
+REDO LOC_DVAITA_LAKE:second_view
+REDO LOC_MAYA_SABHA:second_view

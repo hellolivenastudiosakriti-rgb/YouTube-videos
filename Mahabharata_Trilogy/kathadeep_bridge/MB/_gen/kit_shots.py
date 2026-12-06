@@ -3,12 +3,13 @@
 # Screen direction (CE 6.20.5): Pandavas screen-LEFT facing right; Kauravas screen-RIGHT facing left. Same rule in the dice hall.
 # Entity tags in [BRACKETS] are asset ids: in Flow type them as @mentions / attach the plate; in Vids attach the image and delete the bracket.
 
-FRAME_TAIL = ("One single continuous shot showing one moment; a photographic frame from a large-budget live-action Indian "
-              "historical epic, shot on a large-format digital cinema camera with spherical prime lenses: true-to-life skin with "
+FRAME_TAIL = ("One single continuous shot showing one moment; a photographic frame from the grandest large-budget live-action "
+              "Indian historical epic ever filmed, shot on a large-format digital cinema camera with spherical prime lenses: "
+              "monumental scale and limitless craft in every set, costume, chariot and ornament, rich in fine detail; true-to-life skin with "
               "visible pores, fine lines and natural unevenness, real hair with loose strands, hand-woven silk and cotton with "
               "creases, dust and frayed edges, hammered gold and bronze with wear, weathered carved stone; light motivated by a "
-              "visible source with natural falloff into shadow, atmospheric haze, gentle lens vignette, fine 35 mm film grain, "
-              "natural colour; full-bleed 16:9, no black bars, no split screen, no text or writing anywhere. "
+              "visible source with natural falloff into shadow, volumetric light in atmospheric haze, gentle lens vignette, fine 35 mm "
+              "film grain, rich cinematic colour with deep contrast; full-bleed 16:9, no black bars, no split screen, no text or writing anywhere. "
               "Ancient royal India, no modern objects.")
 OPENING = ("Start from this exact picture; every face, costume, object and the number of people stay exactly as in it. "
            "One continuous shot, no cuts.")
@@ -49,9 +50,11 @@ def L(lid):
     return next(x['text_hi'] for x in LINES if x['id'] == lid)
 
 HALL_LIGHT = ("low-key chiaroscuro light: hard slanting late-afternoon sunbeams fall from high screen-right through arches of rock "
-              "crystal into drifting lamp smoke as visible shafts, warm amber bounce rising from the polished floor, small flames of "
+              "crystal into drifting lamp smoke as visible shafts with fine gold dust glittering in them, warm amber bounce rising from "
+              "the polished floor, small flames of "
               "brass oil lamps on the pillars, deep falloff into shadow between the pillars")
-HALL_PLACE = "the vast dice hall [LOC_DYUTA_SABHA] with tall pillars inlaid with gold and lapis lazuli"
+HALL_PLACE = ("the colossal dice hall [LOC_DYUTA_SABHA], its towering pillars sheathed in beaten gold and lapis lazuli under arches "
+              "of rock crystal and gem-set ceilings")   # Grand Look (B59); CE 2.51.17-19
 HALL_CONT = "Dice hall, late afternoon, sun shafts screen-right to left; Pandavas screen-left facing right, Kauravas screen-right facing left"
 KINGS_DRESS = ("in draped silk of many colours, bare-chested under their upper cloths, with gold crowns, collars and armlets")   # B47: name the garments, or the model dresses kings in Mughal court coats
 
@@ -164,7 +167,8 @@ shot('TT-HALL-11', 'SQ_HALL', 'S3 the question', 'AC', 'YUD_D;BHM_D;ARJ_D;NAK_D;
      6, 2, 'Vids W1', 'HALL_AMBER', HALL_CONT, 'exactly five brothers; twins look different (Nakula: long loose wavy hair, blue-and-white; Sahadeva: a tight knot, close-cropped beard, white-and-ochre); Bhima biggest; Arjuna clean-shaven with a thin moustache; Sahadeva\'s mole (if visible) on the same cheek as his LOCKED portrait',
      amb='AMB_HALL', risk='med: five identities in one frame; fallback crop to three')
 shot('TT-HALL-12', 'SQ_HALL', 'S0 the hall', 'AC', 'X_KINGS;OBJ_DICE_BOARD;LOC_DYUTA_SABHA',
-     "High wide establishing shot, 24 mm lens, from the upper gallery of " + HALL_PLACE + ": rows of golden seats on rising tiers "
+     "High wide establishing shot, 24 mm lens, from the upper gallery of " + HALL_PLACE + ": a hall so vast that its far end fades "
+     "into haze, a thousand golden pillars marching away in rows, rows of golden seats and lion-thrones on rising tiers "
      "packed with about two hundred kings [X_KINGS] " + KINGS_DRESS + ", a hundred doorways under crystal arches, and in the "
      "sunken centre two small groups of men facing each other across a dark gaming board [OBJ_DICE_BOARD]; " + HALL_LIGHT,
      motion(8, "the sunbeams shift slowly through the smoke and the crowd on the tiers stirs", "the camera reveals more of the vast hall as lamp smoke drifts across the beams", "Slow crane down from the gallery", "a low airy hall tone and distant rustling silk"),
@@ -186,27 +190,35 @@ FLD_CONT = "Kurukshetra, grey dawn, sun rising screen-right behind the Kaurava h
 CHARIOT_A = ("the golden-brown carved war chariot [OBJ_CHARIOT_ARJUNA], exactly as in its attached reference plate, with a tall pole "
              "flying an orange banner with an ape emblem, yoked to four white horses [CR_HORSE_WHITE]")   # B55: the chariot of FLD-08/09
 shot('TT-FLD-01', 'SQ_FIELD', 'S1 two armies', 'AC', 'X_ARMY;LOC_KURU_PLAIN',
-     "Extreme wide aerial shot, 24 mm lens, high above Kurukshetra [LOC_KURU_PLAIN] at grey dawn: two vast ancient Indian armies "
-     "[X_ARMY] of chariots, war elephants, cavalry and infantry face each other across a long empty strip of red-brown earth, the "
-     "left-hand army facing screen-right and the right-hand army facing screen-left, forests of coloured banners on tall poles, "
-     "thin mist lying over the ground, the orange rim of the sun just rising behind the right-hand army",
-     motion(8, "the mist drifts across the empty strip and thousands of banners ripple in the wind", "the rim of the sun climbs and long golden light spreads across the left-hand army", "Slow aerial glide forward over the empty strip", "wind over a wide plain and flapping banners"),
-     8, 3, 'Vids W2', 'FIELD_DAWN', FLD_CONT, 'two armies; empty strip; sun behind right army; no modern shapes', amb='AMB_PLAIN_DAWN',
-     risk='low', notes='Day-0 C18 on Flow. Scale reference.', hero=True)
+     "Extreme wide aerial shot from very high, looking steeply down, 24 mm lens, over Kurukshetra [LOC_KURU_PLAIN] at grey dawn: "
+     "two immeasurable ancient Indian armies [X_ARMY] of chariots, war elephants, cavalry and infantry fill the whole plain from "
+     "one edge of the frame to the other and run unbroken to the horizon, separated only by a long empty strip of red-brown earth; "
+     "the left-hand army, facing screen-right, is drawn up in the shape of a colossal thunderbolt, a solid shaft of chariots and "
+     "elephants ending in three great pointed prongs aimed across the strip; the right-hand army, even larger, faces screen-left in "
+     "vast dense divisions under different colours of banners, and at its very front stands one silver chariot under a white "
+     "parasol; forests of tall banners with long pennants above every division, thin mist lying in the low ground, the orange rim "
+     "of the sun just rising behind the right-hand army",
+     motion(8, "the mist drifts across the empty strip and tens of thousands of banners ripple in the wind", "the rim of the sun climbs and long golden rays break over the right-hand army and sweep across both hosts", "Slow aerial glide forward over the empty strip", "wind over a wide plain, flapping banners and the deep murmur of a vast host"),
+     8, 3, 'Vids W2', 'FIELD_DAWN', FLD_CONT, 'both hosts fill the frame edge to edge and reach the horizon; the left host in a thunderbolt shape with three prongs; the right host larger; one silver chariot under a white parasol at its front; empty strip; sun behind the right host; no modern shapes', amb='AMB_PLAIN_DAWN',
+     risk='med: the thunderbolt shape; fallback: drop that sentence and keep the scale', notes='Day-0 C18 on Flow. Scale reference. Day 1: Arjuna\'s vajra array (CE 6.19.7, 6.19.34); eleven hosts against seven (6.16.39, 6.16.44); Bhishma at the front of all (6.20.9). Grand Look B60.', hero=True)
 shot('TT-FLD-02', 'SQ_FIELD', 'S2 conches', 'AC', 'BHS_D;OBJ_CHARIOT_BHISHMA;CR_HORSE_WHITE;OBJ_CONCH_BHISHMA;LOC_KURU_PLAIN',
-     "Medium-wide shot, 35 mm lens, of the white-bearded grandsire in white armour and a white turban [BHS_D] standing on his "
-     "silver-white war chariot [OBJ_CHARIOT_BHISHMA] at the front of the right-hand army, facing screen-left, four white horses "
-     "[CR_HORSE_WHITE], a tall pole with a golden palm-tree banner with five stars; he holds a large white seashell conch with a "
-     "copper band [OBJ_CONCH_BHISHMA] to his lips; the rising sun directly behind him outlines him in gold; dust and thin mist",
-     motion(8, "he blows the conch with his chest swelling and the four white horses toss their heads", "he lowers the conch and lifts his great bow high as the palm banner streams in the wind", "Slow crane up", "wind and snorting horses"),
-     8, 3, 'Vids W2', 'FIELD_DAWN', FLD_CONT + '; Bhishma backlit', 'four white horses; palm banner with five stars; conch is white seashell; Bhishma white beard',
-     amb='AMB_PLAIN_DAWN', fx='SFX_CONCH_BHISHMA@0.5', notes='CE 6.23.12 (lion-roar and conch). Conch sound only in post.', hero=True)
+     "Medium-wide shot, 35 mm lens, of the grand silver war chariot [OBJ_CHARIOT_BHISHMA] at the very front of the right-hand "
+     "army, facing screen-left, yoked abreast to four white horses [CR_HORSE_WHITE] with white plumes: its charioteer sits in the "
+     "low front box holding the reins, and behind him, high on the fighting platform under a white parasol, stands the "
+     "white-bearded grandsire in white armour and a white turban [BHS_D], holding a large white seashell conch with a copper band "
+     "[OBJ_CONCH_BHISHMA] to his lips with both hands, his great white bow resting against the silver rail beside him; the tall "
+     "pole behind him carries a golden palm-tree emblem with five stars and a long white pennant; behind the chariot the endless "
+     "host and its forests of banners fill the frame to the horizon; the rising sun directly behind him outlines him, the silver "
+     "chariot and the horses in gold; dust and thin mist",
+     motion(8, "he blows the conch with his chest swelling while the charioteer holds the four white horses as they toss their heads", "he lowers the conch and lifts his great white bow high as the palm banner and the white pennant stream in the wind", "Slow crane up", "wind and snorting horses"),
+     8, 3, 'Vids W2', 'FIELD_DAWN', FLD_CONT + '; Bhishma backlit', 'his charioteer in the front box holding the reins; Bhishma standing behind him under the white parasol; four white horses; palm banner with five stars; white bow; conch is white seashell; Bhishma white beard; the host fills the frame behind',
+     amb='AMB_PLAIN_DAWN', fx='SFX_CONCH_BHISHMA@0.5', notes='CE 6.23.12 (lion-roar and conch); 6.16.41 silver chariot; 6.20.9 white parasol and white bow. Conch sound only in post. Owner, 6 Dec: nobody drove the chariot in the storyboard, and it was not grand (B61).', hero=True)
 shot('TT-FLD-03', 'SQ_FIELD', 'S2 conches', 'AC', 'KRISHNA;ARJ_H;OBJ_CHARIOT_ARJUNA;CR_HORSE_WHITE;OBJ_CONCH_PANCAJANYA;OBJ_CONCH_DEVADATTA;LOC_KURU_PLAIN',
      "Medium-wide shot, 35 mm lens, of " + CHARIOT_A + " at the front of the left-hand army facing screen-right; the charioteer "
      "[KRISHNA] seated at the front holds the white reins in one hand and a milk-white seashell conch with a gold band "
      "[OBJ_CONCH_PANCAJANYA] at his lips, and the archer-prince in war dress [ARJ_H] standing behind him holds a white seashell "
-     "conch with a silver band [OBJ_CONCH_DEVADATTA] at his lips; the rising sun in front of them lights both faces gold; dust and "
-     "thin mist",
+     "conch with a silver band [OBJ_CONCH_DEVADATTA] at his lips; the rising sun in front of them lights both faces gold; behind "
+     "them the endless host and its forests of banners fill the frame to the horizon; dust and thin mist",
      motion(8, "both men blow their conchs with their chests swelling and the four white horses toss their heads and stamp", "both lower their conchs and the orange ape banner streams out in the wind", "Slow push-in", "wind, stamping hooves and creaking wood"),
      8, 3, 'Vids W2', 'FIELD_DAWN', FLD_CONT + '; chariot faces right; Krishna front, Arjuna behind', 'Krishna locked look (peacock feather, blue-grey skin); four white horses; ape banner; two conchs',
      amb='AMB_PLAIN_DAWN', fx='SFX_CONCH_PANCAJANYA@0.5;SFX_CONCH_DEVADATTA@0.9', risk='med: horse count; the chariot must match its LOCKED plate and FLD-08/09 (B55)',
@@ -253,7 +265,7 @@ shot('TT-FLD-09', 'SQ_FIELD', 'S5 he rises', 'AC', 'ARJ_H;KRISHNA;OBJ_GANDIVA;OB
      "Medium shot, 35 mm lens, of the archer-prince in war dress [ARJ_H] standing tall in the golden-brown chariot "
      "[OBJ_CHARIOT_ARJUNA], facing screen-right, lifting the very tall dark bow with small gold bosses [OBJ_GANDIVA] in his left "
      "hand, his right hand at the quiver on his back, his face resolute; in front of him the charioteer [KRISHNA] gathers the "
-     "white reins; dawn light from screen-right, dust and banners behind",
+     "white reins; dawn light from screen-right, the endless host and its forests of banners behind to the horizon",
      motion(8, "he draws an arrow, nocks it and pulls the string back to his ear in one strong movement", "he releases and the arrow flies out of frame to screen-right while the charioteer snaps the reins", "Slow push-in", "the creak of a drawn bow, the twang of the string, the whoosh of an arrow and wind"),
      8, 3, 'Vids W2', 'FIELD_DAWN', FLD_CONT, 'Arjuna draws right; Krishna in front; bow gold bosses; one arrow', amb='AMB_PLAIN_DAWN',
      fx='SFX_BOW_DRAW@1.5;SFX_BOW_TWANG@4.5', notes='CE 6.40.73 (moha gone).', hero=True)
@@ -261,8 +273,8 @@ shot('TT-FLD-09', 'SQ_FIELD', 'S5 he rises', 'AC', 'ARJ_H;KRISHNA;OBJ_GANDIVA;OB
 shot('TT-FLD-10', 'SQ_FIELD', 'S2 conches', 'AC', 'BHS_D;OBJ_CONCH_BHISHMA;LOC_KURU_PLAIN',
      "Extreme close-up, 100 mm lens, from the side, of the white-bearded grandsire's [BHS_D] weathered hands and long white beard "
      "as he holds a large white seashell conch with a copper band [OBJ_CONCH_BHISHMA] to his lips, the spiral mouth of the conch "
-     "pointing screen-left; the rising sun directly behind him draws a golden rim along the conch, his knuckles and the beard; fine "
-     "dust and thin mist hanging in the air",
+     "pointing screen-left; the rising sun directly behind him draws a golden rim along the conch, his knuckles and the beard; the "
+     "engraved silver rail of his chariot and the white parasol a soft blur behind; fine dust and thin mist hanging in the air",
      motion(6, "his chest swells and he blows the conch in slow motion, his cheeks filling and his beard trembling in the blast", "the dust hanging in front of the mouth of the conch shivers and blows away in a slow wave across the frame", "Static shot: the camera holds perfectly still; only his breath, the beard and the dust move", "a deep breath and wind"),
      6, 3, 'Vids W2', 'FIELD_DAWN', FLD_CONT + '; Bhishma faces screen-left', 'white seashell conch with a copper band; two hands, ten fingers; white beard; slow motion; the blast moves the dust',
      amb='AMB_PLAIN_DAWN', fx='SFX_CONCH_BHISHMA@0.8', notes='Craft v2 insert: slow motion at a peak. CE 6.23.12. Same conch and light as FLD-02.', hero=True)
@@ -507,27 +519,31 @@ shot('TT-EXL-14', 'SQ_EXILE', 'S6 the refusal', 'ON', 'DUR_D;LOC_HASTINAPURA_COU
      speaker='DUR_D', line='TL19', amb='AMB_HALL', notes='Trailer stinger.', hero=True)
 
 # ======================= SQ_WAR (Vids, W3) =======================
-WAR_LIGHT = ("harsh midday top light burning through thick drifting dust, the sun a pale disc, the light amber and soft-edged in "
-             "the dust, a bleached sky")
+WAR_LIGHT = ("harsh midday top light burning through towering clouds of drifting dust, the sun a pale disc, great shafts of light "
+             "breaking through the dust onto glinting bronze and gold, the light amber and soft-edged in the dust, the sky steel-grey "
+             "at the edges")
 WAR_CONT = "Kurukshetra battle, day; Pandavas move/aim screen-right, Kauravas screen-left"
 shot('TT-WAR-01', 'SQ_WAR', 'S1 the grandsire', 'AC', 'BHS_D;OBJ_CHARIOT_BHISHMA;CR_HORSE_WHITE;LOC_KURU_PLAIN',
-     "Medium shot, 35 mm lens, of the white-bearded grandsire in white armour [BHS_D] standing on his silver-white chariot "
-     "[OBJ_CHARIOT_BHISHMA] with four white horses [CR_HORSE_WHITE] in the thick of battle on the plain of Kurukshetra, facing "
-     "screen-left, drawing a great bow with an arrow nocked; dust and smoke around him, the golden palm banner with five stars above; "
-     + WAR_LIGHT,
-     motion(6, "he looses an arrow and at once draws and looses another, and another, in a steady rhythm", "streams of arrows fly from his bow toward screen-left as his four white horses rear", "Slow push-in", "rapid bowstring twangs, whooshing arrows and distant clashing metal"),
-     6, 3, 'Vids W3', 'WAR_DUST', WAR_CONT, 'Bhishma shoots left; four white horses; palm banner', amb='AMB_BATTLE_DAY',
+     "Medium shot, 35 mm lens, of the white-bearded grandsire in white armour [BHS_D] standing high on the fighting platform of his "
+     "grand silver chariot [OBJ_CHARIOT_BHISHMA] under its white parasol, his charioteer driving the four white horses "
+     "[CR_HORSE_WHITE] from the low front box, in the thick of battle on the plain of Kurukshetra, facing screen-left, drawing his "
+     "great white bow with an arrow nocked whose head glows silver-white like moonlight; dust and smoke around him, the golden "
+     "palm banner with five stars above; " + WAR_LIGHT,
+     motion(6, "he looses an arrow and at once draws and looses another, and another, in a steady rhythm, each arrow splitting in flight into a fan of silver-white glowing arrows that trail pale light", "streams of silver-white arrows pour from his bow toward screen-left like a moonlit storm as the charioteer holds the rearing white horses", "Slow push-in", "rapid bowstring twangs, whooshing arrows and distant clashing metal"),
+     6, 3, 'Vids W3', 'WAR_DUST', WAR_CONT, 'Bhishma shoots left; his charioteer in front; four white horses; palm banner; silver-white glow on his arrows only', amb='AMB_BATTLE_DAY',
      fx='SFX_ARROWS_RAPID@0.5', notes='1.1.125 (ten thousand chariot-warriors a day).', hero=True)
 shot('TT-WAR-02', 'SQ_WAR', 'S2 the storm', 'AC', 'X_ARMY;LOC_KURU_PLAIN',
      "Wide shot, 24 mm lens, of the left-hand army's front line of infantry [X_ARMY] on the dusty plain raising large round shields "
-     "above their heads as a dark cloud of thousands of arrows arcs down toward them from screen-right, darkening the sun; dust; "
+     "above their heads as a dark cloud of tens of thousands of arrows with ember-glowing heads arcs down toward them from "
+     "screen-right, darkening the sun, the shield wall running on to the horizon; dust; "
      + WAR_LIGHT,
-     motion(8, "the dark cloud of arrows rushes down from screen-right", "the arrows strike the raised shields like hail and the soldiers brace under them", "Slow tilt down from the sky to the shield wall", "a rising whistle of thousands of arrows, then arrows drumming on shields"),
+     motion(8, "the dark cloud of arrows rushes down from screen-right", "the arrows strike the raised shields like hail in showers of bright sparks and the soldiers brace under them", "Slow tilt down from the sky to the shield wall", "a rising whistle of thousands of arrows, then arrows drumming on shields"),
      8, 2, 'Vids W3', 'WAR_DUST', WAR_CONT, 'arrows come from the right; shields up; nobody hurt on screen', amb='AMB_BATTLE_DAY',
      fx='SFX_ARROW_CLOUD@0.0;SFX_SHIELD_HAIL@4.2', risk='med: Day-0 C1', hero=True)
 shot('TT-WAR-03', 'SQ_WAR', 'S3 the wheel', 'AC', 'X_ARMY;OBJ_CHARIOT_ABHIMANYU;LOC_KURU_PLAIN',
-     "Extreme high top-down aerial shot, 24 mm lens, of a vast circular battle formation of thousands of chariots, elephants and "
-     "soldiers [X_ARMY] arranged in concentric spiralling rings like a great wheel on the red-brown plain, dust drifting, and one "
+     "Extreme high top-down aerial shot, 24 mm lens, of a colossal circular battle formation of tens of thousands of chariots, "
+     "elephants and soldiers [X_ARMY] arranged in concentric spiralling rings like a great wheel that fills the frame on the "
+     "red-brown plain, the endless hosts beyond it to the horizon, dust drifting, and one "
      "small gold-plated chariot [OBJ_CHARIOT_ABHIMANYU] entering through a narrow gap in the outer ring; harsh midday sun casting "
      "short shadows",
      motion(8, "the rings of the formation slowly turn like a great wheel", "the small golden chariot drives through the gap toward the centre and the ring closes behind it", "Slow descending aerial", "a deep rumble of thousands of wheels and hooves and distant war drums"),
@@ -536,22 +552,23 @@ shot('TT-WAR-03', 'SQ_WAR', 'S3 the wheel', 'AC', 'X_ARMY;OBJ_CHARIOT_ABHIMANYU;
 shot('TT-WAR-04', 'SQ_WAR', 'S3 the wheel', 'AC', 'ABH_A;OBJ_CHARIOT_ABHIMANYU;LOC_KURU_PLAIN',
      "Medium shot, 35 mm lens, of the sixteen-year-old warrior in bronze-scaled armour [ABH_A] standing on a small gold-plated "
      "chariot with four young tawny horses in golden trappings [OBJ_CHARIOT_ABHIMANYU], driving into a wall of enemy chariots and "
-     "elephants, facing screen-right, drawing his bow with a fearless half-smile; dust; " + WAR_LIGHT,
-     motion(6, "he looses arrows rapidly to the left and right as the chariot charges forward", "enemy warriors fall back in front of him and the chariot plunges deeper into the dust", "Fast tracking shot alongside the chariot", "galloping hooves, rattling wheels, bowstrings and clashing metal"),
+     "elephants, facing screen-right, drawing his bow with a fearless half-smile, the arrowhead glowing gold with a red edge; dust; " + WAR_LIGHT,
+     motion(6, "he looses arrows rapidly to the left and right, each leaving a gold streak edged in red, as the chariot charges forward", "enemy warriors fall back in front of him and the chariot plunges deeper into the dust", "Fast tracking shot alongside the chariot", "galloping hooves, rattling wheels, bowstrings and clashing metal"),
      6, 3, 'Vids W3', 'WAR_DUST', WAR_CONT, 'Abhimanyu faces right; youthful face; four horses', amb='AMB_BATTLE_DAY',
      fx='SFX_CHARIOT_RUN@0.0;SFX_ARROWS_RAPID@1.0', risk='high: Day-0 C3', notes='No death shown (spoiler rule).', hero=True)
 shot('TT-WAR-05', 'SQ_WAR', 'S4 the night battle', 'AC', 'X_ARMY;LOC_KURU_PLAIN',
      "Wide shot, 24 mm lens, of the night battle on the plain of Kurukshetra: two armies clash under thousands of oil lamps and "
-     "torches held on chariots, on elephants and by soldiers, a sea of small flames lighting the dust and smoke gold and orange; the "
+     "torches held on chariots, on elephants and by soldiers, a sea of tens of thousands of small flames running to the horizon and "
+     "lighting the dust and smoke gold and orange; the "
      "dark night sky stays plain",
      motion(8, "the lit chariots and elephants surge forward with the lamp flames streaming in the wind", "the two lines meet in a clash of glinting weapons and swirling sparks", "Slow aerial glide forward", "clashing metal, hooves, trumpeting elephants and crackling flames"),
      8, 2, 'Vids W3', 'WAR_NIGHT', 'Kurukshetra, night 14; Pandavas left', 'thousands of lamps; plain dark sky; no gore', amb='AMB_BATTLE_NIGHT',
      risk='high: Day-0 C4', notes='CE 7.138.12-14 (lamps light the whole army).', hero=True)
 shot('TT-WAR-06', 'SQ_WAR', 'S4 the night battle', 'AC', 'GHT_A;X_ARMY;LOC_KURU_PLAIN',
      "Low-angle wide shot, 24 mm lens, of the giant warrior [GHT_A] with a bald shining head and iron armour hung with small bells, "
-     "hovering in the night sky above the battlefield and drawing a huge bow, while a rain of stones and arrows falls from the "
-     "darkness around him onto the lamp-lit army below [X_ARMY]; torchlight from below lights him orange; the dark night sky stays "
-     "plain",
+     "hovering in the night sky above the battlefield and drawing a huge bow, wrapped in swirling violet-black smoke of illusion, "
+     "while a rain of stones and arrows falls from the darkness around him onto the lamp-lit army below [X_ARMY]; torchlight from "
+     "below lights him orange; the dark night sky stays plain",
      motion(6, "he looses arrows downward as a shower of stones falls from the darkness around him", "he spreads his huge arms wide and the shower of stones grows heavier", "Slow tilt up", "falling stones, whooshing arrows and deep wind"),
      6, 3, 'Vids W3', 'WAR_NIGHT', 'Kurukshetra, night 14', 'one giant; bald head; two arms; stones fall; plain sky',
      amb='AMB_BATTLE_NIGHT', fx='SFX_STONE_RAIN@0.5', risk='high: Day-0 C5 (also re-run on Vids)', notes='CE 7.150.70.', hero=True)
@@ -565,35 +582,36 @@ shot('TT-WAR-07', 'SQ_WAR', 'S5 sunset', 'AC', 'OBJ_CHARIOT_ARJUNA',
 shot('TT-WAR-08', 'SQ_WAR', 'S6 the duel', 'AC', 'KRN_E;OBJ_CHARIOT_KARNA;LOC_KURU_PLAIN',
      "Medium close-up, 50 mm lens, of the tall golden-bronze warrior in bronze-scaled armour [KRN_E] standing on his dark "
      "bronze-and-gold chariot [OBJ_CHARIOT_KARNA] under a golden elephant-rope banner, facing screen-left, drawing a great bow to "
-     "his ear, eyes fixed, jaw set; harsh afternoon sun through drifting dust",
-     motion(6, "he draws the string slowly to his ear, the bow creaking, his eyes narrowing", "he holds at full draw, utterly still, as dust drifts across his face", "Slow push-in", "a creaking bow, wind and distant drums"),
+     "his ear, eyes fixed, jaw set, the arrowhead beginning to glow molten sun-gold; harsh afternoon sun through drifting dust",
+     motion(6, "he draws the string slowly to his ear, the bow creaking, his eyes narrowing, as the glow at the arrowhead swells into a molten sun-gold flame", "he holds at full draw, utterly still, as golden sparks lift off the arrowhead and dust drifts across his face", "Slow push-in", "a creaking bow, wind and distant drums"),
      6, 3, 'Vids W3', 'WAR_DUST', WAR_CONT + '; Karna aims LEFT', 'Karna bare earlobes, bronze scales; aims left; elephant-rope banner',
      amb='AMB_BATTLE_DAY', fx='SFX_BOW_DRAW@1.0', hero=True)
 shot('TT-WAR-09', 'SQ_WAR', 'S6 the duel', 'AC', 'ARJ_H;OBJ_GANDIVA;OBJ_CHARIOT_ARJUNA;LOC_KURU_PLAIN',
      "Medium close-up, 50 mm lens, of the archer-prince in war dress [ARJ_H] standing in the golden-brown chariot "
      "[OBJ_CHARIOT_ARJUNA] under the orange ape banner, facing screen-right, drawing the very tall dark bow with small gold bosses "
-     "[OBJ_GANDIVA] to his ear, eyes fixed, jaw set; harsh afternoon sun through drifting dust",
-     motion(6, "he draws the string slowly to his ear, the bow creaking, his eyes narrowing", "he holds at full draw, utterly still, as dust drifts across his face", "Slow push-in", "a creaking bow, wind and distant drums"),
+     "[OBJ_GANDIVA] to his ear, eyes fixed, jaw set, the arrowhead beginning to glow white-gold; harsh afternoon sun through drifting dust",
+     motion(6, "he draws the string slowly to his ear, the bow creaking, his eyes narrowing, as the white-gold glow at the arrowhead brightens and thin blue-white threads of lightning crawl along the shaft", "he holds at full draw, utterly still, as white sparks lift off the arrowhead and dust drifts across his face", "Slow push-in", "a creaking bow, wind and distant drums"),
      6, 3, 'Vids W3', 'WAR_DUST', WAR_CONT + '; Arjuna aims RIGHT', 'Arjuna aims right; gold bosses on bow; ape banner', amb='AMB_BATTLE_DAY',
      fx='SFX_BOW_DRAW@1.0', notes='Mirror of WAR-08; cut them as a pair.', hero=True)
 shot('TT-WAR-10', 'SQ_WAR', 'S7 the maces', 'AC', 'OBJ_MACE_BHIMA;OBJ_MACE_DURYODHANA',
      "Close-up, 50 mm lens, of two huge iron maces, one with a ribbed round head [OBJ_MACE_BHIMA] swinging in from screen-left and "
      "one with a gold-chased round head [OBJ_MACE_DURYODHANA] swinging in from screen-right, an instant before they meet in the air, "
      "the powerful forearms of two warriors at the edges of frame; dust and harsh light; the background a blur of a dusty field",
-     motion(6, "the two maces swing toward each other", "they collide in slow motion with a burst of bright sparks hanging in the air, and the arms recoil", "Slow push-in", "two maces whooshing and one huge metallic clang"),
+     motion(6, "the two maces swing toward each other", "they collide in slow motion with a burst of bright sparks hanging in the air and a ring of dust blasting outward across the ground, and the arms recoil", "Slow push-in", "two maces whooshing and one huge metallic clang"),
      6, 3, 'Vids W3', 'WAR_DUST', 'Battlefield, day; left mace = Bhima, right = Duryodhana', 'two maces; sparks on impact; no faces',
      amb='-', fx='SFX_MACE_CLASH@3.0', risk='med: Day-0 C6', notes='The trailer cuts on the spark into silence.', hero=True)
 shot('TT-WAR-11', 'SQ_WAR', 'S2 the storm', 'AC', 'CR_ELEPHANT_WAR;X_ARMY;LOC_KURU_PLAIN',
-     "Low-angle wide shot, 24 mm lens, of a line of six colossal war elephants [CR_ELEPHANT_WAR] with bronze-capped tusks and "
-     "red-and-gold caparisons charging toward the camera across the dusty plain, two archers in each howdah, a huge cloud of dust "
-     "behind them; " + WAR_LIGHT,
+     "Low-angle wide shot, 24 mm lens, of a line of six colossal war elephants [CR_ELEPHANT_WAR] with bronze-capped, gold-ringed "
+     "tusks, gold forehead plates and red-and-gold caparisons hung with bells, charging toward the camera across the dusty plain, "
+     "two archers in each gilded howdah, the host behind them running to the horizon in a huge cloud of dust; " + WAR_LIGHT,
      motion(6, "the elephants charge forward in slow motion with their ears spread and dust bursting under their feet", "the lead elephant raises its trunk high as it thunders closer", "Slow pull back", "thundering footfalls and trumpeting elephants"),
      6, 2, 'Vids W3', 'WAR_DUST', WAR_CONT, 'six elephants; two tusks each; one trunk each', amb='AMB_BATTLE_DAY',
      fx='SFX_ELEPHANT_CHARGE@0.0', risk='med: Day-0 C7', notes='Slow-motion place 4 of 4.', hero=True)
 shot('TT-WAR-12', 'SQ_WAR', 'S2 the storm', 'AC', 'X_ARMY;LOC_KURU_PLAIN',
      "Wide shot from behind, 35 mm lens, of a long line of archers of the left-hand army [X_ARMY] standing shoulder to shoulder on "
-     "the dusty plain, drawing tall bamboo longbows aimed high toward the distant enemy host under its banners; harsh morning sun",
-     motion(6, "all the archers draw together and hundreds of bows bend at once", "they release together and a dark cloud of arrows rises into the sky", "Slow crane up", "hundreds of bowstrings creaking, then snapping at once, and the whoosh of the arrow cloud"),
+     "the dusty plain from one edge of the frame to the other, drawing tall bamboo longbows aimed high toward the distant enemy "
+     "host that fills the plain to the horizon under its banners; harsh morning sun",
+     motion(6, "all the archers draw together and thousands of bows bend at once", "they release together and a vast cloud of arrows rises into the sky, their heads flashing in the sun like sparks", "Slow crane up", "hundreds of bowstrings creaking, then snapping at once, and the whoosh of the arrow cloud"),
      6, 2, 'Vids W3', 'WAR_DUST', WAR_CONT, 'archers seen from behind; volley rises', amb='AMB_BATTLE_DAY', fx='SFX_VOLLEY@3.0',
      risk='med: combat filter; Day-0 V5', notes='Day-0 test V5 on Vids W3.')
 shot('TT-WAR-13', 'SQ_WAR', 'S2 the storm', 'AC', 'LOC_KURU_PLAIN',
@@ -605,20 +623,22 @@ shot('TT-WAR-13', 'SQ_WAR', 'S2 the storm', 'AC', 'LOC_KURU_PLAIN',
 
 shot('TT-WAR-14', 'SQ_WAR', 'S2 the storm', 'AC', 'X_ARMY;LOC_KURU_PLAIN',
      "Point-of-view shot riding just behind one long arrow just loosed from the great bow, 24 mm lens: its iron head blazes "
-     "white-gold like pure fire and throws off bright sparks, the shaft and its grey feathers sharp in the lower centre of the "
-     "frame, flying low over the dusty plain of Kurukshetra [LOC_KURU_PLAIN] toward the distant enemy host [X_ARMY] under "
-     "forests of banners, the ground streaking past below in motion blur; dusk: the sun a low red disc sinking into haze ahead, "
-     "its rays withdrawn, the sky deep amber turning violet, the arrow's fire lighting the dust below it",
-     motion(6, "the blazing arrow rips forward low over the plain in slow motion, sparks streaming back past the lens, the ground streaking below", "it climbs into the darkening sky above the enemy host and bursts into a vast net of hundreds of fire-coloured arrows that fan out across the whole sky and streak down toward the far ranks, until the frame flashes white", "The camera flies with the arrow, just behind its feathers, and rises with it", "a deep thunderous bowstring twang, the roar of fire, a rising whistle and then a thunderclap", split=2),
+     "white-gold like pure fire, wrapped in crackling threads of blue-white lightning, and throws off a stream of bright sparks, "
+     "the shaft and its grey feathers sharp in the lower centre of the frame, flying low over the dusty plain of Kurukshetra "
+     "[LOC_KURU_PLAIN] toward the distant enemy host [X_ARMY] that fills the plain from edge to edge under forests of banners, the "
+     "ground streaking past below in motion blur; dusk: the sun a low red disc sinking into haze ahead, its rays withdrawn, dark "
+     "storm clouds gathering and turning above the enemy host, the sky deep amber turning violet, the arrow's fire lighting the "
+     "dust below it",
+     motion(6, "the blazing arrow rips forward low over the plain in slow motion, a ring of dust bursting outward on the ground beneath it, sparks and threads of lightning streaming back past the lens", "it climbs into the darkening sky, where the clouds swirl into a vast vortex lit by lightning, and bursts into a radiant sunburst of thousands of white-gold arrows of fire that fan out across the whole sky, each trailing sparks, and streak down toward the far ranks, until the frame flashes white", "The camera flies with the arrow, just behind its feathers, and rises with it", "a deep thunderous bowstring twang, crackling lightning, the roar of fire, a rising whistle and then a thunderclap", split=2),
      6, 3, 'Vids W3', 'WAR_DUST', 'Kurukshetra, day three, dusk (CE 6.55.127-128): the sun low and red ahead; Pandavas aim screen-right; the arrows fly screen-right',
-     'one blazing arrow first, then hundreds of fire-coloured arrows in the sky; white-gold fire; no figure or face in the sky; the frame flashes white before any arrow lands; nothing is struck on screen',
+     'one blazing arrow first, then thousands of white-gold fire arrows in a sunburst; white-gold fire with blue-white lightning (Arjuna\'s colours); the cloud vortex holds no figure or face; the frame flashes white before any arrow lands; nothing is struck on screen',
      risk='high: FPV flights and fire morph (MV_FPV); Day-0 K5; fallback: the burning arrow alone, cut on the white flash', amb='AMB_BATTLE_DAY', fx='SFX_ARROW_WHISTLE@0.0',
-     notes='The Mahendra weapon (B56). CE 6.55.110-111: Arjuna draws Gandiva with both arms and calls up the Mahendra weapon in the sky; nets of arrows the colour of pure fire hold back every division. 6.55.105: the bow sounds like thunder. 6.55.127: the sun has withdrawn its rays. After the Gita (6.41.1) he only takes up bow and arrows, so FLD-11 stays a plain arrow; this is day three. The burning arrow, the sparks and the white flash follow the reference reel (owner, 6 Dec). Arrow-cam at most once in a montage, never in drama; speed ramp in the edit only.')
+     notes='The Mahendra weapon (B56). CE 6.55.110-111: Arjuna draws Gandiva with both arms and calls up the Mahendra weapon in the sky; nets of arrows the colour of pure fire hold back every division. 6.55.105: the bow sounds like thunder. 6.55.127: the sun has withdrawn its rays. After the Gita (6.41.1) he only takes up bow and arrows, so FLD-11 stays a plain arrow; this is day three. The burning arrow, the sparks and the white flash follow the reference reel (owner, 6 Dec). Grand Look L2 (B62): the dust ring, the lightning threads, the cloud vortex and the sunburst are our design for the weapon of Indra; the colours are the signature of Arjuna. Arrow-cam at most once in a montage, never in drama; speed ramp in the edit only.')
 
 # ======================= SQ_GFX (Flow) =======================
 shot('TT-GFX-01', 'SQ_GFX', 'cards', 'MU', 'GFX_PLATE',
-     "A black void with slow molten-gold embers and thin smoke drifting upward, faint heat shimmer, one slow horizontal amber light "
-     "flare crossing the centre once; the centre of the frame stays open and empty",
+     "A black void with slow molten-gold embers, glittering gold dust and thin smoke drifting upward, faint heat shimmer, one slow "
+     "horizontal amber light flare crossing the centre once; the centre of the frame stays open and empty",
      motion(8, "molten-gold embers drift slowly upward through thin smoke", "one slow horizontal amber flare crosses the centre once and fades", "Very slow push-in", "a soft low wind"),
      8, 2, 'Flow (Omni 1.2)', 'TITLE_GOLD', 'Plate behind every card; centre stays empty for type', 'no text; embers; centre empty; no stars',
      amb='-', fx='SFX_EMBER_CRACKLE@0.0', notes='Cards are typeset in post on this plate (BUILD_SPEC).')

@@ -5,19 +5,26 @@ TT-FLD-01,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in 
 TT-FLD-01,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
 TT-FLD-01,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
 TT-FLD-01,TEXT,"no letters, logos or modern objects anywhere",none visible
-TT-FLD-01,S1,two armies,true in the chosen take
-TT-FLD-01,S2,empty strip,true in the chosen take
-TT-FLD-01,S3,sun behind right army,true in the chosen take
-TT-FLD-01,S4,no modern shapes,true in the chosen take
+TT-FLD-01,S1,both hosts fill the frame edge to edge and reach the horizon,true in the chosen take
+TT-FLD-01,S2,the left host in a thunderbolt shape with three prongs,true in the chosen take
+TT-FLD-01,S3,the right host larger,true in the chosen take
+TT-FLD-01,S4,one silver chariot under a white parasol at its front,true in the chosen take
+TT-FLD-01,S5,empty strip,true in the chosen take
+TT-FLD-01,S6,sun behind the right host,true in the chosen take
+TT-FLD-01,S7,no modern shapes,true in the chosen take
 TT-FLD-02,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
 TT-FLD-02,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
 TT-FLD-02,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
 TT-FLD-02,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
 TT-FLD-02,TEXT,"no letters, logos or modern objects anywhere",none visible
-TT-FLD-02,S1,four white horses,true in the chosen take
-TT-FLD-02,S2,palm banner with five stars,true in the chosen take
-TT-FLD-02,S3,conch is white seashell,true in the chosen take
-TT-FLD-02,S4,Bhishma white beard,true in the chosen take
+TT-FLD-02,S1,his charioteer in the front box holding the reins,true in the chosen take
+TT-FLD-02,S2,Bhishma standing behind him under the white parasol,true in the chosen take
+TT-FLD-02,S3,four white horses,true in the chosen take
+TT-FLD-02,S4,palm banner with five stars,true in the chosen take
+TT-FLD-02,S5,white bow,true in the chosen take
+TT-FLD-02,S6,conch is white seashell,true in the chosen take
+TT-FLD-02,S7,Bhishma white beard,true in the chosen take
+TT-FLD-02,S8,the host fills the frame behind,true in the chosen take
 TT-FLD-03,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
 TT-FLD-03,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
 TT-FLD-03,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"

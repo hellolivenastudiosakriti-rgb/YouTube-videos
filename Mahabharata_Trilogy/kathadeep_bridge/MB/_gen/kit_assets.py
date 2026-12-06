@@ -33,11 +33,28 @@ def plate(body, angle="three-quarter front view"):
             "real materials: carved wood, bronze, gold, horn, hide and natural shell as stated; full-bleed 16:9, "
             "no text or writing anywhere.")
 
-def place(body, angle):
+def place(body, angle, grand=True, nature=False):
+    # grand=True: the Grand Look (B59, 6 Dec): monumental scale and limitless craft, still photoreal.
+    # grand=False keeps the first wording for the crowd references (kings, citizens) whose locked images were made with it.
+    # nature=True: open land, forest, water, snow and the hosts on the plain: grand without carving or gilding the landscape.
+    if grand and nature:
+        return ("Establishing plate, " + angle + ", of " + body + ". No principal characters in the foreground. "
+                "Photorealistic, for the grandest live-action Indian epic ever filmed: monumental in scale and overwhelming "
+                "in beauty, every face, weapon, banner, rock, tree, cloud and grain of dust in fine detail; motivated natural "
+                "light with volumetric shafts through haze; three planes of depth; subtle film grain; full-bleed 16:9, no "
+                "black bars, no text or writing anywhere. Ancient India, larger than life but real.")
+    if not grand:
+        return ("Establishing plate, " + angle + ", of " + body + ". No principal characters in the foreground. "
+                "Photorealistic production design of a colossal-budget live-action Indian epic: real carved stone, "
+                "sal and sandal wood, lime plaster, bronze, gold and silk; motivated natural light; three planes of depth; "
+                "subtle film grain; full-bleed 16:9, no black bars, no text or writing anywhere. Ancient royal India.")
     return ("Establishing plate, " + angle + ", of " + body + ". No principal characters in the foreground. "
-            "Photorealistic production design of a colossal-budget live-action Indian epic: real carved stone, "
-            "sal and sandal wood, lime plaster, bronze, gold and silk; motivated natural light; three planes of depth; "
-            "subtle film grain; full-bleed 16:9, no black bars, no text or writing anywhere. Ancient royal India.")
+            "Photorealistic production design for the grandest live-action Indian epic ever filmed: monumental in scale "
+            "and limitless in craft, every surface carved, inlaid, gilded or painted in fine detail; real carved stone, "
+            "polished marble, sandalwood, rock crystal, beaten gold, lapis lazuli, gems, bronze and silk, with true wear "
+            "and dust; motivated natural light with volumetric shafts through haze; three planes of depth; subtle film "
+            "grain; full-bleed 16:9, no black bars, no text or writing anywhere. Ancient royal India, larger than life "
+            "but real.")
 
 A = []
 def add(id_, typ, en, hi, spec, prompt, prompt_full, variants, status, notes):
@@ -149,7 +166,7 @@ char('BHS_C', 'Bhishma at court (dice hall, embassy)', 'भीष्म (पि�
 char('BHS_D', 'Bhishma at war', 'भीष्म (रणभूमि)',
      'Same face as BHS_C: white turban, white armour of quilted cotton with silvered bronze scales, white upper cloth; great bow; white seashell conch with a copper rim.',
      'the same old man in a white turban, white armour of quilted cotton with silvered bronze scales, a white upper cloth',
-     'a great bow in his left hand and a large white seashell conch with a copper rim in his right hand', 'variant of BHS_C', 'TO_MAKE', 'Banner: golden palm with five stars (6.17.18). White horses.', base='BHS_C')
+     'a great bow in his left hand and a large white seashell conch with a copper rim in his right hand', 'variant of BHS_C', 'TO_MAKE', 'Banner: golden palm with five stars (6.17.18). White horses. CE 6.20.9: white parasol and a white bow (the frames carry them; the plate stays).', base='BHS_C')
 char('DRO_C', 'Drona at court', 'द्रोण (आचार्य)',
      'Dark-skinned wiry brahmin-warrior about 70, gaunt cheeks, piercing eyes under heavy brows, long nose, tight thin mouth, grey hair in a knot, short grey beard; white cotton, sacred thread, black deerskin over one shoulder.',
      'a dark-skinned wiry Indian brahmin-warrior of about seventy with gaunt cheeks, piercing eyes under heavy brows, a long nose, a tight thin mouth, grey hair tied in a knot and a short grey beard, white cotton garments, a sacred thread, a black deerskin over one shoulder',
@@ -195,17 +212,18 @@ add('SHV_A', 'char', 'The radiant hunter (Kirata)', 'किरात',
 # ---------------- CROWDS ----------------
 add('X_KINGS', 'crowd', 'Kings and nobles', 'राजा और सामंत',
     'Ancient Indian kings and nobles of many regions, varied faces, ages and skin tones; draped silk only: bare-chested under an upper cloth, pleated lower cloth with a jewelled girdle; gold crowns or diadems on tied-up hair, gold collars, armlets and earrings, flower garlands; many beard styles.',
-    place('a crowd of forty ancient Indian kings and nobles seated on carved stone tiers, every garment draped and wrapped silk: each man bare-chested under a fine silk upper cloth over one shoulder or both, a pleated silk lower cloth wrapped at the waist under a jewelled girdle, his hair tied up in a knot under a tall gold crown or a gold diadem, broad gold collars, gold armlets and bracelets, heavy gold earrings, sandal-paste marks on the chest and arms, garlands of fresh flowers; varied faces, ages and skin tones, many beard and moustache styles, every face different', 'medium-wide crowd reference'),
-    place('the same crowd of kings seen from the side', 'side view'), '-', 'TO_MAKE',
+    place('a crowd of forty ancient Indian kings and nobles seated on carved stone tiers, every garment draped and wrapped silk: each man bare-chested under a fine silk upper cloth over one shoulder or both, a pleated silk lower cloth wrapped at the waist under a jewelled girdle, his hair tied up in a knot under a tall gold crown or a gold diadem, broad gold collars, gold armlets and bracelets, heavy gold earrings, sandal-paste marks on the chest and arms, garlands of fresh flowers; varied faces, ages and skin tones, many beard and moustache styles, every face different', 'medium-wide crowd reference', grand=False),
+    place('the same crowd of kings seen from the side', 'side view', grand=False), '-', 'TO_MAKE',
     'Every face distinct; reject cloned faces. Draped silk and gold crowns, never Mughal or Rajput court coats and turbans (B47: rounds 1-2 failed on that).')
 add('X_ARMY', 'crowd', 'Soldiers of both hosts', 'सैनिक',
-    'Ancient Indian infantry, archers with tall bamboo longbows, cavalry, chariots and elephants; quilted cotton and bronze-scaled armour; varied faces; coloured banners on tall poles.',
-    place('a front rank of ancient Indian soldiers: archers with tall bamboo longbows, spearmen in quilted cotton and bronze-scaled armour, varied faces and skin tones, coloured banners on tall poles', 'medium-wide crowd reference'),
-    place('the same soldiers seen from behind, bows held ready', 'rear view'), '-', 'TO_MAKE', 'Same kit on both sides; banners differ by host.')
+    'Ancient Indian soldiers of both hosts: polished bronze-scaled armour over quilted cotton, cloth head-wraps bound with bronze bands, bronze armguards; tall bamboo longbows, spears, swords, round hide shields with bronze bosses; cavalry, chariots and caparisoned war elephants; varied faces; forests of tall coloured banners with pennants and small bells. In wides the hosts fill the frame edge to edge and run to the horizon.',
+    place('a vast ancient Indian host seen from a slightly raised angle: the front ranks sharp in the foreground, archers with tall bamboo longbows and spearmen in polished bronze-scaled armour over quilted cotton, cloth head-wraps bound with bronze bands, round hide shields with bronze bosses, varied faces and skin tones; behind them rank upon rank of infantry, cavalry, chariots and war elephants in red-and-gold caparisons, running without a break to the far horizon under forests of tall coloured banners with long pennants and small bells', 'wide crowd reference', nature=True),
+    place('the same host seen from behind its front rank, bows held ready, the ranks and banners running on to the horizon ahead', 'rear view', nature=True), '-', 'TO_MAKE',
+    'Same kit on both sides; banners differ by host. Grand Look (B59, B60): in a wide the host never ends inside the frame. Cloth head-wraps, never Greek or Roman helmets.')
 add('X_CITIZENS', 'crowd', 'Citizens of Hastinapura', 'प्रजा',
     'Men, women and elders of Hastinapura in plain cotton, varied ages and faces.',
-    place('a crowd of men, women and elders of an ancient Indian city in plain cotton garments, varied ages and faces, standing along a road', 'medium-wide crowd reference'),
-    place('the same crowd seen from the side', 'side view'), '-', 'TO_MAKE', 'Grief in EXL shots; reject cloned faces.')
+    place('a crowd of men, women and elders of an ancient Indian city in plain cotton garments, varied ages and faces, standing along a road', 'medium-wide crowd reference', grand=False),
+    place('the same crowd seen from the side', 'side view', grand=False), '-', 'TO_MAKE', 'Grief in EXL shots; reject cloned faces.')
 
 # ---------------- ANIMALS ----------------
 add('CR_HORSE_WHITE', 'animal', 'Four white war horses', 'श्वेत अश्व (चार)',
@@ -213,9 +231,9 @@ add('CR_HORSE_WHITE', 'animal', 'Four white war horses', 'श्वेत अश
     plate('four tall pure-white horses of equal size standing side by side, long white manes, red-and-gold harness and yokes', 'side view'),
     plate('the same four white horses seen from the front, heads raised', 'front view'), '-', 'TO_MAKE', 'Count is always four. Arjuna (6.23.14), Bhishma and Karna (8.34.3 swan-coloured) all drive white horses; the banner tells the chariots apart.')
 add('CR_ELEPHANT_WAR', 'animal', 'War elephant', 'युद्ध-हाथी',
-    'Colossal Indian war elephant, long tusks capped in bronze, red-and-gold painted caparison, a howdah with two archers.',
-    plate('a colossal Indian war elephant with long tusks capped in bronze, a red-and-gold painted caparison and a wooden howdah', 'side view'),
-    plate('the same war elephant seen from the front, ears spread', 'front view'), '-', 'TO_MAKE', 'Two tusks, one trunk.')
+    'Colossal Indian war elephant: long tusks capped in bronze and ringed with gold, a red-and-gold caparison worked with gold thread and small mirrors, heavy fringes, a gold forehead plate, chains of bronze bells, a carved and gilded howdah with two archers and a small banner.',
+    plate('a colossal Indian war elephant with long tusks capped in bronze and ringed with gold, a red-and-gold caparison worked with gold thread and small mirrors with heavy fringes, a gold plate on its forehead, chains of bronze bells, and a carved, gilded wooden howdah with a small coloured banner', 'side view'),
+    plate('the same war elephant seen from the front, ears spread, the gold forehead plate catching the light', 'front view'), '-', 'TO_MAKE', 'Two tusks, one trunk. Grand Look (B59): the caparison is our design.')
 add('CR_CRANE', 'animal', 'White crane at the lake', 'बगुला (यक्ष)',
     'A tall white crane with long legs and a long beak.',
     plate('a tall white crane standing on one dead branch, long legs and long beak', 'side view'), '-', '-', 'TO_MAKE', 'Yaksha first speaks as a crane (CE 3.296-297).')
@@ -252,14 +270,15 @@ add('OBJ_CHARIOT_ARJUNA', 'vehicle', "Arjuna's chariot", 'अर्जुन क
     plate('the same chariot with its four white horses seen from the side', 'side view'), '-', 'TO_MAKE',
     'Made again from the frames F-TT-FLD-08 and F-TT-FLD-09, the chariot the owner chose (6 Dec, B55); the earlier plate is retired. Ape banner = kapidhvaja.')
 add('OBJ_CHARIOT_BHISHMA', 'vehicle', "Bhishma's chariot", 'भीष्म का रथ',
-    'Silver-white war chariot, two spoked wheels, four white horses, tall pole with a golden palm-tree banner with five stars.',
-    plate('a silver-white war chariot with two large spoked wheels, yoked to four white horses, a tall pole with a golden palm-tree banner bearing five stars', 'three-quarter front view'), '-', '-', 'TO_MAKE', 'CE 6.17.18.')
+    'Grand silver war chariot built for two: a low front box where his charioteer sits with the reins (part of this plate), behind it a higher railed fighting platform; engraved silver over carved wood with white-enamel lotus and swan reliefs, nets of small silver bells, white flower garlands, a white parasol; a tall pole with a golden palm-tree emblem with five stars and a long white pennant; two large silver-rimmed wheels; four white horses abreast in silver-and-white harness with white plumes.',
+    plate('a grand silver war chariot built for two, yoked abreast to four tall white horses in silver-and-white harness with white plumes: at the front a low box where its charioteer sits holding the reins, a broad-shouldered man of about forty with a short black beard, in a white turban and white quilted armour; behind and above him a higher, wider railed fighting platform with room for a tall warrior to stand and draw a great bow, empty; the whole body plated in engraved silver over carved wood, with white-enamel lotus and swan reliefs, nets of small silver bells along the rails and garlands of white flowers; a white parasol on a slender silver staff above the platform; at the back a tall pole carrying a golden palm-tree emblem set with five stars and a long white pennant; two large wheels with many spokes and silver rims', 'three-quarter front view'), '-', '-', 'TO_MAKE',
+    'CE 6.16.41: a silver chariot (rajate syandane) and a golden palm banner; 6.17.18: the palm banner with five stars; 6.20.9: white parasol, white bow, white turban, pale banner, white horses, shining like a white mountain. The CE gives the charioteer no name here: he is part of this plate so he is the same man in every shot and never missing (owner, 6 Dec; B61).')
 add('OBJ_CHARIOT_KARNA', 'vehicle', "Karna's chariot", 'कर्ण का रथ',
-    'Dark bronze-and-gold war chariot, two spoked wheels, four swan-white horses, tall pole with a golden banner shaped like an elephant girth-rope.',
-    plate('a dark bronze-and-gold war chariot with two large spoked wheels, yoked to four swan-white horses, a tall pole with a golden banner shaped like an elephant\'s girth rope', 'three-quarter front view'), '-', '-', 'TO_MAKE', 'Banner CE 7.6.9, 8.7.7, 8.40.81. Swan-coloured horses 8.34.3, 8.35.19.')
+    'Grand dark bronze-and-gold war chariot built for two (charioteer in a low front box, warrior on a higher railed platform behind), bronze plates chased with gold sun discs, nets of small gold bells, two large spoked wheels with bronze rims, four swan-white horses in gold harness, a tall pole with a golden banner shaped like an elephant girth-rope.',
+    plate('a grand dark bronze-and-gold war chariot built for two, with a low front box for the charioteer and a higher railed fighting platform behind it, both empty, its dark bronze plates chased with gold sun discs and nets of small gold bells along the rails, two large spoked wheels with bronze rims, yoked abreast to four swan-white horses in gold harness, a tall pole with a golden banner shaped like an elephant\'s girth rope', 'three-quarter front view'), '-', '-', 'TO_MAKE', 'Banner CE 7.6.9, 8.7.7, 8.40.81. Swan-coloured horses 8.34.3, 8.35.19. The sun discs are our design (Grand Look, B59).')
 add('OBJ_CHARIOT_ABHIMANYU', 'vehicle', "Abhimanyu's chariot", 'अभिमन्यु का रथ',
-    'Small gold-plated war chariot, two spoked wheels, four young tawny horses with golden trappings.',
-    plate('a small gold-plated war chariot with two spoked wheels, yoked to four young tawny horses with golden trappings', 'three-quarter front view'), '-', '-', 'TO_MAKE', 'CE 7.35.9: three-year-old horses with golden trappings; colour is a design choice. Charioteer Sumitra.')
+    'Gleaming gold-plated war chariot built for two, lighter and swifter than the others (charioteer in front, warrior behind), fine gold repousse, small gold bells, two spoked wheels, four young tawny horses with golden trappings.',
+    plate('a gleaming gold-plated war chariot built for two, lighter and swifter than the great chariots, with a low front box for the charioteer and a railed fighting platform behind it, both empty, fine gold repousse of vines and lions on its body, small gold bells along the rails, two spoked wheels, yoked to four young tawny horses with golden trappings', 'three-quarter front view'), '-', '-', 'TO_MAKE', 'CE 7.35.9: three-year-old horses with golden trappings; colour is a design choice. Charioteer Sumitra.')
 add('OBJ_MACE_BHIMA', 'weapon', "Bhima's mace", 'भीम की गदा',
     'Giant iron mace with a heavy ribbed round head and a gold-banded shaft.',
     plate('a giant iron mace with a heavy ribbed round head and a gold-banded shaft', 'side view'), '-', '-', 'TO_MAKE', '-')
@@ -278,31 +297,33 @@ add('OBJ_LAMP_CLAY', 'object', 'Clay oil lamp', 'दीपक',
     '-', '-', 'TO_MAKE', 'B49: rounds 1-2 gave a Roman lamp with a handle; this open diya is the design.')
 
 # ---------------- PLACES ----------------
+NATURE = {'LOC_KURU_PLAIN', 'LOC_KHANDAVA', 'LOC_INDRAKILA', 'LOC_DVAITA_LAKE', 'LOC_VIRATA_PLAINS'}
 def loc(id_, en, hi, spec, master, reverse, notes, status='TO_MAKE'):
-    add(id_, 'place', en, hi, spec, place(master, 'wide master angle'), place(reverse, 'reverse angle'), 'time-of-day variants in continuity.csv', status, notes)
+    n = id_ in NATURE
+    add(id_, 'place', en, hi, spec, place(master, 'wide master angle', nature=n), place(reverse, 'reverse angle', nature=n), 'time-of-day variants in continuity.csv', status, notes)
 
 loc('LOC_DYUTA_SABHA', 'Dice hall of Hastinapura', 'द्यूत-सभा',
-    'Vast new gaming hall: a thousand tall pillars inlaid with gold and lapis lazuli, a hundred doorways under arches of rock crystal, polished stone floor, golden seats on tiers, the blind king\'s raised seat at the far end, sunken centre with the dice board, brass lamps, silk hangings; late-afternoon sun shafts through crystal arches into lamp smoke.',
-    'a vast royal gaming hall with a thousand tall pillars inlaid with gold and lapis lazuli, a hundred doorways under arches of rock crystal, a polished stone floor, rows of golden seats on rising tiers, a raised seat at the far end, a sunken central floor with a dark gaming board, hanging brass oil lamps and long silk hangings; late-afternoon sunlight falls in slanting shafts through the crystal arches into drifting lamp smoke',
-    'the same gaming hall seen from the raised seat at the far end looking back toward the hundred doorways, golden pillars receding, late-afternoon sun shafts through crystal arches and lamp smoke',
-    'CE 2.51.17-19 (thousand pillars, gold and lapis, hundred doors, crystal arches).')
+    'Colossal new gaming hall, a krosha long and as wide (CE 2.51.17): a thousand towering pillars sheathed in beaten gold and lapis lazuli, a hundred doorways under arches and pinnacles of rock crystal, a gem-set painted ceiling, a polished marble floor mirroring the light, golden seats and lion-thrones on rising tiers, the blind king\'s raised golden seat at the far end, a sunken centre with the dice board, hundreds of brass lamps, silk canopies; late-afternoon sun shafts through crystal arches into lamp smoke and gold dust.',
+    'a colossal royal gaming hall so vast that its far end fades into haze: a thousand towering pillars sheathed in beaten gold and inlaid with lapis lazuli and gems, a hundred tall doorways under arches and pinnacles of carved rock crystal, a painted ceiling of gold lotus coffers set with gems high above, a polished marble floor mirroring the light, rows of golden seats and carved golden lion-thrones on rising tiers, a raised golden seat at the far end, a sunken central floor with a dark gaming board, hundreds of hanging brass oil lamps and long silk canopies of crimson, saffron and lapis blue; late-afternoon sunlight falls in great slanting shafts through the crystal arches into drifting lamp smoke and gold dust',
+    'the same colossal gaming hall seen from the raised golden seat at the far end looking back toward the hundred crystal doorways, golden pillars receding in endless rows, late-afternoon sun shafts through the crystal arches, lamp smoke and gold dust',
+    'CE 2.51.17-19: a thousand pillars, gold and beryl, a hundred doors, crystal arches and pinnacles, a krosha long and wide, many jewels, golden seats; 2.53.19: lion-thrones; 2.53.20: it shone with the kings like heaven with the gods (Grand Look, B59).')
 loc('LOC_ANTAHPURA', "Draupadi's chamber", 'अंतःपुर (द्रौपदी का कक्ष)',
-    'Queen\'s chamber: carved sandalwood pillars, a carved lattice window throwing patterned late-afternoon light, lotus murals, a low carved seat, brass lamps.',
-    'a queen\'s chamber in an ancient Indian palace with carved sandalwood pillars, a tall carved wooden lattice window throwing patterned late-afternoon light across the floor, painted lotus murals on lime-plastered walls, a low carved seat and brass lamps',
-    'the same chamber seen from the lattice window toward the carved doorway', 'CE 2.60.1-15.')
+    'Queen\'s chamber of a grand palace: carved sandalwood pillars touched with gold leaf, a tall carved stone lattice window throwing patterned late-afternoon light, lotus murals in mineral colours and gold, a low carved seat with silk cushions, brass lamps on tall stands, silk hangings, a polished floor.',
+    'a queen\'s chamber in a grand ancient Indian palace: carved sandalwood pillars touched with gold leaf, a tall carved stone lattice window throwing patterned late-afternoon light across the polished floor, walls painted with lotus murals in mineral colours and gold, a low carved seat with silk cushions, brass lamps on tall stands and long silk hangings in saffron and deep red',
+    'the same chamber seen from the lattice window toward the carved and gilded doorway', 'CE 2.60.1-15. Grand Look (B59): richer, still a private room.')
 loc('LOC_KURU_PLAIN', 'Kurukshetra', 'कुरुक्षेत्र',
-    'Endless flat plain of red-brown earth by the small Hiranvati river, scattered thorn trees; Pandava host on the west facing east, Kaurava host on the east facing west; banners on tall poles; dust or mist.',
-    'an endless flat plain of red-brown earth beside a small river, scattered thorn trees, and on it two vast ancient Indian armies of chariots, war elephants, cavalry and infantry facing each other across an empty strip under forests of coloured banners on tall poles, thin mist at grey dawn, the sun rising behind the right-hand army',
-    'the same plain seen low from the left-hand army\'s front line looking toward the right-hand army and the rising sun',
-    'CE 6.20.5: Kauravas face west, Pandavas face east. Screen rule: Pandavas LEFT facing right; Kauravas RIGHT facing left.')
+    'Endless flat plain of red-brown earth by the small Hiranvati river, scattered thorn trees; two immeasurable hosts fill it edge to edge and run to the horizon: Pandavas (seven akshauhinis) on the west facing east, Kauravas (eleven, visibly larger) on the east facing west; forests of banners with pennants and bells; dust or mist.',
+    'an endless flat plain of red-brown earth beside a small river, seen from high above: two immeasurable ancient Indian armies of chariots, war elephants, cavalry and infantry fill the plain from one edge of the frame to the other and run unbroken to the horizon, facing each other across a single long empty strip of earth, the right-hand army even larger than the left; above every division a forest of tall coloured banners with long pennants, bronze and gold glinting across the endless ranks, thin mist lying in the low ground at grey dawn, the sun rising behind the right-hand army',
+    'the same plain seen low from the left-hand army\'s front line: across the empty strip the right-hand army stands as an endless wall of chariots, elephants and banners from one edge of the frame to the other, the rising sun behind it',
+    'CE 6.20.5: Kauravas face west, Pandavas face east. Screen rule: Pandavas LEFT facing right; Kauravas RIGHT facing left. CE 1.2.15-24: one akshauhini = 21,870 chariots, 21,870 elephants, 65,610 horses, 109,350 foot; 6.16.39, 6.16.44: eleven Kaurava and seven Pandava hosts (B60).')
 loc('LOC_DHR_CHAMBER', "Dhritarashtra's chamber at night", 'धृतराष्ट्र का कक्ष',
-    'Low dark palace chamber at night: carved sal-wood pillars, woven mats, carved seat, one clay oil lamp between two figures, window screens open to the night, huge shadows on lime-plastered walls.',
-    'a low dark palace chamber at night with carved sal-wood pillars, woven mats, a carved wooden seat and a low stool facing it, one clay oil lamp on a carved stand between them, carved window screens open onto a dark night, warm lamplight and deep shadows on lime-plastered walls; the dark ceiling stays plain',
-    'the same chamber seen from behind the low stool toward the carved seat and the lamp',
-    'CE 1.1.95ff (after the war).')
+    'Royal palace chamber at night, its splendour sunk in darkness: tall carved sal-wood pillars touched with gold leaf, painted walls and silk hangings half seen, woven mats, a carved seat, one clay oil lamp between two figures, window screens open to the night, huge shadows.',
+    'a royal palace chamber at night whose splendour has sunk into darkness: tall carved sal-wood pillars touched with gold leaf, painted walls and silk hangings only half seen, woven mats, a carved wooden seat and a low stool facing it, one open clay oil lamp on a carved stand between them, carved window screens open onto a dark night, warm lamplight glinting on gold and deep shadows; the dark ceiling stays plain',
+    'the same chamber seen from behind the low stool toward the carved seat and the lamp, the gold on the pillars glinting in the lamplight',
+    'CE 1.1.95ff (after the war). The one open diya (B49) is the only light (Grand Look, B59).')
 loc('LOC_SVAYAMVARA_ARENA', 'Svayamvara arena, Kampilya', 'स्वयंवर-भूमि',
-    'Vast amphitheatre ringed by white pavilions and palaces packed with kings; sandal-water sprinkled earth; the great bow on a stand; high above, the device and golden target on two poles; bright noon.',
-    'a vast amphitheatre ringed by tall white pavilions and palaces with tiers packed with thousands of kings in coloured silk and gold, banners and garlands, sprinkled earth in the centre with a huge dark bow on a carved stand, and high above on two tall carved poles an ornate aerial device with a small aperture and a golden target beyond it, bright noon sun',
+    'Colossal amphitheatre ringed by towering white palaces and pavilions with gilded pinnacles, tiers packed with thousands of kings; sandal-water sprinkled earth; the great bow on a stand; high above, the device and golden target on two poles; bright noon.',
+    'a colossal amphitheatre ringed by towering white palaces and pavilions with gilded pinnacles and carved balconies, tiers packed with thousands of kings in coloured silk and gold, garlands and banners everywhere, the earth in the centre sprinkled with sandal water, a huge dark bow on a carved stand, and high above on two tall carved poles an ornate aerial device with a small aperture and a golden target beyond it, bright noon sun through coloured silk canopies',
     'the same arena seen from the centre looking up at the tiers of kings and the device on its poles',
     'CE 1.176.10-18, 1.176.34.')
 loc('LOC_KHANDAVA', 'Khandava forest burning', 'खांडव वन',
@@ -311,13 +332,13 @@ loc('LOC_KHANDAVA', 'Khandava forest burning', 'खांडव वन',
     'the same burning forest seen from inside its edge looking out at the plain and the storm',
     'CE 1.218.1-2 (arrows hold off Indra\'s rain).')
 loc('LOC_MAYA_SABHA', 'Maya Sabha, Indraprastha', 'मय सभा',
-    'Crystal assembly hall: floors of rock crystal that look like still water, pools that look like floors, pillars of gold and jewels, hundreds of lamps reflected everywhere.',
-    'a dazzling assembly hall with floors of rock crystal that shine like still water, clear pools, pillars of gold set with jewels and hundreds of glowing lamps reflected everywhere, warm evening light',
+    'Divine crystal assembly hall: floors of rock crystal that look like still water, pools that look like floors, crystal lotuses, pillars of gold set with gems, walls of gold and jewels, hundreds of lamps reflected endlessly.',
+    'a dazzling assembly hall beyond human craft: floors of rock crystal that shine like still water, clear pools with crystal lotuses, pillars of gold set with gems, walls of gold and jewels, hundreds of glowing lamps reflected endlessly in every surface, warm evening light',
     'the same crystal hall seen from a gallery above', 'CE 2.3, 2.43.')
 loc('LOC_HASTINAPURA_GATE', 'Gate and royal road of Hastinapura', 'हस्तिनापुर का द्वार',
-    'Great timber city gate in mud-brick ramparts above a moat; dusty royal road; grey morning.',
-    'the great timber gate of an ancient Indian city set in tall mud-brick ramparts above a moat, a wide dusty royal road leading out between fields, grey overcast morning',
-    'the same gate seen from the road outside looking back at the ramparts', 'CE 2.71 (departure into exile).')
+    'Colossal city gate: towering ramparts of dressed stone and fired brick with carved gate-towers, great gold-banded timber doors, a wide moat; a broad royal road; grey morning.',
+    'the colossal gate of an ancient Indian capital: towering ramparts of dressed stone and fired brick with carved gate-towers rising like clouds, great gold-banded timber doors, a wide moat below, a broad dusty royal road leading out between fields, grey overcast morning',
+    'the same gate seen from the road outside looking back at the towering ramparts', 'CE 2.71 (departure into exile). Grand Look (B59).')
 loc('LOC_INDRAKILA', 'Indrakila in the Himalaya', 'इंद्रकील पर्वत',
     'Himalayan mountainside of snow and dark pines under a clear cold sky.',
     'a Himalayan mountainside of deep snow and dark pine forest under a clear cold blue sky, a white peak above',
@@ -331,14 +352,13 @@ loc('LOC_VIRATA_PLAINS', 'Plains of Matsya', 'मत्स्य के मै�
     'open grazing plains with huge herds of white cattle, a single great shami tree, and a huge army raising dust on the distant horizon under a bright noon sun',
     'the same plain seen from the distant army toward the shami tree', 'CE 4.33-61.')
 loc('LOC_HASTINAPURA_COURT', 'Royal assembly hall of Hastinapura', 'हस्तिनापुर राजसभा',
-    'Great royal assembly hall: rows of carved sal-timber pillars, lime-plastered walls with ochre paintings, raised throne platform with lion-footed seats, high clerestory light, packed with kings.',
-    'a great royal assembly hall with rows of carved sal-timber pillars, lime-plastered walls with ochre paintings, a raised platform with lion-footed thrones and high clerestory windows letting in morning light',
-    'the same hall seen from the throne platform toward the entrance', 'CE 5.129 (embassy), 5.57.')
-
+    'Colossal royal assembly hall: rows of towering carved pillars sheathed in gold, carved stone walls with painted and gilded friezes, a raised platform with golden lion-thrones, high arched windows, a polished floor, packed with kings.',
+    'a colossal royal assembly hall with rows of towering carved pillars sheathed in gold, carved stone walls with painted and gilded friezes, a raised platform with golden lion-thrones, a polished stone floor and high arched windows letting in great shafts of morning light',
+    'the same hall seen from the throne platform toward the entrance', 'CE 5.129 (embassy), 5.57. Grand Look (B59).')
 # ---------------- GRAPHICS ----------------
 add('GFX_PLATE', 'place', 'Title plate', 'शीर्षक-पट',
-    'Black void with slow molten-gold embers and thin smoke rising, faint heat shimmer, one slow horizontal amber flare.',
-    'A black void with slow molten-gold embers and thin smoke drifting upward, faint heat shimmer, one slow horizontal amber light flare crossing the centre once; the centre of the frame stays open and empty; full-bleed 16:9, no text or writing anywhere.',
+    'Black void with slow molten-gold embers, glittering gold dust and thin smoke rising, faint heat shimmer, one slow horizontal amber flare.',
+    'A black void with slow molten-gold embers, glittering gold dust and thin smoke drifting upward, faint heat shimmer, one slow horizontal amber light flare crossing the centre once; the centre of the frame stays open and empty; full-bleed 16:9, no text or writing anywhere.',
     '-', '-', 'TO_MAKE', 'Made in Flow (credits), used behind every card.')
 
 # ---------------- VOICE-ONLY ----------------

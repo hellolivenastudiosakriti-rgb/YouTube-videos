@@ -1,5 +1,5 @@
 # BRAIN · LESSONS
-id: HT1-BRAIN-LESSONS · version: 1.6 · date: 2026-12-06 · status: READY
+id: HT1-BRAIN-LESSONS · version: 1.7 · date: 2026-12-06 · status: READY
 
 One line per lesson: what went wrong → the rule. Any agent proposes; the DIRECTOR appends.
 
@@ -53,3 +53,6 @@ One line per lesson: what went wrong → the rule. Any agent proposes; the DIREC
 | B25 | Arjuna's chariot changed between scenes 21 and 27-28, because its plate was looser than the frames → when the owner likes an object in a frame, keep that frame and make the object's plate from it; every later frame attaches that plate |
 | B26 | a portrait template asked for a sharp "beard" even for a clean-shaven man → a word in a template can add what the look forbids; check each fixed sentence against the look (no beard words for clean-shaven men and women) |
 | B27 | a shot made alone at dusk (WAR-14) became the "previous frame" anchor of a midday shot → a frame made alone in its own light never anchors another shot |
+| B28 | the first grand place template asked for carved, gilded surfaces everywhere, which would gild a snowy mountain or a lake → a style sentence is checked against every kind of thing it reaches; landscapes get their own wording (`nature`) |
+| B29 | the ep08 cut ghosted characters with cross-dissolves between different takes, and let a push-in carry the subject out of frame → no dissolve between takes of the same people; the last frame of every move is checked like a still |
+| B30 | a CE verse read from memory (6.47.1) put a krauñca on the wrong side → every cite in a doc is read again in the e-text before it is written down |

@@ -1,7 +1,7 @@
 # CHECK_REPORT: execution-readiness test of Handoff 1
 id: HT1-CHECK · version: 1.1 · date: 2026-12-05 · status: READY
 
-Written by `tools/check_kit.py` from the files on disk. 170 files; 75 shots, 34 lines, 87 assets, 52 sounds.
+Written by `tools/check_kit.py` from the files on disk. 179 files; 75 shots, 34 lines, 87 assets, 52 sounds.
 
 | check | result | problems |
 |---|---|---|
@@ -14,7 +14,7 @@ Written by `tools/check_kit.py` from the files on disk. 170 files; 75 shots, 34 
 | every line carries a CE source and a flag (no M) | **PASS** | - |
 | edit plans and cut-downs add up; every line and sound exists | **PASS** | - |
 | no key, e-mail, voice id or device id in any file | **PASS** | - |
-| markdown files under 12 KB (data CSVs may be larger) | **WARN** | 1: SEQ_HALL/screenplay.md 14.8 KB |
+| markdown files under 12 KB (data CSVs may be larger) | **WARN** | 1: SEQ_HALL/screenplay.md 16.2 KB |
 | agent files are valid subagents (frontmatter, least privilege, sections) | **PASS** | - |
 | crew complete (11 agents, roster, task map) and BRAIN seed present | **PASS** | - |
 | cinema craft: camera, light, DNA, grade, make order and reference stacks resolve | **PASS** | - |
