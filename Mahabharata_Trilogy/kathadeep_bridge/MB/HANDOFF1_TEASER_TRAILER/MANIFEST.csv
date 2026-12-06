@@ -19,15 +19,15 @@ AGENTS/subagents/10_production-office.md,agent crew,T2,1.1,READY,2748
 AGENTS/subagents/11_librarian.md,agent crew,T2,1.1,READY,3104
 BRAIN_SEED/ASSETS.csv,shared memory seed,T2,1.0,READY,132181
 BRAIN_SEED/CANON.md,shared memory seed,T2,1.1,READY,2833
-BRAIN_SEED/CHANGELOG.md,shared memory seed,T2,2.1,READY,5906
-BRAIN_SEED/DECISIONS.md,shared memory seed,T2,2.0,READY,10344
+BRAIN_SEED/CHANGELOG.md,shared memory seed,T2,2.2,READY,6292
+BRAIN_SEED/DECISIONS.md,shared memory seed,T2,2.1,READY,11221
 BRAIN_SEED/DECISIONS_1.md,shared memory seed,T2,1.1,READY,7890
 BRAIN_SEED/DIARY.md,shared memory seed,T2,1.0,READY,493
 BRAIN_SEED/GLOSSARY.csv,shared memory seed,T2,1.0,READY,3299
 BRAIN_SEED/INBOX.md,shared memory seed,T2,1.0,READY,358
 BRAIN_SEED/INDEX.md,shared memory seed,T2,1.4,READY,2782
 BRAIN_SEED/LESSONS.md,shared memory seed,T2,1.5,READY,6070
-BRAIN_SEED/STATE.md,shared memory seed,T2,2.1,READY,2349
+BRAIN_SEED/STATE.md,shared memory seed,T2,2.2,READY,2286
 BUILD_SPEC.md,"edit, titles, subtitles, masters",T1,1.1,READY,6462
 CANON_POLICY.md,"canon, flags, guardrails",T1,1.2,READY,7509
 CAPACITY_T.md,seconds and credits,T1,1.0,READY,2304
@@ -65,7 +65,7 @@ EDIT_TRAILER/subtitles_en.srt,subtitles,T4,1.0,READY,1440
 EDIT_TRAILER/subtitles_hi.srt,subtitles,T4,1.0,READY,2438
 GATES_REPORT.md,MB1 §10 quality gates,T4,1.1,READY,10097
 LOOK_BIBLE.md,"look, grades, type",T1,1.2,READY,8089
-MANIFEST.csv,this list,T4,1.0,READY,9014
+MANIFEST.csv,this list,T4,1.0,READY,9015
 PHASE1_BATCHES.csv,Phase 1 references: runbook and batch list,T3,1.2,READY,30215
 PHASE1_OWNER_FACES.md,Phase 1 references: runbook and batch list,T3,1.4,READY,5643
 PHASE1_REFERENCES.md,Phase 1 references: runbook and batch list,T3,1.4,READY,7814
@@ -142,7 +142,7 @@ SEQ_WAR/shots.csv,shot rows with final prompts,T4,1.0,READY,41188
 SEQ_WAR/sound.csv,sounds,T4,1.0,READY,3396
 SOUND_BIBLE.md,"voices, sound, music, mix",T1,1.1,READY,6926
 START_HERE.md,first actions of the DIRECTOR,T3,1.7,READY,12091
-TEASER_NOW.md,kit file,T4,1.5,READY,10979
+TEASER_NOW.md,kit file,T4,1.6,READY,11626
 assets.csv,"cast, objects, places (prompts)",T1,1.0,READY,132154
 cards.csv,card texts,T1,1.0,READY,3904
 continuity.csv,continuity per scene,T1,1.0,READY,4342
@@ -153,7 +153,7 @@ sounds.csv,kit file,T4,1.0,READY,12018
 tools/README.md,unit summary,T4,1.4,READY,5181
 tools/build_edit.py,scripts,T4,1.4,READY,56775
 tools/check_kit.py,scripts,T4,1.2,READY,25867
-tools/el_capped.py,scripts,T4,1.3,READY,19309
+tools/el_capped.py,scripts,T4,1.4,READY,19641
 tools/make_facts.py,scripts,T4,1.1,READY,4827
 tools/qc_clip.py,scripts,T4,1.0,READY,9814
 tools/review_pack.py,scripts,T4,1.3,READY,18975

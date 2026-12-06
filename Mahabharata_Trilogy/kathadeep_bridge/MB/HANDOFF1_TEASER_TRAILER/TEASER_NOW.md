@@ -1,5 +1,5 @@
 # TEASER_NOW: make the teaser now, start to finish
-id: HT1-TEASER-NOW · version: 1.5 · date: 2026-12-06 · status: READY
+id: HT1-TEASER-NOW · version: 1.6 · date: 2026-12-06 · status: READY
 
 The owner's order (5 Dec, night; B39, B41): the script is OK (G1 passed), the voices are picked, so make the teaser now. This page is the whole path for the DIRECTOR, in order. It replaces the earlier chat messages and the "next five actions" in `BRAIN_SEED/STATE.md`. The trailer waits. Where this page is silent, `START_HERE.md` and the files it names still hold.
 
@@ -21,7 +21,7 @@ The owner's flow: pick all the pictures → make the owner-face pictures → loc
 - LOCKED in `voices.csv`: VAI (narrator), KRISHNA, SHK_B, YUD_D, DRP_C, BHS_C, BHM_D, ARJ_H (B40), and DHR_C (B44: take 5, a Voice Design voice). `el_capped.py` v1.3 finds a LOCKED voice by its name in the account and keeps the id in memory only. A row in `voice_ids.local.csv` still wins.
 - DHR_C runs on the model the owner heard (eleven_v3, from its `settings` cell): its OFF lines are sent as their `tts_v3` text, with the direction tags. Nothing to set by hand.
 - If `el_capped.py` finds 0 or 2 voices for a name: STOP and send the name to the Brain.
-- **The key (the owner, once; B51):** `el_capped.py` reads it from the file named by `ELEVENLABS_KEY_FILE`. The owner points that at the existing key file (KathaDeep `Tools\elevenlabs_key.txt`) with `setx ELEVENLABS_KEY_FILE "<path>"` and restarts Claude Code. The DIRECTOR never opens that file. Test, no spend: `python tools\el_capped.py quota`.
+- **The key (B52: the DIRECTOR already has it):** test, no spend: `python tools\el_capped.py quota`. Characters left: done. "No key": check that the existing key file is there (KathaDeep `Tools\elevenlabs_key.txt`) with `Test-Path`, which prints only True or False; run `quota` again with `--key-file "<path>"`, and put the same `--key-file "<path>"` on every `el_capped.py` call (no setx, no restart). Never open, print, copy or move that file, never type a key into a command or a file, and keep the path out of every repo file. No key file, or HTTP 401: STOP, 1 line to the owner.
 
 ## 3. Frames (Flow image mode, free)
 - **26 frames:** the 25 teaser shots, plus the master F-TT-WAR-12 that WAR-14 needs. NGT-03 is made alone, without NGT-02 (B49): its stack is SHEET_DHR_C, DHR_C, LOC_DHR_CHAMBER.
@@ -39,12 +39,12 @@ The owner's flow: pick all the pictures → make the owner-face pictures → loc
 - **Files:** the pick as `media\frames\<frame_id>.png` (for example `F-TT-HALL-12.png`). Every variant and its prompt file stay in `media\frames\takes\`. Set the shot's status to FRAME OK.
 
 ## 4. Storyboard and animatic (STOP for the owner)
-1. **07 editorial-post is not a gate (B51).** The owner copies `AGENTS\subagents\07_editorial-post.md` into `.claude\agents\`, or approves that one write when asked. Until then run the scripts yourself; once it is installed, its smoke test first.
-2. `build_edit.py` 1.4 works with ffmpeg 9: first `python tools\build_edit.py TR_06 --selftest` (a 6.00 s file, 0 missing).
+1. **07 editorial-post (B52):** with full access, the DIRECTOR copies `AGENTS\subagents\07_editorial-post.md` into `.claude\agents\` itself (make the folder if needed). If Claude Code does not find the agent, the owner restarts Claude Code once (`claude --continue`). Still not a gate: until then run the scripts yourself.
+2. `build_edit.py` 1.4 works with ffmpeg 9: first `python tools\build_edit.py TR_06 --selftest`, 07's smoke test (a 6.00 s file, 0 missing). Any error: STOP, send its last lines to the Brain.
 3. The storyboard page is made and sent (`media\pages\STORYBOARD_TEASER.html`); remake it after HALL-11.
-4. **Animatic v1 now, without voices:** `python tools\build_edit.py TEASER --mode animatic` (the lines show as subtitles; a missing frame is a slate). Send it to the owner as a glance; do not wait.
-5. **Temp voices** once the key works: `python tools\el_capped.py tts L01 --task S6-TEMP --cap 1000 --temp`, and the same for L02 … L11 (about 530 characters; for the animatic only). For L08-L11 also `el_capped.py stt <media>\voice_temp\L08.mp3 --task S6-TEMP`: LONGER means one more temp take; still LONGER, tell the Brain the numbers. Then animatic v2.
-6. **STOP** on v2: send the owner the page and the mp4 (1-2 lines, Hinglish). No Vids second is spent before the owner's OK. A change comes back as a verdict per shot id.
+4. **No animatic v1 without voices while the key works (B52):** the owner sees one animatic, with temp voices. Only if the key fails: `python tools\build_edit.py TEASER --mode animatic` (the lines as subtitles, a missing frame as a slate) as a glance; do not wait.
+5. **Temp voices** once the key works: `python tools\el_capped.py tts L01 --task S6-TEMP --cap 1000 --temp`, and the same for L02 … L11 (about 530 characters; for the animatic only). For L08-L11 also `el_capped.py stt <media>\voice_temp\L08.mp3 --task S6-TEMP`: LONGER means one more temp take; still LONGER, tell the Brain the numbers. Add `--key-file "<path>"` to each call if §2 needed it. Then the animatic: `python tools\build_edit.py TEASER --mode animatic` (it takes `voice_temp\` by itself).
+6. **STOP** on the animatic with temp voices: send the owner the page and the mp4 (1-2 lines, Hinglish). No Vids second is spent before the owner's OK. A change comes back as a verdict per shot id.
 
 ## 5. Day-0: the teaser tests only (after the OK)
 Install 06 sound and 08 qc-inspector (Phase 2); smoke tests first. Every test is a real teaser shot, so a take that passes is kept.
@@ -90,7 +90,7 @@ Tell the owner in 1-2 lines (Hinglish), with the path.
 4. A Day-0 result the table does not cover; any spend above `CAPACITY_T.md` by more than 20%.
 5. An "unusual activity" warning: stop that account.
 6. A shot that fails after its fallback; a canon or faith question.
-7. A voice name with 0 or 2 matches; three takes of an OFF line LONGER than its slot.
+7. No key, or HTTP 401 (§2); a voice name with 0 or 2 matches; three takes of an OFF line LONGER than its slot.
 8. The draft review (with the list of shots where a mark shows, B46), and the release.
 
 ## 10. Numbers [E]

@@ -157,3 +157,10 @@
 * HALL-11 (judwa ek jaise): prompt mein ab dono ke baal, daadhi aur kapde: Nakula ke khule lehradaar baal aur neela-safed, Sahadeva ka tight joda aur safed-gerua. Sahadeva ki sheet ki jagah uska locked full-length. Fail ho to sabse alag baalon wala take; woh bhi na mile to animatic mein slate (B50).
 * Animatic nahi rukega: ffmpeg 9 wali dikkat theek (build_edit 1.4); agent 07 zaroori nahi (owner copy kare ya us ek file ki ijazat de); animatic v1 abhi bina awaaz ke, v2 temp awaaz ke saath, OK v2 par (B51).
 * ElevenLabs key: owner `ELEVENLABS_KEY_FILE` ko KathaDeep ki `Tools\elevenlabs_key.txt` par set karein (setx), Claude Code dobara kholein; key chat mein kabhi nahi. Laptop file kabhi nahi kholega.
+
+## Key aur full access (6 Dec, raat) — upar ke faisle nahi badle
+* Owner: laptop wale Claude ke paas ElevenLabs key aur full access pehle se hai. Ab setx aur restart nahi: laptop pehle `el_capped.py quota` chalayega; key na mile to KathaDeep ki key file sirf `Test-Path` se dekhega (True/False) aur har el_capped command mein `--key-file` se dega. File kabhi kholni nahi, key kabhi type nahi; 401 aaye to STOP (B52).
+* `el_capped.py` 1.4: Notepad wali key file (BOM ke saath) bhi chalegi.
+* Agent 07 laptop khud copy karega; Claude Code use na dhoondh paaye to owner ek baar restart karein (`claude --continue`).
+* Bina awaaz wala animatic v1 ab nahi: owner ko seedha temp awaaz wala animatic milega.
+* Files: `TEASER_NOW.md` 1.6, `tools/el_capped.py` 1.4; faisla B52 `BRAIN_SEED/DECISIONS.md`.

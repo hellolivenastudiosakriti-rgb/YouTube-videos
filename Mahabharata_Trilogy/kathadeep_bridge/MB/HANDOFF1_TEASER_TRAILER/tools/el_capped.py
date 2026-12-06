@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """el_capped.py: the only way agents call ElevenLabs (owner decision U7): a per-task cap, an account reserve and a ledger.
-id: HT1-TOOL-EL · version: 1.3 · date: 2026-12-05 · status: READY
+id: HT1-TOOL-EL · version: 1.4 · date: 2026-12-06 · status: READY
 
 The key is read from ELEVENLABS_API_KEY, or from the file named by ELEVENLABS_KEY_FILE (or --key-file). It is never printed,
 logged or written anywhere. A voice is found by its NAME: the speaker's row in the local cast file (voice_ids.local.csv, never
@@ -10,6 +10,7 @@ v1.2: a LOCKED row may name its model in `settings` ("model eleven_v3"); an OFF 
 text (v3 direction tags, the way the owner heard it in the audition), with only stability and similarity.
 v1.3: stt on a line take (L10_t2.mp3, voice_temp/L10.mp3) prints its speech length, first word to last word, against the
 line's slot (est_s in lines.csv). LONGER: make another take; if three takes are longer, STOP and send the lengths to the Brain.
+v1.4: a key file saved with a byte-order mark (Notepad) works too; HTTP 401 says to STOP and tell the owner, never to open the file.
 
   python el_capped.py quota
   python el_capped.py tts L09 --task S8-L09 --cap 600 --takes 3        -> <media>/voice/takes/L09_t1.mp3 ...
@@ -42,11 +43,11 @@ class EL:
         self.kit = Path(a.kit)
         self.media = Path(a.media)
         self.ledger = self.media / 'ledger_elevenlabs.csv'
-        key = os.environ.get('ELEVENLABS_API_KEY', '')
+        key = os.environ.get('ELEVENLABS_API_KEY', '').strip()
         kf = a.key_file or os.environ.get('ELEVENLABS_KEY_FILE', '')
         if not key and kf:
             try:
-                key = Path(kf).read_text(encoding='utf-8').strip()
+                key = Path(kf).read_text(encoding='utf-8-sig').strip()
             except OSError:
                 raise SystemExit('Key file not readable (path given by --key-file or ELEVENLABS_KEY_FILE).')
         if not key and not a.proxy_auth:
@@ -69,7 +70,9 @@ class EL:
                 if e.code in (429, 500, 502, 503) and attempt < 3:
                     time.sleep(3 * 2 ** attempt)
                     continue
-                raise SystemExit('%s %s: HTTP %d %s' % (method, path, e.code, re.sub(r'[A-Za-z0-9_\-]{28,}', '[redacted]', msg)))
+                hint = (' The key was refused or lacks a permission: STOP and tell the owner; never open or print the key file.'
+                        if e.code == 401 else '')
+                raise SystemExit('%s %s: HTTP %d %s%s' % (method, path, e.code, re.sub(r'[A-Za-z0-9_\-]{28,}', '[redacted]', msg), hint))
             except urllib.error.URLError as e:
                 if attempt < 3:
                     time.sleep(3 * 2 ** attempt)
