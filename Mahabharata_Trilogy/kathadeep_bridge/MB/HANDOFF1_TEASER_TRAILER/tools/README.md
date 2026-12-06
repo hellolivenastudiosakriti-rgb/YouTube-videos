@@ -1,17 +1,18 @@
 # tools: scripts of Handoff 1
-id: HT1-TOOLS · version: 1.4 · date: 2026-12-05 · status: READY
+id: HT1-TOOLS · version: 1.5 · date: 2026-12-06 · status: READY
 
 Python 3.9+ standard library only. ffmpeg and ffprobe on PATH. Chrome or Edge for Devanagari typesetting. Paths default to the kit folder (parent of `tools\`) and the media folder next to it (`..\media`); override with `--kit` and `--media`.
 
 | Tool | What it does | Who runs it | Spends? |
 |---|---|---|---|
 | `check_kit.py` | execution-readiness test of the kit from disk (v1.1 adds the Craft v2 rules: joins, speeds, same-take returns, L-cuts, twins, slow motion, reel lengths), secret scan, `CHECK_REPORT.md`, `MANIFEST.csv` | anyone after an edit of the kit | no |
-| `build_edit.py` | animatic, draft or final of any edit, cut-down or reel; Craft v2 joins, speed ramps, same-take returns, L-cuts, overlays; 9:16; `--rotate`; dubs; stems; report | EDITORIAL_POST, DIRECTOR | no |
+| `build_edit.py` | animatic, draft or final of any edit, cut-down or reel; Craft v2 joins, speed ramps, same-take returns, L-cuts, overlays; 9:16; `--rotate`; dubs; stems; report; v1.5: the Brain's audio pack, frames with camera moves for missing clips, camera shake on hits, ON-voice fallback | EDITORIAL_POST, DIRECTOR | no |
 | `qc_clip.py` | resolution, duration, black, freeze, hidden cuts, loudness, words, contact sheet; builds too | QC_INSPECTOR | no |
-| `storyboard.py` | phone page per unit: frame, line, camera and light design, status, QC; `--assets` approval page for portraits, sheets and plates | DIRECTOR (publishes), any agent (writes) | no |
+| `storyboard.py` | phone page per unit: frame, line, camera and light design, status, QC; `--assets` approval page for portraits, sheets and plates; v1.2 `--vids TEASER`: clips by hand (frame, account, prompt with Copy, save-as name) | DIRECTOR (publishes), any agent (writes) | no |
 | `seam_check.py` | every cut: last frame out next to first frame in, brightness, warmth and saturation jumps inside a scene, suggested trims (`<media>/grade_trims.csv`) | QC_INSPECTOR, EDITORIAL_POST | no |
 | `review_pack.py` | Phase 1 bookkeeping: next steps by dependency, 2×2 review grids with the owner's pick framed, lineup, `REVIEW_<batch>.md`, picks, the Brain's LOCK/REDO verdicts applied; v1.2: `+attach` in a REDO line names what to attach in that round | DIRECTOR | no |
-| `el_capped.py` | the only ElevenLabs door for agents: TTS, STS, STT, sound, isolation, quota; cap per task, account reserve, ledger | SOUND, QC_INSPECTOR | yes, capped |
+| `el_capped.py` | the only ElevenLabs door for agents: TTS, STS, STT, sound, isolation, quota; v1.5: `music` (Eleven Music, instrumental), `plan` and `music --plan`, one take per voice for a walla; cap per task, account reserve, ledger | SOUND, QC_INSPECTOR | yes, capped |
+| `make_plate.py` | the ember plate TT-GFX-01 by code (numpy + ffmpeg): embers, gold dust, smoke, one amber flare; same seed, same file | Brain, DIRECTOR | no |
 | `make_facts.py` | the public facts file `PROOF/HT1_FACTS.md`: every spoken line and card with its CE reference and fidelity flag, Hindi and English (B35) | Brain, DIRECTOR | no |
 | `token_usage.py` | Claude Code tokens per day and model from the local transcripts, numbers only; `--csv media\token_log.csv` for `COSTS.md` (B36) | DIRECTOR (weekly), Brain | no |
 
@@ -24,6 +25,11 @@ Python 3.9+ standard library only. ffmpeg and ffprobe on PATH. Chrome or Edge fo
 - `review_pack.py`: next → pack → pick → apply → status on synthetic takes (grid, gold frame on the pick, lineup, LOCK copies, REDO prompt files, bad lines refused); v1.2 `+attach` on synthetic takes (`next` and `pack` show it; rows wait for their needs).
 - Craft v2 (5 Dec, night): `build_edit.py --selftest` on TEASER v2 (95.00 s incl. the disclaimer, -14.0 LUFS, `--rotate` 1080×1920), TRAILER v2 (174.29 s incl. the disclaimer, -14.0 LUFS, `--rotate` 1080×1920), the reels TZ_RK and TR_RW (9:16); 0 warnings; the flash, whip, wipe and ramp frames checked on frame strips. `check_kit.py` v1.1: READY, and it catches injected errors (a dip join, speed 0.5, speed on a dialogue row, a twin in a 16:9 cut, slow motion in a dialogue shot, a continued take without its source).
 Not tested here: real Flow/Vids clips, real STS/STT/TTS calls (they spend), Windows paths (written for both).
+
+## Proven here on 6 Dec, night [V]
+- `build_edit.py` 1.5, TEASER draft with the real pack and synthetic clips (a third with sound, a third silent, a third missing): 95.00 s, -14.01 LUFS, true peak -1.50 dBTP, 35 pack files, 18 shake hits, 8 frames standing in with their camera moves; the five title aksharas land on the five hits; the letterbox stays still under the shake. Every bus checked for its length (the ambience bus had come out 0.35 s long before the anchor fix). TR_06 `--selftest`: 6.00 s, 0 missing.
+- `el_capped.py` 1.5: 7 music takes, 4 plan-timed takes, 1 plan, 30 sound takes, 15 voice takes, STT of each [V ledger].
+- `storyboard.py --vids TEASER --embed`: 25 shots, the Copy button, phone width.
 
 ## Smoke test for the laptop
 ```

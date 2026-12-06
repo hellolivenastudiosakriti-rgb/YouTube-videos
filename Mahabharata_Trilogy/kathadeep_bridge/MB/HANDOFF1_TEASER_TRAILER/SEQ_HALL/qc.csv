@@ -63,9 +63,10 @@ TT-HALL-06,WORDS,speech-to-text of the STS output equals the line,every word exa
 TT-HALL-06,LIPS,lips match the STS voice,no visible slip > 2 frames
 TT-HALL-06,SILENT,everyone else keeps lips closed,yes
 TT-HALL-06,S1,"Draupadi face as her LOCKED portrait (warm golden-brown, very large lotus eyes, blue-black hair)",true in the chosen take
-TT-HALL-06,S2,garment covers both shoulders,true in the chosen take
-TT-HALL-06,S3,15 words exact,true in the chosen take
-TT-HALL-06,S4,dignity,true in the chosen take
+TT-HALL-06,S2,"hair in one long braid over the right shoulder, no loose hair (B65)",true in the chosen take
+TT-HALL-06,S3,garment covers both shoulders,true in the chosen take
+TT-HALL-06,S4,15 words exact,true in the chosen take
+TT-HALL-06,S5,dignity,true in the chosen take
 TT-HALL-07,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
 TT-HALL-07,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
 TT-HALL-07,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
@@ -103,7 +104,7 @@ TT-HALL-10,MATCH,"light, place, costume and screen direction match continuity.cs
 TT-HALL-10,TEXT,"no letters, logos or modern objects anywhere",none visible
 TT-HALL-10,S1,garment covers both shoulders,true in the chosen take
 TT-HALL-10,S2,she stays upright,true in the chosen take
-TT-HALL-10,S3,hair loose,true in the chosen take
+TT-HALL-10,S3,"hair in its long braid over the right shoulder, a few strands loose at the face (B65)",true in the chosen take
 TT-HALL-10,S4,head turns left,true in the chosen take
 TT-HALL-11,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
 TT-HALL-11,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
@@ -165,9 +166,10 @@ TT-HALL-06V,WORDS,speech-to-text of the STS output equals the line,every word ex
 TT-HALL-06V,LIPS,lips match the STS voice,no visible slip > 2 frames
 TT-HALL-06V,SILENT,everyone else keeps lips closed,yes
 TT-HALL-06V,S1,"Draupadi face as her LOCKED portrait (warm golden-brown, very large lotus eyes, blue-black hair)",true in the chosen take
-TT-HALL-06V,S2,garment covers both shoulders,true in the chosen take
-TT-HALL-06V,S3,15 words exact,true in the chosen take
-TT-HALL-06V,S4,dignity,true in the chosen take
+TT-HALL-06V,S2,"hair in one long braid over the right shoulder, no loose hair (B65)",true in the chosen take
+TT-HALL-06V,S3,garment covers both shoulders,true in the chosen take
+TT-HALL-06V,S4,15 words exact,true in the chosen take
+TT-HALL-06V,S5,dignity,true in the chosen take
 TT-HALL-08V,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
 TT-HALL-08V,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
 TT-HALL-08V,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"

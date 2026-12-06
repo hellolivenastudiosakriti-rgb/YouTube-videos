@@ -1,5 +1,5 @@
 # BRAIN · LESSONS
-id: HT1-BRAIN-LESSONS · version: 1.7 · date: 2026-12-06 · status: READY
+id: HT1-BRAIN-LESSONS · version: 1.8 · date: 2026-12-06 · status: READY
 
 One line per lesson: what went wrong → the rule. Any agent proposes; the DIRECTOR appends.
 
@@ -56,3 +56,9 @@ One line per lesson: what went wrong → the rule. Any agent proposes; the DIREC
 | B28 | the first grand place template asked for carved, gilded surfaces everywhere, which would gild a snowy mountain or a lake → a style sentence is checked against every kind of thing it reaches; landscapes get their own wording (`nature`) |
 | B29 | the ep08 cut ghosted characters with cross-dissolves between different takes, and let a push-in carry the subject out of frame → no dissolve between takes of the same people; the last frame of every move is checked like a still |
 | B30 | a CE verse read from memory (6.47.1) put a krauñca on the wrong side → every cite in a doc is read again in the e-text before it is written down |
+| B31 | the owner rejected Arjuna twice: a strong, grim warrior read as "some army's commander" → a hero's face is written from the CE's own praise (beauty, radiance, calm eyes) and a mood line, never from strength words alone |
+| B32 | STT heard लोगों in every L09 take while the line says लोकों → STT's word confidence (logprob) shows which take it doubts; respell the word in the lexicon, and the owner's ear decides |
+| B33 | Eleven Music did not land plan sections on their times (no drop where the plan put it) → music is cut to the picture from takes (drop, swell peak, hard stop), checked on an envelope; the plan only shapes the takes |
+| B34 | an SFX take of "five hits" was one hit with a ringing tail, and the title letters followed its echoes → build multi-hit sounds from one clean hit; a hit is a sharp rise in level, not a loud moment (build_edit 1.5 onsets) |
+| B35 | ffmpeg 6.1 ended amix at once when its first input was trimmed and delayed, so every ambience bed was lost and no error showed → a silent anchor is the first mix input; a test build checks each bus's length, not only the final loudness |
+| B36 | one Drive upload holds about 7.5 MB, and the pack zip was 7.9 MB → plan big deliveries in parts below that size, or another channel the owner picks |

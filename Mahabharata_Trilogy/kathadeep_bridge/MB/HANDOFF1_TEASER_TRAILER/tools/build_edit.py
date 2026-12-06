@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """build_edit.py: build an animatic, draft or final of any Handoff-1 edit straight from the kit's CSV files.
-id: HT1-TOOL-BUILD · version: 1.4 · date: 2026-12-06 · status: READY
+id: HT1-TOOL-BUILD · version: 1.5 · date: 2026-12-06 · status: READY
 
 Needs Python 3.9+, ffmpeg and ffprobe on PATH, and Chrome or Edge (Devanagari cards are typeset by headless Chrome).
 No network, no keys. It only reads the kit and the media folder and writes the output file and a report.
@@ -11,6 +11,7 @@ No network, no keys. It only reads the kit and the media folder and writes the o
   python build_edit.py TR_06   --selftest            (synthetic media: proves ffmpeg + Chrome work; 1-3 min)
   python build_edit.py TEASER  --mode final --rotate  (also writes the master turned 90° clockwise: Instagram full screen)
   python build_edit.py TZ_RQ   --mode draft           (reels are 9:16 by themselves; *V shots are native 9:16 twins)
+  python build_edit.py TEASER  --mode draft --finish film --preset slow   (v1.5: the Brain's audio pack is found by itself)
 
 Edits: TEASER TRAILER TZ_60 TZ_30 TZ_15 TZ_V45 TR_60 TR_30 TR_15 TR_06 and the reels TZ_RQ TZ_RK TR_RW
 Craft v2 columns: transition = the join INTO a row: cut | flash (white frames) | whip (horizontal blur, 4 frames each side)
@@ -18,7 +19,8 @@ Craft v2 columns: transition = the join INTO a row: cut | flash (white frames) |
        speed 1.3 or a ramp 1.0>2.2 (frames are dropped, never invented); take=cont continues the take after a cutaway;
        lcut = seconds the ON voice runs on under the next rows; over = a card typeset over the picture.
 Modes: animatic = frames (stills) where clips are missing, else slates; Hindi subtitles burned in (S6 gate; never published)
-       draft    = clips where present, slates elsewhere; temp native clip audio for ON rows without an STS file
+       draft    = clips where present; v1.5: where a clip is missing, its frame with the shot's camera move (--fill), so the
+                  whole edit plays; ON rows without an STS file: native clip audio, else the temp TTS of the line (--on-voice)
        final    = every clip, voice, sound and cue must exist, otherwise it stops and lists what is missing
 Media folder, everything named by id (BUILD_SPEC.md §2):
   picks.csv           optional: shot,file,in_s[,edit,item]   (chosen take and in-point; edit/item rows override)
@@ -28,6 +30,10 @@ Media folder, everything named by id (BUILD_SPEC.md §2):
   stt/<shot>.json     optional STT words (ElevenLabs or Whisper JSON): sets ON in-points automatically
   sfx/<id>.wav|mp3    sounds and ambience beds                  music/<cue>.wav|mp3  music cues
   plate/TT-GFX-01.mp4 optional ember plate (else the clip of TT-GFX-01)
+Audio pack (v1.5, --pack, default <kit>/../PACK): the Brain's picked voices, temp voices, sounds, music cut to the picture and the
+  plate, in the same folders. A file in the media folder always wins over the pack. PACK/README.md says what is in it.
+Camera FX (v1.5, --shake): a short decaying shake on the hits (sub hits, the fist on the chest, the five title hits, the bow),
+  a slow rumble under the sub swell; applied under the letterbox, so the bars never move.
 """
 import argparse, csv, glob, hashlib, io, json, math, os, re, shutil, struct, subprocess, sys, tempfile, wave
 from pathlib import Path
@@ -40,6 +46,18 @@ FLASH_IN, FLASH_OUT = 6, 2                   # frames from white after a flash j
 WHIP = [110, 60, 30, 12]                     # horizontal blur in px (at 1920 wide) on the 4 frames nearest a whip join
 AUDIO_EXT = ('.wav', '.mp3', '.m4a', '.flac')
 TITLE_AKSHARAS = ['म', 'हा', 'भा', 'र', 'त']
+# v1.5 camera shake per sound: (shape, amplitude as a share of the frame width, decay s, frequency Hz, delay s after the sound starts)
+SHAKE = {'SFX_SUB_HIT': ('hit', 0.0070, 0.20, 11.0, 0.0), 'SFX_CHEST_HIT': ('hit', 0.0090, 0.18, 12.0, 0.0),
+         'SFX_BOW_DROP': ('hit', 0.0030, 0.15, 13.0, 0.0), 'SFX_BOW_TWANG': ('hit', 0.0035, 0.12, 15.0, 0.0),
+         'SFX_DICE': ('hit', 0.0015, 0.10, 16.0, 0.35), 'SFX_SUB_SWELL': ('rumble', 0.0030, 1.10, 7.0, 0.6)}
+TITLE_SHAKE = [0.0040, 0.0050, 0.0060, 0.0070, 0.0110]   # one per akshara, the fifth the biggest
+# v1.5 camera move on a frame that stands in for a missing clip: (zoom at start, zoom at end, x drift, y drift), drift -1..1 of the margin
+MOVES = {'MV_STATIC': (1.02, 1.045, 0, 0), 'MV_CREEP': (1.0, 1.05, 0, 0), 'MV_PUSH_IN': (1.0, 1.10, 0, 0), 'MV_PULL_OUT': (1.10, 1.0, 0, 0),
+         'MV_CRANE_OUT': (1.10, 1.0, 0, 0.4), 'MV_TRACK_REV': (1.08, 1.0, 0, 0), 'MV_PAN': (1.08, 1.08, 1, 0), 'MV_TRACK_SIDE': (1.08, 1.08, 1, 0),
+         'MV_ARC': (1.06, 1.09, 0.8, 0), 'MV_TILT_UP': (1.08, 1.08, 0, -1), 'MV_CRANE_UP': (1.08, 1.10, 0, -1), 'MV_PED_UP': (1.08, 1.08, 0, -1),
+         'MV_TILT_DOWN': (1.08, 1.08, 0, 1), 'MV_CRANE_DOWN': (1.08, 1.10, 0, 1), 'MV_AERIAL': (1.0, 1.08, 0.3, 0), 'MV_OVERHEAD_DIVE': (1.0, 1.15, 0, 0),
+         'MV_FPV': (1.0, 1.15, 0, 0), 'MV_SPIRAL': (1.0, 1.08, 0.3, 0), 'MV_DRIFT': (1.05, 1.06, 0.6, 0), 'MV_HAND_SUBTLE': (1.02, 1.05, 0.2, 0),
+         'MV_HAND_KINETIC': (1.04, 1.08, 0.5, 0)}
 WARN = []
 
 
@@ -327,8 +345,10 @@ def conform(plan, main_plan, main_cues):
 
 # ------------------------------------------------------------------ media
 class Media:
-    def __init__(self, root, edit):
+    def __init__(self, root, edit, pack=None):
         self.root = Path(root)
+        self.pack = Path(pack) if pack else None
+        self.from_pack = set()
         self.picks = {}
         pk = self.root / 'picks.csv'
         if pk.exists():
@@ -352,10 +372,19 @@ class Media:
         return None
 
     def audio(self, folder, stem):
-        return find(self.root / folder, stem, AUDIO_EXT)
+        p = find(self.root / folder, stem, AUDIO_EXT)
+        if not p and self.pack:
+            p = find(self.pack / folder, stem, AUDIO_EXT)
+            if p:
+                self.from_pack.add('%s/%s' % (folder, p.name))
+        return p
 
     def plate(self):
         p = find(self.root / 'plate', 'TT-GFX-01', ('.mp4', '.mov'))
+        if not p and self.pack:
+            p = find(self.pack / 'plate', 'TT-GFX-01', ('.mp4', '.mov'))
+            if p:
+                self.from_pack.add('plate/%s' % p.name)
         return p or self.clip('TT-GFX-01', '-')[0]
 
     def stt_in(self, shot, line_text, offset):
@@ -406,7 +435,9 @@ class Loud:
 
 
 def onsets(f, n=5, tmp=None):
-    """Times of the n strongest separated hits in an audio file (for the title reveal)."""
+    """Times of the n strongest separated hits in an audio file (for the title reveal).
+    v1.5: a hit is a sharp rise in level (dB over 30 ms), so a quiet first hit counts as much as a loud last one and the
+    ringing tail of a big hit is never taken for a new hit."""
     w = Path(tmp) / 'hits.wav'
     run(['ffmpeg', '-y', '-v', 'error', '-i', str(f), '-ac', '1', '-ar', '8000', '-sample_fmt', 's16', str(w)])
     with wave.open(str(w)) as wf:
@@ -414,11 +445,18 @@ def onsets(f, n=5, tmp=None):
     s = struct.unpack('<%dh' % (len(data) // 2), data)
     hop = 80
     env = [math.sqrt(sum(x * x for x in s[i:i + hop]) / hop) for i in range(0, len(s) - hop, hop)]
-    flux = [max(0.0, env[i] - env[i - 1]) for i in range(1, len(env))]
-    order = sorted(range(len(flux)), key=lambda i: -flux[i])
+    db = [20 * math.log10(e + 1.0) for e in env]
+    top = max(db) if db else 0.0
+    rise = [0.0] * len(db)
+    for i in range(3, len(db)):
+        if db[i] > top - 30:
+            rise[i] = max(0.0, db[i] - min(db[i - 3:i]))
+    order = sorted(range(len(rise)), key=lambda i: -rise[i])
     picks = []
     for i in order:
-        t = (i + 1) * hop / 8000.0
+        if rise[i] < 6:
+            break
+        t = max(0.0, (i - 2) * hop / 8000.0)
         if all(abs(t - p) > 0.25 for p in picks):
             picks.append(t)
         if len(picks) == n:
@@ -434,7 +472,9 @@ class Builder:
         self.edit = a.edit
         self.W, self.H = (1080, 1920) if a.vertical else (1920, 1080)
         self.tmp = Path(tempfile.mkdtemp(prefix='build_%s_' % self.edit))
-        self.media = Media(a.media, self.edit)
+        self.media = Media(a.media, self.edit, a.pack)
+        self.shake_on = a.shake == 'on' or (a.shake == 'auto' and a.mode in ('draft', 'final'))
+        self.title_hits, self.n_shake = None, 0
         self.type = Typesetter(find_chrome(a.chrome), self.tmp, self.W, self.H)
         self.loud = Loud(Path(a.media) / '.loudness.json')
         self.trims = {}
@@ -494,13 +534,23 @@ class Builder:
             f.append(self.kit.finish)
         return f
 
-    def vf_base(self, vx=0.5, lb='-', look=()):
+    def vf_base(self, vx=0.5, lb='-', look=(), move=None, shake=None):
         f = []
         if self.a.vertical:
             f.append("crop='min(iw,ih*9/16)':ih:'max(0,min(iw-ih*9/16,iw*%.3f-ih*9/32))':0" % vx)
-        f.append('scale=%d:%d:force_original_aspect_ratio=increase:flags=lanczos,crop=%d:%d,setsar=1' % (self.W, self.H, self.W, self.H))
-        f.append('fps=%d' % FPS)
+        if move:   # a still with a slow camera move: zoompan on a 2x frame (no jitter)
+            z0, z1, dx, dy, n = move
+            k = '(on/%d)' % max(1, n - 1)
+            z = '(%.4f+%.4f*%s)' % (z0, z1 - z0, k)
+            f.append('scale=%d:%d:force_original_aspect_ratio=increase:flags=lanczos,crop=%d:%d,setsar=1' % (2 * self.W, 2 * self.H, 2 * self.W, 2 * self.H))
+            f.append("zoompan=z='%s':x='(iw-iw/zoom)/2*(1+%.3f*(2*%s-1))':y='(ih-ih/zoom)/2*(1+%.3f*(2*%s-1))':d=1:s=%dx%d:fps=%d" % (
+                z, dx, k, dy, k, self.W, self.H, FPS))
+        else:
+            f.append('scale=%d:%d:force_original_aspect_ratio=increase:flags=lanczos,crop=%d:%d,setsar=1' % (self.W, self.H, self.W, self.H))
+            f.append('fps=%d' % FPS)
         f += list(look)
+        if shake:
+            f.append(shake)
         if lb == '2.39' and not self.a.vertical:
             bar = int(round((self.H - self.W / 2.39) / 2))
             f.append('drawbox=x=0:y=0:w=iw:h=%d:color=black:t=fill,drawbox=x=0:y=ih-%d:w=iw:h=%d:color=black:t=fill' % (bar, bar, bar))
@@ -509,10 +559,56 @@ class Builder:
     def enc(self, n):
         return ['-an', '-c:v', 'libx264', '-preset', self.a.preset, '-crf', '18', '-pix_fmt', 'yuv420p', '-r', str(FPS), '-frames:v', str(n)]
 
-    def seg_still(self, img, dur, out, vx=0.5, lb='-', look=(), n=None):
+    def seg_still(self, img, dur, out, vx=0.5, lb='-', look=(), n=None, move=None, shake=None):
         n = n or int(round(dur * FPS))
-        vf = ','.join(self.vf_base(vx, lb, look) + ['format=yuv420p'])
+        vf = ','.join(self.vf_base(vx, lb, look, (move + (n,)) if move else None, shake) + ['format=yuv420p'])
         run(['ffmpeg', '-y', '-v', 'error', '-loop', '1', '-framerate', str(FPS), '-i', str(img), '-vf', vf] + self.enc(n) + [str(out)])
+
+    def move(self, src):
+        """The camera move of a shot (camera column, MV_* code) as a slow zoom and drift for its frame."""
+        cam = self.kit.shots.get(src, {}).get('camera', '')
+        code = next((c for c in re.findall(r'MV_[A-Z_]+', cam) if c in MOVES), 'MV_STATIC')
+        return MOVES[code]
+
+    def hits(self):
+        """Absolute times of the shake events: (time, shape, amplitude px, decay, frequency)."""
+        if hasattr(self, '_hits'):
+            return self._hits
+        out = []
+        for r in self.plan:
+            for i, t in r['fx']:
+                if i in SHAKE:
+                    sh, a, tau, fq, d = SHAKE[i]
+                    out.append((t + d, sh, a * self.W, tau, fq))
+                elif i == 'SFX_TITLE_HITS':
+                    for k, h in enumerate(self.title_times()):
+                        out.append((t + h, 'hit', TITLE_SHAKE[min(k, 4)] * self.W, 0.16, 12.0))
+        self._hits = out
+        return out
+
+    def title_times(self):
+        if self.title_hits is None:
+            fx = self.media.audio('sfx', 'SFX_TITLE_HITS')
+            self.title_hits = (onsets(fx, 5, self.tmp) if fx else None) or [0.0, 0.45, 0.9, 1.35, 1.8]
+        return self.title_hits
+
+    def shake(self, t0, t1):
+        """A crop that moves the picture on the hits between absolute times t0 and t1 (t = seconds since the segment's first frame)."""
+        if not self.shake_on:
+            return None
+        hs = [h for h in self.hits() if t0 - (3.0 if h[1] == 'rumble' else 1.2) <= h[0] < t1]
+        if not hs:
+            return None
+        A = int(math.ceil(max(h[2] for h in hs) * 1.15)) + 1
+        tx, ty = [], []
+        for T, sh, a, tau, fq in hs:
+            u = '(t+%.4f)' % (t0 - T)
+            env = ('exp(-max(%s,0)/%.3f)' % (u, tau)) if sh == 'hit' else ('(1-exp(-max(%s,0)/0.35))*exp(-max(%s,0)/%.3f)' % (u, u, tau))
+            tx.append('%.2f*%s*sin(%.4f*%s)*gte(%s,0)' % (a, env, 2 * math.pi * fq, u, u))
+            ty.append('%.2f*%s*sin(%.4f*%s+1.7)*gte(%s,0)' % (a * 0.75, env, 2 * math.pi * fq * 1.31, u, u))
+        self.n_shake += len(hs)
+        return ("crop=w=iw-%d:h=ih-%d:x='%d+clip(%s,-%d,%d)':y='%d+clip(%s,-%d,%d)',scale=%d:%d:flags=bicubic,setsar=1" % (
+            2 * A, 2 * A, A, '+'.join(tx), A, A, A, '+'.join(ty), A, A, self.W, self.H))
 
     def seg_clip(self, clip, in_s, r, out, head=0, tail=0):
         """Row r from in_s, plus head/tail handle frames for blends. Speed: constant (setpts) or a linear ramp s0 -> s1 over the row;
@@ -536,7 +632,8 @@ class Builder:
             f.append("setpts='(if(lt(%s,0),%s/%.4f,(-%.4f+sqrt(%.6f+%.6f*%s))/%.6f)+%.4f)/TB'" % (U, U, s0, s0, s0 * s0, 4 * k, U, 2 * k, (in_s - start) / s0))
         elif abs(s0 - 1.0) > 1e-3:
             f.append('setpts=PTS/%s' % s0)
-        f += self.vf_base(r['vx'], r['lb'], self.look(r['src'])) + ['tpad=stop_mode=clone:stop_duration=1', 'format=yuv420p']
+        f += self.vf_base(r['vx'], r['lb'], self.look(r['src']), None, self.shake(r['start'] - head / FPS, r['start'] + r['dur'] + tail / FPS)) + [
+            'tpad=stop_mode=clone:stop_duration=1', 'format=yuv420p']
         run(['ffmpeg', '-y', '-v', 'error', '-ss', '%.3f' % start, '-i', str(clip), '-vf', ','.join(f)] + self.enc(n) + [str(out)])
 
     def join_fx(self, i, frames):
@@ -592,11 +689,7 @@ class Builder:
         g = ['[0:v]%s[b0]' % ','.join(self.vf_base(r['vx'], '-'))]
         times = [0.0] * len(pngs)
         if r['src'] == 'TITLE':
-            hits = None
-            fx = self.media.audio('sfx', 'SFX_TITLE_HITS')
-            if fx:
-                hits = onsets(fx, 5, self.tmp)
-            times = hits or [0.0, 0.45, 0.9, 1.35, 1.8]
+            times = self.title_times()
             # the title row's sound starts at the row start (fx offset 0.0 in every plan)
         last = 'b0'
         for k, p in enumerate(pngs):
@@ -605,7 +698,8 @@ class Builder:
             en = ":enable='gte(t,%.3f)'" % times[k] if times[k] > 0 else ''
             g.append('[%s][t%d]overlay=0:0%s[b%d]' % (last, k, en, k + 1))
             last = 'b%d' % (k + 1)
-        g.append('[%s]format=yuv420p[v]' % last)
+        sk = self.shake(r['start'], r['start'] + r['dur'])
+        g.append('[%s]%sformat=yuv420p[v]' % (last, (sk + ',') if sk else ''))
         run(cmd + ['-filter_complex', ';'.join(g), '-map', '[v]'] + self.enc(n) + [str(out)])
 
     def line_text(self, r):
@@ -654,8 +748,15 @@ class Builder:
                 else:
                     sh = self.kit.shots.get(r['src'], {})
                     fr = self.media.frame(r['src'], sh.get('frame_id'))
-                    if fr and self.a.mode == 'animatic':
-                        self.seg_still(fr, r['dur'], out, r['vx'], r['lb'], self.look(r['src']), n=n + head + tail); used = 'frame %s' % fr.name
+                    fill = self.a.mode == 'animatic' or (self.a.mode == 'draft' and self.a.fill == 'frames')
+                    if fr and fill:
+                        mv = self.move(r['src']) if self.a.moves == 'on' or (self.a.moves == 'auto' and self.a.mode == 'draft') else None
+                        sk = self.shake(r['start'] - head / FPS, r['start'] + r['dur'] + tail / FPS)
+                        self.seg_still(fr, r['dur'], out, r['vx'], r['lb'], self.look(r['src']), n=n + head + tail, move=mv, shake=sk)
+                        used = 'frame %s' % fr.name
+                        if self.a.mode == 'draft':
+                            used += ' (no clip yet)'
+                            self.missing.append('clip %s (its frame stands in)' % r['src'])
                     else:
                         if self.a.mode == 'final':
                             self.missing.append('clip %s' % r['src'])
@@ -696,7 +797,10 @@ class Builder:
         if not ev:
             run(['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo', '-t', '%.3f' % self.T, str(out)])
             return out
-        cmd, g = ['ffmpeg', '-y', '-v', 'error'], []
+        # v1.5: a silent anchor is the first mix input. ffmpeg 6.1 ends amix at once when its first input was trimmed
+        # (start > 0) and then delayed: the ambience bus came out 0.35 s long and every bed was lost.
+        cmd = ['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-t', '%.3f' % self.T, '-i', 'anullsrc=r=48000:cl=stereo']
+        g = ['[0:a]atrim=duration=%.3f[z]' % self.T]
         for k, e in enumerate(ev):
             if e.get('loop'):
                 cmd += ['-stream_loop', '-1']
@@ -706,9 +810,9 @@ class Builder:
             ms = int(round(e['at'] * 1000))
             g.append('[%d:a]aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,atrim=start=%.3f:duration=%.3f,asetpts=PTS-STARTPTS,'
                      'volume=%.2fdB,afade=t=in:st=0:d=%.3f,afade=t=out:st=%.3f:d=%.3f,adelay=%d:all=1[a%d]' % (
-                         k, e['src_in'], ln, e['gain'], max(0.01, fi), max(0.0, ln - fo), max(0.01, fo), ms, k))
-        g.append('%samix=inputs=%d:normalize=0:dropout_transition=0,apad=whole_dur=%.3f,atrim=duration=%.3f[o]' % (
-            ''.join('[a%d]' % k for k in range(len(ev))), len(ev), self.T, self.T))
+                         k + 1, e['src_in'], ln, e['gain'], max(0.01, fi), max(0.0, ln - fo), max(0.01, fo), ms, k))
+        g.append('[z]%samix=inputs=%d:normalize=0:dropout_transition=0,apad=whole_dur=%.3f,atrim=duration=%.3f[o]' % (
+            ''.join('[a%d]' % k for k in range(len(ev))), len(ev) + 1, self.T, self.T))
         script = self.tmp / ('bus_%s.txt' % name)
         script.write_text(';\n'.join(g), encoding='utf-8')
         run(cmd + fc_args(script) + ['-map', '[o]', '-ar', '48000', '-c:a', 'pcm_s16le', str(out)])
@@ -725,6 +829,13 @@ class Builder:
                 on = []   # a dubbed ON line is placed like an OFF line from voice_<lang>/
             if self.a.mode == 'animatic' and on and r['kind'] == 'shot' and not self.media.audio('voice', r['src']):
                 on = []   # animatic before STS: the ON line is placed at its time like an OFF line (voice_temp/ allowed)
+            temp_on = False
+            if self.a.mode == 'draft' and on and r['kind'] == 'shot' and not (r.get('take') == 'cont' and r['src'] in take_v):
+                sts = self.media.audio('voice', r['src']) if self.a.on_voice in ('auto', 'sts') else None
+                clip = self.media.clip(r['src'], r['item'])[0]
+                native = self.a.on_voice in ('auto', 'native') and clip and has_audio(clip)
+                if not sts and not native and self.a.on_voice in ('auto', 'tts'):
+                    on, temp_on = [], True   # v1.5: no STS and no clip sound: the temp TTS of the line, in the locked voice, at its time
             cont = r.get('take') == 'cont' and r['src'] in take_v
             if cont:
                 p = take_v[r['src']]
@@ -734,7 +845,7 @@ class Builder:
                     V.append(dict(p, src_in=r.get('in_s', p['src_in']), len=r['dur'] + r.get('lcut', 0.0), at=r['start']))
                     take_v[r['src']] = V[-1]
             elif r['kind'] == 'shot' and on:
-                f = self.media.audio('voice', r['src'])
+                f = self.media.audio('voice', r['src']) if self.a.on_voice in ('auto', 'sts') else None
                 in_s = r.get('in_s', 0.3)
                 ln = r['dur'] + r.get('lcut', 0.0)
                 if f:
@@ -742,7 +853,7 @@ class Builder:
                     take_v[r['src']] = V[-1]
                 else:
                     clip = self.media.clip(r['src'], r['item'])[0]
-                    if clip and self.a.mode == 'draft' and has_audio(clip):
+                    if clip and self.a.mode == 'draft' and self.a.on_voice in ('auto', 'native') and has_audio(clip):
                         V.append(dict(file=clip, src_in=in_s, len=ln, at=r['start'], gain=self.loud.gain(clip, LEVELS['voice']), fi=0.02, fo=0.05))
                         take_v[r['src']] = V[-1]
                         WARN.append('%s: TEMP native clip audio (no voice/%s.wav yet)' % (r['src'], r['src']))
@@ -753,8 +864,10 @@ class Builder:
                 if not x or (x['kind'] == 'ON' and on):
                     continue
                 f = self.media.audio('voice_%s' % self.a.lang, l) if dub and not self.kit.kept(l) else self.media.audio('voice', l)
-                if not f and self.a.mode == 'animatic':
-                    f = self.media.audio('voice_temp', l)   # temp TTS (el_capped.py tts --temp): animatic only, never draft or final
+                if not f and (self.a.mode == 'animatic' or (temp_on and x['kind'] == 'ON')):
+                    f = self.media.audio('voice_temp', l)   # temp TTS (el_capped.py tts --temp): animatic, or a draft ON line (v1.5); never final
+                    if f and temp_on:
+                        WARN.append('%s: TEMP TTS for %s (no STS, no clip sound; lips will not match)' % (r['src'], l))
                 if f:
                     d = probe_dur(f)
                     V.append(dict(file=f, src_in=0.0, len=min(d, self.T - t), at=t, gain=self.loud.gain(f, LEVELS['voice']), fi=0.01, fo=0.08))
@@ -892,7 +1005,9 @@ class Builder:
                 print('wrote %s (Instagram full screen, 1080x1920)' % rot.name)
         d = probe_dur(out)
         rep = ['# Build report: %s %s' % (self.edit, self.a.mode), '', 'file: %s' % out.name, 'duration: %.2f s (plan %.2f s)' % (d, self.T),
-               'loudness: %s' % self.loudness, '', '| row | src | dur | used |', '|---|---|---|---|']
+               'loudness: %s' % self.loudness, 'audio pack: %s (%d files used)' % (self.a.pack or 'none', len(self.media.from_pack)),
+               'ON voices: %s · camera shake: %s (%d hits) · frame moves: %s' % (self.a.on_voice, 'on' if self.shake_on else 'off', self.n_shake, self.a.moves),
+               '', '| row | src | dur | used |', '|---|---|---|---|']
         rep += ['| %s | %s | %.2f | %s |' % (r['item'], r['src'], r['dur'], u) for r, u in self.report]
         miss = sorted(set(self.missing))
         rep += ['', '## Missing (%d)' % len(miss), ''] + ['- ' + m for m in miss] + ['', '## Warnings (%d)' % len(WARN), ''] + ['- ' + w for w in WARN]
@@ -968,6 +1083,12 @@ def main():
     ap.add_argument('--clips-in-animatic', action='store_true', help='use clips that already exist inside an animatic')
     ap.add_argument('--grade', choices=['auto', 'on', 'off'], default='auto', help='scene grade from CINEMA_CRAFT/grades.csv + approved trims from <media>/grade_trims.csv (auto = draft and final)')
     ap.add_argument('--finish', choices=['auto', 'film', 'none'], default='auto', help='shared film grain + vignette over every shot (auto = final only)')
+    ap.add_argument('--pack', default=None, help="the Brain's audio pack (default <kit>/../PACK if it exists; 'none' = off); media files win")
+    ap.add_argument('--on-voice', choices=['auto', 'sts', 'native', 'tts'], default='auto',
+                    help='draft ON lines: auto = STS file, else the clip sound, else the temp TTS; tts = always the temp TTS (locked voices, no lip sync)')
+    ap.add_argument('--fill', choices=['frames', 'slates'], default='frames', help='draft: a missing clip shows its frame with the camera move (frames) or a slate')
+    ap.add_argument('--moves', choices=['auto', 'on', 'off'], default='auto', help='slow camera move on frames that stand in for clips (auto = draft)')
+    ap.add_argument('--shake', choices=['auto', 'on', 'off'], default='auto', help='camera shake on the hits (auto = draft and final)')
     ap.add_argument('--chrome', default=None)
     ap.add_argument('--preset', default='veryfast', help='x264 preset (veryfast on the 2-core laptop; slow for the final master)')
     ap.add_argument('--out', default=None)
@@ -979,6 +1100,13 @@ def main():
         selftest_media(a.kit, a.edit, a.media)
         a.out = a.out or str(Path(a.media) / ('%s_selftest.mp4' % a.edit))
     a.media = a.media or str(Path(a.kit).resolve().parent / 'media')
+    if a.pack == 'none' or (a.selftest and a.pack is None):
+        a.pack = None
+    elif a.pack is None:
+        d = Path(a.kit).resolve().parent / 'PACK'
+        a.pack = str(d) if d.is_dir() else None
+    if a.pack:
+        print('audio pack: %s (files in the media folder win)' % a.pack)
     if not a.vertical and Kit(a.kit).vertical(a.edit):
         a.vertical = True
         print('%s is a 9:16 cut: building vertical' % a.edit)

@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """storyboard.py: one phone page per gate (S5 frames, S7 clips) from the kit's shots.csv files.
-id: HT1-TOOL-SB · version: 1.1 · date: 2026-12-05 · status: READY
+id: HT1-TOOL-SB · version: 1.2 · date: 2026-12-06 · status: READY
 
   python storyboard.py --seq SEQ_HALL                     -> <media>/pages/SEQ_HALL.html (frames, lines, status)
   python storyboard.py --seq all --embed                  -> one self-contained page (thumbnails inlined) to publish
   python storyboard.py --assets char --embed              -> portrait/sheet approval page (S3); also sheet, place, object, all
   python storyboard.py --cut TEASER --embed               -> the cut in edit order: time, frame, line, card, music (S5-S6 gate)
+  python storyboard.py --vids TEASER --embed              -> v1.2: clips by hand on Vids: per shot the frame to upload, the account,
+                                                             the motion prompt with a Copy button and the name to save the clip as
 Status comes from <media>/status.csv (shot,status,note; status = TODO / FRAME OK / CLIP OK / REDO / LOCKED) and the
 latest qc_log.csv row per shot. The owner answers with shot ids ("TT-HALL-06 redo: eyes"). Needs ffmpeg for --embed.
 """
@@ -139,6 +141,63 @@ def cut_page(a, kit, media):
     print('wrote %s (%d rows, %d of %d frames, %.0f KB)' % (out, len(plan), made, n, out.stat().st_size / 1024))
 
 
+VIDS_FIRST = ['TT-HALL-06', 'TT-HALL-08', 'TT-FLD-05', 'TT-FLD-07', 'TT-FLD-08', 'TT-WAR-14', 'TT-HALL-05', 'TT-HALL-07', 'TT-FLD-01',
+              'TT-FLD-11', 'TT-NGT-03']   # the most screen time and the hero beats first (B67)
+
+
+def vids_page(a, kit, media):
+    """One card per shot of the cut: what a person needs to make its clip on Vids by hand, most valuable shots first."""
+    plan = read_csv(kit / ('EDIT_%s' % a.vids) / 'edit_plan.csv')
+    shots = {}
+    for p in kit.glob('SEQ_*/shots.csv'):
+        shots.update({r['shot']: r for r in read_csv(p)})
+    order = []
+    for r in plan:
+        if r['kind'] == 'shot' and r['src'] not in order:
+            order.append(r['src'])
+    order = [x for x in VIDS_FIRST if x in order] + [x for x in order if x not in VIDS_FIRST]
+    cards, done = [], 0
+    for k, sid in enumerate(order, 1):
+        s = shots.get(sid, {})
+        fr = None
+        for stem in (s.get('frame_id'), sid):
+            for ext in ('.png', '.jpg', '.jpeg', '.webp'):
+                p = media / 'frames' / ('%s%s' % (stem, ext))
+                if stem and p.exists():
+                    fr = p; break
+            if fr:
+                break
+        clip = any((media / 'clips' / (sid + e)).exists() for e in ('.mp4', '.mov'))
+        done += clip
+        acct = 'W3' if '-WAR-' in sid else ('W1' if '-HALL-' in sid else 'W2')
+        img = thumb(fr, a.embed)
+        pic = '<img src="%s" loading="lazy">' % img if img else '<div class="nf">frame not made yet</div>'
+        cards.append('<section><div class="img">%s</div><div class="b"><div class="h"><b>%d. %s</b> <span class="st" style="background:%s">%s</span></div>'
+                     '<p class="m">account %s · 1080p · Omni 1.2 · %s s · upload <code>media\\frames\\%s</code></p>'
+                     '<textarea id="t%d" readonly>%s</textarea><button onclick="cp(%d,this)">Copy prompt</button>'
+                     '<p class="m">save the picked take as <code>media\\clips\\%s.mp4</code> (the others as %s_t2.mp4 …)</p></div></section>' % (
+                         pic, k, html.escape(sid), '#2e7d32' if clip else '#616161', 'clip saved' if clip else 'to make', acct, html.escape(s.get('sec', '')),
+                         html.escape(fr.name if fr else (s.get('frame_id') or sid) + '.png'), k, html.escape(s.get('motion_prompt', '')), k, html.escape(sid), html.escape(sid)))
+    title = 'Vids by hand %s' % a.vids
+    page = ('<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>%s</title>'
+            '<style>body{margin:0;background:#111;color:#eee;font:15px/1.45 "Noto Sans","Nirmala UI",sans-serif}h1{font-size:18px;padding:12px 16px 4px;margin:0}'
+            '.sub{padding:0 16px;color:#9a9a9a;font-size:13px}section{margin:10px 12px 18px;background:#1c1c1c;border-radius:10px;overflow:hidden}'
+            '.img img{width:100%%;display:block}.nf{padding:40px 12px;text-align:center;color:#888;background:#222}.b{padding:10px 12px}'
+            '.h{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.st{padding:1px 8px;border-radius:9px;font-size:12px;color:#fff}'
+            '.m{color:#9a9a9a;font-size:12.5px;margin:6px 0}code{color:#f3d28a}textarea{width:100%%;box-sizing:border-box;height:150px;background:#0d0d0d;'
+            'color:#ddd;border:1px solid #333;border-radius:6px;font:13px/1.4 monospace;padding:8px}button{margin-top:6px;padding:8px 14px;border:0;'
+            'border-radius:6px;background:#f3d28a;color:#111;font-weight:600}</style>'
+            '<script>function cp(k,b){var t=document.getElementById("t"+k);(navigator.clipboard?navigator.clipboard.writeText(t.value):Promise.reject())'
+            '.then(function(){b.textContent="Copied"},function(){t.select();document.execCommand("copy");b.textContent="Copied"})}</script></head>'
+            '<body><h1>%s</h1><p class="sub">%d shots, %d clips saved. Per shot: the frame as the start image, the prompt exactly, one take first. '
+            'Then <code>python tools\\build_edit.py %s --mode draft --finish film</code> shows the whole cut with every clip made so far.</p>%s</body></html>') % (
+        html.escape(title), html.escape(title), len(order), done, html.escape(a.vids), ''.join(cards))
+    out = Path(a.out) if a.out else media / 'pages' / ('VIDS_%s.html' % a.vids)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(page, encoding='utf-8')
+    print('wrote %s (%d shots, %d clips saved, %.0f KB)' % (out, len(order), done, out.stat().st_size / 1024))
+
+
 def main():
     here = Path(__file__).resolve().parent
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -149,12 +208,15 @@ def main():
     ap.add_argument('--out', default=None)
     ap.add_argument('--assets', default=None, help='asset approval page: char, sheet, place, object, weapon, vehicle, animal, crowd or all')
     ap.add_argument('--cut', default=None, choices=['TEASER', 'TRAILER'], help='the cut in edit order (storyboard gate)')
+    ap.add_argument('--vids', default=None, choices=['TEASER', 'TRAILER'], help='clips by hand on Vids: frame, account, prompt with Copy, save-as name')
     a = ap.parse_args()
     kit = Path(a.kit); media = Path(a.media or kit.resolve().parent / 'media')
     if a.assets:
         return assets_page(a, kit, media)
     if a.cut:
         return cut_page(a, kit, media)
+    if a.vids:
+        return vids_page(a, kit, media)
     seqs = sorted(kit.glob('SEQ_*')) if a.seq == 'all' else [kit / a.seq]
     lines = {r['id']: r for r in read_csv(kit / 'lines.csv')}
     status = {r['shot']: r for r in read_csv(media / 'status.csv')} if (media / 'status.csv').exists() else {}

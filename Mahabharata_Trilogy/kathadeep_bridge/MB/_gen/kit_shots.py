@@ -114,14 +114,14 @@ shot('TT-HALL-05', 'SQ_HALL', 'S1 the throw', 'ON', 'SHK_B;OBJ_DICE;OBJ_DICE_BOA
      'CE 2.58.43 gives his mood (flushed with victory, drunk with pride); the smile and the low laugh show it and are our reading (B38).', hero=True)
 shot('TT-HALL-06', 'SQ_HALL', 'S3 the question', 'ON', 'DRP_C;LOC_ANTAHPURA',
      "Medium close-up, 85 mm lens, of the queen [DRP_C] standing in her chamber [LOC_ANTAHPURA] in one plain unbleached cotton "
-     "garment draped fully over both shoulders, her knee-length black curling hair loose and wild, red-rimmed fierce eyes, "
+     "garment draped fully over both shoulders, her knee-length blue-black hair bound in one long, thick, neatly plaited braid that falls forward over her right shoulder down to her knees, tied at the end with a plain cotton thread, every strand of her hair gathered into the braid, red-rimmed fierce eyes, "
      "facing screen-left toward a messenger who is only a soft out-of-focus shoulder at the left edge of frame; behind her carved "
      "sandalwood pillars and a tall carved lattice window throwing patterned late-afternoon light across her face, fine dust "
      "glowing in the light",
      dialogue('The queen', 'to the messenger', 'a low, steady, intense voice of a woman of about thirty-five, controlled fury', L('L04'),
               'She raises her chin on the last three words', 'Very slow push-in', 'a faint wind through the lattice', she=True),
      12, 3, 'Vids W1', 'HALL_AMBER', 'Her chamber, late afternoon, lattice light from screen-right; she faces screen-left (toward the hall side)',
-     'Draupadi face as her LOCKED portrait (warm golden-brown, very large lotus eyes, blue-black hair); garment covers both shoulders; 15 words exact; dignity', speaker='DRP_C', line='L04',
+     'Draupadi face as her LOCKED portrait (warm golden-brown, very large lotus eyes, blue-black hair); hair in one long braid over the right shoulder, no loose hair (B65); garment covers both shoulders; 15 words exact; dignity', speaker='DRP_C', line='L04',
      amb='AMB_CHAMBER', risk='med: 15 words; if drift, split at the dash and retake the second half (Day-0 V2 uses this shot)',
      notes='HERO of the teaser. CE 2.60.7: she sends the question to the hall through the messenger.', hero=True)
 shot('TT-HALL-07', 'SQ_HALL', 'S4 no answer', 'ON', 'BHS_C;LOC_DYUTA_SABHA',
@@ -151,11 +151,11 @@ shot('TT-HALL-09', 'SQ_HALL', 'S3 the question', 'AC', 'DUR_C;KRN_C;SHK_B;LOC_DY
      amb='AMB_HALL', fx='WALLA_LAUGH@0.4', notes='CE 2.60.38: Karna laughs aloud and applauds, Shakuni approves. Duryodhana\'s smile: the CE gives it a little later (2.62.23, 2.63.10, 2.63.12).')
 shot('TT-HALL-10', 'SQ_HALL', 'S3 the question', 'AC', 'DRP_C;X_KINGS;LOC_DYUTA_SABHA',
      "Wide shot, 24 mm lens, of the queen [DRP_C] standing alone in the sunken centre of " + HALL_PLACE + ", a small upright "
-     "figure in one plain cotton garment draped over both shoulders, her knee-length black hair loose and wild, surrounded by "
+     "figure in one plain cotton garment draped over both shoulders, her knee-length blue-black hair still bound in its long thick braid falling forward over her right shoulder to her knees, a few strands torn loose around her face where she was seized, surrounded by "
      "golden pillars and by kings [X_KINGS] " + KINGS_DRESS + ", each on his own golden seat along the raised galleries; " + HALL_LIGHT + ", one sunbeam falling across her",
      motion(6, "the queen stands perfectly still and upright while the seated kings around the hall shift and lean forward", "she turns her head slowly toward screen-left and her eyes burn toward the seated brothers", "Slow crane up and back", "rustling silk and a low wind in a vast stone hall"),
-     6, 3, 'Vids W1', 'HALL_AMBER', HALL_CONT + '; Draupadi centre, looks left at the Pandavas', 'garment covers both shoulders; she stays upright; hair loose; head turns left',
-     amb='AMB_HALL', notes='Dignity rule: never dragged, never disrobed on screen (CANON_POLICY).', hero=True)
+     6, 3, 'Vids W1', 'HALL_AMBER', HALL_CONT + '; Draupadi centre, looks left at the Pandavas', 'garment covers both shoulders; she stays upright; hair in its long braid over the right shoulder, a few strands loose at the face (B65); head turns left',
+     amb='AMB_HALL', notes='Dignity rule: never dragged, never disrobed on screen (CANON_POLICY). Hair (B65): the braid of HALL-06, a few strands torn loose (CE 2.60.22 seized by the hair, 2.60.28 hair scattered).', hero=True)
 shot('TT-HALL-11', 'SQ_HALL', 'S3 the question', 'AC', 'YUD_D;BHM_D;ARJ_D;NAK_D;SAH_D;LOC_DYUTA_SABHA',
      "Medium-wide shot, 35 mm lens, of five brothers seated in a row on the screen-left side of " + HALL_PLACE + ", all facing "
      "screen-right: the king [YUD_D] with lowered eyes, the giant [BHM_D] gripping his knees, the clean-shaven archer [ARJ_D] with a "
@@ -216,7 +216,7 @@ shot('TT-FLD-02', 'SQ_FIELD', 'S2 conches', 'AC', 'BHS_D;OBJ_CHARIOT_BHISHMA;CR_
 shot('TT-FLD-03', 'SQ_FIELD', 'S2 conches', 'AC', 'KRISHNA;ARJ_H;OBJ_CHARIOT_ARJUNA;CR_HORSE_WHITE;OBJ_CONCH_PANCAJANYA;OBJ_CONCH_DEVADATTA;LOC_KURU_PLAIN',
      "Medium-wide shot, 35 mm lens, of " + CHARIOT_A + " at the front of the left-hand army facing screen-right; the charioteer "
      "[KRISHNA] seated at the front holds the white reins in one hand and a milk-white seashell conch with a gold band "
-     "[OBJ_CONCH_PANCAJANYA] at his lips, and the archer-prince in war dress [ARJ_H] standing behind him holds a white seashell "
+     "[OBJ_CONCH_PANCAJANYA] at his lips, and the radiant archer-prince in his gold armour and sun-bright gold diadem [ARJ_H] standing behind him holds a white seashell "
      "conch with a silver band [OBJ_CONCH_DEVADATTA] at his lips; the rising sun in front of them lights both faces gold; behind "
      "them the endless host and its forests of banners fill the frame to the horizon; dust and thin mist",
      motion(8, "both men blow their conchs with their chests swelling and the four white horses toss their heads and stamp", "both lower their conchs and the orange ape banner streams out in the wind", "Slow push-in", "wind, stamping hooves and creaking wood"),
@@ -224,20 +224,20 @@ shot('TT-FLD-03', 'SQ_FIELD', 'S2 conches', 'AC', 'KRISHNA;ARJ_H;OBJ_CHARIOT_ARJ
      amb='AMB_PLAIN_DAWN', fx='SFX_CONCH_PANCAJANYA@0.5;SFX_CONCH_DEVADATTA@0.9', risk='med: horse count; the chariot must match its LOCKED plate and FLD-08/09 (B55)',
      notes='CE 6.23.14-15. Day-0 C16.', hero=True)
 shot('TT-FLD-04', 'SQ_FIELD', 'S3 the bow slips', 'AC', 'ARJ_H;OBJ_GANDIVA;OBJ_CHARIOT_ARJUNA',
-     "Extreme close-up, 100 mm lens, of the archer-prince's left hand [ARJ_H] with a bronze armguard loosening on the gold-banded "
+     "Extreme close-up, 100 mm lens, of the archer-prince's left hand [ARJ_H] with an engraved gold armguard loosening on the gold-banded "
      "grip of the very tall dark bow with small gold bosses [OBJ_GANDIVA], inside the carved wooden rail of the golden-brown "
      "chariot; dawn light from screen-right, dust in the air, the orange banner a soft blur behind",
      motion(6, "his fingers slowly open and tremble on the grip", "the bow slides from his hand in slow motion and falls onto the wooden floorboards of the chariot, bouncing once", "Slow tilt down following the bow", "the bow knocking on wooden boards and a soft wind"),
      6, 3, 'Vids W2', 'FIELD_DAWN', FLD_CONT, 'one hand, five fingers; bow has gold bosses; it falls and stays down', amb='AMB_PLAIN_DAWN',
      fx='SFX_HEARTBEAT@0.0;SFX_BOW_DROP@3.5', notes='CE 6.23.30 "gandivam sramsate hastat". Slow-motion place 2 of 4. Day-0 C15.', hero=True)
 shot('TT-FLD-05', 'SQ_FIELD', 'S3 the bow slips', 'ON', 'ARJ_H;KRISHNA;OBJ_CHARIOT_ARJUNA',
-     "Medium close-up, 50 mm lens, of the archer-prince in war dress [ARJ_H] sitting sunk on the rear seat of the golden-brown "
+     "Medium close-up, 50 mm lens, of the radiant archer-prince in his gold armour and sun-bright gold diadem [ARJ_H] sitting sunk on the rear seat of the golden-brown "
      "chariot [OBJ_CHARIOT_ARJUNA], facing screen-right toward the charioteer, whose yellow-silk shoulder [KRISHNA] is a soft "
      "out-of-focus shape at the right edge of frame; tears in his eyes, his empty hands open on his knees; the orange ape banner "
      "above, dawn light from screen-right on his face, dust in the air",
-     dialogue('The archer-prince', 'to the charioteer', 'a strong, emotional voice of a warrior-prince of about forty-eight, breaking with grief', L('L07'),
+     dialogue('The archer-prince', 'to the charioteer', 'a strong, clear, emotional voice of a young warrior-prince in his prime, breaking with grief', L('L07'),
               'He opens both empty hands on the last words', 'Gentle slow push-in', 'a soft wind'),
-     12, 3, 'Vids W2', 'FIELD_DAWN', FLD_CONT + '; Arjuna faces right to Krishna', 'Arjuna face as his LOCKED portrait (clean-shaven, thin moustache, tall gold diadem); 10 words exact; hands empty',
+     12, 3, 'Vids W2', 'FIELD_DAWN', FLD_CONT + '; Arjuna faces right to Krishna', 'Arjuna face as his new LOCKED portrait (B64: youthful and radiant, clean-shaven, thin moustache, tall gold kirita crown, gold armour); 10 words exact; hands empty',
      speaker='ARJ_H', line='L07', amb='AMB_PLAIN_DAWN')
 shot('TT-FLD-06', 'SQ_FIELD', 'S4 the answer', 'AC', 'KRISHNA;OBJ_CHARIOT_ARJUNA',
      "Medium close-up, 50 mm lens, of the charioteer [KRISHNA] seated at the front of the golden-brown chariot, his head turned "
@@ -248,9 +248,9 @@ shot('TT-FLD-06', 'SQ_FIELD', 'S4 the answer', 'AC', 'KRISHNA;OBJ_CHARIOT_ARJUNA
      6, 3, 'Vids W2', 'FIELD_DAWN', FLD_CONT + '; Krishna looks back-left at Arjuna', 'locked Krishna face; one peacock feather; two arms; calm smile',
      amb='AMB_PLAIN_DAWN', notes='Face visible from the first frame (no turn from the back).', hero=True)
 shot('TT-FLD-07', 'SQ_FIELD', 'S4 the answer', 'AC', 'ARJ_H;OBJ_CHARIOT_ARJUNA',
-     "Close-up, 85 mm lens, of the archer-prince in war dress [ARJ_H] standing in his chariot [OBJ_CHARIOT_ARJUNA], facing screen-right, his face washed "
+     "Close-up, 85 mm lens, of the radiant archer-prince in his gold armour [ARJ_H] standing in his chariot [OBJ_CHARIOT_ARJUNA], facing screen-right, his face washed "
      "by an intense white-gold light coming from screen-right, tears on his cheeks, eyes wide with awe, his black hair blowing "
-     "back under the tall gold diadem in a strong wind; behind him the dawn sky over the plain",
+     "back from under the tall sun-bright gold diadem, which flares in the light, in a strong wind; behind him the dawn sky over the plain",
      motion(8, "the white-gold light on his face grows brighter and the wind strengthens as his eyes widen", "his lips part in awe and he slowly raises his right hand to shield his eyes", "Slow push-in", "a rising roaring wind"),
      8, 3, 'Vids W2', 'FIELD_VISION', FLD_CONT + '; light from screen-right', 'Arjuna face; light comes from the right; tears; hand rises',
      amb='-', fx='SFX_RISER_LIGHT@0.0', notes='Only Arjuna sees the vision (CE 6.33): no other figure reacts.', hero=True)
@@ -262,7 +262,7 @@ shot('TT-FLD-08', 'SQ_FIELD', 'S4 the answer', 'AC', 'OBJ_CHARIOT_ARJUNA',
      8, 3, 'Vids W2', 'FIELD_VISION', FLD_CONT, 'light only; ape banner; no figure in the sky; no stars', amb='-',
      fx='SFX_SUB_SWELL@2.0', risk='med: model may invent a deity figure; fallback: crop to the banner and light', notes='CE 6.33.12 (a thousand suns). Day-0 C14.', hero=True)
 shot('TT-FLD-09', 'SQ_FIELD', 'S5 he rises', 'AC', 'ARJ_H;KRISHNA;OBJ_GANDIVA;OBJ_CHARIOT_ARJUNA',
-     "Medium shot, 35 mm lens, of the archer-prince in war dress [ARJ_H] standing tall in the golden-brown chariot "
+     "Medium shot, 35 mm lens, of the radiant archer-prince in his gold armour and sun-bright gold diadem [ARJ_H] standing tall in the golden-brown chariot "
      "[OBJ_CHARIOT_ARJUNA], facing screen-right, lifting the very tall dark bow with small gold bosses [OBJ_GANDIVA] in his left "
      "hand, his right hand at the quiver on his back, his face resolute; in front of him the charioteer [KRISHNA] gathers the "
      "white reins; dawn light from screen-right, the endless host and its forests of banners behind to the horizon",
@@ -281,7 +281,7 @@ shot('TT-FLD-10', 'SQ_FIELD', 'S2 conches', 'AC', 'BHS_D;OBJ_CONCH_BHISHMA;LOC_K
 shot('TT-FLD-11', 'SQ_FIELD', 'S5 he rises', 'AC', 'ARJ_H;OBJ_GANDIVA;LOC_KURU_PLAIN',
      "Extreme close-up, 100 mm lens, of the archer-prince's right hand [ARJ_H] with a leather finger guard drawing the taut string "
      "of the very tall dark bow with small gold bosses [OBJ_GANDIVA] back to his cheek, facing screen-right, his eye sharp in focus "
-     "beside the string, the grey feathers of one long arrow between his fingers, a bronze armguard on the bow arm; dawn light from "
+     "beside the string, the grey feathers of one long arrow between his fingers, an engraved gold armguard on the bow arm; dawn light from "
      "screen-right, the plain and the banners a soft blur behind",
      motion(6, "the string comes back the last inch in slow motion, the bow creaking and the feathers trembling against his cheek", "his fingers open, the string snaps forward and shivers in slow motion as the arrow leaves the frame to screen-right", "Static shot: the camera holds perfectly still; only the string, the arrow and his eye move", "a creaking bowstring, a sharp twang and a whoosh"),
      6, 3, 'Vids W2', 'FIELD_DAWN', FLD_CONT + '; Arjuna aims screen-right', 'one bowstring; one arrow; one hand, five fingers; gold bosses on the bow; slow motion',

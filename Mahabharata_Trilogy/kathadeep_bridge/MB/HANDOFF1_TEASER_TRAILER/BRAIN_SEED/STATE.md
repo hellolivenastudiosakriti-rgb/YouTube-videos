@@ -1,34 +1,34 @@
 # BRAIN · STATE
-id: HT1-BRAIN-STATE · version: 2.4 · date: 2026-12-06 · status: READY
+id: HT1-BRAIN-STATE · version: 2.5 · date: 2026-12-06 · status: READY
 
 Overwritten (never appended) at the end of each session: by the DIRECTOR until production-office is installed (Phase 4). At most 3 KB.
 
-**Stage:** the teaser now (`TEASER_NOW.md` 1.8). On top of the storyboard notes (B53-B58) the owner ordered the Grand Look (B59-B63, `CINEMA_CRAFT/GRAND_LOOK.md`): hosts to the horizon, the day's formation, chariots for two, Bhīṣma's silver chariot with its charioteer, CE-sized halls, the effects ladder. One run to the animatic.
-**Next gate:** the animatic with temp voices (owner).
+**Stage:** the teaser preview (`TEASER_PREVIEW.md`, B64-B67). The owner saw the storyboard: Arjuna has no aura (new ARJ_D, ARJ_H; seven frames edited in place) and Draupadī's hair must be braided in the hall (HALL-06, HALL-10). The owner's message is the OK for Vids without the animatic STOP. The Brain made all the teaser's sound (`<MB>\PACK`).
+**Next gate:** the complete teaser built from frames, then from clips, shown to the owner.
 
 ## Done
-- Kit: teaser 90.0 s, trailer 2:49.3, 8 cut-downs, 3 reels; 75 shots, 34 lines, 87 assets. Grand Look in every frame and place prompt.
-- Voices LOCKED by name, all seven teaser characters (B40, B44).
-- Verdicts: D6 (new Arjuna, Draupadī, Arjuna's chariot) and D7 (B04-B08, B13-B15: Bhīṣma's chariot, hosts, plain, dice hall, two chambers).
-- Frames: all 25 teaser frames are made again except FLD-08; HALL-07 keeps its pose and face from the owner's take.
-- Tools: build_edit 1.4, check_kit 1.2, el_capped 1.4, review_pack 1.3.
+- Kit: teaser 90.0 s (95 s with the release card), trailer 2:49.3, 8 cut-downs, 3 reels; 75 shots, 34 lines, 87 assets.
+- Frames: all 25 teaser frames in the Grand Look; the storyboard shown to the owner.
+- Sound (B66): L08-L11 picked by STT, L01-L07 temp TTS, the walla, 15 sounds, 5 beds, TZ-M1 to TZ-M4 cut to the picture, the ember plate. Test build here: 95.00 s, -14.01 LUFS.
+- Tools: build_edit 1.5, el_capped 1.5, storyboard 1.2, make_plate 1.1, check_kit 1.2, review_pack 1.3.
 
 ## Budget
 | Pot | Plan | Left |
 |---|---|---|
-| Vids W1-W4 (500 s each) | teaser: Day-0 34 s + at most 542 s of clips | 2,000 s |
-| Flow credits | teaser: about 234 (Day-0, GFX); frames free | about 4,000 a month [V plan terms] |
-| ElevenLabs | teaser about 530 temp + 1,170 OFF takes + STT + STS | about 195,300 characters, resets 29 Dec [V 5 Dec] |
+| Vids W1-W4 (500 s each) | teaser clips, one take each | 2,000 s less what the laptop used [E] |
+| Flow credits | frames free | about 4,000 a month [V plan terms] |
+| ElevenLabs | STS of the ON lines later | 188,680 characters, resets 29 Dec [V 6 Dec] |
+| The laptop's week | about 5% left, resets in about 4 days | [owner, 6 Dec] |
 
 ## Blocked or waiting on the owner
-- VPS price; repo to private; Flow Music terms; Telugu and Tamil check; e-book permission. Wan only by the owner (B45). A ✦ mark in the final cut: the owner decides (B46). The owner may change Arjuna's pick from pack B01 (B54).
+- How the pack zip reaches the laptop (the Drive upload failed: too big for one call). VPS price; repo to private; Telugu and Tamil check; e-book permission. Wan only by the owner (B45). The owner may change Arjuna's pick from pack B01. L09 by ear (लोकों).
 
 ## Next five actions
-1. `git restore .`, `git pull --ff-only`, `check_kit.py` READY; append B53-B63 to `BRAIN\DECISIONS.md`.
-2. §1a (photo 11, FLD-08 and FLD-09 into `frames\keep\`, the seven D6 files) and §1b (the eight D7 files).
-3. `next --tier TEASER`: self-pick the new plates and faces; pack B01 to the owner (no wait).
-4. §3b: copy F-TT-HALL-07 into `frames\keep\`, then every teaser frame again except FLD-08; storyboard; temp voices if missing; `build_edit.py TEASER --mode animatic`: STOP for the owner.
-5. After the OK: Day-0 teaser tests, then clips on Vids (`TEASER_AFTER_OK.md` §5-6).
+1. `git restore .`, `git pull --ff-only`, check_kit READY; append B64-B67; the pack into `<MB>\PACK`.
+2. D8_B01, D8_B09: the two Arjuna portraits; pack B01 to the owner as a glance.
+3. The nine in-place frame edits (`TEASER_PREVIEW.md` §2).
+4. `build_edit.py TEASER --mode draft --finish film` from frames: the path to the owner.
+5. Vids clips in the preview's order, a rebuild after every 6; before the week ends the Plan B page (`storyboard.py --vids TEASER --embed`).
 
 ## Today's files
-- `CINEMA_CRAFT/GRAND_LOOK.md` 1.0, `TEASER_NOW.md` 1.8, `PHASE1_VERDICTS/D7_*.txt`, `LOOK_BIBLE.md` 1.4, `_gen` (assets, shots, craft)
+- `TEASER_PREVIEW.md` 1.0, `TEASER_NOW.md` 1.9, `TEASER_AFTER_OK.md` 1.1, `CINEMA_CRAFT/GRAND_LOOK.md` 1.1, `PHASE1_VERDICTS/D8_*.txt`, `MB/PACK/` (README, PACK.csv), tools (build_edit, el_capped, storyboard, make_plate), `_gen` (assets, shots, craft, edit)

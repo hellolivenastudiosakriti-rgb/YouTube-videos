@@ -149,7 +149,7 @@ DNA = {
           '24 mm wides, 35 mm groups, 50 mm singles, 85 mm close-ups, 100 mm macro inserts',
           'formal and heavy: static frames for power, slow dolly moves, push-ins only on decisions, one Dutch angle (the laughter)',
           'Draupadi Rembrandt; Bhishma top light; Shakuni short light; the Pandavas in falling light',
-          'two dice; vine-carved board; Pandavas seated screen-left facing right, Kauravas screen-right facing left; sun direction; the elders each on his own lion-throne on the dais at screen-right (Bhishma nearest the centre, then Drona, then Vidura), the kings on their own golden seats, nobody on steps (B57); Draupadi in one garment with loose hair after she enters; every ornament',
+          'two dice; vine-carved board; Pandavas seated screen-left facing right, Kauravas screen-right facing left; sun direction; the elders each on his own lion-throne on the dais at screen-right (Bhishma nearest the centre, then Drona, then Vidura), the kings on their own golden seats, nobody on steps (B57); Draupadi in one garment, her knee-length hair in one long braid over the right shoulder, a few strands torn loose once she is in the hall (B65); every ornament',
           'LT_CHIARO LT_LOW_KEY LT_VOLUMETRIC LT_PRACTICAL LT_GOLDEN', 'HALL_AMBER', 'TT-HALL-12'),
  'ANTAHPURA': ("Women's quarters of the palace [LOC_ANTAHPURA]", 'late afternoon, the same hour as the dice hall',
                'low sun through a carved stone jali lattice from screen-right', 'warm bounce from lime-plastered walls', 'none',
@@ -249,12 +249,12 @@ DESIGN = {
  'TT-HALL-12': (None, None, 'LT_WINDOW', 'Perfectly centred symmetrical composition.', '', 'Scene master: set, light and positions for every HALL frame.'),
  'TT-FLD-01': (None, None, 'LT_BLUE', '', '', 'Scene master for the field.'),
  'TT-FLD-02': (None, None, 'LT_RIM', '', 'The low sun rising behind him rims his white hair, beard and the conch with gold; his face stays in soft shadow.', 'Backlit grandsire: the Kaurava side has the sun behind it.'),
- 'TT-FLD-03': ('Slow push-in', 'A slow short arc of about thirty degrees around the front of the chariot from left to right', 'LT_GOLDEN', '', 'The rising sun ahead of them lights their faces warm gold: they face the dawn.', 'Heroic arc; front light because the Pandavas face the sunrise.'),
- 'TT-FLD-05': ('Gentle slow push-in', 'Handheld camera with a subtle, natural breathing sway, as if the operator holds his breath with him', '', '', '', 'His world shakes: the only handheld in the teaser.'),
+ 'TT-FLD-03': ('Slow push-in', 'A slow short arc of about thirty degrees around the front of the chariot from left to right', 'LT_GOLDEN', '', 'The rising sun ahead of them lights their faces warm gold: they face the dawn. The sun catches the archer\'s tall gold diadem so that it blazes like a small sun (B64).', 'Heroic arc; front light because the Pandavas face the sunrise.'),
+ 'TT-FLD-05': ('Gentle slow push-in', 'Handheld camera with a subtle, natural breathing sway, as if the operator holds his breath with him', '', '', 'The dawn light from screen-right lights his wet eyes and makes his gold diadem glint even in his grief (B64).', 'His world shakes: the only handheld in the teaser.'),
  'TT-FLD-06': ('Very slow push-in', 'Static shot: the camera holds perfectly still; he is the calm centre of the frame', 'LT_BUTTERFLY', '', 'Soft frontal butterfly light from the dawn sky, calm and even on his face.', 'Krishna is never moved by the camera.'),
  'TT-FLD-07': (None, None, 'LT_DIVINE', '', '', 'Awe: push-in kept.'),
  'TT-FLD-08': (None, None, 'LT_DIVINE LT_SIL', '', '', 'The thousand suns: tilt up into light without any figure.'),
- 'TT-FLD-09': ('Slow push-in', 'The camera rises slowly straight up on a pedestal from his chest to just above his eye line as he draws', 'LT_GOLDEN', '', 'The low sun ahead of him lights his face and the arrowhead.', '"He rises": the camera rises with him.'),
+ 'TT-FLD-09': ('Slow push-in', 'The camera rises slowly straight up on a pedestal from his chest to just above his eye line as he draws', 'LT_GOLDEN', '', 'The low sun ahead of him lights his face, the arrowhead and his tall gold diadem, which blazes like a small sun; a warm gold rim light outlines his hair and shoulders (B64).', '"He rises": the camera rises with him.'),
  'TT-NGT-01': ('Gentle slow push-in', 'The camera creeps in almost imperceptibly on a dolly', 'LT_SPLIT', '', 'Split light: the lamp lights only the side of his face toward it; the other half falls into darkness.', 'ALT line shot.'),
  'TT-NGT-02': ('Slow push-in', 'Static shot: the camera holds perfectly still; only the flame and the shadows move', '', 'Composition: frame within a frame, the two men seen between two dark carved sal-wood pillars in the soft foreground.', '', 'Scene master: confinement.'),
  'TT-NGT-03': ('Very slow push-in', 'Static shot: the camera holds perfectly still; only the lamplight flickers across the eye', 'LT_SPLIT', '', 'Split light: lamp on one side only, the other side of his face in darkness.', 'The tear needs stillness.'),
@@ -361,6 +361,30 @@ KEEP_OWN = {'TT-HALL-07': ("The first attached image is the owner's chosen earli
                            "the other attached frames and the hall plate.")}
 # B50: a character whose sheet cannot be used: its LOCKED full-length (<id>:full_length) takes the sheet's place in every stack
 NO_SHEET = {'SAH_D': 'three sheet rounds came out mirrored (B48, B50)'}
+# B64 (6 Dec, night): sheets that still show an old look. They are left out of every frame and motion stack until they are
+# made again from the new portraits (with the trailer); the new portrait alone carries the face.
+SHEET_STALE = {'ARJ_D': 'the new portrait of B64; the sheet shows the old Arjuna', 'ARJ_H': 'the new portrait of B64; the sheet shows the old Arjuna'}
+# B64-B65: frames changed in place. The current frame is attached first and kept; only the named person changes, from the
+# attached reference (none for a hair change). Cheaper and safer than a full remake: framing, light and everyone else stay.
+_ARJ_EDIT = ("The first attached image is the current frame of this very shot: keep its framing, camera angle, set, light, colours "
+             "and every other person, horse and object exactly as in it, and keep the archer-prince's pose and gesture; change "
+             "only the archer-prince himself, so that his face, hair, crown, armour and ornaments match his attached new reference "
+             "portrait exactly: youthful, radiant and noble, never a grim soldier.")
+_ARJ_EDIT_HALL = ("The first attached image is the current frame of this very shot: keep its framing, set, light, colours and the "
+                  "other four brothers exactly as in it; change only the clean-shaven archer with the thin moustache, the third "
+                  "brother in the row, so that his face, hair, crown and ornaments match his attached new reference portrait "
+                  "exactly: youthful, radiant and noble, his jaw set.")
+EDIT_OWN = {
+    'TT-FLD-03': (_ARJ_EDIT, ['ARJ_H']), 'TT-FLD-05': (_ARJ_EDIT, ['ARJ_H']), 'TT-FLD-07': (_ARJ_EDIT, ['ARJ_H']),
+    'TT-FLD-09': (_ARJ_EDIT, ['ARJ_H']), 'TT-FLD-11': (_ARJ_EDIT, ['ARJ_H']), 'TT-FLD-04': (_ARJ_EDIT, ['ARJ_H']),
+    'TT-HALL-11': (_ARJ_EDIT_HALL, ['ARJ_D']),
+    'TT-HALL-06': ("The first attached image is the current frame of this very shot: keep everything in it exactly, the framing, "
+                   "light, chamber, her face, expression, garment and pose; change only her hair, binding all of it into one long, "
+                   "thick, neatly plaited braid that falls forward over her right shoulder down to her knees.", []),
+    'TT-HALL-10': ("The first attached image is the current frame of this very shot: keep everything in it exactly, the framing, "
+                   "light, hall, kings, her garment and pose; change only her hair into one long thick braid falling forward over "
+                   "her right shoulder to her knees, with a few strands torn loose around her face.", []),
+}
 
 
 def _cam_id(text):
@@ -448,10 +472,13 @@ def apply_craft(S, A, photo, frame_tail, look, edits):
             master = dn[13]
             if s['shot'] in KEEP_OWN:
                 add = (KEEP_OWN[s['shot']] + ' ' + add).strip()
+
             if s['shot'] != master and s['shot'] not in NO_ANCHOR:
                 add = (add + ' ' + CONT_SENTENCE).strip()
             if add:
                 s['frame_prompt'] = s['frame_prompt'].replace(frame_tail, add + ' ' + frame_tail)
+            if s['shot'] in EDIT_OWN:   # the edit instruction leads; the shot as it must look follows
+                s['frame_prompt'] = EDIT_OWN[s['shot']][0] + ' The shot as it must look: ' + s['frame_prompt']
     # 3. make order, anchors, chains, reference stacks
     def key(s):
         dn = DNA[s['dna']]
@@ -485,8 +512,10 @@ def apply_craft(S, A, photo, frame_tail, look, edits):
         chars_in = [r for r in refs if r in chars]
         locs = [l for l in re.findall(r'\[(LOC_[A-Z_]+)\]', DNA[s['dna']][0]) if l not in refs]
         own = ['F-' + s['shot']] if s['shot'] in KEEP_OWN else []
-        stack = (own + anchors + ['SHEET_' + c for c in chars_in if c in sheets and c not in NO_SHEET] + chars_in
+        stack = (own + anchors + ['SHEET_' + c for c in chars_in if c in sheets and c not in NO_SHEET and c not in SHEET_STALE] + chars_in
                  + [c + ':full_length' for c in chars_in if c in NO_SHEET] + [r for r in refs if r not in chars] + locs)
+        if s['shot'] in EDIT_OWN:   # B64-B65: the frame itself, then only the new reference of the person who changes
+            stack = ['F-' + s['shot']] + EDIT_OWN[s['shot']][1]
         s['make_order'] = '%s %d/%d' % (s['dna'], i + 1, len(lst))
         s['anchor'] = ';'.join(anchors) or '-'
         s['ref_stack_frame'] = ';'.join(list(dict.fromkeys(stack))[:14])
@@ -501,7 +530,7 @@ def apply_craft(S, A, photo, frame_tail, look, edits):
         else:
             s['chain'] = 'J0 new scene in the cut' if pos.get(s['shot']) is not None else 'J1 ALT (same scene anchors)'
         mot = ['START=F-' + s['shot']]
-        refs_m = ['SHEET_' + c for c in chars_in if c in sheets and c not in NO_SHEET][:2] + chars_in[:2]
+        refs_m = ['SHEET_' + c for c in chars_in if c in sheets and c not in NO_SHEET and c not in SHEET_STALE][:2] + chars_in[:2]
         if refs_m:
             mot.append('REF=' + ','.join(dict.fromkeys(refs_m)))
         if s['shot'] in CHAIN_C2:

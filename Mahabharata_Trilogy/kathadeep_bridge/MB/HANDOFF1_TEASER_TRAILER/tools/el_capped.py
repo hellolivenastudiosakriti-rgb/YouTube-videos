@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """el_capped.py: the only way agents call ElevenLabs (owner decision U7): a per-task cap, an account reserve and a ledger.
-id: HT1-TOOL-EL · version: 1.4 · date: 2026-12-06 · status: READY
+id: HT1-TOOL-EL · version: 1.5 · date: 2026-12-06 · status: READY
 
 The key is read from ELEVENLABS_API_KEY, or from the file named by ELEVENLABS_KEY_FILE (or --key-file). It is never printed,
 logged or written anywhere. A voice is found by its NAME: the speaker's row in the local cast file (voice_ids.local.csv, never
@@ -11,6 +11,10 @@ text (v3 direction tags, the way the owner heard it in the audition), with only 
 v1.3: stt on a line take (L10_t2.mp3, voice_temp/L10.mp3) prints its speech length, first word to last word, against the
 line's slot (est_s in lines.csv). LONGER: make another take; if three takes are longer, STOP and send the lengths to the Brain.
 v1.4: a key file saved with a byte-order mark (Notepad) works too; HTTP 401 says to STOP and tell the owner, never to open the file.
+v1.5 (B66): music <cue> composes a cue of EDIT_*/music.csv with Eleven Music (instrumental, the cue's length plus a 1.5 s tail);
+a WALLA line whose LOCKED row names several voices ("A; B") makes one take per voice (W01_v1.mp3, W01_v2.mp3 ...).
+plan <cue> asks Eleven Music for a composition plan (JSON, sections with lengths); music <cue> --plan <file> composes from a
+plan whose section lengths the Brain set to the picture (music cut to the edit, B66).
 
   python el_capped.py quota
   python el_capped.py tts L09 --task S8-L09 --cap 600 --takes 3        -> <media>/voice/takes/L09_t1.mp3 ...
@@ -19,6 +23,9 @@ v1.4: a key file saved with a byte-order mark (Notepad) works too; HTTP 401 says
   python el_capped.py stt <media>/voice/TT-HALL-06.wav --task QC-HALL06 -> <media>/stt/TT-HALL-06.json (word timings)
   python el_capped.py sfx SFX_DICE --task S9-SFX --cap 400 --takes 2    -> <media>/sfx/takes/SFX_DICE_t1.mp3 ...
   python el_capped.py isolate <file> --task S8-ISO --cap 500            -> <file>_iso.wav (echo or noise in a take)
+  python el_capped.py music TZ-M3 --task S9-MUS --cap 9000 --takes 2    -> <media>/music/takes/TZ-M3_t1.mp3 ...
+  python el_capped.py plan TZ-M3 --task S9-MUS                          -> <media>/music/plans/TZ-M3_plan.json
+  python el_capped.py music TZ-M3 --plan TZ-M3_sync.json --task S9-MUS  -> <media>/music/takes/TZ-M3_p1.mp3 (sections timed)
 Exit codes: 0 ok, 3 refused by the cap or the reserve (nothing was sent), 2 API or input error.
 """
 import argparse, csv, datetime, hashlib, io, json, os, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
@@ -26,7 +33,7 @@ from pathlib import Path
 
 API = 'https://api.elevenlabs.io'
 LEDGER_COLS = ['utc', 'task', 'cmd', 'asset', 'model', 'voice_name', 'est', 'cost', 'out', 'sha256', 'request_id', 'status']
-PER_SEC = {'sts': 17.0, 'isolate': 17.0, 'sfx': 20.0, 'stt': 0.0}   # conservative credit estimates per audio second [E]
+PER_SEC = {'sts': 17.0, 'isolate': 17.0, 'sfx': 40.0, 'stt': 0.0, 'music': 60.0}   # credit estimates per audio second [E]; the ledger keeps the real cost
 
 
 def read_csv(path):
@@ -144,6 +151,22 @@ class EL:
         return hashlib.sha256(data).hexdigest()[:16]
 
     # ---------- cast
+    def voices(self, speaker):
+        """v1.5: a LOCKED row may list several names separated by ';' (a walla of designed voices): one row per name."""
+        k = next((r for r in read_csv(self.kit / 'voices.csv') if r['id'] == speaker), None)
+        names = [n.strip() for n in (k or {}).get('candidates', '').split(';') if n.strip()]
+        if not k or k['status'] != 'LOCKED' or len(names) < 2:
+            return [self.voice(speaker)]
+        out = []
+        for n in names:
+            row = dict(speaker=speaker, voice_name=n, voice_id='', model='')
+            row.update({m.group(1): m.group(2) for m in re.finditer(r'(stability|similarity|style|speed)\s+([\d.]+)', k['settings'])})
+            mm = re.search(r'model\s+(eleven_\w+)', k['settings'])
+            if mm:
+                row['model'] = mm.group(1)
+            out.append(dict(row, voice_id=self.voice_id(n)))   # memory only
+        return out
+
     def voice(self, speaker):
         cast = Path(self.a.cast or os.environ.get('EL_CAST') or (self.media / 'voice_ids.local.csv'))
         row = next((r for r in read_csv(cast) if r['speaker'] == speaker), None) if cast.exists() else None
@@ -194,19 +217,30 @@ class EL:
         temp = getattr(self.a, 'temp', False)
         if x['kind'] not in ('OFF', 'WALLA') and not temp:
             raise SystemExit('%s is an ON line: use sts on the chosen take instead (or --temp for an animatic voice).' % line_id)
-        v = self.voice(x['speaker'])
-        model = v.get('model') or 'eleven_multilingual_v2'
-        text = x['text_hi'] if x['kind'] == 'ON' else ((x.get('tts_v3') or x['tts_text']) if model == 'eleven_v3' else x['tts_text'])
-        for k in range(1, (1 if temp else self.a.takes) + 1):
+        vs = self.voices(x['speaker']) if x['kind'] == 'WALLA' else [self.voice(x['speaker'])]
+        jobs = [(v, k) for v in vs for k in range(1, (1 if (temp or len(vs) > 1) else self.a.takes) + 1)]
+        for n, (v, k) in enumerate(jobs, 1):
+            model = v.get('model') or 'eleven_multilingual_v2'
+            text = self.respell(x['text_hi']) if x['kind'] == 'ON' else ((x.get('tts_v3') or x['tts_text']) if model == 'eleven_v3' else x['tts_text'])
             before = self.guard(len(text))
             body = dict(text=text, model_id=model, voice_settings=self.settings(v))
             data, h = self.req('POST', '/v1/text-to-speech/%s?output_format=mp3_44100_192' % v['voice_id'], body)
             # --temp: one take for the animatic only; build_edit reads voice_temp\ in animatic mode and never in draft or final
-            out = self.media / 'voice_temp' / ('%s.mp3' % line_id) if temp else self.media / 'voice' / 'takes' / ('%s_t%d.mp3' % (line_id, k))
+            # a walla of several voices: one take per voice, W01_v1.mp3 ... (mixed and panned by the sound agent or make_pack.py)
+            name = ('%s_v%d.mp3' % (line_id, n)) if len(vs) > 1 else ('%s_t%d.mp3' % (line_id, k))
+            out = self.media / 'voice_temp' / ('%s.mp3' % line_id) if (temp and len(vs) == 1) else self.media / 'voice' / 'takes' / name
             sha = self.save(out, data)
             self.log(task=self.a.task, cmd='tts-temp' if temp else 'tts', asset=line_id, model=model, voice_name=v['voice_name'], est=len(text),
                      cost=self.actual(h, before), out=str(out.relative_to(self.media)), sha256=sha, request_id=h.get('request-id', ''), status='ok')
             print('ok', out.name, '| file %.2f s (stt gives the speech length)' % self.audio_seconds(out))
+
+    def respell(self, text):
+        """v1.5: a temp take of an ON line gets the respellings of lexicon.csv, as OFF lines do (जितम् was heard as चित्तम)."""
+        p = self.kit / 'lexicon.csv'
+        lex = sorted(((r['devanagari'], r['respelling']) for r in read_csv(p) if r['devanagari'] not in ('', '-')), key=lambda t: -len(t[0])) if p.exists() else []
+        for word, sp in lex:
+            text = text.replace(word, sp)
+        return text
 
     def audio_seconds(self, f):
         p = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', str(f)], stdout=subprocess.PIPE, text=True)
@@ -276,6 +310,55 @@ class EL:
                      out=str(out.relative_to(self.media)), sha256=sha, request_id=h.get('request-id', ''), status='ok')
             print('ok', out.name)
 
+    def music(self, cue):
+        """v1.5: one cue of EDIT_*/music.csv, instrumental, the cue's length plus a 1.5 s tail (the edit fades or cuts it).
+        Eleven Music, self-serve terms [E, 6 Dec]: online use such as YouTube is allowed on a paid plan; film, TV and radio are not."""
+        rows = {}
+        for p in sorted(self.kit.glob('EDIT_*/music.csv')):
+            rows.update({r['cue']: r for r in read_csv(p)})
+        x = rows.get(cue) or sys.exit('Unknown cue %s' % cue)
+        sec = min(600.0, float(x['length']) + 1.5)
+        plan = json.loads(Path(self.a.plan).read_text(encoding='utf-8')) if self.a.plan else None
+        if plan:
+            sec = sum(int(z['duration_ms']) for z in plan['sections']) / 1000.0
+        for k in range(1, self.a.takes + 1):
+            before = self.guard(sec * PER_SEC['music'])
+            body = dict(prompt=x['prompt'], music_length_ms=int(sec * 1000), model_id='music_v1', force_instrumental=True)
+            if plan:   # sections timed to the picture: the plan replaces prompt and length; each section keeps its length
+                body = dict(composition_plan=plan, model_id='music_v1', respect_sections_durations=True)
+            try:
+                data, h = self.req('POST', '/v1/music?output_format=mp3_44100_192', body, timeout=600)
+            except SystemExit as e:   # an API without an optional field: drop it and send once more (the text already says instrumental)
+                opt = [f for f in ('force_instrumental', 'respect_sections_durations') if f in body and f in str(e)]
+                if 'HTTP 4' not in str(e) or not opt:
+                    raise
+                for f in opt:
+                    body.pop(f)
+                data, h = self.req('POST', '/v1/music?output_format=mp3_44100_192', body, timeout=600)
+            out = self.media / 'music' / 'takes' / ('%s_%s%d.mp3' % (cue, 'p' if plan else 't', k))
+            sha = self.save(out, data)
+            self.log(task=self.a.task, cmd='music-plan' if plan else 'music', asset=cue, model='music_v1', est=round(sec * PER_SEC['music']), cost=self.actual(h, before),
+                     out=str(out.relative_to(self.media)), sha256=sha, request_id=h.get('request-id', ''), status='ok')
+            print('ok', out.name, '| %.2f s' % self.audio_seconds(out))
+
+    def plan(self, cue):
+        """v1.5: a composition plan for a cue (sections, styles, lengths) to edit before composing; the plan itself costs nothing [E]."""
+        rows = {}
+        for p in sorted(self.kit.glob('EDIT_*/music.csv')):
+            rows.update({r['cue']: r for r in read_csv(p)})
+        x = rows.get(cue) or sys.exit('Unknown cue %s' % cue)
+        sec = min(600.0, float(x['length']) + 1.5)
+        self.guard(0)
+        data, h = self.req('POST', '/v1/music/plan', dict(prompt=x['prompt'], music_length_ms=int(sec * 1000), model_id='music_v1'))
+        out = self.media / 'music' / 'plans' / ('%s_plan.json' % cue)
+        sha = self.save(out, data)
+        self.log(task=self.a.task, cmd='plan', asset=cue, model='music_v1', est=0, cost='', out=str(out.relative_to(self.media)),
+                 sha256=sha, request_id=h.get('request-id', ''), status='ok')
+        j = json.loads(data)
+        for z in j.get('sections', []):
+            print('%-22s %6d ms  %s' % (z.get('section_name', '?')[:22], int(z.get('duration_ms', 0)), ', '.join(z.get('positive_local_styles', []))[:90]))
+        print('ok', out.name)
+
     def isolate(self, f):
         f = Path(f)
         before = self.guard(self.audio_seconds(f) * PER_SEC['isolate'])
@@ -291,14 +374,15 @@ class EL:
 def main():
     here = Path(__file__).resolve().parent
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('cmd', choices=['quota', 'tts', 'sts', 'stt', 'sfx', 'isolate'])
-    ap.add_argument('target', nargs='?', help='line id (tts), shot id (sts), sound id (sfx) or a file (stt, isolate)')
+    ap.add_argument('cmd', choices=['quota', 'tts', 'sts', 'stt', 'sfx', 'isolate', 'music', 'plan'])
+    ap.add_argument('target', nargs='?', help='line id (tts), shot id (sts), sound id (sfx), music cue (music) or a file (stt, isolate)')
     ap.add_argument('--task', default=None, help='task id given by the DIRECTOR; the cap counts per task')
     ap.add_argument('--cap', type=int, default=1000, help='credits this task may spend in total (default 1000)')
     ap.add_argument('--reserve', type=int, default=20000, help='never let the account drop below this many characters')
     ap.add_argument('--takes', type=int, default=1)
     ap.add_argument('--temp', action='store_true', help='tts: one take into <media>/voice_temp/<line>.mp3, ON lines too (animatic only)')
     ap.add_argument('--src', default=None, help='sts: the chosen take (default <media>/clips/<shot>.mp4)')
+    ap.add_argument('--plan', default=None, help='music: a composition plan (JSON) whose sections are timed to the picture')
     ap.add_argument('--stt-model', default='scribe_v2')
     ap.add_argument('--kit', default=str(here.parent))
     ap.add_argument('--media', default=None)

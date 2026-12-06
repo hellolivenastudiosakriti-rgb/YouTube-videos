@@ -379,7 +379,7 @@ VOX = [
     ('ARJ_H', 'Arjuna', '48', 'strong, clear, emotional baritone', 'medium', 'grief to resolve', 'human', 'warriors', 'open air, light', 'Vikram - Gripping Documentary Host', 'LOCKED', 'stability 0.40, similarity 0.80, style 0.30 (as auditioned)'),
     ('DUR_D', 'Duryodhana', '48', 'proud, cold, rich baritone', 'slow, certain', 'contempt, certainty', 'human', 'royals', 'hall reverb light', 'c1 Shivank S - Dramatic Documentary', 'AUDITION', '-'),
     ('DHA_A', 'The Yaksha (Dharma)', 'ageless', 'deep, cavernous, slow', 'very slow', 'riddling calm', 'divine', 'divine', 'cave reverb, -2 semitones, slight doubling', 'search "deep cavernous male"; or Voice Design', 'AUDITION', '-'),
-    ('X_KINGS', 'Elders walla (dhig dhig)', '60-80', 'three or four old male voices', '-', 'disgust, shame', 'human', 'elders', 'pan apart, -30 LUFS', 'any three elder library voices not used by named characters', 'AUDITION', '-'),
+    ('X_KINGS', 'Elders walla (dhig dhig)', '60-80', 'two or three old male voices', '-', 'disgust, shame', 'human', 'elders', 'pan apart, -30 LUFS', 'Old Blind King A - Designed; Old Blind King C - Designed', 'LOCKED', 'model eleven_v3; stability 0.50, similarity 0.80 (B66: the two Voice Design takes not picked for Dhritarashtra, no real person; one take each, panned apart)'),
 ]
 
 # ---------------- LEXICON (respelling that makes TTS / STT behave) ----------------
@@ -387,6 +387,7 @@ LEX = [
     ('jitam', 'जितम्', 'जि-तम्', 'Sanskrit "won"; short final m; subtitle "जीत लिया!"'),
     ('kalo asmi', 'कालोऽस्मि', 'कालोस्मि', 'avagraha silent; "kaalo-smi"'),
     ('lokaksayakrt', 'लोकक्षयकृत्', 'लोक-क्षय-कृत्', 'three parts; final t short'),
+    ('lokon', 'लोकों', 'लो-कों', 'worlds, never "लोगों" (people): all three L09 takes of 6 Dec were heard as लोगों'),
     ('pravrddhah', 'प्रवृद्धः', 'प्रवृद्-धह', 'visarga as a soft h'),
     ('dharmaksetre', 'धर्मक्षेत्रे', 'धर्म-क्षेत्रे', '-'),
     ('kuruksetre', 'कुरुक्षेत्रे', 'कुरु-क्षेत्रे', '-'),

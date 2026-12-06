@@ -8,11 +8,11 @@ PHOTO = ("Photorealistic: a real Indian actor photographed on a large-format cin
          "silk and cotton, hammered gold and bronze with wear, authentic ancient Indian royal costume; full-bleed 16:9, no text or "
          "writing anywhere.")
 
-def portrait(body):
+def portrait(body, mood='calm neutral expression'):
     # "beard" only where a beard is wanted: the word alone pulls one onto a clean-shaven face (B54)
     hair = 'hair and ornaments' if ('clean-shaven' in body or 'woman' in body) else 'hair, beard and ornaments'
     return ("Waist-up character reference portrait of " + body + ", standing straight and facing the camera with "
-            "the head turned slightly to the left, calm neutral expression, arms relaxed and visible, on a plain "
+            "the head turned slightly to the left, " + mood + ", arms relaxed and visible, on a plain "
             "mid-grey studio background, soft even key light from the front-left with gentle fill, every detail of "
             "the face, skin, eyes, " + hair + " sharp. " + PHOTO)
 
@@ -21,10 +21,10 @@ def fullbody(body, props):
             "straight and facing the camera, feet visible, " + props + ", on a plain mid-grey studio background, soft "
             "even light, every detail of costume, ornaments and weapons sharp. " + PHOTO)
 
-def variant(base_ref, body, props):
+def variant(base_ref, body, props, mood='calm expression'):
     return ("Waist-up character reference portrait of the same person as the attached " + base_ref + " reference, "
             "with exactly the same face and features: " + body + ", " + props + ", standing straight and facing the "
-            "camera, calm expression, on a plain mid-grey studio background, soft even light, every detail sharp. "
+            "camera, " + mood + ", on a plain mid-grey studio background, soft even light, every detail sharp. "
             + PHOTO)
 
 def plate(body, angle="three-quarter front view"):
@@ -62,14 +62,19 @@ def add(id_, typ, en, hi, spec, prompt, prompt_full, variants, status, notes):
                   prompt_full=prompt_full, variants=variants, status=status, notes=notes))
 
 # ---------------- CHARACTERS ----------------
+# B64 (6 Dec, night): the mood of a reference portrait where the default reads wrong. Arjuna's aura lives in the face:
+# serene, radiant and fearless, never the grim stare of a soldier.
+MOOD = {'ARJ_D': 'a serene, radiant, noble expression with the faintest trace of a smile and fearless eyes',
+        'ARJ_H': 'a calm, resolute, radiant expression with fearless, luminous eyes'}
+
 def char(id_, en, hi, spec, body, props, variants, status, notes, base=None):
     if status == 'LOCKED':
         add(id_, 'char', en, hi, spec, 'LOCKED: use the existing locked images; never regenerate.',
             'LOCKED: use the existing locked images.', variants, status, notes)
     elif base:
-        add(id_, 'char', en, hi, spec, variant(base, body, props), fullbody(body, props), variants, status, notes)
+        add(id_, 'char', en, hi, spec, variant(base, body, props, MOOD.get(id_, 'calm expression')), fullbody(body, props), variants, status, notes)
     else:
-        add(id_, 'char', en, hi, spec, portrait(body), fullbody(body, props), variants, status, notes)
+        add(id_, 'char', en, hi, spec, portrait(body, MOOD.get(id_, 'calm neutral expression')), fullbody(body, props), variants, status, notes)
 
 char('KRISHNA', 'Krishna, charioteer (locked look)', 'कृष्ण (पार्थसारथि)',
      "Locked look KRISHNA: Vishnu's locked face, blue-grey skin, gentle smile, gold crown with one peacock feather, "
@@ -86,10 +91,10 @@ char('KRS_B', 'Krishna, envoy (Udyoga)', 'कृष्ण (दूत)',
      'a man of about forty-eight, blue-grey skin, gentle smile, gold crown with one peacock feather, vertical tilak, royal yellow silk with a dark-blue border, gold armlets, a single string of pearls, a long garland of forest flowers, two arms',
      'hands relaxed at his sides', 'variant of KRISHNA', 'TO_MAKE', 'Seen mostly from behind inside light (EXL-12). Attach locked KRISHNA images.', base='KRISHNA')
 char('ARJ_D', 'Arjuna, prince (dice hall, Khandava)', 'अर्जुन (राजकुमार)',
-     'Tall, lean, broad-chested man about 34, warm medium-brown skin, high lion-like shoulders, very long arms; a striking heroic face: long lotus-shaped eyes with calm piercing focus, thick straight black brows, straight nose, high cheekbones, firm square jaw, clean-shaven with a thin black moustache; thick glossy black hair to the shoulders, the top tied in a high knot with a gold band; white silk, saffron upper cloth, gold armlets, collar and earrings; bowstring calluses and thin scars on both forearms.',
-     'a tall, lean, broad-chested Indian man of about thirty-four with warm medium-brown skin, high lion-like shoulders and very long arms, a striking heroic face with long lotus-shaped eyes of calm, piercing focus, thick straight black brows, a straight nose, high cheekbones and a firm square jaw, clean-shaven with a thin black moustache, thick glossy black hair falling to his shoulders with the top tied in a high knot by a gold band, a white silk lower garment and a saffron upper cloth, gold armlets, a gold collar and gold earrings, thin scars and bowstring calluses on both forearms',
-     'holding a very tall dark bow upright in his left hand', 'ARJ_C (22), ARJ_E (41), ARJ_G (48 disguise), ARJ_H (48 war)', 'TO_MAKE',
-     'New design (owner, 6 Dec: the earlier Arjuna is not liked; owner photo 5 is no longer used; B54). CE skin: shyama (dark); a warm medium-brown is kept, the owner may ask for darker. Clean-shaven with a thin moustache: no brother looks like him.')
+     'The radiant prince, about 32: tall, slim-waisted, broad-shouldered, long-armed; a youthful face of rare beauty that seems lit from within (CE 4.39.18, 4.39.20: a complexion rare on earth, dark yet bright); large calm, fearless lotus eyes; clean-shaven with a thin black moustache; long glossy wavy black hair flowing from under a slim gold crown; white silk with a gold border, pearls, gold earrings and armlets. Never a grim soldier.',
+     'a tall, slim-waisted, broad-shouldered Indian prince of about thirty-two with long arms and a youthful face of rare, striking beauty that seems lit from within: smooth warm medium-brown skin with a soft luminous sheen, large long-lidded lotus-shaped eyes that are calm, deep and fearless, finely drawn black brows, a straight noble nose and a refined, firm jaw, clean-shaven with a thin black moustache; long, thick, glossy, wavy black hair flowing past his shoulders from beneath a slim gold crown set with pearls and one ruby; a white silk lower garment with a gold border, a fine white silk upper cloth over his left shoulder, gold earrings, a string of large pearls and gold armlets',
+     'holding a very tall dark bow upright in his left hand', 'ARJ_C (22), ARJ_E (41), ARJ_G (48 disguise), ARJ_H (war, ageless)', 'TO_MAKE',
+     'Aura redesign (owner, 6 Dec night: "looks like some army\'s commander; give Arjuna his aura"; B64). CE cues: 4.39.18 and 4.39.20 (a complexion rare on earth; named Krishna as a dark-bright boy), 3.161.19 (blazing with splendour, with the majesty of Indra). Clean-shaven with a thin moustache (B54). Skin warm medium-brown with a sheen; the CE says dark, the owner may ask for darker.')
 char('ARJ_C', 'Arjuna as young brahmin (svayamvara)', 'अर्जुन (ब्राह्मण वेश)',
      'Same face as ARJ_D at about 22: wispy young beard, brahmin hair-knot, black deerskin upper wrap, plain white lower cloth, sacred thread, ash marks on forehead and arms.',
      'the same man at about twenty-two with a wispy young beard, hair in a brahmin topknot, a black deerskin upper wrap, a plain white lower cloth, a sacred thread across the chest, ash marks on forehead and arms',
@@ -103,14 +108,15 @@ char('ARJ_G', 'Arjuna at the Virata cattle raid', 'अर्जुन (बृह
      'the same man at forty-eight, clean-shaven, kohl-lined eyes, a long single braid down his back, large gold earrings, many white conch-shell bangles on both forearms, a red-bordered garment tied up for battle under a bronze-scaled cuirass, a warrior\'s proud bearing',
      'the very tall dark bow in his left hand', 'variant of ARJ_D', 'TO_MAKE', 'CE 4.36-4.61; respectful portrayal (MB2 rule 5). Battle dress over the disguise is a design choice (flag M).', base='ARJ_D')
 char('ARJ_H', 'Arjuna at war (Kirīṭī)', 'अर्जुन (किरीटी)',
-     'Same face as ARJ_D at 48, still in his prime: no grey, a few fine lines at the eyes, clean-shaven with the thin moustache; black hair tied up under a tall gold diadem set with pearls and rubies; bronze-scaled armour over quilted white cotton, gold armlets, two great quivers, the great bow; a white seashell conch with a silver band at the belt.',
-     'the same man at forty-eight, still in his prime with no grey hair and a few fine lines at the eyes, clean-shaven with the same thin black moustache, his thick black hair tied up under a tall gold diadem set with pearls and rubies, bronze-scaled armour over quilted white cotton, gold armlets, two great quivers on his back, a white seashell conch with a silver band at his belt',
-     'the very tall dark bow studded with small gold bosses in his left hand', 'variant of ARJ_D', 'TO_MAKE', 'Kirīṭī = the diadem from Indra. Conch Devadatta (6.23.15). New design with ARJ_D (B54): no grey hair, no head-cloth.', base='ARJ_D')
+     'Same face as ARJ_D, ageless (looks about 35): Indra\'s sun-bright diadem as a tall conical gold kirita crown with a gold sunburst round a large ruby (CE 3.165.13, 4.39.15); Indra\'s divine armour as burnished gold plates engraved with lotuses and thunderbolts over white silk (3.165.14, 3.171.4); a slim gold garland (3.171.4); long wavy black hair flowing from under the crown; gold armguards; two quivers; the conch Devadatta with a silver band.',
+     'the same man, ageless and still youthful, looking about thirty-five, clean-shaven with the same thin black moustache, wearing a tall conical gold kirita crown in the classical Indian style that blazes like the sun, its front set with a gold sunburst of rays around a large ruby and ringed with pearls, his long, thick, glossy, wavy black hair flowing down his back from beneath it; a fitted cuirass of burnished gold plates finely engraved with lotuses and thunderbolts over white silk, gold shoulder guards shaped like lotus petals, gold armguards, a slim garland of small gold lotus flowers across his chest, gold earrings, a white silk lower garment with a gold border and a long white silk upper cloth; two great quivers on his back and a white seashell conch with a silver band at his belt',
+     'the very tall dark bow studded with small gold bosses in his left hand', 'variant of ARJ_D', 'TO_MAKE',
+     'Kiriti: Indra bound the sun-bright diadem on his head (CE 3.165.13, 3.171.5, 4.39.15, 4.18.13); the divine unpierceable armour, a golden garland, divine garments and ornaments, all from Indra (3.165.13-14, 3.171.4-6). Aura redesign B64: gold and white in place of the bronze scales, ageless in place of 48 (B54); the heroes of the epic do not age on screen (design). Conch Devadatta (6.23.15).', base='ARJ_D')
 char('DRP_C', 'Draupadi, single garment (dice hall)', 'द्रौपदी (एकवस्त्रा)',
-     'Tall woman about 35 with the face of the owner\'s new reference (photo 11, B53): warm golden-brown skin, a soft oval face, high cheekbones, very large long lotus-petal eyes, finely arched dark brows, full lips; extremely long blue-black curling hair to the knees worn loose; a small red dot on the forehead; one plain unbleached cotton garment draped fully over both shoulders to the ankles; no ornaments; regal upright bearing, red-rimmed burning eyes.',
+     'Tall woman about 35 with the face of the owner\'s new reference (photo 11, B53): warm golden-brown skin, a soft oval face, high cheekbones, very large long lotus-petal eyes, finely arched dark brows, full lips; extremely long blue-black curling hair to the knees (in the dice-hall frames bound in one long thick braid, B65); a small red dot on the forehead; one plain unbleached cotton garment draped fully over both shoulders to the ankles; no ornaments; regal upright bearing, red-rimmed burning eyes.',
      'a tall Indian woman of about thirty-five with warm golden-brown skin, a soft oval face with high cheekbones, very large long eyes shaped like lotus petals, finely arched dark brows, full lips, and extremely long blue-black curling hair reaching her knees worn loose, a small red dot on her forehead, one plain unbleached cotton garment draped fully over both shoulders and wrapped down to the ankles, no ornaments, a regal upright bearing',
      'hands at her sides', 'DRP_A (18 bride), DRP_B (30 empress)', 'TO_MAKE',
-     'CE 1.155.42 (dark, lotus-petal eyes, dark curly hair), 1.155.50 (named Krishnaa for her dark colour); 2.60.15, 2.60.28 (single garment, hair loose). Face and skin from the owner\'s new reference (owner, 6 Dec: not too dark; canon flag C4; B53). Dignified always; the disrobing is never shown.')
+     'CE 1.155.42 (dark, lotus-petal eyes, dark curly hair), 1.155.50 (named Krishnaa for her dark colour); 2.60.15 (single garment); 2.60.22 (seized by her long, blue-black, wavy hair), 2.60.28 (hair scattered once dragged). B65: in her chamber the hair is one long braid (the owner, 6 Dec); in the hall the braid stays, a few strands torn loose. Her locked portrait (loose hair) is not made again: the frames say the braid. Face and skin from the owner\'s new reference (owner, 6 Dec: not too dark; canon flag C4; B53). Dignified always; the disrobing is never shown.')
 char('DRP_A', 'Draupadi, bride (svayamvara)', 'द्रौपदी (स्वयंवर)',
      'Same face as DRP_C at about 18, radiant: knee-length curling hair woven with fresh flowers, red-bordered fine white silk, delicate gold ornaments; holds a long white flower garland.',
      'the same woman at about eighteen, radiant and regal, knee-length black curling hair woven with fresh white flowers, red-bordered fine white silk, delicate gold ornaments at ears, neck and wrists',

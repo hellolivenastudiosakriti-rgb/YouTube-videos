@@ -1,0 +1,5 @@
+# The pack's media lives in the owner's Drive (one zip), never in this public repo (README.md).
+*
+!.gitignore
+!README.md
+!PACK.csv

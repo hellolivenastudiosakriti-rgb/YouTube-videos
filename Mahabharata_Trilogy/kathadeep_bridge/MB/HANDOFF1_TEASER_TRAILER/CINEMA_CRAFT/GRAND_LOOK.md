@@ -1,5 +1,5 @@
 # GRAND_LOOK: real world, mythic scale
-id: HT1-GRAND-LOOK · version: 1.0 · date: 2026-12-06 · status: LOCKED (owner, 6 Dec; B59-B63)
+id: HT1-GRAND-LOOK · version: 1.1 · date: 2026-12-06 · status: LOCKED (owner, 6 Dec; B59-B65)
 
 The owner's order (6 Dec): every frame ultra-real, and so grand that the audience cannot look away; the Mahābhārata's own visual cues stay; divine weapons at full strength. This page locks what we took from the owner's reference reels (seven screen recordings, 3-6 Dec) and how we use it. The prompts in `assets.csv` and `SEQ_*/shots.csv` already carry it.
 
@@ -31,6 +31,7 @@ Real physics, mythic scale. Skin, cloth, dust, metal, horses and light behave as
 - **Chariots.** Built for two: the charioteer seated low in front with the reins, the warrior standing on a higher railed platform behind with room to draw; four horses abreast; bells, garlands, a tall banner. Arjuna's: the owner's choice (B55); the CE adds a hundred small bells, precious gold, "like a thousand suns", white horses, Keśava at the reins (6.22.9-10). Bhīṣma's: a silver chariot, a golden palm banner with five stars, white parasol, white bow, white horses, white turban and armour (6.16.40-41, 6.17.18, 6.20.9); his charioteer is part of the plate, so he is never missing (B61).
 - **Halls and palaces.** The dice hall as the CE builds it: a krośa long and as wide, a thousand pillars of gold and beryl, a hundred doors, crystal arches and pinnacles, many jewels, golden seats and lion-thrones; it shone with the kings like heaven with the gods (2.51.17-19, 2.53.19-20). Every palace room is carved, inlaid and gilded; the night chamber keeps its splendour in the dark, lit by one diya.
 - **Landscapes** (`place(..., nature=True)`): grand by scale and light, never carved or gilded.
+- **Heroes (B64).** A hero reads by his radiance, not by a scowl. Arjuna is the radiant prince, never a general: a youthful face of rare beauty lit from within, calm fearless lotus eyes, clean-shaven with a thin moustache, long glossy wavy hair (CE 4.39.18, 4.39.20, 3.161.19). In the hall a slim gold crown, white silk and pearls; in the war Indra's gifts: the tall gold kirīṭa that blazes like the sun and burnished gold armour over white silk (3.165.13-14, 3.171.4-6, 4.39.15).
 
 ## 4. Effects ladder (B62)
 | Level | When | What we show |
@@ -63,3 +64,4 @@ Used now: WAR-14 at L2 (teaser). L1 on WAR-01, 02, 04, 06, 08, 09, 10, 12 (trail
 ## 6. What is made again
 - Plates: `PHASE1_VERDICTS/D7_*.txt` (Bhīṣma's chariot, the hosts, the plain, the dice hall, Draupadī's chamber, the night chamber; DAY0 and TRAILER rows wait for their tier).
 - Frames: every teaser frame except FLD-08 (the owner's thousand suns, kept). HALL-07 keeps the owner's take: its old frame is attached first and keeps pose and face (`KEEP_OWN` in `kit_craft.py`). See `TEASER_NOW.md` §3b.
+- 1.1 (B64, B65): the ARJ_D and ARJ_H portraits (`D8_*.txt`); FLD-03, 04, 05, 07, 09, 11 and HALL-11 edited in place for Arjuna, HALL-06 and HALL-10 for Draupadī's braid (`EDIT_OWN` in `kit_craft.py`). See `TEASER_PREVIEW.md` §1-§2.

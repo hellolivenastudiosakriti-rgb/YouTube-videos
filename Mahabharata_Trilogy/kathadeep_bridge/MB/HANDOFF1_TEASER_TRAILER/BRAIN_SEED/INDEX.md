@@ -30,6 +30,7 @@ Kept by the librarian. One line per place. "kit" = `<MB>\HANDOFF1_TEASER_TRAILER
 | `DECISIONS.md` | decisions with date and reason |
 | `DECISIONS_1.md` | B01-B33, moved unchanged from `DECISIONS.md` |
 | `DECISIONS_2.md` | B34-B46, moved unchanged from `DECISIONS.md` |
+| `DECISIONS_3.md` | B47-B58, moved unchanged from `DECISIONS.md` |
 | `CANON.md` | canon policy, source tags, licence, translation QA, rulings |
 | `ASSETS.csv` | every asset with its status |
 | `LESSONS.md` | failure catalogue (MB2 §8) plus our lessons |

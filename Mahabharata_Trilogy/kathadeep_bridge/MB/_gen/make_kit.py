@@ -458,7 +458,8 @@ def seq_packs():
                 pr = '' if not s['alt'] else ' (ALT)'
                 md.append('')
                 md.append('**%s**%s · %s · %d s × %d · %s' % (s['shot'], pr, s['kind'], s['sec'], s['takes'], s['platform_hint']))
-                desc = re.sub(r'\s*\[[A-Z0-9_]+\]', '', s['frame_prompt'].split('. One single continuous shot')[0])
+                fp = s['frame_prompt'].split(' The shot as it must look: ', 1)[-1]   # B64-B65: an in-place edit reads as the shot itself
+                desc = re.sub(r'\s*\[[A-Z0-9_]+\]', '', fp.split('. One single continuous shot')[0])
                 md.append('%s.' % desc.rstrip('.'))
                 if s['line'] != '-':
                     x = LINES[s['line']]

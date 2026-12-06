@@ -1,5 +1,7 @@
 # TEASER_AFTER_OK: Day-0, clips and build, after the owner's OK
-id: HT1-TEASER-AFTER-OK · version: 1.0 · date: 2026-12-06 · status: READY
+id: HT1-TEASER-AFTER-OK · version: 1.1 · date: 2026-12-06 · status: READY
+
+**1.1 (6 Dec, last; B66, B67):** for the preview, `TEASER_PREVIEW.md` comes first: Vids starts without the animatic OK, one take each, and the Brain made every voice, sound and music cue (`<MB>\PACK`), so the Flow Music and OFF-take lines of §6 do not apply. The rest of this page holds for the final teaser.
 
 Sections 5-7 of `TEASER_NOW.md`, moved here unchanged on 6 Dec (1.7) so that page stays under 12 KB. Start here only after the owner's OK on the animatic (`TEASER_NOW.md` §4). §0, §8 and §9 of `TEASER_NOW.md` still hold.
 
