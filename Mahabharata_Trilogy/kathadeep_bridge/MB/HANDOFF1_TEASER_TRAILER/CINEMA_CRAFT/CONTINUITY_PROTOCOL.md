@@ -1,5 +1,5 @@
 # CONTINUITY_PROTOCOL: nothing important changes between clips
-id: HT1-CONTINUITY-PROTOCOL · version: 1.1 · date: 2026-12-06 · status: READY
+id: HT1-CONTINUITY-PROTOCOL · version: 1.2 · date: 2026-12-06 · status: READY
 
 Every AI clip is generated without memory of the clip before it. We give it memory with pictures. The rule of this kit: **the frame carries continuity; the video only animates it.**
 
@@ -17,6 +17,7 @@ Krishna: the locked images are his sheet. Never regenerate them and never make a
 `shot_design.csv` lists shots per scene DNA in making order (`make_order` such as `HALL 1/12`).
 1. **The scene master** (chain `M`, usually the widest shot) is made first and approved: it fixes the architecture, the positions of everyone, the light direction, the time of day and the palette.
 2. Then every other shot in cut order. A frame is made only after its anchors exist.
+3. A frame the owner liked can be moved earlier so that it anchors a shot that drifted (B57: HALL-07, Bhīṣma on his throne, is made before HALL-04). A shot made alone in its own light (`J0 made alone`) anchors no other shot (WAR-14 is dusk; WAR-02 is midday).
 
 ## 3. The frame stack (`ref_stack_frame`)
 Attach every image in the listed order, up to what the tool accepts (Flow image mode: up to 14 [E]; if it takes fewer, keep the first ones):
@@ -54,6 +55,12 @@ One row per scene: place, time, key and fill light, practicals, atmosphere, pale
 - The light direction and the time of day never change inside a DNA (the dice hall stays at the same late-afternoon minute).
 - Screen direction is part of the DNA (CE 6.20.5): Pāṇḍavas screen-left facing right, Kauravas screen-right facing left; the sun rises screen-right on the field.
 - Costume states move forward only: once Draupadī is in one garment with loose hair, she stays so in every later shot of that scene.
+- **The dice-hall seating plan (B57; CE 2.53.17-19: the kings with Dhṛtarāṣṭra at their head, then Bhīṣma, Droṇa, Kṛpa and Vidura, took many splendid lion-thrones; 2.51.19: golden seats).** Everyone sits on his own seat, never on steps or stairs:
+  - the elders' dais at screen-right, one step high: separate tall carved golden lion-thrones with red cushions and footstools; Bhīṣma nearest the centre of the hall, then Droṇa, then Vidura;
+  - the kings on their own golden seats along the raised galleries, which rise in tiers behind the dais (the master HALL-12);
+  - the Pāṇḍavas screen-left, the Kauravas and Śakuni screen-right, the board in the sunken centre; Dhṛtarāṣṭra's high seat at the far end (trailer);
+  - a crowd plate (X_KINGS) shows only how the kings dress, never where they sit.
+- **Arjuna's chariot (B55):** golden-brown carved wood with gold work, a canopy, two large spoked wheels, the orange ape banner on a tall pole, four white horses: always the LOCKED plate, made from the frames the owner chose (FLD-08 and FLD-09 of 6 Dec, kept in `media\frames\keep\`).
 
 ## 7. When something drifts (fix ladder, cheapest first)
 1. Another variant of the same submit (Flow gives several).

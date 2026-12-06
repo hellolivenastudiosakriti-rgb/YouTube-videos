@@ -29,8 +29,8 @@ id: HT1-SQ_WAR-README · version: 1.0 · date: 2026-12-05 · status: READY
 - **TT-WAR-10**: med: Day-0 C6
 - **TT-WAR-11**: med: Day-0 C7
 - **TT-WAR-12**: med: combat filter; Day-0 V5
-- **TT-WAR-14**: high: FPV flights morph (MV_FPV); Day-0 K5; fallback: WAR-12 volley rising
-- **TT-WAR-14V**: high: FPV flights morph (MV_FPV); Day-0 K5; fallback: WAR-12 volley rising
+- **TT-WAR-14**: high: FPV flights and fire morph (MV_FPV); Day-0 K5; fallback: the burning arrow alone, cut on the white flash
+- **TT-WAR-14V**: high: FPV flights and fire morph (MV_FPV); Day-0 K5; fallback: the burning arrow alone, cut on the white flash
 
 ## Files
 

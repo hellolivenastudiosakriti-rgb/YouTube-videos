@@ -1,5 +1,5 @@
 # REALISM_PLAYBOOK: frames that do not look like AI
-id: HT1-REALISM · version: 1.1 · date: 2026-12-05 · status: READY
+id: HT1-REALISM · version: 1.2 · date: 2026-12-06 · status: READY
 
 The kit's prompts already follow this page. Use it for every new prompt, retake or remake.
 
@@ -10,7 +10,7 @@ A model cannot act on "cinematic", "epic" or "beautiful". It acts on a camera, a
 - Ask for visible pores, fine lines, natural unevenness and slight asymmetry. Never "flawless", "perfect skin" or "beautiful face".
 - Real ages: grey at the temples, sun lines on warriors, tired eyes in exile, sweat and dust in war (no blood on faces).
 - Eyes with moisture and catch-lights from the scene's real source (a lamp, a sun shaft), not studio dots.
-- Skin tones from the character bible (Draupadī deep dusky-brown, Krishna as locked); the grade never lightens skin.
+- Skin tones from the character bible and the LOCKED portraits (Draupadī warm golden-brown by the owner's choice, C4, B53; Arjuna warm medium-brown, B54; Krishna as locked); the grade never lightens or darkens skin.
 
 ## 3. Materials and wear
 Hand-woven silk and cotton with weave, creases and frayed hems; hammered gold with scratches; bronze with patina; carved stone with chips; wood with grain; dust on hems and feet; mud on wheels; horses with sweat on the neck. New-looking everything is the strongest AI tell after plastic skin.

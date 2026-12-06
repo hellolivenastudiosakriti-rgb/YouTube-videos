@@ -8,7 +8,7 @@ X_ARMY,crowd,TO_MAKE,Soldiers of both hosts,TT-WAR-02 TT-WAR-03 TT-WAR-05 TT-WAR
 OBJ_CHARIOT_ABHIMANYU,vehicle,TO_MAKE,Abhimanyu's chariot,TT-WAR-03 TT-WAR-04
 ABH_A,char,TO_MAKE,Abhimanyu,TT-WAR-04
 GHT_A,char,TO_MAKE,Ghatotkacha,TT-WAR-06
-OBJ_CHARIOT_ARJUNA,vehicle,CANDIDATE,Arjuna's chariot,TT-WAR-07 TT-WAR-09
+OBJ_CHARIOT_ARJUNA,vehicle,TO_MAKE,Arjuna's chariot,TT-WAR-07 TT-WAR-09
 KRN_E,char,TO_MAKE,Karna at war,TT-WAR-08
 OBJ_CHARIOT_KARNA,vehicle,TO_MAKE,Karna's chariot,TT-WAR-08
 ARJ_H,char,TO_MAKE,Arjuna at war (Kirīṭī),TT-WAR-09

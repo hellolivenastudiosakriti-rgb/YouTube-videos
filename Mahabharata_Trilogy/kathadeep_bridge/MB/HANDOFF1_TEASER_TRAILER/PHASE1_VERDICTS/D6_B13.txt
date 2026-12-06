@@ -1,0 +1,5 @@
+# id: HT1-D6-B13 · version: 1.0 · date: 2026-12-06 · status: READY
+# The owner's storyboard notes, 6 Dec (B53-B57). Apply on the laptop: python tools\review_pack.py apply B13 PHASE1_VERDICTS\D6_B13.txt
+# Every REDO starts a new round; `next` lists a row only once all its needs are LOCKED again, so the chain keeps its order.
+# The chariot's side view from its new main plate, with the kept frame for the carving (B55).
+REDO OBJ_CHARIOT_ARJUNA:second_view +attach plates\OBJ_CHARIOT_ARJUNA.png; frames\keep\F-TT-FLD-09.png :: Product-style reference plate, side view, of the same chariot with its four white horses seen from the side, standing alone on a plain mid-grey studio background, soft even studio light, every detail of shape, material and ornament sharp. Photorealistic, real materials: carved wood, bronze, gold, horn, hide and natural shell as stated; full-bleed 16:9, no text or writing anywhere. Copy only the chariot and its horses: not the people, the sky, the light or the small star mark from the corner of any attached image.

@@ -149,7 +149,7 @@ DNA = {
           '24 mm wides, 35 mm groups, 50 mm singles, 85 mm close-ups, 100 mm macro inserts',
           'formal and heavy: static frames for power, slow dolly moves, push-ins only on decisions, one Dutch angle (the laughter)',
           'Draupadi Rembrandt; Bhishma top light; Shakuni short light; the Pandavas in falling light',
-          'two dice; vine-carved board; Pandavas seated screen-left facing right, Kauravas screen-right facing left; sun direction; elders on the tier; Draupadi in one garment with loose hair after she enters; every ornament',
+          'two dice; vine-carved board; Pandavas seated screen-left facing right, Kauravas screen-right facing left; sun direction; the elders each on his own lion-throne on the dais at screen-right (Bhishma nearest the centre, then Drona, then Vidura), the kings on their own golden seats, nobody on steps (B57); Draupadi in one garment with loose hair after she enters; every ornament',
           'LT_CHIARO LT_LOW_KEY LT_VOLUMETRIC LT_PRACTICAL LT_GOLDEN', 'HALL_AMBER', 'TT-HALL-12'),
  'ANTAHPURA': ("Women's quarters of the palace [LOC_ANTAHPURA]", 'late afternoon, the same hour as the dice hall',
                'low sun through a carved stone jali lattice from screen-right', 'warm bounce from lime-plastered walls', 'none',
@@ -238,7 +238,7 @@ DESIGN = {
  'TT-HALL-01': ('Very slow push-in', 'Static shot: the camera holds still above the board; the tumbling dice fall into the plane of focus and turn razor sharp as they land', 'LT_VOLUMETRIC', '', '', 'Fate arrives: a static macro lets the dice do the moving (focus landing).'),
  'TT-HALL-02': ('Gentle slow push-in', 'Static shot at eye level across the board: the camera holds still; the focus stays on his face while he speaks and smiles, then pulls down to the dice as his fingers sweep them', 'LT_SHORT', '', 'Short light: the lamp beyond him lights the far side of his face, the near side stays in shadow.', 'Rack focus ties his word to the dice (cause and effect).'),
  'TT-HALL-03': ('Gentle slow push-in', 'The camera creeps in almost imperceptibly on a dolly, from medium close-up to close-up over the whole shot', '', '', '', 'The stake is felt, not shown: a creep-in.'),
- 'TT-HALL-04': ('Slow track left along the tier', 'Slow lateral dolly to the left along the tier, carved pillars sliding through the soft foreground', 'LT_CHIARO', '', '', 'Parallax gives the hall depth and the elders weight.'),
+ 'TT-HALL-04': ('Slow track left along the dais', 'Slow lateral dolly to the left along the elders\' dais, carved pillars sliding through the soft foreground', 'LT_CHIARO', '', '', 'Parallax gives the hall depth and the elders weight.'),
  'TT-HALL-05': ('Very slow push-in', 'Static shot: the camera holds perfectly still; only his eyes and the slow smile move', 'LT_SHORT', '', 'Short light from the lamp beyond him: a thin blade of light across the far eye.', 'Menace is stillness.'),
  'TT-HALL-06': ('Very slow push-in', 'One slow continuous dolly push-in from medium close-up to close-up, arriving on her face on the last three words', '', '', 'Low sun through the carved stone jali lattice on screen-right throws a soft pattern of small light shapes across her shoulder and the wall behind her; on her face a Rembrandt triangle of light on the shadow-side cheek.', 'The question of the film: the only timed push-in; jali light (our period version of venetian-blind light).'),
  'TT-HALL-07': ('Gentle slow push-in', 'Static shot from just above his eye line: the camera holds perfectly still', 'LT_TOP', 'The camera sits slightly above his eye line, looking a little down on him.', 'Top light from the high arches falls on his white hair and leaves his eyes in shadow until he lifts them.', 'The grandsire cannot answer: high, still, eyes in shadow.'),
@@ -340,10 +340,21 @@ SHEET_EXTRA = {
     'SAH_D': ('His small cheekbone mole and his single gold earring stay on exactly the same side of his face as in the attached '
               'portrait, in every view and every close-up; the face is never mirrored. Do not copy the small star mark from the '
               'corner of any attached image.'),
+    'DRP_C': ('Every small mark on her face stays on exactly the same side as in the attached portrait, in every view; the face is '
+              'never mirrored. Do not copy the small star mark from the corner of any attached image.'),   # B53
+    'ARJ_D': ('He stays clean-shaven with the same thin black moustache in every view and every close-up, never a beard; the '
+              'face is never mirrored. Do not copy the small star mark from the corner of any attached image.'),   # B54
+    'ARJ_H': ('He stays clean-shaven with the same thin black moustache and wears the same tall gold diadem in every view and '
+              'every close-up, never a beard; the face is never mirrored. Do not copy the small star mark from the corner of any '
+              'attached image.'),   # B54
 }
 # B49: frames made without their scene master. TT-NGT-03 is an eye close-up: the face plates and the lamp light carry it,
 # so the teaser does not wait for NGT-02 (Sanjaya's full-length and sheet, the lamp).
-NO_ANCHOR = {'TT-NGT-03': 'an eye close-up; the face plates and the lamp light carry it (B49)'}
+NO_ANCHOR = {'TT-NGT-03': 'an eye close-up; the face plates and the lamp light carry it (B49)',
+             'TT-WAR-14': 'day three at dusk, the Mahendra weapon (B56); the volley master WAR-12 is a morning shot'}
+# B57: make a shot earlier than its place in the cut, so a look the owner chose carries forward as an anchor
+# (Bhishma's lion-throne in HALL-07, storyboard 14, sets the elders' dais for HALL-04, storyboard 7)
+MAKE_BEFORE = {'TT-HALL-07': 'TT-HALL-04'}
 # B50: a character whose sheet cannot be used: its LOCKED full-length (<id>:full_length) takes the sheet's place in every stack
 NO_SHEET = {'SAH_D': 'three sheet rounds came out mirrored (B48, B50)'}
 
@@ -394,6 +405,9 @@ def apply_craft(S, A, photo, frame_tail, look, edits):
             sheets.append(cid)
     # 2. per-shot design
     pos = {sid: i for i, sid in enumerate(dict.fromkeys(order_rows))}
+    for a_, b_ in MAKE_BEFORE.items():
+        if a_ in pos and b_ in pos:
+            pos[a_] = pos[b_] - 0.5
     by = {s['shot']: s for s in S}
     for s in S:
         d = DESIGN.get(s['shot'], (None, None, '', '', '', ''))
@@ -453,10 +467,13 @@ def apply_craft(S, A, photo, frame_tail, look, edits):
         if s['shot'] != master and master in by:
             anchors.append('F-' + master)
         ep = CHAIN_C2.get(s['shot']) or edit_prev.get(s['shot'])
+        if ep in NO_ANCHOR:
+            ep = None  # a shot made alone in its own light never anchors another shot (B56: WAR-14 is dusk, WAR-02 midday)
         if ep and by.get(ep, {}).get('dna') == s['dna'] and ep in lst[:i]:
             anchors.append('F-' + ep)
-        if i > 0 and lst[i - 1] != master:
-            anchors.append('F-' + lst[i - 1])
+        prev = [x for x in lst[:i] if x != master and x not in NO_ANCHOR]
+        if prev:
+            anchors.append('F-' + prev[-1])
         anchors = [] if s['shot'] in NO_ANCHOR else list(dict.fromkeys(anchors))[:3]
         refs = [r for r in s['refs'].split(';') if r not in ('', '-')]
         chars_in = [r for r in refs if r in chars]

@@ -34,7 +34,7 @@ Runtime 1:30.0 (90.0 s) + 5 s disclaimer. Time = start of the row. **[flash] [wh
 | 1:07.2 | **[flash]** TT-FLD-08 · thousand suns | **KRISHNA** OFF "मैं काल हूँ — लोकों का नाश करने वाला, बढ़ा हुआ।" · fx: SFX_SUB_SWELL |
 | 1:10.7 | TT-FLD-09 · he rises | *He lifts Gandiva; no release here.* |
 | 1:12.7 | TT-FLD-11 · the draw | fx: SFX_BOW_DRAW, SFX_BOW_TWANG · *Slow motion: the string comes back; release into the flare.* |
-| 1:14.4 | **[flash]** TT-WAR-14 · arrow · speed 1.0>2.2 | fx: SFX_ARROW_WHISTLE · *Arrow-cam: slow, then the ramp; cut before anything is struck.* |
+| 1:14.4 | **[flash]** TT-WAR-14 · arrow · speed 1.0>2.2 | fx: SFX_ARROW_WHISTLE · *The Mahendra arrow (B56): slow, then the ramp; cut on the white flash, before anything lands.* |
 | 1:15.9 | CARD "महाभारत" | **DHR_C** OFF "धर्मक्षेत्रे कुरुक्षेत्रे… किमकुर्वत, संजय?" · fx: SFX_TITLE_HITS · *L10 starts after the five hits, over the held title, and runs on over the card (B44).* |
 | 1:19.9 | CARD "भाग १ — जल्द" | - |
 | 1:22.6 | TT-NGT-03 · stinger | **DHR_C** OFF "धर्मक्षेत्र, कुरुक्षेत्र में… उन्होंने क्या किया, संजय?" · *He ends L10 on screen, then L11 in the same whisper; the tear runs on the last words.* |

@@ -44,7 +44,7 @@ TT-FLD-05,TEXT,"no letters, logos or modern objects anywhere",none visible
 TT-FLD-05,WORDS,speech-to-text of the STS output equals the line,every word exact (lexicon respellings allowed)
 TT-FLD-05,LIPS,lips match the STS voice,no visible slip > 2 frames
 TT-FLD-05,SILENT,everyone else keeps lips closed,yes
-TT-FLD-05,S1,"Arjuna face (dark, short beard, white head-cloth, gold diadem)",true in the chosen take
+TT-FLD-05,S1,"Arjuna face as his LOCKED portrait (clean-shaven, thin moustache, tall gold diadem)",true in the chosen take
 TT-FLD-05,S2,10 words exact,true in the chosen take
 TT-FLD-05,S3,hands empty,true in the chosen take
 TT-FLD-06,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third

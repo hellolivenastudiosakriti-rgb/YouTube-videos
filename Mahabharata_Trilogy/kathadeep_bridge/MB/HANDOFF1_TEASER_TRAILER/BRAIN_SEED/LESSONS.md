@@ -1,5 +1,5 @@
 # BRAIN · LESSONS
-id: HT1-BRAIN-LESSONS · version: 1.5 · date: 2026-12-06 · status: READY
+id: HT1-BRAIN-LESSONS · version: 1.6 · date: 2026-12-06 · status: READY
 
 One line per lesson: what went wrong → the rule. Any agent proposes; the DIRECTOR appends.
 
@@ -49,3 +49,7 @@ One line per lesson: what went wrong → the rule. Any agent proposes; the DIREC
 | B21 | one eye close-up waited on a scene master that needed three more unlocked rows (Sañjaya's full-length and sheet, the lamp) → a close-up that needs only a face and a light can be made alone; check the chain behind a master before a cut depends on it |
 | B22 | the laptop's ffmpeg 9.0.2 no longer has `-filter_complex_script`, so the animatic stopped → a tool probes the CLI option it needs and keeps a fallback (build_edit 1.4: `-/filter_complex`, then the old option, then inline) |
 | B23 | twins in one frame came out alike: the prompt named only one twin's hair, and one twin had twice the reference images → name each look-alike's hair, beard and clothes, and give each the same number of references |
+| B24 | the hall prompts said kings sat on "tiers", and in one frame the elders sat on the stairs → name the seat itself (a lion-throne, a golden seat, "never on steps"), give each important person a fixed place, and attach the frame the owner liked as that shot's anchor |
+| B25 | Arjuna's chariot changed between scenes 21 and 27-28, because its plate was looser than the frames → when the owner likes an object in a frame, keep that frame and make the object's plate from it; every later frame attaches that plate |
+| B26 | a portrait template asked for a sharp "beard" even for a clean-shaven man → a word in a template can add what the look forbids; check each fixed sentence against the look (no beard words for clean-shaven men and women) |
+| B27 | a shot made alone at dusk (WAR-14) became the "previous frame" anchor of a midday shot → a frame made alone in its own light never anchors another shot |

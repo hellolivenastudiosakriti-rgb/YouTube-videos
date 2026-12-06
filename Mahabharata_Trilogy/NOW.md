@@ -164,3 +164,12 @@
 * Agent 07 laptop khud copy karega; Claude Code use na dhoondh paaye to owner ek baar restart karein (`claude --continue`).
 * Bina awaaz wala animatic v1 ab nahi: owner ko seedha temp awaaz wala animatic milega.
 * Files: `TEASER_NOW.md` 1.6, `tools/el_capped.py` 1.4; faisla B52 `BRAIN_SEED/DECISIONS.md`.
+
+## Storyboard par owner ke notes (6 Dec, raat, aakhir mein) — upar ke faisle nahi badle
+* Draupadī: chehra aur rang owner ki nayi image se (Flow favourite, 29 Nov 01:31 PM; photo 11, bina badlaav `owner_refs\DRP_C_2.png`). CE unhe śyāmā kehta hai aur rang ki wajah se Kṛṣṇā naam (1.155.42, 1.155.50), par owner ka faisla jeeta: garm sunehra-bhoora rang (canon flag C4). Baal CE jaise: neele-kaale, ghunghrale, ghutno tak, khule; ek hi saada vastra, gehne nahi. Photo 8 band (B53).
+* Arjun: naya design, bina photo (photo 5 ab nahi): lamba, patla, chauda seena, lambi bhujayein, garm gehua-bhoora rang, daadhi nahi, patli kaali mooch (koi bhai unke jaisa nahi dikhta); ARJ_H 48 saal, safed baal nahi, sone ka ooncha kirīṭ. Laptop khud chunega aur pack B01 owner ko dikhayega; pasand na aaye to ek line (`ARJ_D=C`) ya apni image favourite karein (B54).
+* Rath: scene 27-28 wala rath hi pakka. Un do frames se naya plate; har rath wale frame mein wahi (B55).
+* Scene 30 ka teer: Day 3 ka Māhendra (Aindra) astra (CE 6.55.110-111: shuddh agni ke rang ke teer aasmaan mein; Gāṇḍīva ki garaj 6.55.105; shaam 6.55.127). Shot reel jaisa: ek jalta teer, phir saikdon aag ke teeron ka jaal, safed flash. Gītā ke baad (6.41.1) Arjun sirf dhanush-baan uthate hain, koi astra nahi; isliye scene 29 saada teer (B56).
+* Sabha: har bada aur raja apne aasan par, seedhiyon par kabhi nahi (CE 2.53.17-19 siṃhāsana, 2.51.19 sone ke aasan): daayin taraf manch par Bhīṣma, phir Droṇa, phir Vidura; raja galleries mein sone ke aasan par. Scene 14 wala frame ab scene 7 ka sahara (B57).
+* Ek run: laptop STOP se animatic tak ek saath. Dobara banenge scenes 6, 7, 9, 10, 11, 13, 16, 21, 23, 24, 26, 28, 29, 30 (25 sirf agar uska rath alag dikhe). Trailer ke Arjun-Draupadī looks (ARJ_C, ARJ_E, ARJ_G, DRP_A, DRP_B) trailer ke saath naye chehre se (B58).
+* Files: `PHASE1_VERDICTS/D6_*.txt` (7), `TEASER_NOW.md` 1.7, `TEASER_AFTER_OK.md`, `PHASE1_OWNER_FACES.md` 1.5; faisle B53-B58 `BRAIN_SEED/DECISIONS.md` (B34-B46 ab `DECISIONS_2.md` mein, bina badlaav).

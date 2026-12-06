@@ -1,5 +1,5 @@
 # LOOK_BIBLE: picture rules for the teaser and trailer
-id: HT1-LOOK · version: 1.2 · date: 2026-12-06 · status: READY
+id: HT1-LOOK · version: 1.3 · date: 2026-12-06 · status: READY
 
 Standard: a colossal-budget live-action Indian epic. Real actors, real silk, cotton, gold and carved stone, motivated light, deep atmosphere. Every prompt in `shots.csv` already follows these rules; this page is for checking frames and for any repair.
 
@@ -43,9 +43,10 @@ Standard: a colossal-budget live-action Indian epic. Real actors, real silk, cot
 
 ## 4. Frame checklist (LOOK_DESIGN makes, RED_TEAM checks)
 - The right plates attached; the [TAGS] mapped (BUILD_SPEC §1).
-- Faces: age, skin tone, beard, marks (Sahadeva's mole on the same cheek as his LOCKED portrait, B48; Bhīma clearly the biggest; Arjuna dark-skinned; Dhṛtarāṣṭra's eyes open and clouded).
+- Faces: age, skin tone, beard, marks (Sahadeva's mole on the same cheek as his LOCKED portrait, B48; Bhīma clearly the biggest; Arjuna warm medium-brown, clean-shaven with a thin moustache, the only brother without a beard (B54); Draupadī warm golden-brown with blue-black curling hair (C4, B53); Dhṛtarāṣṭra's eyes open and clouded).
 - Counts: four horses per chariot, one bow, one discus, two dice, five Pāṇḍavas, two tusks and one trunk per elephant, two arms on every god in Handoff 1.
 - Light and place match the neighbours (`continuity.csv`); the dark sky stays plain; no stars at night unless written.
+- Seats (B57): in the dice hall every elder and king sits on his own seat, never on steps: the elders on lion-thrones on the dais at screen-right (Bhīṣma nearest the centre, then Droṇa, then Vidura), the kings on golden seats on the galleries (CE 2.53.17-19). Arjuna's chariot is always the plate made from the frames the owner chose (B55).
 - Costume per `assets.csv`; Draupadī per `CANON_POLICY.md` §4.
 - No text, no logos, no modern objects, no Roman or Greek look (temple jewellery, uttarīya, dhoti, mukuṭa, kavaca). Kings and nobles wear draped silk and gold crowns, never Mughal or Rajput court coats (B47); a lamp is an open clay diya (B49).
 - Full-bleed 16:9: if Flow letterboxes a frame, take another variant (never crop a face).

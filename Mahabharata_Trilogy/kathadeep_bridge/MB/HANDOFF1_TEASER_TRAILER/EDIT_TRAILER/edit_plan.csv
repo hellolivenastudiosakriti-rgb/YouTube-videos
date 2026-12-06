@@ -39,7 +39,7 @@ order,item,src,kind,start,dur,end,cut_rule,speed,transition,take,lcut,over,lette
 37,thousand suns,TT-FLD-08,shot,1:43.3,3.5,1:46.8,best 3.5 s inside 0.3-7.7 (avoid the last 0.3 s),1.0,flash,new,-,-,16:9,FIELD_VISION,L09@1:43.5,-,TR-M6,-,
 38,he rises,TT-FLD-09,shot,1:46.8,2.0,1:48.8,best 2.0 s inside 0.3-7.7 (avoid the last 0.3 s),1.0,cut,new,-,-,2.39,FIELD_DAWN,-,-,TR-M6,-,
 39,the draw,TT-FLD-11,shot,1:48.8,2.0,1:50.8,"end on the join out (flare): the last 2.0 s of the clip, out 0.25 s before its end",1.0,cut,new,-,-,2.39,FIELD_DAWN,-,SFX_BOW_DRAW@1:48.8 SFX_BOW_TWANG@1:50.5,TR-M6,-,Release into the flare.
-40,arrow,TT-WAR-14,shot,1:50.8,1.5,1:52.3,best 2.4 s inside 0.3-5.7 (avoid the last 0.3 s),1.0>2.2,flash,new,-,-,16:9,WAR_DUST,-,SFX_ARROW_WHISTLE@1:50.8,TR-M6,-,Arrow-cam; cut before anything is struck.
+40,arrow,TT-WAR-14,shot,1:50.8,1.5,1:52.3,best 2.4 s inside 0.3-5.7 (avoid the last 0.3 s),1.0>2.2,flash,new,-,-,16:9,WAR_DUST,-,SFX_ARROW_WHISTLE@1:50.8,TR-M6,-,"The Mahendra arrow (B56); cut on the white flash, before anything lands."
 41,volley,TT-WAR-12,shot,1:52.3,1.5,1:53.8,best 1.5 s inside 0.3-5.7 (avoid the last 0.3 s),1.0,cut,new,-,-,2.39,WAR_DUST,-,SFX_VOLLEY@1:52.3,TR-M6,-,Day-0 V5 clip if it passes.
 42,arrow storm,TT-WAR-02,shot,1:53.8,1.5,1:55.3,best 1.5 s inside 0.3-7.7 (avoid the last 0.3 s),1.0,whip,new,-,-,2.39,WAR_DUST,-,SFX_ARROW_CLOUD@1:53.8,TR-M6,-,
 43,grandsire fights,TT-WAR-01,shot,1:55.3,1.5,1:56.8,best 1.8 s inside 0.3-5.7 (avoid the last 0.3 s),1.2,cut,new,-,-,2.39,WAR_DUST,-,SFX_ARROWS_RAPID@1:55.3,TR-M6,-,

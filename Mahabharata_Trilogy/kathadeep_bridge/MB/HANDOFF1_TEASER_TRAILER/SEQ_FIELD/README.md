@@ -21,7 +21,7 @@ id: HT1-SQ_FIELD-README · version: 1.0 · date: 2026-12-05 · status: READY
 
 ## Risks and fallbacks (from shots.csv)
 
-- **TT-FLD-03**: med: horse count and canopy drift; attach the chariot plate
+- **TT-FLD-03**: med: horse count; the chariot must match its LOCKED plate and FLD-08/09 (B55)
 - **TT-FLD-08**: med: model may invent a deity figure; fallback: crop to the banner and light
 - **TT-FLD-11**: med: fingers and string (count them); fallback: FLD-09 alone
 - **TT-FLD-11V**: med: fingers and string (count them); fallback: FLD-09 alone

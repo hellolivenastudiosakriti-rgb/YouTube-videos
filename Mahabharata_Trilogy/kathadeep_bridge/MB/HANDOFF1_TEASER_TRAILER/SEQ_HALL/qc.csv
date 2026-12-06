@@ -38,8 +38,8 @@ TT-HALL-04,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in
 TT-HALL-04,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
 TT-HALL-04,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
 TT-HALL-04,TEXT,"no letters, logos or modern objects anywhere",none visible
-TT-HALL-04,S1,three named elders distinct,true in the chosen take
-TT-HALL-04,S2,about thirty kings,true in the chosen take
+TT-HALL-04,S1,"three named elders distinct, each on his own lion-throne, never on steps",true in the chosen take
+TT-HALL-04,S2,about thirty kings on their own seats,true in the chosen take
 TT-HALL-04,S3,sweat on Bhishma,true in the chosen take
 TT-HALL-04,S4,Vidura holds head,true in the chosen take
 TT-HALL-05,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
@@ -62,7 +62,7 @@ TT-HALL-06,TEXT,"no letters, logos or modern objects anywhere",none visible
 TT-HALL-06,WORDS,speech-to-text of the STS output equals the line,every word exact (lexicon respellings allowed)
 TT-HALL-06,LIPS,lips match the STS voice,no visible slip > 2 frames
 TT-HALL-06,SILENT,everyone else keeps lips closed,yes
-TT-HALL-06,S1,"Draupadi face (dusky-brown, very large lotus eyes)",true in the chosen take
+TT-HALL-06,S1,"Draupadi face as her LOCKED portrait (warm golden-brown, very large lotus eyes, blue-black hair)",true in the chosen take
 TT-HALL-06,S2,garment covers both shoulders,true in the chosen take
 TT-HALL-06,S3,15 words exact,true in the chosen take
 TT-HALL-06,S4,dignity,true in the chosen take
@@ -114,7 +114,7 @@ TT-HALL-11,S1,exactly five brothers,true in the chosen take
 TT-HALL-11,S2,"twins look different (Nakula: long loose wavy hair, blue-and-white",true in the chosen take
 TT-HALL-11,S3,"Sahadeva: a tight knot, close-cropped beard, white-and-ochre)",true in the chosen take
 TT-HALL-11,S4,Bhima biggest,true in the chosen take
-TT-HALL-11,S5,Arjuna dark-skinned,true in the chosen take
+TT-HALL-11,S5,Arjuna clean-shaven with a thin moustache,true in the chosen take
 TT-HALL-11,S6,Sahadeva's mole (if visible) on the same cheek as his LOCKED portrait,true in the chosen take
 TT-HALL-12,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
 TT-HALL-12,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
@@ -164,7 +164,7 @@ TT-HALL-06V,TEXT,"no letters, logos or modern objects anywhere",none visible
 TT-HALL-06V,WORDS,speech-to-text of the STS output equals the line,every word exact (lexicon respellings allowed)
 TT-HALL-06V,LIPS,lips match the STS voice,no visible slip > 2 frames
 TT-HALL-06V,SILENT,everyone else keeps lips closed,yes
-TT-HALL-06V,S1,"Draupadi face (dusky-brown, very large lotus eyes)",true in the chosen take
+TT-HALL-06V,S1,"Draupadi face as her LOCKED portrait (warm golden-brown, very large lotus eyes, blue-black hair)",true in the chosen take
 TT-HALL-06V,S2,garment covers both shoulders,true in the chosen take
 TT-HALL-06V,S3,15 words exact,true in the chosen take
 TT-HALL-06V,S4,dignity,true in the chosen take

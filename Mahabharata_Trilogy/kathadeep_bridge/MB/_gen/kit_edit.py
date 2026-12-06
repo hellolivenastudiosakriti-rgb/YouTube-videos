@@ -43,7 +43,7 @@ TEASER = [
     R('thousand suns', 'TT-FLD-08', 3.5, [('L09', 0.2)], fx=[('SFX_SUB_SWELL', 0.5)], lb='16:9', trans='flash'),
     R('he rises', 'TT-FLD-09', 2.0, note='He lifts Gandiva; no release here.'),
     R('the draw', 'TT-FLD-11', 1.7, fx=[('SFX_BOW_DRAW', 0.0), ('SFX_BOW_TWANG', 1.4)], note='Slow motion: the string comes back; release into the flare.'),
-    R('arrow', 'TT-WAR-14', 1.5, fx=[('SFX_ARROW_WHISTLE', 0.0)], trans='flash', speed='1.0>2.2', lb='16:9', note='Arrow-cam: slow, then the ramp; cut before anything is struck.'),
+    R('arrow', 'TT-WAR-14', 1.5, fx=[('SFX_ARROW_WHISTLE', 0.0)], trans='flash', speed='1.0>2.2', lb='16:9', note='The Mahendra arrow (B56): slow, then the ramp; cut on the white flash, before anything lands.'),
     R('title', 'TITLE', 4.0, [('L10', 2.5)], fx=[('SFX_TITLE_HITS', 0.0)], lb='16:9', note='L10 starts after the five hits, over the held title, and runs on over the card (B44).'),
     R('release', 'CARD-5', 2.7, lb='-'),
     R('stinger', 'TT-NGT-03', 7.4, [('L11', 1.7)], note='He ends L10 on screen, then L11 in the same whisper; the tear runs on the last words.'),
@@ -96,7 +96,7 @@ TRAILER = [
     R('he rises', 'TT-FLD-09', 2.0),
     R('the draw', 'TT-FLD-11', 2.0, fx=[('SFX_BOW_DRAW', 0.0), ('SFX_BOW_TWANG', 1.7)], note='Release into the flare.'),
     # WAR montage (music and sound only)
-    R('arrow', 'TT-WAR-14', 1.5, fx=[('SFX_ARROW_WHISTLE', 0.0)], trans='flash', speed='1.0>2.2', lb='16:9', note='Arrow-cam; cut before anything is struck.'),
+    R('arrow', 'TT-WAR-14', 1.5, fx=[('SFX_ARROW_WHISTLE', 0.0)], trans='flash', speed='1.0>2.2', lb='16:9', note='The Mahendra arrow (B56); cut on the white flash, before anything lands.'),
     R('volley', 'TT-WAR-12', 1.5, fx=[('SFX_VOLLEY', 0.0)], note='Day-0 V5 clip if it passes.'),
     R('arrow storm', 'TT-WAR-02', 1.5, fx=[('SFX_ARROW_CLOUD', 0.0)], trans='whip'),
     R('grandsire fights', 'TT-WAR-01', 1.5, fx=[('SFX_ARROWS_RAPID', 0.0)], speed='1.2'),
@@ -473,7 +473,7 @@ DAY0 = [
     ('K4', 'Flow Omni 1.2', 'W1', 'TT-HALL-09', 'Camera craft: Dutch angle held for the whole clip', 'The tilt stays about ten degrees and does not level out', 'Keep AN_DUTCH', 'Tilt in the edit (rotate 8 degrees and crop) instead', 'dutch rule'),
     ('C10v', 'Vids', 'W3', 'TT-RISE-03', 'Same as C10 on Vids', 'As C10', 'Pick the better platform', '-', 'spectacle route'),
     # Craft v2 (5 Dec night): hidden joins, native slow motion, arrow-cam and native 9:16 (Flow Omni 1.2 credits, one take each)
-    ('K5', 'Flow Omni 1.2', 'W3', 'TT-WAR-14', 'Arrow-cam: a POV riding behind one arrow low over the plain', 'One arrow, the feathers stay the same, no morphing, no modern look; nothing is struck', 'Keep WAR-14 in the trailer, the teaser and the war reel', 'Drop WAR-14: the draw flashes straight into the title (teaser) or the volley (trailer)', 'arrow-cam route'),
+    ('K5', 'Flow Omni 1.2', 'W3', 'TT-WAR-14', 'The Mahendra arrow (B56): a POV riding behind one burning arrow that bursts into a net of fire-coloured arrows at dusk', 'One burning arrow first, then many; the first arrow keeps its shape; no figure in the sky; white flash before anything lands', 'Keep WAR-14 in the trailer, the teaser and the war reel', 'Drop WAR-14: the draw flashes straight into the title (teaser) or the volley (trailer)', 'arrow-cam route'),
     ('K6', 'Flow Omni 1.2', 'W2', 'TT-FLD-11', 'Slow-motion ECU: the string drawn and released, ending in a white flare', 'One string, one arrow, five fingers; true slow motion; the flare covers the frame in the last second', 'Keep the flash joins', 'Use FLD-09 alone; the edit makes the white frames', 'flash joins'),
     ('K7', 'Flow Omni 1.2', 'W2', 'TT-FLD-01', 'Join out: the aerial dives into dust that fills the frame in the last second', 'The dust covers the whole frame for at least 6 frames', 'Keep the dust wipes (FLD-01, EXL-01)', 'Hard cut; take the dust ending out of the prompt', 'element-wipe rule'),
     ('K8', 'Flow Omni 1.2', 'W1', 'TT-HALL-09', 'Join out: a courtier crosses close to the lens (body wipe) in the last second', 'The body covers the whole frame for at least 6 frames; the three faces before it stay right', 'Keep the body and pillar wipes (HALL-09, HALL-04)', 'Hard cut; take the crossing out of the prompt', 'body-wipe rule'),

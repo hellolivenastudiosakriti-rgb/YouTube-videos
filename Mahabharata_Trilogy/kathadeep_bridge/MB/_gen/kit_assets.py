@@ -9,10 +9,12 @@ PHOTO = ("Photorealistic: a real Indian actor photographed on a large-format cin
          "writing anywhere.")
 
 def portrait(body):
+    # "beard" only where a beard is wanted: the word alone pulls one onto a clean-shaven face (B54)
+    hair = 'hair and ornaments' if ('clean-shaven' in body or 'woman' in body) else 'hair, beard and ornaments'
     return ("Waist-up character reference portrait of " + body + ", standing straight and facing the camera with "
             "the head turned slightly to the left, calm neutral expression, arms relaxed and visible, on a plain "
             "mid-grey studio background, soft even key light from the front-left with gentle fill, every detail of "
-            "the face, skin, eyes, hair, beard and ornaments sharp. " + PHOTO)
+            "the face, skin, eyes, " + hair + " sharp. " + PHOTO)
 
 def fullbody(body, props):
     return ("Full-length character reference of the same person as the attached portrait: " + body + ", standing "
@@ -67,10 +69,10 @@ char('KRS_B', 'Krishna, envoy (Udyoga)', 'कृष्ण (दूत)',
      'a man of about forty-eight, blue-grey skin, gentle smile, gold crown with one peacock feather, vertical tilak, royal yellow silk with a dark-blue border, gold armlets, a single string of pearls, a long garland of forest flowers, two arms',
      'hands relaxed at his sides', 'variant of KRISHNA', 'TO_MAKE', 'Seen mostly from behind inside light (EXL-12). Attach locked KRISHNA images.', base='KRISHNA')
 char('ARJ_D', 'Arjuna, prince (dice hall, Khandava)', 'अर्जुन (राजकुमार)',
-     'Dark-skinned (shyama) lean man about 34, high lion-like shoulders, long arms, long lotus-shaped intense eyes, sharp straight nose, firm jaw, short trimmed black beard, hair tied high with a gold-threaded band; white and saffron cotton, gold armlets and earrings; bowstring calluses and thin scars on both forearms.',
-     'a lean dark-skinned Indian man of about thirty-four with high lion-like shoulders and long arms, long lotus-shaped eyes with intense focus, a sharp straight nose, a firm jaw, a short trimmed black beard, hair tied high with a gold-threaded band, white and saffron cotton garments, gold armlets and gold earrings, thin scars and bowstring calluses on both forearms',
+     'Tall, lean, broad-chested man about 34, warm medium-brown skin, high lion-like shoulders, very long arms; a striking heroic face: long lotus-shaped eyes with calm piercing focus, thick straight black brows, straight nose, high cheekbones, firm square jaw, clean-shaven with a thin black moustache; thick glossy black hair to the shoulders, the top tied in a high knot with a gold band; white silk, saffron upper cloth, gold armlets, collar and earrings; bowstring calluses and thin scars on both forearms.',
+     'a tall, lean, broad-chested Indian man of about thirty-four with warm medium-brown skin, high lion-like shoulders and very long arms, a striking heroic face with long lotus-shaped eyes of calm, piercing focus, thick straight black brows, a straight nose, high cheekbones and a firm square jaw, clean-shaven with a thin black moustache, thick glossy black hair falling to his shoulders with the top tied in a high knot by a gold band, a white silk lower garment and a saffron upper cloth, gold armlets, a gold collar and gold earrings, thin scars and bowstring calluses on both forearms',
      'holding a very tall dark bow upright in his left hand', 'ARJ_C (22), ARJ_E (41), ARJ_G (48 disguise), ARJ_H (48 war)', 'TO_MAKE',
-     'CE skin: shyama (dark). MB2 ARJUNA image is a candidate only; this CE design wins (A0 s4).')
+     'New design (owner, 6 Dec: the earlier Arjuna is not liked; owner photo 5 is no longer used; B54). CE skin: shyama (dark); a warm medium-brown is kept, the owner may ask for darker. Clean-shaven with a thin moustache: no brother looks like him.')
 char('ARJ_C', 'Arjuna as young brahmin (svayamvara)', 'अर्जुन (ब्राह्मण वेश)',
      'Same face as ARJ_D at about 22: wispy young beard, brahmin hair-knot, black deerskin upper wrap, plain white lower cloth, sacred thread, ash marks on forehead and arms.',
      'the same man at about twenty-two with a wispy young beard, hair in a brahmin topknot, a black deerskin upper wrap, a plain white lower cloth, a sacred thread across the chest, ash marks on forehead and arms',
@@ -84,14 +86,14 @@ char('ARJ_G', 'Arjuna at the Virata cattle raid', 'अर्जुन (बृह
      'the same man at forty-eight, clean-shaven, kohl-lined eyes, a long single braid down his back, large gold earrings, many white conch-shell bangles on both forearms, a red-bordered garment tied up for battle under a bronze-scaled cuirass, a warrior\'s proud bearing',
      'the very tall dark bow in his left hand', 'variant of ARJ_D', 'TO_MAKE', 'CE 4.36-4.61; respectful portrayal (MB2 rule 5). Battle dress over the disguise is a design choice (flag M).', base='ARJ_D')
 char('ARJ_H', 'Arjuna at war (Kirīṭī)', 'अर्जुन (किरीटी)',
-     'Same face as ARJ_D at 48: short beard with first grey at the temples, white cloth over the hair under a gold diadem, bronze-scaled armour over quilted cotton, two great quivers, the great bow; a white seashell conch at the belt.',
-     'the same man at forty-eight with a short beard and the first grey at the temples, a white cloth over the hair under a gold diadem, bronze-scaled armour over quilted white cotton, two great quivers on his back, a white seashell conch at his belt',
-     'the very tall dark bow studded with small gold bosses in his left hand', 'variant of ARJ_D', 'TO_MAKE', 'Kirīṭī = the diadem from Indra. Conch Devadatta (6.23.15).', base='ARJ_D')
+     'Same face as ARJ_D at 48, still in his prime: no grey, a few fine lines at the eyes, clean-shaven with the thin moustache; black hair tied up under a tall gold diadem set with pearls and rubies; bronze-scaled armour over quilted white cotton, gold armlets, two great quivers, the great bow; a white seashell conch with a silver band at the belt.',
+     'the same man at forty-eight, still in his prime with no grey hair and a few fine lines at the eyes, clean-shaven with the same thin black moustache, his thick black hair tied up under a tall gold diadem set with pearls and rubies, bronze-scaled armour over quilted white cotton, gold armlets, two great quivers on his back, a white seashell conch with a silver band at his belt',
+     'the very tall dark bow studded with small gold bosses in his left hand', 'variant of ARJ_D', 'TO_MAKE', 'Kirīṭī = the diadem from Indra. Conch Devadatta (6.23.15). New design with ARJ_D (B54): no grey hair, no head-cloth.', base='ARJ_D')
 char('DRP_C', 'Draupadi, single garment (dice hall)', 'द्रौपदी (एकवस्त्रा)',
-     'Tall woman about 35 with luminous deep dusky-brown skin, very large long lotus-petal eyes, strong dark brows, full lips, high forehead, extremely long black curling hair to the knees worn loose; one plain unbleached cotton garment draped fully over both shoulders to the ankles; no ornaments; regal upright bearing, red-rimmed burning eyes.',
-     'a tall Indian woman of about thirty-five with luminous deep dusky-brown skin, very large long eyes shaped like lotus petals, strong dark brows, full lips, a high forehead, and extremely long black curling hair reaching her knees worn loose, one plain unbleached cotton garment draped fully over both shoulders and wrapped down to the ankles, no ornaments, a regal upright bearing',
+     'Tall woman about 35 with the face of the owner\'s new reference (photo 11, B53): warm golden-brown skin, a soft oval face, high cheekbones, very large long lotus-petal eyes, finely arched dark brows, full lips; extremely long blue-black curling hair to the knees worn loose; a small red dot on the forehead; one plain unbleached cotton garment draped fully over both shoulders to the ankles; no ornaments; regal upright bearing, red-rimmed burning eyes.',
+     'a tall Indian woman of about thirty-five with warm golden-brown skin, a soft oval face with high cheekbones, very large long eyes shaped like lotus petals, finely arched dark brows, full lips, and extremely long blue-black curling hair reaching her knees worn loose, a small red dot on her forehead, one plain unbleached cotton garment draped fully over both shoulders and wrapped down to the ankles, no ornaments, a regal upright bearing',
      'hands at her sides', 'DRP_A (18 bride), DRP_B (30 empress)', 'TO_MAKE',
-     'CE 1.155.41-44 (dark, lotus eyes, curly hair); 2.60.15, 2.60.28 (single garment, hair loose). Dignified always; the disrobing is never shown.')
+     'CE 1.155.42 (dark, lotus-petal eyes, dark curly hair), 1.155.50 (named Krishnaa for her dark colour); 2.60.15, 2.60.28 (single garment, hair loose). Face and skin from the owner\'s new reference (owner, 6 Dec: not too dark; canon flag C4; B53). Dignified always; the disrobing is never shown.')
 char('DRP_A', 'Draupadi, bride (svayamvara)', 'द्रौपदी (स्वयंवर)',
      'Same face as DRP_C at about 18, radiant: knee-length curling hair woven with fresh flowers, red-bordered fine white silk, delicate gold ornaments; holds a long white flower garland.',
      'the same woman at about eighteen, radiant and regal, knee-length black curling hair woven with fresh white flowers, red-bordered fine white silk, delicate gold ornaments at ears, neck and wrists',
@@ -244,10 +246,11 @@ add('OBJ_CONCH_DEVADATTA', 'object', 'Devadatta', 'देवदत्त',
     'Large white natural seashell conch with a faint golden tint and a silver band.',
     plate('a large white natural seashell conch with a faint golden tint and a silver band at the mouth', 'side view'), '-', '-', 'TO_MAKE', "Arjuna's conch, CE 6.23.15.")
 add('OBJ_CHARIOT_ARJUNA', 'vehicle', "Arjuna's chariot", 'अर्जुन का रथ',
-    'Golden-brown carved wooden war chariot with ornate scrollwork, small tiered gold-dome canopy on four pillars, tall pole with an orange banner bearing an ape emblem, two large spoked wheels; four white horses.',
-    plate('a golden-brown carved wooden war chariot with ornate scrollwork, a small tiered gold-dome canopy on four slender pillars, a tall pole with an orange banner bearing an ape emblem, two large spoked wheels, yoked to four pure-white horses', 'three-quarter front view'),
-    plate('the same chariot with its four white horses seen from the side', 'side view'), '-', 'CANDIDATE',
-    'Reuse the existing CHARIOT images if the owner approves (they match). Ape banner = kapidhvaja.')
+    'Golden-brown carved wooden war chariot exactly as in frames F-TT-FLD-08 and F-TT-FLD-09 (owner, 6 Dec): ornate carving, a tall pole with an orange banner bearing an ape emblem, two large spoked wheels; four white horses.',
+    plate('exactly the golden-brown carved wooden war chariot in the attached frames: the same body shape, carving, colours, gold work, rails and canopy as they show, two large spoked wheels, a tall pole with an orange banner bearing an ape emblem, yoked to four pure-white horses with the same harness, nobody on it', 'three-quarter front view')
+    + ' Copy only the chariot and its horses: not the people, the sky, the light or the small star mark from the corner of any attached image.',
+    plate('the same chariot with its four white horses seen from the side', 'side view'), '-', 'TO_MAKE',
+    'Made again from the frames F-TT-FLD-08 and F-TT-FLD-09, the chariot the owner chose (6 Dec, B55); the earlier plate is retired. Ape banner = kapidhvaja.')
 add('OBJ_CHARIOT_BHISHMA', 'vehicle', "Bhishma's chariot", 'भीष्म का रथ',
     'Silver-white war chariot, two spoked wheels, four white horses, tall pole with a golden palm-tree banner with five stars.',
     plate('a silver-white war chariot with two large spoked wheels, yoked to four white horses, a tall pole with a golden palm-tree banner bearing five stars', 'three-quarter front view'), '-', '-', 'TO_MAKE', 'CE 6.17.18.')

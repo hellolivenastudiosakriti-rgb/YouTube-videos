@@ -1,5 +1,5 @@
 # CANON_POLICY: canon, flags and guardrails for Handoff 1
-id: HT1-CANON · version: 1.2 · date: 2026-12-05 · status: READY
+id: HT1-CANON · version: 1.3 · date: 2026-12-06 · status: READY
 
 ## 1. Source and flags
 - **Canon** is the constituted text of the BORI Critical Edition (owner's decision). Every line and card carries its `parva.adhyāya.śloka` in `lines.csv` / `cards.csv`. Verse references were checked against the CE e-text on 5 Dec [V].
@@ -57,6 +57,7 @@ Refrains R1-R3 ("तभी, संजय… मुझे विजय की आ
 | C1 | The CE names Kṛṣṇa dark ("kṛṣṇa", "śyāma"); the locked KRISHNA look has blue-grey skin and Viṣṇu's locked face | Locked look wins (owner decisions 1 Dec #7, 5 Dec U3). Dialogue never comments on his colour. |
 | C2 | Kṛṣṇa's voice: MB2 §11 lists an audition as pending; the owner decided on 1 Dec (#3) that it is the Katha Deep Rāma voice | The 1 Dec decision wins: KRISHNA is LOCKED in `voices.csv`. |
 | C3 | The CE names Arjuna śyāma (dark), and the kit's Yudhiṣṭhira is golden-fair; the owner's own photos (5 Dec, night) show Arjuna lighter and Yudhiṣṭhira darker | The owner's faces win (B27; `PHASE1_OWNER_FACES.md`). Dialogue never comments on skin colour. |
+| C4 | The CE names Draupadī śyāmā and calls her Kṛṣṇā for her dark colour (1.155.42, 1.155.50); the owner wants her not too dark (6 Dec) and gave a new image | The owner wins (B53): warm golden-brown skin and the face of the owner's image; the CE's blue-black curling hair, lotus-petal eyes and single garment stay. Dialogue never comments on skin colour. Note for C3 (6 Dec, B54): Arjuna's owner photo is no longer used; the new ARJ_D is warm medium-brown, and the owner may ask for darker. |
 
 ## 6. Spoiler and curiosity rules
 - Show questions, not answers: the Yakṣa's answer, Kṛṣṇa's whole answer to Arjuna and the outcome of the war are not told.
