@@ -1,5 +1,5 @@
 # BRAIN · LESSONS
-id: HT1-BRAIN-LESSONS · version: 1.8 · date: 2026-12-06 · status: READY
+id: HT1-BRAIN-LESSONS · version: 1.9 · date: 2026-12-06 · status: READY
 
 One line per lesson: what went wrong → the rule. Any agent proposes; the DIRECTOR appends.
 
@@ -62,3 +62,6 @@ One line per lesson: what went wrong → the rule. Any agent proposes; the DIREC
 | B34 | an SFX take of "five hits" was one hit with a ringing tail, and the title letters followed its echoes → build multi-hit sounds from one clean hit; a hit is a sharp rise in level, not a loud moment (build_edit 1.5 onsets) |
 | B35 | ffmpeg 6.1 ended amix at once when its first input was trimmed and delayed, so every ambience bed was lost and no error showed → a silent anchor is the first mix input; a test build checks each bus's length, not only the final loudness |
 | B36 | one Drive upload holds about 7.5 MB, and the pack zip was 7.9 MB → plan big deliveries in parts below that size, or another channel the owner picks |
+| B37 | Eleven Music sang a romanized word as nonsense (STT: मा अवारदर) and the Devanagari word clearly (महाभारत) → sung words in their own script; check every sung take with STT, letter by letter (`stt --stt-grain character`) |
+| B38 | the best drawn-out take was 1.6 s too long for its slot → shorten held notes by splicing inside the held vowels with short crossfades rather than time-stretching, which speeds up the vibrato |
+| B39 | asked for five hits in a four-hit sound, the hit detector took a ripple in the tail as the fifth → tell it how many hits each sound has (TITLE_N, build_edit 1.6) |

@@ -1,5 +1,5 @@
 # TEASER_PREVIEW: the complete teaser now, frames first, then clips
-id: HT1-TEASER-PREVIEW · version: 1.0 · date: 2026-12-06 · status: READY
+id: HT1-TEASER-PREVIEW · version: 1.1 · date: 2026-12-06 · status: READY
 
 The owner's order (6 Dec, night; B64-B67): give Arjuna his aura, bind Draupadī's hair in the hall, and show the complete teaser now, with every sound, so the owner can judge it while the laptop's week resets. The Brain made the sound (`<MB>\PACK`, B66). This page follows `TEASER_NOW.md` §3b (done: the storyboard the owner saw) and replaces its §4 (the animatic STOP) and, for the preview, `TEASER_AFTER_OK.md` §5-7. `TEASER_NOW.md` §0, §8 and §9 still hold, except STOP 3 (B67: the owner's message is the OK for Vids).
 
@@ -7,7 +7,7 @@ The laptop has about 5% of its week [owner, 6 Dec]. Frames cost no credits, so: 
 
 ## 0. Start
 1. `TEASER_NOW.md` §0 (restore, pull, check_kit READY, memory: B64-B67 and the top CHANGELOG line).
-2. **The pack (B66):** once the owner has put `MB_TEASER_PACK_2026-12-06.zip` on the laptop, extract it into `<MB>\` so that `<MB>\PACK\voice\L08.mp3` exists, then `git restore .` (the zip carries its own copy of the pack's README). `<MB>\PACK\PACK.csv` lists every file with its size and sha256. No pack yet: carry on; the build fills the gaps with silence and lists them.
+2. **The pack (B66):** once the owner has put `MB_TEASER_PACK_2026-12-06.zip` on the laptop, extract it into `<MB>\` so that `<MB>\PACK\voice\L08.mp3` exists, then `git restore .`. `<MB>\PACK\PACK.csv` lists every file with its size and sha256. No pack yet: carry on; the build fills the gaps with silence and lists them.
 3. `python tools\build_edit.py TR_06 --selftest` (a 6.00 s file, 0 missing). An error: STOP, send its last lines to the Brain.
 
 ## 1. Arjuna's aura (B64): two portraits only
@@ -27,8 +27,8 @@ The laptop has about 5% of its week [owner, 6 Dec]. Frames cost no credits, so: 
 
 ## 3. Build from frames (no credits)
 `python tools\build_edit.py TEASER --mode draft --finish film --preset veryfast --out <MB>\media\TEASER_preview.mp4`
-- A missing clip shows its frame with the shot's camera move; the pack gives every voice, sound, bed and music cue; a short shake on the hits; the title on its five hits. About 5-15 min [E].
-- Read the first lines of `TEASER_preview.report.md`: about 95 s, about -14 LUFS, `audio pack: … (35 files used)`. A pack file missing: say which.
+- A missing clip shows its frame with the shot's camera move; the pack gives every voice, sound, bed and music cue; a short shake on the hits; the title sung, its letters on four hits (B68). About 5-15 min [E].
+- Read the first lines of `TEASER_preview.report.md`: about 95 s, about -14 LUFS, `audio pack: … (38 files used)`. A pack file missing: say which.
 - Tell the owner in 1-2 lines (Hinglish), with the path: the whole teaser from frames, with full sound; clips follow. Not a STOP: go on with §4.
 
 ## 4. Clips on Vids, as the week allows

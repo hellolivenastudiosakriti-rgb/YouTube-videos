@@ -50,7 +50,8 @@ t,type,id,speaker,what,length,level,note
 1:14.1,SFX,SFX_BOW_TWANG,-,"A powerful longbow releasing: a deep string twang and the fast whoosh of a heavy arrow leaving. High-end cinema sound design, clean, wide st",2,-24,the draw
 1:14.4,SFX,SFX_ARROW_WHISTLE,-,"A single arrow whistling upward, fast and away. High-end cinema sound design, clean, wide stereo, no music, no voices.",1.5,-24,arrow
 1:14.4,AMB,AMB_BATTLE_DAY,-,bed under TT-WAR-14 for 1.5 s,1.5,-30,crossfade 0.3 s
-1:15.9,SFX,SFX_TITLE_HITS,-,"Five massive ceremonial drum hits, evenly spaced about half a second apart and all within the first 2.5 seconds, each deeper and bigger than",6,-24,title
-1:18.4,LINE-OFF,L10,DHR_C,"धर्मक्षेत्रे कुरुक्षेत्रे… किमकुर्वत, संजय?",5.63,-17 LUFS (narration above all),"a dry old whisper, close to the microphone"
+1:15.9,SFX,SFX_TITLE_HITS_CHANT,-,"Four massive ceremonial drum hits on the four syllables of the sung title, about a second apart, each deeper and bigger than the last, the f",6,-24,title
+1:15.9,VOX,VOX_TITLE,-,"One deep, powerful male voice sings a single word, Mahabharat, slowly and grandly, every syllable stretched long (Maa, haa, bhaa, raat), lik",7,-16,title
+1:19.0,LINE-OFF,L10,DHR_C,"धर्मक्षेत्रे कुरुक्षेत्रे… किमकुर्वत, संजय?",5.63,-17 LUFS (narration above all),"a dry old whisper, close to the microphone"
 1:22.6,AMB,AMB_NIGHT_ROOM,-,bed under TT-NGT-03 for 7.4 s,7.4,-30,crossfade 0.3 s
-1:24.3,LINE-OFF,L11,DHR_C,"धर्मक्षेत्र, कुरुक्षेत्र में… उन्होंने क्या किया, संजय?",5.5,-17 LUFS (narration above all),"the same whisper, breaking on ""क्या किया"""
+1:24.8,LINE-OFF,L11,DHR_C,"धर्मक्षेत्र, कुरुक्षेत्र में… उन्होंने क्या किया, संजय?",4.99,-17 LUFS (narration above all),"the same whisper, breaking on ""क्या किया"""

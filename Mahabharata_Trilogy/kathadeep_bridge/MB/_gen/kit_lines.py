@@ -33,7 +33,7 @@ line('L09', 'KRISHNA', 'OFF', 'मैं काल हूँ — लोकों
 line('L10', 'DHR_C', 'OFF', 'धर्मक्षेत्रे कुरुक्षेत्रे… किमकुर्वत, संजय?', '6.23.1', 'V',
      'a dry old whisper, close to the microphone', 0.78, note='Abridged verse (pādas a, b, d). Pace from the locked voice: the tool take ran 5.6 s; keep a take of 5.6 s or less (B44).')
 line('L11', 'DHR_C', 'OFF', 'धर्मक्षेत्र, कुरुक्षेत्र में… उन्होंने क्या किया, संजय?', '6.23.1', 'V',
-     'the same whisper, breaking on "क्या किया"', 1.4, note='Hindi meaning of L10 in the same voice (U5). Pace from the locked voice: the audition take ran 6.0 s; keep a take of 5.5 s or less (B44).')
+     'the same whisper, breaking on "क्या किया"', 1.56, note='Hindi meaning of L10 in the same voice (U5). Pace from the locked voice: the audition take ran 6.0 s; the picked take (B66) runs 4.86 s; keep a take of 5.0 s or less (B44, B68: the sung title needs the time).')
 line('W01', 'X_KINGS', 'WALLA', 'धिक्… धिक्…', '2.58.38', 'V', 'three or four old men, low, overlapping, under the picture', 1.0,
      note='Layer of 3-4 elder voices (TTS), at -30 LUFS under HALL-04.')
 
@@ -82,7 +82,7 @@ card('CARD-1', 'एक प्रश्न,', '-', 'NR')
 card('CARD-2', 'जिसका उत्तर…', '-', 'NR')
 card('CARD-3', '…अठारह अक्षौहिणी ने दिया।', '1.1.158; 1.2.10', 'NR', 'Marketing line built on the CE count.')
 card('CARD-4', 'हर युद्ध एक प्रश्न से शुरू होता है।', '-', 'NR')
-card('TITLE', 'महाभारत', '-', 'NR', 'Hand-lettered title; five drum hits म-हा-भा-र-त.')
+card('TITLE', 'महाभारत', '-', 'NR', 'Hand-lettered title; five drum hits म-हा-भा-र-त. The teaser: sung, on four hits, र and त together (B68).')
 card('CARD-5', 'भाग १ — जल्द', '-', 'NR', 'Under it, small: "महाभारत के समीक्षित संस्करण (BORI) पर आधारित". Film-1 subtitle only after owner OK.')
 card('CARD-A', 'अठारह अक्षौहिणी।', '1.2.10', 'NR')
 card('CARD-R', 'महाभारत · भाग १ · जल्द', '-', 'NR', 'Trailer release card; add the date when fixed.')
@@ -104,7 +104,7 @@ card('DISC-S', 'महाभारत (समीक्षित संस्क�
 # ("[delivery] text"); these three need a tag inside the line or match the take the owner picked (audition take 5, B40).
 V3_EXACT = {
     'L10': '[a dry old whisper, trembling] धर्मक्षेत्रे कुरुक्षेत्रे… किमकुर्वत, संजय?',
-    'L11': '[voice breaking] धर्मक्षेत्र, कुरुक्षेत्र में, उन्होंने क्या किया, संजय?',   # a comma, not the ellipsis: the take must fit 5.5 s
+    'L11': '[voice breaking] धर्मक्षेत्र, कुरुक्षेत्र में, उन्होंने क्या किया, संजय?',   # a comma, not the ellipsis: the take must fit 5.0 s (B68)
     'TL09': '[heavy] तभी, संजय… [a long pause] मुझे विजय की आशा न रही।',
 }
 for _x in L:

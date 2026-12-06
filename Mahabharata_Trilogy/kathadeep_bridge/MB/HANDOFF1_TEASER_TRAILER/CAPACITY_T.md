@@ -41,6 +41,6 @@ Worst case (both fallbacks): about 2532 credits of about 4,000 a month (Google A
 - OFF lines (TTS, 3 candidates for the pick + 2 retakes): about 4525 characters.
 - Auditions: 12 characters × 3 voices × their own line: about 3,000 characters.
 - STS for 14 ON lines × 2 takes and STT readbacks: billed by audio length (a few thousand credits) [E].
-- New sounds: 26 (reuse 26 made on 30 Nov). About 218 s of generation [E].
+- New sounds: 28 (reuse 26 made on 30 Nov). About 231 s of generation [E].
 
 Music: our own AI music, 11 cues (teaser 4, trailer 7): Flow Music first; ElevenLabs Music as the option, made by hand in its app (el_capped.py has no music command). Never another creator's music.

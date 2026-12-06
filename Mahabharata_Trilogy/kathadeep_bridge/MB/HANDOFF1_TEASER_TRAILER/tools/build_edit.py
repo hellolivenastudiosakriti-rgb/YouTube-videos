@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """build_edit.py: build an animatic, draft or final of any Handoff-1 edit straight from the kit's CSV files.
-id: HT1-TOOL-BUILD · version: 1.5 · date: 2026-12-06 · status: READY
+id: HT1-TOOL-BUILD · version: 1.6 · date: 2026-12-06 · status: READY
 
 Needs Python 3.9+, ffmpeg and ffprobe on PATH, and Chrome or Edge (Devanagari cards are typeset by headless Chrome).
 No network, no keys. It only reads the kit and the media folder and writes the output file and a report.
@@ -32,8 +32,10 @@ Media folder, everything named by id (BUILD_SPEC.md §2):
   plate/TT-GFX-01.mp4 optional ember plate (else the clip of TT-GFX-01)
 Audio pack (v1.5, --pack, default <kit>/../PACK): the Brain's picked voices, temp voices, sounds, music cut to the picture and the
   plate, in the same folders. A file in the media folder always wins over the pack. PACK/README.md says what is in it.
-Camera FX (v1.5, --shake): a short decaying shake on the hits (sub hits, the fist on the chest, the five title hits, the bow),
+Camera FX (v1.5, --shake): a short decaying shake on the hits (sub hits, the fist on the chest, the title hits, the bow),
   a slow rumble under the sub swell; applied under the letterbox, so the bars never move.
+Sung title (v1.6, B68): a title row may carry SFX_TITLE_HITS_CHANT (four hits on the syllables of VOX_TITLE) instead of
+  SFX_TITLE_HITS; the letters follow that row's own hits, and र and त appear together on the last one.
 """
 import argparse, csv, glob, hashlib, io, json, math, os, re, shutil, struct, subprocess, sys, tempfile, wave
 from pathlib import Path
@@ -51,6 +53,8 @@ SHAKE = {'SFX_SUB_HIT': ('hit', 0.0070, 0.20, 11.0, 0.0), 'SFX_CHEST_HIT': ('hit
          'SFX_BOW_DROP': ('hit', 0.0030, 0.15, 13.0, 0.0), 'SFX_BOW_TWANG': ('hit', 0.0035, 0.12, 15.0, 0.0),
          'SFX_DICE': ('hit', 0.0015, 0.10, 16.0, 0.35), 'SFX_SUB_SWELL': ('rumble', 0.0030, 1.10, 7.0, 0.6)}
 TITLE_SHAKE = [0.0040, 0.0050, 0.0060, 0.0070, 0.0110]   # one per akshara, the fifth the biggest
+TITLE_N = {'SFX_TITLE_HITS': 5, 'SFX_TITLE_HITS_CHANT': 4}   # v1.6: hits in each title sound; fewer hits than letters: the last letters share the last hit
+TITLE_DEFAULT = {'SFX_TITLE_HITS': [0.0, 0.45, 0.9, 1.35, 1.8], 'SFX_TITLE_HITS_CHANT': [0.1, 1.05, 2.0, 2.75]}
 # v1.5 camera move on a frame that stands in for a missing clip: (zoom at start, zoom at end, x drift, y drift), drift -1..1 of the margin
 MOVES = {'MV_STATIC': (1.02, 1.045, 0, 0), 'MV_CREEP': (1.0, 1.05, 0, 0), 'MV_PUSH_IN': (1.0, 1.10, 0, 0), 'MV_PULL_OUT': (1.10, 1.0, 0, 0),
          'MV_CRANE_OUT': (1.10, 1.0, 0, 0.4), 'MV_TRACK_REV': (1.08, 1.0, 0, 0), 'MV_PAN': (1.08, 1.08, 1, 0), 'MV_TRACK_SIDE': (1.08, 1.08, 1, 0),
@@ -580,17 +584,26 @@ class Builder:
                 if i in SHAKE:
                     sh, a, tau, fq, d = SHAKE[i]
                     out.append((t + d, sh, a * self.W, tau, fq))
-                elif i == 'SFX_TITLE_HITS':
-                    for k, h in enumerate(self.title_times()):
-                        out.append((t + h, 'hit', TITLE_SHAKE[min(k, 4)] * self.W, 0.16, 12.0))
+                elif i.startswith('SFX_TITLE_HITS'):
+                    hs = sorted(set(self.title_times(i)))
+                    for k, h in enumerate(hs):   # the last hit of a title sound is always the biggest
+                        out.append((t + h, 'hit', TITLE_SHAKE[4 if k == len(hs) - 1 else min(k, 3)] * self.W, 0.16, 12.0))
         self._hits = out
         return out
 
-    def title_times(self):
+    def title_times(self, sid='SFX_TITLE_HITS'):
+        """The times of the five letters म हा भा र त, from the hits of the row's title sound (v1.6: per sound id)."""
         if self.title_hits is None:
-            fx = self.media.audio('sfx', 'SFX_TITLE_HITS')
-            self.title_hits = (onsets(fx, 5, self.tmp) if fx else None) or [0.0, 0.45, 0.9, 1.35, 1.8]
-        return self.title_hits
+            self.title_hits = {}
+        if sid not in self.title_hits:
+            fx = self.media.audio('sfx', sid)
+            n = TITLE_N.get(sid, 5)
+            t = (onsets(fx, n, self.tmp) if fx else None) or list(TITLE_DEFAULT.get(sid, TITLE_DEFAULT['SFX_TITLE_HITS']))
+            self.title_hits[sid] = t + [t[-1]] * (5 - len(t))
+        return self.title_hits[sid]
+
+    def title_id(self, r):
+        return next((i for i, t in r['fx'] if i.startswith('SFX_TITLE_HITS')), 'SFX_TITLE_HITS')
 
     def shake(self, t0, t1):
         """A crop that moves the picture on the hits between absolute times t0 and t1 (t = seconds since the segment's first frame)."""
@@ -689,7 +702,8 @@ class Builder:
         g = ['[0:v]%s[b0]' % ','.join(self.vf_base(r['vx'], '-'))]
         times = [0.0] * len(pngs)
         if r['src'] == 'TITLE':
-            times = self.title_times()
+            times = self.title_times(self.title_id(r))
+            times = times + [times[-1]] * (len(pngs) - len(times))
             # the title row's sound starts at the row start (fx offset 0.0 in every plan)
         last = 'b0'
         for k, p in enumerate(pngs):
@@ -1056,6 +1070,9 @@ def selftest_media(kit_root, edit, folder):
             if not p.exists():
                 if i == 'SFX_TITLE_HITS':
                     run(['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', "aevalsrc='0.9*sin(2*PI*60*t)*exp(-12*mod(t,0.5))*lt(t,2.5)':s=48000:d=4", str(p)])
+                elif i == 'SFX_TITLE_HITS_CHANT':   # four hits on 0.1, 1.05, 2.0 and 2.75 s, like the sung title
+                    run(['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', "aevalsrc='0.9*sin(2*PI*60*t)*(exp(-12*abs(t-0.1))*gte(t,0.1)+exp(-12*abs(t-1.05))*gte(t,1.05)"
+                         "+exp(-12*abs(t-2.0))*gte(t,2.0)+exp(-6*abs(t-2.75))*gte(t,2.75))':s=48000:d=5", str(p)])
                 else:
                     tone(p, 1.5, 880)
     for c in cues:

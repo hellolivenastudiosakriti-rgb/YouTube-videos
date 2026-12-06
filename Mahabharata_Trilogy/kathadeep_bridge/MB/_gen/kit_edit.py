@@ -44,9 +44,9 @@ TEASER = [
     R('he rises', 'TT-FLD-09', 2.0, note='He lifts Gandiva; no release here.'),
     R('the draw', 'TT-FLD-11', 1.7, fx=[('SFX_BOW_DRAW', 0.0), ('SFX_BOW_TWANG', 1.4)], note='Slow motion: the string comes back; release into the flare.'),
     R('arrow', 'TT-WAR-14', 1.5, fx=[('SFX_ARROW_WHISTLE', 0.0)], trans='flash', speed='1.0>2.2', lb='16:9', note='The Mahendra arrow (B56): slow, then the ramp; cut on the white flash, before anything lands.'),
-    R('title', 'TITLE', 4.0, [('L10', 2.5)], fx=[('SFX_TITLE_HITS', 0.0)], lb='16:9', note='L10 starts after the five hits, over the held title, and runs on over the card (B44).'),
+    R('title', 'TITLE', 4.0, [('L10', 3.05)], fx=[('SFX_TITLE_HITS_CHANT', 0.0), ('VOX_TITLE', 0.0)], lb='16:9', note='The title sung, drawn out (B68): मा… हा… भा… रत on silence, one drum hit and one letter on each syllable (र and त together). L10 starts as the word ends, over the held title, and runs on over the card (B44).'),
     R('release', 'CARD-5', 2.7, lb='-'),
-    R('stinger', 'TT-NGT-03', 7.4, [('L11', 1.7)], note='He ends L10 on screen, then L11 in the same whisper; the tear runs on the last words.'),
+    R('stinger', 'TT-NGT-03', 7.4, [('L11', 2.25)], note='He ends L10 on screen, then L11 in the same whisper; the tear runs on the last words.'),
     R('disclaimer', 'DISC', 5.0, lb='-', note='Not counted in the 90 s.'),
 ]
 
@@ -278,6 +278,8 @@ SFX_TAIL = 'High-end cinema sound design, clean, wide stereo, no music, no voice
 SND = []
 def snd(id_, typ, prompt, sec, reuse='NEW', loop=False, level='-24', seqs='', note=''):
     tail = SFX_TAIL if typ != 'WALLA' else 'High-end cinema sound design, clean, wide stereo, no music, indistinct, no clear words.'
+    if typ == 'VOX':   # B68: a sung title, made with Eleven Music (el_capped.py music <id>), not a sound effect
+        tail = 'Studio quality, clean, wide stereo, no other words.'
     SND.append(dict(id=id_, type=typ, prompt=prompt.rstrip('.') + '. ' + tail, sec=sec, loop='yes' if loop else 'no',
                     reuse=reuse, level_lufs=level, seqs=seqs, notes=note))
 snd('AMB_HALL', 'AMB', 'Vast royal stone hall in the late afternoon: a soft airy room tone, faint rustle of silk, an occasional creak of a wooden seat, the soft hiss of distant oil lamps, nobody speaking', 20, 'SFX_AMB_ROOM_TONE (check)', True, '-30', 'SQ_HALL')
@@ -328,6 +330,8 @@ snd('SFX_VOLLEY', 'SFX', 'Hundreds of bows drawn together creaking, then all rel
 snd('SFX_EMBER_CRACKLE', 'SFX', 'A soft crackle of glowing embers and a low warm wind, intimate and quiet', 8, seqs='SQ_GFX')
 snd('SFX_SUB_HIT', 'SFX', 'A huge deep cinematic impact boom with a long dark tail', 3, 'SFX_TRL_BRAAM / SFX_TRL_SUBDROP', seqs='EDIT')
 snd('SFX_TITLE_HITS', 'SFX', 'Five massive ceremonial drum hits, evenly spaced about half a second apart and all within the first 2.5 seconds, each deeper and bigger than the last, the fifth with a long thunderous tail', 6, seqs='EDIT', note='One hit per syllable म-हा-भा-र-त; the title letters appear on the hits.')
+snd('VOX_TITLE', 'VOX', 'One deep, powerful male voice sings a single word, Mahabharat, slowly and grandly, every syllable stretched long (Maa, haa, bhaa, raat), like an ancient Indian temple chant on three notes in the manner of a Vedic recitation: it rises on bhaa, holds the last syllable long and lets it fall away. Only a low tanpura drone under the voice and a vast stone temple reverb; no drums, no other instruments, no choir', 7, level='-16', seqs='EDIT', note='B68: the title sung, drawn out, in the spirit of the old films the owner showed; our own tune (three Vedic tones), no melody, words or recording taken from any film or serial. Made by el_capped.py music VOX_TITLE --plan (the word in the plan lines).')
+snd('SFX_TITLE_HITS_CHANT', 'SFX', 'Four massive ceremonial drum hits on the four syllables of the sung title, about a second apart, each deeper and bigger than the last, the fourth with a long thunderous tail', 6, seqs='EDIT', note='B68: rebuilt by the Brain from the first hit of SFX_TITLE_HITS, on the syllables of VOX_TITLE (0.10, 1.05, 2.00, 2.75 s); the letters म, हा, भा, then र and त together, appear on the hits.')
 snd('SFX_CONCH_FINAL', 'SFX', 'One single colossal seashell conch blast in total silence, raw and close, with a vast echo', 4, 'SFX_CONCH_FAR (check)', seqs='EDIT')
 snd('SFX_REVERSE_WHOOSH', 'SFX', 'A soft reverse whoosh that sucks into a hard cut', 1.5, 'SFX_TRL_WHOOSH', seqs='EDIT')
 snd('WALLA_LAUGH', 'WALLA', 'Two deep male voices laughing loudly and mockingly in a large stone hall, one booming, one cold', 3, 'NEW', level='-26', seqs='SQ_HALL', note='Exception to the SFX tail: voices wanted, no words.')
@@ -346,7 +350,7 @@ cue('TZ-M2', 'TEASER', 'no answer', 0.0, 'card 2', 1.5,
     'Grave, aching Indian cinematic cue: a solo sarangi lament over a low drone for 8 seconds, then deep dhol and nagara drums enter and build in power for 10 seconds into one massive hit; 19 seconds; ' + MUS_TAIL)
 cue('TZ-M3', 'TEASER', 'armies', 0.0, 'title', 4.0,
     'Epic Indian war anthem: thunderous dhol, nagara and pakhawaj, low brass and a driving string ostinato rising for 9 seconds; a sudden drop to a single drone for 10 seconds; then a vast swell of strings, brass and shimmering cymbals rising to a blinding peak for 12 seconds; ending on five huge separate drum hits with a long tail; 36 seconds; ' + MUS_TAIL,
-    'Drop on "bow slips"; the swell peaks on the release flash (arrow); the five hits may be the SFX_TITLE_HITS layer instead.')
+    'Drop on "bow slips"; the swell peaks on the release flash (arrow) and is cut clean there: the title is sung after it on its own four hits (VOX_TITLE, SFX_TITLE_HITS_CHANT; B68), so the take\'s end hits are not used.')
 cue('TZ-M4', 'TEASER', 'release', 0.0, 'stinger', 7.0,
     'A single low tanpura drone with a faint high bowed shimmer, still and ominous, fading to nothing; 10 seconds; ' + MUS_TAIL)
 cue('TR-M1', 'TRAILER', 'OPEN', 0.0, 'his eyes', 3.0,

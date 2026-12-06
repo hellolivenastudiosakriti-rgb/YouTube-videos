@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """el_capped.py: the only way agents call ElevenLabs (owner decision U7): a per-task cap, an account reserve and a ledger.
-id: HT1-TOOL-EL · version: 1.5 · date: 2026-12-06 · status: READY
+id: HT1-TOOL-EL · version: 1.6 · date: 2026-12-06 · status: READY
 
 The key is read from ELEVENLABS_API_KEY, or from the file named by ELEVENLABS_KEY_FILE (or --key-file). It is never printed,
 logged or written anywhere. A voice is found by its NAME: the speaker's row in the local cast file (voice_ids.local.csv, never
@@ -15,6 +15,9 @@ v1.5 (B66): music <cue> composes a cue of EDIT_*/music.csv with Eleven Music (in
 a WALLA line whose LOCKED row names several voices ("A; B") makes one take per voice (W01_v1.mp3, W01_v2.mp3 ...).
 plan <cue> asks Eleven Music for a composition plan (JSON, sections with lengths); music <cue> --plan <file> composes from a
 plan whose section lengths the Brain set to the picture (music cut to the edit, B66).
+v1.6 (B68): music and plan also take a VOX row of sounds.csv (a sung title): sung, not instrumental, takes into
+<media>/sfx/takes/<id>_t1.mp3 (or _p1 from a plan); the words go in the plan's `lines`.
+stt --stt-grain character gives every letter its time (where each syllable of the sung title starts).
 
   python el_capped.py quota
   python el_capped.py tts L09 --task S8-L09 --cap 600 --takes 3        -> <media>/voice/takes/L09_t1.mp3 ...
@@ -24,6 +27,7 @@ plan whose section lengths the Brain set to the picture (music cut to the edit, 
   python el_capped.py sfx SFX_DICE --task S9-SFX --cap 400 --takes 2    -> <media>/sfx/takes/SFX_DICE_t1.mp3 ...
   python el_capped.py isolate <file> --task S8-ISO --cap 500            -> <file>_iso.wav (echo or noise in a take)
   python el_capped.py music TZ-M3 --task S9-MUS --cap 9000 --takes 2    -> <media>/music/takes/TZ-M3_t1.mp3 ...
+  python el_capped.py music VOX_TITLE --task S9-VOX --cap 2000 --plan <plan.json>  -> <media>/sfx/takes/VOX_TITLE_p1.mp3 (sung)
   python el_capped.py plan TZ-M3 --task S9-MUS                          -> <media>/music/plans/TZ-M3_plan.json
   python el_capped.py music TZ-M3 --plan TZ-M3_sync.json --task S9-MUS  -> <media>/music/takes/TZ-M3_p1.mp3 (sections timed)
 Exit codes: 0 ok, 3 refused by the cap or the reserve (nothing was sent), 2 API or input error.
@@ -277,7 +281,7 @@ class EL:
     def stt(self, f):
         f = Path(f)
         before = self.guard(0)
-        body, ct = self.multipart(dict(model_id=self.a.stt_model, language_code='hin', timestamps_granularity='word', tag_audio_events='false'),
+        body, ct = self.multipart(dict(model_id=self.a.stt_model, language_code='hin', timestamps_granularity=self.a.stt_grain, tag_audio_events='false'),
                                   dict(file=(f.name, f.read_bytes(), 'audio/wav' if f.suffix == '.wav' else 'audio/mpeg')))
         data, h = self.req('POST', '/v1/speech-to-text', body, ct)
         stem = f.stem.replace('_sts', '')
@@ -310,20 +314,31 @@ class EL:
                      out=str(out.relative_to(self.media)), sha256=sha, request_id=h.get('request-id', ''), status='ok')
             print('ok', out.name)
 
-    def music(self, cue):
-        """v1.5: one cue of EDIT_*/music.csv, instrumental, the cue's length plus a 1.5 s tail (the edit fades or cuts it).
-        Eleven Music, self-serve terms [E, 6 Dec]: online use such as YouTube is allowed on a paid plan; film, TV and radio are not."""
+    def cue(self, cue):
+        """v1.6: a cue of EDIT_*/music.csv (instrumental) or a VOX row of sounds.csv (sung): (row, seconds, sung)."""
         rows = {}
         for p in sorted(self.kit.glob('EDIT_*/music.csv')):
             rows.update({r['cue']: r for r in read_csv(p)})
-        x = rows.get(cue) or sys.exit('Unknown cue %s' % cue)
-        sec = min(600.0, float(x['length']) + 1.5)
+        if cue in rows:
+            return rows[cue], min(600.0, float(rows[cue]['length']) + 1.5), False
+        snd = {r['id']: r for r in read_csv(self.kit / 'sounds.csv')}
+        if cue in snd and snd[cue]['type'] == 'VOX':
+            return snd[cue], min(60.0, float(snd[cue]['sec'] or 8)), True
+        sys.exit('Unknown cue %s (EDIT_*/music.csv, or a VOX row of sounds.csv)' % cue)
+
+    def music(self, cue):
+        """v1.5: one cue of EDIT_*/music.csv, instrumental, the cue's length plus a 1.5 s tail (the edit fades or cuts it).
+        v1.6: a VOX row of sounds.csv is sung (no force_instrumental); its takes go to <media>/sfx/takes/.
+        Eleven Music, self-serve terms [E, 6 Dec]: online use such as YouTube is allowed on a paid plan; film, TV and radio are not."""
+        x, sec, sung = self.cue(cue)
         plan = json.loads(Path(self.a.plan).read_text(encoding='utf-8')) if self.a.plan else None
         if plan:
             sec = sum(int(z['duration_ms']) for z in plan['sections']) / 1000.0
         for k in range(1, self.a.takes + 1):
             before = self.guard(sec * PER_SEC['music'])
             body = dict(prompt=x['prompt'], music_length_ms=int(sec * 1000), model_id='music_v1', force_instrumental=True)
+            if sung:
+                body.pop('force_instrumental')
             if plan:   # sections timed to the picture: the plan replaces prompt and length; each section keeps its length
                 body = dict(composition_plan=plan, model_id='music_v1', respect_sections_durations=True)
             try:
@@ -335,7 +350,7 @@ class EL:
                 for f in opt:
                     body.pop(f)
                 data, h = self.req('POST', '/v1/music?output_format=mp3_44100_192', body, timeout=600)
-            out = self.media / 'music' / 'takes' / ('%s_%s%d.mp3' % (cue, 'p' if plan else 't', k))
+            out = self.media / ('sfx' if sung else 'music') / 'takes' / ('%s_%s%d.mp3' % (cue, 'p' if plan else 't', k))
             sha = self.save(out, data)
             self.log(task=self.a.task, cmd='music-plan' if plan else 'music', asset=cue, model='music_v1', est=round(sec * PER_SEC['music']), cost=self.actual(h, before),
                      out=str(out.relative_to(self.media)), sha256=sha, request_id=h.get('request-id', ''), status='ok')
@@ -343,11 +358,7 @@ class EL:
 
     def plan(self, cue):
         """v1.5: a composition plan for a cue (sections, styles, lengths) to edit before composing; the plan itself costs nothing [E]."""
-        rows = {}
-        for p in sorted(self.kit.glob('EDIT_*/music.csv')):
-            rows.update({r['cue']: r for r in read_csv(p)})
-        x = rows.get(cue) or sys.exit('Unknown cue %s' % cue)
-        sec = min(600.0, float(x['length']) + 1.5)
+        x, sec, sung = self.cue(cue)
         self.guard(0)
         data, h = self.req('POST', '/v1/music/plan', dict(prompt=x['prompt'], music_length_ms=int(sec * 1000), model_id='music_v1'))
         out = self.media / 'music' / 'plans' / ('%s_plan.json' % cue)
@@ -375,7 +386,7 @@ def main():
     here = Path(__file__).resolve().parent
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('cmd', choices=['quota', 'tts', 'sts', 'stt', 'sfx', 'isolate', 'music', 'plan'])
-    ap.add_argument('target', nargs='?', help='line id (tts), shot id (sts), sound id (sfx), music cue (music) or a file (stt, isolate)')
+    ap.add_argument('target', nargs='?', help='line id (tts), shot id (sts), sound id (sfx), music cue or VOX sound (music, plan) or a file (stt, isolate)')
     ap.add_argument('--task', default=None, help='task id given by the DIRECTOR; the cap counts per task')
     ap.add_argument('--cap', type=int, default=1000, help='credits this task may spend in total (default 1000)')
     ap.add_argument('--reserve', type=int, default=20000, help='never let the account drop below this many characters')
@@ -384,6 +395,7 @@ def main():
     ap.add_argument('--src', default=None, help='sts: the chosen take (default <media>/clips/<shot>.mp4)')
     ap.add_argument('--plan', default=None, help='music: a composition plan (JSON) whose sections are timed to the picture')
     ap.add_argument('--stt-model', default='scribe_v2')
+    ap.add_argument('--stt-grain', default='word', choices=['word', 'character'], help='stt: v1.6 character = a time for every letter (the syllables of a sung title)')
     ap.add_argument('--kit', default=str(here.parent))
     ap.add_argument('--media', default=None)
     ap.add_argument('--cast', default=None, help='local cast file with voice ids (never committed)')

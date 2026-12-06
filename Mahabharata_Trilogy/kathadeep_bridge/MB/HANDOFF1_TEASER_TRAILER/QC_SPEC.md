@@ -1,5 +1,5 @@
 # QC_SPEC: acceptance of frames, clips, voices and builds
-id: HT1-QC · version: 1.1 · date: 2026-12-05 · status: READY
+id: HT1-QC · version: 1.2 · date: 2026-12-06 · status: READY
 
 Principle: machines check everything, eyes check what machines flag plus every hero shot's last third, and nobody checks their own work (MB1 §7B). QC_INSPECTOR runs the tools and flags; RED_TEAM judges taste, canon and faith; the owner approves at the gates.
 
@@ -40,7 +40,7 @@ Best identity first, then performance, then motion. Write the choice in `<media>
 
 ## 6. Builds (S10)
 `python tools/qc_clip.py TEASER_final.mp4 --build TEASER` then the 14 checks in `EDIT_TEASER/qc.csv` (same for the trailer):
-RUN runtime ±0.04 s · LUFS -14 ±0.5, true peak ≤ -1 dBTP · VOICE every line clear over music · BLACK only at the open and after the last frame · JOIN every flash, whip, wipe and dissolve where the plan puts it, never a black frame between shots · FREEZE none except title holds · WORDS STT of the mix equals the lines · CARDS spelling and Devanagari shaping · HITS title letters on the five hits · DIR screen direction · DISC present and verbatim · SUBS in sync, Sanskrit with meaning · CANON sign-off · FAITH RED_TEAM pass.
+RUN runtime ±0.04 s · LUFS -14 ±0.5, true peak ≤ -1 dBTP · VOICE every line clear over music · BLACK only at the open and after the last frame · JOIN every flash, whip, wipe and dissolve where the plan puts it, never a black frame between shots · FREEZE none except title holds · WORDS STT of the mix equals the lines · CARDS spelling and Devanagari shaping · HITS title letters on their hits (five; the teaser's sung title four, र and त on the last, B68) · DIR screen direction · DISC present and verbatim · SUBS in sync, Sanskrit with meaning · CANON sign-off · FAITH RED_TEAM pass.
 Cut-downs: the same checks against `CUTDOWNS/cutdowns.csv`; vertical masters also: faces inside the 9:16 crop (fix `v_crop_x`), subtitles clear of the platform buttons. Reels: every twin matches its 16:9 source (face, costume, light, action). Rotated masters (`--rotate`) are turned 90° clockwise like the reference reels: upright when the phone is turned a quarter to the left; check the title.
 
 ## 7. Owner review (S11)

@@ -1,7 +1,7 @@
 # CHECK_REPORT: execution-readiness test of Handoff 1
 id: HT1-CHECK · version: 1.1 · date: 2026-12-05 · status: READY
 
-Written by `tools/check_kit.py` from the files on disk. 184 files; 75 shots, 34 lines, 87 assets, 52 sounds.
+Written by `tools/check_kit.py` from the files on disk. 184 files; 75 shots, 34 lines, 87 assets, 54 sounds.
 
 | check | result | problems |
 |---|---|---|

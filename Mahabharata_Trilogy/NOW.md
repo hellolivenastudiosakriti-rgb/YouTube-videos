@@ -190,3 +190,12 @@
 * Preview (B67): owner ka sandesh hi Vids ka OK hai, animatic ka STOP nahi. `build_edit.py` 1.5 kisi bhi stage par poora teaser banata hai: clip nahi to uska frame camera move ke saath, har awaaz pack se, dhamakon par camera shake, title paanch dhamakon par. Pehle frames se ek build (bina credit), phir jaise clips aayein, dobara. Laptop ka hafta khatam ho to Plan B: `storyboard.py --vids TEASER --embed` ka page, jisse owner khud Vids par clips bana sake. Raasta: `TEASER_PREVIEW.md`.
 * Baaki: pack ka zip laptop tak kaise jaaye (Drive par ek baar mein nahi gaya); L09 ek baar kaan se suno (लोकों).
 * Files: `TEASER_PREVIEW.md`, `TEASER_NOW.md` 1.9, `TEASER_AFTER_OK.md` 1.1, `CINEMA_CRAFT/GRAND_LOOK.md` 1.1, `PHASE1_VERDICTS/D8_*.txt`, `MB/PACK/`; faisle B64-B67 `BRAIN_SEED/DECISIONS.md` (B47-B58 ab `DECISIONS_3.md` mein, bina badlaav).
+
+## Aakhir mein gaaya hua "महाभारत" (6 Dec, raat, sabse aakhir mein) — upar ke faisle nahi badle
+* Owner: aakhir mein "Mahabharat" purani filmon ki tarah kheench kar gaaya jaaye, lekin copyright ki tension na rahe. Owner ki 5 min ki purani recording Brain ko nahi mili (uploads aur Drive dono mein nahi); isliye andaaz us zamaane ki filmon jaisa, dhun apni (B68).
+* Ab teaser ke title par ek gehri purush awaaz "मा… हा… भा… रत" gaati hai: ek hi lamba sur, har akshar mein neeche se upar uthti hui, Vedic paath jaisi; neeche sirf tanpura aur mandir jaisi goonj. Eleven Music ka take C2, 3.0 s tak kaata (lambe swar ke andar jod, speed nahi badli). STT padhta hai "महाभारत" [V].
+* Chaar dhamake (SFX_TITLE_HITS_CHANT), har akshar par ek: म, हा, भा pehle teen par, र aur त saath chauthe par. L10 aur L11 0.55 s aage khiske (1:18.95, 1:24.85); L11 ki jagah 5.0 s, uska take 4.86 s; sab 1:30 se pehle khatam [V].
+* Test build: 95.00 s, -14.06 LUFS, 38 pack files [V]. Cut-downs aur reels mein paanch tez dhamake hi rahenge; trailer ka title tab gaaya jaayega jab uska music banega.
+* Copyright [E]: kisi shabd ko kheench kar gaane ka idea free hai, dhun nahi; hamari dhun ek sur ki, apni hai; kisi film ya serial ki dhun, shabd ya recording nahi li. Eleven Music: YouTube haan; film, TV, radio nahi.
+* Pack ab 8.2 MB (gaaye title ke saath), abhi laptop tak nahi gaya.
+* Files: `SOUND_BIBLE.md` 1.2, `LOOK_BIBLE.md` 1.5, `QC_SPEC.md` 1.2, `TEASER_PREVIEW.md` 1.1, `tools/` (build_edit 1.6, el_capped 1.6), `MB/PACK/`; faisla B68 `BRAIN_SEED/DECISIONS.md`.

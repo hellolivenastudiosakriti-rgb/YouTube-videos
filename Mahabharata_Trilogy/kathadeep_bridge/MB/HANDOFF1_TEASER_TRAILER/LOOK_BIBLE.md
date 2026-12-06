@@ -1,5 +1,5 @@
 # LOOK_BIBLE: picture rules for the teaser and trailer
-id: HT1-LOOK · version: 1.4 · date: 2026-12-06 · status: READY
+id: HT1-LOOK · version: 1.5 · date: 2026-12-06 · status: READY
 
 Standard: a colossal-budget live-action Indian epic. Real actors, real silk, cotton, gold and carved stone, motivated light, deep atmosphere. Every prompt in `shots.csv` already follows these rules; this page is for checking frames and for any repair.
 
@@ -36,7 +36,7 @@ Standard: a colossal-budget live-action Indian epic. Real actors, real silk, cot
 **Grading in post is matching, not restyling:** fix exposure, white balance and saturation between neighbours so a cut does not jump. No look LUT on top of the generated look. A light uniform grain in the final master is allowed to hide banding in NIGHT and on the cards.
 
 ## 3. Typography (BUILD_SPEC §4 builds it)
-- **Title "महाभारत":** Rozha One (open licence), molten-gold gradient #FFE3A6 → #FFB23F → #C9741E → #8A4B12 with a warm glow, on the ember plate. The five aksharas म · हा · भा · र · त appear one by one on the five drum hits of SFX_TITLE_HITS.
+- **Title "महाभारत":** Rozha One (open licence), molten-gold gradient #FFE3A6 → #FFB23F → #C9741E → #8A4B12 with a warm glow, on the ember plate. The five aksharas म · हा · भा · र · त appear one by one on the five drum hits of SFX_TITLE_HITS. In the teaser the title is sung (B68): म, हा and भा on the first three of four hits, र and त together on the fourth.
 - **Cards:** Tiro Devanagari Hindi, the same gold, centred, about 104 px at 1080p; one idea per card; readable on a phone in 1.5 s.
 - **Release card:** "भाग १ — जल्द" plus a small line "महाभारत के समीक्षित संस्करण (BORI) पर आधारित" in Noto Sans Devanagari.
 - **Disclaimer:** white Noto Sans Devanagari on pure black, Hindi above English, room tone only (DISCLAIMERS.md design).

@@ -522,7 +522,7 @@ def edit_pack(name, folder, label):
          ('FREEZE', 'no frozen picture', 'none > 0.3 s except title holds'),
          ('WORDS', 'every spoken line matches lines.csv', 'STT of the final mix'),
          ('CARDS', 'card spelling and Devanagari shaping', 'matches cards.csv; no broken conjuncts'),
-         ('HITS', 'five title hits land on the five letters', 'within 1 frame'),
+         ('HITS', 'the title hits land on the letters (five; the teaser\'s sung title four, र and त on the last, B68)', 'within 1 frame'),
          ('DIR', 'screen direction', 'Pandavas left facing right; Kauravas right facing left'),
          ('DISC', 'disclaimer card', 'present, 5 s, text verbatim from DISCLAIMERS.md §1'),
          ('SUBS', 'Hindi and English subtitles', 'in sync; Sanskrit lines carry the Hindi meaning'),

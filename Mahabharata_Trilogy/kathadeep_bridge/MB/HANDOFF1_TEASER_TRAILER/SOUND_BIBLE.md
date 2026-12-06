@@ -1,5 +1,5 @@
 # SOUND_BIBLE: voices, sound design, music and mix
-id: HT1-SOUND · version: 1.1 · date: 2026-12-05 · status: READY
+id: HT1-SOUND · version: 1.2 · date: 2026-12-06 · status: READY
 
 ## 1. Principles
 1. **Hear, then see.** Each cut opens on sound over black: the teaser on one die striking wood; the trailer on a lamp hiss and a far jackal. Important lines pre-lap the picture (TL09 over the sand, TL12 before Arjuna listens).
@@ -47,7 +47,7 @@ L04b and L04c are not new recordings: they are later parts of the L04 take (the 
 | The dice | tabla and pakhawaj ticking like rolling dice, tightening strings |
 | Kurukṣetra and war | dhol, nagara, pakhawaj, low brass, driving string ostinato |
 | Gods and riddles | rudra veena, santoor shimmer, deep drone |
-| Title | five ceremonial drum hits (SFX_TITLE_HITS), one per akshara |
+| Title | five ceremonial drum hits (SFX_TITLE_HITS), one per akshara. The teaser (B68): the title sung, drawn out (VOX_TITLE: one deep voice on one held tone, rising into each syllable, like a Vedic recitation; our own tune, nothing from any film or serial), on four hits (SFX_TITLE_HITS_CHANT), र and त together |
 All cues are instrumental: no vocals, no lyrics, no choir.
 
 ## 7. Music cues (S9): our own AI music
@@ -56,7 +56,7 @@ Owner, 5 Dec: the music is ours, made with AI. Flow Music first; ElevenLabs Musi
 |---|---|---|---|
 | TZ-M1 | teaser | the hand → "जितम्!" (16.7 s) | tension that stops dead |
 | TZ-M2 | teaser | no answer → card 2 | sarangi lament, then drums to one hit |
-| TZ-M3 | teaser | armies → title | war anthem, drop at the bow, swell to the release flash, five hits |
+| TZ-M3 | teaser | armies → title | war anthem, drop at the bow, swell to the release flash, then the sung title on four hits (B68) |
 | TZ-M4 | teaser | release → stinger | one drone fading to nothing |
 | TR-M1 | trailer | prologue | hushed drone and bansuri breath |
 | TR-M2 | trailer | Act I rise | bright heroic cue, peak on the target |

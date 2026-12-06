@@ -19,8 +19,8 @@ AGENTS/subagents/10_production-office.md,agent crew,T2,1.1,READY,2748
 AGENTS/subagents/11_librarian.md,agent crew,T2,1.1,READY,3104
 BRAIN_SEED/ASSETS.csv,shared memory seed,T2,1.0,READY,147072
 BRAIN_SEED/CANON.md,shared memory seed,T2,1.1,READY,2833
-BRAIN_SEED/CHANGELOG.md,shared memory seed,T2,2.5,READY,8534
-BRAIN_SEED/DECISIONS.md,shared memory seed,T2,2.4,READY,6820
+BRAIN_SEED/CHANGELOG.md,shared memory seed,T2,2.6,READY,9018
+BRAIN_SEED/DECISIONS.md,shared memory seed,T2,2.5,READY,7699
 BRAIN_SEED/DECISIONS_1.md,shared memory seed,T2,1.1,READY,7890
 BRAIN_SEED/DECISIONS_2.md,shared memory seed,T2,1.0,READY,6950
 BRAIN_SEED/DECISIONS_3.md,shared memory seed,T2,1.0,READY,7339
@@ -28,8 +28,8 @@ BRAIN_SEED/DIARY.md,shared memory seed,T2,1.0,READY,493
 BRAIN_SEED/GLOSSARY.csv,shared memory seed,T2,1.0,READY,3299
 BRAIN_SEED/INBOX.md,shared memory seed,T2,1.0,READY,358
 BRAIN_SEED/INDEX.md,shared memory seed,T2,1.6,READY,2954
-BRAIN_SEED/LESSONS.md,shared memory seed,T2,1.8,READY,8946
-BRAIN_SEED/STATE.md,shared memory seed,T2,2.5,READY,2615
+BRAIN_SEED/LESSONS.md,shared memory seed,T2,1.9,READY,9584
+BRAIN_SEED/STATE.md,shared memory seed,T2,2.5,READY,2750
 BUILD_SPEC.md,"edit, titles, subtitles, masters",T1,1.1,READY,6462
 CANON_POLICY.md,"canon, flags, guardrails",T1,1.3,READY,8015
 CAPACITY_T.md,seconds and credits,T1,1.0,READY,2304
@@ -51,24 +51,24 @@ DAY0_TESTS.md,Day-0 tests,T3,1.1,READY,4929
 DUBS/README.md,dub scripts,T4,1.0,READY,2206
 DUBS/dub_script.csv,dub scripts,T4,1.0,READY,18839
 EDIT_TEASER/README.md,unit summary,T4,1.0,READY,2174
-EDIT_TEASER/edit_plan.csv,edit rows,T4,1.0,READY,8392
-EDIT_TEASER/music.csv,music cues,T4,1.0,READY,1829
-EDIT_TEASER/qc.csv,checks,T4,1.0,READY,1189
-EDIT_TEASER/screenplay.md,script,T4,1.0,READY,6344
-EDIT_TEASER/sound.csv,sounds,T4,1.0,READY,8183
+EDIT_TEASER/edit_plan.csv,edit rows,T4,1.0,READY,8563
+EDIT_TEASER/music.csv,music cues,T4,1.0,READY,1922
+EDIT_TEASER/qc.csv,checks,T4,1.0,READY,1252
+EDIT_TEASER/screenplay.md,script,T4,1.0,READY,6509
+EDIT_TEASER/sound.csv,sounds,T4,1.0,READY,8368
 EDIT_TEASER/subtitles_en.srt,subtitles,T4,1.0,READY,938
 EDIT_TEASER/subtitles_hi.srt,subtitles,T4,1.0,READY,1628
 EDIT_TRAILER/README.md,unit summary,T4,1.0,READY,2277
 EDIT_TRAILER/edit_plan.csv,edit rows,T4,1.0,READY,12137
 EDIT_TRAILER/music.csv,music cues,T4,1.0,READY,2809
-EDIT_TRAILER/qc.csv,checks,T4,1.0,READY,1191
+EDIT_TRAILER/qc.csv,checks,T4,1.0,READY,1254
 EDIT_TRAILER/screenplay.md,script,T4,1.0,READY,8621
 EDIT_TRAILER/sound.csv,sounds,T4,1.0,READY,14469
 EDIT_TRAILER/subtitles_en.srt,subtitles,T4,1.0,READY,1440
 EDIT_TRAILER/subtitles_hi.srt,subtitles,T4,1.0,READY,2438
 GATES_REPORT.md,MB1 §10 quality gates,T4,1.1,READY,10097
-LOOK_BIBLE.md,"look, grades, type",T1,1.4,READY,8897
-MANIFEST.csv,this list,T4,1.0,READY,10496
+LOOK_BIBLE.md,"look, grades, type",T1,1.5,READY,9028
+MANIFEST.csv,this list,T4,1.0,READY,10825
 PHASE1_BATCHES.csv,Phase 1 references: runbook and batch list,T3,1.2,READY,31869
 PHASE1_OWNER_FACES.md,Phase 1 references: runbook and batch list,T3,1.5,READY,7229
 PHASE1_REFERENCES.md,Phase 1 references: runbook and batch list,T3,1.4,READY,7814
@@ -100,7 +100,7 @@ PHASE1_VERDICTS/OF_B10.txt,Phase 1 references: runbook and batch list,T3,1.0,REA
 PHASE1_VERDICTS/OF_B12.txt,Phase 1 references: runbook and batch list,T3,1.0,READY,1423
 PROOF/HT1_FACTS.md,kit file,T4,0.2,DRAFT,10323
 PROOF/README.md,unit summary,T4,1.1,READY,2983
-QC_SPEC.md,acceptance checks,T1,1.1,READY,4995
+QC_SPEC.md,acceptance checks,T1,1.2,READY,5059
 RELEASE.md,publishing plan,T4,1.3,READY,6936
 RISK_REGISTER.md,risks and pre-mortem,T1,1.1,READY,8718
 S4_AUDITION_TEASER.csv,kit file,T4,1.3,READY,15418
@@ -160,22 +160,22 @@ SEQ_WAR/qc.csv,checks,T4,1.0,READY,10651
 SEQ_WAR/screenplay.md,script,T4,1.0,READY,9317
 SEQ_WAR/shots.csv,shot rows with final prompts,T4,1.0,READY,47765
 SEQ_WAR/sound.csv,sounds,T4,1.0,READY,3396
-SOUND_BIBLE.md,"voices, sound, music, mix",T1,1.1,READY,6926
+SOUND_BIBLE.md,"voices, sound, music, mix",T1,1.2,READY,7203
 START_HERE.md,first actions of the DIRECTOR,T3,1.8,READY,12112
 TEASER_AFTER_OK.md,kit file,T4,1.1,READY,3315
 TEASER_NOW.md,kit file,T4,1.9,READY,12284
-TEASER_PREVIEW.md,kit file,T4,1.0,READY,6855
+TEASER_PREVIEW.md,kit file,T4,1.1,READY,6823
 assets.csv,"cast, objects, places (prompts)",T1,1.0,READY,147045
-cards.csv,card texts,T1,1.0,READY,3904
+cards.csv,card texts,T1,1.0,READY,3966
 continuity.csv,continuity per scene,T1,1.0,READY,4342
 cost_ledger.csv,kit file,T4,1.3,READY,2359
 lexicon.csv,TTS respellings,T1,1.0,READY,2602
-lines.csv,every spoken line,T1,1.0,READY,16302
-sounds.csv,kit file,T4,1.0,READY,12018
-tools/README.md,unit summary,T4,1.5,READY,6363
-tools/build_edit.py,scripts,T4,1.5,READY,66298
+lines.csv,every spoken line,T1,1.0,READY,16376
+sounds.csv,kit file,T4,1.0,READY,13261
+tools/README.md,unit summary,T4,1.6,READY,6733
+tools/build_edit.py,scripts,T4,1.6,READY,67868
 tools/check_kit.py,scripts,T4,1.2,READY,25867
-tools/el_capped.py,scripts,T4,1.5,READY,25869
+tools/el_capped.py,scripts,T4,1.6,READY,26936
 tools/make_facts.py,scripts,T4,1.1,READY,4827
 tools/make_plate.py,scripts,T4,1.1,READY,11811
 tools/qc_clip.py,scripts,T4,1.0,READY,9814
