@@ -1,5 +1,5 @@
 # BRAIN · LESSONS
-id: HT1-BRAIN-LESSONS · version: 2.0 · date: 2026-12-07 · status: READY
+id: HT1-BRAIN-LESSONS · version: 2.1 · date: 2026-12-07 · status: READY
 
 One line per lesson: what went wrong → the rule. Any agent proposes; the DIRECTOR appends.
 
@@ -68,3 +68,4 @@ One line per lesson: what went wrong → the rule. Any agent proposes; the DIREC
 | B40 | the temp take of an ON line could not be made fiercer in the locked voice's model → a local v3 cast row (names only) and tts_v3 direction tags for the temp take; the LOCKED voice and its final STS stay as they are |
 | B41 | two new cut-downs were refused by build_edit's fixed list of edits, and a title sound that starts late would have put the letters off its hits → add a new edit to `EDITS`; the letters follow the title sound's own start (1.7) |
 | B42 | an insert whose action comes late in its clip (the yank at 3 s) shows only the run-up at the default in-point 0.3 s → give such a shot its in-point in `picks.csv` |
+| B43 | the Brain picked the cry by loudness and pitch, and the owner heard a whisper → measure breathiness (CPPS) and pitch range too, against [whispers] and [shouting] anchors in the same voice; a "piercing cry to someone far away" tag gave a steady thin call; "furious, desperate scream" and "yelling with furious rage" gave force; STT sound events tag no crying or shouting |

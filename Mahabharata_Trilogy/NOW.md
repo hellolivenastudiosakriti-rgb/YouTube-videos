@@ -219,3 +219,13 @@
 * Laptop: `LAPTOP_PROMPT.md` 1.1 ka prompt, Opus effort low. Pehle `SCENE_TEASERS.md`, phir `TEASER_PREVIEW.md`. HALL-14 ka clip 3 s se shuru (`media\picks.csv`).
 * Baaki: L04b aur L04c (TZ_60, TZ_30, TZ_15, TR_06) ke temp take nahi bane; dono scene teasers ke 9:16 version nahi bane.
 * Files: `SCENE_TEASERS.md` 1.0, `LAPTOP_PROMPT.md` 1.1, `TEASER_PREVIEW.md` 1.3, `TEASER_NOW.md` 2.1, `CUTDOWNS/`, `tools/` (build_edit 1.7, el_capped 1.7), `MB/PACK/` 2.0; faisla B70 `BRAIN_SEED/DECISIONS.md`.
+
+## Brain ke "kaan", awaaz ke naye takes aur aakhri teer (7 Dec, baad mein) — upar ke faisle nahi badle
+* Owner: logon ko teaser ki awaaz pasand aayi, par Kṛṣṇa ki awaaz achhi nahi lagi; Bhīma mein bhaari aadmi ki awaaz aur khatarnak gussa chahiye; Draupadī ka "गोविंदा" fusfusahat jaisa laga, usmein gussa aur thoda rona chahiye. ElevenLabs teaser aur trailer ke liye use kar sakte hain (B71).
+* Brain sun nahi sakta, naapta hai: `tools/listen.py` (pitch, jor, saans wali awaaz, kaanpna, seene ka bass) aur `el_capped.py` 1.8 `stt --events`. Naap ne owner ki baat pakki ki [V]: purana गोविंदा sadha hua, patla aur saans wala tha; purane Bhīma mein jor lagbhag nahi tha. Connector registry mein koi "sunne wala" connector nahi mila [V].
+* Naye temp takes (ElevenLabs v3, locked voices): Draupadī ke 10, Bhīma ke 10 ("bhaari" effect ke saath: sur 2 semitone neeche, seene ka bass, halki garaj, sabha ki goonj), Kṛṣṇa ki 4 awaazein (purani nayi direction ke saath + 3 nayi Hindi awaazein). Owner audition page par kaan se chunenge; picks pack v3 mein jaayengi. Kṛṣṇa ki locked awaaz owner ki pick ke baad hi badlegi.
+* Sabse asli emotion ka raasta [E]: koi insaan line ko asli emotion se bole, phir STS use character ki locked awaaz mein badle.
+* Aakhri teer (WAR-14) jaisa hai waisa lock: jalta teer, bhanwar, hazaaron teeron ka suraj, safed flash. Naya niyam har astra ke liye: asli aag, dhuaan aur roshni, kabhi cartoon, game ya anime jaisa nahi (`CINEMA_CRAFT/GRAND_LOOK.md` 1.2).
+* KathaDeep ep08 ke adhyay 6-7 (divya drishti, hazaar suraj, Viśvarūpa, Kāla) divya drishyon ka paimana hain. FLD-08 ke clip mein Viśvarūpa dikhana owner ke "haan" par hai, kyunki `CANON_POLICY.md` §4 abhi use Handoff 1 mein nahi dikhata.
+* Owner ke zaroori points ab `BRAIN_SEED/MEMORY.md` mein. Jawab Roman Hinglish mein.
+* Files: `tools/listen.py` 1.0, `tools/el_capped.py` 1.8, `CINEMA_CRAFT/GRAND_LOOK.md` 1.2, `SEQ_WAR/shots.csv`, `BRAIN_SEED/MEMORY.md`; faisla B71 `BRAIN_SEED/DECISIONS.md`.

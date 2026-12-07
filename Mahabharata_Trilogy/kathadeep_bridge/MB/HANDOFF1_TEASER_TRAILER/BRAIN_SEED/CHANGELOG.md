@@ -1,8 +1,9 @@
 # BRAIN · CHANGELOG
-id: HT1-BRAIN-CHANGELOG · version: 2.8 · date: 2026-12-07 · status: READY
+id: HT1-BRAIN-CHANGELOG · version: 2.9 · date: 2026-12-07 · status: READY
 
 Kept by the librarian. Newest first. One line per change: date · what · files.
 
+- 2026-12-07 · The Brain's ears and the owner's voice notes (B71): tools/listen.py, el_capped 1.8 stt --events; new L12, L06 and Kṛṣṇa takes on an audition page; WAR-14 locked with the realism rule; MEMORY.md · `tools/listen.py`, `tools/el_capped.py`, `CINEMA_CRAFT/GRAND_LOOK.md`, `_gen/kit_shots.py`, `SEQ_WAR/`, `BRAIN_SEED/MEMORY.md`
 - 2026-12-07 · Two scene teasers, TZ_PUKAR and TZ_PRASHN, and the sound of B69 (B70): L04 and L12 temp takes with v3 direction, SFX_CLOTH_PULL, TZ-M2 cut again, pack v2; the cut right after her cry · `_gen/kit_edit.py`, `_gen/kit_lines.py`, `_gen/make_kit.py`, `lines.csv`, `CUTDOWNS/*`, `EDIT_TEASER/*`, `SEQ_HALL/*`, `SCENE_TEASERS.md` 1.0, `LAPTOP_PROMPT.md` 1.1, `TEASER_PREVIEW.md` 1.3, `TEASER_NOW.md` 2.1, `tools/build_edit.py` 1.7, `tools/el_capped.py` 1.7, `MB/PACK/` 2.0
 - 2026-12-06 · The teaser, sharper (B69): L10 alone at the end, L04 fiercer, the pull and her cry (L12; HALL-14, 15, 16), the Pāṇḍavas bare-headed and stripped after the dice (HALL-03, 08, 11 edited; ARJ_D bare-headed); laptop prompt · `_gen/kit_*.py`, `_gen/make_kit.py`, `_gen/make_agents.py`, `lines.csv`, `sounds.csv`, `assets.csv`, `SEQ_*/*`, `EDIT_TEASER/*`, `CUTDOWNS/cutdowns.csv`, `DUBS/dub_script.csv`, `CINEMA_CRAFT/*.csv`, `PHASE1_VERDICTS/D8_B01.txt` 1.1, `CANON_POLICY.md` 1.4, `START_HERE.md` 1.9, `TEASER_NOW.md` 2.0, `TEASER_PREVIEW.md` 1.2, `LAPTOP_PROMPT.md` 1.0, `AGENTS/subagents/01_canon-keeper.md`
 - 2026-12-06 · The sung title (B68): VOX_TITLE (Eleven Music, our own tune) on four hits (SFX_TITLE_HITS_CHANT); L10 and L11 0.55 s later; L11's slot 5.0 s · `_gen/kit_edit.py`, `_gen/kit_lines.py`, `sounds.csv`, `lines.csv`, `EDIT_TEASER/*`, `tools/build_edit.py` 1.6, `tools/el_capped.py` 1.6, `SOUND_BIBLE.md` 1.2, `LOOK_BIBLE.md` 1.5, `QC_SPEC.md` 1.2, `TEASER_PREVIEW.md` 1.1, `tools/README.md` 1.6, `_gen/make_kit.py` (QC HITS), `cards.csv`, `MB/PACK/` (README 1.1, PACK.csv)

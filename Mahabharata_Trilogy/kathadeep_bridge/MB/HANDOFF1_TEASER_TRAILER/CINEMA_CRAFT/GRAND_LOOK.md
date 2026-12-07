@@ -1,5 +1,5 @@
 # GRAND_LOOK: real world, mythic scale
-id: HT1-GRAND-LOOK · version: 1.1 · date: 2026-12-06 · status: LOCKED (owner, 6 Dec; B59-B65)
+id: HT1-GRAND-LOOK · version: 1.2 · date: 2026-12-07 · status: LOCKED (owner, 6 Dec; B59-B65)
 
 The owner's order (6 Dec): every frame ultra-real, and so grand that the audience cannot look away; the Mahābhārata's own visual cues stay; divine weapons at full strength. This page locks what we took from the owner's reference reels (seven screen recordings, 3-6 Dec) and how we use it. The prompts in `assets.csv` and `SEQ_*/shots.csv` already carry it.
 
@@ -52,6 +52,8 @@ Signatures (design unless a CE cite stands):
 | Bhīma | no glow: the mace throws sparks and a ring of dust | design |
 | Ghaṭotkaca | violet-black smoke of illusion | design; his illusions in 7.150 |
 | Kṛṣṇa's discus (trailer) | gold disc with a rim of fire | design |
+
+**Real, never cartoon (owner, 7 Dec; B71).** Every L1 and L2 effect is a physical thing lit inside the scene, as in the owner's reference reels: fire with real smoke and heat shimmer, lightning that lights the dust and the clouds, sparks with motion blur that fall with gravity, the effect's light falling on the people and the ground around it. Reject any take that looks like a game, an anime or a cartoon (glowing outlines, neon colours, flat shapes). WAR-14 is locked as it is: the burning arrow, the vortex, the sunburst of thousands and the white flash.
 
 Used now: WAR-14 at L2 (teaser). L1 on WAR-01, 02, 04, 06, 08, 09, 10, 12 (trailer).
 

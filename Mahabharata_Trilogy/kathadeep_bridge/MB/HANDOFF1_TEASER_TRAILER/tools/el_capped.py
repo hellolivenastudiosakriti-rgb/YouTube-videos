@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """el_capped.py: the only way agents call ElevenLabs (owner decision U7): a per-task cap, an account reserve and a ledger.
-id: HT1-TOOL-EL · version: 1.7 · date: 2026-12-07 · status: READY
+id: HT1-TOOL-EL · version: 1.8 · date: 2026-12-07 · status: READY
 
 The key is read from ELEVENLABS_API_KEY, or from the file named by ELEVENLABS_KEY_FILE (or --key-file). It is never printed,
 logged or written anywhere. A voice is found by its NAME: the speaker's row in the local cast file (voice_ids.local.csv, never
@@ -20,6 +20,8 @@ v1.6 (B68): music and plan also take a VOX row of sounds.csv (a sung title): sun
 stt --stt-grain character gives every letter its time (where each syllable of the sung title starts).
 v1.7 (B69): a temp take (--temp) of an ON line in a v3 voice is sent as its tts_v3 text (direction tags) when it has one;
 a local cast row (--cast) can name "eleven_v3" for a temp take without changing the LOCKED voice.
+v1.8 (B71): stt --events also tags the sounds that are not words (crying, shouting, sighs, laughter) and the speakers:
+the Brain's ears for a take's emotion, next to tools/listen.py.
 
   python el_capped.py quota
   python el_capped.py tts L09 --task S8-L09 --cap 600 --takes 3        -> <media>/voice/takes/L09_t1.mp3 ...
@@ -286,7 +288,7 @@ class EL:
     def stt(self, f):
         f = Path(f)
         before = self.guard(0)
-        body, ct = self.multipart(dict(model_id=self.a.stt_model, language_code='hin', timestamps_granularity=self.a.stt_grain, tag_audio_events='false'),
+        body, ct = self.multipart(dict(model_id=self.a.stt_model, language_code='hin', timestamps_granularity=self.a.stt_grain, tag_audio_events='true' if self.a.events else 'false', diarize='true' if self.a.events else 'false'),
                                   dict(file=(f.name, f.read_bytes(), 'audio/wav' if f.suffix == '.wav' else 'audio/mpeg')))
         data, h = self.req('POST', '/v1/speech-to-text', body, ct)
         stem = f.stem.replace('_sts', '')
@@ -400,6 +402,7 @@ def main():
     ap.add_argument('--src', default=None, help='sts: the chosen take (default <media>/clips/<shot>.mp4)')
     ap.add_argument('--plan', default=None, help='music: a composition plan (JSON) whose sections are timed to the picture')
     ap.add_argument('--stt-model', default='scribe_v2')
+    ap.add_argument('--events', action='store_true', help='stt: v1.8 tag non-speech sounds (crying, shouting ...) and speakers')
     ap.add_argument('--stt-grain', default='word', choices=['word', 'character'], help='stt: v1.6 character = a time for every letter (the syllables of a sung title)')
     ap.add_argument('--kit', default=str(here.parent))
     ap.add_argument('--media', default=None)
