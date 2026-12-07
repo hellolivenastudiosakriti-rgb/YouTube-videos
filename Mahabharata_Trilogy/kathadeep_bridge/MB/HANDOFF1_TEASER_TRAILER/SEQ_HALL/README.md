@@ -10,7 +10,7 @@ id: HT1-SQ_HALL-README · version: 1.0 · date: 2026-12-05 · status: READY
 | Shots | 20 main + 0 ALT; HERO: TT-HALL-01 TT-HALL-05 TT-HALL-06 TT-HALL-07 TT-HALL-08 TT-HALL-10 TT-HALL-13 TT-HALL-16 |
 | Raw seconds | 378 main + 0 ALT (sec × takes, upper bound) |
 | Spectacle level | 4 of 5 |
-| Used in | TEASER, TRAILER, TZ_60, TZ_30, TZ_15, TZ_V45, TR_60, TR_30, TR_06, TZ_RQ |
+| Used in | TEASER, TRAILER, TZ_60, TZ_30, TZ_15, TZ_V45, TR_60, TR_30, TR_06, TZ_PUKAR, TZ_PRASHN, TZ_RQ |
 
 ## What the owner looks for on the phone page
 

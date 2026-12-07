@@ -288,7 +288,8 @@ def lines_csv():
                 t = t.replace(k, v)
         r['tts_text'] = t if x['kind'] in ('OFF', 'WALLA') else '(ON: model speech, then STS)'
         v3 = ''
-        if x['kind'] == 'OFF' and x['speaker'] in v3_voices:
+        if (x['kind'] == 'OFF' and x['speaker'] in v3_voices) or (x['kind'] == 'ON' and x.get('v3')):
+            # B69: an ON line may carry a v3 direction for its temp take (el_capped 1.7, a v3 cast row)
             v3 = x.get('v3') or '[%s] %s' % (v3_tag(x['delivery']), x['text_hi'])
             for k, v in lexmap.items():
                 v3 = v3.replace(k, v)

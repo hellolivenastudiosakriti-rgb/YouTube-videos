@@ -8,8 +8,8 @@ TZ_60,Teaser 60 s (16:9),5,the question,TT-HALL-06,0:11.4,5.5,1.0,cut,new,-,-,-,
 TZ_60,Teaser 60 s (16:9),6,no answer,TT-HALL-07,0:16.9,7.5,1.0,cut,new,-,-,-,L05@0:17.2,-,2.39,0.5,-,60.0,60
 TZ_60,Teaser 60 s (16:9),7,the pull,TT-HALL-14,0:24.4,1.3,1.0,cut,new,-,-,-,-,SFX_CLOTH_PULL@0:24.4,2.39,0.5,-,60.0,60
 TZ_60,Teaser 60 s (16:9),8,stripped,TT-HALL-15,0:25.7,1.2,1.0,cut,new,-,-,-,-,-,2.39,0.5,-,60.0,60
-TZ_60,Teaser 60 s (16:9),9,govinda,TT-HALL-16,0:26.9,1.6,1.0,cut,new,-,-,-,L12@0:27.1,-,2.39,0.5,-,60.0,60
-TZ_60,Teaser 60 s (16:9),10,the vow,TT-HALL-08,0:28.5,8.0,1.0,cut,new,-,-,-,L06@0:28.8,-,2.39,0.5,-,60.0,60
+TZ_60,Teaser 60 s (16:9),9,govinda,TT-HALL-16,0:26.9,1.8,1.0,cut,new,-,-,-,L12@0:27.0,-,2.39,0.5,-,60.0,60
+TZ_60,Teaser 60 s (16:9),10,the vow,TT-HALL-08,0:28.7,7.8,1.0,cut,new,-,-,-,L06@0:29.0,-,2.39,0.5,-,60.0,60
 TZ_60,Teaser 60 s (16:9),11,armies,TT-FLD-01,0:36.5,1.5,1.0,cut,new,-,-,-,-,-,16:9,0.5,-,60.0,60
 TZ_60,Teaser 60 s (16:9),12,grandsire,TT-FLD-02,0:38.0,2.0,1.0,cut,new,-,-,-,-,SFX_CONCH_BHISHMA@0:38.1,2.39,0.5,-,60.0,60
 TZ_60,Teaser 60 s (16:9),13,bow slips,TT-FLD-04,0:40.0,2.0,1.0,cut,new,-,-,-,-,SFX_HEARTBEAT@0:40.0,2.39,0.5,-,60.0,60
@@ -82,6 +82,31 @@ TR_15,Trailer 15 s (16:9 and 9:16),6,title,TITLE,0:11.0,3.0,1.0,cut,new,-,-,-,-,
 TR_15,Trailer 15 s (16:9 and 9:16),7,release,CARD-R,0:14.0,1.0,1.0,cut,new,-,-,-,-,-,2.39,0.5,महाभारत · भाग १ · जल्द,15.0,15
 TR_06,Bumper 6 s (YouTube ads),1,the question,TT-HALL-06,0:00.0,3.5,1.0,cut,new,-,-,-,L04c@0:00.3,-,2.39,0.5,-,6.0,6
 TR_06,Bumper 6 s (YouTube ads),2,title,TITLE,0:03.5,2.5,1.0,cut,new,-,-,-,-,SFX_TITLE_HITS@0:03.5,2.39,0.5,महाभारत,6.0,6
+TZ_PUKAR,"Scene teaser ""पुकार"" 27.3 s (16:9): the dice, the loss, the pull, her cry",1,OPEN,BLACK,0:00.0,0.5,1.0,cut,new,-,-,-,-,SFX_DICE_RATTLE@0:00.0,-,0.5,-,27.3,27.3
+TZ_PUKAR,"Scene teaser ""पुकार"" 27.3 s (16:9): the dice, the loss, the pull, her cry",2,the hand,TT-HALL-13,0:00.5,2.0,1.0,cut,new,-,-,-,-,-,2.39,0.5,-,27.3,27.3
+TZ_PUKAR,"Scene teaser ""पुकार"" 27.3 s (16:9): the dice, the loss, the pull, her cry",3,dice,TT-HALL-01,0:02.5,2.5,1.0,cut,new,-,-,-,-,SFX_DICE@0:04.6,2.39,0.5,-,27.3,27.3
+TZ_PUKAR,"Scene teaser ""पुकार"" 27.3 s (16:9): the dice, the loss, the pull, her cry",4,the stake,TT-HALL-03,0:05.0,3.4,1.0,cut,new,2.85,-,-,L02@0:05.3,-,2.39,0.5,-,27.3,27.3
+TZ_PUKAR,"Scene teaser ""पुकार"" 27.3 s (16:9): the dice, the loss, the pull, her cry",5,elders,TT-HALL-04,0:08.4,3.0,1.0,cut,new,-,-,-,-,W01@0:10.9,2.39,0.5,-,27.3,27.3
+TZ_PUKAR,"Scene teaser ""पुकार"" 27.3 s (16:9): the dice, the loss, the pull, her cry",6,won,TT-HALL-05,0:11.4,2.0,1.0,wipe,new,-,-,-,L03@0:11.7,-,2.39,0.5,-,27.3,27.3
+TZ_PUKAR,"Scene teaser ""पुकार"" 27.3 s (16:9): the dice, the loss, the pull, her cry",7,alone,TT-HALL-10,0:13.4,2.2,1.0,cut,new,-,-,-,-,-,2.39,0.5,-,27.3,27.3
+TZ_PUKAR,"Scene teaser ""पुकार"" 27.3 s (16:9): the dice, the loss, the pull, her cry",8,the pull,TT-HALL-14,0:15.6,1.3,1.0,cut,new,-,-,-,-,SFX_CLOTH_PULL@0:15.6,2.39,0.5,-,27.3,27.3
+TZ_PUKAR,"Scene teaser ""पुकार"" 27.3 s (16:9): the dice, the loss, the pull, her cry",9,stripped,TT-HALL-15,0:16.9,1.2,1.0,cut,new,-,-,-,-,-,2.39,0.5,-,27.3,27.3
+TZ_PUKAR,"Scene teaser ""पुकार"" 27.3 s (16:9): the dice, the loss, the pull, her cry",10,govinda,TT-HALL-16,0:18.1,1.8,1.0,cut,new,-,-,-,L12@0:18.2,-,2.39,0.5,-,27.3,27.3
+TZ_PUKAR,"Scene teaser ""पुकार"" 27.3 s (16:9): the dice, the loss, the pull, her cry",11,title,TITLE,0:19.9,4.7,1.0,cut,new,-,-,-,-,SFX_TITLE_HITS_CHANT@0:20.6 VOX_TITLE@0:20.6,16:9,0.5,महाभारत,27.3,27.3
+TZ_PUKAR,"Scene teaser ""पुकार"" 27.3 s (16:9): the dice, the loss, the pull, her cry",12,release,CARD-5,0:24.6,2.7,1.0,cut,new,-,-,-,-,-,-,0.5,भाग १ — जल्द,27.3,27.3
+TZ_PRASHN,"Scene teaser ""प्रश्न"" 38.9 s (16:9): her question, the elders' silence, the vow",1,OPEN,BLACK,0:00.0,0.5,1.0,cut,new,-,-,-,-,SFX_DICE_RATTLE@0:00.0,-,0.5,-,38.9,38.9
+TZ_PRASHN,"Scene teaser ""प्रश्न"" 38.9 s (16:9): her question, the elders' silence, the vow",2,dice,TT-HALL-01,0:00.5,2.5,1.0,cut,new,-,-,-,-,SFX_DICE@0:02.6,2.39,0.5,-,38.9,38.9
+TZ_PRASHN,"Scene teaser ""प्रश्न"" 38.9 s (16:9): her question, the elders' silence, the vow",3,won,TT-HALL-05,0:03.0,2.0,1.0,wipe,new,-,-,-,L03@0:03.3,-,2.39,0.5,-,38.9,38.9
+TZ_PRASHN,"Scene teaser ""प्रश्न"" 38.9 s (16:9): her question, the elders' silence, the vow",4,the question,TT-HALL-06,0:05.0,3.6,1.0,cut,new,2.2,-,-,L04@0:05.4,-,2.39,0.5,-,38.9,38.9
+TZ_PRASHN,"Scene teaser ""प्रश्न"" 38.9 s (16:9): her question, the elders' silence, the vow",5,the five,TT-HALL-11,0:08.6,2.2,1.0,cut,new,-,-,-,-,-,2.39,0.5,-,38.9,38.9
+TZ_PRASHN,"Scene teaser ""प्रश्न"" 38.9 s (16:9): her question, the elders' silence, the vow",6,yourself or me,TT-HALL-06,0:10.8,3.8,1.0,cut,cont,-,-,-,-,-,2.39,0.5,-,38.9,38.9
+TZ_PRASHN,"Scene teaser ""प्रश्न"" 38.9 s (16:9): her question, the elders' silence, the vow",7,no answer,TT-HALL-07,0:14.6,3.0,1.0,cut,new,2.2,-,-,L05@0:14.9,-,2.39,0.5,-,38.9,38.9
+TZ_PRASHN,"Scene teaser ""प्रश्न"" 38.9 s (16:9): her question, the elders' silence, the vow",8,alone,TT-HALL-10,0:17.6,2.2,1.0,cut,new,-,-,-,-,-,2.39,0.5,-,38.9,38.9
+TZ_PRASHN,"Scene teaser ""प्रश्न"" 38.9 s (16:9): her question, the elders' silence, the vow",9,cannot answer,TT-HALL-07,0:19.8,2.6,1.0,cut,cont,-,-,-,-,-,2.39,0.5,-,38.9,38.9
+TZ_PRASHN,"Scene teaser ""प्रश्न"" 38.9 s (16:9): her question, the elders' silence, the vow",10,card 4,CARD-4,0:22.4,2.4,1.0,cut,new,-,-,-,-,SFX_SUB_HIT@0:23.0,-,0.5,हर युद्ध एक प्रश्न से शुरू होता है।,38.9,38.9
+TZ_PRASHN,"Scene teaser ""प्रश्न"" 38.9 s (16:9): her question, the elders' silence, the vow",11,the vow,TT-HALL-08,0:24.8,7.4,1.0,cut,new,-,-,-,L06@0:25.1,SFX_CHEST_HIT@0:31.4,2.39,0.5,-,38.9,38.9
+TZ_PRASHN,"Scene teaser ""प्रश्न"" 38.9 s (16:9): her question, the elders' silence, the vow",12,title,TITLE,0:32.2,4.0,1.0,cut,new,-,-,-,-,SFX_TITLE_HITS_CHANT@0:32.2 VOX_TITLE@0:32.2,16:9,0.5,महाभारत,38.9,38.9
+TZ_PRASHN,"Scene teaser ""प्रश्न"" 38.9 s (16:9): her question, the elders' silence, the vow",13,release,CARD-5,0:36.2,2.7,1.0,cut,new,-,-,-,-,-,-,0.5,भाग १ — जल्द,38.9,38.9
 TZ_RQ,"Reel ""प्रश्न"" 30 s (9:16)",1,OPEN,BLACK,0:00.0,0.3,1.0,cut,new,-,-,yes,-,SFX_DICE_RATTLE@0:00.0,-,0.5,-,30.0,30
 TZ_RQ,"Reel ""प्रश्न"" 30 s (9:16)",2,the hand,TT-HALL-13V,0:00.3,2.5,1.0,cut,new,-,-,yes,-,-,-,0.5,-,30.0,30
 TZ_RQ,"Reel ""प्रश्न"" 30 s (9:16)",3,dice,TT-HALL-01,0:02.8,2.5,1.0,cut,new,-,-,yes,-,SFX_DICE@0:04.9,-,0.5,-,30.0,30

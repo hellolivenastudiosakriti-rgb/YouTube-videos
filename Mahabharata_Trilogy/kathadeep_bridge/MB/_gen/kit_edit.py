@@ -30,8 +30,8 @@ TEASER = [
     R('cannot answer', 'TT-HALL-07', 2.6, take='cont', note='Back on him, the same take: he lifts his eyes on the last words.'),
     R('the pull', 'TT-HALL-14', 1.3, fx=[('SFX_CLOTH_PULL', 0.0)], note='B69: the pull, only a hand and the taut cloth (CANON_POLICY 4.1).'),
     R('stripped', 'TT-HALL-15', 1.2, note='B69: the five have thrown off their upper garments (CE 2.61.39) and cannot move.'),
-    R('govinda', 'TT-HALL-16', 1.6, [('L12', 0.25)], note='B69: her cry, fully covered, both hands on her garment (CE 5.58.21); hard cut on the cry. No Krishna and no miracle on screen.'),
-    R('card 1', 'CARD-1', 2.1, fx=[('SFX_SUB_HIT', 0.6)], lb='-', note='B69: 0.6 s of silence after her cry, then the boom; no black frame (MB2).'),
+    R('govinda', 'TT-HALL-16', 1.8, [('L12', 0.15)], note='B69: her cry, fully covered, both hands on her garment (CE 5.58.21); hard cut right after the cry (the take: 1.54 s, its last vowel held). No Krishna and no miracle on screen.'),
+    R('card 1', 'CARD-1', 1.9, fx=[('SFX_SUB_HIT', 0.6)], lb='-', note='B69: 0.6 s of silence after her cry, then the boom; no black frame (MB2).'),
     R('the vow', 'TT-HALL-08', 7.4, [('L06', 0.3)], fx=[('SFX_CHEST_HIT', 6.6)], note='Hold. Fist to chest on the last word; smash to the card.'),
     R('card 2', 'CARD-2', 1.5, fx=[('SFX_SUB_HIT', 0.0)], lb='-'),
     R('armies', 'TT-FLD-01', 2.5, note='Letterbox opens to full 16:9 (scale). The camera dives into the dust.', lb='16:9'),
@@ -145,8 +145,8 @@ CUTS = {
         R('no answer', 'TT-HALL-07', 7.5, [('L05', 0.3)]),
         R('the pull', 'TT-HALL-14', 1.3, fx=[('SFX_CLOTH_PULL', 0.0)]),
         R('stripped', 'TT-HALL-15', 1.2),
-        R('govinda', 'TT-HALL-16', 1.6, [('L12', 0.25)]),
-        R('the vow', 'TT-HALL-08', 8.0, [('L06', 0.3)]),
+        R('govinda', 'TT-HALL-16', 1.8, [('L12', 0.15)]),
+        R('the vow', 'TT-HALL-08', 7.8, [('L06', 0.3)]),
         R('armies', 'TT-FLD-01', 1.5, lb='16:9'),
         R('grandsire', 'TT-FLD-02', 2.0, fx=[('SFX_CONCH_BHISHMA', 0.1)]),
         R('bow slips', 'TT-FLD-04', 2.0, fx=[('SFX_HEARTBEAT', 0.0)]),
@@ -234,6 +234,36 @@ CUTS = {
         R('the question', 'TT-HALL-06', 3.5, [('L04c', 0.3)]),
         R('title', 'TITLE', 2.5, fx=[('SFX_TITLE_HITS', 0.0)]),
     ]),
+    # B70 (the owner, 7 Dec): two scene teasers from the dice hall, every shot already in the teaser (W1 only)
+    'TZ_PUKAR': ('Scene teaser "पुकार" 27.3 s (16:9): the dice, the loss, the pull, her cry', [
+        R('OPEN', 'BLACK', 0.5, fx=[('SFX_DICE_RATTLE', 0.0)], lb='-'),
+        R('the hand', 'TT-HALL-13', 2.0),
+        R('dice', 'TT-HALL-01', 2.5, fx=[('SFX_DICE', 2.1)]),
+        R('the stake', 'TT-HALL-03', 3.4, [('L02', 0.3)], lcut=2.85, note='He stakes her; his last words run on under the elders.'),
+        R('elders', 'TT-HALL-04', 3.0, fx=[('W01', 2.5)]),
+        R('won', 'TT-HALL-05', 2.0, [('L03', 0.3)], trans='wipe', note='The music stops dead on the word.'),
+        R('alone', 'TT-HALL-10', 2.2, note='Dragged into the hall: she stands alone; the lament begins.'),
+        R('the pull', 'TT-HALL-14', 1.3, fx=[('SFX_CLOTH_PULL', 0.0)], note='Only a hand and the taut cloth (CANON_POLICY 4.1).'),
+        R('stripped', 'TT-HALL-15', 1.2),
+        R('govinda', 'TT-HALL-16', 1.8, [('L12', 0.15)], note='Her cry; hard cut right after it. No Krishna and no miracle on screen.'),
+        R('title', 'TITLE', 4.7, fx=[('SFX_TITLE_HITS_CHANT', 0.7), ('VOX_TITLE', 0.7)], lb='16:9', note='0.7 s of silence after her cry on the dark title card, then the sung title on its four hits (build_edit 1.7).'),
+        R('release', 'CARD-5', 2.7, lb='-'),
+    ]),
+    'TZ_PRASHN': ('Scene teaser "प्रश्न" 38.9 s (16:9): her question, the elders\' silence, the vow', [
+        R('OPEN', 'BLACK', 0.5, fx=[('SFX_DICE_RATTLE', 0.0)], lb='-'),
+        R('dice', 'TT-HALL-01', 2.5, fx=[('SFX_DICE', 2.1)]),
+        R('won', 'TT-HALL-05', 2.0, [('L03', 0.3)], trans='wipe', note='The music stops dead on the word.'),
+        R('the question', 'TT-HALL-06', 3.6, [('L04', 0.4)], lcut=2.2, note='HERO, in silence: her shout lands on the five.'),
+        R('the five', 'TT-HALL-11', 2.2),
+        R('yourself or me', 'TT-HALL-06', 3.8, take='cont', note='Back on her: "स्वयं को… या… मुझे?", slow and separate.'),
+        R('no answer', 'TT-HALL-07', 3.0, [('L05', 0.3)], lcut=2.2, note='The lament begins under his answer.'),
+        R('alone', 'TT-HALL-10', 2.2),
+        R('cannot answer', 'TT-HALL-07', 2.6, take='cont'),
+        R('card 4', 'CARD-4', 2.4, fx=[('SFX_SUB_HIT', 0.6)], lb='-', note='"हर युद्ध एक प्रश्न से शुरू होता है।" 0.6 s of silence, then the boom.'),
+        R('the vow', 'TT-HALL-08', 7.4, [('L06', 0.3)], fx=[('SFX_CHEST_HIT', 6.6)], note='The drums enter with him and hit on the fist.'),
+        R('title', 'TITLE', 4.0, fx=[('SFX_TITLE_HITS_CHANT', 0.0), ('VOX_TITLE', 0.0)], lb='16:9', note='Smash from the fist to the sung title.'),
+        R('release', 'CARD-5', 2.7, lb='-'),
+    ]),
     # Instagram reels (Craft v2): built with --vertical; *V shots are native 9:16 twins, the rest are 9:16 crops at vx
     'TZ_RQ': ('Reel "प्रश्न" 30 s (9:16)', [
         R('OPEN', 'BLACK', 0.3, fx=[('SFX_DICE_RATTLE', 0.0)], lb='-'),
@@ -276,7 +306,7 @@ CUTS = {
     ]),
 }
 CUT_TARGET = {'TZ_60': 60, 'TZ_30': 30, 'TZ_15': 15, 'TZ_V45': 45, 'TR_60': 60, 'TR_30': 30, 'TR_15': 15, 'TR_06': 6,
-              'TZ_RQ': 30, 'TZ_RK': 25, 'TR_RW': 20}
+              'TZ_RQ': 30, 'TZ_RK': 25, 'TR_RW': 20, 'TZ_PUKAR': 27.3, 'TZ_PRASHN': 38.9}
 VERTICAL_CUTS = ('TZ_V45', 'TZ_RQ', 'TZ_RK', 'TR_RW')
 
 # ---------------- SOUND (ElevenLabs sound generation; reuse = file already made on 30 Nov, in the owner's SFX zip) ----------------

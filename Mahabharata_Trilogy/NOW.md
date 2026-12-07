@@ -199,3 +199,23 @@
 * Copyright [E]: kisi shabd ko kheench kar gaane ka idea free hai, dhun nahi; hamari dhun ek sur ki, apni hai; kisi film ya serial ki dhun, shabd ya recording nahi li. Eleven Music: YouTube haan; film, TV, radio nahi.
 * Pack ab 8.2 MB (gaaye title ke saath), abhi laptop tak nahi gaya.
 * Files: `SOUND_BIBLE.md` 1.2, `LOOK_BIBLE.md` 1.5, `QC_SPEC.md` 1.2, `TEASER_PREVIEW.md` 1.1, `tools/` (build_edit 1.6, el_capped 1.6), `MB/PACK/`; faisla B68 `BRAIN_SEED/DECISIONS.md`.
+
+## Teaser aur tez: L10 akela, Draupadī ki pukaar, juye ke baad Pāṇḍav (6 Dec, sung title ke baad) — upar ke faisle nahi badle
+* Owner: Sanskrit ke baad Hindi arth bolne se teaser lamba kheenchta hai. Ab teaser L10 par akela khatam hota hai, uska arth sirf subtitle mein. L11 teasers se bahar, Film 1 mein rahega (B69).
+* L04 (Draupadī ka prashn) aur tez: awaaz uthti hai, "पहले तुमने किसे हारा था?" par chillahat, aakhri teen shabd jalti pukaar; rona kabhi nahi. HALL-06 dobara banega.
+* "No answer" ke baad naya beat: kheenchna (HALL-14: sirf kheenchne wale ka angoothi wala haath aur tana hua kapda), paanchon bhai bina upar ke vastra (HALL-15), unki pukaar "गोविंद!" (L12, HALL-16; CE 5.58.21), pukaar par hard cut. Draupadī poori dhaki rahengi, un par koi haath nahi. Screen par na Kṛṣṇa, na chamatkaar (woh Dvārakā mein the: 3.14.1-2). Unki prarthana (2.544*) CE nahi, isliye nahi li.
+* Serial wali baat jaanchi: CE mein gehne daav par lage aur haare gaye (2.58.9-10), aur kheenchne se pehle Pāṇḍavon ne upar ke vastra utaar diye (2.61.38-39) [V]. Mukut aur gehne utaarna hamara arth hai [E]. Isliye juye ke baad sabha mein Pāṇḍav bina mukut, bina gehne, aur kheenchne se bina upar ke vastra. ARJ_D dobara (bina mukut); HALL-03, 08, 11 apne hi frame se edit; HALL-15 HALL-11 ka edit. CANON_POLICY §4.1 badla, §4.10 naya.
+* Teaser 90.0 s hi raha.
+* Files: `TEASER_PREVIEW.md` 1.2, `LAPTOP_PROMPT.md` 1.0, `CANON_POLICY.md` 1.4, `START_HERE.md` 1.9, `PHASE1_VERDICTS/D8_B01.txt` 1.1; faisla B69 `BRAIN_SEED/DECISIONS.md`.
+
+## Do scene teasers: "पुकार" aur "प्रश्न" (7 Dec) — upar ke faisle nahi badle
+* Owner: logon ko teaser ka music bahut pasand aaya. Ab Draupadī ke dono scenes se teaser, sab kuch tayyar, taaki laptop wala Claude bas banaye; wait nahi (B70).
+* "पुकार" (`TZ_PUKAR`), 27.3 s + 2 s disclaimer: paase; Yudhiṣṭhira unhe daav par lagate hain ("ऐसी पांचाली को दाँव पर लगाकर…"); badon ka "धिक्… धिक्…"; Śakuni ka "जितम्!" aur music ek dam band; woh akeli, vilaap shuru; kheenchna (sirf haath aur kapda); paanchon bina upar ke vastra; unki pukaar "गोविंदा!"; hard cut, 0.7 s sannata, gaaya hua title, "भाग १ — जल्द".
+* "प्रश्न" (`TZ_PRASHN`), 38.9 s + 2 s disclaimer: paase; "जितम्!"; sannate mein unka tez prashn: "पहले तुमने किसे हारा था?" par chillahat, phir "स्वयं को… या… मुझे?" dheere, alag alag; vilaap ke neeche Bhīṣma jawaab nahi de paate; card "हर युद्ध एक प्रश्न से शुरू होता है।"; sannata, phir boom; dhol par Bhīma ki pratigya, dhamake par mutthi; gaaya hua title, "भाग १ — जल्द".
+* Har shot sabha ka hai aur pehle se teaser mein hai, isliye sab W1 se. Kab release ho, owner hi tay karenge; laptop kabhi upload nahi karega.
+* Awaaz (B69 wali, yahin bani): L04 aur L12 Draupadī ki locked awaaz mein temp take, ElevenLabs v3 aur direction tags se (locked voice nahi badli). Pukaar "गोविंदा" bolti hai, aakhri swar kheencha hua, jaise door kisi ko bulate hain; subtitle "गोविंद!" hi. Kapda kheenchne ki awaaz nayi. TZ-M2 dobara kaata: pukaar ke baad cut par vilaap ek dam rukta hai, pratigya ke saath dhol. STS tak hont match nahi karenge.
+* Yahan test build, sirf clips missing [V]: "पुकार" 29.29 s, "प्रश्न" 40.90 s, poora teaser 95.00 s, teeno lagbhag -14 LUFS.
+* Laptop ko pack ka naya zip `MB_TEASER_PACK_2026-12-06_v2.zip` (8.3 MB) chahiye. Owner ke download kiye `TEASER_ant_mahabharat.mp4` aur `*_awaaz_*.m4a` sirf sunne ke preview hain; build unhe use nahi karta.
+* Laptop: `LAPTOP_PROMPT.md` 1.1 ka prompt, Opus effort low. Pehle `SCENE_TEASERS.md`, phir `TEASER_PREVIEW.md`. HALL-14 ka clip 3 s se shuru (`media\picks.csv`).
+* Baaki: L04b aur L04c (TZ_60, TZ_30, TZ_15, TR_06) ke temp take nahi bane; dono scene teasers ke 9:16 version nahi bane.
+* Files: `SCENE_TEASERS.md` 1.0, `LAPTOP_PROMPT.md` 1.1, `TEASER_PREVIEW.md` 1.3, `TEASER_NOW.md` 2.1, `CUTDOWNS/`, `tools/` (build_edit 1.7, el_capped 1.7), `MB/PACK/` 2.0; faisla B70 `BRAIN_SEED/DECISIONS.md`.

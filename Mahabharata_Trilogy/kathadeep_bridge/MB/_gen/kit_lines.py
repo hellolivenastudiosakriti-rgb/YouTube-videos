@@ -15,7 +15,8 @@ line('L02', 'YUD_D', 'ON', 'ऐसी पांचाली को दाँव 
      'hollow, quiet, each word costs him; eyes lift only on "सौबल"', 1.9)
 line('L03', 'SHK_B', 'ON', 'जितम्!', '2.58.43', 'V', 'a triumphant whisper, eyes flicking up; then a slow wicked smile and a soft, low laugh (2.58.43 jitakāśī madotkaṭaḥ: flushed with victory, drunk with pride; both are our reading)', 1.2, sub='जीत लिया!')
 line('L04', 'DRP_C', 'ON', 'सभा में उस जुआरी से पूछो — पहले तुमने किसे हारा था — स्वयं को, या मुझे?', '2.60.7', 'V',
-     'fierce and fast, her voice shaking with fury: rising to a shout on "पहले तुमने किसे हारा था", then the last three words a burning cry, slow and separate; never sobbing (B69: the owner wants it more intense)', 2.0)
+     'fierce and fast, her voice shaking with fury: rising to a shout on "पहले तुमने किसे हारा था", then the last three words a burning cry, slow and separate; never sobbing (B69: the owner wants it more intense)', 2.0,
+     v3='[furious, her voice shaking] सभा में उस जुआरी से पूछो — [shouting] पहले तुमने किसे हारा था? [a burning cry, slow] स्वयं को… या… मुझे?')
 line('L04b', 'DRP_C', 'ON', 'पहले तुमने किसे हारा था — स्वयं को, या मुझे?', '2.60.7', 'V', 'tail of L04 (same take, cut at the first dash)', 2.0,
      note='Not a new recording: the edit starts the HALL-06 take at the first dash.')
 line('L04c', 'DRP_C', 'ON', 'स्वयं को, या मुझे?', '2.60.7', 'V', 'last three words of the L04 take', 2.0, note='Bumper cut.')
@@ -28,9 +29,11 @@ line('L07', 'ARJ_H', 'ON', 'राज्य से हमें क्या, �
      'breaking with grief, fast at first then slowing; hands open', 2.0)
 line('L12', 'DRP_C', 'ON', 'गोविंद!', '5.58.21', 'V',
      'one desperate, piercing cry to the one who is far away, the voice cracking at its height; eyes shut, face lifted; never sobbing', 1.0,
+     v3='[a desperate, piercing cry to someone far away] गोविंदा!',
      note='B69. CE 5.58.21: Kṛṣṇa says this debt never leaves his heart, that Kṛṣṇā cried "Govinda!" to him while he was far away. '
           'The Sabhā text does not place the cry; we place it as Duḥśāsana pulls at her garment (2.61.40). Her long prayer (2.544*) is '
-          'NOT CE and is never used; no Kṛṣṇa and no miracle on screen in the teaser.')
+          'NOT CE and is never used; no Kṛṣṇa and no miracle on screen in the teaser. The temp take says गोविंदा, the last vowel held as one '
+          'calls to someone far away; the subtitle keeps गोविंद.')
 line('L08', 'KRISHNA', 'OFF', 'कालोऽस्मि लोकक्षयकृत् प्रवृद्धः।', '6.33.32', 'V',
      'calm, vast, unhurried; light reverb; never shouted', 1.2)
 line('L09', 'KRISHNA', 'OFF', 'मैं काल हूँ — लोकों का नाश करने वाला, बढ़ा हुआ।', '6.33.32', 'V',

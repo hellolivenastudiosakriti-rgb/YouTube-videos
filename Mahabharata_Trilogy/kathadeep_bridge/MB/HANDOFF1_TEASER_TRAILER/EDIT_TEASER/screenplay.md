@@ -21,8 +21,8 @@ Runtime 1:30.0 (90.0 s) + 5 s disclaimer. Time = start of the row. **[flash] [wh
 | 0:31.7 | TT-HALL-07 · cannot answer (same take) | *Back on him, the same take: he lifts his eyes on the last words.* |
 | 0:34.3 | TT-HALL-14 · the pull | fx: SFX_CLOTH_PULL · *B69: the pull, only a hand and the taut cloth (CANON_POLICY 4.1).* |
 | 0:35.6 | TT-HALL-15 · stripped | *B69: the five have thrown off their upper garments (CE 2.61.39) and cannot move.* |
-| 0:36.8 | TT-HALL-16 · govinda | **DRP_C** ON "गोविंद!" · *B69: her cry, fully covered, both hands on her garment (CE 5.58.21); hard cut on the cry. No Krishna and no miracle on screen.* |
-| 0:38.4 | CARD "एक प्रश्न," | fx: SFX_SUB_HIT · *B69: 0.6 s of silence after her cry, then the boom; no black frame (MB2).* |
+| 0:36.8 | TT-HALL-16 · govinda | **DRP_C** ON "गोविंद!" · *B69: her cry, fully covered, both hands on her garment (CE 5.58.21); hard cut right after the cry (the take: 1.54 s, its last vowel held). No Krishna and no miracle on screen.* |
+| 0:38.6 | CARD "एक प्रश्न," | fx: SFX_SUB_HIT · *B69: 0.6 s of silence after her cry, then the boom; no black frame (MB2).* |
 | 0:40.5 | TT-HALL-08 · the vow | **BHM_D** ON "इस पापी की छाती चीरकर — मैं इसका रक्त पीऊँगा!" · fx: SFX_CHEST_HIT · *Hold. Fist to chest on the last word; smash to the card.* |
 | 0:47.9 | CARD "जिसका उत्तर…" | fx: SFX_SUB_HIT |
 | 0:49.4 | TT-FLD-01 · armies | *Letterbox opens to full 16:9 (scale). The camera dives into the dust.* |

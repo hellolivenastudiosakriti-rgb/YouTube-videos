@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """build_edit.py: build an animatic, draft or final of any Handoff-1 edit straight from the kit's CSV files.
-id: HT1-TOOL-BUILD · version: 1.6 · date: 2026-12-06 · status: READY
+id: HT1-TOOL-BUILD · version: 1.7 · date: 2026-12-07 · status: READY
 
 Needs Python 3.9+, ffmpeg and ffprobe on PATH, and Chrome or Edge (Devanagari cards are typeset by headless Chrome).
 No network, no keys. It only reads the kit and the media folder and writes the output file and a report.
@@ -13,7 +13,7 @@ No network, no keys. It only reads the kit and the media folder and writes the o
   python build_edit.py TZ_RQ   --mode draft           (reels are 9:16 by themselves; *V shots are native 9:16 twins)
   python build_edit.py TEASER  --mode draft --finish film --preset slow   (v1.5: the Brain's audio pack is found by itself)
 
-Edits: TEASER TRAILER TZ_60 TZ_30 TZ_15 TZ_V45 TR_60 TR_30 TR_15 TR_06 and the reels TZ_RQ TZ_RK TR_RW
+Edits: TEASER TRAILER TZ_60 TZ_30 TZ_15 TZ_V45 TR_60 TR_30 TR_15 TR_06, the reels TZ_RQ TZ_RK TR_RW and the scene teasers TZ_PUKAR TZ_PRASHN
 Craft v2 columns: transition = the join INTO a row: cut | flash (white frames) | whip (horizontal blur, 4 frames each side)
        | wipe (0.33 s blend; the clip before ends filled with dust, a pillar or a body) | dissolve (0.6 s blend, MB2);
        speed 1.3 or a ramp 1.0>2.2 (frames are dropped, never invented); take=cont continues the take after a cutaway;
@@ -36,13 +36,16 @@ Camera FX (v1.5, --shake): a short decaying shake on the hits (sub hits, the fis
   a slow rumble under the sub swell; applied under the letterbox, so the bars never move.
 Sung title (v1.6, B68): a title row may carry SFX_TITLE_HITS_CHANT (four hits on the syllables of VOX_TITLE) instead of
   SFX_TITLE_HITS; the letters follow that row's own hits, and र and त appear together on the last one.
+v1.7 (B70): a title row's sound may start after the row start (a beat of silence before the sung title); the letters
+  follow the sound, not the row.
+  The two scene teasers of the dice hall, TZ_PUKAR and TZ_PRASHN, are cut-downs like the others.
 """
 import argparse, csv, glob, hashlib, io, json, math, os, re, shutil, struct, subprocess, sys, tempfile, wave
 from pathlib import Path
 
 FPS = 24
 LEVELS = {'voice': -17.0, 'amb': -30.0, 'music': -25.0, 'walla': -30.0}
-EDITS = ['TEASER', 'TRAILER', 'TZ_60', 'TZ_30', 'TZ_15', 'TZ_V45', 'TR_60', 'TR_30', 'TR_15', 'TR_06', 'TZ_RQ', 'TZ_RK', 'TR_RW']
+EDITS = ['TEASER', 'TRAILER', 'TZ_60', 'TZ_30', 'TZ_15', 'TZ_V45', 'TR_60', 'TR_30', 'TR_15', 'TR_06', 'TZ_RQ', 'TZ_RK', 'TR_RW', 'TZ_PUKAR', 'TZ_PRASHN']
 JOIN_FRAMES = {'wipe': 8, 'dissolve': 14}   # blends: half of the frames come from each side (handles)
 FLASH_IN, FLASH_OUT = 6, 2                   # frames from white after a flash join / to white before it
 WHIP = [110, 60, 30, 12]                     # horizontal blur in px (at 1920 wide) on the 4 frames nearest a whip join
@@ -703,8 +706,10 @@ class Builder:
         times = [0.0] * len(pngs)
         if r['src'] == 'TITLE':
             times = self.title_times(self.title_id(r))
+            # v1.7 (B70): the title sound may start after the row start (a beat of silence first); the letters follow it
+            off = next((ft for fi, ft in r['fx'] if fi.startswith('SFX_TITLE_HITS')), r['start']) - r['start']
+            times = [x + max(0.0, off) for x in times]
             times = times + [times[-1]] * (len(pngs) - len(times))
-            # the title row's sound starts at the row start (fx offset 0.0 in every plan)
         last = 'b0'
         for k, p in enumerate(pngs):
             fade = 'fade=in:st=%.2f:d=%.2f:alpha=1' % (times[k], 0.12 if r['src'] == 'TITLE' else 0.25)

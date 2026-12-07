@@ -1,5 +1,5 @@
 # TEASER_PREVIEW: the complete teaser now, frames first, then clips
-id: HT1-TEASER-PREVIEW · version: 1.2 · date: 2026-12-06 · status: READY
+id: HT1-TEASER-PREVIEW · version: 1.3 · date: 2026-12-07 · status: READY
 
 The owner's order (6 Dec, night; B64-B67): give Arjuna his aura, bind Draupadī's hair in the hall, and show the complete teaser now, with every sound, so the owner can judge it while the laptop's week resets. The Brain made the sound (`<MB>\PACK`, B66). This page follows `TEASER_NOW.md` §3b (done: the storyboard the owner saw) and replaces its §4 (the animatic STOP) and, for the preview, `TEASER_AFTER_OK.md` §5-7. `TEASER_NOW.md` §0, §8 and §9 still hold, except STOP 3 (B67: the owner's message is the OK for Vids).
 
@@ -10,6 +10,8 @@ The owner's order (6 Dec, night; B64-B67): give Arjuna his aura, bind Draupadī'
 - The Pāṇḍavas lost their ornaments at the dice and threw off their upper garments (CE 2.58.9-10, 2.61.39).
 
 What this changes on the laptop: ARJ_D is made bare-headed (§1), three hall frames are edited and three are new (§2, §2b), there is a pack v2 (§0), and HALL-06 is made again (§4). The rest of this page is as before.
+
+**7 Dec (B70, the owner): first `SCENE_TEASERS.md`.** Two scene teasers from the dice hall (TZ_PUKAR, TZ_PRASHN) come before the 90 s teaser. That page orders the hall work first and then sends you back here for the rest.
 
 The laptop has about 5% of its week [owner, 6 Dec]. Frames cost no credits, so: the edits of §1-§2b, one build from frames (§3), then Vids clips as the week allows (§4), rebuilding as they come. Stop cleanly when the week ends: §6.
 
@@ -83,6 +85,7 @@ Their stacks use the new HALL-10 and HALL-11. In Flow image mode: attach `ref_st
   - HALL-14: only the hand and the cloth; the cloth slides through the fist.
   - A take that breaks the dignity rules is never kept.
 - **Marks:** the ✦ mark or an "AI" badge in its fixed bottom-right place is allowed (B46). Never crop or paint over it; note the shot.
+- **HALL-14:** the yank is at 3 s in the clip. Add `TT-HALL-14,clips\TT-HALL-14.mp4,3.0` to `media\picks.csv` (first line `shot,file,in_s` if the file is new), so every edit starts the insert at the yank.
 - **Rebuild:** save as `media\clips\<shot>.mp4`. After every 6 clips, and after the last, run the §3 command again (same name) and tell the owner in 1 line.
 - **Plan B (the owner by hand):** `python tools\storyboard.py --vids TEASER --embed` writes `media\pages\VIDS_TEASER.html`: per shot the frame to upload, the account, the prompt with a Copy button and the save-as name. Make it before the week ends and give the owner its path. With the clips saved, the owner, or the DIRECTOR after the reset, runs the §3 command.
 

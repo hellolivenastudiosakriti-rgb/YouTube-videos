@@ -1,5 +1,5 @@
 # BRAIN · LESSONS
-id: HT1-BRAIN-LESSONS · version: 1.9 · date: 2026-12-06 · status: READY
+id: HT1-BRAIN-LESSONS · version: 2.0 · date: 2026-12-07 · status: READY
 
 One line per lesson: what went wrong → the rule. Any agent proposes; the DIRECTOR appends.
 
@@ -65,3 +65,6 @@ One line per lesson: what went wrong → the rule. Any agent proposes; the DIREC
 | B37 | Eleven Music sang a romanized word as nonsense (STT: मा अवारदर) and the Devanagari word clearly (महाभारत) → sung words in their own script; check every sung take with STT, letter by letter (`stt --stt-grain character`) |
 | B38 | the best drawn-out take was 1.6 s too long for its slot → shorten held notes by splicing inside the held vowels with short crossfades rather than time-stretching, which speeds up the vibrato |
 | B39 | asked for five hits in a four-hit sound, the hit detector took a ripple in the tail as the fifth → tell it how many hits each sound has (TITLE_N, build_edit 1.6) |
+| B40 | the temp take of an ON line could not be made fiercer in the locked voice's model → a local v3 cast row (names only) and tts_v3 direction tags for the temp take; the LOCKED voice and its final STS stay as they are |
+| B41 | two new cut-downs were refused by build_edit's fixed list of edits, and a title sound that starts late would have put the letters off its hits → add a new edit to `EDITS`; the letters follow the title sound's own start (1.7) |
+| B42 | an insert whose action comes late in its clip (the yank at 3 s) shows only the run-up at the default in-point 0.3 s → give such a shot its in-point in `picks.csv` |

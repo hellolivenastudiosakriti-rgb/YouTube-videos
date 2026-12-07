@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """el_capped.py: the only way agents call ElevenLabs (owner decision U7): a per-task cap, an account reserve and a ledger.
-id: HT1-TOOL-EL · version: 1.6 · date: 2026-12-06 · status: READY
+id: HT1-TOOL-EL · version: 1.7 · date: 2026-12-07 · status: READY
 
 The key is read from ELEVENLABS_API_KEY, or from the file named by ELEVENLABS_KEY_FILE (or --key-file). It is never printed,
 logged or written anywhere. A voice is found by its NAME: the speaker's row in the local cast file (voice_ids.local.csv, never
@@ -18,6 +18,8 @@ plan whose section lengths the Brain set to the picture (music cut to the edit, 
 v1.6 (B68): music and plan also take a VOX row of sounds.csv (a sung title): sung, not instrumental, takes into
 <media>/sfx/takes/<id>_t1.mp3 (or _p1 from a plan); the words go in the plan's `lines`.
 stt --stt-grain character gives every letter its time (where each syllable of the sung title starts).
+v1.7 (B69): a temp take (--temp) of an ON line in a v3 voice is sent as its tts_v3 text (direction tags) when it has one;
+a local cast row (--cast) can name "eleven_v3" for a temp take without changing the LOCKED voice.
 
   python el_capped.py quota
   python el_capped.py tts L09 --task S8-L09 --cap 600 --takes 3        -> <media>/voice/takes/L09_t1.mp3 ...
@@ -225,7 +227,10 @@ class EL:
         jobs = [(v, k) for v in vs for k in range(1, (1 if (temp or len(vs) > 1) else self.a.takes) + 1)]
         for n, (v, k) in enumerate(jobs, 1):
             model = v.get('model') or 'eleven_multilingual_v2'
-            text = self.respell(x['text_hi']) if x['kind'] == 'ON' else ((x.get('tts_v3') or x['tts_text']) if model == 'eleven_v3' else x['tts_text'])
+            if x['kind'] == 'ON':   # v1.7: a v3 temp take of an ON line follows its tts_v3 direction when it has one
+                text = x['tts_v3'] if (model == 'eleven_v3' and (x.get('tts_v3') or '').strip()) else self.respell(x['text_hi'])
+            else:
+                text = (x.get('tts_v3') or x['tts_text']) if model == 'eleven_v3' else x['tts_text']
             before = self.guard(len(text))
             body = dict(text=text, model_id=model, voice_settings=self.settings(v))
             data, h = self.req('POST', '/v1/text-to-speech/%s?output_format=mp3_44100_192' % v['voice_id'], body)
