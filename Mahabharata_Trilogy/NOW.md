@@ -229,3 +229,8 @@
 * KathaDeep ep08 ke adhyay 6-7 (divya drishti, hazaar suraj, Viśvarūpa, Kāla) divya drishyon ka paimana hain. FLD-08 ke clip mein Viśvarūpa dikhana owner ke "haan" par hai, kyunki `CANON_POLICY.md` §4 abhi use Handoff 1 mein nahi dikhata.
 * Owner ke zaroori points ab `BRAIN_SEED/MEMORY.md` mein. Jawab Roman Hinglish mein.
 * Files: `tools/listen.py` 1.0, `tools/el_capped.py` 1.8, `CINEMA_CRAFT/GRAND_LOOK.md` 1.2, `SEQ_WAR/shots.csv`, `BRAIN_SEED/MEMORY.md`; faisla B71 `BRAIN_SEED/DECISIONS.md`.
+
+## Owner ka sudhaar: lock screen recordings ka, ep08 sirf reference; Bhīṣma ki awaaz bhi bhaari (7 Dec, aur baad mein) — upar ke faisle nahi badle
+* Owner: visuals ka lock wahi hai jo owner ki bheji screen recordings se bana (`CINEMA_CRAFT/GRAND_LOOK.md`, B59-B63), super ultra hyper-realistic. KathaDeep ep08 sirf reference hai, lock nahi. Isliye teaser mein ep08 ki wajah se kuch nahi badla; Viśvarūpa wala sawaal wapas, `CANON_POLICY.md` §4 waisa hi (B72).
+* Bhīṣma ki awaaz bhi bekaar lagi, bhaari chahiye: L05 ke naye temp takes (unki locked awaaz naye andaaz mein + do bujurg Indian awaazein) halke "bhaari" effect ke saath audition page par (S). Shardul K Kṛṣṇa ki list se hata di, kyunki woh Bhīṣma ki locked awaaz hai.
+* Files: `BRAIN_SEED/MEMORY.md`, `BRAIN_SEED/STATE.md`; faisla B72 `BRAIN_SEED/DECISIONS.md`.

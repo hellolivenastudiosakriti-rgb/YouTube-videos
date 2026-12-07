@@ -1,5 +1,5 @@
 # BRAIN · LESSONS
-id: HT1-BRAIN-LESSONS · version: 2.1 · date: 2026-12-07 · status: READY
+id: HT1-BRAIN-LESSONS · version: 2.2 · date: 2026-12-07 · status: READY
 
 One line per lesson: what went wrong → the rule. Any agent proposes; the DIRECTOR appends.
 
@@ -69,3 +69,5 @@ One line per lesson: what went wrong → the rule. Any agent proposes; the DIREC
 | B41 | two new cut-downs were refused by build_edit's fixed list of edits, and a title sound that starts late would have put the letters off its hits → add a new edit to `EDITS`; the letters follow the title sound's own start (1.7) |
 | B42 | an insert whose action comes late in its clip (the yank at 3 s) shows only the run-up at the default in-point 0.3 s → give such a shot its in-point in `picks.csv` |
 | B43 | the Brain picked the cry by loudness and pitch, and the owner heard a whisper → measure breathiness (CPPS) and pitch range too, against [whispers] and [shouting] anchors in the same voice; a "piercing cry to someone far away" tag gave a steady thin call; "furious, desperate scream" and "yelling with furious rage" gave force; STT sound events tag no crying or shouting |
+| B44 | the Brain read "I want it like that" about the owner's ep08 as a new visual bar and offered to change a canon rule → a reference the owner shows is only a reference; the lock stays what the owner locked, unless the owner says to change it |
+| B45 | Kṛṣṇa's candidates included Bhīṣma's locked voice → check voices.csv before offering a voice for another character |

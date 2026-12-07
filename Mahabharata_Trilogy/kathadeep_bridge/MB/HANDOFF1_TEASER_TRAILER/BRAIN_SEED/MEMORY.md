@@ -1,5 +1,5 @@
 # BRAIN · MEMORY: the owner's standing points
-id: HT1-BRAIN-MEMORY · version: 1.0 · date: 2026-12-07 · status: READY
+id: HT1-BRAIN-MEMORY · version: 1.1 · date: 2026-12-07 · status: READY
 
 The owner's wish (7 Dec): keep the main points in a file, so nothing is lost when a chat is compacted; prune what is stale later; save tokens. The Brain reads this first, adds a line whenever the owner gives a lasting wish, and prunes stale lines. Decisions stay in `DECISIONS.md` and `NOW.md` (append-only); this page only points to them. No personal data, keys, ids or names of people here.
 
@@ -17,14 +17,14 @@ The owner's wish (7 Dec): keep the main points in a file, so nothing is lost whe
 - Release: only the owner decides; nothing is uploaded by an agent.
 
 ## Taste (what the owner wants)
-- Sound: people loved the teaser's music (7 Dec). Voices must shake people. Draupadī's "गोविंदा!" is a real cry: anger with crying in it, never a whisper. Bhīma heavy, a big man's chest voice, dangerous rage on "छाती चीरकर". Kṛṣṇa's voice was not good enough (7 Dec): new candidates, the owner picks by ear.
-- The visual bar: the owner's KathaDeep ep08 (the artifact the owner sent on 6 Dec), its chapters 6 and 7 (the eternal soul; the cosmic form, "a thousand suns", "मैं काल हूँ"): the owner wants visuals like that (7 Dec; the owner corrected: visuals, not voice).
+- Sound: people loved the teaser's music (7 Dec). Voices must shake people. Draupadī's "गोविंदा!" is a real cry: anger with crying in it, never a whisper. Bhīma heavy, a big man's chest voice, dangerous rage on "छाती चीरकर". Bhīṣma heavy too: grave, old but strong. Kṛṣṇa's voice was not good enough (7 Dec): new candidates, the owner picks by ear; never give one character another's locked voice.
+- The visual lock is the owner's screen recordings (the reference reels, `CINEMA_CRAFT/GRAND_LOOK.md`): super ultra hyper-realistic. KathaDeep ep08 is only a reference, never the lock (owner, 7 Dec).
 - Look: ultra-real and grand (`CINEMA_CRAFT/GRAND_LOOK.md`); astras like the reference screen recordings: real light, smoke and debris, powerful, never cartoon (B56, B62).
 - Teasers: short and dramatic; no Hindi meaning spoken after Sanskrit (B69); curiosity first.
 - Dignity: Draupadī fully covered, no hand on her, no miracle on screen (`CANON_POLICY.md` §4.1).
 
 ## Open with the owner
-- Voice picks on the audition page (D, B, K), then pack v3. Show the cosmic form in FLD-08's clip: yes or no (CANON_POLICY §4 says no for now).
+- Voice picks on the audition page (D, B, S, K), then pack v3.
 - The Brain's ears: `tools/listen.py` and `el_capped.py stt --events`; the owner's ear decides.
 
 ## Where things are

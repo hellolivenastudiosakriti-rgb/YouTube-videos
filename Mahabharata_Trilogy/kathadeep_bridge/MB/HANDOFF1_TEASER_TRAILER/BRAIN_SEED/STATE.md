@@ -1,11 +1,11 @@
 # BRAIN · STATE
-id: HT1-BRAIN-STATE · version: 2.7 · date: 2026-12-07 · status: READY
+id: HT1-BRAIN-STATE · version: 2.8 · date: 2026-12-07 · status: READY
 
 Overwritten (never appended) at the end of each session: by the DIRECTOR until production-office is installed (Phase 4). At most 3 KB.
 
 **Stage:** the two scene teasers first (`SCENE_TEASERS.md`, B70): TZ_PUKAR "पुकार" 27.3 s (her cry) and TZ_PRASHN "प्रश्न" 38.9 s (her question), all hall shots from W1. Then the 90 s teaser (`TEASER_PREVIEW.md`, B69: L10 alone, the fiercer L04, the pull and her cry, the Pāṇḍavas bare-headed after the dice).
 **Next gate:** both scene teasers built from frames, then from clips, shown to the owner; the owner decides the release.
-**Waiting on the owner (B71):** voice picks on the audition page (D = L12, B = L06, K = Kṛṣṇa L08+L09), then pack v3; yes or no to the cosmic form in FLD-08's clip.
+**Waiting on the owner (B71-B72):** voice picks on the audition page (D = L12, B = L06, S = Bhīṣma L05, K = Kṛṣṇa L08+L09), then pack v3. Visual lock = the owner's screen recordings; ep08 a reference only.
 
 ## Done
 - Kit: teaser 90.0 s, trailer 2:49.3, 10 cut-downs, 3 reels; check_kit READY.
