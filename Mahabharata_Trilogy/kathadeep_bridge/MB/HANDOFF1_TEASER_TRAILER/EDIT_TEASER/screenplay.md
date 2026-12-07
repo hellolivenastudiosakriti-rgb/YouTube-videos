@@ -34,7 +34,7 @@ Runtime 1:30.0 (90.0 s) + 5 s disclaimer. Time = start of the row. **[flash] [wh
 | 1:01.4 | TT-FLD-05 · why fight | **ARJ_H** ON "राज्य से हमें क्या, गोविंद? भोगों से क्या — जीवन से भी क्या?" · *L-cut: his question lands on Krishna.* · *L-cut 3.40 s* |
 | 1:05.0 | TT-FLD-06 · the answer | *Krishna listens; the calm smile is the answer.* |
 | 1:08.4 | TT-FLD-07 · light | **KRISHNA** OFF "कालोऽस्मि लोकक्षयकृत् प्रवृद्धः।" · fx: SFX_RISER_LIGHT · *The light flares white at the end.* |
-| 1:11.9 | **[flash]** TT-FLD-08 · thousand suns | **KRISHNA** OFF "मैं काल हूँ — लोकों का नाश करने वाला, बढ़ा हुआ।" · fx: SFX_SUB_SWELL |
+| 1:11.9 | **[flash]** TT-FLD-08 · I am Time | **KRISHNA** OFF "मैं काल हूँ — लोकों का नाश करने वाला, बढ़ा हुआ।" · fx: SFX_SUB_SWELL |
 | 1:15.4 | TT-FLD-09 · he rises | *He lifts Gandiva; no release here.* |
 | 1:17.4 | TT-FLD-11 · the draw | fx: SFX_BOW_DRAW, SFX_BOW_TWANG · *Slow motion: the string comes back; release into the flare.* |
 | 1:19.1 | **[flash]** TT-WAR-14 · arrow · speed 1.0>2.2 | fx: SFX_ARROW_WHISTLE · *The Mahendra arrow (B56): slow, then the ramp; cut on the white flash, before anything lands.* |

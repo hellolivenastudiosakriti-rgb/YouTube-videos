@@ -242,3 +242,10 @@
 * Laptop ka naya raasta `STORYBOARD_NOW.md`: naye frames, khud chunna, phir seedha teaser storyboard owner ko. Prompt `LAPTOP_PROMPT.md` 1.2 (Opus, effort low, week ka ~5%).
 * Awaaz ke picks (D, B, S, K) abhi bhi audition page par owner ka intezaar; pack v3 unke baad.
 * Files: `_gen/kit_shots.py`, `SEQ_FIELD/shots.csv`, `CANON_POLICY.md`, `STORYBOARD_NOW.md`, `LAPTOP_PROMPT.md`; faisla B73 `BRAIN_SEED/DECISIONS.md`.
+
+## Owner ki awaaz picks lock: D-A, B-A, S-A, K-2 (7 Dec, raat) — upar ke faisle nahi badle
+* Owner ne chuna: Draupadī ki pukaar D-A (gusse aur aansuon wali cheekh), Bhīma B-A (dahaad phir garaj, bhaari effect), Bhīṣma S-A (unki apni awaaz, sabse gehri), Kṛṣṇa K-2 (Rudra) (B74).
+* Kṛṣṇa ki awaaz ab Rudra hai (teaser aur trailer ke liye, owner ki pick). 1 Dec #3 wala faisla upar waisa hi likha hai; woh purani awaaz account mein bachi hai.
+* Rudra ka audition take slot se lamba tha (11.2 s, slot 7.8 s), isliye L08 aur L09 usi awaaz aur andaaz mein alag banaye, beech ke lambe ruk chhote kiye, aur divya goonj lagayi. L09 mein "लोकों" kaan se confirm karna hai.
+* Pack v3 (`MB_TEASER_PACK_2026-12-07_v3.zip`) chat mein diya; laptop par `<ROOT>` mein rakhna hai.
+* Files: `voices.csv`, `PACK/README.md`, runbooks; faisla B74 `BRAIN_SEED/DECISIONS.md`.

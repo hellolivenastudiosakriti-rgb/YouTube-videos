@@ -11,7 +11,7 @@ SEQ_DOC = {
               'screen direction: Pāṇḍavas screen-left facing right, Kauravas screen-right facing left',
               'one amber late-afternoon sunbeam, lamp smoke; same pillars in every shot']),
     'SQ_FIELD': dict(title='Kurukṣetra, first dawn', order=3, spectacle=5,
-        purpose='Two armies, the conches, the bow slipping, Arjuna\'s "why fight", Kṛṣṇa\'s answer "कालोऽस्मि", a sky of a thousand suns, '
+        purpose='Two armies, the conches, the bow slipping, Arjuna\'s "why fight", Kṛṣṇa\'s answer "कालोऽस्मि", the form of Time, a sky of fire swallowing the hosts, '
                 'and Arjuna rising. The emotional and visual peak of the teaser.',
         look=['Kṛṣṇa = the locked KRISHNA images, two arms, one peacock feather',
               'four white horses, the orange ape banner, one tall dark bow (Gāṇḍīva plate attached)',
@@ -51,7 +51,7 @@ EDIT_DOC = {
                ('won', '"जितम्!" after the pillar wipe (music stops dead)'), ('the question', 'Draupadī\'s question: on her, on the five, back on her for "स्वयं को, या मुझे?"'),
                ('no answer', 'Bhīṣma: "धर्म सूक्ष्म है…" over her standing alone; card 1; Bhīma\'s vow (hold); card 2'),
                ('armies', 'Kurukṣetra: the dive into dust, the conch in slow motion, the conches, card 3, the bow slips'), ('why fight', '"राज्य से हमें क्या, गोविंद?" lands on Kṛṣṇa\'s face'),
-               ('light', '"कालोऽस्मि…", a flash into a thousand suns and the meaning; he rises; the draw; a flash; the arrow'), ('title', 'title, release card, the king\'s whisper, black'),
+               ('light', '"कालोऽस्मि…", a flash into the form of Time and the meaning; he rises; the draw; a flash; the arrow'), ('title', 'title, release card, the king\'s whisper, black'),
                ('disclaimer', 'disclaimer card (5 s, not counted in the runtime)')],
         look=['every word exact (STT)', 'the music drop and the stop land on the frame', 'cards readable on a phone in 1.5 s']),
     'TRAILER': dict(title='Trailer "यदाश्रौषम्" (when I heard)', spectacle=5,
@@ -60,7 +60,7 @@ EDIT_DOC = {
         beats=[('OPEN', 'prologue: "मैं अंधा हूँ, संजय।"'), ('arena', 'Act I rise: arena, bow, target, bride, empress (R1)'),
                ('the hall', 'Act II dice: the hall, "जितम्!", Draupadī alone, her question, the vow, exile (R2)'),
                ('the boar', 'Act III gods: the boar, the hunter, the gift, the Yakṣa\'s riddle, the embassy light'),
-               ('card A', 'Act IV Kurukṣetra: card, the dive into dust, the conch in slow motion, "कालोऽस्मि", a flash into a thousand suns'),
+               ('card A', 'Act IV Kurukṣetra: card, the dive into dust, the conch in slow motion, "कालोऽस्मि", a flash into the form of Time swallowing the hosts'),
                ('the draw', 'Gita to war: he rises, the draw, a flash into the arrow-cam'),
                ('arrow', 'war montage (19 s): arrow, whips and ramps, wheel to wheel, to the slow-motion mace spark, stopping dead into silence'),
                ('ten', 'finale: "केवल दस बचे", "काल प्राणियों को पकाता है" running on over the sunset chariot, R3 broken, lamp out, title, Duryodhana\'s needle, one conch on black'),

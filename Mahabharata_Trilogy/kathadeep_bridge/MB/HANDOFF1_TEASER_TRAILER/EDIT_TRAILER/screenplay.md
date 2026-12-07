@@ -41,7 +41,7 @@ Runtime 2:49.3 (169.3 s) + 5 s disclaimer. Time = start of the row. **[flash] [w
 | 1:34.3 | TT-FLD-04 · bow slips | fx: SFX_HEARTBEAT, SFX_BOW_DROP |
 | 1:36.8 | TT-FLD-06 · the answer | - |
 | 1:39.8 | TT-FLD-07 · light | **KRISHNA** OFF "कालोऽस्मि लोकक्षयकृत् प्रवृद्धः।" · fx: SFX_RISER_LIGHT |
-| 1:43.3 | **[flash]** TT-FLD-08 · thousand suns | **KRISHNA** OFF "मैं काल हूँ — लोकों का नाश करने वाला, बढ़ा हुआ।" |
+| 1:43.3 | **[flash]** TT-FLD-08 · I am Time | **KRISHNA** OFF "मैं काल हूँ — लोकों का नाश करने वाला, बढ़ा हुआ।" |
 | 1:46.8 | TT-FLD-09 · he rises | - |
 | 1:48.8 | TT-FLD-11 · the draw | fx: SFX_BOW_DRAW, SFX_BOW_TWANG · *Release into the flare.* |
 | 1:50.8 | **[flash]** TT-WAR-14 · arrow · speed 1.0>2.2 | fx: SFX_ARROW_WHISTLE · *The Mahendra arrow (B56); cut on the white flash, before anything lands.* |

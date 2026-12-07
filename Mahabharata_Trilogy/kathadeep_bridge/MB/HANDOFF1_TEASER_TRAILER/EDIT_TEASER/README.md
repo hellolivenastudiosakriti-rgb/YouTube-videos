@@ -20,7 +20,7 @@ id: HT1-TEASER-README · version: 1.0 · date: 2026-12-05 · status: READY
 - 0:26.5 Bhīṣma: "धर्म सूक्ष्म है…" over her standing alone; card 1; Bhīma's vow (hold); card 2
 - 0:49.4 Kurukṣetra: the dive into dust, the conch in slow motion, the conches, card 3, the bow slips
 - 1:01.4 "राज्य से हमें क्या, गोविंद?" lands on Kṛṣṇa's face
-- 1:08.4 "कालोऽस्मि…", a flash into a thousand suns and the meaning; he rises; the draw; a flash; the arrow
+- 1:08.4 "कालोऽस्मि…", a flash into the form of Time and the meaning; he rises; the draw; a flash; the arrow
 - 1:20.6 title, release card, the king's whisper, black
 - 1:30.0 disclaimer card (5 s, not counted in the runtime)
 

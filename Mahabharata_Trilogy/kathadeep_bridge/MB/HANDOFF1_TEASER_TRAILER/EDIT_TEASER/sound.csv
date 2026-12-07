@@ -48,7 +48,7 @@ t,type,id,speaker,what,length,level,note
 1:08.4,SFX,SFX_RISER_LIGHT,-,"A slow cinematic riser of air and shimmering high harmonics growing into a vast bright roar, like a dawn exploding. High-end cinema sound de",6,-24,light
 1:08.7,LINE-OFF,L08,KRISHNA,कालोऽस्मि लोकक्षयकृत् प्रवृद्धः।,2.5,-17 LUFS (narration above all),"calm, vast, unhurried; light reverb; never shouted"
 1:12.1,LINE-OFF,L09,KRISHNA,"मैं काल हूँ — लोकों का नाश करने वाला, बढ़ा हुआ।",5.3,-17 LUFS (narration above all),"same voice and space as L08, a touch closer"
-1:12.4,SFX,SFX_SUB_SWELL,-,"A deep sub-bass swell rising and blooming, felt more than heard. High-end cinema sound design, clean, wide stereo, no music, no voices.",4,-24,thousand suns
+1:12.4,SFX,SFX_SUB_SWELL,-,"A deep sub-bass swell rising and blooming, felt more than heard. High-end cinema sound design, clean, wide stereo, no music, no voices.",4,-24,I am Time
 1:15.4,AMB,AMB_PLAIN_DAWN,-,bed under TT-FLD-09 for 2.0 s,2.0,-30,crossfade 0.3 s
 1:17.4,SFX,SFX_BOW_DRAW,-,"A great horn-and-wood bow drawn slowly to full tension: deep creaking wood and a stretching twisted string. High-end cinema sound design, cl",3,-24,the draw
 1:17.4,AMB,AMB_PLAIN_DAWN,-,bed under TT-FLD-11 for 1.7 s,1.7,-30,crossfade 0.3 s

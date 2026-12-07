@@ -1,5 +1,5 @@
 # TEASER_PREVIEW: the complete teaser now, frames first, then clips
-id: HT1-TEASER-PREVIEW · version: 1.3 · date: 2026-12-07 · status: READY
+id: HT1-TEASER-PREVIEW · version: 1.4 · date: 2026-12-07 · status: READY
 
 The owner's order (6 Dec, night; B64-B67): give Arjuna his aura, bind Draupadī's hair in the hall, and show the complete teaser now, with every sound, so the owner can judge it while the laptop's week resets. The Brain made the sound (`<MB>\PACK`, B66). This page follows `TEASER_NOW.md` §3b (done: the storyboard the owner saw) and replaces its §4 (the animatic STOP) and, for the preview, `TEASER_AFTER_OK.md` §5-7. `TEASER_NOW.md` §0, §8 and §9 still hold, except STOP 3 (B67: the owner's message is the OK for Vids).
 
@@ -17,7 +17,7 @@ The laptop has about 5% of its week [owner, 6 Dec]. Frames cost no credits, so: 
 
 ## 0. Start
 1. `TEASER_NOW.md` §0 (restore, pull, check_kit READY, memory: B64-B69 and the top CHANGELOG line).
-2. **The pack (B66; v2 B69):** use the newest zip the owner has put on the laptop: `MB_TEASER_PACK_2026-12-06_v2.zip`, else `MB_TEASER_PACK_2026-12-06.zip`. Extract it into `<MB>\`, overwriting every file, so that `<MB>\PACK\voice\L08.mp3` exists; then `git restore .`. `<MB>\PACK\PACK.csv` lists every file with its size and sha256. With v1 only, the build lists L12 and SFX_CLOTH_PULL as missing and plays silence there: go on. No pack at all: carry on; the build fills the gaps with silence and lists them.
+2. **The pack (B66; v2 B69; v3 B74):** use the newest zip the owner has put on the laptop: `MB_TEASER_PACK_2026-12-07_v3.zip` (the owner's voice picks), else `MB_TEASER_PACK_2026-12-06_v2.zip`, else `MB_TEASER_PACK_2026-12-06.zip`. Extract it into `<MB>\`, overwriting every file, so that `<MB>\PACK\voice\L08.mp3` exists; then `git restore .`. `<MB>\PACK\PACK.csv` lists every file with its size and sha256. With v1 only, the build lists L12 and SFX_CLOTH_PULL as missing and plays silence there: go on. No pack at all: carry on; the build fills the gaps with silence and lists them.
 3. **The owner's own listening files** `TEASER_ant_mahabharat.mp4` and `TEASER_awaaz_preview_v2.m4a` (wherever they lie) are previews for the owner's ears. Never use them in a build, never copy them into `PACK\`, never delete them.
 4. `python tools\build_edit.py TR_06 --selftest` (a 6.00 s file, 0 missing). An error: STOP, send its last lines to the Brain.
 

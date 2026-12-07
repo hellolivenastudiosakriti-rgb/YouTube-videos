@@ -17,7 +17,7 @@ id: HT1-TRAILER-README · version: 1.0 · date: 2026-12-05 · status: READY
 - 0:07.5 Act I rise: arena, bow, target, bride, empress (R1)
 - 0:22.0 Act II dice: the hall, "जितम्!", Draupadī alone, her question, the vow, exile (R2)
 - 1:05.1 Act III gods: the boar, the hunter, the gift, the Yakṣa's riddle, the embassy light
-- 1:24.8 Act IV Kurukṣetra: card, the dive into dust, the conch in slow motion, "कालोऽस्मि", a flash into a thousand suns
+- 1:24.8 Act IV Kurukṣetra: card, the dive into dust, the conch in slow motion, "कालोऽस्मि", a flash into the form of Time swallowing the hosts
 - 1:48.8 Gita to war: he rises, the draw, a flash into the arrow-cam
 - 1:50.8 war montage (19 s): arrow, whips and ramps, wheel to wheel, to the slow-motion mace spark, stopping dead into silence
 - 2:11.3 finale: "केवल दस बचे", "काल प्राणियों को पकाता है" running on over the sunset chariot, R3 broken, lamp out, title, Duryodhana's needle, one conch on black

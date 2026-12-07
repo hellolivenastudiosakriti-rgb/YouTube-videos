@@ -1,12 +1,12 @@
 # STORYBOARD_NOW: the new frames, picked by the DIRECTOR, then the storyboard for the owner
-id: HT1-STORYBOARD-NOW · version: 1.0 · date: 2026-12-07 · status: READY
+id: HT1-STORYBOARD-NOW · version: 1.1 · date: 2026-12-07 · status: READY
 
 The owner's order (7 Dec; B73): make the new frames fast, pick them yourself, and show the owner the storyboard straight away. Scene 27 (FLD-08) is now Kāla, "मैं काल हूँ": the shot that must make the audience lose their minds. The laptop has about 5% of its week left. Run it on Opus, effort low. This run makes frames only (Flow image mode, no credits): no clips, no builds, no voices. The rules and checks of `TEASER_PREVIEW.md` still hold; its section numbers are used below.
 
 ## 0. Start
 1. `TEASER_NOW.md` §0: `git restore .`, `git pull --ff-only`, check_kit READY. Read `BRAIN_SEED/MEMORY.md` (the owner's standing points).
 2. **Skip what is done.** Your notes and `qc_log.csv` say where you stopped. A frame or portrait is done only if it was made from its current prompt, that is after you pulled B69 (6 Dec); skip those.
-3. No pack is needed for this run. If the v2 zip lies in `<ROOT>`, extract it as `TEASER_PREVIEW.md` §0.2 says (one minute); else go on.
+3. No pack is needed for this run. If a pack zip lies in `<ROOT>` (the newest: v3 from 7 Dec, else v2), extract it as `TEASER_PREVIEW.md` §0.2 says (one minute); else go on.
 
 ## 1. The order: most valuable first
 1. **ARJ_H, then ARJ_D** (`TEASER_PREVIEW.md` §1): FLD-08 and the field edits attach ARJ_H.

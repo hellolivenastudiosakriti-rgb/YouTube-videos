@@ -36,7 +36,7 @@ order,item,src,kind,start,dur,end,cut_rule,speed,transition,take,lcut,over,lette
 34,bow slips,TT-FLD-04,shot,1:34.3,2.5,1:36.8,best 2.5 s inside 0.3-5.7 (avoid the last 0.3 s),1.0,cut,new,-,-,2.39,FIELD_DAWN,-,SFX_HEARTBEAT@1:34.3 SFX_BOW_DROP@1:36.1,TR-M6,-,
 35,the answer,TT-FLD-06,shot,1:36.8,3.0,1:39.8,best 3.0 s inside 0.3-5.7 (avoid the last 0.3 s),1.0,cut,new,-,-,2.39,FIELD_DAWN,-,-,TR-M6,-,
 36,light,TT-FLD-07,shot,1:39.8,3.5,1:43.3,"end on the join out (flare): the last 3.5 s of the clip, out 0.25 s before its end",1.0,cut,new,-,-,2.39,FIELD_VISION,L08@1:40.1,SFX_RISER_LIGHT@1:39.8,TR-M6,-,
-37,thousand suns,TT-FLD-08,shot,1:43.3,3.5,1:46.8,best 3.5 s inside 0.3-7.7 (avoid the last 0.3 s),1.0,flash,new,-,-,16:9,FIELD_VISION,L09@1:43.5,-,TR-M6,-,
+37,I am Time,TT-FLD-08,shot,1:43.3,3.5,1:46.8,best 3.5 s inside 0.3-7.7 (avoid the last 0.3 s),1.0,flash,new,-,-,16:9,FIELD_VISION,L09@1:43.5,-,TR-M6,-,
 38,he rises,TT-FLD-09,shot,1:46.8,2.0,1:48.8,best 2.0 s inside 0.3-7.7 (avoid the last 0.3 s),1.0,cut,new,-,-,2.39,FIELD_DAWN,-,-,TR-M6,-,
 39,the draw,TT-FLD-11,shot,1:48.8,2.0,1:50.8,"end on the join out (flare): the last 2.0 s of the clip, out 0.25 s before its end",1.0,cut,new,-,-,2.39,FIELD_DAWN,-,SFX_BOW_DRAW@1:48.8 SFX_BOW_TWANG@1:50.5,TR-M6,-,Release into the flare.
 40,arrow,TT-WAR-14,shot,1:50.8,1.5,1:52.3,best 2.4 s inside 0.3-5.7 (avoid the last 0.3 s),1.0>2.2,flash,new,-,-,16:9,WAR_DUST,-,SFX_ARROW_WHISTLE@1:50.8,TR-M6,-,"The Mahendra arrow (B56); cut on the white flash, before anything lands."

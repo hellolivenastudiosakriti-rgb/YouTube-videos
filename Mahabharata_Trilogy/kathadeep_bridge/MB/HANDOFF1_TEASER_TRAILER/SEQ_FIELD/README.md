@@ -1,7 +1,7 @@
 # SEQ_FIELD — Kurukṣetra, first dawn
 id: HT1-SQ_FIELD-README · version: 1.0 · date: 2026-12-05 · status: READY
 
-**Purpose.** Two armies, the conches, the bow slipping, Arjuna's "why fight", Kṛṣṇa's answer "कालोऽस्मि", a sky of a thousand suns, and Arjuna rising. The emotional and visual peak of the teaser.
+**Purpose.** Two armies, the conches, the bow slipping, Arjuna's "why fight", Kṛṣṇa's answer "कालोऽस्मि", the form of Time, a sky of fire swallowing the hosts, and Arjuna rising. The emotional and visual peak of the teaser.
 
 | | |
 |---|---|

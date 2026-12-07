@@ -14,7 +14,7 @@ TZ_60,Teaser 60 s (16:9),11,armies,TT-FLD-01,0:36.5,1.5,1.0,cut,new,-,-,-,-,-,16
 TZ_60,Teaser 60 s (16:9),12,grandsire,TT-FLD-02,0:38.0,2.0,1.0,cut,new,-,-,-,-,SFX_CONCH_BHISHMA@0:38.1,2.39,0.5,-,60.0,60
 TZ_60,Teaser 60 s (16:9),13,bow slips,TT-FLD-04,0:40.0,2.0,1.0,cut,new,-,-,-,-,SFX_HEARTBEAT@0:40.0,2.39,0.5,-,60.0,60
 TZ_60,Teaser 60 s (16:9),14,light,TT-FLD-07,0:42.0,3.5,1.0,cut,new,-,-,-,L08@0:42.3,-,2.39,0.5,-,60.0,60
-TZ_60,Teaser 60 s (16:9),15,thousand suns,TT-FLD-08,0:45.5,3.5,1.0,cut,new,-,-,-,L09@0:45.7,-,16:9,0.5,-,60.0,60
+TZ_60,Teaser 60 s (16:9),15,I am Time,TT-FLD-08,0:45.5,3.5,1.0,cut,new,-,-,-,L09@0:45.7,-,16:9,0.5,-,60.0,60
 TZ_60,Teaser 60 s (16:9),16,he rises,TT-FLD-09,0:49.0,1.5,1.0,cut,new,-,-,-,-,-,2.39,0.5,-,60.0,60
 TZ_60,Teaser 60 s (16:9),17,title,TITLE,0:50.5,3.5,1.0,cut,new,-,-,-,L10@0:53.0,SFX_TITLE_HITS@0:50.5,16:9,0.5,महाभारत,60.0,60
 TZ_60,Teaser 60 s (16:9),18,release,CARD-5,0:54.0,3.2,1.0,cut,new,-,-,-,-,-,-,0.5,भाग १ — जल्द,60.0,60
@@ -25,11 +25,11 @@ TZ_30,Teaser 30 s (16:9),3,the question,TT-HALL-06,0:02.5,5.5,1.0,cut,new,-,-,-,
 TZ_30,Teaser 30 s (16:9),4,no answer,TT-HALL-07,0:08.0,7.5,1.0,cut,new,-,-,-,L05@0:08.3,-,2.39,0.5,-,30.0,30
 TZ_30,Teaser 30 s (16:9),5,grandsire,TT-FLD-02,0:15.5,1.5,1.0,cut,new,-,-,-,-,SFX_CONCH_BHISHMA@0:15.5,2.39,0.5,-,30.0,30
 TZ_30,Teaser 30 s (16:9),6,light,TT-FLD-07,0:17.0,4.0,1.0,cut,new,-,-,-,L08@0:17.3,-,2.39,0.5,-,30.0,30
-TZ_30,Teaser 30 s (16:9),7,thousand suns,TT-FLD-08,0:21.0,3.5,1.0,cut,new,-,-,-,L09@0:21.2,-,16:9,0.5,-,30.0,30
+TZ_30,Teaser 30 s (16:9),7,I am Time,TT-FLD-08,0:21.0,3.5,1.0,cut,new,-,-,-,L09@0:21.2,-,16:9,0.5,-,30.0,30
 TZ_30,Teaser 30 s (16:9),8,he rises,TT-FLD-09,0:24.5,2.0,1.0,cut,new,-,-,-,-,-,2.39,0.5,-,30.0,30
 TZ_30,Teaser 30 s (16:9),9,title + soon,TITLE,0:26.5,3.5,1.0,cut,new,-,-,-,-,SFX_TITLE_HITS@0:26.5,16:9,0.5,महाभारत,30.0,30
 TZ_15,Teaser 15 s (16:9 and 9:16),1,the question,TT-HALL-06,0:00.0,5.5,1.0,cut,new,-,-,-,L04b@0:00.3,-,2.39,0.6,-,15.0,15
-TZ_15,Teaser 15 s (16:9 and 9:16),2,thousand suns,TT-FLD-08,0:05.5,4.0,1.0,cut,new,-,-,-,L09@0:05.7,-,16:9,0.5,-,15.0,15
+TZ_15,Teaser 15 s (16:9 and 9:16),2,I am Time,TT-FLD-08,0:05.5,4.0,1.0,cut,new,-,-,-,L09@0:05.7,-,16:9,0.5,-,15.0,15
 TZ_15,Teaser 15 s (16:9 and 9:16),3,he rises,TT-FLD-09,0:09.5,2.0,1.0,cut,new,-,-,-,-,-,2.39,0.42,-,15.0,15
 TZ_15,Teaser 15 s (16:9 and 9:16),4,title + soon,TITLE,0:11.5,3.5,1.0,cut,new,-,-,-,-,SFX_TITLE_HITS@0:11.5,16:9,0.5,महाभारत,15.0,15
 TZ_V45,"Teaser 45 s vertical 9:16 (Shorts, Reels)",1,OPEN,BLACK,0:00.0,0.5,1.0,cut,new,-,-,yes,-,SFX_DICE@0:00.1,-,0.5,-,45.0,45
@@ -40,7 +40,7 @@ TZ_V45,"Teaser 45 s vertical 9:16 (Shorts, Reels)",5,no answer,TT-HALL-07,0:15.0
 TZ_V45,"Teaser 45 s vertical 9:16 (Shorts, Reels)",6,the vow,TT-HALL-08,0:22.5,7.5,1.0,cut,new,-,-,yes,L06@0:22.8,-,2.39,0.38,-,45.0,45
 TZ_V45,"Teaser 45 s vertical 9:16 (Shorts, Reels)",7,grandsire,TT-FLD-02,0:30.0,2.0,1.0,cut,new,-,-,yes,-,SFX_CONCH_BHISHMA@0:30.0,2.39,0.6,-,45.0,45
 TZ_V45,"Teaser 45 s vertical 9:16 (Shorts, Reels)",8,bow slips,TT-FLD-04,0:32.0,2.0,1.0,cut,new,-,-,yes,-,SFX_HEARTBEAT@0:32.0,2.39,0.5,-,45.0,45
-TZ_V45,"Teaser 45 s vertical 9:16 (Shorts, Reels)",9,thousand suns,TT-FLD-08,0:34.0,4.0,1.0,cut,new,-,-,yes,L09@0:34.2,-,2.39,0.5,-,45.0,45
+TZ_V45,"Teaser 45 s vertical 9:16 (Shorts, Reels)",9,I am Time,TT-FLD-08,0:34.0,4.0,1.0,cut,new,-,-,yes,L09@0:34.2,-,2.39,0.5,-,45.0,45
 TZ_V45,"Teaser 45 s vertical 9:16 (Shorts, Reels)",10,he rises,TT-FLD-09,0:38.0,2.0,1.0,cut,new,-,-,yes,-,-,2.39,0.42,-,45.0,45
 TZ_V45,"Teaser 45 s vertical 9:16 (Shorts, Reels)",11,title,TITLE,0:40.0,3.0,1.0,cut,new,-,-,yes,-,SFX_TITLE_HITS@0:40.0,2.39,0.5,महाभारत,45.0,45
 TZ_V45,"Teaser 45 s vertical 9:16 (Shorts, Reels)",12,release,CARD-5,0:43.0,2.0,1.0,cut,new,-,-,yes,-,-,2.39,0.5,भाग १ — जल्द,45.0,45
@@ -54,7 +54,7 @@ TR_60,Trailer 60 s (16:9),7,the embassy,TT-EXL-12,0:22.5,2.5,1.0,cut,new,-,-,-,-
 TR_60,Trailer 60 s (16:9),8,card A,CARD-A,0:25.0,1.5,1.0,cut,new,-,-,-,-,SFX_SUB_HIT@0:25.0,-,0.5,अठारह अक्षौहिणी।,60.0,60
 TR_60,Trailer 60 s (16:9),9,armies,TT-FLD-01,0:26.5,2.5,1.0,cut,new,-,-,-,-,-,16:9,0.5,-,60.0,60
 TR_60,Trailer 60 s (16:9),10,light,TT-FLD-07,0:29.0,4.0,1.0,cut,new,-,-,-,L08@0:29.3,-,2.39,0.5,-,60.0,60
-TR_60,Trailer 60 s (16:9),11,thousand suns,TT-FLD-08,0:33.0,3.5,1.0,cut,new,-,-,-,L09@0:33.2,-,16:9,0.5,-,60.0,60
+TR_60,Trailer 60 s (16:9),11,I am Time,TT-FLD-08,0:33.0,3.5,1.0,cut,new,-,-,-,L09@0:33.2,-,16:9,0.5,-,60.0,60
 TR_60,Trailer 60 s (16:9),12,arrow storm,TT-WAR-02,0:36.5,2.0,1.0,cut,new,-,-,-,-,SFX_ARROW_CLOUD@0:36.5,2.39,0.5,-,60.0,60
 TR_60,Trailer 60 s (16:9),13,elephants,TT-WAR-11,0:38.5,2.0,1.0,cut,new,-,-,-,-,-,2.39,0.5,-,60.0,60
 TR_60,Trailer 60 s (16:9),14,the wheel,TT-WAR-03,0:40.5,2.0,1.0,cut,new,-,-,-,-,-,2.39,0.5,-,60.0,60
@@ -67,7 +67,7 @@ TR_60,Trailer 60 s (16:9),20,title,TITLE,0:54.0,4.0,1.0,cut,new,-,-,-,-,SFX_TITL
 TR_60,Trailer 60 s (16:9),21,release,CARD-R,0:58.0,2.0,1.0,cut,new,-,-,-,-,-,-,0.5,महाभारत · भाग १ · जल्द,60.0,60
 TR_30,Trailer 30 s (16:9),1,the question,TT-HALL-06,0:00.0,5.5,1.0,cut,new,-,-,-,L04b@0:00.3,-,2.39,0.5,-,30.0,30
 TR_30,Trailer 30 s (16:9),2,the vow,TT-HALL-08,0:05.5,7.5,1.0,cut,new,-,-,-,L06@0:05.8,-,2.39,0.5,-,30.0,30
-TR_30,Trailer 30 s (16:9),3,thousand suns,TT-FLD-08,0:13.0,3.5,1.0,cut,new,-,-,-,L09@0:13.2,-,16:9,0.5,-,30.0,30
+TR_30,Trailer 30 s (16:9),3,I am Time,TT-FLD-08,0:13.0,3.5,1.0,cut,new,-,-,-,L09@0:13.2,-,16:9,0.5,-,30.0,30
 TR_30,Trailer 30 s (16:9),4,arrow storm,TT-WAR-02,0:16.5,2.0,1.0,cut,new,-,-,-,-,-,2.39,0.5,-,30.0,30
 TR_30,Trailer 30 s (16:9),5,the giant,TT-WAR-06,0:18.5,1.5,1.0,cut,new,-,-,-,-,-,2.39,0.5,-,30.0,30
 TR_30,Trailer 30 s (16:9),6,maces,TT-WAR-10,0:20.0,1.0,1.0,cut,new,-,-,-,-,SFX_MACE_CLASH@0:20.6,2.39,0.5,-,30.0,30
@@ -122,7 +122,7 @@ TZ_RK,"Reel ""काल"" 25 s (9:16)",2,bow slips,TT-FLD-04,0:00.3,2.5,1.0,cut,
 TZ_RK,"Reel ""काल"" 25 s (9:16)",3,why fight,TT-FLD-05,0:02.8,3.6,1.0,cut,new,3.4,-,yes,L07@0:03.1,-,-,0.45,-,25.0,25
 TZ_RK,"Reel ""काल"" 25 s (9:16)",4,the answer,TT-FLD-06,0:06.4,3.4,1.0,cut,new,-,-,yes,-,-,-,0.5,-,25.0,25
 TZ_RK,"Reel ""काल"" 25 s (9:16)",5,light,TT-FLD-07V,0:09.8,3.5,1.0,cut,new,-,-,yes,L08@0:10.1,SFX_RISER_LIGHT@0:09.8,-,0.5,-,25.0,25
-TZ_RK,"Reel ""काल"" 25 s (9:16)",6,thousand suns,TT-FLD-08,0:13.3,3.5,1.0,flash,new,-,-,yes,L09@0:13.5,-,-,0.5,-,25.0,25
+TZ_RK,"Reel ""काल"" 25 s (9:16)",6,I am Time,TT-FLD-08,0:13.3,3.5,1.0,flash,new,-,-,yes,L09@0:13.5,-,-,0.5,-,25.0,25
 TZ_RK,"Reel ""काल"" 25 s (9:16)",7,the draw,TT-FLD-11V,0:16.8,2.0,1.0,cut,new,-,-,yes,-,SFX_BOW_DRAW@0:16.8 SFX_BOW_TWANG@0:18.5,-,0.5,-,25.0,25
 TZ_RK,"Reel ""काल"" 25 s (9:16)",8,arrow,TT-WAR-14V,0:18.8,1.5,1.0>2.2,flash,new,-,-,yes,-,-,-,0.5,-,25.0,25
 TZ_RK,"Reel ""काल"" 25 s (9:16)",9,title,TITLE,0:20.3,3.2,1.0,cut,new,-,-,yes,-,SFX_TITLE_HITS@0:20.3,-,0.5,महाभारत,25.0,25

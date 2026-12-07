@@ -1,5 +1,5 @@
 # SCENE_TEASERS: two teasers from Draupadī's scenes in the dice hall, first
-id: HT1-SCENE-TEASERS · version: 1.0 · date: 2026-12-07 · status: READY
+id: HT1-SCENE-TEASERS · version: 1.1 · date: 2026-12-07 · status: READY
 
 The owner's order (7 Dec; B70): people loved the teaser's sound. Make two teasers from Draupadī's scenes now, before the full teaser, so they can go out soon. The Brain made the cut and the sound; the DIRECTOR makes the pictures and builds.
 
@@ -12,7 +12,7 @@ Every shot is a dice-hall shot that is already in the teaser, so all of them com
 
 ## The path
 Do these steps in this order, instead of the order in `TEASER_PREVIEW.md`. That page's rules and checks still hold, and the section numbers below are its sections.
-1. **§0:** start, then the pack. It must be **v2** (`MB_TEASER_PACK_2026-12-06_v2.zip`): only v2 has L12, the cloth pull, the new L04 and the new TZ-M2. With only v1: build anyway, tell the owner that the cry and the pull are silent, and ask for the v2 zip.
+1. **§0:** start, then the pack. Use the newest: **v3** (`MB_TEASER_PACK_2026-12-07_v3.zip`, B74: the owner's voice picks for L12, L06, L05 and Kṛṣṇa), else **v2** (`MB_TEASER_PACK_2026-12-06_v2.zip`). Only v2 and v3 have L12, the cloth pull, the new L04 and the new TZ-M2. With only v1: build anyway, tell the owner that the cry and the pull are silent, and ask for the v2 zip.
 2. **§1:** ARJ_D only, because HALL-11 needs it. ARJ_H waits.
 3. **§2:** the hall frames only, in this order: HALL-11, HALL-03, HALL-08, HALL-06, HALL-10. The FLD frames wait.
 4. **§2b:** HALL-15, HALL-14, HALL-16, with every dignity check.

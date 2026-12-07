@@ -1,5 +1,5 @@
 # BRAIN · MEMORY: the owner's standing points
-id: HT1-BRAIN-MEMORY · version: 1.2 · date: 2026-12-07 · status: READY
+id: HT1-BRAIN-MEMORY · version: 1.3 · date: 2026-12-07 · status: READY
 
 The owner's wish (7 Dec): keep the main points in a file, so nothing is lost when a chat is compacted; prune what is stale later; save tokens. The Brain reads this first, adds a line whenever the owner gives a lasting wish, and prunes stale lines. Decisions stay in `DECISIONS.md` and `NOW.md` (append-only); this page only points to them. No personal data, keys, ids or names of people here.
 
@@ -17,7 +17,7 @@ The owner's wish (7 Dec): keep the main points in a file, so nothing is lost whe
 - Release: only the owner decides; nothing is uploaded by an agent.
 
 ## Taste (what the owner wants)
-- Sound: people loved the teaser's music (7 Dec). Voices must shake people. Draupadī's "गोविंदा!" is a real cry: anger with crying in it, never a whisper. Bhīma heavy, a big man's chest voice, dangerous rage on "छाती चीरकर". Bhīṣma heavy too: grave, old but strong. Kṛṣṇa's voice was not good enough (7 Dec): new candidates, the owner picks by ear; never give one character another's locked voice.
+- Sound: people loved the teaser's music (7 Dec). Voices must shake people. Draupadī's "गोविंदा!" is a real cry: anger with crying in it, never a whisper. Bhīma heavy, a big man's chest voice, dangerous rage on "छाती चीरकर". Bhīṣma heavy too: grave, old but strong. Picked by the owner (7 Dec, B74): D-A, B-A, S-A, and Kṛṣṇa = Rudra (K-2). Never give one character another's locked voice.
 - The visual lock is the owner's screen recordings (the reference reels, `CINEMA_CRAFT/GRAND_LOOK.md`): super ultra hyper-realistic. KathaDeep ep08 is only a reference, never the lock (owner, 7 Dec).
 - Look: ultra-real and grand (`CINEMA_CRAFT/GRAND_LOOK.md`); astras like the reference screen recordings: real light, smoke and debris, powerful, never cartoon (B56, B62).
 - Scene 27 (FLD-08) is Kāla, "मैं काल हूँ": the form of fire filling the sky, the hosts pouring into its mouths (B73). The arrow frame WAR-14 is loved: keep it.
@@ -26,7 +26,7 @@ The owner's wish (7 Dec): keep the main points in a file, so nothing is lost whe
 
 ## Open with the owner
 - The laptop runs `STORYBOARD_NOW.md`; the owner's notes on the storyboard come next.
-- Voice picks on the audition page (D, B, S, K), then pack v3.
+- Pack v3 to the laptop's `<ROOT>`; L09 "लोकों" by the owner's ear.
 - The Brain's ears: `tools/listen.py` and `el_capped.py stt --events`; the owner's ear decides.
 
 ## Where things are
