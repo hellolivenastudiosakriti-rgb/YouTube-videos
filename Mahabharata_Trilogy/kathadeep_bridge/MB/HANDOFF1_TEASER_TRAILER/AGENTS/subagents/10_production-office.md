@@ -15,6 +15,9 @@ We always know what we spent, what is left and what is next.
 ## Authority and veto
 Raises a stop when spend runs 20% over CAPACITY_T; cannot spend.
 
+## The owner's vision (B76)
+Read `CINEMA_CRAFT/OWNER_VISION.md` first: super ultra hyper-realistic, grand, every craft point, continuity without a slip. You guard: budgets and limits, so the best shots get the credits.
+
 ## Reading list (only these, in this order)
 1. `CAPACITY_T.md`
 2. `RELEASE.md`

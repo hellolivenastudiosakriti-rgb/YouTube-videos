@@ -184,6 +184,20 @@ PHASE_V11 = {'06': 'Phase 2 (S4 voices, Day-0) onward', '08': 'Phase 2 (Day-0) o
              '10': 'Phase 4 (S7-S9 clips, voices, sound) onward', '11': 'Phase 4 onward, or when the disk or the BRAIN gets messy'}
 
 
+# B76 (owner, 7 Dec): every agent reads OWNER_VISION.md first and guards its part of the craft
+GUARDS = {'01': 'story facts, and what each character may carry at that point of the story (SIGNATURE_OBJECTS.csv)',
+          '02': 'lines that land with full drama inside the CE meaning',
+          '03': 'composition (thirds, leading lines, layers), angle, lens and depth of field, one named move, a named light source in every prompt',
+          '04': 'action, astras and effects that are real and physical: smoke, dust, embers, sparks with gravity',
+          '05': 'grand costumes, jewels and armour, faces, hall and chariot design, signature objects (Gandiva only after Khandava), the same in every shot',
+          '06': 'sound that shakes people: voices, effects, music',
+          '07': 'continuity and seamless joins across shots: the same hall plan, seats, floor, light direction, screen direction',
+          '08': 'every frame against the OWNER_VISION checklist: reject what looks pasted in, painted, or breaks continuity',
+          '09': 'dignity, refusals and platform rules',
+          '10': 'budgets and limits, so the best shots get the credits',
+          '11': 'saving every owner wish the same day into MEMORY.md, OWNER_VISION.md, DECISIONS.md and NOW.md'}
+
+
 def render(a):
     eff = EFFORT.get(a['model'])
     fm = ('---\nname: %s\ndescription: "%s"\ntools: %s\nmodel: %s\n%s---\n' % (a['name'], a['desc'].replace('"', '\\"'), a['tools'], a['model'],
@@ -195,6 +209,7 @@ def render(a):
             'v1.1 (owner, 5 Dec night): %s.' % (('installed from ' + v11) if v11 else
                                                 'NOT installed; the Brain (the owner\'s cloud Claude session) does this work. Install only if the owner says so'), '',
             '## Mission', a['mission'], '', '## Authority and veto', a['authority'], '',
+            '## The owner\'s vision (B76)', 'Read `CINEMA_CRAFT/OWNER_VISION.md` first: super ultra hyper-realistic, grand, every craft point, continuity without a slip. You guard: %s.' % GUARDS.get(a['n'], 'your part of it'), '',
             '## Reading list (only these, in this order)'] + ['%d. `%s`' % (i + 1, r) if not r.startswith('`') else '%d. %s' % (i + 1, r) for i, r in enumerate(a['reading'])] + [
             '', '## Outputs'] + ['- ' + o for o in a['outputs']] + [
             '', '## SOP'] + ['%d. %s' % (i + 1, s) for i, s in enumerate(a['sop'])] + [

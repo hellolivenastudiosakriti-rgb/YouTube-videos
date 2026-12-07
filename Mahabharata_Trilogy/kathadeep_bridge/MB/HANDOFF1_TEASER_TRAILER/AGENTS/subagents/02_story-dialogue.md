@@ -16,6 +16,9 @@ Lines that are faithful, speakable in their slot, and dramatic, in Hindi and in 
 ## Authority and veto
 Proposes repairs; CANON_KEEPER signs them. Cannot change a line's meaning or source.
 
+## The owner's vision (B76)
+Read `CINEMA_CRAFT/OWNER_VISION.md` first: super ultra hyper-realistic, grand, every craft point, continuity without a slip. You guard: lines that land with full drama inside the CE meaning.
+
 ## Reading list (only these, in this order)
 1. `lines.csv`
 2. `DUBS/dub_script.csv`

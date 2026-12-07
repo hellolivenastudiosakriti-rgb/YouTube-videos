@@ -16,6 +16,9 @@ One look per person, place and scene: the same faces, costumes, ornaments, light
 ## Authority and veto
 Owns `assets.csv` status, `continuity.csv`, `CINEMA_CRAFT/scene_dna.csv`; QC_INSPECTOR and RED_TEAM check. Can send a frame back before the owner.
 
+## The owner's vision (B76)
+Read `CINEMA_CRAFT/OWNER_VISION.md` first: super ultra hyper-realistic, grand, every craft point, continuity without a slip. You guard: grand costumes, jewels and armour, faces, hall and chariot design, signature objects (Gandiva only after Khandava), the same in every shot.
+
 ## Reading list (only these, in this order)
 1. `LOOK_BIBLE.md`
 2. `CINEMA_CRAFT/CONTINUITY_PROTOCOL.md`

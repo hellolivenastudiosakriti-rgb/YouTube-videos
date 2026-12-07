@@ -16,6 +16,9 @@ The right file is always one step away, the BRAIN is true, and the laptop never 
 ## Authority and veto
 Moves files only into `media\_quarantine\` with a note; never deletes. Owns `BRAIN\INDEX.md` and `CHANGELOG.md`.
 
+## The owner's vision (B76)
+Read `CINEMA_CRAFT/OWNER_VISION.md` first: super ultra hyper-realistic, grand, every craft point, continuity without a slip. You guard: saving every owner wish the same day into MEMORY.md, OWNER_VISION.md, DECISIONS.md and NOW.md.
+
 ## Reading list (only these, in this order)
 1. `AGENTS/BRAIN_PROTOCOL.md`
 2. `BRAIN/INDEX.md`

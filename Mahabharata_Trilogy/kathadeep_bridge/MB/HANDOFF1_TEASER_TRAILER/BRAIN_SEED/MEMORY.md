@@ -1,5 +1,5 @@
 # BRAIN · MEMORY: the owner's standing points
-id: HT1-BRAIN-MEMORY · version: 1.3 · date: 2026-12-07 · status: READY
+id: HT1-BRAIN-MEMORY · version: 1.4 · date: 2026-12-07 · status: READY
 
 The owner's wish (7 Dec): keep the main points in a file, so nothing is lost when a chat is compacted; prune what is stale later; save tokens. The Brain reads this first, adds a line whenever the owner gives a lasting wish, and prunes stale lines. Decisions stay in `DECISIONS.md` and `NOW.md` (append-only); this page only points to them. No personal data, keys, ids or names of people here.
 
@@ -19,6 +19,8 @@ The owner's wish (7 Dec): keep the main points in a file, so nothing is lost whe
 ## Taste (what the owner wants)
 - Sound: people loved the teaser's music (7 Dec). Voices must shake people. Draupadī's "गोविंदा!" is a real cry: anger with crying in it, never a whisper. Bhīma heavy, a big man's chest voice, dangerous rage on "छाती चीरकर". Bhīṣma heavy too: grave, old but strong. Picked by the owner (7 Dec, B74): D-A, B-A, S-A, and Kṛṣṇa = Rudra (K-2). Never give one character another's locked voice.
 - The visual lock is the owner's screen recordings (the reference reels, `CINEMA_CRAFT/GRAND_LOOK.md`): super ultra hyper-realistic. KathaDeep ep08 is only a reference, never the lock (owner, 7 Dec).
+- **Read `CINEMA_CRAFT/OWNER_VISION.md` first (B76):** grand always (rich costumes, jewels, armour; the CE fixes story facts, not plain clothes), boom-bam visuals, every craft point (composition, angle, lens, depth, move, light, effects, detailing), continuity without a slip, each character's own weapons right for the point in the story (`SIGNATURE_OBJECTS.csv`; Gāṇḍīva only after Khāṇḍava). The same frames later make the films. Each agent guards its part.
+- Draupadī: one shoulder may show where the moment needs its gravity (owner, 7 Dec); still no hand on her body, she always holds her garment; fully covered in her question (row 9).
 - Look: ultra-real and grand (`CINEMA_CRAFT/GRAND_LOOK.md`); astras like the reference screen recordings: real light, smoke and debris, powerful, never cartoon (B56, B62).
 - Scene 27 (FLD-08) is Kāla, "मैं काल हूँ": the form of fire filling the sky, the hosts pouring into its mouths (B73). The arrow frame WAR-14 is loved: keep it.
 - Teasers: short and dramatic; no Hindi meaning spoken after Sanskrit (B69); curiosity first.

@@ -16,6 +16,9 @@ Action that reads, has weight and never shows gore: geography first, impact thro
 ## Authority and veto
 Designs action beats and fallbacks; PROMPT_SMITH writes the final words; RED_TEAM checks.
 
+## The owner's vision (B76)
+Read `CINEMA_CRAFT/OWNER_VISION.md` first: super ultra hyper-realistic, grand, every craft point, continuity without a slip. You guard: action, astras and effects that are real and physical: smoke, dust, embers, sparks with gravity.
+
 ## Reading list (only these, in this order)
 1. `ACTION_BIBLE.md`
 2. `CINEMA_CRAFT/camera_library.csv`

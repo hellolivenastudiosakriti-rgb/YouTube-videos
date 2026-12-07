@@ -1,8 +1,9 @@
 # BRAIN · CHANGELOG
-id: HT1-BRAIN-CHANGELOG · version: 2.12 · date: 2026-12-07 · status: READY
+id: HT1-BRAIN-CHANGELOG · version: 2.13 · date: 2026-12-07 · status: READY
 
 Kept by the librarian. Newest first. One line per change: date · what · files.
 
+- 2026-12-07 · The owner's vision saved for every agent (B76) · `CINEMA_CRAFT/OWNER_VISION.md`, `CINEMA_CRAFT/SIGNATURE_OBJECTS.csv`, `_gen/make_agents.py`, `AGENTS/subagents/*`, `BRAIN_SEED/*`, `NOW.md`
 - 2026-12-07 · The owner's voice picks locked (B74): D-A, B-A, S-A, K-2 (Kṛṣṇa = Rudra); pack v3; FLD-08 beat "I am Time" · `_gen/kit_edit.py`, `_gen/kit_docs.py`, `voices.csv`, `EDIT_*`, `CUTDOWNS/cutdowns.csv`, `../PACK/README.md`, `SCENE_TEASERS.md`, `TEASER_PREVIEW.md`, `STORYBOARD_NOW.md`, `LAPTOP_PROMPT.md`, `BRAIN_SEED/*`, `NOW.md`
 - 2026-12-07 · Scene 27 is Kāla (B73): FLD-08 new frame and motion, CANON_POLICY 1.5 §4.2, STORYBOARD_NOW.md (frames, self-pick, storyboard), LAPTOP_PROMPT 1.2 · `_gen/kit_shots.py`, `_gen/kit_craft.py`, `_gen/kit_edit.py`, `_gen/make_agents.py`, `CANON_POLICY.md`, `PHASE1_REFERENCES.md`, `SEQ_FIELD/*`, `STORYBOARD_NOW.md`, `LAPTOP_PROMPT.md`, `BRAIN_SEED/*`, `NOW.md`
 - 2026-12-07 · The owner's correction (B72): the visual lock is the screen recordings, ep08 a reference only; Bhīṣma's L05 takes on the audition page · `BRAIN_SEED/MEMORY.md`, `BRAIN_SEED/STATE.md`

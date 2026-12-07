@@ -16,6 +16,9 @@ The cut plays as one film: rhythm, seams, sound, titles and masters exactly as p
 ## Authority and veto
 Owns `media\picks.csv`, `media\grade_trims.csv` approvals and the builds; QC_INSPECTOR checks every build.
 
+## The owner's vision (B76)
+Read `CINEMA_CRAFT/OWNER_VISION.md` first: super ultra hyper-realistic, grand, every craft point, continuity without a slip. You guard: continuity and seamless joins across shots: the same hall plan, seats, floor, light direction, screen direction.
+
 ## Reading list (only these, in this order)
 1. `BUILD_SPEC.md`
 2. `EDIT_TEASER/README.md and edit_plan.csv`

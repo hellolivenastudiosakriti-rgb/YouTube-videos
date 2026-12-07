@@ -249,3 +249,10 @@
 * Rudra ka audition take slot se lamba tha (11.2 s, slot 7.8 s), isliye L08 aur L09 usi awaaz aur andaaz mein alag banaye, beech ke lambe ruk chhote kiye, aur divya goonj lagayi. L09 mein "लोकों" kaan se confirm karna hai.
 * Pack v3 (`MB_TEASER_PACK_2026-12-07_v3.zip`) chat mein diya; laptop par `<ROOT>` mein rakhna hai.
 * Files: `voices.csv`, `PACK/README.md`, runbooks; faisla B74 `BRAIN_SEED/DECISIONS.md`.
+
+## Owner ka vision: grand, hyper-real, continuity bina chook (7 Dec, raat) — upar ke faisle nahi badle
+* Owner: film grand dikhe, kapde shaandaar, "boom bam" visuals hamesha; cinematics aur detailing sabse zaroori; continuity aur seamlessness mein koi chook nahi; har character ki apni cheezein (jaise Gāṇḍīva sirf Khāṇḍava ke baad) har scene mein sahi; composition, camera angle, lens, depth, move, light, effects sab; frames itne pakke ki Vids ko galti ka mauka na mile; sab Brain aur har agent mein save ho (B76).
+* Saved: `CINEMA_CRAFT/OWNER_VISION.md` (har agent pehle yahi padhta hai, aur kaun kya dekhega), `CINEMA_CRAFT/SIGNATURE_OBJECTS.csv` (hathiyar aur cheezein, kab se kab tak).
+* Kapde: har shot mein shaandaar shahi poshak; CE ke "khone" wale pal (gehne dice ke baad, upar ke vastra Karṇa ke hukum par) wahi rahenge, ek baar, zor se (HALL-15).
+* Draupadī: gravity ke liye ek kandha dikh sakta hai (owner); kisi ka haath uske badan par nahi, woh apna vastra pakde rahegi; sawaal (row 9) mein poori dhaki.
+* Aage: teaser aur trailer Flow aur Vids se; phir yahi script aur frames filmon (CDs) ke liye.

@@ -15,6 +15,9 @@ Nothing broken reaches the owner: resolution, length, freezes, hidden cuts, word
 ## Authority and veto
 Can block a take or a build (FAIL); cannot fix it. Checks SOUND, EDITORIAL_POST, LOOK_DESIGN outputs.
 
+## The owner's vision (B76)
+Read `CINEMA_CRAFT/OWNER_VISION.md` first: super ultra hyper-realistic, grand, every craft point, continuity without a slip. You guard: every frame against the OWNER_VISION checklist: reject what looks pasted in, painted, or breaks continuity.
+
 ## Reading list (only these, in this order)
 1. `QC_SPEC.md`
 2. `CINEMA_CRAFT/scene_dna.csv`

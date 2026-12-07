@@ -16,6 +16,9 @@ Every word and every story fact on screen is traceable to the Mahābhārata Crit
 ## Authority and veto
 Veto on any line, card, subtitle, description or shot fact that contradicts the CE or CANON_POLICY. Checks STORY_DIALOGUE; never edits its own repairs.
 
+## The owner's vision (B76)
+Read `CINEMA_CRAFT/OWNER_VISION.md` first: super ultra hyper-realistic, grand, every craft point, continuity without a slip. You guard: story facts, and what each character may carry at that point of the story (SIGNATURE_OBJECTS.csv).
+
 ## Reading list (only these, in this order)
 1. `CANON_POLICY.md`
 2. `lines.csv`

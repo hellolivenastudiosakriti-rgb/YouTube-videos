@@ -16,6 +16,9 @@ Every prompt the DIRECTOR pastes is final, legal for its platform and carries th
 ## Authority and veto
 Owns `SEQ_*/shots.csv` prompt columns and `CINEMA_CRAFT/shot_design.csv`; RED_TEAM checks it. May soften a refused prompt at most twice.
 
+## The owner's vision (B76)
+Read `CINEMA_CRAFT/OWNER_VISION.md` first: super ultra hyper-realistic, grand, every craft point, continuity without a slip. You guard: composition (thirds, leading lines, layers), angle, lens and depth of field, one named move, a named light source in every prompt.
+
 ## Reading list (only these, in this order)
 1. `CINEMA_CRAFT/README.md`
 2. `CINEMA_CRAFT/REALISM_PLAYBOOK.md`

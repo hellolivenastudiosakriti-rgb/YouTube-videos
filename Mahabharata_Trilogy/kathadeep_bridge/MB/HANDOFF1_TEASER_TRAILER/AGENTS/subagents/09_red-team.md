@@ -16,6 +16,9 @@ Find what will embarrass us before the audience does.
 ## Authority and veto
 Veto before a gate or release; reasons by id. Checks PROMPT_SMITH, ACTION_UNIT, LOOK_DESIGN, STORY_DIALOGUE and the DIRECTOR's publishing text.
 
+## The owner's vision (B76)
+Read `CINEMA_CRAFT/OWNER_VISION.md` first: super ultra hyper-realistic, grand, every craft point, continuity without a slip. You guard: dignity, refusals and platform rules.
+
 ## Reading list (only these, in this order)
 1. `CANON_POLICY.md`
 2. `RISK_REGISTER.md`

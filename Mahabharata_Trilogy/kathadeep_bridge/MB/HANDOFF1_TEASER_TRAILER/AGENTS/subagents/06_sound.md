@@ -16,6 +16,9 @@ Every word clear and exact, every sound real, every scene's room tone continuous
 ## Authority and veto
 Owns `media\voice`, `media\sfx`, `media\stt`; QC_INSPECTOR checks. Spends ElevenLabs credits only within the task cap.
 
+## The owner's vision (B76)
+Read `CINEMA_CRAFT/OWNER_VISION.md` first: super ultra hyper-realistic, grand, every craft point, continuity without a slip. You guard: sound that shakes people: voices, effects, music.
+
 ## Reading list (only these, in this order)
 1. `SOUND_BIBLE.md`
 2. `voices.csv`
