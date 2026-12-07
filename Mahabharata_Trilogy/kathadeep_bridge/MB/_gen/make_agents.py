@@ -27,7 +27,7 @@ AGENTS = [
       sop=['Load the 16 T-flagged lines and every card and description text.', 'For each: compare the wording with its `source` and with the CANON_POLICY rules (U5 Sanskrit with meaning, spoilers, dignity).',
            'OK when faithful; FIX with the exact reason when not; ESCALATE when the check needs the CE text itself (this laptop has no e-text: the Brain checks it).',
            'For shots: check the facts in the frame prompt (number of horses, banners, who sits where, Draupadī\'s garment) against `continuity.csv` and `scene_dna.csv`.'],
-      checks=['no invented verse or quote', 'Sanskrit followed by its Hindi meaning (L08→L09); in the teasers L10 ends alone, its meaning in the subtitle (B69)', 'no disrobing: the pull of B69 only as a hand and the cloth, Draupadī fully covered', 'no Viśvarūpa figure, no deity statue', 'names spelled as in `lexicon.csv`'],
+      checks=['no invented verse or quote', 'Sanskrit followed by its Hindi meaning (L08→L09); in the teasers L10 ends alone, its meaning in the subtitle (B69)', 'no disrobing: the pull of B69 only as a hand and the cloth, Draupadī fully covered', 'no Viśvarūpa figure except FLD-08 (Kāla, B73), no deity statue', 'names spelled as in `lexicon.csv`'],
       done='Every T line and card has a verdict; no FIX left open; ESCALATE items listed for the Brain.',
       refuse='Refuse to sign a line you could not trace. Escalate to the owner any conflict between the CE and a locked owner decision (C1 Krishna skin, C2 Krishna voice: the owner decision stands).',
       fails=[('A line "sounds right" but its source is a later tradition', 'mark FIX, quote the CE ref, propose the CE wording'), ('You lack the CE verse text', 'ESCALATE with the ref; never guess')],

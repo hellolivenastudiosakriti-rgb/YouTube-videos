@@ -1,5 +1,5 @@
 # BRAIN · MEMORY: the owner's standing points
-id: HT1-BRAIN-MEMORY · version: 1.1 · date: 2026-12-07 · status: READY
+id: HT1-BRAIN-MEMORY · version: 1.2 · date: 2026-12-07 · status: READY
 
 The owner's wish (7 Dec): keep the main points in a file, so nothing is lost when a chat is compacted; prune what is stale later; save tokens. The Brain reads this first, adds a line whenever the owner gives a lasting wish, and prunes stale lines. Decisions stay in `DECISIONS.md` and `NOW.md` (append-only); this page only points to them. No personal data, keys, ids or names of people here.
 
@@ -20,13 +20,15 @@ The owner's wish (7 Dec): keep the main points in a file, so nothing is lost whe
 - Sound: people loved the teaser's music (7 Dec). Voices must shake people. Draupadī's "गोविंदा!" is a real cry: anger with crying in it, never a whisper. Bhīma heavy, a big man's chest voice, dangerous rage on "छाती चीरकर". Bhīṣma heavy too: grave, old but strong. Kṛṣṇa's voice was not good enough (7 Dec): new candidates, the owner picks by ear; never give one character another's locked voice.
 - The visual lock is the owner's screen recordings (the reference reels, `CINEMA_CRAFT/GRAND_LOOK.md`): super ultra hyper-realistic. KathaDeep ep08 is only a reference, never the lock (owner, 7 Dec).
 - Look: ultra-real and grand (`CINEMA_CRAFT/GRAND_LOOK.md`); astras like the reference screen recordings: real light, smoke and debris, powerful, never cartoon (B56, B62).
+- Scene 27 (FLD-08) is Kāla, "मैं काल हूँ": the form of fire filling the sky, the hosts pouring into its mouths (B73). The arrow frame WAR-14 is loved: keep it.
 - Teasers: short and dramatic; no Hindi meaning spoken after Sanskrit (B69); curiosity first.
 - Dignity: Draupadī fully covered, no hand on her, no miracle on screen (`CANON_POLICY.md` §4.1).
 
 ## Open with the owner
+- The laptop runs `STORYBOARD_NOW.md`; the owner's notes on the storyboard come next.
 - Voice picks on the audition page (D, B, S, K), then pack v3.
 - The Brain's ears: `tools/listen.py` and `el_capped.py stt --events`; the owner's ear decides.
 
 ## Where things are
 - Stage and next actions: `STATE.md`. Decisions: `DECISIONS.md` (B-numbers). The owner's record: `Mahabharata_Trilogy/NOW.md`.
-- Laptop path: `SCENE_TEASERS.md`, then `TEASER_PREVIEW.md`; prompt in `LAPTOP_PROMPT.md`. Sound pack: `MB/PACK/` (media only in the zip, never in Git).
+- Laptop path: `STORYBOARD_NOW.md` now; then `SCENE_TEASERS.md` and `TEASER_PREVIEW.md`; prompt in `LAPTOP_PROMPT.md`. Sound pack: `MB/PACK/` (media only in the zip, never in Git).

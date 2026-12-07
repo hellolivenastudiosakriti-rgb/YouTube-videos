@@ -77,10 +77,12 @@ TT-FLD-08,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in 
 TT-FLD-08,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
 TT-FLD-08,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
 TT-FLD-08,TEXT,"no letters, logos or modern objects anywhere",none visible
-TT-FLD-08,S1,light only,true in the chosen take
-TT-FLD-08,S2,ape banner,true in the chosen take
-TT-FLD-08,S3,no figure in the sky,true in the chosen take
-TT-FLD-08,S4,no stars,true in the chosen take
+TT-FLD-08,S1,"the form of fire fills the sky: countless arms, crowned heads and blazing mouths",true in the chosen take
+TT-FLD-08,S2,"both hosts tiny, streaming up into the mouths",true in the chosen take
+TT-FLD-08,S3,Arjuna only from behind,true in the chosen take
+TT-FLD-08,S4,no one in the hosts reacts,true in the chosen take
+TT-FLD-08,S5,"no crushed heads, no blood",true in the chosen take
+TT-FLD-08,S6,"real fire and light, never a painting, calendar art or cartoon (B73)",true in the chosen take
 TT-FLD-09,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
 TT-FLD-09,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
 TT-FLD-09,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"

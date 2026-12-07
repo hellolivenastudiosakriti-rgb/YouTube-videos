@@ -234,3 +234,11 @@
 * Owner: visuals ka lock wahi hai jo owner ki bheji screen recordings se bana (`CINEMA_CRAFT/GRAND_LOOK.md`, B59-B63), super ultra hyper-realistic. KathaDeep ep08 sirf reference hai, lock nahi. Isliye teaser mein ep08 ki wajah se kuch nahi badla; Viśvarūpa wala sawaal wapas, `CANON_POLICY.md` §4 waisa hi (B72).
 * Bhīṣma ki awaaz bhi bekaar lagi, bhaari chahiye: L05 ke naye temp takes (unki locked awaaz naye andaaz mein + do bujurg Indian awaazein) halke "bhaari" effect ke saath audition page par (S). Shardul K Kṛṣṇa ki list se hata di, kyunki woh Bhīṣma ki locked awaaz hai.
 * Files: `BRAIN_SEED/MEMORY.md`, `BRAIN_SEED/STATE.md`; faisla B72 `BRAIN_SEED/DECISIONS.md`.
+
+## Scene 27 ab "मैं काल हूँ"; laptop ke liye frames + storyboard ka seedha raasta (7 Dec, raat) — upar ke faisle nahi badle
+* Owner: scene 27 mein 1000 suraj nahi, "मैं काल हूँ, लोकों का नाश करने वाला" dikhe, aisa gajab ki public pagal ho jaaye. Ab FLD-08: aag aur safed-sone ki roshni ka vishal roop poore aasman mein, anginat haath aur mukut wale sir, dono senayein nadi ki tarah uske jalte mukh mein samati hui, Arjun rath par chhota sa sirf peeche se. Asli aag, dhuaan aur roshni; khoon nahi, kuchle sir nahi (B73).
+* `CANON_POLICY.md` 1.5 §4: vishva-roop sirf ek baar, FLD-08 mein (L09 par), aur kahin nahi. Purana 1000-suraj frame laptop par `keep` mein bacha rahega.
+* Teer wala frame (WAR-14) waisa hi, owner ko pasand hai.
+* Laptop ka naya raasta `STORYBOARD_NOW.md`: naye frames, khud chunna, phir seedha teaser storyboard owner ko. Prompt `LAPTOP_PROMPT.md` 1.2 (Opus, effort low, week ka ~5%).
+* Awaaz ke picks (D, B, S, K) abhi bhi audition page par owner ka intezaar; pack v3 unke baad.
+* Files: `_gen/kit_shots.py`, `SEQ_FIELD/shots.csv`, `CANON_POLICY.md`, `STORYBOARD_NOW.md`, `LAPTOP_PROMPT.md`; faisla B73 `BRAIN_SEED/DECISIONS.md`.

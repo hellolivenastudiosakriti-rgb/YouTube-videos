@@ -1,5 +1,5 @@
 # CANON_POLICY: canon, flags and guardrails for Handoff 1
-id: HT1-CANON · version: 1.4 · date: 2026-12-06 · status: READY
+id: HT1-CANON · version: 1.5 · date: 2026-12-07 · status: READY
 
 ## 1. Source and flags
 - **Canon** is the constituted text of the BORI Critical Edition (owner's decision). Every line and card carries its `parva.adhyāya.śloka` in `lines.csv` / `cards.csv`. Verse references were checked against the CE e-text on 5 Dec [V].
@@ -42,7 +42,7 @@ Refrains R1-R3 ("तभी, संजय… मुझे विजय की आ
 
 ## 4. Dignity and faith guardrails (RED_TEAM checks every one)
 1. **Draupadī.** In the hall and in her chamber she wears one plain garment draped fully over both shoulders (ekavastrā, 1.1.106); no grabbing, no disrobing, no hand on her body, no bare shoulders. **The pull (B69, the owner; CE 2.61.40)** is shown only as an insert of the puller's ringed hand and the taut cloth (HALL-14): she is never in that frame. In her own frames she is fully covered, both her hands hold her garment and no hand reaches her (HALL-16). The cut comes on her cry "गोविंद!" (5.58.21); no Kṛṣṇa and no miracle on screen (he was away: 3.14). Her long prayer (2.544*) is not CE and is never used. Her strength is her question (2.60.7), spoken with fury and dry-eyed, never sobbing (B69). "Rajasvalā" is never shown or said. In the Maya hall she is glamorous and dignified.
-2. **Kṛṣṇa** is the locked KRISHNA look: two arms, calm, never angry on screen. The cosmic form (Viśvarūpa) is NOT shown in Handoff 1: FLD-08 is a sky of pure light with no figure and no face. The embassy light (EXL-12) comes from his body, two arms, no extra limbs.
+2. **Kṛṣṇa** is the locked KRISHNA look: two arms, calm, never angry on screen. The cosmic form (Viśvarūpa) is shown once in Handoff 1, in FLD-08 (scene 27, on L09; B73, the owner's wish): Time as the CE gives it (6.33.12-32): a colossal form of fire filling the sky, countless arms, crowned heads and blazing mouths, the hosts streaming into them; only Arjuna sees it, from behind; never the crushed heads of 6.33.27 and no blood; real fire and light, never calendar art. Nowhere else. The embassy light (EXL-12) comes from his body, two arms, no extra limbs.
 3. **Śiva as the hunter** (EXL-06, EXL-07) is a real actor; his face is lost in light (SHV_A). No statue look, no glowing CGI.
 4. **The Yakṣa** is a voice only (DHA_A) over the lake and the crane. No monster design.
 5. **No gore.** No blood, wounds, severed limbs or bodies falling in close-up. Bhīma's vow is words and a fist on his chest. War violence is dust, sound, impact and reaction (ACTION_BIBLE §1).

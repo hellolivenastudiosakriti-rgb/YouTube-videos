@@ -295,13 +295,20 @@ shot('TT-FLD-07', 'SQ_FIELD', 'S4 the answer', 'AC', 'ARJ_H;OBJ_CHARIOT_ARJUNA',
      motion(8, "the white-gold light on his face grows brighter and the wind strengthens as his eyes widen", "his lips part in awe and he slowly raises his right hand to shield his eyes", "Slow push-in", "a rising roaring wind"),
      8, 3, 'Vids W2', 'FIELD_VISION', FLD_CONT + '; light from screen-right', 'Arjuna face; light comes from the right; tears; hand rises',
      amb='-', fx='SFX_RISER_LIGHT@0.0', notes='Only Arjuna sees the vision (CE 6.33): no other figure reacts.', hero=True)
-shot('TT-FLD-08', 'SQ_FIELD', 'S4 the answer', 'AC', 'OBJ_CHARIOT_ARJUNA',
-     "Low-angle wide shot, 24 mm lens, from the floor of the golden-brown chariot looking up past the tall pole with its orange "
-     "ape banner into the sky above the plain, where an overwhelming white-gold radiance like a thousand suns rising at once fills "
-     "the whole sky; the sky holds only pure light; the banner streams in a strong wind; dust glowing in the air",
-     motion(8, "the radiance swells and pulses and rays of light sweep across the sky", "the light floods down over the banner and the chariot rail until the whole frame glows white-gold", "Slow tilt up", "a deep rising roar of wind"),
-     8, 3, 'Vids W2', 'FIELD_VISION', FLD_CONT, 'light only; ape banner; no figure in the sky; no stars', amb='-',
-     fx='SFX_SUB_SWELL@2.0', risk='med: model may invent a deity figure; fallback: crop to the banner and light', notes='CE 6.33.12 (a thousand suns). Day-0 C14.', hero=True)
+shot('TT-FLD-08', 'SQ_FIELD', 'S4 the answer', 'AC', 'OBJ_CHARIOT_ARJUNA;ARJ_H;X_ARMY;LOC_KURU_PLAIN',
+     "Extreme wide shot, 24 mm lens, low angle from just behind the golden-brown chariot [OBJ_CHARIOT_ARJUNA]: the radiant archer-prince [ARJ_H], "
+     "small, seen only from behind, stands in it with his right arm raised against the light, the orange ape banner streaming above him; beyond him, "
+     "over the whole plain of Kurukshetra [LOC_KURU_PLAIN], the colossal form of Time fills the sky from horizon to horizon, taller than the storm "
+     "clouds: a towering being of living fire and molten white-gold light, crowned with a blazing diadem, countless arms fanning out across the sky "
+     "holding raised maces, discuses and bows, countless crowned heads whose great open mouths blaze like the fire at the end of the world, with "
+     "tusks of light; the two hosts below [X_ARMY] are tiny and fill the plain from edge to edge, and from both of them long streams of warriors, "
+     "chariots, horses and banners rise and pour up into the blazing mouths like rivers rushing into the ocean and moths into a flame; behind the "
+     "form the light of a thousand suns; the plain, the dust and both hosts lit gold and red by it; real fire, smoke, heat haze and light, as if "
+     "the event itself had been filmed, never a painting, calendar art, cartoon or game",
+     motion(8, "the colossal form of fire breathes and slowly turns its countless heads, its arms move like a storm across the sky, and the streams of warriors and chariots pour faster up into the blazing mouths, embers, dust and banners whirling up from the plain", "the mouths flare, the whole sky ignites, and a wave of fire-light rolls across the plain toward the chariot, the banner whipping, until the whole frame burns white-gold", "Slow push-in", "a vast low rumble like the earth breaking, the roar of a fire as big as the world, and a rising wind"),
+     8, 3, 'Vids W2', 'FIELD_VISION', FLD_CONT, 'the form of fire fills the sky: countless arms, crowned heads and blazing mouths; both hosts tiny, streaming up into the mouths; Arjuna only from behind; no one in the hosts reacts; no crushed heads, no blood; real fire and light, never a painting, calendar art or cartoon (B73)', amb='-',
+     fx='SFX_SUB_SWELL@2.0', risk='high: the model may draw calendar art or one calm figure; fallback: the variant with the most real fire and light, and in the edit the 3.5 s with the streams and the mouths',
+     notes='Kala, scene 27 (B73, the owner, 7 Dec): L09 "I am Time, grown mature, the destroyer of the worlds" (CE 6.33.32). The form as the CE gives it: countless arms, bellies, mouths and eyes (6.33.16, 6.33.23), crown, mace and discus (6.33.17), the sun and the moon his eyes and his mouth a blazing fire (6.33.19), mouths with tusks like the fire of time (6.33.25), the warriors of both hosts rushing into the mouths like rivers into the ocean and moths into a flame (6.33.26-29), the light of a thousand suns (6.33.12). Only Arjuna sees it. The crushed heads of 6.33.27 are not shown. It replaces the owner\'s thousand-suns frame (B63) by the owner\'s wish.', hero=True)
 shot('TT-FLD-09', 'SQ_FIELD', 'S5 he rises', 'AC', 'ARJ_H;KRISHNA;OBJ_GANDIVA;OBJ_CHARIOT_ARJUNA',
      "Medium shot, 35 mm lens, of the radiant archer-prince in his gold armour and sun-bright gold diadem [ARJ_H] standing tall in the golden-brown chariot "
      "[OBJ_CHARIOT_ARJUNA], facing screen-right, lifting the very tall dark bow with small gold bosses [OBJ_GANDIVA] in his left "

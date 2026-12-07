@@ -505,7 +505,7 @@ DAY0 = [
         ('TT-WAR-11', 'elephant charge in slow motion'), ('TT-WAR-13', 'wheel dash at ground level'),
         ('TT-RISE-05', 'fire, rain and steam against an arrow canopy'), ('TT-RISE-03', 'arrow through an aperture, target falls'),
         ('TT-EXL-05', 'boar charge, two arrows at once'), ('TT-EXL-06', 'glowing hunter swallowing arrows'),
-        ('TT-EXL-12', 'divine light from a figure; seers vs kings'), ('TT-FLD-08', 'sky of a thousand suns, no figure'),
+        ('TT-EXL-12', 'divine light from a figure; seers vs kings'), ('TT-FLD-08', 'Kala: the form of fire over the plain, the hosts streaming into its mouths (B73)'),
         ('TT-FLD-04', 'bow slipping from a hand, slow motion'), ('TT-FLD-03', 'two men blowing conchs on a chariot'),
         ('TT-EXL-11', 'a whole army falling asleep'), ('TT-FLD-01', 'aerial over two armies')])
 ] + [

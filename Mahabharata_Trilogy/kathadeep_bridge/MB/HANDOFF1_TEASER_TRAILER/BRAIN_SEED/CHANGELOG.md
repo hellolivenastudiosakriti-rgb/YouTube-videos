@@ -1,8 +1,9 @@
 # BRAIN · CHANGELOG
-id: HT1-BRAIN-CHANGELOG · version: 2.10 · date: 2026-12-07 · status: READY
+id: HT1-BRAIN-CHANGELOG · version: 2.11 · date: 2026-12-07 · status: READY
 
 Kept by the librarian. Newest first. One line per change: date · what · files.
 
+- 2026-12-07 · Scene 27 is Kāla (B73): FLD-08 new frame and motion, CANON_POLICY 1.5 §4.2, STORYBOARD_NOW.md (frames, self-pick, storyboard), LAPTOP_PROMPT 1.2 · `_gen/kit_shots.py`, `_gen/kit_craft.py`, `_gen/kit_edit.py`, `_gen/make_agents.py`, `CANON_POLICY.md`, `PHASE1_REFERENCES.md`, `SEQ_FIELD/*`, `STORYBOARD_NOW.md`, `LAPTOP_PROMPT.md`, `BRAIN_SEED/*`, `NOW.md`
 - 2026-12-07 · The owner's correction (B72): the visual lock is the screen recordings, ep08 a reference only; Bhīṣma's L05 takes on the audition page · `BRAIN_SEED/MEMORY.md`, `BRAIN_SEED/STATE.md`
 - 2026-12-07 · The Brain's ears and the owner's voice notes (B71): tools/listen.py, el_capped 1.8 stt --events; new L12, L06 and Kṛṣṇa takes on an audition page; WAR-14 locked with the realism rule; MEMORY.md · `tools/listen.py`, `tools/el_capped.py`, `CINEMA_CRAFT/GRAND_LOOK.md`, `_gen/kit_shots.py`, `SEQ_WAR/`, `BRAIN_SEED/MEMORY.md`
 - 2026-12-07 · Two scene teasers, TZ_PUKAR and TZ_PRASHN, and the sound of B69 (B70): L04 and L12 temp takes with v3 direction, SFX_CLOTH_PULL, TZ-M2 cut again, pack v2; the cut right after her cry · `_gen/kit_edit.py`, `_gen/kit_lines.py`, `_gen/make_kit.py`, `lines.csv`, `CUTDOWNS/*`, `EDIT_TEASER/*`, `SEQ_HALL/*`, `SCENE_TEASERS.md` 1.0, `LAPTOP_PROMPT.md` 1.1, `TEASER_PREVIEW.md` 1.3, `TEASER_NOW.md` 2.1, `tools/build_edit.py` 1.7, `tools/el_capped.py` 1.7, `MB/PACK/` 2.0

@@ -76,7 +76,7 @@ REDO ARJ_D:portrait +attach owner_refs\ARJ_D.png :: <prompt>   what to attach in
   - No face resembles a known actor or public figure.
   - The Kṛṣṇa variants keep the locked face.
 - **Realism.** Pores and real cloth, no plastic skin, correct hands and eyes (Dhṛtarāṣṭra's are open and clouded), a plain grey background, and no text or watermark (Google's own ✦ corner mark excepted, B46).
-- **Dignity.** `CANON_POLICY.md` §4: Draupadī; Śiva's face dissolved in light; no cosmic forms.
+- **Dignity.** `CANON_POLICY.md` §4: Draupadī; Śiva's face dissolved in light; no cosmic forms except FLD-08 (Kāla, B73).
 - **Continuity.** The full-length and the sheet keep the locked face exactly. A second view keeps the design of the main view.
 
 ## Done
