@@ -127,3 +127,35 @@ Prompts were pasted from the B80 shots.csv as they are: bronze armour with gold 
 **For the Brain:**
 - HALL-03 board: the text with a ref alone does not get rid of the table. Suggestion: start from the HALL-02 frame itself (the board is already right there) and change the people, not the board.
 - HALL-08: the edit keeps the bare-chested men from the ref. Suggestion: a fresh frame from HALL-12 + BHM_D rather than an edit.
+
+## 9. B82 laptop: storyboards and animatics, no Flow (8 Dec evening)
+
+Checked:
+- Pull merged; check_kit says READY. The pack `MB_TEASER_PACK_2026-12-07_v3.zip` is not in the project folder or in Downloads, so it was not extracted. `MB/PACK/` has only PACK.csv and README.md.
+- Storyboards: TEASER has 37 rows and 30 of 30 frames. TRAILER has 62 rows and 22 of 56 frames.
+- Animatics:
+
+| Edit | Length | Missing | Shot frames missing | Sound |
+|---|---|---|---|---|
+| TEASER | 95.0 s | 39 | 0 | All voice, music and sfx; plate TT-GFX-01 |
+| TZ_PUKAR | 29.3 s | 15 | 0 | Rest is sound and plate TT-GFX-01 |
+| TZ_PRASHN | 40.9 s | 17 | 0 | Rest is sound and plate TT-GFX-01 |
+
+- The Hindi and English srt files are written next to each mp4.
+- The trailer's missing frames, in edit order (34):
+  - TT-NGT-02
+  - TT-RISE-01, TT-RISE-02, TT-RISE-03, TT-RISE-04, TT-RISE-07
+  - TT-HALL-09
+  - TT-EXL-01, TT-EXL-03, TT-EXL-04, TT-EXL-02, TT-EXL-05, TT-EXL-06, TT-EXL-07, TT-EXL-08, TT-EXL-09, TT-EXL-12
+  - TT-WAR-02, TT-WAR-01, TT-WAR-11, TT-WAR-03, TT-WAR-13, TT-WAR-04, TT-WAR-05, TT-WAR-06, TT-WAR-08, TT-WAR-09, TT-WAR-10
+  - TT-NGT-05, TT-NGT-06
+  - TT-WAR-07
+  - TT-NGT-04, TT-NGT-07
+  - TT-EXL-14
+
+Next Flow day (one job at a time):
+1. HALL-03: an edit of the HALL-02 frame. Keep its low board and change only the people.
+2. HALL-08: a fresh frame from HALL-12 + BHM_D.
+3. The trailer's missing frames, in the order above.
+
+Not done: the trailer animatic. It waits for the trailer sound pack v4. All three animatics are silent until the v3 pack is in place.
