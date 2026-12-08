@@ -71,8 +71,7 @@ Row = the row number on STORYBOARD_TEASER.html. Each fix is a prefix placed befo
 
 Each job: 4 variants. CONTINUITY checks the pick against the map before saving, and the pick goes in qc_log.
 
-## F. "Unusual activity" (owner's own Katha Deep rules, KathaDeep_MASTER_01Dec2026.md §rules 5-6)
-- No JavaScript on a Flow page.
-- On the warning, stop that account at once; no retry, no workaround, and the same batch is not moved to another account.
-- Tell the Captain. **Next day, only one submit as a test.**
-- On 8 Dec, the laptop ran JavaScript on the Flow page (a download helper and an upload patch), which is the likely cause (guess). From now on, download with Flow's own download button only.
+## F. "Unusual activity" (rule 6 as changed by the owner, 8 Dec)
+- No JavaScript on a Flow page (rule 5). Download only with Flow's own download button.
+- On the warning: wait 30 seconds, then retry the same submit. Never move the batch to another account. Tell the Captain.
+- The next-day pause is removed (owner, 8 Dec).
