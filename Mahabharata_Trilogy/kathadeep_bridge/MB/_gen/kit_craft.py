@@ -252,12 +252,12 @@ DESIGN = {
  'TT-HALL-12': (None, None, 'LT_WINDOW', 'Perfectly centred symmetrical composition.', '', 'Scene master: set, light and positions for every HALL frame.'),
  'TT-FLD-01': (None, None, 'LT_BLUE', '', '', 'Scene master for the field.'),
  'TT-FLD-02': (None, None, 'LT_RIM', '', 'The low sun rising behind him rims his white hair, beard and the conch with gold; his face stays in soft shadow.', 'Backlit grandsire: the Kaurava side has the sun behind it.'),
- 'TT-FLD-03': ('Slow push-in', 'A slow short arc of about thirty degrees around the front of the chariot from left to right', 'LT_GOLDEN', '', 'The rising sun ahead of them lights their faces warm gold: they face the dawn. The sun catches the archer\'s tall gold diadem so that it blazes like a small sun (B64).', 'Heroic arc; front light because the Pandavas face the sunrise.'),
- 'TT-FLD-05': ('Gentle slow push-in', 'Handheld camera with a subtle, natural breathing sway, as if the operator holds his breath with him', '', '', 'The dawn light from screen-right lights his wet eyes and makes his gold diadem glint even in his grief (B64).', 'His world shakes: the only handheld in the teaser.'),
+ 'TT-FLD-03': ('Slow push-in', 'A slow short arc of about thirty degrees around the front of the chariot from left to right', 'LT_GOLDEN', '', 'The rising sun ahead of them lights their faces warm gold: they face the dawn. The sun catches the gold rays of the archer\'s tall bronze crown so that they blaze like a small sun (B64).', 'Heroic arc; front light because the Pandavas face the sunrise.'),
+ 'TT-FLD-05': ('Gentle slow push-in', 'Handheld camera with a subtle, natural breathing sway, as if the operator holds his breath with him', '', '', 'The dawn light from screen-right lights his wet eyes and makes the gold rays of his bronze crown glint even in his grief (B64).', 'His world shakes: the only handheld in the teaser.'),
  'TT-FLD-06': ('Very slow push-in', 'Static shot: the camera holds perfectly still; he is the calm centre of the frame', 'LT_BUTTERFLY', '', 'Soft frontal butterfly light from the dawn sky, calm and even on his face.', 'Krishna is never moved by the camera.'),
  'TT-FLD-07': (None, None, 'LT_DIVINE', '', '', 'Awe: push-in kept.'),
  'TT-FLD-08': (None, None, 'LT_SIL', '', '', 'Kala (B73): the cosmic form of fire over the plain, the hosts streaming into its mouths; Arjuna a silhouette from behind.'),
- 'TT-FLD-09': ('Slow push-in', 'The camera rises slowly straight up on a pedestal from his chest to just above his eye line as he draws', 'LT_GOLDEN', '', 'The low sun ahead of him lights his face, the arrowhead and his tall gold diadem, which blazes like a small sun; a warm gold rim light outlines his hair and shoulders (B64).', '"He rises": the camera rises with him.'),
+ 'TT-FLD-09': ('Slow push-in', 'The camera rises slowly straight up on a pedestal from his chest to just above his eye line as he draws', 'LT_GOLDEN', '', 'The low sun ahead of him lights his face, the arrowhead and the gold rays of his tall bronze crown, which blaze like a small sun; a warm gold rim light outlines his hair and shoulders (B64).', '"He rises": the camera rises with him.'),
  'TT-NGT-01': ('Gentle slow push-in', 'The camera creeps in almost imperceptibly on a dolly', 'LT_SPLIT', '', 'Split light: the lamp lights only the side of his face toward it; the other half falls into darkness.', 'ALT line shot.'),
  'TT-NGT-02': ('Slow push-in', 'Static shot: the camera holds perfectly still; only the flame and the shadows move', '', 'Composition: frame within a frame, the two men seen between two dark carved sal-wood pillars in the soft foreground.', '', 'Scene master: confinement.'),
  'TT-NGT-03': ('Very slow push-in', 'Static shot: the camera holds perfectly still; only the lamplight flickers across the eye', 'LT_SPLIT', '', 'Split light: lamp on one side only, the other side of his face in darkness.', 'The tear needs stillness.'),
@@ -345,10 +345,10 @@ SHEET_EXTRA = {
               'corner of any attached image.'),
     'DRP_C': ('Every small mark on her face stays on exactly the same side as in the attached portrait, in every view; the face is '
               'never mirrored. Do not copy the small star mark from the corner of any attached image.'),   # B53
-    'ARJ_D': ('He stays clean-shaven with the same thin black moustache in every view and every close-up, never a beard; the '
+    'ARJ_D': ('He stays with the same short, neat black beard and moustache in every view and every close-up, never clean-shaven; the '
               'face is never mirrored. Do not copy the small star mark from the corner of any attached image.'),   # B54
-    'ARJ_H': ('He stays clean-shaven with the same thin black moustache and wears the same tall gold diadem in every view and '
-              'every close-up, never a beard; the face is never mirrored. Do not copy the small star mark from the corner of any '
+    'ARJ_H': ('He stays with the same short, neat black beard and moustache and wears the same tall bronze kirita crown with gold rays in every view and '
+              'every close-up, never clean-shaven; the face is never mirrored. Do not copy the small star mark from the corner of any '
               'attached image.'),   # B54
 }
 # B49: frames made without their scene master. TT-NGT-03 is an eye close-up: the face plates and the lamp light carry it,
@@ -376,7 +376,7 @@ _ARJ_EDIT = ("The first attached image is the current frame of this very shot: k
 _HALL_LOSS = "They lost their ornaments at the dice: no crown, diadem, earring, necklace, pearl or armlet on any of them."   # B69, CE 2.58.9-10
 _ARJ_EDIT_HALL = ("The first attached image is the current frame of this very shot: keep its framing, set, light, colours, every "
                   "brother's pose and silk garments, and the other four brothers' faces exactly as in it; change only two things: "
-                  "the clean-shaven archer with the thin moustache, the third brother in the row, gets the face and hair of his "
+                  "the bearded archer, the third brother in the row, gets the face and hair of his "
                   "attached new reference portrait exactly (youthful, radiant and noble, his jaw set); and all five brothers lose "
                   "every crown, diadem, earring, necklace, pearl and armlet, so that they sit bare-headed with no jewellery at all. "
                   + _HALL_LOSS)
