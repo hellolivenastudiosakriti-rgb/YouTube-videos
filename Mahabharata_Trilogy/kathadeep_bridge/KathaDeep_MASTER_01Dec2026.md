@@ -40,7 +40,7 @@
 3. हर शास्त्र-तथ्य स्रोत से जाँचो (अध्याय.श्लोक)। लोक-मान्यता को **मान्यता** लिखो (narration और description दोनों में)।
 4. Sign-in वह ख़ुद करता है। Password/OTP/CAPTCHA कभी नहीं।
 5. Flow page पर JavaScript नहीं; video बनते समय उस page को मत छेड़ो।
-6. Flow पर "unusual activity" warning: उस खाते पर तुरंत रुको, दोबारा कोशिश/घुमाव नहीं, वही batch दूसरे खाते पर नहीं; Captain को बताओ; अगले दिन सिर्फ़ एक submit आज़माओ।
+6. Flow पर "unusual activity" warning: 30 seconds रुककर वही submit दोबारा करो (Captain का फ़ैसला, 8 Dec 2026); वही batch दूसरे खाते पर नहीं; page पर JavaScript नहीं (नियम 5); Captain को बताओ।
 7. एक अध्याय = एक platform + एक खाता। किसी पात्र का platform बीच में न बदले।
 8. हर रखा हुआ clip 1080p। Narration हमेशा clip की आवाज़ से ऊपर।
 9. क्रम: screenplay/shot list → OK → पात्र portraits → OK → frames → clips → build। Portraits और screenplay OK के बाद बिना पूछे आख़िर तक बनाओ, फिर दिखाओ।

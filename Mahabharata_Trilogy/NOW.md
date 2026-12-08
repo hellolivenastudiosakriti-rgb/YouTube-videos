@@ -256,3 +256,10 @@
 * Kapde: har shot mein shaandaar shahi poshak; CE ke "khone" wale pal (gehne dice ke baad, upar ke vastra Karṇa ke hukum par) wahi rahenge, ek baar, zor se (HALL-15).
 * Draupadī: gravity ke liye ek kandha dikh sakta hai (owner); kisi ka haath uske badan par nahi, woh apna vastra pakde rahegi; sawaal (row 9) mein poori dhaki.
 * Aage: teaser aur trailer Flow aur Vids se; phir yahi script aur frames filmon (CDs) ke liye.
+
+## Laptop ka kaam jud gaya; kaansa kavach; har frame ke pakke niyam (8 Dec) — upar ke faisle nahi badle
+* Laptop ke B75-B78 (bundle se) repo mein: sabha ka naksha, har row ki fix-list, Gāṇḍīva aur rath ki plates, aaj ke picks (B79).
+* Arjuna ka kavach: kaansa, sone ki kinari, har field frame mein ek jaisa (owner).
+* Kāla roop (K11): har haath mein shastra, chakra aag ke saath ghoomta hua (owner).
+* Draupadī: jahan FIX_PACK §B kehta hai, ek kandha dikh sakta hai (owner, 8 Dec); kisi ka haath uske badan par nahi; uska sawaal (HALL-06) poori tarah dhaka.
+* Naya `CINEMA_CRAFT/FRAME_RULES.md`: har jagah ka pakka "scene block", har shot ki line (size, lens, depth, angle, composition, kaun kahan kya pehne kya pakde, pichhle shot se jod), refs ka kram, 10 baaton ki pick-jaanch, har 4 frame par storyboard mein milaan.

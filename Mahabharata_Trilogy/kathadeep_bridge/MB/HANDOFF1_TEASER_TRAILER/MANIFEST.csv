@@ -19,28 +19,32 @@ AGENTS/subagents/10_production-office.md,agent crew,T2,1.1,READY,2968
 AGENTS/subagents/11_librarian.md,agent crew,T2,1.1,READY,3364
 BRAIN_SEED/ASSETS.csv,shared memory seed,T2,1.0,READY,147316
 BRAIN_SEED/CANON.md,shared memory seed,T2,1.1,READY,2833
-BRAIN_SEED/CHANGELOG.md,shared memory seed,T2,2.13,READY,11609
-BRAIN_SEED/DECISIONS.md,shared memory seed,T2,2.9,READY,16413
+BRAIN_SEED/CHANGELOG.md,shared memory seed,T2,2.14,READY,11926
+BRAIN_SEED/CLOUD_HANDOFF_8DEC.md,shared memory seed,T2,1.0,READY,7250
+BRAIN_SEED/DECISIONS.md,shared memory seed,T2,2.9,READY,17300
 BRAIN_SEED/DECISIONS_1.md,shared memory seed,T2,1.1,READY,7890
 BRAIN_SEED/DECISIONS_2.md,shared memory seed,T2,1.0,READY,6950
 BRAIN_SEED/DECISIONS_3.md,shared memory seed,T2,1.0,READY,7339
 BRAIN_SEED/DIARY.md,shared memory seed,T2,1.0,READY,493
+BRAIN_SEED/FIX_PACK_8DEC.md,shared memory seed,T2,1.0,READY,13580
+BRAIN_SEED/FIX_RESULTS_8DEC.md,shared memory seed,T2,1.0,READY,3845
 BRAIN_SEED/GLOSSARY.csv,shared memory seed,T2,1.0,READY,3299
 BRAIN_SEED/INBOX.md,shared memory seed,T2,1.0,READY,358
 BRAIN_SEED/INDEX.md,shared memory seed,T2,1.6,READY,2954
 BRAIN_SEED/LESSONS.md,shared memory seed,T2,2.2,READY,10991
-BRAIN_SEED/MEMORY.md,shared memory seed,T2,1.4,READY,3933
+BRAIN_SEED/MEMORY.md,shared memory seed,T2,1.5,READY,4193
 BRAIN_SEED/STATE.md,shared memory seed,T2,3.0,READY,2902
 BUILD_SPEC.md,"edit, titles, subtitles, masters",T1,1.1,READY,6462
 CANON_POLICY.md,"canon, flags, guardrails",T1,1.5,READY,9397
 CAPACITY_T.md,seconds and credits,T1,1.0,READY,2304
-CHECK_REPORT.md,readiness test result,T4,1.1,READY,1598
+CHECK_REPORT.md,readiness test result,T4,1.1,READY,1635
 CINEMA_CRAFT/CONTINUITY_PROTOCOL.md,kit file,T4,1.2,READY,8933
+CINEMA_CRAFT/FRAME_RULES.md,kit file,T4,1.0,READY,5213
 CINEMA_CRAFT/GRAND_LOOK.md,kit file,T4,1.2,READY,7918
-CINEMA_CRAFT/OWNER_VISION.md,kit file,T4,1.0,READY,4364
+CINEMA_CRAFT/OWNER_VISION.md,kit file,T4,1.1,READY,4509
 CINEMA_CRAFT/README.md,unit summary,T4,1.2,READY,10858
 CINEMA_CRAFT/REALISM_PLAYBOOK.md,kit file,T4,1.2,READY,5311
-CINEMA_CRAFT/SIGNATURE_OBJECTS.csv,kit file,T4,1.0,DRAFT,2501
+CINEMA_CRAFT/SIGNATURE_OBJECTS.csv,kit file,T4,1.1,DRAFT,2905
 CINEMA_CRAFT/camera_library.csv,kit file,T4,1.0,READY,16586
 CINEMA_CRAFT/grades.csv,kit file,T4,1.0,READY,3056
 CINEMA_CRAFT/lighting_library.csv,kit file,T4,1.0,READY,10573
@@ -72,7 +76,7 @@ EDIT_TRAILER/subtitles_hi.srt,subtitles,T4,1.0,READY,2438
 GATES_REPORT.md,MB1 §10 quality gates,T4,1.1,READY,10097
 LAPTOP_PROMPT.md,kit file,T4,1.3,READY,2516
 LOOK_BIBLE.md,"look, grades, type",T1,1.5,READY,9028
-MANIFEST.csv,this list,T4,1.0,READY,11064
+MANIFEST.csv,this list,T4,1.0,READY,11386
 PHASE1_BATCHES.csv,Phase 1 references: runbook and batch list,T3,1.2,READY,31869
 PHASE1_OWNER_FACES.md,Phase 1 references: runbook and batch list,T3,1.5,READY,7229
 PHASE1_REFERENCES.md,Phase 1 references: runbook and batch list,T3,1.4,READY,7841

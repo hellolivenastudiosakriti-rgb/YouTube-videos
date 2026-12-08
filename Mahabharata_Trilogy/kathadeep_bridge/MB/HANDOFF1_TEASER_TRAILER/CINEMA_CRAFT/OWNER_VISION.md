@@ -1,5 +1,5 @@
 # OWNER_VISION: what the owner wants on screen, and which agent guards each part
-id: HT1-OWNER-VISION · version: 1.0 · date: 2026-12-07 · status: READY
+id: HT1-OWNER-VISION · version: 1.1 · date: 2026-12-08 · status: READY
 
 Every agent and every Claude (cloud Brain, laptop) reads this first, before its own card. The owner's words (7 Dec, in Hinglish; meaning): "Make it grand, or how will people watch? Boom-bam visuals all the time, no weakness anywhere. Cinematics and detailing matter most. Continuity and seamlessness with no slip: what belongs to a character looks the same in every scene. Frames so exact that Vids has no room to make a mistake. Super ultra hyper-realistic. The reference creator could do it; we have the chance; do it. Save everything in the Brain and in each agent." Then the same script and frames make the films (CDs) later.
 
@@ -20,6 +20,8 @@ Every agent and every Claude (cloud Brain, laptop) reads this first, before its 
 8. **Continuity:** the same hall plan, seats, floor and light direction; the same costume, hair, wounds, jewels and weapons per character per scene (`CONTINUITY_PROTOCOL.md`, `continuity.csv`, the hall map).
 9. **Signature objects:** each character's own weapons and things, right for the point in the story (`SIGNATURE_OBJECTS.csv`). Gāṇḍīva only after Khāṇḍava; before that, another bow.
 10. **Seamlessness:** each frame ends where the next begins (joins, eye lines, screen direction), so Vids only has to move what the frame already shows.
+
+**How each frame is asked for, checked and picked: `FRAME_RULES.md` (B79).** The hall map and the per-row fixes: `BRAIN_SEED/FIX_PACK_8DEC.md`.
 
 ## 3. Who guards what (agents in `AGENTS/subagents/`)
 | Part | Owner agent | Checked by |
