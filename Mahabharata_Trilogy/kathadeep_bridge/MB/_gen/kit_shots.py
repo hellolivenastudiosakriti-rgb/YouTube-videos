@@ -82,7 +82,7 @@ shot('TT-HALL-02', 'SQ_HALL', 'S1 the throw', 'ON', 'SHK_B;OBJ_DICE;OBJ_DICE_BOA
 shot('TT-HALL-03', 'SQ_HALL', 'S1 the throw', 'ON', 'YUD_D;BHM_D;ARJ_D;LOC_DYUTA_SABHA',
      "Medium close-up, 50 mm lens, of the king [YUD_D] seated on the screen-left side of the gaming board, facing screen-right, "
      "his golden-fair face hollow and pale, eyes lowered to the board, bare-headed with no crown and no jewellery at all, in his white silk with its gold border; behind him, softly out of focus, his giant "
-     "brother [BHM_D] gripping his knees and his clean-shaven archer brother [ARJ_D] with a thin moustache and lowered eyes, both bare-headed and without jewellery; golden pillars of "
+     "brother [BHM_D] gripping his knees and his bearded archer brother [ARJ_D] with his short neat black beard and lowered eyes, both bare-headed and without jewellery; golden pillars of "
      + HALL_PLACE + "; " + HALL_LIGHT,
      dialogue('The king', 'to the Gandhara prince across the board', 'a quiet, hollow, broken voice of a man of about thirty-six', L('L02'),
               'He lifts his eyes to the Gandhara prince on the last word', 'Gentle slow push-in', 'a faint airy hall tone'),
@@ -135,7 +135,7 @@ shot('TT-HALL-07', 'SQ_HALL', 'S4 no answer', 'ON', 'BHS_C;LOC_DYUTA_SABHA',
 shot('TT-HALL-08', 'SQ_HALL', 'S5 the vow', 'ON', 'BHM_D;YUD_D;ARJ_D;LOC_DYUTA_SABHA',
      "Low-angle medium shot, 35 mm lens, of the giant prince [BHM_D] risen to his full height on the screen-left side of "
      + HALL_PLACE + ", facing screen-right, bare-chested, his upper garment thrown off, his huge bare arms at his sides, fists clenched, eyes blazing, a red cloth band in his thick curly "
-     "hair, no crown and no jewellery; behind him, out of focus, his brothers seated bare-chested and bare-headed with their upper garments thrown down on the floor, among them the king [YUD_D] and the clean-shaven archer [ARJ_D]; "
+     "hair, no crown and no jewellery; behind him, out of focus, his brothers seated bare-chested and bare-headed with their upper garments thrown down on the floor, among them the king [YUD_D] and the bearded archer [ARJ_D]; "
      + HALL_LIGHT,
      dialogue('The giant prince', 'across the hall', 'a huge, thundering, furious voice of a warrior of about thirty-five', L('L06'),
               'He strikes his chest hard with his right fist on the last word', 'Slow push-in', 'a faint airy hall tone'),
@@ -158,13 +158,13 @@ shot('TT-HALL-10', 'SQ_HALL', 'S3 the question', 'AC', 'DRP_C;X_KINGS;LOC_DYUTA_
      amb='AMB_HALL', notes='Dignity rule: never dragged or disrobed on screen; the pull of B69 is only a hand and the cloth (HALL-14; CANON_POLICY 4.1). Hair (B65): the braid of HALL-06, a few strands torn loose (CE 2.60.22 seized by the hair, 2.60.28 hair scattered).', hero=True)
 shot('TT-HALL-11', 'SQ_HALL', 'S3 the question', 'AC', 'YUD_D;BHM_D;ARJ_D;NAK_D;SAH_D;LOC_DYUTA_SABHA',
      "Medium-wide shot, 35 mm lens, of five brothers seated in a row on the screen-left side of " + HALL_PLACE + ", all facing "
-     "screen-right, bare-headed and without any crown or jewellery: the king [YUD_D] with lowered eyes, the giant [BHM_D] gripping his knees, the clean-shaven archer [ARJ_D] with a "
+     "screen-right, bare-headed and without any crown or jewellery: the king [YUD_D] with lowered eyes, the giant [BHM_D] gripping his knees, the bearded archer [ARJ_D] with a "
      "thin moustache and his jaw set, the handsome twin [NAK_D] with long wavy hair loose on his shoulders, an elegant trimmed beard and blue-and-white silk, "
      "and the slighter twin [SAH_D] with straight hair pulled into a tight knot on top of his head, a close-cropped beard and "
      "white-and-ochre silk, a small mole on his cheekbone exactly as in his reference, "
      "both with bowed heads; " + HALL_LIGHT,
-     motion(6, "the clean-shaven archer slowly lifts his eyes toward screen-right while the giant's hands tighten on his knees", "the king keeps his eyes lowered as the twins raise their heads", "Slow track right along the row", "a faint wind in a vast stone hall"),
-     6, 2, 'Vids W1', 'HALL_AMBER', HALL_CONT, 'exactly five brothers, bare-headed, no jewellery (B69); twins look different (Nakula: long loose wavy hair, blue-and-white; Sahadeva: a tight knot, close-cropped beard, white-and-ochre); Bhima biggest; Arjuna clean-shaven with a thin moustache; Sahadeva\'s mole (if visible) on the same cheek as his LOCKED portrait',
+     motion(6, "the bearded archer slowly lifts his eyes toward screen-right while the giant's hands tighten on his knees", "the king keeps his eyes lowered as the twins raise their heads", "Slow track right along the row", "a faint wind in a vast stone hall"),
+     6, 2, 'Vids W1', 'HALL_AMBER', HALL_CONT, 'exactly five brothers, bare-headed, no jewellery (B69); twins look different (Nakula: long loose wavy hair, blue-and-white; Sahadeva: a tight knot, close-cropped beard, white-and-ochre); Bhima biggest; Arjuna with a short neat black beard; Sahadeva\'s mole (if visible) on the same cheek as his LOCKED portrait',
      amb='AMB_HALL', risk='med: five identities in one frame; fallback crop to three')
 shot('TT-HALL-12', 'SQ_HALL', 'S0 the hall', 'AC', 'X_KINGS;OBJ_DICE_BOARD;LOC_DYUTA_SABHA',
      "High wide establishing shot, 24 mm lens, from the upper gallery of " + HALL_PLACE + ": a hall so vast that its far end fades "
@@ -203,11 +203,11 @@ shot('TT-HALL-15', 'SQ_HALL', 'S5 the pull', 'AC', 'YUD_D;BHM_D;ARJ_D;NAK_D;SAH_
      "Medium-wide shot, 35 mm lens, of five brothers seated in a row on the screen-left side of " + HALL_PLACE + ", all facing "
      "screen-right, each with his upper garment thrown off and lying crumpled on the floor before him: bare-chested in their lower "
      "garments, bare-headed, no crowns and no jewellery; the king [YUD_D] with lowered eyes, the giant [BHM_D] with his huge fists "
-     "clenched on his knees and his lips trembling with rage, the clean-shaven archer [ARJ_D] with a thin moustache and his jaw set, "
+     "clenched on his knees and his lips trembling with rage, the bearded archer [ARJ_D] with his short neat black beard and his jaw set, "
      "the handsome twin [NAK_D] with long wavy hair loose on his shoulders and an elegant trimmed beard, and the slighter twin [SAH_D] "
      "with straight hair pulled into a tight knot on top of his head and a close-cropped beard, a small mole on his cheekbone exactly "
      "as in his reference, both with bowed heads; " + HALL_LIGHT,
-     motion(6, "the five sit motionless with bowed heads while the giant's bare chest heaves and his fists grind on his knees", "the clean-shaven archer lifts his burning eyes toward screen-right; the king does not move", "Very slow push-in", "a low wind in a vast stone hall"),
+     motion(6, "the five sit motionless with bowed heads while the giant's bare chest heaves and his fists grind on his knees", "the bearded archer lifts his burning eyes toward screen-right; the king does not move", "Very slow push-in", "a low wind in a vast stone hall"),
      6, 2, 'Vids W1', 'HALL_AMBER', HALL_CONT + '; the same row and places as HALL-11',
      'exactly five brothers with the faces and places of HALL-11; bare-chested, bare-headed, no jewellery; upper garments on the floor; twins look different',
      risk='med: five identities in one frame; made as an edit of the HALL-11 frame', amb='AMB_HALL',
@@ -257,7 +257,7 @@ shot('TT-FLD-02', 'SQ_FIELD', 'S2 conches', 'AC', 'BHS_D;OBJ_CHARIOT_BHISHMA;CR_
 shot('TT-FLD-03', 'SQ_FIELD', 'S2 conches', 'AC', 'KRISHNA;ARJ_H;OBJ_CHARIOT_ARJUNA;CR_HORSE_WHITE;OBJ_CONCH_PANCAJANYA;OBJ_CONCH_DEVADATTA;LOC_KURU_PLAIN',
      "Medium-wide shot, 35 mm lens, of " + CHARIOT_A + " at the front of the left-hand army facing screen-right; the charioteer "
      "[KRISHNA] seated at the front holds the white reins in one hand and a milk-white seashell conch with a gold band "
-     "[OBJ_CONCH_PANCAJANYA] at his lips, and the radiant archer-prince in his gold armour and sun-bright gold diadem [ARJ_H] standing behind him holds a white seashell "
+     "[OBJ_CONCH_PANCAJANYA] at his lips, and the radiant archer-prince in his bronze armour with gold trims and his tall bronze kirita crown with gold rays [ARJ_H] standing behind him holds a white seashell "
      "conch with a silver band [OBJ_CONCH_DEVADATTA] at his lips; the rising sun in front of them lights both faces gold; behind "
      "them the endless host and its forests of banners fill the frame to the horizon; dust and thin mist",
      motion(8, "both men blow their conchs with their chests swelling and the four white horses toss their heads and stamp", "both lower their conchs and the orange ape banner streams out in the wind", "Slow push-in", "wind, stamping hooves and creaking wood"),
@@ -272,13 +272,13 @@ shot('TT-FLD-04', 'SQ_FIELD', 'S3 the bow slips', 'AC', 'ARJ_H;OBJ_GANDIVA;OBJ_C
      6, 3, 'Vids W2', 'FIELD_DAWN', FLD_CONT, 'one hand, five fingers; bow has gold bosses; it falls and stays down', amb='AMB_PLAIN_DAWN',
      fx='SFX_HEARTBEAT@0.0;SFX_BOW_DROP@3.5', notes='CE 6.23.30 "gandivam sramsate hastat". Slow-motion place 2 of 4. Day-0 C15.', hero=True)
 shot('TT-FLD-05', 'SQ_FIELD', 'S3 the bow slips', 'ON', 'ARJ_H;KRISHNA;OBJ_CHARIOT_ARJUNA',
-     "Medium close-up, 50 mm lens, of the radiant archer-prince in his gold armour and sun-bright gold diadem [ARJ_H] sitting sunk on the rear seat of the golden-brown "
+     "Medium close-up, 50 mm lens, of the radiant archer-prince in his bronze armour with gold trims and his tall bronze kirita crown with gold rays [ARJ_H] sitting sunk on the rear seat of the golden-brown "
      "chariot [OBJ_CHARIOT_ARJUNA], facing screen-right toward the charioteer, whose yellow-silk shoulder [KRISHNA] is a soft "
      "out-of-focus shape at the right edge of frame; tears in his eyes, his empty hands open on his knees; the orange ape banner "
      "above, dawn light from screen-right on his face, dust in the air",
      dialogue('The archer-prince', 'to the charioteer', 'a strong, clear, emotional voice of a young warrior-prince in his prime, breaking with grief', L('L07'),
               'He opens both empty hands on the last words', 'Gentle slow push-in', 'a soft wind'),
-     12, 3, 'Vids W2', 'FIELD_DAWN', FLD_CONT + '; Arjuna faces right to Krishna', 'Arjuna face as his new LOCKED portrait (B64: youthful and radiant, clean-shaven, thin moustache, tall gold kirita crown, gold armour); 10 words exact; hands empty',
+     12, 3, 'Vids W2', 'FIELD_DAWN', FLD_CONT + '; Arjuna faces right to Krishna', 'Arjuna face as his new LOCKED portrait (B64: youthful and radiant, short neat black beard, tall bronze kirita crown with gold rays, bronze armour with gold trims (owner, B80)); 10 words exact; hands empty',
      speaker='ARJ_H', line='L07', amb='AMB_PLAIN_DAWN')
 shot('TT-FLD-06', 'SQ_FIELD', 'S4 the answer', 'AC', 'KRISHNA;OBJ_CHARIOT_ARJUNA',
      "Medium close-up, 50 mm lens, of the charioteer [KRISHNA] seated at the front of the golden-brown chariot, his head turned "
@@ -289,7 +289,7 @@ shot('TT-FLD-06', 'SQ_FIELD', 'S4 the answer', 'AC', 'KRISHNA;OBJ_CHARIOT_ARJUNA
      6, 3, 'Vids W2', 'FIELD_DAWN', FLD_CONT + '; Krishna looks back-left at Arjuna', 'locked Krishna face; one peacock feather; two arms; calm smile',
      amb='AMB_PLAIN_DAWN', notes='Face visible from the first frame (no turn from the back).', hero=True)
 shot('TT-FLD-07', 'SQ_FIELD', 'S4 the answer', 'AC', 'ARJ_H;OBJ_CHARIOT_ARJUNA',
-     "Close-up, 85 mm lens, of the radiant archer-prince in his gold armour [ARJ_H] standing in his chariot [OBJ_CHARIOT_ARJUNA], facing screen-right, his face washed "
+     "Close-up, 85 mm lens, of the radiant archer-prince in his bronze armour with gold trims [ARJ_H] standing in his chariot [OBJ_CHARIOT_ARJUNA], facing screen-right, his face washed "
      "by an intense white-gold light coming from screen-right, tears on his cheeks, eyes wide with awe, his black hair blowing "
      "back from under the tall sun-bright gold diadem, which flares in the light, in a strong wind; behind him the dawn sky over the plain",
      motion(8, "the white-gold light on his face grows brighter and the wind strengthens as his eyes widen", "his lips part in awe and he slowly raises his right hand to shield his eyes", "Slow push-in", "a rising roaring wind"),
@@ -310,7 +310,7 @@ shot('TT-FLD-08', 'SQ_FIELD', 'S4 the answer', 'AC', 'OBJ_CHARIOT_ARJUNA;ARJ_H;X
      fx='SFX_SUB_SWELL@2.0', risk='high: the model may draw calendar art or one calm figure; fallback: the variant with the most real fire and light, and in the edit the 3.5 s with the streams and the mouths',
      notes='Kala, scene 27 (B73, the owner, 7 Dec): L09 "I am Time, grown mature, the destroyer of the worlds" (CE 6.33.32). The form as the CE gives it: countless arms, bellies, mouths and eyes (6.33.16, 6.33.23), crown, mace and discus (6.33.17), the sun and the moon his eyes and his mouth a blazing fire (6.33.19), mouths with tusks like the fire of time (6.33.25), the warriors of both hosts rushing into the mouths like rivers into the ocean and moths into a flame (6.33.26-29), the light of a thousand suns (6.33.12). Only Arjuna sees it. The crushed heads of 6.33.27 are not shown. It replaces the owner\'s thousand-suns frame (B63) by the owner\'s wish.', hero=True)
 shot('TT-FLD-09', 'SQ_FIELD', 'S5 he rises', 'AC', 'ARJ_H;KRISHNA;OBJ_GANDIVA;OBJ_CHARIOT_ARJUNA',
-     "Medium shot, 35 mm lens, of the radiant archer-prince in his gold armour and sun-bright gold diadem [ARJ_H] standing tall in the golden-brown chariot "
+     "Medium shot, 35 mm lens, of the radiant archer-prince in his bronze armour with gold trims and his tall bronze kirita crown with gold rays [ARJ_H] standing tall in the golden-brown chariot "
      "[OBJ_CHARIOT_ARJUNA], facing screen-right, lifting the very tall dark bow with small gold bosses [OBJ_GANDIVA] in his left "
      "hand, his right hand at the quiver on his back, his face resolute; in front of him the charioteer [KRISHNA] gathers the "
      "white reins; dawn light from screen-right, the endless host and its forests of banners behind to the horizon",
@@ -439,7 +439,7 @@ shot('TT-RISE-05', 'SQ_RISE', 'S2 Khandava', 'AC', 'OBJ_CHARIOT_ARJUNA;LOC_KHAND
      amb='AMB_FIRE_RAIN', fx='SFX_THUNDER@4.5', risk='high: complex physics; Day-0 C9; fallback RISE-06 alone', alt=True,
      notes='CE 1.218.1-2 (arrows cover the forest, holding off Indra\'s rain).')
 shot('TT-RISE-06', 'SQ_RISE', 'S2 Khandava', 'AC', 'ARJ_D;KRS_A;OBJ_GANDIVA;OBJ_CHARIOT_ARJUNA;LOC_KHANDAVA',
-     "Medium-wide shot, 35 mm lens, of the clean-shaven archer-prince [ARJ_D] standing on the golden-brown war chariot "
+     "Medium-wide shot, 35 mm lens, of the bearded archer-prince [ARJ_D] standing on the golden-brown war chariot "
      "[OBJ_CHARIOT_ARJUNA] on the plain at dusk, facing screen-right, drawing the very tall dark bow with small gold bosses "
      "[OBJ_GANDIVA] and aiming high into the storm; on a second chariot at the right edge of frame stands the young blue-grey-skinned "
      "prince with a gold crown and one peacock feather [KRS_A], raising a gleaming iron discus in his right hand; behind them the "
@@ -462,7 +462,7 @@ EXL_CONT = "Hastinapura gate road, grey morning; exiles walk screen-right; all i
 shot('TT-EXL-01', 'SQ_EXILE', 'S1 the exile', 'AC', 'YUD_D;BHM_D;ARJ_D;NAK_D;SAH_D;DRP_C;DHM_A;X_CITIZENS;LOC_HASTINAPURA_GATE',
      "Wide shot, 35 mm lens, of five exiled brothers and the queen walking out of the great timber gate of Hastinapura "
      "[LOC_HASTINAPURA_GATE] onto the dusty royal road toward screen-right, all in black deerskin: the king [YUD_D] with his face "
-     "covered by a cloth, the giant [BHM_D] with his huge arms spread wide, the clean-shaven archer [ARJ_D] scattering sand from his "
+     "covered by a cloth, the giant [BHM_D] with his huge arms spread wide, the bearded archer [ARJ_D] scattering sand from his "
      "fist, the handsome twin [NAK_D] with dust smeared over his body, the twin with the mole [SAH_D] with his face smeared, and "
      "the queen [DRP_C] with her loose hair falling over her face; ahead of them a brahmin priest [DHM_A] holding kusha grass; "
      "weeping citizens [X_CITIZENS] lining the road; " + EXL_LIGHT,
@@ -481,7 +481,7 @@ shot('TT-EXL-03', 'SQ_EXILE', 'S1 the exile', 'AC', 'BHM_D',
      motion(6, "he walks forward with his huge arms spread wide and every muscle tight", "he clenches his fists harder and the veins stand out on his arms", "Slow push-in", "wind and heavy footsteps"),
      6, 2, 'Vids W4', 'EXILE_GREY', EXL_CONT, 'Bhima arms spread; deerskin; two arms, two fists', amb='AMB_ROAD_GREY')
 shot('TT-EXL-04', 'SQ_EXILE', 'S1 the exile', 'AC', 'ARJ_D',
-     "Close-up, 85 mm lens, of the clean-shaven archer's [ARJ_D] right fist held out at his side as he walks on a dusty road, a "
+     "Close-up, 85 mm lens, of the bearded archer's [ARJ_D] right fist held out at his side as he walks on a dusty road, a "
      "black deerskin over his shoulder, a thin stream of fine sand pouring from his fist and blowing in the wind; " + EXL_LIGHT,
      motion(6, "sand pours from his fist in slow motion and the grains scatter in the wind", "his fingers open fully and the last of the sand blows away", "Slow tracking shot alongside him", "wind and trickling sand"),
      6, 2, 'Vids W4', 'EXILE_GREY', EXL_CONT, 'one fist; sand stream; dark skin; forearm scars', amb='AMB_ROAD_GREY',

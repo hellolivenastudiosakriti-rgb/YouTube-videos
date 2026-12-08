@@ -263,3 +263,8 @@
 * Kāla roop (K11): har haath mein shastra, chakra aag ke saath ghoomta hua (owner).
 * Draupadī: jahan FIX_PACK §B kehta hai, ek kandha dikh sakta hai (owner, 8 Dec); kisi ka haath uske badan par nahi; uska sawaal (HALL-06) poori tarah dhaka.
 * Naya `CINEMA_CRAFT/FRAME_RULES.md`: har jagah ka pakka "scene block", har shot ki line (size, lens, depth, angle, composition, kaun kahan kya pehne kya pakde, pichhle shot se jod), refs ka kram, 10 baaton ki pick-jaanch, har 4 frame par storyboard mein milaan.
+
+## Laptop ke sawaalon ke jawab: HALL-03, kaansa mukut, daadhi wala Arjun (8 Dec) — upar ke faisle nahi badle
+* HALL-03 (L02, Draupadī ko daav par lagana): us waqt gehne aur mukut haare ja chuke hain (2.58), isliye bhai bina mukut aur gehnon ke, par shaandaar reshmi vastra mein, neeche wale board par. B79 mein Brain ki "mukut aur gehne" wali baat galat thi (B80).
+* Har prompt mein ab: Arjun ka kavach kaansa sone ki kinari ke saath, mukut gehra kaansa sone ki kirnon ke saath; aur owner ki tasveer wala daadhi wala Arjun (pehle "clean-shaven" likha tha).
+* HALL-08: Bhīma ke peeche Kaurav poore reshmi vastra aur gehnon mein; sirf paanch Pāṇḍav HALL-15 ke baad bina upar ke vastra.
