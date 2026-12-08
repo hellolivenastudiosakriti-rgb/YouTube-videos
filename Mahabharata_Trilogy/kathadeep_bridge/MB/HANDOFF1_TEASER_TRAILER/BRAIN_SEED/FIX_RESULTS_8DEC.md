@@ -230,3 +230,19 @@ Notes:
 - FLD-09: the pedestal rise is barely visible.
 Guessed, not checked: skin and cloth realism read as live action on the grids; a real check needs full-speed playback by the owner.
 Still open: HALL-05 board (mother-of-pearl vs the dark board), HALL-03 board edge, FLD-02 white bow (the clip shows a white bow), FLD-06 Krishna's turn, Arjuna's beard (full in FLD-07/11; the prompts say short neat), STS voices for the 8 ON shots.
+
+## 13. B84 laptop: the owner's 12 teaser notes (9 Dec)
+Fixed:
+- 0-5 s: the dice rattle runs under the fist shake (0.55-2.25 s); the clacks land at 4.35 and 4.83 s, on the throw and the landing.
+- 22-26 s: her line plays at 22.4-23.9 s, on her lips. The low hum under her silent stare was AMB_CHAMBER, a -51 LUFS room tone lifted 21 dB. build_edit v1.9 now lifts a bed at most 12 dB, so the hum is 9 dB lower (about -29 dB).
+- 31-34 s: Bhishma's mouth moves only while his voice plays (30.9-31.5 s) and stays closed after that.
+- The pull: new clip HALL-14B (Vids) replaces the old rows 15-17. It shows Duhshasana's hand-over-hand pull and Draupadi in one frame, with no tear. The "गोविंद!" cry (L12) is on her lips at 37.3-38.1 s, 4 dB above the voice level (voice/levels.csv). The pull uses SFX_CLOTH_PULL; no wood sound.
+- The vow: Bhima, then HALL-08B (Duhshasana holding the cloth taut, 43.3-45.0 s), then Bhima's "रक्त पीऊँगा" with the chest hit.
+- Bow slip: 58.9-61.15 s, before the clip starts melting at 2.3 s.
+- Arjuna: one unbroken shot, 61.15-68.4 s, with no cut to Krishna.
+- Arrow: the hand opens at about 78.8 s and the arrow is on screen at 78.97 s.
+- Voices: ElevenLabs STS, one voice per character (Bhima, Bhishma, Draupadi, Shakuni, Yudhishthira, Arjuna).
+- Kept the war-dust opening.
+Checked: frame sheets at 0, 20, 31 (mouth), 34 (cut), 40, 58, 61 and 77 s; the audio envelope at 0-5, 22-27 and 30-39 s; loudness -13.95 LUFS, true peak -1.5 dBTP; 95.00 s, 0 missing, 0 warnings.
+Guessed, not checked: how the cloth-pull and cry sound at full speed (I can measure levels, not hear them); the overall feel of the grade.
+Still open: the Vids sparkle mark at the bottom right of the Vids clips; the card zoom-boom and the cinematic grade were not checked again in this build.

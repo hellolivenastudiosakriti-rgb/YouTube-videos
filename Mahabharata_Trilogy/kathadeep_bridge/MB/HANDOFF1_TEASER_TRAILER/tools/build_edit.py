@@ -24,6 +24,7 @@ Modes: animatic = frames (stills) where clips are missing, else slates; Hindi su
        final    = every clip, voice, sound and cue must exist, otherwise it stops and lists what is missing
 Media folder, everything named by id (BUILD_SPEC.md §2):
   picks.csv           optional: shot,file,in_s[,edit,item]   (chosen take and in-point; edit/item rows override)
+  voice/levels.csv    optional: shot,db   (v1.9: dB trim of one ON take against the voice level)
   clips/<shot>.mp4    chosen take when picks.csv has no row     frames/<frame_id or shot>.png|jpg  (animatic)
   voice/<line>.wav    OFF and WALLA lines (picked TTS take)     voice/<shot>.wav  ON shots: STS of the chosen take, full length
   voice_temp/<line>.mp3  temp TTS of any line (el_capped.py tts --temp): read by the animatic only, never by draft or final
@@ -45,6 +46,9 @@ from pathlib import Path
 
 FPS = 24
 LEVELS = {'voice': -17.0, 'amb': -30.0, 'music': -25.0, 'walla': -30.0}
+# v1.9 (B84): a near-silent room tone (AMB_CHAMBER is -51 LUFS) lifted 21 dB to the bed level turns into a low hum
+# under a silent face; a bed is lifted at most 12 dB
+AMB_LIFT_MAX = 12.0
 EDITS = ['TEASER', 'TRAILER', 'TZ_60', 'TZ_30', 'TZ_15', 'TZ_V45', 'TR_60', 'TR_30', 'TR_15', 'TR_06', 'TZ_RQ', 'TZ_RK', 'TR_RW', 'TZ_PUKAR', 'TZ_PRASHN']
 JOIN_FRAMES = {'wipe': 8, 'dissolve': 14}   # blends: half of the frames come from each side (handles)
 FLASH_IN, FLASH_OUT = 6, 2                   # frames from white after a flash join / to white before it
@@ -52,7 +56,7 @@ WHIP = [110, 60, 30, 12]                     # horizontal blur in px (at 1920 wi
 AUDIO_EXT = ('.wav', '.mp3', '.m4a', '.flac')
 TITLE_AKSHARAS = ['म', 'हा', 'भा', 'र', 'त']
 # v1.5 camera shake per sound: (shape, amplitude as a share of the frame width, decay s, frequency Hz, delay s after the sound starts)
-SHAKE = {'SFX_SUB_HIT': ('hit', 0.0070, 0.20, 11.0, 0.0), 'SFX_CHEST_HIT': ('hit', 0.0090, 0.18, 12.0, 0.0),
+SHAKE = {'SFX_SUB_HIT': ('hit', 0.0110, 0.22, 11.0, 0.0), 'SFX_CHEST_HIT': ('hit', 0.0090, 0.18, 12.0, 0.0),
          'SFX_BOW_DROP': ('hit', 0.0030, 0.15, 13.0, 0.0), 'SFX_BOW_TWANG': ('hit', 0.0035, 0.12, 15.0, 0.0),
          'SFX_DICE': ('hit', 0.0015, 0.10, 16.0, 0.35), 'SFX_SUB_SWELL': ('rumble', 0.0030, 1.10, 7.0, 0.6)}
 TITLE_SHAKE = [0.0040, 0.0050, 0.0060, 0.0070, 0.0110]   # one per akshara, the fifth the biggest
@@ -363,6 +367,12 @@ class Media:
                 key = (r.get('edit') or '*', r.get('item') or '*', r['shot'])
                 self.picks[key] = (self.root / r['file'] if not os.path.isabs(r['file']) else Path(r['file']), float(r.get('in_s') or 0.3))
         self.edit = edit
+        # v1.9 (B84): voice/levels.csv (shot,db) lifts or lowers one ON take against the -17 LUFS voice level (her cry)
+        self.vtrim = {}
+        vl = self.root / 'voice' / 'levels.csv'
+        if vl.exists():
+            for r in read_csv(vl):
+                self.vtrim[r['shot']] = float(r.get('db') or 0)
 
     def clip(self, shot, item):
         for key in ((self.edit, item, shot), ('*', '*', shot)):
@@ -710,15 +720,26 @@ class Builder:
             off = next((ft for fi, ft in r['fx'] if fi.startswith('SFX_TITLE_HITS')), r['start']) - r['start']
             times = [x + max(0.0, off) for x in times]
             times = times + [times[-1]] * (len(pngs) - len(times))
+        # v1.9 (B84, owner): a story card slams in on its boom: the words punch in from 160 % to full size in ~0.3 s,
+        # a white flash, then a slow push-in until the cut (cinematic "zoom boom")
+        hit = next((ft - r['start'] for fi, ft in r['fx'] if fi == 'SFX_SUB_HIT' and 0 <= ft - r['start'] < r['dur']), None)
+        slam = r['src'] not in ('TITLE', 'DISC', 'DISC-S') and hit is not None
         last = 'b0'
         for k, p in enumerate(pngs):
-            fade = 'fade=in:st=%.2f:d=%.2f:alpha=1' % (times[k], 0.12 if r['src'] == 'TITLE' else 0.25)
-            g.append('[%d:v]format=rgba,%s[t%d]' % (k + 1, fade, k))
-            en = ":enable='gte(t,%.3f)'" % times[k] if times[k] > 0 else ''
-            g.append('[%s][t%d]overlay=0:0%s[b%d]' % (last, k, en, k + 1))
+            if slam:
+                T = hit
+                sc = "(1+0.6*exp(-max(t-%.3f,0)*9)+0.035*max(t-%.3f,0))" % (T, T)
+                g.append("[%d:v]format=rgba,scale=w='2*trunc(iw*%s/2)':h='2*trunc(ih*%s/2)':eval=frame,fade=in:st=%.3f:d=0.05:alpha=1[t%d]" % (k + 1, sc, sc, T, k))
+                g.append("[%s][t%d]overlay=x='(main_w-overlay_w)/2':y='(main_h-overlay_h)/2':eval=frame:enable='gte(t,%.3f)'[b%d]" % (last, k, T, k + 1))
+            else:
+                fade = 'fade=in:st=%.2f:d=%.2f:alpha=1' % (times[k], 0.12 if r['src'] == 'TITLE' else 0.25)
+                g.append('[%d:v]format=rgba,%s[t%d]' % (k + 1, fade, k))
+                en = ":enable='gte(t,%.3f)'" % times[k] if times[k] > 0 else ''
+                g.append('[%s][t%d]overlay=0:0%s[b%d]' % (last, k, en, k + 1))
             last = 'b%d' % (k + 1)
         sk = self.shake(r['start'], r['start'] + r['dur'])
-        g.append('[%s]%sformat=yuv420p[v]' % (last, (sk + ',') if sk else ''))
+        fl = ("eq=brightness='0.55*exp(-max(t-%.3f,0)*16)*gte(t,%.3f)':eval=frame," % (hit, hit)) if slam else ''
+        g.append('[%s]%s%sformat=yuv420p[v]' % (last, fl, (sk + ',') if sk else ''))
         run(cmd + ['-filter_complex', ';'.join(g), '-map', '[v]'] + self.enc(n) + [str(out)])
 
     def line_text(self, r):
@@ -750,7 +771,9 @@ class Builder:
             else:
                 clip, in_s = self.media.clip(r['src'], r['item'])
                 if clip and self.a.mode != 'animatic' or (clip and self.a.mode == 'animatic' and self.a.clips_in_animatic):
-                    if in_s is None and r.get('take') == 'cont' and r['src'] in last:
+                    # v1.9 (B84): a continued take always runs on from its first row; a picks.csv in-point used to restart the
+                    # take at its pick (22.7 s and 31.7 s of the teaser showed the line again with no voice)
+                    if r.get('take') == 'cont' and r['src'] in last:
                         p_in, p_start = last[r['src']]
                         in_s = p_in + (r['start'] - p_start)
                     if in_s is None:
@@ -868,7 +891,7 @@ class Builder:
                 in_s = r.get('in_s', 0.3)
                 ln = r['dur'] + r.get('lcut', 0.0)
                 if f:
-                    V.append(dict(file=f, src_in=in_s, len=ln, at=r['start'], gain=self.loud.gain(f, LEVELS['voice']), fi=0.02, fo=0.05))
+                    V.append(dict(file=f, src_in=in_s, len=ln, at=r['start'], gain=self.loud.gain(f, LEVELS['voice']) + self.media.vtrim.get(r['src'], 0.0), fi=0.02, fo=0.05))
                     take_v[r['src']] = V[-1]
                 else:
                     clip = self.media.clip(r['src'], r['item'])[0]
@@ -906,7 +929,7 @@ class Builder:
                     f = self.media.audio('sfx', amb)
                     if f:
                         A.append(dict(file=f, src_in=(r['start'] * 0.37) % max(0.1, probe_dur(f) - 0.1), len=r['dur'] + 0.3, at=max(0.0, r['start'] - 0.15),
-                                      gain=self.loud.gain(f, LEVELS['amb']), fi=0.3, fo=0.3, loop=True))
+                                      gain=min(AMB_LIFT_MAX, self.loud.gain(f, LEVELS['amb'])), fi=0.3, fo=0.3, loop=True))
                     else:
                         self.missing.append('sfx/%s' % amb)
         for c in self.cues:
