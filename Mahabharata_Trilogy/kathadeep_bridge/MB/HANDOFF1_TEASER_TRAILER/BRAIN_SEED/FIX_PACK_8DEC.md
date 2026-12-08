@@ -75,3 +75,46 @@ Each job: 4 variants. CONTINUITY checks the pick against the map before saving, 
 - No JavaScript on a Flow page (rule 5). Download only with Flow's own download button.
 - On the warning: wait 30 seconds, then retry the same submit. Never move the batch to another account. Tell the Captain.
 - The next-day pause is removed (owner, 8 Dec).
+
+## G. OWNER VISION + SIGNATURE OBJECTS (owner 8 Dec night; every frame from now on)
+Source: the cloud Brain's B76 `CINEMA_CRAFT/OWNER_VISION.md` v1.0 and `CINEMA_CRAFT/SIGNATURE_OBJECTS.csv` v1.0, read on the laptop from `origin/ccr-43a322cd-rcdqbs` (02fdfaf). They are not merged here, so read them there.
+- **Grand royal dress in every shot.** Costumes, crowns, jewels, armour, halls and chariots are rich and royal, true to the era. A loss is shown only at its CE moment:
+  - The Pandavas lose their ornaments in the dice (2.58). From then on they are bare-headed and wear no jewels.
+  - They throw off their upper garments only at Karna's order (2.61.38-39), shown once and hard in HALL-15. They are bare-chested only from then on.
+  - Before the loss they are grand: crowns, jewels and silk.
+  - Kauravas, elders and kings stay grand in every hall frame.
+- **The craft checklist (OWNER_VISION §2, 10 points)** applies to every frame. When the shots.csv prompt does not name these, the prefix names them; each one is a logged deviation, and the shots.csv text stays pasted exactly:
+  - composition;
+  - camera angle and height;
+  - lens and depth (where the focus sits);
+  - light source, direction and colour;
+  - physical effects;
+  - detailing;
+  - continuity (hall map §A);
+  - signature objects;
+  - seamless joins.
+
+  QC rejects any variant that fails a point.
+- **Signature objects (each character's own, right for the story moment):**
+  - **Arjuna:** Gandiva only after Khandava; before that, an ordinary royal bow (never the svayamvara test bow as his own). He also has Devadatta and the ape banner.
+  - **Krishna as charioteer:** Panchajanya; no weapon in his hand.
+  - **Bhima:** his huge iron mace with gold bands.
+  - **Bhishma:** white horses, silver chariot, the tala banner (check) and his conch.
+  - **Shakuni:** one dice plate, the same dice in every shot. Ours are nuts, described in text.
+  - **Draupadi:** one plain garment (ekavastra) in the dice hall, the same colour in every hall shot, with the braid as in HALL-06.
+  - Rows marked `check` in the CSV wait for canon-keeper before use.
+
+| Row | Frame | Add to the prefix / check |
+|---|---|---|
+| 4 | HALL-02 | Shakuni grand (silk, jewels). The dice match the one dice plate (nuts, same number and colour). Board as in HALL-12. |
+| 6 | HALL-03 | **Re-check the 8 Dec pick:** the game is still on, so all five wear full royal dress, crowns and jewels. The board must be HALL-02's low board (open flag). Redo: same prefix + "all five in grand royal silk, crowns and jewels". |
+| 7, 12, 14 | HALL-04, HALL-07 | Bhishma's hall costume (§B). Drona and Vidura in grand dress. No loss shown on the elders. |
+| 9, 11 | HALL-06 | Draupadi in her one garment; lock its colour from this frame for every hall shot. Braid as HALL-06. |
+| 10, 13 | HALL-11, HALL-10 | After the ornaments are lost: bare-headed, no jewels, **still in upper garments**. Kauravas around them stay grand (contrast). |
+| 16 | HALL-15 | The one loss shot: upper garments thrown off here and only here. Hard, low-key light; camera high for defeat. |
+| 17 | HALL-16 | The same garment colour as HALL-06; the owner's shoulder rule (§B). |
+| 19 | HALL-08 | Bhima bare-chested, no jewels (after HALL-15). No mace in his hand in the hall unless canon-keeper finds it in the text. Low angle for power. |
+| 22 | FLD-02 | Bhishma: white horses, silver chariot, tala banner (check), the big conch (SOUND §C). Grand armour. |
+| 26-31 | FLD-04..09 | Arjuna: OBJ_GANDIVA, Devadatta, the ape banner, the chariot plate. **One armour colour in every field frame** (owner decision still open: bronze as in FLD-07, or gold). |
+| 28 | FLD-06 | Krishna at the reins: no weapon in his hand (SIGNATURE_OBJECTS). |
+| 30 | FLD-08 (K11) | This is the cosmic form (Kala), not Krishna the charioteer. The weapons in every arm and the spinning Sudarshan are the owner's decision (D-0807); canon-keeper confirms against Gita 11.17 (mace and discus named; check the verse). |
