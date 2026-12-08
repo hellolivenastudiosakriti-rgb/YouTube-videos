@@ -45,3 +45,63 @@ Text only. Images stay on the laptop in `<MB>\media\` (never in git). Every pick
 4. **Video pass (row 30):** the discus must turn in the clip. Row 22: Bhishma's conch must be big and lion-like (SOUND).
 5. **Gandiva in other scenes:** every Arjuna frame from now on attaches OBJ_GANDIVA; other heroes' bows get plates the same way.
 6. **Flow assets missing:** F-TT-HALL-01/04/08, OBJ_DICE, F-TT-FLD-06/08 are not in the project and cannot be uploaded (no file input). Use the Characters and the auto-titles instead.
+
+## 6 Re-check with the FRAME_RULES §4 10-line test (laptop, after B79)
+Armour lock: bronze with gold trims in every field frame (owner, B79). Line numbers are those of FRAME_RULES §4.
+
+| Row | Frame | Verdict | Failing lines / note |
+|---|---|---|---|
+| plate | OBJ_GANDIVA | PASS | |
+| plate | OBJ_CHARIOT_ARJUNA | PASS | |
+| 4 | HALL-02 | PASS | Shakuni grand; nut dice on the low board; court steps behind; light from the right. |
+| 6 | HALL-03 | **FAIL 1**; line 4 HOLD | Raised inlaid table, not the low HALL-02 board. CONFLICT: the shots.csv prompt for TT-HALL-03 (pasted exactly) says the ornaments are already lost (2.58): bare-headed, no jewellery. That is what the frame shows. The owner's B79 order wants crowns and jewels. HALL-03 waits for the owner/Brain decision. |
+| 7 | HALL-04 | **FAIL 2** | The beams come from high screen-left; the scene block says screen-right. Costumes and thrones pass. |
+| 9 | HALL-06 | PASS | Chamber kept; light from the lattice at screen-right; fully covered; braid. |
+| 10 | HALL-11 | **FAIL 1** | Raised dark block board on bare stone, no carpet. The HALL-02 board is low, on the carpet. Standing, bare-headed and no jewels all pass. |
+| 12, 14 | HALL-07 | **FAIL 1, 4** | Drona sits on the court side of Bhishma (HALL-04 has Bhishma nearest the court). Bhishma's right shoulder and arm look bare; D-0803 says the upper cloth goes over both shoulders. |
+| 13 | HALL-10 | PASS | Wide shot; the five at the screen-left edge; she is alone in the centre; light from the right. |
+| 16 | HALL-15 | PASS | Seated on the floor, bare-chested, garments beside them. (Small figures at the board on the right: check in the video pass.) |
+| 17 | HALL-16 | PASS (revised) | First marked FAIL 3. The shots.csv prompt itself asks for blue-black hair with strands torn loose, so the frame follows the text. In sequence it reads bluer than HALL-06: optional remake only. |
+| 19 | HALL-08 | **FAIL 4** | The men at the board on the right (the Kaurava side) look bare-chested; the Kauravas must stay grand. |
+| 22 | FLD-03 | **FAIL 3, 4** | Arjuna's face comes from the raw owner image, not the ARJ_H portrait (open since 8 Dec). Armour is bronze (pass). |
+| 27 | FLD-05 | **FAIL 4** | Gold armour and white silk; must be bronze. |
+| 28 | FLD-06 | PASS | Krishna at the reins, no weapon, under the canopy. |
+| - | FLD-07 | PASS | The owner's favourite; the bronze armour is the lock. |
+| 30 | FLD-08 (K11) | **FAIL 4** | Arjuna (small, from behind) wears gold armour. Edit the armour only to bronze; keep the rest. |
+| 31 | FLD-09 | **FAIL 4** | Gold armour. The canopy-line flag still stands. |
+| - | FLD-11 | **FAIL 4** | Gold armour and crown. |
+
+**Redo order:** (HALL-03 on hold) → HALL-04 → HALL-07 → HALL-11 → HALL-16 → HALL-08 → FLD-03 → FLD-05 → FLD-08 → FLD-09 → FLD-11. The storyboard is rebuilt after every 4 picks.
+
+## 7 Redo results (laptop, after B79)
+Every job: the FRAME_RULES scene block, a shot line, then the shots.csv prompt pasted exactly; refs in §2 order; 4 variants; the §4 test. All picks are in `media\qc_log.csv`; old frames are kept as `*_before_b79.png`.
+
+| Row | Frame | Pick | Result |
+|---|---|---|---|
+| 6 | HALL-03 | - | **HOLD** (see the conflict in §6). Not remade. |
+| 7 | HALL-04 | r4 C | PASS. Beams now from screen-right; Bhishma's cloth over both shoulders. |
+| 12, 14 | HALL-07 | r4 B | PASS. Drona on the far side; Bhishma covered. |
+| 10 | HALL-11 | r4 D | PASS. Low board flat on the carpet with nut dice; the five standing. |
+| 19 | HALL-08 | r4 C | **FLAG line 4.** Kauravas now crowned, but two standing Kauravas are still bare-chested. r5 did not do better (A/C AI badge). |
+| 22 | FLD-03 | r6 C | PASS. ARJ_H face and beard; dark bronze armour; gold diadem. r5 had bright gold armour. |
+| 27 | FLD-05 | r5 C | PASS. Bronze armour; brown upper cloth as in FLD-07. |
+| 30 | FLD-08 | r5 A | PASS. Bronze armour only; under the canopy; the rest kept. |
+| 31 | FLD-09 | r4 C | PASS on armour. **FLAG** (still): he stands at the front edge of the canopy line. |
+| - | FLD-11 | r3 D | PASS. Bronze armour and crown; Gandiva with bosses. |
+
+**Sequence check (storyboard rebuilt 8 Dec, 13:14):**
+- Hall: the light reads from the upper right throughout. Two jumps remain: HALL-03 (raised table, on hold), and HALL-16's blue hair against HALL-06.
+- Field: the armour is bronze in every frame, the light comes from the right, and the canopy is silver-white. Two jumps remain:
+  - the crown: FLD-05 wears a bright gold sun-diadem, while FLD-07 and FLD-11 wear a bronze crown;
+  - FLD-09: the canopy line.
+
+**For the Brain:**
+1. The shots.csv FLD prompts say "gold armour" (FLD-03 also says "sun-bright gold diadem"). The lock is bronze. Pasted exactly, the text pulls the armour back to gold; FLD-03 r5 came out gold. Please change shots.csv to "dark aged bronze armour with gold trims".
+2. HALL-03: the shots.csv prompt (ornaments already lost) and the B79 order (crowns and jewels) conflict. Owner to decide.
+3. Lock the crown, the same in every field frame: the bronze crown of FLD-07, or a gold diadem?
+
+**Flow today (B79 jobs):**
+- "Unusual activity": once (FLD-03 r5). Retried after 30 s and it worked.
+- "Failed", no charge: a few jobs. Each was retried and worked.
+- No JavaScript; one job at a time.
+- Credits are low.
