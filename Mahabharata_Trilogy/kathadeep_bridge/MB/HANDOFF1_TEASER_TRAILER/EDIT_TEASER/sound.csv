@@ -33,7 +33,7 @@ t,type,id,speaker,what,length,level,note
 0:47.9,SFX,SFX_SUB_HIT,-,"A huge deep cinematic impact boom with a long dark tail. High-end cinema sound design, clean, wide stereo, no music, no voices.",3,-24,card 2
 0:49.4,AMB,AMB_PLAIN_DAWN,-,bed under TT-FLD-01 for 2.5 s,2.5,-30,crossfade 0.3 s
 0:51.9,AMB,AMB_PLAIN_DAWN,-,bed under TT-FLD-02 for 2.0 s,2.0,-30,crossfade 0.3 s
-0:52.2,SFX,SFX_CONCH_BHISHMA,-,"A huge natural seashell conch blown long and loud on an open battlefield at dawn: a deep, rough, powerful horn tone rising and holding, long",6,-24,grandsire
+0:52.2,SFX,SFX_CONCH_BHISHMA,-,"A huge natural seashell conch blown long and loud on an open battlefield at dawn: a deep, rough, powerful horn tone rising and holding, long",6,-18,grandsire
 0:53.9,AMB,AMB_PLAIN_DAWN,-,bed under TT-FLD-10 for 1.5 s,1.5,-30,crossfade 0.3 s
 0:55.4,AMB,AMB_PLAIN_DAWN,-,bed under TT-FLD-03 for 2.0 s,2.0,-30,crossfade 0.3 s
 0:55.5,SFX,SFX_CONCH_PANCAJANYA,-,"A large milk-white seashell conch blown by a master: a clear, pure, ringing horn tone that swells majestically, long open-air echo. High-end",6,-24,conches

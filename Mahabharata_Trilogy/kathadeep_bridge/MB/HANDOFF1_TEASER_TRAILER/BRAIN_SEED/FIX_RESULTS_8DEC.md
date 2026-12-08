@@ -196,3 +196,37 @@ First pass: 14 PASS, 13 FLAG, 3 REDO. REDO fixes:
 - FLD-02: Bhishma's bow is dark, the must says white. The frame is not in the Flow project and no upload is possible from the laptop tools; FLAG for the owner.
 Open FLAGs for the owner: Kaurava costume order (row 5 master shows two crimson; row 16 swaps sides vs rows 4 and 19; row 15 pulling sleeve crimson); board looks differ in rows 2-3 and 8; rows 12/14 double ✦; FLD-03 and FLD-08 look painted; FLD-07 gold bow vs dark Gandiva; NGT-03 no visible tear; HALL-03 board corner at edge.
 Animatic with pack sound: media/TEASER_animatic.mp4 (95.0 s, 0 missing, 0 warnings).
+
+## 12. B83 laptop: all 29 teaser clips on Vids, the teaser cut (8-9 Dec night)
+Conch: media/sfx/SFX_CONCH_BHISHMA.wav = the PACK conch pitched down (~800 -> ~360 Hz), longer hold, echo; level -24 -> -18 LUFS in sounds.csv and EDIT_TEASER/sound.csv. PACK file untouched.
+Frame fixes (local, before the clips): HALL-14 sleeve green (Duhshasana), HALL-12 right Kaurava dark green, FLD-07 Gandiva darkened. Backups in media/takes/owner_refs_8dec/*_before_b82*.png. ✦ untouched.
+Clips: Vids (Omni, 1080p, Animate from the frame, the shots.csv motion prompt pasted exactly), three batches, cut on scene changes into media/clips/TT-<shot>.mp4; batch files in media/takes/vids_w1..w3. qc_clip: 28 PASS, 1 FLAG (HALL-07 "freeze" = the still grandsire). Grids: media/review/b83/<shot>_grid.jpg.
+Rephrased once: FLD-10 was refused ("against our terms"); "blows the conch ... blast" -> "sounds the white conch shell ... long deep note"; passed. Retake: HALL-02 (take 1 froze 0-1.2 s; kept as takes/vids_w1/TT-HALL-02_take1_freeze.mp4).
+Teaser: media/TEASER_preview.mp4 (draft, film finish) 95.00 s, -14.07 LUFS, TP -1.5; 0 missing; 8 warnings = ON lines use the clip's own voice (no STS yet). Phone copy media/review/TEASER_preview_v2_small.mp4.
+
+### 12a. Lip sync (checked: faster-whisper medium STT + voice energy + lip strips)
+| shot | line heard | voice (s) | lips | in-point |
+|---|---|---|---|---|
+| HALL-02 | जितम् | 0.77-1.45 | open 0.7-1.1, then smile | 0.47 |
+| HALL-03 | ऐसी पांचाली को दाँव पर लगाकर, मैं खेलता हूँ सौबल (exact) | 1.4-3.4, 5.8-7.0 | move with both parts | 1.25 (clip has a hard cut at 1.2 s) |
+| HALL-05 | जितम् | 1.4-2.1 | open on the word, smile after | 1.10 |
+| HALL-06 | सभा में उस जुआरी से पूछो… स्वयं को या मुझे? (exact) | 1.2-8.5 | move | 0.90 |
+| HALL-07 | धर्म सूक्ष्म है, मैं तुम्हारे प्रश्न का उत्तर नहीं दे सकता (exact) | 1.3-2.5, 3.7-5.9 | small but in time (1.8, 3.8-5.4 s); eyes lift at the end | 1.00 |
+| HALL-08 | इस पापी की छाती चीर कर मैं इसका रक्त पियूँगा | 1.1-6.0 | move | 0.76 |
+| HALL-16 | गोविन्द | 1.6-3.0 | move | 1.32 |
+| FLD-05 | राज्य से हमें क्या, गोविंद, भोगों से क्या, जीवन से भी क्या (exact) | 1.2-7.4 | move | 0.92 |
+FLD-07 has muffled garbage speech at 5-8 s although the prompt says no voices; not heard in the edit (native audio is used only on ON rows).
+
+### 12b. Picture vs prompt (checked on 12-frame grids)
+Match: HALL-01, 04, 06, 08, 10, 12, 13, 14, 15, 16; FLD-01, 02, 04, 05, 06, 07, 08, 09, 10, 11; WAR-14; NGT-03 (tear 4-8 s).
+Notes:
+- Dice: in HALL-02 and HALL-05 the nut dice turn into cube dice with pips after ~1.5 s. The edit uses the first 2 s only; a retake would fix it.
+- HALL-03: Vids put a hard cut at 1.2 s (wide -> MCU). In-point 1.25 hides it.
+- HALL-11: faces drift and a ghost frame ~2 s; only 0.1-2.3 s is used. Retake candidate.
+- HALL-14: the green sleeve vanishes for ~1 frame near 4 s. The edit uses 3.6-4.9 s, so it may show; check in playback.
+- FLD-03: the background changes in the last 4 s (armies -> a camp); the edit uses 0.5-2.5 s.
+- FLD-02: the horse count looks uncertain in the last 2 s; the edit uses 0.5-2.5 s.
+- FLD-07, FLD-08, FLD-11: end in a white flare; as planned (flash joins).
+- FLD-09: the pedestal rise is barely visible.
+Guessed, not checked: skin and cloth realism read as live action on the grids; a real check needs full-speed playback by the owner.
+Still open: HALL-05 board (mother-of-pearl vs the dark board), HALL-03 board edge, FLD-02 white bow (the clip shows a white bow), FLD-06 Krishna's turn, Arjuna's beard (full in FLD-07/11; the prompts say short neat), STS voices for the 8 ON shots.
