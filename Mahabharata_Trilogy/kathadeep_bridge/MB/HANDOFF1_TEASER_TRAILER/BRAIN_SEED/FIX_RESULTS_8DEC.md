@@ -159,3 +159,40 @@ Next Flow day (one job at a time):
 3. The trailer's missing frames, in the order above.
 
 Not done: the trailer animatic. It waits for the trailer sound pack v4. All three animatics are silent until the v3 pack is in place.
+
+## 10. The owner's notes on B82 (8 Dec, evening; the laptop's words, from Hindi)
+
+1. **Throne behind a player.** "Never a throne behind a player" is not a blanket ban. The background must fit the scene, and the frame must look good and seamless from any camera angle. The far throne and stairway in the master are part of the hall and stay where the scene asks for them.
+2. **The two standing Kauravas look alike.** Make character refs for Duryodhana and Duhshasana if they are missing, and attach them.
+3. **Keep the cast small.** Use only as many people as the scene needs, so that every person still looks right when Vids makes the clip. How many characters Vids can hold is not known yet; it will show when the clips are made. Do not stand extra people in a frame.
+4. **When a Flow job fails.** Wait 30 s, rephrase the prompt a little and resubmit. The old retry-once rule does not apply to failed jobs.
+5. **Edit prompts.** The owner does not need the edit wording. What matters is that each frame is adjusted so the next shot follows properly.
+6. **Seamless.** Every cut in the teaser must be seamless and keep changing, so the teaser is a joy to watch. Pieces of the teaser and the whole trailer will later sit inside the film, so the continuity must hold there too. Think ahead to what the script needs before and after each scene.
+7. **HALL-16 hair.** Her hair is black, not blue-black. Colour shifts from camera or light are fine; the grade can handle those.
+8. **Detail.** Every frame is super ultra hyper-realistic, with 100% detail and every small thing checked. No frame may fail.
+9. **Credits.** Do not worry about the low Flow credits; the clips are made in Google Vids.
+10. **Order of work.** Finish the frames, then the final teaser storyboard, then the animatic with sound for the owner. After that, the bundle goes to the cloud.
+
+## 11. B82 laptop results (8 Dec, evening)
+All 8 orders done on Flow, one job at a time; agent 08 audited every pick (qc_log.csv has every round).
+| # | Row | Shot | Pick | Verdict |
+|---|---|---|---|---|
+| 1 | 5 | HALL-12 | b82r1 D | PASS |
+| 2 | 4 | HALL-02 | b82r4 C | PASS (after 3 REDO rounds; Kaurava pair plate added as ref) |
+| 3 | 6 | HALL-03 | b82r2 C (edit of r1 D) | FLAG line 6: board corner touches right edge; framing-only edit (r3) gave the same frame |
+| 4 | 16 | HALL-15 | b82r3 B | PASS |
+| 5 | 17 | HALL-16 | b82r1 C, cropped 100-1200 x 50-669 | PASS after crop; black hair, loose (as DRP_C portrait), five soft at screen-left |
+| 6 | 19 | HALL-08 | b82r1 C | PASS with FLAG: 3 brothers visible; Kaurava left/right order swapped vs row 16 |
+| 7 | 27 | FLD-05 | b82r2 B | PASS (five fingers; Hanuman banner on pole; drape + mala) |
+| 8 | 28 | FLD-06 | b82r1 B | PASS with notes: Krishna faces front; canopy carved gold; horses now at left |
+New ref made: KAURAVA_PAIR_r1_B (media/takes/b82): Duryodhana crimson + black-gold sash, bearded; Duhshasana green + emerald crown, moustache. Duhshasana's look is a creative gap (no text detail) - owner to approve.
+Previous frames are kept as media/takes/owner_refs_8dec/F-TT-<shot>_before_b82.png.
+The ✦ Flow mark is left untouched on every frame (B46).
+
+### 11b. Full 30-row audit (agent 08) and fixes
+First pass: 14 PASS, 13 FLAG, 3 REDO. REDO fixes:
+- HALL-08 -> b82r2 C: four brothers visible; PASS. Flow put an "AI" badge on the carpet; covered with the same carpet (✦ untouched).
+- FLD-06 -> b82r2 C: silver dome as row 27; Krishna glances back (~20°), not a full over-shoulder turn; FLAG.
+- FLD-02: Bhishma's bow is dark, the must says white. The frame is not in the Flow project and no upload is possible from the laptop tools; FLAG for the owner.
+Open FLAGs for the owner: Kaurava costume order (row 5 master shows two crimson; row 16 swaps sides vs rows 4 and 19; row 15 pulling sleeve crimson); board looks differ in rows 2-3 and 8; rows 12/14 double ✦; FLD-03 and FLD-08 look painted; FLD-07 gold bow vs dark Gandiva; NGT-03 no visible tear; HALL-03 board corner at edge.
+Animatic with pack sound: media/TEASER_animatic.mp4 (95.0 s, 0 missing, 0 warnings).
