@@ -105,3 +105,25 @@ Every job: the FRAME_RULES scene block, a shot line, then the shots.csv prompt p
 - "Failed", no charge: a few jobs. Each was retried and worked.
 - No JavaScript; one job at a time.
 - Credits are low.
+
+## 8 Cloud B80 redo (laptop, 8 Dec afternoon)
+Prompts were pasted from the B80 shots.csv as they are: bronze armour with gold trims, a dark-bronze kirita crown with gold rays, and Arjuna's short neat beard.
+
+| Row | Frame | Pick | Result |
+|---|---|---|---|
+| 6 | HALL-03 | r5 A | **FLAG line 1.** Bare-headed, no jewels, silk upper garments, bearded Arjuna, nut dice: all pass. The board is still a carved table on short legs, lower than before but not the flat HALL-02 board. In both rounds the low plain board came only in a variant with the AI badge (r5 D). |
+| 22 | FLD-03 | r7 C | PASS. Dark-bronze kirita crown as in FLD-07; pose and conch kept. |
+| 27 | FLD-05 | r6 C | PASS. Dark-bronze kirita crown; brown upper cloth; beard. |
+| 19 | HALL-08 | r4 C (kept) | **FLAG line 4 stays.** The round with the owner's prefix still showed bare-chested men on the Kaurava side (B, C); A and D had the AI badge. |
+| 17 | HALL-16 | - | Optional; not done, so that Flow could stop for the day. |
+
+**Sequence:** FLD-03, 05, 07 and 11 now share one crown and one bronze armour. The one jump left is HALL-02 → HALL-03 (the board).
+
+**Flow:**
+- "Unusual activity" came on the first submit of every job this afternoon (HALL-03, FLD-05, FLD-03, HALL-08; the HALL-03 second round went through without it).
+- Each time I waited 30 s and retried once, and every retry worked.
+- Flow stopped for the day after HALL-08, so HALL-16 was not made.
+
+**For the Brain:**
+- HALL-03 board: the text with a ref alone does not get rid of the table. Suggestion: start from the HALL-02 frame itself (the board is already right there) and change the people, not the board.
+- HALL-08: the edit keeps the bare-chested men from the ref. Suggestion: a fresh frame from HALL-12 + BHM_D rather than an edit.
