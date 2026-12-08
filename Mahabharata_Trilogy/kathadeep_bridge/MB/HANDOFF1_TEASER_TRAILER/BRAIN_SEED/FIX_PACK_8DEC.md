@@ -108,7 +108,7 @@ Source: the cloud Brain's B76 `CINEMA_CRAFT/OWNER_VISION.md` v1.0 and `CINEMA_CR
 | Row | Frame | Add to the prefix / check |
 |---|---|---|
 | 4 | HALL-02 | Shakuni grand (silk, jewels). The dice match the one dice plate (nuts, same number and colour). Board as in HALL-12. |
-| 6 | HALL-03 | **Re-check the 8 Dec pick:** the game is still on, so all five wear full royal dress, crowns and jewels. The board must be HALL-02's low board (open flag). Redo: same prefix + "all five in grand royal silk, crowns and jewels". |
+| 6 | HALL-03 | The board must be the low HALL-02 board. **Costume: CONFLICT.** The shots.csv TT-HALL-03 prompt says the ornaments are already lost (2.58), so they are bare-headed with no jewels. The B79 order says crowns and jewels. My earlier "game still on" was a guess and is withdrawn. Owner/Brain to decide: keep the shots.csv text, or change the shot to a moment before the ornaments stake. |
 | 7, 12, 14 | HALL-04, HALL-07 | Bhishma's hall costume (§B). Drona and Vidura in grand dress. No loss shown on the elders. |
 | 9, 11 | HALL-06 | Draupadi in her one garment; lock its colour from this frame for every hall shot. Braid as HALL-06. |
 | 10, 13 | HALL-11, HALL-10 | After the ornaments are lost: bare-headed, no jewels, **still in upper garments**. Kauravas around them stay grand (contrast). |
