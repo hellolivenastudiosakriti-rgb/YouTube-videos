@@ -5,7 +5,7 @@ id: HT1-LAPTOP-PROMPT · version: 1.3 · date: 2026-12-07 · status: READY
 1. Claude Code kholo: model Opus, effort low. Week ka sirf ~5% bacha hai, isliye yeh run sirf frames banayega (Flow image mode, credits nahi lagte), khud chunega, aur seedha storyboard dikhayega. Clips, build aur awaaz baad mein.
 2. Scene 27 ab "मैं काल हूँ" hai: aag ka vishal roop poore aasman mein, dono senayein uske mukh mein samati hui, Arjun peeche se chhota sa. Purana 1000-suraj wala frame `media\frames\keep\` mein bacha rahega.
 3. Teer wala frame (WAR-14) waisa hi rahega; koi naya frame nahi.
-4. Pack zip is run ke liye zaroori nahi. Naya zip `MB_TEASER_PACK_2026-12-07_v3.zip` (aapki awaaz picks D-A, B-A, S-A, K-2) chat se download karke `<ROOT>` mein rakh do; storyboard mein bhi woh awaaz aa jaayegi, aur baad ke build usi se banenge.
+4. Pack zip is run ke liye zaroori nahi. Naya zip `MB_TEASER_PACK_2026-12-08_v4.zip` (v3 ki saari awaaz + trailer ki awaaz, B81) chat se download karke `<ROOT>` mein rakh do; storyboard mein bhi woh awaaz aa jaayegi, aur baad ke build usi se banenge.
 5. Neeche wala prompt poora paste karo.
 
 ```

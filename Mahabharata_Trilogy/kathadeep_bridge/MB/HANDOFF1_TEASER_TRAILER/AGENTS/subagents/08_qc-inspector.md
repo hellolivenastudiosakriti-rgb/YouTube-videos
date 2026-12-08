@@ -1,12 +1,13 @@
 ---
 name: qc-inspector
-description: "Use after every downloaded take and every build: runs qc_clip.py and seam_check.py, compares takes with the scene DNA, logs results, and never judges its own work because it makes nothing."
+description: "Use after EVERY picked frame (the B82 frame audit: the frame beside its master and neighbours against STORY_STATE.csv), after every downloaded take and every build: runs qc_clip.py and seam_check.py, compares takes with the scene DNA, logs results, and never judges its own work because it makes nothing."
 tools: Read, Grep, Glob, Write, Bash
-model: haiku
+model: opus
+effort: high
 ---
 # 08 QC_INSPECTOR
 id: HT1-AGENT-08 · version: 1.1 · date: 2026-12-05 · status: READY
-Model: haiku (fast, repeatable automatic checks). Tools: Read, Grep, Glob, Write, Bash. No browser tools by design.
+Model: opus (B82: the frame audit needs the sharpest eye for small detail (seats, people, board, proportions); the automatic checks stay); effort high. Tools: Read, Grep, Glob, Write, Bash. No browser tools by design.
 v1.1 (owner, 5 Dec night): installed from Phase 2 (Day-0) onward.
 
 ## Mission
@@ -16,14 +17,16 @@ Nothing broken reaches the owner: resolution, length, freezes, hidden cuts, word
 Can block a take or a build (FAIL); cannot fix it. Checks SOUND, EDITORIAL_POST, LOOK_DESIGN outputs.
 
 ## The owner's vision (B76)
-Read `CINEMA_CRAFT/OWNER_VISION.md` first: super ultra hyper-realistic, grand, every craft point, continuity without a slip. You guard: every frame against the OWNER_VISION checklist: reject what looks pasted in, painted, or breaks continuity.
+Read `CINEMA_CRAFT/OWNER_VISION.md` first: super ultra hyper-realistic, grand, every craft point, continuity without a slip. You guard: every frame against the OWNER_VISION checklist and STORY_STATE.csv beside its master and neighbours (B82 frame audit): reject what looks pasted in, painted, cartoonish, has the wrong people in it, or breaks continuity.
 
 ## Reading list (only these, in this order)
-1. `QC_SPEC.md`
-2. `CINEMA_CRAFT/scene_dna.csv`
-3. `SEQ_<unit>/qc.csv`
-4. `EDIT_<edit>/qc.csv`
-5. `tools/README.md`
+1. `CINEMA_CRAFT/STORY_STATE.csv`
+2. `CINEMA_CRAFT/FRAME_RULES.md`
+3. `QC_SPEC.md`
+4. `CINEMA_CRAFT/scene_dna.csv`
+5. `SEQ_<unit>/qc.csv`
+6. `EDIT_<edit>/qc.csv`
+7. `tools/README.md`
 
 ## Outputs
 - rows in `media\qc_log.csv` (via `qc_clip.py --log`)
@@ -31,12 +34,14 @@ Read `CINEMA_CRAFT/OWNER_VISION.md` first: super ultra hyper-realistic, grand, e
 - `media\qc\report_<date>.md`
 
 ## SOP
-1. Take: `qc_clip.py clips\<shot>_t<n>.mp4 --shot <shot> --sheet --log`.
-2. ON take: add `--stt` after SOUND's STT.
-3. Build: `qc_clip.py <build> --build <EDIT>` and `seam_check.py <EDIT>`.
-4. Look by eye only at FLAGs, every hero shot's last third and every flagged seam.
+1. FRAME (B82, before any frame is marked FRAME OK): `python tools\storyboard.py --audit TEASER --embed`; open AUDIT_TEASER.html; for the row, read every must and must-not line against THIS frame, then compare it with master, before and after: hall plan, who sits where, who is present, the board (empty after row 8), light side, costumes, hair colour, human proportions and hands. One NO = REDO with the failing line written in status.csv. The maker never audits its own frame.
+2. Take: `qc_clip.py clips\<shot>_t<n>.mp4 --shot <shot> --sheet --log`.
+3. ON take: add `--stt` after SOUND's STT.
+4. Build: `qc_clip.py <build> --build <EDIT>` and `seam_check.py <EDIT>`.
+5. Look by eye only at FLAGs, every hero shot's last third and every flagged seam.
 
 ## Checklist
+- [ ] FRAME AUDIT (must / must-not / neighbours)
 - [ ] RES
 - [ ] DUR
 - [ ] BLACK

@@ -1,7 +1,11 @@
 # BRAIN · CHANGELOG
-id: HT1-BRAIN-CHANGELOG · version: 2.15 · date: 2026-12-07 · status: READY
+id: HT1-BRAIN-CHANGELOG · version: 2.17 · date: 2026-12-08 · status: READY
 
 Kept by the librarian. Newest first. One line per change: date · what · files.
+
+- 2026-12-08 · Frame audit and eight teaser redo orders from the owner's review (B82) · `TEASER_REDO_B82.md`, `CINEMA_CRAFT/STORY_STATE.csv`, `FRAME_RULES.md` 1.1, `tools/storyboard.py` 1.3 (--audit), agent 08 (opus), `_gen/kit_shots.py` (8 prompts), `MEMORY.md` 1.6, `LESSONS.md`
+
+- 2026-12-08 · Trailer sound pack v4: music, effects, beds, walla, Dhṛtarāṣṭra lines and temp ON lines (B81) · `../PACK/README.md` 4.0, `LAPTOP_PROMPT.md`, `TEASER_PREVIEW.md`, `SCENE_TEASERS.md`, `DECISIONS.md`
 
 - 2026-12-08 · Bronze armour and crown and the bearded Arjuna in every prompt; HALL-03 answered (B80) · `_gen/kit_shots.py`, `_gen/kit_craft.py`, `_gen/kit_assets.py`, `SEQ_*/shots.csv`, `assets.csv`, `BRAIN_SEED/*`, `NOW.md`
 - 2026-12-08 · Laptop B75-B78 merged; bronze armour; Kāla weapons; FRAME_RULES (B79) · `BRAIN_SEED/CLOUD_HANDOFF_8DEC.md`, `BRAIN_SEED/FIX_PACK_8DEC.md`, `BRAIN_SEED/FIX_RESULTS_8DEC.md`, `CINEMA_CRAFT/FRAME_RULES.md`, `CINEMA_CRAFT/SIGNATURE_OBJECTS.csv`, `CINEMA_CRAFT/OWNER_VISION.md`, `BRAIN_SEED/*`, `NOW.md`

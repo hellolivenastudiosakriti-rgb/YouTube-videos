@@ -72,3 +72,4 @@ One line per lesson: what went wrong → the rule. Any agent proposes; the DIREC
 | B44 | the Brain read "I want it like that" about the owner's ep08 as a new visual bar and offered to change a canon rule → a reference the owner shows is only a reference; the lock stays what the owner locked, unless the owner says to change it |
 | B45 | Kṛṣṇa's candidates included Bhīṣma's locked voice → check voices.csv before offering a voice for another character |
 - **B80 (8 Dec):** before giving a costume order for a shot, check the shot's moment in shots.csv (what has been lost by then). "Grand always" never overrides a CE loss already shown.
+- **B82 (8 Dec):** the laptop marked frames FRAME OK one at a time, and the owner found eight continuity errors in one look at the storyboard. Judge a frame only beside its master and neighbours, against a written story state (who is present, who sits where, what has been lost), and never by the maker.

@@ -1,0 +1,30 @@
+# id: HT1-CRAFT-STATE · version: 1.0 · date: 2026-12-08 · status: READY · B82: what must and must not be in each teaser frame at that moment of the story; the inspector (08) checks every line against the frame and its neighbours (storyboard.py --audit)
+shot,master,moment,must_show,must_not_show
+TT-HALL-13,TT-HALL-12,the game is on,one pale ringed hand over the low dark board; two dice,any face; a table on legs
+TT-HALL-01,TT-HALL-12,the game is on,exactly two dice falling onto the low carved board,a third die; a table on legs
+TT-HALL-02,TT-HALL-12,the game is on,Shakuni on the carpet at the screen-right side of the low board in the sunken court; behind him the court's three steps and the screen-right tiers of kings,a throne or raised platform or stairway behind him; a chair or a table on legs
+TT-HALL-12,TT-HALL-12,the game is on (master),the sunken court in the centre; only two players at the board face to face (Yudhishthira screen-left and Shakuni screen-right); the four brothers seated behind Yudhishthira; two Kauravas standing behind Shakuni; the elders' dais at the screen-right rim,players at the four corners of the board; anyone else seated at the board
+TT-HALL-03,TT-HALL-12,the game is on; ornaments already lost,Yudhishthira on the carpet at the screen-left side of the same low board as rows 4-5; Bhima and Arjuna seated behind him; all bare-headed with no jewellery,a carved table on legs; crowns or jewels on the five; players at the corners
+TT-HALL-04,TT-HALL-12,the stake is spoken,Bhishma on the first lion-throne of the screen-right dais in his white and gold hall costume over both shoulders; Drona and Vidura dressed,a bare-chested elder; the elders standing
+TT-HALL-05,TT-HALL-12,won,Shakuni in the same seat as row 4,a different seat or a table on legs
+TT-HALL-06,TT-HALL-06,her question (chamber),Draupadi fully covered in her one garment; her black braid,a bare shoulder; any hand near her
+TT-HALL-11,TT-HALL-12,the game is over,the five standing at the screen-left edge of the court beside the board; heads bowed; upper garments still on; no jewellery,anyone seated at the board; chairs for the five
+TT-HALL-07,TT-HALL-04,no answer,Bhishma on the same throne as row 7 in his hall costume,a different throne; a bare chest
+TT-HALL-10,TT-HALL-12,the game is over,Draupadi alone in the centre of the court; the five standing at the screen-left edge; the board empty,anyone seated at the board
+TT-HALL-14,TT-HALL-14,the pull,one Kaurava hand and the cloth only,any body or face; a hand on her body
+TT-HALL-15,TT-HALL-12,the game is over; the five stripped,the five seated on the court floor at the screen-left edge with their upper garments on the floor; the board empty with only the dice; the Kauravas standing dressed at the screen-right edge,anyone seated at or near the board; a new game
+TT-HALL-16,TT-HALL-12,her cry,a close-up of Draupadi with black hair and both hands holding her garment; far behind at screen-left the five as soft dark shapes seated on the floor,an empty hall with no Pandavas; another hand; blue hair
+TT-HALL-08,TT-HALL-15,the vow,Bhima risen at the screen-left edge of the court; the four seated on the floor behind him; across the court Duhshasana and Duryodhana standing fully dressed; the board empty,anyone seated at the board; a new game; bare-chested Kauravas or kings
+TT-FLD-01,TT-FLD-07,the armies,two hosts on the plain; dawn sun at screen-right behind the Kaurava host,-
+TT-FLD-02,TT-FLD-07,the grandsire,Bhishma in war armour with his white bow and tala-palm banner,-
+TT-FLD-10,TT-FLD-07,the conch,Bhishma's conch,-
+TT-FLD-03,TT-FLD-07,conches,Arjuna's chariot with the silver-white dome canopy; Arjuna in bronze armour and bronze kirita; Krishna in front,a gold-armoured Arjuna; a missing canopy
+TT-FLD-04,TT-FLD-07,the bow slips,Gandiva as in its plate; one hand with five fingers,another bow
+TT-FLD-05,TT-FLD-07,why fight,Arjuna as a real man: head in true scale; two hands with five natural fingers; bronze armour and kirita; Krishna's yellow shoulder at the right edge,a big head; cartoon or painted skin; broken hands
+TT-FLD-06,TT-FLD-07,the answer,Krishna at the front turning back; Arjuna clearly there behind him on the rear platform under the canopy with head bowed,an empty rear platform
+TT-FLD-07,TT-FLD-07,light,Arjuna close-up with tears; bronze kirita,-
+TT-FLD-08,TT-FLD-07,I am Time,the Kala form filling the sky over the two hosts,-
+TT-FLD-09,TT-FLD-07,he rises,Arjuna rising with Gandiva on the same chariot,another bow; a gold-armoured Arjuna
+TT-FLD-11,TT-FLD-07,the draw,Gandiva drawn; one hand with five fingers,another bow
+TT-WAR-14,TT-FLD-07,arrow,the arrow as in its lock,-
+TT-NGT-03,TT-NGT-03,the blind king,Dhritarashtra's eyes and the tear,-

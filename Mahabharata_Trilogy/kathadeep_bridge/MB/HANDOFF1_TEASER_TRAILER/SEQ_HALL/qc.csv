@@ -160,12 +160,13 @@ TT-HALL-16,TEXT,"no letters, logos or modern objects anywhere",none visible
 TT-HALL-16,WORDS,speech-to-text of the STS output equals the line,every word exact (lexicon respellings allowed)
 TT-HALL-16,LIPS,lips match the STS voice,no visible slip > 2 frames
 TT-HALL-16,SILENT,everyone else keeps lips closed,yes
-TT-HALL-16,S1,Draupadi face as her LOCKED portrait,true in the chosen take
-TT-HALL-16,S2,"fully covered, garment over both shoulders, both hands holding it at her chest",true in the chosen take
-TT-HALL-16,S3,no other person and no hand in the frame,true in the chosen take
-TT-HALL-16,S4,braid over the right shoulder with loose strands (B65),true in the chosen take
-TT-HALL-16,S5,one word exact,true in the chosen take
-TT-HALL-16,S6,dignity,true in the chosen take
+TT-HALL-16,S1,"Draupadi face as her LOCKED portrait, hair black as in the portrait",true in the chosen take
+TT-HALL-16,S2,"garment over her shoulders (one bare shoulder allowed, B: owner 8 Dec), both hands holding it at her chest",true in the chosen take
+TT-HALL-16,S3,no other hand in the frame,true in the chosen take
+TT-HALL-16,S4,the five only as soft shapes far behind at screen-left (B82),true in the chosen take
+TT-HALL-16,S5,braid over the right shoulder with loose strands (B65),true in the chosen take
+TT-HALL-16,S6,one word exact,true in the chosen take
+TT-HALL-16,S7,dignity,true in the chosen take
 TT-HALL-13V,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
 TT-HALL-13V,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
 TT-HALL-13V,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"

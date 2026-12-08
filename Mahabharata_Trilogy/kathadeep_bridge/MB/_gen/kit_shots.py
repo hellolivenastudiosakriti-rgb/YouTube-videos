@@ -56,6 +56,11 @@ HALL_LIGHT = ("low-key chiaroscuro light: hard slanting late-afternoon sunbeams 
 HALL_PLACE = ("the colossal dice hall [LOC_DYUTA_SABHA], its towering pillars sheathed in beaten gold and lapis lazuli under arches "
               "of rock crystal and gem-set ceilings")   # Grand Look (B59); CE 2.51.17-19
 HALL_CONT = "Dice hall, late afternoon, sun shafts screen-right to left; Pandavas screen-left facing right, Kauravas screen-right facing left"
+COURT = ("the sunken gaming court in the centre of the hall, a square court three steps below the hall floor, its polished stone "
+         "floor inlaid with gold lines around a dark carpet, the low dark gaming board in the middle of the carpet")   # B82: one court in every frame
+BOARD_PLAY = ("only two players sit at the board, face to face across it: the king on the screen-left side, the Gandhara prince on the "
+              "screen-right side; nobody sits at the corners of the board")   # B82, owner: rows 5-6 changed the seats
+BOARD_EMPTY = ("the gaming board in the middle of the court lies empty with only the two dice on it, and nobody sits at it or near it")   # B82, owner: rows 16 and 19 showed new players
 KINGS_DRESS = ("in draped silk of many colours, bare-chested under their upper cloths, with gold crowns, collars and armlets")   # B47: name the garments, or the model dresses kings in Mughal court coats
 
 # ======================= SQ_HALL (Vids, W1) =======================
@@ -68,9 +73,9 @@ shot('TT-HALL-01', 'SQ_HALL', 'S1 the throw', 'AC', 'OBJ_DICE;OBJ_DICE_BOARD;LOC
      6, 3, 'Vids W1', 'HALL_AMBER', HALL_CONT + '; two dice', 'exactly two dice; vine-carved board; sunbeam present; dice land and stop', 'low',
      amb='AMB_HALL', fx='SFX_DICE@3.0', notes='Slow-motion place 1 of 4. Day-0 test V1.', hero=True)
 shot('TT-HALL-02', 'SQ_HALL', 'S1 the throw', 'ON', 'SHK_B;OBJ_DICE;OBJ_DICE_BOARD;LOC_DYUTA_SABHA',
-     "Medium close-up, 50 mm lens, of the lean Gandhara prince [SHK_B] seated on the screen-right side of the gaming board "
-     "[OBJ_DICE_BOARD], facing screen-left, his long fingers with silver rings resting beside two dice [OBJ_DICE] on the board, a "
-     "thin smile; behind him golden pillars of " + HALL_PLACE + " and out-of-focus kings on golden tiers; " + HALL_LIGHT,
+     "Medium close-up, 50 mm lens, of the lean Gandhara prince [SHK_B] seated on the carpet on the screen-right side of the low gaming board "
+     "[OBJ_DICE_BOARD] in " + COURT + ", facing screen-left, his long fingers with silver rings resting beside two dice [OBJ_DICE] on the board, a "
+     "thin smile; behind him, out of focus, the three steps of the court rising to the hall floor, golden pillars of " + HALL_PLACE + " and kings on the rising tiers of the screen-right gallery; no throne, no raised platform and no stairway behind him; " + HALL_LIGHT,
      dialogue('The lean Gandhara prince', 'to the king across the board', 'a soft, silky, triumphant voice of a man of about sixty', L('L01'),
               'He sweeps the two dice toward himself with his long ringed fingers', 'Gentle slow push-in', 'the dice sliding on wood',
               beat='the corner of his mouth curls slowly into a thin, wicked half-smile that reaches his eyes, and one short, low chuckle '
@@ -80,9 +85,9 @@ shot('TT-HALL-02', 'SQ_HALL', 'S1 the throw', 'ON', 'SHK_B;OBJ_DICE;OBJ_DICE_BOA
      speaker='SHK_B', line='L01', amb='AMB_HALL', fx='SFX_DICE_SWEEP@2.5',
      notes='The half-smile and the chuckle come from CE 2.54.11, where Saubala says the word as if laughing (B38).')
 shot('TT-HALL-03', 'SQ_HALL', 'S1 the throw', 'ON', 'YUD_D;BHM_D;ARJ_D;LOC_DYUTA_SABHA',
-     "Medium close-up, 50 mm lens, of the king [YUD_D] seated on the screen-left side of the gaming board, facing screen-right, "
+     "Medium close-up, 50 mm lens, of the king [YUD_D] seated on the carpet on the screen-left side of the low gaming board in " + COURT + ", exactly opposite the Gandhara prince, facing screen-right, "
      "his golden-fair face hollow and pale, eyes lowered to the board, bare-headed with no crown and no jewellery at all, in his white silk with its gold border; behind him, softly out of focus, his giant "
-     "brother [BHM_D] gripping his knees and his bearded archer brother [ARJ_D] with his short neat black beard and lowered eyes, both bare-headed and without jewellery; golden pillars of "
+     "brother [BHM_D] seated on the carpet gripping his knees and his bearded archer brother [ARJ_D] with his short neat black beard and lowered eyes, both bare-headed and without jewellery; behind them the three steps of the court and the kings on the screen-left tiers; golden pillars of "
      + HALL_PLACE + "; " + HALL_LIGHT,
      dialogue('The king', 'to the Gandhara prince across the board', 'a quiet, hollow, broken voice of a man of about thirty-six', L('L02'),
               'He lifts his eyes to the Gandhara prince on the last word', 'Gentle slow push-in', 'a faint airy hall tone'),
@@ -135,7 +140,7 @@ shot('TT-HALL-07', 'SQ_HALL', 'S4 no answer', 'ON', 'BHS_C;LOC_DYUTA_SABHA',
 shot('TT-HALL-08', 'SQ_HALL', 'S5 the vow', 'ON', 'BHM_D;YUD_D;ARJ_D;LOC_DYUTA_SABHA',
      "Low-angle medium shot, 35 mm lens, of the giant prince [BHM_D] risen to his full height on the screen-left side of "
      + HALL_PLACE + ", facing screen-right, bare-chested, his upper garment thrown off, his huge bare arms at his sides, fists clenched, eyes blazing, a red cloth band in his thick curly "
-     "hair, no crown and no jewellery; behind him, out of focus, his brothers seated bare-chested and bare-headed with their upper garments thrown down on the floor, among them the king [YUD_D] and the bearded archer [ARJ_D]; "
+     "hair, no crown and no jewellery; behind him, out of focus, his brothers seated bare-chested and bare-headed with their upper garments thrown down on the floor, among them the king [YUD_D] and the bearded archer [ARJ_D]; across the court at screen-right, out of focus, the Kaurava prince he swears against stands fully dressed in silk and gold beside his elder brother; between them " + BOARD_EMPTY + "; the kings on the tiers fully dressed; "
      + HALL_LIGHT,
      dialogue('The giant prince', 'across the hall', 'a huge, thundering, furious voice of a warrior of about thirty-five', L('L06'),
               'He strikes his chest hard with his right fist on the last word', 'Slow push-in', 'a faint airy hall tone'),
@@ -170,7 +175,7 @@ shot('TT-HALL-12', 'SQ_HALL', 'S0 the hall', 'AC', 'X_KINGS;OBJ_DICE_BOARD;LOC_D
      "High wide establishing shot, 24 mm lens, from the upper gallery of " + HALL_PLACE + ": a hall so vast that its far end fades "
      "into haze, a thousand golden pillars marching away in rows, rows of golden seats and lion-thrones on rising tiers "
      "packed with about two hundred kings [X_KINGS] " + KINGS_DRESS + ", a hundred doorways under crystal arches, and in the "
-     "sunken centre two small groups of men facing each other across a dark gaming board [OBJ_DICE_BOARD]; " + HALL_LIGHT,
+     "centre " + COURT + " [OBJ_DICE_BOARD]; " + BOARD_PLAY + "; the four brothers sit on the carpet behind the king, two Kaurava princes stand behind the Gandhara prince; " + HALL_LIGHT,
      motion(8, "the sunbeams shift slowly through the smoke and the crowd on the tiers stirs", "the camera reveals more of the vast hall as lamp smoke drifts across the beams", "Slow crane down from the gallery", "a low airy hall tone and distant rustling silk"),
      8, 2, 'Vids W1', 'HALL_AMBER', HALL_CONT, 'scale: a thousand-pillar feel; two groups at the board; sun shafts',
      amb='AMB_HALL', notes='Scale reference shot (LOOK_BIBLE rule 1). CE 2.51.17-19.')
@@ -206,23 +211,23 @@ shot('TT-HALL-15', 'SQ_HALL', 'S5 the pull', 'AC', 'YUD_D;BHM_D;ARJ_D;NAK_D;SAH_
      "clenched on his knees and his lips trembling with rage, the bearded archer [ARJ_D] with his short neat black beard and his jaw set, "
      "the handsome twin [NAK_D] with long wavy hair loose on his shoulders and an elegant trimmed beard, and the slighter twin [SAH_D] "
      "with straight hair pulled into a tight knot on top of his head and a close-cropped beard, a small mole on his cheekbone exactly "
-     "as in his reference, both with bowed heads; " + HALL_LIGHT,
+     "as in his reference, both with bowed heads; they sit on the stone floor of " + COURT + " at its screen-left edge; beside them " + BOARD_EMPTY + "; the Kaurava princes stand fully dressed at the screen-right edge of the court, out of focus; " + HALL_LIGHT,
      motion(6, "the five sit motionless with bowed heads while the giant's bare chest heaves and his fists grind on his knees", "the bearded archer lifts his burning eyes toward screen-right; the king does not move", "Very slow push-in", "a low wind in a vast stone hall"),
      6, 2, 'Vids W1', 'HALL_AMBER', HALL_CONT + '; the same row and places as HALL-11',
      'exactly five brothers with the faces and places of HALL-11; bare-chested, bare-headed, no jewellery; upper garments on the floor; twins look different',
      risk='med: five identities in one frame; made as an edit of the HALL-11 frame', amb='AMB_HALL',
      notes='B69: told to give up their garments, the Pāṇḍavas threw off their upper garments and sat down in the hall (CE 2.61.38-39); Bhīma\'s lips tremble with rage (2.61.43).')
 shot('TT-HALL-16', 'SQ_HALL', 'S5 the pull', 'ON', 'DRP_C;LOC_DYUTA_SABHA',
-     "Medium close-up, 85 mm lens, of the queen [DRP_C] standing in the sunken centre of " + HALL_PLACE + ", fully covered in her one "
+     "Close-up from the chest up, 85 mm lens at f/1.8, camera at her eye level, very shallow depth of field, of the queen [DRP_C] standing on the floor of " + COURT + " in " + HALL_PLACE + ", fully covered in her one "
      "plain unbleached cotton garment draped over both shoulders to the ankles, the long trailing end of the garment stretched taut "
      "away from her toward screen-right and out of frame, both her hands pressing the garment close against her chest, her "
      "knee-length blue-black hair in its long thick braid falling forward over her right shoulder with a few strands torn loose "
      "around her face, her eyes shut and her face lifted toward the high arches, lips parted in a cry; one shaft of sunlight from "
-     "high screen-right falls on her face; behind her a soft blur of golden pillars and seated kings; " + HALL_LIGHT,
+     "high screen-right falls on her face, every tear, eyelash and pore sharp; behind her, deep out of focus, golden pillars, the tiers of kings and, at screen-left, the dark shapes of her five husbands seated on the court floor with bowed heads; " + HALL_LIGHT,
      dialogue('The queen', 'upward, toward the high arches,', 'a desperate, piercing cry of a woman of about thirty-five, the voice cracking at its height', L('L12'),
               'She keeps both hands pressed on the garment at her chest as the cloth is pulled taut again from screen-right, her eyes shut', 'Static shot: the camera holds perfectly still', 'a faint airy hall tone', she=True),
      6, 3, 'Vids W1', 'HALL_AMBER', HALL_CONT + '; Draupadi centre, the pull from screen-right (the Kaurava side)',
-     'Draupadi face as her LOCKED portrait; fully covered, garment over both shoulders, both hands holding it at her chest; no other person and no hand in the frame; braid over the right shoulder with loose strands (B65); one word exact; dignity',
+     'Draupadi face as her LOCKED portrait, hair black as in the portrait; garment over her shoulders (one bare shoulder allowed, B: owner 8 Dec), both hands holding it at her chest; no other hand in the frame; the five only as soft shapes far behind at screen-left (B82); braid over the right shoulder with loose strands (B65); one word exact; dignity',
      risk='med: dignity (fully covered, no hand on her); the one word exact', speaker='DRP_C', line='L12', amb='AMB_HALL',
      notes='B69: her cry (CE 5.58.21: Kṛṣṇa recalls that Kṛṣṇā cried "Govinda!" to him, far away), placed as Duḥśāsana pulls (2.61.40). The prayer of 2.544* is NOT CE. The teaser cuts on the cry.', hero=True)
 
@@ -275,18 +280,18 @@ shot('TT-FLD-05', 'SQ_FIELD', 'S3 the bow slips', 'ON', 'ARJ_H;KRISHNA;OBJ_CHARI
      "Medium close-up, 50 mm lens, of the radiant archer-prince in his bronze armour with gold trims and his tall bronze kirita crown with gold rays [ARJ_H] sitting sunk on the rear seat of the golden-brown "
      "chariot [OBJ_CHARIOT_ARJUNA], facing screen-right toward the charioteer, whose yellow-silk shoulder [KRISHNA] is a soft "
      "out-of-focus shape at the right edge of frame; tears in his eyes, his empty hands open on his knees; the orange ape banner "
-     "above, dawn light from screen-right on his face, dust in the air",
+     "above, dawn light from screen-right on his face, dust in the air; a real man photographed, true human proportions: his head in natural scale to his shoulders, two hands with five natural fingers each, real skin pores and stubble, real metal on the armour, not a painting, not a cartoon, not a game character",
      dialogue('The archer-prince', 'to the charioteer', 'a strong, clear, emotional voice of a young warrior-prince in his prime, breaking with grief', L('L07'),
               'He opens both empty hands on the last words', 'Gentle slow push-in', 'a soft wind'),
      12, 3, 'Vids W2', 'FIELD_DAWN', FLD_CONT + '; Arjuna faces right to Krishna', 'Arjuna face as his new LOCKED portrait (B64: youthful and radiant, short neat black beard, tall bronze kirita crown with gold rays, bronze armour with gold trims (owner, B80)); 10 words exact; hands empty',
      speaker='ARJ_H', line='L07', amb='AMB_PLAIN_DAWN')
-shot('TT-FLD-06', 'SQ_FIELD', 'S4 the answer', 'AC', 'KRISHNA;OBJ_CHARIOT_ARJUNA',
+shot('TT-FLD-06', 'SQ_FIELD', 'S4 the answer', 'AC', 'KRISHNA;ARJ_H;OBJ_CHARIOT_ARJUNA',
      "Medium close-up, 50 mm lens, of the charioteer [KRISHNA] seated at the front of the golden-brown chariot, his head turned "
-     "back over his right shoulder so his face is in three-quarter view toward the camera, looking down at the archer below frame "
-     "with a calm, gentle smile; gold crown with one peacock feather, blue-grey skin, yellow silk, a long garland of forest "
+     "back over his right shoulder so his face is in three-quarter view toward the camera, looking back at the archer "
+     "with a calm, gentle smile; behind him on the rear platform, under the silver-white dome canopy, the archer-prince [ARJ_H] in his bronze armour with gold trims and bronze kirita crown sits sunk with his head bowed and his bow lying at his feet, softly out of focus but clearly there, exactly as in the shot before; gold crown with one peacock feather, blue-grey skin, yellow silk, a long garland of forest "
      "flowers, white reins in his left hand; behind him the orange ape banner and the dawn sky glowing gold",
      motion(6, "his calm smile deepens and his eyes hold steady on the archer below", "he raises his right hand, palm open, in a gesture of reassurance, as the wind lifts the peacock feather", "Very slow push-in", "a soft wind"),
-     6, 3, 'Vids W2', 'FIELD_DAWN', FLD_CONT + '; Krishna looks back-left at Arjuna', 'locked Krishna face; one peacock feather; two arms; calm smile',
+     6, 3, 'Vids W2', 'FIELD_DAWN', FLD_CONT + '; Krishna looks back-left at Arjuna', 'locked Krishna face; one peacock feather; two arms; calm smile; Arjuna visible behind him on the rear platform (B82: never an empty chariot)',
      amb='AMB_PLAIN_DAWN', notes='Face visible from the first frame (no turn from the back).', hero=True)
 shot('TT-FLD-07', 'SQ_FIELD', 'S4 the answer', 'AC', 'ARJ_H;OBJ_CHARIOT_ARJUNA',
      "Close-up, 85 mm lens, of the radiant archer-prince in his bronze armour with gold trims [ARJ_H] standing in his chariot [OBJ_CHARIOT_ARJUNA], facing screen-right, his face washed "
