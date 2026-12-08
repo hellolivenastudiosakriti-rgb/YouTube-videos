@@ -268,3 +268,7 @@
 * HALL-03 (L02, Draupadī ko daav par lagana): us waqt gehne aur mukut haare ja chuke hain (2.58), isliye bhai bina mukut aur gehnon ke, par shaandaar reshmi vastra mein, neeche wale board par. B79 mein Brain ki "mukut aur gehne" wali baat galat thi (B80).
 * Har prompt mein ab: Arjun ka kavach kaansa sone ki kinari ke saath, mukut gehra kaansa sone ki kirnon ke saath; aur owner ki tasveer wala daadhi wala Arjun (pehle "clean-shaven" likha tha).
 * HALL-08: Bhīma ke peeche Kaurav poore reshmi vastra aur gehnon mein; sirf paanch Pāṇḍav HALL-15 ke baad bina upar ke vastra.
+
+## 8 Dec 2026 · B81: trailer sound pack v4
+- Pack v4 (`MB_TEASER_PACK_2026-12-08_v4.zip`) = v3 + the trailer's music, effects, beds, walla and Dhṛtarāṣṭra lines. Sent in the chat; extract into `<MB>\` like v3.
+- Still silent: TL11 (Yakṣa), TL16 (Sañjaya), TL19 (Duryodhana) until the owner picks their voices.

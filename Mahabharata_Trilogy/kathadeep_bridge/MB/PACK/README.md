@@ -1,10 +1,10 @@
 # PACK: the teaser's sound, ready to build
-id: MB-TEASER-PACK · version: 3.0 · date: 2026-12-07 · status: READY
+id: MB-TEASER-PACK · version: 4.0 · date: 2026-12-08 · status: READY
 
-Made by the Brain on 6-7 Dec (B66-B70) from ElevenLabs, in the locked voices, and cut to the teaser's picture: 4 OFF lines, 8 temp ON lines, 1 walla, the sung title, 17 sounds, 5 ambience beds, 4 music cues, plus the ember plate made by code. **v3 (B74):** the owner's voice picks: her cry L12 (D-A), Bhīma's vow L06 (B-A, heavy), Bhīṣma L05 (S-A, heavy) and Kṛṣṇa's L08 and L09 in his new voice (K-2), fitted to the slots with a divine echo. **v2 (B69-B70):** the fiercer L04, her cry L12, the cloth pull and TZ-M2 cut again; it serves the teaser and the two scene teasers TZ_PUKAR and TZ_PRASHN. `PACK.csv` lists every file with its length, sha256, source take and why it was picked (names only, no ids).
+Made by the Brain on 6-7 Dec (B66-B70) from ElevenLabs, in the locked voices, and cut to the teaser's picture: 4 OFF lines, 8 temp ON lines, 1 walla, the sung title, 17 sounds, 5 ambience beds, 4 music cues, plus the ember plate made by code. **v4 (B81):** the trailer's sound: music TR-M1 to TR-M7, 13 effects, 7 beds, the laughter walla, eight Dhṛtarāṣṭra OFF lines (TL01-TL12) and three temp ON lines (L04b, TL15, TL17). TL11, TL16 and TL19 have no voice yet (Yakṣa, Sañjaya, Duryodhana not picked), so they stay silent. **v3 (B74):** the owner's voice picks: her cry L12 (D-A), Bhīma's vow L06 (B-A, heavy), Bhīṣma L05 (S-A, heavy) and Kṛṣṇa's L08 and L09 in his new voice (K-2), fitted to the slots with a divine echo. **v2 (B69-B70):** the fiercer L04, her cry L12, the cloth pull and TZ-M2 cut again; it serves the teaser and the two scene teasers TZ_PUKAR and TZ_PRASHN. `PACK.csv` lists every file with its length, sha256, source take and why it was picked (names only, no ids).
 
 ## Where it is
-The media is **not in this repo** (public): Eleven Music's terms and an unreleased teaser. It travels as one zip outside Git, `MB_TEASER_PACK_2026-12-07_v3.zip` (8,230,199 bytes; sha256 starts `8bfd1944`; before it v2, `MB_TEASER_PACK_2026-12-06_v2.zip`, 8,269,977 bytes, `385f331a`); the owner downloads it from the chat and puts it on the laptop. Extract it into `<MB>\`, overwriting the older pack, so that `<MB>\PACK\voice_temp\L12.mp3` exists, then `git restore .`. (v1 was `MB_TEASER_PACK_2026-12-06.zip`, 8,200,133 bytes, `daeee5fb`.) `.gitignore` keeps the media out of Git.
+The media is **not in this repo** (public): Eleven Music's terms and an unreleased teaser. It travels as one zip outside Git, `MB_TEASER_PACK_2026-12-08_v4.zip` (16,223,959 bytes; sha256 starts `30896030`; it holds all of v3; before it v3, `MB_TEASER_PACK_2026-12-07_v3.zip`, 8,230,199 bytes, `8bfd1944`; v2, `MB_TEASER_PACK_2026-12-06_v2.zip`, 8,269,977 bytes, `385f331a`); the owner downloads it from the chat and puts it on the laptop. Extract it into `<MB>\`, overwriting the older pack, so that `<MB>\PACK\voice_temp\L12.mp3` exists, then `git restore .`. (v1 was `MB_TEASER_PACK_2026-12-06.zip`, 8,200,133 bytes, `daeee5fb`.) `.gitignore` keeps the media out of Git.
 
 `build_edit.py` 1.5 finds `<MB>\PACK` by itself. A file in the media folder always wins over the pack, so a later STS file, a new take or the owner's own music simply replaces the pack's. The build report says how many pack files it used.
 
@@ -37,3 +37,9 @@ The media is **not in this repo** (public): Eleven Music's terms and an unreleas
 
 ## Make it again
 `el_capped.py plan TZ-M3`, edit the section lengths, then `el_capped.py music TZ-M3 --plan <file>`; sounds and voices as in `tools/README.md`; the plate with `make_plate.py`. The sung title: `el_capped.py music VOX_TITLE --plan <file>` with the word in the plan's `lines` in Devanagari (romanized words came out garbled), checked with `stt --stt-grain character`, then cut to the picture.
+
+## The trailer (v4, B81)
+- Music cues are one take each, whole; the build trims and fades them to the edit plan.
+- **TL09:** all four takes ran longer than its 5.83 s slot (6.1-9.2 s), so the shortest was sped up 6 per cent with the pitch kept (6.01 s file).
+- **TL01:** take 2, because STT heard take 1's अंधा as अंदर.
+- A test animatic here with slates (no frames) used every pack file; only frames and TL11, TL16, TL19 were missing.
