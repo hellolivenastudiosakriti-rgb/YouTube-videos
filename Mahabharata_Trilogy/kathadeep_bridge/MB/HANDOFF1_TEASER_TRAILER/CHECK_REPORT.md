@@ -1,7 +1,7 @@
 # CHECK_REPORT: execution-readiness test of Handoff 1
 id: HT1-CHECK · version: 1.1 · date: 2026-12-05 · status: READY
 
-Written by `tools/check_kit.py` from the files on disk. 195 files; 78 shots, 35 lines, 87 assets, 55 sounds.
+Written by `tools/check_kit.py` from the files on disk. 197 files; 78 shots, 35 lines, 87 assets, 55 sounds.
 
 | check | result | problems |
 |---|---|---|
@@ -14,7 +14,7 @@ Written by `tools/check_kit.py` from the files on disk. 195 files; 78 shots, 35 
 | every line carries a CE source and a flag (no M) | **PASS** | - |
 | edit plans and cut-downs add up; every line and sound exists | **PASS** | - |
 | no key, e-mail, voice id or device id in any file | **PASS** | - |
-| markdown files under 12 KB (data CSVs may be larger) | **WARN** | 6: BRAIN_SEED/CHANGELOG.md 12.1 KB; BRAIN_SEED/DECISIONS.md 18.2 KB; BRAIN_SEED/FIX_PACK_8DEC.md 13.4 KB; SEQ_HALL/screenplay.md 20.9 KB; TEASER_NOW.md 12.5 KB; TEASER_PREVIEW.md 12.1 KB |
+| markdown files under 12 KB (data CSVs may be larger) | **WARN** | 6: BRAIN_SEED/CHANGELOG.md 12.4 KB; BRAIN_SEED/DECISIONS.md 18.8 KB; BRAIN_SEED/FIX_PACK_8DEC.md 13.4 KB; SEQ_HALL/screenplay.md 23.3 KB; TEASER_NOW.md 12.5 KB; TEASER_PREVIEW.md 12.1 KB |
 | agent files are valid subagents (frontmatter, least privilege, sections) | **PASS** | - |
 | crew complete (11 agents, roster, task map) and BRAIN seed present | **PASS** | - |
 | cinema craft: camera, light, DNA, grade, make order and reference stacks resolve | **PASS** | - |

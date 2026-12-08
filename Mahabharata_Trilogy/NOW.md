@@ -272,3 +272,8 @@
 ## 8 Dec 2026 · B81: trailer sound pack v4
 - Pack v4 (`MB_TEASER_PACK_2026-12-08_v4.zip`) = v3 + the trailer's music, effects, beds, walla and Dhṛtarāṣṭra lines. Sent in the chat; extract into `<MB>\` like v3.
 - Still silent: TL11 (Yakṣa), TL16 (Sañjaya), TL19 (Duryodhana) until the owner picks their voices.
+
+## 8 Dec 2026 · B82: the owner's teaser storyboard review
+- Eight frames are redone (rows 4, 5, 6, 16, 17, 19, 27, 28): `TEASER_REDO_B82.md`.
+- Every frame is audited beside its neighbours by agent 08 before FRAME OK (`storyboard.py --audit TEASER`).
+- Teaser first; the trailer after it.

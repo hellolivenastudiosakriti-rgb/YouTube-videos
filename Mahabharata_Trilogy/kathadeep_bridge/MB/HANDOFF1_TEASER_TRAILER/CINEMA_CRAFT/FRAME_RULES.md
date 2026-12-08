@@ -1,5 +1,5 @@
 # FRAME_RULES: how every frame is asked for, checked and picked (continuity, camera, light, composition)
-id: HT1-FRAME-RULES · version: 1.0 · date: 2026-12-08 · status: READY
+id: HT1-FRAME-RULES · version: 1.1 · date: 2026-12-08 · status: READY
 
 The owner's order (8 Dec; B79): every frame keeps continuity and likeness across scenes so the cut is seamless, with camera angles, light and composition held in every frame. This page turns `OWNER_VISION.md` into the steps for each Flow job. It sits on top of `BRAIN_SEED/FIX_PACK_8DEC.md` (the hall map §A, the canon checks §B, the object locks §C, the row fixes §D, §G).
 
@@ -45,3 +45,12 @@ None passes: one more round of 4 with the same prompt; still none: save the best
 
 ## 5. After each pick
 Put the pick next to its neighbours in the storyboard (`python tools\storyboard.py --cut TEASER --embed`) every 4 frames and look at the row as a sequence: if a cut jumps (light side, carpet, thrones, armour), remake the weaker frame.
+
+## 6. The frame audit (B82, the owner: "detailing 100%")
+A frame is judged with its neighbours, never alone. Before FRAME OK, agent 08 (qc-inspector, opus) opens `storyboard.py --audit <CUT> --embed` and checks the row against `CINEMA_CRAFT/STORY_STATE.csv` (who is in frame, where they sit, the board, costumes, hair) and against master, before and after. Typical misses the owner caught on 8 Dec:
+- a background that is not the master's (row 4);
+- seats that move between two cuts (rows 5-6);
+- new players at the board after the game (rows 16, 19);
+- people who vanish because the camera would see them (rows 17, 28);
+- a cartoon face or broken hands (row 27).
+One NO = REDO. The maker never audits its own frame.

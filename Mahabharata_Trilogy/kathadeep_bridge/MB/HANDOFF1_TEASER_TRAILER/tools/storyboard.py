@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """storyboard.py: one phone page per gate (S5 frames, S7 clips) from the kit's shots.csv files.
-id: HT1-TOOL-SB · version: 1.2 · date: 2026-12-06 · status: READY
+id: HT1-TOOL-SB · version: 1.3 · date: 2026-12-08 · status: READY
 
   python storyboard.py --seq SEQ_HALL                     -> <media>/pages/SEQ_HALL.html (frames, lines, status)
   python storyboard.py --seq all --embed                  -> one self-contained page (thumbnails inlined) to publish
   python storyboard.py --assets char --embed              -> portrait/sheet approval page (S3); also sheet, place, object, all
   python storyboard.py --cut TEASER --embed               -> the cut in edit order: time, frame, line, card, music (S5-S6 gate)
+  python storyboard.py --audit TEASER --embed              -> v1.3 (B82): the inspector's bench: per shot the master, the shot before,
+                                                             this frame and the shot after side by side, with STORY_STATE.csv's must / must-not lines
   python storyboard.py --vids TEASER --embed              -> v1.2: clips by hand on Vids: per shot the frame to upload, the account,
                                                              the motion prompt with a Copy button and the name to save the clip as
 Status comes from <media>/status.csv (shot,status,note; status = TODO / FRAME OK / CLIP OK / REDO / LOCKED) and the
@@ -141,6 +143,57 @@ def cut_page(a, kit, media):
     print('wrote %s (%d rows, %d of %d frames, %.0f KB)' % (out, len(plan), made, n, out.stat().st_size / 1024))
 
 
+def find_frame(media, s, sid):
+    for stem in (s.get('frame_id'), sid):
+        for ext in ('.png', '.jpg', '.jpeg', '.webp'):
+            p = media / 'frames' / ('%s%s' % (stem, ext))
+            if stem and p.exists():
+                return p
+    return None
+
+
+def audit_page(a, kit, media):
+    """B82: the frame inspector's bench. A frame passes only if every must line is true, no must-not line is, and it matches its neighbours."""
+    plan = [r for r in read_csv(kit / ('EDIT_%s' % a.audit) / 'edit_plan.csv') if r['kind'] == 'shot']
+    shots = {}
+    for p in kit.glob('SEQ_*/shots.csv'):
+        shots.update({r['shot']: r for r in read_csv(p)})
+    state = {r['shot']: r for r in read_csv(kit / 'CINEMA_CRAFT' / 'STORY_STATE.csv')}
+    cache = {}
+    def pic(sid, label):
+        if sid not in cache:
+            cache[sid] = thumb(find_frame(media, shots.get(sid, {}), sid), a.embed)
+        img = cache[sid]
+        body = '<img src="%s">' % img if img else '<div class="nf">no frame</div>'
+        return '<figure>%s<figcaption>%s · %s</figcaption></figure>' % (body, label, html.escape(sid))
+    out_rows = []
+    for i, r in enumerate(plan):
+        sid = r['src']; st = state.get(sid, {})
+        prev = plan[i - 1]['src'] if i else None
+        nxt = plan[i + 1]['src'] if i + 1 < len(plan) else None
+        figs = ''.join([pic(st['master'], 'master')] if st.get('master') and st['master'] != sid else [])
+        figs += (pic(prev, 'before') if prev else '') + pic(sid, '<b>THIS · row %s</b>' % html.escape(r['order'])) + (pic(nxt, 'after') if nxt else '')
+        must = ''.join('<li>%s</li>' % html.escape(x.strip()) for x in (st.get('must_show') or '').split(';') if x.strip() and x.strip() != '-')
+        mnot = ''.join('<li>%s</li>' % html.escape(x.strip()) for x in (st.get('must_not_show') or '').split(';') if x.strip() and x.strip() != '-')
+        out_rows.append('<section><h2>row %s · %s · %s</h2><div class="g">%s</div><div class="b"><p class="m">moment: %s</p>'
+                        '<p>Must show:</p><ul>%s</ul><p>Must NOT show:</p><ul class="no">%s</ul>'
+                        '<p class="m">Also: same hall plan, seats, floor, light from screen-right, screen direction and costumes as its neighbours and the master; '
+                        'real human proportions and hands; nothing pasted in. One NO = REDO.</p></div></section>' % (
+                            html.escape(r['order']), html.escape(sid), html.escape(r['item']), figs, html.escape(st.get('moment', '-')),
+                            must or '<li>-</li>', mnot or '<li>-</li>'))
+    page = ('<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Frame audit %s</title>'
+            '<style>body{margin:0;background:#111;color:#eee;font:15px/1.45 "Noto Sans",sans-serif}h1{font-size:18px;padding:12px 16px;margin:0}'
+            'h2{font-size:15px;margin:0;padding:10px 12px}section{margin:10px 12px 18px;background:#1c1c1c;border-radius:10px;overflow:hidden}'
+            '.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:6px;padding:0 6px}figure{margin:0}figure img{width:100%%;display:block}'
+            'figcaption{font-size:12px;color:#aaa;padding:3px 2px}.nf{padding:30px 8px;text-align:center;color:#888;background:#222}.b{padding:6px 12px 10px}'
+            '.m{color:#9a9a9a;font-size:12.5px}ul{margin:4px 0 8px 18px;padding:0}.no li{color:#ff9e9e}</style></head><body>'
+            '<h1>Frame audit %s · %d shots</h1>%s</body></html>') % (html.escape(a.audit), html.escape(a.audit), len(plan), ''.join(out_rows))
+    out = Path(a.out) if a.out else media / 'pages' / ('AUDIT_%s.html' % a.audit)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(page, encoding='utf-8')
+    print('wrote %s (%d shots, %d without a STORY_STATE row)' % (out, len(plan), sum(1 for r in plan if r['src'] not in state)))
+
+
 VIDS_FIRST = ['TT-HALL-06', 'TT-HALL-08', 'TT-FLD-05', 'TT-FLD-07', 'TT-FLD-08', 'TT-WAR-14', 'TT-HALL-05', 'TT-HALL-07', 'TT-FLD-01',
               'TT-FLD-11', 'TT-NGT-03']   # the most screen time and the hero beats first (B67)
 
@@ -209,10 +262,13 @@ def main():
     ap.add_argument('--assets', default=None, help='asset approval page: char, sheet, place, object, weapon, vehicle, animal, crowd or all')
     ap.add_argument('--cut', default=None, choices=['TEASER', 'TRAILER'], help='the cut in edit order (storyboard gate)')
     ap.add_argument('--vids', default=None, choices=['TEASER', 'TRAILER'], help='clips by hand on Vids: frame, account, prompt with Copy, save-as name')
+    ap.add_argument('--audit', default=None, choices=['TEASER', 'TRAILER'], help='B82: the inspector\'s bench (master, before, this, after, must / must-not)')
     a = ap.parse_args()
     kit = Path(a.kit); media = Path(a.media or kit.resolve().parent / 'media')
     if a.assets:
         return assets_page(a, kit, media)
+    if a.audit:
+        return audit_page(a, kit, media)
     if a.cut:
         return cut_page(a, kit, media)
     if a.vids:

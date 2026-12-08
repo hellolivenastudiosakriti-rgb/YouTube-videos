@@ -1,5 +1,5 @@
 # BRAIN · MEMORY: the owner's standing points
-id: HT1-BRAIN-MEMORY · version: 1.5 · date: 2026-12-07 · status: READY
+id: HT1-BRAIN-MEMORY · version: 1.6 · date: 2026-12-08 · status: READY
 
 The owner's wish (7 Dec): keep the main points in a file, so nothing is lost when a chat is compacted; prune what is stale later; save tokens. The Brain reads this first, adds a line whenever the owner gives a lasting wish, and prunes stale lines. Decisions stay in `DECISIONS.md` and `NOW.md` (append-only); this page only points to them. No personal data, keys, ids or names of people here.
 
@@ -35,3 +35,10 @@ The owner's wish (7 Dec): keep the main points in a file, so nothing is lost whe
 ## Where things are
 - Stage and next actions: `STATE.md`. Decisions: `DECISIONS.md` (B-numbers). The owner's record: `Mahabharata_Trilogy/NOW.md`.
 - Laptop path: `STORYBOARD_NOW.md` now; then `SCENE_TEASERS.md` and `TEASER_PREVIEW.md`; prompt in `LAPTOP_PROMPT.md`. Sound pack: `MB/PACK/` (media only in the zip, never in Git).
+
+## Frames (B82, owner 8 Dec)
+- Detailing must be 100%: every frame is audited beside its master and neighbours against `CINEMA_CRAFT/STORY_STATE.csv` by agent 08 before FRAME OK (`storyboard.py --audit`). A wrong frame makes a wrong video.
+- Hall: only two players at the board during the game; nobody at the board after it; one court plan in every frame.
+- Whoever the camera would see must be in frame (the five behind Draupadī, Arjuna behind Kṛṣṇa).
+- Real human proportions and hands always; a cartoon look is a REDO.
+- Teaser first, then the trailer. If Draupadī does not look right in the video, the owner may change her.
