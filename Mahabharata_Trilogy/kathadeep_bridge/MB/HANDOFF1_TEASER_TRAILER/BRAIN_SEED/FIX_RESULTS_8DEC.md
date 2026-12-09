@@ -246,3 +246,12 @@ Fixed:
 Checked: frame sheets at 0, 20, 31 (mouth), 34 (cut), 40, 58, 61 and 77 s; the audio envelope at 0-5, 22-27 and 30-39 s; loudness -13.95 LUFS, true peak -1.5 dBTP; 95.00 s, 0 missing, 0 warnings.
 Guessed, not checked: how the cloth-pull and cry sound at full speed (I can measure levels, not hear them); the overall feel of the grade.
 Still open: the Vids sparkle mark at the bottom right of the Vids clips; the card zoom-boom and the cinematic grade were not checked again in this build.
+
+## 14. B86 laptop: teaser v2 jobs 0-7 (9 Dec)
+- Job 0: DONE. The 11 named agents were copied to the project agent folder. The Gemini Bible's 7 agents were never installed: they sit only inside the extracted Bible folder. KRISHNA_SHYAMA.png, FAV_COSMIC.png and FAV_ARROW.png are in `media/refs/owner_9dec/`, from the Flow project "Gemini Characters". Flow gave jpg; png was made losslessly from it and the jpg was kept.
+- Jobs 1-5: FLAG. Flow has no file input (upload opens a native dialog), so neither the current frames nor the owner refs could be attached. The old frames exist in Flow only among dozens of similarly named assets, and the picker preview did not change on hover, so a safe match was not possible. The Flow balance is 57 credits [V]. Suggestion [E]: the owner uploads F-TT-FLD-03/05/09/07/11 and HALL-08B's stack into "Gemini Characters" once; then each edit is a picker job.
+- Job 6: FLAG. It waits for jobs 1-5. The HALL-02/05 nut-dice retakes were not made.
+- Job 7: DONE (partial). `media/TEASER_v2_preview.mp4`: 95.00 s, -13.94 LUFS, true peak -1.50 dBTP, 0 missing, 0 warnings, built with the B86 edit plan (L-cut = cutaway). The storyboard audit is in `media/pages/AUDIT_TEASER.html` (2 shots have no STORY_STATE row). No new frame was made, so Sanjaya had nothing to audit.
+- Checked [V]: the envelope at 20-22 s and 29-31 s shows one voice, with no doubled onset. Guessed [E]: there is no echo by ear; the owner listens.
+- Generated files changed by hand: none this time. In B84, `build_edit.py` got AMB_LIFT_MAX and voice/levels.csv.
+- Credits: 0 Flow, 0 Vids, 0 ElevenLabs.
