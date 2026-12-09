@@ -1,5 +1,5 @@
 # BRAIN · MEMORY: the owner's standing points
-id: HT1-BRAIN-MEMORY · version: 1.8 · date: 2026-12-09 · status: READY
+id: HT1-BRAIN-MEMORY · version: 1.9 · date: 2026-12-09 · status: READY
 
 The owner's wish (7 Dec): keep the main points in a file, so nothing is lost when a chat is compacted; prune what is stale later; save tokens. The Brain reads this first, adds a line whenever the owner gives a lasting wish, and prunes stale lines. Decisions stay in `DECISIONS.md` and `NOW.md` (append-only); this page only points to them. No personal data, keys, ids or names of people here.
 
@@ -54,3 +54,11 @@ The owner's wish (7 Dec): keep the main points in a file, so nothing is lost whe
 - Look at every teaser character together on one sheet and lock them at once (`TEASER_LOCK_B87.md`); teaser final first, then the trailer.
 - Duhshasana: new look from new prompts (the B82 face is retired).
 - The Brain picks voices; the owner listens and confirms. The sung title "महाभारत" stays.
+
+## Linked story, true facts, back-stories (B88, owner 9 Dec)
+- The film must be "linked": every action shows the action or curse it came from (cause → effect), and nothing goes against the CE. The full screenplays (`03_Screenplays/`) and the master bibles carry CE verses; a scene-by-scene "kadi map" (cause → effect ledger) is still to be made.
+- The Draupadi scene must move the audience to tears, through truth: she is rajasvalā and in one garment (CE 2.60.15, 2.60.25), dragged by Duhshasana by the hair, and asks "whom did you lose first?" (2.60.7). "अंधे का पुत्र अंधा" is NOT in the CE: at the Maya hall only servants and the four Pandavas laugh (2.43.6-9) — never show it.
+- After the trilogy: a series of verified back-stories and the "after" of side characters (Ekalavya, Karna's birth and curses, etc.). Stories not in the CE (e.g. Barbarika / Khatu Shyam, from the Skanda Purana and folk tradition) are labelled as such, never as CE fact.
+- The owner reads and listens to the full script before the work goes on (pack: `MB_SCRIPT_READ.zip`, sent 9 Dec).
+- Teaser wish (owner, from the Gemini plan): the hall part is too long; add a small "dhamaka" of Arjuna vs Karna arrows/astras (CE 8.67.8-11) — proposal pending the owner's OK.
+

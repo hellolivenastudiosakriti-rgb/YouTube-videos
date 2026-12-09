@@ -298,3 +298,10 @@
 - Trailer ki awaazein (Brain ki pasand, owner sun ke pakka karega): Yaksha = Guru, Sanjaya = Sanjay, Duryodhan = Shivank S.
 - Pehle teaser final, phir trailer.
 
+## 9 Dec 2026 · B88: owner ki baat — kadi se kadi judi film, sach ke saath — upar ke faisle nahi badle
+- Film "linked" ho: har ghatna ke peeche ka kaaran (shraap, vachan, apmaan) film mein dikhe; CE ke khilaaf kuch nahi.
+- Draupadi wala scene itna sachcha aur gehra ho ki aansoo aa jaayein: rajasvala, ek vastra, baal pakad ke Duhshasana ne ghaseeta (CE 2.60).
+- "अंधे का पुत्र अंधा" CE mein nahi hai; film mein nahi dikhega.
+- Trilogy ke baad: sach ki jaanch ke saath back-story series (Ekalavya ke baad kya hua, Karna, aadi). Jo CE mein nahi (jaise Barbarik / Khatu Shyam), use "parampara / Skanda Purana" bata ke hi dikhayenge.
+- Owner poori script padhega aur sunega (`MB_SCRIPT_READ.zip`), tab kaam aage.
+
