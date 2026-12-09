@@ -28,7 +28,7 @@ AGENTS/subagents/08_qc-inspector.md,agent crew,T2,1.2,READY,5099
 AGENTS/subagents/09_red-team.md,agent crew,T2,1.2,READY,4090
 AGENTS/subagents/10_production-office.md,agent crew,T2,1.2,READY,3830
 AGENTS/subagents/11_librarian.md,agent crew,T2,1.2,READY,4182
-BRAIN_SEED/ASSETS.csv,shared memory seed,T2,1.0,READY,155253
+BRAIN_SEED/ASSETS.csv,shared memory seed,T2,1.0,READY,155513
 BRAIN_SEED/BIBLE_REVIEW_9DEC.md,shared memory seed,T2,1.0,READY,9584
 BRAIN_SEED/CANON.md,shared memory seed,T2,1.1,READY,2833
 BRAIN_SEED/CHANGELOG.md,shared memory seed,T2,2.20,READY,13667
@@ -45,11 +45,11 @@ BRAIN_SEED/INBOX.md,shared memory seed,T2,1.0,READY,358
 BRAIN_SEED/INDEX.md,shared memory seed,T2,1.6,READY,2954
 BRAIN_SEED/LAPTOP_LOG.md,shared memory seed,T2,1.0,READY,3630
 BRAIN_SEED/LESSONS.md,shared memory seed,T2,2.2,READY,12270
-BRAIN_SEED/MEMORY.md,shared memory seed,T2,1.8,READY,6405
-BRAIN_SEED/STATE.md,shared memory seed,T2,4.1,READY,2277
+BRAIN_SEED/MEMORY.md,shared memory seed,T2,1.9,READY,7689
+BRAIN_SEED/STATE.md,shared memory seed,T2,4.1,READY,2286
 BUILD_SPEC.md,"edit, titles, subtitles, masters",T1,1.1,READY,6462
 CANON_POLICY.md,"canon, flags, guardrails",T1,1.5,READY,9468
-CAPACITY_T.md,seconds and credits,T1,1.0,READY,2303
+CAPACITY_T.md,seconds and credits,T1,1.0,READY,2305
 CHECK_REPORT.md,readiness test result,T4,1.1,READY,1708
 CINEMA_CRAFT/CONTINUITY_PROTOCOL.md,kit file,T4,1.2,READY,8933
 CINEMA_CRAFT/FLOW_VIDS_MAX.md,kit file,T4,1.0,READY,3621
@@ -60,20 +60,20 @@ CINEMA_CRAFT/README.md,unit summary,T4,1.2,READY,10858
 CINEMA_CRAFT/REALISM_PLAYBOOK.md,kit file,T4,1.2,READY,5311
 CINEMA_CRAFT/SIGNATURE_OBJECTS.csv,kit file,T4,1.1,DRAFT,2905
 CINEMA_CRAFT/STORY_STATE.csv,kit file,T4,1.0,READY,4747
-CINEMA_CRAFT/camera_library.csv,kit file,T4,1.0,READY,16646
+CINEMA_CRAFT/camera_library.csv,kit file,T4,1.0,READY,16691
 CINEMA_CRAFT/grades.csv,kit file,T4,1.1,READY,6556
-CINEMA_CRAFT/lighting_library.csv,kit file,T4,1.0,READY,10672
+CINEMA_CRAFT/lighting_library.csv,kit file,T4,1.0,READY,10747
 CINEMA_CRAFT/scene_dna.csv,kit file,T4,1.0,READY,8446
-CINEMA_CRAFT/shot_design.csv,kit file,T4,1.0,READY,25594
+CINEMA_CRAFT/shot_design.csv,kit file,T4,1.0,READY,26164
 COSTS.md,kit file,T4,1.2,READY,4209
 CUTDOWNS/README.md,cut-downs,T4,1.1,READY,3250
 CUTDOWNS/cutdowns.csv,cut-downs,T4,1.0,READY,19143
-DAY0_TESTS.csv,Day-0 tests,T3,1.0,READY,115337
+DAY0_TESTS.csv,Day-0 tests,T3,1.0,READY,115352
 DAY0_TESTS.md,Day-0 tests,T3,1.1,READY,4929
 DUBS/README.md,dub scripts,T4,1.0,READY,2206
-DUBS/dub_script.csv,dub scripts,T4,1.0,READY,18958
+DUBS/dub_script.csv,dub scripts,T4,1.0,READY,19638
 EDIT_TEASER/README.md,unit summary,T4,1.0,READY,2175
-EDIT_TEASER/edit_plan.csv,edit rows,T4,1.0,READY,10081
+EDIT_TEASER/edit_plan.csv,edit rows,T4,3.0,READY,10860
 EDIT_TEASER/music.csv,music cues,T4,1.0,READY,2246
 EDIT_TEASER/qc.csv,checks,T4,1.0,READY,1252
 EDIT_TEASER/screenplay.md,script,T4,1.0,READY,6980
@@ -91,8 +91,8 @@ EDIT_TRAILER/subtitles_hi.srt,subtitles,T4,1.0,READY,2438
 GATES_REPORT.md,MB1 §10 quality gates,T4,1.1,READY,10097
 LAPTOP_PROMPT.md,kit file,T4,1.3,READY,2521
 LOOK_BIBLE.md,"look, grades, type",T1,1.5,READY,9028
-MANIFEST.csv,this list,T4,1.0,READY,12388
-PHASE1_BATCHES.csv,Phase 1 references: runbook and batch list,T3,1.2,READY,32801
+MANIFEST.csv,this list,T4,1.0,READY,12435
+PHASE1_BATCHES.csv,Phase 1 references: runbook and batch list,T3,1.2,READY,32797
 PHASE1_OWNER_FACES.md,Phase 1 references: runbook and batch list,T3,1.5,READY,7229
 PHASE1_REFERENCES.md,Phase 1 references: runbook and batch list,T3,1.4,READY,7841
 PHASE1_SELF_PICK.md,Phase 1 references: runbook and batch list,T3,1.2,READY,4391
@@ -138,11 +138,11 @@ SEQ_EXILE/shots.csv,shot rows with final prompts,T4,1.0,READY,44713
 SEQ_EXILE/sound.csv,sounds,T4,1.0,READY,2775
 SEQ_FIELD/README.md,unit summary,T4,1.0,READY,2232
 SEQ_FIELD/assets_needed.csv,plates to attach,T4,1.0,READY,1256
-SEQ_FIELD/edit_plan.csv,edit rows,T4,1.0,READY,3695
+SEQ_FIELD/edit_plan.csv,edit rows,T4,1.0,READY,3739
 SEQ_FIELD/music.csv,music cues,T4,1.0,READY,1145
-SEQ_FIELD/qc.csv,checks,T4,1.0,READY,11811
-SEQ_FIELD/screenplay.md,script,T4,1.0,READY,11113
-SEQ_FIELD/shots.csv,shot rows with final prompts,T4,1.0,READY,59918
+SEQ_FIELD/qc.csv,checks,T4,1.0,READY,11944
+SEQ_FIELD/screenplay.md,script,T4,1.0,READY,11152
+SEQ_FIELD/shots.csv,shot rows with final prompts,T4,1.0,READY,60333
 SEQ_FIELD/sound.csv,sounds,T4,1.0,READY,2786
 SEQ_GFX/README.md,unit summary,T4,1.0,READY,1238
 SEQ_GFX/assets_needed.csv,plates to attach,T4,1.0,READY,158
@@ -152,14 +152,14 @@ SEQ_GFX/qc.csv,checks,T4,1.0,READY,771
 SEQ_GFX/screenplay.md,script,T4,1.0,READY,561
 SEQ_GFX/shots.csv,shot rows with final prompts,T4,1.0,READY,2936
 SEQ_GFX/sound.csv,sounds,T4,1.0,READY,331
-SEQ_HALL/README.md,unit summary,T4,1.0,READY,2992
-SEQ_HALL/assets_needed.csv,plates to attach,T4,1.0,READY,1763
-SEQ_HALL/edit_plan.csv,edit rows,T4,1.0,READY,6618
+SEQ_HALL/README.md,unit summary,T4,1.0,READY,3091
+SEQ_HALL/assets_needed.csv,plates to attach,T4,1.0,READY,1785
+SEQ_HALL/edit_plan.csv,edit rows,T4,1.0,READY,6368
 SEQ_HALL/music.csv,music cues,T4,1.0,READY,1839
-SEQ_HALL/qc.csv,checks,T4,1.0,READY,20383
-SEQ_HALL/screenplay.md,script,T4,1.0,READY,27962
-SEQ_HALL/shots.csv,shot rows with final prompts,T4,1.0,READY,108000
-SEQ_HALL/sound.csv,sounds,T4,1.0,READY,3035
+SEQ_HALL/qc.csv,checks,T4,1.0,READY,21541
+SEQ_HALL/screenplay.md,script,T4,1.0,READY,29825
+SEQ_HALL/shots.csv,shot rows with final prompts,T4,1.0,READY,113381
+SEQ_HALL/sound.csv,sounds,T4,1.0,READY,3046
 SEQ_NIGHT/README.md,unit summary,T4,1.0,READY,1625
 SEQ_NIGHT/assets_needed.csv,plates to attach,T4,1.0,READY,492
 SEQ_NIGHT/edit_plan.csv,edit rows,T4,1.0,READY,1046
@@ -176,14 +176,14 @@ SEQ_RISE/qc.csv,checks,T4,1.0,READY,4940
 SEQ_RISE/screenplay.md,script,T4,1.0,READY,4817
 SEQ_RISE/shots.csv,shot rows with final prompts,T4,1.0,READY,23005
 SEQ_RISE/sound.csv,sounds,T4,1.0,READY,2191
-SEQ_WAR/README.md,unit summary,T4,1.0,READY,2277
-SEQ_WAR/assets_needed.csv,plates to attach,T4,1.0,READY,1270
-SEQ_WAR/edit_plan.csv,edit rows,T4,1.0,READY,2467
+SEQ_WAR/README.md,unit summary,T4,1.0,READY,2377
+SEQ_WAR/assets_needed.csv,plates to attach,T4,1.0,READY,1290
+SEQ_WAR/edit_plan.csv,edit rows,T4,1.0,READY,2707
 SEQ_WAR/music.csv,music cues,T4,1.0,READY,1313
-SEQ_WAR/qc.csv,checks,T4,1.0,READY,10648
-SEQ_WAR/screenplay.md,script,T4,1.0,READY,9170
-SEQ_WAR/shots.csv,shot rows with final prompts,T4,1.0,READY,51829
-SEQ_WAR/sound.csv,sounds,T4,1.0,READY,3396
+SEQ_WAR/qc.csv,checks,T4,1.0,READY,11509
+SEQ_WAR/screenplay.md,script,T4,1.0,READY,10006
+SEQ_WAR/shots.csv,shot rows with final prompts,T4,1.0,READY,55920
+SEQ_WAR/sound.csv,sounds,T4,1.0,READY,3608
 SOUND_BIBLE.md,"voices, sound, music, mix",T1,1.2,READY,7203
 START_HERE.md,first actions of the DIRECTOR,T3,1.9,READY,12185
 STORYBOARD_NOW.md,kit file,T4,1.1,READY,4003
@@ -193,12 +193,12 @@ TEASER_LOCK_B87.md,kit file,T4,1.0,READY,4901
 TEASER_NOW.md,kit file,T4,2.1,READY,12781
 TEASER_PREVIEW.md,kit file,T4,1.4,READY,12433
 TEASER_REDO_B82.md,kit file,T4,1.0,READY,3327
-assets.csv,"cast, objects, places (prompts)",T1,1.0,READY,155226
+assets.csv,"cast, objects, places (prompts)",T1,1.0,READY,155486
 cards.csv,card texts,T1,1.0,READY,3966
 continuity.csv,continuity per scene,T1,1.0,READY,4342
 cost_ledger.csv,kit file,T4,1.3,READY,2359
 lexicon.csv,TTS respellings,T1,1.0,READY,2602
-lines.csv,every spoken line,T1,1.0,READY,18512
+lines.csv,every spoken line,T1,1.0,READY,19452
 sounds.csv,kit file,T4,1.0,READY,14195
 tools/README.md,unit summary,T4,1.6,READY,6847
 tools/build_edit.py,scripts,T4,1.7,READY,70256
@@ -212,4 +212,4 @@ tools/review_pack.py,scripts,T4,1.3,READY,18975
 tools/seam_check.py,scripts,T4,1.0,READY,8461
 tools/storyboard.py,scripts,T4,1.3,READY,23264
 tools/token_usage.py,scripts,T4,1.0,READY,2704
-voices.csv,voice casting,T1,1.0,READY,4673
+voices.csv,voice casting,T1,1.0,READY,4677

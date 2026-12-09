@@ -28,8 +28,8 @@ Overwritten (never appended) at the end of each session. At most 3 KB.
 - Remote Control for the MB folder (optional; not set up yet [V]).
 
 ## Next five actions
-1. Laptop: `TEASER_LOCK_B87.md` steps 1-3 (upload folder, Duhshasana takes, lock sheet).
-2. Owner: upload once; answer the lock sheet; confirm the three voices.
-3. Laptop: step 4 (remakes, edits, clips, teaser v2); report §15 + LAPTOP_LOG + bundle.
-4. Brain: merge, audit, answer FLAGs; voices into the trailer mix.
-5. After the owner's teaser OK: the trailer's 34 frames.
+1. Laptop: `TEASER_LOCK_B87.md` steps 1-3 (upload, Duhshasana, lock sheet with Karna added).
+2. Owner: lock sheet answers; confirm the three trailer voices and the L13 temp take.
+3. Laptop: step 4 + `TEASER_V3_B89.md` §3 (FLD-08 v2, HALL-17, WAR-08, WAR-15, clips, teaser v3 build).
+4. Brain: merge, audit, answer FLAGs.
+5. After the owner's teaser OK: the trailer, rebuilt toward the reference trailer's grammar.

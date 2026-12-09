@@ -305,3 +305,9 @@
 - Trilogy ke baad: sach ki jaanch ke saath back-story series (Ekalavya ke baad kya hua, Karna, aadi). Jo CE mein nahi (jaise Barbarik / Khatu Shyam), use "parampara / Skanda Purana" bata ke hi dikhayenge.
 - Owner poori script padhega aur sunega (`MB_SCRIPT_READ.zip`), tab kaam aage.
 
+## 9 Dec 2026 · B89: teaser v3 (owner: "haan, v3 do") — upar ke faisle nahi badle
+- Sabha chhoti (42.75 s). Draupadi ki nayi line: "मैं आज रजस्वला हूँ… एक ही वस्त्र है… मुझे सभा में मत ले जा!" (CE 2.60.25), sirf uska chehra, choti kheenchi hui, kheenchne wale ki sirf parchhai.
+- Pehla "जितम्" aur Bhishma ki line teaser se bahar (trailer mein rahengi).
+- Cosmic: owner ki nayi tasveer (black hole, sone ke hathiyaar); clip mein sab sthir, sirf roshni ka chakra ghoomta hai; bijli nahi.
+- Naya dhamaka: Karna dhanush kheenchta hai, phir dono astra hawa mein takraate hain (CE 8.67.8-11), phir teer, phir 0.6 s kaala sannata, phir "महाभारत" gaana.
+- Owner ka bheja reference trailer dekha aur suna; uski seekh `TEASER_V3_B89.md` mein.

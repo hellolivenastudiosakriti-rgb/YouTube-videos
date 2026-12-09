@@ -7,8 +7,8 @@ id: HT1-SQ_WAR-README · version: 1.0 · date: 2026-12-05 · status: READY
 |---|---|
 | Production order | 6 (0 = first, made with the Day-0 tests; 6 = last) |
 | Platform and account | Vids W3, Vids W3 9:16 (one sequence = one platform + one account) |
-| Shots | 15 main + 0 ALT; HERO: TT-WAR-01 TT-WAR-02 TT-WAR-03 TT-WAR-04 TT-WAR-05 TT-WAR-06 TT-WAR-08 TT-WAR-09 TT-WAR-10 TT-WAR-11 |
-| Raw seconds | 242 main + 0 ALT (sec × takes, upper bound) |
+| Shots | 16 main + 0 ALT; HERO: TT-WAR-01 TT-WAR-02 TT-WAR-03 TT-WAR-04 TT-WAR-05 TT-WAR-06 TT-WAR-08 TT-WAR-09 TT-WAR-10 TT-WAR-11 TT-WAR-15 |
+| Raw seconds | 260 main + 0 ALT (sec × takes, upper bound) |
 | Spectacle level | 5 of 5 |
 | Used in | TEASER, TRAILER, TR_60, TR_30, TR_15, TZ_RK, TR_RW |
 
@@ -30,6 +30,7 @@ id: HT1-SQ_WAR-README · version: 1.0 · date: 2026-12-05 · status: READY
 - **TT-WAR-11**: med: Day-0 C7
 - **TT-WAR-12**: med: combat filter; Day-0 V5
 - **TT-WAR-14**: med: the mirror or the letter fix may change the arrow; fallback: the owner's image with only the letters removed; never flip a picture that carries the ✦ mark (B46)
+- **TT-WAR-15**: med: the impact may look like a cartoon; keep it to fire, dust and light
 - **TT-WAR-14V**: med: the mirror or the letter fix may change the arrow; fallback: the owner's image with only the letters removed; never flip a picture that carries the ✦ mark (B46)
 
 ## Files

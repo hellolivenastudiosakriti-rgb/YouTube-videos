@@ -192,6 +192,20 @@ TT-HALL-08B,S2,the cloth whole and plain,true in the chosen take
 TT-HALL-08B,S3,she is out of frame,true in the chosen take
 TT-HALL-08B,S4,no one speaks,true in the chosen take
 TT-HALL-08B,S5,not the 14B framing (B86),true in the chosen take
+TT-HALL-17,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-HALL-17,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-HALL-17,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-HALL-17,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-HALL-17,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-HALL-17,WORDS,speech-to-text of the STS output equals the line,every word exact (lexicon respellings allowed)
+TT-HALL-17,LIPS,lips match the STS voice,no visible slip > 2 frames
+TT-HALL-17,SILENT,everyone else keeps lips closed,yes
+TT-HALL-17,S1,Draupadi face as her LOCKED portrait,true in the chosen take
+TT-HALL-17,S2,"braid pulled out of frame, the puller never seen (only his shadow)",true in the chosen take
+TT-HALL-17,S3,"fully covered, both hands holding the garment at her chest",true in the chosen take
+TT-HALL-17,S4,no hand on her body in frame,true in the chosen take
+TT-HALL-17,S5,line exact,true in the chosen take
+TT-HALL-17,S6,dignity,true in the chosen take
 TT-HALL-13V,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
 TT-HALL-13V,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
 TT-HALL-13V,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"

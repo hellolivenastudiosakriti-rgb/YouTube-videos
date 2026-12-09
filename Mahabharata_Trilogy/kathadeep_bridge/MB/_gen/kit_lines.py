@@ -34,6 +34,10 @@ line('L12', 'DRP_C', 'ON', 'गोविंद!', '5.58.21', 'V',
           'The Sabhā text does not place the cry; we place it as Duḥśāsana pulls at her garment (2.61.40). Her long prayer (2.544*) is '
           'NOT CE and is never used; no Kṛṣṇa and no miracle on screen in the teaser. The temp take says गोविंदा, the last vowel held as one '
           'calls to someone far away; the subtitle keeps गोविंद.')
+line('L13', 'DRP_C', 'ON', 'मैं आज रजस्वला हूँ… एक ही वस्त्र है… मुझे सभा में मत ले जा!', '2.60.25', 'V',
+     'low, bent, breathless with fury and shame, then breaking into a desperate plea on the last words; never sobbing', 2.6,
+     v3='[breathless, furious and ashamed, then a desperate plea] मैं आज रजस्वला हूँ… एक ही वस्त्र है… मुझे सभा में मत ले जा!',
+     note='B89 (owner: the Draupadi scene must bring tears, through the truth). CE 2.60.25: she is in her period and in one garment and begs not to be taken into the hall, while Duhshasana drags her by the hair (2.60.22-24). The screenplay keeps "मूर्ख — अनार्य"; the teaser keeps the plea.')
 line('L08', 'KRISHNA', 'OFF', 'कालोऽस्मि लोकक्षयकृत् प्रवृद्धः।', '6.33.32', 'V',
      'calm, vast, unhurried; light reverb; never shouted', 1.2)
 line('L09', 'KRISHNA', 'OFF', 'मैं काल हूँ — लोकों का नाश करने वाला, बढ़ा हुआ।', '6.33.32', 'V',

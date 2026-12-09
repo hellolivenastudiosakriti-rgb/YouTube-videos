@@ -120,6 +120,17 @@ TT-WAR-14,S4,"one blazing arrow first, then thousands of white-gold fire arrows"
 TT-WAR-14,S5,the frame flashes white before any arrow lands,true in the chosen take
 TT-WAR-14,S6,nothing is struck on screen,true in the chosen take
 TT-WAR-14,S7,"real fire, smoke and light (B86)",true in the chosen take
+TT-WAR-15,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-WAR-15,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-WAR-15,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-WAR-15,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-WAR-15,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-WAR-15,S1,"two arrows only, meeting in the air",true in the chosen take
+TT-WAR-15,S2,"white-gold from the left, orange from the right",true in the chosen take
+TT-WAR-15,S3,no lightning,true in the chosen take
+TT-WAR-15,S4,real fire and dust,true in the chosen take
+TT-WAR-15,S5,no faces needed,true in the chosen take
+TT-WAR-15,S6,nothing is struck on screen,true in the chosen take
 TT-WAR-14V,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
 TT-WAR-14V,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
 TT-WAR-14V,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"

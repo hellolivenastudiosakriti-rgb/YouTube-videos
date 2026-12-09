@@ -84,9 +84,9 @@ char('KRISHNA', 'Krishna, charioteer (locked look, B86)', 'कृष्ण (प�
      '', '', 'KRS_A, KRS_B (variants of this face)', 'LOCKED',
      'B86 (owner, 9 Dec): the old blue look of 1 Dec is retired; the CE calls him dark (krishna, shyama). Attach the KRISHNA_SHYAMA image to every shot with him. ✦ mark untouched (B46).')
 add('FAV_COSMIC', 'object', 'Owner favourite: the cosmic form over Kurukshetra (B86)', 'विश्वरूप (स्वामी की पसंद)',
-    'The owner\'s image of 9 Dec (COSMIC_KRISHNA on Flow): a total eclipse with a blazing corona; a colossal luminous many-armed, many-headed crowned form of light holding a blazing discus, a mace, a conch, a bow, a noose, swords and spears; Arjuna kneeling with folded hands on his chariot below; dusty plain and both hosts.',
+    'The owner\'s image of 9 Dec, v2 (B89): a starry sky with galaxies and a vast black hole ringed by glowing gold light at screen-left; a colossal luminous many-armed, many-headed crowned form of white-gold light at screen-right holding golden weapons (discus, mace, conch, trident, axe, sword, spears, noose, bow); Arjuna kneeling with joined palms on his carved chariot below; dusty plain and both hosts. (v1 had a solar eclipse and empty hands.)',
     'LOCKED: use the owner\'s image; never regenerate.', 'LOCKED: use the owner\'s image.', '-', 'LOCKED',
-    'B86: the base of TT-FLD-08. Edited only as the B86 orders say (white horses standing still, the locked chariot and banner, Arjuna in bronze, the hosts still). ✦ and the AI badge untouched (B46).')
+    'B86: the base of TT-FLD-08; B89: v2 (the black hole and the weapons are the owner\'s own touches) replaces v1. Edited only as the B86 orders say (white horses standing still, the locked chariot and banner, Arjuna in bronze, the hosts still). ✦ and the AI badge untouched (B46).')
 add('FAV_ARROW', 'object', 'Owner favourite: the blazing arrow (B86)', 'दिव्यास्त्र बाण (स्वामी की पसंद)',
     'The owner\'s image of 9 Dec (HERO_ARROW on Flow): one long iron-headed arrow with a burning head, cord bindings and grey feathers, wrapped in white shock rings, sparks and black smoke, flying low over the dusty plain above chariots, horsemen and elephants, warm late-afternoon light.',
     'LOCKED: use the owner\'s image; never regenerate.', 'LOCKED: use the owner\'s image.', '-', 'LOCKED',

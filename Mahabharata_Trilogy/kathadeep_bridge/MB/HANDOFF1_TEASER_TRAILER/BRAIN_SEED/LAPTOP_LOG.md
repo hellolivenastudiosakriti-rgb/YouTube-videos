@@ -17,3 +17,4 @@ Never a key, voice id, e-mail, device id, path with a user name, or a person's n
 - 2026-12-09 · job 6 clips · DIRECTOR · FLAG · waits on the new frames of jobs 1-5; HALL-02/05 nut-dice retakes not made (token budget) · 0
 - 2026-12-09 · job 7 teaser v2 build · DIRECTOR · DONE (partial) · media/TEASER_v2_preview.mp4 95.00 s, -13.94 LUFS, TP -1.50, 0 missing, 0 warnings; storyboard audit media/pages/AUDIT_TEASER.html (29 shots, 2 without a STORY_STATE row); same clips as v1, because jobs 1-6 are flagged · 0
 - 2026-12-09 · B86 bundle merged; FLAGs answered; B87 kit (Duhshasana new look, lock sheet, upload folder) · Brain · DONE · `TEASER_LOCK_B87.md`
+- 2026-12-09 · B89 teaser v3 kit (HALL-17, WAR-08, WAR-15, FLD-08 v2) · Brain · DONE · `TEASER_V3_B89.md`, `EDIT_TEASER/edit_plan.csv` 3.0 (hand-edited by the Brain, frozen)

@@ -57,6 +57,9 @@ Medium close-up, 50 mm lens, of the tall golden-bronze warrior in bronze-scaled 
 **TT-WAR-09** · AC · 6 s × 3 · Vids W3
 Medium close-up, 50 mm lens, of the archer-prince in war dress standing in the golden-brown chariot under the orange ape banner, facing screen-right, drawing the very tall dark bow with small gold bosses to his ear, eyes fixed, jaw set, the arrowhead beginning to glow white-gold; harsh afternoon sun through drifting dust. Keep the set, the light direction, the time of day, the colour palette and every costume and ornament exactly as in the attached earlier frames of this scene.
 
+**TT-WAR-15** · AC · 6 s × 3 · Vids W3
+Extreme wide shot, 24 mm lens, low over the dusty plain of Kurukshetra in warm late-afternoon light: from screen-left a single arrow blazing white-gold like a small sun and from screen-right a single arrow blazing deep molten orange meet in the air at the centre of the frame high above the plain; at the point where they meet a sphere of blinding white light, a ring of fire and a shock wave of dust bursting outward across the ground, sparks falling with gravity; far below, tiny chariots and both hosts under their banners, the soldiers thrown back and shielding their eyes; real fire, smoke, dust and heat shimmer, as if filmed. Keep the set, the light direction, the time of day, the colour palette and every costume and ornament exactly as in the attached earlier frames of this scene.
+
 ## S7 the maces
 
 **TT-WAR-10** · AC · 6 s × 3 · Vids W3
