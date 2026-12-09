@@ -10,8 +10,8 @@ AGENTS/memory/01_vyasa.md,agent crew,T2,1.0,READY,515
 AGENTS/memory/02_sauti.md,agent crew,T2,1.0,READY,376
 AGENTS/memory/03_maya.md,agent crew,T2,1.0,READY,494
 AGENTS/memory/04_drona.md,agent crew,T2,1.0,READY,394
-AGENTS/memory/05_chitrasena.md,agent crew,T2,1.0,READY,579
-AGENTS/memory/06_tumburu.md,agent crew,T2,1.0,READY,325
+AGENTS/memory/05_chitrasena.md,agent crew,T2,1.0,READY,624
+AGENTS/memory/06_tumburu.md,agent crew,T2,1.0,READY,542
 AGENTS/memory/07_sutradhar.md,agent crew,T2,1.0,READY,344
 AGENTS/memory/08_sanjaya.md,agent crew,T2,1.0,READY,477
 AGENTS/memory/09_vidura.md,agent crew,T2,1.0,READY,343
@@ -28,25 +28,25 @@ AGENTS/subagents/08_qc-inspector.md,agent crew,T2,1.2,READY,5099
 AGENTS/subagents/09_red-team.md,agent crew,T2,1.2,READY,4090
 AGENTS/subagents/10_production-office.md,agent crew,T2,1.2,READY,3830
 AGENTS/subagents/11_librarian.md,agent crew,T2,1.2,READY,4182
-BRAIN_SEED/ASSETS.csv,shared memory seed,T2,1.0,READY,153437
+BRAIN_SEED/ASSETS.csv,shared memory seed,T2,1.0,READY,155253
 BRAIN_SEED/BIBLE_REVIEW_9DEC.md,shared memory seed,T2,1.0,READY,9584
 BRAIN_SEED/CANON.md,shared memory seed,T2,1.1,READY,2833
-BRAIN_SEED/CHANGELOG.md,shared memory seed,T2,2.19,READY,13343
+BRAIN_SEED/CHANGELOG.md,shared memory seed,T2,2.20,READY,13667
 BRAIN_SEED/CLOUD_HANDOFF_8DEC.md,shared memory seed,T2,1.0,READY,7250
-BRAIN_SEED/DECISIONS.md,shared memory seed,T2,2.9,READY,21313
+BRAIN_SEED/DECISIONS.md,shared memory seed,T2,2.9,READY,22074
 BRAIN_SEED/DECISIONS_1.md,shared memory seed,T2,1.1,READY,7890
 BRAIN_SEED/DECISIONS_2.md,shared memory seed,T2,1.0,READY,6950
 BRAIN_SEED/DECISIONS_3.md,shared memory seed,T2,1.0,READY,7339
 BRAIN_SEED/DIARY.md,shared memory seed,T2,1.0,READY,493
 BRAIN_SEED/FIX_PACK_8DEC.md,shared memory seed,T2,1.0,READY,13735
-BRAIN_SEED/FIX_RESULTS_8DEC.md,shared memory seed,T2,1.0,READY,22451
+BRAIN_SEED/FIX_RESULTS_8DEC.md,shared memory seed,T2,1.0,READY,24055
 BRAIN_SEED/GLOSSARY.csv,shared memory seed,T2,1.0,READY,3299
 BRAIN_SEED/INBOX.md,shared memory seed,T2,1.0,READY,358
 BRAIN_SEED/INDEX.md,shared memory seed,T2,1.6,READY,2954
-BRAIN_SEED/LAPTOP_LOG.md,shared memory seed,T2,1.0,READY,741
+BRAIN_SEED/LAPTOP_LOG.md,shared memory seed,T2,1.0,READY,3630
 BRAIN_SEED/LESSONS.md,shared memory seed,T2,2.2,READY,12270
-BRAIN_SEED/MEMORY.md,shared memory seed,T2,1.7,READY,6060
-BRAIN_SEED/STATE.md,shared memory seed,T2,4.0,READY,2142
+BRAIN_SEED/MEMORY.md,shared memory seed,T2,1.8,READY,6405
+BRAIN_SEED/STATE.md,shared memory seed,T2,4.1,READY,2277
 BUILD_SPEC.md,"edit, titles, subtitles, masters",T1,1.1,READY,6462
 CANON_POLICY.md,"canon, flags, guardrails",T1,1.5,READY,9468
 CAPACITY_T.md,seconds and credits,T1,1.0,READY,2303
@@ -64,7 +64,7 @@ CINEMA_CRAFT/camera_library.csv,kit file,T4,1.0,READY,16646
 CINEMA_CRAFT/grades.csv,kit file,T4,1.1,READY,6556
 CINEMA_CRAFT/lighting_library.csv,kit file,T4,1.0,READY,10672
 CINEMA_CRAFT/scene_dna.csv,kit file,T4,1.0,READY,8446
-CINEMA_CRAFT/shot_design.csv,kit file,T4,1.0,READY,25640
+CINEMA_CRAFT/shot_design.csv,kit file,T4,1.0,READY,25594
 COSTS.md,kit file,T4,1.2,READY,4209
 CUTDOWNS/README.md,cut-downs,T4,1.1,READY,3250
 CUTDOWNS/cutdowns.csv,cut-downs,T4,1.0,READY,19143
@@ -91,8 +91,8 @@ EDIT_TRAILER/subtitles_hi.srt,subtitles,T4,1.0,READY,2438
 GATES_REPORT.md,MB1 §10 quality gates,T4,1.1,READY,10097
 LAPTOP_PROMPT.md,kit file,T4,1.3,READY,2521
 LOOK_BIBLE.md,"look, grades, type",T1,1.5,READY,9028
-MANIFEST.csv,this list,T4,1.0,READY,12387
-PHASE1_BATCHES.csv,Phase 1 references: runbook and batch list,T3,1.2,READY,32800
+MANIFEST.csv,this list,T4,1.0,READY,12388
+PHASE1_BATCHES.csv,Phase 1 references: runbook and batch list,T3,1.2,READY,32801
 PHASE1_OWNER_FACES.md,Phase 1 references: runbook and batch list,T3,1.5,READY,7229
 PHASE1_REFERENCES.md,Phase 1 references: runbook and batch list,T3,1.4,READY,7841
 PHASE1_SELF_PICK.md,Phase 1 references: runbook and batch list,T3,1.2,READY,4391
@@ -153,12 +153,12 @@ SEQ_GFX/screenplay.md,script,T4,1.0,READY,561
 SEQ_GFX/shots.csv,shot rows with final prompts,T4,1.0,READY,2936
 SEQ_GFX/sound.csv,sounds,T4,1.0,READY,331
 SEQ_HALL/README.md,unit summary,T4,1.0,READY,2992
-SEQ_HALL/assets_needed.csv,plates to attach,T4,1.0,READY,1765
+SEQ_HALL/assets_needed.csv,plates to attach,T4,1.0,READY,1763
 SEQ_HALL/edit_plan.csv,edit rows,T4,1.0,READY,6618
 SEQ_HALL/music.csv,music cues,T4,1.0,READY,1839
-SEQ_HALL/qc.csv,checks,T4,1.0,READY,20332
-SEQ_HALL/screenplay.md,script,T4,1.0,READY,27659
-SEQ_HALL/shots.csv,shot rows with final prompts,T4,1.0,READY,107163
+SEQ_HALL/qc.csv,checks,T4,1.0,READY,20383
+SEQ_HALL/screenplay.md,script,T4,1.0,READY,27962
+SEQ_HALL/shots.csv,shot rows with final prompts,T4,1.0,READY,108000
 SEQ_HALL/sound.csv,sounds,T4,1.0,READY,3035
 SEQ_NIGHT/README.md,unit summary,T4,1.0,READY,1625
 SEQ_NIGHT/assets_needed.csv,plates to attach,T4,1.0,READY,492
@@ -189,15 +189,16 @@ START_HERE.md,first actions of the DIRECTOR,T3,1.9,READY,12185
 STORYBOARD_NOW.md,kit file,T4,1.1,READY,4003
 TEASER_AFTER_OK.md,kit file,T4,1.1,READY,3315
 TEASER_FIX_B86.md,kit file,T4,1.0,READY,4925
+TEASER_LOCK_B87.md,kit file,T4,1.0,READY,4901
 TEASER_NOW.md,kit file,T4,2.1,READY,12781
 TEASER_PREVIEW.md,kit file,T4,1.4,READY,12433
 TEASER_REDO_B82.md,kit file,T4,1.0,READY,3327
-assets.csv,"cast, objects, places (prompts)",T1,1.0,READY,153410
+assets.csv,"cast, objects, places (prompts)",T1,1.0,READY,155226
 cards.csv,card texts,T1,1.0,READY,3966
 continuity.csv,continuity per scene,T1,1.0,READY,4342
 cost_ledger.csv,kit file,T4,1.3,READY,2359
 lexicon.csv,TTS respellings,T1,1.0,READY,2602
-lines.csv,every spoken line,T1,1.0,READY,18396
+lines.csv,every spoken line,T1,1.0,READY,18512
 sounds.csv,kit file,T4,1.0,READY,14195
 tools/README.md,unit summary,T4,1.6,READY,6847
 tools/build_edit.py,scripts,T4,1.7,READY,70256
@@ -211,4 +212,4 @@ tools/review_pack.py,scripts,T4,1.3,READY,18975
 tools/seam_check.py,scripts,T4,1.0,READY,8461
 tools/storyboard.py,scripts,T4,1.3,READY,23264
 tools/token_usage.py,scripts,T4,1.0,READY,2704
-voices.csv,voice casting,T1,1.0,READY,4168
+voices.csv,voice casting,T1,1.0,READY,4673

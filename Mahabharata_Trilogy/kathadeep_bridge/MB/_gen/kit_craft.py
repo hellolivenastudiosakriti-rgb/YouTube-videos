@@ -368,7 +368,7 @@ KEEP_OWN = {'TT-HALL-07': ("The first attached image is the owner's chosen earli
 NO_SHEET = {'SAH_D': 'three sheet rounds came out mirrored (B48, B50)'}
 # B64 (6 Dec, night): sheets that still show an old look. They are left out of every frame and motion stack until they are
 # made again from the new portraits (with the trailer); the new portrait alone carries the face.
-SHEET_STALE = {'DSH_C': 'no sheet: his face is the Kaurava pair plate of B82 (owner to approve)', 'ARJ_D': 'the new portrait of B64; the sheet shows the old Arjuna', 'ARJ_H': 'the new portrait of B64; the sheet shows the old Arjuna'}
+SHEET_STALE = {'DSH_C': 'no sheet yet: new look B87 (portrait and full-length first, then the owner locks it)', 'ARJ_D': 'the new portrait of B64; the sheet shows the old Arjuna', 'ARJ_H': 'the new portrait of B64; the sheet shows the old Arjuna'}
 # B64-B65: frames changed in place. The current frame is attached first and kept; only the named person changes, from the
 # attached reference (none for a hair change). Cheaper and safer than a full remake: framing, light and everyone else stay.
 _ARJ_EDIT = ("The first attached image is the current frame of this very shot: keep its framing, camera angle, set, light, colours "
@@ -379,6 +379,11 @@ _KRS_EDIT = ("The first attached image is the current frame of this very shot: k
              "and every other person, horse and object exactly as in it, and keep the charioteer's pose and gesture; change only the "
              "charioteer himself, so that his face, natural dark warm brown skin (never blue), hair, gold headband with one peacock "
              "feather, tilak, earrings and necklaces match the attached KRISHNA image exactly (B86).")
+_DSH_EDIT = ("The first attached image is the current frame of this very shot: keep its framing, camera angle, set, light, colours, "
+             "the queen exactly as she is (her face, hair, garment, pose and tears), the taut cloth between them and everyone behind; "
+             "change only the man pulling the cloth, so that his face, heavy bull-necked build, beard, scar through the left eyebrow, "
+             "diadem, bottle-green and maroon silk and armlets match the attached DSH_C image exactly, keeping his pose and his hands "
+             "only on the cloth (B87).")
 _HALL_LOSS = "They lost their ornaments at the dice: no crown, diadem, earring, necklace, pearl or armlet on any of them."   # B69, CE 2.58.9-10
 _ARJ_EDIT_HALL = ("The first attached image is the current frame of this very shot: keep its framing, set, light, colours, every "
                   "brother's pose and silk garments, and the other four brothers' faces exactly as in it; change only two things: "
@@ -390,6 +395,7 @@ EDIT_OWN = {
     'TT-FLD-03': (_KRS_EDIT, ['KRISHNA']), 'TT-FLD-05': (_KRS_EDIT, ['KRISHNA']), 'TT-FLD-06': (_KRS_EDIT, ['KRISHNA']), 'TT-FLD-07': (_ARJ_EDIT, ['ARJ_H']),
     'TT-FLD-09': (_KRS_EDIT, ['KRISHNA']), 'TT-FLD-11': (_ARJ_EDIT, ['ARJ_H']), 'TT-FLD-04': (_ARJ_EDIT, ['ARJ_H']),
     'TT-HALL-11': (_ARJ_EDIT_HALL, ['ARJ_D']),
+    'TT-HALL-14B': (_DSH_EDIT, ['DSH_C']),   # B87: his new look into the made frame
     # B69: the royals' clothing checked against the CE: ornaments lost at the dice (2.58.9-10), upper garments thrown off (2.61.39)
     'TT-HALL-03': ("The first attached image is the current frame of this very shot: keep its framing, set, light, colours, the "
                    "king's face, expression, pose and white silk, and the two brothers behind him exactly as in it; change only "

@@ -1,5 +1,5 @@
 # BRAIN · MEMORY: the owner's standing points
-id: HT1-BRAIN-MEMORY · version: 1.7 · date: 2026-12-09 · status: READY
+id: HT1-BRAIN-MEMORY · version: 1.8 · date: 2026-12-09 · status: READY
 
 The owner's wish (7 Dec): keep the main points in a file, so nothing is lost when a chat is compacted; prune what is stale later; save tokens. The Brain reads this first, adds a line whenever the owner gives a lasting wish, and prunes stale lines. Decisions stay in `DECISIONS.md` and `NOW.md` (append-only); this page only points to them. No personal data, keys, ids or names of people here.
 
@@ -49,3 +49,8 @@ The owner's wish (7 Dec): keep the main points in a file, so nothing is lost whe
 - Agents have names (Vyasa … Shuka, `AGENTS/00_ROSTER.md`), their own memory in `AGENTS/memory/`, work one at a time, only when needed, then report and stop. Save tokens always.
 - The laptop writes every job into `BRAIN_SEED/LAPTOP_LOG.md` and names any generated file it changed by hand (kept in `_gen/frozen.txt`). The Brain reads LAPTOP_LOG first when a bundle comes.
 - The goal: a super ultra hyper-realistic film; the teaser and the trailer are the proof. Teaser v2 first (`TEASER_FIX_B86.md`), then the trailer.
+
+## Teaser lock (B87, owner 9 Dec)
+- Look at every teaser character together on one sheet and lock them at once (`TEASER_LOCK_B87.md`); teaser final first, then the trailer.
+- Duhshasana: new look from new prompts (the B82 face is retired).
+- The Brain picks voices; the owner listens and confirms. The sung title "महाभारत" stays.

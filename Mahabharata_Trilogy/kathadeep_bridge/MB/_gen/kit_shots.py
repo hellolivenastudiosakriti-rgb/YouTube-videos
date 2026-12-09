@@ -233,13 +233,16 @@ shot('TT-HALL-16', 'SQ_HALL', 'S5 the pull', 'ON', 'DRP_C;LOC_DYUTA_SABHA',
      risk='med: dignity (fully covered, no hand on her); the one word exact', speaker='DRP_C', line='L12', amb='AMB_HALL',
      notes='B69: her cry (CE 5.58.21: Kṛṣṇa recalls that Kṛṣṇā cried "Govinda!" to him, far away), placed as Duḥśāsana pulls (2.61.40). The prayer of 2.544* is NOT CE. The teaser cuts on the cry.', hero=True)
 
+# B87: Duhshasana's new look (owner: remake him); the words every frame of him repeats
+DSH_LOOK = ("thick curled black moustache and short coarse black beard, a thin pale scar through his left eyebrow, a hammered "
+            "gold diadem set with one uncut emerald, a dark bottle-green raw-silk upper cloth with a tarnished gold border over a dark "
+            "maroon lower garment, broad ruby-set gold armlets")
 # B84 (laptop) / B85 (ported): the pull and her cry in one two-shot, then the man of the vow holding the cloth. Frames and clips were made on the laptop.
 D14B = ("A medium two-shot, 40 mm lens, eye level, on the floor of " + COURT + " in " + HALL_PLACE + ", kings on the tiers. "
      "At screen-left stands the queen [DRP_C], exactly her face, her long blue-black hair loose with torn strands around her face, fully "
      "covered from both shoulders to her ankles in her one plain unbleached hand-woven cotton garment; she leans back away from the pull, "
      "both fists clenched on the garment at her chest, her face twisted in anguish, tears on her cheeks. At screen-right, an arm's length "
-     "from her, stands the lean moustached Kaurava prince [DSH_C], exactly his face and costume: thin black moustache, gold diadem set "
-     "with one emerald, deep green silk with broad gold borders, a broad gold armlet set with rubies on his forearm; he leans back hard "
+     "from her, stands the heavy-set, bull-necked Kaurava prince [DSH_C], exactly his face and costume: " + DSH_LOOK + "; he leans back hard "
      "with his whole weight, both ringed fists gripping the long trailing end of her garment and hauling it toward screen-right, a cruel "
      "triumphant grin; between them the long length of cloth is stretched taut, whole and unbroken, its woven edges intact, a few loose "
      "folds of the pulled cloth lying on the dark carpet at his feet. Behind her at screen-left, softly out of focus, her five husbands "
@@ -258,8 +261,7 @@ shot('TT-HALL-14B', 'SQ_HALL', 'S5 the pull', 'ON', 'DRP_C;DSH_C;LOC_DYUTA_SABHA
      risk='med: dignity (fully covered, no hand on her); the one word exact', speaker='DRP_C', line='L12', amb='AMB_HALL', fx='SFX_CLOTH_PULL@0.0',
      cut='word-led: from 0.3 s before the first word to 0.35-0.5 s after the last (STT timings); tails per edit_plan',
      notes='B84 (owner): the pull and her cry in one two-shot; Duhshasana pulls (CE 2.61.40), she cries "Govinda!" (CE 5.58.21) while he pulls; fully covered; no Krishna, no miracle on screen.', hero=True)
-D08B = ("Medium close-up, 85 mm lens at f/2, eye level, of the lean moustached Kaurava prince [DSH_C], exactly his face and costume: thin "
-        "black moustache, gold diadem set with one emerald, deep green silk with broad gold borders, a broad gold armlet set with rubies; he "
+D08B = ("Medium close-up, 85 mm lens at f/2, eye level, of the heavy-set, bull-necked Kaurava prince [DSH_C], exactly his face and costume: " + DSH_LOOK + "; he "
         "stands on the floor of " + COURT + " at screen-right, both ringed fists holding the long end of a plain unbleached cotton cloth taut "
         "toward screen-left, where it runs out of frame; his head turned toward screen-left, a cold sneer; behind him, deep out of focus, the "
         "golden pillars and the tiers of kings of " + HALL_PLACE + "; nobody else in focus; " + HALL_LIGHT)   # B86: a new angle, not the 14B frame
@@ -268,7 +270,7 @@ shot('TT-HALL-08B', 'SQ_HALL', 'S5 the vow', 'AC', 'DSH_C;LOC_DYUTA_SABHA', D08B
             "his eyes narrow and the sneer hardens; the cloth trembles taut in his fists; nobody speaks and everyone keeps closed lips",
             "Very slow push-in toward the prince", "a faint airy hall tone"),
      8, 2, 'Vids W1', 'HALL_AMBER', HALL_CONT + '; Duhshasana screen-right turns his head to screen-left, toward Bhima',
-     'Duhshasana as in TT-HALL-14B (face, green silk, emerald diadem); the cloth whole and plain; she is out of frame; no one speaks; not the 14B framing (B86)',
+     'Duhshasana as his B87 portrait (face, scar through the left eyebrow, bottle-green and maroon silk, emerald diadem); the cloth whole and plain; she is out of frame; no one speaks; not the 14B framing (B86)',
      risk='low: one face, one action', amb='AMB_HALL',
      notes='B84 (owner): the reverse for Bhima\'s vow: the man he swears against (CE 2.61.44-45) stands holding her garment while Bhima speaks off screen (L06 runs on as an L-cut).')
 

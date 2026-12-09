@@ -290,3 +290,11 @@
 - WAR-14 owner ke arrow se; teer screen-right ki taraf, shaft par koi akshar nahi.
 - Agents ke naam: Vyasa, Sauti, Maya, Drona, Chitrasena, Tumburu, Sutradhar, Sanjaya, Vidura, Dhaumya, Shuka. Har ek ki apni memory; ek waqt ek agent; kaam karke report aur band.
 - Laptop har kaam `LAPTOP_LOG.md` mein likhega. Laptop ka kaam: `TEASER_FIX_B86.md` (teaser v2).
+
+## 9 Dec 2026 · B87: Duhshasana ka naya roop, sab characters ek saath lock — upar ke faisle nahi badle
+- Duhshasana naye prompt se: bhaari-bharkam, Duryodhan jaisa khandani chehra, baayi bhauh par purana nishaan, ghani moonchh aur chhoti daadhi, panne wala mukut, gehra hara upar aur maroon neeche (A). Doosra vikalp kaansa aur kaala (B). Purana patla chehra hata.
+- Teaser ke saare characters ek sheet par; owner har ek par LOCK ya REMAKE bolega. Order: `HANDOFF1_TEASER_TRAILER/TEASER_LOCK_B87.md`.
+- "महाभारत" wala gaana rahega (owner).
+- Trailer ki awaazein (Brain ki pasand, owner sun ke pakka karega): Yaksha = Guru, Sanjaya = Sanjay, Duryodhan = Shivank S.
+- Pehle teaser final, phir trailer.
+

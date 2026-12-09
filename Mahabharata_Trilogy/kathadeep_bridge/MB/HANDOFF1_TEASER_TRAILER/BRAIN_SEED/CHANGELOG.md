@@ -1,8 +1,9 @@
 # BRAIN · CHANGELOG
-id: HT1-BRAIN-CHANGELOG · version: 2.19 · date: 2026-12-09 · status: READY
+id: HT1-BRAIN-CHANGELOG · version: 2.20 · date: 2026-12-09 · status: READY
 
 Kept by the librarian. Newest first. One line per change: date · what · files.
 
+- 2026-12-09 · Duhshasana's new look, the teaser lock sheet order, FLAG answers, trailer voice picks for TL11/TL16/TL19, the laptop's B86 bundle merged (B87) · `_gen/kit_assets.py`, `_gen/kit_shots.py`, `_gen/kit_craft.py`, `_gen/kit_edit.py`, `_gen/make_agents.py`, `TEASER_LOCK_B87.md`, `voices.csv`, BRAIN_SEED records
 - 2026-12-09 · Śyāma Kṛṣṇa lock, owner favourites for FLD-08 and WAR-14, anti-Roman clause, Flow/Vids playbook, named agents with memory, laptop log (B86) · `_gen/kit_assets.py`, `_gen/kit_shots.py`, `_gen/kit_craft.py`, `_gen/make_agents.py`, `AGENTS/*`, `CANON_POLICY.md`, `CINEMA_CRAFT/FLOW_VIDS_MAX.md`, `TEASER_FIX_B86.md`, `BRAIN_SEED/*`, `NOW.md`
 - 2026-12-09 · Laptop B82-B84 merged; HALL-14B, HALL-08B and DSH_C ported; frozen files; L-cuts fixed; Bible review (B85) · `_gen/make_kit.py`, `_gen/frozen.txt`, `_gen/kit_shots.py`, `_gen/kit_craft.py`, `_gen/kit_assets.py`, `EDIT_TEASER/edit_plan.csv`, `BRAIN_SEED/BIBLE_REVIEW_9DEC.md`, `BRAIN_SEED/*`, `NOW.md`
 

@@ -225,7 +225,7 @@ SEED = {
         'B82: name the court, the two players and who is (not) at the board in every hall prompt.', 'Refused twice: soften once more, then FLAG; 3 fails = change the shot (B86 3-strike).'],
  '04': ['Astras are real fire, smoke, dust and sparks with gravity; never neon or cartoon (B62).', 'B86: WAR-14 starts from the owner\'s arrow and flies screen-right; no letters on the shaft.'],
  '05': ['B86: KRISHNA = the owner\'s shyama image; headband with one peacock feather.', 'Arjuna: bronze armour with gold trims, bronze kirita crown, short neat beard (B79-B80).',
-        'B85: Duhshasana DSH_C (green silk, emerald diadem, thin moustache) is a CANDIDATE until the owner approves.', 'Max 2-3 named faces in focus in one frame (Bible 11.1; HALL-11 drifted with five).'],
+        'B87: Duhshasana DSH_C has a new look (heavy-set, scar through the left eyebrow, bottle-green and maroon); TO_MAKE until the owner locks it in the teaser lock review.', 'Max 2-3 named faces in focus in one frame (Bible 11.1; HALL-11 drifted with five).'],
  '06': ['Voices only through el_capped.py; never open or print the key file.', 'Teaser master: -14 LUFS, true peak -1.5 dBTP.'],
  '07': ['B85: an L-cut equals its cutaway when the take continues after it (rows 9 and 12).', 'Never crop or hide the ✦ mark (B46).'],
  '08': ['B82: judge a frame only beside its master and neighbours against STORY_STATE.csv; the maker never audits its own frame.',
