@@ -322,3 +322,8 @@
 - LOCK: image, scene/motion aur voice — teeno ke prompt Devanagari mein.
 - LOCK: prompt mein sirf woh likho jo dikhna/sunna chahiye; "nahi/kabhi nahi" ki jagah uska positive roop. CE ki dialogue lines jaisi hain waisi rehti hain.
 - Teaser 4.0 ke sab 31 shots + card plate + Duhshasana (A/B) ke Devanagari prompt: `TEASER_PROMPTS_HI_B92.md`.
+
+## 9 Dec 2026 · B93: Mahabharata asli ghatna ki tarah — upar ke faisle nahi badle
+- LOCK: film itihaas ki tarah dikhegi, mythology ki tarah nahi: sirf CE ki ghatnayein aur lines, asli log, asli jagah, asli physics; vishwaroop aur astra bhi aise jaise camera ke saamne sach mein hue.
+- Baad ki kahaniyan (lok-katha, serial ki lines) film mein nahi; back-story series mein "parampara" likh kar.
+- Darshak ko utna hi kaha jaayega jitna granth kehta hai ("महाभारत में लिखा है"); DISC card waisa hi rahega. Niyam: CANON_POLICY §9.
