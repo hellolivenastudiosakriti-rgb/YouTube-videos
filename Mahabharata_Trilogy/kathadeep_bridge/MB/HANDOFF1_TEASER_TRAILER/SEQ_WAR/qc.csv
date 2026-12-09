@@ -113,22 +113,22 @@ TT-WAR-14,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in 
 TT-WAR-14,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
 TT-WAR-14,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
 TT-WAR-14,TEXT,"no letters, logos or modern objects anywhere",none visible
-TT-WAR-14,FREEZE,"slow motion is motion, not a freeze",no frozen frames > 0.3 s
-TT-WAR-14,S1,"one blazing arrow first, then thousands of white-gold fire arrows in a sunburst",true in the chosen take
-TT-WAR-14,S2,white-gold fire with blue-white lightning (Arjuna's colours),true in the chosen take
-TT-WAR-14,S3,the cloud vortex holds no figure or face,true in the chosen take
-TT-WAR-14,S4,the frame flashes white before any arrow lands,true in the chosen take
-TT-WAR-14,S5,nothing is struck on screen,true in the chosen take
-TT-WAR-14,S6,"real fire, smoke and light, never a cartoon, game or anime look (B71)",true in the chosen take
+TT-WAR-14,S1,the owner's arrow kept as it is,true in the chosen take
+TT-WAR-14,S2,it flies toward screen-right,true in the chosen take
+TT-WAR-14,S3,no letters on the shaft,true in the chosen take
+TT-WAR-14,S4,"one blazing arrow first, then thousands of white-gold fire arrows",true in the chosen take
+TT-WAR-14,S5,the frame flashes white before any arrow lands,true in the chosen take
+TT-WAR-14,S6,nothing is struck on screen,true in the chosen take
+TT-WAR-14,S7,"real fire, smoke and light (B86)",true in the chosen take
 TT-WAR-14V,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
 TT-WAR-14V,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
 TT-WAR-14V,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
 TT-WAR-14V,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
 TT-WAR-14V,TEXT,"no letters, logos or modern objects anywhere",none visible
-TT-WAR-14V,FREEZE,"slow motion is motion, not a freeze",no frozen frames > 0.3 s
-TT-WAR-14V,S1,"one blazing arrow first, then thousands of white-gold fire arrows in a sunburst",true in the chosen take
-TT-WAR-14V,S2,white-gold fire with blue-white lightning (Arjuna's colours),true in the chosen take
-TT-WAR-14V,S3,the cloud vortex holds no figure or face,true in the chosen take
-TT-WAR-14V,S4,the frame flashes white before any arrow lands,true in the chosen take
-TT-WAR-14V,S5,nothing is struck on screen,true in the chosen take
-TT-WAR-14V,S6,"real fire, smoke and light, never a cartoon, game or anime look (B71)",true in the chosen take
+TT-WAR-14V,S1,the owner's arrow kept as it is,true in the chosen take
+TT-WAR-14V,S2,it flies toward screen-right,true in the chosen take
+TT-WAR-14V,S3,no letters on the shaft,true in the chosen take
+TT-WAR-14V,S4,"one blazing arrow first, then thousands of white-gold fire arrows",true in the chosen take
+TT-WAR-14V,S5,the frame flashes white before any arrow lands,true in the chosen take
+TT-WAR-14V,S6,nothing is struck on screen,true in the chosen take
+TT-WAR-14V,S7,"real fire, smoke and light (B86)",true in the chosen take

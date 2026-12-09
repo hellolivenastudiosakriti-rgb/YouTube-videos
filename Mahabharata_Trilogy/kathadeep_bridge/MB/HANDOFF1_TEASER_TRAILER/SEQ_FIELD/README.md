@@ -23,7 +23,7 @@ id: HT1-SQ_FIELD-README · version: 1.0 · date: 2026-12-05 · status: READY
 
 - **TT-FLD-01**: med: the thunderbolt shape; fallback: drop that sentence and keep the scale
 - **TT-FLD-03**: med: horse count; the chariot must match its LOCKED plate and FLD-08/09 (B55)
-- **TT-FLD-08**: high: the model may draw calendar art or one calm figure; fallback: the variant with the most real fire and light, and in the edit the 3.5 s with the streams and the mouths
+- **TT-FLD-08**: med: the edits may change the form; one edit at a time from the owner's image, check after each (3-strike rule, B86)
 - **TT-FLD-11**: med: fingers and string (count them); fallback: FLD-09 alone
 - **TT-FLD-11V**: med: fingers and string (count them); fallback: FLD-09 alone
 

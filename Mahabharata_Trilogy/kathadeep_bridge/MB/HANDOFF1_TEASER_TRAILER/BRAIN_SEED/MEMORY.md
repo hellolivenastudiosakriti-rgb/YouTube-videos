@@ -1,5 +1,5 @@
 # BRAIN · MEMORY: the owner's standing points
-id: HT1-BRAIN-MEMORY · version: 1.6 · date: 2026-12-08 · status: READY
+id: HT1-BRAIN-MEMORY · version: 1.7 · date: 2026-12-09 · status: READY
 
 The owner's wish (7 Dec): keep the main points in a file, so nothing is lost when a chat is compacted; prune what is stale later; save tokens. The Brain reads this first, adds a line whenever the owner gives a lasting wish, and prunes stale lines. Decisions stay in `DECISIONS.md` and `NOW.md` (append-only); this page only points to them. No personal data, keys, ids or names of people here.
 
@@ -23,7 +23,7 @@ The owner's wish (7 Dec): keep the main points in a file, so nothing is lost whe
 - Every frame follows `CINEMA_CRAFT/FRAME_RULES.md` (B79): scene block, shot line, ref order, 10-line pick test. Arjuna: bronze armour with gold trims, a tall dark-bronze kirita crown with gold rays, and the owner's short neat black beard (B80). A costume order never undoes a CE loss already shown at that moment (HALL-03 is bare-headed). Kāla (K11): a weapon in every arm, the discus spinning. The hall map: `BRAIN_SEED/FIX_PACK_8DEC.md` §A.
 - Draupadī: one shoulder may show where the moment needs its gravity (owner, 7 Dec); still no hand on her body, she always holds her garment; fully covered in her question (row 9).
 - Look: ultra-real and grand (`CINEMA_CRAFT/GRAND_LOOK.md`); astras like the reference screen recordings: real light, smoke and debris, powerful, never cartoon (B56, B62).
-- Scene 27 (FLD-08) is Kāla, "मैं काल हूँ": the form of fire filling the sky, the hosts pouring into its mouths (B73). The arrow frame WAR-14 is loved: keep it.
+- Scene 27 (FLD-08) is Kāla, "मैं काल हूँ": since B86 the owner's own cosmic image (FAV_COSMIC) is its base. WAR-14 starts from the owner's own arrow (FAV_ARROW), flying screen-right, no letters on it.
 - Teasers: short and dramatic; no Hindi meaning spoken after Sanskrit (B69); curiosity first.
 - Dignity: Draupadī fully covered, no hand on her, no miracle on screen (`CANON_POLICY.md` §4.1).
 
@@ -42,3 +42,10 @@ The owner's wish (7 Dec): keep the main points in a file, so nothing is lost whe
 - Whoever the camera would see must be in frame (the five behind Draupadī, Arjuna behind Kṛṣṇa).
 - Real human proportions and hands always; a cartoon look is a REDO.
 - Teaser first, then the trailer. If Draupadī does not look right in the video, the owner may change her.
+
+## Krishna, agents, sync (B85-B86, owner 9 Dec)
+- Kṛṣṇa is śyāma (dark warm brown), never blue: the owner's image KRISHNA_SHYAMA is the lock; gold headband, one peacock feather (B86).
+- The owner tested the Gemini Bible's prompts and liked the output: its anti-Roman clause is in every frame prompt; its Flow/Vids advice is in `CINEMA_CRAFT/FLOW_VIDS_MAX.md`. Its lines without a CE source, its watermark crop and its 7 parallel agents are refused (`BIBLE_REVIEW_9DEC.md`).
+- Agents have names (Vyasa … Shuka, `AGENTS/00_ROSTER.md`), their own memory in `AGENTS/memory/`, work one at a time, only when needed, then report and stop. Save tokens always.
+- The laptop writes every job into `BRAIN_SEED/LAPTOP_LOG.md` and names any generated file it changed by hand (kept in `_gen/frozen.txt`). The Brain reads LAPTOP_LOG first when a bundle comes.
+- The goal: a super ultra hyper-realistic film; the teaser and the trailer are the proof. Teaser v2 first (`TEASER_FIX_B86.md`), then the trailer.

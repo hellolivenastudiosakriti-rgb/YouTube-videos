@@ -78,3 +78,23 @@ OWNER ── gates, faith, money, release
 - haiku for counting and logging (08, 10); sonnet for volume work (03, 05, 06, 07, 11); opus only where judgement is the job (01, 02, 04, 09).
 - Long output goes to files; replies carry paths and numbers. The librarian keeps `.md` files under 12 KB and `STATE.md` under 3 KB.
 - Token class per task (small, medium, large) is in `AGENT_TASK_MAP.csv`; a large task is never run beside another heavy job.
+
+## B86 (owner, 9 Dec): names, own memory, one at a time
+Every agent has a name. Call it by its technical name (left); the name is how the owner and the reports speak of it.
+
+| # | Call as | Name | Why the name | Memory file |
+|---|---|---|---|---|
+| 01 | canon-keeper | Vyasa | wrote the story down | `AGENTS/memory/01_vyasa.md` |
+| 02 | story-dialogue | Sauti | first told the story aloud | `AGENTS/memory/02_sauti.md` |
+| 03 | prompt-smith | Maya | built the Maya Sabha | `AGENTS/memory/03_maya.md` |
+| 04 | action-unit | Drona | teacher of every weapon | `AGENTS/memory/04_drona.md` |
+| 05 | look-design | Chitrasena | master of the arts | `AGENTS/memory/05_chitrasena.md` |
+| 06 | sound | Tumburu | the singer | `AGENTS/memory/06_tumburu.md` |
+| 07 | editorial-post | Sutradhar | holds the threads of the show | `AGENTS/memory/07_sutradhar.md` |
+| 08 | qc-inspector | Sanjaya | divine sight, sees every detail | `AGENTS/memory/08_sanjaya.md` |
+| 09 | red-team | Vidura | tells the truth no one wants | `AGENTS/memory/09_vidura.md` |
+| 10 | production-office | Dhaumya | kept the days and dues | `AGENTS/memory/10_dhaumya.md` |
+| 11 | librarian | Shuka | remembered every word | `AGENTS/memory/11_shuka.md` |
+
+Rules (owner): an agent is called only when its job comes; never two at once; it reads its memory first, does the one job, adds at most 3 lines to its memory, reports to the DIRECTOR and stops. The DIRECTOR copies those lines into `BRAIN_SEED/LAPTOP_LOG.md`. Effort: opus agents medium, sonnet low, Sanjaya high (the frame audit). The 7 agents of the Gemini Bible are not installed (token burn, B85).
+

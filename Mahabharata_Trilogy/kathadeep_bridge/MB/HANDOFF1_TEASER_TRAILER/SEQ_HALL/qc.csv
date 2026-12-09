@@ -187,11 +187,11 @@ TT-HALL-08B,BODY,"no morphing, extra or missing limbs, fingers or heads",clean i
 TT-HALL-08B,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
 TT-HALL-08B,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
 TT-HALL-08B,TEXT,"no letters, logos or modern objects anywhere",none visible
-TT-HALL-08B,S1,the same two people as TT-HALL-14B,true in the chosen take
-TT-HALL-08B,S2,"his hands only on the cloth, never on her",true in the chosen take
-TT-HALL-08B,S3,the cloth whole,true in the chosen take
-TT-HALL-08B,S4,she fully covered,true in the chosen take
-TT-HALL-08B,S5,no one speaks,true in the chosen take
+TT-HALL-08B,S1,"Duhshasana as in TT-HALL-14B (face, green silk, emerald diadem)",true in the chosen take
+TT-HALL-08B,S2,the cloth whole and plain,true in the chosen take
+TT-HALL-08B,S3,she is out of frame,true in the chosen take
+TT-HALL-08B,S4,no one speaks,true in the chosen take
+TT-HALL-08B,S5,not the 14B framing (B86),true in the chosen take
 TT-HALL-13V,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
 TT-HALL-13V,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
 TT-HALL-13V,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"

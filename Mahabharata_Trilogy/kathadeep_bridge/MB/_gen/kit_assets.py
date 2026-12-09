@@ -76,19 +76,29 @@ def char(id_, en, hi, spec, body, props, variants, status, notes, base=None):
     else:
         add(id_, 'char', en, hi, spec, portrait(body, MOOD.get(id_, 'calm neutral expression')), fullbody(body, props), variants, status, notes)
 
-char('KRISHNA', 'Krishna, charioteer (locked look)', 'कृष्ण (पार्थसारथि)',
-     "Locked look KRISHNA: Vishnu's locked face, blue-grey skin, gentle smile, gold crown with one peacock feather, "
-     "yellow silk, long garland of forest flowers, vertical tilak, two arms; as charioteer holds white reins and a whip.",
+char('KRISHNA', 'Krishna, charioteer (locked look, B86)', 'कृष्ण (पार्थसारथि)',
+     "Locked look KRISHNA (B86, the owner's image of 9 Dec, KRISHNA_SHYAMA on Flow): a man of about thirty-five with natural dark (shyama) warm brown skin, never blue; "
+     "a calm oval face, clean-shaven, gentle half-smile, steady brown eyes; long wavy black hair to the shoulders; a hammered gold headband with one peacock feather at his right temple; "
+     "a white U-shaped tilak with a red centre line; crescent gold earrings, several strands of gold bead necklaces; a saffron-yellow raw-silk upper cloth over the left shoulder; "
+     "engraved gold armlets, dark leather wrist guards; two arms; as charioteer holds braided leather reins in both hands.",
      '', '', 'KRS_A, KRS_B (variants of this face)', 'LOCKED',
-     'Laptop Flow Characters name KRISHNA. Locked asset wins over our older CE design (sapphire-dark skin, no feather): conflict C1 in CANON_POLICY. Voice: locked Arjun library voice.')
+     'B86 (owner, 9 Dec): the old blue look of 1 Dec is retired; the CE calls him dark (krishna, shyama). Attach the KRISHNA_SHYAMA image to every shot with him. ✦ mark untouched (B46).')
+add('FAV_COSMIC', 'object', 'Owner favourite: the cosmic form over Kurukshetra (B86)', 'विश्वरूप (स्वामी की पसंद)',
+    'The owner\'s image of 9 Dec (COSMIC_KRISHNA on Flow): a total eclipse with a blazing corona; a colossal luminous many-armed, many-headed crowned form of light holding a blazing discus, a mace, a conch, a bow, a noose, swords and spears; Arjuna kneeling with folded hands on his chariot below; dusty plain and both hosts.',
+    'LOCKED: use the owner\'s image; never regenerate.', 'LOCKED: use the owner\'s image.', '-', 'LOCKED',
+    'B86: the base of TT-FLD-08. Edited only as the B86 orders say (white horses standing still, the locked chariot and banner, Arjuna in bronze, the hosts still). ✦ and the AI badge untouched (B46).')
+add('FAV_ARROW', 'object', 'Owner favourite: the blazing arrow (B86)', 'दिव्यास्त्र बाण (स्वामी की पसंद)',
+    'The owner\'s image of 9 Dec (HERO_ARROW on Flow): one long iron-headed arrow with a burning head, cord bindings and grey feathers, wrapped in white shock rings, sparks and black smoke, flying low over the dusty plain above chariots, horsemen and elephants, warm late-afternoon light.',
+    'LOCKED: use the owner\'s image; never regenerate.', 'LOCKED: use the owner\'s image.', '-', 'LOCKED',
+    'B86: the base of TT-WAR-14. Fix before use: no letters on the shaft (no text anywhere), and it must fly toward screen-right (Pandavas shoot screen-right). ✦ untouched (B46).')
 char('KRS_A', 'Krishna, young prince (Khandava)', 'कृष्ण (युवा)',
-     'Same locked face and blue-grey skin as KRISHNA, about thirty, beardless; yellow silk lower garment and upper cloth, forest-flower garland, gold crown with one peacock feather, gold earrings; a thin-rimmed iron discus in the right hand; two arms.',
-     'a man of about thirty, beardless, blue-grey skin, gentle smile, gold crown with one peacock feather, vertical tilak, yellow silk lower garment and upper cloth, a long garland of forest flowers, gold earrings, two arms',
+     'Same locked face and dark (shyama) warm brown skin as KRISHNA, about thirty, beardless; yellow silk lower garment and upper cloth, forest-flower garland, gold headband with one peacock feather, gold earrings; a thin-rimmed iron discus in the right hand; two arms.',
+     'a man of about thirty, beardless, natural dark warm brown skin, gentle smile, gold headband with one peacock feather, vertical tilak, yellow silk lower garment and upper cloth, a long garland of forest flowers, gold earrings, two arms',
      'holding a thin-rimmed gleaming iron discus with a heavy hub in his right hand', 'variant of KRISHNA', 'TO_MAKE',
      'Attach the locked KRISHNA images when making it; owner approves as a variant. CE 1.216 (discus given at Khandava).', base='KRISHNA')
 char('KRS_B', 'Krishna, envoy (Udyoga)', 'कृष्ण (दूत)',
-     'Same locked face and blue-grey skin as KRISHNA, about forty-eight; royal yellow silk with a dark-blue border, gold armlets, a single string of pearls, forest-flower garland, gold crown with one peacock feather; two arms.',
-     'a man of about forty-eight, blue-grey skin, gentle smile, gold crown with one peacock feather, vertical tilak, royal yellow silk with a dark-blue border, gold armlets, a single string of pearls, a long garland of forest flowers, two arms',
+     'Same locked face and dark (shyama) warm brown skin as KRISHNA, about forty-eight; royal yellow silk with a dark-blue border, gold armlets, a single string of pearls, forest-flower garland, gold headband with one peacock feather; two arms.',
+     'a man of about forty-eight, natural dark warm brown skin, gentle smile, gold headband with one peacock feather, vertical tilak, royal yellow silk with a dark-blue border, gold armlets, a single string of pearls, a long garland of forest flowers, two arms',
      'hands relaxed at his sides', 'variant of KRISHNA', 'TO_MAKE', 'Seen mostly from behind inside light (EXL-12). Attach locked KRISHNA images.', base='KRISHNA')
 char('ARJ_D', 'Arjuna, prince (dice hall, Khandava)', 'अर्जुन (राजकुमार)',
      'The radiant prince, about 32: tall, slim-waisted, broad-shouldered, long-armed; a youthful face of rare beauty that seems lit from within (CE 4.39.18, 4.39.20: a complexion rare on earth, dark yet bright); large calm, fearless lotus eyes; a short, neat black beard and moustache; long glossy wavy black hair flowing free, bare-headed; white silk with a gold border; no jewellery: in the dice hall his ornaments are already lost (CE 2.58.9-10, B69). Never a grim soldier.',

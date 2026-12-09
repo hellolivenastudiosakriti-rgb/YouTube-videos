@@ -32,14 +32,14 @@ TT-HALL-06,TR_30,1,0:00.0,5.5,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-06,TR_06,1,0:00.0,3.5,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-06,TZ_PRASHN,4,0:05.0,3.6,1.0,cut,2.39,HALL_AMBER,"HERO, in silence: her shout lands on the five."
 TT-HALL-06,TZ_PRASHN,6,0:10.8,3.8,1.0,cut,2.39,HALL_AMBER,"Back on her: ""स्वयं को… या… मुझे?"", slow and separate."
-TT-HALL-06,TEASER,9,0:16.9,3.6,1.0,cut,2.39,HALL_AMBER,word-led around L04: start 0.3 s before its first word; the take runs on 2.20 s under the next rows (L-cut)
+TT-HALL-06,TEASER,9,0:16.9,3.6,1.0,cut,2.39,HALL_AMBER,word-led around L04: start 0.3 s before its first word; the take runs on 1.50 s under the next row (L-cut; B85: = the cutaway)
 TT-HALL-06,TEASER,11,0:22.0,4.5,1.0,cut,2.39,HALL_AMBER,continue the take of row 9 (B84: build v1.9 runs on from the first row; in = 0.90 + 5.10 = 6.00)
 TT-HALL-07,TZ_60,6,0:16.9,7.5,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-07,TZ_30,4,0:08.0,7.5,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-07,TZ_V45,5,0:15.0,7.5,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-07,TZ_PRASHN,7,0:14.6,3.0,1.0,cut,2.39,HALL_AMBER,The lament begins under his answer.
 TT-HALL-07,TZ_PRASHN,9,0:19.8,2.6,1.0,cut,2.39,HALL_AMBER,
-TT-HALL-07,TEASER,12,0:26.5,3.0,1.0,cut,2.39,HALL_AMBER,word-led around L05: start 0.3 s before its first word; the take runs on 2.20 s under the next rows (L-cut)
+TT-HALL-07,TEASER,12,0:26.5,3.0,1.0,cut,2.39,HALL_AMBER,word-led around L05: start 0.3 s before its first word; the take runs on 1.40 s under the next row (L-cut; B85: = the cutaway)
 TT-HALL-07,TEASER,14,0:30.9,3.4,1.0,cut,2.39,HALL_AMBER,continue the take of row 12 (in = 1.00 + 4.40 = 5.40): the last words and his eyes lifting are seen
 TT-HALL-08,TRAILER,18,0:46.2,7.4,1.0,wipe,2.39,HALL_AMBER,Hold.
 TT-HALL-08,TZ_60,10,0:28.7,7.8,1.0,cut,2.39,HALL_AMBER,

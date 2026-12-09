@@ -11,7 +11,7 @@ BHS_C,char,TO_MAKE,"Bhishma at court (dice hall, embassy)",TT-HALL-04 TT-HALL-07
 DRO_C,char,TO_MAKE,Drona at court,TT-HALL-04
 VID_B,char,TO_MAKE,Vidura,TT-HALL-04
 X_KINGS,crowd,TO_MAKE,Kings and nobles,TT-HALL-04 TT-HALL-10 TT-HALL-12
-DRP_C,char,TO_MAKE,"Draupadi, single garment (dice hall)",TT-HALL-06 TT-HALL-10 TT-HALL-16 TT-HALL-14B TT-HALL-08B TT-HALL-06V
+DRP_C,char,TO_MAKE,"Draupadi, single garment (dice hall)",TT-HALL-06 TT-HALL-10 TT-HALL-16 TT-HALL-14B TT-HALL-06V
 LOC_ANTAHPURA,place,TO_MAKE,Draupadi's chamber,TT-HALL-06 TT-HALL-06V
 DUR_C,char,TO_MAKE,Duryodhana (dice hall),TT-HALL-09
 KRN_C,char,TO_MAKE,"Karna, king of Anga (dice hall)",TT-HALL-09

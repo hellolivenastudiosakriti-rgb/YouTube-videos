@@ -1,38 +1,34 @@
 # BRAIN · STATE
-id: HT1-BRAIN-STATE · version: 3.0 · date: 2026-12-07 · status: READY
+id: HT1-BRAIN-STATE · version: 4.0 · date: 2026-12-09 · status: READY
 
-Overwritten (never appended) at the end of each session: by the DIRECTOR until production-office is installed (Phase 4). At most 3 KB.
+Overwritten (never appended) at the end of each session. At most 3 KB.
 
-**Stage:** the laptop runs `STORYBOARD_NOW.md` (B73): ARJ_H, ARJ_D, FLD-08 Kāla (scene 27, "मैं काल हूँ"), the edited frames, HALL-15, 14, 16, all self-picked; then the teaser storyboard to the owner. About 5% of the laptop's week left; Opus, effort low.
-**Next gate:** the owner's notes on the storyboard. Then `SCENE_TEASERS.md` (TZ_PUKAR, TZ_PRASHN), then `TEASER_PREVIEW.md` for the 90 s teaser.
-**Voices locked (B74):** D-A, B-A, S-A, K-2 (Kṛṣṇa = Rudra); pack v3 `MB_TEASER_PACK_2026-12-07_v3.zip` sent in the chat, for the laptop's `<ROOT>`. Visual lock = the owner's screen recordings (B72).
+**Stage:** teaser v1 done on the laptop (B84: 95 s, 29 Vids clips, STS voices, -13.95 LUFS). Teaser v2 orders ready: `TEASER_FIX_B86.md` (the owner's śyāma Kṛṣṇa in FLD-03/05/09, FLD-08 from the owner's cosmic image, WAR-14 from the owner's arrow, HALL-08B new angle, one Arjuna face, nut dice).
+**Next gate:** the owner watches teaser v2. Then the trailer's 34 missing frames and its clips.
+**Sync:** the laptop logs every job in `LAPTOP_LOG.md` and sends a bundle; the Brain merges, checks, pushes. Remote Control of the laptop folder would let the Brain read it directly (the owner turns it on in the desktop app).
 
 ## Done
-- Kit: teaser 90.0 s, trailer 2:49.3, 10 cut-downs, 3 reels; check_kit READY.
-- FLD-08 is Kāla (B73): the form of fire filling the sky, the hosts streaming into its mouths, Arjuna from behind; CANON_POLICY 1.5 §4.2 allows it once, there only. WAR-14 (the arrow) kept as loved, realism rule in its clip prompt (B71).
-- Sound: L04 and L12 temp takes, SFX_CLOTH_PULL, TZ-M2; pack v2 sent. Owner's picks in pack v3 (B74): L12, L06, L05, and L08 and L09 in Rudra, fitted with a divine echo.
-- Tools: build_edit 1.7, el_capped 1.8, listen.py 1.0 (the Brain's ears), storyboard.py.
+- B85: laptop B82-B84 merged; HALL-14B, HALL-08B, DSH_C in `_gen`; `_gen/frozen.txt`; Gemini Bible reviewed (`BIBLE_REVIEW_9DEC.md`).
+- B86: KRISHNA = the owner's image; FAV_COSMIC, FAV_ARROW locked; anti-Roman clause in every frame prompt; `FLOW_VIDS_MAX.md`; agents named, with memory, one at a time.
+- Trailer sound: pack v4 (B81). Kit: check_kit READY.
 
 ## Budget
-| Pot | Plan | Left |
-|---|---|---|
-| Vids W1-W4 (500 s each) | hall clips first, one take each | 2,000 s less what the laptop used [E] |
-| Flow credits | frames free | about 4,000 a month [V plan terms] |
-| ElevenLabs | teaser and trailer voices (owner OK, 7 Dec) | about 185,000 characters, resets 29 Dec [E, after B74] |
-| The laptop's week | about 5% left; resets about 10 Dec | [owner, 7 Dec] |
+| Pot | Left |
+|---|---|
+| Vids (W1-W4) | less what the 29 teaser clips used [E: the laptop reports] |
+| Flow | about 4,000 credits a month [V plan terms] |
+| ElevenLabs | about 185,000 characters before pack v4, resets 29 Dec [E] |
+| The laptop's week | limit warning on 9 Dec [V]; effort low, one agent at a time |
 
-## Blocked or waiting on the owner
-- The repo to private; VPS price; Telugu and Tamil check; e-book permission. Wan only by the owner (B45). L09 by ear (लोकों).
-- Open here: no temp takes for L04b and L04c; no 9:16 versions of the scene teasers.
+## Waiting on the owner
+- Approve DSH_C (Duhshasana's look from the B82 pair plate).
+- Voices for TL11 Yakṣa, TL16 Sañjaya, TL19 Duryodhana.
+- Keep or drop the sung title "महाभारत" (Bible says drop; the Brain says keep).
+- Turn on Remote Control for the MB folder (optional).
 
 ## Next five actions
-1. Read the owner's storyboard notes; fix prompts where a frame is flagged (FLAG lines).
-2. L09 "लोकों" by the owner's ear; then the trailer's Kṛṣṇa lines in Rudra when the trailer is made.
-3. Laptop: `SCENE_TEASERS.md` builds from frames, then W1 clips.
-4. Then `TEASER_PREVIEW.md` §3-§4: the 90 s teaser from clips; FLD-08's clip with its new motion.
-5. L04b, L04c temp takes; 9:16 scene teasers.
-
-## Today's files
-- B74: `voices.csv` (KRISHNA = Rudra), `../PACK/README.md` 3.0, `LAPTOP_PROMPT.md` 1.3
-- B73: `STORYBOARD_NOW.md` 1.1, `LAPTOP_PROMPT.md` 1.2, `CANON_POLICY.md` 1.5, `_gen/kit_shots.py` (FLD-08), `SEQ_FIELD/*`
-- B71-B72: `tools/listen.py`, `tools/el_capped.py` 1.8, `CINEMA_CRAFT/GRAND_LOOK.md` 1.2, `BRAIN_SEED/MEMORY.md` (read it first)
+1. Laptop: `TEASER_FIX_B86.md` jobs 0-7; report §14 + LAPTOP_LOG + bundle.
+2. Brain: merge, audit the new frames and the teaser v2, answer FLAGs.
+3. Trailer: tighten toward 2:15-2:30 with the Bible's four-act grammar; CE lines only.
+4. Trailer frames (34), Kṛṣṇa in the new lock.
+5. Sabha/field voice reverb in build_edit (Bible note).

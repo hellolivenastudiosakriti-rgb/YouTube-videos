@@ -283,3 +283,10 @@
 - Laptop ne jo files haath se badli, woh `_gen/frozen.txt` mein; make_kit unhe nahi chhoota.
 - Bible ki poori jaanch: `HANDOFF1_TEASER_TRAILER/BRAIN_SEED/BIBLE_REVIEW_9DEC.md`. Uske 7 agents install nahi; watermark crop nahi; CE ke bahar ki lines nahi.
 - Agla: owner ki 3 tasveerein (Krishna, Cosmic Krishna, arrow) aate hi Krishna ka naya rang; HALL-08B naya angle; dice; Arjun ka ek chehra.
+
+## 9 Dec 2026 · B86: owner ka saanwla Krishna, Cosmic aur arrow; agents ke naam aur memory — upar ke faisle nahi badle
+- Krishna ab owner ki tasveer jaisa: saanwla (shyama), neela nahi; sone ki patti mein ek mor-pankh (owner, 9 Dec). 1 Dec ka neela roop owner ne khud hataya.
+- FLD-08 (main kaal hoon) owner ki Cosmic tasveer se; sirf ye theek: chaar safed ghode khade, Arjun ka rath aur kapi-dhvaj, Arjun kaanse kavach mein, senayein khadi.
+- WAR-14 owner ke arrow se; teer screen-right ki taraf, shaft par koi akshar nahi.
+- Agents ke naam: Vyasa, Sauti, Maya, Drona, Chitrasena, Tumburu, Sutradhar, Sanjaya, Vidura, Dhaumya, Shuka. Har ek ki apni memory; ek waqt ek agent; kaam karke report aur band.
+- Laptop har kaam `LAPTOP_LOG.md` mein likhega. Laptop ka kaam: `TEASER_FIX_B86.md` (teaser v2).

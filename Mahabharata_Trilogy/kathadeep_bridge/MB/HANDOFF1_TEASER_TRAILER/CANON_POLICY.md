@@ -55,7 +55,7 @@ Refrains R1-R3 ("तभी, संजय… मुझे विजय की आ
 ## 5. Conflicts with locked assets (locked wins; MB1 §2)
 | # | Conflict | Decision |
 |---|---|---|
-| C1 | The CE names Kṛṣṇa dark ("kṛṣṇa", "śyāma"); the locked KRISHNA look has blue-grey skin and Viṣṇu's locked face | Locked look wins (owner decisions 1 Dec #7, 5 Dec U3). Dialogue never comments on his colour. |
+| C1 | The CE names Kṛṣṇa dark ("kṛṣṇa", "śyāma"); the locked KRISHNA look has blue-grey skin and Viṣṇu's locked face | B86 (owner, 9 Dec): the owner retired the blue look; KRISHNA is now the owner's śyāma image, which also agrees with the CE. Dialogue never comments on his colour. |
 | C2 | Kṛṣṇa's voice: MB2 §11 lists an audition as pending; the owner decided on 1 Dec (#3) that it is the Katha Deep Rāma voice | The 1 Dec decision wins: KRISHNA is LOCKED in `voices.csv`. |
 | C3 | The CE names Arjuna śyāma (dark), and the kit's Yudhiṣṭhira is golden-fair; the owner's own photos (5 Dec, night) show Arjuna lighter and Yudhiṣṭhira darker | The owner's faces win (B27; `PHASE1_OWNER_FACES.md`). Dialogue never comments on skin colour. |
 | C4 | The CE names Draupadī śyāmā and calls her Kṛṣṇā for her dark colour (1.155.42, 1.155.50); the owner wants her not too dark (6 Dec) and gave a new image | The owner wins (B53): warm golden-brown skin and the face of the owner's image; the CE's blue-black curling hair, lotus-petal eyes and single garment stay. Dialogue never comments on skin colour. Note for C3 (6 Dec, B54): Arjuna's owner photo is no longer used; the new ARJ_D is warm medium-brown, and the owner may ask for darker. |

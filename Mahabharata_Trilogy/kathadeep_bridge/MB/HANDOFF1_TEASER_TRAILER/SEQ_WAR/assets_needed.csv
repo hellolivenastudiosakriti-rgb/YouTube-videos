@@ -16,3 +16,4 @@ OBJ_GANDIVA,weapon,CANDIDATE,Gandiva,TT-WAR-09
 OBJ_MACE_BHIMA,weapon,TO_MAKE,Bhima's mace,TT-WAR-10
 OBJ_MACE_DURYODHANA,weapon,TO_MAKE,Duryodhana's mace,TT-WAR-10
 CR_ELEPHANT_WAR,animal,TO_MAKE,War elephant,TT-WAR-11
+FAV_ARROW,object,LOCKED,Owner favourite: the blazing arrow (B86),TT-WAR-14 TT-WAR-14V

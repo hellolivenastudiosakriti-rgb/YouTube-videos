@@ -248,7 +248,7 @@ DESIGN = {
  'TT-HALL-11': ('Slow track right along the row', 'Slow lateral dolly to the right along the row at eye level, the brothers\' faces passing one by one', '', '', '', 'Five reactions in one move.'),
  'TT-HALL-14': (None, None, '', '', '', 'The pull (B69): only a hand and the taut cloth, never her body.'),
  'TT-HALL-14B': (None, None, 'LT_THEATRICAL', '', '', 'B84: the pull and her cry in one two-shot; he hauls, she stays covered, the cut lands after the cry.'),
- 'TT-HALL-08B': (None, None, '', '', '', 'B84: the man of the vow, still holding her cloth, turns to the roar; the reverse of HALL-08.'),
+ 'TT-HALL-08B': (None, None, '', '', '', 'B86: the man of the vow alone in a close shot, still holding her cloth, turns to the roar; not the 14B frame.'),
  'TT-HALL-15': (None, None, '', '', '', 'Stripped of their upper garments (CE 2.61.39): five men who cannot move.'),
  'TT-HALL-16': (None, None, 'LT_THEATRICAL', '', '', 'Her cry in a single shaft of light; the cut lands on the cry (B69).'),
  'TT-HALL-12': (None, None, 'LT_WINDOW', 'Perfectly centred symmetrical composition.', '', 'Scene master: set, light and positions for every HALL frame.'),
@@ -258,7 +258,7 @@ DESIGN = {
  'TT-FLD-05': ('Gentle slow push-in', 'Handheld camera with a subtle, natural breathing sway, as if the operator holds his breath with him', '', '', 'The dawn light from screen-right lights his wet eyes and makes the gold rays of his bronze crown glint even in his grief (B64).', 'His world shakes: the only handheld in the teaser.'),
  'TT-FLD-06': ('Very slow push-in', 'Static shot: the camera holds perfectly still; he is the calm centre of the frame', 'LT_BUTTERFLY', '', 'Soft frontal butterfly light from the dawn sky, calm and even on his face.', 'Krishna is never moved by the camera.'),
  'TT-FLD-07': (None, None, 'LT_DIVINE', '', '', 'Awe: push-in kept.'),
- 'TT-FLD-08': (None, None, 'LT_SIL', '', '', 'Kala (B73): the cosmic form of fire over the plain, the hosts streaming into its mouths; Arjuna a silhouette from behind.'),
+ 'TT-FLD-08': (None, None, 'LT_SIL', '', '', 'Kala (B73, B86): the owner\'s cosmic image; Arjuna kneels from behind under the eclipse.'),
  'TT-FLD-09': ('Slow push-in', 'The camera rises slowly straight up on a pedestal from his chest to just above his eye line as he draws', 'LT_GOLDEN', '', 'The low sun ahead of him lights his face, the arrowhead and the gold rays of his tall bronze crown, which blaze like a small sun; a warm gold rim light outlines his hair and shoulders (B64).', '"He rises": the camera rises with him.'),
  'TT-NGT-01': ('Gentle slow push-in', 'The camera creeps in almost imperceptibly on a dolly', 'LT_SPLIT', '', 'Split light: the lamp lights only the side of his face toward it; the other half falls into darkness.', 'ALT line shot.'),
  'TT-NGT-02': ('Slow push-in', 'Static shot: the camera holds perfectly still; only the flame and the shadows move', '', 'Composition: frame within a frame, the two men seen between two dark carved sal-wood pillars in the soft foreground.', '', 'Scene master: confinement.'),
@@ -356,7 +356,7 @@ SHEET_EXTRA = {
 # B49: frames made without their scene master. TT-NGT-03 is an eye close-up: the face plates and the lamp light carry it,
 # so the teaser does not wait for NGT-02 (Sanjaya's full-length and sheet, the lamp).
 NO_ANCHOR = {'TT-NGT-03': 'an eye close-up; the face plates and the lamp light carry it (B49)',
-             'TT-WAR-14': 'day three at dusk, the Mahendra weapon (B56); the volley master WAR-12 is a morning shot'}
+             'TT-WAR-14': 'day three, late afternoon, the Mahendra weapon (B56, B86: the owner\'s arrow); the volley master WAR-12 is a morning shot'}
 # B57: make a shot earlier than its place in the cut, so a look the owner chose carries forward as an anchor
 # (Bhishma's lion-throne in HALL-07, storyboard 14, sets the elders' dais for HALL-04, storyboard 7)
 MAKE_BEFORE = {'TT-HALL-07': 'TT-HALL-04'}
@@ -375,6 +375,10 @@ _ARJ_EDIT = ("The first attached image is the current frame of this very shot: k
              "and every other person, horse and object exactly as in it, and keep the archer-prince's pose and gesture; change "
              "only the archer-prince himself, so that his face, hair, crown, armour and ornaments match his attached new reference "
              "portrait exactly: youthful, radiant and noble, never a grim soldier.")
+_KRS_EDIT = ("The first attached image is the current frame of this very shot: keep its framing, camera angle, set, light, colours "
+             "and every other person, horse and object exactly as in it, and keep the charioteer's pose and gesture; change only the "
+             "charioteer himself, so that his face, natural dark warm brown skin (never blue), hair, gold headband with one peacock "
+             "feather, tilak, earrings and necklaces match the attached KRISHNA image exactly (B86).")
 _HALL_LOSS = "They lost their ornaments at the dice: no crown, diadem, earring, necklace, pearl or armlet on any of them."   # B69, CE 2.58.9-10
 _ARJ_EDIT_HALL = ("The first attached image is the current frame of this very shot: keep its framing, set, light, colours, every "
                   "brother's pose and silk garments, and the other four brothers' faces exactly as in it; change only two things: "
@@ -383,8 +387,8 @@ _ARJ_EDIT_HALL = ("The first attached image is the current frame of this very sh
                   "every crown, diadem, earring, necklace, pearl and armlet, so that they sit bare-headed with no jewellery at all. "
                   + _HALL_LOSS)
 EDIT_OWN = {
-    'TT-FLD-03': (_ARJ_EDIT, ['ARJ_H']), 'TT-FLD-05': (_ARJ_EDIT, ['ARJ_H']), 'TT-FLD-07': (_ARJ_EDIT, ['ARJ_H']),
-    'TT-FLD-09': (_ARJ_EDIT, ['ARJ_H']), 'TT-FLD-11': (_ARJ_EDIT, ['ARJ_H']), 'TT-FLD-04': (_ARJ_EDIT, ['ARJ_H']),
+    'TT-FLD-03': (_KRS_EDIT, ['KRISHNA']), 'TT-FLD-05': (_KRS_EDIT, ['KRISHNA']), 'TT-FLD-06': (_KRS_EDIT, ['KRISHNA']), 'TT-FLD-07': (_ARJ_EDIT, ['ARJ_H']),
+    'TT-FLD-09': (_KRS_EDIT, ['KRISHNA']), 'TT-FLD-11': (_ARJ_EDIT, ['ARJ_H']), 'TT-FLD-04': (_ARJ_EDIT, ['ARJ_H']),
     'TT-HALL-11': (_ARJ_EDIT_HALL, ['ARJ_D']),
     # B69: the royals' clothing checked against the CE: ornaments lost at the dice (2.58.9-10), upper garments thrown off (2.61.39)
     'TT-HALL-03': ("The first attached image is the current frame of this very shot: keep its framing, set, light, colours, the "
@@ -406,13 +410,15 @@ EDIT_OWN = {
 }
 
 # B69: anchors chosen by hand where the shot before in the cut is the wrong picture to copy (her garment, not bare-chested men)
-ANCHOR_FROM = {'TT-HALL-14': 'TT-HALL-10', 'TT-HALL-16': 'TT-HALL-10', 'TT-HALL-14B': 'TT-HALL-10'}   # B85: 14B as HALL-16
+ANCHOR_FROM = {'TT-HALL-14': 'TT-HALL-10', 'TT-HALL-16': 'TT-HALL-10', 'TT-HALL-14B': 'TT-HALL-10', 'TT-HALL-08B': 'TT-HALL-14B'}   # B85: 14B as HALL-16; B86: 08B anchors on 14B
 # B69: clips whose start frame changed the costume take no portrait in the motion stack (the LOCKED portraits still wear the ornaments)
 START_ONLY = {'TT-HALL-03', 'TT-HALL-08', 'TT-HALL-11', 'TT-HALL-15'}
+# B86: the owner's own image is the base of the frame: attached first, kept as it is, only the named fixes
+FROM_FAV = {'TT-FLD-08': 'FAV_COSMIC', 'TT-WAR-14': 'FAV_ARROW'}
+_FAV_EDIT = ("The first attached image is the owner's locked favourite: keep it exactly as it is, its composition, light, colours and "
+             "every detail, and change only what differs in the description below.")
 # B69: a new frame made as an edit of another shot's finished frame (same people, same places; only the change is new)
 EDIT_FROM = {
-    'TT-HALL-08B': ('TT-HALL-14B', "The first attached image is the finished frame of TT-HALL-14B: use it exactly as it is, with no change; "
-                    "this shot starts from that same picture (B84)."),
     'TT-HALL-15': ('TT-HALL-11', "The first attached image shows these same five brothers in this same hall: keep its framing, camera, set, "
                    "light, colours and every brother's face, hair and place exactly as in it; change only their clothes and posture: "
                    "each has thrown off his upper garment, which lies crumpled on the floor before him, so they sit bare-chested in "
@@ -512,6 +518,8 @@ def apply_craft(S, A, photo, frame_tail, look, edits):
                 s['frame_prompt'] = s['frame_prompt'].replace(frame_tail, add + ' ' + frame_tail)
             if s['shot'] in EDIT_OWN:   # the edit instruction leads; the shot as it must look follows
                 s['frame_prompt'] = EDIT_OWN[s['shot']][0] + ' The shot as it must look: ' + s['frame_prompt']
+            elif s['shot'] in FROM_FAV:   # B86
+                s['frame_prompt'] = _FAV_EDIT + ' The shot as it must look: ' + s['frame_prompt']
             elif s['shot'] in EDIT_FROM:   # B69
                 s['frame_prompt'] = EDIT_FROM[s['shot']][1] + ' The shot as it must look: ' + s['frame_prompt']
     # 3. make order, anchors, chains, reference stacks
@@ -551,6 +559,8 @@ def apply_craft(S, A, photo, frame_tail, look, edits):
                  + [c + ':full_length' for c in chars_in if c in NO_SHEET] + [r for r in refs if r not in chars] + locs)
         if s['shot'] in EDIT_OWN:   # B64-B65: the frame itself, then only the new reference of the person who changes
             stack = ['F-' + s['shot']] + EDIT_OWN[s['shot']][1]
+        elif s['shot'] in FROM_FAV:   # B86: the owner's image first
+            stack = [FROM_FAV[s['shot']]] + [x for x in stack if x != FROM_FAV[s['shot']]]
         elif s['shot'] in EDIT_FROM:   # B69: only the finished frame it is an edit of
             stack = ['F-' + EDIT_FROM[s['shot']][0]]
         s['make_order'] = '%s %d/%d' % (s['dna'], i + 1, len(lst))

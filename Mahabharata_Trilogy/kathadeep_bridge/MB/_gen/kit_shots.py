@@ -10,7 +10,9 @@ FRAME_TAIL = ("One single continuous shot showing one moment; a photographic fra
               "creases, dust and frayed edges, hammered gold and bronze with wear, weathered carved stone; light motivated by a "
               "visible source with natural falloff into shadow, volumetric light in atmospheric haze, gentle lens vignette, fine 35 mm "
               "film grain, rich cinematic colour with deep contrast; full-bleed 16:9, no black bars, no split screen, no text or writing anywhere. "
-              "Ancient royal India, no modern objects.")
+              "Authentic ancient Indian epic design only: no Roman or Greek helmets, armour, capes or white marble columns, no European "
+              "plate mail, swords or racing chariots, no Mughal court dress, no airbrushed or plastic skin, no neon laser beams, no shiny "
+              "plastic jewellery. Ancient royal India, no modern objects.")
 OPENING = ("Start from this exact picture; every face, costume, object and the number of people stay exactly as in it. "
            "One continuous shot, no cuts.")
 LOOK = ("Photographic live-action realism at 24 frames per second with natural motion blur; bodies, cloth and hair "
@@ -256,13 +258,18 @@ shot('TT-HALL-14B', 'SQ_HALL', 'S5 the pull', 'ON', 'DRP_C;DSH_C;LOC_DYUTA_SABHA
      risk='med: dignity (fully covered, no hand on her); the one word exact', speaker='DRP_C', line='L12', amb='AMB_HALL', fx='SFX_CLOTH_PULL@0.0',
      cut='word-led: from 0.3 s before the first word to 0.35-0.5 s after the last (STT timings); tails per edit_plan',
      notes='B84 (owner): the pull and her cry in one two-shot; Duhshasana pulls (CE 2.61.40), she cries "Govinda!" (CE 5.58.21) while he pulls; fully covered; no Krishna, no miracle on screen.', hero=True)
-shot('TT-HALL-08B', 'SQ_HALL', 'S5 the vow', 'AC', 'DRP_C;DSH_C;LOC_DYUTA_SABHA', D14B,
+D08B = ("Medium close-up, 85 mm lens at f/2, eye level, of the lean moustached Kaurava prince [DSH_C], exactly his face and costume: thin "
+        "black moustache, gold diadem set with one emerald, deep green silk with broad gold borders, a broad gold armlet set with rubies; he "
+        "stands on the floor of " + COURT + " at screen-right, both ringed fists holding the long end of a plain unbleached cotton cloth taut "
+        "toward screen-left, where it runs out of frame; his head turned toward screen-left, a cold sneer; behind him, deep out of focus, the "
+        "golden pillars and the tiers of kings of " + HALL_PLACE + "; nobody else in focus; " + HALL_LIGHT)   # B86: a new angle, not the 14B frame
+shot('TT-HALL-08B', 'SQ_HALL', 'S5 the vow', 'AC', 'DSH_C;LOC_DYUTA_SABHA', D08B,
      motion(8, "the prince stops pulling and holds the end of the cloth taut in both fists; he slowly turns his head toward screen-left, as if a man is roaring at him from across the hall, his grin hardening into a cold sneer",
-            "the queen beside him keeps her eyes shut, both hands clutching the garment at her chest, trembling; nobody speaks and everyone keeps closed lips",
+            "his eyes narrow and the sneer hardens; the cloth trembles taut in his fists; nobody speaks and everyone keeps closed lips",
             "Very slow push-in toward the prince", "a faint airy hall tone"),
      8, 2, 'Vids W1', 'HALL_AMBER', HALL_CONT + '; Duhshasana screen-right turns his head to screen-left, toward Bhima',
-     'the same two people as TT-HALL-14B; his hands only on the cloth, never on her; the cloth whole; she fully covered; no one speaks',
-     risk='low: made from the finished 14B frame', amb='AMB_HALL',
+     'Duhshasana as in TT-HALL-14B (face, green silk, emerald diadem); the cloth whole and plain; she is out of frame; no one speaks; not the 14B framing (B86)',
+     risk='low: one face, one action', amb='AMB_HALL',
      notes='B84 (owner): the reverse for Bhima\'s vow: the man he swears against (CE 2.61.44-45) stands holding her garment while Bhima speaks off screen (L06 runs on as an L-cut).')
 
 # ======================= SQ_FIELD (Vids, W2) =======================
@@ -300,7 +307,7 @@ shot('TT-FLD-03', 'SQ_FIELD', 'S2 conches', 'AC', 'KRISHNA;ARJ_H;OBJ_CHARIOT_ARJ
      "conch with a silver band [OBJ_CONCH_DEVADATTA] at his lips; the rising sun in front of them lights both faces gold; behind "
      "them the endless host and its forests of banners fill the frame to the horizon; dust and thin mist",
      motion(8, "both men blow their conchs with their chests swelling and the four white horses toss their heads and stamp", "both lower their conchs and the orange ape banner streams out in the wind", "Slow push-in", "wind, stamping hooves and creaking wood"),
-     8, 3, 'Vids W2', 'FIELD_DAWN', FLD_CONT + '; chariot faces right; Krishna front, Arjuna behind', 'Krishna locked look (peacock feather, blue-grey skin); four white horses; ape banner; two conchs',
+     8, 3, 'Vids W2', 'FIELD_DAWN', FLD_CONT + '; chariot faces right; Krishna front, Arjuna behind', 'Krishna locked look B86 (dark shyama skin, never blue; gold headband, one peacock feather); four white horses; ape banner; two conchs',
      amb='AMB_PLAIN_DAWN', fx='SFX_CONCH_PANCAJANYA@0.5;SFX_CONCH_DEVADATTA@0.9', risk='med: horse count; the chariot must match its LOCKED plate and FLD-08/09 (B55)',
      notes='CE 6.23.14-15. Day-0 C16.', hero=True)
 shot('TT-FLD-04', 'SQ_FIELD', 'S3 the bow slips', 'AC', 'ARJ_H;OBJ_GANDIVA;OBJ_CHARIOT_ARJUNA',
@@ -322,7 +329,7 @@ shot('TT-FLD-05', 'SQ_FIELD', 'S3 the bow slips', 'ON', 'ARJ_H;KRISHNA;OBJ_CHARI
 shot('TT-FLD-06', 'SQ_FIELD', 'S4 the answer', 'AC', 'KRISHNA;ARJ_H;OBJ_CHARIOT_ARJUNA',
      "Medium close-up, 50 mm lens, of the charioteer [KRISHNA] seated at the front of the golden-brown chariot, his head turned "
      "back over his right shoulder so his face is in three-quarter view toward the camera, looking back at the archer "
-     "with a calm, gentle smile; behind him on the rear platform, under the silver-white dome canopy, the archer-prince [ARJ_H] in his bronze armour with gold trims and bronze kirita crown sits sunk with his head bowed and his bow lying at his feet, softly out of focus but clearly there, exactly as in the shot before; gold crown with one peacock feather, blue-grey skin, yellow silk, a long garland of forest "
+     "with a calm, gentle smile; behind him on the rear platform, under the silver-white dome canopy, the archer-prince [ARJ_H] in his bronze armour with gold trims and bronze kirita crown sits sunk with his head bowed and his bow lying at his feet, softly out of focus but clearly there, exactly as in the shot before; gold headband with one peacock feather, natural dark warm brown skin (never blue), saffron-yellow silk, a long garland of forest "
      "flowers, white reins in his left hand; behind him the orange ape banner and the dawn sky glowing gold",
      motion(6, "his calm smile deepens and his eyes hold steady on the archer below", "he raises his right hand, palm open, in a gesture of reassurance, as the wind lifts the peacock feather", "Very slow push-in", "a soft wind"),
      6, 3, 'Vids W2', 'FIELD_DAWN', FLD_CONT + '; Krishna looks back-left at Arjuna', 'locked Krishna face; one peacock feather; two arms; calm smile; Arjuna visible behind him on the rear platform (B82: never an empty chariot)',
@@ -334,20 +341,19 @@ shot('TT-FLD-07', 'SQ_FIELD', 'S4 the answer', 'AC', 'ARJ_H;OBJ_CHARIOT_ARJUNA',
      motion(8, "the white-gold light on his face grows brighter and the wind strengthens as his eyes widen", "his lips part in awe and he slowly raises his right hand to shield his eyes", "Slow push-in", "a rising roaring wind"),
      8, 3, 'Vids W2', 'FIELD_VISION', FLD_CONT + '; light from screen-right', 'Arjuna face; light comes from the right; tears; hand rises',
      amb='-', fx='SFX_RISER_LIGHT@0.0', notes='Only Arjuna sees the vision (CE 6.33): no other figure reacts.', hero=True)
-shot('TT-FLD-08', 'SQ_FIELD', 'S4 the answer', 'AC', 'OBJ_CHARIOT_ARJUNA;ARJ_H;X_ARMY;LOC_KURU_PLAIN',
-     "Extreme wide shot, 24 mm lens, low angle from just behind the golden-brown chariot [OBJ_CHARIOT_ARJUNA]: the radiant archer-prince [ARJ_H], "
-     "small, seen only from behind, stands in it with his right arm raised against the light, the orange ape banner streaming above him; beyond him, "
-     "over the whole plain of Kurukshetra [LOC_KURU_PLAIN], the colossal form of Time fills the sky from horizon to horizon, taller than the storm "
-     "clouds: a towering being of living fire and molten white-gold light, crowned with a blazing diadem, countless arms fanning out across the sky "
-     "holding raised maces, discuses and bows, countless crowned heads whose great open mouths blaze like the fire at the end of the world, with "
-     "tusks of light; the two hosts below [X_ARMY] are tiny and fill the plain from edge to edge, and from both of them long streams of warriors, "
-     "chariots, horses and banners rise and pour up into the blazing mouths like rivers rushing into the ocean and moths into a flame; behind the "
-     "form the light of a thousand suns; the plain, the dust and both hosts lit gold and red by it; real fire, smoke, heat haze and light, as if "
-     "the event itself had been filmed, never a painting, calendar art, cartoon or game",
-     motion(8, "the colossal form of fire breathes and slowly turns its countless heads, its arms move like a storm across the sky, and the streams of warriors and chariots pour faster up into the blazing mouths, embers, dust and banners whirling up from the plain", "the mouths flare, the whole sky ignites, and a wave of fire-light rolls across the plain toward the chariot, the banner whipping, until the whole frame burns white-gold", "Slow push-in", "a vast low rumble like the earth breaking, the roar of a fire as big as the world, and a rising wind"),
-     8, 3, 'Vids W2', 'FIELD_VISION', FLD_CONT, 'the form of fire fills the sky: countless arms, crowned heads and blazing mouths; both hosts tiny, streaming up into the mouths; Arjuna only from behind; no one in the hosts reacts; no crushed heads, no blood; real fire and light, never a painting, calendar art or cartoon (B73)', amb='-',
-     fx='SFX_SUB_SWELL@2.0', risk='high: the model may draw calendar art or one calm figure; fallback: the variant with the most real fire and light, and in the edit the 3.5 s with the streams and the mouths',
-     notes='Kala, scene 27 (B73, the owner, 7 Dec): L09 "I am Time, grown mature, the destroyer of the worlds" (CE 6.33.32). The form as the CE gives it: countless arms, bellies, mouths and eyes (6.33.16, 6.33.23), crown, mace and discus (6.33.17), the sun and the moon his eyes and his mouth a blazing fire (6.33.19), mouths with tusks like the fire of time (6.33.25), the warriors of both hosts rushing into the mouths like rivers into the ocean and moths into a flame (6.33.26-29), the light of a thousand suns (6.33.12). Only Arjuna sees it. The crushed heads of 6.33.27 are not shown. It replaces the owner\'s thousand-suns frame (B63) by the owner\'s wish.', hero=True)
+shot('TT-FLD-08', 'SQ_FIELD', 'S4 the answer', 'AC', 'FAV_COSMIC;OBJ_CHARIOT_ARJUNA;ARJ_H;CR_HORSE_WHITE;X_ARMY;LOC_KURU_PLAIN',
+     "Extreme wide shot, 24 mm lens, low over the dusty plain of Kurukshetra [LOC_KURU_PLAIN], exactly as in the owner's image [FAV_COSMIC]: "
+     "a total eclipse high at screen-left, its black disc ringed by a blazing white-gold corona and flares, storm clouds lit from within; at screen-right, "
+     "towering above the clouds, the colossal form of Time made of living white-gold light and lightning, many crowned heads, many arms fanning out "
+     "holding a blazing discus of fire, a mace, a conch, a bow, a noose, swords and spears, a sun-bright glow at its heart; below at screen-left the "
+     "golden-brown chariot [OBJ_CHARIOT_ARJUNA] with its dome canopy and the orange ape banner, its four white horses [CR_HORSE_WHITE] standing still; "
+     "on it the archer-prince [ARJ_H] in his bronze armour with gold trims and his bronze kirita crown, seen from behind, kneeling with joined palms, "
+     "his bow lying at his feet; the two hosts [X_ARMY] stand still in their ranks across the plain, nobody fights; real light, dust and haze, "
+     "as if the event itself had been filmed, never a painting, calendar art, cartoon or game",
+     motion(8, "the colossal form of light breathes, its many arms move slowly like a storm across the sky and the discus of fire turns, lightning threads crawl through it, dust and banners lift on the plain", "the eclipse corona flares, the light of the form swells until it rolls across the plain toward the kneeling archer, who bows lower, and the whole frame burns white-gold", "Very slow push-in", "a vast low rumble like the earth breaking, a rising wind and the roar of a fire as big as the world"),
+     8, 3, 'Vids W2', 'FIELD_VISION', FLD_CONT, "the owner's cosmic image kept as it is; four WHITE horses standing still; the locked chariot with the ape banner; Arjuna in bronze, kneeling, from behind; the hosts still, nobody fights; real light, never calendar art or cartoon (B86)", amb='-',
+     fx='SFX_SUB_SWELL@2.0', risk="med: the edits may change the form; one edit at a time from the owner's image, check after each (3-strike rule, B86)",
+     notes="Kala, scene 27 (B73; B86: the owner's own image is the base). L09 \"I am Time, grown mature, the destroyer of the worlds\" (CE 6.33.32). From the CE: many arms, heads and eyes (6.33.16), crown, mace and discus (6.33.17), the light of a thousand suns (6.33.12); Arjuna bows his head and joins his palms (6.33.14). Before the battle the chariot stands between the hosts (6.23.21-24), so the horses stand and nobody fights. The eclipse is our image of the thousand suns, not a CE event. Only Arjuna sees it.", hero=True)
 shot('TT-FLD-09', 'SQ_FIELD', 'S5 he rises', 'AC', 'ARJ_H;KRISHNA;OBJ_GANDIVA;OBJ_CHARIOT_ARJUNA',
      "Medium shot, 35 mm lens, of the radiant archer-prince in his bronze armour with gold trims and his tall bronze kirita crown with gold rays [ARJ_H] standing tall in the golden-brown chariot "
      "[OBJ_CHARIOT_ARJUNA], facing screen-right, lifting the very tall dark bow with small gold bosses [OBJ_GANDIVA] in his left "
@@ -480,8 +486,8 @@ shot('TT-RISE-05', 'SQ_RISE', 'S2 Khandava', 'AC', 'OBJ_CHARIOT_ARJUNA;LOC_KHAND
 shot('TT-RISE-06', 'SQ_RISE', 'S2 Khandava', 'AC', 'ARJ_D;KRS_A;OBJ_GANDIVA;OBJ_CHARIOT_ARJUNA;LOC_KHANDAVA',
      "Medium-wide shot, 35 mm lens, of the bearded archer-prince [ARJ_D] standing on the golden-brown war chariot "
      "[OBJ_CHARIOT_ARJUNA] on the plain at dusk, facing screen-right, drawing the very tall dark bow with small gold bosses "
-     "[OBJ_GANDIVA] and aiming high into the storm; on a second chariot at the right edge of frame stands the young blue-grey-skinned "
-     "prince with a gold crown and one peacock feather [KRS_A], raising a gleaming iron discus in his right hand; behind them the "
+     "[OBJ_GANDIVA] and aiming high into the storm; on a second chariot at the right edge of frame stands the young dark-skinned "
+     "prince with a gold headband and one peacock feather [KRS_A], raising a gleaming iron discus in his right hand; behind them the "
      "burning Khandava forest under black storm clouds and pouring rain, orange firelight on their faces",
      motion(8, "the archer looses arrow after arrow up into the storm, his drawing arm moving fast and steady", "the young prince raises the discus high and it flashes in the firelight as rain hisses into steam above them", "Slow push-in", "bow twangs, whooshing arrows, roaring fire and heavy rain"),
      8, 3, 'Vids W3', 'KHANDAVA_DUSK', 'Khandava, dusk, storm; both face right', 'Krishna locked face young; one discus; Arjuna dark-skinned; firelight',
@@ -579,7 +585,7 @@ shot('TT-EXL-11', 'SQ_EXILE', 'S4 Virata', 'AC', 'X_ARMY;LOC_VIRATA_PLAINS',
      risk='med', alt=True, notes='CE 4.61.8-15 (sammohana). ALT.')
 shot('TT-EXL-12', 'SQ_EXILE', 'S5 the embassy', 'AC', 'KRS_B;BHS_C;DRO_C;VID_B;SNJ_B;X_KINGS;LOC_HASTINAPURA_COURT',
      "Wide shot, 24 mm lens, of the great royal assembly hall of Hastinapura [LOC_HASTINAPURA_COURT] in morning light: in the "
-     "centre, seen from behind, the envoy in royal yellow silk with a gold crown and one peacock feather [KRS_B] stands with his "
+     "centre, seen from behind, the envoy in royal yellow silk with a gold headband and one peacock feather [KRS_B] stands with his "
      "arms slightly raised, and an overwhelming golden-white light pours out of his body in every direction, filling the hall; "
      "around him dozens of kings [X_KINGS], " + KINGS_DRESS + ", shield their eyes with their arms and turn away; at screen-right only the white-bearded "
      "grandsire [BHS_C], the dark wiry teacher [DRO_C], the slender counsellor [VID_B] and the lean bard in a white turban [SNJ_B] "
@@ -708,19 +714,17 @@ shot('TT-WAR-13', 'SQ_WAR', 'S2 the storm', 'AC', 'LOC_KURU_PLAIN',
      6, 2, 'Vids W3', 'WAR_DUST', WAR_CONT, 'one wheel, spokes stable; moves right', amb='AMB_BATTLE_DAY', fx='SFX_CHARIOT_RUN@0.0',
      risk='low', notes='Craft v2: in the war montage after the wheel formation (wheel to wheel). Also usable as a Virata insert.')
 
-shot('TT-WAR-14', 'SQ_WAR', 'S2 the storm', 'AC', 'X_ARMY;LOC_KURU_PLAIN',
-     "Point-of-view shot riding just behind one long arrow just loosed from the great bow, 24 mm lens: its iron head blazes "
-     "white-gold like pure fire, wrapped in crackling threads of blue-white lightning, and throws off a stream of bright sparks, "
-     "the shaft and its grey feathers sharp in the lower centre of the frame, flying low over the dusty plain of Kurukshetra "
-     "[LOC_KURU_PLAIN] toward the distant enemy host [X_ARMY] that fills the plain from edge to edge under forests of banners, the "
-     "ground streaking past below in motion blur; dusk: the sun a low red disc sinking into haze ahead, its rays withdrawn, dark "
-     "storm clouds gathering and turning above the enemy host, the sky deep amber turning violet, the arrow's fire lighting the "
-     "dust below it",
-     motion(6, "the blazing arrow rips forward low over the plain in slow motion, a ring of dust bursting outward on the ground beneath it, sparks and threads of lightning streaming back past the lens", "it climbs into the darkening sky, where the clouds swirl into a vast vortex lit by lightning, and bursts into a radiant sunburst of thousands of white-gold arrows of fire that fan out across the whole sky, each trailing sparks, and streak down toward the far ranks, until the frame flashes white; every effect is real and physical, lit inside the scene as in the owner's reference reels: the fire throws real smoke and heat shimmer, the lightning lights the dust and the clouds, the sparks have motion blur and fall with gravity; never a cartoon, game or anime look, no neon outlines", "The camera flies with the arrow, just behind its feathers, and rises with it", "a deep thunderous bowstring twang, crackling lightning, the roar of fire, a rising whistle and then a thunderclap", split=2),
-     6, 3, 'Vids W3', 'WAR_DUST', 'Kurukshetra, day three, dusk (CE 6.55.127-128): the sun low and red ahead; Pandavas aim screen-right; the arrows fly screen-right',
-     'one blazing arrow first, then thousands of white-gold fire arrows in a sunburst; white-gold fire with blue-white lightning (Arjuna\'s colours); the cloud vortex holds no figure or face; the frame flashes white before any arrow lands; nothing is struck on screen; real fire, smoke and light, never a cartoon, game or anime look (B71)',
-     risk='high: FPV flights and fire morph (MV_FPV); Day-0 K5; fallback: the burning arrow alone, cut on the white flash', amb='AMB_BATTLE_DAY', fx='SFX_ARROW_WHISTLE@0.0',
-     notes='The Mahendra weapon (B56). CE 6.55.110-111: Arjuna draws Gandiva with both arms and calls up the Mahendra weapon in the sky; nets of arrows the colour of pure fire hold back every division. 6.55.105: the bow sounds like thunder. 6.55.127: the sun has withdrawn its rays. After the Gita (6.41.1) he only takes up bow and arrows, so FLD-11 stays a plain arrow; this is day three. The burning arrow, the sparks and the white flash follow the reference reel (owner, 6 Dec). Grand Look L2 (B62): the dust ring, the lightning threads, the cloud vortex and the sunburst are our design for the weapon of Indra; the colours are the signature of Arjuna. Arrow-cam at most once in a montage, never in drama; speed ramp in the edit only.')
+shot('TT-WAR-14', 'SQ_WAR', 'S2 the storm', 'AC', 'FAV_ARROW;X_ARMY;LOC_KURU_PLAIN',
+     "Low aerial tracking shot, 35 mm lens, exactly as in the owner's image [FAV_ARROW] but flying toward screen-right: one long arrow with a "
+     "burning iron head, cord bindings and grey feathers streaks low over the dusty plain of Kurukshetra [LOC_KURU_PLAIN], its head blazing "
+     "white-gold like pure fire, wrapped in white shock rings, sparks and a trail of black smoke; below and ahead the enemy host [X_ARMY] of "
+     "chariots, horsemen and war elephants fills the plain under its banners; warm low late-afternoon sun, long shadows, golden dust haze; "
+     "the shaft is plain carved wood with no letters, signs or writing on it",
+     motion(6, "the blazing arrow rips forward toward screen-right low over the plain, the shock rings bursting outward one after another, sparks and smoke streaming back, the host below in motion blur", "it climbs and bursts into a radiant sunburst of thousands of white-gold arrows of fire that fan out across the golden sky and streak down toward the far ranks, until the frame flashes white; real fire, smoke and heat shimmer, sparks with motion blur that fall with gravity; never a cartoon, game or anime look, no neon outlines", "The camera flies with the arrow, just beside it, and rises with it", "a deep thunderous bowstring twang, the roar of fire, a rising whistle and then a thunderclap", split=2),
+     6, 3, 'Vids W3', 'WAR_DUST', 'Kurukshetra, day three, late afternoon, the sun low and golden (B86: no jump to a violet storm); Pandavas aim screen-right; the arrows fly screen-right',
+     "the owner's arrow kept as it is; it flies toward screen-right; no letters on the shaft; one blazing arrow first, then thousands of white-gold fire arrows; the frame flashes white before any arrow lands; nothing is struck on screen; real fire, smoke and light (B86)",
+     risk="med: the mirror or the letter fix may change the arrow; fallback: the owner's image with only the letters removed; never flip a picture that carries the ✦ mark (B46)", amb='AMB_BATTLE_DAY', fx='SFX_ARROW_WHISTLE@0.0',
+     notes="The Mahendra weapon (B56; B86: the owner's own arrow is the base). CE 6.55.110-111: Arjuna draws Gandiva with both arms and calls up the Mahendra weapon; nets of arrows the colour of pure fire hold back every division. 6.55.105: the bow sounds like thunder. The light stays the golden afternoon of the shots before it (the Bible's note on the jump from day to a violet storm, B85). Arrow-cam at most once in a montage, never in drama.")
 
 # ======================= SQ_GFX (Flow) =======================
 shot('TT-GFX-01', 'SQ_GFX', 'cards', 'MU', 'GFX_PLATE',
@@ -763,6 +767,11 @@ for _s in S:
         _join_out(_s, *JOIN_OUT[_s['shot']])
 
 # Native 9:16 twins for the Instagram reels: the same moment composed for a tall frame (frame and clip made again in 9:16).
+# B86: Vids turned the nut dice into pip cubes after 1.5 s (HALL-02, HALL-05, B83): say it in every motion prompt with the dice
+for _s in S:
+    if 'OBJ_DICE' in _s['refs'].split(';'):
+        _s['motion_prompt'] += ' The two dice stay dark wrinkled vibhitaka nuts the whole time: never cubes, never dots or pips.'
+
 VERTICAL = ['TT-HALL-13', 'TT-HALL-05', 'TT-HALL-06', 'TT-HALL-08', 'TT-FLD-10', 'TT-FLD-07', 'TT-FLD-11', 'TT-WAR-14']
 V_COMPOSE = ("Composed for a tall vertical 9:16 frame: the subject fills the centre column, the eyes or the key object in the upper "
              "third, with headroom kept for subtitles at the bottom. ")

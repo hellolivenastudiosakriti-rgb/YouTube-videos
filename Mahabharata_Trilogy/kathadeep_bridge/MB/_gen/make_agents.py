@@ -179,7 +179,26 @@ AGENTS = [
 ]
 
 
-EFFORT = {'opus': 'high', 'sonnet': 'medium'}   # haiku: no effort line (inherits); frontmatter effort is honoured only where the Claude Code version supports it
+EFFORT = {'opus': 'medium', 'sonnet': 'low'}   # B86 (owner, 9 Dec): save tokens; only the frame audit keeps high
+EFFORT_OF = {'08': 'high'}
+# B86 (owner, 9 Dec): every agent has a name, its own memory file, and works alone: called only when its job comes, does it, updates its memory, reports, stops.
+PERSONA = {'01': ('Vyasa', 'he wrote the whole story down: he knows what the text says'),
+           '02': ('Sauti', 'the teller who first spoke the story to an audience'),
+           '03': ('Maya', 'the builder of the Maya Sabha: he turns words into halls'),
+           '04': ('Drona', 'the teacher of every weapon'),
+           '05': ('Chitrasena', 'the gandharva master of the arts: look, costume, beauty'),
+           '06': ('Tumburu', 'the gandharva singer: voices and music'),
+           '07': ('Sutradhar', 'the stage director who holds the threads: the cut'),
+           '08': ('Sanjaya', 'the one with divine sight who sees every detail on the field'),
+           '09': ('Vidura', 'the one who tells the truth even when no one wants it'),
+           '10': ('Dhaumya', 'the priest who kept the Pandavas\' days and dues in order'),
+           '11': ('Shuka', 'who remembered every word he heard')}
+WORK_ALONE = """## How you work (B86, owner 9 Dec)
+- The DIRECTOR calls you only when your job comes; never two agents at the same time. You do the one job, then stop.
+- First read your own memory: `AGENTS/memory/%s.md` (at most 60 lines). Then only the files your job needs; grep before you read a big file; never read a whole CSV when one row is enough.
+- At the end, add at most 3 short lines to your memory file (what you learned, dated, with the B-number); if it passes 60 lines, merge the oldest lines into one. Never write a key, voice id, e-mail or a person's name there.
+- Then reply to the DIRECTOR (below) and stop. The DIRECTOR copies the 3 lines into `BRAIN_SEED/LAPTOP_LOG.md`, so the cloud Brain sees them in the next bundle."""
+   # haiku: no effort line (inherits); frontmatter effort is honoured only where the Claude Code version supports it
 PHASE_V11 = {'06': 'Phase 2 (S4 voices, Day-0) onward', '08': 'Phase 2 (Day-0) onward', '07': 'Phase 3 (S5-S6 frames and animatic) onward',
              '10': 'Phase 4 (S7-S9 clips, voices, sound) onward', '11': 'Phase 4 onward, or when the disk or the BRAIN gets messy'}
 
@@ -197,14 +216,35 @@ GUARDS = {'01': 'story facts, and what each character may carry at that point of
           '10': 'budgets and limits, so the best shots get the credits',
           '11': 'saving every owner wish the same day into MEMORY.md, OWNER_VISION.md, DECISIONS.md and NOW.md'}
 
+# B86: first lines of each memory, from LESSONS and DECISIONS (what each agent must never forget)
+SEED = {
+ '01': ['B85: no line without a CE source; the Bible lines (Bhishma "sinhasan ka rakhwala", Shakuni "chhal se", Karna "aaj ya tu nahi") are not CE.',
+        'B86: Krishna is dark (shyama) by the CE and now by the owner; never blue.', 'Dignity: no hand on Draupadi\'s body; she holds her garment; no disrobing on screen.'],
+ '02': ['Every line needs its CE source; drama inside the CE meaning only.', 'B85: Sanskrit "kim akurvata" is written as one word in sandhi: किमकुर्वत.'],
+ '03': ['B86: every frame prompt ends with the anti-Roman clause and "Ancient royal India, no modern objects."',
+        'B82: name the court, the two players and who is (not) at the board in every hall prompt.', 'Refused twice: soften once more, then FLAG; 3 fails = change the shot (B86 3-strike).'],
+ '04': ['Astras are real fire, smoke, dust and sparks with gravity; never neon or cartoon (B62).', 'B86: WAR-14 starts from the owner\'s arrow and flies screen-right; no letters on the shaft.'],
+ '05': ['B86: KRISHNA = the owner\'s shyama image; headband with one peacock feather.', 'Arjuna: bronze armour with gold trims, bronze kirita crown, short neat beard (B79-B80).',
+        'B85: Duhshasana DSH_C (green silk, emerald diadem, thin moustache) is a CANDIDATE until the owner approves.', 'Max 2-3 named faces in focus in one frame (Bible 11.1; HALL-11 drifted with five).'],
+ '06': ['Voices only through el_capped.py; never open or print the key file.', 'Teaser master: -14 LUFS, true peak -1.5 dBTP.'],
+ '07': ['B85: an L-cut equals its cutaway when the take continues after it (rows 9 and 12).', 'Never crop or hide the ✦ mark (B46).'],
+ '08': ['B82: judge a frame only beside its master and neighbours against STORY_STATE.csv; the maker never audits its own frame.',
+        'B85: two shots with the same frame read as a duplicate on screen (HALL-14B / 08B).', 'Dice must stay vibhitaka nuts; pip dice = REDO (B83).'],
+ '09': ['No watermark removal, no impersonation, no disrobing on screen.', 'B85: the Bible\'s 7 parallel agents are not installed: token burn.'],
+ '10': ['Zero purchases. One agent at a time; effort low for the DIRECTOR.'],
+ '11': ['B85: files the laptop changes by hand are listed in _gen/frozen.txt and named in the report.', 'Every owner wish goes the same day into MEMORY.md, DECISIONS.md and NOW.md.'],
+}
+
 
 def render(a):
-    eff = EFFORT.get(a['model'])
-    fm = ('---\nname: %s\ndescription: "%s"\ntools: %s\nmodel: %s\n%s---\n' % (a['name'], a['desc'].replace('"', '\\"'), a['tools'], a['model'],
+    eff = EFFORT_OF.get(a['n']) or EFFORT.get(a['model'])
+    pn, pw = PERSONA[a['n']]
+    fm = ('---\nname: %s\ndescription: "%s"\ntools: %s\nmodel: %s\n%s---\n' % (a['name'], (pn + ': ' + a['desc']).replace('"', '\\"'), a['tools'], a['model'],
                                                                          ('effort: %s\n' % eff) if eff else ''))
     v11 = PHASE_V11.get(a['n'])
-    body = ['# %s %s' % (a['n'], a['name'].upper().replace('-', '_')),
-            'id: HT1-AGENT-%s · version: 1.1 · date: 2026-12-05 · status: READY' % a['n'],
+    body = ['# %s %s (%s)' % (a['n'], pn.upper(), a['name']),
+            'id: HT1-AGENT-%s · version: 1.2 · date: 2026-12-09 · status: READY' % a['n'],
+            'Name: **%s**, %s. Call it as `%s`.' % (pn, pw, a['name']),
             'Model: %s (%s)%s. Tools: %s. No browser tools by design.' % (a['model'], a['why'], ('; effort %s' % eff) if eff else '', a['tools']),
             'v1.1 (owner, 5 Dec night): %s.' % (('installed from ' + v11) if v11 else
                                                 'NOT installed; the Brain (the owner\'s cloud Claude session) does this work. Install only if the owner says so'), '',
@@ -216,7 +256,7 @@ def render(a):
             '', '## Checklist'] + ['- [ ] ' + c for c in a['checks']] + [
             '', '## Definition of done', a['done'], '', '## Refuse and escalate', a['refuse'], '',
             '## Failure modes and fixes'] + ['- %s → %s' % f for f in a['fails']] + [
-            '', '## Smoke test', a['smoke'], '', REPLY, '', COMMON_RULES]
+            '', '## Smoke test', a['smoke'], '', WORK_ALONE % ('%s_%s' % (a['n'], pn.lower())), '', REPLY, '', COMMON_RULES]
     return fm + '\n'.join(body) + '\n'
 
 
@@ -225,6 +265,15 @@ def main():
     for a in AGENTS:
         with open(os.path.join(OUT, '%s_%s.md' % (a['n'], a['name'])), 'w', encoding='utf-8', newline='\n') as f:
             f.write(render(a))
+    mem = os.path.join(os.path.dirname(OUT), 'memory')
+    os.makedirs(mem, exist_ok=True)
+    for a in AGENTS:   # B86: seed a memory file once; never overwrite what an agent wrote
+        pn = PERSONA[a['n']][0]
+        f = os.path.join(mem, '%s_%s.md' % (a['n'], pn.lower()))
+        if not os.path.exists(f):
+            with open(f, 'w', encoding='utf-8', newline='\n') as g:
+                g.write('# Memory of %s (%s)\nid: HT1-AGENT-MEM-%s · version: 1.0 · date: 2026-12-09 · status: READY\nOwn notes of this agent: at most 60 lines, newest last. Read first, add at most 3 lines after each job.\n\n' % (pn, a['name'], a['n'])
+                        + ''.join('- %s\n' % x for x in SEED.get(a['n'], [])))
     print('wrote %d agents to %s' % (len(AGENTS), os.path.normpath(OUT)))
 
 
