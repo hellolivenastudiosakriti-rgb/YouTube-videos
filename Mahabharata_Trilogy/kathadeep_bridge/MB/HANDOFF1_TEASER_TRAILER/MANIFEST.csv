@@ -8,7 +8,7 @@ AGENTS/BRAIN_PROTOCOL.md,agent crew,T2,1.1,READY,3142
 AGENTS/SPAWN_BRIEFS.md,agent crew,T2,1.1,READY,4653
 AGENTS/memory/01_vyasa.md,agent crew,T2,1.0,READY,515
 AGENTS/memory/02_sauti.md,agent crew,T2,1.0,READY,376
-AGENTS/memory/03_maya.md,agent crew,T2,1.0,READY,494
+AGENTS/memory/03_maya.md,agent crew,T2,1.0,READY,642
 AGENTS/memory/04_drona.md,agent crew,T2,1.0,READY,394
 AGENTS/memory/05_chitrasena.md,agent crew,T2,1.0,READY,624
 AGENTS/memory/06_tumburu.md,agent crew,T2,1.0,READY,542
@@ -33,7 +33,7 @@ BRAIN_SEED/BIBLE_REVIEW_9DEC.md,shared memory seed,T2,1.0,READY,9584
 BRAIN_SEED/CANON.md,shared memory seed,T2,1.1,READY,2833
 BRAIN_SEED/CHANGELOG.md,shared memory seed,T2,2.21,READY,13944
 BRAIN_SEED/CLOUD_HANDOFF_8DEC.md,shared memory seed,T2,1.0,READY,7250
-BRAIN_SEED/DECISIONS.md,shared memory seed,T2,2.9,READY,22820
+BRAIN_SEED/DECISIONS.md,shared memory seed,T2,2.9,READY,23724
 BRAIN_SEED/DECISIONS_1.md,shared memory seed,T2,1.1,READY,7890
 BRAIN_SEED/DECISIONS_2.md,shared memory seed,T2,1.0,READY,6950
 BRAIN_SEED/DECISIONS_3.md,shared memory seed,T2,1.0,READY,7339
@@ -43,14 +43,14 @@ BRAIN_SEED/FIX_RESULTS_8DEC.md,shared memory seed,T2,1.0,READY,24055
 BRAIN_SEED/GLOSSARY.csv,shared memory seed,T2,1.0,READY,3299
 BRAIN_SEED/INBOX.md,shared memory seed,T2,1.0,READY,358
 BRAIN_SEED/INDEX.md,shared memory seed,T2,1.6,READY,2954
-BRAIN_SEED/LAPTOP_LOG.md,shared memory seed,T2,1.0,READY,3808
+BRAIN_SEED/LAPTOP_LOG.md,shared memory seed,T2,1.0,READY,3961
 BRAIN_SEED/LESSONS.md,shared memory seed,T2,2.2,READY,12270
-BRAIN_SEED/MEMORY.md,shared memory seed,T2,1.9,READY,7689
+BRAIN_SEED/MEMORY.md,shared memory seed,T2,1.9,READY,8285
 BRAIN_SEED/STATE.md,shared memory seed,T2,4.1,READY,2327
 BUILD_SPEC.md,"edit, titles, subtitles, masters",T1,1.1,READY,6462
 CANON_POLICY.md,"canon, flags, guardrails",T1,1.5,READY,9468
 CAPACITY_T.md,seconds and credits,T1,1.0,READY,2305
-CHECK_REPORT.md,readiness test result,T4,1.1,READY,1708
+CHECK_REPORT.md,readiness test result,T4,1.1,READY,1742
 CINEMA_CRAFT/CONTINUITY_PROTOCOL.md,kit file,T4,1.2,READY,8933
 CINEMA_CRAFT/FLOW_VIDS_MAX.md,kit file,T4,1.0,READY,3621
 CINEMA_CRAFT/FRAME_RULES.md,kit file,T4,1.1,READY,5931
@@ -192,8 +192,9 @@ TEASER_FIX_B86.md,kit file,T4,1.0,READY,4925
 TEASER_LOCK_B87.md,kit file,T4,1.0,READY,4901
 TEASER_NOW.md,kit file,T4,2.1,READY,12781
 TEASER_PREVIEW.md,kit file,T4,1.4,READY,12433
+TEASER_PROMPTS_HI_B92.md,kit file,T4,1.0,READY,101856
 TEASER_REDO_B82.md,kit file,T4,1.0,READY,3327
-TEASER_V3_B89.md,kit file,T4,1.0,READY,4310
+TEASER_V3_B89.md,kit file,T4,1.0,READY,6903
 assets.csv,"cast, objects, places (prompts)",T1,1.0,READY,155486
 cards.csv,card texts,T1,1.0,READY,3966
 continuity.csv,continuity per scene,T1,1.0,READY,4342
