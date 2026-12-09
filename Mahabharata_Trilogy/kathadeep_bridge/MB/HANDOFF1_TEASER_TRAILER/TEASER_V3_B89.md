@@ -64,3 +64,13 @@ The edit plan is now 4.0 (87.15 s; check_kit allows 85-90 s).
 - **Sound (Tumburu):** every effect on its frame (draw, twang, clang, elephants, wheel, boom); no music hole except the planned silences; -14 LUFS.
   - Draupadi's scene: under HALL-17 no music, only her breath, her bare feet on stone and the rustle of cotton. Then the cloth pull, "गोविंद!" and the boom on the card.
 - **New clips to make:** WAR-09, WAR-10, WAR-11, WAR-13 (frames from their rows, then Vids 1080p, the row's `motion_prompt` exactly).
+
+## 6. B91 (owner, 9 Dec): storyboard first, then the video
+1. **Frames first** (Flow image mode, about 0 credits):
+   - every new or edited frame of §3 and §5;
+   - the B87 step-4 frame edits.
+2. **Storyboard:** `python tools/storyboard.py --cut TEASER --embed` (plan 4.0, 87.15 s). Send the page to the owner and wait for "OK".
+   - Agent Sanjaya runs `--audit TEASER` before it goes out.
+3. **Only after the owner's OK: the clips.** Vids/Veo at the highest quality offered (1080p or more), the `motion_prompt` exactly, then the build.
+4. **Frame rate:** generate at the tool's own rate and master at 24 fps (`build_edit` FPS = 24), the cinema rate of the reference trailer. Never interpolate to 48 or 60 fps: it gives the TV-serial "video" look.
+   - Speed comes from the cut: short shots, the drum montage, and the ramp on WAR-14.
