@@ -317,3 +317,8 @@
 - Cosmic roop asli lagega aur dheere-dheere bada hota jaayega; animation jaisa nahi, bijli nahi.
 - Arjun wahi rahega jo teaser mein ab tak use hua (ARJ_H).
 - Awaazein lock: Yaksha = Guru, Sanjaya = Sanjay, Duryodhan = Shivank S.
+
+## 9 Dec 2026 · B92: prompt Devanagari mein, sirf positive shabd — upar ke faisle nahi badle
+- LOCK: image, scene/motion aur voice — teeno ke prompt Devanagari mein.
+- LOCK: prompt mein sirf woh likho jo dikhna/sunna chahiye; "nahi/kabhi nahi" ki jagah uska positive roop. CE ki dialogue lines jaisi hain waisi rehti hain.
+- Teaser 4.0 ke sab 31 shots + card plate + Duhshasana (A/B) ke Devanagari prompt: `TEASER_PROMPTS_HI_B92.md`.

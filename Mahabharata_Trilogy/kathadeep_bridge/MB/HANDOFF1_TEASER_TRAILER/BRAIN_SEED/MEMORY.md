@@ -65,3 +65,8 @@ The owner's wish (7 Dec): keep the main points in a file, so nothing is lost whe
 ## Teaser feel (B90, owner 9 Dec)
 - The teaser is fast, never slow; everything looks real, never animated; sound effects exact; Draupadi's scene must give goosebumps.
 - The cosmic form grows larger, grand and real (as the old films showed it).
+
+## Prompt language (B92, owner 9 Dec) — LOCKED
+- Every prompt (image, motion, voice) in Devanagari; feeling and flow carry best there (owner).
+- Positive wording only: describe what is there; convert every negative into its positive counterpart. Dialogue lines from the CE stay exact.
+- Teaser set: HANDOFF1_TEASER_TRAILER/TEASER_PROMPTS_HI_B92.md.
