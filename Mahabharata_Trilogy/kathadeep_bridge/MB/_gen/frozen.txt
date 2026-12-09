@@ -1,0 +1,5 @@
+# B85: generated files the laptop changed by hand (B83-B84 teaser fixes). make_kit does not overwrite them.
+CINEMA_CRAFT/grades.csv
+EDIT_TEASER/edit_plan.csv
+EDIT_TEASER/sound.csv
+sounds.csv

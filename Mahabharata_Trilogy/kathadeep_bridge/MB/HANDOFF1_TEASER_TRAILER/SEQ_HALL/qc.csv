@@ -167,6 +167,31 @@ TT-HALL-16,S4,the five only as soft shapes far behind at screen-left (B82),true 
 TT-HALL-16,S5,braid over the right shoulder with loose strands (B65),true in the chosen take
 TT-HALL-16,S6,one word exact,true in the chosen take
 TT-HALL-16,S7,dignity,true in the chosen take
+TT-HALL-14B,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-HALL-14B,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-HALL-14B,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-HALL-14B,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-HALL-14B,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-HALL-14B,WORDS,speech-to-text of the STS output equals the line,every word exact (lexicon respellings allowed)
+TT-HALL-14B,LIPS,lips match the STS voice,no visible slip > 2 frames
+TT-HALL-14B,SILENT,everyone else keeps lips closed,yes
+TT-HALL-14B,S1,"Draupadi face as her LOCKED portrait, hair black and loose",true in the chosen take
+TT-HALL-14B,S2,"fully covered, both hands holding the garment at her chest",true in the chosen take
+TT-HALL-14B,S3,"his hands only on the cloth, never on her",true in the chosen take
+TT-HALL-14B,S4,"the cloth whole, never torn",true in the chosen take
+TT-HALL-14B,S5,the five only as soft shapes far behind at screen-left,true in the chosen take
+TT-HALL-14B,S6,one word exact,true in the chosen take
+TT-HALL-14B,S7,dignity,true in the chosen take
+TT-HALL-08B,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
+TT-HALL-08B,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
+TT-HALL-08B,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
+TT-HALL-08B,MATCH,"light, place, costume and screen direction match continuity.csv",matches neighbours
+TT-HALL-08B,TEXT,"no letters, logos or modern objects anywhere",none visible
+TT-HALL-08B,S1,the same two people as TT-HALL-14B,true in the chosen take
+TT-HALL-08B,S2,"his hands only on the cloth, never on her",true in the chosen take
+TT-HALL-08B,S3,the cloth whole,true in the chosen take
+TT-HALL-08B,S4,she fully covered,true in the chosen take
+TT-HALL-08B,S5,no one speaks,true in the chosen take
 TT-HALL-13V,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
 TT-HALL-13V,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
 TT-HALL-13V,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"

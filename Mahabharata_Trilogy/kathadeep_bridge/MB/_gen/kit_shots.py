@@ -231,6 +231,40 @@ shot('TT-HALL-16', 'SQ_HALL', 'S5 the pull', 'ON', 'DRP_C;LOC_DYUTA_SABHA',
      risk='med: dignity (fully covered, no hand on her); the one word exact', speaker='DRP_C', line='L12', amb='AMB_HALL',
      notes='B69: her cry (CE 5.58.21: Kṛṣṇa recalls that Kṛṣṇā cried "Govinda!" to him, far away), placed as Duḥśāsana pulls (2.61.40). The prayer of 2.544* is NOT CE. The teaser cuts on the cry.', hero=True)
 
+# B84 (laptop) / B85 (ported): the pull and her cry in one two-shot, then the man of the vow holding the cloth. Frames and clips were made on the laptop.
+D14B = ("A medium two-shot, 40 mm lens, eye level, on the floor of " + COURT + " in " + HALL_PLACE + ", kings on the tiers. "
+     "At screen-left stands the queen [DRP_C], exactly her face, her long blue-black hair loose with torn strands around her face, fully "
+     "covered from both shoulders to her ankles in her one plain unbleached hand-woven cotton garment; she leans back away from the pull, "
+     "both fists clenched on the garment at her chest, her face twisted in anguish, tears on her cheeks. At screen-right, an arm's length "
+     "from her, stands the lean moustached Kaurava prince [DSH_C], exactly his face and costume: thin black moustache, gold diadem set "
+     "with one emerald, deep green silk with broad gold borders, a broad gold armlet set with rubies on his forearm; he leans back hard "
+     "with his whole weight, both ringed fists gripping the long trailing end of her garment and hauling it toward screen-right, a cruel "
+     "triumphant grin; between them the long length of cloth is stretched taut, whole and unbroken, its woven edges intact, a few loose "
+     "folds of the pulled cloth lying on the dark carpet at his feet. Behind her at screen-left, softly out of focus, her five husbands "
+     "seated on the court floor with bowed heads; behind him, out of focus, the tiers of kings. Nobody else near them; " + HALL_LIGHT)
+shot('TT-HALL-14B', 'SQ_HALL', 'S5 the pull', 'ON', 'DRP_C;DSH_C;LOC_DYUTA_SABHA', D14B,
+     "Start from this exact picture; every face, costume, object and the number of people stay exactly as in it. One continuous shot, no cuts. "
+     "[00:00-00:03] the prince hauls the cloth toward screen-right in hard, violent jerks, hand over hand, the long cloth sliding fast through "
+     "his fists, while the queen staggers, clutching the garment at her chest, still fully covered. [00:03-00:05] she throws her head back, "
+     "eyes shut, and cries out upward toward the high arches in a desperate, piercing scream of a woman of about thirty-five, the voice "
+     "cracking at its height, in clear Hindi, lips moving in exact sync. She says exactly: \"" + L('L12') + "\" She says nothing else. "
+     "[00:05-00:08] he keeps hauling the cloth without stopping; she stays fully covered, trembling. Everyone else stays silent with closed "
+     "lips. Slow push-in toward her. Sound: only her voice, the rushing swish of the cloth sliding and a faint airy hall tone; no music. "
+     + LOOK + " No bells, no music, no narrator, no subtitles, no text.",
+     8, 3, 'Vids W1', 'HALL_AMBER', HALL_CONT + '; Draupadi screen-left, Duhshasana screen-right; the pull toward screen-right (the Kaurava side)',
+     'Draupadi face as her LOCKED portrait, hair black and loose; fully covered, both hands holding the garment at her chest; his hands only on the cloth, never on her; the cloth whole, never torn; the five only as soft shapes far behind at screen-left; one word exact; dignity',
+     risk='med: dignity (fully covered, no hand on her); the one word exact', speaker='DRP_C', line='L12', amb='AMB_HALL', fx='SFX_CLOTH_PULL@0.0',
+     cut='word-led: from 0.3 s before the first word to 0.35-0.5 s after the last (STT timings); tails per edit_plan',
+     notes='B84 (owner): the pull and her cry in one two-shot; Duhshasana pulls (CE 2.61.40), she cries "Govinda!" (CE 5.58.21) while he pulls; fully covered; no Krishna, no miracle on screen.', hero=True)
+shot('TT-HALL-08B', 'SQ_HALL', 'S5 the vow', 'AC', 'DRP_C;DSH_C;LOC_DYUTA_SABHA', D14B,
+     motion(8, "the prince stops pulling and holds the end of the cloth taut in both fists; he slowly turns his head toward screen-left, as if a man is roaring at him from across the hall, his grin hardening into a cold sneer",
+            "the queen beside him keeps her eyes shut, both hands clutching the garment at her chest, trembling; nobody speaks and everyone keeps closed lips",
+            "Very slow push-in toward the prince", "a faint airy hall tone"),
+     8, 2, 'Vids W1', 'HALL_AMBER', HALL_CONT + '; Duhshasana screen-right turns his head to screen-left, toward Bhima',
+     'the same two people as TT-HALL-14B; his hands only on the cloth, never on her; the cloth whole; she fully covered; no one speaks',
+     risk='low: made from the finished 14B frame', amb='AMB_HALL',
+     notes='B84 (owner): the reverse for Bhima\'s vow: the man he swears against (CE 2.61.44-45) stands holding her garment while Bhima speaks off screen (L06 runs on as an L-cut).')
+
 # ======================= SQ_FIELD (Vids, W2) =======================
 FLD_CONT = "Kurukshetra, grey dawn, sun rising screen-right behind the Kaurava host; Pandavas left facing right"
 CHARIOT_A = ("the golden-brown carved war chariot [OBJ_CHARIOT_ARJUNA], exactly as in its attached reference plate, with a tall pole "

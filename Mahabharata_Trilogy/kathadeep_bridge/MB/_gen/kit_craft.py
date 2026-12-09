@@ -247,6 +247,8 @@ DESIGN = {
  'TT-HALL-10': ('Slow crane up and back', 'Slow crane up and back away from her, the hall widening and the seated crowd shrinking around her', 'LT_THEATRICAL', '', 'A single shaft of sunlight from a high crystal arch falls on her alone like a spotlight; the crowd around her sinks into shadow.', 'Crane out + spotlight: alone in a full hall.'),
  'TT-HALL-11': ('Slow track right along the row', 'Slow lateral dolly to the right along the row at eye level, the brothers\' faces passing one by one', '', '', '', 'Five reactions in one move.'),
  'TT-HALL-14': (None, None, '', '', '', 'The pull (B69): only a hand and the taut cloth, never her body.'),
+ 'TT-HALL-14B': (None, None, 'LT_THEATRICAL', '', '', 'B84: the pull and her cry in one two-shot; he hauls, she stays covered, the cut lands after the cry.'),
+ 'TT-HALL-08B': (None, None, '', '', '', 'B84: the man of the vow, still holding her cloth, turns to the roar; the reverse of HALL-08.'),
  'TT-HALL-15': (None, None, '', '', '', 'Stripped of their upper garments (CE 2.61.39): five men who cannot move.'),
  'TT-HALL-16': (None, None, 'LT_THEATRICAL', '', '', 'Her cry in a single shaft of light; the cut lands on the cry (B69).'),
  'TT-HALL-12': (None, None, 'LT_WINDOW', 'Perfectly centred symmetrical composition.', '', 'Scene master: set, light and positions for every HALL frame.'),
@@ -366,7 +368,7 @@ KEEP_OWN = {'TT-HALL-07': ("The first attached image is the owner's chosen earli
 NO_SHEET = {'SAH_D': 'three sheet rounds came out mirrored (B48, B50)'}
 # B64 (6 Dec, night): sheets that still show an old look. They are left out of every frame and motion stack until they are
 # made again from the new portraits (with the trailer); the new portrait alone carries the face.
-SHEET_STALE = {'ARJ_D': 'the new portrait of B64; the sheet shows the old Arjuna', 'ARJ_H': 'the new portrait of B64; the sheet shows the old Arjuna'}
+SHEET_STALE = {'DSH_C': 'no sheet: his face is the Kaurava pair plate of B82 (owner to approve)', 'ARJ_D': 'the new portrait of B64; the sheet shows the old Arjuna', 'ARJ_H': 'the new portrait of B64; the sheet shows the old Arjuna'}
 # B64-B65: frames changed in place. The current frame is attached first and kept; only the named person changes, from the
 # attached reference (none for a hair change). Cheaper and safer than a full remake: framing, light and everyone else stay.
 _ARJ_EDIT = ("The first attached image is the current frame of this very shot: keep its framing, camera angle, set, light, colours "
@@ -404,11 +406,13 @@ EDIT_OWN = {
 }
 
 # B69: anchors chosen by hand where the shot before in the cut is the wrong picture to copy (her garment, not bare-chested men)
-ANCHOR_FROM = {'TT-HALL-14': 'TT-HALL-10', 'TT-HALL-16': 'TT-HALL-10'}
+ANCHOR_FROM = {'TT-HALL-14': 'TT-HALL-10', 'TT-HALL-16': 'TT-HALL-10', 'TT-HALL-14B': 'TT-HALL-10'}   # B85: 14B as HALL-16
 # B69: clips whose start frame changed the costume take no portrait in the motion stack (the LOCKED portraits still wear the ornaments)
 START_ONLY = {'TT-HALL-03', 'TT-HALL-08', 'TT-HALL-11', 'TT-HALL-15'}
 # B69: a new frame made as an edit of another shot's finished frame (same people, same places; only the change is new)
 EDIT_FROM = {
+    'TT-HALL-08B': ('TT-HALL-14B', "The first attached image is the finished frame of TT-HALL-14B: use it exactly as it is, with no change; "
+                    "this shot starts from that same picture (B84)."),
     'TT-HALL-15': ('TT-HALL-11', "The first attached image shows these same five brothers in this same hall: keep its framing, camera, set, "
                    "light, colours and every brother's face, hair and place exactly as in it; change only their clothes and posture: "
                    "each has thrown off his upper garment, which lies crumpled on the floor before him, so they sit bare-chested in "

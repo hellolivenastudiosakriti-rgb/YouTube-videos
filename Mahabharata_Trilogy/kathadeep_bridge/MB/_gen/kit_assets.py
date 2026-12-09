@@ -153,6 +153,10 @@ char('DUR_C', 'Duryodhana (dice hall)', 'दुर्योधन',
      'Tall, massively built mace-fighter about 35, heavy shoulders, very thick powerful thighs, handsome hard face, thick black moustache, short beard, proud raised chin, hooded intense eyes; jewelled diadem, crimson-and-black silk, heavy gold ornaments.',
      'a tall massively built Indian man of about thirty-five with heavy shoulders and very thick powerful thighs, a handsome hard face, a thick black moustache and short beard, a proud raised chin, hooded intense eyes, a jewelled diadem, crimson-and-black silk garments and heavy gold ornaments',
      'a huge iron mace with a gold-chased head resting on his shoulder', 'DUR_D (48 Udyoga)', 'TO_MAKE', 'Handsome, regal; no villain make-up.')
+char('DSH_C', 'Duhshasana (dice hall)', 'दुःशासन',
+     'Lean, strong Kaurava prince about 33, younger brother of Duryodhana: thin black moustache, hard handsome face, cruel mouth; gold diadem set with one emerald, deep green silk with broad gold borders, a broad gold armlet set with rubies on the forearm, heavy gold rings.',
+     'a lean strong Indian man of about thirty-three with a thin black moustache, a hard handsome face and a cruel mouth, a gold diadem set with one emerald, deep green silk garments with broad gold borders, a broad gold armlet set with rubies on his forearm and heavy gold rings',
+     'empty ringed hands', '-', 'CANDIDATE', 'B85: his look was first made by the laptop as the right figure of the Kaurava pair plate KAURAVA_PAIR_r1_B (B82, media/takes/b82) and used in TT-HALL-14B and TT-HALL-08B (B84). The CE gives no detail of his looks: a creative choice; the owner approves it before it is LOCKED. He drags her by the garment (CE 2.61.40); Bhima vows to drink his blood (2.61.44-45).')
 char('DUR_D', 'Duryodhana, king (Udyoga)', 'दुर्योधन (राजा)',
      'Same face as DUR_C at about 48: grey in the moustache, jewelled diadem, black-and-gold silk, gold serpent ornament on the armlet.',
      'the same man at about forty-eight with grey in his thick moustache, a jewelled diadem, black-and-gold silk garments, a gold serpent ornament on his armlet',

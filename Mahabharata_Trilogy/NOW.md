@@ -277,3 +277,9 @@
 - Eight frames are redone (rows 4, 5, 6, 16, 17, 19, 27, 28): `TEASER_REDO_B82.md`.
 - Every frame is audited beside its neighbours by agent 08 before FRAME OK (`storyboard.py --audit TEASER`).
 - Teaser first; the trailer after it.
+
+## 9 Dec 2026 · B85: laptop ka teaser jud gaya; Gemini Bible ki jaanch — upar ke faisle nahi badle
+- Laptop ka B82-B84 repo mein: 29 clips, 95 s teaser, STS awaazein. Naye shots HALL-14B (kheenchna + "Govinda" ek frame mein) aur HALL-08B kit mein; Duhshasana = DSH_C (owner ki haan tak CANDIDATE).
+- Laptop ne jo files haath se badli, woh `_gen/frozen.txt` mein; make_kit unhe nahi chhoota.
+- Bible ki poori jaanch: `HANDOFF1_TEASER_TRAILER/BRAIN_SEED/BIBLE_REVIEW_9DEC.md`. Uske 7 agents install nahi; watermark crop nahi; CE ke bahar ki lines nahi.
+- Agla: owner ki 3 tasveerein (Krishna, Cosmic Krishna, arrow) aate hi Krishna ka naya rang; HALL-08B naya angle; dice; Arjun ka ek chehra.

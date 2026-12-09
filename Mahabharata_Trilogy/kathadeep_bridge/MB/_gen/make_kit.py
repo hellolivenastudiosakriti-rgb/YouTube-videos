@@ -20,8 +20,25 @@ from kit_docs import SEQ_DOC, EDIT_DOC
 from kit_assets import PHOTO
 from kit_shots import FRAME_TAIL, LOOK
 import kit_craft as CR
+# B85: files the laptop edited by hand after generation (B83-B84). make_kit keeps them as they are; port the change into _gen, then remove the line.
+_FZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'frozen.txt')
+FROZEN = set(l.strip() for l in open(_FZ, encoding='utf-8') if l.strip() and not l.startswith('#')) if os.path.exists(_FZ) else set()
+
+
+def frozen_edit(rel):
+    """B85: rows (src, start s, dur s) of an edit_plan the laptop owns (frozen), or None."""
+    if rel not in FROZEN or not os.path.exists(os.path.join(OUT, rel)):
+        return None
+    with open(os.path.join(OUT, rel), encoding='utf-8-sig') as f:
+        next(f)
+        rows = [r for r in csv.DictReader(f) if r.get('kind') == 'shot']
+    sec = lambda v: sum(float(x) * 60 ** i for i, x in enumerate(reversed(v.split(':'))))
+    return [dict(src=r['src'], start=sec(r['start']), dur=float(r['dur']), order=r['order'], speed=r['speed'], trans=r['transition'],
+                 lb=r['letterbox'], note=r['cut_rule']) for r in rows]
+TEASER_FROZEN = frozen_edit('EDIT_TEASER/edit_plan.csv')
+
 CRAFT_PROBLEMS = CR.apply_craft(S, A, PHOTO, FRAME_TAIL, LOOK, [[r['src'] for r in TEASER], [r['src'] for r in TRAILER]] +
-                                [[r['src'] for r in v[1]] for v in CUTS.values()])
+                                [[r['src'] for r in v[1]] for v in CUTS.values()] + ([[x['src'] for x in TEASER_FROZEN]] if TEASER_FROZEN else []))
 
 from kit_shots import VERTICAL, vertical_twin
 S.extend(vertical_twin(next(x for x in S if x['shot'] == sid)) for sid in VERTICAL)   # Craft v2: reels
@@ -33,6 +50,7 @@ SEQS = OrderedDict([('SQ_HALL', 'SEQ_HALL'), ('SQ_FIELD', 'SEQ_FIELD'), ('SQ_NIG
                     ('SQ_EXILE', 'SEQ_EXILE'), ('SQ_WAR', 'SEQ_WAR'), ('SQ_GFX', 'SEQ_GFX')])
 WRITTEN = []
 PROBLEMS = []
+
 
 
 def words(t):
@@ -47,6 +65,8 @@ def est(lid):
 
 
 def wcsv(rel, cols, rows, fid):
+    if rel.replace('\\', '/') in FROZEN:
+        WRITTEN.append(rel); return
     path = os.path.join(OUT, rel)
     os.makedirs(os.path.dirname(path), exist_ok=True)
     buf = io.StringIO()
@@ -61,6 +81,8 @@ def wcsv(rel, cols, rows, fid):
 
 
 def wtext(rel, text):
+    if rel.replace('\\', '/') in FROZEN:
+        WRITTEN.append(rel); return
     path = os.path.join(OUT, rel)
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, 'w', encoding='utf-8', newline='\n') as f:
@@ -209,6 +231,11 @@ for en, (rows, _, _) in EDITS.items():
     for r in rows:
         if r['kind'] == 'shot':
             usage[r['src']].append((en, r['start'], r['dur']))
+if TEASER_FROZEN:   # B85: the teaser the laptop cut is the real one
+    for k in list(usage):
+        usage[k] = [u for u in usage[k] if u[0] != 'TEASER']
+    for x in TEASER_FROZEN:
+        usage[x['src']].append(('TEASER', x['start'], x['dur']))
 
 
 def cue_times(edit):
@@ -433,7 +460,8 @@ def seq_packs():
         ep = []
         for s in shots:
             for e, a, d in usage.get(s['shot'], []):
-                r = next(r for r in EDITS[e][0] if r['src'] == s['shot'] and abs(r['start'] - a) < 1e-6)
+                er = TEASER_FROZEN if (e == 'TEASER' and TEASER_FROZEN) else EDITS[e][0]
+                r = next(r for r in er if r['src'] == s['shot'] and abs(r['start'] - a) < 1e-6)
                 ep.append(dict(shot=s['shot'], edit=e, order=r['order'], start=tc(a), dur=d, speed=r['speed'], transition=r['trans'], letterbox=r['lb'], grade_tag=s['grade_tag'], note=r['note']))
         if not ep:
             ep.append(dict(shot='-', edit='-', order='-', start='-', dur=0, speed='-', transition='-', letterbox='-', grade_tag='-', note='ALT unit'))

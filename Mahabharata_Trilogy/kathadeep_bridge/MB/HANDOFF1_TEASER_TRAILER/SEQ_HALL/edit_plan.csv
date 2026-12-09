@@ -1,20 +1,19 @@
 ﻿# id: HT1-SQ_HALL-EDIT · version: 1.0 · date: 2026-12-05 · status: READY
 shot,edit,order,start,dur,speed,transition,letterbox,grade_tag,note
-TT-HALL-01,TEASER,3,0:02.5,2.5,1.0,cut,2.39,HALL_AMBER,Slow-motion fall; land on the cut.
 TT-HALL-01,TRAILER,11,0:26.0,2.0,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-01,TZ_60,2,0:00.5,2.4,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-01,TZ_V45,2,0:00.5,2.5,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-01,TZ_PUKAR,3,0:02.5,2.5,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-01,TZ_PRASHN,2,0:00.5,2.5,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-01,TZ_RQ,3,0:02.8,2.5,1.0,cut,-,HALL_AMBER,
-TT-HALL-02,TEASER,4,0:05.0,2.0,1.0,cut,2.39,HALL_AMBER,
-TT-HALL-03,TEASER,6,0:08.5,3.4,1.0,cut,2.39,HALL_AMBER,L-cut: his last words run on under the elders.
+TT-HALL-01,TEASER,3,0:03.1,1.9,1.0,cut,2.39,HALL_AMBER,"B84 pick 1.60: the nuts fall; first clack at clip 2.85 s, second at 3.33 s"
+TT-HALL-02,TEASER,4,0:05.0,2.0,1.0,cut,2.39,HALL_AMBER,word-led around L01: start 0.3 s before its first word
 TT-HALL-03,TZ_60,3,0:02.9,6.5,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-03,TZ_PUKAR,4,0:05.0,3.4,1.0,cut,2.39,HALL_AMBER,He stakes her; his last words run on under the elders.
-TT-HALL-04,TEASER,7,0:11.9,3.0,1.0,cut,2.39,HALL_AMBER,The kings half rise; the pillar wipe hands over to Shakuni.
+TT-HALL-03,TEASER,6,0:08.5,3.4,1.0,cut,2.39,HALL_AMBER,word-led around L02: start 0.3 s before its first word; the take runs on 2.85 s under the next rows (L-cut)
 TT-HALL-04,TRAILER,12,0:28.0,2.0,1.0,cut,2.39,HALL_AMBER,The pillar wipe hands over to Shakuni.
 TT-HALL-04,TZ_PUKAR,5,0:08.4,3.0,1.0,cut,2.39,HALL_AMBER,
-TT-HALL-05,TEASER,8,0:14.9,2.0,1.0,wipe,2.39,HALL_AMBER,Music stops dead on the word.
+TT-HALL-04,TEASER,7,0:11.9,3.0,1.0,cut,2.39,HALL_AMBER,"end on the join out (pillar): the last 3.0 s of the clip, out 0.25 s before its end"
 TT-HALL-05,TRAILER,13,0:30.0,2.0,1.0,wipe,2.39,HALL_AMBER,Music stops dead.
 TT-HALL-05,TZ_60,4,0:09.4,2.0,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-05,TZ_30,2,0:01.0,1.5,1.0,cut,2.39,HALL_AMBER,
@@ -22,8 +21,7 @@ TT-HALL-05,TZ_V45,3,0:03.0,2.0,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-05,TR_60,3,0:05.5,2.0,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-05,TZ_PUKAR,6,0:11.4,2.0,1.0,wipe,2.39,HALL_AMBER,The music stops dead on the word.
 TT-HALL-05,TZ_PRASHN,3,0:03.0,2.0,1.0,wipe,2.39,HALL_AMBER,The music stops dead on the word.
-TT-HALL-06,TEASER,9,0:16.9,3.6,1.0,cut,2.39,HALL_AMBER,HERO. L-cut: her words run on over the five.
-TT-HALL-06,TEASER,11,0:22.7,3.8,1.0,cut,2.39,HALL_AMBER,"Back on her, the same take: ""स्वयं को, या मुझे?"" Silence under her: only the lattice wind."
+TT-HALL-05,TEASER,8,0:14.9,2.0,1.0,wipe,2.39,HALL_AMBER,word-led around L03: start 0.3 s before its first word
 TT-HALL-06,TRAILER,16,0:38.7,5.5,1.0,cut,2.39,HALL_AMBER,Hold. Start the take at the first dash.
 TT-HALL-06,TZ_60,5,0:11.4,5.5,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-06,TZ_30,3,0:02.5,5.5,1.0,cut,2.39,HALL_AMBER,
@@ -34,43 +32,45 @@ TT-HALL-06,TR_30,1,0:00.0,5.5,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-06,TR_06,1,0:00.0,3.5,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-06,TZ_PRASHN,4,0:05.0,3.6,1.0,cut,2.39,HALL_AMBER,"HERO, in silence: her shout lands on the five."
 TT-HALL-06,TZ_PRASHN,6,0:10.8,3.8,1.0,cut,2.39,HALL_AMBER,"Back on her: ""स्वयं को… या… मुझे?"", slow and separate."
-TT-HALL-07,TEASER,12,0:26.5,3.0,1.0,cut,2.39,HALL_AMBER,L-cut: his answer runs on over her.
-TT-HALL-07,TEASER,14,0:31.7,2.6,1.0,cut,2.39,HALL_AMBER,"Back on him, the same take: he lifts his eyes on the last words."
+TT-HALL-06,TEASER,9,0:16.9,3.6,1.0,cut,2.39,HALL_AMBER,word-led around L04: start 0.3 s before its first word; the take runs on 2.20 s under the next rows (L-cut)
+TT-HALL-06,TEASER,11,0:22.0,4.5,1.0,cut,2.39,HALL_AMBER,continue the take of row 9 (B84: build v1.9 runs on from the first row; in = 0.90 + 5.10 = 6.00)
 TT-HALL-07,TZ_60,6,0:16.9,7.5,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-07,TZ_30,4,0:08.0,7.5,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-07,TZ_V45,5,0:15.0,7.5,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-07,TZ_PRASHN,7,0:14.6,3.0,1.0,cut,2.39,HALL_AMBER,The lament begins under his answer.
 TT-HALL-07,TZ_PRASHN,9,0:19.8,2.6,1.0,cut,2.39,HALL_AMBER,
-TT-HALL-08,TEASER,19,0:40.5,7.4,1.0,cut,2.39,HALL_AMBER,Hold. Fist to chest on the last word; smash to the card.
+TT-HALL-07,TEASER,12,0:26.5,3.0,1.0,cut,2.39,HALL_AMBER,word-led around L05: start 0.3 s before its first word; the take runs on 2.20 s under the next rows (L-cut)
+TT-HALL-07,TEASER,14,0:30.9,3.4,1.0,cut,2.39,HALL_AMBER,continue the take of row 12 (in = 1.00 + 4.40 = 5.40): the last words and his eyes lifting are seen
 TT-HALL-08,TRAILER,18,0:46.2,7.4,1.0,wipe,2.39,HALL_AMBER,Hold.
 TT-HALL-08,TZ_60,10,0:28.7,7.8,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-08,TZ_V45,6,0:22.5,7.5,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-08,TR_60,5,0:13.0,7.5,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-08,TR_30,2,0:05.5,7.5,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-08,TZ_PRASHN,11,0:24.8,7.4,1.0,cut,2.39,HALL_AMBER,The drums enter with him and hit on the fist.
+TT-HALL-08,TEASER,17,0:40.5,2.8,1.0,cut,2.39,HALL_AMBER,word-led around L06: start 0.3 s before its first word; the take runs on 1.70 s under the next row (L-cut)
+TT-HALL-08,TEASER,19,0:45.0,2.9,1.0,cut,2.39,HALL_AMBER,continue the take of the vow row (in = 0.76 + 4.50 = 5.26)
 TT-HALL-09,TRAILER,17,0:44.2,2.0,1.0,cut,2.39,HALL_AMBER,A courtier crosses the lens: body wipe into the vow.
-TT-HALL-10,TEASER,13,0:29.5,2.2,1.0,cut,2.39,HALL_AMBER,She stands alone in the hall while he answers.
 TT-HALL-10,TRAILER,14,0:32.0,4.0,1.0,cut,16:9,HALL_AMBER,
 TT-HALL-10,TZ_PUKAR,7,0:13.4,2.2,1.0,cut,2.39,HALL_AMBER,Dragged into the hall: she stands alone; the lament begins.
 TT-HALL-10,TZ_PRASHN,8,0:17.6,2.2,1.0,cut,2.39,HALL_AMBER,
-TT-HALL-11,TEASER,10,0:20.5,2.2,1.0,cut,2.39,HALL_AMBER,Her question lands on the five brothers.
+TT-HALL-10,TEASER,13,0:29.5,1.4,1.0,cut,2.39,HALL_AMBER,best 2.2 s inside 0.3-5.7 (avoid the last 0.3 s)
 TT-HALL-11,TRAILER,15,0:36.0,2.7,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-11,TZ_PRASHN,5,0:08.6,2.2,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-11,TZ_RQ,6,0:10.9,2.2,1.0,cut,-,HALL_AMBER,
-TT-HALL-12,TEASER,5,0:07.0,1.5,1.0,cut,2.39,HALL_AMBER,Scale: the whole sabha watches.
+TT-HALL-11,TEASER,10,0:20.5,1.5,1.0,cut,2.39,HALL_AMBER,B84 pick 0.10: only 0.1-1.6 s (faces drift after 2 s)
 TT-HALL-12,TRAILER,9,0:22.0,2.5,1.0,cut,16:9,HALL_AMBER,Scale first: the whole sabha; R1 ends over it.
-TT-HALL-13,TEASER,2,0:00.5,2.0,1.0,cut,2.39,HALL_AMBER,Slow motion: the hand opens and the dice fly at the lens. Match cut on the dice.
+TT-HALL-12,TEASER,5,0:07.0,1.5,1.0,cut,2.39,HALL_AMBER,best 1.5 s inside 0.3-7.7 (avoid the last 0.3 s)
 TT-HALL-13,TRAILER,10,0:24.5,1.5,1.0,cut,2.39,HALL_AMBER,Slow motion.
 TT-HALL-13,TZ_PUKAR,2,0:00.5,2.0,1.0,cut,2.39,HALL_AMBER,
-TT-HALL-14,TEASER,15,0:34.3,1.3,1.0,cut,2.39,HALL_AMBER,"B69: the pull, only a hand and the taut cloth (CANON_POLICY 4.1)."
+TT-HALL-13,TEASER,2,0:00.5,2.6,1.0,cut,2.39,HALL_AMBER,"B84 pick 1.30: the closed fist shakes (1.3-2.9 s), opens and the nuts roll off the palm (3.9 s); never the cube dice after 4.0 s"
 TT-HALL-14,TZ_60,7,0:24.4,1.3,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-14,TZ_PUKAR,8,0:15.6,1.3,1.0,cut,2.39,HALL_AMBER,Only a hand and the taut cloth (CANON_POLICY 4.1).
-TT-HALL-15,TEASER,16,0:35.6,1.2,1.0,cut,2.39,HALL_AMBER,B69: the five have thrown off their upper garments (CE 2.61.39) and cannot move.
 TT-HALL-15,TZ_60,8,0:25.7,1.2,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-15,TZ_PUKAR,9,0:16.9,1.2,1.0,cut,2.39,HALL_AMBER,
-TT-HALL-16,TEASER,17,0:36.8,1.8,1.0,cut,2.39,HALL_AMBER,"B69: her cry, fully covered, both hands on her garment (CE 5.58.21); hard cut right after the cry (the take: 1.54 s, its last vowel held). No Krishna and no miracle on screen."
 TT-HALL-16,TZ_60,9,0:26.9,1.8,1.0,cut,2.39,HALL_AMBER,
 TT-HALL-16,TZ_PUKAR,10,0:18.1,1.8,1.0,cut,2.39,HALL_AMBER,Her cry; hard cut right after it. No Krishna and no miracle on screen.
+TT-HALL-14B,TEASER,15,0:34.3,4.3,1.0,cut,2.39,HALL_AMBER,B84 pick 0.60: one unbroken take; he hauls her cloth hand over hand and she cries out during the pull
+TT-HALL-08B,TEASER,18,0:43.3,1.7,1.0,cut,2.39,HALL_AMBER,B84 pick 5.00: he holds her cloth taut and turns his head to the roar with a sneer
 TT-HALL-13V,TZ_RQ,2,0:00.3,2.5,1.0,cut,-,HALL_AMBER,
 TT-HALL-05V,TZ_RQ,4,0:05.3,2.0,1.0,cut,-,HALL_AMBER,
 TT-HALL-06V,TZ_RQ,5,0:07.3,3.6,1.0,cut,-,HALL_AMBER,
