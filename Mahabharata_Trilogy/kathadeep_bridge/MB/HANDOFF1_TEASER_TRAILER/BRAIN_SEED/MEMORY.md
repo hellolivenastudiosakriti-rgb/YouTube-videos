@@ -70,3 +70,6 @@ The owner's wish (7 Dec): keep the main points in a file, so nothing is lost whe
 - Every prompt (image, motion, voice) in Devanagari; feeling and flow carry best there (owner).
 - Positive wording only: describe what is there; convert every negative into its positive counterpart. Dialogue lines from the CE stay exact.
 - Teaser set: HANDOFF1_TEASER_TRAILER/TEASER_PROMPTS_HI_B92.md.
+
+## Real, not mythology (B93, owner 9 Dec) — LOCKED
+- Show it as events that truly happened: CE facts only, real people, real place, real physics; never a mythology look. Rules: CANON_POLICY §9.

@@ -73,3 +73,10 @@ Refrains R1-R3 ("तभी, संजय… मुझे विजय की आ
 - Any change to a spoken line or card: STORY_DIALOGUE drafts, CANON_KEEPER checks against the CE (`mbh.py v <ref>` on the research side, or the cited verse), RED_TEAM checks §4, the owner approves at the gate.
 - Sign-off is one line in `BRAIN/DECISIONS.md`: `2026-12-xx · CANON HT1 · lines L01-L11, TL01-TL20 signed (T lines per CANON_POLICY §3) · CANON_KEEPER`.
 - A line that fails a readback (STT) is repaired by trim, TTS splice or retake: never by new words.
+
+## 9. Real events, told true (B93, owner 9 Dec) — LOCKED
+The owner: the film shows the Mahābhārata as events that truly happened, with the facts, real and true, made like a real movie; it must read as history, never as mythology.
+- **Story:** every event, cause and line comes from the CE, with its reference. Later additions stay out of the film (folk tales, TV-serial lines such as "अंधे का पुत्र अंधा", Barbarīka/Khatu Shyam); they may go to the back-story series, labelled as tradition.
+- **Look:** shot like a historical film of real people in a real place: true human bodies, real cloth, metal, dust and weather, real light, real physics; the divine moments the CE describes (the cosmic form, the astras) are filmed as real events in front of the camera, grand and grounded.
+- **Acting and sound:** people speak and react as real people do; the sound is the sound of the place.
+- **Words to the audience:** the film never claims more than the source supports. Narration and cards say "महाभारत में लिखा है / व्यास कहते हैं" where a framing is needed, and the DISC card (Critical Edition adaptation) stays as written in `04_Production/Legal/DISCLAIMERS.md`. Whether the war happened as history is debated by historians; the film tells it as the text records it, and lets the realism do the rest.
