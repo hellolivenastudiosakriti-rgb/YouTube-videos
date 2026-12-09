@@ -62,3 +62,6 @@ The owner's wish (7 Dec): keep the main points in a file, so nothing is lost whe
 - The owner reads and listens to the full script before the work goes on (pack: `MB_SCRIPT_READ.zip`, sent 9 Dec).
 - Teaser wish (owner, from the Gemini plan): the hall part is too long; add a small "dhamaka" of Arjuna vs Karna arrows/astras (CE 8.67.8-11) — proposal pending the owner's OK.
 
+## Teaser feel (B90, owner 9 Dec)
+- The teaser is fast, never slow; everything looks real, never animated; sound effects exact; Draupadi's scene must give goosebumps.
+- The cosmic form grows larger, grand and real (as the old films showed it).

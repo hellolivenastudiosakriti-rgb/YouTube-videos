@@ -142,7 +142,7 @@ def main():
     for ed, target in (('TEASER', 90.0), ('TRAILER', None)):
         _, rows = read_csv(KIT / ('EDIT_%s' % ed) / 'edit_plan.csv')
         pic = sum(float(x['dur']) for x in rows if x['src'] != 'DISC')
-        if target and abs(pic - target) > 0.01:
+        if target and not (target - 5.0 - 0.01 <= pic <= target + 0.01):   # B90: a fast teaser may run 85-90 s
             p7.append('%s runtime %.2f' % (ed, pic))
         for x in rows:
             if x['kind'] == 'shot' and x['src'] not in S:

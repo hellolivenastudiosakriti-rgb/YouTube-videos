@@ -48,3 +48,19 @@ This file adds to `TEASER_LOCK_B87.md`. Steps 1-3 there still come first (the up
 
 ## 4. Not changed
 The sung title stays (owner). The ✦ and AI marks stay untouched (B46). The trailer waits for the owner's OK of this teaser.
+
+## 5. B90 (owner, 9 Dec): fast, real, the duel before the title
+The edit plan is now 4.0 (87.15 s; check_kit allows 85-90 s).
+- **Fast:** the opening, the cards and the field shots are 0.3-0.7 s shorter. The climax is a drum montage:
+  - the owner's arrow (WAR-14), the elephants (WAR-11, 0.9 s), the wheel (WAR-13, 0.7 s), the maces (WAR-10, 1.0 s);
+  - **Arjuna close (WAR-09, 1.0 s), Karna close (WAR-08, 1.0 s), the two astras meet (WAR-15, 2.2 s)**;
+  - black (0.6 s), then the sung title.
+- **Arjuna:** the same ARJ_H used in the teaser frames so far (the one in Flow's Characters tab). WAR-09 has no lightning now: only a white-gold glow and heat shimmer.
+- **The cosmic form (FLD-08):**
+  - Real, as if it happened in front of the camera; never animated.
+  - After the two B89 edits, one more: "Keep everything; make the whole picture look like a real photograph from a film set: real light, real dust and haze, true depth and scale, natural film grain; the form made of real light, not a painting or CGI."
+  - Its new `motion_prompt`: the form **grows** larger and taller into the sky (as the old films showed it, but grand and real), serene, mouth closed. Slow tilt up and pull back. No lightning.
+- **Voices locked (owner):** TL11 Guru, TL16 Sanjay, TL19 Shivank S (`voices.csv`).
+- **Sound (Tumburu):** every effect on its frame (draw, twang, clang, elephants, wheel, boom); no music hole except the planned silences; -14 LUFS.
+  - Draupadi's scene: under HALL-17 no music, only her breath, her bare feet on stone and the rustle of cotton. Then the cloth pull, "गोविंद!" and the boom on the card.
+- **New clips to make:** WAR-09, WAR-10, WAR-11, WAR-13 (frames from their rows, then Vids 1080p, the row's `motion_prompt` exactly).

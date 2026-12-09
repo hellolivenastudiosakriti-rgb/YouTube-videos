@@ -311,3 +311,9 @@
 - Cosmic: owner ki nayi tasveer (black hole, sone ke hathiyaar); clip mein sab sthir, sirf roshni ka chakra ghoomta hai; bijli nahi.
 - Naya dhamaka: Karna dhanush kheenchta hai, phir dono astra hawa mein takraate hain (CE 8.67.8-11), phir teer, phir 0.6 s kaala sannata, phir "महाभारत" gaana.
 - Owner ka bheja reference trailer dekha aur suna; uski seekh `TEASER_V3_B89.md` mein.
+
+## 9 Dec 2026 · B90: teaser tez aur asli — upar ke faisle nahi badle
+- Teaser ab tez (87 s): chhote shots, aakhir mein drum montage. Pehle aapka teer, phir haathi, pahiya, gadaa; phir Arjun close, Karna close, astra takraate hain, phir kaala pal aur "महाभारत".
+- Cosmic roop asli lagega aur dheere-dheere bada hota jaayega; animation jaisa nahi, bijli nahi.
+- Arjun wahi rahega jo teaser mein ab tak use hua (ARJ_H).
+- Awaazein lock: Yaksha = Guru, Sanjaya = Sanjay, Duryodhan = Shivank S.

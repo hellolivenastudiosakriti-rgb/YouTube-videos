@@ -85,8 +85,9 @@ TT-FLD-08,S3,the locked chariot with the ape banner,true in the chosen take
 TT-FLD-08,S4,"Arjuna in bronze, kneeling, from behind",true in the chosen take
 TT-FLD-08,S5,"the hosts still, nobody fights",true in the chosen take
 TT-FLD-08,S6,"real light, never calendar art or cartoon (B86)",true in the chosen take
-TT-FLD-08,S7,the form never moves or opens its mouth,true in the chosen take
-TT-FLD-08,S8,no lightning (B89),true in the chosen take
+TT-FLD-08,S7,"the form grows larger and taller, serene, mouth closed",true in the chosen take
+TT-FLD-08,S8,"real footage, never animation",true in the chosen take
+TT-FLD-08,S9,no lightning (B89-B90),true in the chosen take
 TT-FLD-09,ID,"identity matches the attached plates (face, skin tone, beard, costume)",no visible drift in any third
 TT-FLD-09,BODY,"no morphing, extra or missing limbs, fingers or heads",clean in every frame
 TT-FLD-09,LAST,last third of the clip is as clean as the first,"no melt, no sudden change"
