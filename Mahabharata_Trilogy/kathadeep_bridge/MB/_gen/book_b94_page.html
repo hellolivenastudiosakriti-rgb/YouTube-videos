@@ -1,0 +1,236 @@
+<meta charset="utf-8">
+<title>Mahabharata Prompt Book</title>
+<meta name="claude:search" content="A film production prompt book for a Mahabharata teaser and trailer: rules locked from a realism manual, character and location plate prompts, and shot-by-shot still and motion prompts with copy buttons. It opens on a timeline strip of the trailer in acts, like an editor's cut sheet, with tabs for rules, characters, places, teaser, trailer and shots. Also called a shot list, prompt bible or storyboard script.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Hind:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a production prompt book the director copies from all day
+   IDEA an editor's cut sheet: acts at true time, every row a shot with its two prompts
+   PICTURE the trailer drawn as a timeline band at true scale, acts as colour fields, spoken lines as gold marks
+   COLOUR ground white / deep earth at night, ink near-black, Kurukshetra red-earth leads, saffron supports, lapis marks the spoken
+   TYPE Rozha One (Devanagari poster lettering) + Hind (Latin and Devanagari text)
+   LAYOUT laptop: red-earth band with title, figures and the timeline full width; tabs; cards in one column. phone: same order stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1c1410);--panel:light-dark(#f7f1ea,#261b15);--ink:light-dark(#1d140f,#f3e9df);--mute:light-dark(#6b5a4e,#bba795);--line:light-dark(#e4d6c8,#3d2d23);--earth:#8f2f17;--earth2:light-dark(#b8472a,#d0603f);--saffron:#e0891c;--lapis:light-dark(#1f4fa3,#86a8ea);--ok:light-dark(#2f7a3d,#7cc489)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Hind,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(24px,4vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.top{background:var(--earth);color:#fff4ea;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 2.2rem)}
+h1{font:400 clamp(34px,5vw,52px)/1.05 "Rozha One",serif;letter-spacing:-.01em;margin:0 0 6px}
+.sub{max-width:62ch;margin:0;color:#ffe3cc}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(7em,1fr));gap:10px;margin:22px 0 18px}
+.fig1{background:rgba(255,255,255,.09);border-radius:8px;padding:10px 12px}
+.fig1 b{display:block;font:400 28px/1.1 "Rozha One",serif;white-space:nowrap}
+.fig1 span{font-size:13px;color:#ffd9bd}
+.tlhead{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}
+.tlhead button{font:inherit;font-size:14px;border:1px solid rgba(255,255,255,.45);background:transparent;color:#fff4ea;border-radius:99px;padding:6px 14px;min-height:36px;cursor:pointer}
+.tlhead button[aria-pressed=true]{background:#fff4ea;color:var(--earth)}
+.tl{position:relative;height:118px;background:rgba(0,0,0,.18);border-radius:8px;overflow:hidden}
+.tl a{position:absolute;top:0;bottom:30px;border-right:1px solid rgba(0,0,0,.35);text-decoration:none}
+.tl a:hover,.tl a:focus-visible{outline:2px solid #fff;outline-offset:-2px}
+.tl i{position:absolute;left:0;right:0;top:8px;height:10px;background:var(--saffron);border-radius:2px;margin:0 2px}
+.tl .act{position:absolute;bottom:0;height:30px;font-size:13px;color:#fff4ea;padding:6px 6px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-left:2px solid #fff4ea}
+.legend{font-size:13px;color:#ffd9bd;margin-top:8px}
+.legend i{display:inline-block;width:18px;height:8px;background:var(--saffron);border-radius:2px;margin-right:6px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
+nav .wrap{display:flex;gap:4px;overflow-x:auto;padding-block:8px}
+nav button{flex:none;font:inherit;font-weight:600;border:0;background:transparent;color:var(--mute);padding:8px 14px;border-radius:6px;white-space:nowrap;min-height:40px;cursor:pointer}
+nav button[aria-selected=true]{background:var(--panel);color:var(--earth2)}
+h2{font:400 clamp(26px,3.2vw,34px)/1.1 "Rozha One",serif;margin:0 0 12px}
+h3{font-size:19px;margin:0 0 4px;line-height:1.25}
+.lead{max-width:70ch;color:var(--mute);margin:0 0 18px}
+.card{border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:14px;background:var(--bg)}
+.card.hl{outline:3px solid var(--saffron)}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:var(--mute);margin-bottom:8px}
+.meta b{color:var(--ink);font-weight:600}
+.kah{background:var(--panel);border-radius:8px;padding:8px 12px;margin:8px 0}
+.p{margin-top:10px}
+.ph{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:4px}
+.ph strong{font-size:14px;color:var(--earth2)}
+.ph span{font-size:13px;color:var(--mute);white-space:nowrap}
+.pt{white-space:pre-wrap;font-size:15px;line-height:1.5;background:var(--panel);border-radius:8px;padding:10px 12px;margin:0;overflow-wrap:anywhere}
+.copy{font:inherit;font-size:14px;font-weight:600;border:1px solid var(--earth2);color:var(--earth2);background:transparent;border-radius:6px;padding:6px 12px;min-height:36px;cursor:pointer}
+.copy.done{background:var(--ok);border-color:var(--ok);color:#fff}
+.ok{color:var(--ok);font-weight:600}
+.refs{font-size:14px}
+.refs li{margin:0}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:14px;color:var(--mute);font-weight:600}
+td.t{white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--mute)}
+td a{color:var(--lapis);font-weight:600;white-space:nowrap}
+tr.act td{background:var(--panel);font-weight:600;color:var(--earth2)}
+.dev{color:var(--lapis)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:14px}
+.rule{border-left:4px solid var(--earth2);padding:4px 0 4px 14px;margin:0 0 14px}
+.rule b{display:block}
+.flag{border-left-color:var(--saffron)}
+.find{font:inherit;font-size:16px;width:100%;max-width:420px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);margin-bottom:14px}
+@media(max-width:600px){table{font-size:14px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}.tl{height:104px}}
+</style>
+
+<header class="band top"><div class="wrap">
+  <h1>Mahabharata Prompt Book</h1>
+  <p class="sub">Aapke realism manual ke hisaab se: visuals English mein, dialogue Devanagari mein, sirf positive shabd, bina tag ke references. Har prompt par manual ka audit chal chuka hai.</p>
+  <div class="figs" id="figs"></div>
+  <div class="tlhead"><button type="button" id="tlTr" aria-pressed="true">Trailer</button><button type="button" id="tlTe" aria-pressed="false">Teaser</button></div>
+  <div class="tl" id="tl" role="img" aria-label="Timeline at true time"></div>
+  <div class="legend"><i></i>bolne wali line · har khana ek shot, chauda = lamba · click karo, us shot par jaoge</div>
+</div></header>
+
+<nav><div class="wrap" role="tablist">
+  <button role="tab" data-t="rules" aria-selected="true">Niyam (lock)</button>
+  <button role="tab" data-t="trailer">Trailer script</button>
+  <button role="tab" data-t="teaser">Teaser</button>
+  <button role="tab" data-t="shots">Shot prompts</button>
+  <button role="tab" data-t="chars">Characters</button>
+  <button role="tab" data-t="places">Jagah aur props</button>
+</div></nav>
+
+<main>
+<section class="band" id="rules"><div class="wrap">
+  <h2>Kya lock hua (B94)</h2>
+  <p class="lead">Aapka manual line-by-line padha. Paanch kanoon, sweet spots, 8-step pipeline aur 12-point audit ab hamara sabse upar ka niyam hai. Neeche wo jagah bhi hain jahan manual hamare pehle ke lock ya granth se takraata hai, aur maine kya rakha.</p>
+  <div class="grid2">
+   <div>
+    <div class="rule"><b>1 · Token economy</b>Still 100-220 shabd / 600-1400 akshar; motion 60-150 shabd / 350-900 akshar. Is book ka har prompt is range mein hai.</div>
+    <div class="rule"><b>2 · Pehle 4K still, phir sirf gati</b>Nano Banana 3 mein 4K frame; Omni 1.2 prompt mein sirf hilna, saans, aankh, camera aur aawaz.</div>
+    <div class="rule"><b>3 · Saade English references</b>"from the attached portrait" — [SHK_B] jaise tag kahin nahi. Har shot ke saath likha hai kaunse chitra lagane hain (4-8).</div>
+    <div class="rule"><b>4 · Hybrid bhasha</b>Still aur motion ke visual English mein; sirf bola gaya dialogue quotes mein shuddh Devanagari. Isne B92 ka "sab Devanagari" badal diya; positive niyam waisa hi hai.</div>
+    <div class="rule"><b>5 · Sirf positive shabd</b>Prompt mein no / not / never / without jaisa koi shabd nahi. Audit ne har prompt jaancha: 0 mila. Granth ki dialogue lines (jaise "मत ले जा") jaisi hain waisi.</div>
+    <div class="rule"><b>Pipeline</b>3 plate har character (front, 3/4, full body) → still (4-8 ref, pichhla frame bhi) → 720p draft → sirf jeete take 1080p/4K → agle shot ka still pichhle ke aakhri frame se → 24 fps, ek film grain, -14 LUFS.</div>
+    <div class="rule"><b>Screen direction</b>Pandav screen-left se right dekhte; Kaurav right se left; subah ka suraj right mein neeche; Pandav ke teer left se right.</div>
+   </div>
+   <div>
+    <div class="rule flag"><b>Draupadi ka vastra (sabha)</b>Manual: lal-sunehri saree. Granth (2.60.25): woh rajasvala thi, ek hi vastra. Aapka lock: saada kachcha soot, choti. Wahi rakha; manual ka maryada niyam joda (woh vastra thaame, Duhshasan sirf door wala sira).</div>
+    <div class="rule flag"><b>Kaal roop</b>Manual: surya grahan. Aapka lock (B90): aapka black-hole chitra, roop bada hota hai. Aapka rakha; manual ki asli-camera physics joDi (overexposure, dhundh ka parda, zameen par Arjun) aur granth ka "hazaar suraj" prakash (6.33.12). Grahan wala chahiye to bolo, ALT bana dunga.</div>
+    <div class="rule flag"><b>Arjun ka dhwaj</b>Manual Beat 2: lal trikon dhwaj. Granth: kapidhwaj. Narangi vanar-dhwaj hi rakha.</div>
+    <div class="rule flag"><b>Manual ki Arjun line</b>"हे महाबाहो… यह कैसा भयानक, अद्भुत रूप है!" — granth se milaan baaki (11.20/11.23 ka saar lagta hai). Cut mein abhi nahi.</div>
+    <div class="rule flag"><b>Model ke numbers</b>Nano Banana 3 / Omni 1.2 ki limits maine khud verify nahi ki; aapke manual ko niyam maana.</div>
+    <div class="rule flag"><b>Quality (B91)</b>"Sabse ooncha quality" ab aise: 720p draft, jeeta take hi upscale. Credit bachenge, final wahi.</div>
+    <div class="rule flag"><b>Trailer ki lines</b>Reference mein 8 lines thi; hamare mein 15 (drama ke liye). Lambi lagi to Yudhishthir aur Arjun wali pehle hatengi.</div>
+    <div class="rule flag"><b>Baahubali</b>Sirf uski banawat li (dheema cold open → bhavya duniya → ghaav → montage → dip → title → hook). Uske shot, line ya title design nahi. Title hamara gaaya hua "महाभारत" hi.</div>
+   </div>
+  </div>
+</div></section>
+
+<section class="band" id="trailer" hidden><div class="wrap">
+  <h2>Trailer — Baahubali ki banawat, Mahabharata ki kahani</h2>
+  <p class="lead" id="trLead"></p>
+  <div class="scroll"><table class="stack"><thead><tr><th>Samay</th><th>Shot</th><th>Kya dikhta / suna jaata hai</th><th>Sec</th></tr></thead><tbody id="trBody"></tbody></table></div>
+</div></section>
+
+<section class="band" id="teaser" hidden><div class="wrap">
+  <h2>Teaser 4.0 — tez, logo ke saath</h2>
+  <p class="lead" id="teLead"></p>
+  <div class="scroll"><table class="stack"><thead><tr><th>Samay</th><th>Shot</th><th>Kya dikhta / suna jaata hai</th><th>Sec</th></tr></thead><tbody id="teBody"></tbody></table></div>
+</div></section>
+
+<section class="band" id="shots" hidden><div class="wrap">
+  <h2>Shot prompts</h2>
+  <p class="lead">Pehle Nano Banana 3 mein still (4K), phir usi frame ko start frame bana kar Omni 1.2 mein motion. Trailer ke naye shot neeche hain.</p>
+  <input class="find" id="find" type="search" placeholder="Shot dhoondo: HALL-17, Karna, hook…" aria-label="Find a shot">
+  <div id="shotList"></div>
+</div></section>
+
+<section class="band" id="chars" hidden><div class="wrap">
+  <h2>Characters — 3 plate har ek</h2>
+  <p class="lead">Jo pehle lock hai, uska locked portrait lagao: chehra wahi rahega, plate naye angle aur 4K denge. NAYA wale do pehli baar ban rahe hain.</p>
+  <div id="charList"></div>
+</div></section>
+
+<section class="band" id="places" hidden><div class="wrap">
+  <h2>Jagah aur props</h2>
+  <p class="lead">Har jagah ke 2 plate (master aur ulta angle), har prop ka 1. Jo pehle se locked hai use rakho; ye unke 4K naye version hain.</p>
+  <div id="placeList"></div>
+  <h2 style="margin-top:28px">Props</h2>
+  <div id="propList"></div>
+</div></section>
+</main>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const devq=s=>esc(s).replace(/(&quot;[^&]*?[\u0900-\u097F][^]*?&quot;)/g,'<span class="dev">$1</span>');
+const fmt=t=>{const m=Math.floor(t/60),s=(t%60).toFixed(1);return m+':'+(s<10?'0':'')+s};
+let D=null;
+const prompt=(label,text,w,id)=>`<div class="p"><div class="ph"><strong>${esc(label)}</strong><span>${w} shabd · <span class="ok">audit ok</span></span></div><pre class="pt" id="${id}">${devq(text)}</pre><div style="margin-top:6px"><button class="copy" type="button" data-c="${id}">Copy</button></div></div>`;
+let n=0;
+function shotCard(s){
+  const a=`st${n++}`,b=`mo${n++}`;
+  return `<article class="card" id="s-${esc(s.id)}" data-q="${esc((s.id+' '+s.kahani).toLowerCase())}">
+   <h3>${esc(s.id)}</h3>
+   <div class="meta"><span>Clip <b>${s.clip} s</b></span><span>Granth <b>${esc(s.ce)}</b></span></div>
+   <div class="kah">${devq(s.kahani)}</div>
+   <div class="refs"><b>Saath lagao:</b> ${s.refs.map(esc).join(' · ')}</div>
+   ${prompt('Still · Nano Banana 3 (4K)',s.still,s.sw,a)}
+   ${prompt('Motion · Omni 1.2 (start frame = upar wala still)',s.motion,s.mw,b)}
+  </article>`;
+}
+function rows(list,acts){
+  let last='',h='';
+  for(const r of list){
+    if(acts&&r.act!==last){last=r.act;h+=`<tr class="act"><td colspan="4">${esc(r.act)}</td></tr>`}
+    const src=r.shot?`<a href="#s-${esc(r.shot)}" data-go="${esc(r.shot)}">${esc(r.src.replace('TT-',''))}</a>`:esc(r.src);
+    h+=`<tr><td class="t" data-l="Samay">${esc(r.t)}</td><td data-l="Shot">${src}</td><td data-l="Kya">${devq(r.note||(r.shot?D.shots[r.shot].kahani:''))}</td><td class="t" data-l="Sec">${r.dur}</td></tr>`;
+  }
+  return h;
+}
+function drawTL(which){
+  const list=which==='tr'?D.trailer:D.teaser, tot=list.filter(r=>r.src!=='DISC').reduce((a,r)=>a+r.dur,0);
+  const el=document.getElementById('tl');let x=0,h='',acts=[],last=null;
+  for(const r of list){ if(r.src==='DISC')continue;
+    const L=x/tot*100,W=r.dur/tot*100, spoken=/[\u0900-\u097F]/.test(r.note||'')&&/"/.test(r.note||'');
+    const col=r.src.startsWith('TT-HALL')?'#5b1d0e':r.src.startsWith('TT-FLD')?'#7a4a12':r.src.startsWith('TT-WAR')?'#3d1a0c':r.src.startsWith('TR-HOOK')?'#173a7a':'#2a1a12';
+    const tgt=r.shot?`#s-${r.shot}`:'#'+(which==='tr'?'trailer':'teaser');
+    h+=`<a href="${esc(tgt)}" ${r.shot?`data-go="${esc(r.shot)}"`:''} style="left:${L}%;width:${W}%;background:${col}" title="${esc(fmt(x)+' '+r.src+' · '+(r.note||''))}">${spoken?'<i></i>':''}</a>`;
+    const act=which==='tr'?r.act:(r.src.startsWith('TT-HALL')||r.src==='BLACK'&&x<10?'Sabha':r.src.startsWith('TT-FLD')?'Kurukshetra':r.src.startsWith('TT-WAR')?'Yuddh':x<5?'Logo':'Title · hook');
+    if(act!==last){acts.push([L,act]);last=act}
+    x+=r.dur;
+  }
+  acts.forEach(([L,a],i)=>{const nx=i+1<acts.length?acts[i+1][0]:100;h+=`<div class="act" style="left:${L}%;width:${nx-L}%">${esc(a.split(' (')[0])}</div>`});
+  el.innerHTML=h;
+  document.getElementById('tlTr').setAttribute('aria-pressed',which==='tr');document.getElementById('tlTe').setAttribute('aria-pressed',which!=='tr');
+}
+function tab(t){
+  document.querySelectorAll('nav [role=tab]').forEach(b=>b.setAttribute('aria-selected',b.dataset.t===t));
+  ['rules','trailer','teaser','shots','chars','places'].forEach(id=>document.getElementById(id).hidden=id!==t);
+}
+function go(id){
+  tab('shots');const c=document.getElementById('s-'+id);if(!c)return;
+  document.querySelectorAll('.card.hl').forEach(e=>e.classList.remove('hl'));c.classList.add('hl');c.scrollIntoView({behavior:'smooth',block:'start'});
+}
+function start(d){
+  D=d;
+  document.getElementById('figs').innerHTML=[[fmt(d.trailer_len),'trailer (disclaimer ke bina)'],[fmt(d.teaser_len),'teaser'],[Object.keys(d.shots).length,'shot prompts'],[d.chars.length,'characters'],[d.problems.length,'audit dikkat']].map(([b,s])=>`<div class="fig1"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
+  document.getElementById('trLead').textContent=`${fmt(d.trailer_len)} + 5 s disclaimer. Dheema cold open (andha raja, deep, paase) → swayamvar aur Indraprastha ki bhavyata → dyut sabha ka ghaav → vanvaas aur Duryodhan ka inkaar → Kurukshetra aur Kaal roop → 1 s se kam ke kat wala montage, upar Sanjay ki aawaaz → awaaz girti hai, raja tootta hai → "महाभारत" → hook: Kunti aur Karna.`;
+  document.getElementById('teLead').textContent=`${fmt(d.teaser_len)} logo aur disclaimer ke saath. Plan 4.0 ki wahi tez cut; aage studio logo aur "KathaDeep Films presents" jude; title ke baad hook = andhe raja ki aankh.`;
+  document.getElementById('trBody').innerHTML=rows(d.trailer,true);
+  document.getElementById('teBody').innerHTML=rows(d.teaser,false);
+  const order=[...new Set([...d.teaser,...d.trailer].map(r=>r.shot).filter(Boolean))];
+  document.getElementById('shotList').innerHTML=order.map(id=>shotCard(d.shots[id])).join('')+shotCard(d.shots['TT-GFX-01']);
+  document.getElementById('charList').innerHTML=d.chars.map(c=>`<article class="card"><h3>${esc(c.name)} <span style="color:var(--mute);font-size:14px">${esc(c.id)}</span></h3><div class="refs"><b>Saath lagao:</b> ${esc(c.attach)}</div>${c.plates.map(p=>prompt(p.label,p.text,p.w,'c'+(n++))).join('')}</article>`).join('');
+  document.getElementById('placeList').innerHTML=d.places.map(c=>`<article class="card"><h3>${esc(c.name)} <span style="color:var(--mute);font-size:14px">${esc(c.id)}</span></h3>${c.plates.map(p=>prompt(p.label,p.text,p.w,'l'+(n++))).join('')}</article>`).join('');
+  document.getElementById('propList').innerHTML=d.props.map(p=>`<article class="card"><h3>${esc(p.name)} <span style="color:var(--mute);font-size:14px">${esc(p.id)}</span></h3>${prompt('Plate',p.text,p.w,'o'+(n++))}</article>`).join('');
+  drawTL('tr');
+  const h=location.hash.slice(1); if(['rules','trailer','teaser','shots','chars','places'].includes(h))tab(h);
+}
+document.addEventListener('click',e=>{
+  const g=e.target.closest('[data-go]'); if(g){e.preventDefault();go(g.dataset.go);return}
+  const t=e.target.closest('nav [role=tab]'); if(t){tab(t.dataset.t);return}
+  const c=e.target.closest('.copy'); if(c){const txt=document.getElementById(c.dataset.c).textContent;
+    const done=()=>{c.textContent='Copied';c.classList.add('done');setTimeout(()=>{c.textContent='Copy';c.classList.remove('done')},1600)};
+    try{navigator.clipboard.writeText(txt).then(done,()=>{sel(c.dataset.c);c.textContent='Select ho gaya — Ctrl+C'})}catch(_){sel(c.dataset.c)}}
+});
+function sel(id){const r=document.createRange();r.selectNodeContents(document.getElementById(id));const s=getSelection();s.removeAllRanges();s.addRange(r)}
+document.getElementById('tlTr').onclick=()=>drawTL('tr');
+document.getElementById('tlTe').onclick=()=>drawTL('te');
+document.getElementById('find').addEventListener('input',e=>{const q=e.target.value.toLowerCase().trim();document.querySelectorAll('#shotList .card').forEach(c=>c.hidden=q&&!c.dataset.q.includes(q))});
+const inline=/*DATA*/null;
+if(inline)start(inline);else fetch('book.json').then(r=>r.json()).then(start).catch(()=>{document.getElementById('figs').textContent='Data load nahi hua — page dobara kholo.'});
+}
+</script>

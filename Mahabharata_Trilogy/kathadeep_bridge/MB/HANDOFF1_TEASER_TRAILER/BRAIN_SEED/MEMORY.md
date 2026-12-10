@@ -73,3 +73,7 @@ The owner's wish (7 Dec): keep the main points in a file, so nothing is lost whe
 
 ## Real, not mythology (B93, owner 9 Dec) — LOCKED
 - Show it as events that truly happened: CE facts only, real people, real place, real physics; never a mythology look. Rules: CANON_POLICY §9.
+
+## Realism manual (B94, owner 10 Dec) — LOCKED, top prompting law
+- Still: English, 100-220 words, 4-8 refs named in plain words. Motion: English, motion only, 60-150 words; spoken lines in Devanagari inside quotes. Positive words only. Audit with `_gen/build_book_b94.py`.
+- Trailer v3 follows the reference's structure; opening: the owner's studio logo, then "KathaDeep Films presents"; hook after the title: Kunti and Karna.

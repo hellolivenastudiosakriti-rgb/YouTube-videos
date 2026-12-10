@@ -327,3 +327,9 @@
 - LOCK: film itihaas ki tarah dikhegi, mythology ki tarah nahi: sirf CE ki ghatnayein aur lines, asli log, asli jagah, asli physics; vishwaroop aur astra bhi aise jaise camera ke saamne sach mein hue.
 - Baad ki kahaniyan (lok-katha, serial ki lines) film mein nahi; back-story series mein "parampara" likh kar.
 - Darshak ko utna hi kaha jaayega jitna granth kehta hai ("महाभारत में लिखा है"); DISC card waisa hi rahega. Niyam: CANON_POLICY §9.
+
+## 10 Dec 2026 · B94: realism manual lock, naya trailer — upar ke faisle nahi badle
+- LOCK: aapka manual sabse upar ka prompt niyam. Visuals English mein, bola gaya dialogue Devanagari mein (B92 ka "sab Devanagari" isse badla); sirf positive shabd; tag ki jagah saade shabd; still 100-220 shabd, motion 60-150.
+- Draupadi ka ek saada vastra, aapka cosmic chitra (bada hota hua) aur Arjun ka vanar-dhwaj waise hi rahe.
+- Naya trailer (2:08) Baahubali ki banawat par: studio logo, "KathaDeep Films presents", dheema shuru, bhavya duniya, sabha, vanvaas, Kurukshetra, tez montage, title, phir hook: Kunti aur Karna.
+- Teaser 4.0 ke aage logo aur presents card.
