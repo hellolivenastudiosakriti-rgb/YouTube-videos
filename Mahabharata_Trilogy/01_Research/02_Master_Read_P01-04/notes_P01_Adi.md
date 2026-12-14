@@ -1596,3 +1596,246 @@ Parikṣit's death is all CE and very cinematic:
 
 ### Checked
 - 1.150.14 in the master L1 reads "bhīṣmasya vikrāntaṃ … jatugṛhe". The independent BORI e-text reads **"bhīmasya"**, which the context needs. This is one of the 33 P01 letter typos already listed by the integrity pass. Read it as Bhīma.
+
+---
+
+## Block 17 — CE 1.153–1.191 (Draupadī's birth, Citraratha, the svayaṃvara, the five weddings)
+
+### Read
+- L1 lines 19294–22488: adhyāyas 1.153–1.191, all strata.
+- L2 lines 14855–17461: Ganguli CLXVII–CCI.
+  - The Ganguli file has **no "SECTION CLXXVII" header in sequence**. Its "Section CLXXVII" heading sits before CLXXVI.
+  - Lines 15595–15651 are **spliced out of order**: the end of the Tapatī story is pasted into the start of the Viśvāmitra story, and the source's own "(???--JBH)" marker is at line 15651.
+  - This is a defect in the public-domain Ganguli e-text, not in the CE.
+
+### What the CE says
+- **1.153–1.155 Draupadī's birth (told by a guest brāhmaṇa at Ekacakrā).**
+  - Droṇa is born from Bharadvāja's seed at the sight of Ghṛtācī; Drupada is son of Pṛṣata and Droṇa's playmate (1.154.1–8).
+  - Paraśurāma: "only my body and weapons are left" — Droṇa takes the weapons (1.154.10–12).
+  - **Drupada's insult: "A non-śrotriya is no friend of a śrotriya, a non-chariot-fighter none of a chariot-fighter, a non-king none of a king. What 'old friendship'?" (1.154.15).** The capture is retold (1.154.17–24). **"The humiliation never left Drupada's heart; he wasted away" (1.154.25).**
+  - **Drupada roams the āśramas "seeing no way to beat Droṇa by kṣatriya strength" (1.155.1–4).** At Kalmāṣī on the Gaṅgā / Yamunā he finds the Kāśyapa brothers Yāja and Upayāja (1.155.5–7).
+  - **Upayāja refuses for a whole year, then points to his elder brother: "Yāja picks up fallen fruit without checking the ground and eats leftovers — he will do it for gain" (1.155.10–19).**
+  - **Drupada to Yāja: 80,000 cows; "Droṇa has brahma-power joined with kṣatra-power — like a second Jāmadagnya — but your brahma-power is greater" (1.155.21–28).** Yāja agrees and takes Upayāja as helper (1.155.29–32).
+  - **At the end of the oblation Yāja calls the queen: "a pair has come to you." She: "My mouth is still anointed and I am wearing scents — I am held back by the wish for a son; wait, Yāja." Yāja: "The oblation is cooked by Yāja and consecrated by Upayāja — how can it fail? Come or stay" (1.155.34–36).** (Earlier working notes paraphrased this as "my mouth is unwashed"; the CE says *avaliptam* = "anointed".)
+  - **The son rises from the fire, crowned and armoured, with sword, bow and arrows, roaring, and mounts a chariot. A bodiless voice: "This prince is born for Droṇa's death; he will remove the Pāñcālas' fear and the king's grief" (1.155.37–40).**
+  - **Then from the altar rises Kumārī Pāñcālī: dark, lotus-eyed, blue curling hair, copper nails, fragrant like a blue lotus "for a krośa" (1.155.41–43). Voice: "Best of all women, Kṛṣṇā will lead the kṣatra to destruction; in time she will do the gods' work; because of her a great fear will arise for the kṣatriyas" (1.155.44–45).**
+  - The Pāñcālas roar; **"the earth could not bear them" (1.155.46)**. **The queen to Yāja: "let them know no mother but me" — "So be it" (1.155.47).** The names: Dhṛṣṭadyumna (from boldness and his innate armour) and Kṛṣṇā (from her darkness) (1.155.48–50).
+  - **Droṇa takes Dhṛṣṭadyumna into his house and teaches him all weapons, "thinking fate cannot be avoided, and to protect his own fame" (1.155.51–52).**
+- **1.156–1.157 To Pañcāla.**
+  - The Pāṇḍavas feel "as if pierced by a stake" (1.156.1). **Kuntī: "we've seen everything here, and alms are getting scarce; let's go to Pañcāla" (1.156.3–9).** Yudhiṣṭhira defers to his brothers (1.156.10–11).
+  - **Vyāsa visits and tells of a ṛṣi's daughter who asked Śaṅkara five times for "a husband with every virtue": "you will have five Bhārata husbands in another body." "Kṛṣṇā, Pṛṣata's daughter, is designated as your wife — go" (1.157.6–14).** App. 96 is not CE.
+- **1.158–1.174 Citraratha and the purohita.**
+  - The Pāṇḍavas walk north day and night; **Arjuna goes ahead with a torch (1.158.2)**. On the Gaṅgā at Somāśrayāyaṇa, the Gandharva Aṅgāraparṇa is bathing with his wives.
+  - Aṅgāraparṇa: "twilight belongs to yakṣas, gandharvas and rākṣasas — stay away." Arjuna: "the Gaṅgā has no closing time." The seven streams; Alakanandā; Vaitaraṇī (1.158.1–20).
+  - Arjuna parries his arrows with **the torch and a shield** (1.158.23). He names his Āgneya astra's lineage: Bṛhaspati → Bharadvāja → Agniveśya → Droṇa → him (1.158.26–27). He burns the chariot and **drags the Gandharva by his garlanded hair** (1.158.28–30).
+  - **The wife Kumbhīnasī appeals to Yudhiṣṭhira. Yudhiṣṭhira: "who would kill a beaten foe, stripped of fame, protected by a woman?" Arjuna spares him (1.158.31–34).**
+  - **"Citraratha" becomes "Dagdharatha" ("burnt chariot") (1.158.36–37).** He gives Arjuna the **cākṣuṣī vidyā** (seeing anything at will; normally six months on one foot) and **100 gandharva horses each**, in exchange for the Āgneya (1.158.38–55). The "fragments of the thunderbolt" homily is CE.
+  - **"Why I attacked you: you had no wife, no āśrama, no brāhmaṇa walking in front. A brahmacārin beat me; a married kṣatriya would not survive" (1.159.6–14).** Get a purohita (1.159.15–21).
+  - **Tapatī–Saṃvaraṇa (1.160–1.163):** why Arjuna is "Tāpatya". The king faints for love on the mountain; **Tapatī: "I am not my own mistress — ask my father"**; twelve days of worshipping the Sun; Vasiṣṭha flies to the Sun as matchmaker; 12 years of pleasure in the forest → **a 12-year drought until Vasiṣṭha brings the king home**; their son Kuru.
+  - **Vasiṣṭha and Viśvāmitra (1.164–1.165):** Nandinī, the cow of plenty. Viśvāmitra offers 10,000 cows or his kingdom, then takes her by force. **Vasiṣṭha: "A kṣatriya's strength is force, a brāhmaṇa's is forbearance — stay if you can."** Nandinī produces Pahlavas, Śakas, Yavanas, Śabaras, Puṇḍras, Kirātas, Siṃhalas, Khasas, Cīnas, Hūṇas and Keralas, who rout but do not kill. **Viśvāmitra: "Fie on kṣatriya strength! Brahma-power is power" (1.165.28).**
+  - **Kalmāṣapāda (1.166–1.168):**
+    - He whips Śakti, Vasiṣṭha's eldest son, over the right of way and is cursed to be a man-eater. Viśvāmitra sends the rākṣasa Kiṃkara into him.
+    - The cook serves human flesh to a brāhmaṇa, who curses him again.
+    - **He eats Śakti and then Vasiṣṭha's other sons.**
+    - **Vasiṣṭha tries to die:** from Meru, by fire, into the sea with a stone, bound with cords into the river that then frees him (Vipāśā, "cord-loosener"), and into the river that flees in a hundred streams (Śatadru).
+    - **He hears the Veda recited from the womb of Śakti's widow Adṛśyantī and turns back from death.** He frees the king with "huṃ" and consecrated water.
+    - **The king asks for a son; Vasiṣṭha begets one on the queen Madayantī; the queen splits her womb with a stone after 12 years → Aśmaka.**
+    - The cause (1.173): a brāhmaṇī whose husband he ate in her season cursed him to die if he approached his wife.
+  - **Parāśara and Aurva (1.169–1.172):**
+    - The child Parāśara calls Vasiṣṭha "father"; told the truth, he resolves to destroy the worlds.
+    - **Vasiṣṭha tells of Aurva.** Kṣatriyas slaughter the wealthy Bhṛgus, even embryos. A woman hides her embryo in her thigh. It bursts out and blinds them; they beg mercy. **Aurva ("thigh-born") then wants to burn the worlds. The Pitṛs: "we chose to die; we let the wealth be found." Aurva: "one who can punish wrong and does not is stained by it." He puts his wrath-fire into the ocean as the horse-headed Vaḍavāmukha.**
+    - Parāśara holds a rākṣasa-satra instead. **Pulastya: "Śakti caused his own death by his curse; Viśvāmitra was only an instrument."** Parāśara releases the fire north of the Himālaya.
+    - App. 97 (the Viśvāmitra–Vasiṣṭha astra duel) is not CE.
+  - **1.174:** Citraratha names **Dhaumya, Devala's younger brother, at Utkocaka tīrtha**. Arjuna gives the Āgneya, and the horses are left with the Gandharva "until needed". Dhaumya becomes their purohita; "they felt the kingdom already regained and the princess already won".
+- **1.175–1.176 The svayaṃvara is set.**
+  - Brāhmaṇas on the road: "a great svayaṃvara with gifts; maybe Kṛṣṇā will choose one of you; your big brother might win a wrestling prize" (1.175).
+  - They meet Vyāsa again (1.176.2–3). **They lodge in a potter's house and live by begging, unrecognised (1.176.6).**
+  - **Drupada secretly wants Kirīṭin. He has a hard bow made "that no one could string", and an aerial yantra with a target (1.176.8–10). The rule: "Whoever strings this bow and with these arrows pierces the target *through the yantra* wins my daughter" (1.176.11).**
+  - Duryodhana and the Kurus come with Karṇa (1.176.13). The arena is northeast of the city, with white seven-storeyed mansions (1.176.14–28). **The festival lasts many days; on the 16th day** Draupadī enters, bathed, with a golden dish and a garland (1.176.29). The purohita offers the oblation; the music stops (1.176.30–32).
+  - **Dhṛṣṭadyumna: "Here is the bow, there the target, these the arrows: pierce the target through the opening of the yantra with five sharp arrows. Whoever, being of good lineage, form and strength (*kulena rūpeṇa balena yuktaḥ*), does this great deed, my sister Kṛṣṇā will be his wife" (1.176.34–35).**
+  - **There is no fish and no reflection in water anywhere in the CE.** App. 98 (Draupadī's toilette) is not CE.
+- **1.177 The suitor list (CE).**
+  - Duryodhana and many brothers, **"with Karṇa" (1.177.1–4)**; Śakuni and the Gāndhāras; Aśvatthāman; Bhoja.
+  - Virāṭa **with his sons Śaṅkha and Uttara** (1.177.8); Suśarman; Senābindu; Cekitāna; Jarāsaṃdha's son Sahadeva; Paundraka Vāsudeva; Bhagadatta; Kaliṅga; Śalya with his son Rukmāṅgada and Rukmaratha; Somadatta with Bhūri, Bhūriśravas and Śala; Sudakṣiṇa Kāmboja.
+  - **The Vṛṣṇis: Saṃkarṣaṇa, Vāsudeva, Pradyumna, Sāmba, Cārudeṣṇa, Gada, Akrūra, Sātyaki, Uddhava, Kṛtavarman** and others (1.177.16–18); Jayadratha (1.177.19).
+  - **Śiśupāla and Jarāsaṃdha himself appear only in star passages** (Ganguli prints them).
+- **1.178 The kings fail.**
+  - The suitors rise "like rutting elephants"; gods and gandharvas gather overhead (1.178.1–7).
+  - **Kṛṣṇa sees the five "like fires covered in ash" and points them out to Rāma one by one; Rāma looks back at him pleased (1.178.8–10).**
+  - Named suitors step up in turn — Karṇa, Duryodhana, Śālva, Śalya, Aśvatthāman, Krātha, Sunītha, Vakra, Kaliṅga, Vaṅga, Pāṇḍya, Pauṇḍra, Videha, the Yavana — but **"they could not even string it"**. **They are flung to the ground, bracelets and earrings broken, and the circle of kings turns sorrowful (1.178.15–17).**
+  - **Karṇa is listed among the kings who step forward, but the CE gives him no separate attempt and no words from Draupadī.**
+    - **His stringing of the bow and aiming, the Pāṇḍavas thinking the target already down, and Draupadī's "nāhaṃ varayāmi sūtam" ("I do not choose a sūta") are *1827, a STAR passage, NOT CE.** Checked against the independent BORI e-text: 1.178.17 is followed directly by 1.178.18 (Arjuna rises).
+    - Draupadī laughing at the failed kings (*1826) is star. Śiśupāla, Jarāsaṃdha and Śalya falling to their knees (*1828–*1834) are star.
+  - "Then Jiṣṇu, Kuntī's son, wished to string the bow" (1.178.18).
+- **1.179 Arjuna.**
+  - **He rises from among the brāhmaṇas. They argue: "a frail brāhmaṇa boy will make us a laughing-stock" / "he has elephant shoulders and lion's gait; nothing is impossible for brāhmaṇas — Rāma Jāmadagnya, Agastya drinking the sea" (1.179.1–13).**
+  - **He walks round the bow, bows his head, and strings it "in the blink of an eye". He takes five arrows and pierces the target, which falls to the ground through the hole (1.179.15–16).** Flowers from the sky; brāhmaṇas wave their cloths; the bards sing (1.179.17–19). **Drupada resolves to back him with his army (1.179.20).**
+    - "Bowing to Īśāna and thinking of Kṛṣṇa" (*1846), the list of failed kings including "Rādheya" (*1847), and Dhṛṣṭadyumna's "any varṇa may try" (*1845) are star.
+  - **Yudhiṣṭhira leaves early for the lodging with the twins (1.179.21).**
+  - **Kṛṣṇā sees the target pierced and Pārtha "like Śakra", takes the white wedding garland and goes to him, "smiling" (utsmayantī) (1.179.22).** He leaves the arena with her following (1.179.23).
+- **1.180–1.181 The kings attack.**
+  - "Drupada planted the tree and cuts it down when it fruits… **svayaṃvara is for kṣatriyas; brāhmaṇas have no claim.** If she won't choose one of us, throw her in the fire. Spare the brāhmaṇa, but make an example" (1.180.1–9).
+  - **Drupada, afraid, seeks the brāhmaṇas' protection (1.180.11).** **Bhīma uproots a tree and strips it (1.180.14–15).**
+  - **Kṛṣṇa to Balarāma: "that is Arjuna, if I am Vāsudeva; that is Vṛkodara; the lotus-eyed one who left is Yudhiṣṭhira; the two like Kārttikeya are the Aśvins' sons; I heard they escaped the lac house" (1.180.17–22).**
+  - **Arjuna vs Karṇa: they shoot each other invisible.** **Karṇa: "Are you Dhanurveda in person, or Rāma, or Indra, or Viṣṇu? Only Indra or Kirīṭin could face me angry." Arjuna: "I am a brāhmaṇa, foremost of fighters, trained by my guru in the Brāhma and Paurandara astras — wait a moment." Karṇa withdraws, "thinking brahma-power invincible" (1.181.7–21).**
+  - **Bhīma wrestles Śalya and throws him "without hurting him much" (1.181.24–25).** The kings: "who but Rāma, Droṇa or Kirīṭin could face Karṇa?… brāhmaṇas must be protected; first find out who they are" (1.181.26–31).
+  - **Kṛṣṇa calms them: "she has been won by dharma" (1.181.32).** **Kuntī at the potter's house fears the Dhārtarāṣṭras or rākṣasas have killed her sons and doubts Vyāsa (1.181.36–40).** App. 99 is not CE.
+- **1.182–1.183 "Share it all."**
+  - They announce "bhikṣā!" **Kuntī, inside and not looking: "Enjoy it all together" (bhuṅkteti sametya sarve) (1.182.2).** **Then she sees Kṛṣṇā: "What have I said!"** Fearing adharma, she takes Draupadī's hand and asks Yudhiṣṭhira how her word can stay true without sin for Pāñcālī (1.182.3–6).
+  - **Yudhiṣṭhira: "Arjuna won her — you marry her." Arjuna: "Don't make me a sharer in adharma. The eldest first, then Bhīma, me, Nakula, Sahadeva — command us" (1.182.7–10).**
+  - **All five look at Draupadī and she at them; desire overpowers them all. Yudhiṣṭhira sees it, remembers Vyāsa's words and, "fearing division among the brothers", says: "Draupadī will be the wife of us all" (1.182.11–15).** *1891 (why Kṛṣṇa didn't try the bow) is star.
+  - **Kṛṣṇa and Rāma come to the potter's house. Kṛṣṇa touches Yudhiṣṭhira's feet: "I am Kṛṣṇa"; they touch Kuntī's feet. "How did you find us?" — "Fire, even hidden, is known… go back before the kings recognise you" (1.183.1–10).**
+- **1.184–1.187 Drupada finds out.**
+  - Dhṛṣṭadyumna follows Bhīma and Arjuna and hides in the house (1.184.1).
+  - **Kuntī tells Draupadī to divide the alms: an offering to the gods and brāhmaṇas, half the rest to Bhīma, the remaining half into six (1.184.4–6).**
+  - **Sahadeva spreads kuśa grass; the five lie with heads to the south, Kuntī along their heads, Draupadī along their feet "as their foot-pillow", without resentment (1.184.9–10).** They talk of divine chariots, elephants and weapons, while Dhṛṣṭadyumna listens (1.184.11–12).
+  - **Drupada: "Has a śūdra or a tax-paying vaiśya put his foot on my head? Was my garland thrown on a cremation ground? I would be glad only if it were Pārtha" (1.184.15–20).**
+  - Dhṛṣṭadyumna reports: "**Kṛṣṇā followed him holding his deerskin**… their talk was of war — they are kṣatriyas, surely the Pāṇḍavas" (1.185.1–13).
+  - **Drupada's purohita is sent. Yudhiṣṭhira: "Drupada fixed a price (śulka) and set no condition of varṇa, livelihood, family or gotra; the bow and the target answered every question. No weakling could string it, and no one low-born untrained in arms could hit the target" (1.185.21–28).**
+  - The feast; Drupada lays out every class of goods (fruit, kine, seeds, farming tools, arts, **weapons**). **The five ignore the rest and examine the weapons (1.186.1–14).**
+  - **Yudhiṣṭhira: "We are kṣatriyas, Pāṇḍu's sons. Your daughter has gone like a lotus from one lake to another" (1.187.9–10).** Drupada hears of the lac house, blames Dhṛtarāṣṭra and **vows to restore Yudhiṣṭhira to his father's throne (1.187.11–14)**.
+  - **Drupada: "Let Arjuna marry her today." Yudhiṣṭhira: "I too must marry. She will be wife of us all — mother said so; our rule is to share a jewel." Drupada: "one man, many wives — yes; one woman, many husbands — never heard, against loka and Veda." Yudhiṣṭhira: "Dharma is subtle; we follow the old ones' path; my tongue has never lied" (1.187.17–30).** Vyāsa arrives (1.187.31).
+- **1.188–1.191 Vyāsa's ruling and the weddings.**
+  - **Drupada: sinful. Dhṛṣṭadyumna: "how can the elder approach his younger brother's wife?" (1.188.10). Yudhiṣṭhira: Jaṭilā Gautamī married seven ṛṣis; the mother is the highest guru, and she said "share it like alms" (1.188.13–16).** (Vārkṣī and the ten Pracetases are star.) **Kuntī: "I fear my word turning false" (1.188.17).**
+  - **Vyāsa: "This is ancient dharma — but I'll tell only Drupada," and takes him by the hand into a private room (1.188.20–22).** App. 100 is not CE.
+  - **The Pañcendra story (1.189):**
+    - Yama is busy at the gods' sacrifice in Naimiṣa, so no one dies.
+    - A golden lotus floats down the Gaṅgā. Indra follows it to a weeping woman whose tears become golden lotuses.
+    - **A youth (Śiva) is playing dice with a young woman on a Himālaya peak. Indra boasts, is paralysed by a glance, and is told to open a cave holding four former Indras.** All five will be born as men and regain Indra's world by deeds.
+    - The fifth is created from Indra's own portion. **The weeping woman is Śrī, appointed their common wife.**
+    - **Nārāyaṇa plucks a white hair and a black hair → Balarāma and Kṛṣṇa (1.189.31).** Arjuna is Śakra's portion (1.189.32).
+    - **Vyāsa gives Drupada divine sight; he sees the five as gold-crowned former Indras "palm-tree tall" (1.189.35–39).**
+    - The five-times-asked boon is told again (1.189.41–46). **"Draupadī is Svarga-Śrī, born for the Pāṇḍavas" (1.189.48).** App. 101 / 102 are not CE.
+  - **Drupada: "Nothing in this world is our own doing… where Śaṅkara has ordained it, right or wrong, no sin attaches to me" (1.190.1–4).**
+  - **Vyāsa: "today the moon is in Puṣya — Yudhiṣṭhira first" (1.190.5).** Dhaumya officiates; one brother each day in succession (1.190.10–13). **"Wonderful: the slender-waisted one became a virgin again after each day" (1.190.14),** as Vaiśaṃpāyana says the divine ṛṣi told him.
+  - **Dowry:** 100 chariots with golden standards, 100 elephants, 100 young maids, and wealth for each (1.190.15–17).
+  - **Kuntī's blessing:** "be to your husbands as Śacī to Indra, Svāhā to Agni, Rohiṇī to Soma, Damayantī to Nala, Bhadrā to Vaiśravaṇa, Arundhatī to Vasiṣṭha, Lakṣmī to Nārāyaṇa… be crowned in Kurujāṅgala with Yudhiṣṭhira… may I see you a mother" (1.191.4–12).
+  - **Kṛṣṇa sends gifts:** gems, cloth, thousands of maids, Madra elephants, horses, chariots, and heaps of gold coin (1.191.13–19).
+
+### Ganguli vs CE
+- CLXVIII: "king of Chhatravati" is a variant reading. Otherwise this is CE 1.154.
+- CLXIX: Ganguli's "mouth filled with saffron… body beareth sweet scents" is correct for CE *avaliptaṃ me mukham… gandhān bibharmi*. **But "along with her many a danger will overtake the Kauravas" is wrong. CE 1.155.45 says *kṣatriyāṇām* ("for the kṣatriyas"), not the Kauravas.**
+- CLXXV–CLXXVII: the sections are disordered in the e-text (see "Read" above).
+- **CLXXXVIII prints star names in the suitor list** (Śiśupāla, Jarāsaṃdha). **Ganguli's list is bigger than CE's.**
+- **CLXXXIX prints *1827 as main text:** Karṇa strings the bow, the Pāṇḍavas think the target already down, and **Draupadī says "I will not select a Suta for my lord"**; Karṇa laughs in vexation, glances at the Sun and throws the bow aside. It also prints ***1828–*1834** (Śiśupāla, Jarāsaṃdha and Śalya fall to their knees; Jarāsaṃdha goes home). **None of this is CE.**
+- CLXL: "bending his head unto … the lord Isana — and remembering Krishna also" is *1846. "That bow which Rukma, Sunitha, Vakra, Radha's son, Duryodhana, Salya… could not… string" is *1847. The CE has neither.
+- CLXLVIII: **Ganguli adds Vārkṣī and the ten Pracetases** to Yudhiṣṭhira's precedents. That is star; the CE cites only Jaṭilā Gautamī.
+- CLXLIX: the stature "five cubits" renders CE *tālamātra* ("palm-tree high").
+- CC: "regained her virginity every day after a previous marriage" matches CE 1.190.14.
+
+### For the film (CE-only)
+- **The svayaṃvara must be rebuilt:**
+  - **No fish, no water-reflection.** A hard bow plus **an aerial yantra with a target to be hit *through its opening* with five arrows**.
+  - **No Karṇa stringing the bow, and no "I will not marry a sūta".** In the CE Karṇa is among the kings who fail to string it, and his real moment is the duel *after* the choice. There Karṇa, beaten by an unknown "brāhmaṇa", asks "are you Indra… only Indra or Kirīṭin could face me" and withdraws out of respect for brahma-power.
+  - This changes Karṇa's grievance against Draupadī: in the CE it does not start here.
+- **Keep (CE):**
+  - Drupada's three-part insult (śrotriya / rathin / king) and his slow wasting.
+  - **Upayāja's year of refusal; Yāja's "fallen fruit" impurity.**
+  - **The queen not ready and Yāja's "come or stay"; the twins from fire and altar; the two prophecies.**
+  - **"Let them know no mother but me."**
+  - **Droṇa knowingly training his destined killer.**
+  - Kuntī choosing Pañcāla because alms are scarcer.
+  - **Arjuna's torch and shield vs Citraratha;** Kumbhīnasī; "Burnt-Chariot"; the purohita lesson.
+  - The cluster of origin tales (Tapatī, Vasiṣṭha–Viśvāmitra, Kalmāṣapāda, Aurva) is long. It can be cut to a line or two in the film, but it is CE.
+  - **Dhṛṣṭadyumna's announcement, "kulena rūpeṇa balena yuktaḥ".**
+  - **Kṛṣṇa recognising the five "fires under ash";** the brāhmaṇas' argument; the instant stringing; **Yudhiṣṭhira leaving early**; **Draupadī "smiling" with the white garland.**
+  - The kings' "svayaṃvara is for kṣatriyas" and "throw her in the fire"; Bhīma's tree; **Kṛṣṇa naming each brother to Balarāma**; Bhīma sparing Śalya; Kṛṣṇa's "won by dharma".
+  - **Kuntī alone in the potter's house, afraid.**
+  - **"Enjoy it all together" — "What have I said!"** Arjuna refusing to marry before his elders. **All five looking at her and she at them; Yudhiṣṭhira's decision "for fear of division".**
+  - **Kṛṣṇa's first meeting: touching Yudhiṣṭhira's feet, "I am Kṛṣṇa".**
+  - **Draupadī sleeping across their feet, Kuntī at their heads; Dhṛṣṭadyumna hiding and listening; Drupada's "garland on a cremation ground" fear; the weapons test.**
+  - **"A lotus from one lake to another."**
+  - **Drupada vs Yudhiṣṭhira on polyandry; Vyāsa taking Drupada aside; divine sight of the five Indras; Drupada's "right or wrong, no sin attaches to me".**
+  - **One wedding a day; virgin again each day; Kuntī's blessing; Kṛṣṇa's gifts.**
+
+---
+
+## Block 18 — CE 1.192–1.204 (Hastināpura's reaction, the return, Indraprastha, Nārada's rule)
+
+### Read
+- L1 lines 22489–23958: adhyāyas 1.192–1.204, all strata.
+- L2 lines 17462–18358: Ganguli CCII–CCXIV.
+
+### What the CE says
+- **1.192 The news.**
+  - Spies report that the winner was Arjuna and the tree-wielder Bhīma. **The kings say "fie on Bhīṣma and Dhṛtarāṣṭra" (1.192.7)** and go home.
+  - **App. 103 (a battle at Kāmpilya after the svayaṃvara, in which Arjuna kills sons of Karṇa and Jayadratha) is NOT CE.**
+  - Duryodhana, depressed, goes home with Aśvatthāman, Śakuni, Karṇa and Kṛpa. **Duḥśāsana: "if Arjuna hadn't disguised himself as a brāhmaṇa… fate is supreme, effort is useless; the Pāṇḍavas are alive!" (1.192.11–12).**
+  - **Vidura, overjoyed: "The Kurus prosper by good luck!" Dhṛtarāṣṭra, thinking Duryodhana has won her: "What luck! Have ornaments made for Draupadī; bring Kṛṣṇā and Duryodhana here!" (1.192.17–20).** Vidura corrects him.
+  - **Dhṛtarāṣṭra: "They are as dear to me as to Pāṇḍu — even more" (1.192.22).** Vidura: "may your mind stay like this a hundred years" (1.192.23). *1950 is star.
+  - **Duryodhana and Karṇa catch the king alone: "you praise our enemies in front of Vidura?" (1.192.25–29).**
+- **1.193–1.194 The plots.**
+  - **Dhṛtarāṣṭra: "I want what you want; I praised them only so that Vidura would not read my intent even from a change of my face" (1.193.1–2).**
+  - **Duryodhana's options (1.193.4–19):**
+    - use brāhmaṇas to split Kuntī's sons from Mādrī's;
+    - bribe Drupada and his ministers;
+    - have spies urge them to settle in Pañcāla;
+    - make them jealous of one another;
+    - **turn Kṛṣṇā against them ("she has many husbands, it will be easy") or them against her;**
+    - **secretly kill Bhīma ("without Bhīma, Arjuna isn't a quarter of Rādheya");**
+    - tempt them with beautiful women;
+    - bring them to Hastināpura and kill them through agents.
+  - **Karṇa (1.194.1–21):** "None of that will work. You failed when they were children near you. **A woman wants many husbands, and Kṛṣṇā has what she wants; she chose them when they were poor.** Drupada isn't greedy. **Attack now with the fourfold army, before Kṛṣṇa comes with the Yādavas; prowess is the kṣatriya's dharma."** **Dhṛtarāṣṭra praises him** and calls Bhīṣma, Droṇa and Vidura.
+- **1.195–1.197 The council.**
+  - **Bhīṣma:**
+    - "Pāṇḍu was to me as you are. Give them half; it is their father's kingdom."
+    - "Fame is life."
+    - **"Since I heard they burned, I could not look any living being in the face."**
+    - **"The world blames you, not Purocana; their return wipes the stain" (1.195).**
+  - **Droṇa:** send a sweet-spoken envoy with treasure; praise the alliance; send Duḥśāsana and Vikarṇa to bring them; install them in their father's seat (1.196.1–12).
+  - **Karṇa:**
+    - "Bhīṣma and Droṇa eat your bread and advise against you."
+    - The **story of King Ambuvīca of Magadha, who "only breathed", and his minister Mahākarṇi, who took everything except the throne — "kingship is destiny"** (1.196.13–25).
+  - **Droṇa: "You speak from a wicked mind to hurt the Pāṇḍavas. If my advice isn't taken, the Kurus will soon be destroyed" (1.196.26–28).**
+  - **Vidura:**
+    - Bhīṣma and Droṇa equal Rāma Dāśarathi and Gaya in truth.
+    - Who can beat Savyasācin, Bhīma with 10,000 elephants' strength, the twins like Yama's sons, Yudhiṣṭhira — with Rāma, **Janārdana as counsellor**, Sātyaki, and Drupada's sons?
+    - **"Where Kṛṣṇa is, there is victory" (1.197.25).**
+    - "The stain of Purocana is on you — wash it."
+    - **"Duryodhana, Karṇa and Śakuni are adharmic, foolish children; I told you long ago the people would perish for Duryodhana's fault" (1.197.28–29).** App. 104 is not CE.
+- **1.198–1.199 The return and the partition.**
+  - Dhṛtarāṣṭra: "they are my sons by law, equally entitled; bring them, with Kṛṣṇā" (1.198.1–6).
+  - **Vidura at Drupada's court, with Kṛṣṇa (Vāsudeva) present,** gives the gifts and asks leave for them to come (1.198.7–25).
+  - **Drupada defers: "not proper for me to say; let Yudhiṣṭhira, his brothers, Rāma and Kṛṣṇa decide." Vāsudeva: "they should go — but let Drupada decide." Drupada: "Keśava cares for them more than Yudhiṣṭhira does" (1.199.1–9).**
+  - App. 105 (a Kuntī–Vidura scene) and App. 106 (more dowry) are not CE.
+  - **The welcome party is Vikarṇa, Citrasena, Droṇa and Kṛpa (1.199.10–11). Citizens: "it is as if King Pāṇḍu returns from the forest" (1.199.14–18).**
+  - **Dhṛtarāṣṭra: "Go to Khāṇḍavaprastha, so that there is no more conflict; no one can harm you there; take half the kingdom" (1.199.24–25).**
+    - **App. 107 (Gāndhārī: "Pāñcālī is death to my sons") is NOT CE.**
+    - **App. 108 (Yudhiṣṭhira's coronation at Hastināpura before he leaves) is NOT CE.**
+  - **They go to Khāṇḍavaprastha, "an unreclaimed wilderness", with Kṛṣṇa at their head (1.199.26–27).** The city is measured out with Dvaipāyana (1.199.28).
+    - Viśvakarmā being sent (*1987, *1989), and the city being named by Indra, are star. **CE 1.199.35 calls the city "Indraprastha"** after Amarāvatī.
+  - City description (1.199.29–49): moat "like the sea"; walls; gates like Garuḍa's wings; śataghnīs; wide safe streets; brāhmaṇas, merchants and artisans settle; gardens with trees listed by name. App. 109 / 110 are not CE.
+  - **Kṛṣṇa and Rāma return to Dvāravatī (1.199.50).**
+- **1.200–1.204 Nārada and the rule.**
+  - Janamejaya asks how the five avoided division. Yudhiṣṭhira rules well (1.200.1–8). **Nārada comes (1.200.9); his long description is App. 111.**
+  - **Draupadī, purified and veiled, worships his feet and is sent away. In private: "Kṛṣṇā is wife to all of you — make a rule so you don't divide; Sunda and Upasunda shared everything and killed each other over Tilottamā" (1.200.10–23).**
+  - **Sunda–Upasunda (1.201–1.204):**
+    - Penance in the Vindhyas: standing on their toes, offering their own flesh; the mountain smokes. They resist jewels, women and an illusion of their female kin being attacked.
+    - Brahmā refuses immortality: "you did tapas to conquer the three worlds." **Boon: fear from nothing except each other.**
+    - Endless revelry ("a year like a day"). Conquest of heaven, the nāgas and the mlecchas; **the slaughter of brāhmaṇas and ṛṣis in animal forms; the earth "of bones and skeletons"**; they settle at **Kurukṣetra** (1.202.27).
+    - **Brahmā has Viśvakarmā make Tilottamā from "every gem, tila by tila" (1.203.10–17).**
+    - **As she circles the gods, Śiva grows four faces and Indra a thousand eyes; only Brahmā does not look (1.203.20–28).**
+    - On a Vindhya plateau the drunk brothers see her in a single red cloth. **Sunda takes her right hand and Upasunda her left: "my wife — your elder's wife" / "my wife — your sister-in-law"; "I first, I first" — they club each other dead (1.204.9–19).**
+    - Brahmā's boon to Tilottamā is to roam the Ādityas' world, too bright to look at.
+  - **Nārada: "out of affection: so act that there is no division over Draupadī."**
+  - **The rule (1.204.27–28): "Whoever of us sees another sitting with Draupadī shall live twelve years in the forest as a brahmacārin."**
+    - ***2012 ("Kṛṣṇā shall live a year in each one's house") is STAR, NOT CE.** The CE sets no one-year rotation.
+  - "And so they never quarrelled" (1.204.30).
+
+### Ganguli vs CE
+- CCII: no App. 103. Ganguli correctly has the kings simply go home. Dhṛtarāṣṭra's "ornaments for Draupadī… bring Draupadī and Duryodhana" matches CE. *1950 is not printed.
+- CCIII–CCVIII: close to CE (Duryodhana's plots, Karṇa, the council, Ambuvīca).
+- CCIX: **no App. 107 (Gāndhārī's line) and no App. 108 (coronation).** "Came to be called Indraprastha (like unto Indra's city)" matches CE 1.199.35.
+- CCX–CCXIV: close to CE. Ganguli's wording of the rule — "when one of them would be sitting with Draupadi, any of the other four who would see that one thus must retire" — matches CE. **Ganguli does not print *2012 (the year-each rotation).**
+
+### For the film (CE-only)
+- **Duḥśāsana's "fate beats effort"** and **Vidura's "The Kurus prosper!" → Dhṛtarāṣṭra's "bring Kṛṣṇā and Duryodhana home!"** A ready-made dramatic-irony beat.
+- **Dhṛtarāṣṭra telling his son he praises the Pāṇḍavas only to fool Vidura** — a second "mask slips" moment.
+- **Duryodhana's list of plots** (turn Draupadī against them; kill Bhīma; women) vs **Karṇa's "strike now before Kṛṣṇa arrives"**. Karṇa's line "a woman wants many husbands" is CE (1.194).
+- **Bhīṣma's "I couldn't look anyone in the face"; Droṇa's "the Kurus will perish"; Vidura's "where Kṛṣṇa is, there is victory" and "Duryodhana, Karṇa, Śakuni are adharmic children".**
+- **Do not use:**
+  - Gāndhārī's "Pāñcālī will be death to my sons" (App. 107);
+  - a Hastināpura coronation of Yudhiṣṭhira (App. 108);
+  - the post-svayaṃvara battle (App. 103).
+- **Khāṇḍavaprastha is a wilderness when given.** Kṛṣṇa leads them there; Vyāsa measures the city; it is named Indraprastha. **No Viśvakarmā / Maya in the founding** (Maya comes later, in Sabhā).
+- **Nārada's rule: twelve years' exile for intruding.** There is **no one-year-per-husband rotation in the CE**.
