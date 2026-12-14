@@ -217,3 +217,393 @@ Ganguli I does **not** have App. 3, the "yad ihāsti…" verse.
 * Saramā's curse (an "unseen danger") hangs over the brothers, and Somaśravas's vow sets up Āstīka's boon.
 * All of it is CE except the vajra and the palace description.
 * "Brāhmaṇa butter-heart / kṣatriya razor-heart" (1.3.132) is a strong CE line.
+
+---
+
+## Block 4 · Pauloma: CE 1.4–1.12 · Ganguli Sections IV–XII
+
+**Read:** L1 lines 2241–2702 (1.4–1.12 with all stars, App. 6, App. 7 and App. 8). L2 lines 2094–2504 (IV–XII).
+
+### CE content
+
+**1.4: the Naimiṣa frame**
+* Ugraśravas comes to Śaunaka's twelve-year sattra. The ṛṣis wait for Śaunaka to come from the fire-hall.
+* *0213 (Ganguli's "I have described Utanka's story, one cause of the snake sacrifice") is a star link-line.
+
+**1.5–1.7: Pulomā, Agni and the birth of Cyavana**
+* 1.5.7–8: the line runs Bhṛgu → Cyavana → Pramati (by Ghṛtācī comes Ruru) → Ruru (by Pramadvarā comes Śunaka) → "your ancestor".
+* *0216 says Bhṛgu was born from fire at Varuṇa's sacrifice. Ganguli has it. App. I No. 6 (24 lines) gives a long Bhṛgu genealogy ending in Rāma Jāmadagnya; Ganguli does not have it.
+* While Bhṛgu is out bathing, the rākṣasa **Puloman** enters the āśrama. Pulomā, pregnant, offers him forest fruit.
+* He asks the sacred fire: "Whose wife is she? Her father promised her to me first, then gave her to the **lying (anṛtakārin) Bhṛgu**" (1.5.19, 1.5.24).
+* CE 1.5.26: Agni, **afraid both of lying and of Bhṛgu's curse, spoke softly**.
+* **The words of Agni's answer** ("she was promised to you but not wed with mantras; Bhṛgu married her by Vedic rite before me; this is she") **are star *0220**. CE gives no wording and goes straight to 1.6.1, "having heard Agni's words".
+* The backstory that she had been "chosen first" is also partly star (*0217). CE has it only in the rākṣasa's own mouth (1.5.19).
+* 1.6.1–3: the rākṣasa carries her off **in the form of a boar**. The embryo falls (*cyuta*) from her womb in anger, hence the name **Cyavana**. Seeing the sun-bright child, the rākṣasa is burnt to ash.
+* Brahmā comforts her. Her tears become the river **Vadhūsarā** (1.6.5–7).
+* Bhṛgu asks who betrayed her. Pulomā names Agni. Bhṛgu curses him: **"you will eat everything"** (sarvabhakṣa, 1.6.13).
+
+**1.7: Agni's defence and Brahmā's ruling**
+* Agni's defence (1.7.2–4): a witness who lies destroys seven generations before and after, and one who knows and keeps silent is equally guilty. "I could curse you too, but brāhmaṇas are to be honoured by me."
+* Agni is the mouth of gods and ancestors: the ancestors on new-moon days, the gods on full-moon days.
+* Agni then **withdraws himself from all rites**. Without oṃ, vaṣaṭ, svadhā or svāhā, the three worlds are thrown into confusion.
+* Brahmā's ruling (1.7.20–22): not all of Agni's body will eat everything, only his "lower flames" (in *0221, his flesh-eating body). Whatever his flames burn becomes pure, as with the sun's rays.
+
+**1.8–1.9: Ruru and Pramadvarā**
+* Pramadvarā is the daughter of Menakā and Viśvāvasu, king of the Gandharvas. Menakā abandons her on a river bank, and the ṛṣi **Sthūlakeśa** raises her (1.8.4–10).
+* *0225 calls Menakā "pitiless and shameless". Ganguli prints it as main text.
+* Ruru falls in love, and the marriage is fixed under the Bhaga nakṣatra (pūrva-phalgunī).
+* Playing with friends, she treads on a sleeping snake and is bitten and dies. In death she looks "even more lovely" (1.8.15–18).
+* The ṛṣis gather. Uddālaka, Kaṭha and Śvetaketu in that list are star *0229. Ruru goes off into the forest.
+* 1.9: Ruru laments: "If I have given, done tapas, honoured my gurus, let her live."
+* A messenger of the gods comes. (The bhakti stanza *0233, "if my devotion to Kṛṣṇa-Viṣṇu is firm…", is star only.)
+* The messenger says: "Give **half your life**." Ruru agrees. The Gandharva king and the messenger ask Dharmarāja (Yama), who grants it, and she rises "as from sleep" (1.9.10–15).
+* Ruru then vows to kill every snake on sight (1.9.18–19).
+
+**1.9.20–1.12: the ḍuṇḍubha**
+* Ruru raises his staff at an old ḍuṇḍubha, a harmless water-snake. It protests: ḍuṇḍubhas are snakes only in smell; they share the woes of snakes but not their pleasures.
+* It was the ṛṣi **Sahasrapād**. As a boy he frightened his friend **Khagama**, during the agnihotra, with a snake made of grass. Khagama fainted, then cursed him: "become a powerless snake like the one you made."
+* The release: "when you see Ruru, son of Pramati". He regains his form.
+* **1.11.12: "ahiṃsā paramo dharmaḥ"** (CE). Non-violence, truth and forbearance are the brāhmaṇa's highest dharma. The rod and severity are the kṣatriya's.
+* Janamejaya's killing of snakes was kṣatriya work; **Āstīka's** saving of them was brāhmaṇa work (1.11.15–17).
+* 1.12: "You'll hear Āstīka's story from brāhmaṇas." He vanishes. Ruru faints, then asks his father, who tells it.
+
+**App. I No. 8 (after 1.12.5)**
+* A scribe's colophon: "śrīrāmāya namaḥ … gaṇapataye namaḥ … avighnam astu".
+* It is a copyist's sign-off, not narrative. It is one of the few places Gaṇapati is named in the apparatus. It is **not** a scribe story.
+
+### Ganguli IV–XII vs CE
+* Ganguli prints these stars as main text:
+  * *0213 (link line)
+  * *0214 (Lomaharṣaṇa studied the Bhārata with Vyāsa)
+  * *0216 (Bhṛgu from fire)
+  * *0217 (the betrothal backstory)
+  * *0220 (Agni's full answer)
+  * *0221 (flesh-eating body)
+  * *0225 (Menakā "pitiless")
+  * *0226 (birth rites)
+  * *0228 (her faded look, partly)
+  * *0229 (Uddālaka, Kaṭha, Śveta in the list)
+* Ganguli omits App. 6 (the Bhṛgu genealogy) and App. 7.
+* Ganguli XI also loses the boy-friend detail "I made it for a joke … to make you laugh". CE 1.11.6 has "sakheti hasatā", and Ganguli has "by way of a joke, to excite thy laughter". This matches.
+
+### Film use
+* This is frame material, likely unused in a 3-film Part I. Useful if the prologue needs a thematic cold open on **snake vengeance vs ahiṃsā**: Ruru's vow mirrors Janamejaya's, and the ḍuṇḍubha's CE line 1.11.12 sets up Āstīka.
+* Agni's dilemma (lie, or be cursed) is a CE moral-dilemma beat in miniature.
+
+---
+
+## Block 5 · Āstīka (part 1): CE 1.13–1.17 · Ganguli XIII–XVIII
+
+**Read:** L1 lines 2703–3141. L2 lines 2505–2781.
+
+### 1.13: Āstīka in brief
+* The ascetic Jaratkāru, a Yāyāvara ascetic, finds his ancestors hanging head-down in a pit. They cling to a clump of vīraṇa grass that a hidden rat is gnawing away (1.13.11–13).
+* They fall because the line has no descendants. "Not by dharma's fruits nor by hoarded tapas do men reach the state that men with sons reach" (1.13.21).
+* Jaratkāru's three conditions (1.13.24–26):
+  * the bride must have his own name;
+  * she must be given freely by her kin, like alms;
+  * he will not support her. (The "won't support her" condition is spelled out later, in 1.43.)
+* Vāsuki offers his sister, also named Jaratkāru (1.13.34). The reason given: the **mother's curse** on the snakes, "Agni will burn you at Janamejaya's sacrifice" (1.13.35).
+* Āstīka is born. When the sarpasattra comes, he frees the nāgas, his mother's brothers. Jaratkāru goes to heaven with his ancestors (1.13.37–44).
+
+### 1.14: Kadrū and Vinatā
+* They are Prajāpati's daughters and Kaśyapa's wives.
+* Kadrū chooses 1,000 nāga sons of equal splendour. Vinatā chooses two sons who will surpass them; Kaśyapa grants "one and a half" sons' worth (adhyardha, 1.14.9).
+* There are 1,000 eggs and 2 eggs, kept 500 years in warm jars. Kadrū's hatch.
+* Vinatā, ashamed, breaks one egg. Inside is **Aruṇa**, formed only in the upper half.
+* Aruṇa curses her: **"you will be a slave for 500 years to the one you compete with; this son will free you, if you wait."** He becomes the dawn-red seen at daybreak (1.14.16–21).
+* His becoming the Sun's charioteer is star *0259 and *0260. Ganguli prints it.
+* Garuḍa is born in his time and flies off to seek his ordained food.
+
+### 1.15–1.17: the Churning (Amṛtamanthana)
+* Uccaiḥśravas appears. Śaunaka asks how amṛta was churned.
+* On Meru the gods confer. **Nārāyaṇa tells Brahmā**: gods and asuras together should churn the ocean (1.15.11–13).
+* Mandara is 11,000 yojanas high and as deep. The gods can't lift it. **Ananta**, urged by Brahmā and Nārāyaṇa, uproots it (1.16.3–7).
+* Ocean asks for a share. The **tortoise-king Akūpāra** bears the mountain; Indra presses its top (1.16.9–11). Vāsuki is the rope.
+* **Asuras at the head, gods at the tail** (1.16.13). Ananta lifts and drops Vāsuki's head.
+* Smoke and flame from Vāsuki's mouth become rain clouds that refresh the gods. Sea creatures are crushed, trees fall and catch fire, and Indra puts the fire out.
+* Gums of herbs and gold flow into the sea. **"By those juices the gods attained immortality"** (1.16.26). The milk turns to ghee.
+* The gods are exhausted. Viṣṇu gives strength.
+* **CE emergence list (1.16.33–37):** Soma (the moon) → Śrī (from the ghee, white-robed) → Surā (the goddess of wine) → the white horse → the Kaustubha jewel (to Nārāyaṇa's chest) → **Dhanvantari** with a white kamaṇḍalu holding the amṛta.
+* The dānavas shout "mine!". **Nārāyaṇa takes on mohinī māyā**, an enchanting female form, and the dānavas hand the amṛta to "her" (1.16.39–40).
+* 1.17: Viṣṇu, **together with Nara**, takes the amṛta and the gods drink.
+* **Rāhu**, disguised as a god, drinks. The Sun and Moon tell on him. The discus cuts off his head, which falls roaring, and the lasting feud with Sun and Moon begins (eclipses) (1.17.4–8).
+* A great war by the salt sea. **Nara and Nārāyaṇa** arrive. Viṣṇu thinks of **Sudarśana**, which comes from the sky and cuts down the asuras. The asuras throw mountains. Nara covers the sky with gold-tipped arrows.
+* The asuras flee into the earth and the sea. Mandara is returned to its place.
+* **Indra, with the gods, gives the amṛta to Kirīṭin (Nara) to guard** (1.17.30).
+
+### Not CE (important)
+* **Hālāhala / kālakūṭa poison and Śiva drinking it (Nīlakaṇṭha):** *only* App. I No. 9 (after 1.16.15), App. I No. 10 (after 1.16.27), and stars *0268, *0274 and *0276. **The CE churning has no poison and no Nīlakaṇṭha.**
+* **Airāvata rising from the ocean:** star (*0269–*0274).
+* Pārijāta, Surabhi and the four-tusked elephant: *0269.
+* Jyeṣṭhā (Misfortune): *0268.
+* The 60 crore apsarases: App. 11.
+* The asuras first seizing the amṛta: *0275.
+* Mohinī serving the gods in a row: *0278.
+* Ganguli XVIII prints **Airāvata, the kālakūṭa and Śiva-Nīlakaṇṭha as main text** (*0274, *0277 and the like).
+* Ganguli's emergence order "Moon, Lakshmi, Soma, Steed…" garbles CE's "Soma, Śrī, **Surā**". Ganguli turns Surā into "Soma" again.
+
+### Ganguli XIII–XVIII
+* Otherwise it follows CE closely.
+* XIV ends with a mislabelled "thirteenth section" colophon (Ganguli typo).
+
+### Film/audit flags
+* Any story-bible line saying "Śiva drinks the poison during the churning [CE]" is **wrong for CE**. It is App./star only.
+* Nara as guardian of the amṛta (1.17.30) is a CE link to Arjuna as Nara, which comes up later at Khāṇḍava and in the Udyoga.
+
+---
+
+## Block 6 · Āstīka (part 2), the Garuḍa cycle: CE 1.18–1.29 · Ganguli XIX–XXXI
+
+**Read:** L1 lines 3142–3971 (1.18–1.29, all strata). L2 lines 2782–3561 (XIX–XXXI). Ganguli XXXII–XXXIII (= end of 1.28–1.29) is read in Block 7.
+
+### Ganguli XIX: the end of 1.17
+* Ganguli has Indra "made over to **Narayana** the vessel of Amrita". CE 1.17.30 reads *kirīṭine*, "to the diademed one".
+* *Kirīṭin* is the standing epithet of Nara/Arjuna. After "Nara and Nārāyaṇa" the CE reading points to **Nara** as guardian.
+* This is the vulgate vs CE difference. Keep it hedged in any on-screen use.
+
+### 1.18: the wager and the curse
+* Kadrū asks the colour of Uccaiḥśravas. Vinatā says white. Kadrū says **black tail-hairs**. The bet is slavery.
+* Kadrū orders her 1,000 sons to become black hairs. **They refuse, so she curses them**: "Agni will burn you in Janamejaya's sarpasattra" (1.18.6–8).
+* **Brahmā and all the gods approve the curse**, because snakes have multiplied and are deadly (1.18.9–11). Brahmā gives **Kaśyapa the poison-curing knowledge** (1.18.11e).
+* That is the seed of Kāśyapa, who later turns back from Parikṣit.
+* Karkoṭaka volunteering to become the hair is star *0286, not CE.
+
+### 1.19: the ocean
+* A long ocean description (Varuṇa's home, the vaḍavā-mukha fire, Viṣṇu's yoga-sleep, Atri's hundred-year sounding).
+* App. 12 repeats it, with the sisters flying.
+
+### 1.20: Garuḍa's birth
+* **App. 13**: the snakes confer and decide to obey after all ("else she'll burn us"). It is **not CE**.
+* CE 1.20.2 just has Kadrū see "many black hairs clinging to the tail", and Vinatā becomes her slave.
+* CE 1.23.9 has Vinatā say: **"the wager was made false (vitatha) by the snakes' trick (upadhi)"**. So CE does treat the hair as a cheat. Who did it is left unstated in CE.
+* Garuḍa bursts from his egg without his mother's help, blazing like a pralaya fire. The gods take him for Agni. Agni says: "he's Garuḍa, equal to me."
+* The gods praise him (1.20.10–14). The longer praises, *0299 (Hayagrīva, Padmaja and others) and *0301, are star. Garuḍa shrinks his radiance.
+* **App. 14** (Aruṇa made the Sun's charioteer because the Sun, angry over Rāhu, was about to burn the worlds) is **not CE**. Ganguli XXIV prints it in full.
+
+### 1.21–1.23: carrying the snakes
+* Kadrū makes Vinatā carry her, and Garuḍa carries the snakes to the nāga island Rāmaṇīyaka.
+* Garuḍa flies near the sun and the snakes faint. Kadrū praises Indra (a CE hymn, 1.21.7–17), and Indra rains.
+* On the island the snakes ask to be taken to another island.
+* Garuḍa asks his mother why he must serve them. The snakes' price: **"Bring the amṛta by force"** (1.23.12).
+
+### 1.24–1.26: Garuḍa sets out
+* Vinatā: eat the Niṣādas in the ocean's belly, but **never kill a brāhmaṇa**. "Him who burns your throat like an ember, know as a brāhmaṇa" (1.24.6). The āśrama dress-code list is App. 15.
+* Vinatā's protective blessing: Wind for the wings, Moon for the back, Fire for the head, Sun for all.
+* Garuḍa opens his mouth across the Niṣāda road and they fly in.
+* 1.25.1–5: a brāhmaṇa burns his throat. He leaves **with his Niṣādī wife**. His back-story (wealth-seeking, at ease among Niṣādas) is App. 16.
+* Garuḍa meets Kaśyapa: "Still hungry."
+* Kaśyapa tells of the brothers **Vibhāvasu and Supratīka**. They quarrelled over **dividing their inheritance** and cursed each other into **elephant (6 yojanas high) and tortoise (3 yojanas high, 10 round)**. CE has the speech on the evils of partition (1.25.10–19).
+  * Film note: this is a sharp echo of the Kuru partition theme.
+* Garuḍa seizes both. A great rohiṇa tree offers its 100-yojana branch. The name "rohiṇa" is star *0337, but the tree speaking is CE 1.25.31.
+* The branch breaks. **Vālakhilya** sages hang from it, so he holds it in his beak.
+* *0343 (the sages naming him "Garuḍa" because he lifts a heavy load, *guru*) is **star**. Ganguli has it in the main text.
+* Kaśyapa on Gandhamādana appeases the Vālakhilyas, who leave for the Himālaya. Garuḍa drops the branch on an uninhabited snow-mountain and eats the elephant and tortoise there.
+* Omens in heaven: the vajra blazes, blood rains (1.26.27–32).
+* Bṛhaspati says: "**your offence and carelessness**, Indra, and the Vālakhilyas' tapas, produced this being" (1.26.35).
+* The gods, armed and armoured, surround the amṛta.
+
+### 1.27: why Garuḍa exists
+* At Kaśyapa's son-seeking sacrifice, Indra carries a mountain of fuel and **mocks the thumb-sized Vālakhilyas**, who are struggling with one palāśa leaf-stalk in a cow's hoof-print puddle, and **steps over them** (1.27.8–10).
+* They sacrifice for "another Indra, a hundred times Indra's might".
+* Kaśyapa mediates: let him be **Indra of birds**. He tells Indra: never again slight brāhmaṇas.
+* Vinatā's two sons are Aruṇa ("defective", the Sun's forerunner) and Garuḍa (anointed king of birds).
+
+### 1.28–1.29: the theft of the amṛta
+* Garuḍa kills the guardian **Bhauvana** and blinds the gods with dust. Vāyu clears it.
+* He scatters the gods: the Sādhyas and Gandharvas east, the Vasus and Rudras south, the Ādityas west, the Aśvins north.
+* He fights Aśvakranda, Reṇuka, Krathana, Tapana, Ulūka, Śvasana, Nimeṣa, Praruja and Praliha.
+* A fire-ring surrounds the amṛta. He makes **8,100 mouths** (90 × 90), drinks rivers and puts the fire out (1.28.24).
+* He shrinks to golden size, slips between the spokes of a **razor-edged spinning wheel**, blinds the two guardian snakes, whose glance burns to ash, with dust, and cuts them apart (1.29.1–9).
+* **He does not drink the amṛta** (apītvā, 1.29.11). Viṣṇu is pleased by this lack of greed and offers a boon.
+* Garuḍa asks to stand **above** Viṣṇu, and to be **ageless and deathless without amṛta**.
+* In return Viṣṇu asks him to be **his vehicle**, and puts him **on his banner** so that he stands "above" (1.29.13–16).
+* Indra strikes him with the vajra. Garuḍa laughs: out of respect for the **ṛṣi from whose bone the vajra is made** (Dadhīca, unnamed here), for the vajra and for Indra, he drops **one feather** (1.29.19–20).
+* All beings say "**let him be Suparṇa**" (fair-feathered). Indra asks for **endless friendship** (1.29.23).
+* Peacock, serpent and mongoose born from the feather: star *0358.
+
+### Ganguli XIX–XXXI vs CE
+* Ganguli prints these as main text:
+  * App. 13 (the snakes decide to obey)
+  * App. 14 (Aruṇa as charioteer)
+  * the long praise stars *0299 and *0301
+  * *0343 (the "Garuḍa" etymology)
+  * *0337 ("banian" and its size, partly)
+* Ganguli 1.21 is the "ocean description" twice: XXI (CE 1.19) and XXII (App. 12).
+* Ganguli's numbering has run 2 to 3 sections ahead of CE since 1.14.
+
+### Film use
+* Garuḍa refusing to drink the amṛta, and the boon exchange, are CE.
+* Indra's arrogance toward the tiny sages causing his own rival is CE (1.26.35, 1.27).
+* The inheritance quarrel turning two brothers into an elephant and a tortoise is a CE parable that fits Part I's partition theme.
+
+---
+
+## Block 7 · Āstīka (part 3): CE 1.30–1.43 · Ganguli XXXII–XLVII
+
+**Read:** L1 lines 3972–4941. L2 lines 3562–4542.
+
+### 1.30: how the amṛta trick ends
+* Garuḍa accepts Indra's friendship. He states his strength once, since he has been asked: "on one feather I could carry the earth, with you on it" (1.30.4–5).
+* Indra: "you have no use for the soma; give it back." Garuḍa: "I carry it for a purpose and will let no one drink. **Where I set it down, you snatch it away**" (1.30.8–9).
+* Boon from Indra: **the mighty snakes shall be my food** (1.30.12).
+* Garuḍa sets the amṛta on kuśa grass: "bathe, then drink; **from today my mother is free**" (1.30.15–16).
+* While the snakes bathe, Indra takes it back. They lick the darbha: **snakes' tongues split in two, and darbha becomes sacred** (1.30.19–20). Garuḍa and Vinatā live happily.
+* App. 17 is a Garuḍa-protection phalaśruti.
+
+### 1.31–1.32: the chief nāgas and Śeṣa
+* 1.31: the chief nāgas, Śeṣa first, then Vāsuki, Airāvata, Takṣaka, Karkoṭaka, Dhanaṃjaya, Kāliya, Elāpatra, Kauravya, Dhṛtarāṣṭra and others (about 80 names).
+* 1.32: **Śeṣa** leaves his envious brothers, who "hate Vinatā and her son, our brother", to do tapas.
+* Brahmā gives him a boon: "let my mind delight in dharma". His task: **hold the earth steady on his head** from below. Brahmā gives him Garuḍa as a friend.
+
+### 1.33–1.35: Vāsuki's council and Elāpatra
+* 1.33: Vāsuki: "there is a cure for every curse, but not for one from a mother."
+* The nāgas' proposals:
+  * disguise as brāhmaṇas and beg the king;
+  * become his ministers and advise against the sacrifice;
+  * **bite the officiating priest** (the righteous nāgas object: brahmahatyā);
+  * become rain clouds to put out the fire;
+  * steal the soma-vessels;
+  * bite the crowd;
+  * foul the food with urine and dung;
+  * become ṛtviks and demand their fee;
+  * kidnap the king while he bathes;
+  * **bite the king**.
+* Vāsuki rejects them all (1.33.11–31).
+* 1.34: **Elāpatra**, as a baby in Kadrū's lap, overheard Brahmā tell the gods that only the wicked snakes will die, and that Jaratkāru's son **Āstīka** will stop the sacrifice. "Give him your sister as alms."
+* 1.35: after the Churning, in which Vāsuki was the rope, the gods ask Brahmā to ease Vāsuki's fear. Brahmā confirms Elāpatra. Vāsuki posts snakes to watch Jaratkāru.
+
+### 1.36–1.40: the curse on Parikṣit
+* Name etymology: *jarā* is wasting, *kāru* the body; he wasted his body by tapas (1.36.3–4).
+* **Parikṣit**, hunting like his great-grandfather Pāṇḍu, loses a wounded deer.
+* He finds a silent muni, later named **Śamīka** (1.38.3), in the cow-pastures, **drinking calves' froth** (an echo of Upamanyu).
+* The muni says nothing. The king lifts a **dead snake with his bow-tip** and lays it on the muni's shoulder, then goes home regretting it (1.36.14–20).
+* *0395/*0396 (forgiving muni; the king didn't know) are star.
+* The muni's son **Śṛṅgin** is taunted by **Kṛśa**: "your father wears a corpse" (1.36.21–26).
+* 1.37: Śṛṅgin curses the king: **Takṣaka will take him to Yama within seven nights** (1.37.12–14).
+* Śamīka disapproves (1.37.20–27):
+  * "We live in his realm, protected by him; we share his merit."
+  * "**Dharma struck down strikes down**" (hato hanti).
+  * "He was hungry and tired and did not know my vow."
+* Star and appendix material:
+  * *0402, the "kingless land" and "Manu: a king equals ten śrotriyas" passage, is **star**. Ganguli XLI prints it as main text.
+  * App. 21 and 22 (the three gates of hell: lust, anger, greed) are appendix.
+* 1.38: Śṛṅgin: "I have never lied, even in jest." Śamīka urges **forbearance (kṣamā)**. He sends his disciple **Gauramukha** to warn the king (1.38.11–21).
+* Parikṣit grieves more for the deed than for death (1.38.25). He builds a **single-pillared palace** with physicians, herbs and mantra-brāhmaṇas.
+* On the seventh day **Kāśyapa** comes to cure him, "for wealth and dharma" (1.38.31–33). **Takṣaka, disguised as an old brāhmaṇa**, meets him.
+* 1.39: Takṣaka burns a **nyagrodha** tree. Kāśyapa revives it from its ashes: sprout, two leaves, branches, full tree.
+* Takṣaka offers more wealth than the king would give. Kāśyapa sees by insight that the king's life is spent, takes the wealth and turns back (1.39.17–19).
+* App. 25's "twenty crores" is not CE.
+* Takṣaka sends **nāgas disguised as ascetics** with fruit, kuśa and water.
+* The king eats. In his fruit is **a tiny copper-coloured, black-eyed worm**.
+* Parikṣit: "**The sun is setting; I no longer fear poison. Let this worm become Takṣaka and bite me, so the muni's word comes true.**" He sets it on his neck **laughing**, and Takṣaka coils and bites (1.39.29–33).
+* 1.40: Takṣaka flies off like a lotus-red parting line in the sky. The palace burns.
+* The citizens crown the **boy Janamejaya**, who later marries **Vapuṣṭamā**, daughter of Suvarṇavarman of Kāśi.
+
+### 1.41–1.43: Jaratkāru's marriage (the full telling)
+* The ancestors again, now spelled out (1.41.22–28): the vīraṇa clump is the family line, the eaten roots are the dead generations, the **half-eaten root is Jaratkāru** and **the rat is Time**.
+* 1.42: Jaratkāru's three conditions, including "**I will not maintain her**". Wandering, he cries aloud three times for a bride.
+* Vāsuki offers his sister. 1.43.2: Vāsuki promises to maintain and protect her.
+* The pact: "**Do or say nothing unpleasant to me, or I leave.**" She serves him "by the white-crow method" (śvetakākīya, 1.43.10). Ganguli's gloss is "a dog's wakefulness, a deer's timidity, a crow's signs".
+* She conceives a fiery embryo.
+* **The sunset dilemma** (1.43.13–26): he sleeps with his head in her lap and the sun is setting. Should she wake him (his anger) or let him miss sandhyā (his loss of dharma)? She decides dharma matters more and wakes him.
+* He: "You insulted me; the sun would not dare set while I sleep." He leaves under the pact.
+* She pleads for her kin under the mother's curse. Leaving, he says: "**There is (asti)** a child in you, fiery, a ṛṣi, master of the Vedas" (1.43.38). That *asti* is the root of the name Āstīka (explained in 1.44).
+
+### Ganguli XXXII–XLVII vs CE
+* Ganguli prints star *0402 (the kingless land and Manu) as main text.
+* Ganguli XLVII's "uttering the name of Vishnu" at sandhyā is **not in CE** 1.43.19, which has only "touch water".
+* Ganguli XLIV glosses the "great-grandfather" Janamejaya ruled like as **Yudhishthira**. CE 1.40.7 has *prapitāmaha*, which for Janamejaya is **Arjuna**. Ganguli's gloss is a slip.
+* XXXII names Bhauvana "Brahmana (the celestial architect)", which is a garble of *bhauvana* (Viśvakarman's patronymic).
+* XXXV's nāga list differs in spelling and order from CE 1.31.
+
+### Film use (prologue)
+Parikṣit's death is all CE and very cinematic:
+* the dead snake on the silent sage;
+* the boy's curse and the father's rebuke;
+* the warning messenger;
+* the one-pillar tower;
+* the burnt and revived tree;
+* the bribe;
+* the disguised ascetics;
+* the worm in the fruit, and the king laughing at sunset.
+
+---
+
+## Block 8 — Āstīka parvan ends (CE 1.44–1.53) · Ganguli XLVIII–LVIII
+
+**Read:** L1 lines 4942–5668 (every C, `*` and `@` line) · L2 lines 4543–5215.
+
+### What the CE says
+- **1.44** Jaratkāru tells Vāsuki: her husband said "asti" (there is) and left. He never lied before, even in jest. Āstīka is born, *pitṛ-mātṛ-bhayāpaha*, "who takes away the fear of both his father's and his mother's people". He grows up in Vāsuki's palace. **1.44.18: he learns the Vedas "from the Bhārgava, Cyavana's son"** (that is, Pramati, not Cyavana himself). His name comes from "asti" (1.44.20).
+- **1.45** The ministers' portrait of Parikṣit:
+  - He protected the four varṇas, widows and orphans.
+  - He studied archery under Śāradvata (Kṛpa) (1.45.11) and was dear to Govinda (1.45.12).
+  - He was born to Uttarā when the Kurus were wiped out, hence the name "Parikṣit" (1.45.13).
+  - He ruled 60 years (1.45.15).
+  - Janamejaya was crowned as a child (1.45.16).
+- **1.45–1.46** The hunt is retold: Parikṣit was 60 and worn out. Then the mauna-muni, the dead snake on the shoulder, and Śṛṅgin, **"born of a cow" (*gavi jāto*, 1.46.2)**. Śṛṅgin hears of it from a friend after visiting Brahmā. The curse, Gauramukha, and Kāśyapa revives the banyan.
+  - **The witness:** a man had climbed the tree for fuel. He was burnt to ash with it and revived with it, and later told the ministers (1.46.29–31). This is the only way the court knows about the Takṣaka–Kāśyapa deal.
+  - Janamejaya weeps, wrings his hands, touches water and vows revenge **"for my own sake, Uttaṅka's, and yours"** (1.46.41).
+- **1.47**
+  - The ṛtviks say a *sarpasattra* exists "in the Purāṇa" and only he can do it.
+  - **The omen:** a sūta *sthapati* (master builder) reads the ground and the hour of the measuring. He says the rite will not be completed and "a brāhmaṇa will be the cause" (1.47.14–15). The king orders the gate-keepers to admit no stranger.
+  - Priests in black, eyes red with smoke. Snakes fall calling to each other, twined head to tail. Their sizes ("a krośa… a gokarṇa") are mostly star *0434.
+- **1.48** The priests:
+
+  | Role | Priest |
+  |---|---|
+  | hotṛ | **Caṇḍabhārgava** (Cyavana's line) |
+  | udgātṛ | **Kautsārya Jaimini** |
+  | brahman | **Śārṅgarava** |
+  | adhvaryu | **Bodhapiṅgala** |
+
+  - **Uttaṅka as *netṛ* is star *0435, not CE.**
+  - The sadasyas include **Vyāsa with his son and pupils**, plus Uddālaka, Śvetaketu, Asita Devala, Nārada, Parvata and others.
+  - Rivers of fat and marrow, and a stench.
+  - Takṣaka confesses to Indra. Indra: "I won the Grandsire over for you long ago; you have nothing to fear" (1.48.16–17).
+  - Vāsuki is near fainting and tells his sister: "Āstīka will stop it — the Grandsire told me."
+- **1.49** The mother tells Āstīka the full backstory: Kadrū's curse; Vāsuki at the churning asking the gods; Brahmā's answer "Jaratkāru will marry a Jaratkāru". Āstīka: "I have never spoken falsely even in jest." He is **stopped at the door** and gets in by pleasing the door-keepers.
+- **1.50** Āstīka's praise-hymn, with the refrain *svasti no 'stu priyebhyaḥ*, "may it be well with those dear to us".
+  - Each verse compares the rite to the sacrifices of: Soma, Varuṇa and Prajāpati at Prayāga; Indra; Yama; Harimedhas; Rantideva; Gaya; Śaśabindu; Vaiśravaṇa; Nṛga; Ajamīḍha; Dāśarathi; **Yudhiṣṭhira**; **Vyāsa**.
+  - The king is likened to Khaṭvāṅga, Nābhāga, Dilīpa, Yayāti, Māndhātṛ, **Bhīṣma** "of good vows", Vālmīki, Vasiṣṭha, Indra, Nārāyaṇa, Yama, Kṛṣṇa, Dambhodbhava, Rāma Jāmadagnya, Aurva, Trita and Bhagīratha.
+  - App. 29 and App. 30 add names (Nahuṣa, Nala, Sagara, Dhundhu); they are not CE.
+- **1.51** Janamejaya: "This child speaks like an old man."
+  - The sadasyas: let him have his boon, but only once Takṣaka comes. The hotṛ is unhappy because Takṣaka hasn't come.
+  - **Lohitākṣa, the paurāṇika sūta,** confirms that Indra has given Takṣaka refuge.
+  - **Indra himself comes** on his vimāna with the gods, clouds, vidyādharas and apsarases. Takṣaka hides **in Indra's upper cloth** (1.51.8c–10).
+  - **The king orders: "Then pull him down into the fire *together with Indra*"** (1.51.11).
+  - The ṛtviks: "He's coming. Surely the Vajra-holder has let him go. He has slipped from his lap, his body loosened by the mantras, reeling through the sky, unconscious" (1.51.12–13).
+  - **Indra visibly dropping Takṣaka in fear and flying home is star *0446.** CE implies it only through the priests' words.
+  - Āstīka's boon: "Let your sattra stop; let no more snakes fall" (1.51.17). The king offers gold, silver and cows instead. Āstīka: "*svasti mātṛkulasya naḥ*", "safety for my mother's people" (1.51.20). The king asks again and again. The sadasyas side with Āstīka.
+- **1.52** A catalogue of burnt snakes by family: Vāsuki, Takṣaka, Airāvata, Kauravya, Dhṛtarāṣṭra. Some have 7, 2 or 5 heads, are a yojana long, and change shape at will.
+- **1.53**
+  - Takṣaka hangs in the air, out of Indra's hand (1.53.2).
+  - **1.53.5: Āstīka says "*tiṣṭha tiṣṭha*" three times.** Takṣaka stands in the sky "like a man caught inside a cow-wheel (*gocakra*)". *(Checked against the Part 0 bible's claim; the right ref is 1.53.5.)*
+  - The king agrees; there is a roar of joy.
+  - Gifts go to the ṛtviks, to **Lohitākṣa the sūta and to the sthapati who foretold the stop**. The food-and-clothes detail is star *0459. Then the avabhṛtha bath.
+  - Āstīka is invited back to be a sadasya at **the king's aśvamedha** (1.53.15).
+  - The snakes offer a boon. Āstīka asks that whoever recites this tale morning or evening be safe from snakes.
+  - **The protective verse is CE 1.53.22:** "*jaratkāror jaratkārvāṃ samutpanno mahāyaśāḥ / āstīkaḥ satyasaṃdho māṃ pannagebhyo 'bhirakṣatu*". 1.53.23 adds Asita, Ārtimant and Sunītha. The "*sarpāpasarpa bhadraṃ te…*" charm and the śiṃśapa-fruit "head splits a hundredfold" curse are **star *0463, not CE**.
+  - Āstīka dies in time with sons and grandsons (1.53.24).
+  - Śaunaka asks for the story Vyāsa told. **1.53.31: during the breaks in the rite the brāhmaṇas told Vedic tales, but Vyāsa told the great Bhārata.**
+
+### Ganguli vs CE (XLVIII–LVIII)
+- **XLVIII:** "studied … with the ascetic Chyavana, the son of Bhrigu". CE 1.44.18 is *bhārgavāc cyavanātmajāt*, "from Cyavana's son, the Bhārgava". Ganguli names the wrong teacher (father for son).
+- **XLIX:** "thou hast acquired this kingdom … for the last thousand years". CE 1.45.16 *varṣasahasrāya* means "(to rule) for a thousand years", a blessing. Ganguli's phrase makes the frame-time nonsensical; don't use it.
+- **XLIX:** "addicted to the sports of the field, even as Pandu" is faithful to CE 1.45 (the Pāṇḍu parallel is in the text).
+- **LIII:** Ganguli splits the priest names differently: "Kautsa udgātṛ, Jaimini brahman, Sarngarva and Pingala adhvaryus". The CE grouping is Kautsārya Jaimini (udgātṛ), Śārṅgarava (brahman), Bodhapiṅgala (adhvaryu). **Use the CE list.**
+- **LV:** Ganguli has "Maya" where CE has **Gaya** (1.50.4). His sentence about the son of Satyavatī is garbled. Otherwise he follows the list closely.
+- **LVI:** Ganguli prints **star *0446** as narrative: Takṣaka and Indra become visible, Indra takes fright, "casting Takshaka off", and goes home. In CE this is not narrated; the priests only infer it (1.51.13).
+- **LVIII:** Ganguli prints **star *0463** (the "sarpāpasarpa" charm and the hundredfold-splitting head) as if it were the snakes' speech, and **star *0459** (food and clothing to Lohitākṣa). His "between the welkin and the earth" stands in for the CE simile of a man inside a *gocakra*.
+- Ganguli **does not print App. 31**, correctly. That is the late frame where 18 ṛtviks faint, Janamejaya gets brahmahatyā, and a voice tells him to hear the Bhārata to be purified (at 1.55.3, see Block 9).
+
+### For the film (CE-only)
+- **The Āstīka climax is strongly cinematic:**
+  - The builder's omen.
+  - Black-robed priests and the snake-rain.
+  - Indra's arrival, with Takṣaka in his cloth.
+  - The king's order to burn Indra too.
+  - A boy's three words, "tiṣṭha, tiṣṭha, tiṣṭha", freezing Takṣaka mid-air.
+- **Indra dropping Takṣaka on screen is variant-only (*0446).** For CE-strict, show the priests seeing Takṣaka fall alone and saying "the Vajra-holder has let him go".
+- **The frame device is CE 1.53.31:** Vyāsa's Bhārata is told "in the intervals of the rite". The sarpasattra can be the trilogy's frame. The Ganesha-dictation frame cannot (see Block 1).
