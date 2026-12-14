@@ -1404,3 +1404,195 @@ Parikṣit's death is all CE and very cinematic:
   - the instant coronation;
   - "lasting friendship".
 - **Satyavatī and both queens leave and die in the forest right after Pāṇḍu's śrāddha**, so they are absent from everything that follows.
+
+---
+
+## Block 16 — CE 1.127–1.152 (Karṇa's aftermath, Drupada captured, the lac house, Hiḍimba, Baka)
+
+### Read
+- L1 (BORI HK copy) lines 16092–19293: adhyāyas 1.127–1.152, every C / S / * / @ line.
+- L2 (Ganguli) lines 12750–14854: sections CXXXIX–CLXVI.
+
+### What the CE says
+- **1.127 After the coronation.**
+  - Adhiratha enters sweating and trembling, leaning on a staff. Karṇa drops his bow and bows his head, still wet from the coronation (1.127.1–4).
+  - **Bhīma: "Sūta's son, take up the whip as befits your family; you no more deserve Aṅga than a dog deserves the sacrificial cake" (1.127.6–7).** Karṇa's lips tremble; he sighs and looks up at the Sun (1.127.8).
+  - **Duryodhana: "The origins of heroes and of rivers are hard to know." He cites fire born from water, the thunderbolt from Dadhīca's bone, Guha's disputed birth, Viśvāmitra, Droṇa from a pot and Kṛpa from reeds. "Can a doe bear a tiger?" Anyone who objects may string a bow with his feet (1.127.11–17).**
+  - The sun sets; Duryodhana leads Karṇa out by the hand by lamplight (1.127.18–19). **Kuntī, recognising her son, rejoices secretly at his lordship of Aṅga (1.127.22).** **Yudhiṣṭhira comes to believe that "no archer on earth equals Karṇa" (1.127.24).**
+- **1.128 Drupada captured (CE is short).**
+  - Droṇa's fee: "seize Drupada in battle and bring him" (1.128.1–2). They go, crush the Pāñcālas and his city, and bring Drupada with his ministers (1.128.3–5).
+  - **The long battle (Kauravas routed first; Arjuna waits a krośa outside; Bhīma kills elephants; Arjuna leaps onto Drupada's chariot; Satyajit; Arjuna restrains Bhīma) is App. 78, NOT CE.**
+  - **Droṇa's speech (1.128.7–12):** "I crushed your kingdom; your life is in your enemy's hands. Do you still want the old friendship?" He laughs: "Fear not — we brāhmaṇas forgive." **"A non-king cannot be a king's friend, so I took your kingdom. You rule south of the Bhāgīrathī, I the north."**
+  - Drupada: "I want your lasting friendship" (1.128.13). Drupada lives in Mākandī on the Gaṅgā and in Kāmpilya, ruling the southern Pāñcālas down to the Carmaṇvatī (1.128.15).
+  - **"Drupada never ceased to remember the enmity; seeing he could not win by kṣatriya strength, he sought the birth of a son" (1.128.16–17).** Droṇa takes Ahicchatra, "won in battle by Pārtha" (1.128.17–18).
+  - NOT CE:
+    - App. 79 (the Yāja/Upayāja births placed here);
+    - **App. 80 (Yudhiṣṭhira made yuvarāja a year later; Bhīma trained by Balarāma; Droṇa gives Arjuna the Brahmaśiras and the fee "you must fight me when I fight you"; the Sauvīra / Yavana / eastern and southern conquests; Dhṛtarāṣṭra sleepless);**
+    - **App. 81 (Kaṇika's statecraft lecture and the jackal fable; also the summary of Vidura's boat and Kuntī crossing the Gaṅgā).**
+- **1.129 The citizens.**
+  - Duryodhana burns to see Bhīma's strength and Arjuna's skill. Karṇa and Śakuni try "many means" to kill the Pāṇḍavas. **The Pāṇḍavas foil each one and, following Vidura, never speak of it (1.129.1–3).**
+  - In squares and halls the citizens say Yudhiṣṭhira should be king, since Dhṛtarāṣṭra is blind and Bhīṣma is bound by his vow (1.129.4–8).
+  - **Duryodhana to his father, alone:** "They pass over you and Bhīṣma; kingship will run down Pāṇḍu's line and we will live on others' food" (1.129.9–18). App. 83 is not CE.
+- **1.130 The plot is agreed.**
+  - Dhṛtarāṣṭra: "Pāṇḍu was dutiful and gave me the kingdom daily; his son is virtuous and loved. Pāṇḍu's ministers and army would kill us" (1.130.2–7).
+  - Duryodhana: "I have won over the prakṛtis with money and honours; the treasury and ministers are ours. Send them to Vāraṇāvata by a gentle means; when I am king, Kuntī may return" (1.130.8–11).
+  - **Dhṛtarāṣṭra: "This same thing turns in my own heart, but I don't reveal it because it is sinful" (1.130.12).** Bhīṣma, Droṇa, Vidura and Kṛpa will not allow it (1.130.13–15).
+  - **Duryodhana reads the court:** Bhīṣma is neutral; Aśvatthāman is with him, so Droṇa follows, and Kṛpa follows them; Vidura lives on their money though he is secretly the enemy's (1.130.16–18). **"Pull out this sleepless thorn" (1.130.20).** App. 82 and *1444 (Kaṇika again) are not CE.
+- **1.131 The invitation.**
+  - Dhṛtarāṣṭra's counsellors praise Vāraṇāvata and its Paśupati festival (1.131.2–4). Dhṛtarāṣṭra invites them to go (1.131.6–9).
+  - **Yudhiṣṭhira understands, and agrees "seeing his own helplessness" (1.131.11).** He takes leave of Bhīṣma, Vidura, Droṇa, Bāhlika, Somadatta, Kṛpa, Aśvatthāman, Bhūriśravas, the brāhmaṇas and Gāndhārī, and asks for blessings (1.131.12–17).
+- **1.132 Purocana.**
+  - Duryodhana takes his minister Purocana by the right hand: "This world is yours as much as mine" (1.132.3–6). **"Go today, in a mule-cart" (1.132.7).**
+  - **Brief:** a four-hall house beside the armoury. Hemp, resin and all fuel; walls plastered with clay mixed with ghee, oil, fat and plenty of lac. Fine seats and beds "so Dhṛtarāṣṭra has nothing to complain of". **Set fire at the door while they sleep in trust; people will call it an accident (1.132.8–17).** Purocana goes (1.132.18).
+- **1.133 Departure and Vidura's riddle.**
+  - Farewells. **Brāhmaṇas on the road blame Dhṛtarāṣṭra ("he does not see with an even eye") and want to follow (1.133.6–12).** Yudhiṣṭhira: "the king is our father and guru; go home and help us when the time comes" (1.133.14–16).
+  - **Vidura speaks to Yudhiṣṭhira alone, "in the mleccha manner", so that only he understands (1.133.17–23):**
+    - a sharp weapon not of iron;
+    - the dweller in a burrow is not burned by the eater of straw and wood (fire), nor by the drier of dew (sun);
+    - the śvāvid (porcupine) burrow with many exits;
+    - the blind man sees no path; one finds the directions by the stars;
+    - "he who controls his five is not overcome by enemies".
+  - Yudhiṣṭhira: "I have understood" (1.133.24).
+  - **Kuntī asks what was said; Yudhiṣṭhira decodes it: "the house will be fire; the paths of escape will be known to you" (1.133.26–29).** They leave on the 8th day of Phālguna, under Rohiṇī (1.133.30).
+- **1.134 The house.**
+  - Joyful reception. **Yudhiṣṭhira visits brāhmaṇas, officials, sūtas, vaiśyas and even śūdras in their homes (1.134.6–7).**
+  - After ten nights Purocana shows them the house **"named Śiva, but in fact inauspicious" (1.134.11).** **Yudhiṣṭhira smells fat mixed with ghee and lac (1.134.13).**
+  - Bhīma: "let's go back to where we stayed first." App. 84 (Bhīma's longer speech) is not CE.
+  - **Yudhiṣṭhira's reasoning (1.134.19–28):**
+    - If Purocana sees we know, he will burn us at once; he cares nothing for blame or sin.
+    - Would Bhīṣma be angry if we burned? Perhaps.
+    - If we flee, Duryodhana's spies will kill us. **"He has position, we have none; he has allies, we have none; he has a treasury, we have none."**
+    - So: pretend, hunt by day to learn the paths, and dig a tunnel.
+- **1.135 Vidura's digger.**
+  - A khanaka (expert digger) sent by Vidura gives his credentials: the mleccha exchange (1.135.6). **Purocana will set fire to the door on the 14th night of the dark fortnight (1.135.4).**
+  - Yudhiṣṭhira: "this house abuts the armoury and has no exit" (1.135.9–13). The digger works under cover of clearing the moat. **The tunnel opens mid-house, level with the floor, covered with planks (1.135.16–18).** *1472 (the digger "sent by Indra") is star.
+  - They sleep armed and hunt by day, trusting no one, "seeming content while discontented" (1.135.19–20).
+- **1.136 The fire.**
+  - **A full year passes (1.136.1);** Purocana is pleased.
+  - **Yudhiṣṭhira: "Burn the armoury, burn Purocana, and *leave six living beings here* (ṣaṭ prāṇino nidhāyeha); let us flee unseen" (1.136.4).**
+  - Kuntī gives a night feast to brāhmaṇas; women come, eat, drink and leave (1.136.5–6).
+  - **A Niṣāda woman with her five sons, "driven by fate", comes for food; they drink, lose their senses and sleep in the house "more dead than alive" (1.136.7–8).** *1474–*1476 (she was a friend or spy of Purocana) is star only.
+  - **On a windy night Bhīma sets fire where Purocana sleeps, then the door, then all round (1.136.9–10).** They enter the tunnel.
+  - The townspeople wake: "Purocana built it on Duryodhana's orders and burned it… **fie on Dhṛtarāṣṭra's partial heart**… the wretch burned himself too, as fate would have it" (1.136.11–14).
+  - Too sleepy and frightened to move fast, they are carried: **Bhīma takes Kuntī on his shoulder, the twins on his hips, and Yudhiṣṭhira and Arjuna by the hands, breaking trees with his chest (1.136.17–19).**
+  - **App. 85 (Vidura's trusted man with a machine-boat with flags on the Gaṅgā, his password, and the crossing) is NOT CE.**
+- **1.137 The aftermath.**
+  - At dawn the citizens find the lac house and Purocana burned. **They blame Duryodhana, "with Dhṛtarāṣṭra's knowledge", and say "Bhīṣma, Droṇa, Vidura, Kṛpa have not followed dharma" (1.137.3–6).**
+  - They find the Niṣādī and her five sons burned. **The digger, clearing the ashes, covers the tunnel mouth (1.137.7–8).**
+  - **Dhṛtarāṣṭra weeps: "Today my brother Pāṇḍu has died" (1.137.11).** He orders the funeral rites; water offerings; wailing (1.137.12–15).
+  - **"Vidura grieved only a little, for he knew more" (1.137.16).** *1488 ("Dhṛtarāṣṭra inwardly glad") is star only. **App. 86 (Bhīṣma's lament; Vidura confiding the escape to Bhīṣma) is NOT CE.**
+  - The Pāṇḍavas go south fast, finding the way at night by the stars, into deep forest. Tired, thirsty and blind with sleep, they say: "Carry us again, Bhīma" (1.137.17–23).
+- **1.138 Bhīma's night watch.**
+  - Bhīma's march shakes the forest. **They cross distant rivers "by arm-swimming" and travel in disguise for fear of the Dhārtarāṣṭras (1.138.4).** Kuntī's "I am mother of five, yet I burn with thirst" is *1503, star only.
+  - A vast banyan. Bhīma follows the cries of sārasa birds to a lake a gavyūti away and brings water soaked in his upper cloth (1.138.10–13).
+  - **His lament over the sleepers (1.138.15–29):** Kuntī, "sister of Vasudeva", daughter-in-law of Vicitravīrya, on bare ground; Yudhiṣṭhira, fit for the three worlds; Arjuna, dark as a cloud; the twins like the Aśvins. **"He who has no jealous kin lives happy like the lone tree of a village, worshipped by all."** "We were exiled, not burned, by Dhṛtarāṣṭra and his sons."
+  - *1515 ("you live only because Yudhiṣṭhira hasn't ordered me") is star only. Bhīma stays awake on guard (1.138.30).
+- **1.139–1.142 Hiḍimba.**
+  - The man-eater Hiḍimba on a śāla tree smells humans and sends his sister (1.139.1–10).
+  - **Hiḍimbā sees Bhīma awake and falls in love: "a woman's love for her husband outweighs her love for a brother" (1.139.15).** She takes a lovely human form and warns him. **She calls Kuntī "bṛhatī śyāmā"** (tall and dark) and offers to fly him alone to the mountains (1.139.20–26).
+  - **Bhīma: "Who would leave his sleeping mother and brothers as a rākṣasa's food to satisfy lust?" (1.139.27).** He refuses to wake them out of fear (1.139.29–32).
+  - Hiḍimba sees her in human form, calls her **"unchaste"** and rushes to kill her (1.140.1–14). **Bhīma: "you may not kill a woman, and she is sinned against, not sinning" (1.141.1–6).** He drags Hiḍimba **eight bow-lengths away so the sleepers are not woken (1.141.19)**; they smash trees.
+  - The others wake. **Kuntī asks the beautiful stranger who she is; Hiḍimbā tells all and calls Bhīma "my husband" (1.142.1–9).**
+  - **Arjuna offers to help twice. "Dawn is the raudra muhūrta, rākṣasas grow strong at the twilights — don't play with him" (1.142.18–23).** Bhīma whirls Hiḍimba a hundred times, kills him "like a beast", and breaks him in the middle (1.142.24–30).
+- **1.143 Hiḍimbā and Ghaṭotkaca.**
+  - **Bhīma: "rākṣasas take revenge by deceit — go the way your brother went." Yudhiṣṭhira: "never kill a woman; dharma is above life" (1.143.1–3).**
+  - Hiḍimbā to Kuntī: the pangs of love; she has left her kin; she will die if rejected; she will carry them whenever remembered. **She argues āpad-dharma: "in distress one should save life by any means; dharma that saves life is the life-giver" (1.143.5–15).**
+  - **Yudhiṣṭhira's terms: "Bhīma will be with you by day until sunset, after his bath, prayers and rites; bring him back every night" (1.143.16–18).**
+    - **"Until you bear a son" is App. 88 / *1561, NOT CE.**
+    - App. 87 (a prophecy; Śālihotra's lake and tree) is not CE.
+  - They roam mountains, rivers, sea-shores, Mānasa and the Guhyaka realms (1.143.19–26).
+  - **Ghaṭotkaca is born at once: "rākṣasīs conceive and give birth the same day" (1.143.27–32).** He has terrible eyes and a big mouth, and is a youth within the hour. **He is bald, his head like a pot, so "Ghaṭa-utkaca" (1.143.33–34).** *1566 ("seven months") is star.
+  - **The agreed term ends and Hiḍimbā goes; Ghaṭotkaca promises to come when remembered and goes north (1.143.36–37).**
+  - **"Indra created him as the counter to Karṇa's śakti" (1.143.38) — CE.** Kamalapālikā / "Ahilāvatī" (*1585) is star.
+- **1.144 To Ekacakrā.**
+  - Matted hair, bark and skins. They pass Matsya, Trigarta, Pañcāla and Kīcaka lands, reciting the Veda (1.144.1–4).
+  - **Vyāsa: "I knew of this. Men favour the unfortunate and the young, so my affection for you is greater now" (1.144.6–10).**
+  - He settles them in a brāhmaṇa's house at Ekacakrā. **He comforts Kuntī as "jīvaputri" and foretells the Rājasūya and Aśvamedha (1.144.13–18).**
+- **1.145–1.147 The brāhmaṇa's house.**
+  - They live by begging. **Kuntī divides the alms: half to Bhīma, half to the rest (1.145.6).** *1593 (the potter's pot) is star.
+  - One day, with Bhīma at home, Kuntī hears wailing: **"A man is one whose service is never lost on him — let us repay" (1.145.14).**
+  - **The brāhmaṇa's lament (1.145.20–40):** life is hollow as a reed; he couldn't move his wife from her ancestral home; he cannot give up wife, son or daughter, and if he dies they die.
+  - **The wife offers herself (1.146):** a widow is prey "like meat thrown on the ground"; **"the wise say women are not to be killed, and rākṣasas know dharma" (1.146.29–30)**; **"for a man, many wives are no adharma; for a woman a second husband is" (1.146.34).**
+  - The daughter offers herself: "use me as a raft" (1.147.3–18).
+  - **The small son, with a blade of grass: "With this I'll kill the man-eater!" — they smile through tears (1.147.20–22).** Kuntī steps in (1.147.24).
+- **1.148 Baka.**
+  - **Baka is lord of the land and in return protects it from enemies (1.148.3–5).** His wage is a cart of rice, two buffaloes and the man who brings them, each household in turn after many years. Evaders are eaten with their families (1.148.6–8).
+  - **The king in Vetrakīyagṛha is weak and does nothing (1.148.9).** Brāhmaṇas are "like birds" and live anywhere. App. 91 (more on the compact) and *1627 ("the 13th year") are not CE.
+- **1.149–1.150 Kuntī's offer and Yudhiṣṭhira's anger.**
+  - **Kuntī: "I have five sons; one will go" (1.149.3).** The brāhmaṇa refuses: he won't trade a brāhmaṇa-guest's life for his own (1.149.4–12).
+  - **Kuntī: "No son is less dear to me, even if I had a hundred. But this son is strong and mantra-siddha; I've seen him kill many rākṣasas. Tell no one, or people will pester my sons for the power" (1.149.13–18).**
+  - **Yudhiṣṭhira reads the task in Bhīma's face and rebukes his mother (1.150.5–11):** "This is near suicide… Bhīma, on whose arms we sleep, whom Duryodhana and Śakuni lose sleep over, who saved us from the lac house… has misfortune clouded your mind?"
+  - **Kuntī:** "we must repay." Bhīma carried them all from Vāraṇāvata and has **"the strength of ten thousand elephants" (1.150.15)**. **"As a newborn he fell from my lap onto a rock and shattered it" (1.150.17).** On the kṣatriya's duty to protect every varṇa (1.150.20–24), "Vyāsa taught me this" (1.150.25).
+  - Yudhiṣṭhira: "well done — but make the brāhmaṇa keep it secret" (1.150.27).
+- **1.151 Baka killed.**
+  - **Bhīma goes to the forest and eats Baka's food, calling him by name (1.151.2).**
+  - **Baka strikes his back with both arms; Bhīma doesn't look up and keeps eating (1.151.10–11).** Then he washes. **He catches the hurled tree in his left hand, laughing (1.151.14)**; a tree-fight strips the area (1.151.16–17).
+  - **Knee on his back, right hand on his neck, left on his waist-cloth, he bends him double; Baka vomits blood (1.151.22–24).**
+  - NOT CE:
+    - **App. 92 (a feast first; the cart pulled by bullocks with music; townsfolk following);**
+    - App. 93 (wrestling details);
+    - App. 94 / 95 (Jñānasāgara; the matsya-yantra; a Phālguna date).
+- **1.152 Ekacakrā freed.**
+  - **Baka's kin agree never again to kill humans, "or die like Baka" (1.152.2–4).** **Bhīma leaves the corpse at the town gate and goes unseen (1.152.6).**
+  - The townspeople find it. **The brāhmaṇa shields them: "a mantra-siddha brāhmaṇa took the food" (1.152.14–17).** A festival in honour of brāhmaṇas follows.
+
+### Ganguli vs CE
+- **CXXXIX (=1.127):** close to CE. Kuntī "very pleased" matches 1.127.22.
+- **CXL (=1.128): App. 78 printed as main text:** Arjuna waiting outside "at a distance of a mile"; the Kaurava rout; Bhīma's elephant slaughter; the Satyajit duel; the leap onto Drupada's chariot; "slay not his soldiers". In CE only the brief capture and Droṇa's speech stand.
+- **CXLI: App. 80 printed as main text:** Yudhiṣṭhira made heir-apparent; Bhīma trained by Balarāma; **Droṇa's Brahmaśiras speech and the fee "fight me when I fight you"**; the Sauvīra / Yavana / east / south campaigns; "Dhṛtarāṣṭra's sentiments suddenly poisoned".
+- **CXLII: App. 81 printed as main text:** the whole Kaṇika lecture, including the jackal-tiger-mouse-wolf-mongoose fable.
+- **CXLIII opening: App. 81's tail printed as main text:** a summary in which Vidura gives Kuntī a boat and the Pāṇḍavas cross the Gaṅgā. The CE text resumes at "Janamejaya said…" (= 1.129).
+- **CXLIV:** "recollecting everything that Kanika had said" points to App. 82 / *1444. Otherwise this is CE 1.130.
+- **CL (=1.136.4): mistranslation that matters.** Ganguli: "Setting fire to the arsenal and burning Purochana to death and *letting his body lie here*, let us, six persons, fly hence."
+  - CE: "*ṣaṭ prāṇino nidhāyeha* dravāmo 'nabhilakṣitāḥ" means **"leaving six living beings here, let us flee unseen"**. That is a plan to leave six bodies, and a Niṣādī with five sons then arrives.
+  - Ganguli turns a deliberate decoy plan into a head-count of the escapees.
+- **CLI: App. 85 printed as main text** (Vidura's boatman, the machine-boat with flags, the password, the crossing).
+- **CLII:** "aided by the strength of the boatmen's arms… favourable wind" continues the App. 85 / 86 boat motif. CE 1.137.17 says only "they went south swiftly". The digger covering the hole, Dhṛtarāṣṭra's "Pāṇḍu died today" and Vidura's small grief are CE.
+- **CLIII: *1503 printed as main text** (Kuntī: "I am the mother of five… burning with thirst") and ***1515** ("ye are alive yet only because Yudhishthira doth not command me").
+- **CLV:** "dragged him… full thirty-two cubits" is Ganguli's conversion of CE's 8 dhanus (1 dhanus = 4 hastas). Fine.
+- **CLVII: *1561 / App. 88 printed as main text** (Bhīma: "I will stay with thee until thou obtainest a son"). In CE the only terms are Yudhiṣṭhira's: by day, home by night.
+- **CLIX–CLXVI (Baka):** close to CE. Ganguli does **not** print App. 92–95 (the bullock cart with music, the feast scene, the matsya-yantra).
+
+### For the film (CE-only)
+- **Drop:**
+  - the Drupada battle set-piece (App. 78; CE gives one line and Droṇa's speech);
+  - the Kaṇika lecture (App. 81);
+  - Vidura's boat and boatman (App. 85);
+  - Bhīṣma's lament for the "dead" Pāṇḍavas (App. 86);
+  - Bhīma's "until you bear a son" (App. 88).
+- **Keep (all CE):**
+  - **Bhīma's dog-and-sacrificial-cake insult, Karṇa looking up at the Sun, Duryodhana's "rivers and heroes" speech, and Kuntī's secret joy.** Yudhiṣṭhira privately concludes Karṇa has no equal. These seed the whole Karṇa arc.
+  - **Droṇa's revenge speech** ("a non-king can't be a king's friend — so now we are equals") and **Drupada's silent oath to get a son**.
+  - **Dhṛtarāṣṭra's "this is in my heart too, but it's sinful to say"** — the key line for his character.
+  - **Duryodhana's map of the court:** Bhīṣma neutral; Aśvatthāman → Droṇa → Kṛpa; Vidura "lives on our money".
+  - **Vidura's riddle on the road, and Kuntī asking what it meant.** A ready-made two-hander.
+  - **The house "named Śiva but inauspicious"; Yudhiṣṭhira smelling fat and lac; "he has a treasury, we have none".**
+  - **A whole year of pretending** (1.136.1). Time can pass on screen.
+  - **"Leave six living beings here" (1.136.4).** CE makes the decoy deliberate. The Niṣādī and her five sons come "driven by fate" and drink. The film must decide how to play Yudhiṣṭhira's line. In CE it stands without comment.
+  - **Bhīma carrying all five** (mother on shoulder, twins on hips, two by the hands); **rivers crossed by swimming, no boat**; the night march by the stars.
+  - **The citizens blaming Bhīṣma, Droṇa, Vidura and Kṛpa; Dhṛtarāṣṭra's "Pāṇḍu died today"; Vidura's small grief "because he knew more".**
+  - **Bhīma's banyan lament and the "lone village tree" line.**
+  - **Hiḍimbā:**
+    - "love for a husband outweighs love for a brother";
+    - she calls Kuntī "tall and dark";
+    - Bhīma refuses to leave his sleeping family;
+    - he drags the fight away so they won't wake;
+    - Arjuna's dawn warning;
+    - Yudhiṣṭhira's "never kill a woman";
+    - her āpad-dharma plea;
+    - **day only, home by night**;
+    - Ghaṭotkaca born and grown within the hour, bald "pot-head";
+    - the narrator's line that he was made for Karṇa's śakti (a foreshadowing beat for Part III).
+  - **Vyāsa's "people favour the unlucky and the young".**
+  - **Ekacakrā:**
+    - Kuntī's "a man is one whose service isn't wasted";
+    - the family each offering themselves;
+    - **the boy with the grass blade**;
+    - Baka as "protector" of the land and the useless king;
+    - **Yudhiṣṭhira's furious rebuke of Kuntī** and her rock-shattering-newborn reply;
+    - **Bhīma eating Baka's meal while being hit**, catching the tree left-handed, laughing;
+    - the corpse at the gate;
+    - the brāhmaṇa's cover story.
+
+### Checked
+- 1.150.14 in the master L1 reads "bhīṣmasya vikrāntaṃ … jatugṛhe". The independent BORI e-text reads **"bhīmasya"**, which the context needs. This is one of the 33 P01 letter typos already listed by the integrity pass. Read it as Bhīma.
