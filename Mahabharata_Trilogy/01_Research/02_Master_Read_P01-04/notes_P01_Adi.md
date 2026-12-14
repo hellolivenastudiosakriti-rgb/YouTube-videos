@@ -607,3 +607,287 @@ Parikṣit's death is all CE and very cinematic:
   - A boy's three words, "tiṣṭha, tiṣṭha, tiṣṭha", freezing Takṣaka mid-air.
 - **Indra dropping Takṣaka on screen is variant-only (*0446).** For CE-strict, show the priests seeing Takṣaka fall alone and saying "the Vajra-holder has let him go".
 - **The frame device is CE 1.53.31:** Vyāsa's Bhārata is told "in the intervals of the rite". The sarpasattra can be the trilogy's frame. The Ganesha-dictation frame cannot (see Block 1).
+
+---
+
+## Block 9 — Ādivaṃśāvataraṇa (CE 1.54–1.61) · Ganguli LIX–LXVII
+
+**Read:** L1 lines 5669–7360 · L2 lines 5216–6524.
+
+### What the CE says
+- **1.54** Vyāsa comes to the sarpasattra **with his pupils**.
+  - Recap of his origin: born of Kālī (Satyavatī) by Parāśara, son of Śakti, on a Yamunā island while she was still a maiden. He grew at once by his own will and split the one Veda into four (1.54.2–5).
+  - Janamejaya gives him a **golden seat, "as Indra to Bṛhaspati"**, with pādya, arghya and a cow, and asks: "How did the breach among them come about, and how was that world-ending war fought?" (1.54.19).
+  - **Vyāsa does not narrate. He tells Vaiśampāyana, "tell him all you heard from me"** (1.54.21–22).
+- **1.55** Vaiśampāyana's one-page summary of the epic.
+  - Poison to Bhīma (digested with his food).
+  - **Bound and thrown into the Gaṅgā at Pramāṇakoṭi**; black snakes bite him all over.
+  - Vidura as shield, "like Indra for the world".
+  - Lac house planned with **Vṛṣa (Karṇa) and Duḥśāsana**; tunnel dug on Vidura's word.
+  - Hiḍimba, then Ekacakrā "in brāhmaṇa guise", then Baka, then Pañcāla, then Draupadī. They return **after a year** (*parisaṃvatsaroṣitāḥ*, 1.55.22).
+  - Dhṛtarāṣṭra and Bhīṣma: "so there is no quarrel among brothers, go to Khāṇḍavaprastha" (1.55.23–24).
+  - Conquest of the quarters (1.55.28–29):
+
+    | Quarter | Pāṇḍava |
+    |---|---|
+    | East | Bhīma |
+    | North | Arjuna |
+    | West | Nakula |
+    | South | Sahadeva |
+
+  - "The earth shone as if with six suns."
+  - **Arjuna is sent to the forest "for some reason" and stays "one full year and one month"** (*saṃvatsaraṃ pūrṇaṃ māsaṃ caikaṃ*, 1.55.32). ⚠ This is the CE summary's own figure. The "twelve years" here is star *0477, and Ulūpī and Citrāṅgadā in the summary are star *0481. The main narrative (1.205 ff.) must decide the exile length; check there.
+  - Subhadrā; the Khāṇḍava fire; **Agni gives Gāṇḍīva, two inexhaustible quivers and the ape-marked chariot (*kapilakṣaṇa*)** (1.55.37); Maya saved, builds the sabhā; Duryodhana's greed; the dice "through Saubala"; 12 + 1 years; in the 14th year they ask for their own and don't get it, so war (1.55.39–41). The after-war summary (aśvamedha, mahāprasthāna) is star *0482.
+  - **App. 31 (not CE):** 18 ṛtviks faint from smoke after the sarpasattra; Janamejaya is blamed with brahmahatyā; a bodiless voice tells him to hear the Bhārata to be cleansed. **This frame is late; the CE frame is simply the intervals of the rite (1.53.31).**
+- **1.56** Janamejaya's six "why" questions. These are a ready-made thematic spine for the trilogy (1.56.4–10):
+  1. Why did the dharmic Pāṇḍavas kill the unkillable and still get praised?
+  2. Why did they bear the wrongs?
+  3. Why did Bhīma, strong as ten thousand elephants, hold back his anger?
+  4. **Why did Draupadī, able to burn them with a glance, not do so?**
+  5. Why did the twins and Arjuna follow Yudhiṣṭhira into the dice?
+  6. How did Arjuna, with Kṛṣṇa as charioteer, send whole armies to the next world alone?
+
+  Then the phalaśruti:
+  - "100,000 ślokas" (1.56.13).
+  - **"*jayo nāmetihāso 'yam*", "this history is called Jaya"** (1.56.19).
+  - Arthaśāstra, dharmaśāstra and mokṣaśāstra in one (1.56.21).
+  - **Vyāsa made it in three years, rising early every day** (1.56.32).
+  - **1.56.33 "*dharme cārthe ca kāme ca mokṣe ca bharatarṣabha / yad ihāsti tad anyatra yan nehāsti na tat kva cit*" — CE confirmed** (closes the Part 0 bible check).
+  - The "4 months of the rainy season", "Mahādeva, Devī, Kārttikeya" lines are star *0494/*0495. The "Rājasūya and aśvamedha fruit", "Meru" and "giving a copy = giving the earth" lines are App. 32, 33 and 34.
+- **1.57 Uparicara Vasu → Satyavatī → Vyāsa; then a roll-call of births.**
+  - Indra stops Vasu's tapas and gives him: Cedi; a **crystal sky-chariot**; the never-fading **Vaijayantī / "Indra's garland"** (no weapon wounds him in battle while he wears it); and a **bamboo pole**. That pole is the origin of the **Indra-festival** of raising the pole (1.57.17–20). At this festival "**Śaṃkara is worshipped in laughing form** (*hāsyarūpeṇa*)" (1.57.21).
+  - Vasu's five sons: **Bṛhadratha of Magadha** (Jarāsaṃdha's line), Pratyagraha, Kuśāmba (Maṇivāhana), Macchilla, Yadu.
+  - The mountain Kolāhala, "lusting", blocks the river Śuktimatī. Vasu kicks a hole in it. The river's twins: the boy becomes **Vasu's general** and the girl, **Girikā**, his wife (1.57.32–35).
+  - Girikā is in season, but the pitṛs order Vasu to hunt deer. He remembers her and his seed falls. He catches it **on a leaf** (1.57.39c), charms it, and sends it by a hawk. A second hawk thinks it is meat; they fight beak to beak and the seed falls into the Yamunā. **Adrikā, an apsaras cursed into a fish,** swallows it (1.57.40–48).
+  - Fishermen catch her in the 10th month. Inside are human twins: the boy becomes **King Matsya** (Virāṭa's line); the girl, **smelling of fish**, is given to the fisherman (dāśa). The apsaras is freed (1.57.49–54).
+  - **Satyavatī ferries her father's boat. Parāśara, on pilgrimage, desires her.** She says "the ṛṣis on both banks will see". He makes **fog**. She says "I'm a maiden under my father's rule; how can I go home?" He says "you'll stay a maiden; ask a boon". **She chooses a fragrant body**, and becomes Gandhavatī or Yojanagandhā (1.57.56–68).
+  - **She gives birth the same day on the Yamunā island.** The son says **"Remember me when there is need and I will come"** (1.57.70). He is Dvaipāyana, "the one left on the island" (1.57.71). He becomes Vyāsa by dividing the Vedas, and teaches **Sumantu, Jaimini, Paila, Śuka and Vaiśampāyana** the Vedas "with the Mahābhārata as fifth" (1.57.74–75).
+  - **Not CE (App. 35–39):** Satyavatī's past life as Acchodā; Parāśara's long dharma debate; a formal wedding with Vasiṣṭha, Arundhatī and Yājñavalkya; the newborn Vyāsa growing to 7 and **scolding his mother**, then embracing her; the dāśa-king asking where her fragrance came from. **Do not use any of these as CE.**
+  - Births in brief (1.57.76–104):
+    - Bhīṣma from the Vasus' seed in Gaṅgā.
+    - **Aṇīmāṇḍavya,** impaled as a supposed thief, asks Dharma why. Answer: as a child he pierced **a little bird with a reed**. He curses Dharma to be born a śūdra, and Dharma becomes **Vidura** (1.57.77–81).
+    - **Saṃjaya, "like a muni", son of the sūta Gavalgaṇa** (1.57.82a).
+    - **Karṇa, from Sūrya in the maiden Kuntī, born with armour and earrings** (1.57.82).
+    - Viṣṇu born of Vasudeva in Devakī, followed by a long Nārāyaṇa hymn.
+    - Sātyaki and Kṛtavarman.
+    - **Droṇa from Bharadvāja's seed in a droṇī (trough).**
+    - **Kṛpa and Kṛpī from Śaradvat Gautama's seed on a reed clump.**
+    - **Dhṛṣṭadyumna from the fire "for Droṇa's death, with his bow"**, and **Kṛṣṇā from the altar.**
+    - **Śakuni and Gāndhārī, children of Subala**, "skilled in profit"; Subala's line is "destroyer of dharma, from the gods' anger" (1.57.93).
+    - Dhṛtarāṣṭra and Pāṇḍu from Vyāsa (1.57.95). Vidura's Vyāsa-paternity in this verse is star *0527; CE has it via Aṇīmāṇḍavya.
+    - The Pāṇḍavas and their gods; **100 sons plus Yuyutsu "karaṇa"**. The named list of 11 is star *0528.
+    - Abhimanyu; the five Draupadeyas: **Prativindhya (Yudhiṣṭhira), Sutasoma (Bhīma), Śrutakīrti (Arjuna), Śatānīka (Nakula), Śrutasena (Sahadeva)**.
+    - Ghaṭotkaca.
+    - **Śikhaṇḍin: Drupada's daughter made male by the yakṣa Sthūṇa** (1.57.104).
+- **1.58**
+  - **Rāma Jāmadagnya empties the earth of kṣatriyas 21 times.** The kṣatriya widows conceive by brāhmaṇas in season, and a new kṣatriya line rises: a golden Kṛta age.
+  - Then **asuras defeated in heaven are born as kings** and as animals. The Earth cannot bear them and goes to Brahmā. Brahmā orders the gods, gandharvas and apsarases to **be born "by portions" to make war**. Indra asks Nārāyaṇa, and Hari says "so be it" (1.58.51).
+- **1.59–1.60** Cosmic genealogy:
+  - Brahmā's 6 mind-born sons; Dakṣa's 13 daughters to Kaśyapa.
+  - 12 Ādityas, Viṣṇu the youngest and best.
+  - Hiraṇyakaśipu → Prahrāda → Virocana → Bali → Bāṇa.
+  - Danu's 40 sons, Rāhu, Vṛtra, Śukra.
+  - The 11 Rudras, 8 Vasus, Viśvakarman, Dharma from Brahmā's breast; Bhṛgu → Cyavana → Aurva → Ṛcīka → Jamadagni → Rāma.
+  - Lakṣmī; Adharma, Nirṛti and Mṛtyu.
+  - Birds and beasts: Tāmrā; Krodhavaśā's nine daughters; Surabhi's daughters; Sampāti and Jaṭāyu.
+- **1.61 Aṃśāvataraṇa: who is whose portion (CE).** ✓ checked line by line.
+
+  | Portion of | Incarnates as | Ref |
+  |---|---|---|
+  | Vipracitti | **Jarāsaṃdha** | 1.61.4 |
+  | Hiraṇyakaśipu | **Śiśupāla** | 1.61.5 |
+  | Saṃhrāda | **Śalya** | 1.61.6 |
+  | Anuhrāda | **Dhṛṣṭaketu** | 1.61.7 |
+  | Bāṣkala | **Bhagadatta** | 1.61.9 |
+  | Ayaḥśiras and 4 others | the five Kekaya kings | 1.61.10–11 |
+  | Ekacakra | Prativindhya (a king, not the Draupadeya) | 1.61.22 |
+  | the Krodhavaśa gaṇa | **Dantavaktra, Rukmin, Ekalavya** and others | 1.61.54–61 |
+  | **Bṛhaspati** | **Droṇa** | 1.61.63 |
+  | **Mahādeva, Antaka, Kāma and Krodha fused** | **Aśvatthāman** | 1.61.66 |
+  | the 8 Vasus (by Vasiṣṭha's curse and Indra's order) | Gaṅgā's sons; **Bhīṣma the youngest, who fought Rāma Jāmadagnya** | 1.61.68–70 |
+  | the Rudras | **Kṛpa** | 1.61.71 |
+  | **Dvāpara** (the yuga) | **Śakuni** | 1.61.72 |
+  | the Maruts | **Sātyaki, Drupada, Kṛtavarman, Virāṭa** | 1.61.73–76 |
+  | the gandharva **Haṃsa**, son of Ariṣṭā | **Dhṛtarāṣṭra**, "born blind from his mother's fault and the ṛṣi's anger" | 1.61.77–78 |
+  | *atres … putram* | **Vidura** — note this differs from 1.57.81 (Dharma); the film should follow 1.57.81 and the later narrative | 1.61.79 |
+  | **Kali** | **Duryodhana**, "hated by the world… who fanned the world-ending feud" | 1.61.80–81 |
+  | the **Paulastyas (rākṣasas)** | the hundred brothers | 1.61.82–83 |
+  | Dharma, Vāta, Indra, Aśvins | the five Pāṇḍavas | 1.61.84–85 |
+  | **Varcas, Soma's son** | **Abhimanyu** | 1.61.86 |
+  | Agni | **Dhṛṣṭadyumna** | 1.61.87 |
+  | a **rākṣasa** | **Śikhaṇḍin**, "man-woman" | 1.61.87 |
+  | the **Viśvedevas** | the Draupadeyas | 1.61.88 |
+  | **Sūrya** | Karṇa | 1.61.89 |
+  | Nārāyaṇa | Vāsudeva | 1.61.90 |
+  | **Śeṣa** | Baladeva | 1.61.91 |
+  | **Sanatkumāra** | Pradyumna | 1.61.91 |
+  | the apsarases | Kṛṣṇa's **16,000 wives** | 1.61.93–94 |
+  | **Śrī** | **Draupadī**: "a portion of Śrī was born, for love, on earth, in Drupada's family, a maiden from the altar" | **1.61.95** |
+  | **Siddhi and Dhṛti** | **Kuntī and Mādrī** | 1.61.98 |
+  | **Mati** | **Gāndhārī** | 1.61.98 |
+
+  - Draupadī's description (1.61.96–97): neither short nor tall, blue-lotus fragrance, long lotus eyes, long dark hair, gleaming like a vaiḍūrya (beryl) gem, "who churns the hearts of five men".
+  - **Not CE in 1.61:**
+    - Kaṃsa = Kālanemi (*0559).
+    - **Pāṇḍu's portion** (*0560/*0561). CE gives Pāṇḍu none.
+    - Ghaṭotkaca's origin (*0562).
+    - **Rukmiṇī = Śrī and Draupadī = Śacī** (*0566). This is a variant that *replaces* the CE identification.
+    - **Soma's 16-year compact for Abhimanyu with the cakravyūha prophecy (App. 42).**
+    - **Karṇa's full birth story here (App. 43)**: Durvāsas' mantra, the river, Adhiratha and Rādhā, Indra taking the armour, Vasuṣeṇa → Vaikartana. Karṇa's story is told in CE later (1.104); check it there.
+    - The list of Dhṛtarāṣṭra's 100 sons by name (App. 41).
+
+### Ganguli vs CE (LIX–LXVII)
+- **LXI (= 1.55):**
+  - Ganguli prints star *0473, *0476 and *0477.
+  - "Arjuna lived in the woods for **eleven years and months**" matches neither CE (1 year 1 month) nor *0477 (12 years).
+  - **"war-chariot bearing the figure of Garuda on its standard"** is wrong; CE 1.55.37 *kapilakṣaṇa* means the **ape**-marked chariot.
+  - The bracket "burning the medicinal plants to cure Agni's indigestion" is Ganguli's own gloss.
+- **LXII (= 1.56):** Ganguli prints star *0485–*0495 and **App. 32–34** as continuous main text: the Mahādeva/Pārvatī/Kārttikeya line, the Rājasūya and aśvamedha fruit, Meru, and "the gift of a copy equals the whole earth".
+- **LXIII (= 1.57):**
+  - **"the god (Indra) assuming the form of a swan came himself"** — CE 1.57.21 reads *hāsyarūpeṇa śaṃkaraḥ*, "Śaṃkara in laughing form". Ganguli follows a *haṃsa*-reading and changes the god.
+  - **"pierced a little fly on a blade of grass"** — CE 1.57.78: a little **bird** (*śakuntikā*) with a **reed** (*iṣīkā*).
+  - **Saṃjaya's birth (1.57.82a) is dropped.** Ganguli's "the Suta was born of Kunti" fuses Saṃjaya and Karṇa.
+  - The spring-forest/kokila passage is star *0513. The leaf (CE 1.57.39) is omitted.
+  - He prints *0527 (Vidura from Vyāsa) and *0528 (the 11 mahārathas).
+- **LXIV (= 1.58):**
+  - **Reverses the meaning of 1.58.36.** CE: "neither wind nor nāgas nor mountains *could* bear the earth". Ganguli: their united strength "became capable of supporting the earth".
+  - "clad in purple" for *pītavāsas* (yellow-robed).
+- **LXVII (= 1.61):** Ganguli prints as main text:
+  - **Kaṃsa = Kālanemi** (*0559).
+  - **Pāṇḍu's description** (*0560).
+  - **Soma's 16-year compact** (App. 42).
+  - **Karṇa's birth and armour story** (App. 43).
+  - The **100 names** (App. 41).
+  - **"Rukmiṇī = Śrī, Draupadī = Śacī"** (*0566), which contradicts CE 1.61.95 (Draupadī = Śrī).
+
+### For the film (CE-only)
+- **Draupadī as Śrī (Lakṣmī) is CE 1.61.95.** "Draupadī = Śacī" is variant-only. Flag any bible that uses Śacī.
+- **Satyavatī's origin is cinematic and CE:**
+  - The hawks fighting over the seed; the fish-apsaras; the twins in the fish.
+  - The fisher-girl ferrying Parāśara; the fog; her terms (stay a maiden, and fragrance).
+  - The same-day birth of Vyāsa, and his promise "remember me and I'll come".
+  - That promise sets up the niyoga later.
+- **Vyāsa telling his mother off at birth is App. 37. Do not use it as CE.**
+- **"Abhimanyu will live 16 years / cakravyūha / half a day" is App. 42.** Don't present the Soma bargain as CE.
+- **Śakuni = Dvāpara and Duryodhana = Kali (1.61.72, 1.61.80)** can be used as CE. Aśvatthāman's fused portion (Mahādeva, Antaka, Kāma, Krodha) is CE too.
+- **Arjuna's exile:** in the CE summary it is 1 year 1 month; settle it at 1.205–1.210.
+
+---
+
+## Block 10 — Śakuntalā and the Paurava line (CE 1.62–1.70) · Ganguli LXVIII–LXXV
+
+**Read:** L1 lines 7361–8825 · L2 lines 6525–7397.
+
+### What the CE says
+- **Name:** CE spells the king **Duḥṣanta** (*duHSanta*). Ganguli and later tradition spell it "Dushmanta/Duṣyanta". Pick one for the film; CE = Duḥṣanta.
+- **1.62** Duḥṣanta's ideal reign: no varṇa-mixing, no theft, famine or disease; he could lift Mandara with its forests.
+- **1.63** The royal hunt.
+  - Women on palace roofs shower flowers.
+  - The army devastates a dry forest: deer collapse at dried rivers, soldiers roast them, and wounded elephants trample soldiers (1.63.21–25).
+  - *Visual note:* the CE hunt is **brutal**, not idyllic.
+- **1.64** The king, alone and hungry, crosses a barren plain into a flowering forest. He finds **Kaṇva Kāśyapa's āśrama on the Mālinī**, which echoes with Ṛg, Yajus, Sāman and Atharvan recitation and with debaters, logicians and even **lokāyatikas** (1.64.37). He leaves the army at the forest gate and goes in with his minister and purohita, **removing his royal insignia** (1.64.29).
+- **1.65**
+  - He leaves the ministers too and calls out **"ka iha?", "Who is here?"** (1.65.2).
+  - **Śakuntalā comes out "like Śrī in bodily form", in an ascetic's dress.** She welcomes him with seat, pādya and arghya, and says, smiling, "what can be done?" (1.65.3–6).
+  - "Father has gone to fetch fruit; wait a moment" (1.65.9).
+  - He asks who she is and says "you've stolen my heart at first sight" (1.65.12–13).
+  - She says "Kaṇva's daughter". He says "Kaṇva is celibate, so how?" (1.65.16–17).
+  - **She herself tells her birth story,** as she once heard Kaṇva tell it to a visiting ṛṣi (1.65.18 ff.).
+  - Indra fears Viśvāmitra's tapas and orders Menakā to seduce him. **Menakā is terrified** and lists Viśvāmitra's deeds: he took Vasiṣṭha's sons; was born a kṣatriya and became a brāhmaṇa by force; made the Kauśikī river; Mataṅga (a royal sage turned hunter) fed his wife during a famine, and the river Pārā; he even made Indra flee from the Soma; he created a counter-set of nakṣatras.
+  - She asks for the **Wind to blow her garment away and Kāma to help** (1.65.27–42). The Triśaṅku lines are star *0598/*0599.
+- **1.66**
+  - The wind lifts her moon-white garment. She runs, "smiling and abashed", to catch it. Viśvāmitra sees her bare and desires her. **They live together "a long time, as if one day"** (1.66.3–7).
+  - Śakuntalā is born on a Himālayan slope by the Mālinī. **Menakā leaves the newborn and returns to Indra.**
+  - **Birds (*śakunta*) guard the baby** from predators. Kaṇva finds her while going to bathe.
+  - "The body-giver, the life-saver and the food-giver are all fathers" (1.66.13). **Name: Śakuntalā, "protected by śakuntas"** (1.66.14).
+  - The birds' long speech to Kaṇva (*0604) and the "thousand years" of the affair (*0602) are star.
+- **1.67**
+  - Duḥṣanta offers gold, garments, earrings and the whole kingdom, and proposes **gāndharva marriage**.
+  - She says "wait for my father". He says **"the self is the self's own kin", so you can give yourself** (1.67.7).
+  - He lays out the **8 forms of marriage** and that gāndharva and rākṣasa are dharmic for a kṣatriya (1.67.8–13).
+  - **Her condition (1.67.16–17): "Promise truly — the son born of me shall be yuvarāja after you."** He says **"So be it" *without thinking it over* (*avicārayan*, 1.67.18)**, and promises to take her to his city.
+  - The marriage; he promises **to send a fourfold army** to bring her. He leaves **"thinking, what will the sage do when he hears?"** (1.67.22).
+  - The purohita performing a formal rite is star *0610. The long "your beauty" speech is App. 44.
+  - Kaṇva returns. She is too ashamed to go to him. He knows by divine sight and approves: "for a kṣatriya the gāndharva is the best… your son will rule the whole sea-girt earth, his wheel unstoppable" (1.67.24–29).
+  - **Her boon from Kaṇva: that the Pauravas be dharmic and never fall from kingship** (1.67.33).
+- **1.68**
+  - **She bears the son "after three full years"** (*triṣu varṣeṣu pūrṇeṣu*, 1.68.2, repeated by her at 1.68.58: "I bore him after three full years"). This is a **three-year pregnancy** in the CE. The pining and counting of days is star *0623.
+  - The boy has a lion's build, **wheel-marks on his palm** and a great head (1.68.4).
+  - **At six he catches tigers, lions, boars, elephants and buffaloes and ties them to trees round the āśrama, riding and taming them** (1.68.5–6). The āśrama dwellers name him **Sarvadamana, "tamer of all"** (1.68.7–8).
+  - Kaṇva: "It is time he were yuvarāja." He tells his pupils: **"Take her and her son to her husband today. A long stay with kin is not good for women; it ruins reputation, conduct and dharma"** (1.68.9–11). They go **to Gajasāhvaya (Hāstinapura)** (1.68.12).
+  - **NOT CE (App. 46–48):** Kaṇva's long farewell and the boy refusing to leave; the route via **Pratiṣṭhāna**; the sages turning back at the gate; the citizens mocking the ascetics and praising her beauty.
+  - She is admitted with the boy, "bright as the rising sun", and says: **"This is your son. Make him yuvarāja as you promised. Remember the compact at Kaṇva's āśrama"** (1.68.14–17).
+  - ★ **1.68.18: "Hearing her, the king, *though he remembered* (*smarann api*), said: 'I do not remember. Whose are you, wicked ascetic? I recall no tie of dharma, kāma or artha with you. Go or stay, as you like.'"**
+  - → **There is no ring, no Durvāsas curse and no fisherman in the CE.** Those are Kālidāsa's. In the epic, Duḥṣanta *knowingly* denies her.
+  - She stands like a post; her eyes go copper-red and her lips tremble. **She holds in the fire of her tapas** (1.68.20–22).
+  - **Her great speech (1.68.24–71):**
+    - "Your heart knows the truth. The ancient muni in the heart sees you" (1.68.25–27).
+    - **"Sun, moon, wind, fire, sky, earth, water, heart, Yama, day, night, the two twilights and Dharma know a man's deeds"** (1.68.29).
+    - **"If you refuse me, your head will split in a hundred pieces"** (1.68.35).
+    - *jāyā* is "she in whom he is born again"; *putra* is "rescuer from the hell put" (1.68.36–38).
+    - The wife as half the man, root of the three aims, "mother in sorrow" (1.68.39–46).
+    - **"Even ants carry their eggs and do not break them"** (1.68.54).
+    - "No touch is sweeter than a son's embrace" (1.68.55–57).
+    - **"A voice from the sky at his birth said he will perform a hundred horse-sacrifices"** (1.68.59).
+    - The birth mantra *aṅgād aṅgāt saṃbhavasi* (1.68.62).
+    - "**What evil did I do in a past life, abandoned by my kin as a child and now by you?**" (1.68.70).
+    - "**Fine, I'll go back. But do not abandon this boy**" (1.68.71).
+  - **Duḥṣanta's insults (1.68.72–80):**
+    - "Women are liars."
+    - "**Menakā** is pitiless and a *bandhakī* (loose); she dropped you like a used offering."
+    - "**Viśvāmitra**, a kṣatriya greedy for brahminhood, was lustful."
+    - "**You talk like a whore.**"
+    - "**The boy is too big, grown like a sāla trunk so fast.**"
+    - "I don't know you; go."
+- **1.69**
+  - Her answer:
+    - **"You see others' faults the size of mustard seeds, and your own the size of bilva fruits, and still don't see them"** (1.69.1).
+    - "Menakā is among the gods. **My birth is higher than yours: you walk the earth, I move in the sky**" (1.69.2–4).
+    - The **ugly man and the mirror**; the **swine picks filth, the haṃsa separates milk from water** (1.69.6–10).
+    - The five kinds of sons per Manu (1.69.18).
+    - **"Better a tank than a hundred wells… better a son than a hundred sacrifices, and better truth than a hundred sons. Weighed against a thousand horse-sacrifices, truth was heavier"** (1.69.21–22).
+    - "**There is no dharma higher than truth**" (1.69.24).
+    - "**Even without you, Duḥṣanta, my son will rule this four-cornered earth crowned by the Himālaya**" (1.69.27).
+  - **She leaves.** Then **a bodiless voice from the sky** speaks to the king in front of his ṛtviks, purohita, teachers and ministers (1.69.28–33): "**The mother is a bellows (*bhastrā*); the son is the father's** … **Bear (*bhara*) your son, Duḥṣanta; do not insult Śakuntalā** … Since you must bear him at our word too, **let his name be Bharata.**"
+  - The king, delighted: "**I knew him myself to be my son. If I had taken him on her word alone, people would have suspected, and he would not be held pure**" (1.69.35–36).
+  - He embraces the boy, smells his head, honours her as wife and says: "**Our union was hidden from the world; I did this to clear you, for people would think I joined you out of lust, and the boy is chosen for the throne.** The harsh words you said in anger I forgive, my love" (1.69.39–42).
+  - **Bharata becomes yuvarāja** (1.69.44). He becomes **cakravartin and sārvabhauma**. **Kaṇva** is priest at his *govitata* horse-sacrifice, and **Bharata gives Kaṇva a thousand padmas** (1.69.48).
+  - "**From Bharata comes the Bhāratī fame and the Bhārata line**" (1.69.49).
+- **1.70**
+  - Line of descent: Dakṣa → Vivasvat → Yama and Mārtaṇḍa → Manu. Manu's sons include **Ilā**; Purūravas is born of Ilā, "who was both his mother and his father".
+  - Purūravas robs the brāhmaṇas and is destroyed by their curse. He **brings the three fires from the gandharva world with Urvaśī**.
+  - Āyus → **Nahuṣa**, who makes the ṛṣis pay tax and **carry him like beasts** and **rules as Indra**. *(Nahuṣa becoming a python is star *0691.)*
+  - Yayāti's five sons:
+
+    | Mother | Sons |
+    |---|---|
+    | Devayānī | Yadu, Turvasu |
+    | Śarmiṣṭhā | Druhyu, Anu, Pūru |
+
+  - **The 1.70 summary of the exchange of old age:**
+    - Yayāti is aged by **Uśanas' (Śukra's) curse** and asks his sons to take his old age. All refuse except **the youngest, Pūru**.
+    - After **a thousand years** Yayāti, "still unsated", returns the youth: "**You are my heir; the line will be called Paurava**" (1.70.44–45). He crowns Pūru and dies in time.
+    - **The famous verse "*na jātu kāmaḥ kāmānām upabhogena śāmyati / haviṣā kṛṣṇavartmeva bhūya evābhivardhate*" is here only as star *0693**, as are the Viśvācī episode and the Bhṛgutuṅga fasting (*0694/*0695). The full Yayāti story follows (1.71–1.80); check there whether the verse is CE in 1.70–1.80 (see Block 11).
+
+### Ganguli vs CE (LXVIII–LXXV)
+- Ganguli's "Dushmanta" is the CE's **Duḥṣanta**.
+- **LXXII:** "a number of **vultures** sat around to protect it". CE has *śakunāḥ / śakuntāḥ* (birds). The vulture image is Ganguli's choice; "birds" is safer.
+- **LXXIV:** "**when the child was three years old**, he became like blazing fire". CE 1.68.2: she *gave birth* after three full years. Ganguli himself has her say "bearing him in my womb for full three years" a page later.
+- **LXXIV:** "the Ancient, Omniscient one (**Narayana**) liveth in thy heart" — CE 1.68.27 has *hṛcchaya muni purāṇa* (the ancient sage in the heart). The "Narayana" is Ganguli's gloss, repeated twice.
+- **LXXIV:** "Bharata gave unto Kanwa **a thousand gold coins**". CE 1.69.48 has *sahasraṃ padmānām* ("a thousand padmas", an astronomically large sum).
+- **LXXV:**
+  - Ganguli prints **star *0693** ("Truly, one's appetites are never satiated by enjoyment… like sacrificial butter…") and *0694/*0695 (Bhṛgu's mount, fasting, ascending with wives) as main text.
+  - "Ayus begat **four** sons". CE 1.70.23 lists five: Nahuṣa, Vṛddhaśarman, Raji, Rambha, Anenas.
+
+### For the film (CE-only)
+- **No ring, no curse.** CE Duḥṣanta is a king who remembers and denies. He sets up a public test, then claims he planned it all ("to clear you"). That is far darker and more political than Kālidāsa.
+- **Śakuntalā's court speech (1.68–69) is one of the great CE monologues:**
+  - mustard seed vs. bilva;
+  - "**my birth is higher than yours**";
+  - the witnesses list;
+  - "truth outweighs a thousand aśvamedhas";
+  - "**my son will rule even without you**".
+- **The name "Bharata" comes from a sky-voice: *bharasva*, "bear him".** That is the etymology of "Bhārata". It is a strong title moment if the trilogy opens with the dynasty.
+- **The child Sarvadamana tying lions and elephants to trees** is CE.
+- Keep the **3-year pregnancy** if CE-strict, or simply avoid stating the timeline.
+- "*Na jātu kāmaḥ…*" is **not CE at 1.70** (it is *0693). Verify 1.75 before quoting it as CE; the Part 0 bible claim is pending.
