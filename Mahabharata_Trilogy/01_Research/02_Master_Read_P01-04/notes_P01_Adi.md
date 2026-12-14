@@ -891,3 +891,350 @@ Parikṣit's death is all CE and very cinematic:
 - **The child Sarvadamana tying lions and elephants to trees** is CE.
 - Keep the **3-year pregnancy** if CE-strict, or simply avoid stating the timeline.
 - "*Na jātu kāmaḥ…*" is **not CE at 1.70** (it is *0693). Verify 1.75 before quoting it as CE; the Part 0 bible claim is pending.
+
+## Block 11 — CE 1.71–1.90 (Kaca, Devayānī, Śarmiṣṭhā, Yayāti, Aṣṭaka; Pūru genealogy) + Ganguli LXXVI–XCV
+
+### Read
+- L1 (HK) lines 8826–10961: every C, S, * and @ line of adhyāyas 1.71–1.90.
+- L2 (Ganguli) lines 7398–9130: sections LXXVI–XCV in full.
+
+### What the CE says
+- **1.71 Kaca and the saṃjīvanī**
+  - The devas send Kaca, Bṛhaspati's eldest son, to Śukra (Kāvya Uśanas), who revives the slain Dānavas with his *saṃjīvanī vidyā* (1.71.7–11). The devas' advice: win over **Devayānī**, because through her the vidyā can be got (1.71.13–14).
+  - Kaca asks to be Śukra's pupil for "**a thousand years**" of brahmacarya (1.71.18). He sings, dances and plays for Devayānī (1.71.22).
+  - After **500 years** (1.71.25) the Dānavas kill him while he herds cows and feed him to *śālāvṛkas* (jackals/wolves). Devayānī: "without him I will not live" (1.71.29). Śukra calls him back with "*ayam ehi*" (1.71.30–31).
+  - **CE has two killings, not three.** The second time they **burn him, powder him and give the ash to Śukra in his surā** (1.71.33). The "ground to paste and mixed in the ocean" killing is star *0701/*0702.
+  - Kaca speaks from inside Śukra's belly (1.71.41–43). Śukra: "**unless you are Indra in Kaca's form**, take the vidyā" (1.71.46). Kaca bursts out "**like the full moon**" and revives his guru (1.71.49–50).
+  - **Śukra's ban on surā for brāhmaṇas is CE** (1.71.52–55): a brāhmaṇa who drinks is a *brahmahan*.
+  - Total stay: **ten hundred years** (1.71.58).
+- **1.72 Devayānī's proposal and the two curses**
+  - Devayānī asks Kaca to marry her (1.72.5). He refuses: "**I lived where you lived — in Kāvya's belly; you are my sister by dharma**" (1.72.13–14).
+  - **Her curse:** "your vidyā will not bear fruit" (1.72.16).
+  - **His counter-curse:** "**no ṛṣi's son will ever take your hand**" (1.72.19). His vidyā will work in whoever he teaches (1.72.20). The devas honour him (1.72.22–23).
+- **1.73 The garments and the well**
+  - **Indra, as wind, mixes up the clothes** of the bathing girls (1.73.4). Śarmiṣṭhā (Vṛṣaparvan's daughter) takes Devayānī's garment by mistake (1.73.6).
+  - The quarrel: "**your father is the one who praises, begs and receives; mine is the one praised, who gives and does not receive**" (1.73.9–11). Śarmiṣṭhā **throws Devayānī into a well** and goes home thinking her dead (1.73.12–13).
+  - **Yayāti, hunting and thirsty**, finds her in the dry well (1.73.14–15). She gives him her **right hand** (1.73.20); he pulls her out and leaves (1.73.22–23).
+  - **At the well she does *not* propose in CE.** "You took my hand, so be my husband" there is star *0730. In CE she uses this argument only at the second meeting (1.76.20–21).
+  - Her maid **Ghūrṇikā** runs to Śukra (1.73.24–26). He finds her in the forest (1.73.28) and says "**people suffer for their own faults**" (1.73.29). His "I pour the rain, I feed the plants" speech is star *0744.
+- **1.74 Śukra on forgiveness; Devayānī refuses**
+  - Śukra: the one who bears insults conquers all; the true charioteer reins in anger (1.74.2); shed anger "**as a snake sheds old skin**" (1.74.4).
+  - Devayānī: "I know the difference — but I will not live among those who insult birth and conduct" (1.74.8–12). The famous "**a wound of words never heals**" verses are star *0753.
+- **1.75 Śukra's ultimatum; Śarmiṣṭhā becomes a slave**
+  - Śukra to Vṛṣaparvan: adharma "does not fruit at once, like a cow" but fruits in sons or grandsons (1.75.2). He names **Kaca's killing and the attempt on his daughter** (1.75.3–4) and threatens to leave.
+  - Vṛṣaparvan: "then we will enter the sea" (1.75.7). Śukra: "**appease Devayānī; my life is in her**" (1.75.9).
+  - **Devayānī's demand: Śarmiṣṭhā as her dāsī with a thousand maidens, to follow her wherever her father gives her in marriage** (1.75.14).
+  - Śarmiṣṭhā accepts for her kin's sake (1.75.18, 1.75.22). Devayānī taunts her once more (1.75.21).
+- **1.76 The second meeting and the marriage**
+  - A long time later: a picnic in the same forest, the girls **drinking madhu-mādhavī wine** (1.76.3). **Śarmiṣṭhā is massaging Devayānī's feet** when Yayāti arrives again (1.76.4–6).
+  - Devayānī: "be my friend and husband" (1.76.16). Yayāti refuses:
+    - "**Kings are not marriageable for your father's daughter**" (1.76.17).
+    - "**A brāhmaṇa is more dangerous than a snake or fire: a snake kills one, a brāhmaṇa kills whole kingdoms**" (1.76.22–25).
+  - She: "**no man ever held my hand before you**" (1.76.20–21). He: "only if your father gives you" (1.76.25).
+  - Śukra comes, gives her and **absolves Yayāti of the varṇa-saṃkara sin** (1.76.30–32). **The warning: honour Śarmiṣṭhā always, but "*mā cainām śayane hvayeḥ*" — never call her to your bed** (1.76.34).
+- **1.77 Śarmiṣṭhā asks for her season**
+  - She is housed **by the aśoka grove** (1.77.2). Devayānī bears a son (1.77.5).
+  - "**When a thousand years had passed**", Śarmiṣṭhā reaches her season and decides to choose the same husband (1.77.6–9). She meets Yayāti alone by the aśoka grove (1.77.10–13).
+  - **The five harmless lies (CE, 1.77.16):** in jest, to women, at a wedding, at risk of life, at loss of all wealth.
+  - Yayāti: "**a king who lies is ruined**" (1.77.18). She: "**the husband of my friend is my husband**" (1.77.19).
+  - Then his own vow: "**I give whatever is asked**" (1.77.20). Her clincher: "**wife, slave and son own nothing — what they get belongs to their master**; I am Devayānī's slave, and she is yours" (1.77.22–23).
+  - He agrees; she bears a son (1.77.24–27).
+- **1.78 Discovery and the curse of old age**
+  - Śarmiṣṭhā claims "**a ṛṣi**" fathered the boy, so bright she could not ask his name (1.78.3–6). Devayānī accepts and laughs (1.78.8).
+  - Sons: **Yadu, Turvasu** (Devayānī); **Druhyu, Anu, Pūru** (Śarmiṣṭhā) (1.78.9–10).
+  - Discovery: in the forest Devayānī asks the boys who their father is. **They point at Yayāti with their forefingers** (1.78.15). He does not welcome them in front of her, and they run crying to Śarmiṣṭhā (1.78.16).
+  - Devayānī storms off to Śukra (1.78.22–27): "*adharmeṇa jito dharmaḥ*".
+  - **Śukra's curse: old age will seize you** (1.78.30). Yayāti's defence: refusing a woman in her season is *bhrūṇahatyā* (1.78.31–34). Śukra: "you should have looked to me; you are a thief in dharma" (1.78.35). Old age falls on Yayāti at once (1.78.36).
+  - "**I am not sated with youth, with Devayānī**" (1.78.37). Śukra: **you may pass it to another**; the son who takes it will be king (1.78.38–41).
+  - The scene where Yayāti makes Devayānī drunk is star *0810.
+- **1.79 The five sons are asked**
+  - **Yadu** refuses (white beard, weakness, mocked by the young) → his line will not hold the kingship (1.79.5–7).
+  - **Turvasu** refuses → line cut off; he will rule over flesh-eaters, mlecchas and the like (1.79.10–13).
+  - **Druhyu** refuses ("the old enjoy no elephant, chariot, horse or woman") → he will be a "Bhoja", no king, in a land of rafts (1.79.17–19).
+  - **Anu** refuses ("the old eat like infants, unclean, miss the fire-offering") → his offspring die young (1.79.21–23).
+  - **Pūru**: "I will do as you say" (1.79.27–29). Yayāti blesses him (1.79.30).
+- **1.80 The thousand years and Pūru's coronation**
+  - Yayāti enjoys **within dharma** (1.80.2): sacrifices, gifts, protection of the people, "like a second Indra" (1.80.3–5). At the end of the thousand years he returns the youth and gives Pūru the kingdom (1.80.7–11).
+  - **"*Na jātu kāmaḥ kāmānām upabhogena śāmyati*" is NOT CE here either. It is star *0840** (and *0693 at 1.70).
+  - A grep of all four parvas (P01–P04) finds the verse **only** as *0693 and *0840. **Within Parts 1–4 it is never constituted text.** The Viśvācī/Alakā/Meru pleasure scene is also star (*0838).
+  - **The citizens' protest** (brāhmaṇa-led) against passing over the eldest, Yadu (1.80.12–15). Yayāti: "Yadu disobeyed; **he who opposes his father is no son**" (1.80.16–20), plus Śukra's boon (1.80.21). The people accept (1.80.22–23).
+  - Pūru is crowned; Yayāti leaves for the forest with brāhmaṇas and ascetics (1.80.24–25).
+  - Origins of peoples: **Yadu → Yādavas, Turvasu → Yavanas, Druhyu → Bhojas, Anu → mleccha peoples, Pūru → Pauravas** (1.80.26–27).
+- **1.81 Ascetic life and the fall**
+  - Vānaprastha: a thousand years of gleaning (śiloñcha). Then **30 years on water, 1 year on air, 1 year amid five fires, 6 months on one foot** (1.81.14–16). He goes to heaven.
+  - Indra throws him down; he **stops in mid-air** (1.81.3–4). He re-enters heaven with **Vasumat, Aṣṭaka, Pratardana and Śibi** (1.81.5).
+- **1.82–1.83 Pride and the fall**
+  - What he told Pūru: "**the land between Gaṅgā and Yamunā is yours; your brothers rule the borders**" (1.82.5). Then a sermon on speech: "**word-arrows**" (1.82.6–13).
+  - Indra: "whom do you equal in tapas?" Yayāti: "**no one, god or man**" (1.83.1–2). Indra: "**you despised your equals and betters — your worlds are spent; fall**" (1.83.3). His one request: to fall among the good (1.83.4–5).
+- **1.83–1.88 Aṣṭaka's dialogue and the grandsons' gift**
+  - Aṣṭaka sees him falling "like the sun out of cloud" (1.83.6–13).
+  - Yayāti's account:
+    - He lived a thousand years in each of the worlds (1.84.13–16), then **"ten thousand hundreds" of years in Nandana with apsarases** (1.84.17).
+    - Then **a fierce divine messenger shouted "*dhvaṃsa!*" (fall) three times in pluta voice** (1.84.18).
+    - He followed the **smoke of their sacrifice** down to them (1.84.21).
+  - Long dharma dialogue (1.85–1.87):
+    - the "earthly hell" (*bhauma naraka*) and rebirth (1.85);
+    - the āśramas;
+    - who is a muni (1.86);
+    - pride as the destroyer of merit (1.85.22–26).
+  - Each king offers his heavenly worlds:
+    - Aṣṭaka (1.87.10);
+    - **Pratardana** (1.87.15);
+    - **Vasumanas Rauśadaśvi** — "then **buy them for a blade of grass**" (1.88.3);
+    - **Śibi Auśīnara** (1.88.8).
+  - **Yayāti refuses each:** "**a kṣatriya does not take gifts; I will not do what I never did before**" (1.87.11–12, 1.88.4, 1.88.9, 1.88.11).
+  - Aṣṭaka: "then we all go to hell" (1.88.10). **Five golden chariots** appear (1.88.12). They all rise; **Śibi pulls ahead because he gave everything he had** (1.88.17–19).
+  - Yayāti reveals: "**I am your mother's father**" (1.88.21). "**I gave this whole earth to the brāhmaṇas**", including a hundred arbudas of cows (1.88.22–23). "**Heaven and earth stand on my truth**" (1.88.24).
+  - "**Rescued by his daughter's sons**" (*dauhitraiḥ tāritaḥ*, 1.88.26).
+  - **Mādhavī is not in the CE here.** The whole Mādhavī scene (she appears as a deer-skinned ascetic, gives her merit, Yayāti establishes the dauhitra and kutapa in śrāddha) is **Appendix I No. 52**. The CE never names the grandsons' mother in 1.88; she is in Udyoga (outside P01–P04).
+- **1.89 Pūru genealogy (verse)**
+  - Pūru → Pravīra → Manasyu …
+  - Raudrāśva's ten sons by an apsaras (the -yu/-pu names), Anādhṛṣṭi, Matināra, Taṃsu, Ilina → **Duḥṣanta** and four brothers (1.89.5–15).
+  - **Bharata: nine sons by three wives, rejected as "not like me"** (1.89.17). **The mothers killing them is star *0879.**
+  - Bharata gets **Bhumanyu "from Bharadvāja"** through great sacrifices and makes him yuvarāja (1.89.18–19).
+  - Suhotra's reign: "**the earth seemed to sink under the weight**", dotted with sacrificial posts (1.89.23–25).
+  - **Saṃvaraṇa:**
+    - famine, drought and disease (1.89.31–32);
+    - **the Pāñcāla king defeats him with ten akṣauhiṇīs** (1.89.33);
+    - the Bhāratas **flee to a thicket by the Sindhu and hide a thousand years** (1.89.34–36);
+    - **Vasiṣṭha comes and becomes their purohita** (1.89.36–38) and restores him (1.89.39–41).
+  - **Kuru**, son of Saṃvaraṇa by **Tapatī, the Sun's daughter**, is chosen king by the people (1.89.42). **Kurujāṅgala** is named after him; **he made Kurukṣetra holy by his tapas** (1.89.43).
+  - **Pratīpa's three sons: Devāpi, Śaṃtanu, Bāhlīka** (1.89.52). Devāpi goes to the forest (1.89.53).
+- **1.90 The prose genealogy (Manu to Aśvamedhadatta)**
+  - Pūru's son Janamejaya …; Matināra and **Sarasvatī herself chooses him as husband** after his 12-year sattra (1.90.25–26).
+  - **Duḥṣanta + Śakuntalā "daughter of Viśvāmitra" → Bharata**, with the two ślokas *mātā bhastrā* / *bharasva* (1.90.30–33).
+  - **Hastin built Hāstinapura** (1.90.36). Saṃvaraṇa + Tapatī → Kuru (1.90.40).
+  - **The name Śaṃtanu: whoever he touches with his hands, old, grows young again** (1.90.48).
+  - Śaṃtanu + Gaṅgā → **Devavrata "whom they call Bhīṣma"** (1.90.50). **Bhīṣma "for his father's pleasure" brings Satyavatī, called Gandhakālī** (1.90.51). Her *kānīna* son by Parāśara is Dvaipāyana (1.90.52).
+  - **Citrāṅgada is killed by a gandharva before he came of age** (1.90.53). Vicitravīrya marries **Ambikā and Ambālikā, the Kāśi king's daughters by Kausalyā** (1.90.54), and dies childless (1.90.55).
+  - Satyavatī "thinks of" Dvaipāyana, who appears; Dhṛtarāṣṭra, Pāṇḍu and Vidura are born (1.90.56–60). A hundred sons for Gāndhārī "by Dvaipāyana's boon"; the four chief are Duryodhana, Duḥśāsana, Vikarṇa, Citrasena (1.90.61–62).
+  - Pāṇḍu shoots **a ṛṣi mating in deer form**; the curse; Kuntī's sons by Dharma, Māruta, Śakra; Mādrī's by the Aśvins; **Pāṇḍu dies the moment he touches Mādrī**; **Mādrī mounts his pyre** and charges Kuntī with the twins (1.90.64–76). Ascetics bring the five to Hāstinapura (1.90.77). Then the lac-house, Hiḍimba, Baka and Draupadī (1.90.78–81).
+  - **The Pāṇḍavas' sons (CE list):**
+
+    | Father | Mother | Son |
+    |---|---|---|
+    | Yudhiṣṭhira | Draupadī | Prativindhya |
+    | Bhīma | Draupadī | Sutasoma |
+    | Arjuna | Draupadī | Śrutakīrti |
+    | Nakula | Draupadī | Śatānīka |
+    | Sahadeva | Draupadī | Śrutakarman |
+    | Yudhiṣṭhira | **Devikā**, daughter of Govāsana Śaibya, won at svayaṃvara | Yaudheya |
+    | Bhīma | **Baladharā** of Kāśi, won by valour as bride-price | Sarvaga |
+    | Arjuna | **Subhadrā** | Abhimanyu |
+    | Nakula | **Kareṇumatī** of Cedi | Niramitra |
+    | Sahadeva | **Vijayā** of Madra, won at svayaṃvara | Suhotra |
+    | Bhīma | Hiḍimbā | Ghaṭotkaca |
+
+    "**These are the eleven sons**" (1.90.82–89). **Ulūpī/Irāvat and Citrāṅgadā/Babhruvāhana are star *0904 in this list** (check 1.206–1.207 for their CE status).
+  - Abhimanyu + Uttarā → a **stillborn child that Kṛṣṇa revives**: "born when the line was *parikṣīṇa* — let him be Parikṣit" (1.90.90–92). Parikṣit + Mādravatī → **Janamejaya** + Vapuṣṭamā → Śatānīka, Śaṅku; Śatānīka → Aśvamedhadatta (1.90.93–95).
+
+### Ganguli vs CE (LXXVI–XCV)
+- **LXXVI (Kaca):**
+  - **Three killings.** Ganguli adds the ocean-paste murder (star *0701) and Kaca's banyan-tree narration (star *0700), and has Kaca "tearing the bodies of the wolves" (star *0699). CE has two killings.
+  - "Thou art worshipped thrice a day … by the whole universe" is star *0708.
+  - "**Leaving the Asuras this very moment, I shall go over to the gods**" — Ganguli puts this star line (*0714) in **Śukra's** mouth. In the star text it is Kaca who will go to the gods after "destroying the asuras". Either way it is not CE.
+- **LXXVII:** "Nor hath my preceptor in this respect issued any command" — CE 1.72.17 *guruṇā cābhyanujñātaḥ* ("I have been dismissed by my guru [so] curse me if you like"). Ganguli inverts the sense.
+- **LXXVIII:**
+  - Ganguli has Yayāti "**squinting to her tapering thighs**". CE 1.73.23 *āmantrayitvā suśroṇīm* = "taking leave of the fair-hipped girl"; *suśroṇī* is a stock epithet, not a glance.
+  - Ganguli has Devayānī "**began to pull at her clothes**". CE 1.73.12 has her **clinging to the garment** (*saktāṃ vāsasi*).
+  - Śukra's rain-and-plants boast is printed as main text (star *0744).
+- **LXXXII:** "**When thou hadst said that you wouldst confine thyself to one only amongst us, that was a lie**" is Ganguli's expansion of the obscure 1.77.17cd. CE only says the lie that harms is a false statement when the matter is one (*ekārthatāyām*).
+- **LXXXV:** Ganguli prints **star *0838 (Viśvācī in Nandana, Alakā, Meru) and star *0840 "Our desires are never gratified by indulgence…"** as Yayāti's main speech. **Readers who know the verse from Ganguli will think it is CE; it is not.**
+- **LXXXVI:** omits CE 1.81.14 "**thirty years living on water**". It reads "four fires around and the Sun overhead" for CE *pañcāgni*, which is the same idea.
+- **XCIII:**
+  - Ganguli's "**Vasumat, son of Oshadaswa**" is CE **Vasumanas Rauśadaśvi**.
+  - "I gave **clothes** to Brahmanas" is an odd reading of 1.88.22.
+  - "rescued by his **collateral descendants**" is CE *dauhitraiḥ*, i.e. **daughter's sons**. That is a significant weakening.
+  - Ganguli follows the CE in omitting Mādhavī (App. 52).
+- **XCIV:**
+  - **"Their mothers, therefore, became angry and slew them all"** (Bharata's nine sons) is star *0879 printed as main text.
+  - Bhumanyu's sons are given as six with extra names (CE 1.89.21 has four).
+  - Ganguli prints *0889–*0892 genealogy expansions (Dharmanetra, Sunetra etc.).
+- **XCV:**
+  - "Ajamidha … **two thousand and four hundred sons**" — CE 1.90.39 *caturviṃśaṃ putraśatam* = **124**.
+  - "Arjuna … **brought away by force** Subhadra" — CE 1.90.85 just *udavahat* (married).
+  - Ayutanāyī: Ganguli's "fat of ten thousand male beings" for CE *puruṣamedhānām ayutam* ("ten thousand human sacrifices").
+  - Otherwise close to CE.
+
+### For the film (CE-only)
+- **The Kaca–Devayānī–Śarmiṣṭhā–Yayāti cycle (1.71–1.80) is a complete, very cinematic prequel story inside the CE:**
+  - murder and resurrection;
+  - a man inside his teacher's belly;
+  - a curse and counter-curse;
+  - the swapped clothes and the well;
+  - class insult;
+  - a princess made slave;
+  - a secret second wife;
+  - children who point at their father;
+  - a curse of instant old age;
+  - five sons asked to give their youth.
+- **It is the origin story of the Yādava/Paurava split**: Kṛṣṇa's line versus the Kuru line. Pūru is the youngest, crowned over the eldest because he obeyed, with the people's consent.
+- **CE-strict corrections to popular versions:**
+  - Kaca is killed **twice**.
+  - Devayānī does **not** propose at the well.
+  - **"Na jātu kāmaḥ…" is not CE** in Parts 1–4. If the film wants Yayāti's renunciation line, paraphrase the CE 1.80.7–11 (he is "sated and weary", *tṛptaḥ khinnaḥ*) or mark it as a non-CE quotation.
+  - **Mādhavī is not in Ādi CE.**
+- **Yayāti's fall (1.83–1.88)** — pride in his own tapas, the "*dhvaṃsa*" shout, grandsons who offer their heavens, five golden chariots — could be a striking 2–3 minute dream or vision sequence if a prologue frame is wanted.
+- **Saṃvaraṇa's exile by the Sindhu and Vasiṣṭha's return (1.89)** is a ready-made "the dynasty nearly died once before" beat. **Kuru making Kurukṣetra holy by tapas** pays off at the end of the trilogy.
+- **Śaṃtanu's name (1.90.48): his touch makes the old young.** It is a tiny, filmable detail for his introduction.
+
+## Block 12 — CE 1.91–1.100 (Mahābhiṣa, Gaṅgā and the Vasus, Devavrata's vow, Kāśi princesses, niyoga) + Ganguli XCVI–CVI
+
+### Read
+- L1 (HK) lines 10962–12516: every C, S, * and @ line of adhyāyas 1.91–1.100, including **Appendix I Nos. 53–57** printed at 1.92, 1.94, 1.96, 1.98 and 1.99.
+- L2 (Ganguli) lines 9131–10204: sections XCVI–CVI in full.
+
+### What the CE says
+- **1.91 Mahābhiṣa and the Vasus**
+  - King Mahābhiṣa (Ikṣvāku line) is in Brahmā's court. **The wind lifts Gaṅgā's moon-white garment; the gods look down; Mahābhiṣa stares** (1.91.4–5). Brahmā: "be born among mortals, then regain the worlds" (1.91.6). He chooses **Pratīpa** as father (1.91.7).
+  - The extra curse line ("she will do you wrongs; when you grow angry you are freed") is star *0911.
+  - Gaṅgā, thinking of him, meets the **Vasus**, cursed by Vasiṣṭha (1.91.11). **Their own account here is that they "passed over" Vasiṣṭha unseen while he sat at his twilight rite** (1.91.12). This is **different from the cow-theft story Gaṅgā tells at 1.93**; both are CE. They ask Gaṅgā to bear them and drown them at birth (1.91.14, 1.91.18). They name **Śaṃtanu son of Pratīpa** as father (1.91.16).
+  - Gaṅgā: "one son must live, so the union is not fruitless" (1.91.19). **Each Vasu gives an eighth (*turīyārdha*) of his vigour: one son, mighty, who will have no offspring on earth** (1.91.20–21).
+- **1.92 Gaṅgā on Pratīpa's thigh; Śaṃtanu's marriage**
+  - Pratīpa is doing japa on the Gaṅgā bank. **Gaṅgā sits on his *right* thigh** (1.92.3) and asks him to love her (1.92.5). He refuses: no other's wife, no woman of another varṇa (1.92.6). **"The right thigh is the seat of children and daughters-in-law; the left is the beloved's. Be my daughter-in-law"** (1.92.9–11).
+  - Her condition: **her husband must never ask her lineage or question her acts** (1.92.14).
+  - Pratīpa and his wife do tapas for a son. **Mahābhiṣa is born as Śaṃtanu, "son of the calmed one" (*śāntasya jajñe*)** (1.92.17–18).
+  - Pratīpa's charge to Śaṃtanu: **if a divine woman comes to you in secret, do not ask who she is; do not question her deeds** (1.92.20–22). Pratīpa crowns him and enters the forest (1.92.23).
+  - Śaṃtanu, archer and hunter, meets a radiant woman alone on the Gaṅgā bank. He "**drinks her with his eyes and is not sated**" (1.92.26–29). "Goddess, dānavī, gandharvī, apsaras, yakṣī, nāgī or human — be my wife" (1.92.30–31).
+  - **Her condition: "whatever I do, good or bad, you must not stop me or speak unkindly to me; the day you do, I leave"** (1.92.34–35).
+  - Years pass unnoticed (1.92.42). **Eight sons; each she throws into the Gaṅgā saying "*prīṇāmi tvām*" — "I gladden you"** (1.92.43–44). **Strangling the newborns is star *0946**; CE says she drowns them. He stays silent for fear she will leave (1.92.45).
+  - At the eighth, as she is "almost laughing" (*prahasitām iva*), he breaks: "**Do not kill! Who are you, whose are you? Why do you kill your sons? Child-killer, stop!**" (1.92.46–47).
+  - She: "**I will not kill this one, but my time with you is used up** (*jīrṇas tu mama vāso 'yam*)" (1.92.48). **She reveals herself as Gaṅgā**, explains the Vasus and Āpava's curse, and leaves him "**this son of great vow — Gaṅgādatta**" (1.92.49–55).
+- **1.93 Vasiṣṭha's cow**
+  - Āpava = **Vasiṣṭha, son of Varuṇa**, with his hermitage on Meru's flank (1.93.5–7). His *homadhenu* is a cow born of Surabhi by Kaśyapa, a wish-cow (1.93.8–9). **The CE does not name the cow "Nandinī" here.**
+  - The Vasus come with their wives. **The wife of Dyaus** sees the cow; Dyaus: "**whoever drinks her milk lives ten thousand years in unchanging youth**" (1.93.13–19).
+  - She wants it for her human friend **Jinavatī, daughter of Uśīnara** (1.93.21–24). **Dyaus and his brothers steal the cow and calf** (1.93.26–27).
+  - Vasiṣṭha's curse: all born as men (1.93.31). Softening:
+    - the seven are freed "**within a year**";
+    - **Dyaus will live long on earth, have no children, be dharmic, learned, devoted to his father, and will give up the pleasures of women** (1.93.36–39).
+  - Gaṅgā vanishes **taking the child with her** (1.93.43). He is **Devavrata, also Gāṅgeya — "twice-named"** (1.93.44).
+- **1.94 Devavrata's return and the vow**
+  - Śaṃtanu's model reign: kings make him **rāja-rājeśvara**; no needless killing of animals (1.94.1–17).
+  - **"For 16 + 8 + 4 + 8 years (= 36) he had no pleasure in women and lived in the forest"** (1.94.18).
+  - Hunting, he finds **the Gaṅgā shallow and stopped**. A tall, handsome youth **has dammed the whole river with sharp arrows**, wielding a divine astra (1.94.21–25). **The arrow dam is CE.**
+  - Śaṃtanu, who saw his son only at birth, does not recognise him. **The youth bewilders him with māyā and vanishes** (1.94.26–27). Śaṃtanu asks Gaṅgā; **she appears holding the boy by the right hand**, and Śaṃtanu doesn't recognise her either (1.94.28–30).
+  - **Devavrata's education** (1.94.31–36):
+    - Vedas and aṅgas **from Vasiṣṭha**;
+    - **Uśanas' śāstra and Bṛhaspati's**;
+    - **all the astras of Rāma Jāmadagnya**.
+  - Śaṃtanu makes him **yuvarāja** (1.94.38). **Four years** pass (1.94.40).
+  - **Yamunā: Śaṃtanu follows an indescribable fragrance and finds a dāśa girl ferrying "for dharma" at her father's command** (1.94.41–44).
+  - **The dāśa-king's price: "the son born of her must be king after you, and no one else"** (1.94.51). **Śaṃtanu will not give it**, burning with desire, and goes home grieving (1.94.52–53).
+  - Devavrata asks why. **Śaṃtanu hides the real reason**: "you are my only son; **one son is no son**; you live by the sword and will die by the sword; what then of the line?" (1.94.55–63).
+  - Devavrata goes to **the old minister** (*vṛddhāmātya*), learns the truth, and goes **with elder kṣatriyas** to ask for the girl himself (1.94.65–67). **The charioteer (sūta) telling him is App. I No. 54, not CE.**
+  - The dāśa-chief's case (1.94.68–76):
+    - she is born of the seed of an Ārya "equal to you", who often praised Śaṃtanu as worthy of her;
+    - **he refused the ṛṣi Asita Devala** for her;
+    - "the only flaw: **you would be the rival half-brother; no one with you as rival lives in peace**".
+  - **The vow, in two stages, in the hearing of the kings:**
+    1. "**Her son will be our king**" (1.94.78–79).
+    2. When the dāśa doubts his children (1.94.84): "**I gave up the kingship before; now for offspring: from today, dāśa, I shall be a brahmacārin. Sonless, I will still have imperishable worlds**" (1.94.86–88).
+    - **That is the whole CE vow.** The longer form ("as long as I breathe I will not beget… I renounce kingdom and intercourse… I will be *ūrdhvaretas*") is star *0988.
+  - The dāśa's hair stands on end: "**I give her**" (1.94.89).
+  - **Apsarases, gods and ṛṣis rain flowers: "*Bhīṣmo 'yam!*"** — "This one is Bhīṣma (the Terrible)" (1.94.90). The kings say it too (1.94.93).
+  - "**Mother, get into the chariot; let us go home**" (1.94.91).
+  - **Śaṃtanu gives him *svacchanda-maraṇa*, death at his own choosing** (1.94.94).
+- **1.95 Citrāṅgada and Vicitravīrya**
+  - Satyavatī's sons: **Citrāṅgada, then Vicitravīrya** (1.95.2–3). Śaṃtanu dies before Vicitravīrya comes of age (1.95.4). "Satyavatī as Cedi king's daughter raised by the dāśa" is star *0994.
+  - **Citrāṅgada despises all men, gods and asuras.** A **gandharva king of the same name** fights him **for three years at Kurukṣetra, on the Hiraṇvatī river**, and kills him by superior māyā (1.95.6–10). The "change your name or fight" dialogue is star *0995.
+  - Bhīṣma crowns **the boy Vicitravīrya**, who rules under him (1.95.11–14).
+- **1.96 The Kāśi svayaṃvara**
+  - Bhīṣma hears that the **three Kāśi princesses** will choose husbands. He goes **alone, one chariot**, with Satyavatī's assent (1.96.3–4).
+  - **The kings mocking old Bhīṣma ("shameless, false-vowed brahmacārin") is star *0998.**
+  - CE: he takes the girls onto his chariot and **lectures the kings on the eight forms of marriage**: "**the dharma-speakers call the bride taken by force the best**" (1.96.8–11). "I carry them off by force — fight me" (1.96.12).
+  - One against all: they loose 10,000 arrows; he cuts them all; three arrows each (1.96.19–22); even enemies praise his skill (1.96.23).
+  - **Śālva, king of Saubha, attacks from behind "like a bull elephant at a rival's flank": "*strīkāma, tiṣṭha tiṣṭha*" — "woman-chaser, stop!"** (1.96.25–27). Bhīṣma turns "like a smokeless fire"; Śālva hits him first to the kings' applause (1.96.28–34).
+  - Then **Vāruṇa astra: horses crushed, charioteer killed; Bhīṣma lets Śālva live** "for the girls' sake" (1.96.37–39).
+  - He brings them to Hāstinapura "**like daughters-in-law, younger sisters, daughters**" (1.96.44).
+  - **Ambā, the eldest, in an assembly of brāhmaṇas:** "**I had chosen the lord of Saubha in my heart, and he me; it was also my father's wish; I would have chosen Śālva at the svayaṃvara. Knowing this, do dharma**" (1.96.47–49). Bhīṣma consults Veda-learned brāhmaṇas and **lets her go** (1.96.50–51).
+  - **That is all of Ambā in the Ādi CE.** Everything after is **Appendix I No. 55** and *not* CE here:
+    - Śālva's rejection;
+    - six years of shuttling between Śālva and Bhīṣma;
+    - 12 years of tapas on one toe;
+    - **Kumāra's (Skanda's) garland** ("whoever wears it will cause Bhīṣma's death");
+    - Ambā at Drupada's gate;
+    - **Śikhaṇḍinī putting on the garland**;
+    - Tumburu the gandharva and **the sex exchange**.
+    - Her story is told in CE in **Udyoga** (outside P01–P04).
+  - **Vicitravīrya marries Ambikā and Ambālikā; "proud of youth and beauty, he became *kāmātmā*"** (1.96.52–53). Seven years with them; **consumption (*yakṣmā*)**; he dies young, "**setting like the sun**" (1.96.57–58).
+- **1.97 Satyavatī asks; Bhīṣma's great refusal**
+  - Satyavatī: "**beget sons on your brother's widows; be anointed king; marry**; do not sink your ancestors" (1.97.8–11).
+  - Bhīṣma: "**I would give up the three worlds, the kingdom of the gods… but not truth. Earth may give up its smell, water its taste, light its form, wind its touch, sun its radiance, fire its heat, space its sound, the moon its coolness, Indra his valour, Dharma his dharma — I will not give up truth**" (1.97.14–18). **Fully CE.**
+  - Satyavatī: "**think of *āpad-dharma***" (1.97.21). Bhīṣma: "**Queen, do not destroy us all; a kṣatriya's fall from truth is never praised**" (1.97.24), and offers the "ancient kṣatriya way" (1.97.25–26).
+- **1.98 Bhīṣma's precedents**
+  - Rāma Jāmadagnya kills Haihaya Arjuna, "**cutting his thousand arms**"; **21 times** he clears the earth of kṣatriyas; **kṣatriya widows had sons by brāhmaṇas** (1.98.1–5).
+  - **Dīrghatamas:**
+    - Bṛhaspati forces himself on his pregnant sister-in-law Mamatā, **who is unwilling** (*akāmayā*, 1.98.12).
+    - The embryo protests "**there is no room for two**" (1.98.13).
+    - Bṛhaspati's curse: "**you will enter long darkness**" → **Dīrghatamas** (1.98.15–16).
+    - His sons (Gautama and others) **float the old blind man down the Gaṅgā in a wooden box** (1.98.18–20).
+    - **King Bali** fishes him out and asks for sons. **Queen Sudeṣṇā sends her śūdrā nurse instead → 11 sons (Kākṣīvat etc.)**. The ṛṣi: "**they are mine, not yours**". Then Sudeṣṇā herself; **he touches her limbs → Aṅga** (1.98.21–32).
+  - **Not CE:**
+    - "born blind" and the wife Pradveṣī (star *1037);
+    - Dīrghatamas learning "**go-dharma** (cattle practice) from Surabhi's son" (star *1038);
+    - **his rule "a woman shall have one husband all her life"** (App. I No. 56);
+    - the five sons **Aṅga, Vaṅga, Kaliṅga, Puṇḍra, Suhma** (star *1042).
+- **1.99 Satyavatī's secret**
+  - Bhīṣma: invite a worthy brāhmaṇa with wealth (1.99.2). **Satyavatī, "half-laughing, shyly, voice catching"** (1.99.3), tells her secret:
+    - her father's ferry; **Parāśara, crossing the Yamunā, "tormented by desire"**;
+    - she was afraid of his curse and of her father;
+    - **he covered the world in darkness** and took her **in the boat** (1.99.6–10);
+    - **he turned her fish-smell into fragrance** and said "**you will remain a virgin**" (1.99.11–12).
+  - **Dvaipāyana**: "**he divided the Vedas (*vyasya*) → Vyāsa; dark → Kṛṣṇa**" (1.99.13–14). "**Think of me when there is need**" (1.99.16).
+  - Not CE here: her birth from King Vasu's seed in a fish (star *1046 here, though told in CE at 1.57); the fog/island details (*1049/*1051); the mock wedding (*1050).
+  - Bhīṣma agrees, with the dharma–artha–kāma verse (1.99.18–20).
+  - **Vyāsa appears instantly, "reciting the Vedas"** (1.99.22). **Satyavatī embraces him and bathes him with the milk of her breasts (*prasnavaiḥ*) and weeps** (1.99.23). He sprinkles her with water (1.99.24).
+  - Her argument (1.99.28–35): a mother owns sons as much as a father; "as Bhīṣma is Vicitravīrya's brother by the father, so you by the mother".
+  - Vyāsa: let the widows keep a **year-long vow** first (1.99.38–39). Satyavatī: **now — "in a kingless land there is no rain and no gods"** (1.99.40–41). Vyāsa: "**then let her bear my ugliness, my smell, my look, my body — that is her vow**" (1.99.42–43).
+  - **Satyavatī persuades Kausalyā (Ambikā) "somehow" (*kathaṃ cid*)** (1.99.49).
+- **1.100 The three births**
+  - Satyavatī puts Ambikā to bed: "**your brother-in-law will come at midnight**" (1.100.1–2). **Ambikā lies thinking of Bhīṣma and the other Kuru elders** (1.100.3) — CE.
+  - **Lamps burning; Vyāsa's tawny matted hair, blazing eyes, brown beard — she shuts her eyes** (1.100.4–6).
+  - Vyāsa: "**strength of ten thousand elephants, a hundred sons — but blind, through his mother's fault**" (1.100.9–10). Satyavatī: "**a blind man is not fit to be king of the Kurus — give a second**" (1.100.11–12).
+  - **Ambālikā turns pale (*pāṇḍu*) → Pāṇḍu** (1.100.15–18).
+  - Satyavatī asks again of the elder. **Ambikā, remembering his look and smell, sends her slave-girl dressed in her own ornaments** (1.100.22–23). The girl honours him; he is pleased: "**you will no longer be a slave (*abhujiṣyā*); your son will be the wisest of men**" (1.100.24–26).
+  - **Vidura = Dharma, born so by Māṇḍavya's curse** (1.100.27–28). Vyāsa "tells his mother of the deceit" (only in star *1087; CE 1.100.29 just "having told her of the conception") and vanishes.
+
+### Ganguli vs CE (XCVI–CVI)
+- **XCVI:** prints the extra curse ("she shall do thee injuries… when thy wrath shall be provoked, thou shalt be freed") — star *0911 — as main text.
+- **XCVII:** Pratīpa "at the **source** of the river Ganga"; CE 1.92.1 *gaṅgātīragataḥ* is "on the bank".
+- **XCIX:**
+  - Ganguli **names the cow "Nandini"**. CE 1.93 does not name her; the only *-nandinī* in the passage is *vasunandinī*, an epithet of the **Vasu's wife** (1.93.16).
+  - "Jitavati" = CE **Jinavatī**.
+  - "Dhava and others" = CE *dharādayaḥ* (Dhara).
+- **C:**
+  - **Major error: "Santanu, having enjoyed domestic felicity for six and thirty years, retired into the woods."** CE 1.94.18: for 36 years **he found no pleasure in women** and lived as a forest-goer. Ganguli inverts the sense.
+  - Otherwise very close; Ganguli correctly has the **old minister** (not the charioteer) and the **short CE vow**.
+- **CI:** Citrāṅgada's three-year fight "on the banks of the **Saraswati**". CE 1.95.8 says the **Hiraṇvatī**.
+- **CII:**
+  - **Major error: Ganguli calls Bhīṣma's opponent "king Salya" throughout.** CE has **Śālva, lord of Saubha** (1.96.25ff, 1.96.48). **Śalya is the Madra king, Mādrī's brother — a different person.** Any adaptation built on Ganguli here will confuse the two.
+  - Ganguli has Bhīṣma kill the horses with the **Aindra** weapon; CE 1.96.38 just says "another astra".
+  - Ganguli's list of eight marriage forms is a free expansion.
+  - Ganguli prints *1001 (five-and-two arrow exchange) as main text.
+- **CIV (Dīrghatamas):**
+  - Prints star *1037 (born blind, wife Pradveṣī), star *1038 (go-dharma) and **App. I No. 56 (the one-husband-for-life rule)** as main text. Ganguli renders the sexual passages in Latin.
+  - Prints star *1042 (Aṅga, Vaṅga, Kaliṅga, Puṇḍra, Suhma) as main text.
+  - "tied the Muni to a **raft**" — CE 1.98.18 "a wooden **box**" (*kāṣṭhe samudge*).
+- **CV:**
+  - "**bathing him in her tears**" — CE 1.99.23 has Satyavatī **anointing him with the milk of her breasts** (*prasnavaiḥ*) as well as weeping.
+  - "he went away with his father immediately after his birth" is star *1054.
+- **CVI:** close to CE. Ganguli makes explicit "how he had been deceived by the seniormost… begotten a son upon a Sudra woman", which is star *1087.
+
+### For the film (CE-only)
+- **The Gaṅgā marriage is the trilogy's first great image.** Each newborn is thrown into the river with "*prīṇāmi tvām*", the silent king, then the eighth child and the broken promise. CE has **drowning, not strangling**. Pratīpa's "right thigh" scene is a good, short prologue beat.
+- **The arrow dam across the Gaṅgā (1.94.24) is CE.** It is the right introduction for adult Devavrata: the son his father doesn't recognise, then his mother handing him over by the right hand.
+- **Śaṃtanu's lie to his son (1.94.55–63)** is CE and important: he never asks Bhīṣma; he pretends to worry about the line. Bhīṣma finds the truth through **the old minister** and acts on his own.
+- **Bhīṣma's CE vow is short and two-step.** First: "her son will be king". Then, pressed about his own children: "from today I am a brahmacārin". The flowers and the name "**Bhīṣma**" follow; "**Mother, get into the chariot**" closes it. Avoid the long star version (*0988) if quoting.
+- **Kāśi svayaṃvara:**
+  - Bhīṣma alone, the marriage-law speech, one against all;
+  - **Śālva** (not Śalya!) attacking from behind with "woman-chaser, stop!";
+  - Bhīṣma sparing him.
+  - **Ambā in the Ādi CE only speaks and is released.** If the film wants Ambā's revenge arc in Part 1, it is **not** in Ādi CE; it comes from **Udyoga CE**. Kumāra's garland and Śikhaṇḍin's sex change via Tumburu (Ādi App. 55) are **not CE**; the Udyoga CE version uses the yakṣa **Sthūṇākarṇa**, to be checked when Udyoga is read.
+- **1.97 is Bhīṣma's defining speech** ("earth may give up its smell…"). Satyavatī calling it **āpad-dharma** and Bhīṣma answering "do not destroy us all" is a perfect two-hander.
+- **The niyoga night (1.99–1.100) is CE in all its strangeness:**
+  - Satyavatī's confession "half-laughing, shyly";
+  - Vyāsa arriving mid-Veda; mother anointing son with breast-milk;
+  - **Ambikā thinking of Bhīṣma** as she waits;
+  - the lamps; Ambikā shutting her eyes; Ambālikā going pale;
+  - **the slave-girl in borrowed jewels**, who is the only one to receive him with respect and whose son becomes the wisest.
+  - That is three births explained by three reactions — a strong, CE-faithful sequence.

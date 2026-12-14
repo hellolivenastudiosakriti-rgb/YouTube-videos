@@ -14,3 +14,5 @@ Each row is one block read in full. "L1" means the BORI/GRETIL Sanskrit layer: c
 | 8 | Ādi | 4942–5668 (1.44–1.53) | 4543–5215 (XLVIII–LVIII) | notes_P01_Adi.md §Block 8 |
 | 9 | Ādi | 5669–7360 (1.54–1.61) | 5216–6524 (LIX–LXVII) | notes_P01_Adi.md §Block 9 |
 | 10 | Ādi | 7361–8825 (1.62–1.70) | 6525–7397 (LXVIII–LXXV) | notes_P01_Adi.md §Block 10 |
+| 11 | Ādi | 8826–10961 (1.71–1.90) | 7398–9130 (LXXVI–XCV) | notes_P01_Adi.md §Block 11 |
+| 12 | Ādi | 10962–12516 (1.91–1.100) | 9131–10204 (XCVI–CVI) | notes_P01_Adi.md §Block 12 |
