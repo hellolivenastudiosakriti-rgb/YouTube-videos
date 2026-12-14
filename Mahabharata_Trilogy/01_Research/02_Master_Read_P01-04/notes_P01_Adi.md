@@ -1662,8 +1662,8 @@ Parikṣit's death is all CE and very cinematic:
 - **1.178 The kings fail.**
   - The suitors rise "like rutting elephants"; gods and gandharvas gather overhead (1.178.1–7).
   - **Kṛṣṇa sees the five "like fires covered in ash" and points them out to Rāma one by one; Rāma looks back at him pleased (1.178.8–10).**
-  - Named suitors step up in turn — Karṇa, Duryodhana, Śālva, Śalya, Aśvatthāman, Krātha, Sunītha, Vakra, Kaliṅga, Vaṅga, Pāṇḍya, Pauṇḍra, Videha, the Yavana — but **"they could not even string it"**. **They are flung to the ground, bracelets and earrings broken, and the circle of kings turns sorrowful (1.178.15–17).**
-  - **Karṇa is listed among the kings who step forward, but the CE gives him no separate attempt and no words from Draupadī.**
+  - **"Then the hosts of kings, in turn, tried for Kṛṣṇā's sake, but could not string that bow even by force."** They are flung to the ground, bracelets and earrings broken, and the circle of kings turns sorrowful (1.178.15–17). **The CE names no one here.**
+  - **The named list of those who tried — "Karṇa, Duryodhana, Śālva, Śalya, Aśvatthāman, Krātha, Sunītha, Vakra…" — is *1824, a STAR passage.** So the CE does not even say that Karṇa tried the bow.
     - **His stringing of the bow and aiming, the Pāṇḍavas thinking the target already down, and Draupadī's "nāhaṃ varayāmi sūtam" ("I do not choose a sūta") are *1827, a STAR passage, NOT CE.** Checked against the independent BORI e-text: 1.178.17 is followed directly by 1.178.18 (Arjuna rises).
     - Draupadī laughing at the failed kings (*1826) is star. Śiśupāla, Jarāsaṃdha and Śalya falling to their knees (*1828–*1834) are star.
   - "Then Jiṣṇu, Kuntī's son, wished to string the bow" (1.178.18).
@@ -1718,6 +1718,7 @@ Parikṣit's death is all CE and very cinematic:
 - CLXXV–CLXXVII: the sections are disordered in the e-text (see "Read" above).
 - **CLXXXVIII prints star names in the suitor list** (Śiśupāla, Jarāsaṃdha). **Ganguli's list is bigger than CE's.**
 - **CLXXXIX prints *1827 as main text:** Karṇa strings the bow, the Pāṇḍavas think the target already down, and **Draupadī says "I will not select a Suta for my lord"**; Karṇa laughs in vexation, glances at the Sun and throws the bow aside. It also prints ***1828–*1834** (Śiśupāla, Jarāsaṃdha and Śalya fall to their knees; Jarāsaṃdha goes home). **None of this is CE.**
+- CLXXXIX: the named list "Karna, Duryodhana, Salwa, Salya, Aswatthaman, Kratha, Sunitha, Vakra…" of kings trying the bow is ***1824**, star.
 - CLXL: "bending his head unto … the lord Isana — and remembering Krishna also" is *1846. "That bow which Rukma, Sunitha, Vakra, Radha's son, Duryodhana, Salya… could not… string" is *1847. The CE has neither.
 - CLXLVIII: **Ganguli adds Vārkṣī and the ten Pracetases** to Yudhiṣṭhira's precedents. That is star; the CE cites only Jaṭilā Gautamī.
 - CLXLIX: the stature "five cubits" renders CE *tālamātra* ("palm-tree high").
@@ -1726,7 +1727,7 @@ Parikṣit's death is all CE and very cinematic:
 ### For the film (CE-only)
 - **The svayaṃvara must be rebuilt:**
   - **No fish, no water-reflection.** A hard bow plus **an aerial yantra with a target to be hit *through its opening* with five arrows**.
-  - **No Karṇa stringing the bow, and no "I will not marry a sūta".** In the CE Karṇa is among the kings who fail to string it, and his real moment is the duel *after* the choice. There Karṇa, beaten by an unknown "brāhmaṇa", asks "are you Indra… only Indra or Kirīṭin could face me" and withdraws out of respect for brahma-power.
+  - **No Karṇa stringing the bow, and no "I will not marry a sūta".** In the CE the kings who fail are anonymous; Karṇa is named only as having come "with Duryodhana" (1.176.13, 1.177.4). His real moment is the duel *after* the choice. There Karṇa, beaten by an unknown "brāhmaṇa", asks "are you Indra… only Indra or Kirīṭin could face me" and withdraws out of respect for brahma-power.
   - This changes Karṇa's grievance against Draupadī: in the CE it does not start here.
 - **Keep (CE):**
   - Drupada's three-part insult (śrotriya / rathin / king) and his slow wasting.
