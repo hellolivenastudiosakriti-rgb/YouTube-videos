@@ -32,3 +32,34 @@ Each row is one block read in full. "L1" means the BORI/GRETIL Sanskrit layer: c
 | 26 | Sabhā | 7025–8121 (2.43–2.52) | 3887–4772 (XLVI–LVII) | notes_P02_Sabha.md §Block 5 |
 | 27 | Sabhā | 8122–9052 (2.53–2.62) | 4773–5720 (LVIII–LXIX) | notes_P02_Sabha.md §Block 6 |
 | 28 | Sabhā | 9053–10583 (2.63–2.72, end) | 5721–6538 (LXX–LXXX, end) | notes_P02_Sabha.md §Block 7 |
+| 29 | Vana | 1–1061 (3.0–3.12) | 1–1089 (I–XI) | notes_P03_Vana.md §Block 1 |
+| 30 | Vana | 1062–3214 (3.13–3.37) | 1090–3447 (XII–XXXVII) | notes_P03_Vana.md §Block 2 |
+| 31 | Vana | 3215–4695 (3.38–3.49) | 3448–4710 (XXXVIII–LII) | notes_P03_Vana.md §Block 3 |
+| 32 | Vana | 4696–7264 (3.50–3.79) | 4711–6754 (LIII–LXXIX) | notes_P03_Vana.md §Block 4 |
+| 33 | Vana | 7185–10279 (3.79–3.109) | 6755–9957 (LXXX–CX) | notes_P03_Vana.md §Blocks 5–6 |
+| 34 | Vana | 10280–10526 (3.110–3.113) | 9867–10158 (CX second half–CXIII) | notes_P03_Vana.md §Block 7 |
+| 35 | Vana | 10527–10877 (3.114–3.118) | 10159–10560 (CXIV–CXVIII) | notes_P03_Vana.md §Block 8 |
+| 36 | Vana | 10878–11313 (3.119–3.125) | 10561–11067 (CXIX–CXXV) | notes_P03_Vana.md §Block 9 |
+| 37 | Vana | 11314–11745 (3.126–3.131) | 11068–11483 (CXXVI–CXXXI) | notes_P03_Vana.md §Block 10 |
+| 38 | Vana | 11746–12027 (3.132–3.134) | 11484–11774 (CXXXII–CXXXIV) | notes_P03_Vana.md §Block 11 |
+| 39 | Vana | 12028–12334 (3.135–3.139) | 11775–12110 (CXXXV–CXXXVIII) | notes_P03_Vana.md §Block 12 |
+| 40 | Vana | 12335–12870 (3.140–3.145) | 12061–12586 (CXXXIX–CXLIV) | notes_P03_Vana.md §Block 13 |
+| 41 | Vana | 12871–13505 (3.146–3.150) | 12587–13158 (CXLV–CL) | notes_P03_Vana.md §Block 14 |
+| 42 | Vana | 13506–13726 (3.151–3.153) | 13159–13404 (CLI–CLV) | notes_P03_Vana.md §Block 15 |
+| 43 | Vana | 13727–13895 (3.154) | 13405–13550 (CLVI) | notes_P03_Vana.md §Block 16 |
+| 44 | Vana | 13896–14191 (3.155–3.156) | 13551–13798 (CLVII–CLVIII) | notes_P03_Vana.md §Block 17 |
+| 45 | Vana | 14192–14592 (3.157–3.159) | 13799–14156 (CLIX–CLXI) | notes_P03_Vana.md §Block 18 |
+| 46 | Vana | 14593–15636 (3.160–3.172) | 14157–15115 (CLXII–CLXXIV) | notes_P03_Vana.md §Blocks 19–20 |
+| 47 | Vana | 15637–16301 (3.173–3.178) | 15116–15634 (CLXXV–CLXXX) | notes_P03_Vana.md §Blocks 21–22 |
+| 48 | Vana | 16302–17623 (3.179–3.189) | 15635–16990 (CLXXXI–CLXL) | notes_P03_Vana.md §Block 23 |
+| 49 | Vana | 17624–20884 (3.190–3.221) | 16991–20672 (CLXLI–CCXXX) | notes_P03_Vana.md §Blocks 24–25 |
+| 50 | Vana | 20885–21080 (3.222–3.224) | 20673–20892 (CCXXXI–CCXXXIII) | notes_P03_Vana.md §Block 26 |
+| 51 | Vana | 21081–22509 (3.225–3.244) | 20893–22299 (CCXXXIV–CCLVI) | notes_P03_Vana.md §Block 27 |
+| 52 | Vana | 22510–23642 (3.245–3.256) | 22300–23454 (CCLVII–CCLXX) | notes_P03_Vana.md §Blocks 28–29 |
+| 53 | Vana | 23643–25382 (3.257–3.276) | 23455–25151 (CCLXXI–CCLXL) | notes_P03_Vana.md §Block 30 |
+| 54 | Vana | 25383–26121 (3.277–3.283) | 25152–25870 (CCLXLI–CCLXLVII) | notes_P03_Vana.md §Block 31 |
+| 55 | Vana | 26122–26821 (3.284–3.294) | 25871–26586 (CCLXLVIII–CCCVIII) | notes_P03_Vana.md §Block 32 |
+| 56 | Vana | 26822–27514 (3.295–3.299, end) | 26587–27575 (CCCIX–CCCXIII, end, footnotes) | notes_P03_Vana.md §Block 33 |
+| 57 | Vana | star lines of 1–23642 re-read in full (2,395 lines, 1,232 passages) | — | notes_P03_Vana.md §Method correction |
+
+**Method note for Vana (rows 29–52):** in these blocks the reading script showed every C and S line in full but only the first line of each star passage. Row 57 is the separate full-text pass over all those star lines. From row 53 on, star passages were shown in full in the main pass. Appendix I passages were always read in full on their own. One Vana line (*0954, 3.188.90b) is tagged `[RAW]` in the master and was missing from the reading copy; it was read from the master afterwards.
