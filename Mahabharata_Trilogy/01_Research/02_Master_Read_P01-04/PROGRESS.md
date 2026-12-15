@@ -61,5 +61,23 @@ Each row is one block read in full. "L1" means the BORI/GRETIL Sanskrit layer: c
 | 55 | Vana | 26122–26821 (3.284–3.294) | 25871–26586 (CCLXLVIII–CCCVIII) | notes_P03_Vana.md §Block 32 |
 | 56 | Vana | 26822–27514 (3.295–3.299, end) | 26587–27575 (CCCIX–CCCXIII, end, footnotes) | notes_P03_Vana.md §Block 33 |
 | 57 | Vana | star lines of 1–23642 re-read in full (2,395 lines, 1,232 passages) | — | notes_P03_Vana.md §Method correction |
+| 58 | Virāṭa | 1–760 (4.1–4.4) | 1–325 (I–IV) | notes_P04_Virata.md §Block 1 / Part B |
+| 59 | Virāṭa | 761–2032 (4.5–4.9) | 326–714 (V–X) | notes_P04_Virata.md §Block 2 / Part B |
+| 60 | Virāṭa | 2033–3235 (4.10–4.16) | 715–1251 (XI–XVII) | notes_P04_Virata.md §Block 3 / Part B |
+| 61 | Virāṭa | 3236–4375 (4.17–4.23) | 1252–1934 (XVIII–XXIV) | notes_P04_Virata.md §Block 4 / Part B |
+| 62 | Virāṭa | 4376–5264 (4.24–4.32) | 1935–2555 (XXV–XXXIV) | notes_P04_Virata.md §Block 5 / Part B |
+| 63 | Virāṭa | 5265–6140 (4.33–4.38) | 2556–3032 (XXXV–XLIII) | notes_P04_Virata.md §Block 6 / Part B |
+| 64 | Virāṭa | 6141–6926 (4.39–4.45) | 3033–3504 (XLIV–L) | notes_P04_Virata.md §Block 7 / Part B |
+| 65 | Virāṭa | 6927–7740 (4.46–4.51) | 3505–3961 (LI–LVI) | notes_P04_Virata.md §Block 8 / Part B |
+| 66 | Virāṭa | 7741–8491 (4.52–4.57) | 3962–4481 (LVII–LXII) | notes_P04_Virata.md §Block 9 / Part B |
+| 67 | Virāṭa | 8492–9243 (4.58–4.62) | 4482–4795 (LXIII–LXVI) | notes_P04_Virata.md §Block 10 / Part B |
+| 68 | Virāṭa | 9244–9882 (4.63–4.65) | 4796–5072 (LXVII–LXX) | notes_P04_Virata.md §Block 11 / Part B |
+| 69 | Virāṭa | 9883–10329 (4.66–4.67, end) | 5073–5438 (LXXI–LXXII, end, footnotes) | notes_P04_Virata.md §Block 12 / Part B |
 
 **Method note for Vana (rows 29–52):** in these blocks the reading script showed every C and S line in full but only the first line of each star passage. Row 57 is the separate full-text pass over all those star lines. From row 53 on, star passages were shown in full in the main pass. Appendix I passages were always read in full on their own. One Vana line (*0954, 3.188.90b) is tagged `[RAW]` in the master and was missing from the reading copy; it was read from the master afterwards.
+
+**Method note for Virāṭa (rows 58–69):**
+- Star passages were shown in full in the main pass. A check at the end confirmed that all 1,182 star IDs in the file appear in the reader output.
+- Two long passages (*0047, *0120) were clipped by a display command in the first blocks; their remainders were read separately.
+- Appendix I passages were read in full on their own.
+- Ganguli was read in five chunks (L2 16–907, 908–1934, 1935–2899, 2900–3778, 3779–5438), and each section was mapped to its CE adhyāya; the L2 ranges above follow that mapping.
