@@ -100,7 +100,7 @@ Line numbers below refer to these reading copies.
 | 4.13.1 | **ten months** have passed when Kīcaka sees Draupadī |
 | 4.20.13 | Bhīma: "bear it **a month and a half** more" |
 | 4.23.27 | Draupadī, two days later: "let the king bear me **thirteen days**" |
-| 4.29.27–28 | the Trigartas raid on the **7th** of the dark fortnight, the Kurus on the **8th** (also 4.42.11) |
+| 4.29.27–28 | the Trigartas raid on the **7th** (*gharmapakṣasya saptamīm*), the Kurus on the **8th** (also 4.42.11). CE reads *gharmapakṣa*, literally "the hot fortnight" — not *kṛṣṇapakṣa*; "dark fortnight" is Ganguli's reading. Checked in the separate BORI e-text too |
 | 4.30.1–3 | the term "passed fully"; the raid falls at the **end of the thirteenth year** |
 | 4.42.4–5 | Duryodhana: "the thirteenth year is not complete" |
 | 4.42.22; 4.51.1 | season markers: **hot season**; **end of the hot season** |
@@ -760,7 +760,7 @@ Line numbers below refer to these reading copies.
 - 4.29.14–19: **Karṇa:** "Well said by Suśarman — timely and good for us. Let us go quickly with the army, divided as you think fit … as the grandsire, Droṇa and Kṛpa think. **What do we care about the Pāṇḍavas — without wealth, strength or manhood? They are utterly lost, or gone to Yama's house.** Let us go fearlessly to Virāṭa's land and take his cows and wealth."
 - 4.29.20–24: **Duryodhana** at once ordered Duḥśāsana: "Consult with the elders and yoke the army quickly. **Suśarman goes first** with the Trigartas and all his forces to the Matsya land, well-armed; **we follow a DAY later**, all together, to the Matsya king's rich land."
 - 4.29.25–26: "Let them go quickly to Virāṭa's city, reach the cowherds and seize the great wealth — hundreds of thousands of fine cattle. We too will seize them, dividing our army in two."
-- 4.29.27: **Suśarman went to the agreed direction — the SOUTH-EAST (the direction of fire, vahner diśam) — and seized the cattle on the SEVENTH day of the dark fortnight (gharmapakṣasya saptamīm).**
+- 4.29.27: **Suśarman went to the agreed direction — the SOUTH-EAST (the direction of fire, vahner diśam) — and seized the cattle on the SEVENTH (gharmapakṣasya saptamīm).** The CE word is *gharmapakṣa*, literally "the hot fortnight", not *kṛṣṇapakṣa*. Ganguli's "dark fortnight" follows his own text. The reading was also checked in the separate BORI e-text. Read with 4.42.22 (*grīṣme*), it fits a hot-season raid; which half of the month is meant is not stated in so many words.
 - 4.29.28: **On the next day, the EIGHTH, the Kauravas together seized thousands of herds.**
 - 4.30.1–2: Meanwhile the Pāṇḍavas, living in disguise in that best of cities, doing Virāṭa's work — **"their pledged time passed fully"** (vyatītaḥ samayaḥ samyak).
 - 4.30.3: **"Then, at the END of the thirteenth year, Suśarman seized much cattle by force."** (CE: the raid falls at the year's end.)
@@ -1724,7 +1724,7 @@ From here on Ganguli runs one section ahead of the CE adhyāya number, because h
 - XXVIII (= 4.27) ✓: Bhīṣma's "signs of the land where Yudhiṣṭhira lives". One phrase, "**always obedient to Kesava**", is star *0530 (not CE).
   - ✓ **Ganguli has no Duryodhana deduction ("only Bhīma could have killed Kīcaka") — App. 27/28 are not printed. This matches CE.**
 - XXIX (= 4.28) ✓: Kṛpa: build the army and treasury; know your allies.
-- XXX (= 4.29) ✓: Suśarman ("the Matsyas and the Salyas"; Kīcaka); Karṇa: "gone to the abode of Yama"; Duryodhana orders Duḥśāsana; Suśarman goes first, the Kurus a day later. **"South-eastern direction", "the seventh day of the dark fortnight", and the Kurus on "the eighth day following" all match CE 4.29.27–28.**
+- XXX (= 4.29) ✓: Suśarman ("the Matsyas and the Salyas"; Kīcaka); Karṇa: "gone to the abode of Yama"; Duryodhana orders Duḥśāsana; Suśarman goes first, the Kurus a day later. **"South-eastern direction", the seventh, and the Kurus on "the eighth day following" match CE 4.29.27–28.** Ganguli's "dark fortnight" stands where CE has *gharmapakṣa* ("hot fortnight").
 - XXXI (= 4.30) ✓: "**on the expiry of the thirteenth year**" (4.30.3); the armour roll-call (Śatānīka; "Madirakshya" for CE Madirāśva; Virāṭa's hundred suns; Sūryadatta's lotuses; Śaṅkha the eldest son); Virāṭa himself says Kaṅka, Vallava, Tantripāla and Dāmagranthi will fight (no Kaṅka request, so *0559 is not printed ✓); four brothers ride out; sixty-year-old elephants; **8,000 chariots, 1,000 elephants, 60,000 horses** ✓.
 - XXXII (= 4.31) ✓: the Trigartas reached in the afternoon; fireflies simile; Śatānīka kills 100, Viśālākṣa 400; Virāṭa vs Suśarman of the golden chariot; 10 + 5×4 arrows against 50. Minor: Ganguli says Virāṭa killed "eight hundred horses"; CE 4.31.17 says "hundreds of horses".
 - XXXIII (= 4.32.1–33):
