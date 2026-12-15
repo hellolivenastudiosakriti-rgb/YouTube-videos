@@ -25,3 +25,10 @@ Each row is one block read in full. "L1" means the BORI/GRETIL Sanskrit layer: c
 | 19 | Ādi | 23959–25041 (1.205–1.212) | 18359–18873 (CCXV–CCXXII) | notes_P01_Adi.md §Block 19 |
 | 20 | Ādi | 25042–25507 (1.213–1.214) | 18874–19144 (CCXXIII–CCXXIV) | notes_P01_Adi.md §Block 20 |
 | 21 | Ādi | 25508–26519 (1.215–1.225, end) | 19145–20084 (CCXXV–CCXXXVI, end) | notes_P01_Adi.md §Block 21 |
+| 22 | Sabhā | 1–1281 (2.0–2.11) | 1–1204 (front matter, I–XII) | notes_P02_Sabha.md §Block 1 |
+| 23 | Sabhā | 1282–2664 (2.12–2.22) | 1205–2363 (XIII–XXIV) | notes_P02_Sabha.md §Block 2 |
+| 24 | Sabhā | 2665–3674 (2.23–2.29) | 2364–2836 (XXV–XXXI) | notes_P02_Sabha.md §Block 3 |
+| 25 | Sabhā | 3675–7024 (2.30–2.42) | 2837–3886 (XXXII–XLV) | notes_P02_Sabha.md §Block 4 |
+| 26 | Sabhā | 7025–8121 (2.43–2.52) | 3887–4772 (XLVI–LVII) | notes_P02_Sabha.md §Block 5 |
+| 27 | Sabhā | 8122–9052 (2.53–2.62) | 4773–5720 (LVIII–LXIX) | notes_P02_Sabha.md §Block 6 |
+| 28 | Sabhā | 9053–10583 (2.63–2.72, end) | 5721–6538 (LXX–LXXX, end) | notes_P02_Sabha.md §Block 7 |
