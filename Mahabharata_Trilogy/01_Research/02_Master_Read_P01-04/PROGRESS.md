@@ -81,3 +81,15 @@ Each row is one block read in full. "L1" means the BORI/GRETIL Sanskrit layer: c
 - Two long passages (*0047, *0120) were clipped by a display command in the first blocks; their remainders were read separately.
 - Appendix I passages were read in full on their own.
 - Ganguli was read in five chunks (L2 16–907, 908–1934, 1935–2899, 2900–3778, 3779–5438), and each section was mapped to its CE adhyāya; the L2 ranges above follow that mapping.
+
+## Audits of the five Gemini story bibles
+
+Each bible was checked claim by claim against the notes above. Every quoted verse and every star or appendix number it gives was looked up again in the separate BORI e-text or in the master's star and appendix lines.
+
+| Bible | Audit file | Claims | ✗ | ◐ |
+|---|---|---|---|---|
+| Ādi Part 0 (1.1–1.90) | audit_P01_Adi_Part0_bible.md | 60 | 2 | 12 |
+| Ādi Parts 1–2 (1.91–1.225) | audit_P01_Adi_bible.md | 163 | 10 | 22 |
+| Sabhā | audit_P02_Sabha_bible.md | 102 | 0 | 19 |
+| Vana | audit_P03_Vana_bible.md | 99 | 2 | 5 |
+| Virāṭa | audit_P04_Virata_bible.md | 72 | 5 (+ the wrong half of 2 more) | 12 (+1 header row) |
