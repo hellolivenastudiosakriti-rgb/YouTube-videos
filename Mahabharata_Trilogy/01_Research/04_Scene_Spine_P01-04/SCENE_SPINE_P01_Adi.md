@@ -1,0 +1,1668 @@
+# SCENE SPINE · Parva 1 · Ādi (CE 1.1–1.225)
+
+Every event of the Ādi Parva constituted text (BORI CE), as numbered scene cards. Built from `../03_Master_Bibles_P01-04/MASTER_BIBLE_P01_Adi.md` (Part C), which comes from the line-by-line reading notes. Card boundaries, and the few details read directly in the BORI e-text while writing the cards, carry their own verse numbers. Nothing is added from memory.
+
+## How to read a card
+
+```
+AD-12-05 · Title · TAG · CE ref
+- Where / Who
+- What happens (CE facts only)
+- Lines (CE): words actually spoken in the CE, with the verse
+- ⚠ Not CE: famous versions that are star (*) or Appendix (App.) — do not show
+- Film: a note for the screenplay (not a fact claim)
+```
+
+- **ID:** AD = Ādi, then act number (as in the master bible), then scene number.
+- **Lines (CE)** are faithful English renderings of the CE wording, shortened where marked "…". They are the only words the film may present as spoken by a character. Connecting lines written for the film must be marked [BRIDGE] in the screenplay and must not state any fact.
+- **Tags** (my suggestion; the final choice is the director's):
+  - `MAIN` — belongs in the theatrical film.
+  - `EXT` — a story inside the story; full storyline kept here for the extended version / series. The film may show it briefly if it serves the main story.
+  - `FRAME` — the narrators' frame (Sauti to Śaunaka at Naimiṣa; Vaiśaṃpāyana to Janamejaya at the snake sacrifice).
+  - `MENTION` — facts, lists, summaries: carried by a line, a caption or an image, not a full scene.
+
+## Totals and checks
+
+- **278 cards** in 21 acts: `MAIN` 168 · `EXT` 73 · `MENTION` 26 · `FRAME` 11.
+- **Coverage:** every verse of the CE Ādi, 1.1.1 to 1.225.19, falls inside the CE reference of at least one card. A script checked this against the independent BORI e-text, verse by verse.
+- **Boundaries:** where the master bible did not give a card's first or last verse, it was read in the e-text before the card was written.
+
+## Ten things the film must not show (popular, but not CE)
+
+| Popular version | CE fact | Card |
+|---|---|---|
+| A fish and its reflection in water at the svayaṃvara | A hard bow and a target hit through an aerial yantra with five arrows | AD-17-17/18 |
+| Karṇa strings the bow; Draupadī: "I will not marry a sūta" | Star *1827. The kings who fail are not named. Karṇa's moment is the duel afterwards | AD-17-20, AD-17-24 |
+| Bhīma in Nāgaloka, drinking nectar | Tied and thrown into the river; snakes; poison. He survives by his own strength | AD-15-03/04/05 |
+| A boatman takes them across the Gaṅgā | Bhīma carries all five; they swim the rivers | AD-16-12, AD-16-14 |
+| Aśvatthāman's milk made of flour | Droṇa's grievance is Drupada's broken oath | AD-15-09/11 |
+| Arjuna sees the bird's eye | He sees its head | AD-15-17 |
+| Draupadī spends one year with each husband | No rotation in the CE; only the twelve-year rule | AD-18-16 |
+| Subhadrā drives the chariot | Arjuna forces her onto the chariot; Kṛṣṇa proposed it | AD-19-10/11 |
+| Kṛṣṇa is Arjuna's charioteer at Khāṇḍava; Hanumān on the flag; "Sudarśana" | Two chariots; the monkey and the discus are not named | AD-21-03/04/06 |
+| Khāṇḍava burns for fifteen days | Six days | AD-21-19 |
+
+## Two CE tellings of one event
+
+Karṇa's birth and his gift of the armour are told twice in the CE. The Ādi gives a summary (AD-13-04/05). The Āraṇyaka gives the full scene, with Sūrya's dream warning, the Sūrya–Kuntī dialogue and the basket (3.284–3.294). The two differ: in the Ādi Karṇa is dejected and Indra amazed; in the Āraṇyaka Karṇa smiles and Indra laughs. Stage from the Āraṇyaka and cite both.
+
+---
+
+## Act 1 · Anukramaṇī (CE 1.1)
+
+**AD-01-01 · Sauti comes to Naimiṣa** · `FRAME` · CE 1.1.1–26
+- Naimiṣa forest, Kulapati Śaunaka's twelve-year sattra. Ugraśravas Sauti, son of Lomaharṣaṇa.
+- Sauti says he heard Vaiśaṃpāyana recite Vyāsa's stories at Janamejaya's snake sacrifice, then toured the tīrthas and saw Samantapañcaka, where the war was fought.
+- The ṛṣis ask him for the Bhārata that Vaiśaṃpāyana told Janamejaya (1.1.15–19). Sauti salutes Viṣṇu and Vyāsa and begins (1.1.20–26).
+- ⚠ Not CE: Gaṇeśa as Vyāsa's scribe (in neither the CE nor the BORI apparatus); Gaṇeśa appears only in invocation stars *0006, *0009.
+
+**AD-01-02 · Creation and the making of the Bhārata** · `MENTION` · CE 1.1.27–64
+- The cosmic egg and creation; 33,333 devas (1.1.39). Some begin the Bhārata with Manu, some with Āstīka, some with Uparicara (1.1.50).
+- Vyāsa made a 24,000-verse Bhārata without the upākhyānas, then a 150-verse index (1.1.61–62).
+- He taught it first to Śuka. Nārada recited it to the devas, Asita Devala to the ancestors, Śuka to gandharvas, yakṣas and rākṣasas (1.1.63–64).
+- ⚠ Not CE: Vaiśaṃpāyana reciting to humans (*0030); 6,000,000 verses (*0029); Brahmā's visit to Vyāsa (App. 1).
+
+**AD-01-03 · The two trees** · `MENTION` (possible opening voice-over) · CE 1.1.65–66
+- Duryodhana is the tree of anger: Karṇa the trunk, Śakuni the branches, Duḥśāsana the flowers and fruit, the unwise King Dhṛtarāṣṭra the root.
+- Yudhiṣṭhira is the tree of dharma: Arjuna the trunk, Bhīma the branches, the twins the flowers and fruit; Kṛṣṇa, brahman and the brāhmaṇas the root.
+
+**AD-01-04 · The story in brief** · `MENTION` · CE 1.1.67–94
+- The ṛṣis bring the boys to Hāstinapura; the citizens doubt ("Pāṇḍu is long dead"); an unseen voice and a rain of flowers (1.1.70–78).
+- In the hall, Duryodhana, "as if slipping in confusion", is laughed at by **Bhīma**, in Vāsudeva's presence (1.1.90).
+- Dhṛtarāṣṭra allows the dice game; Vāsudeva, very angry, "overlooked" it (1.1.92–93).
+
+**AD-01-05 · Dhṛtarāṣṭra's lament: "When I heard…"** · `MENTION` (possible trilogy frame) · CE 1.1.95–159
+- Dhṛtarāṣṭra to Sañjaya: each "when I heard…" ends "then I had no hope of victory".
+- CE stanzas include: the bow and Kṛṣṇā won (102); Subhadrā (103); Khāṇḍava (104); Yudhiṣṭhira beaten by Saubala (105); **Draupadī brought to the hall weeping, in one cloth, menstruating (106)**; the forest (107–108); Pāśupata (109); the Yakṣa (113); Virāṭa (114–115); **Kṛṣṇa shows the worlds in his body to the despairing Arjuna (124)**; Duryodhana killed "falsely, by Vāsudeva's plan" (150–152).
+- Only ten survive, three on the Kaurava side and seven on the Pāṇḍava side; 18 akṣauhiṇīs fell (1.1.158).
+- ⚠ Not CE (stars in this list): lac-house escape *0035; Jarāsaṃdha *0037; **the endless garments *0040**; Kīcaka *0049; **Bhīma drinking Duḥśāsana's blood *0054–0055** (here only; check later parvas separately).
+
+**AD-01-06 · Sañjaya's consolation: the Time verses** · `MENTION` (strong voice-over) · CE 1.1.160–190
+- Dhṛtarāṣṭra faints and wants to die. Sañjaya lists kings who all died (24 told by Nārada to Śaibya, and older ones): "your sons were wicked, do not grieve" (1.1.183).
+- Lines (CE): "Time cooks all beings; Time destroys creatures" (kālaḥ pacati bhūtāni, 1.1.188).
+- ⚠ Not CE: "Time is awake while all sleep" (*0061).
+
+**AD-01-07 · Why it is called Mahābhārata** · `MENTION` · CE 1.1.191–210
+- The gods weighed the four Vedas against the Bhārata; it was greater in size and weight, hence "Mahābhārata" (1.1.208–209).
+- ⚠ Not CE here: "What is here is elsewhere; what is not here is nowhere" at this point is App. 3 (and App. 5 at 1.2). The verse **is CE at 1.56.33** (AD-09-03): cite that.
+
+## Act 2 · Parvasaṃgraha (CE 1.2)
+
+**AD-02-01 · Samantapañcaka: five lakes of blood** · `EXT` (possible prologue image) · CE 1.2.1–12
+- Between the Tretā and Dvāpara ages, Rāma Jāmadagnya kills the kṣatriyas and makes five lakes of blood. His ancestors appear and restrain him.
+- The Kuru–Pāṇḍava war is fought at this same place, between Dvāpara and Kali. So the place got its name (1.2.11–12).
+- ⚠ Not CE: Rāma's boon request (*0071).
+
+**AD-02-02 · What an akṣauhiṇī is** · `MENTION` · CE 1.2.13–25
+- The ṛṣis ask the size of an akṣauhiṇī (1.2.13–14).
+- 1 patti = 1 chariot, 1 elephant, 5 foot soldiers, 3 horses; units rise by threes; ten anīkinīs = one akṣauhiṇī.
+- One akṣauhiṇī = 21,870 chariots, 21,870 elephants, 109,350 foot soldiers, 65,610 horses. 18 akṣauhiṇīs in all; they met at that place and died there (1.2.24–25).
+
+**AD-02-03 · The days of command; the night raid** · `MENTION` · CE 1.2.26–28
+- Bhīṣma 10 days, Droṇa 5, Karṇa 2, Śalya half a day; then the mace duel.
+- At the end of that day Kṛtavarman, Aśvatthāman and Kṛpa kill Yudhiṣṭhira's sleeping army (1.2.28).
+- ⚠ Not CE: the mace duel lasting "half a day" (*0073).
+
+**AD-02-04 · The hundred sub-parvas and the parva contents** · `MENTION` · CE 1.2.29–243
+- Praise of the Bhārata before and after the list (1.2.29–33, 1.2.234–243).
+- The list of 100 sub-parvas (1.2.69 includes the khila Harivaṃśa); Sauti tells them as eighteen (1.2.70–71).
+- Sabhā summary: **Bhīma laughs at Duryodhana in the hall** (1.2.100); **"Draupadī, like a boat, carried the Pāṇḍavas across, sunk in the ocean of dice"** (1.2.102).
+- Film: 1.2.102 is a CE image for the end of Part 1A.
+
+## Act 3 · Pauṣya (CE 1.3)
+
+**AD-03-01 · Saramā's curse** · `EXT` · CE 1.3.1–9
+- Kurukṣetra. Janamejaya's long sattra with his brothers Śrutasena, Ugrasena, Bhīmasena. The brothers beat the son of Saramā, the divine dog, though he had not touched the offerings.
+- Lines (CE): Saramā: "An unseen danger will come to you" (1.3.8).
+- ⚠ Not CE: "they said nothing in reply" (*0192).
+
+**AD-03-02 · Somaśravas chosen as priest** · `EXT` · CE 1.3.10–18
+- Janamejaya finds the ṛṣi Śrutaśravas, whose son Somaśravas was born of a she-serpent who drank the ṛṣi's semen (1.3.15).
+- Somaśravas removes every sin except one against Mahādeva; his secret vow: give any brāhmaṇa whatever he asks (1.3.15). (This sets up Āstīka's boon.)
+- Janamejaya tells his brothers to obey the priest and leaves to subdue Takṣaśilā (1.3.18).
+
+**AD-03-03 · Āruṇi becomes Uddālaka** · `EXT` · CE 1.3.19–31
+- Dhaumya Āyoda's pupil Āruṇi of Pañcāla lies in a breach of a field-dyke to stop the water; rising, he splits the dyke, hence "Uddālaka" (1.3.29).
+
+**AD-03-04 · Upamanyu and the Aśvins** · `EXT` · CE 1.3.32–78
+- The teacher forbids him alms, a second round of alms, the cows' milk, the froth from the calves' mouths. He eats arka leaves, goes blind, falls into a well.
+- He praises the Aśvins (1.3.60–70); refuses their cake until his guru has it.
+- Lines (CE): Aśvins: "Your teacher's teeth are black iron; yours will be gold" (1.3.75). His sight returns.
+
+**AD-03-05 · Veda serves like an ox** · `EXT` · CE 1.3.79–82
+- The third pupil, Veda, serves "like an ox under the yoke" and gains all knowledge.
+
+**AD-03-06 · Uttaṅka's refusal and the earrings task** · `EXT` · CE 1.3.83–100
+- Veda, now a teacher who never makes his pupils suffer (1.3.84), is chosen by Janamejaya and Pauṣya (1.3.85).
+- While Veda is away, the household women ask Uttaṅka to make the teacher's wife's season fruitful; he refuses, "not on women's word" (1.3.89–90).
+- Released, he insists on a guru-dakṣiṇā. The teacher's wife asks for Queen Pauṣya's earrings, for a rite four days later (1.3.100).
+
+**AD-03-07 · The giant on the bull; the invisible queen** · `EXT` · CE 1.3.101–120
+- A giant man on a giant bull: "eat the bull's dung; your teacher ate it too." Uttaṅka eats and drinks (1.3.105).
+- At Pauṣya's palace the queen cannot be seen by him: he had sipped water standing and moving (1.3.112–114). After full ācamana facing east he sees her.
+- Lines (CE): the queen: "Takṣaka, king of the nāgas, wants these" (1.3.119).
+- ⚠ Not CE: the earrings were Indra's gift (*0200).
+
+**AD-03-08 · Curse and counter-curse** · `EXT` · CE 1.3.121–135
+- Pauṣya serves cold food with a hair in it. Uttaṅka: "you will go blind." Pauṣya: "you will be childless."
+- Pauṣya finds the food really impure and apologises; Uttaṅka softens it ("blind, but soon you will see"); Pauṣya cannot withdraw his.
+- Lines (CE): "A brāhmaṇa's heart is fresh butter, his tongue a razor; a kṣatriya's is the reverse" (1.3.132).
+- ⚠ Not CE: "see for yourself" (*0201).
+
+**AD-03-09 · Takṣaka steals the earrings; into the nāga world** · `EXT` · CE 1.3.136–164
+- A naked śramaṇa, appearing and vanishing, snatches the earrings; caught, he becomes Takṣaka and slips into a hole; Uttaṅka follows by the same hole (1.3.138).
+- In the nāga world: he praises the nāgas; sees two women weaving black and white threads, a twelve-spoked wheel turned by six boys, a man and a horse. The man offers a boon.
+- Lines (CE): "Blow into the horse's anus" (1.3.156). Fire and smoke fill the nāga world; Takṣaka returns the earrings. The horse carries Uttaṅka back in time.
+- ⚠ Not CE: Indra's vajra widening the hole (*0204); the palace description (*0205).
+
+**AD-03-10 · The teacher explains** · `EXT` · CE 1.3.165–176
+- The women are Dhātṛ and Vidhātṛ, the threads night and day, the wheel the year, the man Parjanya, the horse Agni. The bull was Airāvata, the rider Indra, the dung amṛta: "Indra is my friend."
+
+**AD-03-11 · Uttaṅka sets Janamejaya on the snakes** · `FRAME` · CE 1.3.177–195
+- Hāstinapura. Uttaṅka, angry with Takṣaka, finds Janamejaya back from Takṣaśilā.
+- Lines (CE): Takṣaka bit your blameless father, who fell "like a tree struck by lightning"; Takṣaka turned Kāśyapa back (1.3.189). "Burn him in a snake sacrifice" (1.3.190).
+- Janamejaya blazes "like fire with ghee" and asks his ministers how his father died (1.3.193–195).
+- Film: in the CE the snake sacrifice comes from Uttaṅka's grudge plus Janamejaya's grief.
+
+## Act 4 · Pauloma (CE 1.4–1.12)
+
+**AD-04-01 · Naimiṣa: the ṛṣis wait for Śaunaka** · `FRAME` · CE 1.4
+- Ugraśravas at Śaunaka's sattra; the ṛṣis wait for Śaunaka to come from the fire-hall.
+
+**AD-04-02 · Pulomā, the rākṣasa and the birth of Cyavana** · `EXT` · CE 1.5–1.6
+- Lineage: Bhṛgu → Cyavana → Pramati → Ruru → Śunaka (1.5.7–8).
+- While Bhṛgu bathes, the rākṣasa Puloman enters; pregnant Pulomā offers him fruit. He asks the sacred fire whose wife she is: promised to him first, then given to the "lying Bhṛgu" (1.5.19, 1.5.24).
+- Agni, afraid of lying and of Bhṛgu's curse, speaks softly (1.5.26).
+- He carries her off in the form of a boar; the embryo falls (cyuta) in anger — Cyavana; the sun-bright child burns the rākṣasa to ash (1.6.1–3). Her tears become the river Vadhūsarā (1.6.5–7).
+- Lines (CE): Bhṛgu to Agni: "You will eat everything" (1.6.13).
+- ⚠ Not CE: the words of Agni's answer (*0220); "chosen first" backstory (*0217); Bhṛgu born from fire (*0216); long Bhṛgu genealogy (App. 6).
+
+**AD-04-03 · Agni withdraws; Brahmā's ruling** · `EXT` · CE 1.7
+- Agni's defence: a lying witness destroys seven generations before and after; a silent one is equally guilty (1.7.2–4).
+- Agni withdraws from all rites; without oṃ, vaṣaṭ, svadhā, svāhā the worlds fall into confusion.
+- Brahmā: only Agni's lower flames eat everything; what his flames burn becomes pure (1.7.20–22).
+
+**AD-04-04 · Ruru and Pramadvarā: half a life** · `EXT` · CE 1.8–1.9.19
+- Pramadvarā, daughter of Menakā and the Gandharva king Viśvāvasu, abandoned on a river bank, raised by the ṛṣi Sthūlakeśa (1.8.4–10). Betrothal under Pūrva-phalgunī.
+- At play she treads on a sleeping snake and dies, "even more lovely" in death (1.8.15–18). Ruru goes into the forest and laments.
+- A divine messenger: give half your life. Yama grants it; she rises "as from sleep" (1.9.10–15).
+- Ruru vows to kill every snake on sight (1.9.18–19).
+- ⚠ Not CE: "pitiless" Menakā (*0225); named ṛṣis Uddālaka etc. (*0229); bhakti stanza (*0233).
+
+**AD-04-05 · The ḍuṇḍubha: non-violence** · `EXT` · CE 1.9.20–1.12
+- Ruru raises his staff at a harmless old water-snake. It was the ṛṣi Sahasrapād, cursed by his friend Khagama after a prank with a grass snake; freed on seeing Ruru.
+- Lines (CE): "Non-violence is the highest dharma" (ahiṃsā paramo dharmaḥ, 1.11.12). Janamejaya's killing of snakes was kṣatriya work; Āstīka's saving them was brāhmaṇa work (1.11.15–17).
+- Ruru faints, then asks his father, who tells Āstīka's story (1.12).
+- ⚠ Not CE: App. 8 is only a copyist's colophon (names Gaṇapati), no scene.
+
+## Act 5 · Āstīka, part 1 (CE 1.13–1.17)
+
+**AD-05-01 · Jaratkāru and the hanging ancestors (short telling)** · `EXT` · CE 1.13
+- The Yāyāvara ascetic Jaratkāru sees his ancestors hanging head-down in a pit, clinging to vīraṇa grass a hidden rat is gnawing (1.13.11–13); they fall because the line has no sons.
+- Lines (CE): "Not by dharma's fruits nor by hoarded tapas do men reach the state that men with sons reach" (1.13.21).
+- His conditions: a bride of his own name, given freely like alms; he will not support her (1.13.24–26). Vāsuki offers his sister Jaratkāru because of the mother's curse on the snakes (1.13.34–35). Āstīka is born and later saves the nāgas (1.13.37–44). (Full telling: AD-07-08.)
+
+**AD-05-02 · Kadrū and Vinatā: the eggs and Aruṇa's curse** · `EXT` · CE 1.14
+- Kaśyapa's wives. Kadrū chooses 1,000 nāga sons; Vinatā two greater sons; Kaśyapa grants "one and a half" (1.14.9). Eggs kept 500 years in warm jars; Kadrū's hatch.
+- Vinatā breaks one egg: Aruṇa, formed only in the upper half.
+- Lines (CE): Aruṇa: "You will be a slave for 500 years to the one you compete with; this son will free you, if you wait" (1.14.16–21). He becomes the dawn-red.
+- ⚠ Not CE: Aruṇa as the Sun's charioteer (*0259/*0260; App. 14).
+
+**AD-05-03 · The churning of the ocean** · `EXT` · CE 1.15–1.16.37
+- On Meru, Nārāyaṇa tells Brahmā: gods and asuras together must churn (1.15.11–13). Ananta uproots Mandara (1.16.3–7); the tortoise-king Akūpāra bears it; Indra presses its top; Vāsuki is the rope (1.16.9–11). Asuras at the head, gods at the tail (1.16.13).
+- Smoke and flame from Vāsuki's mouth become rain clouds; sea creatures crushed; trees burn; Indra quenches the fire. Herb-juices and gold flow in: "by those juices the gods attained immortality" (1.16.26). The milk becomes ghee.
+- What rises, in order: Soma (the moon), Śrī (white-robed), Surā, the white horse, the Kaustubha jewel, then Dhanvantari with the amṛta in a white kamaṇḍalu (1.16.33–37).
+- ⚠ Not CE: **no poison and no Śiva-Nīlakaṇṭha** (App. 9, App. 10; *0268, *0274, *0276); Airāvata rising (*0269–*0274); Pārijāta, Surabhi (*0269); 60 crore apsarases (App. 11).
+
+**AD-05-04 · Mohinī, Rāhu, the war; Nara guards the amṛta** · `EXT` · CE 1.16.38–1.17
+- The dānavas shout "mine!"; Nārāyaṇa takes the enchanting female form (mohinī māyā) and they give "her" the amṛta (1.16.39–40). Viṣṇu with Nara takes it; the gods drink.
+- Rāhu, disguised, drinks; Sun and Moon expose him; the discus cuts off his head, which falls roaring; the feud with Sun and Moon begins (1.17.4–8).
+- War by the salt sea: Viṣṇu thinks of Sudarśana; the asuras throw mountains; Nara covers the sky with arrows; the asuras flee into earth and sea.
+- Indra gives the amṛta to Kirīṭin (Nara) to guard (1.17.30).
+- ⚠ Not CE: asuras first seizing the amṛta (*0275); Mohinī serving in a row (*0278).
+- Film: 1.17.30 (Nara the guardian) links to Arjuna as Nara.
+
+## Act 6 · Āstīka, part 2: the Garuḍa cycle (CE 1.18–1.29)
+
+**AD-06-01 · The wager; Kadrū curses her sons** · `EXT` · CE 1.18
+- Vinatā says Uccaiḥśravas is all white; Kadrū says black tail-hairs; the stake is slavery.
+- Kadrū orders her sons to become black hairs; they refuse; she curses them: Agni will burn them in Janamejaya's snake sacrifice (1.18.6–8). Brahmā and the gods approve; Brahmā gives Kaśyapa the poison-curing knowledge (1.18.9–11).
+- ⚠ Not CE: Karkoṭaka volunteering to be the hair (*0286).
+
+**AD-06-02 · The ocean** · `MENTION` · CE 1.19
+- Long description: Varuṇa's home, the mare-mouth fire, Viṣṇu's yoga-sleep, Atri's hundred-year sounding.
+- ⚠ Not CE: App. 12 (repeat with the sisters flying).
+
+**AD-06-03 · Vinatā enslaved; Garuḍa is born** · `EXT` · CE 1.20
+- Kadrū sees "many black hairs clinging to the tail"; Vinatā becomes her slave (1.20.2). (Later, Vinatā: "the wager was made false by the snakes' trick", 1.23.9; who did it is not stated.)
+- Garuḍa bursts from the egg unaided, blazing like the fire of dissolution; the gods take him for Agni; Agni: "he is Garuḍa, equal to me." The gods praise him (1.20.10–14); he dims his radiance.
+- ⚠ Not CE: the snakes deciding to obey (App. 13); longer praises (*0299, *0301); Aruṇa made the Sun's charioteer (App. 14).
+
+**AD-06-04 · Carrying the snakes; the price is amṛta** · `EXT` · CE 1.21–1.23
+- Vinatā carries Kadrū; Garuḍa carries the snakes to the island Rāmaṇīyaka. Near the sun the snakes faint; Kadrū praises Indra (1.21.7–17) and he rains.
+- Lines (CE): the snakes: "Bring the amṛta by force" (1.23.12).
+
+**AD-06-05 · Garuḍa sets out: the Niṣādas and the brāhmaṇa** · `EXT` · CE 1.24–1.25.5
+- Lines (CE): Vinatā: never kill a brāhmaṇa — "him who burns your throat like an ember, know as a brāhmaṇa" (1.24.6). Her blessing: Wind for the wings, Moon for the back, Fire for the head, Sun for all.
+- He opens his mouth across the Niṣāda road; a brāhmaṇa burns his throat and is let out with his Niṣādī wife (1.25.1–5).
+- ⚠ Not CE: the āśrama dress-code list (App. 15); the brāhmaṇa's back-story (App. 16).
+
+**AD-06-06 · The elephant and the tortoise; the branch and the Vālakhilyas** · `EXT` · CE 1.25.6–1.26.26
+- Kaśyapa tells of the brothers Vibhāvasu and Supratīka, who quarrelled over dividing their inheritance and cursed each other into an elephant (6 yojanas high) and a tortoise (3 high, 10 round); the speech on the evils of partition (1.25.10–19).
+- Garuḍa seizes both; a great tree offers its 100-yojana branch (the tree speaks, 1.25.31); the branch breaks; Vālakhilya sages hang from it, so he holds it in his beak. Kaśyapa appeases the sages; Garuḍa drops the branch on an empty snow-mountain and eats.
+- ⚠ Not CE: the tree's name "rohiṇa" (*0337); sages naming him "Garuḍa" (*0343).
+- Film: the inheritance quarrel mirrors the Kuru partition.
+
+**AD-06-07 · Omens in heaven** · `EXT` · CE 1.26.27–47
+- The vajra blazes, blood rains (1.26.27–32).
+- Lines (CE): Bṛhaspati: "Your offence and carelessness, Indra, and the Vālakhilyas' tapas, produced this being" (1.26.35). The gods, armed, surround the amṛta.
+
+**AD-06-08 · Why Garuḍa exists** · `EXT` · CE 1.27
+- At Kaśyapa's sacrifice Indra, carrying a mountain of fuel, mocks the thumb-sized Vālakhilyas struggling with one leaf-stalk in a cow's hoof-print puddle, and steps over them (1.27.8–10). They sacrifice for "another Indra". Kaśyapa: let him be Indra of birds; Indra must never slight brāhmaṇas again.
+
+**AD-06-09 · Garuḍa takes the amṛta** · `EXT` · CE 1.28–1.29
+- Kills the guardian Bhauvana; blinds the gods with dust (Vāyu clears it); scatters them to the four quarters; fights nine named guardians.
+- Makes 8,100 mouths, drinks rivers, puts out the fire-ring (1.28.24); shrinks, passes the spinning razor-wheel, blinds and cuts apart the two guardian snakes (1.29.1–9).
+- He does not drink the amṛta (1.29.11). Viṣṇu's boon: to stand above Viṣṇu and be ageless and deathless without amṛta; in return he becomes Viṣṇu's vehicle and is placed on his banner (1.29.13–16).
+- Indra strikes with the vajra; Garuḍa laughs and, out of respect for the ṛṣi whose bone made the vajra, drops one feather (1.29.19–20). "Let him be Suparṇa"; Indra asks for endless friendship (1.29.23).
+- ⚠ Not CE: peacock, serpent and mongoose born from the feather (*0358).
+
+## Act 7 · Āstīka, part 3 (CE 1.30–1.43)
+
+**AD-07-01 · Garuḍa and Indra: the amṛta trick** · `EXT` · CE 1.30
+- Lines (CE): Garuḍa: "On one feather I could carry the earth, with you on it" (1.30.4–5). "I carry it for a purpose and will let no one drink. Where I set it down, you snatch it away" (1.30.8–9).
+- Indra's boon to Garuḍa: the mighty snakes shall be his food (1.30.12).
+- Garuḍa sets the amṛta on kuśa grass: "bathe, then drink; from today my mother is free" (1.30.15–16). Indra takes it back; the snakes lick the darbha, their tongues split, the darbha becomes sacred (1.30.19–20).
+- ⚠ Not CE: App. 17 (a phalaśruti).
+
+**AD-07-02 · The chief nāgas; Śeṣa holds the earth** · `EXT` · CE 1.31–1.32
+- The chief nāgas named (Śeṣa, Vāsuki, Airāvata, Takṣaka, Karkoṭaka, Dhanaṃjaya, Kāliya, Elāpatra, Kauravya, Dhṛtarāṣṭra and others).
+- Śeṣa leaves his envious brothers, who hate Vinatā and Garuḍa, to do tapas; Brahmā's boon: his mind delights in dharma; his task: hold the earth steady on his head; Garuḍa is given him as friend.
+
+**AD-07-03 · Vāsuki's council; Elāpatra's hope** · `EXT` · CE 1.33–1.35
+- Vāsuki: there is a cure for every curse but a mother's (1.33).
+- The nāgas' plans (beg as brāhmaṇas; become ministers; bite the priest; become rain clouds; steal the soma-vessels; bite the crowd; foul the food; demand fees as priests; kidnap or bite the king) — Vāsuki rejects all (1.33.11–31).
+- Elāpatra, a baby in Kadrū's lap, heard Brahmā say only the wicked snakes die and Jaratkāru's son Āstīka will stop the sacrifice: give him your sister (1.34). Brahmā confirms; Vāsuki sets snakes to watch Jaratkāru (1.35).
+
+**AD-07-04 · Parikṣit and the silent sage** · `EXT` (frame story) · CE 1.36
+- Name: jarā (wasting) + kāru (body) (1.36.3–4).
+- Parikṣit, hunting, loses a wounded deer; finds the silent muni (Śamīka, named at 1.38.3) in the cow-pastures, drinking calves' froth. The muni does not answer. The king lifts a dead snake on his bow-tip, lays it on the muni's **shoulder**, and goes home regretting it (1.36.14–20).
+- The muni's son Śṛṅgin is taunted by Kṛśa: "your father wears a corpse" (1.36.21–26).
+- ⚠ Not CE: the forgiving muni / "the king didn't know" (*0395/*0396).
+
+**AD-07-05 · Śṛṅgin's curse; the father's rebuke** · `EXT` (frame story) · CE 1.37–1.38.24
+- Lines (CE): Śṛṅgin: Takṣaka will take the king to Yama within seven nights (1.37.12–14).
+- Śamīka: "we live in his realm and share his merit"; "dharma struck down strikes down"; "he was hungry and tired and did not know my vow" (1.37.20–27).
+- Śṛṅgin: "I have never lied, even in jest." Śamīka urges forbearance and sends his disciple Gauramukha to warn the king (1.38.11–21).
+- Hearing of the silent sage and his compassion, Parikṣit burns with remorse for what he did (1.38.22–24).
+- ⚠ Not CE: the "kingless land" passage (*0402); the three gates of hell (App. 21, 22).
+
+**AD-07-06 · The one-pillar palace; Kāśyapa turned back** · `EXT` (frame story) · CE 1.38.25–1.39.19
+- Parikṣit grieves more for the deed than for death (1.38.25); builds a single-pillared palace with physicians, herbs and mantra-brāhmaṇas.
+- On the seventh day Kāśyapa comes to cure him "for wealth and dharma" (1.38.31–33); Takṣaka, disguised as an old brāhmaṇa, meets him.
+- Takṣaka burns a banyan; Kāśyapa revives it from its ashes. Takṣaka offers more than the king would; Kāśyapa sees the king's life is spent, takes the wealth, turns back (1.39.17–19).
+- ⚠ Not CE: "twenty crores" (App. 25).
+
+**AD-07-07 · The worm in the fruit** · `EXT` (frame story) · CE 1.39.20–1.40
+- Takṣaka sends nāgas disguised as ascetics with fruit, kuśa and water. In the king's fruit is a tiny copper-coloured, black-eyed worm.
+- Lines (CE): Parikṣit: "The sun is setting; I no longer fear poison. Let this worm become Takṣaka and bite me, so the muni's word comes true." He sets it on his neck, laughing; Takṣaka coils and bites (1.39.29–33).
+- Takṣaka flies off like a lotus-red line in the sky; the palace burns (1.40). The citizens crown the boy Janamejaya, who later marries Vapuṣṭamā of Kāśi.
+
+**AD-07-08 · Jaratkāru's marriage (full telling)** · `EXT` · CE 1.41–1.43
+- The ancestors explain: the grass clump is the family line, the eaten roots the dead generations, the half-eaten root Jaratkāru, the rat Time (1.41.22–28).
+- His conditions, including "I will not maintain her"; he cries aloud three times for a bride (1.42). Vāsuki gives his sister and promises to maintain her (1.43.2).
+- The pact: "Do or say nothing unpleasant to me, or I leave." She serves him with white-crow vigilance (1.43.10) and conceives a fiery embryo.
+- The sunset dilemma: he sleeps with his head in her lap as the sun sets; she chooses dharma over his anger and wakes him (1.43.13–26). He: "the sun would not dare set while I sleep," and leaves.
+- Lines (CE): leaving: "There is (asti) a child in you, fiery, a ṛṣi, master of the Vedas" (1.43.38).
+
+## Act 8 · Āstīka parvan ends (CE 1.44–1.53)
+
+**AD-08-01 · Āstīka is born** · `EXT` · CE 1.44
+- Jaratkāru tells Vāsuki her husband said "asti" and left; he never lied, even in jest. Āstīka is born, "who takes away the fear of both his father's and his mother's people", grows up in Vāsuki's palace, learns the Vedas from the Bhārgava, Cyavana's son (1.44.18); the name from "asti" (1.44.20).
+
+**AD-08-02 · The ministers tell Janamejaya how his father died** · `FRAME` · CE 1.45–1.46
+- Portrait of Parikṣit: protector of all varṇas, widows and orphans; learned archery from Kṛpa (1.45.11); dear to Govinda (1.45.12); born to Uttarā when the Kurus were wiped out (1.45.13); ruled 60 years (1.45.15); Janamejaya crowned as a child (1.45.16).
+- The hunt retold; Śṛṅgin "born of a cow" (1.46.2).
+- The witness: a man up the banyan for fuel was burnt and revived with it, and later told the ministers (1.46.29–31).
+- Lines (CE): Janamejaya vows revenge "for my own sake, Uttaṅka's, and yours" (1.46.41).
+
+**AD-08-03 · The snake sacrifice begins; the builder's omen** · `FRAME` · CE 1.47–1.48
+- The priests: a snake sacrifice exists "in the Purāṇa" and only he can do it.
+- A sūta master builder reads the ground and the hour: the rite will not be completed, "a brāhmaṇa will be the cause" (1.47.14–15). The king orders: admit no stranger.
+- Priests in black, eyes red with smoke; snakes fall calling to each other, twined head to tail.
+- Priests: hotṛ Caṇḍabhārgava; udgātṛ Kautsārya Jaimini; brahman Śārṅgarava; adhvaryu Bodhapiṅgala. Among the sadasyas: Vyāsa with his son and pupils, Uddālaka, Śvetaketu, Asita Devala, Nārada, Parvata.
+- Takṣaka runs to Indra: "I won the Grandsire over for you long ago; you have nothing to fear" (1.48.16–17). Vāsuki, near fainting: "Āstīka will stop it."
+- ⚠ Not CE: the snakes' sizes (*0434); **Uttaṅka as a priest (*0435)**.
+
+**AD-08-04 · Āstīka goes to the sacrifice** · `FRAME` · CE 1.49–1.50
+- His mother tells him everything (Kadrū's curse; Brahmā's word "Jaratkāru will marry a Jaratkāru"). Āstīka: "I have never spoken falsely even in jest." Stopped at the door, he pleases the door-keepers and enters.
+- His praise-hymn, refrain "may it be well with those dear to us" (1.50), likens the rite to the great sacrifices (including Yudhiṣṭhira's and Vyāsa's) and the king to great kings (including Bhīṣma "of good vows").
+- ⚠ Not CE: extra names (App. 29, 30).
+
+**AD-08-05 · Indra arrives with Takṣaka in his cloth** · `FRAME` · CE 1.51
+- Janamejaya: "This child speaks like an old man." The sadasyas: give the boon, but only when Takṣaka comes. The sūta Lohitākṣa confirms Indra sheltered Takṣaka.
+- Indra comes on his vimāna; Takṣaka hides in Indra's upper cloth (1.51.8–10).
+- Lines (CE): the king: "Then pull him down into the fire together with Indra" (1.51.11). The priests: "He is coming… he has slipped from the Vajra-holder's lap, his body loosened by the mantras, reeling through the sky, unconscious" (1.51.12–13).
+- Lines (CE): Āstīka: "Let your sattra stop; let no more snakes fall" (1.51.17). Offered gold, silver and cows instead: "safety for my mother's people" (1.51.20).
+- ⚠ Not CE: Indra visibly dropping Takṣaka and fleeing (*0446). Show Takṣaka falling alone, with the priests' words.
+
+**AD-08-06 · The burnt snakes** · `MENTION` · CE 1.52
+- Catalogue of burnt snakes by family (Vāsuki, Takṣaka, Airāvata, Kauravya, Dhṛtarāṣṭra): some with 7, 2 or 5 heads, a yojana long, shape-changers.
+
+**AD-08-07 · "Stay! Stay! Stay!"** · `FRAME` · CE 1.53.1–26
+- Takṣaka hangs in the air, out of Indra's hand (1.53.2).
+- Lines (CE): Āstīka: "tiṣṭha" three times (1.53.5); Takṣaka stands in the sky "like a man caught in a cow-wheel".
+- The king agrees; a roar of joy. Gifts to the priests, to the sūta Lohitākṣa and to the builder who foretold the stop; the closing bath. Āstīka invited to the king's horse-sacrifice (1.53.15). The snakes' boon: who recites this is safe from snakes; the protective verse (1.53.22–23). Āstīka dies in time (1.53.24). Sauti: the Āstīka story is told; who recites it has no fear of snakes (1.53.25–26).
+- ⚠ Not CE: the food-and-clothes detail (*0459); the "sarpāpasarpa" charm and "head splits a hundredfold" (*0463).
+
+**AD-08-08 · Vyāsa's Bhārata in the intervals of the rite** · `FRAME` · CE 1.53.27–36
+- Śaunaka asks for the stories told at the snake sacrifice (1.53.27–30).
+- During the breaks in the rite the brāhmaṇas told Vedic tales, but Vyāsa told the great Bhārata (1.53.31). Śaunaka asks to hear it; Sauti begins "from the beginning" (1.53.32–36).
+- Film: this, not Gaṇeśa, is the CE frame.
+
+## Act 9 · Ādivaṃśāvataraṇa (CE 1.54–1.61)
+
+**AD-09-01 · Vyāsa at the snake sacrifice** · `FRAME` · CE 1.54
+- Vyāsa comes with his pupils. His origin recapped: born of Kālī (Satyavatī) by Parāśara on a Yamunā island while she was a maiden; grew at once; divided the Veda into four (1.54.2–5).
+- Janamejaya gives him a golden seat, "as Indra to Bṛhaspati", and asks: "How did the breach among them come about, and how was that world-ending war fought?" (1.54.19).
+- Lines (CE): Vyāsa to Vaiśaṃpāyana: "Tell him all you heard from me" (1.54.21–22). Vyāsa does not narrate himself.
+
+**AD-09-02 · Vaiśaṃpāyana's summary of the epic** · `MENTION` · CE 1.55
+- Poison for Bhīma; Bhīma bound and thrown into the Gaṅgā at Pramāṇakoṭi, black snakes bite him; Vidura their shield; the lac house planned with Karṇa and Duḥśāsana; Hiḍimba, Ekacakrā, Baka, Pañcāla, Draupadī; back "after a year" (1.55.22); Khāṇḍavaprastha "so there is no quarrel among brothers" (1.55.23–24).
+- Conquests: Bhīma east, Arjuna north, Nakula west, Sahadeva south (1.55.28–29).
+- Arjuna to the forest "for one full year and one month" (1.55.32 — the summary's own figure).
+- Agni gives Gāṇḍīva, two inexhaustible quivers and the ape-marked chariot (1.55.37); Maya builds the hall; the dice through Saubala; 12 + 1 years; in the 14th year they ask for their own and are refused (1.55.39–41).
+- ⚠ Not CE: "twelve years" exile (*0477); Ulūpī, Citrāṅgadā in this summary (*0481); after-war summary (*0482); **App. 31: Janamejaya's brahmahatyā and fainting priests as the reason for hearing the Bhārata**.
+
+**AD-09-03 · Janamejaya's six questions; "This history is called Jaya"** · `FRAME` / `MENTION` · CE 1.56
+- Six "why"s (1.56.4–10): why the dharmic Pāṇḍavas killed and were praised; why they bore the wrongs; why Bhīma held back his anger; **why Draupadī, able to burn them with a glance, did not**; why the twins and Arjuna followed Yudhiṣṭhira into the dice; how Arjuna with Kṛṣṇa alone sent armies to the next world.
+- Lines (CE): "This history is called Jaya" (1.56.19). Vyāsa made it in three years, rising early every day (1.56.32). **"In dharma, artha, kāma and mokṣa: what is here is elsewhere; what is not here is nowhere" (1.56.33) — CE here.**
+- ⚠ Not CE: *0494/*0495; App. 32, 33, 34.
+- Film: the six questions are a ready-made thematic spine.
+
+**AD-09-04 · Uparicara Vasu** · `EXT` · CE 1.57.1–35
+- Indra stops Vasu's tapas and gives him Cedi, a crystal sky-chariot, the never-fading Vaijayantī garland (no weapon wounds him while he wears it), and a bamboo pole — origin of the Indra pole festival (1.57.17–20), where Śaṃkara is worshipped "in laughing form" (1.57.21).
+- His five sons, incl. Bṛhadratha of Magadha (Jarāsaṃdha's line).
+- The lusting mountain Kolāhala blocks the river Śuktimatī; Vasu kicks it open; the river's twins: the boy his general, the girl Girikā his wife (1.57.32–35).
+
+**AD-09-05 · The hawks, the fish, the twins** · `EXT` (possible short flashback) · CE 1.57.36–54
+- Girikā is in season but the ancestors send Vasu to hunt; his seed falls; he catches it on a leaf (1.57.39), charms it and sends it by a hawk; a second hawk fights it; the seed falls into the Yamunā; Adrikā, an apsaras cursed into a fish, swallows it (1.57.40–48).
+- Fishermen catch her in the tenth month: twins inside — the boy becomes King Matsya (Virāṭa's line); the girl, smelling of fish, is given to the fisherman; the apsaras is freed (1.57.49–54).
+
+**AD-09-06 · Satyavatī and Parāśara; Vyāsa is born** · `MAIN` · CE 1.57.55–75
+- Satyavatī ferries her father's boat. Parāśara, on pilgrimage, desires her.
+- Lines (CE): she: "the ṛṣis on both banks will see" — he makes fog; she: "I am a maiden under my father's rule" — he: "you will stay a maiden; ask a boon"; she chooses a fragrant body (Gandhavatī, Yojanagandhā) (1.57.56–68).
+- She gives birth the same day on the Yamunā island. Lines (CE): the son: "Remember me when there is need and I will come" (1.57.70). Dvaipāyana (1.57.71); Vyāsa; teaches Sumantu, Jaimini, Paila, Śuka, Vaiśaṃpāyana (1.57.74–75).
+- ⚠ Not CE: her past life as Acchodā; Parāśara's long debate; a formal wedding; **newborn Vyāsa scolding his mother**; the dāśa asking about her fragrance (App. 35–39).
+- Film: 1.57.70 sets up the niyoga.
+
+**AD-09-07 · The roll-call of births** · `MENTION` · CE 1.57.76–106
+- Bhīṣma from the Vasus in Gaṅgā. Aṇīmāṇḍavya, impaled, learns from Dharma it was for piercing a little bird with a reed as a child; he curses Dharma to be born a śūdra: Vidura (1.57.77–81).
+- Saṃjaya, son of the sūta Gavalgaṇa; Karṇa from Sūrya in the maiden Kuntī, born with armour and earrings (1.57.82).
+- Kṛṣṇa born of Vasudeva in Devakī; Sātyaki, Kṛtavarman; Droṇa from Bharadvāja's seed in a trough; Kṛpa and Kṛpī on a reed clump; Dhṛṣṭadyumna from the fire "for Droṇa's death", Kṛṣṇā from the altar; Śakuni and Gāndhārī, Subala's children (1.57.93); Dhṛtarāṣṭra and Pāṇḍu from Vyāsa (1.57.95); 100 sons plus Yuyutsu; Abhimanyu; the five Draupadeyas (Prativindhya, Sutasoma, Śrutakīrti, Śatānīka, Śrutasena); Ghaṭotkaca; Śikhaṇḍin made male by the yakṣa Sthūṇa (1.57.104). Hundreds of thousands of kings came to that war; only the chief are named (1.57.105–106).
+- ⚠ Not CE: Vidura's Vyāsa-paternity in this verse (*0527); the named list of 11 sons (*0528).
+
+**AD-09-08 · The Earth's burden; the gods descend by portions** · `EXT` (possible prologue) · CE 1.58
+- Rāma Jāmadagnya empties the earth of kṣatriyas 21 times; a new kṣatriya line rises; a golden Kṛta age.
+- Asuras defeated in heaven are born as kings; the Earth goes to Brahmā; Brahmā orders the gods to be born "by portions" to make war; Hari says "so be it" (1.58.51).
+
+**AD-09-09 · Cosmic genealogy** · `MENTION` · CE 1.59–1.60
+- Brahmā's mind-born sons; Dakṣa's daughters to Kaśyapa; the 12 Ādityas (Viṣṇu youngest and best); Hiraṇyakaśipu → Prahrāda → Virocana → Bali → Bāṇa; Danu's sons; Rudras, Vasus; Bhṛgu → … → Rāma Jāmadagnya; birds and beasts (Sampāti, Jaṭāyu).
+
+**AD-09-10 · Who is whose portion** · `MENTION` · CE 1.61
+- Jarāsaṃdha = Vipracitti (1.61.4); Śiśupāla = Hiraṇyakaśipu (1.61.5); Śalya = Saṃhrāda (1.61.6); Droṇa = Bṛhaspati (1.61.63); Aśvatthāman = Mahādeva, Antaka, Kāma and Krodha fused (1.61.66); Bhīṣma = youngest of the eight Vasus (1.61.68–70); Kṛpa = the Rudras (1.61.71); **Śakuni = Dvāpara** (1.61.72); Dhṛtarāṣṭra = the gandharva Haṃsa, "born blind from his mother's fault and the ṛṣi's anger" (1.61.77–78); **Duryodhana = Kali** (1.61.80–81); the hundred = Paulastyas (1.61.82–83); Abhimanyu = Varcas, Soma's son (1.61.86); Dhṛṣṭadyumna = Agni; Śikhaṇḍin = a rākṣasa (1.61.87); Karṇa = Sūrya (1.61.89); Vāsudeva = Nārāyaṇa (1.61.90); Baladeva = Śeṣa (1.61.91); **Draupadī = a portion of Śrī**, "a maiden from the altar" (1.61.95); Kuntī and Mādrī = Siddhi and Dhṛti; Gāndhārī = Mati (1.61.98).
+- Draupadī's look (1.61.96–97): neither short nor tall, blue-lotus fragrance, long lotus eyes, long dark hair, gleaming like beryl, "who churns the hearts of five men".
+- Note: 1.61.79 words Vidura's origin differently from 1.57.81; the film follows 1.57.81 (Dharma).
+- ⚠ Not CE: Kaṃsa = Kālanemi (*0559); Pāṇḍu's portion (*0560/*0561); Ghaṭotkaca's origin (*0562); **Draupadī = Śacī** (*0566); **Abhimanyu's 16 years / cakravyūha (App. 42)**; Karṇa's birth story here (App. 43); the 100 names (App. 41).
+
+## Act 10 · Śakuntalā and the Paurava line (CE 1.62–1.70)
+
+**AD-10-01 · Duḥṣanta's reign; the brutal hunt** · `EXT` · CE 1.62–1.63
+- Name in the CE: Duḥṣanta. His ideal reign (1.62).
+- The hunt: flowers from palace roofs; the army ravages a dry forest — deer collapse at dried rivers, soldiers roast them, wounded elephants trample soldiers (1.63.21–25).
+
+**AD-10-02 · Kaṇva's āśrama on the Mālinī** · `EXT` · CE 1.64
+- Alone and hungry, the king crosses a barren plain into a flowering forest; the āśrama echoes with the four Vedas, debaters, logicians, even lokāyatikas (1.64.37). He leaves the army, removes his royal insignia (1.64.29), and goes in with minister and priest.
+
+**AD-10-03 · "Who is here?" — Śakuntalā** · `EXT` · CE 1.65–1.66
+- Lines (CE): the king: "Who is here?" (1.65.2). Śakuntalā comes out "like Śrī in bodily form", in ascetic dress, welcomes him, smiling: "what can be done?" (1.65.3–6); "Father has gone to fetch fruit; wait a moment" (1.65.9). He: "you have stolen my heart at first sight" (1.65.12–13); "Kaṇva is celibate — how?" (1.65.16–17).
+- She tells her birth as she heard Kaṇva tell it: Indra sends Menakā against Viśvāmitra; terrified, she lists his deeds and asks for the Wind and Kāma to help (1.65.27–42). The wind lifts her garment; they live together "a long time, as if one day" (1.66.3–7). Menakā leaves the newborn by the Mālinī; birds (śakunta) guard her; Kaṇva finds her.
+- Lines (CE): Kaṇva: "The body-giver, the life-saver and the food-giver are all fathers" (1.66.13); the name Śakuntalā (1.66.14).
+- ⚠ Not CE: Triśaṅku lines (*0598/*0599); "a thousand years" (*0602); the birds' speech (*0604).
+
+**AD-10-04 · The gāndharva marriage and the promise** · `EXT` · CE 1.67
+- He offers gold, garments and the kingdom and proposes gāndharva marriage. She: wait for my father.
+- Lines (CE): he: "The self is the self's own kin" (1.67.7); the eight forms of marriage (1.67.8–13). She: "Promise truly — the son born of me shall be yuvarāja after you" (1.67.16–17). He says "So be it" without thinking it over (1.67.18).
+- He promises a fourfold army to fetch her and leaves "thinking, what will the sage do?" (1.67.22). Kaṇva knows by divine sight and approves (1.67.24–29); his boon: the Pauravas will be dharmic and never fall from kingship (1.67.33).
+- ⚠ Not CE: a priest performing a formal rite (*0610); the long "your beauty" speech (App. 44).
+
+**AD-10-05 · The boy who ties lions to trees** · `EXT` · CE 1.68.1–12
+- She bears the son "after three full years" (1.68.2; repeated 1.68.58). Lion's build, wheel-marks on his palm (1.68.4).
+- At six he catches tigers, lions, boars, elephants, buffaloes and ties them to trees round the āśrama (1.68.5–6): Sarvadamana, "tamer of all" (1.68.7–8).
+- Lines (CE): Kaṇva: "Take her and her son to her husband today. A long stay with kin is not good for women" (1.68.9–11). They go to Hāstinapura (1.68.12).
+- ⚠ Not CE: pining and counting days (*0623); the long farewell, Pratiṣṭhāna route, mocking citizens (App. 46–48).
+
+**AD-10-06 · The denial in court; Śakuntalā's speech** · `EXT` · CE 1.68.13–1.69.27
+- Lines (CE): she: "This is your son. Make him yuvarāja as you promised" (1.68.14–17). **The king, though he remembered: "I do not remember. Whose are you, wicked ascetic? … Go or stay, as you like"** (1.68.18).
+- She stands like a post, eyes copper-red, holding in the fire of her tapas (1.68.20–22).
+- Lines (CE), her speech: "Sun, moon, wind, fire, sky, earth, water, heart, Yama, day, night, the twilights and Dharma know a man's deeds" (1.68.29); "If you refuse me, your head will split in a hundred pieces" (1.68.35); "Even ants carry their eggs and do not break them" (1.68.54); "A voice from the sky at his birth said he will perform a hundred horse-sacrifices" (1.68.59); "Fine, I'll go back. But do not abandon this boy" (1.68.71).
+- Lines (CE), his insults: "women are liars"; Menakā "pitiless and loose"; Viśvāmitra "lustful"; "you talk like a whore"; "the boy is too big, grown like a sāla trunk so fast" (1.68.72–80).
+- Lines (CE), her answer: "You see others' faults the size of mustard seeds, and your own the size of bilva fruits" (1.69.1); "My birth is higher than yours: you walk the earth, I move in the sky" (1.69.2–4); "Truth was heavier than a thousand horse-sacrifices" (1.69.21–22); "There is no dharma higher than truth" (1.69.24); "Even without you, my son will rule this earth" (1.69.27).
+- ⚠ Not in the Mahābhārata at all: the ring, Durvāsas' curse, the fisherman (Kālidāsa's play). In the CE he knowingly denies her.
+
+**AD-10-07 · The voice from the sky: "Bharata"** · `EXT` (possible title moment) · CE 1.69.28–51
+- She leaves. A bodiless voice speaks before his priests and ministers: "The mother is a bellows; the son is the father's… Bear your son, Duḥṣanta; do not insult Śakuntalā… let his name be Bharata" (1.69.28–33).
+- Lines (CE): the king: "I knew him myself to be my son. On her word alone people would have suspected" (1.69.35–36); "I did this to clear you… the harsh words you said in anger I forgive" (1.69.39–42).
+- Bharata becomes yuvarāja (1.69.44), then emperor; gives Kaṇva a thousand padmas at his horse-sacrifice (1.69.48). "From Bharata comes the Bhārata line" (1.69.49). Many god-like kings followed in his line (1.69.50–51).
+
+**AD-10-08 · From Manu to Yayāti** · `MENTION` · CE 1.70
+- Dakṣa → Vivasvat → Manu; Ilā, "both mother and father" of Purūravas; Purūravas brings the three fires from the gandharva world with Urvaśī; Nahuṣa makes the ṛṣis carry him and rules as Indra.
+- Yayāti's sons: Yadu and Turvasu (Devayānī); Druhyu, Anu, Pūru (Śarmiṣṭhā). Aged by Śukra's curse, only Pūru takes his old age; after a thousand years Yayāti returns it: "You are my heir; the line will be called Paurava" (1.70.44–45).
+- ⚠ Not CE: Nahuṣa becoming a python here (*0691); **"na jātu kāmaḥ…" (*0693)**; Viśvācī and Bhṛgutuṅga (*0694/*0695).
+
+## Act 11 · Kaca, Devayānī, Śarmiṣṭhā, Yayāti; the Pūru line (CE 1.71–1.90)
+
+**AD-11-01 · Kaca and the reviving knowledge** · `EXT` · CE 1.71
+- The devas send Kaca, Bṛhaspati's eldest son, to Śukra, who revives slain Dānavas with the saṃjīvanī (1.71.7–11); "win over Devayānī" (1.71.13–14). Kaca asks for a thousand years as pupil (1.71.18); sings, dances and plays for Devayānī (1.71.22).
+- After 500 years the Dānavas kill him while he herds cows and feed him to jackals (1.71.25). Devayānī: "without him I will not live" (1.71.29). Śukra calls him back (1.71.30–31).
+- The second killing: burnt, powdered, the ash given to Śukra in his wine (1.71.33). Kaca speaks from inside Śukra's belly (1.71.41–43); Śukra teaches him the knowledge (1.71.46); Kaca bursts out "like the full moon" and revives his guru (1.71.49–50).
+- Śukra's ban: a brāhmaṇa who drinks wine is a brāhmaṇa-killer (1.71.52–55).
+- ⚠ Not CE: a third killing, ground to paste and mixed in the ocean (*0701/*0702).
+
+**AD-11-02 · Devayānī's proposal; two curses** · `EXT` · CE 1.72
+- Lines (CE): Kaca: "I lived where you lived — in Kāvya's belly; you are my sister by dharma" (1.72.13–14). Devayānī: "your knowledge will not bear fruit" (1.72.16). Kaca: "No ṛṣi's son will ever take your hand" (1.72.19); his knowledge will work in whoever he teaches (1.72.20).
+
+**AD-11-03 · The garments and the well** · `EXT` · CE 1.73
+- Indra, as wind, mixes up the bathing girls' clothes (1.73.4); Śarmiṣṭhā takes Devayānī's by mistake (1.73.6).
+- Lines (CE): Śarmiṣṭhā: "Your father praises, begs and receives; mine is praised, gives and does not receive" (1.73.9–11). She throws Devayānī into a well (1.73.12–13).
+- Yayāti, hunting and thirsty, finds her; she gives her right hand; he pulls her out and leaves (1.73.14–23). Her maid Ghūrṇikā runs to Śukra (1.73.24–26); Śukra: "people suffer for their own faults" (1.73.29).
+- ⚠ Not CE: Devayānī proposing at the well (*0730); Śukra's "I pour the rain" speech (*0744).
+
+**AD-11-04 · Śukra on forgiveness; Devayānī refuses** · `EXT` · CE 1.74
+- Śukra: the one who bears insults conquers all; shed anger "as a snake sheds old skin" (1.74.2–4). Devayānī will not live among those who insult her birth (1.74.8–12).
+- ⚠ Not CE: "a wound of words never heals" (*0753).
+
+**AD-11-05 · Śarmiṣṭhā becomes a slave** · `EXT` · CE 1.75
+- Śukra to Vṛṣaparvan: adharma fruits in sons or grandsons (1.75.2); names Kaca's killing and the attempt on his daughter (1.75.3–4). "Appease Devayānī; my life is in her" (1.75.9).
+- Devayānī's demand: Śarmiṣṭhā as her slave with a thousand maidens, to follow her into marriage (1.75.14). Śarmiṣṭhā accepts for her people (1.75.18, 1.75.22).
+
+**AD-11-06 · The second meeting; the marriage** · `EXT` · CE 1.76
+- A picnic, wine; Śarmiṣṭhā massaging Devayānī's feet when Yayāti comes again (1.76.3–6).
+- Lines (CE): Yayāti: "A brāhmaṇa is more dangerous than a snake or fire: a snake kills one, a brāhmaṇa kills whole kingdoms" (1.76.22–25). Devayānī: "No man ever held my hand before you" (1.76.20–21).
+- Śukra gives her and absolves Yayāti (1.76.30–32). Lines (CE): "Never call Śarmiṣṭhā to your bed" (1.76.34).
+
+**AD-11-07 · Śarmiṣṭhā by the aśoka grove** · `EXT` · CE 1.77
+- Devayānī bears a son. After "a thousand years" Śarmiṣṭhā reaches her season and meets Yayāti alone (1.77.6–13).
+- Lines (CE): the five harmless lies — in jest, to women, at a wedding, at risk of life, at loss of all wealth (1.77.16). Yayāti: "a king who lies is ruined" (1.77.18). She: "the husband of my friend is my husband" (1.77.19); "wife, slave and son own nothing; I am her slave and she is yours" (1.77.22–23). She bears a son.
+
+**AD-11-08 · The boys point at their father; the curse of old age** · `EXT` · CE 1.78
+- Śarmiṣṭhā says a ṛṣi fathered her son (1.78.3–6). Sons: Yadu, Turvasu (Devayānī); Druhyu, Anu, Pūru (Śarmiṣṭhā).
+- In the forest the boys point at Yayāti with their forefingers (1.78.15). Devayānī goes to Śukra (1.78.22–27).
+- Śukra: old age will seize you (1.78.30). Yayāti: refusing a woman in her season is like killing an embryo (1.78.31–34). Śukra: "you are a thief in dharma" (1.78.35). Old age falls at once (1.78.36). He may pass it to a son, who will be king (1.78.38–41).
+- ⚠ Not CE: Yayāti making Devayānī drunk (*0810).
+
+**AD-11-09 · Four sons refuse; Pūru accepts** · `EXT` · CE 1.79
+- Yadu refuses → his line will not hold kingship; Turvasu → line cut off; Druhyu → no king, a land of rafts; Anu → offspring die young (1.79.5–23). Pūru: "I will do as you say" (1.79.27–29).
+
+**AD-11-10 · A thousand years; Pūru crowned** · `EXT` · CE 1.80
+- Yayāti enjoys within dharma (1.80.2–5); returns the youth "sated and weary" and gives Pūru the kingdom (1.80.7–11).
+- The citizens protest the passing over of Yadu; Yayāti: "he who opposes his father is no son" (1.80.12–20); the people accept. Pūru crowned; Yayāti to the forest (1.80.24–25). Peoples: Yādavas, Yavanas, Bhojas, mlecchas, Pauravas (1.80.26–27).
+- ⚠ Not CE: **"na jātu kāmaḥ…" (*0840; nowhere CE in Parvas 1–4)**; the Viśvācī scene (*0838).
+
+**AD-11-11 · Yayāti's tapas, heaven and fall** · `EXT` · CE 1.81–1.83.5
+- A thousand years gleaning; 30 years on water, 1 on air, 1 amid five fires, 6 months on one foot (1.81.14–16); heaven.
+- His charge to Pūru: the land between Gaṅgā and Yamunā is yours (1.82.5); "word-arrows" (1.82.6–13).
+- Lines (CE): Indra: "Whom do you equal in tapas?" Yayāti: "No one, god or man" (1.83.1–2). Indra: "You despised your equals and betters — fall" (1.83.3). He asks to fall among the good (1.83.4–5).
+
+**AD-11-12 · The grandsons' gift; five golden chariots** · `EXT` · CE 1.83.6–1.88
+- Aṣṭaka sees him falling "like the sun out of cloud". Yayāti's account: worlds, Nandana, then a messenger shouting "fall!" three times (1.84.18); he followed the smoke of their sacrifice (1.84.21). Long dharma dialogue (1.85–1.87).
+- Aṣṭaka, Pratardana, Vasumanas ("buy them for a blade of grass", 1.88.3) and Śibi offer their worlds; Yayāti: "a kṣatriya does not take gifts" (1.87.11–12, 1.88.4–11).
+- Five golden chariots appear (1.88.12); Śibi pulls ahead because he gave everything (1.88.17–19). Lines (CE): "I am your mother's father… Heaven and earth stand on my truth" (1.88.21–24). "Rescued by his daughter's sons" (1.88.26).
+- ⚠ Not CE: **Mādhavī** (App. 52).
+
+**AD-11-13 · From Pūru to Pratīpa** · `MENTION` · CE 1.89
+- Pūru's line to Duḥṣanta; Bharata rejects nine sons "not like me" (1.89.17), gets Bhumanyu through sacrifices (1.89.18–19).
+- Saṃvaraṇa: famine, drought; defeated by the Pāñcāla king with ten akṣauhiṇīs; the Bhāratas hide by the Sindhu a thousand years; Vasiṣṭha becomes their priest and restores him (1.89.31–41).
+- Kuru, son of Saṃvaraṇa and Tapatī, chosen by the people; Kurujāṅgala; **he made Kurukṣetra holy by his tapas** (1.89.42–43). Pratīpa's sons: Devāpi, Śaṃtanu, Bāhlīka; Devāpi goes to the forest (1.89.52–53).
+- ⚠ Not CE: the mothers killing Bharata's sons (*0879).
+
+**AD-11-14 · The prose genealogy to Janamejaya** · `MENTION` · CE 1.90
+- Hastin built Hāstinapura (1.90.36). The name Śaṃtanu: whoever he touches, old, grows young (1.90.48). Bhīṣma brings Satyavatī for his father (1.90.51); Citrāṅgada killed by a gandharva (1.90.53); Vicitravīrya and the Kāśi princesses (1.90.54–55); Vyāsa's three sons (1.90.56–60); Gāndhārī's hundred, chief four: Duryodhana, Duḥśāsana, Vikarṇa, Citrasena (1.90.61–62); Pāṇḍu's curse and death; Mādrī on his pyre (1.90.64–76).
+- The Pāṇḍavas' eleven sons (1.90.82–89): by Draupadī — Prativindhya, Sutasoma, Śrutakīrti, Śatānīka, Śrutakarman; Yaudheya (Yudhiṣṭhira by Devikā); Sarvaga (Bhīma by Baladharā of Kāśi); Abhimanyu (Arjuna by Subhadrā); Niramitra (Nakula by Kareṇumatī of Cedi); Suhotra (Sahadeva by Vijayā of Madra); Ghaṭotkaca (Bhīma by Hiḍimbā).
+- Note: the CE names two Draupadeyas differently in different places. Arjuna's son: Śrutakīrti (1.57.102, 1.90.82) but Śrutakarman (1.213.72, 1.213.76). Sahadeva's son: Śrutasena (1.57.103, 1.213.73) but Śrutakarman (1.90.82). Pick one name each and note the variant in the verification index.
+- Abhimanyu and Uttarā's stillborn child revived by Kṛṣṇa: Parikṣit (1.90.90–92) → Janamejaya → Śatānīka → Aśvamedhadatta (1.90.93–95).
+- ⚠ Not CE: Ulūpī/Irāvat and Citrāṅgadā/Babhruvāhana in this list (*0904).
+
+## Act 12 · Gaṅgā, the vow, the Kāśi princesses, the niyoga (CE 1.91–1.100)
+
+**AD-12-01 · Mahābhiṣa looks at Gaṅgā** · `MAIN` (prologue) · CE 1.91.1–7
+- Brahmā's court. The wind lifts Gaṅgā's moon-white garment; the gods look down; King Mahābhiṣa stares (1.91.4–5). Brahmā: be born among mortals (1.91.6). He chooses Pratīpa as father (1.91.7).
+- ⚠ Not CE: "she will do you wrongs; when you grow angry you are freed" (*0911).
+
+**AD-12-02 · The Vasus ask Gaṅgā to drown them** · `MAIN` · CE 1.91.8–22
+- Gaṅgā, thinking of him, meets the Vasus, cursed by Vasiṣṭha; their account: they passed over him unseen at his twilight rite (1.91.11–12). They ask her to bear them and drown them at birth, with Śaṃtanu son of Pratīpa as father (1.91.14–18).
+- Gaṅgā: one son must live (1.91.19). Each Vasu gives an eighth of his vigour: one mighty son, who will have no offspring (1.91.20–21). The pact made, the Vasus leave (1.91.22).
+- Note: Gaṅgā tells a different reason later (the cow, AD-12-06); both are CE.
+
+**AD-12-03 · Gaṅgā on Pratīpa's right thigh** · `MAIN` · CE 1.92.1–23
+- Lines (CE): Pratīpa: "The right thigh is the seat of children and daughters-in-law; the left is the beloved's. Be my daughter-in-law" (1.92.9–11). Her condition: never ask her lineage or question her acts (1.92.14).
+- Śaṃtanu is born (1.92.17–18). Pratīpa's charge: if a divine woman comes to you in secret, do not ask who she is (1.92.20–22). He crowns Śaṃtanu and goes to the forest (1.92.23).
+
+**AD-12-04 · Śaṃtanu meets Gaṅgā** · `MAIN` · CE 1.92.24–42
+- Śaṃtanu the hunter finds a radiant woman alone on the Gaṅgā bank; he "drinks her with his eyes and is not sated" (1.92.26–29); "goddess, dānavī, gandharvī, apsaras, yakṣī, nāgī or human — be my wife" (1.92.30–31).
+- Lines (CE): she: "Whatever I do, good or bad, you must not stop me or speak unkindly to me; the day you do, I leave" (1.92.34–35). Years pass unnoticed (1.92.42).
+
+**AD-12-05 · Seven sons into the river; the eighth** · `MAIN` · CE 1.92.43–55
+- Each newborn she throws into the Gaṅgā saying "I gladden you" (1.92.43–44); he stays silent for fear she will leave (1.92.45).
+- Lines (CE): at the eighth, she "almost laughing": "Do not kill! Who are you, whose are you? Why do you kill your sons? Child-killer, stop!" (1.92.46–47). She: "I will not kill this one, but my time with you is used up" (1.92.48).
+- She reveals herself as Gaṅgā, explains the Vasus and the curse, and leaves him "this son of great vow" (1.92.49–55).
+- ⚠ Not CE: **strangling the newborns (*0946)** — the CE has drowning.
+
+**AD-12-06 · Vasiṣṭha's cow; Gaṅgā takes the child** · `MAIN` (short, in Gaṅgā's telling) · CE 1.93
+- Vasiṣṭha, son of Varuṇa, on Meru's flank; his wish-cow, born of Surabhi (1.93.5–9). The CE does not name her "Nandinī" here.
+- Dyaus's wife wants the cow for her human friend Jinavatī; Dyaus and his brothers steal cow and calf (1.93.13–27).
+- Vasiṣṭha's curse: born as men; the seven freed within a year; Dyaus to live long, childless, dharmic, devoted to his father, giving up women (1.93.31–39).
+- Gaṅgā vanishes taking the child (1.93.43): Devavrata, also Gāṅgeya (1.93.44).
+
+**AD-12-07 · Śaṃtanu's reign; 36 years alone** · `MENTION` · CE 1.94.1–20
+- A model reign; "king of kings"; no needless killing of animals. For 36 years he had no pleasure in women and lived in the forest (1.94.18).
+
+**AD-12-08 · The arrow dam** · `MAIN` · CE 1.94.21–40
+- Hunting, Śaṃtanu finds the Gaṅgā shallow: a tall youth has dammed the river with sharp arrows, using a divine weapon (1.94.21–25). The youth bewilders him with māyā and vanishes (1.94.26–27).
+- Gaṅgā appears holding the boy by the right hand (1.94.28–30). His training: the Vedas from Vasiṣṭha; the śāstras of Uśanas and Bṛhaspati; all the weapons of Rāma Jāmadagnya (1.94.31–36).
+- Śaṃtanu makes him yuvarāja (1.94.38); four years pass (1.94.40).
+
+**AD-12-09 · The fragrance on the Yamunā; the price** · `MAIN` · CE 1.94.41–53
+- Śaṃtanu follows an indescribable fragrance to a fisher-girl ferrying "for dharma" at her father's command (1.94.41–44).
+- Lines (CE): the fisher-chief: "The son born of her must be king after you, and no one else" (1.94.51). Śaṃtanu will not give it and goes home grieving (1.94.52–53).
+
+**AD-12-10 · The father's half-truth; the old minister** · `MAIN` · CE 1.94.54–67
+- Lines (CE): Śaṃtanu hides the reason: "You are my only son; one son is no son; you live by the sword… what then of the line?" (1.94.55–63).
+- Devavrata asks the old minister, learns the truth, and goes with elder kṣatriyas to ask for the girl himself (1.94.65–67).
+- ⚠ Not CE: the charioteer telling him (App. 54).
+
+**AD-12-11 · The vow** · `MAIN` · CE 1.94.68–94
+- The fisher-chief: she is of the seed of an Ārya equal to you; he refused even the ṛṣi Asita Devala; the only flaw: "no one with you as rival lives in peace" (1.94.68–76).
+- Lines (CE), in the hearing of the kings: "Her son will be our king" (1.94.78–79). Pressed about his own sons (1.94.84): "I gave up the kingship before; now for offspring: from today I shall be a brahmacārin. Sonless, I will still have imperishable worlds" (1.94.86–88).
+- The chief's hair stands on end: "I give her" (1.94.89). Apsarases, gods and ṛṣis rain flowers: "This one is Bhīṣma!" (1.94.90); the kings say it too (1.94.93).
+- Lines (CE): "Mother, get into the chariot; let us go home" (1.94.91).
+- Śaṃtanu gives him death at his own choosing (1.94.94).
+- ⚠ Not CE: the long vow ("as long as I breathe… I renounce kingdom and intercourse") (*0988).
+
+**AD-12-12 · Citrāṅgada and the gandharva** · `MAIN` (short) · CE 1.95
+- Satyavatī's sons Citrāṅgada and Vicitravīrya; Śaṃtanu dies (1.95.2–4).
+- Citrāṅgada despises all; a gandharva king of the same name fights him three years at Kurukṣetra on the Hiraṇvatī and kills him by māyā (1.95.6–10). Bhīṣma crowns the boy Vicitravīrya (1.95.11–14).
+- ⚠ Not CE: Satyavatī as a Cedi princess (*0994); "change your name or fight" (*0995).
+
+**AD-12-13 · The Kāśi svayaṃvara: one against all** · `MAIN` · CE 1.96.1–43
+- Bhīṣma goes alone, one chariot (1.96.3–4). Lines (CE): "The dharma-speakers call the bride taken by force the best… I carry them off — fight me" (1.96.8–12).
+- They loose 10,000 arrows; he cuts them all (1.96.19–22).
+- Lines (CE): Śālva of Saubha attacks from behind: "Woman-chaser, stop!" (1.96.25–27). Bhīṣma turns "like a smokeless fire"; with the Vāruṇa weapon he kills Śālva's horses and charioteer and lets him live for the girls' sake (1.96.37–39).
+- ⚠ Not CE: the kings mocking "false-vowed brahmacārin" (*0998).
+- Film: Śālva, not Śalya.
+
+**AD-12-14 · Ambā speaks and is released** · `MAIN` · CE 1.96.44–51
+- He brings them home "like daughters-in-law, younger sisters, daughters" (1.96.44).
+- Lines (CE): Ambā, before the brāhmaṇas: "I had chosen the lord of Saubha in my heart, and he me; it was also my father's wish… Knowing this, do dharma" (1.96.47–49). Bhīṣma consults the learned and lets her go (1.96.50–51).
+- ⚠ Not CE in Ādi: everything after — Śālva's rejection, years of shuttling, tapas, Kumāra's garland, Drupada's gate, the sex exchange (App. 55). Her story is CE in the Udyoga.
+
+**AD-12-15 · Vicitravīrya's marriage and death** · `MAIN` (short) · CE 1.96.52–59
+- He marries Ambikā and Ambālikā, becomes lust-driven (1.96.52–53); after seven years, consumption; he dies young, "setting like the sun" (1.96.57–58). Bhīṣma performs all the funeral rites, at Satyavatī's wish (1.96.59).
+
+**AD-12-16 · Satyavatī asks; Bhīṣma refuses** · `MAIN` · CE 1.97
+- Lines (CE): Satyavatī: "Beget sons on your brother's widows; be anointed king; marry" (1.97.8–11).
+- Lines (CE): Bhīṣma: "Earth may give up its smell, water its taste, light its form, wind its touch, the sun its radiance, fire its heat, space its sound, the moon its coolness, Indra his valour, Dharma his dharma — I will not give up truth" (1.97.14–18).
+- Satyavatī: "think of the dharma of distress" (1.97.21). Bhīṣma: "Queen, do not destroy us all; a kṣatriya's fall from truth is never praised" (1.97.24).
+
+**AD-12-17 · Bhīṣma's precedents: Rāma; Dīrghatamas** · `EXT` · CE 1.98
+- Rāma Jāmadagnya cuts Haihaya Arjuna's thousand arms, clears the earth 21 times; kṣatriya widows have sons by brāhmaṇas (1.98.1–5).
+- Dīrghatamas: Bṛhaspati forces himself on unwilling Mamatā (1.98.12); the embryo: "no room for two" (1.98.13); cursed into long darkness (1.98.15–16); his sons float the old blind man down the Gaṅgā in a box (1.98.18–20); King Bali; Sudeṣṇā sends her nurse (11 sons), then comes herself: Aṅga (1.98.21–32).
+- ⚠ Not CE: "born blind", the wife Pradveṣī (*1037); cattle practice (*1038); "a woman shall have one husband all her life" (App. 56); Aṅga, Vaṅga, Kaliṅga, Puṇḍra, Suhma (*1042).
+
+**AD-12-18 · Satyavatī's secret; Vyāsa is called** · `MAIN` · CE 1.99
+- Satyavatī, "half-laughing, shyly, voice catching" (1.99.3), tells of Parāśara: the ferry, the darkness, the boat, the fragrance, "you will remain a virgin" (1.99.6–12). "Think of me when there is need" (1.99.13–16).
+- Vyāsa appears instantly, reciting the Vedas (1.99.22); she embraces him, bathes him with her breast-milk and weeps (1.99.23).
+- Lines (CE): Vyāsa: let the widows keep a year's vow (1.99.38–39). Satyavatī: now — "in a kingless land there is no rain and no gods" (1.99.40–41). Vyāsa: "Then let her bear my ugliness, my smell, my look, my body" (1.99.42–43). She persuades Ambikā "somehow" (1.99.49).
+- ⚠ Not CE here: her fish-birth (*1046); fog/island details (*1049/*1051); a mock wedding (*1050).
+
+**AD-12-19 · The niyoga night: three births** · `MAIN` · CE 1.100
+- Ambikā waits, thinking of Bhīṣma and the Kuru elders (1.100.3). Lamps; Vyāsa's tawny matted hair, blazing eyes; she shuts her eyes (1.100.4–6).
+- Lines (CE): Vyāsa: "Strength of ten thousand elephants, a hundred sons — but blind, through his mother's fault" (1.100.9–10). Satyavatī: "A blind man is not fit to be king of the Kurus" (1.100.11–12).
+- Ambālikā turns pale: Pāṇḍu (1.100.15–18).
+- Ambikā sends her slave-girl in her own ornaments (1.100.22–23); she honours him. Lines (CE): "You will no longer be a slave; your son will be the wisest of men" (1.100.24–26). Vidura = Dharma, by Māṇḍavya's curse (1.100.27–28).
+- ⚠ Not CE: Vyāsa telling his mother of the deceit (*1087).
+
+---
+
+## Act 13 · Māṇḍavya → Pāṇḍu's renunciation (CE 1.101–1.110)
+
+**AD-13-01 · Aṇī-Māṇḍavya on the stake** · `EXT` (its outcome, Vidura = Dharma, is MAIN) · CE 1.101
+- A silent sage, arms raised, under a tree. Thieves hide their loot in his hermitage; he does not answer the guards. The king has him impaled with the thieves (1.101.11). He lives on the stake; ṛṣis come to him at night as birds (1.101.15).
+- The king begs pardon. The stake cannot be drawn out, so it is cut off at the base and he lives with it inside him: "Aṇī-Māṇḍavya" (1.101.20–21).
+- Dharma's answer: as a child he stuck a reed into the tails of insects (1.101.24). His curse: Dharma will be born of a śūdra womb (1.101.25). His new rule: no sin for acts done before age 14 (1.101.26). Vidura is that Dharma (1.101.27).
+- ⚠ Not CE: "12 years" as the age limit (*1101). CE says 14.
+
+**AD-13-02 · The golden regency; Pāṇḍu made king** · `MAIN` (montage) · CE 1.102
+- Kurujāṅgala prospers under Bhīṣma's regency; "kṛta-yuga" in the provinces; no widows, no misers (1.102.1–14).
+- Training of the three: bow, horse, mace, sword-and-shield, elephants, nīti (1.102.17). Pāṇḍu the best archer, Dhṛtarāṣṭra the strongest, Vidura first in dharma (1.102.19–20).
+- Dhṛtarāṣṭra is passed over for blindness, Vidura for his birth; Pāṇḍu becomes king (1.102.23).
+- Film: the montage ends on the blind elder brother passing the crown to his younger brother; no dialogue is given in the CE.
+
+**AD-13-03 · Gāndhārī binds her eyes** · `MAIN` · CE 1.103
+- Bhīṣma names three brides to Vidura: the Yādavī, Subala's daughter, the Madra princess (1.103.5).
+- Gāndhārī already has a boon of 100 sons from Hara (1.103.9). Subala hesitates over the blindness, then gives her (1.103.11).
+- She folds a cloth many times and binds her own eyes, so as not to exceed her husband (1.103.13). Śakuni brings his sister to the Kurus (1.103.14).
+- ⚠ Not CE: ten more Gāndhāra sisters and 100 purchased princesses for Dhṛtarāṣṭra (*1113).
+- Film: Śakuni's first entrance is as the brother who delivers her.
+
+**AD-13-04 · Pṛthā's mantra; Karṇa born and set adrift** · `MAIN` · CE 1.104.1–17
+- Śūra gives his firstborn Pṛthā to his childless cousin Kuntibhoja (1.104.1–3). She serves the fierce brāhmaṇa Durvāsas, who gives her a mantra "with a view to āpad-dharma" (1.104.4–6).
+- Still a maiden, out of curiosity, she calls Arka (1.104.8–9). Sūrya places the embryo in her. The son is born with innate armour and earrings, already named Karṇa (1.104.10–11). Sūrya restores her maidenhood (1.104.12).
+- From fear of her kin she casts the child into the water (1.104.13). The sūta, Rādhā's husband, and his wife adopt him and name him Vasuṣeṇa (1.104.14–15).
+- He worships the sun until it scorches his back; at japa time he refuses brāhmaṇas nothing (1.104.16–17).
+- ⚠ Not CE in Ādi: the year of feeding Durvāsas (*1114); the whole Sūrya–Kuntī dialogue (App. 58–59); the box (*1119).
+- ⚠ BUT these ARE CE in the Āraṇyaka retelling (3.290–3.292): the god split in two by yoga, his threats, "kanyā from kam", the navel touch, the nurse, the wax-sealed basket, the river route to Campā. Stage the birth from the VA cards (Act 32), not from Ādi alone.
+
+**AD-13-05 · Karṇa cuts away his armour (summary)** · `MAIN` (placement: later) · CE 1.104.18–21
+- Indra, as a brāhmaṇa, asks for the earrings and armour. Karṇa, dejected (vimanāḥ), cuts the armour from his body, streaming blood, cuts off the earrings and gives them with folded hands (1.104.18–19).
+- Indra, amazed, gives the Śakti: whoever he hurls it at in anger will not survive (1.104.20). From that "cutting" he is Vaikartana (1.104.21).
+- ⚠ Not CE in Ādi: Sūrya's dream-warning (App. 60); "it returns to me after killing one" (*1127). Both are CE in the Āraṇyaka telling (3.284, 3.294.25).
+- ⚠ The two CE tellings differ: Ādi has Karṇa dejected and Indra amazed; Āraṇyaka has Karṇa smiling, showing no pain, and Indra laughing at having cheated him (3.294.35–39). The scene belongs to the Āraṇyaka timeline (year 13 of the exile). Film: stage it there; cite both.
+
+**AD-13-06 · Kuntī's svayaṃvara; Mādrī bought; Pāṇḍu's conquest** · `MAIN` (short) · CE 1.105
+- Kuntī chooses Pāṇḍu among thousands of kings (1.105.1–3).
+- Bhīṣma goes to the Madra city; Mādrī is "bought for Pāṇḍu with great wealth" (1.105.5).
+- Conquest: the Daśārṇas; Dārva, lord of Magadha, killed in Rājagṛha (1.105.10); the Videhas at Mithilā; Kāśi, Suhma, Puṇḍra (1.105.12). The lost fame of Śaṃtanu and Bharata is "raised again" (1.105.20). Bhīṣma weeps for joy (1.105.26).
+- ⚠ Not CE: "no king sought her" (*1129); the trembling-garland scene (*1131); Śalya's family-custom speech and "thirty nights" (App. 61).
+
+**AD-13-07 · Pāṇḍu leaves the palace; Vidura marries** · `MAIN` (short) · CE 1.106
+- Pāṇḍu gives the spoils, with Dhṛtarāṣṭra's leave, to Bhīṣma, Satyavatī and his mother (1.106.1–4). With them Dhṛtarāṣṭra performs a hundred horse-sacrifices (1.106.5).
+- Pāṇḍu leaves with Kuntī and Mādrī and lives as a hunter on the southern slope of Himavat; Dhṛtarāṣṭra keeps him supplied (1.106.6–11).
+- Vidura marries King Devaka's pāraśavī daughter; their sons are like him (1.106.12–14).
+- Film: in the CE Pāṇḍu is already a forest-dweller before the curse. The blind brother runs the kingdom in practice.
+
+**AD-13-08 · Gāndhārī strikes her womb; the 101 pots** · `MAIN` · CE 1.107.1–24
+- Gāndhārī pleases a hungry, tired Vyāsa and asks for 100 sons (1.107.7–8). She carries for two years (1.107.9).
+- She hears Kuntī has a son and, without Dhṛtarāṣṭra's knowledge, strikes her womb (1.107.10–11). A lump of flesh "like an iron ball" comes out (1.107.12).
+- Vyāsa: 100 pots of ghee, cold water; the lump splits into 101 pieces the size of a thumb joint, kept in guarded places and opened after a like span (1.107.18–22).
+- Duryodhana is the first of them; Yudhiṣṭhira is older by birth (1.107.24).
+- Film: the boon comes from Vyāsa here and from Hara at 1.103.9. Both are CE; one line can hold both.
+
+**AD-13-09 · The jackals howl** · `MAIN` · CE 1.107.25–33
+- As soon as the son is born, Dhṛtarāṣṭra calls many brāhmaṇas, Bhīṣma and Vidura (1.107.25).
+- Lines (CE): Dhṛtarāṣṭra: Yudhiṣṭhira is king by merit; will this son of mine reign after him? (1.107.26–27).
+- At the end of his words the jackals howl (1.107.28).
+- Lines (CE): Vidura and the brāhmaṇas: he will destroy the line; give him up; let there be 99 (1.107.30–31). "Give up one for the sake of the family…" (1.107.32).
+- He refuses from love (1.107.33).
+- ⚠ Not CE: the newborn braying like an ass, with asses, vultures, jackals and crows answering, winds and fires (*1142); a rain of blood (*1143); "dark, tawny-eyed, will end the kṣatriyas" (*1147); Pāṇḍu's grief inserted here (*1135).
+- Film: the omen comes when the father asks about the throne, not at the moment of birth.
+
+**AD-13-10 · Yuyutsu, Duḥśalā, the hundred names** · `MENTION` · CE 1.107.34–37, 1.108
+- 100 sons within a month, and one daughter (1.107.34). A vaiśyā woman attends Dhṛtarāṣṭra during the long pregnancy: Yuyutsu, "karaṇa" (1.107.35–36). Duḥśalā (1.107.37).
+- The list of the hundred: Duryodhana, Yuyutsu, Duḥśāsana … Duḥśalā the 101st (1.108). Duḥśalā is given to Jayadratha of Sindhu with Saubala's consent (1.108.18).
+- ⚠ Not CE: Gāndhārī wishing for a daughter; Duḥśalā's birth story (App. 63).
+
+**AD-13-11 · Kiṃdama's curse** · `MAIN` · CE 1.109
+- Pāṇḍu shoots a mating buck and doe with five arrows (1.109.6). The buck is a ṛṣi's son with his wife, both in deer form (1.109.7).
+- Lines (CE): Pāṇḍu cites Agastya's hunt (1.109.14–15). The deer: he does not blame the hunting, only that Pāṇḍu should have waited (1.109.18–19).
+- His name is Kiṃdama; he mated as a deer from shame before men (1.109.26). It is not brāhmaṇa-murder, since Pāṇḍu did not know (1.109.27).
+- Lines (CE): the curse: you will die in union with your beloved, and she will follow you into death (1.109.28–29).
+- ⚠ Not CE: the "animals have pleasure without shame" verses (*1163).
+- Film: the curse already names Mādrī's fate.
+
+**AD-13-12 · Pāṇḍu renounces** · `MAIN` · CE 1.110
+- Lines (CE): "My father died young of lust (1.110.3); Vyāsa begot me in his field (1.110.4)." A vow of solitary mendicancy (1.110.6–21), including: "one cuts my arm with an adze, another anoints it with sandal — I will think of neither" (1.110.14).
+- Lines (CE): Kuntī and Mādrī: take us into the forest-dwellers' life, or we give up our lives today (1.110.26–28). He accepts (1.110.29–35).
+- He gives his crest-jewel, ornaments and the wives' jewels to brāhmaṇas (1.110.36–37). The attendants wail and return; Dhṛtarāṣṭra grieves (1.110.39–41).
+- Route: Nāgasabha → Caitraratha → Vāriṣeṇa → over Himavat → Gandhamādana → Indradyumna lake → Haṃsakūṭa → Śataśṛṅga, where he becomes an ascetic (1.110.42–45).
+
+---
+
+## Act 14 · Śataśṛṅga → Pāṇḍu's funeral (CE 1.111–1.118)
+
+**AD-14-01 · No door to heaven for the sonless** · `MAIN` · CE 1.111
+- At Śataśṛṅga Pāṇḍu becomes "like a brahmarṣi"; the sages treat him as brother, friend or son (1.111.1–4). He sets out north to "cross to the far side of heaven"; the ascetics say the snow country is impassable and the princesses would suffer (1.111.5–10).
+- Lines (CE): "There is no door to heaven for the sonless" (1.111.11). Of the four debts he is free of three, not the debt to the ancestors (1.111.12–15). "As I was made in my father's field, how can offspring come in mine?" (1.111.17).
+- The ascetics, with divine sight, foresee godlike children (1.111.18–20).
+- In private, to Kuntī (1.111.22): the twelve kinds of sons (1.111.27–29); lesser men seek a son from a superior in distress (1.111.30–31); Śāradaṇḍāyanī chose a perfected brāhmaṇa at a crossroads at night and bore three sons (1.111.33–35). "Do the same with a brāhmaṇa great in tapas" (1.111.36).
+- ⚠ Not CE: the new-moon journey to Brahmā's assembly (*1171–*1172); Śāradaṇḍāyanī as Kuntī's sister Śrutasenā (*1183).
+
+**AD-14-02 · Kuntī refuses** · `MAIN` · CE 1.112.1–5, 1.112.34
+- Lines (CE): "Do not say this to me. You beget sons on me; not even in my mind would I go to another man" (1.112.2–5).
+- Lines (CE): after her story: "You too can beget on me by the power of your tapas" (1.112.34).
+
+**AD-14-03 · Vyuṣitāśva and Bhadrā** · `EXT` · CE 1.112.6–33
+- Kuntī's tale. King Vyuṣitāśva of Puru's line; Indra got drunk on soma at his sacrifice. He loved his wife Bhadrā Kākṣīvatī, became lust-mad and died of consumption (1.112.15–17).
+- Bhadrā's lament (1.112.19–28). A voice from the corpse: lie with me on your own bed on the 8th or 14th night after your bath. From the corpse she bore three Śālvas and four Madras (1.112.30–33).
+
+**AD-14-04 · Śvetaketu's rule; Pāṇḍu begs** · `MAIN` (Śvetaketu tale inside is EXT) · CE 1.113.1–29
+- Lines (CE): Pāṇḍu: in the old days women were unconfined and free; going from man to man was not adharma; animals still live so, and the Northern Kurus (1.113.4–7).
+- Tale: Śvetaketu, son of Uddālaka, saw a brāhmaṇa take his mother by the hand before his father: "Let us go" (1.113.11). Uddālaka: "Don't be angry; this is eternal dharma" (1.113.13–14). Śvetaketu would not accept it and fixed the rule for humans (1.113.15–16).
+- The rules: a wife who strays sins as if killing an embryo (1.113.17); so does a husband who strays from a faithful wife (1.113.18); so does a wife who refuses when her husband appoints her for offspring (1.113.19).
+- Madayantī went to Vasiṣṭha at Saudāsa's order and bore Aśmaka (1.113.21–22). Lines (CE): "And we ourselves were born of Kṛṣṇa Dvaipāyana" (1.113.23). "What the husband says, dharma or not, must be done" (1.113.27).
+- Pāṇḍu raises his folded hands to his head to beg her (1.113.29).
+- ⚠ Not CE: "fire is never sated with fuel… women's lust" (*1189); the backstory of the old brāhmaṇa (App. 64–65); a misplaced daṇḍanīti passage (App. 66).
+
+**AD-14-05 · Kuntī reveals the mantra** · `MAIN` · CE 1.113.30–43
+- Lines (CE): Kuntī: Durvāsas's mantra — "whichever god you call, willing or unwilling, will come under your power" (1.113.32–35); "its time has come" (1.113.36).
+- Lines (CE): Pāṇḍu: call Dharma today; then no adharma touches us, the world will call it right, and the son will be the most dharmic of the Kurus (1.113.39–41).
+- She circumambulates him (1.113.43).
+- ⚠ In the CE she tells Pāṇḍu nothing about Karṇa. Do not add it.
+
+**AD-14-06 · Yudhiṣṭhira** · `MAIN` · CE 1.114.1–7
+- When Gāndhārī's pregnancy is a year old, Kuntī calls Dharma (1.114.1) and unites with him, "who bore a yoga-form" (1.114.3).
+- Birth at noon, in the eighth muhūrta, Abhijit (1.114.4).
+- Lines (CE): the bodiless voice: best of the bearers of dharma … Yudhiṣṭhira (1.114.5–7).
+
+**AD-14-07 · Bhīma; the rock shatters** · `MAIN` · CE 1.114.8–14
+- Lines (CE): Pāṇḍu: "Kṣatriyas put strength first; choose a strong son" (1.114.8). Vāyu → Bhīma; the voice: "best of the strong" (1.114.9–10).
+- Kuntī, startled by a tiger, jumps up; the sleeping baby falls from her lap and shatters the rock into a hundred pieces (1.114.11–13).
+- Bhīma and Duryodhana are born on the same day (1.114.14).
+- ⚠ Not CE: Pāṇḍu shooting the tiger (*1209).
+
+**AD-14-08 · Arjuna: the sky-voice** · `MAIN` · CE 1.114.15–63
+- Pāṇḍu wants a son "best in the world" (1.114.15). Kuntī keeps a one-year vow; Pāṇḍu stands on one foot and turns with the sun (1.114.19–21). Indra's promise (1.114.22–23). Arjuna is born (1.114.27).
+- Lines (CE): the voice (Vāyu says it in the sky, 1.114.36): equal of Kārtavīrya and Śibi; like Viṣṇu to Aditi; he will subdue Madras, Kurus, Kekayas, Cedis, Kāśis, Karūṣas; at Khāṇḍava he will feed Agni the fat of all creatures; three horse sacrifices with his brothers; equal of Jāmadagnya; he will win all divine weapons and restore the lost fortune (1.114.29–35).
+- Gods, sages, gandharvas (Tumburu, Nārada…), apsarases (Urvaśī the 11th), Ādityas, Rudras, nāgas and Garuḍa's kin gather (1.114.37–62).
+- ⚠ Not CE: Pāśupata and the Nivātakavacas in the prophecy (*1217, *1221); naming him for the Phālguna month (*1222).
+- Film: the sky-voice is a trailer line (it foretells Khāṇḍava, the climax of Ādi).
+
+**AD-14-09 · "Not a fourth"** · `MAIN` · CE 1.114.64–66
+- Pāṇḍu, greedy for sons, asks her again (1.114.64).
+- Lines (CE): Kuntī: "Not even in distress. With a fourth a woman is loose (cāriṇī), with a fifth a whore (bandhakī)" (1.114.65).
+
+**AD-14-10 · The twins; "I was cheated"** · `MAIN` · CE 1.115
+- Lines (CE): Mādrī, privately to Pāṇḍu: "I don't grieve at Gāndhārī's hundred; I grieve that, equal to Kuntī, I am sonless" (1.115.1–6).
+- Pāṇḍu asks Kuntī to "carry Mādrī across as on a raft" (1.115.14). Lines (CE): Kuntī to Mādrī: "Think of a deity once" (1.115.15). Mādrī thinks of the two Aśvins: Nakula and Sahadeva (1.115.16–17).
+- The Śataśṛṅga ascetics name all five (1.115.19–21); born one year apart (1.115.21).
+- Lines (CE): asked again for Mādrī, Kuntī: "Told once, she got a pair; I was cheated. I fear she will overtake me — that is women's way. Don't ask me again; let that be my boon" (1.115.22–24).
+- The five, and the hundred, grow fast like lotuses (1.115.28).
+- ⚠ Not CE: Kāśyapa doing the rites; Śuka son of Śaryāti teaching arms; the ages at arrival (Yudhiṣṭhira 16, Bhīma 15, Arjuna 14, twins 13); the whole year-by-year chronology; Kṛṣṇa three months older than Arjuna (all App. 67).
+
+**AD-14-11 · Spring: Pāṇḍu dies** · `MAIN` · CE 1.116.1–14
+- Spring (1.116.2). Mādrī alone follows him, in a fine thin garment (1.116.5–6).
+- He seizes her by force while she struggles with all her strength (1.116.8); forgetting the curse, he dies in union (1.116.9–12). Mādrī cries out; Kuntī comes running with the children.
+- ⚠ Not CE: "Arjuna's 14th year; Kuntī busy feeding brāhmaṇas" (*1245).
+
+**AD-14-12 · Two wives at the body; Mādrī chooses the fire** · `MAIN` · CE 1.116.15–31
+- Lines (CE): Mādrī: "Come alone; let the children stay there" (1.116.15).
+- Lines (CE): Kuntī: "I guarded him always — how did you tempt him in solitude? (1.116.18–19) You are luckier: you saw his face in joy" (1.116.21).
+- Lines (CE): Mādrī: "I resisted again and again; he would not restrain himself, as if to make fate true" (1.116.22).
+- Lines (CE): Kuntī: "I am the elder wife; I will follow him; you rise and guard the children" (1.116.23–24).
+- Lines (CE): Mādrī: "I will follow; I am not sated of desire; he died desiring me (1.116.25–26). I could not treat your sons as my own — that sin would touch me; you treat mine as yours (1.116.27–28). Burn my body with his, well covered" (1.116.29).
+- She mounts his pyre (1.116.31).
+- ⚠ Not CE: the sons' laments (App. 68); the sages trying to stop her, Mādrī's farewell, cremation by Kāśyapa (App. 69).
+
+**AD-14-13 · The sages bring the orphans home** · `MAIN` · CE 1.117
+- The sages decide to give the boys to Bhīṣma and Dhṛtarāṣṭra (1.117.1–5) and set out at once with the wives, sons and the body (1.117.6). Kuntī thinks the long road short (1.117.7). Vardhamāna gate (1.117.8).
+- At dawn the whole city pours out, all four varṇas mingled without rivalry (1.117.10–12): Bhīṣma, Somadatta, Bāhlika, Dhṛtarāṣṭra, Vidura, Satyavatī, Kausalyā, Gāndhārī, and the hundred led by Duryodhana (1.117.13–15). Bhīṣma offers the kingdom to the sages (1.117.18).
+- Lines (CE): the eldest sage names each boy's divine father (1.117.21–24); "Pāṇḍu died 17 days ago" (1.117.27); "Mādrī entered the fire when he was on the pyre" (1.117.28); "here are their two bodies" (1.117.30).
+- The sages vanish like a gandharva-city (1.117.32–33).
+- ⚠ Not CE: Arjuna as Nara, half of Viṣṇu (*1276); the Rājasūya prophecy (*1277).
+- Film: the CE text itself has a knot. 1.116.31 burns Mādrī at Śataśṛṅga, yet 1.117.6/30 bring "two bodies" and 1.118 cremates them again. Decision needed, e.g. remains carried home in an urn, full rites at the Gaṅgā. Mark the chosen staging [BRIDGE].
+
+**AD-14-14 · The state funeral** · `MAIN` · CE 1.118
+- Lines (CE): Dhṛtarāṣṭra to Vidura: royal rites for Pāṇḍu and especially Mādrī; Kuntī to honour her; Mādrī's body so covered "that neither wind nor sun may see it" (1.118.3); "Pāṇḍu is not to be mourned — five heroic sons" (1.118.4).
+- Procession with white umbrella and yak-tails (1.118.10); cremation on the Gaṅgā bank (1.118.16). The body, washed and dressed in white, "shone as if alive" (1.118.20).
+- Kausalyā (Ambālikā) cries "hā putra!" and falls (1.118.23). Even the animals cry (1.118.25).
+- The Pāṇḍavas and the citizens sleep on the ground; the city is joyless for 12 nights (1.118.28–30).
+- ⚠ Not CE: darbha effigies (*1289).
+
+---
+
+## Act 15 · Satyavatī's exit → Karṇa crowned king of Aṅga (CE 1.119–1.126)
+
+**AD-15-01 · Satyavatī leaves for the forest** · `MAIN` (short) · CE 1.119.1–12
+- Pāṇḍu's śrāddha (1.119.1–2).
+- Lines (CE): Vyāsa to his mother: "The happy times are past; each day will be worse; the earth's youth is gone (1.119.6–7). Go to the forest; don't watch your line destroyed" (1.119.8).
+- Lines (CE): Satyavatī to Ambikā: "By your son's bad policy the Bhāratas will perish" (1.119.9).
+- Satyavatī, Ambikā and Ambālikā go to the forest, do tapas and die (1.119.11–12).
+- ⚠ Not CE: the prophecy of mutual slaughter (App. 70).
+- Film: all three women leave the story here.
+
+**AD-15-02 · Bhīma the bully** · `MAIN` · CE 1.119.13–23
+- The Pāṇḍavas receive the rites and grow up in their father's house (1.119.13).
+- Bhīma beats the Dhārtarāṣṭras at racing, hitting targets, eating and throwing dust. He grabs their heads and knocks them together, drags them by the feet, holds ten under water till half-dead, kicks trees so they fall with the fruit (1.119.14–21).
+- "Out of childishness, not malice" (1.119.23).
+
+**AD-15-03 · Pramāṇakoṭi: tied and thrown into the river** · `MAIN` · CE 1.119.24–35
+- Knowing Bhīma's famous strength, Duryodhana shows his malice (1.119.24). His plan: kill Bhīma by trickery, then imprison Arjuna and Yudhiṣṭhira and rule (1.119.26–27).
+- Water-sport pavilions of cloth at Pramāṇakoṭi (1.119.29–30). After the play they feast. Bhīma, exhausted, lies on the bank overcome with drowsiness, like one dead (1.119.32–33).
+- Duryodhana ties him with creeper-ropes and throws him into the deep water (1.119.34). He wakes, breaks the bonds and comes out (1.119.35).
+- ⚠ Not CE: poisoned food at the picnic (App. 71); the descent to Nāgaloka, Āryaka, Vāsuki, the eight jars of nectar, "strength of a thousand / ten thousand elephants", the 8-day sleep, Kuntī and Vidura's worried talk, Yudhiṣṭhira's "keep silent" (App. 72–73, *1312–*1313); spikes planted in the water (App. 73).
+- Film: no nāga kingdom. His strength is his own, shown at birth (AD-14-07).
+
+**AD-15-04 · The snakes** · `MAIN` · CE 1.119.36–38
+- While Bhīma sleeps, Duryodhana has furious venomous snakes bite him on every vital spot; the fangs cannot pierce his skin.
+- He wakes, kills them, and kills Duryodhana's favourite charioteer with a backhand blow.
+
+**AD-15-05 · The poison; Yuyutsu; Vidura's silence** · `MAIN` · CE 1.119.39–43
+- Fresh kālakūṭa poison in his food. Yuyutsu, the vaiśyā's son, warns the Pārthas; Bhīma eats it and digests it without effect (1.119.39–41).
+- Duryodhana, Karṇa and Śakuni try many ways (1.119.42). The Pāṇḍavas know, but on Vidura's advice they say nothing (1.119.43).
+- ⚠ Not CE: Kṛpa appointed teacher here (*1321).
+- Film: Yuyutsu's first act of conscience; he crosses sides in the war (later parva, not yet verified here).
+
+**AD-15-06 · Kṛpa and Kṛpī: born in the reeds** · `EXT` (Kṛpa's role as teacher is MAIN) · CE 1.120
+- Śaradvat Gautama was born with arrows and won weapons by tapas. Indra sends the apsaras Jālapadī; in a single garment she makes his bow fall; he holds firm but his seed falls unnoticed on a clump of reeds → twins (1.120.2–13).
+- A soldier of Śaṃtanu finds them with bow, arrows and black deerskins; Śaṃtanu raises them out of pity (kṛpā): Kṛpa and Kṛpī (1.120.14–18).
+- Śaradvat tells their lineage and teaches Kṛpa the four-fold science of the bow (1.120.19–20). Kṛpa teaches the Dhārtarāṣṭras, Pāṇḍavas, Vṛṣṇis and kings from many lands (1.120.21).
+
+**AD-15-07 · Droṇa, Drupada, Aśvatthāman** · `MAIN` (short) · CE 1.121.1–15
+- Bhīṣma looks for a greater teacher (1.121.1–2).
+- Bharadvāja sees Ghṛtācī after her bath; the wind pulls her garment; his seed falls; he puts it in a droṇa (vessel): Droṇa (1.121.3–5). The Āgneya weapon: Bharadvāja → Agniveśya → Droṇa (1.121.6–7).
+- King Pṛṣata's son Drupada plays and studies daily with Droṇa in the hermitage (1.121.8–9); he becomes king of the northern Pañcālas (1.121.10).
+- Droṇa marries Kṛpī (1.121.11). Aśvatthāman neighs like Uccaiḥśravas at birth; a voice from the sky names him (1.121.13–14).
+
+**AD-15-08 · Rāma Jāmadagnya gives his weapons** · `MAIN` · CE 1.121.16–23
+- Rāma is giving everything away. Droṇa reaches him as he leaves for the forest.
+- Lines (CE): Droṇa: "Know me as Droṇa, come for wealth" (1.121.16–17). Rāma: "Gold to the brāhmaṇas, the earth to Kaśyapa; only my body and my weapons are left — choose" (1.121.18–20). Droṇa: "All the weapons, with their recall and their secrets" (1.121.21). Given (1.121.22).
+- ⚠ Not CE: the Mahendra journey details (*1341).
+
+**AD-15-09 · Drupada's insult** · `MAIN` · CE 1.122.1–11
+- Lines (CE): Droṇa: "Know me as your friend" (1.122.1).
+- Lines (CE): Drupada: "Friendships wear out with time; ours was a bond of convenience; a poor man is no friend of the rich, nor a non-king of a king" (1.122.2–9).
+- Droṇa thinks a moment, decides, and goes to Hāstinapura (1.122.10–11).
+- ⚠ Not CE: Aśvatthāman crying for milk, drinking flour-water and dancing, the mockery, the search for a cow (App. 75); Drupada's "one night's food" offer (*1375).
+
+**AD-15-10 · The ball in the well** · `MAIN` · CE 1.122.12–22
+- The princes' ball (vīṭā) falls into a well; they cannot get it (1.122.12–13).
+- Lines (CE): Droṇa laughs: "Shame on your kṣatriya strength" (1.122.15). He consecrates a fistful of reeds and pulls the ball up, reed on reed (1.122.16–17).
+- Lines (CE): "Tell Bhīṣma my form and qualities" (1.122.20). Bhīṣma recognises him (1.122.22).
+- ⚠ Not CE: the ring dropped in the well, the dinner bargain, Yudhiṣṭhira's "alms for life with Kṛpa's leave", the ring pulled up with an arrow (*1365, *1368); Droṇa living secretly in Kṛpa's house (*1357).
+
+**AD-15-11 · Droṇa tells Bhīṣma the broken oath** · `MAIN` · CE 1.122.23–40
+- Bhīṣma questions him (1.122.23).
+- Lines (CE): Droṇa: he studied with Agniveśya as a matted-haired student; Yajñasena (Drupada) studied with him and swore: "When my father crowns me, the kingdom is yours to enjoy — I swear by truth" (1.122.26–30). When Drupada was crowned, Droṇa went to him; Drupada laughed and repeated the insult (1.122.31–37).
+- Bhīṣma gives him the grandsons as pupils, with wealth (1.122.39–40).
+- ⚠ Not CE: Bhīṣma's "the Kurus' wealth and kingdom are yours" (*1377).
+- Film: Droṇa's motive is the broken oath, not the milk.
+
+**AD-15-12 · "Who will give me what is in my heart?"** · `MAIN` · CE 1.122.41–45
+- Lines (CE): Droṇa, in private: "I have a purpose in my heart; when you are trained, give it to me." The Kauravas are silent; Arjuna promises (1.122.41–43).
+- Droṇa smells his head, embraces him and weeps for joy (1.122.44). He teaches the Pāṇḍavas divine and human weapons (1.122.45).
+
+**AD-15-13 · Karṇa at Droṇa's school** · `MAIN` (short) · CE 1.122.46–47
+- Vṛṣṇis, Andhakas and kings come (1.122.46). Karṇa the sūta's son joins Droṇa, rivals Arjuna, leans on Duryodhana and scorns the Pāṇḍavas (1.122.47).
+- ⚠ Not CE: the narrow-mouth pot vs Aśvatthāman's wide pot; Arjuna's Vāruṇa trick (App. 76).
+- Film: Karṇa is in the school in the CE. His rivalry starts here, before the tournament.
+
+**AD-15-14 · Eating in the dark** · `MAIN` · CE 1.123.1–9
+- Droṇa secretly tells the cook never to serve Arjuna food in the dark (1.123.2). The wind blows out the lamp; his hand still finds his mouth; he practises at night (1.123.3–4).
+- Lines (CE): Droṇa hears the bowstring, embraces him: "I will make sure no archer equals you — truly I say it" (1.123.5–6).
+- Kings and princes come in thousands (1.123.9).
+- ⚠ Not CE: the blindfold clay-doll test; an early Brahmaśiras (App. 77).
+
+**AD-15-15 · Ekalavya** · `MAIN` · CE 1.123.10–39
+- Ekalavya, son of the Niṣāda king Hiraṇyadhanus (1.123.10). Droṇa does not accept him, "thinking he is a Niṣāda", out of regard for the princes (1.123.11).
+- He bows his head to Droṇa's feet, makes a clay Droṇa in the forest and trains before it (1.123.12–14).
+- A servant's dog barks at the dark, dirt-smeared archer in black deerskin; he puts seven arrows into its mouth at once (1.123.15–19). The princes are amazed and ashamed (1.123.21).
+- Lines (CE): Ekalavya: "Know me as Droṇa's pupil" (1.123.24).
+- Lines (CE): Arjuna, in private: "You embraced me and said no pupil would surpass me — yet here is one" (1.123.26–28).
+- Droṇa takes Arjuna to him (1.123.29). Lines (CE): "If you are my pupil, pay the fee." — "Command me." — "Your right thumb" (1.123.33–35).
+- He cuts it off cheerfully, without a thought (1.123.36–37); afterwards he shoots with his fingers, slower (1.123.38).
+- "Arjuna was glad, his fever gone; Droṇa's word stayed true" (1.123.39).
+- Film: the CE does not soften Arjuna. Keep his complaint.
+
+**AD-15-16 · Who is best at what** · `MENTION` · CE 1.123.40–44
+- Duryodhana and Bhīma at the mace; Aśvatthāman at the secret arts; the twins at the sword; Yudhiṣṭhira at the chariot; Arjuna first in all (1.123.40–43).
+- The Dhārtarāṣṭras cannot bear Bhīma and Arjuna (1.123.44).
+
+**AD-15-17 · The bird on the tree** · `MAIN` · CE 1.123.45–67
+- Droṇa sets an artificial bhāsa (a bird of prey) on a treetop (1.123.46).
+- Lines (CE): Yudhiṣṭhira sees "the tree, you, my brothers, the bird" → "Stand aside" (1.123.52–55). The same for Duryodhana, Bhīma and the visiting kings (1.123.56–57).
+- Lines (CE): Arjuna: "I see the bird, not the tree or you… I see its head, not its body" (1.123.62–64).
+- He shears off the head (1.123.66). Droṇa feels Drupada is already beaten (1.123.67).
+- Film: the CE says "head", not the popular "eye".
+
+**AD-15-18 · The crocodile; the Brahmaśiras** · `MAIN` · CE 1.123.68–78
+- At the Gaṅgā a crocodile seizes Droṇa's shin. He could free himself, but calls on the pupils; Arjuna strikes it with five arrows while the others stand confused (1.123.68–73).
+- Droṇa gives the Brahmaśiras, with its recall: never on humans; only against a non-human foe (1.123.74–77).
+- Lines (CE): "No archer will equal you" (1.123.78).
+
+**AD-15-19 · The arena** · `MAIN` · CE 1.124.1–29
+- Droṇa asks leave before Kṛpa, Somadatta, Bāhlika, Bhīṣma, Vyāsa and Vidura (1.124.1–2).
+- Lines (CE): Dhṛtarāṣṭra: "Today I envy men who have eyes" (1.124.6).
+- Level, treeless ground sloping north; galleries for the king and the women; citizens' platforms (1.124.8–11). Gāndhārī and Kuntī climb up (1.124.14). All four varṇas come (1.124.15).
+- Droṇa all in white, with his son (1.124.17–18). The princes enter by age, Yudhiṣṭhira first (1.124.22); spectators duck the arrows (1.124.23); arrows marked with their names, shot from horseback (1.124.24); sword display (1.124.28–29).
+
+**AD-15-20 · Duryodhana and Bhīma: the maces** · `MAIN` · CE 1.124.30–1.125.5
+- Duryodhana and Bhīma circle with maces like rutting elephants (1.124.30–32). Vidura describes it to Dhṛtarāṣṭra, Kuntī to Gāndhārī (1.124.33).
+- The crowd splits: "Hā, the Kuru king!" / "Hā, Bhīma!" (1.125.1–2). Droṇa sends Aśvatthāman to part them (1.125.4–5).
+
+**AD-15-21 · "Dearer to me than my son"** · `MAIN` · CE 1.125.6–26
+- Droṇa stops the music. Lines (CE): "See Pārtha, dearer to me than my son" (1.125.6–7).
+- Arjuna in golden armour (1.125.9); the crowd shouts his titles (1.125.11–12). Kuntī's tears, mixed with her breast-milk, wet her chest (1.125.13).
+- Lines (CE): Dhṛtarāṣṭra: "I am blessed — protected by the three Pāṇḍava fires from Pṛthā's fire-stick" (1.125.17).
+- Weapons: fire, water, wind, cloud, earth, mountain, vanishing (1.125.19–20); tall then short, on the chariot pole and on the ground (1.125.21); five arrows as one into a spinning iron boar's mouth; 21 arrows into a cow's horn swinging on a rope (1.125.23–24).
+
+**AD-15-22 · The arm-slap at the gate: Karṇa** · `MAIN` · CE 1.125.27–1.126.12
+- A thunderous arm-slap at the gate (1.125.27). Droṇa ringed by the five; Duryodhana rises, ringed by his hundred brothers and Aśvatthāman (1.125.30–32).
+- Karṇa enters with innate armour and earrings, bow and sword, "like a walking mountain" (1.126.1–2). The narrator: Pṛthā's maiden-born son, a portion of the sun (1.126.3). He bows to Droṇa and Kṛpa "without much respect" (1.126.6).
+- Lines (CE): "Pārtha, whatever you did, I will do better" (1.126.9). Duryodhana is delighted; Arjuna ashamed and angry (1.126.11). With Droṇa's leave Karṇa repeats every feat (1.126.12).
+- ⚠ Not CE: "friend of Kaṃsa's slayer" (*1416).
+
+**AD-15-23 · "Speak with arrows"; sun and clouds; Kuntī faints** · `MAIN` · CE 1.126.13–29
+- Duryodhana and his brothers embrace Karṇa (1.126.13). Lines (CE): Duryodhana: "Enjoy me and the Kuru kingdom as you like." Karṇa: "I choose your friendship — and a duel with Pārtha" (1.126.14–15).
+- Lines (CE): Arjuna: "You will go to the worlds of uninvited intruders and talkers" (1.126.18).
+- Lines (CE): Karṇa: "The arena is open to all; kings are first in valour; dharma follows strength; why insults? Speak with arrows — I'll take your head before the guru" (1.126.19–20).
+- Indra's clouds shade Arjuna; the Sun scatters the clouds over Karṇa (1.126.23–25). Duryodhana's side with Karṇa; Droṇa, Kṛpa and Bhīṣma with Arjuna (1.126.26). The women split (1.126.27).
+- Kuntī recognises him and faints; Vidura revives her with sandal-water; she sees both sons armed and can do nothing (1.126.27–29).
+
+**AD-15-24 · Kṛpa's question; king of Aṅga** · `MAIN` · CE 1.126.30–39
+- Lines (CE): Kṛpa: "This is Kuntī's youngest, a Kaurava. Tell us your mother, father and line" (1.126.30–32).
+- Karṇa's face droops "like a lotus beaten by rain" (1.126.33).
+- Lines (CE): Duryodhana: "There are three sources of kingship — birth, valour, leading an army. If Phalguna won't fight a non-king, I crown him king of Aṅga" (1.126.34–35).
+- Crowned on the spot with parched grain, flowers and golden pots (1.126.36).
+- Lines (CE): Karṇa: "What can I give in return?" — Duryodhana: "Lasting friendship." — "So be it." They embrace (1.126.38–39).
+- Film: Part 1A interval candidate.
+
+---
+
+## Act 16 · Karṇa's aftermath → the lac house → Hiḍimba → Baka (CE 1.127–1.152)
+
+**AD-16-01 · Adhiratha enters; "a dog and the sacrificial cake"** · `MAIN` · CE 1.127.1–9
+- Adhiratha enters, sweating and trembling, leaning on a staff. Karṇa drops his bow and bows his head, still wet from the coronation (1.127.1–4).
+- Lines (CE): Bhīma: "Sūta's son, take up the whip as befits your family; you no more deserve Aṅga than a dog deserves the sacrificial cake" (1.127.6–7).
+- Karṇa's lips tremble; he sighs and looks up at the Sun (1.127.8).
+- Film: Karṇa looking at the Sun is a CE beat, with no words.
+
+**AD-16-02 · "The origins of heroes and rivers"; Kuntī's secret joy** · `MAIN` · CE 1.127.10–24
+- Lines (CE): Duryodhana: "Vṛkodara, it is not right for you to speak so (1.127.10). The origins of heroes and of rivers are hard to know." Fire born from water, the thunderbolt from Dadhīca's bone, Guha's disputed birth, Viśvāmitra, Droṇa from a pot, Kṛpa from reeds. "Can a doe bear a tiger?" Anyone who objects may string a bow with his feet (1.127.11–17).
+- The sun sets; Duryodhana leads Karṇa out by the hand by lamplight (1.127.18–19).
+- Kuntī, knowing her son, rejoices secretly at his lordship of Aṅga (1.127.22).
+- Yudhiṣṭhira comes to believe that no archer on earth equals Karṇa (1.127.24).
+- Film: the last beat is Yudhiṣṭhira's silent fear. It pays off in the forest: "I cannot sleep thinking of the sūta's son" (3.37.18), and Indra's promise to remove that fear (3.89.19–20).
+
+**AD-16-03 · Drupada captured; Droṇa's revenge** · `MAIN` · CE 1.128
+- Droṇa's fee: "Seize Drupada in battle and bring him" (1.128.1–2). They crush the Pāñcālas and his city and bring Drupada with his ministers (1.128.3–5).
+- Lines (CE): Droṇa, remembering the enmity (1.128.6): "I crushed your kingdom; your life is in your enemy's hands. Do you still want the old friendship?" He laughs: "Fear not — we brāhmaṇas forgive. A non-king cannot be a king's friend, so I took your kingdom. You rule south of the Bhāgīrathī, I the north" (1.128.7–12).
+- Lines (CE): Drupada: "I want your lasting friendship" (1.128.13). He rules the southern Pāñcālas from Mākandī and Kāmpilya, down to the Carmaṇvatī (1.128.15).
+- "Drupada never ceased to remember the enmity; seeing he could not win by kṣatriya strength, he sought the birth of a son" (1.128.16–17). Droṇa takes Ahicchatra, "won in battle by Pārtha" (1.128.17–18).
+- ⚠ Not CE: the long battle set-piece (Kauravas routed first, Arjuna waiting outside, Bhīma killing elephants, Arjuna leaping onto Drupada's chariot, Satyajit) (App. 78); Yāja/Upayāja here (App. 79); Yudhiṣṭhira made crown prince, Bhīma trained by Balarāma, "fight me when I fight you", the conquests, Dhṛtarāṣṭra sleepless (App. 80); Kaṇika's statecraft lecture and the jackal fable (App. 81).
+- Film: the CE gives the capture one line. A short battle can be staged as [BRIDGE] action, but no named feats from App. 78.
+
+**AD-16-04 · The citizens want Yudhiṣṭhira** · `MAIN` · CE 1.129
+- Karṇa and Śakuni try "many means" to kill the Pāṇḍavas; the Pāṇḍavas foil each one and, following Vidura, never speak of it (1.129.1–3).
+- In squares and halls the citizens say Yudhiṣṭhira should be king, since Dhṛtarāṣṭra is blind and Bhīṣma is bound by his vow (1.129.4–8).
+- Lines (CE): Duryodhana to his father, alone: "They pass over you and Bhīṣma; kingship will run down Pāṇḍu's line, and we will live on others' food" (1.129.9–18).
+- ⚠ Not CE: App. 83.
+
+**AD-16-05 · "It turns in my heart too"** · `MAIN` · CE 1.130
+- Lines (CE): Dhṛtarāṣṭra: "Pāṇḍu was dutiful and gave me the kingdom daily; his son is virtuous and loved. Pāṇḍu's ministers and army would kill us" (1.130.2–7).
+- Lines (CE): Duryodhana: "I have won over the people with money and honours; the treasury and ministers are ours. Send them to Vāraṇāvata by a gentle means; when I am king, Kuntī may return" (1.130.8–11).
+- Lines (CE): Dhṛtarāṣṭra: "This same thing turns in my own heart, but I don't reveal it because it is sinful" (1.130.12). Bhīṣma, Droṇa, Vidura and Kṛpa will not allow it (1.130.13–15).
+- Lines (CE): Duryodhana reads the court: Bhīṣma is neutral; Aśvatthāman is with me, so Droṇa follows, and Kṛpa follows them; Vidura lives on our money though secretly theirs (1.130.16–18). "Pull out this sleepless thorn" (1.130.20).
+- ⚠ Not CE: App. 82; Kaṇika again (*1444).
+- Film: the key line for Dhṛtarāṣṭra's character.
+
+**AD-16-06 · The invitation to Vāraṇāvata** · `MAIN` (short) · CE 1.131
+- Dhṛtarāṣṭra's counsellors praise Vāraṇāvata and its Paśupati festival (1.131.2–4). Dhṛtarāṣṭra invites the Pāṇḍavas to go (1.131.6–9).
+- Yudhiṣṭhira understands, and agrees "seeing his own helplessness" (1.131.11). He takes leave of Bhīṣma, Vidura, Droṇa, Bāhlika, Somadatta, Kṛpa, Aśvatthāman, Bhūriśravas, the brāhmaṇas and Gāndhārī (1.131.12–17).
+
+**AD-16-07 · Purocana's orders** · `MAIN` · CE 1.132
+- Lines (CE): Duryodhana takes his minister Purocana by the right hand: "This world is yours as much as mine" (1.132.3–6). "Go today, in a mule-cart" (1.132.7).
+- Lines (CE): the brief: a four-hall house beside the armoury; hemp, resin and all fuel; walls plastered with clay mixed with ghee, oil, fat and plenty of lac; fine seats and beds "so Dhṛtarāṣṭra has nothing to complain of"; set fire at the door while they sleep in trust; people will call it an accident (1.132.8–17).
+- Purocana goes (1.132.18).
+
+**AD-16-08 · Vidura's riddle** · `MAIN` · CE 1.133
+- Brāhmaṇas on the road blame Dhṛtarāṣṭra ("he does not see with an even eye") and want to follow (1.133.6–12). Lines (CE): Yudhiṣṭhira: "The king is our father and guru; go home and help us when the time comes" (1.133.14–16).
+- Lines (CE): Vidura to Yudhiṣṭhira alone, "in the mleccha manner", so that only he understands (1.133.17–23): a sharp weapon not of iron; the dweller in a burrow is not burned by the eater of straw and wood, nor by the drier of dew; the porcupine's burrow with many exits; the blind man sees no path; one finds the directions by the stars; "he who controls his five is not overcome by enemies".
+- Lines (CE): Yudhiṣṭhira: "I have understood" (1.133.24).
+- Lines (CE): Kuntī asks what was said; Yudhiṣṭhira: the house will be fire; the paths of escape will be known to you (1.133.26–29).
+- They leave on the 8th day of Phālguna, under Rohiṇī (1.133.30).
+- Film: a ready-made two-hander. The riddle must be spoken exactly; the audience decodes it with Kuntī.
+
+**AD-16-09 · The house named Śiva** · `MAIN` · CE 1.134
+- Joyful welcome. Yudhiṣṭhira visits brāhmaṇas, officials, sūtas, vaiśyas and even śūdras in their homes (1.134.6–7).
+- After ten nights Purocana shows them the house, "named Śiva, but in fact inauspicious" (1.134.11). Yudhiṣṭhira smells fat mixed with ghee and lac (1.134.13).
+- Bhīma: let us go back to where we stayed first.
+- Lines (CE): Yudhiṣṭhira (1.134.19–28): if Purocana sees we know, he will burn us at once; would Bhīṣma be angry if we burned? perhaps; if we flee, Duryodhana's spies will kill us — "he has position, we have none; he has allies, we have none; he has a treasury, we have none". So: pretend, hunt by day to learn the paths, and dig.
+- ⚠ Not CE: Bhīma's longer speech (App. 84).
+
+**AD-16-10 · Vidura's digger** · `MAIN` · CE 1.135
+- A digger sent by Vidura proves himself with the riddle words (1.135.6). Lines (CE): Purocana will set fire to the door on the 14th night of the dark fortnight (1.135.4).
+- Yudhiṣṭhira: this house abuts the armoury and has no exit (1.135.9–13). The digger works under cover of clearing the moat. The tunnel opens mid-house, level with the floor, covered with planks (1.135.16–18).
+- They sleep armed and hunt by day, trusting no one, "seeming content while discontented" (1.135.19–20).
+- ⚠ Not CE: the digger "sent by Indra" (*1472).
+
+**AD-16-11 · The fire** · `MAIN` · CE 1.136.1–16
+- A full year passes (1.136.1); Purocana is pleased.
+- Lines (CE): Yudhiṣṭhira: "Burn the armoury, burn Purocana, and leave six living beings here; let us flee unseen" (1.136.4).
+- Kuntī gives a night feast to brāhmaṇas; women come, eat, drink and leave (1.136.5–6).
+- A Niṣāda woman with her five sons, "driven by fate", comes for food; they drink, lose their senses and sleep in the house "more dead than alive" (1.136.7–8).
+- On a windy night Bhīma sets fire where Purocana sleeps, then the door, then all round (1.136.9–10). They enter the tunnel.
+- Lines (CE): the townspeople wake: "Purocana built it on Duryodhana's orders and burned it… fie on Dhṛtarāṣṭra's partial heart… the wretch burned himself too, as fate would have it" (1.136.11–14).
+- They are too sleepy and frightened to move fast (1.136.16).
+- ⚠ Not CE: the Niṣādī as Purocana's friend or spy (*1474–*1476).
+- Film: the CE makes the decoy deliberate and does not comment. The film must decide how to play Yudhiṣṭhira's line; it may not soften the fact.
+
+**AD-16-12 · Bhīma carries them all** · `MAIN` · CE 1.136.17–19
+- Bhīma takes Kuntī on his shoulder, the twins on his hips, and Yudhiṣṭhira and Arjuna by the hands, and goes, breaking trees with his chest.
+- ⚠ Not CE: Vidura's man with a machine-boat with flags on the Gaṅgā, his password, the crossing (App. 85). There is no boatman in the CE.
+
+**AD-16-13 · The ashes; "Pāṇḍu died today"** · `MAIN` · CE 1.137.1–16
+- At dawn the citizens find the lac house and Purocana burned. They blame Duryodhana, "with Dhṛtarāṣṭra's knowledge", and say Bhīṣma, Droṇa, Vidura and Kṛpa have not followed dharma (1.137.3–6).
+- They find the Niṣādī and her five sons burned. The digger, clearing the ashes, covers the tunnel mouth (1.137.7–8).
+- Lines (CE): Dhṛtarāṣṭra weeps: "Today my brother Pāṇḍu has died" (1.137.11). Funeral rites, water offerings, wailing (1.137.12–15).
+- "Vidura grieved only a little, for he knew more" (1.137.16).
+- ⚠ Not CE: "Dhṛtarāṣṭra inwardly glad" (*1488); Bhīṣma's lament and Vidura telling him the escape (App. 86).
+
+**AD-16-14 · South by the stars** · `MAIN` · CE 1.137.17–1.138.8
+- The Pāṇḍavas go south fast, finding the way at night by the stars, into deep forest. Tired, thirsty and blind with sleep: "Carry us again, Bhīma" (1.137.17–23).
+- Bhīma's march shakes the forest. They cross distant rivers by swimming and travel hidden for fear of the Dhārtarāṣṭras (1.138.4). He carries his mother on his back over rough banks (1.138.5).
+- At dusk, in a fierce forest, they can go no further (1.138.6–8).
+- ⚠ Not CE: Kuntī's "I am mother of five, yet I burn with thirst" (*1503).
+
+**AD-16-15 · The banyan: Bhīma's night watch** · `MAIN` · CE 1.138.9–31
+- A vast banyan. Bhīma follows the cries of sārasa birds to a lake and brings water soaked in his upper cloth (1.138.9–13).
+- Lines (CE): his lament over the sleepers (1.138.15–29): Kuntī, sister of Vasudeva, daughter-in-law of Vicitravīrya, on the bare ground; Yudhiṣṭhira, fit for the three worlds; Arjuna, dark as a cloud; the twins like the Aśvins. "He who has no jealous kin lives happy, like the lone tree of a village, worshipped by all." "We were exiled, not burned, by Dhṛtarāṣṭra and his sons."
+- Lines (CE): "A city is not far from this forest. They must sleep; I will keep watch myself" (1.138.30). Bhīma stays awake on guard (1.138.31).
+- ⚠ Not CE: "you live only because Yudhiṣṭhira hasn't ordered me" (*1515).
+
+**AD-16-16 · Hiḍimbā sees Bhīma** · `MAIN` · CE 1.139
+- The man-eater Hiḍimba, on a śāla tree, smells humans and sends his sister (1.139.1–10).
+- Hiḍimbā sees Bhīma awake and falls in love: "a woman's love for her husband outweighs her love for a brother" (1.139.15). She takes a lovely human form and warns him; she calls Kuntī "tall and dark" and offers to fly him alone to the mountains (1.139.20–26).
+- Lines (CE): Bhīma: "Who would leave his sleeping mother and brothers as a rākṣasa's food to satisfy lust?" (1.139.27). He will not wake them out of fear (1.139.29–32).
+
+**AD-16-17 · Hiḍimba comes; the fight away from the sleepers** · `MAIN` · CE 1.140–1.141
+- Hiḍimba sees his sister in human form, calls her "unchaste" and rushes to kill her (1.140.1–14).
+- Lines (CE): Bhīma: you may not kill a woman, and she is sinned against, not sinning (1.141.1–6).
+- He drags Hiḍimba eight bow-lengths away, "as a lion drags a small beast", so the sleepers are not woken (1.141.19). They smash trees.
+
+**AD-16-18 · The family wakes; Hiḍimba killed** · `MAIN` · CE 1.142
+- Kuntī asks the beautiful stranger who she is; Hiḍimbā tells all and calls Bhīma "my husband" (1.142.1–9).
+- Lines (CE): Arjuna offers help twice: "Dawn is the fierce hour; rākṣasas grow strong at the twilights — don't play with him" (1.142.18–23).
+- Bhīma whirls Hiḍimba a hundred times, kills him "like a beast" and breaks him in the middle (1.142.24–30).
+
+**AD-16-19 · Hiḍimbā's plea; day only** · `MAIN` · CE 1.143.1–26
+- Lines (CE): Bhīma: "Rākṣasas take revenge by deceit — go the way your brother went." Yudhiṣṭhira: "Never kill a woman; dharma is above life" (1.143.1–3).
+- Lines (CE): Hiḍimbā to Kuntī: she has left her kin for love; she will die if rejected; she will carry them whenever remembered; "in distress one should save life by any means; the dharma that saves life is the life-giver" (1.143.5–15).
+- Lines (CE): Yudhiṣṭhira's terms: Bhīma will be with you by day until sunset, after his bath, prayers and rites; bring him back every night (1.143.16–18).
+- They roam mountains, rivers, sea-shores, Mānasa and the Guhyaka lands (1.143.19–26).
+- ⚠ Not CE: "until you bear a son" (App. 88 / *1561); a prophecy, Śālihotra's lake and tree (App. 87).
+
+**AD-16-20 · Ghaṭotkaca** · `MAIN` · CE 1.143.27–38
+- Born at once: "rākṣasīs conceive and give birth the same day" (1.143.27–32). Terrible eyes, a big mouth; a youth within the hour. Bald, his head like a pot: "Ghaṭa-utkaca" (1.143.33–34). He is devoted to the Pāṇḍavas and dear to them (1.143.35).
+- The agreed time ends and Hiḍimbā goes; Ghaṭotkaca promises to come when remembered and goes north (1.143.36–37).
+- "Indra created him as the counter to Karṇa's śakti" (1.143.38).
+- ⚠ Not CE: "seven months" (*1566); Kamalapālikā / Ahilāvatī (*1585).
+- Film: the narrator's foreshadowing of the war; it can be a single caption or held back.
+
+**AD-16-21 · Vyāsa; Ekacakrā** · `MAIN` (short) · CE 1.144
+- Matted hair, bark and skins. They pass Matsya, Trigarta, Pañcāla and Kīcaka lands, reciting the Veda (1.144.1–4).
+- Lines (CE): Vyāsa: "I knew of this. People favour the unfortunate and the young, so my affection for you is greater now" (1.144.6–10).
+- He settles them in a brāhmaṇa's house at Ekacakrā, comforts Kuntī as "mother of living sons" and foretells the Rājasūya and the Aśvamedha (1.144.13–18).
+
+**AD-16-22 · Alms; the wailing in the house** · `MAIN` · CE 1.145
+- They live by begging. Kuntī divides the alms: half to Bhīma, half to the rest (1.145.6).
+- One day, with Bhīma at home, Kuntī hears wailing. Lines (CE): Kuntī: "A man is one whose service is never lost on him — let us repay" (1.145.13–14).
+- Lines (CE): the brāhmaṇa's lament (1.145.20–40): life is hollow as a reed; he could not move his wife from her ancestral home; he cannot give up wife, son or daughter, and if he dies they die.
+- ⚠ Not CE: the potter's pot (*1593).
+
+**AD-16-23 · Wife, daughter, the boy with the grass blade** · `MAIN` · CE 1.146–1.147
+- Lines (CE): the wife offers herself: a widow is prey "like meat thrown on the ground"; "the wise say women are not to be killed, and rākṣasas know dharma" (1.146.29–30); "for a man many wives are no adharma; for a woman a second husband is" (1.146.34).
+- Lines (CE): the daughter offers herself: "use me as a raft" (1.147.3–18).
+- Lines (CE): the small son, with a blade of grass: "With this I'll kill the man-eater!" They smile through their tears (1.147.20–22).
+- Kuntī steps in (1.147.24).
+
+**AD-16-24 · Who Baka is** · `MENTION` · CE 1.148
+- Baka is lord of the land and in return protects it from enemies (1.148.3–5). His wage: a cart of rice, two buffaloes and the man who brings them, each household in turn after many years. Evaders are eaten with their families (1.148.6–8).
+- The king in Vetrakīyagṛha is weak and does nothing (1.148.9). Brāhmaṇas are "like birds" and can live anywhere.
+- ⚠ Not CE: more on the compact (App. 91); "the 13th year" (*1627).
+
+**AD-16-25 · Kuntī offers a son; Yudhiṣṭhira's anger** · `MAIN` · CE 1.149–1.150
+- Lines (CE): Kuntī: "I have five sons; one will go" (1.149.3). The brāhmaṇa refuses to trade a brāhmaṇa-guest's life for his own (1.149.4–12).
+- Lines (CE): Kuntī: "No son is less dear to me, even if I had a hundred. But this son is strong and mantra-siddha; I have seen him kill many rākṣasas. Tell no one, or people will pester my sons for the power" (1.149.13–18).
+- Lines (CE): Yudhiṣṭhira reads it in Bhīma's face and rebukes his mother (1.150.5–11): "This is near suicide… Bhīma, on whose arms we sleep, whom Duryodhana and Śakuni lose sleep over, who saved us from the lac house… has misfortune clouded your mind?"
+- Lines (CE): Kuntī: we must repay; Bhīma carried us all from Vāraṇāvata and has the strength of ten thousand elephants (1.150.15); "as a newborn he fell from my lap onto a rock and shattered it" (1.150.17); the kṣatriya's duty to protect every varṇa (1.150.20–24); "Vyāsa taught me this" (1.150.25).
+- Lines (CE): Yudhiṣṭhira: "Well done — but make the brāhmaṇa keep it secret" (1.150.27).
+
+**AD-16-26 · Bhīma eats Baka's food** · `MAIN` · CE 1.151
+- Bhīma goes to the forest and eats Baka's food, calling him by name (1.151.2).
+- Baka strikes his back with both arms; Bhīma does not look up and keeps eating (1.151.10–11). Then he washes.
+- He catches the hurled tree in his left hand, laughing (1.151.14); a tree-fight strips the area (1.151.16–17).
+- Knee on his back, right hand on his neck, left on his waist-cloth, he bends him double; Baka vomits blood (1.151.22–24).
+- ⚠ Not CE: a feast first, the cart drawn by bullocks with music, townsfolk following (App. 92); wrestling details (App. 93); Jñānasāgara, the matsya-yantra, a Phālguna date (App. 94/95).
+- Film: action set-piece. Bhīma eating while being hit is CE.
+
+**AD-16-27 · Ekacakrā freed** · `MAIN` (short) · CE 1.152
+- Baka's kin agree never again to kill humans, "or die like Baka" (1.152.2–4). Bhīma leaves the corpse at the town gate and goes unseen (1.152.6).
+- The townspeople find it. Lines (CE): the brāhmaṇa shields them: "a mantra-siddha brāhmaṇa took the food" (1.152.14–17). A festival for brāhmaṇas follows.
+
+---
+
+## Act 17 · Draupadī's birth → Citraratha → the svayaṃvara → the five weddings (CE 1.153–1.191)
+
+**AD-17-01 · A guest tells of Pañcāla** · `MAIN` (short; the retold history is MENTION) · CE 1.153–1.154
+- At Ekacakrā a brāhmaṇa guest tells of lands, tīrthas and kings; at the end he tells of Yājñasenī's wonderful svayaṃvara in Pañcāla, of the births of Dhṛṣṭadyumna and Śikhaṇḍin, and of Kṛṣṇā not born of a womb at Drupada's great sacrifice (1.153.3–8). The Pāṇḍavas ask for the whole story (1.153.9–11).
+- He retells Droṇa's birth, the friendship and Rāma's weapons (1.154.1–12; see AD-15-07/08).
+- Lines (CE): Drupada's insult as told here: "A non-śrotriya is no friend of a śrotriya, a non-chariot-fighter none of a chariot-fighter, a non-king none of a king. What 'old friendship'?" (1.154.15).
+- The capture retold (1.154.17–24). "The humiliation never left Drupada's heart; he wasted away" (1.154.25).
+- Film: the guest's telling is a natural way to cut to Pañcāla. The CE frame is "a brāhmaṇa told them".
+
+**AD-17-02 · Drupada seeks a son; Yāja and Upayāja** · `MAIN` · CE 1.155.1–33
+- Drupada roams the āśramas, "seeing no way to beat Droṇa by kṣatriya strength" (1.155.1–4). At Kalmāṣī he finds the Kāśyapa brothers Yāja and Upayāja (1.155.5–7).
+- Upayāja refuses for a whole year, then points to his elder brother: "Yāja picks up fallen fruit without checking the ground and eats leftovers — he will do it for gain" (1.155.10–19).
+- Lines (CE): Drupada to Yāja: 80,000 cows; "Droṇa has brahma-power joined with kṣatra-power — like a second Jāmadagnya — but your brahma-power is greater" (1.155.21–28).
+- Yāja agrees and takes Upayāja as helper (1.155.29–32). Drupada gathers everything for a son who will kill Droṇa (1.155.33).
+
+**AD-17-03 · "Come or stay"** · `MAIN` · CE 1.155.34–36
+- Lines (CE): Yāja calls the queen: "A pair has come to you." The queen: "My mouth is still anointed and I am wearing scents — I am held back by the wish for a son; wait, Yāja." Yāja: "The oblation is cooked by Yāja and consecrated by Upayāja — how can it fail? Come or stay."
+- Film: the CE word is avaliptam, "anointed", not "unwashed".
+
+**AD-17-04 · Dhṛṣṭadyumna rises from the fire** · `MAIN` · CE 1.155.37–40
+- The son rises from the fire, crowned and armoured, with sword, bow and arrows, roaring, and mounts a chariot.
+- Lines (CE): a bodiless voice: "This prince is born for Droṇa's death; he will remove the Pāñcālas' fear and the king's grief."
+
+**AD-17-05 · Kṛṣṇā rises from the altar** · `MAIN` · CE 1.155.41–50
+- From the altar rises the maiden Pāñcālī: dark, lotus-eyed, blue curling hair, copper nails, fragrant like a blue lotus for a krośa (1.155.41–43).
+- Lines (CE): the voice: "Best of all women, Kṛṣṇā will lead the kṣatra to destruction; in time she will do the gods' work; because of her a great fear will arise for the kṣatriyas" (1.155.44–45).
+- The Pāñcālas roar; "the earth could not bear them" (1.155.46).
+- Lines (CE): the queen to Yāja: "Let them know no mother but me." — "So be it" (1.155.47).
+- Names: Dhṛṣṭadyumna (from boldness and his innate armour), Kṛṣṇā (from her darkness) (1.155.48–50).
+- Film: trailer beat. Birth from the altar is CE; the "twin born from fire" image is safe.
+
+**AD-17-06 · Droṇa trains his own killer** · `MAIN` · CE 1.155.51–52
+- Droṇa takes Dhṛṣṭadyumna into his house and teaches him all weapons, "thinking fate cannot be avoided, and to protect his own fame".
+
+**AD-17-07 · "Let us go to Pañcāla"; Vyāsa's word** · `MAIN` · CE 1.156–1.157
+- The Pāṇḍavas feel "as if pierced by a stake" (1.156.1).
+- Lines (CE): Kuntī: "We have seen everything here, and alms are getting scarce; let's go to Pañcāla" (1.156.3–9). Yudhiṣṭhira defers to his brothers (1.156.10–11).
+- Lines (CE): Vyāsa: a ṛṣi's daughter asked Śaṅkara five times for "a husband with every virtue" — "you will have five Bhārata husbands in another body." "Kṛṣṇā, Pṛṣata's daughter, is designated as your wife — go" (1.157.6–14).
+- ⚠ Not CE: App. 96.
+
+**AD-17-08 · The torch on the Gaṅgā: Arjuna vs the Gandharva** · `MAIN` · CE 1.158.1–37
+- They walk north day and night; Arjuna goes ahead with a torch (1.158.2). At Somāśrayāyaṇa on the Gaṅgā, the Gandharva Aṅgāraparṇa is bathing with his wives.
+- Lines (CE): Aṅgāraparṇa: twilight belongs to yakṣas, gandharvas and rākṣasas — stay away. Arjuna: the Gaṅgā has no closing time (1.158.1–20).
+- Arjuna parries his arrows with the torch and a shield (1.158.23). He names his Āgneya weapon's line: Bṛhaspati → Bharadvāja → Agniveśya → Droṇa → him (1.158.26–27). He burns the chariot and drags the Gandharva by his garlanded hair (1.158.28–30).
+- Lines (CE): the wife Kumbhīnasī appeals to Yudhiṣṭhira. Yudhiṣṭhira: "Who would kill a beaten foe, stripped of fame, protected by a woman?" Arjuna spares him (1.158.31–34).
+- "Citraratha" becomes "Dagdharatha", "burnt chariot" (1.158.36–37).
+- Film: a night action beat on the road; fire against water.
+
+**AD-17-09 · The exchange of gifts** · `MAIN` (short) · CE 1.158.38–55
+- The Gandharva gives Arjuna the cākṣuṣī vidyā (seeing anything at will; normally earned by six months on one foot) and 100 gandharva horses for each brother, in exchange for the Āgneya (1.158.38–55).
+
+**AD-17-10 · "Why I attacked you": get a purohita** · `MAIN` (short) · CE 1.159
+- Lines (CE): the Gandharva: "You had no wife, no āśrama, no brāhmaṇa walking in front. A brahmacārin beat me; a married kṣatriya would not have survived" (1.159.6–14). Get a purohita (1.159.15–21).
+- He calls Arjuna "Tāpatya", which leads to his tales.
+
+**AD-17-11 · Tapatī and Saṃvaraṇa** · `EXT` · CE 1.160–1.163
+- Why Arjuna is "Tāpatya". King Saṃvaraṇa faints for love of Tapatī, the Sun's daughter, on a mountain. Lines (CE): Tapatī: "I am not my own mistress — ask my father."
+- Twelve days of worship of the Sun; Vasiṣṭha flies to the Sun as matchmaker. Twelve years of pleasure in the forest bring a 12-year drought, until Vasiṣṭha brings the king home. Their son is Kuru.
+
+**AD-17-12 · Vasiṣṭha, Viśvāmitra and the cow Nandinī** · `EXT` · CE 1.164–1.165
+- Viśvāmitra offers 10,000 cows or his kingdom for Nandinī, the cow of plenty, then takes her by force.
+- Lines (CE): Vasiṣṭha: "A kṣatriya's strength is force, a brāhmaṇa's is forbearance — stay if you can."
+- Nandinī produces Pahlavas, Śakas, Yavanas, Śabaras, Puṇḍras, Kirātas, Siṃhalas, Khasas, Cīnas, Hūṇas and Keralas, who rout the army but kill no one.
+- Lines (CE): Viśvāmitra: "Fie on kṣatriya strength! Brahma-power is power" (1.165.28).
+
+**AD-17-13 · Kalmāṣapāda, the man-eating king** · `EXT` · CE 1.166–1.168, 1.173
+- He whips Śakti, Vasiṣṭha's eldest son, over the right of way and is cursed to be a man-eater; Viśvāmitra sends the rākṣasa Kiṃkara into him. A cook serves human flesh to a brāhmaṇa, who curses him again. He eats Śakti and Vasiṣṭha's other sons.
+- Vasiṣṭha tries to die: from Meru, by fire, into the sea with a stone, bound with cords into a river that frees him (Vipāśā, "cord-loosener"), into a river that flees in a hundred streams (Śatadru).
+- He hears the Veda recited from the womb of Śakti's widow Adṛśyantī and turns back from death. He frees the king with "huṃ" and consecrated water.
+- The king asks for a son; Vasiṣṭha begets one on the queen Madayantī; she splits her womb with a stone after 12 years: Aśmaka.
+- The cause (1.173): a brāhmaṇī whose husband he ate in her season cursed him to die if he approached his wife.
+
+**AD-17-14 · Parāśara and Aurva** · `EXT` · CE 1.169–1.172
+- The child Parāśara calls Vasiṣṭha "father"; told the truth, he resolves to destroy the worlds.
+- Vasiṣṭha tells of Aurva: kṣatriyas slaughter the wealthy Bhṛgus, even embryos. A woman hides her embryo in her thigh; it bursts out and blinds them; they beg mercy. Aurva ("thigh-born") wants to burn the worlds.
+- Lines (CE): the Pitṛs: "We chose to die; we let the wealth be found." Aurva: "One who can punish wrong and does not is stained by it." He puts his wrath-fire into the ocean as the horse-headed Vaḍavāmukha.
+- Parāśara holds a rākṣasa-sacrifice instead. Lines (CE): Pulastya: "Śakti caused his own death by his curse; Viśvāmitra was only an instrument." Parāśara releases the fire north of the Himālaya.
+- ⚠ Not CE: the Viśvāmitra–Vasiṣṭha weapon duel (App. 97).
+- Film: Parāśara is Vyāsa's father (AD-09-06), so this can link to Satyavatī in an extended cut.
+
+**AD-17-15 · Dhaumya becomes purohita** · `MAIN` (short) · CE 1.174
+- The Gandharva names Dhaumya, Devala's younger brother, at Utkocaka tīrtha. Arjuna gives the Āgneya; the horses stay with the Gandharva "until needed".
+- Dhaumya becomes their purohita; they feel the kingdom already regained and the princess already won.
+
+**AD-17-16 · The road to Kāmpilya; the potter's house** · `MAIN` (short) · CE 1.175–1.176.7
+- Lines (CE): brāhmaṇas on the road: a great svayaṃvara with gifts; maybe Kṛṣṇā will choose one of you; your big brother might win a wrestling prize (1.175).
+- They meet Vyāsa again (1.176.2–3). They lodge in a potter's house and live by begging, unrecognised (1.176.6).
+
+**AD-17-17 · Drupada's bow and the yantra** · `MAIN` · CE 1.176.8–28
+- Drupada always wishes to give Kṛṣṇā to Kirīṭin, but tells no one (1.176.8). He has a hard bow made "that no one could string", and an aerial yantra with a target (1.176.8–10).
+- The rule: whoever strings this bow and, with these arrows, pierces the target through the yantra wins my daughter (1.176.11).
+- Duryodhana and the Kurus come with Karṇa (1.176.13). The arena is northeast of the city, with white seven-storeyed mansions (1.176.14–28).
+- ⚠ No fish and no reflection in water anywhere in the CE.
+
+**AD-17-18 · Day sixteen: Draupadī enters; Dhṛṣṭadyumna announces** · `MAIN` · CE 1.176.29–36
+- On the 16th day of the festival Draupadī enters, bathed, with a golden dish and a garland (1.176.29). The purohita offers the oblation; the music stops (1.176.30–32).
+- Lines (CE): Dhṛṣṭadyumna: "Here is the bow, there the target, these the arrows: pierce the target through the opening of the yantra with five sharp arrows. Whoever, being of good lineage, form and strength, does this great deed, my sister Kṛṣṇā will be his wife" (1.176.34–35).
+- ⚠ Not CE: Draupadī's toilette (App. 98).
+
+**AD-17-19 · The suitors** · `MENTION` · CE 1.177
+- Duryodhana and many brothers, "with Karṇa" (1.177.1–4); Śakuni and the Gāndhāras; Aśvatthāman; Bhoja.
+- Virāṭa with his sons Śaṅkha and Uttara (1.177.8); Suśarman; Senābindu; Cekitāna; Jarāsaṃdha's son Sahadeva; Pauṇḍraka Vāsudeva; Bhagadatta; Kaliṅga; Śalya with his sons Rukmāṅgada and Rukmaratha; Somadatta with Bhūri, Bhūriśravas and Śala; Sudakṣiṇa Kāmboja.
+- The Vṛṣṇis: Saṃkarṣaṇa, Vāsudeva, Pradyumna, Sāmba, Cārudeṣṇa, Gada, Akrūra, Sātyaki, Uddhava, Kṛtavarman and others (1.177.16–18); Jayadratha (1.177.19).
+- ⚠ Not CE: Śiśupāla and Jarāsaṃdha himself (star passages only).
+- Film: Virāṭa and Uttara are in the crowd. A quiet set-up for Part 1B.
+
+**AD-17-20 · Fires under ash; the kings fail** · `MAIN` · CE 1.178
+- The suitors rise "like rutting elephants"; gods and gandharvas gather overhead (1.178.1–7).
+- Kṛṣṇa sees the five, "like fires covered in ash", and points them out to Rāma one by one; Rāma looks back at him, pleased (1.178.8–10).
+- The kings, in turn, try for Kṛṣṇā's sake and cannot string the bow even by force. They are flung to the ground, bracelets and earrings broken; the circle of kings turns sorrowful (1.178.15–17). The CE names no one here.
+- "Then Jiṣṇu, Kuntī's son, wished to string the bow" (1.178.18).
+- ⚠ Not CE: the named list of those who tried, including Karṇa (*1824); Karṇa stringing the bow and aiming, and Draupadī's "I do not choose a sūta" (*1827); Draupadī laughing at the kings (*1826); Śiśupāla, Jarāsaṃdha and Śalya falling to their knees (*1828–*1834). Checked in the e-text: 1.178.17 is followed directly by 1.178.18.
+- Film: Karṇa does not try the bow and is not refused. His grievance against Draupadī does not start here.
+
+**AD-17-21 · The brāhmaṇa strings the bow** · `MAIN` · CE 1.179.1–20
+- Arjuna rises from among the brāhmaṇas. Lines (CE): they argue: "a frail brāhmaṇa boy will make us a laughing-stock" / "he has elephant shoulders and a lion's gait; nothing is impossible for brāhmaṇas — Rāma Jāmadagnya, Agastya drinking the sea" (1.179.1–13).
+- He walks round the bow, bows his head, and strings it "in the blink of an eye". He takes five arrows and pierces the target, which falls to the ground through the opening (1.179.15–16).
+- Flowers from the sky; brāhmaṇas wave their cloths; the bards sing (1.179.17–19). Drupada resolves to back him with his army (1.179.20).
+- ⚠ Not CE: "bowing to Īśāna and thinking of Kṛṣṇa" (*1846); failed kings including "Rādheya" (*1847); Dhṛṣṭadyumna's "any varṇa may try" (*1845).
+
+**AD-17-22 · The white garland** · `MAIN` · CE 1.179.21–23
+- Yudhiṣṭhira leaves early for the lodging with the twins (1.179.21).
+- Kṛṣṇā sees the target pierced and Pārtha "like Śakra", takes the white wedding garland and goes to him, smiling (1.179.22). He leaves the arena with her following (1.179.23).
+
+**AD-17-23 · "Throw her in the fire"; Bhīma's tree** · `MAIN` · CE 1.180
+- Lines (CE): the kings: "Drupada planted the tree and cuts it down when it fruits… svayaṃvara is for kṣatriyas; brāhmaṇas have no claim. If she won't choose one of us, throw her in the fire. Spare the brāhmaṇa, but make an example" (1.180.1–9).
+- Drupada, afraid, seeks the brāhmaṇas' protection (1.180.11). Bhīma uproots a tree and strips it (1.180.14–15).
+- Lines (CE): Kṛṣṇa to Balarāma: "That is Arjuna, if I am Vāsudeva; that is Vṛkodara; the lotus-eyed one who left is Yudhiṣṭhira; the two like Kārttikeya are the Aśvins' sons; I heard they escaped the lac house" (1.180.17–22).
+
+**AD-17-24 · Karṇa against the "brāhmaṇa"; Bhīma throws Śalya** · `MAIN` · CE 1.181.1–31
+- Arjuna and Karṇa shoot until each is hidden by the other's arrows.
+- Lines (CE): Karṇa: "Are you Dhanurveda in person, or Rāma, or Indra, or Viṣṇu? Only Indra or Kirīṭin could face me angry." Arjuna: "I am a brāhmaṇa, foremost of fighters, trained by my guru in the Brāhma and Paurandara weapons — wait a moment." Karṇa withdraws, "thinking brahma-power invincible" (1.181.7–21).
+- Bhīma wrestles Śalya and throws him, without hurting him much (1.181.24–25).
+- Lines (CE): the kings: "Who but Rāma, Droṇa or Kirīṭin could face Karṇa?… brāhmaṇas must be protected; first find out who they are" (1.181.26–31).
+- ⚠ Not CE: App. 99.
+- Film: this duel is Karṇa's real moment at the svayaṃvara.
+
+**AD-17-25 · "Won by dharma"; Kuntī waits alone** · `MAIN` · CE 1.181.32–40
+- Kṛṣṇa, seeing Bhīma's deed and suspecting who they are, stops the kings: "she has been won by dharma" (1.181.32). The kings go home, amazed (1.181.33).
+- Kuntī, alone at the potter's house, fears the Dhārtarāṣṭras or rākṣasas have killed her sons, and doubts Vyāsa's word (1.181.36–40).
+
+**AD-17-26 · "Enjoy it all together"** · `MAIN` · CE 1.182
+- They announce "Alms!" Lines (CE): Kuntī, inside and not looking: "Enjoy it all together" (1.182.2).
+- Lines (CE): she sees Kṛṣṇā: "What have I said!" Fearing adharma, she takes Draupadī's hand and asks Yudhiṣṭhira how her word can stay true without sin for Pāñcālī (1.182.3–6).
+- Lines (CE): Yudhiṣṭhira: "Arjuna won her — you marry her." Arjuna: "Don't make me a sharer in adharma. The eldest first, then Bhīma, me, Nakula, Sahadeva — command us" (1.182.7–10).
+- All five look at Draupadī and she at them; desire overpowers them all. Yudhiṣṭhira sees it, remembers Vyāsa's words and, fearing division among the brothers, says: "Draupadī will be the wife of us all" (1.182.11–15).
+- ⚠ Not CE: why Kṛṣṇa did not try the bow (*1891).
+- Film: the CE gives the motive, "fear of division". Play the look.
+
+**AD-17-27 · Kṛṣṇa at the potter's house** · `MAIN` · CE 1.183
+- Kṛṣṇa and Rāma come. Kṛṣṇa touches Yudhiṣṭhira's feet: "I am Kṛṣṇa"; both touch Kuntī's feet.
+- Lines (CE): Yudhiṣṭhira: "How did you find us?" Kṛṣṇa: "Fire, even hidden, is known… go back before the kings recognise you" (1.183.1–10).
+- Film: Kṛṣṇa's first meeting with the Pāṇḍavas on screen.
+
+**AD-17-28 · Draupadī across their feet; Dhṛṣṭadyumna listens** · `MAIN` · CE 1.184.1–13
+- Dhṛṣṭadyumna follows Bhīma and Arjuna and hides in the house (1.184.1).
+- Lines (CE): Kuntī tells Draupadī to divide the alms: an offering to the gods and brāhmaṇas, half the rest to Bhīma, the remaining half into six (1.184.4–6).
+- Sahadeva spreads kuśa grass; the five lie with heads to the south, Kuntī along their heads, Draupadī along their feet "as their foot-pillow", without resentment (1.184.9–10). They talk of divine chariots, elephants and weapons; Dhṛṣṭadyumna listens (1.184.11–12) and hurries to tell the king (1.184.13).
+
+**AD-17-29 · Drupada's fear; the report** · `MAIN` · CE 1.184.14–1.185.13
+- Lines (CE): Drupada: "Has a śūdra or a tax-paying vaiśya put his foot on my head? Was my garland thrown on a cremation ground? I would be glad only if it were Pārtha" (1.184.15–20).
+- Lines (CE): Dhṛṣṭadyumna: "Kṛṣṇā followed him holding his deerskin… their talk was of war — they are kṣatriyas, surely the Pāṇḍavas" (1.185.1–13).
+
+**AD-17-30 · The purohita; "the bow answered every question"** · `MAIN` · CE 1.185.14–28
+- Drupada, delighted, sends his purohita to ask whether they are Pāṇḍu's sons (1.185.14–15).
+- Lines (CE): Yudhiṣṭhira: "Drupada fixed a price and set no condition of varṇa, livelihood, family or gotra; the bow and the target answered every question. No weakling could string it, and no one low-born and untrained in arms could hit the target" (1.185.21–28).
+
+**AD-17-31 · The weapons test** · `MAIN` (short) · CE 1.186
+- The feast. Drupada lays out every class of goods: fruit, cattle, seeds, farming tools, crafts, weapons. The five ignore the rest and examine the weapons (1.186.1–14).
+
+**AD-17-32 · "A lotus from one lake to another"; one wife for five?** · `MAIN` · CE 1.187
+- Lines (CE): Yudhiṣṭhira: "We are kṣatriyas, Pāṇḍu's sons. Your daughter has gone like a lotus from one lake to another" (1.187.9–10).
+- Drupada hears of the lac house, blames Dhṛtarāṣṭra and vows to restore Yudhiṣṭhira to his father's throne (1.187.11–14).
+- Lines (CE): Drupada: "Let Arjuna marry her today." Yudhiṣṭhira: "I too must marry. She will be the wife of us all — mother said so; our rule is to share a jewel." Drupada: "One man, many wives — yes; one woman, many husbands — never heard of, against custom and Veda." Yudhiṣṭhira: "Dharma is subtle; we follow the path of the old ones; my tongue has never lied" (1.187.17–30).
+- Vyāsa arrives (1.187.31).
+
+**AD-17-33 · Vyāsa takes Drupada aside** · `MAIN` · CE 1.188
+- Lines (CE): Drupada: it is sinful. Dhṛṣṭadyumna: "How can the elder approach his younger brother's wife?" (1.188.10). Yudhiṣṭhira: Jaṭilā Gautamī married seven ṛṣis; the mother is the highest guru, and she said "share it like alms" (1.188.13–16).
+- Lines (CE): Kuntī: "I fear my word turning false" (1.188.17).
+- Lines (CE): Vyāsa: "This is ancient dharma — but I will tell it only to Drupada." He takes him by the hand into a private room (1.188.20–22).
+- ⚠ Not CE: Vārkṣī and the ten Pracetases (star); App. 100.
+
+**AD-17-34 · The five Indras** · `EXT` (Drupada's vision is MAIN) · CE 1.189
+- Yama is busy at the gods' sacrifice in Naimiṣa, so no one dies. A golden lotus floats down the Gaṅgā; Indra follows it to a weeping woman whose tears become golden lotuses.
+- A youth (Śiva) plays dice with a young woman on a Himālaya peak. Indra boasts, is paralysed by a glance, and is told to open a cave holding four former Indras. All five will be born as men and win back Indra's world by their deeds. The fifth is made from Indra's own portion. The weeping woman is Śrī, appointed as their common wife.
+- Nārāyaṇa plucks a white hair and a black hair: Balarāma and Kṛṣṇa (1.189.31). Arjuna is Śakra's portion (1.189.32).
+- Vyāsa gives Drupada divine sight; he sees the five as gold-crowned former Indras, "palm-tree tall" (1.189.35–39).
+- The five-times-asked boon is told again (1.189.41–46). "Draupadī is Svarga-Śrī, born for the Pāṇḍavas" (1.189.48).
+- ⚠ Not CE: App. 101/102.
+
+**AD-17-35 · Five weddings, one a day** · `MAIN` · CE 1.190
+- Lines (CE): Drupada: "Nothing in this world is our own doing… where Śaṅkara has ordained it, right or wrong, no sin attaches to me" (1.190.1–4).
+- Lines (CE): Vyāsa: "Today the moon is in Puṣya — Yudhiṣṭhira first" (1.190.5).
+- Dhaumya officiates; one brother each day in turn (1.190.10–13). "Wonderful: the slender-waisted one became a virgin again after each day" (1.190.14), as the divine ṛṣi told Vaiśaṃpāyana.
+- Dowry: 100 chariots with golden standards, 100 elephants, 100 young maids, and wealth for each (1.190.15–17).
+
+**AD-17-36 · Kuntī's blessing; Kṛṣṇa's gifts** · `MAIN` (short) · CE 1.191
+- Lines (CE): Kuntī: "Be to your husbands as Śacī to Indra, Svāhā to Agni, Rohiṇī to Soma, Damayantī to Nala, Bhadrā to Vaiśravaṇa, Arundhatī to Vasiṣṭha, Lakṣmī to Nārāyaṇa… be crowned in Kurujāṅgala with Yudhiṣṭhira… may I see you a mother" (1.191.4–12).
+- Kṛṣṇa sends gifts: gems, cloth, thousands of maids, Madra elephants, horses, chariots and heaps of gold coin (1.191.13–19).
+
+---
+
+## Act 18 · Hāstinapura reacts → the return → Indraprastha → Nārada's rule (CE 1.192–1.204)
+
+**AD-18-01 · "Fie on Bhīṣma and Dhṛtarāṣṭra"; Duḥśāsana blames fate** · `MAIN` · CE 1.192.1–15
+- Spies report that the winner was Arjuna and the tree-wielder Bhīma. The kings say "fie on Bhīṣma and Dhṛtarāṣṭra" (1.192.7) and go home (1.192.8).
+- Duryodhana, depressed, goes home with Aśvatthāman, Śakuni, Karṇa and Kṛpa.
+- Lines (CE): Duḥśāsana, ashamed, quietly: "If Arjuna hadn't disguised himself as a brāhmaṇa… fate is supreme, effort is useless; the Pāṇḍavas are alive!" (1.192.10–12).
+- They enter Hāstinapura dejected, blaming Purocana (1.192.13).
+- ⚠ Not CE: a battle at Kāmpilya in which Arjuna kills sons of Karṇa and Jayadratha (App. 103).
+
+**AD-18-02 · "The Kurus prosper!"** · `MAIN` · CE 1.192.16–24
+- Lines (CE): Vidura, overjoyed: "The Kurus prosper by good luck!" Dhṛtarāṣṭra, thinking Duryodhana has won her: "What luck! Have ornaments made for Draupadī; bring Kṛṣṇā and Duryodhana here!" (1.192.16–20).
+- Vidura tells him it was the Pāṇḍavas, honoured by Drupada (1.192.21).
+- Lines (CE): Dhṛtarāṣṭra: "They are as dear to me as to Pāṇḍu — even more" (1.192.22). Vidura: "May your mind stay like this for a hundred years" (1.192.23–24).
+- ⚠ Not CE: *1950.
+- Film: dramatic irony; the blind king's face is the scene.
+
+**AD-18-03 · The mask slips: "I praised them to fool Vidura"** · `MAIN` · CE 1.192.25–1.193.3
+- Lines (CE): Duryodhana and Karṇa find the king alone: "You praise our enemies in front of Vidura?" (1.192.25–29).
+- Lines (CE): Dhṛtarāṣṭra: "I want what you want. I praised them only so that Vidura would not read my intent, even from a change of my face" (1.193.1–2).
+
+**AD-18-04 · Duryodhana's list of plots** · `MAIN` · CE 1.193.4–19
+- Lines (CE): Duryodhana's options: use brāhmaṇas to split Kuntī's sons from Mādrī's; bribe Drupada and his ministers; have spies urge them to settle in Pañcāla; make them jealous of one another; turn Kṛṣṇā against them ("she has many husbands, it will be easy") or them against her; secretly kill Bhīma ("without Bhīma, Arjuna is not a quarter of Rādheya"); tempt them with beautiful women; bring them to Hāstinapura and kill them through agents.
+
+**AD-18-05 · Karṇa: "Strike now"** · `MAIN` · CE 1.194
+- Lines (CE): Karṇa: "None of that will work. You failed when they were children near you. A woman wants many husbands, and Kṛṣṇā has what she wants; she chose them when they were poor. Drupada is not greedy. Attack now with the fourfold army, before Kṛṣṇa comes with the Yādavas; prowess is the kṣatriya's dharma" (1.194.1–21).
+- Dhṛtarāṣṭra praises him, and calls Bhīṣma, Droṇa and Vidura (1.194.22–25).
+
+**AD-18-06 · The council: Bhīṣma** · `MAIN` · CE 1.195
+- Lines (CE): Bhīṣma: "Pāṇḍu was to me as you are. Give them half; it is their father's kingdom." "Fame is life." "Since I heard they burned, I could not look any living being in the face." "The world blames you, not Purocana; their return wipes the stain."
+
+**AD-18-07 · Droṇa against Karṇa** · `MAIN` · CE 1.196
+- Lines (CE): Droṇa: send a sweet-spoken envoy with treasure; praise the alliance; send Duḥśāsana and Vikarṇa to bring them; install them in their father's seat (1.196.1–12).
+- Lines (CE): Karṇa: "Bhīṣma and Droṇa eat your bread and advise against you." The tale of King Ambuvīca of Magadha, who "only breathed", and his minister Mahākarṇi, who took everything except the throne: "kingship is destiny" (1.196.13–25).
+- Lines (CE): Droṇa: "You speak from a wicked mind to hurt the Pāṇḍavas. If my advice is not taken, the Kurus will soon be destroyed" (1.196.26–28).
+
+**AD-18-08 · Vidura: "Where Kṛṣṇa is, there is victory"** · `MAIN` · CE 1.197
+- Lines (CE): Vidura: Bhīṣma and Droṇa equal Rāma Dāśarathi and Gaya in truth. Who can beat Savyasācin, Bhīma with the strength of ten thousand elephants, the twins like Yama's sons, and Yudhiṣṭhira — with Rāma, Janārdana as counsellor, Sātyaki and Drupada's sons?
+- Lines (CE): "Where Kṛṣṇa is, there is victory" (1.197.25). "The stain of Purocana is on you — wash it." "Duryodhana, Karṇa and Śakuni are adharmic, foolish children; I told you long ago the people would perish for Duryodhana's fault" (1.197.28–29).
+- ⚠ Not CE: App. 104.
+
+**AD-18-09 · Vidura goes to Drupada** · `MAIN` (short) · CE 1.198
+- Lines (CE): Dhṛtarāṣṭra: "They are my sons by law, equally entitled; bring them, with Kṛṣṇā" (1.198.1–6).
+- Vidura at Drupada's court, with Vāsudeva present, gives the gifts and asks leave for them to come (1.198.7–25).
+
+**AD-18-10 · "Keśava cares for them more than Yudhiṣṭhira"** · `MAIN` (short) · CE 1.199.1–9
+- Lines (CE): Drupada: "It is not proper for me to say; let Yudhiṣṭhira, his brothers, Rāma and Kṛṣṇa decide." Vāsudeva: "They should go — but let Drupada decide." Drupada: "Keśava cares for them more than Yudhiṣṭhira does."
+- ⚠ Not CE: a Kuntī–Vidura scene (App. 105); more dowry (App. 106).
+
+**AD-18-11 · The return to Hāstinapura** · `MAIN` · CE 1.199.10–23
+- The welcome party: Vikarṇa, Citrasena, Droṇa and Kṛpa (1.199.10–11).
+- Lines (CE): the citizens: "It is as if King Pāṇḍu returns from the forest… what dearer thing could happen to us, now that Kuntī's heroic sons, our protectors, are back?" (1.199.14–19).
+- By Dhṛtarāṣṭra's order they enter the palace; after resting, they are called by the king and Bhīṣma (1.199.22–23).
+
+**AD-18-12 · Half the kingdom: Khāṇḍavaprastha** · `MAIN` · CE 1.199.24–28
+- Lines (CE): Dhṛtarāṣṭra: "Go to Khāṇḍavaprastha, so that there is no more conflict; no one can harm you there; take half the kingdom" (1.199.24–25).
+- They go to Khāṇḍavaprastha, "an unreclaimed wilderness", with Kṛṣṇa at their head (1.199.26–27). The city is measured out with Dvaipāyana (1.199.28).
+- ⚠ Not CE: Gāndhārī's "Pāñcālī is death to my sons" (App. 107); Yudhiṣṭhira crowned at Hāstinapura before he leaves (App. 108).
+
+**AD-18-13 · Indraprastha rises** · `MAIN` (montage) · CE 1.199.29–50
+- The city is named Indraprastha, like Amarāvatī (1.199.35). A moat "like the sea"; walls; gates like Garuḍa's wings; śataghnīs; wide, safe streets; brāhmaṇas, merchants and artisans settle; gardens with named trees (1.199.29–49).
+- Kṛṣṇa and Rāma return to Dvāravatī (1.199.50).
+- ⚠ Not CE: Viśvakarman sent to build it, and Indra naming it (*1987, *1989); App. 109/110. Maya builds only the sabhā, later (Sabhā Parva).
+
+**AD-18-14 · Nārada's warning** · `MAIN` · CE 1.200
+- Janamejaya asks how the five avoided division. Yudhiṣṭhira rules well (1.200.1–8). Nārada comes (1.200.9).
+- Draupadī, purified and veiled, worships his feet and is sent away.
+- Lines (CE): Nārada, in private: "Kṛṣṇā is wife to all of you — make a rule so that you do not divide. Sunda and Upasunda shared everything and killed each other over Tilottamā" (1.200.10–23).
+- ⚠ Not CE: Nārada's long description (App. 111).
+
+**AD-18-15 · Sunda and Upasunda** · `EXT` · CE 1.201–1.204.24
+- Tapas in the Vindhyas: standing on their toes, offering their own flesh; the mountain smokes. They resist jewels, women, and an illusion of their female kin being attacked.
+- Brahmā refuses immortality: "you did tapas to conquer the three worlds". Their boon: fear from nothing except each other.
+- Endless revelry, "a year like a day". They conquer heaven, the nāgas and the mlecchas; they slaughter brāhmaṇas and ṛṣis in animal forms; the earth becomes "bones and skeletons"; they settle at Kurukṣetra (1.202.27).
+- Brahmā has Viśvakarman make Tilottamā from "every gem, tila by tila" (1.203.10–17). As she circles the gods, Śiva grows four faces and Indra a thousand eyes; only Brahmā does not look (1.203.20–28).
+- On a Vindhya plateau the drunk brothers see her in a single red cloth. Lines (CE): Sunda takes her right hand, Upasunda her left: "My wife — your elder's wife!" / "My wife — your sister-in-law!" "I first, I first!" They club each other dead (1.204.9–19). The Daityas flee to Pātāla (1.204.20).
+- Brahmā gives Tilottamā the world of the Ādityas, too bright to look at (1.204.21–24).
+
+**AD-18-16 · The rule: twelve years** · `MAIN` · CE 1.204.25–30
+- Lines (CE): Nārada: "Out of affection I say it: so act that there is no division among you over Draupadī" (1.204.26).
+- The rule: whoever of us sees another sitting with Draupadī shall live twelve years in the forest as a brahmacārin (1.204.27–28). Nārada leaves, pleased (1.204.29). "And so they never quarrelled" (1.204.30).
+- ⚠ Not CE: "Kṛṣṇā shall live a year in each one's house" (*2012). There is no one-year rotation in the CE.
+
+---
+
+## Act 19 · Arjuna's exile: Ulūpī, Citrāṅgadā, Vargā, Prabhāsa, Subhadrā (CE 1.205–1.212)
+
+**AD-19-01 · The brāhmaṇa's cows: protection or the vow?** · `MAIN` · CE 1.205.1–23
+- Thieves steal a brāhmaṇa's cows. Lines (CE): he cries at the gate: "The jackal touches the empty tiger's cave" (1.205.8).
+- Lines (CE): Arjuna's dilemma: the weapons are in the room where Yudhiṣṭhira sits with Kṛṣṇā. "If the king neglects protection, that is great adharma." "Even if I die in the forest — dharma is greater than the body" (1.205.13–17).
+- He enters, takes the bow, kills the thieves, returns the cows and comes back to the city (1.205.18–22).
+- ⚠ Not CE: *2015; Arjuna covering his face (*2017).
+
+**AD-19-02 · "No dharma by pretext"** · `MAIN` · CE 1.205.23–30
+- Lines (CE): Arjuna: "The rule is broken by my seeing you; I go to the forest; that was our agreement" (1.205.23–24).
+- Lines (CE): Yudhiṣṭhira, grieving: "I permit it; I hold no grievance. A younger brother entering on the elder is no wrong; only the elder entering on the younger breaks the rule" (1.205.25–28).
+- Lines (CE): Arjuna: "One must not practise dharma by pretext. I will not swerve from truth" (1.205.29).
+- He leaves for twelve years as a brahmacārin (1.205.30).
+
+**AD-19-03 · Ulūpī: the fire under the water** · `MAIN` · CE 1.206
+- Brāhmaṇas, sūtas, paurāṇikas and ascetics follow him to Gaṅgādvāra; agnihotras are lit along the bank.
+- Bathing, as he rises to do his fire-rite, he is pulled under the water by Ulūpī, daughter of Kauravya, a nāga of the Airāvata line (1.206.12–13, 1.206.18).
+- In the nāga's house a fire is already burning; he finishes his fire-rite there (1.206.14–15). Lines (CE): "What a rash thing, timid one!" (1.206.17).
+- Lines (CE): Arjuna: "The twelve-year brahmacarya was ordered by Dharmarāja. I have never lied."
+- Lines (CE): Ulūpī: the rule concerns Draupadī only; saving the distressed is dharma; giving her life outweighs a small breach; "otherwise, count me dead" (1.206.24–32).
+- He agrees, "making dharma the reason", spends one night and leaves at sunrise (1.206.33–34).
+- ⚠ Not CE: Irāvat's conception (*2025); Ulūpī's boon of invincibility in water (*2029); "one year split five ways" (*2023). The CE says nothing here of a son by Ulūpī.
+
+**AD-19-04 · The pilgrimage east** · `MENTION` (montage) · CE 1.207.1–14
+- Himālaya: Agastyavaṭa, Vasiṣṭha's peak, Bhṛgutuṅga, Hiraṇyabindu. East: Naimiṣa, Utpalinī, Nandā, Aparanandā, Kauśikī, Mahānadī, Gayā, Gaṅgā, Aṅga, Vaṅga, Kaliṅga.
+- The brāhmaṇas turn back at Kaliṅga's gate (1.207.10). He passes Mahendra and goes along the coast to Maṇalūra (1.207.13).
+- Film: CE spelling is Maṇalūra.
+
+**AD-19-05 · Citrāṅgadā, the putrikā** · `MAIN` · CE 1.207.15–23
+- Arjuna sees Citrāṅgadā, King Citravāhana's daughter, wandering in the city (1.207.15–16).
+- Lines (CE): the king: Śiva gave an ancestor, Prabhaṃkara, the boon of one child per generation. Citrāṅgadā is a putrikā: "her son will carry on my line — let that be her bride-price" (1.207.17–22).
+- Arjuna agrees and lives in that city three years (1.207.23).
+- ⚠ Not CE: "the 13th month" (*2032/*2037); Arjuna naming himself (*2035).
+
+**AD-19-06 · Vargā and the five crocodiles** · `EXT` (can be a short MAIN action beat) · CE 1.208–1.209.22
+- Five tīrthas on the southern ocean are shunned: Agastya, Saubhadra, Pauloma, Kāraṃdhama, Bhāradvāja.
+- At Saubhadra a crocodile seizes Arjuna's leg. He drags it ashore and it becomes the apsaras Vargā.
+- Her story: with Saurabheyī, Samīcī, Budbudā and Latā she tried to tempt a young brāhmaṇa; he cursed them to be crocodiles for "a hundred years"; release would come when a man dragged them out, and the pools would be called Nārītīrthas. Nārada sent them there to wait for Arjuna.
+- Arjuna frees all five (1.209.21–22).
+
+**AD-19-07 · Babhruvāhana** · `MAIN` (short) · CE 1.209.23–24
+- He returns to Maṇalūra. "On her he begot a son, King Babhruvāhana; having seen him, he went to Gokarṇa."
+- ⚠ Not CE: handing Babhruvāhana over as the bride-price, and a farewell speech to Citrāṅgadā (App. 112).
+
+**AD-19-08 · Prabhāsa: Nara and Nārāyaṇa** · `MAIN` · CE 1.210
+- He travels Aparānta and the tīrthas of the western ocean to Prabhāsa.
+- Kṛṣṇa hears of him and comes. They embrace; "they were Nara and Nārāyaṇa" (1.210.3–5).
+- At Raivataka, which Kṛṣṇa has had prepared: food, actors, dancers. Arjuna falls asleep telling Kṛṣṇa about the tīrthas and is woken by vīṇās and bards (1.210.8–14).
+- A golden chariot to Dvārakā; the city decorated, thousands of women watching. He lives many nights in Kṛṣṇa's house (1.210.15–21).
+- ⚠ Not CE: Arjuna as a tridaṇḍin yati under a banyan in the rain; Kṛṣṇa laughing in bed with Satyabhāmā (App. 113).
+
+**AD-19-09 · The Raivataka festival: Bhadrā** · `MAIN` · CE 1.211.1–20
+- Balarāma is drunk with Revatī; Ugrasena is there; Pradyumna and Sāmba are drunk; also Akrūra, Sāraṇa, Gada, Bhānu, Viḍūratha, Niśaṭha, Cārudeṣṇa, Pṛthu, Vipṛthu, Satyaka, Sātyaki, Kṛtavarman.
+- Kṛṣṇa and Arjuna see Bhadrā (Subhadrā) among her friends; Arjuna is struck (1.211.14–15).
+- Lines (CE): Kṛṣṇa, smiling: "A forest-wanderer's mind churned by love? She is my sister, Sāraṇa's full sister. If you want, I'll speak to my father myself" (1.211.16–17).
+- Lines (CE): Arjuna: "Daughter of Vasudeva, sister of Vāsudeva… (1.211.18) What way is there to win her? Tell me, Janārdana; I will do all of it, if a man can" (1.211.20).
+
+**AD-19-10 · Kṛṣṇa: "Carry her off"** · `MAIN` · CE 1.211.21–25
+- Lines (CE): Kṛṣṇa: "Svayaṃvara is the kṣatriya way, but uncertain — who knows a girl's mind? For heroes, taking a bride by force is praised. Carry her off" (1.211.21–23).
+- Messengers go to Yudhiṣṭhira, who consents (1.211.24–25).
+- ⚠ Not CE: Bhīma's approval (*2054).
+
+**AD-19-11 · The abduction** · `MAIN` · CE 1.212.1–8
+- With Vāsudeva's leave, Arjuna, armed, sets out in a golden chariot yoked with Sainya and Sugrīva, "as if going hunting".
+- Subhadrā has worshipped Raivataka, circled it, and is heading for Dvārakā. Arjuna rushes up and forces her onto the chariot (1.212.7), then drives toward his own city.
+- ⚠ Not CE: Subhadrā driving the chariot (*2056); the whole App. 114 romance (Arjuna disguised as a yati in Dvārakā, Balarāma lodging him in Subhadrā's quarters, her pining, the island-festival ruse, a gāndharva wedding by Indra, Śacī, Nārada, Arundhatī and Kaśyapa, the fight with Vipṛthu).
+
+**AD-19-12 · The Sudharmā alarm** · `MAIN` · CE 1.212.9–19
+- Her guards run crying to the Sudharmā hall. The keeper beats the war-drum. The Bhoja-Vṛṣṇi-Andhakas leave their food and drink, take their golden thrones, hear the news, and shout for chariots and armour.
+
+**AD-19-13 · Balarāma's rage** · `MAIN` · CE 1.212.20–32
+- Balarāma, garlanded, drunk, in blue.
+- Lines (CE): "Fools — why rage while Janārdana sits silent? Let him speak." Then to Kṛṣṇa: "We honoured Pārtha for your sake. Who eats from a dish and then breaks it? He has put his foot on my head; like a trodden snake I will not bear it. Today alone I will rid the earth of Kauravas" (1.212.20–31).
+- All roar approval (1.212.32).
+- ⚠ Not CE: "I'll kill him with his brothers" (*2063).
+
+---
+
+## Act 20 · Kṛṣṇa calms the Vṛṣṇis → Subhadrā in Indraprastha → the sons → the Yamunā picnic (CE 1.213–1.214)
+
+**AD-20-01 · Kṛṣṇa defends the abduction** · `MAIN` · CE 1.213.1–11
+- Lines (CE): Kṛṣṇa: "Guḍākeśa has not insulted our family; he has honoured it. He knows we Sātvatas are not greedy for wealth. He thinks a svayaṃvara uncertain. Who would approve of giving a girl away like an animal? Who on earth would sell his child? Seeing these faults, he took her by force, according to dharma."
+- Lines (CE): "The match is fitting. Who would not want Arjuna — of Bharata's line, Śaṃtanu's line, the son of Kuntibhoja's daughter? No one in all the worlds, Indra and the Rudras included, can beat him by force."
+- Lines (CE): "That chariot is the famous one, and those horses are mine" (1.213.9).
+- Lines (CE): "Go after him with conciliation and bring him back. If he beats you and reaches his city, your fame is gone at once. There is no defeat in conciliation" (1.213.10–11).
+- ⚠ Not CE: Śiva as the one exception (*2065).
+
+**AD-20-02 · The wedding; the rest of the twelve years** · `MAIN` (short) · CE 1.213.12–13
+- They do so. Arjuna returns and marries there (1.213.12).
+- He stays there nights beyond a year, then spends the rest of the time at Puṣkara (1.213.13).
+- ⚠ Not CE: Arjuna about to fight the drunk Vṛṣṇis, Subhadrā at his feet, Subhadrā taking the reins (App. 115).
+
+**AD-20-03 · "The first knot loosens"; the cowherd girl in red** · `MAIN` · CE 1.213.14–21
+- He greets the king and the brāhmaṇas, then goes to Draupadī (1.213.14).
+- Lines (CE): Draupadī: "Go there, Kaunteya, where the Sātvata girl is. Even a tightly tied bundle — the first knot loosens" (1.213.15). He consoles her and asks forgiveness again and again.
+- He sends Subhadrā in red silk, dressed as a cowherd woman (1.213.17); she looks lovelier for it. She bows to Pṛthā.
+- Lines (CE): Subhadrā to Draupadī: "I am your servant." Draupadī rises, embraces her: "May your husband be without a rival!" Subhadrā: "So be it" (1.213.19–20).
+- The Pāṇḍavas rejoice; Kuntī is very pleased (1.213.21).
+- ⚠ Not CE: Kuntī smelling her head (*2070); a return procession with Dhaumya (App. 116).
+- Film: tension and grace in one scene, both CE.
+
+**AD-20-04 · The Vṛṣṇis bring the wedding gifts** · `MAIN` (short) · CE 1.213.22–56
+- Kṛṣṇa comes with Balarāma and the Vṛṣṇi-Andhaka chiefs: Akrūra, Anādhṛṣṭi, Uddhava ("disciple of Bṛhaspati"), Satyaka, Sātyaki, Kṛtavarman, Pradyumna, Sāmba, Niśaṭha, Śaṅku, Cārudeṣṇa, Jhillī, Vipṛthu, Sāraṇa, Gada.
+- The twins go out to receive them; the city is swept, watered, scented, hung with flags. Yudhiṣṭhira greets Balarāma formally, then kisses Kṛṣṇa's head and embraces him.
+- The bride-gifts (1.213.40–48): 1,000 golden four-horse chariots with drivers; 10,000 Mathurā milch cows; 1,000 white mares in gold; 500 + 500 black-maned white mules; 1,000 skilled serving-women, each with 100 gold pieces at the neck; ten man-loads of gold; 1,000 rutting war-elephants with riders.
+- Balarāma gives Arjuna a gift "to show his affection for the alliance" (1.213.49).
+- They feast for many days, then return to Dvārakā with Balarāma at their head (1.213.55–56).
+- ⚠ Not CE: horses by the hundred thousand, palanquins, a seven-day feast (*2078); Balarāma's wine-list (*2092).
+- Film: Balarāma, enraged in AD-19-13, now comes with gifts.
+
+**AD-20-05 · Abhimanyu** · `MAIN` · CE 1.213.57–70
+- Kṛṣṇa stays on in Indraprastha with Arjuna (1.213.57).
+- Subhadrā bears Abhimanyu, "like Paulomī bearing Jayanta". The name: abhī ("fearless") + manyumat ("wrathful") (1.213.58–60). Yudhiṣṭhira gives 10,000 cows and as many gold coins.
+- He is Kṛṣṇa's darling from childhood; Kṛṣṇa performs his rites. He learns the four-footed, ten-fold science of the bow, divine and human, from Arjuna, who sees him as his equal: "like Kṛṣṇa in heroism, energy and looks" (1.213.63–70).
+- ⚠ Not CE: "24 days" (*2096); hunting (*2097).
+
+**AD-20-06 · Draupadī's five sons** · `MENTION` · CE 1.213.71–82
+- One year apart (1.213.71–79): Prativindhya (of Yudhiṣṭhira), Sutasoma (of Bhīma), Śrutakarman (of Arjuna), Śatānīka (of Nakula), Śrutasena (of Sahadeva), each name explained in the CE.
+- Dhaumya performs their rites; they learn the Veda, and weapons from Arjuna (1.213.80–82).
+- Film: the names vary inside the CE. Arjuna's son is Śrutakarman here but Śrutakīrti at 1.57.102 and 1.90.82; Sahadeva's son is Śrutasena here and at 1.57.103 but Śrutakarman at 1.90.82 (see AD-11 note).
+
+**AD-20-07 · Yudhiṣṭhira's reign** · `MENTION` · CE 1.214.1–13
+- "Living in Indraprastha, they struck down other kings at the command of Dhṛtarāṣṭra and Bhīṣma" (1.214.1).
+- Yudhiṣṭhira serves dharma, artha and kāma equally, "as a fourth among them"; Dhaumya and other brāhmaṇas attend him (1.214.8); he never says anything false or unkind. The Pāṇḍavas live happy, without fever, making kings tremble (1.214.13).
+
+**AD-20-08 · "It's hot, Kṛṣṇa": the Yamunā picnic** · `MAIN` · CE 1.214.14–25
+- Lines (CE): Arjuna: "It's hot, Kṛṣṇa; let's go to the Yamunā, play with friends and come back by evening." Kṛṣṇa: "I'd like that too" (1.214.14–16). They take Yudhiṣṭhira's leave (1.214.17).
+- Pavilions, food, drink, garlands. Women play in the woods, in the water and in the houses. Draupadī and Subhadrā, both merry with drink, hand out costly clothes and jewels to the women. Some dance, some shout, some laugh, some drink fine wine, some weep, some hit each other, some whisper secrets; flutes, vīṇās and drums (1.214.18–25).
+- ⚠ Not CE: Kṛṣṇa surveying Khāṇḍava and foreseeing the burning (App. 117); Satyabhāmā (*2102).
+- Film: a breath of joy before the fire.
+
+**AD-20-09 · Two friends; a stranger** · `MAIN` · CE 1.214.26–32
+- Kṛṣṇa and Arjuna slip away to a lovely spot nearby, sit on costly seats and talk over past exploits and loves (1.214.26–28).
+- A brāhmaṇa comes: tall as a great śāla tree, gold as molten metal, tawny-bearded, dark-clothed, matted-haired, lotus-faced, blazing with energy (1.214.29–32). They spring to their feet.
+
+---
+
+## Act 21 · Agni's request → Gāṇḍīva → the burning of Khāṇḍava → Maya → the Śārṅgakas (CE 1.215–1.225) · END OF ĀDI
+
+**AD-21-01 · "I am Pāvaka"** · `MAIN` · CE 1.215.1–11
+- Lines (CE): the brāhmaṇa: "I am a great eater. Give me one full meal." — "What food?" — "I am Pāvaka. Not ordinary food. Indra always guards Khāṇḍava, because his friend Takṣaka lives there with his band. Whenever I blaze, Indra pours rain. With you two, who know weapons, I can burn it. Hold back the rain and the creatures on every side" (1.215.2–11).
+- ⚠ Not CE: the reason for Agni's hunger — Śvetaki, Durvāsas, twelve years of ghee, Agni's indigestion, seven failed attempts, Brahmā's advice (App. 118); the Śveta and Śvetaketu versions (App. 120, 121). The CE gives no reason.
+
+**AD-21-02 · "No bow equal to my arm"** · `MAIN` · CE 1.215.12–19
+- Lines (CE): Arjuna: "I have divine weapons enough to fight many thunderbolt-wielders, but no bow equal to my arm. I need inexhaustible arrows, a chariot that can carry them, and white horses swift as wind. Kṛṣṇa has no weapon equal to his strength. Give us the tools; we supply the manhood."
+
+**AD-21-03 · Varuṇa's gifts: Gāṇḍīva and the ape-banner chariot** · `MAIN` · CE 1.216.1–20
+- Agni thinks of Varuṇa, who appears.
+- Lines (CE): Agni: "Give the bow and the two quivers that King Soma gave you, and the ape-marked chariot. Pārtha will do great work with Gāṇḍīva, Vāsudeva with the discus." Varuṇa: "I give."
+- Gāṇḍīva: "equal to a hundred thousand bows", worshipped by gods, dānavas and gandharvas for endless years, made by Brahmā of old; with two inexhaustible quivers (1.216.5–7, 1.216.17).
+- The chariot: silver-white Gandharva horses with gold garlands, swift as mind and wind; made by Prajāpati Bhauvana by his tapas; Soma rode it to defeat the dānavas; a golden flagstaff with a divine monkey, with lion- and tiger-marks, seeming to roar; bhūtas on the banner whose roar makes enemy soldiers faint (1.216.8–14).
+- Arjuna circles the chariot and bows to the gods; armoured, with sword and finger-guard, he mounts "like a righteous man boarding a vimāna"; he takes Gāṇḍīva, bows to Agni and strings it; those who hear the string twang are shaken (1.216.15–20).
+- ⚠ Not CE: the monkey named Hanūmān (*2114/*2115). The CE does not name it.
+- Film: trailer beat — the first twang of Gāṇḍīva.
+
+**AD-21-04 · The discus and Kaumodakī** · `MAIN` · CE 1.216.21–25
+- Agni gives Kṛṣṇa a discus with a vajra hub, and the Āgneya weapon: it will return to his hand each time it is thrown, having killed (1.216.21–24).
+- Varuṇa gives Kṛṣṇa the mace Kaumodakī, thunder-voiced (1.216.25).
+- ⚠ Not CE: the name "Sudarśana" here (*2117); Kṛṣṇa becoming Arjuna's charioteer at Khāṇḍava and Kṛṣṇa stringing Gāṇḍīva (App. 119).
+
+**AD-21-05 · The forest ringed with fire** · `MAIN` · CE 1.216.26–34
+- Lines (CE): Kṛṣṇa and Arjuna: "We can fight all the gods and asuras together, let alone one thunderbolt-wielder fighting for a snake."
+- Agni takes his blazing form, rings the forest with seven flames and burns it "like the end of an age".
+
+**AD-21-06 · Two chariots, two sides: the slaughter** · `MAIN` · CE 1.217.1–16
+- "Those two tigers among men, on two chariots, stood on either side of the forest" (1.217.1). Wherever a creature fled, they ran it down; the two chariots seemed one (1.217.2–3).
+- Creatures half-burnt, eyes bursting; some clasping children, parents or brothers, unable to let go, died with them; some leap up and fall back into the fire; ponds boil; turtles and fish die by thousands (1.217.4–10).
+- Arjuna cuts the flyers to pieces and, laughing, throws them back into the fire (1.217.11).
+- The flames frighten heaven. Lines (CE): the gods to Indra: "Is it the end of the worlds?" (1.217.14–16).
+- Film: Kṛṣṇa is not Arjuna's charioteer here. The horror is CE and should not be softened.
+
+**AD-21-07 · Indra's rain dries in the air** · `MAIN` · CE 1.217.17–22
+- Indra rains "streams thick as axle-poles"; the water dries in mid-air.
+
+**AD-21-08 · Aśvasena: the mother who swallowed her son** · `MAIN` · CE 1.218.1–11
+- Arjuna roofs the whole forest with arrows; nothing can get out (1.218.1–3). Takṣaka is not there; he has gone to Kurukṣetra (1.218.4).
+- His son Aśvasena cannot get out. His mother swallows him, head first, then tail, and flies up. Arjuna cuts off her head with a broad arrow.
+- Indra, to save him, stuns Arjuna with wind and rain, and Aśvasena escapes.
+- Lines (CE): Arjuna, Agni and Vāsudeva curse the snake: "May you be without a foothold" (1.218.11).
+- Film: a later payoff is said to come in the Karṇa Parva (outside P01–04; not checked here).
+
+**AD-21-09 · Arjuna against Indra's storm** · `MAIN` · CE 1.218.12–18
+- Remembering that trick, Arjuna angrily fights Indra, spreading the sky with arrows (1.218.12).
+- Indra's weapon fills the sky; wind, ocean-churning, cloudbursts. Arjuna's Vāyavya weapon kills the storm; the sky clears to a cool breeze and a normal sun (1.218.12–17). Agni blazes unopposed (1.218.18).
+
+**AD-21-10 · The armed gods** · `MAIN` · CE 1.218.19–42
+- Garuḍa-birds and nāgas, then gods, gandharvas, yakṣas, rākṣasas and pannagas attack with iron balls, discs, stones and bhuśuṇḍīs. Arjuna's arrows take their heads; Kṛṣṇa's discus massacres daityas and dānavas.
+- Lines (CE): Indra on his white elephant hurls the vajra: "They are dead."
+- The gods' weapons: Yama the kāladaṇḍa; Kubera the śibikā; Varuṇa the noose; Śiva the vicakra; the Aśvins blazing herbs; Dhātṛ a bow; Jaya a club; Tvaṣṭṛ a mountain; Aṃśa a spear; Mṛtyu an axe; Aryaman an iron bar; Mitra a razor-discus; Pūṣan, Bhaga, Savitṛ bows and swords; also Rudras, Vasus, Maruts, Viśvedevas and Sādhyas.
+- Portents "like the end of an age". The two stand unafraid and drive the gods back again and again; the gods flee to Indra; the sages in the sky marvel (1.218.38–42).
+- ⚠ Not CE: Skanda with his spear (*2130).
+
+**AD-21-11 · The Mandara peak** · `MAIN` · CE 1.218.43–50
+- Indra, "extremely pleased" at their valour, fights on to test them. He rains rocks, then tears a peak off Mandara and hurls it at Arjuna, who shatters it into a thousand pieces, "like sun, moon and planets falling". The falling rocks kill more creatures.
+- Film: trailer beat.
+
+**AD-21-12 · The voice: "They are Nara and Nārāyaṇa"** · `MAIN` · CE 1.219.1–22
+- Kṛṣṇa's discus cuts down rākṣasas, dānavas and beasts by hundreds; his form becomes terrible, "the soul of all beings" (1.219.4–8).
+- No god or dānava can defeat them; the gods turn away. Indra, pleased, praises them (1.219.9–11).
+- Lines (CE): a bodiless voice: "Your friend Takṣaka is not here — he went to Kurukṣetra. You cannot beat Vāsudeva and Arjuna; they are Nara and Nārāyaṇa. Go; see this destruction of Khāṇḍava as fated" (1.219.12–18).
+- Indra lets go of his anger and leaves for heaven; the gods follow. Kṛṣṇa and Arjuna roar like lions and burn on without fear (1.219.19–22).
+
+**AD-21-13 · Agni feeds** · `MAIN` · CE 1.219.23–34
+- Arjuna pierces "a hundred with one, one with a hundred"; no creature can even look at them (1.219.23–31).
+- Agni drinks the fat, blood and marrow, smokeless, "eyes, tongue, mouth and hair all blazing", and is satisfied (1.219.32–34).
+
+**AD-21-14 · Maya: "Don't be afraid"** · `MAIN` · CE 1.219.35–40
+- Kṛṣṇa sees the asura Maya fleeing from Takṣaka's house. Agni chases him in bodily form, matted-haired and roaring; Kṛṣṇa raises the discus.
+- Lines (CE): Maya: "Run to me, Arjuna!" Arjuna: "Don't be afraid."
+- Kṛṣṇa will not kill Namuci's brother Maya, and Agni does not burn him.
+- "Agni did not burn six: Aśvasena, Maya, and four Śārṅgaka birds" (1.219.40).
+- ⚠ Not CE: "15 days" (*2138).
+- Film: the seed of the Sabhā hall (Part 1A).
+
+**AD-21-15 · Mandapāla's debt** · `EXT` · CE 1.220
+- An ascetic sage finds his heavenly worlds closed: men are born in debt — to ritual, to study and to offspring; "you have no children" (1.220.5–14).
+- He becomes a śārṅgaka bird, has four sons by Jaritā (Jaritāri, Sārisṛkva, Stambamitra, Droṇa), leaves them in the egg and goes off with Lapitā (1.220.15–19).
+- When he sees Agni coming he praises Agni and asks him to spare his sons; Agni agrees (1.220.20–32).
+
+**AD-21-16 · Jaritā, the rat-hole and the hawk** · `EXT` (can be a MAIN counterpoint inside the fire) · CE 1.221–1.222
+- Lines (CE): Jaritā: "Whom do I leave, whom do I carry? I'll cover you with my body and die with you." The chicks: "Fly away. If we die you'll have more sons; if you die our line ends."
+- The rat-hole plan. Lines (CE): the chicks: "Better burning than being eaten by a rat."
+- Jaritā says a hawk took the rat, and she blessed the hawk. The chicks: "We don't know that; there may be other rats. Certain death in the hole is worse than uncertain death out here. Who are we to you? You are young and lovely — go and find your husband."
+- She leaves them.
+
+**AD-21-17 · The chicks' hymns** · `EXT` · CE 1.223
+- Each chick hymns Agni. Jaritāri: "the wise man stays awake before the crisis".
+- Lines (CE): Agni to Droṇa: "You are a ṛṣi; what you spoke is brahman. Mandapāla told me of you." Droṇa: "These cats keep troubling us — eat them and their kin." Agni does.
+
+**AD-21-18 · Mandapāla and his two wives** · `EXT` · CE 1.224–1.225.4
+- Mandapāla frets. Lines (CE): Lapitā, jealous: "You're pining for that rival of mine."
+- Jaritā returns, finds the chicks safe and embraces them weeping. The sons ignore Mandapāla. He asks which is the eldest. Lines (CE): Jaritā: "What do you care? Go to your Lapitā of the pretty smile."
+- Lines (CE): Mandapāla: co-wife jealousy is a woman's nature; "even Arundhatī suspected Vasiṣṭha"; never trust a wife once she has sons. Then the sons honour him.
+- Lines (CE): Mandapāla: "I knew Agni had promised, and I knew your mother's dharma and your strength; that is why I did not come." He leaves with his wife and sons (1.225.1–4).
+
+**AD-21-19 · Indra's boons; six days** · `MAIN` · CE 1.225.5–17
+- Agni drinks rivers of fat, is satisfied, and shows himself to Arjuna (1.225.5–6).
+- Lines (CE): Indra descends with the Maruts: "A deed hard even for the immortals. Choose boons." Arjuna asks for all of Indra's weapons.
+- Lines (CE): Indra: "When the blessed Mahādeva is pleased with you, then I will give you all the weapons. I will know the time. For your great tapas I will give them — all the Āgneya, all the Vāyavya, all mine" (1.225.9–12).
+- Kṛṣṇa asks for everlasting friendship with Pārtha; Indra grants it and returns to heaven (1.225.13–14).
+- "Agni burned the forest with its beasts and birds for five and one days" — six days (1.225.15).
+- Lines (CE): Agni: "I am satisfied by you two. I give you leave, heroes: go wherever you wish" (1.225.16–17).
+- ⚠ Not CE: the Pāśupata request (*2159); Agni saying the bow, quivers and chariot are theirs to keep (*2160).
+- Film: Indra's promise pays off in the forest years — Śiva as the Kirāta grants the Pāśupata (3.40–3.41), then Indra's heaven (VA spine).
+
+**AD-21-20 · Three on the riverbank** · `MAIN` · CE 1.225.18–19
+- Arjuna, Vāsudeva and the dānava Maya, all three, walk round and sit down together on a lovely riverbank. End of the Ādi.
+- ⚠ Not CE: Śvetaketu (App. 121).
+- Film: the last CE image of the Ādi; the smoke of Khāṇḍava behind them.

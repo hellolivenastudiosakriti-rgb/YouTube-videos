@@ -62,7 +62,6 @@
 | Item | Where it really is |
 |---|---|
 | Gaṇeśa as Vyāsa's scribe ("my pen must not stop" / "do not write what you do not understand") | In neither the CE nor the BORI apparatus. Ganguli I prints it; it is in Kumbhakonam (L3 ≈ 337–350). Gaṇeśa appears in BORI only as an invocation salutation (*0006, *0009). App. 1 (Brahmā's visit) has no Gaṇeśa |
-| "What is here is elsewhere; what is not here is nowhere" (*yad ihāsti…*) | App. 3 |
 | Vaiśaṃpāyana reciting the epic to humans (in the 1.1 list) | *0030 |
 | Śiva drinking the poison at the churning (hālāhala / kālakūṭa, Nīlakaṇṭha) | App. 9, App. 10; *0268, *0274, *0276. The CE churning has no poison |
 | Aruṇa becoming the Sun's charioteer | *0259/*0260; App. 14 |
@@ -111,6 +110,7 @@
 ### In the CE, and easy to miss
 
 - Nara (Kirīṭin) is given the amṛta to guard (1.17.30), a CE link to Arjuna as Nara.
+- "What is here is elsewhere; what is not here is nowhere" (*yad ihāsti…*) **is CE at 1.56.33**. At 1.1 and 1.2 it is only in the appendix (App. 3, App. 5), so always cite 1.56.33.
 - Śakuntalā bears Bharata "after three full years" (1.68.2; 1.68.58).
 - Karṇa gives his armour and earrings to Indra already in the Ādi (1.104.18–21).
 - Bhīma and Duryodhana are born on the same day (1.114.14).
