@@ -100,7 +100,7 @@
 - *0056: Draupadī says they called her husbands "sesame seeds without oil" and told her to choose another husband.
 - *0066: Draupadī: "for four reasons you must always protect me: kinship, respect, friendship, and your power."
 - *0071: "the son of Mādrī will kill Śakuni" (said in Kṛṣṇa's visit).
-- *0192: Arjuna learns dance and music in Indra's heaven (the CE has Citrasena teaching him gāndharva at 3.164.54, without the dance line).
+- *0192: an extra star passage on Arjuna's dance and music lessons in Indra's heaven. Correction: the CE itself has the dance. At 3.45.6–7 Indra says "learn dance (nṛtta) and song from Citrasena", and Arjuna's own account at 3.164.54 says Citrasena taught him the whole gāndharva. Only the star passage's extra wording is not CE.
 - *0203–*0204: Yudhiṣṭhira's fear of being called to dice again.
 - *0708, *0738: Hanumān blocks the path to protect Bhīma from a curse; "by Sītā's grace divine pleasures come to me here".
 - *0753: Hanumān: "I have put my life-force in my tail."
