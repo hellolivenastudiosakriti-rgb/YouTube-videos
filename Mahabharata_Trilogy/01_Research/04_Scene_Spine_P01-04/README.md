@@ -5,8 +5,8 @@ Step 1 of the screenplay work. Every event of the CE, parva by parva, as numbere
 | File | Parva | CE range | Status |
 |---|---|---|---|
 | `SCENE_SPINE_P01_Adi.md` | Ādi | 1.1–1.225 | done · 278 cards · every verse covered |
-| `SCENE_SPINE_P02_Sabha.md` | Sabhā | 2.1–2.72 | next |
-| `SCENE_SPINE_P03_Vana.md` | Vana (Āraṇyaka) | 3.1–3.299 | to do |
+| `SCENE_SPINE_P02_Sabha.md` | Sabhā | 2.1–2.72 | done · 81 cards · every verse covered |
+| `SCENE_SPINE_P03_Vana.md` | Vana (Āraṇyaka) | 3.1–3.299 | next |
 | `SCENE_SPINE_P04_Virata.md` | Virāṭa | 4.1–4.67 | to do |
 
 ## The card

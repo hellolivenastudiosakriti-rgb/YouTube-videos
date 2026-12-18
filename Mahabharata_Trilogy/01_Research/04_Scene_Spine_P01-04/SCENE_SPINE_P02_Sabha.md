@@ -1,0 +1,507 @@
+# SCENE SPINE · Parva 2 · Sabhā (CE 2.1–2.72)
+
+Every event of the Sabhā Parva constituted text (BORI CE), as numbered scene cards. Built from `../03_Master_Bibles_P01-04/MASTER_BIBLE_P02_Sabha.md` (Part C), which comes from the line-by-line reading notes. Card boundaries, and the few details read directly in the BORI e-text while writing the cards, carry their own verse numbers. Nothing is added from memory.
+
+## How to read a card
+
+```
+SA-06-09 · Title · TAG · CE ref
+- What happens (CE facts only)
+- Lines (CE): words actually spoken in the CE, with the verse
+- ⚠ Not CE: famous versions that are star (*) or Appendix (App.) — do not show
+- Film: a note for the screenplay (not a fact claim)
+```
+
+- **ID:** SA = Sabhā, then act number (as in the master bible), then scene number.
+- **Lines (CE)** are faithful English renderings of the CE wording, shortened where marked "…". They are the only words the film may present as spoken by a character. Connecting lines written for the film must be marked [BRIDGE] in the screenplay and must not state any fact.
+- **Tags** (my suggestion; the final choice is the director's):
+  - `MAIN` — belongs in the theatrical film.
+  - `EXT` — a story inside the story; full storyline kept here for the extended version / series.
+  - `MENTION` — facts, lists, summaries: carried by a line, a caption or an image, not a full scene.
+
+## Totals and checks
+
+- **81 cards** in 7 acts: `MAIN` 74 · `EXT` 4 · `MENTION` 3. The Sabhā is almost all main story; its stories-inside-stories are the divine halls, Jarāsaṃdha's birth, Śiśupāla's birth and Prahlāda's judgement.
+- **Coverage:** every verse of the CE Sabhā, 2.1.1 to 2.72.36, falls inside the CE reference of at least one card (checked by script against the BORI e-text).
+- **Boundaries and added lines:** where the master bible gave no verse, the e-text was read. Lines added from the e-text were checked word by word.
+
+## Ten things the film must not show (popular, but not CE)
+
+| Popular version | CE fact | Card |
+|---|---|---|
+| Jarāsaṃdha torn in two; Kṛṣṇa splits a twig as a signal | Bhīma breaks his back after a spoken hint; fourteen days, not fifteen | SA-02-09/10 |
+| Kṛṣṇa counts Śiśupāla's hundred offences aloud; a chariot duel | He kills him mid-sentence with the discus | SA-04-11 |
+| Vyāsa's thirteen-year prophecy; "never speak harshly" vow | The prophecy is Nārada's, at the exit; the vow is "never refuse a challenge" | SA-07-15, SA-05-10 |
+| Draupadī laughs: "the blind man's son is blind" | The line exists nowhere. Draupadī laughs only in Duryodhana's own telling | SA-05-01, SA-05-05 |
+| "That is no assembly where there are no elders" | Star *0540 | SA-06-10 |
+| Draupadī prays to Govinda; Kṛṣṇa sends endless sarees | The garment keeps reappearing; the CE names no cause | SA-06-15 |
+| Draupadī curses Duryodhana's thigh; all four vows in the hall | Bhīma's thigh vow in the hall; the four vows at the exit | SA-07-02, SA-07-11 |
+| Duryodhana tramples the crown | Star *0568 | SA-07-02 |
+| "Kali entered Yudhiṣṭhira"; the golden-deer verse | App. 40; *0583 | SA-07-09 |
+| Kuntī cries to Kṛṣṇa of Dvārakā | App. 42. She names Śataśṛṅga, Pāṇḍu and Mādrī | SA-07-13 |
+
+---
+
+## Act 1 · The hall and the divine halls (CE 2.1–2.11)
+
+**SA-01-01 · Maya's offer** · `MAIN` · CE 2.1
+- Maya, spared at Khāṇḍava, offers to build something. Arjuna will not take payment for saving his life, but asks him to do something for Kṛṣṇa.
+- Lines (CE): Kṛṣṇa: "Build a sabhā for Dharmarāja that men cannot copy, with divine, āsura and human designs."
+- The hall is to be 10,000 kiṣkus around (2.1.19).
+
+**SA-01-02 · Yudhiṣṭhira drives Kṛṣṇa's chariot** · `MAIN` · CE 2.2
+- Kṛṣṇa leaves for Dvārakā; tears with Subhadrā.
+- Yudhiṣṭhira pushes the charioteer Dāruka aside and drives Kṛṣṇa's chariot himself; Arjuna holds the white fan (2.2.14).
+- ⚠ Not CE: App. 1.
+- Film: a small, strong character beat.
+
+**SA-01-03 · Maya builds the hall** · `MAIN` · CE 2.3
+- Maya goes to Bindusaras, north of Kailāsa near Maināka, and brings back Vṛṣaparvan's materials, Yauvanāśva's gold-studded mace for Bhīma ("equal to a hundred thousand", 2.3.5–6) and Varuṇa's conch Devadatta for Arjuna.
+- 8,000 Kiṃkara rākṣasas guard and carry the hall. A pond of lapis and jewels that kings mistake for floor and fall into (2.3.27–30). Built in 14 months (2.3.34).
+- Film: plant the pond here, long before Duryodhana sees it. "Crystal" (sphāṭika) is the word at 2.43; here it is lapis and jewels.
+
+**SA-01-04 · The opening of the hall** · `MAIN` (short) · CE 2.4
+- 10,000 brāhmaṇas fed; wrestlers and actors for seven nights. Sages present include Vyāsa, Śuka, Vaiśaṃpāyana, Mārkaṇḍeya.
+- Kings present include Śiśupāla with his son (2.4.25) and Drupada (2.4.27). Pradyumna, Sāmba and Sātyaki learn archery from Arjuna. Tumburu and Citrasena perform.
+- ⚠ Not CE: the meat dishes (*0040/*0041).
+
+**SA-01-05 · Nārada's questions on kingship** · `MAIN` (short) / `EXT` (full) · CE 2.5
+- Nārada arrives with Pārijāta, Raivata and Sumukha, and asks Yudhiṣṭhira a long list of "do you…?" questions (2.5.7–113):
+  - counsel is the root of victory; one wise man is worth a thousand fools;
+  - pay soldiers on time; support the widows of soldiers who died for you;
+  - protect a surrendered enemy like a son;
+  - keep tanks full so farming does not depend on rain; seed loans at one per cent;
+  - do not execute an innocent accused of theft out of greed, nor free a thief for money;
+  - the fourteen faults of kings;
+  - "the Vedas bear fruit in the fire-rite, wealth in giving and enjoying, wives in pleasure and sons, learning in conduct."
+- ⚠ Not CE: App. 2.
+- Film: two or three questions are enough in the theatrical cut.
+
+**SA-01-06 · The halls of the gods** · `EXT` · CE 2.6–2.11.42
+- Told by Nārada: Indra's hall (2.7; Hariścandra the only royal sage there); Yama's (2.8; Śaṃtanu and Pāṇḍu are in it, 2.8.22); Varuṇa's (2.9, under water); Kubera's (2.10; Śiva sits there with Umā as Kubera's friend); Brahmā's (2.11; beyond description).
+- ⚠ Not CE: App. 3.
+
+**SA-01-07 · Pāṇḍu's message; Nārada's warning** · `MAIN` · CE 2.11.43–73
+- Lines (CE): Yudhiṣṭhira: "Only one royal sage, Hariścandra, is in Indra's hall — what did he do, that he rivals Śakra? And you saw my father Pāṇḍu in the world of the fathers — how did you meet him, what did he say?" (2.11.43–51).
+- Nārada: Hariścandra conquered the earth on one chariot and performed the Rājasūya; that is why he shines (2.11.52–64).
+- Lines (CE): Pāṇḍu, through Nārada: "You can conquer the earth; your brothers obey you; perform the Rājasūya" (2.11.65–66).
+- Lines (CE): Nārada's warning: the Rājasūya has many obstacles; brahmarākṣasas look for gaps; a war that destroys the earth can follow from a small cause (2.11.68–69).
+- Film: the CE motive for the Rājasūya is a dead father's wish. The warning is the CE's own foreshadowing.
+
+---
+
+## Act 2 · The Rājasūya decision and Jarāsaṃdha (CE 2.12–2.22)
+
+**SA-02-01 · Ajātaśatru sends for Kṛṣṇa** · `MAIN` (short) · CE 2.12
+- "No one hates him, hence Ajātaśatru" (2.12.8). Counsellors, Dhaumya and Dvaipāyana say he is fit for the Rājasūya.
+- He weighs capacity, place, time and cost, then sends the messenger Indrasena for Kṛṣṇa. Lines (CE): "Friends hide faults; you, beyond desire and anger, tell me."
+- ⚠ Not CE: App. 4.
+
+**SA-02-02 · Kṛṣṇa on Jarāsaṃdha** · `MAIN` · CE 2.13
+- Jarāsaṃdha is emperor by birth. His circle: Śiśupāla (his general), Vakra of Karūṣa (2.13.10), Haṃsa and Ḍibhaka, Dantavakra (2.13.12), Purujit, Pauṇḍraka Vāsudeva (who wears Kṛṣṇa's emblem), Bhīṣmaka, and Bhagadatta, "your father's old friend", who bows to Jarāsaṃdha but loves you like a father.
+- Kaṃsa married Jarāsaṃdha's daughters Asti and Prāpti; Kṛṣṇa and Saṃkarṣaṇa killed Kaṃsa. Kaṃsa's widow urged her father to kill her husband's killer (2.13.45).
+- Haṃsa: another king named Haṃsa was killed; on the false report "Haṃsa is dead", Ḍibhaka drowned himself in the Yamunā, and then Haṃsa did too (2.13.33–44).
+- The Yādavas fled west to Kuśasthalī by Raivataka — Dvārakā, a fort "even women could defend": three yojanas, a hundred gates (2.13.54).
+- Lines (CE): "You cannot do the Rājasūya while Jarāsaṃdha lives" (2.13.61). He holds kings at Girivraja like elephants in a lion's cave, to sacrifice them to Mahādeva (2.13.62–64).
+- ⚠ Not CE: "eighteen battles" (*0158); a list of Duryodhana, Karṇa and others to be beaten (*0161).
+- Film: Kṛṣṇa's own past — the flight from Mathurā — told in his own voice.
+
+**SA-02-03 · "Policy in Kṛṣṇa, strength in me, victory in Arjuna"** · `MAIN` · CE 2.14
+- Yudhiṣṭhira prefers peace.
+- Lines (CE): Bhīma: "Policy in Kṛṣṇa, strength in me, victory in Arjuna" (2.14.7–9).
+- Kṛṣṇa: five past emperors; 86 kings are held, 14 more to come, then the sacrifice (2.14.19).
+
+**SA-02-04 · "The ochre robe is easy to take later"** · `MAIN` · CE 2.15–2.16.9
+- Lines (CE): Yudhiṣṭhira: "I think of Bhīma and Arjuna as my two eyes and of Janārdana as my mind; without mind and eyes, what life is there?" (2.15.2). He would give the Rājasūya up.
+- Lines (CE): Arjuna: "The ochre robe is easy to take later; we want empire for you" (2.15.16).
+- Kṛṣṇa backs Arjuna: by policy, close to the enemy's body, they can win (2.16.1–9).
+
+**SA-02-05 · Jarāsaṃdha's birth: the two halves** · `EXT` (can be a short MAIN flashback) · CE 2.16.10–2.17
+- Yudhiṣṭhira asks who Jarāsaṃdha is (2.16.10).
+- King Bṛhadratha, two Kāśi wives, no son. The sage Caṇḍakauśika gives him a mango; the wives halve it and each bears half a body. The halves are left at a crossroads; the rākṣasī Jarā joins them; the child roars; Jarā returns him.
+- Lines (CE): Jarā: "I am only the instrument." The name: "joined by Jarā". Prophecy: he will see Rudra Mahādeva in person (2.17.19).
+- ⚠ Not CE: the eight boons (*0180); Jarā worshipped as house-goddess (*0185); the mace thrown 99 yojanas to Mathurā (*0197).
+
+**SA-02-06 · Three snātakas set out** · `MAIN` · CE 2.18
+- "Haṃsa and Ḍibhaka are dead; he must be beaten hand to hand."
+- Lines (CE): Kṛṣṇa: "Policy in me, strength in Bhīma; give me Bhīma and Arjuna as a pledge."
+- They go in snātaka dress via Kurujāṅgala, Gaṇḍakī, Sarayū, Mithilā, Gaṅgā and Śoṇa to Goratha hill.
+
+**SA-02-07 · Girivraja: in by no door** · `MAIN` · CE 2.19
+- Five hills; drums made from the hide of a bull-shaped being. They break the ancient Caitya peak, enter by no door, and take garlands by force from the garland-makers.
+- Jarāsaṃdha rises to honour snātakas, even at midnight.
+- Lines (CE): Jarāsaṃdha: "Snātakas don't wear garlands; you have bowstring scars; who are you?" Kṛṣṇa: "An enemy's house by no door, a friend's by the door."
+- ⚠ Not CE: "silent till midnight" (*0221).
+
+**SA-02-08 · "Human sacrifice has never been seen"** · `MAIN` · CE 2.20
+- Lines (CE): Kṛṣṇa: "You seized kings to offer to Rudra; human sacrifice has never been seen… I am Śauri Hṛṣīkeśa; these are the Pāṇḍavas; fight or free them."
+- Jarāsaṃdha has his son Sahadeva consecrated (2.20.29).
+- Kṛṣṇa will not kill him himself, honouring Brahmā's command (2.20.32–34).
+- ⚠ Not CE: the "cowherd" taunt (App. 5); App. 6.
+
+**SA-02-09 · Fourteen days and nights** · `MAIN` · CE 2.21
+- Jarāsaṃdha chooses Bhīma (2.21.3). A priest brings herbs; he takes off his crown.
+- From the first day of Kārttika, day and night without rest; on the night of the 14th the Magadhan stops, exhausted (2.21.17–18).
+- Lines (CE): Kṛṣṇa: "A tired enemy should not be pressed fully; fight him evenly" (2.21.20–21). Bhīma reads this as the opening.
+- ⚠ Not CE: maces and the coward taunt (*0242); wrestling holds (App. 7); "fifteen days" (*0249/*0250); Bhīma revived by Vāyu (*0251); Kṛṣṇa splitting a twig as a signal (*0253).
+
+**SA-02-10 · The kill; the freed kings** · `MAIN` · CE 2.22
+- Bhīma lifts him, whirls him a hundred times, breaks his back, crushes him and roars (2.22.5–6); women miscarry at the sound.
+- The body is left at the palace gate at night "as if asleep" (2.22.10).
+- Kṛṣṇa yokes Jarāsaṃdha's chariot (once Indra's); Garuḍa comes onto the banner. The kings are freed and pledged to the Rājasūya. Jarāsaṃdha's son Sahadeva is made king of Magadha. Kṛṣṇa leaves for Dvārakā in that chariot (2.22.54).
+- ⚠ Not CE: Jarāsaṃdha split into two halves (*0256–*0258, App. 8); the cremation (App. 9); App. 10.
+- Film: a broken back, not a torn body.
+
+---
+
+## Act 3 · The four conquests (CE 2.23–2.29)
+
+**SA-03-01 · Arjuna proposes; Bhagadatta** · `MAIN` · CE 2.23
+- Arjuna proposes the conquest (2.23.3–4): Arjuna north, Bhīma east, Sahadeva south, Nakula west.
+- Bhagadatta of Prāgjyotiṣa fights Arjuna eight days, then laughs.
+- Lines (CE): Bhagadatta: "I am Indra's friend and cannot stand before you; what do you want, son?" Arjuna: "You are my father's friend, so I ask; I don't command."
+- ⚠ Not CE: Vyāsa assigning the directions (App. 11).
+
+**SA-03-02 · Arjuna north: the land no one may see** · `MAIN` (montage) · CE 2.24–2.25
+- Kulūta, Kāśmīra, Trigarta, Siṃhapura, Bāhlīkas, Daradas and Kāmbojas, Ṛṣikas ("like the war of gods and demons", 2.24.25); parrot- and peacock-coloured horses; Kiṃpuruṣas, Guhyakas, Lake Mānasa, Gandharva horses.
+- Lines (CE): at Uttara Harivarṣa huge gatekeepers stop him: "This land cannot be conquered; no human body can see anything here; no war is fought here." Arjuna: "I won't enter; give tribute." They give divine cloth, ornaments and hides (2.25.7–16).
+- ⚠ Not CE: a tour of Meru and the varṣas (App. 12).
+
+**SA-03-03 · Bhīma east: Śiśupāla's welcome; Karṇa beaten** · `MAIN` (montage) · CE 2.26–2.27
+- The Pāñcālas by conciliation. Sudharman of Daśārṇa fights him without weapons; Bhīma makes him his commander (2.26.5–6).
+- Śiśupāla receives Bhīma kindly and hosts him thirty nights (2.26.11–16).
+- Kosala, Ayodhyā, Kāśi, Videha, Kirātas; Jarāsaṃdha's son made tributary (2.27.16); Bhīma fights and defeats Karṇa (2.27.16–18); Pauṇḍra Vāsudeva; Vaṅga, Tāmralipta, the sea-coast peoples.
+- Film: Śiśupāla's warmth here is a CE contrast with his rage at the Rājasūya. Bhīma beating Karṇa is CE.
+
+**SA-03-04 · Sahadeva south: King Nīla and Agni** · `MAIN` (montage) · CE 2.28.1–49
+- Śūrasenas, Matsyas, Dantavakra, Kuntibhoja, Jambhaka's son (2.28.7), Vinda and Anuvinda of Avanti.
+- Māhiṣmatī: Agni helps King Nīla and Sahadeva's army burns (2.28.13–15). Why: Agni, in a brāhmaṇa's form, was caught as an adulterer and punished by the king; his boon: the city is protected, and its women are "free" (2.28.17–25).
+- Sahadeva sits on kuśa grass; the fire does not pass him. Lines (CE): Agni: "It was a test" (2.28.31–34).
+- Rukmin and Bhīṣmaka accept, "looking to Vāsudeva" (2.28.40–42); southern kingdoms by envoys (2.28.47–49), including the words antākhī and romā (2.28.49).
+- ⚠ Not CE: Nīla's daughter (*0299–*0301); Bhīṣmaka fighting 2 days, Kiṣkindhā with the monkeys Mainda and Dvivida (App. 13).
+- Film: "Antioch and Rome" is a modern reading of 2.28.49, not the text's claim. Do not caption it as fact.
+
+**SA-03-05 · Vibhīṣaṇa sends tribute** · `MAIN` (short) · CE 2.28.50–55
+- From Bharukaccha Sahadeva sends envoys to Vibhīṣaṇa, who accepts "as the work of Time" and sends jewels (2.28.50–53).
+- ⚠ Not CE: Ghaṭotkaca's journey to Laṅkā (*0309–*0311, App. 15).
+
+**SA-03-06 · Nakula west** · `MENTION` · CE 2.29
+- Rohītaka, Marubhūmi, Śibis, Trigartas, Mālavas, Pañcanada. He sends to Vāsudeva, who accepts with ten kingdoms (2.29.12). His uncle Śalya receives him with affection (2.29.13). 10,000 camels carry the treasure (2.29.17).
+
+---
+
+## Act 4 · The Rājasūya and Śiśupāla (CE 2.30–2.42)
+
+**SA-04-01 · Kṛṣṇa arrives; the priests** · `MAIN` (short) · CE 2.30
+- The kingdom thrives. Kṛṣṇa arrives with wealth, having put Ānakadundubhi (Vasudeva) over his army (2.30.12).
+- Lines (CE): Yudhiṣṭhira: "Consecrate yourself, or let me." Kṛṣṇa: "You deserve it; give me any task."
+- Priests: Vyāsa as brahman, Susāman as chanter, Yājñavalkya as adhvaryu, Paila with Dhaumya as hotṛ (2.30.33–35). All four varṇas invited.
+- ⚠ Not CE: App. 16; Ghaṭotkaca sent to Laṅkā (App. 17).
+
+**SA-04-02 · The guests** · `MENTION` · CE 2.31
+- Dhṛtarāṣṭra, Bhīṣma, Vidura, Duryodhana and his brothers, Subala and Śakuni (2.31.6), Karṇa (2.31.7), Śalya, Somadatta, Bhūriśravas, Aśvatthāman, Kṛpa, Droṇa, Jayadratha, Drupada, Bhagadatta, Pauṇḍraka, Virāṭa with his sons (2.31.13), Śiśupāla with his son (2.31.14), Balarāma and the Vṛṣṇi princes.
+
+**SA-04-03 · Who does what** · `MENTION` · CE 2.32
+- Duḥśāsana: food. Aśvatthāman: the brāhmaṇas. Saṃjaya: the kings. Bhīṣma and Droṇa: oversight. Kṛpa: gifts. Vidura: spending. Duryodhana: receiving the tribute.
+- ⚠ Not CE: Kṛṣṇa washing the brāhmaṇas' feet (*0347); Karṇa as treasurer (*0348).
+- Film: Duryodhana receiving every gift with his own hands is the root of 2.47–2.49.
+
+**SA-04-04 · The first honour goes to Kṛṣṇa** · `MAIN` · CE 2.33
+- Nārada, seeing all the kṣatriyas gathered, privately remembers that Nārāyaṇa was born to destroy them (2.33.11–20).
+- Lines (CE): Bhīṣma: six deserve the arghya — teacher, priest, kinsman, snātaka, friend, king (2.33.22–25). He names Kṛṣṇa.
+- Sahadeva offers it (2.33.30).
+
+**SA-04-05 · Śiśupāla objects and walks out** · `MAIN` · CE 2.34
+- Lines (CE): Śiśupāla: if age, Vasudeva; if kin, Drupada; if teacher, Droṇa; if priest, Dvaipāyana (2.34.6–9). "A dog eating the oblation in a lonely place" (2.34.19).
+- He walks out with other kings (2.34.23).
+- Film: only these four names are in the CE list. "Cowherd" comes later (2.38.6).
+
+**SA-04-06 · Bhīṣma: why Kṛṣṇa** · `MAIN` (short) · CE 2.35
+- Lines (CE): Bhīṣma: Kṛṣṇa has beaten every king here; worthy in knowledge and strength; "Śiśupāla is a boy".
+- ⚠ Not CE: Bhīṣma's full account of Kṛṣṇa's avatāras and childhood deeds (App. 21, 1,662 lines).
+
+**SA-04-07 · Sahadeva's foot** · `MAIN` · CE 2.36
+- Lines (CE): Sahadeva: "Whoever cannot bear Kṛṣṇa honoured by me — I put this foot on all your heads" (2.36.2–3).
+- Flowers fall; Nārada shakes his black deerskin. Śiśupāla rallies kings to wreck the sacrifice.
+- Film: the quietest brother's one challenge. CE.
+
+**SA-04-08 · The insults; Bhīma held back** · `MAIN` · CE 2.37–2.39
+- Lines (CE): Bhīṣma: "Dogs bark at a sleeping lion; Kṛṣṇa wants to take back the energy that is in Śiśupāla" (2.37.11–13).
+- Lines (CE): Śiśupāla to Bhīṣma: "eunuch" (2.38.2); Pūtanā, the cart, Govardhana "an anthill" (2.38.9); "cowherd" (2.38.6); "killer of a cow and a woman" (2.38.15); Ambā (2.38.21); the fable of the old haṃsa who preached dharma and ate the eggs (2.38.30–40).
+- Bhīma leaps up; Bhīṣma holds him back (2.39.10–15).
+- Film: "eunuch", Ambā and the haṃsa fable are three separate barbs.
+
+**SA-04-09 · Śiśupāla's birth: the hundred offences** · `EXT` (can be told in one line) · CE 2.40
+- Born with three eyes and four arms. A voice: his killer is the one on whose lap the extra arms fall. They fall on Kṛṣṇa's lap.
+- Kṛṣṇa promises his aunt to forgive a hundred offences (2.40.1–22).
+- ⚠ The CE does not name Śiśupāla's mother here (not "Śrutaśravā"); she is his mother and Kṛṣṇa's father's sister.
+
+**SA-04-10 · "Challenge Kṛṣṇa if you want to die"** · `MAIN` (short) · CE 2.41
+- Lines (CE): Śiśupāla praises Karṇa only as "lord of Vaṅga and Aṅga, equal to Indra, a great bowman" (2.41.9).
+- Lines (CE): Bhīṣma: "Challenge Kṛṣṇa if you want to die" (2.41.31–33).
+- ⚠ Not CE: Karṇa's earrings and armour and his wrestling win over Jarāsaṃdha in this speech (*0392); the long list of kings (App. 23).
+
+**SA-04-11 · The charge-sheet and the discus** · `MAIN` · CE 2.42.1–29
+- Lines (CE): Kṛṣṇa: Śiśupāla burned Dvārakā while Kṛṣṇa was at Prāgjyotiṣa; killed Bhoja princes at Raivataka; stole his father's sacrificial horse; abducted Babhru's wife; carried off Bhadrā of Vaiśālī in disguise; he wanted Rukmiṇī (2.42.5–11). "For my aunt's sake I have borne great pain… this offence I cannot forgive" (2.42.12–14).
+- Lines (CE): Śiśupāla laughs: "Forgive me or not" (2.42.17–20).
+- As he is still speaking, Kṛṣṇa cuts off his head with the discus (2.42.21).
+- A radiance rises from the body and enters Kṛṣṇa (2.42.22–24). Rain from a clear sky; earthquake.
+- ⚠ Not CE: a chariot duel with Kṛṣṇa bleeding (App. 28); Kṛṣṇa counting the hundred aloud and calling the discus (*0397–*0401).
+- Film: he dies mid-sentence. No count, no duel.
+
+**SA-04-12 · The sacrifice completed; Duryodhana stays** · `MAIN` (short) · CE 2.42.30–60
+- Yudhiṣṭhira gives Śiśupāla funeral honours and crowns his son (2.42.30–31). Kṛṣṇa guards the sacrifice to the end.
+- Escorts for the departing kings; Kṛṣṇa leaves; Yudhiṣṭhira follows on foot.
+- Duryodhana and Śakuni stay on in the hall (2.42.60).
+- ⚠ Not CE: the son named Dhṛṣṭaketu here; Vyāsa's thirteen-year prophecy, the dream of Śiva and Yudhiṣṭhira's vow never to speak harshly (App. 30). The e-text goes from 2.42.60 straight to 2.43.1.
+
+---
+
+## Act 5 · Duryodhana's humiliation and the invitation (CE 2.43–2.52)
+
+**SA-05-01 · The hall of illusions** · `MAIN` · CE 2.43.1–12
+- Duryodhana takes a crystal floor for water and lifts his robe; then falls into a real pool.
+- The servants laugh and bring fresh clothes on the king's order (2.43.6). Bhīma, Arjuna and both twins laugh (2.43.7).
+- He strikes his forehead on a door that looks open (2.43.10).
+- ⚠ Not CE: more gags (*0420, *0424); "the blind man's son is blind" (in neither the CE, the stars nor the appendix).
+- Film: in the narrator's CE account, Draupadī is not among those who laugh. See SA-05-05.
+
+**SA-05-02 · "Fire, poison or water"** · `MAIN` · CE 2.43.13–36
+- Duryodhana leaves, burning at the Pāṇḍavas' fortune and the kings at their command.
+- Lines (CE): to Śakuni: he will enter fire, take poison or drown (2.43.27); "fate is supreme" (2.43.32).
+
+**SA-05-03 · Śakuni's plan** · `MAIN` · CE 2.44
+- Lines (CE): Śakuni: "Yudhiṣṭhira loves dice but cannot play; I have no equal; ask Dhṛtarāṣṭra" (2.44.18–22).
+
+**SA-05-04 · The son threatens death; the hall is ordered** · `MAIN` · CE 2.45
+- Duryodhana lists the tribute to his father (88,000 snātakas, each with thirty slave-girls, 2.45.17). Dhṛtarāṣṭra: consult Vidura. Duryodhana threatens suicide.
+- A hall of a thousand pillars and a hundred doors is ordered (2.45.46). Vidura sees "the door of Kali" (2.45.50).
+
+**SA-05-05 · Duryodhana's own telling: who laughed** · `MAIN` · CE 2.46
+- Bhīma laughed at the pool (2.46.27).
+- Lines (CE): Duryodhana: "Kṛṣṇa laughed loudly with Pārtha, and Draupadī with the women" (2.46.30).
+- Lines (CE): the twins held him at the door; Sahadeva said, "This is the door, this way" (2.46.33–34).
+- Film: 2.46.30 is the only CE place where Draupadī laughs, and it is Duryodhana's claim. "Kṛṣṇa" may be Arjuna (also called Kṛṣṇa); Kṛṣṇa had already left. If the film shows Draupadī laughing, it is staging Duryodhana's version and should look like his memory.
+
+**SA-05-06 · The tribute** · `MAIN` (montage) · CE 2.47–2.48
+- Ant-gold (2.48.4); Drupada's whole kingdom offered (2.48.28–29); Kāmbojas, Cīnas, Hūṇas, Śakas (2.47.19).
+- Draupadī ate only after checking that everyone, down to the hunchbacks and dwarfs, had eaten (2.48.41).
+- Two peoples paid no tribute: the Pāñcālas (by marriage) and the Andhaka-Vṛṣṇis (by friendship) (2.48.42).
+- ⚠ No Laṅkā in 2.47–2.48.
+
+**SA-05-07 · The consecration, as Duryodhana saw it** · `MAIN` · CE 2.49
+- Gifts: Śiśupāla the anukarṣa; Ekalavya the sandals; Śalya the sword (2.49.5–9). Sātyaki holds the umbrella; Arjuna and Bhīma the fans (2.49.13).
+- Kṛṣṇa consecrates Yudhiṣṭhira with Varuṇa's conch (2.49.14–15).
+- Lines (CE): Duryodhana: at the conch-blast kings fainted; Dhṛṣṭadyumna, the Pāṇḍavas, Sātyaki and Keśava laughed at them and at me (2.49.18–19). "Like a yoke tied backwards by a blind man" (2.49.24).
+- Film: Ekalavya, thumbless, brings sandals to the Pāṇḍava king. CE.
+
+**SA-05-08 · "I'll win their fortune or die"** · `MAIN` (short) · CE 2.50
+- Lines (CE): Duryodhana: a king's conduct differs from the world's; Indra beheaded Namuci after a pact (2.50.20); "I'll win their fortune or die" (2.50.27).
+
+**SA-05-09 · "The dice are my arrows"** · `MAIN` · CE 2.51
+- Lines (CE): Śakuni: "The stakes are my bows, the dice my arrows" (2.51.3).
+- The hall of a thousand pillars and a hundred doors, a krośa each way, is built (2.51.17).
+- Lines (CE): Dhṛtarāṣṭra: "The world turns under the Ordainer."
+
+**SA-05-10 · Vidura's invitation; the vow** · `MAIN` · CE 2.52
+- Vidura at Indraprastha: "a friendly game". Lines (CE): Yudhiṣṭhira: "Dice breeds quarrel."
+- The players: Śakuni, Viviṃśati, Citrasena, Satyavrata, Purumitra, Jaya (2.52.13).
+- Lines (CE): Yudhiṣṭhira: "Challenged, I never turn back" (2.52.16).
+- He goes with the women, Draupadī first. Dhṛtarāṣṭra's daughters-in-law are not pleased to see Draupadī's splendour (2.52.32).
+- Film: this is Yudhiṣṭhira's CE vow. "Never speak harshly" is App. 30.
+
+---
+
+## Act 6 · The first game and Draupadī in the hall (CE 2.53–2.62)
+
+**SA-06-01 · "My uncle plays for me"** · `MAIN` · CE 2.53.1–21
+- Lines (CE): Yudhiṣṭhira: cheating at dice is sinful; there is no kṣatriya valour in it. Śakuni: "If you are afraid, withdraw."
+- The vow again (2.53.13).
+- Lines (CE): Duryodhana: "I'll put up the stakes; my uncle plays for me" (2.53.15). Yudhiṣṭhira objects that this is unequal but lets it go on (2.53.16).
+- Bhīṣma, Droṇa, Kṛpa and Vidura enter, "not pleased" (2.53.17–21).
+
+**SA-06-02 · Stakes one to ten: "Won"** · `MAIN` (montage) · CE 2.53.22–2.54.29
+- Each throw ends in Śakuni's "Won!":
+  1. a pearl necklace (2.53.22);
+  2. 100 jars of gold (2.54.2);
+  3. the royal chariot with eight horses (2.54.4–6);
+  4. 1,000 elephants (2.54.8–10);
+  5. 100,000 slave-women (2.54.12–14);
+  6. as many male slaves (2.54.16–17);
+  7. as many chariots (2.54.19–20);
+  8. the Gandharva horses Citraratha gave Arjuna (2.54.22);
+  9. carts, chariots and horses by the ten thousand, and 60,000 warriors (2.54.24–26);
+  10. 400 treasure chests (2.54.28).
+
+**SA-06-03 · Vidura: "Let Śakuni go back where he came from"** · `MAIN` · CE 2.55–2.57
+- Lines (CE): Vidura to Dhṛtarāṣṭra: Duryodhana howled like a jackal at birth; the Yādavas gave up Kaṃsa; "let Arjuna restrain him"; the birds that spat gold; "let the mountaineer Śakuni go back where he came from" (2.56.10).
+- Lines (CE): Duryodhana to Vidura: "Go where you like — an unchaste woman leaves however well kept" (2.57.12).
+
+**SA-06-04 · Wealth, cattle, kingdom, ornaments** · `MAIN` (montage) · CE 2.58.1–10
+- 11. countless wealth (2.58.3); 12. cattle, goats and sheep "east of the Sindhu" (2.58.5); 13. city, country and land (2.58.7); 14. the princes' ornaments (2.58.9).
+
+**SA-06-05 · The brothers, then himself** · `MAIN` · CE 2.58.11–30
+- 15. Nakula (2.58.11); 16. Sahadeva (2.58.14).
+- Lines (CE): Śakuni: "You value Bhīma and Arjuna more." Yudhiṣṭhira: "You try to divide us."
+- 17. Arjuna (2.58.20); 18. Bhīma (2.58.23–24); 19. himself (2.58.27).
+- Lines (CE): Śakuni: "This was the worst thing you did, to lose yourself; when wealth is still left, losing oneself is wicked" (2.58.29).
+
+**SA-06-06 · "Stake her and win yourself back"** · `MAIN` · CE 2.58.31–37
+- Lines (CE): Śakuni: "There is still your beloved queen, one stake not lost. Stake Kṛṣṇā and win yourself back" (2.58.31).
+- Lines (CE): Yudhiṣṭhira describes her as he stakes her: neither short nor tall, neither too dark nor too fair, eyes and fragrance of the autumn lotus; the last to sleep and the first to wake (2.58.32–37).
+- Film: he describes her with love while losing her.
+
+**SA-06-07 · "Won": the hall reacts** · `MAIN` · CE 2.58.38–43
+- The hall is shaken; the elders cry "shame". Bhīṣma, Droṇa and Kṛpa sweat; Vidura holds his head like a dead man (2.58.40).
+- Dhṛtarāṣṭra keeps asking "what's won, what's won?" and cannot hide his delight (2.58.41).
+- Karṇa exults with Duḥśāsana and the others (2.58.42). Śakuni, flushed with victory, says "Won!" without a thought and takes up the dice again (2.58.43).
+
+**SA-06-08 · "Bring her to sweep"** · `MAIN` · CE 2.59
+- Lines (CE): Duryodhana: "Bring Draupadī to sweep the house."
+- Lines (CE): Vidura: "She was staked by a king who was no longer his own master" (2.59.4).
+
+**SA-06-09 · "Whom did you lose first?"** · `MAIN` · CE 2.60.1–13
+- The usher Prātikāmin goes (2.60.1–4).
+- Lines (CE): Draupadī: "Which prince stakes his wife?… Go to the hall and ask the gambler: whom did you lose first — yourself or me?" (2.60.5–7).
+- Yudhiṣṭhira sits as if lifeless and does not answer (2.60.8–9). Lines (CE): Duryodhana: "Let her come here and ask it herself" (2.60.10).
+- Lines (CE): the usher, frightened, goes back: "The courtiers summon you, princess; I think the end of the Kauravas has come. A small man does not guard his fortune, since you are coming to the hall" (2.60.11–12). Draupadī: "So the Ordainer has decreed… dharma alone is highest; guarded, it will bring us peace" (2.60.13).
+
+**SA-06-10 · Dragged by the hair** · `MAIN` · CE 2.60.14–39
+- Yudhiṣṭhira sends a messenger she trusts (2.60.14). "In one garment, her waist-cloth low, weeping, in her period, Pāñcālī came to the hall and stood before her father-in-law" (2.60.15).
+- Duryodhana sends Duḥśāsana. Lines (CE): Duḥśāsana: "Come, come, Pāñcālī, you are won" (2.60.20). She runs toward the old king's women; he drags her by the hair (2.60.21–22).
+- Lines (CE): Draupadī: "I am in my period; I have one garment; you cannot take me to the hall" (2.60.25). Duḥśāsana: "Call on Kṛṣṇa, Jiṣṇu, Hari and Nara to save you" (2.60.26); "in your period, in one cloth or naked — you were won at dice and are a slave" (2.60.27).
+- Hair loose, half her garment fallen, she speaks to the elders: "I cannot stand like this before my gurus" (2.60.28–29).
+- Her sidelong glance hurts her husbands more than the lost kingdom (2.60.35–36). Karṇa laughs aloud and applauds (2.60.38).
+- ⚠ Not CE: "That is no assembly where there are no elders" (*0540); "Govinda, dweller in Dvārakā" here (*0535).
+- Film: the CE has a knot. 2.60.15 brings her to the hall after Yudhiṣṭhira's message, yet 2.60.16–24 has Duḥśāsana drag her there from the women's quarters. Decision needed (e.g. 2.60.15 describes her state as she arrives, dragged). Mark the staging [BRIDGE].
+
+**SA-06-11 · Bhīṣma: "Dharma is subtle"** · `MAIN` · CE 2.60.40–47
+- Lines (CE): Bhīṣma: "Because dharma is subtle I cannot answer your question properly. A man without property cannot stake another's; yet a wife is under her husband" (2.60.40). Yudhiṣṭhira would give up the whole earth but not truth (2.60.41). Śakuni has no equal at dice (2.60.42).
+- Lines (CE): Draupadī: the king was summoned by skilled, wicked cheats, and his pure heart did not see the trick; these Kurus stand in the hall, masters of sons and daughters-in-law — "weigh all my words and answer my question properly" (2.60.43–45).
+- She weeps, looking again and again at her husbands (2.60.46–47).
+
+**SA-06-12 · "Sahadeva, bring fire"** · `MAIN` · CE 2.61.1–10
+- Lines (CE): Bhīma: "Sahadeva, bring fire; I'll burn his arms" (2.61.1–6).
+- Lines (CE): Arjuna: "You never spoke like this before, Bhīma; cruel enemies have surely destroyed your regard for dharma (2.61.7)… The king was challenged by enemies and, remembering the kṣatriya code, played at their will; that is our great glory" (2.61.9).
+- Lines (CE): Bhīma: "… Dhanaṃjaya, I would have burned both his arms together in the blazing fire, by force" (2.61.10).
+
+**SA-06-13 · Vikarṇa: "I hold her not won"** · `MAIN` · CE 2.61.11–25
+- Lines (CE): Vikarṇa: "Kings, answer what Yājñasenī asked; if we do not, hell comes to us at once" (2.61.12). The four vices of kings; she is wife to all five; she was staked after he had lost himself; it was Śakuni who named her — "I hold her not won" (2.61.11–24).
+- A great roar rises in the hall (2.61.25).
+
+**SA-06-14 · Karṇa: "a bandhakī; strip them"** · `MAIN` · CE 2.61.26–39
+- Karṇa, faint with anger (2.61.26). Lines (CE): "You tear yourself apart from sheer childishness, a boy speaking in the hall as if you were an elder (2.61.29). She was named in words and allowed by the Pāṇḍavas (2.61.33). One husband is ordained for a woman by the gods; she has many — a bandhakī (2.61.35). Bringing her to the hall is no wonder, in one garment or even naked (2.61.36). Duḥśāsana, strip the Pāṇḍavas and Draupadī of their clothes" (2.61.38).
+- Hearing it, the Pāṇḍavas throw off their own upper garments and sit (2.61.39).
+
+**SA-06-15 · The garment** · `MAIN` · CE 2.61.40–42
+- Duḥśāsana pulls at Draupadī's garment by force in the middle of the hall (2.61.40). As it is pulled, another garment of the same kind appears, many times (2.61.41).
+- ⚠ Not CE: her prayer to Govinda; Kṛṣṇa leaving his seat and coming; "Dharma covered her"; "108 garments"; garments of many colours (*0542–*0553).
+- Film: the CE names no agent and no prayer. Showing Kṛṣṇa or Dharma is staging star text. The film can keep the image and leave the cause unshown.
+
+**SA-06-16 · Bhīma's blood vow; Duḥśāsana sits down** · `MAIN` · CE 2.61.43–50
+- Lines (CE): Bhīma: if I do not tear open this man's chest in battle and drink his blood, may I not reach my fathers' world (2.61.43–46).
+- Duḥśāsana, tired and ashamed, sits down (2.61.48).
+- Cries of "fie!" in the hall; "the Kauravas do not answer the question" (2.61.49–50).
+
+**SA-06-17 · Vidura: Prahlāda and Sudhanvan** · `EXT` (Vidura's appeal is MAIN) · CE 2.61.51–80
+- Vidura raises his arms and silences the hall. Lines (CE): whoever does not answer a question takes half the sin.
+- His tale: Prahlāda, asked to judge between his son Virocana and Sudhanvan, judges truly against his own son (2.61.52–80).
+
+**SA-06-18 · "Take the slave home"** · `MAIN` · CE 2.61.81–82
+- The kings say nothing. Lines (CE): Karṇa: "Duḥśāsana, take the slave home" (2.61.81).
+- She trembles, ashamed, crying out to the Pāṇḍavas (2.61.82).
+
+**SA-06-19 · "Wife of the Pāṇḍavas, sister of Dhṛṣṭadyumna, friend of Vāsudeva"** · `MAIN` · CE 2.62
+- Lines (CE): Draupadī: "I have not yet greeted the elders"; "kings saw me only once, at my svayaṃvara"; "wife of the Pāṇḍavas, sister of Dhṛṣṭadyumna, friend of Vāsudeva" (2.62.10).
+- Lines (CE): Bhīṣma: "What a strong man calls dharma is taken as dharma… Yudhiṣṭhira is the authority" (2.62.15, 21).
+- Duryodhana: let the four brothers say he is not their master. Bhīma: "Bound by dharma, held back by Arjuna." The elders: "Forbear."
+
+---
+
+## Act 7 · The thigh, the boons, the second game, the exile (CE 2.63–2.72)
+
+**SA-07-01 · Karṇa: "Choose another husband"** · `MAIN` · CE 2.63.1–9
+- Lines (CE): Karṇa: "A slave, a student and a dependent woman own nothing; choose another husband who won't gamble you away" (2.63.1–5).
+- Lines (CE): Bhīma: "I am not angry with the sūta's son; this is truly the slave's dharma" (2.63.7).
+
+**SA-07-02 · The thigh** · `MAIN` · CE 2.63.10–15
+- Duryodhana bares his left thigh to Draupadī (2.63.10–12).
+- Lines (CE): Bhīma: "May I not reach my fathers' world if I do not break that thigh with my mace in battle" (2.63.14). Flames come from every opening of his body (2.63.15).
+- ⚠ Not CE: Duryodhana trampling the crown (*0568); Draupadī's thigh curse, all four brothers' vows here, the flower shower, Arjuna rising to kill (App. 38).
+
+**SA-07-03 · "Wealth won in a dream"** · `MAIN` · CE 2.63.16–21
+- Lines (CE): Vidura: "See the great danger from Bhīma… wealth staked by one who is not master is wealth won in a dream" (2.63.16–19).
+- Lines (CE): Arjuna: "Whose master is a man who has lost himself?" (2.63.21).
+
+**SA-07-04 · The jackal in the fire-chamber** · `MAIN` · CE 2.63.22–26
+- A jackal howls in Dhṛtarāṣṭra's fire-chamber; asses bray back, and fierce birds on every side (2.63.22). Vidura and Subala's daughter hear it (2.63.22–23). Bhīṣma, Droṇa and Kṛpa cry "svasti".
+- Gāndhārī and Vidura tell the king (2.63.24). Lines (CE): Dhṛtarāṣṭra: "You are lost, Duryodhana, ill-bred fool, who in the hall of the Kuru elders speak so to a woman — above all to Draupadī, a lawful wife" (2.63.25).
+
+**SA-07-05 · The boons** · `MAIN` · CE 2.63.27–36
+- Lines (CE): Dhṛtarāṣṭra: "Choose a boon, Pāñcālī" (2.63.27).
+- (1) Yudhiṣṭhira free, "so that my son Prativindhya is not called a slave's son"; (2) the four brothers free, with chariots and bows; (3) a third refused: "Greed destroys dharma; a vaiśya may ask one boon, a kṣatriya woman two, a king three, a brāhmaṇa a hundred" (2.63.34–35).
+- Lines (CE): Draupadī: "My husbands, brought low, have crossed over; they will find good fortune by their own good deeds" (2.63.36).
+
+**SA-07-06 · "Draupadī became their boat"** · `MAIN` · CE 2.64
+- Lines (CE): Karṇa: "Draupadī became the boat for the drowning Pāṇḍavas" (2.64.1–3).
+- Lines (CE): Bhīma: Devala's three lights — offspring, deeds, learning — dimmed by this insult. Arjuna: the best do not answer harsh words.
+- Lines (CE): Bhīma: "Let me kill them all here." Smoke and sparks come from his ears. Yudhiṣṭhira: "Don't" (2.64.10–16).
+- Film: Karṇa's line echoes 1.2.102; see AD-02-04.
+
+**SA-07-07 · Dhṛtarāṣṭra gives it all back** · `MAIN` · CE 2.65
+- Lines (CE): Dhṛtarāṣṭra: "I let the game go on to see our friends and my sons' strength" (2.65.12). "The axe falls on wood, not on stone."
+- They leave for Khāṇḍavaprastha.
+
+**SA-07-08 · Duryodhana's new stake; Gāndhārī's plea** · `MAIN` · CE 2.66
+- Lines (CE): Duḥśāsana: "The old man threw away what we won." Duryodhana: Bṛhaspati says kill enemies by any means; Arjuna is already handling Gāṇḍīva.
+- The new stake: twelve years in the forest, the thirteenth unrecognised among people, twelve more if found (2.66.17–20).
+- Droṇa, Somadatta, Bāhlīka, Vidura, Aśvatthāman, Yuyutsu, Bhūriśravas, Bhīṣma and Vikarṇa all say "no more dice" (2.66.25–26).
+- Lines (CE): Gāndhārī: "When Duryodhana was born, Vidura said to abandon him; he howled like a jackal" (2.66.28–35). Dhṛtarāṣṭra: "If the family ends, it ends."
+- ⚠ Not CE: Kārtavīrya and Paraśurāma; "I see Pārtha everywhere" (App. 39).
+
+**SA-07-09 · The second game** · `MAIN` · CE 2.67
+- The usher reaches them on the road. Lines (CE): Yudhiṣṭhira: "The Ordainer's will; an elder's summons; I cannot refuse" (2.67.3–4).
+- Lines (CE): Śakuni: one stake — twelve years in deerskins "with Kṛṣṇā", the thirteenth unknown (2.67.8–13).
+- The courtiers: "Shame — no kinsman warns him." "Won" (2.67.21).
+- ⚠ Not CE: the Rāma-and-the-golden-deer verse (*0583); "Kali entered Yudhiṣṭhira" (App. 40).
+
+**SA-07-10 · Deerskins; "Cow! Cow!"** · `MAIN` · CE 2.68.1–25
+- They put on deerskins. Lines (CE): Duḥśāsana: "Seedless sesame… Yājñasenī, choose one of us." He dances around Bhīma crying "cow! cow!" (2.68.19).
+- Duryodhana mimics Bhīma's lion-gait (2.68.23). Lines (CE): Bhīma, half turned back: "This is not the end of it. Soon, when you are killed with your followers, I will remind you of this and answer you, fool" (2.68.24).
+
+**SA-07-11 · The four vows** · `MAIN` · CE 2.68.26–46
+- Lines (CE): Bhīma: I will kill Duryodhana with my mace and put my foot on his head, and drink Duḥśāsana's blood; Arjuna will kill Karṇa, Sahadeva Śakuni (2.68.26–).
+- Lines (CE): Arjuna: "in the fourteenth year"; "Himavat may move, the sun lose its light, my word will not."
+- Lines (CE): Sahadeva: "These dice are arrows you chose."
+- Lines (CE): Nakula: "I will show those wicked sons of Dhṛtarāṣṭra, driven by Time, the house of Yama; at Dharmarāja's command, following Draupadī's path, I will soon rid the earth of them" (2.68.44–45).
+- ⚠ Not CE: Ulūka (*0591).
+- Film: the four vows belong here, at the exit, not in the hall.
+
+**SA-07-12 · Farewells; Kuntī stays with Vidura** · `MAIN` (short) · CE 2.69
+- No one can answer him for shame. Lines (CE): Vidura: "Kuntī stays in my house" (2.69.5–6). Vidura names Yudhiṣṭhira's teachers (2.69.12–14).
+
+**SA-07-13 · Kuntī and Draupadī** · `MAIN` · CE 2.70
+- Lines (CE): Kuntī to Draupadī: "The Kurus are lucky you did not burn them" (2.70.6); "look after Sahadeva" (2.70.8).
+- Draupadī leaves in a single blood-stained garment, hair loose (2.70.9).
+- Lines (CE): Kuntī: "Had I known, I would never have come from Śataśṛṅga… blessed Pāṇḍu, blessed Mādrī… shame on my love of life" (2.70.10–20). Vidura takes her home (2.70.22).
+- ⚠ Not CE: citizens on the rooftops (App. 41); Kuntī's "Kṛṣṇa, dweller in Dvārakā, where are you?" and "Sahadeva, come back" (App. 42); *0600, *0601; the Rāma/Ayodhyā comparison (App. 43).
+
+**SA-07-14 · How they walked out** · `MAIN` · CE 2.71.1–28
+- Lines (CE): Vidura's report to Dhṛtarāṣṭra: Yudhiṣṭhira covers his face, so his angry eye burns no one; Bhīma stretches his arms; Arjuna scatters sand, as he will scatter arrows; Sahadeva smears his face; Nakula covers himself with dust, so as not to steal women's hearts; Draupadī covers her face with her hair and weeps; Dhaumya walks ahead with south-west-pointing kuśa, singing the sāmans of Yama (2.71.3–7, 2.71.21).
+- Draupadī's meaning: in the fourteenth year the Kuru wives will enter the city like this (2.71.18–20). The citizens: "Our masters are going" (2.71.23).
+- Omens: lightning from a clear sky, earthquake, Rāhu swallowing the sun out of season; jackals, vultures and crows cry (2.71.25–28).
+- Film: trailer image. The gestures carry the vows without words.
+
+**SA-07-15 · Nārada: "In the fourteenth year"** · `MAIN` · CE 2.71.29–31
+- Lines (CE): Nārada, standing in the hall before the Kurus: "In the fourteenth year from now the Kauravas will perish here, by Duryodhana's fault and the strength of Bhīma and Arjuna." He rises into the sky and vanishes.
+- Film: this, not Vyāsa (App. 30), is the CE prophecy.
+
+**SA-07-16 · Droṇa: "Palm-shade in winter"** · `MAIN` · CE 2.71.32–47
+- Duryodhana, Karṇa and Śakuni take Droṇa as their island of refuge and offer him the kingdom (2.71.32).
+- Lines (CE): Droṇa: "The Pāṇḍavas cannot be killed… Dhṛṣṭadyumna was born to kill me… your joy is like the shade of a palm in winter" (2.71.33–45).
+- Lines (CE): Dhṛtarāṣṭra: "Vidura, bring them back; if not, let them go with honour" (2.71.46–47).
+
+**SA-07-17 · Dhṛtarāṣṭra and Saṃjaya** · `MAIN` · CE 2.72
+- Lines (CE): Saṃjaya: "Whom the gods would defeat, they first rob of judgement"; "Time does not raise a stick" (2.72.8, 11).
+- Dhṛtarāṣṭra remembers the omens; that Bhīṣma, Droṇa, Kṛpa, Somadatta and Bāhlīka left the hall (2.72.24); that he gave the boons at Vidura's urging (2.72.25); and Vidura's warning (Bhīma killed Jarāsaṃdha with bare arms, 2.72.34).
+- Lines (CE): "I did not take it, for love of my son" (2.72.36). End of the Sabhā.
