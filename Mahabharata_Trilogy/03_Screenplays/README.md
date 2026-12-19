@@ -4,7 +4,7 @@
 
 | Folder | Film | State |
 |---|---|---|
-| `1A/` | 1A · प्रतिज्ञा (Ādi + Sabhā) | `A04_Pratigya_Bhishma.md`: the vow, tone sample v1. It waits for the Captain's read-aloud and choice of Hindi register |
+| `1A/` | 1A · प्रतिज्ञा (Ādi + Sabhā) | `A04_Pratigya_Bhishma.md`: the vow (v2). Hindi register B is locked for every sequence; the vow 1.94.88ab is the only Sanskrit line in 1A |
 | `1B/` | 1B · अज्ञातवास (Vana + Virāṭa) | Not started |
 
 **How these are written:**

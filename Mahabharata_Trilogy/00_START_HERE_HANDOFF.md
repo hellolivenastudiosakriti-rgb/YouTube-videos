@@ -27,10 +27,13 @@
    - CE की उलझनें (knots) अभी देखनी बाकी हैं।
 7. **पहली screenplay लिखी गई:** 1A का A04, भीष्म की प्रतिज्ञा (`03_Screenplays/1A/A04_Pratigya_Bhishma.md`)। 1.94.41–94 का हर श्लोक इसमें है, और हर संवाद का हवाला उसी पंक्ति पर है।
 
-**अगला कदम:** कैप्टन A04 ज़ोर से पढ़कर हिंदी का स्वर चुनें (फ़ाइल का सेक्शन 4)। फिर बाकी sequence फ़िल्म के क्रम में लिखे जाएँगे: A01, A02, A03, A05…
+8. **Captain ke faisle (19 Dec), screenplay ki bhasha:**
+   - Hindi register **B (संतुलित)** poori film ke liye lock;
+   - pratigya pehle Sanskrit mein, "अद्य प्रभृति मे दाश ब्रह्मचर्यं भविष्यति" (1.94.88ab), phir Hindi. 1A mein sirf yahi ek Sanskrit line hai, aur trailer isi se khulega.
+
+**Agla kadam:** baaki sequences film ke order mein likhe jayenge: A01, A02, A03, A05…
 
 **आपकी तरफ़ से अभी बाकी:**
-- A04 को ज़ोर से पढ़कर हिंदी का स्वर चुनना (A, B या C), और यह बताना कि प्रतिज्ञा पहले संस्कृत में हो या नहीं।
 - CE की उलझनें (दोनों Story Design फ़ाइलों का सेक्शन 7)।
 - रथ, झंडे, धनुष और कवच की reference तस्वीरें (जिस स्तर की सुंदरता चाहिए)।
 
@@ -53,7 +56,9 @@
 
 ### 1. The user, and how to talk to them
 
-- Address the user as **"Captain" / कैप्टन**. They write Hindi or Hinglish. **Reply in Hindi (Devanagari)**, in short, clear sentences.
+- Address the user as **"Captain" / कैप्टन**. They write Hindi or Hinglish.
+- **Reply in Hinglish** (Hindi in Roman script, mixed with English), in short, clear sentences. The Captain asked for this on 19 Dec.
+- **Use Devanagari only where the exact Hindi or Sanskrit wording matters:** for example, a dialogue line, or a choice between a Sanskrit and a Hindi line.
 - When you have been working for a while without a reply, give a one-line Hindi status, then carry on.
 - Their goal is a Mahābhārata film series made **only from BORI Critical Edition (CE) facts**, at the quality of Baahubali 2, IMAX or Rajamouli. Nothing may be boring.
 - Give your own expert opinion with a recommendation. Do not just list options.
@@ -139,7 +144,7 @@ The recording ran 2:15. Analysis scripts and outputs are in the private zip, `tr
 - **Only ~5 lines of dialogue** in the whole trailer. The mix is tight at about **−14 LUFS**.
 
 Planned 1A trailer shape:
-1. Open on Bhīṣma's vow (1.94.86–90: flowers fall, "this is Bhīṣma").
+1. Open on Bhīṣma's vow (1.94.86–90: flowers fall, "this is Bhīṣma"), with the Sanskrit line 1.94.88ab (see 3.7).
 2. Drop on the lac-house fire (1.136.9–10).
 3. Breathe on Draupadī and the svayaṃvara.
 4. Heavy drums for the dice hall: "whom did you lose first?" (2.60.7).
@@ -155,7 +160,7 @@ The full trailer scene list for both films is in the private file `past_decision
 2. ⏭ Gemini reconciliation — **skipped** (19 Dec). Gemini only reviews drafts.
 3. ✅ Design registers (19 Dec).
 4. ✅ Story Design Document 1A/1B with a beat/drop map (19 Dec).
-5. ▶ **Screenplay:** Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. **A04 (the vow) is written** as the tone sample (19 Dec); it waits for the Captain's choice of register.
+5. ▶ **Screenplay:** Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. **A04 (the vow) is written** (19 Dec), and the Captain locked the register (see 3.7). Next: A01, A02, A03, A05… in film order.
 6. Fact-check index, then the QR verification video.
 7. Trailer script v1, second by second.
 
@@ -184,6 +189,13 @@ The full trailer scene list for both films is in the private file `past_decision
 - Bhīṣma to Duryodhana: "Bībhatsu does not do cruel deeds; that is why we are all alive" (VI-10-07, 4.61.21–22).
 - Arjuna to Virāṭa: "we lived in your house like a child in the womb" (VI-12-01, 4.66.10).
 
+**3.7 Screenplay language (decided 19 Dec 2026)**
+
+- **Hindi register B (संतुलित)** for every sequence. Section 4 of the A04 file holds the test: A was bookish, B balanced, C plain.
+- **One Sanskrit line in 1A:** Devavrata speaks the vow first in the CE's own words, "adya prabhṛti me dāśa brahmacaryaṃ bhaviṣyati" (1.94.88ab), then in Hindi.
+  - Do not add Sanskrit anywhere else in 1A.
+  - The trailer opens on this line.
+
 ### 4. What is done, and where
 
 | Step | Path | State |
@@ -200,8 +212,8 @@ The full trailer scene list for both films is in the private file `past_decision
 
 The Story Design Documents are done, and the Captain confirmed the lengths and the long Nala and Rāma mirrors (19 Dec 2026). The first sequence is written: `03_Screenplays/1A/A04_Pratigya_Bhishma.md`.
 
-1. **Wait for the Captain's tone choice.** Section 4 of the A04 file gives four CE lines in three registers (A bookish, B balanced, C plain) and asks whether the vow is said in Sanskrit first. The draft uses B. Lock the register before writing more.
-2. **Then write the rest of 1A in film order:** A01, A02, A03, A05… One file per sequence, in the same shape as A04:
+1. **The tone is locked** (3.7): register B, and the one Sanskrit line is the vow.
+2. **Write the rest of 1A in film order:** A01, A02, A03, A05… One file per sequence, in the same shape as A04:
    - the screenplay;
    - a table showing where each verse of its range is used;
    - the fact-check index of its spoken lines;
@@ -226,9 +238,13 @@ The fact-check index lists every [CE] line with its verse and Ganguli section, e
 ### 6. Waiting on the Captain
 
 - **Reference images** for the chariots, banners, bows and armour: the beauty level they want. Nothing has been sent yet.
-- **The Hindi tone of A04:** register A, B or C, and Sanskrit-first for the vow or not (A04 file, section 4).
 - **The CE knots** in section 7 of each Story Design file. The Captain said "abhi dekhte hai" (19 Dec); until then each proposed staging stands.
-- Decided on 19 Dec: the lengths (1A 3h15, 1B 3h20), the long Nala and Rāma mirrors, and 1B's cold open.
+- Decided on 19 Dec:
+  - the lengths (1A 3h15, 1B 3h20);
+  - the long Nala and Rāma mirrors;
+  - 1B's cold open;
+  - Hindi register B, with the vow as the one Sanskrit line (3.7);
+  - replies in Hinglish (1).
 - Optional: the Gemini trailer or storyline drafts, **for ideas only**.
 
 ### 7. Environment and tools

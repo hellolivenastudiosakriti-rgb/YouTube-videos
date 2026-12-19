@@ -1,6 +1,6 @@
 # Film 1A · A04 · मूल्य और प्रतिज्ञा (The price and the vow)
 
-**Screenplay · tone sample v1 · 19 Dec 2026**
+**Screenplay · v2 · 19 Dec 2026 · register B locked; the vow is spoken in Sanskrit first (the Captain's decisions)**
 
 - **Film:** 1A प्रतिज्ञा. **Sequence:** A04, 0:10–0:17 (7 minutes).
 - **Cards:** AD-12-09, AD-12-10, AD-12-11.
@@ -14,12 +14,11 @@
 
 ## कैप्टन के लिए
 
-**यह क्या है:** 1A का पहला लिखा हुआ sequence, भीष्म की प्रतिज्ञा। इसे ज़ोर से पढ़िए, ख़ासकर संवाद।
+**यह क्या है:** 1A का पहला लिखा हुआ sequence, भीष्म की प्रतिज्ञा।
 
-**आपसे क्या चाहिए:**
-1. हिंदी कैसी लगी: बहुत किताबी, ठीक, या और आसान चाहिए?
-2. सेक्शन 4 में चार पंक्तियाँ तीन तरह की हिंदी में लिखी हैं। एक तरह चुन लीजिए। फिर पूरी फ़िल्म उसी तरह की हिंदी में लिखी जाएगी।
-3. प्रतिज्ञा की पंक्ति पहले संस्कृत में, फिर हिंदी में हो, या सिर्फ़ हिंदी में? (सेक्शन 4)
+**Captain ke faisle (19 Dec):**
+1. **Hindi register B (संतुलित)** poori film ke liye lock hai. Baaki sab sequences isi Hindi mein likhe jayenge.
+2. **Pratigya pehle Sanskrit mein, phir Hindi mein:** "अद्य प्रभृति मे दाश ब्रह्मचर्यं भविष्यति" (1.94.88ab). 1A mein sirf yahi ek line Sanskrit mein boli jaayegi. Trailer mein bhi yahi line aayegi.
 
 **कितनी सख़्ती से CE:**
 - हर संवाद CE के किसी श्लोक का हिंदी रूप है, और उसका हवाला उसी पंक्ति पर लिखा है। अर्थ नहीं बदला; कहीं-कहीं छोटा किया है।
@@ -238,10 +237,17 @@ ACTION [CE 1.94.85]: उसकी बात का अर्थ समझकर,
 
 ACTION [BRIDGE]: देवव्रत खड़े होते हैं।
 
-DEVAVRATA (BHS_A) [CE 1.94.86–88]:
+DEVAVRATA (BHS_A) [CE 1.94.86–87]:
 "दाशराज, सुनिए… सब राजाओं के सामने… जो मैं अपने पिता के लिए कहता हूँ।
-राज्य तो मैं पहले ही त्याग चुका। अब संतान के लिए भी यह निश्चय करता हूँ।
-आज से, दाश, मेरा जीवन ब्रह्मचर्य का होगा।
+राज्य तो मैं पहले ही त्याग चुका। अब संतान के लिए भी यह निश्चय करता हूँ।"
+
+DEVAVRATA (BHS_A) [CE 1.94.88ab, in Sanskrit: the CE's own words; the only Sanskrit line in 1A]:
+"अद्य प्रभृति मे दाश ब्रह्मचर्यं भविष्यति।"
+
+ACTION [BRIDGE]: एक साँस भर की चुप्पी।
+
+DEVAVRATA (BHS_A) [CE 1.94.88]:
+"आज से, दाश, मेरा जीवन ब्रह्मचर्य का होगा।
 निःसंतान रहकर भी… स्वर्ग में मेरे लोक अक्षय होंगे।"
 
 SOUND: `MUS_P1C01_I`: एक अकेला cello स्वर, जो उठता है।
@@ -303,9 +309,9 @@ TITLE: **प्रतिज्ञा**
 
 ---
 
-## 4. Hindi tone test (please choose one column)
+## 4. Hindi tone test (decided 19 Dec: register B; the vow in Sanskrit first)
 
-The same four CE lines in three registers. All three keep the verse's meaning. The draft above uses **B**.
+The same four CE lines in three registers. All three keep the verse's meaning. **The Captain chose B** for the whole film. A and C are kept here only as the record of the test.
 
 | CE line | A · शुद्ध (bookish) | B · संतुलित (used above) | C · सरल (plain) |
 |---|---|---|---|
@@ -320,9 +326,9 @@ The same four CE lines in three registers. All three keep the verse's meaning. T
   - **For:** it would be the one place in the film where the audience hears Vyāsa's own words, and it would play strongly in the trailer.
   - **Against:** if it is done once, the audience will expect it at other big vows.
 
-**My recommendation:**
-- **B** for the whole film. A is beautiful on paper but heavy aloud. C loses the weight of a vow.
-- **Option 2** only for this vow, and nowhere else in 1A.
+**Decided (19 Dec):**
+- **B** for the whole film.
+- **Option 2** for this vow only: the one Sanskrit line in 1A, and the line the trailer opens on.
 
 ---
 
@@ -390,7 +396,7 @@ Every spoken line, with its verse. The Sanskrit is quoted only as a pāda for fi
 | 12 | Dāśarāja | "कन्या का पिता होने के नाते…" | 1.94.74–76 | *balavat sapatnatām atra* | As her father I see one flaw only: a strong rivalry. No rival of yours, gandharva or asura, would live in peace. |
 | 13 | Devavrata | "सत्यवानों में श्रेष्ठ…" | 1.94.78–79 | *naiva jāto na vājāta* | No one born or unborn would dare say this: I will do as you say; her son will be our king. |
 | 14 | Dāśarāja | "शांतनु के रक्षक आप ही हैं…" | 1.94.81–84 | *tavāpatyaṃ bhaved yat tu* | Your promise made among the kings will not fail; but about any offspring of yours, we have great doubt. |
-| 15 | Devavrata | "दाशराज, सुनिए… सब राजाओं के सामने…" | 1.94.86–88 | *adya prabhṛti me dāśa* | Hear me, kings: I gave up the kingdom before; now from today I shall live as a brahmacārin; sonless, I will still have imperishable worlds in heaven. |
+| 15 | Devavrata | "दाशराज, सुनिए… सब राजाओं के सामने…"; then the Sanskrit "अद्य प्रभृति मे दाश ब्रह्मचर्यं भविष्यति"; then the Hindi | 1.94.86–88 | *adya prabhṛti me dāśa* | Hear me, kings: I gave up the kingdom before; now from today I shall live as a brahmacārin; sonless, I will still have imperishable worlds in heaven. |
 | 16 | Dāśarāja | "…मैं देता हूँ।" | 1.94.89 | *dadānīty eva taṃ dāśo* | "I give her." |
 | 17 | Apsarases, gods, ṛṣis | "भीष्म! …यह भीष्म है!" | 1.94.90 | *bhīṣmo 'yam iti cābruvan* | They rained flowers and said, "This is Bhīṣma!" |
 | 18 | Bhīṣma | "माता, रथ पर चढ़िए…" | 1.94.91 | *adhiroha rathaṃ mātar* | Mother, mount the chariot; let us go home. |
@@ -430,7 +436,7 @@ None of these adds an event, a result or a fact. Each is camera, light, sound, a
 5. A04.3: one lamp; the son stops at the door; the father does not meet his eyes.
 6. A04.4: we do not hear the minister's words; the audience already knows them.
 7. A04.5: the same settlement as A04.2; chariots arrive.
-8. A04.5: the whole assembly silent; two seconds of total silence.
+8. A04.5: the whole assembly silent; two seconds of total silence; a breath of silence between the Sanskrit and the Hindi of the vow.
 9. A04.5: Devavrata rises to speak (the CE does not say whether he sits or stands).
 10. A04.5: close on the chief's arm (the CE's *saṃprahṛṣṭatanūruhaḥ*).
 11. A04.5: how the flowers fall (kit K10).
