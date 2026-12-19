@@ -1,0 +1,297 @@
+# 00 · START HERE · Handoff (19 Dec 2026)
+
+> **Any new chat or any other Claude account: read this file first, then continue from "5. Next step".**
+> One-line instruction to give a new Claude: *"Repo ki `Mahabharata_Trilogy/00_START_HERE_HANDOFF.md` padho aur wahin se kaam aage badhao. Mujhse Hindi mein baat karo."*
+
+---
+
+## कैप्टन के लिए (हिंदी में)
+
+**अब तक क्या हो चुका है:**
+1. **पर्व 1–4 पूरे पढ़े गए**, शब्द-दर-शब्द: BORI संस्कृत (CE) और गांगुली अंग्रेज़ी दोनों। जेमिनी की पाँचों बाइबल की हर बात CE से जाँची गई।
+2. **पर्व 1–4 की नई, सिर्फ़-CE मास्टर बाइबल** बनी। हर पर्व की अलग फ़ाइल है।
+3. **सीन-रीढ़ (scene spine)** बनी: CE की हर घटना एक नंबर वाला कार्ड है। कुल 716 कार्ड हैं (आदि 278, सभा 81, वन 246, विराट 111), और हर श्लोक किसी न किसी कार्ड में है।
+4. **डिज़ाइन रजिस्टर** बने। इनमें ये सब हैं:
+   - 153 किरदार, उम्र के हिसाब से उनके रूप;
+   - 23 रथ, 13 झंडे, 105 प्रॉप्स;
+   - 84 सेट, जीव-जंतु और देवता;
+   - बार-बार आने वाले सीनों के 16 "किट"।
+
+**अगला कदम:** पार्ट 1A और 1B का **Story Design Document**, beat/drop नक्शे के साथ। आपने इसके लिए "हाँ" कह दिया है।
+
+**आपकी तरफ़ से अभी बाकी:**
+- रथ, झंडे, धनुष और कवच की reference तस्वीरें (जिस स्तर की सुंदरता चाहिए)।
+- जब पहला sequence लिखा जाए, उसे ज़ोर से पढ़कर हिंदी का स्वर बताना।
+
+**कौन सी फ़ाइलें repo में नहीं हैं:** जेमिनी की बाइबलें और आपकी 18 मास्टर फ़ाइलें निजी हैं, क्योंकि repo public है। ये सिर्फ़ आपको भेजी गई zip में हैं ("9. Private files" देखें)।
+
+---
+
+## For the next Claude
+
+### 0. Read in this order
+
+1. This file.
+2. `01_Research/04_Scene_Spine_P01-04/README.md` — the card format and the rules. Then the four `SCENE_SPINE_P0x_*.md` files. **These are the working base for everything that follows.**
+3. `05_Design_Registers_P01-04/README.md` — characters, props, sets, creatures, reusable kits, and the seven continuity flags.
+4. `01_Research/03_Master_Bibles_P01-04/README.md` — the CE-only story bibles (the spines were cut from Part C of these).
+5. `01_Research/02_Master_Read_P01-04/00_REPORT.md` — what was read, how, and the five Gemini audits (`audit_*_bible.md`).
+6. `NOW.md` and `README.md` — the **older** track (30 Nov – 10 Dec 2026: teaser, trailer, Kathadeep bridge, MB Brain). See "10. Older material".
+
+### 1. The user, and how to talk to them
+
+- Address the user as **"Captain" / कैप्टन**. They write Hindi or Hinglish. **Reply in Hindi (Devanagari)**, in short, clear sentences.
+- When you have been working for a while without a reply, give a one-line Hindi status, then carry on.
+- Their goal is a Mahābhārata film series made **only from BORI Critical Edition (CE) facts**, at the quality of Baahubali 2, IMAX or Rajamouli. Nothing may be boring.
+- Give your own expert opinion with a recommendation. Do not just list options.
+
+### 2. Rules that do not change
+
+1. **CE only.** Every event, action and spoken line comes from the BORI CE, with a parva.adhyāya.verse reference.
+2. **Star passages (`*NNNN`) and Appendix I (App.) are NOT CE.** Never present them as CE. Popular non-CE moments are left out:
+   - the fish-eye target;
+   - the 108 saris, and Kṛṣṇa named as the one who sends the cloth;
+   - "the son of a blind man is blind";
+   - Urvaśī's curse.
+3. **Three layers in every scene:**
+   - **[CE] facts:** who did what, with the verse.
+   - **[CE] dialogue:** Hindi with the same meaning. It may be shortened, never changed.
+   - **[सेतु]/[BRIDGE] craft:** camera, mood, faces, silence, transitions.
+
+   A BRIDGE adds **no event, no result and no fact**, and never gives one person's act to another. BRIDGE dialogue stays minimal ("चलो", "रुको", calling a name).
+4. **Only the "Lines (CE)" of a spine card may be spoken** as dialogue.
+5. **Where the CE contradicts itself**, pick one reading and write the choice down. Example: 4.20.13 says "a month and a half left"; 4.23.27 says "thirteen days left".
+6. **Where the CE is silent** (faces, ages, colours) it is DESIGN. Choose freely, then lock it.
+7. **Copyright.** The BORI e-text is © BORI. Quote it only in short pieces with references; never copy it in bulk into the repo.
+   - Ganguli's English is public domain, but it numbers by section and includes non-CE material.
+   - In the QR video, say **"मुफ़्त में ऑनलाइन उपलब्ध"**, never "public domain".
+   - Index every fact both ways: the CE ch.verse and the Ganguli section. The concordance is in Part D of each master bible.
+8. **Do not copy Baahubali**: no shots, music or logo. Take only its craft (see 3.4).
+9. **Gemini is a reviewer only.** Gemini does not write the storyline.
+   - Its five bibles had **19 clear errors and 70 half-right claims** against the CE (see the audits).
+   - If Gemini suggests a fact change, check it in the CE first.
+10. **Extended version = OTT series.** Every "कथा के अंदर कथा" is kept whole there. In the theatrical films, a told tale appears only as a 3–6 minute "mirror", in a separate inlay style, cut into the main story at the moment the CE tells it.
+    - Nala is told to Yudhiṣṭhira after he has lost at dice.
+    - Rāma is told after Draupadī's abduction.
+11. **Nothing in parvas 1–4 is skipped.** Every card has a tag:
+    - MAIN — theatrical film;
+    - EXT — extended version;
+    - MENTION — a line or caption;
+    - FRAME — the narrators.
+
+### 3. Decisions taken (with dates)
+
+**3.1 Part 1 is two films (agreed 18 Dec 2026)**
+
+| | Parvas | Length | Centre | Interval | End |
+|---|---|---|---|---|---|
+| **1A** | Ādi + Sabhā | ~3h10 | Bhīṣma's vow. The film opens on the vow and closes on the same Bhīṣma sitting silent in the sabhā | The lac-house fire: the world thinks the Pāṇḍavas are dead; they escape through the tunnel into the dark forest | The dice hall; Bhīma's thigh vow (SA-07-02, 2.63.14); the four vows on leaving (SA-07-11); Nārada: "in the fourteenth year the Kauravas will perish" (2.71.29–31) |
+| **1B** | Vana + Virāṭa | ~3h | Hiding and revelation: twelve years in the forest, one year in disguise, then Arjuna revealed with Gāṇḍīva | The Yakṣa lake: Yudhiṣṭhira finds his four brothers dead | Climax: the go-grahaṇa, Arjuna alone against Bhīṣma, Droṇa, Karṇa, Kṛpa and Aśvatthāman. End: the Pāṇḍavas on the thrones, Abhimanyu–Uttarā, Upaplavya: "the war is coming" |
+
+- **Karṇa's thread runs through both films:** the arena (1.126), the armour gift (3.294), two defeats in the Virāṭa.
+- The full 18-parva story will need **5–6 films**, not three. This was said to the Captain on 17 Dec. The trilogy name stays for now.
+
+**3.2 Rough minutes for the main story (17 Dec 2026)**
+
+| Section | Minutes |
+|---|---|
+| Gaṅgā and Śaṃtanu, the vow | ~15 |
+| Ambā, niyoga, the three princes, Karṇa's birth, Pāṇḍu | ~25 |
+| Childhood, the poison, Droṇa, Ekalavya, the arena | ~25 |
+| Drupada, the lac house, Hiḍimba, Baka | ~25 |
+| Draupadī's birth, the svayaṃvara, five husbands, Indraprastha | ~25 |
+| Subhadrā, Khāṇḍava | ~20 |
+| Jarāsaṃdha, Rājasūya, Śiśupāla, the Maya hall | ~25 |
+| The dice | ~30 |
+| Vana: Kirāta, Hanumān, Ghoṣa-yātrā, Jayadratha, the armour, the Yakṣa | ~45 |
+| Virāṭa: Kīcaka, the cattle raid, the revelation | ~35 |
+| **Total** | **~4.5 h** of core story; **~6 h** with the tales worth showing |
+
+**3.3 Trailer and teaser (17 Dec 2026)**
+
+- Main trailer **~2:45**, never past 3:00. Teaser **60–75 s**.
+- Film 1A's trailer uses only 1A scenes.
+
+**3.4 The Baahubali 2 trailer, measured (17 Dec 2026)**
+
+The recording ran 2:15. Analysis scripts and outputs are in the private zip, `trailer/`. The craft lessons:
+- **Slow, quiet opening.** About 0:00–0:38 holds one oath in one voice: ~10 shots, half-second blacks, music held down.
+- **The drop at ~0:38.** The tempo jumps (~86 → 120 BPM).
+- **Silence before every blast.** In the reference these fall at 0:32, 0:98, 1:06 and 2:03.
+- **One breathing section:** the bass is pulled out for romance and song.
+- **Heavy drums for the palace and conspiracy section**, then the director card on 1.3 s of black.
+- **The climax runs ~75 cuts in 20 s.**
+- **The opening image returns near the end.** Then near-silence, then the loudest moment, the title, then a **post-title sting**.
+- **Only ~5 lines of dialogue** in the whole trailer. The mix is tight at about **−14 LUFS**.
+
+Planned 1A trailer shape:
+1. Open on Bhīṣma's vow (1.94.86–90: flowers fall, "this is Bhīṣma").
+2. Drop on the lac-house fire (1.136.9–10).
+3. Breathe on Draupadī and the svayaṃvara.
+4. Heavy drums for the dice hall: "whom did you lose first?" (2.60.7).
+5. Climax in fast cuts.
+6. Silence, then the title.
+7. Sting: Duryodhana bares his thigh, over Bhīma's vow (2.63.14).
+
+The full trailer scene list for both films is in the private file `past_decisions.txt` (see 9); the short form is in 3.6.
+
+**3.5 Order of work (agreed 18–19 Dec 2026)**
+
+1. ✅ Scene spines.
+2. ⏭ Gemini reconciliation — **skipped** (19 Dec). Gemini only reviews drafts.
+3. ✅ Design registers (19 Dec).
+4. ▶ **Story Design Document 1A/1B with a beat/drop map** — approved, not started.
+5. Screenplay: Hindi, every line tagged with its card ID and [CE]/[BRIDGE].
+6. Fact-check index, then the QR verification video.
+7. Trailer script v1, second by second.
+
+**3.6 Strong CE moments to build on**
+
+*Trailer and film:*
+- Bhīṣma's vow (1.94.86–90).
+- Draupadī born from the altar, with the voice: "she will lead to the destruction of the kṣatriyas" (1.155.41–43).
+- Kṛpa to Karṇa: "tell us your mother, father and lineage" (1.126.31–33).
+- Bhīma sets the lac house on fire himself (1.136.9–10).
+- Khāṇḍava: Arjuna and Kṛṣṇa against the gods (1.214–225).
+- Jarāsaṃdha whirled a hundred times (2.22.5–6).
+- Śiśupāla's head cut by the discus while he is still speaking; his light enters Kṛṣṇa (2.42.21–24).
+- "Whom did you lose first?" (2.60.7).
+- Bhīma's vows (2.61.43–46, 2.63.14).
+- Kirāta (3.40).
+- Karṇa cuts off his armour; Indra goes away smiling (3.294).
+- The Yakṣa lake (3.297).
+- Kīcaka (4.16, 4.21).
+- Gāṇḍīva from the śamī; Bhīṣma carried off unconscious (4.59.40–44).
+
+*Dialogue samples:*
+- Aśvatthāman: "Gāṇḍīva does not throw dice; it throws blazing arrows" (VI-07-11, 4.45.23).
+- Arjuna to Karṇa: "the time has come" (VI-09-06, 4.55.1).
+- Bhīma to Kīcaka: "a touch you have never known before" (VI-04-06, 4.21.46).
+- Bhīṣma to Duryodhana: "Bībhatsu does not do cruel deeds; that is why we are all alive" (VI-10-07, 4.61.21–22).
+- Arjuna to Virāṭa: "we lived in your house like a child in the womb" (VI-12-01, 4.66.10).
+
+### 4. What is done, and where
+
+| Step | Path | State |
+|---|---|---|
+| Full read of P01–P04 (CE layer + Ganguli layer), block by block | `01_Research/02_Master_Read_P01-04/` (`PROGRESS.md`, `notes_P01..P04`, `00_REPORT.md`) | Done |
+| Audit of the 5 Gemini bibles, claim by claim (✓ / ◐ / ✗) | `01_Research/02_Master_Read_P01-04/audit_*_bible.md` | Done |
+| CE-only master bibles, one per parva (A: act map + NOT-CE list; B: Gemini fixes; C: story; D: Ganguli vs CE) | `01_Research/03_Master_Bibles_P01-04/` | Done |
+| Scene spines, 716 cards, every verse covered | `01_Research/04_Scene_Spine_P01-04/` + `check_coverage.py` | Done |
+| Design registers: characters and ages, props/chariots/banners, sets, creatures, reusable kits, generated reuse lists | `05_Design_Registers_P01-04/` + `tools/build_registers.py` | Done |
+| Story Design Document 1A/1B | suggested folder `06_Story_Design_P01-04/` | **Next** |
+
+### 5. Next step: Story Design Document 1A and 1B
+
+Write it in `06_Story_Design_P01-04/`, one file per film (for example `STORY_DESIGN_1A_Adi_Sabha.md` and `STORY_DESIGN_1B_Vana_Virata.md`), plus a README. Each file holds:
+
+1. **The central story.** One paragraph: whose film it is, what it is about, and the question the audience carries to the end. Use the centres in 3.1.
+2. **Act structure:** opening, the turns, the interval, the climax, the ending image.
+   - For every sequence give the **spine card IDs it uses** (for example `AD-12-05 … AD-12-11`).
+   - Every MAIN card must be placed. Every EXT card is listed as "extended / series" with its episode idea.
+   - MENTION cards become a line or a caption.
+3. **The character-introduction plan.** For every major character: first appearance (card ID), the deed that introduces them, and the name card on first sight. Give each one CE-based visual markers, such as the 4.50 banners:
+   - Droṇa: golden kamaṇḍalu;
+   - Karṇa: elephant-rope (nāgakakṣyā);
+   - Arjuna: the ape.
+4. **The beat/drop map:** a minute-by-minute table, intensity 1–10, with these rules:
+   - a hook every 8–12 minutes;
+   - a quiet, emotional scene after every big set piece;
+   - the interval on the biggest turn;
+   - the last 30 minutes rising without a break.
+
+   Run times must add up to the agreed length (1A ~190 min, 1B ~180 min).
+5. **The told-tale (inlay) plan:** which tales appear in the theatrical cut as 3–6 minute mirrors, where they cut in, and which go to the series. The list of tales is `INL_` in `05_Design_Registers_P01-04/generated/G2_SET_REUSE.md`.
+6. **The continuity checklist** for the film: which LOOK, chariot, banner and set IDs each sequence uses, from the registers.
+7. **The "deliberately not shown" list:** non-CE popular moments, with the card that has the ⚠ note. This list goes into the QR video.
+
+Then continue with steps 5–7 of 3.5. The screenplay format:
+
+```
+[AD-12-09] [CE 1.94.86–90] INT/EXT. SET_ID — TIME
+ACTION [CE]: …
+ACTION [BRIDGE]: …
+BHĪṢMA (BHS_A) [CE 1.94.xx]: "…"
+SOUND: …
+```
+
+The fact-check index lists every [CE] line with its verse and Ganguli section, every [BRIDGE] line on its own, and the not-shown list. It is the base of the QR video.
+
+### 6. Waiting on the Captain
+
+- **Reference images** for the chariots, banners, bows and armour: the beauty level they want. Nothing has been sent yet.
+- **A read-aloud test of the Hindi tone** on the first written sequence: is it too bookish, or right? Lock the tone after that.
+- Optional: the Gemini trailer or storyline drafts, **for ideas only**.
+
+### 7. Environment and tools
+
+**The BORI e-text** (needed to check any verse) is not in the repo. Fetch it into `/opt/bori_ce/` with this setup script. It needs network access to `indology.info`:
+
+```bash
+mkdir -p /opt/bori_ce
+cd /opt/bori_ce || exit 0
+for i in 01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18; do
+  [ -s "MBh${i}_UR.txt" ] || curl -sSfL -o "MBh${i}_UR.txt" "https://indology.info/bombay/mahabharata/text/UR/MBh${i}.txt" || true
+done
+for i in 00 01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18; do
+  [ -s "Supp${i}_UR.txt" ] || curl -sSfL -o "Supp${i}_UR.txt" "https://indology.info/bombay/mahabharata/apps/UR/Supp${i}.txt" || true
+done
+```
+
+- **What the files hold:**
+  - `MBhNN_UR.txt` is the constituted text. Line ids look like `04038020a` (parva 04, adhyāya 038, verse 020, pāda a).
+  - `SuppNN_UR.txt` holds the star passages and appendices, with ids like `01*0001_01`.
+- **Grep every pāda letter, `[a-z]`**, not only `[ac]`. Searching only `[ac]` once missed verses.
+- **Shell habits:** the shell's cwd resets between calls, so use absolute paths. Run Python with `python3 -I`.
+- **Checks:**
+  - `python3 -I 01_Research/04_Scene_Spine_P01-04/check_coverage.py` checks that the spines cover every verse.
+  - `python3 -I 05_Design_Registers_P01-04/tools/build_registers.py`, run from `05_Design_Registers_P01-04/`, rebuilds `generated/`. It must end with `problems: none`.
+- **ElevenLabs:** the old track uses it for VO; see `04_Production/tools/el_generate.py` and `04_Production/03_Audio_Bible.md`.
+  - The API key is supplied by the session environment and is **never written in the repo**.
+  - `04_Production/Audio/voice_ids.local.csv` is git-ignored and stays on the Captain's machine.
+
+### 8. Lessons learned (mistakes not to repeat)
+
+1. **Grep all pāda letters.** An `[ac]`-only search once missed verses.
+2. **Check names against the CE before using them.** Two examples:
+   - Devadatta (Arjuna's conch) is named earlier than the Virāṭa (2.3.18, 3.165.22).
+   - Vasiṣṭha's cow is **not named Nandinī** in 1.93.
+3. **Karṇa has no armour and no earrings in the Virāṭa.** He gave them away at 3.294 (VA-32-08).
+4. **Bhīṣma in the Virāṭa wears golden armour and a golden helmet** (4.50.20). The all-white look is Part 3.
+5. **Kṛṣṇa is not in the dice hall.** His look KRS_A runs only to SA-04.
+6. **Kīcaka's pyre:** the CE says "bind Kṛṣṇā and carry her" (4.22.5–10), not "tied to the bier".
+7. **The Sun's gift to Yudhiṣṭhira (3.4.1–3) names no vessel.** Do not design a "golden pot" as CE.
+8. **Ages:** Bhīma and Duryodhana were born on the same day (1.114.14). The Pāṇḍavas were born a year apart (1.115.21).
+9. **Read before you claim.** Every fact you write must be checked in the e-text or the spines first. When a spine and the e-text disagree, the e-text wins; fix the spine and say so in the commit.
+
+### 9. Private files (not in this public repo)
+
+These are only in the zip sent to the Captain (19 Dec 2026). Ask the Captain to upload them if a task needs them.
+- **The Captain's 18 `*_Parva_Master_Complete.md` files** (GRETIL + Ganguli + Kumbakonam layers, ~58 MB). The whole read was done from these.
+- **The 5 Gemini story bibles**, plus `GEMINI_ERRORS_ALL.md` (all the Gemini errors in one file).
+- **`L1_vs_BORI_etext_diffs.tsv`**: the places where the master files' Sanskrit layer differs from the BORI e-text.
+- **Working scripts and drafts:** the scripts that split the master files into layers and built the bibles, spines and registers.
+- **The Baahubali 2 trailer analysis:** cut list, tempo, loudness, contact sheets. Also `past_decisions.txt`, the full Hindi replies with the decisions above.
+- The screen recording of the trailer (mp4) is not in any zip. The Captain has it.
+
+### 10. Older material in this repo (30 Nov – 10 Dec 2026)
+
+Everything below was made **before** the CE read and the spines. Check it against the spines before reusing anything:
+- `02_Master_Bible/` (old v1 bibles);
+- `03_Screenplays/`;
+- `04_Production/`:
+  - Cast and Look Bible, Location Bible, Audio Bible;
+  - the 25 chapter scripts P1C01… with their build prompts;
+  - `Trailer/TRL01`;
+- `kathadeep_bridge/`;
+- `01_Research/01_BORI_FactCheck_CrossMatch_Report.md`;
+- `01_Research/anuvad_hi/`: Hindi translation, only 1.1 done.
+
+The old plan split the story into **three parts** (I Ādi + Sabhā, II Vana to Udyoga, III the war). The current plan replaces it for Part 1 with **1A and 1B** (3.1). The 05 registers list which IDs of the old Cast and Look Bible and Location Bible still hold, and what is NEW.
+
+### 11. Git
+
+- Repo: `hellolivenastudiosakriti-rgb/YouTube-videos` (**public**; no personal details, keys or private uploads go in it).
+- Work branch: `claude/magical-cray-nud0t2`.
+- Default branch: `ccr-43a322cd-rcdqbs`. Push there only when the Captain asks.
+- No pull requests unless the Captain asks. Never commit the diffs TSV or the Gemini bibles.

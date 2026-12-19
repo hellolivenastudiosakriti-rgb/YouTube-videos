@@ -47,6 +47,7 @@
 Totals regenerate in `04_Production/05_Scene_Index_GENERATED.md` → "Audio totals".
 
 ## Shuru kahan se (start here)
+0. **19 Dec 2026 se naya kaam: `00_START_HERE_HANDOFF.md` sabse pehle padho.** Parva 1–4 ka CE read → `01_Research/02_Master_Read_P01-04/`, CE-only bibles → `01_Research/03_Master_Bibles_P01-04/`, scene spines → `01_Research/04_Scene_Spine_P01-04/`, design registers → `05_Design_Registers_P01-04/`. Neeche wali list purane track (30 Nov – 10 Dec) ki hai.
 1. **Kahani aur tathya:** `02_Master_Bible/` (parva-dar-parva) → `01_Research/01_BORI_FactCheck_CrossMatch_Report.md`.
 2. **Production kaise chalega:** `04_Production/00_PRODUCTION_WORKFLOW.md` (12 stages, QC gates, trailer-first kram).
 3. **Kaun, kahan, kya sunai dega:**

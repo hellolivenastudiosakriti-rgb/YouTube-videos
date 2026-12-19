@@ -1,3 +1,5 @@
+> **19 Dec 2026 · naya kaam yahan hai:** sabse pehle `00_START_HERE_HANDOFF.md` padho. Parva 1–4 ka CE read, master bibles, scene spines (716 cards) aur design registers wahan se shuru hote hain; is file ka baaki hissa purana track hai (teaser/trailer/Kathadeep, 1–10 Dec). Captain se ab Hindi (Devanagari) mein baat karo.
+
 # NOW — naye chat mein sabse pehle yeh padho (1 Dec 2026)
 **Project:** Mahābhārata trilogy (BORI CE). Branch `ccr-43a322cd-rcdqbs`. Sab kuch repo mein hai; Captain se Hinglish mein, chhote jawaab.
 
