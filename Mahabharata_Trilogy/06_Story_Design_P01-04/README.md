@@ -7,7 +7,7 @@ This folder holds the story design of Part 1: the two theatrical films, sequence
 | File | What it is |
 |---|---|
 | `STORY_DESIGN_1A_Adi_Sabha.md` | Film 1A · प्रतिज्ञा (Ādi + Sabhā): 36 sequences, 3h15, interval at 1:30 |
-| `STORY_DESIGN_1B_Vana_Virata.md` | Film 1B · अज्ञातवास (Vana + Virāṭa): 42 sequences, 3h14, interval at 1:39 |
+| `STORY_DESIGN_1B_Vana_Virata.md` | Film 1B · अज्ञातवास (Vana + Virāṭa): 42 sequences, 3h20, interval at 1:45 |
 | `tools/check_story.py` | The checker. It reads both files and writes `generated/` |
 | `generated/BEAT_MAP_1A.md`, `generated/BEAT_MAP_1B.md` | Minute-by-minute intensity and beats, plus a continuity checklist per sequence (sets and characters from the 05 registers) |
 | `generated/INTENSITY_1A.svg`, `generated/INTENSITY_1B.svg` | The beat/drop charts |
@@ -62,8 +62,8 @@ It must end with `problems: none`. Every run rewrites `generated/`; do not edit 
 
 | | 1A · प्रतिज्ञा | 1B · अज्ञातवास |
 |---|---|---|
-| Running time | 3h15 (195 min) | 3h14 (194 min) |
-| Interval | 1:30 (46%): the lac house burns | 1:39 (51%): four brothers dead at the lake |
+| Running time | 3h15 (195 min) | 3h20 (200 min) |
+| Interval | 1:30 (46%): the lac house burns | 1:45 (52%): four brothers dead at the lake |
 | Sequences | 36 | 42 |
 | Own cards | 359 (MAIN 242, EXT 77, MENTION 29, FRAME 11) | 357 (MAIN 253, EXT 91, MENTION 13) |
 | Longest gap between hooks | 6 min | 3 min |
@@ -71,17 +71,18 @@ It must end with `problems: none`. Every run rewrites `generated/`; do not edit 
 | Climax | The dice hall, the vows, Nārada | The cattle raid, Bhīṣma carried off, the unmasking |
 | Ending image | Bhīṣma leaves the empty hall | Kṛṣṇā outshines all at the wedding; the army gathers |
 | Series episodes | S01–S15 | S16–S31 |
-| Shorter cut available | 3h05 (−10 min) | 3h05 (−9 min) |
+| Told tales in the film | 10–40 s each | Nala 3½ min, Rāma 3 min, Sāvitrī 50 s; the rest 10–30 s |
+| Shorter cut available | 3h05 (−10 min) | 3h05 (−15 min) |
 
-## Decisions in these files that the Captain must confirm
+## The Captain's decisions (19 Dec 2026)
 
-1. **Length.** The agreed targets were about 3h10 (1A) and about 3h (1B). Without dropping any MAIN card the films come to 3h15 and 3h14. Section 9 of each file shows how to reach 3h05.
-2. **Mirror length.** The 17 Dec plan gave told tales 3–6 minute mirrors in the film. Here they are 10–40 seconds, and every tale is told whole in the series. Longer mirrors for Nala and Rāma would add about 6 minutes to 1B.
-3. **1B's cold open** is an excerpt of the śamī scene (B26), shown in advance and then shown in full.
-4. **The CE knots** in section 7 of each file: each has a proposed staging.
+1. **Length: confirmed.** 1A stays 3h15 and 1B is 3h20. Section 9 of each file still shows a 3h05 cut, in case one is ever needed.
+2. **Mirrors: long form in 1B (+6 min).** Nala (B10) is about 3½ minutes and Rāma (B21) about 3 minutes, each in its CE beats only. Sāvitrī is 50 seconds. The other told tales stay 10–40 seconds, and every tale is told whole in the series.
+3. **1B's cold open: confirmed.** It is an excerpt of the śamī scene (B26), shown in advance and then shown in full.
+4. **The CE knots** in section 7 of each file: **still open.** The Captain will look at them; until then each proposed staging stands.
 
 ## Next step
 
 1. **The screenplay**, in Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. The format is in `../00_START_HERE_HANDOFF.md`, section 5.
-2. **First sample: 1A, sequence A04 (the vow).** The Captain reads it aloud to set the Hindi tone, before more is written.
+2. **First sample: 1A, sequence A04 (the vow)**, in `../03_Screenplays/1A/`. The Captain reads it aloud to set the Hindi tone, before more is written.
 3. Then the fact-check index, the QR video, and the trailer script.

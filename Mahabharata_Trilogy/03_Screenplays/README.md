@@ -1,0 +1,25 @@
+# 03 · Screenplays
+
+## Current work: the CE screenplays of Part 1 (from 19 Dec 2026)
+
+| Folder | Film | State |
+|---|---|---|
+| `1A/` | 1A · प्रतिज्ञा (Ādi + Sabhā) | `A04_Pratigya_Bhishma.md`: the vow, tone sample v1. It waits for the Captain's read-aloud and choice of Hindi register |
+| `1B/` | 1B · अज्ञातवास (Vana + Virāṭa) | Not started |
+
+**How these are written:**
+- One file per sequence of the Story Design (`../06_Story_Design_P01-04/`), in film order. The exception is A04, written first as the tone sample.
+- Every spoken line is the Hindi of a CE verse that the spine card lists under "Lines (CE)". The verse is cited on the line.
+- Every action is tagged [CE] with its verse, [BRIDGE] (craft only), or [DESIGN] (where the CE is silent).
+- Each file ends with:
+  - a table showing where every verse of its CE range is used;
+  - the fact-check index of its spoken lines, with verse, Sanskrit pāda and English gloss;
+  - the list of non-CE material deliberately left out;
+  - the list of every [BRIDGE].
+- The format is in `../00_START_HERE_HANDOFF.md`, section 5.
+
+## Older material in this folder (30 Nov – 10 Dec 2026)
+
+The six `Part*_*.md` files are from the old three-part plan. They were written **before** the CE read and the spines. They contain non-CE material; for example, Śaṃtanu speaks the boon in the words of star passage *0991.
+
+Do not reuse anything from them without checking it against the spines. `1A/A04_Pratigya_Bhishma.md` section 9 shows the kind of fixes needed.

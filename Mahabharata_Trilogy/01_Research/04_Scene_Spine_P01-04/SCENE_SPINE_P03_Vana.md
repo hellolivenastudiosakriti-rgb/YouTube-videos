@@ -332,7 +332,7 @@ The whole tale is `EXT`. In the theatrical film it is a mirror for Yudhiṣṭhi
 - ⚠ Not CE: Kali's description (App. 9).
 
 **VA-04-05 · The game with Puṣkara** · `EXT` · CE 3.56
-- In the twelfth year Kali enters Nala through feet left unwashed before the evening rite (3.56.3). He prompts Puṣkara; Dvāpara becomes the die "Vṛṣa" (3.56.6).
+- In the twelfth year Kali enters Nala through feet left unwashed before the evening rite (3.56.3). He prompts Puṣkara to play, and Kali himself becomes the die "Vṛṣa" (3.56.6: *kaliś caiva vṛṣo bhūtvā*); Dvāpara was asked to enter the dice (3.55.13).
 - Citizens and ministers wait at the gate; Nala, possessed, says nothing; the play goes on for months (3.56.18).
 
 **VA-04-06 · The children sent away** · `EXT` · CE 3.57

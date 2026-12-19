@@ -1124,7 +1124,7 @@ Parikṣit's death is all CE and very cinematic:
   - Devavrata goes to **the old minister** (*vṛddhāmātya*), learns the truth, and goes **with elder kṣatriyas** to ask for the girl himself (1.94.65–67). **The charioteer (sūta) telling him is App. I No. 54, not CE.**
   - The dāśa-chief's case (1.94.68–76):
     - she is born of the seed of an Ārya "equal to you", who often praised Śaṃtanu as worthy of her;
-    - **he refused the ṛṣi Asita Devala** for her;
+    - **he refused even the divine seer (devarṣi) Asita (1.94.73; the verse does not say "Devala")** for her;
     - "the only flaw: **you would be the rival half-brother; no one with you as rival lives in peace**".
   - **The vow, in two stages, in the hearing of the kings:**
     1. "**Her son will be our king**" (1.94.78–79).

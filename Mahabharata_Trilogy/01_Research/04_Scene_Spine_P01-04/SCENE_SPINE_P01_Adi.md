@@ -573,21 +573,27 @@ Karṇa's birth and his gift of the armour are told twice in the CE. The Ādi gi
 - Śaṃtanu makes him yuvarāja (1.94.38); four years pass (1.94.40).
 
 **AD-12-09 · The fragrance on the Yamunā; the price** · `MAIN` · CE 1.94.41–53
-- Śaṃtanu follows an indescribable fragrance to a fisher-girl ferrying "for dharma" at her father's command (1.94.41–44).
-- Lines (CE): the fisher-chief: "The son born of her must be king after you, and no one else" (1.94.51). Śaṃtanu will not give it and goes home grieving (1.94.52–53).
+- Śaṃtanu follows an indescribable fragrance to a dark-eyed fisher-girl of divine form, ferrying "for dharma" at her father's command (1.94.41–45).
+- Lines (CE): Śaṃtanu: "Whose are you, who are you, and what do you mean to do?" (1.94.43). The girl: "I am a fisher-girl; I ply the boat for dharma at the command of my father, the fisher-king" (1.94.44).
+- Lines (CE): the fisher-chief: "From birth she was to be given to a groom; but I have a wish; you are truthful, so make me a compact by truth" (1.94.47–49). Śaṃtanu: "What can be given I will give; what cannot, never" (1.94.50).
+- Lines (CE): the fisher-chief: "The son born of her must be king after you, and no one else" (1.94.51). Śaṃtanu will not give it, though burning with desire, and goes home grieving (1.94.52–53).
 
 **AD-12-10 · The father's half-truth; the old minister** · `MAIN` · CE 1.94.54–67
-- Lines (CE): Śaṃtanu hides the reason: "You are my only son; one son is no son; you live by the sword… what then of the line?" (1.94.55–63).
-- Devavrata asks the old minister, learns the truth, and goes with elder kṣatriyas to ask for the girl himself (1.94.65–67).
-- ⚠ Not CE: the charioteer telling him (App. 54).
+- Lines (CE): Devavrata: "All is well with you and all kings obey you; why do you grieve, and why do you not speak?" (1.94.55).
+- Lines (CE): Śaṃtanu says nothing of the girl: "You are our only offspring… better than a hundred sons; one son is no son" (1.94.56–59); "the agnihotra, the three Vedas and sacrifices are not worth a sixteenth of offspring" (1.94.60); "you are always armed, and only a weapon can kill you… that is the whole cause of my grief" (1.94.62–63).
+- Devavrata goes away thinking (1.94.64), asks the old minister, learns of the boon (1.94.65–66), and goes with elder kṣatriyas to ask for the girl for his father himself (1.94.67).
+- ⚠ Not CE: the charioteer telling him (App. 54); "one eye and one son…" (*0980); "you no longer ride out; tell me the illness" (*0977).
 
 **AD-12-11 · The vow** · `MAIN` · CE 1.94.68–94
-- The fisher-chief: she is of the seed of an Ārya equal to you; he refused even the ṛṣi Asita Devala; the only flaw: "no one with you as rival lives in peace" (1.94.68–76).
-- Lines (CE), in the hearing of the kings: "Her son will be our king" (1.94.78–79). Pressed about his own sons (1.94.84): "I gave up the kingship before; now for offspring: from today I shall be a brahmacārin. Sonless, I will still have imperishable worlds" (1.94.86–88).
-- The chief's hair stands on end: "I give her" (1.94.89). Apsarases, gods and ṛṣis rain flowers: "This one is Bhīṣma!" (1.94.90); the kings say it too (1.94.93).
-- Lines (CE): "Mother, get into the chariot; let us go home" (1.94.91).
-- Śaṃtanu gives him death at his own choosing (1.94.94).
-- ⚠ Not CE: the long vow ("as long as I breathe… I renounce kingdom and intercourse") (*0988).
+- The fisher-chief honours him and speaks to him in the royal assembly (1.94.68).
+- Lines (CE): the fisher-chief: "You alone are protector enough for Śaṃtanu; even Indra would regret passing by such a match" (1.94.69–70); she is the child of an Ārya equal to you, who often praised your father; "I refused even the divine seer Asita" (1.94.71–73); the only flaw is a strong rivalry: "no one with you as rival lives in peace" (1.94.74–76).
+- Lines (CE), in the hearing of the kings: "No one born or unborn could say this… her son will be our king" (1.94.78–79).
+- Lines (CE): the fisher-chief: "Your promise among the kings will hold; but about your offspring we have great doubt" (1.94.81–84).
+- Lines (CE): Devavrata: "Hear me, in the hearing of the kings: I gave up the kingship before; now for offspring: from today I shall be a brahmacārin. Sonless, I will still have imperishable worlds in heaven" (1.94.86–88).
+- Lines (CE): the chief's hair stands on end: "I give her" (1.94.89). Apsarases, gods and ṛṣis rain flowers: "This one is Bhīṣma!" (1.94.90); the kings say it too, together and one by one (1.94.93).
+- Lines (CE): "Mother, get into the chariot; let us go home" (1.94.91). He brings her to Hāstinapura and tells Śaṃtanu (1.94.92).
+- Śaṃtanu, pleased, gives him death at his own will (1.94.94). Śaṃtanu speaks no words here; the film uses the narration.
+- ⚠ Not CE: the long vow ("as long as I breathe… I renounce kingdom and intercourse") (*0988); the spoken boon "death will not touch you while you wish to live" (*0991–*0993); "the king grieved long" (*0990).
 
 **AD-12-12 · Citrāṅgada and the gandharva** · `MAIN` (short) · CE 1.95
 - Satyavatī's sons Citrāṅgada and Vicitravīrya; Śaṃtanu dies (1.95.2–4).

@@ -214,10 +214,13 @@ How to read a note:
   - The vow: "Her son will be our king" (1.94.78–79). Then: "from today I shall be a brahmacārin. Sonless, I will still have imperishable worlds" (1.94.86–88).
 - **The turn:** the chief's hair stands on end: "I give her" (1.94.89). Flowers fall: "This one is Bhīṣma!" (1.94.90). TURN@15.
 - **Lines:** "Mother, get into the chariot; let us go home" (1.94.91).
-- **TITLE@16:** the title rises over the chariot.
+- **TITLE@16:** Hāstinapura: the kings say "This is Bhīṣma!" (1.94.93); Śaṃtanu, pleased, gives him death at his own will (1.94.94), in Vaiśaṃpāyana's narration because the CE gives Śaṃtanu no words here. The title rises over the chariot.
 - **Not CE (do not use):**
   - the long vow "as long as I breathe…" (*0988);
+  - "one eye and one son" (*0980);
+  - the spoken boon "death will not touch you while you wish to live" (*0991–*0993);
   - the charioteer telling Devavrata the truth (App. 54). The CE has the old minister.
+- **Screenplay:** `../03_Screenplays/1A/A04_Pratigya_Bhishma.md` (tone sample v1, 19 Dec).
 
 ### Act I · The word (0:17–0:36)
 

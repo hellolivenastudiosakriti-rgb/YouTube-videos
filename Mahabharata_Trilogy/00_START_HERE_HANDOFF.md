@@ -18,14 +18,21 @@
    - बार-बार आने वाले सीनों के 16 "किट"।
 5. **पार्ट 1A और 1B के Story Design Document** बने, beat/drop नक्शे के साथ (`06_Story_Design_P01-04/`):
    - 1A प्रतिज्ञा: 3h15, इंटरवल 1:30 (लाक्षागृह), 36 sequence;
-   - 1B अज्ञातवास: 3h14, इंटरवल 1:39 (यक्ष का सरोवर), 42 sequence;
+   - 1B अज्ञातवास: 3h20, इंटरवल 1:45 (यक्ष का सरोवर), 42 sequence। नल (3½ मिनट) और राम (3 मिनट) की कथाएँ लंबे रूप में हैं;
    - हर कार्ड अपनी जगह पर है, और बोरियत के नियम script से जाँचे गए हैं।
+6. **कैप्टन के फ़ैसले (19 Dec):**
+   - लंबाई तय: 1A 3h15, 1B 3h20;
+   - 1B में कथाएँ लंबी (+6 मिनट);
+   - 1B की शुरुआत (शमी का टुकड़ा) ठीक है;
+   - CE की उलझनें (knots) अभी देखनी बाकी हैं।
+7. **पहली screenplay लिखी गई:** 1A का A04, भीष्म की प्रतिज्ञा (`03_Screenplays/1A/A04_Pratigya_Bhishma.md`)। 1.94.41–94 का हर श्लोक इसमें है, और हर संवाद का हवाला उसी पंक्ति पर है।
 
-**अगला कदम:** screenplay (हिंदी में)। पहले 1A का A04 (भीष्म की प्रतिज्ञा) लिखा जाएगा, ताकि आप उसे ज़ोर से पढ़कर हिंदी का स्वर तय करें।
+**अगला कदम:** कैप्टन A04 ज़ोर से पढ़कर हिंदी का स्वर चुनें (फ़ाइल का सेक्शन 4)। फिर बाकी sequence फ़िल्म के क्रम में लिखे जाएँगे: A01, A02, A03, A05…
 
 **आपकी तरफ़ से अभी बाकी:**
+- A04 को ज़ोर से पढ़कर हिंदी का स्वर चुनना (A, B या C), और यह बताना कि प्रतिज्ञा पहले संस्कृत में हो या नहीं।
+- CE की उलझनें (दोनों Story Design फ़ाइलों का सेक्शन 7)।
 - रथ, झंडे, धनुष और कवच की reference तस्वीरें (जिस स्तर की सुंदरता चाहिए)।
-- जब पहला sequence लिखा जाए, उसे ज़ोर से पढ़कर हिंदी का स्वर बताना।
 
 **कौन सी फ़ाइलें repo में नहीं हैं:** जेमिनी की बाइबलें और आपकी 18 मास्टर फ़ाइलें निजी हैं, क्योंकि repo public है। ये सिर्फ़ आपको भेजी गई zip में हैं ("9. Private files" देखें)।
 
@@ -39,9 +46,10 @@
 2. `01_Research/04_Scene_Spine_P01-04/README.md` — the card format and the rules. Then the four `SCENE_SPINE_P0x_*.md` files. **These are the working base for everything that follows.**
 3. `05_Design_Registers_P01-04/README.md` — characters, props, sets, creatures, reusable kits, and the seven continuity flags.
 4. `06_Story_Design_P01-04/README.md`, then the two `STORY_DESIGN_*.md` files — the films sequence by sequence. **The screenplay follows these.**
-5. `01_Research/03_Master_Bibles_P01-04/README.md` — the CE-only story bibles (the spines were cut from Part C of these).
-6. `01_Research/02_Master_Read_P01-04/00_REPORT.md` — what was read, how, and the five Gemini audits (`audit_*_bible.md`).
-7. `NOW.md` and `README.md` — the **older** track (30 Nov – 10 Dec 2026: teaser, trailer, Kathadeep bridge, MB Brain). See "10. Older material".
+5. `03_Screenplays/README.md`, then `03_Screenplays/1A/A04_Pratigya_Bhishma.md` — the first CE screenplay and the model for every other sequence.
+6. `01_Research/03_Master_Bibles_P01-04/README.md` — the CE-only story bibles (the spines were cut from Part C of these).
+7. `01_Research/02_Master_Read_P01-04/00_REPORT.md` — what was read, how, and the five Gemini audits (`audit_*_bible.md`).
+8. `NOW.md` and `README.md` — the **older** track (30 Nov – 10 Dec 2026: teaser, trailer, Kathadeep bridge, MB Brain). See "10. Older material".
 
 ### 1. The user, and how to talk to them
 
@@ -78,7 +86,7 @@
 10. **Extended version = OTT series.** Every "कथा के अंदर कथा" is kept whole there. In the theatrical films, a told tale appears only as a 3–6 minute "mirror", in a separate inlay style, cut into the main story at the moment the CE tells it.
     - Nala is told to Yudhiṣṭhira after he has lost at dice.
     - Rāma is told after Draupadī's abduction.
-    - **19 Dec:** the Story Design makes these mirrors 10–40 seconds, to fit the running time. The Captain has not yet confirmed this (see 6).
+    - **19 Dec, the Captain's decision:** Nala (1B, B10, about 3½ min) and Rāma (1B, B21, about 3 min) are in the long form, each in its CE beats only; 1B grew by 6 minutes to 3h20. Sāvitrī is 50 seconds. The other mirrors stay 10–40 seconds.
 11. **Nothing in parvas 1–4 is skipped.** Every card has a tag:
     - MAIN — theatrical film;
     - EXT — extended version;
@@ -147,7 +155,7 @@ The full trailer scene list for both films is in the private file `past_decision
 2. ⏭ Gemini reconciliation — **skipped** (19 Dec). Gemini only reviews drafts.
 3. ✅ Design registers (19 Dec).
 4. ✅ Story Design Document 1A/1B with a beat/drop map (19 Dec).
-5. ▶ **Screenplay:** Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. Start with 1A A04 as the tone sample.
+5. ▶ **Screenplay:** Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. **A04 (the vow) is written** as the tone sample (19 Dec); it waits for the Captain's choice of register.
 6. Fact-check index, then the QR verification video.
 7. Trailer script v1, second by second.
 
@@ -186,17 +194,22 @@ The full trailer scene list for both films is in the private file `past_decision
 | Scene spines, 716 cards, every verse covered | `01_Research/04_Scene_Spine_P01-04/` + `check_coverage.py` | Done |
 | Design registers: characters and ages, props/chariots/banners, sets, creatures, reusable kits, generated reuse lists | `05_Design_Registers_P01-04/` + `tools/build_registers.py` | Done |
 | Story Design Document 1A/1B: sequences, beat/drop maps, characters, mirrors, series tables, CE knots, not-shown lists | `06_Story_Design_P01-04/` + `tools/check_story.py` | Done |
-| Screenplay | `03_Screenplays/` (new files; the old ones there are pre-CE) | **Next** |
+| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **Started:** A04 tone sample v1 |
 
 ### 5. Next step: the screenplay
 
-The Story Design Documents are done (19 Dec 2026). Read `06_Story_Design_P01-04/README.md` first. Then:
+The Story Design Documents are done, and the Captain confirmed the lengths and the long Nala and Rāma mirrors (19 Dec 2026). The first sequence is written: `03_Screenplays/1A/A04_Pratigya_Bhishma.md`.
 
-1. **Check before you write.** Run `python3 -I tools/check_story.py` from `06_Story_Design_P01-04/`. It must end with `problems: none`.
-2. **Write the first sample: 1A, sequence A04 (the vow, 0:10–0:17).** Use only the cards that A04 names (AD-12-09 to AD-12-11), their "Lines (CE)", and the A04 note (See / Lines / [BRIDGE] / Cut).
-3. **Send it to the Captain for the read-aloud tone test.** Lock the Hindi tone, then write the rest sequence by sequence, in film order.
-4. **Keep the design and the screenplay in step.** If the screenplay changes a sequence's length or beats, change the sequence table too, and re-run the checker.
-5. **Respect section 7 of each design file** (the CE knots) and section 8 (not shown).
+1. **Wait for the Captain's tone choice.** Section 4 of the A04 file gives four CE lines in three registers (A bookish, B balanced, C plain) and asks whether the vow is said in Sanskrit first. The draft uses B. Lock the register before writing more.
+2. **Then write the rest of 1A in film order:** A01, A02, A03, A05… One file per sequence, in the same shape as A04:
+   - the screenplay;
+   - a table showing where each verse of its range is used;
+   - the fact-check index of its spoken lines;
+   - the non-CE list;
+   - the list of every [BRIDGE].
+3. **Before you write a sequence, read its CE range in the e-text, verse by verse.** Every direct speech you use must be listed under "Lines (CE)" on its spine card; if it is not, add it to the card first. A04 added 1.94.43, 44, 47–50, 55, 60, 69–76 and 81–84 this way.
+4. **Check before and after.** Run `python3 -I tools/check_story.py` from `06_Story_Design_P01-04/`. It must end with `problems: none`. If the screenplay changes a sequence's length or beats, change the sequence table too.
+5. **Respect section 7 of each design file** (the CE knots, still open with the Captain) and section 8 (not shown).
 
 The screenplay format:
 
@@ -213,11 +226,9 @@ The fact-check index lists every [CE] line with its verse and Ganguli section, e
 ### 6. Waiting on the Captain
 
 - **Reference images** for the chariots, banners, bows and armour: the beauty level they want. Nothing has been sent yet.
-- **A read-aloud test of the Hindi tone** on the first written sequence: is it too bookish, or right? Lock the tone after that.
-- **Confirm the Story Design choices** (19 Dec):
-  - the lengths: 1A 3h15 and 1B 3h14, against ~3h10 and ~3h agreed. Each file's section 9 shows a 3h05 cut;
-  - told-tale mirrors of 10–40 seconds in the films, instead of 3–6 minutes (rule 10);
-  - the CE knots in section 7 of each file.
+- **The Hindi tone of A04:** register A, B or C, and Sanskrit-first for the vow or not (A04 file, section 4).
+- **The CE knots** in section 7 of each Story Design file. The Captain said "abhi dekhte hai" (19 Dec); until then each proposed staging stands.
+- Decided on 19 Dec: the lengths (1A 3h15, 1B 3h20), the long Nala and Rāma mirrors, and 1B's cold open.
 - Optional: the Gemini trailer or storyline drafts, **for ideas only**.
 
 ### 7. Environment and tools
@@ -259,7 +270,11 @@ done
 6. **Kīcaka's pyre:** the CE says "bind Kṛṣṇā and carry her" (4.22.5–10), not "tied to the bier".
 7. **The Sun's gift to Yudhiṣṭhira (3.4.1–3) names no vessel.** Do not design a "golden pot" as CE.
 8. **Ages:** Bhīma and Duryodhana were born on the same day (1.114.14). The Pāṇḍavas were born a year apart (1.115.21).
-9. **Read before you claim.** Every fact you write must be checked in the e-text or the spines first. When a spine and the e-text disagree, the e-text wins; fix the spine and say so in the commit.
+9. **The CE text beats the summaries.** Three fixes on 19 Dec, all found while writing:
+   - In Nala's game, **Kali himself becomes the die Vṛṣa** (3.56.6); Dvāpara was only asked to enter the dice (3.55.13). The spine, notes and bible had said Dvāpara.
+   - The fisher-chief refused **"the divine seer Asita"** (1.94.73), not "Asita Devala".
+   - The boon of death at will (1.94.94) has **no spoken words** in the CE. The popular words are star *0991–*0993.
+10. **Read before you claim.** Every fact you write must be checked in the e-text or the spines first. When a spine and the e-text disagree, the e-text wins; fix the spine and say so in the commit.
 
 ### 9. Private files (not in this public repo)
 
