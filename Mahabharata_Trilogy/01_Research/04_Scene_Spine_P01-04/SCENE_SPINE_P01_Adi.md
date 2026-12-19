@@ -621,21 +621,35 @@ Karṇa's birth and his gift of the armour are told twice in the CE. The Ādi gi
 - Satyavatī's sons Citrāṅgada and Vicitravīrya; Śaṃtanu dies (1.95.2–4).
 - Citrāṅgada despises all; a gandharva king of the same name fights him three years at Kurukṣetra on the Hiraṇvatī and kills him by māyā (1.95.6–10). Bhīṣma crowns the boy Vicitravīrya (1.95.11–14).
 - ⚠ Not CE: Satyavatī as a Cedi princess (*0994); "change your name or fight" (*0995).
+- No direct speech in 1.95. The film (A05) tells it in narration: Śaṃtanu dies before Vicitravīrya is grown (1.95.4); Bhīṣma crowns Citrāṅgada at Satyavatī's counsel (1.95.5); three years (*samās tisraḥ*) on the Hiraṇvatī (1.95.8); the gandharva "superior in māyā" kills him and goes to heaven (1.95.9–10); Bhīṣma has the rites done and crowns the boy (1.95.11–12).
+- Ganguli CI puts the fight on the Sarasvatī; the CE has the Hiraṇvatī.
 
 **AD-12-13 · The Kāśi svayaṃvara: one against all** · `MAIN` · CE 1.96.1–43
-- Bhīṣma goes alone, one chariot (1.96.3–4). Lines (CE): "The dharma-speakers call the bride taken by force the best… I carry them off — fight me" (1.96.8–12).
-- They loose 10,000 arrows; he cuts them all (1.96.19–22).
-- Lines (CE): Śālva of Saubha attacks from behind: "Woman-chaser, stop!" (1.96.25–27). Bhīṣma turns "like a smokeless fire"; with the Vāruṇa weapon he kills Śālva's horses and charioteer and lets him live for the girls' sake (1.96.37–39).
-- ⚠ Not CE: the kings mocking "false-vowed brahmacārin" (*0998).
-- Film: Śālva, not Śalya.
+- Bhīṣma goes alone, one chariot, armoured (*varmabhṛt*), with his mother's leave (1.96.3–4). As the kings' names are being announced, he himself chooses the girls (1.96.6) and puts them on his chariot (1.96.7).
+- Lines (CE): Bhīṣma, in a voice like a thundercloud (1.96.7–12): "The wise say a girl is given to the worthy after inviting them, adorned as one can, with wealth too. Some give a girl for a pair of cows, some for an agreed price, some by force, some with consent; some approach a heedless girl; some find one for themselves: the eighth form, remembered by the poets. Kṣatriyas praise the svayaṃvara and go to it; but the dharma-speakers call the bride carried off by force the best. These, kings, I mean to carry off by force from here. Strive with all your might, for victory or the other. Kings, I stand here resolved to fight."
+- He takes leave of the kings and the Kāśi king and drives off (1.96.13). The kings rise in fury, their mail and ornaments flashing "like a fall of stars" (1.96.14–18).
+- They loose 10,000 arrows at once; he cuts them all before they reach him, and pierces every king with three arrows (1.96.19–22). Even his enemies praise his speed (1.96.23).
+- Lines (CE): Śālva of Saubha attacks from behind, like a bull elephant following a cow in heat: "Lustful one (*strīkāma*), stop! Stop!" (1.96.25–27).
+- Bhīṣma turns "like a smokeless fire" (1.96.28–29). The kings become spectators (1.96.30). Śālva covers him with arrows; Lines (CE): the kings: "Well done! Well done!" (1.96.32–34).
+- Lines (CE): Bhīṣma: "Stop! Stop!" (1.96.35); to his charioteer: "Go where this king is, so that I may kill him today, as the king of birds kills a snake" (1.96.36).
+- With the Vāruṇa weapon he crushes Śālva's four horses; he kills the charioteer; for the girls' sake he lets him go alive (1.96.37–39). The kings go home (1.96.40). He crosses forests, rivers and mountains, unwounded (1.96.41–43).
+- ⚠ Not CE: the kings mocking "false-vowed brahmacārin" (*0998); the five-and-two arrow exchange (*1001); "do not fear, sūta" (*1010); Śālva standing head bowed, his bow on the ground (*1012).
+- Film: Śālva, not Śalya. Ganguli CII calls him "Salya" throughout, and names the second weapon "Aindra"; the CE names only the first, the Vāruṇa (1.96.37), and calls the second just "a weapon" (1.96.38).
 
 **AD-12-14 · Ambā speaks and is released** · `MAIN` · CE 1.96.44–51
 - He brings them home "like daughters-in-law, younger sisters, daughters" (1.96.44).
-- Lines (CE): Ambā, before the brāhmaṇas: "I had chosen the lord of Saubha in my heart, and he me; it was also my father's wish… Knowing this, do dharma" (1.96.47–49). Bhīṣma consults the learned and lets her go (1.96.50–51).
-- ⚠ Not CE in Ādi: everything after — Śālva's rejection, years of shuttling, tapas, Kumāra's garland, Drupada's gate, the sex exchange (App. 55). Her story is CE in the Udyoga.
+- He gives them, won by valour, to his younger brother, and settles the wedding with Satyavatī (1.96.45–46).
+- Lines (CE): Ambā, the eldest, as he is about to have the wedding done (1.96.47–49): "I had already chosen the lord of Saubha in my heart as my husband, and he had chosen me first; and this was my father's wish too. At that svayaṃvara I was to choose Śālva. Knowing this, knower of dharma, now do dharma."
+- She says it in the assembly of brāhmaṇas (*viprasaṃsadi*); Bhīṣma thinks; he decides with brāhmaṇas who have mastered the Veda, and gives Ambā leave (*anujajñe*) (1.96.50–51). The Ādi does not say where she goes, or how.
+- ⚠ CE knot: in the Udyoga Ambā says Śālva chose her "in secret, unknown to my father" (5.171.6). The Ādi has "this was my father's wish too" (1.96.48). Part 1 follows the Ādi.
+- ⚠ Not CE: Bhīṣma's reasoning "she is attached to another… she must be given up" (*1019).
+- ⚠ Not CE in Ādi: everything after — Vicitravīrya refusing her, Śālva's rejection, years of shuttling, tapas, Kumāra's garland, Drupada's gate, the sex exchange (App. 55). Her story is CE in the Udyoga.
 
 **AD-12-15 · Vicitravīrya's marriage and death** · `MAIN` (short) · CE 1.96.52–59
 - He marries Ambikā and Ambālikā, becomes lust-driven (1.96.52–53); after seven years, consumption; he dies young, "setting like the sun" (1.96.57–58). Bhīṣma performs all the funeral rites, at Satyavatī's wish (1.96.59).
+- The two wives: tall, *śyāme*, blue-black curling hair, red raised nails; they honour him as a husband worthy of them (1.96.54–55). He is like the Aśvins in form (1.96.56). Friends and physicians try to save him (1.96.58).
+- No direct speech in 1.96.52–59. The film tells it in action and narration.
+- ⚠ Not CE: "bound in love, as if of one mind" (*1020); "Gāṅgeya sank in worry and grief" (*1021).
 
 **AD-12-16 · Satyavatī asks; Bhīṣma refuses** · `MAIN` · CE 1.97
 - Lines (CE): Satyavatī: "Beget sons on your brother's widows; be anointed king; marry" (1.97.8–11).

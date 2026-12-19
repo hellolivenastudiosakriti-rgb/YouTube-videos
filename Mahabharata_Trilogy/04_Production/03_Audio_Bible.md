@@ -62,6 +62,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P1C02_I | Mādrī's pyre | FLOW | grief, wordless female vocalise, fire crackle | 1:30 |
 | MUS_P1C02_J | The ṛṣis vanish | FLOW | eerie suspended chord, then nothing | 1:00 |
 | MUS_P1C02_K | Satyavatī walks into the forest | FLOW | THM_GANGA as an elegy, strings only | 1:30 |
+| MUS_P1C02_L | Kāśi — one against all (screenplay A05, added 19 Dec) | FLOW | THM_BHISHMA at war: pit drums and low brass under fast strings, a taut bowstring motif; at the volley of ten thousand arrows it holds one note, then bursts; it fades out on wheels and wind | 2:00 |
 | MUS_P1C03_A | Bhīma the bully | FLOW | THM_BHIMA as playful percussion | 1:00 |
 | MUS_P1C03_B | Pramāṇakoṭi — feast to drowning | FLOW | festive to sinister; underwater section slows to a heartbeat | 2:30 |
 | MUS_P1C03_C | Cobras and kālakūṭa | FLOW | creeping strings, comic release at the burp | 1:30 |

@@ -84,5 +84,5 @@ It must end with `problems: none`. Every run rewrites `generated/`; do not edit 
 ## Next step
 
 1. **The screenplay**, in Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. The format is in `../00_START_HERE_HANDOFF.md`, section 5.
-2. **First sample: 1A, sequence A04 (the vow)**, in `../03_Screenplays/1A/`: written (19 Dec). The Captain locked Hindi register B, with the vow (1.94.88ab) as the one Sanskrit line in 1A. A01, A02 and A03 followed the same day, so 1A is written from 0:00 to 0:17. The other sequences follow in film order.
+2. **First sample: 1A, sequence A04 (the vow)**, in `../03_Screenplays/1A/`: written (19 Dec). The Captain locked Hindi register B, with the vow (1.94.88ab) as the one Sanskrit line in 1A. A01, A02, A03 and A05 followed the same day, so 1A is written from 0:00 to 0:24. The other sequences follow in film order.
 3. Then the fact-check index, the QR video, and the trailer script.

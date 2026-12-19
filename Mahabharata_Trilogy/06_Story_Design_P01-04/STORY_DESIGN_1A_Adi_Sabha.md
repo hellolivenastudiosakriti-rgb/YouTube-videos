@@ -237,6 +237,9 @@ How to read a note:
 - **QUIET@22:** Ambā: "I had chosen the lord of Saubha in my heart… do dharma" (1.96.47–49). He lets her go.
 - **HOOK@23:** Vicitravīrya "setting like the sun" (1.96.57–58).
 - **Note:** Śālva, not Śalya. Ambā's later story is CE only in the Udyoga, not here.
+- **Śālva's taunt and the narrator's answer:** "Lustful one, stop!" (1.96.27); later, "like daughters-in-law, younger sisters, daughters" (1.96.44). Both are CE; the film only places them close together.
+- **Cut:** the empty throne after Vicitravīrya's rites (1.96.59), into A06.
+- **Screenplay:** `../03_Screenplays/1A/A05_Kashi_aur_Amba.md` (v1, 19 Dec).
 
 **A06 · The niyoga night (0:24–0:30)**
 - **Bhīṣma refuses Satyavatī** (AD-12-16): "Earth may give up its smell… I will not give up truth" (1.97.14–18). AD-12-17 is a single line about the precedents.
@@ -570,6 +573,7 @@ Each name card appears the first time the character is seen as an adult or on a 
 | Śaṃtanu | A02 · AD-12-04 | Meets her on the bank | शांतनु · हस्तिनापुर नरेश | The hunter on the river bank (AD-12-04) |
 | Bhīṣma (Devavrata) | A03 · AD-12-08 | The arrow dam | देवव्रत · गांगेय | The arrows across the river; later the flowers of the vow |
 | Satyavatī | A04 · AD-12-09 | The fragrance on the Yamunā | सत्यवती | The fragrance (1.94.41) |
+| Śālva | A05 · AD-12-13 | Strikes Bhīṣma from behind | शाल्व · सौभ का राजा | "Lord of Saubha" (1.96.48); the man Ambā chose |
 | Ambā | A05 · AD-12-14 | Speaks before the brāhmaṇas | अम्बा · काशी की राजकुमारी | Her own words (1.96.47–49) |
 | Dhṛtarāṣṭra, Pāṇḍu, Vidura | A06 · AD-12-19 | The three births | (as adults, in A07) | Blind; pale; the slave-girl's son |
 | Gāndhārī | A07 · AD-13-03 | Binds her own eyes | गांधारी | The folded cloth, always on (1.103.13) |
@@ -647,6 +651,7 @@ These cards are not in the theatrical cut, or appear there only as a mirror.
 
 | Where | The knot | Proposed staging |
 |---|---|---|
+| A05 · AD-12-14 | Ambā: "this was my father's wish too" (1.96.48); in the Udyoga, Śālva chose her "in secret, unknown to my father" (5.171.6) | 1A follows the Ādi. Decide when Ambā's story is written for Part 2 |
 | A09 · AD-14-13 | Mādrī burns at Śataśṛṅga (1.116.31), yet "two bodies" come home (1.117) | The remains are carried home; full rites at the Gaṅgā. Mark it [BRIDGE] |
 | A16 · AD-16-11 | The decoy family is deliberate, and the CE does not comment | Play it straight; add no motive and no apology |
 | A33 · SA-06-10 | Brought after a message (2.60.15), yet dragged (2.60.16–24) | 2.60.15 is her state as she arrives, dragged. Mark it [BRIDGE] |
@@ -661,6 +666,8 @@ These cards are not in the theatrical cut, or appear there only as a mirror.
 | Gaṇeśa writes the Bhārata | The frame is Vyāsa's Bhārata, told in the breaks of the snake sacrifice | AD-08-08 |
 | Gaṅgā strangles the babies | She drowns them | AD-12-05 |
 | The long "as long as I breathe" vow | The short CE vow | AD-12-11 |
+| The kings mock Bhīṣma at Kāśi as an old, false-vowed brahmacārin | Star *0998. Bhīṣma chooses the girls and speaks first | AD-12-13 |
+| Bhīṣma kills Śālva's horses with the "Aindra" weapon; "king Salya" | The Vāruṇa weapon (1.96.37); Śālva of Saubha. Both slips are Ganguli's | AD-12-13 |
 | Bhīma in Nāgaloka drinking nectar | Tied, thrown, he breaks free by his own strength | AD-15-03 |
 | Aśvatthāman's flour milk | Droṇa's grievance is the broken friendship | AD-15-09 |
 | Arjuna sees the bird's eye | He sees its head | AD-15-17 |

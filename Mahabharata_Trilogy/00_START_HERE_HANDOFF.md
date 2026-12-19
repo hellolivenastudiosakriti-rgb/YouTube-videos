@@ -33,7 +33,9 @@
 
 9. **Film ki shuruaat likhi gayi (19 Dec):** A01 sarpasatra, A02 Gaṅgā aur aath putra, A03 baanon ka baandh (`03_Screenplays/1A/`). Ab 0:00 se 0:17 tak 1A poora likha hai. Har file mein har verse ka hisaab hai: kaunsa screen par hai, aur kaunsa kyon nahi.
 
-**Agla kadam:** A05 (Citrāṅgada, Kāśi ka svayaṃvara aur Ambā, 1.95–1.96), phir A06, A07… film ke order mein.
+10. **A05 likha gaya (19 Dec):** Citrāṅgada, Kāśi ka svayaṃvara, Śālva, Ambā aur Vicitravīrya (`03_Screenplays/1A/A05_Kashi_aur_Amba.md`). Ab 1A 0:00 se 0:24 tak likhi hai. Captain se ek sawaal khula hai: Look Bible ki teen baatein CE se mel nahi khaati (gandharva ke pankh, Citrāṅgada ki talwaar, Ambikā-Ambālikā ka rang). Look Bible "locked" hai, isliye badla nahi.
+
+**Agla kadam:** A06 (niyoga ki raat, 1.97–1.100, aur Māṇḍavya ka mirror), phir A07… film ke order mein.
 
 **आपकी तरफ़ से अभी बाकी:**
 - CE की उलझनें (दोनों Story Design फ़ाइलों का सेक्शन 7)।
@@ -51,7 +53,7 @@
 2. `01_Research/04_Scene_Spine_P01-04/README.md` — the card format and the rules. Then the four `SCENE_SPINE_P0x_*.md` files. **These are the working base for everything that follows.**
 3. `05_Design_Registers_P01-04/README.md` — characters, props, sets, creatures, reusable kits, and the seven continuity flags.
 4. `06_Story_Design_P01-04/README.md`, then the two `STORY_DESIGN_*.md` files — the films sequence by sequence. **The screenplay follows these.**
-5. `03_Screenplays/README.md`, then `03_Screenplays/1A/A01_Sarpasatra.md` to `A04_Pratigya_Bhishma.md` — the first CE screenplays and the model for every other sequence.
+5. `03_Screenplays/README.md`, then `03_Screenplays/1A/A01_Sarpasatra.md` to `A05_Kashi_aur_Amba.md` — the first CE screenplays and the model for every other sequence.
 6. `01_Research/03_Master_Bibles_P01-04/README.md` — the CE-only story bibles (the spines were cut from Part C of these).
 7. `01_Research/02_Master_Read_P01-04/00_REPORT.md` — what was read, how, and the five Gemini audits (`audit_*_bible.md`).
 8. `NOW.md` and `README.md` — the **older** track (30 Nov – 10 Dec 2026: teaser, trailer, Kathadeep bridge, MB Brain). See "10. Older material".
@@ -162,7 +164,7 @@ The full trailer scene list for both films is in the private file `past_decision
 2. ⏭ Gemini reconciliation — **skipped** (19 Dec). Gemini only reviews drafts.
 3. ✅ Design registers (19 Dec).
 4. ✅ Story Design Document 1A/1B with a beat/drop map (19 Dec).
-5. ▶ **Screenplay:** Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. **A01–A04 are written** (19 Dec): 1A from 0:00 to 0:17. The Captain locked the register (see 3.7). Next: A05, A06… in film order.
+5. ▶ **Screenplay:** Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. **A01–A05 are written** (19 Dec): 1A from 0:00 to 0:24. The Captain locked the register (see 3.7). Next: A06, A07… in film order.
 6. Fact-check index, then the QR verification video.
 7. Trailer script v1, second by second.
 
@@ -208,20 +210,20 @@ The full trailer scene list for both films is in the private file `past_decision
 | Scene spines, 716 cards, every verse covered | `01_Research/04_Scene_Spine_P01-04/` + `check_coverage.py` | Done |
 | Design registers: characters and ages, props/chariots/banners, sets, creatures, reusable kits, generated reuse lists | `05_Design_Registers_P01-04/` + `tools/build_registers.py` | Done |
 | Story Design Document 1A/1B: sequences, beat/drop maps, characters, mirrors, series tables, CE knots, not-shown lists | `06_Story_Design_P01-04/` + `tools/check_story.py` | Done |
-| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **Started:** A01–A04 (0:00–0:17) |
+| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **Started:** A01–A05 (0:00–0:24) |
 
 ### 5. Next step: the screenplay
 
-The Story Design Documents are done, and the Captain confirmed the lengths and the long Nala and Rāma mirrors (19 Dec 2026). A04 was written first as the tone sample; then A01, A02 and A03. 1A is written from 0:00 to 0:17.
+The Story Design Documents are done, and the Captain confirmed the lengths and the long Nala and Rāma mirrors (19 Dec 2026). A04 was written first as the tone sample; then A01, A02, A03 and A05. 1A is written from 0:00 to 0:24.
 
 1. **The tone is locked** (3.7): register B, and the one Sanskrit line is the vow.
-2. **Write the rest of 1A in film order:** A05, A06… One file per sequence, in the same shape as A01–A04:
+2. **Write the rest of 1A in film order:** A06, A07… One file per sequence, in the same shape as A01–A05:
    - the screenplay;
    - a table showing where each verse of its range is used;
    - the fact-check index of its spoken lines;
    - the non-CE list;
    - the list of every [BRIDGE].
-3. **Before you write a sequence, read its CE range in the e-text, verse by verse,** and the star passages for that range in `Supp01_UR.txt`. Every direct speech you use must be listed under "Lines (CE)" on its spine card; if it is not, add it to the card first. A04 added 1.94.43, 44, 47–50, 55, 60, 69–76 and 81–84 this way; A01–A03 did the same for AD-09-01, AD-09-03 and AD-12-01 to AD-12-08.
+3. **Before you write a sequence, read its CE range in the e-text, verse by verse,** and the star passages for that range in `Supp01_UR.txt`. Every direct speech you use must be listed under "Lines (CE)" on its spine card; if it is not, add it to the card first. A04 added 1.94.43, 44, 47–50, 55, 60, 69–76 and 81–84 this way; A01–A03 did the same for AD-09-01, AD-09-03 and AD-12-01 to AD-12-08; A05 for AD-12-12 to AD-12-15.
    - Keep the scene headings precise: list only the verses that are on screen. Then a verse count over the `[CE …]` tags shows exactly the verses left out, and section 4 of the file must explain each one.
 4. **Check before and after.** Run `python3 -I tools/check_story.py` from `06_Story_Design_P01-04/`. It must end with `problems: none`. If the screenplay changes a sequence's length or beats, change the sequence table too.
 5. **Respect section 7 of each design file** (the CE knots, still open with the Captain) and section 8 (not shown).
@@ -300,6 +302,11 @@ done
    - **Gaṇeśa as scribe is in neither the CE nor the BORI apparatus** (only the invocation stars *0006, *0009). It is not "App. I, No. 1". A first draft of A01 had that wrong.
    - **Gaṅgā's "he will come back grown; I will come when called" is star *0958.** In the CE she simply vanishes with the boy (1.93.43).
    - The CE does not say the arrow dam breaks, or how Gaṅgā leaves after giving him back (*0972 adds that she vanished).
+12. **More fixes from A05 (19 Dec):**
+   - **The kings' mockery of the "old, false-vowed brahmacārin" at Kāśi is star *0998.** In the CE Bhīṣma chooses the girls and speaks first (1.96.6–7).
+   - **The CE names the Vāruṇa weapon (1.96.37).** Ganguli calls the second weapon "Aindra"; the CE calls it just "a weapon" (1.96.38). A first spine edit had this wrong.
+   - The Ādi does not say where Ambā goes or how (1.96.51). Her later story (App. 55 here) is CE only in the Udyoga, and the Udyoga differs on her father (5.171.6 vs 1.96.48).
+   - **Check the Look Bible against the CE before using a look.** It is "locked", so flag a mismatch to the Captain; do not change it. A05 found three (GCH_A wings, CKR_A sword, AMK_A/AML_A skin).
 
 ### 9. Private files (not in this public repo)
 
