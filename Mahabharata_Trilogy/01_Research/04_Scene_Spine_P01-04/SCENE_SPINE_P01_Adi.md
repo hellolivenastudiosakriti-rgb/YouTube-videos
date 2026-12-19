@@ -359,13 +359,16 @@ Karṇa's birth and his gift of the armour are told twice in the CE. The Ādi gi
 - Śaunaka asks for the stories told at the snake sacrifice (1.53.27–30).
 - During the breaks in the rite the brāhmaṇas told Vedic tales, but Vyāsa told the great Bhārata (1.53.31). Śaunaka asks to hear it; Sauti begins "from the beginning" (1.53.32–36).
 - Film: this, not Gaṇeśa, is the CE frame.
+- Film (A01): 1.53.31 only, as the image of the interval in the rite. The Śaunaka–Sauti exchange (1.53.27–30, 32–36) is the outer frame and stays in the series.
 
 ## Act 9 · Ādivaṃśāvataraṇa (CE 1.54–1.61)
 
 **AD-09-01 · Vyāsa at the snake sacrifice** · `FRAME` · CE 1.54
 - Vyāsa comes with his pupils. His origin recapped: born of Kālī (Satyavatī) by Parāśara on a Yamunā island while she was a maiden; grew at once; divided the Veda into four (1.54.2–5).
 - Janamejaya gives him a golden seat, "as Indra to Bṛhaspati", and asks: "How did the breach among them come about, and how was that world-ending war fought?" (1.54.19).
-- Lines (CE): Vyāsa to Vaiśaṃpāyana: "Tell him all you heard from me" (1.54.21–22). Vyāsa does not narrate himself.
+- The worship: water for the feet, water to sip, the arghya and a cow (1.54.13).
+- Lines (CE): Janamejaya: "You saw the Kurus and Pāṇḍavas with your own eyes… how did the breach among them come about, and how was that great war fought that ended living beings? … my grandsires, whose minds fate had seized: tell it all, lord" (1.54.18–20).
+- Lines (CE): Vyāsa to Vaiśaṃpāyana: "Tell him all of it, how the breach came about between the Kurus and Pāṇḍavas, as you heard it from me" (1.54.22; 1.54.21 is narration). Vyāsa does not narrate himself.
 
 **AD-09-02 · Vaiśaṃpāyana's summary of the epic** · `MENTION` · CE 1.55
 - Poison for Bhīma; Bhīma bound and thrown into the Gaṅgā at Pramāṇakoṭi, black snakes bite him; Vidura their shield; the lac house planned with Karṇa and Duḥśāsana; Hiḍimba, Ekacakrā, Baka, Pañcāla, Draupadī; back "after a year" (1.55.22); Khāṇḍavaprastha "so there is no quarrel among brothers" (1.55.23–24).
@@ -375,8 +378,9 @@ Karṇa's birth and his gift of the armour are told twice in the CE. The Ādi gi
 - ⚠ Not CE: "twelve years" exile (*0477); Ulūpī, Citrāṅgadā in this summary (*0481); after-war summary (*0482); **App. 31: Janamejaya's brahmahatyā and fainting priests as the reason for hearing the Bhārata**.
 
 **AD-09-03 · Janamejaya's six questions; "This history is called Jaya"** · `FRAME` / `MENTION` · CE 1.56
-- Six "why"s (1.56.4–10): why the dharmic Pāṇḍavas killed and were praised; why they bore the wrongs; why Bhīma held back his anger; **why Draupadī, able to burn them with a glance, did not**; why the twins and Arjuna followed Yudhiṣṭhira into the dice; how Arjuna with Kṛṣṇa alone sent armies to the next world.
-- Lines (CE): "This history is called Jaya" (1.56.19). Vyāsa made it in three years, rising early every day (1.56.32). **"In dharma, artha, kāma and mokṣa: what is here is elsewhere; what is not here is nowhere" (1.56.33) — CE here.**
+- A statement and six questions (1.56.4–10): the cause cannot be small, when the dharma-knowing Pāṇḍavas killed those who should not be killed and are still praised (4); why they bore the wrongs, though able and blameless (5); how Bhīma held back his anger (6); **how Draupadī, able to burn them with her terrible eye, did not** (7); how the two Pārthas (Bhīma and Arjuna) and Mādrī's two sons followed Yudhiṣṭhira as he was cheated at the dice (8); how Yudhiṣṭhira bore a torment he did not deserve (9); how Arjuna, with Kṛṣṇa as charioteer, alone sent armies to the world of the fathers (10).
+- Lines (CE): Janamejaya: "You told it in brief; tell it again in full; I am not sated hearing of my forebears" (1.56.1–3); the statement and six questions (1.56.4–10); "Tell me all of it as it happened" (1.56.11).
+- Lines (CE): Vaiśaṃpāyana: "I will tell the whole thought of Vyāsa; Satyavatī's son set it out in a hundred thousand ślokas" (1.56.12–13). "This history is called Jaya" (1.56.19). Vyāsa made it in three years, rising early every day (1.56.32). **"In dharma, artha, kāma and mokṣa: what is here is elsewhere; what is not here is nowhere" (1.56.33) — CE here.**
 - ⚠ Not CE: *0494/*0495; App. 32, 33, 34.
 - Film: the six questions are a ready-made thematic spine.
 
@@ -537,25 +541,33 @@ Karṇa's birth and his gift of the armour are told twice in the CE. The Ādi gi
 
 **AD-12-01 · Mahābhiṣa looks at Gaṅgā** · `MAIN` (prologue) · CE 1.91.1–7
 - Brahmā's court. The wind lifts Gaṅgā's moon-white garment; the gods look down; King Mahābhiṣa stares (1.91.4–5). Brahmā: be born among mortals (1.91.6). He chooses Pratīpa as father (1.91.7).
+- Lines (CE): Vaiśaṃpāyana (narration): Mahābhiṣa of the Ikṣvāku line, true in word and deed, won heaven by a thousand aśvamedhas and a hundred vājapeyas (1.91.1–2). Brahmā: "Born among mortals, you will regain the worlds" (1.91.6).
 - ⚠ Not CE: "she will do you wrongs; when you grow angry you are freed" (*0911).
 
 **AD-12-02 · The Vasus ask Gaṅgā to drown them** · `MAIN` · CE 1.91.8–22
 - Gaṅgā, thinking of him, meets the Vasus, cursed by Vasiṣṭha; their account: they passed over him unseen at his twilight rite (1.91.11–12). They ask her to bear them and drown them at birth, with Śaṃtanu son of Pratīpa as father (1.91.14–18).
 - Gaṅgā: one son must live (1.91.19). Each Vasu gives an eighth of his vigour: one mighty son, who will have no offspring (1.91.20–21). The pact made, the Vasus leave (1.91.22).
 - Note: Gaṅgā tells a different reason later (the cow, AD-12-06); both are CE.
+- Lines (CE): Gaṅgā: "What is this? Why are your forms ruined? Is all well with the gods?" (1.91.10); "So be it. Who among mortals will be your begetter?" (1.91.15); "I think so too; I will do what is dear to him" (1.91.17); "I will; but let him have one son, so that his union with me is not fruitless" (1.91.19).
+- Lines (CE): the Vasus: "Cursed by Vasiṣṭha in anger for a small offence: be born in a womb" (1.91.11, 13); "Become human and bear us; we will not enter a human woman's impure womb" (1.91.14); "Pratīpa's son, the righteous king Śaṃtanu" (1.91.16); "Throw us into the water as soon as we are born" (1.91.18); "Each of us gives an eighth of his vigour… your son will be sonless" (1.91.20–21).
+- Film (A02.2): 1.91.12 (the twilight rite) is not spoken; the film gives the reason once, in Gaṅgā's telling (1.93). The series keeps both.
 
 **AD-12-03 · Gaṅgā on Pratīpa's right thigh** · `MAIN` · CE 1.92.1–23
-- Lines (CE): Pratīpa: "The right thigh is the seat of children and daughters-in-law; the left is the beloved's. Be my daughter-in-law" (1.92.9–11). Her condition: never ask her lineage or question her acts (1.92.14).
-- Śaṃtanu is born (1.92.17–18). Pratīpa's charge: if a divine woman comes to you in secret, do not ask who she is (1.92.20–22). He crowns Śaṃtanu and goes to the forest (1.92.23).
+- Lines (CE): Pratīpa: "What can I do for you, fair one?" (1.92.4). She: "I desire you, king; love me" (1.92.5). Pratīpa: "I do not go to another's wife from desire, nor to a woman not of my varṇa" (1.92.6). She: "I am not unfit; love me, a maiden" (1.92.7).
+- Lines (CE): Pratīpa: "A breach of dharma would destroy me" (1.92.8); "The right thigh is the seat of children and daughters-in-law; the left is the beloved's. Be my daughter-in-law" (1.92.9–11). She: "So be it" (1.92.12); her condition: never ask her lineage or question her acts (1.92.14).
+- Śaṃtanu is born (1.92.17–18). He crowns Śaṃtanu and goes to the forest (1.92.23).
+- Lines (CE): Pratīpa's charge: "If that divine woman comes to you in secret, wanting a son, do not ask 'who are you, whose are you?'; do not question what she does; by my command, love her" (1.92.20–22).
 
 **AD-12-04 · Śaṃtanu meets Gaṅgā** · `MAIN` · CE 1.92.24–42
 - Śaṃtanu the hunter finds a radiant woman alone on the Gaṅgā bank; he "drinks her with his eyes and is not sated" (1.92.26–29); "goddess, dānavī, gandharvī, apsaras, yakṣī, nāgī or human — be my wife" (1.92.30–31).
-- Lines (CE): she: "Whatever I do, good or bad, you must not stop me or speak unkindly to me; the day you do, I leave" (1.92.34–35). Years pass unnoticed (1.92.42).
+- Lines (CE): Śaṃtanu: "Goddess, dānavī, gandharvī, apsaras, yakṣī, nāga woman or human, whoever you are, be my wife" (1.92.30–31).
+- Lines (CE): she: "I will be your queen, obedient to you" (1.92.33); "Whatever I do, good or bad, you must not stop me or speak unkindly to me; the day you do, I leave" (1.92.34–35). Śaṃtanu: "So be it" (1.92.36). Years pass unnoticed (1.92.42).
 
 **AD-12-05 · Seven sons into the river; the eighth** · `MAIN` · CE 1.92.43–55
 - Each newborn she throws into the Gaṅgā saying "I gladden you" (1.92.43–44); he stays silent for fear she will leave (1.92.45).
-- Lines (CE): at the eighth, she "almost laughing": "Do not kill! Who are you, whose are you? Why do you kill your sons? Child-killer, stop!" (1.92.46–47). She: "I will not kill this one, but my time with you is used up" (1.92.48).
-- She reveals herself as Gaṅgā, explains the Vasus and the curse, and leaves him "this son of great vow" (1.92.49–55).
+- Lines (CE): Gaṅgā, at each birth: "I gladden you" (1.92.44; spoken in Hindi in the film).
+- Lines (CE): at the eighth, she "almost laughing": "Do not kill! Who are you, whose are you? Why do you kill your sons? Child-killer, do not take on this great sin; stop, condemned one!" (1.92.46–47). She: "You who want a son: I do not kill your son; but my stay with you is over, as the compact was made" (1.92.48).
+- Lines (CE): she: "I am Gaṅgā, Jahnu's daughter… these are the eight Vasus… by begetting them you have won imperishable worlds… they are freed from Āpava's curse; farewell; guard this son of great vow… know him as Gaṅgā-given" (1.92.49–55).
 - ⚠ Not CE: **strangling the newborns (*0946)** — the CE has drowning.
 
 **AD-12-06 · Vasiṣṭha's cow; Gaṅgā takes the child** · `MAIN` (short, in Gaṅgā's telling) · CE 1.93
@@ -563,14 +575,24 @@ Karṇa's birth and his gift of the armour are told twice in the CE. The Ādi gi
 - Dyaus's wife wants the cow for her human friend Jinavatī; Dyaus and his brothers steal cow and calf (1.93.13–27).
 - Vasiṣṭha's curse: born as men; the seven freed within a year; Dyaus to live long, childless, dharmic, devoted to his father, giving up women (1.93.31–39).
 - Gaṅgā vanishes taking the child (1.93.43): Devavrata, also Gāṅgeya (1.93.44).
+- Lines (CE): Śaṃtanu: "Who is this Āpava? What was the Vasus' fault? What did this boy do, that he will live among men? Tell me, Jāhnavī" (1.93.1–3).
+- Lines (CE): Gaṅgā's telling (1.93.5–42), heard in the film as her voice over the inlay: Vasiṣṭha called Āpava; the wish-cow; Jinavatī; the theft; the Vasus asked her to throw them in (1.93.5–9, 21–27, 40–42).
+- Lines (CE): Vasiṣṭha: "Because the Vasus took my cow, they will all be born among men" (1.93.31); "You seven will be freed in a year; Dyaus will live long among men… will have no offspring… dharmic, learned, devoted to his father's good, he will give up the pleasures of women" (1.93.36–39).
+- Lines (CE): Vaiśaṃpāyana (narration): "He was named Devavrata, and Gāṅgeya… greater than Śaṃtanu in virtues" (1.93.44); "I will tell of Śaṃtanu's virtues… whose history is called the Mahābhārata" (1.93.45cd–46, heard at the start of A03).
+- ⚠ Not CE: "Grown, the boy will come back to you; I will come when you call" (*0958).
 
 **AD-12-07 · Śaṃtanu's reign; 36 years alone** · `MENTION` · CE 1.94.1–20
 - A model reign; "king of kings"; no needless killing of animals. For 36 years he had no pleasure in women and lived in the forest (1.94.18).
+- Lines (CE): Vaiśaṃpāyana (narration, one voice-over in the film): the kings consecrated him king of kings (1.94.6); no needless killing (1.94.13); "sixteen, eight, four and eight years" with no pleasure in women (1.94.18); his son Gāṅgeya Devavrata, master of all weapons, a mahāratha (1.94.19–20).
+- ⚠ Not CE: Ganguli's "after thirty-six years of family happiness he retired to the woods" inverts 1.94.18.
 
 **AD-12-08 · The arrow dam** · `MAIN` · CE 1.94.21–40
 - Hunting, Śaṃtanu finds the Gaṅgā shallow: a tall youth has dammed the river with sharp arrows, using a divine weapon (1.94.21–25). The youth bewilders him with māyā and vanishes (1.94.26–27).
-- Gaṅgā appears holding the boy by the right hand (1.94.28–30). His training: the Vedas from Vasiṣṭha; the śāstras of Uśanas and Bṛhaspati; all the weapons of Rāma Jāmadagnya (1.94.31–36).
+- Gaṅgā shows him, holding the boy by the right hand; Śaṃtanu does not recognise Gaṅgā (1.94.28–30). His training: the Vedas from Vasiṣṭha; the śāstras of Uśanas and Bṛhaspati; all the weapons of Rāma Jāmadagnya (1.94.31–36).
 - Śaṃtanu makes him yuvarāja (1.94.38); four years pass (1.94.40).
+- Lines (CE): Śaṃtanu (thought): "Why does this best of rivers not flow today as before?" (1.94.22). Śaṃtanu to Gaṅgā: "Show him!" (1.94.28).
+- Lines (CE): Gaṅgā: "This is the eighth son you begot in me; take him home… my own son, given by me: hero, take the hero home" (1.94.31–36).
+- ⚠ Not CE: Gaṅgā vanishing after she gives him the son (*0972); "take this son whom I raised" (*0969). The CE does not say the arrow dam breaks.
 
 **AD-12-09 · The fragrance on the Yamunā; the price** · `MAIN` · CE 1.94.41–53
 - Śaṃtanu follows an indescribable fragrance to a dark-eyed fisher-girl of divine form, ferrying "for dharma" at her father's command (1.94.41–45).

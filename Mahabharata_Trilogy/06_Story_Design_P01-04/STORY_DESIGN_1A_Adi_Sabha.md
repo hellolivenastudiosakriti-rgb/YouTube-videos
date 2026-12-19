@@ -187,24 +187,28 @@ How to read a note:
 ### Opening (0:00–0:17)
 
 **A01 · Cold open: the snake-sacrifice fire (0:00–0:02)**
-- **See:** black; a fire roars; snakes fall into it. Janamejaya on a golden seat gives Vyāsa a seat (AD-09-01).
-- **Lines:** Janamejaya: "How did the breach among them come about, and how was that world-ending war fought?" (1.54.19). Vyāsa, to Vaiśaṃpāyana: "Tell him all you heard from me" (1.54.21–22).
+- **See:** black, with the first line of the BORI text written on screen (1.1.0, "…then let the Jaya be recited"); a fire roars; snakes fall into it (1.47.18–22, image only). Janamejaya rises and gives Vyāsa a golden seat (1.54.10–11, AD-09-01).
+- **Lines:** Janamejaya: "How did the breach among them come about, and how was that world-ending war fought?" (1.54.18–20). Vyāsa, to Vaiśaṃpāyana: "Tell him all you heard from me" (1.54.22). Janamejaya's statement and six questions (1.56.4–10). Vaiśaṃpāyana: "This history is called Jaya" (1.56.19); "what is here is elsewhere; what is not here is nowhere" (1.56.33).
 - **[BRIDGE]:** Vaiśaṃpāyana's voice may carry later time-jumps as MENTION captions. It says no more than the cards say.
-- **Cut:** on the word "Jaya" (1.56.19), from the fire to water.
+- **Cut:** on 1.56.33, from the fire to water. (v1 of this note had the cut on "Jaya"; the screenplay keeps the CE order, in which 1.56.33 ends the same speech.)
+- **Screenplay:** `../03_Screenplays/1A/A01_Sarpasatra.md` (v1, 19 Dec).
 
 **A02 · Gaṅgā and the seven sons (0:02–0:08)**
 - **See:** Brahmā's court: the wind lifts Gaṅgā's garment and Mahābhiṣa stares (1.91.4–5). The Vasus' pact (1.91.14–21). Gaṅgā on Pratīpa's right thigh (1.92.9–11). Śaṃtanu meets her on the bank (1.92.26–31).
 - **The newborns:** seven are thrown into the river, each with "I gladden you" (1.92.43–44). They are drowned, never strangled (the strangling is *0946).
-- **Lines:** at the eighth: "Do not kill! … Child-killer, stop!" (1.92.46–47). Gaṅgā: "I will not kill this one, but my time with you is used up" (1.92.48).
+- **Lines:** at the eighth: "Do not kill! … Child-killer, stop!" (1.92.46–47). Gaṅgā: "I do not kill your son; but my stay with you is over" (1.92.48).
 - **HOOK@6:** the eighth child.
 - **[BRIDGE]:** the passing years as river-light; no words.
-- **Cut:** Gaṅgā walks into the river with the child (1.93.43).
+- **Gaṅgā's telling (1.93):** Vasiṣṭha's cow, in the inlay style, about 40 seconds. Vasiṣṭha's curse sets up the vow: Dyaus "will have no offspring… devoted to his father's good… will give up women" (1.93.38–39).
+- **Cut:** Gaṅgā vanishes, taking the child (1.93.43).
+- **Screenplay:** `../03_Screenplays/1A/A02_Ganga_aur_Vasu.md` (v1, 19 Dec).
 
 **A03 · The arrow dam (0:08–0:10)**
 - **See:** the Gaṅgā runs shallow. A tall youth has dammed it with arrows (1.94.21–25). He vanishes by māyā. Gaṅgā brings him back by the right hand (1.94.28–30).
 - **The youth's training, one line:** Vasiṣṭha, Uśanas, Bṛhaspati, Rāma Jāmadagnya (1.94.31–36).
 - **SET@9.** AD-12-07 (the 36 lonely years) is a single caption.
-- **Cut:** Śaṃtanu makes him yuvarāja (1.94.38).
+- **Cut:** Śaṃtanu makes him yuvarāja (1.94.38); the caption "four years" (1.94.40).
+- **Screenplay:** `../03_Screenplays/1A/A03_Baan_ka_Baandh.md` (v1, 19 Dec).
 
 **A04 · The price and the vow (0:10–0:17)**
 - **The fragrance:** Śaṃtanu follows it to the fisher-girl (1.94.41–44). QUIET@11.
@@ -220,7 +224,7 @@ How to read a note:
   - "one eye and one son" (*0980);
   - the spoken boon "death will not touch you while you wish to live" (*0991–*0993);
   - the charioteer telling Devavrata the truth (App. 54). The CE has the old minister.
-- **Screenplay:** `../03_Screenplays/1A/A04_Pratigya_Bhishma.md` (tone sample v1, 19 Dec).
+- **Screenplay:** `../03_Screenplays/1A/A04_Pratigya_Bhishma.md` (v2, 19 Dec).
 
 ### Act I · The word (0:17–0:36)
 

@@ -409,7 +409,7 @@ Every spoken line, with its verse. The Sanskrit is quoted only as a pāda for fi
 
 | Popular version | What it is | What the CE has |
 |---|---|---|
-| Devavrata "surpassing his father in virtue" | *0974 | — |
+| Devavrata "surpassing his father in virtue", repeated after 1.94.39 | *0974 | The same praise is CE once, at 1.93.44 (spoken in A02.8) |
 | Śaṃtanu: "I want the fisher's daughter as my wife" | *0975 | He asks for her (1.94.46); no such line |
 | "Why do you burn with grief?"; "you no longer ride out; you are pale and thin; tell me the illness" | *0976, *0977 | Devavrata's question is 1.94.55 only |
 | "The father could not tell his son the unspeakable wish" | *0978 | 1.94.63 has him say "that is the whole cause" |

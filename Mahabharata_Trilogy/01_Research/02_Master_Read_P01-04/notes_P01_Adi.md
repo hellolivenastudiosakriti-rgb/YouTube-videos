@@ -639,13 +639,14 @@ Parikṣit's death is all CE and very cinematic:
   - **Arjuna is sent to the forest "for some reason" and stays "one full year and one month"** (*saṃvatsaraṃ pūrṇaṃ māsaṃ caikaṃ*, 1.55.32). ⚠ This is the CE summary's own figure. The "twelve years" here is star *0477, and Ulūpī and Citrāṅgadā in the summary are star *0481. The main narrative (1.205 ff.) must decide the exile length; check there.
   - Subhadrā; the Khāṇḍava fire; **Agni gives Gāṇḍīva, two inexhaustible quivers and the ape-marked chariot (*kapilakṣaṇa*)** (1.55.37); Maya saved, builds the sabhā; Duryodhana's greed; the dice "through Saubala"; 12 + 1 years; in the 14th year they ask for their own and don't get it, so war (1.55.39–41). The after-war summary (aśvamedha, mahāprasthāna) is star *0482.
   - **App. 31 (not CE):** 18 ṛtviks faint from smoke after the sarpasattra; Janamejaya is blamed with brahmahatyā; a bodiless voice tells him to hear the Bhārata to be cleansed. **This frame is late; the CE frame is simply the intervals of the rite (1.53.31).**
-- **1.56** Janamejaya's six "why" questions. These are a ready-made thematic spine for the trilogy (1.56.4–10):
-  1. Why did the dharmic Pāṇḍavas kill the unkillable and still get praised?
-  2. Why did they bear the wrongs?
-  3. Why did Bhīma, strong as ten thousand elephants, hold back his anger?
-  4. **Why did Draupadī, able to burn them with a glance, not do so?**
-  5. Why did the twins and Arjuna follow Yudhiṣṭhira into the dice?
-  6. How did Arjuna, with Kṛṣṇa as charioteer, send whole armies to the next world alone?
+- **1.56** Janamejaya's statement and six questions. These are a ready-made thematic spine for the trilogy (1.56.4–10):
+  - The statement (4): the cause cannot be small, when the dharmic Pāṇḍavas killed the unkillable and are still praised.
+  1. Why did they bear the wrongs, though able and blameless? (5)
+  2. How did Bhīma, strong as ten thousand elephants, hold back his anger? (6)
+  3. **How did Draupadī, able to burn them with her terrible eye, not do so?** (7)
+  4. How did the two Pārthas (Bhīma and Arjuna) and Mādrī's two sons follow Yudhiṣṭhira as he was cheated at the dice? (8)
+  5. How did Yudhiṣṭhira bear a torment he did not deserve? (9)
+  6. How did Arjuna, with Kṛṣṇa as charioteer, send whole armies to the world of the fathers alone? (10)
 
   Then the phalaśruti:
   - "100,000 ślokas" (1.56.13).
@@ -1099,7 +1100,7 @@ Parikṣit's death is all CE and very cinematic:
   - **Her condition: "whatever I do, good or bad, you must not stop me or speak unkindly to me; the day you do, I leave"** (1.92.34–35).
   - Years pass unnoticed (1.92.42). **Eight sons; each she throws into the Gaṅgā saying "*prīṇāmi tvām*" — "I gladden you"** (1.92.43–44). **Strangling the newborns is star *0946**; CE says she drowns them. He stays silent for fear she will leave (1.92.45).
   - At the eighth, as she is "almost laughing" (*prahasitām iva*), he breaks: "**Do not kill! Who are you, whose are you? Why do you kill your sons? Child-killer, stop!**" (1.92.46–47).
-  - She: "**I will not kill this one, but my time with you is used up** (*jīrṇas tu mama vāso 'yam*)" (1.92.48). **She reveals herself as Gaṅgā**, explains the Vasus and Āpava's curse, and leaves him "**this son of great vow — Gaṅgādatta**" (1.92.49–55).
+  - She: "**You who want a son: I do not kill your son; but my stay with you is over** (*jīrṇas tu mama vāso 'yam*)" (1.92.48). **She reveals herself as Gaṅgā**, explains the Vasus and Āpava's curse, and leaves him "**this son of great vow — Gaṅgādatta**" (1.92.49–55).
 - **1.93 Vasiṣṭha's cow**
   - Āpava = **Vasiṣṭha, son of Varuṇa**, with his hermitage on Meru's flank (1.93.5–7). His *homadhenu* is a cow born of Surabhi by Kaśyapa, a wish-cow (1.93.8–9). **The CE does not name the cow "Nandinī" here.**
   - The Vasus come with their wives. **The wife of Dyaus** sees the cow; Dyaus: "**whoever drinks her milk lives ten thousand years in unchanging youth**" (1.93.13–19).
