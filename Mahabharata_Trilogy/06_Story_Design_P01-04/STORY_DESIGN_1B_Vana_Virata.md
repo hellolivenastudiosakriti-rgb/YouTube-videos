@@ -1,0 +1,762 @@
+# Film 1B · अज्ञातवास (Vana + Virāṭa)
+
+**Story Design Document · v1 · 19 Dec 2026.** This is the design of the theatrical film, sequence by sequence, built only from the scene spines in `01_Research/04_Scene_Spine_P01-04/` (BORI CE). The screenplay comes next and will follow this document.
+
+- **Running time:** 3h14 (194 min), with the interval at 1:39.
+- **How it is checked:** `python3 -I tools/check_story.py` reads the three tables in this file (sequences, series, deferred), then checks three things:
+  - every card of the Vana and Virāṭa spines is placed;
+  - the minutes add up;
+  - the beat rules hold.
+- **What the check writes:** the minute-by-minute map `generated/BEAT_MAP_1B.md` and the chart `generated/INTENSITY_1B.svg`.
+- **Cards:** every scene names its spine card IDs. Only the "Lines (CE)" of those cards may be spoken. Anything written to join scenes is [सेतु]/[BRIDGE]: it adds no event, no result and no fact.
+- **From 1A:** 1A defers one card here, AD-13-05 (the Ādi's short telling of the armour). It is staged in B22, together with the full Āraṇyaka scene.
+
+![1B beat/drop map](generated/INTENSITY_1B.svg)
+
+---
+
+## कैप्टन के लिए: एक नज़र में
+
+**कहानी एक वाक्य में:** जुए में सब कुछ हार चुके पाँच भाई और द्रौपदी बारह साल जंगल में रहते हैं, जहाँ हर देवता भेस बदलकर उन्हें परखता है। फिर तेरहवें साल उन्हें ख़ुद भेस बदलकर ग़ायब होना है। फ़िल्म उस पल पर ख़त्म होती है जब भेस उतरते हैं और वचन पूरा होता है।
+
+**फ़िल्म का धागा: "भेस और पहचान"।** 1B का हर बड़ा मोड़ CE में किसी का बदला हुआ रूप है, या किसी की पहचान:
+1. इंद्र तपस्वी के भेस में: "धनुष फेंक दो" (VA-03-02);
+2. शिव किरात के भेस में (VA-03-04);
+3. हनुमान बूढ़े, बीमार बंदर के भेस में (VA-14-02);
+4. जटासुर ब्राह्मण के भेस में (VA-16-01);
+5. सूर्य सपने में ब्राह्मण बनकर, फिर इंद्र ब्राह्मण बनकर कर्ण का कवच माँगने (VA-32-01, VA-32-08);
+6. धर्म हिरण, बगुले और यक्ष के रूप में (VA-33-01, VA-33-03, VA-33-06);
+7. पाँचों भाई और द्रौपदी: कंक, बल्लव, बृहन्नडा, ग्रन्थिक, तंतिपाल, सैरंध्री (VI-01);
+8. शमी पर "लाश" जो असल में हथियार हैं (VI-02-03);
+9. "मैं अर्जुन हूँ" (VI-07-01) और "ये युधिष्ठिर हैं" (VI-11-08)।
+
+एक पहचान जो **नहीं** होती, वो कर्ण की है। कुंती कहती है "दूर देश में मैं तुझे तेरे कवच से पहचान लूँगी" (3.292.15), और कर्ण वही कवच अपने शरीर से काटकर दे देता है। ये सब CE है।
+
+**दूसरा धागा: गिनती।** CE साल गिनता रहता है: चार साल (3.155.3), दस साल (3.173.5), ग्यारहवाँ (3.173.6–16; 3.245.1), बारहवाँ (3.174.20), तेरहवाँ (4.1.5), दस महीने (4.13.1), "डेढ़ महीना" (4.20.13), "तेरह दिन" (4.23.27), और भीष्म का हिसाब "पाँच महीने बारह रातें" (4.47.4)। फ़िल्म यही गिनती परदे पर दिखाती है, हर बार CE के हवाले के साथ। आख़िर में दुर्योधन कहता है "साल पूरा नहीं हुआ", और भीष्म गिनकर जवाब देते हैं।
+
+**ढाँचा:**
+
+| हिस्सा | समय | क्या होता है | ऊँचाई |
+|---|---|---|---|
+| शुरुआत | 0:00–0:03 | श्मशान के पास शमी पर हथियार बँधते हैं और एक "लाश"; टाइटल | पहले 3 मिनट में सवाल |
+| अंक 1: जंगल | 0:03–0:22 | वर्धमान द्वार, सूर्य का अन्न, कर्ण: "जंगल में मार डालो", मैत्रेय का शाप, किर्मीर, **कृष्ण का वचन**, द्वैतवन की बहस | |
+| अंक 2: अस्त्र और चमत्कार | 0:22–1:04 | **किरात से युद्ध**, इंद्रलोक, नल की झलक, तीर्थ-यात्रा, तूफ़ान, घटोत्कच की उड़ान, **हनुमान की पूँछ**, मणिमान, अर्जुन की वापसी, रौद्र अस्त्र | |
+| अंक 3: शत्रु की चाल | 1:04–1:39 | अजगर, सत्यभामा, घोष-यात्रा (**कर्ण भागता है**), **जयद्रथ**, **कर्ण का कवच**, यक्ष का सरोवर | |
+| **INTERVAL (1:39)** | | **सरोवर के किनारे चारों भाई मरे पड़े हैं। आवाज़ आती है: "मेरे सवालों का जवाब दो, नहीं तो तुम पाँचवें होगे।"** | 9 |
+| अंक 4: अज्ञातवास | 1:39–2:20 | यक्ष के प्रश्न, "नकुल जिए", धर्म; पाँच भेस; विराट का दरबार; जीमूत; **कीचक की लात**, रसोई में रात, **नृत्यशाला**, 105 | |
+| अंक 5: गो-ग्रहण | 2:20–3:07 | त्रिगर्त, उत्तर और बृहन्नडा, **शमी: "मैं अर्जुन हूँ", गाण्डीव**, गुरु के चरणों में दो बाण, द्रोण, अश्वत्थामा, **कर्ण दूसरी बार हारता है**, **भीष्म**, सम्मोहन, पासा | आख़िरी 30 मिनट लगातार ऊपर |
+| अंक 6: भेस उतरते हैं | 3:07–3:14 | "ये युधिष्ठिर हैं", "वो मुझ पर पिता की तरह भरोसा करती थी", उपप्लव्य, अभिमन्यु–उत्तरा विवाह | |
+
+**बोर न हो, इसके लिए जाँचे गए नियम** (script खुद जाँचता है):
+- हर 12 मिनट के अंदर एक hook है। असल में हर 1–4 मिनट में एक है।
+- हर बड़े action के बाद 8 मिनट के अंदर एक शांत पल आता है।
+- इंटरवल 51% पर है।
+- आख़िरी 30 मिनट में फ़िल्म की सबसे ऊँची तीव्रता आती है, और 4 मिनट से ज़्यादा ढील कहीं नहीं है।
+
+**लंबाई पर मेरी साफ़ राय:**
+- हमने लगभग 3h सोचा था। बिना कुछ छोड़े ये **3h14** बनती है, यानी 1A के बराबर।
+- वन पर्व चारों पर्वों में सबसे बड़ा है। फ़िल्म में उसकी हर MAIN घटना है; कथाएँ (नल, राम, सावित्री वग़ैरह) series में पूरी जाती हैं।
+- 9 मिनट कम करने हों, तो सेक्शन 9 में लिखा है कि कहाँ से कटें (3h05 तक)।
+- मेरी सलाह है कि 3h14 ही रखें, क्योंकि इंटरवल के बाद का हिस्सा (कीचक से उत्तरा के विवाह तक) बिना रुके चलता है।
+
+---
+
+## 1. The central story
+
+**Whose film:** the Pāṇḍavas and Draupadī in hiding; the gods who test them in disguise; Karṇa, who gives away the one thing by which his mother could know him.
+
+**The question the audience carries:** *Who is who, and when will the masks come off?* Every turn of 1B is a disguise or a recognition. Each one is a CE event:
+
+| # | The disguise or the recognition | Card |
+|---|---|---|
+| 1 | Indra as an ascetic: "Throw away your bow" | VA-03-02 |
+| 2 | Śiva as a golden Kirāta | VA-03-04, VA-03-05 |
+| 3 | Hanumān as an old, sick monkey | VA-14-02, VA-14-03 |
+| 4 | Jaṭāsura as a brāhmaṇa | VA-16-01 |
+| 5 | Citrasena: an enemy, then Arjuna's friend | VA-27-08 |
+| 6 | Mārkaṇḍeya: "That god is your kinsman Janārdana" | VA-23-11 |
+| 7 | Sūrya and Indra, each as a brāhmaṇa, for Karṇa's armour | VA-32-01, VA-32-08 |
+| 8 | Dharma as a deer, a crane and a yakṣa | VA-33-01, VA-33-03, VA-33-06 |
+| 9 | Kaṅka, Ballava, Bṛhannaḍā, Granthika, Tantipāla, the sairandhrī | VI-01-02 to VI-01-07 |
+| 10 | "I am Arjuna" | VI-07-01 |
+| 11 | "This is Yudhiṣṭhira" | VI-11-08 |
+
+**The arc:**
+- The five walk out of the city with nothing (VA-01-01). The Sun feeds them (VA-01-03). In the city, Karṇa wants them killed in the forest (VA-01-07).
+- In the forest the three questions of the exile are argued out by firelight (VA-02-12 to VA-02-21): anger or forgiveness; fate or action; wait or strike.
+- The answer is to wait and to arm. Arjuna goes for the gods' weapons (VA-03). The others walk the tīrthas and the mountains (VA-05 to VA-18).
+- Arjuna comes back with weapons that must not be shown (VA-20-07).
+- The enemy moves three times: the cattle march (VA-27), Jayadratha (VA-29), and Indra at Karṇa's door (VA-32).
+- Death at the lake (VA-33-02). Yudhiṣṭhira answers, and the father gives them the boon of the hidden year (VA-33-06).
+- In Virāṭa's city each one serves in disguise. Draupadī is kicked in front of the king (VI-03-07). Bhīma kills Kīcaka in the dark (VI-04-06).
+- The Kurus raid the cattle (VI-05-07). The prince who boasted runs, and the dance-master takes him by the hair (VI-06-08). At the śamī the masks start to fall (VI-07-01).
+- One man on one chariot beats the Kuru army: Kṛpa, Droṇa, Aśvatthāman, Karṇa twice, Bhīṣma, Duryodhana (VI-08 to VI-10).
+- On the third day the five sit on the royal seats (VI-11-08). The film ends at Upaplavya: the allies gather, and Abhimanyu marries Uttarā (VI-12-05).
+
+**The bookend:**
+- **Opening:** a corpse-bundle tied in a tree by a cremation ground (4.5.27–28). We do not know who the five armed men are.
+- **Ending:** the same five, "like beings in the womb" for a year (4.66.10), are born again in their own names. The last image is Kṛṣṇā outshining every woman at the wedding (4.67.29–31).
+- **The first big image** is a hidden bow. **The last** is a gathering army (4.67.13–24), which is where Part 2 begins.
+
+**Karṇa's thread (1B half):**
+- "Kill them in the forest" (VA-01-07).
+- Draupadī: "because Karṇa laughed at me" (VA-02-02). Yudhiṣṭhira: "I cannot sleep for the sūta's son" (VA-02-21).
+- Yama: "Karṇa, a portion of my father Sūrya, is to be killed by you" (VA-03-06). Indra: "I will take away your fear" (VA-06-01).
+- He flees the gandharvas on Vikarṇa's chariot (VA-27-05). His vows: to kill Arjuna (VA-27-12) and no foot-washing (VA-27-15).
+- The dream, the flashback of his birth, and the armour cut off smiling (VA-32).
+- In the Virāṭa: Karṇa: "Arjuna isn't a sixteenth part of me" (VI-06-09); Kṛpa: "What have you ever done alone?" (VI-07-10); his brother falls and he runs (VI-08-06); "That moment is here, Karṇa" (VI-09-06); beaten a second time (VI-09-07).
+
+Part 2 carries it on: Kṛṣṇa and Kuntī tell him who he is.
+
+## 2. Act structure
+
+| Act | Time | Sequences | Purpose | Ends on |
+|---|---|---|---|---|
+| Opening | 0:00–0:03 | B01 | Hook: the tree, the bundle; the title | Cut from the tree to the city gate, "twelve years earlier" |
+| I · The forest | 0:03–0:22 | B02–B06 | Exile; the enemy's first move; Kṛṣṇa's promise; the great argument | Vyāsa's knowledge: Arjuna must go |
+| II · Weapons and wonders | 0:22–1:04 | B07–B16 | Arjuna's quest, intercut with the brothers' pilgrimage and the mountain | Nārada stops the weapons: power that must not be shown |
+| III · The enemy's turn | 1:04–1:39 | B17–B23 | The python; Kṛṣṇa again; the cattle march; Jayadratha; the armour; the lake | **INTERVAL**: four brothers dead; "you will be the fifth" |
+| IV · The hidden year | 1:39–2:20 | B24–B31 | The questions; the boon; the disguises; Kīcaka; the Kuru council | Suśarman's two-wave plan |
+| V · The cattle raid | 2:20–3:07 | B32–B40 | Trigarta; Uttara; the śamī; the battle; the return; the die | "A god's son did it" |
+| VI · The masks come off | 3:07–3:14 | B41–B42 | The unmasking; Uttarā; Upaplavya; the wedding | Kṛṣṇā outshines them all; the army gathers |
+
+## 3. Sequence table (checked by the script)
+
+Intensity is one value per minute, 1–10. The beat types are:
+- `HOOK`: a question or a shock that pulls the viewer forward;
+- `SET`: an action or spectacle peak;
+- `TURN`: a decision that changes the story;
+- `QUIET`: a breath;
+- `TITLE`, `INTERVAL`, `END`.
+
+An ID written with `~` is an excerpt: B01 shows a piece of B26 in advance and is not counted twice.
+
+| Seq | Start | End | Sequence | Cards | Intensity per minute | Beats |
+|---|---|---|---|---|---|---|
+| B01 | 0 | 3 | Cold open: a corpse in a tree | ~VI-02-02, ~VI-02-03 | 3 6 7 | HOOK@1, TITLE@2 |
+| B02 | 3 | 6 | Out of the gate; the Sun's food | VA-01-01..VA-01-03 | 5 4 6 | QUIET@4, HOOK@5 |
+| B03 | 6 | 10 | Hāstinapura: "kill them"; the thigh curse | VA-01-04..VA-01-09 | 5 6 7 8 | HOOK@7, HOOK@9 |
+| B04 | 10 | 13 | Kirmīra | VA-01-10 | 6 8 5 | SET@11, QUIET@12 |
+| B05 | 13 | 18 | Kṛṣṇa: "My word will not be empty" | VA-02-01..VA-02-04, VA-02-07, VA-02-08 | 6 7 8 9 7 | HOOK@13, HOOK@14, HOOK@15, TURN@16, HOOK@17 |
+| B06 | 18 | 22 | Dvaitavana: anger and forgiveness | VA-02-09..VA-02-21 | 4 6 7 6 | QUIET@18, HOOK@19, HOOK@20, TURN@21 |
+| B07 | 22 | 25 | Arjuna goes north | VA-03-01..VA-03-03 | 5 6 7 | HOOK@23, HOOK@24 |
+| B08 | 25 | 30 | The Kirāta | VA-03-04..VA-03-06 | 6 8 9 7 6 | HOOK@25, SET@27, TURN@28, HOOK@29 |
+| B09 | 30 | 33 | Indra's heaven | VA-03-07..VA-03-13 | 8 5 6 | SET@30, QUIET@31, HOOK@32 |
+| B10 | 33 | 37 | Nala; the secret of dice | VA-03-14, VA-04-05, VA-04-08, VA-04-21, VA-04-22 | 5 4 6 6 | HOOK@33, QUIET@34, HOOK@35, TURN@36 |
+| B11 | 37 | 42 | The pilgrimage | VA-05-01, VA-05-03..VA-05-05, VA-06-01..VA-06-05, VA-06-11, VA-08-01..VA-08-03, VA-08-06, VA-08-07, VA-09-01..VA-09-04, VA-09-08, VA-10-03, VA-10-04, VA-12-01 | 5 7 6 5 7 | HOOK@38, QUIET@40, HOOK@41 |
+| B12 | 42 | 46 | Gandhamādana: the storm; Ghaṭotkaca | VA-13-01..VA-13-06 | 6 8 5 8 | HOOK@42, SET@43, QUIET@44, SET@45 |
+| B13 | 46 | 51 | Hanumān | VA-14-01..VA-14-05 | 4 6 8 9 6 | QUIET@46, HOOK@47, HOOK@48, SET@49, HOOK@50 |
+| B14 | 51 | 55 | The lotus lake; Jaṭāsura | VA-15-01, VA-15-02, VA-16-01, VA-16-02 | 8 5 6 8 | SET@51, QUIET@52, HOOK@53, SET@54 |
+| B15 | 55 | 59 | Maṇimat; Kubera | VA-17-01, VA-17-02, VA-18-01..VA-18-06 | 4 7 8 5 | QUIET@55, HOOK@56, SET@57, QUIET@58 |
+| B16 | 59 | 64 | Arjuna comes down | VA-19-01..VA-19-03, VA-20-01..VA-20-07 | 6 8 7 9 6 | HOOK@59, HOOK@60, SET@62, TURN@63 |
+| B17 | 64 | 67 | The python | VA-21-01, VA-21-02, VA-22-01..VA-22-03 | 4 7 6 | QUIET@64, HOOK@65, TURN@66 |
+| B18 | 67 | 70 | Kṛṣṇa, Satyabhāmā, Mārkaṇḍeya | VA-23-01..VA-23-04, VA-23-10, VA-23-11, VA-26-01..VA-26-03 | 4 6 5 | QUIET@67, HOOK@68 |
+| B19 | 70 | 79 | The cattle march (Ghoṣa-yātrā) | VA-27-01..VA-27-16, VA-28-01, VA-28-03 | 5 6 8 7 6 8 5 7 7 | HOOK@70, SET@72, HOOK@73, TURN@74, SET@75, QUIET@76, HOOK@77, TURN@78 |
+| B20 | 79 | 87 | Jayadratha | VA-29-01..VA-29-09 | 4 6 7 8 7 9 8 5 | QUIET@79, HOOK@80, HOOK@81, SET@82, HOOK@83, HOOK@84, SET@85, QUIET@86 |
+| B21 | 87 | 89 | "Is anyone more unlucky than I?" | VA-30-01, VA-30-04, VA-30-13, VA-31-07 | 4 5 | QUIET@87, HOOK@88 |
+| B22 | 89 | 95 | Karṇa's armour | VA-32-01..VA-32-08, AD-13-05 | 5 6 6 7 9 5 | HOOK@89, HOOK@91, HOOK@92, SET@93, QUIET@94 |
+| B23 | 95 | 99 | The lake | VA-33-01..VA-33-03 | 5 6 8 9 | HOOK@95, HOOK@96, HOOK@97, TURN@98, INTERVAL@99 |
+| B24 | 99 | 105 | The questions; Dharma | VA-33-04..VA-33-07 | 4 6 7 8 7 6 | QUIET@99, HOOK@100, HOOK@101, TURN@102, HOOK@103 |
+| B25 | 105 | 109 | Five disguises | VI-01-01..VI-01-09 | 5 6 7 5 | HOOK@106, HOOK@107 |
+| B26 | 109 | 115 | The śamī; into Virāṭa's hall | VI-02-01..VI-02-08, VI-03-01, VI-03-02 | 4 7 5 6 7 5 | QUIET@109, HOOK@110, HOOK@112, HOOK@113 |
+| B27 | 115 | 118 | How they lived; Jīmūta | VI-03-03, VI-03-04 | 5 8 6 | SET@116, HOOK@117 |
+| B28 | 118 | 123 | Kīcaka; the kick | VI-03-05..VI-03-08 | 4 6 7 9 7 | QUIET@118, HOOK@119, HOOK@120, SET@121, TURN@122 |
+| B29 | 123 | 129 | Night: the kitchen | VI-03-09, VI-04-01..VI-04-04 | 4 7 6 6 7 8 | QUIET@123, HOOK@124, HOOK@127, TURN@128 |
+| B30 | 129 | 136 | The dance hall; the hundred and five | VI-04-05..VI-04-10 | 5 6 9 7 8 9 4 | HOOK@129, SET@131, HOOK@132, HOOK@133, SET@134, QUIET@135 |
+| B31 | 136 | 140 | The Kuru council | VI-05-01..VI-05-07 | 5 5 6 7 | HOOK@136, HOOK@138, TURN@139 |
+| B32 | 140 | 145 | The Trigarta battle | VI-05-08..VI-05-13 | 6 7 8 7 9 | HOOK@140, HOOK@142, HOOK@143, SET@144 |
+| B33 | 145 | 151 | Uttara and Bṛhannaḍā | VI-06-01..VI-06-08 | 5 6 5 6 7 6 | HOOK@145, HOOK@146, QUIET@147, HOOK@148, HOOK@149 |
+| B34 | 151 | 158 | The śamī: "I am Arjuna" | VI-06-09..VI-06-11, VI-07-01..VI-07-06 | 6 6 7 9 7 10 9 | HOOK@151, HOOK@152, TURN@154, SET@156, HOOK@157 |
+| B35 | 158 | 162 | The Kuru quarrel; the count | VI-07-07..VI-07-11, VI-08-01..VI-08-03 | 6 7 6 5 | HOOK@158, HOOK@159, QUIET@161 |
+| B36 | 162 | 167 | Two arrows at the guru's feet | VI-08-04..VI-08-08 | 7 7 8 8 7 | HOOK@162, HOOK@163, SET@164, SET@165, HOOK@166 |
+| B37 | 167 | 174 | Kṛpa, Droṇa, Aśvatthāman, Karṇa | VI-09-01..VI-09-07 | 7 5 8 9 5 8 9 | HOOK@167, QUIET@168, SET@170, QUIET@171, HOOK@172, SET@173 |
+| B38 | 174 | 179 | Bhīṣma | VI-09-08..VI-09-10, VI-10-01..VI-10-03 | 7 8 8 9 10 | HOOK@174, HOOK@175, HOOK@176, SET@178 |
+| B39 | 179 | 183 | The stupefier; the cloths | VI-10-04..VI-10-08 | 8 7 5 7 | HOOK@179, HOOK@180, QUIET@181, HOOK@182 |
+| B40 | 183 | 187 | The return; the die | VI-10-09, VI-11-01..VI-11-07 | 5 6 8 6 | QUIET@183, HOOK@184, HOOK@185, HOOK@186 |
+| B41 | 187 | 190 | "This is Yudhiṣṭhira" | VI-11-08, VI-12-01, VI-12-02 | 7 10 8 | HOOK@187, SET@188, HOOK@189 |
+| B42 | 190 | 194 | Uttarā; Upaplavya; the wedding | VI-12-03..VI-12-05 | 5 6 7 8 | QUIET@190, HOOK@191, HOOK@193, END@194 |
+
+<!-- chart-label 16 Kṛṣṇa's promise -->
+<!-- chart-label 27 Kirāta -->
+<!-- chart-label 49 Hanumān -->
+<!-- chart-label 62 Raudra weapon -->
+<!-- chart-label 72 Karṇa flees -->
+<!-- chart-label 85 Jayadratha -->
+<!-- chart-label 93 Armour -->
+<!-- chart-label 116 Jīmūta -->
+<!-- chart-label 131 Kīcaka -->
+<!-- chart-label 144 Trigarta -->
+<!-- chart-label 156 Gāṇḍīva -->
+<!-- chart-label 170 Droṇa -->
+<!-- chart-label 178 Bhīṣma -->
+<!-- chart-label 188 Unmasking -->
+
+## 4. Sequence notes
+
+How to read a note:
+- **See:** what is on screen, in CE terms.
+- **Lines:** CE lines to use, with the verse.
+- **[BRIDGE]:** what the film must invent (craft only).
+- **Cut:** how the sequence ends.
+
+### Opening (0:00–0:03)
+
+**B01 · Cold open: a corpse in a tree (0:00–0:03)**
+- **See:** a hilltop śamī with fearsome branches, near a cremation ground, off the path (4.5.12–14). Five armed men unstring their bows. One climbs and ties the bundles where rain will not reach them (4.5.25–26). A corpse is tied to the tree (4.5.27). We see hands, bows and the tree; no faces.
+- **Lines:** a voice to passing cowherds: "This is our mother, 180 years old; it is our family custom to hang the dead in a tree" (4.5.28).
+- **HOOK@1:** who are these men, and what is in the bundles?
+- **TITLE@2:** the title over the tree at dusk.
+- **[BRIDGE]:** this is an excerpt of B26, shot once and used twice. It shows nothing that B26 does not show.
+- **Cut:** caption "बारह वर्ष पहले" (4.1.5: "these twelve years we have lived banished"), and the Vardhamāna gate.
+- **Not CE:** worship of the śamī (App. 2); Sahadeva climbing (*0159). Nakula climbs.
+
+### Act I · The forest (0:03–0:22)
+
+**B02 · Out of the gate; the Sun's food (0:03–0:06)**
+- **See:** they leave by the Vardhamāna gate, going north, armed, with Kṛṣṇā. Indrasena and about fourteen servants follow (3.1.9–10). The citizens blame the elders (3.1.11–30).
+- **Lines:** Yudhiṣṭhira: "Go back and look after Bhīṣma, the king, Vidura, my mother and our friends" (3.1.31–36). They go back crying "hā rājan" (3.1.37–38).
+- **QUIET@4:** the first night under the banyan Pramāṇa, with only water (3.1.39–40). The brāhmaṇas will not go home. One line: a householder owes "grass, ground, water and kind speech" (3.2.52).
+- **HOOK@5:** Yudhiṣṭhira stands in the Gaṅgā and worships the Sun. The Sun appears, blazing: "I will give you food for twelve years; the four kinds of food… cooked in your kitchen will be inexhaustible" (3.4.1–3). He cooks with Draupadī. She eats last (3.4.5–7).
+- **Not CE:** the copper vessel (*0021). There is no vessel word in the whole CE Vana.
+
+**B03 · Hāstinapura: "kill them"; the thigh curse (0:06–0:10)**
+- **See and lines:**
+  - Vidura: "Duḥśāsana should beg pardon of Bhīma and of Drupada's daughter in the assembly" (3.5.14). Dhṛtarāṣṭra: "Go or stay as you like" (3.5.19).
+  - At Kāmyaka, Yudhiṣṭhira sees Vidura's chariot: "Is he summoning us to dice again? I cannot refuse a challenge" (3.6.7–9). This echoes 1A's "challenged, I never turn back".
+  - Dhṛtarāṣṭra faints at the hall door and calls him back: "Forgive what I said in anger" (3.7.20).
+- **HOOK@7:** Karṇa: "Let us arm, take chariots and kill the Pāṇḍavas in the forest while they are weak and friendless" (3.8.15–19). They set out; Vyāsa sees it and stops them (3.8.22–23). Vyāsa: "a nature born with one does not leave until death" (3.9.11).
+- **HOOK@9 · Maitreya:** Duryodhana strikes his thigh, smiles, and scratches the ground with his foot (3.11.28–29). Maitreya sips water: "A great war will arise from your treachery, in which mighty Bhīma will break your thigh with blows of his mace" (3.11.33–34).
+- **Cut:** on the thigh, rhyming with 1A's mid-credit image.
+- **Note:** Vyāsa's Surabhi tale (3.10.7–18) is one line here; it is told whole in the series.
+
+**B04 · Kirmīra (0:10–0:13)**
+- **See:** midnight; a rākṣasa with a firebrand blocks the way. Kṛṣṇā shuts her eyes, "her hair still scattered from Duḥśāsana's hand" (3.12.16–17). Dhaumya breaks the illusion with mantras (3.12.19). Arjuna strings Gāṇḍīva in an instant; Bhīma stops him (3.12.40–41).
+- **SET@11:** trees "like Vālin and Sugrīva" (3.12.47), a rock, wrestling. Bhīma's strength grows, "seen by Kṛṣṇā's eyes" (3.12.55).
+- **Lines:** Bhīma: "You will not wipe away the tears of Hiḍimba and Baka" (3.12.66).
+- **QUIET@12:** they put Kṛṣṇā in front and go on (3.12.68).
+
+**B05 · Kṛṣṇa: "My word will not be empty" (0:13–0:18)**
+- **HOOK@13:** Kṛṣṇa arrives with the Bhojas, Vṛṣṇis, Pāñcāla heirs, Dhṛṣṭaketu and the Kekayas (3.13.1–4): "The earth will drink the blood of Duryodhana, Karṇa, Śakuni and Duḥśāsana" (3.13.5–6).
+- **HOOK@14:** Arjuna calms him by reciting his past deeds. Kṛṣṇa: "You are mine, I am yours… you are Nara, I am Hari Nārāyaṇa" (3.13.38–40).
+- **HOOK@15 · Draupadī:**
+  - "dragged into the hall… in my period, trembling, blood-smeared, in one garment" (3.13.53–54);
+  - "Seized by the hair while my five Indra-like husbands watched" (3.13.108);
+  - she covers her face: "I have no husbands, no sons, no brothers, no father — nor you, Kṛṣṇa… because Karṇa laughed at me" (3.13.112–113).
+- **TURN@16:** Kṛṣṇa: "The women of those you are angry with will weep like this" (3.13.114–115); "you will be queen of kings" (3.13.116); "my word will not be empty" (3.13.116–117). Dhṛṣṭadyumna: "I will kill Droṇa; Śikhaṇḍin the grandfather; Bhīma Duryodhana; Dhanaṃjaya Karṇa" (3.13.118–119).
+- **HOOK@17:** "Had I been in Dvārakā…" (3.14), with the four vices (3.14.7). The Saubha mirror, 30 seconds (VA-02-07): Kṛṣṇa sees his father fall from the flying city and knows it is māyā; Sudarśana saws Saubha in two; "had I come, Suyodhana would not be alive" (3.23.41).
+- **Cut:** the kin go home. Kṛṣṇa takes Subhadrā and Abhimanyu; Dhṛṣṭadyumna takes the Draupadeyas (3.23.42–48).
+- **Not CE:** "for four reasons you must always protect me" (*0066); "the son of Mādrī will kill Śakuni" (*0071).
+
+**B06 · Dvaitavana: anger and forgiveness (0:18–0:22)**
+- **QUIET@18:** the people of Kurujāṅgala: "Hā nātha… where is Dharmarāja going?" (3.24.8–12). Dvaitavana lake; they settle under a great flowering tree (3.25.24–26). Mārkaṇḍeya smiles: "I remember Rāma Dāśarathi" (3.26.5–9). A caption for VA-02-11: the sound of the Veda and of bowstrings (3.27.1–4).
+- **HOOK@19 · Draupadī, by the evening fire:** "only four shed no tears when you left" (3.28.7–8). The refrain: "why does your anger not grow?" (3.28.19–32). Prahlāda's teaching in one line: "Now is the time for force" (3.29). Yudhiṣṭhira: "forgiveness is dharma… truth" (3.30.35–44).
+- **HOOK@20:** Draupadī: "the Ordainer plays with creatures like a child with toys" (3.31.36). Yudhiṣṭhira: "I do not trade in dharma for its fruit" (3.32.2–4). Draupadī: "act; only the immovable live without acting" (3.33.3); "the farmer ploughs and sows, then the rain decides" (3.33.44–45).
+- **TURN@21:**
+  - Bhīma: "a jackal from lions" (3.34.4);
+  - Yudhiṣṭhira: "It is my fault" (3.35.2–3), and "When you grabbed the iron bar in the hall… and Phalguna stopped you" (3.35.15);
+  - Bhīma: "count the months as years" (3.36);
+  - Yudhiṣṭhira: "I cannot sleep for the sūta's son" (3.37.16–18). Vyāsa comes and gives him the knowledge for Arjuna (VA-02-21).
+- **[BRIDGE]:** one evening and one fire for the whole argument. Each speaker gets one or two CE lines.
+- **Note:** the CE gives Draupadī both the education and the argument (3.33.56–58). Keep both.
+
+### Act II · Weapons and wonders (0:22–1:04)
+
+**B07 · Arjuna goes north (0:22–0:25)**
+- **See:** Yudhiṣṭhira: "Go north, armed, as a muni; Indra holds all weapons" (3.38.9–13). Draupadī's farewell: "May none of us be born in a kṣatriya clan again" (3.38.21). All creatures move from his path (3.38.26–27).
+- **HOOK@23 · Indrakīla:** an ascetic tells him to throw away his bow. Arjuna: "I will not leave my brothers unavenged" (3.38.40–41). The ascetic is Śakra: "When you see Śiva, I will give you all the weapons" (3.38.43).
+- **HOOK@24 · Four months of tapas:** fruit every three nights; then six; then a fortnight; then air only, arms raised, on his toe-tips (3.39.21–23). The ṛṣis: "He is making the directions smoke." Śiva: "I know his wish" (3.39.29).
+- **Not CE:** "Suyodhana laughed and called me a cow" (*0146).
+
+**B08 · The Kirāta (0:25–0:30)**
+- **HOOK@25:** the forest falls silent. Śiva comes as a golden Kirāta, with Umā dressed the same and thousands of women (3.40.2–6). The dānava Mūka, as a boar, charges. Both shoot at the same instant (3.40.7–16).
+- **Lines:** Arjuna: "This was my game; this is not the hunter's code" (3.40.19–20).
+- **The fight:** his arrows are swallowed and his quivers run empty; the bow is swallowed; the sword shatters on the Kirāta's head (3.40.35–41). Then trees, rocks, fists, chest to chest. Arjuna's own telling adds that the hunter multiplies into thousands and changes size (3.163). Use both tellings in this fight.
+- **SET@27:** Śiva crushes him "into a ball"; he falls senseless (3.40.49–51).
+- **TURN@28:** Śiva: "Phalguna, I am pleased with your matchless deed… you were a ṛṣi before" (3.40.52–54). Gāṇḍīva and the quivers are returned (3.41.4). Arjuna asks for the Pāśupata to fight Bhīṣma, Droṇa, Kṛpa "and the ever harsh-speaking sūtaputra" (3.41.7–11). Śiva: "Never release it on a lesser foe — it would burn the world" (3.41.13–16). The earth quakes; the weapon stands beside him in a body (3.41.20–24).
+- **HOOK@29:** the guardians come. Yama: "Karṇa, a portion of my father Sūrya, is to be killed by you" (3.42.20).
+- **Not CE:** the clay altar and garland (*0171); Arjuna's long hymn (*0174).
+
+**B09 · Indra's heaven (0:30–0:33)**
+- **SET@30:** Mātali's chariot, 10,000 bay horses, the banner Vaijayanta. Arjuna has Mātali mount first. The stars are the radiant worlds of the righteous (3.43.29–35).
+- **QUIET@31:** Indra seats him on his own throne, smells his head and strokes his bow-hardened arms (3.44.19–26). Apsarases dance, Urvaśī among them (3.44.29). Five years; the vajra; Indra: "learn dance and song from Citrasena" (3.45.6–7). Indra sends Lomaśa (3.45.9–38).
+- **HOOK@32 · Hāstinapura:** Dhṛtarāṣṭra: "Karṇa is soft-hearted and careless; the teacher is old" (3.46.10). Saṃjaya recalls Bhīma's vow: "I will break your thighs with my mace at the end of thirteen years" (3.46.28–29). Saṃjaya: Kṛṣṇa has agreed to be Arjuna's charioteer (3.48.15).
+- **Caption:** five years in Kāmyaka; Draupadī feeds everyone first, "like a mother" (3.47.10–12).
+- **Not CE:** the whole Urvaśī episode, her curse included (App. 6). In the CE, Urvaśī only dances.
+
+**B10 · Nala; the secret of dice (0:33–0:37)**
+- **HOOK@33:** Bhīma: "count thirteen days as thirteen years" (3.49.21–23). Yudhiṣṭhira: "I cannot speak untruth" (3.49.26–28).
+- **QUIET@34:** Bṛhadaśva arrives. Yudhiṣṭhira: "Is there a king more unlucky than me?"
+- **HOOK@35 · The Nala mirror, 40 seconds:** Kali enters Nala through feet left unwashed; Dvāpara becomes the die; the game goes on for months (VA-04-05). In a rest-hall he cuts her garment in half and leaves, coming back "like a swing" (VA-04-08). The rhyme with Draupadī's single garment is the CE's own.
+- **TURN@36:** Bṛhadaśva gives Yudhiṣṭhira the secret of dice, so that he need not fear another summons to dice (3.78.14–17). This pays off as Kaṅka in B26–B27.
+- **Cut:** Kāmyaka without Arjuna: one line each from Draupadī, Bhīma, Nakula and Sahadeva (3.79.11–29).
+
+**B11 · The pilgrimage (0:37–0:42)**
+- **See:** Nārada: "As Sāvitrī does not leave the Vedas, Yājñasenī did not leave the Pārthas" (3.80.4); "Lomaśa will come" (3.83.106).
+- **HOOK@38:** Yudhiṣṭhira to Dhaumya: he fears Karṇa as a world-ending fire, and Arjuna is the cloud that will quench it (3.84.8–12). Lomaśa arrives with Indra's message: "I know Karṇa; he is not worth a sixteenth of Pārtha in battle. The fear of him that sits in your mind, I will take away" (3.89.19–20).
+- **The look:** bark, deerskin and matted hair, in impenetrable armour, swords girt (3.91.26–28). "Travel light" (3.90.18). Lomaśa, one line: "they grow by adharma… then perish to the root" (3.92.4).
+- **QUIET@40:** at the Vaitaraṇī: "I see all the worlds" (3.114.13–26); the earth-altar; Mahendra. A 15-second mirror (VA-08-06): Rāma Jāmadagnya shows himself on the fourteenth.
+- **HOOK@41 · Prabhāsa:**
+  - the Vṛṣṇis find them lying on the ground smeared with dirt (3.118.18–19);
+  - Balarāma: "Fie on Bhīṣma…" (3.119.9);
+  - Sātyaki: "Let the Daśārha army march today" (3.120.5), and "let Abhimanyu rule the earth while Yudhiṣṭhira completes his vow" (3.120.20);
+  - Yudhiṣṭhira: "Truth is to be guarded by me, not the kingdom" (3.120.22–30).
+- **Cut:** at the gate of Kurukṣetra: "from here I see Arjuna, the white-horsed one" (3.129.19).
+- **Captions** for the MENTION places: VA-05-05, VA-06-05, VA-06-11, VA-08-01, VA-09-04, VA-09-08, VA-10-04, VA-12-01.
+- **[BRIDGE]:** a route line on a map, with CE place names only.
+
+**B12 · Gandhamādana: the storm; Ghaṭotkaca (0:42–0:46)**
+- **HOOK@42:** Lomaśa's warning (3.140). Yudhiṣṭhira: "Guard Kṛṣṇā… With Arjuna away, it is you Kṛṣṇā turns to in trouble" (3.140.16). Bhīma: "I will carry Pāñcālī." Draupadī, smiling: "I will go; do not worry about me" (3.141.21). Yudhiṣṭhira: "For five years I have not seen Dhanaṃjaya; that burns me like fire in cotton" (3.142.3–7).
+- **SET@43 · The storm:** dust blots out sky and earth; Bhīma holds Kṛṣṇā against a tree; rain with stones (3.143).
+- **QUIET@44:** Draupadī falls and Nakula catches her (3.144.1–5). Yudhiṣṭhira, with her on his lap: "What have I done, a fool for dice!" (3.144.9–14). The twins rub her red-soled feet with bow-calloused hands (3.144.20).
+- **SET@45 · The flight:** Bhīma thinks of his son. Ghaṭotkaca: "Command me." Bhīma: "Your mother is exhausted; carry her… flying low" (3.145). Lomaśa flies "like a second sun"; Kailāsa; they alight at Badarī.
+
+**B13 · Hanumān (0:46–0:51)**
+- **QUIET@46:** Badarī: no hunger, thirst or cold; "Kṛṣṇā's varied play" (3.145.43). A thousand-petalled saugandhika lotus comes on the north-east wind. Draupadī: "if I am dear to you, bring many more" (3.146.8–11).
+- **HOOK@47:** Bhīma storms through the forest (3.146.35–58). An old monkey asleep in a plantain grove wakes and thumps his tail, and the mountain echoes (3.146.59–64): "Why wake me, sick as I am?" (3.146.74–81).
+- **HOOK@48:** "Move my tail aside" (3.147.16). Bhīma fails with one hand, then both; he sweats and asks pardon (3.147.17–21). Hanumān's story in short, ending on his boon: "live as long as Rāma's story is told" (3.147.37).
+- **SET@49 · The giant form:** "the times differ… Kali soon begins" (3.148.37). Hanumān swells; Bhīma shuts his eyes: "You can see only this much" (3.149.2–9).
+- **HOOK@50:** the embrace. "When you roar in battle I will swell your roar; seated on Vijaya's banner I will utter cries that take the enemies' lives" (3.150.14–15). He vanishes. Bhīma goes on "with Draupadī's words as his provisions" (3.150.24).
+- **Not CE:** "I have put my life-force in my tail" (*0753); Laṅkā and the bridge (*0733–*0735); Hanumān blocking the path to protect him (*0708).
+
+**B14 · The lotus lake; Jaṭāsura (0:51–0:55)**
+- **SET@51:** Kubera's lake. Bhīma: "Kings do not beg; that is eternal dharma. This lake… belongs equally to all beings" (3.152.8–11). The rākṣasas: "let's cook and eat Bhīmasena" (3.152.14). With his gold-plated mace he kills more than a hundred (3.152.18). Kubera laughs: "I know it is for Kṛṣṇā" (3.152.24).
+- **QUIET@52:** Yudhiṣṭhira: "Is he doing something rash?" Draupadī, smiling, tells of the lotus (3.153.12–15). They find him among the slain, mace raised. Yudhiṣṭhira embraces him: "Kaunteya, what have you done?" (3.153.26–27).
+- **HOOK@53 · Jaṭāsura:** the "brāhmaṇa" who lived with them takes a huge form and seizes the weapons, Draupadī, Yudhiṣṭhira and the twins (3.154.3–6). Yudhiṣṭhira: "touching this woman you have drunk poison" (3.154.8–18). Sahadeva: "If the sun sets with this rākṣasa alive, I will never again call myself a kṣatriya" (3.154.23–27).
+- **SET@54:** Bhīma, "like Indra with the vajra": "I swear by myself, my brothers, dharma… that I will kill him" (3.154.43–44). He cuts off the head with his forearm (3.154.56–60).
+- **Not CE:** Sahadeva's sword "Kauśika" (*0777).
+
+**B15 · Maṇimat; Kubera (0:55–0:59)**
+- **QUIET@55:** caption: "Four years have passed" (3.155.3–5). Ārṣṭiṣeṇa, "thin, all veins": "stay here… until you see Arjuna" (3.156.20–31). Ghaṭotkaca leaves: "I will be there when the time for action comes" (3.157.10).
+- **HOOK@56 · Draupadī's dare,** alone with Bhīma: drive the rākṣasas off the peak; "I have long wanted to see it, relying on your arms" (3.157.18–25). He takes it "like a blow" (3.157.25).
+- **SET@57:** Kubera's golden palace; the conch. Maṇimat: "What will you tell the Lord of Wealth — many beaten by one man?" (3.157.52–54). A flaming spear pierces Bhīma's right arm; he leaps into the sky and kills him with his mace (3.157.61–69).
+- **QUIET@58:**
+  - Yudhiṣṭhira: "it does not suit you, like a lie in a muni" (3.158.10–12);
+  - Kubera comes angry, and is pleased on seeing them: "they were killed by Time… I am freed from a terrible curse" (3.158.41–48);
+  - "This Bhīmasena… discipline him" (3.159.9). Bhīma lays down spear, mace, sword and bow and bows (3.159.25). "Guḍākeśa… will soon come" (3.159.28).
+
+**B16 · Arjuna comes down (0:59–1:04)**
+- **HOOK@59:** "a month passed with difficulty on that mountain" (3.161.13–16). Indra's chariot comes down out of the sky.
+- **HOOK@60:** Arjuna, garlanded, in new ornaments. He bows first to Dhaumya, then to Yudhiṣṭhira, then to Bhīma; the twins bow to him; he consoles Kṛṣṇā (3.161.17–21). Indra's jewels go to "Sutasoma's mother" (3.161.26). Next morning Indra: "go back to Kāmyaka" (3.162.12–13).
+- **Arjuna's account,** by the fire, as intercut flashbacks:
+  - "I will not use divine weapons on humans except to counter weapons" (3.164.25–26);
+  - "Citrasena… taught me the whole gāndharva" (3.164.54): his own account has no Urvaśī;
+  - the crown tied on, the unwearing string, Devadatta (3.165.12–22);
+  - the Nivātakavacas: Mātali drops his golden goad: "I never lost my senses before"; Arjuna: "Don't fear, sūta" (3.168.14–24); the vajra (3.169.12).
+- **SET@62 · Hiraṇyapura:** the flying city; Arjuna is afraid (3.170.37). He says "svasti bhūtebhyaḥ" and releases the Raudra: a three-headed, nine-eyed, six-armed being (3.170.38–49). Indra: "not worth a sixteenth of you" (3.171.3).
+- **TURN@63:** next morning he begins to show the weapons: the earth shakes, the sun dims, fire will not burn (3.172.4–14). Nārada: "Arjuna, Arjuna, don't use the divine weapons without a target… you will see them in battle" (3.172.17–22).
+- **Caption:** VA-19-01 (Dhaumya shows the four directions).
+- **Not CE:** the narrator's "five years in Indra's abode" list of weapons (*0832). The five years are CE in Arjuna's own words (3.171.9).
+
+### Act III · The enemy's turn (1:04–1:39)
+
+**B17 · The python (1:04–1:07)**
+- **QUIET@64:** caption: "with the earlier six, ten years passed" (3.173.5). The four brothers, privately: "this is the eleventh year; we will live the hidden year easily" (3.173.6–16). Yudhiṣṭhira to the mountain: "After I win the kingdom I will come back to you for tapas" (3.173.17–19). Lomaśa leaves for heaven (3.173.21).
+- **HOOK@65:** a python seizes both of Bhīma's arms. He has the strength of ten thousand elephants and cannot move (3.175.12–21). "I am Nahuṣa, your ancestor" (3.176.13–24). Bhīma's lament: "I don't grieve for myself but for my brothers… my poor mother" (3.176.25–38).
+- **TURN@66:** Yudhiṣṭhira follows the omens (3.176.40–45). "A śūdra is not a śūdra by birth, nor a brāhmaṇa by birth; conduct decides" (3.177.20–21). Nahuṣa is freed and goes to heaven (3.178.44–45). The brāhmaṇas scold Bhīma's rashness (3.178.48–49).
+- **Caption:** "In the twelfth year… Dvaitavana" (3.174.20–24).
+
+**B18 · Kṛṣṇa, Satyabhāmā, Mārkaṇḍeya (1:07–1:10)**
+- **QUIET@67:** autumn, back to Kāmyaka (VA-23-01). Kṛṣṇa arrives with Satyabhāmā "like Maghavan with Paulomī" (3.180.7). Arjuna: "How are Subhadrā and Abhimanyu?" (3.180.14). Kṛṣṇa: the sons are in Ānarta; Abhimanyu trains them in mace, sword and chariot (3.180.23–30).
+- **HOOK@68:** Kṛṣṇa: "keep your vow, and the Dāśārha army will wait for you at Nāgapura" (3.180.31–35). Yudhiṣṭhira: "after the hidden year we are yours" (3.180.37–38).
+- **Mārkaṇḍeya:** he arrives, then Nārada (3.180.39–46). A 20-second insert of his vision: the child on the banyan (VA-23-10). The child: "Whenever dharma declines and adharma rises, I create myself" (3.187.26). Mārkaṇḍeya: "That god is this Janārdana, your kinsman" (3.187.50–55).
+- **Satyabhāmā and Draupadī:** "What charm do you use?" (3.222.4–7). Draupadī: "That is the conduct of bad women" (3.222.9). Her account of running Indraprastha's house and treasury (3.222.40–50). Satyabhāmā: "those who wronged you are already on the road to Yama" (3.224.7–9). The five sons are named (3.224.10). Kṛṣṇa smiles and drives away (3.224.17).
+
+**B19 · The cattle march (Ghoṣa-yātrā) (1:10–1:19)**
+- **HOOK@70:** Dhṛtarāṣṭra's unease (3.225). Karṇa: show your wealth so that Kṛṣṇā, in bark, sees your adorned wives (3.226). The ruse: a cattle-marking expedition (3.227). The king agrees unwillingly (3.228).
+- **The lake:** Yudhiṣṭhira is holding a one-day royal sacrifice (3.229.14). Gandharvas under Citrasena block the lake and mock "slow-witted Suyodhana".
+- **SET@72:** Karṇa fights well at first; then Citrasena's illusion. His chariot is cut to pieces; he jumps down with sword and shield and flees on Vikarṇa's chariot (3.230.29–31). Do not soften it.
+- **HOOK@73:** Duryodhana taken alive, with Duḥśāsana and the royal women (3.231.6). Bhīma: "The gandharvas have done our work."
+- **TURN@74:** Yudhiṣṭhira: "Freeing an enemy equals winning a kingdom or the birth of a son" (3.232.12).
+- **SET@75:** Arjuna's net of arrows cages the gandharvas; Citrasena's mace is cut into seven; Arjuna shoots by sound. Citrasena reveals himself as his friend (3.234.25–26).
+- **QUIET@76:** Yudhiṣṭhira frees them: "Never do such a rash thing again" (3.235.21). Karṇa, who knows nothing, congratulates Duryodhana on "beating the gandharvas" (3.236–3.237). The fast to death. Karṇa: "The Pāṇḍavas did not fast to death after the hall." Śakuni: "Give the Pārthas their father's kingdom" (3.239.7–8).
+- **HOOK@77 · Rasātala:** a kṛtyā carries him down. The Dānavas: his upper body was made of vajra, his lower body of flowers (3.240.6–7); Dānavas will possess Bhīṣma, Droṇa and Kṛpa (3.240.11–14). Karṇa vows to kill Arjuna (3.240.38–39). He thinks it a dream and tells no one.
+- **TURN@78:**
+  - Bhīṣma: "Karṇa ran from the gandharvas… not worth a quarter of the Pāṇḍavas" (3.241.6–8). Duryodhana laughs and leaves.
+  - The golden-plough sacrifice (3.241.28–33). Bhīma: "We will come when Yudhiṣṭhira pours the oblation of wrath" (3.242.13–15).
+  - Karṇa: "I will not have my feet washed until Arjuna is killed" (3.243.15). Yudhiṣṭhira hears it and thinks of the armour (3.243.20).
+  - The deer's dream: "a year and eight months we have been living off them" (3.244.12). "Eleven years passed" (3.245.1); the sleepless king.
+- **Cut:** Vyāsa's closing line from the Mudgala tale, 10 seconds (VA-28-03): "You will get your father's kingdom after the thirteenth year" (3.247.46).
+- **Not CE:** "against outsiders we are 105" (*1119, *1121, *1122); Citrasena tying Duryodhana with rope (*1114); Karṇa's world conquest (App. 24); Durvāsas and the one leaf (App. 25, App. 30).
+
+**B20 · Jayadratha (1:19–1:27)**
+- **QUIET@79:** the brothers hunt in four directions; Draupadī stays at the hermitage with Dhaumya (3.248).
+- **HOOK@80:** Jayadratha, on his way to seek a bride, sees her "like lightning against a dark cloud": "I want no wedding now. I will take her" (3.248.13). Koṭikāśya asks who she is (3.249). She answers only because she is alone, and invites them to wait as guests (3.250.7).
+- **HOOK@81:** he enters "himself the seventh" (3.251.8). She offers foot-water, a seat and fifty deer for breakfast. Jayadratha: "Be my wife and have all Sindhu-Sauvīra." Draupadī: "Shame on you!"
+- **SET@82:** Draupadī: "I have never strayed from my husbands even in mind. By that truth I will see you dragged by the Pārthas" (3.252.20). He grabs her upper garment; she shoves him and he falls like a tree cut at the root (3.252.23). Dragged again, she bows to Dhaumya's feet and climbs onto the chariot. Dhaumya: "You cannot take her without defeating them" (3.252.25–27). He follows on foot.
+- **HOOK@83:** the weeping maid: "Jayadratha carried off Kṛṣṇā"; the tracks are fresh (3.253.15–16).
+- **HOOK@84 · She names her husbands from his chariot** (3.254.4–20):
+  - Yudhiṣṭhira, the drums Nanda and Upananda on his banner: "he gives life even to an enemy who seeks refuge; fold your hands";
+  - Bhīma: "he never forgets a feud";
+  - Sahadeva: "he would enter fire rather than speak against dharma".
+- **SET@85 · The rescue:** Bhīma clubs an elephant; Yudhiṣṭhira kills the Trigarta king with a crescent arrow (3.255.12–14). Jayadratha sets her down and runs (3.255.32–33).
+  - Yudhiṣṭhira: "Do not kill him; remember Duḥśalā and Gāndhārī" (3.255.43). Draupadī: "If you want to please me, he must be killed" (3.255.45–46).
+  - Arjuna: "With this valour you seize women?" (3.255.58). Bhīma seizes him by the hair and shaves his head into five tufts: "say 'I am a slave' in every assembly" (3.256.2–12).
+- **QUIET@86:** Yudhiṣṭhira laughs. Draupadī: "Release him… you have given him five tufts" (3.256.18). Yudhiṣṭhira: "Go free, no slave. Shame on you, lecher" (3.256.21). At Gaṅgādvāra, Śiva's boon: "You will hold back all the Pāṇḍavas in battle except Arjuna" (3.256.27–29). This is the plant for Abhimanyu's day in Part 3.
+- **Not CE:** "for one day only" (*1227–*1228); "remember, you are Duḥśalā's husband" (*1202).
+
+**B21 · "Is anyone more unlucky than I?" (1:27–1:29)**
+- **QUIET@87:** Yudhiṣṭhira to Mārkaṇḍeya: "Is there anyone more unlucky than I?" (3.257).
+- **HOOK@88:** the Rāma mirror, 20 seconds (VA-30-04): Rāvaṇa as a shaven ascetic; Sītā seized; Jaṭāyu; she drops her ornaments and yellow upper cloth among five monkeys. Mārkaṇḍeya: "Rāma won with only animals as allies; you have your brothers" (3.276). Then the Sāvitrī mirror, 15 seconds (VA-31-07): "Draupadī will save you all as Sāvitrī did" (3.283.15).
+- **Note:** a wife carried off, told just after Draupadī was carried off. The CE puts the tale here.
+- **Not CE:** the line drawn on the ground (VA-30-04).
+
+**B22 · Karṇa's armour (1:29–1:35)**
+- **HOOK@89:** caption: "the thirteenth year" (3.284.5). At night Sūrya comes to Karṇa at the end of a dream, as a Veda-knowing brāhmaṇa: "Indra will come in brāhmaṇa guise for your earrings and armour; refuse him" (3.284). Karṇa: "fame is worth more than life" (3.284.24–39).
+- **The argument:** Sūrya: "Fame for the dead is like a garland on a corpse (3.285.5–6). There is a divine secret you cannot know now" (3.285.9). Karṇa: "I fear untruth more than death" (3.286.6). Sūrya: "Then give them only in exchange for Indra's unfailing spear" (3.286.10–16).
+- **HOOK@91 · The CE's own flashback** (3.287–3.291):
+  - the fierce brāhmaṇa at Kuntibhoja's, and a year of service (3.289.12);
+  - she watches the rising sun and calls him "out of curiosity" (3.290.7);
+  - he threatens to curse her, her father and the brāhmaṇa (3.290.15–17);
+  - "A maiden is free… you will be a virgin again" (3.291.13, 16); "Aditi's earrings… I will give him, and this armour" (3.291.21).
+- **HOOK@92:** the wax-sealed basket on the Aśvanadī at midnight. Kuntī: "I will know you in a far land by your armour" (3.292.15). Rādhā: "The gods gave a son to the childless" (3.293.9). He is named Vasuṣeṇa (3.293.12).
+- **SET@93 · The cutting:**
+  - Karṇa: "I knew you were Indra; give me a boon in exchange" (3.294.14–17);
+  - Indra: "The spear will kill one powerful, roaring enemy and then return to me" (3.294.25);
+  - Karṇa cuts all his limbs with a sharp weapon, smiling, showing no pain; gods and men cry out; drums and flowers (3.294.35–37);
+  - he gives the armour still wet, and the earrings: "Vaikartana" (3.294.38);
+  - Indra laughs, having cheated him while giving him fame, and flies up (3.294.39).
+- **QUIET@94:** the Pāṇḍavas rejoice; the Dhārtarāṣṭras are crushed (3.294.40). Karṇa alone, his back to the sun.
+- **AD-13-05, received from 1A:** the Ādi tells it briefly and differently: Karṇa dejected, Indra amazed (1.104.18–21). Stage it once, from 3.294, and show both verses in the QR video.
+- **[BRIDGE]:** reuse 1A's river shot (A07) inside the flashback.
+- **Not CE:** Kuntī on the palace terrace (*1339); Rādhā's milk (*1349); the name "Karṇa" from the earrings (*1350).
+
+**B23 · The lake (1:35–1:39)**
+- **HOOK@95:** a brāhmaṇa's fire-drill catches on a deer's antlers and the deer runs off (3.295.8–10). Their arrows miss though it is near. Nakula, under a banyan: "Why have we, of all people, come to this?" (3.295.17).
+- **HOOK@96 · Each brother's regret:**
+  - Bhīma: "The usher dragged Kṛṣṇā into the hall and I did not kill him" (3.296.2);
+  - Arjuna: "I bore the sūta's son's bone-piercing words" (3.296.3);
+  - Sahadeva: "I did not kill Śakuni".
+- **HOOK@97:** Nakula finds the water. A voice: "Don't be rash; this is mine; answer my questions, then drink" (3.296.12). He drinks and falls; then Sahadeva; Arjuna shoots at the sound (3.296.27–29) and falls; then Bhīma.
+- **TURN@98:** Yudhiṣṭhira comes to the lake, ringed with golden nets (3.296.42). The four lie like fallen guardians of the world: no wounds, no footprints (3.297.4–9).
+- **INTERVAL@99:** the voice: "I am a crane that eats moss and fish; I sent your brothers to the dead; you will be the fifth unless you answer" (3.297.11). Black.
+
+### Act IV · The hidden year (1:39–2:20)
+
+**B24 · The questions; Dharma (1:39–1:45)**
+- **QUIET@99:** the second half opens on the rest of VA-33-03 (placed in B23): he sees the yakṣa, odd-eyed, tall as a palm tree, blazing, on the embankment (3.297.20–21). "I do not want what is yours; ask" (3.297.24–25).
+- **HOOK@100:** the nineteen CE exchanges, in order (3.297.26–64): "Heavier than earth? The mother. Higher than the sky? The father. Faster than wind? The mind. More numerous than grass? Worry" (3.297.40–41).
+- **HOOK@101:** "One brother may live; choose" (3.297.65). "Nakula" (3.297.66).
+- **TURN@102:** "Why not Bhīma, or Arjuna?" "Non-cruelty is the highest dharma; Kuntī and Mādrī are equal to me; let one son of each mother live" (3.297.71–73). "Then all your brothers live" (3.297.74).
+- **HOOK@103:** they rise. "I am your father Dharma (3.298.6); I took the fire-drill as a deer, to test you" (3.298.13). The boon: in the thirteenth year no one will recognise them, in Virāṭa's city (3.298.15–19). "You are born of me, and Vidura is a portion of me" (3.298.21).
+- **Into hiding:** Yudhiṣṭhira faints (3.299.7). Dhaumya: the gods too lived hidden (3.299). Bhīma: "Arjuna and I held back out of regard for you" (3.299.22–23). The six sit down one krośa away to plan (3.299.27–29).
+- **Not CE:** "Who is happy?", "What is the greatest wonder?", "What is the path?", "What is the news?" (App. 32).
+
+**B25 · Five disguises (1:45–1:49)**
+- **See:** Yudhiṣṭhira gives back the fire-sticks (4.1.2–3): "this thirteenth, very hard to live through, has come" (4.1.5). Why Matsya: "He is righteous, generous, old and very wealthy" (4.1.13).
+- **HOOK@106:** Arjuna: "how will you cross this?" (4.1.16–18). Yudhiṣṭhira: "a brāhmaṇa named Kaṅka, skilled at dice" (4.1.20). Bhīma: Ballava, head of the kitchen (4.2.1–4).
+- **HOOK@107:** Arjuna: "I will declare 'I am a ṣaṇḍhaka', for these great bowstring scars of mine are hard to hide (4.2.21). With bright earrings and braided hair, named Bṛhannaḍā" (4.2.22). Nakula: Granthika; Sahadeva: Tantipāla (4.3.2–10).
+- **The sairandhrī:** Yudhiṣṭhira: "What work will Kṛṣṇā do?" (4.3.13–15). Draupadī: "I will call myself a sairandhrī… and go about self-guarded" (4.3.17).
+- **Cut:** Dhaumya's rules as a 30-second montage ("seek the seat no one else wants", 4.4.9). Indrasena goes to Dvāravatī with the empty chariots (4.4.3). "No one but our mother Kuntī and the wise Vidura would tell us this" (4.4.45). "Putting Yājñasenī in front, the six set out" (4.4.49).
+- **Not CE:** Urvaśī's curse as his reason (*0053, *0062); bangles to hide the scars (*0055); Kaṅka as an astrologer (*0023).
+
+**B26 · The śamī; into Virāṭa's hall (1:49–1:55)**
+- **QUIET@109:** Draupadī: "my weariness is great." Yudhiṣṭhira: "Dhanaṃjaya, lift Pāñcālī and carry her" (4.5.5–8).
+- **HOOK@110 · The śamī,** the full scene the cold open showed (4.5.9–29):
+  - "If even one of us is recognised, we must go back to the forest for twelve years" (4.5.11);
+  - each bow is unstrung with its line; Gāṇḍīva, "with which he conquered gods, men and snakes on a single chariot" (4.5.16–17);
+  - Nakula climbs; the corpse; "our mother, 180 years old" (4.5.28).
+  - The five secret names: Jaya, Jayanta, Vijaya, Jayatsena, Jayadbala (4.5.30). The CE does not say which is whose.
+- **Kaṅka in the hall:** golden beryl dice in his cloth, "like fire covered by ash" (4.6.1–3). Virāṭa: "He is no brāhmaṇa… he shines like Indra" (4.6.4–6). Yudhiṣṭhira: "I was formerly Yudhiṣṭhira's friend" (4.6.10). Virāṭa: "Kaṅka is lord in this land as I am" (4.6.13).
+- **HOOK@112:**
+  - Ballava, in black, with a ladle, a spoon and an unsheathed black-hilted sword (4.7.1–2): "I know the curries King Yudhiṣṭhira himself used to taste" (4.7.7);
+  - the sairandhrī: one very dirty black garment, hair hidden on her right (4.8.1–2). Sudeṣṇā: "Even the trees in my house seem to bow to you… as the female crab conceives her own death" (4.8.21–26). Draupadī: "My husbands are five young gandharvas" (4.8.27–28);
+  - Sahadeva as Ariṣṭanemi, in cowherd's dress (4.9).
+- **HOOK@113:** Bṛhannaḍā arrives; the ground shakes as he walks (4.10.1–2). Virāṭa: "Such men are never eunuchs, I feel" (4.10.7). Arjuna: "Know me as Bṛhannaḍā, a son or daughter without father or mother" (4.10.9). He teaches Uttarā and her friends (4.10.12).
+- **Cut:** Virāṭa to Granthika: "How does that blameless Pāṇḍava live in the forest without his servants?" (4.11.11).
+- **Not CE:** the Durgā hymn on the way in (App. 4A–4G); "Valala, a śūdra" (*0188).
+
+**B27 · How they lived; Jīmūta (1:55–1:58)**
+- **See:** Kaṅka makes the courtiers play "like birds tied on a string" (4.12.4) and shares the winnings. Bhīma sells him the meats; Arjuna sells the worn clothes (4.12.5–9).
+- **SET@116 · Jīmūta:** "in the fourth month", Brahmā's festival; one wrestler challenges all; Virāṭa makes his cook fight. Bhīma whirls him a hundred times and crushes him on the ground (4.12.12–24).
+- **HOOK@117:** Virāṭa makes him fight tigers, lions and elephants, even among the women (4.12.27–28). Draupadī watches; this is set up for 4.18.2.
+- **Not CE:** a festival of Paśupati (*0247); Kaṅka volunteering Ballava (App. 10).
+
+**B28 · Kīcaka; the kick (1:58–2:03)**
+- **QUIET@118:** "Ten months passed" (4.13.1). Kīcaka, the army commander, sees her (4.13.3–4).
+- **HOOK@119:** Kīcaka: "She maddens me like wine by her scent" (4.13.5–9). Draupadī: "I am another man's wife… gandharvas are my husbands" (4.13.14–18).
+- **HOOK@120:** Sudeṣṇā: "Go to Kīcaka's house and bring drink" (4.14.10). "I won't go" (4.14.11–15). The golden covered vessel (4.14.17). Her truth-oath (4.14.18). Sūrya sends an invisible rākṣasa to guard her (4.14.19–20).
+- **SET@121 · The kick:**
+  - Kīcaka seizes her right hand; she throws him down and runs to the hall (4.15.6);
+  - he seizes her by the hair, throws her down and kicks her in front of the king (4.15.7); the rākṣasa hurls him away;
+  - Bhīma grinds his teeth; Yudhiṣṭhira presses Bhīma's thumb with his own (4.15.10–12);
+  - Draupadī: "bound by the noose of dharma… How can they bear it like eunuchs?" (4.15.15–22). Virāṭa: "what can I do?" (4.15.27).
+- **TURN@122:** sweat on Yudhiṣṭhira's forehead (4.15.30). Kaṅka: "you run about like an actress" (4.15.33–34). Draupadī: "I am all too dharmic for those soft-hearted ones whose eldest is a dice-player" (4.15.35). Sudeṣṇā: "I will have Kīcaka killed if you wish." Draupadī: "Others will kill him" (4.15.40–41).
+- **Not CE:** blood from her mouth (*0309); Kaṅka's "tree" line here (*0315, *0317). The CE "tree" line is in B32.
+
+**B29 · Night: the kitchen (2:03–2:09)**
+- **QUIET@123:** she bathes and weeps: "No one but Bhīma will do my heart's wish today" (4.16.1–4).
+- **HOOK@124:** at night she wakes him "like a lioness waking a sleeping lion" (4.16.7): "Get up! Get up! Why do you lie there like a dead man, Bhīmasena?" (4.16.9). Bhīma: "I alone am to be trusted by you in all things" (4.16.15).
+- **Her accusation:** "That the usher dragged me into the hall… that burns me" (4.17.2). "Blame your eldest brother, the evil gambler" (4.17.10); "now he calls himself Kaṅka" (4.17.22). The queen's gossip about the cook (4.18.3–7). Arjuna braided among the girls (4.18). Kuntī's words: "Look after Sahadeva… even at night" (4.18.28–29).
+- **HOOK@127 · The hands:** "In sairandhrī's dress I am Sudeṣṇā's toilet-attendant" (4.19.1). She shows her two callused hands (4.19.23): "the Matsya likes no sandal ground by anyone else" (4.19.25). Bhīma takes them to his face and weeps (4.19.29–30).
+- **TURN@128:** Bhīma: "Shame on my arm-strength… Dharmarāja stopped me with a sidelong glance (4.20.1–2). Bear it a month and a half more" (4.20.13). Draupadī: "If the sun rises on him alive, I will mix poison and drink it" (4.20.33). Bhīma embraces her and thinks of Kīcaka, licking the corners of his mouth (4.20.34).
+- **Not CE:** "may no woman bear such a son" and "the eldest is the disgrace of the family" (*0358, *0359).
+
+**B30 · The dance hall; the hundred and five (2:09–2:16)**
+- **HOOK@129:** Bhīma: "In the dance hall… there I will show him his dead forefathers" (4.21.2–4). Next morning Kīcaka: "He is king of the Matsyas only in name; I am the real king" (4.21.7–9). Draupadī: "go to the dance hall in the dark" (4.21.16–17).
+- **The waiting:** half a day feels like a month (4.21.18). Kīcaka adorns himself, his beauty blazing "like a lamp's wick just before it goes out" (4.21.19–23). Bhīma: "I will kill Kīcaka as Indra killed Vṛtra" (4.21.32).
+- **SET@131 · The fight:**
+  - Bhīma waits "like a lion waiting for a deer" (4.21.38); "the sūta touched Death lying on the bed" (4.21.42);
+  - Kīcaka: "no man is as handsome as you." Bhīma: "But a touch like this you have never felt before" (4.21.43–46);
+  - Kīcaka throws Bhīma down with his knees; Bhīma springs up "like a snake struck with a stick" (4.21.50–51). Give Kīcaka his real moment.
+- **HOOK@132:** "Come, Pāñcālī, see what has become of this lecher" (4.21.60–61). The torches: "Where is his neck, his feet, his hands, his head?" (4.21.65–67).
+- **HOOK@133:** they bind her for his pyre. Draupadī: "Jaya, Jayanta, Vijaya, Jayatsena, Jayadbala — let them hear my voice" (4.22.11–14). This pays off the secret names.
+- **SET@134:** he leaps out, not by the door, tears up a tree from beside the rampart and charges (4.22.17–19). "The gandharva comes with a tree raised!" (4.22.21). He sends 105 of them to Yama's house (4.22.25).
+- **QUIET@135:** the city is afraid. Virāṭa: "Tell the sairandhrī from me: go wherever you like" (4.23.8–10). At the kitchen door: "Homage to the gandharva king who freed me" (4.23.14–15). Bṛhannaḍā: "How were you freed?" (4.23.20). Draupadī: "Let the king bear with me for just thirteen days" (4.23.27).
+- **Not CE:** strangling or a fist-blow (App. 24, App. 25); a fire lit to show the body (*0449).
+
+**B31 · The Kuru council (2:16–2:20)**
+- **HOOK@136:** the spies: "they have vanished" (4.24.9–13), "and good news: Kīcaka… is dead". The caption for VI-05-01: "killed by gandharvas".
+- **The council:** Duryodhana: "Little of the time is left" (4.25.2–3). Karṇa: sharper spies (4.25.8–12). Droṇa: "Such men do not perish" (4.26.1–6).
+- **HOOK@138:** Bhīṣma: "Where King Yudhiṣṭhira is, the people will be without envy… the rain-god will rain well" (4.27.12–25). He describes the Matsya land without naming it. Kṛpa: "Know your own strength" (4.28).
+- **TURN@139:** Suśarman of Trigarta: "With Kīcaka dead, Virāṭa is without support; let us take his cattle" (4.29.1–6). Karṇa: "They are lost, or gone to Yama's house" (4.29.14–19). Duryodhana: "Suśarman goes first; we follow a day later" (4.29.20–26).
+- **Not CE:** Duryodhana working out that the sairandhrī is Draupadī (App. 27–28).
+
+### Act V · The cattle raid (2:20–3:07)
+
+**B32 · The Trigarta battle (2:20–2:25)**
+- **HOOK@140:** a cowherd in the hall: "The Trigartas are driving off hundreds of thousands of your cattle" (4.30.4–7). The armour roll-call (4.30.10–14). Virāṭa: "Men with such limbs surely fight" (4.30.19–21). Arjuna stays behind (4.30.25).
+- **The battle at sunset:** arrows hide the sun; blood settles the dust (4.31.2–14).
+- **HOOK@142:** moonrise. Suśarman takes Virāṭa alive and carries him off "like a weeping bride" (4.32.4–9).
+- **HOOK@143 · "Let the tree be":** Yudhiṣṭhira: "Free him, Bhīma." Bhīma: "This great tree stands like a mace; I'll tear it up" (4.32.16). Yudhiṣṭhira: "If you do superhuman deeds with a tree, people will know: 'that is Bhīma'. Take a human weapon" (4.32.17–19).
+- **SET@144:** Bhīma pulls Suśarman's charioteer down (4.32.28–29). Virāṭa jumps down, grabs Suśarman's own mace and strikes him: "though old, he moved about, mace in hand, like a young man" (4.32.31). Bhīma seizes Suśarman "like a lion seizing a small deer" (4.32.32). Virāṭa: "you are all lords of the Matsyas" (4.32.36–39).
+- **Not CE:** Bhīma kicking Suśarman's head (*0602–*0606); Suśarman's release (App. 32). The CE does not tell the release.
+
+**B33 · Uttara and Bṛhannaḍā (2:25–2:31)**
+- **HOOK@145:** the Kuru raid from the north. The herdsman finds Prince Bhūmiṃjaya among the women: "The king left you as guardian of the empty city" (4.33.10–11).
+- **HOOK@146:** Uttara: "I'd follow the cattle today — if only I had a charioteer" (4.34.1–2). Draupadī cannot bear it and comes forward, as if shy (4.34.10–11): "That young man known as Bṛhannaḍā was Pārtha's charioteer" (4.34.12–15). In the CE she acts on her own.
+- **QUIET@147 · The comedy:** Uttarā: "Be my brother's charioteer" (4.35.1–7). Bṛhannaḍā throws the armour upward and pulls it on as if he did not know how; the girls laugh (4.35.17–19). The girls: "Bring us fine colourful cloths for our dolls" (4.35.22–23).
+- **HOOK@148:** near the cremation ground they see the Kuru army, roaring like the sea (4.36.4–8). Uttara: "my hair is standing on end… turn back, Bṛhannaḍā" (4.36.9–16).
+- **HOOK@149:** he jumps down and runs (4.36.25). Arjuna runs after him, shaking his long braid and two red garments (4.36.27). The Kurus: "Something like a man, something like a woman… This is none but Dhanaṃjaya" (4.36.29–32).
+- **Cut:** after a hundred paces Arjuna catches him by the hair (4.36.37). Uttara: "a hundred niṣkas of gold… let me go!" (4.36.38–40). Arjuna, laughing: "If you don't dare fight, hold my horses" (4.36.42–45).
+
+**B34 · The śamī: "I am Arjuna" (2:31–2:38)**
+- **HOOK@151:** Droṇa reads the omens: "This is the great archer in a eunuch's dress — Pārtha, no doubt" (4.37.3–8). Karṇa: "Arjuna isn't a sixteenth part of me" (4.37.13). Duryodhana: "If this is Pārtha… they will wander twelve more years" (4.37.14–15).
+- **HOOK@152:** the cold-open tree returns. Uttara: "We've heard a corpse is tied in this tree" (4.38.9–11). He climbs; a radiance comes out of the bows "like planets rising" (4.38.17–18).
+- **"This is Gāṇḍīva":** "Brahmā held it a thousand years… and Pārtha sixty-five years" (4.38.41). Sixty-five years is Gāṇḍīva's time with Pārtha in all, not his age now.
+- **TURN@154:** "I am Arjuna Pārtha. The courtier is Yudhiṣṭhira. Ballava… is Bhīmasena…" (4.39.1–6).
+- **The ten names, and the vow:** "Tell me Pārtha's ten names" (4.39.7). Uttara: "I think you are the trident-bearer in a klība's dress" (4.40.9–11). Arjuna: "By order of my eldest brother I am keeping this vow for a year — brahmacarya. I am not a klība" (4.40.12–13).
+- **SET@156 (10) · Gāṇḍīva strung:** he takes off the bracelets, puts on arm-guards, ties up his curly black hair with a white cloth, strings Gāṇḍīva and twangs it (4.40.23–24).
+- **HOOK@157:** the lion banner comes down; the golden banner marked with a monkey goes up (4.41.1–4). He blows his great conch: the horses sink to their knees, and Uttara sits down on the floor (4.41.7–8). "Don't be afraid — you are a kṣatriya" (4.41.9–10).
+- **Not CE:** Urvaśī's curse (*0757–*0758); the weapons appearing in person (*0764–*0766); the conch named here (*0783); Hanumān named on the banner.
+
+**B35 · The Kuru quarrel; the count (2:38–2:42)**
+- **HOOK@158:** Droṇa: "this is no other than Savyasācin" (4.41.19). Duryodhana: "The thirteenth year is not yet complete" (4.42.1–5), and "put the ācārya at the back" (4.42.18–19).
+- **HOOK@159:**
+  - Karṇa: "I'll hold him back as the shore holds the sea" (4.43.1–2);
+  - Kṛpa: "What have you ever done alone, Karṇa?" (4.44);
+  - Aśvatthāman: "Fire cooks without speaking… Gāṇḍīva does not throw dice" (4.45).
+- **The peace:** Bhīṣma makes peace among them (4.46.1–6). Droṇa: "If the forest term were not complete, Dhanaṃjaya would not show himself" (4.46.16).
+- **QUIET@161 · The count:** Bhīṣma: "For the thirteen years the excess is five months and twelve nights" (4.47.4). "They have done exactly what they promised" (4.47.5). Duryodhana: "I will not give the kingdom" (4.47.15). Bhīṣma divides the army (4.47.16–17).
+- **Not CE:** Karṇa as the one who attacks Droṇa (*0810). In the CE it is Duryodhana.
+
+**B36 · Two arrows at the guru's feet (2:42–2:47)**
+- **HOOK@162:** the chariot's roar; the banner-top; Gāṇḍīva's sound (4.48.1–2).
+- **HOOK@163:** Droṇa: "These two arrows have landed together at my feet, and two more have passed me, brushing my ears" (4.48.6–7). The salute goes to Droṇa only.
+- **SET@164:** Arjuna: "there is no fight without the prize" (4.48.12). He blows the conch and twangs the bow; the cows raise their tails, bellow, turn back and head south (4.48.21–23). The sound alone turns them.
+- **SET@165:** Arjuna kills the red horses of Karṇa's brother and cuts off Saṃgrāmajit's head with one arrow (4.49.18). Karṇa strikes back and is pierced; he leaves the field (4.49.19–23). This is his first defeat.
+- **HOOK@166:** Arjuna names the banners: "The golden water-pot on the banner is the ācārya Droṇa: go round him keeping him on your right" (4.50.4–5). Śakra arrives on the vimāna Sudarśana with the gods to watch (4.51.3–5).
+- **Not CE:** arrow-salutes to Bhīṣma and Kṛpa too (*0871–*0872); Pāṇḍu watching from a vimāna (*0917).
+
+**B37 · Kṛpa, Droṇa, Aśvatthāman, Karṇa (2:47–2:54)**
+- **HOOK@167 · Kṛpa:** thrown from his place by his rearing horses; Arjuna does not strike him (4.52.8–10). His armour is broken without hurting his body, "like a snake that has shed its skin" (4.52.11–14). The thirteen arrows (4.52.18–23).
+- **QUIET@168:** Arjuna, smiling, brings his chariot up to Droṇa and salutes him: "Don't be angry with us. I will strike you only after you strike first" (4.53.14–17).
+- **SET@170 · Guru and pupil:** "Who but Phalguna could fight Droṇa? Terrible is this kṣatriya dharma — he fought his own guru!" (4.53.23). A voice in the sky: "Droṇa has done something hard — he has fought Arjuna" (4.53.55–56).
+- **QUIET@171:** Arjuna turns towards Aśvatthāman and leaves Droṇa a gap to withdraw (4.53.68–69).
+- **HOOK@172:** Aśvatthāman cuts Gāṇḍīva's string with a razor-arrow; the gods praise the feat (4.54.6). Arjuna laughs aloud and strings a new one (4.54.8).
+- **SET@173 · Karṇa, the second time:**
+  - Arjuna: "Karṇa, what you boasted so much in the hall… that moment is here" (4.55.1); "Because you watched Pāñcālī tormented in the hall… take the full fruit of it today" (4.55.4);
+  - Karṇa: "Do in deeds what you say in words" (4.55.7); "If you really lived in the forest as agreed… you now want to break the agreement" (4.55.10);
+  - Arjuna: "Just now you ran from battle with me… your younger brother was killed" (4.55.13–14);
+  - Karṇa hits Arjuna in the hand and his grip loosens (4.55.19). A blazing arrow breaks Karṇa's armour and enters his chest; he leaves the battle (4.55.23–25).
+
+**B38 · Bhīṣma (2:54–2:59)**
+- **HOOK@174:** Arjuna: "Take me to the division where the golden palm stands… they will wonder: 'Is he shooting with the right hand or the left?'" (4.56.1–4). Duḥśāsana, Vikarṇa, Duḥsaha and Viviṃśati are routed (4.56.18–27).
+- **HOOK@175:** "Held back for ten years and three, the Pāṇḍava released the terrible fire of his anger" (4.57.14). The river of blood (4.57.17–18).
+- **HOOK@176:** they surround him; he laughs and fits the aindra weapon to Gāṇḍīva (4.58.8).
+- **Bhīṣma and Arjuna:** the white umbrella; Bhīṣma's eight arrows strike the monkey on the banner (4.59.6–7); the umbrella is cut (4.59.8). "The Pāṇḍava outdid Bhīṣma and Bhīṣma outdid the Pāṇḍava" (4.59.26–29). Citrasena to Indra: "Men would not believe this" (4.59.33–36).
+- **SET@178 (10):** Bhīṣma strikes him in the left side (4.59.40). Bībhatsu laughs, cuts Bhīṣma's bow and pierces his chest with ten arrows (4.59.41–42). Bhīṣma holds on to the chariot-pole a long time; his charioteer carries him away (4.59.43–44).
+- **Not CE:** an arrow in Bhīṣma's forehead (*1028); Vṛṣasena attacking first (App. 50).
+
+**B39 · The stupefier; the cloths (2:59–3:03)**
+- **HOOK@179:** Duryodhana shoots Arjuna in the middle of the forehead; the blood streams like a garland of golden flowers (4.60.2–4). Arjuna pierces his chest; he flees (4.60.12–15). "No drums beat for you as you leave the field" (4.60.16).
+- **HOOK@180:** stung, Duryodhana turns back; Karṇa, wounded, comes up on his right; Bhīṣma guards him (4.61.1–4).
+- **QUIET@181:** Arjuna blows the conch with the saṃmohana weapon; the Kuru heroes drop their bows and fall still (4.61.8–11). In the silence: "Take the white cloths of the ācārya and Śāradvata, Karṇa's yellow cloth, and the blue cloths of Drauṇi and the king… Keep Bhīṣma's horses on your left" (4.61.12–14).
+- **HOOK@182:** Duryodhana: "Tie him up!" Bhīṣma, laughing: "Bībhatsu does no cruel deed… that is why we were not all killed" (4.61.19–22). Arjuna bows his head to Bhīṣma and Droṇa (4.61.26), cuts Duryodhana's jewelled crown (4.61.27) and blows Devadatta (4.61.28).
+- **Not CE:** shaving heads and beards, stripping the warriors (App. 56, *1037, *1038). The CE has five cloths, colour by colour.
+
+**B40 · The return; the die (3:03–3:07)**
+- **QUIET@183:** Kuru soldiers come out of the forest, hair loose, hands folded. Arjuna: "Go safely; don't be afraid at all" (4.62.5). Rest the horses; go home in the afternoon (4.62.9).
+- **HOOK@184:** Virāṭa is back with the four. "With a eunuch for his charioteer…" (4.63.9–13). Yudhiṣṭhira, laughing: "If Bṛhannaḍā is his charioteer, the enemy won't take your cows today" (4.63.15–16).
+- **HOOK@185 · The die:**
+  - Virāṭa: "Bring the dice, sairandhrī!" (4.63.29). Kaṅka: "You have heard of Yudhiṣṭhira… That's why I don't like dicing" (4.63.33–35);
+  - "See — my son beat such Kurus!" "How could he not win, whose charioteer is Bṛhannaḍā?" (4.63.36–37);
+  - Virāṭa strikes him in the face with a die: "Not so!" (4.63.44). Blood comes from his nose; he catches it in his two hands before it can reach the ground (4.63.45); Draupadī brings a vessel (4.63.47).
+- **HOOK@186:** Yudhiṣṭhira whispers: "Let Uttara come in alone. Bṛhannaḍā must not be let in" (4.63.52). Uttara: "King, who struck him?" (4.64.3). Yudhiṣṭhira: "If this blood from my nose had fallen on the ground, you would surely have perished" (4.64.8). Uttara: "A god's son did it all" (4.64.19); "I think he'll appear tomorrow or the day after" (4.64.32). The cloths go to Uttarā (4.64.34–35).
+- **[BRIDGE]:** how Arjuna becomes Bṛhannaḍā again before 4.64.10 is not told. Show only a cut. The weapons going back to the śamī is not CE (*1059).
+- **Not CE:** "twelve years of drought for each drop" (*1091, App. 58).
+
+### Act VI · The masks come off (3:07–3:14)
+
+**B41 · "This is Yudhiṣṭhira" (3:07–3:10)**
+- **HOOK@187:** on the third day the five, bathed, in white, their vow completed, sit on the seats of kings "like fires on their altars" (4.65.1–3). Virāṭa: "You — a dice-thrower I made my courtier — why are you sitting on the royal throne?" (4.65.4–6).
+- **SET@188 (10):** Arjuna, smiling: "He deserves to sit even on Indra's throne. This is the bull of the Kurus, Kuntī's son Yudhiṣṭhira" (4.65.8–10).
+- **HOOK@189:** Arjuna names them all (4.66.3–9): "This sairandhrī is Draupadī, for whose sake the Kīcakas were killed. We lived happily in your house, our unknown dwelling, like beings in the womb" (4.66.8–10). Virāṭa hands over the kingdom, the rod and the treasury (4.66.21). Arjuna: "I accept your daughter as my daughter-in-law" (4.66.29).
+
+**B42 · Uttarā; Upaplavya; the wedding (3:10–3:14)**
+- **QUIET@190:** Virāṭa: "Why don't you want to take my daughter as your wife?" (4.67.1). Arjuna: "in private and in public she trusted me as a father… I fear slander. I take Uttarā as my daughter-in-law" (4.67.2–7).
+- **HOOK@191 · Upaplavya:** the allies gather (4.67.13–18): Kāśi and Śaibya, Drupada, Draupadī's sons, Śikhaṇḍin, Dhṛṣṭadyumna. Kṛṣṇa comes in a forest garland with Balarāma, bringing Abhimanyu with his mother (4.67.20–21). Indrasena comes with the chariots (4.67.22).
+- **HOOK@193 · The wedding:** conches and drums (4.67.26). The Matsya ladies come, led by Sudeṣṇā, but Kṛṣṇā outshines them all (4.67.29–31). Dhanaṃjaya accepts Uttarā for his son Saubhadra (4.67.32).
+- **END@194:** the Matsya city shines like a great festival (4.67.38). The last image: the gathered army.
+- **Not CE:** Duryodhana's messenger, "Pārtha was seen — go back to the forest" (App. 60); Virāṭa pouring water into Pārtha's hand (*1161).
+
+## 5. Character introduction plan
+
+These are the faces new in 1B. Those carded in 1A keep their 1A card. Each name card appears the first time the character is seen as an adult or on a speaking entrance. The marker is a CE detail that makes the face easy to find again.
+
+| Character | First on screen | Introducing deed | Name card | CE marker |
+|---|---|---|---|---|
+| Sūrya | B02 · VA-01-03 | Appears to Yudhiṣṭhira in the Gaṅgā | सूर्य | Blazing (3.4.1); as a brāhmaṇa in Karṇa's dream (3.284) |
+| Maitreya | B03 · VA-01-09 | The thigh curse | मैत्रेय | Sips water before he curses (3.11.33) |
+| Kirmīra | B04 · VA-01-10 | Blocks the way at midnight | caption only | The firebrand |
+| Mārkaṇḍeya | B06 · VA-02-10 | Smiles at them | मार्कण्डेय | The smile (3.26.5) |
+| Indra (as ascetic) | B07 · VA-03-02 | "Throw away your bow" | (carded in 1A) | — |
+| Śiva as the Kirāta; Umā | B08 · VA-03-04 | The golden hunter | किरात · महादेव | Golden; Umā dressed the same (3.40.2–6) |
+| Yama, Varuṇa, Kubera | B08 · VA-03-06 | The guardians give weapons | यम / वरुण / कुबेर | Indra on Airāvata (3.42) |
+| Mātali | B09 · VA-03-07 | Drives Indra's chariot | मातलि | 10,000 bays; the banner Vaijayanta (3.43) |
+| Citrasena (gandharva) | B09 · VA-03-09 | Teaches Arjuna song and dance | चित्रसेन · गंधर्व | Later at the lake (3.234.25) |
+| Lomaśa | B11 · VA-06-01 | Brings Indra's message | लोमश | His third round of the tīrthas (3.90) |
+| Bṛhadaśva | B10 · VA-03-14 | Tells of Nala | बृहदश्व | Teaches the secret of dice (3.78.14–17) |
+| Balarāma, Sātyaki | B11 · VA-09-01, VA-09-02 | "Fie on Bhīṣma"; "Let the army march" | (Balarāma carded in 1A) / सात्यकि | — |
+| Hanumān | B13 · VA-14-02 | Asleep in a plantain grove; thumps his tail | हनुमान · वायुपुत्र | The tail across the path (3.146.59–64) |
+| Jaṭāsura | B14 · VA-16-01 | Lived with them as a brāhmaṇa | जटासुर | — |
+| Ārṣṭiṣeṇa | B15 · VA-17-02 | Keeps them till Arjuna comes | आर्ष्टिषेण | "Thin, all veins" (3.155) |
+| Maṇimat | B15 · VA-18-03 | Fights Bhīma on the peak | मणिमान | The flaming spear (3.157.61) |
+| Nahuṣa (the python) | B17 · VA-22-01 | Seizes Bhīma | नहुष | — |
+| Satyabhāmā | B18 · VA-23-02 | Arrives with Kṛṣṇa | सत्यभामा | "Like Paulomī with Maghavan" (3.180.7) |
+| Jayadratha | B20 · VA-29-01 | Sees Draupadī | जयद्रथ · सिंधुराज | Later: five tufts (3.256.9–12) |
+| Koṭikāśya | B20 · VA-29-02 | Asks who she is | caption only | — |
+| Rādhā, Adhiratha | B22 · VA-32-07 | Find the basket | राधा / अधिरथ | — |
+| The yakṣa, then Dharma | B23 · VA-33-02; B24 · VA-33-06 | The voice at the lake | यक्ष → धर्म | Odd-eyed, tall as a palm, on the embankment (3.297.20–21) |
+| Virāṭa | B26 · VI-02-05 | Meets Kaṅka | विराट · मत्स्यराज | Old (4.1.13; 4.10.7) |
+| Kaṅka, Ballava, Bṛhannaḍā, Granthika, Tantipāla, the sairandhrī | B26 · VI-02-05 to VI-03-02 | Each enters the hall | कंक / बल्लव / बृहन्नडा / ग्रन्थिक / तंतिपाल / सैरंध्री | Beryl dice; ladle and black-hilted sword; conch bracelets and braid; the dirty black garment |
+| Sudeṣṇā | B26 · VI-02-07 | Sees the sairandhrī from the terrace | सुदेष्णा · कैकेयी | The Kekaya princess (4.8.6) |
+| Uttarā | B26 · VI-03-01 | Bṛhannaḍā's pupil | उत्तरा | Later: the dolls' cloths (4.35.22) |
+| Kīcaka | B28 · VI-03-05 | Sees her | कीचक · सेनापति | Perfumed hair (4.21.47) |
+| Suśarman | B31 · VI-05-07 | Proposes the raid | सुशर्मा · त्रिगर्त | — |
+| Uttara (Bhūmiṃjaya) | B33 · VI-06-01 | Boasts among the women | उत्तर · भूमिंजय | Earrings swinging as he runs (4.36.25) |
+| Abhimanyu | B42 · VI-12-04 | Comes with his mother | अभिमन्यु · सौभद्र | — |
+| Śikhaṇḍin | B42 · VI-12-04 | Comes with Drupada | शिखण्डी | — |
+
+Rules:
+- Name cards appear in Devanagari, with one CE epithet and nothing else.
+- The disguise names get a second card in the hall (कंक etc.). The audience always knows who is who; the court does not.
+- A character seen only once (MENTION) gets a caption, not a card.
+
+## 6. Told tales: mirrors in the film, full stories in the series
+
+In the film, a told tale appears only at the moment the CE tells it, for 10–40 seconds, in the inlay style (`STY_INLAY`). In the series it is told whole.
+
+| Mirror in the film | Where | Length |
+|---|---|---|
+| Saubha: Kṛṣṇa against the flying city (why he was not at the dice) | B05 | 30 s |
+| Nala: the game with Puṣkara; half a garment | B10 | 40 s |
+| Rāma Jāmadagnya shows himself on Mahendra | B11 | 15 s |
+| The child on the banyan (Mārkaṇḍeya's vision) | B18 | 20 s |
+| Mudgala: Vyāsa's closing line | B19 | 10 s |
+| Rāma: Sītā carried off | B21 | 20 s |
+| Sāvitrī: "Draupadī will save you all" | B21 | 15 s |
+
+### Series table (checked by the script)
+
+These cards are not in the theatrical cut, or appear there only as a mirror. The episode numbers carry on from 1A (S01–S15).
+
+| Ep | Episode | Cards |
+|---|---|---|
+| S16 | Saubha: Śālva attacks Dvārakā; Pradyumna; the flying city | VA-02-05..VA-02-07 |
+| S17 | Nala and Damayantī | VA-04-01..VA-04-20 |
+| S18 | Pulastya's tīrthas, as taught to Bhīṣma | VA-05-02 |
+| S19 | Agastya and Lopāmudrā; Vṛtra; the Vindhya; Sagara; Bhagīratha | VA-06-06..VA-06-10 |
+| S20 | Ṛśyaśṛṅga | VA-07-01..VA-07-05 |
+| S21 | Paraśurāma: Ṛcīka, Reṇukā, twenty-one times | VA-08-04..VA-08-06 |
+| S22 | Cyavana and Sukanyā; the Aśvins; Mada | VA-09-05..VA-09-07 |
+| S23 | Māndhātṛ; Somaka and Jantu; the hawk and the dove | VA-10-01, VA-10-02, VA-10-05 |
+| S24 | Aṣṭāvakra | VA-11-01..VA-11-03 |
+| S25 | Yavakrīta and Raibhya | VA-12-02..VA-12-06 |
+| S26 | Mārkaṇḍeya I: deeds, kings and the end of the age | VA-23-05..VA-23-10, VA-23-12 |
+| S27 | Mārkaṇḍeya II: Parīkṣit, Indradyumna, Dhundhumāra, the hunter of Mithilā | VA-24-01..VA-24-05 |
+| S28 | Skanda | VA-25-01..VA-25-08 |
+| S29 | Mudgala | VA-28-02, VA-28-03 |
+| S30 | Rāma | VA-30-02..VA-30-12 |
+| S31 | Sāvitrī | VA-31-01..VA-31-07 |
+
+### Deferred table (checked by the script)
+
+1B defers nothing. It receives AD-13-05 from 1A (1A's D01) and stages it in B22.
+
+## 7. CE knots: decisions to lock before the screenplay
+
+| Where | The knot | Proposed staging |
+|---|---|---|
+| B08 · VA-03-04, VA-20-01 | The Kirāta is told twice: the narrator (3.40) and Arjuna (3.163, with the multiplying hunter) | Use both in one fight; Arjuna's later account is a short voice-over |
+| B09 · VA-03-09 | No Urvaśī curse in the CE | Urvaśī only dances (3.44.29). Bṛhannaḍā rests on the scars (4.2.21) and the vow (4.40.12–13) |
+| B22 · AD-13-05, VA-32-08 | Two tellings: dejected and bleeding with Indra amazed (Ādi), against smiling with Indra laughing (Āraṇyaka) | Stage the Āraṇyaka; cite both in the QR video |
+| B02 · VA-01-03 | No vessel for the Sun's food | Food from their own kitchen, inexhaustible; no pot |
+| B26 · VI-02-04 | The five secret names are not assigned | Never assign them; B30 calls all five together |
+| B28–B29 · VI-03-07, VI-04-04 | Two tellings of the restraint: the thumb-press (4.15.12) and Bhīma's "sidelong glance" (4.20.2) | Show the thumb-press; the glance is in Bhīma's words |
+| B29–B30 · VI-04-04, VI-04-10 | "A month and a half" (4.20.13) against "thirteen days" two days later (4.23.27) | Keep both as spoken; add no caption that reconciles them |
+| B35 · VI-07-08, VI-08-02 | Was the year complete? | Duryodhana says no (4.42.1–5); Bhīṣma (4.47.4–5) and Droṇa (4.46.16) say yes. The film shows the count and takes no side beyond the CE |
+| B40 · VI-10-09 | How Arjuna is Bṛhannaḍā again by 4.64.10 | A cut, marked [BRIDGE]; no śamī return scene |
+| B18 · VA-26-03 | The names of Draupadī's sons differ inside the CE | Use 3.224.10, which matches 1.213 and 1A's captions; note 3.13.65–66 |
+
+## 8. Deliberately not shown (for the QR verification video)
+
+| Popular version | What the CE says | Card |
+|---|---|---|
+| The akṣaya-pātra, a vessel from the Sun | Inexhaustible food from their own kitchen; no vessel | VA-01-03 |
+| Urvaśī's curse makes Arjuna a eunuch | Urvaśī only dances; the bowstring scars and a year's vow | VA-03-09, VI-01-05, VI-07-04 |
+| Durvāsas and his disciples; Kṛṣṇa eats one leaf | Not CE (App. 25, App. 30) | VA-28-03, VA-33-01 |
+| Hanumān's life-force in his tail | Not CE (*0753) | VA-14-03 |
+| The Lakṣmaṇa line | No such line | VA-30-04 |
+| Karṇa's world conquest | Karṇa conquers nothing in the CE (App. 24) | VA-27-13 |
+| "Against outsiders we are 105" | Not CE (*1119) | VA-27-07 |
+| Jayadratha's boon "for one day" | "All the Pāṇḍavas except Arjuna" | VA-29-09 |
+| The Yakṣa's "greatest wonder" | Not among the nineteen CE questions (App. 32) | VA-33-04 |
+| The Durgā hymn on entering Virāṭa | Not CE (App. 4A–4G) | VI-02-04 |
+| Bhīma as "Valala, a śūdra" | Ballava; no varṇa given | VI-02-06 |
+| Kaṅka's "cut a tree outside" in the Kīcaka hall | The CE "tree" line is in the Trigarta battle | VI-03-07, VI-05-11 |
+| Kīcaka strangled, or killed with a fist | Limbs pushed into his body (4.21) | VI-04-06 |
+| Duryodhana works out the sairandhrī's identity | Not CE (App. 27–28) | VI-05-03 |
+| Hanumān named on the Virāṭa banner | A monkey mark, not named; the seed is Hanumān's promise in the Vana (3.150.14–15) | VI-07-06, VA-14-05 |
+| Arjuna shaves and strips the Kurus | Five cloths, colour by colour | VI-10-06 |
+| Twelve years of drought for each drop of blood | "you would surely have perished, king, with your kingdom" (4.64.8) | VI-11-03, VI-11-05 |
+| An eleventh name, "Pārtha" | Ten names | VI-07-02 |
+
+## 9. If a shorter cut is needed (to 3h05)
+
+These trims keep every MAIN card: a cut card becomes a line or a caption, and stays placed. Total: −9 min. Run the checker after any trim; the beat rules must still hold.
+
+| Trim | Saves |
+|---|---|
+| B06: the debate to one line each for Prahlāda, forgiveness and fate | 1 min |
+| B10: Bhīma's "thirteen days" argument as a line; the Nala mirror to 20 s | 1 min |
+| B11: the pilgrimage to 3 minutes; Prabhāsa kept | 2 min |
+| B15: Ārṣṭiṣeṇa and Kubera's speech as captions | 1 min |
+| B16: the Nivātakavacas as a 30-second voice-over; Hiraṇyapura kept | 1 min |
+| B18: Satyabhāmā and Draupadī to one exchange | 1 min |
+| B25: Dhaumya's rules to 20 seconds | 1 min |
+| B31: the council to Bhīṣma's speech and Suśarman's plan | 1 min |
+
+**Never trim:**
+- the Kirāta;
+- Hanumān;
+- Karṇa fleeing the gandharvas;
+- Draupadī naming her husbands;
+- the armour;
+- the lake;
+- the kick, the kitchen and the dance hall;
+- the śamī;
+- any minute of B36–B42.
+
+## 10. Beat map
+
+The minute-by-minute table, the hook list and the per-sequence continuity checklist (sets and characters from the 05 registers) are generated in `generated/BEAT_MAP_1B.md`.
