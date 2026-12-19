@@ -45,7 +45,7 @@ VI-04-06 · Title · TAG · CE ref
 | Droṇa's coded riddle | *0683, *0794–*0796 | VI-06-09, VI-07-07 |
 | Arjuna swears his blood vow at the śamī | *0741. CE: Yudhiṣṭhira tells the vow to the chamberlain (4.63.53) | VI-07-02, VI-11-04 |
 | The weapons appear in person: "we are your servants" | *0764–*0766 | VI-07-05 |
-| Arjuna blows "Devadatta" at the śamī or against Kṛpa | *0783, App. 47. CE names the conch once, at 4.61.28 | VI-07-06, VI-09-01, VI-10-08 |
+| Arjuna blows "Devadatta" at the śamī or against Kṛpa | *0783, App. 47. In the Virāṭa the CE names the conch only at 4.61.28 (Arjuna has had Devadatta since Maya's gift, 2.3.18, and the gods' gift, 3.165.22) | VI-07-06, VI-09-01, VI-10-08 |
 | Karṇa attacks Droṇa as the Pāṇḍavas' friend | *0810. CE: Duryodhana says it (4.42.20–31) | VI-07-08 |
 | Karṇa and Aśvatthāman draw swords | App. 42 | VI-07-11 |
 | "Not even a village" | *0859. CE: "I will not give the kingdom" (4.47.15) | VI-08-03 |
@@ -522,7 +522,7 @@ VI-04-06 · Title · TAG · CE ref
 - He yokes Viśvakarman's divine illusion — a golden banner with a lion's tail, marked with a monkey; Agni sends beings to the banner (4.41.3–4). He sets out north (4.41.5–6).
 - He blows his great conch (4.41.7); the horses sink to their knees and Uttara sits down on the floor (4.41.8). Arjuna steadies the horses and embraces him: "Don't be afraid — you are a kṣatriya" (4.41.9–12).
 - Lines (CE): Uttara: "I have heard conches and drums before, but never a conch like this, never a banner like this, never such a bow's roar (4.41.13–14). The conch, the bow and the chariot's roar bewilder my mind; the banner hides every direction; my ears are deafened by Gāṇḍīva" (4.41.15–16). Arjuna: "Brace with your feet, hold the reins tight; I'll blow it again" (4.41.17). The earth shakes (4.41.18).
-- ⚠ Not CE: the conch named Devadatta here (*0783, App. 47 — the CE names it only at 4.61.28); a divine chariot falling from the sky (*0770–*0772). The CE does not name Hanumān on the banner here.
+- ⚠ Not CE: the conch named Devadatta here (*0783, App. 47 — in the Virāṭa the CE names it only at 4.61.28); a divine chariot falling from the sky (*0770–*0772). The CE does not name Hanumān on the banner here.
 
 **VI-07-07 · Droṇa: "No other than Savyasācin"** · `MAIN` (short) · CE 4.41.19–23
 - Lines (CE): Droṇa: "From the chariot's roar, the conch, the trembling earth — this is no other than Savyasācin (4.41.19). Weapons don't shine, the horses are not cheerful, the fires don't blaze; crows settle on the banners; a jackal runs howling through the army (4.41.20–22). Our army looks beaten — no one wants to fight. Send the cows ahead and stand in array" (4.41.23).
@@ -726,7 +726,7 @@ VI-04-06 · Title · TAG · CE ref
 
 **VI-10-08 · The salute, the crown, Devadatta** · `MAIN` (short) · CE 4.61.25–29
 - Arjuna follows them a little way, talking and honouring his gurus (4.61.25). He bows his head to Bhīṣma and Droṇa, and salutes Drauṇi, Kṛpa and all his gurus with arrows (4.61.26).
-- With an arrow he cuts Duryodhana's jewelled crown (4.61.27). He blows Devadatta (4.61.28) — the first time the CE names the conch.
+- With an arrow he cuts Duryodhana's jewelled crown (4.61.27). He blows Devadatta (4.61.28) — the only time the Virāṭa names the conch (Arjuna has had it since Maya's gift, 2.3.18).
 - Lines (CE): Arjuna: "Turn the horses. Your cattle are won, the enemy is gone. Go back to the city happily" (4.61.29).
 - ⚠ Not CE: Arjuna leaving the Kurus their wealth (*1043–*1044); the gods going home (*1047, *1050).
 - Film: CE has two salutes — to Droṇa at the start (4.48.6–7) and to all the gurus at the end (4.61.26).
