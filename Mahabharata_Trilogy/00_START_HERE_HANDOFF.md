@@ -33,7 +33,7 @@
 
 9. **Film ki shuruaat likhi gayi (19 Dec):** A01 sarpasatra, A02 Gaṅgā aur aath putra, A03 baanon ka baandh (`03_Screenplays/1A/`). Ab 0:00 se 0:17 tak 1A poora likha hai. Har file mein har verse ka hisaab hai: kaunsa screen par hai, aur kaunsa kyon nahi.
 
-10. **A05 likha gaya (19 Dec):** Citrāṅgada, Kāśi ka svayaṃvara, Śālva, Ambā aur Vicitravīrya (`03_Screenplays/1A/A05_Kashi_aur_Amba.md`). Ab 1A 0:00 se 0:24 tak likhi hai. Captain se ek sawaal khula hai: Look Bible ki teen baatein CE se mel nahi khaati (gandharva ke pankh, Citrāṅgada ki talwaar, Ambikā-Ambālikā ka rang). Look Bible "locked" hai, isliye badla nahi.
+10. **A05 likha gaya (19 Dec):** Citrāṅgada, Kāśi ka svayaṃvara, Śālva, Ambā aur Vicitravīrya (`03_Screenplays/1A/A05_Kashi_aur_Amba.md`). Ab 1A 0:00 se 0:24 tak likhi hai. Captain ke kehne par (20 Dec) Look Bible CE ke hisaab se badli: Citrāṅgada (CKR_A) ke haath mein dhanush-baan, aur Ambikā-Ambālikā saanwali (*śyāme*, 1.96.54). Captain ka niyam: abhi CE ke hisaab se chalo; jab characters banenge, tab dekha jaayega.
 
 **Agla kadam:** A06 (niyoga ki raat, 1.97–1.100, aur Māṇḍavya ka mirror), phir A07… film ke order mein.
 
@@ -306,7 +306,8 @@ done
    - **The kings' mockery of the "old, false-vowed brahmacārin" at Kāśi is star *0998.** In the CE Bhīṣma chooses the girls and speaks first (1.96.6–7).
    - **The CE names the Vāruṇa weapon (1.96.37).** Ganguli calls the second weapon "Aindra"; the CE calls it just "a weapon" (1.96.38). A first spine edit had this wrong.
    - The Ādi does not say where Ambā goes or how (1.96.51). Her later story (App. 55 here) is CE only in the Udyoga, and the Udyoga differs on her father (5.171.6 vs 1.96.48).
-   - **Check the Look Bible against the CE before using a look.** It is "locked", so flag a mismatch to the Captain; do not change it. A05 found three (GCH_A wings, CKR_A sword, AMK_A/AML_A skin).
+   - **Check the Look Bible against the CE before using a look.** It is "locked": flag a mismatch to the Captain, then change it when they agree, and rerun `python3 tools/mbx.py all` in `04_Production/`. A05 found two, changed on 20 Dec: CKR_A's sword (now the bow of 1.95.10) and AMK_A/AML_A's skin (now *śyāme*, 1.96.54).
+   - **Read the Look Bible's columns carefully.** The fifth column of the character table is NEVER. A first A05 note misread GCH_A's "wings, glow" as part of the look; it is a ban.
 
 ### 9. Private files (not in this public repo)
 

@@ -950,7 +950,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 
 **CKR_A · — · age 19 · P1**
 ```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: arrogant young king, handsome, sharp chin, proud eyes; gold diadem, red silk, sword. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: arrogant young king, handsome, sharp chin, proud eyes; gold diadem, red silk, a richly worked bow and bright arrows (1.95.10). layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 </details>
@@ -2072,7 +2072,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 <details><summary><b>GRP_KASHI</b> — group sheet</summary>
 
 ```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Group reference sheet — the two Kāśī princesses side by side, front and 3/4 views, bridal and widow costume variants. Characters: AMK_A: young princess, pale delicate face, frightened eyes; bridal silk at Kāśī; white widow's silk at the niyoga; AML_A: younger princess, very fair soft face; bridal silk at Kāśī; white widow's silk at the niyoga. Each figure full-body front and 3/4, face close-up; same lighting.
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Group reference sheet — the two Kāśī princesses side by side, front and 3/4 views, bridal and widow costume variants. Characters: AMK_A: young princess, tall, dusky skin, blue-black curling hair, red nails, delicate face, frightened eyes; bridal silk at Kāśī; white widow's silk at the niyoga; AML_A: younger princess, tall, dusky skin, blue-black curling hair, red nails, soft face; bridal silk at Kāśī; white widow's silk at the niyoga. Each figure full-body front and 3/4, face close-up; same lighting.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 </details>

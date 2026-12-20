@@ -39,12 +39,12 @@
 - Śālva ka dhanush neeche rakh kar sir jhukaana (*1012).
 - Vicitravīrya ka Ambā ko mana karna, aur Ambā ki aage ki poori kahani (App. I No. 55).
 
-**Look Bible ki teen baatein jo CE se mel nahi khaati** (aapse sawaal neeche report mein hai):
-1. Gandharva Citrāṅgada (GCH_A) ke "pankh": CE uska koi roop nahi batata, pankh bhi nahi.
-2. Citrāṅgada (CKR_A) ke haath mein "talwaar": CE use "विचित्र धनुष-बाण वाला" kehta hai (1.95.10).
-3. Ambikā "pale" aur Ambālikā "very fair": CE (1.96.54) dono ko *śyāme* kehta hai. Iska seedha arth "saanwali" hai; ek arth "yuvati" bhi hota hai. Aur 1.100 mein Ambālikā ka Vyāsa ko dekh kar peela pad jaana tabhi asar karega jab woh pehle se bahut gori na ho.
+**Look Bible CE ke hisaab se badli gayi (20 Dec, Captain ka faisla):**
+1. Citrāṅgada (CKR_A) ke haath mein ab talwaar nahi, dhanush-baan hai. CE use "विचित्र धनुष-बाण वाला" kehta hai (1.95.10).
+2. Ambikā aur Ambālikā ab "pale/very fair" nahi hain. CE (1.96.54) dono ko *śyāme* kehta hai, jiska seedha arth "saanwali" hai (ek arth "yuvati" bhi hota hai). Dono lambi hain, baal neele-kaale aur ghunghrale, aur nakhoon laal. Isse 1.100 ka beat bhi theek baithta hai: Ambālikā Vyāsa ko dekh kar dar se peeli padti hai.
+3. Gandharva (GCH_A) ke liye Look Bible pehle se "wings, glow" ko **NEVER** column mein rakhti hai, yaani pankh pehle se mana hain. Pehle draft mein maine yeh column galat padha tha.
 
-Look Bible "locked" hai, isliye maine use nahi chhua. Screenplay CE ke hisaab se likhi hai.
+Jab characters banenge, tab Captain dekhenge ki looks kaise ban rahe hain.
 
 **Do nayi cheezein [DESIGN]:**
 - Śālva ki naam-patti "शाल्व · सौभ का राजा", kyunki Ambā aage unka naam leti hai.
@@ -59,11 +59,11 @@ Look Bible "locked" hai, isliye maine use nahi chhua. Screenplay CE ke hisaab se
 | Satyavatī | `CH_SATYAVATI`, look SVT_B (rājamātā) | Brought into Śaṃtanu's house (1.95.1); her counsel at each step (1.95.5; 1.96.1, 4, 46, 59) |
 | Śaṃtanu | `CH_SHANTANU`, look SHN_B | Dies before Vicitravīrya is grown (1.95.4) |
 | Bhīṣma | `CH_BHISHMA`, look BHS_A, then BHS_B (regent) from A05.2 | In armour (*varmabhṛt*), alone, one chariot (1.96.4); a voice like a thundercloud (1.96.7); "like a smokeless fire" (1.96.28); unwounded (1.96.43) |
-| Citrāṅgada | `CH_CHITRANGADA_KURU`, look CKR_A | A hero above men in valour (1.95.2); scorns every king (1.95.6); "with a wondrous bow and arrows" (*vicitraśarakārmukam*, 1.95.10). The Look Bible's sword differs |
-| The gandharva Citrāṅgada | `CH_GANDHARVA_CHITRANGADA`, look GCH_A | A mighty gandharva king of the same name (1.95.7); superior in māyā (1.95.9); goes to heaven (1.95.10). The CE gives no look; the Look Bible's wings are not CE |
+| Citrāṅgada | `CH_CHITRANGADA_KURU`, look CKR_A | A hero above men in valour (1.95.2); scorns every king (1.95.6); "with a wondrous bow and arrows" (*vicitraśarakārmukam*, 1.95.10). CKR_A now carries the bow (Look Bible, 20 Dec) |
+| The gandharva Citrāṅgada | `CH_GANDHARVA_CHITRANGADA`, look GCH_A | A mighty gandharva king of the same name (1.95.7); superior in māyā (1.95.9); goes to heaven (1.95.10). The CE gives no look. The Look Bible already bars wings and glow (its NEVER column) |
 | Vicitravīrya | `CH_VICHITRAVIRYA`: NEW look VCV_Y (boy, at the crowning), then VCV_A | A boy not yet grown (1.95.12); later like the Aśvins in form, strong as a god (1.96.56); consumption (1.96.57) |
 | Ambā | `CH_AMBA`, look AMB_A; name card **अम्बा · काशी की राजकुमारी** | The eldest (1.96.47, 51); like an apsaras (1.96.3) |
-| Ambikā, Ambālikā | `CH_AMBIKA` AMK_A, `CH_AMBALIKA` AML_A (sheet `GRP_KASHI`) | Like apsarases (1.96.3); tall, *śyāme*, blue-black curling hair, red raised nails (1.96.54). The Look Bible's "pale" and "very fair" differ |
+| Ambikā, Ambālikā | `CH_AMBIKA` AMK_A, `CH_AMBALIKA` AML_A (sheet `GRP_KASHI`) | Like apsarases (1.96.3); tall, *śyāme*, blue-black curling hair, red raised nails (1.96.54). The Look Bible follows this since 20 Dec |
 | Śālva | `CH_SHALVA`, look SLV_A; name card **शाल्व · सौभ का राजा** [DESIGN] | Lord of Saubha (1.96.48); a mahāratha (1.96.25) |
 | The Kāśi king | `X_KING` [DESIGN] | Bhīṣma speaks to him and takes leave (1.96.13) |
 | The kings | `X_KINGS_ASSEMBLY` | Gathered from everywhere (1.96.5); they rise in fury (1.96.14–18) |
@@ -505,7 +505,6 @@ Every star passage of 1.95–1.96 is listed here.
 | The second weapon named "Aindra" | Ganguli CII | 1.96.38 calls it just "a weapon". The first is the Vāruṇa (1.96.37) |
 | The fight "on the banks of the Saraswati" | Ganguli CI | The Hiraṇvatī (1.95.8) |
 | Vicitravīrya coughing blood on white linen | Old draft | 1.96.57: *yakṣman* (consumption), nothing more |
-| The gandharva with wings | Look Bible GCH_A | The CE gives no look |
 
 ---
 

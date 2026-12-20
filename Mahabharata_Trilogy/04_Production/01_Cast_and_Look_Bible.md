@@ -44,8 +44,8 @@
 | CH_CHITRANGADA_KURU | चित्रांगद (कुरु-राजा) | T3 | arrogant young king, handsome, sharp chin, proud eyes | — | 1.95 | — |
 | CH_GANDHARVA_CHITRANGADA | चित्रांगद (गंधर्व) | T3 | otherworldly warrior with pale golden skin, long silver-black hair, cold eyes | wings, glow | 1.95 | — |
 | CH_AMBA | अंबा | T2 | princess with fierce eyes, strong jaw, wheat skin | — | 1.96; 5.170–193 | VOX_25 |
-| CH_AMBIKA | अंबिका | T3 | young princess, pale delicate face, frightened eyes | — | 1.100 | — |
-| CH_AMBALIKA | अंबालिका | T3 | younger princess, very fair soft face | — | 1.100 | — |
+| CH_AMBIKA | अंबिका | T3 | young princess, tall, dusky skin, blue-black curling hair, red nails, delicate face, frightened eyes | pale or very fair skin as her own colour | 1.96.54; 1.100 | — |
+| CH_AMBALIKA | अंबालिका | T3 | younger princess, tall, dusky skin, blue-black curling hair, red nails, soft face | pale or very fair skin as her own colour (she turns pale only from fear, 1.100.15–18) | 1.96.54; 1.100 | — |
 | CH_SHALVA | शाल्व | T3 | proud king with a thick moustache and a cruel mouth | — | 1.96; 5.172 | VOX_U05 |
 | CH_VICHITRAVIRYA | विचित्रवीर्य | T3 | slender young king, handsome but sickly, hollow cheeks | — | 1.96 | — |
 | CH_DASI | दासी (विदुर-माता) | T3 | young maidservant with a calm dignified face, dark skin | — | 1.100.23 | — |
@@ -276,7 +276,7 @@
 | SVT_C | CH_SATYAVATI | Vanagāminī | ~80 | P1 | full | P1C02 | white hair, plain white widow's cotton, walking staff |
 | DAS_A | CH_DASHARAJA | — | ~55 | P1 | single | P1C01 | coarse brown cotton, shell-and-bone necklace, fish-oil sheen on the forearms |
 | MIN_A | CH_MINISTER_OLD | — | ~70 | P1 | single | P1C01 | white court cotton, staff of office |
-| CKR_A | CH_CHITRANGADA_KURU | — | 19 | P1 | single | P1C02 | gold diadem, red silk, sword |
+| CKR_A | CH_CHITRANGADA_KURU | — | 19 | P1 | single | P1C02 | gold diadem, red silk, a richly worked bow and bright arrows (1.95.10) |
 | GCH_A | CH_GANDHARVA_CHITRANGADA | — | ageless | P1 | single | P1C02 | pale misty garments, curved sword |
 | AMB_A | CH_AMBA | Kāśī princess | 17 | P1,P2 | full | P1C02, P2C08 | red-and-gold bridal silk, gold ornaments, jasmine in the braid |
 | AMB_B | CH_AMBA | Tapasvinī | ~22 | P2 | full | P2C08 | emaciated, matted hair, bark cloth, ash, burning eyes |

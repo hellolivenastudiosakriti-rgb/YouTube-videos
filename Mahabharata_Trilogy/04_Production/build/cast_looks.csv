@@ -109,12 +109,12 @@ SVT_B,CH_SATYAVATI,सत्यवती (काली),Rājamātā,~44,P1,full,
 SVT_C,CH_SATYAVATI,सत्यवती (काली),Vanagāminī,~80,P1,full,P1C02,VOX_21,"dark-skinned woman of striking beauty, strong cheekbones, long almond eyes, a knowing mouth; white hair, plain white widow's cotton, walking staff",fair skin
 DAS_A,CH_DASHARAJA,दाशराज,—,~55,P1,single,P1C01,VOX_U03,"hard intelligent fisher-chief, sun-blackened skin, deep-set calculating eyes, grizzled short beard; coarse brown cotton, shell-and-bone necklace, fish-oil sheen on the forearms",—
 MIN_A,CH_MINISTER_OLD,वृद्ध अमात्य,—,~70,P1,single,P1C01,—,"old courtier with a white beard and downcast eyes; white court cotton, staff of office",—
-CKR_A,CH_CHITRANGADA_KURU,चित्रांगद (कुरु-राजा),—,19,P1,single,P1C02,—,"arrogant young king, handsome, sharp chin, proud eyes; gold diadem, red silk, sword",—
+CKR_A,CH_CHITRANGADA_KURU,चित्रांगद (कुरु-राजा),—,19,P1,single,P1C02,—,"arrogant young king, handsome, sharp chin, proud eyes; gold diadem, red silk, a richly worked bow and bright arrows (1.95.10)",—
 GCH_A,CH_GANDHARVA_CHITRANGADA,चित्रांगद (गंधर्व),—,ageless,P1,single,P1C02,—,"otherworldly warrior with pale golden skin, long silver-black hair, cold eyes; pale misty garments, curved sword","wings, glow"
 AMB_A,CH_AMBA,अंबा,Kāśī princess,17,P1 P2,full,"P1C02, P2C08",VOX_25,"princess with fierce eyes, strong jaw, wheat skin; red-and-gold bridal silk, gold ornaments, jasmine in the braid",—
 AMB_B,CH_AMBA,अंबा,Tapasvinī,~22,P2,full,P2C08,VOX_25,"princess with fierce eyes, strong jaw, wheat skin; emaciated, matted hair, bark cloth, ash, burning eyes",—
-AMK_A,CH_AMBIKA,अंबिका,—,~20,P1,group:GRP_KASHI,P1C02,—,"young princess, pale delicate face, frightened eyes; bridal silk at Kāśī; white widow's silk at the niyoga",—
-AML_A,CH_AMBALIKA,अंबालिका,—,~18,P1,group:GRP_KASHI,P1C02,—,"younger princess, very fair soft face; bridal silk at Kāśī; white widow's silk at the niyoga",—
+AMK_A,CH_AMBIKA,अंबिका,—,~20,P1,group:GRP_KASHI,P1C02,—,"young princess, tall, dusky skin, blue-black curling hair, red nails, delicate face, frightened eyes; bridal silk at Kāśī; white widow's silk at the niyoga",pale or very fair skin as her own colour
+AML_A,CH_AMBALIKA,अंबालिका,—,~18,P1,group:GRP_KASHI,P1C02,—,"younger princess, tall, dusky skin, blue-black curling hair, red nails, soft face; bridal silk at Kāśī; white widow's silk at the niyoga","pale or very fair skin as her own colour (she turns pale only from fear, 1.100.15–18)"
 SLV_A,CH_SHALVA,शाल्व,—,~30,P1 P2,single,"P1C02, P2C01, P2C08",VOX_U05,"proud king with a thick moustache and a cruel mouth; bronze armour, red cloak",—
 VCV_A,CH_VICHITRAVIRYA,विचित्रवीर्य,—,~23,P1,single,P1C02,—,"slender young king, handsome but sickly, hollow cheeks; fine white silk, gold diadem, white linen cloth at the mouth",—
 DSI_A,CH_DASI,दासी (विदुर-माता),—,~20,P1,single,P1C02,—,"young maidservant with a calm dignified face, dark skin; Ambikā's jewels over a plain cotton garment",—
