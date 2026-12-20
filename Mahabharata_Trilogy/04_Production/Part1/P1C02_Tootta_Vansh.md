@@ -121,7 +121,7 @@
 ---
 
 ## P1C02S06 · INT. NIYOGA CHAMBER — THREE NIGHTS · ⏱ 2:00
-- **LOC:** LOC_NIYOGA_CHAMBER (one oil lamp)
+- **LOC:** LOC_NIYOGA_CHAMBER (oil lamps burning, 1.100.4)
 - **CAST:** VYA_A, AMK_A, AML_A, DSI_A, SVT_B
 - **CE:** 1.99.21; 1.100.1–27 (blindness foretold to Satyavatī 1.100.8–10) (Vyāsa's look 1.100.5; Ambālikā pale 1.100.15–17; the maid 1.100.23)
 - **HOOK:** Teen raatein, teen aurtein, teen bachche — aur teeno ki taqdeer ek pal mein likhi gayi.
@@ -137,7 +137,7 @@
 | 05 | 8 | F2V | VYA_A | CU | — | L03 | — |
 | 06 | 8 | ING | DSI_A | MS, the third night | Ambikā sends her maidservant dressed in her own jewels; the maid rises to greet the sage with respect | — | — |
 | 07 | 8 | F2V | VYA_A, DSI_A | two-shot | Vyāsa, pleased | L04 | — |
-| 08 | 8×2 | ING | X_NEWBORN | three cradles, montage | a blind child; a pale child; a calm child with old eyes — Dhṛtarāṣṭra, Pāṇḍu, Vidura | L05 | SFX_LAMP_GUTTER |
+| 08 | 8×2 | ING | X_NEWBORN | three cradles, montage | a blind child; a pale child; a third newborn — Dhṛtarāṣṭra, Pāṇḍu, Vidura | L05 | SFX_LAMP_GUTTER |
 
 **DIALOGUE**
 - L01 · VAI_A (V.O.) · VOX_00 · दीप जल रहे थे। श्याम वर्ण, कपिल जटाएँ, जलती आँखें, भूरी दाढ़ी — उन्हें देखकर देवी ने आँखें मूँद लीं। {CE 1.100.4–5}

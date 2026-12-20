@@ -52,7 +52,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P1C01_I | The vow | FLOW | THM_BHISHMA: one solitary cello note growing; at the vow a choir rises as flowers fall; ends in awe | 3:00 |
 | MUS_P1C01_J | The boon | FLOW | THM_BHISHMA resolving into the loneliest chord of the film | 1:30 |
 | MUS_P1C02_A | The breaking line (montage) | FLOW | THM_KALA with strings, a heartbeat-like drum, montage pace | 3:00 |
-| MUS_P1C02_B | Niyoga | FLOW | dark single-lamp texture, low reeds, unease | 1:30 |
+| MUS_P1C02_B | Niyoga | FLOW | dark lamp-lit texture, low reeds, unease | 1:30 |
 | MUS_P1C02_C | The blindfold | FLOW | one low drone that stops dead when the knot tightens | 1:00 |
 | MUS_P1C02_D | Sūrya's mantra | FLOW | rising heat drone, shimmering strings, blinding crescendo | 2:00 |
 | MUS_P1C02_E | The basket on the river | FLOW | THM_KARNA first statement (bansuri alone) answered by THM_KUNTI hum | 2:00 |

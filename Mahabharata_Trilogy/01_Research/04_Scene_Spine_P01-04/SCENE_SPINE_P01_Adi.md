@@ -395,10 +395,10 @@ Karṇa's birth and his gift of the armour are told twice in the CE. The Ādi gi
 
 **AD-09-06 · Satyavatī and Parāśara; Vyāsa is born** · `MAIN` · CE 1.57.55–75
 - Satyavatī ferries her father's boat. Parāśara, on pilgrimage, desires her.
-- Lines (CE): she: "the ṛṣis on both banks will see" — he makes fog; she: "I am a maiden under my father's rule" — he: "you will stay a maiden; ask a boon"; she chooses a fragrant body (Gandhavatī, Yojanagandhā) (1.57.56–68).
+- Lines (CE): she: "the ṛṣis on both banks will see" — he makes fog; she: "Know me, lord, a maiden, always under my father's rule; if my maidenhood is spoiled, how can I go home?" — he: "you will stay a maiden; ask a boon"; she chooses a fragrant body (Gandhavatī, Yojanagandhā) (1.57.56–68).
 - She gives birth the same day on the Yamunā island. Lines (CE): the son: "Remember me when there is need and I will come" (1.57.70). Dvaipāyana (1.57.71); Vyāsa; teaches Sumantu, Jaimini, Paila, Śuka, Vaiśaṃpāyana (1.57.74–75).
 - ⚠ Not CE: her past life as Acchodā; Parāśara's long debate; a formal wedding; **newborn Vyāsa scolding his mother**; the dāśa asking about her fragrance (App. 35–39).
-- Film: 1.57.70 sets up the niyoga.
+- Film: 1.57.70 sets up the niyoga. A06 shows 1.57.56–71 in the inlay style, under Satyavatī's own telling of 1.99.
 
 **AD-09-07 · The roll-call of births** · `MENTION` · CE 1.57.76–106
 - Bhīṣma from the Vasus in Gaṅgā. Aṇīmāṇḍavya, impaled, learns from Dharma it was for piercing a little bird with a reed as a child; he curses Dharma to be born a śūdra: Vidura (1.57.77–81).
@@ -652,27 +652,37 @@ Karṇa's birth and his gift of the armour are told twice in the CE. The Ādi gi
 - ⚠ Not CE: "bound in love, as if of one mind" (*1020); "Gāṅgeya sank in worry and grief" (*1021).
 
 **AD-12-16 · Satyavatī asks; Bhīṣma refuses** · `MAIN` · CE 1.97
-- Lines (CE): Satyavatī: "Beget sons on your brother's widows; be anointed king; marry" (1.97.8–11).
-- Lines (CE): Bhīṣma: "Earth may give up its smell, water its taste, light its form, wind its touch, the sun its radiance, fire its heat, space its sound, the moon its coolness, Indra his valour, Dharma his dharma — I will not give up truth" (1.97.14–18).
-- Satyavatī: "think of the dharma of distress" (1.97.21). Bhīṣma: "Queen, do not destroy us all; a kṣatriya's fall from truth is never praised" (1.97.24).
+- Lines (CE): Satyavatī: "Śaṃtanu's piṇḍa, his fame and his line rest on you" (1.97.3); "trusting you wholly, I will set you a task" (1.97.7); "my son, your brother, went to heaven a boy, sonless. These two queens of your brother… beget offspring on them for our line, at my command. Be anointed king, rule the Bhāratas, take a wife by dharma; do not drown your forefathers" (1.97.8–11).
+- Lines (CE): Bhīṣma: "Mother, beyond doubt you have spoken the highest dharma; but you know my vow about offspring, and what happened for your bride-price. I would give up the three worlds, or kingship among the gods… but never truth (1.97.13–15). Earth may give up its smell, water its taste, light its form, wind its touch, the sun its radiance, fire its heat, space its sound, the moon its coolness, Indra his valour, Dharma his dharma — I will not resolve to give up truth" (1.97.16–18).
+- Lines (CE): Satyavatī: "I know your stand in truth is supreme; by your own energy you could create three other worlds. I know too the truth you spoke for my sake. But look to the dharma of distress; carry your forefathers' yoke; act so that the thread of the line and dharma do not fail, and our friends rejoice" (1.97.20–22). Bhīṣma: "Queen, look to dharma; do not destroy us all. A kṣatriya's fall from truth is never praised. I will tell you the eternal kṣatriya dharma by which Śaṃtanu's line may last" (1.97.24–25).
 
 **AD-12-17 · Bhīṣma's precedents: Rāma; Dīrghatamas** · `EXT` · CE 1.98
 - Rāma Jāmadagnya cuts Haihaya Arjuna's thousand arms, clears the earth 21 times; kṣatriya widows have sons by brāhmaṇas (1.98.1–5).
 - Dīrghatamas: Bṛhaspati forces himself on unwilling Mamatā (1.98.12); the embryo: "no room for two" (1.98.13); cursed into long darkness (1.98.15–16); his sons float the old blind man down the Gaṅgā in a box (1.98.18–20); King Bali; Sudeṣṇā sends her nurse (11 sons), then comes herself: Aṅga (1.98.21–32).
 - ⚠ Not CE: "born blind", the wife Pradveṣī (*1037); cattle practice (*1038); "a woman shall have one husband all her life" (App. 56); Aṅga, Vaṅga, Kaliṅga, Puṇḍra, Suhma (*1042).
+- Lines (CE), for the film's single line: Bhīṣma: "Rāma Bhārgava made the earth empty of kṣatriyas thrice seven times; then kṣatriya women had children by self-controlled brāhmaṇas… so other great-archer kṣatriyas were born of brāhmaṇas. Hearing this, mother, do as you wish" (1.98.3–4, 32–33).
 
 **AD-12-18 · Satyavatī's secret; Vyāsa is called** · `MAIN` · CE 1.99
 - Satyavatī, "half-laughing, shyly, voice catching" (1.99.3), tells of Parāśara: the ferry, the darkness, the boat, the fragrance, "you will remain a virgin" (1.99.6–12). "Think of me when there is need" (1.99.13–16).
 - Vyāsa appears instantly, reciting the Vedas (1.99.22); she embraces him, bathes him with her breast-milk and weeps (1.99.23).
-- Lines (CE): Vyāsa: let the widows keep a year's vow (1.99.38–39). Satyavatī: now — "in a kingless land there is no rain and no gods" (1.99.40–41). Vyāsa: "Then let her bear my ugliness, my smell, my look, my body" (1.99.42–43). She persuades Ambikā "somehow" (1.99.49).
+- Lines (CE): Bhīṣma: "Hear another sure means for the Bharata line: let some virtuous brāhmaṇa be invited with wealth, to beget offspring in Vicitravīrya's fields" (1.99.1–2).
+- Lines (CE): Satyavatī: "What you say is true. Trusting you, I will tell you; this distress cannot be left untold. You are dharma in our line, you are truth, our last refuge" (1.99.4–5); her telling (1.99.6–12, above); "That son of Parāśara is Dvaipāyana… who divided the Vedas and is called Vyāsa, and Kṛṣṇa for his dark colour. He told me there: remember me when there is need. I will think of him, Bhīṣma, if you wish" (1.99.13–17).
+- Lines (CE): Bhīṣma, hands joined: "He who weighs dharma, artha and kāma with his mind, and then decides, is wise. What you have said is in keeping with dharma and good for our line; it pleases me greatly" (1.99.18–20).
+- Lines (CE): Vyāsa: "I have come to do what you wish; command me" (1.99.25). Satyavatī: "As Bhīṣma is Vicitravīrya's brother by the father, so are you by the mother (1.99.30)… your younger brother's two wives, like daughters of the gods, want sons by dharma; beget offspring on them, my son; you are able" (1.99.34–35).
+- Lines (CE): Vyāsa: "I will give my brother sons like Mitra and Varuṇa; but let the two queens keep the vow I set, for a year; no woman without the vow may come to me" (1.99.38–39). Satyavatī: "Let the queen conceive at once; in kingless kingdoms there is no rain and no gods… Bhīṣma will raise the child" (1.99.40–41). Vyāsa: "If I must give a son at once, out of season, let her bear my ugliness; that is her highest vow. If she bears my smell, my look, my dress and my body, let Kausalyā conceive today" (1.99.42–43).
+- Lines (CE): Satyavatī, to Ambikā (called Kausalyā): "Raise up again the lost Bhārata line; bear a son as bright as the king of the gods; he will carry the heavy yoke of our kingdom" (1.99.47–48). She persuades her "somehow" (1.99.49).
+- Note: 1.57 and 1.99 tell the ferry with a different weight. In 1.57 she objects, he answers, she asks for the fragrance and goes to him "pleased". In 1.99 she tells Bhīṣma she could not refuse, for fear of a curse and of her father, and that he overpowered her by his power. Both are CE; the film shows the 1.57 events under her 1.99 words.
 - ⚠ Not CE here: her fish-birth (*1046); fog/island details (*1049/*1051); a mock wedding (*1050).
 
 **AD-12-19 · The niyoga night: three births** · `MAIN` · CE 1.100
 - Ambikā waits, thinking of Bhīṣma and the Kuru elders (1.100.3). Lamps; Vyāsa's tawny matted hair, blazing eyes; she shuts her eyes (1.100.4–6).
-- Lines (CE): Vyāsa: "Strength of ten thousand elephants, a hundred sons — but blind, through his mother's fault" (1.100.9–10). Satyavatī: "A blind man is not fit to be king of the Kurus" (1.100.11–12).
-- Ambālikā turns pale: Pāṇḍu (1.100.15–18).
-- Ambikā sends her slave-girl in her own ornaments (1.100.22–23); she honours him. Lines (CE): "You will no longer be a slave; your son will be the wisest of men" (1.100.24–26). Vidura = Dharma, by Māṇḍavya's curse (1.100.27–28).
-- ⚠ Not CE: Vyāsa telling his mother of the deceit (*1087).
+- Lines (CE): Satyavatī, to Ambikā: "You have a brother-in-law; he will come to you tonight. Wait for him, awake; he will come at midnight" (1.100.2). To Vyāsa: "Will she have a virtuous prince, my son?" (1.100.7).
+- Lines (CE): Vyāsa: "He will have the strength of ten thousand elephants; learned, the best of royal sages, of great fortune, great valour, great mind. He will have a hundred mighty sons. But through his mother's fault he will be blind" (1.100.9–10). Satyavatī: "A blind man is not fit to be king of the Kurus. Give the Kuru line a second king, to guard his kin and increase his fathers' line" (1.100.11–12).
+- Ambālikā turns pale: Pāṇḍu (1.100.15–18). Lines (CE): Vyāsa: "Because you turned pale on seeing my ugliness, this son of yours will be pale (Pāṇḍu), and that will be his name" (1.100.17–18).
+- Ambikā sends her slave-girl in her own ornaments (1.100.22–23); she honours him. Lines (CE): Vyāsa, rising: "You will no longer be a slave. This blessed child has come into your womb; he will be dharma-souled in the world, the best of all the wise" (1.100.26). Vidura = Dharma, by Māṇḍavya's curse (1.100.27–28).
+- Vyāsa meets his mother again, tells her of the conception, and vanishes (1.100.29). The CE does not say he told her of the deceit.
+- The film (A06) tells 1.100.21 and 1.100.27–28 in narration.
+- ⚠ Not CE: Vyāsa telling his mother of the deceit and the śūdra woman's son (*1087); the name "Dhṛtarāṣṭra" explained at his birth (*1079). The CE names the blind son first at 1.100.27.
 
 ---
 
@@ -683,6 +693,8 @@ Karṇa's birth and his gift of the armour are told twice in the CE. The Ādi gi
 - The king begs pardon. The stake cannot be drawn out, so it is cut off at the base and he lives with it inside him: "Aṇī-Māṇḍavya" (1.101.20–21).
 - Dharma's answer: as a child he stuck a reed into the tails of insects (1.101.24). His curse: Dharma will be born of a śūdra womb (1.101.25). His new rule: no sin for acts done before age 14 (1.101.26). Vidura is that Dharma (1.101.27).
 - ⚠ Not CE: "12 years" as the age limit (*1101). CE says 14.
+- The film (A06) tells 1.101.2–3 and 1.101.27 in narration; the rest is a silent inlay with the two lines below.
+- Lines (CE): Dharma: "You pushed a reed stalk into the tails of little insects; this is the fruit of that act" (1.101.24). Māṇḍavya: "For a small fault you gave me a great punishment; so, Dharma, you will be born a man of a śūdra womb (1.101.25). Today I set a limit in the world: up to the fourteenth year there will be no sin; past it, the act is a fault" (1.101.26).
 
 **AD-13-02 · The golden regency; Pāṇḍu made king** · `MAIN` (montage) · CE 1.102
 - Kurujāṅgala prospers under Bhīṣma's regency; "kṛta-yuga" in the provinces; no widows, no misers (1.102.1–14).

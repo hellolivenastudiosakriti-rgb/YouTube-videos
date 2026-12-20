@@ -4,7 +4,7 @@
 
 | Folder | Film | State |
 |---|---|---|
-| `1A/` | 1A · प्रतिज्ञा (Ādi + Sabhā) | 0:00–0:24 written (19 Dec): `A01_Sarpasatra.md` (cold open), `A02_Ganga_aur_Vasu.md` (Gaṅgā and the eight sons), `A03_Baan_ka_Baandh.md` (the arrow dam), `A04_Pratigya_Bhishma.md` (the vow, v2), `A05_Kashi_aur_Amba.md` (Citrāṅgada, Kāśi, Ambā, Vicitravīrya). Hindi register B is locked for every sequence; the vow 1.94.88ab is the only Sanskrit line in 1A |
+| `1A/` | 1A · प्रतिज्ञा (Ādi + Sabhā) | 0:00–0:30 written (19–20 Dec): `A01_Sarpasatra.md` (cold open), `A02_Ganga_aur_Vasu.md` (Gaṅgā and the eight sons), `A03_Baan_ka_Baandh.md` (the arrow dam), `A04_Pratigya_Bhishma.md` (the vow, v2), `A05_Kashi_aur_Amba.md` (Citrāṅgada, Kāśi, Ambā, Vicitravīrya), `A06_Niyoga_ki_Raat.md` (the refusal, Satyavatī's secret, the niyoga night, Māṇḍavya). Hindi register B is locked for every sequence; the vow 1.94.88ab is the only Sanskrit line in 1A |
 | `1B/` | 1B · अज्ञातवास (Vana + Virāṭa) | Not started |
 
 **How these are written:**
@@ -22,4 +22,4 @@
 
 The six `Part*_*.md` files are from the old three-part plan. They were written **before** the CE read and the spines. They contain non-CE material; for example, Śaṃtanu speaks the boon in the words of star passage *0991.
 
-Do not reuse anything from them without checking it against the spines. The last section of each new file (A01–A05) lists the fixes made to the old draft.
+Do not reuse anything from them without checking it against the spines. The last section of each new file (A01–A06) lists the fixes made to the old draft.

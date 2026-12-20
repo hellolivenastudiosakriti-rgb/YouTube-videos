@@ -35,7 +35,9 @@
 
 10. **A05 likha gaya (19 Dec):** Citrāṅgada, Kāśi ka svayaṃvara, Śālva, Ambā aur Vicitravīrya (`03_Screenplays/1A/A05_Kashi_aur_Amba.md`). Ab 1A 0:00 se 0:24 tak likhi hai. Captain ke kehne par (20 Dec) Look Bible CE ke hisaab se badli: Citrāṅgada (CKR_A) ke haath mein dhanush-baan, aur Ambikā-Ambālikā saanwali (*śyāme*, 1.96.54). Captain ka niyam: abhi CE ke hisaab se chalo; jab characters banenge, tab dekha jaayega.
 
-**Agla kadam:** A06 (niyoga ki raat, 1.97–1.100, aur Māṇḍavya ka mirror), phir A07… film ke order mein.
+11. **A06 likha gaya (20 Dec):** niyoga ki raat (`03_Screenplays/1A/A06_Niyoga_ki_Raat.md`). Bhīṣma ka "पृथ्वी अपनी गंध छोड़ दे…" (1.97.16–18); Satyavatī ka raaz, Parāśara ki kahani inlay mein (1.57 aur 1.99, dono CE); Vyāsa; teen janm; aur Māṇḍavya ka ~30 sec mirror. Ab 1A 0:00 se 0:30 tak likhi hai. 1.97–1.99 lagbhag poori baat-cheet hai, isliye lines "…" se chhoti ki hain; extended cut mein sab poora rahega. Captain ke niyam ("abhi CE ke hisaab se") par do chhote sudhaar: `VYA_A` mein "smoke-darkened" ki jagah saanwali tvacha (*kṛṣṇa*), aur `LOC_NIYOGA_CHAMBER` mein ek diye ki jagah kai diye (1.100.4).
+
+**Agla kadam:** A07 (Gāndhārī, Kuntī aur nadi par bachcha, 1.102–1.104), phir A08… film ke order mein.
 
 **आपकी तरफ़ से अभी बाकी:**
 - CE की उलझनें (दोनों Story Design फ़ाइलों का सेक्शन 7)।
@@ -164,7 +166,7 @@ The full trailer scene list for both films is in the private file `past_decision
 2. ⏭ Gemini reconciliation — **skipped** (19 Dec). Gemini only reviews drafts.
 3. ✅ Design registers (19 Dec).
 4. ✅ Story Design Document 1A/1B with a beat/drop map (19 Dec).
-5. ▶ **Screenplay:** Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. **A01–A05 are written** (19 Dec): 1A from 0:00 to 0:24. The Captain locked the register (see 3.7). Next: A06, A07… in film order.
+5. ▶ **Screenplay:** Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. **A01–A06 are written** (19–20 Dec): 1A from 0:00 to 0:30. The Captain locked the register (see 3.7). Next: A07, A08… in film order.
 6. Fact-check index, then the QR verification video.
 7. Trailer script v1, second by second.
 
@@ -210,14 +212,14 @@ The full trailer scene list for both films is in the private file `past_decision
 | Scene spines, 716 cards, every verse covered | `01_Research/04_Scene_Spine_P01-04/` + `check_coverage.py` | Done |
 | Design registers: characters and ages, props/chariots/banners, sets, creatures, reusable kits, generated reuse lists | `05_Design_Registers_P01-04/` + `tools/build_registers.py` | Done |
 | Story Design Document 1A/1B: sequences, beat/drop maps, characters, mirrors, series tables, CE knots, not-shown lists | `06_Story_Design_P01-04/` + `tools/check_story.py` | Done |
-| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **Started:** A01–A05 (0:00–0:24) |
+| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **Started:** A01–A06 (0:00–0:30) |
 
 ### 5. Next step: the screenplay
 
-The Story Design Documents are done, and the Captain confirmed the lengths and the long Nala and Rāma mirrors (19 Dec 2026). A04 was written first as the tone sample; then A01, A02, A03 and A05. 1A is written from 0:00 to 0:24.
+The Story Design Documents are done, and the Captain confirmed the lengths and the long Nala and Rāma mirrors (19 Dec 2026). A04 was written first as the tone sample; then A01, A02, A03, A05 and A06. 1A is written from 0:00 to 0:30.
 
 1. **The tone is locked** (3.7): register B, and the one Sanskrit line is the vow.
-2. **Write the rest of 1A in film order:** A06, A07… One file per sequence, in the same shape as A01–A05:
+2. **Write the rest of 1A in film order:** A07, A08… One file per sequence, in the same shape as A01–A06:
    - the screenplay;
    - a table showing where each verse of its range is used;
    - the fact-check index of its spoken lines;
@@ -308,6 +310,12 @@ done
    - The Ādi does not say where Ambā goes or how (1.96.51). Her later story (App. 55 here) is CE only in the Udyoga, and the Udyoga differs on her father (5.171.6 vs 1.96.48).
    - **Check the Look Bible against the CE before using a look.** It is "locked": flag a mismatch to the Captain, then change it when they agree, and rerun `python3 tools/mbx.py all` in `04_Production/`. A05 found two, changed on 20 Dec: CKR_A's sword (now the bow of 1.95.10) and AMK_A/AML_A's skin (now *śyāme*, 1.96.54).
    - **Read the Look Bible's columns carefully.** The fifth column of the character table is NEVER. A first A05 note misread GCH_A's "wings, glow" as part of the look; it is a ban.
+13. **More from A06 (20 Dec):**
+   - **Time the spoken lines before you finish.** A sequence whose CE is mostly speech (1.97–1.99) can run far past its minutes. Count the Hindi words of the spoken lines (about 2.3 words a second, with pauses); A06's first draft had about 1,170 words for six minutes. Cut with "…", and name every verse left out in section 4.
+   - **The same event can be told twice in the CE, with a different weight.** Satyavatī and Parāśara: 1.57 (she objects twice, then goes "pleased") and 1.99 (her own words to Bhīṣma: fear of a curse and of her father; "I could not refuse"). Keep both; add nothing.
+   - **1.100.29: Vyāsa tells his mother of the conception, not of the deceit.** The deceit and the śūdra woman's son is star *1087 (Ganguli CVI makes it explicit).
+   - **Māṇḍavya's age limit is fourteen (1.101.26).** "Twelve" is star *1101; Ganguli CVIII prints both.
+   - **The production chapter files feed the image prompts.** After a CE fix in a bible, grep `04_Production/Part1/` for the old wording too, then rerun `python3 tools/mbx.py all`.
 
 ### 9. Private files (not in this public repo)
 

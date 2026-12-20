@@ -242,18 +242,21 @@ How to read a note:
 - **Screenplay:** `../03_Screenplays/1A/A05_Kashi_aur_Amba.md` (v1, 19 Dec).
 
 **A06 · The niyoga night (0:24–0:30)**
-- **Bhīṣma refuses Satyavatī** (AD-12-16): "Earth may give up its smell… I will not give up truth" (1.97.14–18). AD-12-17 is a single line about the precedents.
+- **Bhīṣma refuses Satyavatī** (AD-12-16): "Earth may give up its smell… I will not give up truth" (1.97.15–18). AD-12-17 is a single line about the precedents.
 - **Satyavatī's secret** (AD-12-18), with AD-09-06 as her memory:
   - the ferry and the fog (1.57.56–68);
   - "Remember me when there is need and I will come" (1.57.70).
+  - Both tellings are CE: in 1.57 she objects twice and goes "pleased"; in 1.99 she tells Bhīṣma she could not refuse, for fear of a curse and of her father. The inlay shows 1.57 under her 1.99 voice.
   - Vyāsa appears, reciting; she bathes him with her milk and weeps (1.99.22–23).
 - **The niyoga** (AD-12-19):
   - lamps; tawny matted hair, blazing eyes; Ambikā shuts her eyes (1.100.4–6). HOOK@27.
   - "Strength of ten thousand elephants… but blind" (1.100.9–10).
   - Ambālikā turns pale (1.100.15–18).
   - the slave-girl: "your son will be the wisest of men" (1.100.24–26).
-- **AD-13-01:** a 20-second mirror: Māṇḍavya on the stake, and Dharma born as Vidura.
+- **AD-13-01:** a 30-second mirror: Māṇḍavya on the stake, and Dharma born as Vidura.
 - **Not CE:** Vyāsa telling his mother of the deceit (*1087).
+- **Length:** 1.97–1.99 are almost all speech. The screenplay cuts the lines to about 690 words; the extended cut keeps every verse.
+- **Screenplay:** `../03_Screenplays/1A/A06_Niyoga_ki_Raat.md` (v1, 20 Dec).
 
 **A07 · The brides; the child on the river (0:30–0:36)**
 - **The regency montage** (AD-13-02). It ends on the blind elder passing the crown to the younger. No dialogue: the CE gives none.
@@ -611,7 +614,7 @@ In the film, a told tale appears only at the moment the CE tells it, for 15–40
 
 | Mirror in the film | Where | Length |
 |---|---|---|
-| Māṇḍavya on the stake (Vidura's origin) | A06 | 20 s |
+| Māṇḍavya on the stake (Vidura's origin) | A06 | 30 s |
 | Kṛpa and Kṛpī, born in the reeds | A11 | 15 s |
 | The five Indras | A22 | 20 s |
 | Sunda and Upasunda (Nārada's warning) | A23 | 40 s |
