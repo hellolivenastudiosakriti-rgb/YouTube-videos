@@ -1,6 +1,6 @@
 # महाभारत त्रयी — LOCATION & STYLE BIBLE (LOCKED v1.0)
 **Rule:** har location ka **ek master plate** (establishing image) banega aur har shot mein wahi plate + wahi DNA text jayega. Roshni (subah/raat/toofan) sirf prompt mein badlegi — naya plate tabhi jab set khud badle (jaise Indraprastha ka nirmaan, Khāṇḍava jal jaana).
-**Design base (World Bible §4):** Painted Grey Ware Iron Age (c. 1100–800 BCE) — mud-brick, sal timber, lime plaster, hand-loom cotton, wild silk, deerskin, clay oil-lamps, spoked-wheel chariots, real seashell conches. Koi marble palace, koi neon, koi glass-and-gold fantasy nahi.
+**Design base (badla 20 Dec, Captain: "visually bahut rich… raja maharaja, Bāhubali style"; locations ka chunaav Claude par chhoda):** wahi bhavyata jo CE khud batata hai. Hāstinapura "samudra ki tarah bhara, saikdon mahal, baadalon jaise toraṇ aur kangoore, Indra ki puri jaisa" (1.102.8); raja maṇi, moti, moonga, sona, chaandi laate hain (1.105.17). Vishaal paimaane par asli, haath ke bane material: tarashe hue patthar, nakkaashidaar sāl-lakdi, choona-plaster aur chitrit deewarein, haath se gadha sona aur ratna, haathkargha sooti aur resham, mṛgcharma; teeliyon waale pahiyon ke rath; asli shankh. Ab bhi nahi: neon, kaanch, plastic sona, Mughal ya baad ki vaastukala. (Purana base: Painted Grey Ware Iron Age, World Bible §4.)
 
 ## 1. GLOBAL STYLE BLOCKS (compiler har prompt mein STY_MASTER + STY_NEGATIVE jodta hai)
 | STYLE | TEXT (locked) |
@@ -18,21 +18,21 @@
 | LOC | Location | PARTS | DNA (locked) | Light / state variants |
 |---|---|---|---|---|
 | LOC_SARPASATTRA | सर्पसत्र मंडप, तक्षशिला | P1,P2,P3 | vast open sacrificial pavilion of sal timber posts and woven-mat roof on a mud-brick platform, a deep brick-lined fire altar with flames twenty feet high, ghee pots, kuśa grass, rows of priests, smoke rising into the sky, the stone city of Takṣaśilā on hills behind | dusk; night (fire banked); grey dawn (fire dying); ridge above the empty pavilion |
-| LOC_KURU_PLAIN | कुरुक्षेत्र (हिरण्वती तट सहित) | P1,P2,P3 | an endless flat plain of red-brown earth beside the small Hiraṇvatī river, scattered thorn trees, two vast armies of chariots, elephants and infantry facing each other across an empty strip, forests of banner poles, dust | pre-dawn mist; sunrise; harsh noon; sunset; night with torches; aftermath (strewn with dead); Hiraṇvatī bank in fog (Citrāṅgada's 3-year duel, 1.95.8) |
+| LOC_KURU_PLAIN | कुरुक्षेत्र (हिरण्वती तट सहित) | P1,P2,P3 | an endless flat plain of red-brown earth beside the small Hiraṇvatī river, scattered thorn trees, two vast armies of chariots, elephants and infantry facing each other across an empty strip, forests of banner poles, dust | pre-dawn mist; sunrise; harsh noon; sunset; night with torches; aftermath (strewn with dead); Hiraṇvatī bank in fog (Citrāṅgada's 3-year duel, 1.95.8); golden age: green with tall crops, no armies (1.102.1–2) |
 | LOC_KURU_ARROWBED | शरशय्या स्थल | P3 | a cleared patch of the battlefield where Bhīṣma lies on arrows, a ring of guards and low cloth tents around him, banners lowered, an arrow-spring of water in the earth | sunset day 10; night; changing seasons over 58 nights (dry → misty winter → Māgha bright fortnight) |
 | LOC_GANGA_HASTINAPURA | गंगा तट, हस्तिनापुर | P1,P2 | a broad grey-green Gaṅgā with black river-stones, sand bars, reed beds and bathing steps of packed earth and stone, sal forest on the far bank | blue fog pre-dawn; noon glare (Karṇa's prayer); dusk; night of the dead (moon on water) |
 | LOC_GANGA_ARROWDAM | गंगा — बाणों का बाँध | P1 | a stretch of the Gaṅgā shrunk to a trickle over wet sand with flapping fish; upstream a wall-lattice of thousands of arrows across the riverbed holding back a bulging mass of water | late-afternoon golden backlight; spray; dam-burst |
-| LOC_HASTINAPURA_CITY | हस्तिनापुर नगर | P1,P2,P3 | an Iron-Age capital: mud-brick ramparts with timber palisades and a moat, tall timber gates, streets of packed earth, houses of mud-brick and sal timber with thatch and tiled roofs, the palace compound on a rise | morning crowds; festival decoration (P2 Kṛṣṇa's arrival); pre-dawn departure; omens (eclipse, storm) |
-| LOC_HASTINAPURA_COURT | हस्तिनापुर राजसभा | P1,P2,P3 | the great royal assembly hall: rows of carved sal-timber pillars, lime-plastered walls with ochre paintings, raised throne platform with lion-footed seats, oil-lamp niches, high clerestory light | day; night councils; embassy day (packed with kings); coronation (P3) |
-| LOC_HASTINAPURA_CHAMBERS | राजप्रासाद के कक्ष | P1,P2,P3 | intimate palace chambers: low timber ceilings, woven mats, a single bed or seat, one clay oil lamp, carved window screens | one lamp at night; dawn grey; lamp gutters out |
+| LOC_HASTINAPURA_CITY | हस्तिनापुर नगर | P1,P2,P3 | a vast royal capital "full like the ocean": hundreds of palaces, towering gates, arches and turrets like massed clouds, "like Indra's city" (1.102.8); high ramparts of dressed stone and brick above a broad moat, carved timber gates sheathed in bronze, wide royal avenues, markets of merchants and craftsmen (1.102.4), the palace citadel on a rise | morning crowds; festival decoration (P2 Kṛṣṇa's arrival); pre-dawn departure; omens (eclipse, storm); golden age, endless festival (1.102.13) |
+| LOC_HASTINAPURA_COURT | हस्तिनापुर राजसभा | P1,P2,P3 | the colossal royal assembly hall: forests of carved stone and sal-timber pillars with gold-leafed capitals, painted walls, a high throne platform with lion-footed golden seats, hundreds of oil-lamp niches, shafts of high clerestory light | day; night councils; embassy day (packed with kings); coronation (P3) |
+| LOC_HASTINAPURA_CHAMBERS | राजप्रासाद के कक्ष | P1,P2,P3 | royal palace chambers: carved timber ceilings, silk hangings, a carved bed or seat, oil lamps in wall niches, carved window screens | one lamp at night; dawn grey; lamp gutters out |
 | LOC_DYUTA_SABHA | द्यूत-सभा (नया सभागृह) | P1 | a newly built gaming hall: tall timber pillars with fresh carving, a sunken central floor with a dice board, tiered seating packed with kings, Dhṛtarāṣṭra's raised seat, smoke from lamps hanging in the air | day (packed); dead of night (fewer lamps) |
 | LOC_WOMENS_QUARTERS | अंतःपुर, हस्तिनापुर | P1 | women's quarters: cotton hangings, low seats, a courtyard with a well, maids | day |
 | LOC_YAMUNA_FERRY | यमुना घाट | P1 | a quiet Yamunā ferry landing: reeds, a long wooden ferry boat, a punting pole, mud steps | dusk with mist |
 | LOC_DASA_SETTLEMENT | दाशों की बस्ती | P1 | a fishermen's settlement on the river: huts of reed and mud, drying nets on poles, smoke, fish-oil lamps, an open assembly ground under a great tree with a woven screen at its edge | night; twilight assembly; flower-fall |
 | LOC_KASHI | काशी स्वयंवर | P1 | a crowded royal swayamvara ground of a river city, painted pavilions, kings' chariots | day (montage) |
 | LOC_NIYOGA_CHAMBER | शयनकक्ष (नियोग) | P1 | a royal bedchamber, oil lamps burning (1.100.4), white bed-linen, dark corners | night |
-| LOC_GANDHARA | गांधार प्रासाद | P1 | a north-western palace of stone and timber with wool hangings, braziers, snow mountains through the window | cold daylight |
-| LOC_KUNTIBHOJA | कुंतिभोज का प्रासाद | P1 | a modest palace with an east-facing inner court (the CE names no place; the terrace is star *1339) | dawn; midnight |
+| LOC_GANDHARA | गांधार प्रासाद | P1 | a north-western mountain citadel of dressed stone and timber: wool and silk hangings, bronze braziers, snow peaks through tall windows | cold daylight |
+| LOC_KUNTIBHOJA | कुंतिभोज का प्रासाद | P1 | the Bhoja king's palace of carved sandstone and timber with painted walls; an east-facing inner court open to the sunrise (the CE names no place; the terrace is star *1339); a great assembly court for the svayaṃvara of thousands of kings (1.105.2) | dawn; midnight; svayaṃvara day |
 | LOC_ASHVA_RIVER | अश्व नदी | P1 | a small forest river at midnight (niśīthe, 3.292.23), reeds, dark water | midnight |
 | LOC_CAMPA_GHAT | चंपा का घाट | P1 | a quiet bend of the Gaṅgā near Campā, where the waves bring the basket in (upahvara, 3.293.3), reeds and sand | day |
 | LOC_SHATASHRINGA | शतशृंग पर्वत | P1 | a Himalayan foothill hermitage: cave mouths in granite, flowering spring trees, a cold stream, huts of ascetics | spring day; dusk |
@@ -66,7 +66,7 @@
 | LOC_KHANDAVA | खांडव वन | P1 | an immense primeval forest of tangled trees, lakes and animals | burning dusk → night; Indra's storm; charcoal aftermath |
 | LOC_MAYA_SABHA | मय-सभा | P1 | a vast hall of polished stone floors that look like water, crystal panels, a lotus pond with beryl leaves and jewel stalks that looks like floor, doors that seem open but are shut | day; Rājasūya (packed) |
 | LOC_GIRIVRAJA | गिरिव्रज | P1 | Jarāsaṁdha's hill-ringed capital, sacred hill with war-drums, an arena for wrestling | days and nights (14) |
-| LOC_HASTINAPURA_ROAD | हस्तिनापुर का मार्ग | P1,P2,P3 | a dusty royal road through fields and groves | dusk; night; pre-dawn |
+| LOC_HASTINAPURA_ROAD | हस्तिनापुर का मार्ग | P1,P2,P3 | a dusty royal road through fields and groves | dusk; night; pre-dawn; Pāṇḍu's victory return: crowds on both sides, a train of treasure with no end in sight (1.105.23–24) |
 | LOC_VIDURA_HOUSE | विदुर का घर | P1,P2 | a simple house with a clean courtyard and a doorstep | pre-dawn; day |
 | LOC_KAMYAKA | काम्यक वन | P2 | a vast wet forest, bark huts, a hermitage with fire altar | rain-black night; day; hunting |
 | LOC_GANGA_EXILE | गंगा — वनवास का आरंभ | P2 | the Gaṅgā at the edge of the forest at dawn, the exiles' camp | dawn; molten-gold sunrise |
@@ -97,7 +97,7 @@
 | LOC_GANGA_VYASA | गंगा तट — व्यास का आश्रम | P3 | a Gaṅgā bank near Vyāsa's hermitage | dawn; two suns of fire |
 | LOC_STRI_FIELD | स्त्री-पर्व का रणक्षेत्र | P3 | the battlefield after the war: endless dead, broken chariots, jackals and vultures, widows searching | grey day; smoke |
 | LOC_GANGA_TIRTHA | गंगा तीर्थ (तर्पण) | P3 | broad sacred steps on the Gaṅgā for offerings to the dead | dusk; night of the dead |
-| LOC_ASHVAMEDHA | अश्वमेध यज्ञभूमि | P3 | a vast sacrificial ground with gold heaps and pavilions | day |
+| LOC_ASHVAMEDHA | अश्वमेध यज्ञभूमि | P1,P3 | a vast sacrificial ground with gold heaps and pavilions | day; P1: Dhṛtarāṣṭra's hundred aśvamedhas (1.106.5) |
 | LOC_FOREST_HERMITAGE | वन का आश्रम (वृद्धजन) | P3 | a forest hermitage of the elders: huts, a tree where Vidura leans | day; wildfire |
 | LOC_KRISHNA_FOREST | कृष्ण का वन | P3 | a quiet forest with dappled light where Kṛṣṇa lies in yoga | late afternoon |
 | LOC_WEST_ROAD | पश्चिम का मार्ग | P3 | a long road with a column of women and old men, robbers on the ridges | day |

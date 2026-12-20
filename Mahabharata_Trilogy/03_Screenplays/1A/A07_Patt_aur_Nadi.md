@@ -45,6 +45,12 @@
 
 `04_Production/Part1/P1C02_Tootta_Vansh.md` mein bhi yahi shabd badle hain. Us purani file mein kuch aur cheezein CE nahi hain: daasi ki line, "she screams", kavach chumna, CREATIVE whisper aur Adhiratha ki naam-line. A07 mein inmein se koi nahi hai. Production file baad mein screenplay se dobara banegi.
 
+**Bhavyata (Captain ka faisla, 20 Dec: "visually bahut rich… raja maharaja, Bāhubali style"; lokeshan ka chunaav mujh par):**
+- Jahaan CE khud bhavyata batata hai, wahi dikhaya hai. Hāstinapura: "समुद्र की तरह भरा… सैकड़ों महल… बादलों जैसे द्वार और तोरण… इंद्र की पुरी जैसा" (1.102.8). Vijay ke baad dhan ki kataar ka "अंत नहीं दिखता" (1.105.24). Pāṇḍu "आग की तरह" hain, baanon ki baadh unki lapatein (1.105.13).
+- Location Bible ka "Design base" badla: ab "Painted Grey Ware" ki saadgi nahi, balki CE jaisi shaahi bhavyata hai. Material asli aur haath ke bane hain: tarashe patthar, nakkaashidaar lakdi, sona, ratna. Neon, kaanch aur plastic ab bhi nahi.
+- `LOC_HASTINAPURA_CITY`, `LOC_HASTINAPURA_COURT`, `LOC_HASTINAPURA_CHAMBERS`, `LOC_GANDHARA` aur `LOC_KUNTIBHOJA` ko bada aur shaahi banaya. `LOC_HASTINAPURA_ROAD` mein vijay-yatra jodi, aur `LOC_KURU_PLAIN` mein svarṇa-yug ke hare khet.
+- Naye camera-pal [BRIDGE] (koi ghatna nahi jodi): khet se nagar tak uthta camera; sabha ke khambon se sinhaasan tak; aankh bandhne se pehle Gāndhārī ki khuli aankhein aur khidki ke baahar barfeele shikhar; kaale parde ke baad pehli roshni, Kuntibhoja ke mahal par sooraj; aur kshitij tak dhan ki kataar.
+
 **Nayi cheezein [DESIGN]:**
 - Naye characters: Subala (`CH_SUBALA`), Kuntibhoja (`CH_KUNTIBHOJA`), Kuntī ki dhaay (`CH_KUNTI_DHATRI`, sirf andhere mein ek parchhaai), Vidura ki patni (`CH_DEVAKA_DAUGHTER`), aur Ambālikā maa ke roop mein (look `AML_B`).
 - Nayi jagahein: `LOC_MADRA_NEW` aur `LOC_HIMAVAT_SOUTH_NEW`.
@@ -120,12 +126,14 @@ The same rules as A04 (`A04_Pratigya_Bhishma.md`, section 2). A07 is mostly narr
 
 SOUND [CE 1.102.13]: संगीत नहीं। उत्सवों का शोर: ढोल, हँसी, भीड़। [DESIGN]
 
-ACTION [CE 1.102.1–3]: कुरुक्षेत्र (LOC_KURU_PLAIN) पर ऊँची फ़सल। फलों से लदे पेड़। ऋतु पर बरसते बादल। प्रसन्न पशु-पक्षी।
+ACTION [CE 1.102.1–3]: कुरुक्षेत्र (LOC_KURU_PLAIN) पर क्षितिज तक लहलहाती ऊँची फ़सल। फलों से लदे पेड़। ऋतु पर बरसते बादल। प्रसन्न पशु-पक्षी।
+
+ACTION [BRIDGE]: कैमरा सुनहरे खेतों के ऊपर से उठता है, और क्षितिज पर एक नगर उभरता है।
 
 VAIŚAṂPĀYANA (V.O.) [CE 1.102.1–2]:
 "उन तीनों कुमारों के जन्म के बाद… कुरुजांगल, कुरु और कुरुक्षेत्र, तीनों बढ़ने लगे। धरती पर ऊँची फ़सलें थीं… और बादल ऋतु पर बरसते थे।"
 
-ACTION [CE 1.102.4, 8]: हस्तिनापुर (LOC_HASTINAPURA_CITY): व्यापारियों और शिल्पियों (X_CRAFTSMAN) से भरे नगर। सैकड़ों महल, ऊँचे तोरण।
+ACTION [CE 1.102.4, 8]: हस्तिनापुर (LOC_HASTINAPURA_CITY): समुद्र की तरह भरा नगर। सैकड़ों महल; बादलों के ढेर जैसे ऊँचे द्वार, तोरण और कंगूरे; इंद्र की पुरी जैसा। गलियों में व्यापारी और शिल्पी (X_CRAFTSMAN)।
 
 CITIZENS (X_CITIZEN, O.S.) [CE 1.102.14]:
 "दीजिए! खाइए!"
@@ -135,13 +143,13 @@ VAIŚAṂPĀYANA (V.O.) [CE 1.102.5, 10, 12]:
 
 ACTION [CE 1.102.11, 15]: भीष्म (BHS_B) राज्य की रक्षा करते हैं। तीनों भाई, जिन्हें उन्होंने जन्म से पुत्र की तरह पाला है, अब युवा हैं।
 
-ACTION [CE 1.102.16–17]: राजोद्यान (LOC_PALACE_GROUNDS) में अभ्यास: धनुष, घोड़े की पीठ, गदा, ढाल-तलवार, हाथी।
+ACTION [CE 1.102.16–17]: राजोद्यान (LOC_PALACE_GROUNDS) में अभ्यास: दौड़ते घोड़ों की धूल, हाथियों की पीठ पर युवा, ढाल पर तलवार की गूँज, गदा, धनुष।
 
-ACTION [CE 1.102.19]: पांडु (PAN_A) का बाण दूर के निशाने में। धनुष में उनसे बढ़कर कोई नहीं।
+ACTION [CE 1.102.19]: पांडु (PAN_A) एक के बाद एक बाण छोड़ते हैं; हर बाण दूर के निशाने के बीच में। धनुष में उनसे बढ़कर कोई नहीं।
 
 ACTION [BRIDGE]: नाम-पट्टी: **पांडु**
 
-ACTION [CE 1.102.19]: गदा के अभ्यास में धृतराष्ट्र (DHR_A): सबसे बलवान।
+ACTION [CE 1.102.19]: धृतराष्ट्र (DHR_A) की गदा अभ्यास के खंभे पर पड़ती है, और खंभा जड़ तक काँप जाता है। उनसे बलवान कोई नहीं।
 
 ACTION [BRIDGE]: नाम-पट्टी: **धृतराष्ट्र**
 
@@ -153,7 +161,9 @@ VAIŚAṂPĀYANA (V.O.) [CE 1.102.21–22]:
 "शांतनु का डूबा वंश फिर उठा देखकर… सब राष्ट्रों में एक कहावत चल पड़ी:
 वीर-जननियों में काशी की बेटियाँ… देशों में कुरुजांगल… धर्म जानने वालों में भीष्म… और नगरों में हस्तिनापुर।"
 
-ACTION [CE 1.102.23]: राजसभा (LOC_HASTINAPURA_COURT)। सिंहासन पर पांडु।
+ACTION [BRIDGE]: राजसभा (LOC_HASTINAPURA_COURT)। कैमरा पत्थर और शाल के ऊँचे खंभों के बीच से धीरे-धीरे सिंहासन की ओर बढ़ता है।
+
+ACTION [CE 1.102.23]: सिंहासन पर पांडु।
 
 VAIŚAṂPĀYANA (V.O.) [CE 1.102.23]:
 "आँखें न होने से धृतराष्ट्र को राज्य नहीं मिला… और जन्म के कारण विदुर को। पांडु राजा हुए।"
@@ -192,6 +202,8 @@ ACTION [BRIDGE]: नाम-पट्टी: **गांधारी · सुब
 
 **⏱ 0:31 · HOOK · इंटेंसिटी 6**
 
+ACTION [BRIDGE]: उसकी खुली आँखें। ऊँची खिड़की के बाहर बर्फ़ीले शिखरों पर धूप।
+
 ACTION [CE 1.103.13]: वह एक पट्ट (PR_GANDHARI_CLOTH) उठाती है। उसे कई बार मोड़ती है… और अपनी आँखों पर बाँध लेती है।
 
 GĀNDHĀRĪ (GAN_A, मन में) [CE 1.103.13]:
@@ -216,6 +228,8 @@ ACTION [BRIDGE]: सभा में धृतराष्ट्र और ग�
 ### A07.4 · मंत्र
 
 `[AD-13-04] [CE 1.104.1–12] INT. LOC_KUNTIBHOJA — DAY → DAWN [DESIGN] · 0:32:10`
+
+ACTION [BRIDGE]: काले परदे के बाद पहली रोशनी: कुंतिभोज के प्रासाद (LOC_KUNTIBHOJA) के ऊपर सूर्य।
 
 SOUND: `MUS_P1C02_D`, बहुत धीमे।
 
@@ -290,7 +304,7 @@ VAIŚAṂPĀYANA (V.O.) [CE 1.104.16–17]:
 
 ACTION [CE 1.105.1]: कुंतिभोज की बेटी (KUN_B) का स्वयंवर। रूप, बल और गुणों से भरी, धर्म में रमी कन्या।
 
-ACTION [CE 1.105.2]: हज़ारों राजा (X_KING)। उनके बीच पांडु (PAN_A): सिंह जैसी दाढ़ें, हाथी जैसे कंधे, बैल जैसी आँखें।
+ACTION [CE 1.105.2]: विशाल सभा-प्रांगण में हज़ारों राजा (X_KING), रत्न-जड़े आसनों की कतारें। उनके बीच पांडु (PAN_A): सिंह जैसी दाढ़ें, हाथी जैसे कंधे, बैल जैसी आँखें।
 
 ACTION [CE 1.105.2–3]: राजाओं के बीच से वह पांडु को चुनती है, और उनकी हो जाती है, जैसे शची इंद्र की।
 
@@ -313,7 +327,7 @@ CUT TO:
 
 `[AD-13-06] [CE 1.105.7–27] EXT. MONTAGE: LOC_GIRIVRAJA (राजगृह) and other lands → LOC_HASTINAPURA_ROAD → LOC_HASTINAPURA_CITY — DAY · 0:34:35`
 
-ACTION [CE 1.105.7, 9]: विवाह के बाद, बल और उत्साह से भरे पांडु धरती जीतने निकलते हैं: अनेक ध्वजों वाली सेना, हाथी, घोड़े, रथ, पैदल (X_SOLDIER_KURU, X_CHARIOT_WARRIOR)।
+ACTION [CE 1.105.7, 9]: विवाह के बाद, बल और उत्साह से भरे पांडु धरती जीतने निकलते हैं: अनेक ध्वजों वाली सेना, क्षितिज तक; हाथी, घोड़े, रथ, पैदल (X_SOLDIER_KURU, X_CHARIOT_WARRIOR)।
 
 CAPTION [CE 1.105.8]: **दशार्ण**
 
@@ -326,7 +340,7 @@ CAPTION [CE 1.105.11]: **मिथिला · विदेह**
 
 CAPTION [CE 1.105.12]: **काशी · सुह्म · पुण्ड्र**
 
-ACTION [CE 1.105.13–15]: बाणों की बाढ़, अस्त्रों की लपटें। राजा जलते हैं, सेनाएँ टूटती हैं।
+ACTION [CE 1.105.13–15]: पांडु एक आग की तरह: बाणों की बाढ़ उसकी लपटें, अस्त्र उसकी किरणें। धूप में चमकती बाणों की बौछार। उसके सामने राजा टिक नहीं पाते, सेनाएँ टूटती हैं।
 
 ACTION [CE 1.105.16–19]: हारे हुए राजा (X_KING) हाथ जोड़कर आते हैं: मणि, मोती, मूँगा, सोना, चाँदी, गायें, घोड़े, रथ, हाथी, ऊँट, भैंसें, भेड़-बकरियाँ। पांडु सब लेकर लौटते हैं।
 
@@ -334,7 +348,9 @@ KINGS AND MINISTERS (X_KING, X_COURTIER) [CE 1.105.20–22]:
 "शांतनु और बुद्धिमान भरत की खोई हुई कीर्ति… पांडु ने फिर उठा दी!
 जिन्होंने कभी कुरु-राष्ट्र और कुरु-धन छीने थे… उन्हें नागपुर के सिंह पांडु ने कर देने वाला बना दिया!"
 
-ACTION [CE 1.105.23–24]: हस्तिनापुर का मार्ग (LOC_HASTINAPURA_ROAD)। भीष्म को आगे करके सब कुरु उनका स्वागत करने निकलते हैं। धन का कोई अंत नहीं दिखता।
+ACTION [CE 1.105.23–24]: हस्तिनापुर का मार्ग (LOC_HASTINAPURA_ROAD)। भीष्म को आगे करके सब कुरु उनका स्वागत करने निकलते हैं। सड़क लोगों से भरी है। अनेक वाहनों पर लदे रत्न, हाथी, घोड़े, रथ, गायें, ऊँट, भेड़ें: धन की कतार का कोई अंत नहीं दिखता।
+
+ACTION [BRIDGE]: ऊँचाई से: क्षितिज तक फैली कतार, धूल में चमकता सोना।
 
 ACTION [CE 1.105.25]: पांडु पिता (भीष्म) के चरणों में प्रणाम करते हैं।
 
@@ -356,7 +372,7 @@ ACTION [CE 1.106.5]: उस धन से धृतराष्ट्र (DHR_A)
 
 SOUND: संगीत नहीं। हवा, पत्ते, दूर कोई पक्षी। [DESIGN]
 
-ACTION [CE 1.106.6, 8]: कुंती (KUN_B) और माद्री (MDR_A) के साथ पांडु। हिमालय की दक्षिणी ढलान (LOC_HIMAVAT_SOUTH_NEW): पर्वत-शिखर, बड़े शाल-वन।
+ACTION [CE 1.106.6, 8]: कुंती (KUN_B) और माद्री (MDR_A) के साथ पांडु। हिमालय की दक्षिणी ढलान (LOC_HIMAVAT_SOUTH_NEW): ऊपर बर्फ़ से ढके शिखर, नीचे बड़े शाल-वन।
 
 VAIŚAṂPĀYANA (V.O.) [CE 1.106.7]:
 "महल और सुंदर शय्याएँ छोड़कर… पांडु सदा वन में रहने लगे, शिकार में लगे।"
@@ -612,21 +628,26 @@ Every star passage and Appendix I passage of these ranges is listed here.
 
 None of these adds an event, a result or a fact. Each is camera, light, sound, a face or a silence.
 
-1. A07.1: name cards for Pāṇḍu, Dhṛtarāṣṭra and Vidura.
-2. A07.1: Dhṛtarāṣṭra's face in the court, head tilted, listening.
-3. A07.3: Gāndhārī's name card.
-4. A07.3: the knot tightens; the drone stops; one full beat of black and silence.
-5. A07.3: Śakuni's name card.
-6. A07.3: Dhṛtarāṣṭra and Gāndhārī in one frame.
-7. A07.4: Pṛthā's and Durvāsas's name cards.
-8. A07.4: her lips move; the mantra's words are not heard.
-9. A07.4: the light grows until the frame is white; the Sun's face is not seen.
-10. A07.5: the basket grows small on the dark water.
-11. A07.5: Rādhā's face bent over the child; sun on the earrings.
-12. A07.5: the young man's face is not shown; only his back in the sun.
-13. A07.6: Kuntī stops before Pāṇḍu; the camera on her face.
-14. A07.6: Mādrī's name card.
-15. A07.7: the camera stays in the trees; wind.
+1. A07.1: the camera rises over the golden fields to the city on the horizon.
+2. A07.1: name cards for Pāṇḍu, Dhṛtarāṣṭra and Vidura.
+3. A07.1: the camera moves between the pillars of the court towards the throne.
+4. A07.1: Dhṛtarāṣṭra's face in the court, head tilted, listening.
+5. A07.3: Gāndhārī's name card.
+6. A07.3: her open eyes; sun on the snow peaks through a high window.
+7. A07.3: the knot tightens; the drone stops; one full beat of black and silence.
+8. A07.3: Śakuni's name card.
+9. A07.3: Dhṛtarāṣṭra and Gāndhārī in one frame.
+10. A07.4: after the black, the first light: the sun over Kuntibhoja's palace.
+11. A07.4: Pṛthā's and Durvāsas's name cards.
+12. A07.4: her lips move; the mantra's words are not heard.
+13. A07.4: the light grows until the frame is white; the Sun's face is not seen.
+14. A07.5: the basket grows small on the dark water.
+15. A07.5: Rādhā's face bent over the child; sun on the earrings.
+16. A07.5: the young man's face is not shown; only his back in the sun.
+17. A07.6: Kuntī stops before Pāṇḍu; the camera on her face.
+18. A07.6: Mādrī's name card.
+19. A07.6: from above, the treasure train to the horizon.
+20. A07.7: the camera stays in the trees; wind.
 
 ---
 

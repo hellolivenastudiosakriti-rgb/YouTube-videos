@@ -39,6 +39,8 @@
 
 12. **A07 likha gaya (20 Dec):** Gāndhārī ka paṭṭ aur nadi ka baalak (`03_Screenplays/1A/A07_Patt_aur_Nadi.md`). Svarṇa-yug (1.102), Bhīṣma–Vidura (1.103.1–8), Gāndhārī aankhein baandhti hai (1.103.13), Pṛthā aur Karṇa ka Ādi saar (1.104.1–17; poora drishya 1B mein), Kuntī ka svayaṃvara, Mādrī, Pāṇḍu ki vijay (1.105), aur Pāṇḍu van mein (1.106). Ab 1A 0:00 se 0:36 tak likhi hai. CE ke hisaab se sudhaar: `CH_DURVASAS`/`DVS_A` (CE mein lambe, sundar, madhupiṅga; boodhe nahi), `CH_RADHA`/`RDH_A` (rūp mein anupam), `CH_PANDU` (sher jaisi chhaati, haathi jaise kandhe, bail jaisi aankhein), `LOC_ASHVA_RIVER` (aadhi raat), `LOC_CAMPA_GHAT` (shaant kinaara), `LOC_KUNTIBHOJA` (chhat star *1339 thi). Naya CE knot: Karṇa ka naam pati-patni ne rakha (1.104.15) ya dvijon ne (3.293.12)?
 
+13. **Captain ka faisla (20 Dec), visual aur kahani:** "Movie visually bahut rich honi chahiye, ekdam raja maharaja, Bāhubali style"; lokeshan ka chunaav Claude par chhoda gaya. "Scripting ekdam mast bane, darshak kho jaaye." Aur tathya sirf BORI CE ke: "facts change nahi". Iske liye Location Bible ka "Design base" badla: ab CE jaisi shaahi bhavyata hai (1.102.8: "Indra ki puri jaisa"), asli haath ke bane material ke saath. Hāstinapura, sabha, kaksh, Gāndhāra aur Kuntibhoja ke sets bade kiye gaye, aur A07 mein bhavya camera-pal [BRIDGE] jode gaye. Niyam wahi hai: bhavyata [DESIGN] aur camera mein ho, ghatna ya tathya mein nahi.
+
 **Agla kadam:** A08 (Kiṃdama ka shaap, Pāṇḍu ka tyaag, Kuntī ka mantra, Gāndhārī ke 101 ghade, janm, 1.107–1.115), phir A09… film ke order mein.
 
 **आपकी तरफ़ से अभी बाकी:**

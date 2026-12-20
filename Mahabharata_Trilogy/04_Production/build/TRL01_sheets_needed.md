@@ -28,7 +28,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 ### `LOC_HASTINAPURA_CHAMBERS` — location plate
 Trailer: TRL01S01-04, TRL01S01-06, TRL01S01-07, TRL01S03-01
 ```text
-intimate palace chambers: low timber ceilings, woven mats, a single bed or seat, one clay oil lamp, carved window screens
+royal palace chambers: carved timber ceilings, silk hangings, a carved bed or seat, oil lamps in wall niches, carved window screens
 ```
 
 ### `LOC_KURU_PLAIN` — location plate
@@ -73,7 +73,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 ### `LOC_GANDHARA` — location plate
 Trailer: TRL01S02-04
 ```text
-a north-western palace of stone and timber with wool hangings, braziers, snow mountains through the window
+a north-western mountain citadel of dressed stone and timber: wool and silk hangings, bronze braziers, snow peaks through tall windows
 ```
 
 ### `LOC_ASHVA_RIVER` — location plate
@@ -324,7 +324,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 ### `LOC_HASTINAPURA_COURT` — location plate
 Trailer: TRL01S04-06
 ```text
-the great royal assembly hall: rows of carved sal-timber pillars, lime-plastered walls with ochre paintings, raised throne platform with lion-footed seats, oil-lamp niches, high clerestory light
+the colossal royal assembly hall: forests of carved stone and sal-timber pillars with gold-leafed capitals, painted walls, a high throne platform with lion-footed golden seats, hundreds of oil-lamp niches, shafts of high clerestory light
 ```
 
 ### `KUN_D` — कुंती (पृथा) · Rājamātā · 55–72
