@@ -700,12 +700,17 @@ Karṇa's birth and his gift of the armour are told twice in the CE. The Ādi gi
 - Kurujāṅgala prospers under Bhīṣma's regency; "kṛta-yuga" in the provinces; no widows, no misers (1.102.1–14).
 - Training of the three: bow, horse, mace, sword-and-shield, elephants, nīti (1.102.17). Pāṇḍu the best archer, Dhṛtarāṣṭra the strongest, Vidura first in dharma (1.102.19–20).
 - Dhṛtarāṣṭra is passed over for blindness, Vidura for his birth; Pāṇḍu becomes king (1.102.23).
-- Film: the montage ends on the blind elder brother passing the crown to his younger brother; no dialogue is given in the CE.
+- Lines (CE): voices in every house: "Let it be given! Let it be eaten!" (1.102.14). The saying that went round all kingdoms: "Of mothers of heroes, the daughters of Kāśi; of lands, Kurujāṅgala; of all who know dharma, Bhīṣma; of cities, Gajasāhvaya" (1.102.21–22).
+- Film (A07): the montage ends on Pāṇḍu as king. The CE gives no coronation and no handing-over, so none is shown (changed 20 Dec; the earlier note had the blind elder hand over the kingdom).
+- ⚠ Not CE: Bhīṣma anoints Dhṛtarāṣṭra, and Pāṇḍu is made commander (*1106).
 
 **AD-13-03 · Gāndhārī binds her eyes** · `MAIN` · CE 1.103
 - Bhīṣma names three brides to Vidura: the Yādavī, Subala's daughter, the Madra princess (1.103.5).
 - Gāndhārī already has a boon of 100 sons from Hara (1.103.9). Subala hesitates over the blindness, then gives her (1.103.11).
-- She folds a cloth many times and binds her own eyes, so as not to exceed her husband (1.103.13). Śakuni brings his sister to the Kurus (1.103.14).
+- She folds a cloth many times and binds her own eyes, so as not to exceed her husband (1.103.13). Śakuni brings his sister to the Kurus (1.103.14). He hands her over with a fitting retinue and, honoured by Bhīṣma, goes back to his own city (1.103.15). She pleases all the Kurus by her conduct, and does not even speak of other men (1.103.16–17).
+- Lines (CE): Bhīṣma to Vidura: "This line of ours… I, Satyavatī and the great Kṛṣṇa Dvaipāyana have set up again in you, its threads (1.103.3). A Yādava maiden is spoken of, fit for our line, and Subala's daughter, and the Madra lord's (1.103.5). I think they should be chosen… or what do you think, Vidura?" (1.103.7). Vidura: "You are our father, you our mother, you our highest guru; so weigh it yourself and do what is good for this line" (1.103.8). (The CE has only *kṛṣṇena*, 1.103.3.)
+- Lines (CE): Gāndhārī's resolve, in her mind (*iti kṛtaniścayā*): "I will not surpass my husband" (1.103.13).
+- Narration note: "'Eyeless': that was Subala's doubt" (1.103.11).
 - ⚠ Not CE: ten more Gāndhāra sisters and 100 purchased princesses for Dhṛtarāṣṭra (*1113).
 - Film: Śakuni's first entrance is as the brother who delivers her.
 
@@ -716,6 +721,10 @@ Karṇa's birth and his gift of the armour are told twice in the CE. The Ādi gi
 - He worships the sun until it scorches his back; at japa time he refuses brāhmaṇas nothing (1.104.16–17).
 - ⚠ Not CE in Ādi: the year of feeding Durvāsas (*1114); the whole Sūrya–Kuntī dialogue (App. 58–59); the box (*1119).
 - ⚠ BUT these ARE CE in the Āraṇyaka retelling (3.290–3.292): the god split in two by yoga, his threats, "kanyā from kam", the navel touch, the nurse, the wax-sealed basket, the river route to Campā. Stage the birth from the VA cards (Act 32), not from Ādi alone.
+- Lines (CE): Durvāsas: "Whichever god you call with this mantra, by his grace you will have a son" (1.104.7).
+- Narration note: "Born with wealth (*vasu*): let him be Vasuṣeṇa" (1.104.15).
+- Film (A07): the Ādi summary only. Sūrya is seen only as light. The grown Karṇa's face is not shown (his entrance is the arena, 1.126). The basket on the night river is cited to 3.292.7, 23; the full scene is in 1B (VA-32-04 to VA-32-07).
+- ⚠ The two CE tellings differ on who names him: the couple (1.104.15) or the twice-born (3.293.12). A07's narration says only "he was named", which is true to both.
 
 **AD-13-05 · Karṇa cuts away his armour (summary)** · `MAIN` (placement: later) · CE 1.104.18–21
 - Indra, as a brāhmaṇa, asks for the earrings and armour. Karṇa, dejected (vimanāḥ), cuts the armour from his body, streaming blood, cuts off the earrings and gives them with folded hands (1.104.18–19).
@@ -728,12 +737,17 @@ Karṇa's birth and his gift of the armour are told twice in the CE. The Ādi gi
 - Bhīṣma goes to the Madra city; Mādrī is "bought for Pāṇḍu with great wealth" (1.105.5).
 - Conquest: the Daśārṇas; Dārva, lord of Magadha, killed in Rājagṛha (1.105.10); the Videhas at Mithilā; Kāśi, Suhma, Puṇḍra (1.105.12). The lost fame of Śaṃtanu and Bharata is "raised again" (1.105.20). Bhīṣma weeps for joy (1.105.26).
 - ⚠ Not CE: "no king sought her" (*1129); the trembling-garland scene (*1131); Śalya's family-custom speech and "thirty nights" (App. 61).
+- Bhīṣma and all the Kurus go out to meet him and see no end to the treasure (1.105.23–24). He salutes his father's feet (1.105.25). He enters Gajasāhvaya to hundreds of trumpets and drums (1.105.27).
+- Lines (CE): the kings and ministers, with the townsfolk: "The fame of Śaṃtanu and of wise Bharata, once lost, Pāṇḍu has raised again! Those who once took Kuru lands and Kuru wealth, the lion of Nāgapura has made them pay tribute!" (1.105.20–22).
+- Film (A07): Kuntī's choice is shown by her stopping before him; nothing from *1131 is used.
 
 **AD-13-07 · Pāṇḍu leaves the palace; Vidura marries** · `MAIN` (short) · CE 1.106
-- Pāṇḍu gives the spoils, with Dhṛtarāṣṭra's leave, to Bhīṣma, Satyavatī and his mother (1.106.1–4). With them Dhṛtarāṣṭra performs a hundred horse-sacrifices (1.106.5).
+- Pāṇḍu gives the spoils, with Dhṛtarāṣṭra's leave, to Bhīṣma, Satyavatī and his mother, and sends some to Vidura (1.106.1–4). His mother (called Kausalyā here) embraces him (1.106.4). With them Dhṛtarāṣṭra performs a hundred horse-sacrifices (1.106.5).
 - Pāṇḍu leaves with Kuntī and Mādrī and lives as a hunter on the southern slope of Himavat; Dhṛtarāṣṭra keeps him supplied (1.106.6–11).
 - Vidura marries King Devaka's pāraśavī daughter; their sons are like him (1.106.12–14).
-- Film: in the CE Pāṇḍu is already a forest-dweller before the curse. The blind brother runs the kingdom in practice.
+- The forest-dwellers take him for a god: he carries arrows, a sword and a bow, and wears bright mail (*vicitrakavaca*, 1.106.10).
+- Film: in the CE Pāṇḍu is already a forest-dweller before the curse. Dhṛtarāṣṭra holds the sacrifices and sends the supplies (1.106.5, 11). Pāṇḍu's ascetic look (PAN_B) starts only after the curse (1.110.30–31).
+- No lines: 1.106 has no speech.
 
 **AD-13-08 · Gāndhārī strikes her womb; the 101 pots** · `MAIN` · CE 1.107.1–24
 - Gāndhārī pleases a hungry, tired Vyāsa and asks for 100 sons (1.107.7–8). She carries for two years (1.107.9).

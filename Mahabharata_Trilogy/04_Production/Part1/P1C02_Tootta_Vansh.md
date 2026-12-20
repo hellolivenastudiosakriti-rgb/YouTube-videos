@@ -198,8 +198,8 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8×2 | ING | KUN_A, DVS_A | montage: midnight arrivals, food flung back | the teenage Pṛthā serves the fearsome Durvāsas and never fails | — | — |
-| 02 | 8×2 | F2V | DVS_A | MCU, burning eyes soften | the boon | L01–L02 | — |
+| 01 | 8×2 | ING | KUN_A, DVS_A | montage: arrivals at odd hours | the teenage Pṛthā serves the fierce, tall, honey-tawny Durvāsas with every effort | — | — |
+| 02 | 8×2 | F2V | DVS_A | MCU | the boon | L01–L02 | — |
 | 03 | 8 | F2V | KUN_A | CU, curious | she repeats the syllables silently | — | — |
 
 **DIALOGUE**
@@ -218,8 +218,8 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | F2V | KUN_A | MS facing the rising sun on the terrace | curious, she whispers the mantra to the Sun — just to see | L01 | — |
-| 02 | 8×2 | T2V | — | the light grows past natural, STY_DIVINE | the terrace turns white; heat shimmer | — | SFX_SUN_BLAZE |
+| 01 | 8 | F2V | KUN_A | MS facing the rising sun in the inner court | curious, she whispers the mantra to the Sun — just to see | L01 | — |
+| 02 | 8×2 | T2V | — | the light grows past natural, STY_DIVINE | the court turns white; heat shimmer | — | SFX_SUN_BLAZE |
 | 03 | 8 | ING | SUR_A, KUN_A | wide, a human-shaped blaze stands in the light | she screams — too late | — | — |
 | 04 | 8 | F2V | KRN_A | ECU insert | a newborn wearing a living golden armour grown on his chest, and earrings of light | L02 | — |
 | 05 | 6 | F2V | KUN_A | CU | the god restores her maidenhood and is gone | — | silence |
@@ -230,8 +230,8 @@
 
 ---
 
-## P1C02S11 · EXT. AŚVA RIVER — SUNRISE — THE BASKET · ⏱ 1:15
-- **LOC:** LOC_ASHVA_RIVER (sunrise)
+## P1C02S11 · EXT. AŚVA RIVER — MIDNIGHT — THE BASKET · ⏱ 1:15
+- **LOC:** LOC_ASHVA_RIVER (midnight)
 - **CAST:** KUN_A, KRN_A
 - **CE:** 1.104.13; 3.292.1–9
 - **HOOK:** Ek maa jo chhupati hai — poori zindagi.
@@ -259,7 +259,7 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | F2V | RDH_A | MS at the ghat, washing | a woman sees a basket in the current | — | — |
+| 01 | 8 | F2V | RDH_A | MS on a quiet bank | a woman sees a basket brought in by the waves | — | — |
 | 02 | 8 | ING | ADH_A | wide | her husband, a charioteer, wades in | — | splash |
 | 03 | 8 | F2V | RDH_A, ADH_A, KRN_A | two-shot over the open basket; gold catches the sun | wonder | L01 | — |
 | 04 | 8 | F2V | RDH_A, KRN_A | CU, she holds the baby to her breast | a mother | — | — |

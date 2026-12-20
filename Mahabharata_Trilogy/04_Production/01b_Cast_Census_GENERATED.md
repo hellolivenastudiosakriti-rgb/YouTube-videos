@@ -1021,22 +1021,22 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 
 **PAN_A · Rājā · age ~25 · P1**
 ```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: tall king with very pale skin (pāṇḍu), fine features, light eyes, gentle melancholy; gold diadem, white silk, bow. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: tall king with very pale skin (pāṇḍu, 1.100.17–18); lion-chested, elephant-shouldered, bull-eyed, mighty (1.105.2, 6); gold diadem, white silk, bow. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 **PAN_B · Vanavāsī · age ~35 · P1**
 ```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: tall king with very pale skin (pāṇḍu), fine features, light eyes, gentle melancholy; short beard, bark cloth and deerskin, no crown, hunting bow. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: tall king with very pale skin (pāṇḍu, 1.100.17–18); lion-chested, elephant-shouldered, bull-eyed, mighty (1.105.2, 6); short beard, bark cloth and deerskin, no crown, hunting bow. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 </details>
 
 <details><summary><b>CH_DURVASAS</b> — दुर्वासा (T3, 1 looks)</summary>
 
-**DVS_A · — · age ~70 · P1**
+**DVS_A · — · age ageless · P1**
 ```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: fearsome old ascetic, wild white hair, burning eyes, thunderous brows; bark cloth, ash-smeared, staff. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
-Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: very tall, handsome brāhmaṇa blazing with tapas: honey-tawny (madhupiṅga), bearded, matted hair, a staff; fierce (ugra, ghora) yet sweet-spoken; bark cloth, beard and matted hair, staff (3.287.4). layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; white hair, an old man.
 ```
 </details>
 
@@ -1050,7 +1050,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 
 **RDH_A · — · age ~25 · P1**
 ```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: warm round-faced charioteer's wife, kind eyes; simple ochre cotton, washing at the ghat. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: a sūta's wife of rare beauty (rūpeṇāsadṛśī, 3.293.2), childless and longing for a son, warm eyes; simple ochre cotton, on a quiet bank of the Gaṅgā (3.293.1–3). layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 </details>

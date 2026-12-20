@@ -79,7 +79,7 @@ a north-western palace of stone and timber with wool hangings, braziers, snow mo
 ### `LOC_ASHVA_RIVER` — location plate
 Trailer: TRL01S02-05
 ```text
-a small forest river at sunrise, mist, reeds
+a small forest river at midnight (niśīthe, 3.292.23), reeds, dark water
 ```
 
 ### `KRN_B` — कर्ण (वसुषेण, वैकर्तन) · Kavacadhārī yuvā · 24–30

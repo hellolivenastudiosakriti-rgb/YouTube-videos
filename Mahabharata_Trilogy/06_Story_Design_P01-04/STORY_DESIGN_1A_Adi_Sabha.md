@@ -259,7 +259,7 @@ How to read a note:
 - **Screenplay:** `../03_Screenplays/1A/A06_Niyoga_ki_Raat.md` (v1, 20 Dec).
 
 **A07 · The brides; the child on the river (0:30–0:36)**
-- **The regency montage** (AD-13-02). It ends on the blind elder passing the crown to the younger. No dialogue: the CE gives none.
+- **The regency montage** (AD-13-02). It ends on Pāṇḍu as king. The CE gives no coronation and no handing-over (1.102.23), so none is shown (changed 20 Dec). The only speech is the people's "Let it be given! Let it be eaten!" (1.102.14) and the saying of 1.102.22, in narration.
 - **HOOK@31 · Gāndhārī:** she folds a cloth many times and binds her own eyes (1.103.13). Śakuni brings his sister: his first entrance (1.103.14).
 - **HOOK@32 · The child on the river** (AD-13-04): the girl Pṛthā calls the Sun "out of curiosity" (1.104.8–9). The child is born with armour and earrings. She casts him into the water (1.104.13). The sūta and Rādhā take him (1.104.14–15).
   - The full scene (Sūrya's dialogue, the basket) is held for 1B, VA-32-04 to VA-32-07, where the CE tells it.
@@ -268,6 +268,11 @@ How to read a note:
   - Kuntī chooses him; Mādrī "bought with great wealth" (1.105.5);
   - his conquest; Bhīṣma weeps for joy (1.105.26).
 - **QUIET@35:** Pāṇḍu leaves for the Himālaya slopes with both wives (1.106.6–11).
+- **Notes from the screenplay (20 Dec):**
+  - Gāndhārī's "I will not surpass my husband" is a resolve (*iti kṛtaniścayā*, 1.103.13), so it is her thought, not speech. She binds her eyes in Gāndhāra; Śakuni brings her and goes home (1.103.15).
+  - Karṇa: the Ādi summary only (about 1:50). The basket, midnight and the nurse are cited to 3.292.7, 23. Who names him differs between the tellings (1.104.15: the couple; 3.293.12: the twice-born); the narration says only "he was named".
+  - No garland at Kuntī's svayaṃvara (*1131); no Śalya at Madra (App. 61).
+- **Screenplay:** `../03_Screenplays/1A/A07_Patt_aur_Nadi.md` (v1, 20 Dec).
 
 ### Act II · The heirs (0:36–1:04)
 
@@ -655,6 +660,7 @@ These cards are not in the theatrical cut, or appear there only as a mirror.
 | Where | The knot | Proposed staging |
 |---|---|---|
 | A05 · AD-12-14 | Ambā: "this was my father's wish too" (1.96.48); in the Udyoga, Śālva chose her "in secret, unknown to my father" (5.171.6) | 1A follows the Ādi. Decide when Ambā's story is written for Part 2 |
+| A07 · AD-13-04 | Who names the boy Vasuṣeṇa: the couple (1.104.15) or the twice-born (3.293.12) (added 20 Dec) | A07's narration says only "he was named". Decide in 1B when VA-32-07 is written |
 | A09 · AD-14-13 | Mādrī burns at Śataśṛṅga (1.116.31), yet "two bodies" come home (1.117) | The remains are carried home; full rites at the Gaṅgā. Mark it [BRIDGE] |
 | A16 · AD-16-11 | The decoy family is deliberate, and the CE does not comment | Play it straight; add no motive and no apology |
 | A33 · SA-06-10 | Brought after a message (2.60.15), yet dragged (2.60.16–24) | 2.60.15 is her state as she arrives, dragged. Mark it [BRIDGE] |

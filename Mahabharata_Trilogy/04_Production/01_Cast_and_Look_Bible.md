@@ -49,10 +49,10 @@
 | CH_SHALVA | शाल्व | T3 | proud king with a thick moustache and a cruel mouth | — | 1.96; 5.172 | VOX_U05 |
 | CH_VICHITRAVIRYA | विचित्रवीर्य | T3 | slender young king, handsome but sickly, hollow cheeks | — | 1.96 | — |
 | CH_DASI | दासी (विदुर-माता) | T3 | young maidservant with a calm dignified face, dark skin | — | 1.100.23 | — |
-| CH_PANDU | पांडु | T2 | tall king with very pale skin (pāṇḍu), fine features, light eyes, gentle melancholy | — | 1.100–1.116 | — |
-| CH_DURVASAS | दुर्वासा | T3 | fearsome old ascetic, wild white hair, burning eyes, thunderous brows | — | 1.104.5–6 | VOX_U06 |
+| CH_PANDU | पांडु | T2 | tall king with very pale skin (pāṇḍu, 1.100.17–18); lion-chested, elephant-shouldered, bull-eyed, mighty (1.105.2, 6) | — | 1.100.17–18; 1.105.2, 6 | — |
+| CH_DURVASAS | दुर्वासा | T3 | very tall, handsome brāhmaṇa blazing with tapas: honey-tawny (madhupiṅga), bearded, matted hair, a staff; fierce (ugra, ghora) yet sweet-spoken | white hair, an old man | 1.104.4–6; 3.287.4–5 | VOX_U06 |
 | CH_SURYA | सूर्य | T2 | a human-shaped blaze: tall man of golden-white light whose features show only at the edges, heat-shimmer around him | cartoon sun-god, chariot of seven horses | 1.104.8–12; 3.4.1; 5.144.1 | VOX_42 |
-| CH_RADHA | राधा | T3 | warm round-faced charioteer's wife, kind eyes | — | 1.104.14 | — |
+| CH_RADHA | राधा | T3 | a sūta's wife of rare beauty (rūpeṇāsadṛśī, 3.293.2), childless and longing for a son, warm eyes | — | 1.104.14; 3.293.2 | — |
 | CH_ADHIRATHA | अधिरथ | T2 | sturdy charioteer, honest weathered face, big hands | — | 1.104.14–15; 1.127.1–4 | VOX_27 |
 | CH_MADRI | माद्री | T2 | fair beautiful young queen of Madra, bright eyes, gentle face | — | 1.105; 1.116 | VOX_28 |
 | CH_RISHI_SHATASHRINGA | शतशृंग ऋषि-प्रमुख | T3 | tall serene elder ascetic with a long white beard | — | 1.117 | VOX_U08 |
@@ -287,9 +287,9 @@
 | DSI_A | CH_DASI | — | ~20 | P1 | single | P1C02 | Ambikā's jewels over a plain cotton garment |
 | PAN_A | CH_PANDU | Rājā | ~25 | P1 | full | P1C02 | gold diadem, white silk, bow |
 | PAN_B | CH_PANDU | Vanavāsī | ~35 | P1 | full | P1C02 | short beard, bark cloth and deerskin, no crown, hunting bow |
-| DVS_A | CH_DURVASAS | — | ~70 | P1 | single | P1C02 | bark cloth, ash-smeared, staff |
+| DVS_A | CH_DURVASAS | — | ageless | P1 | single | P1C02 | bark cloth, beard and matted hair, staff (3.287.4) |
 | SUR_A | CH_SURYA | — | ageless | P1,P2 | vfx | P1C02, P2C01, P2C05, P2C08 | golden-white radiance, gold ornaments glimpsed inside the light |
-| RDH_A | CH_RADHA | — | ~25 | P1 | single | P1C02 | simple ochre cotton, washing at the ghat |
+| RDH_A | CH_RADHA | — | ~25 | P1 | single | P1C02 | simple ochre cotton, on a quiet bank of the Gaṅgā (3.293.1–3) |
 | ADH_A | CH_ADHIRATHA | Young sārathi | ~30 | P1 | single | P1C02 | cotton wrap, leather belt, whip |
 | ADH_B | CH_ADHIRATHA | Vṛddha | ~55 | P1 | single | P1C04 | upper cloth slipping, sweating, walking stick, grey beard |
 | MDR_A | CH_MADRI | — | ~24 | P1 | full | P1C02 | silk at court; forest cotton at Śataśṛṅga; flowers in her hair at the stream |

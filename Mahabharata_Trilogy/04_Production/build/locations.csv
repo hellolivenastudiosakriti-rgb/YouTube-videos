@@ -14,9 +14,9 @@ LOC_DASA_SETTLEMENT,दाशों की बस्ती,P1,"a fishermen's set
 LOC_KASHI,काशी स्वयंवर,P1,"a crowded royal swayamvara ground of a river city, painted pavilions, kings' chariots",day (montage)
 LOC_NIYOGA_CHAMBER,शयनकक्ष (नियोग),P1,"a royal bedchamber, oil lamps burning (1.100.4), white bed-linen, dark corners",night
 LOC_GANDHARA,गांधार प्रासाद,P1,"a north-western palace of stone and timber with wool hangings, braziers, snow mountains through the window",cold daylight
-LOC_KUNTIBHOJA,कुंतिभोज का प्रासाद,P1,a modest palace with a flat roof-terrace facing east,dawn; midnight
-LOC_ASHVA_RIVER,अश्व नदी,P1,"a small forest river at sunrise, mist, reeds",sunrise
-LOC_CAMPA_GHAT,चंपा का घाट,P1,a busy Gaṅgā ghat at Campā with washerwomen and drying cloth,day
+LOC_KUNTIBHOJA,कुंतिभोज का प्रासाद,P1,a modest palace with an east-facing inner court (the CE names no place; the terrace is star *1339),dawn; midnight
+LOC_ASHVA_RIVER,अश्व नदी,P1,"a small forest river at midnight (niśīthe, 3.292.23), reeds, dark water",midnight
+LOC_CAMPA_GHAT,चंपा का घाट,P1,"a quiet bend of the Gaṅgā near Campā, where the waves bring the basket in (upahvara, 3.293.3), reeds and sand",day
 LOC_SHATASHRINGA,शतशृंग पर्वत,P1,"a Himalayan foothill hermitage: cave mouths in granite, flowering spring trees, a cold stream, huts of ascetics",spring day; dusk
 LOC_STOREROOM,कोठार (घी के घड़े),P1,a cold palace storeroom with rows of 101 clay ghee-pots on straw,lamp light
 LOC_PRAMANAKOTI,प्रमाणकोटि,P1,"a Gaṅgā pleasure ground: pavilions of coloured cloth and blankets, a feast laid out, a high bank over a deep fast current",day; moonlit night; underwater

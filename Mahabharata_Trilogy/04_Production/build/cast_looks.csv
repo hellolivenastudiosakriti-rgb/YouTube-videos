@@ -118,11 +118,11 @@ AML_A,CH_AMBALIKA,अंबालिका,—,~18,P1,group:GRP_KASHI,P1C02,—,
 SLV_A,CH_SHALVA,शाल्व,—,~30,P1 P2,single,"P1C02, P2C01, P2C08",VOX_U05,"proud king with a thick moustache and a cruel mouth; bronze armour, red cloak",—
 VCV_A,CH_VICHITRAVIRYA,विचित्रवीर्य,—,~23,P1,single,P1C02,—,"slender young king, handsome but sickly, hollow cheeks; fine white silk, gold diadem, white linen cloth at the mouth",—
 DSI_A,CH_DASI,दासी (विदुर-माता),—,~20,P1,single,P1C02,—,"young maidservant with a calm dignified face, dark skin; Ambikā's jewels over a plain cotton garment",—
-PAN_A,CH_PANDU,पांडु,Rājā,~25,P1,full,P1C02,—,"tall king with very pale skin (pāṇḍu), fine features, light eyes, gentle melancholy; gold diadem, white silk, bow",—
-PAN_B,CH_PANDU,पांडु,Vanavāsī,~35,P1,full,P1C02,—,"tall king with very pale skin (pāṇḍu), fine features, light eyes, gentle melancholy; short beard, bark cloth and deerskin, no crown, hunting bow",—
-DVS_A,CH_DURVASAS,दुर्वासा,—,~70,P1,single,P1C02,VOX_U06,"fearsome old ascetic, wild white hair, burning eyes, thunderous brows; bark cloth, ash-smeared, staff",—
+PAN_A,CH_PANDU,पांडु,Rājā,~25,P1,full,P1C02,—,"tall king with very pale skin (pāṇḍu, 1.100.17–18); lion-chested, elephant-shouldered, bull-eyed, mighty (1.105.2, 6); gold diadem, white silk, bow",—
+PAN_B,CH_PANDU,पांडु,Vanavāsī,~35,P1,full,P1C02,—,"tall king with very pale skin (pāṇḍu, 1.100.17–18); lion-chested, elephant-shouldered, bull-eyed, mighty (1.105.2, 6); short beard, bark cloth and deerskin, no crown, hunting bow",—
+DVS_A,CH_DURVASAS,दुर्वासा,—,ageless,P1,single,P1C02,VOX_U06,"very tall, handsome brāhmaṇa blazing with tapas: honey-tawny (madhupiṅga), bearded, matted hair, a staff; fierce (ugra, ghora) yet sweet-spoken; bark cloth, beard and matted hair, staff (3.287.4)","white hair, an old man"
 SUR_A,CH_SURYA,सूर्य,—,ageless,P1 P2,vfx,"P1C02, P2C01, P2C05, P2C08",VOX_42,"a human-shaped blaze: tall man of golden-white light whose features show only at the edges, heat-shimmer around him; golden-white radiance, gold ornaments glimpsed inside the light","cartoon sun-god, chariot of seven horses"
-RDH_A,CH_RADHA,राधा,—,~25,P1,single,P1C02,—,"warm round-faced charioteer's wife, kind eyes; simple ochre cotton, washing at the ghat",—
+RDH_A,CH_RADHA,राधा,—,~25,P1,single,P1C02,—,"a sūta's wife of rare beauty (rūpeṇāsadṛśī, 3.293.2), childless and longing for a son, warm eyes; simple ochre cotton, on a quiet bank of the Gaṅgā (3.293.1–3)",—
 ADH_A,CH_ADHIRATHA,अधिरथ,Young sārathi,~30,P1,single,P1C02,VOX_27,"sturdy charioteer, honest weathered face, big hands; cotton wrap, leather belt, whip",—
 ADH_B,CH_ADHIRATHA,अधिरथ,Vṛddha,~55,P1,single,P1C04,VOX_27,"sturdy charioteer, honest weathered face, big hands; upper cloth slipping, sweating, walking stick, grey beard",—
 MDR_A,CH_MADRI,माद्री,—,~24,P1,full,P1C02,VOX_28,"fair beautiful young queen of Madra, bright eyes, gentle face; silk at court; forest cotton at Śataśṛṅga; flowers in her hair at the stream",—

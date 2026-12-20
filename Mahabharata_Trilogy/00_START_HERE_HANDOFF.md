@@ -37,7 +37,9 @@
 
 11. **A06 likha gaya (20 Dec):** niyoga ki raat (`03_Screenplays/1A/A06_Niyoga_ki_Raat.md`). Bhīṣma ka "पृथ्वी अपनी गंध छोड़ दे…" (1.97.16–18); Satyavatī ka raaz, Parāśara ki kahani inlay mein (1.57 aur 1.99, dono CE); Vyāsa; teen janm; aur Māṇḍavya ka ~30 sec mirror. Ab 1A 0:00 se 0:30 tak likhi hai. 1.97–1.99 lagbhag poori baat-cheet hai, isliye lines "…" se chhoti ki hain; extended cut mein sab poora rahega. Captain ke niyam ("abhi CE ke hisaab se") par do chhote sudhaar: `VYA_A` mein "smoke-darkened" ki jagah saanwali tvacha (*kṛṣṇa*), aur `LOC_NIYOGA_CHAMBER` mein ek diye ki jagah kai diye (1.100.4).
 
-**Agla kadam:** A07 (Gāndhārī, Kuntī aur nadi par bachcha, 1.102–1.104), phir A08… film ke order mein.
+12. **A07 likha gaya (20 Dec):** Gāndhārī ka paṭṭ aur nadi ka baalak (`03_Screenplays/1A/A07_Patt_aur_Nadi.md`). Svarṇa-yug (1.102), Bhīṣma–Vidura (1.103.1–8), Gāndhārī aankhein baandhti hai (1.103.13), Pṛthā aur Karṇa ka Ādi saar (1.104.1–17; poora drishya 1B mein), Kuntī ka svayaṃvara, Mādrī, Pāṇḍu ki vijay (1.105), aur Pāṇḍu van mein (1.106). Ab 1A 0:00 se 0:36 tak likhi hai. CE ke hisaab se sudhaar: `CH_DURVASAS`/`DVS_A` (CE mein lambe, sundar, madhupiṅga; boodhe nahi), `CH_RADHA`/`RDH_A` (rūp mein anupam), `CH_PANDU` (sher jaisi chhaati, haathi jaise kandhe, bail jaisi aankhein), `LOC_ASHVA_RIVER` (aadhi raat), `LOC_CAMPA_GHAT` (shaant kinaara), `LOC_KUNTIBHOJA` (chhat star *1339 thi). Naya CE knot: Karṇa ka naam pati-patni ne rakha (1.104.15) ya dvijon ne (3.293.12)?
+
+**Agla kadam:** A08 (Kiṃdama ka shaap, Pāṇḍu ka tyaag, Kuntī ka mantra, Gāndhārī ke 101 ghade, janm, 1.107–1.115), phir A09… film ke order mein.
 
 **आपकी तरफ़ से अभी बाकी:**
 - CE की उलझनें (दोनों Story Design फ़ाइलों का सेक्शन 7)।
@@ -166,7 +168,7 @@ The full trailer scene list for both films is in the private file `past_decision
 2. ⏭ Gemini reconciliation — **skipped** (19 Dec). Gemini only reviews drafts.
 3. ✅ Design registers (19 Dec).
 4. ✅ Story Design Document 1A/1B with a beat/drop map (19 Dec).
-5. ▶ **Screenplay:** Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. **A01–A06 are written** (19–20 Dec): 1A from 0:00 to 0:30. The Captain locked the register (see 3.7). Next: A07, A08… in film order.
+5. ▶ **Screenplay:** Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. **A01–A07 are written** (19–20 Dec): 1A from 0:00 to 0:36. The Captain locked the register (see 3.7). Next: A08, A09… in film order.
 6. Fact-check index, then the QR verification video.
 7. Trailer script v1, second by second.
 
@@ -212,14 +214,14 @@ The full trailer scene list for both films is in the private file `past_decision
 | Scene spines, 716 cards, every verse covered | `01_Research/04_Scene_Spine_P01-04/` + `check_coverage.py` | Done |
 | Design registers: characters and ages, props/chariots/banners, sets, creatures, reusable kits, generated reuse lists | `05_Design_Registers_P01-04/` + `tools/build_registers.py` | Done |
 | Story Design Document 1A/1B: sequences, beat/drop maps, characters, mirrors, series tables, CE knots, not-shown lists | `06_Story_Design_P01-04/` + `tools/check_story.py` | Done |
-| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **Started:** A01–A06 (0:00–0:30) |
+| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **Started:** A01–A07 (0:00–0:36) |
 
 ### 5. Next step: the screenplay
 
-The Story Design Documents are done, and the Captain confirmed the lengths and the long Nala and Rāma mirrors (19 Dec 2026). A04 was written first as the tone sample; then A01, A02, A03, A05 and A06. 1A is written from 0:00 to 0:30.
+The Story Design Documents are done, and the Captain confirmed the lengths and the long Nala and Rāma mirrors (19 Dec 2026). A04 was written first as the tone sample; then A01, A02, A03, A05, A06 and A07. 1A is written from 0:00 to 0:36.
 
 1. **The tone is locked** (3.7): register B, and the one Sanskrit line is the vow.
-2. **Write the rest of 1A in film order:** A07, A08… One file per sequence, in the same shape as A01–A06:
+2. **Write the rest of 1A in film order:** A08, A09… One file per sequence, in the same shape as A01–A07:
    - the screenplay;
    - a table showing where each verse of its range is used;
    - the fact-check index of its spoken lines;
@@ -316,6 +318,12 @@ done
    - **1.100.29: Vyāsa tells his mother of the conception, not of the deceit.** The deceit and the śūdra woman's son is star *1087 (Ganguli CVI makes it explicit).
    - **Māṇḍavya's age limit is fourteen (1.101.26).** "Twelve" is star *1101; Ganguli CVIII prints both.
    - **The production chapter files feed the image prompts.** After a CE fix in a bible, grep `04_Production/Part1/` for the old wording too, then rerun `python3 tools/mbx.py all`.
+14. **More from A07 (20 Dec):**
+   - **A thought is not a line.** Gāndhārī's "I will not surpass my husband" is *iti kṛtaniścayā*, a resolve (1.103.13). Give such words as a thought ("मन में"), and say why in section 5.
+   - **When the Ādi only summarises an event that another parva tells in full, take the details from the full telling and cite it.** The Ādi has only "into the water" (1.104.13); its box is star *1119. The basket, midnight and the nurse are CE in 3.292.7, 23. Show nothing that the full telling contradicts (the old "sunrise" did), and keep the big scene for where the CE tells it (1B).
+   - **Two tellings can disagree on a small fact.** Who named Vasuṣeṇa: the couple (1.104.15) or the twice-born (3.293.12). Word the line so it is true to both ("he was named"), and report the knot.
+   - **Prop and character matching in the registers is by word.** Card text such as "he bows" matched bows-and-arrows, "no garland" matched garlands, and "crown" matched Arjuna's kirīṭa. Check the G1 and G3 diffs after every card edit.
+   - **Keep the heading citations exact.** A heading tag like `[CE 1.102.1–23]` hides the verses left out; list only the verses on screen.
 
 ### 9. Private files (not in this public repo)
 

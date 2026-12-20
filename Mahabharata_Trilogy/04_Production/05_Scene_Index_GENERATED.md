@@ -39,7 +39,7 @@
 | P1C02S08 | INT. GĀNDHĀRA PALACE — THE BLINDFOLD | 1:30 | LOC_GANDHARA | GAN_A SHK_A X_MAID | 1.103.9–15 | Ek ladki jo dekh sakti hai, dekhna chhod deti hai — aur ek bhai jo laut jaata hai… par bhoolta nahi. |
 | P1C02S09 | INT. KUNTIBHOJA'S PALACE — THE FEARSOME GUEST | 1:00 | LOC_KUNTIBHOJA | KUN_A DVS_A | 1.104.4–7 |  |
 | P1C02S10 | EXT. PALACE TERRACE — DAWN — THE SUN | 1:30 | LOC_KUNTIBHOJA | KUN_A SUR_A KRN_A | 1.104.8–12 | "Bas dekhne ke liye" — aur ek devta saamne khada hai. |
-| P1C02S11 | EXT. AŚVA RIVER — SUNRISE — THE BASKET | 1:15 | LOC_ASHVA_RIVER | KUN_A KRN_A | 1.104.13; 3.292.1–9 | Ek maa jo chhupati hai — poori zindagi. |
+| P1C02S11 | EXT. AŚVA RIVER — MIDNIGHT — THE BASKET | 1:15 | LOC_ASHVA_RIVER | KUN_A KRN_A | 1.104.13; 3.292.1–9 | Ek maa jo chhupati hai — poori zindagi. |
 | P1C02S12 | EXT. GAṄGĀ AT CAMPĀ — DAY | 1:00 | LOC_CAMPA_GHAT | RDH_A ADH_A KRN_A | 1.104.14–15; 3.293.1–5 |  |
 | P1C02S13 | EXT. FOREST — PĀṆḌU'S HUNT — KINDAMA | 1:15 | LOC_SAL_FOREST | PAN_A CR_DEER_KINDAMA | 1.109.5–31 (the curse 1.109.28–30) | Ek shaap jo do mautein bata deta hai. |
 | P1C02S14 | EXT. ŚATAŚṚṄGA / INT. HASTINAPURA — BIRTHS AND THE POTS | 3:00 | LOC_SHATASHRINGA LOC_STOREROOM LOC_HASTINAPURA_CHAMBERS | PAN_B KUN_B MDR_A GAN_B VYA_B DHR_A VID_A X_NEWBORN X_BRAHMIN CR_TIGER CR_JACKAL | 1.110 (renunciation); 1.114.5–14 (voices, the rock, same day); 1.107.9–33 (the pots, jackals) | Ek hi din — jungle mein ek navjaat patthar tod deta hai; Hastinapura mein ek ghade ka dhakkan khulta hai… aur har siyaar ro padta hai. |
