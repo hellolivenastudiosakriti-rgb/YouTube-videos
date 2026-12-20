@@ -41,7 +41,9 @@
 
 13. **Captain ka faisla (20 Dec), visual aur kahani:** "Movie visually bahut rich honi chahiye, ekdam raja maharaja, Bāhubali style"; lokeshan ka chunaav Claude par chhoda gaya. "Scripting ekdam mast bane, darshak kho jaaye." Aur tathya sirf BORI CE ke: "facts change nahi". Iske liye Location Bible ka "Design base" badla: ab CE jaisi shaahi bhavyata hai (1.102.8: "Indra ki puri jaisa"), asli haath ke bane material ke saath. Hāstinapura, sabha, kaksh, Gāndhāra aur Kuntibhoja ke sets bade kiye gaye, aur A07 mein bhavya camera-pal [BRIDGE] jode gaye. Niyam wahi hai: bhavyata [DESIGN] aur camera mein ho, ghatna ya tathya mein nahi.
 
-**Agla kadam:** A08 (Kiṃdama ka shaap, Pāṇḍu ka tyaag, Kuntī ka mantra, Gāndhārī ke 101 ghade, janm, 1.107–1.115), phir A09… film ke order mein.
+14. **A08 likha gaya (20 Dec):** shaap aur janm (`03_Screenplays/1A/A08_Shaap_aur_Janm.md`). Kiṃdama ka shaap (1.109), Pāṇḍu ka tyaag aur Śataśṛṅga (1.110–1.111), Kuntī ka mantra (1.113), Yudhiṣṭhira, Gāndhārī ke sau kuṇḍ, "ek hi din" (Bhīma aur Duryodhana), siyaaron ki cheekh, Arjuna aur aakaash-vaani, aur jodwaan (1.107, 1.114–1.115). Ab 1A 0:00 se 0:44 tak likhi hai. CE ke hisaab se sudhaar: Gāndhārī ne garbh "girāya" (*pātayām āsa*, 1.107.11), "maara" nahi (Ganguli ka shabd); sau kuṇḍ, ek sau ek garbh; siyaar Dhṛtarāṣṭra ke sawaal par roye, janm par nahi (1.107.28); sher se Kuntī sirf dari (1.114.12), Pāṇḍu ka sher maarna star *1209 hai, isliye `PAN_B` se dhanush hataya. Locations shaahi banaye: `LOC_SHATASHRINGA` (Himavat ka sau shikharon wala punya parvat), `LOC_STOREROOM` (surakshit kaksh, pehre ke saath), `LOC_WOMENS_QUARTERS` (shaahi antaḥpura). Vyuṣitāśva aur Śvetaketu ki kahaniyaan extended cut mein.
+
+**Agla kadam:** A09 (vasant: Pāṇḍu ki mṛtyu, Mādrī ki chita, ṛṣi bachchon ko Hāstinapura laate hain, antim sanskaar; 1.116–1.118), phir A10… film ke order mein.
 
 **आपकी तरफ़ से अभी बाकी:**
 - CE की उलझनें (दोनों Story Design फ़ाइलों का सेक्शन 7)।
@@ -170,7 +172,7 @@ The full trailer scene list for both films is in the private file `past_decision
 2. ⏭ Gemini reconciliation — **skipped** (19 Dec). Gemini only reviews drafts.
 3. ✅ Design registers (19 Dec).
 4. ✅ Story Design Document 1A/1B with a beat/drop map (19 Dec).
-5. ▶ **Screenplay:** Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. **A01–A07 are written** (19–20 Dec): 1A from 0:00 to 0:36. The Captain locked the register (see 3.7). Next: A08, A09… in film order.
+5. ▶ **Screenplay:** Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. **A01–A08 are written** (19–20 Dec): 1A from 0:00 to 0:44. The Captain locked the register (see 3.7). Next: A09, A10… in film order.
 6. Fact-check index, then the QR verification video.
 7. Trailer script v1, second by second.
 
@@ -216,14 +218,14 @@ The full trailer scene list for both films is in the private file `past_decision
 | Scene spines, 716 cards, every verse covered | `01_Research/04_Scene_Spine_P01-04/` + `check_coverage.py` | Done |
 | Design registers: characters and ages, props/chariots/banners, sets, creatures, reusable kits, generated reuse lists | `05_Design_Registers_P01-04/` + `tools/build_registers.py` | Done |
 | Story Design Document 1A/1B: sequences, beat/drop maps, characters, mirrors, series tables, CE knots, not-shown lists | `06_Story_Design_P01-04/` + `tools/check_story.py` | Done |
-| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **Started:** A01–A07 (0:00–0:36) |
+| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **Started:** A01–A08 (0:00–0:44) |
 
 ### 5. Next step: the screenplay
 
-The Story Design Documents are done, and the Captain confirmed the lengths and the long Nala and Rāma mirrors (19 Dec 2026). A04 was written first as the tone sample; then A01, A02, A03, A05, A06 and A07. 1A is written from 0:00 to 0:36.
+The Story Design Documents are done, and the Captain confirmed the lengths and the long Nala and Rāma mirrors (19 Dec 2026). A04 was written first as the tone sample; then A01, A02, A03, A05, A06, A07 and A08. 1A is written from 0:00 to 0:44.
 
 1. **The tone is locked** (3.7): register B, and the one Sanskrit line is the vow.
-2. **Write the rest of 1A in film order:** A08, A09… One file per sequence, in the same shape as A01–A07:
+2. **Write the rest of 1A in film order:** A09, A10… One file per sequence, in the same shape as A01–A08:
    - the screenplay;
    - a table showing where each verse of its range is used;
    - the fact-check index of its spoken lines;
@@ -326,6 +328,13 @@ done
    - **Two tellings can disagree on a small fact.** Who named Vasuṣeṇa: the couple (1.104.15) or the twice-born (3.293.12). Word the line so it is true to both ("he was named"), and report the knot.
    - **Prop and character matching in the registers is by word.** Card text such as "he bows" matched bows-and-arrows, "no garland" matched garlands, and "crown" matched Arjuna's kirīṭa. Check the G1 and G3 diffs after every card edit.
    - **Keep the heading citations exact.** A heading tag like `[CE 1.102.1–23]` hides the verses left out; list only the verses on screen.
+15. **More from A08 (20 Dec):**
+   - **Ganguli's verbs can change a fact.** "Struck her womb" is his; the CE has *pātayām āsa*, "made it fall" (1.107.11). Vyāsa's "What hast thou done?" is *kim idaṃ te cikīrṣitam*, "what do you mean to do?" (1.107.14). Check every strong verb in the e-text, and fix the bibles and notes that copied it.
+   - **Check every star number you put on a card** against `Supp01_UR.txt`. AD-14-08 had three wrong numbers (Phālguna is *1217, the Nivātakavacas *1221, Pāśupata *1222).
+   - **Who hears what, and when.** The jackals howl at the end of Dhṛtarāṣṭra's question (1.107.28), not at the birth; the braying at birth is *1142. Put an omen exactly where the CE puts it.
+   - **Dense CE speech must be trimmed to screen time.** The first A08 draft was 888 words for 8 minutes; aim for spoken words to fill about 65–70% of the time (about 2.3 words a second), and send the rest to the extended cut.
+   - **The screenplay checker's speaker regex has no Ṅ.** Write speaker names without it (for example "THE ASCETICS (CH_SHATASHRINGA_SAGES)").
+   - **A film note can trip the registers.** "Kuntī does not speak of Karṇa" put AD-14-09 in Karṇa's appearance list. Word negative notes without the name, or put them in a ⚠ line.
 
 ### 9. Private files (not in this public repo)
 

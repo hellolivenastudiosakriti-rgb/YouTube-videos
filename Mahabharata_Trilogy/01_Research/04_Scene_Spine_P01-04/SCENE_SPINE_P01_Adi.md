@@ -749,12 +749,16 @@ Karṇa's birth and his gift of the armour are told twice in the CE. The Ādi gi
 - Film: in the CE Pāṇḍu is already a forest-dweller before the curse. Dhṛtarāṣṭra holds the sacrifices and sends the supplies (1.106.5, 11). Pāṇḍu's ascetic look (PAN_B) starts only after the curse (1.110.30–31).
 - No lines: 1.106 has no speech.
 
-**AD-13-08 · Gāndhārī strikes her womb; the 101 pots** · `MAIN` · CE 1.107.1–24
-- Gāndhārī pleases a hungry, tired Vyāsa and asks for 100 sons (1.107.7–8). She carries for two years (1.107.9).
-- She hears Kuntī has a son and, without Dhṛtarāṣṭra's knowledge, strikes her womb (1.107.10–11). A lump of flesh "like an iron ball" comes out (1.107.12).
+**AD-13-08 · Gāndhārī's womb; a hundred pots, a hundred and one embryos** · `MAIN` · CE 1.107.1–24
+- Gāndhārī pleases a hungry, tired Vyāsa and asks for 100 sons like her husband (1.107.7–8). She carries for two years (1.107.9).
+- She hears Kuntī has a son "radiant as the young sun" and, without Dhṛtarāṣṭra's knowledge, with great effort makes her womb fall (*sodaraṃ pātayām āsa*, 1.107.10–11; Ganguli has "struck her womb", changed 20 Dec). A lump of flesh "like an iron ball" comes out, and she begins to throw it away (1.107.12).
+- Narration note: two years with the garbha; she hears of Kuntī's son (1.107.9–10).
+- Lines (CE): Vyāsa: "Saubaleyī, what is this you wish to do?" (1.107.14). Gāndhārī: "Hearing Kuntī's eldest born, like the sun, in great grief I made this belly fall. You granted me a hundred sons, and this lump of flesh is born for a hundred sons" (1.107.15–16). Vyāsa: "It is so; it will never be otherwise; I have never spoken an untruth, even in jest. A hundred pots full of ghee; sprinkle this lump with cold water" (1.107.17–18).
 - Vyāsa: 100 pots of ghee, cold water; the lump splits into 101 pieces the size of a thumb joint, kept in guarded places and opened after a like span (1.107.18–22).
 - Duryodhana is the first of them; Yudhiṣṭhira is older by birth (1.107.24).
 - Film: the boon comes from Vyāsa here and from Hara at 1.103.9. Both are CE; one line can hold both.
+- Film (A08): A08.6. No messenger brings the news; the CE has no speaker for it (1.107.10). The pots are a hundred, the embryos a hundred and one (1.107.18–20).
+- ⚠ Not CE: "the princes rose from the pots one day after another" (*1139); Duḥśalā's birth story (App. 63).
 
 **AD-13-09 · The jackals howl** · `MAIN` · CE 1.107.25–33
 - As soon as the son is born, Dhṛtarāṣṭra calls many brāhmaṇas, Bhīṣma and Vidura (1.107.25).
@@ -764,25 +768,32 @@ Karṇa's birth and his gift of the armour are told twice in the CE. The Ādi gi
 - He refuses from love (1.107.33).
 - ⚠ Not CE: the newborn braying like an ass, with asses, vultures, jackals and crows answering, winds and fires (*1142); a rain of blood (*1143); "dark, tawny-eyed, will end the kṣatriyas" (*1147); Pāṇḍu's grief inserted here (*1135).
 - Film: the omen comes when the father asks about the throne, not at the moment of birth.
+- Film (A08): A08.7, SET@41. The jackals are heard round the city, in all directions (1.107.28). The child stays in his arms (1.107.33).
 
 **AD-13-10 · Yuyutsu, Duḥśalā, the hundred names** · `MENTION` · CE 1.107.34–37, 1.108
 - 100 sons within a month, and one daughter (1.107.34). A vaiśyā woman attends Dhṛtarāṣṭra during the long pregnancy: Yuyutsu, "karaṇa" (1.107.35–36). Duḥśalā (1.107.37).
 - The list of the hundred: Duryodhana, Yuyutsu, Duḥśāsana … Duḥśalā the 101st (1.108). Duḥśalā is given to Jayadratha of Sindhu with Saubala's consent (1.108.18).
 - ⚠ Not CE: Gāndhārī wishing for a daughter; Duḥśalā's birth story (App. 63).
+- Film (A08): a caption at the end of A08.9 (1.107.34–37; 1.108.14).
 
 **AD-13-11 · Kiṃdama's curse** · `MAIN` · CE 1.109
 - Pāṇḍu shoots a mating buck and doe with five arrows (1.109.6). The buck is a ṛṣi's son with his wife, both in deer form (1.109.7).
-- Lines (CE): Pāṇḍu cites Agastya's hunt (1.109.14–15). The deer: he does not blame the hunting, only that Pāṇḍu should have waited (1.109.18–19).
-- His name is Kiṃdama; he mated as a deer from shame before men (1.109.26). It is not brāhmaṇa-murder, since Pāṇḍu did not know (1.109.27).
-- Lines (CE): the curse: you will die in union with your beloved, and she will follow you into death (1.109.28–29).
-- ⚠ Not CE: the "animals have pleasure without shame" verses (*1163).
+- Lines (CE): Pāṇḍu: "Killing deer is like killing enemies, for kings; do not blame me, deer" (1.109.12); he cites Agastya's hunt (1.109.14–15). Kiṃdama: "I do not blame you for killing deer; you should have waited for the mating to end" (1.109.18–19).
+- Lines (CE): Kiṃdama: "I am Kiṃdama, a muni matchless in tapas; ashamed before men I mated as a deer" (1.109.26). "It will not be brāhmaṇa-murder for you, since you did not know" (1.109.27).
+- Lines (CE): the curse: you will die in union with your beloved, and she will follow you into death (1.109.28–29). "As I was brought to sorrow in joy, so sorrow will come to you in joy" (1.109.30).
+- ⚠ Not CE: the "animals have pleasure without shame" verses (*1163); small additions (*1159–*1162).
 - Film: the curse already names Mādrī's fate.
+- Film (A08): A08.1, HOOK@36. The film keeps 1.109.12, 18, 26–30; the rest of the argument is extended cut.
 
 **AD-13-12 · Pāṇḍu renounces** · `MAIN` · CE 1.110
 - Lines (CE): "My father died young of lust (1.110.3); Vyāsa begot me in his field (1.110.4)." A vow of solitary mendicancy (1.110.6–21), including: "one cuts my arm with an adze, another anoints it with sandal — I will think of neither" (1.110.14).
 - Lines (CE): Kuntī and Mādrī: take us into the forest-dwellers' life, or we give up our lives today (1.110.26–28). He accepts (1.110.29–35).
 - He gives his crest-jewel, ornaments and the wives' jewels to brāhmaṇas (1.110.36–37). The attendants wail and return; Dhṛtarāṣṭra grieves (1.110.39–41).
+- Lines (CE): Pāṇḍu: "Go to Nāgapura and say: Pāṇḍu has gone forth to the forest" (1.110.37).
+- From here his look is the forest-dweller's: lean, bark cloth, a skin, matted hair (*cīracarmajaṭādhara*, 1.110.30–31).
 - Route: Nāgasabha → Caitraratha → Vāriṣeṇa → over Himavat → Gandhamādana → Indradyumna lake → Haṃsakūṭa → Śataśṛṅga, where he becomes an ascetic (1.110.42–45).
+- ⚠ Not CE: a crown, necklace and belt among the gifts (*1167); his chariots, weapons and armour given away too (*1168); Dhṛtarāṣṭra finds no joy in bed or seat (*1170).
+- Film (A08): A08.2, QUIET@37. The route is a montage with the CE names as a caption.
 
 ---
 
@@ -793,11 +804,14 @@ Karṇa's birth and his gift of the armour are told twice in the CE. The Ādi gi
 - Lines (CE): "There is no door to heaven for the sonless" (1.111.11). Of the four debts he is free of three, not the debt to the ancestors (1.111.12–15). "As I was made in my father's field, how can offspring come in mine?" (1.111.17).
 - The ascetics, with divine sight, foresee godlike children (1.111.18–20).
 - In private, to Kuntī (1.111.22): the twelve kinds of sons (1.111.27–29); lesser men seek a son from a superior in distress (1.111.30–31); Śāradaṇḍāyanī chose a perfected brāhmaṇa at a crossroads at night and bore three sons (1.111.33–35). "Do the same with a brāhmaṇa great in tapas" (1.111.36).
-- ⚠ Not CE: the new-moon journey to Brahmā's assembly (*1171–*1172); Śāradaṇḍāyanī as Kuntī's sister Śrutasenā (*1183).
+- Lines (CE): the ascetics: "Lands no bird crosses; only the wind goes there, and the siddhas. How will the princesses not sink? Do not go" (1.111.9–10). The ascetics: "With divine sight we know you have offspring, godlike, sinless" (1.111.18). Pāṇḍu to Kuntī: "My power to beget is destroyed by the deer's curse" (1.111.26); "by my order, quickly, from a brāhmaṇa great in tapas" (1.111.36).
+- ⚠ Not CE: the new-moon journey to Brahmā's assembly (*1171–*1172); Śāradaṇḍāyanī as Kuntī's sister Śrutasenā (*1183); Pāṇḍu calls both wives (*1181).
+- Film (A08): A08.3 and the start of A08.4. The twelve kinds of sons and Śāradaṇḍāyanī are extended cut.
 
 **AD-14-02 · Kuntī refuses** · `MAIN` · CE 1.112.1–5, 1.112.34
 - Lines (CE): "Do not say this to me. You beget sons on me; not even in my mind would I go to another man" (1.112.2–5).
 - Lines (CE): after her story: "You too can beget on me by the power of your tapas" (1.112.34).
+- Film (A08): A08.4 keeps 1.112.2, 5; 1.112.34 goes with the tale to the extended cut.
 
 **AD-14-03 · Vyuṣitāśva and Bhadrā** · `EXT` · CE 1.112.6–33
 - Kuntī's tale. King Vyuṣitāśva of Puru's line; Indra got drunk on soma at his sacrifice. He loved his wife Bhadrā Kākṣīvatī, became lust-mad and died of consumption (1.112.15–17).
@@ -809,42 +823,55 @@ Karṇa's birth and his gift of the armour are told twice in the CE. The Ādi gi
 - The rules: a wife who strays sins as if killing an embryo (1.113.17); so does a husband who strays from a faithful wife (1.113.18); so does a wife who refuses when her husband appoints her for offspring (1.113.19).
 - Madayantī went to Vasiṣṭha at Saudāsa's order and bore Aśmaka (1.113.21–22). Lines (CE): "And we ourselves were born of Kṛṣṇa Dvaipāyana" (1.113.23). "What the husband says, dharma or not, must be done" (1.113.27).
 - Pāṇḍu raises his folded hands to his head to beg her (1.113.29).
+- Lines (CE): Pāṇḍu: "This añjali I raise to my head before you; be gracious. Through you may I reach the state of those who have sons" (1.113.29–30).
 - ⚠ Not CE: "fire is never sated with fuel… women's lust" (*1189); the backstory of the old brāhmaṇa (App. 64–65); a misplaced daṇḍanīti passage (App. 66).
+- Film (A08): A08.4 keeps 1.113.23, 29–30; the Śvetaketu tale (1.113.2–22) is extended cut.
 
 **AD-14-05 · Kuntī reveals the mantra** · `MAIN` · CE 1.113.30–43
 - Lines (CE): Kuntī: Durvāsas's mantra — "whichever god you call, willing or unwilling, will come under your power" (1.113.32–35); "its time has come" (1.113.36).
 - Lines (CE): Pāṇḍu: call Dharma today; then no adharma touches us, the world will call it right, and the son will be the most dharmic of the Kurus (1.113.39–41).
+- Lines (CE): Kuntī: "Which god shall I call?" (1.113.38). Kuntī: "So be it" (1.113.43).
 - She circumambulates him (1.113.43).
 - ⚠ In the CE she tells Pāṇḍu nothing about Karṇa. Do not add it.
+- ⚠ Not CE: Kuntī: "it is a great adharma for women when the husband begs" (*1195); "call a god or a worthy brāhmaṇa" (*1197); Pāṇḍu: "you are the nurse of the line" (*1198).
 
 **AD-14-06 · Yudhiṣṭhira** · `MAIN` · CE 1.114.1–7
 - When Gāndhārī's pregnancy is a year old, Kuntī calls Dharma (1.114.1) and unites with him, "who bore a yoga-form" (1.114.3).
-- Birth at noon, in the eighth muhūrta, Abhijit (1.114.4).
+- Birth at noon, in the eighth muhūrta, Abhijit, the moon in Indra's asterism (1.114.4).
+- Narration note: "When Gāndhārī's garbha was a year old, Kuntī called Dharma" (1.114.1).
 - Lines (CE): the bodiless voice: best of the bearers of dharma … Yudhiṣṭhira (1.114.5–7).
+- ⚠ Not CE: Dharma in a sun-bright vimāna, laughing, "what shall I give you?" (*1200–*1201); "truthful, he will be king of the earth" (*1202). Ganguli's "seventh month (Kārtika), the fifth of the bright fortnight" is not in 1.114.4.
 
 **AD-14-07 · Bhīma; the rock shatters** · `MAIN` · CE 1.114.8–14
 - Lines (CE): Pāṇḍu: "Kṣatriyas put strength first; choose a strong son" (1.114.8). Vāyu → Bhīma; the voice: "best of the strong" (1.114.9–10).
 - Kuntī, startled by a tiger, jumps up; the sleeping baby falls from her lap and shatters the rock into a hundred pieces (1.114.11–13).
-- Bhīma and Duryodhana are born on the same day (1.114.14).
-- ⚠ Not CE: Pāṇḍu shooting the tiger (*1209).
+- Bhīma and Duryodhana are born on the same day (1.114.14). Narration note: "On the day Bhīma was born, Duryodhana was born too" (1.114.14).
+- The child is "compact as a vajra" (1.114.13). "Not even scratched" is Ganguli's, not the CE's.
+- ⚠ Not CE: Kuntī at a lake on the tenth day, a tiger from a cave, Pāṇḍu shooting it with three arrows (*1209); Pāṇḍu always armed to guard his family, and Bhīma's birth asterism (*1210); Vāyu riding a deer (*1205–*1206); the kings of the world wet themselves in fear (*1207).
+- Film (A08): A08.7, cut against AD-13-09.
 
 **AD-14-08 · Arjuna: the sky-voice** · `MAIN` · CE 1.114.15–63
 - Pāṇḍu wants a son "best in the world" (1.114.15). Kuntī keeps a one-year vow; Pāṇḍu stands on one foot and turns with the sun (1.114.19–21). Indra's promise (1.114.22–23). Arjuna is born (1.114.27).
-- Lines (CE): the voice (Vāyu says it in the sky, 1.114.36): equal of Kārtavīrya and Śibi; like Viṣṇu to Aditi; he will subdue Madras, Kurus, Kekayas, Cedis, Kāśis, Karūṣas; at Khāṇḍava he will feed Agni the fat of all creatures; three horse sacrifices with his brothers; equal of Jāmadagnya; he will win all divine weapons and restore the lost fortune (1.114.29–35).
+- Lines (CE): Indra: "I will give you a son famed in the three worlds… the destroyer of all enemies" (1.114.22–23).
+- Lines (CE): the voice (Vāyu says it in the sky, 1.114.36): equal of Kārtavīrya and Śibi; like Viṣṇu to Aditi; he will subdue Madras, Kurus, Kekayas, Cedis, Kāśis, Karūṣas; at Khāṇḍava he will feed Agni the fat of all creatures; three sacrifices (*trīn medhān*) with his brothers; equal of Jāmadagnya; he will win all divine weapons and restore the lost fortune (1.114.29–35).
 - Gods, sages, gandharvas (Tumburu, Nārada…), apsarases (Urvaśī the 11th), Ādityas, Rudras, nāgas and Garuḍa's kin gather (1.114.37–62).
-- ⚠ Not CE: Pāśupata and the Nivātakavacas in the prophecy (*1217, *1221); naming him for the Phālguna month (*1222).
+- ⚠ Not CE: the Nivātakavacas, Hiraṇyapura and Pulomā's sons in the prophecy (*1221); the Pāśupata (*1222); naming him for the Phālguna month (*1217); the royal ancestors receive the child (*1229); the gods tell Pāṇḍu he is free of his debt (*1231).
+- Film (A08): A08.8, HOOK@43. The voice keeps 1.114.29, 32, 35.
 - Film: the sky-voice is a trailer line (it foretells Khāṇḍava, the climax of Ādi).
 
 **AD-14-09 · "Not a fourth"** · `MAIN` · CE 1.114.64–66
 - Pāṇḍu, greedy for sons, asks her again (1.114.64).
 - Lines (CE): Kuntī: "Not even in distress. With a fourth a woman is loose (cāriṇī), with a fifth a whore (bandhakī)" (1.114.65).
+- Film (A08): A08.9. Kuntī says nothing here of her first son by the Sun, and the film adds no look or flash to hint at him.
 
 **AD-14-10 · The twins; "I was cheated"** · `MAIN` · CE 1.115
 - Lines (CE): Mādrī, privately to Pāṇḍu: "I don't grieve at Gāndhārī's hundred; I grieve that, equal to Kuntī, I am sonless" (1.115.1–6).
 - Pāṇḍu asks Kuntī to "carry Mādrī across as on a raft" (1.115.14). Lines (CE): Kuntī to Mādrī: "Think of a deity once" (1.115.15). Mādrī thinks of the two Aśvins: Nakula and Sahadeva (1.115.16–17).
 - The Śataśṛṅga ascetics name all five (1.115.19–21); born one year apart (1.115.21).
-- Lines (CE): asked again for Mādrī, Kuntī: "Told once, she got a pair; I was cheated. I fear she will overtake me — that is women's way. Don't ask me again; let that be my boon" (1.115.22–24).
+- Lines (CE): asked again for Mādrī, Kuntī: "Told once, she got a pair; I was cheated. I fear she will humble me (*paribhava*); that is women's way. Don't ask me again; let that be my boon" (1.115.22–24).
+- The bodiless voice: "Endowed with beauty, spirit and virtue, they will outshine others" (1.115.17–18).
 - The five, and the hundred, grow fast like lotuses (1.115.28).
+- Film (A08): A08.9 keeps Mādrī's 1.115.4, 6, Kuntī's 15 and 23–24; the voice at the twins' birth is under the music.
 - ⚠ Not CE: Kāśyapa doing the rites; Śuka son of Śaryāti teaching arms; the ages at arrival (Yudhiṣṭhira 16, Bhīma 15, Arjuna 14, twins 13); the whole year-by-year chronology; Kṛṣṇa three months older than Arjuna (all App. 67).
 
 **AD-14-11 · Spring: Pāṇḍu dies** · `MAIN` · CE 1.116.1–14

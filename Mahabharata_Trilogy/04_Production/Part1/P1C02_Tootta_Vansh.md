@@ -295,23 +295,23 @@
 - **LOC:** LOC_SHATASHRINGA (spring day), LOC_STOREROOM (lamp light), LOC_HASTINAPURA_CHAMBERS
 - **CAST:** PAN_B, KUN_B, MDR_A, GAN_B, VYA_B, DHR_A, VID_A, X_NEWBORN, X_BRAHMIN, CR_TIGER, CR_JACKAL
 - **CE:** 1.110 (renunciation); 1.114.5–14 (voices, the rock, same day); 1.107.9–33 (the pots, jackals)
-- **HOOK:** Ek hi din — jungle mein ek navjaat patthar tod deta hai; Hastinapura mein ek ghade ka dhakkan khulta hai… aur har siyaar ro padta hai.
+- **HOOK:** Ek hi din — jungle mein ek navjaat patthar tod deta hai; Hastinapura mein ek ghade ka dhakkan khulta hai… aur raja ke sawaal par har disha mein siyaar ro padte hain.
 - **MUSIC:** MUS_P1C02_G → MUS_P1C02_H
-- **SFX:** SFX_TIGER, SFX_BONE_CRACK, SFX_JACKAL, SFX_DONKEY, SFX_CROWS_VULTURES
+- **SFX:** SFX_TIGER, SFX_BONE_CRACK, SFX_JACKAL, SFX_CROWS_VULTURES
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
 | 01 | 8 | ING | PAN_B, KUN_B, MDR_A | wide — royal ornaments laid down; walking into the mountains | Pāṇḍu renounces the crown and goes to Śataśṛṅga with Kuntī and Mādrī | — | — |
 | 02 | 8 | F2V | KUN_B, X_NEWBORN | MS, noon in the hermitage | a son is born; a voice from nowhere | L01 | SFX_SKY_VOICE_BED |
-| 03 | 8 | F2V | KUN_B, X_NEWBORN | MS — a newborn asleep in her lap at a cave mouth | a tiger prowls; Kuntī leaps up — the baby slips off her lap onto the granite | — | SFX_TIGER |
-| 04 | 6 | T2V | — | 120 fps impact on stone | CRACK — the rock splits into a hundred pieces; the baby is unhurt | L02 | SFX_BONE_CRACK (stone) |
+| 03 | 8 | F2V | KUN_B, X_NEWBORN | MS — a newborn asleep in her lap on a mountain ledge (the cave is star *1209) | frightened by a tiger, Kuntī leaps up; she does not notice the sleeping baby, who falls from her lap (1.114.12) | — | SFX_TIGER |
+| 04 | 6 | T2V | — | 120 fps impact on stone | CRACK — the falling body shatters the rock into a hundred pieces (1.114.13; "unhurt" is Ganguli's, not the CE) | L02 | SFX_BONE_CRACK (stone) |
 | 05 | 6 | F2V | PAN_B | CU, staring at the rubble | wonder | — | — |
 | 06 | 8 | F2V | GAN_B | MCU — flashback: two years pregnant; a messenger whispers | "Kuntī has a son" | L03 | — |
-| 07 | 8 | F2V | GAN_B | MCU, alone, in grief, without telling her husband | she forces her womb to give up what it holds — an iron-hard mass of flesh | — | — |
+| 07 | 8 | F2V | GAN_B | MCU, alone, in grief, without telling her husband | with great effort she makes her womb fall (1.107.11) — a mass of flesh hard as an iron ball (1.107.12) | — | — |
 | 08 | 8×3 | F2V | VYA_B, GAN_B | two-shot | Vyāsa arrives | L04–L06 | — |
 | 09 | 8×2 | ING | X_SERVANT | storeroom: a hundred ghee-pots, cold water sprinkled | the mass divides into a hundred and one thumb-sized parts; lids close — tok… tok… tok… | — | lids like a funeral drum |
 | 10 | 8 | ING | DHR_A, X_NEWBORN, X_BRAHMIN | present day: a lid lifts; Dhṛtarāṣṭra holds up a baby | the first son — Duryodhana — on the same day as Bhīma | L07 | — |
-| 11 | 8×2 | T2V | CR_JACKAL | the city at dusk, rooftops | at his first cry every jackal, donkey and carrion-bird in Hastinapura howls | — | SFX_JACKAL, SFX_DONKEY, SFX_CROWS_VULTURES |
+| 11 | 8×2 | T2V | CR_JACKAL | the city at dusk, rooftops | at the end of the king's question, in every direction the flesh-eaters and jackals howl (1.107.28; the braying at his birth is star *1142) | — | SFX_JACKAL, SFX_CROWS_VULTURES |
 | 12 | 8×2 | F2V | VID_A | MCU | Vidura and the brahmins: abandon him | L08–L09 | — |
 | 13 | 8 | F2V | DHR_A | CU — the blind king holds the baby tighter | — | — | — |
 

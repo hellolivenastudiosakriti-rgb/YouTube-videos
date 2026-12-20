@@ -166,7 +166,7 @@ Intensity is one value per minute, 1–10. The beat types are:
 | A36 | 190 | 195 | The walk-out; Nārada | SA-07-14..SA-07-17 | 9 9 10 6 3 | SET@190, SET@192, HOOK@193, QUIET@194, END@195 |
 
 <!-- chart-label 15 The vow -->
-<!-- chart-label 41 101 pots · the rock -->
+<!-- chart-label 41 The hundred pots · the rock -->
 <!-- chart-label 69 Karṇa -->
 <!-- chart-label 86 Lac house -->
 <!-- chart-label 102 Draupadī -->
@@ -283,7 +283,7 @@ This sequence is an intercut, in this order:
 2. **QUIET@37:** Pāṇḍu renounces (1.110).
 3. **No door to heaven for the sonless** (1.111). Kuntī refuses (1.112), then reveals the mantra (1.113.30–43).
 4. **Yudhiṣṭhira is born** (1.114.1–7).
-5. **Hāstinapura:** Gāndhārī hears the news and, without her husband's knowledge, strikes her womb. A lump "like an iron ball" comes out (1.107.10–12). Vyāsa: a hundred pots (1.107.18–22).
+5. **Hāstinapura:** Gāndhārī hears the news and, without her husband's knowledge, with great effort makes her womb fall (*pātayām āsa*; changed 20 Dec from "strikes", which is Ganguli's word). A lump "like an iron ball" comes out (1.107.10–12). Vyāsa: a hundred pots for a hundred and one embryos (1.107.18–22).
 6. **The day Bhīma is born, the day Duryodhana is born** (1.114.14), cut against each other:
    - the baby falls from Kuntī's lap and the rock shatters into a hundred pieces (1.114.11–13);
    - Dhṛtarāṣṭra asks "will this son of mine reign after him?", and **the jackals howl** at the end of his words (1.107.26–28).
@@ -292,6 +292,12 @@ This sequence is an intercut, in this order:
 8. **The rest:** "Not a fourth" (1.114.64–66). The twins: "I was cheated" (AD-14-10). AD-13-10 (Yuyutsu, Duḥśalā, the hundred names) is a caption.
 
 - **Not CE:** the newborn braying, the blood-rain (*1142, *1143).
+- **Notes from the screenplay (20 Dec):**
+  - In the screenplay the cut runs Hāstinapura first (the pot, the question, the jackals, Vidura, the refusal at SET@41), then Śataśṛṅga (the tiger, the rock), then the narration "the same day" (1.114.14).
+  - Vyāsa's first words are "what is this you wish to do?" (*cikīrṣitam*, 1.107.14), because she was about to throw the lump away (1.107.12). Ganguli's "What hast thou done?" is not the CE.
+  - The tiger only frightens Kuntī (1.114.12); Pāṇḍu shooting it is *1209, and Pāṇḍu "always bow in hand" is *1210. The look PAN_B no longer carries a bow (1.110.30–31, 36).
+  - The two told tales, Vyuṣitāśva (1.112.6–33) and Śvetaketu (1.113.2–22), are extended cut. The screenplay is dense with CE speech (about 770 words in 8 minutes); the table-read will set the final cut.
+- **Screenplay:** `../03_Screenplays/1A/A08_Shaap_aur_Janm.md` (v1, 20 Dec).
 
 **A09 · Spring: Pāṇḍu dies (0:44–0:49)**
 - **QUIET@44:** spring. Mādrī alone follows him (1.116.5–6).

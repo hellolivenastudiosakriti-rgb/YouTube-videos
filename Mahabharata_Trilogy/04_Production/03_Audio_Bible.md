@@ -58,7 +58,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P1C02_E | The basket on the river | FLOW | THM_KARNA first statement (bansuri alone) answered by THM_KUNTI hum | 2:00 |
 | MUS_P1C02_F | Kindama | FLOW | tense forest cue, sudden stop on the arrow | 1:00 |
 | MUS_P1C02_G | Births and the split rock | FLOW | wonder cue with a sub-boom on the rock splitting | 1:30 |
-| MUS_P1C02_H | 101 pots and the jackals | FLOW | dread; THM_DURYODHANA first faint statement; lids like a funeral drum | 2:00 |
+| MUS_P1C02_H | The hundred pots and the jackals | FLOW | dread; THM_DURYODHANA first faint statement; lids like a funeral drum | 2:00 |
 | MUS_P1C02_I | Mādrī's pyre | FLOW | grief, wordless female vocalise, fire crackle | 1:30 |
 | MUS_P1C02_J | The ṛṣis vanish | FLOW | eerie suspended chord, then nothing | 1:00 |
 | MUS_P1C02_K | Satyavatī walks into the forest | FLOW | THM_GANGA as an elegy, strings only | 1:30 |

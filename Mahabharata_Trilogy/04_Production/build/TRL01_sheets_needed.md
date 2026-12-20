@@ -245,7 +245,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 ### `LOC_WOMENS_QUARTERS` — location plate
 Trailer: TRL01S03-11, TRL01S03-12
 ```text
-women's quarters: cotton hangings, low seats, a courtyard with a well, maids
+the royal antaḥpura of Hāstinapura [DESIGN, changed 20 Dec]: carved sandstone pillars, silk hangings, latticed stone screens throwing patterned light, an inner courtyard with a lotus pool, oil lamps in niches, maids
 ```
 
 ### `DUH_B` — दुःशासन · Yuvā / Sabhā · 20–35

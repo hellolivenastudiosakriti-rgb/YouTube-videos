@@ -286,7 +286,7 @@
 | VCV_A | CH_VICHITRAVIRYA | — | ~23 | P1 | single | P1C02 | fine white silk, gold diadem, white linen cloth at the mouth |
 | DSI_A | CH_DASI | — | ~20 | P1 | single | P1C02 | Ambikā's jewels over a plain cotton garment |
 | PAN_A | CH_PANDU | Rājā | ~25 | P1 | full | P1C02 | gold diadem, white silk, bow |
-| PAN_B | CH_PANDU | Vanavāsī | ~35 | P1 | full | P1C02 | short beard, bark cloth and deerskin, no crown, hunting bow |
+| PAN_B | CH_PANDU | Vanavāsī | ~35 | P1 | full | P1C02 | lean from tapas (kṛśa), matted hair (jaṭā), bark cloth (valkala, cīra) and a hide (carma) (1.110.30–31); no crown and no ornaments, all given away (1.110.36–37); a beard [DESIGN]; no bow (Pāṇḍu armed at Śataśṛṅga is star *1209–*1210; changed 20 Dec) |
 | DVS_A | CH_DURVASAS | — | ageless | P1 | single | P1C02 | bark cloth, beard and matted hair, staff (3.287.4) |
 | SUR_A | CH_SURYA | — | ageless | P1,P2 | vfx | P1C02, P2C01, P2C05, P2C08 | golden-white radiance, gold ornaments glimpsed inside the light |
 | RDH_A | CH_RADHA | — | ~25 | P1 | single | P1C02 | simple ochre cotton, on a quiet bank of the Gaṅgā (3.293.1–3) |
