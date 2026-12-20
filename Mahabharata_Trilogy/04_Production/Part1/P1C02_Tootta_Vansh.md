@@ -400,7 +400,7 @@
 
 ## P1C02S18 · EXT. RIVER STEPS — SATYAVATĪ LEAVES · ⏱ 1:30
 - **LOC:** LOC_GANGA_HASTINAPURA (dusk)
-- **CAST:** VYA_B, SVT_C, AMK_A, AML_A
+- **CAST:** VYA_B, SVT_C, AMK_A, AML_B
 - **CE:** 1.119.5–12
 - **HOOK:** Jisne yeh sab shuru kiya, woh ant dekhne se pehle chali jaati hai.
 - **MUSIC:** MUS_P1C02_K (THM_GANGA elegy)
@@ -410,7 +410,7 @@
 | 01 | 8 | ING | VYA_B, SVT_C | wide, after the śrāddha, mother and son alone on the river steps | — | — | river |
 | 02 | 8×3 | F2V | VYA_B | MCU | the warning | L01–L03 | — |
 | 03 | 8×2 | F2V | SVT_C, AMK_A | MS, palace inner room — the old queen to her daughter-in-law | the curse she has heard | L04 | — |
-| 04 | 8 | ING | SVT_C, AMK_A, AML_A | wide, three old women walking into the forest, seen from behind, veiled | Satyavatī, Ambikā and Ambālikā go | L05 | — |
+| 04 | 8 | ING | SVT_C, AMK_A, AML_B | wide, three old women walking into the forest, seen from behind, veiled | Satyavatī, Ambikā and Ambālikā go | L05 | — |
 
 **DIALOGUE**
 - L01 · VYA_B · VOX_18 · [slowly] माँ, सुख के दिन बीत गए। आगे कठोर दिन हैं — हर कल, आज से बुरा। {CE 1.119.6–7}

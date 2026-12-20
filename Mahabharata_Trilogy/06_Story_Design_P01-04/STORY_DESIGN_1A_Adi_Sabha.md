@@ -305,6 +305,13 @@ This sequence is an intercut, in this order:
 - **HOOK@46:** the two wives at the body (1.116.15–29). Mādrī: "I resisted again and again… you treat mine as yours." She mounts the pyre (1.116.31).
 - **QUIET@48:** the sages bring the orphans home; the state funeral (AD-14-13, AD-14-14).
 - **[BRIDGE] needed:** a CE knot. 1.116.31 burns Mādrī at Śataśṛṅga, but 1.117 brings "two bodies" to Hāstinapura. Proposed staging: the remains are carried home and the full rites are held at the Gaṅgā. Mark it [BRIDGE] in the screenplay.
+- **Notes from the screenplay (20 Dec):**
+  - The knot is staged without an urn: 1.118.18–20 washes and dresses the body, which "shone as if alive", so an urn would contradict the CE. The film shows each verse as it stands: a cut on the flame as Mādrī climbs (1.116.31) [BRIDGE], two covered bodies on the road (1.117.6, 30), the rites at the Gaṅgā (1.118). See section 7.
+  - Mādrī says nothing while she resists (1.116.8); the death is a cut, nothing explicit. Pāṇḍu does not remember the curse (1.116.9), so only Kiṃdama's music returns.
+  - Kuntī's first words are "I am lost!" (*hatāham*, 1.116.16). Mādrī's honesty stays whole: "I could not treat your sons as my own" (1.116.27).
+  - At the gate the hundred are "adorned with varied ornaments" (1.117.15); one silent frame of the hundred and the five [BRIDGE].
+  - The funeral (1.118) was missing from the old draft; it is now A09.5, with Kausalyā's "hā putra!" (1.118.23) and the twelve nights (1.118.30).
+- **Screenplay:** `../03_Screenplays/1A/A09_Vasant_aur_Chita.md` (v1, 20 Dec).
 
 **A10 · The boys; the river (0:49–0:53)**
 - **Satyavatī** leaves for the forest with Ambikā and Ambālikā (1.119.11–12), after Vyāsa's "Go to the forest; don't watch your line destroyed" (1.119.8). All three women leave the story here.
@@ -667,7 +674,7 @@ These cards are not in the theatrical cut, or appear there only as a mirror.
 |---|---|---|
 | A05 · AD-12-14 | Ambā: "this was my father's wish too" (1.96.48); in the Udyoga, Śālva chose her "in secret, unknown to my father" (5.171.6) | 1A follows the Ādi. Decide when Ambā's story is written for Part 2 |
 | A07 · AD-13-04 | Who names the boy Vasuṣeṇa: the couple (1.104.15) or the twice-born (3.293.12) (added 20 Dec) | A07's narration says only "he was named". Decide in 1B when VA-32-07 is written |
-| A09 · AD-14-13 | Mādrī burns at Śataśṛṅga (1.116.31), yet "two bodies" come home (1.117) | The remains are carried home; full rites at the Gaṅgā. Mark it [BRIDGE] |
+| A09 · AD-14-13 | Mādrī burns at Śataśṛṅga (1.116.31), yet "two bodies" come home (1.117) | **Staged 20 Dec (A09):** no urn, because 1.118.18–20 washes and dresses the body. A cut on the flame as she climbs [BRIDGE]; two covered bodies on the road (1.117.6, 30); the rites at the Gaṅgā (1.118). The film explains nothing; the knot goes in the QR video. The Captain can still choose another staging |
 | A16 · AD-16-11 | The decoy family is deliberate, and the CE does not comment | Play it straight; add no motive and no apology |
 | A33 · SA-06-10 | Brought after a message (2.60.15), yet dragged (2.60.16–24) | 2.60.15 is her state as she arrives, dragged. Mark it [BRIDGE] |
 | A33 · SA-06-15 | The garment multiplies with no named agent | Keep the image; show no cause |

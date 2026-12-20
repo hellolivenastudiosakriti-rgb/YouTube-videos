@@ -877,31 +877,46 @@ Karṇa's birth and his gift of the armour are told twice in the CE. The Ādi gi
 **AD-14-11 · Spring: Pāṇḍu dies** · `MAIN` · CE 1.116.1–14
 - Spring (1.116.2). Mādrī alone follows him, in a fine thin garment (1.116.5–6).
 - He seizes her by force while she struggles with all her strength (1.116.8); forgetting the curse, he dies in union (1.116.9–12). Mādrī cries out; Kuntī comes running with the children.
+- Narration note: "Seeing his five handsome sons on the mountain, guarded by the strength of his own arms, Pāṇḍu rejoiced" (1.116.1); "it was spring, the season that bewilders all beings" (1.116.2).
+- Trees named in the CE: palāśa, tilaka, mango (cūta), campaka, pāribhadraka; pools and lotus ponds (1.116.3–4).
 - ⚠ Not CE: "Arjuna's 14th year; Kuntī busy feeding brāhmaṇas" (*1245).
+- ⚠ Not CE: the longer lists of trees and bird-calls (*1246–*1254); "in the eighteenth year" (*1255); "in a moment he fell into Yama's city" (*1256). Ganguli's "Pāṇḍu felt the last might of his arms revive" is not 1.116.1.
+- Film (A09): A09.1–A09.2. Nothing explicit: the struggle is in hands and faces; the moment of death is a cut [BRIDGE]. The Kiṃdama music returns without words; Pāṇḍu does not remember the curse (1.116.9).
 
 **AD-14-12 · Two wives at the body; Mādrī chooses the fire** · `MAIN` · CE 1.116.15–31
 - Lines (CE): Mādrī: "Come alone; let the children stay there" (1.116.15).
+- Lines (CE): Kuntī: "I am lost!" (*hatāham*, 1.116.16).
 - Lines (CE): Kuntī: "I guarded him always — how did you tempt him in solitude? (1.116.18–19) You are luckier: you saw his face in joy" (1.116.21).
 - Lines (CE): Mādrī: "I resisted again and again; he would not restrain himself, as if to make fate true" (1.116.22).
 - Lines (CE): Kuntī: "I am the elder wife; I will follow him; you rise and guard the children" (1.116.23–24).
-- Lines (CE): Mādrī: "I will follow; I am not sated of desire; he died desiring me (1.116.25–26). I could not treat your sons as my own — that sin would touch me; you treat mine as yours (1.116.27–28). Burn my body with his, well covered" (1.116.29).
-- She mounts his pyre (1.116.31).
+- Lines (CE): Mādrī: "I alone will follow my husband, who never turned back (*apalāyinam*); I am not sated of desire; let the elder allow it (1.116.25). He died through desire for me (1.116.26, 28). I could not treat your sons as my own — that sin would touch me; you treat mine as yours (1.116.27–28). Burn my body with his, well covered" (1.116.29).
+- Lines (CE): Mādrī: "Be watchful over the children, and think of my good; I see nothing else to tell you" (1.116.30).
+- She mounts his pyre (1.116.31): he is already on it, in the fire (*citāgnistham*). The CE does not say who built or lit it.
 - ⚠ Not CE: the sons' laments (App. 68); the sages trying to stop her, Mādrī's farewell, cremation by Kāśyapa (App. 69).
+- ⚠ Not CE: Kuntī faints; Pāṇḍu's body bathed, adorned and laid on a bed (*1263); Mādrī: "I cannot live without my husband" (*1260); "be equal to my sons" (*1261); "fate drove him" (*1258); the sons' water-rites and the ascetics' rites at Śataśṛṅga (*1264, *1265).
+- Film (A09): A09.2–A09.3. The pyre is seen already burning, with Pāṇḍu on it. The cut on the flame as she climbs is a [BRIDGE]; see AD-14-13.
 
 **AD-14-13 · The sages bring the orphans home** · `MAIN` · CE 1.117
 - The sages decide to give the boys to Bhīṣma and Dhṛtarāṣṭra (1.117.1–5) and set out at once with the wives, sons and the body (1.117.6). Kuntī thinks the long road short (1.117.7). Vardhamāna gate (1.117.8).
 - At dawn the whole city pours out, all four varṇas mingled without rivalry (1.117.10–12): Bhīṣma, Somadatta, Bāhlika, Dhṛtarāṣṭra, Vidura, Satyavatī, Kausalyā, Gāndhārī, and the hundred led by Duryodhana (1.117.13–15). Bhīṣma offers the kingdom to the sages (1.117.18).
-- Lines (CE): the eldest sage names each boy's divine father (1.117.21–24); "Pāṇḍu died 17 days ago" (1.117.27); "Mādrī entered the fire when he was on the pyre" (1.117.28); "here are their two bodies" (1.117.30).
+- The sages first complete Pāṇḍu's *avabhṛtha*, the closing rite (1.117.1; the CE does not describe it). An hour after sunrise the city comes out (1.117.10); the hundred are "adorned with varied ornaments" (1.117.15). All the Kurus with their purohitas salute the sages with their heads and sit near them (1.117.16–17).
+- Lines (CE): the eldest sage, with matted hair and a deerskin (*jaṭājinī*, 1.117.19): Pāṇḍu left for Śataśṛṅga (1.117.20); he names each boy's divine father (1.117.21–24); "Pāṇḍu died 17 days ago" (1.117.27); "Mādrī entered the fire when he was on the pyre" (1.117.28); "here are their two bodies, and their sons, with their mother; take them in" (1.117.30).
 - The sages vanish like a gandharva-city (1.117.32–33).
 - ⚠ Not CE: Arjuna as Nara, half of Viṣṇu (*1276); the Rājasūya prophecy (*1277).
-- Film: the CE text itself has a knot. 1.116.31 burns Mādrī at Śataśṛṅga, yet 1.117.6/30 bring "two bodies" and 1.118 cremates them again. Decision needed, e.g. remains carried home in an urn, full rites at the Gaṅgā. Mark the chosen staging [BRIDGE].
+- ⚠ Not CE: the porters announce them (*1270); foot-water and arghya (*1272); the sages' longer retelling and prophecies (*1273–*1275, *1278–*1281); the extra charges to Bhīṣma (*1282–*1285); "sādhu, sādhu" (*1286). Ganguli: "Somadatta or Valhika" (the CE names two men, 1.117.13); "(the unburnt portions of) their bodies" is his gloss; "the citizens returned to their homes" is not 1.117.33.
+- Film (A09, 20 Dec): the CE text has a knot. 1.116.31 has Mādrī climb onto the burning pyre at Śataśṛṅga, yet 1.117.6 and 1.117.30 bring "their two bodies" home, and 1.118.18–22 washes, dresses and burns them at the Gaṅgā. The film shows the CE as it stands and adds nothing to explain it: A09.3 cuts on the flame as she climbs [BRIDGE]; A09.4 shows two covered bodies (covered, as she asked, 1.116.29); A09.5 shows the rites at the Gaṅgā. No urn, no "unburnt portions". The knot is listed in the screenplay for the QR video.
 
 **AD-14-14 · The state funeral** · `MAIN` · CE 1.118
 - Lines (CE): Dhṛtarāṣṭra to Vidura: royal rites for Pāṇḍu and especially Mādrī; Kuntī to honour her; Mādrī's body so covered "that neither wind nor sun may see it" (1.118.3); "Pāṇḍu is not to be mourned — five heroic sons" (1.118.4).
 - Procession with white umbrella and yak-tails (1.118.10); cremation on the Gaṅgā bank (1.118.16). The body, washed and dressed in white, "shone as if alive" (1.118.20).
+- Royal priests bring the fires out of the city (1.118.6); the bier is adorned with garlands and covered with cloth (1.118.7–8); men give away gems by hundreds (1.118.11); sacrificers in white walk ahead with the fires (1.118.13); thousands of all four varṇas follow, weeping (1.118.14). At the bank: water from golden pots, white sandal with black aloe, white garments of local weave (1.118.18–20).
+- Lines (CE): the people: "Leaving us in endless sorrow, making us lordless, where will our lord, the king, go?" (1.118.15).
+- Lines (CE): Kausalyā: "Hā, hā, putra!" (1.118.23).
 - Kausalyā (Ambālikā) cries "hā putra!" and falls (1.118.23). Even the animals cry (1.118.25).
 - The Pāṇḍavas and the citizens sleep on the ground; the city is joyless for 12 nights (1.118.28–30).
 - ⚠ Not CE: darbha effigies (*1289).
+- ⚠ Not CE: the bier hung with pearls, coral and gems (*1290–*1291); women with loose hair beating their breasts (*1292); Bāhlika, Somadatta and Bhūriśravas embracing (*1294); the horse-sacrifice fire (*1296); deodar, guggulu, lac and pots of ghee on the pyre (*1297–*1298); one pit, separate piṇḍas (*1302). Ganguli: the animals cry at "the lamentations of Kunti"; the CE names no one there (1.118.25).
+- Film (A09): A09.5. Mādrī stays covered from the first frame to the fire (1.118.3).
 
 ---
 

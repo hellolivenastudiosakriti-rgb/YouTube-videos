@@ -235,7 +235,7 @@
 | SAH_G | CH_SAHADEVA | Rāja | 47–54 | P2,P3 | full | P2C06–P2C07, P3C09–P3C10 | white-and-ochre silk, close beard |
 | SAH_H | CH_SAHADEVA | War | 48 | P1,P2,P3 | full | P1C01 (cold open), P2C08, P3C01–P3C02, P3C07–P3C08 | bronze armour, sword, bow |
 | SAH_I | CH_SAHADEVA | Mahāprasthāna | ~86 | P3 | full | P3C10 | white hair, bark garments |
-| DUR_A | CH_DURYODHANA | Bālaka | 12–13 | P1 | full | P1C02–P1C03 | sturdy watchful boy, black hair, fine cotton with gold edges |
+| DUR_A | CH_DURYODHANA | Bālaka | 12–13 | P1 | full | P1C02–P1C03 | sturdy watchful boy, black hair, fine cotton with gold edges, varied gold ornaments (1.117.15; added 20 Dec) |
 | DUR_B | CH_DURYODHANA | Yuvā | 17–22 | P1 | full | P1C03–P1C04 | beard coming in, red-and-black silk, gold armlets, mace |
 | DUR_C | CH_DURYODHANA | Yuvarāja (Sabhā era) | 23–36 | P1 | full | P1C04, P1C06–P1C07 | thick moustache and short beard, jewelled diadem, crimson-and-black silk, heavy gold ornaments |
 | DUR_D | CH_DURYODHANA | Rājā (forest years, Udyoga) | 37–49 | P2,P3 | full | P2C01, P2C04–P2C08, P3C10 | moustache with grey, jewelled diadem, black-and-gold silk, a gold serpent ornament on the armlet |
@@ -282,6 +282,7 @@
 | AMB_B | CH_AMBA | Tapasvinī | ~22 | P2 | full | P2C08 | emaciated, matted hair, bark cloth, ash, burning eyes |
 | AMK_A | CH_AMBIKA | — | ~20 | P1 | group:GRP_KASHI | P1C02 | bridal silk at Kāśī; white widow's silk at the niyoga |
 | AML_A | CH_AMBALIKA | — | ~18 | P1 | group:GRP_KASHI | P1C02 | bridal silk at Kāśī; white widow's silk at the niyoga |
+| AML_B | CH_AMBALIKA | Kausalyā, Rājamātā | ~50 | P1 | single | P1C02 | Pāṇḍu's mother, named Kausalyā at his funeral (1.117.14; 1.118.23); white widow's silk, grey in the braid, no ornaments [DESIGN, added 20 Dec: the CE gives no look] |
 | SLV_A | CH_SHALVA | — | ~30 | P1,P2 | single | P1C02, P2C01, P2C08 | bronze armour, red cloak |
 | VCV_A | CH_VICHITRAVIRYA | — | ~23 | P1 | single | P1C02 | fine white silk, gold diadem, white linen cloth at the mouth |
 | DSI_A | CH_DASI | — | ~20 | P1 | single | P1C02 | Ambikā's jewels over a plain cotton garment |
@@ -293,7 +294,7 @@
 | ADH_A | CH_ADHIRATHA | Young sārathi | ~30 | P1 | single | P1C02 | cotton wrap, leather belt, whip |
 | ADH_B | CH_ADHIRATHA | Vṛddha | ~55 | P1 | single | P1C04 | upper cloth slipping, sweating, walking stick, grey beard |
 | MDR_A | CH_MADRI | — | ~24 | P1 | full | P1C02 | silk at court; forest cotton at Śataśṛṅga; flowers in her hair at the stream |
-| RSS_A | CH_RISHI_SHATASHRINGA | — | ~80 | P1 | single | P1C02 | bark cloth, staff |
+| RSS_A | CH_RISHI_SHATASHRINGA | — | ~80 | P1 | single | P1C02 | the eldest of the sages (vṛddhatama), matted hair and a deerskin (jaṭājinī, 1.117.19; changed 20 Dec); a staff [DESIGN] |
 | DUH_A | CH_DUHSHASANA | Bālaka | ~12 | P1 | single | P1C03 | white cotton, mud |
 | DUH_B | CH_DUHSHASANA | Yuvā / Sabhā | 20–35 | P1,P2 | full | P1C04, P1C07, P2C04, P2C07 | red-and-black silk, gold ornaments, sword |
 | DUH_C | CH_DUHSHASANA | War | ~48 | P3 | full | P3C03, P3C06, P3C10 | bronze armour, sword, mace |
@@ -470,7 +471,7 @@
 | X_KALINGA | Kaliṅga host | P3 | Kaliṅga soldiers with elephants |
 | X_WIDOW | Kuru widows | P2,P3 | women in white with loose hair, searching the field |
 | X_ABHIRA | Cowherd robbers | P3 | rough cowherd raiders with staffs and slings |
-| X_KAURAVA_BOYS | The hundred boys | P1 | many boys of 10–13 in fine cotton |
+| X_KAURAVA_BOYS | The hundred boys | P1 | many boys of 10–13 in fine cotton, adorned with varied ornaments (bhūṣitā bhūṣaṇaiś citraiḥ, 1.117.15; added 20 Dec) |
 | X_NEWBORN | Newborns | P1,P3 | swaddled newborns (generic) |
 | X_NISHADA | Forest people | P1 | Niṣāda men and boys |
 | X_CRAFTSMAN | Builders | P1 | masons, carpenters, lapidaries |

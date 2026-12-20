@@ -46,7 +46,7 @@
 | P1C02S15 | EXT. ŚATAŚṚṄGA — ARJUNA AND THE TWINS (MONTAGE) | 0:45 | LOC_SHATASHRINGA | KUN_B MDR_A PAN_B X_NEWBORN | 1.114.27–38; 1.115 |  |
 | P1C02S16 | EXT. ŚATAŚṚṄGA STREAM — SPRING — PĀṆḌU'S DEATH | 2:00 | LOC_SHATASHRINGA | PAN_B MDR_A KUN_B | 1.116.1–31 | Shaap sach hota hai — aur do patniyon mein faisla: chita par kaun jaayegi? |
 | P1C02S17 | EXT. ROAD TO / GATES OF HASTINAPURA — THE ṚṢIS | 1:45 | LOC_HASTINAPURA_CITY | RSS_A KUN_C YUD_A BHM_A ARJ_A NAK_A SAH_A BHS_C DHR_B VID_B X_RISHI X_CITIZEN | 1.117.1–33 (17 days 1.117.27; two bodies 1.117.30; they vanish 1.117.32–33) | Paanch ladke shahar mein aate hain — aur unhe laane wale hawa mein gayab ho jaate hain. |
-| P1C02S18 | EXT. RIVER STEPS — SATYAVATĪ LEAVES | 1:30 | LOC_GANGA_HASTINAPURA | VYA_B SVT_C AMK_A AML_A | 1.119.5–12 | Jisne yeh sab shuru kiya, woh ant dekhne se pehle chali jaati hai. |
+| P1C02S18 | EXT. RIVER STEPS — SATYAVATĪ LEAVES | 1:30 | LOC_GANGA_HASTINAPURA | VYA_B SVT_C AMK_A AML_B | 1.119.5–12 | Jisne yeh sab shuru kiya, woh ant dekhne se pehle chali jaati hai. |
 | P1C02S19 | EXT. HASTINAPURA PALACE ROOF — DUSK (CHAPTER HOOK) | 0:30 | LOC_HASTINAPURA_CITY | DUR_A YUD_A BHM_A ARJ_A NAK_A SAH_A | CREATIVE (sets up 1.119.14–27) | (chapter end) Ek baalak ki aankhon mein pehli baar nafrat. |
 
 ## P1C03 · विष और अंगूठा — भाग १, अध्याय ३ (≈47:00 – 70:35) — 23:35 · 236 clips (134 auto alt-takes)
