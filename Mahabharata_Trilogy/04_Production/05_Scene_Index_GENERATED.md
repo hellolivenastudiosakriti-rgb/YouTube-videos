@@ -2,7 +2,7 @@
 
 | Part | Chapters | Runtime | Clips to generate (incl. auto alt-takes) | VO characters (ElevenLabs) |
 |---|---|---|---|---|
-| भाग १ — प्रतिज्ञा और सभा | 7 | 180 min 35 s | 1785 | 33,680 |
+| भाग १ — प्रतिज्ञा और सभा | 7 | 180 min 35 s | 1784 | 34,105 |
 | भाग २ — वन और शंख | 8 | 185 min 05 s | 1812 | 45,002 |
 | भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | 10 | 238 min 05 s | 2417 | 97,958 |
 | ट्रेलर (Trailer) | 1 | 2 min 54 s | 4 new + 64 film clips pulled | 0 new (25 lines cut from film takes) |
@@ -46,18 +46,18 @@
 | P1C02S15 | EXT. ŚATAŚṚṄGA — ARJUNA AND THE TWINS (MONTAGE) | 0:45 | LOC_SHATASHRINGA | KUN_B MDR_A PAN_B X_NEWBORN | 1.114.27–38; 1.115 |  |
 | P1C02S16 | EXT. ŚATAŚṚṄGA STREAM — SPRING — PĀṆḌU'S DEATH | 2:00 | LOC_SHATASHRINGA | PAN_B MDR_A KUN_B | 1.116.1–31 | Shaap sach hota hai — aur do patniyon mein faisla: chita par kaun jaayegi? |
 | P1C02S17 | EXT. ROAD TO / GATES OF HASTINAPURA — THE ṚṢIS | 1:45 | LOC_HASTINAPURA_CITY | RSS_A KUN_C YUD_A BHM_A ARJ_A NAK_A SAH_A BHS_C DHR_B VID_B X_RISHI X_CITIZEN | 1.117.1–33 (17 days 1.117.27; two bodies 1.117.30; they vanish 1.117.32–33) | Paanch ladke shahar mein aate hain — aur unhe laane wale hawa mein gayab ho jaate hain. |
-| P1C02S18 | EXT. RIVER STEPS — SATYAVATĪ LEAVES | 1:30 | LOC_GANGA_HASTINAPURA | VYA_B SVT_C AMK_A AML_B | 1.119.5–12 | Jisne yeh sab shuru kiya, woh ant dekhne se pehle chali jaati hai. |
+| P1C02S18 | EXT. RIVER STEPS — SATYAVATĪ LEAVES | 1:30 | LOC_GANGA_HASTINAPURA | VYA_B SVT_C AMK_B AML_B | 1.119.5–12 | Jisne yeh sab shuru kiya, woh ant dekhne se pehle chali jaati hai. |
 | P1C02S19 | EXT. HASTINAPURA PALACE ROOF — DUSK (CHAPTER HOOK) | 0:30 | LOC_HASTINAPURA_CITY | DUR_A YUD_A BHM_A ARJ_A NAK_A SAH_A | CREATIVE (sets up 1.119.14–27) | (chapter end) Ek baalak ki aankhon mein pehli baar nafrat. |
 
-## P1C03 · विष और अंगूठा — भाग १, अध्याय ३ (≈47:00 – 70:35) — 23:35 · 236 clips (134 auto alt-takes)
+## P1C03 · विष और अंगूठा — भाग १, अध्याय ३ (≈47:00 – 70:35) — 23:35 · 235 clips (134 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
 | P1C03S01 | EXT. PALACE GROUNDS — DAYS (MONTAGE) | 1:15 | LOC_PALACE_GROUNDS | BHM_A DUR_A DUH_A YUD_A ARJ_A NAK_A SAH_A X_KAURAVA_BOYS | 1.119.14–27 | Bhīma ke liye khel hai. Duryodhana ke liye yudh. |
-| P1C03S02 | EXT. PRAMĀṆAKOṬI, GAṄGĀ BANK — DAY → NIGHT | 1:45 | LOC_PRAMANAKOTI | BHM_A DUR_A DUH_A X_KAURAVA_BOYS X_SERVANT | 1.119.29–34 | Ek daawat jo maut ka jaal hai. |
-| P1C03S03 | UNDERWATER / EXT. RIVERBANK — NIGHT — ELEVATION #2 | 1:15 | LOC_PRAMANAKOTI | BHM_A DUR_A | 1.119.34–35 (Nāgaloka is NOT CE — App. I.72–73) | Dil ki dhadkan dheemi hoti hai… phir aankhein khulti hain. |
-| P1C03S04 | EXT. PAVILION — ANOTHER NIGHT — THE COBRAS | 0:50 | LOC_PRAMANAKOTI | BHM_A CR_COBRA X_SERVANT | 1.119.36–38 |  |
-| P1C03S05 | INT. DINING HALL — DAY — KĀLAKŪṬA | 1:15 | LOC_PALACE_KITCHEN | BHM_A YUY_A YUD_A ARJ_A DUR_A VID_B KUN_C X_SERVANT | 1.119.39–43 | Zeher ki thaali — aur ek dushman ka bhai jo dost nikalta hai. |
+| P1C03S02 | EXT. PRAMĀṆAKOṬI, GAṄGĀ BANK — DAY → NIGHT | 1:45 | LOC_PRAMANAKOTI | BHM_A DUR_A X_KAURAVA_BOYS X_SERVANT | 1.119.28–34; 1.55.10 | Ek daawat jo maut ka jaal hai. |
+| P1C03S03 | UNDERWATER / EXT. RIVERBANK — NIGHT — ELEVATION #2 | 1:15 | LOC_PRAMANAKOTI | BHM_A | 1.119.34–35 (Nāgaloka is NOT CE — App. I.72–73) | Dil ki dhadkan dheemi hoti hai… phir aankhein khulti hain. |
+| P1C03S04 | INT. A SLEEPING ROOM — NIGHT — THE SNAKES | 0:50 | LOC_HASTINAPURA_CHAMBERS | BHM_A CR_COBRA X_CHARIOTEER | 1.119.36–38 |  |
+| P1C03S05 | INT. DINING HALL — DAY — KĀLAKŪṬA | 1:15 | LOC_PALACE_KITCHEN | BHM_A YUY_A YUD_A ARJ_A DUR_A VID_B X_SERVANT | 1.119.39–43 | Zeher ki thaali — aur ek dushman ka bhai jo dost nikalta hai. |
 | P1C03S06 | EXT. PLAYING FIELD — THE BALL IN THE WELL | 1:45 | LOC_PALACE_GROUNDS | DRO_B YUD_A BHM_A ARJ_A DUR_A NAK_A SAH_A X_KAURAVA_BOYS | 1.122.12–20 | Ek dubla-patla brāhmaṇ hansta hai — aur saare raajkumaar chup. |
 | P1C03S07 | INT. BHĪṢMA'S HALL — DROṆA'S STORY AND HIS PRICE | 2:00 | LOC_HASTINAPURA_COURT | DRO_B BHS_C DRO_A DRU_A DRU_B KPI_A ASW_A ARJ_B YUD_B BHM_B DUR_B X_KAURAVA_BOYS | 1.121–1.122 (Aśvatthāman's cry 1.121.14; Drupada's insult 1.122.1–11, 38; the secret task 1.122.41–44) | Guru ek vachan maangta hai — sirf ek shishya haan kehta hai. |
 | P1C03S08 | EXT. DROṆA'S ĀŚRAMA — THE FOREST BOY | 1:30 | LOC_DRONA_ASHRAMA LOC_SAL_FOREST | EKL_A DRO_C | 1.123.10–14, 21 | Jise guru ne thukra diya, woh mitti ke guru se seekhta hai. |
@@ -455,4 +455,4 @@
 | TRAILER-SIL | 4 | 0:00 |
 | ElevenLabs SFX defined (of which seamless loops) | 144 (45) | — |
 | Voices defined (VOX) | 109 | — |
-| Dialogue + narration lines | 1358 | 176,640 characters for TTS/STS |
+| Dialogue + narration lines | 1356 | 177,065 characters for TTS/STS |

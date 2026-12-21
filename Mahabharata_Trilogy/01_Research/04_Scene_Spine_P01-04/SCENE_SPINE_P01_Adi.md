@@ -923,34 +923,48 @@ Karṇa's birth and his gift of the armour are told twice in the CE. The Ādi gi
 ## Act 15 · Satyavatī's exit → Karṇa crowned king of Aṅga (CE 1.119–1.126)
 
 **AD-15-01 · Satyavatī leaves for the forest** · `MAIN` (short) · CE 1.119.1–12
-- Pāṇḍu's śrāddha (1.119.1–2).
-- Lines (CE): Vyāsa to his mother: "The happy times are past; each day will be worse; the earth's youth is gone (1.119.6–7). Go to the forest; don't watch your line destroyed" (1.119.8).
-- Lines (CE): Satyavatī to Ambikā: "By your son's bad policy the Bhāratas will perish" (1.119.9).
-- Satyavatī, Ambikā and Ambālikā go to the forest, do tapas and die (1.119.11–12).
-- ⚠ Not CE: the prophecy of mutual slaughter (App. 70).
-- Film: all three women leave the story here.
+- Pāṇḍu's śrāddha, given by the kṣattā (Vidura), the king and Bhīṣma with their kin (1.119.1). Kurus and chief brāhmaṇas are fed by thousands; heaps of gems and the best villages are given (1.119.2). The citizens take the purified Pāṇḍavas into the city (1.119.3); town and country grieve for Pāṇḍu as for their own kin (1.119.4).
+- Lines (CE): Vyāsa to his mother: "The happy times are past; hard times are at hand; each tomorrow worse; the earth's youth is gone (1.119.6). A terrible time will come, full of deceit and many faults, with dharma, rites and right conduct lost (1.119.7). Go, take up renunciation, live disciplined in a tapovana; do not see the terrible destruction of your own line" (1.119.8). He speaks at the śrāddha's end, seeing the people in grief (1.119.5).
+- Lines (CE): Satyavatī to Ambikā: "By your son's bad policy, it is said, the Bhāratas will perish with their followers, and the grandsons too; so we have heard (1.119.9). Let us take this Kausalyā, stricken with grief for her son, and go to the forest, if you agree" (1.119.10). First she agrees to Vyāsa (*tathā*) and goes in (1.119.9).
+- Lines (CE): Ambikā: "So be it" (*tathā*, 1.119.11).
+- Satyavatī takes leave of Bhīṣma and goes to the forest with both daughters-in-law (1.119.11). They do very hard tapas, leave their bodies and reach the goal they wished (1.119.12).
+- Narration (CE): "Those queens did very hard tapas, left their bodies and went to the goal they wished" (1.119.12).
+- ⚠ Not CE: the prophecy of mutual slaughter (App. 70); the purohitas doing the rites, one cooking for each śākhā (*1303–*1304); "the earth will not survive the Kurus' misrule" (*1305). Ganguli: "Bhishma and Kunti" give the śrāddha (the CE: the kṣattā, the king and Bhīṣma, 1.119.1); "the deeds of your grandsons" (the CE: your son's bad policy, 1.119.9); "in thy old age" is not in 1.119.8.
+- Film (A10): A10.1. All three women leave the story here. Ambikā needs an older look (AMK_B, 21 Dec).
 
 **AD-15-02 · Bhīma the bully** · `MAIN` · CE 1.119.13–23
-- The Pāṇḍavas receive the rites and grow up in their father's house (1.119.13).
-- Bhīma beats the Dhārtarāṣṭras at racing, hitting targets, eating and throwing dust. He grabs their heads and knocks them together, drags them by the feet, holds ten under water till half-dead, kicks trees so they fall with the fruit (1.119.14–21).
-- "Out of childishness, not malice" (1.119.23).
+- The Pāṇḍavas receive the Vedic rites and grow up in comfort in their father's house (1.119.13). Playing with the Dhārtarāṣṭras there, they excel at every kind of children's play (1.119.14).
+- Bhīma beats all the Dhārtarāṣṭras at speed, hitting targets, eating and dust-throwing (*pāṃsuvikarṣaṇa*, 1.119.15). In *kākanilīyana* (a hiding play) he seizes them in glee by the heads and makes them fight (1.119.16). Alone he crushes all 101 without much effort (1.119.17). He seizes them by the feet, throws them down and drags them on the ground, crying, with knees, heads and eyes scraped (1.119.18). In the water he holds ten under with his arms and lets them go half-dead (1.119.19). When they climb a tree for fruit, he kicks it; they fall with the fruit (1.119.20–21). They never beat him at wrestling, speed or exercise (1.119.22).
+- Narration (CE): "Playing with the Dhārtarāṣṭras in their father's house, the Pāṇḍavas excelled at every kind of children's play" (1.119.14). "Never at wrestling, speed or exercise did the boys get the better of Vṛkodara (1.119.22). So, vying with them, he stood very much in their displeasure, out of childishness, not with malice" (*bālyān na drohacetasā*, 1.119.23).
+- ⚠ Not CE: broken legs, thighs, backs, heads and hips when they fall from the tree (*1306–*1307). Ganguli: "pulled them by the hair" (the CE: by the heads, 1.119.16); "some had their knees broken, some their heads, and some their shoulders" (the CE: knees, heads and eyes scraped, 1.119.18).
+- Film (A10): A10.2, a montage. Every image is one of 1.119.15–21; nothing worse is shown.
 
 **AD-15-03 · Pramāṇakoṭi: tied and thrown into the river** · `MAIN` · CE 1.119.24–35
-- Knowing Bhīma's famous strength, Duryodhana shows his malice (1.119.24). His plan: kill Bhīma by trickery, then imprison Arjuna and Yudhiṣṭhira and rule (1.119.26–27).
-- Water-sport pavilions of cloth at Pramāṇakoṭi (1.119.29–30). After the play they feast. Bhīma, exhausted, lies on the bank overcome with drowsiness, like one dead (1.119.32–33).
-- Duryodhana ties him with creeper-ropes and throws him into the deep water (1.119.34). He wakes, breaks the bonds and comes out (1.119.35).
+- Knowing Bhīma's famous strength, Duryodhana shows his ill-will (1.119.24). Fallen from dharma, out of delusion and greed for power, an evil thought is born in him (1.119.25).
+- Lines (CE): Duryodhana, in his mind: "This Vṛkodara, Kuntī's son, best of the strong, the middle son of Pāṇḍu: let him be killed by trickery (1.119.26). Then his younger brother (Arjuna), and the eldest, Yudhiṣṭhira, I will bind by force and rule the earth" (1.119.27). It is a resolve (*niścaya*, 1.119.28); he does not say it aloud.
+- He watches always for an opening (1.119.28). For water-play he has large, varied pavilions of cloth and blankets made (1.119.29). At a spot at Pramāṇakoṭi, after the play, all in clean clothes and well adorned, they slowly eat food rich in every wish (1.119.30). At day's end, tired, they choose to stay in the pleasure-houses (1.119.31).
+- Bhīma, wearier than the rest from carrying the boys at the water-play, climbs onto that spot to sleep (1.119.32). In a cool place, tired and *madavimohita* (dazed by *mada*; the CE does not say from what), he sleeps without moving, like one dead (1.119.33).
+- Duryodhana slowly binds him with creeper-nooses and drops him from the bank into the deep, fearsomely fast water (1.119.34). Bhīma wakes, cuts all the bonds and rises from the water (1.119.35).
+- The river is the Gaṅgā, and Duryodhana then goes back to the city (1.55.10; 3.13.74).
 - ⚠ Not CE: poisoned food at the picnic (App. 71); the descent to Nāgaloka, Āryaka, Vāsuki, the eight jars of nectar, "strength of a thousand / ten thousand elephants", the 8-day sleep, Kuntī and Vidura's worried talk, Yudhiṣṭhira's "keep silent" (App. 72–73, *1312–*1313); spikes planted in the water (App. 73).
-- Film: no nāga kingdom. His strength is his own, shown at birth (AD-14-07).
+- ⚠ Not CE: the plan "throw him asleep into the Gaṅgā from the city garden" (*1308); flags on the houses, and a house named *udakakrīḍana* (*1309–*1310); "asleep at Pramāṇakoṭi, in the Gaṅgā" in this adhyāya (*1311; the CE names the Gaṅgā only in 1.55.10 and 3.13.74); he sleeps again on the bank and Duryodhana despairs at dawn (*1313); head against head with some of them (*1314). Ganguli prints App. 71–72 as main text: Duryodhana's invitation and Yudhiṣṭhira's yes, elephants and chariots, the poisoned feast, the Nāga kingdom, eight jars; "under the influence of the poison" (the CE: *madavimohita*, 1.119.33); "white habiliments" (the CE: clean clothes, 1.119.30).
+- Film (A10): A10.3. No nāga kingdom. His strength is his own, shown at birth (AD-14-07). No wine cup: the CE does not say what the *mada* was.
 
 **AD-15-04 · The snakes** · `MAIN` · CE 1.119.36–38
-- While Bhīma sleeps, Duryodhana has furious venomous snakes bite him on every vital spot; the fangs cannot pierce his skin.
-- He wakes, kills them, and kills Duryodhana's favourite charioteer with a backhand blow.
+- Again, while Bhīma sleeps, Duryodhana has him bitten on all his limbs and vital points by angry, sharp-fanged, very venomous snakes (1.119.36). Elsewhere the CE calls them black snakes (*kṛṣṇasarpa*, 1.55.12; 3.13.76).
+- The fangs, even on the vital points, cannot pierce his skin, because it is so hard; he is broad-chested (*sāratvāt pṛthuvakṣasaḥ*, 1.119.37).
+- He wakes, crushes all the snakes, and kills his dear charioteer with a backhand blow (*sārathiṃ cāsya dayitam apahastena jaghnivān*, 1.119.38). "His" is Duryodhana, who had the snakes set on him.
+- Narration (CE): "The fangs, though they fell on his vital points, did not pierce his skin (1.119.37). Waking, Bhīma crushed all the snakes, and killed his dear charioteer with a backhand blow" (1.119.38).
+- ⚠ Not CE: "on another day" (*1315); "the charioteer went to Yama's abode" (*1317). Ganguli leaves out 1.119.36–38: his snakes are the Nāgas of App. 72.
+- Film (A10): A10.4. The CE does not say where he slept, who let the snakes loose, or why the charioteer was there; the film shows none of it.
 
 **AD-15-05 · The poison; Yuyutsu; Vidura's silence** · `MAIN` · CE 1.119.39–43
-- Fresh kālakūṭa poison in his food. Yuyutsu, the vaiśyā's son, warns the Pārthas; Bhīma eats it and digests it without effect (1.119.39–41).
-- Duryodhana, Karṇa and Śakuni try many ways (1.119.42). The Pāṇḍavas know, but on Vidura's advice they say nothing (1.119.43).
-- ⚠ Not CE: Kṛpa appointed teacher here (*1321).
-- Film: Yuyutsu's first act of conscience; he crosses sides in the war (later parva, not yet verified here).
+- Again he has poison put in Bhīmasena's food: kālakūṭa, fresh, sharp, gathered, hair-raising (1.119.39). The CE does not say who put it in.
+- The vaiśyā's son (Yuyutsu, 1.107.35–36) tells the Pārthas, for their good. Bhīma eats it and digests it without any change (1.119.40–41). The CE gives no words for the warning.
+- Narration (CE): "So Duryodhana, Karṇa and Śakuni Saubala tried by many means to kill the Pāṇḍavas" (1.119.42). "The Pāṇḍavas knew all of it, but revealed nothing, keeping to Vidura's counsel" (1.119.43).
+- 1.55.9 and 3.13.72–73 tell the same three attempts in another order: poison first, then the river, then the snakes. The film follows 1.119.
+- ⚠ Not CE: Vidura gives the Pārthas counsel (*1316; the CE's 1.119.43 says only that they kept to it); Duryodhana plotting with Śakuni, sleepless day and night (*1318–*1319); "the Pāṇḍavas did not know" (*1320); Kṛpa appointed teacher here (*1321–*1323). Ganguli prints Kṛpa's appointment as main text.
+- Film (A10): A10.4. Yuyutsu's first act of conscience; he crosses sides in the war (later parva, not yet verified here). Vidura's counsel is shown without words.
 
 **AD-15-06 · Kṛpa and Kṛpī: born in the reeds** · `EXT` (Kṛpa's role as teacher is MAIN) · CE 1.120
 - Śaradvat Gautama was born with arrows and won weapons by tapas. Indra sends the apsaras Jālapadī; in a single garment she makes his bow fall; he holds firm but his seed falls unnoticed on a clump of reeds → twins (1.120.2–13).

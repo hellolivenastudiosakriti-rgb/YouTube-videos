@@ -400,23 +400,23 @@
 
 ## P1C02S18 · EXT. RIVER STEPS — SATYAVATĪ LEAVES · ⏱ 1:30
 - **LOC:** LOC_GANGA_HASTINAPURA (dusk)
-- **CAST:** VYA_B, SVT_C, AMK_A, AML_B
+- **CAST:** VYA_B, SVT_C, AMK_B, AML_B
 - **CE:** 1.119.5–12
 - **HOOK:** Jisne yeh sab shuru kiya, woh ant dekhne se pehle chali jaati hai.
 - **MUSIC:** MUS_P1C02_K (THM_GANGA elegy)
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | VYA_B, SVT_C | wide, after the śrāddha, mother and son alone on the river steps | — | — | river |
+| 01 | 8 | ING | VYA_B, SVT_C | wide, at the śrāddha's end, the grieving people on the river steps; Vyāsa goes to his mother (1.119.5) | — | — | river |
 | 02 | 8×3 | F2V | VYA_B | MCU | the warning | L01–L03 | — |
-| 03 | 8×2 | F2V | SVT_C, AMK_A | MS, palace inner room — the old queen to her daughter-in-law | the curse she has heard | L04 | — |
-| 04 | 8 | ING | SVT_C, AMK_A, AML_B | wide, three old women walking into the forest, seen from behind, veiled | Satyavatī, Ambikā and Ambālikā go | L05 | — |
+| 03 | 8×2 | F2V | SVT_C, AMK_B, AML_B | MS, palace inner room — the old queen to her daughter-in-law; Kausalyā is in the room (*imām*, 1.119.10) | what she has heard | L04 | — |
+| 04 | 8 | ING | SVT_C, AMK_B, AML_B | wide, three old women walking into the forest, seen from behind, veiled | Satyavatī, Ambikā and Ambālikā go | L05 | — |
 
 **DIALOGUE**
-- L01 · VYA_B · VOX_18 · [slowly] माँ, सुख के दिन बीत गए। आगे कठोर दिन हैं — हर कल, आज से बुरा। {CE 1.119.6–7}
-- L02 · VYA_B · VOX_18 · पृथ्वी का यौवन चला गया। {CE 1.119.7}
-- L03 · VYA_B · VOX_18 · [gently] वन चली जाओ… इस कुल का भयानक विनाश अपनी आँखों से मत देखना। {CE 1.119.8}
-- L04 · SVT_C · VOX_21B · [old, cracked] अंबिके… तुम्हारे पुत्र की दुर्नीति से भरत, अपने बंधु-बांधवों सहित, नष्ट होंगे — पोते भी। ऐसा हमने सुना है। चलो — अपनी शोक-पीड़ित बहन को लेकर वन चलें। {CE 1.119.9–10}
+- L01 · VYA_B · VOX_18 · [slowly] सुख के दिन बीत गए। कठोर दिन सामने खड़े हैं। हर आने वाला कल, आज से बुरा होगा। {CE 1.119.6}
+- L02 · VYA_B · VOX_18 · पृथ्वी का यौवन चला गया। …छल से भरा… एक भयानक समय आएगा। {CE 1.119.6–7}
+- L03 · VYA_B · VOX_18 · [gently] त्याग अपनाकर जाओ… संयम से तपोवन में रहो। अपने इस कुल का भयानक विनाश, तुम अपनी आँखों से मत देखना। {CE 1.119.8}
+- L04 · SVT_C · VOX_21B · [old, cracked] अंबिके… तुम्हारे पुत्र की दुर्नीति से, भरतवंशी अपने सब संबंधियों सहित नष्ट हो जाएँगे… पोते भी। ऐसा हमने सुना है। …तो इस कौसल्या को, जो पुत्र-शोक से पीड़ित है, साथ लेकर हम वन चलें… यदि तुम मानो। {CE 1.119.9–10}
 - L05 · VAI_A (V.O.) · VOX_00 · सत्यवती अपनी बहुओं के साथ वन में गईं… और घोर तप करके देह छोड़ गईं। {CE 1.119.11–12}
 
 ---

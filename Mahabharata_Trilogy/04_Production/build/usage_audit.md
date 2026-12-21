@@ -14,11 +14,13 @@ Har look / extra / creature / location ka asli istemaal (CAST + shot tables) vs 
 ## Creatures: 0 never used, 0 with wrong PARTS
 
 
-## Locations: 0 never used, 0 with wrong PARTS
+## Locations: 0 never used, 1 with wrong PARTS
 
+* `LOC_ASHVAMEDHA` PARTS P1,P3 → P3
 
-## Audio: 0 scene cues never placed · 0 SFX never used · 0 voices never used
+## Audio: 1 scene cues never placed · 0 SFX never used · 0 voices never used
 
+* cue `MUS_P1C02_L` not placed in any scene
 
 ## Trailer: 0 sheets or places the film itself does not use
 

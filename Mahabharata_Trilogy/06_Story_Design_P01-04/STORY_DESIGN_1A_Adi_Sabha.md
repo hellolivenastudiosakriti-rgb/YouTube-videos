@@ -318,6 +318,14 @@ This sequence is an intercut, in this order:
 - **Bhīma the bully:** "out of childishness, not malice" (1.119.23).
 - **HOOK@51 · Pramāṇakoṭi:** Bhīma, asleep "like one dead", is tied with creepers and thrown into the river. He breaks the bonds and comes out (1.119.33–35). Then the snakes, then the poison (AD-15-04, AD-15-05): Yuyutsu warns, Bhīma digests it, and on Vidura's advice the Pāṇḍavas say nothing (1.119.39–43).
 - **Not CE:** Nāgaloka and the nectar (App. 72–73). His strength is his own: see the rock in A08.
+- **Notes from the screenplay (21 Dec):**
+  - The CE's three attempts come in this order: the river, the snakes, the poison (1.119.34–41). 1.55.9–12 and 3.13.72–76 tell them as poison, river, snakes; the film follows 1.119.
+  - The feast has no poison (that is App. 71), and there is no wine: Bhīma sleeps *madavimohita* (1.119.33), and the CE does not say from what. Duryodhana binds him alone (1.119.34). The river is the Gaṅgā (1.55.10; 3.13.74).
+  - Duryodhana's plan is a thought (*niścaya*, 1.119.28), heard "मन में". Yuyutsu and Vidura have no CE words here; the film gives them none (1.119.40, 43).
+  - The snakes are black (*kṛṣṇasarpa*, 1.55.12); no hands are shown letting them loose. The charioteer killed with a backhand is Duryodhana's (1.119.38).
+  - Karṇa is named among the plotters (1.119.42), seen only as a shadow; his face is held for A12.
+  - Satyavatī's words to Ambikā ("your son's bad policy", 1.119.9) and Ambikā's "so be it" (1.119.11) were missing from the old draft; the śrāddha (1.119.1–4) too.
+- **Screenplay:** `../03_Screenplays/1A/A10_Pramanakoti.md` (v1, 21 Dec).
 
 **A11 · Droṇa (0:53–0:58)**
 - **AD-15-06:** Kṛpa, a 15-second mirror (born in the reeds).

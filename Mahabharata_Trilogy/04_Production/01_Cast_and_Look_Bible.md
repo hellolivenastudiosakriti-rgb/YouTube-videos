@@ -281,6 +281,7 @@
 | AMB_A | CH_AMBA | Kāśī princess | 17 | P1,P2 | full | P1C02, P2C08 | red-and-gold bridal silk, gold ornaments, jasmine in the braid |
 | AMB_B | CH_AMBA | Tapasvinī | ~22 | P2 | full | P2C08 | emaciated, matted hair, bark cloth, ash, burning eyes |
 | AMK_A | CH_AMBIKA | — | ~20 | P1 | group:GRP_KASHI | P1C02 | bridal silk at Kāśī; white widow's silk at the niyoga |
+| AMK_B | CH_AMBIKA | Rājamātā | ~55 | P1 | single | P1C02 | Dhṛtarāṣṭra's mother, who says "so be it" and goes to the forest (1.119.11); dusky skin as before (1.96.54); white widow's silk, grey in the braid, no ornaments [DESIGN, added 21 Dec: the CE gives no look] |
 | AML_A | CH_AMBALIKA | — | ~18 | P1 | group:GRP_KASHI | P1C02 | bridal silk at Kāśī; white widow's silk at the niyoga |
 | AML_B | CH_AMBALIKA | Kausalyā, Rājamātā | ~50 | P1 | single | P1C02 | Pāṇḍu's mother, named Kausalyā at his funeral (1.117.14; 1.118.23); white widow's silk, grey in the braid, no ornaments [DESIGN, added 20 Dec: the CE gives no look] |
 | SLV_A | CH_SHALVA | — | ~30 | P1,P2 | single | P1C02, P2C01, P2C08 | bronze armour, red cloak |
@@ -455,7 +456,7 @@
 | X_SERVANT | Male servants | P1,P2,P3 | servants with water-pots, fans, torches |
 | X_SOLDIER_KURU | Kaurava infantry | P1,P2,P3 | foot soldiers in red-and-black cloth, leather and bronze, spears and shields |
 | X_SOLDIER_PANDAVA | Pāṇḍava infantry | P1,P2,P3 | foot soldiers in white-and-ochre cloth, leather and bronze, spears and bows |
-| X_CHARIOTEER | Sūtas | P3 | charioteers in short cotton, leather wrist guards, whips |
+| X_CHARIOTEER | Sūtas | P1,P3 | charioteers in short cotton, leather wrist guards, whips |
 | X_CHARIOT_WARRIOR | Generic mahārathas | P1 | armoured chariot archers with banners |
 | X_YADAVA | Dvārakā folk | P1,P2,P3 | Yādava men and women in bright coastal silks |
 | X_GANDHARVA_WARRIOR | Gandharva host | P2 | beautiful warriors in silver armour and pale silks |
@@ -490,7 +491,7 @@
 | CR_SUPRATIKA | Bhagadatta's elephant | P3 | colossal old bull elephant, painted tusks, chain armour |
 | CR_DEER_KINDAMA | Kindama and his mate | P1 | a stag and a doe in a spring forest |
 | CR_TIGER | Tiger at Śataśṛṅga | P1 | Himalayan tiger prowling at a cave mouth |
-| CR_COBRA | Black cobras | P1 | black cobras |
+| CR_COBRA | Black cobras | P1 | black snakes (*kṛṣṇasarpa*, 1.55.12), angry, sharp-fanged and very venomous (1.119.36) |
 | CR_CROCODILE | Crocodiles | P1 | mugger crocodiles in shallow water |
 | CR_DOG_HUNT | The servant's dog | P1 | lean village hunting dog |
 | CR_DOG_DHARMA | The dog at Mahāprasthāna | P3 | lean patient dog, tawny, intelligent eyes |

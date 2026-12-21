@@ -6,23 +6,23 @@ Source: `01_Cast_and_Look_Bible.md` · generator: `tools/mbx.py census`
 | | भाग १ | भाग २ | भाग ३ | **पूरी त्रयी (unique)** |
 |---|---|---|---|---|
 | Named characters / beings (on screen) | 85 | 65 | 77 | **144** |
-| …of which speaking (own voice ID) | 58 | 51 | 41 | **94** |
-| Looks (age + costume states) | 140 | 93 | 99 | **257** |
-| **Reference sheets to make** (group sheet = 1) | 133 | 89 | 93 | **241** |
+| …of which speaking (own voice ID) | 57 | 51 | 41 | **94** |
+| Looks (age + costume states) | 141 | 93 | 99 | **258** |
+| **Reference sheets to make** (group sheet = 1) | 134 | 89 | 93 | **242** |
 | VFX design boards (no face sheet) | 1 | 2 | 0 | **2** |
-| Extras crowd-type sheets | 19 | 22 | 20 | **33** |
+| Extras crowd-type sheets | 20 | 22 | 20 | **33** |
 | Creature / animal / emblem sheets | 16 | 10 | 18 | **29** |
 | Tier T1 characters | 18 | 18 | 18 | **18** |
 | Tier T2 characters | 32 | 30 | 33 | **52** |
 | Tier T3 characters | 35 | 17 | 26 | **74** |
 
-**Grand total reference images (characters + extras + creatures): 303** (+ 2 VFX design boards).
+**Grand total reference images (characters + extras + creatures): 304** (+ 2 VFX design boards).
 
 ## 2. Production order — sheets that must exist BEFORE each part starts
 
 | Part | New character sheets | Carried over from earlier parts |
 |---|---|---|
-| भाग १ — प्रतिज्ञा और सभा | **133** | 0 |
+| भाग १ — प्रतिज्ञा और सभा | **134** | 0 |
 | भाग २ — वन और शंख | **59** | 30 |
 | भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | **49** | 44 |
 
@@ -30,7 +30,7 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 
 ## 3. Part-wise cast list (CHAR → looks used in that part)
 
-### भाग १ — प्रतिज्ञा और सभा — 85 characters · 140 looks · 133 sheets
+### भाग १ — प्रतिज्ञा और सभा — 85 characters · 141 looks · 134 sheets
 
 | Tier | CHAR | नाम | Looks in this part | Voice |
 |---|---|---|---|---|
@@ -90,7 +90,7 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T3 | `CH_MINISTER_OLD` | वृद्ध अमात्य | `MIN_A` | — |
 | T3 | `CH_CHITRANGADA_KURU` | चित्रांगद (कुरु-राजा) | `CKR_A` | — |
 | T3 | `CH_GANDHARVA_CHITRANGADA` | चित्रांगद (गंधर्व) | `GCH_A` | — |
-| T3 | `CH_AMBIKA` | अंबिका | `AMK_A` | — |
+| T3 | `CH_AMBIKA` | अंबिका | `AMK_A` · `AMK_B` | — |
 | T3 | `CH_AMBALIKA` | अंबालिका | `AML_A` · `AML_B` | — |
 | T3 | `CH_SHALVA` | शाल्व | `SLV_A` | VOX_U05 |
 | T3 | `CH_VICHITRAVIRYA` | विचित्रवीर्य | `VCV_A` | — |
@@ -978,10 +978,15 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 ```
 </details>
 
-<details><summary><b>CH_AMBIKA</b> — अंबिका (T3, 1 looks)</summary>
+<details><summary><b>CH_AMBIKA</b> — अंबिका (T3, 2 looks)</summary>
 
 **AMK_A · —** — part of group sheet `GRP_KASHI`
 
+**AMK_B · Rājamātā · age ~55 · P1**
+```text
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: young princess, tall, dusky skin, blue-black curling hair, red nails, delicate face, frightened eyes; Dhṛtarāṣṭra's mother, who says "so be it" and goes to the forest (1.119.11); dusky skin as before (1.96.54); white widow's silk, grey in the braid, no ornaments [DESIGN, added 21 Dec: the CE gives no look]. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; pale or very fair skin as her own colour.
+```
 </details>
 
 <details><summary><b>CH_AMBALIKA</b> — अंबालिका (T3, 2 looks)</summary>
@@ -2159,7 +2164,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 * `X_SERVANT` (P1, P2, P3) — Male servants: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: servants with water-pots, fans, torches; six varied individuals, full body.`
 * `X_SOLDIER_KURU` (P1, P2, P3) — Kaurava infantry: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: foot soldiers in red-and-black cloth, leather and bronze, spears and shields; six varied individuals, full body.`
 * `X_SOLDIER_PANDAVA` (P1, P2, P3) — Pāṇḍava infantry: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: foot soldiers in white-and-ochre cloth, leather and bronze, spears and bows; six varied individuals, full body.`
-* `X_CHARIOTEER` (P3) — Sūtas: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: charioteers in short cotton, leather wrist guards, whips; six varied individuals, full body.`
+* `X_CHARIOTEER` (P1, P3) — Sūtas: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: charioteers in short cotton, leather wrist guards, whips; six varied individuals, full body.`
 * `X_CHARIOT_WARRIOR` (P1) — Generic mahārathas: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: armoured chariot archers with banners; six varied individuals, full body.`
 * `X_YADAVA` (P1, P2, P3) — Dvārakā folk: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: Yādava men and women in bright coastal silks; six varied individuals, full body.`
 * `X_GANDHARVA_WARRIOR` (P2) — Gandharva host: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: beautiful warriors in silver armour and pale silks; six varied individuals, full body.`
@@ -2188,7 +2193,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 * `CR_SUPRATIKA` (P3) — Bhagadatta's elephant: `photoreal wildlife reference, natural light: colossal old bull elephant, painted tusks, chain armour; side, front and 3/4 views.`
 * `CR_DEER_KINDAMA` (P1) — Kindama and his mate: `photoreal wildlife reference, natural light: a stag and a doe in a spring forest; side, front and 3/4 views.`
 * `CR_TIGER` (P1) — Tiger at Śataśṛṅga: `photoreal wildlife reference, natural light: Himalayan tiger prowling at a cave mouth; side, front and 3/4 views.`
-* `CR_COBRA` (P1) — Black cobras: `photoreal wildlife reference, natural light: black cobras; side, front and 3/4 views.`
+* `CR_COBRA` (P1) — Black cobras: `photoreal wildlife reference, natural light: black snakes (*kṛṣṇasarpa*, 1.55.12), angry, sharp-fanged and very venomous (1.119.36); side, front and 3/4 views.`
 * `CR_CROCODILE` (P1) — Crocodiles: `photoreal wildlife reference, natural light: mugger crocodiles in shallow water; side, front and 3/4 views.`
 * `CR_DOG_HUNT` (P1) — The servant's dog: `photoreal wildlife reference, natural light: lean village hunting dog; side, front and 3/4 views.`
 * `CR_DOG_DHARMA` (P3) — The dog at Mahāprasthāna: `photoreal wildlife reference, natural light: lean patient dog, tawny, intelligent eyes; side, front and 3/4 views.`

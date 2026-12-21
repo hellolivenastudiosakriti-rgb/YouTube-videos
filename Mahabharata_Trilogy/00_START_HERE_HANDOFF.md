@@ -45,7 +45,9 @@
 
 15. **A09 likha gaya (20 Dec):** vasant aur chita (`03_Screenplays/1A/A09_Vasant_aur_Chita.md`). Vasant aur Pāṇḍu ki mṛtyu (1.116.1–14), do patniyon ki baat aur Mādrī ki chita (1.116.15–31), ṛṣi Vardhamāna dwaar par (1.117), aur Gaṅgā tat par antim sanskaar (1.118; purane draft mein tha hi nahi). Ab 1A 0:00 se 0:49 tak likhi hai. CE ki gaanth (Mādrī chita par chadhti hai, phir bhi "do shareer" ghar aate hain aur Gaṅgā par nehlaye jaate hain): film koi safaai nahi jodti; aag par kat [BRIDGE], do dhake shareer, phir Gaṅgā. Kalash waala sujhaav hataya, kyunki 1.118.18–20 shareer ko nehlata hai. Look Bible: naya `AML_B` (Kausalyā), `RSS_A` ko jaṭā-mṛgcharm (1.117.19), sau Kaurav gehnon mein (1.117.15). Location Bible: Vardhamāna dwaar, Gaṅgā par antim sanskaar ki jagah, Śataśṛṅga ka vasant.
 
-**Agla kadam:** A10 (Satyavatī van jaati hain; Bhīma aur Pramāṇakoṭi; saanp aur vish; 1.119), phir A11… film ke order mein.
+16. **A10 likha gaya (21 Dec):** Pramāṇakoṭi (`03_Screenplays/1A/A10_Pramanakoti.md`). Pāṇḍu ka śrāddha aur Satyavatī, Ambikā, Kausalyā ka van-gaman (1.119.1–12), Bhīma ki bachpan ki zabardasti (1.119.13–23), Duryodhana ka mann aur Pramāṇakoṭi (1.119.24–35), saanp, saarathi aur kālakūṭa (1.119.36–41), aur Duryodhana–Karṇa–Śakuni, Vidura ki salaah (1.119.42–43). Ab 1A 0:00 se 0:53 tak likhi hai. CE ke hisaab se: Nāgaloka nahi (App. 72–73), daawat mein vish nahi (App. 71), sharab nahi (*madavimohita*, mada kis cheez ka, CE nahi batata), Duryodhana akela baandhta hai, nadi Gaṅgā hai (1.55.10), saanp kaale hain (1.55.12). Yuyutsu aur Vidura ke purane draft ke shabd CE mein nahi the; film mein unke shabd nahi. Look Bible: naya `AMK_B` (Ambikā, Rājamātā), `X_CHARIOTEER` ab P1 mein bhi, `CR_COBRA` CE ke shabdon se. Location Bible: `LOC_PRAMANAKOTI` (Gaṅgā, *sthala*, mandap; paani ke andar sirf bandhan kaatna).
+
+**Agla kadam:** A11 (Kṛpa aur Kṛpī, Droṇa aur Drupada, Rāma Jāmadagnya ke astra, Drupada ka apmaan, kuen mein gend; 1.120–1.122), phir A12… film ke order mein.
 
 **आपकी तरफ़ से अभी बाकी:**
 - CE की उलझनें (दोनों Story Design फ़ाइलों का सेक्शन 7)।
@@ -174,7 +176,7 @@ The full trailer scene list for both films is in the private file `past_decision
 2. ⏭ Gemini reconciliation — **skipped** (19 Dec). Gemini only reviews drafts.
 3. ✅ Design registers (19 Dec).
 4. ✅ Story Design Document 1A/1B with a beat/drop map (19 Dec).
-5. ▶ **Screenplay:** Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. **A01–A09 are written** (19–20 Dec): 1A from 0:00 to 0:49. The Captain locked the register (see 3.7). Next: A10, A11… in film order.
+5. ▶ **Screenplay:** Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. **A01–A10 are written** (19–21 Dec): 1A from 0:00 to 0:53. The Captain locked the register (see 3.7). Next: A11, A12… in film order.
 6. Fact-check index, then the QR verification video.
 7. Trailer script v1, second by second.
 
@@ -220,14 +222,14 @@ The full trailer scene list for both films is in the private file `past_decision
 | Scene spines, 716 cards, every verse covered | `01_Research/04_Scene_Spine_P01-04/` + `check_coverage.py` | Done |
 | Design registers: characters and ages, props/chariots/banners, sets, creatures, reusable kits, generated reuse lists | `05_Design_Registers_P01-04/` + `tools/build_registers.py` | Done |
 | Story Design Document 1A/1B: sequences, beat/drop maps, characters, mirrors, series tables, CE knots, not-shown lists | `06_Story_Design_P01-04/` + `tools/check_story.py` | Done |
-| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **Started:** A01–A09 (0:00–0:49) |
+| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **Started:** A01–A10 (0:00–0:53) |
 
 ### 5. Next step: the screenplay
 
-The Story Design Documents are done, and the Captain confirmed the lengths and the long Nala and Rāma mirrors (19 Dec 2026). A04 was written first as the tone sample; then A01, A02, A03, A05, A06, A07, A08 and A09. 1A is written from 0:00 to 0:49.
+The Story Design Documents are done, and the Captain confirmed the lengths and the long Nala and Rāma mirrors (19 Dec 2026). A04 was written first as the tone sample; then A01, A02, A03, A05, A06, A07, A08, A09 and A10. 1A is written from 0:00 to 0:53.
 
 1. **The tone is locked** (3.7): register B, and the one Sanskrit line is the vow.
-2. **Write the rest of 1A in film order:** A10, A11… One file per sequence, in the same shape as A01–A09:
+2. **Write the rest of 1A in film order:** A11, A12… One file per sequence, in the same shape as A01–A10:
    - the screenplay;
    - a table showing where each verse of its range is used;
    - the fact-check index of its spoken lines;
@@ -342,6 +344,13 @@ done
    - **Do not show who did what when the CE does not say.** No one is shown lighting Pāṇḍu's pyre (App. 69's Kāśyapa and Yudhiṣṭhira are not CE), and no one stands round it.
    - **An emphatic word is not a "no".** *aham eva* is "I myself", not "नहीं…". Keep added words out of lines, even small ones.
    - **Check the Look Bible for ageing.** Ambālikā had only her ~18 look; her son's funeral needs an older one (AML_B). Look for this before each sequence with a time jump.
+17. **More from A10 (21 Dec):**
+   - **Read the other CE tellings of the same event.** 1.55.9–12 and 3.13.72–76 retell Pramāṇakoṭi: they name the Gaṅgā and the black snakes, which 1.119 does not, and they give another order. Grep the e-text for a place name before you design its set.
+   - **Ganguli can leave verses out, not only add them.** His CXXVIII has no 1.119.36–38 (the snakes on land and the charioteer), because he prints App. 72's Nāgaloka in their place.
+   - **A pronoun can need a name on screen.** *sārathiṃ cāsya dayitam* ("his dear charioteer", 1.119.38) is Duryodhana's; the voice-over says so, and the fact-check index explains why.
+   - **The registers' word lists include "game" and "die" (PR_DICE).** "Do tapas and die" had put AD-15-01 in the dice list. Use "play" and "leave their bodies" outside ⚠ lines.
+   - **Extras' descriptions go into every prompt that uses them.** Keep scene notes out of a shared row such as X_CHARIOTEER, or P3's prompts change too.
+   - **`mbx.py all` does not run the usage audit.** Run `python3 tools/mbx.py audit` too. On 21 Dec it showed two older drifts, not from A10: `LOC_ASHVAMEDHA` is in the Location Bible for P1 (1.106.5, A07) but no P1 production scene uses it, and the cue `MUS_P1C02_L` (A05) is not placed in a production scene.
 
 ### 9. Private files (not in this public repo)
 

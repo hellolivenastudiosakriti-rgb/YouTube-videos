@@ -65,7 +65,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P1C02_L | Kāśi — one against all (screenplay A05, added 19 Dec) | FLOW | THM_BHISHMA at war: pit drums and low brass under fast strings, a taut bowstring motif; at the volley of ten thousand arrows it holds one note, then bursts; it fades out on wheels and wind | 2:00 |
 | MUS_P1C03_A | Bhīma the bully | FLOW | THM_BHIMA as playful percussion | 1:00 |
 | MUS_P1C03_B | Pramāṇakoṭi — feast to drowning | FLOW | festive to sinister; underwater section slows to a heartbeat | 2:30 |
-| MUS_P1C03_C | Cobras and kālakūṭa | FLOW | creeping strings, comic release at the burp | 1:30 |
+| MUS_P1C03_C | Cobras and kālakūṭa | FLOW | creeping strings; a held silence while Bhīma eats and nothing happens (1.119.40–41) | 1:30 |
 | MUS_P1C03_D | Droṇa and the reeds | FLOW | austere cue, single plucked string, reeds clicking | 1:30 |
 | MUS_P1C03_E | Ekalavya's devotion | FLOW | THM_VAN forest bansuri, devotional | 1:30 |
 | MUS_P1C03_F | Seven arrows | FLOW | sudden held breath, string tremolo | 1:00 |

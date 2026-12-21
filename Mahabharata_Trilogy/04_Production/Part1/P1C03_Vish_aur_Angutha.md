@@ -14,41 +14,38 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8×2 | ING | BHM_A, X_KAURAVA_BOYS | wide, dust | young Bhīma drags the Kaurava boys by the ankles through the dust till their knees bleed; holds ten under water and lets them go half-drowned | — | splashing, laughter, crying |
+| 01 | 8×2 | ING | BHM_A, X_KAURAVA_BOYS | wide, dust | young Bhīma drags the Kaurava boys by the feet across the ground, crying, knees, heads and eyes scraped (1.119.18); holds ten under water and lets them go half-dead (1.119.19) | — | splashing, laughter, crying |
 | 02 | 8 | ING | BHM_A, X_KAURAVA_BOYS | low angle up a fruit tree | he kicks the trunk; the climbing Kauravas rain down with the fruit | L01 | thuds |
 | 03 | 8 | F2V | BHM_A | MCU | he laughs — not cruel, just a child | — | — |
 | 04 | 8×2 | F2V | DUR_A | slow push-in, mud on his lip | young Duryodhana watches with a new adult stillness | L02 | — |
 
 **DIALOGUE**
-- L01 · VAI_A (V.O.) · VOX_00 · वह बालपन का खेल था — भीम में द्वेष नहीं था। पर धार्तराष्ट्रों के मन में उस दिन से भय उतरा। {CE 1.119.23–24}
-- L02 · DUR_A · VOX_10K · [to himself, cold] यह सबसे बलवान है… इसे छल से मारूँगा। फिर युधिष्ठिर और अर्जुन को बाँध कर — मैं राज करूँगा। {CE 1.119.26–27}
+- L01 · VAI_A (V.O.) · VOX_00 · न कुश्ती में, न दौड़ में, न किसी अभ्यास में, वे बालक कभी वृकोदर से आगे निकल पाए। …यों होड़ करता भीम उन्हें बहुत अखरता रहा… बालपन से, मन में द्वेष रखकर नहीं। {CE 1.119.22–23}
+- L02 · DUR_A · VOX_10K · [in his mind, cold] यह कुंती का पुत्र वृकोदर… बलवानों में श्रेष्ठ, पांडु के पुत्रों में मँझला… इसे छल से मार दिया जाए। …फिर इसके छोटे भाई को, और बड़े, युधिष्ठिर को, बलपूर्वक बंदी बनाकर… मैं पृथ्वी पर राज करूँगा। {CE 1.119.26–27}
 
 ---
 
 ## P1C03S02 · EXT. PRAMĀṆAKOṬI, GAṄGĀ BANK — DAY → NIGHT · ⏱ 1:45
-- **LOC:** LOC_PRAMANAKOTI (day; moonlit night)
-- **CAST:** BHM_A, DUR_A, DUH_A, X_KAURAVA_BOYS, X_SERVANT
-- **CE:** 1.119.29–34
+- **LOC:** LOC_PRAMANAKOTI (day; day's end; night)
+- **CAST:** BHM_A, DUR_A, X_KAURAVA_BOYS, X_SERVANT
+- **CE:** 1.119.28–34; 1.55.10
 - **HOOK:** Ek daawat jo maut ka jaal hai.
 - **MUSIC:** MUS_P1C03_B
 - **AMB:** SFX_RIVER_GANGA
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | T2V | — | wide | pavilions of coloured cloth and blankets on the riverbank; a lavish feast | — | festive |
-| 02 | 8×2 | ING | BHM_A, X_KAURAVA_BOYS | in the water | water-games; Bhīma carries every boy on his back | — | splashing |
-| 03 | 8 | F2V | BHM_A | MS, dusk, a cool spot on the high bank | exhausted and drunk with wine, he lies down and sleeps like a dead man | — | crickets |
-| 04 | 8 | ING | DUR_A, DUH_A | night, low angle | Duryodhana and a shadowy boy bind the sleeper with creepers | L01 | rope creak |
-| 05 | 8 | ING | BHM_A | wide | they roll him off the bank into the deep fast current | — | splash |
-
-**DIALOGUE**
-- L01 · DUR_A · VOX_10K · [whispers] धीरे… धीरे… पानी गहरा है। {CREATIVE}
+| 01 | 8 | T2V | — | wide | large, varied pavilions of cloth and blankets on the high Gaṅgā bank (1.119.29) | — | festive |
+| 02 | 8×2 | ING | BHM_A, X_KAURAVA_BOYS | in the water, then on the bank | water-play; Bhīma carries the boys again and again (1.119.32); then all, in clean clothes and adorned, eat slowly (1.119.30) | — | splashing |
+| 03 | 8 | F2V | BHM_A | MS, day's end, a cool spot on the high bank | wearier than all, dazed (*madavimohita*: the CE does not say from what; no cup), he sleeps without moving, like one dead (1.119.32–33) | — | crickets |
+| 04 | 8 | ING | DUR_A | night, low angle | Duryodhana, alone, slowly binds the sleeper with creeper-nooses (1.119.34) | — | rope creak |
+| 05 | 8 | ING | BHM_A, DUR_A | wide | he drops him off the bank into the deep, fearsomely fast water, and walks away into the dark (1.119.34; 1.55.10) | — | splash |
 
 ---
 
 ## P1C03S03 · UNDERWATER / EXT. RIVERBANK — NIGHT — ELEVATION #2 · ⏱ 1:15
-- **LOC:** LOC_PRAMANAKOTI (underwater; moonlit night)
-- **CAST:** BHM_A, DUR_A
+- **LOC:** LOC_PRAMANAKOTI (underwater; night)
+- **CAST:** BHM_A
 - **CE:** 1.119.34–35 (Nāgaloka is NOT CE — App. I.72–73)
 - **HOOK:** Dil ki dhadkan dheemi hoti hai… phir aankhein khulti hain.
 - **MUSIC:** MUS_P1C03_B (underwater section)
@@ -58,48 +55,47 @@
 |---|---|---|---|---|---|---|---|
 | 01 | 8 | F2V | BHM_A | STY_UNDERWATER, 120 fps, darkness and bubbles | the vines tight around his chest; the heartbeat slows | — | SFX_UNDERWATER_HEART |
 | 02 | 6 | F2V | BHM_A | ECU | his eyes open | — | — |
-| 03 | 8 | F2V | BHM_A | STY_UNDERWATER, 120 fps | he flexes — the vines creak, snap, snap, snap — he kicks for the moonlight | — | SFX_VINES_SNAP |
-| 04 | 8 | ING | BHM_A, DUR_A | low angle from the water's edge | he bursts out gasping and walks out of the river onto the bank where Duryodhana stands frozen | — | a roar coming up through water |
+| 03 | 8 | F2V | BHM_A | STY_UNDERWATER, 120 fps | awake, he cuts every bond — snap, snap, snap — and rises (1.119.35) | — | SFX_VINES_SNAP |
+| 04 | 8 | ING | BHM_A | low angle from the water's edge | he comes out of the river onto the bank, alone; behind him the pavilions sleep; no one sees | — | his breath |
 
 ---
 
-## P1C03S04 · EXT. PAVILION — ANOTHER NIGHT — THE COBRAS · ⏱ 0:50
-- **LOC:** LOC_PRAMANAKOTI (moonlit night)
-- **CAST:** BHM_A, CR_COBRA, X_SERVANT
+## P1C03S04 · INT. A SLEEPING ROOM — NIGHT — THE SNAKES · ⏱ 0:50
+- **LOC:** LOC_HASTINAPURA_CHAMBERS (one lamp at night; the CE does not say where he slept)
+- **CAST:** BHM_A, CR_COBRA, X_CHARIOTEER
 - **CE:** 1.119.36–38
 - **MUSIC:** MUS_P1C03_C
 - **SFX:** SFX_COBRA, SFX_BONE_CRACK
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | BHM_A, CR_COBRA | MS from above | hands release black cobras onto the sleeping boy; they strike neck, chest, ribs — the fangs cannot break his skin | — | SFX_COBRA |
-| 02 | 8 | F2V | BHM_A | MCU | half-asleep he crushes them like ropes and backhands a figure in the dark | — | SFX_BONE_CRACK |
-| 03 | 6 | ING | X_SERVANT | low, the body falls | Duryodhana's charioteer — dead before he hits the ground | L01 | — |
+| 01 | 8 | ING | BHM_A, CR_COBRA | MS from above | again, while he sleeps, angry black snakes slide out of the dark onto him (no hands: the CE does not say who let them loose); they strike every limb and vital point — the fangs cannot pierce his skin (1.119.36–37) | — | SFX_COBRA |
+| 02 | 8 | F2V | BHM_A | MCU | he wakes, crushes every snake, and strikes a man in the dark with the back of his hand (1.119.38) | — | SFX_BONE_CRACK |
+| 03 | 6 | ING | X_CHARIOTEER | low, the body falls | Duryodhana's dear charioteer falls and does not rise (why he was there, the CE does not say) | L01 | — |
 
 **DIALOGUE**
-- L01 · VAI_A (V.O.) · VOX_00 · साँपों के दाँत उसकी त्वचा में न घुस सके… और जागते ही उसने दुर्योधन के प्रिय सारथी को एक हाथ से मार डाला। {CE 1.119.37–38}
+- L01 · VAI_A (V.O.) · VOX_00 · साँपों के दाँत, मर्मों पर पड़कर भी, उसकी त्वचा न भेद सके। …जागकर भीम ने सब साँपों को कुचल डाला… और दुर्योधन के प्रिय सारथी को, उल्टे हाथ के एक वार से, मार डाला। {CE 1.119.37–38}
 
 ---
 
 ## P1C03S05 · INT. DINING HALL — DAY — KĀLAKŪṬA · ⏱ 1:15
 - **LOC:** LOC_PALACE_KITCHEN (day)
-- **CAST:** BHM_A, YUY_A, YUD_A, ARJ_A, DUR_A, VID_B, KUN_C, X_SERVANT
+- **CAST:** BHM_A, YUY_A, YUD_A, ARJ_A, DUR_A, VID_B, X_SERVANT
 - **CE:** 1.119.39–43
 - **HOOK:** Zeher ki thaali — aur ek dushman ka bhai jo dost nikalta hai.
-- **MUSIC:** MUS_P1C03_C (comic release at the burp)
+- **MUSIC:** MUS_P1C03_C (a held silence while he eats)
 - **AMB:** SFX_AMB_KITCHEN
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | F2V | X_SERVANT | insert | a cook stirs something dark and fresh into one plate — kālakūṭa | — | — |
-| 02 | 8 | F2V | YUY_A, YUD_A | MS, behind the Pāṇḍavas | a young prince with a calm worried face — Yuyutsu, the vaiśya maid's son — slips behind them and whispers | L01 | — |
-| 03 | 8 | F2V | BHM_A | MCU | the brothers look at Bhīma; Bhīma looks at the plate — and eats every grain | — | — |
-| 04 | 6 | F2V | DUR_A | CU across the hall | Duryodhana's cup stops at his lips; Bhīma burps | — | burp |
-| 05 | 8×2 | F2V | VID_B, KUN_C | MS, a quiet corner, low voices | Vidura to Kuntī and the boys | L02 | — |
+| 01 | 8 | F2V | X_SERVANT | insert, a hand with no face | something dark and fresh goes into Bhīma's plate — kālakūṭa (who put it in, the CE does not say; 1.119.39) | — | — |
+| 02 | 8 | F2V | YUY_A, YUD_A | MS, behind the Pāṇḍavas | a young prince with a calm worried face — Yuyutsu, the vaiśyā's son — leans to the Pārthas and tells them; we do not hear the words (the CE gives none; 1.119.40) | — | a low hum |
+| 03 | 8 | F2V | BHM_A | MCU | the brothers look at Bhīma; Bhīma looks at the plate — and eats every grain; nothing happens (1.119.40–41) | — | — |
+| 04 | 8 | F2V | DUR_A | lamp-lit wall | three shadows: a boy in the middle, a grown man, a tall youth whose face is not seen (Duryodhana, Śakuni, Karṇa; 1.119.42) | L01 | — |
+| 05 | 8 | F2V | VID_B, YUD_A | MS across the hall | Vidura's eyes meet the boys'; no one speaks (they keep to his counsel, 1.119.43) | — | — |
 
 **DIALOGUE**
-- L01 · YUY_A · VOX_29 · [urgent whisper] भीम के भोजन में विष है। {CE 1.119.40}
-- L02 · VID_B · VOX_03 · [low] कोई शिकायत नहीं। कोई शोर नहीं। चुप रहो… और जीवित रहो। {CE 1.119.43}
+- L01 · VAI_A (V.O.) · VOX_00 · ऐसे ही दुर्योधन, कर्ण, और सुबल का पुत्र शकुनि, अनेक उपायों से पांडवों को मारना चाहते रहे। …पांडव यह सब जानते थे… पर विदुर की सलाह पर टिके रहकर, उन्होंने कुछ प्रकट नहीं किया। {CE 1.119.42–43}
 
 ---
 
