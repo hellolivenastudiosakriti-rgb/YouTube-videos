@@ -26,7 +26,7 @@ LOC_PALACE_KITCHEN,राजकीय रसोई / भोजनशाला,P1
 LOC_DRONA_ASHRAMA,द्रोण का आश्रम,P1,"a training ground with a tall tree, target posts, a thatched hut with a clay lamp",dawn; night
 LOC_SAL_FOREST,शाल वन,P1,a dense sal forest with shafts of light; Ekalavya's clearing with a clay image of Droṇa under a tree,day; morning
 LOC_GANGA_SHALLOWS,गंगा का उथला जल,P1,warm shallows of the Gaṅgā with sandbanks,day
-LOC_RANGABHUMI,रंगभूमि,P1,"a vast timber amphitheatre with tiered stands for thousands, a royal gallery with canopies, a women's gallery, a level arena floor of packed sand with archery posts and a swinging iron ring",afternoon; storm-light vs sun-shaft; sunset; torches
+LOC_RANGABHUMI,रंगभूमि,P1,"a vast level ground, treeless and without shrubs, sloping gently to the north (1.124.8); the king's viewing hall of gold hung with nets of pearls and set with lapis, furnished with all weapons, and a hall for the women (1.124.10, 13); tall, broad platforms and costly litters all round (1.124.11); a gate (1.125.27); on the floor, targets fine and heavy (1.125.22), a moving iron boar and a cow's horn hanging on a swinging rope (1.125.23–24) [changed 21 Dec to CE words: no iron ring; timber, tiers for thousands, canopies and packed sand are DESIGN]",afternoon; storm-light vs sun-shaft; sunset; torches
 LOC_KAMPILYA,कांपिल्य (पांचाल),P1,"the Pāñcāla capital: brick ramparts, Drupada's hall",day
 LOC_DRUPADA_ALTAR,द्रुपद की यज्ञवेदी,P1,"a great fire altar at night, priests Yāja and Upayāja, flames parting",night
 LOC_SVAYAMVARA_ARENA,"स्वयंवर-भूमि, कांपिल्य",P1,"a vast arena with tiered pavilions; high above, a golden target behind a rotating aerial machine with a small aperture; below, a stiff bow on a stand",day

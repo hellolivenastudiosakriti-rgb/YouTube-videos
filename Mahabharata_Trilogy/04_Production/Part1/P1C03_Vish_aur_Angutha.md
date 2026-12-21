@@ -291,7 +291,7 @@
 ## P1C03S14 · EXT. TOURNAMENT ARENA — AFTERNOON — THE DISPLAY · ⏱ 2:45
 - **LOC:** LOC_RANGABHUMI (afternoon)
 - **CAST:** DHR_B, GAN_B, BHS_C, KRP_A, VID_B, KUN_C, DRO_C, ASW_A, BHM_B, DUR_B, ARJ_B, YUD_B, NAK_B, SAH_B, X_CITIZEN, X_MUSICIAN
-- **CE:** 1.124–1.125 (mace display stopped by Aśvatthāman 1.125.3–5; Droṇa's introduction 1.125.7; golden armour 1.125.9; iron boar and cow-horn 1.125.23–24)
+- **CE:** 1.124–1.125.26 (Dhṛtarāṣṭra's envy 1.124.6; Droṇa all in white with his son 1.124.17–18; the princes by age 1.124.22; "Sādhu, sādhu!" 1.124.26; the maces stopped by Aśvatthāman 1.125.3–5; Droṇa's introduction 1.125.7; golden kavaca 1.125.9; the crowd's titles 1.125.11–12; Kuntī's tears 1.125.13; Dhṛtarāṣṭra and Vidura 1.125.15–17; the seven weapons 1.125.19–20; iron boar and cow-horn 1.125.23–24)
 - **HOOK:** Ek khel jo asli yudh banne wala tha.
 - **MUSIC:** MUS_P1C03_J
 - **AMB:** SFX_CROWD_ROAR
@@ -299,48 +299,58 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8×2 | ING | X_CITIZEN, DHR_B, GAN_B, BHS_C, KUN_C, VID_B | crane over a vast timber amphitheatre; the royal gallery; the women's gallery | thousands on the stands; the blind king, the blindfolded queen, Bhīṣma, Kuntī | L01 | SFX_CROWD_ROAR |
-| 02 | 8 | ING | YUD_B, NAK_B, SAH_B | wide | the princes' chariot-archery display | — | — |
-| 03 | 8×2 | ING | BHM_B, DUR_B | two giants with maces circling like single-peaked mountains | the mace display turns real; the crowd splits, shouting | L02 | SFX_MACE_CLASH |
-| 04 | 8 | F2V | DRO_C, ASW_A | two-shot | Droṇa sends his son | L03 | — |
-| 05 | 8 | ING | ASW_A, BHM_B, DUR_B | MS — he steps between the raised maces | the two are held apart like oceans whipped by the wind of an age's end | — | — |
-| 06 | 8 | F2V | DRO_C | MCU, he silences the music with a raised hand | the introduction | L04 | music stops |
-| 07 | 8 | ING | ARJ_B | wide, Arjuna enters in golden armour, finger-guards, full quiver | like a cloud with sun, rainbow and lightning at dusk | L05 | SFX_CROWD_ROAR, conches |
-| 08 | 8×2 | ING | ARJ_B | STY_ACTION — on a running chariot, on the yoke, on the ground in a blink | Arjuna's speed | — | — |
-| 09 | 8 | F2V | ARJ_B | 120 fps | five arrows as one into the mouth of a moving iron boar | — | SFX_ARROW_VOLLEY |
-| 10 | 8 | F2V | ARJ_B | 120 fps | twenty-one arrows into the hollow of a cow-horn swinging on a rope | L06 | — |
+| 01 | 8×2 | ING | X_CITIZEN, DHR_B, GAN_B, BHS_C, KUN_C, VID_B | crane over the level arena ground; the golden royal hall hung with pearl nets; the women's hall; the platforms | thousands on the platforms; the blind king, the blindfolded queen, Bhīṣma, Kuntī | L01 | SFX_CROWD_ROAR |
+| 02 | 8 | ING | DRO_C, ASW_A | wide, centre of the arena | Droṇa all in white (hair, beard, cloth, thread, garlands) enters with his son | — | — |
+| 03 | 8 | ING | YUD_B, NAK_B, SAH_B | wide | the princes, by age, Yudhiṣṭhira first: name-marked arrows shot from fast horses; chariot-archery | L02 | — |
+| 04 | 8×2 | ING | BHM_B, DUR_B | two giants with maces circling like single-peaked mountains | the mace display turns real; the crowd splits, shouting | L03 | SFX_MACE_CLASH |
+| 05 | 8 | F2V | DRO_C, ASW_A | two-shot | Droṇa sends his son | L04 | — |
+| 06 | 8 | ING | ASW_A, BHM_B, DUR_B | MS — he steps between the raised maces | the two are held apart like oceans whipped by the wind of an age's end | — | — |
+| 07 | 8 | F2V | DRO_C | MCU, he silences the music with a raised hand | the introduction | L05 | music stops |
+| 08 | 8 | ING | ARJ_B | wide, Arjuna enters in a golden kavaca, iguana-skin finger-guards, full quiver | like a cloud at dusk with sun, rainbow and lightning | L06 | SFX_CROWD_ROAR, conches |
+| 09 | 6 | F2V | KUN_C | CU in the women's hall | hearing the crowd, her tears; her breast wet (the camera stays on her face) | — | — |
+| 10 | 8×2 | F2V | DHR_B, VID_B | two-shot in the royal hall | the blind king asks; Vidura answers; the king, glad | L07–L09 | — |
+| 11 | 8×2 | ING | ARJ_B | STY_ACTION, VFX — a wall of fire, water, a wind, clouds; he goes into the earth; rocks rise; he vanishes | the seven weapons | L10 | — |
+| 12 | 8 | ING | ARJ_B | on the chariot pole, in the chariot, on the ground in a blink | Arjuna's speed | — | — |
+| 13 | 8 | F2V | ARJ_B | 120 fps | five arrows as one into the mouth of a moving iron boar | L11 | SFX_ARROW_VOLLEY |
+| 14 | 8 | F2V | ARJ_B | 120 fps | twenty-one arrows into the hollow of a cow-horn swinging on a rope | — | — |
 
 **DIALOGUE**
-- L01 · VAI_A (V.O.) · VOX_00 · उस दिन हस्तिनापुर ने अपने राजकुमारों को देखा… और एक ऐसे व्यक्ति को, जिसे किसी ने बुलाया नहीं था। {CREATIVE}
-- L02 · X_CITIZEN · VOX_CROWD · [two halves of a crowd] हा वीर कुरुराज! — हा भीम! {CE 1.125.2}
-- L03 · DRO_C · VOX_14 · [sharp] अश्वत्थामा — इन दोनों को रोको। रंगभूमि में क्रोध न भड़के। {CE 1.125.4}
-- L04 · DRO_C · VOX_14 · [loud, proud] जो मुझे पुत्र से भी प्रिय है, सब अस्त्रवेत्ताओं में श्रेष्ठ — इंद्र का पुत्र — उस पार्थ को देखो! {CE 1.125.7}
-- L05 · X_CITIZEN · VOX_CROWD · [roaring] यह कुंती का पुत्र! इंद्र का पुत्र! कुरुओं का रक्षक! {CE 1.125.11}
-- L06 · X_CITIZEN · VOX_CROWD · [chanting] अर्जुन! अर्जुन! अर्जुन! {CREATIVE}
+- L01 · DHR_B · VOX_02 · [pre-lap, heard over the hall: said earlier, to Droṇa] आज, दुःख से, मैं आँखों वालों से ईर्ष्या करता हूँ… जो मेरे पुत्रों को अस्त्रों में पराक्रम करते देखेंगे। {CE 1.124.6}
+- L02 · X_CITIZEN · VOX_CROWD · [hundreds of thousands, eyes wide] साधु! साधु! {CE 1.124.26}
+- L03 · X_CITIZEN · VOX_CROWD · [two halves of a crowd] आहा, वीर कुरुराज! — आहा, भीम! {CE 1.125.2}
+- L04 · DRO_C · VOX_14 · [sharp] इन दोनों महावीरों को रोको… दोनों सधे हुए हैं। रंगभूमि में भीम और दुर्योधन से यह क्रोध न भड़के। {CE 1.125.4}
+- L05 · DRO_C · VOX_14 · [loud, proud] जो मुझे पुत्र से भी अधिक प्रिय है… सब अस्त्र जानने वालों में श्रेष्ठ… ऐन्द्रि, इन्द्र के छोटे भाई के समान… उस पार्थ को देखो! {CE 1.125.7}
+- L06 · X_CITIZEN · VOX_CROWD · [roaring, many voices] यह कुंती का पुत्र! …यह मँझला पांडव! …यह महेन्द्र का पुत्र! …यह कुरुओं का रक्षक! …यह अस्त्र जानने वालों में श्रेष्ठ! …यह धर्म धारण करने वालों में श्रेष्ठ! {CE 1.125.11–12}
+- L07 · DHR_B · VOX_02 · [glad] क्षत्ता… यह कैसा भारी शब्द है… उमड़ते सागर-सा… जो अचानक रंगभूमि में उठा है… जैसे आकाश को फाड़ता हुआ? {CE 1.125.15}
+- L08 · VID_B · VOX_03 · महाराज, यह पार्थ है… फाल्गुन, पाण्डु का आनंद… कवच पहनकर उतरा है। उसी का यह भारी शब्द है। {CE 1.125.16}
+- L09 · DHR_B · VOX_02 · मैं धन्य हूँ… अनुगृहीत हूँ… रक्षित हूँ, महामति… पृथा की अरणि से जन्मी, तीन पांडव-अग्नियों से। {CE 1.125.17}
+- L10 · VAI_A (V.O.) · VOX_00 · आग्नेय से उसने अग्नि रची… वारुण से जल… वायव्य से वायु… पार्जन्य से बादल। भौम से वह धरती में समा गया… पार्वत से पर्वत रचे… और अन्तर्धान अस्त्र से वह फिर अदृश्य हो गया। {CE 1.125.19–20}
+- L11 · VAI_A (V.O.) · VOX_00 · घूमते लोहे के वराह के मुँह में… पाँच बाण, जैसे एक बाण। …रस्सी पर झूलते गाय के सींग में… इक्कीस बाण। {CE 1.125.23–24}
 
 ---
 
 ## P1C03S15 · EXT. ARENA — THE ENTRY · ⏱ 1:30
 - **LOC:** LOC_RANGABHUMI (afternoon)
 - **CAST:** KRN_B, DRO_C, KRP_A, ARJ_B, DUR_B, KUN_C, X_CITIZEN
-- **CE:** 1.126.1–9
-- **HOOK:** (chapter end) Bheed khud raasta deti hai. Ek parvat chal kar aata hai. Aur ek bhai apne anjaan bhai ko lalkaarta hai.
+- **CE:** 1.125.26–1.126.9
+- **HOOK:** (chapter end) Dwaar par vajra jaisi thaap. Bheed khud raasta deti hai. Ek parvat chal kar aata hai. Aur ek bhai apne anjaan bhai ko lalkaarta hai.
 - **MUSIC:** MUS_P1C03_K (THM_KARNA brass sunrise → hard cut)
 - **AMB:** SFX_CROWD_GASP
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | X_CITIZEN | wide at the main entrance | a ripple — people make way, eyes wide | — | the roar drops |
+| 01 | 8 | ING | X_CITIZEN | wide at the main gate | the display nearly done, the music low; from the gate an arm-slap like the crash of the vajra; every head turns; a ripple — people make way, eyes wide | — | SFX_THUNDER_CLEAR, the roar drops |
 | 02 | 8×2 | ING | KRN_B | low angle, golden dust, slow walk | through the dust walks Karṇa — like a mountain walking: bow in hand, sword at hip, the golden armour living on his chest, earrings lighting his face | L01 | footsteps on sand |
-| 03 | 6 | F2V | KRN_B, DRO_C, KRP_A | MS | he gives Droṇa and Kṛpa a bow so slight it is almost an insult | — | — |
-| 04 | 6 | F2V | KUN_C | CU in the women's gallery | Kuntī sees the armour, the earrings — and does not breathe | — | — |
-| 05 | 6 | ING | X_CITIZEN | wide | the arena dead still — "who is this?" | L02 | SFX_CROWD_GASP |
+| 03 | 6 | F2V | KRN_B, DRO_C, KRP_A | MS | he bows to Droṇa and Kṛpa, as if without great regard | — | — |
+| 04 | 6 | F2V | KUN_C | CU in the women's hall | Kuntī, watching (a face only: the CE gives her understanding at 1.126.27) | — | — |
+| 05 | 6 | ING | X_CITIZEN | wide | the arena dead still; a whisper runs through the stands | L04, L02 | SFX_CROWD_GASP |
 | 06 | 8 | F2V | KRN_B | slow push-in to ECU; voice deep as a thundercloud | the challenge | L03 | MUS hard cut to black on the last word |
 
 **DIALOGUE**
-- L01 · VAI_A (V.O.) · VOX_00 · [a whisper] सहज कवच धारण किए… कुंडलों से दमकता मुख… सूर्य का अंश, सिंह-सा देह — कर्ण। {CE 1.126.2–5}
-- L02 · VAI_A (V.O.) · VOX_00 · और एक भाई ने… अपने अनजाने भाई से कहा — {CE 1.126.8}
-- L03 · KRN_B · VOX_09 · [thunder, unhurried] पार्थ! जो कुछ तुमने किया है — वह सब मैं इन सबके सामने उससे बढ़कर करूँगा। अपने आप पर इतना विस्मित मत हो। {CE 1.126.9}
+- L01 · VAI_A (V.O.) · VOX_00 · [a whisper] पृथा का कन्या-गर्भ… विशाल नेत्रों वाला… तीखी किरणों वाले सूर्य का अंश… कर्ण। …सोने के ताड़-सा ऊँचा… सिंह-सा देह… युवा। {CE 1.126.3, 5}
+- L02 · VAI_A (V.O.) · VOX_00 · मेघ-सी गंभीर आवाज़ में… भाई ने अपने अनजाने भाई से कहा… सूर्य के पुत्र ने, इन्द्र के पुत्र से। {CE 1.126.8}
+- L03 · KRN_B · VOX_09 · [thunder, unhurried] पार्थ! जो कुछ तुमने किया है — वह सब मैं इन सबके सामने उससे बढ़कर करूँगा। अपने-आप पर विस्मित मत हो। {CE 1.126.9}
+- L04 · X_CITIZEN · VOX_CROWD · [a whisper through the stands] यह कौन है? {CE 1.126.7}
 
 ---
 ### P1C03 — NOT-CE guardrails

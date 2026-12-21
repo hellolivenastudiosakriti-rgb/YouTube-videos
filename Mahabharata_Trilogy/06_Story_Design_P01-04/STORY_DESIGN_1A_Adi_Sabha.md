@@ -364,16 +364,24 @@ This sequence is an intercut, in this order:
 **A13 · The arena: Karṇa (1:04–1:14)**
 - **QUIET@64:** Dhṛtarāṣṭra: "Today I envy men who have eyes" (1.124.6). Droṇa all in white with his son (1.124.17–18).
 - **The maces:** Duryodhana and Bhīma (AD-15-20); Aśvatthāman parts them.
-- **SET@67 · Arjuna:** "See Pārtha, dearer to me than my son" (1.125.6–7). Golden armour (1.125.9). The boar's mouth and the cow's horn (1.125.23–24).
+- **SET@67 · Arjuna:** "See Pārtha, dearer to me than my son" (1.125.6–7). Golden *kavaca* (1.125.9). The boar's mouth and the cow's horn (1.125.23–24).
 - **TURN@68 · The arm-slap at the gate:** Karṇa "like a walking mountain" (1.126.1–2): "Pārtha, whatever you did, I will do better" (1.126.9).
 - **SET@69:**
   - Karṇa: "I choose your friendship — and a duel with Pārtha" (1.126.15);
   - "Speak with arrows" (1.126.19–20);
-  - Indra's clouds over Arjuna, the Sun scattering the clouds over Karṇa (1.126.23–25);
+  - clouds hide Arjuna in shadow as Indra watches; the Sun breaks the clouds that come near and Karṇa stands in its light (1.126.23–25);
   - Kuntī knows him and faints (1.126.27–29).
-- **HOOK@70 · Kṛpa:** "Tell us your mother, father and line" (1.126.30–32). Karṇa's face droops "like a lotus beaten by rain" (1.126.33). Duryodhana crowns him king of Aṅga on the spot (1.126.34–39).
+- **HOOK@70 · Kṛpa:** "Tell us your mother, father and line" (1.126.30–32). Karṇa's face droops "like a lotus beaten by rain" (1.126.33). Duryodhana has him consecrated king of Aṅga on the spot (1.126.34–39).
 - **HOOK@72 · Adhiratha** enters. Bhīma: "you no more deserve Aṅga than a dog deserves the sacrificial cake" (1.127.6–7). Karṇa looks up at the Sun, without words (1.127.8). Duryodhana: "The origins of heroes and of rivers are hard to know" (1.127.11).
 - **QUIET@73:** Kuntī's secret joy (1.127.22). Yudhiṣṭhira comes to believe no archer equals Karṇa (1.127.24). This pays off in 1B (3.37.18).
+- **Notes from the screenplay (21 Dec):**
+  - The arena is the CE's: level, treeless ground sloping north (1.124.8), a golden hall for the king and one for the women (1.124.10, 13). The targets are a moving iron boar and a cow's horn on a swinging rope (1.125.23–24): no iron ring. Droṇa's white hair and white beard are in the CE (1.124.17). Aśvatthāman is "like the Sun with Mars" (1.124.18), not the Moon.
+  - The crowd speaks only its CE words: "Sādhu, sādhu!" (1.124.26), "hā" as "आहा" (1.125.2), "who is this?" (1.126.7). Vidura tells Dhṛtarāṣṭra, and Kuntī tells Gāndhārī, all that the princes do (1.124.33); Vidura names the great roar for Arjuna (1.125.16). The princes enter by age, Yudhiṣṭhira first (1.124.22), with name cards.
+  - Karṇa: "do not be amazed at yourself" (1.126.9). Kṛpa calls Arjuna "Pṛthā's younger son" (*kanīyān*, 1.126.31). *1422 is not used. The consecration is CE (1.126.36–37); the crown and ornaments are star (*1425) and are not shown. Karṇa says "So be it" (*tatheti*, 1.126.39).
+  - Adhiratha covers "the feet" (1.127.3); whose feet is a design reading (his own). Bhīma's "whip" (*pratoda*) and "the cake at the rite" (*puroḍāśa*, 1.127.6–7) stay. Duryodhana: "mount a chariot, or on foot" (1.127.17). No Viśvāmitra (*1428).
+  - Yudhiṣṭhira's belief (1.127.24) is a thought, given as voice-over. Kuntī's joy is hidden: her face gives nothing away (1.127.22).
+  - Trims for time (1.126.14, 16 shortened; 1.127.12–13 cut) are kept whole for the OTT version.
+- **Screenplay:** `../03_Screenplays/1A/A13_Rangabhumi.md` (v1, 21 Dec).
 
 **A14 · Drupada captured (1:14–1:16)**
 - **SET@75:** the fee: "Seize Drupada in battle and bring him" (1.128.1–2).

@@ -1111,58 +1111,108 @@ Karṇa's birth and his gift of the armour are told twice in the CE. The Ādi gi
 - Film (A12): A12.6.
 
 **AD-15-19 · The arena** · `MAIN` · CE 1.124.1–29
-- Droṇa asks leave before Kṛpa, Somadatta, Bāhlika, Bhīṣma, Vyāsa and Vidura (1.124.1–2).
-- Lines (CE): Dhṛtarāṣṭra: "Today I envy men who have eyes" (1.124.6).
-- Level, treeless ground sloping north; galleries for the king and the women; citizens' platforms (1.124.8–11). Gāndhārī and Kuntī climb up (1.124.14). All four varṇas come (1.124.15).
-- Droṇa all in white, with his son (1.124.17–18). The princes enter by age, Yudhiṣṭhira first (1.124.22); spectators duck the arrows (1.124.23); arrows marked with their names, shot from horseback (1.124.24); sword display (1.124.28–29).
+- Narration (CE): Seeing the Dhārtarāṣṭras and the sons of Pāṇḍu skilled in weapons, Droṇa speaks to King Dhṛtarāṣṭra in the presence of Kṛpa, Somadatta, wise Bāhlika, Gāṅgeya, Vyāsa and Vidura (1.124.1–2).
+- Lines (CE): Droṇa: "King, best of the Kurus, your princes have gained their learning; with your leave, king, let them show their training" (1.124.3).
+- Lines (CE): Dhṛtarāṣṭra, glad at heart: "Bhāradvāja, best of the twice-born, you have done a great work (1.124.4). When you think it the time, and where, and how, command me yourself to arrange it, just so (1.124.5). Today, in my despair, I envy men who have eyes, who will see my sons striving at the weapons (1.124.6). Kṣattar, do as the guru, the ācārya, says; I think no joy like this will come again, lover of dharma" (1.124.7).
+- Droṇa takes leave and, with Vidura following, measures out the ground: level, treeless, without shrubs, sloping to the north (*udakpravaṇa*) (1.124.8). He offers bali there on a day of a lucky star; it is proclaimed in the city (1.124.9).
+- Craftsmen build a great hall for watching, by the rules of the śāstra: one for the king, furnished with all weapons, and one for the women (1.124.10). The country people build tall, broad platforms and costly litters (*śibikā*) (1.124.11).
+- On the day, the king comes with his ministers, Bhīṣma and Kṛpa before him (1.124.12), to the hall of gold hung with nets of pearls and set with lapis (1.124.13). Gāndhārī, Kuntī and all the king's women, with their maids and their trains, climb the platforms in joy, "like the goddesses climbing Meru" (1.124.14). All four varṇas, brāhmaṇas and kṣatriyas first, hurry from the city to see (1.124.15). With the music and the people's eagerness the gathering is like a stirred-up great ocean (1.124.16).
+- Droṇa enters the middle of the arena with his son: white clothes, white sacred thread, white hair, white beard, white garlands and white unguent, "like the Sun with Mars in a cloudless sky" (*sāṅgāraka ivāṃśumān*) (1.124.17–18). He offers bali and has mantra-knowing brāhmaṇas speak the blessing (1.124.19). After the cry of "an auspicious day", men enter carrying all kinds of weapon-gear (1.124.20).
+- The princes enter armoured, girded, quivers bound on, bows in hand (1.124.21); by age, Yudhiṣṭhira first, they show the weapons (1.124.22). Some in the crowd duck their heads for fear of the arrows; others stare boldly, amazed (1.124.23). They hit the targets with arrows marked with their names, let go lightly, borne fast by horses (1.124.24). The band of princes with bows and arrows looks "like a city of gandharvas" (1.124.25). Hundreds of thousands cry out "Sādhu, sādhu!", eyes wide (1.124.26).
+- Lines (CE): The crowd: "Sādhu, sādhu!" ("Well done!") (1.124.26).
+- They show the ways of the bow, of chariot-driving, on elephant-back and horseback, and in wrestling (1.124.27); then sword and shield, over all kinds of ground: lightness, grace, poise, steadiness, a firm grip (1.124.28–29).
+- ⚠ Not CE: Droṇa "standing like Prajāpati of the three worlds" (*1405); the hall built "by the eye of the śāstra" and platforms built "in the mind" (*1406–*1407); the king comes "with the women's quarters, by Vyāsa's leave", with Bāhlika, Somadatta and Bhūriśravas, outside the city (*1408–*1409); the crowd gathers "in a moment" (*1410); the king gives gold, gems and clothes as dakṣiṇā to Droṇa and Kṛpa (*1411); the princes salute Droṇa and Kṛpa and worship the weapons with flowers (*1412); arrows falling at tree roots and on flower-crowns (*1413–*1414). Ganguli (CXXXVI): the ground "furnished with wells and springs" (the CE: sloping north, 1.124.8); "tents" for *śibikā* (litters, 1.124.11); Droṇa "like the Moon himself accompanied by the planet Mars" (the CE: *aṃśumān*, the Sun, 1.124.18); prints *1410 ("in almost an instant") as main text.
+- Film (A13): A13.1.
 
 **AD-15-20 · Duryodhana and Bhīma: the maces** · `MAIN` · CE 1.124.30–1.125.5
-- Duryodhana and Bhīma circle with maces like rutting elephants (1.124.30–32). Vidura describes it to Dhṛtarāṣṭra, Kuntī to Gāndhārī (1.124.33).
-- The crowd splits: "Hā, the Kuru king!" / "Hā, Bhīma!" (1.125.1–2). Droṇa sends Aśvatthāman to part them (1.125.4–5).
+- Narration (CE): Then Suyodhana and Vṛkodara, ever eager (*nityasaṃhṛṣṭau*), come down mace in hand, "like two single-peaked mountains" (1.124.30); girded, mighty-armed, set on valour, "like two rutting elephants trumpeting for a cow-elephant" (1.124.31); they circle right and left with their bright maces, "like two bulls in rut" (1.124.32).
+- Vidura tells Dhṛtarāṣṭra, and Kuntī (the fire-stick of the Pāṇḍavas, *pāṇḍavāraṇi*) tells Gāndhārī, all that the princes do (1.124.33).
+- Narration (CE): With the Kuru king and Bhīma in the arena, the people split in two, as their liking leans (1.125.1). Loud cries rise at once: "Hā, hero, Kuru king!" and "Hā, Bhīma!" (1.125.2).
+- Lines (CE): The crowd: "Hā, hero, Kuru king!" / "Hā, Bhīma!" (1.125.2).
+- Seeing the arena like a stirred-up ocean, wise Bhāradvāja speaks to his dear son Aśvatthāman (1.125.3).
+- Lines (CE): Droṇa: "Stop these two great heroes, both well trained; let there be no anger in the arena born of Bhīma and Duryodhana" (1.125.4).
+- The guru's son holds them back, maces raised, "like two great oceans stirred by the wind at the end of an age" (1.125.5).
+- ⚠ Not CE: Aśvatthāman springs up: "The guru's order, Bhīma! Gāndhāri, the guru's command! Enough of this trained fury, enough of rashness" (*1415). Ganguli (CXXXVI): "Vidura described to Dhritarashtra and the mother of the Pandavas (Kunti) and Gandhari" (the CE: Vidura tells Dhṛtarāṣṭra, and Kuntī tells Gāndhārī, 1.124.33).
+- Film (A13): A13.2.
 
 **AD-15-21 · "Dearer to me than my son"** · `MAIN` · CE 1.125.6–26
-- Droṇa stops the music. Lines (CE): "See Pārtha, dearer to me than my son" (1.125.6–7).
-- Arjuna in golden armour (1.125.9); the crowd shouts his titles (1.125.11–12). Kuntī's tears, mixed with her breast-milk, wet her chest (1.125.13).
-- Lines (CE): Dhṛtarāṣṭra: "I am blessed — protected by the three Pāṇḍava fires from Pṛthā's fire-stick" (1.125.17).
-- Weapons: fire, water, wind, cloud, earth, mountain, vanishing (1.125.19–20); tall then short, on the chariot pole and on the ground (1.125.21); five arrows as one into a spinning iron boar's mouth; 21 arrows into a cow's horn swinging on a rope (1.125.23–24).
+- Droṇa, in the middle of the arena, stops the musicians and speaks in a voice like a great cloud (1.125.6).
+- Lines (CE): Droṇa: "He who is dearer to me than my son, best of all who know the weapons, Aindri, equal to Indra's younger brother: see that Pārtha!" (1.125.7).
+- At the ācārya's word the youth, after the blessing-rite (*svastyayana*), with iguana-skin finger-guards bound on, quiver full, bow in hand (1.125.8), wearing a golden *kavaca*, Phalguna appears "like a cloud at dusk with the sun, the rainbow and lightning" (1.125.9). An uproar runs through the whole arena; music and conches sound on every side (1.125.10).
+- Lines (CE): The crowd: "This is Kuntī's glorious son! This is the middle Pāṇḍava! This is great Indra's son! This is the protector of the Kurus! (1.125.11) This is the best of those who know the weapons! This is the best of those who keep dharma! And this is the highest treasury of good conduct among the well-conducted!" (1.125.12).
+- Narration (CE): Hearing these matchless words of the spectators, Kuntī's breast is wet with tears mixed with milk (1.125.13).
+- His ears full of that great noise, Dhṛtarāṣṭra speaks to Vidura, glad at heart.
+- Lines (CE): Dhṛtarāṣṭra: "Kṣattar, what is this great sound, like a stirred-up ocean, risen suddenly in the arena as if splitting the sky?" (1.125.14–15).
+- Lines (CE): Vidura: "Great king, it is Pārtha, Phalguna, the joy of Pāṇḍu, come down in his *kavaca*; that is the great sound" (1.125.16).
+- Lines (CE): Dhṛtarāṣṭra: "I am blessed, I am favoured, I am protected, wise one, by the three Pāṇḍava fires born from Pṛthā's fire-stick" (1.125.17).
+- Narration (CE): When the arena has somehow grown still, Bībhatsu shows the lightness of the weapons he had from the ācārya (1.125.18). With the Āgneya he makes fire; with the Vāruṇa, water; with the Vāyavya, wind; with the Pārjanya, clouds (1.125.19); with the Bhauma he enters the earth; with the Pārvata he makes mountains; and with the Antardhāna weapon he vanishes again (1.125.20).
+- Narration (CE): In an instant tall, in an instant short; in an instant on the chariot-pole, in an instant in the middle of the chariot, in an instant down on the ground (1.125.21). Dear to his guru, with grace (*sauṣṭhava*) he hits delicate, fine and heavy targets with many arrows (1.125.22). Into the mouth of a moving iron boar he lets go five arrows, not touching, as if one (1.125.23); into a cow's horn hanging on a rope and swinging, he sinks twenty-one arrows (1.125.24). So with the sword and the bow; with the mace too, he shows his skill (1.125.25).
+- Narration (CE): Then, with the display nearly done, the gathering quieting and the music low (1.125.26)…
+- ⚠ Not CE: "This is the friend of Kaṃsa's slayer, dear to him as his own life; what he vows, he will carry through" (*1416); the discus, tomara, noose, bhiṇḍipāla and axe (*1417). Ganguli (CXXXVII): "by the Bhauma weapon, he created land" (the CE: he entered the earth); "by the Antardhana weapon all these were made to disappear" (the CE: he himself vanished again, 1.125.20).
+- Film (A13): A13.3.
 
 **AD-15-22 · The arm-slap at the gate: Karṇa** · `MAIN` · CE 1.125.27–1.126.12
-- A thunderous arm-slap at the gate (1.125.27). Droṇa ringed by the five; Duryodhana rises, ringed by his hundred brothers and Aśvatthāman (1.125.30–32).
-- Karṇa enters with innate armour and earrings, bow and sword, "like a walking mountain" (1.126.1–2). The narrator: Pṛthā's maiden-born son, a portion of the sun (1.126.3). He bows to Droṇa and Kṛpa "without much respect" (1.126.6).
-- Lines (CE): "Pārtha, whatever you did, I will do better" (1.126.9). Duryodhana is delighted; Arjuna ashamed and angry (1.126.11). With Droṇa's leave Karṇa repeats every feat (1.126.12).
-- ⚠ Not CE: "friend of Kaṃsa's slayer" (*1416).
+- Narration (CE): From the gate rises the sound of arms being slapped, showing greatness and strength, like the crash of the vajra (1.125.27). "Are the mountains splitting? Is the earth bursting? Is the sky filling with clouds heavy with water?" So the arena thinks, for a moment; and every spectator turns to face the gate (1.125.28–29).
+- Droṇa, ringed by the five Pārtha brothers, shines "like the moon joined with the five-starred Sāvitra" (Hasta) (1.125.30). Aśvatthāman and the hundred brothers ring Duryodhana, who has risen (1.125.31); mace in hand, among his brothers with weapons raised, he shines "like Purandara among the gods in the old war with the Dānavas" (1.125.32).
+- Narration (CE): Room is made by men with eyes wide in wonder, and Karṇa, conqueror of enemy cities, enters the broad arena (1.126.1), wearing his inborn armour, his face lit by his earrings, with his bow, his sword girt on, "like a mountain walking on foot" (1.126.2).
+- Narration (CE): Pṛthā's maiden-born son, of wide fame and wide eyes, a portion of the hot-rayed Sun, Karṇa, destroyer of enemy hosts (1.126.3), equal in strength to the lion, the bull and the elephant-king, like the sun, the moon and fire in light, beauty and splendour (1.126.4); tall, like a golden palm, with a lion's build, a youth, of countless virtues, the Sun's own son (1.126.5).
+- He looks all round the arena and bows to Droṇa and Kṛpa, "as if without great regard" (*nātyādṛtam iva*) (1.126.6). The whole gathering is still, eyes fixed; stirred, burning to know: "Who is he?" (1.126.7).
+- Lines (CE): The crowd: "Who is he?" (1.126.7).
+- Narration (CE): In a voice deep as a cloud, the brother speaks to the brother he does not know, the Sun's son to Indra's son (*sāvitraḥ pākaśāsanim*) (1.126.8).
+- Lines (CE): Karṇa: "Pārtha, whatever feat you have done, I will do it better while men watch; do not be amazed at yourself" (*mātmanā vismayaṃ gamaḥ*) (1.126.9).
+- Before he has finished, the people spring up on every side, as if thrown by a machine (1.126.10). Joy touches Duryodhana; shame and anger in a moment enter Bībhatsu (1.126.11). With Droṇa's leave, Karṇa, ever fond of battle, does all that Pārtha did there (1.126.12).
+- ⚠ Not CE: "at that very time, in that gathering" (*1419); the sound "filling heaven and earth" (*1418). Ganguli (CXXXVIII): "Beholding them, thou shall be amazed" for "do not be amazed at yourself" (1.126.9).
+- Film (A13): A13.4. Name card: कर्ण · राधेय.
 
 **AD-15-23 · "Speak with arrows"; sun and clouds; Kuntī faints** · `MAIN` · CE 1.126.13–29
-- Duryodhana and his brothers embrace Karṇa (1.126.13). Lines (CE): Duryodhana: "Enjoy me and the Kuru kingdom as you like." Karṇa: "I choose your friendship — and a duel with Pārtha" (1.126.14–15).
-- Lines (CE): Arjuna: "You will go to the worlds of uninvited intruders and talkers" (1.126.18).
-- Lines (CE): Karṇa: "The arena is open to all; kings are first in valour; dharma follows strength; why insults? Speak with arrows — I'll take your head before the guru" (1.126.19–20).
-- Indra's clouds shade Arjuna; the Sun scatters the clouds over Karṇa (1.126.23–25). Duryodhana's side with Karṇa; Droṇa, Kṛpa and Bhīṣma with Arjuna (1.126.26). The women split (1.126.27).
-- Kuntī recognises him and faints; Vidura revives her with sandal-water; she sees both sons armed and can do nothing (1.126.27–29).
+- Duryodhana with his brothers embraces Karṇa in joy (1.126.13).
+- Lines (CE): Duryodhana: "Welcome, mighty-armed; by good fortune you have come, giver of honour. I and the kingdom of the Kurus: enjoy us as you wish" (1.126.14).
+- Lines (CE): Karṇa: "All the rest is done for me; I choose your friendship. And I wish to fight a duel with Pārtha, Bhārata" (1.126.15).
+- Lines (CE): Duryodhana: "Enjoy pleasures with me; do what pleases your kin; put your foot on the heads of all who wish us ill, tamer of foes" (1.126.16).
+- Then Pārtha, thinking himself insulted, speaks to Karṇa, who stands in the throng of brothers unmoving like a mountain (1.126.17).
+- Lines (CE): Arjuna: "The worlds of those who come uninvited and those who chatter uninvited: to those, Karṇa, killed by me, you will go" (1.126.18).
+- Lines (CE): Karṇa: "This arena is common to all; what is yours here, Phalguna? Kṣatriyas are first in valour; dharma follows strength (1.126.19). Why insults, the comfort of the weak? Speak with arrows, Bhārata, until, before the guru, I take your head with arrows today" (1.126.20).
+- With Droṇa's leave Pārtha, hastily embraced by his brothers, goes up to him to fight (1.126.21). Karṇa, embraced by Duryodhana and his brothers, stands ready for battle, bow and arrow in hand (1.126.22).
+- Narration (CE): The sky is covered with clouds, with lightning and thunder, the rainbow going before them, rows of cranes like their laughter (1.126.23). Then, out of love (*snehāt*: whose love, the words leave open), seeing Harihaya (Indra) watching the arena, the Sun too destroys the clouds that come near (1.126.24). The Pāṇḍava is seen hidden in the shadow of the clouds; Karṇa is seen ringed by the Sun's heat (1.126.25).
+- Where Karṇa is, there the Dhārtarāṣṭras take their stand; where Pārtha is, there Bhāradvāja, Kṛpa and Bhīṣma (1.126.26). The arena splits in two, and the women too (1.126.27).
+- Narration (CE): Kuntibhoja's daughter, understanding what it means, faints (1.126.27). Vidura, who knows all dharma, revives her, sprinkling her with water mixed with sandal (1.126.28). Her breath come back, seeing both her sons in armour, deeply pained, she can do nothing at all (1.126.29).
+- ⚠ Not CE: Duryodhana embraces long-armed Karṇa again after his words (*1420); "brāhmaṇas are said to be strong in speech, vaiśyas in wealth, śūdras in work" (*1421). Ganguli (CXXXVIII): "from affection (for his son)" and "from over his own offspring" are his glosses (1.126.24); "by the help of female attendants" is not in 1.126.28.
+- Film (A13): A13.5.
 
 **AD-15-24 · Kṛpa's question; king of Aṅga** · `MAIN` · CE 1.126.30–39
-- Lines (CE): Kṛpa: "This is Kuntī's youngest, a Kaurava. Tell us your mother, father and line" (1.126.30–32).
-- Karṇa's face droops "like a lotus beaten by rain" (1.126.33).
-- Lines (CE): Duryodhana: "There are three sources of kingship — birth, valour, leading an army. If Phalguna won't fight a non-king, I crown him king of Aṅga" (1.126.34–35).
-- Crowned on the spot with parched grain, flowers and golden pots (1.126.36).
-- Lines (CE): Karṇa: "What can I give in return?" — Duryodhana: "Lasting friendship." — "So be it." They embrace (1.126.38–39).
-- Film: Part 1A interval candidate.
+- Kṛpa Śāradvata, skilled in the rules of the duel and knowing all dharma, speaks to the two, their great bows raised (1.126.30).
+- Lines (CE): Kṛpa: "This is Pṛthā's younger son (*kanīyān*), the joy of Pāṇḍu, a Kaurava; he will fight a duel with you (1.126.31). You too, mighty-armed, tell us your mother, your father and your family, and of which kings you are the increaser; then, knowing you, Pārtha will fight you, or not" (1.126.32).
+- Narration (CE): So spoken to, Karṇa's face, bent down with shame, looks like a lotus wet with rain, drooping (1.126.33).
+- Lines (CE): Duryodhana: "Ācārya, in the settled view of the śāstra there are three sources of kings: one born in a good family, a hero, and one who leads an army (1.126.34). If this Phalguna will not fight in battle one who is not a king, then I consecrate him in the kingdom of the Aṅga country" (1.126.35).
+- At that very moment, with parched grain and flowers, with golden pots, on a golden seat, by mantra-knowers, the *mahāratha* Karṇa is consecrated in the kingdom of Aṅga, and shines with royal splendour (1.126.36). With umbrella and yak-tail fans, between cries of victory, King Vṛṣa (Karṇa) then speaks to the Kaurava king (1.126.37).
+- Lines (CE): Karṇa: "What can I give you equal to this gift of a kingdom? Tell me, tiger among kings; I will do it, king." Duryodhana: "I want your friendship, without end" (1.126.38).
+- Lines (CE): Karṇa: "So be it" (*tatheti*) (1.126.39).
+- Both embrace in joy and are filled with gladness (1.126.39).
+- ⚠ Not CE: "princes do not fight with those whose family and conduct are of no account" (*1422; Ganguli prints it as main text); "fire from water, the kṣatriya from the brāhmaṇa, iron from stone" (*1423); consulting the king and the grandfather Gāṅgeya, ten million cows given to brāhmaṇas, "he is worthy of Aṅga" (*1424); crown, necklace, armlets (*1425); honoured by vipras, giving boundless wealth (*1426); the royal retinue given (*1427). Ganguli (CXXXVIII): "the youngest son of Kunti" (the CE: Pṛthā's younger son, *kanīyān*, 1.126.31); prints *1422 ("Sons of kings never fight with men of inglorious lineage") as main text.
+- Film (A13): A13.6.
 
 ---
 
 ## Act 16 · Karṇa's aftermath → the lac house → Hiḍimba → Baka (CE 1.127–1.152)
 
-**AD-16-01 · Adhiratha enters; "a dog and the sacrificial cake"** · `MAIN` · CE 1.127.1–9
-- Adhiratha enters, sweating and trembling, leaning on a staff. Karṇa drops his bow and bows his head, still wet from the coronation (1.127.1–4).
-- Lines (CE): Bhīma: "Sūta's son, take up the whip as befits your family; you no more deserve Aṅga than a dog deserves the sacrificial cake" (1.127.6–7).
-- Karṇa's lips tremble; he sighs and looks up at the Sun (1.127.8).
-- Film: Karṇa looking at the Sun is a CE beat, with no words.
+**AD-16-01 · Adhiratha enters; "a dog and the offering-cake"** · `MAIN` · CE 1.127.1–9
+- Narration (CE): Then, his upper cloth slipping, sweating, trembling, Adhiratha enters the arena, his life leaning on a staff, as if calling out (1.127.1). Seeing him, Karṇa lets go of his bow and, bound by respect for his father, his head still wet from the consecration, bows with his head (1.127.2). Then the charioteer, flustered, covering the feet with the edge of his cloth, says "Son!", full of meaning (1.127.3). He embraces him and, overcome with love, wets again with tears the head wet from the Aṅga consecration (1.127.4).
+- Lines (CE): Adhiratha: "Son!" (*putra*) (1.127.3).
+- Seeing him, the Pāṇḍava Bhīmasena, sure that "this is a sūta's son", speaks as if laughing (1.127.5).
+- Lines (CE): Bhīma: "You do not deserve death in battle from Pārtha, sūta's son; as befits your family, quickly take up the goad (*pratoda*) (1.127.6). Nor do you deserve to enjoy the kingdom of Aṅga, lowest of men, as a dog does not deserve the *puroḍāśa* cake set near the fire at the rite" (1.127.7).
+- So spoken to, Karṇa, his lower lip trembling a little, sighs and looks up at the Sun in the sky (1.127.8).
+- Then mighty Duryodhana springs up in anger from that lotus-grove of his brothers, like an elephant in rut (1.127.9).
+- Ganguli (CXXXIX): "take thou anon the whip" (the CE: the goad, *pratoda*, 1.127.6); "the butter placed before the sacrificial fire" (the CE: the *puroḍāśa* cake, 1.127.7).
+- Film (A13): A13.7. Karṇa looking at the Sun is a CE beat, with no words. Whose feet Adhiratha covers, the CE does not say (*pādau*, "the feet").
 
 **AD-16-02 · "The origins of heroes and rivers"; Kuntī's secret joy** · `MAIN` · CE 1.127.10–24
-- Lines (CE): Duryodhana: "Vṛkodara, it is not right for you to speak so (1.127.10). The origins of heroes and of rivers are hard to know." Fire born from water, the thunderbolt from Dadhīca's bone, Guha's disputed birth, Viśvāmitra, Droṇa from a pot, Kṛpa from reeds. "Can a doe bear a tiger?" Anyone who objects may string a bow with his feet (1.127.11–17).
-- The sun sets; Duryodhana leads Karṇa out by the hand by lamplight (1.127.18–19).
-- Kuntī, knowing her son, rejoices secretly at his lordship of Aṅga (1.127.22).
-- Yudhiṣṭhira comes to believe that no archer on earth equals Karṇa (1.127.24).
-- Film: the last beat is Yudhiṣṭhira's silent fear. It pays off in the forest: "I cannot sleep thinking of the sūta's son" (3.37.18), and Indra's promise to remove that fear (3.89.19–20).
+- He speaks to Bhīmasena of terrible deeds, standing there.
+- Lines (CE): Duryodhana: "Vṛkodara, it is not right for you to speak such words (1.127.10). For kṣatriyas strength is the highest; *yoddhavyaṃ kṣatrabandhunā* (even a mere kṣatriya is to fight, or to be fought: the words allow both); the sources of heroes and of rivers are hard to know (1.127.11). Fire rose from water, and pervades all that moves and does not move; the vajra that slays the Dānavas was made from Dadhīca's bone (1.127.12). The blessed god Guha, full of every secret, is heard of as Agni's son, the Kṛttikās' son, Rudra's and Gaṅgā's (1.127.13). And those born of kṣatriya women became famous brāhmaṇas; the ācārya was born from a pot, guru Kṛpa from a clump of reeds; and how you were born, that too the kings have heard (1.127.14). With earrings and armour, marked with divine signs, like the Sun: how would a doe give birth to a tiger? (1.127.15) This lord of men deserves the kingdom of the earth, not Aṅga, by the strength of his arm and with me following his command (1.127.16). Or whatever man cannot bear this deed of mine, let him mount a *ratha*, or on foot, and bend his bow" (1.127.17).
+- Narration (CE): Then from the whole arena rises a great "hā-hā", mixed with cries of "well done!"; and the Sun goes to its setting (1.127.18). Duryodhana takes Karṇa by the hand and, lit by lamps and torches, goes out of the arena (1.127.19). The Pāṇḍavas, with Droṇa, Kṛpa and Bhīṣma, all go each to his own dwelling (1.127.20).
+- Lines (CE): The people, leaving: "Arjuna!" / "Karṇa!" / "Duryodhana!" (1.127.21).
+- Narration (CE): And Kuntī, knowing him by the divine signs for her son, the lord of Aṅga, feels a hidden joy grow out of love (1.127.22). And Duryodhana's fear, born of Arjuna, quickly vanishes now that he has Karṇa (1.127.23). And that hero, who had laboured at the weapons, speaks to Suyodhana with the greatest conciliation; and Yudhiṣṭhira then thinks: "There is no archer on earth equal to Karṇa" (1.127.24).
+- ⚠ Not CE: Viśvāmitra and others reached brahmanhood (*1428); those born of kṣatriya women to brāhmaṇas at the destruction of the kṣatriyas (*1429); "Droṇa, best of weapon-bearers… Kṛpa in the line of Gautama" (*1430); "a sūta will bear him?… such a hero, bright in battle" (*1431). The list of Duryodhana, Karṇa, Yuyutsu and the others (App. I No. 78) is inserted after 1.128.4ab (in D2 after 1.127.11ab): see A14. Ganguli (CXXXVII): prints *1428 (Viswamitra) and *1430 (Kripa of Gotama's race); "Your own births… are known to me" (the CE: the kings have heard, 1.127.14); "bend his bow with the help of his feet" (the CE: "mount a ratha, or on foot, bend his bow", 1.127.17); "a confused murmur amongst the spectators approving of Duryodhana's speech" (the CE: a great "hā-hā" mixed with cries of "well done", 1.127.18).
+- Film (A13): A13.8–A13.9. The last beat is Yudhiṣṭhira's silent fear. It pays off in the forest: "I cannot sleep thinking of the sūta's son" (3.37.18), and Indra's promise to remove that fear (3.89.19–20).
 
 **AD-16-03 · Drupada captured; Droṇa's revenge** · `MAIN` · CE 1.128
 - Droṇa's fee: "Seize Drupada in battle and bring him" (1.128.1–2). They crush the Pāñcālas and his city and bring Drupada with his ministers (1.128.3–5).
