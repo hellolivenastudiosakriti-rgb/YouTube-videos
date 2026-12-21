@@ -1,4 +1,4 @@
-# P1C04 · रंगभूमि और लाक्षागृह — भाग १, अध्याय ४ (≈70:35 – 94:40)
+# P1C04 · रंगभूमि और लाक्षागृह — भाग १, अध्याय ४ (≈70:35 – 95:55)
 **Logline:** Ek ajnabi raja banta hai, ek boodha saarathi ro padta hai, ek maa chhipkar khush hoti hai — aur jo bhai jeet gaye the, unhe lākh ke ghar mein zinda jalane ki taiyaari hoti hai.
 **Chapter hook (end):** Hastinapura "mare hue" Pāṇḍavon ka shok manata hai — Vidura jalte aasmaan ko dekhta hai — aur door jungle ke andhere mein do peeli aankhein khulti hain.
 
@@ -258,57 +258,129 @@
 
 ---
 
-## P1C04S13 · INT. DHṚTARĀṢṬRA'S CHAMBER / A DARK ROOM — THE PLOT · ⏱ 2:00
-- **LOC:** LOC_HASTINAPURA_CHAMBERS (one lamp)
-- **CAST:** DUR_C, DHR_B, PUR_A, KRN_B, SHK_B
-- **CE:** 1.129.1–5; 1.130.1–4; 1.131; 1.132.2–10
-- **HOOK:** Ek pita jo "na" kehna chahta hai — aur ek mantri ko diya gaya daahina haath.
+## P1C04S13 · EXT. HASTINAPURA SQUARES — THE TALK · ⏱ 0:35
+- **LOC:** LOC_HASTINAPURA_CITY (noon; the squares and halls)
+- **CAST:** DUR_B, BHM_B, ARJ_B, X_CITIZEN
+- **CE:** 1.129.1–10 (Karṇa and Śakuni narrated only, 1.129.2)
+- **HOOK:** Shehar ek naam le raha hai — aur woh naam Duryodhana ka nahi.
+- **MUSIC:** —
+- **SFX:** SFX_CROWD_ROAR (low, far)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 6 | ING | BHM_B, ARJ_B, X_CITIZEN, DUR_B | wide, the crowd; Duryodhana at its edge, watching | Bhīma, beyond all in strength; Arjuna, accomplished; Duryodhana burns | L01 | SFX_CROWD_ROAR |
+| 02 | 8×2 | F2V | X_CITIZEN | MS, faces in the squares and halls, one after another | the townspeople talk | L02 | — |
+| 03 | 8 | F2V | DUR_B | CU, at the crowd's edge | he hears, cannot bear it, turns away | — | — |
+
+**DIALOGUE**
+- L01 · VAI_A (V.O.) · VOX_00 · कर्ण और शकुनि अनेक उपायों से पांडवों को मारना चाहते थे। पांडव सब जानते थे, और विदुर के कहे, चुप रहते थे। {CE 1.129.2–3}
+- L02 · X_CITIZEN · VOX_CROWD · [many voices] आँख न होने से धृतराष्ट्र पहले राज्य न पा सके — अब राजा कैसे होंगे? …भीष्म राज्य पहले ही ठुकरा चुके। …आज ज्येष्ठ पांडव का अभिषेक करें — युवा है, पर शील बड़ों-सा। {CE 1.129.5–7}
+
+---
+
+## P1C04S14 · INT. DHṚTARĀṢṬRA'S CHAMBER — FATHER AND SON · ⏱ 1:25
+- **LOC:** LOC_HASTINAPURA_CHAMBERS (evening; one lamp)
+- **CAST:** DUR_B, DHR_B
+- **CE:** 1.129.11–18; 1.130.1–20
+- **HOOK:** "Yahi baat mere hriday mein bhi ghoomti hai" — ek pita jo use kholta nahi.
 - **MUSIC:** MUS_P1C04_H
 - **AMB:** SFX_AMB_PALACE_NIGHT
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | DUR_C, KRN_B, SHK_B | MS, three heads close | Karṇa and Śakuni with Duryodhana — schemes | L01 | — |
-| 02 | 8×2 | F2V | DUR_C | MCU, at his father's feet | the citizens want Yudhiṣṭhira as king | L02 | — |
-| 03 | 8×2 | F2V | DHR_B | CU — the blind king, torn | his answer | L03 | — |
-| 04 | 8 | ING | DUR_C, PUR_A | MS, a dark corridor; Duryodhana holds Purocana's right hand | the instruction | L04 | — |
-| 05 | 8×2 | F2V | DUR_C | ECU, whisper | the recipe for a death | L05 | — |
+| 01 | 6 | ING | DUR_B, DHR_B | wide, the lamp; the blind king alone, his son bows and sits at his feet | father and son, alone | — | — |
+| 02 | 8×2 | F2V | DUR_B | MCU, at his father's feet | the townspeople want the Pāṇḍava | L01 | — |
+| 03 | 8×2 | F2V | DHR_B | CU — the blind king, a moment's thought | Pāṇḍu, and the people | L02 | — |
+| 04 | 8×2 | F2V | DUR_B | MCU | money, honour, a gentle means | L03 | — |
+| 05 | 4 | F2V | DHR_B | ECU, a long silence | — | — | silence |
+| 06 | 8×2 | F2V | DHR_B | CU, low | "this turns in my heart too" | L04 | — |
+| 07 | 8×2 | F2V | DUR_B | MCU, leaning in | the court weighed; send them today | L05 | — |
+| 08 | 4 | INS | — | the lamp flame | no answer | — | — |
 
 **DIALOGUE**
-- L01 · VAI_A (V.O.) · VOX_00 · कर्ण और शकुनि अनेक उपायों से पांडवों को मारना चाहते थे… और पांडव सब जानते थे — विदुर की सलाह पर, चुप रहते थे। {CE 1.129.2–3}
-- L02 · DUR_C · VOX_10 · [bitter] चौराहों पर, सभाओं में, नगरवासी कहते हैं — नेत्रहीन होने से धृतराष्ट्र को राज्य नहीं मिला; अब युधिष्ठिर राजा बने। पिताजी, हमारा क्या होगा? {CE 1.129.4–5}
-- L03 · DHR_B · VOX_02 · [torn] पांडु सदा धर्म में रहा, मेरा प्रिय करता था — सारा राज्य मुझे सौंप देता था। उसका पुत्र भी वैसा ही धर्मपरायण है, प्रजा का प्रिय। उसे उसके बाप-दादा के राज्य से बलपूर्वक कैसे हटाऊँ? पांडु के पाले मंत्री, सेना, प्रजा — क्या वे युधिष्ठिर के लिए हमें, बंधुओं सहित, मार न डालेंगे? {CE 1.130.2–7}
-- L04 · DUR_C · VOX_10 · [soft, trusting] पुरोचन, यह धन से भरी पृथ्वी जितनी मेरी है, उतनी तुम्हारी। तुमसे अधिक विश्वासपात्र मेरा कोई नहीं। पांडव पिताजी की आज्ञा से वारणावत के उत्सव में जा रहे हैं। {CE 1.132.3–6}
-- L05 · DUR_C · VOX_10 · [whispers] आज ही गधों वाले तेज़ रथ से जाओ। शस्त्रागार के पास एक चार-शाला भवन बनवाओ — सन, राल, जो कुछ जलने वाला हो — घी, तेल और खूब सारी लाख से उसकी दीवारें लिपवाओ। {CE 1.132.7–10}
+- L01 · DUR_B · VOX_10 · [bitter] पिताजी, आपको और भीष्म को अनदेखा कर, नगरवासी पांडव को स्वामी चाहते हैं। …उसके बाद उसका पुत्र, फिर उसका… और हम — दूसरों के पिंड पर जीने वाले। {CE 1.129.12, 15–17}
+- L02 · DHR_B · VOX_02 · [torn] पांडु राज्य नित्य मेरे आगे रखता था। उसका पुत्र भी वैसा ही है… लोग, युधिष्ठिर के लिए, हमें बंधुओं सहित मार न डालेंगे? {CE 1.130.3–4, 7}
+- L03 · DUR_B · VOX_10 · प्रजा को मैंने धन और मान से बाँध लिया है; कोष और मंत्री मेरे हाथ में हैं। …आप कोमल उपाय से, उन्हें वारणावत भेज दीजिए। {CE 1.130.8–10}
+- L04 · DHR_B · VOX_02 · [low] दुर्योधन… यही बात मेरे हृदय में भी घूमती है। पर अभिप्राय पापी है — इसलिए मैं इसे खोलता नहीं। न भीष्म, न द्रोण, न क्षत्ता, न गौतम — कोई इसे कभी न मानेगा। {CE 1.130.12–13}
+- L05 · DUR_B · VOX_10 · भीष्म बीच में हैं; द्रोण-पुत्र मेरे साथ है, और जहाँ पुत्र, वहाँ द्रोण। …क्षत्ता अकेला कुछ न कर सकेगा। आज ही उन्हें माँ सहित वारणावत भेज दीजिए। {CE 1.130.16, 18–19}
 
 ---
 
-## P1C04S14 · EXT. CITY BOUNDARY — MORNING — VIDURA'S RIDDLE · ⏱ 1:45
-- **LOC:** LOC_HASTINAPURA_CITY (morning)
-- **CAST:** VID_B, YUD_B, KUN_C, BHM_B, ARJ_B, NAK_B, SAH_B, X_CITIZEN
-- **CE:** 1.133.18–30
-- **HOOK:** Sabke saamne, ek aisi bhasha mein chetavni jo sirf ek samjhe.
-- **MUSIC:** MUS_P1C04_H (suspense drones, whispered textures)
+## P1C04S15 · INT. HASTINAPURA COURT — THE FESTIVAL OF PAŚUPATI · ⏱ 0:35
+- **LOC:** LOC_HASTINAPURA_COURT (day)
+- **CAST:** DUR_B, X_KAURAVA_YOUTHS, X_CITIZEN, X_COURTIER, DHR_B, YUD_B, BHM_B, ARJ_B, NAK_B, SAH_B, BHS_C, VID_B, DRO_C, KRP_A, ASW_A, GAN_B, X_KING
+- **CE:** 1.131.1–18 (the elders named, 1.131.12–13; Bāhlika and Somadatta as X_KING)
+- **HOOK:** Ek nyota jise "na" nahi kaha ja sakta.
+- **MUSIC:** MUS_P1C04_H
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | X_CITIZEN, YUD_B, KUN_C | wide | citizens weep as the Pāṇḍavas leave for Vāraṇāvata | — | crowd weeping |
-| 02 | 8×3 | F2V | VID_B, YUD_B | two-shot walking, Vidura speaking low in the open | the riddle | L01–L03 | — |
-| 03 | 6 | F2V | YUD_B | CU | "understood" — Vidura circles them and turns back | L04 | — |
-| 04 | 8 | F2V | KUN_C, YUD_B | two-shot on the road | later | L05–L06 | — |
-| 05 | 6 | INS | — | title card | "फाल्गुन, अष्टमी — रोहिणी नक्षत्र" | — | — |
+| 01 | 4 | ING | DUR_B, X_KAURAVA_YOUTHS, X_CITIZEN | MS, hands and gold | slowly, the subjects won with money and honour | — | — |
+| 02 | 6 | F2V | X_COURTIER, YUD_B, BHM_B, ARJ_B, NAK_B, SAH_B | MS, a counsellor speaking; the Pāṇḍavas listening | the festival | L01 | — |
+| 03 | 8 | F2V | DHR_B | MCU, on the throne | the invitation | L02 | — |
+| 04 | 4 | F2V | YUD_B | CU | the king's wish, and his own want of allies | L03 | — |
+| 05 | 8 | ING | YUD_B, BHS_C, VID_B, DRO_C, X_KING, KRP_A, ASW_A, GAN_B | wide, slow; Yudhiṣṭhira before each elder, his words not heard; their faces brighten | the blessing | L04 | — |
 
 **DIALOGUE**
-- L01 · VID_B · VOX_03 · [low, smiling for the crowd] जो लोहे का नहीं, फिर भी तेज़ है और शरीर काटता है — उस शस्त्र को जो जानता है, शत्रु उसे नहीं मार सकते। {CE 1.133.19}
-- L02 · VID_B · VOX_03 · सूखी घास और सर्दी को नष्ट करने वाली आग भी बिल में रहने वालों को नहीं जलाती — जो ऐसे अपनी रक्षा करे, वही जीता है। {CE 1.133.20–21}
-- L03 · VID_B · VOX_03 · अंधा न रास्ता जानता है, न दिशा। …साही की तरह बिल में शरण लेकर आग से बचा जा सकता है। घूमकर रास्ते जानो — नक्षत्रों से दिशा। {CE 1.133.22–23}
-- L04 · YUD_B · VOX_05 · [quiet] समझ गया। {CE 1.133.24}
-- L05 · KUN_C · VOX_04 · क्षत्ता ने तुमसे जो कहा — जैसे बोले ही न हों — मैं कुछ न समझी, पुत्र। {CE 1.133.26–27}
-- L06 · YUD_B · VOX_05 · [low] विष और आग से सावधान रहना है, माँ। और कोई रास्ता अनजाना न रहे। {CE 1.133.28–29}
+- L01 · X_COURTIER · VOX_CROWD · वारणावत नगर में पशुपति का महा-उत्सव आरंभ हुआ है — पृथ्वी पर सबसे रमणीय! {CE 1.131.3}
+- L02 · DHR_B · VOX_02 · [warm] पुत्रो, मन हो तो वारणावत के उत्सव में देवताओं की तरह विहार करो… और सुख से फिर इसी हस्तिनापुर लौट आना। {CE 1.131.8, 10}
+- L03 · YUD_B · VOX_05 · [quiet] ऐसा ही हो। {CE 1.131.11}
+- L04 · BHS_C (all the elders, together) · VOX_CROWD · [glad] मार्ग में सदा तुम्हारा कल्याण हो… कहीं से कोई अशुभ न हो, पांडुनंदनो। {CE 1.131.17}
 
 ---
 
-## P1C04S15 · INT. "ŚIVA'S HOUSE", VĀRAṆĀVATA — THE SMELL · ⏱ 2:00
+## P1C04S16 · INT. A SOLITARY ROOM — NIGHT — THE RIGHT HAND · ⏱ 0:40
+- **LOC:** LOC_HASTINAPURA_CHAMBERS (night; one lamp)
+- **CAST:** DUR_B, PUR_A
+- **CE:** 1.132.1–19
+- **HOOK:** Ek mantri ka daahina haath — aur ek ghar ki vidhi.
+- **MUSIC:** MUS_P1C04_H (suspense drones, whispered textures)
+- **SFX:** SFX_CHARIOT_ROLL (far)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 6 | ING | DUR_B, PUR_A | MS, one lamp; Duryodhana, overjoyed, takes Purocana aside by the right hand | the right hand | — | — |
+| 02 | 8 | F2V | DUR_B | MCU, soft | the earth as yours as mine; go today; the house | L01 | — |
+| 03 | 8×2 | F2V | DUR_B | ECU, whisper | hemp, resin, lac; the fire at the door | L02 | — |
+| 04 | 4 | F2V | PUR_A | CU, a small bow | the promise | L03 | — |
+| 05 | 6 | INS | DUR_B | the lamp; far off, the wheels of a cart drawn by asses, going away | Purocana gone | — | SFX_CHARIOT_ROLL |
+
+**DIALOGUE**
+- L01 · DUR_B · VOX_10 · [soft, trusting] पुरोचन, धन-भरी यह पृथ्वी जितनी मेरी, उतनी तुम्हारी। …आज ही वारणावत जाओ; वहाँ शस्त्रागार से सटा एक चार-शाला भवन बनवाओ। {CE 1.132.3, 7–8}
+- L02 · DUR_B · VOX_10 · [whispers] सन, राल — जो कुछ जलने वाला हो। घी, तेल और खूब लाख मिली मिट्टी से दीवारें लिपवाओ। …जब जान लो कि वे निश्चिंत, निर्भय सो रहे हैं — तब भवन के द्वार से आग लगा देना। {CE 1.132.9–10, 16}
+- L03 · PUR_A · VOX_U46 · [smooth] ऐसा ही हो। {CE 1.132.18}
+
+---
+
+## P1C04S17 · EXT. HASTINAPURA, THE ROAD OUT — MORNING — VIDURA'S RIDDLE · ⏱ 1:45
+- **LOC:** LOC_HASTINAPURA_CITY (morning; the great gate and the road)
+- **CAST:** YUD_B, BHM_B, ARJ_B, NAK_B, SAH_B, KUN_C, BHS_C, DHR_B, DRO_C, VID_B, KRP_A, X_CITIZEN, X_BRAHMIN
+- **CE:** 1.133.1–30
+- **HOOK:** Sabke beech, jaise bina bole — ek paheli jo sirf ek samjhe.
+- **MUSIC:** MUS_P1C04_H (suspense drones, whispered textures)
+- **SFX:** SFX_CHARIOT_ROLL
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 8 | ING | YUD_B, BHM_B, ARJ_B, NAK_B, SAH_B, BHS_C, DHR_B, DRO_C, VID_B, KRP_A | wide, the great gate; chariots yoked with wind-swift horses | mounting, they clasp Bhīṣma's feet as men in pain, then the king's and the elders' | — | SFX_CHARIOT_ROLL |
+| 02 | 6 | ING | KUN_C, YUD_B, X_CITIZEN | MS | embraces, the children's greeting, leave of the mothers; the walk round | — | — |
+| 03 | 8 | ING | X_CITIZEN, X_BRAHMIN, VID_B | wide, the road; the townspeople follow, worn with grief; some brāhmaṇas cry out, their words lost | the following crowd | — | crowd |
+| 04 | 6 | ING | YUD_B, X_CITIZEN | MS | Yudhiṣṭhira turns them back; they walk round him, bless him and go home; the road empties | — | — |
+| 05 | 8×4 | F2V | VID_B, YUD_B | two-shot walking, Vidura speaking low, his face calm, attendants near | the riddle, whole | L01 | — |
+| 06 | 4 | F2V | YUD_B | CU | the answer; Vidura walks round them and turns back | L02 | — |
+| 07 | 8 | F2V | KUN_C, YUD_B | two-shot, Kuntī on the chariot | "we do not know it" | L03 | — |
+| 08 | 8×2 | F2V | YUD_B | MCU, low | what Vidura said; "It is understood" | L04 | — |
+| 09 | 6 | INS | — | title card over the dust of the road | "फाल्गुन का आठवाँ दिन · रोहिणी" | — | — |
+
+**DIALOGUE**
+- L01 · VID_B · VOX_03 · [low, his face calm] समझकर ऐसा करो कि विपत्ति पार हो। लोहे का नहीं, फिर भी तीखा, शरीर काटने वाला शस्त्र — जो उसे जानता है, उस काट जानने वाले को शत्रु नहीं मारते। सूखी घास और सर्दी का नाशक, बड़ी झाड़ी में बिल के वासी को नहीं जलाता — जो ऐसे अपनी रक्षा करे, वह जीता है। बिना आँख वाला न मार्ग जानता है, न दिशाएँ पाता है; बिना धैर्य वाला समृद्धि नहीं पाता — समझो, तुम जगा दिए गए हो। जो अपने नहीं, उनका दिया बिना लोहे का शस्त्र मनुष्य ले लेता है; साही की शरण पाकर, वह आग से छूट सकता है। घूमते हुए वह मार्ग जानता है, नक्षत्रों से दिशाएँ पाता है; अपने पाँचों को स्वयं दबाए रखे, तो वह दबाया नहीं जाता। {CE 1.133.19–23}
+- L02 · YUD_B · VOX_05 · [quiet] ऐसा ही हो। {CE 1.133.26}
+- L03 · KUN_C · VOX_04 · क्षत्ता ने लोगों के बीच, जैसे बिना बोले, जो कहा, और तुमने 'ऐसा ही हो' कहा — वह हम नहीं जानते। {CE 1.133.26}
+- L04 · YUD_B · VOX_05 · [low] विदुर ने मुझसे कहा: 'विष और आग से सजग रहना।' 'तुम सबसे कोई मार्ग अनजाना न रहे।' 'इंद्रियाँ जीतकर, तुम पृथ्वी पाओगे।' और मैंने विदुर से कहा: 'समझ गया।' {CE 1.133.28–29}
+
+---
+
+## P1C04S18 · INT. "ŚIVA'S HOUSE", VĀRAṆĀVATA — THE SMELL · ⏱ 2:00
 - **LOC:** LOC_VARANAVATA (day)
 - **CAST:** YUD_B, BHM_B, PUR_A, MIN2_A, ARJ_B, NAK_B, SAH_B, KUN_C
 - **CE:** 1.134.12–30; 1.135.1–17 (miner's password 1.135.6; trapdoor 1.135.16–17)
@@ -334,7 +406,7 @@
 
 ---
 
-## P1C04S16 · INT. MANSION — STORM NIGHT — SIX SLEEPERS · ⏱ 2:15
+## P1C04S19 · INT. MANSION — STORM NIGHT — SIX SLEEPERS · ⏱ 2:15
 - **LOC:** LOC_VARANAVATA (storm night → inferno)
 - **CAST:** YUD_B, BHM_B, ARJ_B, NAK_B, SAH_B, KUN_C, NSD_A, PUR_A, X_NISHADA, X_BRAHMIN
 - **CE:** 1.136.1–14
@@ -362,7 +434,7 @@
 
 ---
 
-## P1C04S17 · EXT. FOREST BEYOND THE MOAT — NIGHT — ELEVATION #4 "THE RUN" · ⏱ 1:15
+## P1C04S20 · EXT. FOREST BEYOND THE MOAT — NIGHT — ELEVATION #4 "THE RUN" · ⏱ 1:15
 - **LOC:** LOC_FOREST_NIGHT (fire glow)
 - **CAST:** BHM_B, KUN_C, YUD_B, ARJ_B, NAK_B, SAH_B
 - **CE:** 1.136.15–19
@@ -379,7 +451,7 @@
 
 ---
 
-## P1C04S18 · EXT. FOREST CLEARING / INT. HASTINAPURA — DAWN · ⏱ 1:30
+## P1C04S21 · EXT. FOREST CLEARING / INT. HASTINAPURA — DAWN · ⏱ 1:30
 - **LOC:** LOC_FOREST_NIGHT (moonlit clearing), LOC_HASTINAPURA_COURT (dawn mourning)
 - **CAST:** YUD_B, BHM_B, KUN_C, DHR_B, VID_B, DUR_C, X_COURTIER
 - **CE:** 1.137.1–2, 15–18

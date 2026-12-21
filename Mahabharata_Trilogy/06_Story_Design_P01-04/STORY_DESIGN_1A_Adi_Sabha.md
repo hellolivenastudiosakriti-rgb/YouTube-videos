@@ -399,8 +399,18 @@ This sequence is an intercut, in this order:
 - **QUIET@76:** the citizens want Yudhiṣṭhira (AD-16-04).
 - **The key line for Dhṛtarāṣṭra:** "This same thing turns in my own heart, but I don't reveal it because it is sinful" (1.130.12).
 - **Duryodhana reads the court** (1.130.16–18).
-- **HOOK@79 · Purocana's brief:** hemp, resin, clay with ghee, oil, fat and lac; "set fire at the door while they sleep in trust" (1.132.7–17).
-- **HOOK@80 · Vidura's riddle,** "in the mleccha manner" (1.133.17–23). It must be spoken exactly, and the audience decodes it with Kuntī (1.133.26–29).
+- **HOOK@79 · Purocana's brief:** hemp, resin, clay mixed with ghee, oil and lac; "set fire at the door while they sleep in trust" (1.132.7–16).
+- **HOOK@80 · Vidura's riddle,** in riddling speech, "as if not saying it" (*pralāpajñaḥ*, 1.133.18; 1.133.26). It must be spoken exactly (1.133.19–23), and the audience decodes it with Kuntī (1.133.26–29). The CE's "mleccha speech" is at 1.135.6 (A16), not here.
+- **Notes from the screenplay (21 Dec):**
+  - Karṇa and Śakuni's "many means" (1.129.2) are narration only: no plotting scene. Duryodhana's words to his father are 1.129.12–17 ("his son after him… we, living on others' food"); "Father, what will become of us?" was not in any text.
+  - The invitation is the CE's: counsellors set on by Dhṛtarāṣṭra speak of the festival of Paśupati (1.131.2–4); Dhṛtarāṣṭra invites; Yudhiṣṭhira, knowing the king's wish and his own want of allies, says "So be it" (1.131.11). Dhṛtarāṣṭra's assent to Duryodhana has no words in the CE: he is silent, then acts.
+  - The farewell list is the CE's (1.131.12–13): Bhīṣma, Vidura, Droṇa, Bāhlika, Somadatta, Kṛpa, Aśvatthāman, Gāndhārī. Bhūriśravas is star *1450.
+  - Purocana is taken aside by the right hand (1.132.2), goes in a cart yoked with asses (*rāsabha*, 1.132.7, 18), and says "So be it". Ganguli's "mules" and "accidental" (1.132.17) are his.
+  - The riddle's shelter is a porcupine's (*śvāvit*, 1.133.22), not a jackal's hole "with many outlets". Yudhiṣṭhira says "So be it" to Vidura (reported by Kuntī, 1.133.26) and tells Kuntī he said "It is understood" (1.133.29); a direct "it is known" is star *1459. Kuntī hears: poison and fire; no path unknown; master of the senses, the earth (1.133.28–29).
+  - The date is "the eighth day of Phālguna, under Rohiṇī" (1.133.30); the CE names no tithi or fortnight.
+  - Duryodhana stays `DUR_B`. Five production scenes, one location each (`P1C04` S13–S17).
+  - Trims for time (1.129.13–14, 16, 18; 1.130.2, 5–6, 11, 14–15, 17, 20; 1.131.7, 9, 14–15; 1.132.4–6, 11–15, 17; 1.133.7–12, 14–16, 27) are kept whole for the OTT version.
+- **Screenplay:** `../03_Screenplays/1A/A15_Sabha_ka_Vish.md` (v1, 21 Dec).
 
 **A16 · The lac house (1:21–1:30) → INTERVAL**
 - **HOOK@82:** the house "named Śiva". Yudhiṣṭhira smells fat, ghee and lac (1.134.11–13): "he has position, we have none; he has allies, we have none; he has a treasury, we have none" (1.134.19–28).
@@ -646,7 +656,7 @@ Each name card appears the first time the character is seen as an adult or on a 
 | Aśvatthāman, Kṛpa | A11 | — | अश्वत्थामा · कृप | — |
 | Drupada | A11 young; A14 king | The insult; then captured | द्रुपद · पांचाल | — |
 | Ekalavya | A12 · AD-15-15 | Seven arrows in the dog's mouth | एकलव्य · निषाद | Black deerskin, dirt-smeared (1.123.15–19) |
-| Purocana | A15 · AD-16-07 | Takes the brief | पुरोचन | The mule-cart (1.132.7) |
+| Purocana | A15 · AD-16-07 | Takes the brief, by the right hand (1.132.2) | पुरोचन | The cart yoked with asses (1.132.7, 18) |
 | Hiḍimbā, Ghaṭotkaca | A17 | — | हिडिम्बा · घटोत्कच | — |
 | Draupadī, Dhṛṣṭadyumna | A19 · AD-17-04/05 | Rise from the fire and the altar | कृष्णा · याज्ञसेनी / धृष्टद्युम्न | Blue-lotus fragrance; blue curling hair (1.155.41–43) / innate armour |
 | Dhaumya | A20 · AD-17-15 | Becomes the priest | धौम्य | Later: the kuśa and the sāmans of Yama (2.71.7) |

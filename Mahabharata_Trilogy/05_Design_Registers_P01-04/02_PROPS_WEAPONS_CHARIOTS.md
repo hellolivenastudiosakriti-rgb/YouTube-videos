@@ -150,7 +150,7 @@ Each Kuru hero's chariot carries his own banner (section B). The CE describes:
 | CHR_JAYADRATHA | Draupadī is carried off on it and names her husbands from it (3.254); Arjuna kills its horses from a krośa away (3.255) | VA-29-05 to VA-29-09 |
 | CHR_VIKARNA | Karṇa flees from the gandharvas on Vikarṇa's chariot (3.230) | VA-27-05 |
 | CHR_ANGARAPARNA | The gandharva's chariot, burned by Arjuna's Āgneya weapon (1.158) | AD-17-08 |
-| CHR_PUROCANA_MULECART | "Go today, in a mule-cart" (rāsabha-yukta syandana, 1.132.7, 1.132.18) | AD-16-07 |
+| CHR_PUROCANA_RASABHA | "Go to Vāraṇāvata this very day, in a fast chariot yoked with asses" (rāsabha-yukta syandana, 1.132.7, 1.132.18; Ganguli's "mules" is a slip) | AD-16-07 |
 | CHR_VASU_CRYSTAL | Indra gives King Vasu a crystal sky-chariot (1.57.17–20) | AD-09-04 — inlay |
 | CHR_ARENA_PRINCES | In the arena the princes show bow work, chariot driving, fighting from elephant-back and horseback, and wrestling (1.124.27) | AD-15-19 to AD-15-23 |
 | CHR_DOWRY_DRUPADA | Drupada's dowry: 100 chariots with golden standards, 100 elephants (1.190.15–17) | AD-17-35 |

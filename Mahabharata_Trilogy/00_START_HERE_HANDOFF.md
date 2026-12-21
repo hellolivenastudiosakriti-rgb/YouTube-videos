@@ -55,7 +55,9 @@
 
 20. **A14 likha gaya (21 Dec):** Gurudakshinā (`03_Screenplays/1A/A14_Gurudakshina.md`). Droṇa ki dakshina aur "ऐसा ही हो!" (1.128.1–3), Pāñcālon par chadhaai, Drupada mantriyon ke saath pakda gaya (1.128.4–6), Droṇa ka jawaab: "…अब पुरानी मित्रता चाहते हो?", "…आधा राज्य तुम पाओ", "भागीरथी के दक्षिण तट पर तुम राजा, उत्तर पर मैं" (1.128.7–12), Drupada ka uttar (1.128.13), aur Kāmpilya mein udaas Drupada, putra ki kaamna (1.128.14–18). Ab 1A 0:00 se 1:16 tak likhi hai. CE ke hisaab se: Droṇa Drupada ke apne shabd lautaate hain (1.128.7, 11 = 1.122.7, 9); "aadha raajya main rakhta hoon" nahi, aadha raajya Drupada ko vardaan (1.128.10, 14); Drupada chup nahi, jawaab deta hai (1.128.13); "Droṇa ko maarne waala putra" yahan nahi, sirf "putra ki kaamna" (1.128.17); lambi ladaai (Kaurava pehle haare, Bhīma aur haathi, Satyajit, Arjuna rath par kooda) App. 78 hai, CE nahi; nagar Ahicchatrā hai (1.128.18), Kāmpilya nahi. Location Bible: naya `LOC_AHICCHATRA` (register mein `_NEW` hataya), `LOC_KAMPILYA` mein "shreshth nagar" (1.128.15). Look Bible: naya extra `X_KAURAVA_YOUTHS` (Duryodhana ke jawaan bhai; `X_KAURAVA_BOYS` 10–13 ka tha, A12 ke montage ke baad galat). Production `P1C04` S10 ab teen scene (S10 dakshina, S11 Ahicchatrā, S12 Kāmpilya); purane S11–S16 ab S13–S18.
 
-**Agla kadam:** A15 (nagarvaasi Yudhiṣṭhira ko chahte hain, Dhṛtarāṣṭra: "yahi baat mere mann mein bhi ghoomti hai", Duryodhana sabha ko padhta hai, Purocana, Vidura ki paheli; 1.129–1.133), phir A16… film ke order mein.
+21. **A15 likha gaya (21 Dec):** Sabhā ka vish (`03_Screenplays/1A/A15_Sabha_ka_Vish.md`). Chauraahon par log: "आज ज्येष्ठ पांडव का अभिषेक करें" (1.129.5–7); Duryodhana pita se: "उसके बाद उसका पुत्र, फिर उसका… दूसरों के पिंड पर जीने वाले" (1.129.12–17); Dhṛtarāṣṭra: "यही बात मेरे हृदय में भी घूमती है… अभिप्राय पापी है, इसलिए मैं इसे खोलता नहीं" (1.130.12); Duryodhana sabha ko tolta hai (1.130.16–19); Paśupati ka utsav aur nyota, Yudhiṣṭhira: "ऐसा ही हो" (1.131); Purocana ka daahina haath aur aadesh: "…भवन के द्वार से आग लगा देना" (1.132); vidaai, aur Vidura ki poori paheli, CE ke kram mein (1.133.19–23); Kuntī aur Yudhiṣṭhira (1.133.26–29); "फाल्गुन का आठवाँ दिन · रोहिणी" (1.133.30). Ab 1A 0:00 se 1:21 tak likhi hai. CE ke hisaab se: "mleccha bhasha" yahan nahi (CE: *pralāpajña*, "jaise bina bole", 1.133.18, 26; "mlecchavācā" 1.135.6, A16 mein); saahi ki sharan, siyaar ka bil nahi (1.133.22); Yudhiṣṭhira Vidura ko "ऐसा ही हो" kehta hai, "समझ गया" sirf Kuntī ko batata hai (1.133.26, 29; seedha jawaab star *1459); Karṇa–Śakuni ka scene nahi, sirf V.O. (1.129.2); Bhūriśravas vidaai mein star hai (*1450); gadhe, khacchar nahi (1.132.7). Cards AD-16-04..08 poore CE ke saath. Production `P1C04` S13–S14 ab paanch scene S13–S17 (ek location har scene); purane S15–S18 ab S18–S21; P1C04–P1C07 ke time-range 1:15 aage khiske. Purocana ki awaaz `VOX_U46`. Look Bible: `GAN_B`, `ASW_A` ab `P1C04` mein; `SHK_B` `P1C04` se hata. Props register: `CHR_PUROCANA_RASABHA`.
+
+**Agla kadam:** A16 (lākṣāgṛha: "Śiva" naam ka ghar, Yudhiṣṭhira ko charbi-ghee-laakh ki gandh, khodne waala aur "mleccha-vāṇī" 1.135.6, ek saal, Niṣādī aur paanch bete, aag, surang, Bhīma sabko uthata hai, Hastinapura ka shok, Vidura "thoda hi dukhi"; 1.134–1.138 aur INTERVAL), phir A17… film ke order mein.
 
 **आपकी तरफ़ से अभी बाकी:**
 - CE की उलझनें (दोनों Story Design फ़ाइलों का सेक्शन 7)।
@@ -184,7 +186,7 @@ The full trailer scene list for both films is in the private file `past_decision
 2. ⏭ Gemini reconciliation — **skipped** (19 Dec). Gemini only reviews drafts.
 3. ✅ Design registers (19 Dec).
 4. ✅ Story Design Document 1A/1B with a beat/drop map (19 Dec).
-5. ▶ **Screenplay:** Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. **A01–A14 are written** (19–21 Dec): 1A from 0:00 to 1:16. The Captain locked the register (see 3.7). Next: A15, A16… in film order.
+5. ▶ **Screenplay:** Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. **A01–A15 are written** (19–21 Dec): 1A from 0:00 to 1:21. The Captain locked the register (see 3.7). Next: A16, A17… in film order.
 6. Fact-check index, then the QR verification video.
 7. Trailer script v1, second by second.
 
@@ -230,14 +232,14 @@ The full trailer scene list for both films is in the private file `past_decision
 | Scene spines, 716 cards, every verse covered | `01_Research/04_Scene_Spine_P01-04/` + `check_coverage.py` | Done |
 | Design registers: characters and ages, props/chariots/banners, sets, creatures, reusable kits, generated reuse lists | `05_Design_Registers_P01-04/` + `tools/build_registers.py` | Done |
 | Story Design Document 1A/1B: sequences, beat/drop maps, characters, mirrors, series tables, CE knots, not-shown lists | `06_Story_Design_P01-04/` + `tools/check_story.py` | Done |
-| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **Started:** A01–A14 (0:00–1:16) |
+| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **Started:** A01–A15 (0:00–1:21) |
 
 ### 5. Next step: the screenplay
 
-The Story Design Documents are done, and the Captain confirmed the lengths and the long Nala and Rāma mirrors (19 Dec 2026). A04 was written first as the tone sample; then A01, A02, A03, A05, A06, A07, A08, A09, A10, A11, A12, A13 and A14. 1A is written from 0:00 to 1:16.
+The Story Design Documents are done, and the Captain confirmed the lengths and the long Nala and Rāma mirrors (19 Dec 2026). A04 was written first as the tone sample; then A01, A02, A03, A05, A06, A07, A08, A09, A10, A11, A12, A13, A14 and A15. 1A is written from 0:00 to 1:21.
 
 1. **The tone is locked** (3.7): register B, and the one Sanskrit line is the vow.
-2. **Write the rest of 1A in film order:** A15, A16… One file per sequence, in the same shape as A01–A14:
+2. **Write the rest of 1A in film order:** A16, A17… One file per sequence, in the same shape as A01–A15:
    - the screenplay;
    - a table showing where each verse of its range is used;
    - the fact-check index of its spoken lines;
@@ -388,6 +390,15 @@ done
    - **A set leaves `_NEW` when production uses it:** rename it in `build_registers.py`, in the earlier screenplay that named it, and in the Story Design, as `LOC_AHICCHATRA` (A11, A14).
    - **A summary verse can move.** 1.128.18 ("won in battle by Pārtha") closes the adhyāya; the voice-over says it over the battle it sums up. Say so in section 2 of the file.
    - **For A15:** `P1C04` S13 (was S11) puts Karṇa and Śakuni's schemes (1.129.1–3) in Dhṛtarāṣṭra's chamber; check the scene against 1.129–1.132 (Purocana's right hand is CE, 1.132.2).
+
+22. **More from A15 (21 Dec):**
+   - **A riddle is spoken whole, in order.** Vidura's five verses (1.133.19–23) are the scene: no clause cut, none moved. "…" in a line means a cut, so do not use it between clauses that are all there. When a scene with an uncut speech runs dense (A15.5 was 83%), take a smaller line out first (Yudhiṣṭhira's 1.133.14 went to OTT).
+   - **A reply the CE only reports can still be spoken, if the CE quotes it.** Yudhiṣṭhira's "So be it" to Vidura is quoted in Kuntī's line (1.133.26), so he says it; his "It is understood" is quoted only as told to Kuntī (1.133.29), so he says it to her, not to Vidura (*1459 is the direct reply).
+   - **A word a later adhyāya uses is not here yet.** "Mleccha speech" (*mlecchavācā*) is 1.135.6, the miner's words; Ganguli puts it at 1.133. Check the CE for the word before a note or HOOK uses it.
+   - **A new speaking character needs a voice.** Purocana had no VOX; `VOX_U46` was added to the Audio Bible and the cast row. Look for "—" in the VOX column of anyone who gets a line.
+   - **A chapter that grows moves the later chapters.** `P1C04` grew by 1:15, so the time ranges in the headers of `P1C04`–`P1C07` moved. The README status table (30 Nov) is a dated snapshot and was left as it is.
+   - **When a cast member leaves a chapter,** the audit shows the look row drifted (`SHK_B` left `P1C04`); fix the USED IN column, then re-run the audit.
+   - **For A16:** `P1C04` S18–S21 (was S15–S18) hold the lac house to the dawn; check them against 1.134–1.138 (the miner's *mlecchavācā* 1.135.6; "a year" 1.136.1; the Niṣāda woman and five sons 1.136.7–8; Vidura "grieved only a little" 1.137.16). S21 mixes the forest and Hastinapura: split it.
 
 ### 9. Private files (not in this public repo)
 

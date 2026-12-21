@@ -6,7 +6,7 @@ Source: `01_Cast_and_Look_Bible.md` · generator: `tools/mbx.py census`
 | | भाग १ | भाग २ | भाग ३ | **पूरी त्रयी (unique)** |
 |---|---|---|---|---|
 | Named characters / beings (on screen) | 85 | 65 | 77 | **144** |
-| …of which speaking (own voice ID) | 57 | 51 | 41 | **94** |
+| …of which speaking (own voice ID) | 58 | 51 | 41 | **95** |
 | Looks (age + costume states) | 141 | 93 | 99 | **258** |
 | **Reference sheets to make** (group sheet = 1) | 134 | 89 | 93 | **242** |
 | VFX design boards (no face sheet) | 1 | 2 | 0 | **2** |
@@ -112,7 +112,7 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T3 | `CH_JARA_RAKSHASI` | जरा (राक्षसी) | `JRK_A` | — |
 | T3 | `CH_MAGADHA_PRINCE` | सहदेव (जरासंध-पुत्र) | `MGP_A` | — |
 | T3 | `CH_PRATIKAMIN` | प्रातिकामी | `PRK_A` | VOX_60 |
-| T3 | `CH_PUROCHANA` | पुरोचन | `PUR_A` | — |
+| T3 | `CH_PUROCHANA` | पुरोचन | `PUR_A` | VOX_U46 |
 | T3 | `CH_MINER` | खनक | `MIN2_A` | VOX_U17 |
 | T3 | `CH_NISHADI` | निषादी | `NSD_A` | — |
 | T3 | `CH_EKACHAKRA_BRAHMIN` | एकचक्रा का ब्राह्मण | `EKB_A` | VOX_U18 |

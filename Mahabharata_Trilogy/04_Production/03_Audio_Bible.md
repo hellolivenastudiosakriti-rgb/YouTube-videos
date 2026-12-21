@@ -573,6 +573,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | VOX_U45 | Dauśāsani | young, brutal, breathless from the fight | Natural · 0.85 · 0.4 |
 | VOX_U43 | The half-golden mongoose | a small, dry, precise voice with a human ring, a faint echo | Creative · 0.8 · 0.35 |
 | VOX_U44 | Ugraśravas Sauti (the Sūta) | the oldest storyteller of all: warm, unhurried, a smile in the voice — heard only in the last scene | Natural · 0.85 · 0.2 |
+| VOX_U46 | Purocana | soft, smiling, quick minister's voice; says little (1.132.18) | Natural · 0.85 · 0.3 |
 | VOX_CROWD | Crowd lines ("धिक्!", "भीष्म!", "अर्जुन!") | build from 12 different utility voices, each line generated 3× with slight variation, layered and panned | — |
 
 ---
