@@ -2,7 +2,7 @@
 
 | Part | Chapters | Runtime | Clips to generate (incl. auto alt-takes) | VO characters (ElevenLabs) |
 |---|---|---|---|---|
-| भाग १ — प्रतिज्ञा और सभा | 7 | 180 min 35 s | 1784 | 34,436 |
+| भाग १ — प्रतिज्ञा और सभा | 7 | 180 min 35 s | 1784 | 35,030 |
 | भाग २ — वन और शंख | 8 | 185 min 05 s | 1812 | 45,002 |
 | भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | 10 | 238 min 05 s | 2417 | 97,958 |
 | ट्रेलर (Trailer) | 1 | 2 min 54 s | 4 new + 64 film clips pulled | 0 new (25 lines cut from film takes) |
@@ -49,7 +49,7 @@
 | P1C02S18 | EXT. RIVER STEPS — SATYAVATĪ LEAVES | 1:30 | LOC_GANGA_HASTINAPURA | VYA_B SVT_C AMK_B AML_B | 1.119.5–12 | Jisne yeh sab shuru kiya, woh ant dekhne se pehle chali jaati hai. |
 | P1C02S19 | EXT. HASTINAPURA PALACE ROOF — DUSK (CHAPTER HOOK) | 0:30 | LOC_HASTINAPURA_CITY | DUR_A YUD_A BHM_A ARJ_A NAK_A SAH_A | CREATIVE (sets up 1.119.14–27) | (chapter end) Ek baalak ki aankhon mein pehli baar nafrat. |
 
-## P1C03 · विष और अंगूठा — भाग १, अध्याय ३ (≈47:00 – 70:35) — 23:35 · 235 clips (134 auto alt-takes)
+## P1C03 · विष और अंगूठा — भाग १, अध्याय ३ (≈47:00 – 70:35) — 23:35 · 235 clips (132 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -60,12 +60,12 @@
 | P1C03S05 | INT. DINING HALL — DAY — KĀLAKŪṬA | 1:15 | LOC_PALACE_KITCHEN | BHM_A YUY_A YUD_A ARJ_A DUR_A VID_B X_SERVANT | 1.119.39–43 | Zeher ki thaali — aur ek dushman ka bhai jo dost nikalta hai. |
 | P1C03S06 | EXT. OUTSIDE HĀSTINAPURA — THE BALL IN THE WELL | 1:45 | LOC_HASTINAPURA_OUTSKIRTS | DRO_B YUD_A BHM_A ARJ_A DUR_A NAK_A SAH_A X_KAURAVA_BOYS | 1.122.12–21 | Ek garib brāhmaṇ dheere se muskurata hai — aur saare raajkumaar chup. |
 | P1C03S07 | INT. BHĪṢMA'S HALL — DROṆA'S STORY AND HIS PRICE | 2:00 | LOC_HASTINAPURA_COURT | DRO_B BHS_C DRO_A DRU_A DRU_B KPI_A X_NEWBORN ARJ_A YUD_A BHM_A DUR_A X_KAURAVA_BOYS | 1.121.11–14; 1.122.22–44 (Aśvatthāman's birth 1.121.13–14; the oath 1.122.28–30; the insult 1.122.34; 1.122.38; the task in his heart 1.122.41–44) | Guru ek vachan maangta hai — sirf ek shishya aage aata hai. |
-| P1C03S08 | EXT. DROṆA'S ĀŚRAMA — THE FOREST BOY | 1:30 | LOC_DRONA_ASHRAMA LOC_SAL_FOREST | EKL_A DRO_C | 1.123.10–14, 21 | Jise guru ne thukra diya, woh mitti ke guru se seekhta hai. |
-| P1C03S09 | EXT. SAL FOREST — THE DOG AND SEVEN ARROWS | 1:30 | LOC_SAL_FOREST | EKL_A ARJ_B YUD_B BHM_B DUR_B X_SERVANT CR_DOG_HUNT | 1.123.15–25 | Ek kutta lautta hai — munh mein saat teer, khoon ki ek boond nahi. |
+| P1C03S08 | EXT. DROṆA'S ĀŚRAMA — THE FOREST BOY | 1:30 | LOC_DRONA_ASHRAMA LOC_SAL_FOREST | EKL_A DRO_C | 1.123.10–14 | Jise guru ne thukra diya, woh mitti ke guru se seekhta hai. |
+| P1C03S09 | EXT. SAL FOREST — THE DOG AND SEVEN ARROWS | 1:30 | LOC_SAL_FOREST | EKL_A ARJ_B YUD_B BHM_B DUR_B X_SERVANT CR_DOG_HUNT | 1.123.15–25 | Ek kutta lautta hai — munh mein saat teer. |
 | P1C03S10 | INT. DROṆA'S HUT — NIGHT — ARJUNA'S COMPLAINT | 1:00 | LOC_DRONA_ASHRAMA | ARJ_B DRO_C | 1.123.26–29 | Woh scene jo kisi TV version ne nahi dikhaya. |
 | P1C03S11 | EXT. EKALAVYA'S CLEARING — MORNING — THE THUMB | 2:00 | LOC_SAL_FOREST | EKL_A DRO_C ARJ_B | 1.123.30–39 | Woh muskurata hai — aur angootha kaat deta hai. Camera khoon par nahi, Arjuna ke chehre par. |
 | P1C03S12 | EXT. TRAINING GROUND — DAWN — THE BIRD | 2:15 | LOC_DRONA_ASHRAMA | DRO_C YUD_B DUR_B BHM_B ARJ_B X_CRAFTSMAN X_KAURAVA_BOYS | 1.123.46–67 | "Tumhe kya dikhta hai?" — sabko sab kuchh. Ek ko sirf sir. |
-| P1C03S13 | EXT. GAṄGĀ SHALLOWS — THE CROCODILE | 1:00 | LOC_GANGA_SHALLOWS | DRO_C ARJ_B X_KAURAVA_BOYS CR_CROCODILE | 1.123.68–77 |  |
+| P1C03S13 | EXT. GAṄGĀ SHALLOWS — THE CROCODILE | 1:00 | LOC_GANGA_SHALLOWS | DRO_C ARJ_B X_KAURAVA_BOYS CR_CROCODILE | 1.123.68–78 |  |
 | P1C03S14 | EXT. TOURNAMENT ARENA — AFTERNOON — THE DISPLAY | 2:45 | LOC_RANGABHUMI | DHR_B GAN_B BHS_C KRP_A VID_B KUN_C DRO_C ASW_A BHM_B DUR_B ARJ_B YUD_B NAK_B SAH_B X_CITIZEN X_MUSICIAN | 1.124–1.125 (mace display stopped by Aśvatthāman 1.125.3–5; Droṇa's introduction 1.125.7; golden armour 1.125.9; iron boar and cow-horn 1.125.23–24) | Ek khel jo asli yudh banne wala tha. |
 | P1C03S15 | EXT. ARENA — THE ENTRY | 1:30 | LOC_RANGABHUMI | KRN_B DRO_C KRP_A ARJ_B DUR_B KUN_C X_CITIZEN | 1.126.1–9 | (chapter end) Bheed khud raasta deti hai. Ek parvat chal kar aata hai. Aur ek bhai apne anjaan bhai ko lalkaarta hai. |
 
@@ -455,4 +455,4 @@
 | TRAILER-SIL | 4 | 0:00 |
 | ElevenLabs SFX defined (of which seamless loops) | 144 (45) | — |
 | Voices defined (VOX) | 109 | — |
-| Dialogue + narration lines | 1356 | 177,396 characters for TTS/STS |
+| Dialogue + narration lines | 1355 | 177,990 characters for TTS/STS |

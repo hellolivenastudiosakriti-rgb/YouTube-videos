@@ -151,23 +151,21 @@
 ## P1C03S08 · EXT. DROṆA'S ĀŚRAMA — THE FOREST BOY · ⏱ 1:30
 - **LOC:** LOC_DRONA_ASHRAMA (day), LOC_SAL_FOREST (day)
 - **CAST:** EKL_A, DRO_C
-- **CE:** 1.123.10–14, 21
+- **CE:** 1.123.10–14
 - **HOOK:** Jise guru ne thukra diya, woh mitti ke guru se seekhta hai.
 - **MUSIC:** MUS_P1C03_E (THM_VAN, devotional)
 - **AMB:** SFX_AMB_FOREST_DAY
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | EKL_A, DRO_C | wide at the gate | a tall dark forest youth in black deerskin bows at the gate | L01 | — |
-| 02 | 8 | F2V | DRO_C | MCU, not unkind — political | the refusal | L02 | — |
+| 01 | 8 | ING | EKL_A, DRO_C | wide at the gate | among the thousands at the gate, a dark forest youth with joined hands: Ekalavya, son of the Niṣāda king (1.123.10) | L01 | — |
+| 02 | 8 | F2V | DRO_C | MCU | he does not take him: one slow shake of the head; the CE gives no words (1.123.11) | — | — |
 | 03 | 8 | F2V | EKL_A | MS | he touches Droṇa's feet with his forehead anyway and walks back into the forest | — | — |
-| 04 | 8×2 | ING | EKL_A | montage under a great tree | he shapes a clay Droṇa; worships it; trains until his fingers bleed | — | — |
-| 05 | 8 | F2V | EKL_A | MCU, blindfolded | he shoots at sounds — a falling leaf, a cricket | L03 | arrow thunk on sound |
+| 04 | 8×2 | ING | EKL_A | montage under a great tree | he shapes a Droṇa of earth; bows to it; trains before it with strict discipline (1.123.12–13) | — | — |
+| 05 | 8 | F2V | EKL_A | MCU | releasing, drawing, fitting the arrow — faster each time (1.123.14) | — | arrow thunk |
 
 **DIALOGUE**
-- L01 · EKL_A · VOX_15E · [humble, radiant] मैं निषादराज हिरण्यधनु का पुत्र हूँ, गुरुदेव। धनुर्वेद सीखने आया हूँ। {CE 1.123.10}
-- L02 · DRO_C · VOX_14 · [gently, finally] नहीं। …मेरे शिष्य राजकुमार हैं। {CE 1.123.11}
-- L03 · VAI_A (V.O.) · VOX_00 · मिट्टी के गुरु के आगे, अकेले, उसने वह सीखा जो राजकुमार न सीख सके — शब्द सुनकर बेधना। {CE 1.123.13–14, 21}
+- L01 · VAI_A (V.O.) · VOX_00 · फिर निषादराज हिरण्यधनु का पुत्र, एकलव्य, द्रोण के पास आया। …धर्म जानने वाले द्रोण ने उसे धनुर्विद्या का शिष्य नहीं बनाया… यह सोचकर कि 'यह निषाद का पुत्र है'… उन्हीं राजकुमारों का ध्यान रखकर। {CE 1.123.10–11}
 
 ---
 
@@ -175,21 +173,21 @@
 - **LOC:** LOC_SAL_FOREST (day)
 - **CAST:** EKL_A, ARJ_B, YUD_B, BHM_B, DUR_B, X_SERVANT, CR_DOG_HUNT
 - **CE:** 1.123.15–25
-- **HOOK:** Ek kutta lautta hai — munh mein saat teer, khoon ki ek boond nahi.
+- **HOOK:** Ek kutta lautta hai — munh mein saat teer.
 - **MUSIC:** MUS_P1C03_F
 - **SFX:** SFX_DOG_ARROWS, SFX_ARROW_VOLLEY
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | ARJ_B, YUD_B, BHM_B, DUR_B, X_SERVANT | wide, royal hunt on chariots | the princes hunting; a servant's dog runs ahead | — | SFX_CHARIOT_ROLL |
-| 02 | 8 | ING | EKL_A, CR_DOG_HUNT | MS | the dog finds a dark, mud-smeared man with matted hair in black deerskin, and barks | — | barking |
-| 03 | 6 | F2V | EKL_A | 120 fps | seven arrows, one release — the dog's open mouth is filled with arrows, not a drop of blood | — | SFX_ARROW_VOLLEY (seven) |
-| 04 | 8 | ING | CR_DOG_HUNT, ARJ_B | MS | the dog stumbles back; Arjuna kneels and turns the arrows in his fingers — and goes pale | — | SFX_DOG_ARROWS |
-| 05 | 8×2 | F2V | EKL_A, ARJ_B | two-shot in the clearing | they find him | L01–L02 | — |
+| 01 | 8 | ING | ARJ_B, YUD_B, BHM_B, DUR_B, X_SERVANT | wide, royal hunt on chariots | with Droṇa's leave the princes go out hunting; behind them, alone, a man with the gear and a dog (1.123.15–16) | — | SFX_CHARIOT_ROLL |
+| 02 | 8 | ING | EKL_A, CR_DOG_HUNT | MS | the lost dog finds a dark man, his limbs smeared with dirt, in black deerskin (1.123.17–18), and barks | — | barking |
+| 03 | 6 | F2V | EKL_A | 120 fps | he turns to the sound of the barking; seven arrows, as if at once, into its mouth (1.123.19, 21) | — | SFX_ARROW_VOLLEY (seven) |
+| 04 | 8 | ING | CR_DOG_HUNT, ARJ_B | MS | the dog comes back to the Pāṇḍavas, its mouth full of arrows (1.123.20); wonder, then shame on every face (1.123.21); Arjuna kneels and touches an arrow | — | SFX_DOG_ARROWS |
+| 05 | 8×2 | F2V | EKL_A, ARJ_B | two-shot in the clearing | they find him shooting without pause; they do not know him (1.123.22–23) | L01–L02 | — |
 
 **DIALOGUE**
-- L01 · ARJ_B · VOX_07Y · [shaken] तुम कौन हो? किसके शिष्य? {CE 1.123.23}
-- L02 · EKL_A · VOX_15E · [simply] निषादराज हिरण्यधनु का पुत्र… द्रोण का शिष्य। {CE 1.123.24}
+- L01 · YUD_B · VOX_05 · [for all of them] आप कौन हैं? किसके पुत्र? {CE 1.123.23}
+- L02 · EKL_A · VOX_15E · [simply] वीरो… मुझे निषादों के राजा हिरण्यधनु का पुत्र जानो… और द्रोण का शिष्य, जो धनुर्वेद में श्रम करता है। {CE 1.123.24}
 
 ---
 
@@ -202,14 +200,13 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8×2 | F2V | ARJ_B | MCU, one clay lamp; hurt, proud, seventeen | the complaint | L01–L02 | — |
+| 01 | 8×2 | F2V | ARJ_B | MCU, one clay lamp | in private, out of affection (*praṇayāt*, 1.123.26), he speaks | L01–L02 | — |
 | 02 | 8 | F2V | DRO_C | CU — a long silence, thinking | — | — | lamp hiss |
-| 03 | 6 | F2V | DRO_C | MS, he picks up his staff | "come" | L03 | — |
+| 03 | 6 | F2V | DRO_C | MS | he decides, rises, and takes Arjuna with him; no words (1.123.29) | — | — |
 
 **DIALOGUE**
-- L01 · ARJ_B · VOX_07Y · [hurt] आपने मुझे गले लगाकर, प्रेम से कहा था — "मेरा कोई शिष्य तुमसे बढ़कर नहीं होगा।" {CE 1.123.27}
-- L02 · ARJ_B · VOX_07Y · तो फिर निषादराज का वह पुत्र — जो मुझसे भी बढ़कर है, संसार से भी बढ़कर — आपका शिष्य कैसे? {CE 1.123.28}
-- L03 · DRO_C · VOX_14 · चलो। {CREATIVE staging of 1.123.29}
+- L01 · ARJ_B · VOX_07Y · [out of affection] क्या आपने मुझ अकेले को गले लगाकर, प्रेम से, यह नहीं कहा था… 'मेरा कोई शिष्य तुमसे बढ़कर नहीं होगा'? {CE 1.123.27}
+- L02 · ARJ_B · VOX_07Y · तो फिर आपका यह दूसरा शिष्य, निषादराज का पुत्र… मुझसे बढ़कर कैसे है… संसार से भी अधिक बलवान? {CE 1.123.28}
 
 ---
 
@@ -223,18 +220,18 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | DRO_C, ARJ_B, EKL_A | wide: the clay Droṇa under the tree; the real Droṇa walks in, Arjuna behind | Ekalavya, dazzled with joy, prostrates in the dust | — | forest |
+| 01 | 8 | ING | DRO_C, ARJ_B, EKL_A | wide: the clay Droṇa under the tree; the real Droṇa walks in, Arjuna behind | Ekalavya, matted hair, in bark rags, runs to him, clasps his feet, touches the ground with his head, and stands with joined hands (1.123.30–32) | — | forest |
 | 02 | 8×3 | F2V | DRO_C, EKL_A | alternating MCUs | the price | L01–L03 | — |
 | 03 | 6 | T2V | — | wide, the forest | every bird, every insect stops | — | total silence |
 | 04 | 8 | F2V | EKL_A | MCU — the same happy face, the same undejected mind | he lays his right thumb on a root and cuts it off without a moment's thought; holds it out on his palm (we see his face and the gesture, not the wound) | — | SFX_KNIFE_CUT, his steady breathing |
-| 05 | 8×2 | F2V | ARJ_B | CU, held | shock, guilt — and then, terribly, relief | L04 | — |
-| 06 | 8 | ING | EKL_A | montage, 20 seconds | alone, Ekalavya draws with two fingers; the arrows fly — but slower | — | — |
+| 05 | 8×2 | F2V | ARJ_B | CU, held | his held breath eases: he is glad, his fever gone (1.123.39); the CE does not soften him | L04 | — |
+| 06 | 8 | ING | EKL_A | montage, 20 seconds | alone, Ekalavya draws with his fingers; the arrows fly — but slower (1.123.38) | — | — |
 
 **DIALOGUE**
-- L01 · DRO_C · VOX_14 · [flat] यदि तुम मेरे शिष्य हो… तो मेरा पारिश्रमिक दो। अभी। {CE 1.123.33}
-- L02 · EKL_A · VOX_15E · [radiant] क्या दूँ, भगवन्? आज्ञा कीजिए। गुरु को न दे सकूँ — ऐसा मेरे पास कुछ नहीं। {CE 1.123.34–35}
-- L03 · DRO_C · VOX_14 · [quietly] अपना दाहिना अंगूठा। {CE 1.123.35}
-- L04 · VAI_A (V.O.) · VOX_00 · और पार्थ का मन — प्रसन्न हुआ… उसकी चिंता मिट गई। {CE 1.123.39}
+- L01 · DRO_C · VOX_14 · यदि तुम मेरे शिष्य हो… तो जल्दी, मेरा पारिश्रमिक दिया जाए। {CE 1.123.33}
+- L02 · EKL_A · VOX_15E · [delighted] क्या दूँ, भगवन्? गुरु मुझे आज्ञा दें। ऐसा कुछ नहीं जो मैं गुरु को न दूँ… ब्रह्मज्ञानियों में श्रेष्ठ। {CE 1.123.34–35}
+- L03 · DRO_C · VOX_14 · अपना दाहिना अंगूठा मुझे दो। {CE 1.123.35}
+- L04 · VAI_A (V.O.) · VOX_00 · …अर्जुन का मन प्रसन्न हुआ, उसका ज्वर उतर गया… और द्रोण का वचन सच्चा रहा। {CE 1.123.39}
 
 ---
 
@@ -248,44 +245,46 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | X_CRAFTSMAN | low angle up the tall tree | a craftsman sets an artificial bird in the crown | — | — |
+| 01 | 8 | ING | X_CRAFTSMAN | low angle up the tall tree | before dawn, unknown to the princes, a craftsman sets an artificial bhāsa (a bird of prey) in the crown (1.123.46) | — | — |
 | 02 | 8 | F2V | DRO_C | MCU | the instruction | L01 | — |
 | 03 | 8×2 | F2V | YUD_B | MS, bow drawn | — | L02–L03 | SFX_BOW_DRAW |
 | 04 | 8 | ING | DUR_B, BHM_B, X_KAURAVA_BOYS | quick montage of others failing the same question | — | L04 | — |
 | 05 | 8 | F2V | ARJ_B | MCU, bow drawn into a full circle | Arjuna | — | SFX_BOW_DRAW |
-| 06 | 8×4 | F2V | DRO_C, ARJ_B | alternating CUs, the frame narrowing (vignette tightening) | the questions and answers | L05–L08 | — |
+| 06 | 8×4 | F2V | DRO_C, ARJ_B | alternating CUs, the frame narrowing (vignette tightening) | the questions and answers; Droṇa's hair stands on end with joy (1.123.65) | L05–L09 | — |
 | 07 | 6 | T2V | — | 120 fps | THWACK — a razor-arrow; the wooden head drops into the dust | — | SFX_ARROW_RAZOR |
-| 08 | 8 | F2V | DRO_C, ARJ_B | two-shot, the embrace | Droṇa's rare smile | L09 | — |
+| 08 | 8 | F2V | DRO_C, ARJ_B | two-shot, the embrace | Droṇa embraces him; in his eyes, for a moment, Drupada's hall: he thinks Drupada already beaten (1.123.67) | — | — |
 
 **DIALOGUE**
-- L01 · DRO_C · VOX_14 · धनुष उठाओ, बाण चढ़ाओ। मेरे शब्द के साथ — इसका सिर गिराना। {CE 1.123.47–48}
-- L02 · DRO_C · VOX_14 · क्या देखते हो, युधिष्ठिर? {CE 1.123.52}
-- L03 · YUD_B · VOX_05 · [earnest] पेड़, आप, मेरे भाई, पक्षी — सब दिखता है। {CE 1.123.53–54}
-- L04 · DRO_C · VOX_14 · [cold] हटो। …अगला। {CE 1.123.55–57}
-- L05 · DRO_C · VOX_14 · पेड़ दिखता है? मैं दिखता हूँ? भाई? {CE 1.123.61}
-- L06 · ARJ_B · VOX_07Y · [utterly still] केवल पक्षी। {CE 1.123.62}
-- L07 · DRO_C · VOX_14 · [the hint of a smile] वर्णन करो। {CE 1.123.63}
-- L08 · ARJ_B · VOX_07Y · उसका सिर दिखता है। शरीर नहीं। {CE 1.123.64}
-- L09 · DRO_C · VOX_14 · [exhaling] छोड़ो! …द्रुपद हारा हुआ समझो। {CE 1.123.65–67}
+- L01 · DRO_C · VOX_14 · जल्दी, सब धनुष उठाओ… इस भास पर लक्ष्य करके खड़े हो जाओ, बाण चढ़ाकर। मेरे कहते ही… इसका सिर गिरा देना। एक-एक को बुलाऊँगा, पुत्रो। {CE 1.123.47–48}
+- L02 · DRO_C · VOX_14 · पेड़ की चोटी पर बैठे इस भास को देखते हो? …और यह पेड़? मुझे? अपने भाइयों को? {CE 1.123.52–53}
+- L03 · YUD_B · VOX_05 · [earnest] देखता हूँ। …यह पेड़ देखता हूँ… आपको… भाइयों को… और भास को। {CE 1.123.52, 54}
+- L04 · DRO_C · VOX_14 · [displeased] हट जाओ। यह लक्ष्य तुमसे नहीं बिंधेगा। {CE 1.123.55}
+- L05 · DRO_C · VOX_14 · इस भास को देखते हो? पेड़ को? मुझे? {CE 1.123.61}
+- L06 · ARJ_B · VOX_07Y · [utterly still] इस भास को देखता हूँ। पर न पेड़ को… न आपको। {CE 1.123.62}
+- L07 · DRO_C · VOX_14 · [pleased] भास को देखते हो… तो फिर से कहो। {CE 1.123.64}
+- L08 · ARJ_B · VOX_07Y · भास का सिर देखता हूँ… शरीर नहीं। {CE 1.123.64}
+- L09 · DRO_C · VOX_14 · [joy] छोड़ो! {CE 1.123.65}
 
 ---
 
 ## P1C03S13 · EXT. GAṄGĀ SHALLOWS — THE CROCODILE · ⏱ 1:00
 - **LOC:** LOC_GANGA_SHALLOWS (day)
 - **CAST:** DRO_C, ARJ_B, X_KAURAVA_BOYS, CR_CROCODILE
-- **CE:** 1.123.68–77
+- **CE:** 1.123.68–78
 - **MUSIC:** MUS_P1C03_I
 - **SFX:** SFX_CROCODILE, SFX_ARROW_VOLLEY
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | DRO_C, CR_CROCODILE | MS in the shallows | a crocodile seizes Droṇa's leg; the princes freeze | — | SFX_CROCODILE |
-| 02 | 6 | F2V | ARJ_B | 120 fps | five arrows, before anyone moves | — | SFX_ARROW_VOLLEY |
-| 03 | 8×2 | F2V | DRO_C | MCU, wet, grave | the gift — and the warning | L01–L02 | low hush |
+| 01 | 8 | ING | DRO_C, CR_CROCODILE | MS in the shallows | plunged in the water, Droṇa is seized at the shank by a crocodile (1.123.69); he calls on his pupils, as if in haste, though he could free himself (1.123.70) | L01 | SFX_CROCODILE |
+| 02 | 6 | F2V | ARJ_B | 120 fps | at the moment of his word, five arrows, one after another, into the water; the others, bewildered, go this way and that (1.123.71) | — | SFX_ARROW_VOLLEY |
+| 03 | 8×2 | F2V | DRO_C, ARJ_B | MCU, wet, grave | the crocodile, cut to pieces, lets go and dies (1.123.73); the gift, and the warning; Arjuna takes it with joined hands (1.123.74–78) | L02–L04 | low hush |
 
 **DIALOGUE**
-- L01 · DRO_C · VOX_14 · [grave] यह ब्रह्मशिर अस्त्र लो — पर इसे मनुष्यों पर कभी मत चलाना। {CE 1.123.74–75}
-- L02 · DRO_C · VOX_14 · कम तेजस्वी शत्रु पर छोड़ा, तो यह जगत को जला देगा। {CE 1.123.75}
+- L01 · DRO_C · VOX_14 · [as if in haste] ग्राह को मारो… मुझे छुड़ाओ! {CE 1.123.70}
+- L02 · DRO_C · VOX_14 · [grave] लो, महाबाहु… यह ब्रह्मशिर नाम का अस्त्र… प्रयोग और लौटाने की विधि सहित। इसे मनुष्यों पर कभी मत चलाना… कम तेज वाले पर छोड़ा गया, यह जगत को जला देगा। …सावधानी से इसे धारण करो। यदि कोई अमानुष शत्रु तुम्हें सताए, वीर… तो उसके वध के लिए, युद्ध में, इसे चलाना। {CE 1.123.74–77}
+- L03 · ARJ_B · VOX_07Y · [joined hands] ऐसा ही हो। {CE 1.123.78}
+- L04 · DRO_C · VOX_14 · संसार में कोई दूसरा मनुष्य… तुम्हारे बराबर धनुर्धर नहीं होगा। {CE 1.123.78}
 
 ---
 

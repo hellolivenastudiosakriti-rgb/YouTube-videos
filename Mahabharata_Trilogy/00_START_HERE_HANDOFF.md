@@ -49,7 +49,9 @@
 
 17. **A11 likha gaya (21 Dec):** Droṇa (`03_Screenplays/1A/A11_Drona.md`). Kṛpa aur Kṛpī ka janm, inlay mein (1.120.2–19), Kṛpa ki paathshaala (1.120.21), Bhīṣma ki khoj (1.121.1–2), Droṇa ka janm aur Āgneya astra (1.121.3–7), Drupada ke saath bachpan, Kṛpī, Aśvatthāman ki hinhinaahat aur aakaashvaani (1.121.8–15), Rāma Jāmadagnya ke astra (1.121.16–23), Drupada ka apmaan (1.122.1–11), kuen mein vīṭā (1.122.12–22), Bhīṣma ko shapath ki kahani, aur "hṛday ka kaarya" (1.122.23–45). Ab 1A 0:00 se 0:58 tak likhi hai. CE ke hisaab se: doodh ki kahani nahi (App. 75), angoothi, bhojan ka sauda aur sookha kuaan nahi (*1365, *1368), "dubla, safed baal" nahi (*1362), Arjuna ke shabd nahi (1.122.43), Drupada ki shapath ab CE ke shabdon mein ("राज्य तुम्हारे भोग के लिए", 1.122.30; "aadha rajya" nahi). Look Bible: `DRO_A` (jaṭā, umr 14–18), `DRO_B` ("gaunt" hataya), `DRU_A` (umr 14–18). Location Bible: naya `LOC_HASTINAPURA_OUTSKIRTS` (kuaan shehar ke bahar, 1.122.12); `LOC_PALACE_GROUNDS` se kuaan hataya. Register mein naya set `LOC_AHICCHATRA_NEW` (uttar Pāñcāla, 1.121.10; 1.128.18). Production `P1C03` S06–S07 ke CE sudhaar.
 
-**Agla kadam:** A12 (Droṇa ki paathshaala: Karṇa shishyon mein, andhere mein bhojan, Ekalavya, pakshi ka sir, magarmachh; 1.122.46–1.123), phir A13… film ke order mein.
+18. **A12 likha gaya (21 Dec):** Paathshaala (`03_Screenplays/1A/A12_Pathshala.md`). Karṇa shishyon mein (1.122.46–47), andhere mein bhojan aur Droṇa ka vachan (1.123.1–9), Ekalavya aur angootha (1.123.10–39), kaun kismein shreshth (1.123.40–44), pakshi ka sir (1.123.45–67), magarmachh aur Brahmaśiras (1.123.68–78). Ab 1A 0:00 se 1:04 tak likhi hai. CE ke hisaab se: "aankh" nahi, "sir" (1.123.64); Droṇa ka prashn "kya dekhte ho" nahi, "is bhāsa ko dekhte ho?" (1.123.52, 61); Ekalavya ko mana karte waqt Droṇa ke shabd nahi (1.123.11); aankh par patti nahi (App. 77); "khoon ki boond nahi" nahi; "do ungliyan" nahi (1.123.38); Arjuna mein guilt nahi joda (1.123.39); matke waali kahani nahi (App. 76); "Arjuna ko mat batana" star (*1384). Look Bible: `EKL_A` CE ke shabdon mein. Naya look `KRN_Y` (Karṇa, yuva) abhi sirf screenplay mein. Production `P1C03` S08–S13 ke CE sudhaar.
+
+**Agla kadam:** A13 (Rangabhūmi: astra-pradarshan, Karṇa ka aana, "Pārtha!", Aṅga ka raajya, Adhiratha, Bhīma ka taana; 1.124–1.127), phir A14… film ke order mein.
 
 **आपकी तरफ़ से अभी बाकी:**
 - CE की उलझनें (दोनों Story Design फ़ाइलों का सेक्शन 7)।
@@ -178,7 +180,7 @@ The full trailer scene list for both films is in the private file `past_decision
 2. ⏭ Gemini reconciliation — **skipped** (19 Dec). Gemini only reviews drafts.
 3. ✅ Design registers (19 Dec).
 4. ✅ Story Design Document 1A/1B with a beat/drop map (19 Dec).
-5. ▶ **Screenplay:** Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. **A01–A11 are written** (19–21 Dec): 1A from 0:00 to 0:58. The Captain locked the register (see 3.7). Next: A12, A13… in film order.
+5. ▶ **Screenplay:** Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. **A01–A12 are written** (19–21 Dec): 1A from 0:00 to 1:04. The Captain locked the register (see 3.7). Next: A13, A14… in film order.
 6. Fact-check index, then the QR verification video.
 7. Trailer script v1, second by second.
 
@@ -224,14 +226,14 @@ The full trailer scene list for both films is in the private file `past_decision
 | Scene spines, 716 cards, every verse covered | `01_Research/04_Scene_Spine_P01-04/` + `check_coverage.py` | Done |
 | Design registers: characters and ages, props/chariots/banners, sets, creatures, reusable kits, generated reuse lists | `05_Design_Registers_P01-04/` + `tools/build_registers.py` | Done |
 | Story Design Document 1A/1B: sequences, beat/drop maps, characters, mirrors, series tables, CE knots, not-shown lists | `06_Story_Design_P01-04/` + `tools/check_story.py` | Done |
-| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **Started:** A01–A11 (0:00–0:58) |
+| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **Started:** A01–A12 (0:00–1:04) |
 
 ### 5. Next step: the screenplay
 
-The Story Design Documents are done, and the Captain confirmed the lengths and the long Nala and Rāma mirrors (19 Dec 2026). A04 was written first as the tone sample; then A01, A02, A03, A05, A06, A07, A08, A09, A10 and A11. 1A is written from 0:00 to 0:58.
+The Story Design Documents are done, and the Captain confirmed the lengths and the long Nala and Rāma mirrors (19 Dec 2026). A04 was written first as the tone sample; then A01, A02, A03, A05, A06, A07, A08, A09, A10, A11 and A12. 1A is written from 0:00 to 1:04.
 
 1. **The tone is locked** (3.7): register B, and the one Sanskrit line is the vow.
-2. **Write the rest of 1A in film order:** A12, A13… One file per sequence, in the same shape as A01–A11:
+2. **Write the rest of 1A in film order:** A13, A14… One file per sequence, in the same shape as A01–A12:
    - the screenplay;
    - a table showing where each verse of its range is used;
    - the fact-check index of its spoken lines;
@@ -360,6 +362,14 @@ done
    - **A speaker string can count a second character.** In the registers, "Lines (CE): Droṇa to Bhīṣma: "…"" counts Bhīṣma as speaking too. Write "Lines (CE): Droṇa: "…"" and put the listener in the sentence before. The speaker part may be at most 45 characters, with no parenthesis before the colon.
    - **Every location in a production scene's LOC line goes into every shot's prompt,** and so does every bracketed note in a look or location row. Keep a memory inside its scene's one location and describe the place in CAMERA; never write a banned word in a note, even as "X is star". Add a set to the Location Bible only when a production scene uses it, or the audit shows a PARTS drift; until then keep it `_NEW` in the register (as `LOC_AHICCHATRA_NEW`).
    - **The same boys, the same looks.** The princes at the well and at Droṇa's acceptance are the boys of A10 (1.122.12, 41); the production scene had their youth looks.
+19. **More from A12 (21 Dec):**
+   - **Check the popular words against the verse.** "The eye of the bird" is the head (1.123.64); "what do you see?" is "do you see this bhāsa?" (1.123.52, 61); "guru-dakṣiṇā" is *vetana*, a fee (1.123.33), and *dakṣiṇa* in 1.123.35 is "right". Put the CE word in the fact-check index when the popular one differs.
+   - **A reason the CE does not give stays ungiven.** Droṇa's order to the cook (1.123.2) has no reason in the CE; "do not tell Arjuna" is star (*1384). Droṇa's refusal of Ekalavya is narration with a reason (1.123.11), not a speech.
+   - **Do not add a feeling the CE does not name.** The old "shock, guilt, relief" on Arjuna's face became "glad, his fever gone" (1.123.39).
+   - **A time-jump can sit in a montage.** The boys of A10–A11 become the youths of the production looks (_A to _B) in the training montage of 1.123.7–8.
+   - **A new look can wait in the screenplay.** `KRN_Y` (Karṇa at the school) is only in A12 until a production scene uses it, as `SHN_Y` (A02); adding it to the Look Bible earlier would show as "never on screen" in the audit.
+   - **Watch the register's word lists in cards:** "Kuntī's son" counts Kuntī; "spear" counts `PR_INDRA_SPEAR` (write *tomara*, *prāsa*, *śakti*); "chariot" counts `PR_CHARIOTS`, so use it where a chariot is really there and "ratha" where it is only a word in a speech.
+   - **For A13:** `LOC_RANGABHUMI` still has "a swinging iron ring"; the CE target is a moving iron boar and a cow's horn on a rope (1.125.23–24), as the P1C03 notes already say.
 
 ### 9. Private files (not in this public repo)
 

@@ -308,7 +308,7 @@
 | ASW_A | CH_ASHVATTHAMA | Yuvā | ~18 | P1 | single | P1C03 | white cotton, bow, the forehead jewel |
 | ASW_B | CH_ASHVATTHAMA | War | ~48 | P2,P3 | full | P2C06, P2C08, P3C04–P3C08 | bronze armour, the jewel on the forehead catching light, lion's-tail banner |
 | ASW_C | CH_ASHVATTHAMA | Gaṅgā bank (the curse) | ~48 | P3 | full | P3C08 | no armour: body smeared with ghee, a rough garment of kuśa grass, hair grey with dust (10.13.14); the jewel still in his forehead until he gives it up — then a raw open mark where it sat (visual inference; CE says only that he gave it, 10.16.19) |
-| EKL_A | CH_EKALAVYA | — | ~18 | P1 | full | P1C03 | black deerskin, mud-smeared limbs, matted hair, forest-wood bow |
+| EKL_A | CH_EKALAVYA | — | ~18 | P1 | full | P1C03 | dark-skinned, limbs smeared with dirt, black deerskin (1.123.18); matted hair, bark rags (1.123.30); forest-wood bow [changed 21 Dec to CE words; the bow is DESIGN] |
 | DRU_A | CH_DRUPADA | Young (flashback) | 14–18 | P1 | single | P1C03 | a prince studying in an āśrama (1.121.9; 1.122.26): āśrama white cotton |
 | DRU_B | CH_DRUPADA | Rājā | ~55 | P1 | full | P1C03–P1C05 | gold diadem, red-gold silk |
 | DRU_C | CH_DRUPADA | Vṛddha (war) | ~85 | P2,P3 | full | P2C07–P2C08, P3C02, P3C04–P3C05 | white beard, armour |

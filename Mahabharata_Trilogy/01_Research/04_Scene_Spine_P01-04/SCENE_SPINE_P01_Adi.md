@@ -1039,42 +1039,76 @@ Karṇa's birth and his gift of the armour are told twice in the CE. The Ādi gi
 - Film (A11): A11.6, the end. The task in his heart (*kāryaṃ kāṅkṣitam*) is not named here; it is told in 1.128.2 (A14).
 
 **AD-15-13 · Karṇa at Droṇa's school** · `MAIN` (short) · CE 1.122.46–47
-- Vṛṣṇis, Andhakas and kings come (1.122.46). Karṇa the sūta's son joins Droṇa, rivals Arjuna, leans on Duryodhana and scorns the Pāṇḍavas (1.122.47).
-- ⚠ Not CE: the narrow-mouth pot vs Aśvatthāman's wide pot; Arjuna's Vāruṇa trick (App. 76).
-- Film: Karṇa is in the school in the CE. His rivalry starts here, before the tournament.
+- Narration (CE): Other princes too come together to Droṇa, best of the twice-born, for weapons: Vṛṣṇis and Andhakas, and kings of many lands (1.122.46).
+- Narration (CE): The sūta's son Rādheya comes to Droṇa as his guru then. Vying with Pārtha, very intolerant (*atyamarṣaṇa*), leaning on Duryodhana, the sūta's son looks down on the Pāṇḍavas (1.122.47).
+- ⚠ Not CE: Droṇa gives every pupil a narrow-mouthed water-pot and his own son a wide one, to teach his son in the time gained; Arjuna fills his pot with the Vāruṇa weapon and comes back as fast; Droṇa thinks Arjuna (Aindri) unmatched (App. I No. 76, after 1.122.47). Ganguli (CXXXIV) prints App. 76 as main text, and calls Karṇa "the (adopted) son of Radha".
+- Film (A12): A12.1. Karṇa is a pupil of Droṇa in the CE, and his rivalry with Arjuna starts here, before the tournament. He was born with his armour and earrings (1.104.11).
 
 **AD-15-14 · Eating in the dark** · `MAIN` · CE 1.123.1–9
-- Droṇa secretly tells the cook never to serve Arjuna food in the dark (1.123.2). The wind blows out the lamp; his hand still finds his mouth; he practises at night (1.123.3–4).
-- Lines (CE): Droṇa hears the bowstring, embraces him: "I will make sure no archer equals you — truly I say it" (1.123.5–6).
-- Kings and princes come in thousands (1.123.9).
-- ⚠ Not CE: the blindfold clay-doll test; an early Brahmaśiras (App. 77).
+- Narration (CE): Arjuna gives his greatest effort to honouring the guru and to the weapons, and becomes dear to Droṇa (1.123.1).
+- Droṇa calls the cook (*annasādhaka*) and speaks to him in private (1.123.2). Lines (CE): Droṇa, to the cook: "Never give Arjuna his food in the dark" (1.123.2). The CE gives no reason.
+- Once, while Arjuna is eating, a wind blows and puts out the burning lamp (1.123.3). Narration (CE): Arjuna goes on eating; his hand does not miss his mouth, from the habit of taking food. Seeing that this is the work of practice, the Pāṇḍava practises at night (1.123.4).
+- Droṇa hears the crack of his bowstring on the arm-guard (*jyātala*), rises, comes to him, and embraces him (1.123.5).
+- Lines (CE): Droṇa: "I will strive to make it so that no other archer in the world will be your equal. This I tell you truly" (1.123.6).
+- Then Droṇa teaches Arjuna more: fighting from the chariot (*ratha*), the elephant and the horse, and on the ground (1.123.7); the mace, the sword, the lance (*tomara*), the *prāsa* and the *śakti*, and fighting in a crowd (1.123.8).
+- Narration (CE): Seeing that skill, kings and princes wanting the science of the bow come in thousands (1.123.9).
+- ⚠ Not CE: Droṇa "in the king's own house" (*1383); "and do not tell Vijaya I said so" (*1384); Arjuna's practice with the bow told again (*1385); "Droṇa's pupil moved among the weapons" (*1386); "Droṇa taught them all" (*1387); Droṇa's "no one seeks weapons as you do… you will be my best pupil at the bow"; the clay child thrown into the Gaṅgā and shot by the blindfolded pupils; Arjuna's ten arrows; an early Brahmaśiras, and "you are equal to me" (App. I No. 77, after 1.123.6–7). Ganguli (CXXXIV) prints *1384 ("nor tell him that I have told thee this") as main text.
+- Film (A12): A12.2.
 
 **AD-15-15 · Ekalavya** · `MAIN` · CE 1.123.10–39
-- Ekalavya, son of the Niṣāda king Hiraṇyadhanus (1.123.10). Droṇa does not accept him, "thinking he is a Niṣāda", out of regard for the princes (1.123.11).
-- He bows his head to Droṇa's feet, makes a clay Droṇa in the forest and trains before it (1.123.12–14).
-- A servant's dog barks at the dark, dirt-smeared archer in black deerskin; he puts seven arrows into its mouth at once (1.123.15–19). The princes are amazed and ashamed (1.123.21).
-- Lines (CE): Ekalavya: "Know me as Droṇa's pupil" (1.123.24).
-- Lines (CE): Arjuna, in private: "You embraced me and said no pupil would surpass me — yet here is one" (1.123.26–28).
-- Droṇa takes Arjuna to him (1.123.29). Lines (CE): "If you are my pupil, pay the fee." — "Command me." — "Your right thumb" (1.123.33–35).
-- He cuts it off cheerfully, without a thought (1.123.36–37); afterwards he shoots with his fingers, slower (1.123.38).
-- "Arjuna was glad, his fever gone; Droṇa's word stayed true" (1.123.39).
-- Film: the CE does not soften Arjuna. Keep his complaint.
+- Narration (CE): Then Ekalavya, son of Hiraṇyadhanus the Niṣāda king, comes to Droṇa (1.123.10). Droṇa, who knows dharma, does not take him as a pupil at the bow, thinking "he is a Niṣāda's son", out of regard for them (*teṣām evānvavekṣayā*) (1.123.11).
+- He takes Droṇa's feet with his head, goes into the forest, and makes a Droṇa of earth (*mahīmaya*) (1.123.12). Before it, keeping the highest conduct towards a teacher and a strict discipline, he gives himself to archery (1.123.13). With great faith and great application he gains the greatest lightness in releasing, drawing and fitting the arrow (1.123.14).
+- Once, with Droṇa's leave, all the Kurus and Pāṇḍavas go out on chariots to hunt (1.123.15). A man, by chance, follows the Pāṇḍavas alone with the gear and a dog (1.123.16). The dog wanders, lost, and comes upon the Niṣāda (1.123.17).
+- Seeing the dark Niṣāda in the forest, his limbs smeared with dirt, wearing black deerskin, the dog stands near him barking (1.123.18). As it barks, he lets go seven arrows into its mouth as if at once, showing his lightness of hand (1.123.19).
+- The dog, its mouth full of arrows, comes back to the Pāṇḍavas, who are struck with wonder (1.123.20). Seeing that lightness and that hitting by sound (*śabdavedhitva*), they are ashamed, and praise him in every way (1.123.21).
+- Searching, they find the forest-dweller shooting arrows without pause (1.123.22). They do not know him; his look has changed (*vikṛtadarśana*) (1.123.23).
+- Lines (CE): The Pāṇḍavas: "Who are you? Whose (son)?" (1.123.23).
+- Lines (CE): Ekalavya: "Heroes, know me as the son of Hiraṇyadhanus, lord of the Niṣādas, and Droṇa's pupil, who has laboured at the science of the bow" (1.123.24).
+- They learn the truth, go back, and tell Droṇa all that happened, the wonder of it (1.123.25). But Arjuna keeps thinking of Ekalavya, meets Droṇa in private and, out of affection (*praṇayāt*), says (1.123.26):
+- Lines (CE): Arjuna: "Did you not embrace me alone and lovingly tell me, 'No pupil of mine will surpass you'? (1.123.27) Then why is there another pupil of yours, the son of the Niṣāda lord, who surpasses me and is mightier even than the world?" (1.123.28).
+- Droṇa thinks for a moment and makes up his mind; he takes Savyasācin with him and goes to the Niṣāda (1.123.29). He sees Ekalavya, his limbs smeared with dirt, his hair matted (*jaṭila*), clad in bark rags (*cīravāsas*), bow in hand, shooting arrows without pause (1.123.30).
+- Ekalavya sees Droṇa coming, goes to him, clasps his feet and touches the ground with his head (1.123.31). He honours Droṇa by the rite, declares himself his pupil, and stands before him with joined hands (1.123.32).
+- Lines (CE): Droṇa: "If you are my pupil, let my fee (*vetana*) be given at once" (1.123.33).
+- Lines (CE): Ekalavya, delighted: "What shall I give, lord? Let my guru command me (1.123.34). There is nothing I would not give my guru, best of the knowers of brahman" (1.123.35).
+- Lines (CE): Droṇa: "Let your right thumb be given to me" (*tvayāṅguṣṭho dakṣiṇo dīyatāṃ mama*, 1.123.35).
+- Narration (CE): Hearing Droṇa's terrible (*dāruṇa*) word, Ekalavya, keeping his promise, always true to truth (1.123.36), with the same glad face and the same undejected mind, cuts off his thumb without a thought and gives it to Droṇa (1.123.37).
+- Narration (CE): After that the Niṣāda draws with his fingers; he is not as quick as before (1.123.38). Then Arjuna is glad at heart, his fever gone; and Droṇa's word stays true: no other surpasses Arjuna (1.123.39).
+- ⚠ Not CE: Droṇa's "you are my pupil, Niṣāda… go home, you have my leave for ever" (*1388); his skill gained "soon" (*1389); the lost dog howling, its sound heard by the Niṣāda (*1390); the arrows "like a mountain with seven flames" (*1391); "eyes wide with wonder" (*1392); "hearing the Pāṇḍavas' words" (*1393); "if you must give, give me the thumb of your right hand; that is my wish" and "both thumbs" cut (*1394–*1396); Droṇa, pleased, praising Ekalavya's truth: "you have given your guru what he wished; so it must be done" (*1397–*1399); the sky-goers speaking (*1400); Droṇa honoured and rich among the Kurus, teaching the four-footed weapon-science, more princes coming (*1401). Ganguli (CXXXIV) gives *naiṣādir iti cintayan* (1.123.11) as "a Nishada who might (in time) excel all his high-born pupils"; has the dog shot "before it could shut it" (the CE: as if at once, 1.123.19); dresses him "in black and bearing matted locks" at the dog (the CE: black deerskin, 1.123.18; matted hair at 1.123.30).
+- Film (A12): A12.3. The CE does not soften Arjuna: he complains, and he is glad when it is done (1.123.39). The CE says nothing about blood, a knife, or the dog being unhurt.
 
 **AD-15-16 · Who is best at what** · `MENTION` · CE 1.123.40–44
-- Duryodhana and Bhīma at the mace; Aśvatthāman at the secret arts; the twins at the sword; Yudhiṣṭhira at the chariot; Arjuna first in all (1.123.40–43).
-- The Dhārtarāṣṭras cannot bear Bhīma and Arjuna (1.123.44).
+- Narration (CE): Two of Droṇa's pupils of the Kurus, Duryodhana and Bhīma, go in above all for practice with the mace (1.123.40). Aśvatthāman surpasses all in the secrets (*rahasya*); the twins surpass other men at the sword (*tsaru*); Yudhiṣṭhira is best at the chariot; but Dhanaṃjaya everywhere (1.123.41).
+- Narration (CE): Famed to the sea's edge as leader of the leaders of ratha-troops, in intellect, application, strength and zeal, the Pāṇḍava in all the weapons (1.123.42); in the weapons and in love for the guru, Arjuna stands out; with the same teaching, by grace of skill (*sauṣṭhava*), he alone of all the princes becomes an *atiratha* (1.123.43).
+- Narration (CE): The wicked-minded Dhārtarāṣṭras cannot bear Bhīmasena, stronger than any, and Dhanaṃjaya, master of his learning (1.123.44).
+- ⚠ Not CE: Yudhiṣṭhira "best at the ratha, foremost at the lance" (*1402–*1404); "Rādheya, of great strength" among the best (*1403). Ganguli (CXXXIV) has Duryodhana and Bhīma "always jealous of each other" (the CE: they went in for the mace, 1.123.40) and glosses *atiratha* as one "capable of fighting at one time with sixty thousand foes".
+- Film (A12): A12.4.
 
 **AD-15-17 · The bird on the tree** · `MAIN` · CE 1.123.45–67
-- Droṇa sets an artificial bhāsa (a bird of prey) on a treetop (1.123.46).
-- Lines (CE): Yudhiṣṭhira sees "the tree, you, my brothers, the bird" → "Stand aside" (1.123.52–55). The same for Duryodhana, Bhīma and the visiting kings (1.123.56–57).
-- Lines (CE): Arjuna: "I see the bird, not the tree or you… I see its head, not its body" (1.123.62–64).
-- He shears off the head (1.123.66). Droṇa feels Drupada is already beaten (1.123.67).
-- Film: the CE says "head", not the popular "eye".
+- Droṇa brings all of them together, now accomplished in every skill, wanting to know their command of weapons (1.123.45). He has an artificial bhāsa (a bird of prey), made by craftsmen, set on the top of a tree, unknown to the princes, and points to it as the target (1.123.46).
+- Lines (CE): Droṇa: "Quickly, all of you, take up your bows and stand aiming at this bhāsa, your arrows fitted (1.123.47). At the moment of my word, bring down its head. I will set you to it one by one; do as I say, my sons" (*putrakāḥ*, 1.123.48).
+- Lines (CE): Droṇa: "Fit your arrow, hard to overcome, and let it go when my word is done" (1.123.49).
+- Yudhiṣṭhira, first, takes his great bow and stands aiming at the bhāsa (1.123.50). After a moment, Droṇa speaks to him, the bow drawn (1.123.51).
+- Lines (CE): Droṇa: "Do you see this bhāsa on the treetop, son of the best of men?" Yudhiṣṭhira: "I see it" (1.123.52).
+- Lines (CE): Droṇa, a moment later: "Now do you see this tree, or me, or your brothers?" (1.123.53). Yudhiṣṭhira, again and again: "I see this tree, and you, and my brothers, and the bhāsa" (1.123.54).
+- Lines (CE): Droṇa, displeased, reproaching him: "Move away. You cannot hit this target" (1.123.55).
+- He asks Duryodhana and the other Dhārtarāṣṭras in the same way (1.123.56), and the other pupils, Bhīma and the rest, and the kings from other lands. Lines (CE): The others: "We see all of it." All are reproached (1.123.57).
+- Then he turns to Dhanaṃjaya. Lines (CE): Droṇa, smiling: "Now you must strike it. Hear me: this is the target (1.123.58). At the moment of my word your arrow must go. Draw your bow, my son, and stand a moment" (1.123.59).
+- Savyasācin draws his bow into a circle and stands aiming (1.123.60).
+- Lines (CE): Droṇa, a moment later: "Do you see this bhāsa there, the tree, or even me?" (1.123.61). Arjuna: "I see this bhāsa. But I do not see the tree, or you" (1.123.62).
+- Lines (CE): Droṇa, pleased, a moment later: "If you see this bhāsa, then say it again" (1.123.63–64). Arjuna: "I see the bhāsa's head, not its body" (1.123.64).
+- Lines (CE): Droṇa, his hair standing on end with joy: "Let go!" (1.123.65). He lets go without a thought (1.123.65). With a sharp razor-headed arrow (*kṣura*) he cuts off the head of the bird on the tree and brings it down (1.123.66).
+- The deed done, Droṇa embraces Phalguna, and thinks of Drupada in battle as already beaten, with all his kin (1.123.67). It is a thought, not said aloud.
+- Film (A12): A12.5. The CE says "head", not the popular "eye". Ganguli (CXXXV) has "vulture" for *bhāsa*, and "describe it to me" for "say it again" (1.123.64).
 
 **AD-15-18 · The crocodile; the Brahmaśiras** · `MAIN` · CE 1.123.68–78
-- At the Gaṅgā a crocodile seizes Droṇa's shin. He could free himself, but calls on the pupils; Arjuna strikes it with five arrows while the others stand confused (1.123.68–73).
-- Droṇa gives the Brahmaśiras, with its recall: never on humans; only against a non-human foe (1.123.74–77).
-- Lines (CE): "No archer will equal you" (1.123.78).
+- Some time later Droṇa goes with his pupils to the Gaṅgā to bathe (1.123.68). As he stands plunged in the water (*avagāḍha*), a strong crocodile (*grāha*), driven by Time, seizes him at the shank (*jaṅghānte*) (1.123.69).
+- He could free himself, but he urges all his pupils, as if in haste. Lines (CE): Droṇa: "Kill the crocodile and free me!" (1.123.70).
+- At the moment of his word, Bībhatsu strikes the crocodile under the water with five sharp arrows, one after another; the others, bewildered, go this way and that (1.123.71). Seeing him so quick to act, Droṇa thinks the Pāṇḍava the best of all his pupils, and is glad (1.123.72). Cut to pieces by Pārtha's arrows, the crocodile lets go of the shank and dies (1.123.73).
+- Lines (CE): Droṇa: "Take, mighty-armed, this weapon called Brahmaśiras, excellent and hard to withstand, with its use and its recall (1.123.74). Never use it on men: let loose on one of little power, it would burn the world (1.123.75). This weapon, child, is said to be without equal in the worlds. Keep it with care, and hear my word (1.123.76): if a foe who is not human should press you hard, hero, then use this weapon in battle to kill him" (1.123.77).
+- Lines (CE): Arjuna, with joined hands: "So be it" (*tatheti*, 1.123.78). He takes the supreme weapon.
+- Lines (CE): Droṇa, again: "No other man in the world will be an archer your equal" (1.123.78).
+- ⚠ Not CE: Ganguli (CXXXV) has the crocodile seize Droṇa "by the thigh" (the CE: the shank, *jaṅghā*, 1.123.69), has the others "stood confounded, each at his place" (the CE: they went this way and that, 1.123.71), and adds "Vanquished thou shalt never be by any foe, and thy achievements will be great" (not in 1.123.78).
+- Film (A12): A12.6.
 
 **AD-15-19 · The arena** · `MAIN` · CE 1.124.1–29
 - Droṇa asks leave before Kṛpa, Somadatta, Bāhlika, Bhīṣma, Vyāsa and Vidura (1.124.1–2).
