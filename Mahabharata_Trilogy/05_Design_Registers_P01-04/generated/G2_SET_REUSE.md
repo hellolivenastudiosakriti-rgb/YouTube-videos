@@ -58,6 +58,7 @@ Every one of the 716 cards is assigned to at least one set (checked by the scrip
 | `LOC_KURU_PLAIN` | Kurukṣetra and the Hiraṇvatī (Citrāṅgada's duel; the gate of Kurukṣetra) | 2 | 1A+1B | AD-12-12, VA-10-03 |
 | `LOC_ASHVA_RIVER` | Aśvanadī: the basket | 2 | 1A+1B | AD-13-04, VA-32-06 |
 | `LOC_PRAMANAKOTI` | Pramāṇakoṭi on the Gaṅgā (the poisoning) | 2 | 1A | AD-15-03, AD-15-04 |
+| `LOC_AHICCHATRA` | Ahicchatrā: Drupada's city and hall as king of the northern Pañcālas (1.121.10; the insult, 1.122, where the CE does not name the city); the city the pupils crush and Pārtha wins, given to Droṇa (1.128.4, 17–18) | 2 | 1A | AD-15-09, AD-16-03 |
 | `LOC_HASTINAPURA_ROAD` | Road out of Hāstinapura (send-offs) | 2 | 1A | AD-16-08, SA-01-02 |
 | `LOC_KHANDAVAPRASTHA` | Khāṇḍavaprastha → Indraprastha city | 2 | 1A | AD-18-13, AD-20-04 |
 | `LOC_MANALURA` | Maṇalūra | 2 | 1A | AD-19-05, AD-19-07 |
@@ -80,7 +81,6 @@ Every one of the 716 cards is assigned to at least one set (checked by the scrip
 | `LOC_GANDHARA` | Gāndhāra palace (the blindfold) | 1 | 1A | AD-13-03 |
 | `LOC_MADRA_NEW` | Madra court (Mādrī bought from Śalya) | 1 | 1A | AD-13-06 |
 | `LOC_CAMPA_GHAT` | Campā / the Gaṅgā where Adhiratha finds the basket | 1 | 1B | VA-32-07 |
-| `LOC_AHICCHATRA_NEW` | Drupada's hall as king of the northern Pañcālas (1.121.10; the insult). The CE does not name the city at 1.122; the city Arjuna wins, Ahicchatrā, goes to Droṇa (1.128.4, 17–18) | 1 | 1A | AD-15-09 |
 | `LOC_GANGA_SHALLOWS` | Gaṅgā shallows: the crocodile | 1 | 1A | AD-15-18 |
 | `LOC_BAKA_FOREST_NEW` | Baka's forest (the cart of food) | 1 | 1A | AD-16-26 |
 | `LOC_NAGA_PALACE` | Kauravya's nāga palace under the Gaṅgā | 1 | 1A | AD-19-03 |

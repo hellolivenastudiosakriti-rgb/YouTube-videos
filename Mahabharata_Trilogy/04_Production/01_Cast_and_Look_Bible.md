@@ -473,6 +473,7 @@
 | X_WIDOW | Kuru widows | P2,P3 | women in white with loose hair, searching the field |
 | X_ABHIRA | Cowherd robbers | P3 | rough cowherd raiders with staffs and slings |
 | X_KAURAVA_BOYS | The hundred boys | P1 | many boys of 10–13 in fine cotton, adorned with varied ornaments (bhūṣitā bhūṣaṇaiś citraiḥ, 1.117.15; added 20 Dec) |
+| X_KAURAVA_YOUTHS | The hundred, grown | P1 | many young men of about 16–20, Duryodhana's brothers, in fine cotton with gold ornaments, bows in hand (from the school montage of 1.123.7–8 on; added 21 Dec) |
 | X_NEWBORN | Newborns | P1,P3 | swaddled newborns (generic) |
 | X_NISHADA | Forest people | P1 | Niṣāda men and boys |
 | X_CRAFTSMAN | Builders | P1 | masons, carpenters, lapidaries |

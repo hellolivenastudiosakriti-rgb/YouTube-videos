@@ -2,7 +2,7 @@
 
 | Part | Chapters | Runtime | Clips to generate (incl. auto alt-takes) | VO characters (ElevenLabs) |
 |---|---|---|---|---|
-| भाग १ — प्रतिज्ञा और सभा | 7 | 180 min 35 s | 1785 | 36,319 |
+| भाग १ — प्रतिज्ञा और सभा | 7 | 180 min 35 s | 1787 | 36,887 |
 | भाग २ — वन और शंख | 8 | 185 min 05 s | 1812 | 45,002 |
 | भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | 10 | 238 min 05 s | 2417 | 97,958 |
 | ट्रेलर (Trailer) | 1 | 2 min 54 s | 4 new + 64 film clips pulled | 0 new (25 lines cut from film takes) |
@@ -64,17 +64,17 @@
 | P1C03S09 | EXT. SAL FOREST — THE DOG AND SEVEN ARROWS | 1:30 | LOC_SAL_FOREST | EKL_A ARJ_B YUD_B BHM_B DUR_B X_SERVANT CR_DOG_HUNT | 1.123.15–25 | Ek kutta lautta hai — munh mein saat teer. |
 | P1C03S10 | INT. DROṆA'S HUT — NIGHT — ARJUNA'S COMPLAINT | 1:00 | LOC_DRONA_ASHRAMA | ARJ_B DRO_C | 1.123.26–29 | Woh scene jo kisi TV version ne nahi dikhaya. |
 | P1C03S11 | EXT. EKALAVYA'S CLEARING — MORNING — THE THUMB | 2:00 | LOC_SAL_FOREST | EKL_A DRO_C ARJ_B | 1.123.30–39 | Woh muskurata hai — aur angootha kaat deta hai. Camera khoon par nahi, Arjuna ke chehre par. |
-| P1C03S12 | EXT. TRAINING GROUND — DAWN — THE BIRD | 2:15 | LOC_DRONA_ASHRAMA | DRO_C YUD_B DUR_B BHM_B ARJ_B X_CRAFTSMAN X_KAURAVA_BOYS | 1.123.46–67 | "Tumhe kya dikhta hai?" — sabko sab kuchh. Ek ko sirf sir. |
-| P1C03S13 | EXT. GAṄGĀ SHALLOWS — THE CROCODILE | 1:00 | LOC_GANGA_SHALLOWS | DRO_C ARJ_B X_KAURAVA_BOYS CR_CROCODILE | 1.123.68–78 |  |
+| P1C03S12 | EXT. TRAINING GROUND — DAWN — THE BIRD | 2:15 | LOC_DRONA_ASHRAMA | DRO_C YUD_B DUR_B BHM_B ARJ_B X_CRAFTSMAN X_KAURAVA_YOUTHS | 1.123.46–67 | "Tumhe kya dikhta hai?" — sabko sab kuchh. Ek ko sirf sir. |
+| P1C03S13 | EXT. GAṄGĀ SHALLOWS — THE CROCODILE | 1:00 | LOC_GANGA_SHALLOWS | DRO_C ARJ_B X_KAURAVA_YOUTHS CR_CROCODILE | 1.123.68–78 |  |
 | P1C03S14 | EXT. TOURNAMENT ARENA — AFTERNOON — THE DISPLAY | 2:45 | LOC_RANGABHUMI | DHR_B GAN_B BHS_C KRP_A VID_B KUN_C DRO_C ASW_A BHM_B DUR_B ARJ_B YUD_B NAK_B SAH_B X_CITIZEN X_MUSICIAN | 1.124–1.125.26 (Dhṛtarāṣṭra's envy 1.124.6; Droṇa all in white with his son 1.124.17–18; the princes by age 1.124.22; "Sādhu, sādhu!" 1.124.26; the maces stopped by Aśvatthāman 1.125.3–5; Droṇa's introduction 1.125.7; golden kavaca 1.125.9; the crowd's titles 1.125.11–12; Kuntī's tears 1.125.13; Dhṛtarāṣṭra and Vidura 1.125.15–17; the seven weapons 1.125.19–20; iron boar and cow-horn 1.125.23–24) | Ek khel jo asli yudh banne wala tha. |
 | P1C03S15 | EXT. ARENA — THE ENTRY | 1:30 | LOC_RANGABHUMI | KRN_B DRO_C KRP_A ARJ_B DUR_B KUN_C X_CITIZEN | 1.125.26–1.126.9 | (chapter end) Dwaar par vajra jaisi thaap. Bheed khud raasta deti hai. Ek parvat chal kar aata hai. Aur ek bhai apne anjaan bhai ko lalkaarta hai. |
 
-## P1C04 · रंगभूमि और लाक्षागृह — भाग १, अध्याय ४ (≈70:35 – 94:40) — 24:05 · 237 clips (135 auto alt-takes)
+## P1C04 · रंगभूमि और लाक्षागृह — भाग १, अध्याय ४ (≈70:35 – 94:40) — 24:05 · 239 clips (128 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
-| P1C04S01 | EXT. ARENA — THE CHALLENGE | 2:00 | LOC_RANGABHUMI | KRN_B ARJ_B DUR_B DUH_B DRO_C YUD_B BHM_B NAK_B SAH_B X_CITIZEN X_KAURAVA_BOYS | 1.126.10–22 | Bheed jaise kisi yantra se uchhal padti hai. Ek ka chehra khushi se, doosre ka lajja aur krodh se bhar jaata hai. |
-| P1C04S02 | EXT. ARENA — THE SKY CHOOSES SIDES | 1:00 | LOC_RANGABHUMI | KRN_B ARJ_B DRO_C KRP_A BHS_C DUR_B X_KAURAVA_BOYS | 1.126.23–26 |  |
+| P1C04S01 | EXT. ARENA — THE CHALLENGE | 2:00 | LOC_RANGABHUMI | KRN_B ARJ_B DUR_B DUH_B DRO_C YUD_B BHM_B NAK_B SAH_B X_CITIZEN X_KAURAVA_YOUTHS | 1.126.10–22 | Bheed jaise kisi yantra se uchhal padti hai. Ek ka chehra khushi se, doosre ka lajja aur krodh se bhar jaata hai. |
+| P1C04S02 | EXT. ARENA — THE SKY CHOOSES SIDES | 1:00 | LOC_RANGABHUMI | KRN_B ARJ_B DRO_C KRP_A BHS_C DUR_B X_KAURAVA_YOUTHS | 1.126.23–26 |  |
 | P1C04S03 | EXT. WOMEN'S GALLERY — KUNTĪ | 1:00 | LOC_RANGABHUMI | KUN_C VID_B KRN_B ARJ_B | 1.126.27–29 (the CE does not say that Vidura knows why she faints) | Ek maa jo jaanti hai — aur kuch nahi kar sakti. |
 | P1C04S04 | EXT. ARENA — THE QUESTION | 1:30 | LOC_RANGABHUMI | KRP_A KRN_B DUR_B KUN_C | 1.126.30–35 | "Apni maa, apna pita, apna kul batao" — aur jiska jawab saamne khada hai, woh chup. |
 | P1C04S05 | EXT. ARENA — CORONATION OF AṄGA | 1:15 | LOC_RANGABHUMI | KRN_B DUR_B X_BRAHMIN X_MUSICIAN | 1.126.36–39 |  |
@@ -82,13 +82,15 @@
 | P1C04S07 | EXT. ARENA — THE TAUNT | 0:50 | LOC_RANGABHUMI | BHM_B KRN_B | 1.127.5–8 |  |
 | P1C04S08 | EXT. ARENA — DURYODHANA'S ROAR | 1:30 | LOC_RANGABHUMI | DUR_B BHM_B KRN_B DRO_C KRP_A X_CITIZEN | 1.127.9–18 |  |
 | P1C04S09 | EXT. ARENA — TORCHES | 1:15 | LOC_RANGABHUMI | DUR_B KRN_B KUN_C YUD_B ARJ_B BHM_B NAK_B SAH_B DRO_C KRP_A BHS_C X_CITIZEN | 1.127.19–24 | Ek maa ki chhipi khushi — aur ek bhai ke mann mein baithi ek baat. |
-| P1C04S10 | EXT./INT. KĀMPILYA — GURUDAKṢIṆĀ | 2:00 | LOC_KAMPILYA | DRO_C DRU_B ARJ_B BHM_B DUR_B X_KAURAVA_BOYS X_SOLDIER_KURU | 1.128.1–18 (all pupils storm the city 1.128.3–5; won in war by Pārtha 1.128.18; half kingdom 1.128.12–14) | Guru ka badla poora hota hai — aur ek naye badle ka beej padta hai. |
-| P1C04S11 | INT. DHṚTARĀṢṬRA'S CHAMBER / A DARK ROOM — THE PLOT | 2:00 | LOC_HASTINAPURA_CHAMBERS | DUR_C DHR_B PUR_A KRN_B SHK_B | 1.129.1–5; 1.130.1–4; 1.131; 1.132.2–10 | Ek pita jo "na" kehna chahta hai — aur ek mantri ko diya gaya daahina haath. |
-| P1C04S12 | EXT. CITY BOUNDARY — MORNING — VIDURA'S RIDDLE | 1:45 | LOC_HASTINAPURA_CITY | VID_B YUD_B KUN_C BHM_B ARJ_B NAK_B SAH_B X_CITIZEN | 1.133.18–30 | Sabke saamne, ek aisi bhasha mein chetavni jo sirf ek samjhe. |
-| P1C04S13 | INT. "ŚIVA'S HOUSE", VĀRAṆĀVATA — THE SMELL | 2:00 | LOC_VARANAVATA | YUD_B BHM_B PUR_A MIN2_A ARJ_B NAK_B SAH_B KUN_C | 1.134.12–30; 1.135.1–17 (miner's password 1.135.6; trapdoor 1.135.16–17) | Diwar se aati ghee aur lākh ki gandh — aur raat mein ek mitti se sana ajnabi. |
-| P1C04S14 | INT. MANSION — STORM NIGHT — SIX SLEEPERS | 2:15 | LOC_VARANAVATA | YUD_B BHM_B ARJ_B NAK_B SAH_B KUN_C NSD_A PUR_A X_NISHADA X_BRAHMIN | 1.136.1–14 | Yudhiṣṭhira yahan sant nahi — ek jeevit rehne wala hai. "Chhah prāṇī." |
-| P1C04S15 | EXT. FOREST BEYOND THE MOAT — NIGHT — ELEVATION #4 "THE RUN" | 1:15 | LOC_FOREST_NIGHT | BHM_B KUN_C YUD_B ARJ_B NAK_B SAH_B | 1.136.15–19 |  |
-| P1C04S16 | EXT. FOREST CLEARING / INT. HASTINAPURA — DAWN | 1:30 | LOC_FOREST_NIGHT LOC_HASTINAPURA_COURT | YUD_B BHM_B KUN_C DHR_B VID_B DUR_C X_COURTIER | 1.137.1–2, 15–18 | (chapter end) Shahar sach maan leta hai. Vidura nahi. Aur jungle mein koi jaag raha hai. |
+| P1C04S10 | EXT. DROṆA'S TRAINING GROUND — THE FEE | 0:15 | LOC_DRONA_ASHRAMA | DRO_C YUD_B BHM_B ARJ_B NAK_B SAH_B DUR_B DUH_B X_KAURAVA_YOUTHS | 1.128.1–3 | Guru apni dakshina maangte hain — ek raja, rassi mein. |
+| P1C04S11 | EXT. AHICCHATRĀ — THE CAPTURE AND THE HALF | 1:20 | LOC_AHICCHATRA | DRO_C DRU_B ARJ_B YUD_B BHM_B NAK_B SAH_B DUR_B DUH_B X_KAURAVA_YOUTHS X_COURTIER | 1.128.4–14, 17–18 (the city crushed 1.128.4; Drupada seized with his ministers 1.128.5; won in battle by Pārtha 1.128.18; half the kingdom given 1.128.10, 14) | Guru ka badla — Drupada ke apne hi shabdon mein. |
+| P1C04S12 | INT. KĀMPILYA — DRUPADA ALONE | 0:25 | LOC_KAMPILYA | DRU_B | 1.128.15–17 | Ek raja jo vair nahi bhoolta — aur ek putra ki kaamna. |
+| P1C04S13 | INT. DHṚTARĀṢṬRA'S CHAMBER / A DARK ROOM — THE PLOT | 2:00 | LOC_HASTINAPURA_CHAMBERS | DUR_C DHR_B PUR_A KRN_B SHK_B | 1.129.1–5; 1.130.1–4; 1.131; 1.132.2–10 | Ek pita jo "na" kehna chahta hai — aur ek mantri ko diya gaya daahina haath. |
+| P1C04S14 | EXT. CITY BOUNDARY — MORNING — VIDURA'S RIDDLE | 1:45 | LOC_HASTINAPURA_CITY | VID_B YUD_B KUN_C BHM_B ARJ_B NAK_B SAH_B X_CITIZEN | 1.133.18–30 | Sabke saamne, ek aisi bhasha mein chetavni jo sirf ek samjhe. |
+| P1C04S15 | INT. "ŚIVA'S HOUSE", VĀRAṆĀVATA — THE SMELL | 2:00 | LOC_VARANAVATA | YUD_B BHM_B PUR_A MIN2_A ARJ_B NAK_B SAH_B KUN_C | 1.134.12–30; 1.135.1–17 (miner's password 1.135.6; trapdoor 1.135.16–17) | Diwar se aati ghee aur lākh ki gandh — aur raat mein ek mitti se sana ajnabi. |
+| P1C04S16 | INT. MANSION — STORM NIGHT — SIX SLEEPERS | 2:15 | LOC_VARANAVATA | YUD_B BHM_B ARJ_B NAK_B SAH_B KUN_C NSD_A PUR_A X_NISHADA X_BRAHMIN | 1.136.1–14 | Yudhiṣṭhira yahan sant nahi — ek jeevit rehne wala hai. "Chhah prāṇī." |
+| P1C04S17 | EXT. FOREST BEYOND THE MOAT — NIGHT — ELEVATION #4 "THE RUN" | 1:15 | LOC_FOREST_NIGHT | BHM_B KUN_C YUD_B ARJ_B NAK_B SAH_B | 1.136.15–19 |  |
+| P1C04S18 | EXT. FOREST CLEARING / INT. HASTINAPURA — DAWN | 1:30 | LOC_FOREST_NIGHT LOC_HASTINAPURA_COURT | YUD_B BHM_B KUN_C DHR_B VID_B DUR_C X_COURTIER | 1.137.1–2, 15–18 | (chapter end) Shahar sach maan leta hai. Vidura nahi. Aur jungle mein koi jaag raha hai. |
 
 ## P1C05 · अग्निकन्या — भाग १, अध्याय ५ (≈94:40 – 126:25) — 31:45 · 306 clips (184 auto alt-takes)
 
@@ -455,4 +457,4 @@
 | TRAILER-SIL | 4 | 0:00 |
 | ElevenLabs SFX defined (of which seamless loops) | 144 (45) | — |
 | Voices defined (VOX) | 109 | — |
-| Dialogue + narration lines | 1364 | 179,279 characters for TTS/STS |
+| Dialogue + narration lines | 1367 | 179,847 characters for TTS/STS |

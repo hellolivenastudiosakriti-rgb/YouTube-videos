@@ -36,14 +36,14 @@
 - **Kṛpa ko guru kisne banaya, CE nahi batata.** "Bhīṣma ne Kṛpa ko bulaakar pote saunpe" star *1328 hai (aur *1321–*1323). CE: bas itna ki sab ne unse seekha (1.120.21).
 - **Arjuna ke shabd nahi.** CE: Kaurav chup rahe; Arjuna ne sab kuch dene ki pratijñā ki (*pratijajñe*, 1.122.43), par shabd nahi diye. Production ka "मैं दूँगा, गुरुदेव। जो भी हो।" hataya. Aśvatthāman ko "Pārtha tumhara mitra" aur Arjuna ka "aaj se main aapka" star *1381 hai.
 - **Hṛday ka kaarya kya hai, CE yahan nahi batata.** Woh 1.128.2 mein khulta hai (A14). Film bhi yahan nahi batati.
-- **Drupada ka shehar:** CE yahan naam nahi leta; sirf "uttar Pāñcāla ka raja" (1.121.10). Caption: "उत्तर पांचाल". 1.128.18 batata hai ki Arjuna ne jo nagar jeeta, woh Ahicchatrā tha; isliye naya set `LOC_AHICCHATRA_NEW` (abhi screenplay aur register mein; production use karega tab Location Bible mein).
+- **Drupada ka shehar:** CE yahan naam nahi leta; sirf "uttar Pāñcāla ka raja" (1.121.10). Caption: "उत्तर पांचाल". 1.128.18 batata hai ki Arjuna ne jo nagar jeeta, woh Ahicchatrā tha; isliye naya set `LOC_AHICCHATRA` (21 Dec ko A14 ke saath Location Bible mein bhi aaya; pehle register mein `LOC_AHICCHATRA_NEW`).
 - **Aśvatthāman ka naam:** aakaashvaani kehti hai ki uska *sthāma* (bal) dishaon tak gaya (1.121.14): aśva (ghoda) + sthāma (bal). Ganguli "voice" likhta hai.
 
 **Look Bible, Location Bible aur cards mein CE sudhaar** (Captain ka niyam: "Abhi CE ke hisaab se hi chalte hai"):
 1. `DRO_A`: jaṭā (*jaṭila*, 1.122.25), brahmacārī; umr 14–18 (bachpan aur Agniveśya ka āśram, dono).
 2. `DRO_B`: "gaunt" hataya (*1362); seenkein ab sirf ek scene ka prop.
 3. `DRU_A`: umr 14–18.
-4. Naye sets: `LOC_HASTINAPURA_OUTSKIRTS` (shehar ke bahar ka kuaan, Location Bible mein) aur `LOC_AHICCHATRA_NEW` (uttar Pāñcāla, abhi sirf screenplay aur register mein). `LOC_PALACE_GROUNDS` se "sookha kuaan" hataya.
+4. Naye sets: `LOC_HASTINAPURA_OUTSKIRTS` (shehar ke bahar ka kuaan, Location Bible mein) aur `LOC_AHICCHATRA` (uttar Pāñcāla; A14 se Location Bible mein). `LOC_PALACE_GROUNDS` se "sookha kuaan" hataya.
 5. Cards AD-15-06 se 12: saari Lines aur Narration (CE), saare stars (*1324–*1381), App. 74–75, Ganguli ki galtiyan. AD-15-12 ka "Arjuna promises" ab saaf hai: shabd nahi.
 6. Production `P1C03` S06–S07: CE ke bahar ki cheezein hatayi (section 8).
 
@@ -98,7 +98,7 @@
 | Inlay: `LOC_TAPOVANA` (the havirdhāna at Bharadvāja's; Agniveśya) | The *droṇa*, a wooden vessel (*kalaśa*, 1.121.4–5); the Āgneya weapon, shown as a flame [DESIGN] |
 | `LOC_TAPOVANA`: Bharadvāja's hermitage (1.121.9); Agniveśya's (1.122.24) [DESIGN: one set, two corners] | The agnihotra fire (1.121.12) |
 | `LOC_TAPOVANA`, the forest edge: Rāma's giving and his road to the forest (1.121.16–17) [DESIGN] | Gold (1.121.18) [DESIGN: heaps of it]; Rāma's weapons (1.121.20) |
-| NEW `LOC_AHICCHATRA_NEW`: Drupada's hall in the northern Pañcāla capital (1.121.10) [DESIGN: gold and carved timber, red-gold hangings]; in the register, not yet in the Location Bible | — |
+| NEW `LOC_AHICCHATRA` (called `LOC_AHICCHATRA_NEW` until A14): Drupada's hall in the northern Pañcāla capital (1.121.10) [DESIGN: gold and carved timber, red-gold hangings]; in the Location Bible from 21 Dec (A14) | — |
 | `LOC_HASTINAPURA_OUTSKIRTS` (added to the Location Bible 21 Dec): open ground outside the city walls; a well (1.122.12–13) | The vīṭā (1.122.12) [DESIGN: a small wooden ball]; a handful of reeds (*iṣīkā*, 1.122.16) |
 | A private place (*rahasi*, 1.122.41): a corner of `LOC_HASTINAPURA_COURT` [DESIGN] | — |
 
@@ -223,7 +223,7 @@ ACTION [CE 1.121.23]: अस्त्रों में निपुण द्�
 
 ### A11.4 · अपमान
 
-`[AD-15-09] [CE 1.122.1–11; 1.122.34] INT. LOC_AHICCHATRA_NEW, DRUPADA'S HALL — DAY · 0:55:00`
+`[AD-15-09] [CE 1.122.1–11; 1.122.34] INT. LOC_AHICCHATRA, DRUPADA'S HALL — DAY · 0:55:00`
 
 **⏱ 0:55 · HOOK · इंटेंसिटी 7**
 
@@ -465,7 +465,7 @@ ACTION [CE 1.122.45]: भोर का मैदान। द्रोण पा
 | Verses | What the CE says | Where |
 |---|---|---|
 | 7.165.49 | Droṇa is dark (*śyāma*) | Section 1: his look |
-| 1.128.4, 17–18 | The Kurus crush Drupada's city; the city of Ahicchatrā, won by Pārtha in battle, is given to Droṇa | The name of the set `LOC_AHICCHATRA_NEW` only; the film shows the caption "उत्तर पांचाल" |
+| 1.128.4, 17–18 | The Kurus crush Drupada's city; the city of Ahicchatrā, won by Pārtha in battle, is given to Droṇa | The name of the set `LOC_AHICCHATRA` only; the film shows the caption "उत्तर पांचाल" |
 | 1.128.15 | After his defeat Drupada lives at Mākandī and Kāmpilya, ruling the southern Pañcālas | Why the insult is not set at Kāmpilya |
 
 ---

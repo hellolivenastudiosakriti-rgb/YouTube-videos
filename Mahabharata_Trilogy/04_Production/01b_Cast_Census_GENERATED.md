@@ -10,13 +10,13 @@ Source: `01_Cast_and_Look_Bible.md` · generator: `tools/mbx.py census`
 | Looks (age + costume states) | 141 | 93 | 99 | **258** |
 | **Reference sheets to make** (group sheet = 1) | 134 | 89 | 93 | **242** |
 | VFX design boards (no face sheet) | 1 | 2 | 0 | **2** |
-| Extras crowd-type sheets | 20 | 22 | 20 | **33** |
+| Extras crowd-type sheets | 21 | 22 | 20 | **34** |
 | Creature / animal / emblem sheets | 16 | 10 | 18 | **29** |
 | Tier T1 characters | 18 | 18 | 18 | **18** |
 | Tier T2 characters | 32 | 30 | 33 | **52** |
 | Tier T3 characters | 35 | 17 | 26 | **74** |
 
-**Grand total reference images (characters + extras + creatures): 304** (+ 2 VFX design boards).
+**Grand total reference images (characters + extras + creatures): 305** (+ 2 VFX design boards).
 
 ## 2. Production order — sheets that must exist BEFORE each part starts
 
@@ -2181,6 +2181,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 * `X_WIDOW` (P2, P3) — Kuru widows: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: women in white with loose hair, searching the field; six varied individuals, full body.`
 * `X_ABHIRA` (P3) — Cowherd robbers: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: rough cowherd raiders with staffs and slings; six varied individuals, full body.`
 * `X_KAURAVA_BOYS` (P1) — The hundred boys: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: many boys of 10–13 in fine cotton, adorned with varied ornaments (bhūṣitā bhūṣaṇaiś citraiḥ, 1.117.15; added 20 Dec); six varied individuals, full body.`
+* `X_KAURAVA_YOUTHS` (P1) — The hundred, grown: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: many young men of about 16–20, Duryodhana's brothers, in fine cotton with gold ornaments, bows in hand (from the school montage of 1.123.7–8 on; added 21 Dec); six varied individuals, full body.`
 * `X_NEWBORN` (P1, P3) — Newborns: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: swaddled newborns (generic); six varied individuals, full body.`
 * `X_NISHADA` (P1) — Forest people: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: Niṣāda men and boys; six varied individuals, full body.`
 * `X_CRAFTSMAN` (P1) — Builders: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: masons, carpenters, lapidaries; six varied individuals, full body.`

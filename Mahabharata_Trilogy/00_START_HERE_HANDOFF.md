@@ -53,7 +53,9 @@
 
 19. **A13 likha gaya (21 Dec):** Rangabhūmi (`03_Screenplays/1A/A13_Rangabhumi.md`). Rangabhūmi aur Dhṛtarāṣṭra ki "aaj aankhon waalon se irshya" (1.124.1–33), gadaa-yuddh aur Aśvatthāman beech mein (1.125.1–5), Arjuna ka pradarshan, sooar aur seeng (1.125.6–25), dwaar par bhuja-thok aur Karṇa (1.125.26–1.126.9), mitrata aur dvandva ki chunauti, baadal aur Sūrya, Kuntī ka behosh hona (1.126.10–29), Kṛpa ka prashn aur Aṅga ka abhishek (1.126.30–39), Adhiratha aur Bhīma ka taana (1.127.1–8), Duryodhana: "shooron aur nadiyon ka udgam" (1.127.9–18), mashaalein, Kuntī ki chhipi khushi aur Yudhiṣṭhira ka vishwaas (1.127.19–24). Ab 1A 0:00 se 1:14 tak likhi hai. CE ke hisaab se: lohe ki ring nahi, chalta hua lohe ka sooar aur rassi par latka gaay ka seeng (1.125.23–24); Droṇa ke safed baal CE mein hain (1.124.17); "Sūrya aur Mangal", chandrama nahi (1.124.18); mukut aur gehne star (*1425), sirf abhishek CE; *1422 nahi; Viśvāmitra nahi (*1428); Adhiratha "pair" dhakta hai, kiske, CE nahi batata (film: apne); Yudhiṣṭhira ki baat mann ki hai, V.O. mein (1.127.24). Kuch pankityaan samay ke liye chhoti ki (1.126.14, 16; 1.127.12–13), OTT mein poori rahengi. Look Bible: `DRO_C` (safed baal-daadhi, safed vastra, 1.124.17), `KRN_B` (rangabhūmi mein safed vastra; mukut nahi), `YUD_B` (bhaala star tha; ab dhanush, 1.124.21). Location Bible: `LOC_RANGABHUMI` CE ke shabdon mein (1.124.8–13; 1.125.22–27). Production `P1C03` S14–S15 aur `P1C04` S01–S09 ke CE sudhaar; trailer ki line wahi rahi.
 
-**Agla kadam:** A14 (Drupada ko bandi banana aur Droṇa ka badla, 1.128; lambi ladaai App. 78 hai, CE nahi), phir A15… film ke order mein.
+20. **A14 likha gaya (21 Dec):** Gurudakshinā (`03_Screenplays/1A/A14_Gurudakshina.md`). Droṇa ki dakshina aur "ऐसा ही हो!" (1.128.1–3), Pāñcālon par chadhaai, Drupada mantriyon ke saath pakda gaya (1.128.4–6), Droṇa ka jawaab: "…अब पुरानी मित्रता चाहते हो?", "…आधा राज्य तुम पाओ", "भागीरथी के दक्षिण तट पर तुम राजा, उत्तर पर मैं" (1.128.7–12), Drupada ka uttar (1.128.13), aur Kāmpilya mein udaas Drupada, putra ki kaamna (1.128.14–18). Ab 1A 0:00 se 1:16 tak likhi hai. CE ke hisaab se: Droṇa Drupada ke apne shabd lautaate hain (1.128.7, 11 = 1.122.7, 9); "aadha raajya main rakhta hoon" nahi, aadha raajya Drupada ko vardaan (1.128.10, 14); Drupada chup nahi, jawaab deta hai (1.128.13); "Droṇa ko maarne waala putra" yahan nahi, sirf "putra ki kaamna" (1.128.17); lambi ladaai (Kaurava pehle haare, Bhīma aur haathi, Satyajit, Arjuna rath par kooda) App. 78 hai, CE nahi; nagar Ahicchatrā hai (1.128.18), Kāmpilya nahi. Location Bible: naya `LOC_AHICCHATRA` (register mein `_NEW` hataya), `LOC_KAMPILYA` mein "shreshth nagar" (1.128.15). Look Bible: naya extra `X_KAURAVA_YOUTHS` (Duryodhana ke jawaan bhai; `X_KAURAVA_BOYS` 10–13 ka tha, A12 ke montage ke baad galat). Production `P1C04` S10 ab teen scene (S10 dakshina, S11 Ahicchatrā, S12 Kāmpilya); purane S11–S16 ab S13–S18.
+
+**Agla kadam:** A15 (nagarvaasi Yudhiṣṭhira ko chahte hain, Dhṛtarāṣṭra: "yahi baat mere mann mein bhi ghoomti hai", Duryodhana sabha ko padhta hai, Purocana, Vidura ki paheli; 1.129–1.133), phir A16… film ke order mein.
 
 **आपकी तरफ़ से अभी बाकी:**
 - CE की उलझनें (दोनों Story Design फ़ाइलों का सेक्शन 7)।
@@ -182,7 +184,7 @@ The full trailer scene list for both films is in the private file `past_decision
 2. ⏭ Gemini reconciliation — **skipped** (19 Dec). Gemini only reviews drafts.
 3. ✅ Design registers (19 Dec).
 4. ✅ Story Design Document 1A/1B with a beat/drop map (19 Dec).
-5. ▶ **Screenplay:** Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. **A01–A13 are written** (19–21 Dec): 1A from 0:00 to 1:14. The Captain locked the register (see 3.7). Next: A14, A15… in film order.
+5. ▶ **Screenplay:** Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. **A01–A14 are written** (19–21 Dec): 1A from 0:00 to 1:16. The Captain locked the register (see 3.7). Next: A15, A16… in film order.
 6. Fact-check index, then the QR verification video.
 7. Trailer script v1, second by second.
 
@@ -228,14 +230,14 @@ The full trailer scene list for both films is in the private file `past_decision
 | Scene spines, 716 cards, every verse covered | `01_Research/04_Scene_Spine_P01-04/` + `check_coverage.py` | Done |
 | Design registers: characters and ages, props/chariots/banners, sets, creatures, reusable kits, generated reuse lists | `05_Design_Registers_P01-04/` + `tools/build_registers.py` | Done |
 | Story Design Document 1A/1B: sequences, beat/drop maps, characters, mirrors, series tables, CE knots, not-shown lists | `06_Story_Design_P01-04/` + `tools/check_story.py` | Done |
-| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **Started:** A01–A13 (0:00–1:14) |
+| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **Started:** A01–A14 (0:00–1:16) |
 
 ### 5. Next step: the screenplay
 
-The Story Design Documents are done, and the Captain confirmed the lengths and the long Nala and Rāma mirrors (19 Dec 2026). A04 was written first as the tone sample; then A01, A02, A03, A05, A06, A07, A08, A09, A10, A11, A12 and A13. 1A is written from 0:00 to 1:14.
+The Story Design Documents are done, and the Captain confirmed the lengths and the long Nala and Rāma mirrors (19 Dec 2026). A04 was written first as the tone sample; then A01, A02, A03, A05, A06, A07, A08, A09, A10, A11, A12, A13 and A14. 1A is written from 0:00 to 1:16.
 
 1. **The tone is locked** (3.7): register B, and the one Sanskrit line is the vow.
-2. **Write the rest of 1A in film order:** A14, A15… One file per sequence, in the same shape as A01–A13:
+2. **Write the rest of 1A in film order:** A15, A16… One file per sequence, in the same shape as A01–A14:
    - the screenplay;
    - a table showing where each verse of its range is used;
    - the fact-check index of its spoken lines;
@@ -378,7 +380,14 @@ done
    - **Trailer-locked rows.** The trailer pulls `P1C03S15-02`, `P1C03S15-06` and line L03 of P1C03S15. When a scene is rewritten, keep those row and line numbers, and keep the trailer line an excerpt of the new wording.
    - **A thought is voice-over.** "Yudhiṣṭhira came to believe…" (1.127.24) is not a speech: the narrator says it over his face.
    - **Trim, don't drop.** When a scene is over its time, shorten a speech with "…" or cut a verse in the film, and say in §8 that the OTT version keeps it whole.
-   - **For A14:** card AD-16-03 and `P1C04` S10 use `LOC_KAMPILYA`, but Drupada is taken at Ahicchatrā (1.128.4, 18); check, and fix the register. The CE gives the capture one line; the long battle set-piece (the Kauravas routed first, Bhīma and the elephants, Arjuna leaping onto Drupada's chariot) is App. 78, not CE.
+   - **For A14:** card AD-16-03 and `P1C04` S10 use `LOC_KAMPILYA`, but Drupada is taken at Ahicchatrā (1.128.4, 18); check, and fix the register. The CE gives the capture one line; the long battle set-piece (the Kauravas routed first, Bhīma and the elephants, Arjuna leaping onto Drupada's chariot) is App. 78, not CE. (Done in A14.)
+21. **More from A14 (21 Dec):**
+   - **Listen for a line coming back.** Droṇa's *sakhipūrvaṃ kim iṣyate* (1.128.7) is Drupada's own pāda (1.122.7, 9), and his "they say" (*kila*, 1.128.11) quotes 1.122.9. When the CE repeats words, the Hindi repeats them too, from the earlier file.
+   - **One location per production scene, even for a short beat.** When a sequence moves (training ground, battle, Kāmpilya), split the production scene and renumber the later ones; check first with `git grep` that nothing outside the chapter names those scene IDs (the trailer does not pull from `P1C04` after S09).
+   - **Extras have an age too.** `X_KAURAVA_BOYS` (10–13) went into every prompt of the youth scenes; a new `X_KAURAVA_YOUTHS` takes over after the montage of 1.123.7–8. Check an extra's DNA against the age of the scene, as for a look.
+   - **A set leaves `_NEW` when production uses it:** rename it in `build_registers.py`, in the earlier screenplay that named it, and in the Story Design, as `LOC_AHICCHATRA` (A11, A14).
+   - **A summary verse can move.** 1.128.18 ("won in battle by Pārtha") closes the adhyāya; the voice-over says it over the battle it sums up. Say so in section 2 of the file.
+   - **For A15:** `P1C04` S13 (was S11) puts Karṇa and Śakuni's schemes (1.129.1–3) in Dhṛtarāṣṭra's chamber; check the scene against 1.129–1.132 (Purocana's right hand is CE, 1.132.2).
 
 ### 9. Private files (not in this public repo)
 

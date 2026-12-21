@@ -68,7 +68,7 @@
 | Karṇa, young | `CH_KARNA`, NEW look `KRN_Y` (a youth at the school) [DESIGN: age]; the innate golden armour and the earrings (1.104.11); plain white lower garment as in KRN_B. Not yet in the Look Bible | Rādheya, the sūta's son (1.122.47) |
 | The Pāṇḍavas as boys (A12.1–A12.2) | YUD_A, BHM_A, ARJ_A, NAK_A, SAH_A | As at the end of A11 (1.122.45) |
 | The Pāṇḍavas as youths (from the A12.2 montage) | YUD_B, BHM_B, ARJ_B, NAK_B, SAH_B [DESIGN: time passes in the montage of 1.123.7–8] | "Accomplished in every skill" (1.123.45) |
-| Duryodhana and his brothers | DUR_A then DUR_B; `X_KAURAVA_BOYS` | 1.122.47; 1.123.40, 44, 56 |
+| Duryodhana and his brothers | DUR_A then DUR_B; `X_KAURAVA_BOYS`, then (after the montage of 1.123.7–8) `X_KAURAVA_YOUTHS` | 1.122.47; 1.123.40, 44, 56 |
 | The cook | `X_SERVANT` [DESIGN: his look] | *annasādhaka* (1.123.2) |
 | Ekalavya | `CH_EKALAVYA`, look EKL_A (changed 21 Dec) | Son of Hiraṇyadhanus, the Niṣāda king (1.123.10); dark, dirt-smeared, black deerskin (1.123.18); matted hair, bark rags (1.123.30) |
 | The man with the dog | `X_SERVANT` (register: `CH_DOG_OWNER`, NEW) | "A man, by chance… alone" (1.123.16) |
@@ -181,7 +181,7 @@ ACTION [BRIDGE]: बाँसुरी रुकती है।
 
 **⏱ 1:00 · HOOK · इंटेंसिटी 7**
 
-ACTION [CE 1.123.15–16]: वन में रथों की गड़गड़ाहट (`SFX_CHARIOT_ROLL`)। द्रोण की आज्ञा से कुरु और पांडव शिकार पर (ARJ_B, YUD_B, BHM_B, NAK_B, SAH_B, DUR_B, X_KAURAVA_BOYS)। पीछे, अकेला, एक सेवक (X_SERVANT), सामान और एक कुत्ता (CR_DOG_HUNT) लिए।
+ACTION [CE 1.123.15–16]: वन में रथों की गड़गड़ाहट (`SFX_CHARIOT_ROLL`)। द्रोण की आज्ञा से कुरु और पांडव शिकार पर (ARJ_B, YUD_B, BHM_B, NAK_B, SAH_B, DUR_B, X_KAURAVA_YOUTHS)। पीछे, अकेला, एक सेवक (X_SERVANT), सामान और एक कुत्ता (CR_DOG_HUNT) लिए।
 
 ACTION [CE 1.123.17–18]: कुत्ता भटककर झाड़ियों में। झुरमुट के पार: एकलव्य, साँवला, अंगों पर धूल-मिट्टी, काला मृगचर्म। कुत्ता रुककर भौंकता है।
 
@@ -259,7 +259,7 @@ VAIŚAṂPĀYANA (V.O.) [CE 1.123.40–41]:
 VAIŚAṂPĀYANA (V.O.) [CE 1.123.43]:
 "…सब राजकुमारों में, अकेला अर्जुन, अतिरथ बना।"
 
-ACTION [CE 1.123.44]: मैदान के किनारे, दुर्योधन और उसके भाई (X_KAURAVA_BOYS), भीम और अर्जुन को देखते हुए।
+ACTION [CE 1.123.44]: मैदान के किनारे, दुर्योधन और उसके भाई (X_KAURAVA_YOUTHS), भीम और अर्जुन को देखते हुए।
 
 VAIŚAṂPĀYANA (V.O.) [CE 1.123.44]:
 "दुरात्मा धृतराष्ट्र-पुत्र… सबसे बलवान भीमसेन को, और विद्या में पूरे धनंजय को… सह न सके।"
@@ -296,9 +296,9 @@ YUDHIṢṬHIRA (YUD_B) [CE 1.123.54]:
 DROṆA (DRO_C, अप्रसन्न) [CE 1.123.55]:
 "हट जाओ। यह लक्ष्य तुमसे नहीं बिंधेगा।"
 
-ACTION [CE 1.123.56–57]: एक-एक कर: दुर्योधन (DUR_B), भीम (BHM_B), दूसरे शिष्य (X_KAURAVA_BOYS), दूर देशों के राजकुमार (X_KING)। वही प्रश्न।
+ACTION [CE 1.123.56–57]: एक-एक कर: दुर्योधन (DUR_B), भीम (BHM_B), दूसरे शिष्य (X_KAURAVA_YOUTHS), दूर देशों के राजकुमार (X_KING)। वही प्रश्न।
 
-THE OTHERS (DUR_B, BHM_B, X_KAURAVA_BOYS, X_KING) [CE 1.123.57]:
+THE OTHERS (DUR_B, BHM_B, X_KAURAVA_YOUTHS, X_KING) [CE 1.123.57]:
 "सब देखते हैं।"
 
 ACTION [CE 1.123.57]: हर एक को झिड़की। एक-एक कर, सब हटते हुए।
@@ -350,7 +350,7 @@ DROṆA (DRO_C, जैसे जल्दी में) [CE 1.123.70]:
 
 ACTION [CE 1.123.70]: द्रोण का चेहरा: डर नहीं [DESIGN]। उनकी आँखें शिष्यों पर। (CE: वे स्वयं छूट सकते थे।)
 
-ACTION [CE 1.123.71]: उसी पल, अर्जुन (ARJ_B): पाँच बाण, एक के बाद एक, पानी के भीतर (`SFX_ARROW_VOLLEY`, 120 fps)। बाकी (YUD_B, BHM_B, DUR_B, X_KAURAVA_BOYS), घबराए, इधर-उधर।
+ACTION [CE 1.123.71]: उसी पल, अर्जुन (ARJ_B): पाँच बाण, एक के बाद एक, पानी के भीतर (`SFX_ARROW_VOLLEY`, 120 fps)। बाकी (YUD_B, BHM_B, DUR_B, X_KAURAVA_YOUTHS), घबराए, इधर-उधर।
 
 ACTION [CE 1.123.72–73]: बाणों से टुकड़े-टुकड़े, ग्राह पिंडली छोड़ देता है, और प्राण भी। द्रोण, अर्जुन को देखते हुए: प्रसन्न।
 

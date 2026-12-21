@@ -258,7 +258,7 @@ SETS = [
  ('LOC_SHATASHRINGA', 'Himālaya slopes and Śataśṛṅga (Pāṇḍu\'s forest years)', 'AD-13-07, AD-13-11, AD-13-12, AD-14-01, AD-14-02, AD-14-04..AD-14-12'),
  ('LOC_PRAMANAKOTI', 'Pramāṇakoṭi on the Gaṅgā (the poisoning)', 'AD-15-03, AD-15-04'),
  ('LOC_TAPOVANA', 'Forest hermitages (Bharadvāja; Rāma Jāmadagnya; Yāja\'s; Dhaumya\'s Utkocaka)', 'AD-15-07, AD-15-08, AD-17-02, AD-17-15'),
- ('LOC_AHICCHATRA_NEW', 'Drupada\'s hall as king of the northern Pañcālas (1.121.10; the insult). The CE does not name the city at 1.122; the city Arjuna wins, Ahicchatrā, goes to Droṇa (1.128.4, 17–18)', 'AD-15-09'),
+ ('LOC_AHICCHATRA', 'Ahicchatrā: Drupada\'s city and hall as king of the northern Pañcālas (1.121.10; the insult, 1.122, where the CE does not name the city); the city the pupils crush and Pārtha wins, given to Droṇa (1.128.4, 17–18)', 'AD-15-09, AD-16-03'),
  ('LOC_KAMPILYA', 'Kāmpilya: Drupada\'s court and palace', 'AD-16-03, AD-17-29..AD-17-33, AD-17-35, AD-17-36, AD-18-09, AD-18-10'),
  ('LOC_DRONA_ASHRAMA', 'Droṇa\'s school at Hāstinapura', 'AD-15-12, AD-15-13, AD-15-16, AD-15-17, AD-17-06'),
  ('LOC_SAL_FOREST', 'Forest by day (Ekalavya; Hiḍimbā\'s year with Bhīma)', 'AD-15-15, AD-16-19, AD-16-20'),

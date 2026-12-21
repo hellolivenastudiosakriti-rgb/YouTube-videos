@@ -81,7 +81,7 @@
 | The king's women and their maids | `X_MAID` | 1.124.14 |
 | Aśvatthāman | `CH_ASHVATTHAMA`, look ASW_A [DESIGN: a red upper cloth here, for the CE's "Sun with Mars"] | Enters with Droṇa (1.124.18); parts the maces (1.125.5); with Duryodhana (1.125.31) |
 | Yudhiṣṭhira, Bhīma, Arjuna, Nakula, Sahadeva | YUD_B (changed 21 Dec: bow, not spear), BHM_B, ARJ_B, NAK_B, SAH_B; all armoured, with quivers and bows (1.124.21) [DESIGN: their armour]; Arjuna's golden *kavaca* (1.125.9) | By age, Yudhiṣṭhira first (1.124.22) |
-| Duryodhana, Duḥśāsana and the brothers | DUR_B, DUH_B, `X_KAURAVA_BOYS` | The maces (1.124.30); the hundred brothers (1.125.31) |
+| Duryodhana, Duḥśāsana and the brothers | DUR_B, DUH_B, `X_KAURAVA_YOUTHS` | The maces (1.124.30); the hundred brothers (1.125.31) |
 | Karṇa | `CH_KARNA`, look KRN_B (changed 21 Dec): the innate armour and earrings (1.104.11; 1.126.2); tall, lion-built, a youth (1.126.5); the white lower garment all through the arena | 1.125.27–1.127.24 |
 | Adhiratha | `CH_ADHIRATHA`, look ADH_B | 1.127.1–4 |
 | Brāhmaṇas | `X_BRAHMIN` | The blessing (1.124.19); the consecration (1.126.36) |
@@ -151,7 +151,7 @@ NAME CARD: **अर्जुन · पार्थ** (ARJ_B)
 
 NAME CARD: **नकुल · सहदेव** (NAK_B, SAH_B)
 
-ACTION [CE 1.124.22]: उनके साथ दुर्योधन (DUR_B), दुःशासन (DUH_B) और भाई (X_KAURAVA_BOYS) [DESIGN: पंक्ति में उनकी जगह; CE केवल "आयु के क्रम से" कहता है]।
+ACTION [CE 1.124.22]: उनके साथ दुर्योधन (DUR_B), दुःशासन (DUH_B) और भाई (X_KAURAVA_YOUTHS) [DESIGN: पंक्ति में उनकी जगह; CE केवल "आयु के क्रम से" कहता है]।
 
 ACTION [CE 1.124.23–24]: तेज़ घोड़ों पर से, फुर्ती से छूटते बाण; हर बाण पर धनुर्धर का नाम [DESIGN: अक्षर]। भीड़ में कुछ लोग बाणों के डर से सिर झुकाते हैं; दूसरे, निडर, चकित, देखते रहते हैं।
 
@@ -255,7 +255,7 @@ VAIŚAṂPĀYANA (V.O.) [CE 1.125.28]:
 
 ACTION [CE 1.125.29]: हज़ारों सिर, एक साथ, द्वार की ओर मुड़ते हैं।
 
-ACTION [CE 1.125.30–32]: द्रोण, पाँचों पांडवों (YUD_B, BHM_B, ARJ_B, NAK_B, SAH_B) से घिरे [DESIGN: पाँच के बीच एक; CE की उपमा: "पाँच तारों वाले हस्त से जुड़ा चंद्रमा"]। दूसरी ओर दुर्योधन (DUR_B) उठ खड़ा होता है, गदा हाथ में; अश्वत्थामा (ASW_A) और सौ भाई (DUH_B, X_KAURAVA_BOYS) उसे घेर लेते हैं, शस्त्र उठाए।
+ACTION [CE 1.125.30–32]: द्रोण, पाँचों पांडवों (YUD_B, BHM_B, ARJ_B, NAK_B, SAH_B) से घिरे [DESIGN: पाँच के बीच एक; CE की उपमा: "पाँच तारों वाले हस्त से जुड़ा चंद्रमा"]। दूसरी ओर दुर्योधन (DUR_B) उठ खड़ा होता है, गदा हाथ में; अश्वत्थामा (ASW_A) और सौ भाई (DUH_B, X_KAURAVA_YOUTHS) उसे घेर लेते हैं, शस्त्र उठाए।
 
 **⏱ 1:08 · TURN · इंटेंसिटी 9**
 

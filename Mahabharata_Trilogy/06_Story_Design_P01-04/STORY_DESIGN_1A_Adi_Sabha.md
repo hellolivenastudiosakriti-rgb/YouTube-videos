@@ -339,7 +339,7 @@ This sequence is an intercut, in this order:
   - Kṛpa's birth is a 15-second inlay; Droṇa's birth and the Āgneya weapon are inlay too. The CE does not say who made Kṛpa the teacher (*1328 is star).
   - The voice from the sky names Aśvatthāman: his *sthāma* (strength) reached the quarters (1.121.14).
   - Bhīṣma's "the fitting guru" is a thought (1.122.22). Arjuna promises without words (1.122.43). The task in Droṇa's heart is not named until 1.128.2 (A14).
-  - Drupada's city is not named at 1.122; the caption says "उत्तर पांचाल" (1.121.10). 1.128.18 names the northern city Ahicchatrā: set `LOC_AHICCHATRA_NEW`. Kāmpilya is where Drupada lives after his defeat (1.128.15).
+  - Drupada's city is not named at 1.122; the caption says "उत्तर पांचाल" (1.121.10). 1.128.18 names the northern city Ahicchatrā: set `LOC_AHICCHATRA` (`_NEW` until A14). Kāmpilya is where Drupada lives after his defeat (1.128.15).
 - **Screenplay:** `../03_Screenplays/1A/A11_Drona.md` (v1, 21 Dec).
 
 **A12 · The school (0:58–1:04)**
@@ -384,10 +384,16 @@ This sequence is an intercut, in this order:
 - **Screenplay:** `../03_Screenplays/1A/A13_Rangabhumi.md` (v1, 21 Dec).
 
 **A14 · Drupada captured (1:14–1:16)**
-- **SET@75:** the fee: "Seize Drupada in battle and bring him" (1.128.1–2).
-- **Lines:** Droṇa: "Do you still want the old friendship?… You rule south of the Bhāgīrathī" (1.128.6–12).
+- **The fee:** "Seize Drupada at the head of the battle and bring him" (1.128.1–2); "So be it" (1.128.3).
+- **SET@75 · Droṇa's answer:** "Alive, in your enemy's power… the old friendship?" (1.128.7); "take half the kingdom" (1.128.10); "You are king south of the Bhāgīrathī, I north" (1.128.11–12). Drupada: "I want a lasting affection" (1.128.13).
 - **[BRIDGE]:** a short battle may be staged, with no named feats. The feats in App. 78 are not CE.
 - **Cut:** "Drupada never ceased to remember the enmity… he sought the birth of a son" (1.128.16–17). This plants A19.
+- **Notes from the screenplay (21 Dec):**
+  - Droṇa throws Drupada's own words back: *sakhipūrvaṃ kim iṣyate* (1.128.7) is Drupada's pāda at 1.122.7 and 9, and "a non-king cannot be a king's friend", "they say" (*kila*, 1.128.11), is his 1.122.9. The Hindi repeats A11.4's words.
+  - The half kingdom is given to Drupada as a boon (1.128.10, 14); "I keep half" was Ganguli's "I retain half thy kingdom". Drupada answers (1.128.13) and lives downcast at Kāmpilya (1.128.15); the old "his eyes don't smile" went.
+  - The son is only "wished for" here (1.128.17); "a son to kill Droṇa" waits for A19. The city Pārtha wins is Ahicchatrā (1.128.18), so the battle is at `LOC_AHICCHATRA` and the last shot at `LOC_KAMPILYA`. Who seizes Drupada, the CE does not say (*te*, 1.128.5): many hands.
+  - New extra `X_KAURAVA_YOUTHS` for Duryodhana's grown brothers (A12 after the montage, A13, A14).
+- **Screenplay:** `../03_Screenplays/1A/A14_Gurudakshina.md` (v1, 21 Dec).
 
 **A15 · The poison in the court (1:16–1:21)**
 - **QUIET@76:** the citizens want Yudhiṣṭhira (AD-16-04).

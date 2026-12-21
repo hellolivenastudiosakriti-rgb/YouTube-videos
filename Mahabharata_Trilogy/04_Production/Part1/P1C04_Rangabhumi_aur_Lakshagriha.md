@@ -6,7 +6,7 @@
 
 ## P1C04S01 · EXT. ARENA — THE CHALLENGE · ⏱ 2:00
 - **LOC:** LOC_RANGABHUMI (afternoon)
-- **CAST:** KRN_B, ARJ_B, DUR_B, DUH_B, DRO_C, YUD_B, BHM_B, NAK_B, SAH_B, X_CITIZEN, X_KAURAVA_BOYS
+- **CAST:** KRN_B, ARJ_B, DUR_B, DUH_B, DRO_C, YUD_B, BHM_B, NAK_B, SAH_B, X_CITIZEN, X_KAURAVA_YOUTHS
 - **CE:** 1.126.10–22
 - **HOOK:** Bheed jaise kisi yantra se uchhal padti hai. Ek ka chehra khushi se, doosre ka lajja aur krodh se bhar jaata hai.
 - **MUSIC:** MUS_P1C04_A
@@ -19,12 +19,12 @@
 | 02 | 6 | F2V | DUR_B | CU | joy touches Duryodhana's face | — | — |
 | 03 | 6 | F2V | ARJ_B | CU | shame and anger enter Arjuna's | — | — |
 | 04 | 8×2 | ING | KRN_B, DRO_C | 120 fps, golden dust | with Droṇa's leave Karṇa does everything Arjuna did — shot for shot | — | SFX_ARROW_VOLLEY |
-| 05 | 8 | ING | DUR_B, DUH_B, KRN_B, X_KAURAVA_BOYS | MS | Duryodhana and his brothers embrace him | L01 | — |
+| 05 | 8 | ING | DUR_B, DUH_B, KRN_B, X_KAURAVA_YOUTHS | MS | Duryodhana and his brothers embrace him | L01 | — |
 | 06 | 8 | F2V | KRN_B | MCU | what he wants | L02 | — |
 | 07 | 6 | F2V | DUR_B | MCU | Duryodhana's answer | L03 | — |
 | 08 | 8 | F2V | ARJ_B | MCU; Karṇa unmoving like a mountain among the brothers behind | Arjuna, thinking himself insulted | L04 | — |
 | 09 | 8×2 | F2V | KRN_B | MCU, still | the answer | L05–L06 | — |
-| 10 | 6 | ING | KRN_B, ARJ_B, YUD_B, BHM_B, NAK_B, SAH_B, DUR_B, X_KAURAVA_BOYS | wide | with Droṇa's leave Arjuna, hastily embraced by his brothers, steps forward; Karṇa, embraced by Duryodhana and his brothers, stands with bow and arrow | — | SFX_BOW_DRAW |
+| 10 | 6 | ING | KRN_B, ARJ_B, YUD_B, BHM_B, NAK_B, SAH_B, DUR_B, X_KAURAVA_YOUTHS | wide | with Droṇa's leave Arjuna, hastily embraced by his brothers, steps forward; Karṇa, embraced by Duryodhana and his brothers, stands with bow and arrow | — | SFX_BOW_DRAW |
 
 **DIALOGUE**
 - L01 · DUR_B · VOX_10 · [delighted] स्वागत है, महाबाहु… मैं और कुरुओं का राज्य… जैसे चाहो, भोगो। {CE 1.126.14}
@@ -38,7 +38,7 @@
 
 ## P1C04S02 · EXT. ARENA — THE SKY CHOOSES SIDES · ⏱ 1:00
 - **LOC:** LOC_RANGABHUMI (storm-light vs sun-shaft)
-- **CAST:** KRN_B, ARJ_B, DRO_C, KRP_A, BHS_C, DUR_B, X_KAURAVA_BOYS
+- **CAST:** KRN_B, ARJ_B, DRO_C, KRP_A, BHS_C, DUR_B, X_KAURAVA_YOUTHS
 - **CE:** 1.126.23–26
 - **MUSIC:** MUS_P1C04_A (storm drums vs radiant brass)
 - **SFX:** SFX_THUNDER_CLEAR
@@ -47,7 +47,7 @@
 |---|---|---|---|---|---|---|---|
 | 01 | 8 | T2V | — | sky, time-compressed | clouds with lightning and thunder, a rainbow before them and rows of cranes cover the sky over the arena; then the Sun breaks the clouds that come near | — | SFX_THUNDER_CLEAR |
 | 02 | 8 | ING | ARJ_B, KRN_B | wide, split light, STY_DIVINE | one archer seen hidden in cloud-shadow, the other ringed by the Sun's heat | L01 | — |
-| 03 | 8 | ING | DRO_C, KRP_A, BHS_C, DUR_B, X_KAURAVA_BOYS | wide | Droṇa, Kṛpa and Bhīṣma stand where Arjuna is; the Dhārtarāṣṭras where Karṇa is; the arena splits in two | — | — |
+| 03 | 8 | ING | DRO_C, KRP_A, BHS_C, DUR_B, X_KAURAVA_YOUTHS | wide | Droṇa, Kṛpa and Bhīṣma stand where Arjuna is; the Dhārtarāṣṭras where Karṇa is; the arena splits in two | — | — |
 
 **DIALOGUE**
 - L01 · VAI_A (V.O.) · VOX_00 · तब, प्रेम से… हरिहय (इन्द्र) को रंगभूमि देखते देखकर… सूर्य ने भी पास आए बादलों को नष्ट कर दिया। पांडव बादलों की छाया में छिपा दिखा… और कर्ण, सूर्य की धूप से घिरा। {CE 1.126.24–25}
@@ -192,32 +192,73 @@
 
 ---
 
-## P1C04S10 · EXT./INT. KĀMPILYA — GURUDAKṢIṆĀ · ⏱ 2:00
-- **LOC:** LOC_KAMPILYA (day)
-- **CAST:** DRO_C, DRU_B, ARJ_B, BHM_B, DUR_B, X_KAURAVA_BOYS, X_SOLDIER_KURU
-- **CE:** 1.128.1–18 (all pupils storm the city 1.128.3–5; won in war by Pārtha 1.128.18; half kingdom 1.128.12–14)
-- **HOOK:** Guru ka badla poora hota hai — aur ek naye badle ka beej padta hai.
+## P1C04S10 · EXT. DROṆA'S TRAINING GROUND — THE FEE · ⏱ 0:15
+- **LOC:** LOC_DRONA_ASHRAMA (morning)
+- **CAST:** DRO_C, YUD_B, BHM_B, ARJ_B, NAK_B, SAH_B, DUR_B, DUH_B, X_KAURAVA_YOUTHS
+- **CE:** 1.128.1–3
+- **HOOK:** Guru ki dakshina: ek raja, rann mein pakda hua.
 - **MUSIC:** MUS_P1C04_G
-- **SFX:** SFX_CHARIOT_ROLL, SFX_ARROW_VOLLEY, SFX_SWORD_CLASH
+- **SFX:** SFX_CHARIOT_ROLL
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | F2V | DRO_C | MCU | the demand | L01 | — |
-| 02 | 8×2 | ING | ARJ_B, BHM_B, DUR_B, X_KAURAVA_BOYS | STY_ACTION — the pupils' chariots storm the Pāñcāla city; Arjuna and Bhīma at the front | — | — | SFX_CHARIOT_ROLL, SFX_ARROW_VOLLEY |
-| 03 | 8 | ING | DRU_B, ARJ_B | MS | Drupada dragged from his chariot, his ministers with him | — | SFX_SWORD_CLASH |
-| 04 | 8×3 | F2V | DRO_C, DRU_B | alternating MCUs, Droṇa laughing | the return of the insult | L02–L04 | — |
-| 05 | 8 | F2V | DRU_B | ECU | Drupada smiles back — his eyes do not | L05 | — |
+| 01 | 8 | F2V | DRO_C | MCU, all the pupils before him | Droṇa gathers every pupil, none left out, and names his fee | L01 | — |
+| 02 | 4 | ING | YUD_B, BHM_B, ARJ_B, NAK_B, SAH_B, DUR_B, DUH_B, X_KAURAVA_YOUTHS | wide | all of them, as one | L02 | — |
+| 03 | 6 | ING | DRO_C, ARJ_B, DUR_B, X_KAURAVA_YOUTHS | wide, low — the chariots wheel out, Droṇa with them | swiftly, on their chariots | — | SFX_CHARIOT_ROLL |
 
 **DIALOGUE**
-- L01 · DRO_C · VOX_14 · [quiet] पांचालराज द्रुपद को रण में पकड़कर मेरे पास लाओ। यही मेरी परम दक्षिणा होगी। {CE 1.128.2}
-- L02 · DRO_C · VOX_14 · [laughing] तुम्हारा राज्य रौंद दिया, नगर कुचल दिया… अब भी मित्रता चाहिए? {CE 1.128.7–8}
-- L03 · DRO_C · VOX_14 · डरो मत — हम ब्राह्मण क्षमाशील हैं। तुमने कहा था, अराजा राजा का मित्र नहीं होता — इसलिए आधा राज्य मैं रखता हूँ। {CE 1.128.10–12}
-- L04 · DRO_C · VOX_14 · गंगा के दक्षिण तुम राजा, उत्तर मैं। अब — मित्र? {CE 1.128.12–13}
-- L05 · VAI_A (V.O.) · VOX_00 · द्रुपद ने आधा राज्य स्वीकार किया… पर उस दिन से वह एक ही बात सोचता रहा — ऐसा पुत्र, जो द्रोण को मार सके। {CE 1.128.16–17}
+- L01 · DRO_C · VOX_14 · [quiet] पांचालराज द्रुपद को रण के अग्रभाग में पकड़कर मेरे पास ले आओ। तुम्हारा कल्याण हो… यही मेरी परम दक्षिणा होगी। {CE 1.128.2}
+- L02 · X_KAURAVA_YOUTHS · VOX_CROWD · [all together] ऐसा ही हो! {CE 1.128.3}
 
 ---
 
-## P1C04S11 · INT. DHṚTARĀṢṬRA'S CHAMBER / A DARK ROOM — THE PLOT · ⏱ 2:00
+## P1C04S11 · EXT. AHICCHATRĀ — THE CAPTURE AND THE HALF · ⏱ 1:20
+- **LOC:** LOC_AHICCHATRA (day; dust)
+- **CAST:** DRO_C, DRU_B, ARJ_B, YUD_B, BHM_B, NAK_B, SAH_B, DUR_B, DUH_B, X_KAURAVA_YOUTHS, X_COURTIER
+- **CE:** 1.128.4–14, 17–18 (the city crushed 1.128.4; Drupada seized with his ministers 1.128.5; won in battle by Pārtha 1.128.18; half the kingdom given 1.128.10, 14)
+- **HOOK:** Guru ka badla — Drupada ke apne hi shabdon mein.
+- **MUSIC:** MUS_P1C04_G
+- **SFX:** SFX_CHARIOT_ROLL, SFX_ARROW_VOLLEY
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 8 | ING | YUD_B, BHM_B, ARJ_B, NAK_B, SAH_B, DUR_B, DUH_B, X_KAURAVA_YOUTHS | wide, STY_ACTION — the pupils' chariots come on the Pañcālas before the walls; dust | striking as they go; the city crushed | — | SFX_CHARIOT_ROLL, SFX_ARROW_VOLLEY |
+| 02 | 8 | ING | ARJ_B | MCU through the dust, 120 fps | Pārtha's bow, again and again | L01 | SFX_ARROW_VOLLEY |
+| 03 | 8 | ING | DRU_B, X_COURTIER, BHM_B, DUR_B, X_KAURAVA_YOUTHS | MS | Drupada, seized at the head of the battle, is brought with his ministers before Droṇa; many hands, no one hand | — | — |
+| 04 | 8 | F2V | DRO_C | MCU | Drupada's pride broken, his wealth taken; Droṇa remembers | L02 | — |
+| 05 | 4 | F2V | DRU_B | CU | his own words come back to him — a face only | — | silence |
+| 06 | 8×2 | F2V | DRO_C | MCU, laughing, then decided | the boon | L03 | — |
+| 07 | 8×2 | F2V | DRO_C, DRU_B | two-shot | the Bhāgīrathī | L04 | — |
+| 08 | 8 | F2V | DRU_B | MCU | the answer | L05 | — |
+| 09 | 6 | ING | DRO_C, DRU_B | MS | Droṇa frees him and, glad at heart, honours him; Drupada goes, eyes down | — | — |
+
+**DIALOGUE**
+- L01 · VAI_A (V.O.) · VOX_00 · जनपदों से भरी अहिच्छत्रा नगरी… युद्ध में पार्थ ने जीती। {CE 1.128.18}
+- L02 · DRO_C · VOX_14 · तुम्हारा राष्ट्र रौंदकर… मैंने तुम्हारा नगर कुचल दिया। जीते-जी शत्रु के वश में हो… अब पुरानी मित्रता चाहते हो? {CE 1.128.7}
+- L03 · DRO_C · VOX_14 · [laughing] प्राणों के भय से मत डरो, राजन्। हम ब्राह्मण क्षमाशील हैं। …बचपन में, आश्रम में, तुम मेरे साथ खेले थे — उसी से मेरा स्नेह बढ़ा। मैं फिर से तुम्हारी मित्रता माँगता हूँ… वर देता हूँ: आधा राज्य तुम पाओ। {CE 1.128.8–10}
+- L04 · DRO_C · VOX_14 · 'जो राजा नहीं, वह राजा का सखा नहीं हो सकता' — ऐसा ही कहते हैं न? इसीलिए, यज्ञसेन, मैंने तुम्हारे राज्य के लिए यत्न किया। भागीरथी के दक्षिण तट पर तुम राजा, उत्तर पर मैं। …यदि ठीक समझो, पांचाल, तो मुझे सखा जानो। {CE 1.128.11–12}
+- L05 · DRU_B · VOX_32 · पराक्रमी महात्माओं में यह आश्चर्य नहीं, ब्रह्मन्। मैं तुमसे प्रसन्न हूँ… और सदा की प्रीति चाहता हूँ। {CE 1.128.13}
+
+---
+
+## P1C04S12 · INT. KĀMPILYA — DRUPADA ALONE · ⏱ 0:25
+- **LOC:** LOC_KAMPILYA (dusk)
+- **CAST:** DRU_B
+- **CE:** 1.128.15–17
+- **HOOK:** Ek raja jo vair nahi bhoolta — aur ek putra ki kaamna.
+- **MUSIC:** MUS_P1C04_G (the bitter quiet)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 8 | F2V | DRU_B | wide, then a slow push-in: a hall in Kāmpilya, best of cities; he sits alone, facing north | downcast | — | — |
+| 02 | 8×2 | F2V | DRU_B | CU, the last light | no peace; wishing for a son, he holds to it | L01 | — |
+
+**DIALOGUE**
+- L01 · VAI_A (V.O.) · VOX_00 · द्रोण से वैर को याद करता द्रुपद शांत न हुआ… क्षत्रिय बल से उसे द्रोण की हार न दिखी। ब्राह्मण के बल के आगे स्वयं को हीन जानकर… पुत्र के जन्म की कामना से, उसने वही मन में धारा। {CE 1.128.16–17}
+
+---
+
+## P1C04S13 · INT. DHṚTARĀṢṬRA'S CHAMBER / A DARK ROOM — THE PLOT · ⏱ 2:00
 - **LOC:** LOC_HASTINAPURA_CHAMBERS (one lamp)
 - **CAST:** DUR_C, DHR_B, PUR_A, KRN_B, SHK_B
 - **CE:** 1.129.1–5; 1.130.1–4; 1.131; 1.132.2–10
@@ -242,7 +283,7 @@
 
 ---
 
-## P1C04S12 · EXT. CITY BOUNDARY — MORNING — VIDURA'S RIDDLE · ⏱ 1:45
+## P1C04S14 · EXT. CITY BOUNDARY — MORNING — VIDURA'S RIDDLE · ⏱ 1:45
 - **LOC:** LOC_HASTINAPURA_CITY (morning)
 - **CAST:** VID_B, YUD_B, KUN_C, BHM_B, ARJ_B, NAK_B, SAH_B, X_CITIZEN
 - **CE:** 1.133.18–30
@@ -267,7 +308,7 @@
 
 ---
 
-## P1C04S13 · INT. "ŚIVA'S HOUSE", VĀRAṆĀVATA — THE SMELL · ⏱ 2:00
+## P1C04S15 · INT. "ŚIVA'S HOUSE", VĀRAṆĀVATA — THE SMELL · ⏱ 2:00
 - **LOC:** LOC_VARANAVATA (day)
 - **CAST:** YUD_B, BHM_B, PUR_A, MIN2_A, ARJ_B, NAK_B, SAH_B, KUN_C
 - **CE:** 1.134.12–30; 1.135.1–17 (miner's password 1.135.6; trapdoor 1.135.16–17)
@@ -293,7 +334,7 @@
 
 ---
 
-## P1C04S14 · INT. MANSION — STORM NIGHT — SIX SLEEPERS · ⏱ 2:15
+## P1C04S16 · INT. MANSION — STORM NIGHT — SIX SLEEPERS · ⏱ 2:15
 - **LOC:** LOC_VARANAVATA (storm night → inferno)
 - **CAST:** YUD_B, BHM_B, ARJ_B, NAK_B, SAH_B, KUN_C, NSD_A, PUR_A, X_NISHADA, X_BRAHMIN
 - **CE:** 1.136.1–14
@@ -321,7 +362,7 @@
 
 ---
 
-## P1C04S15 · EXT. FOREST BEYOND THE MOAT — NIGHT — ELEVATION #4 "THE RUN" · ⏱ 1:15
+## P1C04S17 · EXT. FOREST BEYOND THE MOAT — NIGHT — ELEVATION #4 "THE RUN" · ⏱ 1:15
 - **LOC:** LOC_FOREST_NIGHT (fire glow)
 - **CAST:** BHM_B, KUN_C, YUD_B, ARJ_B, NAK_B, SAH_B
 - **CE:** 1.136.15–19
@@ -338,7 +379,7 @@
 
 ---
 
-## P1C04S16 · EXT. FOREST CLEARING / INT. HASTINAPURA — DAWN · ⏱ 1:30
+## P1C04S18 · EXT. FOREST CLEARING / INT. HASTINAPURA — DAWN · ⏱ 1:30
 - **LOC:** LOC_FOREST_NIGHT (moonlit clearing), LOC_HASTINAPURA_COURT (dawn mourning)
 - **CAST:** YUD_B, BHM_B, KUN_C, DHR_B, VID_B, DUR_C, X_COURTIER
 - **CE:** 1.137.1–2, 15–18

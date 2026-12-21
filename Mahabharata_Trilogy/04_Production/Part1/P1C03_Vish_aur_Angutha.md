@@ -237,7 +237,7 @@
 
 ## P1C03S12 · EXT. TRAINING GROUND — DAWN — THE BIRD · ⏱ 2:15
 - **LOC:** LOC_DRONA_ASHRAMA (dawn; the tall tree)
-- **CAST:** DRO_C, YUD_B, DUR_B, BHM_B, ARJ_B, X_CRAFTSMAN, X_KAURAVA_BOYS
+- **CAST:** DRO_C, YUD_B, DUR_B, BHM_B, ARJ_B, X_CRAFTSMAN, X_KAURAVA_YOUTHS
 - **CE:** 1.123.46–67
 - **HOOK:** "Tumhe kya dikhta hai?" — sabko sab kuchh. Ek ko sirf sir.
 - **MUSIC:** MUS_P1C03_H (THM_ARJUNA first statement, narrowing focus)
@@ -248,7 +248,7 @@
 | 01 | 8 | ING | X_CRAFTSMAN | low angle up the tall tree | before dawn, unknown to the princes, a craftsman sets an artificial bhāsa (a bird of prey) in the crown (1.123.46) | — | — |
 | 02 | 8 | F2V | DRO_C | MCU | the instruction | L01 | — |
 | 03 | 8×2 | F2V | YUD_B | MS, bow drawn | — | L02–L03 | SFX_BOW_DRAW |
-| 04 | 8 | ING | DUR_B, BHM_B, X_KAURAVA_BOYS | quick montage of others failing the same question | — | L04 | — |
+| 04 | 8 | ING | DUR_B, BHM_B, X_KAURAVA_YOUTHS | quick montage of others failing the same question | — | L04 | — |
 | 05 | 8 | F2V | ARJ_B | MCU, bow drawn into a full circle | Arjuna | — | SFX_BOW_DRAW |
 | 06 | 8×4 | F2V | DRO_C, ARJ_B | alternating CUs, the frame narrowing (vignette tightening) | the questions and answers; Droṇa's hair stands on end with joy (1.123.65) | L05–L09 | — |
 | 07 | 6 | T2V | — | 120 fps | THWACK — a razor-arrow; the wooden head drops into the dust | — | SFX_ARROW_RAZOR |
@@ -269,7 +269,7 @@
 
 ## P1C03S13 · EXT. GAṄGĀ SHALLOWS — THE CROCODILE · ⏱ 1:00
 - **LOC:** LOC_GANGA_SHALLOWS (day)
-- **CAST:** DRO_C, ARJ_B, X_KAURAVA_BOYS, CR_CROCODILE
+- **CAST:** DRO_C, ARJ_B, X_KAURAVA_YOUTHS, CR_CROCODILE
 - **CE:** 1.123.68–78
 - **MUSIC:** MUS_P1C03_I
 - **SFX:** SFX_CROCODILE, SFX_ARROW_VOLLEY
