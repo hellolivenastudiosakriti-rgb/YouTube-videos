@@ -256,8 +256,8 @@
 | VID_A | CH_VIDURA | Yuvā | 22–30 | P1 | full | P1C02 | plain white cotton, short beard, a minister's simple shawl |
 | VID_B | CH_VIDURA | Kṣattā (minister) | 45–76 | P1,P2 | full | P1C02–P1C04, P1C06–P1C07, P2C01, P2C07 | greying beard, plain white cotton, brown shawl |
 | VID_C | CH_VIDURA | Mahātmā (forest) | ~95 | P3 | full | P3C10 | skeleton-thin, matted white hair, a pebble in his mouth, smeared with forest dust, leaning on a tree; CE says digvāsā (naked, 15.33.17) — shown with a strip of bark cloth and framed with restraint |
-| DRO_A | CH_DRONA | Young (flashback) | ~18 | P1 | single | P1C03 | thin dark young brahmin, āśrama cotton |
-| DRO_B | CH_DRONA | Poor brahmin | ~50 | P1 | full | P1C03 | gaunt, dark, threadbare white cloth, sacred thread, a bundle of reeds |
+| DRO_A | CH_DRONA | Young (flashback) | 14–18 | P1 | single | P1C03 | dark young brahmacārin with matted hair (*jaṭila*, 1.122.25), āśrama cotton, sacred thread [changed 21 Dec: CE words; the age is DESIGN] |
+| DRO_B | CH_DRONA | Poor brahmin | ~50 | P1 | full | P1C03 | dark, poor (*dhanacyuta*, 1.122.3), threadbare white cloth, sacred thread [changed 21 Dec to CE words] |
 | DRO_C | CH_DRONA | Ācārya | 54–72 | P1,P2 | full | P1C03–P1C04, P1C07, P2C07 | grey hair, dark skin, white cotton, sacred thread, bow, deerskin over the shoulder |
 | DRO_D | CH_DRONA | War (85) | 84–85 | P2,P3 | full | P2C06, P2C08, P3C01, P3C03–P3C05, P3C10 | grey-white hair down to the ears, dark skin, armour over white cotton; banner of a golden altar with a black deerskin; red horses |
 | VYA_A | CH_VYASA | Niyoga | ~30 | P1 | full | P1C02 | matted tawny hair piled high, rough tawny beard, bark-cloth lower garment, dark skin (kṛṣṇa, 1.99.14; 1.100.5) |
@@ -309,7 +309,7 @@
 | ASW_B | CH_ASHVATTHAMA | War | ~48 | P2,P3 | full | P2C06, P2C08, P3C04–P3C08 | bronze armour, the jewel on the forehead catching light, lion's-tail banner |
 | ASW_C | CH_ASHVATTHAMA | Gaṅgā bank (the curse) | ~48 | P3 | full | P3C08 | no armour: body smeared with ghee, a rough garment of kuśa grass, hair grey with dust (10.13.14); the jewel still in his forehead until he gives it up — then a raw open mark where it sat (visual inference; CE says only that he gave it, 10.16.19) |
 | EKL_A | CH_EKALAVYA | — | ~18 | P1 | full | P1C03 | black deerskin, mud-smeared limbs, matted hair, forest-wood bow |
-| DRU_A | CH_DRUPADA | Young (flashback) | ~18 | P1 | single | P1C03 | āśrama white cotton |
+| DRU_A | CH_DRUPADA | Young (flashback) | 14–18 | P1 | single | P1C03 | a prince studying in an āśrama (1.121.9; 1.122.26): āśrama white cotton |
 | DRU_B | CH_DRUPADA | Rājā | ~55 | P1 | full | P1C03–P1C05 | gold diadem, red-gold silk |
 | DRU_C | CH_DRUPADA | Vṛddha (war) | ~85 | P2,P3 | full | P2C07–P2C08, P3C02, P3C04–P3C05 | white beard, armour |
 | DHD_A | CH_DHRISHTADYUMNA | Agnija | ~20 | P1 | full | P1C05 | armour and bow as he steps from the fire, ash on the skin |

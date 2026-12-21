@@ -47,7 +47,9 @@
 
 16. **A10 likha gaya (21 Dec):** Pramāṇakoṭi (`03_Screenplays/1A/A10_Pramanakoti.md`). Pāṇḍu ka śrāddha aur Satyavatī, Ambikā, Kausalyā ka van-gaman (1.119.1–12), Bhīma ki bachpan ki zabardasti (1.119.13–23), Duryodhana ka mann aur Pramāṇakoṭi (1.119.24–35), saanp, saarathi aur kālakūṭa (1.119.36–41), aur Duryodhana–Karṇa–Śakuni, Vidura ki salaah (1.119.42–43). Ab 1A 0:00 se 0:53 tak likhi hai. CE ke hisaab se: Nāgaloka nahi (App. 72–73), daawat mein vish nahi (App. 71), sharab nahi (*madavimohita*, mada kis cheez ka, CE nahi batata), Duryodhana akela baandhta hai, nadi Gaṅgā hai (1.55.10), saanp kaale hain (1.55.12). Yuyutsu aur Vidura ke purane draft ke shabd CE mein nahi the; film mein unke shabd nahi. Look Bible: naya `AMK_B` (Ambikā, Rājamātā), `X_CHARIOTEER` ab P1 mein bhi, `CR_COBRA` CE ke shabdon se. Location Bible: `LOC_PRAMANAKOTI` (Gaṅgā, *sthala*, mandap; paani ke andar sirf bandhan kaatna).
 
-**Agla kadam:** A11 (Kṛpa aur Kṛpī, Droṇa aur Drupada, Rāma Jāmadagnya ke astra, Drupada ka apmaan, kuen mein gend; 1.120–1.122), phir A12… film ke order mein.
+17. **A11 likha gaya (21 Dec):** Droṇa (`03_Screenplays/1A/A11_Drona.md`). Kṛpa aur Kṛpī ka janm, inlay mein (1.120.2–19), Kṛpa ki paathshaala (1.120.21), Bhīṣma ki khoj (1.121.1–2), Droṇa ka janm aur Āgneya astra (1.121.3–7), Drupada ke saath bachpan, Kṛpī, Aśvatthāman ki hinhinaahat aur aakaashvaani (1.121.8–15), Rāma Jāmadagnya ke astra (1.121.16–23), Drupada ka apmaan (1.122.1–11), kuen mein vīṭā (1.122.12–22), Bhīṣma ko shapath ki kahani, aur "hṛday ka kaarya" (1.122.23–45). Ab 1A 0:00 se 0:58 tak likhi hai. CE ke hisaab se: doodh ki kahani nahi (App. 75), angoothi, bhojan ka sauda aur sookha kuaan nahi (*1365, *1368), "dubla, safed baal" nahi (*1362), Arjuna ke shabd nahi (1.122.43), Drupada ki shapath ab CE ke shabdon mein ("राज्य तुम्हारे भोग के लिए", 1.122.30; "aadha rajya" nahi). Look Bible: `DRO_A` (jaṭā, umr 14–18), `DRO_B` ("gaunt" hataya), `DRU_A` (umr 14–18). Location Bible: naya `LOC_HASTINAPURA_OUTSKIRTS` (kuaan shehar ke bahar, 1.122.12); `LOC_PALACE_GROUNDS` se kuaan hataya. Register mein naya set `LOC_AHICCHATRA_NEW` (uttar Pāñcāla, 1.121.10; 1.128.18). Production `P1C03` S06–S07 ke CE sudhaar.
+
+**Agla kadam:** A12 (Droṇa ki paathshaala: Karṇa shishyon mein, andhere mein bhojan, Ekalavya, pakshi ka sir, magarmachh; 1.122.46–1.123), phir A13… film ke order mein.
 
 **आपकी तरफ़ से अभी बाकी:**
 - CE की उलझनें (दोनों Story Design फ़ाइलों का सेक्शन 7)।
@@ -176,7 +178,7 @@ The full trailer scene list for both films is in the private file `past_decision
 2. ⏭ Gemini reconciliation — **skipped** (19 Dec). Gemini only reviews drafts.
 3. ✅ Design registers (19 Dec).
 4. ✅ Story Design Document 1A/1B with a beat/drop map (19 Dec).
-5. ▶ **Screenplay:** Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. **A01–A10 are written** (19–21 Dec): 1A from 0:00 to 0:53. The Captain locked the register (see 3.7). Next: A11, A12… in film order.
+5. ▶ **Screenplay:** Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. **A01–A11 are written** (19–21 Dec): 1A from 0:00 to 0:58. The Captain locked the register (see 3.7). Next: A12, A13… in film order.
 6. Fact-check index, then the QR verification video.
 7. Trailer script v1, second by second.
 
@@ -222,14 +224,14 @@ The full trailer scene list for both films is in the private file `past_decision
 | Scene spines, 716 cards, every verse covered | `01_Research/04_Scene_Spine_P01-04/` + `check_coverage.py` | Done |
 | Design registers: characters and ages, props/chariots/banners, sets, creatures, reusable kits, generated reuse lists | `05_Design_Registers_P01-04/` + `tools/build_registers.py` | Done |
 | Story Design Document 1A/1B: sequences, beat/drop maps, characters, mirrors, series tables, CE knots, not-shown lists | `06_Story_Design_P01-04/` + `tools/check_story.py` | Done |
-| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **Started:** A01–A10 (0:00–0:53) |
+| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **Started:** A01–A11 (0:00–0:58) |
 
 ### 5. Next step: the screenplay
 
-The Story Design Documents are done, and the Captain confirmed the lengths and the long Nala and Rāma mirrors (19 Dec 2026). A04 was written first as the tone sample; then A01, A02, A03, A05, A06, A07, A08, A09 and A10. 1A is written from 0:00 to 0:53.
+The Story Design Documents are done, and the Captain confirmed the lengths and the long Nala and Rāma mirrors (19 Dec 2026). A04 was written first as the tone sample; then A01, A02, A03, A05, A06, A07, A08, A09, A10 and A11. 1A is written from 0:00 to 0:58.
 
 1. **The tone is locked** (3.7): register B, and the one Sanskrit line is the vow.
-2. **Write the rest of 1A in film order:** A11, A12… One file per sequence, in the same shape as A01–A10:
+2. **Write the rest of 1A in film order:** A12, A13… One file per sequence, in the same shape as A01–A11:
    - the screenplay;
    - a table showing where each verse of its range is used;
    - the fact-check index of its spoken lines;
@@ -351,6 +353,13 @@ done
    - **The registers' word lists include "game" and "die" (PR_DICE).** "Do tapas and die" had put AD-15-01 in the dice list. Use "play" and "leave their bodies" outside ⚠ lines.
    - **Extras' descriptions go into every prompt that uses them.** Keep scene notes out of a shared row such as X_CHARIOTEER, or P3's prompts change too.
    - **`mbx.py all` does not run the usage audit.** Run `python3 tools/mbx.py audit` too. On 21 Dec it showed two older drifts, not from A10: `LOC_ASHVAMEDHA` is in the Location Bible for P1 (1.106.5, A07) but no P1 production scene uses it, and the cue `MUS_P1C02_L` (A05) is not placed in a production scene.
+18. **More from A11 (21 Dec):**
+   - **The CE can keep a fact for a later telling.** Drupada's oath (1.122.28–30) is told only by Droṇa to Bhīṣma, after the insult; 1.121.9 says only that they played and studied together. Keep that order: the oath lands as a reveal.
+   - **Check in the verse where a scene happens.** The princes "came out of Gajasāhvaya" (1.122.12), so the well is outside the city; the bible's "dry well" on the palace grounds was star *1365. Drupada's capital is not named at 1.122; 1.128.18 names the northern city Ahicchatrā, and Kāmpilya is where he lives after his defeat (1.128.15). **For A14:** the capture (AD-16-03) happens at Ahicchatrā (1.128.4, 18), but the register and `P1C04` still put it at `LOC_KAMPILYA`.
+   - **Take the tone from the verse.** Droṇa speaks to the boys "smiling gently, with courtesy" (*prahasya mandaṃ paiśalyāt*, 1.122.14); the production line had "[dry contempt]".
+   - **A speaker string can count a second character.** In the registers, "Lines (CE): Droṇa to Bhīṣma: "…"" counts Bhīṣma as speaking too. Write "Lines (CE): Droṇa: "…"" and put the listener in the sentence before. The speaker part may be at most 45 characters, with no parenthesis before the colon.
+   - **Every location in a production scene's LOC line goes into every shot's prompt,** and so does every bracketed note in a look or location row. Keep a memory inside its scene's one location and describe the place in CAMERA; never write a banned word in a note, even as "X is star". Add a set to the Location Bible only when a production scene uses it, or the audit shows a PARTS drift; until then keep it `_NEW` in the register (as `LOC_AHICCHATRA_NEW`).
+   - **The same boys, the same looks.** The princes at the well and at Droṇa's acceptance are the boys of A10 (1.122.12, 41); the production scene had their youth looks.
 
 ### 9. Private files (not in this public repo)
 

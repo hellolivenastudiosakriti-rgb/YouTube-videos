@@ -967,43 +967,76 @@ Karṇa's birth and his gift of the armour are told twice in the CE. The Ādi gi
 - Film (A10): A10.4. Yuyutsu's first act of conscience; he crosses sides in the war (later parva, not yet verified here). Vidura's counsel is shown without words.
 
 **AD-15-06 · Kṛpa and Kṛpī: born in the reeds** · `EXT` (Kṛpa's role as teacher is MAIN) · CE 1.120
-- Śaradvat Gautama was born with arrows and won weapons by tapas. Indra sends the apsaras Jālapadī; in a single garment she makes his bow fall; he holds firm but his seed falls unnoticed on a clump of reeds → twins (1.120.2–13).
-- A soldier of Śaṃtanu finds them with bow, arrows and black deerskins; Śaṃtanu raises them out of pity (kṛpā): Kṛpa and Kṛpī (1.120.14–18).
-- Śaradvat tells their lineage and teaches Kṛpa the four-fold science of the bow (1.120.19–20). Kṛpa teaches the Dhārtarāṣṭras, Pāṇḍavas, Vṛṣṇis and kings from many lands (1.120.21).
+- Janamejaya asks how Kṛpa was born from a clump of reeds and how he got his weapons (1.120.1).
+- Śaradvat, son of the great seer Gautama, was born with arrows (1.120.2). His mind went to the science of the bow, not to the Vedas, and by tapas he won all the weapons (1.120.3–4). His tapas troubles Indra, who sends the divine maiden Jālapadī to break it (1.120.5–6). She comes to his lovely hermitage and tempts him as he holds his bow and arrows (1.120.7).
+- Seeing the apsaras in the forest in a single garment, his eyes open wide; the bow and arrows fall from his hands to the ground, and his body trembles (1.120.8–9). By knowledge and tapas he holds firm (1.120.10). His seed falls, and he does not notice (1.120.11). He leaves the hermitage and the apsaras; the seed falls on a clump of reeds (*śarastamba*) and splits in two: twins are born, a boy and a girl (1.120.12–13).
+- By chance a soldier (*senācara*) of King Śaṃtanu, out hunting, sees the twins in the forest. Seeing a bow with arrows and black deerskins, he decides they are the children of a brāhmaṇa who has mastered the bow, and shows them to the king (1.120.14–15).
+- Lines (CE): Śaṃtanu: "My children" (*mama putrau*, 1.120.16). He takes them up out of pity (*kṛpayā*) and goes home saying it.
+- He raises them and gives them the saṃskāras (1.120.17). Because "I raised these two children out of pity (*kṛpā*)", he names them Kṛpa and Kṛpī (1.120.18).
+- Gautama, devoted to the bow, finds them by tapas, comes and tells their whole lineage (1.120.17, 19). He teaches Kṛpa the four-fold science of the bow, the various weapons and all their secrets; Kṛpa soon becomes a great teacher (1.120.20).
+- Narration (CE): "Then they all learned the science of the bow from him, the great warriors: the Dhārtarāṣṭras and the mighty Pāṇḍavas, the Vṛṣṇis, and kings come from many lands" (1.120.21).
+- ⚠ Not CE: "near the great seer Gautama's hermitage" (*1324); "Prātipeya took Gautama's twins" (*1325); "so he was known as Kṛpa, and the girl as Kṛpī" (*1326); Kṛpa masters the bow in seven nights (*1327); Bhīṣma calls Kṛpa, says "these are your pupils" and gives him the grandsons (*1328; also *1321–*1323 in 1.119); "with Kṛpa as teacher they gained the highest weapons" (*1329). Ganguli (CXXX): the apsaras is "Janapadi" (the CE: Jālapadī, 1.120.6); "leaving his bow and arrows and deer-skin behind" (the CE says only that he left the hermitage and the apsaras, 1.120.12); "the Yadavas" among the pupils (the CE: the Vṛṣṇis, 1.120.21).
+- Film (A11): A11.1, a 15-second inlay (STY_INLAY), then Kṛpa teaching the boys. The CE does not say who made Kṛpa the teacher.
 
 **AD-15-07 · Droṇa, Drupada, Aśvatthāman** · `MAIN` (short) · CE 1.121.1–15
-- Bhīṣma looks for a greater teacher (1.121.1–2).
-- Bharadvāja sees Ghṛtācī after her bath; the wind pulls her garment; his seed falls; he puts it in a droṇa (vessel): Droṇa (1.121.3–5). The Āgneya weapon: Bharadvāja → Agniveśya → Droṇa (1.121.6–7).
-- King Pṛṣata's son Drupada plays and studies daily with Droṇa in the hermitage (1.121.8–9); he becomes king of the northern Pañcālas (1.121.10).
-- Droṇa marries Kṛpī (1.121.11). Aśvatthāman neighs like Uccaiḥśravas at birth; a voice from the sky names him (1.121.13–14).
+- Wanting something better for his grandsons' training, Bhīṣma asks after teachers who know arrows and weapons and are known for valour (1.121.1).
+- Narration (CE): "No one of small wit, no one not greatly blessed, no one not versed in many weapons, no one without godlike strength could train the mighty Kurus in arms" (1.121.2).
+- The great seer Bharadvāja, walking once at the havirdhāna, sees the apsaras Ghṛtācī herself, just bathed (1.121.3). The wind blows up and pulls away her garment; his seed falls, and the seer puts it in a *droṇa*, a wooden vessel (1.121.4). In that vessel (*kalaśa*) Droṇa is born. He studies all the Vedas and Vedāṅgas (1.121.5).
+- Narration (CE): "The seer placed it in a droṇa (1.121.4). In that vessel of the wise one, Droṇa was born" (1.121.5).
+- Bharadvāja gives the Āgneya weapon to the blessed Agniveśya; Agniveśya, the muni born of Agni, gives that great weapon to Bharadvāja's son (1.121.6–7).
+- King Pṛṣata is Bharadvāja's friend; his son is Drupada (1.121.8). Every day Drupada comes to the hermitage, and plays and studies with Droṇa (1.121.9). When Pṛṣata dies, Drupada becomes king of the northern Pañcālas (1.121.10).
+- Bharadvāja goes to heaven. Then, at his father's bidding and wanting a son, Droṇa takes Kṛpī, Śaradvat's daughter, as his wife (1.121.11). Always devoted to the agnihotra, to dharma and to self-control, she bears a son, Aśvatthāman (1.121.12).
+- As soon as he is born he neighs like the horse Uccaiḥśravas. Hearing it, an unseen being standing in the sky speaks (1.121.13).
+- Lines (CE): A voice from the sky: "Since the strength (*sthāma*) of this one, neighing like a horse, has gone out to the quarters, this boy shall be named Aśvatthāman" (1.121.14).
+- Droṇa is very glad of the son, and lives there, devoted to the science of the bow (1.121.15).
+- ⚠ Not CE: Bhīṣma gives the boys to Droṇa here, before his story is told (*1330); Janamejaya's questions, and Bharadvāja at Gaṅgādvāra going down to bathe in the Gaṅgā (*1331); Ghṛtācī "proud with youth and beauty", the glimpse and his desire (*1332–*1335); the Agni weapon that the seer Kāśyapa knew (*1336); Bhīṣma's "he is the right teacher here, if the poor man wants comfort" (*1338); Droṇa's tapas in the hermitage, "his sins burnt away" (*1339). Ganguli (CXXXI) prints *1330, *1331, *1332–*1334 and *1339 as main text; he leaves out the wind (1.121.4), and has "the voice" of the child reach the quarters (the CE: *sthāma*, its strength, the second half of the name, 1.121.14).
+- Film (A11): A11.2. The birth is an inlay; the boyhood, the marriage and the newborn's neigh are live.
 
 **AD-15-08 · Rāma Jāmadagnya gives his weapons** · `MAIN` · CE 1.121.16–23
-- Rāma is giving everything away. Droṇa reaches him as he leaves for the forest.
-- Lines (CE): Droṇa: "Know me as Droṇa, come for wealth" (1.121.16–17). Rāma: "Gold to the brāhmaṇas, the earth to Kaśyapa; only my body and my weapons are left — choose" (1.121.18–20). Droṇa: "All the weapons, with their recall and their secrets" (1.121.21). Given (1.121.22).
-- ⚠ Not CE: the Mahendra journey details (*1341).
+- Droṇa hears that the great Jāmadagnya, scorcher of foes, wants to give all his wealth to the brāhmaṇas (1.121.16).
+- Lines (CE): Droṇa: "Know me as Droṇa, best of the twice-born, come wanting wealth" (1.121.17). He says it to Rāma as Rāma sets out for the forest.
+- Lines (CE): Rāma: "My gold, and whatever other wealth I had, I have given all of it to the brāhmaṇas, rich in tapas (1.121.18). This divine earth too, to the sea's edge, with its towns, wreathed in cities, I have given whole to Kaśyapa (1.121.19). Only this body is left to me now, and my precious weapons and arms of many kinds. Choose: what shall I give you, Droṇa? Say it quickly" (1.121.20).
+- Lines (CE): Droṇa: "Give me all your weapons, Bhārgava, with how to call them back, how to use them, and their secrets, holding nothing back" (1.121.21).
+- Lines (CE): Rāma: "So be it" (*tathā*, 1.121.22). He gives him the weapons, and the whole science of the bow with its secrets and vows (1.121.22).
+- Taking it all, skilled in weapons and very glad, Droṇa goes to his dear friend, the king of the northern Pañcālas (*priyaṃ sakhāyaṃ … drupadaṃ prati*, 1.121.23).
+- ⚠ Not CE: Droṇa hears of Rāma's divine weapons and his statecraft, goes with his pupils to Mahendra, gives his name and lineage and bows at Rāma's feet (*1340–*1342; *1341); Rāma's "welcome, best of the twice-born; say what you wish" (*1343); "know me as sprung from Bharadvāja, not born of a womb" (*1344); "I ask for endless wealth" (*1345); "choose the weapons or the body" (*1346); "this is the wealth above all wealth" (*1347); Rāma's boon that Droṇa will be the foremost knower of weapons and his son famous (App. I No. 74). Ganguli (CXXXI) prints *1341 and *1343–*1346 as main text.
+- Film (A11): A11.3.
 
 **AD-15-09 · Drupada's insult** · `MAIN` · CE 1.122.1–11
-- Lines (CE): Droṇa: "Know me as your friend" (1.122.1).
-- Lines (CE): Drupada: "Friendships wear out with time; ours was a bond of convenience; a poor man is no friend of the rich, nor a non-king of a king" (1.122.2–9).
-- Droṇa thinks a moment, decides, and goes to Hāstinapura (1.122.10–11).
-- ⚠ Not CE: Aśvatthāman crying for milk, drinking flour-water and dancing, the mockery, the search for a cow (App. 75); Drupada's "one night's food" offer (*1375).
+- Lines (CE): Droṇa, coming to Drupada: "Know me as your friend" (*sakhāyaṃ viddhi mām*, 1.122.1).
+- Lines (CE): Drupada: "Unformed is this mind of yours, brahman, and not at all fitting, that you speak to me so boldly, 'I am your friend', twice-born (1.122.2). Never is there friendship between exalted kings and men like you, fool, bereft of fortune, fallen from wealth (1.122.3). Friendships too wear out with time, as men wear out; my friendship with you was once a bond of what we could do for each other (*sāmarthyabandhana*) (1.122.4). No friendship is ever seen in the world that does not age; desire wears it away, anger cuts it down (1.122.5). Do not cling to the old one; make a new friendship. My friendship with you, best of the twice-born, was a bond of purpose (*arthanibandhana*) (1.122.6). The poor man is no friend of the rich, nor the unlearned of the learned, nor the coward of the hero. Why want a friendship that is past? (1.122.7) Friendship and marriage are between those whose wealth is equal and whose family is equal, not between the fat and the lean (1.122.8). The one who is not a śrotriya is no friend of the śrotriya, nor the man without a ratha of the rathin, nor the one who is not king of the king. Why want a friendship that is past?" (1.122.9).
+- So told, Droṇa thinks for a moment, flooded with anger (*manyunābhipariplutaḥ*) (1.122.10). Having made up his mind about the Pāñcāla, he goes to the Kurus' city, Nāgasāhvaya (1.122.11).
+- ⚠ Not CE: Drupada "could not bear it", his brows knit in anger, his eyes red, drunk with lordship (*1348); more insult lines (*1349–*1352); Droṇa "making the vow he would soon fulfil" (*1353); Droṇa going with his pupils, his son and his wife; to his wife's brother's house (*1354–*1356); Droṇa living hidden in Kṛpa's house, Aśvatthāman teaching the Pārthas (*1357). Aśvatthāman crying for milk, drinking flour-water and dancing, the rich boys' mockery, the search for a cow (App. I No. 75, inserted after 1.122.31ab); Drupada's "one night's food" offer (*1375). Ganguli (CXXXII) prints *1348 as main text; has "friendship **or hostility**" between equals (the CE: friendship and **marriage**, 1.122.8), and "one of **impure birth**" (the CE: one who is not a śrotriya, 1.122.9).
+- Film (A11): A11.4. The CE does not name Drupada's city here; he rules the northern Pañcālas (1.121.10).
 
 **AD-15-10 · The ball in the well** · `MAIN` · CE 1.122.12–22
-- The princes' ball (vīṭā) falls into a well; they cannot get it (1.122.12–13).
-- Lines (CE): Droṇa laughs: "Shame on your kṣatriya strength" (1.122.15). He consecrates a fistful of reeds and pulls the ball up, reed on reed (1.122.16–17).
-- Lines (CE): "Tell Bhīṣma my form and qualities" (1.122.20). Bhīṣma recognises him (1.122.22).
-- ⚠ Not CE: the ring dropped in the well, the dinner bargain, Yudhiṣṭhira's "alms for life with Kṛpa's leave", the ring pulled up with an arrow (*1365, *1368); Droṇa living secretly in Kṛpa's house (*1357).
+- The princes come out of Gajasāhvaya together and roam about happily, playing with a vīṭā (a small wooden ball) (1.122.12). As they play, the vīṭā falls into a well; they find no way to get it back (1.122.13).
+- Droṇa sees the boys at a loss, smiles gently, and speaks to them with *paiśalya* (gentle, skilful courtesy) (1.122.14).
+- Lines (CE): Droṇa: "Shame on your kṣatriya strength, shame on this skill in weapons of yours! Born in Bharata's line, and you cannot get back a vīṭā! (1.122.15) Here is a handful of reeds (*iṣīkā*), which I have charged with a weapon-spell. Watch its power, which no other has (1.122.16). I will pierce the vīṭā with a reed, that reed with another, and that with another: by joining them, I will take hold of the vīṭā" (1.122.17).
+- The boys watch, eyes wide with wonder; seeing the vīṭā drawn up, they speak to the one who pierced it (1.122.18).
+- Lines (CE): The princes: "We salute you, brahman. This is not in any other. Who are you? How should we know you? What shall we do?" (1.122.19).
+- Lines (CE): Droṇa: "Tell Bhīṣma of me, by my form and my qualities. He, of very great wisdom, will know at once" (1.122.20).
+- Saying "so be it", they all tell grandfather Bhīṣma the brāhmaṇa's words, true, and the remarkable feat (1.122.21). Hearing the boys, Bhīṣma knows it is Droṇa (1.122.22).
+- Lines (CE): Bhīṣma, in his mind: "He is the fitting guru" (*yuktarūpaḥ sa hi gurur ity evam anucintya*, 1.122.22). It is a thought, not said aloud.
+- ⚠ Not CE: a ring (*aṅgulīyaka*) also lost in the water (*1358); the boys try, look at each other, ashamed (*1359–*1361); "a dark, grey-haired, thin brāhmaṇa, with his agnihotra" (*1362); the boys gather round him (*1363); "smiling, he spoke with skill" (*1364); "I will lift the vīṭā and the ring, give me a meal"; he throws his own ring into the dry well; Yudhiṣṭhira's "with Kṛpa's leave, receive alms for life" (*1365); the reed chain told again (*1366–*1367); the ring pulled up with an arrow (*1368); "Droṇa answered the boys" (*1369). Ganguli (CXXXIII) prints *1360–*1362 ("of darkish hue, decrepit and lean"), *1365 and *1368 as main text.
+- Film (A11): A11.5. The CE does not say how Droṇa looks here, whether the well was dry, or how deep.
 
 **AD-15-11 · Droṇa tells Bhīṣma the broken oath** · `MAIN` · CE 1.122.23–40
-- Bhīṣma questions him (1.122.23).
-- Lines (CE): Droṇa: he studied with Agniveśya as a matted-haired student; Yajñasena (Drupada) studied with him and swore: "When my father crowns me, the kingdom is yours to enjoy — I swear by truth" (1.122.26–30). When Drupada was crowned, Droṇa went to him; Drupada laughed and repeated the insult (1.122.31–37).
-- Bhīṣma gives him the grandsons as pupils, with wealth (1.122.39–40).
-- ⚠ Not CE: Bhīṣma's "the Kurus' wealth and kingdom are yours" (*1377).
+- Bhīṣma, best of weapon-bearers, brings Droṇa himself, honours him well, and asks him closely why he has come; Droṇa tells him everything (1.122.23).
+- Lines (CE): Droṇa: "Long ago I went to the great seer Agniveśya for weapons, wanting to learn the science of the bow (1.122.24). A brahmacārin, disciplined, with matted hair (*jaṭila*), I lived there many years (1.122.25). The Pāñcāla king's son, the mighty Yajñasena, studied with me, toiling for our teacher (1.122.26). He was my friend there, helpful and dear to me; with him I spent a long time happily, from childhood on, studying together (1.122.27). Coming to me there, kind in deed and word, he said to me, Bhīṣma, words that made our love grow (1.122.28): 'I am my great father's dearest son, Droṇa. When the Pāñcāla crowns me king (1.122.29), the kingdom will be yours to enjoy, friend; I swear it to you by truth. My pleasures, my wealth and my joys will be yours to command' (1.122.30)."
+- Lines (CE): Droṇa: "So told, skilled in weapons, I went away seeking wealth. Hearing that he was crowned, and thinking 'I have got what I came for' (1.122.31), I came back, glad, to my dear friend, now reigning, remembering our time together and that word of his (1.122.32). Then I came to Drupada as an old friend and said: 'Know me as your friend' (1.122.33). But Drupada, laughing as if I were nobody, said this to me (1.122.34) [the words of 1.122.2, 3 and 9 again] (1.122.35–37). So told by Drupada, flooded with anger, I have come to the Kurus, Bhīṣma, seeking pupils of quality" (1.122.38).
+- Bhīṣma accepts him as guru, with the Pāṇḍavas. He brings all the grandsons and wealth of many kinds and gives them to Droṇa as his pupils, by the rite; and the great archer accepts the Kauravas as his pupils (1.122.39–40).
+- ⚠ Not CE: Bhīṣma honours him "with gifts and wishes, as is fit" (*1370); oath variants (*1371–*1372); Drupada's insult told with more lines (*1373–*1374, *1376); "I do not remember making any pact with you about the kingdom; I will gladly give you one night's food" and Droṇa's vow (*1375); the milk story (App. I No. 75, after 1.122.31ab); Bhīṣma's "string your bow… the Kurus' wealth and kingdom are yours; you are the highest king" (*1377); Droṇa given a house full of wealth and grain; he teaches the four-fold weapon-science (*1378–*1379); "Droṇa, glad at heart, (accepted) the Pāṇḍavas and Dhārtarāṣṭras" (*1380). Ganguli (CXXXIII) prints App. 75, *1375 and *1377 as main text; (CXXXIV) prints *1379, and gives *kṛtopasadanān* (1.122.41) as "making them touch his feet".
 - Film: Droṇa's motive is the broken oath, not the milk.
+- Film (A11): A11.6. The oath (1.122.28–30) is heard here for the first time: the CE keeps it for this telling, after the insult.
 
 **AD-15-12 · "Who will give me what is in my heart?"** · `MAIN` · CE 1.122.41–45
-- Lines (CE): Droṇa, in private: "I have a purpose in my heart; when you are trained, give it to me." The Kauravas are silent; Arjuna promises (1.122.41–43).
-- Droṇa smells his head, embraces him and weeps for joy (1.122.44). He teaches the Pāṇḍavas divine and human weapons (1.122.45).
+- Having taken them all as pupils, Droṇa speaks to them alone, in private (*rahasi*), glad at heart (1.122.41).
+- Lines (CE): Droṇa: "There is a certain task I long for, turning in my heart. When you are skilled in weapons, it is to be given to me. Promise this truly, sinless ones" (1.122.42).
+- Hearing it, the Kauraveyas are silent. But Arjuna, scorcher of foes, promises it all (*sarvaṃ pratijajñe*, 1.122.43). The CE gives Arjuna no words.
+- Then Droṇa smells Arjuna's head again and again, embraces him with love, and weeps for joy (1.122.44). He teaches the Pāṇḍavas many weapons, divine and human (1.122.45).
+- ⚠ Not CE: Droṇa calls Aśvatthāman and says "know Pārtha as your friend, given by me"; Arjuna's "from this day I am yours by dharma… I live by your grace" and touching his feet (*1381).
+- Film (A11): A11.6, the end. The task in his heart (*kāryaṃ kāṅkṣitam*) is not named here; it is told in 1.128.2 (A14).
 
 **AD-15-13 · Karṇa at Droṇa's school** · `MAIN` (short) · CE 1.122.46–47
 - Vṛṣṇis, Andhakas and kings come (1.122.46). Karṇa the sūta's son joins Droṇa, rivals Arjuna, leans on Duryodhana and scorns the Pāṇḍavas (1.122.47).

@@ -800,14 +800,14 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 
 <details><summary><b>CH_DRONA</b> — द्रोण (T1, 4 looks)</summary>
 
-**DRO_A · Young (flashback) · age ~18 · P1**
+**DRO_A · Young (flashback) · age 14–18 · P1**
 ```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: dark-skinned (śyāma) wiry brahmin-warrior, gaunt cheeks, piercing eyes under heavy brows, long nose, tight thin mouth; moves with the speed of a sixteen-year-old even in old age; thin dark young brahmin, āśrama cotton. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: dark-skinned (śyāma) wiry brahmin-warrior, gaunt cheeks, piercing eyes under heavy brows, long nose, tight thin mouth; moves with the speed of a sixteen-year-old even in old age; dark young brahmacārin with matted hair (*jaṭila*, 1.122.25), āśrama cotton, sacred thread [changed 21 Dec: CE words; the age is DESIGN]. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; fat, slow, white skin.
 ```
 **DRO_B · Poor brahmin · age ~50 · P1**
 ```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: dark-skinned (śyāma) wiry brahmin-warrior, gaunt cheeks, piercing eyes under heavy brows, long nose, tight thin mouth; moves with the speed of a sixteen-year-old even in old age; gaunt, dark, threadbare white cloth, sacred thread, a bundle of reeds. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: dark-skinned (śyāma) wiry brahmin-warrior, gaunt cheeks, piercing eyes under heavy brows, long nose, tight thin mouth; moves with the speed of a sixteen-year-old even in old age; dark, poor (*dhanacyuta*, 1.122.3), threadbare white cloth, sacred thread [changed 21 Dec to CE words]. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; fat, slow, white skin.
 ```
 **DRO_C · Ācārya · age 54–72 · P1, P2**
@@ -1192,9 +1192,9 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 
 <details><summary><b>CH_DRUPADA</b> — द्रुपद (T2, 3 looks)</summary>
 
-**DRU_A · Young (flashback) · age ~18 · P1**
+**DRU_A · Young (flashback) · age 14–18 · P1**
 ```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: proud king with a hawk nose and a grudge in his eyes; āśrama white cotton. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: proud king with a hawk nose and a grudge in his eyes; a prince studying in an āśrama (1.121.9; 1.122.26): āśrama white cotton. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 **DRU_B · Rājā · age ~55 · P1**

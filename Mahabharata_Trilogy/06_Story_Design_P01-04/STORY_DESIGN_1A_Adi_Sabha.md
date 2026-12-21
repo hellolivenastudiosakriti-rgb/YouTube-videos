@@ -332,6 +332,15 @@ This sequence is an intercut, in this order:
 - **Droṇa and Drupada as boys**; Rāma Jāmadagnya gives him his weapons (AD-15-07, AD-15-08).
 - **HOOK@55 · The insult:** "Friendships wear out with time… a non-king is no friend of a king" (1.122.2–9). Not the milk story: the CE grievance is the broken friendship (App. 75 is not CE).
 - **HOOK@57 · The ball in the well:** "Shame on your kṣatriya strength", and reed on reed (1.122.15–17). Then "Who will give me what is in my heart?" (AD-15-12).
+- **Notes from the screenplay (21 Dec):**
+  - The film keeps the CE order. The insult (1.122.1–11) comes before the well; the oath (1.122.28–30) is heard only when Droṇa tells Bhīṣma, after the insult, as the CE tells it. It lands as a reveal.
+  - Drupada's words are the CE's (1.122.2–9, cut): "friendship and marriage" between equals (1.122.8). The old "half the kingdom" and "a king's friend is never poor" were not CE lines.
+  - The well is outside the city (1.122.12). Droṇa speaks "smiling gently, with courtesy" (1.122.14). No ring, no meal, no dry well (*1365, *1368); no thin grey look (*1362). The vīṭā is shown as a small wooden ball.
+  - Kṛpa's birth is a 15-second inlay; Droṇa's birth and the Āgneya weapon are inlay too. The CE does not say who made Kṛpa the teacher (*1328 is star).
+  - The voice from the sky names Aśvatthāman: his *sthāma* (strength) reached the quarters (1.121.14).
+  - Bhīṣma's "the fitting guru" is a thought (1.122.22). Arjuna promises without words (1.122.43). The task in Droṇa's heart is not named until 1.128.2 (A14).
+  - Drupada's city is not named at 1.122; the caption says "उत्तर पांचाल" (1.121.10). 1.128.18 names the northern city Ahicchatrā: set `LOC_AHICCHATRA_NEW`. Kāmpilya is where Drupada lives after his defeat (1.128.15).
+- **Screenplay:** `../03_Screenplays/1A/A11_Drona.md` (v1, 21 Dec).
 
 **A12 · The school (0:58–1:04)**
 - **Karṇa among the pupils** (AD-15-13). Plant him early: the rivalry starts here.

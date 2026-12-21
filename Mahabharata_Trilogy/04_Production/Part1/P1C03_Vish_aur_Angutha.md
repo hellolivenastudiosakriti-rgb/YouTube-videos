@@ -99,52 +99,52 @@
 
 ---
 
-## P1C03S06 · EXT. PLAYING FIELD — THE BALL IN THE WELL · ⏱ 1:45
-- **LOC:** LOC_PALACE_GROUNDS (day)
+## P1C03S06 · EXT. OUTSIDE HĀSTINAPURA — THE BALL IN THE WELL · ⏱ 1:45
+- **LOC:** LOC_HASTINAPURA_OUTSKIRTS (day)
 - **CAST:** DRO_B, YUD_A, BHM_A, ARJ_A, DUR_A, NAK_A, SAH_A, X_KAURAVA_BOYS
-- **CE:** 1.122.12–20
-- **HOOK:** Ek dubla-patla brāhmaṇ hansta hai — aur saare raajkumaar chup.
+- **CE:** 1.122.12–21
+- **HOOK:** Ek garib brāhmaṇ dheere se muskurata hai — aur saare raajkumaar chup.
 - **MUSIC:** MUS_P1C03_D
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | YUD_A, BHM_A, ARJ_A, DUR_A, X_KAURAVA_BOYS | wide | the princes' wooden ball (vīṭā) has fallen down a dry well; they crowd round helpless | — | boys arguing |
-| 02 | 8 | F2V | DRO_B | low angle, a gaunt dark brahmin in a threadbare cloth | Droṇa laughs at them | L01 | — |
-| 03 | 8×2 | F2V | DRO_B | inserts on hands: a fistful of reeds; he throws reed after reed, each piercing the end of the last | a chain of reeds down into the well | L02 | reed clicks |
-| 04 | 8 | ING | DRO_B, X_KAURAVA_BOYS | wide | he draws the ball up; the boys stare, then run to the palace | — | gasps |
+| 01 | 8 | ING | YUD_A, BHM_A, ARJ_A, DUR_A, X_KAURAVA_BOYS | wide, the city walls behind | outside the city, the princes' small wooden ball (vīṭā) has fallen into a well; they crowd round, at a loss (1.122.12–13) | — | boys arguing |
+| 02 | 8 | F2V | DRO_B | low angle, a dark brahmin in a threadbare cloth | Droṇa smiles gently at them and speaks, kindly (1.122.14) | L01 | — |
+| 03 | 8×2 | F2V | DRO_B | inserts on hands: a fistful of reeds; he drops reed after reed, each piercing the end of the last | a chain of reeds down into the well (1.122.16–17) | L02 | reed clicks |
+| 04 | 8 | ING | DRO_B, X_KAURAVA_BOYS | wide | he draws the ball up; the boys stare, eyes wide, and ask who he is (1.122.18–19); he sends them to Bhīṣma, and they run to the city (1.122.20–21) | L03 | gasps |
 
 **DIALOGUE**
-- L01 · DRO_B · VOX_14 · [dry contempt] धिक्कार है तुम्हारे क्षत्रिय-बल को! भरतवंश में जन्मे और एक गेंद नहीं निकाल सकते? {CE 1.122.15}
-- L02 · DRO_B · VOX_14 · यह देखो — मुट्ठी भर सींकें, मंत्र से अभिमंत्रित। {CE 1.122.16–17}
+- L01 · DRO_B · VOX_14 · [smiling gently, kind] धिक्कार है तुम्हारे क्षत्रिय-बल को… धिक्कार है तुम्हारी इस अस्त्र-विद्या को! भरत के वंश में जन्मे हो… और एक वीटा नहीं निकाल पाते! {CE 1.122.14–15}
+- L02 · DRO_B · VOX_14 · यह मुट्ठी भर सींकें… अस्त्र से अभिमंत्रित। इनका बल देखो… जो किसी और में नहीं। एक सींक से मैं वीटा को बेधूँगा… उस सींक को दूसरी से… उसे एक और से… और जुड़कर, ये वीटा को पकड़ लेंगी। {CE 1.122.16–17}
+- L03 · DRO_B · VOX_14 · भीष्म को मेरे बारे में बताओ… मेरा रूप, और मेरे गुण। वे बड़े बुद्धिमान हैं… तुरंत पहचान लेंगे। {CE 1.122.20}
 
 ---
 
 ## P1C03S07 · INT. BHĪṢMA'S HALL — DROṆA'S STORY AND HIS PRICE · ⏱ 2:00
 - **LOC:** LOC_HASTINAPURA_COURT (day)
-- **CAST:** DRO_B, BHS_C, DRO_A, DRU_A, DRU_B, KPI_A, ASW_A, ARJ_B, YUD_B, BHM_B, DUR_B, X_KAURAVA_BOYS
-- **CE:** 1.121–1.122 (Aśvatthāman's cry 1.121.14; Drupada's insult 1.122.1–11, 38; the secret task 1.122.41–44)
-- **HOOK:** Guru ek vachan maangta hai — sirf ek shishya haan kehta hai.
+- **CAST:** DRO_B, BHS_C, DRO_A, DRU_A, DRU_B, KPI_A, X_NEWBORN, ARJ_A, YUD_A, BHM_A, DUR_A, X_KAURAVA_BOYS
+- **CE:** 1.121.11–14; 1.122.22–44 (Aśvatthāman's birth 1.121.13–14; the oath 1.122.28–30; the insult 1.122.34; 1.122.38; the task in his heart 1.122.41–44)
+- **HOOK:** Guru ek vachan maangta hai — sirf ek shishya aage aata hai.
 - **MUSIC:** MUS_P1C03_D
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | F2V | DRO_B, BHS_C | two-shot | Droṇa before Bhīṣma | L01 | — |
-| 02 | 8×2 | F2V | DRO_A, DRU_A | flashback, warm āśrama light | two young students sharing food; a prince's oath | L02 | — |
-| 03 | 8×2 | F2V | DRU_B, DRO_B | flashback, a king's hall | years later: the friend is a king — and laughs | L03 | court laughter |
-| 04 | 8 | ING | KPI_A, ASW_A | flashback, a poor hut | Droṇa's wife Kṛpī; their newborn son who cried like a horse | L04 | a horse-like cry |
-| 05 | 8 | F2V | BHS_C | MCU | Bhīṣma accepts him as teacher of the princes | — | — |
-| 06 | 8 | ING | DRO_C, ARJ_B, YUD_B, BHM_B, DUR_B, X_KAURAVA_BOYS | MS, a private place | Droṇa, now teacher, alone with his pupils | L05 | — |
-| 07 | 6 | ING | DUR_B, YUD_B, BHM_B, X_KAURAVA_BOYS | slow pan across silent faces | they say nothing | — | silence |
-| 08 | 6 | F2V | ARJ_B | MCU | Arjuna steps forward | L06 | — |
-| 09 | 8 | F2V | DRO_C, ARJ_B | two-shot | Droṇa smells his head again and again, embraces him — and weeps with joy | — | MUS swell |
+| 01 | 8 | F2V | DRO_B, BHS_C | two-shot | Bhīṣma knows him and honours him; Droṇa tells him why he has come (1.122.22–23) | L01 | — |
+| 02 | 8×2 | F2V | DRO_A, DRU_A | memory, warm light: Agniveśya's āśrama, two young students by one fire | the matted-haired brahmacārin Droṇa and the prince Drupada; the prince takes his hand and swears (1.122.25–30) | L02 | — |
+| 03 | 8×2 | F2V | DRU_B, DRO_B | memory, Drupada's hall in the northern Pañcāla capital: gold and carved timber | years later: the friend is a king — and laughs at him (1.122.33–34) | L03 | — |
+| 04 | 8 | ING | KPI_A, X_NEWBORN | memory, Bharadvāja's āśrama at night, by the agnihotra fire | Droṇa's wife Kṛpī; their newborn son neighs like a horse; a voice from the sky names him (1.121.12–14) | L04 | SFX_HORSE_NEIGH, SFX_SKY_VOICE_BED |
+| 05 | 8 | F2V | BHS_C | MCU | Bhīṣma accepts him as teacher of the princes (1.122.39–40) | — | — |
+| 06 | 8 | ING | DRO_B, ARJ_A, YUD_A, BHM_A, DUR_A, X_KAURAVA_BOYS | MS, a private place | Droṇa, now teacher, alone with his pupils (1.122.41) | L05 | — |
+| 07 | 6 | ING | DUR_A, YUD_A, BHM_A, X_KAURAVA_BOYS | slow pan across silent faces | they say nothing (1.122.43) | — | silence |
+| 08 | 6 | F2V | ARJ_A | MCU | Arjuna steps forward and promises it all; we do not hear words (the CE gives none, 1.122.43) | — | — |
+| 09 | 8 | F2V | DRO_B, ARJ_A | two-shot | Droṇa smells his head again and again, embraces him — and weeps with joy (1.122.44) | — | MUS swell |
 
 **DIALOGUE**
-- L01 · DRO_B · VOX_14 · मैं धनुर्वेद लेकर आया हूँ, भीष्म — योग्य शिष्यों की खोज में। अपमान ने मुझे यहाँ भेजा है। {CE 1.122.38}
-- L02 · DRU_A · VOX_32 · [young, warm] मेरा राज्य तुम्हारे भोग के लिए होगा, सखा — सत्य की शपथ लेकर कहता हूँ। {CE 1.122.30}
-- L03 · DRU_B · VOX_32 · [contempt] दरिद्र धनवान का मित्र नहीं होता, ब्राह्मण — न मूर्ख विद्वान का, न कायर शूर का। मित्रता और विवाह बराबर धन और कुल वालों में होते हैं। अराजा राजा का मित्र कैसे? पुरानी मित्रता क्यों माँगते हो? {CE 1.122.7–9}
-- L04 · VAI_A (V.O.) · VOX_00 · उस बालक का स्वर घोड़े की तरह दिशाओं में गूँजा था — इसलिए नाम पड़ा, अश्वत्थामा। {CE 1.121.14}
-- L05 · DRO_C · VOX_14 · [quiet, intense] मेरे मन में एक कार्य है। जब तुम अस्त्र सीख लोगे, तुम्हें वह मुझे देना होगा। सच बोलो — दोगे? {CE 1.122.42}
-- L06 · ARJ_B · VOX_07Y · [clear, without hesitation] मैं दूँगा, गुरुदेव। जो भी हो। {CE 1.122.43}
+- L01 · DRO_B · VOX_14 · द्रुपद के ऐसा कहने पर… क्रोध से भरा मैं, कुरुओं के पास आया हूँ… गुणवान शिष्यों की खोज में। {CE 1.122.38}
+- L02 · DRU_A · VOX_32 · [young, warm; in Droṇa's telling] जब पांचालराज मेरा अभिषेक करेंगे… राज्य तुम्हारे भोग के लिए होगा, सखा। सत्य की शपथ लेकर कहता हूँ। {CE 1.122.29–30}
+- L03 · DRU_B · VOX_32 · [laughing, as if at a nobody] …ऊँचे राजाओं की, ऐसे लोगों से कभी मित्रता नहीं होती, मूर्ख… दरिद्र, धनवान का सखा नहीं होता… मित्रता और विवाह, बराबर धन और बराबर कुल वालों में होते हैं। …जो राजा नहीं, वह राजा का सखा नहीं। पुरानी मित्रता क्यों चाहते हो? {CE 1.122.3, 7–9; retold 1.122.34–37}
+- L04 · VO (sky) · VOX_24 · [many voices, from above] घोड़े-सा हिनहिनाते इस बालक का बल, दिशाओं तक पहुँचा है… इसलिए यह बालक, अश्वत्थामा नाम से जाना जाएगा। {CE 1.121.14}
+- L05 · DRO_B · VOX_14 · [quiet, intense] मेरे हृदय में एक कार्य घूमता रहता है… अस्त्र सीख लेने पर, वह मुझे देना होगा। सच्चा वचन दो, निष्पापो। {CE 1.122.42}
 
 ---
 

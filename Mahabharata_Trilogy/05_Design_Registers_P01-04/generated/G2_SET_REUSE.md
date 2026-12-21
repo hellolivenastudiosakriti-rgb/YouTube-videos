@@ -21,9 +21,9 @@ Every one of the 716 cards is assigned to at least one set (checked by the scrip
 | `LOC_RAJASUYA_NEW` | The Rājasūya sacrificial enclosure at Indraprastha | 13 | 1A | SA-04-01, SA-04-02, SA-04-03, SA-04-04, SA-04-05, SA-04-06, SA-04-07, SA-04-08, SA-04-10, SA-04-11, SA-04-12, SA-05-06, SA-05-07 |
 | `LOC_KHANDAVA` | Khāṇḍava forest (burning) | 12 | 1A | AD-21-05, AD-21-06, AD-21-07, AD-21-08, AD-21-09, AD-21-10, AD-21-11, AD-21-12, AD-21-13, AD-21-14, AD-21-19, AD-21-20 |
 | `LOC_NAIMISHA_NEW` | Naimiṣa forest: Sauti and the sages (outer frame) | 11 | 1A | AD-01-01, AD-01-02, AD-01-03, AD-01-04, AD-01-05, AD-01-06, AD-01-07, AD-02-02, AD-02-03, AD-02-04, AD-04-01 |
-| `LOC_KAMPILYA` | Kāmpilya: Drupada's court and palace | 11 | 1A | AD-15-09, AD-16-03, AD-17-29, AD-17-30, AD-17-31, AD-17-32, AD-17-33, AD-17-35, AD-17-36, AD-18-09, AD-18-10 |
 | `LOC_MAYA_SABHA` | Maya's hall at Indraprastha | 11 | 1A | SA-01-03, SA-01-04, SA-01-05, SA-01-07, SA-02-01, SA-02-02, SA-02-03, SA-02-04, SA-05-01, SA-05-02, SA-05-10 |
 | `LOC_ARSHTISHENA_ASHRAMA_NEW` | Ārṣṭiṣeṇa's hermitage (and Kubera's peak above it) | 11 | 1B | VA-17-02, VA-18-01, VA-18-02, VA-18-03, VA-18-04, VA-18-05, VA-18-06, VA-19-01, VA-19-02, VA-19-03, VA-20-07 |
+| `LOC_KAMPILYA` | Kāmpilya: Drupada's court and palace | 10 | 1A | AD-16-03, AD-17-29, AD-17-30, AD-17-31, AD-17-32, AD-17-33, AD-17-35, AD-17-36, AD-18-09, AD-18-10 |
 | `LOC_HASTINAPURA_CITY` | Hāstinapura city, gates and streets | 9 | 1A+1B | AD-12-07, AD-13-03, AD-13-07, AD-13-10, AD-14-13, AD-18-11, SA-07-12, SA-07-14, VA-01-01 |
 | `LOC_INDRAPRASTHA_HALL` | Indraprastha palace and first hall | 9 | 1A | AD-18-14, AD-18-16, AD-19-01, AD-19-02, AD-20-03, AD-20-05, AD-20-06, AD-20-07, SA-01-01 |
 | `LOC_TIRTHA_FORDS` | Tīrthas and river fords (montage plates) | 9 | 1A+1B | AD-19-03, AD-19-04, AD-20-02, VA-05-05, VA-06-05, VA-08-01, VA-09-04, VA-09-08, VA-10-04 |
@@ -68,7 +68,7 @@ Every one of the 716 cards is assigned to at least one set (checked by the scrip
 | `LOC_NIVATAKAVACHA` | The sea-fort and Hiraṇyapura | 2 | 1B | VA-20-04, VA-20-05 |
 | `LOC_ROADSIDE_CAMP` | Duryodhana's camp on the way home (the fast) | 2 | 1B | VA-27-10, VA-27-11 |
 | `LOC_UPAPLAVYA` | Upaplavya: the allies and the wedding | 2 | 1B | VI-12-04, VI-12-05 |
-| `LOC_HASTINAPURA_OUTSKIRTS_NEW` | Outside Hāstinapura: the well where the ball falls | 1 | 1A | AD-15-10 |
+| `LOC_HASTINAPURA_OUTSKIRTS` | Outside Hāstinapura: the well where the ball falls | 1 | 1A | AD-15-10 |
 | `LOC_STOREROOM` | The ghee-pot store (the 101 pots) | 1 | 1A | AD-13-08 |
 | `LOC_PALACE_GROUNDS` | Palace grounds where the boys play | 1 | 1A | AD-15-02 |
 | `LOC_PALACE_KITCHEN` | The dining room (eating in the dark) | 1 | 1A | AD-15-14 |
@@ -80,6 +80,7 @@ Every one of the 716 cards is assigned to at least one set (checked by the scrip
 | `LOC_GANDHARA` | Gāndhāra palace (the blindfold) | 1 | 1A | AD-13-03 |
 | `LOC_MADRA_NEW` | Madra court (Mādrī bought from Śalya) | 1 | 1A | AD-13-06 |
 | `LOC_CAMPA_GHAT` | Campā / the Gaṅgā where Adhiratha finds the basket | 1 | 1B | VA-32-07 |
+| `LOC_AHICCHATRA_NEW` | Drupada's hall as king of the northern Pañcālas (1.121.10; the insult). The CE does not name the city at 1.122; the city Arjuna wins, Ahicchatrā, goes to Droṇa (1.128.4, 17–18) | 1 | 1A | AD-15-09 |
 | `LOC_GANGA_SHALLOWS` | Gaṅgā shallows: the crocodile | 1 | 1A | AD-15-18 |
 | `LOC_BAKA_FOREST_NEW` | Baka's forest (the cart of food) | 1 | 1A | AD-16-26 |
 | `LOC_NAGA_PALACE` | Kauravya's nāga palace under the Gaṅgā | 1 | 1A | AD-19-03 |

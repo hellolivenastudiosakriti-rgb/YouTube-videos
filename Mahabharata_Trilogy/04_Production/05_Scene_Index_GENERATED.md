@@ -2,7 +2,7 @@
 
 | Part | Chapters | Runtime | Clips to generate (incl. auto alt-takes) | VO characters (ElevenLabs) |
 |---|---|---|---|---|
-| भाग १ — प्रतिज्ञा और सभा | 7 | 180 min 35 s | 1784 | 34,105 |
+| भाग १ — प्रतिज्ञा और सभा | 7 | 180 min 35 s | 1784 | 34,436 |
 | भाग २ — वन और शंख | 8 | 185 min 05 s | 1812 | 45,002 |
 | भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | 10 | 238 min 05 s | 2417 | 97,958 |
 | ट्रेलर (Trailer) | 1 | 2 min 54 s | 4 new + 64 film clips pulled | 0 new (25 lines cut from film takes) |
@@ -58,8 +58,8 @@
 | P1C03S03 | UNDERWATER / EXT. RIVERBANK — NIGHT — ELEVATION #2 | 1:15 | LOC_PRAMANAKOTI | BHM_A | 1.119.34–35 (Nāgaloka is NOT CE — App. I.72–73) | Dil ki dhadkan dheemi hoti hai… phir aankhein khulti hain. |
 | P1C03S04 | INT. A SLEEPING ROOM — NIGHT — THE SNAKES | 0:50 | LOC_HASTINAPURA_CHAMBERS | BHM_A CR_COBRA X_CHARIOTEER | 1.119.36–38 |  |
 | P1C03S05 | INT. DINING HALL — DAY — KĀLAKŪṬA | 1:15 | LOC_PALACE_KITCHEN | BHM_A YUY_A YUD_A ARJ_A DUR_A VID_B X_SERVANT | 1.119.39–43 | Zeher ki thaali — aur ek dushman ka bhai jo dost nikalta hai. |
-| P1C03S06 | EXT. PLAYING FIELD — THE BALL IN THE WELL | 1:45 | LOC_PALACE_GROUNDS | DRO_B YUD_A BHM_A ARJ_A DUR_A NAK_A SAH_A X_KAURAVA_BOYS | 1.122.12–20 | Ek dubla-patla brāhmaṇ hansta hai — aur saare raajkumaar chup. |
-| P1C03S07 | INT. BHĪṢMA'S HALL — DROṆA'S STORY AND HIS PRICE | 2:00 | LOC_HASTINAPURA_COURT | DRO_B BHS_C DRO_A DRU_A DRU_B KPI_A ASW_A ARJ_B YUD_B BHM_B DUR_B X_KAURAVA_BOYS | 1.121–1.122 (Aśvatthāman's cry 1.121.14; Drupada's insult 1.122.1–11, 38; the secret task 1.122.41–44) | Guru ek vachan maangta hai — sirf ek shishya haan kehta hai. |
+| P1C03S06 | EXT. OUTSIDE HĀSTINAPURA — THE BALL IN THE WELL | 1:45 | LOC_HASTINAPURA_OUTSKIRTS | DRO_B YUD_A BHM_A ARJ_A DUR_A NAK_A SAH_A X_KAURAVA_BOYS | 1.122.12–21 | Ek garib brāhmaṇ dheere se muskurata hai — aur saare raajkumaar chup. |
+| P1C03S07 | INT. BHĪṢMA'S HALL — DROṆA'S STORY AND HIS PRICE | 2:00 | LOC_HASTINAPURA_COURT | DRO_B BHS_C DRO_A DRU_A DRU_B KPI_A X_NEWBORN ARJ_A YUD_A BHM_A DUR_A X_KAURAVA_BOYS | 1.121.11–14; 1.122.22–44 (Aśvatthāman's birth 1.121.13–14; the oath 1.122.28–30; the insult 1.122.34; 1.122.38; the task in his heart 1.122.41–44) | Guru ek vachan maangta hai — sirf ek shishya aage aata hai. |
 | P1C03S08 | EXT. DROṆA'S ĀŚRAMA — THE FOREST BOY | 1:30 | LOC_DRONA_ASHRAMA LOC_SAL_FOREST | EKL_A DRO_C | 1.123.10–14, 21 | Jise guru ne thukra diya, woh mitti ke guru se seekhta hai. |
 | P1C03S09 | EXT. SAL FOREST — THE DOG AND SEVEN ARROWS | 1:30 | LOC_SAL_FOREST | EKL_A ARJ_B YUD_B BHM_B DUR_B X_SERVANT CR_DOG_HUNT | 1.123.15–25 | Ek kutta lautta hai — munh mein saat teer, khoon ki ek boond nahi. |
 | P1C03S10 | INT. DROṆA'S HUT — NIGHT — ARJUNA'S COMPLAINT | 1:00 | LOC_DRONA_ASHRAMA | ARJ_B DRO_C | 1.123.26–29 | Woh scene jo kisi TV version ne nahi dikhaya. |
@@ -455,4 +455,4 @@
 | TRAILER-SIL | 4 | 0:00 |
 | ElevenLabs SFX defined (of which seamless loops) | 144 (45) | — |
 | Voices defined (VOX) | 109 | — |
-| Dialogue + narration lines | 1356 | 177,065 characters for TTS/STS |
+| Dialogue + narration lines | 1356 | 177,396 characters for TTS/STS |
