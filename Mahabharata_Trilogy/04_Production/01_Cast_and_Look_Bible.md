@@ -237,7 +237,7 @@
 | SAH_I | CH_SAHADEVA | Mahāprasthāna | ~86 | P3 | full | P3C10 | white hair, bark garments |
 | DUR_A | CH_DURYODHANA | Bālaka | 12–13 | P1 | full | P1C02–P1C03 | sturdy watchful boy, black hair, fine cotton with gold edges, varied gold ornaments (1.117.15; added 20 Dec) |
 | DUR_B | CH_DURYODHANA | Yuvā | 17–22 | P1 | full | P1C03–P1C04 | beard coming in, red-and-black silk, gold armlets, mace |
-| DUR_C | CH_DURYODHANA | Yuvarāja (Sabhā era) | 23–36 | P1 | full | P1C04, P1C06–P1C07 | thick moustache and short beard, jewelled diadem, crimson-and-black silk, heavy gold ornaments |
+| DUR_C | CH_DURYODHANA | Yuvarāja (Sabhā era) | 23–36 | P1 | full | P1C06–P1C07 | thick moustache and short beard, jewelled diadem, crimson-and-black silk, heavy gold ornaments |
 | DUR_D | CH_DURYODHANA | Rājā (forest years, Udyoga) | 37–49 | P2,P3 | full | P2C01, P2C04–P2C08, P3C10 | moustache with grey, jewelled diadem, black-and-gold silk, a gold serpent ornament on the armlet |
 | DUR_E | CH_DURYODHANA | War | 50 | P3 | full | P3C01–P3C10 | bronze-scaled armour, huge iron mace on the shoulder, jewelled serpent banner with hundreds of bells |
 | KUN_A | CH_KUNTI | Kanyā | ~15 | P1 | full | P1C02 | slender girl, hair in a long braid, plain palace cotton |

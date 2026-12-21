@@ -83,9 +83,9 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P1C04_G | Drupada humbled | FLOW | military cue, then bitter quiet | 1:30 |
 | MUS_P1C04_H | Vidura's riddle | FLOW | suspense drones, whispered textures | 1:30 |
 | MUS_P1C04_I | A year in the lac house | FLOW | ticking suspense, low pulses | 2:00 |
-| MUS_P1C04_J | Storm night — six sleepers | FLOW | dread to dead silence before ignition | 2:00 |
+| MUS_P1C04_J | Windy night — six living beings (screenplay A16; "a fierce wind", not a storm, 1.136.9) | FLOW | dread to dead silence before ignition | 1:05 |
 | MUS_P1C04_K | Inferno and the run | FLOW | THM_BHIMA heroic run, massive percussion | 2:30 |
-| MUS_P1C04_L | Stars, false mourning | FLOW | THM_DHARMA with an elegy for Hastinapura | 1:30 |
+| MUS_P1C04_L | Hāstinapura mourns ("Today Pāṇḍu has died", 1.137.11); Vidura grieves little | FLOW | THM_DHARMA with an elegy for Hastinapura | 1:35 |
 | MUS_P1C05_A | Hiḍimba | FLOW | raw forest fight percussion | 1:30 |
 | MUS_P1C05_B | Hiḍimbā and Ghaṭotkaca | FLOW | wild tender cue, huge drums for the giant child | 1:00 |
 | MUS_P1C05_C | Baka | FLOW | comic march turning horrific | 1:30 |
@@ -440,6 +440,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | SFX_AMB_FISHER | Fisher village | EL | river village at night, nets creaking, water lapping, fire | 30s LOOP |
 | SFX_AMB_SATTRA | Snake-sacrifice pavilion | EL | great fire roaring, many priests murmuring, hissing far off | 30s LOOP |
 | SFX_AMB_STORM | Storm | EL | violent wind and rain storm | 30s LOOP |
+| SFX_AMB_GALE_NIGHT | Fierce wind at night (the lac house, 1.136.9) | EL | a fierce dry wind gusting at night around a timber house, shutters rattling, no rain, no thunder | 30s LOOP |
 | SFX_AMB_KITCHEN | Royal kitchen | EL | big kitchen, fires, pots, ladles | 30s LOOP |
 | SFX_AMB_UNDERWATER | Underwater | EL | deep underwater ambience | 30s LOOP |
 | SFX_AMB_HEAVEN | Heaven | EL | high, soft, airy ambience with faint distant music | 30s LOOP |

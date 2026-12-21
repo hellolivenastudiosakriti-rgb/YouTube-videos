@@ -23,7 +23,7 @@
 5. **Paheli (1:19:15, HOOK@80):** Rath; Bhīṣma ke pair "dukhiyon ki tarah" (1.133.1). Log peeche; Yudhiṣṭhira unhe ghar lautaata hai (1.133.13–17). Vidura, "jaise bina bole" (1.133.18, 26): poori paheli, CE ke shabdon mein, ek bhi khand kaate bina (1.133.19–23). Yudhiṣṭhira: "ऐसा ही हो" (1.133.26). Kuntī: "…वह हम नहीं जानते" (1.133.26). Yudhiṣṭhira: "विष और आग से सजग रहना… कोई मार्ग अनजाना न रहे… इंद्रियाँ जीतकर, पृथ्वी पाओगे… समझ गया" (1.133.28–29). Phālguna ka aathvaan din, Rohiṇī (1.133.30).
 
 **CE ki baatein jo is sequence ko badalti hain:**
-- **"Mleccha bhasha" yahan CE mein nahi.** 1.133.18 mein Vidura "प्राज्ञ, प्राज्ञ से… पहेली की भाषा जानने वाला" (*pralāpajñaḥ*) hai, aur Kuntī kehti hai "लोगों के बीच, जैसे बिना बोले" (1.133.26). "Mleccha-vāc" shabd CE mein baad mein aata hai, khodne waale ke munh se (1.135.6, A16). Ganguli yahan "Mlechchha tongue" likhta hai. Film: paheli Hindi mein, dheeme, logon ke beech; arth Kuntī ko aur hamein Yudhiṣṭhira se milta hai. (Agar Captain chahein ki paheli kisi alag bhasha mein ho, toh woh CE nahi, [DESIGN] hoga. Abhi Hindi; yeh CE ki ek aur gaanth hai, "Abhi dekhte hai" wali list mein.)
+- **"Mleccha bhasha" 1.133 mein nahi, par 1.135.6 mein hai.** 1.133.18 mein Vidura "प्राज्ञ, प्राज्ञ से… पहेली की भाषा जानने वाला" (*pralāpajñaḥ*) hai, aur Kuntī kehti hai "लोगों के बीच, जैसे बिना बोले" (1.133.26). Wahi baat baad mein khodne wala "म्लेच्छ-वाणी" (*mlecchavācā*) kehta hai (1.135.6, A16): toh "mleccha vāṇī" ka CE aadhaar hai. Woh kaun si boli thi (koi videshi bhasha ya gupt boli), CE nahi batata. Ganguli yahan "Mlechchha tongue" likhta hai. Film: paheli Hindi mein, dheeme, logon ke beech; arth Kuntī ko aur hamein Yudhiṣṭhira se milta hai. (Agar Captain chahein ki paheli kisi alag boli mein ho, toh woh boli [DESIGN] hogi, kyunki CE use naam nahi deta. Abhi Hindi; yeh CE ki gaanth hai, "Abhi dekhte hai" wali list mein.)
 - **Saahi, siyaar nahi.** "साही की शरण पाकर, आग से छूट सकता है" (*śvāvic-charaṇa*, 1.133.22). Ganguli: "jackal (having many outlets)"; "kai raaste" Ganguli ka bracket hai.
 - **"Ghar jalne waali cheezon se bana hai" Yudhiṣṭhira nahi kehta.** CE: "विष और आग से सजग रहना… कोई मार्ग अनजाना न रहे… इंद्रियाँ जीतकर, पृथ्वी पाओगे" (1.133.28–29).
 - **Yudhiṣṭhira Vidura ko seedhe "samajh gaya" nahi kehta.** CE mein woh "ऐसा ही हो" kehta hai (Kuntī ke shabdon mein, 1.133.26), aur Kuntī ko batata hai ki usne "समझ गया" (*vijñātam*) kaha tha (1.133.29). Seedha "jñātam" star *1459 hai. Film: Vidura ko "ऐसा ही हो"; Kuntī ko "समझ गया".
@@ -374,7 +374,7 @@ Every spoken line, with its verse. The Sanskrit is quoted only as a pāda for fi
 - *rāsabha* (1.132.7, 18): an ass. Hindi "गधा". Ganguli: mules.
 - *catuḥśāla* (1.132.8): a house of four halls round a court. Hindi "चार-शाला भवन".
 - *ārtavat* (1.133.1): "as men in pain". Hindi "दुखियों की तरह".
-- *pralāpajña* (1.133.18): "knower of riddling (obscure) speech". The CE says *mlecchavācā* only at 1.135.6 (A16).
+- *pralāpajña* (1.133.18): "knower of riddling (obscure) speech". The digger later calls the same words *mlecchavācā*, "mleccha speech" (1.135.6, A16); the CE does not say what speech it was.
 - *kakṣaghna*, *śiśiraghna* (1.133.20): "destroyer of brush (dry grass)", "destroyer of cold": both are fire. Hindi "सूखी घास और सर्दी का नाशक".
 - *adhṛti* (1.133.21): "without firmness". Hindi "बिना धैर्य वाला".
 - *anāpta* (1.133.22): "not one's own", not trusted. Hindi "जो अपने नहीं".

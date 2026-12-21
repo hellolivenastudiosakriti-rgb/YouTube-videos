@@ -400,7 +400,7 @@ This sequence is an intercut, in this order:
 - **The key line for Dhṛtarāṣṭra:** "This same thing turns in my own heart, but I don't reveal it because it is sinful" (1.130.12).
 - **Duryodhana reads the court** (1.130.16–18).
 - **HOOK@79 · Purocana's brief:** hemp, resin, clay mixed with ghee, oil and lac; "set fire at the door while they sleep in trust" (1.132.7–16).
-- **HOOK@80 · Vidura's riddle,** in riddling speech, "as if not saying it" (*pralāpajñaḥ*, 1.133.18; 1.133.26). It must be spoken exactly (1.133.19–23), and the audience decodes it with Kuntī (1.133.26–29). The CE's "mleccha speech" is at 1.135.6 (A16), not here.
+- **HOOK@80 · Vidura's riddle,** in riddling speech, "as if not saying it" (*pralāpajñaḥ*, 1.133.18; 1.133.26). It must be spoken exactly (1.133.19–23), and the audience decodes it with Kuntī (1.133.26–29). The CE calls the same words "mleccha speech" later, in the digger's mouth (1.135.6, A16).
 - **Notes from the screenplay (21 Dec):**
   - Karṇa and Śakuni's "many means" (1.129.2) are narration only: no plotting scene. Duryodhana's words to his father are 1.129.12–17 ("his son after him… we, living on others' food"); "Father, what will become of us?" was not in any text.
   - The invitation is the CE's: counsellors set on by Dhṛtarāṣṭra speak of the festival of Paśupati (1.131.2–4); Dhṛtarāṣṭra invites; Yudhiṣṭhira, knowing the king's wish and his own want of allies, says "So be it" (1.131.11). Dhṛtarāṣṭra's assent to Duryodhana has no words in the CE: he is silent, then acts.
@@ -413,14 +413,25 @@ This sequence is an intercut, in this order:
 - **Screenplay:** `../03_Screenplays/1A/A15_Sabha_ka_Vish.md` (v1, 21 Dec).
 
 **A16 · The lac house (1:21–1:30) → INTERVAL**
-- **HOOK@82:** the house "named Śiva". Yudhiṣṭhira smells fat, ghee and lac (1.134.11–13): "he has position, we have none; he has allies, we have none; he has a treasury, we have none" (1.134.19–28).
-- **HOOK@84:** the digger, and the date: the fourteenth night of the dark fortnight (1.135.4).
-- **A year passes** (1.136.1). Yudhiṣṭhira: "Burn the armoury, burn Purocana, and leave six living beings here" (1.136.4). The Niṣāda woman and her five sons sleep "more dead than alive" (1.136.7–8).
+- **HOOK@82:** the house "named Śiva, not auspicious" (1.134.11). Yudhiṣṭhira smells fat, and ghee mixed with lac (1.134.13–15). Bhīma: "let us go back" (1.134.18). Yudhiṣṭhira: stay, show no sign; "he has a place, we have none; he has allies, we have none; his treasury is great, ours is small" (1.134.19–28).
+- **HOOK@84:** Vidura's digger, and the date: the fourteenth night of the dark fortnight (1.135.4). The token: "mleccha speech… 'So be it'" (1.135.6). The burrow, its door level with the floor; Purocana lives at the door (1.135.16–18).
+- **A full year passes** (1.136.1). Yudhiṣṭhira: "Set fire to the armoury, burn Purocana, place six living beings here, and run unseen" (1.136.4). The Niṣāda woman and her five sons come by chance, "driven by time", and sleep "like the dead" (1.136.7–8).
   - The CE makes this deliberate and does not comment. The film must not soften it, and must not add a motive.
-- **SET@86 (10):** a windy night. Bhīma sets fire where Purocana sleeps, then the door, then all round (1.136.9–10). The tunnel. Bhīma carries all five (1.136.17–19).
-- **HOOK@88:** dawn ashes (1.137.1–8). Dhṛtarāṣṭra weeps: "Today my brother Pāṇḍu has died" (1.137.11).
-- **INTERVAL@90:** Vidura "grieved only a little, for he knew more" (1.137.16). The audience is left on that face, intercut with Bhīma marching south by the stars, all of them on his body (1.137.17–1.138.5).
-- **Not CE:** the boatman (App. 85); Dhṛtarāṣṭra "inwardly glad" (*1488).
+- **SET@86 (10):** a fierce wind at night (no storm). Bhīma sets fire where Purocana sleeps (1.136.9–10). The town wakes: "fie on Dhṛtarāṣṭra's mind" (1.136.11–13). The burrow; Bhīma carries all five and his mother (1.136.15–19).
+- **HOOK@88:** dawn ashes (1.137.1–9): the town curses Duryodhana, Dhṛtarāṣṭra, and Bhīṣma, Droṇa, Vidura and Kṛpa; six bodies; the digger covers the burrow. Dhṛtarāṣṭra weeps: "Today King Pāṇḍu has died" (1.137.11).
+- **INTERVAL@90:** Vidura "grieved only a little, for he knew more" (1.137.16); then, in the CE's order, the march south by the stars (1.137.17–1.138.8), to a dreadful forest where they cannot go on. The banyan (1.138.9) opens A17.
+- **Not CE:** "the door, then all round" (*1477); the boatman and the Gaṅgā crossing (App. 85, *1494); Dhṛtarāṣṭra "inwardly glad" (*1488); Bhīṣma told by Vidura (App. 86); Kuntī's "mother of five, yet thirst" (*1503).
+- **Notes from the screenplay (21 Dec):**
+  - Nine scenes, one location each, in the CE's order: the welcome (a new set, `LOC_VARANAVATA_TOWN`), the house, the digger, the six, the town wakes, the run, the ashes, Hāstinapura, south. No intercut: Hāstinapura (1.137.10–16) comes before the march (1.137.17), as in the text.
+  - Bhīma sets one fire, where Purocana sleeps, who lives at the door (1.136.9; 1.135.18). The armoury fire is in the plan only (1.136.4). "The door, then all round, then the tunnel" is star *1477.
+  - The six: the film shows the plan (1.136.4), the chance (1.136.7) and the bodies (1.137.7), and no reaction from anyone. Ganguli's "let us, six persons, fly" misreads 1.136.4.
+  - "Mleccha speech" is the CE's word at 1.135.6, in the digger's mouth; what speech it was, the CE does not say (a CE knot; A15 gives the riddle in Hindi).
+  - Bhīma carries his mother on his shoulder in the run (1.136.18) and on his back over the banks (1.138.5); he breaks trees "with force" (1.136.19), not "with his breast" (Ganguli).
+  - No boat, no Gaṅgā, no banyan at the tunnel's end (App. 85; *1494; *1483). The CE does not say where the burrow opens.
+  - Duryodhana is among the crying Kauravas (`DUR_B`, no close-up); "mourning on the outside" is not in the CE. The tawny-yellow eyes are moved out (Hiḍimba comes after 1.138.9).
+  - Production `P1C04` S18–S21 become S18–S26; the chapter grows by two minutes, so P1C05–P1C07 shift by 2:00.
+  - Trims for time (1.134.15ab, 16–17, 21–22, 25; 1.135.3, 5, 9–12, 14; 1.137.13cd–14, 21) are kept whole for the OTT version.
+- **Screenplay:** `../03_Screenplays/1A/A16_Lakshagriha.md` (v1, 21 Dec).
 
 ### Act IV · Draupadī (1:30–2:22)
 
@@ -657,6 +668,8 @@ Each name card appears the first time the character is seen as an adult or on a 
 | Drupada | A11 young; A14 king | The insult; then captured | द्रुपद · पांचाल | — |
 | Ekalavya | A12 · AD-15-15 | Seven arrows in the dog's mouth | एकलव्य · निषाद | Black deerskin, dirt-smeared (1.123.15–19) |
 | Purocana | A15 · AD-16-07 | Takes the brief, by the right hand (1.132.2) | पुरोचन | The cart yoked with asses (1.132.7, 18) |
+| Vidura's digger | A16 · AD-16-10 | "I am sent by Vidura" (1.135.2) | खनक · विदुर का मित्र | Earth-caked hands; the token: "mleccha speech… 'So be it'" (1.135.6) |
+| The Niṣāda woman and her five sons | A16 · AD-16-11 | Come to the feast by chance, "driven by time" (1.136.7) | — (no name card: the CE gives no name) | — |
 | Hiḍimbā, Ghaṭotkaca | A17 | — | हिडिम्बा · घटोत्कच | — |
 | Draupadī, Dhṛṣṭadyumna | A19 · AD-17-04/05 | Rise from the fire and the altar | कृष्णा · याज्ञसेनी / धृष्टद्युम्न | Blue-lotus fragrance; blue curling hair (1.155.41–43) / innate armour |
 | Dhaumya | A20 · AD-17-15 | Becomes the priest | धौम्य | Later: the kuśa and the sāmans of Yama (2.71.7) |

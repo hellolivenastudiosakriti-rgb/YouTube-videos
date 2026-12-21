@@ -1,4 +1,4 @@
-# P1C07 · द्यूत — भाग १, अध्याय ७ (≈153:05 – 181:50) · PART I CLIMAX — COMPILED CLIP PROMPTS (auto-generated)
+# P1C07 · द्यूत — भाग १, अध्याय ७ (≈155:05 – 183:50) · PART I CLIMAX — COMPILED CLIP PROMPTS (auto-generated)
 
 Paste each block into Google Flow. Attach the listed reference sheets as Ingredients. Line text is for lip-shape only; final voice = ElevenLabs (see _vo.csv).
 

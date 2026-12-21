@@ -1,6 +1,6 @@
-# P1C04 · रंगभूमि और लाक्षागृह — भाग १, अध्याय ४ (≈70:35 – 95:55)
+# P1C04 · रंगभूमि और लाक्षागृह — भाग १, अध्याय ४ (≈70:35 – 97:55)
 **Logline:** Ek ajnabi raja banta hai, ek boodha saarathi ro padta hai, ek maa chhipkar khush hoti hai — aur jo bhai jeet gaye the, unhe lākh ke ghar mein zinda jalane ki taiyaari hoti hai.
-**Chapter hook (end):** Hastinapura "mare hue" Pāṇḍavon ka shok manata hai — Vidura jalte aasmaan ko dekhta hai — aur door jungle ke andhere mein do peeli aankhein khulti hain.
+**Chapter hook (end, INTERVAL):** Hastinapura "mare hue" Pāṇḍavon ka shok manata hai — Vidura thoda hi rota hai, kyunki woh aur bhi jaanta hai (1.137.16) — aur andhere jungle mein Bhīma sabko uthaaye dakshin jaata hai, jab tak koi aage nahi chal sakta (1.138.8).
 
 ---
 
@@ -380,98 +380,212 @@
 
 ---
 
-## P1C04S18 · INT. "ŚIVA'S HOUSE", VĀRAṆĀVATA — THE SMELL · ⏱ 2:00
+## P1C04S18 · EXT. VĀRAṆĀVATA — THE WELCOME · ⏱ 0:40
+- **LOC:** LOC_VARANAVATA_TOWN (day; the gate, the homes, the lodging)
+- **CAST:** YUD_B, BHM_B, ARJ_B, NAK_B, SAH_B, KUN_C, PUR_A, X_CITIZEN, X_BRAHMIN
+- **CE:** 1.134.1–10
+- **HOOK:** Hazaaron log, mangal-vastuein — aur aage-aage Purocana.
+- **MUSIC:** MUS_P1C04_I (ticking suspense)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 8 | ING | X_CITIZEN | wide, the gate of Vāraṇāvata, noon | thousands come out in vehicles of many kinds, carts, chariots and litters, with every auspicious thing: water-jars, flowers, grain | L01 | crowd, far |
+| 02 | 8 | ING | YUD_B, BHM_B, ARJ_B, NAK_B, SAH_B, KUN_C, X_CITIZEN | MS, the crowd closing round | blessings of victory; Yudhiṣṭhira at the centre | L02 | crowd |
+| 03 | 8 | ING | YUD_B, BHM_B, ARJ_B, NAK_B, SAH_B, X_BRAHMIN, X_CITIZEN | quick cuts, door after door | the homes of brāhmaṇas, of officials and warriors, of vaiśyas and śūdras | L03 | — |
+| 04 | 8 | ING | PUR_A, YUD_B, KUN_C | MS, a lodging courtyard | Purocana leads; food, drink, fine beds, the best āsanas; townsmen in attendance | — | — |
+| 05 | 4 | INS | — | title card | "दस रातें" | — | — |
+
+**DIALOGUE**
+- L01 · VAI_A (V.O.) · VOX_00 · पांडवों का आना सुनकर, वारणावत की सारी प्रजा, शास्त्र के अनुसार हर मंगल-वस्तु लेकर, हज़ारों की संख्या में, तरह-तरह के वाहनों में, बड़े हर्ष से उनसे मिलने निकली। {CE 1.134.1–2}
+- L02 · VAI_A (V.O.) · VOX_00 · उनसे घिरा धर्मराज युधिष्ठिर देवता-सा चमका, जैसे अमरों के बीच वज्रधारी। {CE 1.134.4}
+- L03 · VAI_A (V.O.) · VOX_00 · वे ब्राह्मणों के घर गए, नगर के अधिकारियों और रथियों के घर, और वैश्यों और शूद्रों के घर भी। {CE 1.134.6–7}
+
+---
+
+## P1C04S19 · INT. "ŚIVA'S HOUSE", VĀRAṆĀVATA — THE SMELL · ⏱ 1:55
 - **LOC:** LOC_VARANAVATA (day)
-- **CAST:** YUD_B, BHM_B, PUR_A, MIN2_A, ARJ_B, NAK_B, SAH_B, KUN_C
-- **CE:** 1.134.12–30; 1.135.1–17 (miner's password 1.135.6; trapdoor 1.135.16–17)
-- **HOOK:** Diwar se aati ghee aur lākh ki gandh — aur raat mein ek mitti se sana ajnabi.
+- **CAST:** PUR_A, YUD_B, BHM_B, ARJ_B, NAK_B, SAH_B, KUN_C
+- **CE:** 1.134.11–28
+- **HOOK:** "Naam 'Shiv', par ashiv" — deewar se aati chārbi, ghee aur lākh ki gandh.
 - **MUSIC:** MUS_P1C04_I (ticking suspense)
 - **SFX:** SFX_TIMBER_GROAN
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | PUR_A, YUD_B, BHM_B | wide, a fine new mansion | Purocana shows them in with a smile | — | — |
-| 02 | 8 | F2V | YUD_B | ECU — he sniffs a wall | fat, ghee mixed with lac | — | — |
-| 03 | 8×3 | F2V | YUD_B, BHM_B | two-shot, whispering | the discovery | L01–L03 | — |
-| 04 | 8 | ING | MIN2_A, YUD_B | night, MS — a dirt-caked man at the door | the miner | L04 | — |
-| 05 | 8×2 | ING | MIN2_A | montage: a tunnel dug under the house; a trapdoor made flush with the floor | — | — | digging |
-| 06 | 8 | ING | YUD_B, BHM_B, ARJ_B, NAK_B, SAH_B | montage: hunting by day, learning every forest path | a year passes | L05 | — |
+| 01 | 8 | ING | PUR_A, YUD_B, BHM_B, ARJ_B, NAK_B, SAH_B, KUN_C | wide, a four-halled mansion: carved pillars, new shining walls, gold work | Purocana, smiling, shows them in; they enter with their goods | L01 | — |
+| 02 | 8 | F2V | YUD_B | ECU, he breathes at a wall | fat, ghee mixed with lac | — | — |
+| 03 | 8×3 | F2V | YUD_B, BHM_B | two-shot, whispering, alone | the house is made for fire | L02 | — |
+| 04 | 6 | F2V | BHM_B | MCU | go back | L03 | — |
+| 05 | 8×2 | F2V | YUD_B | MCU, low | stay, showing no sign | L04 | — |
+| 06 | 8×2 | F2V | YUD_B | CU | spies; place, allies, treasury | L05 | — |
+| 07 | 8×2 | F2V | YUD_B, BHM_B | two-shot | the paths; a burrow today | L06 | SFX_TIMBER_GROAN |
+| 08 | 4 | F2V | BHM_B | CU | he bows his head; the shine of the wall | — | — |
 
 **DIALOGUE**
-- L01 · YUD_B · VOX_05 · [whisper] सूँघो, सौम्य — चर्बी की गंध, लाख में मिला घी। यह भवन आग के लिए बना है। सन और राल, मूँज, बाँस — सब घी में भिगोया। {CE 1.134.13–14}
-- L02 · BHM_B · VOX_06 · [angry whisper] यदि यह आग का घर है, तो चलो — जहाँ पहले रहते थे, वहीं लौट चलें! {CE 1.134.18}
-- L03 · YUD_B · VOX_05 · [cold calm] नहीं। हम यहीं रहेंगे — बिना कुछ जताए। भागे, तो दुर्योधन हमें किसी और तरह मरवा देगा। बिल बनाएँगे। {CE 1.134.19–23}
-- L04 · MIN2_A · VOX_U17 · [gruff whisper] विदुर ने म्लेच्छ-वाणी में आपसे कुछ कहा था… और आपने "तथा" कहा था — यही मेरा विश्वास-चिह्न है। {CE 1.135.6}
-- L05 · VAI_A (V.O.) · VOX_00 · एक वर्ष — दिन में शिकार, रात में जागरण। पुरोचन को लगा, वे पूरा विश्वास करते हैं। {CE 1.135.18–1.136.1}
+- L01 · VAI_A (V.O.) · VOX_00 · दस रातें बीतने पर, पुरोचन ने उन्हें एक घर बताया — नाम 'शिव', पर अशिव। {CE 1.134.11}
+- L02 · YUD_B · VOX_05 · [whisper] सूँघो, सौम्य: चर्बी की गंध, और लाख में मिला घी। यह घर साफ़ आग के लिए बना है: सन और राल, मूँज, बल्वज, बाँस — सब घी में भीगा। …यह पापी पुरोचन, मेरे भरोसे में, मुझे जलाना चाहता है। {CE 1.134.13–15}
+- L03 · BHM_B · VOX_06 · [whisper] अगर आप इसे आग का घर मानते हैं, तो अच्छा है, जहाँ पहले रहते थे, वहीं लौट चलें। {CE 1.134.18}
+- L04 · YUD_B · VOX_05 · [calm, low] मुझे यही ठीक लगता है: हम यहीं रहें — सजग, बिना कोई चिह्न दिखाए — और यहाँ से निकलने का पक्का रास्ता खोजें। पुरोचन को हममें कोई चिह्न दिखा, तो वह जल्दी करेगा, और ज़बरदस्ती भी हमें जला देगा। {CE 1.134.19–20}
+- L05 · YUD_B · VOX_05 · और अगर हम जलने के डर से भागे, तो राज्य का लोभी सुयोधन हम सबको गुप्तचरों से मरवा देगा। उसके पास पद है, हमारे पास नहीं; उसके साथी हैं, हमारे नहीं; उसका कोष बड़ा है, हमारा छोटा। {CE 1.134.23–24}
+- L06 · YUD_B · VOX_05 · हम शिकार करते हुए इस धरती पर घूमें: भागते समय रास्ते हमें पता होंगे। और आज ही धरती में एक बिल बनाएँ, अच्छी तरह ढका; वहाँ छिपकर साँस लेंगे, तो आग हमें नहीं जलाएगी। …न पुरोचन जाने, न नगर का कोई। {CE 1.134.26–28}
 
 ---
 
-## P1C04S19 · INT. MANSION — STORM NIGHT — SIX SLEEPERS · ⏱ 2:15
-- **LOC:** LOC_VARANAVATA (storm night → inferno)
-- **CAST:** YUD_B, BHM_B, ARJ_B, NAK_B, SAH_B, KUN_C, NSD_A, PUR_A, X_NISHADA, X_BRAHMIN
-- **CE:** 1.136.1–14
-- **HOOK:** Yudhiṣṭhira yahan sant nahi — ek jeevit rehne wala hai. "Chhah prāṇī."
-- **MUSIC:** MUS_P1C04_J (dread → dead silence before ignition)
-- **AMB:** SFX_AMB_STORM
-- **SFX:** SFX_LAC_IGNITE, SFX_FIRE_INFERNO, SFX_HAHAKARA
+## P1C04S20 · INT. THE LAC HOUSE — NIGHT — VIDURA'S DIGGER · ⏱ 1:35
+- **LOC:** LOC_VARANAVATA (night; one lamp; a day cut at the moat)
+- **CAST:** MIN2_A, YUD_B, BHM_B, ARJ_B, NAK_B, SAH_B, KUN_C, PUR_A
+- **CE:** 1.135.1–21; 1.136.1
+- **HOOK:** Kṛṣṇa-paksha ki chaturdashi — aur ek pehchaan jo sirf ek jaanta hai.
+- **MUSIC:** MUS_P1C04_I (ticking suspense)
+- **SFX:** SFX_TIMBER_GROAN
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | F2V | PUR_A | MS, lamp | Purocana smiles, sure of them | — | SFX_AMB_STORM |
-| 02 | 8×2 | F2V | YUD_B | MCU, to his brothers in the dark | the plan | L01–L02 | — |
-| 03 | 8 | ING | KUN_C, X_BRAHMIN | MS | Kuntī's night-feast for brahmins and women | — | — |
-| 04 | 8 | ING | NSD_A, X_NISHADA | MS | a hungry Niṣāda woman and her five sons, driven by Time, eat, drink — and sleep like the dead in the inner hall | — | — |
-| 05 | 8 | F2V | YUD_B | CU at the threshold — he looks at them: six. No speech. He nods to Bhīma | — | — | silence |
-| 06 | 8 | F2V | BHM_B | MS, torch to the wall where Purocana sleeps, in a howling wind | — | L03 | SFX_LAC_IGNITE |
-| 07 | 8×2 | T2V | — | wide, 360-degree fire | resin and ghee ignite; lac drips like lava; the roar wakes the town | — | SFX_FIRE_INFERNO |
-| 08 | 8 | ING | X_CITIZEN | wide, townsfolk running | the citizens cry out | L04 | SFX_HAHAKARA |
+| 01 | 8 | ING | MIN2_A, YUD_B, KUN_C | night, a closed room, one lamp | a stranger with earth-caked hands, quick eyes, speaks in private | L01 | SFX_TIMBER_GROAN |
+| 02 | 8×2 | F2V | MIN2_A | MCU, low | the fourteenth night; the token | L02 | — |
+| 03 | 8×2 | F2V | YUD_B | MCU | no token needed; the armoury; free us | L03 | — |
+| 04 | 4 | F2V | MIN2_A | CU | the promise | L04 | — |
+| 05 | 8 | ING | MIN2_A | day, the moat; baskets of earth | in name clearing the moat, he digs a great burrow | — | digging |
+| 06 | 6 | INS | — | the floor at the centre of the house: a small door level with the ground, under a mat | the burrow's mouth, kept covered | — | — |
+| 07 | 4 | F2V | PUR_A | MS, his shadow at the house door | Purocana lives at the door | — | — |
+| 08 | 8 | ING | YUD_B, BHM_B, ARJ_B, NAK_B, SAH_B | montage: nights awake with bows, swords and a mace; days hunting, forest to forest | the year | L05 | — |
+| 09 | 4 | INS | — | title card | "एक पूरा वर्ष" | — | — |
+| 10 | 4 | F2V | PUR_A | CU, the house door behind | Purocana, glad | — | — |
 
 **DIALOGUE**
-- L01 · YUD_B · VOX_05 · [flat, decided] यह पापी पुरोचन समझता है हम पूरा भरोसा करते हैं। ठगने वाला ठगा गया — भागने का समय है। {CE 1.136.3}
-- L02 · YUD_B · VOX_05 · शस्त्रागार में आग लगाओ, पुरोचन को जलाओ — और यहाँ छह प्राणियों को रखकर हम अनदेखे निकल जाएँ। {CE 1.136.4}
-- L03 · VAI_A (V.O.) · VOX_00 · आधी रात, प्रचंड आँधी में — भीम ने वहाँ आग लगाई, जहाँ पुरोचन सोया था। {CE 1.136.9}
-- L04 · X_CITIZEN · VOX_CROWD · [shouting, horrified] दुर्योधन का काम है! धिक्कार धृतराष्ट्र की बुद्धि को — निर्दोष बालकों को जलवा दिया! {CE 1.136.11–13}
+- L01 · MIN2_A · VOX_U17 · [low] मुझे विदुर ने भेजा है। मैं खनक हूँ, बहुत कुशल। 'पांडवों का प्रिय काम करो' — आपके लिए क्या करूँ? {CE 1.135.2}
+- L02 · MIN2_A · VOX_U17 · कृष्ण-पक्ष की चतुर्दशी की रात, पुरोचन आपके इस भवन के द्वार पर आग लगाएगा। …और विदुर ने आपसे म्लेच्छ-वाणी में कुछ कहा था, पांडव, और आपने कहा था 'ऐसा ही हो' — यही मेरे विश्वास का कारण हो। {CE 1.135.4, 6}
+- L03 · YUD_B · VOX_05 · सौम्य, मैं तुम्हें विदुर का मित्र जानता हूँ — पवित्र, विश्वसनीय, प्रिय। उस ज्ञानी की ओर से पहचान-चिह्न की कोई ज़रूरत नहीं। …उस दुरात्मा का भरा-पूरा शस्त्रागार यहीं है; उसी से सटा, परकोटे के किनारे, यह बड़ा घर बना है — जिसका कोई उपाय नहीं। …पुरोचन के जाने बिना, हमें छुड़ाओ। {CE 1.135.7–8, 13, 15}
+- L04 · MIN2_A · VOX_U17 · ऐसा ही हो। {CE 1.135.16}
+- L05 · VAI_A (V.O.) · VOX_00 · भरोसा न करते, फिर भी भरोसा करते-से; खुश न होते, फिर भी खुश-से — पुरोचन को ठगते, वे बड़े दुख में रहे। नगर का कोई उन्हें न जान सका — सिवाय विदुर के उस मंत्री, उस श्रेष्ठ खनक के। {CE 1.135.20–21}
 
 ---
 
-## P1C04S20 · EXT. FOREST BEYOND THE MOAT — NIGHT — ELEVATION #4 "THE RUN" · ⏱ 1:15
-- **LOC:** LOC_FOREST_NIGHT (fire glow)
+## P1C04S21 · INT. THE LAC HOUSE — WINDY NIGHT — SIX LIVING BEINGS · ⏱ 1:05
+- **LOC:** LOC_VARANAVATA (a fierce wind at night → fire)
+- **CAST:** YUD_B, BHM_B, ARJ_B, NAK_B, SAH_B, KUN_C, X_BRAHMIN, X_CITIZEN, NSD_A, X_NISHADA, PUR_A
+- **CE:** 1.136.2–10
+- **HOOK:** "Chhah praani" — aur sanyog se, kaal ki preri, chhah log aa jaate hain. CE koi tippani nahi karta; film bhi nahi.
+- **MUSIC:** MUS_P1C04_J (dread → dead silence before ignition)
+- **AMB:** SFX_AMB_GALE_NIGHT
+- **SFX:** SFX_LAC_IGNITE, SFX_FIRE_INFERNO
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 8×2 | F2V | YUD_B, BHM_B, ARJ_B, NAK_B, SAH_B | MCU, to his brothers in the dark | the plan | L01 | — |
+| 02 | 8 | ING | KUN_C, X_BRAHMIN, X_CITIZEN | wide, the courtyard, rows of lamps, leaf plates | another night: Kuntī's feast for brāhmaṇas; the town's women eat, drink, take leave of her and go home | — | — |
+| 03 | 8 | ING | NSD_A, X_NISHADA | MS | a Niṣāda woman and her five sons, seeking food; wine; asleep on the floor of an inner room, close together, like the dead | L02 | — |
+| 04 | 4 | INS | NSD_A, X_NISHADA | the six asleep in lamplight; the camera holds; no one looks, no one reacts | — | — | silence |
+| 05 | 6 | F2V | PUR_A | MS, asleep by the house door; a fierce wind outside | — | — | SFX_AMB_GALE_NIGHT |
+| 06 | 6 | F2V | BHM_B | MS, a burning brand to a lac-plastered wall near the door | the fire, where Purocana sleeps | L03 | SFX_LAC_IGNITE |
+| 07 | 8 | T2V | — | wide, 360-degree fire | resin and ghee catch; lac melts and drips; the wind pulls the flames | — | SFX_FIRE_INFERNO |
+
+**DIALOGUE**
+- L01 · YUD_B · VOX_05 · [flat, decided] यह पापी पुरोचन समझता है कि हम पूरा भरोसा करते हैं। यह क्रूर ठगा गया है — मुझे लगता है, भागने का समय आ गया। शस्त्रागार में आग लगाकर, पुरोचन को भी जलाकर, यहाँ छह प्राणियों को रखकर, हम अनदेखे भाग चलें। {CE 1.136.3–4}
+- L02 · VAI_A (V.O.) · VOX_00 · संयोग से, उस भोज में, एक निषादी अपने पाँच पुत्रों के साथ भोजन माँगती आई — काल की प्रेरी। मदिरा पीकर, मतवाली, वह अपने सब पुत्रों के साथ उसी घर में सो गई — बेसुध, मरी हुई-सी। {CE 1.136.7–8}
+- L03 · VAI_A (V.O.) · VOX_00 · फिर, जब रात में प्रचंड हवा चल रही थी और लोग सो रहे थे, भीम ने वहाँ आग लगाई, जहाँ पुरोचन सोता था। {CE 1.136.9}
+
+---
+
+## P1C04S22 · EXT. THE LAC HOUSE — NIGHT — THE TOWN WAKES · ⏱ 0:35
+- **LOC:** LOC_VARANAVATA (inferno; the town at night)
+- **CAST:** X_CITIZEN
+- **CE:** 1.136.10–14
+- **MUSIC:** MUS_P1C04_K (inferno and the run)
+- **SFX:** SFX_HAHAKARA, SFX_FIRE_INFERNO
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 8 | ING | X_CITIZEN | wide, townspeople running toward the burning house | the heat and the roar wake the town | — | SFX_HAHAKARA |
+| 02 | 8×2 | ING | X_CITIZEN | faces lit by the flames; several voices | the townspeople | L01 | SFX_FIRE_INFERNO |
+| 03 | 6 | ING | X_CITIZEN | wide, the crowd standing all round the house | so they lament, all night | — | — |
+
+**DIALOGUE**
+- L01 · X_CITIZEN · VOX_CROWD · [several voices, horrified] दुर्योधन के भेजे इस पापी, कच्ची बुद्धि वाले ने, अपने ही नाश के लिए, यह घर बनवाया — और जलवाया! अरे, धिक्कार है धृतराष्ट्र की बुद्धि को, जो सही नहीं — जिसने पवित्र, बालक पांडवों को मंत्री से जलवा दिया! भाग्य से, यह महापापी भी जल गया — जिसने निर्दोष, भरोसा करने वाले नर-श्रेष्ठों को जलाया। {CE 1.136.11–13}
+
+---
+
+## P1C04S23 · EXT. FOREST BEYOND THE MOAT — NIGHT — ELEVATION #4 "THE RUN" · ⏱ 0:35
+- **LOC:** LOC_FOREST_NIGHT (fire glow far behind)
 - **CAST:** BHM_B, KUN_C, YUD_B, ARJ_B, NAK_B, SAH_B
 - **CE:** 1.136.15–19
 - **MUSIC:** MUS_P1C04_K (THM_BHIMA heroic run)
-- **SFX:** SFX_FOREST_FIRE, SFX_TIMBER_GROAN
+- **SFX:** SFX_TIMBER_GROAN
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | KUN_C, YUD_B, NAK_B, SAH_B | low, the tunnel mouth | they crawl out — Kuntī faint, the brothers sleep-dazed | — | — |
-| 02 | 8×2 | ING | BHM_B, KUN_C, NAK_B, SAH_B, YUD_B, ARJ_B | 120 fps tracking, STY_ACTION | Bhīma lifts his mother onto his shoulder, the twins onto his hips, takes Yudhiṣṭhira and Arjuna by the hands — and runs, breaking trees, tearing the ground with the speed of wind | L01 | SFX_TIMBER_GROAN |
+| 01 | 8 | ING | KUN_C, YUD_B, ARJ_B, NAK_B, SAH_B, BHM_B | low, a mouth in the ground among trees; fire glow far behind | they come out by the burrow, unseen, slow from lost sleep and fear | L01 | — |
+| 02 | 8×2 | ING | BHM_B, KUN_C, NAK_B, SAH_B, YUD_B, ARJ_B | 120 fps tracking, STY_ACTION | his mother on his shoulder, the twins on his hips, Yudhiṣṭhira and Arjuna by the hands; trees breaking, the earth splitting under his feet; wind-swift | — | SFX_TIMBER_GROAN |
+| 03 | 6 | ING | BHM_B, KUN_C, NAK_B, SAH_B, YUD_B, ARJ_B | wide, a line of broken trees behind him | gone into the dark | — | — |
 
 **DIALOGUE**
-- L01 · VAI_A (V.O.) · VOX_00 · माँ को कंधे पर, यमलों को कमर पर, दोनों भाइयों को हाथों से थामे — वायु के वेग से वह दौड़ा, पेड़ तोड़ता, धरती चीरता। {CE 1.136.18–19}
+- L01 · VAI_A (V.O.) · VOX_00 · नींद टूटने से और डर से, वे माँ के साथ तेज़ नहीं चल पा रहे थे। पर भयानक वेग और पराक्रम वाला भीमसेन सब भाइयों और माँ को उठाकर चला: माँ को कंधे पर, यमलों को कमर पर, दोनों बलवान पार्थों को हाथों से थामे — बलपूर्वक पेड़ तोड़ता, पैरों से धरती चीरता, वायु के वेग से। {CE 1.136.16–19}
 
 ---
 
-## P1C04S21 · EXT. FOREST CLEARING / INT. HASTINAPURA — DAWN · ⏱ 1:30
-- **LOC:** LOC_FOREST_NIGHT (moonlit clearing), LOC_HASTINAPURA_COURT (dawn mourning)
-- **CAST:** YUD_B, BHM_B, KUN_C, DHR_B, VID_B, DUR_C, X_COURTIER
-- **CE:** 1.137.1–2, 15–18
-- **HOOK:** (chapter end) Shahar sach maan leta hai. Vidura nahi. Aur jungle mein koi jaag raha hai.
-- **MUSIC:** MUS_P1C04_L (THM_DHARMA + elegy)
-- **SFX:** SFX_RAKSHASA_ROAR (far, final shot)
+## P1C04S24 · EXT. THE LAC HOUSE — DAWN — THE ASHES · ⏱ 0:50
+- **LOC:** LOC_VARANAVATA (dawn; smoking ashes)
+- **CAST:** X_CITIZEN, MIN2_A, X_SERVANT
+- **CE:** 1.137.1–9
+- **HOOK:** Chhah jale hue aakaar — aur peeche ek aadmi chupchaap bil par dhool daalta hai.
+- **MUSIC:** MUS_P1C04_L (Hāstinapura mourns; south by the stars)
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | F2V | YUD_B | MS, he looks up | stars; he points south — the payoff of the riddle | L01 | — |
-| 02 | 8 | ING | X_CITIZEN | wide, dawn | smoking ruins; six charred bodies | — | — |
-| 03 | 8 | ING | DHR_B, X_COURTIER | MS | Dhṛtarāṣṭra offers water "for the Pāṇḍavas"; the Kauravas wail | — | wailing |
-| 04 | 6 | F2V | DUR_C | CU | Duryodhana's face, mourning on the outside | — | — |
-| 05 | 8 | F2V | VID_B | CU | Vidura grieves only a little — because he knows; one look at the burning sky | L02 | — |
-| 06 | 6 | T2V | — | dark forest, slow push into blackness | two tawny-yellow eyes open in the dark | — | SFX_RAKSHASA_ROAR (distant) |
+| 01 | 8 | ING | X_CITIZEN | wide, dawn smoke; the town comes in haste and puts out the fire | the lac house burned, and Purocana: a shape under the ash at the door, no face | — | — |
+| 02 | 8×2 | ING | X_CITIZEN | several faces, angry | the townspeople | L01 | — |
+| 03 | 6 | ING | X_CITIZEN | MS, the ash cleared | six shapes under the ash, no faces: the Niṣāda woman and her five sons | — | silence |
+| 04 | 6 | F2V | MIN2_A | MS, behind the crowd | the digger, cleaning the house, covers the burrow with dust; no one sees | — | — |
+| 05 | 4 | ING | X_SERVANT | wide, a rider leaves through the smoke | word to Dhṛtarāṣṭra | — | — |
 
 **DIALOGUE**
-- L01 · YUD_B · VOX_05 · [quiet, breathless] दक्षिण… नक्षत्रों से दिशा। {CE 1.137.18}
-- L02 · VAI_A (V.O.) · VOX_00 · विदुर ने थोड़ा ही शोक किया… क्योंकि वह जानता था। {CE 1.137.16}
+- L01 · X_CITIZEN · VOX_CROWD · [several voices] ज़रूर यह पाप-कर्मी दुर्योधन का किया है, पांडवों के नाश के लिए! धृतराष्ट्र के जानते हुए ही, धार्तराष्ट्र ने पांडु के वारिसों को जलाया, इसमें संशय नहीं — उन्होंने उसे रोका नहीं। ज़रूर, शांतनु के पुत्र भीष्म भी धर्म पर नहीं चलते — न द्रोण, न विदुर, न कृप, न दूसरे कौरव। हम उस दुरात्मा धृतराष्ट्र को कहला भेजेंगे: 'तुम्हारी बड़ी इच्छा पूरी हुई — तुमने पांडवों को जला दिया!' {CE 1.137.3–6}
+
+---
+
+## P1C04S25 · INT. HASTINAPURA COURT — "TODAY PĀṆḌU HAS DIED" · ⏱ 0:45
+- **LOC:** LOC_HASTINAPURA_COURT (day; the hall's open court)
+- **CAST:** X_SERVANT, DHR_B, VID_B, DUR_B, X_KAURAVA_YOUTHS
+- **CE:** 1.137.9–16
+- **HOOK:** Sab rote hain. Ek chehra kam rota hai — kyunki woh aur bhi jaanta hai.
+- **MUSIC:** MUS_P1C04_L (Hāstinapura mourns; south by the stars)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 6 | ING | X_SERVANT, DHR_B | MS, a dust-covered messenger, bowing; his words not heard | the news | — | — |
+| 02 | 8×2 | F2V | DHR_B | MCU, the blind eyes wet | the lament | L01 | — |
+| 03 | 8 | ING | DHR_B, X_KAURAVA_YOUTHS, DUR_B | wide, the open court; water poured from a vessel; Duryodhana among the hundred, no close-up | the water offering, with his kin; all the Kauravas cry out | — | wailing |
+| 04 | 6 | F2V | VID_B | CU, still, among the crying faces | Vidura grieves only a little | L02 | — |
+
+**DIALOGUE**
+- L01 · DHR_B · VOX_02 · [broken] आज राजा पांडु मर गया — मेरा भाई, बड़ा दुर्लभ — अब जब वे वीर जल गए, और माँ के साथ, और भी। लोग जल्दी वारणावत नगर जाएँ; उन वीरों का, और कुंतिराज की उस बेटी का, सत्कार करवाएँ। उनके उजले, बड़े अस्थि-कर्म करवाएँ… {CE 1.137.11–13}
+- L02 · VAI_A (V.O.) · VOX_00 · सब कौरव शोक में डूबकर बहुत रोए। पर विदुर ने थोड़ा ही शोक किया — क्योंकि वह और भी जानता था। {CE 1.137.16}
+
+---
+
+## P1C04S26 · EXT. DEEP FOREST — NIGHT TO DUSK — SOUTH BY THE STARS · ⏱ 1:00
+- **LOC:** LOC_FOREST_NIGHT (a starry night; then a dreadful dusk, dark directions, unseasonal wind)
+- **CAST:** YUD_B, BHM_B, KUN_C, ARJ_B, NAK_B, SAH_B
+- **CE:** 1.137.17–23; 1.138.1–8
+- **HOOK:** (chapter end, INTERVAL) Hastinapura shok manaata hai; Vidura kam. Aur andhere jungle mein Bhīma sabko uthaaye dakshin jaata hai — jab tak koi aage nahi chal sakta.
+- **MUSIC:** MUS_P1C04_K (THM_BHIMA, slowing)
+- **AMB:** SFX_AMB_FOREST_NIGHT
+- **SFX:** SFX_TIMBER_GROAN
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 6 | T2V | — | a night sky full of stars | — | — | — |
+| 02 | 8 | ING | YUD_B, BHM_B, KUN_C, ARJ_B, NAK_B, SAH_B | wide, going fast, facing south; Yudhiṣṭhira looks up, then to one side | the path by the stars, into a deep forest | — | — |
+| 03 | 8×2 | F2V | YUD_B | MCU, tired, thirsty, blind with sleep | "take us up again" | L01 | — |
+| 04 | 8 | ING | BHM_B, KUN_C, YUD_B, ARJ_B, NAK_B, SAH_B | STY_ACTION, the wind of his thighs bending trees in flower and fruit | the march; the brothers grow faint | — | SFX_TIMBER_GROAN |
+| 05 | 6 | ING | BHM_B, KUN_C | wide, far-banked water crossed swimming; then a rough bank, his mother on his back | hidden, for fear of the Dhārtarāṣṭras | — | — |
+| 06 | 8 | ING | BHM_B, KUN_C, YUD_B, ARJ_B, NAK_B, SAH_B | wide, a dreadful forest at dusk; dark directions; unseasonal wind | they cannot go on | L02 | SFX_AMB_FOREST_NIGHT |
+| 07 | 4 | INS | — | darkness; wind | INTERVAL | — | — |
+
+**DIALOGUE**
+- L01 · YUD_B · VOX_05 · [exhausted] इससे कठिन क्या होगा? इस घने वन में हम दिशाएँ नहीं जानते, और चल भी नहीं सकते। …हमें फिर उठा लो, भारत, और पहले की तरह चलो: हममें तुम ही बलवान हो, सदा चलने वाली वायु की तरह। {CE 1.137.20, 22}
+- L02 · VAI_A (V.O.) · VOX_00 · साँझ को, वे वन के एक ऐसे भाग में पहुँचे जहाँ जड़ें, फल और पानी थोड़े थे — भयानक, क्रूर पक्षियों और पशुओं से भरा। साँझ भयानक हो गई; सारी दिशाएँ अंधेरी, बेमौसम हवाएँ। थकान, प्यास और बढ़ती नींद से दबे, वे आगे न जा सके। {CE 1.138.6–8}
 
 ---
 ### P1C04 — NOT-CE guardrails
-* Draupadī rangabhūmi mein nahi · Karṇa ko "sūtaputra" kehkar dhanush se rokne wala Draupadī-prasang yahan nahi (woh bhi NOT CE, *1827) · Drupada par "pehle Kaurava hare, phir Arjuna" — CE mein nahi (1.128.3–5: sab shishya saath) · Kanika ki kūṭnīti (App. I.81) nahi · Vidura ko Karṇa ka raaz pata nahi.
+* Draupadī rangabhūmi mein nahi · Karṇa ko "sūtaputra" kehkar dhanush se rokne wala Draupadī-prasang yahan nahi (woh bhi NOT CE, *1827) · Drupada par "pehle Kaurava hare, phir Arjuna" — CE mein nahi (1.128.3–5: sab shishya saath) · Kanika ki kūṭnīti (App. I.81) nahi · Vidura ko Karṇa ka raaz pata nahi. · Lākṣāgṛha: toofan nahi, prachand hawa (1.136.9) · "pehle darwaaza, phir chaaron or, phir surang" nahi (*1477): ek aag, jahan Purocana sota hai · Niṣādī Purocana ki jaasoos ya Kuntī ki sakhi nahi (*1474–*1476): sanyog se, kaal ki preri (1.136.7) · surang bargad tak nahi (*1483) · Vidura ka naavik, yantra-naav, Gaṅgā paar karna nahi (App. I.85, *1494) · Dhṛtarāṣṭra "andar se khush" nahi (*1488) · Bhīṣma ko Vidura ka batana nahi (App. I.86) · saath varsh ka haathi, Kuntī ka "paanch beton ki maa, phir bhi pyaasi" nahi (*1497, *1503) · Hiḍimba ki peeli aankhein yahan nahi (A17, 1.138.9 ke baad).

@@ -31,7 +31,8 @@ LOC_AHICCHATRA,अहिच्छत्रा (उत्तर पांचा�
 LOC_KAMPILYA,कांपिल्य (पांचाल),P1,"the Pāñcāla capital, ""best of cities"" (1.128.15): brick ramparts, Drupada's hall",day; dusk
 LOC_DRUPADA_ALTAR,द्रुपद की यज्ञवेदी,P1,"a great fire altar at night, priests Yāja and Upayāja, flames parting",night
 LOC_SVAYAMVARA_ARENA,"स्वयंवर-भूमि, कांपिल्य",P1,"a vast arena with tiered pavilions; high above, a golden target behind a rotating aerial machine with a small aperture; below, a stiff bow on a stand",day
-LOC_VARANAVATA,वारणावत — लाक्षागृह,P1,"a fine new mansion of timber, lac, resin and ghee-soaked thatch in Vāraṇāvata town, with a hidden tunnel and trapdoor, a moat around",day; storm night; inferno
+LOC_VARANAVATA_TOWN,वारणावत नगर,P1,"the adorned, crowded town of Vāraṇāvata (1.134.5): a great gate, streets of homes of all four orders, a lodging with a courtyard [DESIGN: added 21 Dec]",day
+LOC_VARANAVATA,वारणावत — लाक्षागृह,P1,"a fine new four-halled mansion of timber, lac, resin and ghee-soaked thatch, against the armoury at the edge of the rampart (1.135.13), a moat around (1.135.16); at its centre a hidden burrow mouth with a small door level with the floor (1.135.17)",day; night; a fierce wind at night; inferno; dawn ashes
 LOC_FOREST_NIGHT,घना वन (रात्रि),P1 P2,"a primeval forest at night, huge trees, moonlight, a clearing where the stars are visible",night; fire glow; moonlit
 LOC_EKACHAKRA,एकचक्रा नगरी,P1,"a small brahmin town, a poor house with a courtyard; outside, a rākṣasa's forest with bones",day
 LOC_GANGA_NIGHT,रात्रि में गंगा,P1,"the Gaṅgā at night, a gandharva chariot on the water",night
