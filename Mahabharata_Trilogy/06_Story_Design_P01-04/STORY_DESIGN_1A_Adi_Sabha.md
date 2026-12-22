@@ -655,6 +655,15 @@ This sequence is an intercut, in this order:
 - **The challenge:** "Human sacrifice has never been seen" (2.20). Fourteen days and nights (2.21.17–18). Kṛṣṇa: "A tired enemy should not be pressed fully" (2.21.20–21).
 - **SET@149:** Bhīma lifts him, whirls him a hundred times, breaks his back (2.22.5–6). A broken back, not a body torn in two: the tearing is *0256–*0258 and App. 8.
 - **QUIET@150:** the freed kings. Kṛṣṇa leaves in Jarāsaṃdha's Indra-chariot, Garuḍa on the banner (2.22).
+- **Not CE:** the eight boons (*0180); Jarā as house-goddess (*0185); the mace thrown to Mathurā (*0197–*0198); the drums broken (*0207–*0208); "silent till midnight" (*0221); maces and taunts (*0241–*0245); wrestling holds (App. I No. 7); fifteen days (*0249–*0250); Vāyu's help (*0251); a twig or reed split as a sign (*0252–*0253; App. I No. 8); the body torn in two and Bhīma's knee (*0256–*0258; Ganguli); the cremation (App. I No. 9).
+- **Notes from the screenplay (22 Dec):**
+  - Eight scenes, 5:00. 21 spoken lines, 103 pādas checked. No [BRIDGE].
+  - The birth is told by Kṛṣṇa as a 40-second shadow-play (`STY_INLAY`); Kṛṣṇa's voice also speaks Jarā's line inside his telling (2.17.3).
+  - In the CE the sign to Bhīma is in Kṛṣṇa's words, spoken "as if to rouse him" (2.21.19–21); Bhīma hears the opening (2.21.22). There is no twig.
+  - Kṛṣṇa drives the Pāṇḍavas out of Girivraja (*kṛṣṇasārathi*, 2.22.14–15): in the film, the first time he is their charioteer.
+  - Looks: `JRS_A` and `CH_JARASANDHA` lose the "seam" and "scars"; `JRK_A` is now in human form, bright as new gold (2.16.50). New looks `KRS_E`, `BHM_J`, `ARJ_K` (snātaka dress); new creatures `CR_INDRA_CHARIOT`, `CR_GARUDA`. `LOC_GIRIVRAJA` rewritten from the CE. Cue `MUS_P1C06_F` is now "Jarāsaṃdha" (2:30).
+  - Production `P1C06` S22–S23 (3:15) become S22–S29 (5:00). Old S24 onward are now S30 onward; the chapter grows by 1:45 and P1C07 moves on by 1:45. The trailer refs move to S32 (the pool) and S33 (Śakuni).
+- **Screenplay:** `../03_Screenplays/1A/A28_Jarasandha.md` (v1, 22 Dec).
 
 **A29 · The four quarters (2:31–2:33)**
 - **The conquest montage:**
@@ -887,6 +896,9 @@ These cards are not in the theatrical cut, or appear there only as a mirror.
 | Kṛṣṇa fought Jarāsaṃdha eighteen times | *0158. The CE: "we could not destroy his army in three hundred years" (2.13.35) | SA-02-02 |
 | Khāṇḍava burns fifteen days | Six days | AD-21-19 |
 | Jarāsaṃdha torn into two halves | His back is broken | SA-02-10 |
+| Kṛṣṇa splits a twig or blade of grass as a sign to Bhīma | *0252–*0253; App. I No. 8. The CE: his words, "as if to rouse him" (2.21.19–21) | SA-02-09 |
+| The fight lasts fifteen days | *0249–*0250. The CE: from the first of Kārttika to the night of the fourteenth (2.21.17–18) | SA-02-09 |
+| The three break Girivraja's drums | *0207–*0208. The CE: the drums sound; they break the Caitya peak (2.19.15–19) | SA-02-07 |
 | Kṛṣṇa counting a hundred offences aloud | He kills mid-sentence | SA-04-11 |
 | "The son of a blind man is blind" | In no layer of the text | SA-05-01 |
 | Kṛṣṇa sends the saris; 108 saris; her prayer | The garment multiplies; no agent is named | SA-06-15 |

@@ -5,7 +5,7 @@
 - **Film:** 1A प्रतिज्ञा. **Sequence:** A27, 2:22–2:26 (4 minutes). The start of the Sabhā Parva.
 - **Cards:** SA-01-01 to SA-01-05, SA-01-07, SA-02-01 to SA-02-04. (SA-01-06, the halls of the gods, 2.6–2.11.42, is the series mirror.)
 - **CE:** 2.1.1–19; 2.2.1–23; 2.3.1–34; 2.4.1–34; 2.5.1–116; 2.11.43–73; 2.12.1–40; 2.13.1–68; 2.14.1–20; 2.15.1–16; 2.16.1–9.
-- **Ganguli:** Sabhā Parva: I (2.1), II (2.2), III (2.3), IV (2.4), V (2.5), the end of XI and XII (2.11.43–73), XIII (2.12), XIV (2.13), XV (2.14), XVI (2.15–2.16.9).
+- **Ganguli:** Sabhā Parva: I (2.1), II (2.2), III (2.3), IV (2.4), V (2.5), the end of XI and XII (2.11.43–73), XIII (2.12), XIV (2.13), XV (2.14), XVI (2.15), the start of XVII (2.16.1–9).
 - **Beats from the Story Design:**
   - intensity per minute 4 5 7 6;
   - QUIET@142 (Maya's offer; Yudhiṣṭhira at the reins), SET@144 (the hall: the Kiṃkaras, the pond), HOOK@145 (Jarāsaṃdha; "policy, strength, victory"; "the ochre robe").
@@ -410,7 +410,7 @@ ACTION [CE 2.16.1–9]: वासुदेव अर्जुन के सा�
 The halls of the gods (2.6–2.11.42, SA-01-06) are the series mirror. Jarāsaṃdha's birth (2.16.10–2.17) opens A28.
 ## 5. Fact-check index (for the QR video)
 
-Every spoken line, with its verse. The Sanskrit is quoted only as a pāda for finding the verse. The English is a close gloss of what is spoken; "…" marks a cut. Ganguli (Sabhā Parva): 2.1 is I; 2.2 is II; 2.3 is III; 2.4 is IV; 2.5 is V; 2.11.43–73 is the end of XI and XII; 2.12 is XIII; 2.13 is XIV; 2.14 is XV; 2.15–2.16.9 is XVI.
+Every spoken line, with its verse. The Sanskrit is quoted only as a pāda for finding the verse. The English is a close gloss of what is spoken; "…" marks a cut. Ganguli (Sabhā Parva): 2.1 is I; 2.2 is II; 2.3 is III; 2.4 is IV; 2.5 is V; 2.11.43–73 is the end of XI and XII; 2.12 is XIII; 2.13 is XIV; 2.14 is XV; 2.15 is XVI; 2.16.1–9 is the start of XVII.
 
 | # | Speaker | Hindi (start) | CE | Sanskrit (pāda) | English gloss |
 |---|---|---|---|---|---|

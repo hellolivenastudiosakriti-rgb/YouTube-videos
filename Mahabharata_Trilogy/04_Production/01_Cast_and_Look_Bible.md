@@ -92,8 +92,8 @@
 | CH_SHRUTASENA | श्रुतसेन (10.8.57 में "श्रुतकीर्ति") | T3 | Sahadeva's son: fair, serious, straight hair | — | 1.213.78; in 10.8.57 the fifth son is called Śrutakīrti (1.90.82 even lists Śrutakīrti as Arjuna's son and Śrutakarman as Sahadeva's — the CE is not consistent; we follow 1.213 for the faces and use the name each passage uses) | — |
 | CH_AGNI | अग्नि | T2 | huge tawny-bearded brahmin whose skin shimmers like heat-haze, eyes like embers | flames for hair, red skin | 1.214–216; 17.1 | VOX_43 |
 | CH_MAYA | मय (असुर-शिल्पी) | T2 | small wiry asura architect, soot-dark skin, brilliant restless eyes | horns, fangs | 1.219; 2.1–3 | VOX_57 |
-| CH_JARASANDHA | जरासंध | T2 | massive scarred king of Magadha with a faint seam running down the centre of his body (joined by Jarā) | split body | "jarayā saṁdhito" 2.17.6 | VOX_58 |
-| CH_JARA_RAKSHASI | जरा (राक्षसी) | T3 | old rākṣasī, kindly-grotesque | — | 2.16 | — |
+| CH_JARASANDHA | जरासंध | T2 | massive king of Magadha, grown great in size and strength (2.17.7), broad-chested and long-armed (2.21.16), the body whole and one (*ekamūrtikṛte*, 2.16.40) [DESIGN: the face] | split body | "jarayā saṁdhito" 2.17.6 | VOX_58 |
+| CH_JARA_RAKSHASI | जरा (राक्षसी) | T3 | a rākṣasī who takes any form (2.16.38; 2.17.1); in human form bright as new gold, glowing like the heart of a lotus, like a goddess (2.16.47, 50–51) [DESIGN: the face] | — | 2.16–2.17 | — |
 | CH_MAGADHA_PRINCE | सहदेव (जरासंध-पुत्र) | T3 | young prince of Magadha, frightened | — | 2.22 | — |
 | CH_SHISHUPALA | शिशुपाल | T2 | handsome arrogant king with a sneering mouth | three eyes or four arms on the adult | 2.37–42 | VOX_59 |
 | CH_PRATIKAMIN | प्रातिकामी | T3 | anxious sūta messenger | — | 2.60; 2.67 | VOX_60 |
@@ -178,6 +178,7 @@
 | KRS_B | CH_KRISHNA | Mādhava (forest visits, envoy) | 38–48 | P2,P3 | full | P2C01, P2C07–P2C08, P3C07–P3C10 | thin moustache, close beard shadow, black curls with one gold pin, royal yellow silk with a dark-blue border, gold armlets, a single pearl string |
 | KRS_C | CH_KRISHNA | Pārthasārathi (charioteer) | ~49 | P1,P2,P3 | full | P1C01 (cold open), P2C08, P3C01–P3C07 | black curls tied back, dust on cheekbones, yellow silk girded tight for driving, light leather-and-bronze cuirass, leather wrist guards, white leather reins, braided whip; Pāñcajanya (white seashell conch) at the belt |
 | KRS_D | CH_KRISHNA | Elder Vāsudeva (Mausala) | ~85 | P3 | full | P3C10 | lean and still upright, white hair and short white beard, skin still sapphire-dark, faded yellow silk, simple gold earrings, serene tired eyes |
+| KRS_E | CH_KRISHNA | Snātaka (Girivraja) | ~34 | P1 | full | P1C06 | in the dress of a bright brāhmaṇa snātaka (2.18.22); at Girivraja, garments of bright colours, a garland, polished earrings, arms bright with sandal and aguru, no weapon (2.19.21, 24, 26) [DESIGN beyond that] |
 | ARJ_A | CH_ARJUNA | Bālaka | 11–12 | P1 | full | P1C02–P1C03 | slim dark boy, hair in a side knot, white cotton lower garment, small bow |
 | ARJ_B | CH_ARJUNA | Śiṣya (Droṇa's pupil) | 16–19 | P1 | full | P1C03–P1C05 | beardless youth, hair in a high knot with a white band, white cotton lower garment, leather guards on both forearms, bow |
 | ARJ_C | CH_ARJUNA | Vipra disguise | 21–22 | P1 | full | P1C05 | wispy young beard, matted locks tied up, black deerskin upper wrap, bark-cloth lower garment [CE 1.144.3: *jaṭā*, bark and skins]; sacred thread [DESIGN] |
@@ -188,6 +189,7 @@
 | ARJ_H | CH_ARJUNA | Kirīṭī (war) | 48–49 | P1,P2,P3 | full | P1C01 (cold open), P2C06 (after reveal), P2C08, P3C01–P3C08 | short beard with first grey at the temples, white cloth tied over the hair under the gold diadem, bronze-scaled armour over quilted cotton, two great quivers, Gāṇḍīva; Devadatta conch |
 | ARJ_I | CH_ARJUNA | Rāja (Upaplavya / Hastinapura) | 48–55 | P2,P3 | full | P2C06–P2C07, P3C09–P3C10 | trimmed beard with grey at the temples, gold diadem, white wild-silk garments with a gold border, gold armlets |
 | ARJ_J | CH_ARJUNA | Vṛddha | ~85 | P3 | full | P3C10 | white beard and hair, lean, slightly stooped, bark-cloth garments, Gāṇḍīva now heavy in his hands |
+| ARJ_K | CH_ARJUNA | Snātaka (Girivraja) | ~34 | P1 | full | P1C06 | in the dress of a bright brāhmaṇa snātaka (2.18.22); at Girivraja, garments of bright colours, a garland, polished earrings, arms bright with sandal and aguru, no weapon (2.19.21, 24, 26); bowstring marks on the arms (2.19.39) [DESIGN beyond that] |
 | KRN_A | CH_KARNA | Śiśu (newborn) | newborn | P1 | creature | P1C02 | newborn boy with living golden armour grown on his chest like fine skin-scales and two softly glowing earrings — organic, not metal plates |
 | KRN_B | CH_KARNA | Kavacadhārī yuvā | 24–30 | P1 | full | P1C03–P1C05 | light stubble, hair loose to the shoulders, born-with golden armour covering chest and back like living gold scales that move with breath, two earrings of light on his face; plain white lower garment all through the arena, also after the consecration (his head wet, 1.127.2); red-and-gold Aṅga royal garments in later scenes [changed 21 Dec: the garments are DESIGN; crown and ornaments are star *1425, not shown] |
 | KRN_C | CH_KARNA | Aṅgarāja (mature, armoured) | 40–54 | P1,P2 | full | P1C07, P2C01, P2C04–P2C06 | short beard, hair tied back, the same living golden armour and earrings, crimson-and-gold Aṅga royal garments, gold armlets; bow Vijaya |
@@ -220,6 +222,7 @@
 | BHM_G | CH_BHIMA | Rāja | 48–55 | P2,P3 | full | P2C06–P2C07, P3C09–P3C10 | beard, red-and-gold silk, gold armlets |
 | BHM_H | CH_BHIMA | War | 49 | P1,P2,P3 | full | P1C01 (cold open), P2C08, P3C01–P3C02, P3C04–P3C08 | beard, bronze-scaled armour on a colossal frame, iron mace, lion banner |
 | BHM_I | CH_BHIMA | Mahāprasthāna | ~87 | P3 | full | P3C10 | still huge but slowed, white beard, bark garments |
+| BHM_J | CH_BHIMA | Snātaka (Girivraja) | ~34 | P1 | full | P1C06 | in the dress of a bright brāhmaṇa snātaka (2.18.22); at Girivraja, garments of bright colours, a garland, polished earrings, arms bright with sandal and aguru, no weapon (2.19.21, 24, 26); for the fight, bare-armed (2.21.10) [DESIGN beyond that] |
 | NAK_A | CH_NAKULA | Bālaka | ~11 | P1 | full | P1C02–P1C03 | beautiful fair boy, wavy hair, white cotton |
 | NAK_B | CH_NAKULA | Yuvā | 16–20 | P1 | full | P1C03–P1C05 | beardless, wavy hair tied loosely, white cotton, sword |
 | NAK_C | CH_NAKULA | Vipra disguise | ~20 | P1 | full | P1C05 | light beard, matted locks tied up, black deerskin, bark-cloth lower garment [CE 1.144.3]; sacred thread [DESIGN] |
@@ -351,8 +354,8 @@
 | UPP_SSN | CH_SHRUTASENA | — | ~21 | P3 | group:GRP_UPAPANDAVA | P3C07–P3C08, P3C10 | armour, sword |
 | AGN_A | CH_AGNI | — | ageless | P1,P3 | full | P1C05–P1C06, P3C10 | as a brāhmaṇa: tall as a great śāla tree, bright as molten gold, tawny, with a tawny beard, like the young sun, dark clothes (*kṛṣṇavāsā*), matted hair, a face like a lotus petal, blazing with energy [CE 1.214.30–31]; a faint heat-shimmer [DESIGN] |
 | MAY_A | CH_MAYA | — | ageless | P1 | full | P1C06 | soot-stained leather apron, measuring rods, bronze tools [DESIGN: the CE gives Maya no look] |
-| JRS_A | CH_JARASANDHA | — | ~55 | P1 | full | P1C06 | wrestler's loincloth, oil, scars, the seam |
-| JRK_A | CH_JARA_RAKSHASI | — | ageless | P1 | single | P1C06 | ragged forest dress |
+| JRS_A | CH_JARASANDHA | — | ~55 | P1 | full | P1C06 | king of Magadha in silk, a crown that he takes off before the fight, hair smoothed back (2.21.6); in the fight, bare-armed, arms his only weapons (2.21.10) [DESIGN beyond that] |
+| JRK_A | CH_JARA_RAKSHASI | — | ageless | P1 | single | P1C06 | in human form, bright as new gold (2.16.47, 50); in the film the reference for her shadow puppet (STY_INLAY) [DESIGN] |
 | MGP_A | CH_MAGADHA_PRINCE | — | ~20 | P1 | single | P1C06 | Magadha silk |
 | SHP_A | CH_SHISHUPALA | — | ~35 | P1 | full | P1C06 | royal Cedi silk, jewelled diadem |
 | PRK_A | CH_PRATIKAMIN | — | ~40 | P1 | single | P1C07 | messenger's plain cotton |
@@ -524,6 +527,8 @@
 | CR_GARUDA_BANNER | Kṛṣṇa's Garuḍa banner | P1,P3 | golden Garuḍa emblem on Kṛṣṇa's own chariot |
 | CR_FISH_TURTLE | Boiling lake life | P1 | dead fish and turtles floating |
 | CR_GARUDA_BIRDS | Garuḍa-birds at Khāṇḍava | P1 | great birds of Garuḍa's kind with vajra-like wings, beaks and claws, diving from the sky (1.218.19–20) |
+| CR_INDRA_CHARIOT | Jarāsaṃdha's chariot, once Indra's | P1 | the chariot Indra gave to Vasu, Vasu to Bṛhadratha, and so to Jarāsaṃdha (2.22.27); Indra and Viṣṇu rode it in the Tārakāmaya war (2.22.16); bright as molten gold, hung with nets of small bells, sounding like a thundercloud (2.22.17); divine horses fast as the wind (2.22.20); a god-made banner that never catches on trees, seen from a yojana, bright as a rainbow (2.22.21, 25) |
+| CR_GARUDA | Garuḍa on the banner | P1 | Garuḍa himself, eater of snakes, come when Kṛṣṇa thinks of him; he sits on the chariot's banner with the open-mouthed, loud-voiced beings of the banner; hard to look at, blazing like the midday sun (2.22.22–24) [DESIGN: his form] |
 | CR_ELEPHANT_INDRA | Indra's white elephant | P1 | a huge white elephant, Indra's mount at Khāṇḍava (*pāṇḍuraṁ gajam*, 1.218.28) |
 
 ---

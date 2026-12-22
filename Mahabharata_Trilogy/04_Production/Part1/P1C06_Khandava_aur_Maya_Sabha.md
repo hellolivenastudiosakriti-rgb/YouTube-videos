@@ -1,4 +1,4 @@
-# P1C06 · खांडव और मय-सभा — भाग १, अध्याय ६ (≈140:55 – 167:20)
+# P1C06 · खांडव और मय-सभा — भाग १, अध्याय ६ (≈140:55 – 169:05)
 **Logline:** Ek brāhmaṇ bhojan maangta hai aur kehta hai "mujhe Pāvak jaano"; Varuṇa Gāṇḍīva deta hai, aur Khāṇḍava jalta hai; usi aag se ek asur-shilpi bachta hai jo aisi sabha banata hai jismein paani farsh lagta hai aur farsh paani — aur usi sabha mein ek raja ka apmaan ek aisi aag jalata hai jo Khāṇḍava se bhi badi hogi.
 **Chapter hook (end):** Yudhiṣṭhira: *"sabhā mein lalkāra gaya, to main kabhi peechhe nahi hat-ta."* — ek bheri.
 
@@ -461,46 +461,180 @@
 
 ---
 
-## P1C06S22 · FLASH — A CROSSROADS — NIGHT — TWO HALVES (until A28) · ⏱ 0:15
-- **LOC:** LOC_GIRIVRAJA (a crossroads outside the inner palace gate; night)
-- **CAST:** JRK_A, X_NEWBORN
-- **CE:** 2.16.35–39; 2.17.1–6 (a placeholder: A28 writes this from the CE. The old line "two queens… joined" was a paraphrase and is gone)
-- **HOOK:** Chauraahe par ek navjaat ke do aadhe shareer, aur ek rākṣasī jo unhein uthaati hai.
+## P1C06S22 · INT. INDRAPRASTHA COUNCIL — DAY — "WHO IS THIS JARĀSAṂDHA?" (THE TWO HALVES) · ⏱ 0:40
+- **LOC:** LOC_INDRAPRASTHA_HALL (day; a shadow-play on the wall)
+- **CAST:** YUD_D, KRS_A, JRK_A, X_NEWBORN
+- **CE:** 2.16.10–51; 2.17.1–27 (the halves become one form 2.16.40; Jarā in human form, bright as new gold 2.16.47–51. NOT CE: the eight boons *0180; Jarā as house-goddess *0185; "I could eat Meru" *0186; the mace thrown to Mathurā *0197–*0198)
+- **HOOK:** Chauraahe par ek navjaat ke do aadhe shareer — aur ek raakshasi jo kehti hai: "मैं तो यहाँ बस निमित्त हूँ।"
+- **MUSIC:** MUS_P1C06_F (puppet-theatre strings)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 8 | F2V | YUD_D, KRS_A | MCU, the council | Yudhiṣṭhira asks; Kṛṣṇa begins | L01 | — |
+| 02 | 8 | INS | — | STY_INLAY — a king between two queens; a sage under a mango tree, a mango falling into his lap; two queens sharing one fruit | shadow play on the wall | — | puppet theatre |
+| 03 | 8 | INS | X_NEWBORN | STY_INLAY — two halves of a body, each with one eye, one arm, one foot; two nurses carry them out to a crossroads | shadow play on the wall | L02 | puppet theatre |
+| 04 | 8 | INS | JRK_A, X_NEWBORN | STY_INLAY — the rākṣasī brings the halves together; a whole child, fist in his mouth, roaring like a rain cloud; she, in human form, gives him to the king | shadow play on the wall | L03 | a child's roar |
+| 05 | 6 | F2V | KRS_A | CU, the shadow-play fading behind him | the name | L04 | — |
+
+**DIALOGUE**
+- L01 · YUD_D · VOX_05 · कृष्ण, कौन है यह जरासंध, कैसा बल, कैसा पराक्रम, जो तुम्हें, आग-जैसे को, छूकर भी पतंगे की तरह जला नहीं? {CE 2.16.10}
+- L02 · KRS_A (V.O.) · VOX_13 · [telling] …दोनों रानियों ने शरीर के दो टुकड़े जने। {CE 2.16.34}
+- L03 · KRS_A (V.O.) · VOX_13 · [telling, as Jarā] मैंने इन्हें जोड़ा, तो दैव से कुमार बन गया; तुम्हारे भाग्य से, महाराज। मैं तो यहाँ बस निमित्त हूँ। {CE 2.17.3}
+- L04 · KRS_A (V.O.) · VOX_13 · [telling] जरा ने उसे जोड़ा था; इसलिए वह जरासंध कहलाया। {CE 2.17.6}
+
+---
+
+## P1C06S23 · INT. COUNCIL → EXT. THE ROAD EAST — DAY — THREE SNĀTAKAS · ⏱ 0:30
+- **LOC:** LOC_INDRAPRASTHA_HALL (day), LOC_TIRTHA_FORDS (the rivers east: Gaṇḍakī, Sarayū, Gaṅgā, Śoṇa), LOC_GIRIVRAJA (Goratha hill)
+- **CAST:** KRS_A, YUD_D, BHM_D, ARJ_D, KRS_E, BHM_J, ARJ_K
+- **CE:** 2.18.1–30 (the snātaka dress 2.18.22; the road 2.18.26–30. NOT CE: *0200–*0201)
+- **HOOK:** Kṛṣṇa: "उसे प्राण-युद्ध से जीतना होगा।"
+- **MUSIC:** MUS_P1C06_F (a road pulse)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 8×2 | F2V | KRS_A, YUD_D | MCU | Kṛṣṇa: the time has come; give me Bhīma and Arjuna as a pledge | L01 | — |
+| 02 | 6 | F2V | YUD_D, BHM_D, ARJ_D | MS | Yudhiṣṭhira looks at their glad faces | L02 | — |
+| 03 | 6 | ING | KRS_E, BHM_J, ARJ_K | wide, travelling: three snātakas cross river after river, facing east; Goratha hill, and below it the city of Magadha | — | — | river water; wind |
+
+**DIALOGUE**
+- L01 · KRS_A · VOX_13 · हंस और डिम्भक गिर चुके; जरासंध के निधन का यह समय आ गया है। रण में उसे सब सुर-असुर भी नहीं जीत सकते; उसे प्राण-युद्ध से जीतना होगा। …भीमसेन और अर्जुन को जल्दी, धरोहर की तरह, मुझे सौंप दो। {CE 2.18.1–2, 7}
+- L02 · YUD_D · VOX_05 · [warm] न शौरि के बिना पार्थ, न पांडव के बिना शौरि। {CE 2.18.14}
+
+---
+
+## P1C06S24 · EXT./INT. GIRIVRAJA — DAY — "BY NO DOOR" · ⏱ 0:50
+- **LOC:** LOC_GIRIVRAJA (day)
+- **CAST:** KRS_E, BHM_J, ARJ_K, JRS_A, X_BRAHMIN, X_CITIZEN, CR_ELEPHANT_WAR
+- **CE:** 2.19.1–50 (the drums 2.19.15–16; the Caitya peak 2.19.17–19; the vow 2.19.31. NOT CE: the drums broken *0207–*0208; omens and a fast *0210–*0214; "silent till midnight" *0221; *0227)
+- **HOOK:** Jarāsaṃdha: "सच कहो, कौन हो तुम?" — Kṛṣṇa: "शत्रु के घर में बिना द्वार…"
+- **MUSIC:** — (the bull-hide drums only)
+- **SFX:** SFX_BHERI, SFX_MOUNTAIN_SHATTER, SFX_AMB_CITY, SFX_ELEPHANT_TRUMPET
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 6 | T2V | — | wide, from Goratha: five great hills with cool trees round the city; lodhra woods in flower | — | — | wind |
+| 02 | 6 | ING | X_CITIZEN | MS: three drums of bull-hide, strewn with flowers, sounding | — | — | SFX_BHERI |
+| 03 | 6 | ING | KRS_E, BHM_J, ARJ_K | low wide: the ancient Caitya peak, hung with garlands; three men strike it with their arms and throw it down | — | — | SFX_MOUNTAIN_SHATTER |
+| 04 | 6 | ING | JRS_A, X_BRAHMIN, CR_ELEPHANT_WAR | MS: the king on an elephant; priests carry fire round him | — | — | chant; SFX_ELEPHANT_TRUMPET |
+| 05 | 6 | ING | KRS_E, BHM_J, ARJ_K, X_CITIZEN | tracking: the market; they take garlands by force; the Māgadhas stare at their arms | — | — | SFX_AMB_CITY |
+| 06 | 8×2 | F2V | JRS_A | MCU: he rises to receive them, then sees their arms | his questions | L01 | — |
+| 07 | 8 | F2V | KRS_E | MCU, soft and deep | the door | L02 | — |
+
+**DIALOGUE**
+- L01 · JRS_A · VOX_58 · [slow, reading their arms] स्नातक-व्रती ब्राह्मण बाहर माला और लेप नहीं धारते। …तुम फूल पहने हो, भुजाओं पर प्रत्यंचा के निशान हैं, और ब्राह्मण होने का दावा करते हो। सच कहो, कौन हो तुम? सच ही राजाओं में शोभता है। …चैत्यक का शिखर तोड़कर, बिना द्वार के घुसे हो! {CE 2.19.38–41}
+- L02 · KRS_E · VOX_13 · [soft, deep] शत्रु के घर में बिना द्वार, मित्र के घर में द्वार से: सज्जन सदा ऐसे ही प्रवेश करते हैं; इसीलिए हमने द्वार छोड़ा। …शत्रु से हम पूजा नहीं लेते: यह हमारा सदा का व्रत है। {CE 2.19.49–50}
+
+---
+
+## P1C06S25 · INT. JARĀSAṂDHA'S HALL — DAY — "THE SLAUGHTER OF MEN HAS NEVER BEEN SEEN" · ⏱ 0:50
+- **LOC:** LOC_GIRIVRAJA (the king's hall; day)
+- **CAST:** KRS_E, BHM_J, ARJ_K, JRS_A, MGP_A, X_BRAHMIN
+- **CE:** 2.20.1–34; 2.21.1–9 (Sahadeva anointed 2.20.29; Brahmā's command 2.20.32–34; the crown 2.21.6. NOT CE: App. I Nos. 5–6; *0233–*0245)
+- **HOOK:** Kṛṣṇa: "मैं शौरि हृषीकेश हूँ… डटकर लड़ो, मागध; या सब राजाओं को छोड़ दो।"
 - **MUSIC:** —
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | JRK_A, X_NEWBORN | flash, night: at a crossroads, two halves of a newborn, wrapped; a rākṣasī lifts them | — | — | — |
-| 02 | 4 | ING | JRK_A, X_NEWBORN | CU: she brings the halves together; a whole child | — | — | a child's cry |
+| 01 | 8×2 | F2V | KRS_E, JRS_A | MCU, the two faces | Kṛṣṇa's charge and challenge | L01 | — |
+| 02 | 8 | F2V | JRS_A | CU | Jarāsaṃdha will not free them | L02 | — |
+| 03 | 6 | ING | JRS_A, MGP_A, X_BRAHMIN | MS | he orders his son anointed; a priest brings herbs | — | — |
+| 04 | 8 | F2V | JRS_A, BHM_J | MS, low: he takes off his crown, smooths his hair, rises | he chooses Bhīma | L03 | — |
+| 05 | 4 | ING | JRS_A, BHM_J, KRS_E | wide | he goes against Bhīma like Bali against Śakra; Bhīma, after counsel with Kṛṣṇa, comes on | — | — |
+
+**DIALOGUE**
+- L01 · KRS_E · VOX_13 · [level] …तुम राजाओं को पकड़कर रुद्र को भेंट चढ़ाना चाहते हो। मनुष्यों की बलि कभी देखी नहीं गई; फिर मनुष्यों से देव शंकर का यजन कैसे करना चाहते हो? …मैं शौरि हृषीकेश हूँ, ये दोनों वीर पांडव। डटकर लड़ो, मागध; या सब राजाओं को छोड़ दो। {CE 2.20.8, 10, 23–24}
+- L02 · JRS_A · VOX_58 · देवता के लिए लाए गए राजाओं को, कृष्ण, क्षत्रिय-व्रत को याद रखते हुए, मैं आज डर से कैसे छोड़ दूँ? {CE 2.20.27}
+- L03 · JRS_A · VOX_58 · [rising] भीम, मैं तुमसे लड़ूँगा: श्रेष्ठ से हारना भी अच्छा। {CE 2.21.7}
 
 ---
 
-## P1C06S23 · INT. GIRIVRAJA ARENA — FOURTEEN NIGHTS — ELEVATION #7 · ⏱ 3:00
-- **LOC:** LOC_GIRIVRAJA (days and nights)
-- **CAST:** KRS_A, BHM_D, ARJ_D, JRS_A, MGP_A, X_PRISONER_KING
-- **CE:** 2.20–2.22 (14th night 2.21.17–18; 2.22.2–8; NOT CE: the grass blade, tearing in two halves)
-- **MUSIC:** MUS_P1C06_F (NO music for the fight — one sting at the kill)
-- **SFX:** SFX_BONE_CRACK, SFX_BACK_BREAK, SFX_LAMP_GUTTER
+## P1C06S26 · EXT. GIRIVRAJA, A CLEARED PLACE — FOURTEEN DAYS AND NIGHTS · ⏱ 0:35
+- **LOC:** LOC_GIRIVRAJA (the fight, fourteen days and nights)
+- **CAST:** BHM_J, JRS_A, KRS_E, ARJ_K
+- **CE:** 2.21.10–23 (the first of Kārttika to the night of the fourteenth 2.21.17–18; "as if to rouse him" 2.21.19. NOT CE: wrestling holds App. I No. 7; fifteen days *0249–*0250; Vāyu *0251; a twig or reed split as a sign *0252–*0253, App. I No. 8)
+- **HOOK:** "थके शत्रु को… पीड़ा देना ठीक नहीं" — aur Bhīma chhidra pehchaan leta hai.
+- **MUSIC:** — (no music for the fight)
+- **SFX:** SFX_THIGH_SLAP
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | KRS_A, BHM_D, ARJ_D | three snātaka "brahmins" garlanded, sandal-pasted, break the war-drums on the city's sacred hill | — | drums splitting |
-| 02 | 8 | ING | JRS_A, KRS_A, BHM_D, ARJ_D | MS — they walk into Jarāsaṁdha's hall | he chooses Bhīma | L01 | — |
-| 03 | 8×3 | ING | JRS_A, BHM_D | STY_ACTION — skin-slaps, grunts, mud, cracking ribs; title cards "कार्तिक प्रतिपदा…" "तेरहवाँ दिन…" "चौदहवीं रात" | — | — | breath, slaps |
-| 04 | 8 | F2V | BHM_D | MCU, gasping | — | L02 | — |
-| 05 | 8 | F2V | KRS_A | MCU | — | L03 | — |
-| 06 | 8 | F2V | BHM_D, JRS_A | 120 fps | Bhīma lifts him overhead, whirls him a hundred times, slams him down and breaks his back across his knee — and roars | — | SFX_BACK_BREAK, LFE shock |
-| 07 | 6 | T2V | — | inserts | oil lamps shatter; in the city women clutch their bellies | — | SFX_LAMP_GUTTER |
-| 08 | 8 | ING | X_PRISONER_KING, MGP_A, KRS_A | wide | the captive kings freed; Jarāsaṁdha's son Sahadeva crowned | — | — |
+| 01 | 8×2 | ING | BHM_J, JRS_A | STY_ACTION — arms as weapons: pulling, dragging, knees, blows like falling rock; arms locked like iron bars; day, night, day | — | L01 | breath, slaps, SFX_THIGH_SLAP |
+| 02 | 6 | F2V | JRS_A | MCU, night: he stops, spent | — | — | breath |
+| 03 | 8 | F2V | KRS_E | MCU, as if to rouse Bhīma | — | L02 | — |
+| 04 | 4 | F2V | BHM_J | ECU: he has heard the opening | — | — | — |
 
 **DIALOGUE**
-- L01 · JRS_A · VOX_58 · [gravel] ब्राह्मण नहीं हो तुम… मैं इससे लड़ूँगा — इस बलवान से। {CE 2.21.3–8}
-- L02 · BHM_D · VOX_06 · [gasping] कृष्ण, इस पापी को अब जीवित छोड़ना ठीक नहीं। {CE 2.22.2}
-- L03 · KRS_A · VOX_13 · [command] भीम, जो दैवी बल तुममें है, जो वायु का बल है — वह आज जरासंध पर दिखाओ। {CE 2.22.4}
+- L01 · VAI_A (V.O.) · VOX_00 · कार्तिक मास के पहले दिन युद्ध शुरू हुआ; दिन-रात, बिना रुके, बिना थमे चलता रहा। …चौदहवीं रात को मागध थककर रुक गया। {CE 2.21.17–18}
+- L02 · KRS_E · VOX_13 · [as if to rouse him] थके शत्रु को, कौन्तेय, रण में पीड़ा देना ठीक नहीं; पूरा पीड़ित हो, तो वह प्राण ही छोड़ दे। …इसके साथ बराबर से, भुजाओं से लड़ो। {CE 2.21.20–21}
 
 ---
 
-## P1C06S24 · MONTAGE — "दिग्विजय" · ⏱ 0:40
+## P1C06S27 · EXT. GIRIVRAJA — THE FOURTEENTH NIGHT — THE BROKEN BACK · ⏱ 0:30
+- **LOC:** LOC_GIRIVRAJA (the fourteenth night; the royal gate at night)
+- **CAST:** BHM_J, JRS_A, KRS_E, ARJ_K, X_CITIZEN
+- **CE:** 2.22.1–10 (he breaks him at the back 2.22.6; "as if asleep" 2.22.10. NOT CE: torn in two *0256–*0258, App. I No. 8; Bhīma's knee, Ganguli)
+- **HOOK:** "क्या हिमालय फट गया? क्या धरती फट रही है?"
+- **MUSIC:** MUS_P1C06_F (one sting at the kill)
+- **SFX:** SFX_BACK_BREAK, SFX_EARTH_TREMOR
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 6 | F2V | BHM_J, KRS_E | two shot | Bhīma; Kṛṣṇa urges him | L01–L02 | — |
+| 02 | 8 | F2V | BHM_J, JRS_A | 120 fps: he lifts him high and whirls him a hundred times, bends him at the back, breaks him, and roars | — | — | SFX_BACK_BREAK; the roar; sting |
+| 03 | 6 | T2V | X_CITIZEN | wide, the city at night: people start up in terror; women hold their bellies | — | L03 | SFX_EARTH_TREMOR |
+| 04 | 6 | ING | KRS_E, BHM_J, ARJ_K | wide, the royal gate at night: the king laid there as if asleep; three figures walk away | — | — | silence |
+
+**DIALOGUE**
+- L01 · BHM_J · VOX_06 · [breathing hard] कृष्ण, इस पापी को अब और ढील देना मेरे लिए ठीक नहीं… {CE 2.22.2}
+- L02 · KRS_E · VOX_13 · [urging] भीम, जो तुम्हारा परम दैवी सत्त्व है, जो वायु का बल तुममें है, वह आज जरासंध पर हमें जल्दी दिखाओ। {CE 2.22.4}
+- L03 · VAI_A (V.O.) · VOX_00 · क्या हिमालय फट गया? क्या धरती फट रही है? भीमसेन की गर्जना से, मागधों ने यही समझा। {CE 2.22.9}
+
+---
+
+## P1C06S28 · EXT. GIRIVRAJA — NIGHT → DAWN — INDRA'S CHARIOT; THE FREED KINGS · ⏱ 0:40
+- **LOC:** LOC_GIRIVRAJA (the royal gate at night; the level ground at dawn)
+- **CAST:** KRS_E, BHM_J, ARJ_K, X_PRISONER_KING, X_CITIZEN, MGP_A, CR_INDRA_CHARIOT, CR_GARUDA
+- **CE:** 2.22.11–43 (Kṛṣṇa its driver 2.22.14–15; Garuḍa 2.22.22–24; Sahadeva anointed 2.22.41. NOT CE: *0259; App. I No. 9)
+- **HOOK:** Kṛṣṇa: "युधिष्ठिर राजसूय-क्रतु करना चाहते हैं… आप सब सहायता दें।"
+- **MUSIC:** MUS_P1C06_F (THM_KRISHNA in brass; then quiet strings)
+- **SFX:** SFX_CHARIOT_ROLL
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 8 | ING | KRS_E, BHM_J, ARJ_K, CR_INDRA_CHARIOT | low wide: Kṛṣṇa yokes Jarāsaṃdha's golden chariot and takes the reins; Bhīma and Arjuna mount as its two fighters; bells, a sound like thunder | — | — | SFX_CHARIOT_ROLL |
+| 02 | 8 | ING | CR_GARUDA, CR_INDRA_CHARIOT | the banner: Garuḍa comes and sits on it; too bright to look at | — | L01 | wind of great wings |
+| 03 | 8 | ING | X_PRISONER_KING, KRS_E | MS, dawn, level ground: the freed kings honour Kṛṣṇa | — | L02 | — |
+| 04 | 6 | F2V | KRS_E | MCU | the Rājasūya | L03 | — |
+| 05 | 4 | ING | MGP_A, KRS_E | MS | Sahadeva comes humbly; Kṛṣṇa gives him fearlessness and anoints him | — | — |
+
+**DIALOGUE**
+- L01 · VAI_A (V.O.) · VOX_00 · प्राणियों के लिए उसे देख पाना कठिन था; वह दोपहर के सूर्य-सा चमकता था… {CE 2.22.24}
+- L02 · X_PRISONER_KING (together) · VOX_CROWD · [grateful] जरासंध के घोर कुंड में, दुःख के कीचड़ में डूबते राजाओं का यह उद्धार तुमने आज किया। …हम क्या करें, पुरुषव्याघ्र? कहो; कितना भी कठिन हो, उसे किया हुआ ही समझो। {CE 2.22.32, 34}
+- L03 · KRS_E · VOX_13 · युधिष्ठिर राजसूय-क्रतु करना चाहते हैं। …उस यज्ञ के लिए आप सब सहायता दें। {CE 2.22.35–36}
+
+---
+
+## P1C06S29 · INT. INDRAPRASTHA — DAY — "BY GOOD FORTUNE" · ⏱ 0:25
+- **LOC:** LOC_INDRAPRASTHA_HALL (day)
+- **CAST:** KRS_A, BHM_D, ARJ_D, YUD_D, KUN_C, DRP_B, SUB_A, NAK_D, SAH_D, DHM_A, X_KING, CR_INDRA_CHARIOT
+- **CE:** 2.22.44–58 (NOT CE: App. I No. 10; Arjuna's conquests inserted here *0265–*0291)
+- **HOOK:** "इस तरह, महाबुद्धि जनार्दन ने पांडवों के हाथों… जरासंध को मरवाया।"
+- **MUSIC:** MUS_P1C06_F (quiet strings)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 8 | F2V | KRS_A, YUD_D | MCU | Kṛṣṇa's news | L01 | — |
+| 02 | 6 | ING | YUD_D, BHM_D, ARJ_D | MS | he embraces Bhīma and Arjuna | L02 | — |
+| 03 | 6 | ING | KRS_A, YUD_D, KUN_C, DRP_B, SUB_A, NAK_D, SAH_D, DHM_A, CR_INDRA_CHARIOT | wide | Kṛṣṇa takes leave of all and drives away in that chariot, bright as the young sun; they circle him | — | SFX_CHARIOT_ROLL |
+
+**DIALOGUE**
+- L01 · KRS_A · VOX_13 · [glad] सौभाग्य से बलवान जरासंध भीम के हाथों गिरा, और ये राजा बंधन से छूटे। सौभाग्य से भीमसेन और धनंजय कुशल हैं, बिना घाव के अपने नगर लौटे हैं। {CE 2.22.45–46}
+- L02 · VAI_A (V.O.) · VOX_00 · इस तरह, महाबुद्धि जनार्दन ने पांडवों के हाथों शत्रु जरासंध को मरवाया। {CE 2.22.51}
+
+---
+
+## P1C06S30 · MONTAGE — "दिग्विजय" · ⏱ 0:40
 - **LOC:** LOC_HIMALAYA (peaks), LOC_KURU_PLAIN (sunrise)
 - **CAST:** ARJ_D, BHM_D, SAH_D, NAK_D, X_KING
 - **CE:** 2.23–2.29
@@ -515,7 +649,7 @@
 
 ---
 
-## P1C06S25 · INT. MAYA SABHĀ — THE RĀJASŪYA — ŚIŚUPĀLA · ⏱ 3:15
+## P1C06S31 · INT. MAYA SABHĀ — THE RĀJASŪYA — ŚIŚUPĀLA · ⏱ 3:15
 - **LOC:** LOC_MAYA_SABHA (Rājasūya, packed)
 - **CAST:** BHS_C, SAH_D, KRS_A, SHP_A, YUD_D, X_KING
 - **CE:** 2.33–2.42 (birth signs 2.40.1–5; a hundred offences 2.40.22; last insult 2.42.20; discus 2.42.21; radiance 2.42.22–24; rain and quake 2.42.25; Kṛṣṇa leaves 2.42.55–60)
@@ -549,7 +683,7 @@
 
 ---
 
-## P1C06S26 · INT. MAYA SABHĀ — DAYS LATER — THE POOL · ⏱ 1:45
+## P1C06S32 · INT. MAYA SABHĀ — DAYS LATER — THE POOL · ⏱ 1:45
 - **LOC:** LOC_MAYA_SABHA (day, empty)
 - **CAST:** DUR_C, SHK_B, BHM_D, ARJ_D, NAK_D, SAH_D, YUD_D, X_SERVANT
 - **CE:** 2.43.1–14; 2.46.33–34 (laughers: servants, then Bhīma, Arjuna and the twins — NO Draupadī)
@@ -573,7 +707,7 @@
 
 ---
 
-## P1C06S27 · EXT. ROAD / INT. DHṚTARĀṢṬRA'S CHAMBER — THE LIE · ⏱ 3:00
+## P1C06S33 · EXT. ROAD / INT. DHṚTARĀṢṬRA'S CHAMBER — THE LIE · ⏱ 3:00
 - **LOC:** LOC_HASTINAPURA_ROAD (dusk), LOC_HASTINAPURA_CHAMBERS (one lamp)
 - **CAST:** DUR_C, SHK_B, DHR_B, VID_B
 - **CE:** 2.43.13–2.51 (Duryodhana's lie 2.46.27–31; Śakuni 2.44–2.45, 2.45.40)
@@ -605,7 +739,7 @@
 
 ---
 
-## P1C06S28 · INT. INDRAPRASTHA — NIGHT — THE INVITATION · ⏱ 1:30
+## P1C06S34 · INT. INDRAPRASTHA — NIGHT — THE INVITATION · ⏱ 1:30
 - **LOC:** LOC_INDRAPRASTHA_HALL (night)
 - **CAST:** VID_B, YUD_D, BHM_D, ARJ_D, DRP_B
 - **CE:** 2.52.11–16
@@ -628,4 +762,5 @@
 ### P1C06 — NOT-CE guardrails
 * Khāṇḍava mein Kṛṣṇa saarathi nahi — **do rath** (1.217.1) · Jarāsaṁdha: tinka cheerna / do tukde phenkna nahi · Sarovar par **Draupadī ki hansi nahi**, "andhe ka putra andha" nahi (2.43.6–9) · Duryodhana ka jhooth (2.46.30) jhooth hi dikhe — flashback mein Draupadī ko hansta mat dikhao.
 * Khāṇḍava (S01–S13): Agni ki bhookh ka kaaran (Śvetaki, Durvāsā, barah saal ghee) nahi (App. I 118; Śveta, Śvetaketu App. I 120–121) · vaanar "Hanumān" nahi (*2114–*2115) · "jo dekhe use jalaane ko aatur" vaanar nahi (Ganguli; CE: "मानो गरज रहा हो", 1.216.13) · dhanush "jal se uthta" nahi (CE: Varuṇa prakat hota hai, deta hai, 1.216.2–7) · "Sudarśana" naam nahi (*2117; CE: vajra ki naabhi wala cakra, 1.216.21) · Kṛṣṇa dhanush nahi chadhaata (App. I 119; CE: Arjuna khud, 1.216.18) · hiran ka parivaar nahi (CE: "कुछ ने बेटों को…", 1.217.6) · Aśvasena "dhuen se" nahi bhaagta (CE: maa nigalti hai, Indra ki hawa, 1.218.6–9) · Skanda aur uski shakti nahi (*2130–*2131) · pakshiyon ke bhajan film mein nahi (1.220–1.225.4 series mirror S14) · pandrah din nahi (*2138; CE: "पाँच और एक दिन", 1.225.15) · Pāśupata maangna nahi (*2159; CE: "जब महादेव प्रसन्न होंगे", 1.225.10; Ganguli "Madhava" galat) · "dhanush-rath tumhare" nahi (*2160) · Maya yahan sabha ki baat nahi karta (*2161; woh 2.1 mein).
-* Maya ki sabha aur Rājasūya ki yojana (S14–S21): Arjuna ka "upkaar ka mool nahi leta: mera vrat" nahi (*0010; CE: "ऐसे में तुमसे कुछ करवा नहीं सकूँगा", 2.1.6) · Maya Kṛṣṇa se seedhe nahi poochhta (*0012) · gadā "hazaar bhaar sone ki" nahi (*0030) · Devadatta "jiske naad se sab bhoot kaanpe" nahi, aur yahan shankh bajta nahi (*0034; CE: "सुंदर घोष वाला", 2.3.7) · Maya Arjuna ko vaanar-dhwaj ya dhwaj par Kiṃkara nahi deta (*0038–*0039) · daawat mein maans nahi (*0040–*0041) · Pāṇḍu "Indra-lok" mein nahi (CE: pitṛlok, 2.11.50) · "athaarah yuddh" nahi (*0158) · "hazaar aur aath raaja" nahi (*0163; CE: chhiyaasi aur chaudah, 2.14.19) · Virāṭa, Drupada, Sātyaki mantraṇa mein nahi (*0149–*0150) · Ganguli ke "five thousand cubits" aur "arrowy ears" nahi (CE: das hazaar kiṣku, seep-se kaan, 2.1.19, 2.3.26) · S22 (Jarāsaṃdha ka janm) A28 tak placeholder hai: koi bolne waali line nahi.
+* Maya ki sabha aur Rājasūya ki yojana (S14–S21): Arjuna ka "upkaar ka mool nahi leta: mera vrat" nahi (*0010; CE: "ऐसे में तुमसे कुछ करवा नहीं सकूँगा", 2.1.6) · Maya Kṛṣṇa se seedhe nahi poochhta (*0012) · gadā "hazaar bhaar sone ki" nahi (*0030) · Devadatta "jiske naad se sab bhoot kaanpe" nahi, aur yahan shankh bajta nahi (*0034; CE: "सुंदर घोष वाला", 2.3.7) · Maya Arjuna ko vaanar-dhwaj ya dhwaj par Kiṃkara nahi deta (*0038–*0039) · daawat mein maans nahi (*0040–*0041) · Pāṇḍu "Indra-lok" mein nahi (CE: pitṛlok, 2.11.50) · "athaarah yuddh" nahi (*0158) · "hazaar aur aath raaja" nahi (*0163; CE: chhiyaasi aur chaudah, 2.14.19) · Virāṭa, Drupada, Sātyaki mantraṇa mein nahi (*0149–*0150) · Ganguli ke "five thousand cubits" aur "arrowy ears" nahi (CE: das hazaar kiṣku, seep-se kaan, 2.1.19, 2.3.26).
+* Jarāsaṃdha (S22–S29): janm chhaaya-katha mein (STY_INLAY), Jarā "phate kapdon" mein nahi (CE: naye sone-si, 2.16.50), shareer par "seam" nahi (2.16.40) · aath vardaan nahi (*0180) · Mathurā tak gadā phenkna nahi (*0197) · bheriyaan nahi toottin, Chaitya ka shikhar toot-ta hai (*0208; 2.19.15–19) · "aadhi raat tak maun" nahi (*0221) · gadā se yuddh nahi, bhujaayein hi shastra (*0242; 2.21.10) · pandrah din nahi (*0249; CE: Kārttik pratipadā se chaudahvi raat, 2.21.17–18) · Vāyu se Bhīma ko bal nahi (*0251) · tinka/sarkanda cheerkar ishaara nahi (*0253, App. I 8) · ghutna peeth par nahi, do tukde nahi (Ganguli; *0256–*0258; CE: "पीठ पर मोड़कर तोड़ दिया", 2.22.6) · deepak nahi phootte (CE: Māgadh kaanpte hain, garbh girte hain — sirf darti striyaan dikhengi, 2.22.8) · antyeshti ki maang nahi (App. I 9).

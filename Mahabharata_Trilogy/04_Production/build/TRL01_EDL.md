@@ -32,16 +32,16 @@ Har PULL row film ka asli clip hai (SOURCE = film clip ID + take). Trailer ke li
 | 0:49.5–0:51.0 | 1.5 | TRL01S02-10 | `P1C05S25-04` | MCU — dark, calm: his eyes find five men among the brāhmaṇas, "like fires under ash" · **use:** the dark calm eyes finding five men "like fires under ash" | — | MUS_TRL_B: choir enters |
 | 0:51.0–0:52.5 | 1.5 | TRL01S02-11 | `P1C06S03-07` | low angle, slow — he bows to Agni and strings Gāṇḍīva with force · **use:** he draws the new bow | — | SFX_GANDIVA_TWANG = hit 5 |
 | 0:52.5–0:54.0 | 1.5 | TRL01S02-12 | `P1C06S10-02` | MS: the discus screams out; rākṣasas fall, smeared with fat and blood like clouds at dusk; it returns to his hand · **use:** the discus screams out of the burning forest and returns to his hand | — | SFX_DISCUS_ZING, SFX_FOREST_FIRE |
-| 0:54.0–0:55.5 | 1.5 | TRL01S02-13 | `P1C06S26-01` | wide, the empty hall — Duryodhana sees "water" on a crystal floor and hitches up his cloth — dry stone · **use:** the empty crystal hall, wide | — | MUS_TRL_B peak |
-| 0:55.5–0:56.5 | 1.0 | TRL01S02-14 | `P1C06S26-02` | MS — he steps onto "crystal" — a real pool; he goes in fully clothed · **use:** he steps where there is water | — | SFX_POOL_SPLASH; music stops dead |
-| 0:56.5–0:57.5 | 1.0 | TRL01S02-15 | `P1C06S26-04` | MS — Bhīma, Arjuna and the twins laugh too · **use:** the brothers laughing | — | laughter echoing in the empty hall |
-| 0:57.5–0:59.0 | 1.5 | TRL01S02-16 | `P1C06S26-08` | ECU — kindness hurts more · **use:** ECU — water dripping from his face; the laughter cuts out | — | silence |
+| 0:54.0–0:55.5 | 1.5 | TRL01S02-13 | `P1C06S32-01` | wide, the empty hall — Duryodhana sees "water" on a crystal floor and hitches up his cloth — dry stone · **use:** the empty crystal hall, wide | — | MUS_TRL_B peak |
+| 0:55.5–0:56.5 | 1.0 | TRL01S02-14 | `P1C06S32-02` | MS — he steps onto "crystal" — a real pool; he goes in fully clothed · **use:** he steps where there is water | — | SFX_POOL_SPLASH; music stops dead |
+| 0:56.5–0:57.5 | 1.0 | TRL01S02-15 | `P1C06S32-04` | MS — Bhīma, Arjuna and the twins laugh too · **use:** the brothers laughing | — | laughter echoing in the empty hall |
+| 0:57.5–0:59.0 | 1.5 | TRL01S02-16 | `P1C06S32-08` | ECU — kindness hurts more · **use:** ECU — water dripping from his face; the laughter cuts out | — | silence |
 
 ## TRL01S03 · ACT II — सभा — "जितम्" · ⏱ 0:35 · MUSIC MUS_TRL_C → MUS_TRL_S2 (1:18–1:25.5) → MUS_TRL_D
 
 | TC | DUR | CLIP | SOURCE | PICTURE | LINE | SOUND |
 |---|---|---|---|---|---|---|
-| 0:59.0–1:02.0 | 3.0 | TRL01S03-01 | `P1C06S27-02.2` | MCU, silky — the plan · **use:** the take with L04 — only its last sentence | L01 SHK_B: बिना युद्ध के उसकी सारी लक्ष्मी तुम्हारी। | SFX_DICE_RATTLE under his voice; MUS_TRL_C starts on "तुम्हारी" |
+| 0:59.0–1:02.0 | 3.0 | TRL01S03-01 | `P1C06S33-02.2` | MCU, silky — the plan · **use:** the take with L04 — only its last sentence | L01 SHK_B: बिना युद्ध के उसकी सारी लक्ष्मी तुम्हारी। | SFX_DICE_RATTLE under his voice; MUS_TRL_C starts on "तुम्हारी" |
 | 1:02.0–1:03.0 | 1.0 | TRL01S03-02 | `GFX` | **दो पक्ष** · Two sides | — | SFX_TRL_WHOOSH, SFX_TRL_BRAAM |
 | 1:03.0–1:05.5 | 2.5 | TRL01S03-03 | `P1C07S01-01` | wide, a new hall of timber pillars, smoke from lamps hanging in the air — packed kings; at the edges, like statues: Bhīṣma, Droṇa, Kṛpa, Vidura; the blind king forward on his seat · **use:** the timber hall, smoke hanging in the lamplight | — | SFX_AMB_COURT |
 | 1:05.5–1:06.5 | 1.0 | TRL01S03-04 | `P1C07S01-05` | CU, soft · **use:** the first soft "जितम्" | L02 SHK_B: जितम्। | SFX_DICE_CLACK on the beat |

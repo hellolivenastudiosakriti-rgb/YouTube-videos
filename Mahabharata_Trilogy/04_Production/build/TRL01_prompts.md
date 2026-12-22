@@ -28,14 +28,14 @@ Paste each block into Google Flow. Attach the listed reference sheets as Ingredi
 **TRL01S02-10** · PULL ← `P1C05S25-04` · screen 0:49.5–0:51.0 · generate it from `build/P1C05_prompts.md`, do not regenerate here · use: the dark calm eyes finding five men "like fires under ash"
 **TRL01S02-11** · PULL ← `P1C06S03-07` · screen 0:51.0–0:52.5 · generate it from `build/P1C06_prompts.md`, do not regenerate here · use: he draws the new bow
 **TRL01S02-12** · PULL ← `P1C06S10-02` · screen 0:52.5–0:54.0 · generate it from `build/P1C06_prompts.md`, do not regenerate here · use: the discus screams out of the burning forest and returns to his hand
-**TRL01S02-13** · PULL ← `P1C06S26-01` · screen 0:54.0–0:55.5 · generate it from `build/P1C06_prompts.md`, do not regenerate here · use: the empty crystal hall, wide
-**TRL01S02-14** · PULL ← `P1C06S26-02` · screen 0:55.5–0:56.5 · generate it from `build/P1C06_prompts.md`, do not regenerate here · use: he steps where there is water
-**TRL01S02-15** · PULL ← `P1C06S26-04` · screen 0:56.5–0:57.5 · generate it from `build/P1C06_prompts.md`, do not regenerate here · use: the brothers laughing
-**TRL01S02-16** · PULL ← `P1C06S26-08` · screen 0:57.5–0:59.0 · generate it from `build/P1C06_prompts.md`, do not regenerate here · use: ECU — water dripping from his face; the laughter cuts out
+**TRL01S02-13** · PULL ← `P1C06S32-01` · screen 0:54.0–0:55.5 · generate it from `build/P1C06_prompts.md`, do not regenerate here · use: the empty crystal hall, wide
+**TRL01S02-14** · PULL ← `P1C06S32-02` · screen 0:55.5–0:56.5 · generate it from `build/P1C06_prompts.md`, do not regenerate here · use: he steps where there is water
+**TRL01S02-15** · PULL ← `P1C06S32-04` · screen 0:56.5–0:57.5 · generate it from `build/P1C06_prompts.md`, do not regenerate here · use: the brothers laughing
+**TRL01S02-16** · PULL ← `P1C06S32-08` · screen 0:57.5–0:59.0 · generate it from `build/P1C06_prompts.md`, do not regenerate here · use: ECU — water dripping from his face; the laughter cuts out
 
 ## TRL01S03 · ACT II — सभा — "जितम्" · 0:35
 
-**TRL01S03-01** · PULL ← `P1C06S27-02.2` · screen 0:59.0–1:02.0 · generate it from `build/P1C06_prompts.md`, do not regenerate here · use: the take with L04 — only its last sentence
+**TRL01S03-01** · PULL ← `P1C06S33-02.2` · screen 0:59.0–1:02.0 · generate it from `build/P1C06_prompts.md`, do not regenerate here · use: the take with L04 — only its last sentence
 **TRL01S03-02** · GFX card — made in the edit over the title plate, not generated · screen 1:02.0–1:03.0 · “दो पक्ष” / Two sides
 **TRL01S03-03** · PULL ← `P1C07S01-01` · screen 1:03.0–1:05.5 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: the timber hall, smoke hanging in the lamplight
 **TRL01S03-04** · PULL ← `P1C07S01-05` · screen 1:05.5–1:06.5 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: the first soft "जितम्"

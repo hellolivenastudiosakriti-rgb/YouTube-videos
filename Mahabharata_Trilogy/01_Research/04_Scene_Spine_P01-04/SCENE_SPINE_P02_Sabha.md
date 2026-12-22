@@ -142,40 +142,58 @@ SA-06-09 · Title · TAG · CE ref
 - Film: A27.8 (2:25:27). Kṛṣṇa's answer as ACTION.
 
 **SA-02-05 · Jarāsaṃdha's birth: the two halves** · `EXT` (can be a short MAIN flashback) · CE 2.16.10–2.17
-- Yudhiṣṭhira asks who Jarāsaṃdha is (2.16.10).
-- King Bṛhadratha, two Kāśi wives, no son. The sage Caṇḍakauśika gives him a mango; the wives halve it and each bears half a body. The halves are left at a crossroads; the rākṣasī Jarā joins them; the child roars; Jarā returns him.
-- Lines (CE): Jarā: "I am only the instrument." The name: "joined by Jarā". Prophecy: he will see Rudra Mahādeva in person (2.17.19).
-- ⚠ Not CE: the eight boons (*0180); Jarā worshipped as house-goddess (*0185); the mace thrown 99 yojanas to Mathurā (*0197).
+- Lines (CE): Yudhiṣṭhira: "Kṛṣṇa, who is this Jarāsaṃdha, of what strength and valour, who touched you, who are like fire, and was not burnt like a moth?" (2.16.10).
+- King Bṛhadratha of Magadha marries the twin daughters of the king of Kāśi and promises to favour neither (2.16.16–17). No son. The sage Caṇḍakauśika, under a mango tree; a mango falls into his lap; the king gives the one fruit to both queens; they halve it (2.16.22–32).
+- Narration (CE), Kṛṣṇa telling: "…both bore two pieces of a body" (2.16.34). Each with one eye, arm and foot, half a belly, face and hip (2.16.35). Two nurses leave them at a crossroads; the rākṣasī Jarā brings them together; the child roars like a rain cloud (2.16.37–42). In human form, bright as new gold, she gives him back (2.16.47–51).
+- Lines (CE): Jarā (in Kṛṣṇa's telling): "When I joined them, by fate a prince came to be; by your fortune, great king. I am only the instrument" (2.17.3). Narration (CE): "Because he was joined by Jarā, he became Jarāsaṃdha" (2.17.6).
+- Caṇḍakauśika's prophecy: weapons of the gods will not hurt him; kings will perish against him like moths; he will see Rudra Mahādeva himself (2.17.13–19).
+- ⚠ Not CE: the eight boons (*0180); Jarā as the house-goddess painted on walls (*0185); "I could eat Meru" (*0186); the mace thrown ninety-nine yojanas to Mathurā (*0197–*0198). A seam on his body is not in the CE: the halves become one form (*ekamūrtikr̥te*, 2.16.40).
+- Film: A28.1 (2:26:00), the birth as a shadow-play (`STY_INLAY`) while Kṛṣṇa tells it.
 
 **SA-02-06 · Three snātakas set out** · `MAIN` · CE 2.18
-- "Haṃsa and Ḍibhaka are dead; he must be beaten hand to hand."
-- Lines (CE): Kṛṣṇa: "Policy in me, strength in Bhīma; give me Bhīma and Arjuna as a pledge."
-- They go in snātaka dress via Kurujāṅgala, Gaṇḍakī, Sarayū, Mithilā, Gaṅgā and Śoṇa to Goratha hill.
+- Lines (CE): Kṛṣṇa: "Haṃsa and Ḍibhaka have fallen; the time for Jarāsaṃdha's death has come. Not even all the gods and asuras can beat him in battle; he must be beaten in a fight for life… Give me Bhīmasena and Arjuna quickly, as a pledge" (2.18.1–2, 7).
+- Kṛṣṇa: "Policy in me, strength in Bhīma, Arjuna our guard" (2.18.3).
+- Lines (CE): Yudhiṣṭhira: "Not Pārtha without Śauri, nor Śauri without the Pāṇḍava" (2.18.14). "Strength is blind; the wise lead it, as water runs to the low ground" (2.18.16–17).
+- They go in the dress of brāhmaṇa snātakas (2.18.22): Kurujāṅgala, Padmasaras, past Kālakūṭa, the Gaṇḍakī, Śoṇa, Sadānīrā, the Sarayū, eastern Kosala, Mithilā, Mālā, the Carmaṇvatī, across Gaṅgā and Śoṇa, to Goratha hill (2.18.26–30).
+- ⚠ Not CE: *0200–*0201.
+- Film: A28.2 (2:26:40).
 
 **SA-02-07 · Girivraja: in by no door** · `MAIN` · CE 2.19
-- Five hills; drums made from the hide of a bull-shaped being. They break the ancient Caitya peak, enter by no door, and take garlands by force from the garland-makers.
-- Jarāsaṃdha rises to honour snātakas, even at midnight.
-- Lines (CE): Jarāsaṃdha: "Snātakas don't wear garlands; you have bowstring scars; who are you?" Kṛṣṇa: "An enemy's house by no door, a friend's by the door."
-- ⚠ Not CE: "silent till midnight" (*0221).
+- Five hills, Vaihāra, Varāha, Vṛṣabha, Ṛṣigiri and Caityaka, guard Girivraja (2.19.2–3). Bṛhadratha killed the Māṣāda bull and made three drums of its hide; strewn with divine flowers, they sounded there (2.19.15–16).
+- They break the ancient Caitya peak with their arms and enter by no door (2.19.17–19). At that moment priests are worshipping Jarāsaṃdha on an elephant, carrying fire round him (2.19.20). Unarmed (2.19.21), they take garlands by force from the garland-makers (2.19.24).
+- Jarāsaṃdha rises to receive them (2.19.29): his vow is to receive snātakas even at midnight (2.19.31). They sit like three fires at a great rite (*mahādhvara*, 2.19.36).
+- Lines (CE): Jarāsaṃdha: "Brāhmaṇas under the snātaka vow do not wear garlands and unguents outside… You wear flowers, your arms bear bowstring marks, and you claim to be brāhmaṇas. Speak the truth: who are you? Truth becomes kings… Breaking the Caityaka peak, you came in by no door!" (2.19.38–41).
+- Lines (CE): Kṛṣṇa: "The good always enter an enemy's house by no door, a friend's by the door; so we left the door… From an enemy we take no honouring: that is our lasting vow" (2.19.49–50).
+- ⚠ Not CE: the drums broken (*0207–*0208; the old production); omens and his fast (*0210–*0214); "silent till midnight" (*0221); "Hari, Indra and Vāyu in human form" (*0227); Ganguli's "pierce the peak with their shafts" and "cannibal called Rishava".
+- Film: A28.3 (2:27:10, HOOK@147).
 
 **SA-02-08 · "Human sacrifice has never been seen"** · `MAIN` · CE 2.20
-- Lines (CE): Kṛṣṇa: "You seized kings to offer to Rudra; human sacrifice has never been seen… I am Śauri Hṛṣīkeśa; these are the Pāṇḍavas; fight or free them."
+- Jarāsaṃdha: "I recall no wrong done to you" (2.20.1–2).
+- Lines (CE): Kṛṣṇa: "…You seize kings and want to offer them to Rudra. The slaughter of men has never been seen; how then do you wish to worship the god Śaṃkara with men?… I am Śauri Hṛṣīkeśa; these two are Pāṇḍava heroes. Stand and fight, Māgadha, or free all the kings" (2.20.8, 10, 23–24).
+- Lines (CE): Jarāsaṃdha: "The kings brought for the god, Kṛṣṇa: remembering the kṣatriya's vow, how could I free them today out of fear?" (2.20.27). "Army against army, one against one, two or three" (2.20.28).
 - Jarāsaṃdha has his son Sahadeva consecrated (2.20.29).
 - Kṛṣṇa will not kill him himself, honouring Brahmā's command (2.20.32–34).
-- ⚠ Not CE: the "cowherd" taunt (App. 5); App. 6.
+- ⚠ Not CE: the "cowherd" taunt (App. 5); App. 6; *0233–*0240.
+- Film: A28.4 (2:28:00).
 
 **SA-02-09 · Fourteen days and nights** · `MAIN` · CE 2.21
-- Jarāsaṃdha chooses Bhīma (2.21.3). A priest brings herbs; he takes off his crown.
-- From the first day of Kārttika, day and night without rest; on the night of the 14th the Magadhan stops, exhausted (2.21.17–18).
-- Lines (CE): Kṛṣṇa: "A tired enemy should not be pressed fully; fight him evenly" (2.21.20–21). Bhīma reads this as the opening.
-- ⚠ Not CE: maces and the coward taunt (*0242); wrestling holds (App. 7); "fifteen days" (*0249/*0250); Bhīma revived by Vāyu (*0251); Kṛṣṇa splitting a twig as a signal (*0253).
+- Jarāsaṃdha chooses Bhīma (2.21.3). A priest brings herbs; he takes off his crown and rises like an ocean over its shore (2.21.4–6).
+- Lines (CE): Jarāsaṃdha: "Bhīma, I will fight with you: to be beaten by a better man is better" (2.21.7).
+- Narration (CE): "It began on the first day of Kārttika and went on day and night, without a pause, without rest… On the night of the fourteenth the Māgadha stopped, from weariness" (2.21.17–18).
+- Lines (CE): Kṛṣṇa, "as if to rouse him": "A tired enemy, Kaunteya, is not to be pressed in battle; pressed fully, he would give up his life… Fight him evenly, with your arms" (2.21.19–21). Bhīma reads this as the opening (2.21.22).
+- ⚠ Not CE: maces and the coward taunt (*0241–*0242); refusing Arjuna and Kṛṣṇa (*0244–*0245); wrestling holds (App. 7); "fifteen days" (*0249/*0250); Bhīma revived by Vāyu (*0251); Kṛṣṇa splitting a twig or a reed as a signal (*0252–*0253; App. 8).
+- Film: A28.4 (2.21.1–9), A28.5 (2:28:50, SET@149).
 
 **SA-02-10 · The kill; the freed kings** · `MAIN` · CE 2.22
-- Bhīma lifts him, whirls him a hundred times, breaks his back, crushes him and roars (2.22.5–6); women miscarry at the sound.
+- Lines (CE): Bhīma: "Kṛṣṇa, this sinner is not one I should go easy on…" (2.22.2). Kṛṣṇa: "Bhīma, the highest divine strength that is yours, the strength of the Wind that is in you: show it to us quickly today on Jarāsaṃdha" (2.22.4).
+- Bhīma lifts him, whirls him a hundred times, breaks his back, crushes him and roars (2.22.5–6); women miscarry at the sound (2.22.8).
+- Narration (CE): "Has the Himālaya split? Is the earth breaking? So the Māgadhas thought, at Bhīmasena's roar" (2.22.9).
 - The body is left at the palace gate at night "as if asleep" (2.22.10).
-- Kṛṣṇa yokes Jarāsaṃdha's chariot (once Indra's); Garuḍa comes onto the banner. The kings are freed and pledged to the Rājasūya. Jarāsaṃdha's son Sahadeva is made king of Magadha. Kṛṣṇa leaves for Dvārakā in that chariot (2.22.54).
-- ⚠ Not CE: Jarāsaṃdha split into two halves (*0256–*0258, App. 8); the cremation (App. 9); App. 10.
-- Film: a broken back, not a torn body.
+- Kṛṣṇa yokes Jarāsaṃdha's chariot (once Indra's), with Kṛṣṇa driving and Bhīma and Arjuna as its two fighters (2.22.11–16, 27). Garuḍa comes onto the banner (2.22.22–23). Narration (CE): "Hard for beings to look at, he shone beyond all, like the sun at midday…" (2.22.24).
+- Lines (CE): the freed kings: "You have lifted the kings who were sinking in the dreadful pool of Jarāsaṃdha, in the mud of sorrow… What shall we do? Tell us; however hard, know it done" (2.22.32, 34). Kṛṣṇa: "Yudhiṣṭhira wishes to perform the Rājasūya… let all of you give help" (2.22.35–36).
+- Jarāsaṃdha's son Sahadeva is made king of Magadha (2.22.41). Lines (CE): Kṛṣṇa at Indraprastha: "By good fortune mighty Jarāsaṃdha has been felled by Bhīma, and these kings freed… Bhīmasena and Dhanaṃjaya are back in their own city, unhurt" (2.22.45–46). Narration (CE): "So the great-minded Janārdana had his enemy Jarāsaṃdha killed by the Pāṇḍavas" (2.22.51). Kṛṣṇa leaves for Dvārakā in that chariot (2.22.54).
+- ⚠ Not CE: Jarāsaṃdha split into two halves (*0256–*0258, App. 8); Bhīma's knee on his back (Ganguli); a hundred thousand camels of wealth (*0259); the cremation (App. 9); App. 10; Arjuna's conquests inserted here (*0265–*0291).
+- Film: a broken back, not a torn body. A28.6 (2:29:25), A28.7 (2:29:55, QUIET@150), A28.8 (2:30:35).
 
 ---
 

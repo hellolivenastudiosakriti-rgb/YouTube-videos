@@ -7,22 +7,22 @@ Source: `01_Cast_and_Look_Bible.md` · generator: `tools/mbx.py census`
 |---|---|---|---|---|
 | Named characters / beings (on screen) | 90 | 65 | 77 | **146** |
 | …of which speaking (own voice ID) | 67 | 51 | 41 | **103** |
-| Looks (age + costume states) | 147 | 93 | 99 | **261** |
-| **Reference sheets to make** (group sheet = 1) | 139 | 89 | 93 | **244** |
+| Looks (age + costume states) | 150 | 93 | 99 | **264** |
+| **Reference sheets to make** (group sheet = 1) | 142 | 89 | 93 | **247** |
 | VFX design boards (no face sheet) | 1 | 2 | 0 | **2** |
 | Extras crowd-type sheets | 24 | 22 | 20 | **36** |
-| Creature / animal / emblem sheets | 20 | 10 | 18 | **32** |
+| Creature / animal / emblem sheets | 22 | 10 | 18 | **34** |
 | Tier T1 characters | 18 | 18 | 18 | **18** |
 | Tier T2 characters | 33 | 30 | 33 | **52** |
 | Tier T3 characters | 39 | 17 | 26 | **76** |
 
-**Grand total reference images (characters + extras + creatures): 312** (+ 2 VFX design boards).
+**Grand total reference images (characters + extras + creatures): 317** (+ 2 VFX design boards).
 
 ## 2. Production order — sheets that must exist BEFORE each part starts
 
 | Part | New character sheets | Carried over from earlier parts |
 |---|---|---|
-| भाग १ — प्रतिज्ञा और सभा | **139** | 0 |
+| भाग १ — प्रतिज्ञा और सभा | **142** | 0 |
 | भाग २ — वन और शंख | **57** | 32 |
 | भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | **48** | 45 |
 
@@ -30,17 +30,17 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 
 ## 3. Part-wise cast list (CHAR → looks used in that part)
 
-### भाग १ — प्रतिज्ञा और सभा — 90 characters · 147 looks · 139 sheets
+### भाग १ — प्रतिज्ञा और सभा — 90 characters · 150 looks · 142 sheets
 
 | Tier | CHAR | नाम | Looks in this part | Voice |
 |---|---|---|---|---|
 | T1 | `CH_BHISHMA` | भीष्म (देवव्रत) | `BHS_A` · `BHS_B` · `BHS_C` · `BHS_D` · `BHS_E` | VOX_01 |
-| T1 | `CH_KRISHNA` | कृष्ण वासुदेव | `KRS_A` · `KRS_C` | VOX_13 |
-| T1 | `CH_ARJUNA` | अर्जुन | `ARJ_A` · `ARJ_B` · `ARJ_C` · `ARJ_D` · `ARJ_E` · `ARJ_H` | VOX_07 |
+| T1 | `CH_KRISHNA` | कृष्ण वासुदेव | `KRS_A` · `KRS_C` · `KRS_E` | VOX_13 |
+| T1 | `CH_ARJUNA` | अर्जुन | `ARJ_A` · `ARJ_B` · `ARJ_C` · `ARJ_D` · `ARJ_E` · `ARJ_H` · `ARJ_K` | VOX_07 |
 | T1 | `CH_KARNA` | कर्ण (वसुषेण, वैकर्तन) | `KRN_A` · `KRN_B` · `KRN_C` | VOX_09 |
 | T1 | `CH_DRAUPADI` | द्रौपदी (कृष्णा, याज्ञसेनी) | `DRP_A` · `DRP_B` · `DRP_C` · `DRP_D` | VOX_12 |
 | T1 | `CH_YUDHISHTHIRA` | युधिष्ठिर | `YUD_A` · `YUD_B` · `YUD_C` · `YUD_D` · `YUD_E` · `YUD_H` | VOX_05 |
-| T1 | `CH_BHIMA` | भीम (वृकोदर) | `BHM_A` · `BHM_B` · `BHM_C` · `BHM_D` · `BHM_E` · `BHM_H` | VOX_06 |
+| T1 | `CH_BHIMA` | भीम (वृकोदर) | `BHM_A` · `BHM_B` · `BHM_C` · `BHM_D` · `BHM_E` · `BHM_H` · `BHM_J` | VOX_06 |
 | T1 | `CH_NAKULA` | नकुल | `NAK_A` · `NAK_B` · `NAK_C` · `NAK_D` · `NAK_E` · `NAK_H` | VOX_08N |
 | T1 | `CH_SAHADEVA` | सहदेव | `SAH_A` · `SAH_B` · `SAH_C` · `SAH_D` · `SAH_E` · `SAH_H` | VOX_08S |
 | T1 | `CH_DURYODHANA` | दुर्योधन (सुयोधन) | `DUR_A` · `DUR_B` · `DUR_C` | VOX_10 |
@@ -322,7 +322,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 ```
 </details>
 
-<details><summary><b>CH_KRISHNA</b> — कृष्ण वासुदेव (T1, 4 looks)</summary>
+<details><summary><b>CH_KRISHNA</b> — कृष्ण वासुदेव (T1, 5 looks)</summary>
 
 **KRS_A · Yuvā (Svayaṁvara → Rājasūya) · age 25–36 · P1**
 ```text
@@ -344,9 +344,14 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: lean medium-tall man with sapphire-dark skin, long almond eyes with a faint permanent half-smile, fine straight nose, full lips, smooth calm brow, black curling shoulder-length hair; lean and still upright, white hair and short white beard, skin still sapphire-dark, faded yellow silk, simple gold earrings, serene tired eyes. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; peacock feather, blue body paint, halo, glowing aura, flute in battle.
 ```
+**KRS_E · Snātaka (Girivraja) · age ~34 · P1**
+```text
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: lean medium-tall man with sapphire-dark skin, long almond eyes with a faint permanent half-smile, fine straight nose, full lips, smooth calm brow, black curling shoulder-length hair; in the dress of a bright brāhmaṇa snātaka (2.18.22); at Girivraja, garments of bright colours, a garland, polished earrings, arms bright with sandal and aguru, no weapon (2.19.21, 24, 26) [DESIGN beyond that]. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; peacock feather, blue body paint, halo, glowing aura, flute in battle.
+```
 </details>
 
-<details><summary><b>CH_ARJUNA</b> — अर्जुन (T1, 10 looks)</summary>
+<details><summary><b>CH_ARJUNA</b> — अर्जुन (T1, 11 looks)</summary>
 
 **ARJ_A · Bālaka · age 11–12 · P1**
 ```text
@@ -396,6 +401,11 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 **ARJ_J · Vṛddha · age ~85 · P3**
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: dark-skinned (śyāma) lean man with high lion-like shoulders and long arms, long lotus-shaped eyes with intense focus, sharp straight nose, firm jaw; hard bowstring calluses and thin scars on both forearms; white beard and hair, lean, slightly stooped, bark-cloth garments, Gāṇḍīva now heavy in his hands. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; fair skin, bulky bodybuilder physique.
+```
+**ARJ_K · Snātaka (Girivraja) · age ~34 · P1**
+```text
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: dark-skinned (śyāma) lean man with high lion-like shoulders and long arms, long lotus-shaped eyes with intense focus, sharp straight nose, firm jaw; hard bowstring calluses and thin scars on both forearms; in the dress of a bright brāhmaṇa snātaka (2.18.22); at Girivraja, garments of bright colours, a garland, polished earrings, arms bright with sandal and aguru, no weapon (2.19.21, 24, 26); bowstring marks on the arms (2.19.39) [DESIGN beyond that]. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; fair skin, bulky bodybuilder physique.
 ```
 </details>
@@ -527,7 +537,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 ```
 </details>
 
-<details><summary><b>CH_BHIMA</b> — भीम (वृकोदर) (T1, 9 looks)</summary>
+<details><summary><b>CH_BHIMA</b> — भीम (वृकोदर) (T1, 10 looks)</summary>
 
 **BHM_A · Bālaka · age 12–13 · P1**
 ```text
@@ -572,6 +582,11 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 **BHM_I · Mahāprasthāna · age ~87 · P3**
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: giant man with warm sun-browned golden skin, enormously broad shoulders, very thick long arms, barrel chest, thick neck, wide open face with laughing eyes that turn terrifying in rage, broad nose, thick curly hair; heavy rolling gait like a rutting elephant; still huge but slowed, white beard, bark garments. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; fat belly, cartoon muscles, pale skin.
+```
+**BHM_J · Snātaka (Girivraja) · age ~34 · P1**
+```text
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: giant man with warm sun-browned golden skin, enormously broad shoulders, very thick long arms, barrel chest, thick neck, wide open face with laughing eyes that turn terrifying in rage, broad nose, thick curly hair; heavy rolling gait like a rutting elephant; in the dress of a bright brāhmaṇa snātaka (2.18.22); at Girivraja, garments of bright colours, a garland, polished earrings, arms bright with sandal and aguru, no weapon (2.19.21, 24, 26); for the fight, bare-armed (2.21.10) [DESIGN beyond that]. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; fat belly, cartoon muscles, pale skin.
 ```
 </details>
@@ -1473,7 +1488,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 
 **JRS_A · — · age ~55 · P1**
 ```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: massive scarred king of Magadha with a faint seam running down the centre of his body (joined by Jarā); wrestler's loincloth, oil, scars, the seam. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: massive king of Magadha, grown great in size and strength (2.17.7), broad-chested and long-armed (2.21.16), the body whole and one (*ekamūrtikṛte*, 2.16.40) [DESIGN: the face]; king of Magadha in silk, a crown that he takes off before the fight, hair smoothed back (2.21.6); in the fight, bare-armed, arms his only weapons (2.21.10) [DESIGN beyond that]. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; split body.
 ```
 </details>
@@ -1482,7 +1497,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 
 **JRK_A · — · age ageless · P1**
 ```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: old rākṣasī, kindly-grotesque; ragged forest dress. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: a rākṣasī who takes any form (2.16.38; 2.17.1); in human form bright as new gold, glowing like the heart of a lotus, like a goddess (2.16.47, 50–51) [DESIGN: the face]; in human form, bright as new gold (2.16.47, 50); in the film the reference for her shadow puppet (STY_INLAY) [DESIGN]. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 </details>
@@ -2245,4 +2260,6 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 * `CR_GARUDA_BANNER` (P1, P3) — Kṛṣṇa's Garuḍa banner: `photoreal wildlife reference, natural light: golden Garuḍa emblem on Kṛṣṇa's own chariot; side, front and 3/4 views.`
 * `CR_FISH_TURTLE` (P1) — Boiling lake life: `photoreal wildlife reference, natural light: dead fish and turtles floating; side, front and 3/4 views.`
 * `CR_GARUDA_BIRDS` (P1) — Garuḍa-birds at Khāṇḍava: `photoreal wildlife reference, natural light: great birds of Garuḍa's kind with vajra-like wings, beaks and claws, diving from the sky (1.218.19–20); side, front and 3/4 views.`
+* `CR_INDRA_CHARIOT` (P1) — Jarāsaṃdha's chariot, once Indra's: `photoreal wildlife reference, natural light: the chariot Indra gave to Vasu, Vasu to Bṛhadratha, and so to Jarāsaṃdha (2.22.27); Indra and Viṣṇu rode it in the Tārakāmaya war (2.22.16); bright as molten gold, hung with nets of small bells, sounding like a thundercloud (2.22.17); divine horses fast as the wind (2.22.20); a god-made banner that never catches on trees, seen from a yojana, bright as a rainbow (2.22.21, 25); side, front and 3/4 views.`
+* `CR_GARUDA` (P1) — Garuḍa on the banner: `photoreal wildlife reference, natural light: Garuḍa himself, eater of snakes, come when Kṛṣṇa thinks of him; he sits on the chariot's banner with the open-mouthed, loud-voiced beings of the banner; hard to look at, blazing like the midday sun (2.22.22–24) [DESIGN: his form]; side, front and 3/4 views.`
 * `CR_ELEPHANT_INDRA` (P1) — Indra's white elephant: `photoreal wildlife reference, natural light: a huge white elephant, Indra's mount at Khāṇḍava (*pāṇḍuraṁ gajam*, 1.218.28); side, front and 3/4 views.`
