@@ -32,9 +32,9 @@
 ---
 ## 3. ID SYSTEM (har file ka naam inhi se)
 * **Character look:** `BHS_C`, `ARJ_H` … (bible §2) · **Location:** `LOC_DYUTA_SABHA` · **Style:** `STY_MASTER`
-* **Chapter:** `P1C07` (Part 1, Chapter 7) · **Scene:** `P1C07S03` · **Setup/shot:** `P1C07S03-05` · **Take/clip:** `P1C07S03-05.2`
+* **Chapter:** `P1C07` (Part 1, Chapter 7) · **Scene:** `P1C07S09` · **Setup/shot:** `P1C07S09-05` · **Take/clip:** `P1C07S09-05.2`
 * **Line:** `L07` (scene ke andar) · **Voice:** `VOX_12` · **Music:** `MUS_P1C07_H`, theme `THM_DRAUPADI` · **SFX:** `SFX_DICE_CLACK`
-* **File naming:** `MBH_<clip>_<mode>_v<nn>.mp4` → `MBH_P1C07S03-05.2_F2V_v02.mp4`; audio `DX_P1C07S03_L07_VOX_12_v01.wav`
+* **File naming:** `MBH_<clip>_<mode>_v<nn>.mp4` → `MBH_P1C07S09-05.2_F2V_v02.mp4`; audio `DX_P1C07S09_L07_VOX_12_v01.wav`
 
 ---
 ## 4. GOOGLE FLOW / VEO 3.1 — MODES (shot table ke `MODE` column ka matlab)
@@ -93,7 +93,7 @@ MBH/
   03_voices/  VOX_xx_test.wav                 04_music/  THM_*/  MUS_*/  (stems)
   05_sfx/     SFX_*.wav
   P1/ P1C01/ keyframes/  clips/  dx/  mx/  fx/  edit/  P1C01_master.mov
-  TRL/ TRL01/ pulls/ (film clips, naam wahi — P1C07S02-03.3.mov)  new/  mx/  fx/  gfx/  TRL01_master.mov  cutdowns/
+  TRL/ TRL01/ pulls/ (film clips, naam wahi — P1C07S08-03.3.mov)  new/  mx/  fx/  gfx/  TRL01_master.mov  cutdowns/
 ```
 
 ---

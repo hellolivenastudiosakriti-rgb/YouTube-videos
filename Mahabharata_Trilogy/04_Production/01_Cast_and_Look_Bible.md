@@ -494,6 +494,7 @@
 | X_MUSICIAN | Bards and drummers | P1,P2,P3 | bards, drummers, conch-blowers |
 | X_PRISONER_KING | Jarāsaṁdha's captives | P1 | 86 captive kings in chains |
 | X_KURU_BRIDE | Dhṛtarāṣṭra's daughters-in-law | P1 | young royal wives in silk and gold, gathered around Gāndhārī (2.52.27, 32) |
+| X_GAMBLER | Gamblers of the dice hall | P1 | the gamblers (*kitava*) who fill the new hall at dawn (2.52.37); men of the court crowding round the dice [DESIGN beyond that] |
 | X_DEVA_HOST | The gods in arms | P1 | the gods of 1.218.30–37 in the sky, each with his own weapon (Yama's staff, Kubera's śibikā, Varuṇa's noose, Śiva's vicakra, the Aśvins' blazing herbs, Tvaṣṭṛ's mountain, Mitra's razor-edged discus, bows and swords); gandharvas and yakṣas with them; the Maruts round Indra (1.225.7); faces kept in glare and smoke |
 
 ---

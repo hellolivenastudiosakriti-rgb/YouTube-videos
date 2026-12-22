@@ -7,7 +7,7 @@ Paste each block into Google Flow. Attach the listed reference sheets as Ingredi
 
 **TRL01S01-01** · GFX card — made in the edit over the title plate, not generated · screen 0:00.0–0:02.0
 **TRL01S01-02** · PULL ← `P1C07S01-02` · screen 0:02.0–0:05.0 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: the dice turning between the long fingers; no face
-**TRL01S01-03** · PULL ← `P1C07S01-04` · screen 0:05.0–0:06.5 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: the die lands and stops
+**TRL01S01-03** · PULL ← `P1C07S02-03` · screen 0:05.0–0:06.5 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: the die lands and stops
 **TRL01S01-04** · PULL ← `P3C01S02-04` · screen 0:06.5–0:11.0 · generate it from `build/P3C01_prompts.md`, do not regenerate here · use: the whole push into Sañjaya's pupil until it becomes the plain
 **TRL01S01-05** · PULL ← `P3C01S03-01` · screen 0:11.0–0:16.0 · generate it from `build/P3C01_prompts.md`, do not regenerate here · use: two oceans of men at grey dawn; the empty strip between them
 **TRL01S01-06** · PULL ← `P3C01S01-01` · screen 0:16.0–0:18.0 · generate it from `build/P3C01_prompts.md`, do not regenerate here · use: the blind king alone among low lamps, listening
@@ -37,19 +37,19 @@ Paste each block into Google Flow. Attach the listed reference sheets as Ingredi
 
 **TRL01S03-01** · PULL ← `P1C06S50-03.1` · screen 0:59.0–1:02.0 · generate it from `build/P1C06_prompts.md`, do not regenerate here · use: the take with L02, the dice in his palm — only its first half
 **TRL01S03-02** · GFX card — made in the edit over the title plate, not generated · screen 1:02.0–1:03.0 · “दो पक्ष” / Two sides
-**TRL01S03-03** · PULL ← `P1C07S01-01` · screen 1:03.0–1:05.5 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: the timber hall, smoke hanging in the lamplight
-**TRL01S03-04** · PULL ← `P1C07S01-05` · screen 1:05.5–1:06.5 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: the first soft "जितम्"
-**TRL01S03-05** · PULL ← `P1C07S01-09.3` · screen 1:06.5–1:08.5 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: the king's own face, on "…स्वयं को"
-**TRL01S03-06** · PULL ← `P1C07S01-10.2` · screen 1:08.5–1:11.5 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: the slow push-in, first sentence of L13
-**TRL01S03-07** · PULL ← `P1C07S01-12.2` · screen 1:11.5–1:15.0 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: the last sentence of L15 only
-**TRL01S03-08** · PULL ← `P1C07S01-11` · screen 1:15.0–1:16.0 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: the elders, aghast
-**TRL01S03-09** · PULL ← `P1C07S01-14` · screen 1:16.0–1:16.5 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: the die, last bounce
-**TRL01S03-10** · PULL ← `P1C07S01-15` · screen 1:16.5–1:18.0 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: "जितम्!" — then hard cut
-**TRL01S03-11** · PULL ← `P1C07S02-03.3` · screen 1:18.0–1:24.0 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: absolutely still; the third take (L05), from "सभा में" to "या मुझे?"
-**TRL01S03-12** · PULL ← `P1C07S02-06` · screen 1:24.0–1:25.5 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: motionless, as if dead
-**TRL01S03-13** · PULL ← `P1C07S06-02` · screen 1:25.5–1:27.0 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: the cloth pulled, faster and faster
-**TRL01S03-14** · PULL ← `P1C07S06-06` · screen 1:27.0–1:28.5 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: the mountain of cloth; he sits down, exhausted
-**TRL01S03-15** · PULL ← `P1C07S06-05.2` · screen 1:28.5–1:34.0 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: the second take (L03), from "यदि युद्ध में" to the end
+**TRL01S03-03** · PULL ← `P1C07S01-01` · screen 1:03.0–1:05.5 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: the hall of a thousand pillars, gold and beryl, packed
+**TRL01S03-04** · PULL ← `P1C07S02-02` · screen 1:05.5–1:06.5 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: the first soft "जितम्", only its last word
+**TRL01S03-05** · PULL ← `P1C07S05-12.1` · screen 1:06.5–1:08.5 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: the king's own face, on the last word of L08
+**TRL01S03-06** · PULL ← `P1C07S06-01.1` · screen 1:08.5–1:11.5 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: the slow push-in, first words of L01
+**TRL01S03-07** · PULL ← `P1C07S06-08.1` · screen 1:11.5–1:15.0 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: the first and last words of L03 only
+**TRL01S03-08** · PULL ← `P1C07S07-02` · screen 1:15.0–1:16.0 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: the elders, aghast
+**TRL01S03-09** · PULL ← `P1C07S07-06` · screen 1:16.0–1:16.5 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: the die, last bounce
+**TRL01S03-10** · PULL ← `P1C07S07-07` · screen 1:16.5–1:18.0 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: "जितम्!" — then hard cut
+**TRL01S03-11** · PULL ← `P1C07S08-03.3` · screen 1:18.0–1:24.0 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: absolutely still; the third take (L05), from "सभा में" to "या मुझे?"
+**TRL01S03-12** · PULL ← `P1C07S08-06` · screen 1:24.0–1:25.5 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: motionless, as if dead
+**TRL01S03-13** · PULL ← `P1C07S12-02` · screen 1:25.5–1:27.0 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: the cloth pulled, faster and faster
+**TRL01S03-14** · PULL ← `P1C07S12-06` · screen 1:27.0–1:28.5 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: the mountain of cloth; he sits down, exhausted
+**TRL01S03-15** · PULL ← `P1C07S12-05.2` · screen 1:28.5–1:34.0 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: the second take (L03), from "यदि युद्ध में" to the end
 
 ## TRL01S04 · ACT IIb — वन से संधि तक — "SUĪ KĪ NOK" · 0:22
 
@@ -108,7 +108,7 @@ AVOID: glowing aura, halo, neon, laser beams, sci-fi metal, plastic or glossy CG
 
 ## TRL01S08 · STINGER — "क्या जीता?" · 0:06
 
-**TRL01S08-01** · PULL ← `P1C07S01-13` · screen 2:48.0–2:50.5 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: the blind king leaning forward, unable to hide his glee
+**TRL01S08-01** · PULL ← `P1C07S07-04` · screen 2:48.0–2:50.5 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: the blind king leaning forward, unable to hide his glee
 **TRL01S08-02.1** · 8s · mode `T2V` · refs: —
 ```text
 Ultra hyper-realistic live-action epic from a colossal-budget production, 65mm large-format film look with anamorphic lenses and fine grain, natural and practical light only (sun, fire, oil lamps, torches); ancient epic India rendered grand and larger than life: towering carved halls of sal timber and dressed stone, lime-plastered and painted walls, hand-worked gold, hand-loom cotton and wild silk, bronze and iron, deerskin; real skin with pores, sweat and dust; rich earth palette with saffron, indigo, madder red and gold; vast crowds, real animals, grounded physical effects; no on-screen text. LOCATION: the new hall Dhṛtarāṣṭra ordered: a thousand pillars worked with gold and beryl, a hundred doors, gateways crowned with crystal, a krośa long and as wide (2.51.17; 2.45.46); spread with jewels, the dice laid out (2.45.47); painted golden seats (2.51.19); full of gamblers at dawn (2.52.37). Tiered seating, Dhṛtarāṣṭra's raised seat and lamp smoke are DESIGN [changed 22 Dec with A31 to the CE words]. LIGHT/STATE: day, packed; the board in lamplight. CAST: no characters. SHOT: macro 100 mm, 120 fps, very shallow focus — one dark vibhītaka nut-die tumbling across the dark wooden gaming board; lamplight glinting on its ridges. ACTION: the die bounces, slows, tips toward its last face — the clip must end before it settles; no hands, no faces. AUDIO: SFX_TRL_DICE_SLOW.

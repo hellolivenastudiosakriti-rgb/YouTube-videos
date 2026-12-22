@@ -8,8 +8,8 @@ Har PULL row film ka asli clip hai (SOURCE = film clip ID + take). Trailer ke li
 | TC | DUR | CLIP | SOURCE | PICTURE | LINE | SOUND |
 |---|---|---|---|---|---|---|
 | 0:00.0–0:02.0 | 2.0 | TRL01S01-01 | `GFX` | pure black, 2.39:1 bars | — | SFX_TRL_DICE_SLOW — the first bounce only, in total darkness |
-| 0:02.0–0:05.0 | 3.0 | TRL01S01-02 | `P1C07S01-02` | ECU on hands — dark vibhītaka dice rolling between long fingers — Śakuni · **use:** the dice turning between the long fingers; no face | L01 DHR_C: धर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः। मामकाः पाण्डवाश्चैव किमकुर्वत संजय॥ | SFX_DICE_RATTLE; L01 starts at 0:02.5, a whisper |
-| 0:05.0–0:06.5 | 1.5 | TRL01S01-03 | `P1C07S01-04` | ECU on the board — CLACK — like a gunshot · **use:** the die lands and stops | L01 DHR_C: धर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः। मामकाः पाण्डवाश्चैव किमकुर्वत संजय॥ | SFX_DICE_CLACK, then the room holds its breath |
+| 0:02.0–0:05.0 | 3.0 | TRL01S01-02 | `P1C07S01-02` | ECU on hands: the dice turning between long fingers; no face — Śakuni sets the rule of the game · **use:** the dice turning between the long fingers; no face | L01 DHR_C: धर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः। मामकाः पाण्डवाश्चैव किमकुर्वत संजय॥ | SFX_DICE_RATTLE; L01 starts at 0:02.5, a whisper |
+| 0:05.0–0:06.5 | 1.5 | TRL01S01-03 | `P1C07S02-03` | ECU on the board: the die lands and stops · **use:** the die lands and stops | L01 DHR_C: धर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः। मामकाः पाण्डवाश्चैव किमकुर्वत संजय॥ | SFX_DICE_CLACK, then the room holds its breath |
 | 0:06.5–0:11.0 | 4.5 | TRL01S01-04 | `P3C01S02-04` | ECU — push into the pupil → it becomes the plain of Kurukṣetra at dawn · **use:** the whole push into Sañjaya's pupil until it becomes the plain | L01 DHR_C: धर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः। मामकाः पाण्डवाश्चैव किमकुर्वत संजय॥ | MUS_TRL_A: first sub pulse |
 | 0:11.0–0:16.0 | 5.0 | TRL01S01-05 | `P3C01S03-01` | from Sañjaya's pupil: grey dawn, two oceans of men, an empty strip between them · **use:** two oceans of men at grey dawn; the empty strip between them | L01 DHR_C: धर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः। मामकाः पाण्डवाश्चैव किमकुर्वत संजय॥ | L01 ends ~0:14 on "संजय"; SFX_CONCH_FAR at 0:14.5 |
 | 0:16.0–0:18.0 | 2.0 | TRL01S01-06 | `P3C01S01-01` | wide — the blind king alone among low lamps, listening to a far rumble he cannot see · **use:** the blind king alone among low lamps, listening | — | far rumble |
@@ -43,19 +43,19 @@ Har PULL row film ka asli clip hai (SOURCE = film clip ID + take). Trailer ke li
 |---|---|---|---|---|---|---|
 | 0:59.0–1:02.0 | 3.0 | TRL01S03-01 | `P1C06S50-03.1` | MCU, the dice in his palm · **use:** the take with L02, the dice in his palm — only its first half | L01 SHK_B: दाँवों को मेरे धनुष जानो, पासों को मेरे बाण। | SFX_DICE_RATTLE under his voice; MUS_TRL_C starts on "बाण" |
 | 1:02.0–1:03.0 | 1.0 | TRL01S03-02 | `GFX` | **दो पक्ष** · Two sides | — | SFX_TRL_WHOOSH, SFX_TRL_BRAAM |
-| 1:03.0–1:05.5 | 2.5 | TRL01S03-03 | `P1C07S01-01` | wide, a new hall of timber pillars, smoke from lamps hanging in the air — packed kings; at the edges, like statues: Bhīṣma, Droṇa, Kṛpa, Vidura; the blind king forward on his seat · **use:** the timber hall, smoke hanging in the lamplight | — | SFX_AMB_COURT |
-| 1:05.5–1:06.5 | 1.0 | TRL01S03-04 | `P1C07S01-05` | CU, soft · **use:** the first soft "जितम्" | L02 SHK_B: जितम्। | SFX_DICE_CLACK on the beat |
-| 1:06.5–1:08.5 | 2.0 | TRL01S03-05 | `P1C07S01-09.3` | CU per brother — Arjuna, Bhīma — then the king's own face · **use:** the king's own face, on "…स्वयं को" | L03 YUD_D: …स्वयं को। | SFX_DICE_CLACK |
-| 1:08.5–1:11.5 | 3.0 | TRL01S03-06 | `P1C07S01-10.2` | slow push-in MCU — the last wager · **use:** the slow push-in, first sentence of L13 | L04 SHK_B: एक दाँव अभी बाक़ी है — तुम्हारी प्रिय रानी। | the groove thins under him |
-| 1:11.5–1:15.0 | 3.5 | TRL01S03-07 | `P1C07S01-12.2` | MCU, hollow — describing her as if reciting a prayer · **use:** the last sentence of L15 only | L05 YUD_D: ऐसी पांचाली से — मैं यह दाँव खेलता हूँ, सौबल। | MUS_TRL_C at 132 BPM |
-| 1:15.0–1:16.0 | 1.0 | TRL01S03-08 | `P1C07S01-11` | MS — a hiss through the hall; Bhīṣma, Droṇa and Kṛpa break into sweat · **use:** the elders, aghast | — | SFX_CROWD_GASP |
-| 1:16.0–1:16.5 | 0.5 | TRL01S03-09 | `P1C07S01-14` | ECU on the board — CLACK · **use:** the die, last bounce | — | SFX_DICE_CLACK |
-| 1:16.5–1:18.0 | 1.5 | TRL01S03-10 | `P1C07S01-15` | CU · **use:** "जितम्!" — then hard cut | L06 SHK_B: जितम्! | SFX_TRL_SUBDROP; MUS_TRL_C hard stop |
-| 1:18.0–1:24.0 | 6.0 | TRL01S03-11 | `P1C07S02-03.3` | MCU — in a single garment, in her period, absolutely still — the questions · **use:** absolutely still; the third take (L05), from "सभा में" to "या मुझे?" | L07 DRP_C: सभा में उस जुआरी से पूछो — पहले तुमने किसे हारा था — स्वयं को, या मुझे? | MUS_TRL_S2 — silence, room tone only |
-| 1:24.0–1:25.5 | 1.5 | TRL01S03-12 | `P1C07S02-06` | CU — motionless, as if dead · **use:** motionless, as if dead | — | silence |
-| 1:25.5–1:27.0 | 1.5 | TRL01S03-13 | `P1C07S06-02` | the same framing, faster each time — the cloth comes away in his hands — and she is still covered by another just like it; again; again; the cloth piles at his feet · **use:** the cloth pulled, faster and faster | — | SFX_CLOTH_DRAG; MUS_TRL_D sarangi cry |
-| 1:27.0–1:28.5 | 1.5 | TRL01S03-14 | `P1C07S06-06` | wide — a mountain of crimson, ochre and ivory cloth; Duḥśāsana, exhausted and ashamed, sits down · **use:** the mountain of cloth; he sits down, exhausted | — | SFX_CLOTH_PILE |
-| 1:28.5–1:34.0 | 5.5 | TRL01S03-15 | `P1C07S06-05.2` | MCU — lips trembling, grinding hand into hand, standing among the kings — Bhīma's oath · **use:** the second take (L03), from "यदि युद्ध में" to the end | L08 BHM_D: यदि युद्ध में इस पापी, कुलकलंक भारत की छाती बलपूर्वक चीरकर मैं इसका रक्त न पीऊँ! | MUS_TRL_D builds; one gigantic drum hit on "पीऊँ" |
+| 1:03.0–1:05.5 | 2.5 | TRL01S03-03 | `P1C07S01-01` | wide, the hall of a thousand pillars of gold and beryl, crystal-crowned gateways, the floor spread with jewels, packed; the dice laid out at the centre — gamblers crowd round the dice · **use:** the hall of a thousand pillars, gold and beryl, packed | — | SFX_AMB_COURT |
+| 1:05.5–1:06.5 | 1.0 | TRL01S03-04 | `P1C07S02-02` | CU: he takes up the dice · **use:** the first soft "जितम्", only its last word | L02 SHK_B: जितम्। | SFX_DICE_CLACK on the beat |
+| 1:06.5–1:08.5 | 2.0 | TRL01S03-05 | `P1C07S05-12.1` | MCU, the king's own face — himself · **use:** the king's own face, on the last word of L08 | L03 YUD_D: …स्वयं। | SFX_DICE_CLACK |
+| 1:08.5–1:11.5 | 3.0 | TRL01S03-06 | `P1C07S06-01.1` | slow push-in MCU — the last stake · **use:** the slow push-in, first words of L01 | L04 SHK_B: तुम्हारी प्रिय देवी अभी बची है… | the groove thins under him |
+| 1:11.5–1:15.0 | 3.5 | TRL01S03-07 | `P1C07S06-08.1` | ECU — the stake · **use:** the first and last words of L03 only | L05 YUD_D: ऐसी ही पांचाली से… लो, सौबल, मैं दाँव खेलता हूँ। | MUS_TRL_C at 132 BPM |
+| 1:15.0–1:16.0 | 1.0 | TRL01S03-08 | `P1C07S07-02` | MS: Bhīṣma, Droṇa and Kṛpa break into sweat · **use:** the elders, aghast | — | SFX_CROWD_GASP |
+| 1:16.0–1:16.5 | 0.5 | TRL01S03-09 | `P1C07S07-06` | ECU on the board: the die, last bounce · **use:** the die, last bounce | — | SFX_DICE_CLACK |
+| 1:16.5–1:18.0 | 1.5 | TRL01S03-10 | `P1C07S07-07` | CU, flushed: he takes up the dice again · **use:** "जितम्!" — then hard cut | L06 SHK_B: जितम्! | SFX_TRL_SUBDROP; MUS_TRL_C hard stop |
+| 1:18.0–1:24.0 | 6.0 | TRL01S03-11 | `P1C07S08-03.3` | MCU — in a single garment, in her period, absolutely still — the questions · **use:** absolutely still; the third take (L05), from "सभा में" to "या मुझे?" | L07 DRP_C: सभा में उस जुआरी से पूछो — पहले तुमने किसे हारा था — स्वयं को, या मुझे? | MUS_TRL_S2 — silence, room tone only |
+| 1:24.0–1:25.5 | 1.5 | TRL01S03-12 | `P1C07S08-06` | CU — motionless, as if dead · **use:** motionless, as if dead | — | silence |
+| 1:25.5–1:27.0 | 1.5 | TRL01S03-13 | `P1C07S12-02` | the same framing, faster each time — the cloth comes away in his hands — and she is still covered by another just like it; again; again; the cloth piles at his feet · **use:** the cloth pulled, faster and faster | — | SFX_CLOTH_DRAG; MUS_TRL_D sarangi cry |
+| 1:27.0–1:28.5 | 1.5 | TRL01S03-14 | `P1C07S12-06` | wide — a mountain of crimson, ochre and ivory cloth; Duḥśāsana, exhausted and ashamed, sits down · **use:** the mountain of cloth; he sits down, exhausted | — | SFX_CLOTH_PILE |
+| 1:28.5–1:34.0 | 5.5 | TRL01S03-15 | `P1C07S12-05.2` | MCU — lips trembling, grinding hand into hand, standing among the kings — Bhīma's oath · **use:** the second take (L03), from "यदि युद्ध में" to the end | L08 BHM_D: यदि युद्ध में इस पापी, कुलकलंक भारत की छाती बलपूर्वक चीरकर मैं इसका रक्त न पीऊँ! | MUS_TRL_D builds; one gigantic drum hit on "पीऊँ" |
 
 ## TRL01S04 · ACT IIb — वन से संधि तक — "SUĪ KĪ NOK" · ⏱ 0:22 · MUSIC MUS_TRL_E
 
@@ -115,6 +115,6 @@ Har PULL row film ka asli clip hai (SOURCE = film clip ID + take). Trailer ke li
 
 | TC | DUR | CLIP | SOURCE | PICTURE | LINE | SOUND |
 |---|---|---|---|---|---|---|
-| 2:48.0–2:50.5 | 2.5 | TRL01S08-01 | `P1C07S01-13` | CU — the blind king leaning forward, unable to hide his glee · **use:** the blind king leaning forward, unable to hide his glee | L01 DHR_B: क्या जीता? …क्या जीता? | room tone only |
+| 2:48.0–2:50.5 | 2.5 | TRL01S08-01 | `P1C07S07-04` | CU: the blind king leaning forward, unable to hide his glee · **use:** the blind king leaning forward, unable to hide his glee | L01 DHR_B: क्या जीता? क्या जीता? | room tone only |
 | 2:50.5–2:52.5 | 2.0 | TRL01S08-02 | `NEW` | macro 100 mm, 120 fps, very shallow focus — one dark vibhītaka nut-die tumbling across the dark wooden gaming board; lamplight glinting on its ridges | — | SFX_TRL_DICE_SLOW |
 | 2:52.5–2:54.0 | 1.5 | TRL01S08-03 | `GFX` | pure black | L02 SHK_B: जितम्। | the whisper, then nothing |

@@ -114,7 +114,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P1C06_I | The pool | FLOW | light cue under the crystal floor; it sours at the laughter and stops on his still face (2.43.7–8) | 0:35 |
 | MUS_P1C06_J | Śakuni's way | FLOW | THM_SHAKUNI full statement on the road (2.44.18–19); low under the chamber and Kali's door; warped under Duryodhana's memory of the laughter, the tribute and the consecration; the theme returns on "the dice are my arrows" (2.51.3) | 3:47 |
 | MUS_P1C06_K | The invitation | FLOW | almost nothing under the vow (2.52.16); a slow pulse under the journey; one deep bheri as the five walk into the hall at dawn | 0:38 |
-| MUS_P1C07_A | The game | FLOW | THM_SHAKUNI accelerating over the bheri pulse | 3:00 |
+| MUS_P1C07_A | The game | FLOW | THM_SHAKUNI over the bheri pulse, one beat per stake; it thins to a drone under Vidura (S03), stops for the description of Draupadī (S06) and ends on one bheri at the last "won" (S07) | 7:00 |
 | MUS_P1C07_B | Women's quarters | FLOW | tight tension drone | 1:00 |
 | MUS_P1C07_C | The dragging | FLOW | low strings only | 1:00 |
 | MUS_P1C07_D | The question | FLOW | near-silence; sarangi enters only at "धिक्कार" | 2:00 |

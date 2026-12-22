@@ -36,7 +36,7 @@ Table columns: `SEC` `=` = film clip ki lambai · `MODE` `PULL` film clip / `GFX
 |---|---|---|---|---|---|---|---|---|---|
 | 01 | — | GFX | — | pure black, 2.39:1 bars | — | — | SFX_TRL_DICE_SLOW — the first bounce only, in total darkness | 0:00.0–0:02.0 | — |
 | 02 | = | PULL | = | the dice turning between the long fingers; no face | — | L01 | SFX_DICE_RATTLE; L01 starts at 0:02.5, a whisper | 0:02.0–0:05.0 | P1C07S01-02 |
-| 03 | = | PULL | = | the die lands and stops | — | L01 | SFX_DICE_CLACK, then the room holds its breath | 0:05.0–0:06.5 | P1C07S01-04 |
+| 03 | = | PULL | = | the die lands and stops | — | L01 | SFX_DICE_CLACK, then the room holds its breath | 0:05.0–0:06.5 | P1C07S02-03 |
 | 04 | = | PULL | = | the whole push into Sañjaya's pupil until it becomes the plain | — | L01 | MUS_TRL_A: first sub pulse | 0:06.5–0:11.0 | P3C01S02-04 |
 | 05 | = | PULL | = | two oceans of men at grey dawn; the empty strip between them | — | L01 | L01 ends ~0:14 on "संजय"; SFX_CONCH_FAR at 0:14.5 | 0:11.0–0:16.0 | P3C01S03-01 |
 | 06 | = | PULL | = | the blind king alone among low lamps, listening | — | — | far rumble | 0:16.0–0:18.0 | P3C01S01-01 |
@@ -102,7 +102,7 @@ Table columns: `SEC` `=` = film clip ki lambai · `MODE` `PULL` film clip / `GFX
 ## TRL01S03 · ACT II — सभा — "जितम्" · ⏱ 0:35
 - **LOC:** = (film clips)
 - **CAST:** = (film clips)
-- **CE:** 2.51.3; 2.54.3; 2.58.26–27, 2.58.31, 2.58.37, 2.58.43; 2.60.7; 2.61.40–41 (image only); 2.61.45–46
+- **CE:** 2.51.3; 2.53.25; 2.58.27, 2.58.31, 2.58.37, 2.58.43; 2.60.7; 2.61.40–41 (image only); 2.61.45–46
 - **HOOK:** Paase ki taal tez hoti jaati hai — "jitam… jitam… jitam!" — aur phir ek aurat ka sawaal poori sabha ko chup kara deta hai.
 - **MUSIC:** MUS_TRL_C → MUS_TRL_S2 (1:18–1:25.5) → MUS_TRL_D
 - **SFX:** SFX_DICE_RATTLE, SFX_DICE_CLACK, SFX_CROWD_GASP, SFX_CLOTH_DRAG, SFX_CLOTH_PILE, SFX_TRL_BRAAM, SFX_TRL_SUBDROP, SFX_TRL_WHOOSH
@@ -112,29 +112,29 @@ Table columns: `SEC` `=` = film clip ki lambai · `MODE` `PULL` film clip / `GFX
 |---|---|---|---|---|---|---|---|---|---|
 | 01 | = | PULL | = | the take with L02, the dice in his palm — only its first half | — | L01 | SFX_DICE_RATTLE under his voice; MUS_TRL_C starts on "बाण" | 0:59.0–1:02.0 | P1C06S50-03 |
 | 02 | — | GFX | — | molten-gold Devanagari over the title plate | CARD “दो पक्ष” ‖ EN “Two sides” | — | SFX_TRL_WHOOSH, SFX_TRL_BRAAM | 1:02.0–1:03.0 | — |
-| 03 | = | PULL | = | the timber hall, smoke hanging in the lamplight | — | — | SFX_AMB_COURT | 1:03.0–1:05.5 | P1C07S01-01 |
-| 04 | = | PULL | = | the first soft "जितम्" | — | L02 | SFX_DICE_CLACK on the beat | 1:05.5–1:06.5 | P1C07S01-05 |
-| 05 | = | PULL | = | the king's own face, on "…स्वयं को" | — | L03 | SFX_DICE_CLACK | 1:06.5–1:08.5 | P1C07S01-09 |
-| 06 | = | PULL | = | the slow push-in, first sentence of L13 | — | L04 | the groove thins under him | 1:08.5–1:11.5 | P1C07S01-10 |
-| 07 | = | PULL | = | the last sentence of L15 only | — | L05 | MUS_TRL_C at 132 BPM | 1:11.5–1:15.0 | P1C07S01-12 |
-| 08 | = | PULL | = | the elders, aghast | — | — | SFX_CROWD_GASP | 1:15.0–1:16.0 | P1C07S01-11 |
-| 09 | = | PULL | = | the die, last bounce | — | — | SFX_DICE_CLACK | 1:16.0–1:16.5 | P1C07S01-14 |
-| 10 | = | PULL | = | "जितम्!" — then hard cut | — | L06 | SFX_TRL_SUBDROP; MUS_TRL_C hard stop | 1:16.5–1:18.0 | P1C07S01-15 |
-| 11 | = | PULL | = | absolutely still; the third take (L05), from "सभा में" to "या मुझे?" | — | L07 | MUS_TRL_S2 — silence, room tone only | 1:18.0–1:24.0 | P1C07S02-03 |
-| 12 | = | PULL | = | motionless, as if dead | — | — | silence | 1:24.0–1:25.5 | P1C07S02-06 |
-| 13 | = | PULL | = | the cloth pulled, faster and faster | — | — | SFX_CLOTH_DRAG; MUS_TRL_D sarangi cry | 1:25.5–1:27.0 | P1C07S06-02 |
-| 14 | = | PULL | = | the mountain of cloth; he sits down, exhausted | — | — | SFX_CLOTH_PILE | 1:27.0–1:28.5 | P1C07S06-06 |
-| 15 | = | PULL | = | the second take (L03), from "यदि युद्ध में" to the end | — | L08 | MUS_TRL_D builds; one gigantic drum hit on "पीऊँ" | 1:28.5–1:34.0 | P1C07S06-05 |
+| 03 | = | PULL | = | the hall of a thousand pillars, gold and beryl, packed | — | — | SFX_AMB_COURT | 1:03.0–1:05.5 | P1C07S01-01 |
+| 04 | = | PULL | = | the first soft "जितम्", only its last word | — | L02 | SFX_DICE_CLACK on the beat | 1:05.5–1:06.5 | P1C07S02-02 |
+| 05 | = | PULL | = | the king's own face, on the last word of L08 | — | L03 | SFX_DICE_CLACK | 1:06.5–1:08.5 | P1C07S05-12 |
+| 06 | = | PULL | = | the slow push-in, first words of L01 | — | L04 | the groove thins under him | 1:08.5–1:11.5 | P1C07S06-01 |
+| 07 | = | PULL | = | the first and last words of L03 only | — | L05 | MUS_TRL_C at 132 BPM | 1:11.5–1:15.0 | P1C07S06-08 |
+| 08 | = | PULL | = | the elders, aghast | — | — | SFX_CROWD_GASP | 1:15.0–1:16.0 | P1C07S07-02 |
+| 09 | = | PULL | = | the die, last bounce | — | — | SFX_DICE_CLACK | 1:16.0–1:16.5 | P1C07S07-06 |
+| 10 | = | PULL | = | "जितम्!" — then hard cut | — | L06 | SFX_TRL_SUBDROP; MUS_TRL_C hard stop | 1:16.5–1:18.0 | P1C07S07-07 |
+| 11 | = | PULL | = | absolutely still; the third take (L05), from "सभा में" to "या मुझे?" | — | L07 | MUS_TRL_S2 — silence, room tone only | 1:18.0–1:24.0 | P1C07S08-03 |
+| 12 | = | PULL | = | motionless, as if dead | — | — | silence | 1:24.0–1:25.5 | P1C07S08-06 |
+| 13 | = | PULL | = | the cloth pulled, faster and faster | — | — | SFX_CLOTH_DRAG; MUS_TRL_D sarangi cry | 1:25.5–1:27.0 | P1C07S12-02 |
+| 14 | = | PULL | = | the mountain of cloth; he sits down, exhausted | — | — | SFX_CLOTH_PILE | 1:27.0–1:28.5 | P1C07S12-06 |
+| 15 | = | PULL | = | the second take (L03), from "यदि युद्ध में" to the end | — | L08 | MUS_TRL_D builds; one gigantic drum hit on "पीऊँ" | 1:28.5–1:34.0 | P1C07S12-05 |
 
 **DIALOGUE**
 - L01 · SHK_B · VOX_11 · [soft, amused] दाँवों को मेरे धनुष जानो, पासों को मेरे बाण। {CE 2.51.3 · VO = P1C06S50 L02}
-- L02 · SHK_B · VOX_11 · [soft] जितम्। {CE 2.54.3 · VO = P1C07S01 L02}
-- L03 · YUD_D · VOX_05 · [hollow] …स्वयं को। {CE 2.58.26–27 · VO = P1C07S01 L11}
-- L04 · SHK_B · VOX_11 · [silk] एक दाँव अभी बाक़ी है — तुम्हारी प्रिय रानी। {CE 2.58.31 · VO = P1C07S01 L13}
-- L05 · YUD_D · VOX_05 · ऐसी पांचाली से — मैं यह दाँव खेलता हूँ, सौबल। {CE 2.58.37 · VO = P1C07S01 L15}
-- L06 · SHK_B · VOX_11 · [almost a whisper] जितम्! {CE 2.58.43 · VO = P1C07S01 L17}
-- L07 · DRP_C · VOX_12 · [blade] सभा में उस जुआरी से पूछो — पहले तुमने किसे हारा था — स्वयं को, या मुझे? {CE 2.60.7 · VO = P1C07S02 L05}
-- L08 · BHM_D · VOX_06 · [each word a hammer] यदि युद्ध में इस पापी, कुलकलंक भारत की छाती बलपूर्वक चीरकर मैं इसका रक्त न पीऊँ! {CE 2.61.45–46 · VO = P1C07S06 L03}
+- L02 · SHK_B · VOX_11 · [soft] जितम्। {CE 2.53.25c · VO = P1C07S02 L03}
+- L03 · YUD_D · VOX_05 · [hollow] …स्वयं। {CE 2.58.27 · VO = P1C07S05 L08}
+- L04 · SHK_B · VOX_11 · [silk] तुम्हारी प्रिय देवी अभी बची है… {CE 2.58.31 · VO = P1C07S06 L01}
+- L05 · YUD_D · VOX_05 · ऐसी ही पांचाली से… लो, सौबल, मैं दाँव खेलता हूँ। {CE 2.58.37 · VO = P1C07S06 L03}
+- L06 · SHK_B · VOX_11 · [almost a whisper] जितम्! {CE 2.58.43c · VO = P1C07S07 L05}
+- L07 · DRP_C · VOX_12 · [blade] सभा में उस जुआरी से पूछो — पहले तुमने किसे हारा था — स्वयं को, या मुझे? {CE 2.60.7 · VO = P1C07S08 L05}
+- L08 · BHM_D · VOX_06 · [each word a hammer] यदि युद्ध में इस पापी, कुलकलंक भारत की छाती बलपूर्वक चीरकर मैं इसका रक्त न पीऊँ! {CE 2.61.45–46 · VO = P1C07S12 L03}
 
 **SUBTITLES**
 - L01 · EN · Without a war, all his fortune is yours.
@@ -272,7 +272,7 @@ Table columns: `SEC` `=` = film clip ki lambai · `MODE` `PULL` film clip / `GFX
 ## TRL01S08 · STINGER — "क्या जीता?" · ⏱ 0:06
 - **LOC:** LOC_DYUTA_SABHA (day, packed; the board in lamplight)
 - **CAST:** =
-- **CE:** 2.58.41; 2.58.4–10
+- **CE:** 2.58.41; 2.58.8
 - **HOOK:** Title ke baad — andha raja aage jhukta hai: "kya jeeta?" Paasa ghoomta hai… aur ruknne se pehle andhera.
 - **MUSIC:** MUS_TRL_S4
 - **SFX:** SFX_TRL_DICE_SLOW
@@ -280,13 +280,13 @@ Table columns: `SEC` `=` = film clip ki lambai · `MODE` `PULL` film clip / `GFX
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND | TC | SOURCE |
 |---|---|---|---|---|---|---|---|---|---|
-| 01 | = | PULL | = | the blind king leaning forward, unable to hide his glee | — | L01 | room tone only | 2:48.0–2:50.5 | P1C07S01-13 |
+| 01 | = | PULL | = | the blind king leaning forward, unable to hide his glee | — | L01 | room tone only | 2:48.0–2:50.5 | P1C07S07-04 |
 | 02 | 8×2 | T2V | — | macro 100 mm, 120 fps, very shallow focus — one dark vibhītaka nut-die tumbling across the dark wooden gaming board; lamplight glinting on its ridges | the die bounces, slows, tips toward its last face — the clip must end before it settles; no hands, no faces | — | SFX_TRL_DICE_SLOW | 2:50.5–2:52.5 | NEW |
 | 03 | — | GFX | — | pure black | — | L02 | the whisper, then nothing | 2:52.5–2:54.0 | — |
 
 **DIALOGUE**
-- L01 · DHR_B · VOX_02 · [eager, unable to hide it] क्या जीता? …क्या जीता? {CE 2.58.41 · VO = P1C07S01 L16}
-- L02 · SHK_B (V.O.) · VOX_11 · [softer] जितम्। {CE 2.58.4–10 · VO = P1C07S01 L03}
+- L01 · DHR_B · VOX_02 · [eager, unable to hide it] क्या जीता? क्या जीता? {CE 2.58.41c · VO = P1C07S07 L03}
+- L02 · SHK_B (V.O.) · VOX_11 · [softer] जितम्। {CE 2.58.8c · VO = P1C07S04 L03}
 
 **SUBTITLES**
 - L01 · EN · Has he won? …Has he won?

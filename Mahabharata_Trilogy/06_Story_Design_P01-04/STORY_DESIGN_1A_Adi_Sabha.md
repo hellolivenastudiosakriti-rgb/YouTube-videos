@@ -732,6 +732,18 @@ This sequence is an intercut, in this order:
   - "Stake Kṛṣṇā and win yourself back" (2.58.31);
   - **Yudhiṣṭhira describes her with love as he stakes her** (2.58.32–37);
   - "Won." Vidura holds his head; Dhṛtarāṣṭra keeps asking "what's won?" (2.58.40–41).
+- **Not CE:** the Pāṇḍavas greeting the kings (*0501); "the armed beat the unarmed" (*0502–*0504); more "won" lines (*0505–*0510); Citraratha beaten in battle (*0511); the stars of Vidura's and Duryodhana's speeches (*0514–*0522); more numbers (*0523–*0524); the clothes "all but the weapons" (*0525); "endowed with every virtue" (*0526); Bāhlika, Somadatta and Saṃjaya named (*0527).
+- **Notes from the screenplay (22 Dec):**
+  - Seven scenes, 7:00. 39 spoken lines, 135 pādas checked. [BRIDGE]s: the brothers' faces as each is staked (2.54.22; 2.58.11–24).
+  - The narrator's refrain, fourteen times, says Śakuni cheats: "determined, resorting to deceit" (2.54.7 and on). The film speaks it once, as V.O.
+  - Yudhiṣṭhira calls dice "deceit, sinful" before he plays (2.53.2), and calls the proxy "unequal" but lets it go on (2.53.16).
+  - Vidura speaks in the middle of the game, after the ten stakes and before the kingdom (2.55–2.57). His "cried like a jackal at birth" (2.55.2) is spoken only, as his claim: the Ādi CE has the jackals howl at Dhṛtarāṣṭra's question (1.107.28). His "give up one for the family" (2.55.10) is the verse he said at the birth (1.107.32).
+  - 2.56.6 is a hard verse; its sense is uncertain. It stays in ACTION, marked so.
+  - Draupadī is not in the hall. While Yudhiṣṭhira describes her (2.58.32–37), she is seen only in his memory's grade [DESIGN].
+  - Karṇa exults with Duḥśāsana; the other members of the hall weep (2.58.42). There is no Duryodhana leaping up and no loud laugh.
+  - Looks: new extra `X_GAMBLER` (2.52.37). Cue `MUS_P1C07_A` now 7:00.
+  - Production `P1C07` S01 (3:45) becomes S01–S07 (7:00); old S02–S12 become S08–S18; the chapter grows by 3:15 (≈170:55 – 202:55). The old lines were paraphrase. The trailer's dice, "जितम्", "…स्वयं", "your beloved queen", "such a Pāñcālī", "what is won?" and the last "जितम्!" now point to the new S01–S07, with words taken from the CE lines.
+- **Screenplay:** `../03_Screenplays/1A/A32_Pehla_Dyuta.md` (v1, 22 Dec).
 
 **A33 · Draupadī in the hall (2:50–3:00)**
 - **HOOK@170:** "Bring Draupadī to sweep the house" (2.59). Vidura: "staked by a king who was no longer his own master" (2.59.4).
@@ -942,6 +954,11 @@ These cards are not in the theatrical cut, or appear there only as a mirror.
 | Yudhiṣṭhira himself sends Duryodhana fresh clothes | "On the king's order" (2.43.6; 2.46.31); which king is not said | SA-05-01 |
 | Śakuni: "victory is possible only by trickery" | *0434. The CE: Yudhiṣṭhira loves dice and cannot play; I have no equal (2.44.18–19) | SA-05-03 |
 | The invitation at night, with Draupadī and Bhīma watching | Old production. The CE: Vidura at the palace; Draupadī leads the women the next day (2.52.3–17) | SA-05-10 |
+| Duryodhana leaps up; Karṇa laughs out loud at the stake of Draupadī | Old production. The CE: Karṇa rejoices with Duḥśāsana and the others; tears in the others' eyes (2.58.42) | SA-06-07 |
+| The dice hall built of timber, smoke hanging in the lamplight | Old production. The CE: a thousand pillars worked with gold and beryl, crystal-crowned gateways (2.51.17) | SA-06-01 |
+| The newborn Duryodhana crying, shown | *1142 in the Ādi (he brays like a donkey). The CE: jackals howl at Dhṛtarāṣṭra's question (1.107.28); in the Sabhā the cry is Vidura's claim, spoken (2.55.2) | SA-06-03 |
+| The princes stake their clothes, "all but their weapons" | *0525. The CE: their ornaments (2.58.9) | SA-06-04 |
+| Bāhlika, Somadatta and Saṃjaya sweating among the elders | *0527. The CE: Bhīṣma, Droṇa, Kṛpa "and the others" (2.58.39) | SA-06-07 |
 | Kṛṣṇa sends the saris; 108 saris; her prayer | The garment multiplies; no agent is named | SA-06-15 |
 | All four vows in the hall; Draupadī's thigh curse | The thigh vow in the hall; the four vows at the exit | SA-07-02, SA-07-11 |
 | Vyāsa's prophecy at the end | Nārada's | SA-07-15 |

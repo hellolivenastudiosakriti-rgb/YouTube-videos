@@ -63,13 +63,13 @@
 | 2 | 15:00 | P1C06S24 EXT./INT. GIRIVRAJA — DAY — "BY NO DOOR" | Jarāsaṃdha: "सच कहो, कौन हो तुम?" — Kṛṣṇa: "शत्रु के घर में बिना द्वार…" | P1C06S25 INT. JARĀSAṂDHA'S HALL — DAY — "THE SLAUGHTER OF MEN HAS NEVER BEEN SEEN" |
 | 3 | 22:49 | P1C06S40 EXT. THE RĀJASŪYA GROUND — DAY — "THE THIRD NATURE"; AMBĀ; THE HAṂSA | Śiśupāla: "हंस की तरह तुम भी अब अपने ही जाति-बंधुओं से वध पाओगे।" | P1C06S41 EXT. THE RĀJASŪYA GROUND → SHADOW PLAY — THREE EYES, FOUR ARMS |
 
-## P1C07 · द्यूत (28:45) — 3 breaks
+## P1C07 · द्यूत (32:00) — 3 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 6:45 | P1C07S03 INT. CORRIDOR → HALL — THE DRAGGING | Usne kisi ko pukaara nahi. (17.6 mein yaad rakhna.) | P1C07S04 INT. HALL — THE QUESTION BEFORE THE ELDERS |
-| 2 | 15:15 | P1C07S06 INT. HALL — THE MIRACLE — ABSOLUTE SILENCE | Usne kisi ko nahi pukaara. CE koi kaaran nahi deta — khaamoshi hi kaaran hai. | P1C07S07 INT. HALL — THE THIGH |
-| 3 | 21:30 | P1C07S09 EXT. ROAD / INT. HALL — NIGHT — ANUDYŪTA | Ghar ka raasta aadha taya — aur ek sawaar peeche se aata hai. | P1C07S10 INT. HALL — THE FOUR VOWS — ELEVATION #8 |
+| 1 | 8:45 | P1C07S08 INT. WOMEN'S QUARTERS — "पहले किसे हारा?" | Ek sevak jo sher ki maand mein kutte ki tarah ghusta hai — aur ek prashn lekar lautta hai. | P1C07S09 INT. CORRIDOR → HALL — THE DRAGGING |
+| 2 | 16:00 | P1C07S11 INT. HALL — BROTHERS, AND ONE KAURAVA | Ek Kaurava khada hota hai — aur Karṇa woh kehta hai jo use hamesha ke liye daagdaar kar dega. | P1C07S12 INT. HALL — THE MIRACLE — ABSOLUTE SILENCE |
+| 3 | 24:45 | P1C07S15 EXT. ROAD / INT. HALL — NIGHT — ANUDYŪTA | Ghar ka raasta aadha taya — aur ek sawaar peeche se aata hai. | P1C07S16 INT. HALL — THE FOUR VOWS — ELEVATION #8 |
 
 ## P2C01 · किर्मीर (17:30) — 1 break
 

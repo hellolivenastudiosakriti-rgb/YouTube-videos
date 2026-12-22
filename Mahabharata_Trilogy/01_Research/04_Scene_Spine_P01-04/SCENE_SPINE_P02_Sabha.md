@@ -415,46 +415,74 @@ SA-06-09 · Title · TAG · CE ref
 ## Act 6 · The first game and Draupadī in the hall (CE 2.53–2.62)
 
 **SA-06-01 · "My uncle plays for me"** · `MAIN` · CE 2.53.1–21
-- Lines (CE): Yudhiṣṭhira: cheating at dice is sinful; there is no kṣatriya valour in it. Śakuni: "If you are afraid, withdraw."
-- The vow again (2.53.13).
-- Lines (CE): Duryodhana: "I'll put up the stakes; my uncle plays for me" (2.53.15). Yudhiṣṭhira objects that this is unequal but lets it go on (2.53.16).
-- Bhīṣma, Droṇa, Kṛpa and Vidura enter, "not pleased" (2.53.17–21).
+- Śakuni: the hall is spread; let the rule of the game be set (2.53.1).
+- Lines (CE): Yudhiṣṭhira: "Dicing is deceit, sinful; there is no kṣatriya valour in it, and no sure policy. King, why do you praise dice?" (2.53.2).
+- Śakuni: the skilled player bears all; Yudhiṣṭhira gives Asita Devala's saying, that victory by dharma in battle is the better game, and wants neither happiness nor wealth by deceit; Śakuni: the learned beat the unlearned by deceit too, and men do not call it deceit (2.53.3–11).
+- Lines (CE): Śakuni: "…if you think it deceit, turn back from the game, if you are afraid" (2.53.12). Yudhiṣṭhira: "Challenged, I would not turn back: that is my set vow. And fate is strong, king; I stand in the power of what is ordained" (2.53.13).
+- Lines (CE): Duryodhana: "I will give the jewels and the wealth, lord of the people; and for me this one plays: Śakuni, my uncle" (2.53.15). Yudhiṣṭhira: "One playing for another seems unequal to me. Knowing this, take it as you wish; let it go on so" (2.53.16).
+- Narration (CE): the kings come in behind Dhṛtarāṣṭra; "Bhīṣma, Droṇa, Kṛpa and wise Vidura followed them, not very glad in mind" (2.53.17–18). They sit on lion-thrones, the hall like heaven full of gods, and the friendly game (*suhṛddyūta*) begins (2.53.19–21).
+- ⚠ Not CE: the Pāṇḍavas greeting the kings as they enter (*0501); "the armed beat the unarmed" (*0502–*0504).
+- Film: A32.1.
 
 **SA-06-02 · Stakes one to ten: "Won"** · `MAIN` (montage) · CE 2.53.22–2.54.29
-- Each throw ends in Śakuni's "Won!":
-  1. a pearl necklace (2.53.22);
-  2. 100 jars of gold (2.54.2);
+- Lines (CE): Yudhiṣṭhira: "This, king, very precious, born of the ocean's whirl, a splendid gem above the necklace, set in the finest gold: this is my wealth, king; but what is your counter-stake?" (2.53.22–23ab).
+- Narration (CE): "Then Śakuni, who knew the truth of the dice, took up the dice." Śakuni: "Won" (2.53.25). From here the narrator's refrain is "hearing this, determined, resorting to deceit, Śakuni said 'Won' to Yudhiṣṭhira" (2.54.7 and on).
+- The ten stakes, each won:
+  1. the gem on the necklace (2.53.22);
+  2. a hundred jars of gold (2.54.2);
   3. the royal chariot with eight horses (2.54.4–6);
-  4. 1,000 elephants (2.54.8–10);
-  5. 100,000 slave-women (2.54.12–14);
+  4. a thousand elephants (2.54.8–10);
+  5. a hundred thousand slave-women (2.54.12–14);
   6. as many male slaves (2.54.16–17);
   7. as many chariots (2.54.19–20);
-  8. the Gandharva horses Citraratha gave Arjuna (2.54.22);
-  9. carts, chariots and horses by the ten thousand, and 60,000 warriors (2.54.24–26);
-  10. 400 treasure chests (2.54.28).
+  8. the Gandharva horses Citraratha gave Arjuna (2.54.22): Lines (CE): "…this is my wealth, king; with it I play with you";
+  9. chariots, carts and horses by the ten thousand, and sixty thousand broad-chested men (2.54.24–26);
+  10. four hundred treasure chests (2.54.28).
+- ⚠ Not CE: more "won" lines and "with what will you play now?" (*0505–*0510); Citraratha beaten in battle (*0511).
+- Film: A32.2.
 
 **SA-06-03 · Vidura: "Let Śakuni go back where he came from"** · `MAIN` · CE 2.55–2.57
-- Lines (CE): Vidura to Dhṛtarāṣṭra: Duryodhana howled like a jackal at birth; the Yādavas gave up Kaṃsa; "let Arjuna restrain him"; the birds that spat gold; "let the mountaineer Śakuni go back where he came from" (2.56.10).
-- Lines (CE): Duryodhana to Vidura: "Go where you like — an unchaste woman leaves however well kept" (2.57.12).
+- Lines (CE): Vidura to Dhṛtarāṣṭra: "He who of old, as soon as born, cried discordantly like a jackal… Duryodhana… will be the cause of the end" (2.55.2). This is Vidura's claim; in the Ādi CE the jackals howl at Dhṛtarāṣṭra's question (1.107.28).
+- The Andhakas, Yādavas and Bhojas gave up Kaṃsa (2.55.6–7).
+- Lines (CE): "At your bidding let Savyasācin restrain Suyodhana… With a crow buy these bright-plumed peacocks, with a jackal these tigers: buy the Pāṇḍavas, king" (2.55.8–9).
+- "Give up one man for the family" (2.55.10, the same verse as 1.107.32); the birds that spat gold; the gardener and the charcoal-burner (2.55.11–17). Dice is the root of quarrel; quench the fire without war (2.56.1–9).
+- Lines (CE): "We know Saubala's play; the mountaineer knows deceit at dice. Let Śakuni go back where he came from: the mountaineer who fights by māyā, Bhārata" (2.56.10).
+- Lines (CE): Duryodhana: "Go wherever you wish, Vidura; even well coaxed, an unchaste woman leaves" (2.57.12cd), after "you praise our enemies… the snake in the lap" (2.57.1–11).
+- Lines (CE): Vidura: "A man who speaks to please is easily found here, Prātipīya; but one who speaks, and one who hears, the unpleasant but wholesome, is rare" (2.57.17), and more (2.57.13–21).
+- ⚠ Not CE: the stars of 2.55–2.57 (*0514–*0522).
+- Film: A32.3 (2.56.6 is a hard verse; its sense is uncertain).
 
 **SA-06-04 · Wealth, cattle, kingdom, ornaments** · `MAIN` (montage) · CE 2.58.1–10
-- 11. countless wealth (2.58.3); 12. cattle, goats and sheep "east of the Sindhu" (2.58.5); 13. city, country and land (2.58.7); 14. the princes' ornaments (2.58.9).
+- Lines (CE): Śakuni: "You have lost much wealth of the Pāṇḍavas, Yudhiṣṭhira. Tell me, Kaunteya, if you have wealth not yet lost" (2.58.1).
+- 11. countless wealth, counted up to *samudra* (2.58.3); 12. cattle, horses, goats and sheep east of the Sindhu (2.58.5).
+- Lines (CE): Yudhiṣṭhira: "The city, the country, the land, except the brāhmaṇas' wealth; and the men, except the brāhmaṇas, king: this is my remaining wealth…" (2.58.7). 13. Won (2.58.8).
+- 14. the princes' ornaments (2.58.9–10).
+- ⚠ Not CE: more numbers (*0523–*0524); the princes' clothes, "all but their weapons" (*0525).
+- Film: A32.4.
 
 **SA-06-05 · The brothers, then himself** · `MAIN` · CE 2.58.11–30
-- 15. Nakula (2.58.11); 16. Sahadeva (2.58.14).
-- Lines (CE): Śakuni: "You value Bhīma and Arjuna more." Yudhiṣṭhira: "You try to divide us."
-- 17. Arjuna (2.58.20); 18. Bhīma (2.58.23–24); 19. himself (2.58.27).
-- Lines (CE): Śakuni: "This was the worst thing you did, to lose yourself; when wealth is still left, losing oneself is wicked" (2.58.29).
+- Lines (CE): Yudhiṣṭhira: "Dark, young, red-eyed, lion-shouldered, long-armed Nakula is my one stake…" (2.58.11). Śakuni: "your dear Nakula is ours" (2.58.12). 15. Won (2.58.13).
+- Lines (CE): "This Sahadeva teaches the dharmas, and in this world has the name of a learned man…" (2.58.14). 16. Won (2.58.15).
+- Śakuni: Bhīma and Arjuna weigh more with you. Yudhiṣṭhira: "you try to split us, who are of one mind" (2.58.16–17). Śakuni: the gambler's babble (2.58.18–19).
+- Lines (CE): "He who carries us over in battle like a boat… with that world-hero Phalguna, who does not deserve it, I play, Śakuni" (2.58.20). 17. Won (2.58.21).
+- Lines (CE): "He whose equal in strength no man is, foremost of *gadā*-bearers… with that prince Bhīmasena, who does not deserve it, I play, king" (2.58.22–24). 18. Won (2.58.25).
+- Lines (CE): "I am the most distinguished of all the brothers, and dear to them. Won, we will do your work ourselves, in the calamity of (my)self" (2.58.26–27). 19. Won (2.58.28).
+- Lines (CE): Śakuni: "This was the most wicked thing you did, that you lost yourself. With wealth still left, king, losing oneself is wicked" (2.58.29).
+- He "defeats" the heroes one by one, *ākṣepeṇa* (by a throw, or a taunt) (2.58.30).
+- Film: A32.5.
 
 **SA-06-06 · "Stake her and win yourself back"** · `MAIN` · CE 2.58.31–37
-- Lines (CE): Śakuni: "There is still your beloved queen, one stake not lost. Stake Kṛṣṇā and win yourself back" (2.58.31).
-- Lines (CE): Yudhiṣṭhira describes her as he stakes her: neither short nor tall, neither too dark nor too fair, eyes and fragrance of the autumn lotus; the last to sleep and the first to wake (2.58.32–37).
-- Film: he describes her with love while losing her.
+- Lines (CE): Śakuni: "There is your beloved queen, one stake not lost. Stake Kṛṣṇā Pāñcālī, and with her win yourself back" (2.58.31).
+- Lines (CE): Yudhiṣṭhira describes her as he stakes her: "Neither short nor tall, not too dark nor ruddy, with eyes red with love… with eyes like autumn lotus petals, fragrant as autumn lotuses… She who lies down last and wakes first…" (2.58.32–36); "With such a Pāñcālī, king, slender-waisted, lovely-limbed Draupadī, come, Saubala, I play the stake" (2.58.37).
+- ⚠ Not CE: "endowed with every virtue, agreeable, sweet-spoken" (*0526).
+- Film: A32.6 (he describes her with love while losing her; her images in his memory are [DESIGN]).
 
 **SA-06-07 · "Won": the hall reacts** · `MAIN` · CE 2.58.38–43
-- The hall is shaken; the elders cry "shame". Bhīṣma, Droṇa and Kṛpa sweat; Vidura holds his head like a dead man (2.58.40).
-- Dhṛtarāṣṭra keeps asking "what's won, what's won?" and cannot hide his delight (2.58.41).
-- Karṇa exults with Duḥśāsana and the others (2.58.42). Śakuni, flushed with victory, says "Won!" without a thought and takes up the dice again (2.58.43).
+- Narration (CE): "Shame! shame!" from the old members of the hall (2.58.38). The hall is shaken; Bhīṣma, Droṇa, Kṛpa and the others break into sweat (2.58.39). "Holding his head, Vidura became as if lifeless; he sat thinking, face down, breathing like a snake" (2.58.40).
+- Lines (CE): Dhṛtarāṣṭra, delighted, keeps asking "What is won? what is won?" and cannot guard his face (2.58.41).
+- Narration (CE): "Karṇa rejoiced greatly, with Duḥśāsana and the others; and from the eyes of the other members of the hall tears fell" (2.58.42). Śakuni, flushed with victory, says "Won!" and takes up the dice again (2.58.43).
+- ⚠ Not CE: Bāhlika, Somadatta and Saṃjaya named among the elders (*0527).
+- Film: A32.7.
 
 **SA-06-08 · "Bring her to sweep"** · `MAIN` · CE 2.59
 - Lines (CE): Duryodhana: "Bring Draupadī to sweep the house."
