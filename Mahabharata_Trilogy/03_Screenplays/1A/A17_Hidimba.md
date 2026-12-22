@@ -9,7 +9,7 @@
 - **Beats from the Story Design:**
   - intensity per minute 3 5 7 8 4;
   - QUIET@90 (the banyan), HOOK@92 (Hiḍimbā sees him; Hiḍimba comes), SET@93 (eight bow-lengths; the family wakes; Hiḍimba killed), QUIET@94 (the plea, "by day only", Ghaṭotkaca).
-- **Source of every line:** the BORI e-text, read verse by verse for this draft, with every star passage of 1.138.9–1.143 (*1507 to *1572) and the appendix passages placed there (App. I Nos. 87, 88). Section 4 shows where each verse is used; section 5 lists every spoken line with its verse.
+- **Source of every line:** the BORI e-text, read verse by verse for this draft, with every star passage of 1.138.9–1.143 (*1507 to *1572) and the appendix passages placed there (App. I Nos. 87, 88, 89). Section 4 shows where each verse is used; section 5 lists every spoken line with its verse.
 
 ---
 
@@ -34,7 +34,7 @@
 - **Ped uthaakar maarna, pedon ke naam (śāla, tāla, aam, bargad…), Garuḍa aur saanp** stars hain (*1536–*1537). CE: "बड़े-बड़े पेड़ टूटे, लताएँ उखड़ीं — जैसे साठ बरस के दो मतवाले हाथी" (1.141.23). **Saath baras ke haathi yahan CE hai**; 1.138 wala (*1497) star tha.
 - **Bhīma ki Dhṛtarāṣṭra ko dhamki** ("Yudhiṣṭhira aagya nahi deta, isliye tu jeeta hai… Karṇa aur Saubala ke saath Yama ke ghar bhejta", *1515) **CE nahi** (Ganguli chhaapta hai). CE vilaap mein: "निकाल दिया; …किसी तरह नहीं जले" (1.138.28).
 - **Bhīma sabko paani nahi pilaata** (*1510). CE: "जागकर, थकान उतरने पर, बाद में पानी पी लेंगे" (1.138.31).
-- **Śālihotra ka sarovar aur ped, Vyāsa ki bhavishyavaani, Kuntī: "pota chahiye to"** App. 87–88 hain (S only). **Kamalapālikā** naam *1565 aur *1585. CE mein nahi.
+- **Śālihotra ka sarovar aur ped, Vyāsa ki bhavishyavaani, Kuntī: "pota chahiye to"** App. 87–88 hain (S only). Raat ko Hiḍimbā ka Bhīma ko ghar laana aur Kuntī ke paas sona, aur Vyāsa ka "bahu ke saath" milna App. 89 hai. **Kamalapālikā** naam *1565 aur *1585. CE mein nahi.
 - **Looks:** jaṭā aur valkal-ajina (tapasvi vesh) 1.144.3 mein aate hain (A18). A17 mein Pāṇḍava abhi B looks mein, aag aur raah ki dhool ke saath. Production `P1C05` mein C looks the; badle.
 
 **Look Bible, cards aur production mein CE sudhaar** (Captain ka niyam: "Abhi CE ke hisaab se hi chalte hai"):
@@ -520,6 +520,7 @@ Every star passage of 1.138.9–1.143 is listed here.
 | **"Enjoy Bhīma until you know you are with child"; Kuntī on her hip; the leaf hut; Kuntī to Bhīma: "give her a son"** | App. I No. 88 (S only) | 1.143.16–19 |
 | **Bhīma: "until a son is born, I will go with you"** | *1561 (Ganguli prints it) | Bhīma says nothing after 1.143.1 |
 | *1558–*1560, *1562–*1564 (rites, royal food, Himālaya bowers) | stars | 1.143.17, 20–26 |
+| **Bhīma's pleasure with her; at night she brings him home and sleeps beside Kuntī; Vyāsa comes "with the daughter-in-law"** | App. I No. 89 (D5 S, after 1.143.26) | 1.143.20–26: by day only; 1.144.6: Vyāsa meets the Pāṇḍavas and Kuntī |
 | **"After Vyāsa had gone, six months at the banyan"; Kamalapālikā** | *1565 | 1.143.26–27 |
 | **"Seven months"** | *1566 | No length of time is given |
 | "Long-nosed, broad-chested, with bulging calves" | *1567 (Ganguli prints it) | 1.143.28–30 |

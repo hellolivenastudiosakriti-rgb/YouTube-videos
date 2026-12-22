@@ -44,11 +44,11 @@ Every one of the 716 cards is assigned to at least one set (checked by the scrip
 | `LOC_GANGA_HASTINAPURA` | Gaṅgā bank near Hāstinapura (Pratīpa, Gaṅgā, Pāṇḍu's funeral) | 4 | 1A | AD-12-03, AD-12-04, AD-12-05, AD-14-14 |
 | `LOC_KUNTIBHOJA` | Kuntibhoja's palace (Durvāsas, the Sun, the svayaṃvara) | 4 | 1A+1B | AD-13-04, AD-13-06, VA-32-04, VA-32-05 |
 | `LOC_TAPOVANA` | Forest hermitages (Bharadvāja; Rāma Jāmadagnya; Yāja's; Dhaumya's Utkocaka) | 4 | 1A | AD-15-07, AD-15-08, AD-17-02, AD-17-15 |
+| `LOC_SAL_FOREST` | Forest by day (Ekalavya; the dawn walk with Hiḍimbā, and her days with Bhīma: "great śāla forests", 1.143.24; the CE gives no length of time; the road from forest to forest, and Vyāsa, 1.144.1–11) | 4 | 1A | AD-15-15, AD-16-19, AD-16-20, AD-16-21 |
 | `LOC_VARANAVATA` | Vāraṇāvata and the lac house | 4 | 1A | AD-16-09, AD-16-10, AD-16-11, AD-16-13 |
 | `LOC_RAIVATAKA` | Raivataka hill festival | 4 | 1A | AD-19-08, AD-19-09, AD-19-10, AD-19-11 |
 | `LOC_BADARI_NEW` | Badarī, Nara-Nārāyaṇa hermitage | 4 | 1B | VA-13-06, VA-14-01, VA-16-01, VA-16-02 |
 | `LOC_KADALI_GROVE_NEW` | The plantain grove where Hanumān lies | 4 | 1B | VA-14-02, VA-14-03, VA-14-04, VA-14-05 |
-| `LOC_SAL_FOREST` | Forest by day (Ekalavya; the dawn walk with Hiḍimbā, and her days with Bhīma: "great śāla forests", 1.143.24; the CE gives no length of time) | 3 | 1A | AD-15-15, AD-16-19, AD-16-20 |
 | `LOC_GANGA_NIGHT` | The Gaṅgā by night (Aṅgāraparṇa; the CE has no Gaṅgā crossing after the lac house: that is *1494 and App. 85) | 3 | 1A | AD-17-08, AD-17-09, AD-17-10 |
 | `LOC_DRUPADA_ALTAR` | Drupada's fire altar (the twins rise) | 3 | 1A | AD-17-03, AD-17-04, AD-17-05 |
 | `LOC_DVARAKA_SUDHARMA` | Sudharmā hall, Dvārakā | 3 | 1A | AD-19-12, AD-19-13, AD-20-01 |
@@ -60,6 +60,7 @@ Every one of the 716 cards is assigned to at least one set (checked by the scrip
 | `LOC_PRAMANAKOTI` | Pramāṇakoṭi on the Gaṅgā (the poisoning) | 2 | 1A | AD-15-03, AD-15-04 |
 | `LOC_AHICCHATRA` | Ahicchatrā: Drupada's city and hall as king of the northern Pañcālas (1.121.10; the insult, 1.122, where the CE does not name the city); the city the pupils crush and Pārtha wins, given to Droṇa (1.128.4, 17–18) | 2 | 1A | AD-15-09, AD-16-03 |
 | `LOC_HASTINAPURA_ROAD` | Road out of Hāstinapura (send-offs) | 2 | 1A | AD-16-08, SA-01-02 |
+| `LOC_BAKA_FOREST` | Baka's forest near Ekacakrā (*bakavana*, 1.152.17: the food, 1.151.1–2; the tree-fight, 1.151.16; the compact, 1.152.1–5) | 2 | 1A | AD-16-26, AD-16-27 |
 | `LOC_KHANDAVAPRASTHA` | Khāṇḍavaprastha → Indraprastha city | 2 | 1A | AD-18-13, AD-20-04 |
 | `LOC_MANALURA` | Maṇalūra | 2 | 1A | AD-19-05, AD-19-07 |
 | `LOC_GANGA_EXILE` | Gaṅgā bank, the Pramāṇa banyan (first night of exile) | 2 | 1B | VA-01-02, VA-01-03 |
@@ -83,7 +84,6 @@ Every one of the 716 cards is assigned to at least one set (checked by the scrip
 | `LOC_CAMPA_GHAT` | Campā / the Gaṅgā where Adhiratha finds the basket | 1 | 1B | VA-32-07 |
 | `LOC_GANGA_SHALLOWS` | Gaṅgā shallows: the crocodile | 1 | 1A | AD-15-18 |
 | `LOC_VARANAVATA_TOWN` | Vāraṇāvata town: the welcome, the homes, the lodging (1.134.1–10) | 1 | 1A | AD-16-09 |
-| `LOC_BAKA_FOREST_NEW` | Baka's forest (the cart of food) | 1 | 1A | AD-16-26 |
 | `LOC_NAGA_PALACE` | Kauravya's nāga palace under the Gaṅgā | 1 | 1A | AD-19-03 |
 | `LOC_BINDUSARAS_NEW` | Bindusaras, north of Kailāsa (Maya fetches the mace, conch and crystal) | 1 | 1A | SA-01-03 |
 | `LOC_VIDURA_HOUSE` | Vidura's house (Kuntī stays) | 1 | 1A | SA-07-12 |

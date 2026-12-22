@@ -52,7 +52,8 @@
 | LOC_VARANAVATA_TOWN | वारणावत नगर | P1 | the adorned, crowded town of Vāraṇāvata (1.134.5): a great gate, streets of homes of all four orders, a lodging with a courtyard [DESIGN: added 21 Dec] | day |
 | LOC_VARANAVATA | वारणावत — लाक्षागृह | P1 | a fine new four-halled mansion of timber, lac, resin and ghee-soaked thatch, against the armoury at the edge of the rampart (1.135.13), a moat around (1.135.16); at its centre a hidden burrow mouth with a small door level with the floor (1.135.17) | day; night; a fierce wind at night; inferno; dawn ashes |
 | LOC_FOREST_NIGHT | घना वन (रात्रि) | P1,P2 | a primeval forest at night, huge trees, moonlight, a clearing where the stars are visible | night; fire glow; moonlit |
-| LOC_EKACHAKRA | एकचक्रा नगरी | P1 | a small brahmin town, a poor house with a courtyard; outside, a rākṣasa's forest with bones | day |
+| LOC_EKACHAKRA | एकचक्रा नगरी | P1 | a small town of mud-walled houses; a poor brahmin's house with inner rooms and a courtyard; a town gate | day; dusk; night lamp; daybreak |
+| LOC_BAKA_FOREST | बक का वन | P1 | Baka's forest (*bakavana*, 1.152.17): a dark forest of great trees near Ekacakrā, where a man-eater lives; later its trees are torn up and broken (1.151.16, 20) | day |
 | LOC_GANGA_NIGHT | रात्रि में गंगा | P1 | the Gaṅgā at night, a gandharva chariot on the water | night |
 | LOC_POTTER_HUT | कुम्हार की कुटिया | P1 | a potter's hut with a wheel, clay pots, a hearth | night |
 | LOC_KHANDAVAPRASTHA | खांडवप्रस्थ → इंद्रप्रस्थ | P1 | a barren plain at the edge of an immense dark forest, later rising into Indraprastha: brick ramparts, moat, timber halls | day; construction time-lapse |

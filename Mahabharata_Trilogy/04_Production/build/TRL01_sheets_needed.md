@@ -105,7 +105,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 ### `LOC_EKACHAKRA` — location plate
 Trailer: TRL01S02-09
 ```text
-a small brahmin town, a poor house with a courtyard; outside, a rākṣasa's forest with bones
+a small town of mud-walled houses; a poor brahmin's house with inner rooms and a courtyard; a town gate
 ```
 
 ### `LOC_DRUPADA_ALTAR` — location plate

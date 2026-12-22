@@ -88,7 +88,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P1C04_L | Hāstinapura mourns ("Today Pāṇḍu has died", 1.137.11); Vidura grieves little | FLOW | THM_DHARMA with an elegy for Hastinapura | 1:35 |
 | MUS_P1C05_A | The banyan; Bhīma's watch; Hiḍimba and his sister; the fight away from the sleepers | FLOW | a low, quiet drone under the sārasa cries for the watch, a tender line for Hiḍimbā, then raw forest-fight percussion (THM_BHIMA) | 3:40 |
 | MUS_P1C05_B | By day only; the flight; Ghaṭotkaca | FLOW | wild tender cue for the plea and the flight, huge drums for the giant child, a low close for Indra's purpose | 1:20 |
-| MUS_P1C05_C | Baka | FLOW | comic march turning horrific | 1:30 |
+| MUS_P1C05_C | Vyāsa and Ekacakrā; the wailing house; Kuntī's choice; Baka; the festival | FLOW | a calm ascetic line for the road and Vyāsa; a bare, aching cue for the family, lifted by the boy's blade of grass; Kuntī's resolve; a comic march for the meal turning horrific for the fight (THM_BHIMA); a festive close | 5:00 |
 | MUS_P1C05_D | Born of fire | FLOW | THM_DRAUPADI first statement — sarangi rising out of fire roar | 2:00 |
 | MUS_P1C05_E | Gandharva on the Gaṅgā | FLOW | night action cue with eerie strings | 1:00 |
 | MUS_P1C05_F | Svayaṁvara pageant | FLOW | royal procession; THM_KRISHNA almost subliminal | 2:00 |
@@ -410,7 +410,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | SFX_TAIL_THUMP | Hanumān's tail | EL | a huge tail slapping the ground like thunder, echo in mountains | 3s |
 | SFX_RAKSHASA_ROAR | Rākṣasa roar | EL | a giant man-eater's roar in a forest, trees shaking | 3s |
 | SFX_BONE_CRACK | Bones breaking | EL | a heavy body being broken, deep bone crack | 2s |
-| SFX_BACK_BREAK | Back broken over a knee | EL | a spine snapping over a knee, a final exhale | 2s |
+| SFX_BACK_BREAK | Back broken, folded double under a knee | EL | a spine snapping as a huge body is folded double, a knee pressing the back (1.151.22–24), a final exhale | 2s |
 | SFX_CROWD_ROAR | Arena roar | EL | thousands of people roaring in a timber arena | 8s LOOP |
 | SFX_CROWD_GASP | Crowd gasp | EL | a huge crowd gasping at once then silence | 3s |
 | SFX_HAHAKARA | Cry of horror | EL | a crowd crying out in horror and shouting | 4s |
@@ -575,6 +575,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | VOX_U43 | The half-golden mongoose | a small, dry, precise voice with a human ring, a faint echo | Creative · 0.8 · 0.35 |
 | VOX_U44 | Ugraśravas Sauti (the Sūta) | the oldest storyteller of all: warm, unhurried, a smile in the voice — heard only in the last scene | Natural · 0.85 · 0.2 |
 | VOX_U46 | Purocana | soft, smiling, quick minister's voice; says little (1.132.18) | Natural · 0.85 · 0.3 |
+| VOX_U47 | Ekacakrā boy | a small child's sweet, unclear voice (*kalam avyaktam*, 1.147.20), delighted | Natural · 0.85 · 0.3 |
 | VOX_CROWD | Crowd lines ("धिक्!", "भीष्म!", "अर्जुन!") | build from 12 different utility voices, each line generated 3× with slight variation, layered and panned | — |
 
 ---

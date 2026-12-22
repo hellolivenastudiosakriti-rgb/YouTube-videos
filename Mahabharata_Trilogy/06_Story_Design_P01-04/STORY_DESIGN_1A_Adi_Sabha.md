@@ -454,14 +454,25 @@ This sequence is an intercut, in this order:
 - **Screenplay:** `../03_Screenplays/1A/A17_Hidimba.md` (v1, 22 Dec).
 
 **A18 · Ekacakrā: Baka (1:35–1:40)**
-- Vyāsa sends them to Ekacakrā, as brahmacārins (AD-16-21).
+- **The ascetics' dress** (1.144.3): matted locks, bark and skins; the Pāṇḍavas' C looks begin. They recite the Veda as they go (1.144.5). Vyāsa: "They and you are all equal to me; but kin show more love to the poor and the young" (1.144.9); "live here in hiding, waiting for my coming" (1.144.11). To Kuntī: "Mother of living sons… Yudhiṣṭhira will rule all the kings of the earth" (1.144.13). Half of all the alms Bhīma eats (1.145.6). Kuntī: "That much is a man, in whom a kindness done is not lost" (1.145.14).
 - **HOOK@96 · The wailing house:**
-  - the wife's offer (1.146.29–34);
-  - the daughter's "use me as a raft" (1.147.3–18);
-  - the small boy with a blade of grass: "With this I'll kill the man-eater!" (1.147.20–22).
-- **Kuntī offers a son;** Yudhiṣṭhira rebukes her (1.149–1.150).
-- **SET@98:** Bhīma eats Baka's food while Baka beats his back; he does not look up (1.151.10–11). Knee on the back (1.151.22–24).
-- **QUIET@99:** the town freed (AD-16-27).
+  - the brāhmaṇa: "Fie on this life: pithless as a reed" (1.145.20); he cannot give up his wife, or his daughter, "a child not yet of age" (1.145.33–34);
+  - the wife: "I will go there myself" (1.146.3); "women are not to be killed… and rākṣasas know dharma" (1.146.29); "many wives are no adharma for men" (1.146.34);
+  - the daughter: "Cross over by me, as by a raft" (1.147.4);
+  - the small boy: "Don't cry, father! Don't, mother! Don't, sister!"; a blade of grass: "With this I will kill that man-eating rākṣasa!" (1.147.21–22). A great joy rises in them (1.147.23).
+- **Five, and one:** Baka's wage, "the food of a cartload of rice, two buffaloes, and one man" (1.148.6). Kuntī: "I have five sons; one of them will go" (1.149.3); "my son is mighty, *mantrasiddha*" (1.149.14). Yudhiṣṭhira: "He on whose arms we all sleep happily" (1.150.7). Kuntī: "ten thousand elephants" (1.150.15). "The townspeople must not know" (1.150.27).
+- **SET@98:** Bhīma calls Baka by name and eats his food (1.151.2). Baka: "Who is this, eating the food made ready for me while I look on?" (1.151.6). Baka strikes his back with both hands; Bhīma does not even look at him (1.151.10–11). He touches water, catches the tree in his left hand (1.151.13–14); the tree-fight (1.151.16–20). His knee pressing the back, he folds Baka double (1.151.22–24). The compact with Baka's people: "Never again harm humans here" (1.152.3–4).
+- **QUIET@99:** at daybreak the town finds him "like a mountain peak" (1.152.9). The brāhmaṇa guards the secret: "a *mantrasiddha* brāhmaṇa… 'do not fear for me'" (1.152.14–16). The festival; "the Pārthas lived on there" (1.152.18–19).
+- **Not CE:** Vyāsa "on the road" (*1574); Śālihotra's lake, six months (*1579); "daughter-in-law, do not weep" (*1580); Kamalapālikā (*1585); Hiḍimbā at Kuntī's side at night (App. 89); Bhīma thin and pale, the potter's pot (*1591–*1595); "smiling through tears"; "thirteen years", the cave by the Yamunā (*1626–*1627); the two black bullocks, meat and wine (App. 91); Kuntī's dream (*1643); red eyes and spike ears (*1648); **"back on his knee, broken with a crack"** (*1656); **the tree of bones, the cart with music, the following crowd** (App. 92); Baka's kin take refuge, or flee (*1658–*1660; Ganguli).
+- **Notes from the screenplay (22 Dec):**
+  - Six scenes, one location each, in the CE's order: the road and Vyāsa (`LOC_SAL_FOREST`), the house and the alms, the wailing house, five and one (`LOC_EKACHAKRA`), the meal and the fight (a new set, `LOC_BAKA_FOREST`, the CE's *bakavana*, 1.152.17), the festival (`LOC_EKACHAKRA`).
+  - "Brahmacārins" is not the CE's word here; the CE has the ascetics' form (*tāpasaṁ vapuḥ*, 1.144.3).
+  - Ganguli gives 1.145.34 to the son; the CE line is the daughter's ("a child not yet of age"). Ganguli's "almost suicide… against the Vedas" (1.150.5–6) is his; the CE says "rash and harsh", "against the way of the world". The old card's "near suicide" came from Ganguli.
+  - The cart is [DESIGN] on the wage (1.148.6); who pulls it, the CE does not say. No bones, no music, no crowd (App. 92). The body is left "at a gate" (*dvāradeśe*, 1.152.6); which gate, the CE does not say.
+  - The boy is a new speaking part (`CH_EKACHAKRA_SON`, `EKS_A`, `VOX_U47`). Baka's look is the CE's (1.151.4; 1.152.9), not *1648. The C looks were changed to matted locks, bark and black deerskin (1.144.3).
+  - Production `P1C05` S06–S07 become S06–S11; the chapter grows by 1:30, so P1C06–P1C07 shift by 1:30. Later P1C05 scenes are renumbered (+4); the trailer's pulls are updated. App. 94–95 (Jñānasāgara, Phālguna, the fish-machine) moved from the Baka card to AD-17-06.
+  - Trims for time (Vyāsa 1.144.8, 10, 14–15, 17; most of the family's speeches, 1.145.21–32, 35–40; 1.146.1–2, 4–28, 30–33, 35; 1.147.5–18; the brāhmaṇa 1.148.4–5, 7–13, 15–16; 1.149.5–12; Kuntī 1.149.1–2, 13, 15–18; 1.150.4, 12–14, 16–25; Yudhiṣṭhira 1.150.3, 6, 8–10) are kept whole for the OTT version.
+- **Screenplay:** `../03_Screenplays/1A/A18_Ekachakra.md` (v1, 22 Dec).
 
 **A19 · Born from the fire (1:40–1:44)**
 - The guest tells of Pañcāla (AD-17-01). This is the CE's natural cut.
@@ -683,6 +694,7 @@ Each name card appears the first time the character is seen as an adult or on a 
 | Vidura's digger | A16 · AD-16-10 | "I am sent by Vidura" (1.135.2) | खनक · विदुर का मित्र | Earth-caked hands; the token: "mleccha speech… 'So be it'" (1.135.6) |
 | The Niṣāda woman and her five sons | A16 · AD-16-11 | Come to the feast by chance, "driven by time" (1.136.7) | — (no name card: the CE gives no name) | — |
 | Hiḍimba, Hiḍimbā, Ghaṭotkaca | A17 · AD-16-16, AD-16-20 | Hiḍimba yawning on the *śāla* tree (1.139.3); Hiḍimbā "like a shy creeper" (1.139.18); Ghaṭotkaca taking his parents' feet (1.143.33) | हिडिम्ब / हिडिम्बा / घटोत्कच | Hiḍimba: tawny-eyed, then red-eyed (1.139.2; 1.140.2). Hiḍimbā: the finest human form (1.139.17; 1.140.13–14). Ghaṭotkaca: bald, spike-eared, a great archer (1.143.28–33) |
+| The brāhmaṇa of Ekacakrā, his wife, daughter and small son; Baka | A18 · AD-16-22, AD-16-23, AD-16-26 | The boy's blade of grass (1.147.22); Bhīma eating while Baka beats his back (1.151.10–11) | बक (the town: एकचक्रा) | The family: the father's face twisted with grief (1.145.19). Baka: huge, as if splitting the earth, a three-furrowed brow (1.151.4); like a mountain peak (1.152.9) |
 | Draupadī, Dhṛṣṭadyumna | A19 · AD-17-04/05 | Rise from the fire and the altar | कृष्णा · याज्ञसेनी / धृष्टद्युम्न | Blue-lotus fragrance; blue curling hair (1.155.41–43) / innate armour |
 | Dhaumya | A20 · AD-17-15 | Becomes the priest | धौम्य | Later: the kuśa and the sāmans of Yama (2.71.7) |
 | Kṛṣṇa, Balarāma | A21 · AD-17-23 | Recognises Arjuna in disguise | वासुदेव कृष्ण / बलराम | Later: the discus and Kaumodakī (1.216.21–25). Balarāma: garlanded, in blue (AD-19-13) |

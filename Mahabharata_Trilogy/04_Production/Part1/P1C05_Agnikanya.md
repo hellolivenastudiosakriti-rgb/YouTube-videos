@@ -1,4 +1,4 @@
-# P1C05 · अग्निकन्या — भाग १, अध्याय ५ (≈97:55 – 129:55)
+# P1C05 · अग्निकन्या — भाग १, अध्याय ५ (≈97:55 – 131:25)
 **Logline:** "Mare hue" Pāṇḍav jungle mein rākṣasoṁ se ladte hain, ek nagari ko bachate hain, aur ek kahani sunte hain — aag se janmi ek kanya ki. Phir woh kanya unki ho jaati hai — paanchon ki. Indraprastha banta hai, ek niyam banta hai, aur Arjuna barah saal ke liye nikalta hai… Subhadrā ko lekar lautne ke liye.
 **Chapter hook (end):** Yamunā ke kinare aag jaisa ek brāhmaṇ — *"mujhe bhojan do."*
 
@@ -145,54 +145,171 @@
 
 ---
 
-## P1C05S06 · INT. BRAHMIN'S HOUSE, EKACAKRĀ — THE TURN · ⏱ 1:45
-- **LOC:** LOC_EKACHAKRA (day)
-- **CAST:** EKB_A, EKW_A, EKD_A, KUN_C, BHM_C
-- **CE:** 1.145–1.150
-- **HOOK:** Ek ghar jismein har koi doosre ke badle marna chahta hai.
-- **MUSIC:** MUS_P1C05_C (enters at Kuntī's offer)
+## P1C05S06 · EXT. ŚĀLA FOREST — DAY — THE ASCETICS; VYĀSA · ⏱ 0:30
+- **LOC:** LOC_SAL_FOREST (forest after forest; a lake; shafts of light between the trunks)
+- **CAST:** YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C, KUN_C, VYA_B
+- **CE:** 1.144.1–11 (NOT CE: roots and fruit *1573; Vyāsa met "on the road" *1574; Śālihotra's lake, "six months" *1579; "daughter-in-law, do not weep" *1580)
+- **HOOK:** Paanch rājkumār ab tapasvi hain; aur pitāmaha jaante the.
+- **MUSIC:** MUS_P1C05_C (the road and Vyāsa)
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | EKB_A, EKW_A, EKD_A | MS, through a doorway | a poor brahmin family weeping — it is their turn to feed the rākṣasa | L01 | weeping |
-| 02 | 8×3 | F2V | EKB_A, EKW_A, EKD_A | alternating MCUs | each offers to go in place of the others | L02–L04 | — |
-| 03 | 8×2 | F2V | KUN_C | MCU, entering | Kuntī's offer | L05 | — |
-| 04 | 6 | F2V | BHM_C | CU — a slow, delighted grin | food | — | — |
+| 01 | 3 | T2V | — | aerial: forest after forest, lakes between them; tiny figures hurrying on | they hurry away | — | wind in leaves |
+| 02 | 4 | ING | YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C, KUN_C | at a lake's edge, low and wide: the five twist their hair into matted locks and put on bark and black deerskin; Kuntī beside them | they take the form of ascetics | — | water |
+| 03 | 4 | F2V | BHM_C, KUN_C, YUD_C, ARJ_C | tracking MS: Bhīma carries his mother at a run; then they walk at their own pace, lips moving in recitation | the Veda, the Vedāṅgas, the science of conduct | — | a low Vedic recitation under the music |
+| 04 | 3 | ING | VYA_B, YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C, KUN_C | wide, between tall śāla trunks in shafts of light: Vyāsa; they greet him and stand with joined palms | — | — | — |
+| 05 | 8×2 | F2V | VYA_B | MCU, slow push-in, warm | — | L01 | — |
 
 **DIALOGUE**
-- L01 · EKB_A · VOX_U18 · [despairing] हर घर से बारी आती है — एक गाड़ी अन्न, दो भैंसे, और एक मनुष्य। आज हमारी बारी है। {CE 1.148.5–6}
-- L02 · EKB_A · VOX_U18 · मैं जाऊँगा। तुम सबको नहीं खो सकता। {CE 1.145.30–35}
-- L03 · EKW_A · VOX_U19 · [steady] नहीं। पत्नी के लिए यही धर्म है — मैं जाऊँगी। आप रहेंगे तो बच्चे बचेंगे। {CE 1.146.1–10}
-- L04 · EKD_A · VOX_U20 · [brave] मुझे भेजिए। कन्या तो एक दिन जानी ही है… मुझसे आपका कुल बचेगा। {CE 1.147.1–10}
-- L05 · KUN_C · VOX_04 · [calm, absolute] शोक मत करो, ब्राह्मण। तुम्हारा एक ही पुत्र है… मेरे पाँच हैं। मेरा एक बेटा जाएगा। {CE 1.149.3}
+- L01 · VYA_B · VOX_18 · [calm, knowing] मैंने यह मन में जान लिया था: कैसे अधर्म में खड़े धृतराष्ट्र के पुत्रों ने तुम्हें निकाला। …वे और तुम, मेरे लिए सब बराबर हो; पर बंधु दीन और बालक पर अधिक स्नेह करते हैं। …पास का यह नगर सुंदर है; यहीं छिपकर रहो, मेरे आने की प्रतीक्षा करो। {CE 1.144.7, 9, 11}
 
 ---
 
-## P1C05S07 · EXT. BAKA'S FOREST — DAY — THE MEAL · ⏱ 1:45
-- **LOC:** LOC_EKACHAKRA (rākṣasa's forest with bones)
-- **CAST:** BHM_C, BAK_A, X_CITIZEN
-- **CE:** 1.151.1–25
+## P1C05S07 · INT./EXT. EKACAKRĀ — DAY — THE BRAHMIN'S HOUSE; THE ALMS · ⏱ 0:45
+- **LOC:** LOC_EKACHAKRA (morning sun on mud walls; a lamp at night for the alms)
+- **CAST:** VYA_B, KUN_C, YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C, EKB_A
+- **CE:** 1.144.12–20; 1.145.1–18 (NOT CE: "fit for a kingdom, not for alms" *1586–*1589; Bhīma never full, thin and pale *1591–*1592; the potter's great pot *1593–*1595)
+- **HOOK:** Ek bhavishyavāṇī, aur deewaar ke us paar ek rona.
+- **MUSIC:** MUS_P1C05_C (Vyāsa's promise; the alms; the cry)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | T2V | — | establishing: a small town of mud-walled houses in morning sun | NAME CARD: एकचक्रा | — | birds, a well-rope |
+| 02 | 8 | F2V | VYA_B, KUN_C, YUD_C | MS: Vyāsa comforts Kuntī; Yudhiṣṭhira beside her | — | L01 | — |
+| 03 | 6 | ING | VYA_B, EKB_A, YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C, KUN_C | MS at a brāhmaṇa's doorway: Vyāsa settles them; all join palms | — | L02, L03 | — |
+| 04 | 3 | ING | VYA_B | wide: Vyāsa walks away down the lane | he goes as he pleases | — | — |
+| 05 | 6 | ING | YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C, KUN_C | night, one lamp: the five lay their alms before Kuntī; she divides it; half goes to Bhīma | — | L04 | — |
+| 06 | 4 | F2V | KUN_C, BHM_C | MS, day, the courtyard: only Bhīma at home with his mother; a cry from inside the house; Kuntī stiffens | — | — | weeping from within |
+| 07 | 8 | F2V | KUN_C | MCU | — | L05 | — |
+| 08 | 6 | F2V | BHM_C | MCU | — | L06 | — |
+| 09 | 2 | ING | KUN_C | MS: the cry again; she hurries inside, like a cow to her tethered calf | — | — | weeping |
+
+**DIALOGUE**
+- L01 · VYA_B · VOX_18 · जीवपुत्री, यह तुम्हारा पुत्र, धर्मपुत्र युधिष्ठिर, धरती के सब राजाओं पर शासन करेगा। …ये राजसूय और अश्वमेध करेंगे। {CE 1.144.13, 16}
+- L02 · VYA_B · VOX_18 · [to Yudhiṣṭhira] यहीं मेरी प्रतीक्षा करो; मैं फिर आऊँगा। {CE 1.144.19}
+- L03 · YUD_C · VOX_05 · [all, palms joined] ऐसा ही हो। {CE 1.144.20}
+- L04 · VAI_A (V.O.) · VOX_00 · सारी भिक्षा का आधा, महाबली भीम खाता। {CE 1.145.6}
+- L05 · KUN_C · VOX_04 · [to Bhīma, low] मैं सदा सोचती हूँ, बेटा: इस ब्राह्मण का क्या प्रिय करूँ? …उतना ही पुरुष है, जिस पर किया उपकार नष्ट न हो। {CE 1.145.13–14}
+- L06 · BHM_C · VOX_06 · पता करो, इसका दुख क्या है। जानकर मैं निश्चय करूँगा, चाहे कितना भी कठिन हो। {CE 1.145.16}
+
+---
+
+## P1C05S08 · INT. EKACAKRĀ — THE BRAHMIN'S INNER ROOMS — THE TURN · ⏱ 1:20
+- **LOC:** LOC_EKACHAKRA (the inner rooms; low light)
+- **CAST:** EKB_A, EKW_A, EKD_A, EKS_A, KUN_C
+- **CE:** 1.145.19–40; 1.146.1–36; 1.147.1–24 (NOT CE: "as many ties, so many thorns" and the rest *1596–*1605, App. I.90; "a cloth smeared with ghee" *1606–*1611; *1614; the husband's "stay at home" *1621; *1622–*1624; "smiling through tears")
+- **HOOK:** Ek ghar jismein har koi doosre ke badle marna chahta hai; aur ek bachcha ghaas ka tinka uthaata hai.
+- **MUSIC:** MUS_P1C05_C (the wailing house; lifted by the blade of grass)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 6 | ING | EKB_A, EKW_A, EKD_A, EKS_A, KUN_C | MS through the doorway, over Kuntī's shoulder: the family of four; the father's face twisted with grief | they do not see her | — | weeping |
+| 02 | 12 | F2V | EKB_A | MCU | — | L01 | — |
+| 03 | 16 | F2V | EKW_A | MCU, steady, dry-eyed | — | L02 | — |
+| 04 | 4 | ING | EKB_A, EKW_A | MS: he embraces her; slow tears | — | — | — |
+| 05 | 10 | F2V | EKD_A | MCU | — | L03 | — |
+| 06 | 4 | ING | EKB_A, EKW_A, EKD_A, EKS_A | MS: all three weep; the small son looks from one to the other, eyes wide | — | — | weeping |
+| 07 | 6 | F2V | EKS_A | low, at child height: as if smiling, he goes to each in turn | — | L04 | — |
+| 08 | 6 | F2V | EKS_A | CU: a small hand lifts a blade of grass from the floor; then his face, delighted | — | L05 | — |
+| 09 | 6 | ING | EKB_A, EKW_A, EKD_A, EKS_A | MS: a great joy rises in them | — | — | the weeping stops |
+| 10 | 4 | F2V | KUN_C | MCU in the doorway: "this is the time"; she steps forward | — | — | — |
+
+**DIALOGUE**
+- L01 · EKB_A · VOX_U18 · [broken] धिक्कार है इस जीवन को: सरकंडे-सा खोखला, दुख की जड़, पराधीन! …अपने प्राण बचाने के लिए मैं तुम्हें नहीं छोड़ सकता। और अपनी बेटी को, जो अभी बालिका है, कैसे छोड़ूँ? {CE 1.145.20, 33–34}
+- L02 · EKW_A · VOX_U19 · [steady] मैं स्वयं वहाँ जाऊँगी। …धर्म जानने वाले कहते हैं, स्त्रियाँ अवध्य हैं; और राक्षसों को धर्मज्ञ कहते हैं: वह मुझे भी न मारे। …पुरुष के लिए बहुत पत्नियाँ अधर्म नहीं; स्त्री के लिए पहले पति को लाँघना महा-अधर्म है। {CE 1.146.3, 29, 34}
+- L03 · EKD_A · VOX_U20 · [clear, brave] आप अनाथों की तरह क्यों रोते हो? …धर्म से मुझे ही छोड़ना है; मुझ अकेली से सब बचेंगे। …समय आ गया है: मुझसे, बेड़े की तरह, पार हो जाओ। {CE 1.147.2–4}
+- L04 · EKS_A · VOX_U47 · [sweet, unclear] मत रोओ, पिताजी! मत, माँ! मत, दीदी! {CE 1.147.21}
+- L05 · EKS_A · VOX_U47 · [delighted, the blade held up] इससे मैं उस नरभक्षी राक्षस को मारूँगा! {CE 1.147.22}
+
+---
+
+## P1C05S09 · INT. EKACAKRĀ — DAY TO DUSK — FIVE, AND ONE · ⏱ 1:10
+- **LOC:** LOC_EKACHAKRA (the inner room; then dusk, a lamp)
+- **CAST:** KUN_C, EKB_A, EKW_A, BHM_C, YUD_C, ARJ_C, NAK_C, SAH_C
+- **CE:** 1.148.1–16; 1.149.1–20; 1.150.1–27 (NOT CE: a cave by the Yamunā *1626; "thirteen years" *1627; the compact of meat, sesame, ghee and wine, two black bullocks, App. I.91; "Karṇa, Duḥśāsana, Śakuni" *1638; "almost suicide", "against the Vedas" (Ganguli); Kuntī's dream *1643)
+- **HOOK:** "Mere paanch putra hain; unmein se ek jaayega."
+- **MUSIC:** MUS_P1C05_C (Kuntī's resolve)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | ING | KUN_C, EKB_A, EKW_A | MS: Kuntī kneels by them and asks the root of their grief | — | — | — |
+| 02 | 12 | F2V | EKB_A | MCU | NAME CARD on the name: बक | L01 | — |
+| 03 | 5 | F2V | KUN_C | MCU, calm, absolute | — | L02 | — |
+| 04 | 5 | F2V | EKB_A | MCU, shaking his head | — | L03 | — |
+| 05 | 6 | F2V | KUN_C | MCU; then a finger to her lips | tell no one | L04 | — |
+| 06 | 4 | ING | EKB_A, EKW_A, KUN_C, BHM_C | MS: the couple's joy; Kuntī and the brāhmaṇa turn to Bhīma: "Do it" | — | L05 | — |
+| 07 | 4 | ING | YUD_C, ARJ_C, NAK_C, SAH_C, BHM_C | dusk, the courtyard: the brothers come back with alms; Yudhiṣṭhira reads Bhīma's face | — | — | — |
+| 08 | 10 | F2V | YUD_C, KUN_C | two-shot, alone, one lamp | — | L06 | — |
+| 09 | 5 | F2V | KUN_C | MCU | — | L07 | — |
+| 10 | 8 | F2V | YUD_C | MCU | — | L08 | — |
+
+**DIALOGUE**
+- L01 · EKB_A · VOX_U18 · इस नगर के पास बक नाम का राक्षस रहता है। …उसका वेतन: एक गाड़ी चावल का भोजन, दो भैंसे, और एक मनुष्य, जो उसे ले जाए। …वह बारी अब हम पर आई है। {CE 1.148.3, 6, 14}
+- L02 · KUN_C · VOX_04 · [calm] मेरे पाँच पुत्र हैं; उनमें से एक जाएगा। {CE 1.149.3}
+- L03 · EKB_A · VOX_U18 · अपने प्राणों के लिए, एक ब्राह्मण अतिथि के प्राण? कभी नहीं। {CE 1.149.4}
+- L04 · KUN_C · VOX_04 · वह राक्षस मेरे पुत्र को नहीं मार सकता: वह वीर है, मंत्रसिद्ध है। {CE 1.149.14}
+- L05 · BHM_C · VOX_06 · ऐसा ही हो। {CE 1.149.20}
+- L06 · YUD_C · VOX_05 · [low, hard] यह कैसा दुस्साहस किया आपने? …जिसकी भुजाओं के सहारे हम सब सुख से सोते हैं, उसे छोड़ने का निश्चय, किस बुद्धि से? {CE 1.150.5, 7, 11}
+- L07 · KUN_C · VOX_04 · भीम की भुजाओं में दस हज़ार हाथियों का बल है। {CE 1.150.15}
+- L08 · YUD_C · VOX_05 · भीम उस नरभक्षी को मारकर ज़रूर लौटेगा। …पर ब्राह्मण से कहिए: नगर वाले यह न जानें। {CE 1.150.26–27}
+
+---
+
+## P1C05S10 · EXT. BAKA'S FOREST — DAY — THE MEAL · ⏱ 0:50
+- **LOC:** LOC_BAKA_FOREST (great trees; silence; then torn and broken)
+- **CAST:** BHM_C, BAK_A, X_RAKSHASA
+- **CE:** 1.151.1–24; 1.152.1–5 (NOT CE: red eyes and beard, spike ears *1648; the rice balls *1649; Bhīma's challenge *1651; curd and ghee *1652; "back set on his knee and broken with a crack" *1656; the feast, the bullock cart with music, the crowd, the tree of bones, App. I.92; the long wrestling, App. I.93; Baka's kin take refuge or flee *1658–*1660, Ganguli)
 - **HOOK:** Comedy se horror ek cut mein.
-- **MUSIC:** MUS_P1C05_C (comic march turning horrific)
+- **MUSIC:** MUS_P1C05_C (a comic march turning horrific); THM_BHIMA in the fight
 - **SFX:** SFX_RAKSHASA_ROAR, SFX_BACK_BREAK
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | BHM_C | wide | Bhīma drives the food-cart into a forest of bones and calls the rākṣasa by name | L01 | cart wheels |
-| 02 | 8 | F2V | BHM_C | MCU — he sits down and starts eating Baka's meal | — | — | chewing |
-| 03 | 8 | ING | BAK_A | low angle, the earth shaking | Baka arrives, a three-furrowed frown, biting his lip | L02 | SFX_RAKSHASA_ROAR |
-| 04 | 8 | ING | BAK_A, BHM_C | MS | Baka hits him from behind with both fists; Bhīma keeps eating | — | thuds |
-| 05 | 8×2 | ING | BAK_A, BHM_C | STY_ACTION | finished, Bhīma stands, wipes his mouth — the fight | — | SFX_BONE_CRACK |
-| 06 | 8 | F2V | BHM_C | 120 fps | he breaks Baka's back over his knee | — | SFX_BACK_BREAK |
-| 07 | 8 | ING | X_CITIZEN | wide | at dawn the town finds the rākṣasa's body at the gate | — | gasps |
+| 01 | 4 | ING | BHM_C | wide: a dark forest of great trees; Bhīma with a cartload of rice | — | L01 | cart wheels; silence |
+| 02 | 3 | F2V | BHM_C | MS: he sits and eats; calls out, mouth full | — | L02 | chewing |
+| 03 | 4 | ING | BAK_A | low angle: huge of body, swift, as if splitting the earth; a three-furrowed brow; biting his lip | — | — | SFX_RAKSHASA_ROAR |
+| 04 | 5 | F2V | BAK_A | MCU, eyes wide with rage | — | L03 | — |
+| 05 | 6 | ING | BAK_A, BHM_C | MS from behind Bhīma: Baka strikes his back with both hands; Bhīma, face turned away, as if laughing, eats on | — | L04 | heavy thuds |
+| 06 | 4 | F2V | BHM_C, BAK_A | MS: he slowly finishes, touches water, stands; catches the hurled tree in his left hand | — | — | — |
+| 07 | 6 | ING | BHM_C, BAK_A | STY_ACTION, 120 fps: the tree-fight; they seize and drag each other; the earth shakes; great trees crushed | — | — | trees splitting |
+| 08 | 4 | F2V | BHM_C, BAK_A | 120 fps: Bhīma's knee pressing Baka's back, his right arm round the neck, his left hand at the waist-cloth; he folds him double; blood from the mouth | — | — | SFX_BACK_BREAK |
+| 09 | 2 | ING | — | wide: the broken trees, still | [BRIDGE] silence | — | silence |
+| 10 | 4 | ING | BHM_C, X_RAKSHASA | MS: Baka's people come running out of a house in terror; Bhīma calms them | — | L05 | — |
+| 11 | 2 | ING | X_RAKSHASA | MS, heads lowered | — | L06 | — |
 
 **DIALOGUE**
-- L01 · BHM_C · VOX_06 · [cheerful bellow] बक! भोजन आ गया! …ओह, मैं ही खा लेता हूँ। {CE 1.151.2}
-- L02 · BAK_A · VOX_55 · [enraged] कौन है यह दुर्बुद्धि, जो मेरे लिए रखा अन्न मेरी आँखों के सामने खा रहा है? यमलोक जाना चाहता है? {CE 1.151.6}
+- L01 · VAI_A (V.O.) · VOX_00 · रात बीतने पर, भीम वह अन्न लेकर वहाँ गया, जहाँ वह नरभक्षी था। {CE 1.151.1}
+- L02 · BHM_C · VOX_06 · [a loud call, mouth full] बक! {CE 1.151.2}
+- L03 · BAK_A · VOX_55 · [enraged] कौन है यह, जो मेरे लिए रखा अन्न मेरे देखते-देखते खा रहा है? यह दुर्बुद्धि यमलोक जाना चाहता है! {CE 1.151.6}
+- L04 · VAI_A (V.O.) · VOX_00 · उसने पीछे से, दोनों हाथों से, भीम की पीठ पर मारा। भीम ने उसकी ओर देखा तक नहीं; खाता ही रहा। {CE 1.151.10–11}
+- L05 · BHM_C · VOX_06 · [calm, heavy] अब फिर कभी यहाँ मनुष्यों को मत मारना; जो मारेंगे, उनका वध जल्दी होगा: ऐसे ही। {CE 1.152.3}
+- L06 · X_RAKSHASA · VOX_CROWD · [many, low] ऐसा ही हो। {CE 1.152.4}
 
 ---
 
-## P1C05S08 · INT. BRAHMIN'S HOUSE / DRUPADA'S ALTAR — THE TALE · ⏱ 2:45
+## P1C05S11 · EXT. EKACAKRĀ — NIGHT TO DAY — THE FESTIVAL · ⏱ 0:25
+- **LOC:** LOC_EKACHAKRA (a town gate at night; the brāhmaṇa's house; daybreak; the festival)
+- **CAST:** BHM_C, BAK_A, YUD_C, EKB_A, X_CITIZEN, ARJ_C, NAK_C, SAH_C, KUN_C
+- **CE:** 1.152.6–19 (NOT CE: "like the king of mountains" *1657; Baka's brother bows *1660; the body at "the town gate" (CE: *dvāradeśe*, at a gate))
+- **HOOK:** Nagar aazaad; aur Pāṇḍav bheed mein chhupe.
+- **MUSIC:** MUS_P1C05_C (a festive close)
+- **SFX:** SFX_CROWD_GASP
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 2 | ING | BHM_C, BAK_A | night: he lays the lifeless man-eater at a gate and goes unseen | — | — | — |
+| 02 | 2 | ING | BHM_C, YUD_C | one lamp: Bhīma tells the king everything, unheard | — | — | music only |
+| 03 | 4 | ING | BAK_A, X_CITIZEN | daybreak, wide: the rākṣasa on the ground like a mountain peak, smeared with blood; thousands come, women, old men, children | — | — | SFX_CROWD_GASP |
+| 04 | 10 | F2V | EKB_A, X_CITIZEN | MS: the crowd round the brāhmaṇa; he answers, guarding the Pāṇḍavas | — | L01 | — |
+| 05 | 6 | ING | X_CITIZEN, YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C, KUN_C | wide then MCU: flowers and lamps, a festival for brāhmaṇas; the Pāṇḍavas and Kuntī in the crowd as ascetics; Bhīma's face, calm | [BRIDGE] Bhīma's face | L02 | festival |
+
+**DIALOGUE**
+- L01 · EKB_A · VOX_U18 · एक मंत्रसिद्ध, महाबली ब्राह्मण ने मुझे रोते देखा। हँसते हुए-से बोला: 'मैं यह अन्न उस दुष्ट तक पहुँचा दूँगा; मेरे लिए डरो मत।' …यह लोकहित का काम उसी का होगा। {CE 1.152.14–17}
+- L02 · VAI_A (V.O.) · VOX_00 · सबने ब्रह्म-महोत्सव मनाया; और पार्थ वहीं रहे। {CE 1.152.18–19}
+
+---
+
+## P1C05S12 · INT. BRAHMIN'S HOUSE / DRUPADA'S ALTAR — THE TALE · ⏱ 2:45
 - **LOC:** LOC_EKACHAKRA (night), LOC_DRUPADA_ALTAR (night)
 - **CAST:** X_BRAHMIN, YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C, KUN_C, DRU_B, YAJ_A, UPY_A, DHD_A, DRP_A, VYA_B
 - **CE:** 1.153–1.157 (sky-voice for Dhṛṣṭadyumna 1.155.40; Draupadī 1.155.41–45; Kuntī's proposal 1.156.2–8; Vyāsa tells the five-times boon 1.157.1–16)
@@ -222,7 +339,7 @@
 
 ---
 
-## P1C05S09 · EXT. GAṄGĀ — NIGHT — AṄGĀRAPARṆA · ⏱ 1:00
+## P1C05S13 · EXT. GAṄGĀ — NIGHT — AṄGĀRAPARṆA · ⏱ 1:00
 - **LOC:** LOC_GANGA_NIGHT (night)
 - **CAST:** ANG_A, KMB_A, ARJ_C, YUD_C, DHM_A
 - **CE:** 1.158–1.174 (priest Dhaumya chosen 1.174)
@@ -242,7 +359,7 @@
 
 ---
 
-## P1C05S10 · EXT. KĀMPILYA ARENA — DAY — THE SVAYAṀVARA · ⏱ 2:00
+## P1C05S14 · EXT. KĀMPILYA ARENA — DAY — THE SVAYAṀVARA · ⏱ 2:00
 - **LOC:** LOC_SVAYAMVARA_ARENA (day)
 - **CAST:** DHD_A, DRP_A, DRU_B, KRS_A, BAL_A, KRN_B, SHL_A, YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C, X_KING, X_BRAHMIN
 - **CE:** 1.176–1.178 (target 1.176.10–11, 34; recognition 1.178.8–10; kings fail 1.178.15–17)
@@ -267,7 +384,7 @@
 
 ---
 
-## P1C05S11 · EXT. ARENA — THE BRAHMIN — ELEVATION #5 · ⏱ 2:00
+## P1C05S15 · EXT. ARENA — THE BRAHMIN — ELEVATION #5 · ⏱ 2:00
 - **LOC:** LOC_SVAYAMVARA_ARENA (day)
 - **CAST:** ARJ_C, BRO_A, BRY_A, DRP_A, YUD_C, NAK_C, SAH_C, X_BRAHMIN, X_KING
 - **CE:** 1.179.1–22 (NOT CE: Karṇa stringing the bow; Draupadī rejecting a sūta, *1827)
@@ -292,7 +409,7 @@
 
 ---
 
-## P1C05S12 · EXT. ARENA YARD — THE KINGS' BRAWL · ⏱ 2:00
+## P1C05S16 · EXT. ARENA YARD — THE KINGS' BRAWL · ⏱ 2:00
 - **LOC:** LOC_SVAYAMVARA_ARENA (day)
 - **CAST:** KRN_B, ARJ_C, SHL_A, BHM_C, KRS_A, X_KING, X_BRAHMIN
 - **CE:** 1.180–1.181
@@ -317,7 +434,7 @@
 
 ---
 
-## P1C05S13 · INT. POTTER'S HUT — NIGHT · ⏱ 0:45
+## P1C05S17 · INT. POTTER'S HUT — NIGHT · ⏱ 0:45
 - **LOC:** LOC_POTTER_HUT (night)
 - **CAST:** BHM_C, ARJ_C, KUN_C, DRP_A
 - **CE:** 1.182.1–3
@@ -336,7 +453,7 @@
 
 ---
 
-## P1C05S14 · MONTAGE — KṚṢṆA'S VISIT, THE SPY, VYĀSA, FIVE WEDDINGS · ⏱ 2:15
+## P1C05S18 · MONTAGE — KṚṢṆA'S VISIT, THE SPY, VYĀSA, FIVE WEDDINGS · ⏱ 2:15
 - **LOC:** LOC_POTTER_HUT (night), LOC_KAMPILYA (day)
 - **CAST:** KRS_A, BAL_A, YUD_C, DHD_A, DRU_B, VYA_B, DRP_A, ARJ_D, BHM_D, NAK_D, SAH_D, YUD_D, DHM_A
 - **CE:** 1.183–1.191 (five-times boon repeated by Vyāsa 1.189.46)
@@ -360,7 +477,7 @@
 
 ---
 
-## P1C05S15 · EXT. KHĀṆḌAVAPRASTHA — INDRAPRASTHA RISES · ⏱ 1:15
+## P1C05S19 · EXT. KHĀṆḌAVAPRASTHA — INDRAPRASTHA RISES · ⏱ 1:15
 - **LOC:** LOC_KHANDAVAPRASTHA (construction time-lapse)
 - **CAST:** YUD_D, BHM_D, ARJ_D, NAK_D, SAH_D, DRP_B, KRS_A, X_CRAFTSMAN
 - **CE:** 1.192–1.199
@@ -376,7 +493,7 @@
 
 ---
 
-## P1C05S16 · INT. PĀṆḌAVA HALL — NIGHT — THE RULE (SHADOW PLAY) · ⏱ 1:15
+## P1C05S20 · INT. PĀṆḌAVA HALL — NIGHT — THE RULE (SHADOW PLAY) · ⏱ 1:15
 - **LOC:** LOC_INDRAPRASTHA_HALL (night)
 - **CAST:** NRD_A, YUD_D, BHM_D, ARJ_D, NAK_D, SAH_D, DRP_B
 - **CE:** 1.200–1.204 (the rule 1.204.27–29)
@@ -395,7 +512,7 @@
 
 ---
 
-## P1C05S17 · EXT./INT. ARMOURY — NIGHT — ARJUNA'S CHOICE · ⏱ 1:30
+## P1C05S21 · EXT./INT. ARMOURY — NIGHT — ARJUNA'S CHOICE · ⏱ 1:30
 - **LOC:** LOC_INDRAPRASTHA_HALL (night)
 - **CAST:** BRB_A, ARJ_D, YUD_D, DRP_B
 - **CE:** 1.205
@@ -416,7 +533,7 @@
 
 ---
 
-## P1C05S18 · MONTAGE — "बारह वर्ष" — ULŪPĪ, CITRĀṄGADĀ, THE FORDS · ⏱ 2:00
+## P1C05S22 · MONTAGE — "बारह वर्ष" — ULŪPĪ, CITRĀṄGADĀ, THE FORDS · ⏱ 2:00
 - **LOC:** LOC_GANGA_NIGHT (Gaṅgā at night), LOC_NAGA_PALACE (underwater-lit), LOC_MANALURA (day), LOC_TIRTHA_FORDS (day), LOC_PRABHASA (day)
 - **CAST:** ARJ_D, ULP_A, KRV_A, CTV_A, CTR_A, VRG_A, KRS_A, CR_CROCODILE
 - **CE:** 1.206–1.210 (Citrāṅgadā's bride-price 1.207.21–22; NOT CE: Ulūpī's water-boon *2029)
@@ -437,7 +554,7 @@
 
 ---
 
-## P1C05S19 · EXT. RAIVATAKA HILL — FESTIVAL — THE ABDUCTION · ⏱ 2:00
+## P1C05S23 · EXT. RAIVATAKA HILL — FESTIVAL — THE ABDUCTION · ⏱ 2:00
 - **LOC:** LOC_RAIVATAKA (festival day)
 - **CAST:** SUB_A, ARJ_D, KRS_A, X_YADAVA, CR_HORSE_SAINYA_SUGRIVA
 - **CE:** 1.211.1–24; 1.212.1–8 (Kṛṣṇa's advice 1.211.21–23; Arjuna drives himself 1.212.7–8; NOT CE: Subhadrā driving, App. I.115)
@@ -460,7 +577,7 @@
 
 ---
 
-## P1C05S20 · INT. SUDHARMĀ HALL, DVĀRAKĀ — BALARĀMA'S FURY · ⏱ 1:45
+## P1C05S24 · INT. SUDHARMĀ HALL, DVĀRAKĀ — BALARĀMA'S FURY · ⏱ 1:45
 - **LOC:** LOC_DVARAKA_SUDHARMA (day)
 - **CAST:** BAL_A, KRS_A, X_YADAVA
 - **CE:** 1.212.9–31; 1.213.1–10
@@ -486,7 +603,7 @@
 
 ---
 
-## P1C05S21 · BIRTHS — AND A GUEST (CHAPTER HOOK) · ⏱ 1:00
+## P1C05S25 · BIRTHS — AND A GUEST (CHAPTER HOOK) · ⏱ 1:00
 - **LOC:** LOC_INDRAPRASTHA_HALL (day), LOC_YAMUNA_GROVE (afternoon)
 - **CAST:** SUB_A, DRP_B, X_NEWBORN, KRS_A, ARJ_D, AGN_A
 - **CE:** 1.213.55–75 (Abhimanyu; Draupadī's sons — names 1.57.102); 1.214
@@ -509,3 +626,4 @@
 ### P1C05 — NOT-CE guardrails
 * Karṇa ka dhanush chadhana aur "nāhaṁ varayāmi sūtam" (*1827) — kabhi nahi · Subhadrā rath chalaati hui (App. I.115) nahi · Ulūpī ka "jal mein ajey" vardan (*2029) nahi · Draupadī swayamvara mein "machhli ki aankh" nahi — sone ka lakshya + yantra ka chhidra.
 * Hiḍimba (S01–S05): Bhīma sabko paani nahi pilaata (*1510) · Dhṛtarāṣṭra ko dhamki nahi (*1515) · "sirf tumhe le jaungi" nahi (*1525; CE: "tum sabko", 1.140.6) · Hiḍimbā ka "saanvla, moti-chhaati" roop nahi (*1522) · ped uthaakar maarna, pedon ke naam, Garuḍa–saanp nahi (*1536–*1537) · Vāyu ka pralay-bal nahi (*1546) · sir kaatna nahi (*1550; CE: beech se toda, 1.142.30) · Bhīma ki shart "jab tak putra na ho" nahi (*1561, App. I.88; shart Yudhiṣṭhira ki, 1.143.16–18) · Śālihotra ka sarovar nahi (App. I.87–88) · "saat mahine" nahi (*1566) · Kuntī–Ghaṭotkaca samvaad nahi (*1569) · "smaran karna" nahi (*1572) · "usi din jawan" nahi (CE samay nahi deta, 1.143.31–32) · Pāṇḍava abhi B looks mein (tapasvi vesh 1.144.3 se).
+* Ekacakrā aur Baka (S06–S11): Vyāsa "raaste mein" nahi (*1574; CE: "pitāmaha ko dekha", 1.144.5) · Śālihotra ka sarovar, "chhah mahine" nahi (*1579) · "bahu, mat ro" nahi (*1580) · Kamalapālikā nahi (*1585) · Bhīma bhookha-dubla, kumhaar ka ghada nahi (*1591–*1595) · "aansuon mein muskaan" nahi (CE: bachcha muskuraata-sa, phir sabmein harsh, 1.147.21–23) · Ganguli ka bete wala 1.145.34 nahi (CE: beti, "abhi vayask nahi") · "terah saal", Yamunā ki gufa nahi (*1626–*1627) · do kaale bail, maans-madira nahi (App. I.91) · "aatmahatya", "Veda ke viruddh" nahi (Ganguli; CE: "dussahas", "lok-vyavahaar ke viruddh", 1.150.5–6) · Kuntī ka sapna nahi (*1643) · laal aankhein-daadhi, keel jaise kaan nahi (*1648) · haddiyon ka van, baajon wali bail-gaadi, peeche chalti bheed nahi (App. I.92) · "ghutne par peeth rakhkar toda" nahi (*1656; CE: ghutne se peeth dabaakar dohra moda, 1.151.22–23) · Baka ke log bhaage ya sharan nahi (*1658–*1660, Ganguli; CE: vachan diya, 1.152.4) · "nagar ka mukhya dwaar" nahi (CE: *dvāradeśe*, ek dwaar).
