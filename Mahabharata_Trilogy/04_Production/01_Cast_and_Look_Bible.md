@@ -70,8 +70,8 @@
 | CH_UPAYAJA | उपयाज | T3 | the younger brahmarṣi, of firm vows (*kanīyāṁsam … dhṛtavratam*, 1.155.9), who speaks sweetly (1.155.14) | — | 1.155.7–19, 30–32 | VOX_U51 |
 | CH_PRISHATI | पृषती (द्रुपद की रानी) | T3 | Drupada's queen (*rājñi pṛṣati*, 1.155.34), dignified, proud [DESIGN] | — | 1.155.34–35, 47 | VOX_U49 |
 | CH_DHAUMYA | धौम्य | T2 | calm family priest, round face, grey beard | — | 1.174; 2.71.20 | VOX_35 |
-| CH_ANGARAPARNA | अंगारपर्ण (गंधर्व) | T3 | arrogant handsome gandharva warrior | — | 1.158 | VOX_U09 |
-| CH_KUMBHINASI | कुम्भीनसी | T3 | gandharva wife, pleading eyes | — | 1.158 | — |
+| CH_ANGARAPARNA | अंगारपर्ण (गंधर्व) | T3 | proud and jealous gandharva king (*mānī cerṣyuḥ*, 1.158.12), Kubera's dear friend; handsome [DESIGN] | — | 1.158.4–55; 1.159; 1.174.2–5 | VOX_U09 |
+| CH_KUMBHINASI | कुम्भीनसी | T3 | gandharva wife, pleading eyes [DESIGN] | — | 1.158.31–32 | VOX_U52 |
 | CH_BALARAMA | बलराम | T2 | giant man with white-radiant fair skin, huge shoulders, broad face, quick temper | — | "nīlavāsāḥ sitaprabhaḥ" 9.54.42; 1.212.20 | VOX_71 |
 | CH_SHALYA | शल्य | T2 | big proud king of Madra, fair, thick moustache, sardonic mouth | — | 1.181; 5.8; golden ploughshare banner 7.80.18 | VOX_36 |
 | CH_BRAHMIN_OLD | वृद्ध ब्राह्मण (स्वयंवर) | T3 | anxious old brahmin, white tuft | — | 1.179.4–6 | VOX_U10 |
@@ -323,7 +323,7 @@
 | UPY_A | CH_UPAYAJA | — | ~50 | P1 | group:GRP_YAJA | P1C05 | bark and white cotton, ash |
 | PRS_A | CH_PRISHATI | Rājñī | ~40 | P1 | single | P1C05 | her face anointed with fragrant paste [CE 1.155.35: *avaliptaṁ me mukham … puṇyān gandhān*]; a queen's silk and gold ornaments [DESIGN] |
 | DHM_A | CH_DHAUMYA | — | ~50 | P1,P2,P3 | full | P1C05, P1C07, P2C01–P2C04, P3C09 | white cotton, sacred thread, kuśa grass in hand |
-| ANG_A | CH_ANGARAPARNA | — | ageless | P1 | group:GRP_GANDHARVA | P1C05 | silver-edged silks, chariot of painted wood |
+| ANG_A | CH_ANGARAPARNA | — | ageless | P1 | group:GRP_GANDHARVA | P1C05 | garlands in his hair [CE 1.158.30], a great bow [CE 1.158.6]; silver-edged silks [DESIGN] |
 | KMB_A | CH_KUMBHINASI | — | ageless | P1 | group:GRP_GANDHARVA | P1C05 | pale silks |
 | BAL_A | CH_BALARAMA | Yuvā | ~28 | P1 | full | P1C05 | dark-blue garments, plough-weapon (hala), gold armlets |
 | BAL_B | CH_BALARAMA | Mature | ~52 | P2,P3 | full | P2C07–P2C08, P3C07 | dark-blue garments, plough-weapon, white streaks in the hair |

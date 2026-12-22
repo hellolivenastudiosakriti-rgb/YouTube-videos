@@ -25,7 +25,7 @@ Paste each block into Google Flow. Attach the listed reference sheets as Ingredi
 **TRL01S02-07** · PULL ← `P1C03S15-06` · screen 0:39.5–0:44.0 · generate it from `build/P1C03_prompts.md`, do not regenerate here · use: the push-in on "पार्थ!" to the end of "करूँगा"
 **TRL01S02-08** · GFX card — made in the edit over the title plate, not generated · screen 0:44.0–0:45.5 · “एक वंश” / One bloodline
 **TRL01S02-09** · PULL ← `P1C05S14-08` · screen 0:45.5–0:49.5 · generate it from `build/P1C05_prompts.md`, do not regenerate here · use: 120 fps — she rises from the altar fire
-**TRL01S02-10** · PULL ← `P1C05S18-04` · screen 0:49.5–0:51.0 · generate it from `build/P1C05_prompts.md`, do not regenerate here · use: the dark calm eyes finding five men "like fires under ash"
+**TRL01S02-10** · PULL ← `P1C05S21-04` · screen 0:49.5–0:51.0 · generate it from `build/P1C05_prompts.md`, do not regenerate here · use: the dark calm eyes finding five men "like fires under ash"
 **TRL01S02-11** · PULL ← `P1C06S02-04` · screen 0:51.0–0:52.5 · generate it from `build/P1C06_prompts.md`, do not regenerate here · use: he draws the new bow
 **TRL01S02-12** · PULL ← `P1C06S03-07` · screen 0:52.5–0:54.0 · generate it from `build/P1C06_prompts.md`, do not regenerate here · use: the discus screams out of the burning forest and returns to his hand
 **TRL01S02-13** · PULL ← `P1C06S11-01` · screen 0:54.0–0:55.5 · generate it from `build/P1C06_prompts.md`, do not regenerate here · use: the empty crystal hall, wide

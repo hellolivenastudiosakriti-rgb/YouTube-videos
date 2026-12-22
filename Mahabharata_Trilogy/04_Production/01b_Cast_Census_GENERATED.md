@@ -6,7 +6,7 @@ Source: `01_Cast_and_Look_Bible.md` · generator: `tools/mbx.py census`
 | | भाग १ | भाग २ | भाग ३ | **पूरी त्रयी (unique)** |
 |---|---|---|---|---|
 | Named characters / beings (on screen) | 88 | 65 | 77 | **147** |
-| …of which speaking (own voice ID) | 63 | 51 | 41 | **100** |
+| …of which speaking (own voice ID) | 64 | 51 | 41 | **101** |
 | Looks (age + costume states) | 144 | 93 | 99 | **261** |
 | **Reference sheets to make** (group sheet = 1) | 136 | 89 | 93 | **244** |
 | VFX design boards (no face sheet) | 1 | 2 | 0 | **2** |
@@ -103,7 +103,7 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T3 | `CH_UPAYAJA` | उपयाज | `UPY_A` | VOX_U51 |
 | T3 | `CH_PRISHATI` | पृषती (द्रुपद की रानी) | `PRS_A` | VOX_U49 |
 | T3 | `CH_ANGARAPARNA` | अंगारपर्ण (गंधर्व) | `ANG_A` | VOX_U09 |
-| T3 | `CH_KUMBHINASI` | कुम्भीनसी | `KMB_A` | — |
+| T3 | `CH_KUMBHINASI` | कुम्भीनसी | `KMB_A` | VOX_U52 |
 | T3 | `CH_BRAHMIN_OLD` | वृद्ध ब्राह्मण (स्वयंवर) | `BRO_A` | VOX_U10 |
 | T3 | `CH_BRAHMIN_YOUNG` | युवा ब्राह्मण (स्वयंवर) | `BRY_A` | VOX_U11 |
 | T3 | `CH_BRAHMIN_ROBBED` | लुटा हुआ ब्राह्मण | `BRB_A` | VOX_U12 |
@@ -2125,7 +2125,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 <details><summary><b>GRP_GANDHARVA</b> — group sheet</summary>
 
 ```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Group reference sheet — gandharva husband and wife beside a painted chariot. Characters: ANG_A: arrogant handsome gandharva warrior; silver-edged silks, chariot of painted wood; KMB_A: gandharva wife, pleading eyes; pale silks. Each figure full-body front and 3/4, face close-up; same lighting.
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Group reference sheet — gandharva husband and wife beside a painted chariot. Characters: ANG_A: proud and jealous gandharva king (*mānī cerṣyuḥ*, 1.158.12), Kubera's dear friend; handsome [DESIGN]; garlands in his hair [CE 1.158.30], a great bow [CE 1.158.6]; silver-edged silks [DESIGN]; KMB_A: gandharva wife, pleading eyes [DESIGN]; pale silks. Each figure full-body front and 3/4, face close-up; same lighting.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 </details>

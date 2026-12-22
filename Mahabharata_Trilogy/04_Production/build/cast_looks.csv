@@ -153,8 +153,8 @@ YAJ_A,CH_YAJA,याज,—,~60,P1,group:GRP_YAJA,P1C05,VOX_U50,"lean, calm elde
 UPY_A,CH_UPAYAJA,उपयाज,—,~50,P1,group:GRP_YAJA,P1C05,VOX_U51,"the younger brahmarṣi, of firm vows (*kanīyāṁsam … dhṛtavratam*, 1.155.9), who speaks sweetly (1.155.14); bark and white cotton, ash",—
 PRS_A,CH_PRISHATI,पृषती (द्रुपद की रानी),Rājñī,~40,P1,single,P1C05,VOX_U49,"Drupada's queen (*rājñi pṛṣati*, 1.155.34), dignified, proud [DESIGN]; her face anointed with fragrant paste [CE 1.155.35: *avaliptaṁ me mukham … puṇyān gandhān*]; a queen's silk and gold ornaments [DESIGN]",—
 DHM_A,CH_DHAUMYA,धौम्य,—,~50,P1 P2 P3,full,"P1C05, P1C07, P2C01–P2C04, P3C09",VOX_35,"calm family priest, round face, grey beard; white cotton, sacred thread, kuśa grass in hand",—
-ANG_A,CH_ANGARAPARNA,अंगारपर्ण (गंधर्व),—,ageless,P1,group:GRP_GANDHARVA,P1C05,VOX_U09,"arrogant handsome gandharva warrior; silver-edged silks, chariot of painted wood",—
-KMB_A,CH_KUMBHINASI,कुम्भीनसी,—,ageless,P1,group:GRP_GANDHARVA,P1C05,—,"gandharva wife, pleading eyes; pale silks",—
+ANG_A,CH_ANGARAPARNA,अंगारपर्ण (गंधर्व),—,ageless,P1,group:GRP_GANDHARVA,P1C05,VOX_U09,"proud and jealous gandharva king (*mānī cerṣyuḥ*, 1.158.12), Kubera's dear friend; handsome [DESIGN]; garlands in his hair [CE 1.158.30], a great bow [CE 1.158.6]; silver-edged silks [DESIGN]",—
+KMB_A,CH_KUMBHINASI,कुम्भीनसी,—,ageless,P1,group:GRP_GANDHARVA,P1C05,VOX_U52,"gandharva wife, pleading eyes [DESIGN]; pale silks",—
 BAL_A,CH_BALARAMA,बलराम,Yuvā,~28,P1,full,P1C05,VOX_71,"giant man with white-radiant fair skin, huge shoulders, broad face, quick temper; dark-blue garments, plough-weapon (hala), gold armlets",—
 BAL_B,CH_BALARAMA,बलराम,Mature,~52,P2 P3,full,"P2C07–P2C08, P3C07",VOX_71,"giant man with white-radiant fair skin, huge shoulders, broad face, quick temper; dark-blue garments, plough-weapon, white streaks in the hair",—
 BAL_C,CH_BALARAMA,बलराम,Vṛddha (Prabhāsa),~87,P3,single,P3C10,VOX_71,"giant man with white-radiant fair skin, huge shoulders, broad face, quick temper; white hair, dark-blue garment, sitting under a tree",—

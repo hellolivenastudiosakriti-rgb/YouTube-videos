@@ -149,7 +149,7 @@
 ---
 
 ## P1C03S08 · EXT. DROṆA'S ĀŚRAMA — THE FOREST BOY · ⏱ 1:30
-- **LOC:** LOC_DRONA_ASHRAMA (day), LOC_SAL_FOREST (day)
+- **LOC:** LOC_DRONA_ASHRAMA (day), LOC_SAL_FOREST (day; Ekalavya's clearing with a clay image of Droṇa under a tree)
 - **CAST:** EKL_A, DRO_C
 - **CE:** 1.123.10–14
 - **HOOK:** Jise guru ne thukra diya, woh mitti ke guru se seekhta hai.
@@ -170,7 +170,7 @@
 ---
 
 ## P1C03S09 · EXT. SAL FOREST — THE DOG AND SEVEN ARROWS · ⏱ 1:30
-- **LOC:** LOC_SAL_FOREST (day)
+- **LOC:** LOC_SAL_FOREST (day; Ekalavya's clearing with a clay image of Droṇa under a tree)
 - **CAST:** EKL_A, ARJ_B, YUD_B, BHM_B, DUR_B, X_SERVANT, CR_DOG_HUNT
 - **CE:** 1.123.15–25
 - **HOOK:** Ek kutta lautta hai — munh mein saat teer.

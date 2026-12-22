@@ -35,6 +35,7 @@ Every one of the 716 cards is assigned to at least one set (checked by the scrip
 | `LOC_DIGVIJAYA_MONTAGE_NEW` | The four conquests (montage plates) | 6 | 1A | SA-03-01, SA-03-02, SA-03-03, SA-03-04, SA-03-05, SA-03-06 |
 | `LOC_AMARAVATI` | Amarāvatī, Indra's city | 6 | 1B | VA-03-08, VA-03-09, VA-03-10, VA-20-02, VA-20-03, VA-20-06 |
 | `LOC_DRONA_ASHRAMA` | Droṇa's school at Hāstinapura | 5 | 1A | AD-15-12, AD-15-13, AD-15-16, AD-15-17, AD-17-06 |
+| `LOC_SAL_FOREST` | Forest by day (Ekalavya; the dawn walk with Hiḍimbā, and her days with Bhīma: "great śāla forests", 1.143.24; the CE gives no length of time; the road from forest to forest, and Vyāsa, 1.144.1–11; a halt on the road north, where Vyāsa tells of the five husbands, 1.157: the CE does not say where) | 5 | 1A | AD-15-15, AD-16-19, AD-16-20, AD-16-21, AD-17-07 |
 | `LOC_POTTER_HUT` | The potter's house at Kāmpilya | 5 | 1A | AD-17-16, AD-17-25, AD-17-26, AD-17-27, AD-17-28 |
 | `LOC_PRABHASA` | Prabhāsa | 5 | 1A+1B | AD-19-08, VA-08-07, VA-09-01, VA-09-02, VA-09-03 |
 | `LOC_GIRIVRAJA` | Girivraja (Magadha) | 5 | 1A | SA-02-06, SA-02-07, SA-02-08, SA-02-09, SA-02-10 |
@@ -43,7 +44,6 @@ Every one of the 716 cards is assigned to at least one set (checked by the scrip
 | `LOC_WOMENS_QUARTERS` | Antaḥpura, Hāstinapura (Gāndhārī; Draupadī's room on the dice day) | 4 | 1A | AD-13-08, SA-06-09, SA-06-10, SA-07-13 |
 | `LOC_GANGA_HASTINAPURA` | Gaṅgā bank near Hāstinapura (Pratīpa, Gaṅgā, Pāṇḍu's funeral) | 4 | 1A | AD-12-03, AD-12-04, AD-12-05, AD-14-14 |
 | `LOC_KUNTIBHOJA` | Kuntibhoja's palace (Durvāsas, the Sun, the svayaṃvara) | 4 | 1A+1B | AD-13-04, AD-13-06, VA-32-04, VA-32-05 |
-| `LOC_SAL_FOREST` | Forest by day (Ekalavya; the dawn walk with Hiḍimbā, and her days with Bhīma: "great śāla forests", 1.143.24; the CE gives no length of time; the road from forest to forest, and Vyāsa, 1.144.1–11) | 4 | 1A | AD-15-15, AD-16-19, AD-16-20, AD-16-21 |
 | `LOC_VARANAVATA` | Vāraṇāvata and the lac house | 4 | 1A | AD-16-09, AD-16-10, AD-16-11, AD-16-13 |
 | `LOC_RAIVATAKA` | Raivataka hill festival | 4 | 1A | AD-19-08, AD-19-09, AD-19-10, AD-19-11 |
 | `LOC_BADARI_NEW` | Badarī, Nara-Nārāyaṇa hermitage | 4 | 1B | VA-13-06, VA-14-01, VA-16-01, VA-16-02 |

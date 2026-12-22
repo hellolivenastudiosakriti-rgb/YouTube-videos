@@ -1,4 +1,4 @@
-# P1C05 · अग्निकन्या — भाग १, अध्याय ५ (≈97:55 – 133:10)
+# P1C05 · अग्निकन्या — भाग १, अध्याय ५ (≈97:55 – 134:40)
 **Logline:** "Mare hue" Pāṇḍav jungle mein rākṣasoṁ se ladte hain, ek nagari ko bachate hain, aur ek kahani sunte hain — aag se janmi ek kanya ki. Phir woh kanya unki ho jaati hai — paanchon ki. Indraprastha banta hai, ek niyam banta hai, aur Arjuna barah saal ke liye nikalta hai… Subhadrā ko lekar lautne ke liye.
 **Chapter hook (end):** Yamunā ke kinare aag jaisa ek brāhmaṇ — *"mujhe bhojan do."*
 
@@ -418,45 +418,117 @@
 
 ---
 
-## P1C05S16 · INT. BRAHMIN'S HOUSE, EKACAKRĀ — KUNTĪ AND VYĀSA · ⏱ 0:30
-- **LOC:** LOC_EKACHAKRA (night)
-- **CAST:** KUN_C, YUD_C, BHM_C, VYA_B
-- **CE:** 1.156–1.157 (the rest of the old tale scene; A20 will rewrite it from the CE)
-- **MUSIC:** MUS_P1C05_D (its tail)
+## P1C05S16 · INT./EXT. BRAHMIN'S HOUSE, EKACAKRĀ — DAY — "LET US GO TO PAÑCĀLA" · ⏱ 0:25
+- **LOC:** LOC_EKACHAKRA (day)
+- **CAST:** KUN_C, YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C, EKB_A
+- **CE:** 1.156.1–11 (NOT CE: "pained by Kāma's arrows, they went to Draupadī in their minds" *1707)
+- **HOOK:** Ek kahaani ne paanch bhaiyon ko bechain kar diya.
+- **MUSIC:** MUS_P1C05_E (the road north)
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | F2V | KUN_C, YUD_C | MS back in the hut; the brothers restless as if pierced by darts | Kuntī's proposal | L01 | — |
-| 02 | 8×2 | ING | VYA_B, YUD_C, KUN_C, BHM_C | MS — Vyāsa arrives at the hut; they bow | the grandfather tells of a sage's daughter | L02–L03 | — |
+| 01 | 4 | ING | YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C | MS, morning in the courtyard: the five restless, as if pierced by a stake | — | — | — |
+| 02 | 8 | F2V | KUN_C | MCU, watching them, then decided | — | L01 | — |
+| 03 | 4 | F2V | YUD_C | MCU | — | L02 | — |
+| 04 | 6 | ING | KUN_C, YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C, EKB_A | wide at the door: the host's joined palms; they leave | they take leave of the brāhmaṇa | — | — |
 
 **DIALOGUE**
-- L01 · KUN_C · VOX_04 · [decided] बहुत दिन इस ब्राह्मण के घर रह लिए, युधिष्ठिर। यहाँ के वन बार-बार देख लिए, भिक्षा भी अब उतनी नहीं मिलती। पांचाल चलें — सुना है वहाँ अन्न बहुत है, और राजा यज्ञसेन ब्राह्मणों का भक्त है। {CE 1.156.2–8}
-- L02 · VYA_B · VOX_18 · [slowly] एक तपोवन में एक ऋषि-कन्या थी — रूपवती, पर अभागी; उसे पति न मिला। उसने तप से शंकर को प्रसन्न किया और पाँच बार कहा — "पति दो"। शंकर बोले — पाँच बार कहा है… दूसरे जन्म में वैसा ही होगा। {CE 1.157.6–13}
-- L03 · VYA_B · VOX_18 · वही कन्या द्रुपद के कुल में जन्मी है — कृष्णा पार्षती। वह तुम्हारी पत्नी नियत है। पांचाल नगर में प्रवेश करो। {CE 1.157.14–15}
+- L01 · KUN_C · VOX_04 · [decided] यहाँ के सब वन-उपवन हमने बार-बार देख लिए; और भिक्षा भी अब वैसी नहीं मिलती। …सुनते हैं, पांचाल में भिक्षा बहुत है, और राजा यज्ञसेन ब्राह्मणों का भक्त है। {CE 1.156.4–5, 7}
+- L02 · YUD_C · VOX_05 · जो आप ठीक समझें, वही हमारा परम हित है। {CE 1.156.9}
 
 ---
 
-## P1C05S17 · EXT. GAṄGĀ — NIGHT — AṄGĀRAPARṆA · ⏱ 1:00
-- **LOC:** LOC_GANGA_NIGHT (night)
-- **CAST:** ANG_A, KMB_A, ARJ_C, YUD_C, DHM_A
-- **CE:** 1.158–1.174 (priest Dhaumya chosen 1.174)
+## P1C05S17 · EXT. A HALT ON THE ROAD — DUSK — FIVE TIMES · ⏱ 0:35
+- **LOC:** LOC_SAL_FOREST (dusk; a halt on the road)
+- **CAST:** VYA_B, YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C, KUN_C
+- **CE:** 1.157.1–16 (where Vyāsa came, the CE does not say; NOT CE: "after Vyāsa had gone, they saluted the brāhmaṇa" *1710–*1711; the brāhmaṇas on the road App. I.96)
+- **HOOK:** Ek kanya ne paanch baar kaha — "pati do".
 - **MUSIC:** MUS_P1C05_E
-- **SFX:** SFX_ARROW_FIRE, SFX_FIRE_INFERNO
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | ANG_A, ARJ_C | night, a painted chariot on the river | a gandharva bars their way | L01 | — |
-| 02 | 8 | F2V | ARJ_C | MCU | a torch-arrow — the fire-weapon burns the gandharva's chariot | — | SFX_ARROW_FIRE, SFX_FIRE_INFERNO |
-| 03 | 8 | ING | KMB_A, YUD_C, ANG_A | MS | his wife pleads; Yudhiṣṭhira spares him; the gandharva becomes a friend | — | — |
-| 04 | 8 | ING | DHM_A, YUD_C | MS, a forest hermitage at dawn | the gandharva's advice: take a priest — Dhaumya | L02 | — |
+| 01 | 6 | ING | VYA_B, YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C, KUN_C | wide, dusk among the trees: Vyāsa comes; they rise, fall at his feet, stand with joined palms | — | — | evening birds |
+| 02 | 12 | F2V | VYA_B | MCU, slow, the last light on his face | — | L01 | — |
+| 03 | 6 | F2V | KUN_C, ARJ_C | MS: Kuntī, then Arjuna, listening | — | — | — |
+| 04 | 6 | ING | VYA_B, KUN_C | wide: he takes leave and goes into the dark | — | — | — |
 
 **DIALOGUE**
-- L01 · ANG_A · VOX_U09 · [arrogant] रात में यह गंगा मेरी है। मनुष्य यहाँ नहीं आते! {CE 1.158.8–9}
-- L02 · ANG_A · VOX_U09 · [now friendly] बिना पुरोहित के राजा कुछ नहीं जीतता। उत्कोचक तीर्थ पर देवल के छोटे भाई धौम्य को पुरोहित बनाओ। {CE 1.174.1–2}
+- L01 · VYA_B · VOX_18 · [slowly] एक तपोवन में एक ऋषि की कन्या थी; अपने ही कर्मों से अभागी: उसे पति न मिला। …उसने बार-बार कहा, 'सब गुणों वाला पति चाहिए।' …शंकर बोले, 'तुमने पाँच बार कहा, पति दो; दूसरे शरीर में वैसा ही होगा।' …वही कन्या द्रुपद के कुल में जन्मी है: कृष्णा पार्षती, तुम्हारी पत्नी नियत है। पांचाल नगर में प्रवेश करो। {CE 1.157.6–7, 10, 13–15}
 
 ---
 
-## P1C05S18 · EXT. KĀMPILYA ARENA — DAY — THE SVAYAṀVARA · ⏱ 2:00
+## P1C05S18 · EXT. GAṄGĀ, SOMAŚRAVĀYAṆA TĪRTHA — NIGHT — THE TORCH · ⏱ 1:15
+- **LOC:** LOC_GANGA_NIGHT (the tīrtha Somaśravāyaṇa; one torch)
+- **CAST:** ARJ_C, YUD_C, BHM_C, NAK_C, SAH_C, KUN_C, ANG_A, KMB_A
+- **CE:** 1.158.1–37 (NOT CE: "empty or full stomach" *1713; the seven rivers named *1714; "a shrine of Śiva" (Ganguli; CE: the tīrtha Somaśravāyaṇa))
+- **HOOK:** Ek mashaal, ek gandharva, aur aag ka ek astra.
+- **MUSIC:** MUS_P1C05_E (night action cue)
+- **SFX:** SFX_TORCH, SFX_RIVER_GANGA, SFX_ARROW_FIRE, SFX_FIRE_INFERNO
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | ING | ARJ_C, KUN_C, YUD_C, BHM_C, NAK_C, SAH_C | wide, night: Kuntī in front, the brothers walking north; Arjuna ahead with a raised torch | — | — | SFX_TORCH |
+| 02 | 4 | ING | ANG_A, KMB_A | wide, a lonely reach of the Gaṅgā: a gandharva plays in the water with women; his many-coloured chariot on the bank | — | — | SFX_RIVER_GANGA, laughter |
+| 03 | 8 | F2V | ANG_A | MS, standing in the water, twanging a terrible bow | — | L01 | SFX_BOW_RELEASE |
+| 04 | 8 | F2V | ARJ_C | MCU in the torchlight | — | L02 | — |
+| 05 | 6 | ING | ANG_A, ARJ_C | 120 fps: blazing arrows like snakes; the torch whirls, a shield turns them aside | — | — | SFX_ARROW_FIRE |
+| 06 | 6 | F2V | ARJ_C | MCU | — | L03 | — |
+| 07 | 6 | ING | ARJ_C, ANG_A | 120 fps: the Āgneya weapon; the chariot goes up in flame, mirrored in the river | — | — | SFX_FIRE_INFERNO |
+| 08 | 6 | ING | ARJ_C, ANG_A | MS: the gandharva falls face down; Arjuna drags him by his garlanded hair to his brothers | — | — | — |
+| 09 | 4 | F2V | KMB_A, YUD_C | MS: a gandharvī runs to Yudhiṣṭhira for refuge | — | L04 | — |
+| 10 | 6 | F2V | YUD_C | MCU, calm | — | L05 | — |
+| 11 | 4 | F2V | ARJ_C, ANG_A | MS: Arjuna lets go | — | L06 | — |
+| 12 | 4 | F2V | ANG_A | MCU, the burnt chariot behind him | — | L07 | — |
+
+**DIALOGUE**
+- L01 · ANG_A · VOX_U09 · [proud, jealous] साँझ का यह घोर समय यक्षों, गंधर्वों और राक्षसों का है। …दूर ठहरो, मेरे पास मत आओ! मैं अंगारपर्ण गंधर्व हूँ। {CE 1.158.7–8, 11–12}
+- L02 · ARJ_C · VOX_07 · समुद्र, हिमालय की ढलान, यह नदी: इन पर किसका अधिकार है, दुर्मति? …देवनदी किसी से रुकती नहीं: तुम उसे कैसे रोकना चाहते हो? {CE 1.158.15, 20}
+- L03 · ARJ_C · VOX_07 · यह डर दिखाना अस्त्र जानने वालों पर नहीं चलता; झाग-सा मिट जाता है। …मैं दिव्य अस्त्र से लड़ूँगा, माया से नहीं। {CE 1.158.24–25}
+- L04 · KMB_A · VOX_U52 · [desperate] मेरी रक्षा करो, महाराज; मेरे पति को छोड़ दो! {CE 1.158.32}
+- L05 · YUD_C · VOX_05 · युद्ध में हारा, यश से हीन, स्त्री जिसकी रक्षक है, पराक्रम से हीन: ऐसे शत्रु को तुम-सा कौन मारेगा? इसे छोड़ दो। {CE 1.158.33}
+- L06 · ARJ_C · VOX_07 · जाओ, गंधर्व, शोक मत करो: कुरुराज युधिष्ठिर तुम्हें अभय देते हैं। {CE 1.158.34}
+- L07 · ANG_A · VOX_U09 · [humbled] मैं हार गया। …मैं चित्ररथ था; अब नाम से दग्धरथ हूँ। {CE 1.158.35, 37}
+
+---
+
+## P1C05S19 · EXT. GAṄGĀ BANK — BEFORE DAWN — "TĀPATYA" · ⏱ 0:25
+- **LOC:** LOC_GANGA_NIGHT (before dawn; the burnt chariot smoking)
+- **CAST:** ANG_A, ARJ_C, YUD_C
+- **CE:** 1.158.38–55; 1.159.1–22 (NOT CE: "without wives… without an āśrama" and "a married kṣatriya" (Ganguli; CE: without fires and oblations; *kāmavṛtta*); *1719–*1720)
+- **HOOK:** Gandharva ne kyon roka — aur kyon haara.
+- **MUSIC:** MUS_P1C05_E (quiet)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 6 | ING | ANG_A, ARJ_C | MS by the smoking chariot: the gandharva offers a knowledge and horses; Arjuna offers the Āgneya; they clasp hands as friends | — | — | river |
+| 02 | 12 | F2V | ANG_A | MCU | — | L01 | — |
+| 03 | 4 | F2V | ARJ_C | CU at the word "Tāpatya": a question | [BRIDGE] | — | — |
+
+**DIALOGUE**
+- L01 · ANG_A · VOX_U09 · [now a friend] न तुम्हारे पास अग्नि थी, न आहुति, न आगे कोई ब्राह्मण… ब्रह्मचर्य परम धर्म है, और वह तुममें स्थिर है: इसी से मैं तुमसे हारा। …इसलिए, तापत्य, जो भी कल्याण चाहो, उस काम में संयमी पुरोहित लगाओ। {CE 1.159.2, 13, 16}
+
+---
+
+## P1C05S20 · EXT. UTKOCAKA TĪRTHA, DHAUMYA'S ĀŚRAMA — DAY — THE PUROHITA · ⏱ 0:20
+- **LOC:** LOC_TAPOVANA (the Utkocaka tīrtha; Dhaumya's āśrama)
+- **CAST:** DHM_A, YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C, KUN_C
+- **CE:** 1.174.1–12 (NOT CE: "Dhaumya Bṛhaspati's equal" *1802)
+- **HOOK:** Ab unke aage ek brāhmaṇ hai.
+- **MUSIC:** MUS_P1C05_E (its close)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 6 | ING | DHM_A, YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C, KUN_C | wide, a forest hermitage by day: Dhaumya receives them with water for the feet, fruit and roots | — | L01 | — |
+| 02 | 6 | ING | DHM_A, YUD_C, KUN_C | MS: Dhaumya blesses them | — | L02 | — |
+| 03 | 6 | ING | DHM_A, YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C, KUN_C | wide: they set out with Dhaumya before them | — | — | — |
+
+**DIALOGUE**
+- L01 · ANG_A (V.O.) · VOX_U09 · देवल का छोटा भाई धौम्य उत्कोचक तीर्थ पर वन में तप करता है: चाहो तो उसे चुनो। {CE 1.174.2}
+- L02 · VAI_A (V.O.) · VOX_00 · उस ब्राह्मण को आगे रखकर, उन्होंने राज्य मिला हुआ ही माना, और पांचाली का स्वयंवर भी। {CE 1.174.8}
+
+---
+
+## P1C05S21 · EXT. KĀMPILYA ARENA — DAY — THE SVAYAṀVARA · ⏱ 2:00
 - **LOC:** LOC_SVAYAMVARA_ARENA (day)
 - **CAST:** DHD_A, DRP_A, DRU_B, KRS_A, BAL_A, KRN_B, SHL_A, YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C, X_KING, X_BRAHMIN
 - **CE:** 1.176–1.178 (target 1.176.10–11, 34; recognition 1.178.8–10; kings fail 1.178.15–17)
@@ -481,7 +553,7 @@
 
 ---
 
-## P1C05S19 · EXT. ARENA — THE BRAHMIN — ELEVATION #5 · ⏱ 2:00
+## P1C05S22 · EXT. ARENA — THE BRAHMIN — ELEVATION #5 · ⏱ 2:00
 - **LOC:** LOC_SVAYAMVARA_ARENA (day)
 - **CAST:** ARJ_C, BRO_A, BRY_A, DRP_A, YUD_C, NAK_C, SAH_C, X_BRAHMIN, X_KING
 - **CE:** 1.179.1–22 (NOT CE: Karṇa stringing the bow; Draupadī rejecting a sūta, *1827)
@@ -506,7 +578,7 @@
 
 ---
 
-## P1C05S20 · EXT. ARENA YARD — THE KINGS' BRAWL · ⏱ 2:00
+## P1C05S23 · EXT. ARENA YARD — THE KINGS' BRAWL · ⏱ 2:00
 - **LOC:** LOC_SVAYAMVARA_ARENA (day)
 - **CAST:** KRN_B, ARJ_C, SHL_A, BHM_C, KRS_A, X_KING, X_BRAHMIN
 - **CE:** 1.180–1.181
@@ -531,7 +603,7 @@
 
 ---
 
-## P1C05S21 · INT. POTTER'S HUT — NIGHT · ⏱ 0:45
+## P1C05S24 · INT. POTTER'S HUT — NIGHT · ⏱ 0:45
 - **LOC:** LOC_POTTER_HUT (night)
 - **CAST:** BHM_C, ARJ_C, KUN_C, DRP_A
 - **CE:** 1.182.1–3
@@ -550,7 +622,7 @@
 
 ---
 
-## P1C05S22 · MONTAGE — KṚṢṆA'S VISIT, THE SPY, VYĀSA, FIVE WEDDINGS · ⏱ 2:15
+## P1C05S25 · MONTAGE — KṚṢṆA'S VISIT, THE SPY, VYĀSA, FIVE WEDDINGS · ⏱ 2:15
 - **LOC:** LOC_POTTER_HUT (night), LOC_KAMPILYA (day)
 - **CAST:** KRS_A, BAL_A, YUD_C, DHD_A, DRU_B, VYA_B, DRP_A, ARJ_D, BHM_D, NAK_D, SAH_D, YUD_D, DHM_A
 - **CE:** 1.183–1.191 (five-times boon repeated by Vyāsa 1.189.46)
@@ -574,7 +646,7 @@
 
 ---
 
-## P1C05S23 · EXT. KHĀṆḌAVAPRASTHA — INDRAPRASTHA RISES · ⏱ 1:15
+## P1C05S26 · EXT. KHĀṆḌAVAPRASTHA — INDRAPRASTHA RISES · ⏱ 1:15
 - **LOC:** LOC_KHANDAVAPRASTHA (construction time-lapse)
 - **CAST:** YUD_D, BHM_D, ARJ_D, NAK_D, SAH_D, DRP_B, KRS_A, X_CRAFTSMAN
 - **CE:** 1.192–1.199
@@ -590,7 +662,7 @@
 
 ---
 
-## P1C05S24 · INT. PĀṆḌAVA HALL — NIGHT — THE RULE (SHADOW PLAY) · ⏱ 1:15
+## P1C05S27 · INT. PĀṆḌAVA HALL — NIGHT — THE RULE (SHADOW PLAY) · ⏱ 1:15
 - **LOC:** LOC_INDRAPRASTHA_HALL (night)
 - **CAST:** NRD_A, YUD_D, BHM_D, ARJ_D, NAK_D, SAH_D, DRP_B
 - **CE:** 1.200–1.204 (the rule 1.204.27–29)
@@ -609,7 +681,7 @@
 
 ---
 
-## P1C05S25 · EXT./INT. ARMOURY — NIGHT — ARJUNA'S CHOICE · ⏱ 1:30
+## P1C05S28 · EXT./INT. ARMOURY — NIGHT — ARJUNA'S CHOICE · ⏱ 1:30
 - **LOC:** LOC_INDRAPRASTHA_HALL (night)
 - **CAST:** BRB_A, ARJ_D, YUD_D, DRP_B
 - **CE:** 1.205
@@ -630,7 +702,7 @@
 
 ---
 
-## P1C05S26 · MONTAGE — "बारह वर्ष" — ULŪPĪ, CITRĀṄGADĀ, THE FORDS · ⏱ 2:00
+## P1C05S29 · MONTAGE — "बारह वर्ष" — ULŪPĪ, CITRĀṄGADĀ, THE FORDS · ⏱ 2:00
 - **LOC:** LOC_GANGA_NIGHT (Gaṅgā at night), LOC_NAGA_PALACE (underwater-lit), LOC_MANALURA (day), LOC_TIRTHA_FORDS (day), LOC_PRABHASA (day)
 - **CAST:** ARJ_D, ULP_A, KRV_A, CTV_A, CTR_A, VRG_A, KRS_A, CR_CROCODILE
 - **CE:** 1.206–1.210 (Citrāṅgadā's bride-price 1.207.21–22; NOT CE: Ulūpī's water-boon *2029)
@@ -651,7 +723,7 @@
 
 ---
 
-## P1C05S27 · EXT. RAIVATAKA HILL — FESTIVAL — THE ABDUCTION · ⏱ 2:00
+## P1C05S30 · EXT. RAIVATAKA HILL — FESTIVAL — THE ABDUCTION · ⏱ 2:00
 - **LOC:** LOC_RAIVATAKA (festival day)
 - **CAST:** SUB_A, ARJ_D, KRS_A, X_YADAVA, CR_HORSE_SAINYA_SUGRIVA
 - **CE:** 1.211.1–24; 1.212.1–8 (Kṛṣṇa's advice 1.211.21–23; Arjuna drives himself 1.212.7–8; NOT CE: Subhadrā driving, App. I.115)
@@ -674,7 +746,7 @@
 
 ---
 
-## P1C05S28 · INT. SUDHARMĀ HALL, DVĀRAKĀ — BALARĀMA'S FURY · ⏱ 1:45
+## P1C05S31 · INT. SUDHARMĀ HALL, DVĀRAKĀ — BALARĀMA'S FURY · ⏱ 1:45
 - **LOC:** LOC_DVARAKA_SUDHARMA (day)
 - **CAST:** BAL_A, KRS_A, X_YADAVA
 - **CE:** 1.212.9–31; 1.213.1–10
@@ -700,7 +772,7 @@
 
 ---
 
-## P1C05S29 · BIRTHS — AND A GUEST (CHAPTER HOOK) · ⏱ 1:00
+## P1C05S32 · BIRTHS — AND A GUEST (CHAPTER HOOK) · ⏱ 1:00
 - **LOC:** LOC_INDRAPRASTHA_HALL (day), LOC_YAMUNA_GROVE (afternoon)
 - **CAST:** SUB_A, DRP_B, X_NEWBORN, KRS_A, ARJ_D, AGN_A
 - **CE:** 1.213.55–75 (Abhimanyu; Draupadī's sons — names 1.57.102); 1.214
@@ -725,3 +797,4 @@
 * Hiḍimba (S01–S05): Bhīma sabko paani nahi pilaata (*1510) · Dhṛtarāṣṭra ko dhamki nahi (*1515) · "sirf tumhe le jaungi" nahi (*1525; CE: "tum sabko", 1.140.6) · Hiḍimbā ka "saanvla, moti-chhaati" roop nahi (*1522) · ped uthaakar maarna, pedon ke naam, Garuḍa–saanp nahi (*1536–*1537) · Vāyu ka pralay-bal nahi (*1546) · sir kaatna nahi (*1550; CE: beech se toda, 1.142.30) · Bhīma ki shart "jab tak putra na ho" nahi (*1561, App. I.88; shart Yudhiṣṭhira ki, 1.143.16–18) · Śālihotra ka sarovar nahi (App. I.87–88) · "saat mahine" nahi (*1566) · Kuntī–Ghaṭotkaca samvaad nahi (*1569) · "smaran karna" nahi (*1572) · "usi din jawan" nahi (CE samay nahi deta, 1.143.31–32) · Pāṇḍava abhi B looks mein (tapasvi vesh 1.144.3 se).
 * Ekacakrā aur Baka (S06–S11): Vyāsa "raaste mein" nahi (*1574; CE: "pitāmaha ko dekha", 1.144.5) · Śālihotra ka sarovar, "chhah mahine" nahi (*1579) · "bahu, mat ro" nahi (*1580) · Kamalapālikā nahi (*1585) · Bhīma bhookha-dubla, kumhaar ka ghada nahi (*1591–*1595) · "aansuon mein muskaan" nahi (CE: bachcha muskuraata-sa, phir sabmein harsh, 1.147.21–23) · Ganguli ka bete wala 1.145.34 nahi (CE: beti, "abhi vayask nahi") · "terah saal", Yamunā ki gufa nahi (*1626–*1627) · do kaale bail, maans-madira nahi (App. I.91) · "aatmahatya", "Veda ke viruddh" nahi (Ganguli; CE: "dussahas", "lok-vyavahaar ke viruddh", 1.150.5–6) · Kuntī ka sapna nahi (*1643) · laal aankhein-daadhi, keel jaise kaan nahi (*1648) · haddiyon ka van, baajon wali bail-gaadi, peeche chalti bheed nahi (App. I.92) · "ghutne par peeth rakhkar toda" nahi (*1656; CE: ghutne se peeth dabaakar dohra moda, 1.151.22–23) · Baka ke log bhaage ya sharan nahi (*1658–*1660, Ganguli; CE: vachan diya, 1.152.4) · "nagar ka mukhya dwaar" nahi (CE: *dvāradeśe*, ek dwaar).
 * Aag se janm (S12–S15): "taambe jaise naakhoon, sundar bhauhein, bhare stan" nahi (*1697) · "devta-dānav-yakṣa chaahein" nahi (*1698) · "Arjuna ke laayak", "Pāṇḍu ki bahu", Drupada ka rona aur god nahi (*1689, *1691, *1699–*1700) · "ek beta aur ek beti" nahi (*1694; CE: "ek jodā") · rath ke baad "dharti sah na saki" nahi (*1696; CE: Kṛṣṇā ke baad, 1.155.46) · "Kauravon par sankat" nahi (Ganguli; CE: kshatriyon mein bhay, 1.155.45) · "das hazaar gaayein" nahi (Ganguli; CE: arbud) · Drupada ka Dhṛṣṭadyumna ko saunpna nahi (*1705) · "aadhe raajya ke badle" nahi (Ganguli) · palki nahi (*1703) · Jñānasāgara, Phālgun, matsya-yantra nahi (App. I.94) · naam brāhmaṇ rakhte hain (1.155.48), Drupada nahi.
+* Uttar ki raah (S16–S20): "Kaamdev ke baan" nahi (*1707; CE: "jaise kaanta chubha ho") · Vyāsa ghar mein nahi (CE mein vidaa pehle, 1.156.11; *1710–*1711) · "Śiva ka mandir" nahi (Ganguli; CE: tīrtha Somaśravāyaṇa) · "peit bhara ya khaali", saat nadiyon ke naam nahi (*1713–*1714) · "mashaal-baan" nahi (CE: mashaal aur dhaal, 1.158.23) · nadi par rath nahi (CE: gandharva paani mein, rath kinaare/jalta, 1.158.4, 28) · "bina patni, bina āśram" nahi (Ganguli; CE: na agni, na aahuti, 1.159.2) · "vivaahit kshatriya" nahi (Ganguli; CE: *kāmavṛtta*) · ghode gandharva ke paas (1.174.4) · Dhaumya "Bṛhaspati ke baraabar" nahi (*1802) · raah ke brāhmaṇ yahaan nahi (App. I.96).

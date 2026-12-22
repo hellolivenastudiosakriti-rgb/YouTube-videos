@@ -24,7 +24,7 @@ LOC_PALACE_GROUNDS,राजोद्यान / क्रीड़ा-भूम
 LOC_HASTINAPURA_OUTSKIRTS,हस्तिनापुर के बाहर,P1,"open ground just outside the walls of Hāstinapura, where the princes go out to play (1.122.12); a deep stone-lined well (1.122.13); the great gate and ramparts behind [added 21 Dec; the look of the well is DESIGN]",day
 LOC_PALACE_KITCHEN,राजकीय रसोई / भोजनशाला,P1,"a big kitchen of clay hearths and copper pots, smoke, servers; a long dining hall of mats",day
 LOC_DRONA_ASHRAMA,द्रोण का आश्रम,P1,"a training ground with a tall tree, target posts, a thatched hut with a clay lamp",dawn; night
-LOC_SAL_FOREST,शाल वन,P1,a dense sal forest with shafts of light; Ekalavya's clearing with a clay image of Droṇa under a tree,day; morning
+LOC_SAL_FOREST,शाल वन,P1,a dense sal forest with shafts of light,day; morning; dusk
 LOC_GANGA_SHALLOWS,गंगा का उथला जल,P1,warm shallows of the Gaṅgā with sandbanks,day
 LOC_RANGABHUMI,रंगभूमि,P1,"a vast level ground, treeless and without shrubs, sloping gently to the north (1.124.8); the king's viewing hall of gold hung with nets of pearls and set with lapis, furnished with all weapons, and a hall for the women (1.124.10, 13); tall, broad platforms and costly litters all round (1.124.11); a gate (1.125.27); on the floor, targets fine and heavy (1.125.22), a moving iron boar and a cow's horn hanging on a swinging rope (1.125.23–24) [changed 21 Dec to CE words: no iron ring; timber, tiers for thousands, canopies and packed sand are DESIGN]",afternoon; storm-light vs sun-shaft; sunset; torches
 LOC_AHICCHATRA,अहिच्छत्रा (उत्तर पांचाल),P1,"the city of the northern Pañcālas, rich in country (1.121.10; 1.128.18): brick ramparts and a great gate, timber halls, and open ground before the walls [DESIGN: the CE names the city only; added 21 Dec]",day; dust
@@ -37,7 +37,7 @@ LOC_VARANAVATA,वारणावत — लाक्षागृह,P1,"a fine 
 LOC_FOREST_NIGHT,घना वन (रात्रि),P1 P2,"a primeval forest at night, huge trees, moonlight, a clearing where the stars are visible",night; fire glow; moonlit
 LOC_EKACHAKRA,एकचक्रा नगरी,P1,a small town of mud-walled houses; a poor brahmin's house with inner rooms and a courtyard; a town gate,day; dusk; night lamp; daybreak
 LOC_BAKA_FOREST,बक का वन,P1,"Baka's forest (*bakavana*, 1.152.17): a dark forest of great trees near Ekacakrā, where a man-eater lives; later its trees are torn up and broken (1.151.16, 20)",day
-LOC_GANGA_NIGHT,रात्रि में गंगा,P1,"the Gaṅgā at night, a gandharva chariot on the water",night
+LOC_GANGA_NIGHT,रात्रि में गंगा,P1,"the Gaṅgā at night: a lonely, lovely reach of the river, dark water, a forested bank (1.158.4, 13)",night; before dawn
 LOC_POTTER_HUT,कुम्हार की कुटिया,P1,"a potter's hut with a wheel, clay pots, a hearth",night
 LOC_KHANDAVAPRASTHA,खांडवप्रस्थ → इंद्रप्रस्थ,P1,"a barren plain at the edge of an immense dark forest, later rising into Indraprastha: brick ramparts, moat, timber halls",day; construction time-lapse
 LOC_INDRAPRASTHA_HALL,पांडव-सभा (इंद्रप्रस्थ),P1,"the Pāṇḍavas' first hall and armoury: timber, lamps, weapons on racks",night
@@ -73,7 +73,7 @@ LOC_VIRATA_PALACE,विराट का अंतःपुर / रसोई / 
 LOC_VIRATA_PLAINS,मत्स्य के मैदान,P2,open grazing plains with huge herds of cattle; a northern plain with dust from the Kuru host,day
 LOC_UPAPLAVYA,उपप्लव्य,P2 P3,"a Pāṇḍava town near Virāṭa's kingdom: council hall, wedding pavilion",day
 LOC_SHALYA_ROAD,शल्य के मार्ग के मंडप,P2,roadside pavilions with lavish feasts,night
-LOC_TAPOVANA,तपोवन,P2 P3,"a forest of ascetics, fires and huts",day; night; a fire pit
+LOC_TAPOVANA,तपोवन,P1 P2 P3,"a forest of ascetics, fires and huts",day; night; a fire pit
 LOC_HIRANVATI_CAMP,हिरण्वती तट शिविर,P2 P3,"the Pāṇḍava camp on the Hiraṇvatī: tents, horse lines, smiths, fires",day; night
 LOC_KAURAVA_CAMP,कौरव शिविर,P2 P3,"the vast Kaurava camp: richer tents, elephants, banners; later empty and silent",night; dusk with jackals
 LOC_BANYAN_NIGHT,वटवृक्ष (रात्रि),P3,"a huge banyan in a forest, thousands of sleeping crows",night

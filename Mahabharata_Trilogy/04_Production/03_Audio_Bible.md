@@ -89,8 +89,8 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P1C05_A | The banyan; Bhīma's watch; Hiḍimba and his sister; the fight away from the sleepers | FLOW | a low, quiet drone under the sārasa cries for the watch, a tender line for Hiḍimbā, then raw forest-fight percussion (THM_BHIMA) | 3:40 |
 | MUS_P1C05_B | By day only; the flight; Ghaṭotkaca | FLOW | wild tender cue for the plea and the flight, huge drums for the giant child, a low close for Indra's purpose | 1:20 |
 | MUS_P1C05_C | Vyāsa and Ekacakrā; the wailing house; Kuntī's choice; Baka; the festival | FLOW | a calm ascetic line for the road and Vyāsa; a bare, aching cue for the family, lifted by the boy's blade of grass; Kuntī's resolve; a comic march for the meal turning horrific for the fight (THM_BHIMA); a festive close | 5:00 |
-| MUS_P1C05_D | Born of fire | FLOW | the guest's tale, Drupada's search, the fire (S12–S15), then the hut (S16); THM_DRAUPADI first statement — sarangi rising out of fire roar at Kṛṣṇā (S14) | 4:30 |
-| MUS_P1C05_E | Gandharva on the Gaṅgā | FLOW | night action cue with eerie strings | 1:00 |
+| MUS_P1C05_D | Born of fire | FLOW | the guest's tale, Drupada's search, the fire, Droṇa's pupil (S12–S15); THM_DRAUPADI first statement — sarangi rising out of fire roar at Kṛṣṇā (S14) | 4:00 |
+| MUS_P1C05_E | The road north; Gandharva on the Gaṅgā | FLOW | the road and Vyāsa (S16–S17); night action cue with eerie strings for the torch on the Gaṅgā (S18); quiet for the gandharva's word and Dhaumya (S19–S20) | 3:00 |
 | MUS_P1C05_F | Svayaṁvara pageant | FLOW | royal procession; THM_KRISHNA almost subliminal | 2:00 |
 | MUS_P1C05_G | The bow | FLOW | THM_ARJUNA payoff, five beats for five arrows | 1:30 |
 | MUS_P1C05_H | Kings' brawl | FLOW | light THM_WAR, Karṇa–Arjuna exchange, Bhīma–Śalya | 2:00 |
@@ -580,6 +580,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | VOX_U49 | Pṛṣatī, Drupada's queen | a queen's composed, proud voice; quiet and claiming at 1.155.47 | Natural · 0.85 · 0.3 |
 | VOX_U50 | Yāja | an elder priest's even, unmoved voice (1.155.36) | Natural · 0.85 · 0.3 |
 | VOX_U51 | Upayāja | a younger priest's gentle, sweet voice (*madhuraṁ vākyam*, 1.155.14), firm in refusal | Natural · 0.85 · 0.3 |
+| VOX_U52 | Kumbhīnasī | a gandharvī's frightened, pleading voice (1.158.32) | Natural · 0.85 · 0.4 |
 | VOX_CROWD | Crowd lines ("धिक्!", "भीष्म!", "अर्जुन!") | build from 12 different utility voices, each line generated 3× with slight variation, layered and panned | — |
 
 ---

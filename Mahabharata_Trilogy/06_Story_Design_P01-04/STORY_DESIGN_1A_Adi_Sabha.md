@@ -495,10 +495,20 @@ This sequence is an intercut, in this order:
 - **Screenplay:** `../03_Screenplays/1A/A19_Agni_se_Janm.md` (v1, 22 Dec).
 
 **A20 · The road north (1:44–1:47)**
-- Kuntī: "let's go to Pañcāla" (1.156.3–9). Vyāsa: "Kṛṣṇā, Pṛṣata's daughter, is designated as your wife — go" (1.157.6–14).
-- **SET@105 · Night on the Gaṅgā:** Arjuna with a torch against Aṅgāraparṇa: fire against water (1.158.1–37). "Who would kill a beaten foe, protected by a woman?" (1.158.31–34).
+- **Kuntī (AD-17-07):** after the guest's tale the five are "as if pierced by a stake" (1.156.1). Kuntī: "the woods here we have seen again and again, and alms are not got as they were… the Pāñcālas have plenty of alms, and King Yajñasena is devoted to brāhmaṇas" (1.156.4–7). Yudhiṣṭhira: "What you think is our highest good" (1.156.9). They take leave of the brāhmaṇa (1.156.11).
+- **Vyāsa (AD-17-07):** "a ṛṣi's daughter, unlucky by her own deeds… again and again: 'I want a husband with every virtue'… 'Five times you said, "Give me a husband"; in another body it will be so'… Kṛṣṇā Pārṣatī is designated as your wife" (1.157.6–15).
+- **SET@105 · Night on the Gaṅgā (AD-17-08):** north, day and night, to the tīrtha Somaśravāyaṇa; Arjuna ahead with a firebrand (1.158.1–3). Aṅgāraparṇa in the water with women: "the terrible twilight is the hour of yakṣas, gandharvas and rākṣasas… stand far off!" (1.158.7–11). Arjuna: "the river of the gods is unbarred: how can you wish to bar her?" (1.158.20). Arrows like snakes; the firebrand and a shield (1.158.22–23). "A divine weapon, not māyā" (1.158.25). The Āgneya burns the chariot; the gandharva dragged by his garlanded hair (1.158.28–30). Kumbhīnasī; Yudhiṣṭhira: "Beaten, stripped of fame, protected by a woman: who would kill such a foe?" (1.158.31–33). "I was Citraratha; now I am Dagdharatha" (1.158.37).
+- **QUIET@106 (AD-17-09, AD-17-10, AD-17-15):** the gifts and the exchange (1.158.38–55). "No fire, no oblation, no brāhmaṇa before you… brahmacarya is the highest dharma, and it is fixed in you: that is why I was beaten… *Tāpatya*, set purohitas to the work" (1.159.2, 13, 16). Dhaumya at the Utkocaka tīrtha (1.174.2); "they held the kingdom as already won, and the Pāñcālī's svayaṃvara too" (1.174.8).
 - **The four told tales** of the Gandharva (AD-17-11 to AD-17-14) go to the series.
-- **QUIET@106:** Dhaumya becomes their priest (AD-17-15).
+- **Not CE:** "pained by Kāma's arrows" (*1707); Vyāsa at the house, then the farewell (*1710–*1711; Ganguli's order); "empty or full stomach" (*1713) and the seven rivers named (*1714), both printed by Ganguli; *1719–*1720; "Dhaumya Bṛhaspati's equal" (*1802); the brāhmaṇas on the road (App. 96, a repeat of 1.175). Ganguli's "shrine of Śiva", "brightest jewel" of Kubera, **"without wives… without an āśrama"** (CE 1.159.2: without fires, without oblations) and **"a married kṣatriya"** (CE 1.159.14–15: *kāmavṛtta*) are his.
+- **Notes from the screenplay (22 Dec):**
+  - Five scenes, one location each: the house (`LOC_EKACHAKRA`), a halt on the road (`LOC_SAL_FOREST`, [DESIGN]), the Gaṅgā (`LOC_GANGA_NIGHT`, twice), Dhaumya's āśrama (`LOC_TAPOVANA`, now also in Part 1).
+  - Where Vyāsa came is a CE knot: the CE has the farewell (1.156.11) before Vyāsa (1.157.1) and "they set out north as directed" after (1.158.1). The film keeps the CE's order. On the "Abhi dekhte hai" list.
+  - The old cards AD-17-08 and AD-17-10 had Ganguli's readings ("Somāśrayāyaṇa"; "no wife, no āśrama"; "a married kṣatriya"); the cards now carry the CE words.
+  - Kumbhīnasī is a new voice (`VOX_U52`). `LOC_GANGA_NIGHT` lost "a gandharva chariot on the water" and `LOC_SAL_FOREST` lost "Ekalavya's clearing", because both went into other scenes' prompts.
+  - Production `P1C05` S16 (0:30) and S17 (1:00) become S16–S20 (3:00); the chapter grows by 1:30, so P1C06–P1C07 shift by 1:30. Later P1C05 scenes are renumbered (+3); the trailer's svayaṃvara pull is now `P1C05S21-04`.
+  - Trims for time (Kuntī 1.156.3, 6, 8; Vyāsa 1.157.8–9, 11–12; the gandharva 1.158.9–10, 13–14, 36, 38–51, 53–54; 1.159.3–12, 14–15, 17–22; Arjuna 1.158.16–19, 21, 52, 55; 1.159.1; 1.174.1, 4) are kept whole for the OTT version.
+- **Screenplay:** `../03_Screenplays/1A/A20_Uttar_ki_Raah.md` (v1, 22 Dec).
 
 **A21 · The svayaṃvara (1:47–1:56)**
 - **QUIET@107:** the potter's house (AD-17-16).
@@ -708,6 +718,7 @@ Each name card appears the first time the character is seen as an adult or on a 
 | The brāhmaṇa of Ekacakrā, his wife, daughter and small son; Baka | A18 · AD-16-22, AD-16-23, AD-16-26 | The boy's blade of grass (1.147.22); Bhīma eating while Baka beats his back (1.151.10–11) | बक (the town: एकचक्रा) | The family: the father's face twisted with grief (1.145.19). Baka: huge, as if splitting the earth, a three-furrowed brow (1.151.4); like a mountain peak (1.152.9) |
 | The guest brāhmaṇa; Drupada's queen Pṛṣatī; Yāja and Upayāja | A19 · AD-17-01, AD-17-02, AD-17-03 | The guest's "the five sons of Pāṇḍu… bound him" to the five (1.154.22); Upayāja's "Not I" (1.155.13); the queen's "wait, Yāja" (1.155.35) | याज / उपयाज (no name card for the guest: the CE gives no name) | The guest: of strict vows (1.153.3). Yāja and Upayāja: calm brahmarṣis of the Kāśyapa line (1.155.7). The queen: her mouth anointed, bearing holy scents (1.155.35) |
 | Draupadī, Dhṛṣṭadyumna | A19 · AD-17-04/05 | Rise from the fire and the altar | कृष्णा · याज्ञसेनी / धृष्टद्युम्न | Dark, lotus-eyed; blue curling hair; blue-lotus fragrance for a krośa (1.155.42–43) / flame-coloured, with a diadem, the finest armour, sword, arrows and bow (1.155.38) |
+| Aṅgāraparṇa (Citraratha), Kumbhīnasī | A20 · AD-17-08 | In the water with women, twanging his bow at the torch (1.158.4–6); she runs to Yudhiṣṭhira for refuge (1.158.31) | अंगारपर्ण · चित्ररथ / कुम्भीनसी | Proud and jealous, Kubera's friend (1.158.12); garlanded hair (1.158.30); "I was Citraratha, now Dagdharatha" (1.158.37) |
 | Dhaumya | A20 · AD-17-15 | Becomes the priest | धौम्य | Later: the kuśa and the sāmans of Yama (2.71.7) |
 | Kṛṣṇa, Balarāma | A21 · AD-17-23 | Recognises Arjuna in disguise | वासुदेव कृष्ण / बलराम | Later: the discus and Kaumodakī (1.216.21–25). Balarāma: garlanded, in blue (AD-19-13) |
 | Śalya | A21 · AD-17-24 | Thrown by Bhīma | शल्य · मद्रराज | — |
@@ -773,6 +784,8 @@ These cards are not in the theatrical cut, or appear there only as a mirror.
 | A07 · AD-13-04 | Who names the boy Vasuṣeṇa: the couple (1.104.15) or the twice-born (3.293.12) (added 20 Dec) | A07's narration says only "he was named". Decide in 1B when VA-32-07 is written |
 | A09 · AD-14-13 | Mādrī burns at Śataśṛṅga (1.116.31), yet "two bodies" come home (1.117) | **Staged 20 Dec (A09):** no urn, because 1.118.18–20 washes and dresses the body. A cut on the flame as she climbs [BRIDGE]; two covered bodies on the road (1.117.6, 30); the rites at the Gaṅgā (1.118). The film explains nothing; the knot goes in the QR video. The Captain can still choose another staging |
 | A16 · AD-16-11 | The decoy family is deliberate, and the CE does not comment | Play it straight; add no motive and no apology |
+| A19 · AD-17-05 | One pāda of Dhṛṣṭadyumna's naming, *dharmād dyutsaṁbhavād api* (1.155.49b), has no clear sense (added 22 Dec) | **Staged 22 Dec (A19):** not spoken; the line is "धृष्ट होने से, अति-साहसी होने से… यह धृष्टद्युम्न हो" |
+| A20 · AD-17-07 | Kuntī takes leave and sets out (1.156.11) before Vyāsa comes "while they live in disguise" (1.157.1); then "they set out north as directed" (1.158.1). The CE does not say where Vyāsa came (added 22 Dec) | **Staged 22 Dec (A20):** the CE order, with Vyāsa at a halt on the road [DESIGN]. Ganguli and *1710–*1711 put him in the house |
 | A33 · SA-06-10 | Brought after a message (2.60.15), yet dragged (2.60.16–24) | 2.60.15 is her state as she arrives, dragged. Mark it [BRIDGE] |
 | A33 · SA-06-15 | The garment multiplies with no named agent | Keep the image; show no cause |
 | A31 · SA-05-05 | Draupadī laughs only in Duryodhana's later claim (2.46.30) | If shown, as his memory, in his colour grade |
@@ -791,6 +804,9 @@ These cards are not in the theatrical cut, or appear there only as a mirror.
 | Aśvatthāman's flour milk | Droṇa's grievance is the broken friendship | AD-15-09 |
 | Arjuna sees the bird's eye | He sees its head | AD-15-17 |
 | A boatman takes them over the Gaṅgā | Bhīma carries them; they swim | AD-16-12, AD-16-14 |
+| Draupadī born with copper nails, fine brows, full breasts | Star *1697. The CE: dark, lotus-eyed, blue curling hair, the blue-lotus scent for a krośa (1.155.42–43) | AD-17-05 |
+| Danger "for the Kauravas" from Draupadī | The CE: a great fear for the kṣatriyas (1.155.45); "Kauravas" is Ganguli's | AD-17-05 |
+| The gandharva says the Pāṇḍavas had "no wives, no āśrama" | The CE: no fires, no oblations, no brāhmaṇa before them (1.159.2); Ganguli's reading | AD-17-10 |
 | A fish and its reflection in water | A bow, an aerial yantra, a golden target | AD-17-17 |
 | Karṇa strings the bow; "I will not marry a sūta" | Star *1827. Karṇa's moment is the duel | AD-17-20, AD-17-24 |
 | A year with each husband | No rotation; only the twelve-year rule | AD-18-16 |
