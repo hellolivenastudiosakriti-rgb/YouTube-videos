@@ -190,6 +190,7 @@ CHARS = [
  ('CH_YAMA', 'Yama', 'BIBLE', L, 'VA-03-06', ''),
  ('CH_KUBERA', 'Kubera', 'BIBLE', L, 'VA-03-06, VA-15-01, VA-18-05, VA-18-06', ''),
  ('CH_MATALI', 'Mātali', 'BIBLE', L, 'VA-03-07, VA-03-08, VA-19-02, VA-20-02..VA-20-05', ''),
+ ('CH_SHACI', 'Śacī (Indrāṇī)', 'BIBLE', L, 'VA-03-06', ''),
  ('CH_CHITRASENA', 'Citrasena (gandharva king)', 'BIBLE', L, 'VA-03-09, VA-20-02, VA-27-04..VA-27-09, VI-10-02', ''),
  ('CH_URVASHI', 'Urvaśī', 'BIBLE', L, 'VA-03-08, VA-03-09, VA-20-02', ''),
  ('CH_LOMASHA', 'Lomaśa', 'BIBLE', A, 'Lomaśa', ''),

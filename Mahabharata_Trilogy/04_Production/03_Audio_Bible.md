@@ -139,9 +139,9 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C02_C | Arjuna leaves (S05) | FLOW | THM_VAN farewell; Draupadī's blessing | 1:00 |
 | MUS_P2C02_D | Indrakīla; the ascetic is Śakra (S06) | FLOW | high strings and wind; one warm chord on "I am Śakra" | 1:00 |
 | MUS_P2C02_E | Four months of tapas; the seers go to Śiva (S07) | FLOW | THM_KALA slowed, one phrase a month; a vast low drone under Śiva | 1:00 |
-| MUS_P2C02_F | Kirāta fight | SIL | NO MUSIC — breath, snow, laughter | 0:00 |
-| MUS_P2C02_G | Śiva revealed, Pāśupata | FLOW | THM_KALA with a vast choir, then stillness | 2:00 |
-| MUS_P2C02_H | The world-guardians | FLOW | THM_MAIN on horns | 1:30 |
+| MUS_P2C02_F | Kirāta fight (S08–S10) | SIL | NO MUSIC — the forest falls silent (3.40.6); breath, bowstrings, blows, laughter | 0:00 |
+| MUS_P2C02_G | Śiva revealed, Pāśupata (S11) | FLOW | THM_KALA with a vast choir, then stillness | 1:15 |
+| MUS_P2C02_H | The world-guardians; Mātali (S12–S13) | FLOW | THM_MAIN on horns | 1:00 |
 | MUS_P2C03_A | Ascent to Amarāvatī | FLOW | soaring cue through cloud | 1:30 |
 | MUS_P2C03_B | Citrasena's lessons | FLOW | diegetic gandharva chamber music: vīṇā, drums, a voice singing sargam | 2:00 |
 | MUS_P2C03_C | Apsaras dance | FLOW | celestial dance music, anklet rhythm | 1:30 |
@@ -345,6 +345,8 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | SFX_SWORD_DRAW | Sword draw | EL | iron sword drawn from a leather scabbard | 1s |
 | SFX_SWORD_CLASH | Sword clash | EL | iron swords clashing twice | 2s |
 | SFX_SWORD_SHATTER | Sword shatters on a skull | EL | an iron sword shattering against something harder than stone, ringing fragments | 2s |
+| SFX_FIST_THUNDER | Fists like thunderbolts (3.40.43–45) | EL | two giants trading bare-fist blows, each landing like a thunderclap, with a sharp crackling "chat-chat" | 4s |
+| SFX_LIMB_FIRE | Fire from straining limbs (3.40.48) | EL | two bodies grinding chest to chest, a sudden hiss and crackle of embers and smoke | 3s |
 | SFX_SPEAR_THROW | Spear | EL | a heavy spear thrown, whoosh and impact into armour | 2s |
 | SFX_SHIELD_BLOCK | Shield | EL | hide-and-bronze shield blocking a blow | 1s |
 | SFX_CHARIOT_ROLL | Chariot rolling | EL | a wooden spoked-wheel war chariot rolling fast over packed earth, axle creak, hoof beats | 15s LOOP |
@@ -410,7 +412,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | SFX_OWL_ATTACK | The owl | EL | an owl's silent wing-beat then crows waking in panic and dying | 6s |
 | SFX_DOG_ARROWS | The dog | EL | a dog's whimper muffled by something filling its mouth, running back | 3s |
 | SFX_CHICKS | Four chicks | EL | four tiny chicks chirping in a burning forest | 6s |
-| SFX_BOAR | Giant boar | EL | a huge boar charging through snowmelt, squeal | 3s |
+| SFX_BOAR | Giant boar | EL | a huge boar charging through a mountain forest, crashing undergrowth, a deep grunt and squeal | 3s |
 | SFX_CRANE | The crane | EL | a crane's single harsh cry over still water | 2s |
 | SFX_TAIL_THUMP | Hanumān's tail | EL | a huge tail slapping the ground like thunder, echo in mountains | 3s |
 | SFX_RAKSHASA_ROAR | Rākṣasa roar | EL | a giant man-eater's roar in a forest, trees shaking | 3s |

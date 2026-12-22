@@ -1,4 +1,4 @@
-# P2C03 · अमरावती और हनुमान — भाग २, अध्याय ३ (≈33:45 – 53:45)
+# P2C03 · अमरावती और हनुमान — भाग २, अध्याय ३ (≈30:16 – 50:16)
 **Logline:** Arjuna devtaon ke nagar mein astra aur nritya seekhta hai — jo ek din use stri ke vesh mein bachayega. Dharti par uske bhai teerth-teerth bhatakte hain, ek toofan mein Draupadī gir padti hai, aur Bhīma ek boodhe bandar ki poonch nahi utha paata.
 **Chapter hook (end):** Hanumān ka vachan — *"main Arjuna ki dhvaja par baithunga"* — aur ek rākṣas jo brāhmaṇ bankar aaya tha.
 

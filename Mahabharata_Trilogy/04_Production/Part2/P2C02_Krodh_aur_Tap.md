@@ -1,6 +1,6 @@
-# P2C02 · क्रोध और तप — भाग २, अध्याय २ (≈18:45 – 33:45)
+# P2C02 · क्रोध और तप — भाग २, अध्याय २ (≈18:45 – 30:16)
 **Logline:** Ek jheel ke kinare mahākāvya ki sabse badi bahas — krodh ya kshamā? Phir Arjuna akela Himālaya jaata hai, Indrakīla par ek tapasvī ("main Śakra hoon") ka imtihaan paas karta hai, chaar mahine tap karta hai, aur ek shikari se haar jaata hai… jo Śiva nikalta hai.
-**Chapter hook (end):** Baadal phatte hain — Indra ka rath barf par utarta hai.
+**Chapter hook (end):** Baadal phatte hain — Indra ka rath parvat par utarta hai (3.43).
 
 ---
 
@@ -174,84 +174,152 @@
 
 ---
 
-## P2C02S08 · EXT. HIMĀLAYAN FOREST — THE KIRĀTA — ELEVATION #1 · ⏱ 4:30
-- **LOC:** LOC_HIMALAYA (snowmelt fight)
-- **CAST:** ARJ_E, SHV_A, UMA_A, X_BHUTA, CR_BOAR_MUKA
-- **CE:** 3.39–3.40 (the hunter "like a golden tree", golden-radiant 3.40.2, 17; with Umā, bhūtas and thousands of women 3.40.4–5; Arjuna speaks first 3.40.18–20; arrows vanish 3.40.29; bow swallowed, sword shattered 3.40.40–42; fists, smoke and sparks 3.40.43–48; crushed into a ball 3.40.49–51; NOT CE: clay liṅga and garland)
-- **HOOK:** Arjuna ke akshay tarkash khaali ho jaate hain.
-- **MUSIC:** MUS_P2C02_F (SIL — breath, snow, laughter)
-- **SFX:** SFX_BOAR, SFX_ARROW_VOLLEY, SFX_QUIVER_EMPTY, SFX_SWORD_SHATTER, SFX_BONE_CRACK
+## P2C02S08 · EXT. HIMĀLAYA — THE KIRĀTA COMES; MŪKA · ⏱ 0:45
+- **LOC:** LOC_HIMALAYA (Himavat's back; day)
+- **CAST:** SHV_A, UMA_A, X_BHUTA, ARJ_M, CR_BOAR_MUKA
+- **CE:** 3.40.1–16 (Hara as a Kirāta "like a golden tree", blazing like a second Meru, with Pināka-bow and snake-like arrows 3.40.1–3; Umā in the same vow and dress, bhūtas, thousands of women 3.40.4–5; the forest falls silent 3.40.6; Mūka, son of Diti, as a boar 3.40.7–8; "I will send you first to Yama's abode" 3.40.10; "I claimed him first" 3.40.12; both shoot at one instant; Mūka dies in rākṣasa form 3.40.13–16. NOT CE: *0164 Śiva sending Mūka; snow and snowmelt)
+- **HOOK:** Saara van ek kshan mein chup (3.40.6); do baan, ek hi kshan (3.40.14).
+- **MUSIC:** MUS_P2C02_F
+- **SFX:** SFX_AMB_HIMAVAT_FOREST, SFX_RIVER_STOP, SFX_BOAR, SFX_GANDIVA_TWANG, SFX_BOW_RELEASE, SFX_THUNDER_CLEAR
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | CR_BOAR_MUKA, ARJ_E | a monstrous boar charges through snowmelt | Arjuna draws | — | SFX_BOAR |
-| 02 | 6 | T2V | — | 120 fps | two arrows strike the boar at the same instant; it dies | — | arrow impacts |
-| 03 | 8 | ING | SHV_A, UMA_A, X_BHUTA | out of the trees — an immense hunter radiant like a golden tree, a hunter-woman beside him, strange beings and many women behind | — | — | — |
-| 04 | 8×2 | F2V | ARJ_E, SHV_A | alternating MCUs — Arjuna speaks first, laughing; the hunter answers softly | the claim | L01–L02 | — |
-| 05 | 8×2 | ING | ARJ_E, SHV_A | STY_ACTION | Arjuna's arrows vanish into the hunter's body as into a mountain; the hunter laughs | L03 | SFX_ARROW_VOLLEY |
-| 06 | 6 | F2V | ARJ_E | ECU — hand in the "inexhaustible" quivers: empty | — | — | SFX_QUIVER_EMPTY |
-| 07 | 8 | ING | ARJ_E, SHV_A | he strikes with Gāṇḍīva itself — the hunter swallows the bow | — | — | — |
-| 08 | 6 | F2V | ARJ_E | 120 fps | the sword shatters on the hunter's head | — | SFX_SWORD_SHATTER |
-| 09 | 8×2 | ING | ARJ_E, SHV_A | wrestling in snow-melt; trees and boulders caught like toys; smoke and sparks where their chests grind | — | — | SFX_BONE_CRACK, breath |
-| 10 | 8 | F2V | ARJ_E | MCU — crushed into a ball, he stops breathing and falls senseless | — | — | silence |
+| 01 | 8 | T2V | SHV_A, UMA_A, X_BHUTA | wide: down through the flowering trees comes a hunter blazing like a golden tree, a great bow in hand; beside him a woman in the same hunter's dress; strange beings, and a train of women | (3.40.1–5) | — | SFX_AMB_HIMAVAT_FOREST |
+| 02 | 4 | T2V | — | the forest: the waterfall and the birds stop at once; dead silence | (3.40.6) | — | SFX_RIVER_STOP |
+| 03 | 7 | ING | CR_BOAR_MUKA, ARJ_M | a wondrous boar, dark as a rain-cloud, its body like rock, eyes on Arjuna; Arjuna strings Gāṇḍīva and the string rings through the forest | (3.40.7–9) | — | SFX_BOAR, SFX_GANDIVA_TWANG |
+| 04 | 8 | F2V | ARJ_M | MCU, the arrow drawn to the ear | (3.40.10) | L01 | — |
+| 05 | 5 | F2V | SHV_A | MCU, one hand raised | (3.40.11–12ab) | L02 | — |
+| 06 | 8 | T2V | ARJ_M, SHV_A, CR_BOAR_MUKA | 120 fps: two arrows leave two bows at the same instant and strike the boar together, like a thunderbolt on a rock | (3.40.12cd–15) | — | SFX_BOW_RELEASE, SFX_THUNDER_CLEAR |
+| 07 | 5 | T2V | CR_BOAR_MUKA | the boar falls and, dying, takes again a terrible rākṣasa form | (3.40.16) | — | — |
 
 **DIALOGUE**
-- L01 · ARJ_E · VOX_07 · [laughing, then hard] तुम कौन हो, स्वर्ण-आभा वाले — इस सूने, घोर वन में स्त्रियों से घिरे घूमते, तुम्हें डर नहीं लगता? यह मेरा शिकार था — पहले मैंने इस पर प्रहार किया। यह शिकार का धर्म नहीं; अब तुम जीवित नहीं बचोगे। {CE 3.40.18–20}
-- L02 · SHV_A · VOX_45 · [laughing softly] यह पहले से मेरा लक्ष्य था — और मेरे ही प्रहार से मरा। अपने बल के घमंड में अपने दोष दूसरों पर मत डालो। स्थिर रहो — मैं वज्र जैसे बाण छोड़ता हूँ; तुम भी पूरी शक्ति से छोड़ो। {CE 3.40.21–24}
-- L03 · VAI_A (V.O.) · VOX_00 · जैसे पर्वत पर बाण पड़ें — वैसे अर्जुन के बाण उस किरात में समाते गए… और वह हँसता रहा। {CE 3.40.29–30}
+- L01 · ARJ_M · VOX_07 · [hard, the bow drawn] यहाँ आए मुझ निरपराध को तू मारना चाहता है, इसलिए मैं पहले ही तुझे यम के घर पहुँचाऊँगा। {CE 3.40.10}
+- L02 · SHV_A · VOX_45 · [rough, amused] नीले मेघ जैसी आभा वाले इसे पहले मैंने चुना था। {CE 3.40.12ab}
 
 ---
 
-## P2C02S09 · EXT. HIMĀLAYA — RECOGNITION — PĀŚUPATA · ⏱ 2:30
+## P2C02S09 · EXT. HIMĀLAYA — "THIS IS NOT THE LAW OF THE HUNT" · ⏱ 1:15
 - **LOC:** LOC_HIMALAYA (day)
-- **CAST:** SHV_B, UMA_A, ARJ_E
-- **CE:** 3.40.52–3.41.20 (Pāśupata 3.41.7–15)
-- **HOOK:** "Tum prāchīn ṛṣi ho."
-- **MUSIC:** MUS_P2C02_G (THM_KALA with a vast choir, then stillness)
-- **SFX:** SFX_EARTH_TREMOR
+- **CAST:** ARJ_M, SHV_A, UMA_A, X_BHUTA
+- **CE:** 3.40.17–34 ("who are you, among women in the empty forest?" 3.40.18; "why did you shoot my beast… not the law of the hunt" 3.40.19–20; "he was my target… you will not escape me alive… stand firm" 3.40.22–24; the arrow-rain taken unhurt "like a mountain" 3.40.25–27; "sādhu, sādhu… Rudra? a yakṣa? Indra?" 3.40.28–30; "none but Pinākin could bear it" 3.40.31; hundreds more, taken like a rain of stones 3.40.33–34. NOT CE: *0166 the longer exchange; *0167 "more, more… fool, fool")
+- **HOOK:** Dono ek hi baat kehte hain: "तुम मुझसे जीते नहीं छूटोगे।" (3.40.20, 23)
+- **MUSIC:** MUS_P2C02_F
+- **SFX:** SFX_ARROW_VOLLEY
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | F2V | ARJ_E | ECU — his eyes open | the hunter is still there — but the face is calm, ancient | — | — |
-| 02 | 8 | ING | SHV_B, UMA_A, ARJ_E | wide | Arjuna falls at his feet | — | — |
-| 03 | 8×3 | F2V | SHV_B | MCU, the hunter's voice unchanged | the praise | L01–L03 | — |
-| 04 | 8 | F2V | ARJ_E | MCU, kneeling | the request | L04 | — |
-| 05 | 8×2 | F2V | SHV_B | MCU | the gift and the warning | L05–L06 | — |
-| 06 | 8 | ING | SHV_B, ARJ_E | MS — he returns Gāṇḍīva | — | L07 | the earth trembles, SFX_EARTH_TREMOR |
+| 01 | 4 | F2V | ARJ_M, SHV_A, X_BHUTA | Arjuna, half laughing, faces the golden hunter among his women | (3.40.17–18) | — | — |
+| 02 | 8×3 | F2V | ARJ_M | MCU, the smile gone | (3.40.19–20) | L01 | — |
+| 03 | 7×3 | F2V | SHV_A, UMA_A | MCU, as if laughing, gentle | (3.40.21–24) | L02 | — |
+| 04 | 6 | ING | ARJ_M, SHV_A | STY_ACTION: both roar and loose snake-like arrows at each other | (3.40.25–26) | — | SFX_ARROW_VOLLEY |
+| 05 | 6 | T2V | SHV_A | the arrows strike him and are gone; he stands unhurt, unmoving as a mountain | (3.40.27–30) | — | — |
+| 06 | 7 | F2V | ARJ_M | MCU, amazed | (3.40.31) | L03 | — |
+| 07 | 7 | ING | ARJ_M, SHV_A | hundreds of arrows like the sun's rays; the trident-bearer takes them as a mountain takes a rain of stones | (3.40.32–34) | — | SFX_ARROW_VOLLEY |
 
 **DIALOGUE**
-- L01 · SHV_B · VOX_45 · [vast, calm] भो फाल्गुन, तुम्हारे इस अतुलनीय कर्म से मैं प्रसन्न हूँ। शौर्य और धैर्य में तुम्हारे समान कोई क्षत्रिय नहीं। {CE 3.40.52}
-- L02 · SHV_B · VOX_45 · आज तुम्हारा तेज और वीर्य मेरे बराबर है। मुझे देखो। {CE 3.40.53}
-- L03 · SHV_B · VOX_45 · तुम प्राचीन ऋषि हो। मैं तुम्हें दृष्टि देता हूँ — युद्ध में तुम देवताओं को भी जीतोगे। {CE 3.40.54}
-- L04 · ARJ_E · VOX_07 · [hands folded] भगवन्, मैं वह दिव्य, घोर पाशुपत अस्त्र चाहता हूँ। {CE 3.41.7}
-- L05 · SHV_B · VOX_45 · मैं तुम्हें अपना प्रिय, महान पाशुपत देता हूँ — मन से, दृष्टि से, वाणी से, धनुष से छोड़ा जा सकता है। {CE 3.41.13–14}
-- L06 · SHV_B · VOX_45 · [grave] पर किसी अल्प-तेज शत्रु पर कभी नहीं — वरना यह सारे जगत को जला देगा। {CE 3.41.15}
-- L07 · SHV_B · VOX_45 · यह लो — तुम्हारे हाथ के योग्य वही गांडीव, पार्थ। {CE 3.41.4}
+- L01 · ARJ_M · VOX_07 · [the laugh gone, cold] मेरे लिए हुए इस मृग को तुमने क्यों बींधा? यह राक्षस यहाँ आया था, और पहले मैंने इस पर हमला किया था। चाहे कामना से, चाहे अपमान करने को, तुम मुझसे जीते नहीं छूटोगे। यह शिकार का धर्म नहीं, जो आज तुमने मेरे साथ किया; इसलिए, पर्वत-वासी, मैं तुम्हें जीवन से गिरा दूँगा। {CE 3.40.19–20}
+- L02 · SHV_A · VOX_45 · [as if laughing, gentle, then iron] यह पहले से मेरा लक्ष्य था, मेरा ही लिया हुआ; मेरे ही प्रहार से इसके प्राण गए। … मेरा अपमान हुआ है, मंदबुद्धि; तुम मुझसे जीते नहीं छूटोगे। स्थिर हो जाओ, मैं वज्र जैसे बाण छोड़ूँगा; पूरी शक्ति से यत्न करो, तुम भी बाण छोड़ो। {CE 3.40.22, 23cd–24}
+- L03 · ARJ_M · VOX_07 · [amazed, half to himself] मेरे छोड़े हज़ारों बाण-जालों का वेग पिनाकधारी देव के सिवा और कोई नहीं सह सकता। {CE 3.40.31}
 
 ---
 
-## P2C02S10 · EXT. HIMĀLAYAN PEAKS — THE WORLD-GUARDIANS · ⏱ 1:45
+## P2C02S10 · EXT. HIMĀLAYA — BOW, SWORD, FISTS · ⏱ 1:00
+- **LOC:** LOC_HIMALAYA (day)
+- **CAST:** ARJ_M, SHV_A
+- **CE:** 3.40.35–51 (the inexhaustible quivers run empty; he thinks of Agni 3.40.35–36; "this man swallows all the arrows" 3.40.37; the bow-tip; the bow swallowed 3.40.38–39; the sword shatters on his head 3.40.40–41; trees and rocks taken 3.40.42; fists like thunderbolts, "caṭa-caṭa", like Vṛtra and Vāsava 3.40.43–46; chest to chest, fire with embers and smoke from their limbs 3.40.47–48; crushed like a ball, no breath, he falls senseless 3.40.49–51. NOT CE: *0168 the bowstring noose; *0169–*0171 he rises, the clay altar and garland on the Kirāta's head)
+- **HOOK:** Akshay tarkash khaali (3.40.35); talwaar sir par toot jaati hai (3.40.41).
+- **MUSIC:** MUS_P2C02_F
+- **SFX:** SFX_QUIVER_EMPTY, SFX_SWORD_SHATTER, SFX_FIST_THUNDER, SFX_LIMB_FIRE, SFX_BONE_CRACK
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | F2V | ARJ_M | ECU: his hand in the inexhaustible quiver: empty | (3.40.35) | — | SFX_QUIVER_EMPTY |
+| 02 | 5×2 | F2V | ARJ_M | MCU, lips still, a thought | (3.40.36–37) | L01 | — |
+| 03 | 6 | ING | ARJ_M, SHV_A | he strikes with the bow's tip; the hunter swallows the divine bow | (3.40.38–39) | — | — |
+| 04 | 5 | T2V | ARJ_M, SHV_A | 120 fps: the sword comes down on the hunter's head and shatters | (3.40.40–41) | — | SFX_SWORD_SHATTER |
+| 05 | 7 | ING | ARJ_M, SHV_A | trees torn up and hurled, then rocks; the hunter takes them all | (3.40.42) | — | — |
+| 06 | 7×2 | ING | ARJ_M, SHV_A | STY_ACTION: fists like thunderbolts; smoke at the face; the crackle of blows | (3.40.43–46) | — | SFX_FIST_THUNDER |
+| 07 | 7 | ING | ARJ_M, SHV_A | chest to chest; fire with embers and smoke breaks from their limbs | (3.40.47–48) | — | SFX_LIMB_FIRE |
+| 08 | 7 | F2V | ARJ_M, SHV_A | the god's limbs close on him; pressed like a ball, no breath; he falls senseless | (3.40.49–51) | — | SFX_BONE_CRACK, then silence |
+
+**DIALOGUE**
+- L01 · ARJ_M (V.O.) · VOX_07 · [thinking, afraid] धनुष से अब क्या छोड़ूँ, जब मेरे बाण समाप्त हो गए? और यह कोई पुरुष सारे बाण निगल जाता है। {CE 3.40.37}
+
+---
+
+## P2C02S11 · EXT. HIMĀLAYA — "FORGIVEN"; THE PĀŚUPATA · ⏱ 1:15
+- **LOC:** LOC_HIMALAYA (day; white slopes above)
+- **CAST:** SHV_A, SHV_B, UMA_A, ARJ_M
+- **CE:** 3.40.52–61; 3.41.1–26 ("I am pleased with your matchless deed… you are a seer of old" 3.40.52–54; he sees Mahādeva with the Devī and kneels 3.40.55–59; "forgive the clash" 3.40.60; "forgiven" 3.40.61; "you were Nara" 3.41.1; Gāṇḍīva and the quivers returned 3.41.4; "the Pāśupata… to fight Bhīṣma, Droṇa, Kṛpa and the sūta's son" 3.41.7–11; "never loose it suddenly on a man" 3.41.15; taught; the weapon stands embodied beside him; the earth shakes 3.41.17–22; his body made free of all evil 3.41.23; "go to heaven"; Śiva and Umā rise into the sky 3.41.24–26. NOT CE: *0172–*0176 the hymn, the embrace, Gaṅgā in the locks; *0177–*0179)
+- **HOOK:** "क्षमा किया।" (3.40.61)
+- **MUSIC:** MUS_P2C02_G
+- **SFX:** SFX_EARTH_TREMOR, SFX_DIVINE_DRUMS, SFX_THUNDER_CLEAR
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 8×2 | F2V | SHV_A, ARJ_M | the hunter stands over Arjuna lying on the ground; his eyes open | (3.40.52–54) | L01 | — |
+| 02 | 6 | ING | SHV_B, UMA_A, ARJ_M | he sees Mahādeva, trident in hand, with the Devī; he goes down on his knees, head to the ground | (3.40.55–59) | — | — |
+| 03 | 8 | F2V | ARJ_M | MCU, head bowed | (3.40.60) | L02 | — |
+| 04 | 3 | F2V | SHV_B, ARJ_M | laughing, he takes Arjuna's arm | (3.40.61) | L03 | — |
+| 05 | 6 | F2V | SHV_B, ARJ_M | two-shot: Gāṇḍīva and the two quivers held out to him | (3.41.1–6) | L04 | — |
+| 06 | 6×3 | F2V | ARJ_M | MCU, hands joined | (3.41.7–12) | L05 | — |
+| 07 | 5×2 | F2V | SHV_B | MCU, grave | (3.41.13–16) | L06 | — |
+| 08 | 4 | ING | ARJ_M, SHV_B | the weapon stands beside Arjuna in a body, blazing like Death; the mountains shake | (3.41.17–23) | — | SFX_EARTH_TREMOR, SFX_DIVINE_DRUMS, SFX_THUNDER_CLEAR |
+| 09 | 4 | T2V | SHV_B, UMA_A, ARJ_M | Śiva and Umā rise from the white-sloped mountain into the sky; Arjuna, hands joined, watches | (3.41.24–26) | — | — |
+
+**DIALOGUE**
+- L01 · SHV_A · VOX_45 · [rough, amused, then warm] भो भो फाल्गुन, तुम्हारे इस अतुलनीय कर्म से मैं संतुष्ट हूँ; इस शौर्य और धैर्य में तुम्हारे समान कोई क्षत्रिय नहीं। … विशाल नेत्रों वाले, मैं तुम्हें दृष्टि देता हूँ; तुम पूर्व के ऋषि हो। {CE 3.40.52, 54ab}
+- L02 · ARJ_M · VOX_07 · [low, ashamed] जो यह भिड़ंत मैंने अज्ञान से आपके साथ की, शंकर, शरण में आए मुझे, आज उसे क्षमा करें। {CE 3.40.60}
+- L03 · SHV_B · VOX_45 · [laughing] क्षमा किया। {CE 3.40.61d}
+- L04 · SHV_B · VOX_45 · [vast, calm] पूर्व देह में तुम नर थे, नारायण के साथी। {CE 3.41.1ab}
+- L05 · ARJ_M · VOX_07 · [hands joined, steady] भगवन् वृषध्वज, यदि आप प्रसन्न होकर मुझे मनचाहा वर देते हैं, तो प्रभु, मैं वह दिव्य, घोर पाशुपत अस्त्र चाहता हूँ … जिससे मैं युद्ध में भीष्म से, द्रोण से, कृप से, और सदा कड़वा बोलने वाले सूत-पुत्र से लड़ सकूँ। {CE 3.41.7, 11}
+- L06 · SHV_B · VOX_45 · [grave] पर पार्थ, इसे किसी पुरुष पर कभी सहसा न छोड़ना; अल्प तेज वाले पर गिराया गया यह सारे जगत को जला देगा। {CE 3.41.15}
+
+---
+
+## P2C02S12 · EXT. HIMĀLAYAN PEAKS — THE WORLD-GUARDIANS · ⏱ 0:45
+- **LOC:** LOC_HIMALAYA (bright peaks)
+- **CAST:** ARJ_M, VRN_A, KUB_A, YAM_A, IND_B, SHC_A, CR_AIRAVATA, X_NAGA, X_YAKSHA_GUARD, X_PITR, X_GANDHARVA_WARRIOR, X_RISHI
+- **CE:** 3.42.1–42 (Śiva vanishes like the setting sun 3.42.1; "I have seen and touched him" 3.42.3; Varuṇa with the waters 3.42.5–6; Kubera on a blazing vimāna with yakṣas 3.42.7–8; Yama with the Pitṛs, like a second sun 3.42.9–11; Śakra on Airāvata with Indrāṇī, a white parasol 3.42.13–15; Yama: "Karṇa, a portion of my father, is to be killed by you" 3.42.17, 20; the daṇḍa 3.42.23; Varuṇa's nooses 3.42.27; Kubera's antardhāna 3.42.33; Indra: "Mātali's chariot will come" 3.42.37–38; they go 3.42.41. NOT CE: *0181–*0182 Bhīṣma "to be overcome"; *0184–*0187)
+- **HOOK:** Yama: "…वह महावीर्य कर्ण, तुम्हारे हाथों मारा जाएगा।"
+- **MUSIC:** MUS_P2C02_H
+- **SFX:** SFX_DIVINE_DRUMS, SFX_THUNDER_CLEAR
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | T2V | ARJ_M | the sky where Śiva has gone, like a sunset; Arjuna alone, amazed | (3.42.1–4) | — | — |
+| 02 | 6 | ING | VRN_A, KUB_A, YAM_A, X_NAGA, X_YAKSHA_GUARD, X_PITR | on three bright peaks: Varuṇa with the waters and nāgas; Kubera on a blazing vimāna with yakṣas; Yama, staff in hand, with the Pitṛs, like a second sun | (3.42.5–12) | — | SFX_DIVINE_DRUMS |
+| 03 | 5 | ING | IND_B, SHC_A, CR_AIRAVATA, X_GANDHARVA_WARRIOR, X_RISHI | Indra on Airāvata's head with Indrāṇī, a white parasol over him; gandharvas and seers praising | (3.42.13–15) | — | SFX_THUNDER_CLEAR |
+| 04 | 7×2 | F2V | YAM_A, ARJ_M | from the southern peak, the cloud-voiced lord | (3.42.16–24) | L01 | — |
+| 05 | 4 | ING | VRN_A, KUB_A, ARJ_M | Varuṇa's nooses; Kubera's weapon of vanishing | (3.42.25–34) | — | — |
+| 06 | 6×2 | F2V | IND_B, ARJ_M | Indra, gentle; then they go as they came | (3.42.35–42) | L02 | — |
+
+**DIALOGUE**
+- L01 · YAM_A · VOX_U41 · [deep, a voice like a cloud] अर्जुन, अर्जुन, हम आए हुए लोकपालों को देखो। … धनंजय, सब लोकों को तपाने वाले मेरे पिता देव का अंश, वह महावीर्य कर्ण, तुम्हारे हाथों मारा जाएगा। {CE 3.42.17ab, 20}
+- L02 · IND_B · VOX_44 · [gentle, soothing] तुम्हें स्वर्ग पर चढ़ना है; तैयार हो जाओ, महातेजस्वी। मातलि से जुता रथ तुम्हारे लिए धरती पर आएगा; वहाँ, कौरव, मैं तुम्हें दिव्य अस्त्र दूँगा। {CE 3.42.37cd–38}
+
+---
+
+## P2C02S13 · EXT. HIMĀLAYA — MĀTALI'S CHARIOT · ⏱ 0:16
 - **LOC:** LOC_HIMALAYA (peaks with clouds parting)
-- **CAST:** YAM_A, VRN_A, KUB_A, IND_B, ARJ_E, MTL_A
-- **CE:** 3.42–3.43
+- **CAST:** MTL_A, ARJ_M
+- **CE:** 3.43 (old draft: B09 will rewrite this scene from the CE)
 - **HOOK:** (chapter end) Aasmaan se Mātali ka rath utarta hai.
-- **MUSIC:** MUS_P2C02_H (THM_MAIN on horns)
-- **SFX:** SFX_THUNDER_CLEAR, SFX_DIVINE_DRUMS
+- **MUSIC:** MUS_P2C02_H
+- **SFX:** SFX_THUNDER_CLEAR
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8×2 | ING | YAM_A, VRN_A, KUB_A | the clouds part; three figures on three peaks | each gives a weapon | L01 | SFX_DIVINE_DRUMS |
-| 02 | 8 | ING | IND_B, ARJ_E | MS — Indra, golden-fair, standing on a peak | the invitation | L02 | — |
-| 03 | 8 | T2V | — | sky — a chariot descending through cloud, thunder | — | — | SFX_THUNDER_CLEAR |
-| 04 | 8 | ING | MTL_A, ARJ_E | MS on the snow | Mātali steps down | L03 | — |
+| 01 | 8 | T2V | — | sky — a chariot descending through cloud, thunder | — | — | SFX_THUNDER_CLEAR |
+| 02 | 8 | ING | MTL_A, ARJ_M | MS on the mountain | Mātali steps down | L01 | — |
 
 **DIALOGUE**
-- L01 · YAM_A · VOX_U41 · [deep, stern] यह अस्त्र लो, महाबाहु — मेरा दंड, जिसे कोई रोक नहीं सकता। {CE 3.42.23}
-- L02 · IND_B · VOX_44 · स्वर्ग चलो, धनंजय। वहाँ मैं तुम्हें सब अस्त्र दूँगा — मातलि से जुता रथ तुम्हारे लिए पृथ्वी पर आएगा। {CE 3.42.38}
-- L03 · MTL_A · VOX_46 · [crisp] देवराज ने भेजा है, कौंतेय। रथ पर चढ़िए। {CE 3.43.10–19}
+- L01 · MTL_A · VOX_46 · [crisp] देवराज ने भेजा है, कौंतेय। रथ पर चढ़िए। {CE 3.43.10–19}
 
 ---
+
 ### P2C02 — NOT-CE guardrails
+* **Kirāta, Pāśupata, lokpāl (S08–S12):** saari lines CE ki (3.40–3.42, B08 screenplay). Barf nahi: phoolon ka van, jharne aur pakshi (3.40.6); "snowmelt" nahi. Kirāta sone ke ped jaisa (3.40.2). Mitti ki vedi aur maala (*0169–*0171), Arjuna ka stotra (*0174), aalingan aur Gaṅgā (*0175–*0176) nahi. Arjuna ki apni kathā (3.163, hazaaron roop) B16 mein, yahan nahi. Indra ke saath Indrāṇī, Airāvata (3.42.13). S13 (Mātali) abhi purana draft hai; B09 likhega.
 * **Arjuna uttar ki or, Indrakīla, tap (S05–S07):** saari lines CE ki (3.38–3.39, B07 screenplay). Ek hi din mein Indrakīla (3.38.28), "chhe din-raat" (*0159) nahi. Tapasvī ki umr CE mein nahi; uska roop badalta nahi dikhaaya (3.38.31, 36, 45), isliye IND_B nahi. Tap: phal, phal, gire patte, vaayu; angoothe ki nok par, bhujaayein upar (3.39.21–23); "ek pair", "paani" nahi. Himavat ki peeth phoolon ka van hai (3.39.17–19). "Suyodhana ne gaay kaha" (*0146), "Kṛṣṇā ka kataaksh" (*0155), "laut aao" CE nahi.
 * **Krodh aur kshamā, Vyāsa (S01–S04):** saari lines CE ki (3.28–3.37, B06 screenplay); har vakta ki 1–3 CE lines, ek hi shaam (3.28.1; 3.37.20). Purani lines "धर्म ने तुम्हें क्या दिया?", "हम वन में सड़ रहे हैं…", "अभी चलो, अभी लड़ो!", "मैं प्रतिज्ञा नहीं तोड़ूँगा" CE nahi; Arjuna ka Gāṇḍīva chamkaana, Bhīma ka ghada todna, Draupadī ka jheel ki or mudna bhi nahi. "Dharma ka vyaapaari" (*0111), muskuraate Yudhiṣṭhira (*0101), shaanti-vaktaon mein Kṛṣṇa (*0104), aur Vyāsa ki list mein Duryodhana–Duḥśāsana (*0137) CE nahi. Vidyā Arjuna ko 3.38 mein milti hai (S05), yahan nahi. Bachchi Draupadī ka flashback nahi (woh vedi se jawaan paida hui, 1.155).
-* Kirāta ko **saanwla** mat banana — CE 3.40.2: "kāñcanadrumasaṁnibha" (sone ke ped jaisa) · Mitti ka liṅga aur us par mala ka shikari ke sir par dikhna (NOT CE) · Urvaśī ka shaap (App. I.6) — agle chapter mein bhi nahi.
+* Kirāta ko **saanwla** mat banana — CE 3.40.2: "kāñcanadrumasaṁnibha" (sone ke ped jaisa) · Mitti ka liṅga aur us par mala ka shikari ke sir par dikhna (NOT CE, *0171) · Urvaśī ka shaap (App. I.6) — agle chapter mein bhi nahi.

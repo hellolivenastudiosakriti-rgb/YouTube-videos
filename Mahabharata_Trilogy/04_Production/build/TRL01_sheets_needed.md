@@ -2,7 +2,7 @@
 
 Har character look ki **pehli approved sheet** ko us character ki baaki sheets mein face-reference banaiye (00_PRODUCTION_WORKFLOW.md niyam 2–3). Ek bhi sheet badli to uske saare clips dobara.
 
-**39 character / group sheets · 6 extras · 3 creatures · 21 location plates**
+**38 character / group sheets · 6 extras · 3 creatures · 21 location plates**
 
 
 ### `SHK_B` — शकुनि (सौबल) · Saubala · 55–75
@@ -243,7 +243,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 ### `SHV_A` — शिव · Kirāta · ageless
 Trailer: TRL01S04-01, TRL01S04-02
 ```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: immense ageless being: as hunter, radiant like a golden tree; revealed, a calm ancient face, ash-pale skin, matted locks piled high; immense hunter radiant like a golden tree, wild hair bound with vines, hunter's garb, great bow, serpent-like arrows. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: immense ageless being: as hunter, radiant like a golden tree; revealed, a calm ancient face, ash-pale skin, matted locks piled high; immense hunter radiant like a golden tree, blazing like a second Meru (3.40.2–3), wild hair bound with vines, hunter's garb, great bow, serpent-like arrows. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 
@@ -263,14 +263,7 @@ photoreal character reference sheet, 65mm large-format film still look, Iron Age
 ### `LOC_HIMALAYA` — location plate
 Trailer: TRL01S04-01, TRL01S04-02
 ```text
-Himavat's back below a great peak (3.39.16): a thorny forest, then trees in flower full of birdsong; rivers with many eddies, blue as vaidūrya; swans, kāraṇḍavas, cranes, cuckoos, krauñcas, peacocks; pure, cool, clear water (3.39.12–19). Indrakīla: an ascetic at the root of a tree (3.38.30–31). [DESIGN] snow only on the high peaks behind
-```
-
-### `ARJ_E` — अर्जुन · Vanavāsī · 36–48
-Trailer: TRL01S04-02
-```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: dark-skinned (śyāma) lean man with high lion-like shoulders and long arms, long lotus-shaped eyes with intense focus, sharp straight nose, firm jaw; hard bowstring calluses and thin scars on both forearms; longer beard, matted locks tied up, black deerskin and bark-cloth garments, no jewellery; Gāṇḍīva wrapped in hide when travelling. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
-Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
+Himavat's back below a great peak (3.39.16): a thorny forest, then trees in flower full of birdsong; rivers with many eddies, blue as vaidūrya; swans, kāraṇḍavas, cranes, cuckoos, krauñcas, peacocks; pure, cool, clear water (3.39.12–19). Indrakīla: an ascetic at the root of a tree (3.38.30–31). the mountain of white slopes, ridges and caves (*sitataṭa*, 3.41.26); bright, many-coloured peaks (3.42.12)
 ```
 
 ### `HAN_A` — हनुमान · Vṛddha vānara · ancient

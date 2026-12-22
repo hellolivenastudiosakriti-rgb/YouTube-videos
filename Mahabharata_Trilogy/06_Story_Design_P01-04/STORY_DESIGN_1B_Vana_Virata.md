@@ -343,6 +343,16 @@ How to read a note:
 - **TURN@28:** Śiva: "Phalguna, I am pleased with your matchless deed… you were a ṛṣi before" (3.40.52–54). Gāṇḍīva and the quivers are returned (3.41.4). Arjuna asks for the Pāśupata to fight Bhīṣma, Droṇa, Kṛpa "and the ever harsh-speaking sūtaputra" (3.41.7–11). Śiva: "Never release it on a lesser foe — it would burn the world" (3.41.13–16). The earth quakes; the weapon stands beside him in a body (3.41.20–24).
 - **HOOK@29:** the guardians come. Yama: "Karṇa, a portion of my father Sūrya, is to be killed by you" (3.42.20).
 - **Not CE:** the clay altar and garland (*0171); Arjuna's long hymn (*0174).
+- **Notes from the screenplay (22 Dec):**
+  - Five scenes, 5:00. 14 spoken lines, 71 pādas checked. No [BRIDGE]. Speech 49%: the fight carries itself, with the CE's own sounds (the bowstring, the two arrows like thunder, "caṭa-caṭa").
+  - No snow: the forest falls silent, "springs and birds" (3.40.6). The mountain Śiva leaves has white slopes (3.41.26), so snow only up high. The old "snowmelt fight" is gone.
+  - Arjuna and the Kirāta say the same words, "you will not escape me alive" (3.40.20, 23). Both are spoken.
+  - "Forgiven" is one word (*kṣāntam*, 3.40.61), and it is spoken.
+  - The clay altar and garland (*0169–*0171), the hymn (*0174), the embrace and the Gaṅgā in the locks (*0175–*0176) are not CE.
+  - **Both tellings:** B08 plays the narrator's telling (3.40) only. Arjuna's own (3.163: the hunter in thousands of forms, the brahmāstra) plays in B16 as his voice-over over new shots of this fight, so each scene keeps its own verses. The row in the told-twice table is updated.
+  - Indrāṇī comes with Indra on Airāvata (3.42.13): new `CH_SHACI` (SHC_A) and `CR_AIRAVATA`; the Pitṛs with Yama (X_PITR). Yama holds the daṇḍa, not a noose, here (3.42.10).
+  - Production: `P2C02` S08–S10 (8:45) become S08–S12 (5:00); Mātali's descent (3.43) stays as S13 (0:16), the old draft, for B09. `P2C02` is now ≈18:45 – 30:16. The trailer's Kirāta shots are now `P2C02S08-01` and `P2C02S09-05`.
+- **Screenplay:** `../03_Screenplays/1B/B08_Kirat.md` (v1, 22 Dec).
 
 **B09 · Indra's heaven (0:30–0:33)**
 - **SET@30:** Mātali's chariot, 10,000 bay horses, the banner Vaijayanta. Arjuna has Mātali mount first. The stars are the radiant worlds of the righteous (3.43.29–35).
@@ -796,7 +806,7 @@ These cards are not in the theatrical cut, or appear there only as a mirror. The
 
 | Where | The knot | Proposed staging |
 |---|---|---|
-| B08 · VA-03-04, VA-20-01 | The Kirāta is told twice: the narrator (3.40) and Arjuna (3.163, with the multiplying hunter) | Use both in one fight; Arjuna's later account is a short voice-over |
+| B08 · VA-03-04, VA-20-01 | The Kirāta is told twice: the narrator (3.40) and Arjuna (3.163, with the multiplying hunter) | B08 plays 3.40 only; in B16 Arjuna's account (3.163) is his voice-over over new shots of the same fight |
 | B09 · VA-03-09 | No Urvaśī curse in the CE | Urvaśī only dances (3.44.29). Bṛhannaḍā rests on the scars (4.2.21) and the vow (4.40.12–13) |
 | B22 · AD-13-05, VA-32-08 | Two tellings: dejected and bleeding with Indra amazed (Ādi), against smiling with Indra laughing (Āraṇyaka) | Stage the Āraṇyaka; cite both in the QR video |
 | B02 · VA-01-03 | No vessel for the Sun's food | Food from their own kitchen, inexhaustible; no pot |

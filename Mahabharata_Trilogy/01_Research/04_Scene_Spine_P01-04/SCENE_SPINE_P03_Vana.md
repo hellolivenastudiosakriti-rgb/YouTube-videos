@@ -289,25 +289,28 @@ VA-29-04 · Title · TAG · CE ref
 
 **VA-03-04 · The Kirāta** · `MAIN` · CE 3.40.1–51
 - Śiva comes as a golden Kirāta, with Umā dressed the same, bhūtas and thousands of women; the forest falls silent (3.40.2–6).
-- The dānava Mūka, as a boar, attacks Arjuna. Both shoot at the same instant; Mūka dies and reverts to rākṣasa form (3.40.7–16).
-- Lines (CE): Arjuna: "This was my game; this is not the hunter's code" (3.40.19–20). The Kirāta claims the kill.
-- Arjuna's arrows are swallowed; his quivers run empty (3.40.35–37). He fights with the bow-tip; the bow is swallowed. His sword shatters on the Kirāta's head (3.40.41). Then trees and rocks, then fists, then chest to chest, until fire and smoke come from their limbs (3.40.42–48).
+- Mūka, son of Diti, as a boar "dark as a rain-cloud", is set on killing Arjuna. Lines (CE): Arjuna: "I will send you first to Yama's abode" (3.40.10). The Kirāta: "I claimed him first" (3.40.12). Both shoot at the same instant; Mūka dies and reverts to rākṣasa form (3.40.7–16).
+- Lines (CE): Arjuna: "Why did you shoot my beast? … This is not the law of the hunt" (3.40.19–20). The Kirāta: "He was my target… you will not escape me alive; stand firm" (3.40.22–24): both say "you will not escape me alive" (3.40.20, 23). Arjuna: "None but the god who bears Pināka could bear my arrows" (3.40.31).
+- Lines (CE): Arjuna, thinking: "What shall I loose… this man swallows all the arrows" (3.40.37). Arjuna's arrows are swallowed; his quivers run empty (3.40.35–37). He fights with the bow-tip; the bow is swallowed. His sword shatters on the Kirāta's head (3.40.41). Then trees and rocks, then fists, then chest to chest, until fire and smoke come from their limbs (3.40.42–48).
 - Śiva crushes him "into a ball"; he cannot breathe and falls senseless; Bhava is pleased (3.40.49–51).
-- ⚠ Not CE: the clay altar and Arjuna's garland appearing on the Kirāta's head (*0171).
-- Film: a top action set-piece and trailer beat.
+- ⚠ Not CE: the clay altar and Arjuna's garland appearing on the Kirāta's head (*0171); the longer exchange (*0166, *0167); the bowstring noose (*0168); Arjuna coming to, covered in blood (*0169–*0171). No snow: the forest has springs and birds (3.40.6).
+- Film: a top action set-piece and trailer beat. B08.1–B08.3 (3.40.10, 12ab, 19–20, 22–24, 31, 37 spoken). Arjuna's own telling (3.163, VA-20-01) plays in B16, not here.
 
 **VA-03-05 · Śiva reveals himself; the Pāśupata** · `MAIN` · CE 3.40.52–3.41
-- Lines (CE): Śiva: "Phalguna, I am pleased with your matchless deed. No kṣatriya equals you; I give you sight; you were a ṛṣi before" (3.40.52–54). Arjuna's short apology (3.40.57–60).
+- Lines (CE): Śiva: "Phalguna, I am pleased with your matchless deed. No kṣatriya equals you; I give you sight; you were a ṛṣi before" (3.40.52–54). Arjuna's short apology (3.40.57–60). Śiva, laughing, takes his arm: "Forgiven" (3.40.61).
 - Lines (CE): "You were Nara, companion of Nārāyaṇa, at Badarī." Gāṇḍīva and the inexhaustible quivers are returned (3.41.4).
 - Lines (CE): Arjuna asks for the Pāśupata, "brahmaśiras", to fight Bhīṣma, Droṇa, Kṛpa "and the ever harsh-speaking sūtaputra" (3.41.7–11).
-- Lines (CE): Śiva: "Indra, Yama, Kubera, Varuṇa and Vāyu do not know it. Never release it on a lesser foe — it would burn the world. It is launched by mind, eye, word or bow" (3.41.13–16).
+- Lines (CE): Śiva: "Indra, Yama, Kubera, Varuṇa and Vāyu do not know it. Never release it suddenly on any man; cast on one of little power it would burn the world. It is launched by mind, eye, word or bow" (3.41.13–16).
 - The earth quakes; the embodied weapon stands beside Arjuna; Śiva's touch removes all evil from his body. "Go to heaven" (3.41.20–24).
-- ⚠ Not CE: Arjuna's long hymn (*0174).
-- Film: pays off Indra's promise at Khāṇḍava (AD-21-19).
+- Śiva gives Gāṇḍīva and rises into the sky with Umā from the white-sloped mountain (3.41.25–26).
+- ⚠ Not CE: Arjuna's long hymn (*0174); the embrace and "locks marked by the Gaṅgā" (*0175, *0176); "a great war with Karṇa, Bhīṣma, Kṛpa and Droṇa" (*0178, *0179).
+- Film: pays off Indra's promise at Khāṇḍava (AD-21-19). B08.4 (3.40.52, 54ab, 60, 61d; 3.41.1ab, 7, 11, 15 spoken).
 
 **VA-03-06 · The guardians of the world** · `MAIN` · CE 3.42
-- Varuṇa, Kubera, Yama, and Indra on Airāvata come.
-- Lines (CE): Yama: "You are Nara. Karṇa, a portion of my father Sūrya, is to be killed by you (3.42.20); you will lighten the earth with Viṣṇu." He gives the daṇḍa. Varuṇa gives his nooses; Kubera gives antardhāna. Indra: "Mātali's chariot will come for you."
+- Śiva vanishes like the setting sun; "I have seen and touched Mahādeva" (3.42.1–4). Varuṇa with the waters and nāgas; Kubera on a blazing vimāna with yakṣas; Yama with the Pitṛs, "like a second sun"; Indra on Airāvata's head with Indrāṇī, a white parasol over him (3.42.5–15).
+- Lines (CE): Yama: "Arjuna, Arjuna, see us, the world-guardians" (3.42.17). "You are Nara. Karṇa, a portion of my father Sūrya, is to be killed by you (3.42.20); you will lighten the earth with Viṣṇu." He gives the daṇḍa. Varuṇa gives his nooses ("the earth will be without kṣatriyas", 3.42.30); Kubera gives antardhāna. Indra: "You must ascend to heaven; Mātali's chariot will come for you" (3.42.37–38).
+- ⚠ Not CE: "Bhīṣma of supreme dharma is to be overcome; the grandsire born with you" (*0181, *0182); more of the gifts (*0183–*0187).
+- Film: B08.5 (3.42.17ab, 20; 3.42.37cd–38 spoken).
 
 **VA-03-07 · Mātali's chariot; the stars** · `MAIN` · CE 3.43
 - 10,000 bay horses; the banner Vaijayanta. Arjuna has Mātali mount first; he bathes in the Gaṅgā and bids farewell to Mandara.

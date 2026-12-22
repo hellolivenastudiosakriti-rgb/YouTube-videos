@@ -120,6 +120,7 @@
 | CH_VARUNA | वरुण | T3 | sea-dark lord with a noose of rope and pearls | — | 3.42 | — |
 | CH_KUBERA | कुबेर | T3 | stout golden lord with a heavy necklace | — | 3.42 | — |
 | CH_MATALI | मातलि | T2 | Indra's charioteer, lean ageless man, quick eyes | — | 3.43 | VOX_46 |
+| CH_SHACI | शची (इंद्राणी) | T3 | Indra's queen, regal and serene [DESIGN] | — | "sahendrāṇyā" 3.42.13 | — |
 | CH_CHITRASENA | चित्रसेन (गंधर्व) | T2 | beautiful gandharva king with musician's hands and playful eyes | wings | 3.45; 3.235 | VOX_47 |
 | CH_URVASHI | उर्वशी | T3 | apsaras dancer of unearthly grace | — | 3.44.29 | — |
 | CH_BRIHADASHVA | बृहदश्व | T3 | gentle storyteller-sage | — | 3.50 | VOX_U22 |
@@ -391,15 +392,16 @@
 | KRM_A | CH_KIRMIRA | — | ageless | P2 | single | P2C01 | glowing copper-red eyes, lip bitten under fangs, hair blazing upward, huge arms spread, a firebrand in hand (3.12.6–8); garments and ornaments (3.12.67) |
 | MTY_A | CH_MAITREYA | — | ~70 | P2 | single | P2C01 | bark cloth |
 | IND_A | CH_INDRA | Tapasvī (disguise, Indrakīla) | ageless | P2 | single | P2C02 | an ascetic at the root of a tree, glowing with a brāhmaṇa's splendour, tawny, matted-haired, lean (3.38.31); the CE gives no age; he names himself Śakra (3.38.36) with no change of form, then vanishes (3.38.45) |
-| IND_B | CH_INDRA | Devarāja | ageless | P1,P2,P3 | full | P1C06, P2C02–P2C03, P3C10 | gold diadem, white-and-gold garments, short golden vajra |
+| IND_B | CH_INDRA | Devarāja | ageless | P1,P2,P3 | full | P1C06, P2C02–P2C03, P3C10 | gold diadem, white-and-gold garments, short golden vajra; in P2C02 on Airāvata's head with Indrāṇī, a white parasol over him (3.42.13–14) |
 | IND_C | CH_INDRA | Brāhmaṇa (kavaca) | old | P2 | single | P2C05 | old brahmin, white beard, begging bowl, sly eyes |
-| SHV_A | CH_SHIVA | Kirāta | ageless | P2 | full | P2C02 | immense hunter radiant like a golden tree, wild hair bound with vines, hunter's garb, great bow, serpent-like arrows |
+| SHV_A | CH_SHIVA | Kirāta | ageless | P2 | full | P2C02 | immense hunter radiant like a golden tree, blazing like a second Meru (3.40.2–3), wild hair bound with vines, hunter's garb, great bow, serpent-like arrows |
 | SHV_B | CH_SHIVA | Mahādeva | ageless | P2,P3 | full | P2C02, P2C04, P2C08, P3C04, P3C08 | calm ancient face, ash-pale skin, matted locks piled high, bow Pināka, a dark throat, a faint vertical mark on the brow (CE: *pinākin, śitikaṇṭha* 3.39.25; *tryakṣa, śūladhara* 3.38.43) |
 | UMA_A | CH_UMA | — | ageless | P2 | single | P2C02 | hunter-woman's garb matching the Kirāta |
-| YAM_A | CH_YAMA | — | ageless | P2 | group:GRP_LOKAPALA | P2C02 | dark robes, noose |
-| VRN_A | CH_VARUNA | — | ageless | P1,P2 | group:GRP_LOKAPALA | P1C06, P2C02 | sea-dark robes, noose of rope and pearls |
-| KUB_A | CH_KUBERA | — | ageless | P2 | group:GRP_LOKAPALA | P2C02 | gold robes, heavy necklace |
+| YAM_A | CH_YAMA | — | ageless | P2 | group:GRP_LOKAPALA | P2C02 | the staff (daṇḍa) in hand, on a shining vimāna, with the Pitṛs, "like a second sun" (3.42.9–11); [DESIGN] dark robes |
+| VRN_A | CH_VARUNA | — | ageless | P1,P2 | group:GRP_LOKAPALA | P1C06, P2C02 | dark as a rain-cloud, with a vaidūrya sheen, among water creatures, nāgas and rivers (3.42.5–6, 25); his nooses (3.42.27) |
+| KUB_A | CH_KUBERA | — | ageless | P2 | group:GRP_LOKAPALA | P2C02 | a body like jāmbūnada gold, on a blazing vimāna, with yakṣas (3.42.7–8); [DESIGN] a heavy necklace |
 | MTL_A | CH_MATALI | — | ageless | P2 | full | P2C02–P2C04 | white-and-gold charioteer's garments |
+| SHC_A | CH_SHACI | — | ageless | P2 | single | P2C02 | beside Indra on Airāvata's head, under the white parasol (3.42.13–14); [DESIGN] white-and-gold garments, gold ornaments |
 | CTS_A | CH_CHITRASENA | — | ageless | P2 | full | P2C03–P2C04 | flowing pale silks, vīṇā; silver armour in battle |
 | URV_A | CH_URVASHI | — | ageless | P2 | single | P2C03 | dancer's silks |
 | BRH_A | CH_BRIHADASHVA | — | ~70 | P2 | single | P2C03 | bark cloth |
@@ -494,10 +496,11 @@
 | X_YADAVA | Dvārakā folk | P1,P2,P3 | Yādava men and women in bright coastal silks |
 | X_GANDHARVA_WARRIOR | Gandharva host | P2 | beautiful warriors in silver armour and pale silks |
 | X_RAKSHASA | Rākṣasa host | P1,P2 | huge rākṣasas, bald or wild-haired, hide and iron |
-| X_NAGA | Nāga court | P3 | Nāga men and women with a faint scaled sheen, pearl ornaments |
+| X_NAGA | Nāga court | P2,P3 | Nāga men and women with a faint scaled sheen, pearl ornaments |
 | X_BHUTA | Śiva's followers | P2,P3 | strange beings of many guises (bhūtas) and hunter-women |
 | X_APSARA | Amarāvatī dancers | P2 | apsaras dancers in sheer silks |
 | X_YAKSHA_GUARD | Kubera's guards | P2 | squat powerful yakṣas with clubs |
+| X_PITR | The Pitṛs with Yama | P2 | the ancestors, some embodied, some formless (3.42.9); [DESIGN] figures of light and shadow |
 | X_DANAVA | Nivātakavaca / Kālakeya | P2 | armoured asuras in black iron |
 | X_MATSYA_COURT | Virāṭa's court | P2 | Matsya courtiers, guards, door-keepers |
 | X_UPAKICHAKA | Kīcaka's brothers (105) | P2 | big perfumed brutal men resembling Kīcaka |
@@ -539,7 +542,8 @@
 | CR_ASHVASENA_MOTHER | Aśvasena's mother | P1 | a great dark she-serpent, rising into the air with her young son half-swallowed, tail last (1.218.6–7) |
 | CR_SNAKES_SATTRA | Falling serpents | P1,P3 | white, black and blue snakes of all sizes |
 | CR_SHARNGAKA | Jaritā's four chicks | P1 | four unfledged chicks in a hollow tree |
-| CR_BOAR_MUKA | Giant boar (dānava) | P2 | monstrous black boar |
+| CR_BOAR_MUKA | Giant boar (Mūka, son of Diti) | P2 | a wondrous boar, dark as a rain-cloud, its body vast and hard as rock (3.40.7, 12, 14); dying, it takes again a terrifying rākṣasa form (3.40.16) |
+| CR_AIRAVATA | Airāvata, Indra's elephant | P2 | a huge elephant; Indra rides on its head (3.42.13); [DESIGN] white |
 | CR_PYTHON | Nahuṣa as python | P2 | mountain-sized python with turmeric-yellow skin, chequered markings, a cave-like mouth with four fangs, copper-red blazing eyes [CE 3.175.13–14] |
 | CR_CRANE | The Yakṣa's crane | P2 | a crane on a dead tree by a still lake |
 | CR_DEER_ARANI | Deer with fire-sticks | P2 | a deer with fire-sticks caught in its antlers |

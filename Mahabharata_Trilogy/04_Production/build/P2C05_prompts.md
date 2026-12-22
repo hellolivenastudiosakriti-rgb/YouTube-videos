@@ -1,4 +1,4 @@
-# P2C05 · कवच और यक्ष — भाग २, अध्याय ५ (≈79:20 – 96:50) — COMPILED CLIP PROMPTS (auto-generated)
+# P2C05 · कवच और यक्ष — भाग २, अध्याय ५ (≈75:51 – 93:21) — COMPILED CLIP PROMPTS (auto-generated)
 
 Paste each block into Google Flow. Attach the listed reference sheets as Ingredients. Line text is for lip-shape only; final voice = ElevenLabs (see _vo.csv).
 
