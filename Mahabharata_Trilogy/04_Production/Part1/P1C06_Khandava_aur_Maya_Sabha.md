@@ -1,4 +1,4 @@
-# P1C06 · खांडव और मय-सभा — भाग १, अध्याय ६ (≈140:55 – 170:25)
+# P1C06 · खांडव और मय-सभा — भाग १, अध्याय ६ (≈140:55 – 172:10)
 **Logline:** Ek brāhmaṇ bhojan maangta hai aur kehta hai "mujhe Pāvak jaano"; Varuṇa Gāṇḍīva deta hai, aur Khāṇḍava jalta hai; usi aag se ek asur-shilpi bachta hai jo aisi sabha banata hai jismein paani farsh lagta hai aur farsh paani — aur usi sabha mein ek raja ka apmaan ek aisi aag jalata hai jo Khāṇḍava se bhi badi hogi.
 **Chapter hook (end):** Yudhiṣṭhira: *"sabhā mein lalkāra gaya, to main kabhi peechhe nahi hat-ta."* — ek bheri.
 
@@ -731,7 +731,7 @@
 ---
 
 ## P1C06S35 · INT. INDRAPRASTHA — DAY — "YOU ALONE ARE EMPEROR"; THE RĀJASŪYA BEGINS · ⏱ 0:25
-- **LOC:** LOC_INDRAPRASTHA_HALL (day), LOC_MAYA_SABHA (the Rājasūya begins)
+- **LOC:** LOC_INDRAPRASTHA_HALL (day), LOC_RAJASUYA (the Rājasūya begins)
 - **CAST:** KRS_A, YUD_D, VYA_B, DHM_A, BHS_C, VID_B, DUR_C, KRN_C, BGD_B, SHP_A, X_KING, X_BRAHMIN, X_CRAFTSMAN, X_ENVOY
 - **CE:** 2.30.1–54; 2.31.1–25; 2.32.1–18 (Vyāsa the brahman 2.30.34; Duryodhana receives the gifts 2.32.8. NOT CE: App. I Nos. 16–17; *0328; *0337; *0346–*0348)
 - **HOOK:** "…और दुर्योधन ने सारी भेंटें ग्रहण कीं।"
@@ -752,41 +752,205 @@
 
 ---
 
-## P1C06S36 · INT. MAYA SABHĀ — THE RĀJASŪYA — ŚIŚUPĀLA · ⏱ 3:15
-- **LOC:** LOC_MAYA_SABHA (Rājasūya, packed)
-- **CAST:** BHS_C, SAH_D, KRS_A, SHP_A, YUD_D, X_KING
-- **CE:** 2.33–2.42 (birth signs 2.40.1–5; a hundred offences 2.40.22; last insult 2.42.20; discus 2.42.21; radiance 2.42.22–24; rain and quake 2.42.25; Kṛṣṇa leaves 2.42.55–60)
-- **HOOK:** Sau gaaliyan maaf — ek sau ek par chakra.
-- **MUSIC:** MUS_P1C06_H (regal → tense → cut dead at the discus)
-- **SFX:** SFX_DISCUS_ZING, SFX_EARTH_TREMOR, SFX_THUNDER_CLEAR, SFX_HAHAKARA
+## P1C06S36 · EXT. THE RĀJASŪYA GROUND — DAY — THE FIRST GUEST-GIFT · ⏱ 0:33
+- **LOC:** LOC_RAJASUYA (the inner altar; the day of consecration)
+- **CAST:** NRD_A, BHS_C, YUD_D, SAH_D, KRS_A, SHP_A, X_BRAHMIN, X_KING
+- **CE:** 2.33.1–32 (Nārada's thought 2.33.19; the six 2.33.23; "like the sun among the lights" 2.33.28; the gift 2.33.30. NOT CE: the cow, the madhuparka and the feet *0349–*0350; Śiśupāla's sneer list *0351–*0352)
+- **HOOK:** Nārada, mann mein: "स्वयंभू स्वयं, बल से भरे इस क्षत्र को, फिर ले लेंगे।"
+- **MUSIC:** MUS_P1C06_H (regal, the altar)
+- **SFX:** SFX_SACRIFICE_FIRE, SFX_AMB_COURT
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | X_KING, YUD_D | wide, the hall packed with kings, gold, sacrificial fire | the Rājasūya | — | SFX_AMB_COURT |
-| 02 | 8 | F2V | BHS_C | MCU | the first honour | L01 | — |
-| 03 | 8 | F2V | SAH_D, KRS_A | MS | Sahadeva offers Kṛṣṇa the arghya | — | — |
-| 04 | 8×2 | F2V | SHP_A | MCU, rising | Śiśupāla erupts | L02–L03 | murmur |
-| 05 | 8×2 | F2V | BHS_C | MCU | Bhīṣma tells the story of his birth | L04–L05 | — |
-| 06 | 8×2 | F2V | SHP_A | CU, contempt | the last insult | L06 | — |
-| 07 | 4 | F2V | KRS_A | ECU — the eyes, once | — | — | silence |
-| 08 | 6 | T2V | — | 120 fps | ZING — the discus takes his head; he falls like a mountain struck by lightning | — | SFX_DISCUS_ZING |
-| 09 | 8 | ING | KRS_A, SHP_A | MS, STY_DIVINE | a radiance rises from the body, bows to Kṛṣṇa, and enters him | L07 | — |
-| 10 | 8 | T2V | X_KING | wide | rain from a cloudless sky; the earth shakes; some kings silent, some bite their lips in rage | — | SFX_EARTH_TREMOR, SFX_THUNDER_CLEAR |
-| 11 | 6 | ING | KRS_A | wide | Kṛṣṇa takes leave — and departs for Dvārakā | L08 | chariot leaving |
+| 01 | 6 | ING | NRD_A, X_BRAHMIN, X_KING | wide, crane down: the inner altar shining like a clear starry sky; ṛṣis and kings seated; brāhmaṇas arguing between the rites | — | — | SFX_SACRIFICE_FIRE, murmur |
+| 02 | 7 | F2V | NRD_A, KRS_A | MCU Nārada; his eyes go to Kṛṣṇa | his thought | L01 | — |
+| 03 | 7 | F2V | BHS_C, YUD_D | MS | the six who deserve the gift | L02 | — |
+| 04 | 8 | F2V | BHS_C, KRS_A | MCU Bhīṣma; rack focus to Kṛṣṇa | — | L03 | — |
+| 05 | 5 | ING | SAH_D, KRS_A, SHP_A | MS: Sahadeva offers the arghya by the rule; Kṛṣṇa accepts it; behind them Śiśupāla rises | — | — | SFX_AMB_COURT |
 
 **DIALOGUE**
-- L01 · BHS_C · VOX_01 · [calm] पृथ्वी पर सबसे पहले पूजा के योग्य — वार्ष्णेय कृष्ण। {CE 2.33.27}
-- L02 · SHP_A · VOX_59 · [sneering] सब पृथ्वीपतियों के बीच — एक अराजा दाशार्ह की पूजा? {CE 2.34.5}
-- L03 · SHP_A · VOX_59 · [contempt, to Bhīṣma] और तुम — ज्ञान में वृद्ध — इस ग्वाले की स्तुति करना चाहते हो? {CE 2.38.6}
-- L04 · BHS_C · VOX_01 · यह तीन आँखों और चार भुजाओं के साथ जन्मा था — गधे जैसा रेंकता हुआ। आकाशवाणी हुई — जिसकी गोद में इसके अतिरिक्त अंग गिरें, वही इसका काल होगा। {CE 2.40.1–5}
-- L05 · BHS_C · VOX_01 · कृष्ण की गोद में वे गिरे। तब इसकी माँ के कहने पर कृष्ण ने वचन दिया — सौ अपराध क्षमा करूँगा। {CE 2.40.22}
-- L06 · SHP_A · VOX_59 · [contempt] क्षमा कर या न कर, कृष्ण — तेरे क्रोध या कृपा से मुझे क्या? {CE 2.42.20}
-- L07 · VAI_A (V.O.) · VOX_00 · उस शरीर से एक तेज उठा — कृष्ण को प्रणाम किया — और उनमें समा गया। {CE 2.42.22–24}
-- L08 · VAI_A (V.O.) · VOX_00 · [quiet] यज्ञ पूरा हुआ। कृष्ण द्वारका लौट गए। {CE 2.42.55–60}
+- L01 · NRD_A (V.O.) · VOX_37 · [in his mind, wonder] अहो! कितनी बड़ी बात है: स्वयंभू स्वयं, बल से भरे इस क्षत्र को, फिर ले लेंगे। {CE 2.33.19}
+- L02 · BHS_C · VOX_01 · [measured] आचार्य, ऋत्विज्, संबंधी, स्नातक, प्रिय, और राजा: ये छह अर्घ्य के योग्य कहे गए हैं। {CE 2.33.23}
+- L03 · BHS_C · VOX_01 · [certain] ये इन सब इकट्ठे राजाओं के बीच, तेज, बल और पराक्रम से, ऐसे तपते दिखते हैं, जैसे ज्योतियों में सूर्य। {CE 2.33.28}
 
 ---
 
-## P1C06S37 · INT. MAYA SABHĀ — DAYS LATER — THE POOL · ⏱ 1:45
+## P1C06S37 · EXT. THE RĀJASŪYA GROUND — DAY — "A DOG IN A LONELY PLACE" · ⏱ 0:36
+- **LOC:** LOC_RAJASUYA (the sadas)
+- **CAST:** SHP_A, KRS_A, BHS_C, YUD_D, DRO_C, VYA_B, X_KING
+- **CE:** 2.34.1–23 (the four names 2.34.6–9; the dog 2.34.19; he walks out 2.34.23. NOT CE: Bhīṣma, Aśvatthāman, Duryodhana and Kṛpa in the list, App. I Nos. 19–20; *0353–*0355)
+- **HOOK:** Śiśupāla: "…जैसे कुत्ता, सूने में हवि की टपकन पाकर, उसे चाटने को।"
+- **MUSIC:** MUS_P1C06_H (tense)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 8×2 | F2V | SHP_A | MCU, rising from the high seat | the four names | L01 | murmur |
+| 02 | 3 | ING | DRO_C | CU: Droṇa, as he is named | — | — | — |
+| 03 | 3 | ING | VYA_B | CU: Dvaipāyana, as he is named | — | — | — |
+| 04 | 10 | F2V | SHP_A, KRS_A | MS: he turns to Kṛṣṇa | the dog | L02 | — |
+| 05 | 4 | ING | SHP_A, X_KING | wide: he leaves the sadas with the kings | — | — | footsteps, murmur |
+
+**DIALOGUE**
+- L01 · SHP_A · VOX_59 · [sneering] यदि कृष्ण को वृद्ध मानते हो, भरतर्षभ, तो बूढ़े वसुदेव के रहते उसका बेटा कैसे? …द्रोण के रहते वार्ष्णेय को क्यों पूजा? …विप्र द्वैपायन के रहते कृष्ण तुमसे कैसे पूजा गया? …न ऋत्विज्, न आचार्य, न राजा है मधुसूदन। {CE 2.34.6, 8–10}
+- L02 · SHP_A · VOX_59 · [contempt, to Kṛṣṇa] अपनी यह अनुचित पूजा तुम फिर भी बहुत मानते हो: जैसे कुत्ता, सूने में हवि की टपकन पाकर, उसे चाटने को। {CE 2.34.19}
+
+---
+
+## P1C06S38 · EXT. THE RĀJASŪYA GROUND — DAY — SAHADEVA'S FOOT · ⏱ 0:40
+- **LOC:** LOC_RAJASUYA (the sadas)
+- **CAST:** YUD_D, BHS_C, SAH_D, SHP_A, NRD_A, KRS_A, X_KING
+- **CE:** 2.35.1–29; 2.36.1–7 ("a boy" 2.35.26; the foot 2.36.2–3; flowers and the black deerskin 2.36.6–7. NOT CE: Kṛṣṇa as Rudra and Brahmā *0356–*0359; the avatāra account, App. I No. 21; "he will be killed by me" *0360–*0362; Nārada's speech *0363)
+- **HOOK:** Sahadeva: "…उन सब बलवानों के सिर पर मैंने यह पैर रखा।"
+- **MUSIC:** MUS_P1C06_H
+- **SFX:** SFX_FLOWER_FALL
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 5 | ING | YUD_D, SHP_A | MS: Yudhiṣṭhira hurries after him, speaking softly | — | — | — |
+| 02 | 8 | F2V | BHS_C | MCU | "a boy" | L01 | — |
+| 03 | 8×2 | F2V | SAH_D | MCU, low angle: the quietest brother speaks | — | L02 | silence under |
+| 04 | 4 | ING | SAH_D | CU: his foot set forward | — | — | — |
+| 05 | 4 | ING | X_KING | wide: no king speaks | — | — | silence |
+| 06 | 3 | T2V | SAH_D, NRD_A | MS: flowers fall on Sahadeva's head; Nārada shakes his black deerskin | — | — | SFX_FLOWER_FALL |
+
+**DIALOGUE**
+- L01 · BHS_C · VOX_01 · [dismissive] पर यह पुरुष, शिशुपाल, बालक है; सब जगह, सदा कृष्ण को यह नहीं समझता; इसलिए ऐसा बोलता है। {CE 2.35.26}
+- L02 · SAH_D · VOX_08S · [quiet, iron] केशी को मारने वाले, अपार पराक्रम वाले केशव कृष्ण की, मेरे हाथों हुई पूजा, राजाओ, तुममें से जो न सह सके: उन सब बलवानों के सिर पर मैंने यह पैर रखा। मेरे ऐसा कहने पर, वह ठीक-ठीक उत्तर दे। {CE 2.36.2–3}
+
+---
+
+## P1C06S39 · EXT. THE RĀJASŪYA GROUND — DAY — THE SLEEPING LION · ⏱ 0:17
+- **LOC:** LOC_RAJASUYA (the sadas)
+- **CAST:** SHP_A, X_KING, BHS_C, YUD_D, KRS_A
+- **CE:** 2.36.8–15; 2.37.1–15 ("I am your general" 2.36.14; dogs at a sleeping lion 2.37.7; the energy in Śiśupāla 2.37.11. NOT CE: "it must not happen" *0364)
+- **HOOK:** Bhīṣma: "…अवश्य अधोक्षज वह तेज फिर लेना चाहते हैं, जो शिशुपाल में है।"
+- **MUSIC:** MUS_P1C06_H
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | ING | SHP_A, X_KING | wide: the kings, pale and angry, like roaring lions dragged from meat; Sunītha at their head | — | — | murmur rising |
+| 02 | 8 | F2V | BHS_C, YUD_D | MCU Bhīṣma | the sleeping lion | L01 | — |
+| 03 | 5 | ING | KRS_A | CU: Kṛṣṇa, still, under Bhīṣma's voice | — | — | — |
+
+**DIALOGUE**
+- L01 · BHS_C · VOX_01 · [calm] जैसे सोते सिंह के पास कुत्ते इकट्ठे होकर भौंकें, वैसे ही ये राजा। …अवश्य अधोक्षज वह तेज फिर लेना चाहते हैं, जो शिशुपाल में है, भारत। {CE 2.37.7, 11}
+
+---
+
+## P1C06S40 · EXT. THE RĀJASŪYA GROUND — DAY — "THE THIRD NATURE"; AMBĀ; THE HAṂSA · ⏱ 0:43
+- **LOC:** LOC_RAJASUYA (the sadas)
+- **CAST:** SHP_A, BHS_C, BHM_D, X_KING
+- **CE:** 2.38.1–40; 2.39.1–19 (the third nature 2.38.2; Ambā 2.38.21; the haṃsa 2.38.28–40; Bhīma held back 2.39.9–15; the moth 2.39.19. NOT CE: *0366–*0378; App. I No. 22)
+- **HOOK:** Śiśupāla: "हंस की तरह तुम भी अब अपने ही जाति-बंधुओं से वध पाओगे।"
+- **MUSIC:** MUS_P1C06_H (puppet-theatre strings under the fable)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 6 | F2V | SHP_A | MCU, to Bhīṣma | the third nature | L01 | — |
+| 02 | 10 | F2V | SHP_A, BHS_C | MS | Ambā | L02 | — |
+| 03 | 6 | F2V | SHP_A | CU | the haṃsa | L03 | — |
+| 04 | 8 | INS | — | STY_INLAY — an old haṃsa on a sea-shore preaching to birds; the birds leave their eggs by him; he eats them; one bird watches; the birds fall on him | shadow play | — | puppet theatre |
+| 05 | 5 | ING | BHM_D, BHS_C | MS: Bhīma leaps up, eyes red, a three-forked frown; Bhīṣma seizes him | — | — | — |
+| 06 | 8 | F2V | SHP_A | MCU, laughing | the moth | L04 | — |
+
+**DIALOGUE**
+- L01 · SHP_A · VOX_59 · [mocking] तीसरी प्रकृति में जीते तुम्हें, धर्म से हटी बात कहना शोभता ही है। {CE 2.38.2}
+- L02 · SHP_A · VOX_59 · [mocking] दूसरे को चाहने वाली कन्या, धर्मज्ञ, अंबा नाम की, तुम्हारा भला हो: अपने को ज्ञानी मानने वाले तुमने उसे कैसे हर लिया? {CE 2.38.21}
+- L03 · SHP_A · VOX_59 · [cold] …हंस की तरह तुम भी अब अपने ही जाति-बंधुओं से वध पाओगे। {CE 2.38.28}
+- L04 · SHP_A · VOX_59 · [laughing] इसे छोड़ दो, भीष्म; राजा देखें, कैसे यह मेरे प्रताप की आग में जलता है, जैसे आग में पतंगा। {CE 2.39.19}
+
+---
+
+## P1C06S41 · EXT. THE RĀJASŪYA GROUND → SHADOW PLAY — THREE EYES, FOUR ARMS · ⏱ 0:30
+- **LOC:** LOC_RAJASUYA (the sadas)
+- **CAST:** BHS_C, BHM_D, KRS_A, X_NEWBORN
+- **CE:** 2.39.20; 2.40.1–23 (the voice 2.40.9–10; the arms fall on Dāmodara's lap 2.40.17; a hundred offences 2.40.22. NOT CE: *0380–*0391; the mother's name)
+- **HOOK:** Kṛṣṇa, Bhīṣma ki kahani mein: "…सौ अपराध, जो वध के योग्य हों, मैं क्षमा करूँगा, बुआ।"
+- **MUSIC:** MUS_P1C06_H (puppet-theatre strings)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | F2V | BHS_C, BHM_D | MS: Bhīṣma, his hand still on Bhīma's arm, begins | — | — | — |
+| 02 | 8 | INS | X_NEWBORN | STY_INLAY — a newborn with three eyes and four arms, crying; the parents shrink back; a voice from nowhere | shadow play | L01 | puppet theatre |
+| 03 | 8 | INS | X_NEWBORN, KRS_A | STY_INLAY — kings one by one take the child on their laps; then two Yādavas; on Dāmodara's lap the extra arms fall and the third eye sinks; the mother kneels | shadow play | — | puppet theatre |
+| 04 | 6 | INS | KRS_A | STY_INLAY — Kṛṣṇa's shadow-puppet lifts a hand: the promise | shadow play | L02 | — |
+| 05 | 4 | F2V | KRS_A | CU: Kṛṣṇa in the sadas, silent [BRIDGE] | — | — | silence |
+
+**DIALOGUE**
+- L01 · BHS_C (V.O.) · VOX_01 · [telling, as the voice] जिसकी गोद में लेने पर इसकी दोनों अधिक भुजाएँ धरती पर गिर पड़ें, …और बालक के माथे की यह तीसरी आँख जिसे देखकर डूब जाए: वही इसकी मृत्यु होगा। {CE 2.40.9–10}
+- L02 · BHS_C (V.O.) · VOX_01 · [telling, as Kṛṣṇa] तुम्हारे इस पुत्र के सौ अपराध, जो वध के योग्य हों, मैं क्षमा करूँगा, बुआ; मन शोक में मत डालो। {CE 2.40.22}
+
+---
+
+## P1C06S42 · EXT. THE RĀJASŪYA GROUND — DAY — "LET HIM CHALLENGE KṚṢṆA" · ⏱ 0:27
+- **LOC:** LOC_RAJASUYA (the sadas)
+- **CAST:** SHP_A, KRN_C, BHS_C, KRS_A, X_KING
+- **CE:** 2.41.1–33 (Karṇa praised 2.41.9; "I count them as straw" 2.41.25; the foot on their heads 2.41.31; "enter this god's body" 2.41.33. NOT CE: Karṇa's earrings and armour *0392; the list of kings, App. I No. 23)
+- **HOOK:** Bhīṣma: "…कि गिरकर वह इसी देव के शरीर में समा जाए।"
+- **MUSIC:** MUS_P1C06_H
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | ING | SHP_A, X_KING | MS: he points round the hall, naming the kings Bhīṣma should praise | — | — | — |
+| 02 | 3 | ING | KRN_C | CU: Karṇa, as he is named | — | — | — |
+| 03 | 12 | F2V | BHS_C | MCU, slow push-in; he sets his foot forward | — | L01 | — |
+| 04 | 8 | ING | KRS_A, BHS_C | MS: Kṛṣṇa standing, Bhīṣma's hand towards him, under Bhīṣma's voice | — | — | — |
+
+**DIALOGUE**
+- L01 · BHS_C · VOX_01 · [iron] …जो करना हो, करो: तुम्हारे सिर पर मैंने यह पूरा पैर रखा है। …तुममें से जिसकी बुद्धि मरने को उतावली हो, वह आज शार्ङ्ग और गदा धारी माधव कृष्ण को युद्ध में ललकारे, कि गिरकर वह इसी देव के शरीर में समा जाए। {CE 2.41.31–33}
+
+---
+
+## P1C06S43 · EXT. THE RĀJASŪYA GROUND — DAY — THE DISCUS · ⏱ 0:54
+- **LOC:** LOC_RAJASUYA (the sadas)
+- **CAST:** SHP_A, KRS_A, X_KING, X_BRAHMIN
+- **CE:** 2.42.1–29 (the challenge 2.42.2; the charge-sheet 2.42.7–15; "forgive me or not" 2.42.20; the discus while he speaks 2.42.21; the radiance enters Kṛṣṇa 2.42.22–24; rain from a cloudless sky, the earth shakes 2.42.25. NOT CE: Śiśupāla's chariot and arrows *0396, App. I No. 28; the count of the hundred and the call of the discus *0397–*0401; the cry "hā hā" *0400)
+- **HOOK:** Śiśupāla: "क्रुद्ध हो या प्रसन्न, तुमसे मुझे क्या—" — aur bolte-bolte chakra.
+- **MUSIC:** MUS_P1C06_H (tense; cut dead at the discus)
+- **SFX:** SFX_DISCUS_ZING, SFX_RAIN_CLEAR_SKY, SFX_THUNDER_CLEAR, SFX_EARTH_TREMOR
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 5 | F2V | SHP_A | MCU, roaring | the challenge | L01 | — |
+| 02 | 10 | F2V | KRS_A | MCU: softly, to all the kings | Dvārakā burned | L02 | — |
+| 03 | 8 | F2V | KRS_A, X_KING | MS, the kings behind him | "this offence I cannot forgive" | — | — |
+| 04 | 4 | ING | X_KING | wide: the kings revile Śiśupāla | — | — | murmur |
+| 05 | 7 | F2V | SHP_A | MCU: he laughs aloud; cut off mid-word | — | L03 | music cuts dead |
+| 06 | 3 | T2V | — | 120 fps: the discus | — | — | SFX_DISCUS_ZING |
+| 07 | 3 | ING | SHP_A | wide: he falls like a mountain struck by the thunderbolt | — | — | a fall, then silence |
+| 08 | 6 | ING | KRS_A, SHP_A | MS, STY_DIVINE: a radiance rises from the body like the sun, bows to Kṛṣṇa and enters him | — | L04 | — |
+| 09 | 4 | T2V | X_KING | wide: rain from a cloudless sky; a blazing bolt; the earth shakes | — | — | SFX_RAIN_CLEAR_SKY, SFX_THUNDER_CLEAR, SFX_EARTH_TREMOR |
+| 10 | 4 | ING | X_KING, X_BRAHMIN | montage: some kings silent, gazing at Janārdana; some crush hand on hand, bite their lips; ṛṣis and brāhmaṇas come praising | — | — | rain |
+
+**DIALOGUE**
+- L01 · SHP_A · VOX_59 · [roaring] मैं तुम्हें ललकारता हूँ; मेरे साथ रण में चलो, जनार्दन! {CE 2.42.2}
+- L02 · KRS_A · VOX_13 · [soft, level] हम प्राग्ज्योतिषपुर गए थे, यह जानकर इस क्रूर ने द्वारका जला दी, राजाओ: हमारी बहन का बेटा होकर भी। …बुआ के लिए यह बड़ा दुख मैं सहता हूँ। …पर आज, राजाओं के पूरे मंडल के सामने, इसका यह अपराध मैं क्षमा नहीं कर सकूँगा। {CE 2.42.7, 12, 14}
+- L03 · SHP_A · VOX_59 · [laughing, then cut off] क्षमा करो, यदि तुम्हारी श्रद्धा हो, या मत करो, कृष्ण। क्रुद्ध हो या प्रसन्न, तुमसे मुझे क्या— {CE 2.42.20}
+- L04 · VAI_A (V.O.) · VOX_00 · [hushed] …उस तेज ने कमलपत्राक्ष कृष्ण को प्रणाम किया, और उनमें समा गया। {CE 2.42.23}
+
+---
+
+## P1C06S44 · EXT. THE RĀJASŪYA GROUND → THE PALACE GATE → INT. MAYA SABHĀ — THE RITE COMPLETED; DURYODHANA STAYS · ⏱ 0:20
+- **LOC:** LOC_RAJASUYA (the rite completed), LOC_INDRAPRASTHA_HALL (the palace gate), LOC_MAYA_SABHA (empty)
+- **CAST:** YUD_D, BHM_D, ARJ_D, NAK_D, SAH_D, KRS_A, DRK_A, CR_GARUDA_BANNER, X_KING, DUR_C, SHK_B
+- **CE:** 2.42.30–60 (the son crowned 2.42.31; the rite completed 2.42.34; Kṛṣṇa's parting word 2.42.58; Duryodhana and Śakuni stay 2.42.60. NOT CE: the son named; *0405–*0419; Vyāsa's prophecy, App. I No. 30)
+- **HOOK:** V.O.: "…अकेला राजा दुर्योधन, और सुबल का पुत्र शकुनि, उस दिव्य सभा में रह गए।"
+- **MUSIC:** MUS_P1C06_H (regal, then one held note)
+- **SFX:** SFX_CHARIOT_ROLL
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | ING | YUD_D, X_KING | MS: Śiśupāla's son crowned, seen from behind; the rite completed | — | — | — |
+| 02 | 6 | F2V | KRS_A, DRK_A, CR_GARUDA_BANNER, YUD_D, BHM_D, ARJ_D, NAK_D, SAH_D | MS: the cloud-dark chariot with the Garuḍa banner; Yudhiṣṭhira and his brothers following on foot; Kṛṣṇa stops a moment | — | L01 | SFX_CHARIOT_ROLL |
+| 03 | 10 | ING | DUR_C, SHK_B | wide, slow push-in: the empty divine hall; two men left in it | — | L02 | wind in the hall |
+
+**DIALOGUE**
+- L01 · KRS_A · VOX_13 · [warm, grave] सदा सावधान रहकर प्रजा की रक्षा करो, विशांपते। {CE 2.42.58}
+- L02 · VAI_A (V.O.) · VOX_00 · [quiet] कृष्ण के द्वारवती चले जाने पर, अकेला राजा दुर्योधन, और सुबल का पुत्र शकुनि, उस दिव्य सभा में रह गए। {CE 2.42.60}
+
+---
+
+## P1C06S45 · INT. MAYA SABHĀ — DAYS LATER — THE POOL · ⏱ 1:45
 - **LOC:** LOC_MAYA_SABHA (day, empty)
 - **CAST:** DUR_C, SHK_B, BHM_D, ARJ_D, NAK_D, SAH_D, YUD_D, X_SERVANT
 - **CE:** 2.43.1–14; 2.46.33–34 (laughers: servants, then Bhīma, Arjuna and the twins — NO Draupadī)
@@ -810,7 +974,7 @@
 
 ---
 
-## P1C06S38 · EXT. ROAD / INT. DHṚTARĀṢṬRA'S CHAMBER — THE LIE · ⏱ 3:00
+## P1C06S46 · EXT. ROAD / INT. DHṚTARĀṢṬRA'S CHAMBER — THE LIE · ⏱ 3:00
 - **LOC:** LOC_HASTINAPURA_ROAD (dusk), LOC_HASTINAPURA_CHAMBERS (one lamp)
 - **CAST:** DUR_C, SHK_B, DHR_B, VID_B
 - **CE:** 2.43.13–2.51 (Duryodhana's lie 2.46.27–31; Śakuni 2.44–2.45, 2.45.40)
@@ -842,7 +1006,7 @@
 
 ---
 
-## P1C06S39 · INT. INDRAPRASTHA — NIGHT — THE INVITATION · ⏱ 1:30
+## P1C06S47 · INT. INDRAPRASTHA — NIGHT — THE INVITATION · ⏱ 1:30
 - **LOC:** LOC_INDRAPRASTHA_HALL (night)
 - **CAST:** VID_B, YUD_D, BHM_D, ARJ_D, DRP_B
 - **CE:** 2.52.11–16
@@ -868,3 +1032,4 @@
 * Maya ki sabha aur Rājasūya ki yojana (S14–S21): Arjuna ka "upkaar ka mool nahi leta: mera vrat" nahi (*0010; CE: "ऐसे में तुमसे कुछ करवा नहीं सकूँगा", 2.1.6) · Maya Kṛṣṇa se seedhe nahi poochhta (*0012) · gadā "hazaar bhaar sone ki" nahi (*0030) · Devadatta "jiske naad se sab bhoot kaanpe" nahi, aur yahan shankh bajta nahi (*0034; CE: "सुंदर घोष वाला", 2.3.7) · Maya Arjuna ko vaanar-dhwaj ya dhwaj par Kiṃkara nahi deta (*0038–*0039) · daawat mein maans nahi (*0040–*0041) · Pāṇḍu "Indra-lok" mein nahi (CE: pitṛlok, 2.11.50) · "athaarah yuddh" nahi (*0158) · "hazaar aur aath raaja" nahi (*0163; CE: chhiyaasi aur chaudah, 2.14.19) · Virāṭa, Drupada, Sātyaki mantraṇa mein nahi (*0149–*0150) · Ganguli ke "five thousand cubits" aur "arrowy ears" nahi (CE: das hazaar kiṣku, seep-se kaan, 2.1.19, 2.3.26).
 * Jarāsaṃdha (S22–S29): janm chhaaya-katha mein (STY_INLAY), Jarā "phate kapdon" mein nahi (CE: naye sone-si, 2.16.50), shareer par "seam" nahi (2.16.40) · aath vardaan nahi (*0180) · Mathurā tak gadā phenkna nahi (*0197) · bheriyaan nahi toottin, Chaitya ka shikhar toot-ta hai (*0208; 2.19.15–19) · "aadhi raat tak maun" nahi (*0221) · gadā se yuddh nahi, bhujaayein hi shastra (*0242; 2.21.10) · pandrah din nahi (*0249; CE: Kārttik pratipadā se chaudahvi raat, 2.21.17–18) · Vāyu se Bhīma ko bal nahi (*0251) · tinka/sarkanda cheerkar ishaara nahi (*0253, App. I 8) · ghutna peeth par nahi, do tukde nahi (Ganguli; *0256–*0258; CE: "पीठ पर मोड़कर तोड़ दिया", 2.22.6) · deepak nahi phootte (CE: Māgadh kaanpte hain, garbh girte hain — sirf darti striyaan dikhengi, 2.22.8) · antyeshti ki maang nahi (App. I 9).
 * Chaar dishaayein (S30–S35): Vyāsa dishaayein nahi baant-te (App. I 11; CE mein Arjuna khud prastaav karta hai, 2.23.2–4) · Bhagadatta haar kar sena-sahit nahi girta, Arjuna mahina bhar nahi rukta (*0272, *0274; CE: aath din, phir hanskar "tumhare saamne nahi tik sakta", 2.23.20–22) · Hemakūṭa aur Meru ke varsh ki yaatra nahi (App. I 12) · Karṇa ko Bhīma CE mein haraata hai (2.27.17–18) — Śiśupāla ki madad se nahi (*0291), "Kansa" nahi (Ganguli) · Nīla ki beti nahi (*0299–*0301) · Agni ka stotra nahi (App. I 14) · Ghaṭotkaca Laṅkā nahi jaata (*0309–*0314, App. I 15; CE: Bharukaccha se doot, 2.28.50) · "Antioch/Rome" ka caption nahi (2.28.49 mein sirf naam) · Kṛṣṇa pair nahi dhota, Karṇa koshaadhyaksh nahi (*0347–*0348, App. I 17; CE: Vidura vyay, Duryodhana bhentein, 2.32.8).
+* Śiśupāla (S36–S44): arghya yajña-bhoomi (antarvedī, sadas) mein, Maya-sabhā mein nahi (2.33.1–9; 2.34.23) · Nārada bolta nahi, sirf mṛgacarm jhatakta hai (*0363; 2.36.7) · Sahadeva "yuddh karo, mere haath maarega" nahi kehta (*0360–*0362) · sau aparaadh gine nahi jaate, "sau poore" nahi (*0397–*0401) · koi rath-yuddh ya raajaon ki sena nahi (App. I 24, 28; *0396) · Śiśupāla bolte-bolte chakra (2.42.21), "hā hā" ki cheekh nahi (*0400) · maa aur beta bina naam · sirf Duryodhana aur Śakuni rukte hain, Karṇa nahi (*0419) · Vyāsa ki terah saal ki bhavishyavani nahi (App. I 30)

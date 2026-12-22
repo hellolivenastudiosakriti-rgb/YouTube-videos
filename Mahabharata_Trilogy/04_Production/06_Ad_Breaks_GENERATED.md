@@ -55,13 +55,13 @@
 | 4 | 28:50 | P1C05S35 INT. POTTER'S WORKSHOP — DAY — THE PUROHITA | Drupada ka sandesh: "Arjuna dharm se meri beti ko paaye" — aur Yudhiṣṭhira ka jawaab, jo apna naam nahi batata. | P1C05S36 INT. DRUPADA'S PALACE — DAY — THE WEAPONS; "A LOTUS FROM ONE LAKE TO ANOTHER" |
 | 5 | 36:00 | P1C05S50 INT. INDRAPRASTHA ROYAL HALL — DAY — NĀRADA AND THE RULE (SHADOW PLAY) | Ek niyam banta hai: Draupadī ke saath baithe bhai ko jo dekhe, woh baarah saal van mein. | P1C05S51 EXT. INDRAPRASTHA, THE PALACE GATE — DAY — THE BRĀHMAṆA'S COWS |
 
-## P1C06 · खांडव और मय-सभा (29:30) — 3 breaks
+## P1C06 · खांडव और मय-सभा (31:15) — 3 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 7:06 | P1C06S10 EXT. KHĀṆḌAVA — NIGHT — "NARA AND NĀRĀYAṆA" | Ek ashareeri awaaz Indra se: "ये दोनों देव नर और नारायण हैं।" | P1C06S11 EXT. KHĀṆḌAVA — NIGHT — AGNI SATISFIED; MAYA |
-| 2 | 15:00 | P1C06S24 EXT./INT. GIRIVRAJA — DAY — "BY NO DOOR" | Jarāsaṃdha: "सच कहो, कौन हो तुम?" — Kṛṣṇa: "शत्रु के घर में बिना द्वार…" | P1C06S25 INT. JARĀSAṂDHA'S HALL — DAY — "THE SLAUGHTER OF MEN HAS NEVER BEEN SEEN" |
-| 3 | 23:15 | P1C06S36 INT. MAYA SABHĀ — THE RĀJASŪYA — ŚIŚUPĀLA | Sau gaaliyan maaf — ek sau ek par chakra. | P1C06S37 INT. MAYA SABHĀ — DAYS LATER — THE POOL |
+| 1 | 7:54 | P1C06S11 EXT. KHĀṆḌAVA — NIGHT — AGNI SATISFIED; MAYA | Maya ki cheekh: "अर्जुन, मेरी ओर दौड़ो!" — aur Arjuna ka jawaab: "मत डरो।" | P1C06S12 EXT. KHĀṆḌAVA — DAY — INDRA'S BOONS; SIX DAYS |
+| 2 | 15:50 | P1C06S25 INT. JARĀSAṂDHA'S HALL — DAY — "THE SLAUGHTER OF MEN HAS NEVER BEEN SEEN" | Kṛṣṇa: "मैं शौरि हृषीकेश हूँ… डटकर लड़ो, मागध; या सब राजाओं को छोड़ दो।" | P1C06S26 EXT. GIRIVRAJA, A CLEARED PLACE — FOURTEEN DAYS AND NIGHTS |
+| 3 | 23:19 | P1C06S41 EXT. THE RĀJASŪYA GROUND → SHADOW PLAY — THREE EYES, FOUR ARMS | Kṛṣṇa, Bhīṣma ki kahani mein: "…सौ अपराध, जो वध के योग्य हों, मैं क्षमा करूँगा, बुआ।" | P1C06S42 EXT. THE RĀJASŪYA GROUND — DAY — "LET HIM CHALLENGE KṚṢṆA" |
 
 ## P1C07 · द्यूत (28:45) — 3 breaks
 

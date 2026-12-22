@@ -110,7 +110,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P1C06_E | Maya's hall | FLOW | THM_KRISHNA, quiet, under Maya's offer and the farewell (S14–S15); glassy textures of struck stone and bronze for the mace and the hall, a held note on the pond (S16–S18); THM_MAIN low under Pāṇḍu's message (S19). The Jarāsaṃdha council (S20–S21) plays dry | 3:00 |
 | MUS_P1C06_F | Jarāsaṃdha | FLOW | puppet-theatre strings under Kṛṣṇa's telling (S22); a road pulse east (S23); at Girivraja only the bull-hide drums, heard in the scene (S24); no music under the challenge (S25) or the fight (S26); one roaring brass-and-drum sting at the kill (S27); THM_KRISHNA in brass for the chariot and Garuḍa, then quiet strings for the freed kings and the return (S28–S29) | 2:30 |
 | MUS_P1C06_G | The four quarters; the Rājasūya begins | FLOW | a march in four voices, one for each quarter (S30–S33); it falls away at the gate of the Northern Kurus (S32); full drums at Karṇa (S33); held breath under the fire (S34); THM_KRISHNA as he enters Indraprastha, then the Rājasūya, regal (S35) | 2:00 |
-| MUS_P1C06_H | Rājasūya and Śiśupāla | FLOW | regal to tense, cuts dead at the discus | 2:30 |
+| MUS_P1C06_H | The first honour and Śiśupāla | FLOW | regal at the altar (S36); tense, rising under the insults (S37–S40); puppet-theatre strings under the two told tales, the haṃsa (S40) and the birth (S41); iron under Bhīṣma (S42); cuts dead at the discus mid-word (S43); rain; regal and quiet as Kṛṣṇa leaves; one held note in the empty hall (S44) | 5:00 |
 | MUS_P1C06_I | The pool | FLOW | light comic cue that sours | 1:30 |
 | MUS_P1C06_J | Śakuni's offer | FLOW | THM_SHAKUNI full statement | 2:00 |
 | MUS_P1C06_K | The invitation | FLOW | single deep bheri drum, funeral pulse, nothing else | 1:00 |
@@ -373,6 +373,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | SFX_SUN_BLAZE | Sun intensifies | EL | rising roar of heat and light, crackling air, shimmering hiss crescendo | 6s |
 | SFX_EARTH_TREMOR | Earthquake | EL | deep rumbling earth tremor, dust and pebbles shaking | 5s |
 | SFX_THUNDER_CLEAR | Thunder, clear sky | EL | dry thunderclap in a cloudless sky, no rain | 4s |
+| SFX_RAIN_CLEAR_SKY | Rain from a clear sky | EL | sudden heavy rain falling from a cloudless sky, a blazing thunderbolt crack, the earth trembling under it (2.42.25) | 6s |
 | SFX_MOUNTAIN_SHATTER | A mountain peak shatters | EL | a huge rock mass splitting into a thousand pieces in the sky, crack and roar, then a long rain of falling stone and trees | 6s |
 | SFX_ECLIPSE_HUSH | Eclipse hush | EL | birds suddenly silent, wind drops, a low hum as light fades | 8s |
 | SFX_METEOR | Meteor | EL | a meteor streaking low overhead, tearing whoosh | 4s |

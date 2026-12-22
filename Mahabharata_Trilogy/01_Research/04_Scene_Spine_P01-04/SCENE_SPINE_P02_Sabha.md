@@ -261,53 +261,69 @@ SA-06-09 · Title · TAG · CE ref
 - Film: Duryodhana receiving every gift with his own hands is the root of 2.47–2.49. A29.6, with a [BRIDGE] on his face.
 
 **SA-04-04 · The first honour goes to Kṛṣṇa** · `MAIN` · CE 2.33
-- Nārada, seeing all the kṣatriyas gathered, privately remembers that Nārāyaṇa was born to destroy them (2.33.11–20).
-- Lines (CE): Bhīṣma: six deserve the arghya — teacher, priest, kinsman, snātaka, friend, king (2.33.22–25). He names Kṛṣṇa.
-- Sahadeva offers it (2.33.30).
+- On the day of consecration the ṛṣis led by Nārada and the kings enter the inner vedi; between the rites the brāhmaṇas argue "like hawks snatching meat" (2.33.1–9).
+- Nārada, seeing all the kṣatriyas gathered, remembers that Nārāyaṇa was born to make the gods kill one another and win back their worlds (2.33.10–21).
+- Lines (CE): Nārada, in his mind: "Ah, what a great thing: the Self-existent himself will take back this kṣatra, so full of strength" (2.33.19).
+- Lines (CE): Bhīṣma: the six who deserve the arghya: teacher, priest, kinsman, snātaka, friend, king (2.33.23). Yudhiṣṭhira: "To which one?" (2.33.26). Bhīṣma: "Among all these he shines with energy, strength and valour like the sun among the lights" (2.33.28).
+- Sahadeva offers it by the rule; Kṛṣṇa accepts it by the rule (2.33.30–31). Śiśupāla cannot bear it (2.33.31–32).
+- ⚠ Not CE: the cow and madhuparka, Sahadeva touching Kṛṣṇa's feet (*0349–*0350); Śiśupāla's sneer list (*0351–*0352).
+- Film: A30.1 (2:33:00). The place is the rite's ground (`LOC_RAJASUYA`), not the hall of A27.
 
 **SA-04-05 · Śiśupāla objects and walks out** · `MAIN` · CE 2.34
-- Lines (CE): Śiśupāla: if age, Vasudeva; if kin, Drupada; if teacher, Droṇa; if priest, Dvaipāyana (2.34.6–9). "A dog eating the oblation in a lonely place" (2.34.19).
-- He walks out with other kings (2.34.23).
-- Film: only these four names are in the CE list. "Cowherd" comes later (2.38.6).
+- Lines (CE): Śiśupāla: if age, Vasudeva; if kin, Drupada; if teacher, Droṇa; if priest, Dvaipāyana (2.34.6–9). "Madhusūdana is no priest, no teacher, no king" (2.34.10). To Kṛṣṇa: "like a dog that finds the drippings of the oblation in a lonely place, to lick them" (2.34.19).
+- "We pay tribute not from fear, greed or coaxing" (2.34.12); "a eunuch's wedding, a show of beauty to the blind" (2.34.21). He rises from the high āsana and leaves the sadas with other kings (2.34.23).
+- ⚠ Not CE: "neither snātaka nor son-in-law" (*0353); Bhīṣma, Aśvatthāman, Duryodhana and Kṛpa added to the list (App. I Nos. 19–20); Jarāsaṃdha named (*0354).
+- Film: only these four names are in the CE list. "Cowherd" comes later (2.38.6). A30.2 (2:33:33), HOOK@154 on the dog.
 
 **SA-04-06 · Bhīṣma: why Kṛṣṇa** · `MAIN` (short) · CE 2.35
-- Lines (CE): Bhīṣma: Kṛṣṇa has beaten every king here; worthy in knowledge and strength; "Śiśupāla is a boy".
-- ⚠ Not CE: Bhīṣma's full account of Kṛṣṇa's avatāras and childhood deeds (App. 21, 1,662 lines).
+- Yudhiṣṭhira runs after Śiśupāla: "What you said is not right; it is great adharma and empty harshness" (2.35.2).
+- Lines (CE): Bhīṣma: "He is not to be coaxed" (2.35.6); every king here has been beaten by him (2.35.8); "eldest in knowledge among the twice-born, greatest in strength among the kṣatriyas" (2.35.17); "this man Śiśupāla is a boy; he does not understand" (2.35.26).
+- ⚠ Not CE: Kṛṣṇa as Rudra and Brahmā (*0359); Bhīṣma's full account of Kṛṣṇa's avatāras and childhood deeds (App. I No. 21, 1,662 lines).
+- Film: A30.3 (2:34:09); the spoken line is 2.35.26.
 
 **SA-04-07 · Sahadeva's foot** · `MAIN` · CE 2.36
-- Lines (CE): Sahadeva: "Whoever cannot bear Kṛṣṇa honoured by me — I put this foot on all your heads" (2.36.2–3).
-- Flowers fall; Nārada shakes his black deerskin. Śiśupāla rallies kings to wreck the sacrifice.
-- Film: the quietest brother's one challenge. CE.
+- Lines (CE): Sahadeva: "Whoever of you kings cannot bear Kṛṣṇa honoured by me: on the heads of all the strong I have set this foot. Let him answer me rightly" (2.36.2–3).
+- No king answers; flowers fall on his head; unseen voices: "well done"; Nārada shakes his black deerskin (2.36.5–7). The kings led by Sunītha (Śiśupāla) are like roaring lions dragged from meat (2.36.8–10). Sunītha: "I stand as your general" (2.36.14); he plots to wreck the sacrifice.
+- ⚠ Not CE: Sahadeva's "let him come out to fight; he will be killed by me" (*0360–*0362); Nārada's speech, "those who do not honour Kṛṣṇa are the living dead" (*0363); the kings' "it must not happen" (*0364).
+- Film: the quietest brother's one challenge. A30.3; Nārada stays silent.
 
 **SA-04-08 · The insults; Bhīma held back** · `MAIN` · CE 2.37–2.39
-- Lines (CE): Bhīṣma: "Dogs bark at a sleeping lion; Kṛṣṇa wants to take back the energy that is in Śiśupāla" (2.37.11–13).
-- Lines (CE): Śiśupāla to Bhīṣma: "eunuch" (2.38.2); Pūtanā, the cart, Govardhana "an anthill" (2.38.9); "cowherd" (2.38.6); "killer of a cow and a woman" (2.38.15); Ambā (2.38.21); the fable of the old haṃsa who preached dharma and ate the eggs (2.38.30–40).
-- Bhīma leaps up; Bhīṣma holds him back (2.39.10–15).
-- Film: "eunuch", Ambā and the haṃsa fable are three separate barbs.
+- Lines (CE): Bhīṣma: "As dogs gather and bark when a lion sleeps, so these kings… Surely Adhokṣaja wants to take back the energy that is in Śiśupāla" (2.37.7, 11).
+- Lines (CE): Śiśupāla to Bhīṣma: "It suits you, living in the third nature, to say things far from dharma" (2.38.2); "cowherd" (2.38.6); Govardhana "an anthill" (2.38.9); "killer of a cow and a woman" (2.38.15); "How did you carry off the maiden called Ambā, who loved another?" (2.38.21); "your brahmacarya is from folly or impotence" (2.38.24); "Like the haṃsa, you will be killed by your own kin" (2.38.28); the fable of the old haṃsa who preached dharma and ate the eggs (2.38.29–40).
+- Bhīma leaps up; Bhīṣma holds him back "as Īśvara held Mahāsena" (2.39.9–15). Lines (CE): Śiśupāla, laughing: "Let him go, Bhīṣma; let the kings see him burnt in the fire of my might, like a moth in a flame" (2.39.19).
+- ⚠ Not CE: the two arjuna trees and the other killings (*0367; *0369); "a river's son" (*0371); Ambā "taken by Śālva" (*0373); more of the fable (*0374–*0378; App. I No. 22).
+- Film: "the third nature", Ambā and the haṃsa are three separate barbs. A30.4 (2:34:49) and A30.5 (2:35:06, HOOK@155); the fable is a shadow-play.
 
 **SA-04-09 · Śiśupāla's birth: the hundred offences** · `EXT` (can be told in one line) · CE 2.40
-- Born with three eyes and four arms. A voice: his killer is the one on whose lap the extra arms fall. They fall on Kṛṣṇa's lap.
-- Kṛṣṇa promises his aunt to forgive a hundred offences (2.40.1–22).
+- Born with three eyes and four arms. A voice: his killer is the one on whose lap the extra arms fall and at whose sight the third eye sinks (2.40.9–10). They fall on Kṛṣṇa's lap (2.40.17).
+- Lines (CE): Kṛṣṇa, in Bhīṣma's telling: "A hundred offences of your son, each deserving death, I will forgive, aunt; do not grieve" (2.40.22).
 - ⚠ The CE does not name Śiśupāla's mother here (not "Śrutaśravā"); she is his mother and Kṛṣṇa's father's sister.
+- ⚠ Not CE: Rāma and Kṛṣṇa coming "from Dvāravatī", greeting Damaghoṣa (*0382–*0386); the mother's "for my sake" (*0388).
+- Film: A30.6 (2:35:49), a 30-second shadow-play; the voice and the promise in Bhīṣma's voice.
 
-**SA-04-10 · "Challenge Kṛṣṇa if you want to die"** · `MAIN` (short) · CE 2.41
-- Lines (CE): Śiśupāla praises Karṇa only as "lord of Vaṅga and Aṅga, equal to Indra, a great bowman" (2.41.9).
-- Lines (CE): Bhīṣma: "Challenge Kṛṣṇa if you want to die" (2.41.31–33).
-- ⚠ Not CE: Karṇa's earrings and armour and his wrestling win over Jarāsaṃdha in this speech (*0392); the long list of kings (App. 23).
+**SA-04-10 · "Let him challenge Kṛṣṇa"** · `MAIN` (short) · CE 2.41
+- Lines (CE): Śiśupāla praises Karṇa only as "lord of Vaṅga and Aṅga, equal to Indra, a great bowman" (2.41.9); the bhūliṅga bird: "you live by the will of these kings" (2.41.23).
+- Bhīṣma: "I who count these kings as straw" (2.41.25). Kings: "kill him like a beast, or burn him in a straw fire" (2.41.28).
+- Lines (CE): Bhīṣma: "On your heads I have set this whole foot… whoever is in haste for death, let him challenge Kṛṣṇa today, that, struck down, he may enter this god's body" (2.41.31–33).
+- ⚠ Not CE: Karṇa's earrings and kavaca and his wrestling win over Jarāsaṃdha in this speech (*0392); the long list of kings (App. I No. 23).
+- Film: A30.7 (2:36:19).
 
 **SA-04-11 · The charge-sheet and the discus** · `MAIN` · CE 2.42.1–29
-- Lines (CE): Kṛṣṇa: Śiśupāla burned Dvārakā while Kṛṣṇa was at Prāgjyotiṣa; killed Bhoja princes at Raivataka; stole his father's sacrificial horse; abducted Babhru's wife; carried off Bhadrā of Vaiśālī in disguise; he wanted Rukmiṇī (2.42.5–11). "For my aunt's sake I have borne great pain… this offence I cannot forgive" (2.42.12–14).
-- Lines (CE): Śiśupāla laughs: "Forgive me or not" (2.42.17–20).
+- Lines (CE): Śiśupāla: "I challenge you; come to battle with me, Janārdana" (2.42.2).
+- Lines (CE): Kṛṣṇa, softly (2.42.5): Śiśupāla burned Dvārakā while Kṛṣṇa was at Prāgjyotiṣa (2.42.7); killed Bhoja princes at Raivataka; stole his father's sacrificial horse; abducted Babhru's wife; carried off Bhadrā of Vaiśālī in disguise (2.42.8–11). "For my aunt's sake I bear this great pain… this offence I cannot forgive today" (2.42.12, 14). He wanted Rukmiṇī (2.42.15).
+- Lines (CE): Śiśupāla laughs: "Forgive me or not, Kṛṣṇa; angry or pleased, what can you do to me?" (2.42.17–20).
 - As he is still speaking, Kṛṣṇa cuts off his head with the discus (2.42.21).
-- A radiance rises from the body and enters Kṛṣṇa (2.42.22–24). Rain from a clear sky; earthquake.
-- ⚠ Not CE: a chariot duel with Kṛṣṇa bleeding (App. 28); Kṛṣṇa counting the hundred aloud and calling the discus (*0397–*0401).
-- Film: he dies mid-sentence. No count, no duel.
+- Narration (CE): a radiance rises from the body, does homage to Kṛṣṇa, and enters him (2.42.22–23). Rain from a clear sky; earthquake (2.42.25).
+- ⚠ Not CE: Śiśupāla leading the kings out to battle (App. I No. 24); a chariot duel (*0396; App. I No. 28); Kṛṣṇa counting the hundred and calling the discus, "the hundred are full" (*0397–*0401); the cry "hā hā" (*0400).
+- Film: he dies mid-sentence. No count, no duel. A30.8 (2:36:46), SET@157.
 
 **SA-04-12 · The sacrifice completed; Duryodhana stays** · `MAIN` (short) · CE 2.42.30–60
-- Yudhiṣṭhira gives Śiśupāla funeral honours and crowns his son (2.42.30–31). Kṛṣṇa guards the sacrifice to the end.
-- Escorts for the departing kings; Kṛṣṇa leaves; Yudhiṣṭhira follows on foot.
-- Duryodhana and Śakuni stay on in the hall (2.42.60).
-- ⚠ Not CE: the son named Dhṛṣṭaketu here; Vyāsa's thirteen-year prophecy, the dream of Śiva and Yudhiṣṭhira's vow never to speak harshly (App. 30). The e-text goes from 2.42.60 straight to 2.43.1.
+- Yudhiṣṭhira gives Śiśupāla funeral honours and consecrates his son king of the Cedis (2.42.30–31). Kṛṣṇa guards the Rājasūya to the end (2.42.34).
+- Escorts for the departing kings (2.42.39–44); Kṛṣṇa takes leave; Yudhiṣṭhira follows on foot (2.42.45–56).
+- Lines (CE): Kṛṣṇa: "Always watchful, protect your people, lord of men" (2.42.58).
+- Narration (CE): "When Kṛṣṇa had gone to Dvāravatī, King Duryodhana alone, and Śakuni Saubala, stayed on in that divine hall" (2.42.60).
+- ⚠ Not CE: the son named Dhṛṣṭaketu here; Karṇa and Duḥśāsana staying too (*0419); Vyāsa's thirteen-year prophecy, the dream of Śiva and Yudhiṣṭhira's vow never to speak harshly (App. I No. 30). The e-text goes from 2.42.60 straight to 2.43.1.
+- Film: A30.9 (2:37:40).
 
 ---
 

@@ -2,7 +2,7 @@
 
 | Part | Chapters | Runtime | Clips to generate (incl. auto alt-takes) | VO characters (ElevenLabs) |
 |---|---|---|---|---|
-| भाग १ — प्रतिज्ञा और सभा | 7 | 199 min 10 s | 2170 | 62,507 |
+| भाग १ — प्रतिज्ञा और सभा | 7 | 200 min 55 s | 2202 | 64,245 |
 | भाग २ — वन और शंख | 8 | 185 min 05 s | 1812 | 45,002 |
 | भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | 10 | 238 min 05 s | 2417 | 97,958 |
 | ट्रेलर (Trailer) | 1 | 2 min 54 s | 4 new + 64 film clips pulled | 0 new (25 lines cut from film takes) |
@@ -172,7 +172,7 @@
 | P1C05S66 | EXT. YAMUNĀ PLEASURE-GROUND — AFTERNOON — "IT'S HOT, KṚṢṆA" | 0:12 | LOC_YAMUNA_GROVE | ARJ_D KRS_A X_MAID DRP_B SUB_A | 1.214.14–25 (NOT CE: Kṛṣṇa surveying Khāṇḍava, App. I No. 117; *2101; Satyabhāmā *2102; *2103) |  |
 | P1C05S67 | EXT. YAMUNĀ, A LOVELY SPOT NEARBY — AFTERNOON — A STRANGER (CHAPTER HOOK) | 0:13 | LOC_YAMUNA_GROVE | KRS_A ARJ_D AGN_A | 1.214.26–32 (NOT CE: a lion-throne *2104; "come to burn Khāṇḍava" *2105; Kṛṣṇa knowing it is Agni *2106; "dressed in rags", Ganguli) | (chapter end) Do mitra akele — aur ek brāhmaṇ, shaal vriksh-sa lamba, tape sone-sa, tej se jalta hua. |
 
-## P1C06 · खांडव और मय-सभा — भाग १, अध्याय ६ (≈140:55 – 170:25) — 29:30 · 335 clips (126 auto alt-takes)
+## P1C06 · खांडव और मय-सभा — भाग १, अध्याय ६ (≈140:55 – 172:10) — 31:15 · 367 clips (123 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -210,13 +210,21 @@
 | P1C06S32 | EXT. THE NORTH — DAY — THE NORTHERN KURUS | 0:20 | LOC_DIGVIJAYA | ARJ_D X_UTTARAKURU_GUARD X_SOLDIER_PANDAVA CR_HORSE_WAR | 2.24.1–27; 2.25.1–20 (the Ṛṣikas like the Tārakāmaya war 2.24.25; "no human body can see anything here" 2.25.12. NOT CE: Hemakūṭa and the varṣas round Meru, App. I No. 12; *0275–*0285) | "मनुष्य-देह से यहाँ कुछ देखा नहीं जा सकता।" |
 | P1C06S33 | EXT. CEDI → THE EAST — DAY — ŚIŚUPĀLA'S WELCOME; KARṆA | 0:20 | LOC_DIGVIJAYA | BHM_D SHP_A KRN_C X_SOLDIER_PANDAVA X_SOLDIER_KURU CR_HORSE_WAR CR_ELEPHANT_WAR | 2.26.1–16; 2.27.1–28 (thirty nights 2.26.16; Karṇa 2.27.16–18. NOT CE: *0286–*0294; Ganguli's "marched against Kansa") | "…कर्ण को युद्ध में जीतकर, वश में किया।" |
 | P1C06S34 | EXT. MĀHIṢMATĪ → THE SEA → THE WEST — DAY — AGNI'S TEST | 0:22 | LOC_DIGVIJAYA | SAH_D NAK_D SHL_A X_KING X_ENVOY X_SOLDIER_PANDAVA CR_CAMEL | 2.28.1–55; 2.29.1–19 (the fire does not pass him 2.28.31; "a test" 2.28.33; Vibhīṣaṇa 2.28.50–53; ten thousand camels 2.29.17. NOT CE: Nīla's daughter *0299–*0301; Agni's hymn, App. I No. 14; Bhīṣmaka's two days and Kiṣkindhā, App. I No. 13; Ghaṭotkaca to Laṅkā, *0309–*0311, *0314, App. I No. 15) | Aag Sahadeva ko nahi laanghti — "उठो, उठो, कौरव्य; यह परीक्षा मैंने ली थी।" |
-| P1C06S35 | INT. INDRAPRASTHA — DAY — "YOU ALONE ARE EMPEROR"; THE RĀJASŪYA BEGINS | 0:25 | LOC_INDRAPRASTHA_HALL LOC_MAYA_SABHA | KRS_A YUD_D VYA_B DHM_A BHS_C VID_B DUR_C KRN_C BGD_B SHP_A X_KING X_BRAHMIN X_CRAFTSMAN X_ENVOY | 2.30.1–54; 2.31.1–25; 2.32.1–18 (Vyāsa the brahman 2.30.34; Duryodhana receives the gifts 2.32.8. NOT CE: App. I Nos. 16–17; *0328; *0337; *0346–*0348) | "…और दुर्योधन ने सारी भेंटें ग्रहण कीं।" |
-| P1C06S36 | INT. MAYA SABHĀ — THE RĀJASŪYA — ŚIŚUPĀLA | 3:15 | LOC_MAYA_SABHA | BHS_C SAH_D KRS_A SHP_A YUD_D X_KING | 2.33–2.42 (birth signs 2.40.1–5; a hundred offences 2.40.22; last insult 2.42.20; discus 2.42.21; radiance 2.42.22–24; rain and quake 2.42.25; Kṛṣṇa leaves 2.42.55–60) | Sau gaaliyan maaf — ek sau ek par chakra. |
-| P1C06S37 | INT. MAYA SABHĀ — DAYS LATER — THE POOL | 1:45 | LOC_MAYA_SABHA | DUR_C SHK_B BHM_D ARJ_D NAK_D SAH_D YUD_D X_SERVANT | 2.43.1–14; 2.46.33–34 (laughers: servants, then Bhīma, Arjuna and the twins — NO Draupadī) | Hansi — ek aisi chingaari jo yudh banegi. |
-| P1C06S38 | EXT. ROAD / INT. DHṚTARĀṢṬRA'S CHAMBER — THE LIE | 3:00 | LOC_HASTINAPURA_ROAD LOC_HASTINAPURA_CHAMBERS | DUR_C SHK_B DHR_B VID_B | 2.43.13–2.51 (Duryodhana's lie 2.46.27–31; Śakuni 2.44–2.45, 2.45.40) | Ek beta jo pita se jhooth bolta hai — aur ek mama jo sach jaanta hai, par chup rehta hai. |
-| P1C06S39 | INT. INDRAPRASTHA — NIGHT — THE INVITATION | 1:30 | LOC_INDRAPRASTHA_HALL | VID_B YUD_D BHM_D ARJ_D DRP_B | 2.52.11–16 | (chapter end) "Main lalkaar se kabhi peechhe nahi hat-ta" — aur ek maut ka nagaada. |
+| P1C06S35 | INT. INDRAPRASTHA — DAY — "YOU ALONE ARE EMPEROR"; THE RĀJASŪYA BEGINS | 0:25 | LOC_INDRAPRASTHA_HALL LOC_RAJASUYA | KRS_A YUD_D VYA_B DHM_A BHS_C VID_B DUR_C KRN_C BGD_B SHP_A X_KING X_BRAHMIN X_CRAFTSMAN X_ENVOY | 2.30.1–54; 2.31.1–25; 2.32.1–18 (Vyāsa the brahman 2.30.34; Duryodhana receives the gifts 2.32.8. NOT CE: App. I Nos. 16–17; *0328; *0337; *0346–*0348) | "…और दुर्योधन ने सारी भेंटें ग्रहण कीं।" |
+| P1C06S36 | EXT. THE RĀJASŪYA GROUND — DAY — THE FIRST GUEST-GIFT | 0:33 | LOC_RAJASUYA | NRD_A BHS_C YUD_D SAH_D KRS_A SHP_A X_BRAHMIN X_KING | 2.33.1–32 (Nārada's thought 2.33.19; the six 2.33.23; "like the sun among the lights" 2.33.28; the gift 2.33.30. NOT CE: the cow, the madhuparka and the feet *0349–*0350; Śiśupāla's sneer list *0351–*0352) | Nārada, mann mein: "स्वयंभू स्वयं, बल से भरे इस क्षत्र को, फिर ले लेंगे।" |
+| P1C06S37 | EXT. THE RĀJASŪYA GROUND — DAY — "A DOG IN A LONELY PLACE" | 0:36 | LOC_RAJASUYA | SHP_A KRS_A BHS_C YUD_D DRO_C VYA_B X_KING | 2.34.1–23 (the four names 2.34.6–9; the dog 2.34.19; he walks out 2.34.23. NOT CE: Bhīṣma, Aśvatthāman, Duryodhana and Kṛpa in the list, App. I Nos. 19–20; *0353–*0355) | Śiśupāla: "…जैसे कुत्ता, सूने में हवि की टपकन पाकर, उसे चाटने को।" |
+| P1C06S38 | EXT. THE RĀJASŪYA GROUND — DAY — SAHADEVA'S FOOT | 0:40 | LOC_RAJASUYA | YUD_D BHS_C SAH_D SHP_A NRD_A KRS_A X_KING | 2.35.1–29; 2.36.1–7 ("a boy" 2.35.26; the foot 2.36.2–3; flowers and the black deerskin 2.36.6–7. NOT CE: Kṛṣṇa as Rudra and Brahmā *0356–*0359; the avatāra account, App. I No. 21; "he will be killed by me" *0360–*0362; Nārada's speech *0363) | Sahadeva: "…उन सब बलवानों के सिर पर मैंने यह पैर रखा।" |
+| P1C06S39 | EXT. THE RĀJASŪYA GROUND — DAY — THE SLEEPING LION | 0:17 | LOC_RAJASUYA | SHP_A X_KING BHS_C YUD_D KRS_A | 2.36.8–15; 2.37.1–15 ("I am your general" 2.36.14; dogs at a sleeping lion 2.37.7; the energy in Śiśupāla 2.37.11. NOT CE: "it must not happen" *0364) | Bhīṣma: "…अवश्य अधोक्षज वह तेज फिर लेना चाहते हैं, जो शिशुपाल में है।" |
+| P1C06S40 | EXT. THE RĀJASŪYA GROUND — DAY — "THE THIRD NATURE"; AMBĀ; THE HAṂSA | 0:43 | LOC_RAJASUYA | SHP_A BHS_C BHM_D X_KING | 2.38.1–40; 2.39.1–19 (the third nature 2.38.2; Ambā 2.38.21; the haṃsa 2.38.28–40; Bhīma held back 2.39.9–15; the moth 2.39.19. NOT CE: *0366–*0378; App. I No. 22) | Śiśupāla: "हंस की तरह तुम भी अब अपने ही जाति-बंधुओं से वध पाओगे।" |
+| P1C06S41 | EXT. THE RĀJASŪYA GROUND → SHADOW PLAY — THREE EYES, FOUR ARMS | 0:30 | LOC_RAJASUYA | BHS_C BHM_D KRS_A X_NEWBORN | 2.39.20; 2.40.1–23 (the voice 2.40.9–10; the arms fall on Dāmodara's lap 2.40.17; a hundred offences 2.40.22. NOT CE: *0380–*0391; the mother's name) | Kṛṣṇa, Bhīṣma ki kahani mein: "…सौ अपराध, जो वध के योग्य हों, मैं क्षमा करूँगा, बुआ।" |
+| P1C06S42 | EXT. THE RĀJASŪYA GROUND — DAY — "LET HIM CHALLENGE KṚṢṆA" | 0:27 | LOC_RAJASUYA | SHP_A KRN_C BHS_C KRS_A X_KING | 2.41.1–33 (Karṇa praised 2.41.9; "I count them as straw" 2.41.25; the foot on their heads 2.41.31; "enter this god's body" 2.41.33. NOT CE: Karṇa's earrings and armour *0392; the list of kings, App. I No. 23) | Bhīṣma: "…कि गिरकर वह इसी देव के शरीर में समा जाए।" |
+| P1C06S43 | EXT. THE RĀJASŪYA GROUND — DAY — THE DISCUS | 0:54 | LOC_RAJASUYA | SHP_A KRS_A X_KING X_BRAHMIN | 2.42.1–29 (the challenge 2.42.2; the charge-sheet 2.42.7–15; "forgive me or not" 2.42.20; the discus while he speaks 2.42.21; the radiance enters Kṛṣṇa 2.42.22–24; rain from a cloudless sky, the earth shakes 2.42.25. NOT CE: Śiśupāla's chariot and arrows *0396, App. I No. 28; the count of the hundred and the call of the discus *0397–*0401; the cry "hā hā" *0400) | Śiśupāla: "क्रुद्ध हो या प्रसन्न, तुमसे मुझे क्या—" — aur bolte-bolte chakra. |
+| P1C06S44 | EXT. THE RĀJASŪYA GROUND → THE PALACE GATE → INT. MAYA SABHĀ — THE RITE COMPLETED; DURYODHANA STAYS | 0:20 | LOC_RAJASUYA LOC_INDRAPRASTHA_HALL LOC_MAYA_SABHA | YUD_D BHM_D ARJ_D NAK_D SAH_D KRS_A DRK_A CR_GARUDA_BANNER X_KING DUR_C SHK_B | 2.42.30–60 (the son crowned 2.42.31; the rite completed 2.42.34; Kṛṣṇa's parting word 2.42.58; Duryodhana and Śakuni stay 2.42.60. NOT CE: the son named; *0405–*0419; Vyāsa's prophecy, App. I No. 30) | V.O.: "…अकेला राजा दुर्योधन, और सुबल का पुत्र शकुनि, उस दिव्य सभा में रह गए।" |
+| P1C06S45 | INT. MAYA SABHĀ — DAYS LATER — THE POOL | 1:45 | LOC_MAYA_SABHA | DUR_C SHK_B BHM_D ARJ_D NAK_D SAH_D YUD_D X_SERVANT | 2.43.1–14; 2.46.33–34 (laughers: servants, then Bhīma, Arjuna and the twins — NO Draupadī) | Hansi — ek aisi chingaari jo yudh banegi. |
+| P1C06S46 | EXT. ROAD / INT. DHṚTARĀṢṬRA'S CHAMBER — THE LIE | 3:00 | LOC_HASTINAPURA_ROAD LOC_HASTINAPURA_CHAMBERS | DUR_C SHK_B DHR_B VID_B | 2.43.13–2.51 (Duryodhana's lie 2.46.27–31; Śakuni 2.44–2.45, 2.45.40) | Ek beta jo pita se jhooth bolta hai — aur ek mama jo sach jaanta hai, par chup rehta hai. |
+| P1C06S47 | INT. INDRAPRASTHA — NIGHT — THE INVITATION | 1:30 | LOC_INDRAPRASTHA_HALL | VID_B YUD_D BHM_D ARJ_D DRP_B | 2.52.11–16 | (chapter end) "Main lalkaar se kabhi peechhe nahi hat-ta" — aur ek maut ka nagaada. |
 
-## P1C07 · द्यूत — भाग १, अध्याय ७ (≈170:25 – 199:10) · PART I CLIMAX — 28:45 · 292 clips (156 auto alt-takes)
+## P1C07 · द्यूत — भाग १, अध्याय ७ (≈172:10 – 200:55) · PART I CLIMAX — 28:45 · 292 clips (156 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -532,11 +540,11 @@
 | Item | Count | Minutes |
 |---|---|---|
 | ELM | 4 | 3:25 |
-| FLOW | 240 | 413:08 |
+| FLOW | 240 | 415:38 |
 | SIL | 9 | 0:00 |
 | THEME-FLOW | 17 | 46:00 |
 | TRAILER-FLOW | 7 | 2:45 |
 | TRAILER-SIL | 4 | 0:00 |
-| ElevenLabs SFX defined (of which seamless loops) | 146 (46) | — |
+| ElevenLabs SFX defined (of which seamless loops) | 147 (46) | — |
 | Voices defined (VOX) | 119 | — |
-| Dialogue + narration lines | 1603 | 205,467 characters for TTS/STS |
+| Dialogue + narration lines | 1616 | 207,205 characters for TTS/STS |

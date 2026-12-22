@@ -687,10 +687,20 @@ This sequence is an intercut, in this order:
 - **The first honour:** Bhīṣma names Kṛṣṇa for the first honour, and Sahadeva offers it (2.33).
 - **HOOK@154:** Śiśupāla: "A dog eating the oblation" (2.34.19); he walks out.
 - **Sahadeva's foot** (2.36.2–3).
-- **HOOK@155 · The insults:** "eunuch", Ambā, the haṃsa (2.38). Bhīṣma holds Bhīma back (2.39.10–15).
+- **HOOK@155 · The insults:** "the third nature", Ambā, the haṃsa (2.38). Bhīṣma holds Bhīma back (2.39.10–15).
 - **SA-04-09:** a 30-second mirror of the hundred offences.
 - **SET@157:** the charge-sheet (2.42.5–14). Śiśupāla laughs. **He is still speaking when the discus takes his head** (2.42.21). His radiance enters Kṛṣṇa (2.42.22–24). There is no counting aloud and no duel: those are *0397–*0401 and App. 28.
 - **The sacrifice completed;** Duryodhana stays on (SA-04-12).
+- **Not CE:** the cow and madhuparka (*0349–*0350); Bhīṣma, Aśvatthāman, Duryodhana and Kṛpa in Śiśupāla's list (App. I Nos. 19–20); Bhīṣma's long account of Kṛṣṇa (App. I No. 21); Sahadeva's "he will be killed by me" (*0360–*0362); Nārada's speech (*0363); more of the haṃsa fable (*0374–*0378; App. I No. 22); Karṇa's earrings in Śiśupāla's praise (*0392); the kings marching out to battle (App. I No. 24); the chariot duel (*0396; App. I No. 28); the count of the hundred and the discus called (*0397–*0401); "hā hā" (*0400); Karṇa staying with Duryodhana (*0419); Vyāsa's thirteen-year prophecy (App. I No. 30).
+- **Notes from the screenplay (22 Dec):**
+  - Nine scenes, 5:00. 21 spoken lines, 102 pādas checked. One [BRIDGE]: Kṛṣṇa's silent face after the promise (2.40.22–23).
+  - The place: the arghya is given in the inner altar on the day of consecration (2.33.1–9) and Śiśupāla walks out of the sadas (2.34.23). New set `LOC_RAJASUYA`. A29.6 and production S35 move there too (2.30.37–2.32); only the last shot (2.42.60) is in Maya's hall.
+  - Nārada's thought (2.33.19) and Bhīṣma's "the energy that is in Śiśupāla" (2.37.11; 2.41.33) set up the radiance entering Kṛṣṇa (2.42.22–23). Śiśupāla's last line is cut off mid-word (2.42.21).
+  - Śiśupāla's mother and son are not named in this part of the CE; the film leaves them unnamed. `sātvatīputra` is used of both Kṛṣṇa (2.35.8) and Śiśupāla (2.42.6), so neither verse is spoken.
+  - The two told tales (the haṃsa, 2.38.29–40; the birth, 2.40) are shadow-plays (`STY_INLAY`); voices inside Bhīṣma's tale are in Bhīṣma's voice, as in A28.
+  - Looks: `DRO_C` now also in P1C06. Cue `MUS_P1C06_H` is now 5:00; new `SFX_RAIN_CLEAR_SKY` (2.42.25); `SFX_HAHAKARA` leaves the scene (*0400).
+  - Production `P1C06` S36 (3:15) becomes S36–S44 (5:00). Old S37 onward are now S45 onward; the chapter grows by 1:45 and P1C07 moves on by 1:45. The trailer refs move to S45 (the pool) and S46 (Śakuni). The old scene's lines were paraphrase and its hook ("a hundred insults forgiven, the discus at a hundred and one") was the star count.
+- **Screenplay:** `../03_Screenplays/1A/A30_Shishupal.md` (v1, 22 Dec).
 
 **A31 · The hall of illusions; the plot (2:38–2:43)**
 - **QUIET@158:** the crystal floor, then the real pool, then the door (2.43.1–12). The servants laugh. Bhīma, Arjuna and the twins laugh.
@@ -911,7 +921,11 @@ These cards are not in the theatrical cut, or appear there only as a mirror.
 | Vyāsa assigns the four quarters | App. I No. 11. The CE: Arjuna proposes the conquest (2.23.2–4) | SA-03-01 |
 | Ghaṭotkaca goes to Laṅkā for Vibhīṣaṇa's tribute | *0309–*0314; App. I No. 15. The CE: envoys from Bharukaccha (2.28.50) | SA-03-05 |
 | Karṇa as treasurer at the Rājasūya | *0348. The CE: Vidura spends; Duryodhana receives the gifts (2.32.8) | SA-04-03 |
-| Kṛṣṇa counting a hundred offences aloud | He kills mid-sentence | SA-04-11 |
+| Kṛṣṇa counting a hundred offences aloud; "the hundred are full" | *0397–*0401 (Ganguli XLIV). The CE: "this offence I cannot forgive today" (2.42.14); he kills mid-sentence (2.42.21) | SA-04-11 |
+| Śiśupāla fights Kṛṣṇa from a chariot; the kings march out | *0396; App. I Nos. 24, 28. The CE: words, then the discus (2.42.1–21) | SA-04-11 |
+| The first honour given in Maya's hall | Old production. The CE: the inner altar on the day of consecration (2.33.1–9) | SA-04-04 |
+| Nārada speaks for Kṛṣṇa after Sahadeva's challenge | *0363. The CE: he shakes his black deerskin (2.36.7) | SA-04-07 |
+| Karṇa stays behind with Duryodhana and Śakuni | *0419. The CE: Duryodhana alone, and Śakuni (2.42.60) | SA-04-12 |
 | "The son of a blind man is blind" | In no layer of the text | SA-05-01 |
 | Kṛṣṇa sends the saris; 108 saris; her prayer | The garment multiplies; no agent is named | SA-06-15 |
 | All four vows in the hall; Draupadī's thigh curse | The thigh vow in the hall; the four vows at the exit | SA-07-02, SA-07-11 |

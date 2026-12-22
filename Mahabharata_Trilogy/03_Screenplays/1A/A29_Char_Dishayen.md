@@ -81,7 +81,7 @@
 |---|---|
 | `LOC_INDRAPRASTHA_HALL`: Arjuna's proposal; Kṛṣṇa's arrival | Gāṇḍīva and the two quivers (2.23.1) |
 | `LOC_DIGVIJAYA` (new): the four roads; Prāgjyotiṣa; the north and the gate of the Northern Kurus; the Cedi gate and palace; the eastern plain; Māhiṣmatī; the sea-shore at Bharukaccha; the western desert and Śākala | Divine cloth, ornaments and hides (2.25.16); kuśa grass (2.28.30); jewels, sandal, aguru (2.27.26; 2.28.52) |
-| `LOC_MAYA_SABHA`: the Rājasūya begins; the guests | The gifts (2.32.8–11) |
+| `LOC_RAJASUYA`: the Rājasūya begins; the guests (the rite's own ground, 2.30.37–38; 2.31.24–25; set added with A30) | The gifts (2.32.8–11) |
 
 **Music** (cue IDs from `04_Production/03_Audio_Bible.md`): `MUS_P1C06_G` (the four quarters and the Rājasūya: a march in four voices; it falls away at the gate of the Northern Kurus; full drums at Karṇa; held breath under the fire; THM_KRISHNA as he enters; then regal). **SFX:** `SFX_EARTH_TREMOR` (the earth shaken, 2.27.17), `SFX_SACRIFICE_FIRE` (Māhiṣmatī), `SFX_CHARIOT_ROLL` (Kṛṣṇa's arrival, 2.30.14), `SFX_AMB_COURT`.
 
@@ -198,7 +198,7 @@ ACTION [CE 2.29.1–19]: पश्चिम, जो दिशा कभी व�
 
 ### A29.6 · तुम ही सम्राट्
 
-`[SA-04-01, SA-04-02, SA-04-03] [CE 2.30.1–54; 2.31.1–25; 2.32.1–18] INT. LOC_INDRAPRASTHA_HALL — DAY → LOC_MAYA_SABHA (राजसूय का आरंभ) · 2:32:35`
+`[SA-04-01, SA-04-02, SA-04-03] [CE 2.30.1–54; 2.31.1–25; 2.32.1–18] INT. LOC_INDRAPRASTHA_HALL — DAY → EXT. LOC_RAJASUYA (राजसूय का आरंभ) · 2:32:35`
 
 ACTION [CE 2.30.1–9]: धर्मराज की रक्षा में: प्रजा अपने-अपने काम में; मनचाही वर्षा; खेती, गोरक्षा, व्यापार फलते हैं; न अकाल, न अति-वर्षा, न रोग, न आग; झूठी बात सुनाई नहीं देती। धर्म से आया धन इतना कि सौ वर्षों में न घटे। राजा यज्ञ पर मन लगाता है; मित्र कहते हैं: विभु, यही तुम्हारे यज्ञ का समय है।
 

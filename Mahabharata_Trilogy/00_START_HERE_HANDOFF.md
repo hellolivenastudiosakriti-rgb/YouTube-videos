@@ -81,7 +81,9 @@
 
 35. **A29 likha gaya (22 Dec):** Chaar dishaayein (`03_Screenplays/1A/A29_Char_Dishayen.md`). Arjuna: "धनुष, अस्त्र, बाण… सब राजाओं से मैं कर लाऊँगा" (2.23.2–3). Bhagadatta: "मैं सुरेन्द्र का सखा हूँ… फिर भी, तात, युद्ध में तुम्हारे सामने नहीं टिक सकता" (2.23.22); Arjuna: "…प्रीति से दीजिए" (2.23.25). Uttara Kuru ke dwaarpaal: "मनुष्य-देह से यहाँ कुछ देखा नहीं जा सकता" (2.25.12). Śiśupāla hanskar: "क्या कर रहे हो यह, अनघ?" (2.26.14), tees raatein. Bhīma Karṇa ko haraata hai (2.27.17–18, HOOK@152). Sahadeva aur Agni: "यह परीक्षा मैंने ली थी" (2.28.33). Vibhīṣaṇa "काल का किया" maankar ratna bhejta hai (2.28.51). Kṛṣṇa: "तुम ही, राजशार्दूल, सम्राट् हो" (2.30.23); "दुर्योधन ने सारी भेंटें ग्रहण कीं" (2.32.8, ek [BRIDGE]: uska chehra). 6 scene, 2:00, 12 lines, 44 pāda, 0 galat. Ab 1A 0:00 se 2:33 tak likhi hai. **CE ke hisaab se:** Vyāsa dishaayein nahi baant-te (App. I 11); Ghaṭotkaca Laṅkā nahi jaata (*0309–*0314, App. I 15); "Antioch/Rome" ka caption nahi (2.28.49); Karṇa koshaadhyaksh nahi (*0348). Nayi look `BGD_B`; naye `X_UTTARAKURU_GUARD`, `X_ENVOY`, `CR_CAMEL`; naya set `LOC_DIGVIJAYA`; `LOC_HIMALAYA` ab P2–P3. Production `P1C06` S30 ab S30–S35; purane S31 aage ab S36 aage; P1C06 1:20 lamba, P1C07 1:20 aage; trailer refs ab S37 (pool) aur S38 (Śakuni). **Raaste mein sudhaar:** A28 mein *0265–*0291 ki jagah galat thi (sirf *0265 2.22.53 par hai); card SA-04-01 mein App. 17 galat tha (woh pair dhona hai, Ghaṭotkaca App. 15).
 
-**Agla kadam:** A30 (Śiśupāla; Sabhā 2.33–2.42; 2:33–2:38). Yeh `P1C06` S36 (purana Rājasūya-Śiśupāla scene, 3:15) ki jagah lega. Phir A31 (Duryodhana ki jalan)… film ke order mein.
+36. **A30 likha gaya (22 Dec):** Śiśupāla (`03_Screenplays/1A/A30_Shishupal.md`). Nārada mann mein: "स्वयंभू स्वयं, बल से भरे इस क्षत्र को, फिर ले लेंगे" (2.33.19). Bhīṣma: "जैसे ज्योतियों में सूर्य" (2.33.28). Śiśupāla: "जैसे कुत्ता, सूने में हवि की टपकन पाकर, उसे चाटने को" (2.34.19, HOOK@154). Sahadeva ka pair (2.36.2–3). Bhīṣma: "सोते सिंह के पास कुत्ते…" (2.37.7, 11). "तीसरी प्रकृति", Ambā, haṃsa (2.38, HOOK@155); "जैसे आग में पतंगा" (2.39.19). Janm ki chhaaya-katha; Kṛṣṇa: "सौ अपराध… मैं क्षमा करूँगा, बुआ" (2.40.22). Bhīṣma: "…कृष्ण को युद्ध में ललकारे" (2.41.31–33). Kṛṣṇa ka aarop-patra (2.42.7–14, SET@157); "क्रुद्ध हो या प्रसन्न, तुमसे मुझे क्या—" aur bolte-bolte chakra (2.42.20–21); tej Kṛṣṇa mein (2.42.23). "अकेला राजा दुर्योधन, और सुबल का पुत्र शकुनि, उस दिव्य सभा में रह गए" (2.42.60). 9 scene, 5:00, 21 lines, 102 pāda. Naya set `LOC_RAJASUYA` (A29.6 aur S35 bhi wahan). Production `P1C06` S36 → S36–S44; purane S37–S39 ab S45–S47; trailer refs S45/S46.
+
+**Agla kadam:** A31 (maya-sabhā ka bhram aur shadyantra; Sabhā 2.43–; 2:38–2:43). Story Design: QUIET@158, HOOK@160, TURN@162; cards SA-05-01 se. Yeh `P1C06` S45 (pool, 1:45) aur shayad S46 (Śakuni, 3:00) ki jagah lega. Phir A32… film ke order mein.
 
 **आपकी तरफ़ से अभी बाकी:**
 - CE की उलझनें (दोनों Story Design फ़ाइलों का सेक्शन 7)।
@@ -210,7 +212,7 @@ The full trailer scene list for both films is in the private file `past_decision
 2. ⏭ Gemini reconciliation — **skipped** (19 Dec). Gemini only reviews drafts.
 3. ✅ Design registers (19 Dec).
 4. ✅ Story Design Document 1A/1B with a beat/drop map (19 Dec).
-5. ▶ **Screenplay:** Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. **A01–A29 are written** (19–22 Dec): 1A from 0:00 to 2:33, the whole first half, A17–A26 (the whole Ādi Parva) and A27–A29 (the Sabhā: Maya's hall, Jarāsaṃdha, the four quarters). The Captain locked the register (see 3.7). Next: A30, A31… in film order.
+5. ▶ **Screenplay:** Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. **A01–A30 are written** (19–22 Dec): 1A from 0:00 to 2:38, the whole first half, A17–A26 (the whole Ādi Parva) and A27–A30 (the Sabhā: Maya's hall, Jarāsaṃdha, the four quarters, Śiśupāla). The Captain locked the register (see 3.7). Next: A31, A32… in film order.
 6. Fact-check index, then the QR verification video.
 7. Trailer script v1, second by second.
 
@@ -256,14 +258,14 @@ The full trailer scene list for both films is in the private file `past_decision
 | Scene spines, 716 cards, every verse covered | `01_Research/04_Scene_Spine_P01-04/` + `check_coverage.py` | Done |
 | Design registers: characters and ages, props/chariots/banners, sets, creatures, reusable kits, generated reuse lists | `05_Design_Registers_P01-04/` + `tools/build_registers.py` | Done |
 | Story Design Document 1A/1B: sequences, beat/drop maps, characters, mirrors, series tables, CE knots, not-shown lists | `06_Story_Design_P01-04/` + `tools/check_story.py` | Done |
-| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **Started:** A01–A29 (0:00–2:33: the first half, then A17–A29) |
+| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **Started:** A01–A30 (0:00–2:38: the first half, then A17–A30) |
 
 ### 5. Next step: the screenplay
 
 The Story Design Documents are done, and the Captain confirmed the lengths and the long Nala and Rāma mirrors (19 Dec 2026). A04 was written first as the tone sample; then A01, A02, A03, A05, A06, A07, A08, A09, A10, A11, A12, A13, A14, A15, A16, A17, A18, A19, A20, A21, A22, A23, A24 and A25. 1A is written from 0:00 to 2:13 (the INTERVAL, then A17–A18).
 
 1. **The tone is locked** (3.7): register B, and the one Sanskrit line is the vow.
-2. **Write the rest of 1A in film order:** A30, A31… One file per sequence, in the same shape as A01–A29:
+2. **Write the rest of 1A in film order:** A31, A32… One file per sequence, in the same shape as A01–A30:
    - the screenplay;
    - a table showing where each verse of its range is used;
    - the fact-check index of its spoken lines;
@@ -522,7 +524,15 @@ done
    - **App. numbers in the cards can be mixed up:** SA-04-01 gave App. 17 as Ghaṭotkaca's journey; that is App. 15. Read the App. text before citing it.
    - **A montage still speaks only CE:** each quarter keeps one CE line at its heart; the lists of peoples are shown in ACTION. A 2-minute sequence held 12 lines at 67%.
    - **A changed scene can empty a location from a part:** removing the old digvijaya shot left `LOC_HIMALAYA` unused in P1; the audit showed it, and its PARTS became P2,P3.
-   - **For A30:** `P1C06` S36 (Rājasūya and Śiśupāla, 3:15) holds 2.33–2.42. Story Design: HOOK@154 Śiśupāla's "a dog eating the oblation" (2.34.19); HOOK@155 the insults; SET@157. Read SA-04-04..12 against the CE and the star passages *0349 on; check S36's lines against the CE (the old production has paraphrase lines and "a hundred offences" counted aloud, which the Story Design marks as not CE). Where the Rājasūya is held (the CE's *devayajana* and *sadas*, 2.30.37; 2.31.25) vs `LOC_MAYA_SABHA`: decide from the CE.
+   - **For A30 (done 22 Dec):** `P1C06` S36 (Rājasūya and Śiśupāla, 3:15) holds 2.33–2.42. Story Design: HOOK@154 Śiśupāla's "a dog eating the oblation" (2.34.19); HOOK@155 the insults; SET@157. Read SA-04-04..12 against the CE and the star passages *0349 on; check S36's lines against the CE (the old production has paraphrase lines and "a hundred offences" counted aloud, which the Story Design marks as not CE). Where the Rājasūya is held (the CE's *devayajana* and *sadas*, 2.30.37; 2.31.25) vs `LOC_MAYA_SABHA`: decide from the CE.
+
+37. **More from A30 (22 Dec):**
+   - **Where a scene happens is a fact too:** the arghya is in the inner altar on the day of consecration (2.33.1–9), and Śiśupāla walks out of the sadas (2.34.23). The old production put it in Maya's hall. A new set (`LOC_RAJASUYA`) was made and A29's last scene moved there.
+   - **One word can name two people:** `sātvatīputra` is Kṛṣṇa at 2.35.8 and Śiśupāla at 2.42.6. A line that could be heard either way is not spoken.
+   - **Names the CE does not give here stay out:** Śiśupāla's mother and son are unnamed in 2.40 and 2.42.31; the names come from stars and later books.
+   - **A "count" is often a star:** the hundred offences are promised in 2.40.22, but the counting and "the hundred are full" are *0397–*0401 (also in Ganguli XLIV). Read the star text before writing a climax.
+   - **Production shots: at most 8 s per generation;** a longer shot is split or written as 8×2, and each scene's SEC sum matches its length.
+   - **For A31:** Ganguli XLV is App. I No. 30 (Vyāsa's prophecy), not CE; Ganguli XLVI starts at 2.43. Draupadī does not laugh in the CE (2.43). Duryodhana's own telling of who laughed (2.46.30) is his memory. `P1C06` S45 (the pool, 1:45) and S46 (Śakuni's plan, 3:00) hold 2.43–2.51: check their lines and the trailer's pool and Śakuni shots (TRL01 shots 13–16, and the S46 L04 voice) against the CE.
 
 ### 9. Private files (not in this public repo)
 
