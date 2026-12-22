@@ -1,4 +1,4 @@
-# P1C05 · अग्निकन्या — भाग १, अध्याय ५ (≈97:55 – 134:40)
+# P1C05 · अग्निकन्या — भाग १, अध्याय ५ (≈97:55 – 137:40)
 **Logline:** "Mare hue" Pāṇḍav jungle mein rākṣasoṁ se ladte hain, ek nagari ko bachate hain, aur ek kahani sunte hain — aag se janmi ek kanya ki. Phir woh kanya unki ho jaati hai — paanchon ki. Indraprastha banta hai, ek niyam banta hai, aur Arjuna barah saal ke liye nikalta hai… Subhadrā ko lekar lautne ke liye.
 **Chapter hook (end):** Yamunā ke kinare aag jaisa ek brāhmaṇ — *"mujhe bhojan do."*
 
@@ -528,82 +528,237 @@
 
 ---
 
-## P1C05S21 · EXT. KĀMPILYA ARENA — DAY — THE SVAYAṀVARA · ⏱ 2:00
-- **LOC:** LOC_SVAYAMVARA_ARENA (day)
-- **CAST:** DHD_A, DRP_A, DRU_B, KRS_A, BAL_A, KRN_B, SHL_A, YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C, X_KING, X_BRAHMIN
-- **CE:** 1.176–1.178 (target 1.176.10–11, 34; recognition 1.178.8–10; kings fail 1.178.15–17)
-- **HOOK:** Bheed mein ek saanwla purush paanch "brāhmaṇon" ko pehchaan leta hai.
-- **MUSIC:** MUS_P1C05_F (royal procession; THM_KRISHNA almost subliminal)
-- **AMB:** SFX_CROWD_ROAR
+## P1C05S21 · EXT. THE ROAD SOUTH — DAY — THE BRĀHMAṆAS' NEWS · ⏱ 0:55
+- **LOC:** LOC_SAL_FOREST (day; the road south to Pañcāla, forests and lakes)
+- **CAST:** YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C, KUN_C, BRO_A, BRY_A, X_BRAHMIN, VYA_B
+- **CE:** 1.175.1–20; 1.176.1–5 (NOT CE: "the Pārthas with matted hair" *1803; the brāhmaṇas on the road repeated after 1.157, App. I.96)
+- **HOOK:** Raah ke brāhmaṇ kehte hain: "kya pata, Kṛṣṇā tum mein se kisi ko var le."
+- **MUSIC:** MUS_P1C05_F (the road to Kāmpilya)
+- **AMB:** SFX_AMB_FOREST_DAY
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8×2 | T2V | — | slow tilt up | high above the arena a golden target behind a rotating aerial machine with a small aperture; beneath, a stiff bow and five arrows | — | machine creak |
-| 02 | 8 | F2V | DHD_A | MS, announcing to the kings | the condition | L01 | — |
-| 03 | 8 | ING | DRP_A, DRU_B, X_KING | wide | Draupadī enters with a garland; kings of every land; ash-covered "brahmins" among the brahmins | — | SFX_CROWD_ROAR |
-| 04 | 8 | F2V | KRS_A, BAL_A | MCU — dark, calm, in yellow, beside a giant | Kṛṣṇa's eyes find five men "like fires under ash" | — | — |
-| 05 | 8 | F2V | KRS_A, BAL_A | two-shot | — | L02 | MUS_P1C05_F (THM_KRISHNA hint) |
-| 06 | 8×2 | ING | X_KING | montage, STY_ACTION | king after king strains — the bow kicks back — kings thrown in the dust, armlets crushed | — | groans |
-| 07 | 8 | ING | KRN_B, SHL_A | MS | even Karṇa and Śalya cannot | L03 | — |
+| 01 | 6 | ING | KUN_C, YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C, BRO_A, BRY_A, X_BRAHMIN | wide, a forest road by day: bands of brāhmaṇas walking south; the five and their mother fall in with them | — | L01 | — |
+| 02 | 4 | F2V | YUD_C | MCU | — | L02 | — |
+| 03 | 12 | F2V | BRO_A, BRY_A | MS walking: the old brāhmaṇa talks, the young one grins at Bhīma | — | L03 | — |
+| 04 | 4 | F2V | BHM_C | MCU: a slow smile at "wrestling" | — | — | — |
+| 05 | 4 | F2V | YUD_C | MCU | — | L04 | — |
+| 06 | 8 | ING | VYA_B, YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C, KUN_C | wide: Dvaipāyana on the road; they honour him; he gives leave | — | — | — |
+| 07 | 8 | T2V | — | aerial, slow: forests and lakes, the road winding to Pañcāla | they go slowly, stopping here and there | — | birds |
 
 **DIALOGUE**
-- L01 · DHD_A · VOX_33 · [loud] जो इस धनुष को चढ़ाकर, यंत्र के छिद्र से पाँच बाण लक्ष्य पर पहुँचाए — कुल, रूप और बल से योग्य — मेरी बहन कृष्णा उसकी पत्नी होगी। {CE 1.176.34–35}
-- L02 · KRS_A · VOX_13 · [quiet, amused] भैया… वह युधिष्ठिर। वह भीम। वह जिष्णु। और वे दोनों — यमल। {CE 1.178.10}
-- L03 · VAI_A (V.O.) · VOX_00 · कर्ण, शल्य — जो धनुर्वेद में विश्वविख्यात थे — वे भी वह धनुष न चढ़ा सके। {CE 1.179.4}
+- L01 · BRO_A · VOX_U10 · आप कहाँ जाएँगे? कहाँ से आ रहे हैं? {CE 1.175.3}
+- L02 · YUD_C · VOX_05 · हम सगे भाई हैं, माँ के साथ चलते हैं; एकचक्रा से आए हैं। {CE 1.175.4}
+- L03 · BRO_A · VOX_U10 · [eager] आज ही पांचाल चलो: द्रुपद के घर बड़ा स्वयंवर होगा। …यज्ञसेन की बेटी, वेदी के बीच से जन्मी, कमल-पत्र जैसी आँखें… जिसकी नील कमल-सी गंध कोस भर तक जाती है। …तुम सब देवताओं-से सुंदर हो: क्या पता, कृष्णा तुममें से किसी को वर ले। और यह तुम्हारा बलवान भाई, कुश्ती में बहुत धन जीत ले। {CE 1.175.5, 7, 10, 18–19}
+- L04 · YUD_C · VOX_05 · हम आप सबके साथ चलेंगे, उस कन्या का स्वयंवर देखने। {CE 1.175.20}
 
 ---
 
-## P1C05S22 · EXT. ARENA — THE BRAHMIN — ELEVATION #5 · ⏱ 2:00
+## P1C05S22 · INT. POTTER'S WORKSHOP, KĀMPILYA — DAY — UNKNOWN · ⏱ 0:15
+- **LOC:** LOC_POTTER_HUT (day)
+- **CAST:** YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C, KUN_C
+- **CE:** 1.176.6–7
+- **MUSIC:** MUS_P1C05_F (quiet)
+- **AMB:** SFX_AMB_CITY
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 6 | ING | YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C, KUN_C | wide: a potter's workshop, the wheel, clay pots; begging bowls set down | — | L01 | far drums from the city |
+| 02 | 6 | F2V | KUN_C | MCU, by the hearth | — | — | — |
+
+**DIALOGUE**
+- L01 · VAI_A (V.O.) · VOX_00 · नगर और छावनी देखकर, पांडव एक कुम्हार की शाला में ठहरे; ब्राह्मणों की तरह भिक्षा लाते। और किसी ने उन वीरों को नहीं पहचाना। {CE 1.176.6–7}
+
+---
+
+## P1C05S23 · INT. DRUPADA'S HALL, KĀMPILYA — DAY — THE BOW · ⏱ 0:30
+- **LOC:** LOC_KAMPILYA (day; Drupada's hall)
+- **CAST:** DRU_B, DUR_C, KRN_B, X_KING, X_BRAHMIN
+- **CE:** 1.176.8–14 (NOT CE: Drupada's fear of Bhīṣma and Droṇa *1806–*1807; Śaṃkara's boon *1808; the bow "Kiṃdhura" *1809)
+- **HOOK:** Drupada ke mann mein ek hi naam hai, jo woh kisi se nahi kehta.
+- **MUSIC:** MUS_P1C05_F
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 8 | F2V | DRU_B | MCU, alone in his hall | — | L01 | — |
+| 02 | 6 | T2V | — | slow push: craftsmen finish a huge, hard bow; an aerial device is hoisted; a golden target catches the sun | — | — | forge fire |
+| 03 | 8 | F2V | DRU_B | MS, to the heralds | — | L02 | — |
+| 04 | 6 | ING | DUR_C, KRN_B, X_KING, X_BRAHMIN | wide at the gate: kings and brāhmaṇas arriving; Duryodhana with the Kurus, Karṇa beside him | Drupada honours the kings | — | SFX_CROWD_ROAR |
+
+**DIALOGUE**
+- L01 · VAI_A (V.O.) · VOX_00 · यज्ञसेन के मन में सदा यही कामना थी: 'कृष्णा किरीटी पांडव को दूँ।' पर यह बात वह किसी से नहीं कहता था। {CE 1.176.8}
+- L02 · DRU_B · VOX_32 · [proclaiming] जो इस धनुष को चढ़ाए, और चढ़े धनुष से, इन बाणों से, यंत्र को पार कर, लक्ष्य को बेधे: वही मेरी बेटी को पाएगा। {CE 1.176.11}
+
+---
+
+## P1C05S24 · EXT. KĀMPILYA ARENA — DAY SIXTEEN — THE BOW, THE TARGET, THE NAMES · ⏱ 1:15
+- **LOC:** LOC_SVAYAMVARA_ARENA (day; the sixteenth day)
+- **CAST:** DRP_A, DHD_A, DRU_B, X_KING, X_BRAHMIN, KRS_A, BAL_A, DUR_C, KRN_B, SHL_A, YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C
+- **CE:** 1.176.15–36; 1.177 (NOT CE: Draupadī's toilette App. I.98; Dhṛṣṭadyumna taking her arm *1813; "Karṇa with his son Vṛṣasena" *1819; Śiśupāla and Jarāsaṃdha *1821; "seven-storied houses" (Ganguli))
+- **HOOK:** "Yeh dhanush hai, yeh lakshya, yeh baan."
+- **MUSIC:** MUS_P1C05_F (royal pageant; silence at the purohita)
+- **SFX:** SFX_CROWD_ROAR, SFX_SACRIFICE_FIRE
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 8×2 | T2V | — | crane, slow: the enclosure northeast of the city; wall, moat, gates; a many-coloured canopy; white mansions like Kailāsa peaks with golden lattices; aguru smoke | — | — | hundreds of instruments |
+| 02 | 6 | ING | X_KING, KRS_A, BAL_A, DUR_C, KRN_B, SHL_A | wide: the kings seated in the mansions, vying; the people on high platforms | — | — | SFX_CROWD_ROAR |
+| 03 | 4 | ING | YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C, X_BRAHMIN | MS: the five among the brāhmaṇas, looking at Drupada's wealth | — | — | — |
+| 04 | 6 | ING | X_KING | time-lapse of days: gems given, actors and dancers | — | — | — |
+| 05 | 8 | F2V | DRP_A | low, slow: Draupadī comes down into the arena, bathed, adorned, a golden vessel in her hands | — | — | MUS swell |
+| 06 | 6 | ING | X_BRAHMIN | MS: the Somakas' purohita pours ghee into the fire; at his raised hand every instrument stops | — | — | SFX_SACRIFICE_FIRE, then silence |
+| 07 | 10 | F2V | DHD_A | MS, centre of the arena, a voice like cloud | — | L01 | — |
+| 08 | 12 | F2V | DHD_A, DRP_A, X_KING | MS over Draupadī's shoulder, then the faces as he names them | — | L02 | — |
+
+**DIALOGUE**
+- L01 · DHD_A · VOX_33 · [loud] यह धनुष है, यह लक्ष्य, ये बाण: सुनें सब राजा! यंत्र के छिद्र से पार कर, लक्ष्य तक पाँच बाण पहुँचाओ। जो कुल, रूप और बल से युक्त, यह कठिन काम करे, आज मेरी यह बहन कृष्णा उसकी पत्नी होगी: मैं झूठ नहीं कहता। {CE 1.176.34–35}
+- L02 · DHD_A · VOX_33 · दुर्योधन, दुःशासन, विकर्ण… ये और बहुत-से धृतराष्ट्र-पुत्र, कर्ण के साथ, तुम्हारे लिए आए हैं। …गांधारराज के पुत्र शकुनि… अश्वत्थामा और भोज… विराट… पौंड्रक वासुदेव, भगदत्त… मद्रराज शल्य… सोमदत्त, अपने पुत्रों भूरि, भूरिश्रवा और शल के साथ… संकर्षण, वासुदेव… सात्यकि, कृतवर्मा… सिंधु का जयद्रथ… ये और बहुत-से राजा, भद्रे, तुम्हारे लिए आए हैं। जो इस लक्ष्य को बेधे, शुभे, आज उसे वरना। {CE 1.177.1, 4–6, 8, 12–14, 16–17, 19, 21–22}
+
+---
+
+## P1C05S25 · EXT. ARENA — FIRES UNDER ASH — THE KINGS FAIL · ⏱ 1:00
 - **LOC:** LOC_SVAYAMVARA_ARENA (day)
-- **CAST:** ARJ_C, BRO_A, BRY_A, DRP_A, YUD_C, NAK_C, SAH_C, X_BRAHMIN, X_KING
-- **CE:** 1.179.1–22 (NOT CE: Karṇa stringing the bow; Draupadī rejecting a sūta, *1827)
-- **MUSIC:** MUS_P1C05_G (THM_ARJUNA payoff — five beats)
+- **CAST:** X_KING, KRS_A, BAL_A, YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C, DRP_A, KRN_B, SHL_A
+- **CE:** 1.178.1–18; 1.179.4 (NOT CE: the named list of those who tried *1824; Karṇa strings the bow and Draupadī refuses a sūta *1827; Śiśupāla, Jarāsaṃdha, Śalya falling *1828–*1834)
+- **HOOK:** Bheed mein ek saanwla purush paanch "brāhmaṇon" ko pehchaan leta hai.
+- **MUSIC:** MUS_P1C05_F (THM_KRISHNA almost subliminal)
+- **SFX:** SFX_DIVINE_DRUMS, SFX_FLOWER_FALL, SFX_HAHAKARA
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 6 | ING | X_KING | wide: the young kings spring from their seats like rutting elephants | — | L01 | SFX_CROWD_ROAR |
+| 02 | 6 | T2V | — | tilt up: the sky fills with vimānas in cloud; divine flowers drift down | gods, ṛṣis, gandharvas and apsarases gather | — | SFX_DIVINE_DRUMS, SFX_FLOWER_FALL |
+| 03 | 4 | ING | KRS_A, BAL_A | wide: the two among the Vṛṣṇis, watching | — | — | — |
+| 04 | 8 | F2V | KRS_A | MCU — dark, calm: his eyes find five men among the brāhmaṇas, "like fires under ash" | — | L02 | MUS_P1C05_F (THM_KRISHNA hint) |
+| 05 | 4 | F2V | BAL_A | MCU: he looks slowly, then at Kṛṣṇa, pleased | — | — | — |
+| 06 | 4 | ING | YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C, DRP_A | MS: the five look at Draupadī; one glance | — | — | — |
+| 07 | 8×2 | ING | X_KING, KRN_B, SHL_A | montage, STY_ACTION: king after king strains; the bow kicks back and throws them; armlets and earrings broken; Karṇa and Śalya among them | — | L03 | SFX_HAHAKARA |
+| 08 | 4 | F2V | ARJ_C | MCU among the brāhmaṇas: he decides | — | — | silence |
+
+**DIALOGUE**
+- L01 · X_KING · VOX_CROWD · [shouting] कृष्णा मेरी है! {CE 1.178.3}
+- L02 · VAI_A (V.O.) · VOX_00 · मतवाले गजराजों जैसे, राख में ढकी आग जैसे उन पार्थों को देखकर, यदुवीर सोच में पड़ा। उसने राम को बताया: युधिष्ठिर, भीम, जिष्णु, और दोनों वीर यमल। राम ने धीरे-धीरे उन्हें देखा, और प्रसन्न मन से जनार्दन की ओर। {CE 1.178.9–10}
+- L03 · VAI_A (V.O.) · VOX_00 · वे राजा, एक-एक कर, कृष्णा के लिए पराक्रम करते रहे; पर उस कठोर धनुष को बल से भी न चढ़ा सके। धनुष के झटके से गिरे, भूमि पर पड़े, वे दीन दिखे। …कृष्णा की आशा छोड़, राजाओं का मंडल दुखी हो गया। {CE 1.178.15–17}
+
+---
+
+## P1C05S26 · EXT. ARENA — THE BRĀHMAṆA — ELEVATION #5 · ⏱ 1:25
+- **LOC:** LOC_SVAYAMVARA_ARENA (day)
+- **CAST:** ARJ_C, BRO_A, BRY_A, X_BRAHMIN, DRU_B, X_KING
+- **CE:** 1.179.1–20 (NOT CE: Rāma Jāmadagnya and Agastya *1841; "bowing to Īśāna, thinking of Kṛṣṇa" *1846; the list of kings who failed *1847)
+- **MUSIC:** MUS_P1C05_G (THM_ARJUNA payoff, five beats)
 - **SFX:** SFX_GANDIVA_TWANG, SFX_ARROW_VOLLEY, SFX_FLOWER_FALL, SFX_CROWD_ROAR
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | ARJ_C, X_BRAHMIN | MS — a lean youth rises among the brahmins; they shake their deerskins and shout | — | shouting |
-| 02 | 8×2 | F2V | BRO_A, BRY_A | alternating MCUs | the whispering brahmins | L01–L02 | — |
-| 03 | 8 | F2V | ARJ_C | low angle | he stands by the bow like a mountain; walks around it clockwise, bows his head | — | silence |
-| 04 | 6 | F2V | ARJ_C | 120 fps | he strings it in the blink of an eye | — | SFX_GANDIVA_TWANG (lighter variant) |
-| 05 | 8 | F2V | ARJ_C | 120 fps, low | five arrows — shht-shht-shht-shht-shht — the target drops through the aperture to the ground | — | SFX_ARROW_VOLLEY (five) |
-| 06 | 8 | ING | ARJ_C, X_BRAHMIN | wide | a roar in the sky and the arena; flowers fall on his head; drums | — | SFX_FLOWER_FALL, SFX_CROWD_ROAR |
-| 07 | 6 | ING | YUD_C, NAK_C, SAH_C | MS | in the noise Yudhiṣṭhira quietly takes the twins and slips away | — | — |
-| 08 | 8 | F2V | DRP_A, ARJ_C | MS | Draupadī, smiling, walks down with a white garland | L03 | MUS swell |
+| 01 | 6 | ING | ARJ_C, X_BRAHMIN | MS: a lean youth rises among the brāhmaṇas; they shout, shaking their deerskins | — | — | shouting |
+| 02 | 8×2 | F2V | BRO_A | MCU, anxious | the whispering brāhmaṇas | L01 | — |
+| 03 | 8×2 | F2V | BRY_A | MCU, excited | — | L02 | — |
+| 04 | 8 | F2V | ARJ_C | low angle: he stands by the bow like a mountain; walks round it, keeping it to his right; lowers his head; lifts it | — | — | all sound falls away |
+| 05 | 6 | F2V | ARJ_C | 120 fps: he strings it in the blink of an eye | — | L03 | SFX_GANDIVA_TWANG (lighter variant) |
+| 06 | 8 | F2V | ARJ_C | 120 fps, low: five arrows through the opening of the device; the golden target drops through to the dust | — | — | SFX_ARROW_VOLLEY (five) |
+| 07 | 8 | ING | ARJ_C, X_BRAHMIN | wide: a roar in the sky and the arena; flowers fall on his head; cloths waved; bards sing | — | — | SFX_FLOWER_FALL, SFX_CROWD_ROAR |
+| 08 | 6 | F2V | DRU_B | MCU, pleased; a sign to his captains | — | L04 | — |
 
 **DIALOGUE**
-- L01 · BRO_A · VOX_U10 · [anxious whisper] जिस धनुष को कर्ण और शल्य जैसे बलवान, धनुर्वेद-परायण राजा न झुका सके — उसे यह अनाड़ी लड़का? राजाओं में ब्राह्मणों की हँसी होगी — रोको इसे! {CE 1.179.4–6}
-- L02 · BRY_A · VOX_U11 · [excited] देखो इसके कंधे, हाथी की सूँड़ जैसी भुजाएँ… धैर्य में हिमालय… यह कर सकता है। {CE 1.179.9–10}
-- L03 · VAI_A (V.O.) · VOX_00 · और याज्ञसेनी — मुस्कुराती हुई — श्वेत माला लेकर उसके पास गई। {CE 1.179.22}
+- L01 · BRO_A · VOX_U10 · [anxious] कर्ण और शल्य जैसे, जगत-प्रसिद्ध, बलवान, धनुर्वेद-परायण राजा जिसे झुका न सके, उसे अस्त्र न सीखा, बल में कहीं दुर्बल, यह बटु भर कैसे चढ़ाएगा, द्विजो? राजाओं में ब्राह्मणों की हँसी होगी। …रोको इसे; अच्छा है, यह न जाए। {CE 1.179.4–7}
+- L02 · BRY_A · VOX_U11 · [excited] यह युवक सुंदर है: गजराज की सूँड़ जैसी भुजाएँ, भरे कंधे, धैर्य में हिमालय जैसा। …इसके उत्साह से लगता है, यह कर सकता है; असमर्थ होता तो खुद न जाता। ऐसा कोई काम नहीं, जो ब्राह्मण न कर सकें। …ब्राह्मण दुर्बल दिखें, पर ब्रह्मतेज से बलवान हैं। ब्राह्मण का अपमान नहीं करना चाहिए। {CE 1.179.9–13}
+- L03 · VAI_A (V.O.) · VOX_00 · उसने पलक झपकते धनुष चढ़ा दिया; पाँच बाण लिए; लक्ष्य बेध दिया: और वह छिद्र से होकर भूमि पर गिरा। {CE 1.179.16}
+- L04 · VAI_A (V.O.) · VOX_00 · उसे देखकर द्रुपद प्रसन्न हुआ, और सेना सहित पार्थ की सहायता करनी चाही। {CE 1.179.20}
 
 ---
 
-## P1C05S23 · EXT. ARENA YARD — THE KINGS' BRAWL · ⏱ 2:00
+## P1C05S27 · EXT. ARENA — THE WHITE GARLAND · ⏱ 0:25
 - **LOC:** LOC_SVAYAMVARA_ARENA (day)
-- **CAST:** KRN_B, ARJ_C, SHL_A, BHM_C, KRS_A, X_KING, X_BRAHMIN
-- **CE:** 1.180–1.181
-- **HOOK:** Do bhai pehli baar aamne-saamne — aur ek doosre ko nahi pehchante.
-- **MUSIC:** MUS_P1C05_H
-- **SFX:** SFX_ARROW_VOLLEY, SFX_BONE_CRACK
+- **CAST:** YUD_C, NAK_C, SAH_C, DRP_A, ARJ_C, X_BRAHMIN
+- **CE:** 1.179.21–23 (NOT CE: the garland thrown on his neck *1850, *1852–*1854; "a white robe" (Ganguli))
+- **MUSIC:** MUS_P1C05_G (swell)
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | X_KING | wide | the kings charge | L01 | — |
-| 02 | 8×2 | ING | KRN_B, ARJ_C | STY_ACTION | Karṇa comes at Arjuna like a bull-elephant; three arrows stagger him; a blinding exchange | — | SFX_ARROW_VOLLEY |
-| 03 | 8×2 | F2V | KRN_B, ARJ_C | alternating MCUs, breathing hard | the question and the answer | L02–L03 | — |
-| 04 | 6 | F2V | KRN_B | CU | Karṇa withdraws, deeming brahmin-power unconquerable | — | — |
-| 05 | 8 | ING | BHM_C, SHL_A | STY_ACTION | Bhīma and Śalya trade fists and knees; Bhīma lifts the king overhead and throws him — and does not kill him; the brahmins laugh | — | SFX_BONE_CRACK |
-| 06 | 8 | ING | KRS_A, X_KING | MS | Kṛṣṇa walks between the factions and talks the kings down | L04 | — |
+| 01 | 6 | ING | YUD_C, NAK_C, SAH_C | MS: in the noise, Yudhiṣṭhira quietly takes the twins and slips away | — | — | — |
+| 02 | 10 | F2V | DRP_A, ARJ_C | MS, slow: Draupadī, smiling slightly, walks to him with the white garland | — | L01 | MUS swell |
+| 03 | 4 | F2V | DRP_A, ARJ_C | two-shot: she stands before him, the garland in her hands; cut | — | — | — |
 
 **DIALOGUE**
-- L01 · X_KING · VOX_CROWD · [angry] स्वयंवर क्षत्रियों का है — ब्राह्मण का वरण में अधिकार नहीं! यदि यह कन्या हममें से किसी को नहीं चाहती — तो इसे आग में डालकर अपने राज्यों को चलें! {CE 1.180.6–7}
-- L02 · KRN_B · VOX_09 · [panting, impressed] प्रसन्न हूँ, विप्रश्रेष्ठ… क्या तुम साक्षात् धनुर्वेद हो? या परशुराम? या इंद्र? या विष्णु? क्रोध में मुझसे इंद्र या किरीटी पांडव के सिवा कोई नहीं लड़ सकता। {CE 1.181.15–18}
-- L03 · ARJ_C · VOX_07 · न धनुर्वेद हूँ, न परशुराम। ब्राह्मण हूँ — गुरु की कृपा से ब्रह्म और पुरंदर अस्त्रों में पारंगत। स्थिर रहो। {CE 1.181.19–20}
-- L04 · KRS_A · VOX_13 · [calm, persuasive] यह कन्या धर्म से जीती गई है, राजाओ। युद्ध बंद करो। {CE 1.181.32}
+- L01 · VAI_A (V.O.) · VOX_00 · लक्ष्य बिंधा देखकर, और पार्थ को इंद्र जैसा देखकर, कृष्णा ने श्वेत वरमाला ली, और मुस्कुराती हुई कुंती-पुत्र के पास गई। …रंगभूमि में जीतकर, द्विजों से पूजित, वह उसे लेकर निकला; और उसकी पत्नी उसके पीछे चली। {CE 1.179.22–23}
 
 ---
 
-## P1C05S24 · INT. POTTER'S HUT — NIGHT · ⏱ 0:45
+## P1C05S28 · EXT. ARENA — "THROW HER IN THE FIRE" — BHĪMA'S TREE · ⏱ 1:15
+- **LOC:** LOC_SVAYAMVARA_ARENA (day)
+- **CAST:** X_KING, DRU_B, X_BRAHMIN, BHM_C, ARJ_C, KRS_A, BAL_A
+- **CE:** 1.180.1–22 (NOT CE: "he plants the tree and cuts it down when it fruits" *1856; Bhīma's taunt *1859; Balarāma's "come and fight" *1862)
+- **HOOK:** Kṛṣṇa ki pehli line: "yeh Arjuna hai, yadi main Vāsudeva hoon."
+- **MUSIC:** MUS_P1C05_H
+- **SFX:** SFX_CROWD_ROAR, SFX_TIMBER_GROAN
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 12 | ING | X_KING | wide: the kings look at one another, then shout | — | L01 | SFX_CROWD_ROAR |
+| 02 | 8 | ING | X_KING, DRU_B, X_BRAHMIN | MS: the kings rush with weapons; Drupada, afraid, goes to the brāhmaṇas for refuge | — | — | — |
+| 03 | 10 | ING | BHM_C, ARJ_C | low, STY_ACTION: Bhīma tears up a tree with both arms, strips its leaves, stands by Arjuna like Yama with his staff | — | — | SFX_TIMBER_GROAN |
+| 04 | 8×3 | F2V | KRS_A, BAL_A | two-shot, then MCU Kṛṣṇa, quiet, sure | — | L02 | — |
+| 05 | 6 | F2V | BAL_A | MCU, pleased | — | L03 | — |
+
+**DIALOGUE**
+- L01 · X_KING · VOX_CROWD · [angry] हमें लाँघकर, तिनका समझकर, यह द्रौपदी को एक ब्राह्मण को देना चाहता है! …वरण में ब्राह्मणों का अधिकार नहीं; स्वयंवर क्षत्रियों का है। …यदि यह कन्या यहाँ किसी को नहीं चाहती, तो इसे आग में डालकर अपने राज्यों को चलें! {CE 1.180.2, 6–7}
+- L02 · KRS_A · VOX_13 · [quiet, amused] मतवाले साँड़ की चाल से चलता, ताड़ जितना बड़ा धनुष खींचता: यह अर्जुन है, इसमें कोई संदेह नहीं, यदि मैं वासुदेव हूँ, संकर्षण। …पेड़ उखाड़कर राजाओं की ओर मुड़ा, वह वृकोदर है। …कमल-नयन, सिंह-सी चाल, विनीत, जो पहले चला गया: वह धर्मराज है। …और कार्तिकेय जैसे वे दो कुमार, अश्विनों के पुत्र। मैंने सुना था, वे लाक्षागृह की आग से बच निकले थे। {CE 1.180.18–21}
+- L03 · BAL_A · VOX_71 · मैं प्रसन्न हूँ: भाग्य से हमारी बुआ पृथा, कुरुश्रेष्ठों के साथ, बच गईं। {CE 1.180.22}
+
+---
+
+## P1C05S29 · EXT. ARENA — KARṆA AGAINST THE "BRĀHMAṆA" · ⏱ 1:35
+- **LOC:** LOC_SVAYAMVARA_ARENA (day)
+- **CAST:** BRO_A, X_BRAHMIN, ARJ_C, BHM_C, KRN_B, SHL_A, DUR_C, X_KING, KRS_A, DRP_A
+- **CE:** 1.181.1–36 (NOT CE: Duryodhana against Yudhiṣṭhira, the twins' fights *1866, App. I.99; "who are you, Arjuna or Pinākin?" *1868; "brāhmaṇas must be protected" (Ganguli))
+- **HOOK:** Do bhai pehli baar aamne-saamne — aur ek doosre ko nahi pehchante.
+- **MUSIC:** MUS_P1C05_H
+- **SFX:** SFX_ARROW_VOLLEY, SFX_BONE_CRACK, SFX_CROWD_ROAR
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | F2V | BRO_A, X_BRAHMIN | MS: brāhmaṇas shaking deerskins and water-pots | — | L01 | — |
+| 02 | 8 | F2V | ARJ_C | MCU, laughing a little | — | L02 | — |
+| 03 | 8×2 | ING | KRN_B, ARJ_C, BHM_C, SHL_A, DUR_C, X_KING | STY_ACTION: Karṇa comes at Arjuna like a bull-elephant; Śalya at Bhīma; three arrows stagger Karṇa; a blinding exchange | — | L03–L04 | SFX_ARROW_VOLLEY |
+| 04 | 8×2 | F2V | KRN_B | MCU, breathing hard, impressed | — | L05 | — |
+| 05 | 12 | F2V | ARJ_C | MCU | — | L06 | — |
+| 06 | 4 | F2V | KRN_B | CU: he lowers his bow and turns back, believing brāhmaṇa-power unconquerable | — | — | — |
+| 07 | 8 | ING | BHM_C, SHL_A | STY_ACTION: fists and knees; Bhīma lifts Śalya overhead and throws him, and does not kill him; the brāhmaṇas laugh | — | — | SFX_BONE_CRACK |
+| 08 | 8 | ING | X_KING, BHM_C | wide: the kings close round Bhīma, uneasy | — | L07 | — |
+| 09 | 4 | F2V | KRS_A | MS between the kings | — | L08 | — |
+| 10 | 4 | ING | BHM_C, ARJ_C, DRP_A, X_BRAHMIN | wide: covered by deerskin-clad brāhmaṇas, the two push out through the crowd, wounded; Kṛṣṇā behind | — | — | SFX_CROWD_ROAR |
+
+**DIALOGUE**
+- L01 · BRO_A · VOX_U10 · डरो मत; हम शत्रुओं से लड़ेंगे। {CE 1.181.1}
+- L02 · ARJ_C · VOX_07 · आप देखने वाले बनकर एक ओर खड़े रहें। मैं सीधे बाणों से इन्हें सैकड़ों में बिखेरकर रोक दूँगा, जैसे मंत्र विषधरों को। {CE 1.181.2–3}
+- L03 · ARJ_C · VOX_07 · [shouting] किए का जवाब देखो! {CE 1.181.12}
+- L04 · KRN_B · VOX_09 · [shouting] देखो मेरी भुजाओं का बल! {CE 1.181.12}
+- L05 · KRN_B · VOX_09 · [panting, impressed] विप्रश्रेष्ठ, युद्ध में तुम्हारी भुजाओं के बल से, तुम्हारे अटल धैर्य से, तुम्हारी अस्त्र-शिक्षा से, मैं प्रसन्न हूँ। क्या तुम साक्षात् धनुर्वेद हो, या राम, या इंद्र, या अच्युत विष्णु? …क्रोध में मुझसे, शचीपति के सिवा, या किरीटी पांडव के सिवा, कोई पुरुष नहीं लड़ सकता। {CE 1.181.15–16, 18}
+- L06 · ARJ_C · VOX_07 · न मैं धनुर्वेद हूँ, कर्ण, न प्रतापी राम। मैं ब्राह्मण हूँ, योद्धाओं में श्रेष्ठ। गुरु की शिक्षा से ब्राह्म और पौरंदर अस्त्रों में पक्का हूँ: आज तुम्हें जीतने खड़ा हूँ। वीर, स्थिर रहो। {CE 1.181.19–20}
+- L07 · X_KING · VOX_CROWD · वाह, ये ब्राह्मण-श्रेष्ठ! पता करो, कहाँ जन्मे, कहाँ रहते हैं। …राधा-पुत्र कर्ण से राम, द्रोण या कृप के सिवा, देवकी-पुत्र कृष्ण या फाल्गुन के सिवा, कौन लड़ सकता है? …ब्राह्मणों से यह युद्ध रोको; इन्हें जानकर, फिर लड़ेंगे। {CE 1.181.27–29, 31}
+- L08 · KRS_A · VOX_13 · [calm] यह धर्म से जीती गई है। {CE 1.181.32}
+
+---
+
+## P1C05S30 · INT. POTTER'S WORKSHOP — AFTERNOON — KUNTĪ WAITS · ⏱ 0:25
+- **LOC:** LOC_POTTER_HUT (afternoon)
+- **CAST:** KUN_C, ARJ_C, X_BRAHMIN
+- **CE:** 1.181.37–40
+- **MUSIC:** MUS_P1C05_I (a held worry)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 12 | F2V | KUN_C | MCU, alone at the door; the light moving | the begging time passes; no sons | L01 | — |
+| 02 | 8 | ING | ARJ_C, X_BRAHMIN | wide, late afternoon: Jiṣṇu comes in among brāhmaṇas, like the sun from cloud | — | L02 | — |
+
+**DIALOGUE**
+- L01 · KUN_C (V.O.) · VOX_04 · [thought, afraid] क्या धृतराष्ट्र के पुत्रों ने उन्हें पहचानकर मार दिया? या माया वाले घोर, पक्के बैरी राक्षसों ने? …क्या महात्मा व्यास का कहा भी उलटा हो गया? {CE 1.181.38–39}
+- L02 · VAI_A (V.O.) · VOX_00 · तब तीसरे पहर, बादलों से ढके सूरज जैसा, ब्राह्मणों से घिरा, जिष्णु भीतर आया। {CE 1.181.40}
+
+---
+
+## P1C05S31 · INT. POTTER'S HUT — NIGHT · ⏱ 0:45
 - **LOC:** LOC_POTTER_HUT (night)
 - **CAST:** BHM_C, ARJ_C, KUN_C, DRP_A
 - **CE:** 1.182.1–3
@@ -622,7 +777,7 @@
 
 ---
 
-## P1C05S25 · MONTAGE — KṚṢṆA'S VISIT, THE SPY, VYĀSA, FIVE WEDDINGS · ⏱ 2:15
+## P1C05S32 · MONTAGE — KṚṢṆA'S VISIT, THE SPY, VYĀSA, FIVE WEDDINGS · ⏱ 2:15
 - **LOC:** LOC_POTTER_HUT (night), LOC_KAMPILYA (day)
 - **CAST:** KRS_A, BAL_A, YUD_C, DHD_A, DRU_B, VYA_B, DRP_A, ARJ_D, BHM_D, NAK_D, SAH_D, YUD_D, DHM_A
 - **CE:** 1.183–1.191 (five-times boon repeated by Vyāsa 1.189.46)
@@ -646,7 +801,7 @@
 
 ---
 
-## P1C05S26 · EXT. KHĀṆḌAVAPRASTHA — INDRAPRASTHA RISES · ⏱ 1:15
+## P1C05S33 · EXT. KHĀṆḌAVAPRASTHA — INDRAPRASTHA RISES · ⏱ 1:15
 - **LOC:** LOC_KHANDAVAPRASTHA (construction time-lapse)
 - **CAST:** YUD_D, BHM_D, ARJ_D, NAK_D, SAH_D, DRP_B, KRS_A, X_CRAFTSMAN
 - **CE:** 1.192–1.199
@@ -662,10 +817,11 @@
 
 ---
 
-## P1C05S27 · INT. PĀṆḌAVA HALL — NIGHT — THE RULE (SHADOW PLAY) · ⏱ 1:15
+## P1C05S34 · INT. PĀṆḌAVA HALL — NIGHT — THE RULE (SHADOW PLAY) · ⏱ 1:15
 - **LOC:** LOC_INDRAPRASTHA_HALL (night)
 - **CAST:** NRD_A, YUD_D, BHM_D, ARJ_D, NAK_D, SAH_D, DRP_B
 - **CE:** 1.200–1.204 (the rule 1.204.27–29)
+- **HOOK:** Ek niyam banta hai: Draupadī ke saath baithe bhai ko jo dekhe, woh baarah saal van mein.
 - **MUSIC:** MUS_P1C05_L (shadow-puppet ensemble)
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
@@ -681,7 +837,7 @@
 
 ---
 
-## P1C05S28 · EXT./INT. ARMOURY — NIGHT — ARJUNA'S CHOICE · ⏱ 1:30
+## P1C05S35 · EXT./INT. ARMOURY — NIGHT — ARJUNA'S CHOICE · ⏱ 1:30
 - **LOC:** LOC_INDRAPRASTHA_HALL (night)
 - **CAST:** BRB_A, ARJ_D, YUD_D, DRP_B
 - **CE:** 1.205
@@ -702,7 +858,7 @@
 
 ---
 
-## P1C05S29 · MONTAGE — "बारह वर्ष" — ULŪPĪ, CITRĀṄGADĀ, THE FORDS · ⏱ 2:00
+## P1C05S36 · MONTAGE — "बारह वर्ष" — ULŪPĪ, CITRĀṄGADĀ, THE FORDS · ⏱ 2:00
 - **LOC:** LOC_GANGA_NIGHT (Gaṅgā at night), LOC_NAGA_PALACE (underwater-lit), LOC_MANALURA (day), LOC_TIRTHA_FORDS (day), LOC_PRABHASA (day)
 - **CAST:** ARJ_D, ULP_A, KRV_A, CTV_A, CTR_A, VRG_A, KRS_A, CR_CROCODILE
 - **CE:** 1.206–1.210 (Citrāṅgadā's bride-price 1.207.21–22; NOT CE: Ulūpī's water-boon *2029)
@@ -723,7 +879,7 @@
 
 ---
 
-## P1C05S30 · EXT. RAIVATAKA HILL — FESTIVAL — THE ABDUCTION · ⏱ 2:00
+## P1C05S37 · EXT. RAIVATAKA HILL — FESTIVAL — THE ABDUCTION · ⏱ 2:00
 - **LOC:** LOC_RAIVATAKA (festival day)
 - **CAST:** SUB_A, ARJ_D, KRS_A, X_YADAVA, CR_HORSE_SAINYA_SUGRIVA
 - **CE:** 1.211.1–24; 1.212.1–8 (Kṛṣṇa's advice 1.211.21–23; Arjuna drives himself 1.212.7–8; NOT CE: Subhadrā driving, App. I.115)
@@ -746,7 +902,7 @@
 
 ---
 
-## P1C05S31 · INT. SUDHARMĀ HALL, DVĀRAKĀ — BALARĀMA'S FURY · ⏱ 1:45
+## P1C05S38 · INT. SUDHARMĀ HALL, DVĀRAKĀ — BALARĀMA'S FURY · ⏱ 1:45
 - **LOC:** LOC_DVARAKA_SUDHARMA (day)
 - **CAST:** BAL_A, KRS_A, X_YADAVA
 - **CE:** 1.212.9–31; 1.213.1–10
@@ -772,7 +928,7 @@
 
 ---
 
-## P1C05S32 · BIRTHS — AND A GUEST (CHAPTER HOOK) · ⏱ 1:00
+## P1C05S39 · BIRTHS — AND A GUEST (CHAPTER HOOK) · ⏱ 1:00
 - **LOC:** LOC_INDRAPRASTHA_HALL (day), LOC_YAMUNA_GROVE (afternoon)
 - **CAST:** SUB_A, DRP_B, X_NEWBORN, KRS_A, ARJ_D, AGN_A
 - **CE:** 1.213.55–75 (Abhimanyu; Draupadī's sons — names 1.57.102); 1.214
@@ -798,3 +954,4 @@
 * Ekacakrā aur Baka (S06–S11): Vyāsa "raaste mein" nahi (*1574; CE: "pitāmaha ko dekha", 1.144.5) · Śālihotra ka sarovar, "chhah mahine" nahi (*1579) · "bahu, mat ro" nahi (*1580) · Kamalapālikā nahi (*1585) · Bhīma bhookha-dubla, kumhaar ka ghada nahi (*1591–*1595) · "aansuon mein muskaan" nahi (CE: bachcha muskuraata-sa, phir sabmein harsh, 1.147.21–23) · Ganguli ka bete wala 1.145.34 nahi (CE: beti, "abhi vayask nahi") · "terah saal", Yamunā ki gufa nahi (*1626–*1627) · do kaale bail, maans-madira nahi (App. I.91) · "aatmahatya", "Veda ke viruddh" nahi (Ganguli; CE: "dussahas", "lok-vyavahaar ke viruddh", 1.150.5–6) · Kuntī ka sapna nahi (*1643) · laal aankhein-daadhi, keel jaise kaan nahi (*1648) · haddiyon ka van, baajon wali bail-gaadi, peeche chalti bheed nahi (App. I.92) · "ghutne par peeth rakhkar toda" nahi (*1656; CE: ghutne se peeth dabaakar dohra moda, 1.151.22–23) · Baka ke log bhaage ya sharan nahi (*1658–*1660, Ganguli; CE: vachan diya, 1.152.4) · "nagar ka mukhya dwaar" nahi (CE: *dvāradeśe*, ek dwaar).
 * Aag se janm (S12–S15): "taambe jaise naakhoon, sundar bhauhein, bhare stan" nahi (*1697) · "devta-dānav-yakṣa chaahein" nahi (*1698) · "Arjuna ke laayak", "Pāṇḍu ki bahu", Drupada ka rona aur god nahi (*1689, *1691, *1699–*1700) · "ek beta aur ek beti" nahi (*1694; CE: "ek jodā") · rath ke baad "dharti sah na saki" nahi (*1696; CE: Kṛṣṇā ke baad, 1.155.46) · "Kauravon par sankat" nahi (Ganguli; CE: kshatriyon mein bhay, 1.155.45) · "das hazaar gaayein" nahi (Ganguli; CE: arbud) · Drupada ka Dhṛṣṭadyumna ko saunpna nahi (*1705) · "aadhe raajya ke badle" nahi (Ganguli) · palki nahi (*1703) · Jñānasāgara, Phālgun, matsya-yantra nahi (App. I.94) · naam brāhmaṇ rakhte hain (1.155.48), Drupada nahi.
 * Uttar ki raah (S16–S20): "Kaamdev ke baan" nahi (*1707; CE: "jaise kaanta chubha ho") · Vyāsa ghar mein nahi (CE mein vidaa pehle, 1.156.11; *1710–*1711) · "Śiva ka mandir" nahi (Ganguli; CE: tīrtha Somaśravāyaṇa) · "peit bhara ya khaali", saat nadiyon ke naam nahi (*1713–*1714) · "mashaal-baan" nahi (CE: mashaal aur dhaal, 1.158.23) · nadi par rath nahi (CE: gandharva paani mein, rath kinaare/jalta, 1.158.4, 28) · "bina patni, bina āśram" nahi (Ganguli; CE: na agni, na aahuti, 1.159.2) · "vivaahit kshatriya" nahi (Ganguli; CE: *kāmavṛtta*) · ghode gandharva ke paas (1.174.4) · Dhaumya "Bṛhaspati ke baraabar" nahi (*1802) · raah ke brāhmaṇ yahaan nahi (App. I.96).
+* Svayaṃvar (S21–S30): Karṇa baaki rajaon ki tarah dhanush nahi chadha paata (1.179.4: "karṇaśalyapramukhaiḥ… nānatam"); usko "sūta" kehkar mana karna CE nahi (*1827) · yantra ghoomta nahi, machhli aur paani nahi (1.176.10, 34) · "saat manzile mahal" nahi (Ganguli) · Draupadī ka shringaar nahi (App. I.98); haath mein sone ka vīrakāṃsya (1.176.30) · Dhṛṣṭadyumna behen ka haath nahi pakadta (*1813) · Paraśurāma/Agastya ki misaal nahi (*1841) · "Īśāna ko pranaam, Kṛṣṇa ko yaad" nahi (*1846) · maala gale mein daalna nahi (*1850, *1852–*1854); "white robe" nahi (Ganguli) · "ped lagaakar kaatna" nahi (*1856) · Bhīma ka taana nahi (*1859) · Yudhiṣṭhira–Duryodhana ki ladaai nahi (*1866; App. I.99) · Kṛṣṇa "yuddh band karo" nahi bolta; CE: "dharmeṇa labdhā" (1.181.32) · raja "deron" ko lautte hain, "raajyon" ko nahi (1.181.33).

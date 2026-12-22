@@ -31,14 +31,14 @@ LOC_AHICCHATRA,अहिच्छत्रा (उत्तर पांचा�
 LOC_KAMPILYA,कांपिल्य (पांचाल),P1,"the Pāñcāla capital, ""best of cities"" (1.128.15): brick ramparts, Drupada's hall",day; dusk
 LOC_YAJA_ASHRAMA,याज-उपयाज का आश्रम,P1,"a holy dwelling of brāhmaṇas near the Kalmāṣī, on the bank of the Gaṅgā (*abhitaḥ … kalmāṣīṁ gaṅgākūle … brāhmaṇāvasathaṁ puṇyam*, 1.155.5), where every brāhmaṇa keeps his vows (1.155.6): thatched huts, a riverbank, sacred fires [DESIGN]",day; the seasons of a year (1.155.14)
 LOC_DRUPADA_ALTAR,द्रुपद की यज्ञवेदी,P1,"a great fire altar at night, priests Yāja and Upayāja, flames parting",night
-LOC_SVAYAMVARA_ARENA,"स्वयंवर-भूमि, कांपिल्य",P1,"a vast arena with tiered pavilions; high above, a golden target behind a rotating aerial machine with a small aperture; below, a stiff bow on a stand",day
+LOC_SVAYAMVARA_ARENA,"स्वयंवर-भूमि, कांपिल्य",P1,"an assembly enclosure on level ground northeast of the city, with wall, moat, gates and arches under a many-coloured canopy, ringed by tall white mansions like Kailāsa peaks with golden lattices, and high platforms for the people (1.176.16–26); high above, an artificial aerial device with an opening and a golden target (1.176.10, 34); below, a huge hard bow (1.176.9)",day
 LOC_VARANAVATA_TOWN,वारणावत नगर,P1,"the adorned, crowded town of Vāraṇāvata (1.134.5): a great gate, streets of homes of all four orders, a lodging with a courtyard [DESIGN: added 21 Dec]",day
 LOC_VARANAVATA,वारणावत — लाक्षागृह,P1,"a fine new four-halled mansion of timber, lac, resin and ghee-soaked thatch, against the armoury at the edge of the rampart (1.135.13), a moat around (1.135.16); at its centre a hidden burrow mouth with a small door level with the floor (1.135.17)",day; night; a fierce wind at night; inferno; dawn ashes
 LOC_FOREST_NIGHT,घना वन (रात्रि),P1 P2,"a primeval forest at night, huge trees, moonlight, a clearing where the stars are visible",night; fire glow; moonlit
 LOC_EKACHAKRA,एकचक्रा नगरी,P1,a small town of mud-walled houses; a poor brahmin's house with inner rooms and a courtyard; a town gate,day; dusk; night lamp; daybreak
 LOC_BAKA_FOREST,बक का वन,P1,"Baka's forest (*bakavana*, 1.152.17): a dark forest of great trees near Ekacakrā, where a man-eater lives; later its trees are torn up and broken (1.151.16, 20)",day
 LOC_GANGA_NIGHT,रात्रि में गंगा,P1,"the Gaṅgā at night: a lonely, lovely reach of the river, dark water, a forested bank (1.158.4, 13)",night; before dawn
-LOC_POTTER_HUT,कुम्हार की कुटिया,P1,"a potter's hut with a wheel, clay pots, a hearth",night
+LOC_POTTER_HUT,कुम्हार की शाला,P1,"a potter's workshop (*śālā*, 1.176.6) with a wheel, clay pots, a hearth",day; afternoon; night
 LOC_KHANDAVAPRASTHA,खांडवप्रस्थ → इंद्रप्रस्थ,P1,"a barren plain at the edge of an immense dark forest, later rising into Indraprastha: brick ramparts, moat, timber halls",day; construction time-lapse
 LOC_INDRAPRASTHA_HALL,पांडव-सभा (इंद्रप्रस्थ),P1,"the Pāṇḍavas' first hall and armoury: timber, lamps, weapons on racks",night
 LOC_NAGA_PALACE,नागलोक — कौरव्य का प्रासाद,P1,"a palace of shell and wet stone beneath the river, filtered blue light",underwater-lit

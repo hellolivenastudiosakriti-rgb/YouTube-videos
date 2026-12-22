@@ -91,10 +91,10 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P1C05_C | Vyāsa and Ekacakrā; the wailing house; Kuntī's choice; Baka; the festival | FLOW | a calm ascetic line for the road and Vyāsa; a bare, aching cue for the family, lifted by the boy's blade of grass; Kuntī's resolve; a comic march for the meal turning horrific for the fight (THM_BHIMA); a festive close | 5:00 |
 | MUS_P1C05_D | Born of fire | FLOW | the guest's tale, Drupada's search, the fire, Droṇa's pupil (S12–S15); THM_DRAUPADI first statement — sarangi rising out of fire roar at Kṛṣṇā (S14) | 4:00 |
 | MUS_P1C05_E | The road north; Gandharva on the Gaṅgā | FLOW | the road and Vyāsa (S16–S17); night action cue with eerie strings for the torch on the Gaṅgā (S18); quiet for the gandharva's word and Dhaumya (S19–S20) | 3:00 |
-| MUS_P1C05_F | Svayaṁvara pageant | FLOW | royal procession; THM_KRISHNA almost subliminal | 2:00 |
-| MUS_P1C05_G | The bow | FLOW | THM_ARJUNA payoff, five beats for five arrows | 1:30 |
-| MUS_P1C05_H | Kings' brawl | FLOW | light THM_WAR, Karṇa–Arjuna exchange, Bhīma–Śalya | 2:00 |
-| MUS_P1C05_I | "Sab milkar bhogo" | FLOW | comic sting, then a held question | 0:40 |
+| MUS_P1C05_F | Svayaṁvara pageant | FLOW | the road with the brāhmaṇas, the potter's workshop, Drupada's bow (S21–S23); royal pageant and the purohita's silence (S24); the kings who fail, THM_KRISHNA almost subliminal at the five (S25) | 3:55 |
+| MUS_P1C05_G | The bow | FLOW | THM_ARJUNA payoff, five beats for five arrows (S26); the white garland (S27) | 1:50 |
+| MUS_P1C05_H | Kings' brawl | FLOW | the kings' anger, Bhīma's tree, Kṛṣṇa's recognition (S28); light THM_WAR, Karṇa–Arjuna exchange, Bhīma–Śalya (S29) | 2:50 |
+| MUS_P1C05_I | "Sab milkar bhogo" | FLOW | Kuntī's held worry (S30); then a comic sting and a held question (S31) | 1:10 |
 | MUS_P1C05_J | Five weddings | FLOW | joyful shehnai wedding music, folk drums | 1:30 |
 | MUS_P1C05_K | Indraprastha rises | FLOW | building montage, hammers as rhythm | 1:30 |
 | MUS_P1C05_L | Sunda–Upasunda (shadow play) | FLOW | shadow-puppet theatre ensemble: harmonium-free, mukhavina reed, chenda drum | 1:00 |

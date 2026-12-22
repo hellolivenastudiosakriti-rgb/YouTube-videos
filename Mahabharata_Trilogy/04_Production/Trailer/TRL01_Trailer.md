@@ -74,7 +74,7 @@ Table columns: `SEC` `=` = film clip ki lambai · `MODE` `PULL` film clip / `GFX
 | 07 | = | PULL | = | the push-in on "पार्थ!" to the end of "करूँगा" | — | L04 | hit 3 on "पार्थ" | 0:39.5–0:44.0 | P1C03S15-06 |
 | 08 | — | GFX | — | molten-gold Devanagari over the title plate | CARD “एक वंश” ‖ EN “One bloodline” | — | SFX_TRL_WHOOSH, SFX_TRL_SUBDROP | 0:44.0–0:45.5 | — |
 | 09 | = | PULL | = | 120 fps — she rises from the altar fire | — | L05 | SFX_SACRIFICE_FIRE, hit 4; the sky voice in many voices | 0:45.5–0:49.5 | P1C05S14-08 |
-| 10 | = | PULL | = | the dark calm eyes finding five men "like fires under ash" | — | — | MUS_TRL_B: choir enters | 0:49.5–0:51.0 | P1C05S21-04 |
+| 10 | = | PULL | = | the dark calm eyes finding five men "like fires under ash" | — | — | MUS_TRL_B: choir enters | 0:49.5–0:51.0 | P1C05S25-04 |
 | 11 | = | PULL | = | he draws the new bow | — | — | SFX_GANDIVA_TWANG = hit 5 | 0:51.0–0:52.5 | P1C06S02-04 |
 | 12 | = | PULL | = | the discus screams out of the burning forest and returns to his hand | — | — | SFX_DISCUS_ZING, SFX_FOREST_FIRE | 0:52.5–0:54.0 | P1C06S03-07 |
 | 13 | = | PULL | = | the empty crystal hall, wide | — | — | MUS_TRL_B peak | 0:54.0–0:55.5 | P1C06S11-01 |

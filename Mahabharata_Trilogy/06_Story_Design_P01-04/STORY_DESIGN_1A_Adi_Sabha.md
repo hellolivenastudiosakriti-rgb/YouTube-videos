@@ -511,16 +511,25 @@ This sequence is an intercut, in this order:
 - **Screenplay:** `../03_Screenplays/1A/A20_Uttar_ki_Raah.md` (v1, 22 Dec).
 
 **A21 · The svayaṃvara (1:47–1:56)**
-- **QUIET@107:** the potter's house (AD-17-16).
-- **HOOK@109:** the bow, the aerial yantra, the golden target (1.176.9–11). No fish and no water.
-- **Day sixteen:** Draupadī enters with the golden dish and garland. Dhṛṣṭadyumna announces the test (AD-17-18). AD-17-19, the suitors, is one wide shot: Virāṭa and Uttara are in the crowd, a quiet plant for 1B.
-- **HOOK@110:** the kings fail (AD-17-20). Karṇa does not try the bow and is not refused. That moment is star *1827.
-- **SET@112:** "a frail brāhmaṇa boy…" / "elephant shoulders and a lion's gait" (1.179.1–13). He strings the bow "in the blink of an eye", and the target falls through the opening (1.179.15–16). The white garland (AD-17-22).
-- **SET@114:**
-  - "Throw her in the fire" (1.180.1–9); Bhīma uproots a tree (1.180.14–15);
-  - Kṛṣṇa to Balarāma: "That is Arjuna, if I am Vāsudeva" (1.180.17–22). This is Kṛṣṇa's first line in the film;
-  - **Karṇa against the "brāhmaṇa":** "Are you Dhanurveda in person…?" (1.181.7–21). This duel is Karṇa's real moment here. Bhīma throws Śalya (1.181.24–25).
-- **Cut:** Kuntī waiting alone (AD-17-25).
+- **QUIET@107 (AD-17-16):** the brāhmaṇas on the road: "Kṛṣṇā may by chance choose one of you; and this mighty brother of yours may win much wealth wrestling" (1.175.18–19). Vyāsa again on the road (1.176.2–3). The potter's workshop; "no one knew those heroes" (1.176.6–7).
+- **HOOK@109 (AD-17-17, AD-17-18):** Drupada's unspoken wish, "Kṛṣṇā for Kirīṭin" (1.176.8); the hard bow, the aerial device, the golden target (1.176.9–11). No fish, no water, no turning. Day sixteen: Draupadī with the golden *vīrakāṁsya* (1.176.30); the purohita stops every instrument; Dhṛṣṭadyumna: "This is the bow, this the target, these the arrows… I do not speak false" (1.176.34–35). AD-17-19, the names (1.177): Duryodhana with Karṇa, Śakuni, Aśvatthāman, Virāṭa, Śalya, Somadatta's sons, Saṃkarṣaṇa and Vāsudeva, Sātyaki, Kṛtavarman, Jayadratha: each a face.
+- **HOOK@110 (AD-17-20):** "Kṛṣṇā is mine!" (1.178.3); the gods in the sky (1.178.6–7); Kṛṣṇa sees the five "like fires covered with ash" and tells Rāma (1.178.9–10, narration). The kings fail; **Karṇa and Śalya among them**, as the brāhmaṇas say (1.179.4). No refusal of a sūta: that is star *1827.
+- **SET@112 (AD-17-21, AD-17-22):** "how will this mere boy string it?" / "arms like a king-elephant's trunk… a brāhmaṇa is not to be despised" (1.179.4–13). The bow strung "in the blink of an eye"; the target falls through the opening (1.179.16). Flowers (1.179.17). Yudhiṣṭhira slips away with the twins (1.179.21). The white garland; she goes to him smiling (1.179.22): cut before the garland is placed (*1850 not CE).
+- **SET@114 (AD-17-23, AD-17-24):**
+  - "The svayaṃvara is for kṣatriyas… throw her in the fire" (1.180.6–7); Bhīma's tree (1.180.15–16);
+  - Kṛṣṇa to Balarāma: "That is Arjuna, if I am Vāsudeva" (1.180.18–21). This is Kṛṣṇa's first spoken line in the film;
+  - **Karṇa against the "brāhmaṇa":** "Are you the Dhanurveda in person…? None but Śacī's lord or Kirīṭin can fight me" / "I am not the Dhanurveda, Karṇa… stand firm" (1.181.15–20). Bhīma throws Śalya and does not kill him (1.181.24–25). The kings: "who but… Phalguna could fight Karṇa?" (1.181.28–29). Kṛṣṇa: "She has been won by dharma" (1.181.32).
+- **Cut (AD-17-25):** Kuntī alone: "Has even great Vyāsa's word turned out contrary?" (1.181.39). Jiṣṇu comes in, late afternoon (1.181.40).
+- **Not CE:** Karṇa stringing the bow and Draupadī's "I will not choose a sūta" (*1827); the named list of those who tried, and Śiśupāla, Jarāsaṃdha and Śalya falling (*1824, *1828–*1834); Rāma Jāmadagnya and Agastya (*1841); "bowing to Īśāna, thinking of Kṛṣṇa" (*1846); the garland on his neck (*1850, *1852–*1854); "he plants the tree and cuts it when it fruits" (*1856); Bhīma's taunt (*1859); Dhṛṣṭadyumna taking her arm (*1813); Draupadī's toilette (App. 98); Yudhiṣṭhira against Duryodhana (*1866, App. 99). Ganguli's "seven-storied houses", "white robe", "four cubits", "Brahmanas should ever be protected", "returned to their kingdoms" are his.
+- **Notes from the screenplay (22 Dec):**
+  - Ten scenes, one location each: the road (`LOC_SAL_FOREST`), the potter's workshop (`LOC_POTTER_HUT`, twice), Drupada's hall (`LOC_KAMPILYA`), the arena (`LOC_SVAYAMVARA_ARENA`, six scenes).
+  - The old card AD-17-20 and this entry said "Karṇa does not try the bow". The CE's brāhmaṇas say kings "led by Karṇa and Śalya" could not bend it (1.179.4); Ganguli drops Karṇa from that verse. Now Karṇa fails with the rest.
+  - The old cards had stars and Ganguli as CE: Rāma and Agastya (*1841, AD-17-21), the tree that fruits (*1856, AD-17-23), "brāhmaṇas must be protected" (AD-17-24), "seven-storeyed" (AD-17-17), Suśarman in the list (AD-17-19). All now CE.
+  - Uttara is named among the suitors (1.177.8) but is a youth in the Virāṭa: a new knot in §7; the film says "Virāṭa" only.
+  - `LOC_SVAYAMVARA_ARENA` lost "rotating"; `LOC_POTTER_HUT` is the potter's workshop, by day too. `DRP_A` at the svayaṃvara from the CE; `DUR_C` now in `P1C05`.
+  - Production `P1C05` S21–S23 (6:00) become S21–S30 (9:00); the chapter grows by 3:00, so P1C06–P1C07 shift by 3:00. Later P1C05 scenes are renumbered (+7); the trailer's "fires under ash" pull is now `P1C05S25-04`.
+  - Trims for time (the brāhmaṇas 1.175.6, 8–9, 11–17; most of the names in 1.177; 1.179.8; the kings 1.180.3–5, 8–10; 1.181.6, 17, 30) are kept whole for the OTT version.
+- **Screenplay:** `../03_Screenplays/1A/A21_Svayamvar.md` (v1, 22 Dec).
 
 **A22 · Five husbands (1:56–2:01)**
 - **TURN@116:** "Alms!" Kuntī, not looking: "Enjoy it all together" (1.182.2). Then "What have I said!" (1.182.3).
@@ -785,6 +794,7 @@ These cards are not in the theatrical cut, or appear there only as a mirror.
 | A09 · AD-14-13 | Mādrī burns at Śataśṛṅga (1.116.31), yet "two bodies" come home (1.117) | **Staged 20 Dec (A09):** no urn, because 1.118.18–20 washes and dresses the body. A cut on the flame as she climbs [BRIDGE]; two covered bodies on the road (1.117.6, 30); the rites at the Gaṅgā (1.118). The film explains nothing; the knot goes in the QR video. The Captain can still choose another staging |
 | A16 · AD-16-11 | The decoy family is deliberate, and the CE does not comment | Play it straight; add no motive and no apology |
 | A19 · AD-17-05 | One pāda of Dhṛṣṭadyumna's naming, *dharmād dyutsaṁbhavād api* (1.155.49b), has no clear sense (added 22 Dec) | **Staged 22 Dec (A19):** not spoken; the line is "धृष्ट होने से, अति-साहसी होने से… यह धृष्टद्युम्न हो" |
+| A21 · AD-17-19 | Virāṭa comes "with his two sons, Śaṅkha and Uttara" (1.177.8); in the Virāṭa Parva Uttara is a youth (4.34), many years later (added 22 Dec) | **Staged 22 Dec (A21):** Dhṛṣṭadyumna says "Virāṭa" only; the sons stay in the OTT version. Decide when 1B's Matsya court is cast |
 | A20 · AD-17-07 | Kuntī takes leave and sets out (1.156.11) before Vyāsa comes "while they live in disguise" (1.157.1); then "they set out north as directed" (1.158.1). The CE does not say where Vyāsa came (added 22 Dec) | **Staged 22 Dec (A20):** the CE order, with Vyāsa at a halt on the road [DESIGN]. Ganguli and *1710–*1711 put him in the house |
 | A33 · SA-06-10 | Brought after a message (2.60.15), yet dragged (2.60.16–24) | 2.60.15 is her state as she arrives, dragged. Mark it [BRIDGE] |
 | A33 · SA-06-15 | The garment multiplies with no named agent | Keep the image; show no cause |
@@ -807,8 +817,8 @@ These cards are not in the theatrical cut, or appear there only as a mirror.
 | Draupadī born with copper nails, fine brows, full breasts | Star *1697. The CE: dark, lotus-eyed, blue curling hair, the blue-lotus scent for a krośa (1.155.42–43) | AD-17-05 |
 | Danger "for the Kauravas" from Draupadī | The CE: a great fear for the kṣatriyas (1.155.45); "Kauravas" is Ganguli's | AD-17-05 |
 | The gandharva says the Pāṇḍavas had "no wives, no āśrama" | The CE: no fires, no oblations, no brāhmaṇa before them (1.159.2); Ganguli's reading | AD-17-10 |
-| A fish and its reflection in water | A bow, an aerial yantra, a golden target | AD-17-17 |
-| Karṇa strings the bow; "I will not marry a sūta" | Star *1827. Karṇa's moment is the duel | AD-17-20, AD-17-24 |
+| A fish and its reflection in water; a turning device | A hard bow, an aerial device with an opening, a golden target (1.176.9–10, 34) | AD-17-17 |
+| Karṇa strings the bow; "I will not marry a sūta" | Star *1827. In the CE Karṇa, like Śalya, cannot bend it (1.179.4); his moment is the duel | AD-17-20, AD-17-24 |
 | A year with each husband | No rotation; only the twelve-year rule | AD-18-16 |
 | Subhadrā drives the chariot | Arjuna forces her onto it | AD-19-11 |
 | Hanumān on the Khāṇḍava banner; "Sudarśana" at Khāṇḍava; Kṛṣṇa as charioteer | An unnamed monkey; the discus is not named; two chariots | AD-21-03, AD-21-06 |

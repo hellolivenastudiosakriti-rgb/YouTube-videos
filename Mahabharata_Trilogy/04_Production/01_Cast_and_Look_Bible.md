@@ -193,7 +193,7 @@
 | KRN_C | CH_KARNA | Aṅgarāja (mature, armoured) | 40–54 | P1,P2 | full | P1C07, P2C01, P2C04–P2C06 | short beard, hair tied back, the same living golden armour and earrings, crimson-and-gold Aṅga royal garments, gold armlets; bow Vijaya |
 | KRN_D | CH_KARNA | Vaikartana (after the cutting) | 54–55 | P2,P3 | full | P2C05, P2C07–P2C08, P3C01, P3C03, P3C10 | short beard, bare unscarred chest with a faint sunlit radiance, simple white and saffron garments, no armour, bare whole earlobes |
 | KRN_E | CH_KARNA | Senāpati (war) | 55 | P3 | full | P3C03–P3C06, P3C09–P3C10 | beard, hair bound under a bronze helmet-band, ordinary bronze-scaled armour, quiver, bow Vijaya; banner of a golden elephant-girth rope |
-| DRP_A | CH_DRAUPADI | Yājñasenī (fire-born, bride) | ~18 | P1 | full | P1C05 | rising from the middle of the altar: dark-blue curling hair loose [CE 1.155.41–42]; single unbleached cotton garment, ash on the shoulders, no jewellery [DESIGN]; as bride: red-bordered silk and a white garland [DESIGN] |
+| DRP_A | CH_DRAUPADI | Yājñasenī (fire-born, bride) | ~18 | P1 | full | P1C05 | rising from the middle of the altar: dark-blue curling hair loose [CE 1.155.41–42]; single unbleached cotton garment, ash on the shoulders, no jewellery [DESIGN]; at the svayaṃvara: bathed, finely dressed, every ornament, a golden vessel (*vīrakāṁsya*) in her hands [CE 1.176.29–30], the white garland [CE 1.179.22]; red-bordered silk [DESIGN] |
 | DRP_B | CH_DRAUPADI | Samrājñī (Indraprastha) | 20–35 | P1 | full | P1C05–P1C07 | hair in a heavy coiled braid with flowers, indigo-and-gold wild silk, gold ornaments, gold hair ornament at the parting |
 | DRP_C | CH_DRAUPADI | Ekavastrā (Sabhā) | ~35 | P1 | full | P1C07 | one plain cotton garment (she is in her period), hair loose and dishevelled from being dragged, no ornaments, red-rimmed furious eyes; at the departure the garment wet and blood-stained |
 | DRP_D | CH_DRAUPADI | Vanavāsinī | 36–48 | P1,P2 | full | P1C07 (end), P2C01–P2C05 | long hair unbound, bark-cloth and deerskin garments, one bead string, sun-darkened face, burning eyes |
@@ -240,7 +240,7 @@
 | SAH_I | CH_SAHADEVA | Mahāprasthāna | ~86 | P3 | full | P3C10 | white hair, bark garments |
 | DUR_A | CH_DURYODHANA | Bālaka | 12–13 | P1 | full | P1C02–P1C03 | sturdy watchful boy, black hair, fine cotton with gold edges, varied gold ornaments (1.117.15; added 20 Dec) |
 | DUR_B | CH_DURYODHANA | Yuvā | 17–22 | P1 | full | P1C03–P1C04 | beard coming in, red-and-black silk, gold armlets, mace |
-| DUR_C | CH_DURYODHANA | Yuvarāja (Sabhā era) | 23–36 | P1 | full | P1C06–P1C07 | thick moustache and short beard, jewelled diadem, crimson-and-black silk, heavy gold ornaments |
+| DUR_C | CH_DURYODHANA | Yuvarāja (Sabhā era) | 23–36 | P1 | full | P1C05–P1C07 | thick moustache and short beard, jewelled diadem, crimson-and-black silk, heavy gold ornaments |
 | DUR_D | CH_DURYODHANA | Rājā (forest years, Udyoga) | 37–49 | P2,P3 | full | P2C01, P2C04–P2C08, P3C10 | moustache with grey, jewelled diadem, black-and-gold silk, a gold serpent ornament on the armlet |
 | DUR_E | CH_DURYODHANA | War | 50 | P3 | full | P3C01–P3C10 | bronze-scaled armour, huge iron mace on the shoulder, jewelled serpent banner with hundreds of bells |
 | KUN_A | CH_KUNTI | Kanyā | ~15 | P1 | full | P1C02 | slender girl, hair in a long braid, plain palace cotton |

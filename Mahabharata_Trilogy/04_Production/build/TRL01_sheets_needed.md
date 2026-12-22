@@ -2,7 +2,7 @@
 
 Har character look ki **pehli approved sheet** ko us character ki baaki sheets mein face-reference banaiye (00_PRODUCTION_WORKFLOW.md niyam 2–3). Ek bhi sheet badli to uske saare clips dobara.
 
-**41 character / group sheets · 4 extras · 3 creatures · 21 location plates**
+**40 character / group sheets · 4 extras · 3 creatures · 21 location plates**
 
 
 ### `SHK_B` — शकुनि (सौबल) · Saubala · 55–75
@@ -98,7 +98,7 @@ a vast level ground, treeless and without shrubs, sloping gently to the north (1
 ### `DRP_A` — द्रौपदी (कृष्णा, याज्ञसेनी) · Yājñasenī (fire-born, bride) · ~18
 Trailer: TRL01S02-09
 ```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: dark-skinned woman with a blue-lotus hue (śyāmā), very large long eyes shaped like lotus petals, strong dark brows, full lips, high forehead, extremely long black curling hair reaching the knees; rising from the middle of the altar: dark-blue curling hair loose [CE 1.155.41–42]; single unbleached cotton garment, ash on the shoulders, no jewellery [DESIGN]; as bride: red-bordered silk and a white garland [DESIGN]. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: dark-skinned woman with a blue-lotus hue (śyāmā), very large long eyes shaped like lotus petals, strong dark brows, full lips, high forehead, extremely long black curling hair reaching the knees; rising from the middle of the altar: dark-blue curling hair loose [CE 1.155.41–42]; single unbleached cotton garment, ash on the shoulders, no jewellery [DESIGN]; at the svayaṃvara: bathed, finely dressed, every ornament, a golden vessel (*vīrakāṁsya*) in her hands [CE 1.176.29–30], the white garland [CE 1.179.22]; red-bordered silk [DESIGN]. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 
@@ -115,17 +115,10 @@ photoreal character reference sheet, 65mm large-format film still look, Iron Age
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 
-### `BAL_A` — बलराम · Yuvā · ~28
-Trailer: TRL01S02-10
-```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: giant man with white-radiant fair skin, huge shoulders, broad face, quick temper; dark-blue garments, plough-weapon (hala), gold armlets. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
-Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
-```
-
 ### `LOC_SVAYAMVARA_ARENA` — location plate
 Trailer: TRL01S02-10
 ```text
-a vast arena with tiered pavilions; high above, a golden target behind a rotating aerial machine with a small aperture; below, a stiff bow on a stand
+an assembly enclosure on level ground northeast of the city, with wall, moat, gates and arches under a many-coloured canopy, ringed by tall white mansions like Kailāsa peaks with golden lattices, and high platforms for the people (1.176.16–26); high above, an artificial aerial device with an opening and a golden target (1.176.10, 34); below, a huge hard bow (1.176.9)
 ```
 
 ### `ARJ_D` — अर्जुन · Rājakumāra (Indraprastha) · 22–36
