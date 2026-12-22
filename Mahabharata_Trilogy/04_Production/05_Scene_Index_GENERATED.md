@@ -2,7 +2,7 @@
 
 | Part | Chapters | Runtime | Clips to generate (incl. auto alt-takes) | VO characters (ElevenLabs) |
 |---|---|---|---|---|
-| भाग १ — प्रतिज्ञा और सभा | 7 | 200 min 55 s | 2202 | 64,245 |
+| भाग १ — प्रतिज्ञा और सभा | 7 | 199 min 40 s | 2224 | 65,548 |
 | भाग २ — वन और शंख | 8 | 185 min 05 s | 1812 | 45,002 |
 | भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | 10 | 238 min 05 s | 2417 | 97,958 |
 | ट्रेलर (Trailer) | 1 | 2 min 54 s | 4 new + 64 film clips pulled | 0 new (25 lines cut from film takes) |
@@ -172,7 +172,7 @@
 | P1C05S66 | EXT. YAMUNĀ PLEASURE-GROUND — AFTERNOON — "IT'S HOT, KṚṢṆA" | 0:12 | LOC_YAMUNA_GROVE | ARJ_D KRS_A X_MAID DRP_B SUB_A | 1.214.14–25 (NOT CE: Kṛṣṇa surveying Khāṇḍava, App. I No. 117; *2101; Satyabhāmā *2102; *2103) |  |
 | P1C05S67 | EXT. YAMUNĀ, A LOVELY SPOT NEARBY — AFTERNOON — A STRANGER (CHAPTER HOOK) | 0:13 | LOC_YAMUNA_GROVE | KRS_A ARJ_D AGN_A | 1.214.26–32 (NOT CE: a lion-throne *2104; "come to burn Khāṇḍava" *2105; Kṛṣṇa knowing it is Agni *2106; "dressed in rags", Ganguli) | (chapter end) Do mitra akele — aur ek brāhmaṇ, shaal vriksh-sa lamba, tape sone-sa, tej se jalta hua. |
 
-## P1C06 · खांडव और मय-सभा — भाग १, अध्याय ६ (≈140:55 – 172:10) — 31:15 · 367 clips (123 auto alt-takes)
+## P1C06 · खांडव और मय-सभा — भाग १, अध्याय ६ (≈140:55 – 170:55) — 30:00 · 389 clips (104 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -220,11 +220,15 @@
 | P1C06S42 | EXT. THE RĀJASŪYA GROUND — DAY — "LET HIM CHALLENGE KṚṢṆA" | 0:27 | LOC_RAJASUYA | SHP_A KRN_C BHS_C KRS_A X_KING | 2.41.1–33 (Karṇa praised 2.41.9; "I count them as straw" 2.41.25; the foot on their heads 2.41.31; "enter this god's body" 2.41.33. NOT CE: Karṇa's earrings and armour *0392; the list of kings, App. I No. 23) | Bhīṣma: "…कि गिरकर वह इसी देव के शरीर में समा जाए।" |
 | P1C06S43 | EXT. THE RĀJASŪYA GROUND — DAY — THE DISCUS | 0:54 | LOC_RAJASUYA | SHP_A KRS_A X_KING X_BRAHMIN | 2.42.1–29 (the challenge 2.42.2; the charge-sheet 2.42.7–15; "forgive me or not" 2.42.20; the discus while he speaks 2.42.21; the radiance enters Kṛṣṇa 2.42.22–24; rain from a cloudless sky, the earth shakes 2.42.25. NOT CE: Śiśupāla's chariot and arrows *0396, App. I No. 28; the count of the hundred and the call of the discus *0397–*0401; the cry "hā hā" *0400) | Śiśupāla: "क्रुद्ध हो या प्रसन्न, तुमसे मुझे क्या—" — aur bolte-bolte chakra. |
 | P1C06S44 | EXT. THE RĀJASŪYA GROUND → THE PALACE GATE → INT. MAYA SABHĀ — THE RITE COMPLETED; DURYODHANA STAYS | 0:20 | LOC_RAJASUYA LOC_INDRAPRASTHA_HALL LOC_MAYA_SABHA | YUD_D BHM_D ARJ_D NAK_D SAH_D KRS_A DRK_A CR_GARUDA_BANNER X_KING DUR_C SHK_B | 2.42.30–60 (the son crowned 2.42.31; the rite completed 2.42.34; Kṛṣṇa's parting word 2.42.58; Duryodhana and Śakuni stay 2.42.60. NOT CE: the son named; *0405–*0419; Vyāsa's prophecy, App. I No. 30) | V.O.: "…अकेला राजा दुर्योधन, और सुबल का पुत्र शकुनि, उस दिव्य सभा में रह गए।" |
-| P1C06S45 | INT. MAYA SABHĀ — DAYS LATER — THE POOL | 1:45 | LOC_MAYA_SABHA | DUR_C SHK_B BHM_D ARJ_D NAK_D SAH_D YUD_D X_SERVANT | 2.43.1–14; 2.46.33–34 (laughers: servants, then Bhīma, Arjuna and the twins — NO Draupadī) | Hansi — ek aisi chingaari jo yudh banegi. |
-| P1C06S46 | EXT. ROAD / INT. DHṚTARĀṢṬRA'S CHAMBER — THE LIE | 3:00 | LOC_HASTINAPURA_ROAD LOC_HASTINAPURA_CHAMBERS | DUR_C SHK_B DHR_B VID_B | 2.43.13–2.51 (Duryodhana's lie 2.46.27–31; Śakuni 2.44–2.45, 2.45.40) | Ek beta jo pita se jhooth bolta hai — aur ek mama jo sach jaanta hai, par chup rehta hai. |
-| P1C06S47 | INT. INDRAPRASTHA — NIGHT — THE INVITATION | 1:30 | LOC_INDRAPRASTHA_HALL | VID_B YUD_D BHM_D ARJ_D DRP_B | 2.52.11–16 | (chapter end) "Main lalkaar se kabhi peechhe nahi hat-ta" — aur ek maut ka nagaada. |
+| P1C06S45 | INT. MAYA SABHĀ — DAY — THE CRYSTAL FLOOR AND THE POOL | 0:35 | LOC_MAYA_SABHA | DUR_C SHK_B X_SERVANT BHM_D ARJ_D NAK_D SAH_D | 2.43.1–12 (the laughers: the servants, then Bhīma, Arjuna and the twins, 2.43.6–7 — no Draupadī. NOT CE: more tricks *0420–*0424) | V.O.: "वह अमर्षी उनकी वह हँसी सह न सका; पर अपना चेहरा सँभाले रहा…" |
+| P1C06S46 | EXT. THE ROAD TO HĀSTINAPURA — DUSK — "FIRE, POISON OR WATER" | 1:00 | LOC_HASTINAPURA_ROAD | DUR_C SHK_B | 2.43.13–36; 2.44.1–22 (Śiśupāla struck down 2.43.22; fire, poison or water 2.43.27; "neither woman nor man" 2.43.29; the plan 2.44.18–19. NOT CE: "victory by trickery" *0434) | Duryodhana: "मैं आग में ही घुस जाऊँगा, या विष खा लूँगा, या जल में उतर जाऊँगा।" |
+| P1C06S47 | INT. DHṚTARĀṢṬRA'S CHAMBER — NIGHT — "I WILL DIE, NO DOUBT" | 0:42 | LOC_HASTINAPURA_CHAMBERS LOC_RAJASUYA | SHK_B DHR_B DUR_C X_BRAHMIN X_KING | 2.45.1–44 (the tribute as he saw it 2.45.17–35; "allow it" 2.45.40; "I stand by Kṣattṛ" 2.45.41; the threat 2.45.43–44. NOT CE: App. I No. 31; *0447; *0449) | Duryodhana: "आप लौटे, राजेंद्र, तो मैं निःसंदेह मरूँगा।" |
+| P1C06S48 | INT. DHṚTARĀṢṬRA'S CHAMBER — NIGHT — THE DOOR OF KALI | 0:40 | LOC_HASTINAPURA_CHAMBERS | DHR_B X_CRAFTSMAN VID_B BHS_C | 2.45.45–58 (the hall ordered 2.45.46; the door of Kali 2.45.50; Vidura 2.45.52; "I hold fate supreme" 2.45.57) | V.O.: "…कलि का द्वार सामने आया, विनाश का मुख खुलता जानकर…" |
+| P1C06S49 | INT. DHṚTARĀṢṬRA'S CHAMBER — NIGHT — WHO LAUGHED | 0:55 | LOC_HASTINAPURA_CHAMBERS LOC_MAYA_SABHA LOC_RAJASUYA | DHR_B DUR_C X_KING BHM_D DRP_B NAK_D SAH_D BGD_B EKL_B KRS_A YUD_D DHM_A VYA_B NRD_A ARJ_D DHD_A | 2.46.6–35; 2.47.1–31; 2.48.1–42; 2.49.1–25 ("enough of dice" 2.46.12; who laughed, in his telling 2.46.27–30; Sahadeva shows the door 2.46.33–34; the ant-gold 2.48.4; Draupadī sees all have eaten 2.48.41; Ekalavya's sandals 2.49.8; Kṛṣṇa consecrates him 2.49.15; the yoke 2.49.24. NOT CE: *0454–*0458; App. I No. 32; *0470; *0477; *0481. Janamejaya's question 2.46.1–5 is OTT only) | Duryodhana: "जैसे अंधे ने जुआ उलटा बाँध दिया हो…" — aur andhe pita ka chehra. |
+| P1C06S50 | INT. DHṚTARĀṢṬRA'S CHAMBER → THE NEW HALL — "THE DICE ARE MY ARROWS" | 0:30 | LOC_HASTINAPURA_CHAMBERS LOC_DYUTA_SABHA | DHR_B DUR_C SHK_B X_CRAFTSMAN VID_B | 2.50.1–28; 2.51.1–26 (win or lie slain 2.50.27; "the dice my arrows" 2.51.3; the hall built 2.51.17–19; "the world moves under the Ordainer" 2.51.25. NOT CE: *0488–*0495) | Śakuni: "दाँवों को मेरे धनुष जानो, पासों को मेरे बाण।" |
+| P1C06S51 | INT. INDRAPRASTHA → THE ROAD → HĀSTINAPURA — "CHALLENGED, I NEVER TURN BACK" | 0:38 | LOC_INDRAPRASTHA_HALL LOC_HASTINAPURA_ROAD LOC_HASTINAPURA_CHAMBERS LOC_DYUTA_SABHA | YUD_D VID_B BHM_D ARJ_D NAK_D SAH_D DRP_B DHR_B GAN_B X_KURU_BRIDE BHS_C DRO_C KRN_C KRP_A DUR_C SHL_A SHK_B | 2.52.1–37 ("in dice there is quarrel" 2.52.10; "I tried to stop it" 2.52.11; the players 2.52.13; the vow 2.52.16; Draupadī first 2.52.17; the daughters-in-law 2.52.32; into the hall at dawn 2.52.37. NOT CE: the invitation at night; App. I No. 30) | (chapter end) Yudhiṣṭhira: "ललकारा जाकर, मैं कभी नहीं लौटता" — aur hazaar khambhon waali sabha ka darwaaza khulta hai. |
 
-## P1C07 · द्यूत — भाग १, अध्याय ७ (≈172:10 – 200:55) · PART I CLIMAX — 28:45 · 292 clips (156 auto alt-takes)
+## P1C07 · द्यूत — भाग १, अध्याय ७ (≈170:55 – 199:40) · PART I CLIMAX — 28:45 · 292 clips (156 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -528,7 +532,7 @@
 |---|---|---|---|---|---|---|
 | TRL01S01 | ACT 0 — प्रश्न — "KIM AKURVATA, SAÑJAYA?" | 0:24 |  |  | 6.23.1; 6.15.72; card 1.2.9 | Andhere mein ek paasa ludhakta hai; ek andha raja poochhta hai — "unhone kya kiya?" Aur Sañjaya ki aankh ki putli mein Kurukṣetra khul jaata hai. |
 | TRL01S02 | ACT I — प्रतिज्ञा — VOWS AND FACES | 0:35 |  |  | 1.94.88, 1.94.90; 1.103.13; 1.104.13 (the basket, image only); 1.126.9; 1.155.41–44; 1.216 (image only); 2.43 (image only) | Har chehra ek vachan ke saath aata hai — aur har vachan ke saath ek dhamaka. |
-| TRL01S03 | ACT II — सभा — "जितम्" | 0:35 |  |  | 2.44.18–19; 2.54.3; 2.58.26–27, 2.58.31, 2.58.37, 2.58.43; 2.60.7; 2.61.40–41 (image only); 2.61.45–46 | Paase ki taal tez hoti jaati hai — "jitam… jitam… jitam!" — aur phir ek aurat ka sawaal poori sabha ko chup kara deta hai. |
+| TRL01S03 | ACT II — सभा — "जितम्" | 0:35 |  |  | 2.51.3; 2.54.3; 2.58.26–27, 2.58.31, 2.58.37, 2.58.43; 2.60.7; 2.61.40–41 (image only); 2.61.45–46 | Paase ki taal tez hoti jaati hai — "jitam… jitam… jitam!" — aur phir ek aurat ka sawaal poori sabha ko chup kara deta hai. |
 | TRL01S04 | ACT IIb — वन से संधि तक — "SUĪ KĪ NOK" | 0:22 |  |  | 3.40 (image only); 3.149 (image only); 5.80.36; 5.57.18; 5.142 (image only); 5.144.22 | Devta se bhidant, pahaad jitna Hanumān — aur phir teen vaakya jo yuddh ko tay kar dete hain: ek kesh, ek suī, ek maa. |
 | TRL01S05 | ACT III — शंख — KURUKṢETRA | 0:23 |  |  | cards 1.2.10, 11.13.8 / 15.16.3; 6.23.12–15 (image only); 7.34.19; 7.28 (image only); 7.138.12–14 (image only); 7.154 (image only); 8.63.31–34 (image only); 9.55–57 (image only) | Shankh. Aur phir woh sab jo is dharti ne kabhi ek saath nahi dekha — chakravyūha upar se, parvat jaisa haathi, raat mein hazaaron deepak, aakaash mein ek rākṣasa, do rath aamne-saamne. |
 | TRL01S06 | ACT IIIb — काल — "KĀLO 'SMI" | 0:17 |  |  | 6.23.30 (image only); 6.23.32; 6.33.12 (image only); 6.33.32; 6.40.73 (image only — Gāṇḍīva lifted) | Duniya ka sabse bada dhanurdhar dhanush gira deta hai. Ek prashn. Phir aakaash mein hazaar sooraj — aur uttar. |
@@ -540,11 +544,11 @@
 | Item | Count | Minutes |
 |---|---|---|
 | ELM | 4 | 3:25 |
-| FLOW | 240 | 415:38 |
+| FLOW | 240 | 416:08 |
 | SIL | 9 | 0:00 |
 | THEME-FLOW | 17 | 46:00 |
 | TRAILER-FLOW | 7 | 2:45 |
 | TRAILER-SIL | 4 | 0:00 |
 | ElevenLabs SFX defined (of which seamless loops) | 147 (46) | — |
 | Voices defined (VOX) | 119 | — |
-| Dialogue + narration lines | 1616 | 207,205 characters for TTS/STS |
+| Dialogue + narration lines | 1624 | 208,508 characters for TTS/STS |

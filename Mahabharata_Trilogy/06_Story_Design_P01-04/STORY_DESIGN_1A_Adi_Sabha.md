@@ -158,7 +158,7 @@ Intensity is one value per minute, 1–10. The beat types are:
 | A28 | 146 | 151 | Jarāsaṃdha | SA-02-05..SA-02-10 | 5 6 7 9 5 | HOOK@147, SET@149, QUIET@150 |
 | A29 | 151 | 153 | The four quarters | SA-03-01..SA-03-06, SA-04-01..SA-04-03 | 6 7 | HOOK@152 |
 | A30 | 153 | 158 | Śiśupāla | SA-04-04..SA-04-12 | 5 6 7 8 9 | HOOK@154, HOOK@155, SET@157 |
-| A31 | 158 | 163 | The hall of illusions; the plot | SA-05-01..SA-05-10 | 4 5 6 6 7 | QUIET@158, HOOK@160, TURN@162 |
+| A31 | 158 | 163 | The hall of illusions; the plot | SA-05-01..SA-05-10 | 4 5 6 6 7 | QUIET@158, HOOK@159, TURN@162 |
 | A32 | 163 | 170 | The game | SA-06-01..SA-06-07 | 6 6 7 7 8 8 9 | HOOK@163, HOOK@165, HOOK@167, TURN@169 |
 | A33 | 170 | 180 | Draupadī in the hall | SA-06-08..SA-06-19 | 7 8 9 8 9 9 9 10 9 7 | HOOK@170, HOOK@171, HOOK@172, HOOK@173, HOOK@174, HOOK@175, SET@177, TURN@178 |
 | A34 | 180 | 185 | The thigh; the boons | SA-07-01..SA-07-07 | 8 10 7 5 6 | HOOK@180, SET@181, HOOK@182, QUIET@183, HOOK@184 |
@@ -705,11 +705,22 @@ This sequence is an intercut, in this order:
 **A31 · The hall of illusions; the plot (2:38–2:43)**
 - **QUIET@158:** the crystal floor, then the real pool, then the door (2.43.1–12). The servants laugh. Bhīma, Arjuna and the twins laugh.
   - **Draupadī is not among those who laugh** in the CE account. "The son of a blind man is blind" is in no layer of the text.
-- **HOOK@160:** "fire, poison or water" (2.43.27).
+- **HOOK@159:** "fire, poison or water" (2.43.27). (Moved from @160 on 22 Dec: the line lands at 2:39 in the screenplay.)
 - **The plot:** Śakuni's plan (SA-05-03). The son threatens to kill himself; the hall is ordered (SA-05-04).
   - Duryodhana's own telling of who laughed (2.46.30) is his memory. If shown, it must look like his memory. The tribute and the consecration are as he saw them (SA-05-06, SA-05-07): Ekalavya, thumbless, brings sandals.
   - "The dice are my arrows" (2.51.3).
-- **TURN@162 · Yudhiṣṭhira's vow:** "Dice breeds quarrel", then "Challenged, I never turn back" (2.52.16). Dhṛtarāṣṭra's daughters-in-law are not pleased to see Draupadī's splendour (2.52.32).
+- **TURN@162 · Yudhiṣṭhira's vow:** "In dice there is quarrel for us", then "Challenged, I never turn back" (2.52.16). Dhṛtarāṣṭra's daughters-in-law are not pleased to see Draupadī's splendour (2.52.32).
+- **Not CE:** more tricks of the hall and the Pāṇḍavas laughing again (*0420–*0424); "victory by trickery" (*0434); Dhṛtarāṣṭra's longer speech (App. I No. 31); another version of Duryodhana's account (App. I No. 32); more tribute (*0460–*0478; App. I Nos. 33–34); the women, the hall-keepers and the servants laughing in his telling, and Bhīma's "son of Dhṛtarāṣṭra, this way" (*0454–*0458); "fire or the ocean" again (*0459); the twins with the fans (*0481); "do not cut off your arms" (*0488–*0491); Vidura wiser than Kṛṣṇa (*0495); the thirteen-year prophecy and the vow never to speak harshly (App. I No. 30).
+- **Notes from the screenplay (22 Dec):**
+  - Seven scenes, 5:00. 21 spoken lines, 92 pādas checked. Two [BRIDGE]s: Dhṛtarāṣṭra's face on "blind" (2.49.24); the daughters-in-law's faces (2.52.32).
+  - The narrator names the laughers (2.43.7–8, spoken as V.O.). Draupadī is seen laughing only inside Duryodhana's own telling (2.46.30), in his memory's colour grade. "Kṛṣṇa" in 2.46.30 may be Arjuna, and Vāsudeva had left (2.42.58–60): no face is shown on that word.
+  - The CE tells the plot twice: 2.43–2.45, then again in full after Janamejaya asks (2.46–2.51). The film keeps both, so the father wavers twice and the hall is ordered twice (2.45.46; 2.51.17). Janamejaya's question (2.46.1–5) is OTT only.
+  - Śakuni says Yudhiṣṭhira cannot turn back if challenged (2.44.18) before Yudhiṣṭhira says it as his vow (2.52.16): the plan rests on the vow.
+  - Ekalavya is seen only as a hand without its thumb, setting down sandals (2.49.8; 1.123.35). Sātyaki is seen from behind.
+  - The invitation is by day in the palace, with no Draupadī or Bhīma watching; she leads the women the next day (2.52.17).
+  - Looks: new `EKL_B`; new extra `X_KURU_BRIDE`; `DHD_A`, `GAN_B`, `KRP_A` now also in P1C06. `LOC_DYUTA_SABHA` described from the CE (2.51.17–19). Cues `MUS_P1C06_I` 0:35, `MUS_P1C06_J` 3:47, `MUS_P1C06_K` 0:38.
+  - Production `P1C06` S45–S47 (6:15) become S45–S51 (5:00); the chapter shrinks by 1:15 and P1C07 moves back by 1:15. The old lines were paraphrase; the trailer's Śakuni line is now 2.51.3 (S50 L02), and its pool shots point to the new S45.
+- **Screenplay:** `../03_Screenplays/1A/A31_Maya_Sabha_ka_Bhram.md` (v1, 22 Dec).
 
 **A32 · The game (2:43–2:50)**
 - **HOOK@163:** "My uncle plays for me" (2.53.15). Yudhiṣṭhira objects, but lets it go on.
@@ -879,7 +890,7 @@ These cards are not in the theatrical cut, or appear there only as a mirror.
 | A20 · AD-17-07 | Kuntī takes leave and sets out (1.156.11) before Vyāsa comes "while they live in disguise" (1.157.1); then "they set out north as directed" (1.158.1). The CE does not say where Vyāsa came (added 22 Dec) | **Staged 22 Dec (A20):** the CE order, with Vyāsa at a halt on the road [DESIGN]. Ganguli and *1710–*1711 put him in the house |
 | A33 · SA-06-10 | Brought after a message (2.60.15), yet dragged (2.60.16–24) | 2.60.15 is her state as she arrives, dragged. Mark it [BRIDGE] |
 | A33 · SA-06-15 | The garment multiplies with no named agent | Keep the image; show no cause |
-| A31 · SA-05-05 | Draupadī laughs only in Duryodhana's later claim (2.46.30) | If shown, as his memory, in his colour grade |
+| A31 · SA-05-05 | Draupadī laughs only in Duryodhana's later claim (2.46.30) | **Staged 22 Dec (A31):** as his memory, in his colour grade, on his word "द्रौपदी"; no face on "कृष्ण" |
 | A25 · AD-20-06 | The names of Draupadī's sons differ inside the CE | Use 1.213.71–82 for the captions in 1A; note the variant |
 
 ## 8. Deliberately not shown (for the QR verification video)
@@ -926,7 +937,11 @@ These cards are not in the theatrical cut, or appear there only as a mirror.
 | The first honour given in Maya's hall | Old production. The CE: the inner altar on the day of consecration (2.33.1–9) | SA-04-04 |
 | Nārada speaks for Kṛṣṇa after Sahadeva's challenge | *0363. The CE: he shakes his black deerskin (2.36.7) | SA-04-07 |
 | Karṇa stays behind with Duryodhana and Śakuni | *0419. The CE: Duryodhana alone, and Śakuni (2.42.60) | SA-04-12 |
-| "The son of a blind man is blind" | In no layer of the text | SA-05-01 |
+| "The son of a blind man is blind" | In no layer of the text. The nearest is *0458: Bhīma, laughing, "son of Dhṛtarāṣṭra, this way is the door" | SA-05-01 |
+| Draupadī laughs at Duryodhana in the pool | The narrator names Bhīma, Arjuna and the twins (2.43.7). Draupadī only in Duryodhana's telling (2.46.30) | SA-05-01, SA-05-05 |
+| Yudhiṣṭhira himself sends Duryodhana fresh clothes | "On the king's order" (2.43.6; 2.46.31); which king is not said | SA-05-01 |
+| Śakuni: "victory is possible only by trickery" | *0434. The CE: Yudhiṣṭhira loves dice and cannot play; I have no equal (2.44.18–19) | SA-05-03 |
+| The invitation at night, with Draupadī and Bhīma watching | Old production. The CE: Vidura at the palace; Draupadī leads the women the next day (2.52.3–17) | SA-05-10 |
 | Kṛṣṇa sends the saris; 108 saris; her prayer | The garment multiplies; no agent is named | SA-06-15 |
 | All four vows in the hall; Draupadī's thigh curse | The thigh vow in the hall; the four vows at the exit | SA-07-02, SA-07-11 |
 | Vyāsa's prophecy at the end | Nārada's | SA-07-15 |

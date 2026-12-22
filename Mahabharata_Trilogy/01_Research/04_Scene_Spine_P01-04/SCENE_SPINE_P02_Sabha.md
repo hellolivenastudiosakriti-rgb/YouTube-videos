@@ -330,55 +330,85 @@ SA-06-09 · Title · TAG · CE ref
 ## Act 5 · Duryodhana's humiliation and the invitation (CE 2.43–2.52)
 
 **SA-05-01 · The hall of illusions** · `MAIN` · CE 2.43.1–12
-- Duryodhana takes a crystal floor for water and lifts his robe; then falls into a real pool.
-- The servants laugh and bring fresh clothes on the king's order (2.43.6). Bhīma, Arjuna and both twins laugh (2.43.7).
-- He strikes his forehead on a door that looks open (2.43.10).
-- ⚠ Not CE: more gags (*0420, *0424); "the blind man's son is blind" (in neither the CE, the stars nor the appendix).
-- Film: in the narrator's CE account, Draupadī is not among those who laugh. See SA-05-05.
+- Duryodhana stays on in the hall with Śakuni and slowly looks over it, seeing designs never seen in Hāstinapura (2.43.1–2).
+- On a crystal floor he takes it for water and draws up his garment; then, sullen, he walks on (2.43.3–4). He takes a pool of crystal water with crystal lotuses for floor and falls in, clothes and all (2.43.5).
+- The servants laugh hard and bring fine clothes on the king's order (2.43.6).
+- Narration (CE): "Seeing him in that state, mighty Bhīmasena, Arjuna and both twins all laughed then. The unforgiving man could not bear their laughter; but guarding his face, he did not look at them" (2.43.7–8).
+- He lifts his garment again to cross dry ground, and they all laugh again (2.43.9). He strikes his forehead on a door that looks open; at another, thinking it shut, he turns back (2.43.10–11). He takes leave and goes (2.43.12).
+- ⚠ Not CE: the Pāṇḍavas laughing again, more gags and a crystal door that looks shut (*0420–*0424); "the blind man's son is blind" (in neither the CE, the stars nor the appendix; the nearest is *0458).
+- Film: in the narrator's CE account, Draupadī is not among those who laugh. See SA-05-05. Film: A31.1.
 
 **SA-05-02 · "Fire, poison or water"** · `MAIN` · CE 2.43.13–36
-- Duryodhana leaves, burning at the Pāṇḍavas' fortune and the kings at their command.
-- Lines (CE): to Śakuni: he will enter fire, take poison or drown (2.43.27); "fate is supreme" (2.43.32).
+- Duryodhana goes, burning at the Pāṇḍavas' fortune; the kings at their command; the whole world won (2.43.13–17).
+- Lines (CE): Śakuni: "Duryodhana, from what cause do you go along as if sighing?" (2.43.18).
+- Lines (CE): Duryodhana: "See: Śiśupāla struck down by the chief of the Sātvatas, and there was not one man there who followed in his steps" (2.43.22). "I will enter fire, or eat poison, or enter the water: I cannot live" (2.43.27). "I who would bear today such fortune come to them, I am neither woman nor not-woman, neither man nor not-man" (2.43.29). "I hold fate supreme, and human effort meaningless" (2.43.32). "Give me leave, uncle; tell Dhṛtarāṣṭra" (2.43.36).
+- Film: Śakuni speaks again and again, unanswered (2.43.19–21 kept for the OTT). Film: A31.2.
 
 **SA-05-03 · Śakuni's plan** · `MAIN` · CE 2.44
-- Lines (CE): Śakuni: "Yudhiṣṭhira loves dice but cannot play; I have no equal; ask Dhṛtarāṣṭra" (2.44.18–22).
+- Lines (CE): Śakuni: the Pāṇḍavas enjoy what is theirs by fortune (2.44.1–6); the allies and the gods could not beat them in battle (2.44.11–15).
+- Lines (CE): Śakuni: "Kuntī's son loves dice and does not know how to play; and challenged, the king of kings will not be able to turn back. I am skilled at play: there is none like me on earth" (2.44.18–19). "Tell all this to the king, Duryodhana" (2.44.21).
+- Lines (CE): Duryodhana: "You tell it yourself to the Kuru chief, Saubala; I cannot" (2.44.22).
+- ⚠ Not CE: "victory is possible by trickery" (*0434).
+- Film: A31.2.
 
 **SA-05-04 · The son threatens death; the hall is ordered** · `MAIN` · CE 2.45
-- Duryodhana lists the tribute to his father (88,000 snātakas, each with thirty slave-girls, 2.45.17). Dhṛtarāṣṭra: consult Vidura. Duryodhana threatens suicide.
-- A hall of a thousand pillars and a hundred doors is ordered (2.45.46). Vidura sees "the door of Kali" (2.45.50).
+- Śakuni tells the blind king (2.45.1–5). Dhṛtarāṣṭra asks his son why he grieves (2.45.6–11).
+- Lines (CE): Duryodhana lists the tribute to his father: 88,000 snātakas, each with thirty slave-girls; ten thousand more eating from gold plates (2.45.17–18); kings held at the door (2.45.19–35).
+- Lines (CE): Duryodhana: "This dice-knower, king, is eager to bring away the fortune of Pāṇḍu's son by dice: you should allow it" (2.45.40).
+- Lines (CE): Dhṛtarāṣṭra: "Kṣattṛ is my minister, very wise, in whose word I stand; meeting him, I will learn what to decide" (2.45.41).
+- Lines (CE): Duryodhana: "If Kṣattṛ comes, he will turn you back; and when you turn back, I will die, no doubt. When I am dead, be happy with Vidura; you will enjoy the whole earth: what will you do with me?" (2.45.43–44).
+- A hall of a thousand pillars and a hundred doors is ordered (2.45.46–47).
+- Narration (CE): "Hearing this, wise Vidura, (seeing) the door of Kali at hand and the mouth of ruin arisen, ran to Dhṛtarāṣṭra" (2.45.50).
+- Lines (CE): Vidura: "I do not welcome this resolve of yours, king; act so that there is no split with the sons because of dice" (2.45.52). Dhṛtarāṣṭra: "My resolve is not to be stopped, Vidura… I hold fate alone supreme, by which this comes about" (2.45.57). Vidura goes to Bhīṣma (2.45.58).
+- ⚠ Not CE: Dhṛtarāṣṭra's longer speech (App. I No. 31); "no peace for me without the Pāṇḍavas' wealth" (*0447); "consult Vāsudeva or Bhīṣma" (*0449).
+- Film: A31.3, A31.4.
 
 **SA-05-05 · Duryodhana's own telling: who laughed** · `MAIN` · CE 2.46
-- Bhīma laughed at the pool (2.46.27).
-- Lines (CE): Duryodhana: "Kṛṣṇa laughed loudly with Pārtha, and Draupadī with the women" (2.46.30).
-- Lines (CE): the twins held him at the door; Sahadeva said, "This is the door, this way" (2.46.33–34).
-- Film: 2.46.30 is the only CE place where Draupadī laughs, and it is Duryodhana's claim. "Kṛṣṇa" may be Arjuna (also called Kṛṣṇa); Kṛṣṇa had already left. If the film shows Draupadī laughing, it is staging Duryodhana's version and should look like his memory.
+- Janamejaya asks how the game came about; Vaiśaṃpāyana tells it again in full (2.46.1–5).
+- Lines (CE): Dhṛtarāṣṭra, in private: "So enough of dice, son; in dice a split is seen; in a split, the ruin of the kingdom: give it up, son" (2.46.12).
+- Lines (CE): Duryodhana: "As I was drawing up my cloth, that Vṛkodara laughed" (2.46.27). "There Kṛṣṇa laughed at me aloud with Pārtha, and Draupadī with the women, paining my mind" (2.46.30). Servants of the king gave him clothes (2.46.31). The twins held him at the door; Sahadeva, as if wondering, said: "This is the door, go this way, king" (2.46.33–34).
+- ⚠ Not CE: the women laughing at him at the door and Bhīma mocking him there (*0457–*0458); the hall-keepers and servants laughing (*0454, *0456); another version of his account (App. I No. 32).
+- Film: 2.46.30 is the only CE place where Draupadī laughs, and it is Duryodhana's claim. "Kṛṣṇa" may be Arjuna (also called Kṛṣṇa); Kṛṣṇa had already left (2.42.58–60). The film shows Draupadī laughing only in his memory's colour grade, on his word, and shows no face on "Kṛṣṇa". Film: A31.5.
 
 **SA-05-06 · The tribute** · `MAIN` (montage) · CE 2.47–2.48
-- Ant-gold (2.48.4); Drupada's whole kingdom offered (2.48.28–29); Kāmbojas, Cīnas, Hūṇas, Śakas (2.47.19).
+- Duryodhana tells the tribute: kings held at the door; Bhagadatta with horses and swords hilted in ivory (2.47.12–14); one-footed men (2.47.16); Kāmbojas, Cīnas, Hūṇas, Śakas (2.47.19).
+- Ant-gold, measured by the droṇa (2.48.4); Drupada's whole kingdom offered (2.48.28–29); "as if the whole world had come to Yudhiṣṭhira's house" (2.48.33).
 - Draupadī ate only after checking that everyone, down to the hunchbacks and dwarfs, had eaten (2.48.41).
 - Two peoples paid no tribute: the Pāñcālas (by marriage) and the Andhaka-Vṛṣṇis (by friendship) (2.48.42).
-- ⚠ No Laṅkā in 2.47–2.48.
+- ⚠ Not CE: Draviḍas, Pāṇḍyas and Colas (*0470); more tribute (*0460–*0478; App. I Nos. 33–34). No Laṅkā in 2.47–2.48.
+- Film: seen as his memory. Film: A31.5.
 
 **SA-05-07 · The consecration, as Duryodhana saw it** · `MAIN` · CE 2.49
 - Gifts: Śiśupāla the anukarṣa; Ekalavya the sandals; Śalya the sword (2.49.5–9). Sātyaki holds the umbrella; Arjuna and Bhīma the fans (2.49.13).
-- Kṛṣṇa consecrates Yudhiṣṭhira with Varuṇa's conch (2.49.14–15).
-- Lines (CE): Duryodhana: at the conch-blast kings fainted; Dhṛṣṭadyumna, the Pāṇḍavas, Sātyaki and Keśava laughed at them and at me (2.49.18–19). "Like a yoke tied backwards by a blind man" (2.49.24).
-- Film: Ekalavya, thumbless, brings sandals to the Pāṇḍava king. CE.
+- Kṛṣṇa consecrates Yudhiṣṭhira with Varuṇa's conch, made by Viśvakarman (2.49.14–15).
+- Lines (CE): Duryodhana: "He was consecrated with it by Kṛṣṇa: there a faintness came over me" (2.49.15). At the conch-blast kings fainted; "Dhṛṣṭadyumna, the Pāṇḍavas, Sātyaki, and Keśava the eighth… seeing the kings senseless, and me, laughed then" (2.49.18–19).
+- Lines (CE): Duryodhana, to his blind father: "As if a yoke were tied on backwards by a blind man: the younger grow, the elder decline" (2.49.24).
+- ⚠ Not CE: the twins holding the fans (*0481).
+- Film: Ekalavya, thumbless (1.123.35), brings sandals to the Pāṇḍava king; only his hand is shown. CE. Film: A31.5.
 
-**SA-05-08 · "I'll win their fortune or die"** · `MAIN` (short) · CE 2.50
-- Lines (CE): Duryodhana: a king's conduct differs from the world's; Indra beheaded Namuci after a pact (2.50.20); "I'll win their fortune or die" (2.50.27).
+**SA-05-08 · "I'll win their fortune or lie slain"** · `MAIN` (short) · CE 2.50
+- Lines (CE): Dhṛtarāṣṭra pleads again (2.50.1–9). Duryodhana: a kṣatriya's way is victory, be it dharma or not (2.50.15); discontent is the root of fortune (2.50.18); Indra beheaded Namuci after a pact (2.50.20); the earth swallows a king who does not fight, as a snake swallows creatures in holes (2.50.21); a small foe grows like an anthill at a tree's root (2.50.24).
+- Lines (CE): Duryodhana: "I will win that fortune, or I will lie slain in battle" (2.50.27).
+- ⚠ Not CE: "do not cut off these arms of yours" (*0488–*0491).
+- Film: A31.6.
 
 **SA-05-09 · "The dice are my arrows"** · `MAIN` · CE 2.51
-- Lines (CE): Śakuni: "The stakes are my bows, the dice my arrows" (2.51.3).
-- The hall of a thousand pillars and a hundred doors, a krośa each way, is built (2.51.17).
-- Lines (CE): Dhṛtarāṣṭra: "The world turns under the Ordainer."
+- Lines (CE): Śakuni: "Know the stakes as my bows and the dice as my arrows, Bhārata; the heart of the dice as my bowstring, and the dice-cloth as my *ratha*" (2.51.3).
+- Dhṛtarāṣṭra still wants Vidura's word, then gives way: "do what you like; you will regret it" (2.51.5–16). The hall of a thousand pillars of gold and beryl, a hundred doors and crystal-crowned gateways, a krośa each way, is built by thousands of craftsmen (2.51.17–19).
+- Vidura refuses the order; he fears the ruin of the family (2.51.20–24).
+- Lines (CE): Dhṛtarāṣṭra: "This whole world moves in the power of what the Ordainer has set, not of its own will" (2.51.25).
+- ⚠ Not CE: Vidura wiser than Kṛṣṇa (*0495).
+- Film: A31.6.
 
 **SA-05-10 · Vidura's invitation; the vow** · `MAIN` · CE 2.52
-- Vidura at Indraprastha: "a friendly game". Lines (CE): Yudhiṣṭhira: "Dice breeds quarrel."
+- Vidura drives to Indraprastha and is honoured (2.52.1–4). He brings the king's word: "a friendly game" (2.52.8).
+- Lines (CE): Yudhiṣṭhira: "In dice, Kṣattṛ, there is quarrel for us" (2.52.10).
+- Lines (CE): Vidura: "I know dice is the root of disaster, and I made an effort to stop it; but the king sent me to you" (2.52.11).
 - The players: Śakuni, Viviṃśati, Citrasena, Satyavrata, Purumitra, Jaya (2.52.13).
-- Lines (CE): Yudhiṣṭhira: "Challenged, I never turn back" (2.52.16).
-- He goes with the women, Draupadī first. Dhṛtarāṣṭra's daughters-in-law are not pleased to see Draupadī's splendour (2.52.32).
-- Film: this is Yudhiṣṭhira's CE vow. "Never speak harshly" is App. 30.
+- Lines (CE): Yudhiṣṭhira: "I will not play with Śakuni unwilling, if the bold one does not challenge me in the hall. Challenged, I never turn back: that is my set, eternal vow" (2.52.16).
+- He goes with the women, Draupadī first, in the chariot Bāhlika gave (2.52.17–20). Hāstinapura: Bhīṣma, Droṇa, Karṇa, Kṛpa, Drauṇi; Gāndhārī among her daughters-in-law like Rohiṇī among the stars (2.52.22–27). Dhṛtarāṣṭra's daughters-in-law are not pleased to see Draupadī's splendour (2.52.32). At dawn they enter the hall, full of gamblers (2.52.37).
+- ⚠ Not CE: the invitation at night with Draupadī and Bhīma watching (old production).
+- Film: this is Yudhiṣṭhira's CE vow. "Never speak harshly" is App. I No. 30. Film: A31.7.
 
 ---
 

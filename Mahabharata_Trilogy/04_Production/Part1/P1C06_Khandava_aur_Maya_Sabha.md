@@ -1,6 +1,6 @@
-# P1C06 · खांडव और मय-सभा — भाग १, अध्याय ६ (≈140:55 – 172:10)
+# P1C06 · खांडव और मय-सभा — भाग १, अध्याय ६ (≈140:55 – 170:55)
 **Logline:** Ek brāhmaṇ bhojan maangta hai aur kehta hai "mujhe Pāvak jaano"; Varuṇa Gāṇḍīva deta hai, aur Khāṇḍava jalta hai; usi aag se ek asur-shilpi bachta hai jo aisi sabha banata hai jismein paani farsh lagta hai aur farsh paani — aur usi sabha mein ek raja ka apmaan ek aisi aag jalata hai jo Khāṇḍava se bhi badi hogi.
-**Chapter hook (end):** Yudhiṣṭhira: *"sabhā mein lalkāra gaya, to main kabhi peechhe nahi hat-ta."* — ek bheri.
+**Chapter hook (end):** Yudhiṣṭhira: *"ललकारा जाकर, मैं कभी नहीं लौटता: यही मेरा ठहराया हुआ, सनातन व्रत है।"* (2.52.16) — aur subah, hazaar khambhon waali sabha ka darwaaza; ek bheri.
 
 ---
 
@@ -950,80 +950,182 @@
 
 ---
 
-## P1C06S45 · INT. MAYA SABHĀ — DAYS LATER — THE POOL · ⏱ 1:45
-- **LOC:** LOC_MAYA_SABHA (day, empty)
-- **CAST:** DUR_C, SHK_B, BHM_D, ARJ_D, NAK_D, SAH_D, YUD_D, X_SERVANT
-- **CE:** 2.43.1–14; 2.46.33–34 (laughers: servants, then Bhīma, Arjuna and the twins — NO Draupadī)
-- **HOOK:** Hansi — ek aisi chingaari jo yudh banegi.
-- **MUSIC:** MUS_P1C06_I (light comic cue that sours)
+## P1C06S45 · INT. MAYA SABHĀ — DAY — THE CRYSTAL FLOOR AND THE POOL · ⏱ 0:35
+- **LOC:** LOC_MAYA_SABHA (day)
+- **CAST:** DUR_C, SHK_B, X_SERVANT, BHM_D, ARJ_D, NAK_D, SAH_D
+- **CE:** 2.43.1–12 (the laughers: the servants, then Bhīma, Arjuna and the twins, 2.43.6–7 — no Draupadī. NOT CE: more tricks *0420–*0424)
+- **HOOK:** V.O.: "वह अमर्षी उनकी वह हँसी सह न सका; पर अपना चेहरा सँभाले रहा…"
+- **MUSIC:** MUS_P1C06_I (light, then it sours)
 - **SFX:** SFX_POOL_SPLASH
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | DUR_C, SHK_B | wide, the empty hall | Duryodhana sees "water" on a crystal floor and hitches up his cloth — dry stone | — | — |
-| 02 | 8 | F2V | DUR_C | MS | he steps onto "crystal" — a real pool; he goes in fully clothed | — | SFX_POOL_SPLASH |
-| 03 | 8 | ING | X_SERVANT | MS | servants laugh loudly | — | laughter |
-| 04 | 8 | ING | BHM_D, ARJ_D, NAK_D, SAH_D | MS | Bhīma, Arjuna and the twins laugh too | — | laughter |
-| 05 | 6 | ING | YUD_D, X_SERVANT | MS | Yudhiṣṭhira sends him fresh clothes | — | — |
-| 06 | 8 | F2V | DUR_C | MCU | he bangs his forehead on a closed door that looked open | — | thud |
-| 07 | 8 | F2V | SAH_D, NAK_D, DUR_C | three-shot | the twins hold him up; Sahadeva points, kindly | L01 | — |
-| 08 | 6 | F2V | DUR_C | ECU | kindness hurts more | — | — |
+| 01 | 4 | ING | DUR_C, SHK_B | wide, the empty crystal hall: the two walk slowly, looking at designs never seen in Hāstinapura | — | — | — |
+| 02 | 5 | ING | DUR_C | MS: a crystal floor; taking it for water he draws up his cloth — dry stone; he turns away, sullen | — | — | — |
+| 03 | 4 | ING | DUR_C | MS: a pool of crystal water with crystal lotuses; taking it for floor he steps — and falls in, clothes and all | — | — | SFX_POOL_SPLASH |
+| 04 | 4 | ING | X_SERVANT | MS: the servants laugh hard; they bring fine clothes on the king's order | — | — | laughter |
+| 05 | 6 | ING | BHM_D, ARJ_D, NAK_D, SAH_D | MS: Bhīma, Arjuna and the twins laugh (the V.O. runs over 05–07) | — | L01 | laughter echoing |
+| 06 | 6 | ING | DUR_C | ECU: water dripping from his face; he keeps his face still and does not look at them | — | — | the laughter cuts out |
+| 07 | 4 | ING | DUR_C | MS: he lifts his cloth again to wade onto dry ground — laughter again; his forehead strikes a door that looks open; at a real door, thinking it shut, he turns back | — | — | a dull knock |
+| 08 | 2 | ING | DUR_C | wide: he leaves the hall | — | — | — |
 
 **DIALOGUE**
-- L01 · SAH_D · VOX_08S · [kindly] इधर से द्वार है, राजन्। {CE 2.46.33–34}
+- L01 · VAI_A (V.O.) · VOX_00 · [quiet] उसे ऐसी दशा में देखकर, महाबली भीमसेन, और अर्जुन, और दोनों यमज, सब तब हँस पड़े। …वह अमर्षी उनकी वह हँसी सह न सका; पर अपना चेहरा सँभाले रहा, और उनकी ओर देखा तक नहीं। {CE 2.43.7–8}
 
 ---
 
-## P1C06S46 · EXT. ROAD / INT. DHṚTARĀṢṬRA'S CHAMBER — THE LIE · ⏱ 3:00
-- **LOC:** LOC_HASTINAPURA_ROAD (dusk), LOC_HASTINAPURA_CHAMBERS (one lamp)
-- **CAST:** DUR_C, SHK_B, DHR_B, VID_B
-- **CE:** 2.43.13–2.51 (Duryodhana's lie 2.46.27–31; Śakuni 2.44–2.45, 2.45.40)
-- **HOOK:** Ek beta jo pita se jhooth bolta hai — aur ek mama jo sach jaanta hai, par chup rehta hai.
+## P1C06S46 · EXT. THE ROAD TO HĀSTINAPURA — DUSK — "FIRE, POISON OR WATER" · ⏱ 1:00
+- **LOC:** LOC_HASTINAPURA_ROAD (dusk)
+- **CAST:** DUR_C, SHK_B
+- **CE:** 2.43.13–36; 2.44.1–22 (Śiśupāla struck down 2.43.22; fire, poison or water 2.43.27; "neither woman nor man" 2.43.29; the plan 2.44.18–19. NOT CE: "victory by trickery" *0434)
+- **HOOK:** Duryodhana: "मैं आग में ही घुस जाऊँगा, या विष खा लूँगा, या जल में उतर जाऊँगा।"
 - **MUSIC:** MUS_P1C06_J (THM_SHAKUNI first full statement)
+- **SFX:** SFX_CHARIOT_ROLL, SFX_DICE_RATTLE
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | ING | DUR_C, SHK_B | wide, the dusk road: a chariot; Śakuni speaks again and again; Duryodhana does not answer | — | — | SFX_CHARIOT_ROLL |
+| 02 | 5 | F2V | SHK_B | MCU | — | L01 | — |
+| 03 | 2 | ING | DUR_C | CU: he burns, silent | — | — | — |
+| 04 | 8 | F2V | DUR_C | MCU | Śiśupāla struck down | L02 | — |
+| 05 | 6×3 | F2V | DUR_C | slow push-in to ECU | fire, poison, water | L03 | the wheels fade out |
+| 06 | 4 | ING | DUR_C, SHK_B | two-shot: Śakuni talks him down — the allies, the gods who could not beat them in battle | — | — | — |
+| 07 | 8×2 | F2V | SHK_B | MCU, silky | the way | L04 | — |
+| 08 | 4 | ING | SHK_B | CU: dice rattle in his closed fist | — | — | SFX_DICE_RATTLE |
+
+**DIALOGUE**
+- L01 · SHK_B · VOX_11 · [soft] दुर्योधन, किस कारण से तुम आहें-सी भरते चल रहे हो? {CE 2.43.18cd}
+- L02 · DUR_C · VOX_10 · [low] देखो, सात्वतों के मुखिया ने शिशुपाल को गिरा दिया; और वहाँ एक भी पुरुष उसके पीछे नहीं चला। {CE 2.43.22}
+- L03 · DUR_C · VOX_10 · [burning] मैं आग में ही घुस जाऊँगा, या विष खा लूँगा, या जल में उतर जाऊँगा: मैं जी नहीं सकूँगा। …जो मैं आज उनके पास आई ऐसी लक्ष्मी को सह लूँ, वह मैं न स्त्री हूँ, न अ-स्त्री; न पुरुष, न अ-पुरुष। {CE 2.43.27, 29}
+- L04 · SHK_B · VOX_11 · [silk] कुंतीपुत्र को द्यूत प्रिय है, पर वह खेलना नहीं जानता; और ललकारा गया, तो वह राजेंद्र लौट न सकेगा। मैं खेलने में कुशल हूँ: धरती पर मेरे जैसा कोई नहीं। {CE 2.44.18–19ab}
+
+---
+
+## P1C06S47 · INT. DHṚTARĀṢṬRA'S CHAMBER — NIGHT — "I WILL DIE, NO DOUBT" · ⏱ 0:42
+- **LOC:** LOC_HASTINAPURA_CHAMBERS (one lamp at night), LOC_RAJASUYA (his memory)
+- **CAST:** SHK_B, DHR_B, DUR_C, X_BRAHMIN, X_KING
+- **CE:** 2.45.1–44 (the tribute as he saw it 2.45.17–35; "allow it" 2.45.40; "I stand by Kṣattṛ" 2.45.41; the threat 2.45.43–44. NOT CE: App. I No. 31; *0447; *0449)
+- **HOOK:** Duryodhana: "आप लौटे, राजेंद्र, तो मैं निःसंदेह मरूँगा।"
+- **MUSIC:** MUS_P1C06_J
 - **AMB:** SFX_AMB_PALACE_NIGHT
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8×2 | F2V | DUR_C | MCU in a chariot at dusk | to Śakuni | L01–L02 | SFX_CHARIOT_ROLL |
-| 02 | 8×2 | F2V | SHK_B | MCU, silky | the plan | L03–L04 | SFX_DICE_RATTLE |
-| 03 | 8×3 | F2V | DUR_C, DHR_B | two-shot, one lamp | the truth — and then the poison | L05–L07 | — |
-| 04 | 6 | F2V | SHK_B | CU — he knows the lie; he says nothing | — | — | — |
-| 05 | 8 | F2V | SHK_B | MCU | — | L08 | — |
-| 06 | 8 | F2V | VID_B | MCU | Vidura's warning | L09 | — |
-| 07 | 8 | F2V | DHR_B | CU | the blind king decides | L10 | — |
+| 01 | 3 | ING | SHK_B, DHR_B, DUR_C | MS, one lamp: Śakuni bends to the seated blind king; the son behind | — | — | — |
+| 02 | 3 | ING | DHR_B, DUR_C | two-shot: the father asks why; the son answers, low | — | — | — |
+| 03 | 2 | ING | X_BRAHMIN, X_KING | his memory, in his own grade: snātakas eating from gold plates; brāhmaṇas held at the door with golden water-pots; a conch blown | — | — | one conch, far |
+| 04 | 5×2 | F2V | DUR_C | MCU | "allow it" | L01 | — |
+| 05 | 5×2 | F2V | DHR_B | MCU | — | L02 | — |
+| 06 | 7×2 | F2V | DUR_C | slow push-in | the threat | L03 | — |
 
 **DIALOGUE**
-- L01 · DUR_C · VOX_10 · [burning] पांडवों में ऐसी जलती हुई लक्ष्मी देखकर… मैं अमर्ष में जल रहा हूँ, मामा। {CE 2.43.26}
-- L02 · DUR_C · VOX_10 · [hollow] मैं अग्नि में प्रवेश करूँगा… या विष खा लूँगा। ऐसे जीना नहीं चाहता। {CE 2.43.27}
-- L03 · SHK_B · VOX_11 · [soft, amused] युद्ध? उनसे कोई देवता भी नहीं जीत सकता। पर मैं पासों में अद्वितीय हूँ… {CE 2.44.4–17}
-- L04 · SHK_B · VOX_11 · और युधिष्ठिर को द्यूत प्रिय है — खेलना नहीं आता। बिना युद्ध के उसकी सारी लक्ष्मी तुम्हारी। {CE 2.44.18–19}
-- L05 · DUR_C · VOX_10 · [to his father] मैंने स्थल को जल समझकर वस्त्र उठाया — तो वृकोदर हँसा… {CE 2.46.27–28}
-- L06 · DUR_C · VOX_10 · फिर मैं सचमुच पानी में गिरा — और वहाँ कृष्ण पार्थ के साथ ज़ोर से हँसा, और द्रौपदी स्त्रियों के साथ — मेरा मन छलनी करती हुई। {CE 2.46.30}
-- L07 · DUR_C · VOX_10 · [bitter] सेवकों ने मुझे दूसरे वस्त्र दिए — वह और भी बड़ा दुःख था। {CE 2.46.31}
-- L08 · SHK_B · VOX_11 · यह पासों का ज्ञाता, राजन्, पांडुपुत्र की लक्ष्मी द्यूत से हर लेने को तैयार है। आज्ञा दीजिए। {CE 2.45.40}
-- L09 · VID_B · VOX_03 · [urgent] द्यूत कलह का मूल है, राजन्। इससे कुल का नाश होगा। {CE 2.45.52}
-- L10 · DHR_B · VOX_02 · [resigned] दैव ही सब कराता है, विदुर… सभा बनवाओ। तुम जाओ — युधिष्ठिर को बुलाओ। {CE 2.51.16–25}
+- L01 · DUR_C · VOX_10 · [urgent] यह पासों का जानकार, राजन्, द्यूत से पांडुपुत्र की लक्ष्मी ले आने का उत्साह रखता है: आप इसकी अनुमति दें। {CE 2.45.40}
+- L02 · DHR_B · VOX_02 · [careful] क्षत्ता मेरे मंत्री हैं, महाबुद्धि; मैं उन्हीं के कहे में चलता हूँ। उनसे मिलकर इस काम का निश्चय जानूँगा। {CE 2.45.41}
+- L03 · DUR_C · VOX_10 · [quiet, deadly] क्षत्ता आएँगे, तो आपको लौटा देंगे; और आप लौटे, राजेंद्र, तो मैं निःसंदेह मरूँगा। मेरे मरने पर, राजन्, विदुर के साथ सुखी रहिए; सारी पृथ्वी भोगिए: मुझसे आपको क्या करना? {CE 2.45.43–44}
 
 ---
 
-## P1C06S47 · INT. INDRAPRASTHA — NIGHT — THE INVITATION · ⏱ 1:30
-- **LOC:** LOC_INDRAPRASTHA_HALL (night)
-- **CAST:** VID_B, YUD_D, BHM_D, ARJ_D, DRP_B
-- **CE:** 2.52.11–16
-- **HOOK:** (chapter end) "Main lalkaar se kabhi peechhe nahi hat-ta" — aur ek maut ka nagaada.
-- **MUSIC:** MUS_P1C06_K (single bheri)
-- **SFX:** SFX_BHERI
+## P1C06S48 · INT. DHṚTARĀṢṬRA'S CHAMBER — NIGHT — THE DOOR OF KALI · ⏱ 0:40
+- **LOC:** LOC_HASTINAPURA_CHAMBERS (one lamp at night)
+- **CAST:** DHR_B, X_CRAFTSMAN, VID_B, BHS_C
+- **CE:** 2.45.45–58 (the hall ordered 2.45.46; the door of Kali 2.45.50; Vidura 2.45.52; "I hold fate supreme" 2.45.57)
+- **HOOK:** V.O.: "…कलि का द्वार सामने आया, विनाश का मुख खुलता जानकर…"
+- **MUSIC:** MUS_P1C06_J
+- **AMB:** SFX_AMB_PALACE_NIGHT
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8×2 | F2V | VID_B | MCU, tired | the message | L01 | — |
-| 02 | 8 | F2V | DRP_B, BHM_D | MS | they look at Yudhiṣṭhira | — | — |
-| 03 | 8×2 | F2V | YUD_D | slow push-in to ECU | the eternal vow | L02 | — |
-| 04 | 6 | INS | — | black | — | — | SFX_BHERI — the funeral pulse that runs under the next chapter |
+| 01 | 3 | ING | DHR_B, X_CRAFTSMAN | MS: the king orders a hall of a thousand pillars and a hundred doors; the craftsmen bow and go | — | — | — |
+| 02 | 8 | ING | VID_B | MS, tracking: Vidura hurrying through the lamp-lit palace | — | L01 | — |
+| 03 | 2 | ING | VID_B, DHR_B | MS: he bows his head to his elder brother's feet | — | — | — |
+| 04 | 5×2 | F2V | VID_B | MCU | — | L02 | — |
+| 05 | 3 | ING | DHR_B | MS: the blind king answers: no quarrel; the gods will favour us; go, bring Yudhiṣṭhira | — | — | — |
+| 06 | 6×2 | F2V | DHR_B | MCU | — | L03 | — |
+| 07 | 2 | ING | VID_B, BHS_C | back view: Vidura goes down the corridor to Bhīṣma | — | — | — |
 
 **DIALOGUE**
-- L01 · VID_B · VOX_03 · [heavy] मैं जानता हूँ, द्यूत अनर्थ का मूल है — रोकने का प्रयत्न भी किया। पर राजा ने मुझे तुम्हारे पास भेजा है। सुनकर, जो श्रेय हो, वही करो। {CE 2.52.11}
-- L02 · YUD_D · VOX_05 · [quiet, final] शकुनि से मैं अपनी इच्छा से नहीं खेलूँगा… पर यदि सभा में ललकारा गया — तो मैं कभी पीछे नहीं हटता। यह मेरा शाश्वत व्रत है। {CE 2.52.16}
+- L01 · VAI_A (V.O.) · VOX_00 · [grave] यह सुनकर बुद्धिमान विदुर, कलि का द्वार सामने आया, विनाश का मुख खुलता जानकर, धृतराष्ट्र के पास दौड़े। {CE 2.45.50}
+- L02 · VID_B · VOX_03 · [urgent, low] राजन्, आपके इस निश्चय का मैं अभिनंदन नहीं करता। ऐसा कीजिए, प्रभु, कि द्यूत के कारण पुत्रों में फूट न हो। {CE 2.45.52}
+- L03 · DHR_B · VOX_02 · [closed] मेरा यह निश्चय रोका नहीं जा सकता, विदुर; यह मैं तुमसे कहता हूँ। दैव को ही मैं बड़ा मानता हूँ, जिससे यह हो रहा है। {CE 2.45.57}
+
+---
+
+## P1C06S49 · INT. DHṚTARĀṢṬRA'S CHAMBER — NIGHT — WHO LAUGHED · ⏱ 0:55
+- **LOC:** LOC_HASTINAPURA_CHAMBERS (night, alone together), LOC_MAYA_SABHA (his memory), LOC_RAJASUYA (his memory)
+- **CAST:** DHR_B, DUR_C, X_KING, BHM_D, DRP_B, NAK_D, SAH_D, BGD_B, EKL_B, KRS_A, YUD_D, DHM_A, VYA_B, NRD_A, ARJ_D, DHD_A
+- **CE:** 2.46.6–35; 2.47.1–31; 2.48.1–42; 2.49.1–25 ("enough of dice" 2.46.12; who laughed, in his telling 2.46.27–30; Sahadeva shows the door 2.46.33–34; the ant-gold 2.48.4; Draupadī sees all have eaten 2.48.41; Ekalavya's sandals 2.49.8; Kṛṣṇa consecrates him 2.49.15; the yoke 2.49.24. NOT CE: *0454–*0458; App. I No. 32; *0470; *0477; *0481. Janamejaya's question 2.46.1–5 is OTT only)
+- **HOOK:** Duryodhana: "जैसे अंधे ने जुआ उलटा बाँध दिया हो…" — aur andhe pita ka chehra.
+- **MUSIC:** MUS_P1C06_J (his memory: the theme warped)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 5×2 | F2V | DHR_B | MCU: the father, in private, to his son | — | L01 | — |
+| 02 | 8 | F2V | DUR_C | MCU | who laughed (his voice runs over 03–04) | L02 | — |
+| 03 | 2 | ING | BHM_D | his memory, his grade: Bhīma laughing, on "वृकोदर" | — | — | — |
+| 04 | 4 | ING | DRP_B | his memory, his grade: Draupadī laughing with the women, on "द्रौपदी" [DESIGN: as he tells it; CE 2.43.7 does not name her] | — | — | — |
+| 05 | 2 | ING | NAK_D, SAH_D, DUR_C | his memory: the twins hold him at the false door; Sahadeva points the way, kindly | — | — | — |
+| 06 | 3 | ING | X_KING, BGD_B | his memory: kings held at the door; ant-gold heaped; one-footed men with horses of every colour; Bhagadatta's ivory swords | — | — | — |
+| 07 | 2 | ING | DRP_B | his memory: Draupadī, not eating, watches that everyone down to the dwarfs has eaten | — | — | — |
+| 08 | 3 | ING | EKL_B | CU: a right hand without a thumb sets down a pair of sandals | — | — | — |
+| 09 | 6 | ING | KRS_A, YUD_D, DHM_A, VYA_B, NRD_A, ARJ_D, BHM_D | his memory: Kṛṣṇa pours from Varuṇa's conch over Yudhiṣṭhira; Arjuna and Bhīma with the fans (his V.O. runs over 09–10) | — | L03 | massed conches |
+| 10 | 5 | ING | DHD_A, BHM_D, ARJ_D, NAK_D, SAH_D, KRS_A, X_KING | his memory: kings fall at the conch-blast; the eight laugh | — | — | laughter, warped |
+| 11 | 8 | F2V | DUR_C | MCU, to his blind father | the yoke | L04 | — |
+| 12 | 2 | ING | DHR_B | CU: the father's face on "blind" [BRIDGE] | — | — | silence |
+
+**DIALOGUE**
+- L01 · DHR_B · VOX_02 · [pleading] इसलिए द्यूत रहने दो, बेटा; द्यूत में फूट दिखती है, और फूट में राज्य का विनाश: इसे छोड़ दो, बेटा। {CE 2.46.12}
+- L02 · DUR_C · VOX_10 · [bitter] मैं वस्त्र ऊपर खींच रहा था, तो वह वृकोदर हँसा। …वहाँ पार्थ के साथ कृष्ण ज़ोर से हँसा, और स्त्रियों के साथ द्रौपदी, मेरा मन दुखाती हुई। {CE 2.46.27ab, 30}
+- L03 · DUR_C (V.O.) · VOX_10 · [hollow] …कृष्ण ने उससे उसका अभिषेक किया: वहाँ मुझे मूर्छा-सी आ गई। …धृष्टद्युम्न, पांडव, सात्यकि, और आठवें केशव, …बेसुध राजाओं को, और मुझे, देखकर, तब हँसे। {CE 2.49.15cd, 18cd, 19cd}
+- L04 · DUR_C · VOX_10 · [cold] जैसे अंधे ने जुआ उलटा बाँध दिया हो, नरेश्वर: छोटे बढ़ रहे हैं, और बड़े घट रहे हैं। {CE 2.49.24}
+
+---
+
+## P1C06S50 · INT. DHṚTARĀṢṬRA'S CHAMBER → THE NEW HALL — "THE DICE ARE MY ARROWS" · ⏱ 0:30
+- **LOC:** LOC_HASTINAPURA_CHAMBERS (night), LOC_DYUTA_SABHA (being built, day)
+- **CAST:** DHR_B, DUR_C, SHK_B, X_CRAFTSMAN, VID_B
+- **CE:** 2.50.1–28; 2.51.1–26 (win or lie slain 2.50.27; "the dice my arrows" 2.51.3; the hall built 2.51.17–19; "the world moves under the Ordainer" 2.51.25. NOT CE: *0488–*0495)
+- **HOOK:** Śakuni: "दाँवों को मेरे धनुष जानो, पासों को मेरे बाण।"
+- **MUSIC:** MUS_P1C06_J
+- **SFX:** SFX_DICE_RATTLE
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | ING | DHR_B, DUR_C | two-shot: the father pleads; the son argues the king's way — Namuci, the snake, the anthill | — | — | — |
+| 02 | 5 | F2V | DUR_C | MCU | — | L01 | — |
+| 03 | 5×2 | F2V | SHK_B | MCU, the dice in his palm | — | L02 | SFX_DICE_RATTLE |
+| 04 | 3 | ING | X_CRAFTSMAN | wide, the new hall rising: a thousand pillars of gold and beryl, crystal arches, golden seats; thousands of craftsmen | — | — | hammers, far |
+| 05 | 2 | ING | VID_B, DHR_B | MS: Vidura refuses the order; he fears the ruin of the family | — | — | — |
+| 06 | 7 | F2V | DHR_B | MCU | — | L03 | — |
+
+**DIALOGUE**
+- L01 · DUR_C · VOX_10 · [flat] या तो वह लक्ष्मी पाऊँगा, या युद्ध में मारा जाकर पड़ा रहूँगा। {CE 2.50.27cd}
+- L02 · SHK_B · VOX_11 · [soft, amused] दाँवों को मेरे धनुष जानो, पासों को मेरे बाण, भारत; पासों का हृदय मेरी प्रत्यंचा है, और बिछी हुई चौसर मेरा रथ। {CE 2.51.3}
+- L03 · DHR_B · VOX_02 · [resigned] धाता के ठहराए के वश में ही यह सारा जगत चलता है, अपने वश में नहीं। {CE 2.51.25cd}
+
+---
+
+## P1C06S51 · INT. INDRAPRASTHA → THE ROAD → HĀSTINAPURA — "CHALLENGED, I NEVER TURN BACK" · ⏱ 0:38
+- **LOC:** LOC_INDRAPRASTHA_HALL (the palace, day), LOC_HASTINAPURA_ROAD (day), LOC_HASTINAPURA_CHAMBERS (night), LOC_DYUTA_SABHA (dawn)
+- **CAST:** YUD_D, VID_B, BHM_D, ARJ_D, NAK_D, SAH_D, DRP_B, DHR_B, GAN_B, X_KURU_BRIDE, BHS_C, DRO_C, KRN_C, KRP_A, DUR_C, SHL_A, SHK_B
+- **CE:** 2.52.1–37 ("in dice there is quarrel" 2.52.10; "I tried to stop it" 2.52.11; the players 2.52.13; the vow 2.52.16; Draupadī first 2.52.17; the daughters-in-law 2.52.32; into the hall at dawn 2.52.37. NOT CE: the invitation at night; App. I No. 30)
+- **HOOK:** (chapter end) Yudhiṣṭhira: "ललकारा जाकर, मैं कभी नहीं लौटता" — aur hazaar khambhon waali sabha ka darwaaza khulta hai.
+- **MUSIC:** MUS_P1C06_K (under the vow and the journey; one bheri at the hall door)
+- **SFX:** SFX_CHARIOT_ROLL, SFX_BHERI
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | F2V | YUD_D, VID_B | two-shot, the palace by day | — | L01 | — |
+| 02 | 5×2 | F2V | VID_B | MCU, tired | — | L02 | — |
+| 03 | 7×2 | F2V | YUD_D | slow push-in to ECU | the vow | L03 | — |
+| 04 | 3 | ING | YUD_D, DRP_B, BHM_D, ARJ_D, NAK_D, SAH_D | wide, the road: the chariot Bāhlika gave; Draupadī first among the women | — | — | SFX_CHARIOT_ROLL |
+| 05 | 3 | ING | DHR_B, GAN_B, X_KURU_BRIDE, BHS_C, DRO_C, KRN_C, KRP_A, DUR_C, SHL_A, SHK_B | Hāstinapura: greetings; Gāndhārī among her daughters-in-law like Rohiṇī among the stars | — | — | — |
+| 06 | 2 | ING | X_KURU_BRIDE, DRP_B | CU: the daughters-in-law's faces in the light of Draupadī's ornaments [BRIDGE] | — | — | — |
+| 07 | 3 | ING | YUD_D, BHM_D, ARJ_D, NAK_D, SAH_D | dawn: the five walk into the thousand-pillared hall, full of gamblers | — | — | SFX_BHERI |
+
+**DIALOGUE**
+- L01 · YUD_D · VOX_05 · [quiet] द्यूत में, क्षत्ता, हमारे लिए कलह है। {CE 2.52.10a}
+- L02 · VID_B · VOX_03 · [heavy] मैं जानता हूँ, द्यूत अनर्थ का मूल है; उसे रोकने का यत्न भी मैंने किया; पर राजा ने मुझे तुम्हारे पास भेजा है। {CE 2.52.11abc}
+- L03 · YUD_D · VOX_05 · [quiet, final] अपनी इच्छा के बिना मैं शकुनि के साथ नहीं खेलूँगा, यदि वह ढीठ मुझे सभा में न ललकारे। ललकारा जाकर, मैं कभी नहीं लौटता: यही मेरा ठहराया हुआ, सनातन व्रत है। {CE 2.52.16}
 
 ---
 ### P1C06 — NOT-CE guardrails
@@ -1033,3 +1135,4 @@
 * Jarāsaṃdha (S22–S29): janm chhaaya-katha mein (STY_INLAY), Jarā "phate kapdon" mein nahi (CE: naye sone-si, 2.16.50), shareer par "seam" nahi (2.16.40) · aath vardaan nahi (*0180) · Mathurā tak gadā phenkna nahi (*0197) · bheriyaan nahi toottin, Chaitya ka shikhar toot-ta hai (*0208; 2.19.15–19) · "aadhi raat tak maun" nahi (*0221) · gadā se yuddh nahi, bhujaayein hi shastra (*0242; 2.21.10) · pandrah din nahi (*0249; CE: Kārttik pratipadā se chaudahvi raat, 2.21.17–18) · Vāyu se Bhīma ko bal nahi (*0251) · tinka/sarkanda cheerkar ishaara nahi (*0253, App. I 8) · ghutna peeth par nahi, do tukde nahi (Ganguli; *0256–*0258; CE: "पीठ पर मोड़कर तोड़ दिया", 2.22.6) · deepak nahi phootte (CE: Māgadh kaanpte hain, garbh girte hain — sirf darti striyaan dikhengi, 2.22.8) · antyeshti ki maang nahi (App. I 9).
 * Chaar dishaayein (S30–S35): Vyāsa dishaayein nahi baant-te (App. I 11; CE mein Arjuna khud prastaav karta hai, 2.23.2–4) · Bhagadatta haar kar sena-sahit nahi girta, Arjuna mahina bhar nahi rukta (*0272, *0274; CE: aath din, phir hanskar "tumhare saamne nahi tik sakta", 2.23.20–22) · Hemakūṭa aur Meru ke varsh ki yaatra nahi (App. I 12) · Karṇa ko Bhīma CE mein haraata hai (2.27.17–18) — Śiśupāla ki madad se nahi (*0291), "Kansa" nahi (Ganguli) · Nīla ki beti nahi (*0299–*0301) · Agni ka stotra nahi (App. I 14) · Ghaṭotkaca Laṅkā nahi jaata (*0309–*0314, App. I 15; CE: Bharukaccha se doot, 2.28.50) · "Antioch/Rome" ka caption nahi (2.28.49 mein sirf naam) · Kṛṣṇa pair nahi dhota, Karṇa koshaadhyaksh nahi (*0347–*0348, App. I 17; CE: Vidura vyay, Duryodhana bhentein, 2.32.8).
 * Śiśupāla (S36–S44): arghya yajña-bhoomi (antarvedī, sadas) mein, Maya-sabhā mein nahi (2.33.1–9; 2.34.23) · Nārada bolta nahi, sirf mṛgacarm jhatakta hai (*0363; 2.36.7) · Sahadeva "yuddh karo, mere haath maarega" nahi kehta (*0360–*0362) · sau aparaadh gine nahi jaate, "sau poore" nahi (*0397–*0401) · koi rath-yuddh ya raajaon ki sena nahi (App. I 24, 28; *0396) · Śiśupāla bolte-bolte chakra (2.42.21), "hā hā" ki cheekh nahi (*0400) · maa aur beta bina naam · sirf Duryodhana aur Śakuni rukte hain, Karṇa nahi (*0419) · Vyāsa ki terah saal ki bhavishyavani nahi (App. I 30)
+* Maya-sabhā ka bhram aur shadyantra (S45–S51): sarovar par hansne waale sevak, Bhīma, Arjuna aur dono yamaj (2.43.6–7); **Draupadī sirf Duryodhana ki apni kahani mein** (2.46.30), uski yaad ke rang mein · "andhe ka putra andha" kisi layer mein nahi (*0458 sabse paas) · aur chaalein, sphaṭik ka band-sa dwaar (*0420–*0424) nahi · "kapat se jeet" (*0434) nahi · kapde Yudhiṣṭhira khud nahi bhejta ("raja ki aagya se", 2.43.6) · "Kṛṣṇa" 2.46.30 mein kaun, CE nahi batata · nyauta raat mein nahi, wahan Draupadī-Bhīma nahi (2.52) · kathor na bolne ka vrat App. I 30 hai; CE ka vrat 2.52.16

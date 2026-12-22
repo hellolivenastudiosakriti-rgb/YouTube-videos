@@ -111,9 +111,9 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P1C06_F | Jarāsaṃdha | FLOW | puppet-theatre strings under Kṛṣṇa's telling (S22); a road pulse east (S23); at Girivraja only the bull-hide drums, heard in the scene (S24); no music under the challenge (S25) or the fight (S26); one roaring brass-and-drum sting at the kill (S27); THM_KRISHNA in brass for the chariot and Garuḍa, then quiet strings for the freed kings and the return (S28–S29) | 2:30 |
 | MUS_P1C06_G | The four quarters; the Rājasūya begins | FLOW | a march in four voices, one for each quarter (S30–S33); it falls away at the gate of the Northern Kurus (S32); full drums at Karṇa (S33); held breath under the fire (S34); THM_KRISHNA as he enters Indraprastha, then the Rājasūya, regal (S35) | 2:00 |
 | MUS_P1C06_H | The first honour and Śiśupāla | FLOW | regal at the altar (S36); tense, rising under the insults (S37–S40); puppet-theatre strings under the two told tales, the haṃsa (S40) and the birth (S41); iron under Bhīṣma (S42); cuts dead at the discus mid-word (S43); rain; regal and quiet as Kṛṣṇa leaves; one held note in the empty hall (S44) | 5:00 |
-| MUS_P1C06_I | The pool | FLOW | light comic cue that sours | 1:30 |
-| MUS_P1C06_J | Śakuni's offer | FLOW | THM_SHAKUNI full statement | 2:00 |
-| MUS_P1C06_K | The invitation | FLOW | single deep bheri drum, funeral pulse, nothing else | 1:00 |
+| MUS_P1C06_I | The pool | FLOW | light cue under the crystal floor; it sours at the laughter and stops on his still face (2.43.7–8) | 0:35 |
+| MUS_P1C06_J | Śakuni's way | FLOW | THM_SHAKUNI full statement on the road (2.44.18–19); low under the chamber and Kali's door; warped under Duryodhana's memory of the laughter, the tribute and the consecration; the theme returns on "the dice are my arrows" (2.51.3) | 3:47 |
+| MUS_P1C06_K | The invitation | FLOW | almost nothing under the vow (2.52.16); a slow pulse under the journey; one deep bheri as the five walk into the hall at dawn | 0:38 |
 | MUS_P1C07_A | The game | FLOW | THM_SHAKUNI accelerating over the bheri pulse | 3:00 |
 | MUS_P1C07_B | Women's quarters | FLOW | tight tension drone | 1:00 |
 | MUS_P1C07_C | The dragging | FLOW | low strings only | 1:00 |

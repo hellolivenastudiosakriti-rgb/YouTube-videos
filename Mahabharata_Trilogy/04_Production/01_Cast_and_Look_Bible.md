@@ -255,7 +255,7 @@
 | DHR_B | CH_DHRITARASHTRA | Rājā | 50–66 | P1 | full | P1C02–P1C07 | greying beard, gold diadem, heavy gold ornaments, crimson silk |
 | DHR_C | CH_DHRITARASHTRA | Vṛddha | 78–95 | P2,P3 | full | P2C01, P2C04, P2C07, P3C01, P3C07, P3C09–P3C10 | white beard, gaunt but still huge, plain white silk; in the forest bark cloth |
 | GAN_A | CH_GANDHARI | Vadhū | ~16 | P1 | full | P1C02 | bride in Gandhāra wool-and-silk, silver ornaments, the folded dark blindfold just tied |
-| GAN_B | CH_GANDHARI | Rājñī | 30–66 | P1,P2 | full | P1C02–P1C04, P1C07, P2C07–P2C08 | dark wine-red silk, gold ornaments, the folded blindfold |
+| GAN_B | CH_GANDHARI | Rājñī | 30–66 | P1,P2 | full | P1C02–P1C04, P1C06–P1C07, P2C07–P2C08 | dark wine-red silk, gold ornaments, the folded blindfold |
 | GAN_C | CH_GANDHARI | Mother of the dead | 76–92 | P3 | full | P3C07, P3C09–P3C10 | plain white mourning cotton with no ornaments (she is never a widow — she dies together with Dhṛtarāṣṭra in the forest fire), the folded blindfold, grey hair |
 | SHK_A | CH_SHAKUNI | Yuvā | ~18 | P1 | full | P1C02 | Gandhāra wool cloak over a silk tunic, silver earrings, clean-shaven |
 | SHK_B | CH_SHAKUNI | Saubala | 55–75 | P1,P2,P3 | full | P1C05–P1C07, P2C01, P2C04–P2C07, P3C07, P3C10 | grey pointed beard, dark wool shawl over black silk, silver rings, dice pouch at the belt |
@@ -308,17 +308,18 @@
 | VIK_A | CH_VIKARNA | — | ~28 | P1 | single | P1C05, P1C07 | white-and-saffron silk |
 | YUY_A | CH_YUYUTSU | Bālaka | ~13 | P1 | single | P1C03 | plain cotton |
 | YUY_B | CH_YUYUTSU | Warrior | ~50 | P3 | single | P3C01, P3C09 | bronze armour, spear |
-| KRP_A | CH_KRIPA | Ācārya | appears ~60 | P1 | full | P1C03–P1C05, P1C07 | grey beard, white cotton, sacred thread, bow |
+| KRP_A | CH_KRIPA | Ācārya | appears ~60 | P1 | full | P1C03–P1C07 | grey beard, white cotton, sacred thread, bow |
 | KRP_B | CH_KRIPA | War | appears ~80 | P2,P3 | full | P2C06, P2C08, P3C04–P3C08 | white beard, armour; bull banner |
 | KPI_A | CH_KRIPI | — | ~30 | P1 | single | P1C03 | coarse white cotton |
 | ASW_A | CH_ASHVATTHAMA | Yuvā | ~18 | P1 | single | P1C03–P1C05 | white cotton, bow, the forehead jewel |
 | ASW_B | CH_ASHVATTHAMA | War | ~48 | P2,P3 | full | P2C06, P2C08, P3C04–P3C08 | bronze armour, the jewel on the forehead catching light, lion's-tail banner |
 | ASW_C | CH_ASHVATTHAMA | Gaṅgā bank (the curse) | ~48 | P3 | full | P3C08 | no armour: body smeared with ghee, a rough garment of kuśa grass, hair grey with dust (10.13.14); the jewel still in his forehead until he gives it up — then a raw open mark where it sat (visual inference; CE says only that he gave it, 10.16.19) |
 | EKL_A | CH_EKALAVYA | — | ~18 | P1 | full | P1C03 | dark-skinned, limbs smeared with dirt, black deerskin (1.123.18); matted hair, bark rags (1.123.30); forest-wood bow [changed 21 Dec to CE words; the bow is DESIGN] |
+| EKL_B | CH_EKALAVYA | Niṣāda rājā (Rājasūya) | ~35 | P1 | single | P1C06 | only the right hand is seen: dark-skinned, the thumb gone (1.123.35); setting down a pair of sandals (2.49.8). [added 22 Dec with A31; age and the rest are DESIGN] |
 | DRU_A | CH_DRUPADA | Young (flashback) | 14–18 | P1 | single | P1C03 | a prince studying in an āśrama (1.121.9; 1.122.26): āśrama white cotton |
 | DRU_B | CH_DRUPADA | Rājā | ~55 | P1 | full | P1C03–P1C05 | gold diadem, red-gold silk |
 | DRU_C | CH_DRUPADA | Vṛddha (war) | ~85 | P2,P3 | full | P2C07–P2C08, P3C02, P3C04–P3C05 | white beard, armour |
-| DHD_A | CH_DHRISHTADYUMNA | Agnija | ~20 | P1 | full | P1C05 | rising from the fire: a diadem, the finest armour, a sword, arrows and a bow [CE 1.155.38]; ash on the skin [DESIGN] |
+| DHD_A | CH_DHRISHTADYUMNA | Agnija | ~20 | P1 | full | P1C05–P1C06 | rising from the fire: a diadem, the finest armour, a sword, arrows and a bow [CE 1.155.38]; ash on the skin [DESIGN] |
 | DHD_B | CH_DHRISHTADYUMNA | Senāpati | ~48 | P2,P3 | full | P2C08, P3C04–P3C05, P3C07–P3C08 | bronze armour, sword, commander's banner |
 | SKH_A | CH_SHIKHANDI | Śikhaṇḍinī → Śikhaṇḍin | ~20 | P2 | single | P2C08 | first a girl's garments, then a warrior's |
 | SKH_B | CH_SHIKHANDI | War | ~45 | P3 | full | P3C03, P3C08 | bronze armour, bow |
@@ -492,6 +493,7 @@
 | X_ENVOY | Envoys (dūtas) | P1 | riders and runners carrying the king's word and bringing back tribute (2.28.47–53; 2.30.40–42) |
 | X_MUSICIAN | Bards and drummers | P1,P2,P3 | bards, drummers, conch-blowers |
 | X_PRISONER_KING | Jarāsaṁdha's captives | P1 | 86 captive kings in chains |
+| X_KURU_BRIDE | Dhṛtarāṣṭra's daughters-in-law | P1 | young royal wives in silk and gold, gathered around Gāndhārī (2.52.27, 32) |
 | X_DEVA_HOST | The gods in arms | P1 | the gods of 1.218.30–37 in the sky, each with his own weapon (Yama's staff, Kubera's śibikā, Varuṇa's noose, Śiva's vicakra, the Aśvins' blazing herbs, Tvaṣṭṛ's mountain, Mitra's razor-edged discus, bows and swords); gandharvas and yakṣas with them; the Maruts round Indra (1.225.7); faces kept in glare and smoke |
 
 ---

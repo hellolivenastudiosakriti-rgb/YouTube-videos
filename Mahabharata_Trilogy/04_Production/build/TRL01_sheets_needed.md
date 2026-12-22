@@ -2,7 +2,7 @@
 
 Har character look ki **pehli approved sheet** ko us character ki baaki sheets mein face-reference banaiye (00_PRODUCTION_WORKFLOW.md niyam 2–3). Ek bhi sheet badli to uske saare clips dobara.
 
-**40 character / group sheets · 5 extras · 3 creatures · 21 location plates**
+**40 character / group sheets · 5 extras · 3 creatures · 20 location plates**
 
 
 ### `SHK_B` — शकुनि (सौबल) · Saubala · 55–75
@@ -13,9 +13,9 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 ```
 
 ### `LOC_DYUTA_SABHA` — location plate
-Trailer: TRL01S01-02, TRL01S01-03, TRL01S03-03, TRL01S03-04, TRL01S03-05, TRL01S03-06, TRL01S03-07, TRL01S03-08, TRL01S03-09, TRL01S03-10, TRL01S03-11, TRL01S03-12, TRL01S03-13, TRL01S03-14, TRL01S03-15, TRL01S08-01, TRL01S08-02
+Trailer: TRL01S01-02, TRL01S01-03, TRL01S03-01, TRL01S03-03, TRL01S03-04, TRL01S03-05, TRL01S03-06, TRL01S03-07, TRL01S03-08, TRL01S03-09, TRL01S03-10, TRL01S03-11, TRL01S03-12, TRL01S03-13, TRL01S03-14, TRL01S03-15, TRL01S08-01, TRL01S08-02
 ```text
-a newly built gaming hall: tall timber pillars with fresh carving, a sunken central floor with a dice board, tiered seating packed with kings, Dhṛtarāṣṭra's raised seat, smoke from lamps hanging in the air
+the new hall Dhṛtarāṣṭra ordered: a thousand pillars worked with gold and beryl, a hundred doors, gateways crowned with crystal, a krośa long and as wide (2.51.17; 2.45.46); spread with jewels, the dice laid out (2.45.47); painted golden seats (2.51.19); full of gamblers at dawn (2.52.37). Tiered seating, Dhṛtarāṣṭra's raised seat and lamp smoke are DESIGN [changed 22 Dec with A31 to the CE words]
 ```
 
 ### `SNJ_B` — संजय · Divya-dṛṣṭi narrator · ~63
@@ -178,12 +178,6 @@ Trailer: TRL01S02-15
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: fair, handsome, a little slighter than his twin: squarer face, narrow thoughtful eyes, straight level brows, small mole on the left cheekbone, straight hair kept in a tight knot, watchful unsmiling mouth; close-cropped beard, white-and-ochre silk, a single gold earring, sword. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
-```
-
-### `LOC_HASTINAPURA_ROAD` — location plate
-Trailer: TRL01S03-01
-```text
-a dusty royal road through fields and groves
 ```
 
 ### `BHS_C` — भीष्म (देवव्रत) · Pitāmaha (court) · ancient, appears 85–90
