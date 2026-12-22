@@ -1,4 +1,4 @@
-# P1C06 · खांडव और मय-सभा — भाग १, अध्याय ६ (≈139:55 – 165:20)
+# P1C06 · खांडव और मय-सभा — भाग १, अध्याय ६ (≈140:55 – 166:20)
 **Logline:** Ek jungle jalta hai taaki ek dhanush janm le; usi aag se ek asur-shilpi bachta hai jo aisi sabha banata hai jismein paani farsh lagta hai aur farsh paani — aur usi sabha mein ek raja ka apmaan ek aisi aag jalata hai jo Khāṇḍava se bhi badi hogi.
 **Chapter hook (end):** Yudhiṣṭhira: *"sabhā mein lalkāra gaya, to main kabhi peechhe nahi hat-ta."* — ek bheri.
 
@@ -7,7 +7,7 @@
 ## P1C06S01 · EXT. YAMUNĀ GROVE — HOT AFTERNOON — AGNI'S HUNGER · ⏱ 1:30
 - **LOC:** LOC_YAMUNA_GROVE (afternoon)
 - **CAST:** AGN_A, KRS_A, ARJ_D
-- **CE:** 1.214–1.215 (Arjuna's needs 1.215.13–16)
+- **CE:** 1.215 (Arjuna's needs 1.215.13–16; the brāhmaṇa's coming, 1.214.29–32, is P1C05S67)
 - **HOOK:** Ek brāhmaṇ jo anna nahi, poora van khaana chahta hai.
 - **MUSIC:** MUS_P1C06_A
 - **SFX:** SFX_SUN_BLAZE

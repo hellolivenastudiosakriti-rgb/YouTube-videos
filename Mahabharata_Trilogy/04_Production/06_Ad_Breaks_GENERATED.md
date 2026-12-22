@@ -1,6 +1,6 @@
 # AD BREAKS — AUTO-GENERATED from `05_Scene_Index_GENERATED.md` (`tools/ad_breaks.py`)
 
-**55 breaks in 25 chapters.** Placed by rule; the Brain strengthens any weak hook in the script pass.
+**56 breaks in 25 chapters.** Placed by rule; the Brain strengthens any weak hook in the script pass.
 
 **YouTube facts (checked 5 Dec 2026):**
 - Mid-rolls are possible only on monetized videos of 8 minutes or more. Every chapter qualifies (17:30–32:15).
@@ -45,14 +45,15 @@
 | 2 | 13:55 | P1C04S13 EXT. HASTINAPURA SQUARES — THE TALK | Shehar ek naam le raha hai — aur woh naam Duryodhana ka nahi. | P1C04S14 INT. DHṚTARĀṢṬRA'S CHAMBER — FATHER AND SON |
 | 3 | 20:55 | P1C04S19 INT. "ŚIVA'S HOUSE", VĀRAṆĀVATA — THE SMELL | "Naam 'Shiv', par ashiv" — deewar se aati chārbi, ghee aur lākh ki gandh. | P1C04S20 INT. THE LAC HOUSE — NIGHT — VIDURA'S DIGGER |
 
-## P1C05 · अग्निकन्या (42:00) — 4 breaks
+## P1C05 · अग्निकन्या (43:00) — 5 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 8:45 | P1C05S09 INT. EKACAKRĀ — DAY TO DUSK — FIVE, AND ONE | "Mere paanch putra hain; unmein se ek jaayega." | P1C05S10 EXT. BAKA'S FOREST — DAY — THE MEAL |
-| 2 | 16:40 | P1C05S19 EXT. GAṄGĀ BANK — BEFORE DAWN — "TĀPATYA" | Gandharva ne kyon roka — aur kyon haara. | P1C05S20 EXT. UTKOCAKA TĪRTHA, DHAUMYA'S ĀŚRAMA — DAY — THE PUROHITA |
-| 3 | 25:35 | P1C05S29 EXT. ARENA — KARṆA AGAINST THE "BRĀHMAṆA" | Do bhai pehli baar aamne-saamne — aur ek doosre ko nahi pehchante. | P1C05S30 INT. POTTER'S WORKSHOP — AFTERNOON — KUNTĪ WAITS |
-| 4 | 33:25 | P1C05S44 INT. HĀSTINAPURA ROYAL HALL — DAY — KARṆA: "STRIKE NOW" | Karṇa: "jab tak unki jadein nahi jamin, prahaar karo… paraakram se hi unhe maaro!" | P1C05S45 INT. HĀSTINAPURA ROYAL HALL — DAY — THE COUNCIL: "WHERE KṚṢṆA IS, THERE IS VICTORY" |
+| 1 | 7:35 | P1C05S08 INT. EKACAKRĀ — THE BRAHMIN'S INNER ROOMS — THE TURN | Ek ghar jismein har koi doosre ke badle marna chahta hai; aur ek bachcha ghaas ka tinka uthaata hai. | P1C05S09 INT. EKACAKRĀ — DAY TO DUSK — FIVE, AND ONE |
+| 2 | 14:25 | P1C05S16 INT./EXT. BRAHMIN'S HOUSE, EKACAKRĀ — DAY — "LET US GO TO PAÑCĀLA" | Ek kahaani ne paanch bhaiyon ko bechain kar diya. | P1C05S17 EXT. A HALT ON THE ROAD — DUSK — FIVE TIMES |
+| 3 | 20:55 | P1C05S25 EXT. ARENA — FIRES UNDER ASH — THE KINGS FAIL | Bheed mein ek saanwla purush paanch "brāhmaṇon" ko pehchaan leta hai. | P1C05S26 EXT. ARENA — THE BRĀHMAṆA — ELEVATION #5 |
+| 4 | 28:50 | P1C05S35 INT. POTTER'S WORKSHOP — DAY — THE PUROHITA | Drupada ka sandesh: "Arjuna dharm se meri beti ko paaye" — aur Yudhiṣṭhira ka jawaab, jo apna naam nahi batata. | P1C05S36 INT. DRUPADA'S PALACE — DAY — THE WEAPONS; "A LOTUS FROM ONE LAKE TO ANOTHER" |
+| 5 | 36:00 | P1C05S50 INT. INDRAPRASTHA ROYAL HALL — DAY — NĀRADA AND THE RULE (SHADOW PLAY) | Ek niyam banta hai: Draupadī ke saath baithe bhai ko jo dekhe, woh baarah saal van mein. | P1C05S51 EXT. INDRAPRASTHA, THE PALACE GATE — DAY — THE BRĀHMAṆA'S COWS |
 
 ## P1C06 · खांडव और मय-सभा (25:25) — 2 breaks
 

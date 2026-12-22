@@ -342,13 +342,14 @@
 | VRG_A | CH_VARGA | — | ageless | P1 | single | P1C05 | water-soaked pale silks |
 | SUB_A | CH_SUBHADRA | Kanyā | ~18 | P1 | full | P1C05 | festival silk in saffron-red, flower garlands |
 | SUB_B | CH_SUBHADRA | Mātā | ~50 | P3 | full | P3C04, P3C09 | white mourning cotton |
+| SUB_C | CH_SUBHADRA | Gopālikā | ~19 | P1 | full | P1C05 | red silk (*raktakauśeya*, 1.213.17) in a cowherd girl's form (*gopālikāvapuḥ*, 1.213.17): the silk tied short and plain as a cowherd girl wears it, flowers in the hair, no crown [DESIGN] |
 | ABH_A | CH_ABHIMANYU | — | 16 | P2,P3 | full | P2C07–P2C08, P3C04, P3C09–P3C10 | bronze-scaled armour, bow, gold earrings; at the wedding white silk |
 | UPP_PRA | CH_PRATIVINDHYA | — | ~25 | P3 | group:GRP_UPAPANDAVA | P3C07–P3C08, P3C10 | armour, bow |
 | UPP_SUT | CH_SUTASOMA | — | ~24 | P3 | group:GRP_UPAPANDAVA | P3C07–P3C08, P3C10 | armour, mace |
 | UPP_SKR | CH_SHRUTAKARMAN | — | ~23 | P3 | group:GRP_UPAPANDAVA | P3C07–P3C08, P3C10 | armour, bow |
 | UPP_STN | CH_SHATANIKA | — | ~22 | P3 | group:GRP_UPAPANDAVA | P3C07–P3C08, P3C10 | armour, sword |
 | UPP_SSN | CH_SHRUTASENA | — | ~21 | P3 | group:GRP_UPAPANDAVA | P3C07–P3C08, P3C10 | armour, sword |
-| AGN_A | CH_AGNI | — | ageless | P1,P3 | full | P1C05–P1C06, P3C10 | red-gold cotton, ash, matted tawny hair, heat-shimmer |
+| AGN_A | CH_AGNI | — | ageless | P1,P3 | full | P1C05–P1C06, P3C10 | as a brāhmaṇa: tall as a great śāla tree, bright as molten gold, tawny, with a tawny beard, like the young sun, dark clothes (*kṛṣṇavāsā*), matted hair, a face like a lotus petal, blazing with energy [CE 1.214.30–31]; a faint heat-shimmer [DESIGN] |
 | MAY_A | CH_MAYA | — | ageless | P1 | full | P1C06 | soot-stained leather apron, measuring rods, bronze tools |
 | JRS_A | CH_JARASANDHA | — | ~55 | P1 | full | P1C06 | wrestler's loincloth, oil, scars, the seam |
 | JRK_A | CH_JARA_RAKSHASI | — | ageless | P1 | single | P1C06 | ragged forest dress |
@@ -512,7 +513,7 @@
 | CR_OWL_CROWS | Owl and crows | P3 | thousands of sleeping crows in a banyan, one great owl |
 | CR_JACKAL | Jackals | P1,P2,P3 | jackals (omen) |
 | CR_VULTURE | Vultures and crows | P3 | vultures and crows (omen and battlefield) |
-| CR_COW | Cattle | P2,P3 | humped zebu cattle |
+| CR_COW | Cattle | P1,P2,P3 | humped zebu cattle |
 | CR_WHITE_SERPENT | Serpent leaving Balarāma | P3 | great white serpent sliding into the sea |
 | CR_IRON_BHIMA | The iron Bhīma | P3 | a life-size statue of dark hammered iron in Bhīma's exact likeness and build, made long ago for Duryodhana's mace practice (9.32.4, 11.11.27) |
 | CR_GATE_BEING | The being at the camp gate | P3 | a colossal figure blocking the camp gate, lit as if by sun and moon at once; a tiger skin dripping blood, a black antelope skin over one shoulder, a living serpent for a sacred thread, great snakes coiled as armlets on long thick arms holding many weapons; a fanged gaping mouth, the face ringed by tongues of real fire, countless eyes over the body; out of its blaze step many dark-skinned men holding conch, discus and mace (10.6.3–9) |

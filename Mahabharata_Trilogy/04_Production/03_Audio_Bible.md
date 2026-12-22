@@ -102,6 +102,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P1C05_N | Raivataka festival | FLOW | festive Yādava song with joyful wordless chorus, clapping, drums (S56); the song breaking into drums for the abduction (S57); the song again, slow, at the wedding (S60) | 1:15 |
 | MUS_P1C05_O | Five husbands | FLOW | THM_KRISHNA, warm, at the first meeting (S32); a quiet night line for the foot-pillow (S33); unease turning to hope for Drupada (S34); a calm, dignified line for the purohita, the weapons and the debate (S35–S36); Vyāsa (S37); a held, shimmering chord for the five Indras (S38) | 3:25 |
 | MUS_P1C05_P | Hāstinapura reacts | FLOW | low and sour for the kings and Duryodhana (S41); a bright false phrase for "by luck", then a held note (S42); the phrase turned dark for the mask (S43); drums rising under Karṇa (S44); steady and grave for the council (S45) | 3:20 |
+| MUS_P1C05_Q | A breath of joy | FLOW | one quiet sarangi-like line under Draupadī's words (S61); warmth on the embrace (S62); the Yādava festive song again for the gifts (S63); a first soft hint of THM_ABHIMANYU at the birth (S64); lullaby-warm for Draupadī's sons (S65); the picnic's own flutes, vīṇās and mṛdaṅga (S66) | 1:47 |
 | MUS_P1C06_A | Agni's hunger | FLOW | heat drone, crackling | 1:00 |
 | MUS_P1C06_B | Gāṇḍīva rises from the water | FLOW | THM_ARJUNA with THM_MAIN horns; awe | 2:00 |
 | MUS_P1C06_C | Khāṇḍava burns | FLOW | THM_WAR 138 BPM with a dissonant choir that makes the audience uneasy | 3:00 |
@@ -546,6 +547,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | VOX_69 | Bhūriśravas | dignified elder | Natural · 0.85 · 0.25 |
 | VOX_70 | Bhagadatta | ancient fierce voice | Natural · 0.85 · 0.3 |
 | VOX_71 | Balarāma | loud big voice, quick to anger | Natural · 0.85 · 0.4 |
+| VOX_72 | Subhadrā | young woman, warm and bright, quick and gentle | Natural · 0.85 · 0.3 |
 | VOX_U01 | Sūtradhāra | nervous old man | Natural · 0.85 · 0.3 |
 | VOX_U03 | Dāśarāja | hard shrewd middle-aged man | Natural · 0.85 · 0.3 |
 | VOX_U05 | Śālva | proud cruel king | Natural · 0.85 · 0.35 |

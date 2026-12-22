@@ -131,7 +131,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 ### `LOC_YAMUNA_GROVE` — location plate
 Trailer: TRL01S02-11
 ```text
-a shady grove by the Yamunā on a hot afternoon
+a pleasure-ground on the Yamunā: many kinds of fine trees, high and low houses like Indra's (1.214.18), food, drink, garlands and gems laid out (1.214.19–20); a lovely spot nearby with two costly seats (1.214.26–27)
 ```
 
 ### `LOC_KHANDAVA` — location plate

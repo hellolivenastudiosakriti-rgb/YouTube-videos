@@ -587,9 +587,16 @@ This sequence is an intercut, in this order:
 - **Screenplay:** `../03_Screenplays/1A/A24_Arjun_ke_Barah_Varsh.md` (v1, 22 Dec).
 
 **A25 · A breath of joy (2:11–2:13)**
-- **QUIET@131:** Draupadī: "Even a tightly tied bundle — the first knot loosens" (1.213.15). Subhadrā in red silk, as a cowherd woman: "I am your servant." Draupadī: "May your husband be without a rival!" (1.213.17–20).
-- **The family grows:** the Vṛṣṇi gifts; Abhimanyu; Draupadī's five sons; the reign (AD-20-04 to AD-20-07), in quick beats.
-- **HOOK@132:** the Yamunā picnic: "It's hot, Kṛṣṇa" (AD-20-08). A stranger comes to the two friends (AD-20-09).
+- **QUIET@131 (AD-20-03):** Draupadī: "Go there, Kaunteya, where the Sātvata girl is. Even of a well-tied load the first binding loosens" (1.213.15); he asks forgiveness again and again (1.213.16). Subhadrā in red silk, in a cowherd girl's form, bows to Pṛthā: "I am your servant." Draupadī rises and embraces her: "May your husband have no rival!" "So be it" (1.213.17–20).
+- **The family grows (AD-20-04 to AD-20-07):** the Vṛṣṇis come with the bride-gifts; Balarāma, who wanted to rid the earth of Kauravas, gives Arjuna a greeting gift (1.213.49); "that great river of wealth… brought grief to their enemies" (1.213.50–51). Abhimanyu: "fearless, and full of *manyu*" (1.213.60). Draupadī's five sons (1.213.72–73). "So all the Pāṇḍavas lived glad and free from care" (1.214.13).
+- **HOOK@132 (AD-20-08, AD-20-09):** "It's hot, Kṛṣṇa: let's go to the Yamunā" (1.214.14). The pleasure-ground; Draupadī and Subhadrā giving out clothes and jewels (1.214.22). The two friends alone; a brāhmaṇa like a great śāla tree, bright as molten gold, dark-clothed, blazing (1.214.29–31). They spring to their feet.
+- **Not CE:** "dressed not as a queen" (Ganguli); Kuntī smelling Subhadrā's head (*2070); Draupadī's lap and the Ānarta warriors (App. I No. 116); a seven-night feast, palanquins, Bāhlika horses, the drinking (*2078, *2084, *2087, *2092–*2093); the elephants as Balarāma's gift (Ganguli); hunting (*2097); Kṛṣṇa surveying Khāṇḍava (App. I No. 117); Satyabhāmā (*2102); Kṛṣṇa knowing at sight that it is Agni (*2106).
+- **Notes from the screenplay (22 Dec):**
+  - Seven scenes, 2:00. No [BRIDGE].
+  - New look `SUB_C` (red silk, a cowherd girl's form). `AGN_A` was "red-gold cotton"; the CE has dark clothes (*kṛṣṇavāsā*, 1.214.31). Fixed.
+  - Draupadī's sons are named from 1.213.72–73 (Arjuna's son Śrutakarman), as the table below says.
+  - Production `P1C05` S61 (1:00) becomes S61–S67 (2:00). Agni's first words (1.215.2–3) moved out of P1C05: they open A26 (`P1C06` S01).
+- **Screenplay:** `../03_Screenplays/1A/A25_Ek_Saans_Bhar_Sukh.md` (v1, 22 Dec).
 
 **A26 · Khāṇḍava (2:13–2:22)**
 - **HOOK@133:** "I am Pāvaka" (1.215.1–11). Indra guards the forest for Takṣaka. The CE gives no reason for Agni's hunger; App. 118 is not CE.
@@ -854,6 +861,7 @@ These cards are not in the theatrical cut, or appear there only as a mirror.
 | A year with each husband | No rotation; only the twelve-year rule | AD-18-16 |
 | Subhadrā drives the chariot | App. I Nos. 114–115 (not *2056, which is only an army escort). The CE: Arjuna lifts her onto the chariot by force and goes (1.212.7–8) | AD-19-11 |
 | Ulūpī bears Irāvat here; her boon of invincibility in water | Stars *2025, *2029. The CE: one night; at sunrise he leaves (1.206.34) | AD-19-03 |
+| Kuntī smells Subhadrā's head and blesses her | Star *2070 (Ganguli). The CE: Subhadrā bows to Pṛthā; Kuntī is very pleased (1.213.18, 21) | AD-20-03 |
 | Hanumān on the Khāṇḍava banner; "Sudarśana" at Khāṇḍava; Kṛṣṇa as charioteer | An unnamed monkey; the discus is not named; two chariots | AD-21-03, AD-21-06 |
 | Khāṇḍava burns fifteen days | Six days | AD-21-19 |
 | Jarāsaṃdha torn into two halves | His back is broken | SA-02-10 |

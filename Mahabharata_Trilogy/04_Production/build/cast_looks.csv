@@ -172,13 +172,14 @@ CTR_B,CH_CHITRANGADAA,चित्रांगदा,Mātā,~45,P3,single,P3C09,
 VRG_A,CH_VARGA,वर्गा (अप्सरा),—,ageless,P1,single,P1C05,—,apsaras freed from a crocodile's form; water-soaked pale silks,—
 SUB_A,CH_SUBHADRA,सुभद्रा,Kanyā,~18,P1,full,P1C05,—,"golden-fair young woman with a golden radiance, bright fearless eyes; festival silk in saffron-red, flower garlands",—
 SUB_B,CH_SUBHADRA,सुभद्रा,Mātā,~50,P3,full,"P3C04, P3C09",—,"golden-fair young woman with a golden radiance, bright fearless eyes; white mourning cotton",—
+SUB_C,CH_SUBHADRA,सुभद्रा,Gopālikā,~19,P1,full,P1C05,—,"golden-fair young woman with a golden radiance, bright fearless eyes; red silk (*raktakauśeya*, 1.213.17) in a cowherd girl's form (*gopālikāvapuḥ*, 1.213.17): the silk tied short and plain as a cowherd girl wears it, flowers in the hair, no crown [DESIGN]",—
 ABH_A,CH_ABHIMANYU,अभिमन्यु,—,16,P2 P3,full,"P2C07–P2C08, P3C04, P3C09–P3C10",VOX_41,"fair sixteen-year-old warrior with his father's long eyes and his uncle Kṛṣṇa's half-smile, fearless; bronze-scaled armour, bow, gold earrings; at the wedding white silk",—
 UPP_PRA,CH_PRATIVINDHYA,प्रतिविंध्य,—,~25,P3,group:GRP_UPAPANDAVA,"P3C07–P3C08, P3C10",—,"Draupadī's eldest son: dark like his mother, Yudhiṣṭhira's calm brow; armour, bow",—
 UPP_SUT,CH_SUTASOMA,सुतसोम,—,~24,P3,group:GRP_UPAPANDAVA,"P3C07–P3C08, P3C10",—,"Bhīma's son by Draupadī: fair, broad, cheerful; armour, mace",—
 UPP_SKR,CH_SHRUTAKARMAN,श्रुतकर्मा,—,~23,P3,group:GRP_UPAPANDAVA,"P3C07–P3C08, P3C10",—,"Arjuna's son by Draupadī: dark, lean, intense; armour, bow",—
 UPP_STN,CH_SHATANIKA,शतानीक,—,~22,P3,group:GRP_UPAPANDAVA,"P3C07–P3C08, P3C10",—,"Nakula's son: fair, handsome, wavy hair; armour, sword",—
 UPP_SSN,CH_SHRUTASENA,"श्रुतसेन (10.8.57 में ""श्रुतकीर्ति"")",—,~21,P3,group:GRP_UPAPANDAVA,"P3C07–P3C08, P3C10",—,"Sahadeva's son: fair, serious, straight hair; armour, sword",—
-AGN_A,CH_AGNI,अग्नि,—,ageless,P1 P3,full,"P1C05–P1C06, P3C10",VOX_43,"huge tawny-bearded brahmin whose skin shimmers like heat-haze, eyes like embers; red-gold cotton, ash, matted tawny hair, heat-shimmer","flames for hair, red skin"
+AGN_A,CH_AGNI,अग्नि,—,ageless,P1 P3,full,"P1C05–P1C06, P3C10",VOX_43,"huge tawny-bearded brahmin whose skin shimmers like heat-haze, eyes like embers; as a brāhmaṇa: tall as a great śāla tree, bright as molten gold, tawny, with a tawny beard, like the young sun, dark clothes (*kṛṣṇavāsā*), matted hair, a face like a lotus petal, blazing with energy [CE 1.214.30–31]; a faint heat-shimmer [DESIGN]","flames for hair, red skin"
 MAY_A,CH_MAYA,मय (असुर-शिल्पी),—,ageless,P1,full,P1C06,VOX_57,"small wiry asura architect, soot-dark skin, brilliant restless eyes; soot-stained leather apron, measuring rods, bronze tools","horns, fangs"
 JRS_A,CH_JARASANDHA,जरासंध,—,~55,P1,full,P1C06,VOX_58,"massive scarred king of Magadha with a faint seam running down the centre of his body (joined by Jarā); wrestler's loincloth, oil, scars, the seam",split body
 JRK_A,CH_JARA_RAKSHASI,जरा (राक्षसी),—,ageless,P1,single,P1C06,—,"old rākṣasī, kindly-grotesque; ragged forest dress",—

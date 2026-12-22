@@ -2038,8 +2038,9 @@ Karṇa's birth and his gift of the armour are told twice in the CE. The Ādi gi
 - He sends Subhadrā in red silk, dressed as a cowherd woman (1.213.17); she looks lovelier for it. She bows to Pṛthā.
 - Lines (CE): Subhadrā to Draupadī: "I am your servant." Draupadī rises, embraces her: "May your husband be without a rival!" Subhadrā: "So be it" (1.213.19–20).
 - The Pāṇḍavas rejoice; Kuntī is very pleased (1.213.21).
-- ⚠ Not CE: Kuntī smelling her head (*2070); a return procession with Dhaumya (App. 116).
-- Film: tension and grace in one scene, both CE.
+- ⚠ Not CE: Subhadrā going to the city among the cowherd women (*2069); Kuntī smelling her head and blessing her (*2070, printed by Ganguli); Draupadī's longer blessings (*2071–*2072); *2073–*2074; Draupadī taking her on her lap, the cheering Ānarta warriors (App. I No. 116).
+- Ganguli: "dressed not as a queen" is his addition; the CE says only red silk and a cowherd girl's form (1.213.17).
+- Film: A25.1–A25.2; tension and grace, both CE.
 
 **AD-20-04 · The Vṛṣṇis bring the wedding gifts** · `MAIN` (short) · CE 1.213.22–56
 - Kṛṣṇa comes with Balarāma and the Vṛṣṇi-Andhaka chiefs: Akrūra, Anādhṛṣṭi, Uddhava ("disciple of Bṛhaspati"), Satyaka, Sātyaki, Kṛtavarman, Pradyumna, Sāmba, Niśaṭha, Śaṅku, Cārudeṣṇa, Jhillī, Vipṛthu, Sāraṇa, Gada.
@@ -2047,33 +2048,39 @@ Karṇa's birth and his gift of the armour are told twice in the CE. The Ādi gi
 - The bride-gifts (1.213.40–48): 1,000 golden four-horse chariots with drivers; 10,000 Mathurā milch cows; 1,000 white mares in gold; 500 + 500 black-maned white mules; 1,000 skilled serving-women, each with 100 gold pieces at the neck; ten man-loads of gold; 1,000 rutting war-elephants with riders.
 - Balarāma gives Arjuna a gift "to show his affection for the alliance" (1.213.49).
 - They feast for many days, then return to Dvārakā with Balarāma at their head (1.213.55–56).
-- ⚠ Not CE: horses by the hundred thousand, palanquins, a seven-day feast (*2078); Balarāma's wine-list (*2092).
-- Film: Balarāma, enraged in AD-19-13, now comes with gifts.
+- ⚠ Not CE: Saṃkarṣaṇa and Akrūra bringing wealth to Subhadrā, a seven-night wedding feast (*2078); a thousand palanquins (*2084); a hundred thousand Bāhlika horses (*2087, printed by Ganguli); the drinking of Balarāma and the others (*2092–*2093); *2075–*2077, *2079–*2083, *2085–*2086, *2088–*2091, *2094–*2095.
+- Ganguli gives the thousand elephants to Balarāma. In the CE they carry on the list of Janārdana's gifts (1.213.46–48); Balarāma's own gift to Arjuna is a separate greeting gift (*pādagrāhaṇika*, 1.213.49), not named.
+- Film: A25.3. Balarāma, enraged in AD-19-13, now comes with gifts.
 
 **AD-20-05 · Abhimanyu** · `MAIN` · CE 1.213.57–70
 - Kṛṣṇa stays on in Indraprastha with Arjuna (1.213.57).
 - Subhadrā bears Abhimanyu, "like Paulomī bearing Jayanta". The name: abhī ("fearless") + manyumat ("wrathful") (1.213.58–60). Yudhiṣṭhira gives 10,000 cows and as many gold coins.
 - He is Kṛṣṇa's darling from childhood; Kṛṣṇa performs his rites. He learns the four-footed, ten-fold science of the bow, divine and human, from Arjuna, who sees him as his equal: "like Kṛṣṇa in heroism, energy and looks" (1.213.63–70).
-- ⚠ Not CE: "24 days" (*2096); hunting (*2097).
+- ⚠ Not CE: "24 days" (*2096); hunting deer and boars (*2097, printed by Ganguli).
+- Film: A25.4: the birth, the name, "dear to Vāsudeva and to all his fathers" (1.213.63). The boy's training (1.213.65–69) stays for the OTT: the film has no child look.
 
 **AD-20-06 · Draupadī's five sons** · `MENTION` · CE 1.213.71–82
 - One year apart (1.213.71–79): Prativindhya (of Yudhiṣṭhira), Sutasoma (of Bhīma), Śrutakarman (of Arjuna), Śatānīka (of Nakula), Śrutasena (of Sahadeva), each name explained in the CE.
 - Dhaumya performs their rites; they learn the Veda, and weapons from Arjuna (1.213.80–82).
-- Film: the names vary inside the CE. Arjuna's son is Śrutakarman here but Śrutakīrti at 1.57.102 and 1.90.82; Sahadeva's son is Śrutasena here and at 1.57.103 but Śrutakarman at 1.90.82 (see AD-11 note).
+- Film: A25.5 (the five names, 1.213.72–73). The names vary inside the CE. Arjuna's son is Śrutakarman here but Śrutakīrti at 1.57.102 and 1.90.82; Sahadeva's son is Śrutasena here and at 1.57.103 but Śrutakarman at 1.90.82 (see AD-11 note).
 
 **AD-20-07 · Yudhiṣṭhira's reign** · `MENTION` · CE 1.214.1–13
 - "Living in Indraprastha, they struck down other kings at the command of Dhṛtarāṣṭra and Bhīṣma" (1.214.1).
 - Yudhiṣṭhira serves dharma, artha and kāma equally, "as a fourth among them"; Dhaumya and other brāhmaṇas attend him (1.214.8); he never says anything false or unkind. The Pāṇḍavas live happy, without fever, making kings tremble (1.214.13).
+- ⚠ Not CE: *2098–*2100. Ganguli: "Brahmanas with Dhananjaya at their head"; the CE has Dhaumya (1.214.8).
+- Film: A25.5 (1.214.13 as V.O.).
 
 **AD-20-08 · "It's hot, Kṛṣṇa": the Yamunā picnic** · `MAIN` · CE 1.214.14–25
 - Lines (CE): Arjuna: "It's hot, Kṛṣṇa; let's go to the Yamunā, play with friends and come back by evening." Kṛṣṇa: "I'd like that too" (1.214.14–16). They take Yudhiṣṭhira's leave (1.214.17).
 - Pavilions, food, drink, garlands. Women play in the woods, in the water and in the houses. Draupadī and Subhadrā, both merry with drink, hand out costly clothes and jewels to the women. Some dance, some shout, some laugh, some drink fine wine, some weep, some hit each other, some whisper secrets; flutes, vīṇās and drums (1.214.18–25).
-- ⚠ Not CE: Kṛṣṇa surveying Khāṇḍava and foreseeing the burning (App. 117); Satyabhāmā (*2102).
-- Film: a breath of joy before the fire.
+- ⚠ Not CE: Kṛṣṇa surveying Khāṇḍava and foreseeing the burning (App. 117); the women's bodies (*2101, printed by Ganguli); Satyabhāmā (*2102); *2103. Ganguli "sing" for *cukruśuḥ*: they cried out (1.214.23).
+- Film: A25.6; a breath of joy before the fire.
 
 **AD-20-09 · Two friends; a stranger** · `MAIN` · CE 1.214.26–32
 - Kṛṣṇa and Arjuna slip away to a lovely spot nearby, sit on costly seats and talk over past exploits and loves (1.214.26–28).
 - A brāhmaṇa comes: tall as a great śāla tree, gold as molten metal, tawny-bearded, dark-clothed, matted-haired, lotus-faced, blazing with energy (1.214.29–32). They spring to their feet.
+- ⚠ Not CE: the two by a lion-throne (*2104); the brāhmaṇa coming to burn Khāṇḍava (*2105); Kṛṣṇa knowing at once that it is Agni (*2106). Ganguli "dressed in rags": the CE has *kṛṣṇavāsā*, dark-clothed (1.214.31).
+- Film: A25.7; the hook into A26.
 
 ---
 

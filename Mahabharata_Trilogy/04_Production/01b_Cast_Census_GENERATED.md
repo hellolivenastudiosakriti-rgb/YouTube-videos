@@ -6,23 +6,23 @@ Source: `01_Cast_and_Look_Bible.md` · generator: `tools/mbx.py census`
 | | भाग १ | भाग २ | भाग ३ | **पूरी त्रयी (unique)** |
 |---|---|---|---|---|
 | Named characters / beings (on screen) | 87 | 65 | 77 | **146** |
-| …of which speaking (own voice ID) | 64 | 51 | 41 | **101** |
-| Looks (age + costume states) | 143 | 93 | 99 | **260** |
-| **Reference sheets to make** (group sheet = 1) | 135 | 89 | 93 | **243** |
+| …of which speaking (own voice ID) | 65 | 51 | 41 | **102** |
+| Looks (age + costume states) | 144 | 93 | 99 | **261** |
+| **Reference sheets to make** (group sheet = 1) | 136 | 89 | 93 | **244** |
 | VFX design boards (no face sheet) | 1 | 2 | 0 | **2** |
 | Extras crowd-type sheets | 22 | 22 | 20 | **34** |
-| Creature / animal / emblem sheets | 16 | 10 | 18 | **29** |
+| Creature / animal / emblem sheets | 17 | 10 | 18 | **29** |
 | Tier T1 characters | 18 | 18 | 18 | **18** |
 | Tier T2 characters | 32 | 30 | 33 | **52** |
 | Tier T3 characters | 37 | 17 | 26 | **76** |
 
-**Grand total reference images (characters + extras + creatures): 306** (+ 2 VFX design boards).
+**Grand total reference images (characters + extras + creatures): 307** (+ 2 VFX design boards).
 
 ## 2. Production order — sheets that must exist BEFORE each part starts
 
 | Part | New character sheets | Carried over from earlier parts |
 |---|---|---|
-| भाग १ — प्रतिज्ञा और सभा | **135** | 0 |
+| भाग १ — प्रतिज्ञा और सभा | **136** | 0 |
 | भाग २ — वन और शंख | **59** | 30 |
 | भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | **49** | 44 |
 
@@ -30,7 +30,7 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 
 ## 3. Part-wise cast list (CHAR → looks used in that part)
 
-### भाग १ — प्रतिज्ञा और सभा — 87 characters · 143 looks · 135 sheets
+### भाग १ — प्रतिज्ञा और सभा — 87 characters · 144 looks · 136 sheets
 
 | Tier | CHAR | नाम | Looks in this part | Voice |
 |---|---|---|---|---|
@@ -76,7 +76,7 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T2 | `CH_NARADA` | नारद | `NRD_A` | VOX_37 |
 | T2 | `CH_ULUPI` | उलूपी | `ULP_A` | VOX_38 |
 | T2 | `CH_CHITRANGADAA` | चित्रांगदा | `CTR_A` | — |
-| T2 | `CH_SUBHADRA` | सुभद्रा | `SUB_A` | — |
+| T2 | `CH_SUBHADRA` | सुभद्रा | `SUB_A` · `SUB_C` | — |
 | T2 | `CH_AGNI` | अग्नि | `AGN_A` | VOX_43 |
 | T2 | `CH_MAYA` | मय (असुर-शिल्पी) | `MAY_A` | VOX_57 |
 | T2 | `CH_JARASANDHA` | जरासंध | `JRS_A` | VOX_58 |
@@ -1390,7 +1390,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 ```
 </details>
 
-<details><summary><b>CH_SUBHADRA</b> — सुभद्रा (T2, 2 looks)</summary>
+<details><summary><b>CH_SUBHADRA</b> — सुभद्रा (T2, 3 looks)</summary>
 
 **SUB_A · Kanyā · age ~18 · P1**
 ```text
@@ -1400,6 +1400,11 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 **SUB_B · Mātā · age ~50 · P3**
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: golden-fair young woman with a golden radiance, bright fearless eyes; white mourning cotton. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
+```
+**SUB_C · Gopālikā · age ~19 · P1**
+```text
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: golden-fair young woman with a golden radiance, bright fearless eyes; red silk (*raktakauśeya*, 1.213.17) in a cowherd girl's form (*gopālikāvapuḥ*, 1.213.17): the silk tied short and plain as a cowherd girl wears it, flowers in the hair, no crown [DESIGN]. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 </details>
@@ -1447,7 +1452,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 
 **AGN_A · — · age ageless · P1, P3**
 ```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: huge tawny-bearded brahmin whose skin shimmers like heat-haze, eyes like embers; red-gold cotton, ash, matted tawny hair, heat-shimmer. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: huge tawny-bearded brahmin whose skin shimmers like heat-haze, eyes like embers; as a brāhmaṇa: tall as a great śāla tree, bright as molten gold, tawny, with a tawny beard, like the young sun, dark clothes (*kṛṣṇavāsā*), matted hair, a face like a lotus petal, blazing with energy [CE 1.214.30–31]; a faint heat-shimmer [DESIGN]. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; flames for hair, red skin.
 ```
 </details>
@@ -2226,7 +2231,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 * `CR_OWL_CROWS` (P3) — Owl and crows: `photoreal wildlife reference, natural light: thousands of sleeping crows in a banyan, one great owl; side, front and 3/4 views.`
 * `CR_JACKAL` (P1, P2, P3) — Jackals: `photoreal wildlife reference, natural light: jackals (omen); side, front and 3/4 views.`
 * `CR_VULTURE` (P3) — Vultures and crows: `photoreal wildlife reference, natural light: vultures and crows (omen and battlefield); side, front and 3/4 views.`
-* `CR_COW` (P2, P3) — Cattle: `photoreal wildlife reference, natural light: humped zebu cattle; side, front and 3/4 views.`
+* `CR_COW` (P1, P2, P3) — Cattle: `photoreal wildlife reference, natural light: humped zebu cattle; side, front and 3/4 views.`
 * `CR_WHITE_SERPENT` (P3) — Serpent leaving Balarāma: `photoreal wildlife reference, natural light: great white serpent sliding into the sea; side, front and 3/4 views.`
 * `CR_IRON_BHIMA` (P3) — The iron Bhīma: `photoreal wildlife reference, natural light: a life-size statue of dark hammered iron in Bhīma's exact likeness and build, made long ago for Duryodhana's mace practice (9.32.4, 11.11.27); side, front and 3/4 views.`
 * `CR_GATE_BEING` (P3) — The being at the camp gate: `photoreal wildlife reference, natural light: a colossal figure blocking the camp gate, lit as if by sun and moon at once; a tiger skin dripping blood, a black antelope skin over one shoulder, a living serpent for a sacred thread, great snakes coiled as armlets on long thick arms holding many weapons; a fanged gaping mouth, the face ringed by tongues of real fire, countless eyes over the body; out of its blaze step many dark-skinned men holding conch, discus and mace (10.6.3–9); side, front and 3/4 views.`
