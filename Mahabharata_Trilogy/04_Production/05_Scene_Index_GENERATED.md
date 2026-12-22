@@ -2,7 +2,7 @@
 
 | Part | Chapters | Runtime | Clips to generate (incl. auto alt-takes) | VO characters (ElevenLabs) |
 |---|---|---|---|---|
-| भाग १ — प्रतिज्ञा और सभा | 7 | 201 min 25 s | 2325 | 69,959 |
+| भाग १ — प्रतिज्ञा और सभा | 7 | 201 min 55 s | 2358 | 71,237 |
 | भाग २ — वन और शंख | 8 | 185 min 05 s | 1812 | 45,002 |
 | भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | 10 | 238 min 05 s | 2417 | 97,958 |
 | ट्रेलर (Trailer) | 1 | 2 min 54 s | 4 new + 64 film clips pulled | 0 new (25 lines cut from film takes) |
@@ -228,7 +228,7 @@
 | P1C06S50 | INT. DHṚTARĀṢṬRA'S CHAMBER → THE NEW HALL — "THE DICE ARE MY ARROWS" | 0:30 | LOC_HASTINAPURA_CHAMBERS LOC_DYUTA_SABHA | DHR_B DUR_C SHK_B X_CRAFTSMAN VID_B | 2.50.1–28; 2.51.1–26 (win or lie slain 2.50.27; "the dice my arrows" 2.51.3; the hall built 2.51.17–19; "the world moves under the Ordainer" 2.51.25. NOT CE: *0488–*0495) | Śakuni: "दाँवों को मेरे धनुष जानो, पासों को मेरे बाण।" |
 | P1C06S51 | INT. INDRAPRASTHA → THE ROAD → HĀSTINAPURA — "CHALLENGED, I NEVER TURN BACK" | 0:38 | LOC_INDRAPRASTHA_HALL LOC_HASTINAPURA_ROAD LOC_HASTINAPURA_CHAMBERS LOC_DYUTA_SABHA | YUD_D VID_B BHM_D ARJ_D NAK_D SAH_D DRP_B DHR_B GAN_B X_KURU_BRIDE BHS_C DRO_C KRN_C KRP_A DUR_C SHL_A SHK_B | 2.52.1–37 ("in dice there is quarrel" 2.52.10; "I tried to stop it" 2.52.11; the players 2.52.13; the vow 2.52.16; Draupadī first 2.52.17; the daughters-in-law 2.52.32; into the hall at dawn 2.52.37. NOT CE: the invitation at night; App. I No. 30) | (chapter end) Yudhiṣṭhira: "ललकारा जाकर, मैं कभी नहीं लौटता" — aur hazaar khambhon waali sabha ka darwaaza khulta hai. |
 
-## P1C07 · द्यूत — भाग १, अध्याय ७ (≈170:55 – 201:25) · PART I CLIMAX — 30:30 · 393 clips (137 auto alt-takes)
+## P1C07 · द्यूत — भाग १, अध्याय ७ (≈170:55 – 201:55) · PART I CLIMAX — 31:00 · 426 clips (128 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -249,12 +249,17 @@
 | P1C07S15 | INT. THE DYŪTA SABHĀ — DAY — THE GARMENT | 1:20 | LOC_DYUTA_SABHA | DUH_B DRP_C X_KING BHM_D X_COURTIER DHR_B | 2.61.40–50 ("another garment of the same kind appeared, many times" 2.61.41: no agent, no prayer, no number. NOT CE: Draupadī's prayer *0542–*0550; Kṛṣṇa coming *0543; "by his grace" *0551; "108" *0552; Dharma's many-coloured garments *0544, *0553; *0554–*0555; light beams, Kṛṣṇa's image) | Woh kisi ko nahi pukaarti. CE koi kaaran nahi deta — vastra bas aata rehta hai. |
 | P1C07S16 | INT. THE DYŪTA SABHĀ — DAY — VIDURA: "HALF THE FRUIT OF THE LIE" | 0:45 | LOC_DYUTA_SABHA | VID_B X_KING KRN_C DUH_B DRP_C | 2.61.51–82 (Prahlāda, Virocana and Sudhanvan, told by Vidura 2.61.58–80; Kaśyapa's division of the sin 2.61.70. NOT CE: *0556–*0559) | Vidura: "जो उत्तर नहीं देता, वह झूठ के फल का आधा भागी है" — aur raja phir bhi chup. |
 | P1C07S17 | INT. THE DYŪTA SABHĀ — DAY — "SLAVE OR NOT SLAVE" | 0:50 | LOC_DYUTA_SABHA | DRP_C X_KING BHS_C DUR_C YUD_D BHM_D DRO_C VID_B | 2.62.1–38 ("friend of Vāsudeva" 2.62.10; "as a strong man sees dharma" 2.62.15; "Yudhiṣṭhira is the authority" 2.62.21; "forbear" 2.62.38. NOT CE: *0560–*0566) | "दासी हूँ या अदासी?" — aur Bhīṣma prashn Yudhiṣṭhira ko lauta dete hain. |
-| P1C07S18 | INT. HALL — THE THIGH | 1:45 | LOC_DYUTA_SABHA | DUR_C KRN_C DRP_C BHM_D VID_B ARJ_D YUD_D | 2.63.8–21 |  |
-| P1C07S19 | INT. HALL — THE JACKAL AND THE BOONS | 2:45 | LOC_DYUTA_SABHA | DHR_B DRP_C GAN_B VID_B BHS_C DRO_C KRP_A DUR_C YUD_D | 2.63.22–36 | Teesra var lene se inkaar — Part I ki sabse thandi, sabse garvili line. |
-| P1C07S20 | EXT. ROAD / INT. HALL — NIGHT — ANUDYŪTA | 1:45 | LOC_HASTINAPURA_ROAD LOC_DYUTA_SABHA | PRK_A YUD_D SHK_B DUR_C BHM_D ARJ_D | 2.66–2.67 (terms 2.66.18–19; 2.67.2–4, 21) | Ghar ka raasta aadha taya — aur ek sawaar peeche se aata hai. |
-| P1C07S21 | INT. HALL — THE FOUR VOWS — ELEVATION #8 | 2:30 | LOC_DYUTA_SABHA | BHM_E ARJ_E SAH_E NAK_E YUD_E DUH_B SHK_B DUR_C KRN_C | 2.68 (deerskins 2.68.1; Duḥśāsana dances 2.68.2; vows 2.68.21–45) | Chaar 85mm close-ups — chaar pratigyaein — Part III mein chaaron poori hongi. |
-| P1C07S22 | EXT. HASTINAPURA STREETS — PRE-DAWN — THE DEPARTURE | 3:00 | LOC_HASTINAPURA_CITY LOC_VIDURA_HOUSE LOC_DYUTA_SABHA | KUN_D VID_B YUD_E BHM_E ARJ_E SAH_E NAK_E DRP_D DHM_A NRD_A X_CITIZEN X_RISHI | 2.69–2.71 (Vidura's description 2.71.3–22; Draupadī's prophecy 2.71.18–20; omens 2.71.25–28; Nārada 2.71.29–30) | Woh vidaai jo kisi film ne nahi dikhayi. |
-| P1C07S23 | INT. EMPTY HALL — NIGHT — "काल उलटा दिखाता है" | 1:45 | LOC_HASTINAPURA_CHAMBERS | DHR_B SNJ_A | 2.72.3–18 | (chapter end) Deepak bujhta hai. Andhera. Teraah saal door se ek shankh. |
+| P1C07S18 | INT. THE DYŪTA SABHĀ — DAY — "CHOOSE ANOTHER HUSBAND" | 0:54 | LOC_DYUTA_SABHA | DRP_C BHM_D KRN_C X_COURTIER YUD_D DUR_C | 2.63.1–8 (Karṇa: "three own nothing" 2.63.1; "choose another husband" 2.63.3; Bhīma blames Yudhiṣṭhira 2.63.7. NOT CE: *0567) | Karṇa: "दूसरा पति जल्दी चुन लो" — aur Bhīma ka gussa Karṇa par nahi, apne bade bhai par. |
+| P1C07S19 | INT. THE DYŪTA SABHĀ — DAY — THE THIGH | 0:36 | LOC_DYUTA_SABHA | DUR_C KRN_C DRP_C BHM_D X_KING | 2.63.9–15 (he "shows" his left thigh, smiling at Karṇa, as Draupadī looks 2.63.10–12; the vow 2.63.14; the flames 2.63.15. NOT CE: *0568 the crown; App. I No. 38: the thighs shown again and again, Draupadī's curse, the other vows) | Ek jaangh, aur ek pratigya jo Kurukṣetra tak jaayegi. |
+| P1C07S20 | INT. THE DYŪTA SABHĀ — DAY — "WEALTH WON IN A DREAM" | 0:40 | LOC_DYUTA_SABHA | VID_B BHM_D X_COURTIER DUR_C ARJ_D NAK_D SAH_D | 2.63.16–21 (Vidura: "a danger like Varuṇa's noose" 2.63.16; "as wealth won in a dream" 2.63.19; Arjuna 2.63.21. NOT CE: App. I No. 38) | Arjuna: "जो स्वयं को हार चुका, वह किसका स्वामी है?" |
+| P1C07S21 | INT. DHṚTARĀṢṬRA'S FIRE-CHAMBER / THE DYŪTA SABHĀ — DAY — THE JACKAL | 0:35 | LOC_HASTINAPURA_CHAMBERS LOC_DYUTA_SABHA | CR_JACKAL VID_B GAN_B BHS_C DRO_C KRP_A DHR_B | 2.63.22–26 (a jackal in the agnihotra, asses, fierce birds 2.63.22; Bhīṣma, Droṇa and Kṛpa: "svasti, svasti" 2.63.23; "you are lost, Duryodhana" 2.63.25) | Agnihotra mein ek siyaar chillata hai, aur andha raja pehli baar bolta hai. |
+| P1C07S22 | INT. THE DYŪTA SABHĀ — DAY — THE BOONS | 1:15 | LOC_DYUTA_SABHA | DHR_B DRP_C YUD_D X_KING | 2.63.27–36 (the first boon for Prativindhya's sake 2.63.29; "with chariots and bows" 2.63.32; "greed is for the ruin of dharma" 2.63.34; one, two, three, a hundred boons 2.63.35. NOT CE: *0569–*0572) | Teesra var lene se inkaar — Part I ki sabse thandi, sabse garvili line. |
+| P1C07S23 | INT. THE DYŪTA SABHĀ — DAY — "THE BOAT" | 0:35 | LOC_DYUTA_SABHA | KRN_C X_COURTIER BHM_D ARJ_D NAK_D SAH_D YUD_D | 2.64.1–17 ("she became the boat to the farther shore" 2.64.3, as in 1.2.102; Devala's three lights 2.64.5; the *parigha* 2.64.12; smoke and sparks from his ears 2.64.14; "not so; sit still" 2.64.16. NOT CE: *0573–*0574; App. I No. 38: Arjuna "I will kill them all today") | Karṇa: "यह पांचाली… नाव बन गई" — aur Bhīma ke kaanon se dhuaan. |
+| P1C07S24 | INT. THE DYŪTA SABHĀ → EXT. HĀSTINAPURA — DAY — "GO, WITH YOUR WEALTH" | 0:25 | LOC_DYUTA_SABHA LOC_HASTINAPURA_CITY | YUD_D DHR_B BHM_D ARJ_D NAK_D SAH_D DRP_C | 2.65.1–17 ("where there is no wood, the axe does not fall" 2.65.5; "I let this game happen" 2.65.12; "go to Khāṇḍavaprastha" 2.65.15; chariots like clouds, for Indraprastha 2.65.17. NOT CE: *0575–*0576; "they walk out into the night") | Andha raja sab lauta deta hai — aur khud maan leta hai ki usne yeh khel hone diya. |
+| P1C07S25 | EXT. ROAD / INT. HALL — NIGHT — ANUDYŪTA | 1:45 | LOC_HASTINAPURA_ROAD LOC_DYUTA_SABHA | PRK_A YUD_D SHK_B DUR_C BHM_D ARJ_D | 2.66–2.67 (terms 2.66.18–19; 2.67.2–4, 21) | Ghar ka raasta aadha taya — aur ek sawaar peeche se aata hai. |
+| P1C07S26 | INT. HALL — THE FOUR VOWS — ELEVATION #8 | 2:30 | LOC_DYUTA_SABHA | BHM_E ARJ_E SAH_E NAK_E YUD_E DUH_B SHK_B DUR_C KRN_C | 2.68 (deerskins 2.68.1; Duḥśāsana dances 2.68.2; vows 2.68.21–45) | Chaar 85mm close-ups — chaar pratigyaein — Part III mein chaaron poori hongi. |
+| P1C07S27 | EXT. HASTINAPURA STREETS — PRE-DAWN — THE DEPARTURE | 3:00 | LOC_HASTINAPURA_CITY LOC_VIDURA_HOUSE LOC_DYUTA_SABHA | KUN_D VID_B YUD_E BHM_E ARJ_E SAH_E NAK_E DRP_D DHM_A NRD_A X_CITIZEN X_RISHI | 2.69–2.71 (Vidura's description 2.71.3–22; Draupadī's prophecy 2.71.18–20; omens 2.71.25–28; Nārada 2.71.29–30) | Woh vidaai jo kisi film ne nahi dikhayi. |
+| P1C07S28 | INT. EMPTY HALL — NIGHT — "काल उलटा दिखाता है" | 1:45 | LOC_HASTINAPURA_CHAMBERS | DHR_B SNJ_A | 2.72.3–18 | (chapter end) Deepak bujhta hai. Andhera. Teraah saal door se ek shankh. |
 
 ## P2C01 · किर्मीर — भाग २, अध्याय १ (≈0:00 – 17:30) — 17:30 · 170 clips (106 auto alt-takes)
 
@@ -555,11 +560,11 @@
 | Item | Count | Minutes |
 |---|---|---|
 | ELM | 4 | 3:25 |
-| FLOW | 240 | 423:08 |
+| FLOW | 240 | 423:38 |
 | SIL | 9 | 0:00 |
 | THEME-FLOW | 17 | 46:00 |
 | TRAILER-FLOW | 7 | 2:45 |
 | TRAILER-SIL | 4 | 0:00 |
 | ElevenLabs SFX defined (of which seamless loops) | 147 (46) | — |
 | Voices defined (VOX) | 119 | — |
-| Dialogue + narration lines | 1658 | 212,919 characters for TTS/STS |
+| Dialogue + narration lines | 1667 | 214,197 characters for TTS/STS |

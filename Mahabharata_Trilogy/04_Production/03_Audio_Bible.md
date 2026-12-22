@@ -120,8 +120,8 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P1C07_D | "Dharma is subtle"; Vidura; "slave or not slave" (S11, S16–S17) | FLOW | near-silence; puppet-theatre strings under Prahlāda's tale (S16) | 2:30 |
 | MUS_P1C07_E | Bhīma, Arjuna, Vikarṇa, Karṇa (S12–S14) | FLOW | taut strings, a rising pulse; it stops on Karṇa's last word | 2:30 |
 | MUS_P1C07_F | The garment (S15) | SIL | ABSOLUTE SILENCE — room tone and the cloth only | 0:00 |
-| MUS_P1C07_G | Bhīma's vow (S15) | FLOW | a sub-bass swell under his voice, then cut | 0:30 |
-| MUS_P1C07_H | The jackal and the boons | FLOW | THM_DRAUPADI full payoff, orchestra rises once under "लोभ धर्म का नाश करता है" | 2:00 |
+| MUS_P1C07_G | Bhīma's vows (S15, S19) | FLOW | a sub-bass swell under his voice, then cut; the same under the thigh vow | 0:45 |
+| MUS_P1C07_H | The boons; "the boat"; the return (S22–S24) | FLOW | THM_DRAUPADI full payoff, orchestra rises once under "लोभ धर्म के नाश के लिए है"; low under Karṇa and Bhīma; resolves as they leave (a false relief) | 2:15 |
 | MUS_P1C07_I | Anudyūta | FLOW | the bheri pulse returns, colder | 1:00 |
 | MUS_P1C07_J | The four vows | FLOW | THM_MAIN erupts — then cut dead | 1:30 |
 | MUS_P1C07_K | Departure — Dhaumya sings the Sāmans of Yama | ELM | slow solemn Sāmavedic-style chant by one priestly male voice over a low drone, ancient and funereal (if ELM refuses, layer VOX_35 TTS chant) | 1:00 |

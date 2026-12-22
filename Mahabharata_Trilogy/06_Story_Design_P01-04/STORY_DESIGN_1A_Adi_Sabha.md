@@ -774,13 +774,25 @@ This sequence is an intercut, in this order:
 - **Screenplay:** `../03_Screenplays/1A/A33_Draupadi_Sabha_Mein.md` (v1, 22 Dec).
 
 **A34 · The thigh; the boons (3:00–3:05)**
-- **HOOK@180:** Karṇa: "choose another husband who won't gamble you away" (2.63.1–5).
+- **HOOK@180:** Karṇa: "three own nothing: a slave, a student, and a woman not her own mistress" (2.63.1); "choose another husband quickly, one through whom gambling will not bring you slavery" (2.63.3). Bhīma, to Yudhiṣṭhira: "if you had not played with her, would enemies hold me back today?" (2.63.7).
 - **SET@181 (10):** Duryodhana bares his left thigh (2.63.10–12). Bhīma: "May I not reach my fathers' world if I do not break that thigh with my mace in battle" (2.63.14). Flames from every opening of his body (2.63.15).
   - There is no crown trampled and no vows of the other brothers here. Those are *0568 and App. 38; the four vows come at the exit (A35).
 - **HOOK@182:** Vidura: "wealth won in a dream" (2.63.19). Arjuna: "Whose master is a man who has lost himself?" (2.63.21). **The jackal howls in the fire-chamber** (2.63.22).
 - **QUIET@183:** the boons. Draupadī asks for Yudhiṣṭhira "so that my son Prativindhya is not called a slave's son", then the four, and refuses a third (2.63.27–36). Her dignity is the breath.
   - This is a designed false relief: 2–3 minutes before the second blow.
-- **HOOK@184:** Karṇa: "Draupadī became the boat for the drowning Pāṇḍavas" (2.64.1–3). Smoke from Bhīma's ears; "Don't" (2.64.10–16). Dhṛtarāṣṭra gives it all back (SA-07-07).
+- **HOOK@184:** Karṇa: "Draupadī became the boat for the drowning Pāṇḍavas" (2.64.1–3). Smoke from Bhīma's ears; Yudhiṣṭhira: "Not so; sit still" (2.64.10–16). Dhṛtarāṣṭra gives it all back (SA-07-07).
+- **Not CE:** "three in this hall are wealthy" (*0567); **Bhīma trampling the crown** (*0568); the king's "so be it" to each boon (*0569–*0572); the three lights as battle virtues (*0573); Bhīma asking leave (*0574); *0575–*0576; **App. I No. 38** (S manuscripts, after 2.63.21): the thighs shown again and again, Draupadī's curse, the four vows in the hall, the flower shower, Arjuna: "I will kill them all today".
+- **Notes from the screenplay (22 Dec):**
+  - Seven scenes, 5:00. 22 spoken lines, 85 pādas checked. No [BRIDGE]. [DESIGN]: the fire-chamber as a room of Dhṛtarāṣṭra's palace; the chariots leaving by the gate.
+  - Bhīma's anger is at Yudhiṣṭhira, not at Karṇa: "this is truly the slave's dharma" (2.63.7).
+  - Duryodhana only shows his thigh (2.63.12); the old production's thigh-slap sound is gone.
+  - "Svasti, svasti" is Bhīṣma's, Droṇa's and Kṛpa's (2.63.23), now a spoken CE line, not a crowd cry.
+  - Draupadī's first boon is for her son: "so that children do not call Prativindhya a slave's son" (2.63.29).
+  - Karṇa's "boat" (2.64.3) is the image of the Ādi's table of contents (1.2.102).
+  - "The Pārtha" who soothes Bhīma (2.64.13) is staged as Arjuna, as Ganguli reads it.
+  - Dhṛtarāṣṭra admits he let the game happen "to see our friends and my sons' strength" (2.65.12); he sends them to "Khāṇḍavaprastha" (2.65.15), and they leave for Indraprastha (2.65.17).
+  - Production `P1C07` S18–S19 (4:30) become S18–S24 (5:00); old S20–S23 become S25–S28; the chapter grows by 0:30 (≈170:55 – 201:55). The trailer uses none of these scenes.
+- **Screenplay:** `../03_Screenplays/1A/A34_Jaangh_Aur_Vardaan.md` (v1, 22 Dec).
 
 **A35 · The second game; the four vows (3:05–3:10)**
 - **TURN@185:** "The old man threw away what we won." The new stake (2.66.17–20). Everyone says "no more dice" (2.66.25–26). Gāndhārī: "he howled like a jackal" (2.66.28–35). Dhṛtarāṣṭra: "If the family ends, it ends."
@@ -979,6 +991,12 @@ These cards are not in the theatrical cut, or appear there only as a mirror.
 | The hall cries "wonder!" at the garment | Old production. The CE: a terrible uproar (2.61.42) | SA-06-15 |
 | Draupadī: "Speak — all of it, the truth" | Old production (a creative beat). The CE: 2.60.5–7 | SA-06-09 |
 | Vidura called a slave-woman's son in the hall | Old production guardrail. The CE: "Kṣattṛ"; "fie on the Kṣattṛ" (2.59.1; 2.60.1) | SA-06-08 |
+| Bhīma vows to trample Duryodhana's crown | *0568. The CE: the thigh vow only (2.63.14) | SA-07-02 |
+| Duryodhana slaps his thigh | Old production (a sound effect). The CE: he shows his left thigh (2.63.12) | SA-07-02 |
+| The thighs shown again and again; flowers rain on Draupadī; Arjuna: "I will kill them all today" | App. I No. 38 (S manuscripts) | SA-07-02, SA-07-06 |
+| The crowd cries "svasti, svasti" | Old production. The CE: Bhīṣma, Droṇa and Kṛpa (2.63.23) | SA-07-04 |
+| The three lights as "not turning back in battle, answering a challenge, guarding one's wife" | *0573. The CE: offspring, deeds, learning (2.64.5) | SA-07-06 |
+| The Pāṇḍavas walk out into the night | Old production. The CE: chariots like clouds, for Indraprastha; no time given (2.65.17) | SA-07-07 |
 | All four vows in the hall; Draupadī's thigh curse | The thigh vow in the hall; the four vows at the exit | SA-07-02, SA-07-11 |
 | Vyāsa's prophecy at the end | Nārada's | SA-07-15 |
 

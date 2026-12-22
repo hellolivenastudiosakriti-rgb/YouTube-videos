@@ -1,4 +1,4 @@
-# P1C07 · द्यूत — भाग १, अध्याय ७ (≈170:55 – 201:25) · PART I CLIMAX
+# P1C07 · द्यूत — भाग १, अध्याय ७ (≈170:55 – 201:55) · PART I CLIMAX
 **Logline:** Ek khel jismein rajya, bhai, apna aap — aur ek patni — haare jaate hain. Ek prashn jiska jawab koi nahi deta. Ek vastra jo khatm nahi hota. Aur chaar pratigyaein jo agle do filmon ka itihaas likhengi.
 **Chapter hook (end):** Khaali sabhā, ek deepak bujhta hai — teraah saal door se ek shankh.
 **Dice design:** Sabhā Parva mein paason ka padārth nahi diya gaya. Trilogy default = **gahre vibhītaka beej** (Vedic paramparā); vikalp = sone-vaiḍūrya jaise (cf. 4.6.1). *(Captain ka final faisla pending.)*
@@ -198,12 +198,12 @@
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
 | 01 | 2 | ING | X_COURTIER, X_KING | MS: the old members of the hall cry out; the hall shakes | — | L01 | SFX_CROWD_GASP |
-| 02 | 2 | ING | BHS_C, DRO_C, KRP_A | MS: Bhīṣma, Droṇa and Kṛpa break into sweat | — | — | — |
-| 03 | 8 | ING | VID_B | MS: Vidura holds his head, face down, breathing like a snake | — | L02 | — |
+| 02 | 1 | ING | BHS_C, DRO_C, KRP_A | MS: Bhīṣma, Droṇa and Kṛpa break into sweat | — | — | — |
+| 03 | 5×2 | ING | VID_B | MS: Vidura holds his head, face down, breathing like a snake | — | L02 | — |
 | 04 | 2 | F2V | DHR_B | CU: the blind king leaning forward, unable to hide his glee | — | L03 | — |
 | 05 | 7 | ING | KRN_C, DUH_B, X_COURTIER | MS: Karṇa and Duḥśāsana rejoice; tears on the other faces | — | L04 | — |
 | 06 | 1 | T2V | — | ECU on the board: the die, last bounce | — | — | SFX_DICE_CLACK |
-| 07 | 3 | F2V | SHK_B | CU, flushed: he takes up the dice again | — | L05 | SFX_BHERI |
+| 07 | 2 | F2V | SHK_B | CU, flushed: he takes up the dice again | — | L05 | SFX_BHERI |
 
 **DIALOGUE**
 - L01 · X_COURTIER · VOX_CROWD · [many old voices] धिक्! धिक्! {CE 2.58.38c}
@@ -495,61 +495,172 @@
 
 ---
 
-## P1C07S18 · INT. HALL — THE THIGH · ⏱ 1:45
+## P1C07S18 · INT. THE DYŪTA SABHĀ — DAY — "CHOOSE ANOTHER HUSBAND" · ⏱ 0:54
 - **LOC:** LOC_DYUTA_SABHA (day)
-- **CAST:** DUR_C, KRN_C, DRP_C, BHM_D, VID_B, ARJ_D, YUD_D
-- **CE:** 2.63.8–21
-- **MUSIC:** —
-- **SFX:** SFX_THIGH_SLAP, SFX_FIRE_INFERNO (faint, sparks)
+- **CAST:** DRP_C, BHM_D, KRN_C, X_COURTIER, YUD_D, DUR_C
+- **CE:** 2.63.1–8 (Karṇa: "three own nothing" 2.63.1; "choose another husband" 2.63.3; Bhīma blames Yudhiṣṭhira 2.63.7. NOT CE: *0567)
+- **HOOK:** Karṇa: "दूसरा पति जल्दी चुन लो" — aur Bhīma ka gussa Karṇa par nahi, apne bade bhai par.
+- **MUSIC:** MUS_P1C07_D (near-silence, continuing from S17)
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | F2V | DUR_C | MCU | to Yudhiṣṭhira | L01 | — |
-| 02 | 8 | F2V | DUR_C, KRN_C | MS — smiling at Karṇa, drunk on power, he pulls aside his cloth and shows Draupadī his left thigh | — | — | SFX_THIGH_SLAP |
-| 03 | 8×2 | F2V | BHM_D | MCU — eyes wide and red; heat-shimmer and sparks rise off his body like flames from the hollows of a burning tree (practical sparks, heat haze) | the thigh-oath | L02 | sparks |
-| 04 | 8 | F2V | VID_B | MCU | Vidura | L03 | — |
-| 05 | 8 | F2V | ARJ_D | MCU | Arjuna | L04 | — |
+| 01 | 3 | ING | DRP_C, BHM_D, KRN_C | wide: Bhīma has sat down; Draupadī alone in the middle of the hall; Karṇa rises | (2.62.38; 2.63.1) | — | — |
+| 02 | 7×2 | F2V | KRN_C | MCU, unhurried | "three own nothing" | L01 | — |
+| 03 | 3 | ING | KRN_C, X_COURTIER | MS: Karṇa goes on: go in and serve us | (2.63.2) | — | — |
+| 04 | 7×2 | F2V | KRN_C | MCU | "choose another husband" | L02 | — |
+| 05 | 3 | ING | KRN_C, DRP_C | MS: your husbands are lost; what does the Pārtha think of his manhood? She does not answer | (2.63.4–5) | — | — |
+| 06 | 3 | ING | BHM_D, YUD_D | MCU: Bhīma breathes hard, bound by dharma, his red eyes on Yudhiṣṭhira | (2.63.6) | — | — |
+| 07 | 6×2 | F2V | BHM_D | MCU, low | to Yudhiṣṭhira | L03 | — |
+| 08 | 2 | ING | DUR_C, YUD_D | MS: Duryodhana turns to the silent Yudhiṣṭhira | (2.63.8) | — | — |
 
 **DIALOGUE**
-- L01 · DUR_C · VOX_10 · [mocking] भीम, अर्जुन, यमल तुम्हारी आज्ञा में हैं, युधिष्ठिर — तुम कहो, कृष्णा अजीती है? {CE 2.63.9}
-- L02 · BHM_D · VOX_06 · [roar] यदि महायुद्ध में मैं अपनी गदा से तेरी यह जंघा न तोड़ूँ — तो वृकोदर को पितरों का लोक न मिले! {CE 2.63.14}
-- L03 · VID_B · VOX_03 · [urgent] भीमसेन से महाभय देखो — वरुण के पाश जैसा। यह दैव-प्रेरित अनर्थ भरतों पर टूट पड़ा है! {CE 2.63.16–19}
-- L04 · ARJ_D · VOX_07 · दाँव से पहले हमारे स्वामी धर्मराज थे। जो स्वयं को हार चुका — वह किसका स्वामी? कुरुओ, यह समझो। {CE 2.63.21}
+- L01 · KRN_C · VOX_09 · [cold, unhurried] कहते हैं, ये तीन निर्धन होते हैं: दास, शिष्य, और पराधीन स्त्री। तुम दास की पत्नी हो, उसका धन, भद्रे; स्वामी से हीन, दास का धन, और दासी। {CE 2.63.1}
+- L02 · KRN_C · VOX_09 · [cold] दूसरा पति जल्दी चुन लो, भामिनी, जिससे जुए से तुम्हें दासता न मिले। पतियों के विषय में मनचाहा आचरण निंदनीय नहीं है; दासता में यह तुम्हें सदा ज्ञात रहे। {CE 2.63.3}
+- L03 · BHM_D · VOX_06 · [low, to Yudhiṣṭhira] राजन्, मैं सूतपुत्र पर क्रोध नहीं करता; यह सचमुच दास-धर्म आ पड़ा है। यदि आप इसके साथ न खेलते, नरेंद्र, तो क्या शत्रु आज मुझे रोक पाते? {CE 2.63.7}
 
 ---
 
-## P1C07S19 · INT. HALL — THE JACKAL AND THE BOONS · ⏱ 2:45
+## P1C07S19 · INT. THE DYŪTA SABHĀ — DAY — THE THIGH · ⏱ 0:36
 - **LOC:** LOC_DYUTA_SABHA (day)
-- **CAST:** DHR_B, DRP_C, GAN_B, VID_B, BHS_C, DRO_C, KRP_A, DUR_C, YUD_D
-- **CE:** 2.63.22–36
-- **HOOK:** Teesra var lene se inkaar — Part I ki sabse thandi, sabse garvili line.
-- **MUSIC:** MUS_P1C07_H (THM_DRAUPADI full payoff)
+- **CAST:** DUR_C, KRN_C, DRP_C, BHM_D, X_KING
+- **CE:** 2.63.9–15 (he "shows" his left thigh, smiling at Karṇa, as Draupadī looks 2.63.10–12; the vow 2.63.14; the flames 2.63.15. NOT CE: *0568 the crown; App. I No. 38: the thighs shown again and again, Draupadī's curse, the other vows)
+- **HOOK:** Ek jaangh, aur ek pratigya jo Kurukṣetra tak jaayegi.
+- **MUSIC:** MUS_P1C07_G (sub-bass under the vow)
+- **SFX:** SFX_FIRE_INFERNO (faint: the flames and sparks)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 5×2 | F2V | DUR_C | MCU, mocking | to Yudhiṣṭhira | L01 | — |
+| 02 | 6 | ING | DUR_C, KRN_C, DRP_C | MS: smiling at Karṇa, drunk on power, he draws his garment aside and shows his left thigh, while Draupadī looks | (2.63.10–12) | — | silence |
+| 03 | 3 | F2V | BHM_D | ECU: he opens his red eyes wide | (2.63.13) | — | — |
+| 04 | 5×2 | F2V | BHM_D, X_KING | MCU among the kings, to the whole hall | the vow | L02 | MUS_P1C07_G |
+| 05 | 7 | ING | BHM_D | MS: heat-haze and sparks rise from his body, like flames from the hollows of a burning tree | (2.63.15) | L03 | SFX_FIRE_INFERNO |
+
+**DIALOGUE**
+- L01 · DUR_C · VOX_10 · [mocking] भीम, अर्जुन और यमल तुम्हारी आज्ञा में स्थित हैं, नृप; प्रश्न का उत्तर दो: यदि तुम कृष्णा को अजीती मानते हो। {CE 2.63.9}
+- L02 · BHM_D · VOX_06 · [roar, to the whole hall] यदि महायुद्ध में मैं गदा से तुम्हारी इस जाँघ को न तोड़ूँ, तो वृकोदर पितरों के साथ उनके लोक में न जाए। {CE 2.63.14}
+- L03 · VAI_A (V.O.) · VOX_00 · क्रोधित उसके सब स्रोतों से आग की लपटें निकलीं, जैसे जलते हुए पेड़ के कोटरों से। {CE 2.63.15}
+
+---
+
+## P1C07S20 · INT. THE DYŪTA SABHĀ — DAY — "WEALTH WON IN A DREAM" · ⏱ 0:40
+- **LOC:** LOC_DYUTA_SABHA (day)
+- **CAST:** VID_B, BHM_D, X_COURTIER, DUR_C, ARJ_D, NAK_D, SAH_D
+- **CE:** 2.63.16–21 (Vidura: "a danger like Varuṇa's noose" 2.63.16; "as wealth won in a dream" 2.63.19; Arjuna 2.63.21. NOT CE: App. I No. 38)
+- **HOOK:** Arjuna: "जो स्वयं को हार चुका, वह किसका स्वामी है?"
+- **MUSIC:** MUS_P1C07_D
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 7 | ING | VID_B, BHM_D, X_COURTIER | MS: Vidura rises: see the great danger from Bhīma; this game went too far | (2.63.16–18ab, under music) | — | — |
+| 02 | 8×2 | F2V | VID_B | MCU, urgent | "as wealth won in a dream" | L01 | — |
+| 03 | 5 | ING | DUR_C, BHM_D, ARJ_D, NAK_D, SAH_D | MS: Duryodhana: let Bhīma, Arjuna and the twins say he is not master | (2.63.19cd–20) | — | — |
+| 04 | 6×2 | F2V | ARJ_D | MCU, firm | — | L02 | — |
+
+**DIALOGUE**
+- L01 · VID_B · VOX_03 · [urgent] यदि यह जुआरी इसे पहले दाँव पर लगाता, तो वह स्वामी होता, जिसकी आत्मा हारी नहीं थी। जैसे सपने में जीता धन हो, वैसा ही मैं उस धन को मानता हूँ, जिसके लिए अस्वामी खेलता है। {CE 2.63.18cd–19ab}
+- L02 · ARJ_D · VOX_07 · [firm] दाँव में पहले हमारे स्वामी राजा थे, कुंतीपुत्र, धर्मराज, महात्मा; पर जो स्वयं को हार चुका, वह किसका स्वामी है? यह आप सब कुरु जानें। {CE 2.63.21}
+
+---
+
+## P1C07S21 · INT. DHṚTARĀṢṬRA'S FIRE-CHAMBER / THE DYŪTA SABHĀ — DAY — THE JACKAL · ⏱ 0:35
+- **LOC:** LOC_HASTINAPURA_CHAMBERS (the fire-chamber), LOC_DYUTA_SABHA (day)
+- **CAST:** CR_JACKAL, VID_B, GAN_B, BHS_C, DRO_C, KRP_A, DHR_B
+- **CE:** 2.63.22–26 (a jackal in the agnihotra, asses, fierce birds 2.63.22; Bhīṣma, Droṇa and Kṛpa: "svasti, svasti" 2.63.23; "you are lost, Duryodhana" 2.63.25)
+- **HOOK:** Agnihotra mein ek siyaar chillata hai, aur andha raja pehli baar bolta hai.
+- **MUSIC:** — (the howls carry it)
 - **SFX:** SFX_JACKAL, SFX_DONKEY, SFX_CROWS_VULTURES
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | T2V | CR_JACKAL | from deep inside Dhṛtarāṣṭra's fire-sanctuary | a jackal howls; donkeys bray back from every side; terrible birds shriek over the roof | — | SFX_JACKAL, SFX_DONKEY, SFX_CROWS_VULTURES |
-| 02 | 8 | ING | VID_B, GAN_B, BHS_C, DRO_C, KRP_A | MS | they cry "svasti! svasti!"; Gāndhārī and Vidura go to the king | L01 | — |
-| 03 | 8 | F2V | DHR_B | MCU — on his feet, shaking | to Duryodhana | L02 | — |
-| 04 | 8 | F2V | DHR_B | CU — he turns his blind face toward her, gentle | the offer | L03 | — |
-| 05 | 8×5 | F2V | DRP_C, DHR_B | alternating MCUs, the hall holding its breath | the three boons | L04–L08 | — |
-| 06 | 8 | F2V | DRP_C | ECU | — | L09 | MUS_P1C07_H swell |
-| 07 | 8 | ING | YUD_D, DRP_C | wide | Dhṛtarāṣṭra returns everything; they walk out into the night | — | — |
+| 01 | 6×2 | T2V | CR_JACKAL | the fire-chamber of Dhṛtarāṣṭra's house: the sacred fire; in a dark corner a jackal cries out | asses answer from every side; fierce birds (2.63.22) | L01 | SFX_JACKAL, SFX_DONKEY, SFX_CROWS_VULTURES |
+| 02 | 4 | ING | VID_B, GAN_B, BHS_C, DRO_C, KRP_A | MS: Vidura and Gāndhārī hear it; Bhīṣma, Droṇa and Kṛpa cry out | (2.63.23) | L02 | — |
+| 03 | 5 | ING | GAN_B, VID_B, DHR_B | MS: Gāndhārī and Vidura tell the king | (2.63.24) | — | — |
+| 04 | 5×2 | F2V | DHR_B | MCU, shaking | to Duryodhana | L03 | — |
+| 05 | 4 | F2V | DHR_B | CU: he turns his blind face toward Draupadī, gentle | (2.63.26) | — | — |
 
 **DIALOGUE**
-- L01 · X_COURTIER · VOX_CROWD · [fearful] स्वस्ति! स्वस्ति! {CE 2.63.23}
-- L02 · DHR_B · VOX_02 · [shaking] नष्ट हो गया तू, दुर्योधन, मूर्ख! कुरु-श्रेष्ठों की सभा में एक स्त्री से — और वह भी धर्मपत्नी द्रौपदी से — ऐसे बात करता है! {CE 2.63.25}
-- L03 · DHR_B · VOX_02 · [gentle] पांचाली, मेरी बहुओं में तुम श्रेष्ठ हो, धर्मपरायण… मुझसे जो चाहो — वर माँगो। {CE 2.63.26–27}
-- L04 · DRP_C · VOX_12 · [measured] यदि आप वर देते हैं — तो सब धर्मों के अनुगामी युधिष्ठिर दास न रहें। ताकि अनजाने में बच्चे मेरे प्रतिविंध्य को "यह दासपुत्र है" न कहें। {CE 2.63.28–30}
-- L05 · DHR_B · VOX_02 · दूसरा वर माँगो, भद्रे। एक वर तुम्हारे योग्य नहीं। {CE 2.63.31}
-- L06 · DRP_C · VOX_12 · भीमसेन, धनंजय, नकुल और सहदेव — अपने रथों और धनुषों सहित — स्वतंत्र हों। {CE 2.63.32}
-- L07 · DHR_B · VOX_02 · तीसरा भी माँगो। दो से तुम्हारा सम्मान पूरा नहीं होता। {CE 2.63.33}
-- L08 · DRP_C · VOX_12 · [coldest, proudest] लोभ धर्म का नाश करता है, भगवन्। मैं तीसरा वर लेने योग्य नहीं। वैश्य को एक वर कहा गया है, क्षत्राणी को दो, राजा को तीन, ब्राह्मण को सौ। {CE 2.63.34–35}
-- L09 · DRP_C · VOX_12 · [quiet steel] मेरे पति पाप से पार हो गए हैं — अपना कल्याण वे अपने पुण्य-कर्म से पा लेंगे। {CE 2.63.36}
+- L01 · VAI_A (V.O.) · VOX_00 · तब राजा धृतराष्ट्र के घर में, अग्निहोत्र में, एक सियार ज़ोर से चिल्लाया; उसे, राजन्, चारों ओर से गधों ने उत्तर दिया, और भयंकर पक्षियों ने भी। {CE 2.63.22}
+- L02 · BHS_C · VOX_01 · [with Droṇa and Kṛpa, loud] स्वस्ति, स्वस्ति! {CE 2.63.23d}
+- L03 · DHR_B · VOX_02 · [shaking] मारा गया तू, दुर्योधन, मूढ़बुद्धि, जो कुरु-श्रेष्ठों की सभा में, दुर्विनीत, एक स्त्री से, विशेषकर धर्मपत्नी द्रौपदी से, ऐसे बोलता है। {CE 2.63.25}
 
 ---
 
-## P1C07S20 · EXT. ROAD / INT. HALL — NIGHT — ANUDYŪTA · ⏱ 1:45
+## P1C07S22 · INT. THE DYŪTA SABHĀ — DAY — THE BOONS · ⏱ 1:15
+- **LOC:** LOC_DYUTA_SABHA (day)
+- **CAST:** DHR_B, DRP_C, YUD_D, X_KING
+- **CE:** 2.63.27–36 (the first boon for Prativindhya's sake 2.63.29; "with chariots and bows" 2.63.32; "greed is for the ruin of dharma" 2.63.34; one, two, three, a hundred boons 2.63.35. NOT CE: *0569–*0572)
+- **HOOK:** Teesra var lene se inkaar — Part I ki sabse thandi, sabse garvili line.
+- **MUSIC:** MUS_P1C07_H (THM_DRAUPADI, rising once at the refusal)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 7 | F2V | DHR_B | MCU, gentle | the offer | L01 | — |
+| 02 | 2 | F2V | DRP_C | MCU: she lifts her face | — | — | — |
+| 03 | 6×3 | F2V | DRP_C | MCU, measured | the first boon | L02 | — |
+| 04 | 6 | ING | DRP_C, DHR_B, YUD_D | MS: a prince who saw himself a slave's son would perish; the king offers a second boon | (2.63.30–31) | — | — |
+| 05 | 8 | F2V | DRP_C | MCU, clear | the second boon | L03 | — |
+| 06 | 6 | F2V | DHR_B | MCU | — | L04 | — |
+| 07 | 3 | ING | DHR_B, DRP_C | MS: you are the best of my daughters-in-law | (2.63.33cd) | — | — |
+| 08 | 5×2 | F2V | DRP_C | CU | the refusal | L05 | MUS_P1C07_H rises |
+| 09 | 5 | ING | DRP_C, X_KING | MS: one boon for a vaiśya, two for a kṣatriya woman, three for a king, a hundred for a brāhmaṇa | (2.63.35, under music) | — | — |
+| 10 | 5×2 | F2V | DRP_C | ECU | — | L06 | — |
+
+**DIALOGUE**
+- L01 · DHR_B · VOX_02 · [gentle] वर माँगो, पांचाली, मुझसे जो चाहती हो; मेरी बहुओं में तुम श्रेष्ठ हो, धर्म-परायण सती। {CE 2.63.27}
+- L02 · DRP_C · VOX_12 · [measured] यदि आप मुझे वर देते हैं, भरतश्रेष्ठ, तो मैं चुनती हूँ: सब धर्मों के अनुगामी, श्रीमान् युधिष्ठिर दास न रहें। ताकि बालक, उस मनस्वी को न जानते हुए, आए हुए प्रतिविंध्य को 'यह दासपुत्र है' न कहें। {CE 2.63.28–29}
+- L03 · DRP_C · VOX_12 · [clear] रथों और धनुषों सहित भीमसेन और धनंजय को, नकुल और सहदेव को, मैं दूसरा वर चुनती हूँ। {CE 2.63.32}
+- L04 · DHR_B · VOX_02 · [almost pleading] मुझसे तीसरा वर माँगो; दो वरों से तुम्हारा पूरा सत्कार नहीं हुआ। {CE 2.63.33ab}
+- L05 · DRP_C · VOX_12 · [coldest, proudest] लोभ धर्म के नाश के लिए है, भगवन्। मैं तीसरा वर लेने का साहस नहीं करती; मैं उसके योग्य नहीं, राजश्रेष्ठ। {CE 2.63.34}
+- L06 · DRP_C · VOX_12 · [quiet steel] ये मेरे पति नीच दशा में पहुँचकर भी पार हो गए हैं; राजन्, अपने पुण्य कर्म से वे कल्याण पाएँगे। {CE 2.63.36}
+
+---
+
+## P1C07S23 · INT. THE DYŪTA SABHĀ — DAY — "THE BOAT" · ⏱ 0:35
+- **LOC:** LOC_DYUTA_SABHA (day)
+- **CAST:** KRN_C, X_COURTIER, BHM_D, ARJ_D, NAK_D, SAH_D, YUD_D
+- **CE:** 2.64.1–17 ("she became the boat to the farther shore" 2.64.3, as in 1.2.102; Devala's three lights 2.64.5; the *parigha* 2.64.12; smoke and sparks from his ears 2.64.14; "not so; sit still" 2.64.16. NOT CE: *0573–*0574; App. I No. 38: Arjuna "I will kill them all today")
+- **HOOK:** Karṇa: "यह पांचाली… नाव बन गई" — aur Bhīma ke kaanon se dhuaan.
+- **MUSIC:** MUS_P1C07_H (low)
+- **SFX:** SFX_FIRE_INFERNO (faint)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | ING | KRN_C, X_COURTIER | MS: Karṇa: no woman famed for beauty ever did such a deed; she became their peace | (2.64.1–2) | — | — |
+| 02 | 5×2 | F2V | KRN_C | MCU | "the boat" | L01 | — |
+| 03 | 4 | ING | BHM_D, ARJ_D | MS: Bhīma: a woman has become the Pāṇḍavas' refuge; the three lights; Arjuna: the best do not answer harsh words | (2.64.4–9, under music) | — | — |
+| 04 | 6 | F2V | BHM_D | MCU, low, burning | — | L02 | — |
+| 05 | 4 | ING | BHM_D, ARJ_D, NAK_D, SAH_D | MS: among his brothers, a lion among deer, he looks again and again at his *parigha*; Arjuna soothes and fans him; smoke and sparks from his ears | (2.64.12–15) | — | SFX_FIRE_INFERNO |
+| 06 | 8 | ING | YUD_D, BHM_D | MS: Yudhiṣṭhira holds him back with his arm, then goes to Dhṛtarāṣṭra with joined palms | (2.64.16–17) | L03 | — |
+
+**DIALOGUE**
+- L01 · KRN_C · VOX_09 · [praising her, stinging them] बिना नाव के, बिना थाह के जल में डूबते पांडुपुत्रों के लिए यह पांचाली पार ले जाने वाली नाव बन गई। {CE 2.64.3}
+- L02 · BHM_D · VOX_06 · [low, burning] आज ही मैं इन्हें यहीं मार डालूँ; आप इस पृथ्वी पर शासन करें। {CE 2.64.11cd}
+- L03 · VAI_A (V.O.) · VOX_00 · युधिष्ठिर ने अपनी भुजा से उस भुजाओं वाले वीर को रोका और कहा: ऐसा नहीं; चुप बैठो, भारत। {CE 2.64.16}
+
+---
+
+## P1C07S24 · INT. THE DYŪTA SABHĀ → EXT. HĀSTINAPURA — DAY — "GO, WITH YOUR WEALTH" · ⏱ 0:25
+- **LOC:** LOC_DYUTA_SABHA (day), LOC_HASTINAPURA_CITY (the gate)
+- **CAST:** YUD_D, DHR_B, BHM_D, ARJ_D, NAK_D, SAH_D, DRP_C
+- **CE:** 2.65.1–17 ("where there is no wood, the axe does not fall" 2.65.5; "I let this game happen" 2.65.12; "go to Khāṇḍavaprastha" 2.65.15; chariots like clouds, for Indraprastha 2.65.17. NOT CE: *0575–*0576; "they walk out into the night")
+- **HOOK:** Andha raja sab lauta deta hai — aur khud maan leta hai ki usne yeh khel hone diya.
+- **MUSIC:** MUS_P1C07_H (resolves; a false relief)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 5×2 | F2V | YUD_D | MCU, joined palms | — | L01 | — |
+| 02 | 2 | ING | DHR_B, YUD_D | MS: go safely, with your wealth, and rule your own kingdom; do not keep Duryodhana's harshness in your heart | (2.65.2–11, under music) | — | — |
+| 03 | 5×2 | F2V | DHR_B | MCU, low | — | L02 | — |
+| 04 | 3 | ING | YUD_D, BHM_D, ARJ_D, NAK_D, SAH_D, DRP_C | wide: chariots like clouds leave by the city gate, Kṛṣṇā with them, for Indraprastha | (2.65.13–17) | — | — |
+
+**DIALOGUE**
+- L01 · YUD_D · VOX_05 · [joined palms] राजन्, हम आपका क्या करें? आप हमारे स्वामी हैं, हमें आज्ञा दें; हम सदा आपकी आज्ञा में रहना चाहते हैं, भारत। {CE 2.65.1}
+- L02 · DHR_B · VOX_02 · [low] मैंने यह द्यूत सोच-समझकर होने दिया, मित्रों को देखने की इच्छा से, और पुत्रों का बल-अबल देखने की। {CE 2.65.12}
+
+---
+
+## P1C07S25 · EXT. ROAD / INT. HALL — NIGHT — ANUDYŪTA · ⏱ 1:45
 - **LOC:** LOC_HASTINAPURA_ROAD (night), LOC_DYUTA_SABHA (dead of night)
 - **CAST:** PRK_A, YUD_D, SHK_B, DUR_C, BHM_D, ARJ_D
 - **CE:** 2.66–2.67 (terms 2.66.18–19; 2.67.2–4, 21)
@@ -574,7 +685,7 @@
 
 ---
 
-## P1C07S21 · INT. HALL — THE FOUR VOWS — ELEVATION #8 · ⏱ 2:30
+## P1C07S26 · INT. HALL — THE FOUR VOWS — ELEVATION #8 · ⏱ 2:30
 - **LOC:** LOC_DYUTA_SABHA (dead of night)
 - **CAST:** BHM_E, ARJ_E, SAH_E, NAK_E, YUD_E, DUH_B, SHK_B, DUR_C, KRN_C
 - **CE:** 2.68 (deerskins 2.68.1; Duḥśāsana dances 2.68.2; vows 2.68.21–45)
@@ -600,7 +711,7 @@
 
 ---
 
-## P1C07S22 · EXT. HASTINAPURA STREETS — PRE-DAWN — THE DEPARTURE · ⏱ 3:00
+## P1C07S27 · EXT. HASTINAPURA STREETS — PRE-DAWN — THE DEPARTURE · ⏱ 3:00
 - **LOC:** LOC_HASTINAPURA_CITY (pre-dawn; omens), LOC_VIDURA_HOUSE (pre-dawn), LOC_DYUTA_SABHA (day)
 - **CAST:** KUN_D, VID_B, YUD_E, BHM_E, ARJ_E, SAH_E, NAK_E, DRP_D, DHM_A, NRD_A, X_CITIZEN, X_RISHI
 - **CE:** 2.69–2.71 (Vidura's description 2.71.3–22; Draupadī's prophecy 2.71.18–20; omens 2.71.25–28; Nārada 2.71.29–30)
@@ -631,7 +742,7 @@
 
 ---
 
-## P1C07S23 · INT. EMPTY HALL — NIGHT — "काल उलटा दिखाता है" · ⏱ 1:45
+## P1C07S28 · INT. EMPTY HALL — NIGHT — "काल उलटा दिखाता है" · ⏱ 1:45
 - **LOC:** LOC_HASTINAPURA_CHAMBERS (one lamp)
 - **CAST:** DHR_B, SNJ_A
 - **CE:** 2.72.3–18
@@ -657,4 +768,5 @@
 ### P1C07 — NOT-CE guardrails (sabse zaroori)
 * **Pehla dyūta (S01–S07):** saari lines CE ki (2.53–2.58, A32 screenplay). Sabha hazaar khambhon waali, sone aur vaiḍūrya ki (2.51.17), lakdi ki nahi. Narrator ka refrain "ठान चुका, छल का सहारा लिए" (2.54.7) CE ka hai: Śakuni chhal karta hai, yeh film keh sakti hai. Vidura ka "siyaar ki tarah roya" sirf unke shabd (2.55.2), koi flashback nahi (Ādi mein bachche ka rona sirf star *1142 mein hai, gadhe ki tarah). Duryodhana ka uchhalna aur Karṇa ka zor se hansna **nahi**: Karṇa Duḥśāsana ke saath khush hota hai, baaki sabhāsadon ke aansu (2.58.42). Draupadī is hisse mein sabha mein nahi; uski chhaviyaan sirf Yudhiṣṭhira ki yaad ke rang mein ([DESIGN]). Stars *0501–*0527 nahi: kapde "hathiyaar chhodkar" (*0525), Bāhlika-Somadatta ke naam (*0527), Citraratha ko yuddh mein haraana (*0511). 2.56.6 ka arth anishchit: sirf ACTION mein.
 * **Draupadī sabha mein (S08–S17):** saari lines CE ki (2.59–2.62, A33 screenplay). Vastra ke liye CE sirf itna kehta hai: "उसी रूप का दूसरा वस्त्र बार-बार प्रकट होता रहा" (2.61.41): koi prārthanā, koi Kṛṣṇa, koi Dharma, koi ginti, koi roshni nahi; Draupadī kisi ko nahi pukaarti ("Kṛṣṇa, Jiṣṇu, Hari, Nara ko pukaaro" Duḥśāsana ka taana hai, 2.60.26). Kṛṣṇa ka naam woh sirf "वासुदेव की सखी" mein leti hai (2.62.10). Yudhiṣṭhira ke dūt ke shabd CE mein nahi (2.60.14; *0533 nahi). 2.60.15 CE ki gaanth hai: uske shabd S10 mein uske sabha mein ghaseet kar laaye jaane par [BRIDGE]. "दासी!" (2.60.37) aur Karṇa ka zor se hasna (2.60.38) CE hain. Crowd ka "आश्चर्य!" aur "कहो — सब सच" CE nahi, isliye hata diye. Prahlāda ki katha Vidura sunaate hain (2.61.58–80): chhaaya-naatya, koi naya look nahi. *0540 "न सा सभा यत्र न सन्ति वृद्धाः" CE nahi.
+* **Jaangh aur var (S18–S24):** saari lines CE ki (2.63–2.65, A34 screenplay). Duryodhana sirf apni baayin jaangh "dikhata" hai (2.63.12): thappad ka koi sound nahi, baar-baar dikhana nahi (App. I No. 38). Jaangh par sirf Bhīma ki pratigya (2.63.14): mukut kuchalna (*0568), Draupadī ka shraap, chaaron bhaiyon ki pratigyaayein, phoolon ki varsha aur Arjuna ka "aaj sabko maar doonga" (App. I No. 38) **nahi**. "स्वस्ति, स्वस्ति" Bhīṣma, Droṇa aur Kṛpa kehte hain (2.63.23), bheed nahi. Bhīma ko "Pārtha" shaant karta hai (2.64.13): Arjuna dikhaaya gaya hai, Ganguli ki tarah. Pāṇḍava rathon mein Indraprastha jaate hain (2.65.17): "raat mein paidal" nahi, samay CE mein nahi.
 * Draupadī ki prārthanā "govinda dvārakāvāsin…" (*542–*550) · "Dharma ne rang-birange vastra diye" (*553) · "108 vastra" (*552) · roshni ki kirnein, chamak, Kṛṣṇa ka chehra — **kuch bhi nahi** · Paason ko "BORI 2.53" caption mat dena (padārth CE mein nahi) · Vidura ko "dāsī-putra" kehna CE mein nahi: Duryodhana unhe "क्षत्ता" kehta hai aur "क्षत्ता को धिक्कार" (2.59.1; 2.60.1) · Karṇa–Draupadī ki "sūtaputra" wali swayamvara line nahi.

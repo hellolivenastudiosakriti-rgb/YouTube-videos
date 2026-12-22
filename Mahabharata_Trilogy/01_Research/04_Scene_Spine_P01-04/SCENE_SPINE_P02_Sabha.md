@@ -573,36 +573,55 @@ SA-06-09 · Title · TAG · CE ref
 ## Act 7 · The thigh, the boons, the second game, the exile (CE 2.63–2.72)
 
 **SA-07-01 · Karṇa: "Choose another husband"** · `MAIN` · CE 2.63.1–9
-- Lines (CE): Karṇa: "A slave, a student and a dependent woman own nothing; choose another husband who won't gamble you away" (2.63.1–5).
-- Lines (CE): Bhīma: "I am not angry with the sūta's son; this is truly the slave's dharma" (2.63.7).
+- Lines (CE): Karṇa: "Three, they say, own nothing: a slave, a student, and a woman not her own mistress. You are the wife of a slave, his property; without a master, a slave's property, and a slave" (2.63.1). "Go in and serve us with the servants; the Dhārtarāṣṭras are your masters now, not the Pārthas" (2.63.2). "Choose another husband quickly, one through whom gambling will not bring you slavery" (2.63.3). "Your husbands are lost; what does the Pārtha think of his own manhood, who staked Drupada's daughter in the hall?" (2.63.4–5).
+- Bhīma breathes hard, bound by dharma, his red eyes as if burning Yudhiṣṭhira (2.63.6). Lines (CE): Bhīma: "King, I am not angry with the sūta's son; this is truly the slave's dharma that has come upon us. If you had not played with her, would enemies hold me back today?" (2.63.7).
+- Duryodhana turns to the silent Yudhiṣṭhira (2.63.8). Lines (CE): "Bhīma, Arjuna and the twins stand under your command; answer the question, if you hold Kṛṣṇā unwon" (2.63.9).
+- ⚠ Not CE: "three in this hall are wealthy: Bhīṣma, the Kṣattṛ and the guru" (*0567, where Ganguli LXX begins).
+- Film: A34.1; A34.2 (2.63.9).
 
 **SA-07-02 · The thigh** · `MAIN` · CE 2.63.10–15
-- Duryodhana bares his left thigh to Draupadī (2.63.10–12).
-- Lines (CE): Bhīma: "May I not reach my fathers' world if I do not break that thigh with my mace in battle" (2.63.14). Flames come from every opening of his body (2.63.15).
-- ⚠ Not CE: Duryodhana trampling the crown (*0568); Draupadī's thigh curse, all four brothers' vows here, the flower shower, Arjuna rising to kill (App. 38).
+- Drunk on power, smiling at Karṇa as if insulting Bhīma, Duryodhana draws his garment aside and shows Draupadī his left thigh, "like a plantain stem, like an elephant's trunk, heavy as a thunderbolt" (2.63.10–12). Vṛkodara opens his red eyes wide and speaks to the whole hall (2.63.13).
+- Lines (CE): Bhīma: "May Vṛkodara not reach the world of his fathers if I do not break that thigh of yours with my mace in the great battle" (2.63.14).
+- Narration (CE): "From every opening of his angry body flames burst out, as from the hollows of a burning tree" (2.63.15).
+- ⚠ Not CE: Bhīma trampling the crown (*0568); the thighs shown again and again, Draupadī's thigh curse, all four brothers' vows here, the flower shower, Arjuna rising to kill (App. I No. 38). The CE does not say he slapped his thigh.
+- Film: A34.2.
 
 **SA-07-03 · "Wealth won in a dream"** · `MAIN` · CE 2.63.16–21
-- Lines (CE): Vidura: "See the great danger from Bhīma… wealth staked by one who is not master is wealth won in a dream" (2.63.16–19).
-- Lines (CE): Arjuna: "Whose master is a man who has lost himself?" (2.63.21).
+- Vidura: "See the great danger from Bhīma, like Varuṇa's noose; this game has gone too far, quarrelling over a woman in the hall" (2.63.16–18ab). Lines (CE): "If this gambler had staked her first, he would have been her master, his self not yet lost. As wealth won in a dream, so I regard what is staked by one who is not master" (2.63.18cd–19ab). "Do not leave this dharma" (2.63.19cd).
+- Duryodhana: "I abide by the word of Bhīma, Arjuna and the twins; if they say Yudhiṣṭhira is not master, you are free of slavery" (2.63.20).
+- Lines (CE): Arjuna: "Our master in the stake was first the king, Kuntī's son, the Dharma King; but whose master is this man who has lost himself? All of you Kurus, understand that" (2.63.21).
+- Film: A34.3.
 
 **SA-07-04 · The jackal in the fire-chamber** · `MAIN` · CE 2.63.22–26
-- A jackal howls in Dhṛtarāṣṭra's fire-chamber; asses bray back, and fierce birds on every side (2.63.22). Vidura and Subala's daughter hear it (2.63.22–23). Bhīṣma, Droṇa and Kṛpa cry "svasti".
-- Gāndhārī and Vidura tell the king (2.63.24). Lines (CE): Dhṛtarāṣṭra: "You are lost, Duryodhana, ill-bred fool, who in the hall of the Kuru elders speak so to a woman — above all to Draupadī, a lawful wife" (2.63.25).
+- Narration (CE): "Then in King Dhṛtarāṣṭra's house, in the fire-chamber, a jackal cried out loud; asses answered it from every side, and fierce birds too" (2.63.22).
+- Vidura and Subala's daughter (Gāndhārī) hear it (2.63.23). Lines (CE): Bhīṣma, Droṇa and Kṛpa cry aloud: "Svasti, svasti!" (2.63.23).
+- Gāndhārī and Vidura tell the king (2.63.24). Lines (CE): Dhṛtarāṣṭra: "You are lost, Duryodhana, dull-witted, ill-bred, who in the hall of the Kuru bulls speak so to a woman, above all to Draupadī, a lawful wife" (2.63.25). He turns to Draupadī, to save his kin (2.63.26).
+- Film: A34.4.
 
 **SA-07-05 · The boons** · `MAIN` · CE 2.63.27–36
-- Lines (CE): Dhṛtarāṣṭra: "Choose a boon, Pāñcālī" (2.63.27).
-- (1) Yudhiṣṭhira free, "so that my son Prativindhya is not called a slave's son"; (2) the four brothers free, with chariots and bows; (3) a third refused: "Greed destroys dharma; a vaiśya may ask one boon, a kṣatriya woman two, a king three, a brāhmaṇa a hundred" (2.63.34–35).
-- Lines (CE): Draupadī: "My husbands, brought low, have crossed over; they will find good fortune by their own good deeds" (2.63.36).
+- Lines (CE): Dhṛtarāṣṭra: "Choose a boon, Pāñcālī, whatever you wish; of my daughters-in-law you are the most distinguished" (2.63.27).
+- Lines (CE): Draupadī: (1) "Let Yudhiṣṭhira be no slave, so that children do not say of Prativindhya, 'This is a slave's son'" (2.63.28–29); "a prince who saw himself a slave's son would perish" (2.63.30). Dhṛtarāṣṭra: "I give you a second boon" (2.63.31). (2) "Bhīmasena and Dhanaṃjaya, with their chariots and bows, Nakula and Sahadeva" (2.63.32). Dhṛtarāṣṭra: "Choose a third; you are not honoured enough by two" (2.63.33). (3) Refused: "Greed is for the ruin of dharma; I do not deserve a third boon" (2.63.34); "a vaiśya may ask one boon, a kṣatriya woman two, a king three, a brāhmaṇa a hundred" (2.63.35).
+- Lines (CE): Draupadī: "These husbands of mine, though brought low, have crossed over; they will find good fortune by their own good deeds" (2.63.36).
+- ⚠ Not CE: the king's "so be it" to each boon and his other words (*0569–*0572).
+- Film: A34.5.
 
 **SA-07-06 · "Draupadī became their boat"** · `MAIN` · CE 2.64
-- Lines (CE): Karṇa: "Draupadī became the boat for the drowning Pāṇḍavas" (2.64.1–3).
-- Lines (CE): Bhīma: Devala's three lights — offspring, deeds, learning — dimmed by this insult. Arjuna: the best do not answer harsh words.
-- Lines (CE): Bhīma: "Let me kill them all here." Smoke and sparks come from his ears. Yudhiṣṭhira: "Don't" (2.64.10–16).
-- Film: Karṇa's line echoes 1.2.102; see AD-02-04.
+- Karṇa: "Of the women famed for beauty we never heard of such a deed; she became the peace of the Pāṇḍavas" (2.64.1–2). Lines (CE): "For the sons of Pāṇḍu, drowning in water with no raft and no footing, this Pāñcālī became the boat to the farther shore" (2.64.3).
+- Bhīma: "A woman has become the Pāṇḍavas' refuge" (2.64.4); Devala's three lights in a man: offspring, deeds, learning (2.64.5–6); "our light is struck by the touching of our wife; how can offspring born of a touched woman be?" (2.64.7). Arjuna: the best men never answer harsh words from the low; the good remember good deeds, not enmities (2.64.8–9).
+- Bhīma: "Let me kill all these enemies here, now" (2.64.10–11ab). Lines (CE): "Today I will kill them here; you rule this earth" (2.64.11cd).
+- Among his brothers, like a lion among deer, he looks again and again at his *parigha*; the Pārtha (Arjuna) soothes him and cools him (*vījyamāna*); he sweats with the fire inside; fire with smoke and sparks comes from his ears; his face is like Death at the end of a yuga (2.64.12–15).
+- Narration (CE): "Yudhiṣṭhira held back the strong-armed man with his arm and said to him: 'Not so; sit still, Bhārata'" (2.64.16). He goes to Dhṛtarāṣṭra with joined palms (2.64.17).
+- ⚠ Not CE: the three lights as "not turning back in battle, answering a challenge, guarding one's wife" (*0573); Bhīma asking leave to punish them (*0574).
+- Film: A34.6. Karṇa's line echoes 1.2.102; see AD-02-04.
 
 **SA-07-07 · Dhṛtarāṣṭra gives it all back** · `MAIN` · CE 2.65
-- Lines (CE): Dhṛtarāṣṭra: "I let the game go on to see our friends and my sons' strength" (2.65.12). "The axe falls on wood, not on stone."
-- They leave for Khāṇḍavaprastha.
+- Lines (CE): Yudhiṣṭhira: "King, what shall we do for you? Command us, you are our lord; we wish always to stay under your command" (2.65.1).
+- Dhṛtarāṣṭra: "Go safely, with your wealth, and rule your own kingdom" (2.65.2–4); "where there is intellect, there is peace; the axe does not fall where there is no wood, only on wood" (2.65.5); the best men do not remember enmities (2.65.6–9, as Arjuna said in 2.64.8–9); "do not keep Duryodhana's harshness in your heart; look at your mother Gāndhārī and at me, old and blind" (2.65.10–11).
+- Lines (CE): Dhṛtarāṣṭra: "I let this game happen, watching it with intent, wishing to see our friends, and the strength and weakness of my sons" (2.65.12).
+- "The Kurus are not to be pitied with you as ruler and Vidura as counsellor; dharma is in you, valour in Arjuna, prowess in Bhīma, faith and service in the twins; go to Khāṇḍavaprastha" (2.65.13–15).
+- They set out in chariots like clouds, with Kṛṣṇā, glad at heart, for Indraprastha (2.65.16–17).
+- ⚠ Not CE: *0575–*0576; "they walk out into the night" (the CE gives no time).
+- Film: A34.7.
 
 **SA-07-08 · Duryodhana's new stake; Gāndhārī's plea** · `MAIN` · CE 2.66
 - Lines (CE): Duḥśāsana: "The old man threw away what we won." Duryodhana: Bṛhaspati says kill enemies by any means; Arjuna is already handling Gāṇḍīva.
