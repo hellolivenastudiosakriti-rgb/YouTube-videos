@@ -86,8 +86,8 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P1C04_J | Windy night — six living beings (screenplay A16; "a fierce wind", not a storm, 1.136.9) | FLOW | dread to dead silence before ignition | 1:05 |
 | MUS_P1C04_K | Inferno and the run | FLOW | THM_BHIMA heroic run, massive percussion | 2:30 |
 | MUS_P1C04_L | Hāstinapura mourns ("Today Pāṇḍu has died", 1.137.11); Vidura grieves little | FLOW | THM_DHARMA with an elegy for Hastinapura | 1:35 |
-| MUS_P1C05_A | Hiḍimba | FLOW | raw forest fight percussion | 1:30 |
-| MUS_P1C05_B | Hiḍimbā and Ghaṭotkaca | FLOW | wild tender cue, huge drums for the giant child | 1:00 |
+| MUS_P1C05_A | The banyan; Bhīma's watch; Hiḍimba and his sister; the fight away from the sleepers | FLOW | a low, quiet drone under the sārasa cries for the watch, a tender line for Hiḍimbā, then raw forest-fight percussion (THM_BHIMA) | 3:40 |
+| MUS_P1C05_B | By day only; the flight; Ghaṭotkaca | FLOW | wild tender cue for the plea and the flight, huge drums for the giant child, a low close for Indra's purpose | 1:20 |
 | MUS_P1C05_C | Baka | FLOW | comic march turning horrific | 1:30 |
 | MUS_P1C05_D | Born of fire | FLOW | THM_DRAUPADI first statement — sarangi rising out of fire roar | 2:00 |
 | MUS_P1C05_E | Gandharva on the Gaṅgā | FLOW | night action cue with eerie strings | 1:00 |

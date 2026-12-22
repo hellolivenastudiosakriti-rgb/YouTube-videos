@@ -10,7 +10,7 @@
 | 0:33.5 | GAN_A | मैं अपने पति से आगे नहीं बढ़ूँगी। | I will not rise above my husband. | CE 1.103.13 | P1C02S08 L02 |
 | 0:39.5 | KRN_B | पार्थ! जो कुछ तुमने किया है — वह सब मैं इन सबके सामने उससे बढ़कर करूँगा। | Partha! All that you have done — I will do better, before them all. | CE 1.126.9 | P1C03S15 L03 |
 | 0:44.0 | card | **एक वंश** | One bloodline | see TRAILER_BIBLE §6 | — |
-| 0:45.5 | VO (sky) | सब स्त्रियों में श्रेष्ठ यह कृष्णा — क्षत्रियों का क्षय करेगी। | Best of all women, this dark one will bring the kshatriyas to their end. | CE 1.155.44 | P1C05S06 L04 |
+| 0:45.5 | VO (sky) | सब स्त्रियों में श्रेष्ठ यह कृष्णा — क्षत्रियों का क्षय करेगी। | Best of all women, this dark one will bring the kshatriyas to their end. | CE 1.155.44 | P1C05S08 L04 |
 | 0:59.0 | SHK_B | बिना युद्ध के उसकी सारी लक्ष्मी तुम्हारी। | Without a war, all his fortune is yours. | CE 2.44.18–19 | P1C06S12 L04 |
 | 1:02.0 | card | **दो पक्ष** | Two sides | see TRAILER_BIBLE §6 | — |
 | 1:05.5 | SHK_B | जितम्। | Won. | CE 2.54.3 | P1C07S01 L02 |

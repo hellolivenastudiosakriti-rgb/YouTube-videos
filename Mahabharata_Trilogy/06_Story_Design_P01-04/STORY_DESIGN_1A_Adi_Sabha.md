@@ -436,10 +436,22 @@ This sequence is an intercut, in this order:
 ### Act IV · Draupadī (1:30–2:22)
 
 **A17 · Hiḍimba (1:30–1:35)**
-- **QUIET@90:** the banyan. Bhīma brings water in his cloth and watches the sleepers (1.138.9–31).
-- **HOOK@92:** Hiḍimbā sees him. Hiḍimba comes.
-- **SET@93:** Bhīma drags him "eight bow-lengths away" so the sleepers are not woken (1.141.19). The family wakes; Hiḍimba is killed (AD-16-18).
-- **QUIET@94:** Hiḍimbā's plea, "by day only" (AD-16-19). Ghaṭotkaca (AD-16-20).
+- **QUIET@90:** the banyan. Bhīma brings water in his upper cloth (1.138.9–14). The lament over the sleepers: "like a lone tree in a village" (1.138.24); "exiled… and somehow not burned" (1.138.28); "they sleep where one must wake: I will wake myself" (1.138.30–31).
+- **Hiḍimba on the *śāla* tree** (1.139.1–10): tawny-eyed, gaping; "my eight sharp teeth… hot, frothy blood"; he sends his sister.
+- **HOOK@92:** Hiḍimbā sees Bhīma awake and desires him: "a husband's love is very strong, a brother's friendship not so" (1.139.15). She takes the finest human form: "be my husband… we will live in mountain fastnesses" (1.139.25). Bhīma: "What man like me would go, giving his sleeping brothers and mother as a rākṣasa's food?" (1.139.28). Hiḍimba comes down from the tree: red-eyed, a body like a mass of clouds (1.140.1–2). "Do not despise me, thinking me only a man" (1.140.10).
+- **SET@93:** Hiḍimba turns on his sister: "Fie on you, unchaste!" (1.140.18). Bhīma: "Stop! Stop!" (1.140.21); "You may not kill a woman, above all one who has done no wrong" (1.141.3). He drags him "eight bow-lengths away, as a lion drags a small beast", so the sleepers are not woken (1.141.19, 21). Trees break: "two maddened elephants, sixty years old" (1.141.23). The family wakes; Kuntī: "Are you the goddess of this forest, or an apsaras?" (1.142.4). Arjuna: "At the fierce hour rākṣasas grow strong… do not play" (1.142.22–23). "Vain… you deserve a vain death" (1.142.25). Broken in the middle (1.142.28–30).
+- **QUIET@94:** Bhīma: "go the way your brother went" (1.143.1). Yudhiṣṭhira: "Even in anger, never kill a woman; guard dharma above guarding the body" (1.143.2). Hiḍimbā's plea to Kuntī (1.143.4–15). Yudhiṣṭhira's terms: by day, until sunset; "always bring Bhīmasena back at night" (1.143.16–18). The flight (1.143.20–26). Ghaṭotkaca: bald, he takes his parents' feet; the name (1.143.33–34); "When there is work, I will come to my fathers"; north (1.143.37). Indra made him for the śakti, for Karṇa's destruction (1.143.38).
+- **Not CE:** the threat to Dhṛtarāṣṭra (*1515); water given to the sleepers (*1510); "I will save you alone" (*1525); Hiḍimbā dark and full-breasted (*1522); trees hurled and named, Garuḍa and the snake (*1536–*1537); Vāyu's strength (*1546); the head cut off (*1550); **Bhīma's "until a son is born"** (*1561, App. 88); Śālihotra's lake (App. 87–88); "seven months" (*1566); Kuntī and Ghaṭotkaca (*1569); "when you remember me" (*1572).
+- **Notes from the screenplay (22 Dec):**
+  - Five scenes in the CE's order: the banyan, the *śāla* tree, Hiḍimbā, the fight, by day only. Four at `LOC_FOREST_NIGHT`; the last at `LOC_SAL_FOREST` (the dawn walk, the flight over aerial plates, Ghaṭotkaca).
+  - The terms are Yudhiṣṭhira's (1.143.16–18); Bhīma says nothing after 1.143.1. "Until a son is born" is *1561 (Ganguli prints it).
+  - Hiḍimbā's human form is the CE's: a face like the full moon, fine brows, delicate nails and skin, garlands in her crest, the finest cloth (1.140.13–14). "Tall and dark" (*bṛhatī śyāmā*) is Kuntī (1.139.20); *śyāma* is Bhīma (1.139.14). The Look Bible changed (`CH_HIDIMBI`, `HDB_A`).
+  - Ghaṭotkaca: "though a child, he reached youth" (1.143.31); the CE gives no time ("seven months" is *1566; Ganguli's "the very hour" is his). The name: "he said to his mother" (1.143.34); Ganguli has the mother say it.
+  - Hiḍimba is crushed to the ground and broken in the middle (1.142.28–30), not over a knee (that is Baka, 1.151) and not beheaded (*1550).
+  - The Pāṇḍavas stay in their B looks: the ascetics' dress begins at 1.144.3 (A18).
+  - Production `P1C05` S01–S03 become S01–S05; the chapter grows by 0:15, so P1C06–P1C07 shift by 0:15. Later P1C05 scenes are renumbered (+2); the trailer's pulls are updated.
+  - Trims for time (most of the lament, 1.138.15–18, 20–23, 25–27, 29; 1.139.8, 16, 19–20, 24, 26–27, 29–32; 1.140.5, 8–9, 11, 17; 1.141.4–16; 1.142.5, 7–8, 10–11, 18–21, 26–27, 33; 1.143.3, 5–6, 8–9, 11–15) are kept whole for the OTT version.
+- **Screenplay:** `../03_Screenplays/1A/A17_Hidimba.md` (v1, 22 Dec).
 
 **A18 · Ekacakrā: Baka (1:35–1:40)**
 - Vyāsa sends them to Ekacakrā, as brahmacārins (AD-16-21).
@@ -670,7 +682,7 @@ Each name card appears the first time the character is seen as an adult or on a 
 | Purocana | A15 · AD-16-07 | Takes the brief, by the right hand (1.132.2) | पुरोचन | The cart yoked with asses (1.132.7, 18) |
 | Vidura's digger | A16 · AD-16-10 | "I am sent by Vidura" (1.135.2) | खनक · विदुर का मित्र | Earth-caked hands; the token: "mleccha speech… 'So be it'" (1.135.6) |
 | The Niṣāda woman and her five sons | A16 · AD-16-11 | Come to the feast by chance, "driven by time" (1.136.7) | — (no name card: the CE gives no name) | — |
-| Hiḍimbā, Ghaṭotkaca | A17 | — | हिडिम्बा · घटोत्कच | — |
+| Hiḍimba, Hiḍimbā, Ghaṭotkaca | A17 · AD-16-16, AD-16-20 | Hiḍimba yawning on the *śāla* tree (1.139.3); Hiḍimbā "like a shy creeper" (1.139.18); Ghaṭotkaca taking his parents' feet (1.143.33) | हिडिम्ब / हिडिम्बा / घटोत्कच | Hiḍimba: tawny-eyed, then red-eyed (1.139.2; 1.140.2). Hiḍimbā: the finest human form (1.139.17; 1.140.13–14). Ghaṭotkaca: bald, spike-eared, a great archer (1.143.28–33) |
 | Draupadī, Dhṛṣṭadyumna | A19 · AD-17-04/05 | Rise from the fire and the altar | कृष्णा · याज्ञसेनी / धृष्टद्युम्न | Blue-lotus fragrance; blue curling hair (1.155.41–43) / innate armour |
 | Dhaumya | A20 · AD-17-15 | Becomes the priest | धौम्य | Later: the kuśa and the sāmans of Yama (2.71.7) |
 | Kṛṣṇa, Balarāma | A21 · AD-17-23 | Recognises Arjuna in disguise | वासुदेव कृष्ण / बलराम | Later: the discus and Kaumodakī (1.216.21–25). Balarāma: garlanded, in blue (AD-19-13) |

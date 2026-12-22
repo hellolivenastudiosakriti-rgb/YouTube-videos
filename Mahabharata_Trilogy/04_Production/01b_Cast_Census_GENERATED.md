@@ -1553,7 +1553,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 
 **HDM_A · — · age ageless · P1**
 ```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: huge man-eater: tawny-yellow eyes, red when enraged, gaping fanged mouth, rough hair standing up; hide loincloth, bones, matted hair. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: huge misshapen man-eater: tawny eyes, red when enraged, gaping jaws, a huge mouth with eight sharp teeth, rough hair standing up, a body like a mass of clouds; rough hair standing up [CE 1.139.3; 1.140.2]; hide loincloth and bones [DESIGN]. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; horns, demon wings.
 ```
 </details>
@@ -1562,7 +1562,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 
 **HDB_A · — · age ageless · P1**
 ```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: in her assumed human form: tall dark beauty with a wild edge, large eyes; forest-flower ornaments, red cloth. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: in her assumed human form, the finest: a face like the full moon, fine brows, nose and eyes, a fine hairline, delicate nails and skin; shy, smiling first (her own rākṣasī form the CE does not describe); divine ornaments, every ornament, garlands filling her crest, very fine cloth [CE 1.139.18; 1.140.13–14]. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; fangs in human form.
 ```
 </details>

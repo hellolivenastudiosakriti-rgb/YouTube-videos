@@ -59,7 +59,9 @@
 
 22. **A16 likha gaya (21 Dec):** Lākṣāgṛha aur INTERVAL (`03_Screenplays/1A/A16_Lakshagriha.md`). Vāraṇāvata ka swaagat: "जैसे अमरों के बीच वज्रधारी" (1.134.1–10); "नाम 'शिव', पर अशिव" (1.134.11); Yudhiṣṭhira: "सूँघो, सौम्य: चर्बी की गंध, और लाख में मिला घी" (1.134.13), "उसके पास पद है, हमारे पास नहीं…" (1.134.24), aaj hi bil (1.134.27); Vidura ka khanak: "कृष्ण-पक्ष की चतुर्दशी…" aur "म्लेच्छ-वाणी… 'ऐसा ही हो'" (1.135.4, 6); ek poora varsh (1.136.1); "यहाँ छह प्राणियों को रखकर" (1.136.4); Niṣādī aur paanch bete "संयोग से… काल की प्रेरी" (1.136.7–8); prachand hawa mein ek aag, jahan Purocana sota hai (1.136.9); nagar ka "धिक्कार है धृतराष्ट्र की बुद्धि को" (1.136.11–13); Bhīma sabko uthaata hai (1.136.17–19); raakh aur chhah lashein, khanak bil dhakta hai (1.137.1–9); Dhṛtarāṣṭra: "आज राजा पांडु मर गया" (1.137.11); "विदुर ने थोड़ा ही शोक किया — क्योंकि वह और भी जानता था" (1.137.16); nakshatron se dakshin, bhayanak saanjh, "वे आगे न जा सके" (1.137.17–1.138.8) → INTERVAL. Ab 1A 0:00 se 1:30 tak likhi hai (pehla hissa poora). CE ke hisaab se: "pehle darwaaza, phir chaaron or" star *1477; toofan nahi, prachand hawa (1.136.9); naav aur Gaṅgā App. 85 aur *1494; surang bargad tak *1483; Dhṛtarāṣṭra "andar se khush" *1488; Bhīṣma ko Vidura ka batana App. 86; Ganguli ka "let us, six persons, fly" galat (CE: chhah praani yahan rakhkar). Cards AD-16-09..14 poore CE ke saath. Production `P1C04` S18–S21 ab nau scene S18–S26 (har scene ek location); peeli aankhon wala shot hata (A17); P1C04 2:00 bada, P1C05–P1C07 ke time-range 2:00 aage. Nayi location `LOC_VARANAVATA_TOWN`; naya SFX `SFX_AMB_GALE_NIGHT`; `DUR_C` P1C04 se hata. Register: `LOC_GANGA_NIGHT` se AD-16-14 hata. A15 ki mleccha wali note bhi theek (1.135.6 CE mein hai).
 
-**Agla kadam:** A17 (Hiḍimba: bargad, Bhīma paani laata hai, Hiḍimbā ka prem, Hiḍimba ki ladaai "aath dhanush door", Hiḍimbā ki prarthna aur Ghaṭotkaca; 1.138.9–1.143), phir A18… film ke order mein.
+23. **A17 likha gaya (22 Dec):** Hiḍimba (`03_Screenplays/1A/A17_Hidimba.md`). Bargad ke neeche sab so jaate hain; Bhīma uttariya mein paani laata hai (1.138.9–14); "गाँव के अकेले पेड़ की तरह" (1.138.24); "जिन्हें जागना चाहिए, वे सो रहे हैं: तो मैं ही जागूँगा" (1.138.30). Śāla ped par Hiḍimba: "मेरी आठ तीखी दाढ़ें…" (1.139.6). Hiḍimbā: "पति का प्रेम बहुत बलवान है, भाई की मित्रता वैसी नहीं" (1.139.15), "मेरे पति बनो" (1.139.25); Bhīma: "कौन पुरुष, मेरे जैसा, सोए भाइयों और माँ को…" (1.139.28). Ladaai: "स्त्री को मारना तुझे उचित नहीं" (1.141.3); "आठ धनुष दूर… कि सुख से सोते भाइयों तक शब्द न पहुँचे" (1.141.19, 21); Arjuna: "रौद्र मुहूर्त… खेलो मत!" (1.142.22–23); beech se toda (1.142.30). Subah: Yudhiṣṭhira: "क्रोध में भी स्त्री का वध कभी मत करना" (1.143.2); shart Yudhiṣṭhira ki: din mein, raat ko Bhīma ko lautaana (1.143.16–18); Ghaṭotkaca: "काम पड़ने पर मैं पितरों के पास आऊँगा" (1.143.37); Indra ne use Karṇa ke vinaash ke liye racha (1.143.38). Ab 1A 0:00 se 1:35 tak likhi hai. CE ke hisaab se: "jab tak putra na ho" Bhīma ki shart nahi, star *1561 / App. 88 (Ganguli chhaapta hai); "sirf tumhe le jaungi" *1525 (CE: tum sabko, 1.140.6); Hiḍimbā "saanvli" nahi (CE: chandra-mukhi, komal tvacha, 1.140.13–14; *bṛhatī śyāmā* Kuntī hai, 1.139.20); sir kaatna *1550 nahi; "saat mahine" *1566 nahi (CE samay nahi deta); naam: "usne maa se kaha" (1.143.34). Cards AD-16-15..20 poore CE ke saath. Production `P1C05` S01–S03 ab paanch scene S01–S05; purane S04–S19 ab S06–S21; P1C05 0:15 bada, P1C06–P1C07 0:15 aage; trailer ke pull theek. Look Bible: `CH_HIDIMBI`, `HDB_A`, `HDM_A` CE ke hisaab se; B looks ab P1C03–P1C05. Audio: `MUS_P1C05_A/B` naye title.
+
+**Agla kadam:** A18 (Vyāsa aur Ekacakrā, tapasvi vesh, brāhmaṇ ke ghar ka dukh, Kuntī ka nirnay, Baka; 1.144–1.152), phir A19… film ke order mein.
 
 **आपकी तरफ़ से अभी बाकी:**
 - CE की उलझनें (दोनों Story Design फ़ाइलों का सेक्शन 7)।
@@ -188,7 +190,7 @@ The full trailer scene list for both films is in the private file `past_decision
 2. ⏭ Gemini reconciliation — **skipped** (19 Dec). Gemini only reviews drafts.
 3. ✅ Design registers (19 Dec).
 4. ✅ Story Design Document 1A/1B with a beat/drop map (19 Dec).
-5. ▶ **Screenplay:** Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. **A01–A16 are written** (19–21 Dec): 1A from 0:00 to 1:30, the whole first half. The Captain locked the register (see 3.7). Next: A17, A18… in film order.
+5. ▶ **Screenplay:** Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. **A01–A17 are written** (19–22 Dec): 1A from 0:00 to 1:35, the whole first half and A17. The Captain locked the register (see 3.7). Next: A17, A18… in film order.
 6. Fact-check index, then the QR verification video.
 7. Trailer script v1, second by second.
 
@@ -234,14 +236,14 @@ The full trailer scene list for both films is in the private file `past_decision
 | Scene spines, 716 cards, every verse covered | `01_Research/04_Scene_Spine_P01-04/` + `check_coverage.py` | Done |
 | Design registers: characters and ages, props/chariots/banners, sets, creatures, reusable kits, generated reuse lists | `05_Design_Registers_P01-04/` + `tools/build_registers.py` | Done |
 | Story Design Document 1A/1B: sequences, beat/drop maps, characters, mirrors, series tables, CE knots, not-shown lists | `06_Story_Design_P01-04/` + `tools/check_story.py` | Done |
-| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **Started:** A01–A16 (0:00–1:30, up to the INTERVAL) |
+| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **Started:** A01–A17 (0:00–1:35: the first half, then A17) |
 
 ### 5. Next step: the screenplay
 
-The Story Design Documents are done, and the Captain confirmed the lengths and the long Nala and Rāma mirrors (19 Dec 2026). A04 was written first as the tone sample; then A01, A02, A03, A05, A06, A07, A08, A09, A10, A11, A12, A13, A14, A15 and A16. 1A is written from 0:00 to 1:30 (the INTERVAL).
+The Story Design Documents are done, and the Captain confirmed the lengths and the long Nala and Rāma mirrors (19 Dec 2026). A04 was written first as the tone sample; then A01, A02, A03, A05, A06, A07, A08, A09, A10, A11, A12, A13, A14, A15, A16 and A17. 1A is written from 0:00 to 1:35 (the INTERVAL, then A17).
 
 1. **The tone is locked** (3.7): register B, and the one Sanskrit line is the vow.
-2. **Write the rest of 1A in film order:** A17, A18… One file per sequence, in the same shape as A01–A16:
+2. **Write the rest of 1A in film order:** A17, A18… One file per sequence, in the same shape as A01–A17:
    - the screenplay;
    - a table showing where each verse of its range is used;
    - the fact-check index of its spoken lines;
@@ -410,6 +412,15 @@ done
    - **No reaction where the CE gives none.** The six who die get no look, nod or apology: the camera holds, and that is all ([BRIDGE]).
    - **When a look leaves a chapter, check its USED IN.** `DUR_C` was only in the old S21; it left `P1C04`.
    - **For A17:** `P1C05` S01–S02 start at Hiḍimba; the banyan, Bhīma fetching water in his upper cloth and watching the sleepers (1.138.9–31) come first. Check the looks: `P1C05` uses `BHM_C`/`YUD_C` while A16 uses the B looks, so check whether any time passes in the CE before 1.139.
+24. **More from A17 (22 Dec):**
+   - **The slug-line range counts as coverage.** `scr_check.py` counts the `[CE …]` of a scene's slug, so a verse cut for time is still "used". Say in §4 which verses are spoken and which are cut, and list the cuts in the Lambaai paragraph for the OTT version.
+   - **The word count counts a standalone dash as a word.** Use ":" or "," inside spoken lines where you can.
+   - **A replace script must check each key against the text as it is at that moment.** One edit can change the text a later edit looks for; then the assert stops the whole batch (nothing is written). The same quote often stands in the Captain section too: anchor each key with its surrounding words.
+   - **Who says it matters.** Ganguli gives Bhīma the "until a son" terms (*1561); the CE gives the terms to Yudhiṣṭhira (1.143.16–18), and Bhīma says nothing after 1.143.1. Check the speaker of every line against the CE, not only the words.
+   - **A colour word can belong to someone else.** *śyāma* is Bhīma (1.139.14) and *bṛhatī śyāmā* is Kuntī (1.139.20); Hiḍimbā's human form is a moon face and delicate skin (1.140.13–14). The Look Bible's "tall dark beauty" came from *1522 and was fixed.
+   - **The location descriptions feed every prompt that uses the set.** A longer `LOC_SAL_FOREST` text changed the prompts of Ekalavya and other chapters; it was put back. Put scene-only details in the shot CAMERA column instead.
+   - **The B looks run to 1.144.3**, where the Pāṇḍavas put on the ascetics' dress (*jaṭā*, bark and skins). `P1C05` S01–S05 use the B looks; S06 onward keep the C looks.
+   - **For A18:** `P1C05` S06–S08 hold Ekacakrā and Baka. Check them against 1.144–1.152: Vyāsa's visit and the ascetics' dress (1.144); Kuntī hears the brahmin's family (1.145–1.148); Bhīma breaks Baka over his knee (1.151; `SFX_BACK_BREAK` is right there).
 
 ### 9. Private files (not in this public repo)
 

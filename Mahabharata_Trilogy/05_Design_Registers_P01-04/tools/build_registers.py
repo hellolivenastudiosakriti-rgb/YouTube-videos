@@ -261,7 +261,7 @@ SETS = [
  ('LOC_AHICCHATRA', 'Ahicchatrā: Drupada\'s city and hall as king of the northern Pañcālas (1.121.10; the insult, 1.122, where the CE does not name the city); the city the pupils crush and Pārtha wins, given to Droṇa (1.128.4, 17–18)', 'AD-15-09, AD-16-03'),
  ('LOC_KAMPILYA', 'Kāmpilya: Drupada\'s court and palace', 'AD-16-03, AD-17-29..AD-17-33, AD-17-35, AD-17-36, AD-18-09, AD-18-10'),
  ('LOC_DRONA_ASHRAMA', 'Droṇa\'s school at Hāstinapura', 'AD-15-12, AD-15-13, AD-15-16, AD-15-17, AD-17-06'),
- ('LOC_SAL_FOREST', 'Forest by day (Ekalavya; Hiḍimbā\'s year with Bhīma)', 'AD-15-15, AD-16-19, AD-16-20'),
+ ('LOC_SAL_FOREST', 'Forest by day (Ekalavya; the dawn walk with Hiḍimbā, and her days with Bhīma: "great śāla forests", 1.143.24; the CE gives no length of time)', 'AD-15-15, AD-16-19, AD-16-20'),
  ('LOC_GANGA_SHALLOWS', 'Gaṅgā shallows: the crocodile', 'AD-15-18'),
  ('LOC_RANGABHUMI', 'The tournament arena', 'AD-15-19..AD-15-24, AD-16-01, AD-16-02'),
  ('LOC_HASTINAPURA_ROAD', 'Road out of Hāstinapura (send-offs)', 'AD-16-08, SA-01-02'),

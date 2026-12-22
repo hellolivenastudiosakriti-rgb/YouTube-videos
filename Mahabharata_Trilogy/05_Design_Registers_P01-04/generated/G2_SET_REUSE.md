@@ -48,7 +48,7 @@ Every one of the 716 cards is assigned to at least one set (checked by the scrip
 | `LOC_RAIVATAKA` | Raivataka hill festival | 4 | 1A | AD-19-08, AD-19-09, AD-19-10, AD-19-11 |
 | `LOC_BADARI_NEW` | Badarī, Nara-Nārāyaṇa hermitage | 4 | 1B | VA-13-06, VA-14-01, VA-16-01, VA-16-02 |
 | `LOC_KADALI_GROVE_NEW` | The plantain grove where Hanumān lies | 4 | 1B | VA-14-02, VA-14-03, VA-14-04, VA-14-05 |
-| `LOC_SAL_FOREST` | Forest by day (Ekalavya; Hiḍimbā's year with Bhīma) | 3 | 1A | AD-15-15, AD-16-19, AD-16-20 |
+| `LOC_SAL_FOREST` | Forest by day (Ekalavya; the dawn walk with Hiḍimbā, and her days with Bhīma: "great śāla forests", 1.143.24; the CE gives no length of time) | 3 | 1A | AD-15-15, AD-16-19, AD-16-20 |
 | `LOC_GANGA_NIGHT` | The Gaṅgā by night (Aṅgāraparṇa; the CE has no Gaṅgā crossing after the lac house: that is *1494 and App. 85) | 3 | 1A | AD-17-08, AD-17-09, AD-17-10 |
 | `LOC_DRUPADA_ALTAR` | Drupada's fire altar (the twins rise) | 3 | 1A | AD-17-03, AD-17-04, AD-17-05 |
 | `LOC_DVARAKA_SUDHARMA` | Sudharmā hall, Dvārakā | 3 | 1A | AD-19-12, AD-19-13, AD-20-01 |
