@@ -300,67 +300,182 @@
 
 ---
 
-## P1C06S14 · EXT./INT. INDRAPRASTHA — FOURTEEN MONTHS — MAYA BUILDS · ⏱ 1:30
-- **LOC:** LOC_MAYA_SABHA (construction; day)
-- **CAST:** MAY_A, BHM_D, ARJ_D, KRS_A, X_CRAFTSMAN
-- **CE:** 2.1–2.4 (gifts 2.3.18; pond 2.3.27–30; fourteen months 2.3.34)
+## P1C06S14 · EXT. A LOVELY RIVERBANK → INT. PALACE — DAY — "DO SOMETHING FOR KṚṢṆA" · ⏱ 0:42
+- **LOC:** LOC_KHANDAVA (a lovely riverbank), LOC_INDRAPRASTHA_HALL (day), LOC_MAYA_SABHA (the empty plot)
+- **CAST:** MAY_A, ARJ_D, KRS_A, YUD_D, X_BRAHMIN
+- **CE:** 2.1.1–19 (ten thousand kiṣkus 2.1.19. NOT CE: Arjuna's "vow" never to take a return *0010; Maya asking Kṛṣṇa directly *0012; "Prajāpati" *0014; Ganguli's "five thousand cubits")
+- **HOOK:** Kṛṣṇa ki maang: "…जिसे देखकर चकित मनुष्य उसकी नकल न कर सकें।"
+- **MUSIC:** MUS_P1C06_E (THM_KRISHNA, quiet)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 8×2 | F2V | MAY_A, ARJ_D, KRS_A | MCU: Maya with joined hands, before Vāsudeva | Maya's offer; Arjuna will take no return | L01–L02 | water |
+| 02 | 8 | F2V | KRS_A | CU | Kṛṣṇa thinks for a moment, then asks | L03 | — |
+| 03 | 6 | ING | KRS_A, ARJ_D, MAY_A, YUD_D | MS, the palace | Maya is shown to Yudhiṣṭhira and honoured | — | — |
+| 04 | 6 | T2V | MAY_A, X_BRAHMIN | wide, the empty plot, an auspicious day | thousands of brāhmaṇas fed with pāyasa; Maya measures ten thousand kiṣkus all round | — | measuring cord; chant |
+
+**DIALOGUE**
+- L01 · MAY_A · VOX_57 · [hands joined, gentle] इस क्रुद्ध कृष्ण से, और जलाने को आतुर पावक से, कौन्तेय, तुमने मेरी रक्षा की है। बताओ, मैं तुम्हारा क्या करूँ? {CE 2.1.2}
+- L02 · ARJ_D · VOX_07 · तुम मानते हो, मैंने तुम्हें प्राण-संकट से छुड़ाया; ऐसे में तुमसे कुछ करवा नहीं सकूँगा। …कृष्ण का कुछ कर दो; वही मेरा प्रत्युपकार। {CE 2.1.6–7}
+- L03 · KRS_A · VOX_13 · [after a moment] धर्मराज के लिए सभा बनाओ, दैत्य: …जिसे देखकर चकित मनुष्य उसकी नकल न कर सकें; जिसमें हम तुम्हारे रचे दिव्य, आसुर और मानुष अभिप्राय देखें। {CE 2.1.9–11}
+
+---
+
+## P1C06S15 · EXT. INDRAPRASTHA — DAY — THE REINS · ⏱ 0:24
+- **LOC:** LOC_KHANDAVAPRASTHA (the finished city; the road out)
+- **CAST:** KRS_A, KUN_C, SUB_A, DRP_B, DHM_A, DRK_A, YUD_D, ARJ_D, BHM_D, NAK_D, SAH_D, X_CITIZEN, CR_HORSE_SAINYA_SUGRIVA, CR_GARUDA_BANNER
+- **CE:** 2.2.1–23 (the Tārkṣya banner 2.2.12; Dāruka 2.2.14. NOT CE: more farewell rites and Abhimanyu *0021–*0028; the Sātvata riding behind, App. I No. 1)
+- **HOOK:** Dharmarāja khud Kṛṣṇa ke saarathi: "…दारुक को हटाकर, कुरुपति ने स्वयं रासें थाम लीं।"
+- **MUSIC:** MUS_P1C06_E (THM_KRISHNA)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 6 | F2V | KRS_A, KUN_C | MCU | Kṛṣṇa bows his head at Pṛthā's feet; she smells his head and embraces him | — | — |
+| 02 | 4 | F2V | KRS_A, SUB_A, DRP_B, DHM_A | MS | tears with Subhadrā; Kṛṣṇā consoled; Dhaumya honoured | — | — |
+| 03 | 6 | ING | YUD_D, DRK_A, KRS_A, ARJ_D, CR_HORSE_SAINYA_SUGRIVA, CR_GARUDA_BANNER | MS, low: the golden chariot, the Tārkṣya banner | Yudhiṣṭhira puts Dāruka aside and takes the reins; Arjuna waves the white fan with a gold handle | L01 | horses |
+| 04 | 6 | T2V | YUD_D, ARJ_D, BHM_D, NAK_D, SAH_D, X_CITIZEN | wide: the brothers, sent back, watch the chariot until it is gone | — | L02 | wheels fading |
+
+**DIALOGUE**
+- L01 · VAI_A (V.O.) · VOX_00 · राजा युधिष्ठिर भी प्रेम से उसके पीछे रथ पर चढ़े; और श्रेष्ठ सारथि दारुक को हटाकर, कुरुपति ने स्वयं रासें थाम लीं। {CE 2.2.14}
+- L02 · VAI_A (V.O.) · VOX_00 · आँखों से वे उसके पीछे गए, जहाँ तक दृष्टि जाती थी; मन से भी, प्रीति के कारण। {CE 2.2.21}
+
+---
+
+## P1C06S16 · EXT. MAYA'S PLOT → BINDUSARAS — DAY — THE MACE AND DEVADATTA · ⏱ 0:24
+- **LOC:** LOC_MAYA_SABHA (the empty plot; then the hall rising)
+- **CAST:** MAY_A, ARJ_D, BHM_D, X_KIMKARA
+- **CE:** 2.3.1–18 (Vṛṣaparvan's crystal hall material 2.3.16. NOT CE: the mace "made with a thousand loads of gold" *0030; "at its sound all beings trembled" *0034; a test blow of the conch)
+- **HOOK:** Maya: "…भीम के योग्य, जैसे तुम्हारे लिए गांडीव।"
+- **MUSIC:** MUS_P1C06_E (struck stone and bronze)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 8×2 | F2V | MAY_A, ARJ_D | MCU | Maya takes leave: Bindusaras, the mace, the conch | L01 | — |
+| 02 | 4 | ING | MAY_A, X_KIMKARA | wide: north of Kailāsa, a gold-peaked jewelled mountain, the lake Bindusaras; Maya with the Kiṃkaras lifts the mace, the conch and the crystal | — | — | wind, water |
+| 03 | 4 | F2V | MAY_A, BHM_D, ARJ_D | MS | the mace to Bhīma; Devadatta to Arjuna (no blow) | — | — |
+
+**DIALOGUE**
+- L01 · MAY_A · VOX_57 · बिंदुसर में ही एक श्रेष्ठ गदा है… सोने की बूँदों से चित्रित। …वह लाख के बराबर है, सबको मारने वाली; भीम के योग्य, जैसे तुम्हारे लिए गांडीव। और वरुण का महाशंख, सुंदर घोष वाला देवदत्त। {CE 2.3.5–7}
+
+---
+
+## P1C06S17 · INT./EXT. MAYA SABHĀ — DAY — THE POND THEY DID NOT KNOW · ⏱ 0:34
+- **LOC:** LOC_MAYA_SABHA (finished; day)
+- **CAST:** X_KIMKARA, X_KING, MAY_A, YUD_D
+- **CE:** 2.3.19–34 (the Kiṃkaras 2.3.25–26; the pond 2.3.27–30; fourteen months 2.3.34. NOT CE: Ganguli's "arrowy ears" and "five thousand cubits")
+- **HOOK:** "…कुछ राजा पास आकर, देखकर भी उसे पहचान न पाते, और अनजाने में उसमें गिर पड़ते।"
+- **MUSIC:** MUS_P1C06_E (glassy textures; a held note on the pond)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 8 | T2V | — | wide, rising: golden trees, walls of jewels, the hall like a mountain or a cloud, bright as fire, sun and moon | — | — | — |
+| 02 | 8 | ING | X_KIMKARA | the eight thousand Kiṃkaras at the walls and in the air round the hall [DESIGN] | — | L01 | low wind |
+| 03 | 8 | T2V | — | CU → wide: the pond: beryl leaves, lotuses on jewel stalks, turtles and fish, pearl-like drops on the wind | — | L02 | water; birds |
+| 04 | 6 | ING | X_KING | MS: a king walks toward the pond, does not know it, and falls in (the CE's general statement, 2.3.30) | — | L03 | splash |
+| 05 | 4 | F2V | MAY_A, YUD_D | MS | after fourteen months Maya tells the king: it is finished | — | — |
+
+**DIALOGUE**
+- L01 · VAI_A (V.O.) · VOX_00 · मय के कहने पर, किंकर नाम के आठ हज़ार राक्षस उस सभा की रक्षा करते, और उसे उठाते थे। {CE 2.3.25}
+- L02 · VAI_A (V.O.) · VOX_00 · उस सभा में मय ने एक अनुपम पुष्करिणी बनाई: वैदूर्य के पत्ते, मणियों की नालों वाले कमल। {CE 2.3.27}
+- L03 · VAI_A (V.O.) · VOX_00 · …कुछ राजा पास आकर, देखकर भी उसे पहचान न पाते, और अनजाने में उसमें गिर पड़ते। {CE 2.3.30}
+
+---
+
+## P1C06S18 · INT. MAYA SABHĀ — DAY — THE HALL FULL; NĀRADA · ⏱ 0:21
+- **LOC:** LOC_MAYA_SABHA (day; full)
+- **CAST:** YUD_D, BHM_D, ARJ_D, NAK_D, SAH_D, X_BRAHMIN, X_MUSICIAN, X_RISHI, VYA_B, DHM_A, X_KING, SHP_A, NRD_A
+- **CE:** 2.4.1–34; 2.5.1–116 (Śiśupāla with his son 2.4.25; the question 2.5.44. NOT CE: meat dishes *0040–*0041; Maya's banner speech *0038–*0039; App. I No. 2)
+- **HOOK:** Nārada ka prashn: "जो तुम्हारे लिए मृत्यु को प्राप्त हुए… उन मनुष्यों की पत्नियों का भरण करते हो?"
 - **MUSIC:** MUS_P1C06_E
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8×2 | F2V | MAY_A, ARJ_D, KRS_A | MCU, the grateful asura | Maya's offer | L01–L02 | — |
-| 02 | 8×2 | ING | MAY_A, X_CRAFTSMAN | time-lapse | crystal and beryl, polished stone floors that look like water, a lotus pond with beryl leaves that looks like floor | L03 | struck stone and bronze |
-| 03 | 8 | ING | MAY_A, BHM_D, ARJ_D | MS | Maya gives Bhīma a giant mace and Arjuna the conch Devadatta | — | SFX_CONCH_DEVADATTA (test blow) |
+| 01 | 6 | ING | YUD_D, X_BRAHMIN, X_MUSICIAN | wide | the entry: ten thousand brāhmaṇas fed; wrestlers, actors and bards | — | puṇyāha cries |
+| 02 | 4 | ING | X_RISHI, VYA_B, DHM_A, X_KING, SHP_A | slow pan | sages and kings; Śiśupāla with his son | L01 | — |
+| 03 | 8 | F2V | NRD_A, YUD_D | MCU | Nārada comes; Yudhiṣṭhira rises with his brothers and bows; the question | L02 | — |
 
 **DIALOGUE**
-- L01 · MAY_A · VOX_57 · [eager] तुमने मुझे क्रोधित कृष्ण से और जलाने वाले अग्नि से बचाया। बताओ — तुम्हारे लिए क्या करूँ? {CE 2.1.1–4}
-- L02 · KRS_A · VOX_13 · [smiling] धर्मराज के लिए एक ऐसी सभा बनाओ, मय — जैसी मनुष्य-लोक में किसी ने न देखी हो। {CE 2.1.9–11}
-- L03 · VAI_A (V.O.) · VOX_00 · चौदह महीनों में मय ने वह सभा बनाई। {CE 2.3.34}
+- L01 · VAI_A (V.O.) · VOX_00 · …जैसे स्वर्ग में देवता ब्रह्मा की, वैसे वे युधिष्ठिर की उपासना करते थे। {CE 2.4.34}
+- L02 · NRD_A · VOX_37 · [gentle, searching] जो तुम्हारे लिए मृत्यु को प्राप्त हुए, और जो संकट में पड़े, उन मनुष्यों की पत्नियों का भरण करते हो, भरतर्षभ? {CE 2.5.44}
 
 ---
 
-## P1C06S15 · INT. MAYA SABHĀ — NĀRADA'S QUESTIONS · ⏱ 1:15
+## P1C06S19 · INT. MAYA SABHĀ — DAY — PĀṆḌU'S MESSAGE; THE WARNING · ⏱ 0:32
 - **LOC:** LOC_MAYA_SABHA (day)
 - **CAST:** NRD_A, YUD_D, BHM_D, ARJ_D, NAK_D, SAH_D
-- **CE:** 2.5 ("kaccit…"); 2.11.65–70 (Pāṇḍu's message)
-- **HOOK:** Ek rishi jo raja se poochhta hai — "tumhare sainikon ko vetan samay par milta hai?"
+- **CE:** 2.11.43–73 (the world of the fathers 2.11.50; the warning 2.11.68–69. NOT CE: *0136–*0140; Pāṇḍu "in Indra's world")
+- **HOOK:** Nārada: "…कोई छोटा-सा निमित्त ही विनाश ले आता है।"
+- **MUSIC:** MUS_P1C06_E (THM_MAIN, low)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 8 | F2V | YUD_D | CU | the question about his father | L01 | — |
+| 02 | 8×2 | F2V | NRD_A | MCU | Pāṇḍu's message; the warning | L02–L03 | — |
+| 03 | 4 | ING | YUD_D, BHM_D, ARJ_D, NAK_D, SAH_D | wide | Nārada gone; the brothers think of the Rājasūya | — | — |
+
+**DIALOGUE**
+- L01 · YUD_D · VOX_05 · पितृलोक में, विप्र, आपने मेरे पिता पांडु को देखा। …उन्होंने क्या कहा, भगवन्? {CE 2.11.50–51}
+- L02 · NRD_A · VOX_37 · तुम्हारे पिता पांडु ने तुमसे कहा है: …तुम पृथ्वी जीतने में समर्थ हो; भाई तुम्हारे वश में हैं; राजसूय करो। {CE 2.11.65–66}
+- L03 · NRD_A · VOX_37 · [grave] …और इसके पीछे युद्ध आता है, पृथ्वी का क्षय करने वाला; कोई छोटा-सा निमित्त ही विनाश ले आता है। {CE 2.11.69}
+
+---
+
+## P1C06S20 · INT. PALACE COUNCIL — DAY — "WHILE JARĀSAṂDHA LIVES" · ⏱ 0:30
+- **LOC:** LOC_INDRAPRASTHA_HALL (day)
+- **CAST:** YUD_D, BHM_D, ARJ_D, NAK_D, SAH_D, DHM_A, VYA_B, X_COURTIER, X_CHARIOTEER, KRS_A
+- **CE:** 2.12.1–40; 2.13.1–68; 2.14.1–9 (Ajātaśatru 2.12.8; Kṛṣṇa comes with Indrasena 2.12.30. NOT CE: App. I No. 4; Virāṭa, Drupada, Sātyaki at the council *0149–*0150; "eighteen battles" *0158; *0161; "a thousand and eight kings" *0162–*0164)
+- **HOOK:** Kṛṣṇa: "पर महाबली जरासंध के जीते-जी तुम राजसूय नहीं पा सकोगे।"
 - **MUSIC:** —
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8×2 | F2V | NRD_A | MCU, walking around the king | the questions | L01–L02 | — |
-| 02 | 8 | F2V | YUD_D | CU | the weight of rule | — | — |
-| 03 | 8 | F2V | NRD_A | MCU | Pāṇḍu's message from Indra's world | L03 | MUS hint of THM_MAIN |
+| 01 | 6 | ING | YUD_D, DHM_A, VYA_B, X_COURTIER | MS, the council | ministers, ṛtvijs, Dhaumya and Dvaipāyana: "you are worthy"; he weighs it | — | — |
+| 02 | 5 | ING | X_CHARIOTEER | wide | a messenger's swift chariot leaves for Dvārakā | — | hooves |
+| 03 | 8 | F2V | KRS_A | MCU | Jarāsaṃdha | L01 | — |
+| 04 | 6 | F2V | BHM_D | MCU, grinning | Bhīma | L02 | — |
 
 **DIALOGUE**
-- L01 · NRD_A · VOX_37 · [melodious] कच्चित्… तीन-तीन अनजाने गुप्तचरों से तुम राज्य की ख़बर रखते हो? सेना का भोजन और वेतन समय पर देते हो? देर होने पर सेवक भड़क उठते हैं। {CE 2.5.27, 38–39}
-- L02 · NRD_A · VOX_37 · जो तुम्हारे लिए मरे, उनकी पत्नियों का पालन करते हो? तुम्हारे राज्य में किसान पुष्ट तो हैं? {CE 2.5.44, 66}
-- L03 · NRD_A · VOX_37 · [grave] इंद्रलोक में तुम्हारे पिता पांडु ने मुझसे कहा — "भरतवंशी, यज्ञों में श्रेष्ठ राजसूय करो।" {CE 2.11.66}
+- L01 · KRS_A · VOX_13 · [measured] पर महाबली जरासंध के जीते-जी तुम राजसूय नहीं पा सकोगे। …उसने सब राजाओं को जीतकर गिरिव्रज में रोक रखा है, जैसे पर्वतराज की गुफा में सिंह ने बड़े हाथी। {CE 2.13.61–62}
+- L02 · BHM_D · VOX_06 · [grinning] कृष्ण में नीति, मुझमें बल, पार्थ धनंजय में जय। हम तीनों, तीन अग्नियों की तरह, मागध को साध लेंगे। {CE 2.14.9}
 
 ---
 
-## P1C06S16 · INT. COUNCIL — NIGHT — THE KING WHO WAITS FOR A HUNDRED · ⏱ 1:30
-- **LOC:** LOC_INDRAPRASTHA_HALL (night)
-- **CAST:** KRS_A, YUD_D, BHM_D, ARJ_D, JRS_A, JRK_A, X_NEWBORN
-- **CE:** 2.12–2.19 (86 kings 2.14.19; birth in two halves joined by Jarā 2.16–2.17)
-- **HOOK:** 86 raja qaid mein. Sau poore hote hi bali.
+## P1C06S21 · INT. PALACE COUNCIL — DAY — "THE OCHRE ROBE IS EASY LATER" · ⏱ 0:33
+- **LOC:** LOC_INDRAPRASTHA_HALL (day)
+- **CAST:** KRS_A, YUD_D, BHM_D, ARJ_D
+- **CE:** 2.14.10–20; 2.15.1–16; 2.16.1–9 (eighty-six kings 2.14.19. NOT CE: *0167–*0176)
+- **HOOK:** 86 raja qaid mein, 14 baaki. Arjuna: "गेरुआ तो बाद में भी सुलभ है… हम शत्रुओं से लड़ेंगे।"
 - **MUSIC:** —
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8×2 | F2V | KRS_A | MCU, lamp | the obstacle | L01–L02 | — |
-| 02 | 8×2 | ING | JRK_A, X_NEWBORN | flash, a dark forest: two half-babies born to two queens, joined by an old rākṣasī | the birth | L03 | — |
-| 03 | 8 | F2V | BHM_D, ARJ_D | two-shot | ready | L04 | — |
+| 01 | 8 | F2V | KRS_A | MCU | eighty-six kings | L01 | — |
+| 02 | 8 | F2V | YUD_D | CU | two eyes and a mind | L02 | — |
+| 03 | 8 | F2V | ARJ_D | MCU | Arjuna | L03 | — |
+| 04 | 4 | ING | KRS_A, BHM_D, ARJ_D | MS: the three together | Kṛṣṇa backs Arjuna | — | — |
 
 **DIALOGUE**
-- L01 · KRS_A · VOX_13 · [measured] जब तक जरासंध है, राजसूय नहीं। उसने छियासी राजा बंदी बना रखे हैं। {CE 2.14.19}
-- L02 · KRS_A · VOX_13 · सौ पूरे होते ही — वह उनकी बलि रुद्र को देगा। {CE 2.14.17–19}
-- L03 · VAI_A (V.O.) · VOX_00 · वह दो रानियों से आधा-आधा जन्मा था — जरा राक्षसी ने दोनों टुकड़े जोड़े; इसलिए नाम पड़ा — जरासंध। {CE 2.16.1–2.17.6}
-- L04 · BHM_D · VOX_06 · [grinning] कृष्ण में नीति, मुझमें बल, पार्थ धनंजय में विजय — चलो! {CE 2.14.9}
+- L01 · KRS_A · VOX_13 · छियासी राजा वह ले आया है; चौदह शेष हैं। फिर वह क्रूर कर्म करेगा। {CE 2.14.19}
+- L02 · YUD_D · VOX_05 · [quiet] भीम और अर्जुन को मैं अपनी दो आँखें मानता हूँ, और जनार्दन को मन। मन और आँखों के बिना जीवन कैसा? {CE 2.15.2}
+- L03 · ARJ_D · VOX_07 · गेरुआ तो बाद में भी सुलभ है, शांति चाहने वाले मुनियों को। तुम्हारे लिए साम्राज्य चाहते, हम शत्रुओं से लड़ेंगे। {CE 2.15.16}
 
 ---
 
-## P1C06S17 · INT. GIRIVRAJA ARENA — FOURTEEN NIGHTS — ELEVATION #7 · ⏱ 3:00
+## P1C06S22 · FLASH — A CROSSROADS — NIGHT — TWO HALVES (until A28) · ⏱ 0:15
+- **LOC:** LOC_GIRIVRAJA (a crossroads outside the inner palace gate; night)
+- **CAST:** JRK_A, X_NEWBORN
+- **CE:** 2.16.35–39; 2.17.1–6 (a placeholder: A28 writes this from the CE. The old line "two queens… joined" was a paraphrase and is gone)
+- **HOOK:** Chauraahe par ek navjaat ke do aadhe shareer, aur ek rākṣasī jo unhein uthaati hai.
+- **MUSIC:** —
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 8 | ING | JRK_A, X_NEWBORN | flash, night: at a crossroads, two halves of a newborn, wrapped; a rākṣasī lifts them | — | — | — |
+| 02 | 4 | ING | JRK_A, X_NEWBORN | CU: she brings the halves together; a whole child | — | — | a child's cry |
+
+---
+
+## P1C06S23 · INT. GIRIVRAJA ARENA — FOURTEEN NIGHTS — ELEVATION #7 · ⏱ 3:00
 - **LOC:** LOC_GIRIVRAJA (days and nights)
 - **CAST:** KRS_A, BHM_D, ARJ_D, JRS_A, MGP_A, X_PRISONER_KING
 - **CE:** 2.20–2.22 (14th night 2.21.17–18; 2.22.2–8; NOT CE: the grass blade, tearing in two halves)
@@ -385,7 +500,7 @@
 
 ---
 
-## P1C06S18 · MONTAGE — "दिग्विजय" · ⏱ 0:40
+## P1C06S24 · MONTAGE — "दिग्विजय" · ⏱ 0:40
 - **LOC:** LOC_HIMALAYA (peaks), LOC_KURU_PLAIN (sunrise)
 - **CAST:** ARJ_D, BHM_D, SAH_D, NAK_D, X_KING
 - **CE:** 2.23–2.29
@@ -400,7 +515,7 @@
 
 ---
 
-## P1C06S19 · INT. MAYA SABHĀ — THE RĀJASŪYA — ŚIŚUPĀLA · ⏱ 3:15
+## P1C06S25 · INT. MAYA SABHĀ — THE RĀJASŪYA — ŚIŚUPĀLA · ⏱ 3:15
 - **LOC:** LOC_MAYA_SABHA (Rājasūya, packed)
 - **CAST:** BHS_C, SAH_D, KRS_A, SHP_A, YUD_D, X_KING
 - **CE:** 2.33–2.42 (birth signs 2.40.1–5; a hundred offences 2.40.22; last insult 2.42.20; discus 2.42.21; radiance 2.42.22–24; rain and quake 2.42.25; Kṛṣṇa leaves 2.42.55–60)
@@ -434,7 +549,7 @@
 
 ---
 
-## P1C06S20 · INT. MAYA SABHĀ — DAYS LATER — THE POOL · ⏱ 1:45
+## P1C06S26 · INT. MAYA SABHĀ — DAYS LATER — THE POOL · ⏱ 1:45
 - **LOC:** LOC_MAYA_SABHA (day, empty)
 - **CAST:** DUR_C, SHK_B, BHM_D, ARJ_D, NAK_D, SAH_D, YUD_D, X_SERVANT
 - **CE:** 2.43.1–14; 2.46.33–34 (laughers: servants, then Bhīma, Arjuna and the twins — NO Draupadī)
@@ -458,7 +573,7 @@
 
 ---
 
-## P1C06S21 · EXT. ROAD / INT. DHṚTARĀṢṬRA'S CHAMBER — THE LIE · ⏱ 3:00
+## P1C06S27 · EXT. ROAD / INT. DHṚTARĀṢṬRA'S CHAMBER — THE LIE · ⏱ 3:00
 - **LOC:** LOC_HASTINAPURA_ROAD (dusk), LOC_HASTINAPURA_CHAMBERS (one lamp)
 - **CAST:** DUR_C, SHK_B, DHR_B, VID_B
 - **CE:** 2.43.13–2.51 (Duryodhana's lie 2.46.27–31; Śakuni 2.44–2.45, 2.45.40)
@@ -490,7 +605,7 @@
 
 ---
 
-## P1C06S22 · INT. INDRAPRASTHA — NIGHT — THE INVITATION · ⏱ 1:30
+## P1C06S28 · INT. INDRAPRASTHA — NIGHT — THE INVITATION · ⏱ 1:30
 - **LOC:** LOC_INDRAPRASTHA_HALL (night)
 - **CAST:** VID_B, YUD_D, BHM_D, ARJ_D, DRP_B
 - **CE:** 2.52.11–16
@@ -513,3 +628,4 @@
 ### P1C06 — NOT-CE guardrails
 * Khāṇḍava mein Kṛṣṇa saarathi nahi — **do rath** (1.217.1) · Jarāsaṁdha: tinka cheerna / do tukde phenkna nahi · Sarovar par **Draupadī ki hansi nahi**, "andhe ka putra andha" nahi (2.43.6–9) · Duryodhana ka jhooth (2.46.30) jhooth hi dikhe — flashback mein Draupadī ko hansta mat dikhao.
 * Khāṇḍava (S01–S13): Agni ki bhookh ka kaaran (Śvetaki, Durvāsā, barah saal ghee) nahi (App. I 118; Śveta, Śvetaketu App. I 120–121) · vaanar "Hanumān" nahi (*2114–*2115) · "jo dekhe use jalaane ko aatur" vaanar nahi (Ganguli; CE: "मानो गरज रहा हो", 1.216.13) · dhanush "jal se uthta" nahi (CE: Varuṇa prakat hota hai, deta hai, 1.216.2–7) · "Sudarśana" naam nahi (*2117; CE: vajra ki naabhi wala cakra, 1.216.21) · Kṛṣṇa dhanush nahi chadhaata (App. I 119; CE: Arjuna khud, 1.216.18) · hiran ka parivaar nahi (CE: "कुछ ने बेटों को…", 1.217.6) · Aśvasena "dhuen se" nahi bhaagta (CE: maa nigalti hai, Indra ki hawa, 1.218.6–9) · Skanda aur uski shakti nahi (*2130–*2131) · pakshiyon ke bhajan film mein nahi (1.220–1.225.4 series mirror S14) · pandrah din nahi (*2138; CE: "पाँच और एक दिन", 1.225.15) · Pāśupata maangna nahi (*2159; CE: "जब महादेव प्रसन्न होंगे", 1.225.10; Ganguli "Madhava" galat) · "dhanush-rath tumhare" nahi (*2160) · Maya yahan sabha ki baat nahi karta (*2161; woh 2.1 mein).
+* Maya ki sabha aur Rājasūya ki yojana (S14–S21): Arjuna ka "upkaar ka mool nahi leta: mera vrat" nahi (*0010; CE: "ऐसे में तुमसे कुछ करवा नहीं सकूँगा", 2.1.6) · Maya Kṛṣṇa se seedhe nahi poochhta (*0012) · gadā "hazaar bhaar sone ki" nahi (*0030) · Devadatta "jiske naad se sab bhoot kaanpe" nahi, aur yahan shankh bajta nahi (*0034; CE: "सुंदर घोष वाला", 2.3.7) · Maya Arjuna ko vaanar-dhwaj ya dhwaj par Kiṃkara nahi deta (*0038–*0039) · daawat mein maans nahi (*0040–*0041) · Pāṇḍu "Indra-lok" mein nahi (CE: pitṛlok, 2.11.50) · "athaarah yuddh" nahi (*0158) · "hazaar aur aath raaja" nahi (*0163; CE: chhiyaasi aur chaudah, 2.14.19) · Virāṭa, Drupada, Sātyaki mantraṇa mein nahi (*0149–*0150) · Ganguli ke "five thousand cubits" aur "arrowy ears" nahi (CE: das hazaar kiṣku, seep-se kaan, 2.1.19, 2.3.26) · S22 (Jarāsaṃdha ka janm) A28 tak placeholder hai: koi bolne waali line nahi.

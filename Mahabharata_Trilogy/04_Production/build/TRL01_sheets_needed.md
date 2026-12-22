@@ -156,7 +156,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 ### `LOC_MAYA_SABHA` — location plate
 Trailer: TRL01S02-13, TRL01S02-14, TRL01S02-15, TRL01S02-16
 ```text
-a vast hall of polished stone floors that look like water, crystal panels, a lotus pond with beryl leaves and jewel stalks that looks like floor, doors that seem open but are shut
+Maya's hall, ten thousand kiṣkus all round (2.1.19; 2.3.19), with golden trees; bright as fire, sun and moon; rising like a mountain or a cloud; long, wide and smooth, with walls of jewels and many gems (2.3.19–23). Inside, a lotus pond with beryl leaves and lotuses on jewel stalks, turtles and fish, good steps, clear water and pearl-like drops blown by the wind (2.3.27–29); a crystal floor that looks like water, a pond of crystal water with crystal lotuses, a door that looks open but is shut (2.43.3–10). Round it, great flowering trees with cool shade, fragrant woods, ponds with geese and cakravākas (2.3.31–32)
 ```
 
 ### `BHM_D` — भीम (वृकोदर) · Rājakumāra · 22–36

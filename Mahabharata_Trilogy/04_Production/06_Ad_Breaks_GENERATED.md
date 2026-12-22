@@ -60,7 +60,7 @@
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
 | 1 | 8:49 | P1C06S12 EXT. KHĀṆḌAVA — DAY — INDRA'S BOONS; SIX DAYS | Indra ka vachan: "जब भगवान महादेव प्रसन्न होंगे, तब मैं तुम्हें… सारे अस्त्र दूँगा।" — kab? "उस समय को मैं ही जानूँगा।" | P1C06S13 EXT. A LOVELY RIVERBANK — DAY — THREE TOGETHER |
-| 2 | 16:55 | P1C06S18 MONTAGE — "दिग्विजय" |  | P1C06S19 INT. MAYA SABHĀ — THE RĀJASŪYA — ŚIŚUPĀLA |
+| 2 | 16:55 | P1C06S24 MONTAGE — "दिग्विजय" |  | P1C06S25 INT. MAYA SABHĀ — THE RĀJASŪYA — ŚIŚUPĀLA |
 
 ## P1C07 · द्यूत (28:45) — 3 breaks
 

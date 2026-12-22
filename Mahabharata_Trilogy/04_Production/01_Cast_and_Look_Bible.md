@@ -245,7 +245,7 @@
 | DUR_E | CH_DURYODHANA | War | 50 | P3 | full | P3C01–P3C10 | bronze-scaled armour, huge iron mace on the shoulder, jewelled serpent banner with hundreds of bells |
 | KUN_A | CH_KUNTI | Kanyā | ~15 | P1 | full | P1C02 | slender girl, hair in a long braid, plain palace cotton |
 | KUN_B | CH_KUNTI | Rānī / Mātā | 20–32 | P1 | full | P1C02 | queen in red-and-gold cotton, then forest cotton, hair in a coiled braid |
-| KUN_C | CH_KUNTI | Vidhavā | 33–45 | P1 | full | P1C02–P1C05 | widow's plain white cotton, no ornaments, hair pulled back |
+| KUN_C | CH_KUNTI | Vidhavā | 33–45 | P1 | full | P1C02–P1C06 | widow's plain white cotton, no ornaments, hair pulled back |
 | KUN_D | CH_KUNTI | Rājamātā | 55–72 | P1,P2,P3 | full | P1C07, P2C07–P2C08, P3C06, P3C09–P3C10 | grey streaks, plain white widow's cotton, a fine shawl, upright |
 | KUN_E | CH_KUNTI | Vanavāsinī | ~85 | P3 | full | P3C10 | white hair, bark cloth, frail, luminous calm |
 | DHR_A | CH_DHRITARASHTRA | Yuvā | 22–30 | P1 | full | P1C02 | huge young prince, black beard, white-and-gold silk, unseeing eyes |
@@ -264,7 +264,7 @@
 | DRO_C | CH_DRONA | Ācārya | 54–72 | P1,P2 | full | P1C03–P1C05, P1C07, P2C07 | white hair and white beard, white cotton, white sacred thread (1.124.17); dark skin, bow, deerskin over the shoulder; at the arena all in white with white garlands and white sandal paste (1.124.17) [changed 21 Dec: the CE gives the white hair; skin, bow and deerskin are DESIGN] |
 | DRO_D | CH_DRONA | War (85) | 84–85 | P2,P3 | full | P2C06, P2C08, P3C01, P3C03–P3C05, P3C10 | grey-white hair down to the ears, dark skin, armour over white cotton; banner of a golden altar with a black deerskin; red horses |
 | VYA_A | CH_VYASA | Niyoga | ~30 | P1 | full | P1C02 | matted tawny hair piled high, rough tawny beard, bark-cloth lower garment, dark skin (kṛṣṇa, 1.99.14; 1.100.5) |
-| VYA_B | CH_VYASA | Maharṣi | ageless | P1,P2,P3 | full | P1C01–P1C02, P1C05, P2C02, P3C01, P3C07–P3C10 | tawny matted locks streaked with white, long tawny-white beard, bark cloth and black deerskin, wooden water-pot, barefoot |
+| VYA_B | CH_VYASA | Maharṣi | ageless | P1,P2,P3 | full | P1C01–P1C02, P1C05–P1C06, P2C02, P3C01, P3C07–P3C10 | tawny matted locks streaked with white, long tawny-white beard, bark cloth and black deerskin, wooden water-pot, barefoot |
 | SNJ_A | CH_SANJAYA | Sūta (court) | 50–62 | P1,P2 | full | P1C07, P2C01, P2C07 | white cotton, upper cloth, no weapon |
 | SNJ_B | CH_SANJAYA | Divya-dṛṣṭi narrator | ~63 | P3 | full | P3C01, P3C03, P3C07–P3C10 | same garments, battlefield dust on face and shoulders, eyes that have seen too much |
 | JAN_A | CH_JANAMEJAYA | Dīkṣita | ~25 | P1,P2,P3 | full | P1C01, P2C01, P3C10 | black antelope-skin upper wrap, plain white lower cloth, sacred thread, ash on the forehead |
@@ -322,7 +322,7 @@
 | YAJ_A | CH_YAJA | — | ~60 | P1 | group:GRP_YAJA | P1C05 | bark and white cotton, ash |
 | UPY_A | CH_UPAYAJA | — | ~50 | P1 | group:GRP_YAJA | P1C05 | bark and white cotton, ash |
 | PRS_A | CH_PRISHATI | Rājñī | ~40 | P1 | single | P1C05 | her face anointed with fragrant paste [CE 1.155.35: *avaliptaṁ me mukham … puṇyān gandhān*]; a queen's silk and gold ornaments [DESIGN] |
-| DHM_A | CH_DHAUMYA | — | ~50 | P1,P2,P3 | full | P1C05, P1C07, P2C01–P2C04, P3C09 | white cotton, sacred thread, kuśa grass in hand |
+| DHM_A | CH_DHAUMYA | — | ~50 | P1,P2,P3 | full | P1C05–P1C07, P2C01–P2C04, P3C09 | white cotton, sacred thread, kuśa grass in hand |
 | ANG_A | CH_ANGARAPARNA | — | ageless | P1 | group:GRP_GANDHARVA | P1C05 | garlands in his hair [CE 1.158.30], a great bow [CE 1.158.6]; silver-edged silks [DESIGN] |
 | KMB_A | CH_KUMBHINASI | — | ageless | P1 | group:GRP_GANDHARVA | P1C05 | pale silks |
 | BAL_A | CH_BALARAMA | Yuvā | ~28 | P1 | full | P1C05 | dark-blue garments (*nīlavāsā*, 1.212.20), a forest-flower garland (*vanamālī*, 1.212.20), plough-weapon (hala), gold armlets |
@@ -340,7 +340,7 @@
 | CTR_A | CH_CHITRANGADAA | Yuvatī | ~20 | P1 | single | P1C05 | eastern-coast silk, shell ornaments |
 | CTR_B | CH_CHITRANGADAA | Mātā | ~45 | P3 | single | P3C09 | matronly, same palette |
 | VRG_A | CH_VARGA | — | ageless | P1 | single | P1C05 | water-soaked pale silks |
-| SUB_A | CH_SUBHADRA | Kanyā | ~18 | P1 | full | P1C05 | festival silk in saffron-red, flower garlands |
+| SUB_A | CH_SUBHADRA | Kanyā | ~18 | P1 | full | P1C05–P1C06 | festival silk in saffron-red, flower garlands |
 | SUB_B | CH_SUBHADRA | Mātā | ~50 | P3 | full | P3C04, P3C09 | white mourning cotton |
 | SUB_C | CH_SUBHADRA | Gopālikā | ~19 | P1 | full | P1C05 | red silk (*raktakauśeya*, 1.213.17) in a cowherd girl's form (*gopālikāvapuḥ*, 1.213.17): the silk tied short and plain as a cowherd girl wears it, flowers in the hair, no crown [DESIGN] |
 | ABH_A | CH_ABHIMANYU | — | 16 | P2,P3 | full | P2C07–P2C08, P3C04, P3C09–P3C10 | bronze-scaled armour, bow, gold earrings; at the wedding white silk |
@@ -428,7 +428,7 @@
 | JRH_A | CH_JARA_HUNTER | — | ~35 | P3 | single | P3C10 | hunter's loincloth, bow |
 | VJR_A | CH_VAJRA | — | ~20 | P3 | single | P3C10 | Yādava prince's silks |
 | DVD_A | CH_DEVADUTA | — | ageless | P3 | single | P3C10 | plain grey robes |
-| DRK_A | CH_DARUKA | — | ~45 | P3 | single | P3C07, P3C10 | Yādava charioteer's short cotton tunic, leather wrist-guards, a whip |
+| DRK_A | CH_DARUKA | — | ~45 | P1,P3 | single | P1C06, P3C07, P3C10 | Yādava charioteer's short cotton tunic, leather wrist-guards, a whip |
 | KLR_A | CH_KALARATRI | — | ageless | P3 | full | P3C08 | red garlands and red unguent, red garments, a noose in one hand; men, horses and elephants bound in her nooses, the dead led behind her with loosened hair |
 
 ---
@@ -483,6 +483,7 @@
 | X_NEWBORN | Newborns | P1,P3 | swaddled newborns (generic) |
 | X_NISHADA | Forest people | P1 | Niṣāda men and boys |
 | X_CRAFTSMAN | Builders | P1 | masons, carpenters, lapidaries |
+| X_KIMKARA | The Kiṃkaras of Maya's hall | P1 | the eight thousand rākṣasas who guard and carry Maya's hall (2.3.25): sky-going, terrible, huge-bodied, very strong, red- and tawny-eyed, with ears like shells, ready to strike (2.3.26) [DESIGN beyond that] |
 | X_MUSICIAN | Bards and drummers | P1,P2,P3 | bards, drummers, conch-blowers |
 | X_PRISONER_KING | Jarāsaṁdha's captives | P1 | 86 captive kings in chains |
 | X_DEVA_HOST | The gods in arms | P1 | the gods of 1.218.30–37 in the sky, each with his own weapon (Yama's staff, Kubera's śibikā, Varuṇa's noose, Śiva's vicakra, the Aśvins' blazing herbs, Tvaṣṭṛ's mountain, Mitra's razor-edged discus, bows and swords); gandharvas and yakṣas with them; the Maruts round Indra (1.225.7); faces kept in glare and smoke |

@@ -639,6 +639,15 @@ This sequence is an intercut, in this order:
   - **the pond of lapis and jewels that kings mistake for floor** (2.3.27–30). Plant it here.
 - **The opening:** Nārada's questions, two or three only (SA-01-05). Pāṇḍu's message from the world of the fathers: "perform the Rājasūya" (2.11.65–66). Nārada's warning: a war can follow from a small cause (2.11.68–69). The halls of the gods (SA-01-06) go to the series.
 - **HOOK@145:** Kṛṣṇa on Jarāsaṃdha: 86 kings held (2.14.19). Bhīma: "Policy in Kṛṣṇa, strength in me, victory in Arjuna" (2.14.7–9). Arjuna: "The ochre robe is easy to take later" (2.15.16).
+- **Not CE:** Arjuna's "vow" never to take a return (*0010); Maya asking Kṛṣṇa directly (*0012); the mace "of a thousand loads of gold" (*0030); "at Devadatta's sound all beings trembled" (*0034); Maya giving Arjuna a māyā ape banner with Kiṃkaras on it (*0038–*0039); meat at the feast (*0040–*0041); Pāṇḍu "in Indra's world" (old production; CE: the world of the fathers, 2.11.50); "eighteen battles" (*0158); "a thousand and eight kings" (*0162–*0164); Virāṭa and Drupada at the council (*0149–*0150); Ganguli's "five thousand cubits" and "arrowy ears".
+- **Notes from the screenplay (22 Dec):**
+  - Eight scenes, 4:00. 19 spoken lines, 90 pādas checked. No [BRIDGE].
+  - The SET@144 lands on the pond (2.3.30), at 2:24. Of Nārada's questions the film keeps one: the widows of the men who died for the king (2.5.44). The pay question (2.5.38) is in the OTT version.
+  - Nārada's warning, "some small cause brings destruction" (2.11.69), is spoken: it is the CE's own foreshadowing of the dice.
+  - Plants for later: the crystal (2.3.16), the pond (2.3.27–30), the Kiṃkaras (2.3.25), who laugh at Duryodhana in 2.43.6 (A33); Śiśupāla with his son in the hall (2.4.25; A30).
+  - Looks: new extra `X_KIMKARA` (2.3.25–26). `DRK_A` (Dāruka) now in Part 1 (2.2.14). `KUN_C`, `SUB_A`, `DHM_A`, `VYA_B` now in P1C06. `LOC_MAYA_SABHA` rewritten from the CE (2.3.19–33; 2.43.3–10). Cue `MUS_P1C06_E` is now "Maya's hall" (3:00).
+  - Production `P1C06` S14–S16 (4:15) become S14–S21 (4:00) and S22, Jarāsaṃdha's birth, a 0:15 placeholder with no spoken line until A28. The chapter length is unchanged. Old S17 onward are now S23 onward; the trailer refs move to S26 (the pool) and S27 (Śakuni).
+- **Screenplay:** `../03_Screenplays/1A/A27_Maya_ki_Sabha.md` (v1, 22 Dec).
 
 **A28 · Jarāsaṃdha (2:26–2:31)**
 - **SA-02-05:** a 30-second mirror: the two halves joined by Jarā.
@@ -874,6 +883,8 @@ These cards are not in the theatrical cut, or appear there only as a mirror.
 | Hanumān on the Khāṇḍava banner; "Sudarśana" at Khāṇḍava; Kṛṣṇa as charioteer | An unnamed monkey; the discus is not named; two chariots | AD-21-03, AD-21-06 |
 | The reason for Agni's hunger (Śvetaki, Durvāsā, twelve years of ghee) | App. I No. 118 (Ganguli tells it in full); Nos. 120–121. The CE: "know me as Pāvaka"; no reason (1.215.5–11) | AD-21-01 |
 | Indra: "when Mādhava is pleased" | Ganguli (CCXXXVI). The CE: "when Mahādeva is pleased" (*mahādevo*, 1.225.10) | AD-21-19 |
+| Pāṇḍu sends his message from Indra's world | Old production. The CE: Nārada met him in the world of the fathers (*pitr̥loka*, 2.11.50) | SA-01-07 |
+| Kṛṣṇa fought Jarāsaṃdha eighteen times | *0158. The CE: "we could not destroy his army in three hundred years" (2.13.35) | SA-02-02 |
 | Khāṇḍava burns fifteen days | Six days | AD-21-19 |
 | Jarāsaṃdha torn into two halves | His back is broken | SA-02-10 |
 | Kṛṣṇa counting a hundred offences aloud | He kills mid-sentence | SA-04-11 |

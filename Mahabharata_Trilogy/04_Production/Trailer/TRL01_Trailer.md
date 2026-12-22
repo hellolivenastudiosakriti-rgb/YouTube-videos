@@ -77,10 +77,10 @@ Table columns: `SEC` `=` = film clip ki lambai · `MODE` `PULL` film clip / `GFX
 | 10 | = | PULL | = | the dark calm eyes finding five men "like fires under ash" | — | — | MUS_TRL_B: choir enters | 0:49.5–0:51.0 | P1C05S25-04 |
 | 11 | = | PULL | = | he draws the new bow | — | — | SFX_GANDIVA_TWANG = hit 5 | 0:51.0–0:52.5 | P1C06S03-07 |
 | 12 | = | PULL | = | the discus screams out of the burning forest and returns to his hand | — | — | SFX_DISCUS_ZING, SFX_FOREST_FIRE | 0:52.5–0:54.0 | P1C06S10-02 |
-| 13 | = | PULL | = | the empty crystal hall, wide | — | — | MUS_TRL_B peak | 0:54.0–0:55.5 | P1C06S20-01 |
-| 14 | = | PULL | = | he steps where there is water | — | — | SFX_POOL_SPLASH; music stops dead | 0:55.5–0:56.5 | P1C06S20-02 |
-| 15 | = | PULL | = | the brothers laughing | — | — | laughter echoing in the empty hall | 0:56.5–0:57.5 | P1C06S20-04 |
-| 16 | = | PULL | = | ECU — water dripping from his face; the laughter cuts out | — | — | silence | 0:57.5–0:59.0 | P1C06S20-08 |
+| 13 | = | PULL | = | the empty crystal hall, wide | — | — | MUS_TRL_B peak | 0:54.0–0:55.5 | P1C06S26-01 |
+| 14 | = | PULL | = | he steps where there is water | — | — | SFX_POOL_SPLASH; music stops dead | 0:55.5–0:56.5 | P1C06S26-02 |
+| 15 | = | PULL | = | the brothers laughing | — | — | laughter echoing in the empty hall | 0:56.5–0:57.5 | P1C06S26-04 |
+| 16 | = | PULL | = | ECU — water dripping from his face; the laughter cuts out | — | — | silence | 0:57.5–0:59.0 | P1C06S26-08 |
 
 **DIALOGUE**
 - L01 · BHS_A · VOX_01A · [slowly, each word a stone] अद्य प्रभृति मे दाश ब्रह्मचर्यं भविष्यति। {CE 1.94.88 · VO = P1C01S12 L11}
@@ -110,7 +110,7 @@ Table columns: `SEC` `=` = film clip ki lambai · `MODE` `PULL` film clip / `GFX
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND | TC | SOURCE |
 |---|---|---|---|---|---|---|---|---|---|
-| 01 | = | PULL | = | the take with L04 — only its last sentence | — | L01 | SFX_DICE_RATTLE under his voice; MUS_TRL_C starts on "तुम्हारी" | 0:59.0–1:02.0 | P1C06S21-02 |
+| 01 | = | PULL | = | the take with L04 — only its last sentence | — | L01 | SFX_DICE_RATTLE under his voice; MUS_TRL_C starts on "तुम्हारी" | 0:59.0–1:02.0 | P1C06S27-02 |
 | 02 | — | GFX | — | molten-gold Devanagari over the title plate | CARD “दो पक्ष” ‖ EN “Two sides” | — | SFX_TRL_WHOOSH, SFX_TRL_BRAAM | 1:02.0–1:03.0 | — |
 | 03 | = | PULL | = | the timber hall, smoke hanging in the lamplight | — | — | SFX_AMB_COURT | 1:03.0–1:05.5 | P1C07S01-01 |
 | 04 | = | PULL | = | the first soft "जितम्" | — | L02 | SFX_DICE_CLACK on the beat | 1:05.5–1:06.5 | P1C07S01-05 |
@@ -127,7 +127,7 @@ Table columns: `SEC` `=` = film clip ki lambai · `MODE` `PULL` film clip / `GFX
 | 15 | = | PULL | = | the second take (L03), from "यदि युद्ध में" to the end | — | L08 | MUS_TRL_D builds; one gigantic drum hit on "पीऊँ" | 1:28.5–1:34.0 | P1C07S06-05 |
 
 **DIALOGUE**
-- L01 · SHK_B · VOX_11 · [soft, amused] बिना युद्ध के उसकी सारी लक्ष्मी तुम्हारी। {CE 2.44.18–19 · VO = P1C06S21 L04}
+- L01 · SHK_B · VOX_11 · [soft, amused] बिना युद्ध के उसकी सारी लक्ष्मी तुम्हारी। {CE 2.44.18–19 · VO = P1C06S27 L04}
 - L02 · SHK_B · VOX_11 · [soft] जितम्। {CE 2.54.3 · VO = P1C07S01 L02}
 - L03 · YUD_D · VOX_05 · [hollow] …स्वयं को। {CE 2.58.26–27 · VO = P1C07S01 L11}
 - L04 · SHK_B · VOX_11 · [silk] एक दाँव अभी बाक़ी है — तुम्हारी प्रिय रानी। {CE 2.58.31 · VO = P1C07S01 L13}

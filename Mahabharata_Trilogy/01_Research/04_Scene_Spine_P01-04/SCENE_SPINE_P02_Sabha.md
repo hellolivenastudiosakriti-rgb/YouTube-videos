@@ -45,76 +45,101 @@ SA-06-09 · Title · TAG · CE ref
 ## Act 1 · The hall and the divine halls (CE 2.1–2.11)
 
 **SA-01-01 · Maya's offer** · `MAIN` · CE 2.1
-- Maya, spared at Khāṇḍava, offers to build something. Arjuna will not take payment for saving his life, but asks him to do something for Kṛṣṇa.
-- Lines (CE): Kṛṣṇa: "Build a sabhā for Dharmarāja that men cannot copy, with divine, āsura and human designs."
-- The hall is to be 10,000 kiṣkus around (2.1.19).
+- Before Vāsudeva, hands joined, Maya speaks to Pārtha (2.1.1).
+- Lines (CE): Maya: "From this angry Kṛṣṇa, and from Pāvaka who wanted to burn me, you have saved me, Kaunteya; tell me what I may do for you" (2.1.2). Arjuna: "You have done everything already. Go in peace, great asura; be always kind to me, as we are to you" (2.1.3). Maya: "…I am the Viśvakarman of the dānavas, a great artist; I want to do something for you, Pāṇḍava" (2.1.4–5). Arjuna: "You think yourself freed by me from danger to your life; this being so, I cannot have you do anything. Nor do I want your wish to be in vain: do something for Kṛṣṇa; that is the return to me" (2.1.6–7).
+- Kṛṣṇa thinks for a moment (2.1.8). Lines (CE): Kṛṣṇa: "Make a hall for Dharmarāja, Daitya, as you think fit; one that men, seeing it made, in wonder, could not copy in all this world of men; in which we may see the divine designs you have made, the āsura and the human" (2.1.9–11).
+- Maya is shown to Yudhiṣṭhira, honoured, and tells the deeds of the pūrvadevas (2.1.12–16). On an auspicious day he feeds thousands of brāhmaṇas with pāyasa and measures a plot of ten thousand kiṣkus all round (2.1.17–19).
+- ⚠ Not CE: Arjuna's "vow" never to take a return (*0010); Maya asking Kṛṣṇa directly (*0012); Kṛṣṇa as "Prajāpati" (*0014; Ganguli has it). Ganguli: "five thousand cubits" (CE: ten thousand kiṣkus).
+- Film: A27.1 (2:22:00).
 
 **SA-01-02 · Yudhiṣṭhira drives Kṛṣṇa's chariot** · `MAIN` · CE 2.2
-- Kṛṣṇa leaves for Dvārakā; tears with Subhadrā.
-- Yudhiṣṭhira pushes the charioteer Dāruka aside and drives Kṛṣṇa's chariot himself; Arjuna holds the white fan (2.2.14).
-- ⚠ Not CE: App. 1.
-- Film: a small, strong character beat.
+- Kṛṣṇa, longing to see his father, takes leave. He bows his head at Pṛthā's feet; she smells his head and embraces him (2.2.1–3). With tears he speaks to Subhadrā; then Kṛṣṇā and Dhaumya (2.2.4–8).
+- The golden chariot with the Tārkṣya (Garuḍa) banner, mace, discus, sword and Śārṅga; the horses Sainya and Sugrīva (2.2.12–13).
+- Narration (CE): "King Yudhiṣṭhira too climbed up after him, out of love; and putting aside his charioteer Dāruka, best of charioteers, the lord of the Kurus took the reins himself" (2.2.14). Arjuna waves a great white fan with a gold handle (2.2.15); Bhīma and the twins follow, "like pupils behind a guru" (2.2.16–17).
+- Narration (CE): "With their eyes they followed him as far as sight went; with their minds too they followed Kṛṣṇa, out of love" (2.2.21). He vanishes; Kṛṣṇa reaches Dvārakā (2.2.22–23).
+- ⚠ Not CE: more farewell rites and Abhimanyu (*0021–*0028); the Sātvata riding behind (App. 1).
+- Film: A27.2 (2:22:42), a small, strong character beat.
 
 **SA-01-03 · Maya builds the hall** · `MAIN` · CE 2.3
-- Maya goes to Bindusaras, north of Kailāsa near Maināka, and brings back Vṛṣaparvan's materials, Yauvanāśva's gold-studded mace for Bhīma ("equal to a hundred thousand", 2.3.5–6) and Varuṇa's conch Devadatta for Arjuna.
-- 8,000 Kiṃkara rākṣasas guard and carry the hall. A pond of lapis and jewels that kings mistake for floor and fall into (2.3.27–30). Built in 14 months (2.3.34).
-- Film: plant the pond here, long before Duryodhana sees it. "Crystal" (sphāṭika) is the word at 2.43; here it is lapis and jewels.
+- Maya goes north of Kailāsa, toward Maināka, to Bindusaras, for the jewelled materials he made for the dānavas in Vṛṣaparvan's hall (2.3.1–4).
+- Lines (CE): Maya: "In Bindusaras itself there is an excellent mace, put there by King Yauvanāśva after he killed his enemies, worked with drops of gold, heavy, strong. It is equal to a hundred thousand, all-slaying; fit for Bhīma, as Gāṇḍīva is for you. And Varuṇa's great conch Devadatta, of fine sound" (2.3.5–7).
+- He brings the mace, the conch and Vṛṣaparvan's crystal hall material (*sphāṭika*, 2.3.16), with Kiṃkaras and rākṣasas; the mace goes to Bhīma, Devadatta to Arjuna (2.3.17–18).
+- The hall: golden trees, ten thousand kiṣkus, bright as fire, sun and moon, like a mountain or a cloud, walls of jewels; finer than the Sudharmā or Brahmā's hall (2.3.19–24).
+- Narration (CE): "Told by Maya, eight thousand rākṣasas named Kiṃkaras guarded that hall and carried it" (2.3.25): sky-going, red- and tawny-eyed, shell-eared (2.3.26).
+- Narration (CE): "In that hall Maya made a peerless lotus pond, spread with beryl leaves, its lotuses on stalks of jewels… Some kings came up to it and, though they saw it, did not know it, and in their ignorance fell in" (2.3.27, 30). Built in fourteen months (2.3.34).
+- ⚠ Not CE: the mace "made with a thousand loads of gold" (*0030); "at the conch's sound all beings trembled" (*0034). Ganguli: the Kiṃkaras' "arrowy ears" (CE *śuktikarṇāḥ*, shell-eared).
+- Film: A27.3 (2:23:06), A27.4 (2:23:30). Plant the pond here. Crystal is already here (2.3.16); at 2.43.3–5 Duryodhana meets a crystal floor and a crystal pond. At 2.43.6 the Kiṃkaras laugh.
 
 **SA-01-04 · The opening of the hall** · `MAIN` (short) · CE 2.4
-- 10,000 brāhmaṇas fed; wrestlers and actors for seven nights. Sages present include Vyāsa, Śuka, Vaiśaṃpāyana, Mārkaṇḍeya.
-- Kings present include Śiśupāla with his son (2.4.25) and Drupada (2.4.27). Pradyumna, Sāmba and Sātyaki learn archery from Arjuna. Tumburu and Citrasena perform.
-- ⚠ Not CE: the meat dishes (*0040/*0041).
+- Ten thousand brāhmaṇas fed with ghee-pāyasa, honey, roots and fruit; a thousand cows each; wrestlers, actors and bards for seven nights (2.4.1–6).
+- Sages present include Kṛṣṇa Dvaipāyana and Śuka, "and we, Vyāsa's pupils" (2.4.9), Dhaumya (2.4.10), Mārkaṇḍeya (2.4.13).
+- Kings present include Śiśupāla with his son (2.4.25) and Drupada (2.4.27). Raukmiṇeya (Pradyumna), Sāmba and Sātyaki learn archery from Arjuna (2.4.28–29). Tumburu and Citrasena lead the gandharvas (2.4.30–33).
+- Narration (CE): "…As the gods in heaven attend on Brahmā, so they attended on Yudhiṣṭhira" (2.4.34).
+- ⚠ Not CE: the meat dishes (*0040/*0041); longer lists of sages and kings (*0043–*0055); Maya's speech about Arjuna's banner and a host of Kiṃkaras on it (*0038–*0039).
+- Film: A27.5 (2:24:04).
 
 **SA-01-05 · Nārada's questions on kingship** · `MAIN` (short) / `EXT` (full) · CE 2.5
-- Nārada arrives with Pārijāta, Raivata and Sumukha, and asks Yudhiṣṭhira a long list of "do you…?" questions (2.5.7–113):
-  - counsel is the root of victory; one wise man is worth a thousand fools;
-  - pay soldiers on time; support the widows of soldiers who died for you;
-  - protect a surrendered enemy like a son;
-  - keep tanks full so farming does not depend on rain; seed loans at one per cent;
+- Nārada arrives with Pārijāta, Raivata and Sumukha; Yudhiṣṭhira rises with his brothers, bows, gives him a fitting āsana (2.5.1–6). Nārada asks a long list of "do you…?" questions (2.5.7–113):
+  - counsel is the root of victory; one wise man is worth a thousand fools (2.5.24);
+  - pay soldiers their food and wages on time (2.5.38); support the widows of soldiers who died for you (2.5.44);
+  - protect a surrendered enemy like a son (2.5.45);
+  - keep tanks full so farming does not depend on rain (2.5.67); seed and food for the farmer, loans at one in a hundred (2.5.68);
   - do not execute an innocent accused of theft out of greed, nor free a thief for money;
   - the fourteen faults of kings;
-  - "the Vedas bear fruit in the fire-rite, wealth in giving and enjoying, wives in pleasure and sons, learning in conduct."
+  - "the Vedas bear fruit in the fire-rite, wealth in giving and enjoying, wives in pleasure and sons, learning in conduct" (2.5.99–101).
+- Lines (CE): Nārada: "Do you support the wives of the men who met death for you, and of those who fell into misfortune, bull of the Bharatas?" (2.5.44).
+- Yudhiṣṭhira bows at his feet: "I will do as you have said" (2.5.114–115).
 - ⚠ Not CE: App. 2.
-- Film: two or three questions are enough in the theatrical cut.
+- Film: A27.5, one question (2.5.44); the rest in the OTT version.
 
 **SA-01-06 · The halls of the gods** · `EXT` · CE 2.6–2.11.42
 - Told by Nārada: Indra's hall (2.7; Hariścandra the only royal sage there); Yama's (2.8; Śaṃtanu and Pāṇḍu are in it, 2.8.22); Varuṇa's (2.9, under water); Kubera's (2.10; Śiva sits there with Umā as Kubera's friend); Brahmā's (2.11; beyond description).
 - ⚠ Not CE: App. 3.
 
 **SA-01-07 · Pāṇḍu's message; Nārada's warning** · `MAIN` · CE 2.11.43–73
-- Lines (CE): Yudhiṣṭhira: "Only one royal sage, Hariścandra, is in Indra's hall — what did he do, that he rivals Śakra? And you saw my father Pāṇḍu in the world of the fathers — how did you meet him, what did he say?" (2.11.43–51).
-- Nārada: Hariścandra conquered the earth on one chariot and performed the Rājasūya; that is why he shines (2.11.52–64).
-- Lines (CE): Pāṇḍu, through Nārada: "You can conquer the earth; your brothers obey you; perform the Rājasūya" (2.11.65–66).
-- Lines (CE): Nārada's warning: the Rājasūya has many obstacles; brahmarākṣasas look for gaps; a war that destroys the earth can follow from a small cause (2.11.68–69).
-- Film: the CE motive for the Rājasūya is a dead father's wish. The warning is the CE's own foreshadowing.
+- Yudhiṣṭhira: "Only one royal sage, Hariścandra, is in Indra's hall: what did he do, that he rivals Śakra?" (2.11.48–49).
+- Lines (CE): Yudhiṣṭhira: "And in the world of the fathers, vipra, you saw my father, the great Pāṇḍu: how did you meet him? What did he say, lord?" (2.11.50–51).
+- Nārada: Hariścandra conquered the seven continents on one golden chariot and performed the Rājasūya; that is why he shines (2.11.52–64).
+- Lines (CE): Nārada: "Your father Pāṇḍu, amazed at Hariścandra's glory, says to you: 'You are able to conquer the earth; your brothers obey you; perform the Rājasūya, best of rites'" (2.11.65–66). "Make that resolve; you will go with your forefathers to Indra's world" (2.11.67).
+- Lines (CE): Nārada's warning: "This great rite is known to have many obstacles; brahmarākṣasas who wreck sacrifices look for gaps in it. And war follows after it, one that destroys the earth; some small cause here brings destruction" (2.11.68–69).
+- Nārada goes to Dvārakā; Yudhiṣṭhira thinks of the Rājasūya (2.11.70–73).
+- ⚠ Not CE: *0136–*0140. Old production: "in Indra's world" for Pāṇḍu (CE: the world of the fathers, 2.11.50).
+- Film: A27.6 (2:24:25). The CE motive for the Rājasūya is a dead father's wish. The warning is the CE's own foreshadowing.
 
 ---
 
 ## Act 2 · The Rājasūya decision and Jarāsaṃdha (CE 2.12–2.22)
 
 **SA-02-01 · Ajātaśatru sends for Kṛṣṇa** · `MAIN` (short) · CE 2.12
-- "No one hates him, hence Ajātaśatru" (2.12.8). Counsellors, Dhaumya and Dvaipāyana say he is fit for the Rājasūya.
-- He weighs capacity, place, time and cost, then sends the messenger Indrasena for Kṛṣṇa. Lines (CE): "Friends hide faults; you, beyond desire and anger, tell me."
-- ⚠ Not CE: App. 4.
+- Yudhiṣṭhira sighs and finds no peace (2.12.1). "No one hates him, hence Ajātaśatru" (2.12.8).
+- Ministers and brothers: "You are able; we are all yours; set your mind on the Rājasūya" (2.12.15). The ṛtvijs, Dhaumya and Dvaipāyana: "you are worthy" (2.12.18–20). He weighs capacity, place, time, income and cost (2.12.23).
+- He sends a messenger by a swift chariot (2.12.28–29). Kṛṣṇa comes with Indrasena (2.12.30). The CE does not name the messenger.
+- Yudhiṣṭhira: "Some friends do not name faults out of love; some say only what pleases; you, beyond desire and anger, tell me what is best" (2.12.38–40).
+- ⚠ Not CE: App. 4; Virāṭa, Drupada and Sātyaki at the council (*0149–*0150).
+- Film: A27.7 (2:24:57), as ACTION.
 
 **SA-02-02 · Kṛṣṇa on Jarāsaṃdha** · `MAIN` · CE 2.13
 - Jarāsaṃdha is emperor by birth. His circle: Śiśupāla (his general), Vakra of Karūṣa (2.13.10), Haṃsa and Ḍibhaka, Dantavakra (2.13.12), Purujit, Pauṇḍraka Vāsudeva (who wears Kṛṣṇa's emblem), Bhīṣmaka, and Bhagadatta, "your father's old friend", who bows to Jarāsaṃdha but loves you like a father.
-- Kaṃsa married Jarāsaṃdha's daughters Asti and Prāpti; Kṛṣṇa and Saṃkarṣaṇa killed Kaṃsa. Kaṃsa's widow urged her father to kill her husband's killer (2.13.45).
-- Haṃsa: another king named Haṃsa was killed; on the false report "Haṃsa is dead", Ḍibhaka drowned himself in the Yamunā, and then Haṃsa did too (2.13.33–44).
-- The Yādavas fled west to Kuśasthalī by Raivataka — Dvārakā, a fort "even women could defend": three yojanas, a hundred gates (2.13.54).
-- Lines (CE): "You cannot do the Rājasūya while Jarāsaṃdha lives" (2.13.61). He holds kings at Girivraja like elephants in a lion's cave, to sacrifice them to Mahādeva (2.13.62–64).
-- ⚠ Not CE: "eighteen battles" (*0158); a list of Duryodhana, Karṇa and others to be beaten (*0161).
-- Film: Kṛṣṇa's own past — the flight from Mathurā — told in his own voice.
+- Kaṃsa married Jarāsaṃdha's daughters Asti and Prāpti; Kṛṣṇa and Saṃkarṣaṇa killed Kaṃsa. "We could not destroy his army in three hundred years" (2.13.35). Kaṃsa's widow urged her father to kill her husband's killer (2.13.45–46).
+- Haṃsa: another king named Haṃsa was killed; on the report "Haṃsa is dead", Ḍibhaka drowned himself in the Yamunā, and then Haṃsa did too (2.13.39–44).
+- The Yādavas fled west to Kuśasthalī by Raivataka — Dvārakā, a fort "even women could defend": three yojanas, a hundred gates (2.13.47–54).
+- Lines (CE): Kṛṣṇa: "But while mighty Jarāsaṃdha lives, you cannot win the Rājasūya; that is my view, king. He has conquered all the kings and shut them up in Girivraja, like great elephants in a cave of the king of mountains, by a lion" (2.13.61–62). He worshipped Mahādeva and wants to sacrifice with the kings (2.13.63–64).
+- ⚠ Not CE: "eighteen battles" (*0158); a list of Duryodhana, Karṇa and others to be beaten (*0161); "a thousand and eight kings" (*0162–*0164).
+- Film: A27.7, the flight from Mathurā as ACTION; 2.13.61–62 spoken.
 
 **SA-02-03 · "Policy in Kṛṣṇa, strength in me, victory in Arjuna"** · `MAIN` · CE 2.14
-- Yudhiṣṭhira prefers peace.
-- Lines (CE): Bhīma: "Policy in Kṛṣṇa, strength in me, victory in Arjuna" (2.14.7–9).
-- Kṛṣṇa: five past emperors; 86 kings are held, 14 more to come, then the sacrifice (2.14.19).
+- Yudhiṣṭhira: "I think peace is best" (2.14.5).
+- Bhīma: "A king who does not begin sinks like an anthill" (2.14.7). Lines (CE): Bhīma: "Policy in Kṛṣṇa, strength in me, victory in Pārtha Dhanaṃjaya. We three, like the three fires, will bring down the Māgadha" (2.14.9).
+- Kṛṣṇa: five past emperors (2.14.11); "what joy in life for kings washed and wiped like beasts in Paśupati's house?" (2.14.17). Lines (CE): Kṛṣṇa: "Eighty-six kings he has brought; fourteen are left, king. Then he will do the cruel deed" (2.14.19).
+- ⚠ Not CE: *0167–*0172.
+- Film: A27.7 (Bhīma), A27.8 (Kṛṣṇa, 2.14.19).
 
 **SA-02-04 · "The ochre robe is easy to take later"** · `MAIN` · CE 2.15–2.16.9
-- Lines (CE): Yudhiṣṭhira: "I think of Bhīma and Arjuna as my two eyes and of Janārdana as my mind; without mind and eyes, what life is there?" (2.15.2). He would give the Rājasūya up.
-- Lines (CE): Arjuna: "The ochre robe is easy to take later; we want empire for you" (2.15.16).
-- Kṛṣṇa backs Arjuna: by policy, close to the enemy's body, they can win (2.16.1–9).
+- Lines (CE): Yudhiṣṭhira: "I think of Bhīma and Arjuna as my two eyes and of Janārdana as my mind; without mind and eyes, what life would there be?" (2.15.2). He would give the Rājasūya up (2.15.5).
+- Arjuna, who has won the bow, the two quivers, the chariot, the banner and the hall, speaks (2.15.6–15). Lines (CE): Arjuna: "The ochre robe is easy to come by later, for munis who seek peace. Wanting the empire for you, we will fight our enemies" (2.15.16).
+- Kṛṣṇa backs Arjuna: "We do not know the hour of death, by night or day; no one became immortal by not fighting"; by policy, close to the enemy's body, they can win (2.16.1–9).
+- ⚠ Not CE: *0173–*0176.
+- Film: A27.8 (2:25:27). Kṛṣṇa's answer as ACTION.
 
 **SA-02-05 · Jarāsaṃdha's birth: the two halves** · `EXT` (can be a short MAIN flashback) · CE 2.16.10–2.17
 - Yudhiṣṭhira asks who Jarāsaṃdha is (2.16.10).

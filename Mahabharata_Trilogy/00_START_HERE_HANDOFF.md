@@ -75,7 +75,9 @@
 
 32. **A26 likha gaya (22 Dec):** Khāṇḍava (`03_Screenplays/1A/A26_Khandav.md`), Ādi parva ka ant. Brāhmaṇ: "मैं बहुत खाने वाला ब्राह्मण हूँ… मुझे एक बार तृप्त कर दो"; "मैं अन्न नहीं चाहता: मुझे पावक जानो" (1.215.2–5). Arjuna: "मेरे बाहु-बल के बराबर धनुष मेरे पास नहीं" (1.215.14). Varuṇa: "देता हूँ" (1.216.4); Gāṇḍīva "लाख के बराबर"; dhwaja par sinh-baagh ke chihnon wala vaanar, "मानो गरज रहा हो" (1.216.6, 13). Do rath, van ke dono or (1.217.1); "कुछ ने बेटों को गले लगाया… स्नेह से छोड़ न सके" (1.217.6). Aśvasena ki maa (1.218.6–8). Indra: "ये दोनों मारे गए!" (1.218.29); Mandar ka shikhar (1.218.47–49). Ashareeri vaani: "ये दोनों देव नर और नारायण हैं" (1.219.15). Maya: "अर्जुन, मेरी ओर दौड़ो!" Arjuna: "मत डरो।" (1.219.37–38). Indra: "जब भगवान महादेव प्रसन्न होंगे…" (1.225.10); "पाँच और एक दिन" (1.225.15); teen nadi ke kinaare (1.225.19). 13 scene, 9:00, 41 lines, 195 pāda, 0 galat. Not CE: Agni ki bhookh ka kaaran (App. I 118), Hanumān (*2114–*2115), Sudarśana (*2117), Kṛṣṇa saarathi (App. I 119), Skanda (*2130), pandrah din (*2138), Pāśupata (*2159); Ganguli ka "Madhava" (CE: Mahādeva). Production `P1C06` S01–S04 ab S01–S13; chapter 1:00 lamba.
 
-**Agla kadam:** A27 (Maya ki sabha; Rājasūya ki yojana: Sabhā 2.1–; 2:22–2:26), phir A28… film ke order mein.
+33. **A27 likha gaya (22 Dec):** Maya ki sabha aur Rājasūya ki yojana (`03_Screenplays/1A/A27_Maya_ki_Sabha.md`), Sabhā parva shuru. Maya: "बताओ, मैं तुम्हारा क्या करूँ?" (2.1.2). Kṛṣṇa: "…जिसे देखकर चकित मनुष्य उसकी नकल न कर सकें" (2.1.9–11). Yudhiṣṭhira ne Dāruk ko hataakar khud raasein thaami (2.2.14). Bindusar ki gadā "भीम के योग्य, जैसे तुम्हारे लिए गांडीव", shankh Devadatta (2.3.5–7). Aath hazaar Kiṃkara (2.3.25); pushkariṇī jise raja pehchaan na paate (2.3.27–30). Nārada: "…उन मनुष्यों की पत्नियों का भरण करते हो?" (2.5.44). Pāṇḍu pitṛlok mein (2.11.50): "राजसूय करो"; "कोई छोटा-सा निमित्त ही विनाश ले आता है" (2.11.65–69). Kṛṣṇa: "जरासंध के जीते-जी…" (2.13.61–62); Bhīma: "कृष्ण में नीति, मुझमें बल, पार्थ में जय" (2.14.9); "छियासी राजा… चौदह शेष" (2.14.19); Arjuna: "गेरुआ तो बाद में भी सुलभ है" (2.15.16). 8 scene, 4:00, 19 lines, 90 pāda, 0 galat. Ab 1A 0:00 se 2:26 tak likhi hai. **CE ke hisaab se badi baatein:** Pāṇḍu Indra-lok mein nahi, pitṛlok mein (purani production galat thi); "athaarah yuddh" (*0158) aur "1,008 raja" (*0163) CE nahi; Arjuna ka "vrat" (*0010) CE nahi; Ganguli ke "five thousand cubits" aur "arrowy ears" CE nahi. Nayi extra `X_KIMKARA`; `DRK_A` ab P1 mein bhi; `LOC_MAYA_SABHA` CE se dobara likha; cue `MUS_P1C06_E` ab "Maya's hall". Production `P1C06` S14–S16 ab S14–S21, aur S22 (Jarāsaṃdha ka janm) A28 tak placeholder; purane S17 aage ab S23 aage; chapter ki lambai wahi. Trailer ke refs ab S26 (pool) aur S27 (Śakuni).
+
+**Agla kadam:** A28 (Jarāsaṃdha: janm ki katha aur Girivraja; Sabhā 2.16.10–2.22; 2:26–2:31). Yeh `P1C06` S22 (placeholder) aur S23 (purana Girivraja) ki jagah lega. Phir A29… film ke order mein.
 
 **आपकी तरफ़ से अभी बाकी:**
 - CE की उलझनें (दोनों Story Design फ़ाइलों का सेक्शन 7)।
@@ -204,7 +206,7 @@ The full trailer scene list for both films is in the private file `past_decision
 2. ⏭ Gemini reconciliation — **skipped** (19 Dec). Gemini only reviews drafts.
 3. ✅ Design registers (19 Dec).
 4. ✅ Story Design Document 1A/1B with a beat/drop map (19 Dec).
-5. ▶ **Screenplay:** Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. **A01–A26 are written** (19–22 Dec): 1A from 0:00 to 2:22, the whole first half and A17–A26 (the whole Ādi Parva). The Captain locked the register (see 3.7). Next: A27, A28… in film order (the Sabhā Parva).
+5. ▶ **Screenplay:** Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. **A01–A27 are written** (19–22 Dec): 1A from 0:00 to 2:26, the whole first half, A17–A26 (the whole Ādi Parva) and A27 (the Sabhā begins). The Captain locked the register (see 3.7). Next: A28, A29… in film order.
 6. Fact-check index, then the QR verification video.
 7. Trailer script v1, second by second.
 
@@ -250,14 +252,14 @@ The full trailer scene list for both films is in the private file `past_decision
 | Scene spines, 716 cards, every verse covered | `01_Research/04_Scene_Spine_P01-04/` + `check_coverage.py` | Done |
 | Design registers: characters and ages, props/chariots/banners, sets, creatures, reusable kits, generated reuse lists | `05_Design_Registers_P01-04/` + `tools/build_registers.py` | Done |
 | Story Design Document 1A/1B: sequences, beat/drop maps, characters, mirrors, series tables, CE knots, not-shown lists | `06_Story_Design_P01-04/` + `tools/check_story.py` | Done |
-| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **Started:** A01–A26 (0:00–2:22: the first half, then A17–A26) |
+| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **Started:** A01–A27 (0:00–2:26: the first half, then A17–A27) |
 
 ### 5. Next step: the screenplay
 
 The Story Design Documents are done, and the Captain confirmed the lengths and the long Nala and Rāma mirrors (19 Dec 2026). A04 was written first as the tone sample; then A01, A02, A03, A05, A06, A07, A08, A09, A10, A11, A12, A13, A14, A15, A16, A17, A18, A19, A20, A21, A22, A23, A24 and A25. 1A is written from 0:00 to 2:13 (the INTERVAL, then A17–A18).
 
 1. **The tone is locked** (3.7): register B, and the one Sanskrit line is the vow.
-2. **Write the rest of 1A in film order:** A27, A28… One file per sequence, in the same shape as A01–A26:
+2. **Write the rest of 1A in film order:** A28, A29… One file per sequence, in the same shape as A01–A27:
    - the screenplay;
    - a table showing where each verse of its range is used;
    - the fact-check index of its spoken lines;
@@ -494,7 +496,15 @@ done
    - **A "paraphrase" line is never a line:** old S04 gave the chicks a made-up hymn tagged "{CE 1.222–1.223, paraphrase}". It went; the bird tales are the series mirror S14.
    - **Renumbering a chapter moves the trailer's refs:** `TRL01_Trailer.md` points at shots like `P1C06S12-02`. After any renumber, grep the trailer and fix every ref, including `{VO = …}`.
    - **Joint speakers:** write `KRS_A (with ARJ_D, together)`; the line regex takes one ID.
-   - **For A27:** `P1C06` S14 (Maya builds, 1:30) holds Sabhā 2.1–2.4. Read SA-01 cards against the CE: Maya's offer to Arjuna (2.1), Kṛṣṇa's advice, the gifts from Bindusaras (2.3), the fourteen months (2.3.34), Nārada's arrival (2.5) is S15. Check the old S14 rows against 2.1–2.4 word by word, and every ad break in P1C06 (P1C06S18, old S09, is a known hookless break).
+   - **For A27 (done 22 Dec):** `P1C06` S14 (Maya builds, 1:30) holds Sabhā 2.1–2.4. Read SA-01 cards against the CE: Maya's offer to Arjuna (2.1), Kṛṣṇa's advice, the gifts from Bindusaras (2.3), the fourteen months (2.3.34), Nārada's arrival (2.5) is S15. Check the old S14 rows against 2.1–2.4 word by word, and every ad break in P1C06 (P1C06S18, old S09, is a known hookless break).
+
+34. **More from A27 (22 Dec):**
+   - **`padacheck.py` now works for any parva:** it read adhyāya numbers only from `1.x.y` refs. It now reads `\b\d+\.(\d+)\.`. Run it with `MBh02_UR.txt` for the Sabhā.
+   - **An old production fact can be wrong even when it sounds CE:** old S15 had Pāṇḍu sending his message "from Indra's world". The CE: Nārada saw him in the world of the fathers (*pitr̥loka*, 2.11.50). Read every old row against the verse.
+   - **Who laughs at the pond:** the CE says the Kiṃkaras laugh at Duryodhana (2.43.6) and the brothers laugh (2.43.7). Draupadī is not named. Keep this for A33.
+   - **A paraphrase line in a placeholder still goes:** old S16 L03 ("two queens… joined") was a paraphrase. S22 now has shots and no line until A28 writes it from 2.16.10–2.17.6.
+   - **Register false matches again:** "seat" matched thrones, and "Pradyumna" in brackets added a look. Write "āsana" and the CE name (Raukmiṇeya).
+   - **For A28:** `P1C06` S22 (placeholder, 0:15) and S23 (old Girivraja, 3:00). Kṛṣṇa tells the birth (2.16.10–2.17.6), then the march, the three in snātaka dress, the challenge and fourteen days of fighting (2.18–2.22). Check SA-02-05..SA-02-10 against the CE: the CE has his back broken, not the body torn in two; no straw-tearing sign. Old S23 shots are under the 0.8× rule (78 of 180 s): rebuild them.
 
 ### 9. Private files (not in this public repo)
 

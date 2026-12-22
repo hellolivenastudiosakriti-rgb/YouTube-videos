@@ -107,7 +107,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P1C06_B | Varuṇa's gifts | FLOW | THM_ARJUNA with THM_MAIN horns; awe at the bow and the chariot (S03); the discus and the mace (S04) | 1:30 |
 | MUS_P1C06_C | Khāṇḍava burns | FLOW | THM_WAR 138 BPM with a dissonant choir that makes the audience uneasy; from the seven flames (S04) to Maya (S11), dropping out under the sky-voice (S10) and to zero on the four chicks (S11) | 5:00 |
 | MUS_P1C06_D | The fire ends | FLOW | one held low string under Indra's boons and the six days (S12); THM_KRISHNA very quiet on the riverbank (S13) | 1:06 |
-| MUS_P1C06_E | Maya builds the hall | FLOW | wonder cue, glassy textures made of struck stone and bronze | 1:30 |
+| MUS_P1C06_E | Maya's hall | FLOW | THM_KRISHNA, quiet, under Maya's offer and the farewell (S14–S15); glassy textures of struck stone and bronze for the mace and the hall, a held note on the pond (S16–S18); THM_MAIN low under Pāṇḍu's message (S19). The Jarāsaṃdha council (S20–S21) plays dry | 3:00 |
 | MUS_P1C06_F | Jarāsaṁdha — the 14th night | FLOW | no music for the fight; one roaring brass-and-drum sting at the kill | 0:20 |
 | MUS_P1C06_G | Digvijaya | FLOW | four-direction montage march | 0:40 |
 | MUS_P1C06_H | Rājasūya and Śiśupāla | FLOW | regal to tense, cuts dead at the discus | 2:30 |
