@@ -1,4 +1,4 @@
-# P1C05 · अग्निकन्या — भाग १, अध्याय ५ (≈97:55 – 139:40)
+# P1C05 · अग्निकन्या — भाग १, अध्याय ५ (≈97:55 – 142:10)
 **Logline:** "Mare hue" Pāṇḍav jungle mein rākṣasoṁ se ladte hain, ek nagari ko bachate hain, aur ek kahani sunte hain — aag se janmi ek kanya ki. Phir woh kanya unki ho jaati hai — paanchon ki. Indraprastha banta hai, ek niyam banta hai, aur Arjuna barah saal ke liye nikalta hai… Subhadrā ko lekar lautne ke liye.
 **Chapter hook (end):** Yamunā ke kinare aag jaisa ek brāhmaṇ — *"mujhe bhojan do."*
 
@@ -646,6 +646,7 @@
 - **LOC:** LOC_SVAYAMVARA_ARENA (day)
 - **CAST:** ARJ_C, BRO_A, BRY_A, X_BRAHMIN, DRU_B, X_KING
 - **CE:** 1.179.1–20 (NOT CE: Rāma Jāmadagnya and Agastya *1841; "bowing to Īśāna, thinking of Kṛṣṇa" *1846; the list of kings who failed *1847)
+- **HOOK:** Ek "brāhmaṇ" ne woh dhanush chadha diya jo koi raja nahi chadha saka; lakshya gir gaya.
 - **MUSIC:** MUS_P1C05_G (THM_ARJUNA payoff, five beats)
 - **SFX:** SFX_GANDIVA_TWANG, SFX_ARROW_VOLLEY, SFX_FLOWER_FALL, SFX_CROWD_ROAR
 
@@ -968,43 +969,222 @@
 
 ---
 
-## P1C05S41 · EXT. KHĀṆḌAVAPRASTHA — INDRAPRASTHA RISES · ⏱ 1:15
-- **LOC:** LOC_KHANDAVAPRASTHA (construction time-lapse)
-- **CAST:** YUD_D, BHM_D, ARJ_D, NAK_D, SAH_D, DRP_B, KRS_A, X_CRAFTSMAN
-- **CE:** 1.192–1.199
-- **MUSIC:** MUS_P1C05_K
+## P1C05S41 · EXT. KINGS' CAMPS OUTSIDE KĀMPILYA — DAY — "FIE ON BHĪṢMA" · ⏱ 0:30
+- **LOC:** LOC_KAMPILYA (day; the kings' camps outside the walls)
+- **CAST:** X_SERVANT, X_KING, DUR_C, DUH_B, KRN_B, SHK_B, ASW_A, KRP_A
+- **CE:** 1.192.1–12 (NOT CE: a battle at Kāmpilya, App. I No. 103; *1938–*1942)
+- **MUSIC:** MUS_P1C05_P (low, sour)
+- **AMB:** SFX_AMB_CITY
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | YUD_D, DRP_B, BHM_D, ARJ_D, NAK_D, SAH_D | wide: barren plain at the edge of an immense dark forest | five brothers and a woman on dry earth | L01 | wind |
-| 02 | 8×2 | ING | KRS_A, YUD_D, X_CRAFTSMAN | time-lapse | marking the ground with ropes; mud-brick, sal timber, a moat — Indraprastha rises | — | hammers as rhythm |
+| 01 | 6 | ING | X_SERVANT, X_KING | wide over the camps: spies move from tent to tent; kings turn and stare | the news: Arjuna pierced the target; Bhīma, with the tree, threw Śalya | — | murmur |
+| 02 | 4 | F2V | X_KING | MS: a knot of kings, angry | — | L01 | — |
+| 03 | 4 | ING | X_KING | wide: camps struck; kings ride home as they came | — | — | hooves |
+| 04 | 6 | ING | DUR_C, DUH_B, KRN_B, SHK_B, ASW_A, KRP_A | tracking: Duryodhana's party turning back, heads down | — | — | — |
+| 05 | 6 | F2V | DUH_B, DUR_C | MCU: Duḥśāsana, ashamed, low | — | L02 | — |
 
 **DIALOGUE**
-- L01 · VAI_A (V.O.) · VOX_00 · धृतराष्ट्र ने आधा राज्य दिया — खांडवप्रस्थ। उजाड़ भूमि… और उसके किनारे एक घना, काला वन। {CE 1.199.24–26}
+- L01 · X_KING · VOX_CROWD · [contempt] धिक् भीष्म! धिक् धृतराष्ट्र! {CE 1.192.7}
+- L02 · DUH_B · VOX_16 · [ashamed, almost a whisper] यदि वह ब्राह्मण न होता, तो द्रौपदी को न पाता; कोई उसे सचमुच धनंजय नहीं जानता था, राजन्। …मैं भाग्य को ही बड़ा मानता हूँ; पुरुषार्थ व्यर्थ है। धिक्कार है हमारे पुरुषार्थ को, तात, कि पांडव जीवित हैं! {CE 1.192.11–12}
 
 ---
 
-## P1C05S42 · INT. PĀṆḌAVA HALL — NIGHT — THE RULE (SHADOW PLAY) · ⏱ 1:15
-- **LOC:** LOC_INDRAPRASTHA_HALL (night)
+## P1C05S42 · INT. HĀSTINAPURA ROYAL HALL — DAY — "BY LUCK THE KURUS PROSPER" · ⏱ 0:35
+- **LOC:** LOC_HASTINAPURA_COURT (day)
+- **CAST:** DUR_C, DUH_B, KRN_B, SHK_B, VID_B, DHR_B
+- **CE:** 1.192.13–24 (NOT CE: "my joy did not fit in my body" *1950; "my sons will perish" *1954; *1943–*1949, *1951–*1956)
+- **HOOK:** Andha raja samajhta hai Draupadī ne Duryodhana ko chuna: "bhaagya se! bhaagya se!"
+- **MUSIC:** MUS_P1C05_P (a bright false phrase, then a held note)
+- **AMB:** SFX_AMB_ROOM_TONE
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | ING | DUR_C, DUH_B, KRN_B, SHK_B, VID_B | wide: the party crosses the hall, dejected; Vidura watches them pass | — | — | footsteps |
+| 02 | 4 | F2V | VID_B, DHR_B | MS: Vidura at the blind king's side, glad | — | L01 | — |
+| 03 | 6 | F2V | DHR_B | CU: the blind king's face lights up | he thinks Duryodhana was chosen | L02 | MUS phrase |
+| 04 | 4 | F2V | VID_B, DHR_B | two-shot: Vidura tells him; the face stops for one breath | — | — | silence |
+| 05 | 6 | F2V | DHR_B | CU, recovering | — | L03 | — |
+| 06 | 4 | F2V | VID_B | MCU, steady | — | L04 | — |
+
+**DIALOGUE**
+- L01 · VID_B · VOX_03 · [glad, amazed] भाग्य से कुरु बढ़ रहे हैं! {CE 1.192.17}
+- L02 · DHR_B · VOX_02 · [overjoyed] भाग्य से! भाग्य से! …द्रौपदी के लिए बहुत-से गहने लाओ; कृष्णा को यहाँ लाया जाए! {CE 1.192.18, 20}
+- L03 · DHR_B · VOX_02 · [smoothly] जैसे वे पांडु के पुत्र हैं, वैसे ही मेरे, बल्कि उससे भी बढ़कर। …द्रुपद को बंधुओं सहित मित्र पाकर कौन राजा फलना-फूलना न चाहे? {CE 1.192.22–23}
+- L04 · VID_B · VOX_03 · [quiet] राजन्, आपकी बुद्धि सदा ऐसी ही रहे, सौ वर्ष। {CE 1.192.24}
+
+---
+
+## P1C05S43 · INT. HĀSTINAPURA ROYAL HALL — DAY — THE MASK SLIPS · ⏱ 0:45
+- **LOC:** LOC_HASTINAPURA_COURT (day; the great hall empty)
+- **CAST:** DUR_C, KRN_B, DHR_B
+- **CE:** 1.192.25–29; 1.193.1–19 (NOT CE: *1959–*1961)
+- **MUSIC:** MUS_P1C05_P (the false phrase turned dark)
+- **AMB:** SFX_AMB_ROOM_TONE
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 6 | ING | DUR_C, KRN_B, DHR_B | very wide: the vast empty hall; three figures by the throne platform | in private | — | room tone |
+| 02 | 8 | F2V | DUR_C | MS | — | L01 | — |
+| 03 | 10 | F2V | DHR_B | slow push to CU: the mask comes off | — | L02 | — |
+| 04 | 6 | F2V | DUR_C | MCU, counting on his fingers | the list: split them, buy Drupada, keep them in Pañcāla | — | — |
+| 05 | 6 | F2V | DUR_C | CU | — | L03 | — |
+| 06 | 4 | F2V | DUR_C, KRN_B | two-shot: he turns to Rādheya | — | — | — |
+
+**DIALOGUE**
+- L01 · DUR_C · VOX_10 · [low, sharp] शत्रुओं की बढ़ती को आप अपनी बढ़ती मानते हैं, और विदुर के पास उनकी प्रशंसा करते हैं! …उनका बल सदा तोड़ना है। {CE 1.192.27–28}
+- L02 · DHR_B · VOX_02 · [quiet, sly] मैं भी वैसा ही सोचता हूँ। पर विदुर के आगे अपना चेहरा नहीं खोलना चाहता; इसलिए उनके गुण गाता हूँ, कि विदुर संकेतों से मेरा मन न पढ़ ले। {CE 1.193.1–2}
+- L03 · DUR_C · VOX_10 · [cold] या कृष्णा को उनसे फेर दें: पति बहुत हैं, यह सरल है। …या छिपे लोग भीमसेन की मृत्यु रचें। {CE 1.193.9–10}
+
+---
+
+## P1C05S44 · INT. HĀSTINAPURA ROYAL HALL — DAY — KARṆA: "STRIKE NOW" · ⏱ 0:35
+- **LOC:** LOC_HASTINAPURA_COURT (day; the great hall empty)
+- **CAST:** KRN_B, DUR_C, DHR_B
+- **CE:** 1.194.1–25 (NOT CE: *1962–*1963)
+- **HOOK:** Karṇa: "jab tak unki jadein nahi jamin, prahaar karo… paraakram se hi unhe maaro!"
+- **MUSIC:** MUS_P1C05_P (drums rise under Karṇa)
+- **AMB:** SFX_AMB_ROOM_TONE
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | F2V | KRN_B, DUR_C | MS: Karṇa dismisses the list | — | — | — |
+| 02 | 8 | F2V | KRN_B | MCU | — | L01 | — |
+| 03 | 10 | F2V | KRN_B | low angle, CU at the end | — | L02 | drums |
+| 04 | 6 | F2V | DHR_B | MS: the king praises the sūta's son and sends for Bhīṣma, Droṇa, Vidura | — | — | — |
+
+**DIALOGUE**
+- L01 · KRN_B · VOX_09 · [contempt] अब उनके पंख उग आए हैं, दुर्योधन; युक्तियों से वे वश में नहीं आते। …एक स्त्री के अनेक पति: स्त्रियाँ यही चाहती हैं; कृष्णा को यह मिल गया। {CE 1.194.4, 8}
+- L02 · KRN_B · VOX_09 · [rising] जब तक उनकी जड़ें नहीं जमीं, प्रहार करो। …जब तक वार्ष्णेय यादव-सेना लेकर नहीं आता। …न साम से, न दान से, न भेद से: पराक्रम से ही उन्हें मारो! {CE 1.194.11, 15, 20}
+
+---
+
+## P1C05S45 · INT. HĀSTINAPURA ROYAL HALL — DAY — THE COUNCIL: "WHERE KṚṢṆA IS, THERE IS VICTORY" · ⏱ 0:55
+- **LOC:** LOC_HASTINAPURA_COURT (day; council)
+- **CAST:** DHR_B, DUR_C, KRN_B, BHS_C, DRO_C, VID_B
+- **CE:** 1.195.1–19; 1.196.1–28; 1.197.1–29; 1.198.1–6 (NOT CE: "you are the cause of everything" *1966–*1967; App. I No. 104; *1964–*1965, *1968–*1976)
+- **MUSIC:** MUS_P1C05_P (steady, grave)
+- **AMB:** SFX_AMB_ROOM_TONE
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | ING | DHR_B, DUR_C, KRN_B, BHS_C, DRO_C, VID_B | wide: the council seated | — | — | — |
+| 02 | 8 | F2V | BHS_C | MCU, old and slow | — | L01 | — |
+| 03 | 4 | F2V | DRO_C | MS: Droṇa agrees, an envoy, gems | — | — | — |
+| 04 | 6 | F2V | KRN_B, DRO_C | MS: Karṇa turns on the two elders | — | L02 | — |
+| 05 | 4 | F2V | DRO_C | MCU, cold | — | L03 | — |
+| 06 | 10 | F2V | VID_B | slow push to CU | — | L04 | — |
+| 07 | 4 | F2V | DHR_B | CU: a long silence | — | — | silence |
+| 08 | 6 | F2V | DHR_B, VID_B | MS | — | L05 | — |
+
+**DIALOGUE**
+- L01 · BHS_C · VOX_01 · [grave] मधुरता से उन्हें आधा राज्य दे दो। …जब से कुंती का वह हाल सुना, मैं किसी प्राणी से आँख नहीं मिला पाया। {CE 1.195.8, 14}
+- L02 · KRN_B · VOX_09 · [sneering] जिन दोनों को आपने धन और मान दिया, वही आपका भला नहीं सोचते: इससे अद्भुत क्या! {CE 1.196.13}
+- L03 · DRO_C · VOX_14 · [steel] यदि मेरी बात न मानी गई, तो कुरु शीघ्र नष्ट होंगे। {CE 1.196.28}
+- L04 · VID_B · VOX_03 · [calm, certain] जहाँ कृष्ण है, वहीं विजय है। …दुर्योधन, कर्ण और शकुनि अधर्मी हैं, दुर्बुद्धि बालक: इनकी बात मत मानिए। {CE 1.197.25, 28}
+- L05 · DHR_B · VOX_02 · [yielding] धर्म से वे सब मेरे ही पुत्र हैं। …विदुर, जाओ; उन्हें माता और कृष्णा के साथ आदर से ले आओ। {CE 1.198.2, 4}
+
+---
+
+## P1C05S46 · INT. DRUPADA'S PALACE, KĀMPILYA — DAY — "KEŚAVA THINKS OF THEIR GOOD" · ⏱ 0:15
+- **LOC:** LOC_KAMPILYA (day; Drupada's palace)
+- **CAST:** VID_B, DRU_B, YUD_D, BHM_D, ARJ_D, NAK_D, SAH_D, KRS_A
+- **CE:** 1.198.7–25; 1.199.1–9 (NOT CE: *1977–*1983; App. I Nos. 105–106)
+- **MUSIC:** MUS_P1C05_K (warm, the road home)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | ING | VID_B, YUD_D, BHM_D, ARJ_D, NAK_D, SAH_D, KRS_A | MS: Vidura embraces the Pāṇḍavas and Vāsudeva; gems laid out | — | — | — |
+| 02 | 4 | F2V | YUD_D, KRS_A | two-shot | — | L01–L02 | — |
+| 03 | 4 | F2V | DRU_B | MCU, smiling | — | L03 | — |
+
+**DIALOGUE**
+- L01 · YUD_D · VOX_05 · हम सब आपके अधीन हैं, राजन्। {CE 1.199.5}
+- L02 · KRS_A · VOX_13 · जाना मुझे ठीक लगता है। {CE 1.199.6}
+- L03 · DRU_B · VOX_32 · [warm] युधिष्ठिर भी इनका उतना भला नहीं सोचता, जितना केशव। {CE 1.199.9}
+
+---
+
+## P1C05S47 · EXT. HĀSTINAPURA STREETS — DAY — "AS IF PĀṆḌU HAS COME BACK" · ⏱ 0:12
+- **LOC:** LOC_HASTINAPURA_CITY (morning crowds)
+- **CAST:** YUD_D, BHM_D, ARJ_D, NAK_D, SAH_D, DRP_A, KUN_C, KRS_A, VID_B, VIK_A, DRO_C, KRP_A, X_CITIZEN
+- **CE:** 1.199.10–20 (NOT CE: *1984)
+- **MUSIC:** MUS_P1C05_K
+- **AMB:** SFX_AMB_CITY
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 6 | T2V | YUD_D, BHM_D, ARJ_D, NAK_D, SAH_D, DRP_A, KUN_C, KRS_A, VID_B, VIK_A, DRO_C, KRP_A | crane down through the gate: Vikarṇa, Droṇa and Kṛpa lead them in, slowly | — | — | crowd swell |
+| 02 | 4 | ING | X_CITIZEN | MS: faces in the crowd, crying out | — | L01 | — |
+
+**DIALOGUE**
+- L01 · X_CITIZEN · VOX_CROWD · [joyful] आज मानो महाराज पांडु ही वन से लौट आए हैं! …कुंती के वीर पुत्र, हमारे रक्षक, लौट आए! {CE 1.199.18–19}
+
+---
+
+## P1C05S48 · INT. HĀSTINAPURA ROYAL HALL — DAY — HALF THE KINGDOM · ⏱ 0:13
+- **LOC:** LOC_HASTINAPURA_COURT (day)
+- **CAST:** YUD_D, BHM_D, ARJ_D, NAK_D, SAH_D, DHR_B, BHS_C
+- **CE:** 1.199.21–26 (NOT CE: Gāndhārī, App. I No. 107; the coronation, App. I No. 108; *1985–*1986)
+- **MUSIC:** MUS_P1C05_K (held)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | ING | YUD_D, BHM_D, ARJ_D, NAK_D, SAH_D, DHR_B, BHS_C | MS: the five touch the feet of Dhṛtarāṣṭra and Bhīṣma | — | — | — |
+| 02 | 8 | F2V | DHR_B, YUD_D | MS, the king's hand on Yudhiṣṭhira's head | — | L01 | — |
+
+**DIALOGUE**
+- L01 · DHR_B · VOX_02 · कौंतेय, फिर कलह न हो: खांडवप्रस्थ जाओ। …वहाँ तुम्हें कोई सता नहीं सकेगा। आधा राज्य लेकर खांडवप्रस्थ में बसो। {CE 1.199.24–25}
+
+---
+
+## P1C05S49 · EXT. KHĀṆḌAVAPRASTHA — DAY — INDRAPRASTHA RISES · ⏱ 0:25
+- **LOC:** LOC_KHANDAVAPRASTHA (the terrible forest; the measuring; the city rising)
+- **CAST:** YUD_D, BHM_D, ARJ_D, NAK_D, SAH_D, DRP_B, KRS_A, VYA_B, BAL_A, X_BRAHMIN, X_CITIZEN
+- **CE:** 1.199.27–50 (NOT CE: Viśvakarman, Indra's naming, *1987–*1989, App. I Nos. 109–110; *1990–*1996)
+- **MUSIC:** MUS_P1C05_K (the city rises)
+- **SFX:** SFX_AMB_CITY
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | ING | KRS_A, YUD_D, BHM_D, ARJ_D, NAK_D, SAH_D, VYA_B | wide: a dense, terrible forest; Kṛṣṇa at their head; a rite of peace; Vyāsa measures the ground | — | — | forest |
+| 02 | 8 | T2V | — | time-lapse: sea-like moats, a white wall to the sky, gates like Garuḍa's spread wings, gate-towers like Mandara | the city rises | L01 | MUS swell |
+| 03 | 6 | T2V | X_BRAHMIN, X_CITIZEN | crane over white mansions, wide streets, gardens and lotus lakes; settlers arriving | — | L02 | city |
+| 04 | 4 | ING | YUD_D, BHM_D, ARJ_D, NAK_D, SAH_D, DRP_B, KRS_A, BAL_A | MS: on the wall; Kṛṣṇa and Balarāma take leave for Dvāravatī | — | — | — |
+
+**DIALOGUE**
+- L01 · VAI_A (V.O.) · VOX_00 · समुद्र-सी खाइयाँ; आकाश को ढकता परकोटा। …गरुड़ के फैले पंखों-से द्वार। …वह इंद्रप्रस्थ स्वर्ग-सा चमका, जैसे बिजली से घिरा मेघों का समूह। {CE 1.199.29, 31, 35}
+- L02 · VAI_A (V.O.) · VOX_00 · सब वेद जानने वाले ब्राह्मण आए; धन चाहते वणिक, हर शिल्प के जानकार। {CE 1.199.37–38}
+
+---
+
+## P1C05S50 · INT. INDRAPRASTHA ROYAL HALL — DAY — NĀRADA AND THE RULE (SHADOW PLAY) · ⏱ 0:35
+- **LOC:** LOC_INDRAPRASTHA_HALL (day)
 - **CAST:** NRD_A, YUD_D, BHM_D, ARJ_D, NAK_D, SAH_D, DRP_B
-- **CE:** 1.200–1.204 (the rule 1.204.27–29)
+- **CE:** 1.200.1–23; 1.201.1–32; 1.202.1–27; 1.203.1–30; 1.204.1–30 (the compact 1.204.27–28) (NOT CE: "a year in each one's house" *2012; "Brahmā and Viṣṇu stood unmoved" *2006; *1997–*2011, *2013–*2014; App. I No. 111)
 - **HOOK:** Ek niyam banta hai: Draupadī ke saath baithe bhai ko jo dekhe, woh baarah saal van mein.
 - **MUSIC:** MUS_P1C05_L (shadow-puppet ensemble)
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | F2V | NRD_A | MS, lamp | Nārada tells a tale | L01 | — |
-| 02 | 8×2 | INS | — | STY_INLAY — two inseparable asura brothers, a beautiful woman (Tilottamā), the brothers killing each other | shadow play on the wall | L02 | puppet theatre |
-| 03 | 8 | ING | YUD_D, BHM_D, ARJ_D, NAK_D, SAH_D, DRP_B | MS | the brothers make the rule | L03 | — |
+| 01 | 4 | ING | NRD_A, YUD_D, DRP_B | MS: Yudhiṣṭhira gives Nārada his own seat; Draupadī, covered, takes his feet and withdraws | — | — | — |
+| 02 | 8 | F2V | NRD_A | MCU, in private | — | L01 | — |
+| 03 | 10 | INS | — | STY_INLAY — two brothers on their toes on the smoking Vindhya; Brahmā's boon; an earth of bones; Tilottamā of gems; Śiva's four faces, Indra's thousand eyes; a red cloth; right hand, left hand; two maces | shadow play on the wall | L02 | puppet theatre |
+| 04 | 2 | INS | — | two shadows fall, like two suns from the sky; the wall is empty | — | — | silence |
+| 05 | 6 | ING | YUD_D, BHM_D, ARJ_D, NAK_D, SAH_D | slow circle: the five, then together | the compact | L03–L07 | — |
 
 **DIALOGUE**
-- L01 · NRD_A · VOX_37 · [melodious, grave] सुंद और उपसुंद — दो भाई, जो एक-दूसरे के बिना न खाते, न सोते… {CE 1.201.1–5}
-- L02 · NRD_A · VOX_37 · …एक स्त्री के लिए — एक-दूसरे को मार डाले। {CE 1.203.20–28}
-- L03 · YUD_D · VOX_05 · यह नियम रहे — द्रौपदी के साथ एकांत में बैठे भाई को जो देखे, वह बारह वर्ष ब्रह्मचारी होकर वन में रहे। {CE 1.204.27–28}
+- L01 · NRD_A · VOX_37 · [melodious, grave] पांचाली तुम सबकी एक धर्मपत्नी है: ऐसी नीति बनाओ कि तुममें फूट न पड़े। …सुंद और उपसुंद: एक राज्य, एक घर, एक शय्या; और तिलोत्तमा के लिए दोनों ने एक-दूसरे को मार डाला। {CE 1.200.17, 19}
+- L02 · NRD_A (V.O.) · VOX_37 · 'पहले मैं! पहले मैं!' {CE 1.204.18}
+- L03 · YUD_D · VOX_05 · [together] हममें से जो कोई किसी दूसरे को द्रौपदी के साथ बैठे देखे, वह बारह वर्ष ब्रह्मचारी होकर वन में रहे। {CE 1.204.28}
+- L04 · BHM_D · VOX_06 · [together] हममें से जो कोई किसी दूसरे को द्रौपदी के साथ बैठे देखे, वह बारह वर्ष ब्रह्मचारी होकर वन में रहे। {CE 1.204.28}
+- L05 · ARJ_D · VOX_07 · [together] हममें से जो कोई किसी दूसरे को द्रौपदी के साथ बैठे देखे, वह बारह वर्ष ब्रह्मचारी होकर वन में रहे। {CE 1.204.28}
+- L06 · NAK_D · VOX_08N · [together] हममें से जो कोई किसी दूसरे को द्रौपदी के साथ बैठे देखे, वह बारह वर्ष ब्रह्मचारी होकर वन में रहे। {CE 1.204.28}
+- L07 · SAH_D · VOX_08S · [together] हममें से जो कोई किसी दूसरे को द्रौपदी के साथ बैठे देखे, वह बारह वर्ष ब्रह्मचारी होकर वन में रहे। {CE 1.204.28}
 
 ---
 
-## P1C05S43 · EXT./INT. ARMOURY — NIGHT — ARJUNA'S CHOICE · ⏱ 1:30
+## P1C05S51 · EXT./INT. ARMOURY — NIGHT — ARJUNA'S CHOICE · ⏱ 1:30
 - **LOC:** LOC_INDRAPRASTHA_HALL (night)
 - **CAST:** BRB_A, ARJ_D, YUD_D, DRP_B
 - **CE:** 1.205
@@ -1025,7 +1205,7 @@
 
 ---
 
-## P1C05S44 · MONTAGE — "बारह वर्ष" — ULŪPĪ, CITRĀṄGADĀ, THE FORDS · ⏱ 2:00
+## P1C05S52 · MONTAGE — "बारह वर्ष" — ULŪPĪ, CITRĀṄGADĀ, THE FORDS · ⏱ 2:00
 - **LOC:** LOC_GANGA_NIGHT (Gaṅgā at night), LOC_NAGA_PALACE (underwater-lit), LOC_MANALURA (day), LOC_TIRTHA_FORDS (day), LOC_PRABHASA (day)
 - **CAST:** ARJ_D, ULP_A, KRV_A, CTV_A, CTR_A, VRG_A, KRS_A, CR_CROCODILE
 - **CE:** 1.206–1.210 (Citrāṅgadā's bride-price 1.207.21–22; NOT CE: Ulūpī's water-boon *2029)
@@ -1046,7 +1226,7 @@
 
 ---
 
-## P1C05S45 · EXT. RAIVATAKA HILL — FESTIVAL — THE ABDUCTION · ⏱ 2:00
+## P1C05S53 · EXT. RAIVATAKA HILL — FESTIVAL — THE ABDUCTION · ⏱ 2:00
 - **LOC:** LOC_RAIVATAKA (festival day)
 - **CAST:** SUB_A, ARJ_D, KRS_A, X_YADAVA, CR_HORSE_SAINYA_SUGRIVA
 - **CE:** 1.211.1–24; 1.212.1–8 (Kṛṣṇa's advice 1.211.21–23; Arjuna drives himself 1.212.7–8; NOT CE: Subhadrā driving, App. I.115)
@@ -1069,7 +1249,7 @@
 
 ---
 
-## P1C05S46 · INT. SUDHARMĀ HALL, DVĀRAKĀ — BALARĀMA'S FURY · ⏱ 1:45
+## P1C05S54 · INT. SUDHARMĀ HALL, DVĀRAKĀ — BALARĀMA'S FURY · ⏱ 1:45
 - **LOC:** LOC_DVARAKA_SUDHARMA (day)
 - **CAST:** BAL_A, KRS_A, X_YADAVA
 - **CE:** 1.212.9–31; 1.213.1–10
@@ -1095,7 +1275,7 @@
 
 ---
 
-## P1C05S47 · BIRTHS — AND A GUEST (CHAPTER HOOK) · ⏱ 1:00
+## P1C05S55 · BIRTHS — AND A GUEST (CHAPTER HOOK) · ⏱ 1:00
 - **LOC:** LOC_INDRAPRASTHA_HALL (day), LOC_YAMUNA_GROVE (afternoon)
 - **CAST:** SUB_A, DRP_B, X_NEWBORN, KRS_A, ARJ_D, AGN_A
 - **CE:** 1.213.55–75 (Abhimanyu; Draupadī's sons — names 1.57.102); 1.214
@@ -1123,3 +1303,4 @@
 * Uttar ki raah (S16–S20): "Kaamdev ke baan" nahi (*1707; CE: "jaise kaanta chubha ho") · Vyāsa ghar mein nahi (CE mein vidaa pehle, 1.156.11; *1710–*1711) · "Śiva ka mandir" nahi (Ganguli; CE: tīrtha Somaśravāyaṇa) · "peit bhara ya khaali", saat nadiyon ke naam nahi (*1713–*1714) · "mashaal-baan" nahi (CE: mashaal aur dhaal, 1.158.23) · nadi par rath nahi (CE: gandharva paani mein, rath kinaare/jalta, 1.158.4, 28) · "bina patni, bina āśram" nahi (Ganguli; CE: na agni, na aahuti, 1.159.2) · "vivaahit kshatriya" nahi (Ganguli; CE: *kāmavṛtta*) · ghode gandharva ke paas (1.174.4) · Dhaumya "Bṛhaspati ke baraabar" nahi (*1802) · raah ke brāhmaṇ yahaan nahi (App. I.96).
 * Svayaṃvar (S21–S30): Karṇa baaki rajaon ki tarah dhanush nahi chadha paata (1.179.4: "karṇaśalyapramukhaiḥ… nānatam"); usko "sūta" kehkar mana karna CE nahi (*1827) · yantra ghoomta nahi, machhli aur paani nahi (1.176.10, 34) · "saat manzile mahal" nahi (Ganguli) · Draupadī ka shringaar nahi (App. I.98); haath mein sone ka vīrakāṃsya (1.176.30) · Dhṛṣṭadyumna behen ka haath nahi pakadta (*1813) · Paraśurāma/Agastya ki misaal nahi (*1841) · "Īśāna ko pranaam, Kṛṣṇa ko yaad" nahi (*1846) · maala gale mein daalna nahi (*1850, *1852–*1854); "white robe" nahi (Ganguli) · "ped lagaakar kaatna" nahi (*1856) · Bhīma ka taana nahi (*1859) · Yudhiṣṭhira–Duryodhana ki ladaai nahi (*1866; App. I.99) · Kṛṣṇa "yuddh band karo" nahi bolta; CE: "dharmeṇa labdhā" (1.181.32) · raja "deron" ko lautte hain, "raajyon" ko nahi (1.181.33).
 * Paanch pati (S31–S40): "माँ, भिक्षा लाए हैं" nahi (*1887; CE: sirf "भिक्षा!", 1.182.1) · Kuntī aata nahi goondhti; andar hai, dekhe bina bolti hai (1.182.2) · Draupadī 1.182–1.191 mein koi line nahi bolti · Kṛṣṇa ne dhanush kyon nahi chadhaya, nahi (*1891) · Dhṛṣṭadyumna "Karṇa se lada woh Arjuna, Śalya ko patka woh Bhīma" nahi (*1898–*1899) · "beej" (seeds) nahi (Ganguli; CE: kheti ki cheezein, 1.186.5) · Vārkṣī aur das Pracetas nahi (*1910; CE: sirf Jaṭilā Gautamī, 1.188.14) · Vyāsa Drupada ko "raajbhavan" le jaate hain, "private room" nahi (1.188.20) · Nāḷāyanī (App. I 100, 102), Bhaumāśvī (App. I 101), purane Indron ke naam (*1916) nahi · "jyeṣṭha shvashur, chhota devar" wala shlok nahi (*1929) · dahej mein "sone ke dhwaj" nahi (Ganguli; CE: sone se saje rath, 1.190.15) · Kuntī ke aashirvaad mein Sītā, Pārvatī, Lopāmudrā nahi (*1934–*1936) · "Madra ke haathi" nahi (Ganguli; CE: *bhadra* haathi, 1.191.17).
+* Hastinapura aur Indraprastha (S41–S50): Kāmpilya ka yuddh nahi (App. I 103; CE: raja "dhik" kehkar laut jaate hain, 1.192.7–8) · "Draupadī aur Duryodhana dono ko lao" nahi (Ganguli; CE: "कृष्णा को लाया जाए", 1.192.20) · Vidura "ghar chala gaya" nahi (*1957–*1958) · Bhīṣma ka "tum hi kaaran ho" nahi (*1966–*1967) · Gāndhārī ka "Pāñcālī mere beton ki mrityu" nahi (App. I 107) · Hastinapura mein abhishek nahi (App. I 108) · Khāṇḍavaprastha "ujaad bhoomi" nahi (Ganguli; CE: "घोर वन", 1.199.26) · Viśvakarman ne nagar nahi banaya, Indra ne naam nahi rakha (*1987–*1989, App. I 109–110; CE: Vyāsa ke saath naap, 1.199.28) · "Amarāvatī jaisa, isliye Indraprastha" nahi (Ganguli; CE: "स्वर्ग-सा चमका", 1.199.35) · Nārada mṛgcharm par nahi (*1998; CE: Yudhiṣṭhira ka apna aasan, 1.200.9) · "Brahmā aur Viṣṇu sthir" nahi (*2006; CE: Indra aur Sthāṇu, 1.203.22) · Upasunda ka "sister-in-law" nahi (Ganguli; CE: *vadhū*, 1.204.16) · **har pati ke ghar ek saal nahi** (*2012; CE: sirf barah saal ka niyam, 1.204.28) · niyam paanchon ka samaya hai (1.204.27), akele Yudhiṣṭhira ka nahi.

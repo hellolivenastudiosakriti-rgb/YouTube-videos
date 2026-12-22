@@ -2,7 +2,7 @@
 
 | Part | Chapters | Runtime | Clips to generate (incl. auto alt-takes) | VO characters (ElevenLabs) |
 |---|---|---|---|---|
-| भाग १ — प्रतिज्ञा और सभा | 7 | 193 min 50 s | 2019 | 51,743 |
+| भाग १ — प्रतिज्ञा और सभा | 7 | 196 min 20 s | 2068 | 54,123 |
 | भाग २ — वन और शंख | 8 | 185 min 05 s | 1812 | 45,002 |
 | भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | 10 | 238 min 05 s | 2417 | 97,958 |
 | ट्रेलर (Trailer) | 1 | 2 min 54 s | 4 new + 64 film clips pulled | 0 new (25 lines cut from film takes) |
@@ -100,7 +100,7 @@
 | P1C04S25 | INT. HASTINAPURA COURT — "TODAY PĀṆḌU HAS DIED" | 0:45 | LOC_HASTINAPURA_COURT | X_SERVANT DHR_B VID_B DUR_B X_KAURAVA_YOUTHS | 1.137.9–16 | Sab rote hain. Ek chehra kam rota hai — kyunki woh aur bhi jaanta hai. |
 | P1C04S26 | EXT. DEEP FOREST — NIGHT TO DUSK — SOUTH BY THE STARS | 1:00 | LOC_FOREST_NIGHT | YUD_B BHM_B KUN_C ARJ_B NAK_B SAH_B | 1.137.17–23; 1.138.1–8 | (chapter end, INTERVAL) Hastinapura shok manaata hai; Vidura kam. Aur andhere jungle mein Bhīma sabko uthaaye dakshin jaata hai — jab tak koi aage nahi chal sakta. |
 
-## P1C05 · अग्निकन्या — भाग १, अध्याय ५ (≈97:55 – 139:40) — 41:45 · 490 clips (182 auto alt-takes)
+## P1C05 · अग्निकन्या — भाग १, अध्याय ५ (≈97:55 – 142:10) — 44:15 · 539 clips (188 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -129,7 +129,7 @@
 | P1C05S23 | INT. DRUPADA'S HALL, KĀMPILYA — DAY — THE BOW | 0:30 | LOC_KAMPILYA | DRU_B DUR_C KRN_B X_KING X_BRAHMIN | 1.176.8–14 (NOT CE: Drupada's fear of Bhīṣma and Droṇa *1806–*1807; Śaṃkara's boon *1808; the bow "Kiṃdhura" *1809) | Drupada ke mann mein ek hi naam hai, jo woh kisi se nahi kehta. |
 | P1C05S24 | EXT. KĀMPILYA ARENA — DAY SIXTEEN — THE BOW, THE TARGET, THE NAMES | 1:15 | LOC_SVAYAMVARA_ARENA | DRP_A DHD_A DRU_B X_KING X_BRAHMIN KRS_A BAL_A DUR_C KRN_B SHL_A YUD_C BHM_C ARJ_C NAK_C SAH_C | 1.176.15–36; 1.177 (NOT CE: Draupadī's toilette App. I.98; Dhṛṣṭadyumna taking her arm *1813; "Karṇa with his son Vṛṣasena" *1819; Śiśupāla and Jarāsaṃdha *1821; "seven-storied houses" (Ganguli)) | "Yeh dhanush hai, yeh lakshya, yeh baan." |
 | P1C05S25 | EXT. ARENA — FIRES UNDER ASH — THE KINGS FAIL | 1:00 | LOC_SVAYAMVARA_ARENA | X_KING KRS_A BAL_A YUD_C BHM_C ARJ_C NAK_C SAH_C DRP_A KRN_B SHL_A | 1.178.1–18; 1.179.4 (NOT CE: the named list of those who tried *1824; Karṇa strings the bow and Draupadī refuses a sūta *1827; Śiśupāla, Jarāsaṃdha, Śalya falling *1828–*1834) | Bheed mein ek saanwla purush paanch "brāhmaṇon" ko pehchaan leta hai. |
-| P1C05S26 | EXT. ARENA — THE BRĀHMAṆA — ELEVATION #5 | 1:25 | LOC_SVAYAMVARA_ARENA | ARJ_C BRO_A BRY_A X_BRAHMIN DRU_B X_KING | 1.179.1–20 (NOT CE: Rāma Jāmadagnya and Agastya *1841; "bowing to Īśāna, thinking of Kṛṣṇa" *1846; the list of kings who failed *1847) |  |
+| P1C05S26 | EXT. ARENA — THE BRĀHMAṆA — ELEVATION #5 | 1:25 | LOC_SVAYAMVARA_ARENA | ARJ_C BRO_A BRY_A X_BRAHMIN DRU_B X_KING | 1.179.1–20 (NOT CE: Rāma Jāmadagnya and Agastya *1841; "bowing to Īśāna, thinking of Kṛṣṇa" *1846; the list of kings who failed *1847) | Ek "brāhmaṇ" ne woh dhanush chadha diya jo koi raja nahi chadha saka; lakshya gir gaya. |
 | P1C05S27 | EXT. ARENA — THE WHITE GARLAND | 0:25 | LOC_SVAYAMVARA_ARENA | YUD_C NAK_C SAH_C DRP_A ARJ_C X_BRAHMIN | 1.179.21–23 (NOT CE: the garland thrown on his neck *1850, *1852–*1854; "a white robe" (Ganguli)) |  |
 | P1C05S28 | EXT. ARENA — "THROW HER IN THE FIRE" — BHĪMA'S TREE | 1:15 | LOC_SVAYAMVARA_ARENA | X_KING DRU_B X_BRAHMIN BHM_C ARJ_C KRS_A BAL_A | 1.180.1–22 (NOT CE: "he plants the tree and cuts it down when it fruits" *1856; Bhīma's taunt *1859; Balarāma's "come and fight" *1862) | Kṛṣṇa ki pehli line: "yeh Arjuna hai, yadi main Vāsudeva hoon." |
 | P1C05S29 | EXT. ARENA — KARṆA AGAINST THE "BRĀHMAṆA" | 1:35 | LOC_SVAYAMVARA_ARENA | BRO_A X_BRAHMIN ARJ_C BHM_C KRN_B SHL_A DUR_C X_KING KRS_A DRP_A | 1.181.1–36 (NOT CE: Duryodhana against Yudhiṣṭhira, the twins' fights *1866, App. I.99; "who are you, Arjuna or Pinākin?" *1868; "brāhmaṇas must be protected" (Ganguli)) | Do bhai pehli baar aamne-saamne — aur ek doosre ko nahi pehchante. |
@@ -144,15 +144,23 @@
 | P1C05S38 | INT. DRUPADA'S PALACE — DAY — THE FIVE INDRAS (SHADOW PLAY) | 0:20 | LOC_KAMPILYA | VYA_B DRU_B YUD_C BHM_C ARJ_C NAK_C SAH_C | 1.189.1–49 (NOT CE: the names of the former Indras *1916; *1913–*1915, *1917–*1922; App. I Nos. 101–102) |  |
 | P1C05S39 | INT. DRUPADA'S PALACE — DAY — FIVE WEDDINGS | 0:20 | LOC_KAMPILYA | DRU_B VYA_B DRP_A YUD_D BHM_D ARJ_D NAK_D SAH_D DHM_A | 1.190.1–18 (NOT CE: the "father-in-law, brother-in-law" śloka *1929; "golden standards" (Ganguli); *1923–*1928, *1930–*1932) |  |
 | P1C05S40 | INT. DRUPADA'S PALACE — DAY — KUNTĪ'S BLESSING | 0:15 | LOC_KAMPILYA | KUN_C DRP_A X_MAID YUD_D | 1.191.1–19 (NOT CE: Sītā, Pārvatī, Lopāmudrā *1934–*1936; "elephants of Madra" (Ganguli); *1933, *1937–*1940) |  |
-| P1C05S41 | EXT. KHĀṆḌAVAPRASTHA — INDRAPRASTHA RISES | 1:15 | LOC_KHANDAVAPRASTHA | YUD_D BHM_D ARJ_D NAK_D SAH_D DRP_B KRS_A X_CRAFTSMAN | 1.192–1.199 |  |
-| P1C05S42 | INT. PĀṆḌAVA HALL — NIGHT — THE RULE (SHADOW PLAY) | 1:15 | LOC_INDRAPRASTHA_HALL | NRD_A YUD_D BHM_D ARJ_D NAK_D SAH_D DRP_B | 1.200–1.204 (the rule 1.204.27–29) | Ek niyam banta hai: Draupadī ke saath baithe bhai ko jo dekhe, woh baarah saal van mein. |
-| P1C05S43 | EXT./INT. ARMOURY — NIGHT — ARJUNA'S CHOICE | 1:30 | LOC_INDRAPRASTHA_HALL | BRB_A ARJ_D YUD_D DRP_B | 1.205 | Ek brāhmaṇ ki gaayein — ya barah saal ka vanvaas? |
-| P1C05S44 | MONTAGE — "बारह वर्ष" — ULŪPĪ, CITRĀṄGADĀ, THE FORDS | 2:00 | LOC_GANGA_NIGHT LOC_NAGA_PALACE LOC_MANALURA LOC_TIRTHA_FORDS LOC_PRABHASA | ARJ_D ULP_A KRV_A CTV_A CTR_A VRG_A KRS_A CR_CROCODILE | 1.206–1.210 (Citrāṅgadā's bride-price 1.207.21–22; NOT CE: Ulūpī's water-boon *2029) |  |
-| P1C05S45 | EXT. RAIVATAKA HILL — FESTIVAL — THE ABDUCTION | 2:00 | LOC_RAIVATAKA | SUB_A ARJ_D KRS_A X_YADAVA CR_HORSE_SAINYA_SUGRIVA | 1.211.1–24; 1.212.1–8 (Kṛṣṇa's advice 1.211.21–23; Arjuna drives himself 1.212.7–8; NOT CE: Subhadrā driving, App. I.115) |  |
-| P1C05S46 | INT. SUDHARMĀ HALL, DVĀRAKĀ — BALARĀMA'S FURY | 1:45 | LOC_DVARAKA_SUDHARMA | BAL_A KRS_A X_YADAVA | 1.212.9–31; 1.213.1–10 | Ek bhai jo poori prithvi Kauravon se khaali karna chahta hai — aur doosra jo muskurata hai. |
-| P1C05S47 | BIRTHS — AND A GUEST (CHAPTER HOOK) | 1:00 | LOC_INDRAPRASTHA_HALL LOC_YAMUNA_GROVE | SUB_A DRP_B X_NEWBORN KRS_A ARJ_D AGN_A | 1.213.55–75 (Abhimanyu; Draupadī's sons — names 1.57.102); 1.214 | (chapter end) Garmi ki dopahar, do mitra — aur ek brāhmaṇ jiski tvacha garmi ki lehron jaisi kaanpti hai. |
+| P1C05S41 | EXT. KINGS' CAMPS OUTSIDE KĀMPILYA — DAY — "FIE ON BHĪṢMA" | 0:30 | LOC_KAMPILYA | X_SERVANT X_KING DUR_C DUH_B KRN_B SHK_B ASW_A KRP_A | 1.192.1–12 (NOT CE: a battle at Kāmpilya, App. I No. 103; *1938–*1942) |  |
+| P1C05S42 | INT. HĀSTINAPURA ROYAL HALL — DAY — "BY LUCK THE KURUS PROSPER" | 0:35 | LOC_HASTINAPURA_COURT | DUR_C DUH_B KRN_B SHK_B VID_B DHR_B | 1.192.13–24 (NOT CE: "my joy did not fit in my body" *1950; "my sons will perish" *1954; *1943–*1949, *1951–*1956) | Andha raja samajhta hai Draupadī ne Duryodhana ko chuna: "bhaagya se! bhaagya se!" |
+| P1C05S43 | INT. HĀSTINAPURA ROYAL HALL — DAY — THE MASK SLIPS | 0:45 | LOC_HASTINAPURA_COURT | DUR_C KRN_B DHR_B | 1.192.25–29; 1.193.1–19 (NOT CE: *1959–*1961) |  |
+| P1C05S44 | INT. HĀSTINAPURA ROYAL HALL — DAY — KARṆA: "STRIKE NOW" | 0:35 | LOC_HASTINAPURA_COURT | KRN_B DUR_C DHR_B | 1.194.1–25 (NOT CE: *1962–*1963) | Karṇa: "jab tak unki jadein nahi jamin, prahaar karo… paraakram se hi unhe maaro!" |
+| P1C05S45 | INT. HĀSTINAPURA ROYAL HALL — DAY — THE COUNCIL: "WHERE KṚṢṆA IS, THERE IS VICTORY" | 0:55 | LOC_HASTINAPURA_COURT | DHR_B DUR_C KRN_B BHS_C DRO_C VID_B | 1.195.1–19; 1.196.1–28; 1.197.1–29; 1.198.1–6 (NOT CE: "you are the cause of everything" *1966–*1967; App. I No. 104; *1964–*1965, *1968–*1976) |  |
+| P1C05S46 | INT. DRUPADA'S PALACE, KĀMPILYA — DAY — "KEŚAVA THINKS OF THEIR GOOD" | 0:15 | LOC_KAMPILYA | VID_B DRU_B YUD_D BHM_D ARJ_D NAK_D SAH_D KRS_A | 1.198.7–25; 1.199.1–9 (NOT CE: *1977–*1983; App. I Nos. 105–106) |  |
+| P1C05S47 | EXT. HĀSTINAPURA STREETS — DAY — "AS IF PĀṆḌU HAS COME BACK" | 0:12 | LOC_HASTINAPURA_CITY | YUD_D BHM_D ARJ_D NAK_D SAH_D DRP_A KUN_C KRS_A VID_B VIK_A DRO_C KRP_A X_CITIZEN | 1.199.10–20 (NOT CE: *1984) |  |
+| P1C05S48 | INT. HĀSTINAPURA ROYAL HALL — DAY — HALF THE KINGDOM | 0:13 | LOC_HASTINAPURA_COURT | YUD_D BHM_D ARJ_D NAK_D SAH_D DHR_B BHS_C | 1.199.21–26 (NOT CE: Gāndhārī, App. I No. 107; the coronation, App. I No. 108; *1985–*1986) |  |
+| P1C05S49 | EXT. KHĀṆḌAVAPRASTHA — DAY — INDRAPRASTHA RISES | 0:25 | LOC_KHANDAVAPRASTHA | YUD_D BHM_D ARJ_D NAK_D SAH_D DRP_B KRS_A VYA_B BAL_A X_BRAHMIN X_CITIZEN | 1.199.27–50 (NOT CE: Viśvakarman, Indra's naming, *1987–*1989, App. I Nos. 109–110; *1990–*1996) |  |
+| P1C05S50 | INT. INDRAPRASTHA ROYAL HALL — DAY — NĀRADA AND THE RULE (SHADOW PLAY) | 0:35 | LOC_INDRAPRASTHA_HALL | NRD_A YUD_D BHM_D ARJ_D NAK_D SAH_D DRP_B | 1.200.1–23; 1.201.1–32; 1.202.1–27; 1.203.1–30; 1.204.1–30 (the compact 1.204.27–28) (NOT CE: "a year in each one's house" *2012; "Brahmā and Viṣṇu stood unmoved" *2006; *1997–*2011, *2013–*2014; App. I No. 111) | Ek niyam banta hai: Draupadī ke saath baithe bhai ko jo dekhe, woh baarah saal van mein. |
+| P1C05S51 | EXT./INT. ARMOURY — NIGHT — ARJUNA'S CHOICE | 1:30 | LOC_INDRAPRASTHA_HALL | BRB_A ARJ_D YUD_D DRP_B | 1.205 | Ek brāhmaṇ ki gaayein — ya barah saal ka vanvaas? |
+| P1C05S52 | MONTAGE — "बारह वर्ष" — ULŪPĪ, CITRĀṄGADĀ, THE FORDS | 2:00 | LOC_GANGA_NIGHT LOC_NAGA_PALACE LOC_MANALURA LOC_TIRTHA_FORDS LOC_PRABHASA | ARJ_D ULP_A KRV_A CTV_A CTR_A VRG_A KRS_A CR_CROCODILE | 1.206–1.210 (Citrāṅgadā's bride-price 1.207.21–22; NOT CE: Ulūpī's water-boon *2029) |  |
+| P1C05S53 | EXT. RAIVATAKA HILL — FESTIVAL — THE ABDUCTION | 2:00 | LOC_RAIVATAKA | SUB_A ARJ_D KRS_A X_YADAVA CR_HORSE_SAINYA_SUGRIVA | 1.211.1–24; 1.212.1–8 (Kṛṣṇa's advice 1.211.21–23; Arjuna drives himself 1.212.7–8; NOT CE: Subhadrā driving, App. I.115) |  |
+| P1C05S54 | INT. SUDHARMĀ HALL, DVĀRAKĀ — BALARĀMA'S FURY | 1:45 | LOC_DVARAKA_SUDHARMA | BAL_A KRS_A X_YADAVA | 1.212.9–31; 1.213.1–10 | Ek bhai jo poori prithvi Kauravon se khaali karna chahta hai — aur doosra jo muskurata hai. |
+| P1C05S55 | BIRTHS — AND A GUEST (CHAPTER HOOK) | 1:00 | LOC_INDRAPRASTHA_HALL LOC_YAMUNA_GROVE | SUB_A DRP_B X_NEWBORN KRS_A ARJ_D AGN_A | 1.213.55–75 (Abhimanyu; Draupadī's sons — names 1.57.102); 1.214 | (chapter end) Garmi ki dopahar, do mitra — aur ek brāhmaṇ jiski tvacha garmi ki lehron jaisi kaanpti hai. |
 
-## P1C06 · खांडव और मय-सभा — भाग १, अध्याय ६ (≈139:40 – 165:05) — 25:25 · 251 clips (155 auto alt-takes)
+## P1C06 · खांडव और मय-सभा — भाग १, अध्याय ६ (≈142:10 – 167:35) — 25:25 · 251 clips (155 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -170,7 +178,7 @@
 | P1C06S12 | EXT. ROAD / INT. DHṚTARĀṢṬRA'S CHAMBER — THE LIE | 3:00 | LOC_HASTINAPURA_ROAD LOC_HASTINAPURA_CHAMBERS | DUR_C SHK_B DHR_B VID_B | 2.43.13–2.51 (Duryodhana's lie 2.46.27–31; Śakuni 2.44–2.45, 2.45.40) | Ek beta jo pita se jhooth bolta hai — aur ek mama jo sach jaanta hai, par chup rehta hai. |
 | P1C06S13 | INT. INDRAPRASTHA — NIGHT — THE INVITATION | 1:30 | LOC_INDRAPRASTHA_HALL | VID_B YUD_D BHM_D ARJ_D DRP_B | 2.52.11–16 | (chapter end) "Main lalkaar se kabhi peechhe nahi hat-ta" — aur ek maut ka nagaada. |
 
-## P1C07 · द्यूत — भाग १, अध्याय ७ (≈165:05 – 193:50) · PART I CLIMAX — 28:45 · 292 clips (156 auto alt-takes)
+## P1C07 · द्यूत — भाग १, अध्याय ७ (≈167:35 – 196:20) · PART I CLIMAX — 28:45 · 292 clips (156 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -486,11 +494,11 @@
 | Item | Count | Minutes |
 |---|---|---|
 | ELM | 4 | 3:25 |
-| FLOW | 237 | 401:30 |
+| FLOW | 238 | 404:00 |
 | SIL | 10 | 0:00 |
 | THEME-FLOW | 17 | 46:00 |
 | TRAILER-FLOW | 7 | 2:45 |
 | TRAILER-SIL | 4 | 0:00 |
 | ElevenLabs SFX defined (of which seamless loops) | 145 (46) | — |
 | Voices defined (VOX) | 117 | — |
-| Dialogue + narration lines | 1491 | 194,703 characters for TTS/STS |
+| Dialogue + narration lines | 1517 | 197,083 characters for TTS/STS |

@@ -57,8 +57,8 @@
 | LOC_BAKA_FOREST | बक का वन | P1 | Baka's forest (*bakavana*, 1.152.17): a dark forest of great trees near Ekacakrā, where a man-eater lives; later its trees are torn up and broken (1.151.16, 20) | day |
 | LOC_GANGA_NIGHT | रात्रि में गंगा | P1 | the Gaṅgā at night: a lonely, lovely reach of the river, dark water, a forested bank (1.158.4, 13) | night; before dawn |
 | LOC_POTTER_HUT | कुम्हार की शाला | P1 | a potter's workshop (*śālā*, 1.176.6) with a wheel, clay pots, a hearth | day; afternoon; night |
-| LOC_KHANDAVAPRASTHA | खांडवप्रस्थ → इंद्रप्रस्थ | P1 | a barren plain at the edge of an immense dark forest, later rising into Indraprastha: brick ramparts, moat, timber halls | day; construction time-lapse |
-| LOC_INDRAPRASTHA_HALL | पांडव-सभा (इंद्रप्रस्थ) | P1 | the Pāṇḍavas' first hall and armoury: timber, lamps, weapons on racks | night |
+| LOC_KHANDAVAPRASTHA | खांडवप्रस्थ → इंद्रप्रस्थ | P1 | a dense, terrible forest (*ghoraṃ vanam*, 1.199.26), where a holy, auspicious site is cleared and measured (1.199.28), rising into Indraprastha: moats like the sea, a white wall covering the sky, gates like Garuḍa with both wings spread, gate-towers like Mandara, wide well-laid roads, white mansions, gardens, step-wells and lotus lakes (1.199.29–46) | day; the terrible forest; the measuring; the city rising; the finished city |
+| LOC_INDRAPRASTHA_HALL | पांडव-सभा (इंद्रप्रस्थ) | P1 | the Pāṇḍavas' first hall and armoury: timber, lamps, weapons on racks | day; night |
 | LOC_NAGA_PALACE | नागलोक — कौरव्य का प्रासाद | P1 | a palace of shell and wet stone beneath the river, filtered blue light | underwater-lit |
 | LOC_MANALURA | मणलूर | P1,P3 | an eastern-coast city of timber and shell beside the sea past the Mahendra hills | day |
 | LOC_TIRTHA_FORDS | पाँच तीर्थ | P1,P2 | five sacred river fords with crocodiles in the shallows | day |

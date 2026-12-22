@@ -550,12 +550,23 @@ This sequence is an intercut, in this order:
 - **Screenplay:** `../03_Screenplays/1A/A22_Panch_Pati.md` (v1, 22 Dec).
 
 **A23 · Hāstinapura reacts; Indraprastha rises (2:01–2:06)**
-- **HOOK@122:** Vidura: "The Kurus prosper!" The blind king thinks Duryodhana has won her (1.192.16–20). His face is the scene.
-- **The mask slips:** "I praised them only so that Vidura would not read my intent" (1.193.1–2).
-- **HOOK@123:** Karṇa: "Attack now" (AD-18-05). Then the council: Bhīṣma; Droṇa against Karṇa; Vidura: "Where Kṛṣṇa is, there is victory" (AD-18-06 to AD-18-08).
-- **The return and the land:** the return; half the kingdom, Khāṇḍavaprastha (AD-18-09 to AD-18-12).
-- **SET@125 · Indraprastha rises:** a moat like the sea, gates like Garuḍa's wings (1.199.29–49). No Viśvakarman: that is *1987.
-- **Nārada:** he tells Sunda and Upasunda (AD-18-15, a 40-second mirror), then gives the rule. Whoever sees another sitting with Draupadī goes to the forest for twelve years (1.204.26–28). There is no rotation, one year with each husband: that is *2012.
+- **Opening (AD-18-01):** spies tell the kings who won; the kings say "fie on Bhīṣma and Dhṛtarāṣṭra" and go home (1.192.1–8). Duḥśāsana, ashamed: "Fate is supreme… fie on our effort, the Pāṇḍavas are alive!" (1.192.12).
+- **HOOK@122 (AD-18-02):** Vidura: "By luck the Kurus prosper!" The blind king thinks Duryodhana has won her: "What luck! What luck!… ornaments for Draupadī" (1.192.17–20). Then the truth, and his smooth turn: "As Pāṇḍu's sons, so mine, and more" (1.192.22). His face is the scene.
+- **The mask slips (AD-18-03, AD-18-04):** in private, "I do not want to show my face to Vidura; so I praise their virtues" (1.193.1–2). Duryodhana's list, with "turn Kṛṣṇā against them: with many husbands it is easy" and "Bhīmasena's death" (1.193.9–10).
+- **HOOK@123 (AD-18-05):** Karṇa: "Their wings have grown… strike before they take root… by valour alone" (1.194.4, 11, 20).
+- **The council (AD-18-06 to AD-18-09):** Bhīṣma: "Give them half sweetly… since I heard of Kuntī I could not look any being in the face" (1.195.8, 14). Karṇa against the elders; Droṇa: "the Kurus will perish" (1.196.13, 28). Vidura: "Where Kṛṣṇa is, there is victory" (1.197.25). Dhṛtarāṣṭra yields: "Go, bring them" (1.198.4).
+- **The return and the land (AD-18-09 to AD-18-12):** at Kāmpilya, Drupada: "Yudhiṣṭhira does not think of their good as Keśava does" (1.199.9). The city "bursts with curiosity": "as if Pāṇḍu has come back from the forest" (1.199.15, 18). "Go to Khāṇḍavaprastha… take half the kingdom" (1.199.24–25); "that terrible forest" (1.199.26).
+- **SET@125 · Indraprastha rises (AD-18-13):** a rite of peace, the city measured with Dvaipāyana (1.199.28); moats like the sea, a wall to the sky, gates like Garuḍa's wings; "it shone like heaven" (1.199.29–35); brāhmaṇas, merchants and craftsmen come (1.199.37–38).
+- **Nārada (AD-18-14 to AD-18-16):** Draupadī greets him and goes (1.200.13–15). "Pāñcālī is the one lawful wife of you all: make a rule" (1.200.17). Sunda and Upasunda as a 10-second shadow-play mirror (1.201–1.204.25): "I first! I first!" (1.204.18). The five make the compact together: whoever sees another sitting with Draupadī lives twelve years in the forest as a brahmacārin (1.204.27–28).
+- **Not CE:** the battle at Kāmpilya (App. I No. 103); "both Draupadī and Duryodhana to be brought" (Ganguli); Vidura goes home (*1957); Bhīṣma's "you are the cause of everything" (*1966–*1967); Gāndhārī's "Pāñcālī is death to my sons" (App. I No. 107); the coronation at Hāstinapura (App. I No. 108); Khāṇḍavaprastha as a "barren plain" or "desert" (Ganguli); Viśvakarman builds Indraprastha and Indra names it (*1987–*1989; App. I Nos. 109–110); "like Amarāvatī" (Ganguli); "Brahmā and Viṣṇu stood unmoved" (*2006); "sister-in-law" (Ganguli); **one year with each husband** (*2012).
+- **Notes from the screenplay (22 Dec):**
+  - Ten scenes, one location each: the kings' camps at Kāmpilya, the Hāstinapura hall (four scenes), Drupada's palace, the city streets, Khāṇḍavaprastha, the Indraprastha hall.
+  - **Old production had no 1.192–1.198:** S41 claimed "CE 1.192–1.199" but showed only Khāṇḍavaprastha. The Hāstinapura reaction is now A23.1–A23.5.
+  - The council's long speeches (Bhīṣma's fame, Karṇa's Ambuvīca, Vidura's list of allies) are cut to one or two lines each and kept whole for the OTT version; in the film, reported speech plays under music.
+  - The Sunda–Upasunda tale shrinks from the planned 40 seconds to about 10 seconds of shadow play; the whole tale stays in the OTT version (and in S13 of the extended list).
+  - The compact is spoken by all five together [DESIGN]: the CE says "they made a compact with one another" (1.204.27).
+  - Production `P1C05` S41–S42 (2:30) become S41–S50 (5:00); the chapter grows by 2:30, so P1C06–P1C07 shift by 2:30. Later P1C05 scenes are renumbered (+8). New cue `MUS_P1C05_P`; `LOC_KHANDAVAPRASTHA` rewritten from the CE.
+- **Screenplay:** `../03_Screenplays/1A/A23_Hastinapura_aur_Indraprastha.md` (v1, 22 Dec).
 
 **A24 · Arjuna's twelve years; Subhadrā (2:06–2:11)**
 - **TURN@126:** "The jackal touches the empty tiger's cave" (1.205.8). The weapons are in the room where Yudhiṣṭhira sits with Kṛṣṇā. "Dharma is greater than the body" (1.205.13–17). He breaks the rule to protect the cows, and goes into exile (AD-19-02).
@@ -830,6 +841,8 @@ These cards are not in the theatrical cut, or appear there only as a mirror.
 | Karṇa strings the bow; "I will not marry a sūta" | Star *1827. In the CE Karṇa, like Śalya, cannot bend it (1.179.4); his moment is the duel | AD-17-20, AD-17-24 |
 | "Mother, we have brought alms"; Kuntī kneading, her back turned | Star *1887. The CE: "Alms!"; Kuntī inside, not looking (1.182.1–2) | AD-17-26 |
 | "The eldest as father-in-law, the younger as brother-in-law" | Star *1929. The CE: one brother each day, and "a virgin again each day" (1.190.13–14) | AD-17-35 |
+| Khāṇḍavaprastha a "barren plain", an "unreclaimed desert" | Ganguli. The CE: "that terrible forest" (1.199.26) | AD-18-12 |
+| Viśvakarman builds Indraprastha; Indra names it | Stars *1987–*1989; App. I Nos. 109–110. The Pāṇḍavas, Kṛṣṇa at their head, measure it with Dvaipāyana (1.199.27–28) | AD-18-13 |
 | A year with each husband | No rotation; only the twelve-year rule | AD-18-16 |
 | Subhadrā drives the chariot | Arjuna forces her onto it | AD-19-11 |
 | Hanumān on the Khāṇḍava banner; "Sudarśana" at Khāṇḍava; Kṛṣṇa as charioteer | An unnamed monkey; the discus is not named; two chariots | AD-21-03, AD-21-06 |

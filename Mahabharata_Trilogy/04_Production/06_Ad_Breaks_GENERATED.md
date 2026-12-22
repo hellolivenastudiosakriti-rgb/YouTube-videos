@@ -1,6 +1,6 @@
 # AD BREAKS — AUTO-GENERATED from `05_Scene_Index_GENERATED.md` (`tools/ad_breaks.py`)
 
-**55 breaks in 25 chapters.** Placed by rule; the Brain strengthens any weak hook in the script pass.
+**56 breaks in 25 chapters.** Placed by rule; the Brain strengthens any weak hook in the script pass.
 
 **YouTube facts (checked 5 Dec 2026):**
 - Mid-rolls are possible only on monetized videos of 8 minutes or more. Every chapter qualifies (17:30–32:15).
@@ -45,14 +45,15 @@
 | 2 | 13:55 | P1C04S13 EXT. HASTINAPURA SQUARES — THE TALK | Shehar ek naam le raha hai — aur woh naam Duryodhana ka nahi. | P1C04S14 INT. DHṚTARĀṢṬRA'S CHAMBER — FATHER AND SON |
 | 3 | 20:55 | P1C04S19 INT. "ŚIVA'S HOUSE", VĀRAṆĀVATA — THE SMELL | "Naam 'Shiv', par ashiv" — deewar se aati chārbi, ghee aur lākh ki gandh. | P1C04S20 INT. THE LAC HOUSE — NIGHT — VIDURA'S DIGGER |
 
-## P1C05 · अग्निकन्या (41:45) — 4 breaks
+## P1C05 · अग्निकन्या (44:15) — 5 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 8:45 | P1C05S09 INT. EKACAKRĀ — DAY TO DUSK — FIVE, AND ONE | "Mere paanch putra hain; unmein se ek jaayega." | P1C05S10 EXT. BAKA'S FOREST — DAY — THE MEAL |
-| 2 | 16:40 | P1C05S19 EXT. GAṄGĀ BANK — BEFORE DAWN — "TĀPATYA" | Gandharva ne kyon roka — aur kyon haara. | P1C05S20 EXT. UTKOCAKA TĪRTHA, DHAUMYA'S ĀŚRAMA — DAY — THE PUROHITA |
-| 3 | 25:35 | P1C05S29 EXT. ARENA — KARṆA AGAINST THE "BRĀHMAṆA" | Do bhai pehli baar aamne-saamne — aur ek doosre ko nahi pehchante. | P1C05S30 INT. POTTER'S WORKSHOP — AFTERNOON — KUNTĪ WAITS |
-| 4 | 33:30 | P1C05S42 INT. PĀṆḌAVA HALL — NIGHT — THE RULE (SHADOW PLAY) | Ek niyam banta hai: Draupadī ke saath baithe bhai ko jo dekhe, woh baarah saal van mein. | P1C05S43 EXT./INT. ARMOURY — NIGHT — ARJUNA'S CHOICE |
+| 1 | 7:35 | P1C05S08 INT. EKACAKRĀ — THE BRAHMIN'S INNER ROOMS — THE TURN | Ek ghar jismein har koi doosre ke badle marna chahta hai; aur ek bachcha ghaas ka tinka uthaata hai. | P1C05S09 INT. EKACAKRĀ — DAY TO DUSK — FIVE, AND ONE |
+| 2 | 15:00 | P1C05S17 EXT. A HALT ON THE ROAD — DUSK — FIVE TIMES | Ek kanya ne paanch baar kaha — "pati do". | P1C05S18 EXT. GAṄGĀ, SOMAŚRAVĀYAṆA TĪRTHA — NIGHT — THE TORCH |
+| 3 | 22:20 | P1C05S26 EXT. ARENA — THE BRĀHMAṆA — ELEVATION #5 | Ek "brāhmaṇ" ne woh dhanush chadha diya jo koi raja nahi chadha saka; lakshya gir gaya. | P1C05S27 EXT. ARENA — THE WHITE GARLAND |
+| 4 | 29:40 | P1C05S36 INT. DRUPADA'S PALACE — DAY — THE WEAPONS; "A LOTUS FROM ONE LAKE TO ANOTHER" | Ek strī ke anek pati? Drupada: "kabhi nahi." | P1C05S37 INT. DRUPADA'S PALACE — DAY — VYĀSA |
+| 5 | 37:30 | P1C05S51 EXT./INT. ARMOURY — NIGHT — ARJUNA'S CHOICE | Ek brāhmaṇ ki gaayein — ya barah saal ka vanvaas? | P1C05S52 MONTAGE — "बारह वर्ष" — ULŪPĪ, CITRĀṄGADĀ, THE FORDS |
 
 ## P1C06 · खांडव और मय-सभा (25:25) — 2 breaks
 
