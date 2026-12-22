@@ -751,14 +751,27 @@ This sequence is an intercut, in this order:
 - **HOOK@172 · Dragged by the hair** (2.60.20–29): "I am in my period; I have one garment." Karṇa laughs aloud (2.60.38).
   - **[BRIDGE] needed:** a CE knot. 2.60.15 brings her to the hall after a message, but 2.60.16–24 has her dragged there. Proposed staging: 2.60.15 is her state as she arrives, dragged. Mark it [BRIDGE].
 - **HOOK@173:** Bhīṣma: "Because dharma is subtle I cannot answer your question properly" (2.60.40). This is the payoff of the film's spine.
-- **HOOK@174:** Bhīma: "Sahadeva, bring fire" (2.61.1–6). Arjuna holds him (2.61.7–9).
-- **HOOK@175:** Vikarṇa: "I hold her not won" (2.61.11–24). Karṇa: "a bandhakī… Duḥśāsana, strip the Pāṇḍavas and Draupadī" (2.61.35–38). The Pāṇḍavas throw off their upper garments (2.61.39).
+- **HOOK@174:** Bhīma: "Sahadeva, bring fire" (2.61.4–6). Arjuna holds him (2.61.7–9).
+- **HOOK@175:** Vikarṇa: "I hold her not won" (2.61.11–24). Karṇa: "a bandhakī… Duḥśāsana, bring the clothes of the Pāṇḍavas, and of Draupadī too" (2.61.35–38). The Pāṇḍavas throw off their upper garments (2.61.39).
 - **SET@177 (10) · The garment:** as it is pulled, another of the same kind appears, many times (2.61.40–41).
   - **The CE names no agent and no prayer.** Keep the image; leave the cause unshown. There is no Kṛṣṇa, no prayer, and no 108 (*0542–*0553).
 - **TURN@178:** Bhīma's blood vow (2.61.43–46). Duḥśāsana sits down, tired and ashamed (2.61.48).
 - **Vidura's appeal** (SA-06-17; Prahlāda is a 20-second mirror).
 - **"Take the slave home"** (2.61.81).
-- Draupadī: "wife of the Pāṇḍavas, sister of Dhṛṣṭadyumna, friend of Vāsudeva" (2.62.10). Bhīṣma: "What a strong man calls dharma is taken as dharma" (2.62.15).
+- Draupadī: "wife of the Pāṇḍavas, sister of Pārṣata (Dhṛṣṭadyumna), friend of Vāsudeva" (2.62.10). Bhīṣma: "As a strong man sees dharma, so it is called dharma" (2.62.15); "Yudhiṣṭhira is the authority" (2.62.21).
+- **Not CE:** "knowing the king's intent" (*0528); *0529–*0530; the members looking down (*0531); condemning Duryodhana in their hearts (*0532); **what Yudhiṣṭhira's messenger said** (*0533); the Pāṇḍavas "bound by truth" (*0534); **"Govinda, dweller in Dvārakā"** (*0535, *0542); "won or not won?" added (*0536, *0539); *0537–*0538; **"that is no assembly where there are no elders"** (*0540); *0541; **her prayer, Kṛṣṇa leaving his bed, Dharma covering her** (*0543–*0550); "by his grace" (*0551); **"108"** (*0552); **garments of many colours** (*0553); the hall praising her, "fie, fie" (*0554–*0555); *0556–*0559; **"wait, Duḥśāsana"** (*0560); *0561–*0566.
+- **Notes from the screenplay (22 Dec):**
+  - Ten scenes, 10:00. 46 spoken lines, 185 pādas checked. [BRIDGE]: 2.60.15 heard at her entry (the knot below). [DESIGN]: Prahlāda's tale as a 20-second shadow play (`STY_INLAY`), as with Jarā in A28.
+  - Vidura answers her question before she asks it: "staked by a king who was no longer his own master" (2.59.4).
+  - "Dharma is subtle" is first Draupadī's word (2.60.31), then Bhīṣma's (2.60.40).
+  - The hair Duḥśāsana drags is the hair sprinkled at the Rājasūya's final bath (2.60.23): a one-bar insert; the bath itself is in A30 (2.42.35).
+  - Draupadī calls on no one. "Cry out to Kṛṣṇa, Jiṣṇu, Hari and Nara" is Duḥśāsana's taunt (2.60.26). She names Kṛṣṇa only as "friend of Vāsudeva" (2.62.10).
+  - Karṇa's "bandhakī" (2.61.35) is the word Bhīma used of gamblers' women a moment before (2.61.1).
+  - The garment: no music, only the cloth; no light, no face (2.61.41). Ganguli's text has the prayer and Dharma (Vulgate stars); the CE does not.
+  - The old production's crowd line "आश्चर्य!" and Draupadī's "कहो — सब सच" were not CE; they are gone.
+  - Yudhiṣṭhira does not answer in 2.62. The kings look at him (2.62.29–30); the camera holds on his silence [DESIGN].
+  - Production `P1C07` S08–S12 (11:30) become S08–S17 (10:00); old S13–S18 become S18–S23; the chapter shrinks by 1:30 (≈170:55 – 201:25). The trailer's question, Yudhiṣṭhira's stillness, the garment shots and Bhīma's vow now point to the new scenes, with words cut from the CE lines.
+- **Screenplay:** `../03_Screenplays/1A/A33_Draupadi_Sabha_Mein.md` (v1, 22 Dec).
 
 **A34 · The thigh; the boons (3:00–3:05)**
 - **HOOK@180:** Karṇa: "choose another husband who won't gamble you away" (2.63.1–5).
@@ -900,8 +913,8 @@ These cards are not in the theatrical cut, or appear there only as a mirror.
 | A19 · AD-17-05 | One pāda of Dhṛṣṭadyumna's naming, *dharmād dyutsaṁbhavād api* (1.155.49b), has no clear sense (added 22 Dec) | **Staged 22 Dec (A19):** not spoken; the line is "धृष्ट होने से, अति-साहसी होने से… यह धृष्टद्युम्न हो" |
 | A21 · AD-17-19 | Virāṭa comes "with his two sons, Śaṅkha and Uttara" (1.177.8); in the Virāṭa Parva Uttara is a youth (4.34), many years later (added 22 Dec) | **Staged 22 Dec (A21):** Dhṛṣṭadyumna says "Virāṭa" only; the sons stay in the OTT version. Decide when 1B's Matsya court is cast |
 | A20 · AD-17-07 | Kuntī takes leave and sets out (1.156.11) before Vyāsa comes "while they live in disguise" (1.157.1); then "they set out north as directed" (1.158.1). The CE does not say where Vyāsa came (added 22 Dec) | **Staged 22 Dec (A20):** the CE order, with Vyāsa at a halt on the road [DESIGN]. Ganguli and *1710–*1711 put him in the house |
-| A33 · SA-06-10 | Brought after a message (2.60.15), yet dragged (2.60.16–24) | 2.60.15 is her state as she arrives, dragged. Mark it [BRIDGE] |
-| A33 · SA-06-15 | The garment multiplies with no named agent | Keep the image; show no cause |
+| A33 · SA-06-10 | Brought after a message (2.60.15), yet dragged (2.60.16–24) | **Staged 22 Dec (A33):** the messenger is sent (2.60.14), unheard; 2.60.15 is spoken as V.O. when she is dragged in and stands before Dhṛtarāṣṭra [BRIDGE]. No event is added. The Captain can still choose another staging |
+| A33 · SA-06-15 | The garment multiplies with no named agent | **Staged 22 Dec (A33):** the image only: the cloth comes away, another of the same kind is on her, again and again; no music, no light, no face, no prayer |
 | A31 · SA-05-05 | Draupadī laughs only in Duryodhana's later claim (2.46.30) | **Staged 22 Dec (A31):** as his memory, in his colour grade, on his word "द्रौपदी"; no face on "कृष्ण" |
 | A25 · AD-20-06 | The names of Draupadī's sons differ inside the CE | Use 1.213.71–82 for the captions in 1A; note the variant |
 
@@ -960,6 +973,12 @@ These cards are not in the theatrical cut, or appear there only as a mirror.
 | The princes stake their clothes, "all but their weapons" | *0525. The CE: their ornaments (2.58.9) | SA-06-04 |
 | Bāhlika, Somadatta and Saṃjaya sweating among the elders | *0527. The CE: Bhīṣma, Droṇa, Kṛpa "and the others" (2.58.39) | SA-06-07 |
 | Kṛṣṇa sends the saris; 108 saris; her prayer | The garment multiplies; no agent is named | SA-06-15 |
+| Dharma covers her with garments of many colours | *0544, *0553 (Ganguli prints it). The CE: "another garment of the same kind" (2.61.41) | SA-06-15 |
+| What Yudhiṣṭhira's messenger told her | *0533. The CE: he sent a messenger she trusts (2.60.14) | SA-06-10 |
+| "That is no assembly where there are no elders" | *0540 (S manuscripts) | SA-06-11 |
+| The hall cries "wonder!" at the garment | Old production. The CE: a terrible uproar (2.61.42) | SA-06-15 |
+| Draupadī: "Speak — all of it, the truth" | Old production (a creative beat). The CE: 2.60.5–7 | SA-06-09 |
+| Vidura called a slave-woman's son in the hall | Old production guardrail. The CE: "Kṣattṛ"; "fie on the Kṣattṛ" (2.59.1; 2.60.1) | SA-06-08 |
 | All four vows in the hall; Draupadī's thigh curse | The thigh vow in the hall; the four vows at the exit | SA-07-02, SA-07-11 |
 | Vyāsa's prophecy at the end | Nārada's | SA-07-15 |
 

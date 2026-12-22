@@ -45,11 +45,11 @@ Paste each block into Google Flow. Attach the listed reference sheets as Ingredi
 **TRL01S03-08** · PULL ← `P1C07S07-02` · screen 1:15.0–1:16.0 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: the elders, aghast
 **TRL01S03-09** · PULL ← `P1C07S07-06` · screen 1:16.0–1:16.5 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: the die, last bounce
 **TRL01S03-10** · PULL ← `P1C07S07-07` · screen 1:16.5–1:18.0 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: "जितम्!" — then hard cut
-**TRL01S03-11** · PULL ← `P1C07S08-03.3` · screen 1:18.0–1:24.0 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: absolutely still; the third take (L05), from "सभा में" to "या मुझे?"
-**TRL01S03-12** · PULL ← `P1C07S08-06` · screen 1:24.0–1:25.5 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: motionless, as if dead
-**TRL01S03-13** · PULL ← `P1C07S12-02` · screen 1:25.5–1:27.0 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: the cloth pulled, faster and faster
-**TRL01S03-14** · PULL ← `P1C07S12-06` · screen 1:27.0–1:28.5 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: the mountain of cloth; he sits down, exhausted
-**TRL01S03-15** · PULL ← `P1C07S12-05.2` · screen 1:28.5–1:34.0 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: the second take (L03), from "यदि युद्ध में" to the end
+**TRL01S03-11** · PULL ← `P1C07S09-06.1` · screen 1:18.0–1:24.0 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: absolutely still; L06, from "सभा में" to "या मुझे?"
+**TRL01S03-12** · PULL ← `P1C07S09-08` · screen 1:24.0–1:25.5 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: motionless, as if lifeless
+**TRL01S03-13** · PULL ← `P1C07S15-02` · screen 1:25.5–1:27.0 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: the cloth pulled, faster and faster
+**TRL01S03-14** · PULL ← `P1C07S15-08` · screen 1:27.0–1:28.5 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: the mountain of cloth; he sits down, exhausted
+**TRL01S03-15** · PULL ← `P1C07S15-06.1` · screen 1:28.5–1:34.0 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: the vow (L04), from "यदि" to the end
 
 ## TRL01S04 · ACT IIb — वन से संधि तक — "SUĪ KĪ NOK" · 0:22
 

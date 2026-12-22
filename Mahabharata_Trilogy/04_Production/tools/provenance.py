@@ -4,7 +4,7 @@
   python3 tools/provenance.py DOWNLOAD_DIR --tool "Google Flow (Veo 3.1)" --plan "<plan name>" [--account "<account label>"]
   python3 tools/provenance.py DOWNLOAD_DIR --tool "Google Flow Music (Lyria 3.5)" --plan "<plan name>"
 
-Name every downloaded file by its ID before you run this (clip: P1C07S08-03.3.mp4, TRL01S08-02.1.mp4;
+Name every downloaded file by its ID before you run this (clip: P1C07S09-06.1.mp4, TRL01S08-02.1.mp4;
 music: MUS_TRL_B.wav, THM_MAIN.wav). For each file the ledger keeps: the exact prompt the project
 compiled for that ID (and its SHA-256), the file's SHA-256, size, the file's time, the tool and the
 plan you were on. Run it on the day you download, keep DOWNLOAD_DIR/ledger.csv with the masters,

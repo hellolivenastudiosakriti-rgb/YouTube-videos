@@ -121,7 +121,7 @@ python3 tools/mbx.py audit --fix   # rewrite PARTS and USED IN from the scripts
   * `T2V` — text only: inlay / divine / wide.
   * `INS` — insert / title.
   * Trailer mein `PULL` (film clip) aur `GFX` (edit mein card).
-* **Trailer line:** `{CE 2.60.7 · VO = P1C07S08 L05}` — text us film-line ka ansh hona chahiye. Compiler jaanchta hai, aur on-camera line ka sahi lip-sync take bhi chunta hai.
+* **Trailer line:** `{CE 2.60.7 · VO = P1C07S09 L06}` — text us film-line ka ansh hona chahiye. Compiler jaanchta hai, aur on-camera line ka sahi lip-sync take bhi chunta hai.
 * Har chapter ke ant mein **NOT-CE guardrails** — kya screen par nahi aana chahiye (popular versions, star passages, Appendix, later tradition).
 
 ## v2 ne v1 (03_Screenplays) mein kya sudhaara — mukhya

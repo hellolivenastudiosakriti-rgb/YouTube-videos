@@ -51,11 +51,11 @@ Har PULL row film ka asli clip hai (SOURCE = film clip ID + take). Trailer ke li
 | 1:15.0–1:16.0 | 1.0 | TRL01S03-08 | `P1C07S07-02` | MS: Bhīṣma, Droṇa and Kṛpa break into sweat · **use:** the elders, aghast | — | SFX_CROWD_GASP |
 | 1:16.0–1:16.5 | 0.5 | TRL01S03-09 | `P1C07S07-06` | ECU on the board: the die, last bounce · **use:** the die, last bounce | — | SFX_DICE_CLACK |
 | 1:16.5–1:18.0 | 1.5 | TRL01S03-10 | `P1C07S07-07` | CU, flushed: he takes up the dice again · **use:** "जितम्!" — then hard cut | L06 SHK_B: जितम्! | SFX_TRL_SUBDROP; MUS_TRL_C hard stop |
-| 1:18.0–1:24.0 | 6.0 | TRL01S03-11 | `P1C07S08-03.3` | MCU — in a single garment, in her period, absolutely still — the questions · **use:** absolutely still; the third take (L05), from "सभा में" to "या मुझे?" | L07 DRP_C: सभा में उस जुआरी से पूछो — पहले तुमने किसे हारा था — स्वयं को, या मुझे? | MUS_TRL_S2 — silence, room tone only |
-| 1:24.0–1:25.5 | 1.5 | TRL01S03-12 | `P1C07S08-06` | CU — motionless, as if dead · **use:** motionless, as if dead | — | silence |
-| 1:25.5–1:27.0 | 1.5 | TRL01S03-13 | `P1C07S12-02` | the same framing, faster each time — the cloth comes away in his hands — and she is still covered by another just like it; again; again; the cloth piles at his feet · **use:** the cloth pulled, faster and faster | — | SFX_CLOTH_DRAG; MUS_TRL_D sarangi cry |
-| 1:27.0–1:28.5 | 1.5 | TRL01S03-14 | `P1C07S12-06` | wide — a mountain of crimson, ochre and ivory cloth; Duḥśāsana, exhausted and ashamed, sits down · **use:** the mountain of cloth; he sits down, exhausted | — | SFX_CLOTH_PILE |
-| 1:28.5–1:34.0 | 5.5 | TRL01S03-15 | `P1C07S12-05.2` | MCU — lips trembling, grinding hand into hand, standing among the kings — Bhīma's oath · **use:** the second take (L03), from "यदि युद्ध में" to the end | L08 BHM_D: यदि युद्ध में इस पापी, कुलकलंक भारत की छाती बलपूर्वक चीरकर मैं इसका रक्त न पीऊँ! | MUS_TRL_D builds; one gigantic drum hit on "पीऊँ" |
+| 1:18.0–1:24.0 | 6.0 | TRL01S03-11 | `P1C07S09-06.1` | MCU, absolutely still — the question · **use:** absolutely still; L06, from "सभा में" to "या मुझे?" | L07 DRP_C: सभा में उस जुआरी से पूछो: …पहले तुमने किसे हारा, अपने को या मुझे? | MUS_TRL_S2 — silence, room tone only |
+| 1:24.0–1:25.5 | 1.5 | TRL01S03-12 | `P1C07S09-08` | CU: motionless, as if lifeless · **use:** motionless, as if lifeless | — | silence |
+| 1:25.5–1:27.0 | 1.5 | TRL01S03-13 | `P1C07S15-02` | the same framing, faster each time: the cloth comes away in his hands, and another of the same kind is on her; again; again · **use:** the cloth pulled, faster and faster | — | SFX_CLOTH_DRAG; MUS_TRL_D sarangi cry |
+| 1:27.0–1:28.5 | 1.5 | TRL01S03-14 | `P1C07S15-08` | wide: a heap of garments in the middle of the hall; Duḥśāsana, tired and ashamed, sits down · **use:** the mountain of cloth; he sits down, exhausted | — | SFX_CLOTH_PILE |
+| 1:28.5–1:34.0 | 5.5 | TRL01S03-15 | `P1C07S15-06.1` | MCU, the vow · **use:** the vow (L04), from "यदि" to the end | L08 BHM_D: यदि युद्ध में इस पापी… की छाती बलपूर्वक चीरकर उसका रक्त न पीऊँ! | MUS_TRL_D builds; one gigantic drum hit on "पीऊँ" |
 
 ## TRL01S04 · ACT IIb — वन से संधि तक — "SUĪ KĪ NOK" · ⏱ 0:22 · MUSIC MUS_TRL_E
 

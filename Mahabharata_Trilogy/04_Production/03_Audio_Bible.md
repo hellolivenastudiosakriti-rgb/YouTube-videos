@@ -115,12 +115,12 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P1C06_J | Śakuni's way | FLOW | THM_SHAKUNI full statement on the road (2.44.18–19); low under the chamber and Kali's door; warped under Duryodhana's memory of the laughter, the tribute and the consecration; the theme returns on "the dice are my arrows" (2.51.3) | 3:47 |
 | MUS_P1C06_K | The invitation | FLOW | almost nothing under the vow (2.52.16); a slow pulse under the journey; one deep bheri as the five walk into the hall at dawn | 0:38 |
 | MUS_P1C07_A | The game | FLOW | THM_SHAKUNI over the bheri pulse, one beat per stake; it thins to a drone under Vidura (S03), stops for the description of Draupadī (S06) and ends on one bheri at the last "won" (S07) | 7:00 |
-| MUS_P1C07_B | Women's quarters | FLOW | tight tension drone | 1:00 |
-| MUS_P1C07_C | The dragging | FLOW | low strings only | 1:00 |
-| MUS_P1C07_D | The question | FLOW | near-silence; sarangi enters only at "धिक्कार" | 2:00 |
-| MUS_P1C07_E | Bhīma, Arjuna, Vikarṇa, Karṇa | FLOW | taut strings, a rising pulse | 1:30 |
-| MUS_P1C07_F | The miracle | SIL | ABSOLUTE SILENCE — room tone only | 0:00 |
-| MUS_P1C07_G | Bhīma's blood-oath | FLOW | a sub-bass swell under his voice, then cut | 0:40 |
+| MUS_P1C07_B | "Let her sweep the house"; the usher (S08–S09) | FLOW | a tight tension drone under Vidura's warning; it follows the usher to her rooms and stops dead in the hall at her question | 2:10 |
+| MUS_P1C07_C | By the hair (S10) | FLOW | low strings only; one bar of chant under the Rājasūya insert; it thins under her words to the elders | 1:30 |
+| MUS_P1C07_D | "Dharma is subtle"; Vidura; "slave or not slave" (S11, S16–S17) | FLOW | near-silence; puppet-theatre strings under Prahlāda's tale (S16) | 2:30 |
+| MUS_P1C07_E | Bhīma, Arjuna, Vikarṇa, Karṇa (S12–S14) | FLOW | taut strings, a rising pulse; it stops on Karṇa's last word | 2:30 |
+| MUS_P1C07_F | The garment (S15) | SIL | ABSOLUTE SILENCE — room tone and the cloth only | 0:00 |
+| MUS_P1C07_G | Bhīma's vow (S15) | FLOW | a sub-bass swell under his voice, then cut | 0:30 |
 | MUS_P1C07_H | The jackal and the boons | FLOW | THM_DRAUPADI full payoff, orchestra rises once under "लोभ धर्म का नाश करता है" | 2:00 |
 | MUS_P1C07_I | Anudyūta | FLOW | the bheri pulse returns, colder | 1:00 |
 | MUS_P1C07_J | The four vows | FLOW | THM_MAIN erupts — then cut dead | 1:30 |

@@ -63,13 +63,13 @@
 | 2 | 15:00 | P1C06S24 EXT./INT. GIRIVRAJA — DAY — "BY NO DOOR" | Jarāsaṃdha: "सच कहो, कौन हो तुम?" — Kṛṣṇa: "शत्रु के घर में बिना द्वार…" | P1C06S25 INT. JARĀSAṂDHA'S HALL — DAY — "THE SLAUGHTER OF MEN HAS NEVER BEEN SEEN" |
 | 3 | 22:49 | P1C06S40 EXT. THE RĀJASŪYA GROUND — DAY — "THE THIRD NATURE"; AMBĀ; THE HAṂSA | Śiśupāla: "हंस की तरह तुम भी अब अपने ही जाति-बंधुओं से वध पाओगे।" | P1C06S41 EXT. THE RĀJASŪYA GROUND → SHADOW PLAY — THREE EYES, FOUR ARMS |
 
-## P1C07 · द्यूत (32:00) — 3 breaks
+## P1C07 · द्यूत (30:30) — 3 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 8:45 | P1C07S08 INT. WOMEN'S QUARTERS — "पहले किसे हारा?" | Ek sevak jo sher ki maand mein kutte ki tarah ghusta hai — aur ek prashn lekar lautta hai. | P1C07S09 INT. CORRIDOR → HALL — THE DRAGGING |
-| 2 | 16:00 | P1C07S11 INT. HALL — BROTHERS, AND ONE KAURAVA | Ek Kaurava khada hota hai — aur Karṇa woh kehta hai jo use hamesha ke liye daagdaar kar dega. | P1C07S12 INT. HALL — THE MIRACLE — ABSOLUTE SILENCE |
-| 3 | 24:45 | P1C07S15 EXT. ROAD / INT. HALL — NIGHT — ANUDYŪTA | Ghar ka raasta aadha taya — aur ek sawaar peeche se aata hai. | P1C07S16 INT. HALL — THE FOUR VOWS — ELEVATION #8 |
+| 1 | 7:55 | P1C07S08 INT. THE DYŪTA SABHĀ — DAY — "LET HER SWEEP THE HOUSE" | Duryodhana: "वह घर बुहारे" — aur Vidura: "कृष्णा दासी नहीं बनी है।" | P1C07S09 INT. THE DYŪTA SABHĀ → WOMEN'S QUARTERS — DAY — "WHOM DID YOU LOSE FIRST?" |
+| 2 | 15:25 | P1C07S15 INT. THE DYŪTA SABHĀ — DAY — THE GARMENT | Woh kisi ko nahi pukaarti. CE koi kaaran nahi deta — vastra bas aata rehta hai. | P1C07S16 INT. THE DYŪTA SABHĀ — DAY — VIDURA: "HALF THE FRUIT OF THE LIE" |
+| 3 | 23:15 | P1C07S20 EXT. ROAD / INT. HALL — NIGHT — ANUDYŪTA | Ghar ka raasta aadha taya — aur ek sawaar peeche se aata hai. | P1C07S21 INT. HALL — THE FOUR VOWS — ELEVATION #8 |
 
 ## P2C01 · किर्मीर (17:30) — 1 break
 

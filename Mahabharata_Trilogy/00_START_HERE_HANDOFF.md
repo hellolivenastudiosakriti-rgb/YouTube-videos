@@ -87,7 +87,9 @@
 
 38. **A32 likha gaya (22 Dec):** pehla dyūta (`03_Screenplays/1A/A32_Pehla_Dyuta.md`). Yudhiṣṭhira: "द्यूत छल है, पाप है…" (2.53.2); Śakuni: "…खेल से लौट जाओ, यदि तुम्हें डर है" (2.53.12); vrat (2.53.13); Duryodhana: "…मेरी ओर से यह खेलेगा: शकुनि, मेरे मामा" (2.53.15, HOOK@163); "एक के लिए दूसरे का खेलना मुझे विषम लगता है" (2.53.16). Das daanv, har ek par "जितम्"; V.O. "यह सुनकर, ठान चुका, छल का सहारा लिए…" (2.54.7). Vidura: siyaar (2.55.2), "इस कौए के बदले… मोरों को" (2.55.9), "जहाँ से शकुनि आया है, वहीं चला जाए" (2.56.10, HOOK@165); Duryodhana: "…कुलटा स्त्री छोड़ ही जाती है" (2.57.12); Vidura: "…अप्रिय, किंतु हितकारी बात का कहने वाला और सुनने वाला दुर्लभ है" (2.57.17). Nagar-janapad-bhoomi (2.58.7); Nakula, Sahadeva, Arjuna "नाव की तरह", Bhīma, khud (2.58.11–27, HOOK@167); "यह तुमने सबसे बड़ा पाप किया…" (2.58.29); "कृष्णा पांचाली को दाँव पर लगाओ…" (2.58.31); Draupadī ka varnan (2.58.32–37, TURN@169); "धिक्! धिक्!"; "क्या जीता? क्या जीता?" (2.58.41); "जितम्!" (2.58.43). 7 scene, 7:00, 39 lines, 135 pāda. Naya extra `X_GAMBLER`. Production `P1C07` S01 (3:45) → S01–S07 (7:00); purane S02–S12 ab S08–S18; P1C07 ab ≈170:55 – 202:55. Trailer ke dice, "जितम्", "…स्वयं", "प्रिय देवी", "ऐसी ही पांचाली से", "क्या जीता?" aur aakhri "जितम्!" ab naye shots aur CE lines se.
 
-**Agla kadam:** A33 (Draupadī sabha mein; Sabhā 2.59–2.62; 2:50–3:00). Story Design: HOOK@170 … SET@177 (vastra), TURN@178; cards SA-06-08..SA-06-19. Production mein yeh `P1C07` S08–S12 (11:30; 2.60.1–2.61.50) ki jagah lega. 2.59 ("bring her to sweep") aur 2.61.51–2.62 (Vidura ki Prahlāda-Sudhanvan katha, Draupadī ka "Pāṇḍavon ki patni, Dhṛṣṭadyumna ki behen, Vāsudeva ki sakhi") ka abhi koi production scene nahi. Trailer TRL01S03 shots 11–15 (S08, S12) badlenge. Phir A34… film ke order mein.
+39. **A33 likha gaya (22 Dec):** Draupadī sabha mein (`03_Screenplays/1A/A33_Draupadi_Sabha_Mein.md`). Duryodhana: "…वह घर बुहारे…" (2.59.1, HOOK@170); Vidura: "कृष्णा दासी नहीं बनी है… जो राजा अपना स्वामी नहीं रहा था, उसने इसे दाँव पर रखा" (2.59.4), "तूँबियाँ डूब रही हैं, पत्थर तैर रहे हैं…" (2.59.11). Prātikāmin "सिंहों की माँद में कुत्ते की तरह" (2.60.3); Draupadī: "…पहले तुमने किसे हारा, अपने को या मुझे?" (2.60.7, HOOK@171); Yudhiṣṭhira "मानो प्राणहीन" (2.60.9). Duḥśāsana baalon se (2.60.20–27, HOOK@172); Rājasūya ke baal (2.60.23); "आज मैं रजस्वला हूँ…" (2.60.25); 2.60.15 ki gaanth: uske shabd uske ghaseet kar laaye jaane par [BRIDGE]. Bhīṣma: "धर्म की सूक्ष्मता के कारण…" (2.60.40–41, HOOK@173); Bhīma: "सहदेव, आग ला" (2.61.6, HOOK@174); Arjuna (2.61.7, 9); Vikarṇa: "…मैं इसे जीती हुई नहीं मानता" (2.61.24, HOOK@175); Karṇa: "…द्रौपदी के भी वस्त्र ले आओ" (2.61.38). Vastra: "उसी रूप का दूसरा वस्त्र बार-बार प्रकट होता रहा" (2.61.41, SET@177): koi prārthanā, Kṛṣṇa, Dharma, roshni nahi. Bhīma ki pratigya (2.61.44–46, TURN@178); vastron ka dher (2.61.48). Vidura: "…झूठ बोलने के फल का आधा भागी होता है" (2.61.56); Prahlāda-Sudhanvan chhaaya-naatya mein (2.61.58–80); Karṇa: "कृष्णा दासी को घर ले जाओ" (2.61.81). Draupadī: "…वासुदेव की सखी…" (2.62.10); Bhīṣma: "बलवान पुरुष लोक में धर्म को जैसा देखता है…" (2.62.15), "युधिष्ठिर ही इस प्रश्न में प्रमाण हैं" (2.62.21). 10 scene, 10:00, 46 lines, 185 pāda. Koi naya look nahi. Production `P1C07` S08–S12 (11:30) → S08–S17 (10:00); purane S13–S18 ab S18–S23; P1C07 ab ≈170:55 – 201:25. Trailer ka prashn, Yudhiṣṭhira ki chuppi, vastra aur Bhīma ki pratigya ab naye shots aur CE lines se. Purane production ka "आश्चर्य!" aur "कहो — सब सच" CE nahi the, hata diye.
+
+**Agla kadam:** A34 (jaangh; vardaan; Sabhā 2.63–2.64; 3:00–3:05). Story Design: HOOK@180 (Karṇa: "doosra pati chuno"), SET@181 (Duryodhana ki baayin jaangh; Bhīma ki pratigya), HOOK@182 (Vidura; Arjuna; siyaar), QUIET@183 (vardaan), HOOK@184 (Karṇa: "naav"); cards SA-07-01..SA-07-07. Production mein yeh `P1C07` S18–S19 (4:30; 2.63.8–36) ki jagah lega. Phir A35… film ke order mein.
 
 **आपकी तरफ़ से अभी बाकी:**
 - CE की उलझनें (दोनों Story Design फ़ाइलों का सेक्शन 7)।
@@ -216,7 +218,7 @@ The full trailer scene list for both films is in the private file `past_decision
 2. ⏭ Gemini reconciliation — **skipped** (19 Dec). Gemini only reviews drafts.
 3. ✅ Design registers (19 Dec).
 4. ✅ Story Design Document 1A/1B with a beat/drop map (19 Dec).
-5. ▶ **Screenplay:** Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. **A01–A32 are written** (19–22 Dec): 1A from 0:00 to 2:50, the whole first half, A17–A26 (the whole Ādi Parva) and A27–A32 (the Sabhā: Maya's hall, Jarāsaṃdha, the four quarters, Śiśupāla, the hall of illusions and the plot, the first game). The Captain locked the register (see 3.7). Next: A33, A34… in film order.
+5. ▶ **Screenplay:** Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. **A01–A33 are written** (19–22 Dec): 1A from 0:00 to 3:00, the whole first half, A17–A26 (the whole Ādi Parva) and A27–A33 (the Sabhā: Maya's hall, Jarāsaṃdha, the four quarters, Śiśupāla, the hall of illusions and the plot, the first game, Draupadī in the hall). The Captain locked the register (see 3.7). Next: A34, A35… in film order.
 6. Fact-check index, then the QR verification video.
 7. Trailer script v1, second by second.
 
@@ -262,14 +264,14 @@ The full trailer scene list for both films is in the private file `past_decision
 | Scene spines, 716 cards, every verse covered | `01_Research/04_Scene_Spine_P01-04/` + `check_coverage.py` | Done |
 | Design registers: characters and ages, props/chariots/banners, sets, creatures, reusable kits, generated reuse lists | `05_Design_Registers_P01-04/` + `tools/build_registers.py` | Done |
 | Story Design Document 1A/1B: sequences, beat/drop maps, characters, mirrors, series tables, CE knots, not-shown lists | `06_Story_Design_P01-04/` + `tools/check_story.py` | Done |
-| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **Started:** A01–A32 (0:00–2:50: the first half, then A17–A32) |
+| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **Started:** A01–A33 (0:00–3:00: the first half, then A17–A33) |
 
 ### 5. Next step: the screenplay
 
 The Story Design Documents are done, and the Captain confirmed the lengths and the long Nala and Rāma mirrors (19 Dec 2026). A04 was written first as the tone sample; then A01, A02, A03, A05, A06, A07, A08, A09, A10, A11, A12, A13, A14, A15, A16, A17, A18, A19, A20, A21, A22, A23, A24 and A25. 1A is written from 0:00 to 2:13 (the INTERVAL, then A17–A18).
 
 1. **The tone is locked** (3.7): register B, and the one Sanskrit line is the vow.
-2. **Write the rest of 1A in film order:** A33, A34… One file per sequence, in the same shape as A01–A32:
+2. **Write the rest of 1A in film order:** A34, A35… One file per sequence, in the same shape as A01–A33:
    - the screenplay;
    - a table showing where each verse of its range is used;
    - the fact-check index of its spoken lines;
@@ -551,7 +553,15 @@ done
    - **Hard verses:** 2.56.6 has no sure sense. Keep it in ACTION, marked uncertain, and do not quote Ganguli for it (he follows another reading). The same for *ākṣepeṇa* (2.58.30): a throw or a taunt.
    - **A refrain line is one pāda:** Śakuni's "जितम्" is cited as the c-pāda of the refrain (2.53.25c and so on), not the whole half-line, since the rest is the narrator's.
    - **Register words:** "mace-bearers" in a description counts as a prop; write *gadā*. "Jewel-spread board" is not CE: the hall is spread with jewels (2.45.47).
-   - **For A33:** `P1C07` S08–S12 (old S02–S06) hold 2.60.1–2.61.50. Check their lines and TRL01S03 shots 11–15 (L07, L08) against the CE. 2.59 and 2.61.51–2.62 have no production scene yet. The CE knot at 2.60.15 (she comes after a message, then is dragged) is marked [BRIDGE] in the Story Design.
+   - **For A33 (done 22 Dec):** `P1C07` S08–S12 (old S02–S06) held 2.60.1–2.61.50. Check their lines and TRL01S03 shots 11–15 (L07, L08) against the CE. 2.59 and 2.61.51–2.62 have no production scene yet. The CE knot at 2.60.15 (she comes after a message, then is dragged) is marked [BRIDGE] in the Story Design.
+40. **More from A33 (22 Dec):**
+   - **A knot can be staged without adding an event:** 2.60.15 brings her to the hall before Duḥśāsana goes for her (2.60.19). Show the messenger sent (2.60.14) but not heard, and speak 2.60.15 when she is dragged in. Mark it [BRIDGE] and record it in the knot table as "Staged", open to the Captain.
+   - **A taunt is not a prayer:** "cry out to Kṛṣṇa, Jiṣṇu, Hari, Nara" is Duḥśāsana's (2.60.26). Draupadī calls on no one in the CE; her prayers are stars (*0535, *0542–*0550). Ganguli prints them (Vulgate), so do not use Ganguli for 2.61.40–42.
+   - **No agent for the garment:** 2.61.41 says only "another garment of the same kind appeared, many times". No light, no face, no music, no number.
+   - **A tale told by a character is his line:** Prahlāda's words (2.61.77–78) are under "vidura uvāca"; Vidura speaks them, over a shadow play (`STY_INLAY`, CAST "—").
+   - **Check old guardrails too:** the P1C07 note "Vidura called a slave-woman's son (2.59)" was not CE; the CE has "Kṣattṛ". Fixed.
+   - **Register words:** "bark" (of dogs) counts as bark cloth; "bows" and "seat" are props too. Write around them.
+   - **For A34:** `P1C07` S18 (thigh, 2.63.8–21) and S19 (jackal and boons, 2.63.22–36) hold A34's range; 2.63.1–7 and 2.64 have no scene yet. Check their lines against the CE (the crown trampled and the other vows are not CE, *0568, App. I No. 38).
 
 ### 9. Private files (not in this public repo)
 

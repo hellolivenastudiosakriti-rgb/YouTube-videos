@@ -40,7 +40,7 @@ python3 tools/mbh.py star 2 544        # star passage 2.544*
 * `{CE 6.15.1, 6.15.4, 6.15.72}` = kai shlok.
 * Gītā = CE **6.23–6.40**. Gītā ka adhyāya n = CE 6.(22+n), shlok-sankhya wahi — jaise Gītā 11.32 = CE 6.33.32.
 * `{CREATIVE — …}` = film ka apna jod (koi tathya nahi badalta). `NOT CE` = jo popular hai par CE mein nahi — screen par mana.
-* **Trailer:** `{CE … · VO = P1C07S08 L05}` = shlok + film ki woh line jisse trailer ka shabd kaata gaya.
+* **Trailer:** `{CE … · VO = P1C07S09 L06}` = shlok + film ki woh line jisse trailer ka shabd kaata gaya.
 * Star passage `2.544*` aur Appendix I ki koi bhi baat **constituted text nahi** — isliye guardrails mein "NOT CE".
 
 ## 6. Aur kuch use nahi hua

@@ -102,7 +102,7 @@ Table columns: `SEC` `=` = film clip ki lambai · `MODE` `PULL` film clip / `GFX
 ## TRL01S03 · ACT II — सभा — "जितम्" · ⏱ 0:35
 - **LOC:** = (film clips)
 - **CAST:** = (film clips)
-- **CE:** 2.51.3; 2.53.25; 2.58.27, 2.58.31, 2.58.37, 2.58.43; 2.60.7; 2.61.40–41 (image only); 2.61.45–46
+- **CE:** 2.51.3; 2.53.25; 2.58.27, 2.58.31, 2.58.37, 2.58.43; 2.60.7; 2.60.9 (image only); 2.61.40–41, 2.61.48 (image only); 2.61.46
 - **HOOK:** Paase ki taal tez hoti jaati hai — "jitam… jitam… jitam!" — aur phir ek aurat ka sawaal poori sabha ko chup kara deta hai.
 - **MUSIC:** MUS_TRL_C → MUS_TRL_S2 (1:18–1:25.5) → MUS_TRL_D
 - **SFX:** SFX_DICE_RATTLE, SFX_DICE_CLACK, SFX_CROWD_GASP, SFX_CLOTH_DRAG, SFX_CLOTH_PILE, SFX_TRL_BRAAM, SFX_TRL_SUBDROP, SFX_TRL_WHOOSH
@@ -120,11 +120,11 @@ Table columns: `SEC` `=` = film clip ki lambai · `MODE` `PULL` film clip / `GFX
 | 08 | = | PULL | = | the elders, aghast | — | — | SFX_CROWD_GASP | 1:15.0–1:16.0 | P1C07S07-02 |
 | 09 | = | PULL | = | the die, last bounce | — | — | SFX_DICE_CLACK | 1:16.0–1:16.5 | P1C07S07-06 |
 | 10 | = | PULL | = | "जितम्!" — then hard cut | — | L06 | SFX_TRL_SUBDROP; MUS_TRL_C hard stop | 1:16.5–1:18.0 | P1C07S07-07 |
-| 11 | = | PULL | = | absolutely still; the third take (L05), from "सभा में" to "या मुझे?" | — | L07 | MUS_TRL_S2 — silence, room tone only | 1:18.0–1:24.0 | P1C07S08-03 |
-| 12 | = | PULL | = | motionless, as if dead | — | — | silence | 1:24.0–1:25.5 | P1C07S08-06 |
-| 13 | = | PULL | = | the cloth pulled, faster and faster | — | — | SFX_CLOTH_DRAG; MUS_TRL_D sarangi cry | 1:25.5–1:27.0 | P1C07S12-02 |
-| 14 | = | PULL | = | the mountain of cloth; he sits down, exhausted | — | — | SFX_CLOTH_PILE | 1:27.0–1:28.5 | P1C07S12-06 |
-| 15 | = | PULL | = | the second take (L03), from "यदि युद्ध में" to the end | — | L08 | MUS_TRL_D builds; one gigantic drum hit on "पीऊँ" | 1:28.5–1:34.0 | P1C07S12-05 |
+| 11 | = | PULL | = | absolutely still; L06, from "सभा में" to "या मुझे?" | — | L07 | MUS_TRL_S2 — silence, room tone only | 1:18.0–1:24.0 | P1C07S09-06 |
+| 12 | = | PULL | = | motionless, as if lifeless | — | — | silence | 1:24.0–1:25.5 | P1C07S09-08 |
+| 13 | = | PULL | = | the cloth pulled, faster and faster | — | — | SFX_CLOTH_DRAG; MUS_TRL_D sarangi cry | 1:25.5–1:27.0 | P1C07S15-02 |
+| 14 | = | PULL | = | the mountain of cloth; he sits down, exhausted | — | — | SFX_CLOTH_PILE | 1:27.0–1:28.5 | P1C07S15-08 |
+| 15 | = | PULL | = | the vow (L04), from "यदि" to the end | — | L08 | MUS_TRL_D builds; one gigantic drum hit on "पीऊँ" | 1:28.5–1:34.0 | P1C07S15-06 |
 
 **DIALOGUE**
 - L01 · SHK_B · VOX_11 · [soft, amused] दाँवों को मेरे धनुष जानो, पासों को मेरे बाण। {CE 2.51.3 · VO = P1C06S50 L02}
@@ -133,8 +133,8 @@ Table columns: `SEC` `=` = film clip ki lambai · `MODE` `PULL` film clip / `GFX
 - L04 · SHK_B · VOX_11 · [silk] तुम्हारी प्रिय देवी अभी बची है… {CE 2.58.31 · VO = P1C07S06 L01}
 - L05 · YUD_D · VOX_05 · ऐसी ही पांचाली से… लो, सौबल, मैं दाँव खेलता हूँ। {CE 2.58.37 · VO = P1C07S06 L03}
 - L06 · SHK_B · VOX_11 · [almost a whisper] जितम्! {CE 2.58.43c · VO = P1C07S07 L05}
-- L07 · DRP_C · VOX_12 · [blade] सभा में उस जुआरी से पूछो — पहले तुमने किसे हारा था — स्वयं को, या मुझे? {CE 2.60.7 · VO = P1C07S08 L05}
-- L08 · BHM_D · VOX_06 · [each word a hammer] यदि युद्ध में इस पापी, कुलकलंक भारत की छाती बलपूर्वक चीरकर मैं इसका रक्त न पीऊँ! {CE 2.61.45–46 · VO = P1C07S12 L03}
+- L07 · DRP_C · VOX_12 · [blade] सभा में उस जुआरी से पूछो: …पहले तुमने किसे हारा, अपने को या मुझे? {CE 2.60.7 · VO = P1C07S09 L06}
+- L08 · BHM_D · VOX_06 · [each word a hammer] यदि युद्ध में इस पापी… की छाती बलपूर्वक चीरकर उसका रक्त न पीऊँ! {CE 2.61.46 · VO = P1C07S15 L04}
 
 **SUBTITLES**
 - L01 · EN · Without a war, all his fortune is yours.
@@ -144,7 +144,7 @@ Table columns: `SEC` `=` = film clip ki lambai · `MODE` `PULL` film clip / `GFX
 - L05 · EN · Such is Panchali — and her I stake, Saubala.
 - L06 · EN · Won!
 - L07 · EN · Ask that gambler in the hall: whom did you lose first — yourself, or me?
-- L08 · EN · …if in battle I do not tear open the chest of this sinner, this disgrace of the Bharatas — and drink his blood!
+- L08 · EN · …if in battle I do not tear open the chest of this sinner by force, and drink his blood!
 
 ---
 

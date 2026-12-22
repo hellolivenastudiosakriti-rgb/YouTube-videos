@@ -485,64 +485,88 @@ SA-06-09 · Title · TAG · CE ref
 - Film: A32.7.
 
 **SA-06-08 · "Bring her to sweep"** · `MAIN` · CE 2.59
-- Lines (CE): Duryodhana: "Bring Draupadī to sweep the house."
-- Lines (CE): Vidura: "She was staked by a king who was no longer his own master" (2.59.4).
+- Lines (CE): Duryodhana: "Come, Kṣattṛ, bring Draupadī, the dear and honoured wife of the Pāṇḍavas. Let her sweep the house; let her go quickly; let our delight be with the slave-women" (2.59.1).
+- Lines (CE): Vidura: "On your head are snakes of great venom; do not anger them, fool; do not go to Yama's house" (2.59.3). "Kṛṣṇā has not become a slave, Bhārata; in my view she was staked by a king who was no longer his own master" (2.59.4). "Gourds sink, stones float, boats are for ever lost on the water: the foolish king, Dhṛtarāṣṭra's son, does not hear my wholesome words" (2.59.11).
+- Vidura also says: you hang over a cliff, a deer angering tigers (2.59.2); the bamboo that fruits for its own death; harsh words; the goat that dug up, with its hooves, the knife that cut its own throat (2.59.5–8, the CE reading); men like dogs always speak so (2.59.9, a hard reading); the door of hell (2.59.10); the end of the Kurus (2.59.12).
+- Film: A33.1.
 
 **SA-06-09 · "Whom did you lose first?"** · `MAIN` · CE 2.60.1–13
-- The usher Prātikāmin goes (2.60.1–4).
-- Lines (CE): Draupadī: "Which prince stakes his wife?… Go to the hall and ask the gambler: whom did you lose first — yourself or me?" (2.60.5–7).
-- Yudhiṣṭhira sits as if lifeless and does not answer (2.60.8–9). Lines (CE): Duryodhana: "Let her come here and ask it herself" (2.60.10).
-- Lines (CE): the usher, frightened, goes back: "The courtiers summon you, princess; I think the end of the Kauravas has come. A small man does not guard his fortune, since you are coming to the hall" (2.60.11–12). Draupadī: "So the Ordainer has decreed… dharma alone is highest; guarded, it will bring us peace" (2.60.13).
+- Duryodhana: "Fie on the Kṣattṛ"; he sends the usher (2.60.1–2). Lines (CE): "You, Prātikāmin, bring Draupadī; you have no fear of the Pāṇḍavas" (2.60.2ab).
+- Narration (CE): "Entering like a dog into a lions' den, he came to the queen of the Pāṇḍavas" (2.60.3cd).
+- Lines (CE): the usher: "Yudhiṣṭhira being drunk with the madness of dice, Draupadī, Duryodhana has won you" (2.60.4ab). Draupadī: "How can you say this? What prince would play with his wife as the stake?" (2.60.5ab). The usher: "First that king staked his brothers, then himself, then you, princess" (2.60.6cd).
+- Lines (CE): Draupadī: "Go, son of a sūta, go to the hall and ask the gambler: Bhārata, whom did you lose first, yourself or me? Come back when you know this, then take me" (2.60.7).
+- In the hall the usher asks: whose master were you when you lost us? (2.60.8). Narration (CE): "Yudhiṣṭhira became motionless, as if lifeless; he gave the sūta no answer, good or bad" (2.60.9).
+- Lines (CE): Duryodhana: "Let Kṛṣṇā Pāñcālī come here and ask this question herself" (2.60.10ab).
+- The usher goes back afraid: "I think the end of the Kauravas has come" (2.60.11–12). Draupadī: "So the Ordainer has decreed… dharma alone is highest; guarded, it will bring us peace" (2.60.13).
+- ⚠ Not CE: "knowing the king's intent, I will go" (*0528); *0529–*0530; Draupadī sending the usher to ask the members, who look down (*0531).
+- Film: A33.2.
 
 **SA-06-10 · Dragged by the hair** · `MAIN` · CE 2.60.14–39
-- Yudhiṣṭhira sends a messenger she trusts (2.60.14). "In one garment, her waist-cloth low, weeping, in her period, Pāñcālī came to the hall and stood before her father-in-law" (2.60.15).
-- Duryodhana sends Duḥśāsana. Lines (CE): Duḥśāsana: "Come, come, Pāñcālī, you are won" (2.60.20). She runs toward the old king's women; he drags her by the hair (2.60.21–22).
-- Lines (CE): Draupadī: "I am in my period; I have one garment; you cannot take me to the hall" (2.60.25). Duḥśāsana: "Call on Kṛṣṇa, Jiṣṇu, Hari and Nara to save you" (2.60.26); "in your period, in one cloth or naked — you were won at dice and are a slave" (2.60.27).
-- Hair loose, half her garment fallen, she speaks to the elders: "I cannot stand like this before my gurus" (2.60.28–29).
-- Her sidelong glance hurts her husbands more than the lost kingdom (2.60.35–36). Karṇa laughs aloud and applauds (2.60.38).
-- ⚠ Not CE: "That is no assembly where there are no elders" (*0540); "Govinda, dweller in Dvārakā" here (*0535).
-- Film: the CE has a knot. 2.60.15 brings her to the hall after Yudhiṣṭhira's message, yet 2.60.16–24 has Duḥśāsana drag her there from the women's quarters. Decision needed (e.g. 2.60.15 describes her state as she arrives, dragged). Mark the staging [BRIDGE].
+- Yudhiṣṭhira sends a messenger she trusts (2.60.14); his words are not given. Narration (CE): "In one garment, her waist-cloth low, weeping, in her period, Pāñcālī came to the hall and stood before her father-in-law" (2.60.15).
+- Lines (CE): Duryodhana: "Bring her right here, Prātikāmin; let the Kurus speak in her presence" (2.60.16cd). The usher, afraid of her anger, asks the hall what to say (2.60.17). Duryodhana: "Duḥśāsana… take hold of Yājñasenī yourself and bring her; what will our helpless rivals do to you?" (2.60.18).
+- Lines (CE): Duḥśāsana: "Come, come, Pāñcālī, you are won, Kṛṣṇā… you were gained by dharma; come to the hall" (2.60.20). She runs toward the old king's women; he seizes her by her long, dark, rippling hair (2.60.21–22).
+- Narration (CE): "The hair that was sprinkled with water made pure by mantras at the final bath of the Rājasūya was dragged by force by Dhṛtarāṣṭra's son" (2.60.23). He drags her as the wind a plantain tree (2.60.24).
+- Lines (CE): Draupadī: "Today I am in my period, and I have one garment on; you cannot take me to the hall, ignoble one" (2.60.25). Duḥśāsana: "Cry out to Kṛṣṇa, Jiṣṇu, Hari and Nara to save you" (2.60.26); "in your period, in one garment, or without any: you were won at dice and made a slave" (2.60.27).
+- Hair loose, half her garment fallen (2.60.28). Lines (CE): Draupadī: "These men in the hall, all learned in the śāstras, like Indra, all in the place of elders: before them I cannot stand like this" (2.60.29). "Dharma is subtle" (2.60.31); "the dharma of the Bhāratas is surely lost" (2.60.30–34).
+- Her sidelong glance hurts her husbands more than the lost kingdom (2.60.35–36). Duḥśāsana: "Slave!" (2.60.37). Karṇa laughs aloud and praises it; Śakuni hails Duḥśāsana; the rest of the hall grieves (2.60.38–39).
+- ⚠ Not CE: the members condemning Duryodhana in their hearts (*0532); what the messenger said (*0533); the Pāṇḍavas "bound by truth" (*0534); "Govinda, dweller in Dvārakā" here (*0535); "answer: won or not won?" (*0536).
+- Film: A33.3. The CE knot: 2.60.15 brings her to the hall after Yudhiṣṭhira's message, yet 2.60.16–24 has Duḥśāsana drag her there from the Pāṇḍavas' quarters. The film speaks 2.60.15 as she is dragged in and stands before Dhṛtarāṣṭra [BRIDGE]; no event is added.
 
 **SA-06-11 · Bhīṣma: "Dharma is subtle"** · `MAIN` · CE 2.60.40–47
-- Lines (CE): Bhīṣma: "Because dharma is subtle I cannot answer your question properly. A man without property cannot stake another's; yet a wife is under her husband" (2.60.40). Yudhiṣṭhira would give up the whole earth but not truth (2.60.41). Śakuni has no equal at dice (2.60.42).
-- Lines (CE): Draupadī: the king was summoned by skilled, wicked cheats, and his pure heart did not see the trick; these Kurus stand in the hall, masters of sons and daughters-in-law — "weigh all my words and answer my question properly" (2.60.43–45).
-- She weeps, looking again and again at her husbands (2.60.46–47).
+- Lines (CE): Bhīṣma: "Because dharma is subtle, fair one, I cannot properly answer this question of yours. One who owns nothing cannot stake another's wealth; but consider that women are under their husbands' control" (2.60.40). "Yudhiṣṭhira would give up the whole rich earth, but would not give up truth; and the Pāṇḍava has said, 'I am won.' So I cannot decide this" (2.60.41). Śakuni has no equal at dice (2.60.42).
+- Draupadī: the king was summoned by skilled, wicked cheats; all of them together won him, and only then did he accept that stake (2.60.43–44). Lines (CE): "And these Kurus stand in the hall, masters of sons and of daughters-in-law: weighing my words too, answer this question of mine properly" (2.60.45).
+- Duḥśāsana's harsh words as she weeps, looking at her husbands; Bhīma's anger (2.60.46–47).
+- ⚠ Not CE: *0537–*0539; "That is no assembly where there are no elders" (*0540, S manuscripts).
+- Film: A33.4.
 
 **SA-06-12 · "Sahadeva, bring fire"** · `MAIN` · CE 2.61.1–10
-- Lines (CE): Bhīma: "Sahadeva, bring fire; I'll burn his arms" (2.61.1–6).
-- Lines (CE): Arjuna: "You never spoke like this before, Bhīma; cruel enemies have surely destroyed your regard for dharma (2.61.7)… The king was challenged by enemies and, remembering the kṣatriya code, played at their will; that is our great glory" (2.61.9).
-- Lines (CE): Bhīma: "… Dhanaṃjaya, I would have burned both his arms together in the blazing fire, by force" (2.61.10).
+- Bhīma: even gamblers do not stake their bandhakīs; all our wealth was taken (2.61.1–3). Lines (CE): "But at that I felt no anger, for you are lord of all of us; but this I think goes too far, that Draupadī is staked… For her sake, king, this anger falls on you. I will burn your arms; Sahadeva, bring fire" (2.61.4, 6).
+- Lines (CE): Arjuna: "Bhīmasena, never before have you spoken such words; surely cruel enemies have destroyed your regard for dharma" (2.61.7). "Challenged by enemies, the king, remembering the kṣatriya's dharma, plays at their will: that is a great glory for us" (2.61.9).
+- Bhīma: "… Dhanaṃjaya, I would burn both his arms together in the blazing fire, by force" (2.61.10; 10ab is a hard reading).
+- Film: A33.5.
 
 **SA-06-13 · Vikarṇa: "I hold her not won"** · `MAIN` · CE 2.61.11–25
-- Lines (CE): Vikarṇa: "Kings, answer what Yājñasenī asked; if we do not, hell comes to us at once" (2.61.12). The four vices of kings; she is wife to all five; she was staked after he had lost himself; it was Śakuni who named her — "I hold her not won" (2.61.11–24).
-- A great roar rises in the hall (2.61.25).
+- Lines (CE): Vikarṇa: "Kings, answer the words Yājñasenī has spoken; by not deciding the matter, hell comes to us at once" (2.61.12).
+- He names the silent elders; the kings say nothing; the four vices of kings (2.61.13–22).
+- Lines (CE): "She belongs to all the Pāṇḍavas alike, blameless; and this stake was made by the Pāṇḍava after he had first been won. And Kṛṣṇā was named by Saubala, who wanted a stake. Weighing all this, I hold her not won" (2.61.23–24).
+- Narration (CE): "Hearing this, a great roar rose from the members of the hall, praising Vikarṇa and condemning Saubala" (2.61.25).
+- Film: A33.6.
 
-**SA-06-14 · Karṇa: "a bandhakī; strip them"** · `MAIN` · CE 2.61.26–39
-- Karṇa, faint with anger (2.61.26). Lines (CE): "You tear yourself apart from sheer childishness, a boy speaking in the hall as if you were an elder (2.61.29). She was named in words and allowed by the Pāṇḍavas (2.61.33). One husband is ordained for a woman by the gods; she has many — a bandhakī (2.61.35). Bringing her to the hall is no wonder, in one garment or even naked (2.61.36). Duḥśāsana, strip the Pāṇḍavas and Draupadī of their clothes" (2.61.38).
-- Hearing it, the Pāṇḍavas throw off their own upper garments and sit (2.61.39).
+**SA-06-14 · Karṇa: "a bandhakī; bring their clothes"** · `MAIN` · CE 2.61.26–39
+- Karṇa, faint with anger (2.61.26): a boy speaking in the hall as if he were an elder (2.61.29); she was named in words and allowed by the Pāṇḍavas (2.61.33).
+- Lines (CE): "One husband for a woman is ordained by the gods; she is subject to many, decided to be a bandhakī. Bringing her to the hall is no wonder, I think; nor that she wears one garment, or even none" (2.61.35–36). All their wealth was won by dharma (2.61.37). "Duḥśāsana, this Vikarṇa is a mere boy who talks like a wise man; bring the clothes of the Pāṇḍavas, and of Draupadī too" (2.61.38).
+- Narration (CE): "Hearing this, all the Pāṇḍavas threw off their upper garments and sat down in the hall" (2.61.39).
+- ⚠ Not CE: *0541.
+- Film: A33.7.
 
 **SA-06-15 · The garment** · `MAIN` · CE 2.61.40–42
-- Duḥśāsana pulls at Draupadī's garment by force in the middle of the hall (2.61.40). As it is pulled, another garment of the same kind appears, many times (2.61.41).
-- ⚠ Not CE: her prayer to Govinda; Kṛṣṇa leaving his seat and coming; "Dharma covered her"; "108 garments"; garments of many colours (*0542–*0553).
-- Film: the CE names no agent and no prayer. Showing Kṛṣṇa or Dharma is staging star text. The film can keep the image and leave the cause unshown.
+- Narration (CE): "Then, king, Duḥśāsana seized Draupadī's garment by force in the middle of the hall and began to pull it off" (2.61.40). "As Draupadī's garment was being pulled, another garment of the same kind appeared, many times" (2.61.41). "Then there arose a terrible uproar from all the kings, seeing that most wonderful thing in the world" (2.61.42).
+- ⚠ Not CE: her prayer to Govinda (*0542, *0545–*0550); Kṛṣṇa hearing her and leaving his bed to come (*0543); "Dharma covered her" (*0544); "by his grace" (*0551); "108 garments" (*0552); garments of many colours (*0553); the kings praising her, "fie, fie" (*0554–*0555).
+- Film: A33.8. The CE names no agent and no prayer. The film keeps the image and shows no cause: no light, no face.
 
 **SA-06-16 · Bhīma's blood vow; Duḥśāsana sits down** · `MAIN` · CE 2.61.43–50
-- Lines (CE): Bhīma: if I do not tear open this man's chest in battle and drink his blood, may I not reach my fathers' world (2.61.43–46).
-- Duḥśāsana, tired and ashamed, sits down (2.61.48).
-- Cries of "fie!" in the hall; "the Kauravas do not answer the question" (2.61.49–50).
+- Lines (CE): Bhīma: "Hear this word of mine, kṣatriyas of the world, never said before by other men, nor will any other say it. If, having said this, I do not do it, may I not reach the world of all my forefathers: if I do not, by force, tear open the chest of this sinner, this low-born, the meanest of the Bhāratas, and drink his blood in battle" (2.61.44–46).
+- The hall honours him (2.61.47). Narration (CE): "When a heap of garments was piled in the middle of the hall, Duḥśāsana, tired and ashamed, sat down" (2.61.48).
+- A hair-raising cry of "fie" (2.61.49). Narration (CE): "'The Kauravyas do not answer this question': so the people there cried out, condemning Dhṛtarāṣṭra" (2.61.50).
+- Film: A33.8.
 
 **SA-06-17 · Vidura: Prahlāda and Sudhanvan** · `EXT` (Vidura's appeal is MAIN) · CE 2.61.51–80
-- Vidura raises his arms and silences the hall. Lines (CE): whoever does not answer a question takes half the sin.
-- His tale: Prahlāda, asked to judge between his son Virocana and Sudhanvan, judges truly against his own son (2.61.52–80).
+- Vidura raises his arms and silences the hall (2.61.51–55). Lines (CE): "Whoever, seeing dharma, comes to the hall and does not answer a question, takes half the fruit of falsehood" (2.61.56).
+- His tale: Virocana and Sudhanvan stake their lives; Prahlāda asks Kaśyapa (the thousand nooses of Varuṇa; half the sin to the chief, a quarter to the doers, a quarter to the silent members, 2.61.70) (2.61.57–76). Lines (CE): Vidura, telling it: "Hearing Kaśyapa's words, Prahlāda said to his son: Sudhanvan is better than you, and Aṅgiras better than I… Virocana, this Sudhanvan is now master of your life" (2.61.77–78). Sudhanvan gives back the son (2.61.79–80).
+- ⚠ Not CE: *0556–*0559.
+- Film: A33.9 (the tale as a short shadow play, `STY_INLAY`).
 
 **SA-06-18 · "Take the slave home"** · `MAIN` · CE 2.61.81–82
-- The kings say nothing. Lines (CE): Karṇa: "Duḥśāsana, take the slave home" (2.61.81).
-- She trembles, ashamed, crying out to the Pāṇḍavas (2.61.82).
+- Narration (CE): "Hearing Vidura's words, the kings said nothing" (2.61.81ab). Lines (CE): Karṇa, to Duḥśāsana: "Take Kṛṣṇā, the slave, home" (2.61.81).
+- She trembles, ashamed, crying out to the Pāṇḍavas; he drags her across the hall (2.61.82).
+- Film: A33.9.
 
-**SA-06-19 · "Wife of the Pāṇḍavas, sister of Dhṛṣṭadyumna, friend of Vāsudeva"** · `MAIN` · CE 2.62
-- Lines (CE): Draupadī: "I have not yet greeted the elders"; "kings saw me only once, at my svayaṃvara"; "wife of the Pāṇḍavas, sister of Dhṛṣṭadyumna, friend of Vāsudeva" (2.62.10).
-- Lines (CE): Bhīṣma: "What a strong man calls dharma is taken as dharma… Yudhiṣṭhira is the authority" (2.62.15, 21).
-- Duryodhana: let the four brothers say he is not their master. Bhīma: "Bound by dharma, held back by Arjuna." The elders: "Forbear."
+**SA-06-19 · "Wife of the Pāṇḍavas, sister of Pārṣata, friend of Vāsudeva"** · `MAIN` · CE 2.62
+- Draupadī: "I have not yet greeted the elders" (2.62.1–3). Lines (CE): "I who was seen by the kings gathered in the arena at the svayaṃvara, and never seen elsewhere before: I am brought to the hall today" (2.62.4). Neither wind nor sun had seen her (2.62.5–9). "How can I, wife of the Pāṇḍavas, sister of Pārṣata (Dhṛṣṭadyumna), a virtuous woman, friend of Vāsudeva, come into an assembly of kings?" (2.62.10). "Say: slave or not slave" (2.62.11–13).
+- Lines (CE): Bhīṣma: "As a strong man sees dharma in the world, so it is declared dharma by others when dharma is in question" (2.62.15). "Yudhiṣṭhira is the authority in this question, I think; whether you are unwon or won, he should say it himself" (2.62.21).
+- The kings say nothing, afraid (2.62.22). Duryodhana: let the four brothers say he is not your master (2.62.23–27). The hall looks to Yudhiṣṭhira (2.62.28–30). Bhīma: "if he thinks himself won, we are won"; bound by dharma, held back by Arjuna (2.62.31–37). The elders: "Forbear" (2.62.38).
+- ⚠ Not CE: "wait, Duḥśāsana" (*0560); *0561–*0566.
+- Film: A33.10.
 
 ---
 
