@@ -159,7 +159,11 @@
 | CH_JARA_HUNTER | जरा (व्याध) | T3 | lean forest hunter, frightened eyes | — | 16.5.20–21 | — |
 | CH_VAJRA | वज्र | T3 | young Yādava prince, Kṛṣṇa's great-grandson | — | 17.1.8–9 | — |
 | CH_DEVADUTA | देवदूत | T3 | messenger of the gods, plain grey-robed guide | — | 18.2 | — |
-| CH_DARUKA | दारुक | T3 | Kṛṣṇa's charioteer: lean, weathered, quiet, utterly steady hands, short Yādava beard | — | 9.61.38; 9.62.29–30, 9.62.70; 16.4.4; 16.5.1–3 | — |
+| CH_DARUKA | दारुक | T3 | Kṛṣṇa's charioteer: lean, weathered, quiet, utterly steady hands, short Yādava beard | — | 3.23.20–27; 9.61.38; 9.62.29–30, 9.62.70; 16.4.4; 16.5.1–3 | VOX_U54 |
+| CH_DHRISHTAKETU | धृष्टकेतु | T3 | the king of Cedi (*cedipa*, 3.13.2; *cedirāṭ*, 3.23.47), a mighty kṣatriya [DESIGN: face] | — | 3.13.2; 3.23.47 | — |
+| CH_KARENUVATI | करेणुवती | T3 | Nakula's wife, a Cedi princess (*caidyāṁ kareṇuvatīṁ nāma*, 1.90.86), Dhṛṣṭaketu's sister (3.23.47) [DESIGN: face] | — | 1.90.86; 3.23.47 | — |
+| CH_VASUDEVA | वसुदेव | T3 | Kṛṣṇa's father, Śūra's son (*śūrasuta*, 3.22.13), old (*vṛddhaṁ pitaram*, 3.22.29) | — | 3.22.13–29 | — |
+| CH_SHALVA_SAUBHA | शाल्व, सौभपति | T3 | Śālva, lord of Saubha (*saubhapati*, 3.17.1), who attacked Dvārakā over Śiśupāla's death (3.15); not the same man as Ambā's Śālva (CH_SHALVA) in the CE's words [DESIGN: face] | — | 3.15–3.23 | — |
 | CH_KALARATRI | कालरात्रि | T3 | the Night of Death seen in dreams: a black-skinned woman, alone, red mouth and red eyes, hair in a single tuft, a faint smile | many arms, protruding tongue, skull garland, blue skin, any weapon but the noose, glow | 10.8.64–67 | — |
 
 
@@ -290,7 +294,7 @@
 | AMK_B | CH_AMBIKA | Rājamātā | ~55 | P1 | single | P1C02 | Dhṛtarāṣṭra's mother, who says "so be it" and goes to the forest (1.119.11); dusky skin as before (1.96.54); white widow's silk, grey in the braid, no ornaments [DESIGN, added 21 Dec: the CE gives no look] |
 | AML_A | CH_AMBALIKA | — | ~18 | P1 | group:GRP_KASHI | P1C02 | bridal silk at Kāśī; white widow's silk at the niyoga |
 | AML_B | CH_AMBALIKA | Kausalyā, Rājamātā | ~50 | P1 | single | P1C02 | Pāṇḍu's mother, named Kausalyā at his funeral (1.117.14; 1.118.23); white widow's silk, grey in the braid, no ornaments [DESIGN, added 20 Dec: the CE gives no look] |
-| SLV_A | CH_SHALVA | — | ~30 | P1,P2 | single | P1C02, P2C01, P2C08 | bronze armour, red cloak |
+| SLV_A | CH_SHALVA | — | ~30 | P1,P2 | single | P1C02, P2C08 | bronze armour, red cloak |
 | VCV_A | CH_VICHITRAVIRYA | — | ~23 | P1 | single | P1C02 | fine white silk, gold diadem, white linen cloth at the mouth |
 | DSI_A | CH_DASI | — | ~20 | P1 | single | P1C02 | Ambikā's jewels over a plain cotton garment |
 | PAN_A | CH_PANDU | Rājā | ~25 | P1 | full | P1C02 | gold diadem, white silk, bow |
@@ -320,7 +324,7 @@
 | DRU_B | CH_DRUPADA | Rājā | ~55 | P1 | full | P1C03–P1C05 | gold diadem, red-gold silk |
 | DRU_C | CH_DRUPADA | Vṛddha (war) | ~85 | P2,P3 | full | P2C07–P2C08, P3C02, P3C04–P3C05 | white beard, armour |
 | DHD_A | CH_DHRISHTADYUMNA | Agnija | ~20 | P1 | full | P1C05–P1C06 | rising from the fire: a diadem, the finest armour, a sword, arrows and a bow [CE 1.155.38]; ash on the skin [DESIGN] |
-| DHD_B | CH_DHRISHTADYUMNA | Senāpati | ~48 | P2,P3 | full | P2C08, P3C04–P3C05, P3C07–P3C08 | bronze armour, sword, commander's banner |
+| DHD_B | CH_DHRISHTADYUMNA | Senāpati | ~48 | P2,P3 | full | P2C01, P2C08, P3C04–P3C05, P3C07–P3C08 | bronze armour, sword, commander's banner |
 | SKH_A | CH_SHIKHANDI | Śikhaṇḍinī → Śikhaṇḍin | ~20 | P2 | single | P2C08 | first a girl's garments, then a warrior's |
 | SKH_B | CH_SHIKHANDI | War | ~45 | P3 | full | P3C03, P3C08 | bronze armour, bow |
 | YAJ_A | CH_YAJA | — | ~60 | P1 | group:GRP_YAJA | P1C05 | bark and white cotton, ash |
@@ -346,8 +350,15 @@
 | VRG_A | CH_VARGA | — | ageless | P1 | single | P1C05 | water-soaked pale silks |
 | SUB_A | CH_SUBHADRA | Kanyā | ~18 | P1 | full | P1C05–P1C06 | festival silk in saffron-red, flower garlands |
 | SUB_B | CH_SUBHADRA | Mātā | ~50 | P3 | full | P3C04, P3C09 | white mourning cotton |
+| SUB_D | CH_SUBHADRA | Rājavadhū | ~25 | P2 | full | P2C01 | royal travelling silk, gold ornaments; she leaves Kāmyaka with Kṛṣṇa (3.23.44) [DESIGN: dress] |
 | SUB_C | CH_SUBHADRA | Gopālikā | ~19 | P1 | full | P1C05 | red silk (*raktakauśeya*, 1.213.17) in a cowherd girl's form (*gopālikāvapuḥ*, 1.213.17): the silk tied short and plain as a cowherd girl wears it, flowers in the hair, no crown [DESIGN] |
+| ABH_B | CH_ABHIMANYU | Bāla | child | P2 | full | P2C01 | a small boy in royal silk, his father's long eyes; lifted into Kṛṣṇa's golden chariot (3.23.44) [DESIGN: the CE gives no age here] |
 | ABH_A | CH_ABHIMANYU | — | 16 | P2,P3 | full | P2C07–P2C08, P3C04, P3C09–P3C10 | bronze-scaled armour, bow, gold earrings; at the wedding white silk |
+| UPB_PRA | CH_PRATIVINDHYA | Bāla | child | P2 | group:GRP_UPAPANDAVA_BALA | P2C01 | the eldest of five small boys, royal silk [DESIGN: the CE gives no age here] |
+| UPB_SUT | CH_SUTASOMA | Bāla | child | P2 | group:GRP_UPAPANDAVA_BALA | P2C01 | a small boy, royal silk [DESIGN] |
+| UPB_SKR | CH_SHRUTAKARMAN | Bāla | child | P2 | group:GRP_UPAPANDAVA_BALA | P2C01 | a small boy, royal silk [DESIGN] |
+| UPB_STN | CH_SHATANIKA | Bāla | child | P2 | group:GRP_UPAPANDAVA_BALA | P2C01 | a small boy, royal silk [DESIGN] |
+| UPB_SSN | CH_SHRUTASENA | Bāla | child | P2 | group:GRP_UPAPANDAVA_BALA | P2C01 | the youngest, a small boy, royal silk [DESIGN] |
 | UPP_PRA | CH_PRATIVINDHYA | — | ~25 | P3 | group:GRP_UPAPANDAVA | P3C07–P3C08, P3C10 | armour, bow |
 | UPP_SUT | CH_SUTASOMA | — | ~24 | P3 | group:GRP_UPAPANDAVA | P3C07–P3C08, P3C10 | armour, mace |
 | UPP_SKR | CH_SHRUTAKARMAN | — | ~23 | P3 | group:GRP_UPAPANDAVA | P3C07–P3C08, P3C10 | armour, bow |
@@ -433,7 +444,11 @@
 | JRH_A | CH_JARA_HUNTER | — | ~35 | P3 | single | P3C10 | hunter's loincloth, bow |
 | VJR_A | CH_VAJRA | — | ~20 | P3 | single | P3C10 | Yādava prince's silks |
 | DVD_A | CH_DEVADUTA | — | ageless | P3 | single | P3C10 | plain grey robes |
-| DRK_A | CH_DARUKA | — | ~45 | P1,P3 | single | P1C06, P3C07, P3C10 | Yādava charioteer's short cotton tunic, leather wrist-guards, a whip |
+| DKT_A | CH_DHRISHTAKETU | — | ~40 | P2 | single | P2C01 | a king's armour and silk [DESIGN] |
+| KRV_A | CH_KARENUVATI | — | ~30 | P2 | single | P2C01 | a princess's travelling silk [DESIGN] |
+| VSD_A | CH_VASUDEVA | Māyā | old | P2 | single | P2C01 | an old king falling through the sky: turban loosened and slipping, garment and hair scattered (3.22.24), arms and legs spread like a falling bird (3.22.27) |
+| SBP_A | CH_SHALVA_SAUBHA | — | ~40 | P2 | single | P2C01 | a king in armour on his flying city, a heavy mace (3.23.36) [DESIGN: armour] |
+| DRK_A | CH_DARUKA | — | ~45 | P1,P2,P3 | single | P1C06, P2C01, P3C07, P3C10 | Yādava charioteer's short cotton tunic, leather wrist-guards, a whip |
 | KLR_A | CH_KALARATRI | — | ageless | P3 | full | P3C08 | red garlands and red unguent, red garments, a noose in one hand; men, horses and elephants bound in her nooses, the dead led behind her with loosened hair |
 
 ---
@@ -446,6 +461,7 @@
 | GRP_GANDHARVA | ANG_A, KMB_A | P1 | gandharva husband and wife beside a painted chariot |
 | GRP_SVAYAMVARA_BRAHMINS | BRO_A, BRY_A | P1 | old and young brahmin in deerskins, front and 3/4 |
 | GRP_EKACHAKRA | EKB_A, EKW_A, EKD_A, EKS_A | P1 | the brahmin family of four: father, mother, daughter and a small son (1.145.19) |
+| GRP_UPAPANDAVA_BALA | UPB_PRA, UPB_SUT, UPB_SKR, UPB_STN, UPB_SSN | P2 | Draupadī's five sons as small boys in a row, each labelled; they leave Kāmyaka with Dhṛṣṭadyumna (3.23.46) [DESIGN: ages] |
 | GRP_UPAPANDAVA | UPP_PRA, UPP_SUT, UPP_SKR, UPP_STN, UPP_SSN | P2,P3 | Draupadī's five sons in a row, each labelled, each resembling his father |
 | GRP_LOKAPALA | YAM_A, VRN_A, KUB_A | P2 | three world-guardians on mountain peaks |
 | GRP_PANCHALA | UTM_A, YDM_A | P3 | two Pāñcāla wheel-guards |

@@ -1,4 +1,4 @@
-# P2C01 · किर्मीर — भाग २, अध्याय १ (≈0:00 – 19:05)
+# P2C01 · किर्मीर — भाग २, अध्याय १ (≈0:00 – 18:35)
 **Logline:** Van ki pehli raat ek rākṣas raasta rokta hai. Sūrya bhojan ka vardaan deta hai. Hastinapura mein Vidura nikaala jaata hai aur Duryodhana apni jaangh par haath maar kar ek aur shaap kama leta hai. Aur van mein Kṛṣṇa aate hain — Draupadī ke aansuon ke saamne ek vachan dene.
 **Chapter hook (end):** Dvaitavana ki shaam — Draupadī Yudhiṣṭhira ki or mudti hai: *"tumhe krodh kyon nahi aata?"*
 
@@ -381,57 +381,154 @@
 
 ---
 
-## P2C01S18 · EXT. KĀMYAKA — DAY — KṚṢṆA AND DRAUPADĪ · ⏱ 3:00
+## P2C01S18 · EXT. KĀMYAKA — DAY — "THE EARTH WILL DRINK THE BLOOD" · ⏱ 0:45
 - **LOC:** LOC_KAMYAKA (day)
-- **CAST:** KRS_B, DRP_D, YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, X_YADAVA
-- **CE:** 3.13 (Draupadī 3.13.110–113; Kṛṣṇa's vow 3.13.114–117)
-- **HOOK:** "Na pati, na putra, na bhai, na pita — na tum." Aur ek vachan: "aakash gir jaaye…"
-- **MUSIC:** MUS_P2C01_F (THM_KRISHNA with full orchestra under THM_DRAUPADI)
+- **CAST:** KRS_B, X_YADAVA, DHD_B, DKT_A, X_KING, YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D
+- **CE:** 3.13.1–12 (the Bhojas, Vṛṣṇis, Andhakas, the Pāñcāla heirs, Dhṛṣṭaketu, the Kekaya brothers 3.13.1–4; "the earth will drink the blood… one who deals by deceit should be killed" 3.13.5–6; Arjuna calms him 3.13.7–12. NOT CE: *0042–*0045)
+- **HOOK:** Kṛṣṇa ka krodh: "…रक्त धरती पिएगी।"
+- **MUSIC:** MUS_P2C01_F
+- **SFX:** SFX_CHARIOT_ROLL
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | KRS_B, X_YADAVA, YUD_E, BHM_E, ARJ_E | wide | chariots, the Vṛṣṇis, Kṛṣṇa; he embraces the brothers | — | SFX_CHARIOT_ROLL |
-| 02 | 8 | F2V | DRP_D | MS — she comes to him and cannot speak; tears fall on her breast | — | — | — |
-| 03 | 8×3 | F2V | DRP_D | slow push-in MCU — she wipes her eyes, breathes, speaks | the lament | L01–L03 | — |
-| 04 | 6 | ING | YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E | MS | the heroes around them fall silent | — | — |
-| 05 | 8×3 | F2V | KRS_B | MCU, quiet | the vow | L04–L06 | MUS swell |
-| 06 | 8 | F2V | DRP_D | CU | she believes him | — | — |
+| 01 | 8 | T2V | X_YADAVA, DHD_B, DKT_A, X_KING | wide: chariots of six royal houses come into the forest, Vāsudeva's in front | (3.13.1–3) | — | SFX_CHARIOT_ROLL |
+| 02 | 5 | ING | KRS_B, YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D | they sit down around Yudhiṣṭhira | (3.13.4) | — | — |
+| 03 | 7×2 | F2V | KRS_B | MCU, a fury that seems ready to burn the world | (3.13.5–6) | L01 | — |
+| 04 | 6 | F2V | ARJ_E | MS, Arjuna leans toward him | (3.13.7–11) | — | — |
+| 05 | 6×2 | F2V | ARJ_E | MCU, gentle | (3.13.12) | L02 | — |
 
 **DIALOGUE**
-- L01 · DRP_D · VOX_12 · [voice full of tears and fury] न मेरे पति हैं, मधुसूदन, न पुत्र, न भाई, न पिता — न तुम, न बंधु। {CE 3.13.112}
-- L02 · DRP_D · VOX_12 · तुम सबने मुझे उन नीचों के हाथों अपमानित होते देखा — जैसे तुम्हें कोई दुःख ही न हो। {CE 3.13.112}
-- L03 · DRP_D · VOX_12 · [breaking] और मेरा दुःख शांत नहीं होता — कि उस दिन कर्ण हँसा था। {CE 3.13.113}
-- L04 · KRS_B · VOX_13 · [quiet, absolute] जिन पर तुम क्रोधित हो, भामिनी — उनकी स्त्रियाँ ऐसे ही रोएँगी, जब वे अपने पतियों को बीभत्सु के बाणों से ढके, रक्त में डूबे, धरती पर पड़े देखेंगी। {CE 3.13.114–115}
-- L05 · KRS_B · VOX_13 · पांडवों के लिए जो कुछ संभव है, मैं करूँगा। शोक मत करो। सच्ची प्रतिज्ञा करता हूँ — तुम राजाओं की रानी बनोगी। {CE 3.13.116}
-- L06 · KRS_B · VOX_13 · [slowly] आकाश गिर जाए, हिमालय चूर हो जाए, पृथ्वी टुकड़े-टुकड़े हो जाए, समुद्र सूख जाए — कृष्णे, मेरा वचन व्यर्थ नहीं होगा। {CE 3.13.117}
+- L01 · KRS_B · VOX_13 · [burning, quiet fury] दुर्योधन, कर्ण, दुरात्मा शकुनि और चौथे दुःशासन का रक्त धरती पिएगी। फिर हम सब मिलकर धर्मराज युधिष्ठिर का अभिषेक करेंगे। छल से बरतने वाले का वध होना चाहिए: यही सनातन धर्म है। {CE 3.13.5–6}
+- L02 · ARJ_E · VOX_07 · [gentle, reminding] भुजाएँ ऊपर उठाए, विशाल बदरी में, मधुसूदन, तुम केवल हवा खाकर सौ वर्ष एक पैर पर खड़े रहे। {CE 3.13.12}
 
 ---
 
-## P2C01S19 · FLASHBACK — SAUBHA, THE FLYING IRON CITY · ⏱ 2:30
-- **LOC:** LOC_SAUBHA (day), LOC_DVARAKA_CITY (siege)
-- **CAST:** KRS_B, SLV_A, X_YADAVA, X_DANAVA
-- **CE:** 3.14–3.23 ("I would have come uninvited" 3.14.1–3)
-- **HOOK:** Kṛṣṇa kahan the jab sabha mein yeh sab hua? Ek udte lohe ke nagar se lad rahe the.
+## P2C01S19 · EXT. KĀMYAKA — DAY — NARA AND NĀRĀYAṆA · ⏱ 0:55
+- **LOC:** LOC_KAMYAKA (day)
+- **CAST:** ARJ_E, KRS_B
+- **CE:** 3.13.13–40 (Arjuna's recital: Prabhāsa, Naraka's earrings, the three strides 3.13.13–30; "you will take Dvārakā into the sea… no anger in you" 3.13.31–32; "you are Nara, I am Hari Nārāyaṇa" 3.13.38–39. NOT CE: *0046–*0053)
+- **HOOK:** "तुम नर हो… और मैं हरि नारायण हूँ।"
+- **MUSIC:** MUS_P2C01_F (THM_KRISHNA)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4×3 | T2V | — | images under Arjuna's voice: a gaunt ascetic on one foot by the sea at Prabhāsa; a pair of jewelled earrings; a child whose three strides cover earth, air and sky | (3.13.13–30) | — | — |
+| 02 | 8×2 | F2V | ARJ_E | MCU | (3.13.31–32) | L01 | — |
+| 03 | 3 | F2V | KRS_B | CU: the anger leaves his face | (3.13.33–37) | — | — |
+| 04 | 8×3 | F2V | KRS_B, ARJ_E | two-shot, close: Kṛṣṇa to Arjuna | (3.13.38–40) | L02 | — |
+
+**DIALOGUE**
+- L01 · ARJ_E · VOX_07 · [gentle, steady] पुण्यवती, ऋषियों को प्रिय उस भोगवती द्वारका को अपनी बनाकर, जनार्दन, तुम उसे समुद्र में ले जाओगे। न क्रोध, न मात्सर्य, न असत्य तुममें रहता है, मधुसूदन; न क्रूरता, दाशार्ह, फिर कुटिलता कहाँ से? {CE 3.13.31–32}
+- L02 · KRS_B · VOX_13 · [warm, absolute] तुम मेरे ही हो, मैं तुम्हारा ही हूँ; जो मेरे हैं, वे तुम्हारे ही हैं। जो तुमसे द्वेष करता है, वह मुझसे द्वेष करता है; जो तुम्हारे साथ है, वह मेरे साथ है। तुम नर हो, दुर्जेय; और मैं हरि नारायण हूँ: एक लोक से इस लोक में आए दो ऋषि, नर और नारायण। {CE 3.13.38–39}
+
+---
+
+## P2C01S20 · EXT. KĀMYAKA — DAY — "BECAUSE KARṆA LAUGHED THEN" · ⏱ 1:10
+- **LOC:** LOC_KAMYAKA (day)
+- **CAST:** DRP_D, KRS_B, DHD_B, YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E
+- **CE:** 3.13.41–113 ("in my period, trembling, sprinkled with blood, in one garment" 3.13.53–54; "shame on Bhīmasena's strength" 3.13.59; her sons, Duryodhana's old crimes 3.13.60–107; "seized by the hair" 3.13.108; she covers her face 3.13.109; "no husbands… nor you… because Karṇa laughed then" 3.13.112–113. NOT CE: *0054–*0066, incl. "four reasons")
+- **HOOK:** "…क्योंकि तब कर्ण हँसा था।"
+- **MUSIC:** MUS_P2C01_F (THM_DRAUPADI)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | ING | DRP_D, DHD_B, KRS_B | wide: Draupadī, her brothers around her, comes to Kṛṣṇa | (3.13.41–52) | — | — |
+| 02 | 6×3 | F2V | DRP_D | slow push-in, MCU | (3.13.53–58) | L01 | — |
+| 03 | 6×2 | F2V | DRP_D | MCU; behind her, Bhīma and Arjuna lower their eyes | (3.13.59) | L02 | — |
+| 04 | 4 | ING | BHM_E, ARJ_E, YUD_E, NAK_E, SAH_E | MS, the five, silent | (3.13.60–107) | — | — |
+| 05 | 8 | F2V | DRP_D | CU | (3.13.108) | L03 | — |
+| 06 | 6 | F2V | DRP_D | CU: she covers her face with her hand; tears fall | (3.13.109–111) | — | — |
+| 07 | 6×3 | F2V | DRP_D | ECU, eyes wiped, voice choked with tears | (3.13.112–113) | L04 | — |
+
+**DIALOGUE**
+- L01 · DRP_D · VOX_12 · [low, shaking] कैसे, कृष्ण, पार्थों की पत्नी, तुम्हारी सखी, धृष्टद्युम्न की बहन, मुझ जैसी स्त्री सभा में घसीटी जाए? रजस्वला, काँपती, रक्त से भीगी, एक वस्त्र में, दुखी, मैं कुरुओं की सभा में घसीटी गई। {CE 3.13.53–54}
+- L02 · DRP_D · VOX_12 · [contempt] धिक्कार है भीमसेन के बल को, धिक्कार है धनुर्धरों में पार्थ के धनुष को, जो क्षुद्रों के हाथों मेरा अपमान सह गए, जनार्दन। {CE 3.13.59}
+- L03 · DRP_D · VOX_12 · [breaking] मैं, श्रेष्ठ सती, बाल पकड़कर खींची गई, कृष्ण, पाँच इंद्र जैसे पतियों के देखते-देखते, मधुसूदन। {CE 3.13.108}
+- L04 · DRP_D · VOX_12 · [through tears, furious] न मेरे पति हैं, न पुत्र, मधुसूदन; न भाई, न पिता; न तुम, न कोई बंधु: तुम सबने, क्षुद्रों के हाथों अपमानित मुझे, बिना शोक के अनदेखा किया। मेरा दुख शांत नहीं होता, क्योंकि तब कर्ण हँसा था। {CE 3.13.112–113}
+
+---
+
+## P2C01S21 · EXT. KĀMYAKA — DAY — "MY WORD WILL NOT BE EMPTY" · ⏱ 0:45
+- **LOC:** LOC_KAMYAKA (day)
+- **CAST:** KRS_B, DRP_D, DHD_B
+- **CE:** 3.13.114–120 ("their women will weep like this" 3.13.114; "you will be queen of kings" 3.13.116; "the sky may fall… my word will not be empty" 3.13.117; Dhṛṣṭadyumna's list 3.13.118. NOT CE: *0067–*0071, incl. Arjuna's "do not weep" and "Mādrī's son will kill Śakuni")
+- **HOOK:** "…पर मेरा वचन झूठा नहीं होगा।"
+- **MUSIC:** MUS_P2C01_F (full orchestra)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 2 | F2V | KRS_B | MCU | (3.13.114ab) | — | — |
+| 02 | 7×4 | F2V | KRS_B | slow push-in to CU | (3.13.114–117) | L01 | MUS swell |
+| 03 | 8 | F2V | DHD_B | MCU | (3.13.118) | L02 | — |
+| 04 | 7 | ING | KRS_B, DHD_B, DRP_D | wide: all turn toward Vāsudeva | (3.13.119–120) | — | — |
+
+**DIALOGUE**
+- L01 · KRS_B · VOX_13 · [quiet, absolute] जिन पर तुम क्रुद्ध हो, भामिनी, उनकी स्त्रियाँ ऐसे ही रोएँगी। … पांडवों के लिए जो संभव है, वह मैं करूँगा; शोक मत करो। मैं तुमसे सत्य प्रतिज्ञा करता हूँ: तुम राजाओं की रानी बनोगी। आकाश गिर जाए, हिमालय फट जाए, पृथ्वी टुकड़े-टुकड़े हो जाए, समुद्र सूख जाए, कृष्णा, पर मेरा वचन झूठा नहीं होगा। {CE 3.13.114cd, 116–117}
+- L02 · DHD_B · VOX_33 · [hard, certain] मैं द्रोण को मारूँगा, शिखंडी पितामह को; दुर्योधन को भीमसेन, और कर्ण को धनंजय मारेंगे। {CE 3.13.118}
+
+---
+
+## P2C01S22 · EXT. KĀMYAKA — DAY — "HAD I BEEN IN DVĀRAKĀ" · ⏱ 0:25
+- **LOC:** LOC_KAMYAKA (day)
+- **CAST:** KRS_B, YUD_E
+- **CE:** 3.14.1–17; 3.15.1–2 (uninvited, he would have stopped the game 3.14.1–3; the four vices 3.14.7; "by force" 3.14.12; he heard it from Yuyudhāna 3.14.15; "at Saubha" 3.15.2. NOT CE: *0072–*0073)
+- **MUSIC:** MUS_P2C01_G (enters)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 6×3 | F2V | KRS_B | MCU, to Yudhiṣṭhira | (3.14.1–12) | L01 | — |
+| 02 | 7 | ING | KRS_B, YUD_E | two-shot: Yudhiṣṭhira asks where he was | (3.14.13–17; 3.15.1–2) | — | — |
+
+**DIALOGUE**
+- L01 · KRS_B · VOX_13 · [grave] यदि मैं पहले द्वारका में, पास ही होता, राजन्, तो आप इस संकट में न पड़ते। … मैं बहुत-से दोष दिखाकर जुआ रोक देता। … और यदि वे मेरी मधुर, हितकर बात न मानते, भरतश्रेष्ठ, तो मैं उन्हें बल से रोक देता। {CE 3.14.1, 3ab, 12}
+
+---
+
+## P2C01S23 · FLASHBACK — SAUBHA, THE CITY IN THE SKY · ⏱ 0:30
+- **LOC:** LOC_SAUBHA (day, in the sky over the sea)
+- **CAST:** KRS_B, VSD_A, DRK_A, SBP_A
+- **CE:** 3.22.10–30; 3.23.1–41 (the false messenger 3.22.10–14; his father falling from Saubha, Śārṅga dropped 3.22.22–28; "this is māyā" 3.22.30; Dāruka: "do not let him live" 3.23.21–22; Sudarśana saws Saubha in two, it falls like Tripura 3.23.30–34; Śālva cut in two 3.23.36; "Suyodhana would not be alive" 3.23.41. NOT CE: "iron"; a fall into the sea; *0080–*0091)
+- **HOOK:** Kṛṣṇa kahan the? Saubha se lad rahe the.
 - **MUSIC:** MUS_P2C01_G
-- **SFX:** SFX_ARROW_VOLLEY, SFX_DISCUS_ZING, SFX_FIRE_INFERNO, SFX_EARTH_TREMOR
+- **SFX:** SFX_DISCUS_ZING
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8×2 | F2V | KRS_B | MCU, to Yudhiṣṭhira | where he was | L01–L02 | — |
-| 02 | 8×2 | T2V | X_DANAVA | an ancient iron fortress hovering over a coastal city; siege smoke; weapons raining from the sky | — | — | SFX_FIRE_INFERNO |
-| 03 | 8×2 | ING | KRS_B, X_YADAVA | STY_ACTION — a lone chariot firing upward at the floating city | — | — | SFX_ARROW_VOLLEY |
-| 04 | 8 | ING | SLV_A | distant, on the walls of the floating city (no close-up) | the lord of Saubha laughing | — | — |
-| 05 | 8 | ING | KRS_B | the discus cuts the city in two | — | L03 | SFX_DISCUS_ZING |
-| 06 | 8 | T2V | — | wide | it falls burning into the sea | — | SFX_EARTH_TREMOR |
+| 01 | 3 | ING | VSD_A, KRS_B | from Saubha, an old man falls, turban unwinding, arms and legs spread like a falling bird; Śārṅga slips from Kṛṣṇa's hand | (3.22.10–29) | — | — |
+| 02 | 4 | F2V | KRS_B | CU: he wakes; the sky is empty | (3.22.30) | L01 | — |
+| 03 | 4×2 | F2V | DRK_A | MCU, hands folded, at the reins | (3.23.1–29) | L02 | — |
+| 04 | 5 | T2V | SBP_A | the razor-edged discus like a second sun saws the city in two; it falls like Tripura; Śālva, whirling a mace, is cut in two | (3.23.30–40) | — | SFX_DISCUS_ZING |
+| 05 | 5×2 | F2V | KRS_B | MCU, back in Kāmyaka, to Yudhiṣṭhira | (3.23.41) | L03 | — |
 
 **DIALOGUE**
-- L01 · KRS_B · VOX_13 · [grave] यदि मैं द्वारका में होता, राजन्, तो यह संकट आप पर न आता। कौरवों के बिना बुलाए भी मैं उस द्यूत में आता… {CE 3.14.1–2}
-- L02 · KRS_B · VOX_13 · भीष्म, द्रोण, कृप, बाह्लीक को बुलाकर — दोष दिखाकर — मैं वह द्यूत रोक देता। पर मैं शाल्व से युद्ध कर रहा था। {CE 3.14.3; 3.15}
-- L03 · KRS_B · VOX_13 · [cold] तब मैंने सुदर्शन चलाया — और वह लोह-नगर दो टुकड़े होकर समुद्र में गिरा। {CE 3.23}
+- L01 · KRS_B (V.O.) · VOX_13 · [low, certain] तब मेरे मन में निश्चय हुआ: यह माया है। {CE 3.22.30ab}
+- L02 · DRK_A · VOX_U54 · [urgent, hands folded] आज शाल्व से कोमलता और मित्रता हटा लो। महाबाहु, शाल्व को मारो; केशव, इसे जीवित मत छोड़ो। {CE 3.23.21cd–22ab}
+- L03 · KRS_B · VOX_13 · [grave, plain] इसी कारण से, राजन्, मैं हस्तिनापुर नहीं आया। यदि मैं आता, वीरों को मारने वाले, तो सुयोधन जीवित न रहता। {CE 3.23.41}
 
 ---
 
-## P2C01S20 · EXT. DVAITAVANA LAKE — EVENING (CHAPTER HOOK) · ⏱ 0:35
+## P2C01S24 · EXT. KĀMYAKA — DAY — THE KIN GO HOME · ⏱ 0:30
+- **LOC:** LOC_KAMYAKA (day)
+- **CAST:** KRS_B, YUD_E, BHM_E, SUB_D, ABH_B, DHD_B, UPB_PRA, UPB_SUT, UPB_SKR, UPB_STN, UPB_SSN, DRP_D, DKT_A, KRV_A, X_KING, X_BRAHMIN, X_CITIZEN
+- **CE:** 3.23.42–51 (Yudhiṣṭhira and Bhīma smell his head 3.23.43; Subhadrā and Abhimanyu on the golden chariot 3.23.44; Sainya and Sugrīva 3.23.45; Dhṛṣṭadyumna takes the Draupadeyas 3.23.46; Dhṛṣṭaketu his sister to Śuktimatī 3.23.47; the Kekayas 3.23.48; the people will not leave 3.23.49; "yoke the chariots!" 3.23.51. NOT CE: *0092)
+- **MUSIC:** THM_VAN
+- **SFX:** SFX_CHARIOT_ROLL
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 6 | ING | KRS_B, YUD_E, BHM_E | Kṛṣṇa bows; the king and Bhīma smell his head | (3.23.42–43) | — | — |
+| 02 | 6 | ING | KRS_B, SUB_D, ABH_B | Subhadrā and a small boy lifted into a golden chariot; Kṛṣṇa mounts; it leaves | (3.23.44–45) | — | SFX_CHARIOT_ROLL |
+| 03 | 6 | ING | DHD_B, UPB_PRA, UPB_SUT, UPB_SKR, UPB_STN, UPB_SSN | Dhṛṣṭadyumna lifts five small boys into his chariot | (3.23.46) | — | — |
+| 04 | 4 | F2V | DRP_D | CU: Draupadī watching the Pāñcāla chariots go | (3.23.46) | — | — |
+| 05 | 4 | T2V | DKT_A, KRV_A, X_KING | chariots leave by other roads | (3.23.47–48) | — | — |
+| 06 | 4 | ING | YUD_E, X_BRAHMIN, X_CITIZEN | the people who will not leave; Yudhiṣṭhira turns to his men | (3.23.49–51) | L01 | — |
+
+**DIALOGUE**
+- L01 · YUD_E · VOX_05 · [plain] रथ जोतो! {CE 3.23.51d}
+
+---
+
+## P2C01S25 · EXT. DVAITAVANA LAKE — EVENING (CHAPTER HOOK) · ⏱ 0:35
 - **LOC:** LOC_DVAITAVANA (evening)
 - **CAST:** DRP_D, YUD_E
 - **CE:** 3.28.1–3
@@ -448,6 +545,7 @@
 
 ---
 ### P2C01 — NOT-CE guardrails
+* **Kṛṣṇa, Draupadī, Saubha, bidaai (S18–S24):** saari lines CE ki (3.13–3.14, 3.22–3.23, B05 screenplay). "Chaar kaaranon se raksha" (*0066), Arjuna ka "mat ro" (*0070) aur "Mādrī ka beta Śakuni ko maarega" (*0071) CE nahi. Saubha "lohe ka" nahi aur samudra mein nahi girta: aakaash ka nagar, Meru ki choti jaisa (3.16.3; 3.23.39), "Tripura ki tarah" girta hai (3.23.34). Saubha ka Śālva naya look `SBP_A`. Abhimanyu aur Draupadī ke bete bachche (naye looks, [DESIGN]).
 * **Kirmīra, Vidura ki zubaani (S13–S17):** saari lines CE ki (3.12, B04 screenplay). Baarish nahi: aadhi raat, tez hawa, dhool se taare chhupe (3.12.4, 13). Kirmīra unhe pehchaanta nahi tha (3.12.14). Raat mein sirf paanch bhai, Kṛṣṇā aur Dhaumya. Purani CREATIVE line "बारह वर्ष… ऐसे ही कटेंगे" hata di. 3.12.68 "Dvaitavana" vs 3.12.70–72 "usi van mein": CE ki gaanth, screen par jagah ka naam nahi. Star passages *0039–*0041 nahi.
 * **Vidura, Karṇa, Vyāsa, Maitreya (S07–S12):** saari lines CE ki (3.5–3.11, B03 screenplay). Raja ka girna sabhā ke dwaar par, raajaaon ke saamne (3.7.2), raat nahi. Karṇa ki yojana (3.8) aur Vyāsa (3.9–3.10) ab film mein. Maitreya ke samay sirf raja, beta aur Vidura (3.11.7, 38): Karṇa/Śakuni/darbaari nahi. Duryodhana ki "vish, phaansi…" apni maut ki baat (3.8.5–6). Dhṛtarāṣṭra aur Duryodhana A36 wale looks (DHR_B, DUR_C). Star passages *0024–*0038 nahi.
 * **Dwaar, pehli raat, Sūrya (S04–S06):** saari lines CE ki (3.1–3.4, B02 screenplay). Pehle nagar ke log (3.1), phir brāhmaṇ (3.2): mila kar nahi. Taambe ka bartan (*0021) nahi, koi chamakta paatra nahi: vardaan rasoi ke anna ka hai (3.4.3). "Chaudahve varsh raajya" (*0022) nahi. "Saat aur paanch varsh" (3.4.2), "bārah" nahi. 108 naam shabdheen sangeet. Draupadī dwaar aur raat mein DRP_C (wahi din, 2.71.18), rasoi se DRP_D [DESIGN].

@@ -65,7 +65,7 @@
 | LOC_PRABHASA | प्रभास | P1,P3 | a wild western sea-shore with dunes and tall eraka reeds | day; drunken dusk |
 | LOC_RAIVATAKA | रैवतक पर्वत | P1 | Mount Raivataka above Dvārakā: mansions bright with gems all round the hill, lamp-trees everywhere, music, dancers and singers (1.211.3–4); Vṛṣṇi youths in gold-worked carriages (1.211.5); the road down to Dvārakā (1.212.7) | festival day |
 | LOC_DVARAKA_SUDHARMA | सुधर्मा सभा, द्वारका | P1 | the Sudharmā, the Yādava assembly hall: a great war-drum worked with river-gold (1.212.11); lion-thrones by the hundred, golden-limbed, richly covered, worked with gems and coral, blazing like fires (1.212.13–14); carved timber, sea light | day |
-| LOC_DVARAKA_CITY | द्वारका नगरी | P1,P2,P3 | a coastal city behind sea-walls, white-plastered houses | day; decorated for Arjuna (1.210.16–18); the wedding (1.213.12); the sea swallowing the city |
+| LOC_DVARAKA_CITY | द्वारका नगरी | P1,P3 | a coastal city behind sea-walls, white-plastered houses | day; decorated for Arjuna (1.210.16–18); the wedding (1.213.12); the sea swallowing the city |
 | LOC_DVARAKA_CHAMBER | कृष्ण का शयनकक्ष | P2 | Kṛṣṇa's chamber: a bed with a seat at its head and space at its foot | dawn |
 | LOC_YAMUNA_GROVE | यमुना तट उपवन | P1 | a pleasure-ground on the Yamunā: many kinds of fine trees, high and low houses like Indra's (1.214.18), food, drink, garlands and gems laid out (1.214.19–20); a lovely spot nearby with two costly seats (1.214.26–27) | afternoon; the water's edge, where Varuṇa shows himself (1.216.2) |
 | LOC_KHANDAVA | खांडव वन | P1 | the forest Indra guards near the Yamunā (1.215.6; 1.214.14): dense trees, ponds full of fish and turtles (1.217.9), Takṣaka's house (1.219.35), beasts and birds of every kind (1.219.1–2) | ringed by seven flames, dusk → night (1.216.32); Indra's storm and the arrow-roof; the gods' battle in the sky; day, still burning (six days, 1.225.15); a lovely riverbank (1.225.19) |
@@ -78,7 +78,7 @@
 | LOC_KAMYAKA | काम्यक वन | P2 | a forest on the bank of the Sarasvatī at the edge of level desert land (3.6.3), full of beasts and birds, dear to munis (3.6.3–4); bark huts, a hermitage with fire altar | rain-black night; day; hunting |
 | LOC_GANGA_EXILE | गंगा — वनवास का आरंभ | P2 | the Gaṅgā at the edge of the forest at dawn, the exiles' camp | dawn; molten-gold sunrise |
 | LOC_DVAITAVANA | द्वैतवन सरोवर | P2 | a lake surrounded by forest, the exiles' bark huts, a herd-counting camp nearby | evening; day; battle |
-| LOC_SAUBHA | सौभ — उड़ता लोहनगर | P2 | an ancient iron fortress floating in the sky over a coastal city, siege smoke | day (flash) |
+| LOC_SAUBHA | सौभ — आकाश में चलने वाला नगर | P2 | Śālva's city that moves through the sky at will (*kāmaga*, 3.15.6; *vaihāyasa*, 3.16.3), shaped like the peak of Meru, with watchtowers and gate-towers (3.23.39); here over the sea (3.21) | day (flash) |
 | LOC_HIMALAYA | हिमालय — इंद्रकील | P2,P3 | snow, thin air, pine forest and a frozen stream, high peaks | dawn; snowmelt fight; peaks with clouds parting |
 | LOC_AMARAVATI | अमरावती | P2 | the city of the gods built at impossible scale but of stone, gold leaf and cloth, cloud-gardens, music halls | soft high light |
 | LOC_NIVATAKAVACHA | समुद्र-दुर्ग / हिरण्यपुर | P2 | an underwater stone fortress in deep blue water; a city floating in the sky | underwater; sky battle |

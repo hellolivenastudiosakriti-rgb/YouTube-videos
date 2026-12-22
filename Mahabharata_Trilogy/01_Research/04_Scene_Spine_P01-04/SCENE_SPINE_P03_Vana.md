@@ -148,23 +148,26 @@ VA-29-04 · Title · TAG · CE ref
 - Bhojas, Vṛṣṇis, Andhakas, the Pāñcāla heirs, Dhṛṣṭaketu of Cedi and the Kekaya brothers come, Vāsudeva in front (3.13.1–4).
 - Lines (CE): Kṛṣṇa: "The earth will drink the blood of Duryodhana, Karṇa, Śakuni and Duḥśāsana; then we consecrate Yudhiṣṭhira; one who acts by deceit should be killed" (3.13.5–6).
 - Arjuna calms him by reciting his past deeds: tapas on Gandhamādana, at Puṣkara, at Badarī (on one foot, a hundred years), at Prabhāsa; Naraka and the earrings; the three strides; Śiśupāla, Rukmin, Śālva; "you will make Dvārakā go into the sea" (3.13.7–36).
+- Lines (CE): Arjuna: "Arms raised, at Badarī, you stood on one foot for a hundred years, living on air" (3.13.12); "you will take Dvārakā into the sea; no anger, no envy, no falsehood stays in you" (3.13.31–32).
 - Lines (CE): Kṛṣṇa: "You are mine, I am yours… you are Nara, I am Hari Nārāyaṇa" (3.13.38–40).
+- Film: B05.1–B05.2.
 
 **VA-02-02 · Draupadī: "because Karṇa laughed"** · `MAIN` · CE 3.13.41–113
 - Lines (CE): Draupadī praises Kṛṣṇa as the sages do; then: "How could I — wife of the Pārthas, your friend, Dhṛṣṭadyumna's sister — be dragged into the hall… in my period, trembling, blood-smeared, in one garment?" (3.13.53–54). "The Dhārtarāṣṭras laughed" (3.13.55). "They wanted to enjoy me as a slave while the Pāṇḍavas, the Pāñcālas and the Vṛṣṇis live" (3.13.56). "I am daughter-in-law of Bhīṣma and Dhṛtarāṣṭra" (3.13.57). "Shame on Bhīma's strength, on Arjuna's bow" (3.13.59, 70).
 - She names her five sons, "like Pradyumna" (3.13.65–66), and Duryodhana's earlier crimes: poison, Bhīma bound and thrown into the Gaṅgā at Pramāṇakoṭi, snakes, the charioteer killed (3.13.72–77); the lac house — Bhīma carried mother on his left hip, the king on the right, the twins on his shoulders, Arjuna on his back (3.13.83); Hiḍimbā; Baka; "won by Arjuna as you won Rukmiṇī" (3.13.102).
 - Lines (CE): "Seized by the hair while my five Indra-like husbands watched" (3.13.108). She covers her face and weeps: "I have no husbands, no sons, no brothers, no father — nor you, Kṛṣṇa… my grief is not quenched, because Karṇa laughed at me then" (3.13.112–113).
 - ⚠ Not CE: "for four reasons you must always protect me" (*0066).
-- Film: her most direct CE speech. The lac-house carry here differs from 1.136.17–19 (mother on the shoulder, twins on the hips); both are CE. Her sons' names here: Arjuna's is Śrutakīrti, Sahadeva's Śrutakarman (3.13.65–66); compare 3.224.10.
+- Film: B05.3. Her most direct CE speech. The lac-house carry here differs from 1.136.17–19 (mother on the shoulder, twins on the hips); both are CE. Her sons' names here: Arjuna's is Śrutakīrti, Sahadeva's Śrutakarman (3.13.65–66); compare 3.224.10.
 
 **VA-02-03 · Kṛṣṇa's promise; Dhṛṣṭadyumna's list** · `MAIN` · CE 3.13.114–120
 - Lines (CE): Kṛṣṇa: "The women of those you are angry with will weep like this, their men dead under Arjuna's arrows, bathed in blood (3.13.114–115). I will do whatever the Pāṇḍavas can; I promise you: you will be queen of kings (3.13.116). Heaven may fall, Himavat split, earth shatter, the ocean dry — my word will not be empty" (3.13.117).
 - Lines (CE): Dhṛṣṭadyumna: "I will kill Droṇa; Śikhaṇḍin the grandfather; Bhīma Duryodhana; Dhanaṃjaya Karṇa. With Rāma and Kṛṣṇa we are unbeatable" (3.13.118–119).
 - ⚠ Not CE: Draupadī glancing at Arjuna and his confirmation (*0070); "the son of Mādrī will kill Śakuni" (*0071).
-- Film: trailer line — "my word will not be empty".
+- Film: B05.4. Trailer line — "my word will not be empty".
 
 **VA-02-04 · "Had I been in Dvārakā"** · `MAIN` · CE 3.14
 - Lines (CE): Kṛṣṇa: had I been in Dvārakā I would have come unbidden and shown the faults of dice (Nala and Puṣkara), the four vices — women, dice, hunting, drink (3.14.7) — and if Dhṛtarāṣṭra did not listen, I would have restrained him by force (3.14.12). I was away; I heard it from Yuyudhāna on my return.
+- Film: B05.5.
 
 **VA-02-05 · Saubha: Śālva attacks Dvārakā** · `EXT` · CE 3.15–3.17
 - Kṛṣṇa's account. Śālva of Mārttikāvata, angry at Śiśupāla's death ("my brother", 3.15.13), attacks Dvārakā while Kṛṣṇa is at the Rājasūya, in his flying city Saubha (3.15.5–15).
@@ -183,11 +186,15 @@ VA-29-04 · Title · TAG · CE ref
 - Lines (CE): Dāruka: "Kill him; no gentleness."
 - Kṛṣṇa throws Sudarśana: it saws Saubha in two "like Tripura", returns, and cuts Śālva in two as he whirls a mace (3.23.28–36).
 - Lines (CE): "That is why I did not come to Hāstinapura; had I come, Suyodhana would not be alive" (3.23.41).
-- Film: here, unlike Khāṇḍava, the CE names the discus Sudarśana. The Kṛṣṇa-faints illusion is a strong flashback.
+- Lines (CE): Kṛṣṇa: "then it became certain in my mind: this is māyā" (3.22.30); Dāruka: "Put away gentleness and friendship toward Śālva today; kill him; do not let him live" (3.23.21–22).
+- Film: here, unlike Khāṇḍava, the CE names the discus Sudarśana. The Kṛṣṇa-faints illusion is a strong flashback. B05.6 (30-second mirror); the whole tale is series S16.
 
 **VA-02-08 · The kin go home** · `MAIN` (short) · CE 3.23.42–51
 - Kṛṣṇa bows to Yudhiṣṭhira and leaves for Dvārakā with Subhadrā and Abhimanyu (3.23.42–44).
-- Dhṛṣṭadyumna takes the Draupadeyas to his city; Dhṛṣṭaketu takes his sister (Nakula's wife Kareṇumatī) to Śuktimatī; the Kekayas leave (3.23.46–48).
+- Dhṛṣṭadyumna takes the Draupadeyas to his city; Dhṛṣṭaketu takes his sister (Nakula's wife Kareṇuvatī, 1.90.86) to Śuktimatī; the Kekayas leave (3.23.46–48).
+- Lines (CE): Yudhiṣṭhira: "Yoke the chariots!" (3.23.51).
+- ⚠ Not CE: Arjuna embraces Kṛṣṇa; Draupadī's tears (*0092).
+- Film: B05.7.
 
 **VA-02-09 · "Where is Dharmarāja going?"; to Dvaitavana** · `MAIN` (short) · CE 3.24–3.25
 - Yudhiṣṭhira gives gifts. Twenty armed servants lead; Indrasena follows with Draupadī's clothes, nurses and maids (3.24.3–4).

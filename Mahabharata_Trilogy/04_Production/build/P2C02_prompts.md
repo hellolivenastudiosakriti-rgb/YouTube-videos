@@ -1,4 +1,4 @@
-# P2C02 · क्रोध और तप — भाग २, अध्याय २ (≈19:05 – 37:50) — COMPILED CLIP PROMPTS (auto-generated)
+# P2C02 · क्रोध और तप — भाग २, अध्याय २ (≈18:35 – 37:20) — COMPILED CLIP PROMPTS (auto-generated)
 
 Paste each block into Google Flow. Attach the listed reference sheets as Ingredients. Line text is for lip-shape only; final voice = ElevenLabs (see _vo.csv).
 

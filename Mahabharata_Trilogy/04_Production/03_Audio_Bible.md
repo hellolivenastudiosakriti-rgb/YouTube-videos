@@ -589,6 +589,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | VOX_U51 | Upayāja | a younger priest's gentle, sweet voice (*madhuraṁ vākyam*, 1.155.14), firm in refusal | Natural · 0.85 · 0.3 |
 | VOX_U52 | Kumbhīnasī | a gandharvī's frightened, pleading voice (1.158.32) | Natural · 0.85 · 0.4 |
 | VOX_U53 | Drupada's purohita | a courteous, measured court priest's voice, giving the king's message in order (1.185.15) | Natural · 0.85 · 0.3 |
+| VOX_U54 | Dāruka | a charioteer's low, steady voice, urgent, hands folded (3.23.20–25) | Natural · 0.85 · 0.3 |
 | VOX_CROWD | Crowd lines ("धिक्!", "भीष्म!", "अर्जुन!") | build from 12 different utility voices, each line generated 3× with slight variation, layered and panned | — |
 
 ---

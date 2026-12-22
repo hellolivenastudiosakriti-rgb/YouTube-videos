@@ -271,7 +271,7 @@ How to read a note:
   - No rain in the CE: midnight, a fierce wind, dust hiding the stars (3.12.4, 13). Kirmīra did not know them (3.12.14). The night has only the five, Kṛṣṇā and Dhaumya.
   - The old CREATIVE line "बारह वर्ष… ऐसे ही कटेंगे" is gone.
   - A CE knot: 3.12.68 "to Dvaitavana" vs 3.12.70–72 "that forest". No place is shown.
-  - Production `P2C01`: old S13 (2:15) becomes S13–S17 (3:00). The chapter is now ≈0:00 – 19:05; Kṛṣṇa is S18.
+  - Production `P2C01`: old S13 (2:15) becomes S13–S17 (3:00). The chapter was then ≈0:00 – 19:05; Kṛṣṇa was S18.
 - **Screenplay:** `../03_Screenplays/1B/B04_Kirmira.md` (v1, 22 Dec).
 
 **B05 · Kṛṣṇa: "My word will not be empty" (0:13–0:18)**
@@ -285,6 +285,14 @@ How to read a note:
 - **HOOK@17:** "Had I been in Dvārakā…" (3.14), with the four vices (3.14.7). The Saubha mirror, 30 seconds (VA-02-07): Kṛṣṇa sees his father fall from the flying city and knows it is māyā; Sudarśana saws Saubha in two; "had I come, Suyodhana would not be alive" (3.23.41).
 - **Cut:** the kin go home. Kṛṣṇa takes Subhadrā and Abhimanyu; Dhṛṣṭadyumna takes the Draupadeyas (3.23.42–48).
 - **Not CE:** "for four reasons you must always protect me" (*0066); "the son of Mādrī will kill Śakuni" (*0071).
+- **Notes from the screenplay (22 Dec):**
+  - Seven scenes, 5:00. 15 spoken lines, 87 pādas checked. No [BRIDGE].
+  - Arjuna's line at Badarī (3.13.12) and "no anger in you" (3.13.31–32) are spoken; the rest of his praise is images.
+  - Saubha: the CE has a city in the sky shaped like Meru's peak (3.16.3; 3.23.39), not an "iron" city falling into the sea. Saubha's Śālva gets his own look (SBP_A).
+  - New looks for the departure: the boy Abhimanyu (ABH_B), Subhadrā (SUB_D), Draupadī's five sons as children (GRP_UPAPANDAVA_BALA), Dhṛṣṭaketu (DKT_A), Kareṇuvatī (KRV_A); Vasudeva in the illusion (VSD_A).
+  - The five sons' names differ between 3.13.65–66, 1.213 and 3.224: a CE knot; not spoken.
+  - Production `P2C01`: old S18–S19 (5:30) become S18–S24 (5:00). The chapter is now ≈0:00 – 18:35; Dvaitavana is S25.
+- **Screenplay:** `../03_Screenplays/1B/B05_Mera_Vachan.md` (v1, 22 Dec).
 
 **B06 · Dvaitavana: anger and forgiveness (0:18–0:22)**
 - **QUIET@18:** the people of Kurujāṅgala: "Hā nātha… where is Dharmarāja going?" (3.24.8–12). Dvaitavana lake; they settle under a great flowering tree (3.25.24–26). Mārkaṇḍeya smiles: "I remember Rāma Dāśarathi" (3.26.5–9). A caption for VA-02-11: the sound of the Veda and of bowstrings (3.27.1–4).
