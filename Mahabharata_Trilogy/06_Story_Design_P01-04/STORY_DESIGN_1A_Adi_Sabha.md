@@ -532,13 +532,22 @@ This sequence is an intercut, in this order:
 - **Screenplay:** `../03_Screenplays/1A/A21_Svayamvar.md` (v1, 22 Dec).
 
 **A22 · Five husbands (1:56–2:01)**
-- **TURN@116:** "Alms!" Kuntī, not looking: "Enjoy it all together" (1.182.2). Then "What have I said!" (1.182.3).
-  - All five look at Draupadī, and she at them. Yudhiṣṭhira remembers Vyāsa's words and, fearing division, decides (1.182.11–15). Play the look.
-- **QUIET@117:** Kṛṣṇa's first meeting with the Pāṇḍavas, at the potter's house (AD-17-27). Draupadī lies across their feet; Dhṛṣṭadyumna listens (AD-17-28).
-- **HOOK@118:** Drupada's fear; the weapons test (AD-17-29 to AD-17-31).
-- **HOOK@119:** "A lotus from one lake to another" (1.187.9–10). Drupada: "one woman, many husbands — never heard of" (1.187).
-  - Vyāsa takes Drupada aside (AD-17-33). AD-17-34, the five Indras, is a 20-second mirror.
-- **QUIET@120:** five weddings, one a day; Kuntī's blessing; Kṛṣṇa's gifts (AD-17-35, AD-17-36).
+- **TURN@116 (AD-17-26):** the two bring her: "Alms!" (1.182.1). Kuntī, inside, not looking: "Enjoy it all together"; then "What a wrong thing I have said!" (1.182.2). "How may my word not be a lie?" (1.182.4–5). Yudhiṣṭhira: "You won her: take her hand"; Arjuna: "Do not make me a sharer in adharma" (1.182.7–10).
+  - All five look at Draupadī, and at one another; love rises in all (1.182.11–13). Yudhiṣṭhira remembers Vyāsa's word and, **for fear of division** (*mithobhedabhayāt*), decides: "Draupadī will be the wife of us all" (1.182.14–15). Play the look.
+- **QUIET@117 (AD-17-27, AD-17-28):** Kṛṣṇa's first meeting with the Pāṇḍavas: "I am Kṛṣṇa"; "Fire, even hidden, is known" (1.183.4–9). Night: Kuntī divides the alms, "half to Bhīma" (1.184.4–6); the kuśa bed; Draupadī across their feet, "a foot-pillow; she felt no sorrow" (1.184.9–10); Dhṛṣṭadyumna listens outside (1.184.12).
+- **HOOK@118 (AD-17-29, AD-17-30):** Drupada's fear: "A śūdra? …Has my garland fallen on a cremation ground?" (1.184.15). Dhṛṣṭadyumna: "Surely the Pārthas in disguise" (1.185.13). The purohita; Yudhiṣṭhira: "No condition of varṇa, livelihood, family or gotra" (1.185.23).
+- **HOOK@119 (AD-17-31, AD-17-32):** the weapons test: the five pass every other good and go to the gear of war (1.186.14). "We are kṣatriyas… like a lotus from one lake to another" (1.187.9–10). "The queen of us all; our rule is to share a jewel" (1.187.22, 24). Drupada: "Many husbands for one woman, never" (1.187.26). "Dharma is subtle" (1.187.28). Vyāsa arrives (1.187.32).
+  - AD-17-33: Dhṛṣṭadyumna's question; "the mother is the highest guru"; Kuntī: "I fear a lie" (1.188.10–17). Vyāsa takes Drupada by the hand into the king's house (1.188.20).
+- **QUIET@120 (AD-17-34 to AD-17-36):** AD-17-34, the five Indras, is a 20-second shadow-play mirror; then Drupada's divine sight, the five "palm-tree tall", golden-crowned (1.189.35–39), and "five times you said, 'Give me a husband'" (1.189.46). Drupada: "dharma or adharma, the fault is not mine"; Vyāsa: "the moon is in Puṣya: you first" (1.190.4–5). Five weddings, one a day (1.190.13); the dowry. Kuntī's blessing: "As Indrāṇī to Indra… Lakṣmī to Nārāyaṇa" (1.191.5–6); Kṛṣṇa's gifts.
+- **Not CE:** "Mother, we have brought this alms" (*1887); why Kṛṣṇa did not string the bow (*1891); Dhṛṣṭadyumna's "Arjuna fought the sūta's son; Bhīma threw Śalya" (*1898–*1899); Vārkṣī and the ten Pracetases (*1910); the names of the former Indras (*1916); the "eldest as father-in-law" śloka (*1929); Sītā, Pārvatī and Lopāmudrā in Kuntī's blessing (*1934–*1936); the Nāḷāyanī and Bhaumāśvī tales (App. I Nos. 100–102). Ganguli's "seeds", "golden standards", "elephants of Madra", "celestial Rishi" are his.
+- **Notes from the screenplay (22 Dec):**
+  - Ten scenes, one location each: the potter's workshop (`LOC_POTTER_HUT`: late afternoon, night, day) and Drupada's hall and palace (`LOC_KAMPILYA`: night, day).
+  - **Draupadī has no line in 1.182–1.191.** The film gives her none; her face carries A22.
+  - The Pāṇḍavas keep the C look (deerskin upper cloth, 1.186.10) until the weddings, then the D look (1.190.9).
+  - Old cards had Ganguli as CE: "seeds" (AD-17-31), "golden standards" (AD-17-35), "Madra elephants" (AD-17-36), "divine ṛṣi" (AD-17-35), "a private room" (AD-17-33), "tears become golden lotuses" (AD-17-34). All now CE.
+  - Production `P1C05` S31–S32 (3:00) become S31–S40 (5:00); the chapter grows by 2:00, so P1C06–P1C07 shift by 2:00. Later P1C05 scenes are renumbered (+8). New cue `MUS_P1C05_O`; the purohita's voice `VOX_U53`.
+  - Trims for time (most of the speeches in 1.185, 1.187, 1.188; Vyāsa's tale 1.189.1–34 and 41–49 in words; Drupada 1.190.1–3; "a virgin again each day" 1.190.14; Kuntī 1.191.7–12) are kept whole for the OTT version.
+- **Screenplay:** `../03_Screenplays/1A/A22_Panch_Pati.md` (v1, 22 Dec).
 
 **A23 · Hāstinapura reacts; Indraprastha rises (2:01–2:06)**
 - **HOOK@122:** Vidura: "The Kurus prosper!" The blind king thinks Duryodhana has won her (1.192.16–20). His face is the scene.
@@ -819,6 +828,8 @@ These cards are not in the theatrical cut, or appear there only as a mirror.
 | The gandharva says the Pāṇḍavas had "no wives, no āśrama" | The CE: no fires, no oblations, no brāhmaṇa before them (1.159.2); Ganguli's reading | AD-17-10 |
 | A fish and its reflection in water; a turning device | A hard bow, an aerial device with an opening, a golden target (1.176.9–10, 34) | AD-17-17 |
 | Karṇa strings the bow; "I will not marry a sūta" | Star *1827. In the CE Karṇa, like Śalya, cannot bend it (1.179.4); his moment is the duel | AD-17-20, AD-17-24 |
+| "Mother, we have brought alms"; Kuntī kneading, her back turned | Star *1887. The CE: "Alms!"; Kuntī inside, not looking (1.182.1–2) | AD-17-26 |
+| "The eldest as father-in-law, the younger as brother-in-law" | Star *1929. The CE: one brother each day, and "a virgin again each day" (1.190.13–14) | AD-17-35 |
 | A year with each husband | No rotation; only the twelve-year rule | AD-18-16 |
 | Subhadrā drives the chariot | Arjuna forces her onto it | AD-19-11 |
 | Hanumān on the Khāṇḍava banner; "Sudarśana" at Khāṇḍava; Kṛṣṇa as charioteer | An unnamed monkey; the discus is not named; two chariots | AD-21-03, AD-21-06 |

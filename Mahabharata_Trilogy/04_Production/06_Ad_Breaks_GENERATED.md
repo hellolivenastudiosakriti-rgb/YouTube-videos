@@ -45,14 +45,14 @@
 | 2 | 13:55 | P1C04S13 EXT. HASTINAPURA SQUARES — THE TALK | Shehar ek naam le raha hai — aur woh naam Duryodhana ka nahi. | P1C04S14 INT. DHṚTARĀṢṬRA'S CHAMBER — FATHER AND SON |
 | 3 | 20:55 | P1C04S19 INT. "ŚIVA'S HOUSE", VĀRAṆĀVATA — THE SMELL | "Naam 'Shiv', par ashiv" — deewar se aati chārbi, ghee aur lākh ki gandh. | P1C04S20 INT. THE LAC HOUSE — NIGHT — VIDURA'S DIGGER |
 
-## P1C05 · अग्निकन्या (39:45) — 4 breaks
+## P1C05 · अग्निकन्या (41:45) — 4 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 7:35 | P1C05S08 INT. EKACAKRĀ — THE BRAHMIN'S INNER ROOMS — THE TURN | Ek ghar jismein har koi doosre ke badle marna chahta hai; aur ek bachcha ghaas ka tinka uthaata hai. | P1C05S09 INT. EKACAKRĀ — DAY TO DUSK — FIVE, AND ONE |
-| 2 | 16:15 | P1C05S18 EXT. GAṄGĀ, SOMAŚRAVĀYAṆA TĪRTHA — NIGHT — THE TORCH | Ek mashaal, ek gandharva, aur aag ka ek astra. | P1C05S19 EXT. GAṄGĀ BANK — BEFORE DAWN — "TĀPATYA" |
-| 3 | 24:00 | P1C05S28 EXT. ARENA — "THROW HER IN THE FIRE" — BHĪMA'S TREE | Kṛṣṇa ki pehli line: "yeh Arjuna hai, yadi main Vāsudeva hoon." | P1C05S29 EXT. ARENA — KARṆA AGAINST THE "BRĀHMAṆA" |
-| 4 | 31:30 | P1C05S34 INT. PĀṆḌAVA HALL — NIGHT — THE RULE (SHADOW PLAY) | Ek niyam banta hai: Draupadī ke saath baithe bhai ko jo dekhe, woh baarah saal van mein. | P1C05S35 EXT./INT. ARMOURY — NIGHT — ARJUNA'S CHOICE |
+| 1 | 8:45 | P1C05S09 INT. EKACAKRĀ — DAY TO DUSK — FIVE, AND ONE | "Mere paanch putra hain; unmein se ek jaayega." | P1C05S10 EXT. BAKA'S FOREST — DAY — THE MEAL |
+| 2 | 16:40 | P1C05S19 EXT. GAṄGĀ BANK — BEFORE DAWN — "TĀPATYA" | Gandharva ne kyon roka — aur kyon haara. | P1C05S20 EXT. UTKOCAKA TĪRTHA, DHAUMYA'S ĀŚRAMA — DAY — THE PUROHITA |
+| 3 | 25:35 | P1C05S29 EXT. ARENA — KARṆA AGAINST THE "BRĀHMAṆA" | Do bhai pehli baar aamne-saamne — aur ek doosre ko nahi pehchante. | P1C05S30 INT. POTTER'S WORKSHOP — AFTERNOON — KUNTĪ WAITS |
+| 4 | 33:30 | P1C05S42 INT. PĀṆḌAVA HALL — NIGHT — THE RULE (SHADOW PLAY) | Ek niyam banta hai: Draupadī ke saath baithe bhai ko jo dekhe, woh baarah saal van mein. | P1C05S43 EXT./INT. ARMOURY — NIGHT — ARJUNA'S CHOICE |
 
 ## P1C06 · खांडव और मय-सभा (25:25) — 2 breaks
 

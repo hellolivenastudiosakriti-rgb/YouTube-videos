@@ -2,7 +2,7 @@
 
 | Part | Chapters | Runtime | Clips to generate (incl. auto alt-takes) | VO characters (ElevenLabs) |
 |---|---|---|---|---|
-| भाग १ — प्रतिज्ञा और सभा | 7 | 191 min 50 s | 1977 | 49,840 |
+| भाग १ — प्रतिज्ञा और सभा | 7 | 193 min 50 s | 2019 | 51,743 |
 | भाग २ — वन और शंख | 8 | 185 min 05 s | 1812 | 45,002 |
 | भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | 10 | 238 min 05 s | 2417 | 97,958 |
 | ट्रेलर (Trailer) | 1 | 2 min 54 s | 4 new + 64 film clips pulled | 0 new (25 lines cut from film takes) |
@@ -100,7 +100,7 @@
 | P1C04S25 | INT. HASTINAPURA COURT — "TODAY PĀṆḌU HAS DIED" | 0:45 | LOC_HASTINAPURA_COURT | X_SERVANT DHR_B VID_B DUR_B X_KAURAVA_YOUTHS | 1.137.9–16 | Sab rote hain. Ek chehra kam rota hai — kyunki woh aur bhi jaanta hai. |
 | P1C04S26 | EXT. DEEP FOREST — NIGHT TO DUSK — SOUTH BY THE STARS | 1:00 | LOC_FOREST_NIGHT | YUD_B BHM_B KUN_C ARJ_B NAK_B SAH_B | 1.137.17–23; 1.138.1–8 | (chapter end, INTERVAL) Hastinapura shok manaata hai; Vidura kam. Aur andhere jungle mein Bhīma sabko uthaaye dakshin jaata hai — jab tak koi aage nahi chal sakta. |
 
-## P1C05 · अग्निकन्या — भाग १, अध्याय ५ (≈97:55 – 137:40) — 39:45 · 448 clips (174 auto alt-takes)
+## P1C05 · अग्निकन्या — भाग १, अध्याय ५ (≈97:55 – 139:40) — 41:45 · 490 clips (182 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -134,17 +134,25 @@
 | P1C05S28 | EXT. ARENA — "THROW HER IN THE FIRE" — BHĪMA'S TREE | 1:15 | LOC_SVAYAMVARA_ARENA | X_KING DRU_B X_BRAHMIN BHM_C ARJ_C KRS_A BAL_A | 1.180.1–22 (NOT CE: "he plants the tree and cuts it down when it fruits" *1856; Bhīma's taunt *1859; Balarāma's "come and fight" *1862) | Kṛṣṇa ki pehli line: "yeh Arjuna hai, yadi main Vāsudeva hoon." |
 | P1C05S29 | EXT. ARENA — KARṆA AGAINST THE "BRĀHMAṆA" | 1:35 | LOC_SVAYAMVARA_ARENA | BRO_A X_BRAHMIN ARJ_C BHM_C KRN_B SHL_A DUR_C X_KING KRS_A DRP_A | 1.181.1–36 (NOT CE: Duryodhana against Yudhiṣṭhira, the twins' fights *1866, App. I.99; "who are you, Arjuna or Pinākin?" *1868; "brāhmaṇas must be protected" (Ganguli)) | Do bhai pehli baar aamne-saamne — aur ek doosre ko nahi pehchante. |
 | P1C05S30 | INT. POTTER'S WORKSHOP — AFTERNOON — KUNTĪ WAITS | 0:25 | LOC_POTTER_HUT | KUN_C ARJ_C X_BRAHMIN | 1.181.37–40 |  |
-| P1C05S31 | INT. POTTER'S HUT — NIGHT | 0:45 | LOC_POTTER_HUT | BHM_C ARJ_C KUN_C DRP_A | 1.182.1–3 |  |
-| P1C05S32 | MONTAGE — KṚṢṆA'S VISIT, THE SPY, VYĀSA, FIVE WEDDINGS | 2:15 | LOC_POTTER_HUT LOC_KAMPILYA | KRS_A BAL_A YUD_C DHD_A DRU_B VYA_B DRP_A ARJ_D BHM_D NAK_D SAH_D YUD_D DHM_A | 1.183–1.191 (five-times boon repeated by Vyāsa 1.189.46) |  |
-| P1C05S33 | EXT. KHĀṆḌAVAPRASTHA — INDRAPRASTHA RISES | 1:15 | LOC_KHANDAVAPRASTHA | YUD_D BHM_D ARJ_D NAK_D SAH_D DRP_B KRS_A X_CRAFTSMAN | 1.192–1.199 |  |
-| P1C05S34 | INT. PĀṆḌAVA HALL — NIGHT — THE RULE (SHADOW PLAY) | 1:15 | LOC_INDRAPRASTHA_HALL | NRD_A YUD_D BHM_D ARJ_D NAK_D SAH_D DRP_B | 1.200–1.204 (the rule 1.204.27–29) | Ek niyam banta hai: Draupadī ke saath baithe bhai ko jo dekhe, woh baarah saal van mein. |
-| P1C05S35 | EXT./INT. ARMOURY — NIGHT — ARJUNA'S CHOICE | 1:30 | LOC_INDRAPRASTHA_HALL | BRB_A ARJ_D YUD_D DRP_B | 1.205 | Ek brāhmaṇ ki gaayein — ya barah saal ka vanvaas? |
-| P1C05S36 | MONTAGE — "बारह वर्ष" — ULŪPĪ, CITRĀṄGADĀ, THE FORDS | 2:00 | LOC_GANGA_NIGHT LOC_NAGA_PALACE LOC_MANALURA LOC_TIRTHA_FORDS LOC_PRABHASA | ARJ_D ULP_A KRV_A CTV_A CTR_A VRG_A KRS_A CR_CROCODILE | 1.206–1.210 (Citrāṅgadā's bride-price 1.207.21–22; NOT CE: Ulūpī's water-boon *2029) |  |
-| P1C05S37 | EXT. RAIVATAKA HILL — FESTIVAL — THE ABDUCTION | 2:00 | LOC_RAIVATAKA | SUB_A ARJ_D KRS_A X_YADAVA CR_HORSE_SAINYA_SUGRIVA | 1.211.1–24; 1.212.1–8 (Kṛṣṇa's advice 1.211.21–23; Arjuna drives himself 1.212.7–8; NOT CE: Subhadrā driving, App. I.115) |  |
-| P1C05S38 | INT. SUDHARMĀ HALL, DVĀRAKĀ — BALARĀMA'S FURY | 1:45 | LOC_DVARAKA_SUDHARMA | BAL_A KRS_A X_YADAVA | 1.212.9–31; 1.213.1–10 | Ek bhai jo poori prithvi Kauravon se khaali karna chahta hai — aur doosra jo muskurata hai. |
-| P1C05S39 | BIRTHS — AND A GUEST (CHAPTER HOOK) | 1:00 | LOC_INDRAPRASTHA_HALL LOC_YAMUNA_GROVE | SUB_A DRP_B X_NEWBORN KRS_A ARJ_D AGN_A | 1.213.55–75 (Abhimanyu; Draupadī's sons — names 1.57.102); 1.214 | (chapter end) Garmi ki dopahar, do mitra — aur ek brāhmaṇ jiski tvacha garmi ki lehron jaisi kaanpti hai. |
+| P1C05S31 | INT. POTTER'S WORKSHOP — LATE AFTERNOON — "ENJOY IT ALL TOGETHER" | 1:00 | LOC_POTTER_HUT | BHM_C ARJ_C DRP_A KUN_C YUD_C NAK_C SAH_C | 1.182.1–15 (NOT CE: "Mother, we have brought this alms" *1887; *1888–*1891) | Kuntī bina dekhe kehti hai: "sab milkar bhogo." |
+| P1C05S32 | INT. POTTER'S WORKSHOP — LATE AFTERNOON — "I AM KṚṢṆA" | 0:25 | LOC_POTTER_HUT | KRS_A BAL_A YUD_C BHM_C ARJ_C NAK_C SAH_C KUN_C | 1.183.1–9 (NOT CE: "by luck Kṛṣṇā was won by your valour" *1892; *1893) |  |
+| P1C05S33 | INT. POTTER'S WORKSHOP — NIGHT — THE FOOT-PILLOW | 0:30 | LOC_POTTER_HUT | DHD_A X_SERVANT BHM_C ARJ_C NAK_C SAH_C YUD_C KUN_C DRP_A | 1.184.1–13 (NOT CE: Dhṛṣṭadyumna's men sent "to find out who these brāhmaṇas are" *1894) |  |
+| P1C05S34 | INT. DRUPADA'S HALL, KĀMPILYA — NIGHT — "WHO WON MY DAUGHTER?" | 0:30 | LOC_KAMPILYA | DRU_B DHD_A | 1.184.14–18; 1.185.1–13 (NOT CE: "he who fought the sūta's son: Arjuna", "the one who threw Śalya: Bhīma" *1898–*1899; *1895–*1897) | Drupada: "kya meri maala shmashaan mein giri?" |
+| P1C05S35 | INT. POTTER'S WORKSHOP — DAY — THE PUROHITA | 0:25 | LOC_POTTER_HUT | X_BRAHMIN YUD_C BHM_C ARJ_C NAK_C SAH_C | 1.185.14–28 (NOT CE: *1900–*1901) |  |
+| P1C05S36 | INT. DRUPADA'S PALACE — DAY — THE WEAPONS; "A LOTUS FROM ONE LAKE TO ANOTHER" | 0:50 | LOC_KAMPILYA | YUD_C BHM_C ARJ_C NAK_C SAH_C KUN_C DRP_A DRU_B DHD_A X_MAID X_SERVANT VYA_B | 1.186.1–15; 1.187.1–32 (NOT CE: "seeds" (Ganguli); *1902–*1908) | Ek strī ke anek pati? Drupada: "kabhi nahi." |
+| P1C05S37 | INT. DRUPADA'S PALACE — DAY — VYĀSA | 0:25 | LOC_KAMPILYA | VYA_B DRU_B DHD_A YUD_C KUN_C BHM_C ARJ_C NAK_C SAH_C | 1.188.1–22 (NOT CE: Vārkṣī and the ten Pracetases *1910; *1909, *1911–*1912; App. I No. 100) | Vyāsa Drupada ka haath pakadkar andar le jaate hain: "sirf tum suno." |
+| P1C05S38 | INT. DRUPADA'S PALACE — DAY — THE FIVE INDRAS (SHADOW PLAY) | 0:20 | LOC_KAMPILYA | VYA_B DRU_B YUD_C BHM_C ARJ_C NAK_C SAH_C | 1.189.1–49 (NOT CE: the names of the former Indras *1916; *1913–*1915, *1917–*1922; App. I Nos. 101–102) |  |
+| P1C05S39 | INT. DRUPADA'S PALACE — DAY — FIVE WEDDINGS | 0:20 | LOC_KAMPILYA | DRU_B VYA_B DRP_A YUD_D BHM_D ARJ_D NAK_D SAH_D DHM_A | 1.190.1–18 (NOT CE: the "father-in-law, brother-in-law" śloka *1929; "golden standards" (Ganguli); *1923–*1928, *1930–*1932) |  |
+| P1C05S40 | INT. DRUPADA'S PALACE — DAY — KUNTĪ'S BLESSING | 0:15 | LOC_KAMPILYA | KUN_C DRP_A X_MAID YUD_D | 1.191.1–19 (NOT CE: Sītā, Pārvatī, Lopāmudrā *1934–*1936; "elephants of Madra" (Ganguli); *1933, *1937–*1940) |  |
+| P1C05S41 | EXT. KHĀṆḌAVAPRASTHA — INDRAPRASTHA RISES | 1:15 | LOC_KHANDAVAPRASTHA | YUD_D BHM_D ARJ_D NAK_D SAH_D DRP_B KRS_A X_CRAFTSMAN | 1.192–1.199 |  |
+| P1C05S42 | INT. PĀṆḌAVA HALL — NIGHT — THE RULE (SHADOW PLAY) | 1:15 | LOC_INDRAPRASTHA_HALL | NRD_A YUD_D BHM_D ARJ_D NAK_D SAH_D DRP_B | 1.200–1.204 (the rule 1.204.27–29) | Ek niyam banta hai: Draupadī ke saath baithe bhai ko jo dekhe, woh baarah saal van mein. |
+| P1C05S43 | EXT./INT. ARMOURY — NIGHT — ARJUNA'S CHOICE | 1:30 | LOC_INDRAPRASTHA_HALL | BRB_A ARJ_D YUD_D DRP_B | 1.205 | Ek brāhmaṇ ki gaayein — ya barah saal ka vanvaas? |
+| P1C05S44 | MONTAGE — "बारह वर्ष" — ULŪPĪ, CITRĀṄGADĀ, THE FORDS | 2:00 | LOC_GANGA_NIGHT LOC_NAGA_PALACE LOC_MANALURA LOC_TIRTHA_FORDS LOC_PRABHASA | ARJ_D ULP_A KRV_A CTV_A CTR_A VRG_A KRS_A CR_CROCODILE | 1.206–1.210 (Citrāṅgadā's bride-price 1.207.21–22; NOT CE: Ulūpī's water-boon *2029) |  |
+| P1C05S45 | EXT. RAIVATAKA HILL — FESTIVAL — THE ABDUCTION | 2:00 | LOC_RAIVATAKA | SUB_A ARJ_D KRS_A X_YADAVA CR_HORSE_SAINYA_SUGRIVA | 1.211.1–24; 1.212.1–8 (Kṛṣṇa's advice 1.211.21–23; Arjuna drives himself 1.212.7–8; NOT CE: Subhadrā driving, App. I.115) |  |
+| P1C05S46 | INT. SUDHARMĀ HALL, DVĀRAKĀ — BALARĀMA'S FURY | 1:45 | LOC_DVARAKA_SUDHARMA | BAL_A KRS_A X_YADAVA | 1.212.9–31; 1.213.1–10 | Ek bhai jo poori prithvi Kauravon se khaali karna chahta hai — aur doosra jo muskurata hai. |
+| P1C05S47 | BIRTHS — AND A GUEST (CHAPTER HOOK) | 1:00 | LOC_INDRAPRASTHA_HALL LOC_YAMUNA_GROVE | SUB_A DRP_B X_NEWBORN KRS_A ARJ_D AGN_A | 1.213.55–75 (Abhimanyu; Draupadī's sons — names 1.57.102); 1.214 | (chapter end) Garmi ki dopahar, do mitra — aur ek brāhmaṇ jiski tvacha garmi ki lehron jaisi kaanpti hai. |
 
-## P1C06 · खांडव और मय-सभा — भाग १, अध्याय ६ (≈137:40 – 163:05) — 25:25 · 251 clips (155 auto alt-takes)
+## P1C06 · खांडव और मय-सभा — भाग १, अध्याय ६ (≈139:40 – 165:05) — 25:25 · 251 clips (155 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -162,7 +170,7 @@
 | P1C06S12 | EXT. ROAD / INT. DHṚTARĀṢṬRA'S CHAMBER — THE LIE | 3:00 | LOC_HASTINAPURA_ROAD LOC_HASTINAPURA_CHAMBERS | DUR_C SHK_B DHR_B VID_B | 2.43.13–2.51 (Duryodhana's lie 2.46.27–31; Śakuni 2.44–2.45, 2.45.40) | Ek beta jo pita se jhooth bolta hai — aur ek mama jo sach jaanta hai, par chup rehta hai. |
 | P1C06S13 | INT. INDRAPRASTHA — NIGHT — THE INVITATION | 1:30 | LOC_INDRAPRASTHA_HALL | VID_B YUD_D BHM_D ARJ_D DRP_B | 2.52.11–16 | (chapter end) "Main lalkaar se kabhi peechhe nahi hat-ta" — aur ek maut ka nagaada. |
 
-## P1C07 · द्यूत — भाग १, अध्याय ७ (≈163:05 – 191:50) · PART I CLIMAX — 28:45 · 292 clips (156 auto alt-takes)
+## P1C07 · द्यूत — भाग १, अध्याय ७ (≈165:05 – 193:50) · PART I CLIMAX — 28:45 · 292 clips (156 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -478,11 +486,11 @@
 | Item | Count | Minutes |
 |---|---|---|
 | ELM | 4 | 3:25 |
-| FLOW | 236 | 398:45 |
+| FLOW | 237 | 401:30 |
 | SIL | 10 | 0:00 |
 | THEME-FLOW | 17 | 46:00 |
 | TRAILER-FLOW | 7 | 2:45 |
 | TRAILER-SIL | 4 | 0:00 |
 | ElevenLabs SFX defined (of which seamless loops) | 145 (46) | — |
-| Voices defined (VOX) | 116 | — |
-| Dialogue + narration lines | 1469 | 192,800 characters for TTS/STS |
+| Voices defined (VOX) | 117 | — |
+| Dialogue + narration lines | 1491 | 194,703 characters for TTS/STS |

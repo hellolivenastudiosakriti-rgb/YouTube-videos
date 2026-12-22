@@ -94,12 +94,13 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P1C05_F | Svayaṁvara pageant | FLOW | the road with the brāhmaṇas, the potter's workshop, Drupada's bow (S21–S23); royal pageant and the purohita's silence (S24); the kings who fail, THM_KRISHNA almost subliminal at the five (S25) | 3:55 |
 | MUS_P1C05_G | The bow | FLOW | THM_ARJUNA payoff, five beats for five arrows (S26); the white garland (S27) | 1:50 |
 | MUS_P1C05_H | Kings' brawl | FLOW | the kings' anger, Bhīma's tree, Kṛṣṇa's recognition (S28); light THM_WAR, Karṇa–Arjuna exchange, Bhīma–Śalya (S29) | 2:50 |
-| MUS_P1C05_I | "Sab milkar bhogo" | FLOW | Kuntī's held worry (S30); then a comic sting and a held question (S31) | 1:10 |
-| MUS_P1C05_J | Five weddings | FLOW | joyful shehnai wedding music, folk drums | 1:30 |
+| MUS_P1C05_I | "Sab milkar bhogo" | FLOW | Kuntī's held worry (S30); then a comic sting, a held question and the silent look of the five (S31) | 1:25 |
+| MUS_P1C05_J | Five weddings | FLOW | joyful shehnai wedding music, folk drums (S39); soft, with a THM_KUNTI phrase, for Kuntī's blessing (S40) | 0:35 |
 | MUS_P1C05_K | Indraprastha rises | FLOW | building montage, hammers as rhythm | 1:30 |
 | MUS_P1C05_L | Sunda–Upasunda (shadow play) | FLOW | shadow-puppet theatre ensemble: harmonium-free, mukhavina reed, chenda drum | 1:00 |
 | MUS_P1C05_M | Twelve years (Ulūpī, Citrāṅgadā, crocodiles) | FLOW | travel montage, sea and river colours | 2:00 |
 | MUS_P1C05_N | Raivataka festival | FLOW | festive Yādava song with joyful wordless chorus, clapping, drums | 1:30 |
+| MUS_P1C05_O | Five husbands | FLOW | THM_KRISHNA, warm, at the first meeting (S32); a quiet night line for the foot-pillow (S33); unease turning to hope for Drupada (S34); a calm, dignified line for the purohita, the weapons and the debate (S35–S36); Vyāsa (S37); a held, shimmering chord for the five Indras (S38) | 3:25 |
 | MUS_P1C06_A | Agni's hunger | FLOW | heat drone, crackling | 1:00 |
 | MUS_P1C06_B | Gāṇḍīva rises from the water | FLOW | THM_ARJUNA with THM_MAIN horns; awe | 2:00 |
 | MUS_P1C06_C | Khāṇḍava burns | FLOW | THM_WAR 138 BPM with a dissonant choir that makes the audience uneasy | 3:00 |
@@ -581,6 +582,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | VOX_U50 | Yāja | an elder priest's even, unmoved voice (1.155.36) | Natural · 0.85 · 0.3 |
 | VOX_U51 | Upayāja | a younger priest's gentle, sweet voice (*madhuraṁ vākyam*, 1.155.14), firm in refusal | Natural · 0.85 · 0.3 |
 | VOX_U52 | Kumbhīnasī | a gandharvī's frightened, pleading voice (1.158.32) | Natural · 0.85 · 0.4 |
+| VOX_U53 | Drupada's purohita | a courteous, measured court priest's voice, giving the king's message in order (1.185.15) | Natural · 0.85 · 0.3 |
 | VOX_CROWD | Crowd lines ("धिक्!", "भीष्म!", "अर्जुन!") | build from 12 different utility voices, each line generated 3× with slight variation, layered and panned | — |
 
 ---

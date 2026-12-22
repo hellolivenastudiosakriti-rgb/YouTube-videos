@@ -1,4 +1,4 @@
-# P1C05 · अग्निकन्या — भाग १, अध्याय ५ (≈97:55 – 137:40)
+# P1C05 · अग्निकन्या — भाग १, अध्याय ५ (≈97:55 – 139:40)
 **Logline:** "Mare hue" Pāṇḍav jungle mein rākṣasoṁ se ladte hain, ek nagari ko bachate hain, aur ek kahani sunte hain — aag se janmi ek kanya ki. Phir woh kanya unki ho jaati hai — paanchon ki. Indraprastha banta hai, ek niyam banta hai, aur Arjuna barah saal ke liye nikalta hai… Subhadrā ko lekar lautne ke liye.
 **Chapter hook (end):** Yamunā ke kinare aag jaisa ek brāhmaṇ — *"mujhe bhojan do."*
 
@@ -758,50 +758,217 @@
 
 ---
 
-## P1C05S31 · INT. POTTER'S HUT — NIGHT · ⏱ 0:45
+## P1C05S31 · INT. POTTER'S WORKSHOP — LATE AFTERNOON — "ENJOY IT ALL TOGETHER" · ⏱ 1:00
+- **LOC:** LOC_POTTER_HUT (afternoon)
+- **CAST:** BHM_C, ARJ_C, DRP_A, KUN_C, YUD_C, NAK_C, SAH_C
+- **CE:** 1.182.1–15 (NOT CE: "Mother, we have brought this alms" *1887; *1888–*1891)
+- **HOOK:** Kuntī bina dekhe kehti hai: "sab milkar bhogo."
+- **MUSIC:** MUS_P1C05_I (a comic sting, then a held question)
+- **AMB:** SFX_AMB_ROOM_TONE
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 6 | ING | BHM_C, ARJ_C, DRP_A | MS at the door, both glowing with delight, Draupadī between them | — | L01–L02 | — |
+| 02 | 4 | F2V | KUN_C | MS inside, by the hearth, not looking | — | L03 | — |
+| 03 | 4 | F2V | KUN_C | CU: she turns and sees the girl | — | L04 | MUS sting |
+| 04 | 12 | F2V | KUN_C, DRP_A, YUD_C | MS: she takes Draupadī's hand to Yudhiṣṭhira | afraid of adharma, ashamed | L05 | — |
+| 05 | 6 | F2V | YUD_C | MCU, a moment's thought, then to Arjuna | — | L06 | — |
+| 06 | 10 | F2V | ARJ_C | MCU | — | L07 | — |
+| 07 | 6 | ING | YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C, DRP_A | slow circle: five faces look at her, then at one another; no one speaks | — | — | silence |
+| 08 | 4 | F2V | YUD_C | CU: he reads their faces; a beat of Vyāsa's face [BRIDGE] | — | L08 | — |
+
+**DIALOGUE**
+- L01 · BHM_C · VOX_06 · [glad, together with Arjuna] भिक्षा! {CE 1.182.1}
+- L02 · ARJ_C · VOX_07 · [glad, together with Bhīma] भिक्षा! {CE 1.182.1}
+- L03 · KUN_C (O.S.) · VOX_04 · [without looking] सब मिलकर भोगो। {CE 1.182.2}
+- L04 · KUN_C · VOX_04 · [stricken] हाय, यह मैंने क्या कह दिया! {CE 1.182.2}
+- L05 · KUN_C · VOX_04 · [low, urgent] यह राजा द्रुपद की बेटी है; तुम्हारे छोटे भाइयों ने मुझे सौंपी। और मैंने भूल से कह दिया, 'सब मिलकर भोगो'। बताओ, कुरुश्रेष्ठ: मेरा कहा झूठ न हो, और पांचाल-राज की बेटी को अधर्म न छुए। {CE 1.182.4–5}
+- L06 · YUD_C · VOX_05 · पांडव, याज्ञसेनी को तुमने जीता है। अग्नि जलाओ; विधि से इसका हाथ थामो। {CE 1.182.7}
+- L07 · ARJ_C · VOX_07 · [firm] मुझे अधर्म का भागी मत बनाइए, राजन्। पहले आपका विवाह हो, फिर भीम का, फिर मेरा, फिर नकुल का, और सहदेव का। …हम सब आपकी आज्ञा में हैं। {CE 1.182.8–10}
+- L08 · YUD_C · VOX_05 · [quiet, decided] शुभ द्रौपदी हम सबकी पत्नी होगी। {CE 1.182.15}
+
+---
+
+## P1C05S32 · INT. POTTER'S WORKSHOP — LATE AFTERNOON — "I AM KṚṢṆA" · ⏱ 0:25
+- **LOC:** LOC_POTTER_HUT (afternoon)
+- **CAST:** KRS_A, BAL_A, YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C, KUN_C
+- **CE:** 1.183.1–9 (NOT CE: "by luck Kṛṣṇā was won by your valour" *1892; *1893)
+- **MUSIC:** MUS_P1C05_O (THM_KRISHNA, warm)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | ING | KRS_A, BAL_A, YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C | wide from the door: two men see Yudhiṣṭhira seated and the brothers round him, bright as fire | — | — | — |
+| 02 | 6 | F2V | KRS_A, YUD_C | MS: Kṛṣṇa kneels and presses Yudhiṣṭhira's feet | — | L01 | — |
+| 03 | 4 | ING | BAL_A, KRS_A, KUN_C | MS: Balarāma does the same; both take Kuntī's feet | — | — | — |
+| 04 | 6 | F2V | YUD_C, KRS_A | two-shot | — | L02–L03 | — |
+
+**DIALOGUE**
+- L01 · KRS_A · VOX_13 · [warm, low] मैं कृष्ण हूँ। {CE 1.183.4}
+- L02 · YUD_C · VOX_05 · [amazed] हम छिपकर रहते हैं, वासुदेव; तुमने हमें कैसे जाना? {CE 1.183.6}
+- L03 · KRS_A · VOX_13 · [laughing softly] छिपी हुई अग्नि भी पहचानी जाती है, राजन्। …भाग्य से तुम उस आग से बच निकले। …कोई राजा तुम्हें यहाँ न जाने। हम अपने डेरे को चलते हैं। {CE 1.183.7–9}
+
+---
+
+## P1C05S33 · INT. POTTER'S WORKSHOP — NIGHT — THE FOOT-PILLOW · ⏱ 0:30
 - **LOC:** LOC_POTTER_HUT (night)
-- **CAST:** BHM_C, ARJ_C, KUN_C, DRP_A
-- **CE:** 1.182.1–3
-- **MUSIC:** MUS_P1C05_I (comic sting, then a held question)
+- **CAST:** DHD_A, X_SERVANT, BHM_C, ARJ_C, NAK_C, SAH_C, YUD_C, KUN_C, DRP_A
+- **CE:** 1.184.1–13 (NOT CE: Dhṛṣṭadyumna's men sent "to find out who these brāhmaṇas are" *1894)
+- **MUSIC:** MUS_P1C05_O (night, quiet)
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | F2V | BHM_C, ARJ_C, DRP_A | MS at the door, grinning | — | L01 | — |
-| 02 | 8 | F2V | KUN_C | MS, back turned, kneading | — | L02 | — |
-| 03 | 8 | F2V | KUN_C | CU — she turns, sees Draupadī | — | L03 | — |
+| 01 | 4 | ING | DHD_A, X_SERVANT | night exterior: Dhṛṣṭadyumna posts his men and hides near the wall | — | — | crickets |
+| 02 | 8 | F2V | KUN_C, DRP_A | MS, evening: the alms set down; Kuntī tells her how to divide it | — | L01 | — |
+| 03 | 6 | ING | SAH_C, YUD_C, BHM_C, ARJ_C, NAK_C, KUN_C, DRP_A | top shot: Sahadeva spreads kuśa; deerskins; five heads to the south, Kuntī at their heads, Draupadī across their feet | — | L02 | — |
+| 04 | 6 | ING | YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C, DHD_A | low in the dark: the brothers talk of weapons and war; outside, Dhṛṣṭadyumna listens, then hurries away | — | — | low voices |
 
 **DIALOGUE**
-- L01 · BHM_C · VOX_06 · [laughing] माँ! भिक्षा लाए हैं! {CE 1.182.1}
-- L02 · KUN_C · VOX_04 · [without turning] सब मिलकर भोगो। {CE 1.182.2}
-- L03 · KUN_C · VOX_04 · [stricken] …हाय! यह मैंने क्या कह दिया! {CE 1.182.3}
+- L01 · KUN_C · VOX_04 · भद्रे, पहले भाग से बलि करो, ब्राह्मण को भिक्षा दो। फिर बचे का आधा: चारों के लिए, मेरे और अपने लिए; और आधा भीम को: यह वीर सदा बहुत खाता है। {CE 1.184.4–6}
+- L02 · VAI_A (V.O.) · VOX_00 · वह उनके पैरों का तकिया बनकर सोई; उसे कोई दुख नहीं हुआ। {CE 1.184.10}
 
 ---
 
-## P1C05S32 · MONTAGE — KṚṢṆA'S VISIT, THE SPY, VYĀSA, FIVE WEDDINGS · ⏱ 2:15
-- **LOC:** LOC_POTTER_HUT (night), LOC_KAMPILYA (day)
-- **CAST:** KRS_A, BAL_A, YUD_C, DHD_A, DRU_B, VYA_B, DRP_A, ARJ_D, BHM_D, NAK_D, SAH_D, YUD_D, DHM_A
-- **CE:** 1.183–1.191 (five-times boon repeated by Vyāsa 1.189.46)
+## P1C05S34 · INT. DRUPADA'S HALL, KĀMPILYA — NIGHT — "WHO WON MY DAUGHTER?" · ⏱ 0:30
+- **LOC:** LOC_KAMPILYA (night; Drupada's hall)
+- **CAST:** DRU_B, DHD_A
+- **CE:** 1.184.14–18; 1.185.1–13 (NOT CE: "he who fought the sūta's son: Arjuna", "the one who threw Śalya: Bhīma" *1898–*1899; *1895–*1897)
+- **HOOK:** Drupada: "kya meri maala shmashaan mein giri?"
+- **MUSIC:** MUS_P1C05_O (unease, then hope)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 12 | F2V | DRU_B | MCU, lamplight, pacing | — | L01 | — |
+| 02 | 6 | F2V | DHD_A, DRU_B | MS: the son, delighted, tells it all | the youth in the black deerskin, Kṛṣṇā holding it, the tree, the workshop, the mother | — | — |
+| 03 | 8 | F2V | DHD_A | MCU | — | L02 | — |
+
+**DIALOGUE**
+- L01 · DRU_B · VOX_32 · [afraid] कृष्णा कहाँ गई? कौन ले गया? …क्या किसी शूद्र, या कर देने वाले वैश्य के हाथ पड़ी? क्या मेरी माला श्मशान में गिरी? …बताओ, कौन है वह, जिसने आज मेरी बेटी को जीता? {CE 1.184.14–15, 17}
+- L02 · DHD_A · VOX_33 · [sure] वे निःसंदेह क्षत्रिय-श्रेष्ठ हैं; युद्ध की बातें करते हैं। …निश्चय ही वे छिपकर घूमते पार्थ हैं। {CE 1.185.12–13}
+
+---
+
+## P1C05S35 · INT. POTTER'S WORKSHOP — DAY — THE PUROHITA · ⏱ 0:25
+- **LOC:** LOC_POTTER_HUT (day)
+- **CAST:** X_BRAHMIN, YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C
+- **CE:** 1.185.14–28 (NOT CE: *1900–*1901)
+- **MUSIC:** MUS_P1C05_O
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 8 | F2V | X_BRAHMIN | MS: Drupada's purohita, courteous | — | L01 | — |
+| 02 | 4 | ING | BHM_C, X_BRAHMIN | MS: Bhīma gives him water for his feet and the guest-offering | — | — | — |
+| 03 | 8 | F2V | YUD_C | MCU, calm | — | L02 | — |
+
+**DIALOGUE**
+- L01 · X_BRAHMIN · VOX_U53 · पांचाल-राज आपको जानना चाहते हैं। …उनकी सदा यही कामना रही: 'अर्जुन धर्म से मेरी बेटी को पाए।' {CE 1.185.16, 19}
+- L02 · YUD_C · VOX_05 · राजा ने न वर्ण की शर्त रखी, न जीविका की, न कुल की, न गोत्र की। …दुर्बल वह धनुष नहीं चढ़ा सकता। {CE 1.185.23, 26}
+
+---
+
+## P1C05S36 · INT. DRUPADA'S PALACE — DAY — THE WEAPONS; "A LOTUS FROM ONE LAKE TO ANOTHER" · ⏱ 0:50
+- **LOC:** LOC_KAMPILYA (day; Drupada's palace)
+- **CAST:** YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C, KUN_C, DRP_A, DRU_B, DHD_A, X_MAID, X_SERVANT, VYA_B
+- **CE:** 1.186.1–15; 1.187.1–32 (NOT CE: "seeds" (Ganguli); *1902–*1908)
+- **HOOK:** Ek strī ke anek pati? Drupada: "kabhi nahi."
+- **MUSIC:** MUS_P1C05_O
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | T2V | — | tracking: chariots painted with golden lotuses roll to the palace | — | — | wheels, hooves |
+| 02 | 6 | ING | YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C, X_SERVANT | slow dolly through a hall of goods: fruit, garlands, ploughs, crafts, toys; at the end, armour, swords, bows and spears | they pass it all and go to the weapons | — | — |
+| 03 | 4 | F2V | DRU_B, DHD_A | MS: father and son exchange a look | — | — | — |
+| 04 | 8 | F2V | YUD_C, DRU_B | two-shot, aside | — | L01 | — |
+| 05 | 4 | F2V | DRU_B | CU: eyes swimming with joy | — | — | — |
+| 06 | 6 | F2V | YUD_C | MCU | — | L02 | — |
+| 07 | 6 | F2V | DRU_B | MCU, shaken | — | L03 | — |
+| 08 | 6 | F2V | YUD_C | MCU, steady | — | L04 | — |
+
+**DIALOGUE**
+- L01 · YUD_C · VOX_05 · हम क्षत्रिय हैं, राजन्, महात्मा पांडु के पुत्र। …आपकी यह बेटी कमलिनी की तरह एक सरोवर से दूसरे सरोवर में आई है। {CE 1.187.9–10}
+- L02 · YUD_C · VOX_05 · द्रौपदी हम सबकी रानी होगी, राजन्; माँ ने पहले ही ऐसा कहा है। …रत्न को साथ भोगना: यही हमारा नियम है। {CE 1.187.22, 24}
+- L03 · DRU_B · VOX_32 · [shocked] एक पुरुष की अनेक रानियाँ होती हैं; पर एक स्त्री के अनेक पति, कभी नहीं। …यह लोक और वेद के विरुद्ध है! {CE 1.187.26–27}
+- L04 · YUD_C · VOX_05 · धर्म सूक्ष्म है, महाराज; हम उसकी गति नहीं जानते। …मेरी वाणी ने कभी झूठ नहीं कहा। {CE 1.187.28–29}
+
+---
+
+## P1C05S37 · INT. DRUPADA'S PALACE — DAY — VYĀSA · ⏱ 0:25
+- **LOC:** LOC_KAMPILYA (day; Drupada's palace)
+- **CAST:** VYA_B, DRU_B, DHD_A, YUD_C, KUN_C, BHM_C, ARJ_C, NAK_C, SAH_C
+- **CE:** 1.188.1–22 (NOT CE: Vārkṣī and the ten Pracetases *1910; *1909, *1911–*1912; App. I No. 100)
+- **HOOK:** Vyāsa Drupada ka haath pakadkar andar le jaate hain: "sirf tum suno."
+- **MUSIC:** MUS_P1C05_O
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | F2V | DHD_A | MCU | — | L01 | — |
+| 02 | 4 | F2V | YUD_C | MCU | — | L02 | — |
+| 03 | 4 | F2V | KUN_C | CU | — | L03 | — |
+| 04 | 8 | F2V | VYA_B, DRU_B | MS: Vyāsa rises and takes the king by the hand into the palace; the others wait | — | L04 | — |
+
+**DIALOGUE**
+- L01 · DHD_A · VOX_33 · बड़ा भाई छोटे भाई की पत्नी के पास कैसे जाए? {CE 1.188.10}
+- L02 · YUD_C · VOX_05 · माता परम गुरु है; और उसने कहा था: 'भिक्षा की तरह भोगो।' {CE 1.188.15–16}
+- L03 · KUN_C · VOX_04 · [afraid] मुझे झूठ का तीव्र भय है; झूठ से कैसे छूटूँ? {CE 1.188.17}
+- L04 · VYA_B · VOX_18 · तुम झूठ से छूटोगी, भद्रे। …पांचाल, स्वयं मुझसे सुनो। {CE 1.188.18}
+
+---
+
+## P1C05S38 · INT. DRUPADA'S PALACE — DAY — THE FIVE INDRAS (SHADOW PLAY) · ⏱ 0:20
+- **LOC:** LOC_KAMPILYA (day; the king's inner rooms)
+- **CAST:** VYA_B, DRU_B, YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C
+- **CE:** 1.189.1–49 (NOT CE: the names of the former Indras *1916; *1913–*1915, *1917–*1922; App. I Nos. 101–102)
+- **MUSIC:** MUS_P1C05_O (a held, shimmering chord at the vision)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 6 | INS | — | STY_INLAY — a weeping woman whose tear becomes a golden lotus; a young god at dice on a mountain top; Indra frozen; a cave with four more Indras | shadow play on the wall | — | puppet theatre |
+| 02 | 4 | F2V | VYA_B, DRU_B | MS | — | L01 | — |
+| 03 | 4 | ING | YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C | Drupada's POV: the five, palm-tree tall, golden head-ornaments and garlands, coloured like fire and sun | — | — | MUS shimmer |
+| 04 | 4 | F2V | DRU_B, VYA_B | MS: he takes Vyāsa's feet | — | L02–L03 | — |
+
+**DIALOGUE**
+- L01 · VYA_B · VOX_18 · दिव्य दृष्टि लो: कुंती-पुत्रों को उनके पुराने शरीरों में देखो। {CE 1.189.35}
+- L02 · DRU_B · VOX_32 · [awed] महर्षि, आप में यह कोई आश्चर्य नहीं। {CE 1.189.40}
+- L03 · VYA_B · VOX_18 · शंकर ने कहा था: 'पाँच बार तुमने कहा, पति दो; …दूसरे शरीर में वैसा ही होगा।' {CE 1.189.46}
+
+---
+
+## P1C05S39 · INT. DRUPADA'S PALACE — DAY — FIVE WEDDINGS · ⏱ 0:20
+- **LOC:** LOC_KAMPILYA (day; the wedding hall)
+- **CAST:** DRU_B, VYA_B, DRP_A, YUD_D, BHM_D, ARJ_D, NAK_D, SAH_D, DHM_A
+- **CE:** 1.190.1–18 (NOT CE: the "father-in-law, brother-in-law" śloka *1929; "golden standards" (Ganguli); *1923–*1928, *1930–*1932)
 - **MUSIC:** MUS_P1C05_J (five weddings)
+- **SFX:** SFX_SACRIFICE_FIRE
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8×3 | F2V | KRS_A, BAL_A, YUD_C | MS, the potter's workshop at night | Kṛṣṇa and Balarāma enter; Kṛṣṇa presses Yudhiṣṭhira's feet — the first meeting | L01–L03 | — |
-| 02 | 8 | ING | DHD_A | night, crouched outside the hut | Dhṛṣṭadyumna spies and hears them talk of weapons and war | — | — |
-| 03 | 8 | F2V | DRU_B | MCU | Drupada's shock — five husbands? | L04 | — |
-| 04 | 8×2 | F2V | VYA_B, DRU_B | closed room, one lamp | Vyāsa shows Drupada a flash of five radiant men, and repeats the five-times boon | L05 | — |
-| 05 | 8×2 | ING | DRP_A, YUD_D, BHM_D, ARJ_D, NAK_D, SAH_D, DHM_A | weddings day after day, the brothers now in royal garments | — | L06 | MUS_P1C05_J |
+| 01 | 4 | F2V | DRU_B | MCU | — | L01 | — |
+| 02 | 4 | F2V | VYA_B | MS | — | L02 | — |
+| 03 | 8 | ING | DRP_A, YUD_D, BHM_D, ARJ_D, NAK_D, SAH_D, DHM_A | wide, a courtyard strewn with lotuses; Dhaumya joins Yudhiṣṭhira's hand with Kṛṣṇā's and leads them round the fire; dissolves, day after day, brother after brother | — | — | SFX_SACRIFICE_FIRE |
 
 **DIALOGUE**
-- L01 · KRS_A · VOX_13 · [warm, low, touching his feet] मैं कृष्ण हूँ। {CE 1.183.4}
-- L02 · YUD_C · VOX_05 · [amazed] हम तो छिपकर रहते थे, वासुदेव… तुमने हमें पहचाना कैसे? {CE 1.183.6}
-- L03 · KRS_A · VOX_13 · [laughing softly] छिपी हुई अग्नि भी पहचानी ही जाती है, राजन्। {CE 1.183.7}
-- L04 · DRU_B · VOX_32 · [shocked] एक स्त्री के अनेक पति? यह अधर्म है — लोक और वेद दोनों के विरुद्ध! {CE 1.188.6–7}
-- L05 · VYA_B · VOX_18 · [slowly] पिछले जन्म में इसने शंकर से पाँच बार कहा था — "पति दो"। शंकर बोले — पाँच बार कहा है, तो दूसरे जन्म में वैसा ही होगा। {CE 1.189.46}
-- L06 · VAI_A (V.O.) · VOX_00 · और दिन-प्रतिदिन, क्रम से — पाँचों भाइयों ने कृष्णा का पाणिग्रहण किया। {CE 1.190}
+- L01 · DRU_B · VOX_32 · यदि शंकर ने यह विधान किया है, धर्म हो या अधर्म, इसमें मेरा अपराध नहीं। {CE 1.190.4}
+- L02 · VYA_B · VOX_18 · आज पुण्य दिन है; आज चंद्रमा पुष्य में है: आज पहले तुम कृष्णा का हाथ थामो। {CE 1.190.5}
 
 ---
 
-## P1C05S33 · EXT. KHĀṆḌAVAPRASTHA — INDRAPRASTHA RISES · ⏱ 1:15
+## P1C05S40 · INT. DRUPADA'S PALACE — DAY — KUNTĪ'S BLESSING · ⏱ 0:15
+- **LOC:** LOC_KAMPILYA (day; the inner rooms)
+- **CAST:** KUN_C, DRP_A, X_MAID, YUD_D
+- **CE:** 1.191.1–19 (NOT CE: Sītā, Pārvatī, Lopāmudrā *1934–*1936; "elephants of Madra" (Ganguli); *1933, *1937–*1940)
+- **MUSIC:** MUS_P1C05_J (soft, THM_KUNTI)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 8 | F2V | KUN_C, DRP_A, X_MAID | MS: Drupada's women at Kuntī's feet; Kṛṣṇā in linen stands before her, hands joined | — | L01 | — |
+| 02 | 4 | ING | YUD_D | wide: Kṛṣṇa's gifts carried in; Yudhiṣṭhira accepts | — | — | — |
+
+**DIALOGUE**
+- L01 · KUN_C · VOX_04 · [loving] जैसे इंद्राणी इंद्र की, स्वाहा अग्नि की, रोहिणी सोम की, दमयंती नल की, …अरुंधती वसिष्ठ की, लक्ष्मी नारायण की: वैसे ही तुम अपने पतियों की हो। {CE 1.191.5–6}
+
+---
+
+## P1C05S41 · EXT. KHĀṆḌAVAPRASTHA — INDRAPRASTHA RISES · ⏱ 1:15
 - **LOC:** LOC_KHANDAVAPRASTHA (construction time-lapse)
 - **CAST:** YUD_D, BHM_D, ARJ_D, NAK_D, SAH_D, DRP_B, KRS_A, X_CRAFTSMAN
 - **CE:** 1.192–1.199
@@ -817,7 +984,7 @@
 
 ---
 
-## P1C05S34 · INT. PĀṆḌAVA HALL — NIGHT — THE RULE (SHADOW PLAY) · ⏱ 1:15
+## P1C05S42 · INT. PĀṆḌAVA HALL — NIGHT — THE RULE (SHADOW PLAY) · ⏱ 1:15
 - **LOC:** LOC_INDRAPRASTHA_HALL (night)
 - **CAST:** NRD_A, YUD_D, BHM_D, ARJ_D, NAK_D, SAH_D, DRP_B
 - **CE:** 1.200–1.204 (the rule 1.204.27–29)
@@ -837,7 +1004,7 @@
 
 ---
 
-## P1C05S35 · EXT./INT. ARMOURY — NIGHT — ARJUNA'S CHOICE · ⏱ 1:30
+## P1C05S43 · EXT./INT. ARMOURY — NIGHT — ARJUNA'S CHOICE · ⏱ 1:30
 - **LOC:** LOC_INDRAPRASTHA_HALL (night)
 - **CAST:** BRB_A, ARJ_D, YUD_D, DRP_B
 - **CE:** 1.205
@@ -858,7 +1025,7 @@
 
 ---
 
-## P1C05S36 · MONTAGE — "बारह वर्ष" — ULŪPĪ, CITRĀṄGADĀ, THE FORDS · ⏱ 2:00
+## P1C05S44 · MONTAGE — "बारह वर्ष" — ULŪPĪ, CITRĀṄGADĀ, THE FORDS · ⏱ 2:00
 - **LOC:** LOC_GANGA_NIGHT (Gaṅgā at night), LOC_NAGA_PALACE (underwater-lit), LOC_MANALURA (day), LOC_TIRTHA_FORDS (day), LOC_PRABHASA (day)
 - **CAST:** ARJ_D, ULP_A, KRV_A, CTV_A, CTR_A, VRG_A, KRS_A, CR_CROCODILE
 - **CE:** 1.206–1.210 (Citrāṅgadā's bride-price 1.207.21–22; NOT CE: Ulūpī's water-boon *2029)
@@ -879,7 +1046,7 @@
 
 ---
 
-## P1C05S37 · EXT. RAIVATAKA HILL — FESTIVAL — THE ABDUCTION · ⏱ 2:00
+## P1C05S45 · EXT. RAIVATAKA HILL — FESTIVAL — THE ABDUCTION · ⏱ 2:00
 - **LOC:** LOC_RAIVATAKA (festival day)
 - **CAST:** SUB_A, ARJ_D, KRS_A, X_YADAVA, CR_HORSE_SAINYA_SUGRIVA
 - **CE:** 1.211.1–24; 1.212.1–8 (Kṛṣṇa's advice 1.211.21–23; Arjuna drives himself 1.212.7–8; NOT CE: Subhadrā driving, App. I.115)
@@ -902,7 +1069,7 @@
 
 ---
 
-## P1C05S38 · INT. SUDHARMĀ HALL, DVĀRAKĀ — BALARĀMA'S FURY · ⏱ 1:45
+## P1C05S46 · INT. SUDHARMĀ HALL, DVĀRAKĀ — BALARĀMA'S FURY · ⏱ 1:45
 - **LOC:** LOC_DVARAKA_SUDHARMA (day)
 - **CAST:** BAL_A, KRS_A, X_YADAVA
 - **CE:** 1.212.9–31; 1.213.1–10
@@ -928,7 +1095,7 @@
 
 ---
 
-## P1C05S39 · BIRTHS — AND A GUEST (CHAPTER HOOK) · ⏱ 1:00
+## P1C05S47 · BIRTHS — AND A GUEST (CHAPTER HOOK) · ⏱ 1:00
 - **LOC:** LOC_INDRAPRASTHA_HALL (day), LOC_YAMUNA_GROVE (afternoon)
 - **CAST:** SUB_A, DRP_B, X_NEWBORN, KRS_A, ARJ_D, AGN_A
 - **CE:** 1.213.55–75 (Abhimanyu; Draupadī's sons — names 1.57.102); 1.214
@@ -955,3 +1122,4 @@
 * Aag se janm (S12–S15): "taambe jaise naakhoon, sundar bhauhein, bhare stan" nahi (*1697) · "devta-dānav-yakṣa chaahein" nahi (*1698) · "Arjuna ke laayak", "Pāṇḍu ki bahu", Drupada ka rona aur god nahi (*1689, *1691, *1699–*1700) · "ek beta aur ek beti" nahi (*1694; CE: "ek jodā") · rath ke baad "dharti sah na saki" nahi (*1696; CE: Kṛṣṇā ke baad, 1.155.46) · "Kauravon par sankat" nahi (Ganguli; CE: kshatriyon mein bhay, 1.155.45) · "das hazaar gaayein" nahi (Ganguli; CE: arbud) · Drupada ka Dhṛṣṭadyumna ko saunpna nahi (*1705) · "aadhe raajya ke badle" nahi (Ganguli) · palki nahi (*1703) · Jñānasāgara, Phālgun, matsya-yantra nahi (App. I.94) · naam brāhmaṇ rakhte hain (1.155.48), Drupada nahi.
 * Uttar ki raah (S16–S20): "Kaamdev ke baan" nahi (*1707; CE: "jaise kaanta chubha ho") · Vyāsa ghar mein nahi (CE mein vidaa pehle, 1.156.11; *1710–*1711) · "Śiva ka mandir" nahi (Ganguli; CE: tīrtha Somaśravāyaṇa) · "peit bhara ya khaali", saat nadiyon ke naam nahi (*1713–*1714) · "mashaal-baan" nahi (CE: mashaal aur dhaal, 1.158.23) · nadi par rath nahi (CE: gandharva paani mein, rath kinaare/jalta, 1.158.4, 28) · "bina patni, bina āśram" nahi (Ganguli; CE: na agni, na aahuti, 1.159.2) · "vivaahit kshatriya" nahi (Ganguli; CE: *kāmavṛtta*) · ghode gandharva ke paas (1.174.4) · Dhaumya "Bṛhaspati ke baraabar" nahi (*1802) · raah ke brāhmaṇ yahaan nahi (App. I.96).
 * Svayaṃvar (S21–S30): Karṇa baaki rajaon ki tarah dhanush nahi chadha paata (1.179.4: "karṇaśalyapramukhaiḥ… nānatam"); usko "sūta" kehkar mana karna CE nahi (*1827) · yantra ghoomta nahi, machhli aur paani nahi (1.176.10, 34) · "saat manzile mahal" nahi (Ganguli) · Draupadī ka shringaar nahi (App. I.98); haath mein sone ka vīrakāṃsya (1.176.30) · Dhṛṣṭadyumna behen ka haath nahi pakadta (*1813) · Paraśurāma/Agastya ki misaal nahi (*1841) · "Īśāna ko pranaam, Kṛṣṇa ko yaad" nahi (*1846) · maala gale mein daalna nahi (*1850, *1852–*1854); "white robe" nahi (Ganguli) · "ped lagaakar kaatna" nahi (*1856) · Bhīma ka taana nahi (*1859) · Yudhiṣṭhira–Duryodhana ki ladaai nahi (*1866; App. I.99) · Kṛṣṇa "yuddh band karo" nahi bolta; CE: "dharmeṇa labdhā" (1.181.32) · raja "deron" ko lautte hain, "raajyon" ko nahi (1.181.33).
+* Paanch pati (S31–S40): "माँ, भिक्षा लाए हैं" nahi (*1887; CE: sirf "भिक्षा!", 1.182.1) · Kuntī aata nahi goondhti; andar hai, dekhe bina bolti hai (1.182.2) · Draupadī 1.182–1.191 mein koi line nahi bolti · Kṛṣṇa ne dhanush kyon nahi chadhaya, nahi (*1891) · Dhṛṣṭadyumna "Karṇa se lada woh Arjuna, Śalya ko patka woh Bhīma" nahi (*1898–*1899) · "beej" (seeds) nahi (Ganguli; CE: kheti ki cheezein, 1.186.5) · Vārkṣī aur das Pracetas nahi (*1910; CE: sirf Jaṭilā Gautamī, 1.188.14) · Vyāsa Drupada ko "raajbhavan" le jaate hain, "private room" nahi (1.188.20) · Nāḷāyanī (App. I 100, 102), Bhaumāśvī (App. I 101), purane Indron ke naam (*1916) nahi · "jyeṣṭha shvashur, chhota devar" wala shlok nahi (*1929) · dahej mein "sone ke dhwaj" nahi (Ganguli; CE: sone se saje rath, 1.190.15) · Kuntī ke aashirvaad mein Sītā, Pārvatī, Lopāmudrā nahi (*1934–*1936) · "Madra ke haathi" nahi (Ganguli; CE: *bhadra* haathi, 1.191.17).
