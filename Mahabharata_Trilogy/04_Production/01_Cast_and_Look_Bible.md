@@ -63,11 +63,12 @@
 | CH_KRIPI | कृपी | T3 | thin dignified brahmin woman | — | 1.121 | — |
 | CH_ASHVATTHAMA | अश्वत्थामा | T2 | fierce handsome warrior with a natural jewel set in the centre of his forehead (a living gem in the skin), wild eyes | glowing jewel, sci-fi stone | jewel 10.15–16; lion's-tail banner 6.17.21 | VOX_31 |
 | CH_EKALAVYA | एकलव्य | T2 | dark-skinned forest youth, matted hair, mud-smeared limbs, open radiant face | — | "kr̥ṣṇaṁ malāvadigdhāṅgaṁ kr̥ṣṇājinadharaṁ jaṭilam" 1.123.18 | VOX_15E |
-| CH_DRUPADA | द्रुपद | T2 | proud king with a hawk nose and a grudge in his eyes | — | 1.122; 1.128; 1.155 | VOX_32 |
-| CH_DHRISHTADYUMNA | धृष्टद्युम्न | T2 | tall fire-born warrior with copper-dark skin, fierce bright eyes, high cheekbones | — | 1.155.33–39 | VOX_33 |
+| CH_DRUPADA | द्रुपद | T2 | proud king with a hawk nose and a grudge in his eyes | — | 1.122; 1.128; 1.154.25 (he grows thin); 1.155.1–3 (wrathful, *amarṣī*; sighing) | VOX_32 |
+| CH_DHRISHTADYUMNA | धृष्टद्युम्न | T2 | tall fire-born warrior, flame-coloured and terrible in form (*jvālāvarṇo ghorarūpaḥ*, 1.155.38), like a god (1.155.37); fierce bright eyes, high cheekbones [DESIGN] | — | 1.155.37–40, 49, 51 | VOX_33 |
 | CH_SHIKHANDI | शिखंडी | T2 | warrior born a woman: fine-boned face, intense eyes, androgynous grace | — | 5.189–193 | — |
-| CH_YAJA | याज | T3 | lean ascetic ritual priest | — | 1.155 | — |
-| CH_UPAYAJA | उपयाज | T3 | younger ascetic ritual priest | — | 1.155 | — |
+| CH_YAJA | याज | T3 | lean, calm elder brahmarṣi of the Kāśyapa line (*śāmyantau … kāśyapau*, 1.155.7; the elder, 1.155.15) [lean: DESIGN] | — | 1.155.7–8, 15–20, 29–37, 47–48 | VOX_U50 |
+| CH_UPAYAJA | उपयाज | T3 | the younger brahmarṣi, of firm vows (*kanīyāṁsam … dhṛtavratam*, 1.155.9), who speaks sweetly (1.155.14) | — | 1.155.7–19, 30–32 | VOX_U51 |
+| CH_PRISHATI | पृषती (द्रुपद की रानी) | T3 | Drupada's queen (*rājñi pṛṣati*, 1.155.34), dignified, proud [DESIGN] | — | 1.155.34–35, 47 | VOX_U49 |
 | CH_DHAUMYA | धौम्य | T2 | calm family priest, round face, grey beard | — | 1.174; 2.71.20 | VOX_35 |
 | CH_ANGARAPARNA | अंगारपर्ण (गंधर्व) | T3 | arrogant handsome gandharva warrior | — | 1.158 | VOX_U09 |
 | CH_KUMBHINASI | कुम्भीनसी | T3 | gandharva wife, pleading eyes | — | 1.158 | — |
@@ -103,6 +104,7 @@
 | CH_EKACHAKRA_WIFE | ब्राह्मणी | T3 | steady, self-controlled (*dāntā*, 1.145.31); she has borne children and calls herself old (*vṛddhā*, 1.146.32) | — | 1.146.1–36 | VOX_U19 |
 | CH_EKACHAKRA_DAUGHTER | ब्राह्मण-कन्या | T3 | a girl not yet of age (*bālām aprāptavayasam ajātavyañjanākṛtim*, 1.145.34), unwed (1.146.14), the elder sister | — | 1.145.34–37; 1.147.1–19 | VOX_U20 |
 | CH_EKACHAKRA_SON | ब्राह्मण का बालक | T3 | a small child (*bāla*, 1.147.20; 1.149.2), wide-eyed (*utphullanayana*), speaking sweetly and unclearly; he picks up a blade of grass (1.147.20–22) | — | 1.147.20–23; 1.149.2 | VOX_U47 |
+| CH_GUEST_BRAHMIN | अतिथि ब्राह्मण (एकचक्रा) | T3 | a travelling brāhmaṇa of strict vows (*saṁśitavrata*, 1.153.3), a storyteller of lands, tīrthas, the ways of kings and cities (1.153.6); wiry and sun-browned, bright watchful eyes [DESIGN] | — | 1.153.3–12; tells all of 1.154–1.155 | VOX_U48 |
 | CH_HIDIMBA | हिडिंब | T2 | huge misshapen man-eater: tawny eyes, red when enraged, gaping jaws, a huge mouth with eight sharp teeth, rough hair standing up, a body like a mass of clouds | horns, demon wings | "virūparūpaḥ piṅgākṣaḥ karālo" 1.139.2; rough hair 1.139.3; eight teeth 1.139.6; "lohitākṣo … ūrdhvakeśo … meghasaṃghātavarṣmā" 1.140.2 | VOX_52 |
 | CH_HIDIMBI | हिडिंबा | T2 | in her assumed human form, the finest: a face like the full moon, fine brows, nose and eyes, a fine hairline, delicate nails and skin; shy, smiling first (her own rākṣasī form the CE does not describe) | fangs in human form | "kṛtvā mānuṣam uttamam" 1.139.17; "samagrendunibhānanam … sukumāranakhatvacam" 1.140.13–14. "Tall and dark" is Kuntī (1.139.20); the dark, full-breasted Hiḍimbā is *1522 | VOX_53 |
 | CH_GHATOTKACHA | घटोत्कच | T2 | giant rākṣasa: bald pot-shaped shining head, misshapen fierce eyes, huge mouth, spike-like pointed ears; terrifying but loving | horns, hair | "virūpākṣaṁ mahāvaktraṁ śaṅkukarṇaṁ" 1.143.28; pot-head bald 1.143.34 | VOX_54 |
@@ -191,7 +193,7 @@
 | KRN_C | CH_KARNA | Aṅgarāja (mature, armoured) | 40–54 | P1,P2 | full | P1C07, P2C01, P2C04–P2C06 | short beard, hair tied back, the same living golden armour and earrings, crimson-and-gold Aṅga royal garments, gold armlets; bow Vijaya |
 | KRN_D | CH_KARNA | Vaikartana (after the cutting) | 54–55 | P2,P3 | full | P2C05, P2C07–P2C08, P3C01, P3C03, P3C10 | short beard, bare unscarred chest with a faint sunlit radiance, simple white and saffron garments, no armour, bare whole earlobes |
 | KRN_E | CH_KARNA | Senāpati (war) | 55 | P3 | full | P3C03–P3C06, P3C09–P3C10 | beard, hair bound under a bronze helmet-band, ordinary bronze-scaled armour, quiver, bow Vijaya; banner of a golden elephant-girth rope |
-| DRP_A | CH_DRAUPADI | Yājñasenī (fire-born, bride) | ~18 | P1 | full | P1C05 | rising from a fire altar: hair loose and curling, single unbleached cotton garment, ash on the shoulders, no jewellery; as bride: red-bordered silk and a white garland |
+| DRP_A | CH_DRAUPADI | Yājñasenī (fire-born, bride) | ~18 | P1 | full | P1C05 | rising from the middle of the altar: dark-blue curling hair loose [CE 1.155.41–42]; single unbleached cotton garment, ash on the shoulders, no jewellery [DESIGN]; as bride: red-bordered silk and a white garland [DESIGN] |
 | DRP_B | CH_DRAUPADI | Samrājñī (Indraprastha) | 20–35 | P1 | full | P1C05–P1C07 | hair in a heavy coiled braid with flowers, indigo-and-gold wild silk, gold ornaments, gold hair ornament at the parting |
 | DRP_C | CH_DRAUPADI | Ekavastrā (Sabhā) | ~35 | P1 | full | P1C07 | one plain cotton garment (she is in her period), hair loose and dishevelled from being dragged, no ornaments, red-rimmed furious eyes; at the departure the garment wet and blood-stained |
 | DRP_D | CH_DRAUPADI | Vanavāsinī | 36–48 | P1,P2 | full | P1C07 (end), P2C01–P2C05 | long hair unbound, bark-cloth and deerskin garments, one bead string, sun-darkened face, burning eyes |
@@ -259,7 +261,7 @@
 | VID_C | CH_VIDURA | Mahātmā (forest) | ~95 | P3 | full | P3C10 | skeleton-thin, matted white hair, a pebble in his mouth, smeared with forest dust, leaning on a tree; CE says digvāsā (naked, 15.33.17) — shown with a strip of bark cloth and framed with restraint |
 | DRO_A | CH_DRONA | Young (flashback) | 14–18 | P1 | single | P1C03 | dark young brahmacārin with matted hair (*jaṭila*, 1.122.25), āśrama cotton, sacred thread [changed 21 Dec: CE words; the age is DESIGN] |
 | DRO_B | CH_DRONA | Poor brahmin | ~50 | P1 | full | P1C03 | dark, poor (*dhanacyuta*, 1.122.3), threadbare white cloth, sacred thread [changed 21 Dec to CE words] |
-| DRO_C | CH_DRONA | Ācārya | 54–72 | P1,P2 | full | P1C03–P1C04, P1C07, P2C07 | white hair and white beard, white cotton, white sacred thread (1.124.17); dark skin, bow, deerskin over the shoulder; at the arena all in white with white garlands and white sandal paste (1.124.17) [changed 21 Dec: the CE gives the white hair; skin, bow and deerskin are DESIGN] |
+| DRO_C | CH_DRONA | Ācārya | 54–72 | P1,P2 | full | P1C03–P1C05, P1C07, P2C07 | white hair and white beard, white cotton, white sacred thread (1.124.17); dark skin, bow, deerskin over the shoulder; at the arena all in white with white garlands and white sandal paste (1.124.17) [changed 21 Dec: the CE gives the white hair; skin, bow and deerskin are DESIGN] |
 | DRO_D | CH_DRONA | War (85) | 84–85 | P2,P3 | full | P2C06, P2C08, P3C01, P3C03–P3C05, P3C10 | grey-white hair down to the ears, dark skin, armour over white cotton; banner of a golden altar with a black deerskin; red horses |
 | VYA_A | CH_VYASA | Niyoga | ~30 | P1 | full | P1C02 | matted tawny hair piled high, rough tawny beard, bark-cloth lower garment, dark skin (kṛṣṇa, 1.99.14; 1.100.5) |
 | VYA_B | CH_VYASA | Maharṣi | ageless | P1,P2,P3 | full | P1C01–P1C02, P1C05, P2C02, P3C01, P3C07–P3C10 | tawny matted locks streaked with white, long tawny-white beard, bark cloth and black deerskin, wooden water-pot, barefoot |
@@ -313,12 +315,13 @@
 | DRU_A | CH_DRUPADA | Young (flashback) | 14–18 | P1 | single | P1C03 | a prince studying in an āśrama (1.121.9; 1.122.26): āśrama white cotton |
 | DRU_B | CH_DRUPADA | Rājā | ~55 | P1 | full | P1C03–P1C05 | gold diadem, red-gold silk |
 | DRU_C | CH_DRUPADA | Vṛddha (war) | ~85 | P2,P3 | full | P2C07–P2C08, P3C02, P3C04–P3C05 | white beard, armour |
-| DHD_A | CH_DHRISHTADYUMNA | Agnija | ~20 | P1 | full | P1C05 | armour and bow as he steps from the fire, ash on the skin |
+| DHD_A | CH_DHRISHTADYUMNA | Agnija | ~20 | P1 | full | P1C05 | rising from the fire: a diadem, the finest armour, a sword, arrows and a bow [CE 1.155.38]; ash on the skin [DESIGN] |
 | DHD_B | CH_DHRISHTADYUMNA | Senāpati | ~48 | P2,P3 | full | P2C08, P3C04–P3C05, P3C07–P3C08 | bronze armour, sword, commander's banner |
 | SKH_A | CH_SHIKHANDI | Śikhaṇḍinī → Śikhaṇḍin | ~20 | P2 | single | P2C08 | first a girl's garments, then a warrior's |
 | SKH_B | CH_SHIKHANDI | War | ~45 | P3 | full | P3C03, P3C08 | bronze armour, bow |
 | YAJ_A | CH_YAJA | — | ~60 | P1 | group:GRP_YAJA | P1C05 | bark and white cotton, ash |
 | UPY_A | CH_UPAYAJA | — | ~50 | P1 | group:GRP_YAJA | P1C05 | bark and white cotton, ash |
+| PRS_A | CH_PRISHATI | Rājñī | ~40 | P1 | single | P1C05 | her face anointed with fragrant paste [CE 1.155.35: *avaliptaṁ me mukham … puṇyān gandhān*]; a queen's silk and gold ornaments [DESIGN] |
 | DHM_A | CH_DHAUMYA | — | ~50 | P1,P2,P3 | full | P1C05, P1C07, P2C01–P2C04, P3C09 | white cotton, sacred thread, kuśa grass in hand |
 | ANG_A | CH_ANGARAPARNA | — | ageless | P1 | group:GRP_GANDHARVA | P1C05 | silver-edged silks, chariot of painted wood |
 | KMB_A | CH_KUMBHINASI | — | ageless | P1 | group:GRP_GANDHARVA | P1C05 | pale silks |
@@ -360,6 +363,7 @@
 | EKW_A | CH_EKACHAKRA_WIFE | — | ~40 | P1 | group:GRP_EKACHAKRA | P1C05 | threadbare cotton [DESIGN] |
 | EKD_A | CH_EKACHAKRA_DAUGHTER | — | ~11 | P1 | group:GRP_EKACHAKRA | P1C05 | threadbare cotton [DESIGN] |
 | EKS_A | CH_EKACHAKRA_SON | — | ~4 | P1 | group:GRP_EKACHAKRA | P1C05 | a small loincloth [DESIGN] |
+| GBR_A | CH_GUEST_BRAHMIN | — | ~50 | P1 | single | P1C05 | a traveller's worn white cotton, dust of the road, a sacred thread and a walking staff [DESIGN] |
 | HDM_A | CH_HIDIMBA | — | ageless | P1 | full | P1C05 | rough hair standing up [CE 1.139.3; 1.140.2]; hide loincloth and bones [DESIGN] |
 | HDB_A | CH_HIDIMBI | — | ageless | P1 | full | P1C05 | divine ornaments, every ornament, garlands filling her crest, very fine cloth [CE 1.139.18; 1.140.13–14] |
 | GHT_A | CH_GHATOTKACHA | — | ageless | P1,P2,P3 | full | P1C05, P2C03, P3C02, P3C05, P3C10 | black leather and bronze, huge bow; in war iron armour hung with bells |

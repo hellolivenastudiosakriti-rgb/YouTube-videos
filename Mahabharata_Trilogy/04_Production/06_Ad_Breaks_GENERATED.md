@@ -1,6 +1,6 @@
 # AD BREAKS — AUTO-GENERATED from `05_Scene_Index_GENERATED.md` (`tools/ad_breaks.py`)
 
-**53 breaks in 25 chapters.** Placed by rule; the Brain strengthens any weak hook in the script pass.
+**55 breaks in 25 chapters.** Placed by rule; the Brain strengthens any weak hook in the script pass.
 
 **YouTube facts (checked 5 Dec 2026):**
 - Mid-rolls are possible only on monetized videos of 8 minutes or more. Every chapter qualifies (17:30–32:15).
@@ -34,23 +34,25 @@
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 8:05 | P1C03S06 EXT. PLAYING FIELD — THE BALL IN THE WELL | Ek dubla-patla brāhmaṇ hansta hai — aur saare raajkumaar chup. | P1C03S07 INT. BHĪṢMA'S HALL — DROṆA'S STORY AND HIS PRICE |
+| 1 | 8:05 | P1C03S06 EXT. OUTSIDE HĀSTINAPURA — THE BALL IN THE WELL | Ek garib brāhmaṇ dheere se muskurata hai — aur saare raajkumaar chup. | P1C03S07 INT. BHĪṢMA'S HALL — DROṆA'S STORY AND HIS PRICE |
 | 2 | 16:05 | P1C03S11 EXT. EKALAVYA'S CLEARING — MORNING — THE THUMB | Woh muskurata hai — aur angootha kaat deta hai. Camera khoon par nahi, Arjuna ke chehre par. | P1C03S12 EXT. TRAINING GROUND — DAWN — THE BIRD |
 
-## P1C04 · रंगभूमि और लाक्षागृह (24:05) — 2 breaks
+## P1C04 · रंगभूमि और लाक्षागृह (27:20) — 3 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 7:45 | P1C04S06 EXT. ARENA GATE — THE FATHER | Naya raja dhanush gira deta hai — ek boodhe saarathi ke pairon mein. | P1C04S07 EXT. ARENA — THE TAUNT |
-| 2 | 15:20 | P1C04S11 INT. DHṚTARĀṢṬRA'S CHAMBER / A DARK ROOM — THE PLOT | Ek pita jo "na" kehna chahta hai — aur ek mantri ko diya gaya daahina haath. | P1C04S12 EXT. CITY BOUNDARY — MORNING — VIDURA'S RIDDLE |
+| 1 | 6:45 | P1C04S05 EXT. ARENA — CORONATION OF AṄGA |  | P1C04S06 EXT. ARENA GATE — THE FATHER |
+| 2 | 13:55 | P1C04S13 EXT. HASTINAPURA SQUARES — THE TALK | Shehar ek naam le raha hai — aur woh naam Duryodhana ka nahi. | P1C04S14 INT. DHṚTARĀṢṬRA'S CHAMBER — FATHER AND SON |
+| 3 | 20:55 | P1C04S19 INT. "ŚIVA'S HOUSE", VĀRAṆĀVATA — THE SMELL | "Naam 'Shiv', par ashiv" — deewar se aati chārbi, ghee aur lākh ki gandh. | P1C04S20 INT. THE LAC HOUSE — NIGHT — VIDURA'S DIGGER |
 
-## P1C05 · अग्निकन्या (31:45) — 3 breaks
+## P1C05 · अग्निकन्या (35:15) — 4 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 8:15 | P1C05S05 EXT. BAKA'S FOREST — DAY — THE MEAL | Comedy se horror ek cut mein. | P1C05S06 INT. BRAHMIN'S HOUSE / DRUPADA'S ALTAR — THE TALE |
-| 2 | 16:00 | P1C05S09 EXT. ARENA — THE BRAHMIN — ELEVATION #5 |  | P1C05S10 EXT. ARENA YARD — THE KINGS' BRAWL |
-| 3 | 23:30 | P1C05S14 INT. PĀṆḌAVA HALL — NIGHT — THE RULE (SHADOW PLAY) |  | P1C05S15 EXT./INT. ARMOURY — NIGHT — ARJUNA'S CHOICE |
+| 1 | 7:35 | P1C05S08 INT. EKACAKRĀ — THE BRAHMIN'S INNER ROOMS — THE TURN | Ek ghar jismein har koi doosre ke badle marna chahta hai; aur ek bachcha ghaas ka tinka uthaata hai. | P1C05S09 INT. EKACAKRĀ — DAY TO DUSK — FIVE, AND ONE |
+| 2 | 14:00 | P1C05S15 EXT. DROṆA'S ĀŚRAMA — DAWN — THE PUPIL | Guru apne hi hatyaare ko dhanush thamaata hai. | P1C05S16 INT. BRAHMIN'S HOUSE, EKACAKRĀ — KUNTĪ AND VYĀSA |
+| 3 | 21:30 | P1C05S20 EXT. ARENA YARD — THE KINGS' BRAWL | Do bhai pehli baar aamne-saamne — aur ek doosre ko nahi pehchante. | P1C05S21 INT. POTTER'S HUT — NIGHT |
+| 4 | 28:30 | P1C05S25 EXT./INT. ARMOURY — NIGHT — ARJUNA'S CHOICE | Ek brāhmaṇ ki gaayein — ya barah saal ka vanvaas? | P1C05S26 MONTAGE — "बारह वर्ष" — ULŪPĪ, CITRĀṄGADĀ, THE FORDS |
 
 ## P1C06 · खांडव और मय-सभा (25:25) — 2 breaks
 

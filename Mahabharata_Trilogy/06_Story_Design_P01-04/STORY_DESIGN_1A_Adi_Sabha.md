@@ -475,13 +475,24 @@ This sequence is an intercut, in this order:
 - **Screenplay:** `../03_Screenplays/1A/A18_Ekachakra.md` (v1, 22 Dec).
 
 **A19 · Born from the fire (1:40–1:44)**
-- The guest tells of Pañcāla (AD-17-01). This is the CE's natural cut.
-- Drupada and the brothers Yāja and Upayāja (1.155.10–33).
+- **The guest (AD-17-01):** a brāhmaṇa of strict vows lodges with their host (1.153.3–4) and tells of lands and tīrthas; at the end, of Pañcāla: Yājñasenī's svayaṃvara, the births of Dhṛṣṭadyumna and Śikhaṇḍin, Kṛṣṇā "not born of a womb" (1.153.7–8). "How were those two dear friends parted?" (1.153.11). From 1.154.1 to the end of 1.155 the speaker is the guest (*brāhmaṇa uvāca*). Not knowing who listens, he says: "the five sons of Pāṇḍu defeated Drupada, bound him and showed him to Droṇa" (1.154.22). The dishonour never left Drupada's heart (1.154.25).
+- **Drupada (AD-17-02):** wrathful and sighing, he roams the brāhmaṇas' dwellings (1.155.1–4); by the Kalmāṣī on the Gaṅgā he finds Yāja and Upayāja (1.155.5–7). To the younger: "a son for Droṇa's death… an *arbuda* of cows" (1.155.11). "Not I" (1.155.13). After a year: "my elder brother picked up a fruit fallen on ground whose cleanness he did not know… I think he wants the fruit" (1.155.15, 19). Drupada to Yāja: "eight *ayuta* of cows… a son, unconquerable, Droṇa's end" (1.155.21, 29). "So be it" (1.155.30).
+- **"Come, or stay" (AD-17-03):** "Come to me, queen Pṛṣatī: a pair has come to you" (1.155.34). "My mouth is still anointed… wait, Yāja" (1.155.35). "Come, or stay" (1.155.36).
 - **SET@102:**
-  - Dhṛṣṭadyumna rises from the fire, crowned and armoured, and mounts a chariot; the voice: "This prince is born for Droṇa's death" (AD-17-04);
-  - then Kṛṣṇā from the altar: dark, lotus-eyed, blue curling hair, fragrant like a blue lotus for a krośa (1.155.41–43);
-  - the voice: "Kṛṣṇā will lead the kṣatra to destruction" (1.155.44–45).
-- **QUIET@103:** "Let them know no mother but me" (1.155.47). Droṇa takes his own killer as a pupil (AD-17-06).
+  - Dhṛṣṭadyumna rises from the fire: flame-coloured, terrible, with a diadem, armour, sword, arrows and bow, roaring; he mounts a chariot; "Good! Good!" (1.155.37–39). The voice: "born for Droṇa's death" (AD-17-04; 1.155.40);
+  - then Kṛṣṇā from the middle of the altar: dark, lotus-eyed, blue curling hair, fragrant like a blue lotus for a krośa (1.155.41–43);
+  - the voice: "Best of all women, Kṛṣṇā will bring the kṣatra to destruction… a great fear for the kṣatriyas" (1.155.44–45). The Pāñcālas roar like lions (1.155.46).
+- **QUIET@103:** "Let these two know no mother but me" (1.155.47). The brāhmaṇas name them (1.155.48–50). Droṇa takes his own killer as a pupil: "what is fated cannot be escaped… to guard his own fame" (AD-17-06; 1.155.51–52).
+- **Not CE:** brahmacārins with matted hair (*1674); "friendship only between equals" (*1677); Karṇa and Duryodhana beaten first, Arjuna alone (*1682–*1683); "friendship for ever" (*1686; Ganguli prints it); **"or a wife for Arjuna"** (*1689); "a daughter for Pāṇḍu's daughter-in-law" (*1691); "a boy and a girl" (*1694); the earth shaking after the chariot (*1696); **copper nails, fine brows, full breasts** (*1697); "wanted by gods, dānavas, yakṣas" (*1698); "a match for Arjuna"; Drupada weeping, "Pāṇḍu's daughter-in-law" (*1699–*1700); the palanquin (*1703); Drupada hands his son to Droṇa (*1705); Jñānasāgara, Phālguna, the fish-machine (App. 94); the lac-house news reaching Drupada (App. 95). Ganguli's "ten thousand kine" (CE: an *arbuda*), "danger for the Kauravas" (CE: the kṣatriyas, 1.155.45) and "in requital of half the kingdom" (1.155.52) are his.
+- **Notes from the screenplay (22 Dec):**
+  - Four scenes, one location each: the guest at night (`LOC_EKACHAKRA`), Yāja's hermitage (a new set, `LOC_YAJA_ASHRAMA`, 1.155.5), the altar (`LOC_DRUPADA_ALTAR`), Droṇa's house (`LOC_DRONA_ASHRAMA`).
+  - The narration in A19.2–A19.4 is the guest's voice, not Vaiśaṃpāyana's: the CE frame.
+  - The queen was not at the altar when the oblation went in (1.155.35–37); she comes after (1.155.47).
+  - One pāda of the naming (*dharmād dyutsaṁbhavād api*, 1.155.49) is a knot; the film does not speak it.
+  - New speaking parts: the guest (`CH_GUEST_BRAHMIN`, `GBR_A`, `VOX_U48`), the queen (`CH_PRISHATI`, `PRS_A`, `VOX_U49`), Yāja (`VOX_U50`), Upayāja (`VOX_U51`).
+  - Production `P1C05` S12 (the old tale, 2:45, 1.153–1.157) becomes S12–S15 (4:00) plus S16 (the old 1.156–1.157 lines, 0:30) until A20; the chapter grows by 1:45, so P1C06–P1C07 shift by 1:45. Later P1C05 scenes are renumbered (+4); the trailer's Kṛṣṇā pull is now `P1C05S14-08`, its sky voice `P1C05S14 L08`.
+  - Trims for time (the guest's retelling 1.154.1–21, 23–24, already shown in A11–A14; Drupada 1.155.12, 22–28; Upayāja 1.155.16–18, 32; 1.153.11ab) are kept whole for the OTT version.
+- **Screenplay:** `../03_Screenplays/1A/A19_Agni_se_Janm.md` (v1, 22 Dec).
 
 **A20 · The road north (1:44–1:47)**
 - Kuntī: "let's go to Pañcāla" (1.156.3–9). Vyāsa: "Kṛṣṇā, Pṛṣata's daughter, is designated as your wife — go" (1.157.6–14).
@@ -695,7 +706,8 @@ Each name card appears the first time the character is seen as an adult or on a 
 | The Niṣāda woman and her five sons | A16 · AD-16-11 | Come to the feast by chance, "driven by time" (1.136.7) | — (no name card: the CE gives no name) | — |
 | Hiḍimba, Hiḍimbā, Ghaṭotkaca | A17 · AD-16-16, AD-16-20 | Hiḍimba yawning on the *śāla* tree (1.139.3); Hiḍimbā "like a shy creeper" (1.139.18); Ghaṭotkaca taking his parents' feet (1.143.33) | हिडिम्ब / हिडिम्बा / घटोत्कच | Hiḍimba: tawny-eyed, then red-eyed (1.139.2; 1.140.2). Hiḍimbā: the finest human form (1.139.17; 1.140.13–14). Ghaṭotkaca: bald, spike-eared, a great archer (1.143.28–33) |
 | The brāhmaṇa of Ekacakrā, his wife, daughter and small son; Baka | A18 · AD-16-22, AD-16-23, AD-16-26 | The boy's blade of grass (1.147.22); Bhīma eating while Baka beats his back (1.151.10–11) | बक (the town: एकचक्रा) | The family: the father's face twisted with grief (1.145.19). Baka: huge, as if splitting the earth, a three-furrowed brow (1.151.4); like a mountain peak (1.152.9) |
-| Draupadī, Dhṛṣṭadyumna | A19 · AD-17-04/05 | Rise from the fire and the altar | कृष्णा · याज्ञसेनी / धृष्टद्युम्न | Blue-lotus fragrance; blue curling hair (1.155.41–43) / innate armour |
+| The guest brāhmaṇa; Drupada's queen Pṛṣatī; Yāja and Upayāja | A19 · AD-17-01, AD-17-02, AD-17-03 | The guest's "the five sons of Pāṇḍu… bound him" to the five (1.154.22); Upayāja's "Not I" (1.155.13); the queen's "wait, Yāja" (1.155.35) | याज / उपयाज (no name card for the guest: the CE gives no name) | The guest: of strict vows (1.153.3). Yāja and Upayāja: calm brahmarṣis of the Kāśyapa line (1.155.7). The queen: her mouth anointed, bearing holy scents (1.155.35) |
+| Draupadī, Dhṛṣṭadyumna | A19 · AD-17-04/05 | Rise from the fire and the altar | कृष्णा · याज्ञसेनी / धृष्टद्युम्न | Dark, lotus-eyed; blue curling hair; blue-lotus fragrance for a krośa (1.155.42–43) / flame-coloured, with a diadem, the finest armour, sword, arrows and bow (1.155.38) |
 | Dhaumya | A20 · AD-17-15 | Becomes the priest | धौम्य | Later: the kuśa and the sāmans of Yama (2.71.7) |
 | Kṛṣṇa, Balarāma | A21 · AD-17-23 | Recognises Arjuna in disguise | वासुदेव कृष्ण / बलराम | Later: the discus and Kaumodakī (1.216.21–25). Balarāma: garlanded, in blue (AD-19-13) |
 | Śalya | A21 · AD-17-24 | Thrown by Bhīma | शल्य · मद्रराज | — |

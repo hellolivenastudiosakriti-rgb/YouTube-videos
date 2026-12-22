@@ -1,4 +1,4 @@
-# P1C05 · अग्निकन्या — भाग १, अध्याय ५ (≈97:55 – 131:25)
+# P1C05 · अग्निकन्या — भाग १, अध्याय ५ (≈97:55 – 133:10)
 **Logline:** "Mare hue" Pāṇḍav jungle mein rākṣasoṁ se ladte hain, ek nagari ko bachate hain, aur ek kahani sunte hain — aag se janmi ek kanya ki. Phir woh kanya unki ho jaati hai — paanchon ki. Indraprastha banta hai, ek niyam banta hai, aur Arjuna barah saal ke liye nikalta hai… Subhadrā ko lekar lautne ke liye.
 **Chapter hook (end):** Yamunā ke kinare aag jaisa ek brāhmaṇ — *"mujhe bhojan do."*
 
@@ -309,37 +309,134 @@
 
 ---
 
-## P1C05S12 · INT. BRAHMIN'S HOUSE / DRUPADA'S ALTAR — THE TALE · ⏱ 2:45
-- **LOC:** LOC_EKACHAKRA (night), LOC_DRUPADA_ALTAR (night)
-- **CAST:** X_BRAHMIN, YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C, KUN_C, DRU_B, YAJ_A, UPY_A, DHD_A, DRP_A, VYA_B
-- **CE:** 1.153–1.157 (sky-voice for Dhṛṣṭadyumna 1.155.40; Draupadī 1.155.41–45; Kuntī's proposal 1.156.2–8; Vyāsa tells the five-times boon 1.157.1–16)
+## P1C05S12 · INT. EKACAKRĀ — NIGHT — THE GUEST · ⏱ 0:45
+- **LOC:** LOC_EKACHAKRA (night, one lamp)
+- **CAST:** GBR_A, EKB_A, YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C, KUN_C
+- **CE:** 1.153.1–12; 1.154.1–25 (NOT CE: brahmacārins with matted hair *1674; "friendship only between equals" *1677; Karṇa and Duryodhana beaten first, Arjuna alone *1682–*1683; Drupada agrees to friendship *1686)
+- **HOOK:** Ek atithi paanch logon ko unki apni kahaani sunaata hai, bina jaane.
+- **MUSIC:** MUS_P1C05_D (the guest's tale)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | ING | GBR_A, EKB_A | MS at the doorway, night: a dusty brāhmaṇa of strict vows; the host receives him | — | — | night insects |
+| 02 | 6 | ING | GBR_A, YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C, KUN_C | wide, one lamp: they sit round him as he tells of lands and tīrthas | — | L01 | — |
+| 03 | 6 | F2V | YUD_C | MCU, leaning in | — | L02 | — |
+| 04 | 6 | ING | GBR_A | MCU, the storyteller's hands moving in the lamplight | he tells of Droṇa and Drupada | — | music |
+| 05 | 10 | F2V | GBR_A | MCU | — | L03 | — |
+| 06 | 4 | F2V | ARJ_C, YUD_C | CU in the lamplight: Arjuna's face, then Yudhiṣṭhira's | [BRIDGE] | — | — |
+
+**DIALOGUE**
+- L01 · VAI_A (V.O.) · VOX_00 · अंत में उसने पांचाल की कथा कही: याज्ञसेनी का अद्भुत स्वयंवर; धृष्टद्युम्न और शिखंडी का जन्म; और यज्ञ में कृष्णा का, बिना गर्भ के, जन्म। {CE 1.153.7–8}
+- L02 · YUD_C · VOX_05 · धृष्टद्युम्न आग से, और कृष्णा वेदी के बीच से, कैसे जन्मे? …वे दो प्रिय सखा किसके कारण अलग हुए? {CE 1.153.10–11}
+- L03 · GBR_A · VOX_U48 · [a storyteller, not knowing who listens] तब पांडु के पाँचों पुत्रों ने युद्ध में द्रुपद को जीता, और बाँधकर द्रोण को दिखाया। …वह अपमान एक पल भी राजा के हृदय से न गया; वह दुबला होता गया। {CE 1.154.22, 25}
+
+---
+
+## P1C05S13 · EXT. YĀJA'S ĀŚRAMA, BY THE KALMĀṢĪ — DAY — A SON FOR DROṆA'S DEATH · ⏱ 0:50
+- **LOC:** LOC_YAJA_ASHRAMA
+- **CAST:** DRU_B, YAJ_A, UPY_A
+- **CE:** 1.155.1–33 (NOT CE: "he did not sleep" *1688; "or a wife for Arjuna" *1689; "a daughter for Pāṇḍu's daughter-in-law" *1691; "ten thousand kine" (Ganguli; CE: an *arbuda*))
+- **HOOK:** Ek raja jo saal bhar ek muni ki seva karta hai — dushman ki maut ke liye.
+- **MUSIC:** MUS_P1C05_D (Drupada's search)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | ING | DRU_B | wide, a riverbank: thin, sighing, Drupada walks from one hermitage to the next | — | — | river |
+| 02 | 4 | T2V | — | establishing: a holy dwelling of brāhmaṇas on the Gaṅgā bank near the Kalmāṣī | — | — | chanting far off |
+| 03 | 4 | ING | YAJ_A, UPY_A | MS: two brahmarṣis reciting the saṃhitā, calm | — | — | low recitation |
+| 04 | 8 | F2V | DRU_B, UPY_A | MS, in private: the king serves Upayāja's feet and asks | — | L01 | — |
+| 05 | 2 | F2V | UPY_A | MCU | — | L02 | — |
+| 06 | 4 | ING | DRU_B, UPY_A | the seasons turn over the hut; the king still serving | a year passes | — | — |
+| 07 | 10 | F2V | UPY_A | MCU, a sweet voice | — | L03 | — |
+| 08 | 6 | F2V | DRU_B, YAJ_A | MS: disgusted, yet honouring Yāja | — | L04 | — |
+| 09 | 2 | F2V | YAJ_A | MCU | — | L05 | — |
+
+**DIALOGUE**
+- L01 · DRU_B · VOX_32 · [low, consumed] जिस कर्म से मुझे द्रोण की मृत्यु के लिए पुत्र मिले, ब्राह्मण, वह करो; उपयाज, उसके होने पर मैं तुम्हें एक अर्बुद गौएँ दूँगा। {CE 1.155.11}
+- L02 · UPY_A · VOX_U51 · मैं नहीं। {CE 1.155.13}
+- L03 · UPY_A · VOX_U51 · [sweetly] मेरे बड़े भाई ने एक बार ऐसी धरती से गिरा फल उठा लिया, जिसकी शुद्धि का पता न था। …मैं अपने भाई को फल चाहने वाला मानता हूँ। उसके पास जाओ, राजा; वह तुम्हारा यज्ञ करेगा। {CE 1.155.15, 19}
+- L04 · DRU_B · VOX_32 · आठ अयुत गौएँ देता हूँ: मेरा यज्ञ कराओ। …मुझे ऐसा पुत्र मिले, युद्ध में अजेय, द्रोण का अंत। {CE 1.155.21, 29}
+- L05 · YAJ_A · VOX_U50 · ऐसा ही हो। {CE 1.155.30}
+
+---
+
+## P1C05S14 · EXT. DRUPADA'S ALTAR — NIGHT — BORN FROM THE FIRE · ⏱ 2:00
+- **LOC:** LOC_DRUPADA_ALTAR
+- **CAST:** YAJ_A, UPY_A, DRU_B, PRS_A, DHD_A, DRP_A, X_CITIZEN, X_BRAHMIN
+- **CE:** 1.155.34–50 (NOT CE: "a boy and a girl" *1694; "the earth could not bear them" after the chariot *1696; copper nails, fine brows, full breasts *1697; wanted by gods *1698; "a match for Arjuna" *1699; Drupada weeps, "Pāṇḍu's daughter-in-law" *1700; the palanquin *1703; "danger for the Kauravas" (Ganguli; CE: fear for the kṣatriyas))
 - **HOOK:** Aag se do bachche — ek Droṇa ki maut ke liye, ek kshatriyon ke vinaash ke liye.
-- **MUSIC:** MUS_P1C05_D (THM_DRAUPADI first statement — sarangi rising out of fire roar)
+- **MUSIC:** MUS_P1C05_D (the fire; THM_DRAUPADI first statement)
 - **SFX:** SFX_SACRIFICE_FIRE, SFX_SKY_VOICE_BED
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | X_BRAHMIN, YUD_C, KUN_C | MS, lamp — a travelling brahmin tells a tale | — | L01 | — |
-| 02 | 8 | ING | DRU_B, YAJ_A, UPY_A | night, a great fire altar | Drupada's sacrifice; the two priests | — | SFX_SACRIFICE_FIRE |
-| 03 | 8×2 | F2V | DHD_A | 120 fps — the flames part | a youth steps out armoured, bow in hand, the colour of fire | L02 | sky voice |
-| 04 | 8×2 | F2V | DRP_A | 120 fps — from the altar itself | a dark, lotus-eyed maiden with black curling hair rises; a scent of blue lotus spreads | L03 | — |
-| 05 | 8 | T2V | — | sky (height), STY_DIVINE | — | L04 | SFX_SKY_VOICE_BED |
-| 06 | 8 | F2V | DRP_A | CU | she looks into the fire, unafraid | — | MUS sarangi |
-| 07 | 8 | F2V | KUN_C, YUD_C | MS back in the hut; the brothers restless as if pierced by darts | Kuntī's proposal | L05 | — |
-| 08 | 8×2 | ING | VYA_B, YUD_C, KUN_C, BHM_C | MS — Vyāsa arrives at the hut; they bow | the grandfather tells of a sage's daughter | L06–L07 | — |
+| 01 | 6 | ING | YAJ_A, UPY_A, DRU_B, X_CITIZEN, X_BRAHMIN | wide, night: a great fire altar; Pāñcālas and brāhmaṇas all round; the offering ends | — | — | SFX_SACRIFICE_FIRE |
+| 02 | 4 | F2V | YAJ_A | MCU, calling out | — | L01 | — |
+| 03 | 8 | F2V | PRS_A | MS at the door of the inner rooms, her face anointed; holding back | — | L02 | — |
+| 04 | 6 | F2V | YAJ_A | MCU, the oblation in his hands | — | L03 | — |
+| 05 | 8×2 | F2V | DHD_A | 120 fps: the flames part; a prince rises, flame-coloured, with a diadem, armour, sword, arrows and bow, roaring | — | L04 | fire roar |
+| 06 | 6 | ING | DHD_A, X_CITIZEN | wide: he mounts a chariot and drives off; the crowd cries out | — | L05 | — |
+| 07 | 8 | T2V | — | sky (height), STY_DIVINE | — | L06 | SFX_SKY_VOICE_BED |
+| 08 | 8×2 | F2V | DRP_A | 120 fps: from the middle of the altar a dark maiden rises; dark-blue curling hair | — | L07 | THM_DRAUPADI sarangi |
+| 09 | 8 | T2V | — | sky (height), STY_DIVINE | — | L08 | SFX_SKY_VOICE_BED |
+| 10 | 6 | ING | X_CITIZEN, X_BRAHMIN | wide: the Pāñcālas roar like a pride of lions | — | — | the roar |
+| 11 | 6 | F2V | PRS_A, YAJ_A | MS: the queen comes to Yāja, looking at the two | — | L09, L10 | — |
+| 12 | 6 | ING | X_BRAHMIN, DHD_A, DRP_A | MS: the brāhmaṇas name the two | — | L11, L12 | — |
+| 13 | 4 | F2V | DRP_A | CU in the firelight: calm | [BRIDGE] | — | — |
 
 **DIALOGUE**
-- L01 · X_BRAHMIN · VOX_U10 · [storyteller] द्रोण से हारकर द्रुपद ने एक ही बात चाही — ऐसा पुत्र, जो द्रोण को मार सके। याज और उपयाज ने उसके लिए यज्ञ किया… {CE 1.155.1–30}
-- L02 · VO (sky) · VOX_24 · [many voices] यह राजपुत्र पांचालों का भय हरेगा, यश बढ़ाएगा, राजा का शोक मिटाएगा — यह द्रोण के वध के लिए उत्पन्न हुआ है। {CE 1.155.40}
-- L03 · VAI_A (V.O.) · VOX_00 · वेदी के बीच से एक कुमारी उठी — श्यामा, कमल की पंखुड़ी जैसी आँखें, नीले घुंघराले केश; एक कोस तक नील-कमल की गंध। {CE 1.155.41–43}
-- L04 · VO (sky) · VOX_24 · [many voices, dark] सब स्त्रियों में श्रेष्ठ यह कृष्णा — क्षत्रियों का क्षय करेगी। इसके कारण राजाओं में महाभय उत्पन्न होगा। {CE 1.155.44–45}
-- L05 · KUN_C · VOX_04 · [decided] बहुत दिन इस ब्राह्मण के घर रह लिए, युधिष्ठिर। यहाँ के वन बार-बार देख लिए, भिक्षा भी अब उतनी नहीं मिलती। पांचाल चलें — सुना है वहाँ अन्न बहुत है, और राजा यज्ञसेन ब्राह्मणों का भक्त है। {CE 1.156.2–8}
-- L06 · VYA_B · VOX_18 · [slowly] एक तपोवन में एक ऋषि-कन्या थी — रूपवती, पर अभागी; उसे पति न मिला। उसने तप से शंकर को प्रसन्न किया और पाँच बार कहा — "पति दो"। शंकर बोले — पाँच बार कहा है… दूसरे जन्म में वैसा ही होगा। {CE 1.157.6–13}
-- L07 · VYA_B · VOX_18 · वही कन्या द्रुपद के कुल में जन्मी है — कृष्णा पार्षती। वह तुम्हारी पत्नी नियत है। पांचाल नगर में प्रवेश करो। {CE 1.157.14–15}
+- L01 · YAJ_A · VOX_U50 · आओ, रानी पृषती, मेरे पास आओ: तुम्हारे लिए एक जोड़ा आया है। {CE 1.155.34}
+- L02 · PRS_A · VOX_U49 · मेरे मुख पर अभी लेप है, ब्राह्मण; मैंने पवित्र सुगंध धारण की है। पुत्र के लिए ही मैं रुकी हूँ: ठहरो, याज, मेरे लिए। {CE 1.155.35}
+- L03 · YAJ_A · VOX_U50 · [unmoved] याज ने हवि पकाई, उपयाज ने मंत्र पढ़े: वह कामना पूरी क्यों न करे? तुम आओ, या ठहरो। {CE 1.155.36}
+- L04 · GBR_A (V.O.) · VOX_U48 · ज्वाला के रंग का, भयानक रूप; मुकुट और उत्तम कवच पहने; खड्ग, बाण और धनुष लिए; बार-बार गरजता हुआ। {CE 1.155.38}
+- L05 · X_CITIZEN · VOX_CROWD · [overjoyed] साधु! साधु! {CE 1.155.39}
+- L06 · VO (sky) · VOX_24 · [many voices] यह राजपुत्र पांचालों का भय हरेगा, यश बढ़ाएगा, राजा का शोक मिटाएगा: यह द्रोण के वध के लिए जन्मा है। {CE 1.155.40}
+- L07 · GBR_A (V.O.) · VOX_U48 · श्यामा, कमल की पंखुड़ी-सी आँखें, नीले घुँघराले केश। …एक कोस तक उससे नील कमल की गंध आती थी; धरती पर उसकी कोई उपमा नहीं। {CE 1.155.42–43}
+- L08 · VO (sky) · VOX_24 · [many voices, dark] सब स्त्रियों में श्रेष्ठ, यह कृष्णा, क्षत्रियों का क्षय करेगी। …समय आने पर यह देवताओं का काम करेगी; इसके कारण क्षत्रियों में महान भय उत्पन्न होगा। {CE 1.155.44–45}
+- L09 · PRS_A · VOX_U49 · [quiet, claiming] ये दोनों मेरे सिवा किसी और को माँ न जानें। {CE 1.155.47}
+- L10 · YAJ_A · VOX_U50 · ऐसा ही हो। {CE 1.155.48}
+- L11 · X_BRAHMIN · VOX_CROWD · धृष्ट होने से, अति-साहसी होने से… यह द्रुपद का कुमार धृष्टद्युम्न हो। {CE 1.155.49}
+- L12 · GBR_A (V.O.) · VOX_U48 · और कृष्णा को उन्होंने कृष्णा ही कहा: वह रंग से कृष्णा थी। {CE 1.155.50}
 
 ---
 
-## P1C05S13 · EXT. GAṄGĀ — NIGHT — AṄGĀRAPARṆA · ⏱ 1:00
+## P1C05S15 · EXT. DROṆA'S ĀŚRAMA — DAWN — THE PUPIL · ⏱ 0:25
+- **LOC:** LOC_DRONA_ASHRAMA
+- **CAST:** DRO_C, DHD_A
+- **CE:** 1.155.51–52 (NOT CE: Drupada hands him over *1705; "every weapon at a glance" *1706; "in requital of half the kingdom" (Ganguli))
+- **HOOK:** Guru apne hi hatyaare ko dhanush thamaata hai.
+- **MUSIC:** MUS_P1C05_D (a quiet close)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 6 | ING | DRO_C, DHD_A | wide, dawn, the training ground: Droṇa brings Dhṛṣṭadyumna in | — | L01 | birds |
+| 02 | 8 | F2V | DRO_C, DHD_A | MS: Droṇa puts a bow in his hands | — | — | — |
+| 03 | 6 | F2V | DRO_C | CU: Droṇa's face; then the pupil's | [BRIDGE] | — | — |
+
+**DIALOGUE**
+- L01 · GBR_A (V.O.) · VOX_U48 · प्रतापी भारद्वाज पांचाल के धृष्टद्युम्न को अपने घर ले आए, और अस्त्रों के लिए उसे शिष्य बनाया। …होनी टल नहीं सकती, यह मानकर, महाबुद्धि द्रोण ने यह किया: अपनी कीर्ति की रक्षा के लिए। {CE 1.155.51–52}
+
+---
+
+## P1C05S16 · INT. BRAHMIN'S HOUSE, EKACAKRĀ — KUNTĪ AND VYĀSA · ⏱ 0:30
+- **LOC:** LOC_EKACHAKRA (night)
+- **CAST:** KUN_C, YUD_C, BHM_C, VYA_B
+- **CE:** 1.156–1.157 (the rest of the old tale scene; A20 will rewrite it from the CE)
+- **MUSIC:** MUS_P1C05_D (its tail)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 8 | F2V | KUN_C, YUD_C | MS back in the hut; the brothers restless as if pierced by darts | Kuntī's proposal | L01 | — |
+| 02 | 8×2 | ING | VYA_B, YUD_C, KUN_C, BHM_C | MS — Vyāsa arrives at the hut; they bow | the grandfather tells of a sage's daughter | L02–L03 | — |
+
+**DIALOGUE**
+- L01 · KUN_C · VOX_04 · [decided] बहुत दिन इस ब्राह्मण के घर रह लिए, युधिष्ठिर। यहाँ के वन बार-बार देख लिए, भिक्षा भी अब उतनी नहीं मिलती। पांचाल चलें — सुना है वहाँ अन्न बहुत है, और राजा यज्ञसेन ब्राह्मणों का भक्त है। {CE 1.156.2–8}
+- L02 · VYA_B · VOX_18 · [slowly] एक तपोवन में एक ऋषि-कन्या थी — रूपवती, पर अभागी; उसे पति न मिला। उसने तप से शंकर को प्रसन्न किया और पाँच बार कहा — "पति दो"। शंकर बोले — पाँच बार कहा है… दूसरे जन्म में वैसा ही होगा। {CE 1.157.6–13}
+- L03 · VYA_B · VOX_18 · वही कन्या द्रुपद के कुल में जन्मी है — कृष्णा पार्षती। वह तुम्हारी पत्नी नियत है। पांचाल नगर में प्रवेश करो। {CE 1.157.14–15}
+
+---
+
+## P1C05S17 · EXT. GAṄGĀ — NIGHT — AṄGĀRAPARṆA · ⏱ 1:00
 - **LOC:** LOC_GANGA_NIGHT (night)
 - **CAST:** ANG_A, KMB_A, ARJ_C, YUD_C, DHM_A
 - **CE:** 1.158–1.174 (priest Dhaumya chosen 1.174)
@@ -359,7 +456,7 @@
 
 ---
 
-## P1C05S14 · EXT. KĀMPILYA ARENA — DAY — THE SVAYAṀVARA · ⏱ 2:00
+## P1C05S18 · EXT. KĀMPILYA ARENA — DAY — THE SVAYAṀVARA · ⏱ 2:00
 - **LOC:** LOC_SVAYAMVARA_ARENA (day)
 - **CAST:** DHD_A, DRP_A, DRU_B, KRS_A, BAL_A, KRN_B, SHL_A, YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C, X_KING, X_BRAHMIN
 - **CE:** 1.176–1.178 (target 1.176.10–11, 34; recognition 1.178.8–10; kings fail 1.178.15–17)
@@ -384,7 +481,7 @@
 
 ---
 
-## P1C05S15 · EXT. ARENA — THE BRAHMIN — ELEVATION #5 · ⏱ 2:00
+## P1C05S19 · EXT. ARENA — THE BRAHMIN — ELEVATION #5 · ⏱ 2:00
 - **LOC:** LOC_SVAYAMVARA_ARENA (day)
 - **CAST:** ARJ_C, BRO_A, BRY_A, DRP_A, YUD_C, NAK_C, SAH_C, X_BRAHMIN, X_KING
 - **CE:** 1.179.1–22 (NOT CE: Karṇa stringing the bow; Draupadī rejecting a sūta, *1827)
@@ -409,7 +506,7 @@
 
 ---
 
-## P1C05S16 · EXT. ARENA YARD — THE KINGS' BRAWL · ⏱ 2:00
+## P1C05S20 · EXT. ARENA YARD — THE KINGS' BRAWL · ⏱ 2:00
 - **LOC:** LOC_SVAYAMVARA_ARENA (day)
 - **CAST:** KRN_B, ARJ_C, SHL_A, BHM_C, KRS_A, X_KING, X_BRAHMIN
 - **CE:** 1.180–1.181
@@ -434,7 +531,7 @@
 
 ---
 
-## P1C05S17 · INT. POTTER'S HUT — NIGHT · ⏱ 0:45
+## P1C05S21 · INT. POTTER'S HUT — NIGHT · ⏱ 0:45
 - **LOC:** LOC_POTTER_HUT (night)
 - **CAST:** BHM_C, ARJ_C, KUN_C, DRP_A
 - **CE:** 1.182.1–3
@@ -453,7 +550,7 @@
 
 ---
 
-## P1C05S18 · MONTAGE — KṚṢṆA'S VISIT, THE SPY, VYĀSA, FIVE WEDDINGS · ⏱ 2:15
+## P1C05S22 · MONTAGE — KṚṢṆA'S VISIT, THE SPY, VYĀSA, FIVE WEDDINGS · ⏱ 2:15
 - **LOC:** LOC_POTTER_HUT (night), LOC_KAMPILYA (day)
 - **CAST:** KRS_A, BAL_A, YUD_C, DHD_A, DRU_B, VYA_B, DRP_A, ARJ_D, BHM_D, NAK_D, SAH_D, YUD_D, DHM_A
 - **CE:** 1.183–1.191 (five-times boon repeated by Vyāsa 1.189.46)
@@ -477,7 +574,7 @@
 
 ---
 
-## P1C05S19 · EXT. KHĀṆḌAVAPRASTHA — INDRAPRASTHA RISES · ⏱ 1:15
+## P1C05S23 · EXT. KHĀṆḌAVAPRASTHA — INDRAPRASTHA RISES · ⏱ 1:15
 - **LOC:** LOC_KHANDAVAPRASTHA (construction time-lapse)
 - **CAST:** YUD_D, BHM_D, ARJ_D, NAK_D, SAH_D, DRP_B, KRS_A, X_CRAFTSMAN
 - **CE:** 1.192–1.199
@@ -493,7 +590,7 @@
 
 ---
 
-## P1C05S20 · INT. PĀṆḌAVA HALL — NIGHT — THE RULE (SHADOW PLAY) · ⏱ 1:15
+## P1C05S24 · INT. PĀṆḌAVA HALL — NIGHT — THE RULE (SHADOW PLAY) · ⏱ 1:15
 - **LOC:** LOC_INDRAPRASTHA_HALL (night)
 - **CAST:** NRD_A, YUD_D, BHM_D, ARJ_D, NAK_D, SAH_D, DRP_B
 - **CE:** 1.200–1.204 (the rule 1.204.27–29)
@@ -512,7 +609,7 @@
 
 ---
 
-## P1C05S21 · EXT./INT. ARMOURY — NIGHT — ARJUNA'S CHOICE · ⏱ 1:30
+## P1C05S25 · EXT./INT. ARMOURY — NIGHT — ARJUNA'S CHOICE · ⏱ 1:30
 - **LOC:** LOC_INDRAPRASTHA_HALL (night)
 - **CAST:** BRB_A, ARJ_D, YUD_D, DRP_B
 - **CE:** 1.205
@@ -533,7 +630,7 @@
 
 ---
 
-## P1C05S22 · MONTAGE — "बारह वर्ष" — ULŪPĪ, CITRĀṄGADĀ, THE FORDS · ⏱ 2:00
+## P1C05S26 · MONTAGE — "बारह वर्ष" — ULŪPĪ, CITRĀṄGADĀ, THE FORDS · ⏱ 2:00
 - **LOC:** LOC_GANGA_NIGHT (Gaṅgā at night), LOC_NAGA_PALACE (underwater-lit), LOC_MANALURA (day), LOC_TIRTHA_FORDS (day), LOC_PRABHASA (day)
 - **CAST:** ARJ_D, ULP_A, KRV_A, CTV_A, CTR_A, VRG_A, KRS_A, CR_CROCODILE
 - **CE:** 1.206–1.210 (Citrāṅgadā's bride-price 1.207.21–22; NOT CE: Ulūpī's water-boon *2029)
@@ -554,7 +651,7 @@
 
 ---
 
-## P1C05S23 · EXT. RAIVATAKA HILL — FESTIVAL — THE ABDUCTION · ⏱ 2:00
+## P1C05S27 · EXT. RAIVATAKA HILL — FESTIVAL — THE ABDUCTION · ⏱ 2:00
 - **LOC:** LOC_RAIVATAKA (festival day)
 - **CAST:** SUB_A, ARJ_D, KRS_A, X_YADAVA, CR_HORSE_SAINYA_SUGRIVA
 - **CE:** 1.211.1–24; 1.212.1–8 (Kṛṣṇa's advice 1.211.21–23; Arjuna drives himself 1.212.7–8; NOT CE: Subhadrā driving, App. I.115)
@@ -577,7 +674,7 @@
 
 ---
 
-## P1C05S24 · INT. SUDHARMĀ HALL, DVĀRAKĀ — BALARĀMA'S FURY · ⏱ 1:45
+## P1C05S28 · INT. SUDHARMĀ HALL, DVĀRAKĀ — BALARĀMA'S FURY · ⏱ 1:45
 - **LOC:** LOC_DVARAKA_SUDHARMA (day)
 - **CAST:** BAL_A, KRS_A, X_YADAVA
 - **CE:** 1.212.9–31; 1.213.1–10
@@ -603,7 +700,7 @@
 
 ---
 
-## P1C05S25 · BIRTHS — AND A GUEST (CHAPTER HOOK) · ⏱ 1:00
+## P1C05S29 · BIRTHS — AND A GUEST (CHAPTER HOOK) · ⏱ 1:00
 - **LOC:** LOC_INDRAPRASTHA_HALL (day), LOC_YAMUNA_GROVE (afternoon)
 - **CAST:** SUB_A, DRP_B, X_NEWBORN, KRS_A, ARJ_D, AGN_A
 - **CE:** 1.213.55–75 (Abhimanyu; Draupadī's sons — names 1.57.102); 1.214
@@ -627,3 +724,4 @@
 * Karṇa ka dhanush chadhana aur "nāhaṁ varayāmi sūtam" (*1827) — kabhi nahi · Subhadrā rath chalaati hui (App. I.115) nahi · Ulūpī ka "jal mein ajey" vardan (*2029) nahi · Draupadī swayamvara mein "machhli ki aankh" nahi — sone ka lakshya + yantra ka chhidra.
 * Hiḍimba (S01–S05): Bhīma sabko paani nahi pilaata (*1510) · Dhṛtarāṣṭra ko dhamki nahi (*1515) · "sirf tumhe le jaungi" nahi (*1525; CE: "tum sabko", 1.140.6) · Hiḍimbā ka "saanvla, moti-chhaati" roop nahi (*1522) · ped uthaakar maarna, pedon ke naam, Garuḍa–saanp nahi (*1536–*1537) · Vāyu ka pralay-bal nahi (*1546) · sir kaatna nahi (*1550; CE: beech se toda, 1.142.30) · Bhīma ki shart "jab tak putra na ho" nahi (*1561, App. I.88; shart Yudhiṣṭhira ki, 1.143.16–18) · Śālihotra ka sarovar nahi (App. I.87–88) · "saat mahine" nahi (*1566) · Kuntī–Ghaṭotkaca samvaad nahi (*1569) · "smaran karna" nahi (*1572) · "usi din jawan" nahi (CE samay nahi deta, 1.143.31–32) · Pāṇḍava abhi B looks mein (tapasvi vesh 1.144.3 se).
 * Ekacakrā aur Baka (S06–S11): Vyāsa "raaste mein" nahi (*1574; CE: "pitāmaha ko dekha", 1.144.5) · Śālihotra ka sarovar, "chhah mahine" nahi (*1579) · "bahu, mat ro" nahi (*1580) · Kamalapālikā nahi (*1585) · Bhīma bhookha-dubla, kumhaar ka ghada nahi (*1591–*1595) · "aansuon mein muskaan" nahi (CE: bachcha muskuraata-sa, phir sabmein harsh, 1.147.21–23) · Ganguli ka bete wala 1.145.34 nahi (CE: beti, "abhi vayask nahi") · "terah saal", Yamunā ki gufa nahi (*1626–*1627) · do kaale bail, maans-madira nahi (App. I.91) · "aatmahatya", "Veda ke viruddh" nahi (Ganguli; CE: "dussahas", "lok-vyavahaar ke viruddh", 1.150.5–6) · Kuntī ka sapna nahi (*1643) · laal aankhein-daadhi, keel jaise kaan nahi (*1648) · haddiyon ka van, baajon wali bail-gaadi, peeche chalti bheed nahi (App. I.92) · "ghutne par peeth rakhkar toda" nahi (*1656; CE: ghutne se peeth dabaakar dohra moda, 1.151.22–23) · Baka ke log bhaage ya sharan nahi (*1658–*1660, Ganguli; CE: vachan diya, 1.152.4) · "nagar ka mukhya dwaar" nahi (CE: *dvāradeśe*, ek dwaar).
+* Aag se janm (S12–S15): "taambe jaise naakhoon, sundar bhauhein, bhare stan" nahi (*1697) · "devta-dānav-yakṣa chaahein" nahi (*1698) · "Arjuna ke laayak", "Pāṇḍu ki bahu", Drupada ka rona aur god nahi (*1689, *1691, *1699–*1700) · "ek beta aur ek beti" nahi (*1694; CE: "ek jodā") · rath ke baad "dharti sah na saki" nahi (*1696; CE: Kṛṣṇā ke baad, 1.155.46) · "Kauravon par sankat" nahi (Ganguli; CE: kshatriyon mein bhay, 1.155.45) · "das hazaar gaayein" nahi (Ganguli; CE: arbud) · Drupada ka Dhṛṣṭadyumna ko saunpna nahi (*1705) · "aadhe raajya ke badle" nahi (Ganguli) · palki nahi (*1703) · Jñānasāgara, Phālgun, matsya-yantra nahi (App. I.94) · naam brāhmaṇ rakhte hain (1.155.48), Drupada nahi.

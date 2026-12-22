@@ -89,7 +89,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P1C05_A | The banyan; Bhīma's watch; Hiḍimba and his sister; the fight away from the sleepers | FLOW | a low, quiet drone under the sārasa cries for the watch, a tender line for Hiḍimbā, then raw forest-fight percussion (THM_BHIMA) | 3:40 |
 | MUS_P1C05_B | By day only; the flight; Ghaṭotkaca | FLOW | wild tender cue for the plea and the flight, huge drums for the giant child, a low close for Indra's purpose | 1:20 |
 | MUS_P1C05_C | Vyāsa and Ekacakrā; the wailing house; Kuntī's choice; Baka; the festival | FLOW | a calm ascetic line for the road and Vyāsa; a bare, aching cue for the family, lifted by the boy's blade of grass; Kuntī's resolve; a comic march for the meal turning horrific for the fight (THM_BHIMA); a festive close | 5:00 |
-| MUS_P1C05_D | Born of fire | FLOW | THM_DRAUPADI first statement — sarangi rising out of fire roar | 2:00 |
+| MUS_P1C05_D | Born of fire | FLOW | the guest's tale, Drupada's search, the fire (S12–S15), then the hut (S16); THM_DRAUPADI first statement — sarangi rising out of fire roar at Kṛṣṇā (S14) | 4:30 |
 | MUS_P1C05_E | Gandharva on the Gaṅgā | FLOW | night action cue with eerie strings | 1:00 |
 | MUS_P1C05_F | Svayaṁvara pageant | FLOW | royal procession; THM_KRISHNA almost subliminal | 2:00 |
 | MUS_P1C05_G | The bow | FLOW | THM_ARJUNA payoff, five beats for five arrows | 1:30 |
@@ -576,6 +576,10 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | VOX_U44 | Ugraśravas Sauti (the Sūta) | the oldest storyteller of all: warm, unhurried, a smile in the voice — heard only in the last scene | Natural · 0.85 · 0.2 |
 | VOX_U46 | Purocana | soft, smiling, quick minister's voice; says little (1.132.18) | Natural · 0.85 · 0.3 |
 | VOX_U47 | Ekacakrā boy | a small child's sweet, unclear voice (*kalam avyaktam*, 1.147.20), delighted | Natural · 0.85 · 0.3 |
+| VOX_U48 | The guest brāhmaṇa (Ekacakrā) | a warm, travelled storyteller's voice, unhurried; he narrates all of 1.154–1.155 (*brāhmaṇa uvāca*) | Natural · 0.85 · 0.3 |
+| VOX_U49 | Pṛṣatī, Drupada's queen | a queen's composed, proud voice; quiet and claiming at 1.155.47 | Natural · 0.85 · 0.3 |
+| VOX_U50 | Yāja | an elder priest's even, unmoved voice (1.155.36) | Natural · 0.85 · 0.3 |
+| VOX_U51 | Upayāja | a younger priest's gentle, sweet voice (*madhuraṁ vākyam*, 1.155.14), firm in refusal | Natural · 0.85 · 0.3 |
 | VOX_CROWD | Crowd lines ("धिक्!", "भीष्म!", "अर्जुन!") | build from 12 different utility voices, each line generated 3× with slight variation, layered and panned | — |
 
 ---

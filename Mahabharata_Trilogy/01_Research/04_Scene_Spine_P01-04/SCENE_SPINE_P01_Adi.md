@@ -1472,37 +1472,60 @@ Karṇa's birth and his gift of the armour are told twice in the CE. The Ādi gi
 ## Act 17 · Draupadī's birth → Citraratha → the svayaṃvara → the five weddings (CE 1.153–1.191)
 
 **AD-17-01 · A guest tells of Pañcāla** · `MAIN` (short; the retold history is MENTION) · CE 1.153–1.154
-- At Ekacakrā a brāhmaṇa guest tells of lands, tīrthas and kings; at the end he tells of Yājñasenī's wonderful svayaṃvara in Pañcāla, of the births of Dhṛṣṭadyumna and Śikhaṇḍin, and of Kṛṣṇā not born of a womb at Drupada's great sacrifice (1.153.3–8). The Pāṇḍavas ask for the whole story (1.153.9–11).
-- He retells Droṇa's birth, the friendship and Rāma's weapons (1.154.1–12; see AD-15-07/08).
-- Lines (CE): Drupada's insult as told here: "A non-śrotriya is no friend of a śrotriya, a non-chariot-fighter none of a chariot-fighter, a non-king none of a king. What 'old friendship'?" (1.154.15).
-- The capture retold (1.154.17–24). "The humiliation never left Drupada's heart; he wasted away" (1.154.25).
-- Film: the guest's telling is a natural way to cut to Pañcāla. The CE frame is "a brāhmaṇa told them".
+- Narration (CE): Janamejaya asks what the Pāṇḍavas did after killing Baka (1.153.1). They live on there, in the brāhmaṇa's house, studying the highest Veda (1.153.2). After some days a brāhmaṇa of strict vows comes to that house for lodging (1.153.3); the learned host, whose vow is to receive every guest, honours him and gives him a place (1.153.4). The Pāṇḍavas and Kuntī sit with the brāhmaṇa as he tells his stories (1.153.5): of lands, of many tīrthas, of the ways of kings, of many cities (1.153.6). At the end of his telling he tells of Yājñasenī's wonderful svayaṃvara in Pañcāla (1.153.7), of the births of Dhṛṣṭadyumna and of Śikhaṇḍin, and of Kṛṣṇā not born of a womb, at Drupada's great rite (1.153.8). Hearing that great wonder, they ask for the whole story (1.153.9):
+- Lines (CE): the Pāṇḍavas: "How was Drupada's son Dhṛṣṭadyumna born from the fire, and Kṛṣṇā, wonderfully, from the middle of the altar? How did he learn all weapons from the great archer Droṇa? How were those two dear friends parted, and by whose doing?" (1.153.10–11). The brāhmaṇa tells it all (1.153.12).
+- Narration (CE, the guest's telling; MENTION, shown in A11 and A14): Bharadvāja at Gaṅgādvāra; Ghṛtācī; Droṇa's birth; he learns the Vedas (1.154.1–5). Pṛṣata, Bharadvāja's friend, and his son Drupada, who plays and studies with Droṇa at the āśrama (1.154.6–7). Drupada becomes king; Droṇa asks Rāma for wealth and receives all weapons and the brahmāstra (1.154.8–13). Droṇa to Drupada: "Know me for your friend" (1.154.14).
+- Lines (CE): Drupada (as the guest tells it): "A non-śrotriya is no friend of a śrotriya, a non-chariot-fighter none of a chariot-fighter, a non-king none of a king. Why want an old friendship?" (1.154.15).
+- Narration (CE, the guest's telling): Droṇa goes to Hāstinapura; Bhīṣma gives him his grandsons as pupils (1.154.16–17); the fee in his heart (1.154.18–19); "Drupada, son of Pṛṣata, king in Chatravatī: take his kingdom and give it to me" (1.154.20–21).
+- Lines (CE): the guest: "Then the five sons of Pāṇḍu defeated Drupada in battle, bound him with his ministers, and showed him to Droṇa" (1.154.22). Droṇa: "I ask your friendship again, king… you are king on the south bank of the Bhāgīrathī, I on the north" (1.154.23–24). The guest: "That great dishonour did not leave the king's heart for a moment; sick at heart, he grew thin" (1.154.25).
+- ⚠ Not CE: the brahmacārins with matted hair, a long stay, Vetrakīyagṛha (*1674); "How did Dhṛṣṭadyumna become Droṇa's death?" (*1675); *1676; **"friendship and marriage are only between equals in wealth and learning"** (*1677); *1678–*1681; **the Dhārtarāṣṭras with Karṇa and Duryodhana go first and are beaten** (*1682); **Arjuna alone, "like Mahendra", and the Pāñcālas' wonder** (*1683); *1684; **Kanyākubja, Kāmpilya, Ahicchatra** (*1685); **Drupada agrees: "let there be friendship for ever"** (*1686, Ganguli prints it); *1687.
+- Ganguli: "One of low birth can never be the friend of one whose lineage is pure" (CE: a non-*śrotriya*, one not learned in the Veda, 1.154.15).
+- Film (A19): A19.1. The guest does not know who his listeners are: the five he names are in the room (1.154.22). [BRIDGE: Arjuna's face; Yudhiṣṭhira's.]
 
 **AD-17-02 · Drupada seeks a son; Yāja and Upayāja** · `MAIN` · CE 1.155.1–33
-- Drupada roams the āśramas, "seeing no way to beat Droṇa by kṣatriya strength" (1.155.1–4). At Kalmāṣī he finds the Kāśyapa brothers Yāja and Upayāja (1.155.5–7).
-- Upayāja refuses for a whole year, then points to his elder brother: "Yāja picks up fallen fruit without checking the ground and eats leftovers — he will do it for gain" (1.155.10–19).
-- Lines (CE): Drupada to Yāja: 80,000 cows; "Droṇa has brahma-power joined with kṣatra-power — like a second Jāmadagnya — but your brahma-power is greater" (1.155.21–28).
-- Yāja agrees and takes Upayāja as helper (1.155.29–32). Drupada gathers everything for a son who will kill Droṇa (1.155.33).
+- Narration (CE, the guest's telling): Resentful, Drupada roams many dwellings of brāhmaṇas, seeking twice-born men who can perform rites (1.155.1). Wanting a son, struck down by grief, he always thinks: "I have no excellent offspring" (1.155.2). Of the sons he has, he says in despair, "Fie on such kin!"; he sighs, wanting to repay Droṇa (1.155.3). Thinking of Droṇa's power, discipline, training and deeds, the king finds no way to repay him by kṣatriya strength, try as he may (1.155.4). Roaming near the Kalmāṣī, on the bank of the Gaṅgā, he comes to a holy dwelling of brāhmaṇas (1.155.5), where no one is not a snātaka, no one is without vows; there he sees two of strict vows (1.155.6): Yāja and Upayāja, brahmarṣis, calm, given to the study of the saṃhitā, of the Kāśyapa line (1.155.7). He invites them with every gift (1.155.8). Knowing their strength and minds, he goes in private to the younger, Upayāja of firm vows (1.155.9); he serves his feet, speaks kindly, gives all he wants, and says (1.155.10):
+- Lines (CE): Drupada to Upayāja: "Brāhman, perform the rite by which I may have a son for Droṇa's death; when it is done, Upayāja, I will give you an *arbuda* of cows (1.155.11), or whatever else is dear to your mind; I will give it all, I do not doubt it" (1.155.12).
+- Narration (CE): The ṛṣi answers: "Not I" (1.155.13). Drupada serves him again; at the end of a year Upayāja speaks to him in a sweet voice (1.155.13–14):
+- Lines (CE): Upayāja: "My elder brother, wandering by a forest stream, picked up a fruit fallen on ground whose cleanness he did not know (1.155.15). I was following him and saw it was not right: he would make no scruple in taking what is mixed (1.155.16). He saw no fault in the fruit; one who does not judge cleanness here, how would he judge it elsewhere? (1.155.17). Living in his teacher's house, studying the saṃhitā, he always ate the leftover alms of others, praising the food, without disgust (1.155.18). By reasoning I think my brother wants the fruit (*phalārthin*). Go to him, king: he will perform your rite" (1.155.19).
+- Narration (CE): Disgusted in mind, yet knowing all dharma, the king honours Yāja, worthy of honour, and says (1.155.20):
+- Lines (CE): Drupada to Yāja: "I give eight *ayuta* of cows: perform the rite for me. I burn with enmity for Droṇa; you can cool me (1.155.21). He is the best of brahma-knowers and unequalled in the brahmāstra; so Droṇa beat me in that quarrel of friends (1.155.22). No kṣatriya on earth is his equal (1.155.23). His nets of arrows take the lives of the living; his bow, six cubits long, is seen to be beyond compare (1.155.24). With a brāhmaṇa's force he beats back the kṣatriya force (1.155.25); he stands like Jāmadagnya, set for the cutting off of the kṣatra; the dreadful strength of his weapons no man on earth can bear (1.155.26). Raising brahma-tejas, like a fire fed with oblations, he burns the kṣatra in battle; when brahma and kṣatra are joined, brahma-tejas is the greater (1.155.27). I, weaker in kṣatra-strength, have come to brahma-tejas, finding you, greater than Droṇa, best of brahma-knowers (1.155.28). Let me have a son, unconquerable in war, Droṇa's end: do that rite for me, Yāja; I give an *arbuda* of cows" (1.155.29).
+- Narration (CE): Yāja says "So be it", plans the rite, and urges Upayāja, who is unwilling (*akāmam*), saying it is for his elder's sake; Yāja vows it for Droṇa's destruction (1.155.30). Upayāja tells the king the rite for the fruit of a son (1.155.31):
+- Lines (CE): Upayāja: "That son will be of great valour, great splendour, great strength: such as you wish, king, he will be" (1.155.32).
+- Narration (CE): Intent on the slayer of Bhāradvāja, the king gathers everything for the rite to succeed (1.155.33).
+- ⚠ Not CE: "Drupada did not sleep, remembering his enmity with Droṇa" (*1688); **"or a lovely wife for Arjuna"** in Drupada's wish (*1689); *1690; **"a daughter for Pāṇḍu's daughter-in-law, I think"** (*1691); *1692; *1693.
+- Ganguli: "banks of the Yamuna and the Ganga" (CE: near the Kalmāṣī, on the bank of the Gaṅgā, 1.155.5); **"ten thousand kine"** for the *arbuda* (1.155.11, 29; *arbuda* is far more; eight *ayuta* = 80,000 is 1.155.21).
+- Film (A19): A19.2. Drupada's speech on Droṇa (1.155.22–28) is cut for time; it stays whole in the OTT version.
 
 **AD-17-03 · "Come or stay"** · `MAIN` · CE 1.155.34–36
-- Lines (CE): Yāja calls the queen: "A pair has come to you." The queen: "My mouth is still anointed and I am wearing scents — I am held back by the wish for a son; wait, Yāja." Yāja: "The oblation is cooked by Yāja and consecrated by Upayāja — how can it fail? Come or stay."
-- Film: the CE word is avaliptam, "anointed", not "unwashed".
+- Narration (CE): At the end of the offering Yāja has the queen called (1.155.34):
+- Lines (CE): Yāja: "Come to me, queen Pṛṣatī: a pair (*mithunam*) has come to you" (1.155.34). The queen: "My mouth is still anointed (*avaliptam*), brāhman, and I bear holy scents; I am held back for the sake of a son: wait, Yāja, for my sake" (1.155.35). Yāja: "The oblation is cooked by Yāja and consecrated with mantras by Upayāja: how should it not fulfil the wish? Come, or stay" (1.155.36).
+- ⚠ Not CE: **"a boy and a girl"** (*1694; CE: a pair); *1695.
+- Ganguli: "A son and a daughter have arrived for thee" (CE: a pair); "my mouth is yet filled with saffron… I am hardly fit for accepting" (CE: anointed; held back for a son).
+- Film (A19): A19.3. The CE word is *avaliptam*, "anointed", not "unwashed".
 
 **AD-17-04 · Dhṛṣṭadyumna rises from the fire** · `MAIN` · CE 1.155.37–40
-- The son rises from the fire, crowned and armoured, with sword, bow and arrows, roaring, and mounts a chariot.
-- Lines (CE): a bodiless voice: "This prince is born for Droṇa's death; he will remove the Pāñcālas' fear and the king's grief."
+- Narration (CE): When Yāja has spoken and the consecrated oblation is offered, from that fire rises a prince (*kumāra*) like a god (1.155.37): flame-coloured, terrible in form, with a diadem (*kirīṭī*) and the finest armour, with sword, arrows and bow, roaring again and again (1.155.38). He mounts a fine chariot and drives off in it; the Pāñcālas, overjoyed, cry "Good! Good!" (1.155.39).
+- Lines (CE): a great unseen being in the sky: "This prince is born to take away the Pāñcālas' fear and win them fame, to take away the king's grief: he is born for Droṇa's death" (1.155.40).
+- ⚠ Not CE: "the earth could not bear them" after the chariot (*1696; the CE has it after Kṛṣṇā, 1.155.46).
+- Ganguli: "a child resembling a celestial" (CE: a prince, *kumāra*); he prints *1696.
+- Film (A19): A19.3, SET@102.
 
 **AD-17-05 · Kṛṣṇā rises from the altar** · `MAIN` · CE 1.155.41–50
-- From the altar rises the maiden Pāñcālī: dark, lotus-eyed, blue curling hair, copper nails, fragrant like a blue lotus for a krośa (1.155.41–43).
-- Lines (CE): the voice: "Best of all women, Kṛṣṇā will lead the kṣatra to destruction; in time she will do the gods' work; because of her a great fear will arise for the kṣatriyas" (1.155.44–45).
-- The Pāñcālas roar; "the earth could not bear them" (1.155.46).
-- Lines (CE): the queen to Yāja: "Let them know no mother but me." — "So be it" (1.155.47).
-- Names: Dhṛṣṭadyumna (from boldness and his innate armour), Kṛṣṇā (from her darkness) (1.155.48–50).
-- Film: trailer beat. Birth from the altar is CE; the "twin born from fire" image is safe.
+- Narration (CE): And from the middle of the altar rises a maiden, Pāñcālī: fortunate, lovely of limb, slender in the waist like the altar's middle, charming (1.155.41); dark (*śyāmā*), eyes like lotus petals, dark-blue curling hair; taking a human body, she has the very colour of the immortals (1.155.42). A fragrance like a blue lotus blows from her for a krośa; she bears the highest beauty; there is none like her on earth (1.155.43).
+- Lines (CE): a bodiless voice, when she is born: "Best of all women, Kṛṣṇā will lead the kṣatra to destruction (1.155.44). In time this slender-waisted one will do the work of the gods; because of her a great fear will arise for the kṣatriyas" (1.155.45).
+- Narration (CE): Hearing it, all the Pāñcālas roar like a pride of lions; the earth cannot bear them, so full of joy (1.155.46). Seeing the two, Pṛṣatī, wanting children, goes to Yāja (1.155.47):
+- Lines (CE): Pṛṣatī: "Let these two know no mother but me" (1.155.47). Yāja, to please the king: "So be it" (1.155.48).
+- Narration (CE): The twice-born, their hopes fulfilled, give the two their names (1.155.48): "From boldness, from great daring… let this prince of Drupada be Dhṛṣṭadyumna" (1.155.49). And Kṛṣṇā they call Kṛṣṇā, for she is dark in colour; so that pair is born at Drupada's great rite (1.155.50).
+- ⚠ Not CE: **"copper-red, high nails, fine brows, full breasts"** (*1697, Ganguli prints it); **"wanted by gods, dānavas and yakṣas"** (*1698, Ganguli prints it); **"a match for Arjuna son of Pāṇḍu"** (*1699); **Drupada weeps, takes her on his lap, "Pāṇḍu's daughter-in-law"** (*1700); *1701; *1702; **Dhṛṣṭadyumna drives home; Kṛṣṇā goes in a palanquin** (*1703).
+- Ganguli: "many a danger will overtake the Kauravas" (CE: a great fear for the kṣatriyas, 1.155.45); "born like Dyumna with a natural mail and weapon" (the CE pāda *dharmād dyutsaṁbhavād api*, 1.155.49, is a knot; the film does not speak it).
+- Film (A19): A19.3. Trailer beat. Birth from the altar is CE.
 
 **AD-17-06 · Droṇa trains his own killer** · `MAIN` · CE 1.155.51–52
-- Droṇa takes Dhṛṣṭadyumna into his house and teaches him all weapons, "thinking fate cannot be avoided, and to protect his own fame".
+- Narration (CE, the guest's telling): Mighty Bhāradvāja brings Dhṛṣṭadyumna of Pañcāla to his own house and takes him on for weapons (1.155.51). Thinking that what is fated cannot be escaped, the wise Droṇa does this, to guard his own fame (1.155.52).
+- ⚠ Not CE: *1704; **Drupada hands him over as a pupil, "be gracious to the king"** (*1705); "he learnt every weapon at a glance" (*1706).
 - ⚠ Not CE: Draupadī grows up; Drupada wants to give her to Arjuna; the counsellor Vasuprada; the purohita Jñānasāgara; the svayaṃvara proclaimed for the seventh of Phālguna; the fish-machine (*matsyayantra*) (App. I No. 94, D4 margin, after adhy. 155); App. I No. 95 (S, an added adhyāya after 155: brāhmaṇas tell Drupada of the lac house).
+- Ganguli: "in requital of half the kingdom he had formerly taken from Drupada" (not in the CE).
+- Film (A19): A19.4.
 
 **AD-17-07 · "Let us go to Pañcāla"; Vyāsa's word** · `MAIN` · CE 1.156–1.157
 - The Pāṇḍavas feel "as if pierced by a stake" (1.156.1).

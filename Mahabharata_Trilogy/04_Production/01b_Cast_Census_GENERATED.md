@@ -5,24 +5,24 @@ Source: `01_Cast_and_Look_Bible.md` · generator: `tools/mbx.py census`
 
 | | भाग १ | भाग २ | भाग ३ | **पूरी त्रयी (unique)** |
 |---|---|---|---|---|
-| Named characters / beings (on screen) | 86 | 65 | 77 | **145** |
-| …of which speaking (own voice ID) | 59 | 51 | 41 | **96** |
-| Looks (age + costume states) | 142 | 93 | 99 | **259** |
-| **Reference sheets to make** (group sheet = 1) | 134 | 89 | 93 | **242** |
+| Named characters / beings (on screen) | 88 | 65 | 77 | **147** |
+| …of which speaking (own voice ID) | 63 | 51 | 41 | **100** |
+| Looks (age + costume states) | 144 | 93 | 99 | **261** |
+| **Reference sheets to make** (group sheet = 1) | 136 | 89 | 93 | **244** |
 | VFX design boards (no face sheet) | 1 | 2 | 0 | **2** |
 | Extras crowd-type sheets | 22 | 22 | 20 | **34** |
 | Creature / animal / emblem sheets | 16 | 10 | 18 | **29** |
 | Tier T1 characters | 18 | 18 | 18 | **18** |
 | Tier T2 characters | 32 | 30 | 33 | **52** |
-| Tier T3 characters | 36 | 17 | 26 | **75** |
+| Tier T3 characters | 38 | 17 | 26 | **77** |
 
-**Grand total reference images (characters + extras + creatures): 305** (+ 2 VFX design boards).
+**Grand total reference images (characters + extras + creatures): 307** (+ 2 VFX design boards).
 
 ## 2. Production order — sheets that must exist BEFORE each part starts
 
 | Part | New character sheets | Carried over from earlier parts |
 |---|---|---|
-| भाग १ — प्रतिज्ञा और सभा | **134** | 0 |
+| भाग १ — प्रतिज्ञा और सभा | **136** | 0 |
 | भाग २ — वन और शंख | **59** | 30 |
 | भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | **49** | 44 |
 
@@ -30,7 +30,7 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 
 ## 3. Part-wise cast list (CHAR → looks used in that part)
 
-### भाग १ — प्रतिज्ञा और सभा — 86 characters · 142 looks · 134 sheets
+### भाग १ — प्रतिज्ञा और सभा — 88 characters · 144 looks · 136 sheets
 
 | Tier | CHAR | नाम | Looks in this part | Voice |
 |---|---|---|---|---|
@@ -99,8 +99,9 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T3 | `CH_RADHA` | राधा | `RDH_A` | — |
 | T3 | `CH_RISHI_SHATASHRINGA` | शतशृंग ऋषि-प्रमुख | `RSS_A` | VOX_U08 |
 | T3 | `CH_KRIPI` | कृपी | `KPI_A` | — |
-| T3 | `CH_YAJA` | याज | `YAJ_A` | — |
-| T3 | `CH_UPAYAJA` | उपयाज | `UPY_A` | — |
+| T3 | `CH_YAJA` | याज | `YAJ_A` | VOX_U50 |
+| T3 | `CH_UPAYAJA` | उपयाज | `UPY_A` | VOX_U51 |
+| T3 | `CH_PRISHATI` | पृषती (द्रुपद की रानी) | `PRS_A` | VOX_U49 |
 | T3 | `CH_ANGARAPARNA` | अंगारपर्ण (गंधर्व) | `ANG_A` | VOX_U09 |
 | T3 | `CH_KUMBHINASI` | कुम्भीनसी | `KMB_A` | — |
 | T3 | `CH_BRAHMIN_OLD` | वृद्ध ब्राह्मण (स्वयंवर) | `BRO_A` | VOX_U10 |
@@ -119,6 +120,7 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T3 | `CH_EKACHAKRA_WIFE` | ब्राह्मणी | `EKW_A` | VOX_U19 |
 | T3 | `CH_EKACHAKRA_DAUGHTER` | ब्राह्मण-कन्या | `EKD_A` | VOX_U20 |
 | T3 | `CH_EKACHAKRA_SON` | ब्राह्मण का बालक | `EKS_A` | VOX_U47 |
+| T3 | `CH_GUEST_BRAHMIN` | अतिथि ब्राह्मण (एकचक्रा) | `GBR_A` | VOX_U48 |
 | T3 | `CH_BAKA` | बक | `BAK_A` | VOX_55 |
 
 ### भाग २ — वन और शंख — 65 characters · 93 looks · 89 sheets
@@ -429,7 +431,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 
 **DRP_A · Yājñasenī (fire-born, bride) · age ~18 · P1**
 ```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: dark-skinned woman with a blue-lotus hue (śyāmā), very large long eyes shaped like lotus petals, strong dark brows, full lips, high forehead, extremely long black curling hair reaching the knees; rising from a fire altar: hair loose and curling, single unbleached cotton garment, ash on the shoulders, no jewellery; as bride: red-bordered silk and a white garland. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: dark-skinned woman with a blue-lotus hue (śyāmā), very large long eyes shaped like lotus petals, strong dark brows, full lips, high forehead, extremely long black curling hair reaching the knees; rising from the middle of the altar: dark-blue curling hair loose [CE 1.155.41–42]; single unbleached cotton garment, ash on the shoulders, no jewellery [DESIGN]; as bride: red-bordered silk and a white garland [DESIGN]. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; fair skin, straight hair, sindoor, modern sari drape.
 ```
 **DRP_B · Samrājñī (Indraprastha) · age 20–35 · P1**
@@ -1214,12 +1216,12 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 
 **DHD_A · Agnija · age ~20 · P1**
 ```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: tall fire-born warrior with copper-dark skin, fierce bright eyes, high cheekbones; armour and bow as he steps from the fire, ash on the skin. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: tall fire-born warrior, flame-coloured and terrible in form (*jvālāvarṇo ghorarūpaḥ*, 1.155.38), like a god (1.155.37); fierce bright eyes, high cheekbones [DESIGN]; rising from the fire: a diadem, the finest armour, a sword, arrows and a bow [CE 1.155.38]; ash on the skin [DESIGN]. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 **DHD_B · Senāpati · age ~48 · P2, P3**
 ```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: tall fire-born warrior with copper-dark skin, fierce bright eyes, high cheekbones; bronze armour, sword, commander's banner. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: tall fire-born warrior, flame-coloured and terrible in form (*jvālāvarṇo ghorarūpaḥ*, 1.155.38), like a god (1.155.37); fierce bright eyes, high cheekbones [DESIGN]; bronze armour, sword, commander's banner. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 </details>
@@ -1248,6 +1250,15 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 
 **UPY_A · —** — part of group sheet `GRP_YAJA`
 
+</details>
+
+<details><summary><b>CH_PRISHATI</b> — पृषती (द्रुपद की रानी) (T3, 1 looks)</summary>
+
+**PRS_A · Rājñī · age ~40 · P1**
+```text
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: Drupada's queen (*rājñi pṛṣati*, 1.155.34), dignified, proud [DESIGN]; her face anointed with fragrant paste [CE 1.155.35: *avaliptaṁ me mukham … puṇyān gandhān*]; a queen's silk and gold ornaments [DESIGN]. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
+```
 </details>
 
 <details><summary><b>CH_DHAUMYA</b> — धौम्य (T2, 1 looks)</summary>
@@ -1554,6 +1565,15 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 
 **EKS_A · —** — part of group sheet `GRP_EKACHAKRA`
 
+</details>
+
+<details><summary><b>CH_GUEST_BRAHMIN</b> — अतिथि ब्राह्मण (एकचक्रा) (T3, 1 looks)</summary>
+
+**GBR_A · — · age ~50 · P1**
+```text
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: a travelling brāhmaṇa of strict vows (*saṁśitavrata*, 1.153.3), a storyteller of lands, tīrthas, the ways of kings and cities (1.153.6); wiry and sun-browned, bright watchful eyes [DESIGN]; a traveller's worn white cotton, dust of the road, a sacred thread and a walking staff [DESIGN]. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
+```
 </details>
 
 <details><summary><b>CH_HIDIMBA</b> — हिडिंब (T2, 1 looks)</summary>
@@ -2097,7 +2117,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 <details><summary><b>GRP_YAJA</b> — group sheet</summary>
 
 ```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Group reference sheet — the two ritual priests at a fire altar, front and 3/4. Characters: YAJ_A: lean ascetic ritual priest; bark and white cotton, ash; UPY_A: younger ascetic ritual priest; bark and white cotton, ash. Each figure full-body front and 3/4, face close-up; same lighting.
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Group reference sheet — the two ritual priests at a fire altar, front and 3/4. Characters: YAJ_A: lean, calm elder brahmarṣi of the Kāśyapa line (*śāmyantau … kāśyapau*, 1.155.7; the elder, 1.155.15) [lean: DESIGN]; bark and white cotton, ash; UPY_A: the younger brahmarṣi, of firm vows (*kanīyāṁsam … dhṛtavratam*, 1.155.9), who speaks sweetly (1.155.14); bark and white cotton, ash. Each figure full-body front and 3/4, face close-up; same lighting.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 </details>
