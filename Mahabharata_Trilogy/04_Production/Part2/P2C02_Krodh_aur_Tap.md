@@ -1,5 +1,5 @@
-# P2C02 · क्रोध और तप — भाग २, अध्याय २ (≈18:45 – 35:00)
-**Logline:** Ek jheel ke kinare mahākāvya ki sabse badi bahas — krodh ya kshamā? Phir Arjuna akela Himālaya jaata hai, ek boodhe tapasvi ka imtihaan paas karta hai, aur ek shikari se haar jaata hai… jo Śiva nikalta hai.
+# P2C02 · क्रोध और तप — भाग २, अध्याय २ (≈18:45 – 33:45)
+**Logline:** Ek jheel ke kinare mahākāvya ki sabse badi bahas — krodh ya kshamā? Phir Arjuna akela Himālaya jaata hai, Indrakīla par ek tapasvī ("main Śakra hoon") ka imtihaan paas karta hai, chaar mahine tap karta hai, aur ek shikari se haar jaata hai… jo Śiva nikalta hai.
 **Chapter hook (end):** Baadal phatte hain — Indra ka rath barf par utarta hai.
 
 ---
@@ -100,58 +100,77 @@
 
 ---
 
-## P2C02S05 · EXT. KĀMYAKA — DAWN — FAREWELL · ⏱ 1:15
-- **LOC:** LOC_KAMYAKA (dawn)
-- **CAST:** ARJ_E, DRP_D, YUD_E, BHM_E, DHM_A
-- **CE:** 3.38.1–20
-- **HOOK:** Pehli baar dono ke beech komalta.
-- **MUSIC:** MUS_P2C02_C (THM_VAN farewell)
+## P2C02S05 · EXT. KĀMYAKA — DAY — "MAY NONE OF US BE BORN IN A KṢATRIYA CLAN" · ⏱ 1:00
+- **LOC:** LOC_KAMYAKA (day)
+- **CAST:** YUD_E, ARJ_E, ARJ_L, DRP_D, BHM_E, NAK_E, SAH_E, DHM_A, X_BRAHMIN
+- **CE:** 3.38.1–27 (Yudhiṣṭhira takes Arjuna aside, smiling, and touches him 3.38.1–3; the fourfold science of the bow is with Bhīṣma, Droṇa, Kṛpa, Karṇa and Droṇa's son 3.38.4–7; "you are our refuge" 3.38.8; "armed, as a muni, go north; all divine weapons are in Indra" 3.38.11; Gāṇḍīva, two inexhaustible quivers, armour, arm- and finger-guards; fire offering; gold to brāhmaṇas 3.38.15–16; he goes "sighing, looking upward" 3.38.17; Draupadī: "may none of us be born in a kṣatriya clan" 3.38.20–21; all beings move from his path 3.38.27. NOT CE: *0146 "Suyodhana called me a cow"; *0155 "Kṛṣṇā's glance for provisions"; "come back" in the old L01)
+- **HOOK:** Draupadī: "हममें से कोई क्षत्रिय-कुल में जन्म न ले।"
+- **MUSIC:** MUS_P2C02_C
+- **SFX:** SFX_AMB_FOREST_DAY, SFX_SACRIFICE_FIRE
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | ARJ_E, YUD_E, BHM_E, DHM_A | wide at dawn | he takes leave of his brothers; Dhaumya blesses him | — | — |
-| 02 | 8×2 | F2V | DRP_D, ARJ_E | two-shot, close | Draupadī blesses him for the journey | L01 | — |
-| 03 | 8 | ING | ARJ_E | wide, walking north alone with Gāṇḍīva | — | — | — |
+| 01 | 4 | T2V | YUD_E, ARJ_E | wide: a quiet place apart in the forest; Yudhiṣṭhira, smiling, lays a hand on Arjuna | (3.38.1–7) | — | SFX_AMB_FOREST_DAY |
+| 02 | 7×2 | F2V | YUD_E | MCU, low, close to his brother | (3.38.8) | L01 | — |
+| 03 | 7×2 | F2V | YUD_E, ARJ_E | two-shot; slow push-in on Arjuna | (3.38.9–11) | L02 | — |
+| 04 | 6 | ING | ARJ_L, X_BRAHMIN, DHM_A | Arjuna armed: coat of mail, arm-guard, iguana-skin finger-guards, sword, Gāṇḍīva, two great quivers; an offering into the fire; gold *niṣka*s to the brāhmaṇas | (3.38.12–17) | — | SFX_SACRIFICE_FIRE |
+| 05 | 6×3 | F2V | DRP_D, ARJ_L | MCU Draupadī; reverse on Arjuna, who looks up | (3.38.18–25) | L03 | — |
+| 06 | 4 | T2V | ARJ_L, YUD_E, BHM_E, NAK_E, SAH_E, DHM_A | he circles his brothers and Dhaumya and walks north; deer and birds move aside from his path | (3.38.26–27) | — | — |
 
 **DIALOGUE**
-- L01 · DRP_D · VOX_12 · [tender, steady] तुम्हारे जन्म पर कुंती ने जो कुछ चाहा था, धनंजय — वह सब तुम्हें मिले। कुशल से जाओ… और लौट आओ। {CE 3.38.20}
+- L01 · YUD_E · VOX_05 · [low, close, a hand on his shoulder] आज यह सारी पृथ्वी दुर्योधन के वश में है। हमारा सहारा तुम हो, भार तुम पर रखा है। इसलिए, शत्रुदमन, मैं वह काम देखता हूँ, जिसका समय आ गया है। {CE 3.38.8}
+- L02 · YUD_E · VOX_05 · [firm, an order given gently] धनुष, कवच और खड्ग लेकर, मुनि बनकर, बल से युक्त, किसी को मार्ग न देते हुए, तात, उत्तर दिशा को जाओ। सारे दिव्य अस्त्र इंद्र में हैं, धनंजय। {CE 3.38.11}
+- L03 · DRP_D · VOX_12 · [tender, steady, her eyes on him] महाबाहु धनंजय, तुम्हारे जन्म पर कुंती ने जो चाहा था, वह सब तुम्हें मिले, और जैसा तुम स्वयं चाहो। हममें से कोई क्षत्रिय-कुल में जन्म न ले; उन ब्राह्मणों को सदा नमस्कार, जिनकी जीविका युद्ध से नहीं। {CE 3.38.20–21}
 
 ---
 
-## P2C02S06 · EXT. HIMĀLAYA — INDRAKĪLA — THE OLD ASCETIC · ⏱ 2:00
-- **LOC:** LOC_HIMALAYA (dawn; peaks with clouds parting)
-- **CAST:** ARJ_E, IND_A, IND_B
-- **CE:** 3.38.30–45
-- **HOOK:** "Hathiyaar phenk do, moksh dhoondo." — "Main astra ke liye aaya hoon."
+## P2C02S06 · EXT. HIMĀLAYA — INDRAKĪLA — "I AM ŚAKRA" · ⏱ 1:00
+- **LOC:** LOC_HIMALAYA (Indrakīla; day)
+- **CAST:** ARJ_L, IND_A
+- **CE:** 3.38.28–45 (in one day, with the speed of mind, past Himavat and Gandhamādana 3.38.28–29; a voice in the sky: "stop" 3.38.30; an ascetic at a tree's root, glowing, tawny, matted, lean 3.38.31; "put down this bow" 3.38.34; "I am Śakra" 3.38.36; "I wish to learn the whole of the weapons" 3.38.38; "leaving my brothers, unavenged… ill fame for ever" 3.38.40–41; "when you see Śiva" 3.38.43; Śakra vanishes 3.38.45. NOT CE: *0159 "six days and nights"; a visible change into Indra's own form)
+- **HOOK:** "वर माँगो… मैं शक्र हूँ।" — "भाइयों को वन में छोड़कर… मैं सदा-सदा के लिए सब लोकों में अपयश पाऊँगा।"
 - **MUSIC:** MUS_P2C02_D
 - **AMB:** SFX_AMB_HIMALAYA
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8×2 | ING | ARJ_E | wide — snow, thin air, pine forest, a frozen stream | the climb | — | SFX_AMB_HIMALAYA |
-| 02 | 8 | F2V | IND_A | MCU — a matted-haired old ascetic under a tree | — | L01 | — |
-| 03 | 8 | F2V | ARJ_E | MCU | — | L02 | — |
-| 04 | 8 | ING | IND_A, IND_B | a shaft of light through cloud — the old man smiles and becomes Indra | — | L03 | SFX_SKY_VOICE_BED |
+| 01 | 8 | T2V | ARJ_L | aerial: one armed figure crossing ranges and passes like the wind, day into night into day, in one unbroken move | (3.38.28–30) | — | SFX_AMB_HIMALAYA; SFX_SKY_VOICE_BED on "stop" |
+| 02 | 5×2 | F2V | IND_A, ARJ_L | under a tree: a lean, tawny, matted ascetic, glowing; Arjuna armed before him | (3.38.31–34) | L01 | — |
+| 03 | 4 | F2V | IND_A | MCU: the ascetic smiles | (3.38.35–36) | L02 | — |
+| 04 | 8 | F2V | ARJ_L | MCU, hands joined, bowing | (3.38.37–38) | L03 | — |
+| 05 | 7×2 | F2V | ARJ_L | MCU, immovable | (3.38.39–41) | L04 | — |
+| 06 | 8 | F2V | IND_A, ARJ_L | two-shot; the ascetic gentle now | (3.38.42–43) | L05 | — |
+| 07 | 8 | T2V | ARJ_L | the tree's root is empty; Arjuna stands alone, in yoga | (3.38.44–45) | — | — |
 
 **DIALOGUE**
-- L01 · IND_A · VOX_44 · [old, amused] यहाँ शस्त्र से कोई काम नहीं, वत्स — यह शांत तपस्वियों का स्थान है। यहाँ पहुँचकर तुम्हें अस्त्रों से क्या करना? {CE 3.38.33, 39}
-- L02 · ARJ_E · VOX_07 · [respectful, immovable] मैं आपसे सब अस्त्र जानना चाहता हूँ, भगवन्। भाइयों को वन में छोड़कर, शत्रु से बदला लिए बिना — मैं स्वर्ग भी नहीं चाहता। {CE 3.38.38–41}
-- L03 · IND_B · VOX_44 · [pleased] जब तुम शिव के दर्शन करोगे, वत्स — तब मैं तुम्हें सब दिव्य अस्त्र दूँगा। {CE 3.38.43}
+- L01 · IND_A · VOX_44 · [plain, an ascetic's voice, unhurried] यहाँ धनुष का कोई काम नहीं, न कभी युद्ध का। यह धनुष रख दो, तात; तुम परम गति पा चुके हो। {CE 3.38.34}
+- L02 · IND_A · VOX_44 · [smiling, his own voice now] वर माँगो, तुम्हारा कल्याण हो। मैं शक्र हूँ, शत्रुसूदन। {CE 3.38.36cd}
+- L03 · ARJ_L · VOX_07 · [hands joined, eager] यही मेरी चाह है, यही वर मुझे दीजिए। भगवन्, मैं आज आपसे सारे अस्त्र जानना चाहता हूँ। {CE 3.38.38}
+- L04 · ARJ_L · VOX_07 · [quiet, immovable] न मैं सारे देवताओं का ऐश्वर्य चाहता हूँ, त्रिदशों के स्वामी। उन भाइयों को वन में छोड़कर, वैर का बदला लिए बिना, मैं सदा-सदा के लिए सब लोकों में अपयश पाऊँगा। {CE 3.38.41}
+- L05 · IND_A · VOX_44 · [gentle, soothing] जब तुम भूतों के स्वामी, त्रिनेत्र, शूलधारी शिव को देखोगे, तब, तात, मैं तुम्हें सारे दिव्य अस्त्र दूँगा। {CE 3.38.43}
 
 ---
 
-## P2C02S07 · EXT. HIMĀLAYA — AUSTERITY (MONTAGE) · ⏱ 1:00
-- **LOC:** LOC_HIMALAYA (seasons)
-- **CAST:** ARJ_E
-- **CE:** 3.39.20–25
-- **MUSIC:** MUS_P2C02_E (THM_KALA slowed)
+## P2C02S07 · EXT. HIMĀLAYA — FOUR MONTHS OF TAPAS · ⏱ 1:00
+- **LOC:** LOC_HIMALAYA (Himavat's back; flowering forest; months passing)
+- **CAST:** ARJ_L, ARJ_M, X_RISHI, SHV_B
+- **CE:** 3.39.1–30 (Janamejaya's question 3.39.1–9, OTT; alone into the thorny forest; conches and drums in the sky, a rain of flowers, a net of cloud 3.39.10–16; trees in flower, rivers blue as vaidūrya, swans, cranes, cuckoos, peacocks 3.39.17–20; kuśa garment, staff, deerskin; fruit every third night, every sixth night, fallen leaves each fortnight, then air only, arms raised, on his toe-tips 3.39.21–23; locks like lightning and lotus 3.39.24; the seers: "he is making the directions smoke" 3.39.26–27; Śiva: "I know his resolve" 3.39.28–29. NOT CE: "water" as a stage of the fast; standing "on one foot"; *0160 gandharvas and apsarases; *0163 "do not despair")
+- **HOOK:** Ṛṣi: "…वह दिशाओं को धुएँ से भर रहा है।" Śiva: "मैं उसके मन में स्थित संकल्प को जानता हूँ।"
+- **MUSIC:** MUS_P2C02_E
+- **SFX:** SFX_DIVINE_DRUMS, SFX_CONCH_FAR, SFX_FLOWER_FALL, SFX_AMB_HIMAVAT_FOREST
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8×3 | ING | ARJ_E | time-lapse montage — standing on one foot, arms raised | fruit → dry leaves → water → air; month after month | L01 | wind |
+| 01 | 4 | T2V | ARJ_L | wide: he enters a thorny forest alone; conches and drums in the sky, a heavy rain of flowers, a net of cloud over everything | (3.39.1–16) | — | SFX_DIVINE_DRUMS, SFX_CONCH_FAR, SFX_FLOWER_FALL |
+| 02 | 3 | T2V | ARJ_L | Himavat's back: trees in flower, a river blue as vaidūrya, eddying; swans and cranes rise | (3.39.17–20) | — | SFX_AMB_HIMAVAT_FOREST |
+| 03 | 3×4 | ING | ARJ_M | montage, one shot a month: in kuśa garment, staff and deerskin, fruit on the third night; fruit on the sixth; a fallen leaf; then nothing: arms raised, on his toe-tips, no support | (3.39.21–23) | — | — |
+| 04 | 2 | T2V | ARJ_M | CU: his matted locks gleam like lightning and lotus | (3.39.24) | — | — |
+| 05 | 6×3 | F2V | X_RISHI, SHV_B | the great seers bow before Mahādeva; we see only his throat and the bow Pināka | (3.39.25–27) | L01 | — |
+| 06 | 7×3 | F2V | SHV_B, X_RISHI | MCU from behind his shoulder, the seers below; at the end they turn and go, glad | (3.39.28–30) | L02 | — |
 
 **DIALOGUE**
-- L01 · VAI_A (V.O.) · VOX_00 · पहला महीना — हर तीसरी रात केवल फल; दूसरा — हर छठी रात; तीसरा — पखवाड़े में एक बार, धरती पर गिरे सूखे पत्ते… और फिर वह केवल वायु पर रहा। {CE 3.39.21–23}
+- L01 · X_RISHI · VOX_CROWD · [many voices, uneasy] यह महातेजस्वी पार्थ हिमालय की पीठ पर, कठिन, उग्र तप में स्थित, दिशाओं को धुएँ से भर रहा है। देवेश, हम नहीं जानते वह क्या करना चाहता है; वह हम सबको तपा रहा है; उसे भली-भाँति रोका जाए। {CE 3.39.26–27}
+- L02 · SHV_B · VOX_45 · [vast, calm] प्रसन्न होकर, जैसे आए थे, वैसे ही शीघ्र लौट जाओ। मैं उसके मन में स्थित संकल्प को जानता हूँ। उसे न स्वर्ग की कोई चाह है, न ऐश्वर्य की, न आयु की; उसकी जो भी इच्छा है, वह सब मैं आज ही पूरी करूँगा। {CE 3.39.28–29}
 
 ---
 
@@ -233,5 +252,6 @@
 
 ---
 ### P2C02 — NOT-CE guardrails
+* **Arjuna uttar ki or, Indrakīla, tap (S05–S07):** saari lines CE ki (3.38–3.39, B07 screenplay). Ek hi din mein Indrakīla (3.38.28), "chhe din-raat" (*0159) nahi. Tapasvī ki umr CE mein nahi; uska roop badalta nahi dikhaaya (3.38.31, 36, 45), isliye IND_B nahi. Tap: phal, phal, gire patte, vaayu; angoothe ki nok par, bhujaayein upar (3.39.21–23); "ek pair", "paani" nahi. Himavat ki peeth phoolon ka van hai (3.39.17–19). "Suyodhana ne gaay kaha" (*0146), "Kṛṣṇā ka kataaksh" (*0155), "laut aao" CE nahi.
 * **Krodh aur kshamā, Vyāsa (S01–S04):** saari lines CE ki (3.28–3.37, B06 screenplay); har vakta ki 1–3 CE lines, ek hi shaam (3.28.1; 3.37.20). Purani lines "धर्म ने तुम्हें क्या दिया?", "हम वन में सड़ रहे हैं…", "अभी चलो, अभी लड़ो!", "मैं प्रतिज्ञा नहीं तोड़ूँगा" CE nahi; Arjuna ka Gāṇḍīva chamkaana, Bhīma ka ghada todna, Draupadī ka jheel ki or mudna bhi nahi. "Dharma ka vyaapaari" (*0111), muskuraate Yudhiṣṭhira (*0101), shaanti-vaktaon mein Kṛṣṇa (*0104), aur Vyāsa ki list mein Duryodhana–Duḥśāsana (*0137) CE nahi. Vidyā Arjuna ko 3.38 mein milti hai (S05), yahan nahi. Bachchi Draupadī ka flashback nahi (woh vedi se jawaan paida hui, 1.155).
 * Kirāta ko **saanwla** mat banana — CE 3.40.2: "kāñcanadrumasaṁnibha" (sone ke ped jaisa) · Mitti ka liṅga aur us par mala ka shikari ke sir par dikhna (NOT CE) · Urvaśī ka shaap (App. I.6) — agle chapter mein bhi nahi.

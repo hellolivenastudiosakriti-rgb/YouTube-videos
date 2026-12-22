@@ -263,7 +263,7 @@ photoreal character reference sheet, 65mm large-format film still look, Iron Age
 ### `LOC_HIMALAYA` — location plate
 Trailer: TRL01S04-01, TRL01S04-02
 ```text
-snow, thin air, pine forest and a frozen stream, high peaks
+Himavat's back below a great peak (3.39.16): a thorny forest, then trees in flower full of birdsong; rivers with many eddies, blue as vaidūrya; swans, kāraṇḍavas, cranes, cuckoos, krauñcas, peacocks; pure, cool, clear water (3.39.12–19). Indrakīla: an ascetic at the root of a tree (3.38.30–31). [DESIGN] snow only on the high peaks behind
 ```
 
 ### `ARJ_E` — अर्जुन · Vanavāsī · 36–48

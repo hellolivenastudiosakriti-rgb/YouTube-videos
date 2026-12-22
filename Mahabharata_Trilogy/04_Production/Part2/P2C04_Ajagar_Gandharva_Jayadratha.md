@@ -1,4 +1,4 @@
-# P2C04 · अजगर, गंधर्व, जयद्रथ — भाग २, अध्याय ४ (≈55:00 – 80:35)
+# P2C04 · अजगर, गंधर्व, जयद्रथ — भाग २, अध्याय ४ (≈53:45 – 79:20)
 **Logline:** Arjuna devtaon ke shatruon ko jeet kar lautta hai. Bhīma ek ajagar ki pakad mein baalak ban jaata hai — aur Yudhiṣṭhira ke uttar use mukt karte hain. Duryodhana Pāṇḍavon ka mazaak udane aata hai aur unhi ke haathon bachaaya jaata hai. Aur Jayadratha Draupadī ko utha le jaata hai — ek vardaan lekar lautne ke liye.
 **Chapter hook (end):** Śiva: *"Arjuna ko chhod kar — tum sab Pāṇḍavon ko yuddh mein rok sakoge."*
 

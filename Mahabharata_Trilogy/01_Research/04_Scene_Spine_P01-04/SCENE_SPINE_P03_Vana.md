@@ -265,18 +265,27 @@ VA-29-04 · Title · TAG · CE ref
 ## Act 3 · Arjuna's quest: the Kirāta and Indra's heaven (CE 3.38–3.49)
 
 **VA-03-01 · Arjuna leaves; Draupadī's farewell** · `MAIN` · CE 3.38.1–27
-- Yudhiṣṭhira passes Vyāsa's knowledge to Arjuna: "Go north, armed, as a muni; Indra holds all weapons" (3.38.9–13). Arjuna sets out "sighing and looking upward, for the killing of the Dhārtarāṣṭras" (3.38.17).
-- Lines (CE): Draupadī: "What Kuntī wished at your birth, may it be yours. May none of us be born in a kṣatriya clan again; homage to brāhmaṇas who do not live by war (3.38.21). Your brothers will stay up nights talking of your deeds. Our life and death, kingdom and power rest on you. Homage to Dhātṛ and Vidhātṛ" (3.38.19–25).
+- Yudhiṣṭhira, in private, smiling, touches him: the fourfold science of the bow is in Bhīṣma, Droṇa, Kṛpa, Karṇa and Droṇa's son (3.38.1–7). He passes Vyāsa's knowledge to Arjuna (3.38.9, 14). Arjuna arms (Gāṇḍīva, two inexhaustible quivers, armour, arm- and finger-guards), offers into the fire, gives gold to brāhmaṇas (3.38.15–16), and sets out "sighing and looking upward, for the killing of the Dhārtarāṣṭras" (3.38.17).
+- Lines (CE): Yudhiṣṭhira: "Today this whole earth follows Duryodhana. You are our refuge; the burden is on you" (3.38.8). "With bow, armour and sword, as a muni, giving way to no one, go north. All the divine weapons are in Indra" (3.38.11).
+- Lines (CE): Draupadī: "What Kuntī wished at your birth, may it be yours. May none of us be born in a kṣatriya clan; homage to brāhmaṇas who do not live by war (3.38.21). Your brothers will stay up nights talking of your deeds. Our life and death, kingdom and power rest on you. Homage to Dhātṛ and Vidhātṛ" (3.38.19–25).
 - He circles his brothers and Dhaumya and goes; all creatures move from his path (3.38.26–27).
-- ⚠ Not CE: "Suyodhana laughed and called me a cow in the assembly" (*0146); the Hrī/Śrī list (*0149); the Vasus/Rudras list (*0150); the brothers' blessings and a list of vices and virtues (App. 3, 4).
+- ⚠ Not CE: "Suyodhana laughed and called me a cow in the assembly" (*0146); the Hrī/Śrī list (*0149); the Vasus/Rudras list (*0150); "Kṛṣṇā's sidelong glance as food for the road" (*0155); the brothers' blessings and a list of vices and virtues (App. 3, 4).
+- Film: B07.1 (3.38.8, 3.38.11, 3.38.20–21 spoken). The verse has no "again" (3.38.21a); fixed.
 
 **VA-03-02 · Indrakīla: "Throw away your bow"** · `MAIN` · CE 3.38.28–45
-- He reaches Indrakīla in one day, with the speed of mind (3.38.28–30).
-- An ascetic (Śakra in disguise) tells him to throw away his bow. Lines (CE): Arjuna: "I will not leave my brothers unavenged" (3.38.40–41). Śakra: "When you see Śiva, I will give you all the weapons" (3.38.43).
+- He reaches Indrakīla in one day, with the speed of mind (3.38.28–30). A voice in the sky says "stop" (3.38.30).
+- An ascetic at the root of a tree, glowing, tawny, matted, lean (3.38.31): Śakra in disguise. Lines (CE): the ascetic: "Here there is no work for a bow. Put down this bow; you have reached the highest goal" (3.38.34). He says it again and again; Arjuna does not move (3.38.35). "Choose a boon. I am Śakra" (3.38.36).
+- Lines (CE): Arjuna: "Lord, I wish to learn from you the whole of the weapons" (3.38.38). "Not worlds, not pleasures, not godhood (3.38.40); leaving my brothers in the forest, without avenging the enmity, I would go to ill fame in all the worlds for ever" (3.38.41). Śakra: "When you see Śiva, I will give you all the weapons" (3.38.43). Śakra vanishes (3.38.45).
+- ⚠ Not CE: "six days and nights, on the seventh day" (*0159; the CE says "in one day"). The CE gives the ascetic no age and shows no change of form.
+- Film: B07.2 (3.38.34, 36cd, 38, 41, 43 spoken).
 
 **VA-03-03 · Four months of tapas** · `MAIN` · CE 3.39
-- Month one: fruit every three nights. Month two: every six nights. Month three: every fortnight, fallen leaves. Month four: air only, arms raised, standing on his toe-tips (3.39.21–23). His hair turns the colour of lightning and lotus.
-- The ṛṣis complain: "He is making the directions smoke." Lines (CE): Śiva: "I know his wish — not heaven, power or long life" (3.39.29).
+- Janamejaya asks how Arjuna won the weapons and fought Bhava (3.39.1–9).
+- Alone into a thorny forest; conches and drums in the sky, a great rain of flowers, a net of cloud over all (3.39.12–15). Himavat's back: trees in flower, rivers blue as vaidūrya, swans, cranes, cuckoos, peacocks (3.39.16–19).
+- In kuśa garment, staff and deerskin (3.39.21). Month one: fruit every three nights. Month two: every six nights. Month three: every fortnight, fallen leaves. Month four: air only, arms raised, standing on his toe-tips (3.39.21–23). His hair turns the colour of lightning and lotus (3.39.24).
+- Lines (CE): the great seers to Pinākin, the dark-throated: "He is making the directions smoke; we do not know what he wants; he scorches us all; let him be stopped" (3.39.25–27). Śiva: "Go back as you came. I know his resolve: no longing for heaven, power or long life; I will do all he wants today" (3.39.28–29).
+- ⚠ Not CE: gandharvas and apsarases in the forest (*0160); "do not despair about Phalguna" (*0163). No "water" stage and no "one foot" (old production).
+- Film: B07.3 (3.39.26–27, 28–29 spoken).
 
 **VA-03-04 · The Kirāta** · `MAIN` · CE 3.40.1–51
 - Śiva comes as a golden Kirāta, with Umā dressed the same, bhūtas and thousands of women; the forest falls silent (3.40.2–6).

@@ -319,10 +319,21 @@ How to read a note:
 ### Act II · Weapons and wonders (0:22–1:07)
 
 **B07 · Arjuna goes north (0:22–0:25)**
-- **See:** Yudhiṣṭhira: "Go north, armed, as a muni; Indra holds all weapons" (3.38.9–13). Draupadī's farewell: "May none of us be born in a kṣatriya clan again" (3.38.21). All creatures move from his path (3.38.26–27).
+- **See:** Yudhiṣṭhira: "Go north, armed, as a muni; Indra holds all weapons" (3.38.9–13). Draupadī's farewell: "May none of us be born in a kṣatriya clan" (3.38.21). All creatures move from his path (3.38.26–27).
 - **HOOK@23 · Indrakīla:** an ascetic tells him to throw away his bow. Arjuna: "I will not leave my brothers unavenged" (3.38.40–41). The ascetic is Śakra: "When you see Śiva, I will give you all the weapons" (3.38.43).
 - **HOOK@24 · Four months of tapas:** fruit every three nights; then six; then a fortnight; then air only, arms raised, on his toe-tips (3.39.21–23). The ṛṣis: "He is making the directions smoke." Śiva: "I know his wish" (3.39.29).
 - **Not CE:** "Suyodhana laughed and called me a cow" (*0146).
+- **Notes from the screenplay (22 Dec):**
+  - Three scenes, 3:00. 10 spoken lines, 56 pādas checked. No [BRIDGE].
+  - The verse has no "again" (3.38.21a); the line above is fixed.
+  - Indrakīla is reached "in one day" (3.38.28); "six days, on the seventh" is *0159.
+  - The ascetic has no age in the CE (3.38.31). He says "I am Śakra" (3.38.36), but the CE shows no change of form, so the scene keeps one look (IND_A).
+  - Arjuna asks twice: for the whole of the weapons (3.38.38), and not for worlds or godhood but against the ill fame of leaving his brothers unavenged (3.38.40–41). Both are spoken.
+  - The fast has no water stage and no "one foot": fruit, fruit, fallen leaves, air; arms raised, on his toe-tips (3.39.21–23). Himavat's back is a flowering forest (3.39.17–19); `LOC_HIMALAYA` is fixed.
+  - Mahādeva is seen only by his throat and Pināka (3.39.25) [DESIGN]; his full form waits for B08.
+  - New looks ARJ_L (armed muni, 3.38.16) and ARJ_M (tapas, 3.39.21, 24); new SFX `SFX_AMB_HIMAVAT_FOREST`.
+  - Production: `P2C02` S05–S07 (4:15) become S05–S07 (3:00). `P2C02` is now ≈18:45 – 33:45, and the Kirāta is `P2C02` S08.
+- **Screenplay:** `../03_Screenplays/1B/B07_Uttar_Ki_Or.md` (v1, 22 Dec).
 
 **B08 · The Kirāta (0:25–0:30)**
 - **HOOK@25:** the forest falls silent. Śiva comes as a golden Kirāta, with Umā dressed the same and thousands of women (3.40.2–6). The dānava Mūka, as a boar, charges. Both shoot at the same instant (3.40.7–16).

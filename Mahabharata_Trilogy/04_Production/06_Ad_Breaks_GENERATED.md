@@ -77,11 +77,11 @@
 |---|---|---|---|---|
 | 1 | 9:20 | P2C01S11 INT. HASTINAPURA — THE KING'S ROOMS — DAY — VYĀSA; THE WEEPING COW |  | P2C01S12 INT. HASTINAPURA — THE GREAT HALL — DAY — MAITREYA'S CURSE |
 
-## P2C02 · क्रोध और तप (16:15) — 1 break
+## P2C02 · क्रोध और तप (15:00) — 1 break
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 7:30 | P2C02S07 EXT. HIMĀLAYA — AUSTERITY (MONTAGE) |  | P2C02S08 EXT. HIMĀLAYAN FOREST — THE KIRĀTA — ELEVATION #1 |
+| 1 | 6:15 | P2C02S07 EXT. HIMĀLAYA — FOUR MONTHS OF TAPAS | Ṛṣi: "…वह दिशाओं को धुएँ से भर रहा है।" Śiva: "मैं उसके मन में स्थित संकल्प को जानता हूँ।" | P2C02S08 EXT. HIMĀLAYAN FOREST — THE KIRĀTA — ELEVATION #1 |
 
 ## P2C03 · अमरावती और हनुमान (20:00) — 2 breaks
 

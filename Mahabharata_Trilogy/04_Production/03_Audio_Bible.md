@@ -136,9 +136,9 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C01_G | Saubha, the city in the sky (S23) | FLOW | aerial battle over the sea: the false message, the falling father, the discus; no "iron" (3.16.3; 3.23.39) | 0:30 |
 | MUS_P2C02_A | Dvaitavana argument (S01–S03) | SIL | NO MUSIC — the evening, the fire, the voices | 0:00 |
 | MUS_P2C02_B | Bhīma falls silent; Vyāsa (S03–S04) | FLOW | a single drone as Bhīma falls silent (3.37.19), opening out as Vyāsa comes | 0:30 |
-| MUS_P2C02_C | Arjuna leaves | FLOW | THM_VAN farewell, first tenderness | 1:30 |
-| MUS_P2C02_D | The Himālaya and the old ascetic | FLOW | cold high strings, wind | 2:00 |
-| MUS_P2C02_E | Austerity | FLOW | THM_KALA slowed, seasons passing | 1:30 |
+| MUS_P2C02_C | Arjuna leaves (S05) | FLOW | THM_VAN farewell; Draupadī's blessing | 1:00 |
+| MUS_P2C02_D | Indrakīla; the ascetic is Śakra (S06) | FLOW | high strings and wind; one warm chord on "I am Śakra" | 1:00 |
+| MUS_P2C02_E | Four months of tapas; the seers go to Śiva (S07) | FLOW | THM_KALA slowed, one phrase a month; a vast low drone under Śiva | 1:00 |
 | MUS_P2C02_F | Kirāta fight | SIL | NO MUSIC — breath, snow, laughter | 0:00 |
 | MUS_P2C02_G | Śiva revealed, Pāśupata | FLOW | THM_KALA with a vast choir, then stillness | 2:00 |
 | MUS_P2C02_H | The world-guardians | FLOW | THM_MAIN on horns | 1:30 |
@@ -440,6 +440,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | SFX_AMB_FOREST_NIGHT | Forest night | EL | Indian forest at night, insects, owls, distant animals | 30s LOOP |
 | SFX_AMB_RAIN_FOREST | Monsoon forest | EL | heavy rain on a forest canopy, dripping | 30s LOOP |
 | SFX_AMB_HIMALAYA | High mountains | EL | high Himalayan wind, snow hiss, vast silence | 30s LOOP |
+| SFX_AMB_HIMAVAT_FOREST | Himavat's back (3.39.17–18) | EL | a mountain forest by day: a fast river with many eddies, swans and cranes calling, a cuckoo, peacocks, cool wind in flowering trees | 30s LOOP |
 | SFX_AMB_SEA | Sea shore | EL | ocean waves on a wide shore, wind in reeds | 30s LOOP |
 | SFX_AMB_CITY | City street | EL | Iron-Age town street, voices, carts, animals, no modern sounds | 30s LOOP |
 | SFX_AMB_FISHER | Fisher village | EL | river village at night, nets creaking, water lapping, fire | 30s LOOP |
