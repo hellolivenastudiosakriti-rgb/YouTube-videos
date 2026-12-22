@@ -325,7 +325,7 @@
 | DHM_A | CH_DHAUMYA | — | ~50 | P1,P2,P3 | full | P1C05, P1C07, P2C01–P2C04, P3C09 | white cotton, sacred thread, kuśa grass in hand |
 | ANG_A | CH_ANGARAPARNA | — | ageless | P1 | group:GRP_GANDHARVA | P1C05 | garlands in his hair [CE 1.158.30], a great bow [CE 1.158.6]; silver-edged silks [DESIGN] |
 | KMB_A | CH_KUMBHINASI | — | ageless | P1 | group:GRP_GANDHARVA | P1C05 | pale silks |
-| BAL_A | CH_BALARAMA | Yuvā | ~28 | P1 | full | P1C05 | dark-blue garments, plough-weapon (hala), gold armlets |
+| BAL_A | CH_BALARAMA | Yuvā | ~28 | P1 | full | P1C05 | dark-blue garments (*nīlavāsā*, 1.212.20), a forest-flower garland (*vanamālī*, 1.212.20), plough-weapon (hala), gold armlets |
 | BAL_B | CH_BALARAMA | Mature | ~52 | P2,P3 | full | P2C07–P2C08, P3C07 | dark-blue garments, plough-weapon, white streaks in the hair |
 | BAL_C | CH_BALARAMA | Vṛddha (Prabhāsa) | ~87 | P3 | single | P3C10 | white hair, dark-blue garment, sitting under a tree |
 | SHL_A | CH_SHALYA | — | ~40 | P1 | single | P1C05 | royal armour |
@@ -336,7 +336,6 @@
 | BRB_A | CH_BRAHMIN_ROBBED | — | ~65 | P1 | single | P1C05 | torn white cotton |
 | ULP_A | CH_ULUPI | Yuvatī | ~20 | P1 | full | P1C05 | river-green silk, pearl and shell ornaments, wet hair |
 | ULP_B | CH_ULUPI | Mātā | ~45 | P3 | single | P3C09 | same palette, matronly |
-| KRV_A | CH_KAURAVYA | — | old | P1 | single | P1C05 | pearl-and-shell regalia |
 | CTV_A | CH_CHITRAVAHANA | — | ~55 | P1 | single | P1C05 | eastern-coast silk |
 | CTR_A | CH_CHITRANGADAA | Yuvatī | ~20 | P1 | single | P1C05 | eastern-coast silk, shell ornaments |
 | CTR_B | CH_CHITRANGADAA | Mātā | ~45 | P3 | single | P3C09 | matronly, same palette |

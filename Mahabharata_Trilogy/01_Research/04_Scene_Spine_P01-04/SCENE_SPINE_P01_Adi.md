@@ -1909,95 +1909,128 @@ Karṇa's birth and his gift of the armour are told twice in the CE. The Ādi gi
 
 ## Act 19 · Arjuna's exile: Ulūpī, Citrāṅgadā, Vargā, Prabhāsa, Subhadrā (CE 1.205–1.212)
 
-**AD-19-01 · The brāhmaṇa's cows: protection or the vow?** · `MAIN` · CE 1.205.1–23
-- Thieves steal a brāhmaṇa's cows. Lines (CE): he cries at the gate: "The jackal touches the empty tiger's cave" (1.205.8).
-- Lines (CE): Arjuna's dilemma: the weapons are in the room where Yudhiṣṭhira sits with Kṛṣṇā. "If the king neglects protection, that is great adharma." "Even if I die in the forest — dharma is greater than the body" (1.205.13–17).
-- He enters, takes the bow, kills the thieves, returns the cows and comes back to the city (1.205.18–22).
-- ⚠ Not CE: *2015; Arjuna covering his face (*2017).
+**AD-19-01 · The brāhmaṇa's cows: protection or the rule?** · `MAIN` · CE 1.205.1–22
+- Narration (CE): Having made that compact, the Pāṇḍavas live there, bringing other kings under their sway by the might of their weapons; Kṛṣṇā is devoted to all five, and they to her (1.205.1–3). The Kurus prosper (1.205.4).
+- Narration (CE): After a long time, thieves carry off a brāhmaṇa's cows. Beside himself with anger, he comes to Khāṇḍavaprastha and cries out to the Pāṇḍavas (1.205.5–6).
+- Lines (CE): the brāhmaṇa: "Low, cruel, wicked men are taking our cattle-wealth by force from your realm: run, Pāṇḍavas! (1.205.7). The oblation of a heedless brāhmaṇa is snatched by crows; a low jackal touches the empty cave of a tiger (1.205.8). A brāhmaṇa's wealth stolen by thieves, dharma and profit destroyed, and I wailing: take up arms!" (1.205.9).
+- Narration (CE): Dhanaṃjaya hears him and says to him "Do not fear" (*mā bhaiḥ*, 1.205.10–11). But the Pāṇḍavas' weapons are in the room where Dharmarāja Yudhiṣṭhira sits with Kṛṣṇā (1.205.11). He can neither go in nor go away; urged again and again by the man's cries, he thinks it through, grieving (1.205.12–13).
+- Lines (CE): Arjuna, to himself: "If I do not protect this man weeping at our gate today, the king will incur a very great adharma of neglect (1.205.14); and the world will say none of us protects (1.205.15). If I go in on the king, without doubt I shall be exiled to the forest (1.205.16–17). Let there be great adharma for me, or death in the forest: dharma stands higher, even at the cost of the body" (1.205.17).
+- Narration (CE): Resolved, he goes in to the king and takes his leave, picks up the bow with joy and tells the brāhmaṇa: "Come quickly, brāhmaṇa; those wretches seeking another's wealth have not gone far; let us go together, while I turn your wealth back from the thieves' hands" (1.205.18–20). With bow, mail, chariot and banner he pursues them, scatters the thieves with arrows, wins back the cattle, gives them to the brāhmaṇa, and, having drunk fame, returns to the city (1.205.21–22).
+- ⚠ Not CE: "a king who takes a sixth and does not protect is all sin" (*2015); *2016; Arjuna covering his face with his upper cloth (*2017); *2018.
+- Ganguli: "the jackal invadeth the empty cave of a lion" (CE: *śārdūla*, a tiger, 1.205.8); Ganguli also prints *2015.
+- Film: A24.1.
 
 **AD-19-02 · "No dharma by pretext"** · `MAIN` · CE 1.205.23–30
-- Lines (CE): Arjuna: "The rule is broken by my seeing you; I go to the forest; that was our agreement" (1.205.23–24).
-- Lines (CE): Yudhiṣṭhira, grieving: "I permit it; I hold no grievance. A younger brother entering on the elder is no wrong; only the elder entering on the younger breaks the rule" (1.205.25–28).
-- Lines (CE): Arjuna: "One must not practise dharma by pretext. I will not swerve from truth" (1.205.29).
-- He leaves for twelve years as a brahmacārin (1.205.30).
+- Narration (CE): He greets all the elders, is welcomed by them, and says to Dharmarāja: "Order my vow (1.205.23).
+- Lines (CE): The compact is broken by my seeing you; I shall go to dwell in the forest; that is the compact we made" (1.205.24).
+- Narration (CE): Hearing this sudden, unwelcome word, Yudhiṣṭhira, stricken with grief, his voice catching, says: "How?" (*katham*, 1.205.25).
+- Lines (CE): Yudhiṣṭhira: "If I am your authority, hear my word, sinless one: whatever displeasing thing you did by coming in, I permit it all; there is no grievance in my heart (1.205.26). The younger coming in on the elder (*guru*) is no harm; the elder coming in on the younger breaks the rule (1.205.27). Turn back, mighty-armed, do as I say: your dharma is not broken, and you have not insulted me" (1.205.28).
+- Lines (CE): Arjuna: "'One must not practise dharma by pretext' (*na vyājena cared dharmam*): I have heard it from you. I will not swerve from truth; by truth I touch my weapon" (1.205.29).
+- Narration (CE): Taking leave of the king, consecrated for brahmacarya, he goes to dwell in the forest for twelve years (1.205.30).
+- ⚠ Not CE: "the king spoke, wretched" (*2019); *2020; "give me your command" (*2021).
+- Ganguli: "Truth is my weapon" (CE: "by truth I touch my weapon", an oath, 1.205.29).
+- Film: A24.2.
 
 **AD-19-03 · Ulūpī: the fire under the water** · `MAIN` · CE 1.206
-- Brāhmaṇas, sūtas, paurāṇikas and ascetics follow him to Gaṅgādvāra; agnihotras are lit along the bank.
-- Bathing, as he rises to do his fire-rite, he is pulled under the water by Ulūpī, daughter of Kauravya, a nāga of the Airāvata line (1.206.12–13, 1.206.18).
-- In the nāga's house a fire is already burning; he finishes his fire-rite there (1.206.14–15). Lines (CE): "What a rash thing, timid one!" (1.206.17).
-- Lines (CE): Arjuna: "The twelve-year brahmacarya was ordered by Dharmarāja. I have never lied."
-- Lines (CE): Ulūpī: the rule concerns Draupadī only; saving the distressed is dharma; giving her life outweighs a small breach; "otherwise, count me dead" (1.206.24–32).
-- He agrees, "making dharma the reason", spends one night and leaves at sunrise (1.206.33–34).
-- ⚠ Not CE: Irāvat's conception (*2025); Ulūpī's boon of invincibility in water (*2029); "one year split five ways" (*2023). The CE says nothing here of a son by Ulūpī.
+- Narration (CE): Brāhmaṇas who have mastered the Veda, thinkers on the self, devotees of the Lord, sūtas, paurāṇikas, story-tellers, forest ascetics follow him (1.206.1–4). He sees forests, lakes, rivers, seas and holy tīrthas, and camps at Gaṅgādvāra (1.206.5–6). The brāhmaṇas kindle many agnihotras; offerings and flowers along the bank (1.206.8–10).
+- Narration (CE): He goes down into the Gaṅgā to bathe, offers water to the ancestors, and, wanting to come up to do his fire-rite, is pulled under the water by Ulūpī, the nāga king's daughter, who desires him (1.206.11–13). In the nāga Kauravya's richly honoured house he sees a well-tended fire (1.206.14); there he does his fire-rite, and Agni is pleased with his fearless offering (1.206.15). Then, as if laughing (1.206.16):
+- Lines (CE): Arjuna: "What rash thing is this you have done, timid lovely one? What is this fortunate land, who are you, whose daughter?" (1.206.17).
+- Lines (CE): Ulūpī: "Born in the line of Airāvata is a serpent named Kauravya; I am his daughter, Pārtha, the nāginī Ulūpī (1.206.18). I saw you come down into the river to bathe, Kaunteya, and Kandarpa (desire) overwhelmed me (1.206.19). Churned by the bodiless god for your sake, I have no other: delight me today by giving yourself, in private" (1.206.20).
+- Lines (CE): Arjuna: "This twelve-year brahmacarya, good lady, was ordered by Dharmarāja; I am not my own master (1.206.21). I wish to please you too, water-dweller; I have never spoken an untruth (1.206.22). How can it not be untruth, and please you, and not hurt my dharma? Tell me, and so I would do" (1.206.23).
+- Lines (CE): Ulūpī: "I know why you wander the earth, and the brahmacarya your elder ordered (1.206.24): the compact concerns Drupada's daughter (1.206.25). This exile of one another was made for dharma, because of Draupadī; here dharma is not spoiled (1.206.26). Saving the distressed is a duty; saving me, your dharma is not lost (1.206.27). Even if there is a fine breach of dharma, it will be dharma, giving me my life (1.206.28). Love me who loves you; if you will not, count me dead (1.206.29). I come to you for refuge… (1.206.30–32)."
+- Narration (CE): So asked, the Kaunteya does it all, "making dharma the reason" (*dharmam uddiśya kāraṇam*, 1.206.33). He spends that night in the nāga's house, and at sunrise rises from Kauravya's dwelling (1.206.34). He tells it all to the brāhmaṇas (1.207.1).
+- ⚠ Not CE: *2022; "one year split five ways, by Nārada's leave" (*2023); *2024; Irāvat's conception (*2025); *2026–*2028; Ulūpī's boon of invincibility in water (*2029). The CE says nothing here of a son by Ulūpī, and shows Kauravya only as the master of the house.
+- Ganguli: prints *2029 (the boon).
+- Film: A24.3.
 
 **AD-19-04 · The pilgrimage east** · `MENTION` (montage) · CE 1.207.1–14
-- Himālaya: Agastyavaṭa, Vasiṣṭha's peak, Bhṛgutuṅga, Hiraṇyabindu. East: Naimiṣa, Utpalinī, Nandā, Aparanandā, Kauśikī, Mahānadī, Gayā, Gaṅgā, Aṅga, Vaṅga, Kaliṅga.
-- The brāhmaṇas turn back at Kaliṅga's gate (1.207.10). He passes Mahendra and goes along the coast to Maṇalūra (1.207.13).
-- Film: CE spelling is Maṇalūra.
+- Narration (CE): By Himavat's side: Agastyavaṭa, Vasiṣṭha's mountain, Bhṛgutuṅga; he gives thousands of cows at the tīrthas and dwellings to the twice-born (1.207.1–3). Hiraṇyabindu's tīrtha (1.207.4). East: the Utpalinī river, the Naimiṣa forest, the Nandā, the Aparanandā, the Kauśikī, the Mahānadī, Gayā, the Gaṅgā (1.207.5–7); Aṅga, Vaṅga and Kaliṅga (1.207.9).
+- Narration (CE): At the gates of Kaliṅga the brāhmaṇas who followed him take leave and turn back (1.207.10). With a few companions he goes on toward the sea (1.207.11), sees Mount Mahendra, adorned with ascetics, and goes slowly along the seashore to Maṇalūra (1.207.13).
+- ⚠ Not CE: *2030 (Śūrpāraka); *2031 (the Godāvarī, the Kāverī); *2032 (the thirteenth month).
+- Film: A24.4 (montage). CE spelling is Maṇalūra.
 
 **AD-19-05 · Citrāṅgadā, the putrikā** · `MAIN` · CE 1.207.15–23
-- Arjuna sees Citrāṅgadā, King Citravāhana's daughter, wandering in the city (1.207.15–16).
-- Lines (CE): the king: Śiva gave an ancestor, Prabhaṃkara, the boon of one child per generation. Citrāṅgadā is a putrikā: "her son will carry on my line — let that be her bride-price" (1.207.17–22).
-- Arjuna agrees and lives in that city three years (1.207.23).
-- ⚠ Not CE: "the 13th month" (*2032/*2037); Arjuna naming himself (*2035).
+- Narration (CE): He goes to the lord of Maṇalūra, Citravāhana, who knows dharma (1.207.14). He sees the king's lovely daughter Citrāṅgadā wandering in the city by chance, desires her, goes to the king and makes his purpose known (1.207.15–16).
+- Lines (CE): Citravāhana, gently: "There was a king in this line named Prabhaṃkara; sonless, wanting offspring, he did great tapas (1.207.17). With fierce tapas and prostration he pleased Śaṃkara, the Lord, Umā's husband (1.207.18), who gave him one child for each generation; so one child is always born in this line (1.207.19). All my forebears had sons; but mine is this daughter, the sure raiser of the line (1.207.20). 'She is my son': so I think of her; she is made a *putrikā* by the rite (1.207.21). Let this be her bride-price: let a son who will carry on the line be born here. On this condition take her, Pāṇḍava" (1.207.22).
+- Narration (CE): Promising "So be it", he takes the girl and lives in that city three years (*trihimāḥ samāḥ*, 1.207.23).
+- ⚠ Not CE: *2033–*2034; Arjuna naming himself to the king (*2035); *2036; the wedding in the thirteenth month (*2037); the son born before he leaves (*2038).
+- Ganguli: prints *2035 and *2038.
+- Film: A24.4.
 
-**AD-19-06 · Vargā and the five crocodiles** · `EXT` (can be a short MAIN action beat) · CE 1.208–1.209.22
-- Five tīrthas on the southern ocean are shunned: Agastya, Saubhadra, Pauloma, Kāraṃdhama, Bhāradvāja.
-- At Saubhadra a crocodile seizes Arjuna's leg. He drags it ashore and it becomes the apsaras Vargā.
-- Her story: with Saurabheyī, Samīcī, Budbudā and Latā she tried to tempt a young brāhmaṇa; he cursed them to be crocodiles for "a hundred years"; release would come when a man dragged them out, and the pools would be called Nārītīrthas. Nārada sent them there to wait for Arjuna.
-- Arjuna frees all five (1.209.21–22).
+**AD-19-06 · Vargā and the five crocodiles** · `EXT` (a short MAIN action beat in the film) · CE 1.208–1.209.22
+- Narration (CE): On the southern sea he finds five tīrthas shunned by ascetics: Agastya's, Saubhadra, Pauloma, Kāraṃdhama and Bhāradvāja's (1.208.1–4). The ascetics: "Five crocodiles (*grāha*) live in them and carry off ascetics" (1.208.6). Held back, he goes anyway (1.208.7).
+- Narration (CE): At Saubhadra he plunges in to bathe; a great water-beast seizes him (1.208.8–9). He comes up out of the water holding the struggling creature (1.208.10); dragged out, it becomes a lovely woman, adorned with every ornament, blazing with beauty, divine (1.208.11).
+- Lines (CE): Arjuna: "Who are you, lovely one, and why a water-dweller?" (1.208.13). Vargā: she is an apsaras, dear to the lord of wealth; with her four friends, Saurabheyī, Samīcī, Budbudā and Latā, she tried to break a young brāhmaṇa's tapas; he did not waver, and cursed them: "As crocodiles you shall live in the water a hundred years" (1.208.14–21). Nārada sent them to these tīrthas to wait for him (1.209.1–19). "Free my four friends too" (1.209.20).
+- Narration (CE): He frees them all; rising from the water, they take their own bodies again and are seen as apsarases, as before (1.209.21–22).
+- ⚠ Not CE: *2039–*2042.
+- Film: A24.4 (the seizure and the woman rising, wordless); the whole tale in the OTT version (S14).
 
 **AD-19-07 · Babhruvāhana** · `MAIN` (short) · CE 1.209.23–24
-- He returns to Maṇalūra. "On her he begot a son, King Babhruvāhana; having seen him, he went to Gokarṇa."
-- ⚠ Not CE: handing Babhruvāhana over as the bride-price, and a farewell speech to Citrāṅgadā (App. 112).
+- Lines (CE): narration: having cleansed the tīrthas and given the apsarases leave, he goes again to Maṇalūra to see Citrāṅgadā (1.209.23). "On her he begot a son, King Babhruvāhana; having seen him, the Pāṇḍava went toward Gokarṇa" (1.209.24).
+- ⚠ Not CE: handing Babhruvāhana over as the bride-price, and a farewell speech to Citrāṅgadā (App. I No. 112); *2043.
+- Film: A24.4 (V.O.).
 
 **AD-19-08 · Prabhāsa: Nara and Nārāyaṇa** · `MAIN` · CE 1.210
-- He travels Aparānta and the tīrthas of the western ocean to Prabhāsa.
-- Kṛṣṇa hears of him and comes. They embrace; "they were Nara and Nārāyaṇa" (1.210.3–5).
-- At Raivataka, which Kṛṣṇa has had prepared: food, actors, dancers. Arjuna falls asleep telling Kṛṣṇa about the tīrthas and is woken by vīṇās and bards (1.210.8–14).
-- A golden chariot to Dvārakā; the city decorated, thousands of women watching. He lives many nights in Kṛṣṇa's house (1.210.15–21).
-- ⚠ Not CE: Arjuna as a tridaṇḍin yati under a banyan in the rain; Kṛṣṇa laughing in bed with Satyabhāmā (App. 113).
+- Narration (CE): He goes through all the holy tīrthas of the western coast and the western sea to Prabhāsa (1.210.1–2). Madhusūdana hears of it and comes to him (1.210.3–4). They embrace and ask after each other's welfare: the two dear friends, the seers Nara and Nārāyaṇa (1.210.5).
+- Lines (CE): Vāsudeva: "Why, Pāṇḍava, do you wander these tīrthas?" (1.210.6). Arjuna tells him all as it happened; the Vārṣṇeya: "So it is" (*evam etat*, 1.210.7).
+- Narration (CE): They go to Mount Raivataka to stay; at Kṛṣṇa's word, men have decorated it and brought food (1.210.8–9). Arjuna watches actors and dancers with Vāsudeva (1.210.10), lies down on a fine bed, and falls asleep telling the Sātvata of the tīrthas, mountains, rivers and forests (1.210.11–13); he is woken by sweet song, vīṇās, praises and blessings (1.210.14).
+- Narration (CE): On a chariot with golden fittings they go to Dvārakā, decorated in his honour down to its gardens; its people throng the royal road by hundreds of thousands; thousands of women at the windows; the Bhoja, Vṛṣṇi and Andhaka gather (1.210.15–18). Honoured by all, he greets and is greeted, embraces the young men of his age, and lives many nights in Kṛṣṇa's lovely house (1.210.19–21).
+- ⚠ Not CE: Arjuna as a tridaṇḍin yati under a banyan in the rain; Kṛṣṇa laughing in bed with Satyabhāmā (App. I No. 113, after 1.210.2); Kṛṣṇa coming alone at the cāraṇas' word (*2044); *2045–*2048.
+- Film: A24.5.
 
 **AD-19-09 · The Raivataka festival: Bhadrā** · `MAIN` · CE 1.211.1–20
-- Balarāma is drunk with Revatī; Ugrasena is there; Pradyumna and Sāmba are drunk; also Akrūra, Sāraṇa, Gada, Bhānu, Viḍūratha, Niśaṭha, Cārudeṣṇa, Pṛthu, Vipṛthu, Satyaka, Sātyaki, Kṛtavarman.
-- Kṛṣṇa and Arjuna see Bhadrā (Subhadrā) among her friends; Arjuna is struck (1.211.14–15).
-- Lines (CE): Kṛṣṇa, smiling: "A forest-wanderer's mind churned by love? She is my sister, Sāraṇa's full sister. If you want, I'll speak to my father myself" (1.211.16–17).
-- Lines (CE): Arjuna: "Daughter of Vasudeva, sister of Vāsudeva… (1.211.18) What way is there to win her? Tell me, Janārdana; I will do all of it, if a man can" (1.211.20).
+- Narration (CE): A few days later the Vṛṣṇi-Andhakas hold a great festival on Raivataka; gifts to brāhmaṇas by thousands (1.211.1–2). Mansions bright with gems all round the hill, and lamp-trees everywhere (1.211.3); music, dancers, singers (1.211.4). The adorned Vṛṣṇi youths ride about in gold-worked carriages; townsfolk on foot and in carriages, with wives and followers, by hundreds and thousands (1.211.5–6).
+- Narration (CE): Haladhara (Balarāma), drunk, with Revatī, followed by gandharvas (1.211.7); Ugrasena, king of the Vṛṣṇis, with a thousand women (1.211.8); Raukmiṇeya (Pradyumna) and Sāmba, drunk, in divine garlands and clothes, like gods (1.211.9); Akrūra, Sāraṇa, Gada, Bhānu, Viḍūratha, Niśaṭha, Cārudeṣṇa, Pṛthu, Vipṛthu, Satyaka, Sātyaki, Hārdikya Kṛtavarman (1.211.10–11).
+- Narration (CE): In that uproar Vāsudeva and Pārtha walk about together (1.211.13) and see Vasudeva's lovely daughter Bhadrā, adorned, among her friends (1.211.14). At the sight of her desire is born in Arjuna; Kṛṣṇa sees him so rapt (1.211.15).
+- Lines (CE): Kṛṣṇa, the lotus-eyed, as if laughing: "What is this? The mind of a forest-wanderer churned by desire? (1.211.16). She is my sister, Pārtha, Sāraṇa's full sister. If your mind is set, I will speak to my father myself" (1.211.17).
+- Lines (CE): Arjuna: "Daughter of Vasudeva, sister of Vāsudeva, endowed with beauty: whom would she not bewitch? (1.211.18). All good would surely be mine if this Vārṣṇeyī, your sister, were my queen (1.211.19). What way is there to win her? Tell me, Janārdana; I will do all of it, if a man can" (1.211.20).
+- ⚠ Not CE: *2049; Kṛṣṇa naming her "Subhadrā, my father's dear daughter" (*2050); *2051–*2052.
+- Ganguli: prints *2050 ("her name is Subhadra"). The CE calls her Bhadrā here (1.211.14) and Subhadrā from 1.212.6.
+- Film: A24.6.
 
 **AD-19-10 · Kṛṣṇa: "Carry her off"** · `MAIN` · CE 1.211.21–25
-- Lines (CE): Kṛṣṇa: "Svayaṃvara is the kṣatriya way, but uncertain — who knows a girl's mind? For heroes, taking a bride by force is praised. Carry her off" (1.211.21–23).
-- Messengers go to Yudhiṣṭhira, who consents (1.211.24–25).
-- ⚠ Not CE: Bhīma's approval (*2054).
+- Lines (CE): Vāsudeva: "Svayaṃvara is the kṣatriyas' marriage, Pārtha, but it is uncertain, for nature has no rule (1.211.21). Taking by force is also praised for heroes, as the cause of marriage: so the knowers of dharma say (1.211.22). So, Arjuna, carry off my fair sister by force; for at a svayaṃvara, who knows what she would do?" (1.211.23).
+- Narration (CE): Having settled what to do, Arjuna and Kṛṣṇa send swift men to Dharmarāja at Indraprastha; hearing it all, he consents (1.211.24–25).
+- ⚠ Not CE: *2053; Bhīma's delight (*2054).
+- Film: A24.6.
 
 **AD-19-11 · The abduction** · `MAIN` · CE 1.212.1–8
-- With Vāsudeva's leave, Arjuna, armed, sets out in a golden chariot yoked with Sainya and Sugrīva, "as if going hunting".
-- Subhadrā has worshipped Raivataka, circled it, and is heading for Dvārakā. Arjuna rushes up and forces her onto the chariot (1.212.7), then drives toward his own city.
-- ⚠ Not CE: Subhadrā driving the chariot (*2056); the whole App. 114 romance (Arjuna disguised as a yati in Dvārakā, Balarāma lodging him in Subhadrā's quarters, her pining, the island-festival ruse, a gāndharva wedding by Indra, Śacī, Nārada, Arundhatī and Kaśyapa, the fight with Vipṛthu).
+- Narration (CE): With leave given, knowing the girl has gone to Raivataka, Dhanaṃjaya, with Vāsudeva's leave and knowing his mind, sets out (1.212.1–2): in a chariot with golden fittings, made ready by the rule, yoked with Sainya and Sugrīva, hung with nets of little bells, with every weapon, roaring like a cloud, blazing like fire (1.212.3–4); himself girded, in mail, with sword (*khaḍga*) and lizard-skin finger-guards, on the pretext of hunting (1.212.5).
+- Narration (CE): Subhadrā has worshipped Raivataka, king of mountains, and all the gods, has had the brāhmaṇas say blessings, circled the hill, and set out for Dvārakā (1.212.6–7). The Kaunteya rushes at her and by force lifts her onto the chariot (*prasahyāropayad ratham*, 1.212.7). Taking the sweet-smiling girl, the tiger among men goes toward his own city in a chariot that seems to fly (1.212.8).
+- ⚠ Not CE: the whole App. I No. 114 romance (after 1.212.1cd: Arjuna disguised as a yati in Dvārakā, Balarāma lodging him in Subhadrā's quarters, her pining, the island-festival ruse, a gāndharva wedding before Indra, Śacī, Nārada, Arundhatī and Kaśyapa, the fight with Vipṛthu); **Subhadrā taking the reins** (App. I No. 114, lines 354–356; again in App. I No. 115, lines 20, 42); *2055; an army escort for Mādhavī (*2056); *2057–*2058.
+- Film: A24.7. Arjuna lifts her onto the chariot and drives; she does not drive.
 
 **AD-19-12 · The Sudharmā alarm** · `MAIN` · CE 1.212.9–19
-- Her guards run crying to the Sudharmā hall. The keeper beats the war-drum. The Bhoja-Vṛṣṇi-Andhakas leave their food and drink, take their golden thrones, hear the news, and shout for chariots and armour.
+- Narration (CE): Seeing Subhadrā carried off, her guards all run crying toward Dvārakā (1.212.9). At the Sudharmā hall they tell the hall-keeper of Pārtha's deed (1.212.10); he beats the great war-drum, worked with river-gold (1.212.11). Stirred by it, the Bhoja-Vṛṣṇi-Andhakas throw aside their food and drink and rush to the hall (1.212.12). The great chariot-fighters of the Vṛṣṇi-Andhakas take their lion-thrones by the hundred, golden-limbed, richly covered, worked with gems and coral, blazing like fire, like fires on their hearths (*dhiṣṇya*) (1.212.13–14). Seated like gods in council, they hear the hall-keeper tell what Jiṣṇu did (1.212.15).
+- Narration (CE): Eyes red-cornered with wine, unable to bear it, they spring up, proud (1.212.16).
+- Lines (CE): the Vṛṣṇi heroes: "Yoke the chariots at once! Bring lances (*prāsa*)! …costly bows, great coats of mail (*kavaca*)!" (1.212.17). Some shout to the charioteers "Yoke the chariots!"; some lead out the gold-adorned horses themselves (1.212.18). With chariots, mail and banners being brought, the uproar of the heroes grows great (1.212.19).
+- ⚠ Not CE: *2059–*2060.
+- Film: A24.8.
 
 **AD-19-13 · Balarāma's rage** · `MAIN` · CE 1.212.20–32
-- Balarāma, garlanded, drunk, in blue.
-- Lines (CE): "Fools — why rage while Janārdana sits silent? Let him speak." Then to Kṛṣṇa: "We honoured Pārtha for your sake. Who eats from a dish and then breaks it? He has put his foot on my head; like a trodden snake I will not bear it. Today alone I will rid the earth of Kauravas" (1.212.20–31).
-- All roar approval (1.212.32).
-- ⚠ Not CE: "I'll kill him with his brothers" (*2063).
+- Narration (CE): Then the wearer of the forest garland (*vanamālī*), drunk, like a peak of Kailāsa, blue-clad, flushed with wine, speaks (1.212.20).
+- Lines (CE): Balarāma: "What is this you are doing, fools, while Janārdana sits silent? Not knowing his mind, you rage and roar in vain (1.212.21). Let this wise one first say what he intends; what he wants done, do that, untiring" (1.212.22).
+- Narration (CE): Hearing Halāyudha's acceptable word, they all fall silent, say "Well said, well said" and sit down again in the hall (1.212.23–24).
+- Lines (CE): Kāmapāla (Balarāma) to Vāsudeva: "Why do you sit speechless, watching, Janārdana? (1.212.25). For your sake, Acyuta, we all honoured Pārtha; and he does not deserve that honour, the evil-minded disgrace of his family (1.212.26). What man who thinks himself well born would eat from a dish there and then break it? (1.212.27). Who, wanting a bond and honouring one made before, would act with such violence? (1.212.28). Scorning us, disregarding Keśava, he has carried off Subhadrā by force today: his own death (1.212.29). How shall I bear it, Govinda, that he has set his foot on the middle of my head, as a snake bears the touch of a foot? (1.212.30). Today, alone, I will rid the earth of Kauravas; this transgression of Arjuna's is not to be borne" (1.212.31).
+- Narration (CE): As he roars like a cloud, like a drum, all the Bhoja-Vṛṣṇi-Andhakas follow him (1.212.32).
+- ⚠ Not CE: *2061; "if you did not permit it, he will violate…" (*2062); "I will kill him with his brothers" (*2063).
+- Ganguli: "break the plate after having eaten" (CE: *bhājana*, a dish, 1.212.27).
+- Film: A24.8.
 
 ---
 
 ## Act 20 · Kṛṣṇa calms the Vṛṣṇis → Subhadrā in Indraprastha → the sons → the Yamunā picnic (CE 1.213–1.214)
 
 **AD-20-01 · Kṛṣṇa defends the abduction** · `MAIN` · CE 1.213.1–11
-- Lines (CE): Kṛṣṇa: "Guḍākeśa has not insulted our family; he has honoured it. He knows we Sātvatas are not greedy for wealth. He thinks a svayaṃvara uncertain. Who would approve of giving a girl away like an animal? Who on earth would sell his child? Seeing these faults, he took her by force, according to dharma."
-- Lines (CE): "The match is fitting. Who would not want Arjuna — of Bharata's line, Śaṃtanu's line, the son of Kuntibhoja's daughter? No one in all the worlds, Indra and the Rudras included, can beat him by force."
-- Lines (CE): "That chariot is the famous one, and those horses are mine" (1.213.9).
-- Lines (CE): "Go after him with conciliation and bring him back. If he beats you and reaches his city, your fame is gone at once. There is no defeat in conciliation" (1.213.10–11).
-- ⚠ Not CE: Śiva as the one exception (*2065).
+- Narration (CE): When all the Vṛṣṇis have spoken so, again and again, Vāsudeva speaks words joined to dharma and profit (1.213.1).
+- Lines (CE): Vāsudeva: "Guḍākeśa has offered this family no insult; without doubt he has offered it greater honour (1.213.2). Pārtha does not think you Sātvatas greedy for wealth; and the Pāṇḍava thinks a svayaṃvara cannot be relied on (1.213.3). Who would agree to giving a girl away like an animal? What man on earth would sell his child? (1.213.4). The Kaunteya saw these faults, I think; so the Pāṇḍava carried off the girl by force, by dharma (1.213.5). The bond is fitting; Subhadrā is glorious; and such a one as Pārtha has carried her off by force (1.213.6). Born in Bharata's line and great Śaṃtanu's, the son of Kuntibhoja's daughter: who would not want Arjuna? (1.213.7). I see no one who could beat Pārtha by valour, not in all the worlds, with Indra and the Rudras (1.213.8). And such is the chariot, and those horses are mine; and Pārtha a fighter swift with weapons: who could equal him? (1.213.9). Go after Dhanaṃjaya and, gladly, with the highest conciliation, turn him back: this is my best counsel (1.213.10). If Pārtha beats you and goes by force to his own city, your fame is gone at once; but in conciliation there is no defeat" (1.213.11).
+- ⚠ Not CE: *2064; Śiva as the one exception (*2065); "all my weapons, and the two inexhaustible quivers" (*2066); *2067.
+- Film: A24.9.
 
 **AD-20-02 · The wedding; the rest of the twelve years** · `MAIN` (short) · CE 1.213.12–13
-- They do so. Arjuna returns and marries there (1.213.12).
-- He stays there nights beyond a year, then spends the rest of the time at Puṣkara (1.213.13).
-- ⚠ Not CE: Arjuna about to fight the drunk Vṛṣṇis, Subhadrā at his feet, Subhadrā taking the reins (App. 115).
+- Narration (CE): Hearing Vāsudeva, they do so; Arjuna turns back and marries there (1.213.12). He stays there nights beyond a year, then spends the rest of the time at Puṣkara (*puṣkareṣu*); when the twelfth year is full he enters Khāṇḍavaprastha (1.213.13).
+- ⚠ Not CE: Arjuna about to fight the drunk Vṛṣṇis, Subhadrā at his feet, Subhadrā taking the reins (App. I No. 115, after 1.213.12ab); *2068.
+- Film: A24.10 (V.O.).
 
 **AD-20-03 · "The first knot loosens"; the cowherd girl in red** · `MAIN` · CE 1.213.14–21
 - He greets the king and the brāhmaṇas, then goes to Draupadī (1.213.14).

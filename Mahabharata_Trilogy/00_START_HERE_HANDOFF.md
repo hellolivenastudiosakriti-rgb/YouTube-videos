@@ -69,7 +69,9 @@
 
 29. **A23 likha gaya (22 Dec):** Hastinapura aur Indraprastha (`03_Screenplays/1A/A23_Hastinapura_aur_Indraprastha.md`). Raja: "धिक् भीष्म! धिक् धृतराष्ट्र!" (1.192.7). Duḥśāsana: "धिक्कार है हमारे पुरुषार्थ को… कि पांडव जीवित हैं!" (1.192.12). Vidura: "भाग्य से कुरु बढ़ रहे हैं!"; andha raja samajhta hai Duryodhana chuna gaya: "भाग्य से! भाग्य से!" (1.192.17–20). Mukhauta: "विदुर के आगे अपना चेहरा नहीं खोलना चाहता" (1.193.1). Karṇa: "जब तक उनकी जड़ें नहीं जमीं, प्रहार करो… पराक्रम से ही उन्हें मारो!" (1.194.11, 20). Bhīṣma: "मधुरता से उन्हें आधा राज्य दे दो" (1.195.8). Vidura: "जहाँ कृष्ण है, वहीं विजय है" (1.197.25). Drupada: "युधिष्ठिर भी इनका उतना भला नहीं सोचता, जितना केशव" (1.199.9). Nagarvaasi: "मानो महाराज पांडु ही वन से लौट आए" (1.199.18). Dhṛtarāṣṭra: "आधा राज्य लेकर खांडवप्रस्थ में बसो" (1.199.25). Indraprastha: samudra-si khaaiyaan, Garuḍa ke pankhon-se dwaar, "स्वर्ग-सा चमका" (1.199.29–35). Nārada aur paanchon ka samaya: "जो कोई किसी दूसरे को द्रौपदी के साथ बैठे देखे, वह बारह वर्ष ब्रह्मचारी होकर वन में रहे" (1.204.28). Ab 1A 0:00 se 2:06 tak likhi hai. **CE ke hisaab se badi baatein:** purane production mein 1.192–1.198 tha hi nahi; Khāṇḍavaprastha "ujaad bhoomi" nahi, "घोर वन" hai (1.199.26); Viśvakarman ne Indraprastha nahi banaya (*1987–*1989); har pati ke ghar ek saal nahi (*2012). Purane cards mein Ganguli ki galtiyan: "Draupadī aur Duryodhana dono ko lao", "unreclaimed desert", "Amaravati", "sister-in-law": sab theek. Production `P1C05` S41–S42 ab S41–S50 (5:00); purane S43–S47 ab S51–S55; P1C05 2:30 aur bada, P1C06–P1C07 2:30 aage. Naya cue `MUS_P1C05_P`; `LOC_KHANDAVAPRASTHA` CE ke shabdon mein; `LOC_INDRAPRASTHA_HALL` ko "day"; 8 looks (DHR_B, VID_B, BHS_C, SHK_B, KRP_A, ASW_A, DUH_B, VIK_A) ab P1C05 mein bhi. S26 ko HOOK mila (ab wahan ad break padta hai); ad breaks ab 56.
 
-**Agla kadam:** A24 (Arjuna ke barah varsh: brāhmaṇ ki gaayein, niyam ka tootna, Ulūpī, Citrāṅgadā, Vargā aur paanch magarmachh, Prabhāsa, Raivataka, Subhadrā ka haran, Indraprastha mein Subhadrā; 1.205–1.213), phir A25… film ke order mein.
+30. **A24 likha gaya (22 Dec):** Arjuna ke barah varsh (`03_Screenplays/1A/A24_Arjun_ke_Barah_Varsh.md`). Brāhmaṇ: "बाघ की सूनी गुफा को नीच गीदड़ छू रहा है!" (1.205.8). Arjuna mann mein: "शरीर के नाश से भी धर्म ही बड़ा है" (1.205.17). Yudhiṣṭhira: "कैसे?" (1.205.25). Arjuna: "बहाने से धर्म नहीं करना चाहिए" (1.205.29). Ulūpī: jal ke neeche naag ke ghar mein agni, aur Arjuna ki nirbhay aahuti (1.206.14–15); "ऐसा न करोगे, तो मुझे मरी हुई समझो" (1.206.29). Citravāhana: "यह कन्या ही मेरे लिए पुत्र है: पुत्रिका" (1.207.21). Grāha jo apsara Vargā ban jaata hai (1.208.11). Prabhāsa: "ऋषि नर और नारायण" (1.210.5). Kṛṣṇa: "वनवासी का मन काम से मथा जा रहा है?… मेरी बहन को हर ले जाओ" (1.211.16, 23). Arjuna use balpoorvak rath par chadhaata hai (1.212.7). Balarāma: "जिस थाली में खाया, उसी को कौन तोड़ता है?… आज अकेला मैं पृथ्वी को कौरवों से रहित कर दूँगा!" (1.212.27, 31). Kṛṣṇa: "वैसा रथ, और वे घोड़े मेरे… सांत्वना में हार नहीं" (1.213.9, 11). Ab 1A 0:00 se 2:11 tak likhi hai. **CE ke hisaab se badi baatein:** "Subhadrā rath chalaati hai" *2056 nahi, App. I 114–115 hai (card aur Story Design mein galti thi; *2056 sirf sena ka saath hai); Ulūpī ka vardaan aur Irāvat yahan CE nahi (*2025, *2029); Kauravya parde par nahi (look `KRV_A` hataaya); `LOC_TIRTHA_FORDS` "nadi ke ghaat" nahi, dakshin samudra ke tīrtha (1.208.1). Register mein do galat match hate ("die" → dice, "armour" → Karṇa). Production `P1C05` S51–S54 (7:15) ab S51–S60 (5:00); purana S55 ab S61; P1C05 2:15 chhota, P1C06–P1C07 2:15 peeche. `LOC_DVARAKA_CITY` ab P1 mein bhi. Ad breaks ab 55.
+
+**Agla kadam:** A25 (ek saans bhar sukh: "pehli gaanth dheeli hoti hai", Subhadrā gopi ke vesh mein, Vṛṣṇiyon ke uphaar, Abhimanyu, Draupadī ke paanch putra; 1.213.14–1.214), phir A26… film ke order mein.
 
 **आपकी तरफ़ से अभी बाकी:**
 - CE की उलझनें (दोनों Story Design फ़ाइलों का सेक्शन 7)।
@@ -198,7 +200,7 @@ The full trailer scene list for both films is in the private file `past_decision
 2. ⏭ Gemini reconciliation — **skipped** (19 Dec). Gemini only reviews drafts.
 3. ✅ Design registers (19 Dec).
 4. ✅ Story Design Document 1A/1B with a beat/drop map (19 Dec).
-5. ▶ **Screenplay:** Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. **A01–A23 are written** (19–22 Dec): 1A from 0:00 to 2:06, the whole first half and A17–A23. The Captain locked the register (see 3.7). Next: A24, A25… in film order.
+5. ▶ **Screenplay:** Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. **A01–A24 are written** (19–22 Dec): 1A from 0:00 to 2:11, the whole first half and A17–A24. The Captain locked the register (see 3.7). Next: A25, A26… in film order.
 6. Fact-check index, then the QR verification video.
 7. Trailer script v1, second by second.
 
@@ -244,14 +246,14 @@ The full trailer scene list for both films is in the private file `past_decision
 | Scene spines, 716 cards, every verse covered | `01_Research/04_Scene_Spine_P01-04/` + `check_coverage.py` | Done |
 | Design registers: characters and ages, props/chariots/banners, sets, creatures, reusable kits, generated reuse lists | `05_Design_Registers_P01-04/` + `tools/build_registers.py` | Done |
 | Story Design Document 1A/1B: sequences, beat/drop maps, characters, mirrors, series tables, CE knots, not-shown lists | `06_Story_Design_P01-04/` + `tools/check_story.py` | Done |
-| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **Started:** A01–A23 (0:00–2:06: the first half, then A17–A23) |
+| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **Started:** A01–A24 (0:00–2:11: the first half, then A17–A24) |
 
 ### 5. Next step: the screenplay
 
-The Story Design Documents are done, and the Captain confirmed the lengths and the long Nala and Rāma mirrors (19 Dec 2026). A04 was written first as the tone sample; then A01, A02, A03, A05, A06, A07, A08, A09, A10, A11, A12, A13, A14, A15, A16, A17, A18, A19, A20, A21, A22 and A23. 1A is written from 0:00 to 2:06 (the INTERVAL, then A17–A18).
+The Story Design Documents are done, and the Captain confirmed the lengths and the long Nala and Rāma mirrors (19 Dec 2026). A04 was written first as the tone sample; then A01, A02, A03, A05, A06, A07, A08, A09, A10, A11, A12, A13, A14, A15, A16, A17, A18, A19, A20, A21, A22, A23 and A24. 1A is written from 0:00 to 2:11 (the INTERVAL, then A17–A18).
 
 1. **The tone is locked** (3.7): register B, and the one Sanskrit line is the vow.
-2. **Write the rest of 1A in film order:** A24, A25… One file per sequence, in the same shape as A01–A23:
+2. **Write the rest of 1A in film order:** A25, A26… One file per sequence, in the same shape as A01–A24:
    - the screenplay;
    - a table showing where each verse of its range is used;
    - the fact-check index of its spoken lines;
@@ -470,7 +472,13 @@ done
    - **Ganguli's slips hide in single words:** "desert" for *ghoraṃ vanam*, "Amaravati" for *triviṣṭapa*, "sister-in-law" for *vadhū*. They had reached the Location Bible ("a barren plain").
    - **Reported speech in ACTION is seen, not heard.** Write it as "कहता है कि…", never in quotation marks, so the word count stays honest.
    - **Production looks: when a character first appears in a new chapter, the audit flags the look row.** Update USED IN in the same commit.
-   - **For A24:** `P1C05` S51 (Arjuna's choice, 1:30), S52 (the twelve-years montage: Ulūpī, Citrāṅgadā, the fords, 2:00), S53 (Raivataka and the abduction, 2:00), S54 (Balarāma's fury, 1:45) and S55 (births and a guest, 1:00). Check the brāhmaṇa's cry (1.205.8), "no dharma by pretext" (1.205.29), Ulūpī (1.206), Citrāṅgadā and the condition (1.207), Vargā and the five crocodiles as a mirror (1.208–1.209), Prabhāsa and Raivataka (1.210–1.211), Subhadrā (1.211–1.212), Balarāma's anger and Kṛṣṇa's calm (1.212), Subhadrā in Indraprastha as a cowherd woman (1.213); no "Subhadrā drives the chariot" (AD-19-11).
+   - **For A24:** `P1C05` S51 (Arjuna's choice, 1:30), S52 (the twelve-years montage: Ulūpī, Citrāṅgadā, the fords, 2:00), S53 (Raivataka and the abduction, 2:00), S54 (Balarāma's fury, 1:45) and S55 (births and a guest, 1:00). Check the brāhmaṇa's cry (1.205.8), "no dharma by pretext" (1.205.29), Ulūpī (1.206), Citrāṅgadā and the condition (1.207), Vargā and the five crocodiles as a mirror (1.208–1.209), Prabhāsa and Raivataka (1.210–1.211), Subhadrā (1.211–1.212), Balarāma's anger and Kṛṣṇa's calm (1.212), Subhadrā in Indraprastha as a cowherd woman (1.213); no "Subhadrā drives the chariot" (AD-19-11). [Done 22 Dec: see item 31.]
+31. **More from A24 (22 Dec):**
+   - **A star number in a card can be wrong.** AD-19-11 said "Subhadrā driving: *2056"; *2056 is an army escort. Read the star itself before you cite it.
+   - **Register keywords catch ordinary words:** "die" matched dice, "armour" matched Karṇa's armour. Write "death", "mail (*kavaca*)".
+   - **A look the CE never shows goes:** `KRV_A` (Kauravya). Remove the row; the audit then stays clean.
+   - **Production can shrink too:** old S51–S54 ran 7:15 for a 5-minute sequence. Mirror the screenplay; check that every ad break still lands on a HOOK.
+   - **For A25:** `P1C05` S61 (births and a guest, 1:00) holds 1.213.55–1.215. Check AD-20-03..AD-20-09: Draupadī's "the first knot loosens" (1.213.15), Subhadrā in red silk as a cowherd woman (1.213.17), "May your husband be without a rival!" (1.213.20), the Vṛṣṇi gifts (1.213.22–56), Abhimanyu (1.213.58–66), Draupadī's sons and their names (1.213.71–82; the variant note), the Yamunā picnic (1.214); no Kuntī smelling her head (*2070), no Dhaumya procession (App. I No. 116).
 
 ### 9. Private files (not in this public repo)
 

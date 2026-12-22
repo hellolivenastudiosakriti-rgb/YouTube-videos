@@ -151,7 +151,7 @@ Intensity is one value per minute, 1–10. The beat types are:
 | A21 | 107 | 116 | The svayaṃvara | AD-17-16..AD-17-25 | 4 6 7 6 8 9 8 9 7 | QUIET@107, HOOK@109, HOOK@110, SET@112, SET@114 |
 | A22 | 116 | 121 | Five husbands | AD-17-26..AD-17-36 | 7 4 6 5 4 | TURN@116, QUIET@117, HOOK@118, HOOK@119, QUIET@120 |
 | A23 | 121 | 126 | Hāstinapura reacts; Indraprastha rises | AD-18-01..AD-18-16 | 5 6 7 5 7 | HOOK@122, HOOK@123, SET@125 |
-| A24 | 126 | 131 | Arjuna's twelve years; Subhadrā | AD-19-01..AD-19-05, AD-19-07..AD-19-13, AD-20-01, AD-20-02 | 6 4 6 7 8 | TURN@126, QUIET@127, HOOK@128, SET@130 |
+| A24 | 126 | 131 | Arjuna's twelve years; Subhadrā | AD-19-01..AD-19-13, AD-20-01, AD-20-02 | 6 4 6 7 8 | TURN@126, QUIET@127, HOOK@128, SET@130 |
 | A25 | 131 | 133 | A breath of joy | AD-20-03..AD-20-09 | 3 5 | QUIET@131, HOOK@132 |
 | A26 | 133 | 142 | Khāṇḍava | AD-21-01..AD-21-14, AD-21-19, AD-21-20 | 6 7 8 9 8 9 9 8 4 | HOOK@133, SET@135, SET@136, SET@138, QUIET@141 |
 | A27 | 142 | 146 | Maya's hall; the Rājasūya plan | SA-01-01..SA-01-05, SA-01-07, SA-02-01..SA-02-04 | 4 5 7 6 | QUIET@142, SET@144, HOOK@145 |
@@ -569,14 +569,22 @@ This sequence is an intercut, in this order:
 - **Screenplay:** `../03_Screenplays/1A/A23_Hastinapura_aur_Indraprastha.md` (v1, 22 Dec).
 
 **A24 · Arjuna's twelve years; Subhadrā (2:06–2:11)**
-- **TURN@126:** "The jackal touches the empty tiger's cave" (1.205.8). The weapons are in the room where Yudhiṣṭhira sits with Kṛṣṇā. "Dharma is greater than the body" (1.205.13–17). He breaks the rule to protect the cows, and goes into exile (AD-19-02).
-- **QUIET@127 · Ulūpī:** the fire under the water (1.206.14–17). Then the pilgrimage, Citrāṅgadā and Babhruvāhana (AD-19-04 to AD-19-07); Vargā goes to the series. Then Prabhāsa: Nara and Nārāyaṇa (AD-19-08).
-- **HOOK@128:** the Raivataka festival: Bhadrā (AD-19-09). Kṛṣṇa: "Carry her off" (AD-19-10).
-- **SET@130:**
-  - **Arjuna forces her onto the chariot** (1.212.7). She does not drive: that is *2056.
-  - The Sudharmā alarm.
-  - Balarāma's rage: "Who eats from a dish and then breaks it?" (1.212.20–32).
-  - Kṛṣṇa defends the abduction; the wedding (AD-20-01, AD-20-02).
+- **TURN@126 (AD-19-01, AD-19-02):** "A low jackal touches the empty cave of a tiger" (1.205.8). The weapons are in the room where Yudhiṣṭhira sits with Kṛṣṇā (1.205.11). Arjuna, to himself: "dharma stands higher, even at the cost of the body" (1.205.17). He goes in, takes the king's leave, brings back the cows (1.205.18–22). "By seeing you I broke the compact." Yudhiṣṭhira: "How?" (1.205.24–25). "One must not practise dharma by pretext" (1.205.29).
+- **QUIET@127 · Ulūpī (AD-19-03):** the agnihotras at Gaṅgādvāra; pulled under; a fire burning in the nāga's house, and he makes his offering there (1.206.8–15). "I have never lied." "If you will not, count me dead" (1.206.22, 29). One night; at sunrise he leaves (1.206.34).
+- **The journey (AD-19-04 to AD-19-07):** the brāhmaṇas turn back at Kaliṅga (1.207.10); Citravāhana: "She is my son: a *putrikā*… let her son carry on my line; that is her bride-price" (1.207.21–22); three years. The water-beast that becomes the apsaras Vargā (1.208.9–11), wordless; her tale in the series. Babhruvāhana (1.209.24).
+- **Prabhāsa (AD-19-08):** "they were dear friends: the seers Nara and Nārāyaṇa" (1.210.5); Raivataka; the Dvārakā welcome (1.210.15–21).
+- **HOOK@128 (AD-19-09, AD-19-10):** the Raivataka festival; Bhadrā among her friends. Kṛṣṇa, laughing: "a forest-wanderer's mind churned by desire?" (1.211.16). "Taking by force is praised for heroes… carry off my sister" (1.211.22–23). Yudhiṣṭhira consents (1.211.25).
+- **The abduction (AD-19-11):** the golden chariot, Sainya and Sugrīva, "on the pretext of hunting" (1.212.3–5). **Arjuna lifts her onto the chariot by force** (1.212.7) and goes. She does not drive: Subhadrā at the reins is App. I Nos. 114–115.
+- **SET@130 (AD-19-12, AD-19-13):** the war-drum; lion-thrones by the hundred; "Yoke the chariots! Bring lances!" (1.212.17). Balarāma, garlanded, blue-clad, like a peak of Kailāsa: "Who eats from a dish and then breaks it?… Today, alone, I will rid the earth of Kauravas" (1.212.27, 31).
+- **Kṛṣṇa's answer; the wedding (AD-20-01, AD-20-02):** "Who would give a girl away like an animal?… such is the chariot, and those horses are mine… in conciliation there is no defeat" (1.213.4, 9, 11). The wedding; Puṣkara; the twelfth year (1.213.12–13).
+- **Not CE:** "a king who takes a sixth and does not protect is all sin" (*2015); Arjuna covering his face (*2017); "one year split five ways" (*2023); Irāvat (*2025); Ulūpī's water-boon (*2029); the thirteenth month, Arjuna naming himself, the son born before he leaves (*2032, *2035, *2037–*2038); Babhruvāhana as the bride-price (App. I No. 112); the yati romance (App. I Nos. 113–114); "her name is Subhadrā" (*2050); Bhīma's delight (*2054); **Subhadrā at the reins** (App. I Nos. 114–115); "I will kill him with his brothers" (*2063); "except Śiva" (*2065).
+- **Notes from the screenplay (22 Dec):**
+  - Ten scenes; A24.3 goes under the water and back; A24.4 and A24.5 are montages.
+  - **Old card and this entry said "Subhadrā drives: *2056".** *2056 is only an army escort for Mādhavī (S recension). Subhadrā at the reins is App. I No. 114 (lines 354–356) and No. 115 (lines 20, 42). Fixed.
+  - Vargā is in the film after all, as a five-second action beat (AD-19-06): the water-beast becomes a woman. The tale stays for the series (S14).
+  - Kauravya is never on screen: the CE gives only his house (1.206.14). The look `KRV_A` is removed.
+  - Production `P1C05` S51–S54 (7:15) become S51–S60 (5:00); the chapter shrinks by 2:15, so P1C06–P1C07 move back by 2:15. The old S55 becomes S61.
+- **Screenplay:** `../03_Screenplays/1A/A24_Arjun_ke_Barah_Varsh.md` (v1, 22 Dec).
 
 **A25 · A breath of joy (2:11–2:13)**
 - **QUIET@131:** Draupadī: "Even a tightly tied bundle — the first knot loosens" (1.213.15). Subhadrā in red silk, as a cowherd woman: "I am your servant." Draupadī: "May your husband be without a rival!" (1.213.17–20).
@@ -844,7 +852,8 @@ These cards are not in the theatrical cut, or appear there only as a mirror.
 | Khāṇḍavaprastha a "barren plain", an "unreclaimed desert" | Ganguli. The CE: "that terrible forest" (1.199.26) | AD-18-12 |
 | Viśvakarman builds Indraprastha; Indra names it | Stars *1987–*1989; App. I Nos. 109–110. The Pāṇḍavas, Kṛṣṇa at their head, measure it with Dvaipāyana (1.199.27–28) | AD-18-13 |
 | A year with each husband | No rotation; only the twelve-year rule | AD-18-16 |
-| Subhadrā drives the chariot | Arjuna forces her onto it | AD-19-11 |
+| Subhadrā drives the chariot | App. I Nos. 114–115 (not *2056, which is only an army escort). The CE: Arjuna lifts her onto the chariot by force and goes (1.212.7–8) | AD-19-11 |
+| Ulūpī bears Irāvat here; her boon of invincibility in water | Stars *2025, *2029. The CE: one night; at sunrise he leaves (1.206.34) | AD-19-03 |
 | Hanumān on the Khāṇḍava banner; "Sudarśana" at Khāṇḍava; Kṛṣṇa as charioteer | An unnamed monkey; the discus is not named; two chariots | AD-21-03, AD-21-06 |
 | Khāṇḍava burns fifteen days | Six days | AD-21-19 |
 | Jarāsaṃdha torn into two halves | His back is broken | SA-02-10 |

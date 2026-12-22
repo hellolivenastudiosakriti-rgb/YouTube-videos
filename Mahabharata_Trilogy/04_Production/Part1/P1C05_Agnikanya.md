@@ -1,4 +1,4 @@
-# P1C05 · अग्निकन्या — भाग १, अध्याय ५ (≈97:55 – 142:10)
+# P1C05 · अग्निकन्या — भाग १, अध्याय ५ (≈97:55 – 139:55)
 **Logline:** "Mare hue" Pāṇḍav jungle mein rākṣasoṁ se ladte hain, ek nagari ko bachate hain, aur ek kahani sunte hain — aag se janmi ek kanya ki. Phir woh kanya unki ho jaati hai — paanchon ki. Indraprastha banta hai, ek niyam banta hai, aur Arjuna barah saal ke liye nikalta hai… Subhadrā ko lekar lautne ke liye.
 **Chapter hook (end):** Yamunā ke kinare aag jaisa ek brāhmaṇ — *"mujhe bhojan do."*
 
@@ -1184,98 +1184,214 @@
 
 ---
 
-## P1C05S51 · EXT./INT. ARMOURY — NIGHT — ARJUNA'S CHOICE · ⏱ 1:30
-- **LOC:** LOC_INDRAPRASTHA_HALL (night)
+## P1C05S51 · EXT. INDRAPRASTHA, THE PALACE GATE — DAY — THE BRĀHMAṆA'S COWS · ⏱ 0:35
+- **LOC:** LOC_INDRAPRASTHA_HALL (day; the gate, the room where the weapons are)
 - **CAST:** BRB_A, ARJ_D, YUD_D, DRP_B
-- **CE:** 1.205
+- **CE:** 1.205.1–22 (NOT CE: "a king who takes a sixth and does not protect" *2015; Arjuna covering his face *2017; *2016, *2018)
 - **HOOK:** Ek brāhmaṇ ki gaayein — ya barah saal ka vanvaas?
-- **MUSIC:** —
-
-| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
-|---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | BRB_A | MS at the gate, night | a robbed brahmin wailing | L01 | wailing |
-| 02 | 8 | F2V | ARJ_D | CU — his weapons are in the room where Yudhiṣṭhira sits with Draupadī | the choice | — | — |
-| 03 | 8 | ING | ARJ_D | wide | he walks in, takes the bow, rides out, saves the cows | — | SFX_CHARIOT_ROLL |
-| 04 | 8×2 | F2V | YUD_D, ARJ_D | two-shot | Yudhiṣṭhira forgives; Arjuna insists | L02–L03 | — |
-
-**DIALOGUE**
-- L01 · BRB_A · VOX_U12 · [wailing] चोर मेरी गायें ले गए! जो राजा रक्षा न करे, वह पाप का भागी है! {CE 1.205.6–10}
-- L02 · YUD_D · VOX_05 · [gentle] तुमने जो किया, सब मैं क्षमा करता हूँ — मेरे मन में कोई खेद नहीं। बड़े के पास छोटे का जाना दोष नहीं। लौट आओ, महाबाहु। {CE 1.205.26–28}
-- L03 · ARJ_D · VOX_07 · [firm] धर्म में बहाना नहीं चलता — यह मैंने आपसे ही सुना है। मैं सत्य से नहीं हटूँगा; सत्य से ही शस्त्र उठाता हूँ। {CE 1.205.29}
-
----
-
-## P1C05S52 · MONTAGE — "बारह वर्ष" — ULŪPĪ, CITRĀṄGADĀ, THE FORDS · ⏱ 2:00
-- **LOC:** LOC_GANGA_NIGHT (Gaṅgā at night), LOC_NAGA_PALACE (underwater-lit), LOC_MANALURA (day), LOC_TIRTHA_FORDS (day), LOC_PRABHASA (day)
-- **CAST:** ARJ_D, ULP_A, KRV_A, CTV_A, CTR_A, VRG_A, KRS_A, CR_CROCODILE
-- **CE:** 1.206–1.210 (Citrāṅgadā's bride-price 1.207.21–22; NOT CE: Ulūpī's water-boon *2029)
-- **MUSIC:** MUS_P1C05_M
-- **SFX:** SFX_CROCODILE
-
-| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
-|---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | ARJ_D, ULP_A | STY_UNDERWATER — the Gaṅgā at night; a Nāga princess pulls him under | — | L01 | — |
-| 02 | 8 | ING | ULP_A, KRV_A, ARJ_D | the Nāga king's palace of shell and wet stone; at sunrise he rises from the water | — | — | — |
-| 03 | 8×2 | F2V | CTV_A, ARJ_D, CTR_A | MS, a coastal court | the eastern king's condition | L02 | sea |
-| 04 | 8 | ING | ARJ_D, CR_CROCODILE, VRG_A | five sacred fords; he wrestles a crocodile out of the water — it becomes a woman | — | — | SFX_CROCODILE |
-| 05 | 8 | ING | KRS_A, ARJ_D | wide, Prabhāsa shore | Kṛṣṇa waiting with open arms | — | SFX_AMB_SEA |
-
-**DIALOGUE**
-- L01 · ULP_A · VOX_38 · [low, breathy] मैं नागराज कौरव्य की पुत्री उलूपी हूँ… तुम्हें देखते ही मेरा मन तुम्हारा हो गया। {CE 1.206.18–19}
-- L02 · CTV_A · VOX_U13 · [dignified] इसका पुत्र मेरे वंश को चलाएगा — यही इसका शुल्क है। स्वीकार हो, तो ले जाओ। {CE 1.207.21–22}
-
----
-
-## P1C05S53 · EXT. RAIVATAKA HILL — FESTIVAL — THE ABDUCTION · ⏱ 2:00
-- **LOC:** LOC_RAIVATAKA (festival day)
-- **CAST:** SUB_A, ARJ_D, KRS_A, X_YADAVA, CR_HORSE_SAINYA_SUGRIVA
-- **CE:** 1.211.1–24; 1.212.1–8 (Kṛṣṇa's advice 1.211.21–23; Arjuna drives himself 1.212.7–8; NOT CE: Subhadrā driving, App. I.115)
-- **MUSIC:** MUS_P1C05_N (festive song)
+- **MUSIC:** — (no score: the cry, the door, the chariot)
 - **SFX:** SFX_CHARIOT_ROLL
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8×2 | ING | X_YADAVA, SUB_A | festival on the hill; music, dancing Yādavas | Subhadrā among her friends | — | MUS_P1C05_N |
-| 02 | 8 | F2V | ARJ_D | CU | he sees her | — | — |
-| 03 | 8 | F2V | KRS_A | MCU, amused | Kṛṣṇa notices | L01 | — |
-| 04 | 8×2 | F2V | KRS_A, ARJ_D | two-shot | the advice | L02–L03 | — |
-| 05 | 8 | ING | SUB_A, X_YADAVA | MS | she worships the mountain, circles it, turns toward Dvārakā | — | — |
-| 06 | 8×2 | ING | ARJ_D, SUB_A, CR_HORSE_SAINYA_SUGRIVA | STY_ACTION — on Kṛṣṇa's own golden chariot, armoured, he sweeps her up and drives off himself | — | — | SFX_CHARIOT_ROLL |
+| 01 | 6 | F2V | BRB_A | MS at the palace gate | the brāhmaṇa, beside himself, crying out | L01 | wailing |
+| 02 | 3 | F2V | ARJ_D | MCU | — | L02 | — |
+| 03 | 8 | F2V | ARJ_D | CU, then over his shoulder to the room's door: Yudhiṣṭhira with Kṛṣṇā inside, the weapons on their racks | he can neither go in nor go away | L03 | the cry, again and again |
+| 04 | 5 | ING | ARJ_D, YUD_D, DRP_B | MS inside: he takes the king's leave, lifts the bow, glad | — | — | — |
+| 05 | 8 | T2V | ARJ_D | STY_ACTION — with bow, mail, chariot and banner after the thieves; arrows scatter them; the cows turned back | — | — | SFX_CHARIOT_ROLL |
 
 **DIALOGUE**
-- L01 · KRS_A · VOX_13 · [teasing, laughing] वनवासी का मन भी काम से डोलता है? यह मेरी बहन है, पार्थ — सारण की सगी बहन। मन हो, तो मैं स्वयं पिता से बात करूँ। {CE 1.211.16–17}
-- L02 · KRS_A · VOX_13 · स्वयंवर क्षत्रियों का विवाह है — पर उसमें संदेह है; स्त्री का मन कौन जाने? {CE 1.211.21}
-- L03 · KRS_A · VOX_13 · [a glint] और बलपूर्वक हरण भी शूर क्षत्रियों के लिए प्रशंसित है — धर्मज्ञ ऐसा कहते हैं। तो, अर्जुन — मेरी बहन को हर ले जाओ। {CE 1.211.22–23}
+- L01 · BRB_A · VOX_U12 · [wailing, furious] नीच, क्रूर लोग बलपूर्वक हमारा गोधन ले जा रहे हैं: दौड़ो, पांडवो! …बाघ की सूनी गुफा को नीच गीदड़ छू रहा है! {CE 1.205.7–8}
+- L02 · ARJ_D · VOX_07 · [steady] मत डरो। {CE 1.205.11}
+- L03 · ARJ_D · VOX_07 · [in his mind, torn] यदि द्वार पर रोते इस ब्राह्मण की आज रक्षा न करूँ, तो राजा को उपेक्षा का बड़ा अधर्म लगेगा। …चाहे वन में मेरी मृत्यु हो: शरीर के नाश से भी धर्म ही बड़ा है। {CE 1.205.14, 17}
 
 ---
 
-## P1C05S54 · INT. SUDHARMĀ HALL, DVĀRAKĀ — BALARĀMA'S FURY · ⏱ 1:45
+## P1C05S52 · INT. INDRAPRASTHA ROYAL HALL — DAY — "NO DHARMA BY PRETEXT" · ⏱ 0:30
+- **LOC:** LOC_INDRAPRASTHA_HALL (day)
+- **CAST:** ARJ_D, YUD_D
+- **CE:** 1.205.23–30 (NOT CE: *2019–*2021)
+- **MUSIC:** —
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 6 | F2V | ARJ_D, YUD_D | MS: Arjuna greets the elders, stands before Yudhiṣṭhira | — | L01 | — |
+| 02 | 8 | F2V | YUD_D | CU, his voice catching | — | L02–L03 | — |
+| 03 | 6 | F2V | ARJ_D | MCU, firm | — | L04 | — |
+| 04 | 4 | ING | ARJ_D | wide: he walks out of the gate toward the forest | consecrated for brahmacarya, for twelve years | — | — |
+
+**DIALOGUE**
+- L01 · ARJ_D · VOX_07 · [quiet] आपको देखकर मैंने नियम तोड़ा। मैं वनवास जाऊँगा: यही हमारा नियम है। {CE 1.205.24}
+- L02 · YUD_D · VOX_05 · [stricken] कैसे? {CE 1.205.25}
+- L03 · YUD_D · VOX_05 · [pleading] …तुमने जो किया, सब मैं स्वीकार करता हूँ; मेरे मन में खेद नहीं। बड़े के पास छोटे का आना दोष नहीं। {CE 1.205.26–27}
+- L04 · ARJ_D · VOX_07 · [firm, gentle] बहाने से धर्म नहीं करना चाहिए: यह आपसे ही सुना है। मैं सत्य से नहीं डिगूँगा। {CE 1.205.29}
+
+---
+
+## P1C05S53 · EXT./INT. GAṄGĀDVĀRA → KAURAVYA'S HOUSE — EVENING TO SUNRISE — THE FIRE UNDER THE WATER · ⏱ 0:40
+- **LOC:** LOC_GANGA_NIGHT (Gaṅgādvāra; evening; sunrise), LOC_NAGA_PALACE (night)
+- **CAST:** ARJ_D, X_BRAHMIN, ULP_A
+- **CE:** 1.206.1–34; 1.207.1 (NOT CE: "one year split five ways" *2023; Irāvat *2025; Ulūpī's water-boon *2029; *2022, *2024, *2026–*2028)
+- **MUSIC:** MUS_P1C05_M (the river; under the water, one held note)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 5 | ING | X_BRAHMIN, ARJ_D | wide: the camp at Gaṅgādvāra, many agnihotra fires along the bank | — | — | fires, river |
+| 02 | 5 | ING | ARJ_D, ULP_A | STY_UNDERWATER — rising from his offering of water, he is pulled under | — | — | underwater hush |
+| 03 | 6 | ING | ARJ_D | the nāga's house; a well-tended fire burning; he makes his offering without fear | — | — | fire |
+| 04 | 8×2 | F2V | ARJ_D, ULP_A | two-shot, then singles | — | L01–L04 | — |
+| 05 | 4 | ING | ARJ_D, X_BRAHMIN | sunrise: he rises from the river; tells the brāhmaṇas | — | — | river |
+
+**DIALOGUE**
+- L01 · ARJ_D · VOX_07 · [as if laughing] यह कैसा साहस, भीरु? …तुम कौन हो, किसकी पुत्री? {CE 1.206.17}
+- L02 · ULP_A · VOX_38 · [low, breathy] मैं नाग कौरव्य की पुत्री उलूपी हूँ। …तुम्हें स्नान को उतरते देखा, और काम ने मुझे बेसुध कर दिया। {CE 1.206.18–19}
+- L03 · ARJ_D · VOX_07 · [gentle, firm] बारह वर्ष का यह ब्रह्मचर्य धर्मराज का आदेश है; मैं अपने वश में नहीं। …मैंने कभी झूठ नहीं बोला। {CE 1.206.21–22}
+- L04 · ULP_A · VOX_38 · [pleading] यह निर्वासन द्रौपदी के कारण है: यहाँ धर्म दूषित नहीं होता। …ऐसा न करोगे, तो मुझे मरी हुई समझो। {CE 1.206.26, 29}
+
+---
+
+## P1C05S54 · MONTAGE — THE PILGRIMAGE; MAṆALŪRA; THE SOUTHERN SEA · ⏱ 0:25
+- **LOC:** LOC_MANALURA (day), LOC_TIRTHA_FORDS (day)
+- **CAST:** ARJ_D, X_BRAHMIN, CTV_A, CTR_A, CR_CROCODILE, VRG_A, X_NEWBORN
+- **CE:** 1.207.1–23; 1.208.1–21; 1.209.1–24 (NOT CE: the thirteenth month *2032, *2037; Arjuna names himself *2035; the son born before he leaves *2038; App. I No. 112; *2030–*2031, *2033–*2034, *2036, *2039–*2043)
+- **MUSIC:** MUS_P1C05_M (travel; sea colours)
+- **SFX:** SFX_CROCODILE, SFX_AMB_SEA
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | T2V | ARJ_D, X_BRAHMIN | montage: Himālaya tīrthas, cows given, the eastern rivers; at Kaliṅga's gate the brāhmaṇas turn back | — | — | — |
+| 02 | 8 | F2V | CTV_A, ARJ_D, CTR_A | MS, Maṇalūra court by the sea | the king's condition | L01 | SFX_AMB_SEA |
+| 03 | 5 | ING | ARJ_D, CR_CROCODILE, VRG_A | STY_ACTION — at the Saubhadra tīrtha a water-beast seizes him; he drags it out; it becomes a woman blazing with beauty | — | — | SFX_CROCODILE |
+| 04 | 4 | ING | CTR_A, X_NEWBORN, ARJ_D | MS: Citrāṅgadā with an infant; Arjuna looks, then leaves | — | L02 | — |
+
+**DIALOGUE**
+- L01 · CTV_A · VOX_U13 · [dignified] यह कन्या ही मेरे लिए पुत्र है: पुत्रिका। इसका पुत्र यहाँ मेरा वंश चलाए; यही इसका शुल्क हो। इस शर्त पर इसे स्वीकार करो, पांडव। {CE 1.207.21–22}
+- L02 · VAI_A (V.O.) · VOX_00 · उसमें उसने पुत्र उत्पन्न किया, राजा बभ्रुवाहन; उसे देखकर पांडव गोकर्ण की ओर चला। {CE 1.209.24}
+
+---
+
+## P1C05S55 · EXT. PRABHĀSA SHORE → DVĀRAKĀ — DAY — NARA AND NĀRĀYAṆA · ⏱ 0:15
+- **LOC:** LOC_PRABHASA (day), LOC_DVARAKA_CITY (decorated for Arjuna)
+- **CAST:** ARJ_D, KRS_A, X_YADAVA
+- **CE:** 1.210.1–21 (NOT CE: Arjuna as a yati, App. I No. 113; Kṛṣṇa alone at the cāraṇas' word *2044; *2045–*2048)
+- **MUSIC:** MUS_P1C05_M (THM_KRISHNA, warm)
+- **AMB:** SFX_AMB_SEA
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 6 | F2V | KRS_A, ARJ_D | wide, then MS: Kṛṣṇa comes; they embrace | — | L01–L03 | sea |
+| 02 | 6 | T2V | ARJ_D, KRS_A, X_YADAVA | the golden chariot into decorated Dvārakā; the royal road packed, women at the windows | — | — | crowd |
+
+**DIALOGUE**
+- L01 · VAI_A (V.O.) · VOX_00 · वे दोनों प्रिय सखा थे: ऋषि नर और नारायण। {CE 1.210.5}
+- L02 · KRS_A · VOX_13 · [warm] पांडव, तुम इन तीर्थों में किसलिए घूम रहे हो? {CE 1.210.6}
+- L03 · KRS_A · VOX_13 · [nodding] ऐसा ही है। {CE 1.210.7}
+
+---
+
+## P1C05S56 · EXT. RAIVATAKA HILL — FESTIVAL DAY — BHADRĀ; "CARRY HER OFF" · ⏱ 0:40
+- **LOC:** LOC_RAIVATAKA (festival day)
+- **CAST:** X_YADAVA, BAL_A, SUB_A, ARJ_D, KRS_A
+- **CE:** 1.211.1–25 (NOT CE: "her name is Subhadrā" *2050; Bhīma's delight *2054; *2049, *2051–*2053)
+- **HOOK:** Kṛṣṇa: "meri bahan ko har le jao: swayamvar mein uska man kaun jaane?"
+- **MUSIC:** MUS_P1C05_N (festive song)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 8 | ING | X_YADAVA, BAL_A | crane over the festival: gem-bright mansions, lamp-trees, gold-worked carriages; Balarāma drunk with Revatī | — | — | MUS_P1C05_N |
+| 02 | 4 | F2V | SUB_A, ARJ_D | MS: Bhadrā among her friends; CU Arjuna | he sees her | — | — |
+| 03 | 6 | F2V | KRS_A | MCU, as if laughing | — | L01 | — |
+| 04 | 5 | F2V | ARJ_D | MCU | — | L02 | — |
+| 05 | 8 | F2V | KRS_A, ARJ_D | two-shot, low | — | L03 | — |
+| 06 | 3 | ING | X_YADAVA | swift men ride for Indraprastha | — | — | hooves |
+
+**DIALOGUE**
+- L01 · KRS_A · VOX_13 · [teasing, laughing] वनवासी का मन काम से मथा जा रहा है? यह मेरी बहन है, पार्थ, सारण की सगी बहन। मन हो, तो मैं स्वयं पिता से कहूँ। {CE 1.211.16–17}
+- L02 · ARJ_D · VOX_07 · [struck] वसुदेव की बेटी, वासुदेव की बहन: किसे मोहित न करे? …उसे पाने का उपाय बताओ, जनार्दन। {CE 1.211.18, 20}
+- L03 · KRS_A · VOX_13 · [a glint] स्वयंवर में संशय है। शूरों के लिए बलपूर्वक हरण भी प्रशंसित है। …मेरी बहन को हर ले जाओ: स्वयंवर में उसका मन कौन जाने? {CE 1.211.21–23}
+
+---
+
+## P1C05S57 · EXT. RAIVATAKA ROAD — DAY — THE ABDUCTION · ⏱ 0:15
+- **LOC:** LOC_RAIVATAKA (festival day; the road down to Dvārakā)
+- **CAST:** ARJ_D, SUB_A, CR_HORSE_SAINYA_SUGRIVA
+- **CE:** 1.212.1–8 (NOT CE: **Subhadrā taking the reins**, App. I No. 114 lines 354–356 and App. I No. 115 lines 20, 42; the yati romance, App. I No. 114; an army escort *2056; *2055, *2057–*2058)
+- **MUSIC:** MUS_P1C05_N (the song breaks into drums)
+- **SFX:** SFX_CHARIOT_ROLL
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | ING | ARJ_D, CR_HORSE_SAINYA_SUGRIVA | low angle: the golden chariot, nets of bells, every weapon; Arjuna in mail, sword at his side | — | L01 | bells |
+| 02 | 4 | ING | SUB_A | MS: Subhadrā circles the hill and turns for Dvārakā | — | — | — |
+| 03 | 5 | T2V | ARJ_D, SUB_A, CR_HORSE_SAINYA_SUGRIVA | STY_ACTION — he rushes up, lifts her onto the chariot by force, and drives; the reins in his hands | — | — | SFX_CHARIOT_ROLL |
+
+**DIALOGUE**
+- L01 · VAI_A (V.O.) · VOX_00 · कवच और खड्ग बाँधे, शिकार के बहाने। …उस शुचिस्मिता को लेकर वह पुरुषसिंह, मानो आकाश में चलते रथ से, अपने नगर की ओर चला। {CE 1.212.5, 8}
+
+---
+
+## P1C05S58 · INT. SUDHARMĀ HALL, DVĀRAKĀ — DAY — THE DRUM; BALARĀMA'S RAGE · ⏱ 0:45
 - **LOC:** LOC_DVARAKA_SUDHARMA (day)
-- **CAST:** BAL_A, KRS_A, X_YADAVA
-- **CE:** 1.212.9–31; 1.213.1–10
-- **HOOK:** Ek bhai jo poori prithvi Kauravon se khaali karna chahta hai — aur doosra jo muskurata hai.
+- **CAST:** X_YADAVA, BAL_A, KRS_A
+- **CE:** 1.212.9–32 (NOT CE: "if you did not permit it" *2062; "I will kill him with his brothers" *2063; *2059–*2061)
+- **HOOK:** Ek bhai jo poori prithvi Kauravon se khaali karna chahta hai — aur doosra jo chup baitha hai.
 - **MUSIC:** —
 - **SFX:** SFX_BHERI
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | X_YADAVA | wide | the war-drum; Yādavas overturn wine and food, shouting for chariots | — | SFX_BHERI |
-| 02 | 8 | F2V | BAL_A | MCU — blue-clad, drunk, like Kailāsa's peak, garlanded | first he silences them | L01 | — |
-| 03 | 8×3 | F2V | BAL_A | MCU to CU, rising fury, a cup crushed in his fist | to Kṛṣṇa | L02–L04 | cup crushing |
-| 04 | 8×3 | F2V | KRS_A | MCU — calm, almost amused | the answer | L05–L07 | — |
+| 01 | 6 | ING | X_YADAVA | wide: guards run in; the hall-keeper beats the gold-worked war-drum; food and drink thrown aside | — | — | SFX_BHERI ×3 |
+| 02 | 5 | ING | X_YADAVA | crane: hundreds of gold lion-thrones, gems and coral, like fires on their hearths; eyes red with wine; they spring up | — | L01 | uproar |
+| 03 | 6 | F2V | BAL_A | low angle MCU: forest garland, blue clothes, like a peak of Kailāsa | — | L02 | — |
+| 04 | 4 | F2V | KRS_A | CU: silent, watching | — | — | silence |
+| 05 | 8×2 | F2V | BAL_A | MCU to CU, rising | — | L03–L04 | roar |
+| 06 | 3 | ING | X_YADAVA | wide: all roar with him | — | — | roar |
 
 **DIALOGUE**
-- L01 · BAL_A · VOX_71 · [loud, slurred] क्या कर रहे हो, मूर्खो? जनार्दन चुप बैठा है — उसका मन जाने बिना व्यर्थ गरज रहे हो! पहले यह बोले। {CE 1.212.21–22}
-- L02 · BAL_A · VOX_71 · क्यों चुप बैठे हो, जनार्दन? तुम्हारे लिए हम सबने पार्थ का सत्कार किया — और वह कुल-कलंक इसके योग्य न था। जिस पात्र में खाया, उसी को तोड़ता है? {CE 1.212.25–27}
-- L03 · BAL_A · VOX_71 · [fury] हमें अपमानित करके, केशव की अवहेलना करके — आज उसने बलपूर्वक सुभद्रा का हरण किया — अपनी मृत्यु का! {CE 1.212.29}
-- L04 · BAL_A · VOX_71 · [roaring] उसने मेरे सिर पर पैर रखा है — मैं कैसे सहूँ, जैसे पैर लगने पर नाग नहीं सहता? आज मैं अकेला पृथ्वी को कौरवों से शून्य कर दूँगा! {CE 1.212.30–31}
-- L05 · KRS_A · VOX_13 · [calm] गुडाकेश ने इस कुल का अपमान नहीं किया — अधिक सम्मान दिया है। वह हम सात्वतों को धन का लोभी नहीं मानता; और स्वयंवर को अनिश्चित मानता है। {CE 1.213.2–3}
-- L06 · KRS_A · VOX_13 · कन्या को पशु की तरह कौन देगा, भैया? संतान को कौन बेचेगा? यह देखकर ही पार्थ ने धर्म से उसका हरण किया। {CE 1.213.4–5}
-- L07 · KRS_A · VOX_13 · [a smile] भरत और शंतनु के वंश का, कुंती का पुत्र — अर्जुन को कौन नहीं चाहेगा? इंद्र और रुद्र सहित सब लोकों में भी मैं ऐसा कोई नहीं देखता, जो उसे युद्ध में हरा सके। {CE 1.213.7–8}
+- L01 · X_YADAVA · VOX_CROWD · [shouting] जल्दी रथ जोतो! भाले लाओ! {CE 1.212.17}
+- L02 · BAL_A · VOX_71 · [loud, drunk] यह क्या कर रहे हो, मूर्खो, जब जनार्दन चुप बैठा है? …पहले यह अपना अभिप्राय कहे। {CE 1.212.21–22}
+- L03 · BAL_A · VOX_71 · [to Kṛṣṇa, hurt] क्यों चुप बैठे देख रहे हो, जनार्दन? …तुम्हारे लिए हमने पार्थ का सत्कार किया। …जिस थाली में खाया, उसी को कौन तोड़ता है? {CE 1.212.25–27}
+- L04 · BAL_A · VOX_71 · [roaring] उसने मेरे सिर के बीच पैर रखा है: पैर लगे साँप-सा मैं कैसे सहूँ, गोविंद? आज अकेला मैं पृथ्वी को कौरवों से रहित कर दूँगा! {CE 1.212.30–31}
 
 ---
 
-## P1C05S55 · BIRTHS — AND A GUEST (CHAPTER HOOK) · ⏱ 1:00
+## P1C05S59 · INT. SUDHARMĀ HALL, DVĀRAKĀ — DAY — "IN CONCILIATION THERE IS NO DEFEAT" · ⏱ 0:35
+- **LOC:** LOC_DVARAKA_SUDHARMA (day)
+- **CAST:** KRS_A, BAL_A, X_YADAVA
+- **CE:** 1.213.1–12 (NOT CE: "except Śiva" *2065; "my weapons and two quivers" *2066; *2064, *2067)
+- **MUSIC:** —
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 10 | F2V | KRS_A | MCU, calm | to all the Vṛṣṇis | L01 | — |
+| 02 | 5 | F2V | KRS_A | MS; he lets them think | the bond is fitting; no one can beat Arjuna | L02 | — |
+| 03 | 8 | F2V | KRS_A | CU | — | L03 | — |
+| 04 | 6 | F2V | BAL_A, X_YADAVA | [BRIDGE] Balarāma's face; the hall silent | — | — | silence |
+
+**DIALOGUE**
+- L01 · KRS_A · VOX_13 · [calm] गुडाकेश ने इस कुल का अपमान नहीं किया; अधिक सम्मान दिया है। …कन्या को पशु की तरह कौन दे? संतान को कौन बेचे? …यह देखकर पांडव ने धर्म से कन्या का हरण किया। {CE 1.213.2, 4–5}
+- L02 · KRS_A · VOX_13 · [a smile] वैसा रथ, और वे घोड़े मेरे। {CE 1.213.9}
+- L03 · KRS_A · VOX_13 · [firm, kind] यदि पार्थ तुम्हें जीतकर अपने नगर चला गया, तो तुम्हारा यश तुरंत नष्ट होगा; सांत्वना में हार नहीं। {CE 1.213.11}
+
+---
+
+## P1C05S60 · EXT. DVĀRAKĀ — DAY — THE WEDDING; THE TWELFTH YEAR · ⏱ 0:20
+- **LOC:** LOC_DVARAKA_CITY (the wedding)
+- **CAST:** ARJ_D, SUB_A, KRS_A, BAL_A, X_YADAVA
+- **CE:** 1.213.12–13 (NOT CE: Arjuna about to fight, Subhadrā at his feet and at the reins, App. I No. 115; *2068)
+- **MUSIC:** MUS_P1C05_N (the festival song returns, slow)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 10 | ING | ARJ_D, SUB_A, KRS_A, BAL_A, X_YADAVA | wide, then MS: the wedding fire in Dvārakā | — | L01 | fire |
+| 02 | 6 | F2V | ARJ_D, SUB_A | slow push-in: the two by the wedding fire as the V.O. carries the year, Puṣkara and the twelfth year | — | — | — |
+
+**DIALOGUE**
+- L01 · VAI_A (V.O.) · VOX_00 · उन्होंने वैसा ही किया; अर्जुन लौटा, और वहीं विवाह हुआ। …एक वर्ष से अधिक वहाँ रहकर, शेष समय पुष्कर में; बारहवाँ वर्ष पूरा हुआ, और वह खांडवप्रस्थ लौटा। {CE 1.213.12–13}
+
+---
+
+## P1C05S61 · BIRTHS — AND A GUEST (CHAPTER HOOK) · ⏱ 1:00
 - **LOC:** LOC_INDRAPRASTHA_HALL (day), LOC_YAMUNA_GROVE (afternoon)
 - **CAST:** SUB_A, DRP_B, X_NEWBORN, KRS_A, ARJ_D, AGN_A
 - **CE:** 1.213.55–75 (Abhimanyu; Draupadī's sons — names 1.57.102); 1.214
@@ -1296,7 +1412,7 @@
 
 ---
 ### P1C05 — NOT-CE guardrails
-* Karṇa ka dhanush chadhana aur "nāhaṁ varayāmi sūtam" (*1827) — kabhi nahi · Subhadrā rath chalaati hui (App. I.115) nahi · Ulūpī ka "jal mein ajey" vardan (*2029) nahi · Draupadī swayamvara mein "machhli ki aankh" nahi — sone ka lakshya + yantra ka chhidra.
+* Karṇa ka dhanush chadhana aur "nāhaṁ varayāmi sūtam" (*1827) — kabhi nahi · Subhadrā rath chalaati hui (App. I 114–115) nahi · Ulūpī ka "jal mein ajey" vardan (*2029) nahi · Draupadī swayamvara mein "machhli ki aankh" nahi — sone ka lakshya + yantra ka chhidra.
 * Hiḍimba (S01–S05): Bhīma sabko paani nahi pilaata (*1510) · Dhṛtarāṣṭra ko dhamki nahi (*1515) · "sirf tumhe le jaungi" nahi (*1525; CE: "tum sabko", 1.140.6) · Hiḍimbā ka "saanvla, moti-chhaati" roop nahi (*1522) · ped uthaakar maarna, pedon ke naam, Garuḍa–saanp nahi (*1536–*1537) · Vāyu ka pralay-bal nahi (*1546) · sir kaatna nahi (*1550; CE: beech se toda, 1.142.30) · Bhīma ki shart "jab tak putra na ho" nahi (*1561, App. I.88; shart Yudhiṣṭhira ki, 1.143.16–18) · Śālihotra ka sarovar nahi (App. I.87–88) · "saat mahine" nahi (*1566) · Kuntī–Ghaṭotkaca samvaad nahi (*1569) · "smaran karna" nahi (*1572) · "usi din jawan" nahi (CE samay nahi deta, 1.143.31–32) · Pāṇḍava abhi B looks mein (tapasvi vesh 1.144.3 se).
 * Ekacakrā aur Baka (S06–S11): Vyāsa "raaste mein" nahi (*1574; CE: "pitāmaha ko dekha", 1.144.5) · Śālihotra ka sarovar, "chhah mahine" nahi (*1579) · "bahu, mat ro" nahi (*1580) · Kamalapālikā nahi (*1585) · Bhīma bhookha-dubla, kumhaar ka ghada nahi (*1591–*1595) · "aansuon mein muskaan" nahi (CE: bachcha muskuraata-sa, phir sabmein harsh, 1.147.21–23) · Ganguli ka bete wala 1.145.34 nahi (CE: beti, "abhi vayask nahi") · "terah saal", Yamunā ki gufa nahi (*1626–*1627) · do kaale bail, maans-madira nahi (App. I.91) · "aatmahatya", "Veda ke viruddh" nahi (Ganguli; CE: "dussahas", "lok-vyavahaar ke viruddh", 1.150.5–6) · Kuntī ka sapna nahi (*1643) · laal aankhein-daadhi, keel jaise kaan nahi (*1648) · haddiyon ka van, baajon wali bail-gaadi, peeche chalti bheed nahi (App. I.92) · "ghutne par peeth rakhkar toda" nahi (*1656; CE: ghutne se peeth dabaakar dohra moda, 1.151.22–23) · Baka ke log bhaage ya sharan nahi (*1658–*1660, Ganguli; CE: vachan diya, 1.152.4) · "nagar ka mukhya dwaar" nahi (CE: *dvāradeśe*, ek dwaar).
 * Aag se janm (S12–S15): "taambe jaise naakhoon, sundar bhauhein, bhare stan" nahi (*1697) · "devta-dānav-yakṣa chaahein" nahi (*1698) · "Arjuna ke laayak", "Pāṇḍu ki bahu", Drupada ka rona aur god nahi (*1689, *1691, *1699–*1700) · "ek beta aur ek beti" nahi (*1694; CE: "ek jodā") · rath ke baad "dharti sah na saki" nahi (*1696; CE: Kṛṣṇā ke baad, 1.155.46) · "Kauravon par sankat" nahi (Ganguli; CE: kshatriyon mein bhay, 1.155.45) · "das hazaar gaayein" nahi (Ganguli; CE: arbud) · Drupada ka Dhṛṣṭadyumna ko saunpna nahi (*1705) · "aadhe raajya ke badle" nahi (Ganguli) · palki nahi (*1703) · Jñānasāgara, Phālgun, matsya-yantra nahi (App. I.94) · naam brāhmaṇ rakhte hain (1.155.48), Drupada nahi.
@@ -1304,3 +1420,4 @@
 * Svayaṃvar (S21–S30): Karṇa baaki rajaon ki tarah dhanush nahi chadha paata (1.179.4: "karṇaśalyapramukhaiḥ… nānatam"); usko "sūta" kehkar mana karna CE nahi (*1827) · yantra ghoomta nahi, machhli aur paani nahi (1.176.10, 34) · "saat manzile mahal" nahi (Ganguli) · Draupadī ka shringaar nahi (App. I.98); haath mein sone ka vīrakāṃsya (1.176.30) · Dhṛṣṭadyumna behen ka haath nahi pakadta (*1813) · Paraśurāma/Agastya ki misaal nahi (*1841) · "Īśāna ko pranaam, Kṛṣṇa ko yaad" nahi (*1846) · maala gale mein daalna nahi (*1850, *1852–*1854); "white robe" nahi (Ganguli) · "ped lagaakar kaatna" nahi (*1856) · Bhīma ka taana nahi (*1859) · Yudhiṣṭhira–Duryodhana ki ladaai nahi (*1866; App. I.99) · Kṛṣṇa "yuddh band karo" nahi bolta; CE: "dharmeṇa labdhā" (1.181.32) · raja "deron" ko lautte hain, "raajyon" ko nahi (1.181.33).
 * Paanch pati (S31–S40): "माँ, भिक्षा लाए हैं" nahi (*1887; CE: sirf "भिक्षा!", 1.182.1) · Kuntī aata nahi goondhti; andar hai, dekhe bina bolti hai (1.182.2) · Draupadī 1.182–1.191 mein koi line nahi bolti · Kṛṣṇa ne dhanush kyon nahi chadhaya, nahi (*1891) · Dhṛṣṭadyumna "Karṇa se lada woh Arjuna, Śalya ko patka woh Bhīma" nahi (*1898–*1899) · "beej" (seeds) nahi (Ganguli; CE: kheti ki cheezein, 1.186.5) · Vārkṣī aur das Pracetas nahi (*1910; CE: sirf Jaṭilā Gautamī, 1.188.14) · Vyāsa Drupada ko "raajbhavan" le jaate hain, "private room" nahi (1.188.20) · Nāḷāyanī (App. I 100, 102), Bhaumāśvī (App. I 101), purane Indron ke naam (*1916) nahi · "jyeṣṭha shvashur, chhota devar" wala shlok nahi (*1929) · dahej mein "sone ke dhwaj" nahi (Ganguli; CE: sone se saje rath, 1.190.15) · Kuntī ke aashirvaad mein Sītā, Pārvatī, Lopāmudrā nahi (*1934–*1936) · "Madra ke haathi" nahi (Ganguli; CE: *bhadra* haathi, 1.191.17).
 * Hastinapura aur Indraprastha (S41–S50): Kāmpilya ka yuddh nahi (App. I 103; CE: raja "dhik" kehkar laut jaate hain, 1.192.7–8) · "Draupadī aur Duryodhana dono ko lao" nahi (Ganguli; CE: "कृष्णा को लाया जाए", 1.192.20) · Vidura "ghar chala gaya" nahi (*1957–*1958) · Bhīṣma ka "tum hi kaaran ho" nahi (*1966–*1967) · Gāndhārī ka "Pāñcālī mere beton ki mrityu" nahi (App. I 107) · Hastinapura mein abhishek nahi (App. I 108) · Khāṇḍavaprastha "ujaad bhoomi" nahi (Ganguli; CE: "घोर वन", 1.199.26) · Viśvakarman ne nagar nahi banaya, Indra ne naam nahi rakha (*1987–*1989, App. I 109–110; CE: Vyāsa ke saath naap, 1.199.28) · "Amarāvatī jaisa, isliye Indraprastha" nahi (Ganguli; CE: "स्वर्ग-सा चमका", 1.199.35) · Nārada mṛgcharm par nahi (*1998; CE: Yudhiṣṭhira ka apna aasan, 1.200.9) · "Brahmā aur Viṣṇu sthir" nahi (*2006; CE: Indra aur Sthāṇu, 1.203.22) · Upasunda ka "sister-in-law" nahi (Ganguli; CE: *vadhū*, 1.204.16) · **har pati ke ghar ek saal nahi** (*2012; CE: sirf barah saal ka niyam, 1.204.28) · niyam paanchon ka samaya hai (1.204.27), akele Yudhiṣṭhira ka nahi.
+* Arjuna ke barah varsh (S51–S60): brāhmaṇ ka "jo raja raksha na kare, woh paapi" nahi (*2015; CE: gaayein, kauve, "baagh ki sooni gufa", 1.205.7–8) · Arjuna ka chehra dhakna nahi (*2017; CE: andar jaakar aagya leta hai, 1.205.18) · "ek saal paanch hisson mein" nahi (*2023) · Ulūpī se Irāvat aur "jal mein ajey" vardaan nahi (*2025, *2029) · Kauravya parde par nahi (CE: sirf uska ghar, 1.206.14) · terahvaan maheena, Arjuna ka naam batana, jaane se pehle putra nahi (*2032, *2035, *2037–*2038) · Babhruvāhana shulk ke roop mein nahi (App. I 112) · yati-vesh, gāndharva vivaah nahi (App. I 113–114) · "uska naam Subhadrā" nahi (*2050; CE: Bhadrā, 1.211.14) · Bhīma ki khushi nahi (*2054) · **Subhadrā raas nahi leti** (App. I 114–115; CE: Arjuna use balpoorvak rath par chadhaata hai, 1.212.7) · Balarāma ka "bhaaiyon sahit maarunga" nahi (*2063) · Balarāma pyaala nahi todta · "Śiva ko chhodkar" nahi (*2065).

@@ -55,17 +55,17 @@
 | LOC_FOREST_NIGHT | घना वन (रात्रि) | P1,P2 | a primeval forest at night, huge trees, moonlight, a clearing where the stars are visible | night; fire glow; moonlit |
 | LOC_EKACHAKRA | एकचक्रा नगरी | P1 | a small town of mud-walled houses; a poor brahmin's house with inner rooms and a courtyard; a town gate | day; dusk; night lamp; daybreak |
 | LOC_BAKA_FOREST | बक का वन | P1 | Baka's forest (*bakavana*, 1.152.17): a dark forest of great trees near Ekacakrā, where a man-eater lives; later its trees are torn up and broken (1.151.16, 20) | day |
-| LOC_GANGA_NIGHT | रात्रि में गंगा | P1 | the Gaṅgā at night: a lonely, lovely reach of the river, dark water, a forested bank (1.158.4, 13) | night; before dawn |
+| LOC_GANGA_NIGHT | रात्रि में गंगा | P1 | the Gaṅgā at night: a lonely, lovely reach of the river, dark water, a forested bank (1.158.4, 13); upstream at Gaṅgādvāra, where the river leaves the hills, a camp of brāhmaṇas with many agnihotra fires lit along the bank (1.206.6–10) | night; before dawn; Gaṅgādvāra, evening; Gaṅgādvāra, sunrise |
 | LOC_POTTER_HUT | कुम्हार की शाला | P1 | a potter's workshop (*śālā*, 1.176.6) with a wheel, clay pots, a hearth | day; afternoon; night |
 | LOC_KHANDAVAPRASTHA | खांडवप्रस्थ → इंद्रप्रस्थ | P1 | a dense, terrible forest (*ghoraṃ vanam*, 1.199.26), where a holy, auspicious site is cleared and measured (1.199.28), rising into Indraprastha: moats like the sea, a white wall covering the sky, gates like Garuḍa with both wings spread, gate-towers like Mandara, wide well-laid roads, white mansions, gardens, step-wells and lotus lakes (1.199.29–46) | day; the terrible forest; the measuring; the city rising; the finished city |
 | LOC_INDRAPRASTHA_HALL | पांडव-सभा (इंद्रप्रस्थ) | P1 | the Pāṇḍavas' first hall and armoury: timber, lamps, weapons on racks | day; night |
-| LOC_NAGA_PALACE | नागलोक — कौरव्य का प्रासाद | P1 | a palace of shell and wet stone beneath the river, filtered blue light | underwater-lit |
+| LOC_NAGA_PALACE | नागलोक — कौरव्य का प्रासाद | P1 | the nāga Kauravya's richly honoured house under the river (1.206.14), a palace of shell and wet stone in filtered blue light; a well-tended fire burning in it (1.206.14) | underwater-lit; night |
 | LOC_MANALURA | मणलूर | P1,P3 | an eastern-coast city of timber and shell beside the sea past the Mahendra hills | day |
-| LOC_TIRTHA_FORDS | पाँच तीर्थ | P1,P2 | five sacred river fords with crocodiles in the shallows | day |
+| LOC_TIRTHA_FORDS | पाँच तीर्थ | P1,P2 | five tīrthas on the southern sea, shunned by the ascetics (1.208.1–4): Agastya's, Saubhadra, Pauloma, Kāraṃdhama, Bhāradvāja's; crocodiles in the shallows (1.208.6) | day |
 | LOC_PRABHASA | प्रभास | P1,P3 | a wild western sea-shore with dunes and tall eraka reeds | day; drunken dusk |
-| LOC_RAIVATAKA | रैवतक पर्वत | P1 | a hill festival above Dvārakā: music, dancing Yādavas, a shrine | festival day |
-| LOC_DVARAKA_SUDHARMA | सुधर्मा सभा, द्वारका | P1 | the Yādava assembly hall: carved timber, sea light, wine and food | day |
-| LOC_DVARAKA_CITY | द्वारका नगरी | P2,P3 | a coastal city behind sea-walls, white-plastered houses | day; the sea swallowing the city |
+| LOC_RAIVATAKA | रैवतक पर्वत | P1 | Mount Raivataka above Dvārakā: mansions bright with gems all round the hill, lamp-trees everywhere, music, dancers and singers (1.211.3–4); Vṛṣṇi youths in gold-worked carriages (1.211.5); the road down to Dvārakā (1.212.7) | festival day |
+| LOC_DVARAKA_SUDHARMA | सुधर्मा सभा, द्वारका | P1 | the Sudharmā, the Yādava assembly hall: a great war-drum worked with river-gold (1.212.11); lion-thrones by the hundred, golden-limbed, richly covered, worked with gems and coral, blazing like fires (1.212.13–14); carved timber, sea light | day |
+| LOC_DVARAKA_CITY | द्वारका नगरी | P1,P2,P3 | a coastal city behind sea-walls, white-plastered houses | day; decorated for Arjuna (1.210.16–18); the wedding (1.213.12); the sea swallowing the city |
 | LOC_DVARAKA_CHAMBER | कृष्ण का शयनकक्ष | P2 | Kṛṣṇa's chamber: a bed with a seat at its head and space at its foot | dawn |
 | LOC_YAMUNA_GROVE | यमुना तट उपवन | P1 | a shady grove by the Yamunā on a hot afternoon | afternoon; the river darkening into a column of mist |
 | LOC_KHANDAVA | खांडव वन | P1 | an immense primeval forest of tangled trees, lakes and animals | burning dusk → night; Indra's storm; charcoal aftermath |

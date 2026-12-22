@@ -5,24 +5,24 @@ Source: `01_Cast_and_Look_Bible.md` · generator: `tools/mbx.py census`
 
 | | भाग १ | भाग २ | भाग ३ | **पूरी त्रयी (unique)** |
 |---|---|---|---|---|
-| Named characters / beings (on screen) | 88 | 65 | 77 | **147** |
+| Named characters / beings (on screen) | 87 | 65 | 77 | **146** |
 | …of which speaking (own voice ID) | 64 | 51 | 41 | **101** |
-| Looks (age + costume states) | 144 | 93 | 99 | **261** |
-| **Reference sheets to make** (group sheet = 1) | 136 | 89 | 93 | **244** |
+| Looks (age + costume states) | 143 | 93 | 99 | **260** |
+| **Reference sheets to make** (group sheet = 1) | 135 | 89 | 93 | **243** |
 | VFX design boards (no face sheet) | 1 | 2 | 0 | **2** |
 | Extras crowd-type sheets | 22 | 22 | 20 | **34** |
 | Creature / animal / emblem sheets | 16 | 10 | 18 | **29** |
 | Tier T1 characters | 18 | 18 | 18 | **18** |
 | Tier T2 characters | 32 | 30 | 33 | **52** |
-| Tier T3 characters | 38 | 17 | 26 | **77** |
+| Tier T3 characters | 37 | 17 | 26 | **76** |
 
-**Grand total reference images (characters + extras + creatures): 307** (+ 2 VFX design boards).
+**Grand total reference images (characters + extras + creatures): 306** (+ 2 VFX design boards).
 
 ## 2. Production order — sheets that must exist BEFORE each part starts
 
 | Part | New character sheets | Carried over from earlier parts |
 |---|---|---|
-| भाग १ — प्रतिज्ञा और सभा | **136** | 0 |
+| भाग १ — प्रतिज्ञा और सभा | **135** | 0 |
 | भाग २ — वन और शंख | **59** | 30 |
 | भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | **49** | 44 |
 
@@ -30,7 +30,7 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 
 ## 3. Part-wise cast list (CHAR → looks used in that part)
 
-### भाग १ — प्रतिज्ञा और सभा — 88 characters · 144 looks · 136 sheets
+### भाग १ — प्रतिज्ञा और सभा — 87 characters · 143 looks · 135 sheets
 
 | Tier | CHAR | नाम | Looks in this part | Voice |
 |---|---|---|---|---|
@@ -107,7 +107,6 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T3 | `CH_BRAHMIN_OLD` | वृद्ध ब्राह्मण (स्वयंवर) | `BRO_A` | VOX_U10 |
 | T3 | `CH_BRAHMIN_YOUNG` | युवा ब्राह्मण (स्वयंवर) | `BRY_A` | VOX_U11 |
 | T3 | `CH_BRAHMIN_ROBBED` | लुटा हुआ ब्राह्मण | `BRB_A` | VOX_U12 |
-| T3 | `CH_KAURAVYA` | कौरव्य (नागराज) | `KRV_A` | — |
 | T3 | `CH_CHITRAVAHANA` | चित्रवाहन | `CTV_A` | VOX_U13 |
 | T3 | `CH_VARGA` | वर्गा (अप्सरा) | `VRG_A` | — |
 | T3 | `CH_JARA_RAKSHASI` | जरा (राक्षसी) | `JRK_A` | — |
@@ -1286,7 +1285,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 
 **BAL_A · Yuvā · age ~28 · P1**
 ```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: giant man with white-radiant fair skin, huge shoulders, broad face, quick temper; dark-blue garments, plough-weapon (hala), gold armlets. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: giant man with white-radiant fair skin, huge shoulders, broad face, quick temper; dark-blue garments (*nīlavāsā*, 1.212.20), a forest-flower garland (*vanamālī*, 1.212.20), plough-weapon (hala), gold armlets. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 **BAL_B · Mature · age ~52 · P2, P3**
@@ -1356,15 +1355,6 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: Nāga princess: dusky luminous skin with a faint scale-like sheen at the shoulders, dark wet hair, serpentine grace; same palette, matronly. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; snake tail, green skin.
-```
-</details>
-
-<details><summary><b>CH_KAURAVYA</b> — कौरव्य (नागराज) (T3, 1 looks)</summary>
-
-**KRV_A · — · age old · P1**
-```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: old Nāga king, heavy-lidded eyes; pearl-and-shell regalia. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
-Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 </details>
 

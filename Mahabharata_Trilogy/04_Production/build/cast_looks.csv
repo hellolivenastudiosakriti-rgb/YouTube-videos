@@ -155,7 +155,7 @@ PRS_A,CH_PRISHATI,पृषती (द्रुपद की रानी),Rāj�
 DHM_A,CH_DHAUMYA,धौम्य,—,~50,P1 P2 P3,full,"P1C05, P1C07, P2C01–P2C04, P3C09",VOX_35,"calm family priest, round face, grey beard; white cotton, sacred thread, kuśa grass in hand",—
 ANG_A,CH_ANGARAPARNA,अंगारपर्ण (गंधर्व),—,ageless,P1,group:GRP_GANDHARVA,P1C05,VOX_U09,"proud and jealous gandharva king (*mānī cerṣyuḥ*, 1.158.12), Kubera's dear friend; handsome [DESIGN]; garlands in his hair [CE 1.158.30], a great bow [CE 1.158.6]; silver-edged silks [DESIGN]",—
 KMB_A,CH_KUMBHINASI,कुम्भीनसी,—,ageless,P1,group:GRP_GANDHARVA,P1C05,VOX_U52,"gandharva wife, pleading eyes [DESIGN]; pale silks",—
-BAL_A,CH_BALARAMA,बलराम,Yuvā,~28,P1,full,P1C05,VOX_71,"giant man with white-radiant fair skin, huge shoulders, broad face, quick temper; dark-blue garments, plough-weapon (hala), gold armlets",—
+BAL_A,CH_BALARAMA,बलराम,Yuvā,~28,P1,full,P1C05,VOX_71,"giant man with white-radiant fair skin, huge shoulders, broad face, quick temper; dark-blue garments (*nīlavāsā*, 1.212.20), a forest-flower garland (*vanamālī*, 1.212.20), plough-weapon (hala), gold armlets",—
 BAL_B,CH_BALARAMA,बलराम,Mature,~52,P2 P3,full,"P2C07–P2C08, P3C07",VOX_71,"giant man with white-radiant fair skin, huge shoulders, broad face, quick temper; dark-blue garments, plough-weapon, white streaks in the hair",—
 BAL_C,CH_BALARAMA,बलराम,Vṛddha (Prabhāsa),~87,P3,single,P3C10,VOX_71,"giant man with white-radiant fair skin, huge shoulders, broad face, quick temper; white hair, dark-blue garment, sitting under a tree",—
 SHL_A,CH_SHALYA,शल्य,—,~40,P1,single,P1C05,VOX_36,"big proud king of Madra, fair, thick moustache, sardonic mouth; royal armour",—
@@ -166,7 +166,6 @@ NRD_A,CH_NARADA,नारद,—,ageless,P1 P3,full,"P1C05–P1C07, P3C08–P3C1
 BRB_A,CH_BRAHMIN_ROBBED,लुटा हुआ ब्राह्मण,—,~65,P1,single,P1C05,VOX_U12,wailing old brahmin; torn white cotton,—
 ULP_A,CH_ULUPI,उलूपी,Yuvatī,~20,P1,full,P1C05,VOX_38,"Nāga princess: dusky luminous skin with a faint scale-like sheen at the shoulders, dark wet hair, serpentine grace; river-green silk, pearl and shell ornaments, wet hair","snake tail, green skin"
 ULP_B,CH_ULUPI,उलूपी,Mātā,~45,P3,single,P3C09,VOX_38,"Nāga princess: dusky luminous skin with a faint scale-like sheen at the shoulders, dark wet hair, serpentine grace; same palette, matronly","snake tail, green skin"
-KRV_A,CH_KAURAVYA,कौरव्य (नागराज),—,old,P1,single,P1C05,—,"old Nāga king, heavy-lidded eyes; pearl-and-shell regalia",—
 CTV_A,CH_CHITRAVAHANA,चित्रवाहन,—,~55,P1,single,P1C05,VOX_U13,dignified eastern king; eastern-coast silk,—
 CTR_A,CH_CHITRANGADAA,चित्रांगदा,Yuvatī,~20,P1,single,P1C05,—,"warrior-princess of Maṇalūra, dark, strong-limbed, frank eyes; eastern-coast silk, shell ornaments",—
 CTR_B,CH_CHITRANGADAA,चित्रांगदा,Mātā,~45,P3,single,P3C09,—,"warrior-princess of Maṇalūra, dark, strong-limbed, frank eyes; matronly, same palette",—
