@@ -197,54 +197,68 @@ VA-29-04 · Title · TAG · CE ref
 - Film: B05.7.
 
 **VA-02-09 · "Where is Dharmarāja going?"; to Dvaitavana** · `MAIN` (short) · CE 3.24–3.25
-- Yudhiṣṭhira gives gifts. Twenty armed servants lead; Indrasena follows with Draupadī's clothes, nurses and maids (3.24.3–4).
-- Lines (CE): the people of Kurujāṅgala: "Hā nātha, hā dharma… where is Dharmarāja going, leaving the city he built?" (3.24.8–12). Arjuna answers them (3.24.13–14).
+- Yudhiṣṭhira gives gifts. Twenty armed servants go behind (*jaghanyam*, 3.24.3); Indrasena too, with Draupadī's clothes, nurses and maids (3.24.4).
+- Lines (CE): the people of Kurujāṅgala: "Hā nātha, hā dharma… where is Dharmarāja going, leaving the city he built?" (3.24.8–12). Arjuna answers them: "Having lived out this stay in the forests, the king will take away his enemies' glory" (3.24.13–14).
 - Arjuna proposes Dvaitavana lake (3.25.10–11); Yudhiṣṭhira agrees. Sāla, tāla, mango, kadamba; elephants; siddhas. They settle under a great flowering tree (3.25.24–26).
+- Film: B06.1–B06.2.
 
 **VA-02-10 · Mārkaṇḍeya smiles** · `MAIN` (short) · CE 3.26
 - Lines (CE): Mārkaṇḍeya, smiling at Draupadī and the brothers: "I remember Rāma Dāśarathi, whom I saw on Ṛṣyamūka, living in the forest by his father's command" (3.26.5–9). Refrain: "No one should do adharma thinking 'I am strong'" (3.26.10–15). "You will take back your fortune from the Kauravas" (3.26.17).
+- ⚠ Not CE: Yudhiṣṭhira worships him, "glowing like a blazing fire" (*0093).
+- Film: B06.2 (3.26.7cd, 10d spoken).
 
 **VA-02-11 · Dvaitavana full of brāhmaṇas** · `MENTION` · CE 3.27
 - Dvaitavana fills with brāhmaṇas, the sound of the Veda and of bowstrings (3.27.1–4).
 - Lines (CE): Baka Dālbhya: brahman and kṣatra together burn enemies; keep brāhmaṇas with you (3.27.10–20). Sages listed: Dvaipāyana, Nārada, Jāmadagnya and others.
+- Film: B06.2, one image (3.27.1–4); Baka's teaching in the OTT version.
 
 **VA-02-12 · Draupadī: "Why does your anger not grow?"** · `MAIN` · CE 3.28
 - Evening. Lines (CE): Draupadī: "Duryodhana has an iron heart; only four shed no tears when you left — Duryodhana, Karṇa, Śakuni, Duḥśāsana (3.28.7–8)." The bed and the ivory throne against the kuśa mat; sandal-paste against mud; gold dishes to thousands of brāhmaṇas (3.28.10–16).
 - Refrain: "Seeing Bhīma / Arjuna / Nakula / Sahadeva / me in the forest, why does your anger not grow?" (3.28.19–32). "A kṣatriya without anger is no kṣatriya" (3.28.34).
+- Film: B06.3 (3.28.7–8, 19 spoken).
 
 **VA-02-13 · Prahlāda's teaching to Bali** · `MAIN` (told by Draupadī) · CE 3.29
 - Lines (CE): Draupadī tells Prahlāda's teaching to Bali: neither forgiveness nor force always; the times for forgiveness (a first offence, ignorance, a past benefactor) and the times for force (3.29.6–32). "Now is the time for force against the greedy Dhārtarāṣṭras" (3.29.33–35).
+- Film: B06.3 (3.29.34 spoken).
 
 **VA-02-14 · Yudhiṣṭhira: forgiveness** · `MAIN` · CE 3.30
-- Lines (CE): Yudhiṣṭhira: anger destroys; forgiveness sustains creatures; Kāśyapa's verses, "forgiveness is dharma, sacrifice, Veda… truth" (3.30.35–44). "Bhīṣma, Vidura, Kṛpa, Saṃjaya, Somadatta, Yuyutsu, Aśvatthāman and Vyāsa all speak for peace — Dhṛtarāṣṭra will give back the kingdom, or perish from greed" (3.30.45–47). "This terrible time was certain to come" (3.30.48).
+- Lines (CE): Yudhiṣṭhira: anger destroys; forgiveness sustains creatures; Kāśyapa's verses, "forgiveness is dharma, sacrifice, Veda… truth" (3.30.35–44). "How could one like me give up such forgiveness?" (3.30.40). "Bhīṣma; the ācārya and Vidura; Kṛpa and Saṃjaya; Somadatta, Yuyutsu and Aśvatthāman; and Vyāsa all speak for peace — Dhṛtarāṣṭra will give back the kingdom, or perish from greed" (3.30.45–47). "This terrible time was certain to come" (3.30.48).
 - ⚠ Not CE: Yudhiṣṭhira "smiling" as he begins (*0101); Kṛṣṇa among the peace-speakers (*0104).
+- Film: B06.3 (3.30.36ab, 40ab spoken).
 
 **VA-02-15 · Draupadī: "The Ordainer plays with us like toys"** · `MAIN` · CE 3.31
 - Lines (CE): Draupadī: "Homage to Dhātṛ and Vidhātṛ, who confused your mind" (3.31.1). "You would give up us and your brothers, but never dharma" (3.31.6). "Dharma protects the king who protects it — I don't see it protecting you" (3.31.7).
 - Lines (CE): the Lord moves beings like a wooden doll (3.31.22), like a bird on a string, a bull with a nose-rope (3.31.24–25); "the Ordainer plays with creatures like a child with toys" (3.31.36); "I blame the Ordainer, who sees unevenly" (3.31.39); "if the deed follows the doer, the Lord is stained by it; if not, power alone is the cause, and I grieve for the weak" (3.31.41–42).
+- Film: B06.4 (3.31.7, 36cd spoken).
 
-**VA-02-16 · Yudhiṣṭhira: "I do not trade in dharma"** · `MAIN` · CE 3.32
-- Lines (CE): Yudhiṣṭhira: "You speak like an unbeliever. I do not trade in dharma for its fruit (3.32.2–4). One who doubts dharma goes to animal births; dharma is the only boat to heaven (3.32.22). Remember your own birth from the altar, and Dhṛṣṭadyumna's (3.32.30). Do not blame the Lord" (3.32.39–40).
+**VA-02-16 · Yudhiṣṭhira: "I do not seek the fruit of dharma"** · `MAIN` · CE 3.32
+- Lines (CE): Yudhiṣṭhira: "You speak like an unbeliever. I do not go about seeking the fruit of dharma; I give because it should be given, I sacrifice because it should be done (3.32.2–4). One who doubts dharma goes to animal births; dharma is the only boat to heaven (3.32.22). Remember your own birth from the altar, and Dhṛṣṭadyumna's (3.32.30). Do not blame the Lord" (3.32.39–40). His first witness is Mārkaṇḍeya, who has just left (3.32.10).
+- ⚠ Not CE: "a trader in dharma is the lowest" (*0111): the source of the popular "I do not trade in dharma".
+- Film: B06.4 (3.32.2 spoken).
 
 **VA-02-17 · Draupadī: "Act"** · `MAIN` · CE 3.33
 - Lines (CE): Draupadī: "I do not despise dharma or the Lord; I am in pain, I lament" (3.33.1–2). On action against fate, chance and nature: "act; only the immovable live without acting" (3.33.3); "the farmer ploughs and sows, then the rain decides" (3.33.44–45). "A learned brāhmaṇa taught my brothers Bṛhaspati's policy in my father's house; I heard it sitting on my father's lap" (3.33.56–58).
-- Film: the CE gives Draupadī the education and the argument. Keep both.
+- Film: the CE gives Draupadī the education and the argument. Keep both. B06.4 (3.33.3, 44 spoken). She heard it on her father's lap, but she was born grown (1.155): no child Draupadī on screen.
 
 **VA-02-18 · Bhīma: "Jackals took it from lions"** · `MAIN` · CE 3.34
 - Lines (CE): Bhīma: "The kingdom was taken by a jackal from lions (3.34.4). We let them live because of your scripture (3.34.10). Is this the life of a eunuch, out of despair? (3.34.13)" Dharma, artha and kāma in balance (3.34.38–41). "Begging is not for a kṣatriya" (3.34.50). "Take your chariot today and go to Hāstinapura" (3.34.80–85).
+- Film: B06.5 (3.34.4 spoken).
 
 **VA-02-19 · Yudhiṣṭhira: "It is my fault"** · `MAIN` · CE 3.35
 - Lines (CE): Yudhiṣṭhira: "It is my fault; I wanted to win Dhṛtarāṣṭra's son's kingdom; Śakuni the mountaineer cheated" (3.35.2–3). He repeats the pact of the second game (3.35.7–11).
 - Lines (CE): "When you grabbed the iron bar in the hall to burn his arms and Phalguna stopped you, what harm would it have done then?" (3.35.15). "I saw Yājñasenī dragged and let it go" (3.35.17). "Wait for the time, as the sower waits for the fruit" (3.35.18). "I choose dharma above immortality and life; kingdom, sons, fame, wealth are not a sixteenth of truth" (3.35.21).
+- Film: B06.5 (3.35.15, 18cd spoken). The iron bar and the arms: 2.61.6–8 (A33).
 
 **VA-02-20 · Bhīma: "Count the months as years"** · `MAIN` · CE 3.36
 - Lines (CE): Bhīma: "You treat time as if you were immortal (3.36.2–6). I cannot sleep from anger; Arjuna lies like a lion in a den (3.36.11–12). You are a compassionate brāhmaṇa — how were you born a kṣatriya? (3.36.19) How can we hide — Arjuna like a white elephant, Draupadī so famous, me whom everyone knows? (3.36.23–27) We have lived thirteen months in the forest — count them as thirteen years; a month can stand for a year, as pūtika for soma" (3.36.31–32).
+- Film: B06.5 (3.36.31 spoken).
 
 **VA-02-21 · "I cannot sleep for the sūta's son"; Vyāsa's knowledge** · `MAIN` · CE 3.37
 - Lines (CE): Yudhiṣṭhira: "Rash deeds fail. Bhūriśravas, Śala, Jalasaṃdha, Bhīṣma, Droṇa, Karṇa, Aśvatthāman and the Dhārtarāṣṭras are all trained; Bhīṣma, Droṇa and Kṛpa will die for the king's bread (3.37.13–14). Karṇa, tireless, master of all weapons, in impenetrable armour (3.37.16) — I cannot sleep thinking of the sūta's son's speed, beyond all archers" (3.37.18). Bhīma falls silent.
 - Lines (CE): Vyāsa arrives: "I know your fear of Bhīṣma, Droṇa, Kṛpa, Karṇa and Aśvatthāman." He gives Yudhiṣṭhira the Pratismṛti knowledge, for Arjuna to obtain weapons from Indra, Rudra, Varuṇa, Kubera and Yama. "Move to another forest — a long stay in one place upsets the ascetics and depletes deer and plants" (3.37.20–35).
 - They move back to Kāmyaka on the Sarasvatī (3.37.37–39) and hunt with clean arrows (3.37.41).
-- Film: the CE pays off AD-16-02 (Yudhiṣṭhira's silent fear of Karṇa).
+- ⚠ Not CE: Duryodhana and Duḥśāsana added to the fears Vyāsa names (*0137).
+- Film: the CE pays off AD-16-02 (Yudhiṣṭhira's silent fear of Karṇa). B06.5 (3.37.18 spoken); B06.6 (Vyāsa, 3.37.23–24ab spoken).
 
 ---
 

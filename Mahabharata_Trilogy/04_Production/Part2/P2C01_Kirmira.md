@@ -1,6 +1,6 @@
-# P2C01 · किर्मीर — भाग २, अध्याय १ (≈0:00 – 18:35)
+# P2C01 · किर्मीर — भाग २, अध्याय १ (≈0:00 – 18:45)
 **Logline:** Van ki pehli raat ek rākṣas raasta rokta hai. Sūrya bhojan ka vardaan deta hai. Hastinapura mein Vidura nikaala jaata hai aur Duryodhana apni jaangh par haath maar kar ek aur shaap kama leta hai. Aur van mein Kṛṣṇa aate hain — Draupadī ke aansuon ke saamne ek vachan dene.
-**Chapter hook (end):** Dvaitavana ki shaam — Draupadī Yudhiṣṭhira ki or mudti hai: *"tumhe krodh kyon nahi aata?"*
+**Chapter hook (end):** Dvaitavana: Veda ka swar aur Pāṇḍavon ki pratyanchaon ki tankaar ek saath (3.27.4) — aur shaam utar rahi hai.
 
 ---
 
@@ -528,23 +528,46 @@
 
 ---
 
-## P2C01S25 · EXT. DVAITAVANA LAKE — EVENING (CHAPTER HOOK) · ⏱ 0:35
-- **LOC:** LOC_DVAITAVANA (evening)
-- **CAST:** DRP_D, YUD_E
-- **CE:** 3.28.1–3
-- **HOOK:** (chapter end) Mahakāvya ki sabse badi bahas shuru hone wali hai.
-- **MUSIC:** — (silence)
+## P2C01S25 · EXT. KĀMYAKA — DAY — "WHERE IS THE KING OF DHARMA GOING?" · ⏱ 0:25
+- **LOC:** LOC_KAMYAKA (day)
+- **CAST:** YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D, DHM_A, IDS_A, X_SERVANT, X_MAID, X_CITIZEN, X_BRAHMIN
+- **CE:** 3.24.1–16; 3.25.1–12 (gifts; twenty servants and Indrasena behind 3.24.3–4; "hā nātha, hā dharma… where is the King of Dharma going?" 3.24.8–12; Arjuna: "the king will take away his enemies' glory" 3.24.13; Arjuna names Dvaitavana lake 3.25.10–11)
+- **HOOK:** Log rote hain: "धर्मराज कहाँ जा रहे हैं?"
+- **MUSIC:** THM_VAN
+- **SFX:** SFX_CHARIOT_ROLL
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | DRP_D, YUD_E | wide, bark huts by a lake at dusk | Draupadī walks up to Yudhiṣṭhira | — | crickets |
-| 02 | 8 | F2V | DRP_D | MCU | — | L01 | — |
+| 01 | 6 | T2V | YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D, DHM_A, IDS_A, X_SERVANT, X_MAID | wide: costly chariots leave the forest; armed servants with bows and armour behind; Indrasena's chariot last, with Draupadī's clothes and maids | (3.24.1–7) | — | SFX_CHARIOT_ROLL |
+| 02 | 6×2 | ING | X_CITIZEN, X_BRAHMIN, YUD_E | the crowd closes round the king, faces wet with tears | (3.24.8–12) | L01 | — |
+| 03 | 7 | F2V | ARJ_E | MS, raised voice, to the crowd | (3.24.13–16; 3.25.1–12) | L02 | — |
 
 **DIALOGUE**
-- L01 · DRP_D · VOX_12 · [quiet, dangerous] तुम्हें वन में देखकर भी… तुम्हारा क्रोध क्यों नहीं बढ़ता, राजन्? {CE 3.28.19–27}
+- L01 · X_CITIZEN · VOX_CROWD · [many voices, crying out] कुरुओं में श्रेष्ठ, प्रजा के स्वामी, जैसे पिता पुत्रों को छोड़ दे, वैसे हमें छोड़कर, इन नगरवासियों और सारे देशवासियों को त्यागकर, धर्मराज कहाँ जा रहे हैं? {CE 3.24.9}
+- L02 · ARJ_E · VOX_07 · [raised, steady] वनों में यह वास पूरा करके राजा शत्रुओं का यश ले लेंगे। {CE 3.24.13cd}
+
+---
+
+## P2C01S26 · EXT. DVAITAVANA — DAY — MĀRKAṆḌEYA SMILES · ⏱ 0:20
+- **LOC:** LOC_DVAITAVANA (day → dusk)
+- **CAST:** YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D, DHM_A, MRK_A, X_BRAHMIN, X_RISHI
+- **CE:** 3.25.13–26; 3.26; 3.27 (the lake, trees in flower at the end of the hot season, elephants 3.25.17–19; the great flowering tree 3.25.24–26; Mārkaṇḍeya smiles: "I remember Rāma Dāśarathi… one should not do adharma thinking 'I am strong'" 3.26.5–10; the Veda and the bowstrings 3.27.1–4. NOT CE: *0093)
+- **HOOK:** (chapter end) Veda ka swar aur pratyanchaon ki tankaar, ek saath (3.27.4); aur shaam aa rahi hai.
+- **MUSIC:** THM_VAN
+- **SFX:** SFX_AMB_FOREST_DAY, SFX_AMB_VEDA_BOW
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 5 | T2V | X_BRAHMIN, X_RISHI, YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D | wide: Dvaitavana lake, trees in flower, a herd of elephants; the five settle under a great flowering tree hung with creepers | (3.25.13–26) | — | SFX_AMB_FOREST_DAY |
+| 02 | 5×2 | F2V | MRK_A | MCU: an ancient seer smiling among the ascetics | (3.26.1–18) | L01 | — |
+| 03 | 5 | T2V | X_BRAHMIN, ARJ_E, BHM_E | the lake at dusk: the Veda recited on one bank, bowstrings thrumming on the other | (3.27.1–25) | — | SFX_AMB_VEDA_BOW |
+
+**DIALOGUE**
+- L01 · MRK_A · VOX_U55 · [gentle, smiling] आज तुम्हारी विपदा देखकर मुझे सत्यव्रती दाशरथि राम याद आते हैं। … 'मैं बलवान हूँ', यह सोचकर कोई अधर्म न करे। {CE 3.26.7cd, 10d}
 
 ---
 ### P2C01 — NOT-CE guardrails
+* **Dvaitavana, Mārkaṇḍeya (S25–S26):** saari lines CE ki (3.24–3.27, B06 screenplay). Bees sevak aur Indrasena **peechhe** chalte hain (*jaghanyam*, 3.24.3–4). Mārkaṇḍeya ka "aag jaisa chamakna" aur Yudhiṣṭhira ki pooja (*0093) CE nahi. Draupadī ki bahas ab poori `P2C02` mein; purana S25 ka hook hata diya.
 * **Kṛṣṇa, Draupadī, Saubha, bidaai (S18–S24):** saari lines CE ki (3.13–3.14, 3.22–3.23, B05 screenplay). "Chaar kaaranon se raksha" (*0066), Arjuna ka "mat ro" (*0070) aur "Mādrī ka beta Śakuni ko maarega" (*0071) CE nahi. Saubha "lohe ka" nahi aur samudra mein nahi girta: aakaash ka nagar, Meru ki choti jaisa (3.16.3; 3.23.39), "Tripura ki tarah" girta hai (3.23.34). Saubha ka Śālva naya look `SBP_A`. Abhimanyu aur Draupadī ke bete bachche (naye looks, [DESIGN]).
 * **Kirmīra, Vidura ki zubaani (S13–S17):** saari lines CE ki (3.12, B04 screenplay). Baarish nahi: aadhi raat, tez hawa, dhool se taare chhupe (3.12.4, 13). Kirmīra unhe pehchaanta nahi tha (3.12.14). Raat mein sirf paanch bhai, Kṛṣṇā aur Dhaumya. Purani CREATIVE line "बारह वर्ष… ऐसे ही कटेंगे" hata di. 3.12.68 "Dvaitavana" vs 3.12.70–72 "usi van mein": CE ki gaanth, screen par jagah ka naam nahi. Star passages *0039–*0041 nahi.
 * **Vidura, Karṇa, Vyāsa, Maitreya (S07–S12):** saari lines CE ki (3.5–3.11, B03 screenplay). Raja ka girna sabhā ke dwaar par, raajaaon ke saamne (3.7.2), raat nahi. Karṇa ki yojana (3.8) aur Vyāsa (3.9–3.10) ab film mein. Maitreya ke samay sirf raja, beta aur Vidura (3.11.7, 38): Karṇa/Śakuni/darbaari nahi. Duryodhana ki "vish, phaansi…" apni maut ki baat (3.8.5–6). Dhṛtarāṣṭra aur Duryodhana A36 wale looks (DHR_B, DUR_C). Star passages *0024–*0038 nahi.

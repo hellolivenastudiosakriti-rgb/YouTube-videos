@@ -111,6 +111,8 @@
 | CH_BAKA | बक | T3 | huge of body, great of speed, as if splitting the earth as he comes; his brow knit in three furrows; biting his lip (1.151.4); in death like a mountain peak (1.152.9) | red eyes, red beard and hair, a mouth split to the ears, spike ears (*1648) | "mahākāyo mahāvego dārayann iva medinīm" 1.151.4; "adrikūṭasadṛśam" 1.152.9 | VOX_55 |
 | CH_KIRMIRA | किर्मीर | T3 | Baka's brother: eyes like coals, arms like tree trunks | — | 3.11–12 | VOX_56 |
 | CH_MAITREYA | मैत्रेय | T3 | stern elder sage | — | 3.10–11 | VOX_U21 |
+| CH_MARKANDEYA | मार्कंडेय | T3 | an ancient ṛṣi (*ṛṣiḥ purāṇaḥ*), of fierce, abundant splendour (*tīvrasamṛddhatejāḥ*, 3.26.4); old, of many thousands of years (*vṛddhaṁ bahuvarṣasahasriṇam*, 3.180.40) | — | 3.26.4–18; 3.32.10; 3.180.39– | VOX_U55 |
+| CH_INDRASENA | इंद्रसेन | T3 | Yudhiṣṭhira's man, who follows by chariot with Draupadī's clothes, nurses and maids (3.24.4) [DESIGN: face] | — | 3.24.4 | — |
 | CH_INDRA | इंद्र | T2 | regal powerful god-king, golden-fair skin, curled black beard, calm ancient eyes | thousand eyes on body, glow | 3.38; 3.42; 3.294; 17.3 | VOX_44 |
 | CH_SHIVA | शिव | T2 | immense ageless being: as hunter, radiant like a golden tree; revealed, a calm ancient face, ash-pale skin, matted locks piled high | blue skin, glowing third eye, neon | "kairātaṁ veṣam āsthāya kāñcanadrumasaṁnibham" 3.40.2 | VOX_45 |
 | CH_UMA | उमा | T3 | goddess in hunter-woman guise, golden, serene | — | "devyā sahomayā … samānavrataveṣayā" 3.40.4 | — |
@@ -272,6 +274,7 @@
 | DRO_D | CH_DRONA | War (85) | 84–85 | P2,P3 | full | P2C06, P2C08, P3C01, P3C03–P3C05, P3C10 | grey-white hair down to the ears, dark skin, armour over white cotton; banner of a golden altar with a black deerskin; red horses |
 | VYA_A | CH_VYASA | Niyoga | ~30 | P1 | full | P1C02 | matted tawny hair piled high, rough tawny beard, bark-cloth lower garment, dark skin (kṛṣṇa, 1.99.14; 1.100.5) |
 | VYA_B | CH_VYASA | Maharṣi | ageless | P1,P2,P3 | full | P1C01–P1C02, P1C05–P1C06, P2C01–P2C02, P3C01, P3C07–P3C10 | tawny matted locks streaked with white, long tawny-white beard, bark cloth and black deerskin, wooden water-pot, barefoot |
+| MRK_A | CH_MARKANDEYA | — | ancient | P2 | full | P2C01 | a very old ṛṣi of great splendour (3.26.4; 3.180.40); [DESIGN: white matted hair and beard, bark cloth, staff] |
 | SNJ_A | CH_SANJAYA | Sūta (court) | 50–62 | P1,P2 | full | P1C07, P2C01, P2C07 | white cotton, upper cloth, no weapon |
 | SNJ_B | CH_SANJAYA | Divya-dṛṣṭi narrator | ~63 | P3 | full | P3C01, P3C03, P3C07–P3C10 | same garments, battlefield dust on face and shoulders, eyes that have seen too much |
 | JAN_A | CH_JANAMEJAYA | Dīkṣita | ~25 | P1,P3 | full | P1C01, P3C10 | black antelope-skin upper wrap, plain white lower cloth, sacred thread, ash on the forehead |
@@ -449,6 +452,7 @@
 | VSD_A | CH_VASUDEVA | Māyā | old | P2 | single | P2C01 | an old king falling through the sky: turban loosened and slipping, garment and hair scattered (3.22.24), arms and legs spread like a falling bird (3.22.27) |
 | SBP_A | CH_SHALVA_SAUBHA | — | ~40 | P2 | single | P2C01 | a king in armour on his flying city, a heavy mace (3.23.36) [DESIGN: armour] |
 | DRK_A | CH_DARUKA | — | ~45 | P1,P2,P3 | single | P1C06, P2C01, P3C07, P3C10 | Yādava charioteer's short cotton tunic, leather wrist-guards, a whip |
+| IDS_A | CH_INDRASENA | — | ~30 | P2 | single | P2C01 | a royal servant on a chariot, short cotton tunic [DESIGN] |
 | KLR_A | CH_KALARATRI | — | ageless | P3 | full | P3C08 | red garlands and red unguent, red garments, a noose in one hand; men, horses and elephants bound in her nooses, the dead led behind her with loosened hair |
 
 ---

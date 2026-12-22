@@ -291,13 +291,13 @@ How to read a note:
   - Saubha: the CE has a city in the sky shaped like Meru's peak (3.16.3; 3.23.39), not an "iron" city falling into the sea. Saubha's Śālva gets his own look (SBP_A).
   - New looks for the departure: the boy Abhimanyu (ABH_B), Subhadrā (SUB_D), Draupadī's five sons as children (GRP_UPAPANDAVA_BALA), Dhṛṣṭaketu (DKT_A), Kareṇuvatī (KRV_A); Vasudeva in the illusion (VSD_A).
   - The five sons' names differ between 3.13.65–66, 1.213 and 3.224: a CE knot; not spoken.
-  - Production `P2C01`: old S18–S19 (5:30) become S18–S24 (5:00). The chapter is now ≈0:00 – 18:35; Dvaitavana is S25.
+  - Production `P2C01`: old S18–S19 (5:30) become S18–S24 (5:00). The chapter was then ≈0:00 – 18:35; Dvaitavana was S25.
 - **Screenplay:** `../03_Screenplays/1B/B05_Mera_Vachan.md` (v1, 22 Dec).
 
 **B06 · Dvaitavana: anger and forgiveness (0:18–0:22)**
 - **QUIET@18:** the people of Kurujāṅgala: "Hā nātha… where is Dharmarāja going?" (3.24.8–12). Dvaitavana lake; they settle under a great flowering tree (3.25.24–26). Mārkaṇḍeya smiles: "I remember Rāma Dāśarathi" (3.26.5–9). A caption for VA-02-11: the sound of the Veda and of bowstrings (3.27.1–4).
 - **HOOK@19 · Draupadī, by the evening fire:** "only four shed no tears when you left" (3.28.7–8). The refrain: "why does your anger not grow?" (3.28.19–32). Prahlāda's teaching in one line: "Now is the time for force" (3.29). Yudhiṣṭhira: "forgiveness is dharma… truth" (3.30.35–44).
-- **HOOK@20:** Draupadī: "the Ordainer plays with creatures like a child with toys" (3.31.36). Yudhiṣṭhira: "I do not trade in dharma for its fruit" (3.32.2–4). Draupadī: "act; only the immovable live without acting" (3.33.3); "the farmer ploughs and sows, then the rain decides" (3.33.44–45).
+- **HOOK@20:** Draupadī: "the Ordainer plays with creatures like a child with toys" (3.31.36). Yudhiṣṭhira: "I do not seek the fruit of dharma" (3.32.2–4). Draupadī: "act; only the immovable live without acting" (3.33.3); "the farmer ploughs and sows, then the rain decides" (3.33.44–45).
 - **TURN@21:**
   - Bhīma: "a jackal from lions" (3.34.4);
   - Yudhiṣṭhira: "It is my fault" (3.35.2–3), and "When you grabbed the iron bar in the hall… and Phalguna stopped you" (3.35.15);
@@ -305,6 +305,16 @@ How to read a note:
   - Yudhiṣṭhira: "I cannot sleep for the sūta's son" (3.37.16–18). Vyāsa comes and gives him the knowledge for Arjuna (VA-02-21).
 - **[BRIDGE]:** one evening and one fire for the whole argument. Each speaker gets one or two CE lines.
 - **Note:** the CE gives Draupadī both the education and the argument (3.33.56–58). Keep both.
+- **Notes from the screenplay (22 Dec):**
+  - Six scenes, 4:00. 18 spoken lines, 71 pādas checked. No [BRIDGE].
+  - One evening for the whole argument is the CE's own: it begins *sāyāhne* (3.28.1) and Vyāsa comes "while the two were talking" (3.37.20). The fire is [DESIGN] light.
+  - "I do not trade in dharma" comes from *0111 ("a trader in dharma"); the CE line is "I do not seek the fruit of dharma" (3.32.2). Card title fixed.
+  - The peace-speakers (3.30.45–46) include the ācārya (with Vidura); no Kṛṣṇa (*0104). Card fixed.
+  - The twenty servants go behind (*jaghanyam*, 3.24.3), not in front. Card fixed.
+  - No child Draupadī for "on my father's lap" (3.33.58): she was born grown (1.155).
+  - New look MRK_A (Mārkaṇḍeya, 3.26.4; 3.180.40) and voice VOX_U55; IDS_A (Indrasena).
+  - Production: `P2C01` S25 (0:35) becomes S25–S26 (0:45); `P2C02` S01–S02 (5:45) become S01–S04 (3:15). `P2C01` is now ≈0:00 – 18:45; `P2C02` ≈18:45 – 35:00, and Arjuna's farewell is `P2C02` S05.
+- **Screenplay:** `../03_Screenplays/1B/B06_Krodh_Aur_Kshama.md` (v1, 22 Dec).
 
 ### Act II · Weapons and wonders (0:22–1:07)
 

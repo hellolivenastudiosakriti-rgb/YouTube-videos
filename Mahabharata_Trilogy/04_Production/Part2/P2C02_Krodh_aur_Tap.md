@@ -1,60 +1,106 @@
-# P2C02 · क्रोध और तप — भाग २, अध्याय २ (≈18:35 – 37:20)
+# P2C02 · क्रोध और तप — भाग २, अध्याय २ (≈18:45 – 35:00)
 **Logline:** Ek jheel ke kinare mahākāvya ki sabse badi bahas — krodh ya kshamā? Phir Arjuna akela Himālaya jaata hai, ek boodhe tapasvi ka imtihaan paas karta hai, aur ek shikari se haar jaata hai… jo Śiva nikalta hai.
 **Chapter hook (end):** Baadal phatte hain — Indra ka rath barf par utarta hai.
 
 ---
 
-## P2C02S01 · EXT. DVAITAVANA LAKE — EVENING — THE GREAT ARGUMENT · ⏱ 4:30
+## P2C02S01 · EXT. DVAITAVANA LAKE — EVENING — "WHY DOES YOUR ANGER NOT GROW?" · ⏱ 0:55
 - **LOC:** LOC_DVAITAVANA (evening)
 - **CAST:** DRP_D, YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E
-- **CE:** 3.28–3.36 (refrain 3.28.19–27; Prahlāda's verse 3.29.6; the puppet 3.31.22; dharma without fruit 3.32.2–4; anger 3.30.1, 36; thirteen months 3.36.31–32)
-- **HOOK:** Courtroom drama — do camere, ek jheel, koi music nahi.
-- **MUSIC:** MUS_P2C02_A (SIL) → MUS_P2C02_B (one drone at the end)
-- **AMB:** SFX_AMB_FOREST_DAY (evening insects)
+- **CE:** 3.28–3.30 ("only four shed no tears" 3.28.7–8; "why does your anger not grow?" 3.28.19–32; Prahlāda and Bali 3.29; "no time for forgiveness toward the Kurus today" 3.29.34; Yudhiṣṭhira: anger kills and raises 3.30.1–2; "forgiveness is dharma" 3.30.36; "how could one like me give it up?" 3.30.40. NOT CE: *0094–*0106, incl. Yudhiṣṭhira "smiling" *0101 and Kṛṣṇa among the peace-speakers *0104)
+- **HOOK:** "…तुम्हारा क्रोध क्यों नहीं बढ़ता?"
+- **MUSIC:** MUS_P2C02_A (SIL)
+- **AMB:** SFX_AMB_FOREST_NIGHT (evening insects)
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8×4 | F2V | DRP_D | camera A — slow arc, MCU | Draupadī's charge | L01–L04 | — |
-| 02 | 8×4 | F2V | YUD_E | camera B — locked-off MCU, unmoving | Yudhiṣṭhira's answer | L05–L08 | — |
-| 03 | 6 | F2V | ARJ_E | insert — silent, polishing Gāṇḍīva | — | — | cloth on wood |
-| 04 | 8×3 | F2V | BHM_E | handheld, pacing, breaking in | Bhīma | L09–L11 | — |
-| 05 | 8 | F2V | YUD_E | CU — quiet, final | — | L12 | — |
-| 06 | 8 | ING | DRP_D, BHM_E | wide | Draupadī turns away to the dark lake; Bhīma smashes a pot | — | pot shatters; MUS_P2C02_B drone |
+| 01 | 6 | ING | DRP_D, YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E | wide, evening, by the hermitage fire: the six sit together | (3.28.1–6) | — | SFX_AMB_FOREST_NIGHT |
+| 02 | 7×2 | F2V | DRP_D | MCU, slow push-in | (3.28.7–8) | L01 | — |
+| 03 | 3 | F2V | YUD_E | CU, unmoving, as she names what he had | (3.28.9–18) | — | — |
+| 04 | 8 | F2V | DRP_D | MCU; Bhīma behind her, out of focus | (3.28.19–3.29.33) | L02 | — |
+| 05 | 6×2 | F2V | DRP_D | CU | (3.29.34–35) | L03 | — |
+| 06 | 6×2 | F2V | YUD_E | MCU, locked off, calm | (3.30.1–50) | L04 | — |
 
 **DIALOGUE**
-- L01 · DRP_D · VOX_12 · [controlled fury] उस दिन मैंने तुम्हें मृगचर्म पहनते देखा… दुःख के योग्य नहीं थे तुम — फिर भी दुःखी हो। तुम्हें वन में देखकर भी तुम्हारा क्रोध क्यों नहीं बढ़ता, राजन्? {CE 3.28.19–27}
-- L02 · DRP_D · VOX_12 · जो क्षत्रिय समय पर तेज नहीं दिखाता, उसे सब प्राणी तिरस्कृत करते हैं। शत्रुओं पर क्षमा मत करो। {CE 3.28.34–36}
-- L03 · DRP_D · VOX_12 · प्रह्लाद ने कहा था — "न सदा तेज श्रेष्ठ है, न सदा क्षमा।" समय पर दोनों। {CE 3.29.6}
-- L04 · DRP_D · VOX_12 · [bitter] जैसे लकड़ी की गुड़िया धागों से नचाई जाती है — वैसे ही विधाता प्राणियों को नचाता है। धर्म ने तुम्हें क्या दिया? {CE 3.31.22}
-- L05 · YUD_E · VOX_05 · [calm] क्रोध मनुष्यों को मारता भी है, कृष्णे, और बढ़ाता भी है… जो उसे जीत ले, उसी का कल्याण होता है। {CE 3.30.1–2}
-- L06 · YUD_E · VOX_05 · क्षमा धर्म है, क्षमा यज्ञ है, क्षमा वेद है, क्षमा श्रुति है। {CE 3.30.36}
-- L07 · YUD_E · VOX_05 · [firm] मैं धर्म का फल खोजता हुआ नहीं चलता, राजपुत्री। देना है — इसलिए देता हूँ; यज्ञ करना है — इसलिए करता हूँ। फल मिले, न मिले। {CE 3.32.2–3}
-- L08 · YUD_E · VOX_05 · [quiet] धर्म का पालन मैं उसके फल के लिए नहीं करता… मेरा मन स्वभाव से ही धर्म में टिका है। धर्म पर संदेह मत करो। {CE 3.32.4}
-- L09 · BHM_E · VOX_06 · [breaking in, pacing] हम वन में सड़ रहे हैं और वे राज भोग रहे हैं! {CE 3.34–3.35}
-- L10 · BHM_E · VOX_06 · [urgent] हमने वन में ठीक तेरह महीने बिता दिए — और विद्वान कहते हैं, एक महीना एक वर्ष का प्रतिनिधि है! {CE 3.36.31–32}
-- L11 · BHM_E · VOX_06 · अभी चलो, अभी लड़ो! {CE 3.36}
-- L12 · YUD_E · VOX_05 · [final] प्रतिज्ञा की है, भीम। सभा में। सबके सामने। मैं प्रतिज्ञा नहीं तोड़ूँगा। {CE 3.35–3.36}
+- L01 · DRP_D · VOX_12 · [low, bitter] जब तुम मृगचर्म पहनकर वन को निकले, भारत, तब केवल चार पापियों के आँसू नहीं गिरे: दुर्योधन के, कर्ण के, दुरात्मा शकुनि के, और उस उग्र, दुष्ट भाई दुःशासन के। {CE 3.28.7–8}
+- L02 · DRP_D · VOX_12 · [rising] दुखी, वनवासी, सोच में डूबे इस भीमसेन को देखकर भी, समय आने पर, तुम्हारा क्रोध क्यों नहीं बढ़ता? {CE 3.28.19}
+- L03 · DRP_D · VOX_12 · [hard, certain] आज कुरुओं के प्रति क्षमा का कोई समय नहीं है; और तेज का समय आ गया है, तो तुम्हें अपना तेज प्रकट करना चाहिए। {CE 3.29.34}
+- L04 · YUD_E · VOX_05 · [calm, unmoved] क्षमा धर्म है, क्षमा यज्ञ है, क्षमा वेद है, क्षमा श्रुति है। … ऐसी क्षमा को, कृष्णे, मुझ जैसा कैसे छोड़े? {CE 3.30.36ab, 40ab}
 
 ---
 
-## P2C02S02 · EXT. DVAITAVANA — VYĀSA'S ADVICE · ⏱ 1:15
-- **LOC:** LOC_DVAITAVANA (day)
-- **CAST:** VYA_B, YUD_E, ARJ_E
-- **CE:** 3.37 (Pratismṛti 3.37.27)
-- **MUSIC:** MUS_P2C02_C (enters at the end)
+## P2C02S02 · EXT. DVAITAVANA LAKE — EVENING — "THE LORD PLAYS LIKE A CHILD WITH TOYS" · ⏱ 1:00
+- **LOC:** LOC_DVAITAVANA (evening)
+- **CAST:** DRP_D, YUD_E
+- **CE:** 3.31–3.33 ("dharma protects the king who protects it… it does not protect you" 3.31.7; the wooden doll, the bird on a string, the bull with a nose-rope 3.31.22–25; "the Lord plays with creatures as a child with toys" 3.31.36; "I do not seek the fruit of dharma" 3.32.2; "only the immovable live without action" 3.33.3; the farmer and the rain 3.33.44; the brāhmaṇa in her father's house 3.33.56–58. NOT CE: *0107–*0118, incl. "a trader in dharma" *0111)
+- **HOOK:** "भगवान प्राणियों से ऐसे खेलते हैं, जैसे बालक खिलौनों से।"
+- **MUSIC:** MUS_P2C02_A (SIL)
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8×2 | F2V | VYA_B, YUD_E | two-shot, Vyāsa taking Yudhiṣṭhira aside | the warning and the gift | L01–L02 | — |
-| 02 | 8 | F2V | YUD_E, ARJ_E | MS | Yudhiṣṭhira passes the knowledge to Arjuna | — | — |
+| 01 | 7×2 | F2V | DRP_D | MCU | (3.31.1–7) | L01 | — |
+| 02 | 6 | T2V | — | images under her voice: a wooden doll moving its limbs, a bird on a thread, a jewel on a string, a bull with a nose-rope, grass bent by the wind | (3.31.8–35) | — | — |
+| 03 | 5 | F2V | DRP_D | ECU | (3.31.36–42) | L02 | — |
+| 04 | 5×2 | F2V | YUD_E | MCU, firm | (3.32.1–40) | L03 | — |
+| 05 | 6×2 | F2V | DRP_D | MCU, leaning in | (3.33.1–43) | L04 | — |
+| 06 | 8 | F2V | DRP_D | MS | (3.33.44) | L05 | — |
+| 07 | 5 | F2V | DRP_D | CU, quieter: she tells of the brāhmaṇa in her father's house | (3.33.45–58) | — | — |
 
 **DIALOGUE**
-- L01 · VYA_B · VOX_18 · [low] भीष्म, द्रोण, कृप, कर्ण, अश्वत्थामा — सबके पास दिव्य अस्त्र हैं। अर्जुन को इंद्र और शिव के पास भेजो। {CE 3.37.20–26}
-- L02 · VYA_B · VOX_18 · शरण में आए तुम्हें मैं "प्रतिस्मृति" नाम की विद्या देता हूँ — इसे अर्जुन को दो। {CE 3.37.27}
+- L01 · DRP_D · VOX_12 · [bitter] 'धर्म की रक्षा करने वाले राजा की, रक्षा किया हुआ धर्म, रक्षा करता है', यह मैंने आर्यों से सुना है; पर मुझे लगता है, वह तुम्हारी रक्षा नहीं करता। {CE 3.31.7}
+- L02 · DRP_D · VOX_12 · [quiet, almost a whisper] भगवान प्राणियों से ऐसे खेलते हैं, जैसे बालक खिलौनों से। {CE 3.31.36cd}
+- L03 · YUD_E · VOX_05 · [firm, gentle] राजपुत्री, मैं धर्म का फल खोजता हुआ नहीं चलता। देना चाहिए, इसलिए देता हूँ; यज्ञ करना चाहिए, इसलिए यज्ञ करता हूँ। {CE 3.32.2}
+- L04 · DRP_D · VOX_12 · [urgent] इस संसार में जो जन्मा है, उसे कर्म करना ही चाहिए; बिना कर्म के तो केवल स्थावर जीते हैं, दूसरे लोग नहीं। {CE 3.33.3}
+- L05 · DRP_D · VOX_12 · [plain, reasoning] किसान हल से धरती चीरकर बीज बोता है, फिर चुप बैठ जाता है; वहाँ कारण बादल है। {CE 3.33.44}
 
 ---
 
-## P2C02S03 · EXT. KĀMYAKA — DAWN — FAREWELL · ⏱ 1:15
+## P2C02S03 · EXT. DVAITAVANA LAKE — NIGHT — "A JACKAL TOOK IT FROM LIONS" · ⏱ 1:00
+- **LOC:** LOC_DVAITAVANA (night)
+- **CAST:** BHM_E, YUD_E, DRP_D, ARJ_E
+- **CE:** 3.34–3.37.19 ("a jackal took it from lions" 3.34.4; "it is my fault" 3.35.1–3; "when you seized the iron bar… Phalguna stopped you" 3.35.15; "wait, as the sower waits" 3.35.18; "thirteen months: see them as years" 3.36.31; "I cannot sleep for the sūta's son" 3.37.16–18; Bhīma falls silent 3.37.19. NOT CE: *0119–*0136)
+- **HOOK:** "मुझे नींद नहीं आती… सूत-पुत्र की उस फुर्ती को सोचते हुए…"
+- **MUSIC:** MUS_P2C02_A (SIL) → MUS_P2C02_B (one drone as Bhīma falls silent)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | ING | BHM_E, YUD_E | Bhīma gets up, breathing hard, and comes up to the king | (3.34.1–3) | — | — |
+| 02 | 8 | F2V | BHM_E | MCU, handheld | (3.34.4–85) | L01 | — |
+| 03 | 4 | F2V | YUD_E | MCU: quietly, the fault is his | (3.35.1–14) | — | — |
+| 04 | 7×2 | F2V | YUD_E | CU, eyes on Bhīma | (3.35.15–17) | L02 | — |
+| 05 | 7 | F2V | YUD_E | MCU | (3.35.18–21) | L03 | — |
+| 06 | 8 | F2V | BHM_E | MCU, pleading | (3.36.1–34) | L04 | — |
+| 07 | 4 | F2V | YUD_E | slow push-in: he thinks a moment | (3.37.1–17) | — | — |
+| 08 | 8 | F2V | YUD_E | CU, very low | (3.37.18) | L05 | — |
+| 09 | 3 | F2V | BHM_E | CU: Bhīma, silent, afraid | (3.37.19) | — | MUS_P2C02_B |
+
+**DIALOGUE**
+- L01 · BHM_E · VOX_06 · [contempt, breathing hard] जैसे दुर्बल, जूठन खाने वाला सियार बलवान सिंहों का मांस छीन ले, वैसे ही हमारा राज्य छीना गया। {CE 3.34.4}
+- L02 · YUD_E · VOX_05 · [quiet, cutting] जुए के समय, जब तुमने परिघ पकड़ा था, मेरी भुजाएँ जलाना चाहते थे, और फाल्गुन ने तुम्हें रोका, तभी यदि तुम वीर-कर्म कर देते, तो क्या बुरा होता, भीम? {CE 3.35.15}
+- L03 · YUD_E · VOX_05 · [softer] सुख के उदय के समय की प्रतीक्षा करो, जैसे बीज बोने वाला फलों के पकने की। {CE 3.35.18cd}
+- L04 · BHM_E · VOX_06 · [pleading] हम वन में ठीक-ठीक तेरह महीने रह चुके हैं; माप से उन्हें उतने ही वर्ष देखो। {CE 3.36.31}
+- L05 · YUD_E · VOX_05 · [very low, a confession] मुझे नींद नहीं आती, वृकोदर, सूत-पुत्र की उस फुर्ती को सोचते हुए, जो सब धनुर्धरों से बढ़कर है। {CE 3.37.18}
+
+---
+
+## P2C02S04 · EXT. DVAITAVANA → KĀMYAKA — NIGHT → DAY — VYĀSA · ⏱ 0:20
+- **LOC:** LOC_DVAITAVANA (night) → LOC_KAMYAKA (day)
+- **CAST:** VYA_B, YUD_E, BHM_E, X_BRAHMIN
+- **CE:** 3.37.20–41 (Vyāsa comes while they talk 3.37.20; "the fear of Bhīṣma, Droṇa, Kṛpa, Karṇa and Droṇa's son… I will destroy it" 3.37.23–24; the Pratismṛti knowledge, for Arjuna 3.37.27–30; "move to another forest" 3.37.31–33; back to Kāmyaka 3.37.37–41. NOT CE: *0137–*0139, incl. "Duryodhana and Duḥśāsana" in the fears)
+- **MUSIC:** MUS_P2C02_B
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | ING | VYA_B, YUD_E, BHM_E | Vyāsa stands among them; they rise and honour him | (3.37.20–22) | — | — |
+| 02 | 7×2 | F2V | VYA_B | MCU, to Yudhiṣṭhira | (3.37.23–24) | L01 | — |
+| 03 | 3 | ING | VYA_B, YUD_E, X_BRAHMIN | aside, alone: the knowledge given; Vyāsa is gone; at dawn the chariots and the brāhmaṇas go toward Kāmyaka | (3.37.25–41) | — | SFX_CHARIOT_ROLL |
+
+**DIALOGUE**
+- L01 · VYA_B · VOX_18 · [low, certain] भीष्म से, द्रोण से, कृप से, कर्ण से और द्रोण-पुत्र से, जो भय तुम्हारे हृदय में घूमता है, भारत, उसे मैं विधि से देखे उपाय से नष्ट करूँगा। {CE 3.37.23–24ab}
+
+---
+
+## P2C02S05 · EXT. KĀMYAKA — DAWN — FAREWELL · ⏱ 1:15
 - **LOC:** LOC_KAMYAKA (dawn)
 - **CAST:** ARJ_E, DRP_D, YUD_E, BHM_E, DHM_A
 - **CE:** 3.38.1–20
@@ -72,7 +118,7 @@
 
 ---
 
-## P2C02S04 · EXT. HIMĀLAYA — INDRAKĪLA — THE OLD ASCETIC · ⏱ 2:00
+## P2C02S06 · EXT. HIMĀLAYA — INDRAKĪLA — THE OLD ASCETIC · ⏱ 2:00
 - **LOC:** LOC_HIMALAYA (dawn; peaks with clouds parting)
 - **CAST:** ARJ_E, IND_A, IND_B
 - **CE:** 3.38.30–45
@@ -94,7 +140,7 @@
 
 ---
 
-## P2C02S05 · EXT. HIMĀLAYA — AUSTERITY (MONTAGE) · ⏱ 1:00
+## P2C02S07 · EXT. HIMĀLAYA — AUSTERITY (MONTAGE) · ⏱ 1:00
 - **LOC:** LOC_HIMALAYA (seasons)
 - **CAST:** ARJ_E
 - **CE:** 3.39.20–25
@@ -109,7 +155,7 @@
 
 ---
 
-## P2C02S06 · EXT. HIMĀLAYAN FOREST — THE KIRĀTA — ELEVATION #1 · ⏱ 4:30
+## P2C02S08 · EXT. HIMĀLAYAN FOREST — THE KIRĀTA — ELEVATION #1 · ⏱ 4:30
 - **LOC:** LOC_HIMALAYA (snowmelt fight)
 - **CAST:** ARJ_E, SHV_A, UMA_A, X_BHUTA, CR_BOAR_MUKA
 - **CE:** 3.39–3.40 (the hunter "like a golden tree", golden-radiant 3.40.2, 17; with Umā, bhūtas and thousands of women 3.40.4–5; Arjuna speaks first 3.40.18–20; arrows vanish 3.40.29; bow swallowed, sword shattered 3.40.40–42; fists, smoke and sparks 3.40.43–48; crushed into a ball 3.40.49–51; NOT CE: clay liṅga and garland)
@@ -137,7 +183,7 @@
 
 ---
 
-## P2C02S07 · EXT. HIMĀLAYA — RECOGNITION — PĀŚUPATA · ⏱ 2:30
+## P2C02S09 · EXT. HIMĀLAYA — RECOGNITION — PĀŚUPATA · ⏱ 2:30
 - **LOC:** LOC_HIMALAYA (day)
 - **CAST:** SHV_B, UMA_A, ARJ_E
 - **CE:** 3.40.52–3.41.20 (Pāśupata 3.41.7–15)
@@ -165,7 +211,7 @@
 
 ---
 
-## P2C02S08 · EXT. HIMĀLAYAN PEAKS — THE WORLD-GUARDIANS · ⏱ 1:45
+## P2C02S10 · EXT. HIMĀLAYAN PEAKS — THE WORLD-GUARDIANS · ⏱ 1:45
 - **LOC:** LOC_HIMALAYA (peaks with clouds parting)
 - **CAST:** YAM_A, VRN_A, KUB_A, IND_B, ARJ_E, MTL_A
 - **CE:** 3.42–3.43
@@ -187,4 +233,5 @@
 
 ---
 ### P2C02 — NOT-CE guardrails
+* **Krodh aur kshamā, Vyāsa (S01–S04):** saari lines CE ki (3.28–3.37, B06 screenplay); har vakta ki 1–3 CE lines, ek hi shaam (3.28.1; 3.37.20). Purani lines "धर्म ने तुम्हें क्या दिया?", "हम वन में सड़ रहे हैं…", "अभी चलो, अभी लड़ो!", "मैं प्रतिज्ञा नहीं तोड़ूँगा" CE nahi; Arjuna ka Gāṇḍīva chamkaana, Bhīma ka ghada todna, Draupadī ka jheel ki or mudna bhi nahi. "Dharma ka vyaapaari" (*0111), muskuraate Yudhiṣṭhira (*0101), shaanti-vaktaon mein Kṛṣṇa (*0104), aur Vyāsa ki list mein Duryodhana–Duḥśāsana (*0137) CE nahi. Vidyā Arjuna ko 3.38 mein milti hai (S05), yahan nahi. Bachchi Draupadī ka flashback nahi (woh vedi se jawaan paida hui, 1.155).
 * Kirāta ko **saanwla** mat banana — CE 3.40.2: "kāñcanadrumasaṁnibha" (sone ke ped jaisa) · Mitti ka liṅga aur us par mala ka shikari ke sir par dikhna (NOT CE) · Urvaśī ka shaap (App. I.6) — agle chapter mein bhi nahi.

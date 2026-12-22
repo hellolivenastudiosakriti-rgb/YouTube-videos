@@ -61,8 +61,8 @@ Har PULL row film ka asli clip hai (SOURCE = film clip ID + take). Trailer ke li
 
 | TC | DUR | CLIP | SOURCE | PICTURE | LINE | SOUND |
 |---|---|---|---|---|---|---|
-| 1:34.0–1:35.5 | 1.5 | TRL01S04-01 | `P2C02S06-03` | out of the trees — an immense hunter radiant like a golden tree, a hunter-woman beside him, strange beings and many women behind · **use:** the immense radiant hunter stepping out of the trees | — | SFX_AMB_HIMALAYA; MUS_TRL_E strings |
-| 1:35.5–1:36.5 | 1.0 | TRL01S04-02 | `P2C02S06-05` | STY_ACTION — Arjuna's arrows vanish into the hunter's body as into a mountain; the hunter laughs · **use:** arrows vanishing into him | — | SFX_ARROW_VOLLEY |
+| 1:34.0–1:35.5 | 1.5 | TRL01S04-01 | `P2C02S08-03` | out of the trees — an immense hunter radiant like a golden tree, a hunter-woman beside him, strange beings and many women behind · **use:** the immense radiant hunter stepping out of the trees | — | SFX_AMB_HIMALAYA; MUS_TRL_E strings |
+| 1:35.5–1:36.5 | 1.0 | TRL01S04-02 | `P2C02S08-05` | STY_ACTION — Arjuna's arrows vanish into the hunter's body as into a mountain; the hunter laughs · **use:** arrows vanishing into him | — | SFX_ARROW_VOLLEY |
 | 1:36.5–1:38.5 | 2.0 | TRL01S04-03 | `P2C03S09-02` | forced perspective and a cloud shadow sweeping the valley — the form that leapt the ocean; no glowing CGI — Hanumān grows until his shadow covers the valley · **use:** the cloud shadow sweeping the valley — the form that leapt the ocean | — | SFX_EARTH_TREMOR |
 | 1:38.5–1:39.5 | 1.0 | TRL01S04-04 | `P2C07S09-03` | ECU — the hair: soft, curling at the tips, blue-black, fragrant, glossy as a great serpent · **use:** the hair: blue-black, glossy as a great serpent | — | — |
 | 1:39.5–1:43.5 | 4.0 | TRL01S04-05 | `P2C07S09-04.1` | MCU, tears · **use:** the first take (L03): the hair held out; cut out "कमलनयन… चाहते हुए" | L01 DRP_F: यह — दुःशासन के हाथ से खींचा गया — … हर समय इसे याद रखना। | MUS_TRL_E drops to a single bansuri |

@@ -132,10 +132,10 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C01_C | Out of the gate; the first night; the Sun's food (S04–S06) | FLOW | the gate: a wail rising under the crowd; the night: wordless Vedic voices (no words: the 108 names too are music); THM_DHARMA into the sunrise swell | 3:00 |
 | MUS_P2C01_D | Vidura sent away and recalled (S07–S09) | FLOW | anxious strings resolving warm | 1:40 |
 | MUS_P2C01_E | Karṇa's plot; Vyāsa and the weeping cow; Maitreya's curse (S10–S12) | FLOW | low dread under the plot; tender for Surabhi, then rain; dread again on the thigh-slap | 2:20 |
-| MUS_P2C01_F | Kṛṣṇa's vow to Draupadī | FLOW | THM_KRISHNA with full orchestra under THM_DRAUPADI | 2:30 |
-| MUS_P2C01_G | Saubha | FLOW | aerial siege action, iron and fire | 2:00 |
-| MUS_P2C02_A | Dvaitavana argument | SIL | NO MUSIC — two cameras, a lake | 0:00 |
-| MUS_P2C02_B | After the argument | FLOW | single drone as Draupadī turns to the lake | 1:00 |
+| MUS_P2C01_F | Kṛṣṇa and Draupadī; "had I been in Dvārakā" (S18–S22) | FLOW | THM_KRISHNA with full orchestra under THM_DRAUPADI | 4:00 |
+| MUS_P2C01_G | Saubha, the city in the sky (S23) | FLOW | aerial battle over the sea: the false message, the falling father, the discus; no "iron" (3.16.3; 3.23.39) | 0:30 |
+| MUS_P2C02_A | Dvaitavana argument (S01–S03) | SIL | NO MUSIC — the evening, the fire, the voices | 0:00 |
+| MUS_P2C02_B | Bhīma falls silent; Vyāsa (S03–S04) | FLOW | a single drone as Bhīma falls silent (3.37.19), opening out as Vyāsa comes | 0:30 |
 | MUS_P2C02_C | Arjuna leaves | FLOW | THM_VAN farewell, first tenderness | 1:30 |
 | MUS_P2C02_D | The Himālaya and the old ascetic | FLOW | cold high strings, wind | 2:00 |
 | MUS_P2C02_E | Austerity | FLOW | THM_KALA slowed, seasons passing | 1:30 |
@@ -451,6 +451,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | SFX_AMB_HEAVEN | Heaven | EL | high, soft, airy ambience with faint distant music | 30s LOOP |
 | SFX_AMB_HELL | Hell road | EL | low groans, boiling liquid, flies, wind in razor leaves | 30s LOOP |
 | SFX_AMB_CAMP_NIGHT | Army camp night | EL | army camp at night, fires, horses, low voices | 30s LOOP |
+| SFX_AMB_VEDA_BOW | Veda and bowstrings at Dvaitavana (3.27.3–4) | EL | many voices reciting in a wordless, chant-like murmur by a lake, and under it bowstrings drawn and thrumming, birds at dusk | 20s LOOP |
 | SFX_AMB_LAKE_STILL | Dead-still lake | EL | unnatural silence by a lake, a faint wind, no birds | 30s LOOP |
 | SFX_AMB_CREMATION | Cremation ground | EL | cremation ground at dusk, pyre crackle, jackals far off | 30s LOOP |
 | SFX_AMB_STRI_FIELD | Field of the dead | EL | wind over a battlefield of the dead, crows, distant wailing | 30s LOOP |
@@ -590,6 +591,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | VOX_U52 | Kumbhīnasī | a gandharvī's frightened, pleading voice (1.158.32) | Natural · 0.85 · 0.4 |
 | VOX_U53 | Drupada's purohita | a courteous, measured court priest's voice, giving the king's message in order (1.185.15) | Natural · 0.85 · 0.3 |
 | VOX_U54 | Dāruka | a charioteer's low, steady voice, urgent, hands folded (3.23.20–25) | Natural · 0.85 · 0.3 |
+| VOX_U55 | Mārkaṇḍeya | an ancient, unhurried voice, warm and gently smiling, great age without frailty (3.26.5–17) | Natural · 0.85 · 0.3 |
 | VOX_CROWD | Crowd lines ("धिक्!", "भीष्म!", "अर्जुन!") | build from 12 different utility voices, each line generated 3× with slight variation, layered and panned | — |
 
 ---

@@ -5,25 +5,25 @@ Source: `01_Cast_and_Look_Bible.md` · generator: `tools/mbx.py census`
 
 | | भाग १ | भाग २ | भाग ३ | **पूरी त्रयी (unique)** |
 |---|---|---|---|---|
-| Named characters / beings (on screen) | 91 | 74 | 77 | **150** |
-| …of which speaking (own voice ID) | 69 | 52 | 41 | **104** |
-| Looks (age + costume states) | 151 | 106 | 99 | **277** |
-| **Reference sheets to make** (group sheet = 1) | 143 | 98 | 93 | **256** |
+| Named characters / beings (on screen) | 91 | 76 | 77 | **152** |
+| …of which speaking (own voice ID) | 69 | 53 | 41 | **105** |
+| Looks (age + costume states) | 151 | 108 | 99 | **279** |
+| **Reference sheets to make** (group sheet = 1) | 143 | 100 | 93 | **258** |
 | VFX design boards (no face sheet) | 1 | 2 | 0 | **2** |
 | Extras crowd-type sheets | 28 | 21 | 20 | **40** |
 | Creature / animal / emblem sheets | 23 | 10 | 18 | **35** |
 | Tier T1 characters | 18 | 18 | 18 | **18** |
 | Tier T2 characters | 34 | 30 | 33 | **52** |
-| Tier T3 characters | 39 | 26 | 26 | **80** |
+| Tier T3 characters | 39 | 28 | 26 | **82** |
 
-**Grand total reference images (characters + extras + creatures): 331** (+ 2 VFX design boards).
+**Grand total reference images (characters + extras + creatures): 333** (+ 2 VFX design boards).
 
 ## 2. Production order — sheets that must exist BEFORE each part starts
 
 | Part | New character sheets | Carried over from earlier parts |
 |---|---|---|
 | भाग १ — प्रतिज्ञा और सभा | **143** | 0 |
-| भाग २ — वन और शंख | **65** | 33 |
+| भाग २ — वन और शंख | **67** | 33 |
 | भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | **48** | 45 |
 
 Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supporting (full sheet) · **T3** cameo (single sheet or group sheet).
@@ -126,7 +126,7 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T3 | `CH_VARUNA` | वरुण | `VRN_A` | — |
 | T3 | `CH_DARUKA` | दारुक | `DRK_A` | VOX_U54 |
 
-### भाग २ — वन और शंख — 74 characters · 106 looks · 98 sheets
+### भाग २ — वन और शंख — 76 characters · 108 looks · 100 sheets
 
 | Tier | CHAR | नाम | Looks in this part | Voice |
 |---|---|---|---|---|
@@ -185,6 +185,8 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T3 | `CH_SHRUTASENA` | श्रुतसेन (10.8.57 में "श्रुतकीर्ति") | `UPB_SSN` | — |
 | T3 | `CH_KIRMIRA` | किर्मीर | `KRM_A` | VOX_56 |
 | T3 | `CH_MAITREYA` | मैत्रेय | `MTY_A` | VOX_U21 |
+| T3 | `CH_MARKANDEYA` | मार्कंडेय | `MRK_A` | VOX_U55 |
+| T3 | `CH_INDRASENA` | इंद्रसेन | `IDS_A` | — |
 | T3 | `CH_UMA` | उमा | `UMA_A` | — |
 | T3 | `CH_YAMA` | यम | `YAM_A` | VOX_U41 |
 | T3 | `CH_VARUNA` | वरुण | `VRN_A` | — |
@@ -864,6 +866,15 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: very dark-skinned tall ascetic with tawny-brown matted hair and a tawny-brown beard, blazing deep-set eyes, gaunt powerful frame, the stillness of a mountain; tawny matted locks streaked with white, long tawny-white beard, bark cloth and black deerskin, wooden water-pot, barefoot. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; white skin, neat white beard.
+```
+</details>
+
+<details><summary><b>CH_MARKANDEYA</b> — मार्कंडेय (T3, 1 looks)</summary>
+
+**MRK_A · — · age ancient · P2**
+```text
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: an ancient ṛṣi (*ṛṣiḥ purāṇaḥ*), of fierce, abundant splendour (*tīvrasamṛddhatejāḥ*, 3.26.4); old, of many thousands of years (*vṛddhaṁ bahuvarṣasahasriṇam*, 3.180.40); a very old ṛṣi of great splendour (3.26.4; 3.180.40); [DESIGN: white matted hair and beard, bark cloth, staff]. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 </details>
 
@@ -2183,6 +2194,15 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 **DRK_A · — · age ~45 · P1, P2, P3**
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: Kṛṣṇa's charioteer: lean, weathered, quiet, utterly steady hands, short Yādava beard; Yādava charioteer's short cotton tunic, leather wrist-guards, a whip. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
+```
+</details>
+
+<details><summary><b>CH_INDRASENA</b> — इंद्रसेन (T3, 1 looks)</summary>
+
+**IDS_A · — · age ~30 · P2**
+```text
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: Yudhiṣṭhira's man, who follows by chariot with Draupadī's clothes, nurses and maids (3.24.4) [DESIGN: face]; a royal servant on a chariot, short cotton tunic [DESIGN]. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 </details>

@@ -77,7 +77,7 @@
 | LOC_VIDURA_HOUSE | विदुर का घर | P1,P2 | a simple house with a clean courtyard and a doorstep | pre-dawn; day |
 | LOC_KAMYAKA | काम्यक वन | P2 | a forest on the bank of the Sarasvatī at the edge of level desert land (3.6.3), full of beasts and birds, dear to munis (3.6.3–4); bark huts, a hermitage with fire altar | rain-black night; day; hunting |
 | LOC_GANGA_EXILE | गंगा — वनवास का आरंभ | P2 | the Gaṅgā at the edge of the forest at dawn, the exiles' camp | dawn; molten-gold sunrise |
-| LOC_DVAITAVANA | द्वैतवन सरोवर | P2 | a lake surrounded by forest, the exiles' bark huts, a herd-counting camp nearby | evening; day; battle |
+| LOC_DVAITAVANA | द्वैतवन सरोवर | P2 | Dvaitavana lake, holy, full of flowers, fruit and many birds (3.25.10); sāla, tāla, mango, madhūka, nīpa, kadamba, sarja, arjuna and karṇikāra in flower at the end of the hot season, peacocks, cakoras and cuckoos, herds of elephants (3.25.17–19); a great flowering tree hung with creepers (3.25.24–26); the exiles' bark huts; a herd-counting camp nearby | evening; day; battle |
 | LOC_SAUBHA | सौभ — आकाश में चलने वाला नगर | P2 | Śālva's city that moves through the sky at will (*kāmaga*, 3.15.6; *vaihāyasa*, 3.16.3), shaped like the peak of Meru, with watchtowers and gate-towers (3.23.39); here over the sea (3.21) | day (flash) |
 | LOC_HIMALAYA | हिमालय — इंद्रकील | P2,P3 | snow, thin air, pine forest and a frozen stream, high peaks | dawn; snowmelt fight; peaks with clouds parting |
 | LOC_AMARAVATI | अमरावती | P2 | the city of the gods built at impossible scale but of stone, gold leaf and cloth, cloud-gardens, music halls | soft high light |

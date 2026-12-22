@@ -71,17 +71,17 @@
 | 2 | 16:10 | P1C07S16 INT. THE DYŪTA SABHĀ — DAY — VIDURA: "HALF THE FRUIT OF THE LIE" | Vidura: "जो उत्तर नहीं देता, वह झूठ के फल का आधा भागी है" — aur raja phir bhi chup. | P1C07S17 INT. THE DYŪTA SABHĀ — DAY — "SLAVE OR NOT SLAVE" |
 | 3 | 24:10 | P1C07S27 EXT. THE ROAD → INT. THE DYŪTA SABHĀ — DAY — "WON!" | Aadha raasta — aur ek sevak peeche se aata hai: "aao, Pāṇḍava, khelo." | P1C07S28 INT. THE DYŪTA SABHĀ — DAY — BARREN SESAME |
 
-## P2C01 · किर्मीर (18:35) — 1 break
+## P2C01 · किर्मीर (18:45) — 1 break
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
 | 1 | 9:20 | P2C01S11 INT. HASTINAPURA — THE KING'S ROOMS — DAY — VYĀSA; THE WEEPING COW |  | P2C01S12 INT. HASTINAPURA — THE GREAT HALL — DAY — MAITREYA'S CURSE |
 
-## P2C02 · क्रोध और तप (18:45) — 1 break
+## P2C02 · क्रोध और तप (16:15) — 1 break
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 9:00 | P2C02S04 EXT. HIMĀLAYA — INDRAKĪLA — THE OLD ASCETIC | "Hathiyaar phenk do, moksh dhoondo." — "Main astra ke liye aaya hoon." | P2C02S05 EXT. HIMĀLAYA — AUSTERITY (MONTAGE) |
+| 1 | 7:30 | P2C02S07 EXT. HIMĀLAYA — AUSTERITY (MONTAGE) |  | P2C02S08 EXT. HIMĀLAYAN FOREST — THE KIRĀTA — ELEVATION #1 |
 
 ## P2C03 · अमरावती और हनुमान (20:00) — 2 breaks
 
