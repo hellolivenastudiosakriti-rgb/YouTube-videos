@@ -10,7 +10,7 @@
   - intensity per minute 5 4 6;
   - QUIET@4 (the first night, on water alone);
   - HOOK@5 (the Sun, blazing like fire).
-- **Source of every line:** the BORI e-text, read verse by verse for this draft, with every star passage of 3.1–3.4 (*0004 to *0023) and App. I No. 1. Section 4 shows where each verse is used; section 5 lists every spoken line with its verse.
+- **Source of every line:** the BORI e-text, read verse by verse for this draft, with every star passage of 3.1–3.4 (*0004 to *0023) and App. I Nos. 1–2. Section 4 shows where each verse is used; section 5 lists every spoken line with its verse.
 
 ---
 
@@ -271,6 +271,7 @@ Every spoken line, with its verse. The Sanskrit is quoted only as a pāda for fi
 | *0022 | "In the fourteenth year you will regain your kingdom" | Star passage; Ganguli has it |
 | *0023 | Yudhiṣṭhira thanks Dhaumya | Star passage |
 | App. I No. 1 | The long hymn to the Sun | Appendix; Ganguli has it |
+| App. I No. 2 | The fruits of reciting the hymn (a son, wealth, learning; release from danger and bonds), after the boon | Appendix; Ganguli has it |
 | Ganguli (Vulgate) | "After she had eaten, the day's food was exhausted" | Not in the CE text of 3.4.7 |
 | Old production `P2C01` S04 | Crowd line "हम आपके साथ रहेंगे, धर्मराज! लौटने को मत कहिए!" given to brāhmaṇas for 3.1.20–40; Yudhiṣṭhira's and Dhaumya's lines in paraphrase; "ये एक सौ आठ नाम जपो" | Paraphrase; the citizens (3.1) and the brāhmaṇas (3.2) mixed |
 | Old production `P2C01` S05 | "बारह वर्ष तक" (the CE: "सात और पाँच वर्ष"); "the pot never runs out"; a night kitchen | A vessel-like pot is *0021; the CE gives no time for the cooking |

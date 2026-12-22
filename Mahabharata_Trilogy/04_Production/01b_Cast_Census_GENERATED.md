@@ -7,8 +7,8 @@ Source: `01_Cast_and_Look_Bible.md` · generator: `tools/mbx.py census`
 |---|---|---|---|---|
 | Named characters / beings (on screen) | 91 | 63 | 77 | **146** |
 | …of which speaking (own voice ID) | 69 | 50 | 41 | **103** |
-| Looks (age + costume states) | 151 | 92 | 99 | **266** |
-| **Reference sheets to make** (group sheet = 1) | 143 | 88 | 93 | **249** |
+| Looks (age + costume states) | 151 | 94 | 99 | **266** |
+| **Reference sheets to make** (group sheet = 1) | 143 | 90 | 93 | **249** |
 | VFX design boards (no face sheet) | 1 | 2 | 0 | **2** |
 | Extras crowd-type sheets | 28 | 21 | 20 | **40** |
 | Creature / animal / emblem sheets | 23 | 10 | 18 | **35** |
@@ -23,7 +23,7 @@ Source: `01_Cast_and_Look_Bible.md` · generator: `tools/mbx.py census`
 | Part | New character sheets | Carried over from earlier parts |
 |---|---|---|
 | भाग १ — प्रतिज्ञा और सभा | **143** | 0 |
-| भाग २ — वन और शंख | **58** | 30 |
+| भाग २ — वन और शंख | **58** | 32 |
 | भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | **48** | 45 |
 
 Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supporting (full sheet) · **T3** cameo (single sheet or group sheet).
@@ -126,7 +126,7 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T3 | `CH_VARUNA` | वरुण | `VRN_A` | — |
 | T3 | `CH_DARUKA` | दारुक | `DRK_A` | — |
 
-### भाग २ — वन और शंख — 63 characters · 92 looks · 88 sheets
+### भाग २ — वन और शंख — 63 characters · 94 looks · 90 sheets
 
 | Tier | CHAR | नाम | Looks in this part | Voice |
 |---|---|---|---|---|
@@ -139,9 +139,9 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T1 | `CH_BHIMA` | भीम (वृकोदर) | `BHM_E` · `BHM_F` · `BHM_G` · `BHM_H` | VOX_06 |
 | T1 | `CH_NAKULA` | नकुल | `NAK_E` · `NAK_F` · `NAK_G` · `NAK_H` | VOX_08N |
 | T1 | `CH_SAHADEVA` | सहदेव | `SAH_E` · `SAH_F` · `SAH_G` · `SAH_H` | VOX_08S |
-| T1 | `CH_DURYODHANA` | दुर्योधन (सुयोधन) | `DUR_D` | VOX_10 |
+| T1 | `CH_DURYODHANA` | दुर्योधन (सुयोधन) | `DUR_C` · `DUR_D` | VOX_10 |
 | T1 | `CH_KUNTI` | कुंती (पृथा) | `KUN_D` | VOX_04 |
-| T1 | `CH_DHRITARASHTRA` | धृतराष्ट्र | `DHR_C` | VOX_02 |
+| T1 | `CH_DHRITARASHTRA` | धृतराष्ट्र | `DHR_B` · `DHR_C` | VOX_02 |
 | T1 | `CH_GANDHARI` | गांधारी | `GAN_B` | VOX_17 |
 | T1 | `CH_SHAKUNI` | शकुनि (सौबल) | `SHK_B` | VOX_11 |
 | T1 | `CH_VIDURA` | विदुर | `VID_B` | VOX_03 |
@@ -700,7 +700,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: tall, massively built mace-fighter with heavy shoulders and very thick powerful thighs, handsome hard face, thick black moustache, proud raised chin, hooded intense eyes, a sneer that turns into a laugh; beard coming in, red-and-black silk, gold armlets, mace. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; cartoon villain makeup, horns, black eyeliner.
 ```
-**DUR_C · Yuvarāja (Sabhā era) · age 23–36 · P1**
+**DUR_C · Yuvarāja (Sabhā era) · age 23–36 · P1, P2**
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: tall, massively built mace-fighter with heavy shoulders and very thick powerful thighs, handsome hard face, thick black moustache, proud raised chin, hooded intense eyes, a sneer that turns into a laugh; thick moustache and short beard, jewelled diadem, crimson-and-black silk, heavy gold ornaments. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; cartoon villain makeup, horns, black eyeliner.
@@ -753,7 +753,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: huge immensely strong man, broad heavy face, eyes open but unseeing (pale, unfocused, drifting), heavy brows, deep lines around the mouth, head always tilted to listen; huge young prince, black beard, white-and-gold silk, unseeing eyes. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; dark glasses, closed sewn eyes.
 ```
-**DHR_B · Rājā · age 50–66 · P1**
+**DHR_B · Rājā · age 50–66 · P1, P2**
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: huge immensely strong man, broad heavy face, eyes open but unseeing (pale, unfocused, drifting), heavy brows, deep lines around the mouth, head always tilted to listen; greying beard, gold diadem, heavy gold ornaments, crimson silk. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; dark glasses, closed sewn eyes.

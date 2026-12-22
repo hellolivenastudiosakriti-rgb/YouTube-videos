@@ -238,7 +238,7 @@ How to read a note:
   - The Sun gives food "for seven and five years" (3.4.2): the line keeps the CE's words.
   - Draupadī: DRP_C at the gate and the banyan (the same day as A36, 2.71.18); DRP_D from the kitchen [DESIGN]. Open for the Captain.
   - The 108 names and the night's Vedic sound are wordless music.
-  - Production `P2C01`: old S04–S05 (3:15, all paraphrase) become S04–S06 (3:00). The chapter is now ≈0:00 – 18:50.
+  - Production `P2C01`: old S04–S05 (3:15, all paraphrase) become S04–S06 (3:00). The chapter was then ≈0:00 – 18:50.
 - **Screenplay:** `../03_Screenplays/1B/B02_Vardhaman_Dwar.md` (v1, 22 Dec).
 
 **B03 · Hāstinapura: "kill them"; the thigh curse (0:06–0:10)**
@@ -250,6 +250,15 @@ How to read a note:
 - **HOOK@9 · Maitreya:** Duryodhana strikes his thigh, smiles, and scratches the ground with his foot (3.11.28–29). Maitreya sips water: "A great war will arise from your treachery, in which mighty Bhīma will break your thigh with blows of his mace" (3.11.33–34).
 - **Cut:** on the thigh, rhyming with 1A's mid-credit image.
 - **Note:** Vyāsa's Surabhi tale (3.10.7–18) is one line here; it is told whole in the series.
+- **Notes from the screenplay (22 Dec):**
+  - Six scenes, 4:00. 12 spoken lines, 65 pādas checked. No [BRIDGE].
+  - Karṇa's plot (3.8) and Vyāsa (3.9–3.10) were missing from the old production; both are in. HOOK@7 is Karṇa.
+  - The king falls at the hall door before the kings (3.7.2); no night. At Maitreya's visit the CE names only the king, his son and Vidura (3.11.7, 38).
+  - Kāmyaka is on the Sarasvatī by level desert land (3.6.3); the Location Bible is fixed.
+  - Duryodhana's "poison, hanging, a weapon or fire" (3.8.6) is his own death, if they come back.
+  - Dhṛtarāṣṭra and Duryodhana keep their A36 looks (DHR_B, DUR_C): the weeks after the dice.
+  - Production `P2C01`: old S07–S09 (4:30, all paraphrase) become S07–S12 (4:00). The chapter is now ≈0:00 – 18:20; Kirmīra is S13.
+- **Screenplay:** `../03_Screenplays/1B/B03_Van_Mein_Maar_Do.md` (v1, 22 Dec).
 
 **B04 · Kirmīra (0:10–0:13)**
 - **See:** midnight; a rākṣasa with a firebrand blocks the way. Kṛṣṇā shuts her eyes, "her hair still scattered from Duḥśāsana's hand" (3.12.16–17). Dhaumya breaks the illusion with mantras (3.12.19). Arjuna strings Gāṇḍīva in an instant; Bhīma stops him (3.12.40–41).

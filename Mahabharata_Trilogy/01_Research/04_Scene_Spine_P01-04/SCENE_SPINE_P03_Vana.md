@@ -94,26 +94,31 @@ VA-29-04 · Title · TAG · CE ref
 - Lines (CE): Vidura: give back what you took; let Duryodhana, Śakuni and Karṇa be friendly; "Duḥśāsana should beg pardon of Bhīma and of Drupada's daughter in the assembly" (3.5.14); "I told you at his birth to abandon him" (3.5.11).
 - Lines (CE): Dhṛtarāṣṭra: "You speak for them. Go or stay as you like — an unchaste woman leaves however coaxed" (3.5.19).
 - Vidura goes to the Pāṇḍavas.
-- Film: the father repeats the son's insult (2.57.12).
+- Film: the father repeats the son's insult (2.57.12). B03.1.
 
 **VA-01-05 · Kāmyaka; "Is he calling us to dice again?"** · `MAIN` · CE 3.6
 - Route: Gaṅgā bank → Kurukṣetra, Sarasvatī, Dṛṣadvatī, Yamunā → west → Kāmyaka on the Sarasvatī, in level desert land (3.6.1–3).
 - Lines (CE): Yudhiṣṭhira to Bhīma, seeing Vidura come in one chariot: "Is he summoning us to dice again? I cannot refuse a challenge" (3.6.7–9).
 - Lines (CE): Vidura: forbearance; share wealth with allies; speak truth; eat with allies (3.6.19–21).
+- Film: B03.2.
 
 **VA-01-06 · Dhṛtarāṣṭra calls Vidura back** · `MAIN` (short) · CE 3.7
 - Remorseful, Dhṛtarāṣṭra faints at the hall door before the kings and sends Saṃjaya to Kāmyaka. Saṃjaya finds Yudhiṣṭhira in deerskin with Vidura and thousands of brāhmaṇas.
-- Lines (CE): Dhṛtarāṣṭra takes Vidura on his lap and smells his head: "Forgive what I said in anger" (3.7.20). Vidura: "Pāṇḍu's sons are like your sons to me."
+- Lines (CE): Dhṛtarāṣṭra takes Vidura on his lap and smells his head: "Forgive what I said in anger" (3.7.20). Vidura: "I have forgiven it already; you are our highest elder… Pāṇḍu's sons are like your sons to me; but they are in distress" (3.7.21–23).
+- Film: B03.3.
 
 **VA-01-07 · Karṇa: "Kill them in the forest"** · `MAIN` · CE 3.8
-- Duryodhana: poison, hanging, weapon or fire, if they come back. Śakuni: they will keep the pact; if they break it, another game.
+- Lines (CE): Duryodhana: "poison, hanging, a weapon or entering fire: this I will do; I cannot bear to see them prosper here again" (3.8.6; his own death, if they come back). Śakuni: they will keep the pact; if they break it, another game.
 - Lines (CE): Karṇa, angry: "Let us arm, take chariots and kill the Pāṇḍavas in the forest while they are weak and friendless" (3.8.15–19). All agree and set out (3.8.20–21).
 - Vyāsa sees it with divine sight and stops them (3.8.22–23).
+- Film: B03.4 (HOOK@7).
 
 **VA-01-08 · Vyāsa and the weeping cow** · `MAIN` (short; the Surabhi tale is EXT) · CE 3.9–3.10
-- Lines (CE): Vyāsa: after the thirteenth year they will release poison; restrain your son, or let Duryodhana go to the forest alone with the Pāṇḍavas; "a nature born with one does not leave until death" (3.9.11).
+- Lines (CE): Vyāsa: "when the thirteenth year is full, they will release their poison" (3.9.3); restrain your son, or let Duryodhana go to the forest alone with the Pāṇḍavas; "a nature born with one does not leave until death" (3.9.11).
 - Lines (CE): Dhṛtarāṣṭra: "I did not like the dice either; I was driven by fate; Bhīṣma, Droṇa, Vidura and Gāndhārī did not want it" (3.10.1–3).
-- Vyāsa's tale: Surabhi, mother of cows, weeps for a weak ploughing bullock; Indra rains to stop the ploughman (3.10.7–18). "Pāṇḍu was to me as you are"; make peace.
+- Vyāsa's tale: Surabhi, mother of cows, weeps for a weak ploughing bullock; Indra rains to stop the ploughman (3.10.7–18).
+- Lines (CE): Vyāsa: "as Surabhi said, so let it be for you: the same toward all your sons, but more pity for the wretched" (3.10.19). "Pāṇḍu was to me as you are"; make peace.
+- Film: B03.5 (the tale as images; whole in the OTT version).
 
 **VA-01-09 · Maitreya's curse** · `MAIN` · CE 3.11
 - Vyāsa announces Maitreya and leaves.
@@ -121,7 +126,7 @@ VA-29-04 · Title · TAG · CE ref
 - Duryodhana strikes his thigh, thick as an elephant's trunk, with his hand, smiles, scratches the ground with his foot and says nothing (3.11.28–29).
 - Lines (CE): Maitreya sips water and curses: "A great war will arise from your treachery, in which mighty Bhīma will break your thigh with blows of his mace" (3.11.33–34). Dhṛtarāṣṭra pleads; the curse is void if Duryodhana makes peace (3.11.36).
 - Maitreya will not tell Kirmīra's story ("your son won't listen"); Vidura will (3.11.38).
-- Film: a second thigh-and-mace foreshadowing, after Bhīma's vow.
+- Film: a second thigh-and-mace foreshadowing, after Bhīma's vow. B03.6 (HOOK@9).
 
 **VA-01-10 · Kirmīra** · `MAIN` · CE 3.12
 - Three days and nights to Kāmyaka (3.12.3). At midnight a rākṣasa with a firebrand blocks the way.

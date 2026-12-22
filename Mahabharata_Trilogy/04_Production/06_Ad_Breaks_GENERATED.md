@@ -71,11 +71,11 @@
 | 2 | 16:10 | P1C07S16 INT. THE DYŪTA SABHĀ — DAY — VIDURA: "HALF THE FRUIT OF THE LIE" | Vidura: "जो उत्तर नहीं देता, वह झूठ के फल का आधा भागी है" — aur raja phir bhi chup. | P1C07S17 INT. THE DYŪTA SABHĀ — DAY — "SLAVE OR NOT SLAVE" |
 | 3 | 24:10 | P1C07S27 EXT. THE ROAD → INT. THE DYŪTA SABHĀ — DAY — "WON!" | Aadha raasta — aur ek sevak peeche se aata hai: "aao, Pāṇḍava, khelo." | P1C07S28 INT. THE DYŪTA SABHĀ — DAY — BARREN SESAME |
 
-## P2C01 · किर्मीर (18:50) — 1 break
+## P2C01 · किर्मीर (18:20) — 1 break
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 8:45 | P2C01S08 EXT. KĀMYAKA / INT. HASTINAPURA — VIDURA RETURNS |  | P2C01S09 INT. DHṚTARĀṢṬRA'S HALL — MAITREYA'S CURSE |
+| 1 | 9:20 | P2C01S11 INT. HASTINAPURA — THE KING'S ROOMS — DAY — VYĀSA; THE WEEPING COW |  | P2C01S12 INT. HASTINAPURA — THE GREAT HALL — DAY — MAITREYA'S CURSE |
 
 ## P2C02 · क्रोध और तप (18:45) — 1 break
 

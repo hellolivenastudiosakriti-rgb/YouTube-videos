@@ -1,4 +1,4 @@
-# P2C01 · किर्मीर — भाग २, अध्याय १ (≈0:00 – 18:50)
+# P2C01 · किर्मीर — भाग २, अध्याय १ (≈0:00 – 18:20)
 **Logline:** Van ki pehli raat ek rākṣas raasta rokta hai. Sūrya bhojan ka vardaan deta hai. Hastinapura mein Vidura nikaala jaata hai aur Duryodhana apni jaangh par haath maar kar ek aur shaap kama leta hai. Aur van mein Kṛṣṇa aate hain — Draupadī ke aansuon ke saamne ek vachan dene.
 **Chapter hook (end):** Dvaitavana ki shaam — Draupadī Yudhiṣṭhira ki or mudti hai: *"tumhe krodh kyon nahi aata?"*
 
@@ -148,67 +148,131 @@
 
 ---
 
-## P2C01S07 · INT. HASTINAPURA — VIDURA SENT AWAY · ⏱ 1:30
+## P2C01S07 · INT. HASTINAPURA — THE KING'S ROOMS — DAY — "GO OR STAY" · ⏱ 0:35
 - **LOC:** LOC_HASTINAPURA_CHAMBERS (day)
-- **CAST:** VID_B, DHR_C
-- **CE:** 3.5 (dismissal 3.5.19)
-- **HOOK:** Andha raja apna ek-matr sachcha salahkaar nikaal deta hai.
+- **CAST:** DHR_B, VID_B
+- **CE:** 3.5.1–20 ("let Duḥśāsana beg pardon in the hall" 3.5.14; "go or stay… an unchaste woman leaves" 3.5.19, almost Duryodhana's words of 2.57.12; Vidura hurries to the Pārthas 3.5.20. NOT CE: *0024–*0027)
+- **HOOK:** Pita, bete ke hi shabd: "जाओ या रहो…"
 - **MUSIC:** MUS_P2C01_D
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8×2 | F2V | VID_B | MCU | Vidura's advice | L01 | — |
-| 02 | 8×2 | F2V | DHR_C | MCU, the old blind king turns his face away | — | L02–L03 | — |
-| 03 | 8 | ING | VID_B | wide, he walks out of the palace alone | — | — | footsteps |
+| 01 | 4 | ING | DHR_B, VID_B | wide: the blind king seated at ease, Vidura before him | (3.5.1–13) | — | — |
+| 02 | 6×2 | F2V | VID_B | MCU, grave | (3.5.14) | L01 | — |
+| 03 | 7×2 | F2V | DHR_B | MCU, the king turns his face away | (3.5.15–19) | L02 | — |
+| 04 | 5 | ING | DHR_B, VID_B | the king rises suddenly and goes inside; Vidura hurries out | (3.5.20) | — | footsteps |
 
 **DIALOGUE**
-- L01 · VID_B · VOX_03 · [grave] पांडवों को उनका राज्य लौटा दीजिए, राजन्। दुर्योधन को रोकिए — वरना यह कुल नहीं बचेगा। {CE 3.5.5–15}
-- L02 · DHR_C · VOX_02 · [cold, hurt] तुम आज इतने निश्चय से उन्हीं का हित कहते हो — तो तुम मेरे हितैषी नहीं। वे भी मेरे पुत्र हैं, पर दुर्योधन मेरे शरीर से जन्मा है। अपना शरीर दूसरे के लिए छोड़ने को कौन कहेगा? {CE 3.5.17–18}
-- L03 · DHR_C · VOX_02 · [turning away] चाहे जाओ, चाहे रहो, विदुर — दुष्ट स्त्री को कितना भी मनाओ, छोड़ ही जाती है। {CE 3.5.19}
+- L01 · VID_B · VOX_03 · [grave, plain] दुर्योधन, शकुनि और सूतपुत्र प्रेम से पांडुपुत्रों का साथ दें; दुःशासन सभा के बीच भीमसेन से और द्रुपद की बेटी से क्षमा माँगे। {CE 3.5.14}
+- L02 · DHR_B · VOX_02 · [cold, turning away] तुम मुझसे सब टेढ़ा ही कहते हो, विदुर, फिर भी मैं तुम्हारा बहुत मान रखता हूँ। जैसे चाहो, जाओ या रहो; बहुत मनाने पर भी कुलटा स्त्री छोड़ ही जाती है। {CE 3.5.19}
 
 ---
 
-## P2C01S08 · EXT. KĀMYAKA / INT. HASTINAPURA — VIDURA RETURNS · ⏱ 1:15
-- **LOC:** LOC_KAMYAKA (day), LOC_HASTINAPURA_CHAMBERS (night)
-- **CAST:** VID_B, YUD_E, BHM_E, ARJ_E, DHR_C, SNJ_A
-- **CE:** 3.6–3.7 (Sañjaya sent 3.7.7)
+## P2C01S08 · EXT. KĀMYAKA — DAY — "IS HE COMING TO SUMMON US TO DICE AGAIN?" · ⏱ 0:35
+- **LOC:** LOC_KAMYAKA (day; on the Sarasvatī, by level desert land)
+- **CAST:** YUD_E, BHM_E, DRP_D, VID_B, X_BRAHMIN
+- **CE:** 3.6.1–22 (the rivers, west, Kāmyaka 3.6.1–4; Vidura in one chariot 3.6.5–6; "I cannot turn away" 3.6.7–9; Vidura's counsel 3.6.10–22, OTT. NOT CE: *0028–*0029)
+- **HOOK:** "'आओ' कहकर किसी के बुलाने पर… मैं पीछे नहीं हट सकता…"
+- **MUSIC:** MUS_P2C01_D
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | T2V | — | montage: the Sarasvatī, the Dṛṣadvatī, the Yamunā; then a forest at the edge of level desert land on the Sarasvatī | (3.6.1–4) | — | river |
+| 02 | 3 | ING | VID_B | wide: a single chariot with swift horses comes fast | (3.6.5–6) | — | SFX_CHARIOT_ROLL |
+| 03 | 7×4 | ING | YUD_E, BHM_E, DRP_D, X_BRAHMIN | MS: Yudhiṣṭhira, seated apart with Draupadī and the brāhmaṇas, watches it come; he leans to Bhīma | (3.6.7–9) | L01 | — |
+
+**DIALOGUE**
+- L01 · YUD_E · VOX_05 · [to Bhīma, low, uneasy] क्षत्ता मिलकर हमसे क्या कहेंगे? कहीं ये सौबल के कहने पर फिर जुए के लिए बुलाने तो नहीं आ रहे? कहीं क्षुद्र शकुनि फिर पासों की सभा में हमारे शस्त्र न जीत ले? 'आओ' कहकर किसी के बुलाने पर, भीमसेन, मैं पीछे नहीं हट सकता; और गांडीव पर संशय हुआ, तो राज्य पाना भी संशय में पड़ जाएगा। {CE 3.6.7d–9}
+
+---
+
+## P2C01S09 · INT. HASTINAPURA — THE HALL DOOR — DAY — "FORGIVE WHAT I SAID IN ANGER" · ⏱ 0:30
+- **LOC:** LOC_HASTINAPURA_COURT (the hall door, day), LOC_KAMYAKA (day)
+- **CAST:** DHR_B, SNJ_A, X_KING, YUD_E, VID_B
+- **CE:** 3.7.1–24 (he falls at the hall door before the kings 3.7.2; Saṃjaya sent 3.7.7; Yudhiṣṭhira in ruru-deerskin 3.7.11; on the king's lap 3.7.20; "forgive" 3.7.20; "your sons are as Pāṇḍu's to me; but they are in distress" 3.7.21–23. NOT CE: *0030–*0033; the old "night")
 - **MUSIC:** MUS_P2C01_D (resolving warm)
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | VID_B, YUD_E, BHM_E, ARJ_E | wide | Vidura walks out of the forest; the brothers run to embrace him | — | — |
-| 02 | 8 | F2V | DHR_C | CU, night — the blind king faints with regret | — | — | — |
-| 03 | 8 | F2V | DHR_C, SNJ_A | two-shot | — | L01 | — |
-| 04 | 8 | ING | VID_B, SNJ_A | wide | Vidura returns with Sañjaya | — | — |
+| 01 | 6 | ING | DHR_B, X_KING, SNJ_A | wide, the great hall door: the blind king falls senseless before the kings; Saṃjaya kneels to him | (3.7.1–9) | — | — |
+| 02 | 4 | ING | SNJ_A, YUD_E, VID_B | Kāmyaka: Yudhiṣṭhira in ruru-deerskin with Vidura; Saṃjaya bows | (3.7.10–17) | — | — |
+| 03 | 4 | F2V | DHR_B, VID_B | CU: the king takes Vidura on his lap and smells his head | (3.7.18–20) | L01 | — |
+| 04 | 8×2 | F2V | VID_B | MCU | (3.7.21–24) | L02 | — |
 
 **DIALOGUE**
-- L01 · DHR_C · VOX_02 · [desperate, burning with regret] जाओ, संजय — मेरे भाई विदुर को ढूँढो — यदि वह जीवित हो। मुझ पापी ने उसे क्रोध में निकाल दिया। उसने कभी मेरा तनिक भी अहित नहीं किया… वह प्राण न त्याग दे। जाओ — ले आओ। {CE 3.7.7–9}
+- L01 · DHR_B · VOX_02 · [the blind king, holding him] जो मैंने क्रोध में तुमसे कहा, उसे क्षमा करो। {CE 3.7.20cd}
+- L02 · VID_B · VOX_03 · [gentle, then firm] मैंने क्षमा कर ही दिया, राजन्; आप हमारे परम गुरु हैं। … जैसे पांडु के पुत्र मेरे लिए हैं, वैसे ही आपके पुत्र भी; पर वे दीन हैं, इसलिए आज मेरा मन उनकी ओर गया। {CE 3.7.21ab, 23}
 
 ---
 
-## P2C01S09 · INT. DHṚTARĀṢṬRA'S HALL — MAITREYA'S CURSE · ⏱ 1:45
+## P2C01S10 · INT. DURYODHANA'S ROOMS — DAY / EXT. THE ROAD — "KILL THEM IN THE FOREST" · ⏱ 0:55
+- **LOC:** LOC_HASTINAPURA_CHAMBERS (Duryodhana's rooms, day), LOC_HASTINAPURA_ROAD (day)
+- **CAST:** DUR_C, SHK_B, KRN_C, DUH_B, VYA_B
+- **CE:** 3.8.1–23 (Duryodhana: "poison, hanging, a weapon or fire" 3.8.6, his own death; Śakuni 3.8.7–10; Karṇa: "kill the Pāṇḍavas in the forest… while they are without friends" 3.8.17–19; they set out 3.8.21; Vyāsa sees with divine sight and stops them 3.8.22–23. NOT CE: *0034–*0037)
+- **HOOK:** Karṇa: "…जब तक वे मित्रहीन हैं, तभी तक वे जीते जा सकते हैं…" — aur rath nikal padte hain.
+- **MUSIC:** MUS_P2C01_E (low dread)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 6 | ING | DUR_C, SHK_B, KRN_C, DUH_B | wide: Duryodhana, sick with news, calls in Śakuni, Karṇa and Duḥśāsana | (3.8.1–5) | — | — |
+| 02 | 5×2 | F2V | DUR_C | MCU | (3.8.6) | L01 | — |
+| 03 | 5 | ING | SHK_B, DUH_B, KRN_C, DUR_C | Śakuni speaks; Duḥśāsana nods; Duryodhana turns his face away | (3.8.7–13) | — | — |
+| 04 | 7×4 | F2V | KRN_C | MCU: Karṇa's eyes open wide in anger; he rises | (3.8.14–19) | L02 | — |
+| 05 | 4 | T2V | — | wide: chariots leave the city one by one, in groups, armed | (3.8.20–21) | — | SFX_CHARIOT_ROLL |
+| 06 | 2 | ING | VYA_B | ECU: the old seer's eyes open | (3.8.22–23) | — | — |
+
+**DIALOGUE**
+- L01 · DUR_C · VOX_10 · [flat, sick with it] विष, फाँसी, शस्त्र या अग्नि में प्रवेश: यह मैं कर लूँगा; उन्हें फिर से फलते-फूलते यहाँ देखना मुझसे नहीं होगा। {CE 3.8.6}
+- L02 · KRN_C · VOX_09 · [very angry, eyes wide] हम शस्त्र लेकर, रथों पर चढ़कर, कवच पहनकर, साथ मिलकर वन में घूमते पांडवों को मारने चलें। उन सबके शांत होकर अज्ञात गति को चले जाने पर, धृतराष्ट्र के पुत्र और हम निर्विवाद हो जाएँगे। जब तक वे दुखी हैं, जब तक शोक में डूबे हैं, जब तक मित्रहीन हैं, तभी तक वे जीते जा सकते हैं, यह मेरा मत है। {CE 3.8.17–19}
+
+---
+
+## P2C01S11 · INT. HASTINAPURA — THE KING'S ROOMS — DAY — VYĀSA; THE WEEPING COW · ⏱ 0:45
+- **LOC:** LOC_HASTINAPURA_CHAMBERS (day)
+- **CAST:** VYA_B, DHR_B
+- **CE:** 3.9.1–12; 3.10.1–23; 3.11.1–7 ("when the thirteenth year is full, they will release their poison" 3.9.3; "the nature born with one" 3.9.11; the king "driven by fate" 3.10.1–3; Surabhi 3.10.7–18; "more pity for the wretched" 3.10.19; Maitreya is coming 3.11.4–6)
+- **MUSIC:** MUS_P2C01_E (the Surabhi tale: tender, then rain)
+- **SFX:** rain
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4×2 | F2V | VYA_B | MCU, the seer before the seated king | (3.9.1–3) | L01 | — |
+| 02 | 4×2 | F2V | VYA_B | MCU | (3.9.4–11) | L02 | — |
+| 03 | 4 | F2V | DHR_B | CU, the blind king's face | (3.9.12; 3.10.1–6) | — | — |
+| 04 | 5×3 | T2V | — | heaven: Surabhi, mother of cows, weeping; below, a cruel ploughman goads a thin bullock under the yoke beside a strong one; a sudden heavy rain stops the plough | (3.10.7–18) | — | rain |
+| 05 | 5×2 | F2V | VYA_B, DHR_B | two-shot; then the seer rises and goes | (3.10.19–3.11.7) | L03 | — |
+
+**DIALOGUE**
+- L01 · VYA_B · VOX_18 · [slow, certain] वे अपने कष्टों को याद करते हुए, तेरहवाँ वर्ष पूरा होने पर, क्रोध में कौरवों पर विष छोड़ेंगे। {CE 3.9.3}
+- L02 · VYA_B · VOX_18 · [slow] अथवा, सुनते हैं, महाराज, जन्म लेने वाले के साथ जो स्वभाव जन्मता है, वह मरने तक नहीं जाता। {CE 3.9.11}
+- L03 · VYA_B · VOX_18 · [tender] जैसा सुरभि ने कहा, वैसा ही तुम्हारे लिए भी हो, राजन्: सब पुत्रों पर समान, पर दीनों पर अधिक करुणा। {CE 3.10.19}
+
+---
+
+## P2C01S12 · INT. HASTINAPURA — THE GREAT HALL — DAY — MAITREYA'S CURSE · ⏱ 0:40
 - **LOC:** LOC_HASTINAPURA_COURT (day)
-- **CAST:** MTY_A, DUR_D, DHR_C, KRN_C, SHK_B, X_COURTIER
-- **CE:** 3.10–3.11 (3.11.27–34)
-- **HOOK:** Wahi jaangh jo usne Draupadī ko dikhayi thi — ab do baar shaapit.
-- **MUSIC:** MUS_P2C01_E
+- **CAST:** MTY_A, DHR_B, DUR_C, VID_B
+- **CE:** 3.11.7–39 ("like the deeds of robbers in the hall" 3.11.17; the thigh struck, the smile, the foot scratching the earth 3.11.28–29; water touched 3.11.32; "Bhīma will break your thigh with the blows of his mace" 3.11.33–34; "Vidura will tell" 3.11.38. NOT CE: *0038; Karṇa, Śakuni and courtiers at this visit)
+- **HOOK:** Wahi jaangh — ab do baar: Bhīma ki pratigyā (2.63.14) aur Maitreya ka shaap.
+- **MUSIC:** MUS_P2C01_E (dread on the thigh-slap)
 - **SFX:** SFX_THIGH_SLAP
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8×2 | F2V | MTY_A | MCU | Maitreya's counsel | L01 | — |
-| 02 | 8 | F2V | DUR_D | MS — he smiles, slaps his own elephant-trunk thigh, scratches the floor with his foot, says nothing | — | — | SFX_THIGH_SLAP |
-| 03 | 8×2 | F2V | MTY_A | MCU — he touches water; eyes red with anger | the curse | L02–L03 | — |
-| 04 | 6 | F2V | DUR_D | ECU | the smile stays — a little too long | — | — |
+| 01 | 4 | ING | MTY_A, DHR_B, DUR_C, VID_B | wide: the sage in bark cloth, honoured by the king and his son | (3.11.7–16) | — | — |
+| 02 | 4×2 | F2V | MTY_A | MCU, to the king | (3.11.17) | L01 | — |
+| 03 | 6 | F2V | DUR_C | MS: while the sage speaks to him, he strikes his thigh with his hand, smiles, scratches the floor with his foot, says nothing | (3.11.18–29) | — | SFX_THIGH_SLAP |
+| 04 | 3 | F2V | MTY_A | CU: he touches water; his eyes red with anger | (3.11.30–32) | — | — |
+| 05 | 8×2 | F2V | MTY_A | MCU | (3.11.33–34) | L02 | — |
+| 06 | 3 | ING | DUR_C, DHR_B, VID_B | the king pleads; the sage leaves; Duryodhana walks out, his hand on the same thigh | (3.11.35–39) | — | — |
 
 **DIALOGUE**
-- L01 · MTY_A · VOX_U21 · [stern] पांडवों से तुम्हारी शांति हो, भरतश्रेष्ठ। मेरी बात मानो — मृत्यु के वश में मत जाओ। {CE 3.11.27}
-- L02 · MTY_A · VOX_U21 · [fury] तूने मेरी अवहेलना की, मेरी बात नहीं मानी — तो इस अभिमान का फल अभी पा! {CE 3.11.33}
-- L03 · MTY_A · VOX_U21 · तेरे द्रोह से एक महायुद्ध उठेगा — जिसमें बलवान भीम गदा के प्रहारों से तेरी यह जंघा तोड़ेगा। {CE 3.11.34}
+- L01 · MTY_A · VOX_U21 · [stern] सभा में जो लुटेरों जैसा आचरण हुआ, कुरुनंदन, उससे तुम तपस्वियों के बीच शोभा नहीं पाते। {CE 3.11.17}
+- L02 · MTY_A · VOX_U21 · [water in his palm, eyes red] क्योंकि तुम मेरा अनादर करके मेरी यह बात मानना नहीं चाहते, इसलिए इस अभिमान का फल तुरंत पाओ। तुम्हारे द्रोह से एक महान युद्ध उठेगा, जिसमें बलवान भीम गदा के प्रहारों से तुम्हारी जाँघ तोड़ेंगे। {CE 3.11.33–34}
 
 ---
 
-## P2C01S10 · EXT. KĀMYAKA FOREST — RAIN NIGHT — KIRMĪRA · ⏱ 2:15
+## P2C01S13 · EXT. KĀMYAKA FOREST — RAIN NIGHT — KIRMĪRA · ⏱ 2:15
 - **LOC:** LOC_KAMYAKA (rain-black night)
 - **CAST:** KRM_A, BHM_E, YUD_E, ARJ_E, NAK_E, SAH_E, DRP_D, DHM_A, X_BRAHMIN
 - **CE:** 3.11–3.12 (Kirmīra names himself 3.12.22, 30–32). **Placeholder for B04:** moved here from the old cold open (B01 is now the śamī); its lines, its "rain-black night" and the CREATIVE line L04 are checked when B04 is written.
@@ -235,7 +299,7 @@
 
 ---
 
-## P2C01S11 · EXT. KĀMYAKA — DAY — KṚṢṆA AND DRAUPADĪ · ⏱ 3:00
+## P2C01S14 · EXT. KĀMYAKA — DAY — KṚṢṆA AND DRAUPADĪ · ⏱ 3:00
 - **LOC:** LOC_KAMYAKA (day)
 - **CAST:** KRS_B, DRP_D, YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, X_YADAVA
 - **CE:** 3.13 (Draupadī 3.13.110–113; Kṛṣṇa's vow 3.13.114–117)
@@ -261,7 +325,7 @@
 
 ---
 
-## P2C01S12 · FLASHBACK — SAUBHA, THE FLYING IRON CITY · ⏱ 2:30
+## P2C01S15 · FLASHBACK — SAUBHA, THE FLYING IRON CITY · ⏱ 2:30
 - **LOC:** LOC_SAUBHA (day), LOC_DVARAKA_CITY (siege)
 - **CAST:** KRS_B, SLV_A, X_YADAVA, X_DANAVA
 - **CE:** 3.14–3.23 ("I would have come uninvited" 3.14.1–3)
@@ -285,7 +349,7 @@
 
 ---
 
-## P2C01S13 · EXT. DVAITAVANA LAKE — EVENING (CHAPTER HOOK) · ⏱ 0:35
+## P2C01S16 · EXT. DVAITAVANA LAKE — EVENING (CHAPTER HOOK) · ⏱ 0:35
 - **LOC:** LOC_DVAITAVANA (evening)
 - **CAST:** DRP_D, YUD_E
 - **CE:** 3.28.1–3
@@ -302,6 +366,7 @@
 
 ---
 ### P2C01 — NOT-CE guardrails
+* **Vidura, Karṇa, Vyāsa, Maitreya (S07–S12):** saari lines CE ki (3.5–3.11, B03 screenplay). Raja ka girna sabhā ke dwaar par, raajaaon ke saamne (3.7.2), raat nahi. Karṇa ki yojana (3.8) aur Vyāsa (3.9–3.10) ab film mein. Maitreya ke samay sirf raja, beta aur Vidura (3.11.7, 38): Karṇa/Śakuni/darbaari nahi. Duryodhana ki "vish, phaansi…" apni maut ki baat (3.8.5–6). Dhṛtarāṣṭra aur Duryodhana A36 wale looks (DHR_B, DUR_C). Star passages *0024–*0038 nahi.
 * **Dwaar, pehli raat, Sūrya (S04–S06):** saari lines CE ki (3.1–3.4, B02 screenplay). Pehle nagar ke log (3.1), phir brāhmaṇ (3.2): mila kar nahi. Taambe ka bartan (*0021) nahi, koi chamakta paatra nahi: vardaan rasoi ke anna ka hai (3.4.3). "Chaudahve varsh raajya" (*0022) nahi. "Saat aur paanch varsh" (3.4.2), "bārah" nahi. 108 naam shabdheen sangeet. Draupadī dwaar aur raat mein DRP_C (wahi din, 2.71.18), rasoi se DRP_D [DESIGN].
 * **Cold open, śamī (S01–S03):** saari lines CE ki (4.5, B01 screenplay); yeh B26 (`P2C05` śamī) ka hissa hai: ek baar shoot, do baar istemaal. Chehre nahi. Ped par **Nakula** chadhte hain (4.5.25), Sahadeva nahi (*0159, *0175). Ek asli shav (4.5.27), haddiyon ka putla nahi (*0153). "Gāṇḍīva sab jaante hain" (*0148) aur śamī ki pooja (App. I No. 2) nahi. Purana sarpasattra frame (CREATIVE) aur "भाग २: वन और शंख" title hata diye; naya title "अज्ञातवास" aur "बारह वर्ष पहले" [DESIGN].
 * Sūrya ka diya tāmbe ka "akṣaya-pātra" bartan (*21) — nahi; sirf vardaan + rasoi · Kirmīra ko "pashu ki tarah" maarne ka dhyaan — gore nahi, chehre aur aawaz · Saubha ke Śālva ka close-up nahi (CE mein yeh Ambā wala hi "Saubhapati" hai ya nahi, bahas hai).

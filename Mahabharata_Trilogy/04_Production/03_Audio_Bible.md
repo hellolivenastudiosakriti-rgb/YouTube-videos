@@ -130,8 +130,8 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C01_A | Cold open — the śamī (S01–S03) | FLOW | low earth drums and wind; one bowstring note as each bow is unstrung; no choir, no conch (not CE); hands into THM_MAIN's first phrase under the title "अज्ञातवास" | 3:00 |
 | MUS_P2C01_B | Kirmīra | FLOW | rain and percussion fight cue | 1:30 |
 | MUS_P2C01_C | Out of the gate; the first night; the Sun's food (S04–S06) | FLOW | the gate: a wail rising under the crowd; the night: wordless Vedic voices (no words: the 108 names too are music); THM_DHARMA into the sunrise swell | 3:00 |
-| MUS_P2C01_D | Vidura exiled and recalled | FLOW | anxious strings resolving warm | 1:30 |
-| MUS_P2C01_E | Maitreya's curse | FLOW | low dread on the thigh-slap | 1:00 |
+| MUS_P2C01_D | Vidura sent away and recalled (S07–S09) | FLOW | anxious strings resolving warm | 1:40 |
+| MUS_P2C01_E | Karṇa's plot; Vyāsa and the weeping cow; Maitreya's curse (S10–S12) | FLOW | low dread under the plot; tender for Surabhi, then rain; dread again on the thigh-slap | 2:20 |
 | MUS_P2C01_F | Kṛṣṇa's vow to Draupadī | FLOW | THM_KRISHNA with full orchestra under THM_DRAUPADI | 2:30 |
 | MUS_P2C01_G | Saubha | FLOW | aerial siege action, iron and fire | 2:00 |
 | MUS_P2C02_A | Dvaitavana argument | SIL | NO MUSIC — two cameras, a lake | 0:00 |
