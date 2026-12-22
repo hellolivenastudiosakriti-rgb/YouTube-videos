@@ -1,6 +1,6 @@
 # AD BREAKS — AUTO-GENERATED from `05_Scene_Index_GENERATED.md` (`tools/ad_breaks.py`)
 
-**57 breaks in 25 chapters.** Placed by rule; the Brain strengthens any weak hook in the script pass.
+**58 breaks in 25 chapters.** Placed by rule; the Brain strengthens any weak hook in the script pass.
 
 **YouTube facts (checked 5 Dec 2026):**
 - Mid-rolls are possible only on monetized videos of 8 minutes or more. Every chapter qualifies (17:30–32:15).
@@ -71,11 +71,12 @@
 | 2 | 16:10 | P1C07S16 INT. THE DYŪTA SABHĀ — DAY — VIDURA: "HALF THE FRUIT OF THE LIE" | Vidura: "जो उत्तर नहीं देता, वह झूठ के फल का आधा भागी है" — aur raja phir bhi chup. | P1C07S17 INT. THE DYŪTA SABHĀ — DAY — "SLAVE OR NOT SLAVE" |
 | 3 | 24:10 | P1C07S27 EXT. THE ROAD → INT. THE DYŪTA SABHĀ — DAY — "WON!" | Aadha raasta — aur ek sevak peeche se aata hai: "aao, Pāṇḍava, khelo." | P1C07S28 INT. THE DYŪTA SABHĀ — DAY — BARREN SESAME |
 
-## P2C01 · किर्मीर (18:20) — 1 break
+## P2C01 · किर्मीर (19:05) — 2 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 9:20 | P2C01S11 INT. HASTINAPURA — THE KING'S ROOMS — DAY — VYĀSA; THE WEEPING COW |  | P2C01S12 INT. HASTINAPURA — THE GREAT HALL — DAY — MAITREYA'S CURSE |
+| 1 | 6:35 | P2C01S07 INT. HASTINAPURA — THE KING'S ROOMS — DAY — "GO OR STAY" | Pita, bete ke hi shabd: "जाओ या रहो…" | P2C01S08 EXT. KĀMYAKA — DAY — "IS HE COMING TO SUMMON US TO DICE AGAIN?" |
+| 2 | 13:00 | P2C01S17 EXT. KĀMYAKA — NIGHT / DAY; INT. HASTINAPURA — THE GREAT HALL — "KṚṢṆĀ IN FRONT" | Andhe raja ki lambi saans. | P2C01S18 EXT. KĀMYAKA — DAY — KṚṢṆA AND DRAUPADĪ |
 
 ## P2C02 · क्रोध और तप (18:45) — 1 break
 

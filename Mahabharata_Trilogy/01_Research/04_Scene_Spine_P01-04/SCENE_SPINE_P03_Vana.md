@@ -129,13 +129,16 @@ VA-29-04 · Title · TAG · CE ref
 - Film: a second thigh-and-mace foreshadowing, after Bhīma's vow. B03.6 (HOOK@9).
 
 **VA-01-10 · Kirmīra** · `MAIN` · CE 3.12
-- Three days and nights to Kāmyaka (3.12.3). At midnight a rākṣasa with a firebrand blocks the way.
+- Lines (CE): Dhṛtarāṣṭra: "Steward, I wish to hear of Kirmīra's killing" (3.12.1). Narration (CE), Vidura: three days and nights to Kāmyaka; the terrible midnight, the man-eaters' hour (3.12.3–4).
+- At midnight a rākṣasa with a firebrand blocks the way; birds and beasts flee; a fierce wind, dust hides the stars (3.12.6–13). No rain.
 - Kṛṣṇā shuts her eyes in fear — "her hair still scattered from Duḥśāsana's hand" (3.12.16–17); the five hold her. Dhaumya destroys the rākṣasa's illusion with mantras (3.12.19).
-- Lines (CE): Kirmīra: Baka's brother, Hiḍimba's friend; "Bhīma killed Baka in disguise as a brāhmaṇa, by spell-power, not by his own strength" (3.12.30–32).
-- Arjuna strings Gāṇḍīva in an instant; Bhīma stops him (3.12.40–41). A tree-fight "like Vālin and Sugrīva" (3.12.47); a rock stuns Bhīma; wrestling. Bhīma's strength grows, "seen by Kṛṣṇā's eyes", remembering Duryodhana's insult (3.12.55). He kills him "as a beast is killed" (3.12.61–65).
+- Lines (CE): Yudhiṣṭhira: "Who are you, and whose? What task of yours shall be done?" (3.12.21). Kirmīra: "I am Baka's brother, known as Kirmīra… I will eat you at my ease" (3.12.22–24). Yudhiṣṭhira: "I am the Pāṇḍava, the King of Dharma…" (3.12.26). Kirmīra: Baka's brother, Hiḍimba's friend; "Bhīma killed Baka in disguise as a brāhmaṇa, by spell-power, not by his own strength" (3.12.30–32).
+- Arjuna strings Gāṇḍīva in an instant; Bhīma stops him: "Stop! Stop!" (3.12.40–41). A tree-fight "like Vālin and Sugrīva" (3.12.47); a rock stuns Bhīma; wrestling. Bhīma's strength grows, "seen by Kṛṣṇā's eyes", remembering Duryodhana's insult (3.12.55). He kills him "as a beast is killed" (3.12.61–65).
 - Lines (CE): Bhīma: "You will not wipe away the tears of Hiḍimba and Baka" (3.12.66).
-- They put Kṛṣṇā in front and go on (3.12.68). Vidura saw the body on his way (3.12.73).
-- ⚠ Not CE: *0039, *0040.
+- They put Kṛṣṇā in front and go on (3.12.68; "to Dvaitavana", but 3.12.70–72 has them live in that forest: a CE knot).
+- Lines (CE): Vidura: "On my way I saw him lying in the great forest… I heard it from the brāhmaṇas" (3.12.73–74). The king sighs (3.12.75).
+- ⚠ Not CE: *0039, *0040, *0041.
+- Film: B04.1–B04.5.
 
 ---
 

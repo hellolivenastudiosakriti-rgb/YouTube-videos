@@ -1,4 +1,4 @@
-# P2C08 · कर्ण — भाग २, अध्याय ८ (≈161:40 – 185:55) — COMPILED CLIP PROMPTS (auto-generated)
+# P2C08 · कर्ण — भाग २, अध्याय ८ (≈162:25 – 186:40) — COMPILED CLIP PROMPTS (auto-generated)
 
 Paste each block into Google Flow. Attach the listed reference sheets as Ingredients. Line text is for lip-shape only; final voice = ElevenLabs (see _vo.csv).
 

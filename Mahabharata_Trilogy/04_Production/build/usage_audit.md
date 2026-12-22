@@ -18,9 +18,10 @@ Har look / extra / creature / location ka asli istemaal (CAST + shot tables) vs 
 
 * `LOC_ASHVAMEDHA` PARTS P1,P3 → P3
 
-## Audio: 1 scene cues never placed · 0 SFX never used · 1 voices never used
+## Audio: 1 scene cues never placed · 1 SFX never used · 1 voices never used
 
 * cue `MUS_P1C02_L` not placed in any scene
+* SFX `SFX_AMB_RAIN_FOREST` not used
 * voice `VOX_U37` (The four chicks) not used
 
 ## Trailer: 0 sheets or places the film itself does not use

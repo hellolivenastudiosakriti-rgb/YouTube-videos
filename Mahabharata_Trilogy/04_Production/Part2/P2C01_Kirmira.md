@@ -1,4 +1,4 @@
-# P2C01 · किर्मीर — भाग २, अध्याय १ (≈0:00 – 18:20)
+# P2C01 · किर्मीर — भाग २, अध्याय १ (≈0:00 – 19:05)
 **Logline:** Van ki pehli raat ek rākṣas raasta rokta hai. Sūrya bhojan ka vardaan deta hai. Hastinapura mein Vidura nikaala jaata hai aur Duryodhana apni jaangh par haath maar kar ek aur shaap kama leta hai. Aur van mein Kṛṣṇa aate hain — Draupadī ke aansuon ke saamne ek vachan dene.
 **Chapter hook (end):** Dvaitavana ki shaam — Draupadī Yudhiṣṭhira ki or mudti hai: *"tumhe krodh kyon nahi aata?"*
 
@@ -272,34 +272,116 @@
 
 ---
 
-## P2C01S13 · EXT. KĀMYAKA FOREST — RAIN NIGHT — KIRMĪRA · ⏱ 2:15
-- **LOC:** LOC_KAMYAKA (rain-black night)
-- **CAST:** KRM_A, BHM_E, YUD_E, ARJ_E, NAK_E, SAH_E, DRP_D, DHM_A, X_BRAHMIN
-- **CE:** 3.11–3.12 (Kirmīra names himself 3.12.22, 30–32). **Placeholder for B04:** moved here from the old cold open (B01 is now the śamī); its lines, its "rain-black night" and the CREATIVE line L04 are checked when B04 is written.
-- **HOOK:** Van ki pehli raat — aur koi unka naam jaanta hai.
-- **MUSIC:** MUS_P2C01_B
-- **AMB:** SFX_AMB_RAIN_FOREST
-- **SFX:** SFX_RAKSHASA_ROAR, SFX_TIMBER_GROAN, SFX_BONE_CRACK
+## P2C01S13 · INT. HASTINAPURA — THE GREAT HALL — DAY — "TELL ME OF KIRMĪRA" · ⏱ 0:15
+- **LOC:** LOC_HASTINAPURA_COURT (day)
+- **CAST:** DHR_B, VID_B
+- **CE:** 3.12.1–2 (straight after Maitreya, 3.11.38–39: "Vidura will tell you")
+- **MUSIC:** MUS_P2C01_B (enters low)
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D, DHM_A, X_BRAHMIN | wide, a single torch in a rain-black forest | five men, a woman, a priest, a handful of brahmins | — | SFX_AMB_RAIN_FOREST |
-| 02 | 8 | ING | KRM_A | low angle — something huge blocks the path: eyes like coals, arms like tree-trunks | — | — | SFX_RAKSHASA_ROAR |
-| 03 | 8 | F2V | DRP_D, DHM_A | MS | Draupadī shuts her eyes; Dhaumya chants a mantra against rākṣasas | — | chant murmur |
-| 04 | 8×2 | F2V | KRM_A | MCU, rain streaming down his face | he knows their names | L01–L02 | — |
-| 05 | 8 | F2V | BHM_E | 120 fps — no weapon; he uproots a tree; bark splinters, rain flying off leaves | — | — | SFX_TIMBER_GROAN |
-| 06 | 8×2 | ING | BHM_E, KRM_A | STY_ACTION — raw combat: trees break, mud, bone | — | L03 | SFX_BONE_CRACK |
-| 07 | 8 | F2V | BHM_E | MCU, breathing, looking at the torch-lit faces of his family | — | L04 | the rain |
+| 01 | 3 | ING | DHR_B, VID_B | wide: the hall emptied; the blind king turns toward Vidura | (3.11.39) | — | — |
+| 02 | 8 | F2V | DHR_B | MCU | (3.12.1) | L01 | — |
+| 03 | 4 | F2V | VID_B | MCU, Vidura begins | (3.12.2) | — | — |
 
 **DIALOGUE**
-- L01 · KRM_A · VOX_56 · [guttural hate] मैं बक का भाई हूँ — किर्मीर, विख्यात। हिडिंब मेरा मित्र था। {CE 3.12.22, 32}
-- L02 · KRM_A · VOX_56 · [roaring] इसी ने मेरे प्रिय भाई बक को मारा था… भीम! आज मैं तेरा रक्त पिऊँगा! {CE 3.12.30}
-- L03 · BHM_E · VOX_06 · [through his teeth] हिडिंब और बक के लिए आँसू पोंछने वाला अब कोई नहीं बचेगा। {CE 3.12.66}
-- L04 · BHM_E · VOX_06 · [quiet] बारह वर्ष… ऐसे ही कटेंगे। {CREATIVE}
+- L01 · DHR_B · VOX_02 · [low, asking] क्षत्ता, मैं किर्मीर का वध सुनना चाहता हूँ, कहो। राक्षस के साथ भीमसेन का सामना कैसे हुआ? {CE 3.12.1}
 
 ---
 
-## P2C01S14 · EXT. KĀMYAKA — DAY — KṚṢṆA AND DRAUPADĪ · ⏱ 3:00
+## P2C01S14 · EXT. KĀMYAKA — THE FOREST'S GATE — MIDNIGHT — THE ILLUSION · ⏱ 0:50
+- **LOC:** LOC_KAMYAKA (midnight; a fierce wind, dust, no stars)
+- **CAST:** YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D, DHM_A, KRM_A
+- **CE:** 3.12.3–24 (three days and nights; midnight 3.12.3–4; the firebrand, glowing eyes, hair blazing upward 3.12.6–8; birds and beasts flee, wind and dust 3.12.10–13; "an enemy they did not know" 3.12.14; Kṛṣṇā's hair from Duḥśāsana's hand 3.12.17; Dhaumya's mantras 3.12.19; "who are you?" 3.12.21; "I am Baka's brother" 3.12.22–24. NOT CE: rain; *0039–*0041)
+- **HOOK:** Ek naraśhakshī ka swaagat: "आपका क्या काम किया जाए।"
+- **MUSIC:** MUS_P2C01_B
+- **AMB:** SFX_AMB_FOREST_NIGHT, SFX_AMB_GALE_NIGHT
+- **SFX:** SFX_RAKSHASA_ROAR
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 8×2 | T2V | YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D, DHM_A | wide, a forest at midnight: eight figures in black deerskins walk in | (3.12.3–5) | L01 | SFX_AMB_FOREST_NIGHT |
+| 02 | 4 | ING | KRM_A | low angle: across the road, glowing eyes, a firebrand, arms spread, hair blazing upward | (3.12.6–9) | — | SFX_RAKSHASA_ROAR |
+| 03 | 3 | T2V | — | birds of land and water burst up crying; deer, leopards, buffalo and bears run; then a fierce wind, dust swallowing the stars | (3.12.10–13) | — | SFX_AMB_GALE_NIGHT |
+| 04 | 4 | F2V | DRP_D, BHM_E, ARJ_E | CU: Kṛṣṇā shuts her eyes, hair still scattered; the brothers hold her | (3.12.14–18) | — | — |
+| 05 | 4 | F2V | DHM_A | MCU, the priest's lips moving; the illusion falls away | (3.12.19–20) | — | chant murmur |
+| 06 | 5 | F2V | YUD_E | MCU, calm | (3.12.21) | L02 | — |
+| 07 | 7×2 | F2V | KRM_A | MCU, firelit | (3.12.22–24) | L03 | — |
+
+**DIALOGUE**
+- L01 · VID_B (V.O.) · VOX_03 · [telling it, low and even] यहाँ से निकलकर, जुए में हारे पांडव, राजेंद्र, तीन दिन-रात में काम्यक नाम के उस वन में पहुँचे। रात थी, भयानक आधी रात बीत चुकी थी, राजन्: भयंकर कर्म वाले नरभक्षी राक्षसों के घूमने का समय। {CE 3.12.3–4}
+- L02 · YUD_E · VOX_05 · [courteous, calm] आप कौन हैं, किसके हैं? कहिए, आपका क्या काम किया जाए। {CE 3.12.21cd}
+- L03 · KRM_A · VOX_56 · [guttural, mocking] मैं बक का भाई हूँ, किर्मीर नाम से विख्यात। … तुम कौन हो, जो मेरा भोजन बनकर मेरे पास आ पहुँचे? युद्ध में तुम सबको जीतकर मैं निश्चिंत होकर खाऊँगा। {CE 3.12.22cd, 24}
+
+---
+
+## P2C01S15 · EXT. KĀMYAKA — MIDNIGHT — "NO STRENGTH OF HIS OWN" · ⏱ 0:30
+- **LOC:** LOC_KAMYAKA (midnight)
+- **CAST:** YUD_E, KRM_A, BHM_E, ARJ_E
+- **CE:** 3.12.25–41 ("I am the King of Dharma" 3.12.26; "in a brāhmaṇa's guise, by spell-power; no strength of his own" 3.12.31; Yudhiṣṭhira: "it shall not be" 3.12.38; the ten-fathom tree 3.12.39; Gāṇḍīva in a blink 3.12.40; Bhīma holds Arjuna back: "Stop! Stop!" 3.12.41)
+- **HOOK:** Gāṇḍīva chadha — aur Bhīma ne rok diya.
+- **MUSIC:** MUS_P2C01_B (the fight cue starts)
+- **SFX:** SFX_TIMBER_GROAN
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 5×2 | F2V | YUD_E | MCU, plain | (3.12.25–26) | L01 | — |
+| 02 | 7×2 | F2V | KRM_A | MCU, pointing at Bhīma | (3.12.27–37) | L02 | — |
+| 03 | 2 | ING | BHM_E | 120 fps: he tears up a tree ten fathoms high and strips its leaves | (3.12.38–39) | — | SFX_TIMBER_GROAN |
+| 04 | 2 | F2V | ARJ_E | CU: Gāṇḍīva strung in a blink | (3.12.40) | — | bowstring |
+| 05 | 2 | ING | BHM_E, ARJ_E | Bhīma's arm across Arjuna; he runs at the rākṣasa | (3.12.41) | L03 | — |
+
+**DIALOGUE**
+- L01 · YUD_E · VOX_05 · [plain, steady] मैं पांडव धर्मराज हूँ, यदि मेरा नाम तुम्हारे कानों तक पहुँचा हो; भीमसेन, अर्जुन और अपने सब भाइयों के साथ। {CE 3.12.26}
+- L02 · KRM_A · VOX_56 · [hate, mocking] इसी ने मेरे प्रिय भाई बक को मारा था, राजन्, वेत्रकीय गृह में, ब्राह्मण का वेश धरकर, विद्या के बल का सहारा लेकर; इसमें अपना बल है ही नहीं। {CE 3.12.30cd–31}
+- L03 · BHM_E · VOX_06 · [shouting, running] ठहर, ठहर! {CE 3.12.41d}
+
+---
+
+## P2C01S16 · EXT. KĀMYAKA — MIDNIGHT — THE TREE-FIGHT · ⏱ 0:45
+- **LOC:** LOC_KAMYAKA (midnight)
+- **CAST:** BHM_E, KRM_A, DRP_D
+- **CE:** 3.12.42–67 (the tree on his head 3.12.43; the firebrand sent back with the left foot 3.12.45; trees "like Vālin and Sugrīva" 3.12.47; the rock 3.12.51; bulls, tigers 3.12.53–54; "seen by Kṛṣṇā's eyes" 3.12.55; bound "like a beast with a rope" 3.12.61; knee and throat 3.12.64; "you will not wipe away the tears" 3.12.66)
+- **MUSIC:** MUS_P2C01_B (percussion)
+- **SFX:** SFX_TIMBER_GROAN, SFX_BONE_CRACK
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 5 | ING | BHM_E, KRM_A | STY_ACTION: the tree comes down on his head; the firebrand flies; Bhīma kicks it back with his left foot | (3.12.42–45) | — | SFX_TIMBER_GROAN |
+| 02 | 6 | ING | BHM_E, KRM_A | STY_ACTION: tree against tree, trunks splintering over both heads, the ground littered like rags | (3.12.46–50) | — | SFX_TIMBER_GROAN |
+| 03 | 5 | ING | KRM_A, BHM_E | a rock flung; Bhīma staggers; the rākṣasa runs at him, arms wide | (3.12.51–52) | — | — |
+| 04 | 6 | ING | BHM_E, KRM_A | STY_ACTION: locked together, dragging each other, like bulls | (3.12.53–54) | — | — |
+| 05 | 3 | F2V | DRP_D | CU: Kṛṣṇā's eyes, watching | (3.12.55) | — | — |
+| 06 | 8 | ING | BHM_E, KRM_A | Bhīma seizes him by the middle and shakes him like a wind shakes a tree; binds him with his arms; whirls him | (3.12.56–62) | — | SFX_BONE_CRACK |
+| 07 | 4 | ING | BHM_E, KRM_A | knee on his back, arms at his throat; the body thrown to the ground | (3.12.63–65) | — | SFX_BONE_CRACK |
+| 08 | 8 | F2V | BHM_E | MCU, over the body, eyes rolling with anger; he lets it go | (3.12.66–67) | L01 | — |
+
+**DIALOGUE**
+- L01 · BHM_E · VOX_06 · [through his teeth, over the body] पापी, तू हिडिंब और बक के आँसू नहीं पोंछ पाएगा; तू यम के घर की ओर चल पड़ा है। {CE 3.12.66}
+
+---
+
+## P2C01S17 · EXT. KĀMYAKA — NIGHT / DAY; INT. HASTINAPURA — THE GREAT HALL — "KṚṢṆĀ IN FRONT" · ⏱ 0:40
+- **LOC:** LOC_KAMYAKA (night; the road by day), LOC_HASTINAPURA_COURT (day)
+- **CAST:** DRP_D, YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, VID_B, X_BRAHMIN, DHR_B
+- **CE:** 3.12.68–75 (Kṛṣṇā in front, Bhīma praised 3.12.68; "to Dvaitavana" 3.12.68 vs "that forest" 3.12.70–72: a CE knot, no place shown; Vidura saw the body on his way 3.12.73; the brāhmaṇas told him 3.12.74; the king sighs 3.12.75)
+- **HOOK:** Andhe raja ki lambi saans.
+- **MUSIC:** MUS_P2C01_B (resolves; then nothing under the sigh)
+- **SFX:** SFX_CHARIOT_ROLL
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 8 | ING | DRP_D, YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E | wide: they set Kṛṣṇā in front and walk on, praising Bhīma | (3.12.68–72) | — | — |
+| 02 | 8 | T2V | VID_B, X_BRAHMIN | by day: Vidura's single chariot passes the huge body by the road; brāhmaṇas telling it | (3.12.73) | — | SFX_CHARIOT_ROLL |
+| 03 | 8×2 | F2V | VID_B | MCU in the hall, ending the tale | (3.12.73–74) | L01 | — |
+| 04 | 8 | F2V | DHR_B | CU: the blind king, lost in thought, sighs like a man in pain | (3.12.75) | — | silence |
+
+**DIALOGUE**
+- L01 · VID_B · VOX_03 · [quiet, plain] जाते हुए रास्ते में मैंने उस बड़े वन में पड़े उस भयानक दुष्ट को देखा, भीम के बल से मारा गया। वहीं, वहाँ इकट्ठे ब्राह्मणों (X_BRAHMIN) को कहते हुए, मैंने भीम का यह कर्म सुना, भारत। {CE 3.12.73–74}
+
+---
+
+## P2C01S18 · EXT. KĀMYAKA — DAY — KṚṢṆA AND DRAUPADĪ · ⏱ 3:00
 - **LOC:** LOC_KAMYAKA (day)
 - **CAST:** KRS_B, DRP_D, YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, X_YADAVA
 - **CE:** 3.13 (Draupadī 3.13.110–113; Kṛṣṇa's vow 3.13.114–117)
@@ -325,7 +407,7 @@
 
 ---
 
-## P2C01S15 · FLASHBACK — SAUBHA, THE FLYING IRON CITY · ⏱ 2:30
+## P2C01S19 · FLASHBACK — SAUBHA, THE FLYING IRON CITY · ⏱ 2:30
 - **LOC:** LOC_SAUBHA (day), LOC_DVARAKA_CITY (siege)
 - **CAST:** KRS_B, SLV_A, X_YADAVA, X_DANAVA
 - **CE:** 3.14–3.23 ("I would have come uninvited" 3.14.1–3)
@@ -349,7 +431,7 @@
 
 ---
 
-## P2C01S16 · EXT. DVAITAVANA LAKE — EVENING (CHAPTER HOOK) · ⏱ 0:35
+## P2C01S20 · EXT. DVAITAVANA LAKE — EVENING (CHAPTER HOOK) · ⏱ 0:35
 - **LOC:** LOC_DVAITAVANA (evening)
 - **CAST:** DRP_D, YUD_E
 - **CE:** 3.28.1–3
@@ -366,6 +448,7 @@
 
 ---
 ### P2C01 — NOT-CE guardrails
+* **Kirmīra, Vidura ki zubaani (S13–S17):** saari lines CE ki (3.12, B04 screenplay). Baarish nahi: aadhi raat, tez hawa, dhool se taare chhupe (3.12.4, 13). Kirmīra unhe pehchaanta nahi tha (3.12.14). Raat mein sirf paanch bhai, Kṛṣṇā aur Dhaumya. Purani CREATIVE line "बारह वर्ष… ऐसे ही कटेंगे" hata di. 3.12.68 "Dvaitavana" vs 3.12.70–72 "usi van mein": CE ki gaanth, screen par jagah ka naam nahi. Star passages *0039–*0041 nahi.
 * **Vidura, Karṇa, Vyāsa, Maitreya (S07–S12):** saari lines CE ki (3.5–3.11, B03 screenplay). Raja ka girna sabhā ke dwaar par, raajaaon ke saamne (3.7.2), raat nahi. Karṇa ki yojana (3.8) aur Vyāsa (3.9–3.10) ab film mein. Maitreya ke samay sirf raja, beta aur Vidura (3.11.7, 38): Karṇa/Śakuni/darbaari nahi. Duryodhana ki "vish, phaansi…" apni maut ki baat (3.8.5–6). Dhṛtarāṣṭra aur Duryodhana A36 wale looks (DHR_B, DUR_C). Star passages *0024–*0038 nahi.
 * **Dwaar, pehli raat, Sūrya (S04–S06):** saari lines CE ki (3.1–3.4, B02 screenplay). Pehle nagar ke log (3.1), phir brāhmaṇ (3.2): mila kar nahi. Taambe ka bartan (*0021) nahi, koi chamakta paatra nahi: vardaan rasoi ke anna ka hai (3.4.3). "Chaudahve varsh raajya" (*0022) nahi. "Saat aur paanch varsh" (3.4.2), "bārah" nahi. 108 naam shabdheen sangeet. Draupadī dwaar aur raat mein DRP_C (wahi din, 2.71.18), rasoi se DRP_D [DESIGN].
 * **Cold open, śamī (S01–S03):** saari lines CE ki (4.5, B01 screenplay); yeh B26 (`P2C05` śamī) ka hissa hai: ek baar shoot, do baar istemaal. Chehre nahi. Ped par **Nakula** chadhte hain (4.5.25), Sahadeva nahi (*0159, *0175). Ek asli shav (4.5.27), haddiyon ka putla nahi (*0153). "Gāṇḍīva sab jaante hain" (*0148) aur śamī ki pooja (App. I No. 2) nahi. Purana sarpasattra frame (CREATIVE) aur "भाग २: वन और शंख" title hata diye; naya title "अज्ञातवास" aur "बारह वर्ष पहले" [DESIGN].

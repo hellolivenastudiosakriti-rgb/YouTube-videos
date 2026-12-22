@@ -257,7 +257,7 @@ How to read a note:
   - Kāmyaka is on the Sarasvatī by level desert land (3.6.3); the Location Bible is fixed.
   - Duryodhana's "poison, hanging, a weapon or fire" (3.8.6) is his own death, if they come back.
   - Dhṛtarāṣṭra and Duryodhana keep their A36 looks (DHR_B, DUR_C): the weeks after the dice.
-  - Production `P2C01`: old S07–S09 (4:30, all paraphrase) become S07–S12 (4:00). The chapter is now ≈0:00 – 18:20; Kirmīra is S13.
+  - Production `P2C01`: old S07–S09 (4:30, all paraphrase) become S07–S12 (4:00). The chapter was then ≈0:00 – 18:20; Kirmīra was S13.
 - **Screenplay:** `../03_Screenplays/1B/B03_Van_Mein_Maar_Do.md` (v1, 22 Dec).
 
 **B04 · Kirmīra (0:10–0:13)**
@@ -265,6 +265,14 @@ How to read a note:
 - **SET@11:** trees "like Vālin and Sugrīva" (3.12.47), a rock, wrestling. Bhīma's strength grows, "seen by Kṛṣṇā's eyes" (3.12.55).
 - **Lines:** Bhīma: "You will not wipe away the tears of Hiḍimba and Baka" (3.12.66).
 - **QUIET@12:** they put Kṛṣṇā in front and go on (3.12.68).
+- **Notes from the screenplay (22 Dec):**
+  - Five scenes, 3:00. 9 spoken lines, 43 pādas checked. No [BRIDGE].
+  - Told by Vidura in the hall, straight after Maitreya (3.11.38; 3.12.1–2), and closed by him (3.12.73–75).
+  - No rain in the CE: midnight, a fierce wind, dust hiding the stars (3.12.4, 13). Kirmīra did not know them (3.12.14). The night has only the five, Kṛṣṇā and Dhaumya.
+  - The old CREATIVE line "बारह वर्ष… ऐसे ही कटेंगे" is gone.
+  - A CE knot: 3.12.68 "to Dvaitavana" vs 3.12.70–72 "that forest". No place is shown.
+  - Production `P2C01`: old S13 (2:15) becomes S13–S17 (3:00). The chapter is now ≈0:00 – 19:05; Kṛṣṇa is S18.
+- **Screenplay:** `../03_Screenplays/1B/B04_Kirmira.md` (v1, 22 Dec).
 
 **B05 · Kṛṣṇa: "My word will not be empty" (0:13–0:18)**
 - **HOOK@13:** Kṛṣṇa arrives with the Bhojas, Vṛṣṇis, Pāñcāla heirs, Dhṛṣṭaketu and the Kekayas (3.13.1–4): "The earth will drink the blood of Duryodhana, Karṇa, Śakuni and Duḥśāsana" (3.13.5–6).

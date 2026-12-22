@@ -1,4 +1,4 @@
-# P2C02 · क्रोध और तप — भाग २, अध्याय २ (≈18:20 – 37:05)
+# P2C02 · क्रोध और तप — भाग २, अध्याय २ (≈19:05 – 37:50)
 **Logline:** Ek jheel ke kinare mahākāvya ki sabse badi bahas — krodh ya kshamā? Phir Arjuna akela Himālaya jaata hai, ek boodhe tapasvi ka imtihaan paas karta hai, aur ek shikari se haar jaata hai… jo Śiva nikalta hai.
 **Chapter hook (end):** Baadal phatte hain — Indra ka rath barf par utarta hai.
 

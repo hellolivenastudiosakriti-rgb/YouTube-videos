@@ -372,7 +372,7 @@
 | HDB_A | CH_HIDIMBI | — | ageless | P1 | full | P1C05 | divine ornaments, every ornament, garlands filling her crest, very fine cloth [CE 1.139.18; 1.140.13–14] |
 | GHT_A | CH_GHATOTKACHA | — | ageless | P1,P2,P3 | full | P1C05, P2C03, P3C02, P3C05, P3C10 | black leather and bronze, huge bow; in war iron armour hung with bells |
 | BAK_A | CH_BAKA | — | ageless | P1 | single | P1C05 | a cloth at the waist [CE 1.151.23] |
-| KRM_A | CH_KIRMIRA | — | ageless | P2 | single | P2C01 | hide wrap, bone ornaments |
+| KRM_A | CH_KIRMIRA | — | ageless | P2 | single | P2C01 | glowing copper-red eyes, lip bitten under fangs, hair blazing upward, huge arms spread, a firebrand in hand (3.12.6–8); garments and ornaments (3.12.67) |
 | MTY_A | CH_MAITREYA | — | ~70 | P2 | single | P2C01 | bark cloth |
 | IND_A | CH_INDRA | Jaṭila tapasvī (disguise) | old | P2 | single | P2C02 | matted-haired old ascetic, bark cloth |
 | IND_B | CH_INDRA | Devarāja | ageless | P1,P2,P3 | full | P1C06, P2C02–P2C03, P3C10 | gold diadem, white-and-gold garments, short golden vajra |

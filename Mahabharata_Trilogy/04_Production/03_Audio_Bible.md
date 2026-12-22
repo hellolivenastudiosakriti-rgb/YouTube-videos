@@ -128,7 +128,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P1C07_L | Droṇa; Dhṛtarāṣṭra and Saṃjaya (S34–S35) | FLOW | almost nothing: a low drone and a few strings; silence under the last line (no conch: not CE) | 2:30 |
 | MUS_P1C07_Z | End credits — Part I | FLOW | THM_MAIN full concert suite with all leitmotifs | 3:00 |
 | MUS_P2C01_A | Cold open — the śamī (S01–S03) | FLOW | low earth drums and wind; one bowstring note as each bow is unstrung; no choir, no conch (not CE); hands into THM_MAIN's first phrase under the title "अज्ञातवास" | 3:00 |
-| MUS_P2C01_B | Kirmīra | FLOW | rain and percussion fight cue | 1:30 |
+| MUS_P2C01_B | Kirmīra, told by Vidura (S13–S17) | FLOW | low night dread under the telling; wind and percussion fight cue; resolves, then nothing under the king's sigh | 2:45 |
 | MUS_P2C01_C | Out of the gate; the first night; the Sun's food (S04–S06) | FLOW | the gate: a wail rising under the crowd; the night: wordless Vedic voices (no words: the 108 names too are music); THM_DHARMA into the sunrise swell | 3:00 |
 | MUS_P2C01_D | Vidura sent away and recalled (S07–S09) | FLOW | anxious strings resolving warm | 1:40 |
 | MUS_P2C01_E | Karṇa's plot; Vyāsa and the weeping cow; Maitreya's curse (S10–S12) | FLOW | low dread under the plot; tender for Surabhi, then rain; dread again on the thigh-slap | 2:20 |
@@ -445,7 +445,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | SFX_AMB_FISHER | Fisher village | EL | river village at night, nets creaking, water lapping, fire | 30s LOOP |
 | SFX_AMB_SATTRA | Snake-sacrifice pavilion | EL | great fire roaring, many priests murmuring, hissing far off | 30s LOOP |
 | SFX_AMB_STORM | Storm | EL | violent wind and rain storm | 30s LOOP |
-| SFX_AMB_GALE_NIGHT | Fierce wind at night (the lac house, 1.136.9) | EL | a fierce dry wind gusting at night around a timber house, shutters rattling, no rain, no thunder | 30s LOOP |
+| SFX_AMB_GALE_NIGHT | Fierce wind at night (the lac house, 1.136.9; Kirmīra's forest, 3.12.13) | EL | a fierce dry wind gusting at night, around a timber house or through a forest, dust and leaves torn, no rain, no thunder | 30s LOOP |
 | SFX_AMB_KITCHEN | Royal kitchen | EL | big kitchen, fires, pots, ladles | 30s LOOP |
 | SFX_AMB_UNDERWATER | Underwater | EL | deep underwater ambience | 30s LOOP |
 | SFX_AMB_HEAVEN | Heaven | EL | high, soft, airy ambience with faint distant music | 30s LOOP |
