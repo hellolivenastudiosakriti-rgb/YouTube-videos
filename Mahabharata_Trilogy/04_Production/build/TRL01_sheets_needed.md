@@ -2,7 +2,7 @@
 
 Har character look ki **pehli approved sheet** ko us character ki baaki sheets mein face-reference banaiye (00_PRODUCTION_WORKFLOW.md niyam 2–3). Ek bhi sheet badli to uske saare clips dobara.
 
-**40 character / group sheets · 4 extras · 3 creatures · 21 location plates**
+**40 character / group sheets · 5 extras · 3 creatures · 21 location plates**
 
 
 ### `SHK_B` — शकुनि (सौबल) · Saubala · 55–75
@@ -134,10 +134,16 @@ Trailer: TRL01S02-11
 a pleasure-ground on the Yamunā: many kinds of fine trees, high and low houses like Indra's (1.214.18), food, drink, garlands and gems laid out (1.214.19–20); a lovely spot nearby with two costly seats (1.214.26–27)
 ```
 
+### `X_RAKSHASA` — extras
+Trailer: TRL01S02-12
+```text
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: huge rākṣasas, bald or wild-haired, hide and iron; six varied individuals, full body.
+```
+
 ### `LOC_KHANDAVA` — location plate
 Trailer: TRL01S02-12
 ```text
-an immense primeval forest of tangled trees, lakes and animals
+the forest Indra guards near the Yamunā (1.215.6; 1.214.14): dense trees, ponds full of fish and turtles (1.217.9), Takṣaka's house (1.219.35), beasts and birds of every kind (1.219.1–2)
 ```
 
 ### `DUR_C` — दुर्योधन (सुयोधन) · Yuvarāja (Sabhā era) · 23–36
@@ -450,5 +456,5 @@ the holy ground of Kurukṣetra, "Prajāpati's northern altar" (9.54.5–7): a v
 ### `CR_APE_BANNER` — creature
 Trailer: TRL01S06-07
 ```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Creature sheet: a fierce ape figure with a lion's tail atop the banner pole (the banner "roars").
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Creature sheet: a divine monkey with the marks of a lion and a tiger, at the top of a golden flagstaff, as if roaring (1.216.12–13); great bhūtas on the banner (1.216.14).
 ```

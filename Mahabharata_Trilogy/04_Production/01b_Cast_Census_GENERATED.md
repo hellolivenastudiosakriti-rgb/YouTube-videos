@@ -5,32 +5,32 @@ Source: `01_Cast_and_Look_Bible.md` · generator: `tools/mbx.py census`
 
 | | भाग १ | भाग २ | भाग ३ | **पूरी त्रयी (unique)** |
 |---|---|---|---|---|
-| Named characters / beings (on screen) | 87 | 65 | 77 | **146** |
-| …of which speaking (own voice ID) | 65 | 51 | 41 | **102** |
-| Looks (age + costume states) | 144 | 93 | 99 | **261** |
-| **Reference sheets to make** (group sheet = 1) | 136 | 89 | 93 | **244** |
+| Named characters / beings (on screen) | 89 | 65 | 77 | **146** |
+| …of which speaking (own voice ID) | 67 | 51 | 41 | **103** |
+| Looks (age + costume states) | 146 | 93 | 99 | **261** |
+| **Reference sheets to make** (group sheet = 1) | 138 | 89 | 93 | **244** |
 | VFX design boards (no face sheet) | 1 | 2 | 0 | **2** |
-| Extras crowd-type sheets | 22 | 22 | 20 | **34** |
-| Creature / animal / emblem sheets | 17 | 10 | 18 | **29** |
+| Extras crowd-type sheets | 23 | 22 | 20 | **35** |
+| Creature / animal / emblem sheets | 20 | 10 | 18 | **32** |
 | Tier T1 characters | 18 | 18 | 18 | **18** |
-| Tier T2 characters | 32 | 30 | 33 | **52** |
-| Tier T3 characters | 37 | 17 | 26 | **76** |
+| Tier T2 characters | 33 | 30 | 33 | **52** |
+| Tier T3 characters | 38 | 17 | 26 | **76** |
 
-**Grand total reference images (characters + extras + creatures): 307** (+ 2 VFX design boards).
+**Grand total reference images (characters + extras + creatures): 311** (+ 2 VFX design boards).
 
 ## 2. Production order — sheets that must exist BEFORE each part starts
 
 | Part | New character sheets | Carried over from earlier parts |
 |---|---|---|
-| भाग १ — प्रतिज्ञा और सभा | **136** | 0 |
-| भाग २ — वन और शंख | **59** | 30 |
+| भाग १ — प्रतिज्ञा और सभा | **138** | 0 |
+| भाग २ — वन और शंख | **57** | 32 |
 | भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | **49** | 44 |
 
 Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supporting (full sheet) · **T3** cameo (single sheet or group sheet).
 
 ## 3. Part-wise cast list (CHAR → looks used in that part)
 
-### भाग १ — प्रतिज्ञा और सभा — 87 characters · 144 looks · 136 sheets
+### भाग १ — प्रतिज्ञा और सभा — 89 characters · 146 looks · 138 sheets
 
 | Tier | CHAR | नाम | Looks in this part | Voice |
 |---|---|---|---|---|
@@ -84,6 +84,7 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T2 | `CH_HIDIMBA` | हिडिंब | `HDM_A` | VOX_52 |
 | T2 | `CH_HIDIMBI` | हिडिंबा | `HDB_A` | VOX_53 |
 | T2 | `CH_GHATOTKACHA` | घटोत्कच | `GHT_A` | VOX_54 |
+| T2 | `CH_INDRA` | इंद्र | `IND_B` | VOX_44 |
 | T3 | `CH_SUTRADHARA` | सूत्रधार (स्थपति) | `SUT_A` | VOX_U01 |
 | T3 | `CH_ASTIKA` | आस्तीक | `AST_A` | — |
 | T3 | `CH_DASHARAJA` | दाशराज | `DAS_A` | VOX_U03 |
@@ -121,6 +122,7 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T3 | `CH_EKACHAKRA_SON` | ब्राह्मण का बालक | `EKS_A` | VOX_U47 |
 | T3 | `CH_GUEST_BRAHMIN` | अतिथि ब्राह्मण (एकचक्रा) | `GBR_A` | VOX_U48 |
 | T3 | `CH_BAKA` | बक | `BAK_A` | VOX_55 |
+| T3 | `CH_VARUNA` | वरुण | `VRN_A` | — |
 
 ### भाग २ — वन और शंख — 65 characters · 93 looks · 89 sheets
 
@@ -1461,7 +1463,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 
 **MAY_A · — · age ageless · P1**
 ```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: small wiry asura architect, soot-dark skin, brilliant restless eyes; soot-stained leather apron, measuring rods, bronze tools. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: small wiry asura architect, soot-dark skin, brilliant restless eyes; soot-stained leather apron, measuring rods, bronze tools [DESIGN: the CE gives Maya no look]. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; horns, fangs.
 ```
 </details>
@@ -1632,7 +1634,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: regal powerful god-king, golden-fair skin, curled black beard, calm ancient eyes; matted-haired old ascetic, bark cloth. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; thousand eyes on body, glow.
 ```
-**IND_B · Devarāja · age ageless · P2, P3**
+**IND_B · Devarāja · age ageless · P1, P2, P3**
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: regal powerful god-king, golden-fair skin, curled black beard, calm ancient eyes; gold diadem, white-and-gold garments, short golden vajra. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; thousand eyes on body, glow.
@@ -2209,6 +2211,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 * `X_CRAFTSMAN` (P1) — Builders: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: masons, carpenters, lapidaries; six varied individuals, full body.`
 * `X_MUSICIAN` (P1, P2, P3) — Bards and drummers: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: bards, drummers, conch-blowers; six varied individuals, full body.`
 * `X_PRISONER_KING` (P1) — Jarāsaṁdha's captives: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: 86 captive kings in chains; six varied individuals, full body.`
+* `X_DEVA_HOST` (P1) — The gods in arms: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: the gods of 1.218.30–37 in the sky, each with his own weapon (Yama's staff, Kubera's śibikā, Varuṇa's noose, Śiva's vicakra, the Aśvins' blazing herbs, Tvaṣṭṛ's mountain, Mitra's razor-edged discus, bows and swords); gandharvas and yakṣas with them; the Maruts round Indra (1.225.7); faces kept in glare and smoke; six varied individuals, full body.`
 * `CR_HORSE_WHITE_ARJUNA` (P1, P2, P3) — Arjuna's white gandharva horses: `photoreal wildlife reference, natural light: four silver-white horses with golden garlands, like white clouds, swift; side, front and 3/4 views.`
 * `CR_HORSE_SAINYA_SUGRIVA` (P1, P3) — Kṛṣṇa's horses: `photoreal wildlife reference, natural light: Kṛṣṇa's chariot horses Sainya and Sugrīva: one dappled grey, one pale bay, gold harness; in P3C08 with the rear pair Meghapuṣpa and Balāhaka, both dark grey (10.13.2); side, front and 3/4 views.`
 * `CR_HORSE_WAR` (P1, P2, P3) — Generic war horses: `photoreal wildlife reference, natural light: Iron-Age war horses, lean, leather tack; side, front and 3/4 views.`
@@ -2221,6 +2224,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 * `CR_DOG_HUNT` (P1) — The servant's dog: `photoreal wildlife reference, natural light: lean village hunting dog; side, front and 3/4 views.`
 * `CR_DOG_DHARMA` (P3) — The dog at Mahāprasthāna: `photoreal wildlife reference, natural light: lean patient dog, tawny, intelligent eyes; side, front and 3/4 views.`
 * `CR_ASHVASENA` (P1, P3) — Takṣaka's son: `photoreal wildlife reference, natural light: large dark serpent with a hooded head and gold-flecked eyes; side, front and 3/4 views.`
+* `CR_ASHVASENA_MOTHER` (P1) — Aśvasena's mother: `photoreal wildlife reference, natural light: a great dark she-serpent, rising into the air with her young son half-swallowed, tail last (1.218.6–7); side, front and 3/4 views.`
 * `CR_SNAKES_SATTRA` (P1, P3) — Falling serpents: `photoreal wildlife reference, natural light: white, black and blue snakes of all sizes; side, front and 3/4 views.`
 * `CR_SHARNGAKA` (P1) — Jaritā's four chicks: `photoreal wildlife reference, natural light: four unfledged chicks in a hollow tree; side, front and 3/4 views.`
 * `CR_BOAR_MUKA` (P2) — Giant boar (dānava): `photoreal wildlife reference, natural light: monstrous black boar; side, front and 3/4 views.`
@@ -2235,6 +2239,8 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 * `CR_WHITE_SERPENT` (P3) — Serpent leaving Balarāma: `photoreal wildlife reference, natural light: great white serpent sliding into the sea; side, front and 3/4 views.`
 * `CR_IRON_BHIMA` (P3) — The iron Bhīma: `photoreal wildlife reference, natural light: a life-size statue of dark hammered iron in Bhīma's exact likeness and build, made long ago for Duryodhana's mace practice (9.32.4, 11.11.27); side, front and 3/4 views.`
 * `CR_GATE_BEING` (P3) — The being at the camp gate: `photoreal wildlife reference, natural light: a colossal figure blocking the camp gate, lit as if by sun and moon at once; a tiger skin dripping blood, a black antelope skin over one shoulder, a living serpent for a sacred thread, great snakes coiled as armlets on long thick arms holding many weapons; a fanged gaping mouth, the face ringed by tongues of real fire, countless eyes over the body; out of its blaze step many dark-skinned men holding conch, discus and mace (10.6.3–9); side, front and 3/4 views.`
-* `CR_APE_BANNER` (P1, P2, P3) — Ape on Arjuna's banner: `photoreal wildlife reference, natural light: a fierce ape figure with a lion's tail atop the banner pole (the banner "roars"); side, front and 3/4 views.`
+* `CR_APE_BANNER` (P1, P2, P3) — Ape on Arjuna's banner: `photoreal wildlife reference, natural light: a divine monkey with the marks of a lion and a tiger, at the top of a golden flagstaff, as if roaring (1.216.12–13); great bhūtas on the banner (1.216.14); side, front and 3/4 views.`
 * `CR_GARUDA_BANNER` (P1, P3) — Kṛṣṇa's Garuḍa banner: `photoreal wildlife reference, natural light: golden Garuḍa emblem on Kṛṣṇa's own chariot; side, front and 3/4 views.`
 * `CR_FISH_TURTLE` (P1) — Boiling lake life: `photoreal wildlife reference, natural light: dead fish and turtles floating; side, front and 3/4 views.`
+* `CR_GARUDA_BIRDS` (P1) — Garuḍa-birds at Khāṇḍava: `photoreal wildlife reference, natural light: great birds of Garuḍa's kind with vajra-like wings, beaks and claws, diving from the sky (1.218.19–20); side, front and 3/4 views.`
+* `CR_ELEPHANT_INDRA` (P1) — Indra's white elephant: `photoreal wildlife reference, natural light: a huge white elephant, Indra's mount at Khāṇḍava (*pāṇḍuraṁ gajam*, 1.218.28); side, front and 3/4 views.`

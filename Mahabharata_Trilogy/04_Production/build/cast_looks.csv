@@ -180,7 +180,7 @@ UPP_SKR,CH_SHRUTAKARMAN,श्रुतकर्मा,—,~23,P3,group:GRP_UPAP
 UPP_STN,CH_SHATANIKA,शतानीक,—,~22,P3,group:GRP_UPAPANDAVA,"P3C07–P3C08, P3C10",—,"Nakula's son: fair, handsome, wavy hair; armour, sword",—
 UPP_SSN,CH_SHRUTASENA,"श्रुतसेन (10.8.57 में ""श्रुतकीर्ति"")",—,~21,P3,group:GRP_UPAPANDAVA,"P3C07–P3C08, P3C10",—,"Sahadeva's son: fair, serious, straight hair; armour, sword",—
 AGN_A,CH_AGNI,अग्नि,—,ageless,P1 P3,full,"P1C05–P1C06, P3C10",VOX_43,"huge tawny-bearded brahmin whose skin shimmers like heat-haze, eyes like embers; as a brāhmaṇa: tall as a great śāla tree, bright as molten gold, tawny, with a tawny beard, like the young sun, dark clothes (*kṛṣṇavāsā*), matted hair, a face like a lotus petal, blazing with energy [CE 1.214.30–31]; a faint heat-shimmer [DESIGN]","flames for hair, red skin"
-MAY_A,CH_MAYA,मय (असुर-शिल्पी),—,ageless,P1,full,P1C06,VOX_57,"small wiry asura architect, soot-dark skin, brilliant restless eyes; soot-stained leather apron, measuring rods, bronze tools","horns, fangs"
+MAY_A,CH_MAYA,मय (असुर-शिल्पी),—,ageless,P1,full,P1C06,VOX_57,"small wiry asura architect, soot-dark skin, brilliant restless eyes; soot-stained leather apron, measuring rods, bronze tools [DESIGN: the CE gives Maya no look]","horns, fangs"
 JRS_A,CH_JARASANDHA,जरासंध,—,~55,P1,full,P1C06,VOX_58,"massive scarred king of Magadha with a faint seam running down the centre of his body (joined by Jarā); wrestler's loincloth, oil, scars, the seam",split body
 JRK_A,CH_JARA_RAKSHASI,जरा (राक्षसी),—,ageless,P1,single,P1C06,—,"old rākṣasī, kindly-grotesque; ragged forest dress",—
 MGP_A,CH_MAGADHA_PRINCE,सहदेव (जरासंध-पुत्र),—,~20,P1,single,P1C06,—,"young prince of Magadha, frightened; Magadha silk",—
@@ -201,13 +201,13 @@ BAK_A,CH_BAKA,बक,—,ageless,P1,single,P1C05,VOX_55,"huge of body, great of 
 KRM_A,CH_KIRMIRA,किर्मीर,—,ageless,P2,single,P2C01,VOX_56,"Baka's brother: eyes like coals, arms like tree trunks; hide wrap, bone ornaments",—
 MTY_A,CH_MAITREYA,मैत्रेय,—,~70,P2,single,P2C01,VOX_U21,stern elder sage; bark cloth,—
 IND_A,CH_INDRA,इंद्र,Jaṭila tapasvī (disguise),old,P2,single,P2C02,VOX_44,"regal powerful god-king, golden-fair skin, curled black beard, calm ancient eyes; matted-haired old ascetic, bark cloth","thousand eyes on body, glow"
-IND_B,CH_INDRA,इंद्र,Devarāja,ageless,P2 P3,full,"P2C02–P2C03, P3C10",VOX_44,"regal powerful god-king, golden-fair skin, curled black beard, calm ancient eyes; gold diadem, white-and-gold garments, short golden vajra","thousand eyes on body, glow"
+IND_B,CH_INDRA,इंद्र,Devarāja,ageless,P1 P2 P3,full,"P1C06, P2C02–P2C03, P3C10",VOX_44,"regal powerful god-king, golden-fair skin, curled black beard, calm ancient eyes; gold diadem, white-and-gold garments, short golden vajra","thousand eyes on body, glow"
 IND_C,CH_INDRA,इंद्र,Brāhmaṇa (kavaca),old,P2,single,P2C05,VOX_44,"regal powerful god-king, golden-fair skin, curled black beard, calm ancient eyes; old brahmin, white beard, begging bowl, sly eyes","thousand eyes on body, glow"
 SHV_A,CH_SHIVA,शिव,Kirāta,ageless,P2,full,P2C02,VOX_45,"immense ageless being: as hunter, radiant like a golden tree; revealed, a calm ancient face, ash-pale skin, matted locks piled high; immense hunter radiant like a golden tree, wild hair bound with vines, hunter's garb, great bow, serpent-like arrows","blue skin, glowing third eye, neon"
 SHV_B,CH_SHIVA,शिव,Mahādeva,ageless,P2 P3,full,"P2C02, P2C04, P2C08, P3C04, P3C08",VOX_45,"immense ageless being: as hunter, radiant like a golden tree; revealed, a calm ancient face, ash-pale skin, matted locks piled high; calm ancient face, ash-pale skin, matted locks piled high, bow Pināka, a faint vertical mark on the brow","blue skin, glowing third eye, neon"
 UMA_A,CH_UMA,उमा,—,ageless,P2,single,P2C02,—,"goddess in hunter-woman guise, golden, serene; hunter-woman's garb matching the Kirāta",—
 YAM_A,CH_YAMA,यम,—,ageless,P2,group:GRP_LOKAPALA,P2C02,VOX_U41,"dark stern lord with a noose; dark robes, noose",—
-VRN_A,CH_VARUNA,वरुण,—,ageless,P2,group:GRP_LOKAPALA,P2C02,—,"sea-dark lord with a noose of rope and pearls; sea-dark robes, noose of rope and pearls",—
+VRN_A,CH_VARUNA,वरुण,—,ageless,P1 P2,group:GRP_LOKAPALA,"P1C06, P2C02",—,"sea-dark lord with a noose of rope and pearls; sea-dark robes, noose of rope and pearls",—
 KUB_A,CH_KUBERA,कुबेर,—,ageless,P2,group:GRP_LOKAPALA,P2C02,—,"stout golden lord with a heavy necklace; gold robes, heavy necklace",—
 MTL_A,CH_MATALI,मातलि,—,ageless,P2,full,P2C02–P2C04,VOX_46,"Indra's charioteer, lean ageless man, quick eyes; white-and-gold charioteer's garments",—
 CTS_A,CH_CHITRASENA,चित्रसेन (गंधर्व),—,ageless,P2,full,P2C03–P2C04,VOX_47,"beautiful gandharva king with musician's hands and playful eyes; flowing pale silks, vīṇā; silver armour in battle",wings

@@ -55,12 +55,12 @@
 | 4 | 28:50 | P1C05S35 INT. POTTER'S WORKSHOP — DAY — THE PUROHITA | Drupada ka sandesh: "Arjuna dharm se meri beti ko paaye" — aur Yudhiṣṭhira ka jawaab, jo apna naam nahi batata. | P1C05S36 INT. DRUPADA'S PALACE — DAY — THE WEAPONS; "A LOTUS FROM ONE LAKE TO ANOTHER" |
 | 5 | 36:00 | P1C05S50 INT. INDRAPRASTHA ROYAL HALL — DAY — NĀRADA AND THE RULE (SHADOW PLAY) | Ek niyam banta hai: Draupadī ke saath baithe bhai ko jo dekhe, woh baarah saal van mein. | P1C05S51 EXT. INDRAPRASTHA, THE PALACE GATE — DAY — THE BRĀHMAṆA'S COWS |
 
-## P1C06 · खांडव और मय-सभा (25:25) — 2 breaks
+## P1C06 · खांडव और मय-सभा (26:25) — 2 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 8:00 | P1C06S04 INSIDE THE FIRE — THE FOUR BIRDS | Pura van raakh — ek ped khada hai, chaar chhote sir baahar jhaankte hain. | P1C06S05 EXT./INT. INDRAPRASTHA — FOURTEEN MONTHS — MAYA BUILDS |
-| 2 | 15:55 | P1C06S09 MONTAGE — "दिग्विजय" |  | P1C06S10 INT. MAYA SABHĀ — THE RĀJASŪYA — ŚIŚUPĀLA |
+| 1 | 8:49 | P1C06S12 EXT. KHĀṆḌAVA — DAY — INDRA'S BOONS; SIX DAYS | Indra ka vachan: "जब भगवान महादेव प्रसन्न होंगे, तब मैं तुम्हें… सारे अस्त्र दूँगा।" — kab? "उस समय को मैं ही जानूँगा।" | P1C06S13 EXT. A LOVELY RIVERBANK — DAY — THREE TOGETHER |
+| 2 | 16:55 | P1C06S18 MONTAGE — "दिग्विजय" |  | P1C06S19 INT. MAYA SABHĀ — THE RĀJASŪYA — ŚIŚUPĀLA |
 
 ## P1C07 · द्यूत (28:45) — 3 breaks
 

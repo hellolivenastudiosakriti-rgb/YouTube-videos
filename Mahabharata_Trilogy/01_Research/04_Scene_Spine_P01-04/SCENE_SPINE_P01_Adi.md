@@ -2087,79 +2087,104 @@ Karṇa's birth and his gift of the armour are told twice in the CE. The Ādi gi
 ## Act 21 · Agni's request → Gāṇḍīva → the burning of Khāṇḍava → Maya → the Śārṅgakas (CE 1.215–1.225) · END OF ĀDI
 
 **AD-21-01 · "I am Pāvaka"** · `MAIN` · CE 1.215.1–11
-- Lines (CE): the brāhmaṇa: "I am a great eater. Give me one full meal." — "What food?" — "I am Pāvaka. Not ordinary food. Indra always guards Khāṇḍava, because his friend Takṣaka lives there with his band. Whenever I blaze, Indra pours rain. With you two, who know weapons, I can burn it. Hold back the rain and the creatures on every side" (1.215.2–11).
-- ⚠ Not CE: the reason for Agni's hunger — Śvetaki, Durvāsas, twelve years of ghee, Agni's indigestion, seven failed attempts, Brahmā's advice (App. 118); the Śveta and Śvetaketu versions (App. 120, 121). The CE gives no reason.
+- Near Khāṇḍava, the brāhmaṇa speaks to Arjuna and the Sātvata Vāsudeva (1.215.1).
+- Lines (CE): the brāhmaṇa: "I am a brāhmaṇa who eats much; I always eat without measure. Vārṣṇeya and Pārtha, I beg of you: give me one full meal" (1.215.2). Both: "With what food would you be satisfied? We will strive for that food" (1.215.3). He: "I do not want food: know me as Pāvaka. Give me the food that suits me. Indra always guards this Khāṇḍava forest; I cannot burn it while the great one guards it. His friend, the snake Takṣaka, always lives here; for his sake the vajra-holder guards the forest with his hosts… Seeing me blaze, he rains from the clouds… With you two, who know weapons, as helpers, I would burn the Khāṇḍava forest: that is the food I have chosen. You two will hold back those streams of water, and the creatures on every side" (1.215.5–11).
+- ⚠ Not CE: the reason for Agni's hunger: Śvetaki, Durvāsas, twelve years of ghee, Agni's indigestion, seven failed attempts, Brahmā's advice (App. 118; Ganguli CCXXV–CCXXVI tells it in full); the Śveta and Śvetaketu versions (App. 120, 121); more lines for Agni (*2107, *2108). The CE gives no reason.
+- Film: A26.1 (2:13:00, the hook).
 
 **AD-21-02 · "No bow equal to my arm"** · `MAIN` · CE 1.215.12–19
-- Lines (CE): Arjuna: "I have divine weapons enough to fight many thunderbolt-wielders, but no bow equal to my arm. I need inexhaustible arrows, a chariot that can carry them, and white horses swift as wind. Kṛṣṇa has no weapon equal to his strength. Give us the tools; we supply the manhood."
+- Bībhatsu answers Jātavedas, who wants to burn the forest against Śatakratu's will (1.215.12).
+- Lines (CE): Arjuna: "I have many excellent divine weapons, with which I could fight even many vajra-holders. But, lord, I have no bow equal to the strength of my arm… I need many inexhaustible arrows; no chariot can carry the arrows I want. I would want divine white horses swift as the wind, and a chariot roaring like clouds, bright as the sun. Likewise there is no weapon equal to Kṛṣṇa's strength… Tell us the means by which I could hold back Indra raining on the great forest. What must be done by manhood, we two will do, Pāvaka; give us the fitting means" (1.215.13–19).
+- ⚠ Not CE: "I have no quivers to fight Purandara" (*2109).
+- Film: A26.2.
 
 **AD-21-03 · Varuṇa's gifts: Gāṇḍīva and the ape-banner chariot** · `MAIN` · CE 1.216.1–20
-- Agni thinks of Varuṇa, who appears.
-- Lines (CE): Agni: "Give the bow and the two quivers that King Soma gave you, and the ape-marked chariot. Pārtha will do great work with Gāṇḍīva, Vāsudeva with the discus." Varuṇa: "I give."
-- Gāṇḍīva: "equal to a hundred thousand bows", worshipped by gods, dānavas and gandharvas for endless years, made by Brahmā of old; with two inexhaustible quivers (1.216.5–7, 1.216.17).
-- The chariot: silver-white Gandharva horses with gold garlands, swift as mind and wind; made by Prajāpati Bhauvana by his tapas; Soma rode it to defeat the dānavas; a golden flagstaff with a divine monkey, with lion- and tiger-marks, seeming to roar; bhūtas on the banner whose roar makes enemy soldiers faint (1.216.8–14).
-- Arjuna circles the chariot and bows to the gods; armoured, with sword and finger-guard, he mounts "like a righteous man boarding a vimāna"; he takes Gāṇḍīva, bows to Agni and strings it; those who hear the string twang are shaken (1.216.15–20).
-- ⚠ Not CE: the monkey named Hanūmān (*2114/*2115). The CE does not name it.
-- Film: trailer beat — the first twang of Gāṇḍīva.
+- Agni thinks of Varuṇa, the Āditya who dwells in the water; Varuṇa shows himself; Agni honours him (1.216.1–2).
+- Lines (CE): Agni: "The bow and the two quivers King Soma gave you: give both quickly, and the ape-marked chariot. Pārtha will do a very great work with Gāṇḍīva, and Vāsudeva with the discus" (1.216.3–4). Varuṇa: "I give" (1.216.4).
+- Gāṇḍīva: wondrous, unbreakable by weapons, crushing all weapons (1.216.5); made by Brahmā of old (1.216.17). Narration (CE): "Alone, it was equal to a hundred thousand… worshipped by gods, dānavas and gandharvas for endless years" (1.216.6–7). Two great inexhaustible quivers (1.216.7).
+- The chariot: silver-white Gandharva horses with gold garlands, like white clouds, swift as mind and wind; made by Prajāpati Bhauvana by his tapas; Soma conquered the dānavas on it; a golden flagstaff as lovely as Indra's bow (1.216.8–12). Narration (CE): "On it a divine monkey with the marks of a lion and a tiger, standing at the top, shone as if roaring" (1.216.13). Great bhūtas on the banner, at whose roar the enemy's soldiers lose their senses (1.216.14).
+- Arjuna circles the chariot and bows to the gods; in mail, with sword and lizard-skin finger-guards, he mounts it like a man of merit boarding a vimāna; he takes Gāṇḍīva, bows to Agni and strings it with force (1.216.15–18). Narration (CE): "As the mighty Pāṇḍava fitted the string, those who heard its sound there trembled in their minds" (1.216.19). Kaunteya, ready, is glad (1.216.20).
+- ⚠ Not CE: the monkey named Hanūmān (*2114, *2115); Ganguli's "the ape seemed bent upon burning everything it beheld" (the CE: *vinardann iva*, as if roaring); further lines on the gifts (*2110–*2113); Arjuna mounting "by Viṣṇu's command" (*2116). Varuṇa coming out of a river, and the bow "rising from the water": not in the CE.
+- Film: A26.3; trailer beat: the first twang of Gāṇḍīva.
 
 **AD-21-04 · The discus and Kaumodakī** · `MAIN` · CE 1.216.21–25
-- Agni gives Kṛṣṇa a discus with a vajra hub, and the Āgneya weapon: it will return to his hand each time it is thrown, having killed (1.216.21–24).
+- Agni gives Kṛṣṇa a discus with a vajra hub, and the dear Āgneya weapon (1.216.21).
+- Lines (CE): Agni: "With this, Madhusūdana, you will conquer even non-humans in battle… With this you will always surpass men, gods, rākṣasas, piśācas, daityas and nāgas. Each time it is thrown at enemies, having killed, unchecked, it will come back to your hand" (1.216.22–24).
 - Varuṇa gives Kṛṣṇa the mace Kaumodakī, thunder-voiced (1.216.25).
 - ⚠ Not CE: the name "Sudarśana" here (*2117); Kṛṣṇa becoming Arjuna's charioteer at Khāṇḍava and Kṛṣṇa stringing Gāṇḍīva (App. 119).
+- Film: A26.4.
 
 **AD-21-05 · The forest ringed with fire** · `MAIN` · CE 1.216.26–34
-- Lines (CE): Kṛṣṇa and Arjuna: "We can fight all the gods and asuras together, let alone one thunderbolt-wielder fighting for a snake."
-- Agni takes his blazing form, rings the forest with seven flames and burns it "like the end of an age".
+- Kṛṣṇa and Pāṇḍava, glad, skilled in weapons, armed, with chariots and banners, speak to Pāvaka (1.216.26).
+- Lines (CE): both: "Lord, we two can fight even all the gods and asuras: how much more one vajra-holder who wants to fight for a snake!" (1.216.27). Arjuna: "With discus and weapon, there is nothing in the three worlds Janārdana could not conquer. With Gāṇḍīva and the two quivers, I too dare conquer the worlds in battle, Pāvaka. Surround it on all sides with a great blaze, lord, and blaze up now, as you wish; we two are ready to help" (1.216.28–30).
+- Agni takes his fiery form; seven-flamed, he rings Khāṇḍava and burns it in anger, as if showing the end of an age, roaring like thunder; the burning forest shines like golden Meru (1.216.31–34).
+- ⚠ Not CE: more lines in the reply (*2118–*2120). Kṛṣṇa's Garuḍa banner: the CE says only "with banners" (1.216.26).
+- Film: A26.4.
 
 **AD-21-06 · Two chariots, two sides: the slaughter** · `MAIN` · CE 1.217.1–16
-- "Those two tigers among men, on two chariots, stood on either side of the forest" (1.217.1). Wherever a creature fled, they ran it down; the two chariots seemed one (1.217.2–3).
-- Creatures half-burnt, eyes bursting; some clasping children, parents or brothers, unable to let go, died with them; some leap up and fall back into the fire; ponds boil; turtles and fish die by thousands (1.217.4–10).
-- Arjuna cuts the flyers to pieces and, laughing, throws them back into the fire (1.217.11).
-- The flames frighten heaven. Lines (CE): the gods to Indra: "Is it the end of the worlds?" (1.217.14–16).
-- Film: Kṛṣṇa is not Arjuna's charioteer here. The horror is CE and should not be softened.
+- Narration (CE): "Those two tigers among men, on two chariots, standing on both sides of the forest, made a great slaughter of creatures in every direction" (1.217.1). Wherever a creature fled, they ran it down; no gap; the two chariots seemed to whirl (1.217.2–3).
+- Creatures half-burnt, eyes bursting, crying in all directions (1.217.4–5). Narration (CE): "Some clasped their sons, others their fathers and mothers; out of love they could not let go, and so they died" (1.217.6). Some leap up, whirl and fall back into the fire; ponds boil; turtles and fish die by thousands; the burning bodies look like fires with bodies (1.217.7–10).
+- Narration (CE): "Those who flew up so, Pārtha cut to pieces with arrows and, laughing, threw into the blazing fire" (1.217.11).
+- The roar like the churned ocean; the flames frighten heaven; the gods go to Indra (1.217.12–15). Lines (CE): the gods: "Are all these men being burned by the fire? Lord of the immortals, has the destruction of the worlds come?" (1.217.16).
+- ⚠ Not CE: added verses (*2121–*2123); Kṛṣṇa as charioteer (App. 119).
+- Film: A26.5. Kṛṣṇa is not Arjuna's charioteer here. The horror is CE and should not be softened.
 
 **AD-21-07 · Indra's rain dries in the air** · `MAIN` · CE 1.217.17–22
-- Indra rains "streams thick as axle-poles"; the water dries in mid-air.
+- Indra sets out to free Khāṇḍava and covers the sky with a great net of clouds (1.217.17–18).
+- Narration (CE): "Then the thousand-eyed one rained, loosing streams as thick as an axle, by the hundred thousand… by the heat of the fire they dried in the sky itself; not one reached Pāvaka" (1.217.19–20).
+- Indra, angry, rains more; flame and streams, smoke and lightning, thunder (1.217.21–22).
+- Film: A26.6.
 
 **AD-21-08 · Aśvasena: the mother who swallowed her son** · `MAIN` · CE 1.218.1–11
-- Arjuna roofs the whole forest with arrows; nothing can get out (1.218.1–3). Takṣaka is not there; he has gone to Kurukṣetra (1.218.4).
-- His son Aśvasena cannot get out. His mother swallows him, head first, then tail, and flies up. Arjuna cuts off her head with a broad arrow.
-- Indra, to save him, stuns Arjuna with wind and rain, and Aśvasena escapes.
-- Lines (CE): Arjuna, Agni and Vāsudeva curse the snake: "May you be without a foothold" (1.218.11).
-- Film: a later payoff is said to come in the Karṇa Parva (outside P01–04; not checked here).
+- Arjuna wards off Indra's rain with his weapons and roofs the whole forest with arrows; nothing can get out (1.218.1–3).
+- Narration (CE): "But Takṣaka, the mighty king of snakes, was not there: while that forest burned, he was at Kurukṣetra" (1.218.4). "Aśvasena, pressed by Kaunteya's arrows, could not get out; his mother, a serpent's daughter, swallowed him to free him… first his head was swallowed, then his tail; and the snake-mother, anxious for her son, rose up" (1.218.5–7).
+- Arjuna cuts off her head with a sharp broad-edged arrow; Indra sees; to free Aśvasena he stuns Arjuna with wind and rain, and Aśvasena escapes. Seeing that trick, Arjuna cuts every sky-goer in two and three (1.218.8–10).
+- Lines (CE): Bībhatsu, Pāvaka and Vāsudeva curse the snake: "May he be without a foothold!" (1.218.11).
+- ⚠ Not CE: added verses (*2124–*2126).
+- Film: A26.7. A later payoff is said to come in the Karṇa Parva (outside P01–04; not checked here).
 
 **AD-21-09 · Arjuna against Indra's storm** · `MAIN` · CE 1.218.12–18
 - Remembering that trick, Arjuna angrily fights Indra, spreading the sky with arrows (1.218.12).
-- Indra's weapon fills the sky; wind, ocean-churning, cloudbursts. Arjuna's Vāyavya weapon kills the storm; the sky clears to a cool breeze and a normal sun (1.218.12–17). Agni blazes unopposed (1.218.18).
+- Indra's weapon fills the sky: wind churning the oceans, clouds pouring streams. Arjuna's Vāyavya weapon breaks the clouds; the streams dry, the lightning dies (1.218.13–16). Narration (CE): "In a moment the sky was calm, with a pleasant cool wind, and the sun's disc back in its natural place" (1.218.17). Agni blazes unopposed (1.218.18).
+- ⚠ Not CE: added verses (*2127).
+- Film: A26.8.
 
 **AD-21-10 · The armed gods** · `MAIN` · CE 1.218.19–42
-- Garuḍa-birds and nāgas, then gods, gandharvas, yakṣas, rākṣasas and pannagas attack with iron balls, discs, stones and bhuśuṇḍīs. Arjuna's arrows take their heads; Kṛṣṇa's discus massacres daityas and dānavas.
-- Lines (CE): Indra on his white elephant hurls the vajra: "They are dead."
-- The gods' weapons: Yama the kāladaṇḍa; Kubera the śibikā; Varuṇa the noose; Śiva the vicakra; the Aśvins blazing herbs; Dhātṛ a bow; Jaya a club; Tvaṣṭṛ a mountain; Aṃśa a spear; Mṛtyu an axe; Aryaman an iron bar; Mitra a razor-discus; Pūṣan, Bhaga, Savitṛ bows and swords; also Rudras, Vasus, Maruts, Viśvedevas and Sādhyas.
-- Portents "like the end of an age". The two stand unafraid and drive the gods back again and again; the gods flee to Indra; the sages in the sky marvel (1.218.38–42).
-- ⚠ Not CE: Skanda with his spear (*2130).
+- Garuḍa-birds with vajra-like wings, beaks and claws, and nāgas spitting venom, attack; Arjuna cuts them down (1.218.19–22). Gods, gandharvas, yakṣas, rākṣasas and pannagas attack with iron balls, discs, stones and bhuśuṇḍīs; Arjuna's arrows take their heads; Kṛṣṇa's discus massacres daityas and dānavas (1.218.23–27).
+- Lines (CE): Indra on his white elephant hurls the vajra: "These two are slain!" (1.218.28–29).
+- Narration (CE): "King Yama the staff of Time, the lord of wealth the śibikā, Varuṇa there the noose, and Śiva the vicakra" (1.218.30–31). Also the Aśvins blazing herbs; Dhātṛ a bow; Jaya a club; Tvaṣṭṛ a mountain; Aṃśa a śakti; Mṛtyu an axe; Aryaman an iron bar; Mitra a razor-edged discus; Pūṣan, Bhaga, Savitṛ bows and swords; the Rudras, Vasus, Maruts, Viśvedevas and Sādhyas (1.218.32–37).
+- Narration (CE): "In that great battle wondrous portents were seen, like those of the end of an age… but the two Acyutas, fearless, unassailable in battle, stood with their bows strung" (1.218.38–39). They drive the gods back again and again; the gods flee to Indra (1.218.40–41). "Seeing the gods held back by Mādhava and Arjuna, the sages standing in the sky were amazed" (1.218.42).
+- ⚠ Not CE: Skanda with his spear (*2130, *2131; Ganguli has it); added verses (*2128, *2129).
+- Film: A26.8.
 
 **AD-21-11 · The Mandara peak** · `MAIN` · CE 1.218.43–50
-- Indra, "extremely pleased" at their valour, fights on to test them. He rains rocks, then tears a peak off Mandara and hurls it at Arjuna, who shatters it into a thousand pieces, "like sun, moon and planets falling". The falling rocks kill more creatures.
-- Film: trailer beat.
+- Narration (CE): "And Śakra, seeing their valour again and again in battle, was very pleased, and fought them again" (1.218.43).
+- He rains rocks to know Savyasācin's strength; Arjuna strikes them down; Indra rains more (1.218.44–45). Narration (CE): "Then Indra's son, with very swift arrows, made that rain of rocks melt away, delighting his father" (1.218.46).
+- Indra tears a great peak of Mandara, with its trees, with both hands and hurls it; Arjuna's blazing arrows shatter it into a thousand pieces (1.218.47–48). Narration (CE): "The breaking mountain looked like the sky falling apart, with sun, moon and planets" (1.218.49). The falling rocks kill more creatures (1.218.50).
+- Film: A26.9; trailer beat.
 
 **AD-21-12 · The voice: "They are Nara and Nārāyaṇa"** · `MAIN` · CE 1.219.1–22
-- Kṛṣṇa's discus cuts down rākṣasas, dānavas and beasts by hundreds; his form becomes terrible, "the soul of all beings" (1.219.4–8).
-- No god or dānava can defeat them; the gods turn away. Indra, pleased, praises them (1.219.9–11).
-- Lines (CE): a bodiless voice: "Your friend Takṣaka is not here — he went to Kurukṣetra. You cannot beat Vāsudeva and Arjuna; they are Nara and Nārāyaṇa. Go; see this destruction of Khāṇḍava as fated" (1.219.12–18).
-- Indra lets go of his anger and leaves for heaven; the gods follow. Kṛṣṇa and Arjuna roar like lions and burn on without fear (1.219.19–22).
+- The creatures of the forest flee in terror (1.219.1–3). Kṛṣṇa's discus cuts down rākṣasas, dānavas and beasts by hundreds; the rākṣasas, smeared with fat and blood, look like clouds at dusk; it returns to his hand again and again (1.219.4–7). Narration (CE): "As he killed all beings so, the form of him who is the self of all beings became very fierce" (1.219.8).
+- No god or dānava can defeat them; the gods turn away. Indra, pleased, stands praising them (1.219.9–11).
+- Lines (CE): a bodiless voice, deep and grave: "Your friend Takṣaka is not here: at the time of Khāṇḍava's burning he went to Kurukṣetra. Śakra, you cannot defeat Vāsudeva and Arjuna standing firm in this battle: understand this word of mine. These two are the gods Nara and Nārāyaṇa, famed in heaven; you too know their strength and valour. They cannot be conquered in any world… So, Vāsava, go from here with the gods; and see this destruction of Khāṇḍava as fated" (1.219.12–18).
+- Indra, "it is true", lets go of his anger and leaves for heaven; the gods follow. Kṛṣṇa and Arjuna roar like lions and burn on without fear (1.219.19–22).
+- ⚠ Not CE: added verses (*2132).
+- Film: A26.10.
 
 **AD-21-13 · Agni feeds** · `MAIN` · CE 1.219.23–34
-- Arjuna pierces "a hundred with one, one with a hundred"; no creature can even look at them (1.219.23–31).
-- Agni drinks the fat, blood and marrow, smokeless, "eyes, tongue, mouth and hair all blazing", and is satisfied (1.219.32–34).
+- Arjuna drives off the gods as wind drives clouds; no creature can even look at him (1.219.23–25). Narration (CE): "He pierced one with a hundred, and a hundred with one arrow; lifeless, they fell into the fire as if struck by Time itself" (1.219.26).
+- No refuge anywhere; the cries; the fish of the Gaṅgā and the sea tremble; Hari's discus kills those who come out (1.219.27–31).
+- Narration (CE): "The smokeless fire was seen above, in the sky… blazing-eyed, blazing-tongued… his hair blazing upward… Having that nectar made by Kṛṣṇa and Arjuna, the fire was glad and satisfied" (1.219.32–34).
+- ⚠ Not CE: added verses (*2133, *2134).
+- Film: A26.11.
 
 **AD-21-14 · Maya: "Don't be afraid"** · `MAIN` · CE 1.219.35–40
-- Kṛṣṇa sees the asura Maya fleeing from Takṣaka's house. Agni chases him in bodily form, matted-haired and roaring; Kṛṣṇa raises the discus.
-- Lines (CE): Maya: "Run to me, Arjuna!" Arjuna: "Don't be afraid."
-- Kṛṣṇa will not kill Namuci's brother Maya, and Agni does not burn him.
-- "Agni did not burn six: Aśvasena, Maya, and four Śārṅgaka birds" (1.219.40).
-- ⚠ Not CE: "15 days" (*2138).
-- Film: the seed of the Sabhā hall (Part 1A).
+- Kṛṣṇa sees the asura Maya fleeing from Takṣaka's house. Agni, wind-driven, takes a body, matted-haired, roaring like a cloud, and chases him; Kṛṣṇa raises the discus (1.219.35–36).
+- Lines (CE): Maya: "Run to me, Arjuna!" (1.219.37). Arjuna: "Do not be afraid" (1.219.38).
+- Kṛṣṇa will not kill Namuci's brother Maya, and Agni does not burn him (1.219.39).
+- Narration (CE): "In that burning forest, the fire did not burn six: Aśvasena, Maya, and four Śārṅgakas" (1.219.40).
+- ⚠ Not CE: "15 days" (*2138); added verses (*2135, *2136); "do not fear" said again and more to Maya (*2137).
+- Film: A26.11; the four chicks are seen, their tale is the series mirror S14; the seed of the Sabhā hall (A27).
 
 **AD-21-15 · Mandapāla's debt** · `EXT` · CE 1.220
 - An ascetic sage finds his heavenly worlds closed: men are born in debt — to ritual, to study and to offspring; "you have no children" (1.220.5–14).
@@ -2183,16 +2208,16 @@ Karṇa's birth and his gift of the armour are told twice in the CE. The Ādi gi
 - Lines (CE): Mandapāla: "I knew Agni had promised, and I knew your mother's dharma and your strength; that is why I did not come." He leaves with his wife and sons (1.225.1–4).
 
 **AD-21-19 · Indra's boons; six days** · `MAIN` · CE 1.225.5–17
-- Agni drinks rivers of fat, is satisfied, and shows himself to Arjuna (1.225.5–6).
-- Lines (CE): Indra descends with the Maruts: "A deed hard even for the immortals. Choose boons." Arjuna asks for all of Indra's weapons.
-- Lines (CE): Indra: "When the blessed Mahādeva is pleased with you, then I will give you all the weapons. I will know the time. For your great tapas I will give them — all the Āgneya, all the Vāyavya, all mine" (1.225.9–12).
-- Kṛṣṇa asks for everlasting friendship with Pārtha; Indra grants it and returns to heaven (1.225.13–14).
-- "Agni burned the forest with its beasts and birds for five and one days" — six days (1.225.15).
-- Lines (CE): Agni: "I am satisfied by you two. I give you leave, heroes: go wherever you wish" (1.225.16–17).
-- ⚠ Not CE: the Pāśupata request (*2159); Agni saying the bow, quivers and chariot are theirs to keep (*2160).
-- Film: Indra's promise pays off in the forest years — Śiva as the Kirāta grants the Pāśupata (3.40–3.41), then Indra's heaven (VA spine).
+- The lord burns Khāṇḍava with the two Kṛṣṇas; drinking rivers of fat, Pāvaka is satisfied and shows himself to Arjuna (1.225.5–6). Indra descends with the Maruts (1.225.7).
+- Lines (CE): Indra: "You two have done this deed, hard even for the immortals. Choose boons: I am pleased" (1.225.8). Arjuna asks for all of Indra's weapons; Indra sets the time (1.225.9).
+- Lines (CE): Indra: "When the blessed Mahādeva is pleased, then I will give you, Pāṇḍava, all the weapons. I myself will know that time… All the Āgneya, all the Vāyavya too, and all of mine, you will receive, Dhanaṃjaya" (1.225.10–12).
+- Kṛṣṇa takes everlasting friendship with Pārtha; Indra grants it and returns to heaven (1.225.13–14).
+- Narration (CE): "And Pāvaka, having burned that forest with its beasts and birds for five days and one, stopped, well satisfied" (1.225.15).
+- Lines (CE): Agni: "You two best of men have satisfied me as I wished. I give you leave, heroes: go where you wish" (1.225.16–17).
+- ⚠ Not CE: the Pāśupata request (*2159); Agni saying the bow, quivers and chariot are theirs to keep (*2160); Maya speaking to Arjuna here (*2161). Ganguli slips: "When the illustrious Madhava becomes pleased" (the CE: *mahādevo*, 1.225.10); "five and ten days" (the CE: five days and one, 1.225.15).
+- Film: A26.12. Indra's promise pays off in the forest years: Śiva as the Kirāta grants the Pāśupata (3.40–3.41), then Indra's heaven (VA spine).
 
 **AD-21-20 · Three on the riverbank** · `MAIN` · CE 1.225.18–19
-- Arjuna, Vāsudeva and the dānava Maya, all three, walk round and sit down together on a lovely riverbank. End of the Ādi.
-- ⚠ Not CE: Śvetaketu (App. 121).
-- Film: the last CE image of the Ādi; the smoke of Khāṇḍava behind them.
+- Narration (CE): "Arjuna, Vāsudeva and the dānava Maya: all three walked round, and sat down together on a lovely riverbank" (1.225.18–19). End of the Ādi.
+- ⚠ Not CE: an extra chapter after 1.225 in a few manuscripts, telling again why Agni burned Khāṇḍava, with the king called Śvetaketu (App. 121).
+- Film: A26.13; the last CE image of the Ādi; the smoke of Khāṇḍava behind them [BRIDGE].

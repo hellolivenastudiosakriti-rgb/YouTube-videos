@@ -599,26 +599,35 @@ This sequence is an intercut, in this order:
 - **Screenplay:** `../03_Screenplays/1A/A25_Ek_Saans_Bhar_Sukh.md` (v1, 22 Dec).
 
 **A26 · Khāṇḍava (2:13–2:22)**
-- **HOOK@133:** "I am Pāvaka" (1.215.1–11). Indra guards the forest for Takṣaka. The CE gives no reason for Agni's hunger; App. 118 is not CE.
-- **"No bow equal to my arm"** (1.215.12–19).
-- **SET@135:**
-  - Varuṇa's Gāṇḍīva, "equal to a hundred thousand bows";
-  - the chariot with silver-white horses and a golden staff with a divine monkey, unnamed in the CE (1.216.5–17);
-  - the first twang, and "those who hear the string are shaken" (1.216.20);
-  - then the discus and Kaumodakī (AD-21-04), and the ring of fire (AD-21-05).
-- **SET@136 · Two chariots, two sides:**
-  - creatures clasping children, parents or brothers die with them (1.217.4–10);
-  - Arjuna, laughing, throws the flyers back into the fire (1.217.11).
+- **HOOK@133 (AD-21-01):** "I am a brāhmaṇa who eats much… give me one full meal" (1.215.2). "With what food?" (1.215.3). "I do not want food: know me as Pāvaka" (1.215.5). Indra guards the forest for his friend Takṣaka and rains whenever Agni blazes (1.215.6–9). The CE gives no reason for Agni's hunger; App. I No. 118 is not CE.
+- **"No bow equal to my arm" (AD-21-02):** divine weapons enough for many vajra-holders, but no bow, no inexhaustible arrows, no white horses, no chariot that roars like clouds; "what manhood must do, we two will do" (1.215.13–19).
+- **SET@135 (AD-21-03):**
+  - Agni thinks of Varuṇa, who shows himself (1.216.1–2): "The bow and the two quivers King Soma gave you: give both quickly." Varuṇa: "I give" (1.216.3–4).
+  - Gāṇḍīva, "alone equal to a hundred thousand", worshipped for endless years (1.216.6–7); the chariot with silver-white horses and a golden flagstaff; the monkey with lion and tiger marks, "as if roaring", unnamed in the CE (1.216.8–14);
+  - Arjuna strings the bow himself: "those who heard its sound trembled in their minds" (1.216.18–19).
+  - Then the discus with a vajra hub and Kaumodakī (AD-21-04): "how much more one vajra-holder who wants to fight for a snake!" (1.216.27).
+- **SET@136 (AD-21-05, AD-21-06):**
+  - seven flames ring the forest "as if showing the end of an age" (1.216.32);
+  - "two chariots, on both sides of the forest" (1.217.1); "some clasped their sons, others their fathers and mothers; out of love they could not let go, and so they died" (1.217.6);
+  - Arjuna, laughing, throws the flyers into the fire (1.217.11). The gods: "Has the destruction of the worlds come?" (1.217.16).
   - The horror is CE and is not softened. Kṛṣṇa is not Arjuna's charioteer here.
-- **Indra and Aśvasena:** Indra's rain dries in the air (AD-21-07). The mother snake who swallowed her son (1.218.1–11).
-- **SET@138:**
-  - Arjuna against the storm (AD-21-09); the gods armed (AD-21-10); the Mandara peak (AD-21-11);
-  - the voice: "They are Nara and Nārāyaṇa. Go" (1.219.12–18);
-  - Agni feeds (AD-21-13);
-  - Maya: "Run to me, Arjuna!" / "Don't be afraid" (AD-21-14).
-- **The four Śārṅgaka bird tales** (AD-21-15 to AD-21-18) go to the series.
-- **Six days;** Indra's boons (AD-21-19). This pays off in 1B: the Pāśupata, Indra's heaven.
-- **QUIET@141:** Arjuna, Vāsudeva and Maya walk round and sit together on a riverbank (1.225.18–19), the forest smoking behind them. This is the end of the Ādi.
+- **Indra and Aśvasena (AD-21-07, AD-21-08):** the streams "as thick as an axle" dry in the sky (1.217.19–20). Takṣaka is at Kurukṣetra (1.218.4). The mother who swallows her son, head first, then the tail; her head cut off; Indra's wind frees him; the curse "May he be without a foothold!" (1.218.5–11).
+- **SET@138 (AD-21-09 to AD-21-11):**
+  - the Vāyavya clears the sky (1.218.15–17); Garuḍa-birds, nāgas, gods, yakṣas, rākṣasas attack;
+  - Indra on his white elephant: "These two are slain!" (1.218.28–29); "Yama the staff of Time, Kubera the śibikā, Varuṇa the noose, Śiva the vicakra" (1.218.31); the two stand unafraid (1.218.39);
+  - Indra "very pleased" fights on; Arjuna melts the rain of rocks "delighting his father" (1.218.43–46); the Mandara peak in a thousand pieces "like the sky falling apart" (1.218.47–49).
+- **The voice (AD-21-12):** "These two are the gods Nara and Nārāyaṇa… see this destruction of Khāṇḍava as fated" (1.219.13–18). Indra goes; the two roar like lions (1.219.19–22).
+- **Agni satisfied; Maya (AD-21-13, AD-21-14):** "one with a hundred, and a hundred with one" (1.219.26); the smokeless fire in the sky, satisfied (1.219.32–34). Maya: "Run to me, Arjuna!" Arjuna: "Do not be afraid" (1.219.37–38). "The fire did not burn six" (1.219.40).
+- **The four Śārṅgaka bird tales** (AD-21-15 to AD-21-18, 1.220–1.225.4) go to the series (mirror S14). The film shows the four chicks once, on 1.219.40.
+- **Indra's boons; six days (AD-21-19):** "When the blessed Mahādeva is pleased, I will give you all the weapons" (1.225.10); Kṛṣṇa's boon is everlasting friendship with Pārtha (1.225.13); "five days and one" (1.225.15). This pays off in 1B: the Pāśupata (3.40–3.41), Indra's heaven.
+- **QUIET@141 (AD-21-20):** Arjuna, Vāsudeva and the dānava Maya walk round and sit together on a lovely riverbank (1.225.18–19), the forest smoking behind them [BRIDGE]. This is the end of the Ādi.
+- **Not CE:** the reason for Agni's hunger (App. I No. 118; Śveta and Śvetaketu, Nos. 120–121); Hanūmān (*2114–*2115); the ape "bent upon burning everything it beheld" (Ganguli); "by Viṣṇu's command" (*2116); "Sudarśana" (*2117); Kṛṣṇa as charioteer and stringing Gāṇḍīva (App. I No. 119); Skanda (*2130–*2131); fifteen days (*2138; Ganguli too); the Pāśupata request (*2159); "Madhava" for *mahādevo* (Ganguli, 1.225.10); the bow and chariot "yours to keep" (*2160); Maya offering here to build (*2161).
+- **Notes from the screenplay (22 Dec):**
+  - Thirteen scenes, 9:00. 41 spoken lines, 195 pādas checked. One [BRIDGE] (the smoke behind the three on the riverbank).
+  - Looks: `IND_B` and `VRN_A` now in Part 1 (P1C06). New: `X_DEVA_HOST` (the gods in arms), `CR_GARUDA_BIRDS`, `CR_ELEPHANT_INDRA`, `CR_ASHVASENA_MOTHER`; voice `VOX_73` (Varuṇa). `CR_APE_BANNER` now from the CE ("marks of a lion and a tiger", 1.216.13; the old "lion's tail" is not CE). `CR_GARUDA_BANNER` on Kṛṣṇa's chariot stays as [DESIGN]. `LOC_KHANDAVA` rewritten from the CE.
+  - Cue `MUS_P1C06_B` was "Gāṇḍīva rises from the water": the CE has Varuṇa show himself and give the bow (1.216.2–7). Renamed "Varuṇa's gifts". `MUS_P1C06_D` is now "The fire ends".
+  - Production `P1C06` S01–S04 (8:00) become S01–S13 (9:00). The old S04 (the chicks' hymn, a paraphrase of 1.222–1.223) is gone: the bird tales are the series mirror. The chapter grows by 1:00; P1C07 moves on by 1:00. Old S05 onward are now S14 onward.
+- **Screenplay:** `../03_Screenplays/1A/A26_Khandav.md` (v1, 22 Dec).
 
 ### Act V · The hall (2:22–3:15)
 
@@ -863,6 +872,8 @@ These cards are not in the theatrical cut, or appear there only as a mirror.
 | Ulūpī bears Irāvat here; her boon of invincibility in water | Stars *2025, *2029. The CE: one night; at sunrise he leaves (1.206.34) | AD-19-03 |
 | Kuntī smells Subhadrā's head and blesses her | Star *2070 (Ganguli). The CE: Subhadrā bows to Pṛthā; Kuntī is very pleased (1.213.18, 21) | AD-20-03 |
 | Hanumān on the Khāṇḍava banner; "Sudarśana" at Khāṇḍava; Kṛṣṇa as charioteer | An unnamed monkey; the discus is not named; two chariots | AD-21-03, AD-21-06 |
+| The reason for Agni's hunger (Śvetaki, Durvāsā, twelve years of ghee) | App. I No. 118 (Ganguli tells it in full); Nos. 120–121. The CE: "know me as Pāvaka"; no reason (1.215.5–11) | AD-21-01 |
+| Indra: "when Mādhava is pleased" | Ganguli (CCXXXVI). The CE: "when Mahādeva is pleased" (*mahādevo*, 1.225.10) | AD-21-19 |
 | Khāṇḍava burns fifteen days | Six days | AD-21-19 |
 | Jarāsaṃdha torn into two halves | His back is broken | SA-02-10 |
 | Kṛṣṇa counting a hundred offences aloud | He kills mid-sentence | SA-04-11 |

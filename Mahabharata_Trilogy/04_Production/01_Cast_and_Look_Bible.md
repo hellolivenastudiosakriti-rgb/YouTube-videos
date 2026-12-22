@@ -350,7 +350,7 @@
 | UPP_STN | CH_SHATANIKA | — | ~22 | P3 | group:GRP_UPAPANDAVA | P3C07–P3C08, P3C10 | armour, sword |
 | UPP_SSN | CH_SHRUTASENA | — | ~21 | P3 | group:GRP_UPAPANDAVA | P3C07–P3C08, P3C10 | armour, sword |
 | AGN_A | CH_AGNI | — | ageless | P1,P3 | full | P1C05–P1C06, P3C10 | as a brāhmaṇa: tall as a great śāla tree, bright as molten gold, tawny, with a tawny beard, like the young sun, dark clothes (*kṛṣṇavāsā*), matted hair, a face like a lotus petal, blazing with energy [CE 1.214.30–31]; a faint heat-shimmer [DESIGN] |
-| MAY_A | CH_MAYA | — | ageless | P1 | full | P1C06 | soot-stained leather apron, measuring rods, bronze tools |
+| MAY_A | CH_MAYA | — | ageless | P1 | full | P1C06 | soot-stained leather apron, measuring rods, bronze tools [DESIGN: the CE gives Maya no look] |
 | JRS_A | CH_JARASANDHA | — | ~55 | P1 | full | P1C06 | wrestler's loincloth, oil, scars, the seam |
 | JRK_A | CH_JARA_RAKSHASI | — | ageless | P1 | single | P1C06 | ragged forest dress |
 | MGP_A | CH_MAGADHA_PRINCE | — | ~20 | P1 | single | P1C06 | Magadha silk |
@@ -371,13 +371,13 @@
 | KRM_A | CH_KIRMIRA | — | ageless | P2 | single | P2C01 | hide wrap, bone ornaments |
 | MTY_A | CH_MAITREYA | — | ~70 | P2 | single | P2C01 | bark cloth |
 | IND_A | CH_INDRA | Jaṭila tapasvī (disguise) | old | P2 | single | P2C02 | matted-haired old ascetic, bark cloth |
-| IND_B | CH_INDRA | Devarāja | ageless | P2,P3 | full | P2C02–P2C03, P3C10 | gold diadem, white-and-gold garments, short golden vajra |
+| IND_B | CH_INDRA | Devarāja | ageless | P1,P2,P3 | full | P1C06, P2C02–P2C03, P3C10 | gold diadem, white-and-gold garments, short golden vajra |
 | IND_C | CH_INDRA | Brāhmaṇa (kavaca) | old | P2 | single | P2C05 | old brahmin, white beard, begging bowl, sly eyes |
 | SHV_A | CH_SHIVA | Kirāta | ageless | P2 | full | P2C02 | immense hunter radiant like a golden tree, wild hair bound with vines, hunter's garb, great bow, serpent-like arrows |
 | SHV_B | CH_SHIVA | Mahādeva | ageless | P2,P3 | full | P2C02, P2C04, P2C08, P3C04, P3C08 | calm ancient face, ash-pale skin, matted locks piled high, bow Pināka, a faint vertical mark on the brow |
 | UMA_A | CH_UMA | — | ageless | P2 | single | P2C02 | hunter-woman's garb matching the Kirāta |
 | YAM_A | CH_YAMA | — | ageless | P2 | group:GRP_LOKAPALA | P2C02 | dark robes, noose |
-| VRN_A | CH_VARUNA | — | ageless | P2 | group:GRP_LOKAPALA | P2C02 | sea-dark robes, noose of rope and pearls |
+| VRN_A | CH_VARUNA | — | ageless | P1,P2 | group:GRP_LOKAPALA | P1C06, P2C02 | sea-dark robes, noose of rope and pearls |
 | KUB_A | CH_KUBERA | — | ageless | P2 | group:GRP_LOKAPALA | P2C02 | gold robes, heavy necklace |
 | MTL_A | CH_MATALI | — | ageless | P2 | full | P2C02–P2C04 | white-and-gold charioteer's garments |
 | CTS_A | CH_CHITRASENA | — | ageless | P2 | full | P2C03–P2C04 | flowing pale silks, vīṇā; silver armour in battle |
@@ -485,6 +485,7 @@
 | X_CRAFTSMAN | Builders | P1 | masons, carpenters, lapidaries |
 | X_MUSICIAN | Bards and drummers | P1,P2,P3 | bards, drummers, conch-blowers |
 | X_PRISONER_KING | Jarāsaṁdha's captives | P1 | 86 captive kings in chains |
+| X_DEVA_HOST | The gods in arms | P1 | the gods of 1.218.30–37 in the sky, each with his own weapon (Yama's staff, Kubera's śibikā, Varuṇa's noose, Śiva's vicakra, the Aśvins' blazing herbs, Tvaṣṭṛ's mountain, Mitra's razor-edged discus, bows and swords); gandharvas and yakṣas with them; the Maruts round Indra (1.225.7); faces kept in glare and smoke |
 
 ---
 
@@ -503,6 +504,7 @@
 | CR_DOG_HUNT | The servant's dog | P1 | lean village hunting dog |
 | CR_DOG_DHARMA | The dog at Mahāprasthāna | P3 | lean patient dog, tawny, intelligent eyes |
 | CR_ASHVASENA | Takṣaka's son | P1,P3 | large dark serpent with a hooded head and gold-flecked eyes |
+| CR_ASHVASENA_MOTHER | Aśvasena's mother | P1 | a great dark she-serpent, rising into the air with her young son half-swallowed, tail last (1.218.6–7) |
 | CR_SNAKES_SATTRA | Falling serpents | P1,P3 | white, black and blue snakes of all sizes |
 | CR_SHARNGAKA | Jaritā's four chicks | P1 | four unfledged chicks in a hollow tree |
 | CR_BOAR_MUKA | Giant boar (dānava) | P2 | monstrous black boar |
@@ -517,9 +519,11 @@
 | CR_WHITE_SERPENT | Serpent leaving Balarāma | P3 | great white serpent sliding into the sea |
 | CR_IRON_BHIMA | The iron Bhīma | P3 | a life-size statue of dark hammered iron in Bhīma's exact likeness and build, made long ago for Duryodhana's mace practice (9.32.4, 11.11.27) |
 | CR_GATE_BEING | The being at the camp gate | P3 | a colossal figure blocking the camp gate, lit as if by sun and moon at once; a tiger skin dripping blood, a black antelope skin over one shoulder, a living serpent for a sacred thread, great snakes coiled as armlets on long thick arms holding many weapons; a fanged gaping mouth, the face ringed by tongues of real fire, countless eyes over the body; out of its blaze step many dark-skinned men holding conch, discus and mace (10.6.3–9) |
-| CR_APE_BANNER | Ape on Arjuna's banner | P1,P2,P3 | a fierce ape figure with a lion's tail atop the banner pole (the banner "roars") |
+| CR_APE_BANNER | Ape on Arjuna's banner | P1,P2,P3 | a divine monkey with the marks of a lion and a tiger, at the top of a golden flagstaff, as if roaring (1.216.12–13); great bhūtas on the banner (1.216.14) |
 | CR_GARUDA_BANNER | Kṛṣṇa's Garuḍa banner | P1,P3 | golden Garuḍa emblem on Kṛṣṇa's own chariot |
 | CR_FISH_TURTLE | Boiling lake life | P1 | dead fish and turtles floating |
+| CR_GARUDA_BIRDS | Garuḍa-birds at Khāṇḍava | P1 | great birds of Garuḍa's kind with vajra-like wings, beaks and claws, diving from the sky (1.218.19–20) |
+| CR_ELEPHANT_INDRA | Indra's white elephant | P1 | a huge white elephant, Indra's mount at Khāṇḍava (*pāṇḍuraṁ gajam*, 1.218.28) |
 
 ---
 

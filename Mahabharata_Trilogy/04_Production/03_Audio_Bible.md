@@ -103,10 +103,10 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P1C05_O | Five husbands | FLOW | THM_KRISHNA, warm, at the first meeting (S32); a quiet night line for the foot-pillow (S33); unease turning to hope for Drupada (S34); a calm, dignified line for the purohita, the weapons and the debate (S35–S36); Vyāsa (S37); a held, shimmering chord for the five Indras (S38) | 3:25 |
 | MUS_P1C05_P | Hāstinapura reacts | FLOW | low and sour for the kings and Duryodhana (S41); a bright false phrase for "by luck", then a held note (S42); the phrase turned dark for the mask (S43); drums rising under Karṇa (S44); steady and grave for the council (S45) | 3:20 |
 | MUS_P1C05_Q | A breath of joy | FLOW | one quiet sarangi-like line under Draupadī's words (S61); warmth on the embrace (S62); the Yādava festive song again for the gifts (S63); a first soft hint of THM_ABHIMANYU at the birth (S64); lullaby-warm for Draupadī's sons (S65); the picnic's own flutes, vīṇās and mṛdaṅga (S66) | 1:47 |
-| MUS_P1C06_A | Agni's hunger | FLOW | heat drone, crackling | 1:00 |
-| MUS_P1C06_B | Gāṇḍīva rises from the water | FLOW | THM_ARJUNA with THM_MAIN horns; awe | 2:00 |
-| MUS_P1C06_C | Khāṇḍava burns | FLOW | THM_WAR 138 BPM with a dissonant choir that makes the audience uneasy | 3:00 |
-| MUS_P1C06_D | The four birds | SIL | MUSIC TO ZERO — only fire breath and tiny voices | 0:00 |
+| MUS_P1C06_A | "I am Pāvaka" | FLOW | heat drone, crackling, under the brāhmaṇa's request (S01) and Arjuna's needs (S02) | 1:40 |
+| MUS_P1C06_B | Varuṇa's gifts | FLOW | THM_ARJUNA with THM_MAIN horns; awe at the bow and the chariot (S03); the discus and the mace (S04) | 1:30 |
+| MUS_P1C06_C | Khāṇḍava burns | FLOW | THM_WAR 138 BPM with a dissonant choir that makes the audience uneasy; from the seven flames (S04) to Maya (S11), dropping out under the sky-voice (S10) and to zero on the four chicks (S11) | 5:00 |
+| MUS_P1C06_D | The fire ends | FLOW | one held low string under Indra's boons and the six days (S12); THM_KRISHNA very quiet on the riverbank (S13) | 1:06 |
 | MUS_P1C06_E | Maya builds the hall | FLOW | wonder cue, glassy textures made of struck stone and bronze | 1:30 |
 | MUS_P1C06_F | Jarāsaṁdha — the 14th night | FLOW | no music for the fight; one roaring brass-and-drum sting at the kill | 0:20 |
 | MUS_P1C06_G | Digvijaya | FLOW | four-direction montage march | 0:40 |
@@ -373,6 +373,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | SFX_SUN_BLAZE | Sun intensifies | EL | rising roar of heat and light, crackling air, shimmering hiss crescendo | 6s |
 | SFX_EARTH_TREMOR | Earthquake | EL | deep rumbling earth tremor, dust and pebbles shaking | 5s |
 | SFX_THUNDER_CLEAR | Thunder, clear sky | EL | dry thunderclap in a cloudless sky, no rain | 4s |
+| SFX_MOUNTAIN_SHATTER | A mountain peak shatters | EL | a huge rock mass splitting into a thousand pieces in the sky, crack and roar, then a long rain of falling stone and trees | 6s |
 | SFX_ECLIPSE_HUSH | Eclipse hush | EL | birds suddenly silent, wind drops, a low hum as light fades | 8s |
 | SFX_METEOR | Meteor | EL | a meteor streaking low overhead, tearing whoosh | 4s |
 | SFX_VISHVARUPA | Cosmic form | EL | roaring flames bursting from a standing figure, rushing wind, a deep choir-like drone | 8s |
@@ -548,6 +549,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | VOX_70 | Bhagadatta | ancient fierce voice | Natural · 0.85 · 0.3 |
 | VOX_71 | Balarāma | loud big voice, quick to anger | Natural · 0.85 · 0.4 |
 | VOX_72 | Subhadrā | young woman, warm and bright, quick and gentle | Natural · 0.85 · 0.3 |
+| VOX_73 | Varuṇa | deep, calm, watery male voice, unhurried | Natural · 0.85 · 0.25 |
 | VOX_U01 | Sūtradhāra | nervous old man | Natural · 0.85 · 0.3 |
 | VOX_U03 | Dāśarāja | hard shrewd middle-aged man | Natural · 0.85 · 0.3 |
 | VOX_U05 | Śālva | proud cruel king | Natural · 0.85 · 0.35 |

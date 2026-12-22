@@ -2,7 +2,7 @@
 
 | Part | Chapters | Runtime | Clips to generate (incl. auto alt-takes) | VO characters (ElevenLabs) |
 |---|---|---|---|---|
-| भाग १ — प्रतिज्ञा और सभा | 7 | 195 min 05 s | 2086 | 55,648 |
+| भाग १ — प्रतिज्ञा और सभा | 7 | 196 min 05 s | 2114 | 58,354 |
 | भाग २ — वन और शंख | 8 | 185 min 05 s | 1812 | 45,002 |
 | भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | 10 | 238 min 05 s | 2417 | 97,958 |
 | ट्रेलर (Trailer) | 1 | 2 min 54 s | 4 new + 64 film clips pulled | 0 new (25 lines cut from film takes) |
@@ -172,25 +172,34 @@
 | P1C05S66 | EXT. YAMUNĀ PLEASURE-GROUND — AFTERNOON — "IT'S HOT, KṚṢṆA" | 0:12 | LOC_YAMUNA_GROVE | ARJ_D KRS_A X_MAID DRP_B SUB_A | 1.214.14–25 (NOT CE: Kṛṣṇa surveying Khāṇḍava, App. I No. 117; *2101; Satyabhāmā *2102; *2103) |  |
 | P1C05S67 | EXT. YAMUNĀ, A LOVELY SPOT NEARBY — AFTERNOON — A STRANGER (CHAPTER HOOK) | 0:13 | LOC_YAMUNA_GROVE | KRS_A ARJ_D AGN_A | 1.214.26–32 (NOT CE: a lion-throne *2104; "come to burn Khāṇḍava" *2105; Kṛṣṇa knowing it is Agni *2106; "dressed in rags", Ganguli) | (chapter end) Do mitra akele — aur ek brāhmaṇ, shaal vriksh-sa lamba, tape sone-sa, tej se jalta hua. |
 
-## P1C06 · खांडव और मय-सभा — भाग १, अध्याय ६ (≈140:55 – 166:20) — 25:25 · 251 clips (155 auto alt-takes)
+## P1C06 · खांडव और मय-सभा — भाग १, अध्याय ६ (≈140:55 – 167:20) — 26:25 · 279 clips (141 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
-| P1C06S01 | EXT. YAMUNĀ GROVE — HOT AFTERNOON — AGNI'S HUNGER | 1:30 | LOC_YAMUNA_GROVE | AGN_A KRS_A ARJ_D | 1.215 (Arjuna's needs 1.215.13–16; the brāhmaṇa's coming, 1.214.29–32, is P1C05S67) | Ek brāhmaṇ jo anna nahi, poora van khaana chahta hai. |
-| P1C06S02 | EXT. YAMUNĀ — THE GIFTS | 2:00 | LOC_YAMUNA_GROVE | ARJ_D KRS_A AGN_A CR_HORSE_WHITE_ARJUNA CR_APE_BANNER | 1.216.1–30 (Gāṇḍīva was Soma's 1.216.3–7; chariot and horses 1.216.8–14; discus 1.216.21–24; Kaumodakī 1.216.25) | Jal se ek dhanush uthta hai — jiski tankaar sunkar dil dhadakna bhool jaate hain. |
-| P1C06S03 | EXT. KHĀṆḌAVA — DUSK → NIGHT — ELEVATION #6 | 3:15 | LOC_KHANDAVA | ARJ_D KRS_A CR_HORSE_WHITE_ARJUNA CR_GARUDA_BANNER CR_ASHVASENA MAY_A CR_FISH_TURTLE | 1.217–1.219 (two chariots 1.217.1–3; Arjuna laughing as he throws birds back 1.217.11; Aśvasena escapes 1.218.5–9; six survivors 1.219.40) | Ise mahimāmandit mat karna — dikhao, ganwao mat. Ek saanp bach nikalta hai — Part III mein lautega. |
-| P1C06S04 | INSIDE THE FIRE — THE FOUR BIRDS | 1:15 | LOC_KHANDAVA | CR_SHARNGAKA | 1.220–1.225; 1.219.40 | Pura van raakh — ek ped khada hai, chaar chhote sir baahar jhaankte hain. |
-| P1C06S05 | EXT./INT. INDRAPRASTHA — FOURTEEN MONTHS — MAYA BUILDS | 1:30 | LOC_MAYA_SABHA | MAY_A BHM_D ARJ_D KRS_A X_CRAFTSMAN | 2.1–2.4 (gifts 2.3.18; pond 2.3.27–30; fourteen months 2.3.34) |  |
-| P1C06S06 | INT. MAYA SABHĀ — NĀRADA'S QUESTIONS | 1:15 | LOC_MAYA_SABHA | NRD_A YUD_D BHM_D ARJ_D NAK_D SAH_D | 2.5 ("kaccit…"); 2.11.65–70 (Pāṇḍu's message) | Ek rishi jo raja se poochhta hai — "tumhare sainikon ko vetan samay par milta hai?" |
-| P1C06S07 | INT. COUNCIL — NIGHT — THE KING WHO WAITS FOR A HUNDRED | 1:30 | LOC_INDRAPRASTHA_HALL | KRS_A YUD_D BHM_D ARJ_D JRS_A JRK_A X_NEWBORN | 2.12–2.19 (86 kings 2.14.19; birth in two halves joined by Jarā 2.16–2.17) | 86 raja qaid mein. Sau poore hote hi bali. |
-| P1C06S08 | INT. GIRIVRAJA ARENA — FOURTEEN NIGHTS — ELEVATION #7 | 3:00 | LOC_GIRIVRAJA | KRS_A BHM_D ARJ_D JRS_A MGP_A X_PRISONER_KING | 2.20–2.22 (14th night 2.21.17–18; 2.22.2–8; NOT CE: the grass blade, tearing in two halves) |  |
-| P1C06S09 | MONTAGE — "दिग्विजय" | 0:40 | LOC_HIMALAYA LOC_KURU_PLAIN | ARJ_D BHM_D SAH_D NAK_D X_KING | 2.23–2.29 |  |
-| P1C06S10 | INT. MAYA SABHĀ — THE RĀJASŪYA — ŚIŚUPĀLA | 3:15 | LOC_MAYA_SABHA | BHS_C SAH_D KRS_A SHP_A YUD_D X_KING | 2.33–2.42 (birth signs 2.40.1–5; a hundred offences 2.40.22; last insult 2.42.20; discus 2.42.21; radiance 2.42.22–24; rain and quake 2.42.25; Kṛṣṇa leaves 2.42.55–60) | Sau gaaliyan maaf — ek sau ek par chakra. |
-| P1C06S11 | INT. MAYA SABHĀ — DAYS LATER — THE POOL | 1:45 | LOC_MAYA_SABHA | DUR_C SHK_B BHM_D ARJ_D NAK_D SAH_D YUD_D X_SERVANT | 2.43.1–14; 2.46.33–34 (laughers: servants, then Bhīma, Arjuna and the twins — NO Draupadī) | Hansi — ek aisi chingaari jo yudh banegi. |
-| P1C06S12 | EXT. ROAD / INT. DHṚTARĀṢṬRA'S CHAMBER — THE LIE | 3:00 | LOC_HASTINAPURA_ROAD LOC_HASTINAPURA_CHAMBERS | DUR_C SHK_B DHR_B VID_B | 2.43.13–2.51 (Duryodhana's lie 2.46.27–31; Śakuni 2.44–2.45, 2.45.40) | Ek beta jo pita se jhooth bolta hai — aur ek mama jo sach jaanta hai, par chup rehta hai. |
-| P1C06S13 | INT. INDRAPRASTHA — NIGHT — THE INVITATION | 1:30 | LOC_INDRAPRASTHA_HALL | VID_B YUD_D BHM_D ARJ_D DRP_B | 2.52.11–16 | (chapter end) "Main lalkaar se kabhi peechhe nahi hat-ta" — aur ek maut ka nagaada. |
+| P1C06S01 | EXT. NEAR KHĀṆḌAVA — AFTERNOON — "I AM PĀVAKA" | 1:00 | LOC_YAMUNA_GROVE | AGN_A KRS_A ARJ_D | 1.215.1–11 (NOT CE: the reason for Agni's hunger, Śvetaki and Durvāsas, App. I No. 118; Śveta, Śvetaketu, App. I Nos. 120–121; *2107–*2108) | Ek brāhmaṇ bhojan maangta hai — aur kehta hai: "मुझे पावक जानो।" |
+| P1C06S02 | EXT. NEAR KHĀṆḌAVA — AFTERNOON — "NO BOW EQUAL TO MY ARM" | 0:41 | LOC_YAMUNA_GROVE | ARJ_D AGN_A KRS_A | 1.215.12–19 (NOT CE: *2109) |  |
+| P1C06S03 | EXT. THE WATER'S EDGE — AFTERNOON — VARUṆA: GĀṆḌĪVA | 0:57 | LOC_YAMUNA_GROVE | AGN_A VRN_A ARJ_D KRS_A CR_HORSE_WHITE_ARJUNA CR_APE_BANNER | 1.216.1–20 (Soma's bow 1.216.3–7; the chariot 1.216.8–14; Arjuna mounts and strings it 1.216.15–19. NOT CE: Hanūmān *2114–*2115; Ganguli's "bent upon burning everything it beheld"; "by Viṣṇu's command" *2116; *2110–*2113) | Ek dhanush jo akela "laakh ke baraabar" hai — uski tankaar sunkar mann kaanp uthte hain. |
+| P1C06S04 | EXT. THE WATER'S EDGE → KHĀṆḌAVA — DUSK — THE DISCUS; THE RING OF FIRE | 0:42 | LOC_YAMUNA_GROVE LOC_KHANDAVA | AGN_A VRN_A KRS_A ARJ_D | 1.216.21–34 (the discus with a vajra hub 1.216.21; Kaumodakī 1.216.25; the seven flames 1.216.31–34. NOT CE: "Sudarśana" *2117; Kṛṣṇa as charioteer, Kṛṣṇa stringing Gāṇḍīva, App. I No. 119; *2118–*2120) |  |
+| P1C06S05 | EXT. KHĀṆḌAVA — DUSK → NIGHT — TWO CHARIOTS, TWO SIDES | 0:50 | LOC_KHANDAVA | ARJ_D KRS_A CR_HORSE_WHITE_ARJUNA CR_APE_BANNER CR_GARUDA_BANNER CR_FISH_TURTLE X_DEVA_HOST | 1.217.1–16 (two chariots on two sides 1.217.1; "some clasped their sons…" 1.217.6; laughing 1.217.11. NOT CE: Kṛṣṇa as charioteer, App. I No. 119; a family of deer; *2121–*2123. Kṛṣṇa's Garuḍa banner is [DESIGN]: the CE says only "with banners", 1.216.26) | "कुछ ने बेटों को गले लगाया… स्नेह से छोड़ न सके" — aur devta Indra se poochhte hain: kya lokon ka pralay aa gaya? |
+| P1C06S06 | EXT. KHĀṆḌAVA — NIGHT — THE RAIN DRIES IN THE AIR | 0:18 | LOC_KHANDAVA | IND_B | 1.217.17–22 |  |
+| P1C06S07 | EXT. KHĀṆḌAVA — NIGHT — AŚVASENA | 0:29 | LOC_KHANDAVA | ARJ_D AGN_A KRS_A CR_ASHVASENA CR_ASHVASENA_MOTHER IND_B | 1.218.1–11 (Takṣaka at Kurukṣetra 1.218.4; the mother 1.218.5–8; Indra's wind 1.218.9; the curse 1.218.11. NOT CE: *2124–*2126) | Ek maa jo apne bete ko nigal leti hai taaki woh bach sake. |
+| P1C06S08 | EXT. KHĀṆḌAVA AND THE SKY — NIGHT — ELEVATION #6: INDRA AND THE GODS | 0:48 | LOC_KHANDAVA | IND_B ARJ_D KRS_A VRN_A X_DEVA_HOST X_RAKSHASA X_RISHI CR_GARUDA_BIRDS CR_ELEPHANT_INDRA | 1.218.12–42 (the Vāyavya 1.218.15–17; the white elephant and the vajra 1.218.28–29; the gods' weapons 1.218.30–37; the sages 1.218.42. NOT CE: Skanda and his spear *2130–*2131; *2127–*2129) | Indra safed haathi par vajra chhodta hai: "ये दोनों मारे गए!" — aur Yama, Kubera, Varuṇa, Śiva apne shastra uthaate hain. |
+| P1C06S09 | EXT. KHĀṆḌAVA — NIGHT — THE MANDARA PEAK | 0:31 | LOC_KHANDAVA | IND_B ARJ_D | 1.218.43–50 (Indra "very pleased" 1.218.43; "delighting his father" 1.218.46) |  |
+| P1C06S10 | EXT. KHĀṆḌAVA — NIGHT — "NARA AND NĀRĀYAṆA" | 0:50 | LOC_KHANDAVA | KRS_A ARJ_D IND_B X_RAKSHASA X_DEVA_HOST | 1.219.1–22 (the discus returns 1.219.4–7; the voice 1.219.12–18; Indra goes 1.219.19–20. NOT CE: *2132) | Ek ashareeri awaaz Indra se: "ये दोनों देव नर और नारायण हैं।" |
+| P1C06S11 | EXT. KHĀṆḌAVA — NIGHT — AGNI SATISFIED; MAYA | 0:48 | LOC_KHANDAVA | ARJ_D AGN_A MAY_A KRS_A CR_SHARNGAKA | 1.219.23–40 (one with a hundred 1.219.26; the smokeless fire 1.219.32–34; Maya 1.219.35–39; the six spared 1.219.40. NOT CE: "fifteen days" *2138; *2133–*2137. The four birds' tale, 1.220–1.225.4, is the series mirror S14) | Maya ki cheekh: "अर्जुन, मेरी ओर दौड़ो!" — aur Arjuna ka jawaab: "मत डरो।" |
+| P1C06S12 | EXT. KHĀṆḌAVA — DAY — INDRA'S BOONS; SIX DAYS | 0:55 | LOC_KHANDAVA | AGN_A IND_B X_DEVA_HOST ARJ_D KRS_A | 1.225.5–17 ("when Mahādeva is pleased" 1.225.10; five days and one 1.225.15. NOT CE: the Pāśupata request *2159; *2160; *2161; Ganguli's "Madhava" for *mahādevo* and "five and ten days") | Indra ka vachan: "जब भगवान महादेव प्रसन्न होंगे, तब मैं तुम्हें… सारे अस्त्र दूँगा।" — kab? "उस समय को मैं ही जानूँगा।" |
+| P1C06S13 | EXT. A LOVELY RIVERBANK — DAY — THREE TOGETHER | 0:11 | LOC_KHANDAVA | ARJ_D KRS_A MAY_A | 1.225.18–19 (end of the Ādi Parva. NOT CE: the extra chapter on Śvetaketu, App. I No. 121) | Nadi ke kinaare teen baithe hain: Arjuna, Kṛṣṇa — aur woh dānava jise abhi abhaya mila. |
+| P1C06S14 | EXT./INT. INDRAPRASTHA — FOURTEEN MONTHS — MAYA BUILDS | 1:30 | LOC_MAYA_SABHA | MAY_A BHM_D ARJ_D KRS_A X_CRAFTSMAN | 2.1–2.4 (gifts 2.3.18; pond 2.3.27–30; fourteen months 2.3.34) |  |
+| P1C06S15 | INT. MAYA SABHĀ — NĀRADA'S QUESTIONS | 1:15 | LOC_MAYA_SABHA | NRD_A YUD_D BHM_D ARJ_D NAK_D SAH_D | 2.5 ("kaccit…"); 2.11.65–70 (Pāṇḍu's message) | Ek rishi jo raja se poochhta hai — "tumhare sainikon ko vetan samay par milta hai?" |
+| P1C06S16 | INT. COUNCIL — NIGHT — THE KING WHO WAITS FOR A HUNDRED | 1:30 | LOC_INDRAPRASTHA_HALL | KRS_A YUD_D BHM_D ARJ_D JRS_A JRK_A X_NEWBORN | 2.12–2.19 (86 kings 2.14.19; birth in two halves joined by Jarā 2.16–2.17) | 86 raja qaid mein. Sau poore hote hi bali. |
+| P1C06S17 | INT. GIRIVRAJA ARENA — FOURTEEN NIGHTS — ELEVATION #7 | 3:00 | LOC_GIRIVRAJA | KRS_A BHM_D ARJ_D JRS_A MGP_A X_PRISONER_KING | 2.20–2.22 (14th night 2.21.17–18; 2.22.2–8; NOT CE: the grass blade, tearing in two halves) |  |
+| P1C06S18 | MONTAGE — "दिग्विजय" | 0:40 | LOC_HIMALAYA LOC_KURU_PLAIN | ARJ_D BHM_D SAH_D NAK_D X_KING | 2.23–2.29 |  |
+| P1C06S19 | INT. MAYA SABHĀ — THE RĀJASŪYA — ŚIŚUPĀLA | 3:15 | LOC_MAYA_SABHA | BHS_C SAH_D KRS_A SHP_A YUD_D X_KING | 2.33–2.42 (birth signs 2.40.1–5; a hundred offences 2.40.22; last insult 2.42.20; discus 2.42.21; radiance 2.42.22–24; rain and quake 2.42.25; Kṛṣṇa leaves 2.42.55–60) | Sau gaaliyan maaf — ek sau ek par chakra. |
+| P1C06S20 | INT. MAYA SABHĀ — DAYS LATER — THE POOL | 1:45 | LOC_MAYA_SABHA | DUR_C SHK_B BHM_D ARJ_D NAK_D SAH_D YUD_D X_SERVANT | 2.43.1–14; 2.46.33–34 (laughers: servants, then Bhīma, Arjuna and the twins — NO Draupadī) | Hansi — ek aisi chingaari jo yudh banegi. |
+| P1C06S21 | EXT. ROAD / INT. DHṚTARĀṢṬRA'S CHAMBER — THE LIE | 3:00 | LOC_HASTINAPURA_ROAD LOC_HASTINAPURA_CHAMBERS | DUR_C SHK_B DHR_B VID_B | 2.43.13–2.51 (Duryodhana's lie 2.46.27–31; Śakuni 2.44–2.45, 2.45.40) | Ek beta jo pita se jhooth bolta hai — aur ek mama jo sach jaanta hai, par chup rehta hai. |
+| P1C06S22 | INT. INDRAPRASTHA — NIGHT — THE INVITATION | 1:30 | LOC_INDRAPRASTHA_HALL | VID_B YUD_D BHM_D ARJ_D DRP_B | 2.52.11–16 | (chapter end) "Main lalkaar se kabhi peechhe nahi hat-ta" — aur ek maut ka nagaada. |
 
-## P1C07 · द्यूत — भाग १, अध्याय ७ (≈166:20 – 195:05) · PART I CLIMAX — 28:45 · 292 clips (156 auto alt-takes)
+## P1C07 · द्यूत — भाग १, अध्याय ७ (≈167:20 – 196:05) · PART I CLIMAX — 28:45 · 292 clips (156 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -506,11 +515,11 @@
 | Item | Count | Minutes |
 |---|---|---|
 | ELM | 4 | 3:25 |
-| FLOW | 239 | 404:52 |
-| SIL | 10 | 0:00 |
+| FLOW | 240 | 408:08 |
+| SIL | 9 | 0:00 |
 | THEME-FLOW | 17 | 46:00 |
 | TRAILER-FLOW | 7 | 2:45 |
 | TRAILER-SIL | 4 | 0:00 |
-| ElevenLabs SFX defined (of which seamless loops) | 145 (46) | — |
-| Voices defined (VOX) | 118 | — |
-| Dialogue + narration lines | 1542 | 198,608 characters for TTS/STS |
+| ElevenLabs SFX defined (of which seamless loops) | 146 (46) | — |
+| Voices defined (VOX) | 119 | — |
+| Dialogue + narration lines | 1565 | 201,314 characters for TTS/STS |
