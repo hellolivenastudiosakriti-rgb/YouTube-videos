@@ -1,6 +1,6 @@
-# P1C07 · द्यूत — भाग १, अध्याय ७ (≈170:55 – 202:32) · PART I CLIMAX
+# P1C07 · द्यूत — भाग १, अध्याय ७ (≈170:55 – 202:55) · PART I CLIMAX
 **Logline:** Ek khel jismein rajya, bhai, apna aap — aur ek patni — haare jaate hain. Ek prashn jiska jawab koi nahi deta. Ek vastra jo khatm nahi hota. Aur chaar pratigyaein jo agle do filmon ka itihaas likhengi.
-**Chapter hook (end):** Khaali sabhā, ek deepak bujhta hai — teraah saal door se ek shankh.
+**Chapter hook (end):** Andha raja, akela: "…और मैंने, पुत्र का हित चाहकर, उन्हें नहीं माना।" (2.72.36) Andhera.
 **Dice design:** Sabhā Parva mein paason ka padārth nahi diya gaya. Trilogy default = **gahre vibhītaka beej** (Vedic paramparā); vikalp = sone-vaiḍūrya jaise (cf. 4.6.1). *(Captain ka final faisla pending.)*
 
 ---
@@ -839,57 +839,134 @@
 
 ---
 
-## P1C07S32 · EXT. HASTINAPURA STREETS — PRE-DAWN — THE DEPARTURE · ⏱ 2:52
-- **LOC:** LOC_HASTINAPURA_CITY (pre-dawn; omens), LOC_DYUTA_SABHA (day)
-- **CAST:** VID_B, YUD_E, BHM_E, ARJ_E, SAH_E, NAK_E, DRP_D, DHM_A, NRD_A, X_CITIZEN, X_RISHI
-- **CE:** 2.71 (Vidura's description 2.71.3–22; Draupadī's prophecy 2.71.18–20; omens 2.71.25–28; Nārada 2.71.29–30)
-- **HOOK:** Woh vidaai jo kisi film ne nahi dikhayi.
-- **MUSIC:** MUS_P1C07_K (ELM — Dhaumya sings the Sāmans of Yama)
-- **SFX:** SFX_ECLIPSE_HUSH, SFX_METEOR, SFX_THUNDER_CLEAR, SFX_EARTH_TREMOR, SFX_JACKAL, SFX_CROWS_VULTURES
+## P1C07S32 · INT. THE DYŪTA SABHĀ / EXT. HĀSTINAPURA STREETS — DAY — HOW THEY WENT · ⏱ 1:42
+- **LOC:** LOC_DYUTA_SABHA (day, emptying), LOC_HASTINAPURA_CITY (day; the streets)
+- **CAST:** DHR_B, VID_B, YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_C, DHM_A, X_CITIZEN
+- **CE:** 2.71.1–24 ("how does he go?" 2.71.1–2; the covered face 2.71.11; the arms 2.71.13; the sand and the arrows 2.71.15; Sahadeva 2.71.16; Nakula 2.71.17; Draupadī's words 2.71.19–20; Dhaumya 2.71.22; the citizens 2.71.23. NOT CE: *0602–*0604; "pre-dawn"; Draupadī's forest look; "a curse")
+- **HOOK:** Paanch bhai, paanch sanket — aur Draupadī ka "चौदहवें वर्ष…".
+- **MUSIC:** MUS_P1C07_K (Dhaumya's chant, wordless)
+- **SFX:** SFX_CROWD_ROAR (the citizens, far)
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | F2V | YUD_E | MS walking, face covered with his cloth | — | L01 | — |
-| 02 | 8 | F2V | BHM_E | MS walking with huge arms spread wide | — | L02 | — |
-| 03 | 8 | F2V | ARJ_E | MS walking, scattering sand | — | L03 | sand |
-| 04 | 8 | F2V | SAH_E, NAK_E | two-shot, Sahadeva's face smeared, Nakula's whole body smeared with dust | — | L04 | — |
-| 05 | 8 | ING | DHM_A, DRP_D | MS, Dhaumya walks ahead with kuśa grass pointed south-west, singing the Sāmans of Yama; Draupadī covers her face with her hair, weeping | — | L05 | MUS_P1C07_K chant |
-| 06 | 8×3 | F2V | DRP_D | at the city edge she stops, her single garment wet and stained with blood, hair loose — turns back to the palace | the prophecy | L06 | — |
-| 07 | 8×2 | T2V | — | sky over the city, STY_DIVINE | lightning from a cloudless sky; the ground trembles; an eclipse out of season swallows the rising sun; a meteor streaks past on the left; vultures, jackals and crows scream from shrines and ramparts | — | SFX_ECLIPSE_HUSH, SFX_METEOR, SFX_EARTH_TREMOR, SFX_JACKAL |
-| 08 | 8 | F2V | NRD_A | MCU in the hall among sages | the prophecy of the fourteenth year | L07 | — |
+| 01 | 3 | ING | DHR_B, VID_B | wide: the hall emptying; Vidura comes back to the king | (2.71.1–2ab) | — | — |
+| 02 | 4×2 | F2V | DHR_B | MCU, blind eyes open | — | L01 | — |
+| 03 | 6 | ING | YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_C, DHM_A | high wide, the streets of Hāstinapura: the five, Draupadī and Dhaumya walking out | (2.71.3–7) | — | MUS_P1C07_K |
+| 04 | 4 | ING | DHR_B, VID_B | MS: why do they go like this?; his mind does not leave dharma | (2.71.8–10) | — | — |
+| 05 | 4×2 | F2V | YUD_E | MS walking, face covered with his cloth | — | L02 | — |
+| 06 | 4×2 | F2V | BHM_E | MS walking, great arms spread | — | L03 | — |
+| 07 | 2 | ING | BHM_E, ARJ_E | MS: Bhīma showing his arms; Arjuna lets the sand fall | (2.71.13cd–14) | — | — |
+| 08 | 5×2 | F2V | ARJ_E | MS walking, scattering sand; it falls free | — | L04 | sand |
+| 09 | 4×2 | F2V | SAH_E | MS walking, face smeared | — | L05 | — |
+| 10 | 5×2 | F2V | NAK_E | MS walking, all his limbs covered in dust | — | L06 | — |
+| 11 | 3 | ING | DRP_C | MS: one garment, wet and blood-stained, hair loose, weeping | (2.71.18) | — | — |
+| 12 | 8×2 | F2V | DRP_C | MCU, hair over half her face | — | L07 | — |
+| 13 | 2 | ING | DHM_A | MS: Dhaumya ahead, kuśa turned to the south-west, singing | (2.71.21) | — | MUS_P1C07_K chant |
+| 14 | 7 | F2V | DHM_A | MCU | — | L08 | — |
+| 15 | 4 | ING | X_CITIZEN | wide: the citizens on all sides cry out | — | L09 | SFX_CROWD_ROAR |
+| 16 | 3 | ING | YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_C, DHM_A | wide: they go out of the city | (2.71.24) | — | — |
 
 **DIALOGUE**
-- L01 · VID_B (V.O.) · VOX_03 · [later, describing it to the blind king] युधिष्ठिर मुख ढके चल रहे थे — कहीं क्रोध भरी दृष्टि से प्रजा को भस्म न कर दें। {CE 2.71.3–6}
-- L02 · VID_B (V.O.) · VOX_03 · भीम अपनी विशाल भुजाएँ फैलाए चल रहे थे — "भुजबल में मेरे समान कोई नहीं।" {CE 2.71.7–8}
-- L03 · VID_B (V.O.) · VOX_03 · अर्जुन रेत बिखेरते चल रहे थे — "जैसे ये कण बिखरते हैं, वैसे ही शत्रुओं पर बाण बरसेंगे।" {CE 2.71.9–10}
-- L04 · VID_B (V.O.) · VOX_03 · सहदेव ने मुख पर धूल मली थी — "आज कोई मेरा मुख न पहचाने"; नकुल ने पूरे शरीर पर — "रास्ते में स्त्रियों का मन न हरूँ।" {CE 2.71.11–14}
-- L05 · VID_B (V.O.) · VOX_03 · और धौम्य आगे-आगे यम के साम गाते चल रहे थे — "जब भरत रण में मरेंगे, तब कुरुओं के पुरोहित ऐसे ही साम गाएँगे।" {CE 2.71.20–22}
-- L06 · DRP_D · VOX_12 · [a curse, quiet] जिनके कारण मेरी यह दशा हुई — चौदहवें वर्ष उनकी स्त्रियाँ — पति मरे, पुत्र मरे, बंधु मरे — अपने ही बंधुओं के रक्त से सनी, खुले केश, रजस्वला — जलांजलि देकर इस हस्तिनापुर में प्रवेश करेंगी। {CE 2.71.18–20}
-- L07 · NRD_A · VOX_37 · [grave] आज से चौदहवें वर्ष — दुर्योधन के अपराध से, भीम और अर्जुन के बल से — कौरव नष्ट होंगे। {CE 2.71.29–30}
+- L01 · DHR_B · VOX_02 · [low, blind eyes open] कुंतीपुत्र धर्मराज युधिष्ठिर कैसे जा रहे हैं? … मैं उनके अंगों की सारी चेष्टाएँ सुनना चाहता हूँ। {CE 2.71.1ab, 2cd}
+- L02 · VID_B (V.O.) · VOX_03 · [later, telling the blind king] 'मैं भयंकर आँख से देखकर लोगों को जला न दूँ', इसलिए पांडव राजा मुख ढककर जा रहे हैं। {CE 2.71.11}
+- L03 · VID_B (V.O.) · VOX_03 · 'भुजाओं के बल में मेरे समान कोई नहीं', इसलिए भीम भी विशाल भुजाएँ फैलाकर जा रहे हैं। {CE 2.71.12cd–13ab}
+- L04 · VID_B (V.O.) · VOX_03 · जैसे अभी उसकी रेत बिना अटके बिखर रही है, भारत, वैसे ही वह शत्रुओं पर बिना अटके बाणों की वर्षा छोड़ेगा। {CE 2.71.15}
+- L05 · VID_B (V.O.) · VOX_03 · 'आज कोई मेरा मुख न पहचाने', भारत, इसलिए सहदेव भी मुख पर लेप करके जा रहे हैं। {CE 2.71.16}
+- L06 · VID_B (V.O.) · VOX_03 · 'मार्ग में मैं स्त्रियों के मन न हर लूँ', प्रभो, इसलिए नकुल सारे अंगों पर धूल लगाकर जा रहे हैं। {CE 2.71.17}
+- L07 · DRP_C · VOX_12 · [not a curse: a sign, quiet, through her hair] जिनके कारण मैं इस दशा को पहुँची हूँ, चौदहवें वर्ष उनकी स्त्रियाँ, पति मरे, पुत्र मरे, प्रिय बंधु-जन मरे, बंधुओं के रक्त से सने अंग, खुले केश, रजस्वला, ऐसे ही जलांजलि देकर हस्तिनापुर में प्रवेश करेंगी। {CE 2.71.19–20}
+- L08 · DHM_A · VOX_35 · [walking, between the sāmans] जब भरत युद्ध में मारे जाएँगे, तब कुरुओं के गुरु भी ऐसे ही साम गाएँगे। {CE 2.71.22}
+- L09 · X_CITIZEN · VOX_CROWD · [on all sides] हा! हा! हमारे स्वामी जा रहे हैं! यह देखो! {CE 2.71.23ab}
 
 ---
 
-## P1C07S33 · INT. EMPTY HALL — NIGHT — "काल उलटा दिखाता है" · ⏱ 1:45
-- **LOC:** LOC_HASTINAPURA_CHAMBERS (one lamp)
-- **CAST:** DHR_B, SNJ_A
-- **CE:** 2.72.3–18
-- **HOOK:** (chapter end) Deepak bujhta hai. Andhera. Teraah saal door se ek shankh.
-- **MUSIC:** MUS_P1C07_L → MUS_P1C07_Z (end credits)
-- **SFX:** SFX_LAMP_GUTTER, SFX_CONCH_FAR
+## P1C07S33 · EXT. HĀSTINAPURA → INT. THE DYŪTA SABHĀ — DAY — OMENS; NĀRADA · ⏱ 0:28
+- **LOC:** LOC_HASTINAPURA_CITY (day; omens), LOC_DYUTA_SABHA (day)
+- **CAST:** VID_B, NRD_A, X_RISHI
+- **CE:** 2.71.25–31 (lightning from a clear sky, the earthquake, Rāhu, the meteor, the carrion-eaters 2.71.25–27; "by your bad counsel" 2.71.28; Nārada 2.71.29–31. NOT CE: *0605–*0606; the meteor "on the left")
+- **HOOK:** Nārada: "आज से चौदहवें वर्ष…" — aur aakaash mein gaayab.
+- **MUSIC:** — (SFX only; then silence for Nārada)
+- **SFX:** SFX_THUNDER_CLEAR, SFX_EARTH_TREMOR, SFX_ECLIPSE_HUSH, SFX_METEOR, SFX_JACKAL, SFX_CROWS_VULTURES
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | DHR_B, SNJ_A | wide, one lamp, the blind king alone with Sañjaya | — | L01 | — |
-| 02 | 8×3 | F2V | DHR_B | slow push-in MCU to ECU | the king's terror | L02–L04 | — |
-| 03 | 6 | T2V | — | ECU on the lamp | the lamp gutters out | — | SFX_LAMP_GUTTER |
-| 04 | 8 | INS | — | total black | far away — across thirteen years — one conch, the same white shell; it fades | — | SFX_CONCH_FAR |
-| 05 | 8 | INS | — | title card | "महाभारत — भाग १: प्रतिज्ञा और सभा · समाप्त" · "अगला: भाग २ — वन और शंख" | — | MUS_P1C07_Z |
+| 01 | 4 | T2V | — | sky over the city, STY_DIVINE; Vidura's voice runs over | lightning from a clear sky; the ground trembles (2.71.25) | L01 | SFX_THUNDER_CLEAR, SFX_EARTH_TREMOR |
+| 02 | 5 | T2V | — | the sun, STY_DIVINE | Rāhu swallows the sun out of season; a meteor, keeping the city on its right, breaks apart (2.71.26) | — | SFX_ECLIPSE_HUSH, SFX_METEOR |
+| 03 | 3 | T2V | — | temples, sacred trees, ramparts, towers | vultures, jackals and crows crying (2.71.27) | — | SFX_JACKAL, SFX_CROWS_VULTURES |
+| 04 | 3 | ING | NRD_A, X_RISHI | wide, the hall: before the Kurus, Nārada stands among the great ṛṣis | (2.71.29) | — | silence |
+| 05 | 8 | F2V | NRD_A | MCU | — | L02 | — |
+| 06 | 5 | T2V | NRD_A | Nārada rises into the sky in a vast brāhmī radiance and is gone, STY_DIVINE | (2.71.31) | — | — |
 
 **DIALOGUE**
-- L01 · SNJ_A · VOX_20 · [quiet] धन से भरी पृथ्वी पाकर, पांडवों को निकालकर — अब क्यों शोक करते हैं, राजन्? {CE 2.72.3}
-- L02 · DHR_B · VOX_02 · [hollow] देवता जिसे पराजय देना चाहते हैं — पहले उसकी बुद्धि छीन लेते हैं। {CE 2.72.8}
-- L03 · DHR_B · VOX_02 · काल डंडा उठाकर किसी का सिर नहीं काटता, संजय। काल का बल बस इतना है — कि वह हर चीज़ उलटी दिखाता है। {CE 2.72.10–11}
-- L04 · DHR_B · VOX_02 · [a whisper] एकवस्त्रा पांचाली… पांडवों की ओर देखती हुई… उसकी उन दुखी आँखों से तो पृथ्वी भी जल जाए। क्या मेरे पुत्रों में से कोई बचेगा, संजय? {CE 2.72.15, 18}
+- L01 · VID_B (V.O.) · VOX_03 · पांडव के वन जाते समय ऐसे ये महान उत्पात हुए, राजन्, भरतों के विनाश के लिए, तुम्हारी बुरी मंत्रणा से। {CE 2.71.28}
+- L02 · NRD_A · VOX_37 · [grave] आज से चौदहवें वर्ष, दुर्योधन के अपराध से और भीम-अर्जुन के बल से, कौरव यहाँ नष्ट हो जाएँगे। {CE 2.71.30}
+
+---
+
+## P1C07S34 · INT. THE DYŪTA SABHĀ — DAY — "THE SHADE OF A PALM IN WINTER" · ⏱ 1:00
+- **LOC:** LOC_DYUTA_SABHA (day)
+- **CAST:** DUR_C, KRN_C, SHK_B, DUH_B, DRO_C, X_COURTIER, DHR_B, VID_B
+- **CE:** 2.71.32–47 (Droṇa their "island" 2.71.32; "born to kill me" 2.71.42; the palm's shade 2.71.43–44; the king: "bring them back; or let them go honoured" 2.71.46–47. NOT CE: *0607–*0610)
+- **HOOK:** Droṇa: "यह सुख बस एक मुहूर्त का है, जैसे हेमंत में ताड़ की छाया।"
+- **MUSIC:** MUS_P1C07_L (low)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 5 | ING | DUR_C, KRN_C, SHK_B, DRO_C | MS: they take Droṇa as their island and offer him the kingdom | (2.71.32) | — | — |
+| 02 | 5 | ING | DRO_C, DUR_C, DUH_B, KRN_C, X_COURTIER | MS: Droṇa speaks to them all: the Pāṇḍavas cannot be killed; Drupada; Dhṛṣṭadyumna | (2.71.33–41, under music) | — | MUS_P1C07_L |
+| 03 | 7×2 | F2V | DRO_C | MCU, dry | — | L01 | — |
+| 04 | 6×3 | F2V | DRO_C | slow push-in | — | L02 | — |
+| 05 | 4 | ING | DRO_C, DUR_C | MS: act as you wish; or make peace | (2.71.45–46ab) | — | — |
+| 06 | 7×2 | F2V | DHR_B, VID_B | MCU, the king turning to Vidura | — | L03 | — |
+
+**DIALOGUE**
+- L01 · DRO_C · VOX_14 · [dry, afraid] वह मेरे वध के लिए ही जन्मा है, यह सुना गया है, और संसार में बहुत प्रसिद्ध है। निश्चय ही, तुम्हारे कारण, काल का वह फेर आ पहुँचा है। {CE 2.71.42}
+- L02 · DRO_C · VOX_14 · [slow, each image cold] जल्दी करो जो कल्याणकारी है; इतने से यह पूरा नहीं हुआ। यह सुख बस एक मुहूर्त का है, जैसे हेमंत में ताड़ की छाया। बड़े यज्ञ करो, भोग भोगो, दान दो: आज से चौदहवें वर्ष तुम पर बड़ा संहार आएगा। {CE 2.71.43–44}
+- L03 · DHR_B · VOX_02 · [to Vidura] गुरु ठीक कहते हैं, क्षत्ता; पांडवों को लौटा लाओ। या यदि वे न लौटें, तो सत्कार पाकर जाएँ, शस्त्र, रथ और पैदल सेना के साथ, भोगों के साथ, ये प्यारे बेटे। {CE 2.71.46cd–47}
+
+---
+
+## P1C07S35 · INT. THE KING'S ROOMS — LATER — "WISHING MY SON'S GOOD" · ⏱ 1:50
+- **LOC:** LOC_HASTINAPURA_CHAMBERS (later; the CE gives no time), LOC_DYUTA_SABHA (in memory)
+- **CAST:** DHR_B, SNJ_A, GAN_B, X_MAID, BHS_C, DRO_C, X_COURTIER, VID_B
+- **CE:** 2.72.1–36 ("why do you grieve?" 2.72.3; "your good deed" 2.72.5; "the gods first rob him of judgement" 2.72.8; "time does not raise a stick" 2.72.11; "the earth could burn" 2.72.18; the memory 2.72.19–35; "I did not take them, wishing my son's good" 2.72.36. NOT CE: *0611–*0630; App. I No. 44; night, the lamp, the far conch)
+- **HOOK:** (end of 1A) "…और मैंने, पुत्र का हित चाहकर, उन्हें नहीं माना।" Andhera.
+- **MUSIC:** MUS_P1C07_L (almost nothing) → MUS_P1C07_Z (end credits)
+- **SFX:** SFX_WOMEN_WAIL, SFX_THUNDER_CLEAR, SFX_METEOR, SFX_FIRE_INFERNO (faint), SFX_JACKAL, SFX_DONKEY
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | ING | DHR_B, SNJ_A | wide: the king seated, sighing, his mind wandering; Saṃjaya | (2.72.1–2) | — | MUS_P1C07_L |
+| 02 | 7 | F2V | SNJ_A | MCU | — | L01 | — |
+| 03 | 7 | F2V | DHR_B | MCU | — | L02 | — |
+| 04 | 3×3 | F2V | SNJ_A | MCU, dry | — | L03 | — |
+| 05 | 2 | ING | SNJ_A, DHR_B | MS: Duryodhana sent the usher for Draupadī | (2.72.6–7) | — | — |
+| 06 | 3×3 | F2V | DHR_B | ECU | — | L04 | — |
+| 07 | 2 | ING | DHR_B | MS: unwisdom that looks like wisdom | (2.72.9–10) | — | — |
+| 08 | 3×3 | F2V | DHR_B | ECU, very still | — | L05 | — |
+| 09 | 2 | ING | DHR_B | MS: who but a dice-cheat would drag her in? | (2.72.12–17) | — | — |
+| 10 | 3×3 | F2V | DHR_B | ECU, the blind eyes | — | L06 | — |
+| 11 | 4 | ING | GAN_B, X_MAID | MS, in memory: the Bhārata women with Gāndhārī cry out | (2.72.19) | — | SFX_WOMEN_WAIL |
+| 12 | 4 | T2V | — | in memory: the evening agnihotra fires unlit; thunder; meteors; Rāhu | (2.72.20–21) | — | SFX_THUNDER_CLEAR, SFX_METEOR |
+| 13 | 3 | T2V | — | in memory: fire in the chariot-sheds; banners falling apart | (2.72.22) | — | SFX_FIRE_INFERNO (faint) |
+| 14 | 3 | T2V | — | in memory: the jackal at the agnihotra (reuse P1C07S21); donkeys answer | (2.72.23) | — | SFX_JACKAL, SFX_DONKEY |
+| 15 | 4 | ING | BHS_C, DRO_C, X_COURTIER | in memory: Bhīṣma sets out with Droṇa, Kṛpa, Somadatta and Bāhlīka; his back | (2.72.24) | — | — |
+| 16 | 2 | ING | DHR_B | MS: then, urged by Vidura, I gave the boon | (2.72.25–26) | — | — |
+| 17 | 5 | F2V | VID_B | MCU, in memory, the hall | — | L07 | — |
+| 18 | 3 | ING | VID_B | MS, in memory: Śrī herself; Bhīma's gadā like Antaka's staff; Jarāsaṃdha | (2.72.28–34) | — | — |
+| 19 | 3×3 | F2V | VID_B | MCU, in memory | — | L08 | — |
+| 20 | 5×2 | F2V | DHR_B | slow push-in to ECU | — | L09 | — |
+| 21 | 4 | INS | — | black; the title "प्रतिज्ञा · समाप्त" | [DESIGN] | — | MUS_P1C07_Z |
+
+**DIALOGUE**
+- L01 · SNJ_A · VOX_20 · [quiet] धन से भरी पृथ्वी पाकर, पांडवों को राज्य से निकालकर, राजन्, अब क्यों शोक करते हो? {CE 2.72.3}
+- L02 · DHR_B · VOX_02 · [hollow] जिनका वैर युद्ध-वीर, मित्रों वाले, महारथी पांडवों से होगा, उनके लिए शोक कैसे न हो? {CE 2.72.4}
+- L03 · SNJ_A · VOX_20 · [dry] राजन्, यह तुम्हारा ही किया अच्छा काम है; बड़ा वैर होगा; सारे लोक का विनाश होगा, उसके सारे परिणामों सहित। {CE 2.72.5}
+- L04 · DHR_B · VOX_02 · [to himself] देवता जिस पुरुष को पराजय देते हैं, पहले उसकी बुद्धि हर लेते हैं; तब वह सब उलटा देखता है। {CE 2.72.8}
+- L05 · DHR_B · VOX_02 · [very still] काल डंडा उठाकर किसी का सिर नहीं काटता। काल का बल बस इतना है: चीज़ों को उलटा दिखा देना। {CE 2.72.11}
+- L06 · DHR_B · VOX_02 · [a whisper] उसकी दीन आँखों से तो पृथ्वी भी जल जाए। क्या आज मेरे पुत्रों में से कोई शेष रहेगा, संजय? {CE 2.72.18}
+- L07 · VID_B · VOX_03 · [in memory, in the hall] भरतो, तुम्हारा अंत यही है, कि कृष्णा तुम्हारी सभा में आई। {CE 2.72.27cd}
+- L08 · VID_B · VOX_03 · [in memory, firm] पांडवों के साथ तुम्हारी शांति ही हो, भरतश्रेष्ठ; दोनों पक्षों के लिए जो उचित है, वह बिना संदेह के करो। {CE 2.72.35}
+- L09 · DHR_B · VOX_02 · [the last line] इस प्रकार, गावल्गणि, क्षत्ता ने धर्म और अर्थ से भरे वचन कहे; और मैंने, पुत्र का हित चाहकर, उन्हें नहीं माना। {CE 2.72.36}
 
 ---
 ### P1C07 — NOT-CE guardrails (sabse zaroori)
@@ -897,4 +974,5 @@
 * **Draupadī sabha mein (S08–S17):** saari lines CE ki (2.59–2.62, A33 screenplay). Vastra ke liye CE sirf itna kehta hai: "उसी रूप का दूसरा वस्त्र बार-बार प्रकट होता रहा" (2.61.41): koi prārthanā, koi Kṛṣṇa, koi Dharma, koi ginti, koi roshni nahi; Draupadī kisi ko nahi pukaarti ("Kṛṣṇa, Jiṣṇu, Hari, Nara ko pukaaro" Duḥśāsana ka taana hai, 2.60.26). Kṛṣṇa ka naam woh sirf "वासुदेव की सखी" mein leti hai (2.62.10). Yudhiṣṭhira ke dūt ke shabd CE mein nahi (2.60.14; *0533 nahi). 2.60.15 CE ki gaanth hai: uske shabd S10 mein uske sabha mein ghaseet kar laaye jaane par [BRIDGE]. "दासी!" (2.60.37) aur Karṇa ka zor se hasna (2.60.38) CE hain. Crowd ka "आश्चर्य!" aur "कहो — सब सच" CE nahi, isliye hata diye. Prahlāda ki katha Vidura sunaate hain (2.61.58–80): chhaaya-naatya, koi naya look nahi. *0540 "न सा सभा यत्र न सन्ति वृद्धाः" CE nahi.
 * **Jaangh aur var (S18–S24):** saari lines CE ki (2.63–2.65, A34 screenplay). Duryodhana sirf apni baayin jaangh "dikhata" hai (2.63.12): thappad ka koi sound nahi, baar-baar dikhana nahi (App. I No. 38). Jaangh par sirf Bhīma ki pratigya (2.63.14): mukut kuchalna (*0568), Draupadī ka shraap, chaaron bhaiyon ki pratigyaayein, phoolon ki varsha aur Arjuna ka "aaj sabko maar doonga" (App. I No. 38) **nahi**. "स्वस्ति, स्वस्ति" Bhīṣma, Droṇa aur Kṛpa kehte hain (2.63.23), bheed nahi. Bhīma ko "Pārtha" shaant karta hai (2.64.13): Arjuna dikhaaya gaya hai, Ganguli ki tarah. Pāṇḍava rathon mein Indraprastha jaate hain (2.65.17): "raat mein paidal" nahi, samay CE mein nahi.
 * **Doosra dyūta aur vidaai (S25–S31):** saari lines CE ki (2.66–2.70, A35 screenplay). Naya daanv Duryodhana ka hai (2.66.17–23); sab bujurg "द्यूत नहीं" kehte hain (2.66.26). CE koi samay nahi batata: "raat ka raasta", "aadhi raat ki sabha" aur peeche daudta sawaar **nahi**; prātikāmin raaste par baat karta hai (2.67.1–2). Kali ka Yudhiṣṭhira mein ghusna (App. I No. 40) aur Rāma-swarṇa-mṛga (*0583) nahi. Pratigyaayein sabha se nikalte hue (2.68.25): Bhīma sir par "पैर रखूँगा" (2.68.28), "kuchalna" nahi; Nakula ka Ulūka (*0591) nahi. Kuntī ka "हा कृष्ण द्वारकावासिन्" (App. I No. 42) aur chhaton par nagarvaasi (App. I No. 41) nahi. Draupadī ek khoon-sane vastra mein, khule baal (2.70.9): DRP_C.
+* **Ve kaise gaye; Nārada; Droṇa; Saṃjaya (S32–S35):** saari lines CE ki (2.71–2.72, A36 screenplay). Vidura raja ko batate hain aur hum wahi dekhte hain (2.71.3–24). Draupadī usi ek khoon-sane vastra mein (2.71.18): DRP_C, van wala DRP_D nahi; uske shabd "shaap" nahi kahe gaye. Koi "pre-dawn", raat, deepak ya "terah saal door ka shankh" **nahi**: CE samay nahi batata. Ulkā shahar ko daayein rakhti hai (*apasavyam*, 2.71.26). Dhaumya ka gaan bina shabdon ka. 2.72.8–36 Dhṛtarāṣṭra bolte hain, Saṃjaya nahi. *0602–*0630 aur App. I No. 44 (Ayodhyā jaisi nagari, bina bachhde ki gaayein) nahi. Antim title card [DESIGN].
 * Draupadī ki prārthanā "govinda dvārakāvāsin…" (*542–*550) · "Dharma ne rang-birange vastra diye" (*553) · "108 vastra" (*552) · roshni ki kirnein, chamak, Kṛṣṇa ka chehra — **kuch bhi nahi** · Paason ko "BORI 2.53" caption mat dena (padārth CE mein nahi) · Vidura ko "dāsī-putra" kehna CE mein nahi: Duryodhana unhe "क्षत्ता" kehta hai aur "क्षत्ता को धिक्कार" (2.59.1; 2.60.1) · Karṇa–Draupadī ki "sūtaputra" wali swayamvara line nahi.

@@ -820,20 +820,28 @@ This sequence is an intercut, in this order:
 - **Screenplay:** `../03_Screenplays/1A/A35_Phir_Se_Dyuta.md` (v1, 22 Dec).
 
 **A36 · The walk-out; Nārada (3:10–3:15)**
-- **SET@190 · How they walked out,** in Vidura's words over the images (2.71.3–7):
-  - Yudhiṣṭhira covers his face;
-  - Bhīma stretches his arms;
-  - Arjuna scatters sand;
-  - Sahadeva smears his face;
-  - Nakula is covered with dust;
-  - Draupadī's hair covers her face;
-  - Dhaumya sings the sāmans of Yama;
-  - omens: lightning from a clear sky, Rāhu (2.71.25–28).
+- **SET@190 · How they walked out,** in Vidura's words over the images (2.71.1–24):
+  - Yudhiṣṭhira covers his face: "I would not burn the people" (2.71.11);
+  - Bhīma spreads his arms (2.71.13);
+  - Arjuna scatters sand, as he will loose his shafts (2.71.15);
+  - Sahadeva smears his face; Nakula is covered with dust (2.71.16–17);
+  - Draupadī, in her one blood-stained garment: "in the fourteenth year their women…" (2.71.18–20);
+  - Dhaumya sings the sāmans of Yama (2.71.21–22); the citizens: "our masters are going!" (2.71.23);
+  - omens: lightning from a clear sky, Rāhu, the meteor (2.71.25–28).
 - **SET@192 (10):** Nārada, standing in the hall: "In the fourteenth year from now the Kauravas will perish here, by Duryodhana's fault and the strength of Bhīma and Arjuna" (2.71.29–31). He rises into the sky.
-- **HOOK@193:** Droṇa: "your joy is like the shade of a palm in winter" (2.71.33–45).
-- **QUIET@194:** Dhṛtarāṣṭra and Saṃjaya: "Time does not raise a stick" (2.72.11); "I did not take it, for love of my son" (2.72.36).
-  - **The last image:** in Dhṛtarāṣṭra's memory, Bhīṣma, Droṇa and Kṛpa leave the hall (2.72.24). Bhīṣma's back, the empty dice hall.
-- **END@195.** Mid-credit sting (optional, for the trailer too): Duryodhana's bared thigh, under Bhīma's vow.
+- **HOOK@193:** Droṇa: "he was born to kill me" (2.71.42); "your joy is like the shade of a palm in winter" (2.71.43–44). The king: "bring them back; or let them go honoured" (2.71.46–47).
+- **QUIET@194:** Dhṛtarāṣṭra and Saṃjaya. Saṃjaya: "why do you grieve?" (2.72.3). Dhṛtarāṣṭra: "Time does not raise a stick" (2.72.11).
+  - **In his memory:** the women's cry; the omens; Bhīṣma, Droṇa and Kṛpa set out (2.72.19–24); Vidura: "this is your end" (2.72.27).
+- **END@195:** Dhṛtarāṣṭra: "I did not take them, wishing my son's good" (2.72.36). Black. Mid-credit sting (optional, [DESIGN], for the trailer too): A34's shot of Duryodhana's bared thigh, under Bhīma's vow (2.63.11–14).
+- **Not CE:** *0602–*0604 (the king "as if afraid"; Dhaumya's "nothing left"; "shame on the Kuru elders"); *0605–*0606 (a narrator's link before Nārada); *0607–*0610; *0611–*0619; the colophons *0620–*0630; **App. I No. 44** (the citizens like cows without calves; Hāstinapura like Ayodhyā). Old production: "pre-dawn"; Draupadī in the forest look; her words as "a curse"; the meteor "on the left"; **"the empty hall at night", the lamp going out, the far conch "across thirteen years"**.
+- **Notes from the screenplay (22 Dec):**
+  - Four scenes, 5:00. 23 spoken lines, 98 pādas checked. No [BRIDGE]. [DESIGN]: Vidura tells the king in the emptying hall, cut against the walk-out in the streets; 2.72 in the king's rooms, "later" (the CE gives no place or time); the memory images; the title card.
+  - 2.72.8–36 is Dhṛtarāṣṭra speaking, not Saṃjaya (card SA-07-17 fixed).
+  - Draupadī leaves in her hall look (DRP_C: one garment, blood-stained, 2.71.18); DRP_D starts in 1B.
+  - Droṇa's speech (2.71.32–47) was missing from the old production; it now carries HOOK@193.
+  - Dhaumya's chant is wordless: the only Sanskrit spoken in 1A is 1.94.88ab and "जितम्!".
+  - Production `P1C07` S32–S33 (4:37) become S32–S35 (5:00); the chapter grows by 0:23 (≈170:55 – 202:55).
+- **Screenplay:** `../03_Screenplays/1A/A36_Ve_Kaise_Gaye.md` (v1, 22 Dec).
 
 ## 5. Character introduction plan
 
@@ -1014,6 +1022,10 @@ These cards are not in the theatrical cut, or appear there only as a mirror.
 | Bhīma "crushes" Duryodhana's head | Old production. The CE: "I will stand with my foot on his head" (2.68.28) | SA-07-11 |
 | Nakula vows to kill Ulūka | *0591. The CE: "following Draupadī's path, I will empty the earth of Dhārtarāṣṭras" (2.68.45) | SA-07-11 |
 | Kuntī: "Kṛṣṇa, dweller in Dvārakā, where are you?" | App. I No. 42. The CE: her lament (2.70.12–20) | SA-07-13 |
+| Draupadī's words at the gate are "a curse" | The CE: she "spoke a sentence" (2.71.18–20), a sign of what will come | SA-07-14 |
+| The 2.72 talk is Saṃjaya's | The CE: Saṃjaya asks (2.72.3, 5); Dhṛtarāṣṭra speaks 2.72.8–36 | SA-07-17 |
+| The empty hall at night; a lamp goes out; a far conch | Old production. The CE gives no place or time for 2.72 | SA-07-17 |
+| The citizens like cows without calves; Hāstinapura like Ayodhyā | App. I No. 44 (T1 G3.5) | SA-07-15 |
 | Vyāsa's prophecy at the end | Nārada's | SA-07-15 |
 
 ## 9. If a shorter cut is needed (to 3h05)

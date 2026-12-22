@@ -63,13 +63,13 @@
 | 2 | 15:00 | P1C06S24 EXT./INT. GIRIVRAJA — DAY — "BY NO DOOR" | Jarāsaṃdha: "सच कहो, कौन हो तुम?" — Kṛṣṇa: "शत्रु के घर में बिना द्वार…" | P1C06S25 INT. JARĀSAṂDHA'S HALL — DAY — "THE SLAUGHTER OF MEN HAS NEVER BEEN SEEN" |
 | 3 | 22:49 | P1C06S40 EXT. THE RĀJASŪYA GROUND — DAY — "THE THIRD NATURE"; AMBĀ; THE HAṂSA | Śiśupāla: "हंस की तरह तुम भी अब अपने ही जाति-बंधुओं से वध पाओगे।" | P1C06S41 EXT. THE RĀJASŪYA GROUND → SHADOW PLAY — THREE EYES, FOUR ARMS |
 
-## P1C07 · द्यूत (31:37) — 3 breaks
+## P1C07 · द्यूत (32:00) — 3 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
 | 1 | 7:55 | P1C07S08 INT. THE DYŪTA SABHĀ — DAY — "LET HER SWEEP THE HOUSE" | Duryodhana: "वह घर बुहारे" — aur Vidura: "कृष्णा दासी नहीं बनी है।" | P1C07S09 INT. THE DYŪTA SABHĀ → WOMEN'S QUARTERS — DAY — "WHOM DID YOU LOSE FIRST?" |
 | 2 | 16:10 | P1C07S16 INT. THE DYŪTA SABHĀ — DAY — VIDURA: "HALF THE FRUIT OF THE LIE" | Vidura: "जो उत्तर नहीं देता, वह झूठ के फल का आधा भागी है" — aur raja phir bhi chup. | P1C07S17 INT. THE DYŪTA SABHĀ — DAY — "SLAVE OR NOT SLAVE" |
-| 3 | 23:20 | P1C07S26 INT. THE DYŪTA SABHĀ — DAY — "LET THE FAMILY END, IF IT MUST" | Saare bujurg "nahi" kehte hain, Gāndhārī bhi — aur andha raja kehta hai: "kul ka ant ho to ho." | P1C07S27 EXT. THE ROAD → INT. THE DYŪTA SABHĀ — DAY — "WON!" |
+| 3 | 24:10 | P1C07S27 EXT. THE ROAD → INT. THE DYŪTA SABHĀ — DAY — "WON!" | Aadha raasta — aur ek sevak peeche se aata hai: "aao, Pāṇḍava, khelo." | P1C07S28 INT. THE DYŪTA SABHĀ — DAY — BARREN SESAME |
 
 ## P2C01 · किर्मीर (17:30) — 1 break
 

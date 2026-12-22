@@ -678,21 +678,38 @@ SA-06-09 · Title · TAG · CE ref
 - Film: A35.7.
 
 **SA-07-14 · How they walked out** · `MAIN` · CE 2.71.1–28
-- Lines (CE): Vidura's report to Dhṛtarāṣṭra: Yudhiṣṭhira covers his face, so his angry eye burns no one; Bhīma stretches his arms; Arjuna scatters sand, as he will scatter arrows; Sahadeva smears his face; Nakula covers himself with dust, so as not to steal women's hearts; Draupadī covers her face with her hair and weeps; Dhaumya walks ahead with south-west-pointing kuśa, singing the sāmans of Yama (2.71.3–7, 2.71.21).
-- Draupadī's meaning: in the fourteenth year the Kuru wives will enter the city like this (2.71.18–20). The citizens: "Our masters are going" (2.71.23).
-- Omens: lightning from a clear sky, earthquake, Rāhu swallowing the sun out of season; jackals, vultures and crows cry (2.71.25–28).
-- Film: trailer image. The gestures carry the vows without words.
+- Lines (CE): Dhṛtarāṣṭra: "How does the Kaunteya, the Dharma King Yudhiṣṭhira, go?… I want to hear every movement of their bodies" (2.71.1–2).
+- Vidura: Yudhiṣṭhira goes with his face covered by his cloth; Bhīma with his great arms spread; Arjuna scatters sand behind the king; Sahadeva has smeared his face; Nakula, the handsomest in the world, is covered with dust; Kṛṣṇā covers her face with her hair and weeps; Dhaumya, kuśa in hand, sings the fierce sāmans of Yama on the roads (2.71.3–7). "Why do they go like this?" (2.71.8). His mind does not leave dharma; he does not open his eyes (2.71.9–10).
+- Lines (CE): Vidura: "'I would not burn the people by looking with my terrible eye': so the Pāṇḍava king goes with his face covered" (2.71.11); "'No one equals me in the strength of arms'" (2.71.12–13); "as his sand now scatters without clinging, so he will loose showers of *śara* on his enemies" (2.71.14–15); "'let no one know my face today'" (2.71.16); "'on the road I would not steal the hearts of women'" (2.71.17).
+- Draupadī: one garment, weeping, hair loose, in her courses, her wet garment smeared with blood (2.71.18). Lines (CE): "Those for whose sake I have come to this: in the fourteenth year their women… will enter Hāstinapura like this, having offered water for the dead" (2.71.19–20).
+- Dhaumya walks ahead, kuśa turned to the south-west (2.71.21). Lines (CE): "When the Bhāratas are slain in battle, the gurus of the Kurus will sing the sāmans like this" (2.71.22).
+- Lines (CE): the citizens, on all sides: "Alas, alas, our masters are going! Look at this!" (2.71.23). So they went, telling their resolve by signs (2.71.24).
+- Omens as they leave: lightning from a clear sky, the earth trembles; Rāhu swallows the sun out of season; a meteor, keeping the city on its right (*apasavyam*), breaks apart; vultures, jackals and crows cry from temples, sacred trees, ramparts and towers (2.71.25–27). Lines (CE): Vidura: "…for the ruin of the Bhāratas, by your bad counsel" (2.71.28).
+- ⚠ Not CE: Dhṛtarāṣṭra asks "as if afraid" (*0602); Dhaumya: "you will have nothing left"; "what did the citizens say?" (*0603); "shame on the Kuru elders… we are masterless" (*0604); "pre-dawn"; Draupadī's forest look; her words as "a curse"; the meteor "on the left" (old production).
+- Film: A36.1; A36.2 (the omens). The gestures carry the vows without words.
 
 **SA-07-15 · Nārada: "In the fourteenth year"** · `MAIN` · CE 2.71.29–31
-- Lines (CE): Nārada, standing in the hall before the Kurus: "In the fourteenth year from now the Kauravas will perish here, by Duryodhana's fault and the strength of Bhīma and Arjuna." He rises into the sky and vanishes.
-- Film: this, not Vyāsa (App. 30), is the CE prophecy.
+- Nārada stands in the middle of the hall, before the Kurus, surrounded by great ṛṣis (2.71.29).
+- Lines (CE): Nārada: "In the fourteenth year from now the Kauravas will perish here, by Duryodhana's fault and the strength of Bhīma and Arjuna" (2.71.30).
+- He rises into the sky, bearing a vast brāhmī splendour, and vanishes at once (2.71.31).
+- ⚠ Not CE: "while the two were talking" (*0605, *0606: the CE has no speaker label here); App. I No. 44 (after 2.71.31: the citizens like cows without calves; the mother's lament; Hāstinapura like Ayodhyā).
+- Film: A36.2. This, not Vyāsa (App. 30), is the CE prophecy.
 
 **SA-07-16 · Droṇa: "Palm-shade in winter"** · `MAIN` · CE 2.71.32–47
-- Duryodhana, Karṇa and Śakuni take Droṇa as their island of refuge and offer him the kingdom (2.71.32).
-- Lines (CE): Droṇa: "The Pāṇḍavas cannot be killed… Dhṛṣṭadyumna was born to kill me… your joy is like the shade of a palm in winter" (2.71.33–45).
-- Lines (CE): Dhṛtarāṣṭra: "Vidura, bring them back; if not, let them go with honour" (2.71.46–47).
+- Duryodhana, Karṇa and Śakuni take Droṇa as their island and offer him the kingdom (2.71.32). Droṇa speaks to Duryodhana, Duḥśāsana, Karṇa and all the Bhāratas (2.71.33).
+- Droṇa: the twice-born say the Pāṇḍavas, sons of gods, cannot be killed; but you have come to me for refuge, and I cannot abandon you; beyond this, fate is the root (2.71.34–35); they go by dharma, beaten; twelve years in the forest, then they will bring the feud back (2.71.36–37); Drupada, whom he cast down, sacrificed for a son to kill him; by Yāja and Upayāja's tapas, Dhṛṣṭadyumna from the fire and Draupadī from the middle of the *vedi* (2.71.38–39); "flame-coloured, god-given, born armed: I am mortal, so fear entered me"; he has gone to their side; "so I will fight your enemies, risking my life" (2.71.40–41).
+- Lines (CE): Droṇa: "He was born to kill me, so it is heard, and it is well known in the world. Surely, because of you, that turn of time has come" (2.71.42); "Be quick to do what is good… This joy lasts a moment, like the shade of a palm in winter. Sacrifice, enjoy, and give: in the fourteenth year from now you will meet a great slaughter" (2.71.43–44). "Act as you wish; or make peace with the Pāṇḍavas" (2.71.45).
+- Lines (CE): Dhṛtarāṣṭra: "The guru speaks rightly, Kṣattṛ; bring the Pāṇḍavas back. Or if they will not turn back, let them go honoured, with weapons, chariots and foot-soldiers, and with comforts, the dear boys" (2.71.46–47).
+- ⚠ Not CE: Dhṛṣṭadyumna "dearer to them" (*0607); "what grief is greater?"; "Droṇa's death" (*0608, *0609); *0610.
+- Film: A36.3.
 
 **SA-07-17 · Dhṛtarāṣṭra and Saṃjaya** · `MAIN` · CE 2.72
-- Lines (CE): Saṃjaya: "Whom the gods would defeat, they first rob of judgement"; "Time does not raise a stick" (2.72.8, 11).
-- Dhṛtarāṣṭra remembers the omens; that Bhīṣma, Droṇa, Kṛpa, Somadatta and Bāhlīka left the hall (2.72.24); that he gave the boons at Vidura's urging (2.72.25); and Vidura's warning (Bhīma killed Jarāsaṃdha with bare arms, 2.72.34).
-- Lines (CE): "I did not take it, for love of my son" (2.72.36). End of the Sabhā.
+- With the Pārthas gone, the king sits anxious, sighing, his mind wandering (2.72.1–2). Lines (CE): Saṃjaya: "Having won the earth full of wealth, having driven the Pāṇḍavas from the kingdom, king, why do you grieve?" (2.72.3).
+- Lines (CE): Dhṛtarāṣṭra: "How is there no grief for those who will have a feud with the Pāṇḍavas…?" (2.72.4). Saṃjaya: "King, this is your good deed: there will be a great feud; the ruin of the whole world" (2.72.5); Duryodhana sent the usher for Draupadī, though Bhīṣma, Droṇa and Vidura held him back (2.72.6–7).
+- Lines (CE): Dhṛtarāṣṭra: "The man to whom the gods give defeat, they first rob of his judgement; then he sees things backwards" (2.72.8); unwisdom that looks like wisdom (2.72.9–10); "Time does not raise a stick and cut off anyone's head. The strength of time is only this: showing things reversed" (2.72.11).
+- Dhṛtarāṣṭra: who but an evil gambler would drag into the hall her who was not born from a womb… in one garment, looking at the Pāṇḍavas; Duryodhana and Karṇa spoke harshly to her (2.72.12–17). Lines (CE): "The earth itself could burn from her pitiful eyes. Will any of my sons be left today, Saṃjaya?" (2.72.18).
+- He remembers: the Bhārata women with Gāndhārī cried out (2.72.19); the evening agnihotras were not offered; the brahmins were angry (2.72.20); a roar, a thunderclap, meteors, Rāhu out of season (2.72.21); fire in the chariot-sheds; banners fell apart (2.72.22); jackals at Duryodhana's agnihotra, answered by donkeys (2.72.23); Bhīṣma set out with Droṇa, Kṛpa, Somadatta and Bāhlīka (2.72.24); urged by Vidura he gave Kṛṣṇā a boon, and she chose the Pāṇḍavas (2.72.25–26).
+- Lines (CE): Vidura, remembered: "Bhāratas, this is your end: that Kṛṣṇā came into your hall" (2.72.27); she is Śrī herself; the Pārthas, the Vṛṣṇis and the Pāñcālas will not forgive; Bībhatsu will come, guarded by Vāsudeva; Bhīma will come whirling his *gadā* like Antaka his staff; Jarāsaṃdha was killed by Bhīma's bare arms (2.72.28–34); "Let there be peace for you with the Pāṇḍavas" (2.72.35).
+- Lines (CE): Dhṛtarāṣṭra: "So, son of Gavalgaṇa, the Kṣattṛ spoke words of dharma and of profit; and I did not take them, wishing my son's good" (2.72.36). End of the Sabhā.
+- ⚠ Not CE: "again and again" (*0611); Draupadī's beauty; "seized by the hair, crying like an osprey" (*0612, *0613); "like one who sleeps after drinking poison" (*0614, *0615); *0616–*0619; the colophons (*0620–*0630); night, one light going out, a far sound across thirteen years (old production).
+- Film: A36.4. 2.72.8–36 is Dhṛtarāṣṭra's speech, not Saṃjaya's.

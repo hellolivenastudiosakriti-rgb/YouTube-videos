@@ -6,9 +6,9 @@ Source: `01_Cast_and_Look_Bible.md` · generator: `tools/mbx.py census`
 | | भाग १ | भाग २ | भाग ३ | **पूरी त्रयी (unique)** |
 |---|---|---|---|---|
 | Named characters / beings (on screen) | 91 | 65 | 77 | **146** |
-| …of which speaking (own voice ID) | 68 | 51 | 41 | **103** |
-| Looks (age + costume states) | 152 | 93 | 99 | **266** |
-| **Reference sheets to make** (group sheet = 1) | 144 | 89 | 93 | **249** |
+| …of which speaking (own voice ID) | 69 | 51 | 41 | **103** |
+| Looks (age + costume states) | 151 | 93 | 99 | **266** |
+| **Reference sheets to make** (group sheet = 1) | 143 | 89 | 93 | **249** |
 | VFX design boards (no face sheet) | 1 | 2 | 0 | **2** |
 | Extras crowd-type sheets | 28 | 22 | 20 | **40** |
 | Creature / animal / emblem sheets | 23 | 10 | 18 | **35** |
@@ -22,15 +22,15 @@ Source: `01_Cast_and_Look_Bible.md` · generator: `tools/mbx.py census`
 
 | Part | New character sheets | Carried over from earlier parts |
 |---|---|---|
-| भाग १ — प्रतिज्ञा और सभा | **144** | 0 |
-| भाग २ — वन और शंख | **57** | 32 |
+| भाग १ — प्रतिज्ञा और सभा | **143** | 0 |
+| भाग २ — वन और शंख | **58** | 31 |
 | भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | **48** | 45 |
 
 Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supporting (full sheet) · **T3** cameo (single sheet or group sheet).
 
 ## 3. Part-wise cast list (CHAR → looks used in that part)
 
-### भाग १ — प्रतिज्ञा और सभा — 91 characters · 152 looks · 144 sheets
+### भाग १ — प्रतिज्ञा और सभा — 91 characters · 151 looks · 143 sheets
 
 | Tier | CHAR | नाम | Looks in this part | Voice |
 |---|---|---|---|---|
@@ -38,7 +38,7 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T1 | `CH_KRISHNA` | कृष्ण वासुदेव | `KRS_A` · `KRS_C` · `KRS_E` | VOX_13 |
 | T1 | `CH_ARJUNA` | अर्जुन | `ARJ_A` · `ARJ_B` · `ARJ_C` · `ARJ_D` · `ARJ_E` · `ARJ_H` · `ARJ_K` | VOX_07 |
 | T1 | `CH_KARNA` | कर्ण (वसुषेण, वैकर्तन) | `KRN_A` · `KRN_B` · `KRN_C` | VOX_09 |
-| T1 | `CH_DRAUPADI` | द्रौपदी (कृष्णा, याज्ञसेनी) | `DRP_A` · `DRP_B` · `DRP_C` · `DRP_D` | VOX_12 |
+| T1 | `CH_DRAUPADI` | द्रौपदी (कृष्णा, याज्ञसेनी) | `DRP_A` · `DRP_B` · `DRP_C` | VOX_12 |
 | T1 | `CH_YUDHISHTHIRA` | युधिष्ठिर | `YUD_A` · `YUD_B` · `YUD_C` · `YUD_D` · `YUD_E` · `YUD_H` | VOX_05 |
 | T1 | `CH_BHIMA` | भीम (वृकोदर) | `BHM_A` · `BHM_B` · `BHM_C` · `BHM_D` · `BHM_E` · `BHM_H` · `BHM_J` | VOX_06 |
 | T1 | `CH_NAKULA` | नकुल | `NAK_A` · `NAK_B` · `NAK_C` · `NAK_D` · `NAK_E` · `NAK_H` | VOX_08N |
@@ -457,7 +457,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: dark-skinned woman with a blue-lotus hue (śyāmā), very large long eyes shaped like lotus petals, strong dark brows, full lips, high forehead, extremely long black curling hair reaching the knees; one plain cotton garment (she is in her period), hair loose and dishevelled from being dragged, no ornaments, red-rimmed furious eyes; at the departure the garment wet and blood-stained. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; fair skin, straight hair, sindoor, modern sari drape.
 ```
-**DRP_D · Vanavāsinī · age 36–48 · P1, P2**
+**DRP_D · Vanavāsinī · age 36–48 · P2**
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: dark-skinned woman with a blue-lotus hue (śyāmā), very large long eyes shaped like lotus petals, strong dark brows, full lips, high forehead, extremely long black curling hair reaching the knees; long hair unbound, bark-cloth and deerskin garments, one bead string, sun-darkened face, burning eyes. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; fair skin, straight hair, sindoor, modern sari drape.

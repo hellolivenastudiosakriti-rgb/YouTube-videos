@@ -2,7 +2,7 @@
 
 | Part | Chapters | Runtime | Clips to generate (incl. auto alt-takes) | VO characters (ElevenLabs) |
 |---|---|---|---|---|
-| भाग १ — प्रतिज्ञा और सभा | 7 | 202 min 32 s | 2402 | 72,385 |
+| भाग १ — प्रतिज्ञा और सभा | 7 | 202 min 55 s | 2446 | 73,588 |
 | भाग २ — वन और शंख | 8 | 185 min 05 s | 1812 | 45,002 |
 | भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | 10 | 238 min 05 s | 2417 | 97,958 |
 | ट्रेलर (Trailer) | 1 | 2 min 54 s | 4 new + 64 film clips pulled | 0 new (25 lines cut from film takes) |
@@ -228,7 +228,7 @@
 | P1C06S50 | INT. DHṚTARĀṢṬRA'S CHAMBER → THE NEW HALL — "THE DICE ARE MY ARROWS" | 0:30 | LOC_HASTINAPURA_CHAMBERS LOC_DYUTA_SABHA | DHR_B DUR_C SHK_B X_CRAFTSMAN VID_B | 2.50.1–28; 2.51.1–26 (win or lie slain 2.50.27; "the dice my arrows" 2.51.3; the hall built 2.51.17–19; "the world moves under the Ordainer" 2.51.25. NOT CE: *0488–*0495) | Śakuni: "दाँवों को मेरे धनुष जानो, पासों को मेरे बाण।" |
 | P1C06S51 | INT. INDRAPRASTHA → THE ROAD → HĀSTINAPURA — "CHALLENGED, I NEVER TURN BACK" | 0:38 | LOC_INDRAPRASTHA_HALL LOC_HASTINAPURA_ROAD LOC_HASTINAPURA_CHAMBERS LOC_DYUTA_SABHA | YUD_D VID_B BHM_D ARJ_D NAK_D SAH_D DRP_B DHR_B GAN_B X_KURU_BRIDE BHS_C DRO_C KRN_C KRP_A DUR_C SHL_A SHK_B | 2.52.1–37 ("in dice there is quarrel" 2.52.10; "I tried to stop it" 2.52.11; the players 2.52.13; the vow 2.52.16; Draupadī first 2.52.17; the daughters-in-law 2.52.32; into the hall at dawn 2.52.37. NOT CE: the invitation at night; App. I No. 30) | (chapter end) Yudhiṣṭhira: "ललकारा जाकर, मैं कभी नहीं लौटता" — aur hazaar khambhon waali sabha ka darwaaza khulta hai. |
 
-## P1C07 · द्यूत — भाग १, अध्याय ७ (≈170:55 – 202:32) · PART I CLIMAX — 31:37 · 470 clips (119 auto alt-takes)
+## P1C07 · द्यूत — भाग १, अध्याय ७ (≈170:55 – 202:55) · PART I CLIMAX — 32:00 · 514 clips (110 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -263,8 +263,10 @@
 | P1C07S29 | INT. THE DYŪTA SABHĀ — DAY — "COW! COW!" | 0:45 | LOC_DYUTA_SABHA | BHM_E DUH_B X_COURTIER DUR_C YUD_E ARJ_E | 2.68.15–25 ("by the art of Gāndhāra you boast" 2.68.16; "cow! cow!" 2.68.19; the blood vow 2.68.21; Duryodhana mimics his walk 2.68.23; "half turned back" 2.68.24) | "गाय! गाय!" — aur Bhīma darwaaze par aadha mudkar. |
 | P1C07S30 | INT. THE DYŪTA SABHĀ (THE DOOR) — DAY — THE FOUR VOWS | 1:02 | LOC_DYUTA_SABHA | BHM_E YUD_E ARJ_E SAH_E SHK_B NAK_E DHR_B | 2.68.26–46 (made "while going out", 2.68.25; Bhīma names the three 2.68.26; the foot on the head 2.68.28; Arjuna 2.68.35; Sahadeva 2.68.39; Nakula 2.68.45. NOT CE: *0590–*0591 (Ulūka); App. I No. 38's vows in the hall) | Chaar 85mm close-ups — chaar pratigyaayein — darwaaze par, jaate hue. |
 | P1C07S31 | INT. THE HALL → THE INNER ROOMS → VIDURA'S DOOR — DAY — FAREWELLS | 0:28 | LOC_DYUTA_SABHA LOC_WOMENS_QUARTERS LOC_VIDURA_HOUSE | YUD_E BHS_C DRO_C VID_B DHR_B X_COURTIER DRP_C KUN_D X_MAID BHM_E ARJ_E NAK_E SAH_E | 2.69–2.70 ("I will come back and see you" 2.69.3; "Pṛthā stays in my house" 2.69.5–6; "lucky are the Kurus you did not burn" 2.70.6; one blood-stained garment, hair loose 2.70.9; "had I known… Śataśṛṅga" 2.70.17. NOT CE: *0592–*0601; App. I Nos. 41–43) | Kuntī: "ये कुरु भाग्यवान हैं, जिन्हें तुमने जलाया नहीं." |
-| P1C07S32 | EXT. HASTINAPURA STREETS — PRE-DAWN — THE DEPARTURE | 2:52 | LOC_HASTINAPURA_CITY LOC_DYUTA_SABHA | VID_B YUD_E BHM_E ARJ_E SAH_E NAK_E DRP_D DHM_A NRD_A X_CITIZEN X_RISHI | 2.71 (Vidura's description 2.71.3–22; Draupadī's prophecy 2.71.18–20; omens 2.71.25–28; Nārada 2.71.29–30) | Woh vidaai jo kisi film ne nahi dikhayi. |
-| P1C07S33 | INT. EMPTY HALL — NIGHT — "काल उलटा दिखाता है" | 1:45 | LOC_HASTINAPURA_CHAMBERS | DHR_B SNJ_A | 2.72.3–18 | (chapter end) Deepak bujhta hai. Andhera. Teraah saal door se ek shankh. |
+| P1C07S32 | INT. THE DYŪTA SABHĀ / EXT. HĀSTINAPURA STREETS — DAY — HOW THEY WENT | 1:42 | LOC_DYUTA_SABHA LOC_HASTINAPURA_CITY | DHR_B VID_B YUD_E BHM_E ARJ_E NAK_E SAH_E DRP_C DHM_A X_CITIZEN | 2.71.1–24 ("how does he go?" 2.71.1–2; the covered face 2.71.11; the arms 2.71.13; the sand and the arrows 2.71.15; Sahadeva 2.71.16; Nakula 2.71.17; Draupadī's words 2.71.19–20; Dhaumya 2.71.22; the citizens 2.71.23. NOT CE: *0602–*0604; "pre-dawn"; Draupadī's forest look; "a curse") | Paanch bhai, paanch sanket — aur Draupadī ka "चौदहवें वर्ष…". |
+| P1C07S33 | EXT. HĀSTINAPURA → INT. THE DYŪTA SABHĀ — DAY — OMENS; NĀRADA | 0:28 | LOC_HASTINAPURA_CITY LOC_DYUTA_SABHA | VID_B NRD_A X_RISHI | 2.71.25–31 (lightning from a clear sky, the earthquake, Rāhu, the meteor, the carrion-eaters 2.71.25–27; "by your bad counsel" 2.71.28; Nārada 2.71.29–31. NOT CE: *0605–*0606; the meteor "on the left") | Nārada: "आज से चौदहवें वर्ष…" — aur aakaash mein gaayab. |
+| P1C07S34 | INT. THE DYŪTA SABHĀ — DAY — "THE SHADE OF A PALM IN WINTER" | 1:00 | LOC_DYUTA_SABHA | DUR_C KRN_C SHK_B DUH_B DRO_C X_COURTIER DHR_B VID_B | 2.71.32–47 (Droṇa their "island" 2.71.32; "born to kill me" 2.71.42; the palm's shade 2.71.43–44; the king: "bring them back; or let them go honoured" 2.71.46–47. NOT CE: *0607–*0610) | Droṇa: "यह सुख बस एक मुहूर्त का है, जैसे हेमंत में ताड़ की छाया।" |
+| P1C07S35 | INT. THE KING'S ROOMS — LATER — "WISHING MY SON'S GOOD" | 1:50 | LOC_HASTINAPURA_CHAMBERS LOC_DYUTA_SABHA | DHR_B SNJ_A GAN_B X_MAID BHS_C DRO_C X_COURTIER VID_B | 2.72.1–36 ("why do you grieve?" 2.72.3; "your good deed" 2.72.5; "the gods first rob him of judgement" 2.72.8; "time does not raise a stick" 2.72.11; "the earth could burn" 2.72.18; the memory 2.72.19–35; "I did not take them, wishing my son's good" 2.72.36. NOT CE: *0611–*0630; App. I No. 44; night, the lamp, the far conch) | (end of 1A) "…और मैंने, पुत्र का हित चाहकर, उन्हें नहीं माना।" Andhera. |
 
 ## P2C01 · किर्मीर — भाग २, अध्याय १ (≈0:00 – 17:30) — 17:30 · 170 clips (106 auto alt-takes)
 
@@ -565,11 +567,11 @@
 | Item | Count | Minutes |
 |---|---|---|
 | ELM | 4 | 3:25 |
-| FLOW | 240 | 424:38 |
+| FLOW | 240 | 426:08 |
 | SIL | 9 | 0:00 |
 | THEME-FLOW | 17 | 46:00 |
 | TRAILER-FLOW | 7 | 2:45 |
 | TRAILER-SIL | 4 | 0:00 |
 | ElevenLabs SFX defined (of which seamless loops) | 147 (46) | — |
 | Voices defined (VOX) | 119 | — |
-| Dialogue + narration lines | 1683 | 215,345 characters for TTS/STS |
+| Dialogue + narration lines | 1695 | 216,548 characters for TTS/STS |
