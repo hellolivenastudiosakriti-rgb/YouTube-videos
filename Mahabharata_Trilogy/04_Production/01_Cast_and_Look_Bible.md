@@ -192,7 +192,7 @@
 | ARJ_K | CH_ARJUNA | Snātaka (Girivraja) | ~34 | P1 | full | P1C06 | in the dress of a bright brāhmaṇa snātaka (2.18.22); at Girivraja, garments of bright colours, a garland, polished earrings, arms bright with sandal and aguru, no weapon (2.19.21, 24, 26); bowstring marks on the arms (2.19.39) [DESIGN beyond that] |
 | KRN_A | CH_KARNA | Śiśu (newborn) | newborn | P1 | creature | P1C02 | newborn boy with living golden armour grown on his chest like fine skin-scales and two softly glowing earrings — organic, not metal plates |
 | KRN_B | CH_KARNA | Kavacadhārī yuvā | 24–30 | P1 | full | P1C03–P1C05 | light stubble, hair loose to the shoulders, born-with golden armour covering chest and back like living gold scales that move with breath, two earrings of light on his face; plain white lower garment all through the arena, also after the consecration (his head wet, 1.127.2); red-and-gold Aṅga royal garments in later scenes [changed 21 Dec: the garments are DESIGN; crown and ornaments are star *1425, not shown] |
-| KRN_C | CH_KARNA | Aṅgarāja (mature, armoured) | 40–54 | P1,P2 | full | P1C07, P2C01, P2C04–P2C06 | short beard, hair tied back, the same living golden armour and earrings, crimson-and-gold Aṅga royal garments, gold armlets; bow Vijaya |
+| KRN_C | CH_KARNA | Aṅgarāja (mature, armoured) | 40–54 | P1,P2 | full | P1C06–P1C07, P2C01, P2C04–P2C06 | short beard, hair tied back, the same living golden armour and earrings, crimson-and-gold Aṅga royal garments, gold armlets; bow Vijaya |
 | KRN_D | CH_KARNA | Vaikartana (after the cutting) | 54–55 | P2,P3 | full | P2C05, P2C07–P2C08, P3C01, P3C03, P3C10 | short beard, bare unscarred chest with a faint sunlit radiance, simple white and saffron garments, no armour, bare whole earlobes |
 | KRN_E | CH_KARNA | Senāpati (war) | 55 | P3 | full | P3C03–P3C06, P3C09–P3C10 | beard, hair bound under a bronze helmet-band, ordinary bronze-scaled armour, quiver, bow Vijaya; banner of a golden elephant-girth rope |
 | DRP_A | CH_DRAUPADI | Yājñasenī (fire-born, bride) | ~18 | P1 | full | P1C05 | rising from the middle of the altar: dark-blue curling hair loose [CE 1.155.41–42]; single unbleached cotton garment, ash on the shoulders, no jewellery [DESIGN]; at the svayaṃvara: bathed, finely dressed, every ornament, a golden vessel (*vīrakāṁsya*) in her hands [CE 1.176.29–30], the white garland [CE 1.179.22]; red-bordered silk [DESIGN] |
@@ -331,7 +331,7 @@
 | BAL_A | CH_BALARAMA | Yuvā | ~28 | P1 | full | P1C05 | dark-blue garments (*nīlavāsā*, 1.212.20), a forest-flower garland (*vanamālī*, 1.212.20), plough-weapon (hala), gold armlets |
 | BAL_B | CH_BALARAMA | Mature | ~52 | P2,P3 | full | P2C07–P2C08, P3C07 | dark-blue garments, plough-weapon, white streaks in the hair |
 | BAL_C | CH_BALARAMA | Vṛddha (Prabhāsa) | ~87 | P3 | single | P3C10 | white hair, dark-blue garment, sitting under a tree |
-| SHL_A | CH_SHALYA | — | ~40 | P1 | single | P1C05 | royal armour |
+| SHL_A | CH_SHALYA | — | ~40 | P1 | single | P1C05–P1C06 | royal armour |
 | SHL_B | CH_SHALYA | — | ~65 | P2,P3 | full | P2C07, P3C01–P3C02, P3C06–P3C07 | grey moustache, armour, golden ploughshare banner |
 | BRO_A | CH_BRAHMIN_OLD | — | ~70 | P1 | group:GRP_SVAYAMVARA_BRAHMINS | P1C05 | deerskin, white tuft |
 | BRY_A | CH_BRAHMIN_YOUNG | — | ~25 | P1 | group:GRP_SVAYAMVARA_BRAHMINS | P1C05 | deerskin, eager |
@@ -417,6 +417,7 @@
 | IRV_A | CH_IRAVAT | — | ~20 | P3 | single | P3C02 | light armour |
 | ALM_A | CH_ALAMBUSHA | — | ageless | P3 | single | P3C02 | black armour |
 | BGD_A | CH_BHAGADATTA | — | ancient | P3 | full | P3C03 | armour, goad, on the elephant Supratīka |
+| BGD_B | CH_BHAGADATTA | Prāgjyotiṣa (Rājasūya era) | old | P1 | full | P1C06 | the great king of Prāgjyotiṣa, a friend of Indra and of Pāṇḍu (2.23.22, 25), among Kirātas, Cīnas and warriors of the sea-marshes (2.23.19); laughing, unwearied after eight days of battle (2.23.20); less old than in the war [DESIGN] |
 | LKM_A | CH_LAKSHMANA_K | — | ~18 | P3 | single | P3C04 | gold armour |
 | DSN_A | CH_DAUSHASANI | — | ~20 | P3 | single | P3C04 | bronze armour, mace |
 | VDK_A | CH_VRIDDHAKSHATRA | — | ~90 | P3 | single | P3C04 | white robes, praying |
@@ -487,6 +488,8 @@
 | X_NISHADA | Forest people | P1 | Niṣāda men and boys |
 | X_CRAFTSMAN | Builders | P1 | masons, carpenters, lapidaries |
 | X_KIMKARA | The Kiṃkaras of Maya's hall | P1 | the eight thousand rākṣasas who guard and carry Maya's hall (2.3.25): sky-going, terrible, huge-bodied, very strong, red- and tawny-eyed, with ears like shells, ready to strike (2.3.26) [DESIGN beyond that] |
+| X_UTTARAKURU_GUARD | Gatekeepers of northern Harivarṣa | P1 | huge, very strong gatekeepers, glad and calm (2.25.8–13); beyond their gate only bright mist, for "with a human body nothing here can be seen" (2.25.12) [DESIGN: their dress] |
+| X_ENVOY | Envoys (dūtas) | P1 | riders and runners carrying the king's word and bringing back tribute (2.28.47–53; 2.30.40–42) |
 | X_MUSICIAN | Bards and drummers | P1,P2,P3 | bards, drummers, conch-blowers |
 | X_PRISONER_KING | Jarāsaṁdha's captives | P1 | 86 captive kings in chains |
 | X_DEVA_HOST | The gods in arms | P1 | the gods of 1.218.30–37 in the sky, each with his own weapon (Yama's staff, Kubera's śibikā, Varuṇa's noose, Śiva's vicakra, the Aśvins' blazing herbs, Tvaṣṭṛ's mountain, Mitra's razor-edged discus, bows and swords); gandharvas and yakṣas with them; the Maruts round Indra (1.225.7); faces kept in glare and smoke |
@@ -530,6 +533,7 @@
 | CR_INDRA_CHARIOT | Jarāsaṃdha's chariot, once Indra's | P1 | the chariot Indra gave to Vasu, Vasu to Bṛhadratha, and so to Jarāsaṃdha (2.22.27); Indra and Viṣṇu rode it in the Tārakāmaya war (2.22.16); bright as molten gold, hung with nets of small bells, sounding like a thundercloud (2.22.17); divine horses fast as the wind (2.22.20); a god-made banner that never catches on trees, seen from a yojana, bright as a rainbow (2.22.21, 25) |
 | CR_GARUDA | Garuḍa on the banner | P1 | Garuḍa himself, eater of snakes, come when Kṛṣṇa thinks of him; he sits on the chariot's banner with the open-mouthed, loud-voiced beings of the banner; hard to look at, blazing like the midday sun (2.22.22–24) [DESIGN: his form] |
 | CR_ELEPHANT_INDRA | Indra's white elephant | P1 | a huge white elephant, Indra's mount at Khāṇḍava (*pāṇḍuraṁ gajam*, 1.218.28) |
+| CR_CAMEL | Nakula's treasure camels | P1 | ten thousand young camels carrying the treasure of the west, hardly (2.29.17) |
 
 ---
 

@@ -2,7 +2,7 @@
 
 | Part | Chapters | Runtime | Clips to generate (incl. auto alt-takes) | VO characters (ElevenLabs) |
 |---|---|---|---|---|
-| भाग १ — प्रतिज्ञा और सभा | 7 | 197 min 50 s | 2149 | 61,620 |
+| भाग १ — प्रतिज्ञा और सभा | 7 | 199 min 10 s | 2170 | 62,507 |
 | भाग २ — वन और शंख | 8 | 185 min 05 s | 1812 | 45,002 |
 | भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | 10 | 238 min 05 s | 2417 | 97,958 |
 | ट्रेलर (Trailer) | 1 | 2 min 54 s | 4 new + 64 film clips pulled | 0 new (25 lines cut from film takes) |
@@ -172,7 +172,7 @@
 | P1C05S66 | EXT. YAMUNĀ PLEASURE-GROUND — AFTERNOON — "IT'S HOT, KṚṢṆA" | 0:12 | LOC_YAMUNA_GROVE | ARJ_D KRS_A X_MAID DRP_B SUB_A | 1.214.14–25 (NOT CE: Kṛṣṇa surveying Khāṇḍava, App. I No. 117; *2101; Satyabhāmā *2102; *2103) |  |
 | P1C05S67 | EXT. YAMUNĀ, A LOVELY SPOT NEARBY — AFTERNOON — A STRANGER (CHAPTER HOOK) | 0:13 | LOC_YAMUNA_GROVE | KRS_A ARJ_D AGN_A | 1.214.26–32 (NOT CE: a lion-throne *2104; "come to burn Khāṇḍava" *2105; Kṛṣṇa knowing it is Agni *2106; "dressed in rags", Ganguli) | (chapter end) Do mitra akele — aur ek brāhmaṇ, shaal vriksh-sa lamba, tape sone-sa, tej se jalta hua. |
 
-## P1C06 · खांडव और मय-सभा — भाग १, अध्याय ६ (≈140:55 – 169:05) — 28:10 · 314 clips (125 auto alt-takes)
+## P1C06 · खांडव और मय-सभा — भाग १, अध्याय ६ (≈140:55 – 170:25) — 29:30 · 335 clips (126 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -204,14 +204,19 @@
 | P1C06S26 | EXT. GIRIVRAJA, A CLEARED PLACE — FOURTEEN DAYS AND NIGHTS | 0:35 | LOC_GIRIVRAJA | BHM_J JRS_A KRS_E ARJ_K | 2.21.10–23 (the first of Kārttika to the night of the fourteenth 2.21.17–18; "as if to rouse him" 2.21.19. NOT CE: wrestling holds App. I No. 7; fifteen days *0249–*0250; Vāyu *0251; a twig or reed split as a sign *0252–*0253, App. I No. 8) | "थके शत्रु को… पीड़ा देना ठीक नहीं" — aur Bhīma chhidra pehchaan leta hai. |
 | P1C06S27 | EXT. GIRIVRAJA — THE FOURTEENTH NIGHT — THE BROKEN BACK | 0:30 | LOC_GIRIVRAJA | BHM_J JRS_A KRS_E ARJ_K X_CITIZEN | 2.22.1–10 (he breaks him at the back 2.22.6; "as if asleep" 2.22.10. NOT CE: torn in two *0256–*0258, App. I No. 8; Bhīma's knee, Ganguli) | "क्या हिमालय फट गया? क्या धरती फट रही है?" |
 | P1C06S28 | EXT. GIRIVRAJA — NIGHT → DAWN — INDRA'S CHARIOT; THE FREED KINGS | 0:40 | LOC_GIRIVRAJA | KRS_E BHM_J ARJ_K X_PRISONER_KING X_CITIZEN MGP_A CR_INDRA_CHARIOT CR_GARUDA | 2.22.11–43 (Kṛṣṇa its driver 2.22.14–15; Garuḍa 2.22.22–24; Sahadeva anointed 2.22.41. NOT CE: *0259; App. I No. 9) | Kṛṣṇa: "युधिष्ठिर राजसूय-क्रतु करना चाहते हैं… आप सब सहायता दें।" |
-| P1C06S29 | INT. INDRAPRASTHA — DAY — "BY GOOD FORTUNE" | 0:25 | LOC_INDRAPRASTHA_HALL | KRS_A BHM_D ARJ_D YUD_D KUN_C DRP_B SUB_A NAK_D SAH_D DHM_A X_KING CR_INDRA_CHARIOT | 2.22.44–58 (NOT CE: App. I No. 10; Arjuna's conquests inserted here *0265–*0291) | "इस तरह, महाबुद्धि जनार्दन ने पांडवों के हाथों… जरासंध को मरवाया।" |
-| P1C06S30 | MONTAGE — "दिग्विजय" | 0:40 | LOC_HIMALAYA LOC_KURU_PLAIN | ARJ_D BHM_D SAH_D NAK_D X_KING | 2.23–2.29 |  |
-| P1C06S31 | INT. MAYA SABHĀ — THE RĀJASŪYA — ŚIŚUPĀLA | 3:15 | LOC_MAYA_SABHA | BHS_C SAH_D KRS_A SHP_A YUD_D X_KING | 2.33–2.42 (birth signs 2.40.1–5; a hundred offences 2.40.22; last insult 2.42.20; discus 2.42.21; radiance 2.42.22–24; rain and quake 2.42.25; Kṛṣṇa leaves 2.42.55–60) | Sau gaaliyan maaf — ek sau ek par chakra. |
-| P1C06S32 | INT. MAYA SABHĀ — DAYS LATER — THE POOL | 1:45 | LOC_MAYA_SABHA | DUR_C SHK_B BHM_D ARJ_D NAK_D SAH_D YUD_D X_SERVANT | 2.43.1–14; 2.46.33–34 (laughers: servants, then Bhīma, Arjuna and the twins — NO Draupadī) | Hansi — ek aisi chingaari jo yudh banegi. |
-| P1C06S33 | EXT. ROAD / INT. DHṚTARĀṢṬRA'S CHAMBER — THE LIE | 3:00 | LOC_HASTINAPURA_ROAD LOC_HASTINAPURA_CHAMBERS | DUR_C SHK_B DHR_B VID_B | 2.43.13–2.51 (Duryodhana's lie 2.46.27–31; Śakuni 2.44–2.45, 2.45.40) | Ek beta jo pita se jhooth bolta hai — aur ek mama jo sach jaanta hai, par chup rehta hai. |
-| P1C06S34 | INT. INDRAPRASTHA — NIGHT — THE INVITATION | 1:30 | LOC_INDRAPRASTHA_HALL | VID_B YUD_D BHM_D ARJ_D DRP_B | 2.52.11–16 | (chapter end) "Main lalkaar se kabhi peechhe nahi hat-ta" — aur ek maut ka nagaada. |
+| P1C06S29 | INT. INDRAPRASTHA — DAY — "BY GOOD FORTUNE" | 0:25 | LOC_INDRAPRASTHA_HALL | KRS_A BHM_D ARJ_D YUD_D KUN_C DRP_B SUB_A NAK_D SAH_D DHM_A X_KING CR_INDRA_CHARIOT | 2.22.44–58 (NOT CE: App. I No. 10; the Pāṇḍavas running after Kṛṣṇa *0265) | "इस तरह, महाबुद्धि जनार्दन ने पांडवों के हाथों… जरासंध को मरवाया।" |
+| P1C06S30 | INT. INDRAPRASTHA → EXT. FOUR ROADS — DAY — THE FOUR QUARTERS | 0:13 | LOC_INDRAPRASTHA_HALL LOC_DIGVIJAYA | ARJ_D YUD_D BHM_D NAK_D SAH_D CR_APE_BANNER CR_HORSE_WHITE_ARJUNA X_SOLDIER_PANDAVA | 2.23.1–10 (NOT CE: Vyāsa assigning the quarters, App. I No. 11; *0266–*0268) | Arjuna: "सब राजाओं से, नृपश्रेष्ठ, मैं कर लाऊँगा।" |
+| P1C06S31 | EXT. PRĀGJYOTIṢA — DAY — "I AM THE FRIEND OF INDRA" | 0:20 | LOC_DIGVIJAYA | ARJ_D BGD_B X_SOLDIER_PANDAVA CR_ELEPHANT_WAR | 2.23.11–26 (eight days 2.23.20; "your father's friend" 2.23.25. NOT CE: *0269–*0274) | Bhagadatta: "मैं सुरेन्द्र का सखा हूँ… फिर भी, तात, युद्ध में तुम्हारे सामने नहीं टिक सकता।" |
+| P1C06S32 | EXT. THE NORTH — DAY — THE NORTHERN KURUS | 0:20 | LOC_DIGVIJAYA | ARJ_D X_UTTARAKURU_GUARD X_SOLDIER_PANDAVA CR_HORSE_WAR | 2.24.1–27; 2.25.1–20 (the Ṛṣikas like the Tārakāmaya war 2.24.25; "no human body can see anything here" 2.25.12. NOT CE: Hemakūṭa and the varṣas round Meru, App. I No. 12; *0275–*0285) | "मनुष्य-देह से यहाँ कुछ देखा नहीं जा सकता।" |
+| P1C06S33 | EXT. CEDI → THE EAST — DAY — ŚIŚUPĀLA'S WELCOME; KARṆA | 0:20 | LOC_DIGVIJAYA | BHM_D SHP_A KRN_C X_SOLDIER_PANDAVA X_SOLDIER_KURU CR_HORSE_WAR CR_ELEPHANT_WAR | 2.26.1–16; 2.27.1–28 (thirty nights 2.26.16; Karṇa 2.27.16–18. NOT CE: *0286–*0294; Ganguli's "marched against Kansa") | "…कर्ण को युद्ध में जीतकर, वश में किया।" |
+| P1C06S34 | EXT. MĀHIṢMATĪ → THE SEA → THE WEST — DAY — AGNI'S TEST | 0:22 | LOC_DIGVIJAYA | SAH_D NAK_D SHL_A X_KING X_ENVOY X_SOLDIER_PANDAVA CR_CAMEL | 2.28.1–55; 2.29.1–19 (the fire does not pass him 2.28.31; "a test" 2.28.33; Vibhīṣaṇa 2.28.50–53; ten thousand camels 2.29.17. NOT CE: Nīla's daughter *0299–*0301; Agni's hymn, App. I No. 14; Bhīṣmaka's two days and Kiṣkindhā, App. I No. 13; Ghaṭotkaca to Laṅkā, *0309–*0311, *0314, App. I No. 15) | Aag Sahadeva ko nahi laanghti — "उठो, उठो, कौरव्य; यह परीक्षा मैंने ली थी।" |
+| P1C06S35 | INT. INDRAPRASTHA — DAY — "YOU ALONE ARE EMPEROR"; THE RĀJASŪYA BEGINS | 0:25 | LOC_INDRAPRASTHA_HALL LOC_MAYA_SABHA | KRS_A YUD_D VYA_B DHM_A BHS_C VID_B DUR_C KRN_C BGD_B SHP_A X_KING X_BRAHMIN X_CRAFTSMAN X_ENVOY | 2.30.1–54; 2.31.1–25; 2.32.1–18 (Vyāsa the brahman 2.30.34; Duryodhana receives the gifts 2.32.8. NOT CE: App. I Nos. 16–17; *0328; *0337; *0346–*0348) | "…और दुर्योधन ने सारी भेंटें ग्रहण कीं।" |
+| P1C06S36 | INT. MAYA SABHĀ — THE RĀJASŪYA — ŚIŚUPĀLA | 3:15 | LOC_MAYA_SABHA | BHS_C SAH_D KRS_A SHP_A YUD_D X_KING | 2.33–2.42 (birth signs 2.40.1–5; a hundred offences 2.40.22; last insult 2.42.20; discus 2.42.21; radiance 2.42.22–24; rain and quake 2.42.25; Kṛṣṇa leaves 2.42.55–60) | Sau gaaliyan maaf — ek sau ek par chakra. |
+| P1C06S37 | INT. MAYA SABHĀ — DAYS LATER — THE POOL | 1:45 | LOC_MAYA_SABHA | DUR_C SHK_B BHM_D ARJ_D NAK_D SAH_D YUD_D X_SERVANT | 2.43.1–14; 2.46.33–34 (laughers: servants, then Bhīma, Arjuna and the twins — NO Draupadī) | Hansi — ek aisi chingaari jo yudh banegi. |
+| P1C06S38 | EXT. ROAD / INT. DHṚTARĀṢṬRA'S CHAMBER — THE LIE | 3:00 | LOC_HASTINAPURA_ROAD LOC_HASTINAPURA_CHAMBERS | DUR_C SHK_B DHR_B VID_B | 2.43.13–2.51 (Duryodhana's lie 2.46.27–31; Śakuni 2.44–2.45, 2.45.40) | Ek beta jo pita se jhooth bolta hai — aur ek mama jo sach jaanta hai, par chup rehta hai. |
+| P1C06S39 | INT. INDRAPRASTHA — NIGHT — THE INVITATION | 1:30 | LOC_INDRAPRASTHA_HALL | VID_B YUD_D BHM_D ARJ_D DRP_B | 2.52.11–16 | (chapter end) "Main lalkaar se kabhi peechhe nahi hat-ta" — aur ek maut ka nagaada. |
 
-## P1C07 · द्यूत — भाग १, अध्याय ७ (≈169:05 – 197:50) · PART I CLIMAX — 28:45 · 292 clips (156 auto alt-takes)
+## P1C07 · द्यूत — भाग १, अध्याय ७ (≈170:25 – 199:10) · PART I CLIMAX — 28:45 · 292 clips (156 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -527,11 +532,11 @@
 | Item | Count | Minutes |
 |---|---|---|
 | ELM | 4 | 3:25 |
-| FLOW | 240 | 411:48 |
+| FLOW | 240 | 413:08 |
 | SIL | 9 | 0:00 |
 | THEME-FLOW | 17 | 46:00 |
 | TRAILER-FLOW | 7 | 2:45 |
 | TRAILER-SIL | 4 | 0:00 |
 | ElevenLabs SFX defined (of which seamless loops) | 146 (46) | — |
 | Voices defined (VOX) | 119 | — |
-| Dialogue + narration lines | 1592 | 204,580 characters for TTS/STS |
+| Dialogue + narration lines | 1603 | 205,467 characters for TTS/STS |

@@ -192,7 +192,7 @@ SA-06-09 · Title · TAG · CE ref
 - Kṛṣṇa yokes Jarāsaṃdha's chariot (once Indra's), with Kṛṣṇa driving and Bhīma and Arjuna as its two fighters (2.22.11–16, 27). Garuḍa comes onto the banner (2.22.22–23). Narration (CE): "Hard for beings to look at, he shone beyond all, like the sun at midday…" (2.22.24).
 - Lines (CE): the freed kings: "You have lifted the kings who were sinking in the dreadful pool of Jarāsaṃdha, in the mud of sorrow… What shall we do? Tell us; however hard, know it done" (2.22.32, 34). Kṛṣṇa: "Yudhiṣṭhira wishes to perform the Rājasūya… let all of you give help" (2.22.35–36).
 - Jarāsaṃdha's son Sahadeva is made king of Magadha (2.22.41). Lines (CE): Kṛṣṇa at Indraprastha: "By good fortune mighty Jarāsaṃdha has been felled by Bhīma, and these kings freed… Bhīmasena and Dhanaṃjaya are back in their own city, unhurt" (2.22.45–46). Narration (CE): "So the great-minded Janārdana had his enemy Jarāsaṃdha killed by the Pāṇḍavas" (2.22.51). Kṛṣṇa leaves for Dvārakā in that chariot (2.22.54).
-- ⚠ Not CE: Jarāsaṃdha split into two halves (*0256–*0258, App. 8); Bhīma's knee on his back (Ganguli); a hundred thousand camels of wealth (*0259); the cremation (App. 9); App. 10; Arjuna's conquests inserted here (*0265–*0291).
+- ⚠ Not CE: Jarāsaṃdha split into two halves (*0256–*0258, App. 8); Bhīma's knee on his back (Ganguli); a hundred thousand camels of wealth (*0259); the cremation (App. 9); App. 10; the Pāṇḍavas running after Kṛṣṇa as he leaves (*0265).
 - Film: a broken back, not a torn body. A28.6 (2:29:25), A28.7 (2:29:55, QUIET@150), A28.8 (2:30:35).
 
 ---
@@ -200,54 +200,65 @@ SA-06-09 · Title · TAG · CE ref
 ## Act 3 · The four conquests (CE 2.23–2.29)
 
 **SA-03-01 · Arjuna proposes; Bhagadatta** · `MAIN` · CE 2.23
-- Arjuna proposes the conquest (2.23.3–4): Arjuna north, Bhīma east, Sahadeva south, Nakula west.
-- Bhagadatta of Prāgjyotiṣa fights Arjuna eight days, then laughs.
-- Lines (CE): Bhagadatta: "I am Indra's friend and cannot stand before you; what do you want, son?" Arjuna: "You are my father's friend, so I ask; I don't command."
-- ⚠ Not CE: Vyāsa assigning the directions (App. 11).
+- Lines (CE): Arjuna: "Bow, weapons, arrows, valour, allies, land, fame, strength: all this I have, king… I will make all kings pay tribute" (2.23.2–3).
+- Yudhiṣṭhira blesses him (2.23.6). Arjuna goes north in Agni's chariot; Bhīma east, Sahadeva south, Nakula west (2.23.7–10).
+- Bhagadatta of Prāgjyotiṣa, with Kirātas and Cīnas, fights Arjuna eight days, then laughs (2.23.18–20).
+- Lines (CE): Bhagadatta: "I am the friend of the lord of the gods… yet, my son, I cannot stand before you in war" (2.23.22). Arjuna: "You are my father's friend… so I do not command you; give it with love" (2.23.25).
+- ⚠ Not CE: Vyāsa blessing the plan and assigning the quarters (App. I No. 11); *0266–*0274 (Bhagadatta beaten with his army; Arjuna staying a month).
+- Film: A29.1 (2:31:00), A29.2 (2:31:13).
 
 **SA-03-02 · Arjuna north: the land no one may see** · `MAIN` (montage) · CE 2.24–2.25
-- Kulūta, Kāśmīra, Trigarta, Siṃhapura, Bāhlīkas, Daradas and Kāmbojas, Ṛṣikas ("like the war of gods and demons", 2.24.25); parrot- and peacock-coloured horses; Kiṃpuruṣas, Guhyakas, Lake Mānasa, Gandharva horses.
-- Lines (CE): at Uttara Harivarṣa huge gatekeepers stop him: "This land cannot be conquered; no human body can see anything here; no war is fought here." Arjuna: "I won't enter; give tribute." They give divine cloth, ornaments and hides (2.25.7–16).
-- ⚠ Not CE: a tour of Meru and the varṣas (App. 12).
+- Kulūta, Kāśmīra, Trigarta, Siṃhapura, Bāhlīkas, Daradas and Kāmbojas, Ṛṣikas ("like the Tārakāmaya war", 2.24.25); parrot- and peacock-coloured horses (2.24.26); Kiṃpuruṣas, Guhyakas, Lake Mānasa, Gandharva horses (2.25.1–6).
+- Lines (CE): at northern Harivarṣa huge gatekeepers: "Pārtha, this city you cannot conquer by any means… These are the Northern Kurus; no war is fought here… With a human body nothing here can be seen" (2.25.9, 11–12). Arjuna: "I will not enter your land…" (2.25.15). They give divine cloth, ornaments and hides (2.25.16).
+- ⚠ Not CE: Hemakūṭa and a tour of the varṣas round Meru (App. I No. 12); "on Kṛṣṇa's command", "or I will fight you with Kṛṣṇa" (*0283–*0284); *0275–*0285.
+- Film: A29.3 (2:31:33). Beyond the gate only bright mist (2.25.12).
 
 **SA-03-03 · Bhīma east: Śiśupāla's welcome; Karṇa beaten** · `MAIN` (montage) · CE 2.26–2.27
 - The Pāñcālas by conciliation. Sudharman of Daśārṇa fights him without weapons; Bhīma makes him his commander (2.26.5–6).
-- Śiśupāla receives Bhīma kindly and hosts him thirty nights (2.26.11–16).
-- Kosala, Ayodhyā, Kāśi, Videha, Kirātas; Jarāsaṃdha's son made tributary (2.27.16); Bhīma fights and defeats Karṇa (2.27.16–18); Pauṇḍra Vāsudeva; Vaṅga, Tāmralipta, the sea-coast peoples.
-- Film: Śiśupāla's warmth here is a CE contrast with his rage at the Rājasūya. Bhīma beating Karṇa is CE.
+- Śiśupāla comes out of his city to receive Bhīma (2.26.12). Lines (CE): Śiśupāla, laughing: "What is this you are doing, sinless one?" (2.26.14). Bhīma stays thirty nights, honoured (2.26.16).
+- Kosala, Ayodhyā, Kāśi, Videha, Kirātas; Jarāsaṃdha's son made tributary by conciliation (2.27.16).
+- Narration (CE): "Shaking the earth as it were with his fourfold army, the best of the Pāṇḍavas fought Karṇa, slayer of foes; and beating Karṇa in battle, he brought him under his sway" (2.27.17–18).
+- Pauṇḍra Vāsudeva; Vaṅga, Tāmralipta, the sea-coast peoples; a rain of wealth (2.27.20–27).
+- ⚠ Not CE: the Śakas and Barbaras by a trick (*0289); Karṇa beaten with Śiśupāla (*0290–*0291); Pauṇḍraka paying out of fear of Kṛṣṇa (*0292); Ganguli's "marched against Kansa" (the CE: Karṇa, 2.27.16).
+- Film: Śiśupāla's warmth here is a CE contrast with his rage at the Rājasūya. Bhīma beating Karṇa is CE. A29.4 (2:31:53, HOOK@152).
 
 **SA-03-04 · Sahadeva south: King Nīla and Agni** · `MAIN` (montage) · CE 2.28.1–49
 - Śūrasenas, Matsyas, Dantavakra, Kuntibhoja, Jambhaka's son (2.28.7), Vinda and Anuvinda of Avanti.
 - Māhiṣmatī: Agni helps King Nīla and Sahadeva's army burns (2.28.13–15). Why: Agni, in a brāhmaṇa's form, was caught as an adulterer and punished by the king; his boon: the city is protected, and its women are "free" (2.28.17–25).
-- Sahadeva sits on kuśa grass; the fire does not pass him. Lines (CE): Agni: "It was a test" (2.28.31–34).
+- Lines (CE): Sahadeva: "This undertaking is for you, black-tracked one; homage to you… It is not for you to make this obstacle to the rite, bearer of oblations" (2.28.27, 29). He sits on kuśa grass; the fire does not pass him (2.28.30–31). Agni: "Rise, rise, Kauravya: this was a test I made… but I will do what your heart wants, Pāṇḍava" (2.28.33–34).
 - Rukmin and Bhīṣmaka accept, "looking to Vāsudeva" (2.28.40–42); southern kingdoms by envoys (2.28.47–49), including the words antākhī and romā (2.28.49).
-- ⚠ Not CE: Nīla's daughter (*0299–*0301); Bhīṣmaka fighting 2 days, Kiṣkindhā with the monkeys Mainda and Dvivida (App. 13).
-- Film: "Antioch and Rome" is a modern reading of 2.28.49, not the text's claim. Do not caption it as fact.
+- ⚠ Not CE: Nīla's daughter (*0299–*0301); Agni's hymn of names (App. I No. 14; in Ganguli); Bhīṣmaka fighting 2 days, Kiṣkindhā with the monkeys Mainda and Dvivida (App. 13).
+- Film: "Antioch and Rome" is a modern reading of 2.28.49, not the text's claim. Do not caption it as fact. The adulterer back-story (2.28.16–25) is for the OTT. A29.5 (2:32:13).
 
 **SA-03-05 · Vibhīṣaṇa sends tribute** · `MAIN` (short) · CE 2.28.50–55
 - From Bharukaccha Sahadeva sends envoys to Vibhīṣaṇa, who accepts "as the work of Time" and sends jewels (2.28.50–53).
-- ⚠ Not CE: Ghaṭotkaca's journey to Laṅkā (*0309–*0311, App. 15).
+- ⚠ Not CE: Ghaṭotkaca's journey to Laṅkā (*0309–*0311, *0314, App. 15).
+- Film: A29.5: envoys coming back over the sea-shore; Vibhīṣaṇa is not shown.
 
 **SA-03-06 · Nakula west** · `MENTION` · CE 2.29
 - Rohītaka, Marubhūmi, Śibis, Trigartas, Mālavas, Pañcanada. He sends to Vāsudeva, who accepts with ten kingdoms (2.29.12). His uncle Śalya receives him with affection (2.29.13). 10,000 camels carry the treasure (2.29.17).
+- Film: A29.5.
 
 ---
 
 ## Act 4 · The Rājasūya and Śiśupāla (CE 2.30–2.42)
 
 **SA-04-01 · Kṛṣṇa arrives; the priests** · `MAIN` (short) · CE 2.30
-- The kingdom thrives. Kṛṣṇa arrives with wealth, having put Ānakadundubhi (Vasudeva) over his army (2.30.12).
-- Lines (CE): Yudhiṣṭhira: "Consecrate yourself, or let me." Kṛṣṇa: "You deserve it; give me any task."
-- Priests: Vyāsa as brahman, Susāman as chanter, Yājñavalkya as adhvaryu, Paila with Dhaumya as hotṛ (2.30.33–35). All four varṇas invited.
-- ⚠ Not CE: App. 16; Ghaṭotkaca sent to Laṅkā (App. 17).
+- The kingdom thrives: rain at will, no false word heard (2.30.1–7). Kṛṣṇa arrives with wealth, having put Ānakadundubhi (Vasudeva) over his army (2.30.12); the city rejoices "as the sunless at the sun" (2.30.15).
+- Lines (CE): Yudhiṣṭhira: "Consecrate yourself, Govinda… or give me leave" (2.30.21–22). Kṛṣṇa: "You alone, tiger among kings, are an emperor worthy of the great rite… Set me to some task; I will do all you say" (2.30.23–24).
+- Priests: Vyāsa as brahman, Susāman as chanter, Yājñavalkya as adhvaryu, Paila with Dhaumya as hotṛ (2.30.33–35). All four varṇas invited (2.30.41).
+- ⚠ Not CE: the brothers' rule (App. I No. 16); Kṛṣṇa to wash the feet (App. I No. 17); the golden āsana (*0328); the new moon of Jyeṣṭhā (*0337).
+- Film: A29.6 (2:32:35).
 
 **SA-04-02 · The guests** · `MENTION` · CE 2.31
 - Dhṛtarāṣṭra, Bhīṣma, Vidura, Duryodhana and his brothers, Subala and Śakuni (2.31.6), Karṇa (2.31.7), Śalya, Somadatta, Bhūriśravas, Aśvatthāman, Kṛpa, Droṇa, Jayadratha, Drupada, Bhagadatta, Pauṇḍraka, Virāṭa with his sons (2.31.13), Śiśupāla with his son (2.31.14), Balarāma and the Vṛṣṇi princes.
+- Film: A29.6.
 
 **SA-04-03 · Who does what** · `MENTION` · CE 2.32
-- Duḥśāsana: food. Aśvatthāman: the brāhmaṇas. Saṃjaya: the kings. Bhīṣma and Droṇa: oversight. Kṛpa: gifts. Vidura: spending. Duryodhana: receiving the tribute.
-- ⚠ Not CE: Kṛṣṇa washing the brāhmaṇas' feet (*0347); Karṇa as treasurer (*0348).
-- Film: Duryodhana receiving every gift with his own hands is the root of 2.47–2.49.
+- Duḥśāsana: food. Aśvatthāman: the brāhmaṇas. Saṃjaya: the kings. Bhīṣma and Droṇa: oversight. Kṛpa: gifts.
+- Narration (CE): "The steward Vidura was in charge of spending; and Duryodhana received all the gifts" (2.32.8).
+- ⚠ Not CE: Kṛṣṇa washing the brāhmaṇas' feet (*0347); Karṇa as treasurer (*0348); Kuntī, Mādrī and Gāndhārī honouring the women (*0346).
+- Film: Duryodhana receiving every gift with his own hands is the root of 2.47–2.49. A29.6, with a [BRIDGE] on his face.
 
 **SA-04-04 · The first honour goes to Kṛṣṇa** · `MAIN` · CE 2.33
 - Nārada, seeing all the kṣatriyas gathered, privately remembers that Nārāyaṇa was born to destroy them (2.33.11–20).

@@ -55,13 +55,13 @@
 | 4 | 28:50 | P1C05S35 INT. POTTER'S WORKSHOP — DAY — THE PUROHITA | Drupada ka sandesh: "Arjuna dharm se meri beti ko paaye" — aur Yudhiṣṭhira ka jawaab, jo apna naam nahi batata. | P1C05S36 INT. DRUPADA'S PALACE — DAY — THE WEAPONS; "A LOTUS FROM ONE LAKE TO ANOTHER" |
 | 5 | 36:00 | P1C05S50 INT. INDRAPRASTHA ROYAL HALL — DAY — NĀRADA AND THE RULE (SHADOW PLAY) | Ek niyam banta hai: Draupadī ke saath baithe bhai ko jo dekhe, woh baarah saal van mein. | P1C05S51 EXT. INDRAPRASTHA, THE PALACE GATE — DAY — THE BRĀHMAṆA'S COWS |
 
-## P1C06 · खांडव और मय-सभा (28:10) — 3 breaks
+## P1C06 · खांडव और मय-सभा (29:30) — 3 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
 | 1 | 7:06 | P1C06S10 EXT. KHĀṆḌAVA — NIGHT — "NARA AND NĀRĀYAṆA" | Ek ashareeri awaaz Indra se: "ये दोनों देव नर और नारायण हैं।" | P1C06S11 EXT. KHĀṆḌAVA — NIGHT — AGNI SATISFIED; MAYA |
-| 2 | 14:10 | P1C06S23 INT. COUNCIL → EXT. THE ROAD EAST — DAY — THREE SNĀTAKAS | Kṛṣṇa: "उसे प्राण-युद्ध से जीतना होगा।" | P1C06S24 EXT./INT. GIRIVRAJA — DAY — "BY NO DOOR" |
-| 3 | 21:55 | P1C06S31 INT. MAYA SABHĀ — THE RĀJASŪYA — ŚIŚUPĀLA | Sau gaaliyan maaf — ek sau ek par chakra. | P1C06S32 INT. MAYA SABHĀ — DAYS LATER — THE POOL |
+| 2 | 15:00 | P1C06S24 EXT./INT. GIRIVRAJA — DAY — "BY NO DOOR" | Jarāsaṃdha: "सच कहो, कौन हो तुम?" — Kṛṣṇa: "शत्रु के घर में बिना द्वार…" | P1C06S25 INT. JARĀSAṂDHA'S HALL — DAY — "THE SLAUGHTER OF MEN HAS NEVER BEEN SEEN" |
+| 3 | 23:15 | P1C06S36 INT. MAYA SABHĀ — THE RĀJASŪYA — ŚIŚUPĀLA | Sau gaaliyan maaf — ek sau ek par chakra. | P1C06S37 INT. MAYA SABHĀ — DAYS LATER — THE POOL |
 
 ## P1C07 · द्यूत (28:45) — 3 breaks
 

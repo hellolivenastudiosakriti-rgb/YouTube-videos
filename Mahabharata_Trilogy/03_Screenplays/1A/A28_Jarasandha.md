@@ -9,7 +9,7 @@
 - **Beats from the Story Design:**
   - intensity per minute 5 6 7 9 5;
   - HOOK@147 (three snātakas at Girivraja, "by no door"), SET@149 (the fourteenth night; the broken back), QUIET@150 (the freed kings; Kṛṣṇa leaves in Jarāsaṃdha's chariot).
-- **Source of every line:** the BORI e-text, read verse by verse for this draft, with every star passage of 2.16.10–2.22 (*0177 to *0291) and App. I Nos. 5 to 10. Section 4 shows where each verse is used; section 5 lists every spoken line with its verse.
+- **Source of every line:** the BORI e-text, read verse by verse for this draft, with every star passage of 2.16.10–2.22 (*0177 to *0265) and App. I Nos. 5 to 10. Section 4 shows where each verse is used; section 5 lists every spoken line with its verse.
 
 ---
 
@@ -460,7 +460,7 @@ Every spoken line, with its verse. The Sanskrit is quoted only as a pāda for fi
 | A hundred thousand camels of wealth | *0259 | Jewels (2.22.12, 38, 43) |
 | Sahadeva asks for his father's cremation | App. I No. 9 | Sahadeva comes humbly; fearlessness; anointed (2.22.39–42) |
 | Yudhiṣṭhira's speech of joy | App. I No. 10 | He honours Kṛṣṇa and embraces his brothers (2.22.47–48) |
-| Arjuna's conquests inserted after 2.22.53 | *0265–*0291 | The conquests come in 2.23–2.29 (A29) |
+| The Pāṇḍavas run after Kṛṣṇa; he goes back "gladly" to Dvāravatī | *0265 | He takes leave of all; the Pāṇḍavas, Yudhiṣṭhira first, circle him (2.22.52–55) |
 | The three "pierce the Caitya peak with their shafts"; a "cannibal called Rishava" | Ganguli (XXI) | Unarmed (2.19.21); they strike the peak with their arms (2.19.19); the Māṣāda bull (2.19.15) |
 | Oil lamps shatter at the roar | The old production | The Māgadhas tremble; women's unborn children fall (2.22.8); "has the Himālaya split?" (2.22.9) |
 | A seam down Jarāsaṃdha's body; scars | The old Look Bible | The halves are joined into one form (*ekamūrtikr̥te*, 2.16.40). He is broad-chested and long-armed (2.21.16) |

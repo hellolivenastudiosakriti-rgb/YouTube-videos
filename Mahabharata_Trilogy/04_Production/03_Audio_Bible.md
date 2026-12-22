@@ -109,7 +109,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P1C06_D | The fire ends | FLOW | one held low string under Indra's boons and the six days (S12); THM_KRISHNA very quiet on the riverbank (S13) | 1:06 |
 | MUS_P1C06_E | Maya's hall | FLOW | THM_KRISHNA, quiet, under Maya's offer and the farewell (S14–S15); glassy textures of struck stone and bronze for the mace and the hall, a held note on the pond (S16–S18); THM_MAIN low under Pāṇḍu's message (S19). The Jarāsaṃdha council (S20–S21) plays dry | 3:00 |
 | MUS_P1C06_F | Jarāsaṃdha | FLOW | puppet-theatre strings under Kṛṣṇa's telling (S22); a road pulse east (S23); at Girivraja only the bull-hide drums, heard in the scene (S24); no music under the challenge (S25) or the fight (S26); one roaring brass-and-drum sting at the kill (S27); THM_KRISHNA in brass for the chariot and Garuḍa, then quiet strings for the freed kings and the return (S28–S29) | 2:30 |
-| MUS_P1C06_G | Digvijaya | FLOW | four-direction montage march | 0:40 |
+| MUS_P1C06_G | The four quarters; the Rājasūya begins | FLOW | a march in four voices, one for each quarter (S30–S33); it falls away at the gate of the Northern Kurus (S32); full drums at Karṇa (S33); held breath under the fire (S34); THM_KRISHNA as he enters Indraprastha, then the Rājasūya, regal (S35) | 2:00 |
 | MUS_P1C06_H | Rājasūya and Śiśupāla | FLOW | regal to tense, cuts dead at the discus | 2:30 |
 | MUS_P1C06_I | The pool | FLOW | light comic cue that sours | 1:30 |
 | MUS_P1C06_J | Śakuni's offer | FLOW | THM_SHAKUNI full statement | 2:00 |

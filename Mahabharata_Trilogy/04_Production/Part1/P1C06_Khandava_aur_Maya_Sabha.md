@@ -1,4 +1,4 @@
-# P1C06 · खांडव और मय-सभा — भाग १, अध्याय ६ (≈140:55 – 169:05)
+# P1C06 · खांडव और मय-सभा — भाग १, अध्याय ६ (≈140:55 – 170:25)
 **Logline:** Ek brāhmaṇ bhojan maangta hai aur kehta hai "mujhe Pāvak jaano"; Varuṇa Gāṇḍīva deta hai, aur Khāṇḍava jalta hai; usi aag se ek asur-shilpi bachta hai jo aisi sabha banata hai jismein paani farsh lagta hai aur farsh paani — aur usi sabha mein ek raja ka apmaan ek aisi aag jalata hai jo Khāṇḍava se bhi badi hogi.
 **Chapter hook (end):** Yudhiṣṭhira: *"sabhā mein lalkāra gaya, to main kabhi peechhe nahi hat-ta."* — ek bheri.
 
@@ -618,7 +618,7 @@
 ## P1C06S29 · INT. INDRAPRASTHA — DAY — "BY GOOD FORTUNE" · ⏱ 0:25
 - **LOC:** LOC_INDRAPRASTHA_HALL (day)
 - **CAST:** KRS_A, BHM_D, ARJ_D, YUD_D, KUN_C, DRP_B, SUB_A, NAK_D, SAH_D, DHM_A, X_KING, CR_INDRA_CHARIOT
-- **CE:** 2.22.44–58 (NOT CE: App. I No. 10; Arjuna's conquests inserted here *0265–*0291)
+- **CE:** 2.22.44–58 (NOT CE: App. I No. 10; the Pāṇḍavas running after Kṛṣṇa *0265)
 - **HOOK:** "इस तरह, महाबुद्धि जनार्दन ने पांडवों के हाथों… जरासंध को मरवाया।"
 - **MUSIC:** MUS_P1C06_F (quiet strings)
 
@@ -634,22 +634,125 @@
 
 ---
 
-## P1C06S30 · MONTAGE — "दिग्विजय" · ⏱ 0:40
-- **LOC:** LOC_HIMALAYA (peaks), LOC_KURU_PLAIN (sunrise)
-- **CAST:** ARJ_D, BHM_D, SAH_D, NAK_D, X_KING
-- **CE:** 2.23–2.29
+## P1C06S30 · INT. INDRAPRASTHA → EXT. FOUR ROADS — DAY — THE FOUR QUARTERS · ⏱ 0:13
+- **LOC:** LOC_INDRAPRASTHA_HALL (day), LOC_DIGVIJAYA (four roads out of the city)
+- **CAST:** ARJ_D, YUD_D, BHM_D, NAK_D, SAH_D, CR_APE_BANNER, CR_HORSE_WHITE_ARJUNA, X_SOLDIER_PANDAVA
+- **CE:** 2.23.1–10 (NOT CE: Vyāsa assigning the quarters, App. I No. 11; *0266–*0268)
+- **HOOK:** Arjuna: "सब राजाओं से, नृपश्रेष्ठ, मैं कर लाऊँगा।"
+- **MUSIC:** MUS_P1C06_G (a march in four voices)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 8 | F2V | ARJ_D, YUD_D | MCU | Arjuna, the bow on his shoulder | L01 | — |
+| 02 | 5 | ING | ARJ_D, BHM_D, NAK_D, SAH_D, CR_APE_BANNER, CR_HORSE_WHITE_ARJUNA, X_SOLDIER_PANDAVA | top shot: four armies leave the city by four roads, north, east, south and west | — | — | march |
+
+**DIALOGUE**
+- L01 · ARJ_D · VOX_07 · [eager] धनुष, अस्त्र, बाण, वीर्य, पक्ष, भूमि, यश, बल: यह सब मुझे मिल गया, राजन्। …सब राजाओं से, नृपश्रेष्ठ, मैं कर लाऊँगा। {CE 2.23.2–3}
+
+---
+
+## P1C06S31 · EXT. PRĀGJYOTIṢA — DAY — "I AM THE FRIEND OF INDRA" · ⏱ 0:20
+- **LOC:** LOC_DIGVIJAYA (north-east: Prāgjyotiṣa)
+- **CAST:** ARJ_D, BGD_B, X_SOLDIER_PANDAVA, CR_ELEPHANT_WAR
+- **CE:** 2.23.11–26 (eight days 2.23.20; "your father's friend" 2.23.25. NOT CE: *0269–*0274)
+- **HOOK:** Bhagadatta: "मैं सुरेन्द्र का सखा हूँ… फिर भी, तात, युद्ध में तुम्हारे सामने नहीं टिक सकता।"
 - **MUSIC:** MUS_P1C06_G
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8×2 | ING | ARJ_D, BHM_D, SAH_D, NAK_D, X_KING | four-direction montage | Arjuna north through Himālayan passes, Bhīma east, Sahadeva south, Nakula west; kings bow and bring tribute | L01 | march |
+| 01 | 6 | ING | ARJ_D, X_SOLDIER_PANDAVA, CR_ELEPHANT_WAR | wide: eight days of battle against Kirātas, Cīnas and men of the sea-marshes | — | — | battle |
+| 02 | 7 | F2V | BGD_B | MCU: he laughs, unwearied | — | L01 | — |
+| 03 | 7 | F2V | ARJ_D | MCU | — | L02 | — |
 
 **DIALOGUE**
-- L01 · VAI_A (V.O.) · VOX_00 · उत्तर में अर्जुन, पूर्व में भीम, दक्षिण में सहदेव, पश्चिम में नकुल — और पृथ्वी के राजा कर लेकर आए। {CE 2.23–2.29}
+- L01 · BGD_B · VOX_70 · [laughing, warm] मैं सुरेन्द्र का सखा हूँ… फिर भी, तात, युद्ध में तुम्हारे सामने नहीं टिक सकता। {CE 2.23.22}
+- L02 · ARJ_D · VOX_07 · [respectful] आप मेरे पिता के सखा हैं… इसलिए मैं आज्ञा नहीं देता: प्रीति से दीजिए। {CE 2.23.25}
 
 ---
 
-## P1C06S31 · INT. MAYA SABHĀ — THE RĀJASŪYA — ŚIŚUPĀLA · ⏱ 3:15
+## P1C06S32 · EXT. THE NORTH — DAY — THE NORTHERN KURUS · ⏱ 0:20
+- **LOC:** LOC_DIGVIJAYA (north: the mountains, the White Mountain, Lake Mānasa, the gate of northern Harivarṣa)
+- **CAST:** ARJ_D, X_UTTARAKURU_GUARD, X_SOLDIER_PANDAVA, CR_HORSE_WAR
+- **CE:** 2.24.1–27; 2.25.1–20 (the Ṛṣikas like the Tārakāmaya war 2.24.25; "no human body can see anything here" 2.25.12. NOT CE: Hemakūṭa and the varṣas round Meru, App. I No. 12; *0275–*0285)
+- **HOOK:** "मनुष्य-देह से यहाँ कुछ देखा नहीं जा सकता।"
+- **MUSIC:** MUS_P1C06_G (the march falls away at the gate)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 5 | ING | ARJ_D, X_SOLDIER_PANDAVA, CR_HORSE_WAR | aerial, travelling north: snow passes, the Ṛṣika battle, parrot-green and peacock horses led away, Lake Mānasa | — | — | drums; wind |
+| 02 | 11 | F2V | X_UTTARAKURU_GUARD | low: huge gatekeepers, glad, before a gate; beyond it only bright mist | — | L01 | silence under the voices |
+| 03 | 4 | F2V | ARJ_D, X_UTTARAKURU_GUARD | MCU | he lowers the bow; divine cloth, ornaments and hides are held out to him | L02 | — |
+
+**DIALOGUE**
+- L01 · X_UTTARAKURU_GUARD (together) · VOX_CROWD · [glad, calm] पार्थ, यह नगर तुम किसी तरह नहीं जीत सकते। …ये उत्तर कुरु हैं; यहाँ युद्ध नहीं होता। …मनुष्य-देह से यहाँ कुछ देखा नहीं जा सकता। {CE 2.25.9, 11–12}
+- L02 · ARJ_D · VOX_07 · [quiet] मैं आपके देश में नहीं घुसूँगा… {CE 2.25.15}
+
+---
+
+## P1C06S33 · EXT. CEDI → THE EAST — DAY — ŚIŚUPĀLA'S WELCOME; KARṆA · ⏱ 0:20
+- **LOC:** LOC_DIGVIJAYA (east: the gate of the Cedi city; the eastern plains; the Lauhitya)
+- **CAST:** BHM_D, SHP_A, KRN_C, X_SOLDIER_PANDAVA, X_SOLDIER_KURU, CR_HORSE_WAR, CR_ELEPHANT_WAR
+- **CE:** 2.26.1–16; 2.27.1–28 (thirty nights 2.26.16; Karṇa 2.27.16–18. NOT CE: *0286–*0294; Ganguli's "marched against Kansa")
+- **HOOK:** "…कर्ण को युद्ध में जीतकर, वश में किया।"
+- **MUSIC:** MUS_P1C06_G (the drums of the east; full at Karṇa)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 6 | F2V | SHP_A, BHM_D | MS, the city gate: Śiśupāla comes out, laughing, and takes Bhīma's hands | — | L01 | — |
+| 02 | 4 | ING | SHP_A, BHM_D | the Cedi palace at night: a feast, lamps; the thirty nights pass | — | — | feast |
+| 03 | 10 | ING | BHM_D, KRN_C, X_SOLDIER_PANDAVA, X_SOLDIER_KURU, CR_HORSE_WAR, CR_ELEPHANT_WAR | STY_ACTION — the fourfold army as if shaking the earth; Bhīma against Karṇa; Karṇa beaten | — | L02 | SFX_EARTH_TREMOR |
+
+**DIALOGUE**
+- L01 · SHP_A · VOX_59 · [laughing, friendly] क्या कर रहे हो यह, अनघ? {CE 2.26.14}
+- L02 · VAI_A (V.O.) · VOX_00 · चतुरंगिणी सेना से धरती को मानो कँपाते हुए, पांडवश्रेष्ठ शत्रुघाती कर्ण से लड़ा; और कर्ण को युद्ध में जीतकर, वश में किया। {CE 2.27.17–18}
+
+---
+
+## P1C06S34 · EXT. MĀHIṢMATĪ → THE SEA → THE WEST — DAY — AGNI'S TEST · ⏱ 0:22
+- **LOC:** LOC_DIGVIJAYA (south: the Narmadā and Māhiṣmatī; the sea-shore at Bharukaccha; west: the desert, Śākala)
+- **CAST:** SAH_D, NAK_D, SHL_A, X_KING, X_ENVOY, X_SOLDIER_PANDAVA, CR_CAMEL
+- **CE:** 2.28.1–55; 2.29.1–19 (the fire does not pass him 2.28.31; "a test" 2.28.33; Vibhīṣaṇa 2.28.50–53; ten thousand camels 2.29.17. NOT CE: Nīla's daughter *0299–*0301; Agni's hymn, App. I No. 14; Bhīṣmaka's two days and Kiṣkindhā, App. I No. 13; Ghaṭotkaca to Laṅkā, *0309–*0311, *0314, App. I No. 15)
+- **HOOK:** Aag Sahadeva ko nahi laanghti — "उठो, उठो, कौरव्य; यह परीक्षा मैंने ली थी।"
+- **MUSIC:** MUS_P1C06_G (held breath under the fire)
+- **SFX:** SFX_SACRIFICE_FIRE
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | ING | SAH_D, X_SOLDIER_PANDAVA | wide: fire rises by itself in Sahadeva's army; horses, chariots and mail burning | — | — | SFX_SACRIFICE_FIRE |
+| 02 | 8 | F2V | SAH_D | MCU: he touches water and speaks to the fire | — | L01 | fire |
+| 03 | 7 | F2V | SAH_D | low: he sits on kuśa grass before the fire; it stops at him like the sea at the shore; the voice from the flame | — | L02 | fire falls quiet |
+| 04 | 2 | ING | X_ENVOY | the sea-shore: envoys come back from the south with jewels and sandal | — | — | surf |
+| 05 | 2 | ING | NAK_D, SHL_A, CR_CAMEL | the west: Śalya embraces Nakula; a line of camels heavy with treasure | — | — | camel bells |
+
+**DIALOGUE**
+- L01 · SAH_D · VOX_08S · [steady] यह आरंभ तुम्हारे ही लिए है, कृष्णवर्त्मा; तुम्हें नमस्कार। …यज्ञ में यह विघ्न डालना तुम्हें उचित नहीं, हव्यवाहन। {CE 2.28.27, 29}
+- L02 · AGN_A (V.O.) · VOX_43 · [from the fire, gentle] उठो, उठो, कौरव्य; यह परीक्षा मैंने ली थी। …पर तुम्हारे मन की चाही बात मैं करूँगा, पांडव। {CE 2.28.33–34}
+
+---
+
+## P1C06S35 · INT. INDRAPRASTHA — DAY — "YOU ALONE ARE EMPEROR"; THE RĀJASŪYA BEGINS · ⏱ 0:25
+- **LOC:** LOC_INDRAPRASTHA_HALL (day), LOC_MAYA_SABHA (the Rājasūya begins)
+- **CAST:** KRS_A, YUD_D, VYA_B, DHM_A, BHS_C, VID_B, DUR_C, KRN_C, BGD_B, SHP_A, X_KING, X_BRAHMIN, X_CRAFTSMAN, X_ENVOY
+- **CE:** 2.30.1–54; 2.31.1–25; 2.32.1–18 (Vyāsa the brahman 2.30.34; Duryodhana receives the gifts 2.32.8. NOT CE: App. I Nos. 16–17; *0328; *0337; *0346–*0348)
+- **HOOK:** "…और दुर्योधन ने सारी भेंटें ग्रहण कीं।"
+- **MUSIC:** MUS_P1C06_G (THM_KRISHNA as he enters; then the Rājasūya, regal)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | ING | KRS_A | wide: Kṛṣṇa's chariots roll into the city with a flood of wealth | — | — | SFX_CHARIOT_ROLL |
+| 02 | 12 | F2V | YUD_D, KRS_A | two shot | Yudhiṣṭhira asks; Kṛṣṇa answers | L01–L02 | — |
+| 03 | 3 | ING | VYA_B, DHM_A, X_BRAHMIN, X_CRAFTSMAN, X_ENVOY | montage: Vyāsa leads the priests; shelters rise; envoys ride out | — | — | chant |
+| 04 | 3 | ING | X_KING, BHS_C, VID_B, KRN_C, BGD_B, SHP_A | wide: kings arrive from every quarter | — | — | SFX_AMB_COURT |
+| 05 | 4 | F2V | DUR_C | MCU: gift after gift passes through Duryodhana's hands; his face | — | L03 | — |
+
+**DIALOGUE**
+- L01 · YUD_D · VOX_05 · गोविंद, तुम स्वयं दीक्षा लो… या मुझे अनुमति दो। {CE 2.30.21–22}
+- L02 · KRS_A · VOX_13 · [warm, firm] तुम ही, राजशार्दूल, सम्राट् हो, इस महाक्रतु के योग्य। …मुझे भी किसी काम में लगाओ; तुम्हारी हर बात मैं करूँगा। {CE 2.30.23–24}
+- L03 · VAI_A (V.O.) · VOX_00 · क्षत्ता विदुर व्यय करने वाले थे; और दुर्योधन ने सारी भेंटें ग्रहण कीं। {CE 2.32.8}
+
+---
+
+## P1C06S36 · INT. MAYA SABHĀ — THE RĀJASŪYA — ŚIŚUPĀLA · ⏱ 3:15
 - **LOC:** LOC_MAYA_SABHA (Rājasūya, packed)
 - **CAST:** BHS_C, SAH_D, KRS_A, SHP_A, YUD_D, X_KING
 - **CE:** 2.33–2.42 (birth signs 2.40.1–5; a hundred offences 2.40.22; last insult 2.42.20; discus 2.42.21; radiance 2.42.22–24; rain and quake 2.42.25; Kṛṣṇa leaves 2.42.55–60)
@@ -683,7 +786,7 @@
 
 ---
 
-## P1C06S32 · INT. MAYA SABHĀ — DAYS LATER — THE POOL · ⏱ 1:45
+## P1C06S37 · INT. MAYA SABHĀ — DAYS LATER — THE POOL · ⏱ 1:45
 - **LOC:** LOC_MAYA_SABHA (day, empty)
 - **CAST:** DUR_C, SHK_B, BHM_D, ARJ_D, NAK_D, SAH_D, YUD_D, X_SERVANT
 - **CE:** 2.43.1–14; 2.46.33–34 (laughers: servants, then Bhīma, Arjuna and the twins — NO Draupadī)
@@ -707,7 +810,7 @@
 
 ---
 
-## P1C06S33 · EXT. ROAD / INT. DHṚTARĀṢṬRA'S CHAMBER — THE LIE · ⏱ 3:00
+## P1C06S38 · EXT. ROAD / INT. DHṚTARĀṢṬRA'S CHAMBER — THE LIE · ⏱ 3:00
 - **LOC:** LOC_HASTINAPURA_ROAD (dusk), LOC_HASTINAPURA_CHAMBERS (one lamp)
 - **CAST:** DUR_C, SHK_B, DHR_B, VID_B
 - **CE:** 2.43.13–2.51 (Duryodhana's lie 2.46.27–31; Śakuni 2.44–2.45, 2.45.40)
@@ -739,7 +842,7 @@
 
 ---
 
-## P1C06S34 · INT. INDRAPRASTHA — NIGHT — THE INVITATION · ⏱ 1:30
+## P1C06S39 · INT. INDRAPRASTHA — NIGHT — THE INVITATION · ⏱ 1:30
 - **LOC:** LOC_INDRAPRASTHA_HALL (night)
 - **CAST:** VID_B, YUD_D, BHM_D, ARJ_D, DRP_B
 - **CE:** 2.52.11–16
@@ -764,3 +867,4 @@
 * Khāṇḍava (S01–S13): Agni ki bhookh ka kaaran (Śvetaki, Durvāsā, barah saal ghee) nahi (App. I 118; Śveta, Śvetaketu App. I 120–121) · vaanar "Hanumān" nahi (*2114–*2115) · "jo dekhe use jalaane ko aatur" vaanar nahi (Ganguli; CE: "मानो गरज रहा हो", 1.216.13) · dhanush "jal se uthta" nahi (CE: Varuṇa prakat hota hai, deta hai, 1.216.2–7) · "Sudarśana" naam nahi (*2117; CE: vajra ki naabhi wala cakra, 1.216.21) · Kṛṣṇa dhanush nahi chadhaata (App. I 119; CE: Arjuna khud, 1.216.18) · hiran ka parivaar nahi (CE: "कुछ ने बेटों को…", 1.217.6) · Aśvasena "dhuen se" nahi bhaagta (CE: maa nigalti hai, Indra ki hawa, 1.218.6–9) · Skanda aur uski shakti nahi (*2130–*2131) · pakshiyon ke bhajan film mein nahi (1.220–1.225.4 series mirror S14) · pandrah din nahi (*2138; CE: "पाँच और एक दिन", 1.225.15) · Pāśupata maangna nahi (*2159; CE: "जब महादेव प्रसन्न होंगे", 1.225.10; Ganguli "Madhava" galat) · "dhanush-rath tumhare" nahi (*2160) · Maya yahan sabha ki baat nahi karta (*2161; woh 2.1 mein).
 * Maya ki sabha aur Rājasūya ki yojana (S14–S21): Arjuna ka "upkaar ka mool nahi leta: mera vrat" nahi (*0010; CE: "ऐसे में तुमसे कुछ करवा नहीं सकूँगा", 2.1.6) · Maya Kṛṣṇa se seedhe nahi poochhta (*0012) · gadā "hazaar bhaar sone ki" nahi (*0030) · Devadatta "jiske naad se sab bhoot kaanpe" nahi, aur yahan shankh bajta nahi (*0034; CE: "सुंदर घोष वाला", 2.3.7) · Maya Arjuna ko vaanar-dhwaj ya dhwaj par Kiṃkara nahi deta (*0038–*0039) · daawat mein maans nahi (*0040–*0041) · Pāṇḍu "Indra-lok" mein nahi (CE: pitṛlok, 2.11.50) · "athaarah yuddh" nahi (*0158) · "hazaar aur aath raaja" nahi (*0163; CE: chhiyaasi aur chaudah, 2.14.19) · Virāṭa, Drupada, Sātyaki mantraṇa mein nahi (*0149–*0150) · Ganguli ke "five thousand cubits" aur "arrowy ears" nahi (CE: das hazaar kiṣku, seep-se kaan, 2.1.19, 2.3.26).
 * Jarāsaṃdha (S22–S29): janm chhaaya-katha mein (STY_INLAY), Jarā "phate kapdon" mein nahi (CE: naye sone-si, 2.16.50), shareer par "seam" nahi (2.16.40) · aath vardaan nahi (*0180) · Mathurā tak gadā phenkna nahi (*0197) · bheriyaan nahi toottin, Chaitya ka shikhar toot-ta hai (*0208; 2.19.15–19) · "aadhi raat tak maun" nahi (*0221) · gadā se yuddh nahi, bhujaayein hi shastra (*0242; 2.21.10) · pandrah din nahi (*0249; CE: Kārttik pratipadā se chaudahvi raat, 2.21.17–18) · Vāyu se Bhīma ko bal nahi (*0251) · tinka/sarkanda cheerkar ishaara nahi (*0253, App. I 8) · ghutna peeth par nahi, do tukde nahi (Ganguli; *0256–*0258; CE: "पीठ पर मोड़कर तोड़ दिया", 2.22.6) · deepak nahi phootte (CE: Māgadh kaanpte hain, garbh girte hain — sirf darti striyaan dikhengi, 2.22.8) · antyeshti ki maang nahi (App. I 9).
+* Chaar dishaayein (S30–S35): Vyāsa dishaayein nahi baant-te (App. I 11; CE mein Arjuna khud prastaav karta hai, 2.23.2–4) · Bhagadatta haar kar sena-sahit nahi girta, Arjuna mahina bhar nahi rukta (*0272, *0274; CE: aath din, phir hanskar "tumhare saamne nahi tik sakta", 2.23.20–22) · Hemakūṭa aur Meru ke varsh ki yaatra nahi (App. I 12) · Karṇa ko Bhīma CE mein haraata hai (2.27.17–18) — Śiśupāla ki madad se nahi (*0291), "Kansa" nahi (Ganguli) · Nīla ki beti nahi (*0299–*0301) · Agni ka stotra nahi (App. I 14) · Ghaṭotkaca Laṅkā nahi jaata (*0309–*0314, App. I 15; CE: Bharukaccha se doot, 2.28.50) · "Antioch/Rome" ka caption nahi (2.28.49 mein sirf naam) · Kṛṣṇa pair nahi dhota, Karṇa koshaadhyaksh nahi (*0347–*0348, App. I 17; CE: Vidura vyay, Duryodhana bhentein, 2.32.8).

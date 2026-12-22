@@ -79,7 +79,9 @@
 
 34. **A28 likha gaya (22 Dec):** Jarāsaṃdha (`03_Screenplays/1A/A28_Jarasandha.md`). Yudhiṣṭhira: "कौन है यह जरासंध… जो तुम्हें, आग-जैसे को, छूकर भी पतंगे की तरह जला नहीं?" (2.16.10). Janm ki katha chhaaya-katha (STY_INLAY) mein; Jarā: "मैं तो यहाँ बस निमित्त हूँ" (2.17.3); "जरा ने उसे जोड़ा था; इसलिए वह जरासंध कहलाया" (2.17.6). Kṛṣṇa: "उसे प्राण-युद्ध से जीतना होगा" (2.18.2); Yudhiṣṭhira: "न शौरि के बिना पार्थ, न पांडव के बिना शौरि" (2.18.14). Chaitya ka shikhar, haathi par Jarāsaṃdha (2.19.17–20); "भुजाओं पर प्रत्यंचा के निशान… सच कहो, कौन हो तुम?" (2.19.39–40); "शत्रु के घर में बिना द्वार" (2.19.49). "मनुष्यों की बलि कभी देखी नहीं गई… मैं शौरि हृषीकेश हूँ" (2.20.10, 23). "श्रेष्ठ से हारना भी अच्छा" (2.21.7). Kārttik pratipadā se chaudahvi raat (2.21.17–18); "थके शत्रु को… पीड़ा देना ठीक नहीं" (2.21.20). Peeth par modkar toda (2.22.6); "क्या हिमालय फट गया?" (2.22.9). Indra ka rath, Kṛṣṇa saarathi, Garuḍa dhwaja par (2.22.14–24); mukt raaja (2.22.32–34); "सौभाग्य से…" (2.22.45–46). 8 scene, 5:00, 21 lines, 103 pāda, 0 galat. Ab 1A 0:00 se 2:31 tak likhi hai. **CE ke hisaab se badi baatein:** do tukde cheerna CE nahi (*0256–*0258, App. I 8; Ganguli ka ghutna bhi); tinka/sarkanda ka ishaara CE nahi (*0253, App. I 8); pandrah din CE nahi (*0249); bheriyaan nahi toottin, Chaitya ka shikhar toot-ta hai (*0208); "aadhi raat tak maun" CE nahi (*0221). Look Bible: `JRS_A`/`CH_JARASANDHA` se "seam" aur "scars" hataaye; `JRK_A` CE se (naye sone-si); nayi looks `KRS_E`, `BHM_J`, `ARJ_K` (snātak); naye creatures `CR_INDRA_CHARIOT`, `CR_GARUDA`; `LOC_GIRIVRAJA` CE se; cue `MUS_P1C06_F` ab "Jarāsaṃdha". Production `P1C06` S22–S23 ab S22–S29; purane S24 aage ab S30 aage; P1C06 1:45 lamba, P1C07 1:45 aage. Trailer refs ab S32 (pool) aur S33 (Śakuni). Purana bina-HOOK ad break (digvijaya) ab break nahi.
 
-**Agla kadam:** A29 (chaar dishaayein; Sabhā 2.23–2.29; 2:31–2:33). Yeh `P1C06` S30 (purana digvijaya montage, 0:40) ki jagah lega. Phir A30 (Rājasūya aur Śiśupāla)… film ke order mein.
+35. **A29 likha gaya (22 Dec):** Chaar dishaayein (`03_Screenplays/1A/A29_Char_Dishayen.md`). Arjuna: "धनुष, अस्त्र, बाण… सब राजाओं से मैं कर लाऊँगा" (2.23.2–3). Bhagadatta: "मैं सुरेन्द्र का सखा हूँ… फिर भी, तात, युद्ध में तुम्हारे सामने नहीं टिक सकता" (2.23.22); Arjuna: "…प्रीति से दीजिए" (2.23.25). Uttara Kuru ke dwaarpaal: "मनुष्य-देह से यहाँ कुछ देखा नहीं जा सकता" (2.25.12). Śiśupāla hanskar: "क्या कर रहे हो यह, अनघ?" (2.26.14), tees raatein. Bhīma Karṇa ko haraata hai (2.27.17–18, HOOK@152). Sahadeva aur Agni: "यह परीक्षा मैंने ली थी" (2.28.33). Vibhīṣaṇa "काल का किया" maankar ratna bhejta hai (2.28.51). Kṛṣṇa: "तुम ही, राजशार्दूल, सम्राट् हो" (2.30.23); "दुर्योधन ने सारी भेंटें ग्रहण कीं" (2.32.8, ek [BRIDGE]: uska chehra). 6 scene, 2:00, 12 lines, 44 pāda, 0 galat. Ab 1A 0:00 se 2:33 tak likhi hai. **CE ke hisaab se:** Vyāsa dishaayein nahi baant-te (App. I 11); Ghaṭotkaca Laṅkā nahi jaata (*0309–*0314, App. I 15); "Antioch/Rome" ka caption nahi (2.28.49); Karṇa koshaadhyaksh nahi (*0348). Nayi look `BGD_B`; naye `X_UTTARAKURU_GUARD`, `X_ENVOY`, `CR_CAMEL`; naya set `LOC_DIGVIJAYA`; `LOC_HIMALAYA` ab P2–P3. Production `P1C06` S30 ab S30–S35; purane S31 aage ab S36 aage; P1C06 1:20 lamba, P1C07 1:20 aage; trailer refs ab S37 (pool) aur S38 (Śakuni). **Raaste mein sudhaar:** A28 mein *0265–*0291 ki jagah galat thi (sirf *0265 2.22.53 par hai); card SA-04-01 mein App. 17 galat tha (woh pair dhona hai, Ghaṭotkaca App. 15).
+
+**Agla kadam:** A30 (Śiśupāla; Sabhā 2.33–2.42; 2:33–2:38). Yeh `P1C06` S36 (purana Rājasūya-Śiśupāla scene, 3:15) ki jagah lega. Phir A31 (Duryodhana ki jalan)… film ke order mein.
 
 **आपकी तरफ़ से अभी बाकी:**
 - CE की उलझनें (दोनों Story Design फ़ाइलों का सेक्शन 7)।
@@ -208,7 +210,7 @@ The full trailer scene list for both films is in the private file `past_decision
 2. ⏭ Gemini reconciliation — **skipped** (19 Dec). Gemini only reviews drafts.
 3. ✅ Design registers (19 Dec).
 4. ✅ Story Design Document 1A/1B with a beat/drop map (19 Dec).
-5. ▶ **Screenplay:** Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. **A01–A28 are written** (19–22 Dec): 1A from 0:00 to 2:31, the whole first half, A17–A26 (the whole Ādi Parva) and A27–A28 (the Sabhā: Maya's hall, Jarāsaṃdha). The Captain locked the register (see 3.7). Next: A29, A30… in film order.
+5. ▶ **Screenplay:** Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. **A01–A29 are written** (19–22 Dec): 1A from 0:00 to 2:33, the whole first half, A17–A26 (the whole Ādi Parva) and A27–A29 (the Sabhā: Maya's hall, Jarāsaṃdha, the four quarters). The Captain locked the register (see 3.7). Next: A30, A31… in film order.
 6. Fact-check index, then the QR verification video.
 7. Trailer script v1, second by second.
 
@@ -254,14 +256,14 @@ The full trailer scene list for both films is in the private file `past_decision
 | Scene spines, 716 cards, every verse covered | `01_Research/04_Scene_Spine_P01-04/` + `check_coverage.py` | Done |
 | Design registers: characters and ages, props/chariots/banners, sets, creatures, reusable kits, generated reuse lists | `05_Design_Registers_P01-04/` + `tools/build_registers.py` | Done |
 | Story Design Document 1A/1B: sequences, beat/drop maps, characters, mirrors, series tables, CE knots, not-shown lists | `06_Story_Design_P01-04/` + `tools/check_story.py` | Done |
-| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **Started:** A01–A28 (0:00–2:31: the first half, then A17–A28) |
+| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **Started:** A01–A29 (0:00–2:33: the first half, then A17–A29) |
 
 ### 5. Next step: the screenplay
 
 The Story Design Documents are done, and the Captain confirmed the lengths and the long Nala and Rāma mirrors (19 Dec 2026). A04 was written first as the tone sample; then A01, A02, A03, A05, A06, A07, A08, A09, A10, A11, A12, A13, A14, A15, A16, A17, A18, A19, A20, A21, A22, A23, A24 and A25. 1A is written from 0:00 to 2:13 (the INTERVAL, then A17–A18).
 
 1. **The tone is locked** (3.7): register B, and the one Sanskrit line is the vow.
-2. **Write the rest of 1A in film order:** A29, A30… One file per sequence, in the same shape as A01–A28:
+2. **Write the rest of 1A in film order:** A30, A31… One file per sequence, in the same shape as A01–A29:
    - the screenplay;
    - a table showing where each verse of its range is used;
    - the fact-check index of its spoken lines;
@@ -513,7 +515,14 @@ done
    - **A Look Bible "face" can carry a non-CE event:** `CH_JARASANDHA` had "a faint seam down the centre of his body". The CE joins the halves into one form (2.16.40). Read face rows too, not only look rows.
    - **A told tale inside a speech:** Jarā's words (2.17.1–3) are inside Kṛṣṇa's telling. The film gives them to Kṛṣṇa's voice (V.O.) and the fact-check names the speaker "Jarā (in Kṛṣṇa's telling)".
    - **Ganguli's section map can drift by half an adhyāya:** XVII starts at 2.16.1, not 2.16.10. A27's map was fixed. Check the first line of each Ganguli section against the CE before writing the map.
-   - **For A29:** `P1C06` S30 (digvijaya montage, 0:40) holds 2.23–2.29. Story Design: HOOK@152, Bhīma defeats Karṇa (2.27.16–18); Śiśupāla welcomes Bhīma for thirty nights (a contrast for A30). Read SA-03 cards against the CE; S30 has a 0:40 length and only 16 s of shots: rebuild them. Check *0265–*0291 (Arjuna's conquests inserted after 2.22.53) against the CE's own 2.23–2.25.
+   - **For A29 (done 22 Dec):** `P1C06` S30 (digvijaya montage, 0:40) holds 2.23–2.29. Story Design: HOOK@152, Bhīma defeats Karṇa (2.27.16–18); Śiśupāla welcomes Bhīma for thirty nights (a contrast for A30). Read SA-03 cards against the CE; S30 has a 0:40 length and only 16 s of shots: rebuild them. The stars of 2.23–2.25 are *0266–*0285 (Arjuna), of 2.26–2.27 *0286–*0294 (Bhīma); App. I No. 11 opens 2.23.
+
+36. **More from A29 (22 Dec):**
+   - **A star number's place is in the supplement's "% 2.x.y" line, not in a summary:** A28 had *0265–*0291 "after 2.22.53"; only *0265 is there. Before naming a star block, print each star with its placement line.
+   - **App. numbers in the cards can be mixed up:** SA-04-01 gave App. 17 as Ghaṭotkaca's journey; that is App. 15. Read the App. text before citing it.
+   - **A montage still speaks only CE:** each quarter keeps one CE line at its heart; the lists of peoples are shown in ACTION. A 2-minute sequence held 12 lines at 67%.
+   - **A changed scene can empty a location from a part:** removing the old digvijaya shot left `LOC_HIMALAYA` unused in P1; the audit showed it, and its PARTS became P2,P3.
+   - **For A30:** `P1C06` S36 (Rājasūya and Śiśupāla, 3:15) holds 2.33–2.42. Story Design: HOOK@154 Śiśupāla's "a dog eating the oblation" (2.34.19); HOOK@155 the insults; SET@157. Read SA-04-04..12 against the CE and the star passages *0349 on; check S36's lines against the CE (the old production has paraphrase lines and "a hundred offences" counted aloud, which the Story Design marks as not CE). Where the Rājasūya is held (the CE's *devayajana* and *sadas*, 2.30.37; 2.31.25) vs `LOC_MAYA_SABHA`: decide from the CE.
 
 ### 9. Private files (not in this public repo)
 

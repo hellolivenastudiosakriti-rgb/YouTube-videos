@@ -673,6 +673,15 @@ This sequence is an intercut, in this order:
   - Vibhīṣaṇa's tribute;
   - Nakula west.
 - **The arrival:** Kṛṣṇa arrives; guests and duties (SA-04-01 to SA-04-03). Duryodhana receives every gift with his own hands: the root of his burning.
+- **Not CE:** Vyāsa assigning the quarters (App. I No. 11); Hemakūṭa and the lands round Meru (App. I No. 12); Karṇa beaten with Śiśupāla's help (*0291); Nīla's daughter (*0299–*0301); Agni's hymn (App. I No. 14); Kiṣkindhā (App. I No. 13); Ghaṭotkaca to Laṅkā (*0309–*0314; App. I No. 15); Kṛṣṇa washing the feet (App. I No. 17; *0347); Karṇa as treasurer (*0348).
+- **Notes from the screenplay (22 Dec):**
+  - Six scenes, 2:00. 12 spoken lines, 44 pādas checked. One [BRIDGE]: Duryodhana's face over the gifts (2.32.8).
+  - The conquests are a montage: each quarter has one CE line at its heart (Bhagadatta 2.23.22; the gatekeepers of the Northern Kurus 2.25.9–12; Śiśupāla 2.26.14; the V.O. of Karṇa's defeat 2.27.17–18; Sahadeva and Agni 2.28.27–34). The lists of peoples are shown, not named aloud.
+  - "Antioch and Rome" are not captioned: 2.28.49 gives only the names *antākhī* and *romā*.
+  - Looks: new `BGD_B` (Bhagadatta in this era); `KRN_C` and `SHL_A` now also in P1C06. New extras `X_UTTARAKURU_GUARD`, `X_ENVOY`; new creature `CR_CAMEL`; new set `LOC_DIGVIJAYA`. Cue `MUS_P1C06_G` is now 2:00.
+  - Production `P1C06` S30 (0:40) becomes S30–S35 (2:00). Old S31 onward are now S36 onward; the chapter grows by 1:20 and P1C07 moves on by 1:20. The trailer refs move to S37 (the pool) and S38 (Śakuni).
+  - Fixed on the way: A28 placed *0265–*0291 after 2.22.53; only *0265 is there (*0266–*0294 sit inside 2.23–2.27). SA-04-01 named App. 17 as Ghaṭotkaca's journey; that is App. 15, and App. 17 is Kṛṣṇa washing the feet.
+- **Screenplay:** `../03_Screenplays/1A/A29_Char_Dishayen.md` (v1, 22 Dec).
 
 **A30 · Śiśupāla (2:33–2:38)**
 - **The first honour:** Bhīṣma names Kṛṣṇa for the first honour, and Sahadeva offers it (2.33).
@@ -899,6 +908,9 @@ These cards are not in the theatrical cut, or appear there only as a mirror.
 | Kṛṣṇa splits a twig or blade of grass as a sign to Bhīma | *0252–*0253; App. I No. 8. The CE: his words, "as if to rouse him" (2.21.19–21) | SA-02-09 |
 | The fight lasts fifteen days | *0249–*0250. The CE: from the first of Kārttika to the night of the fourteenth (2.21.17–18) | SA-02-09 |
 | The three break Girivraja's drums | *0207–*0208. The CE: the drums sound; they break the Caitya peak (2.19.15–19) | SA-02-07 |
+| Vyāsa assigns the four quarters | App. I No. 11. The CE: Arjuna proposes the conquest (2.23.2–4) | SA-03-01 |
+| Ghaṭotkaca goes to Laṅkā for Vibhīṣaṇa's tribute | *0309–*0314; App. I No. 15. The CE: envoys from Bharukaccha (2.28.50) | SA-03-05 |
+| Karṇa as treasurer at the Rājasūya | *0348. The CE: Vidura spends; Duryodhana receives the gifts (2.32.8) | SA-04-03 |
 | Kṛṣṇa counting a hundred offences aloud | He kills mid-sentence | SA-04-11 |
 | "The son of a blind man is blind" | In no layer of the text | SA-05-01 |
 | Kṛṣṇa sends the saris; 108 saris; her prayer | The garment multiplies; no agent is named | SA-06-15 |
