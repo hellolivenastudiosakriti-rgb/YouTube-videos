@@ -270,8 +270,8 @@
 | VYA_B | CH_VYASA | Maharṣi | ageless | P1,P2,P3 | full | P1C01–P1C02, P1C05–P1C06, P2C02, P3C01, P3C07–P3C10 | tawny matted locks streaked with white, long tawny-white beard, bark cloth and black deerskin, wooden water-pot, barefoot |
 | SNJ_A | CH_SANJAYA | Sūta (court) | 50–62 | P1,P2 | full | P1C07, P2C01, P2C07 | white cotton, upper cloth, no weapon |
 | SNJ_B | CH_SANJAYA | Divya-dṛṣṭi narrator | ~63 | P3 | full | P3C01, P3C03, P3C07–P3C10 | same garments, battlefield dust on face and shoulders, eyes that have seen too much |
-| JAN_A | CH_JANAMEJAYA | Dīkṣita | ~25 | P1,P2,P3 | full | P1C01, P2C01, P3C10 | black antelope-skin upper wrap, plain white lower cloth, sacred thread, ash on the forehead |
-| VAI_A | CH_VAISHAMPAYANA | Kathāvācaka | ~58 | P1,P2,P3 | full | P1C01, P2C01, P3C10 | plain ochre cotton, sacred thread, a string of dark wooden beads, clay ladle |
+| JAN_A | CH_JANAMEJAYA | Dīkṣita | ~25 | P1,P3 | full | P1C01, P3C10 | black antelope-skin upper wrap, plain white lower cloth, sacred thread, ash on the forehead |
+| VAI_A | CH_VAISHAMPAYANA | Kathāvācaka | ~58 | P1,P3 | full | P1C01, P3C10 | plain ochre cotton, sacred thread, a string of dark wooden beads, clay ladle |
 | SUT_A | CH_SUTRADHARA | — | ~70 | P1 | single | P1C01 | white cotton, knotted measuring rope coiled on the shoulder |
 | AST_A | CH_ASTIKA | Bāla-muni | 12 | P1,P3 | single | P1C01 (glimpse), P3C10 | white cotton, sacred thread, small staff |
 | GNG_A | CH_GANGA | Devī | ageless | P1,P3 | full | P1C01, P3C09 | wet unbleached silk, river-pearl ornaments, water dripping, never fully dry |
@@ -456,7 +456,7 @@
 ## 4. EXTRAS — crowd type sheets (ek type = ek sheet; chehre generic)
 | EXTRA | Type | PARTS | DNA |
 |---|---|---|---|
-| X_PRIEST_BLACK | Sarpasattra priests | P1,P2,P3 | ritual priests in black robes, eyes red from smoke, shaved heads with tufts, holding ladles |
+| X_PRIEST_BLACK | Sarpasattra priests | P1,P3 | ritual priests in black robes, eyes red from smoke, shaved heads with tufts, holding ladles |
 | X_BRAHMIN | Brahmins | P1,P2,P3 | brahmins of all ages in white cotton and deerskin, sacred threads, tufts |
 | X_RISHI | Forest ascetics | P1,P2,P3 | gaunt ascetics with matted hair, bark cloth, water-pots |
 | X_KING | Assembly kings | P1,P2,P3 | kings of many regions: varied turbans, silk, gold, armour |

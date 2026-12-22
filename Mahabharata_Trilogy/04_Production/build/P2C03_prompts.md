@@ -1,4 +1,4 @@
-# P2C03 · अमरावती और हनुमान — भाग २, अध्याय ३ (≈36:15 – 56:15) — COMPILED CLIP PROMPTS (auto-generated)
+# P2C03 · अमरावती और हनुमान — भाग २, अध्याय ३ (≈37:50 – 57:50) — COMPILED CLIP PROMPTS (auto-generated)
 
 Paste each block into Google Flow. Attach the listed reference sheets as Ingredients. Line text is for lip-shape only; final voice = ElevenLabs (see _vo.csv).
 

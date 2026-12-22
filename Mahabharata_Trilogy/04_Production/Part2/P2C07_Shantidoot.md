@@ -1,4 +1,4 @@
-# P2C07 · शांतिदूत — भाग २, अध्याय ७ (≈130:05 – 160:50)
+# P2C07 · शांतिदूत — भाग २, अध्याय ७ (≈131:40 – 162:25)
 **Logline:** Ek shaadi, ek chunaav, ek daawat ka jaal — phir paanch gaon ki maang aur "sui ki nok bhar bhi nahi". Draupadī apne khule kesh Kṛṣṇa ke haath mein rakh deti hai; Kṛṣṇa shaanti lekar Hastinapura jaate hain — aur jab unhe baandhne ki saazish hoti hai, sabha unka asli roop dekhti hai.
 **Chapter hook (end):** Kuntī ka sandesh — "jiske liye kshatrani putra janti hai, woh samay aa gaya." Aur Kṛṣṇa Karṇa ko apne rath par bitha lete hain.
 > **CE note:** Viśvarūpa ke samay Dhṛtarāṣṭra ko drishti milna aur phir andha hone ki maang — **CE mein nahi** (5.*495). CE mein divya drishti sirf Droṇa, Bhīṣma, Vidura, Sañjaya aur ṛṣiyon ko milti hai (5.129.13).

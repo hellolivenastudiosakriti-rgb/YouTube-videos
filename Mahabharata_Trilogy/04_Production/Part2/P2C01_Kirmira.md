@@ -1,67 +1,73 @@
-# P2C01 · किर्मीर — भाग २, अध्याय १ (≈0:00 – 17:30)
+# P2C01 · किर्मीर — भाग २, अध्याय १ (≈0:00 – 19:05)
 **Logline:** Van ki pehli raat ek rākṣas raasta rokta hai. Sūrya bhojan ka vardaan deta hai. Hastinapura mein Vidura nikaala jaata hai aur Duryodhana apni jaangh par haath maar kar ek aur shaap kama leta hai. Aur van mein Kṛṣṇa aate hain — Draupadī ke aansuon ke saamne ek vachan dene.
 **Chapter hook (end):** Dvaitavana ki shaam — Draupadī Yudhiṣṭhira ki or mudti hai: *"tumhe krodh kyon nahi aata?"*
 
 ---
 
-## P2C01S01 · INT. SARPASATTRA — NIGHT (FRAME) · ⏱ 1:00
-- **LOC:** LOC_SARPASATTRA (night, fire banked)
-- **CAST:** JAN_A, VAI_A, X_PRIEST_BLACK
-- **CE:** CREATIVE frame (cf. 3.1)
-- **HOOK:** "Kya ve toot gaye?" — "Toot-te to katha yahin khatm hoti."
-- **MUSIC:** MUS_P2C01_A (THM_FRAME softer)
-- **AMB:** SFX_AMB_SATTRA
+## P2C01S01 · EXT. THE ŚAMĪ BY THE CREMATION GROUND — DAY (late light) — "IF EVEN ONE IS RECOGNISED" · ⏱ 1:05
+- **LOC:** LOC_SHAMI_CREMATION (late light [DESIGN]; the CE gives no time)
+- **CAST:** YUD_E, ARJ_E, BHM_E, NAK_E, SAH_E
+- **CE:** 4.5.1, 9–15 (swords and finger-guards 4.5.1; "if even one is recognised, twelve years" 4.5.11; the śamī 4.5.12–14. NOT CE: *0147–*0152; "Gāṇḍīva is known to all" *0148). An excerpt of B26 (`P2C05`): shot once, used twice.
+- **HOOK:** Chehre nahi — sirf awaaz: "एक के भी पहचाने जाने पर फिर बारह वर्ष वन में…"
+- **MUSIC:** MUS_P2C01_A (the śamī: low drums, wind)
+- **AMB:** SFX_AMB_CREMATION
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | T2V | X_PRIEST_BLACK | wide, STY_FRAME | the snake-fire burns low; a few priests asleep sitting up | — | SFX_AMB_SATTRA |
-| 02 | 8×2 | F2V | JAN_A | MCU, gaunt now, leaning toward the storyteller | — | L01 | — |
-| 03 | 8 | F2V | VAI_A | CU, a faint smile | — | L02 | — |
+| 01 | 4 | T2V | — | black, then the first grey light on dry grass | wind; a far pyre | — | SFX_AMB_CREMATION |
+| 02 | 4 | ING | YUD_E, ARJ_E, BHM_E, NAK_E, SAH_E | ECU, no faces: dusty feet, swords tied at the waist, lizard-skin finger-guards, quivers | (4.5.1) | — | MUS_P2C01_A |
+| 03 | 7×3 | ING | YUD_E, ARJ_E | MS from behind, faces out of frame; the eldest speaks to Arjuna | (4.5.9ab) | L01 | — |
+| 04 | 8 | T2V | — | slow crane up: the hilltop, the great dense śamī with fearsome branches, the cremation ground beside it, off the path | (4.5.12–13) | — | SFX_JACKAL (far) |
+| 05 | 7×3 | ING | ARJ_E, YUD_E | MS from behind; Arjuna's hand points to the tree | — | L02 | — |
+| 06 | 7 | ING | ARJ_E | MS, his back: he sets about putting the weapons away | (4.5.14cd–15) | — | — |
 
 **DIALOGUE**
-- L01 · JAN_A · VOX_19 · [tired, urgent] धोखे से राज्य छिन गया… द्रौपदी का अपमान हुआ… फिर वन में मेरे पूर्वजों ने क्या किया, मुनिवर? क्या वे टूट गए? {CREATIVE}
-- L02 · VAI_A · VOX_00 · [faint smile] टूटते, तो कथा यहीं समाप्त हो जाती, राजन्। {CREATIVE}
+- L01 · YUD_E · VOX_05 · [low, unseen] शस्त्र कहाँ टाँगकर हम नगर में प्रवेश करें? यदि हम शस्त्रों के साथ नगर में जाएँगे, तात, तो इन लोगों को घबरा देंगे, इसमें संशय नहीं। और एक के भी पहचाने जाने पर फिर बारह वर्ष वन में जाना होगा; हमने ऐसी ही प्रतिज्ञा की है। {CE 4.5.9cd–11}
+- L02 · ARJ_E · VOX_07 · [unseen, quiet, certain] मनुष्येंद्र, यह टीले पर घनी, बड़ी शमी है, भयंकर शाखाओं वाली, जिस पर चढ़ना कठिन है, श्मशान के पास। यहाँ कोई मनुष्य नहीं दिखता, पार्थिव; यह राह से हटकर, पशुओं और साँपों से भरे वन में उगी है। इसमें शस्त्र टाँगकर हम नगर की ओर चलें। {CE 4.5.12–14ab}
 
 ---
 
-## P2C01S02 · EXT. KĀMYAKA FOREST — RAIN NIGHT — KIRMĪRA · ⏱ 2:15
-- **LOC:** LOC_KAMYAKA (rain-black night)
-- **CAST:** KRM_A, BHM_E, YUD_E, ARJ_E, NAK_E, SAH_E, DRP_D, DHM_A, X_BRAHMIN
-- **CE:** 3.11–3.12 (Kirmīra names himself 3.12.22, 30–32)
-- **HOOK:** Van ki pehli raat — aur koi unka naam jaanta hai.
-- **MUSIC:** MUS_P2C01_B
-- **AMB:** SFX_AMB_RAIN_FOREST
-- **SFX:** SFX_RAKSHASA_ROAR, SFX_TIMBER_GROAN, SFX_BONE_CRACK
+## P2C01S02 · EXT. THE ŚAMĪ — DAY — THE BOWS UNSTRUNG · ⏱ 1:00
+- **LOC:** LOC_SHAMI_CREMATION (late light)
+- **CAST:** ARJ_E, YUD_E, BHM_E, NAK_E, SAH_E
+- **CE:** 4.5.16–26 (Gāṇḍīva 4.5.16–17; Yudhiṣṭhira's bow 4.5.18; the other three 4.5.19–23; swords, quivers, arrows 4.5.24; Nakula climbs 4.5.25–26. NOT CE: *0158–*0169; Sahadeva climbing *0159, *0175)
+- **HOOK:** "…एक ही रथ पर देवों, मनुष्यों और नागों को… जीता था…" — aur dori utar jaati hai.
+- **MUSIC:** MUS_P2C01_A (one bowstring note on each unstringing)
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D, DHM_A, X_BRAHMIN | wide, a single torch in a rain-black forest | five men, a woman, a priest, a handful of brahmins | — | SFX_AMB_RAIN_FOREST |
-| 02 | 8 | ING | KRM_A | low angle — something huge blocks the path: eyes like coals, arms like tree-trunks | — | — | SFX_RAKSHASA_ROAR |
-| 03 | 8 | F2V | DRP_D, DHM_A | MS | Draupadī shuts her eyes; Dhaumya chants a mantra against rākṣasas | — | chant murmur |
-| 04 | 8×2 | F2V | KRM_A | MCU, rain streaming down his face | he knows their names | L01–L02 | — |
-| 05 | 8 | F2V | BHM_E | 120 fps — no weapon; he uproots a tree; bark splinters, rain flying off leaves | — | — | SFX_TIMBER_GROAN |
-| 06 | 8×2 | ING | BHM_E, KRM_A | STY_ACTION — raw combat: trees break, mud, bone | — | L03 | SFX_BONE_CRACK |
-| 07 | 8 | F2V | BHM_E | MCU, breathing, looking at the torch-lit faces of his family | — | L04 | the rain |
+| 01 | 4 | ING | ARJ_E | ECU: a hand on a huge bowstring | (4.5.16) | — | one bowstring note |
+| 02 | 8×2 | ING | ARJ_E | ECU, hands only: Gāṇḍīva unstrung, the string falls slack | — | L01 | MUS_P2C01_A |
+| 03 | 8 | ING | YUD_E | ECU, hands only: a second bow; its unfailing string loosed | — | L02 | — |
+| 04 | 8 | ING | BHM_E, NAK_E, SAH_E | three hands, three bows: the string-noose drawn off; the west's bow; the south's | (4.5.19–23) | — | three bowstring notes |
+| 05 | 8 | ING | YUD_E, ARJ_E, BHM_E, NAK_E, SAH_E | ECU: long bright swords, precious quivers, razor-edged arrows bound with the bows | (4.5.24) | — | rope |
+| 06 | 8 | ING | NAK_E | low angle, his back to camera: Nakula climbs the śamī | (4.5.25) | — | bark, breath |
+| 07 | 8 | ING | NAK_E | MS in the branches: he ties the bundles fast with strong ropes where rain will not reach | (4.5.26) | — | rope |
 
 **DIALOGUE**
-- L01 · KRM_A · VOX_56 · [guttural hate] मैं बक का भाई हूँ — किर्मीर, विख्यात। हिडिंब मेरा मित्र था। {CE 3.12.22, 32}
-- L02 · KRM_A · VOX_56 · [roaring] इसी ने मेरे प्रिय भाई बक को मारा था… भीम! आज मैं तेरा रक्त पिऊँगा! {CE 3.12.30}
-- L03 · BHM_E · VOX_06 · [through his teeth] हिडिंब और बक के लिए आँसू पोंछने वाला अब कोई नहीं बचेगा। {CE 3.12.66}
-- L04 · BHM_E · VOX_06 · [quiet] बारह वर्ष… ऐसे ही कटेंगे। {CREATIVE}
+- L01 · VAI_A (V.O.) · VOX_00 · [slow, each word a weight] जिससे कुरुनंदन ने एक ही रथ पर देवों, मनुष्यों और नागों को, और दूसरे समृद्ध जनपदों को जीता था, उस उदार, महाघोष वाले, शत्रु-दलों के संहारक, अभय देने वाले गांडीव की डोरी पार्थ ने उतार दी। {CE 4.5.16–17}
+- L02 · VAI_A (V.O.) · VOX_00 · जिससे वीर परंतप ने कुरुक्षेत्र की रक्षा की थी, उस धनुष की अक्षय डोरी युधिष्ठिर ने खोल दी। {CE 4.5.18}
 
 ---
 
-## P2C01S03 · TITLE · ⏱ 0:25
-- **LOC:** LOC_KAMYAKA (rain-black night)
-- **CAST:** —
-- **CE:** CREATIVE
-- **MUSIC:** MUS_P1C01_D (reuse the Part I chant stem — no new generation)
-- **SFX:** SFX_CONCH_FAR
+## P2C01S03 · EXT. THE ŚAMĪ — DAY — "OUR MOTHER, A HUNDRED AND EIGHTY YEARS OLD" · TITLE · ⏱ 0:55
+- **LOC:** LOC_SHAMI_CREMATION (late light)
+- **CAST:** YUD_E, BHM_E, NAK_E, ARJ_E, SAH_E, X_CITIZEN, DRP_D
+- **CE:** 4.5.27–29 (the corpse 4.5.27; "our mother" 4.5.28; to everyone, down to the cowherds 4.5.29; Kṛṣṇā with them 4.5.8. NOT CE: a figure of bones and hide *0153; a dead deer and an ascetic's body *0175; worship of the śamī App. I No. 2). Title and caption [DESIGN].
+- **HOOK:** "यह हमारी माँ है, एक सौ अस्सी वर्ष की…" — title: **अज्ञातवास**.
+- **MUSIC:** MUS_P2C01_A → THM_MAIN (first phrase, under the title)
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | T2V | — | the rain on the torch hisses; smoke rises into the black | — | — | SFX_CONCH_FAR (the Part I shell) |
-| 02 | 8×2 | INS | — | title card | "महाभारत — भाग २: वन और शंख" | — | chorus "म… हा… भा… र… त…" |
+| 01 | 8 | ING | YUD_E, BHM_E, NAK_E | MS, faces out of frame: they tie a dead body into the śamī | (4.5.27) | — | flies |
+| 02 | 4 | ING | X_CITIZEN | MS: cowherds and shepherds on the path stop, covering their noses | (4.5.28ab) | — | — |
+| 03 | 7×2 | ING | YUD_E, X_CITIZEN | over the eldest's shoulder, his face unseen | — | L01 | — |
+| 04 | 7 | ING | YUD_E, ARJ_E, BHM_E, NAK_E, SAH_E, DRP_D | wide: they walk off toward the city, a woman with them, far off; the śamī alone | (4.5.29; 4.5.8) | — | SFX_JACKAL (far) |
+| 05 | 8×2 | T2V | — | the śamī against the low light; the title rises: "अज्ञातवास" | [DESIGN] | — | THM_MAIN (first phrase) |
+| 06 | 6 | INS | — | black; caption "बारह वर्ष पहले" | [DESIGN] (from 4.1.5) | — | silence |
+
+**DIALOGUE**
+- L01 · YUD_E · VOX_05 · [flat, to strangers, face unseen] यह हमारी माँ है, एक सौ अस्सी वर्ष की। यह हमारा कुल-धर्म है, जो हमारे पूर्वजों ने भी निभाया; इसलिए हम इसे इस पेड़ पर टाँग रहे हैं। {CE 4.5.28}
 
 ---
 
@@ -168,7 +174,34 @@
 
 ---
 
-## P2C01S09 · EXT. KĀMYAKA — DAY — KṚṢṆA AND DRAUPADĪ · ⏱ 3:00
+## P2C01S09 · EXT. KĀMYAKA FOREST — RAIN NIGHT — KIRMĪRA · ⏱ 2:15
+- **LOC:** LOC_KAMYAKA (rain-black night)
+- **CAST:** KRM_A, BHM_E, YUD_E, ARJ_E, NAK_E, SAH_E, DRP_D, DHM_A, X_BRAHMIN
+- **CE:** 3.11–3.12 (Kirmīra names himself 3.12.22, 30–32). **Placeholder for B04:** moved here from the old cold open (B01 is now the śamī); its lines, its "rain-black night" and the CREATIVE line L04 are checked when B04 is written.
+- **HOOK:** Van ki pehli raat — aur koi unka naam jaanta hai.
+- **MUSIC:** MUS_P2C01_B
+- **AMB:** SFX_AMB_RAIN_FOREST
+- **SFX:** SFX_RAKSHASA_ROAR, SFX_TIMBER_GROAN, SFX_BONE_CRACK
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 8 | ING | YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D, DHM_A, X_BRAHMIN | wide, a single torch in a rain-black forest | five men, a woman, a priest, a handful of brahmins | — | SFX_AMB_RAIN_FOREST |
+| 02 | 8 | ING | KRM_A | low angle — something huge blocks the path: eyes like coals, arms like tree-trunks | — | — | SFX_RAKSHASA_ROAR |
+| 03 | 8 | F2V | DRP_D, DHM_A | MS | Draupadī shuts her eyes; Dhaumya chants a mantra against rākṣasas | — | chant murmur |
+| 04 | 8×2 | F2V | KRM_A | MCU, rain streaming down his face | he knows their names | L01–L02 | — |
+| 05 | 8 | F2V | BHM_E | 120 fps — no weapon; he uproots a tree; bark splinters, rain flying off leaves | — | — | SFX_TIMBER_GROAN |
+| 06 | 8×2 | ING | BHM_E, KRM_A | STY_ACTION — raw combat: trees break, mud, bone | — | L03 | SFX_BONE_CRACK |
+| 07 | 8 | F2V | BHM_E | MCU, breathing, looking at the torch-lit faces of his family | — | L04 | the rain |
+
+**DIALOGUE**
+- L01 · KRM_A · VOX_56 · [guttural hate] मैं बक का भाई हूँ — किर्मीर, विख्यात। हिडिंब मेरा मित्र था। {CE 3.12.22, 32}
+- L02 · KRM_A · VOX_56 · [roaring] इसी ने मेरे प्रिय भाई बक को मारा था… भीम! आज मैं तेरा रक्त पिऊँगा! {CE 3.12.30}
+- L03 · BHM_E · VOX_06 · [through his teeth] हिडिंब और बक के लिए आँसू पोंछने वाला अब कोई नहीं बचेगा। {CE 3.12.66}
+- L04 · BHM_E · VOX_06 · [quiet] बारह वर्ष… ऐसे ही कटेंगे। {CREATIVE}
+
+---
+
+## P2C01S10 · EXT. KĀMYAKA — DAY — KṚṢṆA AND DRAUPADĪ · ⏱ 3:00
 - **LOC:** LOC_KAMYAKA (day)
 - **CAST:** KRS_B, DRP_D, YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, X_YADAVA
 - **CE:** 3.13 (Draupadī 3.13.110–113; Kṛṣṇa's vow 3.13.114–117)
@@ -194,7 +227,7 @@
 
 ---
 
-## P2C01S10 · FLASHBACK — SAUBHA, THE FLYING IRON CITY · ⏱ 2:30
+## P2C01S11 · FLASHBACK — SAUBHA, THE FLYING IRON CITY · ⏱ 2:30
 - **LOC:** LOC_SAUBHA (day), LOC_DVARAKA_CITY (siege)
 - **CAST:** KRS_B, SLV_A, X_YADAVA, X_DANAVA
 - **CE:** 3.14–3.23 ("I would have come uninvited" 3.14.1–3)
@@ -218,7 +251,7 @@
 
 ---
 
-## P2C01S11 · EXT. DVAITAVANA LAKE — EVENING (CHAPTER HOOK) · ⏱ 0:35
+## P2C01S12 · EXT. DVAITAVANA LAKE — EVENING (CHAPTER HOOK) · ⏱ 0:35
 - **LOC:** LOC_DVAITAVANA (evening)
 - **CAST:** DRP_D, YUD_E
 - **CE:** 3.28.1–3
@@ -235,4 +268,5 @@
 
 ---
 ### P2C01 — NOT-CE guardrails
+* **Cold open, śamī (S01–S03):** saari lines CE ki (4.5, B01 screenplay); yeh B26 (`P2C05` śamī) ka hissa hai: ek baar shoot, do baar istemaal. Chehre nahi. Ped par **Nakula** chadhte hain (4.5.25), Sahadeva nahi (*0159, *0175). Ek asli shav (4.5.27), haddiyon ka putla nahi (*0153). "Gāṇḍīva sab jaante hain" (*0148) aur śamī ki pooja (App. I No. 2) nahi. Purana sarpasattra frame (CREATIVE) aur "भाग २: वन और शंख" title hata diye; naya title "अज्ञातवास" aur "बारह वर्ष पहले" [DESIGN].
 * Sūrya ka diya tāmbe ka "akṣaya-pātra" bartan (*21) — nahi; sirf vardaan + rasoi · Kirmīra ko "pashu ki tarah" maarne ka dhyaan — gore nahi, chehre aur aawaz · Saubha ke Śālva ka close-up nahi (CE mein yeh Ambā wala hi "Saubhapati" hai ya nahi, bahas hai).

@@ -127,7 +127,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P1C07_K | Departure — Dhaumya sings the Sāmans of Yama (S32) | ELM | slow solemn Sāmavedic-style chant by one priestly male voice over a low drone, ancient and funereal; **wordless** (vowels only: the only Sanskrit spoken in 1A is 1.94.88ab and "जितम्!") (if ELM refuses, layer VOX_35 humming) | 1:00 |
 | MUS_P1C07_L | Droṇa; Dhṛtarāṣṭra and Saṃjaya (S34–S35) | FLOW | almost nothing: a low drone and a few strings; silence under the last line (no conch: not CE) | 2:30 |
 | MUS_P1C07_Z | End credits — Part I | FLOW | THM_MAIN full concert suite with all leitmotifs | 3:00 |
-| MUS_P2C01_A | Frame — the fire low | FLOW | THM_FRAME softer, the king exhausted | 1:00 |
+| MUS_P2C01_A | Cold open — the śamī (S01–S03) | FLOW | low earth drums and wind; one bowstring note as each bow is unstrung; no choir, no conch (not CE); hands into THM_MAIN's first phrase under the title "अज्ञातवास" | 3:00 |
 | MUS_P2C01_B | Kirmīra | FLOW | rain and percussion fight cue | 1:30 |
 | MUS_P2C01_C | Sūrya's boon | FLOW | THM_DHARMA into a molten-gold sunrise swell | 2:00 |
 | MUS_P2C01_D | Vidura exiled and recalled | FLOW | anxious strings resolving warm | 1:30 |

@@ -170,12 +170,14 @@ VI-04-06 · Title · TAG · CE ref
 - Lines (CE): Yudhiṣṭhira: "Where do we hang the weapons? Armed, we will alarm the people (4.5.9–10). If even one of us is recognised, we must go back to the forest for twelve years — that was our pledge" (4.5.11).
 - Lines (CE): Arjuna: "On the hilltop is a large śamī with fearsome branches, hard to climb, near a cremation ground, off the path, in a forest of beasts and snakes. Let us hang the weapons in it" (4.5.12–14).
 - ⚠ Not CE: "Gāṇḍīva is known to all" (*0148); worship of the śamī, "śamī removes sin" (App. 2) — the Vijayadaśamī śamī-worship has no CE basis here.
+- Film: B01.1 (the 1B cold open, an excerpt); B26 (the whole scene).
 
 **VI-02-03 · The bows unstrung; "our mother, 180 years old"** · `MAIN` · CE 4.5.15–29
-- Arjuna unstrings Gāṇḍīva, "with which he conquered gods, men and snakes on a single chariot" (4.5.16–17); Yudhiṣṭhira his bow "that guarded Kurukṣetra" (4.5.18); Bhīma his, "with which he seized the Saindhava king" (4.5.19–21); Nakula "the bow that won the west", Sahadeva "the south" (4.5.22–23). Swords, quivers and arrows are bundled (4.5.24).
+- Narration (CE): Arjuna unstrings Gāṇḍīva, "with which he conquered gods, men and snakes on a single chariot" (4.5.16–17); Yudhiṣṭhira his bow "that guarded Kurukṣetra" (4.5.18); Bhīma his, "with which he conquered the Pāñcālas… at whose twang enemies fled, as at the burst of a split mountain, as at a thunderbolt… with which he seized the Saindhava king" (4.5.19–21); Nakula "the bow that won the west", Sahadeva "the south" (4.5.22–23). Swords, quivers and arrows are bundled (4.5.24).
 - Nakula climbs the tree and ties the weapons where rain will not reach them (4.5.25–26).
-- They tie a corpse to the tree so the stench keeps people away (4.5.27). Lines (CE): "This is our mother, 180 years old; it is our family custom to hang the dead in a tree" (4.5.28). They tell everyone, down to the cowherds (4.5.29).
+- They tie a corpse to the tree so the stench keeps people away (4.5.27). Lines (CE): the Pāṇḍavas ("they" say it; no one is named): "This is our mother, 180 years old; it is our family custom, kept by our ancestors too", hanging her on this tree (4.5.28). They tell everyone, down to the cowherds (4.5.29).
 - ⚠ Not CE: Sahadeva climbing (*0159, *0175); a man-figure of bones and skin (*0153); a dead deer and an ascetic's corpse (*0175); the weapons entrusted to the gods, "not to Bhīma" (App. 3).
+- Film: B01.2, B01.3 (the cold open, an excerpt); B26 (the whole scene).
 
 **VI-02-04 · Five secret names** · `MAIN` (short) · CE 4.5.30–31
 - Yudhiṣṭhira gives them secret names: Jaya, Jayanta, Vijaya, Jayatsena, Jayadbala (4.5.30). The CE does not say which name is whose. They enter the city (4.5.31).

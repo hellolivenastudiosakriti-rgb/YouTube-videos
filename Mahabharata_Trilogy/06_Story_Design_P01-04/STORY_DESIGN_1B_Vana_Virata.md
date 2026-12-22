@@ -207,12 +207,22 @@ How to read a note:
 
 **B01 · Cold open: a corpse in a tree (0:00–0:03)**
 - **See:** a hilltop śamī with fearsome branches, near a cremation ground, off the path (4.5.12–14). Five armed men unstring their bows. One climbs and ties the bundles where rain will not reach them (4.5.25–26). A corpse is tied to the tree (4.5.27). We see hands, bows and the tree; no faces.
-- **Lines:** a voice to passing cowherds: "This is our mother, 180 years old; it is our family custom to hang the dead in a tree" (4.5.28).
+- **Lines:**
+  - Yudhiṣṭhira, unseen: "if even one of us is recognised, the forest again for twelve years: so we have pledged" (4.5.9–11);
+  - Arjuna, unseen: "a great dense śamī, fearsome-branched, hard to climb, near the cremation ground" (4.5.12–14);
+  - the narrator over Gāṇḍīva unstrung: "with which he conquered gods, men and snakes on a single chariot" (4.5.16–18);
+  - a voice to passing cowherds: "This is our mother, 180 years old; this is our family custom, kept by our ancestors too" (4.5.28).
 - **HOOK@1:** who are these men, and what is in the bundles?
 - **TITLE@2:** the title over the tree at dusk.
 - **[BRIDGE]:** this is an excerpt of B26, shot once and used twice. It shows nothing that B26 does not show.
 - **Cut:** caption "बारह वर्ष पहले" (4.1.5: "these twelve years we have lived banished"), and the Vardhamāna gate.
-- **Not CE:** worship of the śamī (App. 2); Sahadeva climbing (*0159). Nakula climbs.
+- **Not CE:** worship of the śamī (App. 2); Sahadeva climbing (*0159, *0175). Nakula climbs. A figure of bones and hide (*0153); "Gāṇḍīva is known to all" (*0148); the weapons entrusted to the gods (App. 3).
+- **Notes from the screenplay (22 Dec):**
+  - Three scenes, 3:00. 5 spoken lines, 38 pādas checked. Speech is 42% of the time: this is a cold open of images, so the 60–73% rule is not applied.
+  - The CE says "they" speak 4.5.28; the eldest's voice is [DESIGN]. Kṛṣṇā walks with them, far off (4.5.8, 29).
+  - Card VI-02-03 gained the narrator's lines (4.5.16–23).
+  - Production `P2C01`: the old sarpasattra frame (S01, marked CREATIVE) and the old title "भाग २: वन और शंख" (S03) are gone. New S01–S03 (3:00). Old S02 (Kirmīra) moves to its film place after Maitreya, as S09, for B04. The chapter grows by 1:35 (≈0:00 – 19:05).
+- **Screenplay:** `../03_Screenplays/1B/B01_Shami.md` (v1, 22 Dec).
 
 ### Act I · The forest (0:03–0:22)
 
