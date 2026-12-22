@@ -122,8 +122,8 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P1C07_F | The garment (S15) | SIL | ABSOLUTE SILENCE — room tone and the cloth only | 0:00 |
 | MUS_P1C07_G | Bhīma's vows (S15, S19) | FLOW | a sub-bass swell under his voice, then cut; the same under the thigh vow | 0:45 |
 | MUS_P1C07_H | The boons; "the boat"; the return (S22–S24) | FLOW | THM_DRAUPADI full payoff, orchestra rises once under "लोभ धर्म के नाश के लिए है"; low under Karṇa and Bhīma; resolves as they leave (a false relief) | 2:15 |
-| MUS_P1C07_I | Anudyūta | FLOW | the bheri pulse returns, colder | 1:00 |
-| MUS_P1C07_J | The four vows | FLOW | THM_MAIN erupts — then cut dead | 1:30 |
+| MUS_P1C07_I | Anudyūta (S25–S27, S29) | FLOW | the bheri pulse returns, colder; it stops dead for "जितम्!"; low again under Bhīma's blood vow | 2:30 |
+| MUS_P1C07_J | The four vows (S30) | FLOW | THM_MAIN rises from Bhīma's first word — then cut dead on Nakula's last | 1:00 |
 | MUS_P1C07_K | Departure — Dhaumya sings the Sāmans of Yama | ELM | slow solemn Sāmavedic-style chant by one priestly male voice over a low drone, ancient and funereal (if ELM refuses, layer VOX_35 TTS chant) | 1:00 |
 | MUS_P1C07_L | The empty hall | FLOW | almost nothing; a far conch-horn at the end | 1:00 |
 | MUS_P1C07_Z | End credits — Part I | FLOW | THM_MAIN full concert suite with all leitmotifs | 3:00 |

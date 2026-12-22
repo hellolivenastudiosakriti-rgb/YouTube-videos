@@ -1,4 +1,4 @@
-# P1C07 · द्यूत — भाग १, अध्याय ७ (≈170:55 – 201:55) · PART I CLIMAX
+# P1C07 · द्यूत — भाग १, अध्याय ७ (≈170:55 – 202:32) · PART I CLIMAX
 **Logline:** Ek khel jismein rajya, bhai, apna aap — aur ek patni — haare jaate hain. Ek prashn jiska jawab koi nahi deta. Ek vastra jo khatm nahi hota. Aur chaar pratigyaein jo agle do filmon ka itihaas likhengi.
 **Chapter hook (end):** Khaali sabhā, ek deepak bujhta hai — teraah saal door se ek shankh.
 **Dice design:** Sabhā Parva mein paason ka padārth nahi diya gaya. Trilogy default = **gahre vibhītaka beej** (Vedic paramparā); vikalp = sone-vaiḍūrya jaise (cf. 4.6.1). *(Captain ka final faisla pending.)*
@@ -660,76 +660,203 @@
 
 ---
 
-## P1C07S25 · EXT. ROAD / INT. HALL — NIGHT — ANUDYŪTA · ⏱ 1:45
-- **LOC:** LOC_HASTINAPURA_ROAD (night), LOC_DYUTA_SABHA (dead of night)
-- **CAST:** PRK_A, YUD_D, SHK_B, DUR_C, BHM_D, ARJ_D
-- **CE:** 2.66–2.67 (terms 2.66.18–19; 2.67.2–4, 21)
-- **HOOK:** Ghar ka raasta aadha taya — aur ek sawaar peeche se aata hai.
-- **MUSIC:** MUS_P1C07_I (bheri pulse returns, colder)
+## P1C07S25 · INT. THE DYŪTA SABHĀ — DAY — "THAT OLD MAN IS DESTROYING IT" · ⏱ 0:35
+- **LOC:** LOC_DYUTA_SABHA (day, emptying)
+- **CAST:** DUH_B, DUR_C, X_COURTIER, KRN_C, SHK_B, DHR_B
+- **CE:** 2.66.1–23 ("the old man is destroying it" 2.66.4; snakes on the neck 2.66.10; the new stake is Duryodhana's 2.66.17–20. NOT CE: *0577–*0578; App. I No. 39)
+- **HOOK:** Pitā ne sab lauta diya — aur beta pehle se doosra daanv soch chuka hai.
+- **MUSIC:** MUS_P1C07_I (a cold pulse)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | ING | DUH_B, DUR_C, X_COURTIER | MS: the hall emptying; Duḥśāsana hurries to Duryodhana among his counsellors | (2.66.1–3) | — | — |
+| 02 | 6×2 | F2V | DUH_B | MCU | — | L01 | MUS_P1C07_I |
+| 03 | 6 | ING | DUR_C, KRN_C, SHK_B, DHR_B | MS: Duryodhana, Karṇa and Śakuni go to the king and speak softly | Bṛhaspati's policy; snakes on the neck; the brothers arming (2.66.5–16, under music) | — | — |
+| 04 | 6×2 | F2V | DUR_C, DHR_B | MCU, close to the king's ear | the new stake | L02 | — |
+| 05 | 2 | ING | DUR_C, SHK_B, DHR_B | MS: Śakuni knows the dice; we will win | (2.66.17cd, 19–23) | — | — |
+
+**DIALOGUE**
+- L01 · DUH_B · VOX_16 · [bitter] जो दुख से लाया गया था, उसे यह बूढ़ा नष्ट कर रहा है; धन उसने शत्रुओं के पास पहुँचा दिया। महारथियो, यह समझो। {CE 2.66.4}
+- L02 · DUR_C · VOX_10 · [soft, urgent] पांडवों के साथ वनवास के लिए फिर खेलें, आपका कल्याण हो… वे, या हम, द्यूत में हारकर, बारह वर्ष मृगचर्म पहनकर महावन में प्रवेश करें। {CE 2.66.17ab, 18}
+
+---
+
+## P1C07S26 · INT. THE DYŪTA SABHĀ — DAY — "LET THE FAMILY END, IF IT MUST" · ⏱ 0:45
+- **LOC:** LOC_DYUTA_SABHA (day)
+- **CAST:** DHR_B, DRO_C, VID_B, BHS_C, VIK_A, X_COURTIER, GAN_B
+- **CE:** 2.66.24–37 (the elders: "no dice" 2.66.26; Gāndhārī: "he howled like a jackal" 2.66.30; "let the family end" 2.66.36. NOT CE: *0579–*0582)
+- **HOOK:** Saare bujurg "nahi" kehte hain, Gāndhārī bhi — aur andha raja kehta hai: "kul ka ant ho to ho."
+- **MUSIC:** MUS_P1C07_I
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 5×2 | F2V | DHR_B | MCU | — | L01 | — |
+| 02 | 3 | ING | DRO_C, VID_B, BHS_C, VIK_A, X_COURTIER | MS: Droṇa, Vidura, Bhīṣma and Vikarṇa, with Somadatta, Bāhlīka, Aśvatthāman, Yuyutsu and Bhūriśravas among the members, all at once | (2.66.25–26) | L02 | — |
+| 03 | 3 | ING | DHR_B, GAN_B | MS: the king sends for them anyway; Gāndhārī, thin with grief, turns to him | (2.66.27–28) | — | — |
+| 04 | 7×2 | F2V | GAN_B | MCU, blindfolded, steady | — | L03 | — |
+| 05 | 5 | F2V | GAN_B | MCU | who breaks a built dam? (2.66.30cd–35, under music) | — | — |
+| 06 | 5×2 | F2V | DHR_B | MCU, turning away | — | L04 | — |
+
+**DIALOGUE**
+- L01 · DHR_B · VOX_02 · उन्हें जल्दी लौटा लाओ, चाहे वे मार्ग में दूर निकल गए हों; पांडव आएँ, और फिर से यह द्यूत करें। {CE 2.66.24}
+- L02 · BHS_C · VOX_01 · [with Droṇa, Vidura and the other elders, loud] द्यूत नहीं! शांति हो! {CE 2.66.26cd}
+- L03 · GAN_B · VOX_17 · [steady, grieving] दुर्योधन के जन्म पर महाबुद्धिमान क्षत्ता ने कहा था: इस कुल-कलंक को परलोक भेज देना ही अच्छा है। क्योंकि जन्म लेते ही यह सियार की तरह चिल्लाया था, भारत। {CE 2.66.29–30ab}
+- L04 · DHR_B · VOX_02 · [turning away] कुल का अंत हो तो हो; मैं उसे रोक नहीं सकूँगा। जैसा वे चाहते हैं, वैसा ही हो; पांडव लौट आएँ। {CE 2.66.36cd–37ab}
+
+---
+
+## P1C07S27 · EXT. THE ROAD → INT. THE DYŪTA SABHĀ — DAY — "WON!" · ⏱ 0:50
+- **LOC:** LOC_HASTINAPURA_ROAD (day), LOC_DYUTA_SABHA (day)
+- **CAST:** YUD_D, BHM_D, ARJ_D, NAK_D, SAH_D, DRP_C, PRK_A, SHK_B, X_COURTIER
+- **CE:** 2.67.1–21 ("I cannot go against it" 2.67.4; "with Kṛṣṇā" 2.67.11; the members 2.67.14; "how can a king like me turn back?" 2.67.17; "won" 2.67.21. NOT CE: *0583 Rāma and the golden deer; *0585; App. I No. 40; a rider, the night)
+- **HOOK:** Aadha raasta — aur ek sevak peeche se aata hai: "aao, Pāṇḍava, khelo."
+- **MUSIC:** MUS_P1C07_I (stops for "जितम्!")
 - **SFX:** SFX_CHARIOT_ROLL, SFX_DICE_CLACK
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | YUD_D, BHM_D, ARJ_D | wide, chariots on the night road home | a rider gallops after them | — | SFX_CHARIOT_ROLL |
-| 02 | 8 | F2V | PRK_A | MCU | the summons | L01 | — |
-| 03 | 8 | F2V | YUD_D | CU, eyes closed | — | L02 | — |
-| 04 | 8×2 | F2V | SHK_B | MCU, fewer lamps in the hall | the one throw | L03 | — |
-| 05 | 4 | T2V | — | ECU on the board | CLACK | — | SFX_DICE_CLACK |
-| 06 | 6 | F2V | SHK_B | CU | — | L04 | — |
+| 01 | 2 | ING | YUD_D, BHM_D, ARJ_D, NAK_D, SAH_D, DRP_C, PRK_A | wide: the chariots stopped far down the royal road; the usher reaches them | (2.67.1–2ab) | — | SFX_CHARIOT_ROLL |
+| 02 | 4 | F2V | PRK_A | MCU, afraid | the summons | L01 | — |
+| 03 | 2 | ING | YUD_D | MCU: by the Ordainer's will | (2.67.3) | — | — |
+| 04 | 6×2 | F2V | YUD_D | CU, eyes closed | — | L02 | — |
+| 05 | 3 | ING | YUD_D, SHK_B, X_COURTIER | MS: they enter the hall again and sit; Śakuni: the old man did well; one great stake | (2.67.5–10) | — | — |
+| 06 | 7 | F2V | SHK_B | MCU | "with Kṛṣṇā" | L03 | — |
+| 07 | 6 | ING | X_COURTIER | MS: the members of the hall, troubled | — | L04 | — |
+| 08 | 5×2 | F2V | YUD_D | MCU | out of shame and dharma he plays (2.67.14cd–16) | L05 | — |
+| 09 | 2 | ING | SHK_B, YUD_D | MS: one stake, one throw; the Pārtha accepts; Śakuni takes up the dice | (2.67.18–21ab) | — | SFX_DICE_CLACK |
+| 10 | 2 | F2V | SHK_B | CU | — | L06 | silence |
 
 **DIALOGUE**
-- L01 · PRK_A · VOX_60 · [breathless] सभा फिर बिछी है, पासे डाले जा चुके हैं — आपके पिता बुलाते हैं: आओ, पांडव, खेलो। {CE 2.67.2}
-- L02 · YUD_D · VOX_05 · [eyes closed] बड़े की आज्ञा से द्यूत का बुलावा… जानता हूँ यह विनाशक है — फिर भी लाँघ नहीं सकता। रथ मोड़ो। {CE 2.67.4}
-- L03 · SHK_B · VOX_11 · [silk] एक ही दाँव, भारत — हारने वाले बारह वर्ष मृगचर्म पहनकर वन में, और तेरहवाँ वर्ष लोगों के बीच अज्ञात रहेंगे। पहचाने गए — तो फिर बारह वर्ष। {CE 2.66.18–19}
-- L04 · SHK_B · VOX_11 · जितम्। {CE 2.67.21}
+- L01 · PRK_A · VOX_60 · [afraid] आओ, पांडव, खेलो: पिता तुमसे यह कहते हैं, भारत। {CE 2.67.2cd}
+- L02 · YUD_D · VOX_05 · [eyes closed] पासों के द्यूत का बुलावा, और बड़े की आज्ञा: जानते हुए भी कि यह क्षय करने वाला है, मैं इसे लाँघ नहीं सकता। {CE 2.67.4}
+- L03 · SHK_B · VOX_11 · [silk] या हमसे जीते जाकर तुम, कृष्णा के साथ, मृगचर्म पहनकर, बारह वर्ष वन में रहो। {CE 2.67.11}
+- L04 · X_COURTIER · VOX_CROWD · अहो, धिक्! बंधु इसे इस महान भय के बारे में नहीं समझाते! {CE 2.67.14ab}
+- L05 · YUD_D · VOX_05 · [quiet, final] मुझ जैसा राजा, अपने धर्म का पालन करता हुआ, बुलाए जाने पर कैसे लौटे? शकुनि, मैं तुमसे खेलता हूँ। {CE 2.67.17}
+- L06 · SHK_B · VOX_11 · जितम्! {CE 2.67.21cd}
 
 ---
 
-## P1C07S26 · INT. HALL — THE FOUR VOWS — ELEVATION #8 · ⏱ 2:30
-- **LOC:** LOC_DYUTA_SABHA (dead of night)
-- **CAST:** BHM_E, ARJ_E, SAH_E, NAK_E, YUD_E, DUH_B, SHK_B, DUR_C, KRN_C
-- **CE:** 2.68 (deerskins 2.68.1; Duḥśāsana dances 2.68.2; vows 2.68.21–45)
-- **HOOK:** Chaar 85mm close-ups — chaar pratigyaein — Part III mein chaaron poori hongi.
-- **MUSIC:** MUS_P1C07_J (THM_MAIN erupts — then cut dead)
+## P1C07S28 · INT. THE DYŪTA SABHĀ — DAY — BARREN SESAME · ⏱ 0:35
+- **LOC:** LOC_DYUTA_SABHA (day)
+- **CAST:** YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DUH_B, X_COURTIER, DRP_C
+- **CE:** 2.68.1–14 (deerskins 2.68.1; "barren sesame" 2.68.8, 13–14; "choose another husband here" 2.68.11. NOT CE: *0587–*0589)
+- **HOOK:** Mṛgcharm — aur Duḥśāsana ka "थोथे तिल".
+- **MUSIC:** — (room tone)
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E | MS | they put on deerskins in order of age | — | leather |
-| 02 | 8 | ING | DUH_B | MS | Duḥśāsana dances around them, jeering | — | laughter |
-| 03 | 8×2 | F2V | BHM_E | 85mm push-in | Bhīma's vow | L01–L02 | — |
-| 04 | 8×2 | F2V | ARJ_E | 85mm push-in, quiet, terrible | Arjuna's vow | L03–L04 | — |
-| 05 | 8 | F2V | SAH_E, SHK_B | 85mm, hissing at Śakuni | Sahadeva's vow | L05 | — |
-| 06 | 8 | F2V | NAK_E | 85mm | Nakula's vow | L06 | MUS_P1C07_J erupts → cut |
+| 01 | 5 | ING | YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E | MS: in order, they take ruru deerskins as their upper garments | (2.68.1) | — | SFX_AMB_ROOM_TONE |
+| 02 | 3 | ING | DUH_B, X_COURTIER | MS: Duḥśāsana, loud to the hall: the wheel has turned; strip their armour and bright clothes | (2.68.2–7) | — | — |
+| 03 | 6×2 | F2V | DUH_B | MCU, mocking | — | L01 | — |
+| 04 | 2 | ING | DUH_B, DRP_C | MS: he turns to Draupadī: Yajñasena did ill | (2.68.9–10) | — | — |
+| 05 | 5×2 | F2V | DUH_B, DRP_C | MCU | "choose another husband here" | L02 | — |
+| 06 | 3 | ING | DUH_B, YUD_E, BHM_E | MS: cow-hide deer, crow's barley; he goes on | (2.68.12–14) | — | — |
 
 **DIALOGUE**
-- L01 · BHM_E · VOX_06 · [low thunder] यदि युद्ध में तेरी छाती चीरकर तेरा रक्त न पीऊँ, तो मुझे पुण्यलोक न मिलें। {CE 2.68.21}
-- L02 · BHM_E · VOX_06 · दुर्योधन को मैं मारूँगा, कर्ण को धनंजय, और पासों के उस जुआरी शकुनि को सहदेव। इस पापी सुयोधन को गदा से मारकर, धरती पर उसका सिर अपने पैर से कुचलूँगा। {CE 2.68.26–29}
-- L03 · ARJ_E · VOX_07 · [quiet, terrible] भीमसेन, तुम्हारी आज्ञा से मैं कर्ण को मारूँगा… दुर्योधन, कर्ण, दुष्ट शकुनि और चौथे दुःशासन का रक्त — धरती पिएगी। {CE 2.68.30–33}
-- L04 · ARJ_E · VOX_07 · हिमालय अपने स्थान से हिल जाए, सूर्य निष्प्रभ हो जाए, चंद्रमा की शीतलता नष्ट हो जाए — यदि मेरा सत्य डिगे। {CE 2.68.34–35}
-- L05 · SAH_E · VOX_08S · [hissing] मूर्ख, गांधारों का यश हरने वाले! जिन्हें तू पासे समझता है — वे पासे नहीं, तेज़ बाण हैं जो तूने रण के लिए चुने हैं। बंधुओं सहित तुझे मैं युद्ध में मारूँगा। {CE 2.68.38–41}
-- L06 · NAK_E · VOX_08N · [steady] जिन धृतराष्ट्र-पुत्रों ने याज्ञसेनी से कठोर वचन कहे — काल के प्रेरे, मरने को उतावले — धर्मराज की आज्ञा से, द्रौपदी के मार्ग पर चलते हुए, मैं जल्द ही पृथ्वी को धार्तराष्ट्रों से शून्य कर दूँगा। {CE 2.68.43–45}
+- L01 · DUH_B · VOX_16 · [mocking] जो सदा यही मानते रहे कि लोकों में ऐसे पुरुष नहीं हैं, ये पांडव आज इस उलटी दशा में अपने को जानेंगे: बिना फल के, थोथे तिलों जैसे। {CE 2.68.8}
+- L02 · DUH_B · VOX_16 · [to Draupadī, mock-gentle] वन में इन्हें निर्धन, बेसहारा, बारीक ओढ़नों और मृगचर्मों में देखकर, तुम्हें क्या सुख मिलेगा, याज्ञसेनी? यहाँ जिसे चाहो, दूसरा पति चुन लो। {CE 2.68.11}
 
 ---
 
-## P1C07S27 · EXT. HASTINAPURA STREETS — PRE-DAWN — THE DEPARTURE · ⏱ 3:00
-- **LOC:** LOC_HASTINAPURA_CITY (pre-dawn; omens), LOC_VIDURA_HOUSE (pre-dawn), LOC_DYUTA_SABHA (day)
-- **CAST:** KUN_D, VID_B, YUD_E, BHM_E, ARJ_E, SAH_E, NAK_E, DRP_D, DHM_A, NRD_A, X_CITIZEN, X_RISHI
-- **CE:** 2.69–2.71 (Vidura's description 2.71.3–22; Draupadī's prophecy 2.71.18–20; omens 2.71.25–28; Nārada 2.71.29–30)
+## P1C07S29 · INT. THE DYŪTA SABHĀ — DAY — "COW! COW!" · ⏱ 0:45
+- **LOC:** LOC_DYUTA_SABHA (day)
+- **CAST:** BHM_E, DUH_B, X_COURTIER, DUR_C, YUD_E, ARJ_E
+- **CE:** 2.68.15–25 ("by the art of Gāndhāra you boast" 2.68.16; "cow! cow!" 2.68.19; the blood vow 2.68.21; Duryodhana mimics his walk 2.68.23; "half turned back" 2.68.24)
+- **HOOK:** "गाय! गाय!" — aur Bhīma darwaaze par aadha mudkar.
+- **MUSIC:** MUS_P1C07_I (low, under the blood vow)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | ING | BHM_E, DUH_B | MS: Bhīma comes at him, like a Himālayan lion at a jackal | (2.68.15) | — | — |
+| 02 | 6×2 | F2V | BHM_E | MCU, low | — | L01 | — |
+| 03 | 2 | ING | BHM_E | MCU | "I will remind you in battle" (2.68.17–18) | — | — |
+| 04 | 4 | ING | DUH_B, BHM_E, X_COURTIER | MS: shameless, Duḥśāsana dances round Bhīma in the middle of the Kurus | (2.68.19) | L02 | — |
+| 05 | 2 | ING | BHM_E | MCU | "who boasts of wealth won by trickery?" (2.68.20) | — | — |
+| 06 | 8 | F2V | BHM_E | MCU, slow | the blood vow | L03 | MUS_P1C07_I low |
+| 07 | 4 | ING | DUR_C, BHM_E, YUD_E, ARJ_E | MS: as they go out, Duryodhana mimics Bhīma's lion walk | (2.68.22–23) | — | — |
+| 08 | 5×2 | F2V | BHM_E | MCU, half turned back | — | L04 | — |
+
+**DIALOGUE**
+- L01 · BHM_E · VOX_06 · [low] क्रूर, तू पापियों की सी निरर्थक बातें बोलता है; गांधार की विद्या के बल पर ही तू राजाओं के बीच डींग मारता है। {CE 2.68.16}
+- L02 · DUH_B · VOX_16 · [shrieking, dancing] गाय! गाय! {CE 2.68.19d}
+- L03 · BHM_E · VOX_06 · [slow, each word a step] पार्थ वृकोदर पुण्य लोकों को न जाए, यदि रण में तेरी छाती चीरकर तेरा रक्त न पिए। {CE 2.68.21}
+- L04 · BHM_E · VOX_06 · [half turned back] इतने से बात पूरी नहीं हुई। जल्द ही, बंधुओं सहित तुझे मरा हुआ देखकर, यह याद दिलाकर, मैं तुझे उत्तर दूँगा, मूढ़। {CE 2.68.24acd}
+
+---
+
+## P1C07S30 · INT. THE DYŪTA SABHĀ (THE DOOR) — DAY — THE FOUR VOWS · ⏱ 1:02
+- **LOC:** LOC_DYUTA_SABHA (day, at the door)
+- **CAST:** BHM_E, YUD_E, ARJ_E, SAH_E, SHK_B, NAK_E, DHR_B
+- **CE:** 2.68.26–46 (made "while going out", 2.68.25; Bhīma names the three 2.68.26; the foot on the head 2.68.28; Arjuna 2.68.35; Sahadeva 2.68.39; Nakula 2.68.45. NOT CE: *0590–*0591 (Ulūka); App. I No. 38's vows in the hall)
+- **HOOK:** Chaar 85mm close-ups — chaar pratigyaayein — darwaaze par, jaate hue.
+- **MUSIC:** MUS_P1C07_J (THM_MAIN rises — then cut dead on Nakula's last word)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | ING | BHM_E, YUD_E | wide, at the door: following the king out, Bhīma stops and turns to the hall | (2.68.25) | — | — |
+| 02 | 8 | F2V | BHM_E | 85mm push-in | — | L01 | MUS_P1C07_J |
+| 03 | 8 | F2V | BHM_E | 85mm | "the gods will make it true" (2.68.27) | L02 | — |
+| 04 | 5 | ING | BHM_E, ARJ_E | MS: Duḥśāsana's blood; Arjuna: in the fourteenth year; Karṇa | (2.68.29–34, under music) | — | — |
+| 05 | 5×2 | F2V | ARJ_E | 85mm push-in, quiet | — | L03 | — |
+| 06 | 3 | ING | SAH_E | MS: Sahadeva raises his great arm, eyes red, breathing like a snake | (2.68.36–38) | — | — |
+| 07 | 5×2 | F2V | SAH_E, SHK_B | 85mm, at Śakuni | — | L04 | — |
+| 08 | 3 | ING | NAK_E | MS: Nakula, most handsome of men, speaks | (2.68.40–44) | — | — |
+| 09 | 5×2 | F2V | NAK_E | 85mm | — | L05 | MUS_P1C07_J cut on the last word |
+| 10 | 2 | ING | YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DHR_B | wide: they go to Dhṛtarāṣṭra | (2.68.46) | — | silence |
+
+**DIALOGUE**
+- L01 · BHM_E · VOX_06 · [to the whole hall] मैं दुर्योधन को मारूँगा; धनंजय कर्ण को मारेगा; और पासों के जुआरी शकुनि को सहदेव मारेगा। {CE 2.68.26}
+- L02 · BHM_E · VOX_06 · इस पापी सुयोधन को मैं युद्ध में गदा से मारूँगा, और धरती पर इसके सिर पर पैर रखूँगा। {CE 2.68.28}
+- L03 · ARJ_E · VOX_07 · [quiet, terrible] हिमालय अपने स्थान से हिल जाए, सूर्य निष्प्रभ हो जाए, चंद्रमा से शीतलता मिट जाए, यदि मेरा सत्य डिगे। {CE 2.68.35}
+- L04 · SAH_E · VOX_08S · [hissing] मूढ़, गांधारों का यश हरने वाले, जिन्हें तू पासे मानता है, वे पासे नहीं: तूने युद्ध में तीखे बाण चुने हैं। {CE 2.68.39}
+- L05 · NAK_E · VOX_08N · [steady] धर्मराज की आज्ञा से, द्रौपदी के मार्ग पर चलते हुए, मैं जल्द ही पृथ्वी को धार्तराष्ट्रों से शून्य कर दूँगा। {CE 2.68.45}
+
+---
+
+## P1C07S31 · INT. THE HALL → THE INNER ROOMS → VIDURA'S DOOR — DAY — FAREWELLS · ⏱ 0:28
+- **LOC:** LOC_DYUTA_SABHA (day), LOC_WOMENS_QUARTERS (day), LOC_VIDURA_HOUSE (day)
+- **CAST:** YUD_E, BHS_C, DRO_C, VID_B, DHR_B, X_COURTIER, DRP_C, KUN_D, X_MAID, BHM_E, ARJ_E, NAK_E, SAH_E
+- **CE:** 2.69–2.70 ("I will come back and see you" 2.69.3; "Pṛthā stays in my house" 2.69.5–6; "lucky are the Kurus you did not burn" 2.70.6; one blood-stained garment, hair loose 2.70.9; "had I known… Śataśṛṅga" 2.70.17. NOT CE: *0592–*0601; App. I Nos. 41–43)
+- **HOOK:** Kuntī: "ये कुरु भाग्यवान हैं, जिन्हें तुमने जलाया नहीं."
+- **MUSIC:** — (strings only)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 2 | ING | YUD_E, BHS_C, DRO_C, VID_B, DHR_B, X_COURTIER | MS: Yudhiṣṭhira takes leave of each, by name | (2.69.1–3ab) | — | — |
+| 02 | 4 | F2V | YUD_E | MCU | — | L01 | — |
+| 03 | 5×2 | F2V | VID_B | MCU: no one has answered, for shame; Vidura speaks | (2.69.4) | L02 | — |
+| 04 | 1 | ING | YUD_E, BHS_C, DRO_C | MS: he bows to Bhīṣma and Droṇa | (2.69.6cd–21) | — | — |
+| 05 | 1 | ING | DRP_C, KUN_D, X_MAID | MS, the inner rooms: Draupadī takes leave; a great cry | (2.70.1–5) | — | — |
+| 06 | 4 | F2V | KUN_D | MCU, through tears | — | L03 | — |
+| 07 | 2 | ING | DRP_C | MS: she goes out, one blood-stained garment, hair loose, eyes streaming | (2.70.6cd–9) | — | — |
+| 08 | 2 | ING | KUN_D, YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E | MS: Kuntī follows; sees her sons in deerskins and holds them | (2.70.10–21, under strings) | — | — |
+| 09 | 2 | ING | VID_B, KUN_D | MS at Vidura's door: they lead her in slowly | (2.70.22–24) | — | — |
+
+**DIALOGUE**
+- L01 · YUD_E · VOX_05 · सबसे विदा लेकर जाता हूँ; लौटकर फिर आपको देखूँगा। {CE 2.69.3cd}
+- L02 · VID_B · VOX_03 · [firm, gentle] आर्या पृथा, राजपुत्री, वन जाने योग्य नहीं: कोमल, बूढ़ी, और सदा सुख में पली। वह कल्याणी मेरे घर में सत्कार सहित रहेगी। {CE 2.69.5–6ab}
+- L03 · KUN_D · VOX_04 · [through tears] ये कुरु भाग्यवान हैं, जिन्हें तुमने जलाया नहीं, निष्पापे। {CE 2.70.6ab}
+
+---
+
+## P1C07S32 · EXT. HASTINAPURA STREETS — PRE-DAWN — THE DEPARTURE · ⏱ 2:52
+- **LOC:** LOC_HASTINAPURA_CITY (pre-dawn; omens), LOC_DYUTA_SABHA (day)
+- **CAST:** VID_B, YUD_E, BHM_E, ARJ_E, SAH_E, NAK_E, DRP_D, DHM_A, NRD_A, X_CITIZEN, X_RISHI
+- **CE:** 2.71 (Vidura's description 2.71.3–22; Draupadī's prophecy 2.71.18–20; omens 2.71.25–28; Nārada 2.71.29–30)
 - **HOOK:** Woh vidaai jo kisi film ne nahi dikhayi.
 - **MUSIC:** MUS_P1C07_K (ELM — Dhaumya sings the Sāmans of Yama)
 - **SFX:** SFX_ECLIPSE_HUSH, SFX_METEOR, SFX_THUNDER_CLEAR, SFX_EARTH_TREMOR, SFX_JACKAL, SFX_CROWS_VULTURES
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | KUN_D, VID_B | MS at Vidura's doorstep | Kuntī weeping; they leave her there | — | — |
-| 02 | 8 | F2V | YUD_E | MS walking, face covered with his cloth | — | L01 | — |
-| 03 | 8 | F2V | BHM_E | MS walking with huge arms spread wide | — | L02 | — |
-| 04 | 8 | F2V | ARJ_E | MS walking, scattering sand | — | L03 | sand |
-| 05 | 8 | F2V | SAH_E, NAK_E | two-shot, Sahadeva's face smeared, Nakula's whole body smeared with dust | — | L04 | — |
-| 06 | 8 | ING | DHM_A, DRP_D | MS, Dhaumya walks ahead with kuśa grass pointed south-west, singing the Sāmans of Yama; Draupadī covers her face with her hair, weeping | — | L05 | MUS_P1C07_K chant |
-| 07 | 8×3 | F2V | DRP_D | at the city edge she stops, her single garment wet and stained with blood, hair loose — turns back to the palace | the prophecy | L06 | — |
-| 08 | 8×2 | T2V | — | sky over the city, STY_DIVINE | lightning from a cloudless sky; the ground trembles; an eclipse out of season swallows the rising sun; a meteor streaks past on the left; vultures, jackals and crows scream from shrines and ramparts | — | SFX_ECLIPSE_HUSH, SFX_METEOR, SFX_EARTH_TREMOR, SFX_JACKAL |
-| 09 | 8 | F2V | NRD_A | MCU in the hall among sages | the prophecy of the fourteenth year | L07 | — |
+| 01 | 8 | F2V | YUD_E | MS walking, face covered with his cloth | — | L01 | — |
+| 02 | 8 | F2V | BHM_E | MS walking with huge arms spread wide | — | L02 | — |
+| 03 | 8 | F2V | ARJ_E | MS walking, scattering sand | — | L03 | sand |
+| 04 | 8 | F2V | SAH_E, NAK_E | two-shot, Sahadeva's face smeared, Nakula's whole body smeared with dust | — | L04 | — |
+| 05 | 8 | ING | DHM_A, DRP_D | MS, Dhaumya walks ahead with kuśa grass pointed south-west, singing the Sāmans of Yama; Draupadī covers her face with her hair, weeping | — | L05 | MUS_P1C07_K chant |
+| 06 | 8×3 | F2V | DRP_D | at the city edge she stops, her single garment wet and stained with blood, hair loose — turns back to the palace | the prophecy | L06 | — |
+| 07 | 8×2 | T2V | — | sky over the city, STY_DIVINE | lightning from a cloudless sky; the ground trembles; an eclipse out of season swallows the rising sun; a meteor streaks past on the left; vultures, jackals and crows scream from shrines and ramparts | — | SFX_ECLIPSE_HUSH, SFX_METEOR, SFX_EARTH_TREMOR, SFX_JACKAL |
+| 08 | 8 | F2V | NRD_A | MCU in the hall among sages | the prophecy of the fourteenth year | L07 | — |
 
 **DIALOGUE**
 - L01 · VID_B (V.O.) · VOX_03 · [later, describing it to the blind king] युधिष्ठिर मुख ढके चल रहे थे — कहीं क्रोध भरी दृष्टि से प्रजा को भस्म न कर दें। {CE 2.71.3–6}
@@ -742,7 +869,7 @@
 
 ---
 
-## P1C07S28 · INT. EMPTY HALL — NIGHT — "काल उलटा दिखाता है" · ⏱ 1:45
+## P1C07S33 · INT. EMPTY HALL — NIGHT — "काल उलटा दिखाता है" · ⏱ 1:45
 - **LOC:** LOC_HASTINAPURA_CHAMBERS (one lamp)
 - **CAST:** DHR_B, SNJ_A
 - **CE:** 2.72.3–18
@@ -769,4 +896,5 @@
 * **Pehla dyūta (S01–S07):** saari lines CE ki (2.53–2.58, A32 screenplay). Sabha hazaar khambhon waali, sone aur vaiḍūrya ki (2.51.17), lakdi ki nahi. Narrator ka refrain "ठान चुका, छल का सहारा लिए" (2.54.7) CE ka hai: Śakuni chhal karta hai, yeh film keh sakti hai. Vidura ka "siyaar ki tarah roya" sirf unke shabd (2.55.2), koi flashback nahi (Ādi mein bachche ka rona sirf star *1142 mein hai, gadhe ki tarah). Duryodhana ka uchhalna aur Karṇa ka zor se hansna **nahi**: Karṇa Duḥśāsana ke saath khush hota hai, baaki sabhāsadon ke aansu (2.58.42). Draupadī is hisse mein sabha mein nahi; uski chhaviyaan sirf Yudhiṣṭhira ki yaad ke rang mein ([DESIGN]). Stars *0501–*0527 nahi: kapde "hathiyaar chhodkar" (*0525), Bāhlika-Somadatta ke naam (*0527), Citraratha ko yuddh mein haraana (*0511). 2.56.6 ka arth anishchit: sirf ACTION mein.
 * **Draupadī sabha mein (S08–S17):** saari lines CE ki (2.59–2.62, A33 screenplay). Vastra ke liye CE sirf itna kehta hai: "उसी रूप का दूसरा वस्त्र बार-बार प्रकट होता रहा" (2.61.41): koi prārthanā, koi Kṛṣṇa, koi Dharma, koi ginti, koi roshni nahi; Draupadī kisi ko nahi pukaarti ("Kṛṣṇa, Jiṣṇu, Hari, Nara ko pukaaro" Duḥśāsana ka taana hai, 2.60.26). Kṛṣṇa ka naam woh sirf "वासुदेव की सखी" mein leti hai (2.62.10). Yudhiṣṭhira ke dūt ke shabd CE mein nahi (2.60.14; *0533 nahi). 2.60.15 CE ki gaanth hai: uske shabd S10 mein uske sabha mein ghaseet kar laaye jaane par [BRIDGE]. "दासी!" (2.60.37) aur Karṇa ka zor se hasna (2.60.38) CE hain. Crowd ka "आश्चर्य!" aur "कहो — सब सच" CE nahi, isliye hata diye. Prahlāda ki katha Vidura sunaate hain (2.61.58–80): chhaaya-naatya, koi naya look nahi. *0540 "न सा सभा यत्र न सन्ति वृद्धाः" CE nahi.
 * **Jaangh aur var (S18–S24):** saari lines CE ki (2.63–2.65, A34 screenplay). Duryodhana sirf apni baayin jaangh "dikhata" hai (2.63.12): thappad ka koi sound nahi, baar-baar dikhana nahi (App. I No. 38). Jaangh par sirf Bhīma ki pratigya (2.63.14): mukut kuchalna (*0568), Draupadī ka shraap, chaaron bhaiyon ki pratigyaayein, phoolon ki varsha aur Arjuna ka "aaj sabko maar doonga" (App. I No. 38) **nahi**. "स्वस्ति, स्वस्ति" Bhīṣma, Droṇa aur Kṛpa kehte hain (2.63.23), bheed nahi. Bhīma ko "Pārtha" shaant karta hai (2.64.13): Arjuna dikhaaya gaya hai, Ganguli ki tarah. Pāṇḍava rathon mein Indraprastha jaate hain (2.65.17): "raat mein paidal" nahi, samay CE mein nahi.
+* **Doosra dyūta aur vidaai (S25–S31):** saari lines CE ki (2.66–2.70, A35 screenplay). Naya daanv Duryodhana ka hai (2.66.17–23); sab bujurg "द्यूत नहीं" kehte hain (2.66.26). CE koi samay nahi batata: "raat ka raasta", "aadhi raat ki sabha" aur peeche daudta sawaar **nahi**; prātikāmin raaste par baat karta hai (2.67.1–2). Kali ka Yudhiṣṭhira mein ghusna (App. I No. 40) aur Rāma-swarṇa-mṛga (*0583) nahi. Pratigyaayein sabha se nikalte hue (2.68.25): Bhīma sir par "पैर रखूँगा" (2.68.28), "kuchalna" nahi; Nakula ka Ulūka (*0591) nahi. Kuntī ka "हा कृष्ण द्वारकावासिन्" (App. I No. 42) aur chhaton par nagarvaasi (App. I No. 41) nahi. Draupadī ek khoon-sane vastra mein, khule baal (2.70.9): DRP_C.
 * Draupadī ki prārthanā "govinda dvārakāvāsin…" (*542–*550) · "Dharma ne rang-birange vastra diye" (*553) · "108 vastra" (*552) · roshni ki kirnein, chamak, Kṛṣṇa ka chehra — **kuch bhi nahi** · Paason ko "BORI 2.53" caption mat dena (padārth CE mein nahi) · Vidura ko "dāsī-putra" kehna CE mein nahi: Duryodhana unhe "क्षत्ता" kehta hai aur "क्षत्ता को धिक्कार" (2.59.1; 2.60.1) · Karṇa–Draupadī ki "sūtaputra" wali swayamvara line nahi.

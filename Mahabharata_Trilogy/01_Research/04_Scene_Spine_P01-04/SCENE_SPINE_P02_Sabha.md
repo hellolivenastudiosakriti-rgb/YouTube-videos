@@ -624,38 +624,58 @@ SA-06-09 · Title · TAG · CE ref
 - Film: A34.7.
 
 **SA-07-08 · Duryodhana's new stake; Gāndhārī's plea** · `MAIN` · CE 2.66
-- Lines (CE): Duḥśāsana: "The old man threw away what we won." Duryodhana: Bṛhaspati says kill enemies by any means; Arjuna is already handling Gāṇḍīva.
-- The new stake: twelve years in the forest, the thirteenth unrecognised among people, twelve more if found (2.66.17–20).
-- Droṇa, Somadatta, Bāhlīka, Vidura, Aśvatthāman, Yuyutsu, Bhūriśravas, Bhīṣma and Vikarṇa all say "no more dice" (2.66.25–26).
-- Lines (CE): Gāndhārī: "When Duryodhana was born, Vidura said to abandon him; he howled like a jackal" (2.66.28–35). Dhṛtarāṣṭra: "If the family ends, it ends."
-- ⚠ Not CE: Kārtavīrya and Paraśurāma; "I see Pārtha everywhere" (App. 39).
+- Janamejaya asks how the Dhārtarāṣṭras felt (2.66.1). Duḥśāsana hurries to Duryodhana (2.66.2–3). Lines (CE): Duḥśāsana: "What was brought in with pain, that old man is destroying; he has handed the wealth to the enemy. Great warriors, understand that" (2.66.4).
+- Duryodhana, Karṇa and Śakuni go to the king (2.66.5–6). Duryodhana: Bṛhaspati says enemies must be killed by every means (2.66.7–9); "who can let go of angry snakes once they are on his neck and back?" (2.66.10); Arjuna is handling Gāṇḍīva, Bhīma has yoked his chariot with his gadā raised, Nakula has his sword and shield (2.66.11–15); "who among them could forgive Draupadī's suffering?" (2.66.16).
+- Lines (CE): Duryodhana: "Let us play again with the Pāṇḍavas, for exile… They or we, beaten at dice, shall enter the great forest for twelve years, dressed in deerskins" (2.66.17–18); the thirteenth year unknown among people, twelve more if found (2.66.19–20); "Śakuni knows the dice"; "we will win" (2.66.21–23).
+- Lines (CE): Dhṛtarāṣṭra: "Bring them back quickly, even if they are far along the road" (2.66.24).
+- Lines (CE): Droṇa, Somadatta, Bāhlīka, Vidura, Aśvatthāman, Yuyutsu, Bhūriśravas, Bhīṣma and Vikarṇa: "No dice! Let there be peace!" (2.66.25–26). He sends for them all the same (2.66.27).
+- Lines (CE): Gāndhārī: "When Duryodhana was born, the wise Kṣattṛ said: it is well to send this shame of the family to the other world. For as soon as he was born he howled like a jackal" (2.66.29–30); "who breaks a built dam, or blows on a quiet fire?" (2.66.31–35).
+- Lines (CE): Dhṛtarāṣṭra: "Let the family end, if it must; I shall not be able to stop it. Let it be as they wish; let the Pāṇḍavas come back" (2.66.36–37).
+- ⚠ Not CE: "they have left with weapons and chariots" (*0577); "Arjuna will destroy us" (*0578); Kārtavīrya and Paraśurāma, "I see the Pārtha everywhere" (App. I No. 39); *0579–*0582.
+- Film: A35.1; A35.2.
 
 **SA-07-09 · The second game** · `MAIN` · CE 2.67
-- The usher reaches them on the road. Lines (CE): Yudhiṣṭhira: "The Ordainer's will; an elder's summons; I cannot refuse" (2.67.3–4).
-- Lines (CE): Śakuni: one stake — twelve years in deerskins "with Kṛṣṇā", the thirteenth unknown (2.67.8–13).
-- The courtiers: "Shame — no kinsman warns him." "Won" (2.67.21).
-- ⚠ Not CE: the Rāma-and-the-golden-deer verse (*0583); "Kali entered Yudhiṣṭhira" (App. 40).
+- The usher reaches Yudhiṣṭhira far along the road (2.67.1). Lines (CE): "Come, Pāṇḍava, play: so your father tells you" (2.67.2).
+- Yudhiṣṭhira: "By the Ordainer's will beings meet good and ill" (2.67.3). Lines (CE): "A summons to a game of dice, and an elder's command: though I know it brings ruin, I cannot go against it" (2.67.4). Knowing Śakuni's deceit, he goes back (2.67.5–7).
+- Śakuni: the old man did well to give back the wealth; one great stake (2.67.8–10). Lines (CE): "Or, won by us, you shall live twelve years in the forest with Kṛṣṇā, dressed in deerskins" (2.67.11); the kingdom back after the thirteenth year (2.67.12–13).
+- Lines (CE): the members of the hall: "Ah, shame! His kinsmen do not make him see the great danger!" (2.67.14). Out of shame and dharma he plays, thinking it may yet not be the Kurus' ruin (2.67.15–16).
+- Lines (CE): Yudhiṣṭhira: "How can a king like me, keeping to his own dharma, turn back when he is challenged? Śakuni, I play with you" (2.67.17). One stake, one throw (2.67.18–20). Lines (CE): Śakuni: "Won!" (2.67.21).
+- ⚠ Not CE: Rāma and the golden deer (*0583); the members raising their hands (*0585); "Kali entered Yudhiṣṭhira" (App. I No. 40); the night and a rider (old production).
+- Film: A35.3.
 
 **SA-07-10 · Deerskins; "Cow! Cow!"** · `MAIN` · CE 2.68.1–25
-- They put on deerskins. Lines (CE): Duḥśāsana: "Seedless sesame… Yājñasenī, choose one of us." He dances around Bhīma crying "cow! cow!" (2.68.19).
-- Duryodhana mimics Bhīma's lion-gait (2.68.23). Lines (CE): Bhīma, half turned back: "This is not the end of it. Soon, when you are killed with your followers, I will remind you of this and answer you, fool" (2.68.24).
+- They take deerskins as upper garments (2.68.1). Duḥśāsana: "the wheel has turned"; "let them take off their bright coats of mail and clothes" (2.68.2–7). Lines (CE): "…these Pāṇḍavas will know themselves today in this reversal: fruitless, like barren sesame" (2.68.8). "Yajñasena did ill" (2.68.9–10). Lines (CE): "What joy will you find, Yājñasenī? Choose another husband here, whomever you wish" (2.68.11). "Cow-hide deer, crow's barley" (2.68.12–14).
+- Bhīma comes at him like a Himālayan lion at a jackal (2.68.15). Lines (CE): "Cruel one… only by the art of Gāndhāra do you boast among kings" (2.68.16); "I will remind you in battle" (2.68.17–18).
+- Lines (CE): Duḥśāsana dances round him, shameless: "Cow! Cow!" (2.68.19).
+- Lines (CE): Bhīma: "May Vṛkodara not go to the worlds of the good, if in battle he does not split your chest and drink your blood" (2.68.20–22).
+- Duryodhana mimics Bhīma's lion-gait as they go out (2.68.23). Lines (CE): Bhīma, half turned back: "It is not finished with this… Soon, when you lie killed with your kin, I will remind you of this and answer you, fool" (2.68.24). He masters his anger and speaks, going out (2.68.25).
+- ⚠ Not CE: "that old fool Yajñasena" (*0587–*0589).
+- Film: A35.4; A35.5.
 
 **SA-07-11 · The four vows** · `MAIN` · CE 2.68.26–46
-- Lines (CE): Bhīma: I will kill Duryodhana with my mace and put my foot on his head, and drink Duḥśāsana's blood; Arjuna will kill Karṇa, Sahadeva Śakuni (2.68.26–).
-- Lines (CE): Arjuna: "in the fourteenth year"; "Himavat may move, the sun lose its light, my word will not."
-- Lines (CE): Sahadeva: "These dice are arrows you chose."
-- Lines (CE): Nakula: "I will show those wicked sons of Dhṛtarāṣṭra, driven by Time, the house of Yama; at Dharmarāja's command, following Draupadī's path, I will soon rid the earth of them" (2.68.44–45).
-- ⚠ Not CE: Ulūka (*0591).
-- Film: the four vows belong here, at the exit, not in the hall.
+- Lines (CE): Bhīma: "I will kill Duryodhana; Dhanaṃjaya will kill Karṇa; and Sahadeva will kill Śakuni, the dice-gambler" (2.68.26); "the gods will make it true" (2.68.27); "This wicked Suyodhana I will kill in battle with my mace (*gadā*), and I will stand with my foot on his head" (2.68.28); "I will drink Duḥśāsana's blood like a lion" (2.68.29).
+- Arjuna: "the resolve of the good is not known by words; in the fourteenth year they will see" (2.68.30); the earth will drink their blood; "at your command, Bhīma, I will kill Karṇa" (2.68.31–34). Lines (CE): "Himavat would move from its place, the sun lose its light, coolness leave the moon, if my truth should waver" (2.68.35); "if he does not give back the kingdom in the fourteenth year" (2.68.36).
+- Sahadeva raises his great arm, hissing like a snake (2.68.37–38). Lines (CE): "Fool… the dice you think them are not dice; you have chosen sharp arrows in battle" (2.68.39); "I will kill you and your kin" (2.68.40–41).
+- Nakula: "those who spoke harshly to Yajñasena's daughter… I will show them Yama's house" (2.68.42–44). Lines (CE): "At the Dharma King's command, following Draupadī's path, I will soon make the earth empty of Dhārtarāṣṭras" (2.68.45).
+- They go to Dhṛtarāṣṭra (2.68.46).
+- ⚠ Not CE: "those who quarrel with you do not exist" (*0590); Ulūka (*0591); "crushing" the head (old production: the CE has *adhiṣṭhāsyāmi*, "I will stand on").
+- Film: A35.6. The four vows belong here, at the door, not in the hall (App. I No. 38).
 
 **SA-07-12 · Farewells; Kuntī stays with Vidura** · `MAIN` (short) · CE 2.69
-- No one can answer him for shame. Lines (CE): Vidura: "Kuntī stays in my house" (2.69.5–6). Vidura names Yudhiṣṭhira's teachers (2.69.12–14).
+- Yudhiṣṭhira takes leave of each by name (2.69.1–3). Lines (CE): "Taking leave of all, I go; I will come back and see you again" (2.69.3).
+- No one can answer him for shame (2.69.4). Lines (CE): Vidura: "The noble Pṛthā, a king's daughter, should not go to the forest… That good lady will live in my house, honoured" (2.69.5–6).
+- Vidura: "no one beaten by adharma suffers from defeat" (2.69.7); the virtues of each brother, Dhaumya and Draupadī (2.69.8–11); his teachers: Merusāvarṇi, Kṛṣṇa Dvaipāyana at Vāraṇāvata, Rāma at Bhṛgutuṅga, Śambhu at Dṛṣadvatī, Asita, Nārada (2.69.12–14); the gifts of Indra, Yama, Kubera, Varuṇa, the moon, water, earth, sun and wind (2.69.15–18); "go well" (2.69.19–20). He salutes Bhīṣma and Droṇa and sets out (2.69.21).
+- ⚠ Not CE: *0592–*0597.
+- Film: A35.7.
 
 **SA-07-13 · Kuntī and Draupadī** · `MAIN` · CE 2.70
-- Lines (CE): Kuntī to Draupadī: "The Kurus are lucky you did not burn them" (2.70.6); "look after Sahadeva" (2.70.8).
-- Draupadī leaves in a single blood-stained garment, hair loose (2.70.9).
-- Lines (CE): Kuntī: "Had I known, I would never have come from Śataśṛṅga… blessed Pāṇḍu, blessed Mādrī… shame on my love of life" (2.70.10–20). Vidura takes her home (2.70.22).
-- ⚠ Not CE: citizens on the rooftops (App. 41); Kuntī's "Kṛṣṇa, dweller in Dvārakā, where are you?" and "Sahadeva, come back" (App. 42); *0600, *0601; the Rāma/Ayodhyā comparison (App. 43).
+- Draupadī takes leave of Pṛthā and the women; a great cry rises in the Pāṇḍavas' inner rooms (2.70.1–2). Kuntī: "do not grieve; you know the dharma of women" (2.70.3–5).
+- Lines (CE): Kuntī: "Fortunate are these Kurus, whom you did not burn, sinless one" (2.70.6). "Look after my son Sahadeva" (2.70.8).
+- Draupadī goes out in one blood-stained garment, hair loose, eyes streaming (2.70.9).
+- Kuntī follows and sees her sons in deerskins, stripped of ornaments, faces down (2.70.10–11). Her lament: "had I known your exile was certain, I would not have come from Śataśṛṅga to Hāstinapura when Pāṇḍu died… blessed is your father; blessed is Mādrī… shame on my love of life" (2.70.12–20).
+- They go to the forest; Vidura and others take Kuntī to Vidura's house (2.70.21–22). The king sends for Vidura (2.70.23–24).
+- ⚠ Not CE: citizens on the rooftops (App. I No. 41); Kuntī's "Kṛṣṇa, dweller in Dvārakā, where are you?" and "Sahadeva, come back" (App. I No. 42); the women weeping (*0598, *0600); *0599, *0601; the Rāma/Ayodhyā comparison (App. I No. 43).
+- Film: A35.7.
 
 **SA-07-14 · How they walked out** · `MAIN` · CE 2.71.1–28
 - Lines (CE): Vidura's report to Dhṛtarāṣṭra: Yudhiṣṭhira covers his face, so his angry eye burns no one; Bhīma stretches his arms; Arjuna scatters sand, as he will scatter arrows; Sahadeva smears his face; Nakula covers himself with dust, so as not to steal women's hearts; Draupadī covers her face with her hair and weeps; Dhaumya walks ahead with south-west-pointing kuśa, singing the sāmans of Yama (2.71.3–7, 2.71.21).

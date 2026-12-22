@@ -807,6 +807,17 @@ This sequence is an intercut, in this order:
   - Kuntī stays with Vidura;
   - Kuntī to Draupadī: "The Kurus are lucky you did not burn them" (2.70.6);
   - Draupadī leaves in a single blood-stained garment, hair loose (2.70.9).
+- **Not CE:** "they left with weapons and chariots" (*0577); "Arjuna will destroy us" (*0578); **Kārtavīrya and Paraśurāma; "I see the Pārtha everywhere"** (App. I No. 39); *0579–*0582; **Rāma and the golden deer** (*0583); *0585; **Kali entering Yudhiṣṭhira** (App. I No. 40); *0587–*0590; **Nakula's vow on Ulūka** (*0591); *0592–*0597; citizens on the rooftops (App. I No. 41); **Kuntī's "Kṛṣṇa, dweller in Dvārakā"** (App. I No. 42); *0598–*0601; the Rāma/Ayodhyā comparison (App. I No. 43).
+- **Notes from the screenplay (22 Dec):**
+  - Seven scenes, 5:00. 26 spoken lines, 94 pādas checked. No [BRIDGE]. [DESIGN]: 2.66 in the emptying hall (the CE names no place); the chariots stopped on the road.
+  - The new stake is Duryodhana's (2.66.17–23); Śakuni repeats it in the hall and adds "with Kṛṣṇā" (2.67.11).
+  - Every elder says "no dice; let there be peace" (2.66.26), now a spoken CE line.
+  - Gāndhārī remembers the baby howling "like a jackal" (2.66.30); in the Ādi CE it is the jackals that cry, at Dhṛtarāṣṭra's question (1.107.28).
+  - The CE gives no time of day: the old "night road" and "dead of night" are gone.
+  - The vows are spoken "while going out" (2.68.25), at the door. Bhīma will "stand with his foot on" the head (2.68.28), not crush it. SET@189 lands on Arjuna's "Himavat would move" (2.68.35).
+  - Draupadī goes out as she was dragged in: one garment, blood-stained, hair loose (2.70.9); DRP_C, not the forest look.
+  - Production `P1C07` S25–S26 (4:15) and the first shot of old S27 (Kuntī at Vidura's door) become S25–S31 (5:00); old S27–S28 become S32–S33; the chapter grows by 0:37 (≈170:55 – 202:32).
+- **Screenplay:** `../03_Screenplays/1A/A35_Phir_Se_Dyuta.md` (v1, 22 Dec).
 
 **A36 · The walk-out; Nārada (3:10–3:15)**
 - **SET@190 · How they walked out,** in Vidura's words over the images (2.71.3–7):
@@ -998,6 +1009,11 @@ These cards are not in the theatrical cut, or appear there only as a mirror.
 | The three lights as "not turning back in battle, answering a challenge, guarding one's wife" | *0573. The CE: offspring, deeds, learning (2.64.5) | SA-07-06 |
 | The Pāṇḍavas walk out into the night | Old production. The CE: chariots like clouds, for Indraprastha; no time given (2.65.17) | SA-07-07 |
 | All four vows in the hall; Draupadī's thigh curse | The thigh vow in the hall; the four vows at the exit | SA-07-02, SA-07-11 |
+| Kali enters Yudhiṣṭhira before the second game | App. I No. 40 (S manuscripts). The CE: out of shame and dharma he plays, knowing (2.67.15–17) | SA-07-09 |
+| The second game at night; a rider gallops after them | Old production. The CE: the usher speaks to him on the road; no time given (2.67.1–2) | SA-07-09 |
+| Bhīma "crushes" Duryodhana's head | Old production. The CE: "I will stand with my foot on his head" (2.68.28) | SA-07-11 |
+| Nakula vows to kill Ulūka | *0591. The CE: "following Draupadī's path, I will empty the earth of Dhārtarāṣṭras" (2.68.45) | SA-07-11 |
+| Kuntī: "Kṛṣṇa, dweller in Dvārakā, where are you?" | App. I No. 42. The CE: her lament (2.70.12–20) | SA-07-13 |
 | Vyāsa's prophecy at the end | Nārada's | SA-07-15 |
 
 ## 9. If a shorter cut is needed (to 3h05)
