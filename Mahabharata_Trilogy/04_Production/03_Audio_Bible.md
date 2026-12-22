@@ -129,7 +129,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P1C07_Z | End credits — Part I | FLOW | THM_MAIN full concert suite with all leitmotifs | 3:00 |
 | MUS_P2C01_A | Cold open — the śamī (S01–S03) | FLOW | low earth drums and wind; one bowstring note as each bow is unstrung; no choir, no conch (not CE); hands into THM_MAIN's first phrase under the title "अज्ञातवास" | 3:00 |
 | MUS_P2C01_B | Kirmīra | FLOW | rain and percussion fight cue | 1:30 |
-| MUS_P2C01_C | Sūrya's boon | FLOW | THM_DHARMA into a molten-gold sunrise swell | 2:00 |
+| MUS_P2C01_C | Out of the gate; the first night; the Sun's food (S04–S06) | FLOW | the gate: a wail rising under the crowd; the night: wordless Vedic voices (no words: the 108 names too are music); THM_DHARMA into the sunrise swell | 3:00 |
 | MUS_P2C01_D | Vidura exiled and recalled | FLOW | anxious strings resolving warm | 1:30 |
 | MUS_P2C01_E | Maitreya's curse | FLOW | low dread on the thigh-slap | 1:00 |
 | MUS_P2C01_F | Kṛṣṇa's vow to Draupadī | FLOW | THM_KRISHNA with full orchestra under THM_DRAUPADI | 2:30 |

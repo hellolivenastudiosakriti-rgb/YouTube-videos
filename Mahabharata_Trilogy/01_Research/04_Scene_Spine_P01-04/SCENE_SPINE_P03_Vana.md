@@ -74,18 +74,21 @@ VA-29-04 · Title · TAG · CE ref
 - Lines (CE): the citizens blame Bhīṣma, Vidura, Droṇa and Kṛpa: "there is no land where Duryodhana is king"; a speech on keeping good company (3.1.11–30).
 - Lines (CE): Yudhiṣṭhira: "Go back and look after Bhīṣma, the king, Vidura, my mother and our friends" (3.1.31–36). They go back crying "hā rājan" (3.1.37–38).
 - The first night at the great banyan "Pramāṇa" on the Gaṅgā bank, with only water (3.1.39–40). Brāhmaṇas, with and without sacred fires, follow (3.1.41–43).
+- Film: B02.1 (the gate), B02.2 (the banyan).
 
 **VA-01-02 · The brāhmaṇas will not go home** · `MAIN` (short) · CE 3.2
-- Lines (CE): Yudhiṣṭhira: go home; "my brothers are stunned with grief, Draupadī was dragged, the kingdom is lost" (3.2.8–9). They refuse.
+- Lines (CE): Yudhiṣṭhira: "all we had is taken, the kingdom taken, our fortune taken; living on fruit, roots and meat, we will go to the forest" (3.2.2); go home; "my brothers are stunned with grief, Draupadī was dragged, the kingdom is lost" (3.2.8–9). The brāhmaṇas refuse: "the way that is yours, king, we are ready to take" (3.2.5).
 - Śaunaka's teaching on grief, attachment, craving and wealth (3.2.14–48).
 - Lines (CE): Yudhiṣṭhira: he wants wealth only to feed those who depend on him; a householder owes "grass, ground, water and kind speech" (3.2.52); feed dogs, outcastes and birds (3.2.57). Śaunaka: the eightfold path; do tapas (3.2.77–79).
+- Film: B02.2.
 
 **VA-01-03 · The Sun's gift of food** · `MAIN` · CE 3.3–3.4
-- Lines (CE): Dhaumya: the Sun is the father of food (3.3.5–9).
+- Lines (CE): Yudhiṣṭhira to Dhaumya: "I cannot abandon them, and I have no power to give; what should I do?" (3.3.2–3). Dhaumya: the Sun is the father of food (3.3.5–9).
 - Yudhiṣṭhira worships the Sun standing in the Gaṅgā, breath controlled. The 108 names of the Sun are CE (3.3.18–28), handed down Śakra → Nārada → Dhaumya → Yudhiṣṭhira (3.3.29–30).
 - Lines (CE): the Sun appears, blazing: "I will give you food for twelve years; the four kinds of food — fruit, roots, meat, vegetables — cooked in your kitchen will be inexhaustible" (3.4.1–3).
-- Yudhiṣṭhira cooks with Draupadī; the food grows inexhaustibly; he feeds the brāhmaṇas, then his brothers, and eats the rest; Draupadī eats what is left after him (3.4.5–7). They go to Kāmyaka (3.4.10).
+- Yudhiṣṭhira cooks with Draupadī; the food grows inexhaustibly; he feeds the brāhmaṇas, then his brothers, and eats the rest (3.4.5–7). Narration (CE): "having fed Yudhiṣṭhira, Pārṣatī eats what remains" (3.4.7). They go to Kāmyaka (3.4.10).
 - ⚠ Not CE: the copper vessel, "as long as Pāñcālī wishes" (*0021); "in the 14th year you'll regain the kingdom" (*0022). There is no vessel word in the whole CE Vana. The long hymn to the Sun (App. 1).
+- Film: B02.3.
 
 **VA-01-04 · Vidura's counsel; "go or stay"** · `MAIN` · CE 3.5
 - Lines (CE): Vidura: give back what you took; let Duryodhana, Śakuni and Karṇa be friendly; "Duḥśāsana should beg pardon of Bhīma and of Drupada's daughter in the assembly" (3.5.14); "I told you at his birth to abandon him" (3.5.11).

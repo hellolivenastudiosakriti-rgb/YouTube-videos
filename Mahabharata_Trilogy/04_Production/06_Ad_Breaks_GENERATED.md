@@ -1,6 +1,6 @@
 # AD BREAKS — AUTO-GENERATED from `05_Scene_Index_GENERATED.md` (`tools/ad_breaks.py`)
 
-**58 breaks in 25 chapters.** Placed by rule; the Brain strengthens any weak hook in the script pass.
+**57 breaks in 25 chapters.** Placed by rule; the Brain strengthens any weak hook in the script pass.
 
 **YouTube facts (checked 5 Dec 2026):**
 - Mid-rolls are possible only on monetized videos of 8 minutes or more. Every chapter qualifies (17:30–32:15).
@@ -71,12 +71,11 @@
 | 2 | 16:10 | P1C07S16 INT. THE DYŪTA SABHĀ — DAY — VIDURA: "HALF THE FRUIT OF THE LIE" | Vidura: "जो उत्तर नहीं देता, वह झूठ के फल का आधा भागी है" — aur raja phir bhi chup. | P1C07S17 INT. THE DYŪTA SABHĀ — DAY — "SLAVE OR NOT SLAVE" |
 | 3 | 24:10 | P1C07S27 EXT. THE ROAD → INT. THE DYŪTA SABHĀ — DAY — "WON!" | Aadha raasta — aur ek sevak peeche se aata hai: "aao, Pāṇḍava, khelo." | P1C07S28 INT. THE DYŪTA SABHĀ — DAY — BARREN SESAME |
 
-## P2C01 · किर्मीर (19:05) — 2 breaks
+## P2C01 · किर्मीर (18:50) — 1 break
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 6:15 | P2C01S05 EXT. RIVER — SUNRISE — THE BOON |  | P2C01S06 INT. HASTINAPURA — VIDURA SENT AWAY |
-| 2 | 13:00 | P2C01S09 EXT. KĀMYAKA FOREST — RAIN NIGHT — KIRMĪRA | Van ki pehli raat — aur koi unka naam jaanta hai. | P2C01S10 EXT. KĀMYAKA — DAY — KṚṢṆA AND DRAUPADĪ |
+| 1 | 8:45 | P2C01S08 EXT. KĀMYAKA / INT. HASTINAPURA — VIDURA RETURNS |  | P2C01S09 INT. DHṚTARĀṢṬRA'S HALL — MAITREYA'S CURSE |
 
 ## P2C02 · क्रोध और तप (18:45) — 1 break
 

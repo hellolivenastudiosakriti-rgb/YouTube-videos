@@ -221,7 +221,7 @@ How to read a note:
   - Three scenes, 3:00. 5 spoken lines, 38 pādas checked. Speech is 42% of the time: this is a cold open of images, so the 60–73% rule is not applied.
   - The CE says "they" speak 4.5.28; the eldest's voice is [DESIGN]. Kṛṣṇā walks with them, far off (4.5.8, 29).
   - Card VI-02-03 gained the narrator's lines (4.5.16–23).
-  - Production `P2C01`: the old sarpasattra frame (S01, marked CREATIVE) and the old title "भाग २: वन और शंख" (S03) are gone. New S01–S03 (3:00). Old S02 (Kirmīra) moves to its film place after Maitreya, as S09, for B04. The chapter grows by 1:35 (≈0:00 – 19:05).
+  - Production `P2C01`: the old sarpasattra frame (S01, marked CREATIVE) and the old title "भाग २: वन और शंख" (S03) are gone. New S01–S03 (3:00). Old S02 (Kirmīra) moves to its film place after Maitreya (S09; S10 once B02 added a scene), for B04. The chapter grows by 1:35 (≈0:00 – 19:05).
 - **Screenplay:** `../03_Screenplays/1B/B01_Shami.md` (v1, 22 Dec).
 
 ### Act I · The forest (0:03–0:22)
@@ -231,7 +231,15 @@ How to read a note:
 - **Lines:** Yudhiṣṭhira: "Go back and look after Bhīṣma, the king, Vidura, my mother and our friends" (3.1.31–36). They go back crying "hā rājan" (3.1.37–38).
 - **QUIET@4:** the first night under the banyan Pramāṇa, with only water (3.1.39–40). The brāhmaṇas will not go home. One line: a householder owes "grass, ground, water and kind speech" (3.2.52).
 - **HOOK@5:** Yudhiṣṭhira stands in the Gaṅgā and worships the Sun. The Sun appears, blazing: "I will give you food for twelve years; the four kinds of food… cooked in your kitchen will be inexhaustible" (3.4.1–3). He cooks with Draupadī. She eats last (3.4.5–7).
-- **Not CE:** the copper vessel (*0021). There is no vessel word in the whole CE Vana.
+- **Not CE:** the copper vessel (*0021). There is no vessel word in the whole CE Vana. Also "in the fourteenth year you will regain your kingdom" (*0022); the long hymn (App. I No. 1); Dhaumya's eight-syllable mantra (*0015).
+- **Notes from the screenplay (22 Dec):**
+  - Three scenes, 3:00. 11 spoken lines, 54 pādas checked. No [BRIDGE].
+  - The citizens speak first, at the gate (3.1.15, 18); the brāhmaṇas next morning, at the banyan (3.2.5). The old production mixed them.
+  - The Sun gives food "for seven and five years" (3.4.2): the line keeps the CE's words.
+  - Draupadī: DRP_C at the gate and the banyan (the same day as A36, 2.71.18); DRP_D from the kitchen [DESIGN]. Open for the Captain.
+  - The 108 names and the night's Vedic sound are wordless music.
+  - Production `P2C01`: old S04–S05 (3:15, all paraphrase) become S04–S06 (3:00). The chapter is now ≈0:00 – 18:50.
+- **Screenplay:** `../03_Screenplays/1B/B02_Vardhaman_Dwar.md` (v1, 22 Dec).
 
 **B03 · Hāstinapura: "kill them"; the thigh curse (0:06–0:10)**
 - **See and lines:**

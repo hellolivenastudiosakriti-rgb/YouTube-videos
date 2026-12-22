@@ -7,8 +7,8 @@ Source: `01_Cast_and_Look_Bible.md` · generator: `tools/mbx.py census`
 |---|---|---|---|---|
 | Named characters / beings (on screen) | 91 | 63 | 77 | **146** |
 | …of which speaking (own voice ID) | 69 | 50 | 41 | **103** |
-| Looks (age + costume states) | 151 | 91 | 99 | **266** |
-| **Reference sheets to make** (group sheet = 1) | 143 | 87 | 93 | **249** |
+| Looks (age + costume states) | 151 | 92 | 99 | **266** |
+| **Reference sheets to make** (group sheet = 1) | 143 | 88 | 93 | **249** |
 | VFX design boards (no face sheet) | 1 | 2 | 0 | **2** |
 | Extras crowd-type sheets | 28 | 21 | 20 | **40** |
 | Creature / animal / emblem sheets | 23 | 10 | 18 | **35** |
@@ -23,7 +23,7 @@ Source: `01_Cast_and_Look_Bible.md` · generator: `tools/mbx.py census`
 | Part | New character sheets | Carried over from earlier parts |
 |---|---|---|
 | भाग १ — प्रतिज्ञा और सभा | **143** | 0 |
-| भाग २ — वन और शंख | **58** | 29 |
+| भाग २ — वन और शंख | **58** | 30 |
 | भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | **48** | 45 |
 
 Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supporting (full sheet) · **T3** cameo (single sheet or group sheet).
@@ -126,7 +126,7 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T3 | `CH_VARUNA` | वरुण | `VRN_A` | — |
 | T3 | `CH_DARUKA` | दारुक | `DRK_A` | — |
 
-### भाग २ — वन और शंख — 63 characters · 91 looks · 87 sheets
+### भाग २ — वन और शंख — 63 characters · 92 looks · 88 sheets
 
 | Tier | CHAR | नाम | Looks in this part | Voice |
 |---|---|---|---|---|
@@ -134,7 +134,7 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T1 | `CH_KRISHNA` | कृष्ण वासुदेव | `KRS_B` · `KRS_C` | VOX_13 |
 | T1 | `CH_ARJUNA` | अर्जुन | `ARJ_E` · `ARJ_F` · `ARJ_G` · `ARJ_H` · `ARJ_I` | VOX_07 |
 | T1 | `CH_KARNA` | कर्ण (वसुषेण, वैकर्तन) | `KRN_C` · `KRN_D` | VOX_09 |
-| T1 | `CH_DRAUPADI` | द्रौपदी (कृष्णा, याज्ञसेनी) | `DRP_D` · `DRP_E` · `DRP_F` | VOX_12 |
+| T1 | `CH_DRAUPADI` | द्रौपदी (कृष्णा, याज्ञसेनी) | `DRP_C` · `DRP_D` · `DRP_E` · `DRP_F` | VOX_12 |
 | T1 | `CH_YUDHISHTHIRA` | युधिष्ठिर | `YUD_E` · `YUD_F` · `YUD_G` · `YUD_H` | VOX_05 |
 | T1 | `CH_BHIMA` | भीम (वृकोदर) | `BHM_E` · `BHM_F` · `BHM_G` · `BHM_H` | VOX_06 |
 | T1 | `CH_NAKULA` | नकुल | `NAK_E` · `NAK_F` · `NAK_G` · `NAK_H` | VOX_08N |
@@ -450,7 +450,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: dark-skinned woman with a blue-lotus hue (śyāmā), very large long eyes shaped like lotus petals, strong dark brows, full lips, high forehead, extremely long black curling hair reaching the knees; hair in a heavy coiled braid with flowers, indigo-and-gold wild silk, gold ornaments, gold hair ornament at the parting. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; fair skin, straight hair, sindoor, modern sari drape.
 ```
-**DRP_C · Ekavastrā (Sabhā) · age ~35 · P1**
+**DRP_C · Ekavastrā (Sabhā) · age ~35 · P1, P2**
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: dark-skinned woman with a blue-lotus hue (śyāmā), very large long eyes shaped like lotus petals, strong dark brows, full lips, high forehead, extremely long black curling hair reaching the knees; one plain cotton garment (she is in her period), hair loose and dishevelled from being dragged, no ornaments, red-rimmed furious eyes; at the departure the garment wet and blood-stained. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; fair skin, straight hair, sindoor, modern sari drape.

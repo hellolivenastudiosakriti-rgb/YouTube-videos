@@ -1,4 +1,4 @@
-# P2C01 · किर्मीर — भाग २, अध्याय १ (≈0:00 – 19:05)
+# P2C01 · किर्मीर — भाग २, अध्याय १ (≈0:00 – 18:50)
 **Logline:** Van ki pehli raat ek rākṣas raasta rokta hai. Sūrya bhojan ka vardaan deta hai. Hastinapura mein Vidura nikaala jaata hai aur Duryodhana apni jaangh par haath maar kar ek aur shaap kama leta hai. Aur van mein Kṛṣṇa aate hain — Draupadī ke aansuon ke saamne ek vachan dene.
 **Chapter hook (end):** Dvaitavana ki shaam — Draupadī Yudhiṣṭhira ki or mudti hai: *"tumhe krodh kyon nahi aata?"*
 
@@ -71,50 +71,84 @@
 
 ---
 
-## P2C01S04 · EXT. GAṄGĀ AT THE FOREST EDGE — DAWN · ⏱ 1:30
-- **LOC:** LOC_GANGA_EXILE (dawn)
-- **CAST:** YUD_E, DHM_A, X_CITIZEN, X_BRAHMIN
-- **CE:** 3.1–3.3 (108 names of Sūrya 3.3.15–30)
-- **HOOK:** Raja ke paas khilane ko kuchh nahi — aur peechhe-peechhe aaye log lautne ko taiyaar nahi.
-- **MUSIC:** MUS_P2C01_C (begins under the chant)
+## P2C01S04 · EXT. HASTINAPURA — THE VARDHAMĀNA GATE — DAY — "WHERE WILL YOU GO?" · ⏱ 1:00
+- **LOC:** LOC_HASTINAPURA_CITY (the Vardhamāna gate; day)
+- **CAST:** YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_C, DHM_A, X_SERVANT, X_CITIZEN
+- **CE:** 3.1.8–38 (the gate, north, armed, with Kṛṣṇā 3.1.9; Indrasena and ~14 servants 3.1.10; the citizens 3.1.11–30; Yudhiṣṭhira 3.1.31–36; "हा राजन्!" 3.1.37. Deerskins 2.68.1; Draupadī's one garment 2.71.18, the same day as `P1C07` S32. NOT CE: *0004–*0006)
+- **HOOK:** Nagar ke log: "यह सारी धरती नहीं रही, जहाँ दुर्योधन राजा है…"
+- **MUSIC:** MUS_P2C01_C (the gate: a wail rising under the crowd)
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8×2 | ING | X_CITIZEN, X_BRAHMIN, YUD_E | wide | citizens who followed them out refuse to go back; brahmins insist on staying | L01 | crowd |
-| 02 | 8 | F2V | YUD_E | MCU, alone by the water | — | L02 | river |
-| 03 | 8×2 | F2V | DHM_A, YUD_E | two-shot | Dhaumya teaches him the names of the Sun | L03 | — |
+| 01 | 4 | T2V | — | low angle: the great Vardhamāna gate of Hāstinapura opening onto the northern road | (3.1.9) | — | gate timbers |
+| 02 | 8 | ING | YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_C, DHM_A | wide, tracking: five men in deerskin wraps, armed, a woman in a single garment, the priest ahead, facing north | (3.1.9; 2.68.1; 2.71.18) | — | MUS_P2C01_C |
+| 03 | 4 | ING | X_SERVANT | MS: Indrasena and about fourteen servants follow on swift chariots, the women with them | (3.1.10) | — | SFX_CHARIOT_ROLL |
+| 04 | 5×2 | ING | X_CITIZEN | crowd MS: townsfolk gather, blaming the elders; one man shouts | (3.1.11–14) | L01 | crowd |
+| 05 | 8 | ING | X_CITIZEN, YUD_E | wide: the crowd follows and surrounds them, palms joined | (3.1.17–30) | L02 | — |
+| 06 | 8×3 | F2V | YUD_E | MCU: Yudhiṣṭhira turns back to them, steady | (3.1.31–35) | L03 | — |
+| 07 | 2 | ING | X_CITIZEN | wide: the wail; the crowd turns back unwilling, toward the gate | (3.1.36–38) | L04 | wail |
 
 **DIALOGUE**
-- L01 · X_BRAHMIN · VOX_CROWD · [many] हम आपके साथ रहेंगे, धर्मराज! लौटने को मत कहिए! {CE 3.1.20–40}
-- L02 · YUD_E · VOX_05 · [low, pleading] हमारा सब कुछ छिन गया — राज्य भी, लक्ष्मी भी। हम फल-मूल खाकर वन जाएँगे… वन साँपों और हिंसक पशुओं से भरा है — वहाँ आपको कष्ट ही होगा। {CE 3.2.2–3}
-- L03 · DHM_A · VOX_35 · [calm] सब प्राणी सूर्य के अन्न से जीते हैं, राजन्। उसकी शरण लो — ये एक सौ आठ नाम जपो। {CE 3.3.1–30}
+- L01 · X_CITIZEN · VOX_CROWD · [one voice, bitter, loud] यह सारी धरती नहीं रही, जहाँ दुर्योधन राजा है। अच्छा है, हम सब वहीं चलें, जहाँ पांडव जा रहे हैं। {CE 3.1.15}
+- L02 · X_CITIZEN · VOX_CROWD · [many, palms joined] कहाँ जाओगे, तुम्हारा कल्याण हो, हम दुखियों को छोड़कर? जहाँ तुम जाओगे, हम भी पीछे चलेंगे। {CE 3.1.18}
+- L03 · YUD_E · VOX_05 · [steady, gentle, holding back grief] भीष्म पितामह, राजा, विदुर, मेरी माता, और नागसाह्वय में मेरे अधिकतर सुहृद्: शोक और संताप से व्याकुल उन सबकी, हमारा हित चाहकर, तुम सब मिलकर यत्न से रक्षा करना। बहुत दूर आ गए हो, लौट जाओ; फिर मिलने की शपथ है तुम्हें। मेरे स्वजन तुम्हारे पास धरोहर हैं; उन पर स्नेह रखना। {CE 3.1.33–35}
+- L04 · X_CITIZEN · VOX_CROWD · [many, a wail] हा राजन्! {CE 3.1.37cd}
 
 ---
 
-## P2C01S05 · EXT. RIVER — SUNRISE — THE BOON · ⏱ 1:45
-- **LOC:** LOC_GANGA_EXILE (molten-gold sunrise)
-- **CAST:** YUD_E, SUR_A, DHM_A, BHM_E, ARJ_E, DRP_D
-- **CE:** 3.4.1–5 (twelve years = "sapta pañca ca"; the Pāṇḍava cooks with Draupadī 3.4.5; NOT CE: copper akṣayapātra *21)
+## P2C01S05 · EXT. GAṄGĀ BANK — THE BANYAN PRAMĀṆA — DAY'S END TO DAWN — WATER ALONE · ⏱ 0:50
+- **LOC:** LOC_GANGA_EXILE (the great banyan Pramāṇa on the Jāhnavī bank; day's end, night, dawn)
+- **CAST:** YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_C, DHM_A, X_BRAHMIN
+- **CE:** 3.1.39–3.2.79 (the banyan; the night on water alone 3.1.39–40; the brāhmaṇas, with and without fires 3.1.41–43; "all we had is taken" 3.2.2; "the way that is yours" 3.2.5; Śaunaka 3.2.14–48, 60–79 (OTT); "grass, ground, water and kind speech" 3.2.52. NOT CE: *0005–*0012)
+- **HOOK:** Pehli raat — sirf paani. Aur brāhmaṇ lautne se mana karte hain.
+- **MUSIC:** MUS_P2C01_C (the night: wordless Vedic voices)
+- **AMB:** SFX_RIVER_GANGA, SFX_AMB_FOREST_NIGHT
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | T2V | — | wide, day's end: the chariots reach a vast banyan on the Gaṅgā bank | (3.1.39) | — | SFX_RIVER_GANGA |
+| 02 | 4 | ING | YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_C | MS: they touch the pure water; nothing else; they sit under the banyan | (3.1.40) | — | — |
+| 03 | 6 | ING | X_BRAHMIN, DHM_A, YUD_E | night: the brāhmaṇas' fires lit around the king; voices sweet as swans | (3.1.41–43) | — | wordless Vedic voices |
+| 04 | 6×2 | ING | YUD_E, X_BRAHMIN | dawn: the brāhmaṇas stand in front of him | (3.2.1) | L01 | — |
+| 05 | 6×2 | ING | X_BRAHMIN | MS, a few of them together | (3.2.3–6) | L02 | — |
+| 06 | 4 | ING | YUD_E, X_BRAHMIN | he sits down on the ground; an elder brāhmaṇa (Śaunaka) speaks to him | (3.2.7–48) | — | — |
+| 07 | 8 | F2V | YUD_E | CU, low | (3.2.49–79) | L03 | — |
+
+**DIALOGUE**
+- L01 · YUD_E · VOX_05 · [quiet, at dawn] हमारा सब कुछ हर लिया गया, राज्य हर लिया गया, श्री हर ली गई। फल, मूल और मांस खाकर हम दुखी होकर वन जाएँगे। {CE 3.2.2}
+- L02 · X_BRAHMIN · VOX_CROWD · [a few voices together, firm] जो गति आपकी है, राजन्, वहीं हम भी जाने को तैयार हैं। हम भक्तों को, जो सच्चा धर्म देखते हैं, आप छोड़ नहीं सकते। {CE 3.2.5}
+- L03 · YUD_E · VOX_05 · [low, almost to himself] तिनके, धरती, जल, और चौथी, मीठी सच्ची वाणी: सज्जनों के घरों में ये कभी नहीं टूटते। {CE 3.2.52}
+
+---
+
+## P2C01S06 · EXT. GAṄGĀ — SUNRISE — THE SUN'S FOOD · ⏱ 1:10
+- **LOC:** LOC_GANGA_EXILE (sunrise)
+- **CAST:** YUD_E, DHM_A, SUR_A, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D, X_BRAHMIN
+- **CE:** 3.3.1–14, 18–33; 3.4.1–10 (Yudhiṣṭhira to Dhaumya 3.3.3; "food is made of the Sun" 3.3.9; the worship in the Gaṅgā 3.3.14; the 108 names 3.3.18–28, wordless; the Sun "blazing like fire" 3.4.1; "seven and five years… inexhaustible" 3.4.2–3; the kitchen; Pārṣatī eats last 3.4.7; to Kāmyaka 3.4.10. NOT CE: the copper vessel *0021; "in the fourteenth year" *0022; App. I No. 1)
+- **HOOK:** "…मैं तुम्हें सात और पाँच वर्ष अन्न दूँगा…" — sooraj khud saamne.
 - **MUSIC:** MUS_P2C01_C (THM_DHARMA into the sunrise swell)
 - **SFX:** SFX_SUN_BLAZE
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | F2V | YUD_E | MS, waist-deep, chanting | — | — | chant |
-| 02 | 8 | T2V | — | wide, STY_DIVINE | the sunrise intensifies past natural brightness; the water turns molten gold | — | SFX_SUN_BLAZE |
-| 03 | 8 | ING | SUR_A, YUD_E | a human-shaped blaze stands on the water | — | — | — |
-| 04 | 8×2 | F2V | SUR_A | inside the light, features only at the edges | the boon | L01–L02 | — |
-| 05 | 8 | ING | YUD_E, DHM_A, BHM_E, ARJ_E | MS | he comes out of the water, touches Dhaumya's feet, embraces his brothers | — | — |
-| 06 | 8 | ING | YUD_E, DRP_D | night, a clay kitchen | Yudhiṣṭhira and Draupadī prepare food together — and the pot never runs out | L03 | fire crackle |
+| 01 | 5×2 | ING | YUD_E, DHM_A, BHM_E, ARJ_E | two-shot by the river, the brothers behind | (3.3.1–3) | L01 | river |
+| 02 | 6×2 | F2V | DHM_A | MCU: he thinks a moment, then speaks | (3.3.4–12) | L02 | — |
+| 03 | 8 | ING | YUD_E | MS, waist-deep in the Gaṅgā at sunrise: flowers and offerings, breath held | (3.3.13–30) | — | wordless names (music) |
+| 04 | 6 | T2V | — | wide: the sunrise grows past natural brightness; a shape blazing like fire on the water | (3.4.1) | — | SFX_SUN_BLAZE |
+| 05 | 6×3 | ING | SUR_A, YUD_E | inside the light, features only at the edges; the king below | (3.4.2–3) | L03 | — |
+| 06 | 6 | ING | YUD_E, DHM_A, BHM_E, ARJ_E, NAK_E, SAH_E | he comes out of the water, takes Dhaumya's feet, embraces his brothers | (3.4.3ef–4) | — | — |
+| 07 | 4 | ING | YUD_E, DRP_D, X_BRAHMIN | the kitchen: they cook; the forest food grows; brāhmaṇas, then brothers, then he eats | (3.4.5–7) | — | fire |
+| 08 | 6 | ING | DRP_D | MCU: Draupadī eats last | (3.4.7ef) | L04 | — |
 
 **DIALOGUE**
-- L01 · VO (Sūrya) · VOX_42 · [radiant, fatherly] राजन्, तुम्हें जो चाहिए, सब मिलेगा। बारह वर्ष तक मैं तुम्हें अन्न दूँगा। {CE 3.4.2}
-- L02 · VO (Sūrya) · VOX_42 · फल, मूल, मांस, शाक — जो भी तुम्हारी रसोई में पकेगा — चारों प्रकार का भोजन अक्षय रहेगा। {CE 3.4.3}
-- L03 · VAI_A (V.O.) · VOX_00 · द्रौपदी के साथ रसोई में जाकर पांडव ने भोजन बनाया — और वह अन्न कभी घटा नहीं। {CE 3.4.5}
+- L01 · YUD_E · VOX_05 · [to his priest, helpless] न इन्हें छोड़ सकता हूँ, न देने की शक्ति मेरे पास है। यहाँ मैं क्या करूँ? भगवन्, आप बताइए। {CE 3.3.3}
+- L02 · DHM_A · VOX_35 · [calm] इस प्रकार अन्न सूर्यमय है, प्राणियों के प्राणों को धारण करने वाला। ये सब प्राणियों के पिता हैं; इसलिए उन्हीं की शरण जाओ। {CE 3.3.9}
+- L03 · SUR_A · VOX_42 · [radiant, fatherly] जो कुछ तुम चाहते हो, राजन्, वह सब तुम पाओगे। मैं तुम्हें सात और पाँच वर्ष अन्न दूँगा। फल, मूल, मांस, शाक: तुम्हारी रसोई में जो पकेगा, वह चार प्रकार का अन्न अक्षय होगा; और तरह-तरह का धन भी तुम्हारा। {CE 3.4.2–3}
+- L04 · VAI_A (V.O.) · VOX_00 · [soft] युधिष्ठिर को खिलाकर, बचा हुआ पार्षती खाती हैं। {CE 3.4.7ef}
 
 ---
 
-## P2C01S06 · INT. HASTINAPURA — VIDURA SENT AWAY · ⏱ 1:30
+## P2C01S07 · INT. HASTINAPURA — VIDURA SENT AWAY · ⏱ 1:30
 - **LOC:** LOC_HASTINAPURA_CHAMBERS (day)
 - **CAST:** VID_B, DHR_C
 - **CE:** 3.5 (dismissal 3.5.19)
@@ -134,7 +168,7 @@
 
 ---
 
-## P2C01S07 · EXT. KĀMYAKA / INT. HASTINAPURA — VIDURA RETURNS · ⏱ 1:15
+## P2C01S08 · EXT. KĀMYAKA / INT. HASTINAPURA — VIDURA RETURNS · ⏱ 1:15
 - **LOC:** LOC_KAMYAKA (day), LOC_HASTINAPURA_CHAMBERS (night)
 - **CAST:** VID_B, YUD_E, BHM_E, ARJ_E, DHR_C, SNJ_A
 - **CE:** 3.6–3.7 (Sañjaya sent 3.7.7)
@@ -152,7 +186,7 @@
 
 ---
 
-## P2C01S08 · INT. DHṚTARĀṢṬRA'S HALL — MAITREYA'S CURSE · ⏱ 1:45
+## P2C01S09 · INT. DHṚTARĀṢṬRA'S HALL — MAITREYA'S CURSE · ⏱ 1:45
 - **LOC:** LOC_HASTINAPURA_COURT (day)
 - **CAST:** MTY_A, DUR_D, DHR_C, KRN_C, SHK_B, X_COURTIER
 - **CE:** 3.10–3.11 (3.11.27–34)
@@ -174,7 +208,7 @@
 
 ---
 
-## P2C01S09 · EXT. KĀMYAKA FOREST — RAIN NIGHT — KIRMĪRA · ⏱ 2:15
+## P2C01S10 · EXT. KĀMYAKA FOREST — RAIN NIGHT — KIRMĪRA · ⏱ 2:15
 - **LOC:** LOC_KAMYAKA (rain-black night)
 - **CAST:** KRM_A, BHM_E, YUD_E, ARJ_E, NAK_E, SAH_E, DRP_D, DHM_A, X_BRAHMIN
 - **CE:** 3.11–3.12 (Kirmīra names himself 3.12.22, 30–32). **Placeholder for B04:** moved here from the old cold open (B01 is now the śamī); its lines, its "rain-black night" and the CREATIVE line L04 are checked when B04 is written.
@@ -201,7 +235,7 @@
 
 ---
 
-## P2C01S10 · EXT. KĀMYAKA — DAY — KṚṢṆA AND DRAUPADĪ · ⏱ 3:00
+## P2C01S11 · EXT. KĀMYAKA — DAY — KṚṢṆA AND DRAUPADĪ · ⏱ 3:00
 - **LOC:** LOC_KAMYAKA (day)
 - **CAST:** KRS_B, DRP_D, YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, X_YADAVA
 - **CE:** 3.13 (Draupadī 3.13.110–113; Kṛṣṇa's vow 3.13.114–117)
@@ -227,7 +261,7 @@
 
 ---
 
-## P2C01S11 · FLASHBACK — SAUBHA, THE FLYING IRON CITY · ⏱ 2:30
+## P2C01S12 · FLASHBACK — SAUBHA, THE FLYING IRON CITY · ⏱ 2:30
 - **LOC:** LOC_SAUBHA (day), LOC_DVARAKA_CITY (siege)
 - **CAST:** KRS_B, SLV_A, X_YADAVA, X_DANAVA
 - **CE:** 3.14–3.23 ("I would have come uninvited" 3.14.1–3)
@@ -251,7 +285,7 @@
 
 ---
 
-## P2C01S12 · EXT. DVAITAVANA LAKE — EVENING (CHAPTER HOOK) · ⏱ 0:35
+## P2C01S13 · EXT. DVAITAVANA LAKE — EVENING (CHAPTER HOOK) · ⏱ 0:35
 - **LOC:** LOC_DVAITAVANA (evening)
 - **CAST:** DRP_D, YUD_E
 - **CE:** 3.28.1–3
@@ -268,5 +302,6 @@
 
 ---
 ### P2C01 — NOT-CE guardrails
+* **Dwaar, pehli raat, Sūrya (S04–S06):** saari lines CE ki (3.1–3.4, B02 screenplay). Pehle nagar ke log (3.1), phir brāhmaṇ (3.2): mila kar nahi. Taambe ka bartan (*0021) nahi, koi chamakta paatra nahi: vardaan rasoi ke anna ka hai (3.4.3). "Chaudahve varsh raajya" (*0022) nahi. "Saat aur paanch varsh" (3.4.2), "bārah" nahi. 108 naam shabdheen sangeet. Draupadī dwaar aur raat mein DRP_C (wahi din, 2.71.18), rasoi se DRP_D [DESIGN].
 * **Cold open, śamī (S01–S03):** saari lines CE ki (4.5, B01 screenplay); yeh B26 (`P2C05` śamī) ka hissa hai: ek baar shoot, do baar istemaal. Chehre nahi. Ped par **Nakula** chadhte hain (4.5.25), Sahadeva nahi (*0159, *0175). Ek asli shav (4.5.27), haddiyon ka putla nahi (*0153). "Gāṇḍīva sab jaante hain" (*0148) aur śamī ki pooja (App. I No. 2) nahi. Purana sarpasattra frame (CREATIVE) aur "भाग २: वन और शंख" title hata diye; naya title "अज्ञातवास" aur "बारह वर्ष पहले" [DESIGN].
 * Sūrya ka diya tāmbe ka "akṣaya-pātra" bartan (*21) — nahi; sirf vardaan + rasoi · Kirmīra ko "pashu ki tarah" maarne ka dhyaan — gore nahi, chehre aur aawaz · Saubha ke Śālva ka close-up nahi (CE mein yeh Ambā wala hi "Saubhapati" hai ya nahi, bahas hai).
