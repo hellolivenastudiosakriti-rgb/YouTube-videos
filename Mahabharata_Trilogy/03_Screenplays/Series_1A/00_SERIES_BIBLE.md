@@ -46,6 +46,21 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | DVD_B | CH_DEVADUTA | The messenger of the gods, "walker of the sky" (1.9.9) | ageless | a pale figure above the treetops whose feet never touch the ground, plain white, no wings [DESIGN] | S03 |
 | SPD_A | CH_SAHASRAPAT | The ṛṣi Sahasrapāt, freed (1.10.7; 1.11.11) | ~75 | thin, supple, laughing eyes, hair like dry grass, bark cloth [DESIGN] | S03 |
 | KHG_A | CH_KHAGAMA | His boyhood friend Khagama (1.11.1) | ~12 | a grave thin boy at his fire, sharp eyebrows [DESIGN] | S03 |
+| JRT_A | CH_JARATKARU | Jaratkāru, best of the Yāyāvaras (1.13.10) | ~55 | dried thin by tapas, hollow cheeks, burning eyes, matted hair to the waist, a torn bark cloth, one water-pot | S04, S06 |
+| VSK_A | CH_VASUKI | Vāsuki, king of the nāgas, in a man's form (1.13.31) | ageless, ~45 | tall, green-gold skin that catches light like scales, a jewel on the brow, dark green silk, a worried elder brother's eyes [DESIGN] | S04, S06, S07 |
+| JKN_A | CH_JARATKARU_NAGI | His sister Jaratkāru (1.13.34) | ageless, ~20 → 35 | slender, very quiet, green-gold skin, unbound straight black hair, white silk with a green edge [DESIGN] | S04, S06, S07 |
+| KSY_A | CH_KASHYAPA | Kaśyapa, "like a Prajāpati" (1.14.6) | ageless, ~60 | large calm man, white-brown beard, bark cloth over white cotton, eyes that already know [DESIGN] | S04, S05 |
+| KDR_A | CH_KADRU | Kadrū, mother of the nāgas (1.14.5–8) | ageless, ~30 | sharp beautiful face, black silk with a silver sheen like scales, silver snakes as armlets, quick hands [DESIGN] | S04, S05, S06 |
+| VNT_A | CH_VINATA | Vinatā, mother of Aruṇa and Garuḍa (1.14.5–8) | ageless, ~28 | open soft face, saffron and white, feathers of gold in her hair; as a slave (S05) undyed cotton and no gold [DESIGN] | S04, S05 |
+| ARU_A | CH_ARUNA | Aruṇa, formed only in the upper half (1.14.16) | ageless youth | a red-gold young man from the waist up; below, only red light that thins into nothing | S04, S05 |
+| NRY_A | CH_NARAYANA | Nārāyaṇa, Viṣṇu (1.15.11) | ageless | the film's Kṛṣṇa face, older than time and very still, deep blue-dark skin, yellow silk, later the Kaustubha on his breast (1.16.35) [DESIGN] | S04, S05, S08 |
+| NRY_B | CH_NARAYANA | The wondrous woman's form (1.16.39) | ageless | a tall still woman wrapped in moon-white silk from head to foot, only her eyes seen; no dance | S04 |
+| NRA_A | CH_NARA | Nara, with the divine bow (1.17.19, 27) | ageless | the film's Arjuna face, plain white, a diadem, a bow of light [DESIGN] | S04 |
+| SMA_A | CH_SOMA | Soma, the moon, risen from the sea (1.16.33) | ageless youth | a pale young god with cool silver light under the skin, wet hair | S04, S13 |
+| SRI_A | CH_SHRI | Śrī, "clad in white" (1.16.34) | ageless | white silk, gold skin, a lotus; she looks at no one but Nārāyaṇa [DESIGN] | S04 |
+| SRD_A | CH_SURA | The goddess Surā (1.16.34) | ageless | amber silk, heavy-lidded, smiling at both sides alike [DESIGN] | S04 |
+| DHV_A | CH_DHANVANTARI | Dhanvantari with the white kamaṇḍalu (1.16.37) | ageless | a grave young physician-god, dark skin, white cloth still running with water [DESIGN] | S04 |
+| RHU_A | CH_RAHU | The dānava Rāhu in a god's form (1.17.4) | ageless | a handsome god's face over one that is not; his shadow falls the wrong way [DESIGN] | S04, S05 |
 
 ## 3. New places
 
@@ -59,6 +74,12 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | LOC_BHRIGU_ASHRAMA | Bhṛgu's hermitage (1.5.13) | a large leaf hut and a separate fire-hall under tall trees, river mist at dawn, wild fruit on a leaf plate [DESIGN] | S03 |
 | LOC_STHULAKESHA_ASHRAMA | Sthūlakeśa's hermitage by a river (1.8.6–9) | huts on a grassy river bank, flowering creepers, a play-ground worn into the grass [DESIGN] | S03 |
 | LOC_RURU_FOREST | The deep forest (1.9.1, 20) | dense old forest, fallen leaves, one pool; the same place at night with the messenger and by day with the ḍuṇḍubha [DESIGN] | S03 |
+| LOC_ANCESTOR_PIT | The great pit where the forefathers hang (1.13.11) | a round dry shaft in empty scrubland; one tuft of vīraṇa grass on its lip; no floor to be seen | S04, S06 |
+| LOC_JARATKARU_FOREST | The forest where he calls three times (1.13.30) | thin, thorny, grey forest; behind Vāsuki it is suddenly green [DESIGN] | S04, S06 |
+| LOC_KASHYAPA_HOUSE | The house of Kaśyapa's wives in the age of the gods (1.14.5) | a wide white-stone court, two verandas facing each other, a room of steaming jars, a window to the east [DESIGN] | S04, S05 |
+| LOC_MERU | Mount Meru (1.15.5–9) | gold-lit peaks above the clouds, glowing herbs, a high terrace of raw jewels | S04, S05 |
+| LOC_CHURNED_SEA | The ocean that is churned, and its salt shore (1.15.12; 1.17.10) | a round blue sea under open sky; it turns white, then gold (1.16.27); the battle on a beach of black sand [DESIGN] | S04 |
+| LOC_SISTERS_SHORE | The ocean the sisters cross (1.19–1.20) | endless sea at sunrise, huge slow shapes below the surface, a far white strand where the horse stands | S04, S05 |
 
 ## 4. New extras and creatures
 
@@ -73,6 +94,12 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | CR_HORSE_AGNI | The horse that is Agni (1.3.170, 173): huge, smoke-dark, embers under the skin | S02 |
 | CR_BOAR_PULOMA | The rākṣasa as a boar, swift as thought and wind (1.6.1): black, house-high, the old gold still on its tusks | S03 |
 | CR_DUNDUBHA | The old ḍuṇḍubha, a harmless water-snake (1.9.20): thin, brown, dull-eyed, moving stiffly; he speaks | S03 |
+| X_YAYAVARA_PITRS | The forefathers of Jaratkāru (1.13.11–16): five or six very thin old ṛṣis hanging head down, white hair falling into the dark | S04, S06 |
+| CR_ANANTA | The nāga Ananta, "of great strength" (1.16.6–7): white, thousand-hooded, longer than the mountain | S04, S06 |
+| CR_VASUKI_ROPE | Vāsuki as the churning-rope (1.16.12): a green-gold serpent wound three times round Mandara, smoke and flame at the mouth | S04 |
+| CR_AKUPARA | Akūpāra, king of tortoises (1.16.10): an island with slow, kind eyes | S04 |
+| CR_UCCHAIHSHRAVAS | The horse born of the churning (1.15.1–3): pure white, sea-foam mane, never quite still; the tail is kept out of clear sight till S05 | S04, S05 |
+| CR_KADRU_SONS | Kadrū's thousand nāga sons (1.14.8; 1.18.6): young snakes, every colour, one common movement | S04, S05, S06 |
 
 ## 5. The episodes
 
@@ -83,3 +110,4 @@ Built from `src/` by `tools/build_series.py`. The verse range is every verse of 
 | S01 | नैमिष | 1.1–1.2 | 38:45 |
 | S02 | उत्तंक | 1.3 | 27:50 |
 | S03 | पौलोम | 1.4–1.12 | 23:45 |
+| S04 | अमृत | 1.13–1.19 | 24:40 |
