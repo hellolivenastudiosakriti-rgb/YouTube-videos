@@ -62,6 +62,7 @@ Before every scene ask: does this face know it yet?
 | the Pāṇḍavas live | Vidura; Kṛṣṇa guesses at the svayaṃvara (1.180–1.181) | 1.137; 1.180 | everybody else | 1.192 |
 | how Bhīṣma can be made to fall | Śikhaṇḍin's story: Bhīṣma knows it (5.189–5.193) | — | in 1A and 1B nobody speaks of it | Parvas 5–6 |
 | Śakuni's skill | everybody; the CE calls it deceit in the narrator's own words (2.54.7 and on) | 2.44 | Yudhiṣṭhira knows and still plays | 2.53 |
+| the heart of dice (*akṣa-hṛdaya*) | Bṛhadaśva; from now on **Yudhiṣṭhira** (3.78.17) | 3.78.14–17 | nobody at Hāstinapura or in Virāṭa's house is told on screen | he plays as Kaṅka (4.1, 4.6). From B10 on he is never again a helpless hand at a board |
 | Virāṭa's guests | the five, Draupadī, Dhaumya | 4.1–4.5 | Virāṭa, Sudeṣṇā, Uttara (until 4.40), the spies | 4.40; 4.64–4.66 |
 
 ## 4. Wounds, scars and lost things

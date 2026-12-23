@@ -1151,3 +1151,18 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 - `LOC_HASTINAPURA_CHAMBERS`: the blind king's rooms
 - `LOC_HIMALAYA`: Arjuna's five months
 - `LOC_KAMYAKA`: the exile home
+
+## B10 · Nala, told at Kāmyaka · year 43 to 47
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| DRP_D | Draupadi · Vanavāsinī | 39–43 |
+| YUD_E | Yudhishthira · Vanavāsī | 43–47 |
+| BHM_E | Bhima · Vanavāsī | 42–46 |
+| NAK_E | Nakula · Vanavāsī | 40–44 |
+| SAH_E | Sahadeva · Vanavāsī | 40–44 |
+| BRH_A | Brihadashva · — | 70 |
+
+**Places:**
+- `LOC_KAMYAKA`: the exile home
+- `LOC_NALA_SCREENS`: told tale, inlay

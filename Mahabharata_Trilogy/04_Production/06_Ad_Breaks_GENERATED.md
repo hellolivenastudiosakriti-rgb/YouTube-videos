@@ -1,6 +1,6 @@
 # AD BREAKS — AUTO-GENERATED from `05_Scene_Index_GENERATED.md` (`tools/ad_breaks.py`)
 
-**55 breaks in 25 chapters.** Placed by rule; the Brain strengthens any weak hook in the script pass.
+**56 breaks in 25 chapters.** Placed by rule; the Brain strengthens any weak hook in the script pass.
 
 **YouTube facts (checked 5 Dec 2026):**
 - Mid-rolls are possible only on monetized videos of 8 minutes or more. Every chapter qualifies (17:30–32:15).
@@ -82,11 +82,12 @@
 |---|---|---|---|---|
 | 1 | 6:15 | P2C02S07 EXT. HIMĀLAYA — FOUR MONTHS OF TAPAS | Ṛṣi: "…वह दिशाओं को धुएँ से भर रहा है।" Śiva: "मैं उसके मन में स्थित संकल्प को जानता हूँ।" | P2C02S08 EXT. HIMĀLAYA — THE KIRĀTA COMES; MŪKA |
 
-## P2C03 · अमरावती और हनुमान (17:00) — 1 break
+## P2C03 · अमरावती और हनुमान (21:30) — 2 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 9:00 | P2C03S08 EXT. GANDHAMĀDANA PASS — STORM | Pita ek baar yaad karta hai — aur aasmaan mein ek parchhaai. | P2C03S09 EXT. MOUNTAIN MEADOW — THE LOTUS |
+| 1 | 7:05 | P2C03S12 INLAY — "WHERE HAVE YOU GONE, GAMBLER?" | Paason ka raaz milte hi Kali zeher ugalta hua nikalta hai. | P2C03S13 INLAY — A SINGLE STAKE |
+| 2 | 14:30 | P2C03S18 EXT. MOUNTAIN MEADOW — THE LOTUS |  | P2C03S19 EXT. BANANA GROVE — THE TAIL — ELEVATION #2 |
 
 ## P2C04 · अजगर, गंधर्व, जयद्रथ (25:35) — 2 breaks
 

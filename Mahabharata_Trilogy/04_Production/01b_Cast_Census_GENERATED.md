@@ -6,7 +6,7 @@ Source: `01_Cast_and_Look_Bible.md` · generator: `tools/mbx.py census`
 | | भाग १ | भाग २ | भाग ३ | **पूरी त्रयी (unique)** |
 |---|---|---|---|---|
 | Named characters / beings (on screen) | 99 | 77 | 77 | **160** |
-| …of which speaking (own voice ID) | 76 | 53 | 41 | **109** |
+| …of which speaking (own voice ID) | 76 | 55 | 41 | **109** |
 | Looks (age + costume states) | 200 | 124 | 102 | **353** |
 | **Reference sheets to make** (group sheet = 1) | 189 | 116 | 96 | **329** |
 | VFX design boards (no face sheet) | 2 | 2 | 0 | **3** |
@@ -2171,7 +2171,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 
 **BRH_A · — · age ~70 · P2**
 ```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: gentle storyteller-sage; bark cloth. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: gentle storyteller-sage; knows the whole heart of dice; bark cloth. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 </details>

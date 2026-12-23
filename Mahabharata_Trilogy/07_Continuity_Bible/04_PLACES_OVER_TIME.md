@@ -76,7 +76,7 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 
 ---
 
-## 3. Every place of Films 1A and 1B up to B09
+## 3. Every place of Films 1A and 1B up to B10
 
 | PLACE | STATE | WINDOW (CE) | HOW IT LOOKS NOW | NEVER CHANGES |
 |---|---|---|---|---|
@@ -191,6 +191,7 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 | LOC_HASTINAPURA_ROAD | roads of three generations | 1.96 – 5 ; 11 – 15 | the same avenue of trees, taller in each generation [DESIGN] | the milestone stone [DESIGN] |
 | LOC_GANGA_EXILE | the first nights | 3.1 – 3.4 | the great banyan Pramāṇa (3.1.39), fires, brāhmaṇas | the banyan |
 | LOC_KAMYAKA | Kirmīra's night | 3.12 | pitch dark, trees torn | the Sarasvatī bank, the desert edge |
+| LOC_NALA_SCREENS | told tale, inlay | 3.49.38 – 3.78.5 | leather screens, gold and indigo [DESIGN] | the same puppets from first screen to last; in Series S17 too |
 | LOC_KAMYAKA | the exile home | 3.6 – 3.7 ; 3.13 – 3.24 ; 3.37 – 3.90 ; 3.180 – 3.260 | bark huts, one fire-altar; in the later years the altar is higher and the huts are mended [DESIGN] | the same bank |
 | LOC_DVAITAVANA | the lake home | 3.25 – 3.37 ; 3.174 – 3.180 ; 3.227 – 3.243 ; 3.295 – 3.299 | end of the hot season, everything in flower (3.25.17–19); later visits other seasons | the great creeper-hung tree (3.25.24–26), the shape of the lake |
 | LOC_SAUBHA | over the sea | 3.15 – 3.23 | whole; sawn in two; on fire, falling | the shape like Meru's peak |

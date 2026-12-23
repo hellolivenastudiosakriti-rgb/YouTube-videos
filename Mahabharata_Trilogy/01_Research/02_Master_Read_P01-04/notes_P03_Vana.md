@@ -178,7 +178,7 @@ Files read: L1 = `P03_L1_hk.txt` (27,514 lines, every line). L2 = `P03_L2.txt` (
 - The heroes' promise to Draupadī: birds and jackals will eat those who laughed (3.48.31–35).
 
 **3.49 Bhīma's case and Bṛhadaśva:**
-- Bhīma: "a day and night = a year, per the dharma-knowers; the Veda says a year is fulfilled by a kṛcchra — count 13 days as 13 years" (3.49.21–23).
+- Bhīma: "a day and night = a year, per the dharma-knowers; the Veda says a year is fulfilled by a kṛcchra; if the Vedas are your authority, after **one day** let the term of thirteen years be known as completed" (3.49.21–23). (Corrected 23 Dec: an earlier note said "13 days".)
 - The fear that Duryodhana will find them in the unknown year, or call them to dice again, is **App. I No. 7** (not CE).
 - Yudhiṣṭhira: "you will kill Suyodhana with Arjuna after the 13th year; I can't speak untruth" (3.49.26–28).
 - **Bṛhadaśva** arrives. Yudhiṣṭhira: "is there a king more unlucky than me?" Bṛhadaśva introduces Nala.
@@ -207,7 +207,7 @@ Every C and S line of 3.50–3.79, plus the first line of each star and Appendix
 - **3.67–3.68:** Damayantī's verse, sent out with brāhmaṇas: "where did you go, gambler, having cut half my cloth…" (3.67.9). Parṇāda brings back Bāhuka's answer (3.68.8–11). She sends Sudeva to Ṛtuparṇa: "a second svayaṃvara, tomorrow" (3.68.21–23). This is her test.
 - **3.69:** Bāhuka chooses lean Sindhu horses; Vārṣṇeya suspects he is Nala.
 - **3.70:** Ṛtuparṇa counts the vibhītaka's leaves and fruits and Bāhuka verifies the count. Dice-lore is traded for horse-lore (3.70.23–26). **Kali leaves Nala, vomiting Karkoṭaka's poison**, and goes into the vibhītaka tree, which becomes inauspicious; Kali says Damayantī's curse burned him (3.70.27–36).
-- **3.70.9:** The CE gives only "those on the ground exceed by 101, one leaf and one fruit more". The big counts in Ganguli are not CE.
+- **3.70.9–10:** The CE: "those on the ground exceed by 101, one leaf and one fruit more" (3.70.9); then five crores of leaves on the two branches and 2,095 fruits (3.70.10). (Corrected 23 Dec: an earlier note called the big count "not CE".) The variants are *0321–*0327.
 - **3.71–3.72:** The chariot's sound at Kuṇḍina; Damayantī fears she will die. She calls Nala "like a eunuch" (klībavat), i.e. never straying (3.71.14). Keśinī questions Bāhuka; he repeats his answer and weeps.
 - **3.73:** The signs: jars fill at his glance, grass bursts into flame, fire does not burn him, water flows at his will, crushed flowers bloom again (3.73.8–17). The meat he cooks tastes like Nala's (3.73.22). He weeps over the children (3.73.24–27).
 - **3.74:** She meets him in ochre cloth, with matted hair, unwashed (3.74.8). "Who but Nala would leave a sleeping wife?" Nala says he beat Kali by resolve and tapas (3.74.19). Nala: "Kali did it, and your curse burned him"; he challenges her over the "second svayaṃvara".
@@ -1397,7 +1397,7 @@ Ganguli's "SECTION LXXX — Tirtha-yatra Parva" begins at CE 3.79, one adhyāya 
   - *0294: **the death penalty for a repeat suitor** (LXV).
   - *0300: Karkoṭaka's curse, "stay like an immobile thing till Nala carries you".
   - *0320: the horse-curl count (LXXI).
-  - The vibhītaka counts (LXXII): "fifty millions of leaves, 2,095 fruits". These numbers are in no CE line; *0323/*0324 give different figures, so Ganguli is following his own Vulgate here.
+  - The vibhītaka counts (LXXII): "fifty millions of leaves, 2,095 fruits". These numbers are CE: 3.70.10 (five crores of leaves; 2,095 fruits). (Corrected 23 Dec.) *0323/*0324 give different figures.
   - *0332: Kali, "if you do not curse me…".
   - *0333: the vibhītaka becomes impure. The idea is also CE 3.70.36.
   - *0352: Nala gives Puṣkara his share of the kingdom (LXXVIII).

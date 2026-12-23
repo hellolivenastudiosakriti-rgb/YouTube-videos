@@ -145,7 +145,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C03_A | The road of stars; Amarāvatī; Indra's throne (S01) | FLOW | soaring cue through cloud and stars, settling warm at the throne | 0:30 |
 | MUS_P2C03_B | Gandharva music; Lomaśa (S02) | FLOW | diegetic gandharva chamber music: vīṇā, drums, a voice singing sargam | 0:30 |
 | MUS_P2C03_C | Apsaras dance; five years (S01) | FLOW | celestial dance music, anklet rhythm | 0:15 |
-| MUS_P2C03_D | Nala–Damayantī (shadow play) | FLOW | shadow-puppet ensemble, melancholy | 1:30 |
+| MUS_P2C03_D | Nala–Damayantī (shadow play, S08–S13) | FLOW | one unbroken shadow-puppet ensemble: small drum, reed, bells; courtly at the svayaṃvara, thinning to one reed in the forest, a galloping drum for the drive, back to the first dance tune at the single stake | 3:50 |
 | MUS_P2C03_E | Tīrthayātrā tales | FLOW | travelogue montage, changing regions | 2:00 |
 | MUS_P2C03_F | Gandhamādana storm | FLOW | storm cue, Ghaṭotkaca's drums | 2:00 |
 | MUS_P2C03_G | The saugandhika lotus | FLOW | delicate wonder | 1:00 |
@@ -365,6 +365,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | SFX_ARMOUR_FOLEY | Armour movement | EL | bronze-scale armour and leather moving with a walking warrior | 6s LOOP |
 | SFX_DICE_CLACK | The dice (signature) | EL | dice thrown onto a wooden board, a single sharp clack like a gunshot in a silent hall, short reverb | 2s |
 | SFX_DICE_RATTLE | Dice in a palm | EL | dice rattled softly in a cupped hand | 2s |
+| SFX_DICE_BIRDS | The dice as golden birds (3.58.11–15) | EL | a small flock of birds bursting up out of dry grass, their wingbeats clicking like wooden dice in a hand, a cloth snapping in the wind | 4s |
 | SFX_CLOTH_DRAG | Endless cloth | EL | coarse hand-loomed cotton being pulled continuously off a body, long dragging rasp, a man's breathing | 20s LOOP |
 | SFX_CLOTH_PILE | Mountain of cloth | EL | heavy cloth falling and piling softly on a wooden floor | 4s |
 | SFX_BHERI | Funeral bheri | EL | one deep bheri drum hit, dry, long decay | 3s |
@@ -608,6 +609,11 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | VOX_U64 | Kausalyā (Ambālikā, old) | an old queen's cracked cry (1.118.23) | Natural · 0.85 · 0.35 |
 | VOX_U65 | Pāṇḍu | a young king's warm, open baritone; after the curse quieter, lower, never bitter (1.109–1.114) | Natural · 0.85 · 0.3 |
 | VOX_U66 | Ambikā (old) | an old queen's low, tired, steady voice; only "so be it" (1.119.11) | Natural · 0.85 · 0.25 |
+| VOX_U67 | Nala (puppet inlay) | a young king's clear, noble voice, broken in the forest, calm at the last stake (3.59.19; 3.77.5–23) | Natural · 0.85 · 0.3 |
+| VOX_U68 | Damayantī (puppet inlay) | a young queen's warm, brave voice; trembling at the svayaṃvara, proud in rags (3.54.17; 3.62.38; 3.67.9; 3.74.10) | Natural · 0.85 · 0.3 |
+| VOX_U69 | Puṣkara (puppet inlay) | a younger brother's easy, laughing voice with an edge (3.58.2–3) | Natural · 0.85 · 0.35 |
+| VOX_U70 | The dice as golden birds (puppet inlay) | several small bright voices speaking as one, mocking (3.58.15) | Creative · 0.85 · 0.4 |
+| VOX_U71 | Karkoṭaka (puppet inlay) | an old nāga's deep, dry, friendly voice (3.63.13–20) | Natural · 0.85 · 0.25 |
 | VOX_CROWD | Crowd lines ("धिक्!", "भीष्म!", "अर्जुन!") | build from 12 different utility voices, each line generated 3× with slight variation, layered and panned | — |
 
 ---

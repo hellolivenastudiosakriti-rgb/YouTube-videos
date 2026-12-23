@@ -358,10 +358,14 @@ VA-29-04 · Title · TAG · CE ref
 - Film: the CE seed of Kṛṣṇa as charioteer is here, not at Khāṇḍava. B09.6 (3.48.15, 40 spoken).
 
 **VA-03-14 · Bhīma's argument; Bṛhadaśva arrives** · `MAIN` · CE 3.49
-- Lines (CE): Bhīma: "A day and night is a year, say the knowers of dharma; the Veda says a year is fulfilled by a kṛcchra rite — count thirteen days as thirteen years" (3.49.21–23).
+- Lines (CE): Bhīma: "By the fault of your dicing we are all overwhelmed" (3.49.12). "A day and a night equals a year, say the knowers of dharma; the Veda says a year is fulfilled by a hard vow; if the Vedas are your authority, let the thirteen years be known as completed after one day" (3.49.21–23).
 - Lines (CE): Yudhiṣṭhira: "You will kill Suyodhana with Arjuna after the thirteenth year; I cannot speak untruth" (3.49.26–28).
 - Bṛhadaśva arrives. Lines (CE): Yudhiṣṭhira: "Is there a king more unlucky than me?" Bṛhadaśva begins the story of Nala.
 - ⚠ Not CE: the fear that Duryodhana will find them in the hidden year or call them to dice again (App. 7).
+- Lines (CE): Yudhiṣṭhira: "Is there a king on earth more unlucky than I?" (3.49.34). Bṛhadaśva: "I will tell you of a king more wretched than you" (3.49.35–36).
+- Narration (CE): Bṛhadaśva: Vīrasena's son Nala, won by deceit by Puṣkara (3.49.39–40).
+- ⚠ Not CE: the long lament with the fear of a second call to dice (*0203–*0204); App. 7, the spies in the hidden year. The fear is CE only at 3.78.14.
+- Film: B10.1–B10.3.
 
 ---
 
@@ -372,98 +376,128 @@ The whole tale is `EXT`. In the theatrical film it is a mirror for Yudhiṣṭhi
 **VA-04-01 · Nala, Damayantī and the golden swan** · `EXT` · CE 3.50
 - Nala, son of Vīrasena, king of Niṣadha, "fond of dice" (3.50.3). Damayantī, daughter of Bhīma of Vidarbha, born through the sage Damana's boon. A golden swan, caught by Nala, carries the message.
 - ⚠ Not CE: the swans as cursed gandharvas (*0212).
+- Film: B10.3 (seen; no line). Whole in Series S17, with all the cards of this tale.
 
 **VA-04-02 · The gods' messenger** · `EXT` · CE 3.51–3.53
 - Nārada and Parvata tell Indra of the svayaṃvara; the four guardians of the world go. They meet Nala and make him their messenger; he enters her palace invisibly.
 - Lines (CE): Damayantī: "poison, fire, water or the rope", if he spurns her (3.53.4). Her plan: Nala comes with the gods, and she chooses him before them, so that the blame is not his.
 - ⚠ Not CE: App. 8.
+- Film: B10.3 (seen).
 
 **VA-04-03 · Five Nalas** · `EXT` · CE 3.54
 - She sees five identical Nalas and makes a truth-act appeal. The gods show their marks: no sweat, unblinking eyes, unfading garlands, no dust, feet off the ground. Nala has a shadow, a fading garland, dust and sweat, and blinks (3.54.23–24).
 - She garlands him; eight boons, two from each god.
 - ⚠ Not CE: the children's names here (*0229). The CE names Indrasena and Indrasenā at 3.57.21.
+- Lines (CE): Damayantī: "As I chose the Naiṣadha when I heard the swans, by that truth let the gods point him out to me" (3.54.17).
+- Narration (CE): Nala's shadow, withered garland, dust and sweat, blinking (3.54.24).
+- Film: B10.3.
 
 **VA-04-04 · Kali and Dvāpara** · `EXT` · CE 3.55
 - The gods meet Kali and Dvāpara on the road. Kali vows to possess Nala; Dvāpara is to enter the dice.
 - ⚠ Not CE: Kali's description (App. 9).
+- Film: B10.4 (seen).
 
 **VA-04-05 · The game with Puṣkara** · `EXT` · CE 3.56
 - In the twelfth year Kali enters Nala through feet left unwashed before the evening rite (3.56.3). He prompts Puṣkara to play, and Kali himself becomes the die "Vṛṣa" (3.56.6: *kaliś caiva vṛṣo bhūtvā*); Dvāpara was asked to enter the dice (3.55.13).
 - Citizens and ministers wait at the gate; Nala, possessed, says nothing; the play goes on for months (3.56.18).
+- Narration (CE): Kali enters at the unwashed feet (3.56.3); the game goes on for many months (3.56.18).
+- Film: B10.4.
 
 **VA-04-06 · The children sent away** · `EXT` · CE 3.57
 - Through the nurse Bṛhatsenā, Damayantī calls the charioteer Vārṣṇeya, who drives the twins Indrasena and Indrasenā to Kuṇḍina (3.57.21), then goes to Ayodhyā to serve Ṛtuparṇa.
+- Film: B10.4 (seen).
 
 **VA-04-07 · One cloth; the birds take it** · `EXT` · CE 3.58
 - Puṣkara offers to stake Damayantī. Nala, silent, strips off his ornaments and leaves in a single cloth; she follows in one cloth (3.58.6–7). Puṣkara proclaims death for anyone who helps him; three nights on water only.
 - The dice come as golden birds and carry off his cloth (3.58.11–15). He shows her the roads to Vidarbha.
 - Lines (CE): Damayantī: "There is no medicine equal to a wife" (3.58.27–28).
+- Lines (CE): Puṣkara: "Your Damayantī alone is left; let the stake be Damayantī, if you agree" (3.58.3). The birds: "We are the dice; we came to take your cloth" (3.58.15).
+- Film: B10.4–B10.5.
 
 **VA-04-08 · Half a garment** · `EXT` · CE 3.59
 - In a rest-hall he cuts her garment in half with a sword he finds lying there and leaves her. He comes back again and again, "like a swing", pulled away by Kali.
+- Lines (CE): Nala: "She whom neither wind nor sun used to see lies on the ground like one without a protector" (3.59.19).
+- Narration (CE): "like a swing" (3.59.23).
+- Film: B10.5.
 
 **VA-04-09 · The python and the hunter** · `EXT` · CE 3.60
 - Waking alone, she curses whatever being has brought this on Nala, wishing it greater pain (3.60.15–16). This curse later burns Kali (3.70.31, 3.74.17–18).
 - A python seizes her. A hunter frees her, then lusts after her; her curse of chastity kills him (3.60.37–38).
+- Film: B10.6 (seen).
 
 **VA-04-10 · The forest lament; the caravan** · `EXT` · CE 3.61
 - She laments to a tiger, a mountain and the aśoka tree. Ascetics foretell her reunion, then vanish with their hermitage (3.61.87–91).
 - She joins the caravan of Śuci, bound for Subāhu of Cedi (3.61.121–125).
+- Film: B10.6 (seen).
 
 **VA-04-11 · The sairandhrī of Cedi** · `EXT` · CE 3.62
 - Wild elephants trample the caravan at night (3.62.6–10).
 - At Cedi the queen-mother takes her in. She calls herself a sairandhrī (3.62.26) and sets her terms: no leftovers, no washing of feet, no speaking with men; any man who woos her to be punished (3.62.38–39). She becomes the companion of Sunandā.
 - ⚠ Not CE: App. 10, 11, 12; death for a repeat offender (*0294).
-- Film: the direct model for Draupadī's sairandhrī terms in the Virāṭa.
+- Lines (CE): Damayantī: "I will not eat leavings, I will not wash feet, I will not speak with other men" (3.62.38).
+- Film: B10.6; the direct model for Draupadī's sairandhrī terms in the Virāṭa.
 
 **VA-04-12 · Karkoṭaka's bite** · `EXT` · CE 3.63
 - The nāga Karkoṭaka was cursed by an unnamed brahmarṣi (3.63.5). In a forest fire Nala carries him; at the tenth step he bites Nala and Nala's form changes (3.63.11–13).
-- Lines (CE): Karkoṭaka: "Go as Bāhuka to Ṛtuparṇa; give him horse-lore and take dice-lore" (3.63.19–20). A divine garment will restore his form (3.63.22–23).
+- Lines (CE): Karkoṭaka: "I have hidden your form, so that people may not know you" (3.63.13). "Go as Bāhuka to Ṛtuparṇa; give him horse-lore and take dice-lore" (3.63.19–20). A divine garment will restore his form (3.63.22–23).
 - ⚠ Not "Nārada" as the cursing sage (Ganguli).
+- Film: B10.6.
 
 **VA-04-13 · Bāhuka the horse-master** · `EXT` · CE 3.64
 - Bāhuka serves at Ayodhyā as master of horses, on a pay of 10,000, with Vārṣṇeya and Jīvala. His nightly verse: "Where is she now…" (3.64.10).
+- Narration (CE): "So King Naiṣadha lived unrecognised (*ajñātavāsa*) in that king's house" (3.64.19).
+- Film: B10.6.
 
 **VA-04-14 · Found by a mole between her brows** · `EXT` · CE 3.65–3.66
 - The brāhmaṇa Sudeva finds her at Cedi by the mole between her brows (3.66.5–10). The queen-mother is her mother's sister (3.66.12). She goes home to Vidarbha.
+- Film: B10.7 (seen).
 
 **VA-04-15 · The verse and the "second svayaṃvara"** · `EXT` · CE 3.67–3.68
 - Lines (CE): Damayantī's verse, sent out with brāhmaṇas: "Where did you go, gambler, having cut half my cloth…" (3.67.9). Parṇāda brings back Bāhuka's answer (3.68.8–11).
 - She sends Sudeva to Ṛtuparṇa: "a second svayaṃvara, tomorrow" (3.68.21–23). It is her test.
+- Film: B10.7.
 
 **VA-04-16 · The drive; the tree; Kali leaves** · `EXT` · CE 3.69–3.70
 - Bāhuka chooses lean Sindhu horses; Vārṣṇeya suspects he is Nala.
 - Ṛtuparṇa counts the vibhītaka tree's leaves and fruits, and Bāhuka checks the count (3.70.9). Dice-lore is traded for horse-lore (3.70.23–26).
 - Kali leaves Nala, vomiting Karkoṭaka's poison, and goes into the vibhītaka tree, which becomes inauspicious; Kali says Damayantī's curse burned him (3.70.27–36).
-- ⚠ The big leaf counts in Ganguli are not CE; the CE gives only "those on the ground exceed by 101, one leaf and one fruit more" (3.70.9).
+- The CE's count (3.70.9–10): those on the ground exceed by 101; five crores of leaves on the two branches, and 2,095 fruits. (An earlier note here called the big count "not CE"; that was wrong.) ⚠ Not CE: the other counts of *0321–*0327.
+- Narration (CE): Kali comes out, vomiting Karkoṭaka's poison (3.70.27).
+- Film: B10.7.
 
 **VA-04-17 · The signs of Nala** · `EXT` · CE 3.71–3.73
 - The chariot's sound at Kuṇḍina. She calls Nala "like a eunuch" — never straying (3.71.14). Keśinī questions Bāhuka; he repeats his answer and weeps.
 - The signs: jars fill at his glance, grass bursts into flame, fire does not burn him, water flows at his will, crushed flowers bloom again (3.73.8–17). The meat he cooks tastes like Nala's (3.73.22). He weeps over the children (3.73.24–27).
+- Film: B10.7 (seen).
 
 **VA-04-18 · Reunion; the wind speaks** · `EXT` · CE 3.74–3.75
-- She meets him in ochre cloth, with matted hair, unwashed (3.74.8). Lines (CE): "Who but Nala would leave a sleeping wife?" Nala: he beat Kali by resolve and tapas (3.74.19); "Kali did it, and your curse burned him"; he challenges her over the "second svayaṃvara".
+- She meets him in ochre cloth, with matted hair, unwashed (3.74.8). Lines (CE): Damayantī: "Who but Puṇyaśloka Nala would leave an innocent, dear wife, faint with weariness, in a lonely place?" (3.74.10). Nala: he beat Kali by resolve and tapas (3.74.19); "Kali did it, and your curse burned him"; he challenges her over the "second svayaṃvara".
 - She swears by Wind, Sun and Moon. Lines (CE): Vāyu, from the sky: she is without sin; we guarded her for three years (3.75.11–12).
 - He puts on the garment and his form returns. Reunion "in the fourth year" (3.75.25).
+- Film: B10.7.
 
 **VA-04-19 · Ṛtuparṇa's apology** · `EXT` · CE 3.76
 - Ṛtuparṇa apologizes; horse-lore is handed back.
+- Film: B10.7 (seen).
 
 **VA-04-20 · Nala wins it back** · `EXT` · CE 3.77
 - After a month Nala returns with one chariot, 16 elephants, 50 horses and 600 foot.
 - He stakes Damayantī and all his new wealth against Puṣkara's kingdom, both their lives in a single throw (3.77.5–6), or else a duel (3.77.8–10). Puṣkara says he will win Damayantī; Nala nearly beheads him.
 - Lines (CE): Nala wins and spares him: "Kali did it, not you; you are my brother" (3.77.21–23).
 - Film: the mirror — a wife staked again, this time to win.
+- Film: B10.8.
 
 **VA-04-21 · The frame: the secret of dice** · `MAIN` · CE 3.78
-- Damayantī is brought home. Lines (CE): Bṛhadaśva: "So you too will win back…" (3.78.5–8).
-- Lines (CE): Bṛhadaśva gives Yudhiṣṭhira the secret of dice, so that he need not fear another summons to dice (3.78.14–17), and leaves.
+- Damayantī is brought home. Bṛhadaśva: "so you too, with your friends, soon" (3.78.5; the verb *vakṣyase* is not clear, so it is not spoken). Lines (CE): "All alone Nala met that sorrow and rose again; and you, with your brothers and Kṛṣṇā, thinking on dharma alone… what lament is there?" (3.78.7–9).
+- Lines (CE): Bṛhadaśva: "The fear that one skilled in dice will summon you again, I will destroy; I know the whole heart of dice; accept it" (3.78.14–15). Yudhiṣṭhira: "I wish to know it in its truth" (3.78.16). He gives it and leaves for Aśvaśiras (3.78.17).
 - News reaches them of Arjuna's tapas on air alone (3.78.18–21).
+- Film: B10.9.
 
 **VA-04-22 · Kāmyaka without Arjuna** · `MAIN` · CE 3.79
 - Kāmyaka feels empty without Arjuna; they still hunt to feed the brāhmaṇas (3.79.8–9).
-- Lines (CE): laments of Draupadī (3.79.11–15), Bhīma (3.79.16–22), Nakula (3.79.23–25; the gandharva horses Arjuna gave at the Rājasūya) and Sahadeva (3.79.26–29; the Subhadrā abduction "with Vāsudeva's consent", 3.79.27).
+- Lines (CE; the film speaks 3.79.12, 19, 25, 28–29): laments of Draupadī (3.79.11–15), Bhīma (3.79.16–22), Nakula (3.79.23–25; the gandharva horses Arjuna gave at the Rājasūya) and Sahadeva (3.79.26–29; the Subhadrā abduction "with Vāsudeva's consent", 3.79.27).
 - ⚠ Not CE: *0370–*0373, including "who cut away half of Drupada's kingdom" (*0373).
+- Film: B10.10.
 
 ---
 

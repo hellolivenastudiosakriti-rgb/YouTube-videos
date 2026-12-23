@@ -372,15 +372,15 @@ How to read a note:
 - **Screenplay:** `../03_Screenplays/1B/B09_Indra_Ka_Svarg.md` (v1, 23 Dec).
 
 **B10 · Nala: a king who lost at dice (0:33–0:40)**
-- **HOOK@33:** Bhīma: "count thirteen days as thirteen years" (3.49.21–23). Yudhiṣṭhira: "I cannot speak untruth" (3.49.26–28).
+- **HOOK@33:** Bhīma: "By the fault of your dicing we are all overwhelmed" (3.49.12); "a day and a night equals a year… after one day the thirteen years are complete" (3.49.21–23). Yudhiṣṭhira: "I cannot speak untruth" (3.49.26–28).
 - **QUIET@34:** Bṛhadaśva arrives. Yudhiṣṭhira: "Is there a king on earth more unlucky than I? I think no man is more wretched" (3.49.34). Bṛhadaśva: "I will tell you of a king more wretched than you" (3.49.36).
-- **The Nala mirror, about 3½ minutes** (the long form the Captain chose on 19 Dec). It is in the inlay style (`STY_INLAY`), carried by Bṛhadaśva's voice. Every beat is a CE beat, in the CE's order:
+- **The Nala mirror, 3:49** (the long form the Captain chose on 19 Dec). It is in the inlay style (`STY_INLAY`), carried by Bṛhadaśva's voice. Every beat is a CE beat, in the CE's order:
   - **HOOK@35 · Five Nalas:** at the svayaṃvara the four gods take Nala's form. Damayantī knows the man by what the gods lack: he has a shadow, a fading garland, dust and sweat, and he blinks (3.54.23–24). She garlands him. Years later Kali enters Nala through feet left unwashed (3.56.3) and himself becomes the die Vṛṣa (3.56.6). The game goes on "for many months" (3.56.18).
   - **HOOK@36 · One cloth:** he leaves the city in a single cloth, and she follows in one cloth (3.58.6–7). The dice come as golden birds and fly off with his garment: "We are the dice, fool; we came to take your cloth" (3.58.11–15). In a rest-hall he cuts her garment in half with a sword lying there and runs; he comes back, weeps over her, and goes again (3.59.16–21).
   - **HOOK@37 · Two disguises:** she enters the queen-mother's house at Cedi as a sairandhrī, on terms: no leftovers, no washing of feet, no talk with other men (3.62.26, 3.62.38–39). The nāga Karkoṭaka bites Nala at the tenth step, and his form vanishes "so that people may not know you" (3.63.11–13). "Go as the charioteer Bāhuka to Ṛtuparṇa; he will give you the heart of dice for the heart of horses" (3.63.19–20).
   - **HOOK@38 · The drive and the signs:** her verse goes out with the brāhmaṇas: "Where did you go, gambler, having cut away half my cloth?" (3.67.9). The "second svayaṃvara" is her test (3.68.21–23). Bāhuka drives Ṛtuparṇa to Vidarbha. The dice-lore is handed over, and Kali leaves Nala's body, vomiting the nāga's poison (3.70.26–27). At Kuṇḍina the signs give him away (3.73.8–17). Vāyu speaks from the sky: "She has done no wrong… we have guarded her for three years" (3.75.11–12).
-  - **TURN@39 · The second game:** Nala stakes Damayantī and all he has won against Puṣkara's kingdom, "in one throw, and our lives too" (3.77.5–6), and wins. He spares him: "Kali did it, not you" (3.77.21).
-- **TURN@39, the frame:** Bṛhadaśva: "So you too, with your friends, will soon rise again" (3.78.5). He gives Yudhiṣṭhira the secret of dice, so that he need not fear another summons to dice (3.78.14–17), and leaves. This pays off as Kaṅka in B26–B27.
+  - **HOOK@38, its end · The second game:** Nala stakes Damayantī and all he has won against Puṣkara's kingdom, "in one throw, and our lives too" (3.77.5–6), and wins. He spares him: "Kali did it, not you" (3.77.21).
+- **TURN@39, the frame:** Bṛhadaśva: "All alone Nala met that sorrow and rose again; and you, with your brothers and Kṛṣṇā… what lament is there?" (3.78.7–9). He gives Yudhiṣṭhira the secret of dice, so that he need not fear another summons to dice (3.78.14–17), and leaves. This pays off as Kaṅka in B26–B27.
 - **The rhymes are the CE's own, not ours:**
   - a king who lost at dice;
   - a wife in one cloth;
@@ -391,6 +391,19 @@ How to read a note:
 - **Cut:** Kāmyaka without Arjuna: one line each from Draupadī, Bhīma, Nakula and Sahadeva (3.79.11–29).
 - **[BRIDGE]:** the inlay look and the narrator's voice. Nala and Damayantī speak only the CE lines above.
 - **Not CE:** the swans as cursed gandharvas (*0212); Kali's description (App. 9).
+- **Notes from the screenplay (23 Dec):**
+  - Ten scenes, 7:00, 31 spoken lines, 145 pādas checked. Speech 68%. The mirror runs 0:34:36–0:38:25 (3:49); the frame holds the rest.
+  - **"Thirteen days" was our own mistake.** The CE says one day (3.49.23). Card, research note, Bible and this file are corrected.
+  - **The big leaf count is CE** (3.70.10): card VA-04-16 is corrected.
+  - The fear of a second call to dice is in the CE only in Bṛhadaśva's mouth (3.78.14). Yudhiṣṭhira's long lament with it is *0203–*0204: not used.
+  - When Puṣkara asks for Damayantī as the stake, Nala says nothing (3.58.4). One [BRIDGE] breath: Yudhiṣṭhira's face, and Draupadī's.
+  - Nala "lived unrecognised" (*ajñātavāsa*) in Ṛtuparṇa's house: the CE uses the film's own title-word (3.64.19), and the narrator speaks it.
+  - "So you too, soon" (3.78.5) has a verb that is not clear (*vakṣyase*); the spoken lesson is 3.78.7–9.
+  - The secret of dice is given without a heard word (3.78.17): the CE does not say how.
+  - The last image, Arjuna's empty seat of grass, is the CE's own (3.79.28).
+  - The whole tale, verse by verse, is Series S17.
+  - Production: `P2C03` S06 (2:30) becomes S06–S15 (7:00); old S07–S12 are now S16–S21; the trailer's Hanumān shot is `P2C03S20-02`. `P2C03` ≈30:45 – 52:15. Part 2 is 181:05.
+- **Screenplay:** `../03_Screenplays/1B/B10_Nal.md` (v1, 23 Dec).
 
 **B11 · The pilgrimage (0:40–0:45)**
 - **See:** Nārada: "As Sāvitrī does not leave the Vedas, Yājñasenī did not leave the Pārthas" (3.80.4); "Lomaśa will come" (3.83.106).
@@ -857,7 +870,7 @@ These trims keep every MAIN card: a cut card becomes a line or a caption, and st
 | Trim | Saves |
 |---|---|
 | B06: the debate to one line each for Prahlāda, forgiveness and fate | 1 min |
-| B10: Bhīma's "thirteen days" argument as a line (1 min); last of all, the Nala mirror back to 40 seconds (3 min) | 4 min |
+| B10: Bhīma's "one day is a year" argument as a line (1 min); last of all, the Nala mirror back to 40 seconds (3 min) | 4 min |
 | B11: the pilgrimage to 3 minutes; Prabhāsa kept | 2 min |
 | B15: Ārṣṭiṣeṇa and Kubera's speech as captions | 1 min |
 | B16: the Nivātakavacas as a 30-second voice-over; Hiraṇyapura kept | 1 min |

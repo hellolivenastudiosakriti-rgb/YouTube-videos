@@ -130,7 +130,7 @@
 | CH_SHACI | शची (इंद्राणी) | T3 | Indra's queen, regal and serene [DESIGN] | — | "sahendrāṇyā" 3.42.13 | — |
 | CH_CHITRASENA | चित्रसेन (गंधर्व) | T2 | beautiful gandharva king with musician's hands and playful eyes | wings | 3.45; 3.235 | VOX_47 |
 | CH_URVASHI | उर्वशी | T3 | apsaras dancer of unearthly grace | — | 3.44.29 | — |
-| CH_BRIHADASHVA | बृहदश्व | T3 | gentle storyteller-sage | — | 3.50 | VOX_U22 |
+| CH_BRIHADASHVA | बृहदश्व | T3 | gentle storyteller-sage; knows the whole heart of dice (3.78.15) | — | 3.49.29 – 3.78.17 | VOX_U22 |
 | CH_LOMASHA | लोमश | T3 | hairy cheerful pilgrim-sage | — | 3.80+ | VOX_U23 |
 | CH_HANUMAN | हनुमान | T2 | huge old monkey: lightning-tawny fur, broad shoulders, slender waist, short thick neck, red lips, copper-red tongue and mouth, red ears, mobile brows, rounded sharp fangs, face shining like the moon; tail raised like a banner | human face, gada, crown, cartoon | 3.146.59–68; old age 3.147.16 | VOX_49 |
 | CH_JATASURA | जटासुर | T3 | rākṣasa disguised as a brahmin, sly smile | — | 3.154 | — |

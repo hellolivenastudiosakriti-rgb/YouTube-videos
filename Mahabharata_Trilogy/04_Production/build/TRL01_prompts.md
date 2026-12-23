@@ -55,7 +55,7 @@ Paste each block into Google Flow. Attach the listed reference sheets as Ingredi
 
 **TRL01S04-01** · PULL ← `P2C02S08-01` · screen 1:34.0–1:35.5 · generate it from `build/P2C02_prompts.md`, do not regenerate here · use: the immense radiant hunter stepping out of the trees
 **TRL01S04-02** · PULL ← `P2C02S09-05` · screen 1:35.5–1:36.5 · generate it from `build/P2C02_prompts.md`, do not regenerate here · use: arrows vanishing into him
-**TRL01S04-03** · PULL ← `P2C03S11-02` · screen 1:36.5–1:38.5 · generate it from `build/P2C03_prompts.md`, do not regenerate here · use: the cloud shadow sweeping the valley — the form that leapt the ocean
+**TRL01S04-03** · PULL ← `P2C03S20-02` · screen 1:36.5–1:38.5 · generate it from `build/P2C03_prompts.md`, do not regenerate here · use: the cloud shadow sweeping the valley — the form that leapt the ocean
 **TRL01S04-04** · PULL ← `P2C07S09-03` · screen 1:38.5–1:39.5 · generate it from `build/P2C07_prompts.md`, do not regenerate here · use: the hair: blue-black, glossy as a great serpent
 **TRL01S04-05** · PULL ← `P2C07S09-04.1` · screen 1:39.5–1:43.5 · generate it from `build/P2C07_prompts.md`, do not regenerate here · use: the first take (L03): the hair held out; cut out "कमलनयन… चाहते हुए"
 **TRL01S04-06** · PULL ← `P2C07S07-02.1` · screen 1:43.5–1:48.0 · generate it from `build/P2C07_prompts.md`, do not regenerate here · use: very calm; the last sentence of L01
