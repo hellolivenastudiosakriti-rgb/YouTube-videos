@@ -911,9 +911,9 @@ These cards are not in the theatrical cut, or appear there only as a mirror.
 
 | Ep | Episode | Cards |
 |---|---|---|
-| S01 | The frame: Sauti at Naimiṣa; what the Bhārata holds | AD-01-01..AD-01-07, AD-02-01..AD-02-04, AD-04-01 |
+| S01 | The frame: Sauti at Naimiṣa; what the Bhārata holds | AD-01-01..AD-01-07, AD-02-01..AD-02-04 |
 | S02 | Pauṣya: the three pupils; Uttaṅka and the earrings | AD-03-01..AD-03-11 |
-| S03 | Pauloma: Pulomā, Cyavana, Ruru and Pramadvarā | AD-04-02..AD-04-05 |
+| S03 | Pauloma: Pulomā, Cyavana, Ruru and Pramadvarā | AD-04-01..AD-04-05 |
 | S04 | Kadrū and Vinatā; the churning of the ocean | AD-05-01..AD-05-04, AD-06-01, AD-06-02 |
 | S05 | Garuḍa and the amṛta | AD-06-03..AD-06-09, AD-07-01 |
 | S06 | Parikṣit and Takṣaka; Jaratkāru; Āstīka | AD-07-02..AD-07-08, AD-08-01 |
