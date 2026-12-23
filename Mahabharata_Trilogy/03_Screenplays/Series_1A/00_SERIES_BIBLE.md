@@ -65,7 +65,7 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | NSI_A | CH_NISHADI_WIFE | His Niṣādī wife (1.25.3) | ~35 | strong sun-dark face, shell necklace, net-cord belt, dignity in every step [DESIGN] | S05 |
 | VBS_A | CH_VIBHAVASU | Vibhāvasu, the elder brother, "very wrathful" (1.25.10) | ~50 | heavy, slow, thick neck, bark cloth, a clenched fist [DESIGN] | S05 |
 | SPT_A | CH_SUPRATIKA_RISHI | Supratīka, the younger brother (1.25.10) | ~42 | tall, big-eared, restless, bark cloth, always turning towards the chest [DESIGN] | S05 |
-| BRP_A | CH_BRIHASPATI | Bṛhaspati, teacher of the gods (1.26.33) | ageless, ~60 | white beard, gold-yellow silk, a calm teacher who does not soften what he says [DESIGN] | S05, S08, S09 |
+| BRP_A | CH_BRIHASPATI | Bṛhaspati, teacher of the gods (1.26.33) | ageless, ~60 | white beard, gold-yellow silk, a calm teacher who does not soften what he says [DESIGN] | S05, S08, S09, S10 |
 | BHV_A | CH_BHAUVANA | Bhauvana, guardian of the soma, "like lightning and fire" (1.28.3) | ageless | a warrior whose body is one standing column of lightning, only the eyes steady [DESIGN] | S05 |
 | VYU_A | CH_VAYU | The Wind (1.28.8–9) | ageless | seen only by what he moves: dust, cloth and hair taking a tall man's shape for a moment [DESIGN] | S05 |
 | SSH_A | CH_SHESHA | Śeṣa in tapas, "flesh, skin and sinews dried" (1.32.5) | ageless | white-haired, thin as a root, matted locks and rag of bark, very calm wide eyes; as a serpent he is CR_ANANTA | S06 |
@@ -118,6 +118,15 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | SMV_A | CH_SAMVARANA | King Saṃvaraṇa, son of Ṛkṣa (1.89.30) | ~35 | travel-worn blue and gold; a king who has lost a kingdom once | S09, S12 |
 | VSH_A | CH_VASISHTHA | The ṛṣi Vasiṣṭha (1.89.36) | ~60 | white hair, white bark, a stillness that calms animals; no weapon ever | S09, S12 |
 | KRU_A | CH_KURU | Kuru, son of Saṃvaraṇa and Tapatī (1.89.42) | ~30 | sun-browned, plain ascetic cloth, his mother's light in his skin [DESIGN] | S09 |
+| UTH_A | CH_UTATHYA | The ṛṣi Utathya, Bṛhaspati's elder brother (1.98.6–7) | ~65 | white beard, faded bark cloth, a book always under his arm [DESIGN] | S10 |
+| MMT_A | CH_MAMATA | Mamatā, his wife, held in the highest honour (1.98.6) | ~30 | with child, plain ochre cotton, a level voice that does not beg [DESIGN] | S10 |
+| DGT_A | CH_DIRGHATAMAS | Dīrghatamas, the teacher of his own sons (1.98.16–17) | ~45 | strong like Bṛhaspati (1.98.16), dark beard, eyes always closed; in the womb only a voice | S10 |
+| DGT_B | CH_DIRGHATAMAS | Dīrghatamas, blind and old (1.98.19) | ~75 | white beard, river-worn cloth, eyes closed, hands that read faces | S10 |
+| BLI_A | CH_BALI_RAJA | King Bali (1.98.21); not the asura Bali | ~45 | river-green silk, a plain gold circlet, wet hair from the bath | S10 |
+| SDN_A | CH_SUDESHNA_BALI | Queen Sudeṣṇā, wife of Bali (1.98.24); not Virāṭa's queen | ~28 | peacock silk, many pearls, a face that looks away | S10 |
+| DHT_A | CH_DHATREYIKA | The nurse's daughter, mother of the eleven (1.98.25) | ~22, later ~38 | brown cotton, no jewels, a lamp in her hands; the CE gives her no name | S10 |
+| MDV_A | CH_MANDAVYA | Māṇḍavya under the vow of silence (1.101.2–3) | ~50 | arms raised for years, long matted hair, bark cloth, a bird's nest on one forearm [DESIGN] | S10 |
+| MDV_B | CH_MANDAVYA | Aṇī-Māṇḍavya (1.101.21) | ~60 | the same man, very upright, a slow walk, a white shawl from the neck to the ground | S10 |
 
 ## 3. New places
 
@@ -160,6 +169,10 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | LOC_YAYATI_CITY | Yayāti's city, like great Indra's (1.77.1), with the aśoka grove (1.77.2) | white palace, long pillared halls, a small house under red-flowering aśokas | S09 |
 | LOC_FOUR_KINGS_SACRIFICE | The ground of sacrifice of the four kings (1.84.21) | three fires on a high meadow, one tall column of smoke; the open sky above it is the real stage | S09 |
 | LOC_SINDHU_THICKET | The hiding place of the Bhāratas by the Sindhu (1.89.35) | river thickets under a mountain, cave-houses, children who have never seen their city | S09 |
+| LOC_UTATHYA_HOUSE | The house of Utathya (1.98.6) | a low clay house with a fire-place, one door, a water-pot on the step | S10 |
+| LOC_GANGA_DRIFT | The Gaṅgā, down through many countries (1.98.20) | seen from high above: bathing steps, towns, elephants, rain, night | S10 |
+| LOC_BALI_CITY | King Bali's city on the river (1.98.21) | broad stone steps, a green palace, a small clean house behind it where eleven boys read | S10 |
+| LOC_STAKE_FIELD | The place of the stake (1.101.11–20) | a bare rise outside a city, wide sky, one tall line against it; always seen from far away | S10 |
 
 ## 4. New extras and creatures
 
@@ -192,6 +205,11 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | X_ASURA_PEOPLE | The asuras of Vṛṣaparvan's city (1.71.25; 1.75.25): tall people in copper, green and bronze cloth, well mannered, without horns or fangs [DESIGN] | S09 |
 | X_YAYATI_BOYS | Druhyu, Anu and Pūru as children of about 8, 6 and 4 (1.78.12): godlike boys in small green cloths | S09 |
 | CR_FIVE_CHARIOTS | Five golden chariots, blazing like tongues of fire (1.88.12), with horses of light | S09 |
+| X_GAUTAMA_BROTHERS | Gautama and his brothers, sons of Dīrghatamas (1.98.17–18): five young men in good cotton, who do not look at one another [DESIGN] | S10 |
+| X_KAKSHIVAT_SONS | Kākṣīvat and his ten brothers (1.98.26–27): eleven boys of 5 to 15 with palm-leaf books | S10 |
+| X_THIEVES | Robbers with stolen goods (1.101.4): four men, dusty, out of breath; in film A06 as shadow puppets | S10 |
+| X_GUARDS | The king's guards (1.101.4–12): spears, leather caps, a hurry that does not think; in film A06 as shadow puppets | S10 |
+| CR_NIGHT_BIRDS | The ṛṣis who come by night as birds (1.101.15): grey owls and herons with human stillness; for one breath, faces | S10 |
 
 ## 5. The episodes
 
@@ -208,3 +226,4 @@ Built from `src/` by `tools/build_series.py`. The verse range is every verse of 
 | S07 | सर्पसत्र | 1.45–1.53, 1.55, 1.57.1–54, 1.57.76–106, 1.58–1.61 | 63:40 |
 | S08 | शकुंतला और भरत | 1.62–1.70 | 45:55 |
 | S09 | ययाति | 1.71–1.90 | 85:55 |
+| S10 | लंबा अंधकार, लंबी दृष्टि | 1.98, 1.101 | 16:25 |
