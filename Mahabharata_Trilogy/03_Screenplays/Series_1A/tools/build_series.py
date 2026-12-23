@@ -110,7 +110,7 @@ TOP = '''# Series 1A · {ep} · {title}
 
 **Screenplay · v1 · {date} · register B (locked)**
 
-- **Series:** the side stories of Film 1A. **Length:** {{{{LENGTH}}}}. The CE sets it.
+- **Series:** {series}. **Length:** {{{{LENGTH}}}}. The CE sets it.
 - **Cards:** {cards}.
 - **CE:** {ce}, every verse. **Ganguli:** {ganguli}.
 - **Source of every line:** the BORI e-text, read verse by verse for this episode, with the star passages {stars}.
@@ -127,7 +127,7 @@ def build(ep):
     src = rd(os.path.join(SER, 'src', ep + '.md')); bad = []
     head, src = src.split('\n---\n', 1); meta = dict(re.findall(r'^(\w+): (.*)$', head, re.M))
     want = [k for k, _ in refs(meta['ranges'])]; pre, rest = src.split('{{SCREENPLAY}}', 1); play, post = rest.split('{{END}}', 1)
-    if 'title' in meta: pre = TOP.format(ep=ep, **{k: meta[k] for k in ('title', 'date', 'cards', 'ce', 'ganguli', 'stars')}) + pre.rstrip() + HOW; post = AFTER + post.lstrip()
+    if 'title' in meta: pre = TOP.format(ep=ep, series=meta.get('series', 'the side stories of Film 1A').rstrip('.'), **{k: meta[k] for k in ('title', 'date', 'cards', 'ce', 'ganguli', 'stars')}) + pre.rstrip() + HOW; post = AFTER + post.lstrip()
     scenes = re.split(r'(?m)^(?=### )', play)[1:]
     t = 0; out, rows, idx, tab = [], collections.OrderedDict(), [], []; prev = None; words_all = 0
     for sc in scenes:

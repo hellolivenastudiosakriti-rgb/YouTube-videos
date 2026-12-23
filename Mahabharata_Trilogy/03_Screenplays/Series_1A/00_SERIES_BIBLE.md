@@ -172,6 +172,15 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | VRC_A | CH_VIROCHANA | Virocana, his son (2.61.59) | ~22 | handsome, over-dressed, gold to the elbow [DESIGN] | S15 |
 | SUD_A | CH_SUDHANVAN | Sudhanvan, son of Aṅgiras (2.61.59) | ~22 | white cotton, black deerskin, a face that burns when angry (2.61.62) [DESIGN] | S15 |
 | UMA_B | CH_UMA | The Devī beside Śiva in Kubera's hall (2.10.21) | ageless | red silk, snow-white shawl, few ornaments, unwearied (2.10.21) [DESIGN: dress] | S15 |
+| DSL_A | CH_DUHSHALA | Duḥśalā, the one sister, on her wedding day (1.108.18) | ~21 | the family's wide brow, red silk, Hāstinapura gold, a steady look [DESIGN] | S00 |
+| JYD_Y | CH_JAYADRATHA | Jayadratha, the young king of Sindhu, at his wedding (1.108.18) | ~20 | the face of the film's JYD_A, twenty years old: first beard, oiled curls, pale Sindhu silk, gold armlets [DESIGN] | S00 |
+| UDL_A | CH_UDDALAKA | The great ṛṣi Uddālaka (1.113.9) | ~62 | the face of ARN_A grown old [DESIGN]: lean, white beard, calm eyes, bark cloth | S00 |
+| UDW_A | CH_UDDALAKA_WIFE | His wife, Śvetaketu's mother (1.113.11) | ~38 | undyed cotton, one glass bangle, a quick smile; unnamed in the CE, and she has no line [DESIGN] | S00 |
+| SVK_A | CH_SHVETAKETU | Śvetaketu, son of Uddālaka (1.113.9–20) | ~16 | thin, burning eyes, antelope skin, the first down on his lip; a voice that does not shake [DESIGN] | S00 |
+| SVK_B | CH_SHVETAKETU | An old ṛṣi at the snake sacrifice; no name on screen (1.48.7) | ~90 | SVK_A's eyes in a very old face, an old burn across one palm [DESIGN] | S00 |
+| SDY_A | CH_SHARADANDAYANI | Śāradaṇḍāyanī, a hero's wife (1.111.33–35) | ~26 | wet black hair, plain white cloth, straight back; she looks before she chooses [DESIGN] | S00 |
+| SDB_A | CH_SHARADANDA_BRAHMANA | The perfected brāhmaṇa she chooses (1.111.34) | ~50 | dusty feet, a small lamp, grey hair tied up, a kind tired face [DESIGN] | S00 |
+| DSL_Y | CH_DUHSHALA | Duḥśalā as a child among her hundred and one brothers (1.108.14) | ~7 | small, two tight plaits, hands on her hips, the same steady look as the bride [DESIGN] | S00 |
 
 ## 3. New places
 
@@ -246,6 +255,8 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | LOC_CROSSROADS_JARA | The crossroads outside the women's gate (2.16.38) | four empty mud roads, one lamp-stone; later full of lamps (2.17.5) [DESIGN] | S15 |
 | LOC_CEDI_PALACE | The king's house in the Cedi city (2.40.1–22) | carved timber, rain in the courtyard; later packed with kings [DESIGN] | S15 |
 | LOC_DAITYA_COURT | Prahlāda's court (2.61.59–63, 77–79) | black stone, copper lamps, one high seat [DESIGN] | S15 |
+| LOC_UDDALAKA_ASHRAMA | Uddālaka's hermitage (1.113.11–15) | a swept courtyard, three fires, a pipal, cows, a wooden gate; morning light with nothing hidden in it [DESIGN] | S00 |
+| LOC_CROSSROADS_SHARADANDA | The place where four roads meet (1.111.34) | open ground, four pale roads, no house; one small fire at night; the same place by day with three young men [DESIGN] | S00 |
 
 ## 4. New extras and creatures
 
@@ -312,6 +323,7 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | X_KASHI_TWINS | The twin daughters of the king of Kāśi (2.16.16): alike in all but one ring [DESIGN] | S15 |
 | X_HALF_CHILD | The two halves (2.16.34–35): two bundles and two breaths, never shown bare [DESIGN] | S15 |
 | X_NURSES | The two nurses (2.16.37) | S15 |
+| X_SHARADANDA_SONS | Durjaya and his two brothers (1.111.35): three young warriors on three roads | S00 |
 
 ## 5. The episodes
 
@@ -334,3 +346,4 @@ Built from `src/` by `tools/build_series.py`. The verse range is every verse of 
 | S13 | पाँच इंद्र, दो भाई | 1.189, 1.201–1.204.25 | 26:35 |
 | S14 | ग्राह और शार्ङ्गक | 1.208–1.209.22, 1.220–1.225.4 | 34:05 |
 | S15 | सभाएँ | 2.6–2.11.42, 2.16.10–2.17, 2.40, 2.61.51–80 | 34:30 |
+| S00 | विस्तार (inserts for the OTT cut of the film, not an episode) | the verses of 1.54–1.122 left over from A01–A11 | 52:55 |

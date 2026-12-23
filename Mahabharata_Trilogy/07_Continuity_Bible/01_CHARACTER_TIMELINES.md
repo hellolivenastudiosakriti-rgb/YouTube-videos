@@ -383,9 +383,9 @@ These people have one look, or two far apart. The window is what matters.
 | HAN_A | 3.146 – 3.150 | — | ancient | |
 | JTS_A | 3.154 – 3.154.61 | — | ageless | |
 | NAH_A | 3.175 – 3.178 | — | ageless | |
-| JYD_A | 3.248 – 3.256.9 | 52 | ~44 |  |
-| JYD_C | 3.256.9 – 3.256.30 | 52 | ~44 | Five tufts of hair (3.256.9) |
-| JYD_B | 5 – 7 | 55 | ~47 | |
+| JYD_A | 3.248 – 3.256.9 | 52 | ~50 |  |
+| JYD_C | 3.256.9 – 3.256.30 | 52 | ~50 | Five tufts of hair (3.256.9) |
+| JYD_B | 5 – 7 | 55 | ~53 | |
 | BRA_A | 3.295 – 3.299 | — | 50 | |
 | IND_A | 3.38.28 – 3.38.45 | — | ageless | |
 | IND_B | 1.57 – 1.225 ; 3.42 – 3.172 ; 18 | — | ageless | |

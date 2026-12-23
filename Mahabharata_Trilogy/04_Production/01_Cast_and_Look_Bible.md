@@ -484,9 +484,9 @@
 | HAN_A | CH_HANUMAN | Vṛddha vānara | ancient | P2 | full | P2C03 | lying on a broad stone slab in a banana grove, very old, grey-tawny fur, tail across the path |
 | JTS_A | CH_JATASURA | — | ageless | P2 | single | P2C03 | brahmin's garb over a rākṣasa body |
 | NAH_A | CH_NAHUSHA | Freed king | ageless | P2 | single | P2C04 | radiant old king in white |
-| JYD_A | CH_JAYADRATHA | Sindhu-rāja | ~44 | P2 | full | P2C04 | royal Sindhu silks, oiled curls, gold armlets |
-| JYD_B | CH_JAYADRATHA | War | ~47 | P3 | full | P3C04 | armour, silver boar banner |
-| JYD_C | CH_JAYADRATHA | After Bhīma's razor-arrow | ~44 | P2 | single | P2C04 | head shaved but for five tufts (3.256.9), torn Sindhu silks, dust |
+| JYD_A | CH_JAYADRATHA | Sindhu-rāja | ~50 | P2 | full | P2C04 | royal Sindhu silks, oiled curls, gold armlets |
+| JYD_B | CH_JAYADRATHA | War | ~53 | P3 | full | P3C04 | armour, silver boar banner |
+| JYD_C | CH_JAYADRATHA | After Bhīma's razor-arrow | ~50 | P2 | single | P2C04 | head shaved but for five tufts (3.256.9), torn Sindhu silks, dust |
 | DHA_A | CH_DHARMA | Yakṣa | ageless | P2 | vfx | P2C05 | palm-tree-tall figure, misshapen eyes, body blazing like fire and sun, standing against a dam of stones |
 | DHA_B | CH_DHARMA | Dharmadeva | ageless | P2,P3 | full | P2C05, P3C10 | calm elder in dark-blue robes, white beard, staff |
 | DHA_C | CH_DHARMA | Yoga-form (at Yudhiṣṭhira's birth) | ageless | P1 | vfx | P1C02 | "bearing a yoga-form" (1.114.3): a still seated figure, a shape inside white noon light, no face, no colour, no ornament [DESIGN beyond the yoga-form] |

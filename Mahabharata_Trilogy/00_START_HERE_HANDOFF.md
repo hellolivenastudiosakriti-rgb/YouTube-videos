@@ -147,9 +147,13 @@
       - Sabha mein baithne ka naksha aur astron ke look **[DESIGN]** hain, ab locked. Parva 5–18 ki entries "WAR SLOT" hain: verse dekha hua hai, par scene poora parva padhkar hi banega.
    4. **Side-stories series, 1A ke 15 episodes (S01–S15):** lambaai CE tay karega (jitne shlok, utni lambaai). 77 EXT cards aur frame, lagbhag 4,100 shlok (Pauṣya gadya mein hai).
       - **Folder:** `03_Screenplays/Series_1A/` (series bible `00_SERIES_BIBLE.md`; haath se likha source `src/`; `tools/build_series.py` samay, shlok-talika, index aur jaanch banata hai). **Kaunse ho gaye, kitni lambaai:** series bible ka section 5. AD-04-01 (CE 1.4) ab S03 kholta hai, taaki kram CE ka rahe.
-   5. **Aakhir mein:** poore 1A ki sab files ek zip mein Captain ko.
+      - **Saare 15 ho gaye (23 Dec).** `build_series.py`: "problems: none" har episode mein.
+      - **S00 · विस्तार** (`S00_Film_ka_Vistaar.md`) episode nahi hai. A01–A11 ke 247 shlok, jo "extended cut" likh kar chhode gaye the, 34 insert scenes mein likhe hain; section 1 batata hai ki film ki kis line ke baad kaunsa insert jaata hai. Ab Ādi aur Sabhā ka har shlok film, series ya S00 mein hai; sirf 1.104.18–21 jaan-boojh kar 1B (B22) ke liye hai.
+      - **Abhi nahi likha:** A12–A36 mein har shlok maujood hai, par kai jagah sirf ACTION mein, poori line ke roop mein nahi (un files ka "Lambaai" note). Unke poore OTT samvaad alag kaam hai; Captain se poochna.
+      - **Umar sudhaar:** Jayadratha svayaṃvara mein pratyaashi hai (1.177.19), isliye janm-varsh 8 se 2 kiya; JYD_A/JYD_C ~50, JYD_B ~53.
+   5. **Aakhir mein:** poore 1A ki sab files ek zip mein Captain ko (23 Dec; zip repo mein nahi, sirf Captain ko).
 
-**1A ke baad ka kadam:** 1B film ke order mein: B10 (Nala; VA-03-14 onward; `P2C03` S06 onward), B11… Captain se poochna: 1B aage badhayein, ya pehle 1A production (A01–A11) sync / 1A ka review aur zip?
+**Ab ka kadam:** 1B film ke order mein: B10 (Nala; VA-03-14 onward; `P2C03` S06 onward), B11…
 
 **आपकी तरफ़ से अभी बाकी:**
 - CE की उलझनें (दोनों Story Design फ़ाइलों का सेक्शन 7)।
@@ -324,7 +328,7 @@ The full trailer scene list for both films is in the private file `past_decision
 | Scene spines, 716 cards, every verse covered | `01_Research/04_Scene_Spine_P01-04/` + `check_coverage.py` | Done |
 | Design registers: characters and ages, props/chariots/banners, sets, creatures, reusable kits, generated reuse lists | `05_Design_Registers_P01-04/` + `tools/build_registers.py` | Done |
 | Story Design Document 1A/1B: sequences, beat/drop maps, characters, mirrors, series tables, CE knots, not-shown lists | `06_Story_Design_P01-04/` + `tools/check_story.py` | Done |
-| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **1A done:** A01–A36 (0:00–3:15: the first half, then A17–A36). **1B:** `03_Screenplays/1B/`, B01–B09 done |
+| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **1A done:** A01–A36 (0:00–3:15: the first half, then A17–A36). **Series 1A done:** S01–S15 and S00 (`03_Screenplays/Series_1A/`). **1B:** `03_Screenplays/1B/`, B01–B09 done |
 
 ### 5. Next step: the screenplay
 

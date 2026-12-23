@@ -199,6 +199,8 @@ CUT TO:
 
 ## 4. Every verse, and where it is
 
+> **Written in full for the OTT cut (23 Dec 2026):** every verse below that says "extended cut", or that the film leaves out, is a finished insert in `../Series_1A/S00_Film_ka_Vistaar.md`: S00.1, S00.2. Its section 1 says after which line each one goes.
+
 ### 1.53.27–36 (AD-08-08)
 
 | Verses | What the CE says | Where |

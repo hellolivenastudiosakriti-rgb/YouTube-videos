@@ -346,6 +346,8 @@ ACTION [CE 1.122.45]: भोर का मैदान। द्रोण पा
 
 ## 4. Every verse, and where it is
 
+> **Written in full for the OTT cut (23 Dec 2026):** every verse below that says "extended cut", or that the film leaves out, is a finished insert in `../Series_1A/S00_Film_ka_Vistaar.md`: S00.33, S00.34 (1.120 is S11). Its section 1 says after which line each one goes.
+
 ### 1.120.1–21 (AD-15-06)
 
 | Verses | What the CE says | Where |

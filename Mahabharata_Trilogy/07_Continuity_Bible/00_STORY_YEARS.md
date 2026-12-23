@@ -136,7 +136,7 @@ What this file is for: one clock for the whole trilogy. Every age in the Cast & 
 | CH_UTTARAA | 39 | [DESIGN] | |
 | CH_SHANKHA | 29 | [DESIGN] | |
 | CH_SUSHARMAN | 4 | [DESIGN] | |
-| CH_JAYADRATHA | 8 | [DESIGN] | Duḥśalā's husband |
+| CH_JAYADRATHA | 2 | [DESIGN] | Duḥśalā's husband (1.108.18); already a suitor at the svayaṃvara (1.177.19), so a grown man in year 22 |
 | CH_ULUKA | 19 | [DESIGN] | |
 | CH_BHURISHRAVAS | -15 | [DESIGN] | |
 | CH_LAKSHMANA_K | 36 | [DESIGN] | |
