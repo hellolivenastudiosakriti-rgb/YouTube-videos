@@ -77,8 +77,8 @@ Agar Captain inhe pehle jaisa chahte hain, toh ek line mein wapas ho jaayega.
 | Vyāsa | `CH_VYASA`, look VYA_A; name card **व्यास · कृष्ण द्वैपायन** [BRIDGE], as in A01 | Dark (*kṛṣṇa*); tawny matted hair; blazing eyes; brown beard (1.100.5); called Kṛṣṇa "for his dark colour" (1.99.14). Look Bible changed 20 Dec (see the Captain section) |
 | The purohita | `X_BRAHMIN` | Worships the maharṣi (1.99.26) |
 | Brāhmaṇas, devarṣis, guests | `X_BRAHMIN`, `X_RISHI` | Fed by Satyavatī (1.99.49) |
-| Ambikā | `CH_AMBIKA`, look AMK_A (white widow's silk, as in the Look Bible) | Thinks of Bhīṣma and the Kuru elders (1.100.3); shuts her eyes (1.100.5); "like a daughter of the gods" (1.100.22) |
-| Ambālikā | `CH_AMBALIKA`, look AML_A | Dejected, turns pale with fear (1.100.15–16). Her own colour is *śyāme* (1.96.54); she turns pale only from fear |
+| Ambikā | `CH_AMBIKA`, look AMK_C (young widow, white silk) | Thinks of Bhīṣma and the Kuru elders (1.100.3); shuts her eyes (1.100.5); "like a daughter of the gods" (1.100.22) |
+| Ambālikā | `CH_AMBALIKA`, look AML_C (young widow, white silk) | Dejected, turns pale with fear (1.100.15–16). Her own colour is *śyāme* (1.96.54); she turns pale only from fear |
 | The slave-girl | `CH_DASI`, look DSI_A | Adorned in Ambikā's ornaments, "like an apsaras" (1.100.23) |
 | Three newborns | `X_NEWBORN` | The blind son (1.100.13); Pāṇḍu, "marked with auspicious signs" (1.100.21); Vidura (1.100.27) |
 | Vaiśaṃpāyana (voice only) | `CH_VAISHAMPAYANA` | Narrates 1.100.21, 1.100.27–28 and 1.101 |
@@ -268,7 +268,7 @@ VYĀSA (VYA_A) [CE 1.99.42–43]:
 "तो वह मेरी कुरूपता सहे। …
 मेरी गंध, मेरा रूप, मेरा वेश, मेरा शरीर… सह ले, तो आज ही गर्भ पाए।"
 
-ACTION [CE 1.99.44]: मिलन की प्रतीक्षा का कहकर मुनि अंतर्धान हो जाते हैं। रानी एकांत में अपनी बहू (AMK_A) के पास जाती हैं।
+ACTION [CE 1.99.44]: मिलन की प्रतीक्षा का कहकर मुनि अंतर्धान हो जाते हैं। रानी एकांत में अपनी बहू (AMK_C) के पास जाती हैं।
 
 SATYAVATĪ (SVT_B, to Ambikā) [CE 1.99.47]:
 "बेटी… डूबे हुए भारत-वंश को फिर से उठाओ।"
@@ -328,7 +328,7 @@ ACTION [BRIDGE]: नवजात (X_NEWBORN) की खुली आँखें
 
 ACTION [CE 1.100.14]: फिर देवी सत्यवती बहू को समझाकर, पहले की तरह ऋषि को बुलाती हैं।
 
-ACTION [CE 1.100.15]: उसी विधि से महर्षि अम्बालिका (AML_A) के पास आते हैं। ऋषि को देखकर वह भी उदास हो जाती है… और उसका चेहरा पीला पड़ जाता है।
+ACTION [CE 1.100.15]: उसी विधि से महर्षि अम्बालिका (AML_C) के पास आते हैं। ऋषि को देखकर वह भी उदास हो जाती है… और उसका चेहरा पीला पड़ जाता है।
 
 ACTION [BRIDGE]: दीयों की रोशनी में उसके चेहरे से रंग उतरता है।
 

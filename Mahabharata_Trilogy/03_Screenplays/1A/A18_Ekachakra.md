@@ -34,7 +34,7 @@
 - **Baka ke log bhaage nahi.** Ganguli: "fled in different directions". CE: unhone vachan diya, aur tab se nagar mein "saumya" dikhe (1.152.4–5). Baka ke bhai ka pranaam *1660, sharan *1658: CE nahi.
 - **"Terah saal se"** (*1627), **Yamunā ki gufa** (*1626), **Kuntī ka sapna** (*1643), **"Karṇa, Duḥśāsana, Śakuni"** (*1638), **Śālihotra ka sarovar "chhah mahine"** (*1579), **"bahu, mat ro"** (*1580), **Kamalapālikā** (*1585): sab CE nahi.
 - **Vyāsa "raaste mein" nahi milte** (*1574); CE: "उन्होंने अपने पितामह को देखा" (1.144.5). Ganguli ka "Live, O daughter" galat: CE *jīvaputri*, "जीवित पुत्रों वाली" (1.144.13).
-- **Looks:** jaṭā, valkal aur mṛgacharm 1.144.3 mein aate hain: Pāṇḍav ab **C looks** mein. Look Bible ke C looks CE se badle: "brahmin's hair-knot, white lower cloth, ash marks" ki jagah jaṭā, valkal, mṛgacharm; janeu [DESIGN]. Kuntī ke liye CE saaf nahi ("saha kuntyā", 1.144.3), isliye `KUN_C` (saada safed) hi.
+- **Looks:** jaṭā, valkal aur mṛgacharm 1.144.3 mein aate hain: Pāṇḍav ab **C looks** mein. Look Bible ke C looks CE se badle: "brahmin's hair-knot, white lower cloth, ash marks" ki jagah jaṭā, valkal, mṛgacharm; janeu [DESIGN]. Kuntī ke liye CE saaf nahi ("saha kuntyā", 1.144.3), isliye pehle `KUN_C` tha; 23 Dec se `KUN_G` (jaṭā, valkal, ajina): seedha arth "Kuntī ke saath" hi hai.
 
 **Look Bible, cards aur production mein CE sudhaar** (Captain ka niyam: "Abhi CE ke hisaab se hi chalte hai"):
 1. Cards AD-16-21 se AD-16-27: saari Lines aur Narration (CE), saare stars (*1573–*1660), App. 89–93, Ganguli ki galtiyan. Purane cards ki galtiyan: "near suicide" (Ganguli), "smile through tears", "town gate" (CE: "द्वार पर", kaun sa, nahi batata), App. 94–95 (Jñānasāgara, matsya-yantra) galat card par the: ab AD-17-06 par. A17 ke card aur §6 mein App. 89 joda.
@@ -62,7 +62,7 @@
 | Yudhiṣṭhira | `CH_YUDHISHTHIRA`, look YUD_C | 1.144.13, 18–20; 1.150.1–27; 1.152.7 |
 | Bhīma | `CH_BHIMA`, look BHM_C | 1.145.6, 8, 11, 16; 1.149.20; 1.150.1–2; 1.151.1–24; 1.152.1–7 |
 | Arjuna, Nakula, Sahadeva | ARJ_C, NAK_C, SAH_C | 1.144.1–6, 20; 1.145.4–5; 1.150.1 |
-| Kuntī | `CH_KUNTI`, look KUN_C [the CE does not make clear whether she too wears bark, 1.144.3] | 1.144.3–6, 12–17; 1.145.5, 8–19; 1.147.24; 1.148.1; 1.149.1–20; 1.150.2–25 |
+| Kuntī | `CH_KUNTI`, look KUN_G [read with 1.144.3 *saha kuntyā*: she too in matted hair, bark and skin] | 1.144.3–6, 12–17; 1.145.5, 8–19; 1.147.24; 1.148.1; 1.149.1–20; 1.150.2–25 |
 | The brāhmaṇa of Ekacakrā | `CH_EKACHAKRA_BRAHMIN`, look EKB_A | 1.144.18; 1.145.19–40; 1.146.36; 1.148.2–16; 1.149.4–12, 19–20; 1.152.12–17 |
 | His wife | `CH_EKACHAKRA_WIFE`, look EKW_A | 1.145.17–19; 1.146.1–36; 1.149.19 |
 | His daughter | `CH_EKACHAKRA_DAUGHTER`, look EKD_A | 1.145.19, 34–37; 1.147.1–19 |
@@ -97,7 +97,7 @@ The same rules as A04 (`A04_Pratigya_Bhishma.md`, section 2). "…" in a line ma
 
 ACTION [CE 1.144.1–2]: दिन। वन के बाद वन। पांडव, माँ के साथ, जल्दी-जल्दी आगे बढ़ते हैं [DESIGN: पीछे झीलें, सुंदर वन-प्रदेश; मत्स्य, त्रिगर्त, पांचाल और कीचकों के देशों के बीच से]।
 
-ACTION [CE 1.144.3]: [DESIGN: एक झील के किनारे] सब अपने बालों की जटाएँ बनाते हैं; वल्कल और मृगचर्म पहनते हैं (YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C)। कुंती (KUN_C) साथ। अब वे तपस्वियों के रूप में हैं।
+ACTION [CE 1.144.3]: [DESIGN: एक झील के किनारे] सब अपने बालों की जटाएँ बनाते हैं; वल्कल और मृगचर्म पहनते हैं (YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C)। कुंती (KUN_G) साथ। अब वे तपस्वियों के रूप में हैं।
 
 ACTION [CE 1.144.4–5]: कभी माँ को उठाकर, जल्दी; कभी अपनी चाल से। चलते-चलते वेद, वेदांग और नीतिशास्त्र का पाठ [DESIGN: धीमे स्वर, संगीत के नीचे]।
 
@@ -134,7 +134,7 @@ VAIŚAṂPĀYANA (V.O.) [CE 1.145.6]:
 
 ACTION [CE 1.145.7–10]: बहुत समय बीतता है। एक दिन, बाकी भिक्षा को गए हैं; भीम माँ के साथ घर पर। भीतर से एक भयानक, दुख भरा रोना। कुंती सह नहीं पाती।
 
-KUNTĪ (KUN_C, भीम से) [CE 1.145.13–14]:
+KUNTĪ (KUN_G, भीम से) [CE 1.145.13–14]:
 "मैं सदा सोचती हूँ, बेटा: इस ब्राह्मण का क्या प्रिय करूँ? …उतना ही पुरुष है, जिस पर किया उपकार नष्ट न हो।"
 
 BHĪMA (BHM_C) [CE 1.145.16]:
@@ -188,13 +188,13 @@ BRĀHMAṆA (EKB_A) [CE 1.148.3, 6, 14]:
 
 NAME CARD: **बक** (केवल नाम; चेहरा A18.5 में)
 
-KUNTĪ (KUN_C, शांत) [CE 1.149.3]:
+KUNTĪ (KUN_G, शांत) [CE 1.149.3]:
 "मेरे पाँच पुत्र हैं; उनमें से एक जाएगा।"
 
 BRĀHMAṆA (EKB_A) [CE 1.149.4]:
 "अपने प्राणों के लिए, एक ब्राह्मण अतिथि के प्राण? कभी नहीं।"
 
-KUNTĪ (KUN_C) [CE 1.149.14]:
+KUNTĪ (KUN_G) [CE 1.149.14]:
 "वह राक्षस मेरे पुत्र को नहीं मार सकता: वह वीर है, मंत्रसिद्ध है।"
 
 ACTION [CE 1.149.17–20]: [DESIGN: कुंती की उँगली होंठों पर: किसी से न कहना।] ब्राह्मण और ब्राह्मणी का हर्ष। कुंती और ब्राह्मण, साथ, भीम से: "करो।"
@@ -207,7 +207,7 @@ ACTION [CE 1.150.1–2]: [DESIGN: शाम।] भाई भिक्षा ल
 YUDHIṢṬHIRA (YUD_C) [CE 1.150.5, 7, 11]:
 "यह कैसा दुस्साहस किया आपने? …जिसकी भुजाओं के सहारे हम सब सुख से सोते हैं, उसे छोड़ने का निश्चय, किस बुद्धि से?"
 
-KUNTĪ (KUN_C) [CE 1.150.15]:
+KUNTĪ (KUN_G) [CE 1.150.15]:
 "भीम की भुजाओं में दस हज़ार हाथियों का बल है।"
 
 YUDHIṢṬHIRA (YUD_C) [CE 1.150.26–27]:
@@ -273,7 +273,7 @@ BRĀHMAṆA (EKB_A) [CE 1.152.14–17]:
 VAIŚAṂPĀYANA (V.O.) [CE 1.152.18–19]:
 "सबने ब्रह्म-महोत्सव मनाया; और पार्थ वहीं रहे।"
 
-ACTION [CE 1.152.18–19]: ब्राह्मण, क्षत्रिय, वैश्य, शूद्र: सब का उत्सव [DESIGN: फूल, दीप, ब्राह्मणों का सत्कार]। [DESIGN: भीड़ में, पांडव (YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C) और कुंती (KUN_C), तपस्वियों के वेश में।] [BRIDGE: भीम का चेहरा, शांत।]
+ACTION [CE 1.152.18–19]: ब्राह्मण, क्षत्रिय, वैश्य, शूद्र: सब का उत्सव [DESIGN: फूल, दीप, ब्राह्मणों का सत्कार]। [DESIGN: भीड़ में, पांडव (YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C) और कुंती (KUN_G), तपस्वियों के वेश में।] [BRIDGE: भीम का चेहरा, शांत।]
 
 **⏱ 1:40 · A19 (आग से जन्म; 1.153–1.155) शुरू।**
 

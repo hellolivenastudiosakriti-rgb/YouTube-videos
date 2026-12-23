@@ -48,7 +48,7 @@
 
 ## P1C06S03 · EXT. THE WATER'S EDGE — AFTERNOON — VARUṆA: GĀṆḌĪVA · ⏱ 0:57
 - **LOC:** LOC_YAMUNA_GROVE (the water's edge)
-- **CAST:** AGN_A, VRN_A, ARJ_D, KRS_A, CR_HORSE_WHITE_ARJUNA, CR_APE_BANNER
+- **CAST:** AGN_A, VRN_A, ARJ_D, ARJ_N, KRS_A, CR_HORSE_WHITE_ARJUNA, CR_APE_BANNER
 - **CE:** 1.216.1–20 (Soma's bow 1.216.3–7; the chariot 1.216.8–14; Arjuna mounts and strings it 1.216.15–19. NOT CE: Hanūmān *2114–*2115; Ganguli's "bent upon burning everything it beheld"; "by Viṣṇu's command" *2116; *2110–*2113)
 - **HOOK:** Ek dhanush jo akela "laakh ke baraabar" hai — uski tankaar sunkar mann kaanp uthte hain.
 - **MUSIC:** MUS_P1C06_B
@@ -61,8 +61,8 @@
 | 03 | 8 | F2V | AGN_A, VRN_A | two-shot | the request; "I give" | L01–L02 | — |
 | 04 | 8 | ING | VRN_A, ARJ_D | MS: Gāṇḍīva in Varuṇa's hands — many-coloured, smooth, flawless; two great inexhaustible quivers | Varuṇa gives the bow | L03 | — |
 | 05 | 8 | ING | CR_HORSE_WHITE_ARJUNA, CR_APE_BANNER | MS → up: silver-white horses with gold garlands, like white clouds; a golden flagstaff like Indra's bow; at its top the monkey with lion and tiger marks, as if roaring; great bhūtas on the banner | the chariot | L04 | horses blowing |
-| 06 | 6 | F2V | ARJ_D | MS: in mail, sword at his side, lizard-skin finger-guards | he circles the chariot, bows to the gods, mounts | — | — |
-| 07 | 8 | F2V | ARJ_D | low angle, slow | he bows to Agni and strings Gāṇḍīva with force | L05 | SFX_GANDIVA_TWANG (signature) |
+| 06 | 6 | F2V | ARJ_N | MS: in mail, sword at his side, lizard-skin finger-guards | he circles the chariot, bows to the gods, mounts | — | — |
+| 07 | 8 | F2V | ARJ_N | low angle, slow | he bows to Agni and strings Gāṇḍīva with force | L05 | SFX_GANDIVA_TWANG (signature) |
 
 **DIALOGUE**
 - L01 · AGN_A · VOX_43 · राजा सोम ने जो धनुष और दो तरकश तुम्हें दिए थे, वे दोनों जल्दी दो, और कपि-चिह्न वाला रथ। पार्थ गांडीव से बड़ा काम करेगा, और वासुदेव चक्र से। {CE 1.216.3–4}
@@ -75,7 +75,7 @@
 
 ## P1C06S04 · EXT. THE WATER'S EDGE → KHĀṆḌAVA — DUSK — THE DISCUS; THE RING OF FIRE · ⏱ 0:42
 - **LOC:** LOC_YAMUNA_GROVE (the water's edge), LOC_KHANDAVA (ringed by seven flames)
-- **CAST:** AGN_A, VRN_A, KRS_A, ARJ_D
+- **CAST:** AGN_A, VRN_A, KRS_A, KRS_F, ARJ_N
 - **CE:** 1.216.21–34 (the discus with a vajra hub 1.216.21; Kaumodakī 1.216.25; the seven flames 1.216.31–34. NOT CE: "Sudarśana" *2117; Kṛṣṇa as charioteer, Kṛṣṇa stringing Gāṇḍīva, App. I No. 119; *2118–*2120)
 - **MUSIC:** MUS_P1C06_B → MUS_P1C06_C (on the seven flames)
 - **SFX:** SFX_DISCUS_ZING, SFX_THUNDER_CLEAR, SFX_FOREST_FIRE
@@ -84,20 +84,20 @@
 |---|---|---|---|---|---|---|---|
 | 01 | 8 | ING | AGN_A, KRS_A | MS: Agni gives Kṛṣṇa the discus with a vajra hub, and the Āgneya weapon | — | L01 | SFX_DISCUS_ZING (soft) |
 | 02 | 6 | ING | VRN_A, KRS_A | MS: Varuṇa gives the mace Kaumodakī | — | — | SFX_THUNDER_CLEAR |
-| 03 | 6 | F2V | KRS_A, ARJ_D | two-shot, glad | together | L02 | — |
-| 04 | 6 | F2V | ARJ_D | MCU | "blaze up now" | L03 | — |
+| 03 | 6 | F2V | KRS_F, ARJ_N | two-shot, glad | together | L02 | — |
+| 04 | 6 | F2V | ARJ_N | MCU | "blaze up now" | L03 | — |
 | 05 | 8×2 | T2V | AGN_A | STY_DIVINE, aerial: Agni takes his blazing form; seven flames ring Khāṇḍava as if showing the end of an age; the burning forest shines like a golden Meru | — | — | a roar like thunder; SFX_FOREST_FIRE |
 
 **DIALOGUE**
 - L01 · AGN_A · VOX_43 · इससे, मधुसूदन, तुम युद्ध में अमानुषों को भी जीतोगे। …हर बार शत्रुओं पर फेंकने पर यह, उन्हें मारकर, बिना रुके, फिर तुम्हारे हाथ में आएगा। {CE 1.216.22, 24}
-- L02 · KRS_A (with ARJ_D, together) · VOX_13 · [glad] भगवन्, हम सब देवों और असुरों से भी लड़ सकते हैं: फिर साँप के लिए लड़ने वाले अकेले वज्रधारी की क्या बात! {CE 1.216.27}
-- L03 · ARJ_D · VOX_07 · [fierce] इस वन को चारों ओर से बड़ी ज्वाला से घेरकर, जैसा चाहो, अभी जल उठो। {CE 1.216.30}
+- L02 · KRS_F (with ARJ_D, together) · VOX_13 · [glad] भगवन्, हम सब देवों और असुरों से भी लड़ सकते हैं: फिर साँप के लिए लड़ने वाले अकेले वज्रधारी की क्या बात! {CE 1.216.27}
+- L03 · ARJ_N · VOX_07 · [fierce] इस वन को चारों ओर से बड़ी ज्वाला से घेरकर, जैसा चाहो, अभी जल उठो। {CE 1.216.30}
 
 ---
 
 ## P1C06S05 · EXT. KHĀṆḌAVA — DUSK → NIGHT — TWO CHARIOTS, TWO SIDES · ⏱ 0:50
 - **LOC:** LOC_KHANDAVA (burning dusk → night)
-- **CAST:** ARJ_D, KRS_A, CR_HORSE_WHITE_ARJUNA, CR_APE_BANNER, CR_GARUDA_BANNER, CR_FISH_TURTLE, X_DEVA_HOST
+- **CAST:** ARJ_N, KRS_F, CR_HORSE_WHITE_ARJUNA, CR_APE_BANNER, CR_GARUDA_BANNER, CR_FISH_TURTLE, X_DEVA_HOST
 - **CE:** 1.217.1–16 (two chariots on two sides 1.217.1; "some clasped their sons…" 1.217.6; laughing 1.217.11. NOT CE: Kṛṣṇa as charioteer, App. I No. 119; a family of deer; *2121–*2123. Kṛṣṇa's Garuḍa banner is [DESIGN]: the CE says only "with banners", 1.216.26)
 - **HOOK:** "कुछ ने बेटों को गले लगाया… स्नेह से छोड़ न सके" — aur devta Indra se poochhte hain: kya lokon ka pralay aa gaya?
 - **MUSIC:** MUS_P1C06_C (THM_WAR 138 BPM + dissonant choir)
@@ -106,11 +106,11 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | ARJ_D, KRS_A, CR_HORSE_WHITE_ARJUNA, CR_APE_BANNER, CR_GARUDA_BANNER | aerial: two chariots, one on each side of the forest, so fast they seem to whirl | no gap for anything to escape | L01 | SFX_CHARIOT_ROLL |
+| 01 | 8 | ING | ARJ_N, KRS_F, CR_HORSE_WHITE_ARJUNA, CR_APE_BANNER, CR_GARUDA_BANNER | aerial: two chariots, one on each side of the forest, so fast they seem to whirl | no gap for anything to escape | L01 | SFX_CHARIOT_ROLL |
 | 02 | 8 | T2V | — | horror inserts, no glory: creatures leap up crying, half-burnt, eyes bursting | — | — | cries |
 | 03 | 6 | T2V | — | close, firelight: creatures clasping their young, their parents; they do not let go | — | L02 | the music drops to one note |
 | 04 | 6 | T2V | CR_FISH_TURTLE | ponds boiling; dead fish and turtles by the thousand | — | — | SFX_LAKE_BOIL |
-| 05 | 8 | F2V | ARJ_D | MCU: flying creatures rise; he cuts them to pieces and, laughing, throws them into the fire | — | L03 | SFX_ARROW_VOLLEY |
+| 05 | 8 | F2V | ARJ_N | MCU: flying creatures rise; he cuts them to pieces and, laughing, throws them into the fire | — | L03 | SFX_ARROW_VOLLEY |
 | 06 | 6 | T2V | X_DEVA_HOST | STY_DIVINE: heaven, the flames reaching it; the gods go to Indra | — | L04 | — |
 
 **DIALOGUE**
@@ -140,7 +140,7 @@
 
 ## P1C06S07 · EXT. KHĀṆḌAVA — NIGHT — AŚVASENA · ⏱ 0:29
 - **LOC:** LOC_KHANDAVA (under the arrow-roof)
-- **CAST:** ARJ_D, AGN_A, KRS_A, CR_ASHVASENA, CR_ASHVASENA_MOTHER, IND_B
+- **CAST:** ARJ_N, AGN_A, KRS_F, CR_ASHVASENA, CR_ASHVASENA_MOTHER, IND_B
 - **CE:** 1.218.1–11 (Takṣaka at Kurukṣetra 1.218.4; the mother 1.218.5–8; Indra's wind 1.218.9; the curse 1.218.11. NOT CE: *2124–*2126)
 - **HOOK:** Ek maa jo apne bete ko nigal leti hai taaki woh bach sake.
 - **MUSIC:** MUS_P1C06_C
@@ -148,21 +148,21 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 6 | ING | ARJ_D | low angle: he weaves a roof of arrows over the forest; rain hisses into steam on it | nothing can get out | L01 | SFX_ARROW_ROOF_RAIN |
+| 01 | 6 | ING | ARJ_N | low angle: he weaves a roof of arrows over the forest; rain hisses into steam on it | nothing can get out | L01 | SFX_ARROW_ROOF_RAIN |
 | 02 | 8 | ING | CR_ASHVASENA, CR_ASHVASENA_MOTHER | firelight: the snake-mother swallows her son, head first, then the tail; she rises | — | L02 | SFX_COBRA |
-| 03 | 6 | ING | ARJ_D, CR_ASHVASENA, CR_ASHVASENA_MOTHER, IND_B | MS: a broad-edged arrow; her head falls; Indra's wind and rain stun Arjuna for a moment; the young snake slips away | — | — | wind |
-| 04 | 6 | F2V | ARJ_D, AGN_A, KRS_A | three faces, one curse | — | L03 | — |
+| 03 | 6 | ING | ARJ_N, CR_ASHVASENA, CR_ASHVASENA_MOTHER, IND_B | MS: a broad-edged arrow; her head falls; Indra's wind and rain stun Arjuna for a moment; the young snake slips away | — | — | wind |
+| 04 | 6 | F2V | ARJ_N, AGN_A, KRS_F | three faces, one curse | — | L03 | — |
 
 **DIALOGUE**
 - L01 · VAI_A (V.O.) · VOX_00 · सर्पराज तक्षक वहाँ नहीं था: वन जलते समय वह कुरुक्षेत्र में था। {CE 1.218.4}
 - L02 · VAI_A (V.O.) · VOX_00 · बाणों से घिरा अश्वसेन निकल न सका; उसकी माँ उसे निगलकर छुड़ाने लगी: …पहले सिर निगला, फिर पूँछ; पुत्र के लिए आतुर वह नागिन ऊपर उठी। {CE 1.218.5–7}
-- L03 · ARJ_D (with AGN_A and KRS_A, together) · VOX_07 · [cold] यह बिना ठौर के रहे! {CE 1.218.11}
+- L03 · ARJ_N (with AGN_A and KRS_A, together) · VOX_07 · [cold] यह बिना ठौर के रहे! {CE 1.218.11}
 
 ---
 
 ## P1C06S08 · EXT. KHĀṆḌAVA AND THE SKY — NIGHT — ELEVATION #6: INDRA AND THE GODS · ⏱ 0:48
 - **LOC:** LOC_KHANDAVA (the sky above the fire)
-- **CAST:** IND_B, ARJ_D, KRS_A, VRN_A, X_DEVA_HOST, X_RAKSHASA, X_RISHI, CR_GARUDA_BIRDS, CR_ELEPHANT_INDRA
+- **CAST:** IND_B, ARJ_N, KRS_F, VRN_A, X_DEVA_HOST, X_RAKSHASA, X_RISHI, CR_GARUDA_BIRDS, CR_ELEPHANT_INDRA
 - **CE:** 1.218.12–42 (the Vāyavya 1.218.15–17; the white elephant and the vajra 1.218.28–29; the gods' weapons 1.218.30–37; the sages 1.218.42. NOT CE: Skanda and his spear *2130–*2131; *2127–*2129)
 - **HOOK:** Indra safed haathi par vajra chhodta hai: "ये दोनों मारे गए!" — aur Yama, Kubera, Varuṇa, Śiva apne shastra uthaate hain.
 - **MUSIC:** MUS_P1C06_C
@@ -170,13 +170,13 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 6 | ING | IND_B, ARJ_D | wide: Indra's weapon fills the sky, wind churning, clouds pouring; Arjuna looses the Vāyavya | — | — | SFX_AMB_STORM |
+| 01 | 6 | ING | IND_B, ARJ_N | wide: Indra's weapon fills the sky, wind churning, clouds pouring; Arjuna looses the Vāyavya | — | — | SFX_AMB_STORM |
 | 02 | 4 | T2V | — | the storm breaks; the sky clears; the sun's disc in its place | — | L01 | a cool wind |
-| 03 | 6 | ING | CR_GARUDA_BIRDS, ARJ_D | Garuḍa-birds with vajra-like beaks and claws dive; nāgas spit venom; Arjuna cuts them down into the fire | — | — | SFX_ARROW_VOLLEY |
-| 04 | 6 | ING | X_DEVA_HOST, X_RAKSHASA, KRS_A | gods, gandharvas, yakṣas and rākṣasas attack with iron balls, discs and stones; Kṛṣṇa's discus cuts through the daityas and dānavas | — | — | SFX_DISCUS_ZING |
+| 03 | 6 | ING | CR_GARUDA_BIRDS, ARJ_N | Garuḍa-birds with vajra-like beaks and claws dive; nāgas spit venom; Arjuna cuts them down into the fire | — | — | SFX_ARROW_VOLLEY |
+| 04 | 6 | ING | X_DEVA_HOST, X_RAKSHASA, KRS_F | gods, gandharvas, yakṣas and rākṣasas attack with iron balls, discs and stones; Kṛṣṇa's discus cuts through the daityas and dānavas | — | — | SFX_DISCUS_ZING |
 | 05 | 6 | ING | IND_B, CR_ELEPHANT_INDRA | low angle: Indra on his white elephant hurls the vajra | — | L02 | SFX_ELEPHANT_TRUMPET |
 | 06 | 8 | T2V | X_DEVA_HOST, VRN_A | STY_DIVINE: the gods arm — Yama's staff, Kubera's śibikā, Varuṇa's noose, Śiva's vicakra; the Aśvins' blazing herbs, Tvaṣṭṛ's mountain, Mitra's razor-edged discus | — | L03 | — |
-| 07 | 6 | F2V | ARJ_D, KRS_A | MS: the two stand, unafraid, bows strung | — | L04 | — |
+| 07 | 6 | F2V | ARJ_N, KRS_F | MS: the two stand, unafraid, bows strung | — | L04 | — |
 | 08 | 4 | T2V | X_RISHI | sages standing in the sky, amazed | — | L05 | — |
 
 **DIALOGUE**
@@ -190,7 +190,7 @@
 
 ## P1C06S09 · EXT. KHĀṆḌAVA — NIGHT — THE MANDARA PEAK · ⏱ 0:31
 - **LOC:** LOC_KHANDAVA (the sky above the fire)
-- **CAST:** IND_B, ARJ_D
+- **CAST:** IND_B, ARJ_N
 - **CE:** 1.218.43–50 (Indra "very pleased" 1.218.43; "delighting his father" 1.218.46)
 - **MUSIC:** MUS_P1C06_C
 - **SFX:** SFX_MOUNTAIN_SHATTER
@@ -198,9 +198,9 @@
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
 | 01 | 6 | F2V | IND_B | MCU: Indra watching his son, pleased | — | L01 | — |
-| 02 | 6 | ING | ARJ_D | a rain of rocks; his arrows melt it away | — | L02 | stone on stone |
+| 02 | 6 | ING | ARJ_N | a rain of rocks; his arrows melt it away | — | L02 | stone on stone |
 | 03 | 8 | ING | IND_B | STY_DIVINE: Indra tears a great peak of Mandara, trees and all, with both hands, and hurls it | — | — | a rising roar |
-| 04 | 6 | ING | ARJ_D | low angle: blazing arrows; the peak in a thousand pieces, like the sky falling apart with sun, moon and planets | — | L03 | SFX_MOUNTAIN_SHATTER |
+| 04 | 6 | ING | ARJ_N | low angle: blazing arrows; the peak in a thousand pieces, like the sky falling apart with sun, moon and planets | — | L03 | SFX_MOUNTAIN_SHATTER |
 
 **DIALOGUE**
 - L01 · VAI_A (V.O.) · VOX_00 · उनका पराक्रम बार-बार देखकर शक्र परम प्रसन्न हुआ, और फिर उनसे लड़ा। {CE 1.218.43}
@@ -211,7 +211,7 @@
 
 ## P1C06S10 · EXT. KHĀṆḌAVA — NIGHT — "NARA AND NĀRĀYAṆA" · ⏱ 0:50
 - **LOC:** LOC_KHANDAVA (burning night)
-- **CAST:** KRS_A, ARJ_D, IND_B, X_RAKSHASA, X_DEVA_HOST
+- **CAST:** KRS_F, ARJ_N, IND_B, X_RAKSHASA, X_DEVA_HOST
 - **CE:** 1.219.1–22 (the discus returns 1.219.4–7; the voice 1.219.12–18; Indra goes 1.219.19–20. NOT CE: *2132)
 - **HOOK:** Ek ashareeri awaaz Indra se: "ये दोनों देव नर और नारायण हैं।"
 - **MUSIC:** MUS_P1C06_C (drops out under the voice)
@@ -220,12 +220,12 @@
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
 | 01 | 6 | T2V | — | wide: dānavas, nāgas, wolves, bears, elephants, tigers, lions, deer and birds flee from the falling rock | — | — | cries |
-| 02 | 8 | ING | KRS_A, X_RAKSHASA | MS: the discus screams out; rākṣasas fall, smeared with fat and blood like clouds at dusk; it returns to his hand | — | — | SFX_DISCUS_ZING |
-| 03 | 6 | F2V | KRS_A | low angle, firelit | his form very fierce | L01 | — |
+| 02 | 8 | ING | KRS_F, X_RAKSHASA | MS: the discus screams out; rākṣasas fall, smeared with fat and blood like clouds at dusk; it returns to his hand | — | — | SFX_DISCUS_ZING |
+| 03 | 6 | F2V | KRS_F | low angle, firelit | his form very fierce | L01 | — |
 | 04 | 6 | F2V | IND_B | MCU | Indra stands, pleased, praising them | — | — |
 | 05 | 8×2 | T2V | IND_B | the sky, Indra small in it; the voice from nowhere, deep and grave | — | L02 | SFX_SKY_VOICE_BED |
 | 06 | 6 | ING | IND_B, X_DEVA_HOST | wide: Indra turns for heaven; the gods follow | — | — | — |
-| 07 | 4 | F2V | KRS_A, ARJ_D | two-shot | they roar like lions | — | a lion's roar, two voices |
+| 07 | 4 | F2V | KRS_F, ARJ_N | two-shot | they roar like lions | — | a lion's roar, two voices |
 
 **DIALOGUE**
 - L01 · VAI_A (V.O.) · VOX_00 · इस तरह सब प्राणियों को मारते उस सर्वभूतात्मा का रूप अत्यंत उग्र हो गया। {CE 1.219.8}
@@ -235,7 +235,7 @@
 
 ## P1C06S11 · EXT. KHĀṆḌAVA — NIGHT — AGNI SATISFIED; MAYA · ⏱ 0:48
 - **LOC:** LOC_KHANDAVA (burning night; Takṣaka's house)
-- **CAST:** ARJ_D, AGN_A, MAY_A, KRS_A, CR_SHARNGAKA
+- **CAST:** ARJ_N, AGN_A, MAY_A, KRS_F, CR_SHARNGAKA
 - **CE:** 1.219.23–40 (one with a hundred 1.219.26; the smokeless fire 1.219.32–34; Maya 1.219.35–39; the six spared 1.219.40. NOT CE: "fifteen days" *2138; *2133–*2137. The four birds' tale, 1.220–1.225.4, is the series mirror S14)
 - **HOOK:** Maya ki cheekh: "अर्जुन, मेरी ओर दौड़ो!" — aur Arjuna ka jawaab: "मत डरो।"
 - **MUSIC:** MUS_P1C06_C → silence on the chicks
@@ -243,25 +243,25 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | F2V | ARJ_D | MCU: one with a hundred arrows, a hundred with one | — | L01 | SFX_ARROW_VOLLEY |
+| 01 | 8 | F2V | ARJ_N | MCU: one with a hundred arrows, a hundred with one | — | L01 | SFX_ARROW_VOLLEY |
 | 02 | 8 | T2V | AGN_A | STY_DIVINE: above, in the sky, the smokeless fire — blazing eyes, blazing tongue, hair blazing upward | — | L02 | a vast breath |
-| 03 | 8 | ING | MAY_A, AGN_A, KRS_A | MS: an asura runs out of Takṣaka's burning house; Agni, embodied and matted-haired, roaring like a cloud, comes after him; Kṛṣṇa raises the discus | Maya cries out | L03 | — |
-| 04 | 4 | F2V | ARJ_D | MCU, steady | — | L04 | — |
-| 05 | 4 | F2V | KRS_A, AGN_A | two-shot | the discus lowered; the fire turns aside | — | — |
+| 03 | 8 | ING | MAY_A, AGN_A, KRS_F | MS: an asura runs out of Takṣaka's burning house; Agni, embodied and matted-haired, roaring like a cloud, comes after him; Kṛṣṇa raises the discus | Maya cries out | L03 | — |
+| 04 | 4 | F2V | ARJ_N | MCU, steady | — | L04 | — |
+| 05 | 4 | F2V | KRS_F, AGN_A | two-shot | the discus lowered; the fire turns aside | — | — |
 | 06 | 8 | T2V | CR_SHARNGAKA | macro: a hollow in a tree among the flames; four small chicks | — | L05 | SFX_CHICKS; the music to zero |
 
 **DIALOGUE**
 - L01 · VAI_A (V.O.) · VOX_00 · वह सौ बाणों से एक को बेधता, और एक बाण से सौ को; प्राणहीन होकर वे अग्नि में गिरते, मानो साक्षात् काल के मारे। {CE 1.219.26}
 - L02 · VAI_A (V.O.) · VOX_00 · धुआँ-रहित अग्नि ऊपर आकाश में दिखा: …जलती आँखें, जलती जीभ, ऊपर उठे जलते केश; …कृष्ण-अर्जुन का दिया वह अमृत पाकर हुताशन तृप्त हुआ। {CE 1.219.32–34}
 - L03 · MAY_A · VOX_57 · [terrified scream] अर्जुन, मेरी ओर दौड़ो! {CE 1.219.37}
-- L04 · ARJ_D · VOX_07 · [steady] मत डरो। {CE 1.219.38}
+- L04 · ARJ_N · VOX_07 · [steady] मत डरो। {CE 1.219.38}
 - L05 · VAI_A (V.O.) · VOX_00 · उस जलते वन में अग्नि ने छह को नहीं जलाया: अश्वसेन, मय, और चार शार्ङ्गक पक्षी। {CE 1.219.40}
 
 ---
 
 ## P1C06S12 · EXT. KHĀṆḌAVA — DAY — INDRA'S BOONS; SIX DAYS · ⏱ 0:55
 - **LOC:** LOC_KHANDAVA (day; still burning)
-- **CAST:** AGN_A, IND_B, X_DEVA_HOST, ARJ_D, KRS_A
+- **CAST:** AGN_A, IND_B, X_DEVA_HOST, ARJ_N, KRS_F
 - **CE:** 1.225.5–17 ("when Mahādeva is pleased" 1.225.10; five days and one 1.225.15. NOT CE: the Pāśupata request *2159; *2160; *2161; Ganguli's "Madhava" for *mahādevo* and "five and ten days")
 - **HOOK:** Indra ka vachan: "जब भगवान महादेव प्रसन्न होंगे, तब मैं तुम्हें… सारे अस्त्र दूँगा।" — kab? "उस समय को मैं ही जानूँगा।"
 - **MUSIC:** MUS_P1C06_D (one held low string)
@@ -270,10 +270,10 @@
 |---|---|---|---|---|---|---|---|
 | 01 | 8 | T2V | AGN_A | STY_DIVINE: Agni drinks the rivers of fat, satisfied; he shows himself to Arjuna | — | — | the fire slowing |
 | 02 | 8 | ING | IND_B, X_DEVA_HOST | wide: Indra comes down from the sky with the Maruts | — | L01 | — |
-| 03 | 8×2 | F2V | IND_B, ARJ_D | two-shot | Arjuna asks for all the weapons; Indra sets the time | L02 | — |
-| 04 | 4 | F2V | KRS_A, IND_B | MS | Kṛṣṇa asks for everlasting friendship with Pārtha; Indra grants it and returns to heaven | — | — |
+| 03 | 8×2 | F2V | IND_B, ARJ_N | two-shot | Arjuna asks for all the weapons; Indra sets the time | L02 | — |
+| 04 | 4 | F2V | KRS_F, IND_B | MS | Kṛṣṇa asks for everlasting friendship with Pārtha; Indra grants it and returns to heaven | — | — |
 | 05 | 6 | T2V | — | wide, time-lapse: the forest burning day after day | — | L03 | SFX_FOREST_FIRE fading |
-| 06 | 6 | F2V | AGN_A, ARJ_D, KRS_A | MS | Agni gives them leave | L04 | — |
+| 06 | 6 | F2V | AGN_A, ARJ_N, KRS_F | MS | Agni gives them leave | L04 | — |
 
 **DIALOGUE**
 - L01 · IND_B · VOX_44 · तुम दोनों ने यह काम किया जो अमरों के लिए भी कठिन है। वर माँगो: मैं प्रसन्न हूँ। {CE 1.225.8}
@@ -371,7 +371,7 @@
 | 01 | 8 | T2V | — | wide, rising: golden trees, walls of jewels, the hall like a mountain or a cloud, bright as fire, sun and moon | — | — | — |
 | 02 | 8 | ING | X_KIMKARA | the eight thousand Kiṃkaras at the walls and in the air round the hall [DESIGN] | — | L01 | low wind |
 | 03 | 8 | T2V | — | CU → wide: the pond: beryl leaves, lotuses on jewel stalks, turtles and fish, pearl-like drops on the wind | — | L02 | water; birds |
-| 04 | 6 | ING | X_KING | MS: a king walks toward the pond, does not know it, and falls in (the CE's general statement, 2.3.30) | — | L03 | splash |
+| 04 | 6 | ING | X_KING | MS: a king walks toward the pond, does not know it, and falls in [the CE's general statement, 2.3.30] | — | L03 | splash |
 | 05 | 4 | F2V | MAY_A, YUD_D | MS | after fourteen months Maya tells the king: it is finished | — | — |
 
 **DIALOGUE**
@@ -486,7 +486,7 @@
 
 ## P1C06S23 · INT. COUNCIL → EXT. THE ROAD EAST — DAY — THREE SNĀTAKAS · ⏱ 0:30
 - **LOC:** LOC_INDRAPRASTHA_HALL (day), LOC_TIRTHA_FORDS (the rivers east: Gaṇḍakī, Sarayū, Gaṅgā, Śoṇa), LOC_GIRIVRAJA (Goratha hill)
-- **CAST:** KRS_A, YUD_D, BHM_D, ARJ_D, KRS_E, BHM_J, ARJ_K
+- **CAST:** KRS_A, YUD_D, BHM_D, ARJ_D, KRS_G, BHM_K, ARJ_V
 - **CE:** 2.18.1–30 (the snātaka dress 2.18.22; the road 2.18.26–30. NOT CE: *0200–*0201)
 - **HOOK:** Kṛṣṇa: "उसे प्राण-युद्ध से जीतना होगा।"
 - **MUSIC:** MUS_P1C06_F (a road pulse)
@@ -495,7 +495,7 @@
 |---|---|---|---|---|---|---|---|
 | 01 | 8×2 | F2V | KRS_A, YUD_D | MCU | Kṛṣṇa: the time has come; give me Bhīma and Arjuna as a pledge | L01 | — |
 | 02 | 6 | F2V | YUD_D, BHM_D, ARJ_D | MS | Yudhiṣṭhira looks at their glad faces | L02 | — |
-| 03 | 6 | ING | KRS_E, BHM_J, ARJ_K | wide, travelling: three snātakas cross river after river, facing east; Goratha hill, and below it the city of Magadha | — | — | river water; wind |
+| 03 | 6 | ING | KRS_G, BHM_K, ARJ_V | wide, travelling: three snātakas cross river after river, facing east; Goratha hill, and below it the city of Magadha | — | — | river water; wind |
 
 **DIALOGUE**
 - L01 · KRS_A · VOX_13 · हंस और डिम्भक गिर चुके; जरासंध के निधन का यह समय आ गया है। रण में उसे सब सुर-असुर भी नहीं जीत सकते; उसे प्राण-युद्ध से जीतना होगा। …भीमसेन और अर्जुन को जल्दी, धरोहर की तरह, मुझे सौंप दो। {CE 2.18.1–2, 7}
@@ -505,7 +505,7 @@
 
 ## P1C06S24 · EXT./INT. GIRIVRAJA — DAY — "BY NO DOOR" · ⏱ 0:50
 - **LOC:** LOC_GIRIVRAJA (day)
-- **CAST:** KRS_E, BHM_J, ARJ_K, JRS_A, X_BRAHMIN, X_CITIZEN, CR_ELEPHANT_WAR
+- **CAST:** KRS_E, KRS_G, BHM_K, ARJ_V, JRS_A, X_BRAHMIN, X_CITIZEN, CR_ELEPHANT_WAR
 - **CE:** 2.19.1–50 (the drums 2.19.15–16; the Caitya peak 2.19.17–19; the vow 2.19.31. NOT CE: the drums broken *0207–*0208; omens and a fast *0210–*0214; "silent till midnight" *0221; *0227)
 - **HOOK:** Jarāsaṃdha: "सच कहो, कौन हो तुम?" — Kṛṣṇa: "शत्रु के घर में बिना द्वार…"
 - **MUSIC:** — (the bull-hide drums only)
@@ -515,9 +515,9 @@
 |---|---|---|---|---|---|---|---|
 | 01 | 6 | T2V | — | wide, from Goratha: five great hills with cool trees round the city; lodhra woods in flower | — | — | wind |
 | 02 | 6 | ING | X_CITIZEN | MS: three drums of bull-hide, strewn with flowers, sounding | — | — | SFX_BHERI |
-| 03 | 6 | ING | KRS_E, BHM_J, ARJ_K | low wide: the ancient Caitya peak, hung with garlands; three men strike it with their arms and throw it down | — | — | SFX_MOUNTAIN_SHATTER |
+| 03 | 6 | ING | KRS_G, BHM_K, ARJ_V | low wide: the ancient Caitya peak, hung with garlands; three men strike it with their arms and throw it down | — | — | SFX_MOUNTAIN_SHATTER |
 | 04 | 6 | ING | JRS_A, X_BRAHMIN, CR_ELEPHANT_WAR | MS: the king on an elephant; priests carry fire round him | — | — | chant; SFX_ELEPHANT_TRUMPET |
-| 05 | 6 | ING | KRS_E, BHM_J, ARJ_K, X_CITIZEN | tracking: the market; they take garlands by force; the Māgadhas stare at their arms | — | — | SFX_AMB_CITY |
+| 05 | 6 | ING | KRS_G, BHM_K, ARJ_V, X_CITIZEN | tracking: the market; they take garlands by force; the Māgadhas stare at their arms | — | — | SFX_AMB_CITY |
 | 06 | 8×2 | F2V | JRS_A | MCU: he rises to receive them, then sees their arms | his questions | L01 | — |
 | 07 | 8 | F2V | KRS_E | MCU, soft and deep | the door | L02 | — |
 
@@ -529,7 +529,7 @@
 
 ## P1C06S25 · INT. JARĀSAṂDHA'S HALL — DAY — "THE SLAUGHTER OF MEN HAS NEVER BEEN SEEN" · ⏱ 0:50
 - **LOC:** LOC_GIRIVRAJA (the king's hall; day)
-- **CAST:** KRS_E, BHM_J, ARJ_K, JRS_A, MGP_A, X_BRAHMIN
+- **CAST:** KRS_E, BHM_J, ARJ_K, JRS_A, JRS_B, MGP_A, X_BRAHMIN
 - **CE:** 2.20.1–34; 2.21.1–9 (Sahadeva anointed 2.20.29; Brahmā's command 2.20.32–34; the crown 2.21.6. NOT CE: App. I Nos. 5–6; *0233–*0245)
 - **HOOK:** Kṛṣṇa: "मैं शौरि हृषीकेश हूँ… डटकर लड़ो, मागध; या सब राजाओं को छोड़ दो।"
 - **MUSIC:** —
@@ -540,7 +540,7 @@
 | 02 | 8 | F2V | JRS_A | CU | Jarāsaṃdha will not free them | L02 | — |
 | 03 | 6 | ING | JRS_A, MGP_A, X_BRAHMIN | MS | he orders his son anointed; a priest brings herbs | — | — |
 | 04 | 8 | F2V | JRS_A, BHM_J | MS, low: he takes off his crown, smooths his hair, rises | he chooses Bhīma | L03 | — |
-| 05 | 4 | ING | JRS_A, BHM_J, KRS_E | wide | he goes against Bhīma like Bali against Śakra; Bhīma, after counsel with Kṛṣṇa, comes on | — | — |
+| 05 | 4 | ING | JRS_B, BHM_J, KRS_E | wide | he goes against Bhīma like Bali against Śakra; Bhīma, after counsel with Kṛṣṇa, comes on | — | — |
 
 **DIALOGUE**
 - L01 · KRS_E · VOX_13 · [level] …तुम राजाओं को पकड़कर रुद्र को भेंट चढ़ाना चाहते हो। मनुष्यों की बलि कभी देखी नहीं गई; फिर मनुष्यों से देव शंकर का यजन कैसे करना चाहते हो? …मैं शौरि हृषीकेश हूँ, ये दोनों वीर पांडव। डटकर लड़ो, मागध; या सब राजाओं को छोड़ दो। {CE 2.20.8, 10, 23–24}
@@ -551,7 +551,7 @@
 
 ## P1C06S26 · EXT. GIRIVRAJA, A CLEARED PLACE — FOURTEEN DAYS AND NIGHTS · ⏱ 0:35
 - **LOC:** LOC_GIRIVRAJA (the fight, fourteen days and nights)
-- **CAST:** BHM_J, JRS_A, KRS_E, ARJ_K
+- **CAST:** BHM_J, JRS_B, KRS_E, ARJ_K
 - **CE:** 2.21.10–23 (the first of Kārttika to the night of the fourteenth 2.21.17–18; "as if to rouse him" 2.21.19. NOT CE: wrestling holds App. I No. 7; fifteen days *0249–*0250; Vāyu *0251; a twig or reed split as a sign *0252–*0253, App. I No. 8)
 - **HOOK:** "थके शत्रु को… पीड़ा देना ठीक नहीं" — aur Bhīma chhidra pehchaan leta hai.
 - **MUSIC:** — (no music for the fight)
@@ -559,8 +559,8 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8×2 | ING | BHM_J, JRS_A | STY_ACTION — arms as weapons: pulling, dragging, knees, blows like falling rock; arms locked like iron bars; day, night, day | — | L01 | breath, slaps, SFX_THIGH_SLAP |
-| 02 | 6 | F2V | JRS_A | MCU, night: he stops, spent | — | — | breath |
+| 01 | 8×2 | ING | BHM_J, JRS_B | STY_ACTION — arms as weapons: pulling, dragging, knees, blows like falling rock; arms locked like iron bars; day, night, day | — | L01 | breath, slaps, SFX_THIGH_SLAP |
+| 02 | 6 | F2V | JRS_B | MCU, night: he stops, spent | — | — | breath |
 | 03 | 8 | F2V | KRS_E | MCU, as if to rouse Bhīma | — | L02 | — |
 | 04 | 4 | F2V | BHM_J | ECU: he has heard the opening | — | — | — |
 
@@ -572,7 +572,7 @@
 
 ## P1C06S27 · EXT. GIRIVRAJA — THE FOURTEENTH NIGHT — THE BROKEN BACK · ⏱ 0:30
 - **LOC:** LOC_GIRIVRAJA (the fourteenth night; the royal gate at night)
-- **CAST:** BHM_J, JRS_A, KRS_E, ARJ_K, X_CITIZEN
+- **CAST:** BHM_J, JRS_B, KRS_E, ARJ_K, X_CITIZEN
 - **CE:** 2.22.1–10 (he breaks him at the back 2.22.6; "as if asleep" 2.22.10. NOT CE: torn in two *0256–*0258, App. I No. 8; Bhīma's knee, Ganguli)
 - **HOOK:** "क्या हिमालय फट गया? क्या धरती फट रही है?"
 - **MUSIC:** MUS_P1C06_F (one sting at the kill)
@@ -581,7 +581,7 @@
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
 | 01 | 6 | F2V | BHM_J, KRS_E | two shot | Bhīma; Kṛṣṇa urges him | L01–L02 | — |
-| 02 | 8 | F2V | BHM_J, JRS_A | 120 fps: he lifts him high and whirls him a hundred times, bends him at the back, breaks him, and roars | — | — | SFX_BACK_BREAK; the roar; sting |
+| 02 | 8 | F2V | BHM_J, JRS_B | 120 fps: he lifts him high and whirls him a hundred times, bends him at the back, breaks him, and roars | — | — | SFX_BACK_BREAK; the roar; sting |
 | 03 | 6 | T2V | X_CITIZEN | wide, the city at night: people start up in terror; women hold their bellies | — | L03 | SFX_EARTH_TREMOR |
 | 04 | 6 | ING | KRS_E, BHM_J, ARJ_K | wide, the royal gate at night: the king laid there as if asleep; three figures walk away | — | — | silence |
 
@@ -636,71 +636,71 @@
 
 ## P1C06S30 · INT. INDRAPRASTHA → EXT. FOUR ROADS — DAY — THE FOUR QUARTERS · ⏱ 0:13
 - **LOC:** LOC_INDRAPRASTHA_HALL (day), LOC_DIGVIJAYA (four roads out of the city)
-- **CAST:** ARJ_D, YUD_D, BHM_D, NAK_D, SAH_D, CR_APE_BANNER, CR_HORSE_WHITE_ARJUNA, X_SOLDIER_PANDAVA
+- **CAST:** ARJ_N, YUD_D, BHM_N, NAK_N, SAH_N, CR_APE_BANNER, CR_HORSE_WHITE_ARJUNA, X_SOLDIER_PANDAVA
 - **CE:** 2.23.1–10 (NOT CE: Vyāsa assigning the quarters, App. I No. 11; *0266–*0268)
 - **HOOK:** Arjuna: "सब राजाओं से, नृपश्रेष्ठ, मैं कर लाऊँगा।"
 - **MUSIC:** MUS_P1C06_G (a march in four voices)
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | F2V | ARJ_D, YUD_D | MCU | Arjuna, the bow on his shoulder | L01 | — |
-| 02 | 5 | ING | ARJ_D, BHM_D, NAK_D, SAH_D, CR_APE_BANNER, CR_HORSE_WHITE_ARJUNA, X_SOLDIER_PANDAVA | top shot: four armies leave the city by four roads, north, east, south and west | — | — | march |
+| 01 | 8 | F2V | ARJ_N, YUD_D | MCU | Arjuna, the bow on his shoulder | L01 | — |
+| 02 | 5 | ING | ARJ_N, BHM_N, NAK_N, SAH_N, CR_APE_BANNER, CR_HORSE_WHITE_ARJUNA, X_SOLDIER_PANDAVA | top shot: four armies leave the city by four roads, north, east, south and west | — | — | march |
 
 **DIALOGUE**
-- L01 · ARJ_D · VOX_07 · [eager] धनुष, अस्त्र, बाण, वीर्य, पक्ष, भूमि, यश, बल: यह सब मुझे मिल गया, राजन्। …सब राजाओं से, नृपश्रेष्ठ, मैं कर लाऊँगा। {CE 2.23.2–3}
+- L01 · ARJ_N · VOX_07 · [eager] धनुष, अस्त्र, बाण, वीर्य, पक्ष, भूमि, यश, बल: यह सब मुझे मिल गया, राजन्। …सब राजाओं से, नृपश्रेष्ठ, मैं कर लाऊँगा। {CE 2.23.2–3}
 
 ---
 
 ## P1C06S31 · EXT. PRĀGJYOTIṢA — DAY — "I AM THE FRIEND OF INDRA" · ⏱ 0:20
 - **LOC:** LOC_DIGVIJAYA (north-east: Prāgjyotiṣa)
-- **CAST:** ARJ_D, BGD_B, X_SOLDIER_PANDAVA, CR_ELEPHANT_WAR
+- **CAST:** ARJ_N, BGD_B, X_SOLDIER_PANDAVA, CR_ELEPHANT_WAR
 - **CE:** 2.23.11–26 (eight days 2.23.20; "your father's friend" 2.23.25. NOT CE: *0269–*0274)
 - **HOOK:** Bhagadatta: "मैं सुरेन्द्र का सखा हूँ… फिर भी, तात, युद्ध में तुम्हारे सामने नहीं टिक सकता।"
 - **MUSIC:** MUS_P1C06_G
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 6 | ING | ARJ_D, X_SOLDIER_PANDAVA, CR_ELEPHANT_WAR | wide: eight days of battle against Kirātas, Cīnas and men of the sea-marshes | — | — | battle |
+| 01 | 6 | ING | ARJ_N, X_SOLDIER_PANDAVA, CR_ELEPHANT_WAR | wide: eight days of battle against Kirātas, Cīnas and men of the sea-marshes | — | — | battle |
 | 02 | 7 | F2V | BGD_B | MCU: he laughs, unwearied | — | L01 | — |
-| 03 | 7 | F2V | ARJ_D | MCU | — | L02 | — |
+| 03 | 7 | F2V | ARJ_N | MCU | — | L02 | — |
 
 **DIALOGUE**
 - L01 · BGD_B · VOX_70 · [laughing, warm] मैं सुरेन्द्र का सखा हूँ… फिर भी, तात, युद्ध में तुम्हारे सामने नहीं टिक सकता। {CE 2.23.22}
-- L02 · ARJ_D · VOX_07 · [respectful] आप मेरे पिता के सखा हैं… इसलिए मैं आज्ञा नहीं देता: प्रीति से दीजिए। {CE 2.23.25}
+- L02 · ARJ_N · VOX_07 · [respectful] आप मेरे पिता के सखा हैं… इसलिए मैं आज्ञा नहीं देता: प्रीति से दीजिए। {CE 2.23.25}
 
 ---
 
 ## P1C06S32 · EXT. THE NORTH — DAY — THE NORTHERN KURUS · ⏱ 0:20
 - **LOC:** LOC_DIGVIJAYA (north: the mountains, the White Mountain, Lake Mānasa, the gate of northern Harivarṣa)
-- **CAST:** ARJ_D, X_UTTARAKURU_GUARD, X_SOLDIER_PANDAVA, CR_HORSE_WAR
+- **CAST:** ARJ_N, X_UTTARAKURU_GUARD, X_SOLDIER_PANDAVA, CR_HORSE_WAR
 - **CE:** 2.24.1–27; 2.25.1–20 (the Ṛṣikas like the Tārakāmaya war 2.24.25; "no human body can see anything here" 2.25.12. NOT CE: Hemakūṭa and the varṣas round Meru, App. I No. 12; *0275–*0285)
 - **HOOK:** "मनुष्य-देह से यहाँ कुछ देखा नहीं जा सकता।"
 - **MUSIC:** MUS_P1C06_G (the march falls away at the gate)
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 5 | ING | ARJ_D, X_SOLDIER_PANDAVA, CR_HORSE_WAR | aerial, travelling north: snow passes, the Ṛṣika battle, parrot-green and peacock horses led away, Lake Mānasa | — | — | drums; wind |
+| 01 | 5 | ING | ARJ_N, X_SOLDIER_PANDAVA, CR_HORSE_WAR | aerial, travelling north: snow passes, the Ṛṣika battle, parrot-green and peacock horses led away, Lake Mānasa | — | — | drums; wind |
 | 02 | 11 | F2V | X_UTTARAKURU_GUARD | low: huge gatekeepers, glad, before a gate; beyond it only bright mist | — | L01 | silence under the voices |
-| 03 | 4 | F2V | ARJ_D, X_UTTARAKURU_GUARD | MCU | he lowers the bow; divine cloth, ornaments and hides are held out to him | L02 | — |
+| 03 | 4 | F2V | ARJ_N, X_UTTARAKURU_GUARD | MCU | he lowers the bow; divine cloth, ornaments and hides are held out to him | L02 | — |
 
 **DIALOGUE**
 - L01 · X_UTTARAKURU_GUARD (together) · VOX_CROWD · [glad, calm] पार्थ, यह नगर तुम किसी तरह नहीं जीत सकते। …ये उत्तर कुरु हैं; यहाँ युद्ध नहीं होता। …मनुष्य-देह से यहाँ कुछ देखा नहीं जा सकता। {CE 2.25.9, 11–12}
-- L02 · ARJ_D · VOX_07 · [quiet] मैं आपके देश में नहीं घुसूँगा… {CE 2.25.15}
+- L02 · ARJ_N · VOX_07 · [quiet] मैं आपके देश में नहीं घुसूँगा… {CE 2.25.15}
 
 ---
 
 ## P1C06S33 · EXT. CEDI → THE EAST — DAY — ŚIŚUPĀLA'S WELCOME; KARṆA · ⏱ 0:20
 - **LOC:** LOC_DIGVIJAYA (east: the gate of the Cedi city; the eastern plains; the Lauhitya)
-- **CAST:** BHM_D, SHP_A, KRN_C, X_SOLDIER_PANDAVA, X_SOLDIER_KURU, CR_HORSE_WAR, CR_ELEPHANT_WAR
+- **CAST:** BHM_D, BHM_N, SHP_A, KRN_C, X_SOLDIER_PANDAVA, X_SOLDIER_KURU, CR_HORSE_WAR, CR_ELEPHANT_WAR
 - **CE:** 2.26.1–16; 2.27.1–28 (thirty nights 2.26.16; Karṇa 2.27.16–18. NOT CE: *0286–*0294; Ganguli's "marched against Kansa")
 - **HOOK:** "…कर्ण को युद्ध में जीतकर, वश में किया।"
 - **MUSIC:** MUS_P1C06_G (the drums of the east; full at Karṇa)
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 6 | F2V | SHP_A, BHM_D | MS, the city gate: Śiśupāla comes out, laughing, and takes Bhīma's hands | — | L01 | — |
+| 01 | 6 | F2V | SHP_A, BHM_N | MS, the city gate: Śiśupāla comes out, laughing, and takes Bhīma's hands | — | L01 | — |
 | 02 | 4 | ING | SHP_A, BHM_D | the Cedi palace at night: a feast, lamps; the thirty nights pass | — | — | feast |
-| 03 | 10 | ING | BHM_D, KRN_C, X_SOLDIER_PANDAVA, X_SOLDIER_KURU, CR_HORSE_WAR, CR_ELEPHANT_WAR | STY_ACTION — the fourfold army as if shaking the earth; Bhīma against Karṇa; Karṇa beaten | — | L02 | SFX_EARTH_TREMOR |
+| 03 | 10 | ING | BHM_N, KRN_C, X_SOLDIER_PANDAVA, X_SOLDIER_KURU, CR_HORSE_WAR, CR_ELEPHANT_WAR | STY_ACTION — the fourfold army as if shaking the earth; Bhīma, with the gold-dotted mace that Maya gave him (2.3.18), against Karṇa [the mace here is DESIGN]; Karṇa beaten | — | L02 | SFX_EARTH_TREMOR |
 
 **DIALOGUE**
 - L01 · SHP_A · VOX_59 · [laughing, friendly] क्या कर रहे हो यह, अनघ? {CE 2.26.14}
@@ -710,7 +710,7 @@
 
 ## P1C06S34 · EXT. MĀHIṢMATĪ → THE SEA → THE WEST — DAY — AGNI'S TEST · ⏱ 0:22
 - **LOC:** LOC_DIGVIJAYA (south: the Narmadā and Māhiṣmatī; the sea-shore at Bharukaccha; west: the desert, Śākala)
-- **CAST:** SAH_D, NAK_D, SHL_A, X_KING, X_ENVOY, X_SOLDIER_PANDAVA, CR_CAMEL
+- **CAST:** SAH_N, NAK_N, SHL_A, X_KING, X_ENVOY, X_SOLDIER_PANDAVA, CR_CAMEL
 - **CE:** 2.28.1–55; 2.29.1–19 (the fire does not pass him 2.28.31; "a test" 2.28.33; Vibhīṣaṇa 2.28.50–53; ten thousand camels 2.29.17. NOT CE: Nīla's daughter *0299–*0301; Agni's hymn, App. I No. 14; Bhīṣmaka's two days and Kiṣkindhā, App. I No. 13; Ghaṭotkaca to Laṅkā, *0309–*0311, *0314, App. I No. 15)
 - **HOOK:** Aag Sahadeva ko nahi laanghti — "उठो, उठो, कौरव्य; यह परीक्षा मैंने ली थी।"
 - **MUSIC:** MUS_P1C06_G (held breath under the fire)
@@ -718,14 +718,14 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 3 | ING | SAH_D, X_SOLDIER_PANDAVA | wide: fire rises by itself in Sahadeva's army; horses, chariots and mail burning | — | — | SFX_SACRIFICE_FIRE |
-| 02 | 8 | F2V | SAH_D | MCU: he touches water and speaks to the fire | — | L01 | fire |
-| 03 | 7 | F2V | SAH_D | low: he sits on kuśa grass before the fire; it stops at him like the sea at the shore; the voice from the flame | — | L02 | fire falls quiet |
+| 01 | 3 | ING | SAH_N, X_SOLDIER_PANDAVA | wide: fire rises by itself in Sahadeva's army; horses, chariots and mail burning | — | — | SFX_SACRIFICE_FIRE |
+| 02 | 8 | F2V | SAH_N | MCU: he touches water and speaks to the fire | — | L01 | fire |
+| 03 | 7 | F2V | SAH_N | low: he sits on kuśa grass before the fire; it stops at him like the sea at the shore; the voice from the flame | — | L02 | fire falls quiet |
 | 04 | 2 | ING | X_ENVOY | the sea-shore: envoys come back from the south with jewels and sandal | — | — | surf |
-| 05 | 2 | ING | NAK_D, SHL_A, CR_CAMEL | the west: Śalya embraces Nakula; a line of camels heavy with treasure | — | — | camel bells |
+| 05 | 2 | ING | NAK_N, SHL_A, CR_CAMEL | the west: Śalya embraces Nakula; a line of camels heavy with treasure | — | — | camel bells |
 
 **DIALOGUE**
-- L01 · SAH_D · VOX_08S · [steady] यह आरंभ तुम्हारे ही लिए है, कृष्णवर्त्मा; तुम्हें नमस्कार। …यज्ञ में यह विघ्न डालना तुम्हें उचित नहीं, हव्यवाहन। {CE 2.28.27, 29}
+- L01 · SAH_N · VOX_08S · [steady] यह आरंभ तुम्हारे ही लिए है, कृष्णवर्त्मा; तुम्हें नमस्कार। …यज्ञ में यह विघ्न डालना तुम्हें उचित नहीं, हव्यवाहन। {CE 2.28.27, 29}
 - L02 · AGN_A (V.O.) · VOX_43 · [from the fire, gentle] उठो, उठो, कौरव्य; यह परीक्षा मैंने ली थी। …पर तुम्हारे मन की चाही बात मैं करूँगा, पांडव। {CE 2.28.33–34}
 
 ---
@@ -754,7 +754,7 @@
 
 ## P1C06S36 · EXT. THE RĀJASŪYA GROUND — DAY — THE FIRST GUEST-GIFT · ⏱ 0:33
 - **LOC:** LOC_RAJASUYA (the inner altar; the day of consecration)
-- **CAST:** NRD_A, BHS_C, YUD_D, SAH_D, KRS_A, SHP_A, X_BRAHMIN, X_KING
+- **CAST:** NRD_A, BHS_C, YUD_J, SAH_D, KRS_A, SHP_A, X_BRAHMIN, X_KING
 - **CE:** 2.33.1–32 (Nārada's thought 2.33.19; the six 2.33.23; "like the sun among the lights" 2.33.28; the gift 2.33.30. NOT CE: the cow, the madhuparka and the feet *0349–*0350; Śiśupāla's sneer list *0351–*0352)
 - **HOOK:** Nārada, mann mein: "स्वयंभू स्वयं, बल से भरे इस क्षत्र को, फिर ले लेंगे।"
 - **MUSIC:** MUS_P1C06_H (regal, the altar)
@@ -764,7 +764,7 @@
 |---|---|---|---|---|---|---|---|
 | 01 | 6 | ING | NRD_A, X_BRAHMIN, X_KING | wide, crane down: the inner altar shining like a clear starry sky; ṛṣis and kings seated; brāhmaṇas arguing between the rites | — | — | SFX_SACRIFICE_FIRE, murmur |
 | 02 | 7 | F2V | NRD_A, KRS_A | MCU Nārada; his eyes go to Kṛṣṇa | his thought | L01 | — |
-| 03 | 7 | F2V | BHS_C, YUD_D | MS | the six who deserve the gift | L02 | — |
+| 03 | 7 | F2V | BHS_C, YUD_J | MS | the six who deserve the gift | L02 | — |
 | 04 | 8 | F2V | BHS_C, KRS_A | MCU Bhīṣma; rack focus to Kṛṣṇa | — | L03 | — |
 | 05 | 5 | ING | SAH_D, KRS_A, SHP_A | MS: Sahadeva offers the arghya by the rule; Kṛṣṇa accepts it; behind them Śiśupāla rises | — | — | SFX_AMB_COURT |
 
@@ -777,7 +777,7 @@
 
 ## P1C06S37 · EXT. THE RĀJASŪYA GROUND — DAY — "A DOG IN A LONELY PLACE" · ⏱ 0:36
 - **LOC:** LOC_RAJASUYA (the sadas)
-- **CAST:** SHP_A, KRS_A, BHS_C, YUD_D, DRO_C, VYA_B, X_KING
+- **CAST:** SHP_A, KRS_A, BHS_C, YUD_J, DRO_C, VYA_B, X_KING
 - **CE:** 2.34.1–23 (the four names 2.34.6–9; the dog 2.34.19; he walks out 2.34.23. NOT CE: Bhīṣma, Aśvatthāman, Duryodhana and Kṛpa in the list, App. I Nos. 19–20; *0353–*0355)
 - **HOOK:** Śiśupāla: "…जैसे कुत्ता, सूने में हवि की टपकन पाकर, उसे चाटने को।"
 - **MUSIC:** MUS_P1C06_H (tense)
@@ -798,7 +798,7 @@
 
 ## P1C06S38 · EXT. THE RĀJASŪYA GROUND — DAY — SAHADEVA'S FOOT · ⏱ 0:40
 - **LOC:** LOC_RAJASUYA (the sadas)
-- **CAST:** YUD_D, BHS_C, SAH_D, SHP_A, NRD_A, KRS_A, X_KING
+- **CAST:** YUD_J, BHS_C, SAH_D, SHP_A, NRD_A, KRS_A, X_KING
 - **CE:** 2.35.1–29; 2.36.1–7 ("a boy" 2.35.26; the foot 2.36.2–3; flowers and the black deerskin 2.36.6–7. NOT CE: Kṛṣṇa as Rudra and Brahmā *0356–*0359; the avatāra account, App. I No. 21; "he will be killed by me" *0360–*0362; Nārada's speech *0363)
 - **HOOK:** Sahadeva: "…उन सब बलवानों के सिर पर मैंने यह पैर रखा।"
 - **MUSIC:** MUS_P1C06_H
@@ -806,7 +806,7 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 5 | ING | YUD_D, SHP_A | MS: Yudhiṣṭhira hurries after him, speaking softly | — | — | — |
+| 01 | 5 | ING | YUD_J, SHP_A | MS: Yudhiṣṭhira hurries after him, speaking softly | — | — | — |
 | 02 | 8 | F2V | BHS_C | MCU | "a boy" | L01 | — |
 | 03 | 8×2 | F2V | SAH_D | MCU, low angle: the quietest brother speaks | — | L02 | silence under |
 | 04 | 4 | ING | SAH_D | CU: his foot set forward | — | — | — |
@@ -821,7 +821,7 @@
 
 ## P1C06S39 · EXT. THE RĀJASŪYA GROUND — DAY — THE SLEEPING LION · ⏱ 0:17
 - **LOC:** LOC_RAJASUYA (the sadas)
-- **CAST:** SHP_A, X_KING, BHS_C, YUD_D, KRS_A
+- **CAST:** SHP_A, X_KING, BHS_C, YUD_J, KRS_A
 - **CE:** 2.36.8–15; 2.37.1–15 ("I am your general" 2.36.14; dogs at a sleeping lion 2.37.7; the energy in Śiśupāla 2.37.11. NOT CE: "it must not happen" *0364)
 - **HOOK:** Bhīṣma: "…अवश्य अधोक्षज वह तेज फिर लेना चाहते हैं, जो शिशुपाल में है।"
 - **MUSIC:** MUS_P1C06_H
@@ -829,7 +829,7 @@
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
 | 01 | 4 | ING | SHP_A, X_KING | wide: the kings, pale and angry, like roaring lions dragged from meat; Sunītha at their head | — | — | murmur rising |
-| 02 | 8 | F2V | BHS_C, YUD_D | MCU Bhīṣma | the sleeping lion | L01 | — |
+| 02 | 8 | F2V | BHS_C, YUD_J | MCU Bhīṣma | the sleeping lion | L01 | — |
 | 03 | 5 | ING | KRS_A | CU: Kṛṣṇa, still, under Bhīṣma's voice | — | — | — |
 
 **DIALOGUE**
@@ -932,7 +932,7 @@
 
 ## P1C06S44 · EXT. THE RĀJASŪYA GROUND → THE PALACE GATE → INT. MAYA SABHĀ — THE RITE COMPLETED; DURYODHANA STAYS · ⏱ 0:20
 - **LOC:** LOC_RAJASUYA (the rite completed), LOC_INDRAPRASTHA_HALL (the palace gate), LOC_MAYA_SABHA (empty)
-- **CAST:** YUD_D, BHM_D, ARJ_D, NAK_D, SAH_D, KRS_A, DRK_A, CR_GARUDA_BANNER, X_KING, DUR_C, SHK_B
+- **CAST:** YUD_D, YUD_J, BHM_D, ARJ_D, NAK_D, SAH_D, KRS_A, DRK_A, CR_GARUDA_BANNER, X_KING, DUR_C, SHK_B
 - **CE:** 2.42.30–60 (the son crowned 2.42.31; the rite completed 2.42.34; Kṛṣṇa's parting word 2.42.58; Duryodhana and Śakuni stay 2.42.60. NOT CE: the son named; *0405–*0419; Vyāsa's prophecy, App. I No. 30)
 - **HOOK:** V.O.: "…अकेला राजा दुर्योधन, और सुबल का पुत्र शकुनि, उस दिव्य सभा में रह गए।"
 - **MUSIC:** MUS_P1C06_H (regal, then one held note)
@@ -940,7 +940,7 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 4 | ING | YUD_D, X_KING | MS: Śiśupāla's son crowned, seen from behind; the rite completed | — | — | — |
+| 01 | 4 | ING | YUD_J, X_KING | MS: Śiśupāla's son crowned, seen from behind; the rite completed | — | — | — |
 | 02 | 6 | F2V | KRS_A, DRK_A, CR_GARUDA_BANNER, YUD_D, BHM_D, ARJ_D, NAK_D, SAH_D | MS: the cloud-dark chariot with the Garuḍa banner; Yudhiṣṭhira and his brothers following on foot; Kṛṣṇa stops a moment | — | L01 | SFX_CHARIOT_ROLL |
 | 03 | 10 | ING | DUR_C, SHK_B | wide, slow push-in: the empty divine hall; two men left in it | — | L02 | wind in the hall |
 
@@ -952,7 +952,7 @@
 
 ## P1C06S45 · INT. MAYA SABHĀ — DAY — THE CRYSTAL FLOOR AND THE POOL · ⏱ 0:35
 - **LOC:** LOC_MAYA_SABHA (day)
-- **CAST:** DUR_C, SHK_B, X_SERVANT, BHM_D, ARJ_D, NAK_D, SAH_D
+- **CAST:** DUR_C, DUR_F, SHK_B, X_SERVANT, BHM_D, ARJ_D, NAK_D, SAH_D
 - **CE:** 2.43.1–12 (the laughers: the servants, then Bhīma, Arjuna and the twins, 2.43.6–7 — no Draupadī. NOT CE: more tricks *0420–*0424)
 - **HOOK:** V.O.: "वह अमर्षी उनकी वह हँसी सह न सका; पर अपना चेहरा सँभाले रहा…"
 - **MUSIC:** MUS_P1C06_I (light, then it sours)
@@ -966,8 +966,8 @@
 | 04 | 4 | ING | X_SERVANT | MS: the servants laugh hard; they bring fine clothes on the king's order | — | — | laughter |
 | 05 | 6 | ING | BHM_D, ARJ_D, NAK_D, SAH_D | MS: Bhīma, Arjuna and the twins laugh (the V.O. runs over 05–07) | — | L01 | laughter echoing |
 | 06 | 6 | ING | DUR_C | ECU: water dripping from his face; he keeps his face still and does not look at them | — | — | the laughter cuts out |
-| 07 | 4 | ING | DUR_C | MS: he lifts his cloth again to wade onto dry ground — laughter again; his forehead strikes a door that looks open; at a real door, thinking it shut, he turns back | — | — | a dull knock |
-| 08 | 2 | ING | DUR_C | wide: he leaves the hall | — | — | — |
+| 07 | 4 | ING | DUR_F | MS: he lifts his cloth again to wade onto dry ground — laughter again; his forehead strikes a door that looks open; at a real door, thinking it shut, he turns back | — | — | a dull knock |
+| 08 | 2 | ING | DUR_F | wide: he leaves the hall | — | — | — |
 
 **DIALOGUE**
 - L01 · VAI_A (V.O.) · VOX_00 · [quiet] उसे ऐसी दशा में देखकर, महाबली भीमसेन, और अर्जुन, और दोनों यमज, सब तब हँस पड़े। …वह अमर्षी उनकी वह हँसी सह न सका; पर अपना चेहरा सँभाले रहा, और उनकी ओर देखा तक नहीं। {CE 2.43.7–8}
@@ -976,7 +976,7 @@
 
 ## P1C06S46 · EXT. THE ROAD TO HĀSTINAPURA — DUSK — "FIRE, POISON OR WATER" · ⏱ 1:00
 - **LOC:** LOC_HASTINAPURA_ROAD (dusk)
-- **CAST:** DUR_C, SHK_B
+- **CAST:** DUR_F, SHK_B
 - **CE:** 2.43.13–36; 2.44.1–22 (Śiśupāla struck down 2.43.22; fire, poison or water 2.43.27; "neither woman nor man" 2.43.29; the plan 2.44.18–19. NOT CE: "victory by trickery" *0434)
 - **HOOK:** Duryodhana: "मैं आग में ही घुस जाऊँगा, या विष खा लूँगा, या जल में उतर जाऊँगा।"
 - **MUSIC:** MUS_P1C06_J (THM_SHAKUNI first full statement)
@@ -984,19 +984,19 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 3 | ING | DUR_C, SHK_B | wide, the dusk road: a chariot; Śakuni speaks again and again; Duryodhana does not answer | — | — | SFX_CHARIOT_ROLL |
+| 01 | 3 | ING | DUR_F, SHK_B | wide, the dusk road: a chariot; Śakuni speaks again and again; Duryodhana does not answer | — | — | SFX_CHARIOT_ROLL |
 | 02 | 5 | F2V | SHK_B | MCU | — | L01 | — |
-| 03 | 2 | ING | DUR_C | CU: he burns, silent | — | — | — |
-| 04 | 8 | F2V | DUR_C | MCU | Śiśupāla struck down | L02 | — |
-| 05 | 6×3 | F2V | DUR_C | slow push-in to ECU | fire, poison, water | L03 | the wheels fade out |
-| 06 | 4 | ING | DUR_C, SHK_B | two-shot: Śakuni talks him down — the allies, the gods who could not beat them in battle | — | — | — |
+| 03 | 2 | ING | DUR_F | CU: he burns, silent | — | — | — |
+| 04 | 8 | F2V | DUR_F | MCU | Śiśupāla struck down | L02 | — |
+| 05 | 6×3 | F2V | DUR_F | slow push-in to ECU | fire, poison, water | L03 | the wheels fade out |
+| 06 | 4 | ING | DUR_F, SHK_B | two-shot: Śakuni talks him down — the allies, the gods who could not beat them in battle | — | — | — |
 | 07 | 8×2 | F2V | SHK_B | MCU, silky | the way | L04 | — |
 | 08 | 4 | ING | SHK_B | CU: dice rattle in his closed fist | — | — | SFX_DICE_RATTLE |
 
 **DIALOGUE**
 - L01 · SHK_B · VOX_11 · [soft] दुर्योधन, किस कारण से तुम आहें-सी भरते चल रहे हो? {CE 2.43.18cd}
-- L02 · DUR_C · VOX_10 · [low] देखो, सात्वतों के मुखिया ने शिशुपाल को गिरा दिया; और वहाँ एक भी पुरुष उसके पीछे नहीं चला। {CE 2.43.22}
-- L03 · DUR_C · VOX_10 · [burning] मैं आग में ही घुस जाऊँगा, या विष खा लूँगा, या जल में उतर जाऊँगा: मैं जी नहीं सकूँगा। …जो मैं आज उनके पास आई ऐसी लक्ष्मी को सह लूँ, वह मैं न स्त्री हूँ, न अ-स्त्री; न पुरुष, न अ-पुरुष। {CE 2.43.27, 29}
+- L02 · DUR_F · VOX_10 · [low] देखो, सात्वतों के मुखिया ने शिशुपाल को गिरा दिया; और वहाँ एक भी पुरुष उसके पीछे नहीं चला। {CE 2.43.22}
+- L03 · DUR_F · VOX_10 · [burning] मैं आग में ही घुस जाऊँगा, या विष खा लूँगा, या जल में उतर जाऊँगा: मैं जी नहीं सकूँगा। …जो मैं आज उनके पास आई ऐसी लक्ष्मी को सह लूँ, वह मैं न स्त्री हूँ, न अ-स्त्री; न पुरुष, न अ-पुरुष। {CE 2.43.27, 29}
 - L04 · SHK_B · VOX_11 · [silk] कुंतीपुत्र को द्यूत प्रिय है, पर वह खेलना नहीं जानता; और ललकारा गया, तो वह राजेंद्र लौट न सकेगा। मैं खेलने में कुशल हूँ: धरती पर मेरे जैसा कोई नहीं। {CE 2.44.18–19ab}
 
 ---
@@ -1052,7 +1052,7 @@
 
 ## P1C06S49 · INT. DHṚTARĀṢṬRA'S CHAMBER — NIGHT — WHO LAUGHED · ⏱ 0:55
 - **LOC:** LOC_HASTINAPURA_CHAMBERS (night, alone together), LOC_MAYA_SABHA (his memory), LOC_RAJASUYA (his memory)
-- **CAST:** DHR_B, DUR_C, X_KING, BHM_D, DRP_B, NAK_D, SAH_D, BGD_B, EKL_B, KRS_A, YUD_D, DHM_A, VYA_B, NRD_A, ARJ_D, DHD_A
+- **CAST:** DHR_B, DUR_C, DUR_F, X_KING, BHM_D, DRP_B, NAK_D, SAH_D, BGD_B, EKL_B, KRS_A, YUD_J, DHM_A, VYA_B, NRD_A, ARJ_D, DHD_C
 - **CE:** 2.46.6–35; 2.47.1–31; 2.48.1–42; 2.49.1–25 ("enough of dice" 2.46.12; who laughed, in his telling 2.46.27–30; Sahadeva shows the door 2.46.33–34; the ant-gold 2.48.4; Draupadī sees all have eaten 2.48.41; Ekalavya's sandals 2.49.8; Kṛṣṇa consecrates him 2.49.15; the yoke 2.49.24. NOT CE: *0454–*0458; App. I No. 32; *0470; *0477; *0481. Janamejaya's question 2.46.1–5 is OTT only)
 - **HOOK:** Duryodhana: "जैसे अंधे ने जुआ उलटा बाँध दिया हो…" — aur andhe pita ka chehra.
 - **MUSIC:** MUS_P1C06_J (his memory: the theme warped)
@@ -1063,12 +1063,12 @@
 | 02 | 8 | F2V | DUR_C | MCU | who laughed (his voice runs over 03–04) | L02 | — |
 | 03 | 2 | ING | BHM_D | his memory, his grade: Bhīma laughing, on "वृकोदर" | — | — | — |
 | 04 | 4 | ING | DRP_B | his memory, his grade: Draupadī laughing with the women, on "द्रौपदी" [DESIGN: as he tells it; CE 2.43.7 does not name her] | — | — | — |
-| 05 | 2 | ING | NAK_D, SAH_D, DUR_C | his memory: the twins hold him at the false door; Sahadeva points the way, kindly | — | — | — |
+| 05 | 2 | ING | NAK_D, SAH_D, DUR_F | his memory: the twins hold him at the false door; Sahadeva points the way, kindly | — | — | — |
 | 06 | 3 | ING | X_KING, BGD_B | his memory: kings held at the door; ant-gold heaped; one-footed men with horses of every colour; Bhagadatta's ivory swords | — | — | — |
 | 07 | 2 | ING | DRP_B | his memory: Draupadī, not eating, watches that everyone down to the dwarfs has eaten | — | — | — |
 | 08 | 3 | ING | EKL_B | CU: a right hand without a thumb sets down a pair of sandals | — | — | — |
-| 09 | 6 | ING | KRS_A, YUD_D, DHM_A, VYA_B, NRD_A, ARJ_D, BHM_D | his memory: Kṛṣṇa pours from Varuṇa's conch over Yudhiṣṭhira; Arjuna and Bhīma with the fans (his V.O. runs over 09–10) | — | L03 | massed conches |
-| 10 | 5 | ING | DHD_A, BHM_D, ARJ_D, NAK_D, SAH_D, KRS_A, X_KING | his memory: kings fall at the conch-blast; the eight laugh | — | — | laughter, warped |
+| 09 | 6 | ING | KRS_A, YUD_J, DHM_A, VYA_B, NRD_A, ARJ_D, BHM_D | his memory: Kṛṣṇa pours from Varuṇa's conch over Yudhiṣṭhira; Arjuna and Bhīma with the fans (his V.O. runs over 09–10) | — | L03 | massed conches |
+| 10 | 5 | ING | DHD_C, BHM_D, ARJ_D, NAK_D, SAH_D, KRS_A, X_KING | his memory: kings fall at the conch-blast; the eight laugh | — | — | laughter, warped |
 | 11 | 8 | F2V | DUR_C | MCU, to his blind father | the yoke | L04 | — |
 | 12 | 2 | ING | DHR_B | CU: the father's face on "blind" [BRIDGE] | — | — | silence |
 

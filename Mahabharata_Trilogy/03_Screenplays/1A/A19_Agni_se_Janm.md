@@ -56,13 +56,13 @@
 | Vaiśaṃpāyana (voice only) | `CH_VAISHAMPAYANA` | Narrates 1.153.7–8 |
 | The guest brāhmaṇa (on screen, then voice) | `CH_GUEST_BRAHMIN` (new), look GBR_A | 1.153.3–12; tells all of 1.154–1.155 |
 | Yudhiṣṭhira, Bhīma, Arjuna, Nakula, Sahadeva | YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C | 1.153.2, 5, 9–12 |
-| Kuntī | `CH_KUNTI`, look KUN_C | 1.153.5 |
+| Kuntī | `CH_KUNTI`, look KUN_G | 1.153.5 |
 | The host brāhmaṇa of Ekacakrā | `CH_EKACHAKRA_BRAHMIN`, look EKB_A | 1.153.3–4 |
 | Drupada | `CH_DRUPADA`, look DRU_B | 1.154.25; 1.155.1–33 |
 | Yāja | `CH_YAJA`, look YAJ_A | 1.155.7–9, 15–20, 29–30, 34, 36–37, 47–48 |
 | Upayāja | `CH_UPAYAJA`, look UPY_A | 1.155.7–19, 30–32 |
 | Pṛṣatī, Drupada's queen | `CH_PRISHATI` (new), look PRS_A | 1.155.34–35, 47 |
-| Dhṛṣṭadyumna | `CH_DHRISHTADYUMNA`, look DHD_A | 1.155.37–40, 49, 51 |
+| Dhṛṣṭadyumna | `CH_DHRISHTADYUMNA`, look DHD_A (out of the fire), DHD_C (A19.4) | 1.155.37–40, 49, 51 |
 | Kṛṣṇā (Draupadī) | `CH_DRAUPADI`, look DRP_A | 1.155.41–45, 50 |
 | The sky voice | `VOX_24` | 1.155.40, 44–45 |
 | Droṇa | `CH_DRONA`, look DRO_C | 1.155.51–52 |
@@ -95,7 +95,7 @@ The same rules as A04 (`A04_Pratigya_Bhishma.md`, section 2). "…" in a line ma
 
 ACTION [CE 1.153.2]: ब्राह्मण का घर। पांडव (YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C) वहीं रहते हैं, वेद पढ़ते हुए [DESIGN: रात, एक दीपक]।
 
-ACTION [CE 1.153.3–6]: कुछ दिन बाद, कठोर व्रत वाला एक ब्राह्मण (GBR_A) ठहरने आता है। घर का ब्राह्मण (EKB_A), जिसका व्रत है हर अतिथि का सत्कार, उसे स्थान देता है। पांडव और कुंती (KUN_C) उसके पास बैठते हैं; वह देशों, तीर्थों, राजाओं के चरित और नगरों की कथाएँ कहता है।
+ACTION [CE 1.153.3–6]: कुछ दिन बाद, कठोर व्रत वाला एक ब्राह्मण (GBR_A) ठहरने आता है। घर का ब्राह्मण (EKB_A), जिसका व्रत है हर अतिथि का सत्कार, उसे स्थान देता है। पांडव और कुंती (KUN_G) उसके पास बैठते हैं; वह देशों, तीर्थों, राजाओं के चरित और नगरों की कथाएँ कहता है।
 
 VAIŚAṂPĀYANA (V.O.) [CE 1.153.7–8]:
 "अंत में उसने पांचाल की कथा कही: याज्ञसेनी का अद्भुत स्वयंवर; धृष्टद्युम्न और शिखंडी का जन्म; और यज्ञ में कृष्णा का, बिना गर्भ के, जन्म।"
@@ -211,7 +211,7 @@ ACTION [BRIDGE]: आग की रोशनी में कृष्णा क�
 
 `[AD-17-06] [CE 1.155.51–52] EXT. LOC_DRONA_ASHRAMA — DAWN · 1:43:35`
 
-ACTION [CE 1.155.51]: द्रोण (DRO_C) धृष्टद्युम्न (DHD_A) को अपने घर लाते हैं [DESIGN: अभ्यास-भूमि; द्रोण उसके हाथ में धनुष देते हैं]।
+ACTION [CE 1.155.51]: द्रोण (DRO_C) धृष्टद्युम्न (DHD_C) को अपने घर लाते हैं [DESIGN: अभ्यास-भूमि; द्रोण उसके हाथ में धनुष देते हैं]।
 
 ATITHI (V.O.) [CE 1.155.51–52]:
 "प्रतापी भारद्वाज पांचाल के धृष्टद्युम्न को अपने घर ले आए, और अस्त्रों के लिए उसे शिष्य बनाया। …होनी टल नहीं सकती, यह मानकर, महाबुद्धि द्रोण ने यह किया: अपनी कीर्ति की रक्षा के लिए।"

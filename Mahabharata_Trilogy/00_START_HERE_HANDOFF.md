@@ -139,7 +139,12 @@
       - Trailer ki Gāndhārī wali line (1.103.13) ab film mein bhi wahi shabd hai: "मैं अपने पति से आगे नहीं बढ़ूँगी।" Yeh uska mann ka nishchay hai (V.O., honth nahi hilte), kyunki shlok "iti kṛtaniścayā" kehta hai.
       - Ek look, ek ID: `KRN_Y` A07 mein peeth se aur A12 mein chehre se, wahi yuva Karṇa hai.
       - **"Kisne kiya" aur "kiske haath ne kiya" alag baatein hain.** 1.119.36 *daṃśayām āsa* aur 1.119.39 *prākṣepayat* causative kriya hain: Duryodhana ne dasvaaya, Duryodhana ne vish dalvaaya. CE sirf haath ka naam nahi deta. A10 ke notes isi hisaab se theek hue.
-   3. **Continuity Bible (naya):** har character ki timeline (umar, look, baal, gehne, nishaan, vachan); har yoddha ke hathiyaar, dhvaja, rath, ghode, sārathi (kab, kisse mile); har astra ka ek hi look aur awaaz; har jagah ka haal samay ke saath; aur ise jaanchne wala script. Yuddh ke astra Parva 6–10 ka CE padhkar hi bharne hain.
+   3. **Continuity Bible: ho gayi (23 Dec), `07_Continuity_Bible/`.** 8 files + README + checker. Kholne ki jagah: `07_Continuity_Bible/README.md`.
+      - `00` kahani ke saal aur janm; `01` 353 looks, har ek ki umar aur CE window; `02` har yoddha ke hathiyaar, rath, ghode, jhanda, shankh (kab, kisse mile, kab gaye); `03` har astra ka ek look, ek awaaz; `04` 73 jagahon ka haal samay ke saath, aur 5 sabhaon ke pakke naksho; `05` chhoti cheezein; `06` kasam, shaap, raaz (kaun kab se jaanta hai), ghaav; `07` kaunsa shot dobara wahi lagega (38 locked shots).
+      - `python3 -I tools/check_continuity.py` → "problems: none". Paanch jaan-boojhkar daali galtiyan sab pakdi gayin (Karṇa bina kavach arena mein, Khāṇḍava se pehle Gāṇḍīva, galat jagah, sabha mein Draupadī resham mein, ek look mein do haalat).
+      - Is kaam mein 59 naye looks bane: ek look = ek haalat (jaise Bhīma sabha mein alag, vanvaas ko nikalte hue alag). Yeh nayi reference images hain, bahut si ek hi sheet ki.
+      - CE se do sudhaar: Kaumodakī **Varuṇa** ne di (1.216.25), Agni ne nahi; Duryodhana ka jhanda "nāga" yahan haathi hai (7.80.24–26 saath padhkar).
+      - Sabha mein baithne ka naksha aur astron ke look **[DESIGN]** hain, ab locked. Parva 5–18 ki entries "WAR SLOT" hain: verse dekha hua hai, par scene poora parva padhkar hi banega.
    4. **Side-stories series, 1A ke 15 episodes (S01–S15):** lambaai CE tay karega (jitne shlok, utni lambaai). 77 EXT cards aur frame, lagbhag 4,100 shlok (Pauṣya gadya mein hai).
    5. **Aakhir mein:** poore 1A ki sab files ek zip mein Captain ko.
 

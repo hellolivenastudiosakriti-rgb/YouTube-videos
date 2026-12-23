@@ -70,7 +70,7 @@
 | Vaiśaṃpāyana (voice only) | `CH_VAISHAMPAYANA` | Narrates 1.102, 1.103.9–11, 1.104.1–3, 10–11, 15–17, 1.105.4–5, 10, 1.106.7, 12–14 |
 | Bhīṣma | `CH_BHISHMA`, look BHS_B | Guards the realm by the śāstras (1.102.11); raised the three like sons (1.102.15); weeps for joy (1.105.26) |
 | Dhṛtarāṣṭra | `CH_DHRITARASHTRA`, look DHR_A; name card **धृतराष्ट्र** [BRIDGE] | Strongest of all (1.102.19); eyeless (1.102.23) |
-| Pāṇḍu | `CH_PANDU`, look PAN_A; name card **पांडु** [BRIDGE] | Best of archers (1.102.19); lion-toothed, elephant-shouldered, bull-eyed (1.105.2); lion-chested (1.105.6); in the forest: arrows, sword, bow, bright mail (1.106.10). Look Bible changed 20 Dec |
+| Pāṇḍu | `CH_PANDU`, look PAN_A; PAN_C (mail, sword, bow) on the conquest and in the forest (A07.7); name card **पांडु** [BRIDGE] | Best of archers (1.102.19); lion-toothed, elephant-shouldered, bull-eyed (1.105.2); lion-chested (1.105.6); in the forest: arrows, sword, bow, bright mail (1.106.10). Look Bible changed 20 Dec |
 | Vidura | `CH_VIDURA`, look VID_A; name card **विदुर** [BRIDGE] | None his equal in dharma in the three worlds (1.102.20) |
 | Townsfolk; merchants and craftsmen | `X_CITIZEN`, `X_CRAFTSMAN` | 1.102.4, 13–14 |
 | Brāhmaṇas | `X_BRAHMIN` | Tell Bhīṣma of Gāndhārī's boon (1.103.9) |
@@ -372,7 +372,7 @@ ACTION [CE 1.106.5]: उस धन से धृतराष्ट्र (DHR_A)
 
 SOUND: संगीत नहीं। हवा, पत्ते, दूर कोई पक्षी। [DESIGN]
 
-ACTION [CE 1.106.6, 8]: कुंती (KUN_B) और माद्री (MDR_A) के साथ पांडु। हिमालय की दक्षिणी ढलान (LOC_HIMAVAT_SOUTH): ऊपर बर्फ़ से ढके शिखर, नीचे बड़े शाल-वन।
+ACTION [CE 1.106.6, 8]: कुंती (KUN_B) और माद्री (MDR_A) के साथ पांडु (PAN_C)। हिमालय की दक्षिणी ढलान (LOC_HIMAVAT_SOUTH): ऊपर बर्फ़ से ढके शिखर, नीचे बड़े शाल-वन।
 
 VAIŚAṂPĀYANA (V.O.) [CE 1.106.7]:
 "महल और सुंदर शय्याएँ छोड़कर… पांडु सदा वन में रहने लगे, शिकार में लगे।"

@@ -7,7 +7,7 @@
 
 ## P2C07S01 · EXT. UPAPLAVYA — THE WEDDING · ⏱ 2:00
 - **LOC:** LOC_UPAPLAVYA (festive day)
-- **CAST:** ABH_A, UTA_A, ARJ_I, YUD_G, KRS_B, BAL_B, VRT_A, SDS_A, DRP_F, DRU_C, X_YADAVA, X_MUSICIAN
+- **CAST:** ABH_C, UTA_A, ARJ_I, YUD_G, KRS_B, BAL_B, VRT_A, SDS_A, DRP_F, DRU_C, X_YADAVA, X_MUSICIAN
 - **CE:** 4.67.14–38 (thirteenth year over 4.67.14; the allies arrive 4.67.15–24; Kṛṣṇa's gifts 4.67.25; conches and drums 4.67.26; Kṛṣṇā outshines all 4.67.30; Uttarā "like Indra's daughter" 4.67.31; Arjuna accepts her for Saubhadra 4.67.32–34; Virāṭa's dowry 4.67.35)
 - **HOOK:** Ek ladka aur ek ladki — dono solah ke. Darshak inhe pyaar karne lagein; Part III mein inhe kya dekhna hai, yeh hum jaante hain.
 - **MUSIC:** MUS_P2C07_A
@@ -16,11 +16,11 @@
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
 | 01 | 8 | T2V | X_YADAVA | wide — the Vṛṣṇi host rolls into Upaplavya: elephants, horses, chariots without end | — | — | SFX_ELEPHANT_TRUMPET, SFX_HORSE_NEIGH |
-| 02 | 8 | ING | KRS_B, BAL_B, ABH_A | MS — Kṛṣṇa garlanded, Balarāma with his plough; between them a boy of sixteen | — | L01 | — |
+| 02 | 8 | ING | KRS_B, BAL_B, ABH_C | MS — Kṛṣṇa garlanded, Balarāma with his plough; between them a boy of sixteen | — | L01 | — |
 | 03 | 8 | F2V | VRT_A, SDS_A, UTA_A | MS — Sudeṣṇā leads the Matsya women; Uttarā, adorned like Indra's daughter | — | — | conches, drums |
 | 04 | 8 | F2V | DRP_F | MCU — Kṛṣṇā outshines them all; a rare smile | — | — | — |
-| 05 | 8×2 | F2V | ARJ_I, YUD_G, UTA_A, ABH_A | MS — Arjuna accepts the bride for his son; Yudhiṣṭhira receives her as daughter-in-law | — | L02 | MUS shehnai |
-| 06 | 8 | F2V | ABH_A, UTA_A | CU two-shot — hold a beat: a glance, a hidden smile | — | — | — |
+| 05 | 8×2 | F2V | ARJ_I, YUD_G, UTA_A, ABH_C | MS — Arjuna accepts the bride for his son; Yudhiṣṭhira receives her as daughter-in-law | — | L02 | MUS shehnai |
+| 06 | 8 | F2V | ABH_C, UTA_A | CU two-shot — hold a beat: a glance, a hidden smile | — | — | — |
 
 **DIALOGUE**
 - L01 · VAI_A (V.O.) · VOX_00 · तेरहवाँ वर्ष पूरा हुआ। उपप्लव्य में पांडव इकट्ठे हुए — और धनंजय आनर्त से जनार्दन को, दाशार्हों को और अभिमन्यु को ले आया। {CE 4.67.14–15}

@@ -1,0 +1,78 @@
+# 05 · Props chain: where every important thing comes from, whose hand it is in, where it ends
+
+What this file is for: a prop has a life. It is given, carried, broken, returned. This file follows each important thing from its first shot to its last one across all the films, so that it never appears before its time, never changes its look, and never comes back after it is gone.
+
+Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_KITS.md`). Codes like `PR_…` point to the design sheets in `05_Design_Registers_P01-04/02_PROPS_WEAPONS_CHARIOTS.md`.
+
+- **LOCKED LOOK**: the CE's words first; [DESIGN] where the CE is silent. Both stay the same in all parts.
+- "gone" = never again on screen, except in a memory (`07_RECALL_SCENES.md`).
+
+---
+
+## 1. Things that travel through the whole story
+
+| PROP | FIRST | THE CHAIN | LAST | LOCKED LOOK |
+|---|---|---|---|---|
+| **Śakuni's dice** `PR_DICE_SABHA` | in his palm, 2.44 (P1C06S46) | his palm → "the dice are my arrows" 2.51.3 → the board, first game 2.53–2.58 → the last stake 2.67.21 | 2.67. After that only in words: Arjuna, Sahadeva and Śakuni speak of them until the war | long four-sided dice of old ivory, brown at the edges, deep-cut marks filled with black; kept in a pouch at his belt (SHK_B) [DESIGN]. He turns them with two fingers. **Never made of bones: not in the CE** |
+| **Kaṅka's dice** `PR_DICE_KANKA` | 4.6.1, wrapped in cloth under his arm | beryl, gold, ivory, black and red pieces (4.1.21) | the king throws one at his face (4.63.44) | bright, small, jewel-like. They must NOT look like Śakuni's |
+| **the die that strikes** | 4.63.44 | from Virāṭa's hand to Yudhiṣṭhira's nose; the blood is caught before it falls (4.63.45–47) | 4.64 | one beryl die with a chipped corner after it [DESIGN] |
+| **Draupadī's hair** (treated as a prop because the CE does) | wet with the water of the last bath, mantra-pure (2.60.23) | seized (2.60.22) → loose, blood-wet garment (2.70.9; 2.71.18) → gathered on the right side and hidden in Virāṭa's house (4.8.1) → seized again by Kīcaka (4.15.7) → loosed in anger (4.15.36) → **held out to Kṛṣṇa in her left hand: "raised by Duḥśāsana's hand" (5.80.34–36)** | WAR SLOT | long, dark, rippling, curled at the ends (5.80.33–34). Which look has it loose: `01_CHARACTER_TIMELINES.md` §2 |
+| **the one garment** `PR_DRAUPADI_ONE_CLOTH` | 2.60.15 | the same kind of cloth appears again and again (2.61.41): same colour, same weave → the heap in the middle of the hall → she leaves in one blood-stained garment (2.70.9) | 2.71 | plain white cotton, no border [DESIGN, looks DRP_J, DRP_C, DRP_L]; every garment in the heap is identical |
+| **Gāndhārī's cloth** `PR_GANDHARI_CLOTH` | 1.103.13 | folded many times, tied by herself → one glimpse from under its edge after the war: the tips of Yudhiṣṭhira's toes, and his nails lose their beauty (11.15.6–7, WAR SLOT) [toes, not fingers: our reading, he is bowing to her feet] | 15.45 | dark cloth, folded many times [the colour is DESIGN, set in P1C02S33]; older and thinner each time, never changed for a new one |
+| **Karṇa's basket** `PR_KARNA_BASKET` | 1.104.13; in full 3.292.6–7 | wicker, spread inside, sealed with wax, smooth, with a lid → Aśvanadī → Carmaṇvatī → Yamunā → Gaṅgā → Campā (3.292.25–26) → Rādhā | 3.293 | the same basket in both tellings, with the same saffron thread on the lid [thread: DESIGN] |
+| **Aśvatthāman's jewel** | birth | in his forehead all his life → asked for (10.15.27) and given up (10.16.19) → Bhīma hands it to Draupadī (10.16.25) → by her word Yudhiṣṭhira wears it on his head (10.16.33–35) | Part 3 | a clear oval stone set in the skin, no gold round it [DESIGN]; after it a plain wound |
+| **Varuṇa's conch of the consecration** | 2.49.14 | Kṛṣṇa pours from it; hundreds of conches answer; kings fall (2.49.15–18) | 2.49 | larger than any war conch, gold-washed inside |
+| **the iron Bhīma** | WAR SLOT 11.11.15–23 | made ready by Kṛṣṇa; crushed in the blind king's arms | 11.11 | same height as BHM in the war looks |
+
+## 2. Things of Film 1A
+
+| PROP | FROM – TO | WHO HOLDS IT | LOCKED LOOK |
+|---|---|---|---|
+| the arrow dam | 1.94.23–24 | young Devavrata | thousands of plain reed arrows; water bulges behind |
+| Satyavatī's boat and oar | 1.94.41–45; memory 1.99.6–11 | her | a long wooden boat, one steering oar |
+| Pāṇḍu's white umbrella and fans | 1.118.10 | carried over his body | the same umbrella as at his crowning [DESIGN] |
+| the hundred and one pots | 1.107.18–24 | guards | black clay, a lamp for each |
+| the poisoned food | 1.119.39–41 (after the river) | Duryodhana's plan; Yuyutsu warns | one covered bronze bowl [DESIGN] |
+| the ropes of creepers | 1.119.34–35 | Duryodhana ties, Bhīma breaks | thick green creepers |
+| the ball and the reeds | 1.122.12–18 | the boys; Droṇa | a small wooden ball (*vīṭā*); a handful of reeds, each hitting the last |
+| Ekalavya's clay Droṇa | 1.123.12–37 | Ekalavya | rough river clay, with Droṇa's nose and beard [DESIGN]; rain has already softened it when the real Droṇa stands beside it |
+| the dog's seven arrows | 1.123.19 | — | unfletched reed arrows; the dog is alive and not bleeding [DESIGN] |
+| the bird on the tree | 1.123.46–66 | — | a wooden bird; only its head falls |
+| the lamp of the dark meal | 1.123.2–4 | the cook | a clay lamp on a low wall |
+| the arena's iron boar, the horn | 1.125.23–24 | — | iron boar turning on a post; it keeps five arrows in its mouth |
+| the lac house and its secret door | 1.132–1.137 | Purocana; Vidura's digger | planks level with the floor |
+| the one torch | 1.136.9–10 | Bhīma | a pine brand; the same one lights three places |
+| Baka's cart | 1.148; 1.151 | Bhīma | rice heaped, two buffaloes |
+| Arjuna's torch on the Gaṅgā | 1.158 | Arjuna | he whirls it as a shield |
+| the svayaṃvara bow | 1.176.9–11; 1.179.16 | Drupada; Arjuna | huge, stiff, dark; gold bands. It goes back to Drupada's armoury and is not Gāṇḍīva |
+| the target and the machine | 1.176.10; 1.179.16–17 | — | a gold target above a turning ring in the air. **No fish, no water, no mirror** |
+| Draupadī's white garland | 1.179.22 | on Arjuna's neck | white flowers; dry on a peg in the potter's hut [DESIGN] |
+| the alms of the first day | 1.182 | the word before the eyes | an empty clay bowl by the door |
+| the clay floor and the kuśa bed | 1.184.8–9 | Sahadeva spreads it | the order of the bodies is fixed: `04` §3 |
+| the prayer of the rule: twelve years | 1.204; 1.205 | — | the armoury door: she and Yudhiṣṭhira sit inside |
+| Maya's jewels, mace and conch | 2.3 | Maya | brought together in one journey from Bindusaras |
+| Jarāsaṃdha's garlands and sandal paste | 2.19 | the three take them from the shops | coloured clothes, flowers, bright earrings, arms rubbed with sandal and aloe (2.19.24–26) |
+| the first honour (*arghya*) | 2.33 | Sahadeva pours it for Kṛṣṇa | a plain copper pot [DESIGN]; it is still on the floor when Śiśupāla dies |
+| the wet clothes, the new clothes | 2.43.5–6 | Duryodhana | what they bring him must be finer than what he wore |
+| the stakes | 2.53.22 – 2.58 | from Yudhiṣṭhira's side to Śakuni's | the gem on its necklace is the first; it stays on the board's edge, in every wide shot, until 2.65 [DESIGN] |
+| the ornaments of the five | 2.58.9; given back 2.65; stripped 2.68 | — | after the first game they walk out rich again; after the second in deerskin (2.68.1) |
+| the ruru deerskins | 2.68.1; 2.70.11 | the five | the same five skins for the first months of the forest |
+| Dhaumya's kuśa | 2.71.21 | Dhaumya | pointed to the south-west |
+
+## 3. Things of Film 1B (up to B09, and the known ones after it)
+
+| PROP | FROM – TO | WHO HOLDS IT | LOCKED LOOK |
+|---|---|---|---|
+| the food that does not end | 3.4.1–3 | the Sun's word | **no vessel**: the CE has a boon, not a pot. Show an ordinary cooking fire and a pot of theirs |
+| the five men's weapons in the śamī | 4.5; 4.38 | Nakula ties them | `02` §1–4 |
+| the corpse on the branch | 4.5.27 | — | wrapped; they say: our mother, a hundred and eighty years old (4.5.28) |
+| the fire-sticks and the deer | 3.295 | a brāhmaṇa; a deer | two sticks tied with grass |
+| the thousand-petalled lotus | 3.146 | the wind; Draupadī | one flower, no other colour like it |
+| Bṛhannaḍā's conch bangles | 4.10.1 | Arjuna | long, gold-set; they cover much of the forearms, but the CE says the bow-scars are hard to hide (4.2.21): let us see an edge of a scar |
+| Sudeṣṇā's golden vessel | 4.14.17; 4.15 | Draupadī | covered, narrow neck |
+| the five cloths | 4.61.13; 4.64.34 | Uttara; Uttarā's dolls | two white (Droṇa, Kṛpa), one bright yellow (Karṇa), two blue (Aśvatthāman, Duryodhana) |
+| the bronze vessel of blood | 4.63.47 | Draupadī | gold-bright bronze, full of water |
+
+## 4. Never on screen in any part (not in the CE)
+
+Dice of bone · a jar called *akṣaya-pātra* · a fish or a reflection at the svayaṃvara · a ring in the well · a boatman after the lac house · a prayer or a hand from the sky at the garment · Draupadī laughing alone at Duryodhana ("the blind man's son") · a peacock feather or a flute on Kṛṣṇa.

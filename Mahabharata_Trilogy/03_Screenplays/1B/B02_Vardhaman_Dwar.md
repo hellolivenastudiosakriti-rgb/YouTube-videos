@@ -26,10 +26,10 @@
 - **"Chaudahve varsh raajya milega"** (*0022) bhi CE nahi. Dono Ganguli mein hain (Vulgate).
 - **"Bārah varsh" CE mein "saat aur paanch varsh" hai** (3.4.2); line waise hi rakhi.
 - **Pehle nagar ke log (3.1), phir brāhmaṇ (3.2):** purane production mein dono mila diye the.
-- **Draupadī ka look:** gate par wahi ek vastra (2.71.18; A36 wala din), DRP_C. Rasoi se van ka look DRP_D [DESIGN]; CE nahi batata kab badla.
+- **Draupadī ka look:** gate par wahi ek vastra (2.71.18; A36 wala din), DRP_L. Rasoi se van ka look DRP_D [DESIGN]; CE nahi batata kab badla.
 
 **Look Bible, cards aur production mein CE sudhaar** (Captain ka niyam: "Abhi CE ke hisaab se hi chalte hai"):
-1. DRP_C (Ekavastrā) ab P2 mein bhi (`P2C01` S04).
+1. DRP_L (Ekavastrā, geeli aur khoon-sani) ab P2 mein bhi (`P2C01` S04).
 2. Production `P2C01`: purane S04–S05 (3:15, saari lines paraphrase) ki jagah naye S04–S06 (3:00, 11 CE lines). Chapter 0:15 chhota.
 3. `MUS_P2C01_C` ab teeno scenes ka cue: dwaar ka vilaap, raat ka shabdheen veda-ghosh, sooryoday.
 
@@ -46,9 +46,9 @@
 
 | On screen | ID and look | CE marker |
 |---|---|---|
-| Yudhiṣṭhira | `CH_YUDHISHTHIRA`, look YUD_E | 3.1.31–35; 3.2.2, 52; 3.3.3, 14; 3.4.4–7 |
-| Bhīma; Arjuna; Nakula; Sahadeva | looks BHM_E; ARJ_E; NAK_E; SAH_E | 3.1.9; 3.4.4 |
-| Draupadī | `CH_DRAUPADI`, looks DRP_C (B02.1), DRP_D (B02.3) | 3.1.9; 3.4.5–7 |
+| Yudhiṣṭhira | `CH_YUDHISHTHIRA`, looks YUD_R (the day of the going-out to the sunrise), then YUD_E | 3.1.31–35; 3.2.2, 52; 3.3.3, 14; 3.4.4–7 |
+| Bhīma; Arjuna; Nakula; Sahadeva | looks BHM_R; ARJ_R; NAK_R; SAH_R, then the _E looks from Kāmyaka on | 3.1.9; 3.4.4 |
+| Draupadī | `CH_DRAUPADI`, looks DRP_L (B02.1), DRP_D (B02.3) | 3.1.9; 3.4.5–7 |
 | Dhaumya | `CH_DHAUMYA`, look DHM_A | 3.3.4–9; 3.4.4, 10 |
 | Sūrya | `CH_SURYA`, look SUR_A | 3.4.1–3 |
 | The narrator (voice) | `VAI_A` (V.O.) | 3.4.7 |
@@ -74,7 +74,7 @@ The same rules as A04 (`../1A/A04_Pratigya_Bhishma.md`, section 2). "…" in a l
 
 **⏱ 0:03 · इंटेंसिटी 5**
 
-ACTION [CE 3.1.8–10]: काले पर्दे के बाद, धूप। हस्तिनापुर का वर्धमान द्वार खुलता है। पांडव निकलते हैं, उत्तर की ओर मुँह किए, शस्त्र लिए, कृष्णा के साथ: युधिष्ठिर (YUD_E), भीम (BHM_E), अर्जुन (ARJ_E), नकुल (NAK_E), सहदेव (SAH_E), सब मृगचर्म के उत्तरीय में [CE 2.68.1]; द्रौपदी (DRP_C) उसी एक वस्त्र में [CE 2.71.18; वही दिन]। धौम्य (DHM_A) आगे। इंद्रसेन आदि लगभग चौदह सेवक (X_SERVANT) तेज़ रथों पर पीछे आते हैं, स्त्रियों को साथ लेकर।
+ACTION [CE 3.1.8–10]: काले पर्दे के बाद, धूप। हस्तिनापुर का वर्धमान द्वार खुलता है। पांडव निकलते हैं, उत्तर की ओर मुँह किए, शस्त्र लिए, कृष्णा के साथ: युधिष्ठिर (YUD_R), भीम (BHM_R), अर्जुन (ARJ_R), नकुल (NAK_R), सहदेव (SAH_R), सब मृगचर्म के उत्तरीय में [CE 2.68.1]; द्रौपदी (DRP_L) उसी एक वस्त्र में [CE 2.71.18; वही दिन]। धौम्य (DHM_A) आगे। इंद्रसेन आदि लगभग चौदह सेवक (X_SERVANT) तेज़ रथों पर पीछे आते हैं, स्त्रियों को साथ लेकर।
 
 ACTION [CE 3.1.11–14]: नगर के लोग (X_CITIZEN) जान जाते हैं। शोक से पीड़ित, बिना डरे, वे बार-बार भीष्म, विदुर, द्रोण और गौतम (कृप) की निंदा करते हैं: जहाँ पापी दुर्योधन राज करना चाहता है, वहाँ न कुल बचा, न वे, न उनके घर; दुर्योधन गुरुओं से द्वेष करने वाला, लोभी, घमंडी, नीच, स्वभाव से निर्दय है।
 
@@ -90,7 +90,7 @@ ACTION [CE 3.1.19–30]: वे कहते हैं कि पांडवो
 
 ACTION [CE 3.1.31–32]: युधिष्ठिर कहते हैं, वे धन्य हैं कि ब्राह्मणों को आगे रखकर प्रजा, स्नेह और करुणा से बँधी, उनमें वे गुण भी देखती है जो उनमें नहीं; भाइयों सहित वे सबसे एक विनती करते हैं।
 
-YUDHIṢṬHIRA (YUD_E) [CE 3.1.33–35]:
+YUDHIṢṬHIRA (YUD_R) [CE 3.1.33–35]:
 "भीष्म पितामह, राजा, विदुर, मेरी माता, और नागसाह्वय में मेरे अधिकतर सुहृद्: शोक और संताप से व्याकुल उन सबकी, हमारा हित चाहकर, तुम सब मिलकर यत्न से रक्षा करना। बहुत दूर आ गए हो, लौट जाओ; फिर मिलने की शपथ है तुम्हें। मेरे स्वजन तुम्हारे पास धरोहर हैं; उन पर स्नेह रखना।"
 
 CITIZENS (X_CITIZEN) [CE 3.1.37cd]:
@@ -110,7 +110,7 @@ ACTION [CE 3.1.41–43]: कुछ ब्राह्मण (X_BRAHMIN) स्�
 
 ACTION [CE 3.2.1]: भोर। वन जाने को तैयार पांडवों के आगे भिक्षा पर जीने वाले ब्राह्मण खड़े हैं।
 
-YUDHIṢṬHIRA (YUD_E) [CE 3.2.2]:
+YUDHIṢṬHIRA (YUD_R) [CE 3.2.2]:
 "हमारा सब कुछ हर लिया गया, राज्य हर लिया गया, श्री हर ली गई। फल, मूल और मांस खाकर हम दुखी होकर वन जाएँगे।"
 
 ACTION [CE 3.2.3–4]: वे कहते हैं, वन दोषों से भरा है, साँपों और हिंसक जीवों से; ब्राह्मणों का कष्ट देवताओं को भी गिरा दे, उन्हें तो क्या; ब्राह्मण लौट जाएँ।
@@ -122,7 +122,7 @@ ACTION [CE 3.2.6–13]: ब्राह्मण कहते हैं, दे�
 
 ACTION [CE 3.2.14–48]: यह कहकर राजा शोक करते हुए धरती पर बैठ जाते हैं। ब्राह्मणों में से एक, शौनक (X_BRAHMIN; [DESIGN: बिना नाम-पट्टी]), योग और सांख्य में कुशल, उन्हें समझाते हैं: शोक, स्नेह, तृष्णा और धन के दुख। (पूरा उपदेश OTT में।)
 
-YUDHIṢṬHIRA (YUD_E) [CE 3.2.52]:
+YUDHIṢṬHIRA (YUD_R) [CE 3.2.52]:
 "तिनके, धरती, जल, और चौथी, मीठी सच्ची वाणी: सज्जनों के घरों में ये कभी नहीं टूटते।"
 
 ACTION [CE 3.2.49–79]: (युधिष्ठिर कहते हैं, धन उन्हें भोग के लिए नहीं, आश्रितों को पालने के लिए चाहिए; गृहस्थ कुत्तों, श्वपचों और पक्षियों के लिए भी भोजन धरती पर रखे। शौनक कहते हैं, तप करो, तप से सिद्धि मिलती है। दोनों वचन OTT में।)
@@ -133,7 +133,7 @@ ACTION [CE 3.2.49–79]: (युधिष्ठिर कहते हैं, �
 
 ACTION [CE 3.3.1–2]: युधिष्ठिर भाइयों के बीच पुरोहित धौम्य के पास जाते हैं।
 
-YUDHIṢṬHIRA (YUD_E) [CE 3.3.3]:
+YUDHIṢṬHIRA (YUD_R) [CE 3.3.3]:
 "न इन्हें छोड़ सकता हूँ, न देने की शक्ति मेरे पास है। यहाँ मैं क्या करूँ? भगवन्, आप बताइए।"
 
 ACTION [CE 3.3.4–8]: धौम्य (DHM_A) एक मुहूर्त ध्यान करते हैं। फिर: पहले, जब सृष्ट प्राणी भूख से बहुत पीड़ित थे, सविता ने, पिता की तरह, उन पर करुणा की; सूर्य की किरणें रस खींचती हैं, चंद्रमा के तेज से भीगी धरती पर ओषधियाँ जन्म लेती हैं।
@@ -281,7 +281,7 @@ Every spoken line, with its verse. The Sanskrit is quoted only as a pāda for fi
 - None. Every image is a CE verse.
 
 **[DESIGN] (where the CE is silent):**
-- Draupadī leaves in her hall look (DRP_C), on the same day as A36 (2.71.18). From the kitchen (B02.3) she is in the forest look (DRP_D). The CE does not say when she changed; this is the Captain's open question on the first days of exile.
+- Draupadī leaves in the garment of the hall, wet and blood-stained (DRP_L), on the same day as A36 (2.71.18). From the kitchen (B02.3) she is in the forest look (DRP_D). The CE does not say when she changed; this is the Captain's open question on the first days of exile.
 - The citizens' and brāhmaṇas' lines go to a few voices from the crowd (X_CITIZEN, X_BRAHMIN).
 - Śaunaka is one of the brāhmaṇas, with no name card; his teaching is in the OTT version.
 - The night's Vedic sound and the 108 names are music, without words.

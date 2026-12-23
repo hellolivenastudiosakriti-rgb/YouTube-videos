@@ -38,7 +38,7 @@
 
 ## P3C10S02 · EXT. THE GAṄGĀ — THE NIGHT OF THE DEAD · ⏱ 2:45
 - **LOC:** LOC_GANGA_TIRTHA (the night of the dead)
-- **CAST:** VYA_B, DHR_C, GAN_C, KUN_E, YUD_G, BHM_G, ARJ_I, NAK_G, SAH_G, DRP_G, BHS_D, DRO_D, KRN_E, DUR_E, SHK_B, DUH_C, ABH_A, UPP_PRA, UPP_SUT, UPP_SKR, UPP_STN, UPP_SSN, GHT_A, X_SOLDIER_KURU, X_SOLDIER_PANDAVA, X_WIDOW
+- **CAST:** VYA_B, DHR_D, GAN_C, KUN_E, YUD_G, BHM_G, ARJ_I, NAK_G, SAH_G, DRP_G, BHS_D, DRO_D, KRN_E, DUR_E, SHK_B, DUH_C, ABH_A, UPP_PRA, UPP_SUT, UPP_SKR, UPP_STN, UPP_SSN, GHT_A, X_SOLDIER_KURU, X_SOLDIER_PANDAVA, X_WIDOW
 - **CE:** 15.40.1–4 (at nightfall Vyāsa walks into the Bhāgīrathī and calls all the worlds); 15.40.6–11 (a tumult under the water as of the two armies; the dead kings rise by thousands — Bhīṣma and Droṇa first; Draupadī's sons, Saubhadra, Ghaṭotkaca, Karṇa, Duryodhana, Śakuni, Duḥśāsana…); 15.40.14–15 (each in his own dress and banner; divine garments; without enmity, without pride); 15.40.17–18 (Vyāsa gives Dhṛtarāṣṭra divine sight; Gāndhārī sees all her sons); 15.41.1–5, 15.41.8–9 (they meet without anger — the Pāṇḍavas with Karṇa, Saubhadra, Draupadī's sons; one whole night with no grief and no fear); 15.41.11 (at dawn they embrace and go back as they came); 15.41.18–20 (Vyāsa: "the women who wish their husbands' worlds may enter the Jāhnavī"; they bow to their father-in-law and walk into the river)
 - **HOOK:** Ek raat ke liye Gaṅgā apne saare mṛtak lauta deti hai — aur ek andha pita pehli baar apne beton ko dekhta hai.
 - **MUSIC:** MUS_P3C10_B (THM_MAIN on a single soft bansuri)
@@ -52,11 +52,11 @@
 | 03 | 8×2 | ING | BHS_D, DRO_D, X_SOLDIER_KURU, X_SOLDIER_PANDAVA | wide — out of the river, with banners and chariots, the dead rise by thousands; Bhīṣma and Droṇa first | — | L02 | — |
 | 04 | 8 | ING | KRN_E, DUR_E, SHK_B, DUH_C | MS — Karṇa, Duryodhana, Śakuni, Duḥśāsana walk up out of the water, shining, without anger | — | — | — |
 | 05 | 8 | ING | ABH_A, UPP_PRA, UPP_SUT, UPP_SKR, UPP_STN, UPP_SSN, GHT_A | MS — Saubhadra, Draupadī's five sons, Ghaṭotkaca | — | — | — |
-| 06 | 8×2 | F2V | DHR_C | CU — the blind king's eyes; for the first time in his life he sees — and what he sees is his sons | — | L03 | — |
+| 06 | 8×2 | F2V | DHR_D | CU — the blind king's eyes; for the first time in his life he sees — and what he sees is his sons | — | L03 | — |
 | 07 | 8×2 | ING | YUD_G, BHM_G, ARJ_I, NAK_G, SAH_G, KRN_E | MS — five brothers and Karṇa meet, at last, as brothers | — | L04 | — |
 | 08 | 8 | ING | DRP_G, UPP_PRA, UPP_SUT, UPP_SKR, UPP_STN, UPP_SSN | MS — a mother and her five sons | — | — | — |
 | 09 | 8 | F2V | VYA_B | MS, first light, standing in the water | — | L05 | — |
-| 10 | 8 | ING | X_WIDOW, DHR_C | wide, dawn — the dead go back into the river; women in white bow to the old king and walk after them into the water | — | L06 | SFX_CONCH_FAR |
+| 10 | 8 | ING | X_WIDOW, DHR_D | wide, dawn — the dead go back into the river; women in white bow to the old king and walk after them into the water | — | L06 | SFX_CONCH_FAR |
 
 **DIALOGUE**
 - L01 · VAI_A (V.O.) · VOX_00 · रात आने पर सब व्यास के पास आए। धर्मात्मा धृतराष्ट्र पाण्डवों के साथ, एकाग्र मन से ऋषियों के पास बैठे; गान्धारी के साथ स्त्रियाँ; नगर और जनपद के लोग। तब महातेजस्वी व्यास ने भागीरथी के पवित्र जल में उतरकर सब लोकों को पुकारा। {CE 15.40.1–4}
@@ -70,7 +70,7 @@
 
 ## P3C10S03 · EXT. THE FOREST — THE FIRE · ⏱ 1:45
 - **LOC:** LOC_HASTINAPURA_CHAMBERS (shot 01), LOC_FOREST_HERMITAGE (forest fire)
-- **CAST:** NRD_A, YUD_G, DHR_C, GAN_C, KUN_E, SNJ_B
+- **CAST:** NRD_A, YUD_G, DHR_D, GAN_C, KUN_E, SNJ_B
 - **CE:** 15.45.1 (two years later Nārada comes to Yudhiṣṭhira); 15.45.16–19 (the king wanders homeless; Sañjaya his guide, Pṛthā Gāndhārī's eye; a wind, a great forest fire); 15.45.22–27 ("go, Sañjaya" — "this death is not undesirable for those who left home of their own will"); 15.45.28–31 (he sits facing east with Gāndhārī and Kuntī, in yoga, still as wood; the fire takes them); 15.45.32–33 (Sañjaya escapes and goes to the Himālaya)
 - **HOOK:** Hamara sutradhaar aakhri baar dikhta hai — aag se bachkar, Himālaya ki or akela.
 - **MUSIC:** MUS_P3C10_C (calm acceptance cue)
@@ -79,18 +79,18 @@
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
 | 01 | 8 | ING | NRD_A, YUD_G | MS — in Hastinapura the sage arrives; the king knows before he speaks | — | L01 | — |
-| 02 | 8 | ING | DHR_C, GAN_C, KUN_E, SNJ_B | tracking — Sañjaya leads the blind king; Kuntī leads the blindfolded queen | — | L02 | — |
+| 02 | 8 | ING | DHR_D, GAN_C, KUN_E, SNJ_B | tracking — Sañjaya leads the blind king; Kuntī leads the blindfolded queen | — | L02 | — |
 | 03 | 6 | T2V | — | wind; then smoke; then a wall of fire across the forest | — | — | SFX_FOREST_FIRE |
-| 04 | 8×2 | F2V | DHR_C, SNJ_B | two-shot — the old king to his charioteer | — | L03, L04, L05 | — |
-| 05 | 8 | ING | DHR_C, GAN_C, KUN_E | MS — three old people sit facing east, still as wood, as the fire comes | — | — | SFX_FOREST_FIRE |
+| 04 | 8×2 | F2V | DHR_D, SNJ_B | two-shot — the old king to his charioteer | — | L03, L04, L05 | — |
+| 05 | 8 | ING | DHR_D, GAN_C, KUN_E | MS — three old people sit facing east, still as wood, as the fire comes | — | — | SFX_FOREST_FIRE |
 | 06 | 8 | F2V | SNJ_B | wide — Sañjaya walks alone toward far white mountains | — | L06 | silence |
 
 **DIALOGUE**
 - L01 · VAI_A (V.O.) · VOX_00 · पाण्डवों के लौटने के दो वर्ष बाद देवर्षि नारद युधिष्ठिर के पास आए। {CE 15.45.1}
 - L02 · NRD_A (V.O.) · VOX_37 · राजा बेघर होकर वन में भटकने लगे; दोनों देवियाँ और संजय उनके पीछे। ऊबड़-खाबड़ में संजय राजा के मार्गदर्शक थे, और निर्दोष पृथा गान्धारी की आँख। एक दिन गंगा में स्नान करके वे आश्रम की ओर लौट रहे थे — कि हवा उठी, और एक भयंकर दावानल ने चारों ओर से पूरे वन को घेरकर जला डाला। {CE 15.45.16–19}
-- L03 · DHR_C · VOX_02 · जाओ, संजय, जहाँ आग तुम्हें कभी न जलाए। हम यहाँ अग्नि से युक्त होकर परम गति को जाएँगे। {CE 15.45.23}
+- L03 · DHR_D · VOX_02 · जाओ, संजय, जहाँ आग तुम्हें कभी न जलाए। हम यहाँ अग्नि से युक्त होकर परम गति को जाएँगे। {CE 15.45.23}
 - L04 · SNJ_B · VOX_20 · राजन्, यह व्यर्थ आग से मृत्यु आपके लिए अनिष्ट होगी — और अग्नि से छूटने का कोई उपाय मुझे नहीं दिखता। अब क्या करना है, आप ही कहिए। {CE 15.45.24–25}
-- L05 · DHR_C · VOX_02 · अपनी इच्छा से घर छोड़ चुके हमारे लिए यह मृत्यु अनिष्ट नहीं। तपस्वियों के लिए जल, अग्नि, वायु या उपवास — सब प्रशंसित हैं। जाओ, संजय — देर मत करो। {CE 15.45.26–27}
+- L05 · DHR_D · VOX_02 · अपनी इच्छा से घर छोड़ चुके हमारे लिए यह मृत्यु अनिष्ट नहीं। तपस्वियों के लिए जल, अग्नि, वायु या उपवास — सब प्रशंसित हैं। जाओ, संजय — देर मत करो। {CE 15.45.26–27}
 - L06 · NRD_A (V.O.) · VOX_37 · संजय ने उनकी प्रदक्षिणा की और कहा — "आत्मा को योग में लगाइए, प्रभु।" गान्धारी, तुम्हारी माता पृथा, और तुम्हारे पिता राजा — तीनों दावानल से जा मिले। पर महामात्र संजय उस आग से बच निकला; मैंने उसे गंगा-तट पर तपस्वियों से घिरा देखा — उन्हें सब बताकर वह तेजस्वी सूत हिमालय की ओर चला गया। {CE 15.45.29, 15.45.31–33}
 
 ---
@@ -174,7 +174,7 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | ARJ_J, VJR_A, X_YADAVA | wide — a column of women, old men and children leaves the white city; Arjuna, grey now, leads; the boy Vajra beside him | — | L01 | — |
+| 01 | 8 | ING | ARJ_J, VJR_A, X_YADAVA | wide — a column of women, old men and children leaves the white city; Arjuna, grey now, Gāṇḍīva heavy in his hand, leads; the boy Vajra beside him | — | L01 | — |
 | 02 | 8×2 | T2V | — | behind them the sea rises and walks into Dvārakā, street by street, jewels and all | — | — | SFX_DAM_BURST |
 | 03 | 8 | ING | X_ABHIRA, ARJ_J | wide — on a ridge in Pañcanada, cowherd robbers with staffs watch the column | — | L02 | — |
 | 04 | 6 | F2V | ARJ_J | MCU — almost a smile | — | L03 | — |
@@ -207,7 +207,7 @@
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
 | 01 | 8 | ING | YUD_I, PKT_A, X_CITIZEN | MS — the old king sets the crown on a young head | — | L01 | — |
-| 02 | 8 | ING | YUD_I, BHM_I, ARJ_J, NAK_I, SAH_I, DRP_H, CR_DOG_DHARMA, X_CITIZEN | wide — seven leave the city: five brothers, a woman, a dog; the people follow a long way and turn back | — | L02 | — |
+| 02 | 8 | ING | YUD_I, BHM_I, ARJ_J, NAK_I, SAH_I, DRP_H, CR_DOG_DHARMA, X_CITIZEN | wide — seven leave the city: five brothers, a woman, a dog; Gāṇḍīva still in Arjuna's hand, two quivers on his back; the people follow a long way and turn back | — | L02 | — |
 | 03 | 8×2 | ING | AGN_A, ARJ_J | MS — on a red shore a man of fire stands in the path like a mountain | — | L03 | — |
 | 04 | 6 | F2V | ARJ_J | MS — he throws Gāṇḍīva and the two quivers into the red sea | — | — | SFX_AMB_SEA |
 | 05 | 6 | T2V | — | from a far shore: a white city under the waves | — | — | — |

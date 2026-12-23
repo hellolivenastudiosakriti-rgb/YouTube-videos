@@ -5,7 +5,7 @@
 ---
 
 ## P2C01S01 · EXT. THE ŚAMĪ BY THE CREMATION GROUND — DAY (late light) — "IF EVEN ONE IS RECOGNISED" · ⏱ 1:05
-- **LOC:** LOC_SHAMI_CREMATION (late light [DESIGN]; the CE gives no time)
+- **LOC:** LOC_SHAMI_CREMATION (late light [DESIGN; the CE gives no time])
 - **CAST:** YUD_E, ARJ_E, BHM_E, NAK_E, SAH_E
 - **CE:** 4.5.1, 9–15 (swords and finger-guards 4.5.1; "if even one is recognised, twelve years" 4.5.11; the śamī 4.5.12–14. NOT CE: *0147–*0152; "Gāṇḍīva is known to all" *0148). An excerpt of B26 (`P2C05`): shot once, used twice.
 - **HOOK:** Chehre nahi — sirf awaaz: "एक के भी पहचाने जाने पर फिर बारह वर्ष वन में…"
@@ -73,7 +73,7 @@
 
 ## P2C01S04 · EXT. HASTINAPURA — THE VARDHAMĀNA GATE — DAY — "WHERE WILL YOU GO?" · ⏱ 1:00
 - **LOC:** LOC_HASTINAPURA_CITY (the Vardhamāna gate; day)
-- **CAST:** YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_C, DHM_A, X_SERVANT, X_CITIZEN
+- **CAST:** YUD_R, BHM_R, ARJ_R, NAK_R, SAH_R, DRP_L, DHM_A, X_SERVANT, X_CITIZEN
 - **CE:** 3.1.8–38 (the gate, north, armed, with Kṛṣṇā 3.1.9; Indrasena and ~14 servants 3.1.10; the citizens 3.1.11–30; Yudhiṣṭhira 3.1.31–36; "हा राजन्!" 3.1.37. Deerskins 2.68.1; Draupadī's one garment 2.71.18, the same day as `P1C07` S32. NOT CE: *0004–*0006)
 - **HOOK:** Nagar ke log: "यह सारी धरती नहीं रही, जहाँ दुर्योधन राजा है…"
 - **MUSIC:** MUS_P2C01_C (the gate: a wail rising under the crowd)
@@ -81,24 +81,24 @@
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
 | 01 | 4 | T2V | — | low angle: the great Vardhamāna gate of Hāstinapura opening onto the northern road | (3.1.9) | — | gate timbers |
-| 02 | 8 | ING | YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_C, DHM_A | wide, tracking: five men in deerskin wraps, armed, a woman in a single garment, the priest ahead, facing north | (3.1.9; 2.68.1; 2.71.18) | — | MUS_P2C01_C |
+| 02 | 8 | ING | YUD_R, BHM_R, ARJ_R, NAK_R, SAH_R, DRP_L, DHM_A | wide, tracking: five men in deerskin wraps, armed (Gāṇḍīva and its quivers, Bhīma's mace, the twins' swords), Sahadeva's face smeared, Nakula grey with dust (2.71.4–5), a woman in a single garment, the priest ahead, facing north | (3.1.9; 2.68.1; 2.71.18) | — | MUS_P2C01_C |
 | 03 | 4 | ING | X_SERVANT | MS: Indrasena and about fourteen servants follow on swift chariots, the women with them | (3.1.10) | — | SFX_CHARIOT_ROLL |
 | 04 | 5×2 | ING | X_CITIZEN | crowd MS: townsfolk gather, blaming the elders; one man shouts | (3.1.11–14) | L01 | crowd |
-| 05 | 8 | ING | X_CITIZEN, YUD_E | wide: the crowd follows and surrounds them, palms joined | (3.1.17–30) | L02 | — |
-| 06 | 8×3 | F2V | YUD_E | MCU: Yudhiṣṭhira turns back to them, steady | (3.1.31–35) | L03 | — |
+| 05 | 8 | ING | X_CITIZEN, YUD_R | wide: the crowd follows and surrounds them, palms joined | (3.1.17–30) | L02 | — |
+| 06 | 8×3 | F2V | YUD_R | MCU: Yudhiṣṭhira turns back to them, steady | (3.1.31–35) | L03 | — |
 | 07 | 2 | ING | X_CITIZEN | wide: the wail; the crowd turns back unwilling, toward the gate | (3.1.36–38) | L04 | wail |
 
 **DIALOGUE**
 - L01 · X_CITIZEN · VOX_CROWD · [one voice, bitter, loud] यह सारी धरती नहीं रही, जहाँ दुर्योधन राजा है। अच्छा है, हम सब वहीं चलें, जहाँ पांडव जा रहे हैं। {CE 3.1.15}
 - L02 · X_CITIZEN · VOX_CROWD · [many, palms joined] कहाँ जाओगे, तुम्हारा कल्याण हो, हम दुखियों को छोड़कर? जहाँ तुम जाओगे, हम भी पीछे चलेंगे। {CE 3.1.18}
-- L03 · YUD_E · VOX_05 · [steady, gentle, holding back grief] भीष्म पितामह, राजा, विदुर, मेरी माता, और नागसाह्वय में मेरे अधिकतर सुहृद्: शोक और संताप से व्याकुल उन सबकी, हमारा हित चाहकर, तुम सब मिलकर यत्न से रक्षा करना। बहुत दूर आ गए हो, लौट जाओ; फिर मिलने की शपथ है तुम्हें। मेरे स्वजन तुम्हारे पास धरोहर हैं; उन पर स्नेह रखना। {CE 3.1.33–35}
+- L03 · YUD_R · VOX_05 · [steady, gentle, holding back grief] भीष्म पितामह, राजा, विदुर, मेरी माता, और नागसाह्वय में मेरे अधिकतर सुहृद्: शोक और संताप से व्याकुल उन सबकी, हमारा हित चाहकर, तुम सब मिलकर यत्न से रक्षा करना। बहुत दूर आ गए हो, लौट जाओ; फिर मिलने की शपथ है तुम्हें। मेरे स्वजन तुम्हारे पास धरोहर हैं; उन पर स्नेह रखना। {CE 3.1.33–35}
 - L04 · X_CITIZEN · VOX_CROWD · [many, a wail] हा राजन्! {CE 3.1.37cd}
 
 ---
 
 ## P2C01S05 · EXT. GAṄGĀ BANK — THE BANYAN PRAMĀṆA — DAY'S END TO DAWN — WATER ALONE · ⏱ 0:50
 - **LOC:** LOC_GANGA_EXILE (the great banyan Pramāṇa on the Jāhnavī bank; day's end, night, dawn)
-- **CAST:** YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_C, DHM_A, X_BRAHMIN
+- **CAST:** YUD_R, BHM_R, ARJ_R, NAK_R, SAH_R, DRP_L, DHM_A, X_BRAHMIN
 - **CE:** 3.1.39–3.2.79 (the banyan; the night on water alone 3.1.39–40; the brāhmaṇas, with and without fires 3.1.41–43; "all we had is taken" 3.2.2; "the way that is yours" 3.2.5; Śaunaka 3.2.14–48, 60–79 (OTT); "grass, ground, water and kind speech" 3.2.52. NOT CE: *0005–*0012)
 - **HOOK:** Pehli raat — sirf paani. Aur brāhmaṇ lautne se mana karte hain.
 - **MUSIC:** MUS_P2C01_C (the night: wordless Vedic voices)
@@ -107,23 +107,23 @@
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
 | 01 | 4 | T2V | — | wide, day's end: the chariots reach a vast banyan on the Gaṅgā bank | (3.1.39) | — | SFX_RIVER_GANGA |
-| 02 | 4 | ING | YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_C | MS: they touch the pure water; nothing else; they sit under the banyan | (3.1.40) | — | — |
-| 03 | 6 | ING | X_BRAHMIN, DHM_A, YUD_E | night: the brāhmaṇas' fires lit around the king; voices sweet as swans | (3.1.41–43) | — | wordless Vedic voices |
-| 04 | 6×2 | ING | YUD_E, X_BRAHMIN | dawn: the brāhmaṇas stand in front of him | (3.2.1) | L01 | — |
+| 02 | 4 | ING | YUD_R, BHM_R, ARJ_R, NAK_R, SAH_R, DRP_L | MS: they touch the pure water; nothing else; they sit under the banyan | (3.1.40) | — | — |
+| 03 | 6 | ING | X_BRAHMIN, DHM_A, YUD_R | night: the brāhmaṇas' fires lit around the king; voices sweet as swans | (3.1.41–43) | — | wordless Vedic voices |
+| 04 | 6×2 | ING | YUD_R, X_BRAHMIN | dawn: the brāhmaṇas stand in front of him | (3.2.1) | L01 | — |
 | 05 | 6×2 | ING | X_BRAHMIN | MS, a few of them together | (3.2.3–6) | L02 | — |
-| 06 | 4 | ING | YUD_E, X_BRAHMIN | he sits down on the ground; an elder brāhmaṇa (Śaunaka) speaks to him | (3.2.7–48) | — | — |
-| 07 | 8 | F2V | YUD_E | CU, low | (3.2.49–79) | L03 | — |
+| 06 | 4 | ING | YUD_R, X_BRAHMIN | he sits down on the ground; an elder brāhmaṇa (Śaunaka) speaks to him | (3.2.7–48) | — | — |
+| 07 | 8 | F2V | YUD_R | CU, low | (3.2.49–79) | L03 | — |
 
 **DIALOGUE**
-- L01 · YUD_E · VOX_05 · [quiet, at dawn] हमारा सब कुछ हर लिया गया, राज्य हर लिया गया, श्री हर ली गई। फल, मूल और मांस खाकर हम दुखी होकर वन जाएँगे। {CE 3.2.2}
+- L01 · YUD_R · VOX_05 · [quiet, at dawn] हमारा सब कुछ हर लिया गया, राज्य हर लिया गया, श्री हर ली गई। फल, मूल और मांस खाकर हम दुखी होकर वन जाएँगे। {CE 3.2.2}
 - L02 · X_BRAHMIN · VOX_CROWD · [a few voices together, firm] जो गति आपकी है, राजन्, वहीं हम भी जाने को तैयार हैं। हम भक्तों को, जो सच्चा धर्म देखते हैं, आप छोड़ नहीं सकते। {CE 3.2.5}
-- L03 · YUD_E · VOX_05 · [low, almost to himself] तिनके, धरती, जल, और चौथी, मीठी सच्ची वाणी: सज्जनों के घरों में ये कभी नहीं टूटते। {CE 3.2.52}
+- L03 · YUD_R · VOX_05 · [low, almost to himself] तिनके, धरती, जल, और चौथी, मीठी सच्ची वाणी: सज्जनों के घरों में ये कभी नहीं टूटते। {CE 3.2.52}
 
 ---
 
 ## P2C01S06 · EXT. GAṄGĀ — SUNRISE — THE SUN'S FOOD · ⏱ 1:10
 - **LOC:** LOC_GANGA_EXILE (sunrise)
-- **CAST:** YUD_E, DHM_A, SUR_A, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D, X_BRAHMIN
+- **CAST:** YUD_R, DHM_A, SUR_A, BHM_R, ARJ_R, NAK_R, SAH_R, DRP_D, X_BRAHMIN
 - **CE:** 3.3.1–14, 18–33; 3.4.1–10 (Yudhiṣṭhira to Dhaumya 3.3.3; "food is made of the Sun" 3.3.9; the worship in the Gaṅgā 3.3.14; the 108 names 3.3.18–28, wordless; the Sun "blazing like fire" 3.4.1; "seven and five years… inexhaustible" 3.4.2–3; the kitchen; Pārṣatī eats last 3.4.7; to Kāmyaka 3.4.10. NOT CE: the copper vessel *0021; "in the fourteenth year" *0022; App. I No. 1)
 - **HOOK:** "…मैं तुम्हें सात और पाँच वर्ष अन्न दूँगा…" — sooraj khud saamne.
 - **MUSIC:** MUS_P2C01_C (THM_DHARMA into the sunrise swell)
@@ -131,17 +131,17 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 5×2 | ING | YUD_E, DHM_A, BHM_E, ARJ_E | two-shot by the river, the brothers behind | (3.3.1–3) | L01 | river |
+| 01 | 5×2 | ING | YUD_R, DHM_A, BHM_R, ARJ_R | two-shot by the river, the brothers behind | (3.3.1–3) | L01 | river |
 | 02 | 6×2 | F2V | DHM_A | MCU: he thinks a moment, then speaks | (3.3.4–12) | L02 | — |
-| 03 | 8 | ING | YUD_E | MS, waist-deep in the Gaṅgā at sunrise: flowers and offerings, breath held | (3.3.13–30) | — | wordless names (music) |
+| 03 | 8 | ING | YUD_R | MS, waist-deep in the Gaṅgā at sunrise: flowers and offerings, breath held | (3.3.13–30) | — | wordless names (music) |
 | 04 | 6 | T2V | — | wide: the sunrise grows past natural brightness; a shape blazing like fire on the water | (3.4.1) | — | SFX_SUN_BLAZE |
-| 05 | 6×3 | ING | SUR_A, YUD_E | inside the light, features only at the edges; the king below | (3.4.2–3) | L03 | — |
-| 06 | 6 | ING | YUD_E, DHM_A, BHM_E, ARJ_E, NAK_E, SAH_E | he comes out of the water, takes Dhaumya's feet, embraces his brothers | (3.4.3ef–4) | — | — |
-| 07 | 4 | ING | YUD_E, DRP_D, X_BRAHMIN | the kitchen: they cook; the forest food grows; brāhmaṇas, then brothers, then he eats | (3.4.5–7) | — | fire |
+| 05 | 6×3 | ING | SUR_A, YUD_R | inside the light, features only at the edges; the king below | (3.4.2–3) | L03 | — |
+| 06 | 6 | ING | YUD_R, DHM_A, BHM_R, ARJ_R, NAK_R, SAH_R | he comes out of the water, takes Dhaumya's feet, embraces his brothers | (3.4.3ef–4) | — | — |
+| 07 | 4 | ING | YUD_R, DRP_D, X_BRAHMIN | the kitchen: they cook; the forest food grows; brāhmaṇas, then brothers, then he eats | (3.4.5–7) | — | fire |
 | 08 | 6 | ING | DRP_D | MCU: Draupadī eats last | (3.4.7ef) | L04 | — |
 
 **DIALOGUE**
-- L01 · YUD_E · VOX_05 · [to his priest, helpless] न इन्हें छोड़ सकता हूँ, न देने की शक्ति मेरे पास है। यहाँ मैं क्या करूँ? भगवन्, आप बताइए। {CE 3.3.3}
+- L01 · YUD_R · VOX_05 · [to his priest, helpless] न इन्हें छोड़ सकता हूँ, न देने की शक्ति मेरे पास है। यहाँ मैं क्या करूँ? भगवन्, आप बताइए। {CE 3.3.3}
 - L02 · DHM_A · VOX_35 · [calm] इस प्रकार अन्न सूर्यमय है, प्राणियों के प्राणों को धारण करने वाला। ये सब प्राणियों के पिता हैं; इसलिए उन्हीं की शरण जाओ। {CE 3.3.9}
 - L03 · SUR_A · VOX_42 · [radiant, fatherly] जो कुछ तुम चाहते हो, राजन्, वह सब तुम पाओगे। मैं तुम्हें सात और पाँच वर्ष अन्न दूँगा। फल, मूल, मांस, शाक: तुम्हारी रसोई में जो पकेगा, वह चार प्रकार का अन्न अक्षय होगा; और तरह-तरह का धन भी तुम्हारा। {CE 3.4.2–3}
 - L04 · VAI_A (V.O.) · VOX_00 · [soft] युधिष्ठिर को खिलाकर, बचा हुआ पार्षती खाती हैं। {CE 3.4.7ef}
@@ -383,7 +383,7 @@
 
 ## P2C01S18 · EXT. KĀMYAKA — DAY — "THE EARTH WILL DRINK THE BLOOD" · ⏱ 0:45
 - **LOC:** LOC_KAMYAKA (day)
-- **CAST:** KRS_B, X_YADAVA, DHD_B, DKT_A, X_KING, YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D
+- **CAST:** KRS_B, X_YADAVA, DHD_C, DKT_A, X_KING, YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D
 - **CE:** 3.13.1–12 (the Bhojas, Vṛṣṇis, Andhakas, the Pāñcāla heirs, Dhṛṣṭaketu, the Kekaya brothers 3.13.1–4; "the earth will drink the blood… one who deals by deceit should be killed" 3.13.5–6; Arjuna calms him 3.13.7–12. NOT CE: *0042–*0045)
 - **HOOK:** Kṛṣṇa ka krodh: "…रक्त धरती पिएगी।"
 - **MUSIC:** MUS_P2C01_F
@@ -391,7 +391,7 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | T2V | X_YADAVA, DHD_B, DKT_A, X_KING | wide: chariots of six royal houses come into the forest, Vāsudeva's in front | (3.13.1–3) | — | SFX_CHARIOT_ROLL |
+| 01 | 8 | T2V | X_YADAVA, DHD_C, DKT_A, X_KING | wide: chariots of six royal houses come into the forest, Vāsudeva's in front | (3.13.1–3) | — | SFX_CHARIOT_ROLL |
 | 02 | 5 | ING | KRS_B, YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D | they sit down around Yudhiṣṭhira | (3.13.4) | — | — |
 | 03 | 7×2 | F2V | KRS_B | MCU, a fury that seems ready to burn the world | (3.13.5–6) | L01 | — |
 | 04 | 6 | F2V | ARJ_E | MS, Arjuna leans toward him | (3.13.7–11) | — | — |
@@ -425,14 +425,14 @@
 
 ## P2C01S20 · EXT. KĀMYAKA — DAY — "BECAUSE KARṆA LAUGHED THEN" · ⏱ 1:10
 - **LOC:** LOC_KAMYAKA (day)
-- **CAST:** DRP_D, KRS_B, DHD_B, YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E
+- **CAST:** DRP_D, KRS_B, DHD_C, YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E
 - **CE:** 3.13.41–113 ("in my period, trembling, sprinkled with blood, in one garment" 3.13.53–54; "shame on Bhīmasena's strength" 3.13.59; her sons, Duryodhana's old crimes 3.13.60–107; "seized by the hair" 3.13.108; she covers her face 3.13.109; "no husbands… nor you… because Karṇa laughed then" 3.13.112–113. NOT CE: *0054–*0066, incl. "four reasons")
 - **HOOK:** "…क्योंकि तब कर्ण हँसा था।"
 - **MUSIC:** MUS_P2C01_F (THM_DRAUPADI)
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 4 | ING | DRP_D, DHD_B, KRS_B | wide: Draupadī, her brothers around her, comes to Kṛṣṇa | (3.13.41–52) | — | — |
+| 01 | 4 | ING | DRP_D, DHD_C, KRS_B | wide: Draupadī, her brothers around her, comes to Kṛṣṇa | (3.13.41–52) | — | — |
 | 02 | 6×3 | F2V | DRP_D | slow push-in, MCU | (3.13.53–58) | L01 | — |
 | 03 | 6×2 | F2V | DRP_D | MCU; behind her, Bhīma and Arjuna lower their eyes | (3.13.59) | L02 | — |
 | 04 | 4 | ING | BHM_E, ARJ_E, YUD_E, NAK_E, SAH_E | MS, the five, silent | (3.13.60–107) | — | — |
@@ -450,7 +450,7 @@
 
 ## P2C01S21 · EXT. KĀMYAKA — DAY — "MY WORD WILL NOT BE EMPTY" · ⏱ 0:45
 - **LOC:** LOC_KAMYAKA (day)
-- **CAST:** KRS_B, DRP_D, DHD_B
+- **CAST:** KRS_B, DRP_D, DHD_C
 - **CE:** 3.13.114–120 ("their women will weep like this" 3.13.114; "you will be queen of kings" 3.13.116; "the sky may fall… my word will not be empty" 3.13.117; Dhṛṣṭadyumna's list 3.13.118. NOT CE: *0067–*0071, incl. Arjuna's "do not weep" and "Mādrī's son will kill Śakuni")
 - **HOOK:** "…पर मेरा वचन झूठा नहीं होगा।"
 - **MUSIC:** MUS_P2C01_F (full orchestra)
@@ -459,12 +459,12 @@
 |---|---|---|---|---|---|---|---|
 | 01 | 2 | F2V | KRS_B | MCU | (3.13.114ab) | — | — |
 | 02 | 7×4 | F2V | KRS_B | slow push-in to CU | (3.13.114–117) | L01 | MUS swell |
-| 03 | 8 | F2V | DHD_B | MCU | (3.13.118) | L02 | — |
-| 04 | 7 | ING | KRS_B, DHD_B, DRP_D | wide: all turn toward Vāsudeva | (3.13.119–120) | — | — |
+| 03 | 8 | F2V | DHD_C | MCU | (3.13.118) | L02 | — |
+| 04 | 7 | ING | KRS_B, DHD_C, DRP_D | wide: all turn toward Vāsudeva | (3.13.119–120) | — | — |
 
 **DIALOGUE**
 - L01 · KRS_B · VOX_13 · [quiet, absolute] जिन पर तुम क्रुद्ध हो, भामिनी, उनकी स्त्रियाँ ऐसे ही रोएँगी। … पांडवों के लिए जो संभव है, वह मैं करूँगा; शोक मत करो। मैं तुमसे सत्य प्रतिज्ञा करता हूँ: तुम राजाओं की रानी बनोगी। आकाश गिर जाए, हिमालय फट जाए, पृथ्वी टुकड़े-टुकड़े हो जाए, समुद्र सूख जाए, कृष्णा, पर मेरा वचन झूठा नहीं होगा। {CE 3.13.114cd, 116–117}
-- L02 · DHD_B · VOX_33 · [hard, certain] मैं द्रोण को मारूँगा, शिखंडी पितामह को; दुर्योधन को भीमसेन, और कर्ण को धनंजय मारेंगे। {CE 3.13.118}
+- L02 · DHD_C · VOX_33 · [hard, certain] मैं द्रोण को मारूँगा, शिखंडी पितामह को; दुर्योधन को भीमसेन, और कर्ण को धनंजय मारेंगे। {CE 3.13.118}
 
 ---
 
@@ -509,7 +509,7 @@
 
 ## P2C01S24 · EXT. KĀMYAKA — DAY — THE KIN GO HOME · ⏱ 0:30
 - **LOC:** LOC_KAMYAKA (day)
-- **CAST:** KRS_B, YUD_E, BHM_E, SUB_D, ABH_B, DHD_B, UPB_PRA, UPB_SUT, UPB_SKR, UPB_STN, UPB_SSN, DRP_D, DKT_A, KRV_A, X_KING, X_BRAHMIN, X_CITIZEN
+- **CAST:** KRS_B, YUD_E, BHM_E, SUB_D, ABH_B, DHD_C, UPB_PRA, UPB_SUT, UPB_SKR, UPB_STN, UPB_SSN, DRP_D, DKT_A, KRV_A, X_KING, X_BRAHMIN, X_CITIZEN
 - **CE:** 3.23.42–51 (Yudhiṣṭhira and Bhīma smell his head 3.23.43; Subhadrā and Abhimanyu on the golden chariot 3.23.44; Sainya and Sugrīva 3.23.45; Dhṛṣṭadyumna takes the Draupadeyas 3.23.46; Dhṛṣṭaketu his sister to Śuktimatī 3.23.47; the Kekayas 3.23.48; the people will not leave 3.23.49; "yoke the chariots!" 3.23.51. NOT CE: *0092)
 - **MUSIC:** THM_VAN
 - **SFX:** SFX_CHARIOT_ROLL
@@ -518,7 +518,7 @@
 |---|---|---|---|---|---|---|---|
 | 01 | 6 | ING | KRS_B, YUD_E, BHM_E | Kṛṣṇa bows; the king and Bhīma smell his head | (3.23.42–43) | — | — |
 | 02 | 6 | ING | KRS_B, SUB_D, ABH_B | Subhadrā and a small boy lifted into a golden chariot; Kṛṣṇa mounts; it leaves | (3.23.44–45) | — | SFX_CHARIOT_ROLL |
-| 03 | 6 | ING | DHD_B, UPB_PRA, UPB_SUT, UPB_SKR, UPB_STN, UPB_SSN | Dhṛṣṭadyumna lifts five small boys into his chariot | (3.23.46) | — | — |
+| 03 | 6 | ING | DHD_C, UPB_PRA, UPB_SUT, UPB_SKR, UPB_STN, UPB_SSN | Dhṛṣṭadyumna lifts five small boys into his chariot | (3.23.46) | — | — |
 | 04 | 4 | F2V | DRP_D | CU: Draupadī watching the Pāñcāla chariots go | (3.23.46) | — | — |
 | 05 | 4 | T2V | DKT_A, KRV_A, X_KING | chariots leave by other roads | (3.23.47–48) | — | — |
 | 06 | 4 | ING | YUD_E, X_BRAHMIN, X_CITIZEN | the people who will not leave; Yudhiṣṭhira turns to his men | (3.23.49–51) | L01 | — |

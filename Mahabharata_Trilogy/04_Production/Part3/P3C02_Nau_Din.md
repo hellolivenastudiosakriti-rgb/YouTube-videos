@@ -7,7 +7,7 @@
 
 ## P3C02S01 · EXT. KURUKṢETRA — DAY ONE — THE COLLISION · ⏱ 2:30
 - **LOC:** LOC_KURU_PLAIN (day)
-- **CAST:** UTR_A, SNK_A, SHL_B, KTV_A, BHS_D, ARJ_H, KRS_C, X_SOLDIER_KURU, X_SOLDIER_PANDAVA, CR_ELEPHANT_WAR
+- **CAST:** UTR_B, SNK_A, SHL_B, KTV_A, BHS_D, ARJ_H, KRS_C, X_SOLDIER_KURU, X_SOLDIER_PANDAVA, CR_ELEPHANT_WAR
 - **CE:** 6.45.35–52 (Uttara on his elephant 6.45.35–37; Śalya's spear 6.45.38–39; the trunk cut 6.45.40–41; Śaṅkha blazes 6.45.43–45; Bhīṣma at Śaṅkha 6.45.47–48; Arjuna shields him 6.45.49; he reaches Arjuna's chariot 6.45.51–52)
 - **HOOK:** Camera ka niyam — 3 second se zyada bina saaf bhoogol ke nahi. Pehli maut ek ladke ki — jo Part II mein ped se laash samajh kar dhanush utaarne se dar raha tha.
 - **MUSIC:** MUS_P3C02_A → MUS_P3C02_B
@@ -17,9 +17,9 @@
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
 | 01 | 8 | T2V | X_SOLDIER_KURU, X_SOLDIER_PANDAVA | wide aerial — the two lines meet; dust | — | — | SFX_ARMY_SHOUT |
-| 02 | 8 | ING | UTR_A, CR_ELEPHANT_WAR, SHL_B | MS — the Matsya prince on a great elephant charges the Madra king; the elephant crushes Śalya's four horses | — | — | SFX_ELEPHANT_TRUMPET |
+| 02 | 8 | ING | UTR_B, CR_ELEPHANT_WAR, SHL_B | MS — the Matsya prince on a great elephant charges the Madra king; the elephant crushes Śalya's four horses | — | — | SFX_ELEPHANT_TRUMPET |
 | 03 | 6 | F2V | SHL_B | MCU — from his horseless chariot he hurls an iron spear "like a serpent" | — | — | SFX_SPEAR_THROW |
-| 04 | 6 | F2V | UTR_A | 120 fps — the spear through his armour; he falls from the elephant's shoulder, goad slipping from his hand | — | L01 | — |
+| 04 | 6 | F2V | UTR_B | 120 fps — the spear through his armour; he falls from the elephant's shoulder, goad slipping from his hand | — | L01 | — |
 | 05 | 6 | ING | SHL_B, CR_ELEPHANT_WAR | MS — Śalya leaps down and cuts off the elephant's trunk; it screams and dies | — | — | SFX_ELEPHANT_FALL |
 | 06 | 8 | F2V | SNK_A | MCU — his brother blazes "like fire fed with ghee" and charges Śalya | — | — | — |
 | 07 | 8 | ING | BHS_D, ARJ_H, SNK_A | STY_ACTION — Bhīṣma with a palm-tall bow rushes at Śaṅkha; Arjuna's chariot cuts across in front of him | — | L02 | SFX_ARROW_VOLLEY |
@@ -104,7 +104,7 @@
 
 ## P3C02S05 · EXT. KURUKṢETRA — DAYS FOUR TO EIGHT — MONTAGE · ⏱ 3:00
 - **LOC:** LOC_KURU_PLAIN (day), LOC_KURU_PLAIN (night)
-- **CAST:** BHM_H, DUR_E, BHU_A, SYK_A, GHT_A, BHS_D, X_SOLDIER_KURU, X_SOLDIER_PANDAVA
+- **CAST:** BHM_H, DUR_E, BHU_A, SYK_A, GHT_B, BHS_D, X_SOLDIER_KURU, X_SOLDIER_PANDAVA
 - **CE:** 6.60.24–35 (Bhīma kills eight sons of Dhṛtarāṣṭra); 6.70.11–26 (Bhūriśravas kills Sātyaki's ten sons); 6.87.2–4 (Ghaṭotkaca's roar)
 - **HOOK:** Ek-ek kar ke bhai girte hain — aur Duryodhana ka chehra har baar thoda aur toot-ta hai.
 - **MUSIC:** MUS_P3C02_E (THM_WAR variations)
@@ -120,7 +120,7 @@
 | 06 | 6 | F2V | BHU_A | MCU, pleased | — | L04 | — |
 | 07 | 8 | ING | BHU_A, X_SOLDIER_PANDAVA | STY_ACTION — ten bows cut in one blink; ten heads; they fall like trees struck by lightning | — | — | SFX_BOW_RELEASE |
 | 08 | 6 | F2V | SYK_A | CU — a father sees; he roars and charges | — | — | — |
-| 09 | 8 | T2V | GHT_A, X_SOLDIER_KURU | night — a giant's roar shakes earth, mountains and sky; the Kaurava soldiers' thighs lock, they tremble and sweat | — | — | SFX_RAKSHASA_ROAR |
+| 09 | 8 | T2V | GHT_B, X_SOLDIER_KURU | night — a giant's roar shakes earth, mountains and sky; the Kaurava soldiers' thighs lock, they tremble and sweat | — | — | SFX_RAKSHASA_ROAR |
 
 **DIALOGUE**
 - L01 · SNJ_B (V.O.) · VOX_20 · सेनापति, सुषेण, जलसंध, सुलोचन, उग्र, भीमरथ, भीम, भीमबाहु… आपके पुत्रों को देखकर, जैसे पशुओं के बीच भेड़िया होंठ चाटता है — वैसे ही भीमसेन ने उन्हें यमलोक भेज दिया, राजन्। {CE 6.60.24–32}

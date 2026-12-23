@@ -1,0 +1,474 @@
+# 01 · Character timelines: which look, from which verse to which verse
+
+What this file is for: each person gets older, gains things, loses things. This file says exactly when. Before you make any shot, find the person here, find the verse of your scene, and use that look and no other.
+
+**How to read a row**
+
+- **LOOK** = the ID in `04_Production/01_Cast_and_Look_Bible.md`. The full description that goes into the prompt lives there.
+- **WINDOW (CE)** = first verse to last verse of this look. "5 – 18" means the later books. A second window after `;` is a second place in the story.
+- **YEARS** = story years (`00_STORY_YEARS.md`). `looks 85–90` = what the camera sees, when it is not the true age.
+- **AGE** = worked out by the tool. Do not type it by hand; run `tools/check_continuity.py --fix`.
+- **HAIR · FACE**, **WEARS · CARRIES**, **NEVER HERE** = what must not change inside the window, and what must not appear yet, or any more.
+
+Where the CE is silent, the detail is [DESIGN]. It is still locked.
+
+**The three rules**
+
+1. **One face for life.** Every later look of a person is made from the first approved sheet. Only age, hair, beard and dress change.
+2. **A flashback uses the OLD look.** If a Part 2 or Part 3 scene goes back to the dice hall, it uses the dice-hall looks from this file (see `07_RECALL_SCENES.md`), never the look the person has "now".
+3. **What is lost stays lost.** Karṇa's armour, Ekalavya's thumb and Draupadī's sons do not come back by mistake.
+
+---
+
+## 1. The five brothers
+
+### Yudhiṣṭhira
+
+| LOOK | WINDOW (CE) | YEARS | AGE | HAIR · FACE | WEARS · CARRIES | NEVER HERE | WHY |
+|---|---|---|---|---|---|---|---|
+| YUD_A | 1.114.1 – 1.123.3 | 3 to 15 | 3–15 | hair in a knot, no beard; golden-fair | white cotton | weapons, gold crown | Forest boy, then court boy (1.115.25–28; 1.119) |
+| YUD_B | 1.123.4 – 1.124.20 ; 1.128.1 – 1.143.38 | 15 to 21 | 15–21 | first beard, white band | white cotton, thin gold border; at practice a bow; best on a chariot (1.123.41) | a spear (that is a star passage); armour on a school day | The school and Vāraṇāvata |
+| YUD_O | 1.124.21 – 1.127.24 ; 1.128.3 – 1.128.6 | 18 to 19 | 18–19 | first beard, white band | bronze-scaled cuirass, tight belt, full quiver, bow (1.124.21) | a crown | The arena; the same armour rides against Drupada [DESIGN] |
+| YUD_C | 1.144.1 – 1.189.49 | 21 to 22 | 21–22 | short beard, matted locks tied up | black deerskin, bark cloth | gold, silk, crown | They put on matted hair, skins and bark (1.144.3) |
+| YUD_D | 1.190.1 – 2.30.42 ; 2.42.35 – 2.58.8 ; 2.65.12 – 2.67.21 | 22 to 41 | 22–41 | full neat beard; a few grey hairs at the temples from the Rājasūya on [DESIGN] | gold diadem, white wild silk, string of pearls | deerskin | King at Khāṇḍavaprastha |
+| YUD_J | 2.30.43 – 2.42.35 ; 2.49.1 – 2.49.24 | 40 | ~40 | full neat beard, bare head | black antelope skin, white linen, girdle of muñja grass | the diadem, pearls | Consecrated for the Rājasūya; the bath of 2.42.35 ends it. 2.49 = Duryodhana remembers it |
+| YUD_S | 2.58.9 – 2.61.39 | 41 | ~41 | full neat beard, a plain knot | the clothes of YUD_D | **any ornament**: he staked and lost his own at the start of the second half (2.58.9) | The hall |
+| YUD_T | 2.61.39 – 2.65.11 | 41 | ~41 | full neat beard, a plain knot | only the lower garment | an upper garment, any ornament | All five throw off their upper garments (2.61.39) |
+| YUD_R | 2.68.1 – 2.72.36 ; 3.1.1 – 3.4.10 | 41 | ~41 | the same neat beard as in the hall | ruru deerskin as an upper garment (2.68.1), plain white lower cloth | bark, a long beard, any gold | The day they go out, to the sunrise at the river |
+| YUD_E | 3.5.1 – 4.5.31 | 41 to 53 | 41–53 | long beard, matted hair (3.11.12) | black deerskin and bark | crown, pearls, any gold | The forest |
+| YUD_F | 4.6.1 – 4.64.37 | 53 to 54 | 53–54 | a brāhmaṇa's hair-knot | white cotton; golden, beryl-like dice wrapped in cloth under the arm (4.6.1) | weapons, crown | Kaṅka. After 4.63.44 his nose is bruised |
+| YUD_G | 4.65.1 – 5 ; 12 – 15 | 54 to 72 | 54–72 | grey-flecked beard, greying more each year | gold diadem, white silk | | He takes the king's seat (4.65); later he rules |
+| YUD_H | 5.150 – 11 | 55 | ~55 | grey-flecked beard | bronze-scaled armour, spear, gold diadem | | The war |
+| YUD_I | 16 – 18 | 91 | ~91 | long white hair and beard | bark cloth, staff | crown | The last journey |
+
+### Bhīma
+
+| LOOK | WINDOW (CE) | YEARS | AGE | HAIR · FACE | WEARS · CARRIES | NEVER HERE | WHY |
+|---|---|---|---|---|---|---|---|
+| BHM_A | 1.114.8 – 1.123.3 | 3 to 15 | 2–14 | a boy as big as a man; laughing | white cotton, mud | a great beard, Maya's mace | |
+| BHM_B | 1.123.4 – 1.124.29 ; 1.128.1 – 1.143.38 | 15 to 21 | 14–20 | beard coming in | white cotton, leather belt; at practice a plain mace | Maya's mace | Best at the mace with Duryodhana (1.123.40) |
+| BHM_O | 1.124.21 – 1.127.24 ; 1.128.3 – 1.128.6 | 18 to 19 | 17–18 | beard coming in | broad bronze-scaled cuirass, tight belt; a plain training mace (1.124.30) | Maya's mace | The arena |
+| BHM_C | 1.144.1 – 1.189.49 | 21 to 22 | 20–21 | beard, matted locks tied up | black deerskin, bark cloth, a branch as a staff [DESIGN] | mace, gold | 1.144.3 |
+| BHM_D | 1.190.1 – 2.18.20 ; 2.22.32 – 2.58.8 ; 2.65.12 – 2.67.21 | 22 to 41 | 21–40 | thick curly beard, red band | red-and-white cotton, gold armlets; when a shot names a mace: a plain iron one before 2.3.18, MAYA'S mace after it | Maya's mace before 2.3.18 |  |
+| BHM_K | 2.18.21 – 2.19.23 | 40 | ~39 | beard, hair tied back plainly | the clean pale dress of a snātaka (2.18.22) | gold, garland, any weapon | The road to Magadha |
+| BHM_J | 2.19.24 – 2.22.31 | 40 | ~39 | beard | bright clothes and a garland taken by force in the market, earrings, sandal paste (2.19.24–26); bare-armed in the fight (2.21.10) | mace, any weapon | Girivraja |
+| BHM_N | 2.23.7 – 2.27.28 | 40 | ~39 | thick curly beard, red band | leather-and-bronze cuirass, gold armlets, Maya's mace | the lion banner of the war | The march east. The Daśārṇa king he fights with bare hands (2.26.5) |
+| BHM_S | 2.58.9 – 2.61.39 | 41 | ~40 | beard, plain cord | the clothes of BHM_D | any ornament, mace | The hall |
+| BHM_T | 2.61.39 – 2.65.11 | 41 | ~40 | beard, plain cord | only the lower garment | upper garment, ornament, mace: he only LOOKS at an iron bar (2.64.12) | Here he makes the two vows (2.61.44–46; 2.63.14) |
+| BHM_R | 2.68.1 – 2.72.36 ; 3.1.1 – 3.4.10 | 41 | ~40 | beard as in the hall | ruru deerskin, plain lower cloth; at the gate Maya's mace (3.1.9 "armed") | gold | He walks out with both arms spread (2.71.4) |
+| BHM_E | 3.5.1 – 4.5.31 | 41 to 53 | 40–52 | wild beard, long matted hair | black deerskin and bark; Maya's mace when a shot names it | gold | He owes two vows: the blood (2.61.44–46) and the thigh (2.63.14) |
+| BHM_F | 4.7.1 – 4.64.37 | 53 to 54 | 52–53 | hair tied up | very dark clothes; a ladle, a spatula and a bare black sword (4.7.1) | mace, gold, Maya's mace | Ballava the cook |
+| BHM_G | 4.65.1 – 5 ; 12 – 15 | 54 to 72 | 53–71 | beard, greying | red-and-gold silk, gold armlets | | |
+| BHM_H | 5.150 – 11 | 55 | ~54 | beard | bronze-scaled armour, Maya's mace, lion banner | | The war |
+| BHM_I | 16 – 18 | 91 | ~90 | white beard | bark cloth | mace | |
+
+### Arjuna
+
+| LOOK | WINDOW (CE) | YEARS | AGE | HAIR · FACE | WEARS · CARRIES | NEVER HERE | WHY |
+|---|---|---|---|---|---|---|---|
+| ARJ_A | 1.114.27 – 1.123.9 | 3 to 15 | 1–13 | dark, slim; side knot | white cotton, small bow | Gāṇḍīva | |
+| ARJ_B | 1.123.4 – 1.124.20 ; 1.128.1 – 1.143.38 | 15 to 21 | 13–19 | beardless; high knot, white band | white cotton, leather forearm guards; at practice a plain bow | Gāṇḍīva, ape banner, white horses | From 1.123.74–78 he has the Brahmaśiras |
+| ARJ_O | 1.124.21 – 1.127.24 ; 1.128.3 – 1.128.18 | 18 to 19 | 16–17 | beardless; high knot, white band | **golden body-armour**, lizard-skin finger-guards, full quiver, a plain bow (1.125.8–9) | Gāṇḍīva | The arena |
+| ARJ_C | 1.144.1 – 1.189.49 | 21 to 22 | 19–20 | wispy young beard, matted locks tied up | black deerskin, bark cloth | Gāṇḍīva | 1.144.3 |
+| ARJ_D | 1.190.1 – 1.205.30 ; 1.210.1 – 1.216.16 ; 1.225.1 – 2.18.20 ; 2.22.32 – 2.22.58 ; 2.30.1 – 2.58.8 ; 2.65.12 – 2.67.21 | 22 to 41 | 20–39 | short black beard, gold-threaded band | white and saffron cotton, gold armlets and earrings | armour or a bow on his body: when a shot arms him use ARJ_U or ARJ_N; a crown (kirīṭa) |  |
+| ARJ_U | 1.205.19 – 1.205.23 ; 1.212.1 – 1.212.32 | 24 to 35 | 22–33 | short black beard | leather-and-bronze cuirass, sword, lizard-skin guards, a PLAIN dark bow, one quiver | Gāṇḍīva, ape banner | The thieves (1.205.21); the abduction, in Kṛṣṇa's chariot (1.212.3–5) |
+| ARJ_W | 1.205.30 – 1.210.21 | 24 to 35 | 22–33 | short black beard, white band | plain white cotton, no gold | gold, silk | Twelve years on the road, vowed to brahmacarya (1.205.30) |
+| ARJ_N | 1.216.17 – 1.225.19 ; 2.23.1 – 2.25.20 | 36 to 40 | 34–38 | short black beard, gold-threaded band | cuirass, sword, lizard-skin guards; **Gāṇḍīva, two inexhaustible quivers**; Varuṇa's chariot with the ape banner and the silver-white horses | a crown (kirīṭa) | Khāṇḍava; the march north |
+| ARJ_V | 2.18.21 – 2.19.23 | 40 | ~38 | beard, hair tied plainly | the clean pale dress of a snātaka | gold, garland, any weapon | The road to Magadha |
+| ARJ_K | 2.19.24 – 2.22.31 | 40 | ~38 | beard | bright clothes, garland, earrings, sandal paste; bowstring marks on both arms (2.19.39) | Gāṇḍīva, any weapon | Girivraja |
+| ARJ_S | 2.58.9 – 2.61.39 | 41 | ~39 | beard, plain cord | the clothes of ARJ_D | any ornament, any weapon | The hall |
+| ARJ_T | 2.61.39 – 2.65.11 | 41 | ~39 | beard, plain cord | only the lower garment | upper garment, ornament, weapon |  |
+| ARJ_R | 2.68.1 – 2.72.36 ; 3.1.1 – 3.4.10 | 41 | ~39 | beard as in the hall | ruru deerskin, plain lower cloth; at the gate Gāṇḍīva and the quivers (3.1.9) | gold | He walks out scattering sand (2.71.5) |
+| ARJ_E | 3.5.1 – 3.38.13 ; 3.174 – 4.5.31 | 41 to 53 | 39–51 | longer beard, matted locks tied up | black deerskin and bark; Gāṇḍīva when a shot names it; after Indra's world the kirīṭa is packed away [DESIGN] | gold |  |
+| ARJ_L | 3.38.1 – 3.39.20 | 42 | ~40 | as ARJ_E | mail, arm-guard, iguana finger-guards, sword, Gāṇḍīva, two quivers (3.38.11, 15–16) | | The road north |
+| ARJ_M | 3.39.1 – 3.48.41 | 42 to 47 | 40–45 | matted locks bright from bathing (3.39.24) | kuśa garment, staff, deerskin (3.39.21); Gāṇḍīva | the kirīṭa (Indra gives it at 3.165.13) | Same dress in Indra's city: the CE names no change |
+| ARJ_F | 3.161.1 – 3.173.22 | 47 | ~45 | groomed beard, **the kirīṭa on his head** (3.161.19–20) | heavenly garland and garments, armour that cannot be cut (3.165.13–14) | | He comes down in Indra's chariot; also his own tale (3.163–3.171) |
+| ARJ_G | 4.10.1 – 4.40.22 ; 4.63.1 – 4.64.37 | 53 to 54 | 51–52 | long hair spread loose (4.10.2), braid (4.2.22; 4.36.27); smooth face [DESIGN] | a woman's ornaments, big earrings, long gold-set conch bangles (4.10.1); two red garments when he runs (4.36.27) | weapons, kirīṭa, a claim that bangles "hide" the scars | Bṛhannaḍā |
+| ARJ_X | 4.40.23 – 4.62.11 | 54 | ~52 | smooth face; **white cloth tied over curly black hair (4.40.24)** | bright hand-guards (4.40.23), the two red garments girded tight, Gāṇḍīva, two quivers | bangles; the crown on his head [the CE calls him *kirīṭin* here, 4.49.2, as a name; read again at B39] | The battle in Virāṭa's plain |
+| ARJ_H | 5.150 – 11 | 55 | ~53 | short beard with first grey [DESIGN]; the kirīṭa over a white cloth | bronze-scaled armour, Gāṇḍīva, two quivers, Devadatta | bangles | The war |
+| ARJ_I | 4.65.1 – 5 ; 12 – 15 | 54 to 72 | 52–70 | trimmed beard, grey at the temples | kirīṭa, white silk, gold border | | |
+| ARJ_J | 16 – 18 | 91 | ~89 | white hair and beard | bark cloth; Gāṇḍīva until Agni asks for it back (17.1.33–40) | Gāṇḍīva after 17.1.40 | |
+
+### Nakula and Sahadeva
+
+The twins are two different faces with the same beauty (1.115.17). Never one face used twice.
+
+| LOOK | WINDOW (CE) | YEARS | AGE | HAIR · FACE | WEARS · CARRIES | NEVER HERE | WHY |
+|---|---|---|---|---|---|---|---|
+| NAK_A | 1.115.16 – 1.123.3 | 3 to 15 | 0–12 | wavy hair | white cotton | | |
+| NAK_B | 1.123.4 – 1.124.20 ; 1.128.1 – 1.143.38 | 15 to 21 | 12–18 | beardless, wavy hair loosely tied | white cotton; at practice a sword |  | Best at the sword (1.123.40) |
+| NAK_O | 1.124.21 – 1.127.24 ; 1.128.3 – 1.128.6 | 18 to 19 | 15–16 | beardless, wavy hair | light bronze-scaled cuirass, tight belt, quiver, bow (1.124.21) |  | The arena |
+| NAK_C | 1.144.1 – 1.189.49 | 21 to 22 | 18–19 | light beard, matted locks | black deerskin, bark cloth | gold, sword on show | 1.144.3 |
+| NAK_D | 1.190.1 – 2.23.6 ; 2.30.1 – 2.58.8 ; 2.65.12 – 2.67.21 | 22 to 41 | 19–38 | elegant trimmed beard | blue-and-white silk, gold | a sword on his body: armed = NAK_N |  |
+| NAK_N | 2.23.7 – 2.29.19 | 40 | ~37 | elegant trimmed beard | light leather-and-bronze cuirass, sword |  | The march west |
+| NAK_S | 2.58.9 – 2.61.39 | 41 | ~38 | elegant trimmed beard | the clothes of NAK_D | any ornament | The hall |
+| NAK_T | 2.61.39 – 2.65.11 | 41 | ~38 | elegant trimmed beard | only the lower garment | upper garment, ornament |  |
+| NAK_R | 2.68.1 – 2.72.36 ; 3.1.1 – 3.4.10 | 41 | ~38 | beard as in the hall; **every limb smeared with dust at the gate (2.71.5, 17)** | ruru deerskin, plain lower cloth | gold | So that no woman's heart is taken on the way (2.71.17) |
+| NAK_E | 3.5.1 – 4.5.31 | 41 to 53 | 38–50 | beard, hair tied up | bark and deerskin | gold |  |
+| NAK_F | 4.11.1 – 4.64.37 | 53 to 54 | 50–51 | hair tied in a cloth [DESIGN] | horse-keeper's dress, whip [DESIGN] | sword | Granthika (4.3.2–3) |
+| NAK_G | 4.65.1 – 5 ; 12 – 15 | 54 to 72 | 51–69 | trimmed beard | blue-and-gold silk | | |
+| NAK_H | 5.150 – 11 | 55 | ~52 | beard | bronze armour, sword, shield, bow | | |
+| NAK_I | 16 – 18 | 91 | ~88 | white hair | bark cloth | | |
+| SAH_A | 1.115.16 – 1.123.3 | 3 to 15 | 0–12 | straight hair in a knot; a serious face | white cotton | | |
+| SAH_B | 1.123.4 – 1.124.20 ; 1.128.1 – 1.143.38 | 15 to 21 | 12–18 | beardless, tight knot | white cotton; at practice a sword |  |  |
+| SAH_O | 1.124.21 – 1.127.24 ; 1.128.3 – 1.128.6 | 18 to 19 | 15–16 | beardless, tight knot | light bronze-scaled cuirass, tight belt, quiver, bow (1.124.21) |  | The arena |
+| SAH_C | 1.144.1 – 1.189.49 | 21 to 22 | 18–19 | light beard, matted locks | black deerskin, bark cloth | gold | 1.144.3 |
+| SAH_D | 1.190.1 – 2.23.6 ; 2.30.1 – 2.58.8 ; 2.65.12 – 2.67.21 | 22 to 41 | 19–38 | close-cropped beard | white-and-ochre silk, one gold earring | a sword on his body: armed = SAH_N |  |
+| SAH_N | 2.23.7 – 2.28.55 | 40 | ~37 | close-cropped beard | light leather-and-bronze cuirass, sword |  | The march south |
+| SAH_S | 2.58.9 – 2.61.39 | 41 | ~38 | close-cropped beard | the clothes of SAH_D | any ornament (the one earring too) | The hall |
+| SAH_T | 2.61.39 – 2.65.11 | 41 | ~38 | close-cropped beard | only the lower garment | upper garment, ornament |  |
+| SAH_R | 2.68.1 – 2.72.36 ; 3.1.1 – 3.4.10 | 41 | ~38 | beard as in the hall; **his FACE smeared at the gate (2.71.4, 16)** | ruru deerskin, plain lower cloth | gold | So that no one may know his face that day (2.71.16) |
+| SAH_E | 3.5.1 – 4.5.31 | 41 to 53 | 38–50 | tight knot, beard | bark and deerskin | gold |  |
+| SAH_F | 4.9.1 – 4.64.37 | 53 to 54 | 50–51 | hair tied up | a cowherd's dress and speech (4.9.1); staff, rope [DESIGN] | sword | Tantipāla |
+| SAH_G | 4.65.1 – 5 ; 12 – 15 | 54 to 72 | 51–69 | close beard | white-and-ochre silk | | |
+| SAH_H | 5.150 – 11 | 55 | ~52 | close beard | bronze armour, sword, bow | | |
+| SAH_I | 16 – 18 | 91 | ~88 | white hair | bark cloth | | |
+
+---
+
+## 2. Draupadī
+
+Her hair is a clock. Coiled and flowered while she is queen; loose from the moment Duḥśāsana seizes it.
+
+| LOOK | WINDOW (CE) | YEARS | AGE | HAIR · FACE | WEARS · CARRIES | NEVER HERE | WHY |
+|---|---|---|---|---|---|---|---|
+| DRP_A | 1.155.41 – 1.155.52 | 19 | ~15 | dark-blue curling hair, loose (1.155.41–42) | ash and plain cotton | ornaments | Born grown, out of the altar |
+| DRP_K | 1.176.1 – 1.199.13 | 22 to 23 | 18–19 | dark-blue curling hair, flowers | bathed, every ornament, golden vessel and white garland at the svayaṃvara (1.176.29–30); linen at the wedding (1.191.3) | a braid like the queen's | The bride |
+| DRP_B | 1.199.14 – 2.59.12 | 23 to 41 | 19–37 | heavy coiled braid with flowers | indigo-and-gold wild silk, gold | loose hair | The queen |
+| DRP_J | 2.60.1 – 2.60.22 | 41 | ~37 | long dark rippling hair, loose but smooth (2.60.22) | ONE garment, tied low (2.60.15, 25); no ornaments [DESIGN] | blood, tangles, a second cloth | She is keeping apart that day (2.60.25). Here the hair is loose, not yet seized |
+| DRP_C | 2.60.22 – 2.69.21 | 41 | ~37 | **seized: loose, tangled, fallen over her** (2.60.22–28), red eyes | the same one garment, half slipped (2.60.28) | ornaments, a braid, a second cloth on the shoulders | From Duḥśāsana's hand on |
+| DRP_L | 2.70.1 – 2.72.36 ; 3.1.1 – 3.2.79 | 41 | ~37 | loose, over her face at the gate (2.71.6) | the same one garment, **wet and marked with blood** (2.70.9; 2.71.18) | ornaments, a braid, bark | She walks out in it and says why (2.71.18–20) |
+| DRP_D | 3.3.1 – 4.5.31 | 41 to 53 | 37–49 | loose, sun-darkened face | bark cloth and deerskin, one bead string [DESIGN] | braid, gold |  |
+| DRP_E | 4.8.1 – 4.15.35 ; 4.15.36 – 4.64.37 | 53 to 54 | 49–50 | curled ends gathered and **hidden on the right side** (4.8.1); **loose again after the kick** (4.15.36) | ONE large, black, very dirty garment (4.8.2) | gold, ochre cloth, a neat braid | The sairandhrī |
+| DRP_F | 4.65.1 – 5 | 54 | ~50 | long hair, held in her left hand before Kṛṣṇa (5.80.33–34) | dark-blue silk, gold | | |
+| DRP_G | 10 – 15 | 55 to 72 | 51–68 | loose | white mourning cotton | ornaments | Her five sons are dead (10.8) |
+| DRP_H | 16 – 17 | 91 | ~87 | white, long | bark cloth | | |
+| DRP_I | 18 | — | ageless | | lotus garlands, sunlight | | Śrī |
+
+---
+
+## 3. Karṇa
+
+His armour is another clock. It is not metal and not worn: it is skin that gleams.
+
+| LOOK | WINDOW (CE) | YEARS | AGE | HAIR · FACE | WEARS · CARRIES | NEVER HERE | WHY |
+|---|---|---|---|---|---|---|---|
+| KRN_A | 1.104.1 – 1.104.14 ; 3.292.1 – 3.293.13 | -4 | newborn | | born armour, gold earrings (1.104.11; 3.292.4–5) | a glow of its own | |
+| KRN_Y | 1.104.14 – 1.123.78 | 13 to 17 | 17–21 | hair loose to the shoulders | born armour, earrings, plain white cloth | royal silk | He studies with Droṇa too (1.122.47) |
+| KRN_B | 1.104.15 – 1.104.17 ; 1.125.27 – 1.127.24 | 18 | ~22 | light stubble, loose hair | born armour, earrings, bow and sword (1.126.2–5); white cloth. King of Aṅga from 1.126.36, still in plain white that day | a crown before 1.126.36 | The arena |
+| KRN_F | 1.128.1 – 1.204.30 | 19 to 24 | 23–28 | light stubble, hair tied back | born armour, earrings, crimson-and-gold cloth, armlets | scars | The young king of Aṅga |
+| KRN_C | 1.205.1 – 3.294.36 | 24 to 53 | 28–57 | short beard, hair tied back | born armour, earrings, crimson-and-gold Aṅga silk | scars; the name "Vijaya" for his bow in Parts 1 and 2 | |
+| KRN_D | 3.294.37 – 5 | 53 to 55 | 57–59 | short beard; the same radiance (3.294.31–32) | **no born armour, whole bare earlobes, no scar**; he now holds Indra's Śakti | the born armour, the earrings | He cut them off (3.294.35–38) |
+| KRN_E | 4.35 – 4.62.11 ; 7 – 8 ; 15 ; 18 | 54 to 55 | 58–59 | beard, bronze helmet-band | ordinary armour; elephant-girth banner (4.50.15); the Śakti until Ghaṭotkaca falls (7.154); the bow Vijaya named (8.22; 8.42.52) | born armour; the Śakti after 7.154 | Every battle after the armour is gone |
+
+---
+
+## 4. The Kauravas and Śakuni
+
+| LOOK | WINDOW (CE) | YEARS | AGE | HAIR · FACE | WEARS · CARRIES | NEVER HERE | WHY |
+|---|---|---|---|---|---|---|---|
+| DUR_A | 1.114.14 – 1.123.3 | 1 to 15 | 0–14 | black hair, watchful | fine cotton with gold edges, ornaments (1.117.15) | | |
+| DUR_B | 1.123.4 – 1.124.20 ; 1.128.1 – 1.143.38 | 15 to 21 | 14–20 | beard coming in | red-and-black silk, gold armlets; at practice a plain mace |  |  |
+| DUR_O | 1.124.21 – 1.127.24 ; 1.128.3 – 1.128.6 | 18 to 19 | 17–18 | beard coming in | black-and-gold scaled cuirass, armlets, tight belt; a plain training mace (1.124.30) |  | The arena |
+| DUR_C | 1.175.1 – 3.11.39 | 22 to 41 | 21–40 | thick moustache, short beard | jewelled diadem, crimson-and-black silk | | From 3.11.33–34 he is under Maitreya's curse on the thigh |
+| DUR_F | 2.43.6 – 2.43.36 ; 2.46.26 – 2.46.35 | 40 | ~39 | as DUR_C, wet hair | the clothes the king has given him (2.43.6), not his own | diadem, his red-and-black silk | He rides home in them. 2.46.26–35 = he remembers it |
+| DUR_D | 3.225.1 – 5 ; 15 | 52 to 54 | 51–53 | moustache with grey | jewelled diadem, black-and-gold silk; an ELEPHANT ornament on the armlet | a serpent badge | In the Virāṭa battle: golden armour (4.50.11). Arjuna's arrow cuts his crown (4.61.27) |
+| DUR_E | 6 – 11 ; 18 | 55 | ~54 | moustache with grey | bronze-scaled armour, iron mace, jewelled elephant banner with bells (7.80.26) | a serpent banner | |
+| DUH_A | 1.107.34 – 1.123.3 | 1 to 15 | 0–14 | | white cotton, mud | | |
+| DUH_B | 1.123.4 – 5 | 15 to 54 | 14–53 | beard from the svayaṃvara on [DESIGN] | red-and-black silk, gold, sword | | From 2.61.44 Bhīma has vowed to drink his blood |
+| DUH_O | 1.124.21 – 1.127.24 ; 1.128.3 – 1.128.6 | 18 to 19 | 17–18 |  | bronze-scaled cuirass over red silk |  | The arena |
+| DUH_C | 6 – 8 ; 15 ; 18 | 55 | ~54 | | bronze armour, sword, mace | | |
+| VIK_A | 1.107.34 – 8 | 22 to 55 · looks 28–40 | looks 28–40 (truly 21–54) | clean, boyish | white-and-saffron silk | | Karṇa calls him childish (2.61.30–32) |
+| YUY_A | 1.107.36 – 1.123.78 | 14 to 15 | 13–14 | | plain cotton | | |
+| YUY_B | 5.150 – 17 | 55 to 91 | 54–90 | | bronze armour, spear; later an elder | | |
+| SHK_A | 1.103.9 – 1.103.17 | -2 | ~18 | clean-shaven | Gandhāra wool cloak, silver earrings | dice (none yet) | He brings his sister |
+| SHK_B | 1.192.1 – 5 ; 9 ; 15 | 23 to 55 | 43–75 | grey pointed beard | dark wool shawl, black silk, silver rings, dice pouch | | |
+| DHR_A | 1.102.1 – 1.115.28 | -9 to 3 | 14–26 | black beard; huge; unseeing eyes | white-and-gold silk | | |
+| DHR_B | 1.117.1 – 3.48.41 | 14 to 47 | 37–70 | greying beard | gold diadem, crimson silk, a hand always reaching for a shoulder | sight | |
+| DHR_C | 3.225 – 5 ; 6 – 15.20 | 52 to 70 | 75–93 | white beard, gaunt | white silk | sight |  |
+| DHR_D | 15.21 – 15.45 | 70 to 73 | 93–96 | white beard, gaunt | bark cloth and a deerskin | sight | The forest |
+| GAN_A | 1.103.9 – 1.103.17 | -2 | ~16 | | Gandhāra wool and silk; the folded blindfold just tied (1.103.13) | bare eyes after 1.103.13 | |
+| GAN_B | 1.107.7 – 5 | -1 to 54 | 17–72 | grey slowly coming in | dark wine-red silk, gold; **the blindfold, always** | bare eyes | |
+| GAN_C | 11 – 15 | 55 to 73 | 73–91 | grey | white cotton; the blindfold | a widow's marks (she dies beside her husband) | |
+
+---
+
+## 5. The elders
+
+| LOOK | WINDOW (CE) | YEARS | AGE | HAIR · FACE | WEARS · CARRIES | NEVER HERE | WHY |
+|---|---|---|---|---|---|---|---|
+| BHS_A | 1.94.21 – 1.95.5 | -61 to -44 · looks 36–45 | looks 36–45 (truly 36–53) | black high topknot, short black beard | white cotton, plain gold armlets, great bow | grey hair, a wife's garland | |
+| BHS_B | 1.95.6 – 1.96.3 ; 1.96.42 – 1.115.28 ; 5.170 – 5.193 | -37 to 3 · looks 60 | looks 60 (truly 60–100) | hair and beard streaked with grey | white cotton, a plain gold neck-band | armour | The regent |
+| BHS_F | 1.96.4 – 1.96.41 ; 5.170 – 5.188 | -31 · looks 60 | looks 60 (truly 66) | streaked with grey, white turban | white quilted cuirass, great bow (1.96.4 *varmabhṛt*) | a second chariot: he goes alone | Kāśī and the road home; the duel with Rāma told in Part 2 |
+| BHS_C | 1.116.1 – 5 | 14 to 54 · looks 85–90 | looks 85–90 (truly 111–151) | long white hair in a topknot, long white beard | all white; a plain gold ring | black hair; colour | One look from Pāṇḍu's funeral to the embassy |
+| BHS_V | 4.24.1 – 4.62.11 | 54 · looks 85–90 | looks 85–90 (truly 151) | as BHS_C under the helmet | **golden armour, golden helmet, white umbrella, a five-star banner on blue** (4.50.17–20) | the all-white war look | Only in the Virāṭa battle. New look, added with this bible |
+| BHS_D | 5.150 – 6 ; 18 | 55 · looks 85–90 | looks 85–90 (truly 152) | white | all-white war look: white turban, white armour, white horses; golden palm banner with five stars (6.17.18) | golden armour | |
+| BHS_E | 6.114 – 13 | 55 · looks 85–90 | looks 85–90 (truly 152) | white | on the bed of arrows, no armour | | |
+| BAH_A | 1.95 – 8 | 14 to 55 · looks 90 | looks 90 (truly 149–190) | white | white wool, staff | | |
+| SMD_A | 1.95 – 8 | 14 to 55 · looks 75 | looks 75 (truly 75–116) | grey | white-and-maroon silk, a sheathed sword | | |
+| VID_A | 1.102.1 – 1.115.28 | -9 to 3 | 12–24 | short beard | plain white cotton, a minister's shawl | gold | |
+| VID_B | 1.117.1 – 5 ; 12 – 15.20 | 14 to 70 | 35–91 | greying beard | plain white cotton, brown shawl | gold | |
+| VID_C | 15.21 – 15.44 | 71 | ~92 | matted white | skeleton-thin; a strip of bark cloth | | |
+| SNJ_A | 1.1.1 – 5 | 41 to 54 | 51–64 | | white cotton, no weapon | weapons | |
+| SNJ_B | 6 – 15 | 55 to 73 | 65–83 | | the same dress with battle dust | | |
+| DRO_A | 1.121.8 – 1.121.10 ; 1.122.25 – 1.122.29 | -14 | ~16 | dark, matted hair (1.122.25) | āśrama cotton | | A student |
+| DRO_B | 1.121.10 – 1.122.45 | 9 to 15 | 39–45 | dark, poor | threadbare white cloth | gold | |
+| DRO_C | 1.122.46 – 1.124.16 ; 1.128.1 – 5 | 15 to 54 | 45–84 | white hair and beard (1.124.17), dark skin | white cotton, deerskin; a bow when a shot names it | a wealthy man's gold |  |
+| DRO_E | 1.124.17 – 1.127.24 | 18 | ~48 | white hair and beard | **all white: clothes, thread, garlands, sandal paste** (1.124.17) | the deerskin | The arena |
+| DRO_D | 4.24.1 – 4.62.11 ; 5.150 – 7 ; 15 ; 18 | 54 to 55 | 84–85 | grey-white hair to the ears, dark (7.165.49) | armour over white cotton; red horses; golden altar banner | | |
+| KRP_A | 1.120.1 – 5 | 15 to 54 · looks 60 | looks 60 (truly 57–96) | grey beard | white cotton, sacred thread, bow | | |
+| KRP_B | 4.24.1 – 4.62.11 ; 5.150 – 17 | 54 to 91 · looks 80 | looks 80 (truly 96–133) | white beard | armour; in the Virāṭa battle a blue flag and tiger-skin chariot (4.50.4), in the war a bull banner (7.80.14–15) | | |
+| KPI_A | 1.121.11 – 1.121.23 | 15 | ~23 | | coarse white cotton | gold | |
+| ASW_A | 1.121.12 – 5 | 15 to 54 · looks 18–35 | looks 18–35 (truly 15–54) | | white cotton, bow, **the jewel in his forehead** | a bare forehead | |
+| ASW_B | 4.24.1 – 4.62.11 ; 5.150 – 10.13 | 54 to 55 | 54–55 | the jewel | bronze armour; a bow on his banner in the Virāṭa (4.50.9), a lion's tail in the war (6.17.21) | | |
+| ASW_C | 10.10 – 10.16.31 | 55 | ~55 | the jewel | kuśa garment, ghee, dust |  |  |
+| ASW_D | 10.16.32 – 10.18 ; 11 | 55 | ~55 | a raw open mark where the jewel was | kuśa garment, dust | **the jewel, ever again** | Bhīma takes it to Draupadī (10.16.32–34) |
+| KUN_A | 1.104.1 – 1.104.14 ; 3.287 – 3.293 | -4 | ~15 | long braid | plain palace cotton | | |
+| KUN_B | 1.105.1 – 1.110.35 | -3 to -1 | 16–18 | coiled braid | red-and-gold cotton, ornaments | bark | The queen |
+| KUN_F | 1.110.36 – 1.116.31 | -1 to 14 | 18–33 | a plain coil | bark cloth and deerskin [DESIGN] | ornaments: given away (1.110.36) | In the hills |
+| KUN_C | 1.117.1 – 1.143.38 ; 1.190.1 – 2.65.17 | 14 to 41 | 33–60 | pulled back; grey coming in | a widow's plain white cotton | ornaments |  |
+| KUN_G | 1.144.1 – 1.189.49 | 21 to 22 | 40–41 | matted, tied up | bark cloth, black deerskin (1.144.3 *saha kuntyā*) | white palace cotton, ornaments | In disguise with her sons |
+| KUN_D | 2.66.1 – 5 ; 11 – 15.20 | 41 to 70 | 60–89 | grey streaks | plain white cotton, a fine shawl | ornaments | She stays with Vidura through the exile (2.69.5–6) |
+| KUN_E | 15.21 – 15.45 | 70 to 73 | 89–92 | white | bark cloth | | |
+| MDR_A | 1.105.4 – 1.110.35 | -2 to -1 | 13–14 | a long braid with flowers | silk of the Madra court, gold | bark | The queen |
+| MDR_B | 1.110.36 – 1.115.28 | -1 to 5 | 14–20 | a long plain braid | bark cloth and deerskin [DESIGN] | ornaments | In the hills |
+| MDR_C | 1.116.1 – 1.118.30 | 14 | ~29 | flowers in the braid [DESIGN] | one fine thin garment (1.116.5–6); on the pyre covered head to foot (1.116.29; 1.118.3) | bark, gold | Her last day |
+| PAN_A | 1.102.1 – 1.105.7 ; 1.105.27 – 1.106.9 ; 1.110.1 – 1.110.36 | -9 to -1 | 13–21 | black beard | gold diadem, white silk, armlets | armour: armed = PAN_C |  |
+| PAN_C | 1.105.7 – 1.105.27 ; 1.106.6 – 1.109.31 | -2 to -1 | 20–21 | black beard | many-coloured mail, diadem, sword, bow and arrows (1.106.10) | bark | The conquest; the hunt |
+| PAN_B | 1.110.30 – 1.118.30 | -1 to 14 | 21–36 | matted hair, beard | bark cloth and hide | crown, bow, ornaments (given away, 1.110.36–37) |  |
+| VYA_A | 1.99.1 – 1.100.30 | -24 to -21 · looks 40 | looks 40 (truly 35–38) | matted tawny hair, rough beard | bark cloth; dark (1.99.14) | white hair | |
+| VYA_B | 1 – 18 | -1 to 130 · looks ageless | looks ageless (truly 58–189) | tawny locks streaked with white | bark cloth, black deerskin, water-pot | gold | |
+| DHM_A | 1.174.1 – 14 | 22 to 57 · looks 50–60 | looks 50–60 (truly 50–85) | | white cotton, sacred thread, kuśa grass | | |
+
+---
+
+## 6. Kṛṣṇa and the Vṛṣṇis
+
+Kṛṣṇa has no peacock feather and no flute in the CE of these books. His things are the discus, the mace, the Śārṅga bow, the conch, the chariot.
+
+| LOOK | WINDOW (CE) | YEARS | AGE | HAIR · FACE | WEARS · CARRIES | NEVER HERE | WHY |
+|---|---|---|---|---|---|---|---|
+| KRS_A | 1.176.1 – 1.216.21 ; 1.225.1 – 2.18.20 ; 2.22.32 – 2.72.36 | 22 to 41 | 20–39 | clean-shaven, black curls, narrow yellow band | yellow silk, forest-flower garland; after 1.216.21 the discus only when a shot names it | the discus before 1.216.21; peacock feather; flute |  |
+| KRS_F | 1.216.21 – 1.225.19 | 36 | ~34 | clean-shaven, black curls | yellow silk girded; **the discus with its hub of vajra; the mace Kaumodakī** (1.216.21–25) | peacock feather; flute | Khāṇḍava |
+| KRS_G | 2.18.21 – 2.19.23 | 40 | ~38 | curls tied plainly | the clean pale dress of a snātaka | discus, any weapon, garland | The road to Magadha |
+| KRS_E | 2.19.24 – 2.22.31 | 40 | ~38 | curls | bright clothes, garland, earrings, sandal paste (2.19.24–26) | discus, any weapon | Girivraja |
+| KRS_B | 3.13.1 – 5 ; 9 – 14 | 41 to 57 | 39–55 | thin moustache, close beard shadow | royal yellow silk with dark-blue border, one pearl string | peacock feather | |
+| KRS_C | 5.150 – 9 | 55 | ~53 | curls tied back, dust | yellow silk girded, light cuirass, reins, whip, Pāñcajanya | a drawn weapon as a rule: he drives | |
+| KRS_D | 16 | 91 | ~89 | white hair, short white beard | faded yellow silk | | |
+| BAL_A | 1.176.1 – 3.120 | 22 to 47 | 22–47 | | dark-blue garments, forest garland, plough | | He goes on pilgrimage with the Vṛṣṇis to Prabhāsa (3.118–3.120) |
+| BAL_B | 5 – 9 | 54 to 55 | 54–55 | white streaks | dark-blue garments, plough | | |
+| BAL_C | 16 | 91 | ~91 | white | dark-blue garment | | |
+| SUB_A | 1.211.1 – 2.72.36 | 35 to 41 | 18–24 | flowers | saffron-red festival silk | | |
+| SUB_C | 1.213.14 – 1.213.21 | 36 | ~19 | flowers | red silk tied like a cowherd girl's (1.213.17) | crown | |
+| SUB_D | 3.13.1 – 3.23.51 | 41 | ~24 | | royal travelling silk | bark cloth: she does not go into exile | |
+| SUB_B | 4.67.1 – 14 | 54 to 57 | 37–40 | grey first hairs | wedding silk at 4.67; white mourning cotton after 7.50 | | |
+| ABH_B | 3.13.1 – 3.23.51 | 41 | ~3 | | a very small boy in royal silk | a bow | Three years old |
+| ABH_A | 5.150 – 11 ; 15 ; 18 | 55 | ~17 | first down on the lip | bronze-scaled armour, bow, gold earrings | grey-beard maturity | The CE calls him a child in the war (6.80.42; 7.170.31). It gives no number of years |
+| ABH_C | 4.67.1 – 5.149 | 54 | ~16 | no beard | white silk, garland, gold earrings | armour | The wedding |
+| SYK_A | 2.49.1 – 14 | 40 to 57 | 35–52 | | Vṛṣṇi armour | | He holds the umbrella at the consecration (2.49.13) |
+| SYK_B | 16 | 91 | ~86 | | | | |
+| KTV_A | 5 – 14 | 54 to 57 | 51–54 | | Bhoja armour | | |
+| KTV_B | 16 | 91 | ~88 | | | | |
+| DRK_A | 2.2.1 – 16 | 38 to 55 | 44–61 | | charioteer's tunic, wrist-guards, whip | | |
+| SMB_A | 16 | 91 | ~46 | | | | |
+| VJR_A | 16 | 91 | ~20 | | | | |
+| VSD_A | 3.22.10 – 3.22.30 | — | old | | falling through the sky | | A false vision made by Śālva (3.22.21–30) |
+| SBP_A | 3.15.1 – 3.23.41 | — | 40 | | armour, mace | | Śālva of Saubha: not the Śālva of Kāśī |
+
+---
+
+## 7. Everybody else
+
+These people have one look, or two far apart. The window is what matters.
+
+| LOOK | WINDOW (CE) | YEARS | AGE | NOTE |
+|---|---|---|---|---|
+| JAN_A | 1 – 18 | 130 | ~25 | The frame; the listener |
+| VAI_A | 1 – 18 | 130 | ~58 | The frame; the storyteller may be seen or heard anywhere |
+| AST_A | 1 – 1.53.36 ; 18 | — | 12 | A boy sage |
+| GNG_A | 1.91.1 – 1.94.36 ; 1.189.1 – 1.189.49 ; 13 – 15 | — | ageless | Never fully dry |
+| SHN_Y | 1.92.17 – 1.92.24 | -113 | ~20 | |
+| SHN_A | 1.92.24 – 1.94.17 | -105 to -97 | 28–36 | He is the king of the seven drowned sons |
+| SHN_B | 1.93.44 – 1.95.4 | -61 to -48 | 72–85 | |
+| MHB_A | 1.91.1 – 1.91.22 | — | 40 | His former life |
+| PRT_A | 1.92.1 – 1.92.24 | — | 70 | |
+| BRM_A | 1.91.1 – 1.91.22 ; 3 | — | ageless | |
+| SVT_A | 1.94.41 – 1.94.94 ; 1.99.5 – 1.99.15 ; 1.119.5 – 1.119.12 | -57 | ~18 | A memory look too: she is young whenever she is remembered |
+| SVT_B | 1.95.1 – 1.106.14 | -50 to -20 | 25–55 | |
+| SVT_C | 1.117.1 – 1.119.12 | 14 | ~89 | She goes to the forest and dies there (1.119.12) |
+| DAS_A | 1.94.41 – 1.94.94 | -57 | ~55 | |
+| MIN_A | 1.94.54 – 1.94.70 | — | 70 | Śaṃtanu's old minister |
+| CKR_A | 1.95.1 – 1.95.11 | -37 | ~19 | |
+| GCH_A | 1.95.6 – 1.95.11 | — | ageless | |
+| AMB_A | 1.96.1 – 1.96.51 ; 5.170 – 5.180 | -31 | ~17 | |
+| AMB_B | 5.180 – 5.193 | -30 to -24 | 18–24 | |
+| AMK_A | 1.96.1 – 1.96.56 | -31 | ~16 | Her seven years as a wife end here |
+| AMK_C | 1.96.57 – 1.100.30 | -24 | ~23 | The widow; the niyoga |
+| AMK_B | 1.117.1 – 1.119.12 | 14 | ~61 | |
+| AML_A | 1.96.1 – 1.96.56 | -31 | ~15 |  |
+| AML_C | 1.96.57 – 1.100.30 | -24 to -23 | 22–23 | The widow; the niyoga |
+| AML_B | 1.106.1 – 1.119.12 | -3 to 14 | 43–60 | |
+| SLV_A | 1.96.1 – 1.96.51 ; 5.170 – 5.180 | -31 | ~30 | The Śālva king of Kāśī |
+| VCV_Y | 1.95.12 – 1.95.14 | -37 | ~10 | |
+| VCV_A | 1.96.1 – 1.96.57 | -31 to -24 | 16–23 | Seven years without one grey hair |
+| VCV_B | 1.96.57 – 1.96.59 | -24 | ~23 | The illness |
+| DSI_A | 1.100.23 – 1.101.1 | — | 20 | |
+| DVS_A | 1.104.4 – 1.104.7 ; 1.111.34 – 1.113.35 | — | ageless | Named in the Ādi; unnamed in 3.287–3.290 |
+| SUR_A | 1.104.8 – 1.104.12 ; 3.3 – 3.4 ; 3.284 – 3.294 ; 5 | — | ageless | |
+| RDH_A | 1.104.14 – 1.104.16 ; 3.293 | -4 | ~25 | |
+| ADH_A | 1.104.14 – 1.104.16 ; 3.293 | -4 | ~30 | |
+| ADH_B | 1.127.1 – 1.127.5 | 18 | ~52 | |
+| KBJ_A | 1.104.1 – 1.105.27 ; 3.287 – 3.289 | — | 50 | |
+| KDH_A | 1.104.13 – 1.104.13 ; 3.292 | — | 60 | |
+| SBL_A | 1.103.9 – 1.103.17 | — | 55 | |
+| DVK_A | 1.106.12 – 1.106.14 | -1 | ~19 | |
+| RSS_A | 1.111.1 – 1.117.33 | — | 80 | |
+| EKL_A | 1.123.10 – 1.123.39 | 16 | ~17 | He loses his right thumb at 1.123.37 |
+| EKL_B | 2.33 – 2.52.37 | 40 | ~41 | No right thumb, ever again |
+| DRU_A | 1.121.8 – 1.121.10 ; 1.122.25 – 1.122.29 | -14 | ~16 | |
+| DRU_B | 1.121.10 – 1.199.13 | 9 to 23 | 39–53 | Loses the northern half of his kingdom at 1.128 |
+| DRU_C | 4.67.1 – 7 | 54 to 55 | 84–85 | |
+| DHD_A | 1.155.37 – 1.155.50 | 19 | ~17 | Diadem, armour, sword, bow: out of the fire (1.155.38) |
+| DHD_C | 1.155.51 – 5.149 | 19 to 54 | 17–52 | The prince; no armour at court |
+| DHD_B | 5.150 – 10 | 55 | ~53 | The war |
+| SKH_A | 5.189 – 5.193 | 23 | ~18 | |
+| SKH_B | 5 – 10 | 54 to 55 | 49–50 | |
+| YAJ_A | 1.155.1 – 1.155.52 | — | 60 | |
+| UPY_A | 1.155.1 – 1.155.52 | — | 50 | |
+| PRS_A | 1.155.34 – 1.155.36 | 19 | ~39 | |
+| ANG_A | 1.158.1 – 1.174.2 | — | ageless | His chariot is burned at 1.158.27; the name Citraratha has an ironic end (1.158.37) |
+| KMB_A | 1.158.30 – 1.158.33 | — | ageless | |
+| SHL_A | 1.105.1 – 2.52.37 | -2 to 41 · looks 40–50 | looks 40–50 (truly 16–59) | |
+| SHL_B | 5 – 9 | 54 to 55 | 72–73 | |
+| BRO_A | 1.175.1 – 1.181.40 | — | 70 | |
+| BRY_A | 1.175.1 – 1.181.40 | — | 25 | |
+| NRD_A | 1.200.1 – 18 | — | ageless | |
+| BRB_A | 1.205.1 – 1.205.30 | — | 65 | |
+| ULP_A | 1.206.1 – 1.206.34 | 24 | ~20 | |
+| ULP_B | 14 – 15 | 56 | ~52 | |
+| CTV_A | 1.207.13 – 1.207.23 | 25 | ~55 | |
+| CTR_A | 1.207.13 – 1.210.1 | 25 to 28 | 20–23 | |
+| CTR_B | 14 – 15 | 56 | ~51 | |
+| VRG_A | 1.208.1 – 1.209.24 | — | ageless | |
+| BBV_A | 14 | 56 | ~29 | |
+| IRV_A | 6 | 55 | ~30 | |
+| AGN_A | 1.214.26 – 1.225.19 ; 17 | — | ageless | |
+| MAY_A | 1.219.35 – 2.3.34 | — | ageless | |
+| JRS_A | 2.13 – 2.21.5 | 40 | ~55 | Crown and silk |
+| JRS_B | 2.21.6 – 2.22.10 | 40 | ~55 | The crown is put aside, the hair smoothed, no weapon (2.21.6, 10) |
+| JRK_A | 2.16.10 – 2.17.7 | — | ageless | |
+| MGP_A | 2.20.1 – 2.22.58 | 40 | ~20 | |
+| SHP_A | 1.176.1 – 2.42.60 | 38 to 40 | 31–33 | |
+| DKT_A | 2.42.31 – 3.23.51 | 40 to 41 | 16–17 | A boy-king: his father has been dead one year |
+| KRV_A | 3.13.1 – 3.23.51 | 41 | ~16 | |
+| PRK_A | 2.60.1 – 2.67.21 | — | 40 | |
+| PUR_A | 1.132.1 – 1.137.23 | — | 45 | Dies in the lac house (1.136.4–9; 1.137) |
+| MIN2_A | 1.135.1 – 1.137.23 | — | 35 | |
+| NSD_A | 1.136.6 – 1.137.23 | — | 40 | |
+| EKB_A | 1.144.12 – 1.156.11 | — | 45 | |
+| EKW_A | 1.144.12 – 1.156.11 | — | 40 | |
+| EKD_A | 1.144.12 – 1.156.11 | — | 11 | |
+| EKS_A | 1.144.12 – 1.156.11 | — | 4 | |
+| GBR_A | 1.153.1 – 1.155.52 | — | 50 | |
+| HDM_A | 1.139.1 – 1.142.34 | — | ageless | |
+| HDB_A | 1.139.1 – 1.143.38 | — | ageless | |
+| GHT_A | 1.143.26 – 1.143.38 ; 3.144 – 3.154 ; 15 ; 18 | — | ageless | Grown from birth; the same face for 34 years |
+| GHT_B | 5 – 7 | — | ageless | The war |
+| BAK_A | 1.151.1 – 1.152.6 | — | ageless | |
+| KRM_A | 3.12.3 – 3.12.75 | — | ageless | |
+| MRK_A | 3.25.1 – 3.293 | — | ancient | |
+| MTY_A | 3.11.1 – 3.11.39 | — | 70 | |
+| BRH_A | 3.49 – 3.78 | — | 70 | |
+| LMS_A | 3.45.9 – 3.173 | — | 70 | |
+| HAN_A | 3.146 – 3.150 | — | ancient | |
+| JTS_A | 3.154 – 3.154.61 | — | ageless | |
+| NAH_A | 3.175 – 3.178 | — | ageless | |
+| JYD_A | 3.248 – 3.256.9 | 52 | ~44 |  |
+| JYD_C | 3.256.9 – 3.256.30 | 52 | ~44 | Five tufts of hair (3.256.9) |
+| JYD_B | 5 – 7 | 55 | ~47 | |
+| BRA_A | 3.295 – 3.299 | — | 50 | |
+| IND_A | 3.38.28 – 3.38.45 | — | ageless | |
+| IND_B | 1.57 – 1.225 ; 3.42 – 3.172 ; 18 | — | ageless | |
+| IND_C | 3.294 | — | old | |
+| SHV_A | 3.40.1 – 3.40.61 | — | ageless | |
+| SHV_B | 3.39.1 – 3.41.26 ; 3.256 ; 5 – 10 | — | ageless | |
+| UMA_A | 3.40.1 – 3.41.26 | — | ageless | |
+| YAM_A | 3.42 | — | ageless | |
+| VRN_A | 1.216.1 – 1.218.50 ; 3.42 | — | ageless | |
+| KUB_A | 3.42 | — | ageless | |
+| MTL_A | 3.43.1 – 3.172 | — | ageless | |
+| SHC_A | 3.42 – 3.48 | — | ageless | |
+| CTS_A | 3.43 – 3.48 | — | ageless | Teacher in Indra's city |
+| CTS_B | 3.230 – 3.236 | — | ageless | The fight at the lake |
+| URV_A | 3.43 – 3.48 | — | ageless | |
+| DHA_A | 3.297 – 3.298 | — | ageless | |
+| DHA_B | 3.298 – 3.299 ; 17 – 18 | — | ageless | |
+| DHA_C | 1.114.1 – 1.114.7 | — | ageless | |
+| PRM_A | 1.121.16 – 1.121.23 ; 5.178 – 5.187 ; 8 | — | ancient | |
+| VRT_A | 4.6 – 5 | 53 to 54 | 70–71 | |
+| VRT_B | 5.150 – 7 | 55 | ~72 | |
+| SDS_A | 4.8 – 5 | 53 to 54 | 45–46 | |
+| KCK_A | 4.13.1 – 4.21.67 | 54 | ~41 | |
+| UTR_A | 4.33 – 4.67 | 54 | ~17 |  |
+| UTR_B | 5.150 – 6 | 55 | ~18 | The war |
+| UTA_A | 4.10 – 5 | 53 to 54 | 14–15 | |
+| UTA_B | 7 – 14 | 55 | ~16 | |
+| SSM_A | 4.29 – 8 | 54 to 55 | 50–51 | |
+| SNK_A | 4.30 – 6 | 54 to 55 | 25–26 | |
+| BGD_B | 2.23.11 – 2.52.37 | — | old | |
+| BGD_A | 5 – 7 | — | ancient | |
+| ULK_A | 5 | 54 | ~35 | |
+| ULK_B | 6 – 9 | 55 | ~36 | |
+| BHU_A | 5 – 7 | 55 | ~70 | |
+| LKM_A | 5 – 7 | 55 | ~19 | |
+| DSN_A | 6 – 7 | 55 | ~20 | |
+| VDK_A | 7 | 55 | ~91 | |
+| UTM_A | 5 – 10 | 55 | ~30 | |
+| YDM_A | 5 – 10 | 55 | ~30 | |
+| ALM_A | 6 – 7 | — | ageless | |
+| STK_A | 5.192 – 5.193 | — | ageless | |
+| SNT_A | 5.42 – 5.45 | — | ageless | |
+| IDS_A | 2.30 – 5 | 40 to 54 | 28–42 | He takes the empty chariots to Dvārakā (4.4.3) and comes back (4.67) |
+| UPB_PRA | 3.13.1 – 3.23.51 | 41 | ~6 | |
+| UPB_SUT | 3.13.1 – 3.23.51 | 41 | ~5 | |
+| UPB_SKR | 3.13.1 – 3.23.51 | 41 | ~4 | |
+| UPB_STN | 3.13.1 – 3.23.51 | 41 | ~3 | |
+| UPB_SSN | 3.13.1 – 3.23.51 | 41 | ~2 | |
+| UPP_PRA | 4.67 – 11 ; 15 ; 18 | 54 to 55 | 19–20 | |
+| UPP_SUT | 4.67 – 11 ; 15 ; 18 | 54 to 55 | 18–19 | |
+| UPP_SKR | 4.67 – 11 ; 15 ; 18 | 54 to 55 | 17–18 | |
+| UPP_STN | 4.67 – 11 ; 15 ; 18 | 54 to 55 | 16–17 | |
+| UPP_SSN | 4.67 – 11 ; 15 ; 18 | 54 to 55 | 15–16 | |
+| CRV_A | 12 | — | ageless | |
+| PKT_A | 1.36 – 1.46 ; 14 – 18 | 91 | ~36 | |
+| VSM_A | 16 | — | ancient | |
+| KNV_A | 16 | — | ancient | |
+| JRH_A | 16 | — | 35 | |
+| DVD_A | 18 | — | ageless | |
+| KLR_A | 10 | — | ageless | |
+
+---
+
+## 8. Exceptions: a look shown outside its window on purpose
+
+The checker reads this table. Every row is a deliberate choice: a memory, a vision, or a montage. Nothing else is allowed.
+
+| WHERE | LOOK | WHY |
+|---|---|---|
+| P1C07S10 | DRP_B | One flash: the water of the Rājasūya's last bath on the same hair (2.60.23) |
+
+---
+
+## 9. The armed looks
+
+**The rule: one look = one state.** A look shows a person in one dress, at one moment. If the dress changes, there is a new look. If a weapon only sometimes appears, it belongs to the SHOT ("Gāṇḍīva in his hand"), not to the look.
+
+Only the looks in this list may have a weapon or armour inside their description. The checker stops everything else.
+
+- **The five brothers:** YUD_O, YUD_H, BHM_O, BHM_N, BHM_F, BHM_H, ARJ_O, ARJ_U, ARJ_N, ARJ_L, ARJ_F, ARJ_X, ARJ_H, NAK_O, NAK_N, NAK_H, SAH_O, SAH_N, SAH_H
+- **Karṇa (born armour, or ordinary armour after 3.294):** KRN_A, KRN_Y, KRN_B, KRN_F, KRN_C, KRN_E
+- **The Kauravas:** DUR_O, DUR_E, DUH_O, DUH_C, YUY_B, LKM_A, DSN_A
+- **The elders:** BHS_F, BHS_V, BHS_D, BHS_E, PAN_C, SMD_A, DRO_D, KRP_B, ASW_B, BHU_A
+- **Kṛṣṇa and the Vṛṣṇis:** KRS_F, KRS_C, SYK_A, KTV_A, ABH_A
+- **Kings and allies:** CKR_A, SLV_A, DRU_C, DHD_A, DHD_B, SKH_B, SHL_B, JYD_B, VRT_B, UTR_B, SNK_A, SSM_A, ULK_B, BGD_A, DKT_A, SBP_A, UTM_A, YDM_A, UPP_PRA, UPP_SUT, UPP_SKR, UPP_STN, UPP_SSN, EKL_A, BBV_A, IRV_A, JRH_A
+- **Gods, gandharvas, rākṣasas, Rāma Jāmadagnya:** SHV_A, SHV_B, GCH_A, ANG_A, CTS_B, GHT_A, GHT_B, ALM_A, PRM_A

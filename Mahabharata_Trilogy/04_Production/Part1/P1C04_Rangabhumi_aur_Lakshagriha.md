@@ -6,7 +6,7 @@
 
 ## P1C04S01 · EXT. THE ARENA — EVERYTHING ARJUNA DID · ⏱ 0:07
 - **LOC:** LOC_RANGABHUMI (afternoon)
-- **CAST:** X_CITIZEN, DUR_B, ARJ_B, KRN_B, DRO_C
+- **CAST:** X_CITIZEN, DUR_O, ARJ_O, KRN_B, DRO_E
 - **CE:** 1.126.10–12 (before his word is done the people leap up on every side as if flung by a machine 1.126.10; joy touched Duryodhana, and shame and anger in a moment entered Bībhatsu 1.126.11; with Droṇa's leave Karṇa did all that Pārtha had done 1.126.12)
 - **HOOK:** Jo Arjuna ne kiya, woh sab. Ek-ek karke.
 - **MUSIC:** MUS_P1C04_A
@@ -15,14 +15,14 @@
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
 | 01 | 1 | ING | X_CITIZEN | the stands jump as if thrown by a machine | (1.126.10) | — | SFX_CROWD_ROAR |
-| 02 | 2 | F2V | DUR_B, ARJ_B | split frame: joy on one face; shame, then anger, on the other | (1.126.11) | — | — |
-| 03 | 4 | F2V | KRN_B, DRO_C | the old teacher nods; then the same angles as S44 of P1C03, faster: fire, water, wind, cloud, the turning boar, the swinging horn | (1.126.12) the same angles are [DESIGN] | — | SFX_ARROW_VOLLEY |
+| 02 | 2 | F2V | DUR_O, ARJ_O | split frame: joy on one face; shame, then anger, on the other | (1.126.11) | — | — |
+| 03 | 4 | F2V | KRN_B, DRO_E | the old teacher nods; then the same angles as S44 of P1C03, faster: fire, water, wind, cloud, the turning boar, the swinging horn | (1.126.12) the same angles are [DESIGN] | — | SFX_ARROW_VOLLEY |
 
 ---
 
 ## P1C04S02 · EXT. THE ARENA — THE CHALLENGE · ⏱ 0:56
 - **LOC:** LOC_RANGABHUMI (afternoon)
-- **CAST:** DUR_B, KRN_B, X_KAURAVA_YOUTHS, ARJ_B, YUD_B, BHM_B, DRO_C
+- **CAST:** DUR_O, KRN_B, X_KAURAVA_YOUTHS, ARJ_O, YUD_O, BHM_O, DRO_E
 - **CE:** 1.126.13–22 (Duryodhana with his brothers embraces Karṇa with joy 1.126.13; "welcome; enjoy me and the Kuru kingdom as you will" 1.126.14; "I choose your friendship, and I wish a duel with Pārtha" 1.126.15; "set your foot on the heads of all who wish us ill" 1.126.16; Arjuna, thinking himself insulted, to Karṇa, unmoving as a mountain among the brothers 1.126.17; "the worlds of those who come uninvited and talk uninvited" 1.126.18; "this arena is common to all" 1.126.19; "speak with arrows" 1.126.20; with Droṇa's leave, hastily embraced by his brothers, he goes to him 1.126.21; Karṇa, embraced by Duryodhana and his brothers, stands with bow and arrow 1.126.22)
 - **HOOK:** Ek ne dosti maangi. Aur ek dushman.
 - **MUSIC:** MUS_P1C04_A
@@ -30,21 +30,21 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 2 | ING | DUR_B, KRN_B, X_KAURAVA_YOUTHS | he runs down and throws both arms round the stranger; the brothers close in | (1.126.13) | — | — |
-| 02 | 5 | F2V | DUR_B | MCU | (1.126.14) | L01 | — |
-| 03 | 3×3 | F2V | KRN_B, DUR_B | two-shot; the eyes go past him, to one man | (1.126.15) | L02 | — |
-| 04 | 5 | F2V | DUR_B | CU, laughing | (1.126.16) | L03 | — |
-| 05 | 5×2 | F2V | ARJ_B, KRN_B | he walks out alone; the other stands like a mountain among the brothers | (1.126.17–18) | L04 | — |
+| 01 | 2 | ING | DUR_O, KRN_B, X_KAURAVA_YOUTHS | he runs down and throws both arms round the stranger; the brothers close in | (1.126.13) | — | — |
+| 02 | 5 | F2V | DUR_O | MCU | (1.126.14) | L01 | — |
+| 03 | 3×3 | F2V | KRN_B, DUR_O | two-shot; the eyes go past him, to one man | (1.126.15) | L02 | — |
+| 04 | 5 | F2V | DUR_O | CU, laughing | (1.126.16) | L03 | — |
+| 05 | 5×2 | F2V | ARJ_O, KRN_B | he walks out alone, bow in hand; the other stands like a mountain among the brothers | (1.126.17–18) | L04 | — |
 | 06 | 3×3 | F2V | KRN_B | MCU, still | (1.126.19) | L05 | — |
-| 07 | 6×2 | F2V | KRN_B, ARJ_B | face to face | (1.126.20) | L06 | — |
-| 08 | 2 | ING | ARJ_B, YUD_B, BHM_B | brothers grip him hard and let go; behind them Droṇa has nodded | (1.126.21) (the twins at his shoulders) | — | — |
-| 09 | 2 | ING | KRN_B, DRO_C, X_KAURAVA_YOUTHS | the other side: released from the same embrace, bow up, an arrow on it | (1.126.22) | — | SFX_BOW_DRAW, twice |
+| 07 | 6×2 | F2V | KRN_B, ARJ_O | face to face | (1.126.20) | L06 | — |
+| 08 | 2 | ING | ARJ_O, YUD_O, BHM_O | brothers grip him hard and let go; behind them Droṇa has nodded | (1.126.21) (the twins at his shoulders) | — | — |
+| 09 | 2 | ING | KRN_B, DRO_E, X_KAURAVA_YOUTHS | the other side: released from the same embrace, bow up, an arrow on it | (1.126.22) | — | SFX_BOW_DRAW, twice |
 
 **DIALOGUE**
-- L01 · DUR_B · VOX_10 · [delighted] स्वागत है, महाबाहु… मैं और कुरुओं का राज्य… जैसे चाहो, भोगो। {CE 1.126.14}
+- L01 · DUR_O · VOX_10 · [delighted] स्वागत है, महाबाहु… मैं और कुरुओं का राज्य… जैसे चाहो, भोगो। {CE 1.126.14}
 - L02 · KRN_B · VOX_09 · मेरे लिए बाकी सब हो चुका। मैं तुम्हारी मित्रता चुनता हूँ… और पार्थ से द्वंद्व-युद्ध करना चाहता हूँ, भारत। {CE 1.126.15}
-- L03 · DUR_B · VOX_10 · …सब बुरा चाहने वालों के सिर पर पैर रखो, अरिंदम। {CE 1.126.16}
-- L04 · ARJ_B · VOX_07Y · [insulted] बिना बुलाए घुस आने वालों… और बिना बुलाए बोलने वालों के जो लोक हैं… कर्ण, मेरे हाथों मरकर, तुम उन्हीं में जाओगे। {CE 1.126.18}
+- L03 · DUR_O · VOX_10 · …सब बुरा चाहने वालों के सिर पर पैर रखो, अरिंदम। {CE 1.126.16}
+- L04 · ARJ_O · VOX_07Y · [insulted] बिना बुलाए घुस आने वालों… और बिना बुलाए बोलने वालों के जो लोक हैं… कर्ण, मेरे हाथों मरकर, तुम उन्हीं में जाओगे। {CE 1.126.18}
 - L05 · KRN_B · VOX_09 · [even] यह रंगभूमि सबकी है; इसमें तुम्हारा क्या है, फाल्गुन? क्षत्रिय पराक्रम से श्रेष्ठ होते हैं… धर्म बल के पीछे चलता है। {CE 1.126.19–20}
 - L06 · KRN_B · VOX_09 · [steady] ताने क्यों, जो दुर्बलों की तसल्ली हैं? बाणों से बोलो, भारत… जब तक, गुरु के सामने, आज मैं बाणों से तुम्हारा सिर न हर लूँ। {CE 1.126.19–20}
 
@@ -52,7 +52,7 @@
 
 ## P1C04S03 · EXT. THE ARENA — TWO FATHERS IN THE SKY · ⏱ 0:25
 - **LOC:** LOC_RANGABHUMI (storm-light against a sun-shaft)
-- **CAST:** ARJ_B, KRN_B, DRO_C, KRP_A, BHS_C, DUR_B, X_KAURAVA_YOUTHS, X_MAID
+- **CAST:** ARJ_O, KRN_B, DRO_E, KRP_A, BHS_C, DUR_O, X_KAURAVA_YOUTHS, X_MAID
 - **CE:** 1.126.23–27 (the sky is covered by clouds with lightning and thunder, a rainbow before them, rows of cranes for a laugh 1.126.23; the Sun, seeing Harihaya look at the arena from love, destroys the clouds that had come near 1.126.24; the Pāṇḍava hidden in cloud-shadow, Karṇa ringed with sunlight 1.126.25; the sons of Dhṛtarāṣṭra stand where Karṇa is; Droṇa, Kṛpa, Bhīṣma where Pārtha is 1.126.26; the arena in two, and the women in two 1.126.27)
 - **HOOK:** Neeche do yoddha. Upar do pita.
 - **MUSIC:** MUS_P1C04_A
@@ -62,9 +62,9 @@
 |---|---|---|---|---|---|---|---|
 | 01 | 3 | T2V | — | straight up: storm cloud, lightning, a rainbow before it, a white line of cranes | (1.126.23) | — | SFX_THUNDER_CLEAR |
 | 02 | 8 | T2V | — | one shaft of sun comes down and the cloud nearest it is simply gone | (1.126.24) | L01 | storm drums against one brass note |
-| 03 | 6 | F2V | ARJ_B, KRN_B | wide, split light: one archer inside a cloud's shadow; one in a ring of sun | (1.126.25) | L02 | — |
-| 04 | 3 | ING | DRO_C, KRP_A, BHS_C | three teachers walk to the shadow side and stand there | (1.126.26) | — | — |
-| 05 | 3 | ING | DUR_B, X_KAURAVA_YOUTHS | a hundred walk to the light | (1.126.26) | — | — |
+| 03 | 6 | F2V | ARJ_O, KRN_B | wide, split light: one archer inside a cloud's shadow; one in a ring of sun | (1.126.25) | L02 | — |
+| 04 | 3 | ING | DRO_E, KRP_A, BHS_C | three teachers walk to the shadow side and stand there | (1.126.26) | — | — |
+| 05 | 3 | ING | DUR_O, X_KAURAVA_YOUTHS | a hundred walk to the light | (1.126.26) | — | — |
 | 06 | 2 | ING | X_MAID | from above: the whole crowd has split; the women's platform too | (1.126.27) | — | — |
 
 **DIALOGUE**
@@ -75,7 +75,7 @@
 
 ## P1C04S04 · EXT. THE WOMEN'S PLATFORM — KUNTĪ · ⏱ 0:19
 - **LOC:** LOC_RANGABHUMI (the women's platform)
-- **CAST:** KUN_C, VID_B, KRN_B, ARJ_B
+- **CAST:** KUN_C, VID_B, KRN_B, ARJ_O
 - **CE:** 1.126.27–29 (Kuntibhoja's daughter, understanding, falls into a faint 1.126.27; Vidura, who knows all dharma, revives her with water sprinkled with sandal 1.126.28; her breath back, she sees both her sons in armour, burns, and can do nothing 1.126.29). The CE does not say that Vidura knows why she faints
 - **HOOK:** Ek maa jo jaanti hai, aur kuch nahi kar sakti.
 - **MUSIC:** MUS_P1C04_B
@@ -85,27 +85,27 @@
 | 01 | 7 | F2V | KUN_C | 85mm CU: she looks at one, at the other, at gold on a chest; she understands; she goes down without a sound | (1.126.27) | — | no music; the crowd as if behind a wall |
 | 02 | 4 | F2V | VID_B, KUN_C | an old hand, water that smells of sandal, on her face | (1.126.28) | — | drops |
 | 03 | 4 | F2V | KUN_C | her eyes open | (1.126.29) | — | — |
-| 04 | 4 | F2V | KRN_B, ARJ_B | what she sees: two sons in armour, bows lifted at each other | (1.126.29) she can do nothing | — | her breath |
+| 04 | 4 | F2V | KRN_B, ARJ_O | what she sees: two sons in armour, bows lifted at each other | (1.126.29) she can do nothing | — | her breath |
 
 ---
 
 ## P1C04S05 · EXT. THE ARENA — "YOUR MOTHER, YOUR FATHER, YOUR LINE" · ⏱ 0:51
 - **LOC:** LOC_RANGABHUMI (late afternoon)
-- **CAST:** KRP_A, KRN_B, ARJ_B, KUN_C, DUR_B
+- **CAST:** KRP_A, KRN_B, ARJ_O, KUN_C, DUR_O
 - **CE:** 1.126.30–35 (between two raised great bows, Kṛpa Śāradvata, skilled in the rules of the duel 1.126.30; "this is Pṛthā's younger son, joy of Pāṇḍu, a Kaurava; he will fight you" 1.126.31; "you too, name your mother, father, line; then, knowing you, Pārtha will fight you or not" 1.126.32; Karṇa's face, bent with shame, like a lotus wet and drooping from rain 1.126.33; Duryodhana: "teacher, kings have three births" 1.126.34; "if Phalguna will not fight one who is no king, I consecrate him in Aṅga" 1.126.35)
 - **HOOK:** "Apni maa ka naam batao." Maa bees kadam door baithi hai.
 - **MUSIC:** —
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 2 | ING | KRP_A, KRN_B, ARJ_B | two bows up; one thin old man walks in between them | (1.126.30) | — | wind |
-| 02 | 8 | F2V | KRP_A, ARJ_B | a hand toward one | (1.126.31) | L01 | — |
+| 01 | 2 | ING | KRP_A, KRN_B, ARJ_O | two bows up; one thin old man walks in between them | (1.126.30) | — | wind |
+| 02 | 8 | F2V | KRP_A, ARJ_O | a hand toward one | (1.126.31) | L01 | — |
 | 03 | 8 | F2V | KRP_A, KRN_B | a hand toward the other | (1.126.32) | L02 | — |
 | 04 | 4 | F2V | KRP_A | MCU | (1.126.32) | L03 | — |
 | 05 | 6 | F2V | KRN_B | CU; the bright face goes down | (1.126.33) | L04 | — |
 | 06 | 3 | F2V | KUN_C | CU; her mouth opens; nothing | [BRIDGE] | — | nothing |
-| 07 | 3×3 | F2V | DUR_B, KRP_A | he comes in between | (1.126.34) | L05 | — |
-| 08 | 5×2 | F2V | DUR_B, KRN_B | he says it to the whole arena | (1.126.35) | L06 | a murmur rising |
+| 07 | 3×3 | F2V | DUR_O, KRP_A | he comes in between | (1.126.34) | L05 | — |
+| 08 | 5×2 | F2V | DUR_O, KRN_B | he says it to the whole arena | (1.126.35) | L06 | a murmur rising |
 | 09 | 1 | F2V | KRN_B | ECU: the eyes come up | [BRIDGE] | — | — |
 
 **DIALOGUE**
@@ -113,14 +113,14 @@
 - L02 · KRP_A · VOX_30 · [formal] तुम भी, महाबाहु, अपनी माता… पिता… और कुल बताओ… किन राजाओं के कुल को तुम बढ़ाते हो। {CE 1.126.31–32}
 - L03 · KRP_A · VOX_30 · तब तुम्हें जानकर, पार्थ तुमसे लड़ेगा… या नहीं। {CE 1.126.31–32}
 - L04 · VAI_A (V.O.) · VOX_00 · …जैसे वर्षा के जल से भीगा, झुका हुआ कमल। {CE 1.126.33}
-- L05 · DUR_B · VOX_10 · आचार्य, शास्त्र के निर्णय में राजाओं की तीन योनियाँ हैं: अच्छे कुल में जन्मा, शूर, और जो सेना का नेतृत्व करे। {CE 1.126.34–35}
-- L06 · DUR_B · VOX_10 · [decisive] यदि यह फाल्गुन, राजा न होने वाले से युद्ध नहीं करना चाहता… तो मैं इसे अंग देश के राज्य पर अभिषिक्त करता हूँ। {CE 1.126.34–35}
+- L05 · DUR_O · VOX_10 · आचार्य, शास्त्र के निर्णय में राजाओं की तीन योनियाँ हैं: अच्छे कुल में जन्मा, शूर, और जो सेना का नेतृत्व करे। {CE 1.126.34–35}
+- L06 · DUR_O · VOX_10 · [decisive] यदि यह फाल्गुन, राजा न होने वाले से युद्ध नहीं करना चाहता… तो मैं इसे अंग देश के राज्य पर अभिषिक्त करता हूँ। {CE 1.126.34–35}
 
 ---
 
 ## P1C04S06 · EXT. THE ARENA — THE KING OF AṄGA · ⏱ 0:29
 - **LOC:** LOC_RANGABHUMI (late afternoon)
-- **CAST:** KRN_B, X_BRAHMIN, X_CITIZEN, DUR_B
+- **CAST:** KRN_B, X_BRAHMIN, X_CITIZEN, DUR_O
 - **CE:** 1.126.36–39 (at that very moment Karṇa, on a golden seat, with golden pots with parched grain and flowers, by knowers of mantras, is consecrated in the kingdom of Aṅga 1.126.36; with umbrella and yak-tail fans, after cries of victory, he speaks to the Kaurava king 1.126.37; "what can I give you equal to this gift?" "I want your endless friendship" 1.126.38; "so be it"; they embrace for joy and are filled with gladness 1.126.39)
 - **HOOK:** Ek pal mein raja. Aur us pal ki keemat: poori zindagi.
 - **MUSIC:** MUS_P1C04_C
@@ -130,21 +130,21 @@
 |---|---|---|---|---|---|---|---|
 | 01 | 5 | ING | KRN_B, X_BRAHMIN | a golden seat on the sand; golden pots, parched grain, flowers; 120 fps: water in low sun over his head | (1.126.36) | — | SFX_CONCH_FAR |
 | 02 | 3 | ING | KRN_B, X_CITIZEN | a white umbrella opens over him; yak-tail fans; water still running down his face | (1.126.37) | — | SFX_CROWD_ROAR |
-| 03 | 7 | F2V | KRN_B, DUR_B | he turns, dripping, to the one who did this | (1.126.38) | L01 | — |
-| 04 | 3 | F2V | DUR_B | CU | (1.126.38) | L02 | — |
+| 03 | 7 | F2V | KRN_B, DUR_O | he turns, dripping, to the one who did this | (1.126.38) | L01 | — |
+| 04 | 3 | F2V | DUR_O | CU | (1.126.38) | L02 | — |
 | 05 | 3 | F2V | KRN_B | CU; he does not think about it at all | (1.126.39) | L03 | — |
-| 06 | 8 | F2V | KRN_B, DUR_B | they hold each other; the frame goes slowly round them | (1.126.39) | — | THM_KARNA and THM_DURYODHANA, together for the first time |
+| 06 | 8 | F2V | KRN_B, DUR_O | they hold each other; the frame goes slowly round them | (1.126.39) | — | THM_KARNA and THM_DURYODHANA, together for the first time |
 
 **DIALOGUE**
 - L01 · KRN_B · VOX_09 · [moved] इस राज्य-दान के बराबर मैं तुम्हें क्या दूँ? बोलो, राजशार्दूल… मैं वैसा ही करूँगा, राजन्। {CE 1.126.38}
-- L02 · DUR_B · VOX_10 · मैं तुम्हारी अटूट मित्रता चाहता हूँ। {CE 1.126.38}
+- L02 · DUR_O · VOX_10 · मैं तुम्हारी अटूट मित्रता चाहता हूँ। {CE 1.126.38}
 - L03 · KRN_B · VOX_09 · ऐसा ही हो। {CE 1.126.39}
 
 ---
 
 ## P1C04S07 · EXT. THE ARENA, THE GATE — THE FATHER · ⏱ 0:45
 - **LOC:** LOC_RANGABHUMI (late afternoon, the gate)
-- **CAST:** ADH_B, KRN_B, BHM_B, DUR_B, X_KAURAVA_YOUTHS
+- **CAST:** ADH_B, KRN_B, BHM_O, DUR_O, X_KAURAVA_YOUTHS
 - **CE:** 1.127.1–9 (Adhiratha enters, upper cloth slipping, sweating, trembling, held up by his staff, as if calling 1.127.1; Karṇa sees him, lets go his bow, and, bound by reverence for his father, his head wet from the consecration, bows with it 1.127.2; the charioteer, flustered, covers the feet with the end of his cloth and says "son!" 1.127.3; embraces him and, overcome with love, wets again with tears the head wet with Aṅga's water 1.127.4; Bhīma, sure he is a charioteer's son, says as if laughing 1.127.5; "take up the whip that suits your house" 1.127.6; "not fit to enjoy Aṅga, like a dog the cake by the fire" 1.127.7; Karṇa, his lower lip trembling a little, sighs and looks at the sun in the sky 1.127.8; Duryodhana springs up in anger from the lotus-grove of his brothers like a rutting elephant 1.127.9)
 - **HOOK:** Naya raja dhanush gira deta hai. Ek boodhe saarathi ke aage.
 - **MUSIC:** MUS_P1C04_D
@@ -153,23 +153,23 @@
 |---|---|---|---|---|---|---|---|
 | 01 | 5 | F2V | ADH_B | the gate again: an old man, his shawl falling off, sweat, a stick doing half the walking, his mouth open as if calling | (1.127.1) | — | the crowd fades |
 | 02 | 5 | F2V | KRN_B, ADH_B | the bow falls on the sand; the new king, his head still wet, puts that head down before him | (1.127.2) | — | a bow falling |
-| 03 | 3 | F2V | ADH_B | he pulls the end of his cloth over the feet, ashamed of the dust | (1.127.3) his own feet: [DESIGN]; the CE says only "the feet" | L01 | — |
+| 03 | 3 | F2V | ADH_B | he pulls the end of his cloth over the feet, ashamed of the dust | (1.127.3) he covers his own feet [DESIGN: the CE says only "the feet"] | L01 | — |
 | 04 | 5 | F2V | ADH_B, KRN_B | he holds the wet head to his chest and wets it again | (1.127.4) | — | an old man crying |
-| 05 | 8 | F2V | BHM_B | MCU, a big easy laugh; he has understood | (1.127.5–6) | L02 | — |
-| 06 | 5×2 | F2V | BHM_B, KRN_B | the length of the field; on both | (1.127.7) | L03 | — |
+| 05 | 8 | F2V | BHM_O | MCU, a big easy laugh; he has understood | (1.127.5–6) | L02 | — |
+| 06 | 5×2 | F2V | BHM_O, KRN_B | the length of the field; on both | (1.127.7) | L03 | — |
 | 07 | 6 | F2V | KRN_B | ECU: the lower lip, a very little; a breath; he looks up, into the sun | (1.127.8) | — | no music |
-| 08 | 3 | F2V | DUR_B, X_KAURAVA_YOUTHS | from among his seated brothers one man is up like an elephant out of a lotus pool | (1.127.9) | — | — |
+| 08 | 3 | F2V | DUR_O, X_KAURAVA_YOUTHS | from among his seated brothers one man is up like an elephant out of a lotus pool | (1.127.9) | — | — |
 
 **DIALOGUE**
 - L01 · ADH_B · VOX_27 · [overcome with love] पुत्र! {CE 1.127.3}
-- L02 · BHM_B · VOX_06 · [as if laughing] सूतपुत्र, तुम युद्ध में पार्थ के हाथों मरने के योग्य नहीं। अपने कुल के अनुसार, जल्दी, चाबुक पकड़ो। {CE 1.127.6–7}
-- L03 · BHM_B · VOX_06 · [crueller] …और अंग का राज्य भोगने के योग्य भी तुम नहीं, नराधम… जैसे यज्ञ में अग्नि के पास रखे पुरोडाश के योग्य कुत्ता नहीं। {CE 1.127.6–7}
+- L02 · BHM_O · VOX_06 · [as if laughing] सूतपुत्र, तुम युद्ध में पार्थ के हाथों मरने के योग्य नहीं। अपने कुल के अनुसार, जल्दी, चाबुक पकड़ो। {CE 1.127.6–7}
+- L03 · BHM_O · VOX_06 · [crueller] …और अंग का राज्य भोगने के योग्य भी तुम नहीं, नराधम… जैसे यज्ञ में अग्नि के पास रखे पुरोडाश के योग्य कुत्ता नहीं। {CE 1.127.6–7}
 
 ---
 
 ## P1C04S08 · EXT. THE ARENA — SUNSET: HEROES AND RIVERS · ⏱ 1:00
 - **LOC:** LOC_RANGABHUMI (sunset)
-- **CAST:** DUR_B, BHM_B, DRO_C, KRP_A, KRN_B, X_CITIZEN
+- **CAST:** DUR_O, BHM_O, DRO_E, KRP_A, KRN_B, X_CITIZEN
 - **CE:** 1.127.10–18 (to Bhīmasena of dreadful deeds: "Vṛkodara, it is not right for you to say such words" 1.127.10; "strength is highest among kṣatriyas; the sources of heroes and of rivers are hard to know" 1.127.11; the teacher born from a pot, Kṛpa from a clump of reeds, "and how you were born is known to the kings too" 1.127.14; "how should a doe bear this tiger, with his earrings and armour, with divine marks, like the sun?" 1.127.15; "he deserves the kingship of the earth, not of Aṅga" 1.127.16; "whoever cannot bear this, let him mount a chariot or on foot bend his bow" 1.127.17; a great "hā hā" from the whole arena, mixed with "well done"; and the sun set 1.127.18)
 - **HOOK:** Ek kshan ke liye Duryodhana poori sabha mein sabse sahi baat kehta hai.
 - **MUSIC:** MUS_P1C04_E
@@ -177,29 +177,29 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 3 | F2V | DUR_B, BHM_B | he stops a hand's width from him | (1.127.10) | L01 | — |
-| 02 | 8 | F2V | DUR_B | MCU, for everyone | (1.127.11) | L02 | — |
-| 03 | 4 | F2V | DRO_C, KRP_A | two teachers, side by side, looking straight ahead | [BRIDGE] | — | a stir in the stands |
-| 04 | 5×2 | F2V | DUR_B, BHM_B | walking a slow circle round him | (1.127.14) | L03 | — |
+| 01 | 3 | F2V | DUR_O, BHM_O | he stops a hand's width from him | (1.127.10) | L01 | — |
+| 02 | 8 | F2V | DUR_O | MCU, for everyone | (1.127.11) | L02 | — |
+| 03 | 4 | F2V | DRO_E, KRP_A | two teachers, side by side, looking straight ahead | [BRIDGE] | — | a stir in the stands |
+| 04 | 5×2 | F2V | DUR_O, BHM_O | walking a slow circle round him | (1.127.14) | L03 | — |
 | 05 | 7 | F2V | KRN_B | on the one spoken of: earrings, armour, last sun | (1.127.15) | L04 | THM_KARNA under his voice |
-| 06 | 5 | F2V | DUR_B | CU | (1.127.16) | L05 | — |
-| 07 | 7 | F2V | DUR_B | to the whole field, arms wide | (1.127.17) | L06 | — |
+| 06 | 5 | F2V | DUR_O | CU | (1.127.16) | L05 | — |
+| 07 | 7 | F2V | DUR_O | to the whole field, arms wide | (1.127.17) | L06 | — |
 | 08 | 8 | ING | X_CITIZEN | the whole arena on its feet, shock and praise in one sound | (1.127.18) | — | SFX_HAHAKARA |
 | 09 | 8 | T2V | — | over the rim of the stands: the sun goes down | (1.127.18) | — | the sound goes with it |
 
 **DIALOGUE**
-- L01 · DUR_B · VOX_10 · [low] वृकोदर, तुम्हें ऐसा वचन कहना उचित नहीं। {CE 1.127.10–11}
-- L02 · DUR_B · VOX_10 · [rising] क्षत्रियों में बल ही सबसे बड़ा है… शूरों और नदियों के उद्गम, कहते हैं, जानना कठिन है। {CE 1.127.10–11}
-- L03 · DUR_B · VOX_10 · [cutting] …आचार्य कलश से जन्मे, गुरु कृप सरकंडों के झुरमुट से… और तुम लोगों का जन्म कैसे हुआ, वह भी राजाओं ने सुना है। {CE 1.127.14–17}
-- L04 · DUR_B · VOX_10 · [wonder in it] कुंडल और कवच वाला… दिव्य लक्षणों वाला… सूर्य-सा… इसे कोई हिरणी बाघ कैसे जनेगी? {CE 1.127.14–17}
-- L05 · DUR_B · VOX_10 · यह पृथ्वी के राज्य के योग्य है, अंग के नहीं। {CE 1.127.14–17}
-- L06 · DUR_B · VOX_10 · [a roar] …जिसे मेरा यह काम सहन न हो… वह रथ पर चढ़कर, या पैदल… अपना धनुष झुकाए। {CE 1.127.14–17}
+- L01 · DUR_O · VOX_10 · [low] वृकोदर, तुम्हें ऐसा वचन कहना उचित नहीं। {CE 1.127.10–11}
+- L02 · DUR_O · VOX_10 · [rising] क्षत्रियों में बल ही सबसे बड़ा है… शूरों और नदियों के उद्गम, कहते हैं, जानना कठिन है। {CE 1.127.10–11}
+- L03 · DUR_O · VOX_10 · [cutting] …आचार्य कलश से जन्मे, गुरु कृप सरकंडों के झुरमुट से… और तुम लोगों का जन्म कैसे हुआ, वह भी राजाओं ने सुना है। {CE 1.127.14–17}
+- L04 · DUR_O · VOX_10 · [wonder in it] कुंडल और कवच वाला… दिव्य लक्षणों वाला… सूर्य-सा… इसे कोई हिरणी बाघ कैसे जनेगी? {CE 1.127.14–17}
+- L05 · DUR_O · VOX_10 · यह पृथ्वी के राज्य के योग्य है, अंग के नहीं। {CE 1.127.14–17}
+- L06 · DUR_O · VOX_10 · [a roar] …जिसे मेरा यह काम सहन न हो… वह रथ पर चढ़कर, या पैदल… अपना धनुष झुकाए। {CE 1.127.14–17}
 
 ---
 
 ## P1C04S09 · EXT. THE ARENA — TORCHES · ⏱ 0:35
 - **LOC:** LOC_RANGABHUMI (night, lamps and torches)
-- **CAST:** DUR_B, KRN_B, X_CITIZEN, YUD_B, DRO_C, BHS_C, KUN_C
+- **CAST:** DUR_O, KRN_B, X_CITIZEN, YUD_O, DRO_E, BHS_C, KUN_C
 - **CE:** 1.127.19–24 (Duryodhana takes Karṇa by the hand and goes out of the arena by the light of lamps and torches 1.127.19; the Pāṇḍavas with Droṇa, Kṛpa and Bhīṣma go each to his house 1.127.20; the people go, some saying "Arjuna", some "Karṇa", some "Duryodhana" 1.127.21; Kuntī knows her son by his divine marks; from love a hidden joy grows 1.127.22; Duryodhana's fear of Arjuna vanished at once when he got Karṇa 1.127.23; Karṇa spoke to Suyodhana very gently; and Yudhiṣṭhira then thought: no bowman on earth equals Karṇa 1.127.24)
 - **HOOK:** Ek maa ki chhipi khushi. Aur ek bhai ke mann mein baitha ek dar.
 - **MUSIC:** MUS_P1C04_F
@@ -207,12 +207,12 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 4 | F2V | DUR_B, KRN_B | hand in hand through a lane of fire | (1.127.19) | — | SFX_TORCH |
-| 02 | 2 | ING | YUD_B, DRO_C, BHS_C | the other side of the field, going home without talking | (1.127.20) (his brothers and Kṛpa behind him) | — | — |
+| 01 | 4 | F2V | DUR_O, KRN_B | hand in hand through a lane of fire | (1.127.19) | — | SFX_TORCH |
+| 02 | 2 | ING | YUD_O, DRO_E, BHS_C | the other side of the field, going home without talking | (1.127.20) (his brothers and Kṛpa behind him) | — | — |
 | 03 | 3 | ING | X_CITIZEN | the crowd in the dark streets of the stands | (1.127.21) | L01 | three names, scattered |
 | 04 | 3×3 | F2V | KUN_C | CU on the dark platform; her face gives nothing away; her eyes go with one torch | (1.127.22) | L02 | — |
-| 05 | 4 | F2V | DUR_B, KRN_B | an arm round a shoulder; Karṇa says something gently; we do not hear | (1.127.23–24) | — | — |
-| 06 | 8 | F2V | YUD_B | he has stopped; he watches the same torches | (1.127.24) | L03 | — |
+| 05 | 4 | F2V | DUR_O, KRN_B | an arm round a shoulder; Karṇa says something gently; we do not hear | (1.127.23–24) | — | — |
+| 06 | 8 | F2V | YUD_O | he has stopped; he watches the same torches | (1.127.24) | L03 | — |
 | 07 | 5 | T2V | — | the empty arena; torches going out; on the sand the iron boar, not turning any more | [BRIDGE] | — | one torch |
 
 **DIALOGUE**
@@ -244,7 +244,7 @@
 
 ## P1C04S11 · EXT. AHICCHATRĀ — THE CAPTURE AND THE HALF · ⏱ 1:20
 - **LOC:** LOC_AHICCHATRA (day; dust)
-- **CAST:** DRO_C, DRU_B, ARJ_B, YUD_B, BHM_B, NAK_B, SAH_B, DUR_B, DUH_B, X_KAURAVA_YOUTHS, X_COURTIER
+- **CAST:** DRO_C, DRU_B, ARJ_O, YUD_O, BHM_O, NAK_O, SAH_O, DUR_O, DUH_O, X_KAURAVA_YOUTHS, X_COURTIER
 - **CE:** 1.128.4–14, 17–18 (the city crushed 1.128.4; Drupada seized with his ministers 1.128.5; won in battle by Pārtha 1.128.18; half the kingdom given 1.128.10, 14)
 - **HOOK:** Guru ka badla — Drupada ke apne hi shabdon mein.
 - **MUSIC:** MUS_P1C04_G
@@ -252,9 +252,9 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | YUD_B, BHM_B, ARJ_B, NAK_B, SAH_B, DUR_B, DUH_B, X_KAURAVA_YOUTHS | wide, STY_ACTION — the pupils' chariots come on the Pañcālas before the walls; dust | striking as they go; the city crushed | — | SFX_CHARIOT_ROLL, SFX_ARROW_VOLLEY |
-| 02 | 8 | ING | ARJ_B | MCU through the dust, 120 fps | Pārtha's bow, again and again | L01 | SFX_ARROW_VOLLEY |
-| 03 | 8 | ING | DRU_B, X_COURTIER, BHM_B, DUR_B, X_KAURAVA_YOUTHS | MS | Drupada, seized at the head of the battle, is brought with his ministers before Droṇa; many hands, no one hand | — | — |
+| 01 | 8 | ING | YUD_O, BHM_O, ARJ_O, NAK_O, SAH_O, DUR_O, DUH_O, X_KAURAVA_YOUTHS | wide, STY_ACTION — the pupils' chariots come on the Pañcālas before the walls; dust | striking as they go; the city crushed | — | SFX_CHARIOT_ROLL, SFX_ARROW_VOLLEY |
+| 02 | 8 | ING | ARJ_O | MCU through the dust, 120 fps | Pārtha's bow, again and again | L01 | SFX_ARROW_VOLLEY |
+| 03 | 8 | ING | DRU_B, X_COURTIER, BHM_O, DUR_O, X_KAURAVA_YOUTHS | MS | Drupada, seized at the head of the battle, is brought with his ministers before Droṇa; many hands, no one hand | — | — |
 | 04 | 8 | F2V | DRO_C | MCU | Drupada's pride broken, his wealth taken; Droṇa remembers | L02 | — |
 | 05 | 4 | F2V | DRU_B | CU | his own words come back to him — a face only | — | silence |
 | 06 | 8×2 | F2V | DRO_C | MCU, laughing, then decided | the boon | L03 | — |

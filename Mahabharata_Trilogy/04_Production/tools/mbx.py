@@ -51,22 +51,33 @@ def parts_of(s):
     return [p for p in PARTS if p in s]
 
 
+def prompt_text(s):
+    """What an image or video model may read: the picture only.
+    Research notes stay in the bibles and never reach a prompt: [square-bracket notes] and
+    (brackets that hold a CE verse number) are dropped here."""
+    s = re.sub(r'\s*\[[^\[\]]*\]', '', s)
+    s = re.sub(r'\s*\((?:[^()]*?\b)?\d{1,2}\.\d{1,3}(?!\d*[ ]?(?:m|cm|mm|kg|s)\b)[^()]*\)', '', s)
+    s = re.sub(r'\s+([;,.])', r'\1', s)
+    s = re.sub(r'([;,])(?:\s*[;,.])+', r'\1', s)
+    return re.sub(r'\s{2,}', ' ', s).strip(' ;,')
+
+
 # ---------------------------------------------------------------- cast
 def load_cast():
     chars, looks, groups, extras, creatures = OrderedDict(), OrderedDict(), OrderedDict(), OrderedDict(), OrderedDict()
     for c in read_tables(CAST_MD):
         k = c[0]
         if k.startswith('CH_') and len(c) >= 7:
-            chars[k] = dict(id=k, name=c[1], tier=c[2], face=c[3], never=c[4], ce=c[5], vox=c[6])
+            chars[k] = dict(id=k, name=c[1], tier=c[2], face=prompt_text(c[3]), never=c[4], ce=c[5], vox=c[6])
         elif len(c) >= 8 and c[1].startswith('CH_') and ID_RE.match(k):
             looks[k] = dict(id=k, char=c[1], name=c[2], age=c[3], parts=parts_of(c[4]),
-                            sheet=c[5], used=c[6], dna=c[7])
+                            sheet=c[5], used=c[6], dna=prompt_text(c[7]))
         elif k.startswith('GRP_') and len(c) >= 4:
             groups[k] = dict(id=k, members=[m.strip() for m in c[1].split(',')], parts=parts_of(c[2]), comp=c[3])
         elif k.startswith('X_') and len(c) >= 4:
-            extras[k] = dict(id=k, type=c[1], parts=parts_of(c[2]), dna=c[3])
+            extras[k] = dict(id=k, type=c[1], parts=parts_of(c[2]), dna=prompt_text(c[3]))
         elif k.startswith('CR_') and len(c) >= 4:
-            creatures[k] = dict(id=k, name=c[1], parts=parts_of(c[2]), dna=c[3])
+            creatures[k] = dict(id=k, name=c[1], parts=parts_of(c[2]), dna=prompt_text(c[3]))
     return chars, looks, groups, extras, creatures
 
 
@@ -269,7 +280,7 @@ def load_locations():
     locs = OrderedDict()
     for c in read_tables(LOC_MD):
         if c[0].startswith('LOC_') and len(c) >= 5:
-            locs[c[0]] = dict(id=c[0], name=c[1], parts=parts_of(c[2]), dna=c[3], light=c[4])
+            locs[c[0]] = dict(id=c[0], name=c[1], parts=parts_of(c[2]), dna=prompt_text(c[3]), light=c[4])
     return locs
 
 
@@ -760,7 +771,7 @@ def cmd_compile(check_only=False):
             loc_dna = ' '.join(f"{locs[l]['dna']}." for l in loc_ids if l in locs)
             mlight = re.search(r'\(([^)]*)\)', sc['meta']['LOC'])
             if mlight:
-                loc_dna += f" LIGHT/STATE: {mlight.group(1)}."
+                loc_dna += f" LIGHT/STATE: {prompt_text(mlight.group(1))}."
             prompts_md.append(f"\n## {sc['id']} · {sc['head']} · {sc['dur']//60}:{sc['dur']%60:02d}\n")
             def on_cam_s(l):
                 ln_ = sc['lines'].get(l)
@@ -837,8 +848,8 @@ def cmd_compile(check_only=False):
                     speak = ''
                     if ln and on_cam(lid):
                         speak = f" The character [{ln['who']}] speaks in Hindi, lips clearly visible: \"{ln['text']}\""
-                    cam = re.sub(r'\bSTY_[A-Z]+\b', lambda m: style.get(m.group(0), m.group(0)), sh['CAMERA'])
-                    act = re.sub(r'\bSTY_[A-Z]+\b', lambda m: style.get(m.group(0), m.group(0)), sh['ACTION'])
+                    cam = re.sub(r'\bSTY_[A-Z]+\b', lambda m: style.get(m.group(0), m.group(0)), prompt_text(sh['CAMERA']))
+                    act = re.sub(r'\bSTY_[A-Z]+\b', lambda m: style.get(m.group(0), m.group(0)), prompt_text(sh['ACTION']))
                     prompt = (f"{style_master} LOCATION: {loc_dna} CAST: {' | '.join(dna_parts) if dna_parts else 'no characters'}. "
                               f"SHOT: {cam}. ACTION: {act}.{speak}"
                               + (f" AUDIO: {sh['SOUND']}." if sh['SOUND'].strip() not in ('', '—') else '')).strip()
@@ -850,8 +861,8 @@ def cmd_compile(check_only=False):
                     shot_secs += secs
                 for a in range(alt[idx]):
                     clip_id = f"{sc['id']}-{sh['SHOT']}.alt{a+1}"
-                    cam = re.sub(r'\bSTY_[A-Z]+\b', lambda m: style.get(m.group(0), m.group(0)), sh['CAMERA'])
-                    act = re.sub(r'\bSTY_[A-Z]+\b', lambda m: style.get(m.group(0), m.group(0)), sh['ACTION'])
+                    cam = re.sub(r'\bSTY_[A-Z]+\b', lambda m: style.get(m.group(0), m.group(0)), prompt_text(sh['CAMERA']))
+                    act = re.sub(r'\bSTY_[A-Z]+\b', lambda m: style.get(m.group(0), m.group(0)), prompt_text(sh['ACTION']))
                     prompt = (f"{style_master} LOCATION: {loc_dna} CAST: {' | '.join(dna_parts) if dna_parts else 'no characters'}. "
                               f"SHOT: {cam}. ACTION: {act}. ALT TAKE: same setup and composition; vary timing, "
                               f"performance and micro camera movement for editorial choice.").strip()

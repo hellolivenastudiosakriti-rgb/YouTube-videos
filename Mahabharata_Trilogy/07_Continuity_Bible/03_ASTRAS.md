@@ -1,0 +1,72 @@
+# 03 · Astras: one look and one sound for each divine weapon
+
+An astra is a weapon released by mantra. The object on the string can be a plain arrow; what comes out is the astra. The same astra must look and sound the same every time, in Part 1 and in the war.
+
+**How to read it**
+
+- **THE CE SAYS** = what the text shows. **LOCKED LOOK** = how we film it. Where the CE is silent, the look is [DESIGN]; from now on it is locked too.
+- A row marked WAR SLOT is filled only when we read that parva of the CE. Nothing comes from TV serials, comics or later books.
+
+---
+
+## 1. Six rules for every astra
+
+1. **The body first.** Before any astra the shooter becomes still: eyes, breath, a word without sound. Arjuna in the arena is alone inside the noise (1.125.18). [The stillness as a rule: DESIGN]
+2. **Nature, not light beams.** Fire is fire, water is water, wind carries real dust. No neon, no coloured rays, no glowing letters (style rule `STY_DIVINE`).
+3. **An astra meets an astra.** Answer comes for answer: wind against rain (1.218.13–17), water against fire, stone against wind (3.168.10). Show the second one eating the first.
+4. **It can be called back.** The knowledge has a release and a return (1.121.21; 1.123.74; 3.41.18; 3.42.24, 27). Called back = the picture runs down in the same order, last thing first, and the bow is still again. [DESIGN]
+5. **Gāṇḍīva's twang comes first**, then the astra's own sound (`SFX_GANDIVA_TWANG`). Before 1.216 the plain bow has no such sound.
+6. **Nobody shows astras for fun.** Nārada stops Arjuna when the earth shakes under a mere demonstration (3.172.3–21). The arena (1.125) is a student's show and stays inside the arena.
+
+## 2. The astras, one by one
+
+| ASTRA | WHO HAS IT, SINCE | THE CE SAYS | LOCKED LOOK | LOCKED SOUND | WHERE WE SEE IT |
+|---|---|---|---|---|---|
+| **Āgneya** (Agni) | Bṛhaspati → Bharadvāja → Agniveśya → Droṇa → Arjuna (1.121.6; 1.158.26–27). Promised to Citraratha (1.158.54), given to him at 1.174.3. To Kṛṣṇa from Agni (1.216.21) | blazing; it burns a chariot (1.158.28); in the arena it makes fire (1.125.19) | a low wall of real flame, orange with a white root, that runs along the ground and climbs; black smoke behind; reflected in whatever is near | `SFX_FIRE_INFERNO`, with a breath in before it | P1C03S44, P1C05S18; gandharvas 3.234.7, 17; Droṇa 4.53.48; Bhīṣma 4.59.21 |
+| **Vāruṇa** (water) | Bhīṣma (1.96.37); Arjuna since the arena (1.125.19), and again from Varuṇa (4.56.14) | it crushes Śālva's four horses (1.96.37); it makes water (1.125.19) | a wall of green-grey river water standing up in the air for one breath, then falling with its full weight | deep water, then a slap | P1C02S08, P1C03S44; 4.59.21 |
+| **Vāyavya** (wind) | Arjuna since the arena (1.125.19) | clears Indra's storm: clouds dry up, lightning dies, the sun stands in a clean sky (1.218.15–17) | dust and leaves drawn into one turning column; when it clears, hard clean sunlight | `SFX_AMB_STORM` rising, then cut to silence | P1C03S44, P1C06S08; swallowed by Śiva 3.163.29–30; 4.53.48; 4.59.21 |
+| **Pārjanya** (rain cloud) | Arjuna (1.125.19) | it makes clouds | blue-black cloud closing like a lid; rain in one curtain | far thunder | P1C03S44 |
+| **Bhauma** (earth) | Arjuna (1.125.20) | he goes into the earth | the sand gives like water, takes him to the head, and is flat | a low grinding | P1C03S44 |
+| **Pārvata / Śaila** (rock) | Arjuna (1.125.20; 3.163.32; 3.168.10) | it makes hills; it holds back the wind | raw rock pushes up, wet earth falling from it | stone on stone | P1C03S44; against the hunter; against the Dānavas' wind |
+| **Antardhāna** (vanishing) | Arjuna (1.125.20); from Kubera again (3.42.33) | he is gone. Kubera's "takes strength, fire and light, and brings sleep" | no fade and no sparkle: he steps behind a gust of dust and the dust is empty | the crowd's breath, then nothing | P1C03S44; P2C02S12 |
+| **Aindra** (Indra) | Arjuna, from Indra (4.56.14) | like the sun; his bow like lightning in a cloud or fire on a rock; like Indra's bow stretched out (4.58.8–11) | the sun seems to stand behind him; arrows go out like its rays; the whole field loses its shadows | one long bow-note over a held low drum | 3.168.2; P2C06 (4.58; 4.53.48; 4.59.21) |
+| **Viśoṣaṇa** (drying) | from Indra (3.168.8) | dries up the Dānavas' rain | hanging water turns to steam and is gone; the ground cracks | a hiss that ends dry | the Nivātakavaca tale |
+| **Salila** (water) | Arjuna (3.168.10) | puts out the Dānavas' fire | the same water as Vāruṇa, thinner, like a sheet of rain | rain on hot iron | the same |
+| **Mohanī** (illusion) | Arjuna (3.168.25) | confuses all enemies; the light comes and goes | the shadows point the wrong way; two suns for one second | sound arrives late | the same |
+| **Vajra astra** | from Indra, dear to him (3.169.12–13) | iron arrows that feel like the thunderbolt; the great shells fall in heaps (3.169.14–18) | plain iron arrows; each hit cracks like a struck cliff | a dry crack, no roll | the same |
+| **Sthūṇākarṇa, Indrajāla, Saura, Saumya** | Arjuna (3.163.32; 3.234.17) | only the names | Sthūṇākarṇa: arrows standing like posts. Indrajāla: a net of thin shadows on the ground. Saura: heat and glare. Saumya: cold white mist [all DESIGN] | by the picture | the gandharva fight 3.234 |
+| **Brahmāstra** | Arjuna; Pradyumna (3.20.17); others in the war | against the hunter: blazing arrows on every side, the four directions and the sky lit in one instant (3.163.33–34) | white daylight at the wrong hour, with no source | everything stops; then a wind | 3.163; WAR SLOT |
+| **Brahmaśiras** | Droṇa → Arjuna (1.123.74–78) | never on men: thrown at one of small power it would burn the world (1.123.75) | in the hand: a light no bigger than a seed, and the river round them goes flat (P1C03S40 12). Released: WAR SLOT (10.13–10.16) | `SFX_BRAHMASHIRAS` only when released; at the gift, silence | P1C03S40; Part 3 |
+| **Pāśupata / Raudra** | Śiva → Arjuna (3.41.7–22; 3.163.48–50) | made to end a world at the age's end; thousands of spears, clubs and serpent arrows come out of it; sent by mind, eye, word or bow. It stands beside him in a body, blazing like Death. Released once in our books: a man with three heads, nine eyes, six arms, hair like sun and fire, great serpents round the heads (3.170.39), then beasts of every kind fill the world (3.170.42–47) | **the same body both times**: tall, dark, standing at Arjuna's right shoulder, seen through heat; serpents move on the three heads. At the release the beasts pour out of his shadow | mountains shake; conches and drums far away; one crack without cloud (3.41.20–21) | P2C02S11; Hiraṇyapura 3.170; WAR SLOT |
+| **Yama's staff** | Yama → Arjuna (3.42.23–24) | cannot be turned back | a plain black staff given with both hands; in use WAR SLOT | the birds stop | P2C02S12; 4.59.21 (Yāmya) |
+| **Varuṇa's nooses** | Varuṇa → Arjuna (3.42.27–30) | they bound thousands of Daityas | ropes of moving dark water | a rope under strain, wet | P2C02S12 |
+| **Saṃmohana** | Arjuna (4.61.8–11) | the bow's sound troubles their minds; then he takes the great conch in both hands; all let their bows fall | no light at all. The air trembles over the plain like heat; faces go slack in a wave from the near rank to the far one | `SFX_SAMMOHANA`, then `SFX_CONCH_DEVADATTA` | P2C06S13. Bhīṣma knows the counter (4.61.14): his eyes stay open |
+| **Prājāpatya, Kaubera, Yāmya** | Bhīṣma and Arjuna (4.59.21) | only the names | one shot each: gold dust falling (Kaubera), a still black shadow (Yāmya), a round of clear air (Prājāpatya) [DESIGN] | under one held drum | 4.59 |
+| **the sound-seeking arrow** | Kṛṣṇa (3.23.5–8); Arjuna (3.234.24) | finds an enemy who cannot be seen by his voice | the archer shuts his eyes and turns his ear | everything drops except one voice | the Saubha tale; Citrasena |
+
+## 3. Weapons that are things, not mantras
+
+| WEAPON | OWNER | THE CE SAYS | LOCKED LOOK |
+|---|---|---|---|
+| **the discus** | Kṛṣṇa, from Agni (1.216.21–24) | returns to his hand each time | thin iron ring, no light of its own; it leaves the finger, is a line in the air, and is back. At Saubha it is like a second sun (3.23.30–34): there it catches the real sun |
+| **the vajra** | Indra | makes, breaks, frightens; in the hand at 1.218 | no light until it is thrown; then one white frame |
+| **Indra's Śakti** | Karṇa, from 3.294.35 | blazing when he takes it (3.294.35); kills one, then goes back to Indra (3.294.25); if used while other weapons remain, or carelessly, it falls on him (3.294.33) | the iron is dull; one vein in it is alive like lightning in cloud. `SFX_SHAKTI` when thrown |
+| **the Dānavas' crafts** | Nivātakavacas | rains of rock, water, fire, wind, then darkness (3.168) | always from all sides at once, never from one hand: that is how the audience knows māyā from an astra |
+| **the gandharva's māyā** | Aṅgāraparṇa, Citrasena | "melts like foam" before one who knows astras (1.158.24) | a shimmer that goes flat |
+
+## 4. WAR SLOTS (Part 3, to be read in the CE before they are drawn)
+
+| ASTRA | BOOK | WHAT WE HOLD NOW |
+|---|---|---|
+| Nārāyaṇa | Parva 7 | only the sound slot `SFX_NARAYANA_ASTRA` |
+| Bhagadatta's Vaiṣṇava weapon | Parva 7 | only the sound slot `SFX_VAIJAYANTI` |
+| the Śakti on Ghaṭotkaca | 7.154 | one throw; after it Karṇa's hand is empty for ever |
+| Karṇa's serpent arrow; the Bhārgava weapon | Parva 8 | only the sound slot `SFX_ARROW_SERPENT` |
+| the last arrow, Añjalika | Parva 8 | only the sound slot `SFX_ARROW_ANJALIKA` |
+| the two Brahmaśiras facing each other | 10.13–10.16 | must grow out of the "seed" of P1C03S40: the same light, let go |
+
+When a slot is filled, first look here for an astra the audience has already seen. An Āgneya in the war is the same Āgneya that burned the gandharva's chariot.
+
+## 5. Loss of the astras
+
+At Dvārakā's end Arjuna can hardly string Gāṇḍīva and does not remember the astras (16.8.52–54, 63). Show this with the rules of §1 broken: he becomes still, and nothing comes. The quivers that never emptied are empty (16.8.59).

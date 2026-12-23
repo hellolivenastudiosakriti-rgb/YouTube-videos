@@ -96,20 +96,20 @@
 
 ## P2C04S05 · EXT. DVAITAVANA LAKE — THE GANDHARVAS · ⏱ 2:30
 - **LOC:** LOC_DVAITAVANA (battle)
-- **CAST:** CTS_A, DUR_D, KRN_C, DUH_B, X_GANDHARVA_WARRIOR, X_SOLDIER_KURU, X_MAID
+- **CAST:** CTS_B, DUR_D, KRN_C, DUH_B, X_GANDHARVA_WARRIOR, X_SOLDIER_KURU, X_MAID
 - **CE:** 3.229–3.231 (Karṇa escapes on Vikarṇa's chariot 3.230.31)
 - **MUSIC:** MUS_P2C04_E
 - **SFX:** SFX_ARROW_VOLLEY, SFX_CHARIOT_CRASH
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | CTS_A, X_GANDHARVA_WARRIOR, X_SOLDIER_KURU | wide | the gandharva king forbids them the lake | L01 | — |
+| 01 | 8 | ING | CTS_B, X_GANDHARVA_WARRIOR, X_SOLDIER_KURU | wide | the gandharva king forbids them the lake | L01 | — |
 | 02 | 8×2 | ING | X_GANDHARVA_WARRIOR, KRN_C | STY_ACTION — silver-armoured warriors pour down | battle | — | SFX_ARROW_VOLLEY |
 | 03 | 8 | ING | KRN_C | MS — his chariot broken, he leaps onto Vikarṇa's chariot and drives off | Karṇa flees | — | SFX_CHARIOT_CRASH |
 | 04 | 8 | ING | DUR_D, DUH_B, X_MAID, X_GANDHARVA_WARRIOR | MS | Duryodhana, his brothers and their women captured and bound | — | screams |
 
 **DIALOGUE**
-- L01 · CTS_A · VOX_47 · [cold, beautiful] यह सरोवर गंधर्वराज की क्रीड़ा का स्थान है। लौट जाओ — या मरो। {CE 3.229.18–23}
+- L01 · CTS_B · VOX_47 · [cold, beautiful] यह सरोवर गंधर्वराज की क्रीड़ा का स्थान है। लौट जाओ — या मरो। {CE 3.229.18–23}
 
 ---
 
@@ -139,21 +139,21 @@
 
 ## P2C04S07 · EXT. DVAITAVANA — ARJUNA VS CITRASENA — "GURU!" · ⏱ 1:30
 - **LOC:** LOC_DVAITAVANA (battle)
-- **CAST:** ARJ_F, CTS_A, DUR_D, YUD_E, X_GANDHARVA_WARRIOR
+- **CAST:** ARJ_F, CTS_B, DUR_D, YUD_E, X_GANDHARVA_WARRIOR
 - **CE:** 3.234–3.235
 - **MUSIC:** MUS_P2C04_F (duel cue breaking into laughter)
 - **SFX:** SFX_ARROW_VOLLEY
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8×2 | ING | ARJ_F, CTS_A | STY_ACTION — arrows meeting in the air | — | — | SFX_ARROW_VOLLEY |
-| 02 | 8 | F2V | CTS_A, ARJ_F | two-shot — both stop; they know each other | — | L01 | — |
-| 03 | 8×2 | F2V | CTS_A | MCU, laughing | why | L02 | — |
+| 01 | 8×2 | ING | ARJ_F, CTS_B | STY_ACTION — arrows meeting in the air | — | — | SFX_ARROW_VOLLEY |
+| 02 | 8 | F2V | CTS_B, ARJ_F | two-shot — both stop; they know each other | — | L01 | — |
+| 03 | 8×2 | F2V | CTS_B | MCU, laughing | why | L02 | — |
 | 04 | 8×2 | F2V | YUD_E, DUR_D | two-shot — Duryodhana freed by the men he came to mock | — | L03 | — |
 
 **DIALOGUE**
-- L01 · CTS_A · VOX_47 · [laughing] मैं तुम्हारा सखा हूँ, पार्थ — चित्रसेन! {CE 3.234.25–26}
-- L02 · CTS_A · VOX_47 · इंद्र की आज्ञा थी। यह दुर्बुद्धि तुम्हें वन में दुःखी देखकर हँसने आया था — इसलिए हमने इसे बाँधा। {CE 3.235}
+- L01 · CTS_B · VOX_47 · [laughing] मैं तुम्हारा सखा हूँ, पार्थ — चित्रसेन! {CE 3.234.25–26}
+- L02 · CTS_B · VOX_47 · इंद्र की आज्ञा थी। यह दुर्बुद्धि तुम्हें वन में दुःखी देखकर हँसने आया था — इसलिए हमने इसे बाँधा। {CE 3.235}
 - L03 · YUD_E · VOX_05 · [kind] फिर ऐसा साहस कभी मत करना, तात। सुखी होकर घर जाओ। {CE 3.235}
 
 ---
@@ -264,20 +264,20 @@
 
 ## P2C04S13 · EXT. HIMĀLAYA — ŚIVA'S BOON (CHAPTER HOOK) · ⏱ 1:30
 - **LOC:** LOC_HIMALAYA (snow)
-- **CAST:** JYD_A, SHV_B
+- **CAST:** JYD_C, SHV_B
 - **CE:** 3.256.25–29 (no "one day" in CE here — the boon is to hold back the Pāṇḍavas, except Arjuna, who is protected by Kṛṣṇa)
 - **HOOK:** (chapter end) Yeh vardaan Part III mein chakravyūha ke dwaar par khulega.
 - **MUSIC:** MUS_P2C04_J (THM_KALA seed)
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8×2 | ING | JYD_A | wide — starving himself in the snow, five tufts frozen | austerity | — | SFX_AMB_HIMALAYA |
-| 02 | 8 | ING | SHV_B, JYD_A | MS | Śiva accepts the offering | L01 | — |
+| 01 | 8×2 | ING | JYD_C | wide — starving himself in the snow, five tufts frozen | austerity | — | SFX_AMB_HIMALAYA |
+| 02 | 8 | ING | SHV_B, JYD_C | MS | Śiva accepts the offering | L01 | — |
 | 03 | 8×2 | F2V | SHV_B | MCU | the boon | L02–L03 | MUS seed |
-| 04 | 6 | F2V | JYD_A | ECU — a slow smile | — | — | — |
+| 04 | 6 | F2V | JYD_C | ECU — a slow smile | — | — | — |
 
 **DIALOGUE**
-- L01 · JYD_A · VOX_61 · [hoarse] मैं रथों सहित पाँचों पांडवों को युद्ध में जीत लूँ — यही वर दीजिए। {CE 3.256.27}
+- L01 · JYD_C · VOX_61 · [hoarse] मैं रथों सहित पाँचों पांडवों को युद्ध में जीत लूँ — यही वर दीजिए। {CE 3.256.27}
 - L02 · SHV_B · VOX_45 · [calm] नहीं। पर अजेय और अवध्य होने पर भी — उन्हें तुम युद्ध में रोक सकोगे… {CE 3.256.27–28}
 - L03 · SHV_B · VOX_45 · …अर्जुन को छोड़कर — जिसे देवता भी नहीं छू सकते, जिसे शंख-चक्र-गदाधारी कृष्ण रक्षा करते हैं। {CE 3.256.28–29}
 

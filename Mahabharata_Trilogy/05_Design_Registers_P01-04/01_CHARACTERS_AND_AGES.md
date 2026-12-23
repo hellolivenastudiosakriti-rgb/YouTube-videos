@@ -72,7 +72,9 @@ The CE gives very few ages. These are the fixed points. All other ages in the bi
 
 ## 4. Age-stage map: which LOOK in which cards
 
-LOOK IDs are the bible's. `NEW` marks a LOOK the bible does not have yet. Ages are DESIGN.
+**Update, 23 December.** This table was the first plan. The full and checked list of who wears which LOOK from which verse to which verse, and at what age, is now `07_Continuity_Bible/01_CHARACTER_TIMELINES.md` (353 looks). Where the two disagree, 07 is right: for example the small boys use `_A` (no `_K` look was made), Droṇa has DRO_A to DRO_E and more, and Yudhiṣṭhira, Bhīma, Arjuna and the twins have their own looks for the arena, the hall and the walk into exile. The CE facts below stay valid.
+
+LOOK IDs are the bible's. `NEW` marks a LOOK the bible did not have when this was written. Ages are DESIGN.
 
 ### The five Pāṇḍavas (YUD_, BHM_, ARJ_, NAK_, SAH_)
 
@@ -179,7 +181,7 @@ These are where the old bible breaks a CE fact or states an inference as fact.
 | KRN_A, KRN_B | "Two earrings of light", glowing VFX | Gold-bright earrings (kanakojjvala); tawny lion eyes (3.292.5) | Real gold that catches the light; no glow effect. Tawny eyes |
 | KRN_C, KRN_E | "Bow Vijaya" | The name is not given in Parvas 1–4 | Do not caption the bow by name in Part 1 |
 | KRN_C mapping | Armour in all of P2 | The armour is gone from VA-32-08 onward (3.294) | KRN_D in the whole Virāṭa |
-| DUR_E banner | "Jewelled serpent banner (7.80.26)" | "Nāga" on a golden standard (4.50.12); compared to Indra's white elephant at 7.80.25–26 | Elephant banner (see 02, BNR_DURYODHANA) |
+| DUR_E banner | "Jewelled serpent banner (7.80.26)" | "Nāga" on a golden standard (4.50.12); the verse just before it uses *nāga* for Śala's elephant banner (7.80.24–25) | Elephant banner (see 02, BNR_DURYODHANA) |
 
 **Checked and correct:**
 - DRP_C blood-stained garment (2.70.9);

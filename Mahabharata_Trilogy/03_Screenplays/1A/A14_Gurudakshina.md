@@ -54,7 +54,7 @@
 | Droṇa | `CH_DRONA`, look DRO_C | Gathers the pupils (1.128.1); the fee (1.128.2); goes with them (1.128.3); the answer (1.128.7–12); frees Drupada (1.128.14) |
 | Drupada (Yajñasena) | `CH_DRUPADA`, look DRU_B | Seized with his ministers (1.128.5); the answer (1.128.13); Kāmpilya (1.128.15–17) |
 | Drupada's ministers | `X_COURTIER` [DESIGN: Pañcāla dress] | 1.128.5 |
-| The pupils | YUD_B, BHM_B, ARJ_B, NAK_B, SAH_B, DUR_B, DUH_B, `X_KAURAVA_YOUTHS` | "All, without exception" (1.128.1); "So be it" (1.128.3) |
+| The pupils | YUD_B, BHM_B, ARJ_B, NAK_B, SAH_B, DUR_B, DUH_B (A14.1); their armoured arena looks YUD_O … DUH_O on the attack (A14.2) [DESIGN], `X_KAURAVA_YOUTHS` | "All, without exception" (1.128.1); "So be it" (1.128.3) |
 | Arjuna (Pārtha) | `CH_ARJUNA`, look ARJ_B | The city "won in battle by Pārtha" (1.128.18) |
 
 | Sets | Props |
@@ -103,7 +103,7 @@ ACTION [CE 1.128.3]: रथों पर, तेज़ी से (`SFX_CHARIOT_R
 
 ACTION [CE 1.128.4]: पांचालों पर, मारते-काटते: रथों की पंक्ति (`SFX_ARROW_VOLLEY`)। महातेजस्वी द्रुपद का नगर रौंदा जाता है [DESIGN: ईंट के परकोटे, बड़ा फाटक, धूल का बादल]।
 
-ACTION [CE 1.128.18]: धूल के बीच, पार्थ (ARJ_B) का धनुष, बार-बार [DESIGN: 120 fps; कोई नाम वाला करतब नहीं]।
+ACTION [CE 1.128.18]: धूल के बीच, पार्थ (ARJ_O) का धनुष, बार-बार [DESIGN: 120 fps; कोई नाम वाला करतब नहीं]।
 
 VAIŚAṂPĀYANA (V.O.) [CE 1.128.18]:
 "जनपदों से भरी अहिच्छत्रा नगरी… युद्ध में पार्थ ने जीती।"

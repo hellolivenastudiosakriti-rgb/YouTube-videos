@@ -14,12 +14,12 @@
 | 0:59.0 | SHK_B | दाँवों को मेरे धनुष जानो, पासों को मेरे बाण। | Without a war, all his fortune is yours. | CE 2.51.3 | P1C06S50 L02 |
 | 1:02.0 | card | **दो पक्ष** | Two sides | see TRAILER_BIBLE §6 | — |
 | 1:05.5 | SHK_B | जितम्। | Won. | CE 2.53.25c | P1C07S02 L03 |
-| 1:06.5 | YUD_D | …स्वयं। | …myself. | CE 2.58.27 | P1C07S05 L08 |
+| 1:06.5 | YUD_S | …स्वयं। | …myself. | CE 2.58.27 | P1C07S05 L08 |
 | 1:08.5 | SHK_B | तुम्हारी प्रिय देवी अभी बची है… | One stake is left — your beloved queen. | CE 2.58.31 | P1C07S06 L01 |
-| 1:11.5 | YUD_D | ऐसी ही पांचाली से… लो, सौबल, मैं दाँव खेलता हूँ। | Such is Panchali — and her I stake, Saubala. | CE 2.58.37 | P1C07S06 L03 |
+| 1:11.5 | YUD_S | ऐसी ही पांचाली से… लो, सौबल, मैं दाँव खेलता हूँ। | Such is Panchali — and her I stake, Saubala. | CE 2.58.37 | P1C07S06 L03 |
 | 1:16.5 | SHK_B | जितम्! | Won! | CE 2.58.43c | P1C07S07 L05 |
-| 1:18.0 | DRP_C | सभा में उस जुआरी से पूछो: …पहले तुमने किसे हारा, अपने को या मुझे? | Ask that gambler in the hall: whom did you lose first — yourself, or me? | CE 2.60.7 | P1C07S09 L06 |
-| 1:28.5 | BHM_D | यदि युद्ध में इस पापी… की छाती बलपूर्वक चीरकर उसका रक्त न पीऊँ! | …if in battle I do not tear open the chest of this sinner by force, and drink his blood! | CE 2.61.46 | P1C07S15 L04 |
+| 1:18.0 | DRP_J | सभा में उस जुआरी से पूछो: …पहले तुमने किसे हारा, अपने को या मुझे? | Ask that gambler in the hall: whom did you lose first — yourself, or me? | CE 2.60.7 | P1C07S09 L06 |
+| 1:28.5 | BHM_T | यदि युद्ध में इस पापी… की छाती बलपूर्वक चीरकर उसका रक्त न पीऊँ! | …if in battle I do not tear open the chest of this sinner by force, and drink his blood! | CE 2.61.46 | P1C07S15 L04 |
 | 1:39.5 | DRP_F | यह — दुःशासन के हाथ से खींचा गया — … हर समय इसे याद रखना। | This — dragged by Duhshasana's hand… remember it, always. | CE 5.80.36 | P2C07S09 L03 |
 | 1:43.5 | DUR_D | तीखी सुई की नोक जितनी भूमि छेदे — उतनी भी पांडवों को नहीं दी जाएगी। | As much earth as the point of a sharp needle can pierce — not even that will go to the Pandavas. | CE 5.57.18 | P2C07S07 L01 |
 | 1:49.0 | KRN_D | आपके पाँच पुत्र कभी नष्ट नहीं होंगे, यशस्विनी — अर्जुन के बिना, कर्ण के साथ… या अर्जुन के साथ, मेरे मरने पर। | Your five sons will never perish, glorious one — without Arjuna, with Karna… or with Arjuna, when I am slain. | CE 5.144.22 | P2C08S04 L12 |

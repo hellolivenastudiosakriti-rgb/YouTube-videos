@@ -59,10 +59,10 @@
 | On screen | ID and look | CE marker |
 |---|---|---|
 | Yudhiṣṭhira | `CH_YUDHISHTHIRA`, look YUD_D | 2.16.10; 2.18.8–20; 2.22.44–55 |
-| Kṛṣṇa | `CH_KRISHNA`, look KRS_A (Indraprastha); KRS_E (snātaka, new) | 2.16.11–2.18.7; 2.18.21–2.22.55 |
-| Bhīma | `CH_BHIMA`, look BHM_D; BHM_J (snātaka, new) | 2.18.8, 21–30; 2.19–2.22 |
-| Arjuna | `CH_ARJUNA`, look ARJ_D; ARJ_K (snātaka, new) | 2.18.8, 21–30; 2.19; 2.22.11–55 |
-| Jarāsaṃdha | `CH_JARASANDHA`, look JRS_A (changed to the CE) | 2.19.20–2.22.10 |
+| Kṛṣṇa | `CH_KRISHNA`, look KRS_A (Indraprastha); KRS_G (snātaka, on the road), KRS_E (in Girivraja, from 2.19.24) | 2.16.11–2.18.7; 2.18.21–2.22.55 |
+| Bhīma | `CH_BHIMA`, look BHM_D; BHM_K (on the road), BHM_J (in Girivraja) | 2.18.8, 21–30; 2.19–2.22 |
+| Arjuna | `CH_ARJUNA`, look ARJ_D; ARJ_V (on the road), ARJ_K (in Girivraja) | 2.18.8, 21–30; 2.19; 2.22.11–55 |
+| Jarāsaṃdha | `CH_JARASANDHA`, look JRS_A, JRS_B for the fight (crown put aside, 2.21.6) | 2.19.20–2.22.10 |
 | Bṛhadratha, the two queens, Caṇḍakauśika, the nurses, Jarā, the child | shadow puppets (`STY_INLAY`) [DESIGN]; Jarā's puppet from look JRK_A (changed to the CE); the child from X_NEWBORN | 2.16.11–2.17.27 |
 | Sahadeva, Jarāsaṃdha's son | `CH_MAGADHA_PRINCE`, look MGP_A | 2.20.29; 2.22.39–42 |
 | The freed kings | extra X_PRISONER_KING | 2.22.11–12, 30–38 |
@@ -134,7 +134,7 @@ YUDHIṢṬHIRA (YUD_D) [CE 2.18.14]:
 
 ACTION [CE 2.18.15–20]: वह कहता है: बल अंधा है, उसे बुद्धिमान ले चलें; जैसे पानी ढलान की ओर, वैसे बुद्धि-धनी बल को छिद्र की ओर। अर्जुन कृष्ण के पीछे चले, भीम धनंजय के पीछे।
 
-ACTION [CE 2.18.21–25]: तीनों (KRS_E, BHM_J, ARJ_K) तेजस्वी ब्राह्मण स्नातकों का वेश धारकर, मित्रों के मीठे वचनों के साथ, मगध की ओर निकलते हैं। सूर्य, चंद्र और अग्नि जैसे शरीरों के बीच भीम का रूप भयानक। युधिष्ठिर उन्हें देखकर जरासंध को मरा हुआ मान लेता है।
+ACTION [CE 2.18.21–25]: तीनों (KRS_G, BHM_K, ARJ_V) तेजस्वी ब्राह्मण स्नातकों का वेश धारकर, मित्रों के मीठे वचनों के साथ, मगध की ओर निकलते हैं। सूर्य, चंद्र और अग्नि जैसे शरीरों के बीच भीम का रूप भयानक। युधिष्ठिर उन्हें देखकर जरासंध को मरा हुआ मान लेता है।
 
 ACTION [CE 2.18.26–30]: कुरुजांगल के बीच से, सुंदर पद्मसर, कालकूट के पार; गंडकी, शोण, सदानीरा; रमणीय सरयू पार, पूर्व कोसल; मिथिला; गंगा और शोण पार, पूर्व की ओर मुँह किए। गायों से भरा, जल और सुंदर पेड़ों वाला गोरथ पर्वत: वहाँ से वे मगध की राजधानी देखते हैं।
 
@@ -184,7 +184,7 @@ ACTION [CE 2.20.28–34]: सेना से सेना, या एक से
 
 ACTION [CE 2.21.1–6]: कृष्ण: हम तीनों में से किससे लड़ोगे? जरासंध भीमसेन (BHM_J) को चुनता है। पुरोहित (X_BRAHMIN) मुख्य औषधियाँ, मूर्च्छा और पीड़ा की दवाएँ लेकर आता है; स्वस्त्ययन। जरासंध मुकुट उतारता है, बाल सँवारता है, और तट लाँघते सागर-सा उठ खड़ा होता है।
 
-JARĀSAṂDHA (JRS_A) [CE 2.21.7]:
+JARĀSAṂDHA (JRS_B) [CE 2.21.7]:
 "भीम, मैं तुमसे लड़ूँगा: श्रेष्ठ से हारना भी अच्छा।"
 
 ACTION [CE 2.21.8–9]: वह भीमसेन की ओर बढ़ता है, जैसे शक्र की ओर असुर बलि। कृष्ण से सलाह करके, स्वस्त्ययन पाकर, बलवान भीम उसके पास जाता है।

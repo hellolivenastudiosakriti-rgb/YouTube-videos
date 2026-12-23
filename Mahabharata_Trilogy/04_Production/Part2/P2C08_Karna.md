@@ -134,7 +134,7 @@
 
 ## P2C08S05 · EXT. HIRAṆVATĪ CAMP / KAURAVA CAMP — THE COMMANDERS · ⏱ 2:45
 - **LOC:** LOC_HIRANVATI_CAMP (day), LOC_KAURAVA_CAMP (day)
-- **CAST:** YUD_H, ARJ_H, BHM_H, KRS_C, DHD_B, SKH_A, DRU_C, SYK_A, BAL_B, DUR_D, BHS_D, DRO_D, KRN_D, X_SOLDIER_PANDAVA, X_SOLDIER_KURU
+- **CAST:** YUD_H, ARJ_H, BHM_H, KRS_C, DHD_B, SKH_B, DRU_C, SYK_A, BAL_B, DUR_D, BHS_D, DRO_D, KRN_D, X_SOLDIER_PANDAVA, X_SOLDIER_KURU
 - **CE:** 5.149.24–36 (Arjuna for Dhṛṣṭadyumna; Bhīma for Śikhaṇḍin; "whom Kṛṣṇa names"); 5.149.73 (the Hiraṇvatī); 5.154.10–14 (seven leaders; Dhṛṣṭadyumna over all; Arjuna over them; Janārdana his charioteer); 5.154.26–34 (Balarāma leaves); 5.153.18–26 (Bhīṣma's terms; Karṇa's refusal; the anointing); 5.165.5–6, 10–11, 14, 24–25 (ardharatha)
 - **HOOK:** Ek pitamah jo Pāṇḍavon ko maarega nahi — aur ek Karṇa jo unke jeete-ji ladega nahi.
 - **MUSIC:** MUS_P2C08_E
@@ -145,7 +145,7 @@
 | 01 | 8 | T2V | X_SOLDIER_PANDAVA | wide — seven akṣauhiṇīs camp along the Hiraṇvatī at Kurukṣetra | — | — | SFX_LEATHER_ARMY |
 | 02 | 8×2 | F2V | ARJ_H, BHM_H | two-shot — two voices, two names | — | L01–L02 | — |
 | 03 | 8 | F2V | YUD_H, KRS_C | two-shot | — | L03 | — |
-| 04 | 8 | ING | DHD_B, YUD_H, DRU_C, SYK_A, SKH_A, ARJ_H, KRS_C | MS — seven leaders anointed; Dhṛṣṭadyumna over all; Arjuna over them; Kṛṣṇa takes the reins | — | L04 | SFX_CONCH_TUMULT_PANDAVA |
+| 04 | 8 | ING | DHD_B, YUD_H, DRU_C, SYK_A, SKH_B, ARJ_H, KRS_C | MS — seven leaders anointed; Dhṛṣṭadyumna over all; Arjuna over them; Kṛṣṇa takes the reins | — | L04 | SFX_CONCH_TUMULT_PANDAVA |
 | 05 | 8 | F2V | BAL_B | MCU — dark-blue garments, plough on his shoulder | — | L05 | — |
 | 06 | 8×2 | F2V | BHS_D, DUR_D | two-shot, the Kaurava camp | the terms | L06–L07 | — |
 | 07 | 6 | F2V | KRN_D | MCU | — | L08 | — |
@@ -244,7 +244,7 @@
 
 ## P2C08S09 · EXT. KURUKṢETRA — PRE-DAWN, DAY ONE — THE CONCHES · ⏱ 2:00
 - **LOC:** LOC_KURU_PLAIN (pre-dawn)
-- **CAST:** BHS_D, DUR_D, KRS_C, ARJ_H, BHM_H, YUD_H, NAK_H, SAH_H, DHD_B, SKH_A, DRU_C, SYK_A, ABH_A, CR_HORSE_WHITE_ARJUNA, CR_APE_BANNER, X_SOLDIER_KURU, X_SOLDIER_PANDAVA
+- **CAST:** BHS_D, DUR_D, KRS_C, ARJ_H, BHM_H, YUD_H, NAK_H, SAH_H, DHD_B, SKH_B, DRU_C, SYK_A, ABH_A, CR_HORSE_WHITE_ARJUNA, CR_APE_BANNER, X_SOLDIER_KURU, X_SOLDIER_PANDAVA
 - **CE:** 6.23.12–19
 - **HOOK:** Part I ka cold open — ab chehron ke saath.
 - **MUSIC:** MUS_P2C08_I
@@ -259,7 +259,7 @@
 | 04 | 8 | F2V | KRS_C, ARJ_H, CR_HORSE_WHITE_ARJUNA | MS — the great chariot with white horses; Kṛṣṇa holds the reins; two divine conches | — | L01 | SFX_CONCH_PANCAJANYA, SFX_CONCH_DEVADATTA |
 | 05 | 6 | F2V | BHM_H | MCU — Pauṇḍra | — | — | SFX_CONCH_PAUNDRA |
 | 06 | 6 | F2V | YUD_H, NAK_H, SAH_H | MS — Anantavijaya, Sughoṣa, Maṇipuṣpaka | — | — | SFX_CONCH_ANANTAVIJAYA, SFX_CONCH_TWINS |
-| 07 | 8 | ING | DHD_B, SKH_A, DRU_C, SYK_A, ABH_A | MS — conch after conch down the line | — | — | SFX_CONCH_TUMULT_PANDAVA |
+| 07 | 8 | ING | DHD_B, SKH_B, DRU_C, SYK_A, ABH_A | MS — conch after conch down the line | — | — | SFX_CONCH_TUMULT_PANDAVA |
 | 08 | 6 | F2V | DUR_D | CU — the sound tears through the hearts of the Dhārtarāṣṭras | — | L02 | SFX_EARTH_TREMOR |
 
 **DIALOGUE**

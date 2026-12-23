@@ -415,7 +415,7 @@
 
 ## P3C08S15 · EXT. GAṄGĀ → THE BURNT CAMP — THE JEWEL · ⏱ 1:15
 - **LOC:** LOC_GANGA_VYASA (shots 01–02), LOC_PANDAVA_CAMP_NIGHT (ashes, day)
-- **CAST:** ASW_C, YUD_H, BHM_H, ARJ_H, NAK_H, SAH_H, KRS_B, VYA_B, NRD_A, DRP_G
+- **CAST:** ASW_C, ASW_D, YUD_H, BHM_H, ARJ_H, NAK_H, SAH_H, KRS_B, VYA_B, NRD_A, DRP_G
 - **CE:** 10.16.19 (he gives the jewel and goes to the forest while all watch); 10.16.20–24 (they hurry back to Draupadī with Govinda, Vyāsa and Nārada); 10.16.25–32 (Bhīma: "here is your jewel… remember the words you said to Madhusūdana… only his body is left"); 10.16.33 (Draupadī: "I have only cleared the debt — the guru's son is my guru; let the king bind it on his head"); 10.16.34–36 (Yudhiṣṭhira wears it, "like a mountain with the moon"; Kṛṣṇā rises)
 - **HOOK:** (chapter end) Ek maa badla nahi leti — sirf rin chukaati hai. Maṇi Yudhiṣṭhira ke maathe par, chaand wale parvat jaisi — aur Draupadī uthti hai.
 - **MUSIC:** MUS_P3C08_G
@@ -424,7 +424,7 @@
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
 | 01 | 8 | F2V | ASW_C | MCU — he puts his fingers to his forehead and pulls the jewel out of his own skin; a raw mark is left | — | — | SFX_JEWEL_TEAR |
-| 02 | 6 | F2V | ASW_C | wide — he walks into the forest alone, while all of them watch | — | L01 | — |
+| 02 | 6 | F2V | ASW_D | wide — he walks into the forest alone, while all of them watch | — | L01 | — |
 | 03 | 8 | ING | DRP_G, BHM_H, YUD_H, KRS_B, VYA_B, NRD_A, ARJ_H, NAK_H, SAH_H | MS, the ashes of the camp — they stand around her where she sits fasting | — | — | — |
 | 04 | 8×2 | F2V | BHM_H, DRP_G | two-shot — with the king's leave, he puts the jewel in her hand | — | L02 | — |
 | 05 | 8 | F2V | DRP_G | CU — the jewel in her palm; then she looks up | — | L03 | — |

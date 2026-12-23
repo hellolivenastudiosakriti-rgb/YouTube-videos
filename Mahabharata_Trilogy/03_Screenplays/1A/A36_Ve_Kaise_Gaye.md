@@ -26,7 +26,7 @@
 4. **"Putra ka hit chaahkar" (3:13:10, QUIET@194, END@195):** Saṃjaya: "…अब क्यों शोक करते हो?" (2.72.3); "यह तुम्हारा ही किया अच्छा काम है…" (2.72.5). Dhṛtarāṣṭra: "देवता जिस पुरुष को पराजय देते हैं, पहले उसकी बुद्धि हर लेते हैं…" (2.72.8); **"काल डंडा उठाकर किसी का सिर नहीं काटता…"** (2.72.11); "उसकी दीन आँखों से तो पृथ्वी भी जल जाए…" (2.72.18). Unki yaad: Gāndhārī ke saath striyon ka vilaap, utpaat, Bhīṣma aur bujurg uthkar jaate hain (2.72.19–24); Vidura: "भरतो, तुम्हारा अंत यही है…" (2.72.27); "पांडवों के साथ तुम्हारी शांति ही हो…" (2.72.35). Aakhri line: **"…और मैंने, पुत्र का हित चाहकर, उन्हें नहीं माना।"** (2.72.36). Andhera. 1A samaapt.
 
 **CE ki baatein jo is sequence ko badalti hain:**
-- **Draupadī ke shabd "shaap" nahi kahe gaye:** CE mein woh ek sanket hai jo woh bolti hai (2.71.18–20). Woh usi ek khoon-sane vastra mein jaati hai (2.71.18), isliye look DRP_C, van wala DRP_D nahi.
+- **Draupadī ke shabd "shaap" nahi kahe gaye:** CE mein woh ek sanket hai jo woh bolti hai (2.71.18–20). Woh usi ek khoon-sane vastra mein jaati hai (2.71.18), isliye look DRP_L (wahi vastra, ab geela aur khoon-sana), van wala DRP_D nahi.
 - **Droṇa ka hissa purane production mein tha hi nahi.** Ab "taad ki chhaaya" HOOK@193 hai (2.71.43).
 - **2.72 mein bolne wala Dhṛtarāṣṭra hai,** Saṃjaya nahi (2.72.8 se 36 tak). Card SA-07-17 galat tha; theek kar diya.
 - **Koi raat, deepak ya shankh nahi:** CE 2.72 ki jagah ya samay nahi batata. Purane production ka "empty hall at night", bujhta deepak aur "terah saal door se shankh" hata diya.
@@ -54,8 +54,8 @@
 |---|---|---|
 | Dhṛtarāṣṭra | `CH_DHRITARASHTRA`, look DHR_B | 2.71.1–2, 8, 46–47; 2.72.1–36 |
 | Vidura | `CH_VIDURA`, look VID_B | 2.71.3–28; 2.72.25–35 |
-| Yudhiṣṭhira; Bhīma; Arjuna; Nakula; Sahadeva | looks YUD_E; BHM_E; ARJ_E; NAK_E; SAH_E | 2.71.3–17 |
-| Draupadī | `CH_DRAUPADI`, look DRP_C | 2.71.6, 18–20 |
+| Yudhiṣṭhira; Bhīma; Arjuna; Nakula; Sahadeva | looks YUD_R; BHM_R; ARJ_R; NAK_R; SAH_R | 2.71.3–17 |
+| Draupadī | `CH_DRAUPADI`, look DRP_L | 2.71.6, 18–20 |
 | Dhaumya | `CH_DHAUMYA`, look DHM_A | 2.71.7, 21–22 |
 | The citizens | extras X_CITIZEN | 2.71.23 |
 | Nārada; the great ṛṣis | `CH_NARADA`, look NRD_A; extras X_RISHI | 2.71.29–31 |
@@ -91,7 +91,7 @@ ACTION [CE 2.71.1–2]: खाली होती सभा [DESIGN: CE जग�
 DHṚTARĀṢṬRA (DHR_B) [CE 2.71.1ab, 2cd]:
 "कुंतीपुत्र धर्मराज युधिष्ठिर कैसे जा रहे हैं? … मैं उनके अंगों की सारी चेष्टाएँ सुनना चाहता हूँ।"
 
-ACTION [CE 2.71.3–8]: विदुर बताते हैं, और हम वही देखते हैं (LOC_HASTINAPURA_CITY, हस्तिनापुर के मार्ग): युधिष्ठिर (YUD_E) वस्त्र से मुख ढककर जा रहे हैं; भीम (BHM_E) अपनी विशाल भुजाएँ फैलाकर; सव्यसाची अर्जुन (ARJ_E) रेत बिखेरते हुए राजा के पीछे; सहदेव (SAH_E) मुख पर लेप करके; संसार में सबसे दर्शनीय नकुल (NAK_E), सारे अंगों पर धूल लगाए, व्याकुल मन से; बड़ी आँखों वाली कृष्णा (DRP_C) केशों से मुख ढककर, रोती हुई, राजा के पीछे; और धौम्य (DHM_A) हाथ में कुश लिए, मार्गों में यम के रौद्र साम गाते हुए। धृतराष्ट्र पूछते हैं: ये तरह-तरह के रूप बनाकर क्यों जा रहे हैं? विदुर: तुम्हारे पुत्रों के छल से राज्य और धन छिन जाने पर भी बुद्धिमान धर्मराज की बुद्धि धर्म से नहीं डिगती; वह राजा जो धार्तराष्ट्रों पर सदा दया रखता है, छल से क्रोध में जलता हुआ भी आँखें नहीं खोलता। (पूरे प्रश्न-उत्तर OTT में।)
+ACTION [CE 2.71.3–8]: विदुर बताते हैं, और हम वही देखते हैं (LOC_HASTINAPURA_CITY, हस्तिनापुर के मार्ग): युधिष्ठिर (YUD_R) वस्त्र से मुख ढककर जा रहे हैं; भीम (BHM_R) अपनी विशाल भुजाएँ फैलाकर; सव्यसाची अर्जुन (ARJ_R) रेत बिखेरते हुए राजा के पीछे; सहदेव (SAH_R) मुख पर लेप करके; संसार में सबसे दर्शनीय नकुल (NAK_R), सारे अंगों पर धूल लगाए, व्याकुल मन से; बड़ी आँखों वाली कृष्णा (DRP_L) केशों से मुख ढककर, रोती हुई, राजा के पीछे; और धौम्य (DHM_A) हाथ में कुश लिए, मार्गों में यम के रौद्र साम गाते हुए। धृतराष्ट्र पूछते हैं: ये तरह-तरह के रूप बनाकर क्यों जा रहे हैं? विदुर: तुम्हारे पुत्रों के छल से राज्य और धन छिन जाने पर भी बुद्धिमान धर्मराज की बुद्धि धर्म से नहीं डिगती; वह राजा जो धार्तराष्ट्रों पर सदा दया रखता है, छल से क्रोध में जलता हुआ भी आँखें नहीं खोलता। (पूरे प्रश्न-उत्तर OTT में।)
 
 VIDURA (VID_B) [CE 2.71.11]:
 "'मैं भयंकर आँख से देखकर लोगों को जला न दूँ', इसलिए पांडव राजा मुख ढककर जा रहे हैं।"
@@ -112,7 +112,7 @@ VIDURA (VID_B) [CE 2.71.17]:
 
 ACTION [CE 2.71.18]: द्रौपदी, एक ही वस्त्र में, रोती हुई, खुले केश, रजस्वला, रक्त से सना गीला वस्त्र; वह वचन कहती है:
 
-DRAUPADĪ (DRP_C) [CE 2.71.19–20]:
+DRAUPADĪ (DRP_L) [CE 2.71.19–20]:
 "जिनके कारण मैं इस दशा को पहुँची हूँ, चौदहवें वर्ष उनकी स्त्रियाँ, पति मरे, पुत्र मरे, प्रिय बंधु-जन मरे, बंधुओं के रक्त से सने अंग, खुले केश, रजस्वला, ऐसे ही जलांजलि देकर हस्तिनापुर में प्रवेश करेंगी।"
 
 ACTION [CE 2.71.21]: धीर पुरोहित धौम्य नैऋत्य दिशा की ओर कुश करके, यम के साम गाते हुए, आगे-आगे चलते हैं।
@@ -313,7 +313,7 @@ Every spoken line, with its verse. The Sanskrit is quoted only as a pāda for fi
 **Words that matter:**
 - **2.71.3, 11** *vastreṇa saṁvr̥tya mukham*; *nāhaṁ janaṁ nirdaheyam*: Yudhiṣṭhira covers his face so that his angry eye burns no one. 2.71.10: he "does not open his eyes".
 - **2.71.15** *asaktāḥ … asaktam*: the same word for the sand and for the arrows, "without clinging": the sand falls free, the arrows will fly without a stop.
-- **2.71.18** *ekavastrā … muktakeśī rajasvalā śoṇitāktārdravasanā*: Draupadī goes out as she was dragged in (2.60.15, 25; 2.70.9). Her look stays DRP_C, not the forest look.
+- **2.71.18** *ekavastrā … muktakeśī rajasvalā śoṇitāktārdravasanā*: Draupadī goes out as she was dragged in (2.60.15, 25; 2.70.9). Her look is DRP_L, not the forest look.
 - **2.71.19–20** *kr̥todakāḥ*: "having offered the water" for the dead. Her words are a sign of what will come; the CE does not call them a curse.
 - **2.71.21** *nairr̥tān darbhān*: kuśa turned to the south-west, the quarter of Nirr̥ti (ruin). *yāmyāni sāmāni*: the sāmans of Yama.
 - **2.71.26** *apasavyam … puraṁ kr̥tvā*: the meteor keeps the city on its right (Ganguli: "keeping the city to their right"). The old production had "on the left".

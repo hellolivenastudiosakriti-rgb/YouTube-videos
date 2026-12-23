@@ -63,8 +63,8 @@
 |---|---|---|
 | Vaiśaṃpāyana (voice only) | `CH_VAISHAMPAYANA` | Narrates 1.116.1–2 |
 | Pāṇḍu | `CH_PANDU`, look PAN_B; on the bier in white (1.118.20) | "Like an immortal, glad at heart" (1.116.5) |
-| Mādrī | `CH_MADRI`, look MDR_A; in a fine, thin garment (1.116.5–6); then covered from head to foot (1.116.29; 1.118.3) | "Young, lotus-eyed" (1.116.6–7) |
-| Kuntī | `CH_KUNTI`, look KUN_B (A09.1–A09.3), then KUN_C (A09.4–A09.5) | "Once in comfort, always loving her sons" (1.117.7) |
+| Mādrī | `CH_MADRI`, look MDR_C: in a fine, thin garment (1.116.5–6); then covered from head to foot (1.116.29; 1.118.3) | "Young, lotus-eyed" (1.116.6–7) |
+| Kuntī | `CH_KUNTI`, look KUN_F (A09.1–A09.3), then KUN_C (A09.4–A09.5) | "Once in comfort, always loving her sons" (1.117.7) |
 | The five boys | `CH_YUDHISHTHIRA` YUD_A, `CH_BHIMA` BHM_A, `CH_ARJUNA` ARJ_A, `CH_NAKULA` NAK_A, `CH_SAHADEVA` SAH_A. Ages are [DESIGN]: the CE gives none | "Handsome" (1.116.1); "the children" (1.116.15) |
 | The ṛṣis, siddhas and cāraṇas of Śataśṛṅga | `CH_SHATASHRINGA_SAGES` (from A08); `X_RISHI` | Thousands of cāraṇas and munis (1.117.9); vanish with the guhyakas (1.117.32) |
 | The eldest sage | `CH_RISHI_SHATASHRINGA`, look RSS_A (changed 20 Dec: matted hair and a deerskin) | *vṛddhatamaḥ… jaṭājinī* (1.117.19) |
@@ -116,7 +116,7 @@ VAIŚAṂPĀYANA (V.O.) [CE 1.116.1–2]:
 
 ACTION [CE 1.116.3–4]: पलाश के पेड़, जैसे आग में लिपटे [DESIGN: आग जैसे लाल फूल]। तिलक, आम के बौर, चंपा, पारिभद्रक। फल और फूलों से झुकी डालियाँ। तरह-तरह के जलाशय, कमलों से ढके ताल।
 
-ACTION [CE 1.116.5]: देवताओं की तरह, प्रसन्न मन से घूमते पांडु। उनके पीछे अकेली माद्री (MDR_A), सुंदर वस्त्र पहने।
+ACTION [CE 1.116.5]: देवताओं की तरह, प्रसन्न मन से घूमते पांडु। उनके पीछे अकेली माद्री (MDR_C), सुंदर वस्त्र पहने।
 
 ACTION [CE 1.116.6–7]: पांडु मुड़ते हैं। युवा माद्री, पतले वस्त्र में। एकांत। उनकी आँखों में कुछ बदलता है, जैसे घने वन में आग उठे।
 
@@ -140,14 +140,14 @@ ACTION [CE 1.116.12]: धर्मात्मा पांडु, अपनी 
 
 ACTION [CE 1.116.13]: माद्री बेसुध राजा को अपनी बाँहों में भरती है। उसके मुँह से दुःख की चीख़ निकलती है, बार-बार।
 
-ACTION [CE 1.116.14]: दूर, फूलों के बीच से, कुंती (KUN_B) दौड़ती आती है। उसके साथ उसके तीन बेटे और माद्री के दोनों बेटे।
+ACTION [CE 1.116.14]: दूर, फूलों के बीच से, कुंती (KUN_F) दौड़ती आती है। उसके साथ उसके तीन बेटे और माद्री के दोनों बेटे।
 
-MĀDRĪ (MDR_A) [CE 1.116.15]:
+MĀDRĪ (MDR_C) [CE 1.116.15]:
 "तुम अकेली आओ… बच्चे वहीं रहें।"
 
 ACTION [CE 1.116.16]: कुंती बच्चों को वहीं रोकती है।
 
-KUNTĪ (KUN_B) [CE 1.116.16]:
+KUNTĪ (KUN_F) [CE 1.116.16]:
 "हाय, मैं मारी गई!"
 
 ACTION [CE 1.116.16]: वह दौड़कर पास पहुँचती है।
@@ -160,7 +160,7 @@ ACTION [BRIDGE]: दूर से, फूलों के बीच, पाँ�
 
 ACTION [CE 1.116.17]: पांडु और माद्री को धरती पर पड़ा देखकर, शोक से भरी कुंती विलाप करती है।
 
-KUNTĪ (KUN_B) [CE 1.116.18–19]:
+KUNTĪ (KUN_F) [CE 1.116.18–19]:
 "मैंने इस वीर की सदा रक्षा की… वन के मुनि का शाप जानते हुए भी, ये उसे कैसे लाँघ गए?
 …सूने वन में तुमने उन्हें कैसे लुभाया, माद्री?"
 
@@ -169,7 +169,7 @@ KUNTĪ [CE 1.116.21]:
 
 ACTION [BRIDGE]: माद्री का चेहरा। आँसू, पर आँखें झुकी नहीं।
 
-MĀDRĪ (MDR_A) [CE 1.116.22]:
+MĀDRĪ (MDR_C) [CE 1.116.22]:
 "मैंने उन्हें बार-बार रोका… पर उन्होंने अपने को नहीं रोका, जैसे जो लिखा था, उसे सच करना चाहते हों।"
 
 **⏱ 0:46 · HOOK · इंटेंसिटी 7**

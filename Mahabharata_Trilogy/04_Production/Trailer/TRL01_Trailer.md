@@ -129,12 +129,12 @@ Table columns: `SEC` `=` = film clip ki lambai · `MODE` `PULL` film clip / `GFX
 **DIALOGUE**
 - L01 · SHK_B · VOX_11 · [soft, amused] दाँवों को मेरे धनुष जानो, पासों को मेरे बाण। {CE 2.51.3 · VO = P1C06S50 L02}
 - L02 · SHK_B · VOX_11 · [soft] जितम्। {CE 2.53.25c · VO = P1C07S02 L03}
-- L03 · YUD_D · VOX_05 · [hollow] …स्वयं। {CE 2.58.27 · VO = P1C07S05 L08}
+- L03 · YUD_S · VOX_05 · [hollow] …स्वयं। {CE 2.58.27 · VO = P1C07S05 L08}
 - L04 · SHK_B · VOX_11 · [silk] तुम्हारी प्रिय देवी अभी बची है… {CE 2.58.31 · VO = P1C07S06 L01}
-- L05 · YUD_D · VOX_05 · ऐसी ही पांचाली से… लो, सौबल, मैं दाँव खेलता हूँ। {CE 2.58.37 · VO = P1C07S06 L03}
+- L05 · YUD_S · VOX_05 · ऐसी ही पांचाली से… लो, सौबल, मैं दाँव खेलता हूँ। {CE 2.58.37 · VO = P1C07S06 L03}
 - L06 · SHK_B · VOX_11 · [almost a whisper] जितम्! {CE 2.58.43c · VO = P1C07S07 L05}
-- L07 · DRP_C · VOX_12 · [blade] सभा में उस जुआरी से पूछो: …पहले तुमने किसे हारा, अपने को या मुझे? {CE 2.60.7 · VO = P1C07S09 L06}
-- L08 · BHM_D · VOX_06 · [each word a hammer] यदि युद्ध में इस पापी… की छाती बलपूर्वक चीरकर उसका रक्त न पीऊँ! {CE 2.61.46 · VO = P1C07S15 L04}
+- L07 · DRP_J · VOX_12 · [blade] सभा में उस जुआरी से पूछो: …पहले तुमने किसे हारा, अपने को या मुझे? {CE 2.60.7 · VO = P1C07S09 L06}
+- L08 · BHM_T · VOX_06 · [each word a hammer] यदि युद्ध में इस पापी… की छाती बलपूर्वक चीरकर उसका रक्त न पीऊँ! {CE 2.61.46 · VO = P1C07S15 L04}
 
 **SUBTITLES**
 - L01 · EN · Without a war, all his fortune is yours.

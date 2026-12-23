@@ -172,7 +172,7 @@ Every banner gets a full sheet: the figure, the staff, the flag cloth, how it mo
 | BNR_KRIPA | Kṛpa | Blue flag; tiger-skin chariot (4.50.4) | |
 | BNR_DRONA | Droṇa | A golden water-pot (kamaṇḍalu) (4.50.6); "the golden altar raised on a golden staff, with flags" (4.53.1) | One design that shows both: a gold altar with a water-pot on it |
 | BNR_ASHVATTHAMAN | Aśvatthāman | A bow on the banner's top (4.50.9) | |
-| BNR_DURYODHANA | Duryodhana | A nāga on a golden standard (4.50.12) | Design an ELEPHANT. "Nāga" can mean elephant or serpent; at 7.80.25–26 the same banner is compared to Indra's white elephant, gold-covered, with 100 bells. The usual "serpent banner" is a misreading |
+| BNR_DURYODHANA | Duryodhana | A nāga on a golden standard (4.50.12) | Design an ELEPHANT. "Nāga" can mean elephant or serpent; the banner is jewelled and gold-covered, with a hundred small bells (6.17.25; 7.80.26), and in the verse just before it Śala's silver elephant banner is likened to Indra's white *mahānāga*, an elephant (7.80.24–25). The usual "serpent banner" is a misreading |
 | BNR_KARNA | Karṇa | A bright elephant girth-rope (nāgakakṣyā) at the banner's top (4.50.15) | |
 | BNR_BHISHMA | Bhīṣma | A five-star banner on blue; a banner bright with stars and sun (4.50.17–18); "where the golden palm stands" (4.56.1) | A golden palm-tree standard with five stars on a blue flag. The CE gives both images; joining them is DESIGN |
 | BNR_YUDHISHTHIRA | Yudhiṣṭhira | Two mṛdaṅga drums, Nanda and Upananda, on his banner (3.254.6) | |
@@ -260,7 +260,7 @@ Banners of later parts (do not use in Part 1): Jayadratha's silver boar (7.80.20
 |---|---|---|
 | PR_MACE_BHIMA_MAYA | From Bindusaras: gold-dotted, heavy, "equal to a hundred thousand"; once Yauvanāśva's (2.3.5–6); given to Bhīma (2.3.18) | Bhīma's signature mace from the Sabhā onward. Before that he uses ordinary iron maces (DESIGN) |
 | PR_MACE_ARENA | Duryodhana and Bhīma with maces in the arena (1.124) | Training maces — wood and iron |
-| PR_KAUMODAKI | Kṛṣṇa's mace from Agni, thunder-voiced (1.216.25) | |
+| PR_KAUMODAKI | Kṛṣṇa's mace from **Varuṇa**, thunder-voiced, named (1.216.25) | |
 
 ### Kṛṣṇa's discus · PR_KRISHNA_DISCUS
 

@@ -29,7 +29,7 @@
 
 ## P3C05S02 · EXT. KURUKṢETRA — MIDNIGHT — GHAṬOTKACA AND THE ŚAKTI · ⏱ 3:30
 - **LOC:** LOC_KURU_PLAIN (midnight)
-- **CAST:** GHT_A, KRN_E, DUR_E, X_SOLDIER_KURU
+- **CAST:** GHT_B, KRN_E, DUR_E, X_SOLDIER_KURU
 - **CE:** 7.154.44–63 (Karṇa unbewildered by the illusions 7.154.44; the śataghnī kills his horses 7.154.46–47; "kill him with the Śakti!" 7.154.48–50; the Śakti kept for years for Phalguna 7.154.51–53; hurled like Death's sister 7.154.54; he swells to a Vindhya's size 7.154.55; it pierces his heart and rises among the stars 7.154.56–57; dying, he falls on the Kaurava host 7.154.59–61)
 - **HOOK:** Ek hi baar chal sakne wala astra — galat dushman par.
 - **MUSIC:** MUS_P3C05_B → MUS_P3C05_C (meteor rise then crushing fall)
@@ -37,14 +37,14 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8×2 | T2V | GHT_A, X_SOLDIER_KURU | STY_ACTION, night — a giant in the sky rains rocks, weapons and illusions; Kaurava lines dissolve | — | — | SFX_RAKSHASA_ROAR |
+| 01 | 8×2 | T2V | GHT_B, X_SOLDIER_KURU | STY_ACTION, night — a giant in the sky rains rocks, weapons and illusions; Kaurava lines dissolve | — | — | SFX_RAKSHASA_ROAR |
 | 02 | 8 | ING | KRN_E | MS — alone unbewildered, he covers the sky with arrows | — | L01 | SFX_ARROW_VOLLEY |
 | 03 | 6 | F2V | KRN_E | 120 fps — a wheeled śataghnī kills all four horses; he steps down, thinking | — | — | SFX_HORSE_SCREAM |
 | 04 | 8×2 | ING | DUR_E, X_SOLDIER_KURU, KRN_E | MS — the Kurus crowd round him, begging | — | L02 | — |
 | 05 | 8 | F2V | KRN_E | CU — he looks at the spear meant for Arjuna | — | L03 | silence |
 | 06 | 6 | F2V | KRN_E | 120 fps — it leaves his hand like a meteor, "Death's sister" | — | — | SFX_SHAKTI, SFX_METEOR |
-| 07 | 8 | T2V | GHT_A | STY_ACTION — the giant swells to the size of a mountain and runs; the spear burns his illusion to ash, pierces his heart, rises into the stars | — | L04 | SFX_METEOR |
-| 08 | 8 | T2V | GHT_A, X_SOLDIER_KURU | wide — head-down, limbs stiff, he falls on part of the Kaurava army and crushes it | — | — | SFX_PRESSURE_BOOM |
+| 07 | 8 | T2V | GHT_B | STY_ACTION — the giant swells to the size of a mountain and runs; the spear burns his illusion to ash, pierces his heart, rises into the stars | — | L04 | SFX_METEOR |
+| 08 | 8 | T2V | GHT_B, X_SOLDIER_KURU | wide — head-down, limbs stiff, he falls on part of the Kaurava army and crushes it | — | — | SFX_PRESSURE_BOOM |
 
 **DIALOGUE**
 - L01 · SNJ_B (V.O.) · VOX_20 · लज्जाशील सूतपुत्र दुष्कर, आर्य-कर्म करता रहा — राक्षस की दिव्य माया से लड़ता हुआ भी वह मोहित नहीं हुआ। {CE 7.154.44}

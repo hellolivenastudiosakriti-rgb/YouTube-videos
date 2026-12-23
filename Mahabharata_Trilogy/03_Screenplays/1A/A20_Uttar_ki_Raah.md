@@ -55,7 +55,7 @@
 | On screen | ID and look | CE marker |
 |---|---|---|
 | Yudhiṣṭhira, Bhīma, Arjuna, Nakula, Sahadeva | YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C | 1.156.1–11; 1.158; 1.159; 1.174 |
-| Kuntī | `CH_KUNTI`, look KUN_C | 1.156.2–11; 1.158.1, 6 |
+| Kuntī | `CH_KUNTI`, look KUN_G | 1.156.2–11; 1.158.1, 6 |
 | The host brāhmaṇa of Ekacakrā | `CH_EKACHAKRA_BRAHMIN`, look EKB_A | 1.156.11 (leave is taken of him) |
 | Vyāsa | `CH_VYASA`, look VYA_B | 1.157.1–16 |
 | Aṅgāraparṇa (Citraratha, then Dagdharatha) | `CH_ANGARAPARNA`, look ANG_A | 1.158.4–55; 1.159; 1.174.2–5 |
@@ -88,9 +88,9 @@ The same rules as A04 (`A04_Pratigya_Bhishma.md`, section 2). "…" in a line ma
 
 **⏱ 1:44 · इंटेंसिटी 5**
 
-ACTION [CE 1.156.1–2]: अतिथि की कथा के बाद। पाँचों भाई (YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C) जैसे काँटा चुभा हो; बेचैन, खोए-से। कुंती (KUN_C) उन्हें देखती है।
+ACTION [CE 1.156.1–2]: अतिथि की कथा के बाद। पाँचों भाई (YUD_C, BHM_C, ARJ_C, NAK_C, SAH_C) जैसे काँटा चुभा हो; बेचैन, खोए-से। कुंती (KUN_G) उन्हें देखती है।
 
-KUNTĪ (KUN_C) [CE 1.156.4–5, 7]:
+KUNTĪ (KUN_G) [CE 1.156.4–5, 7]:
 "यहाँ के सब वन-उपवन हमने बार-बार देख लिए; और भिक्षा भी अब वैसी नहीं मिलती। …सुनते हैं, पांचाल में भिक्षा बहुत है, और राजा यज्ञसेन ब्राह्मणों का भक्त है।"
 
 YUDHIṢṬHIRA (YUD_C) [CE 1.156.9]:

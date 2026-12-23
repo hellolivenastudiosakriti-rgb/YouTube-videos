@@ -65,7 +65,7 @@
 
 | On screen | ID and look | CE marker |
 |---|---|---|
-| Arjuna | `CH_ARJUNA`, look ARJ_D | 1.205–1.213.13 |
+| Arjuna | `CH_ARJUNA`, looks ARJ_D; ARJ_U (armed, against the thieves 1.205.21 and at the abduction 1.212.5); ARJ_W (the pilgrim years) | 1.205–1.213.13 |
 | The robbed brāhmaṇa | `CH_BRAHMIN_ROBBED`, look BRB_A | 1.205.5–9, 19–22 |
 | Yudhiṣṭhira | `CH_YUDHISHTHIRA`, look YUD_D | 1.205.11, 18, 23–30 |
 | Draupadī | `CH_DRAUPADI`, look DRP_B (no line) | 1.205.11 |
@@ -165,13 +165,13 @@ ACTION [CE 1.206.11–13]: अर्जुन गंगा में उतर�
 
 ACTION [CE 1.206.14–15]: नाग कौरव्य का पूजित भवन। वहाँ भी एक अग्नि अच्छी तरह सँभाली हुई जल रही है। अर्जुन बिना डरे उसमें आहुति देता है; अग्नि संतुष्ट होती है। फिर, जैसे हँसते हुए:
 
-ARJUNA (ARJ_D) [CE 1.206.17]:
+ARJUNA (ARJ_W) [CE 1.206.17]:
 "यह कैसा साहस, भीरु? …तुम कौन हो, किसकी पुत्री?"
 
 ULŪPĪ (ULP_A) [CE 1.206.18–19]:
 "मैं नाग कौरव्य की पुत्री उलूपी हूँ। …तुम्हें स्नान को उतरते देखा, और काम ने मुझे बेसुध कर दिया।"
 
-ARJUNA (ARJ_D) [CE 1.206.21–22]:
+ARJUNA (ARJ_W) [CE 1.206.21–22]:
 "बारह वर्ष का यह ब्रह्मचर्य धर्मराज का आदेश है; मैं अपने वश में नहीं। …मैंने कभी झूठ नहीं बोला।"
 
 ULŪPĪ (ULP_A) [CE 1.206.26, 29]:

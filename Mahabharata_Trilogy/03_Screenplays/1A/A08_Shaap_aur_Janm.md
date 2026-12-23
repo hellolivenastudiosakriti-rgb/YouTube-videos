@@ -68,10 +68,10 @@
 | On screen | ID and look | CE marker |
 |---|---|---|
 | Vaiśaṃpāyana (voice only) | `CH_VAISHAMPAYANA` | Narrates 1.107.9–10, 1.114.1, 1.114.14 |
-| Pāṇḍu | `CH_PANDU`, look PAN_A (A08.1–A08.2, until 1.110.30–31), then PAN_B. Look Bible changed 20 Dec | Five gold-feathered arrows (1.109.6); bark, skin and matted hair, lean (1.110.30–31); like a brahmarṣi (1.111.4); one foot, turning with the sun (1.114.20–21) |
+| Pāṇḍu | `CH_PANDU`, look PAN_C (the hunt, A08.1), PAN_A (A08.2, until 1.110.30–31), then PAN_B. Look Bible changed 20 Dec | Five gold-feathered arrows (1.109.6); bark, skin and matted hair, lean (1.110.30–31); like a brahmarṣi (1.111.4); one foot, turning with the sun (1.114.20–21) |
 | Kiṃdama, the ṛṣi's son in deer form, and his wife | `CR_DEER_KINDAMA`; voice `CH_KINDAMA` (a man's voice from the deer, 1.109.8) | Herd leader, mating (1.109.5); "a muni matchless in tapas" (1.109.26) |
-| Kuntī | `CH_KUNTI`, look KUN_B | Durvāsas's mantra (1.113.32–35); calls Dharma, Vāyu, Śakra (1.114) |
-| Mādrī | `CH_MADRI`, look MDR_A | Thinks of the Aśvins (1.115.16) |
+| Kuntī | `CH_KUNTI`, look KUN_B (A08.2), then KUN_F (in the hills) | Durvāsas's mantra (1.113.32–35); calls Dharma, Vāyu, Śakra (1.114) |
+| Mādrī | `CH_MADRI`, look MDR_A (A08.2), then MDR_B (in the hills) | Thinks of the Aśvins (1.115.16) |
 | Brāhmaṇas who receive Pāṇḍu's jewels | `X_BRAHMIN` | 1.110.36–37 |
 | Pāṇḍu's attendants | `X_SERVANT` | Cry "hā hā", go to Nāgapura (1.110.39–40) |
 | Dhṛtarāṣṭra | `CH_DHRITARASHTRA`, look DHR_A | Grieves for Pāṇḍu (1.110.41); asks about the throne (1.107.26–27) |
@@ -121,7 +121,7 @@ The same rules as A04 (`A04_Pratigya_Bhishma.md`, section 2). In A08 the CE give
 
 SOUND [BRIDGE]: A07 की हवा रुक जाती है। एक पक्षी की आवाज़ बीच में टूटती है।
 
-ACTION [CE 1.109.5]: महावन, जहाँ हिरण और हिंसक पशु घूमते हैं। शाल के विशाल तनों के बीच धुंध, ऊपर बर्फ़ीले शिखर। राजा पांडु (PAN_A) धनुष खींचे खड़े हैं। सामने खुली जगह में हिरणों के झुंड का सरदार, अपनी हिरणी के साथ, मिलन में।
+ACTION [CE 1.109.5]: महावन, जहाँ हिरण और हिंसक पशु घूमते हैं। शाल के विशाल तनों के बीच धुंध, ऊपर बर्फ़ीले शिखर। राजा पांडु (PAN_C) धनुष खींचे खड़े हैं। सामने खुली जगह में हिरणों के झुंड का सरदार, अपनी हिरणी के साथ, मिलन में।
 
 ACTION [CE 1.109.6]: पाँच तीखे, तेज़ बाण, सुनहरे पंखों वाले, छूटते हैं। हिरण और हिरणी, दोनों बिंधते हैं।
 
@@ -133,7 +133,7 @@ ACTION [BRIDGE]: पांडु का चेहरा, जब हिरण क
 
 SOUND [CE 1.109.8]: मृग का विलाप, आदमी की आवाज़ में। शब्द साफ़ नहीं [DESIGN]।
 
-PĀṆḌU (PAN_A) [CE 1.109.12]:
+PĀṆḌU (PAN_C) [CE 1.109.12]:
 "शत्रु का वध और मृग का वध, राजाओं के लिए एक ही रीति है। मोह में मुझे दोष मत दो, मृग।"
 
 KIṂDAMA (CR_DEER_KINDAMA, मनुष्य की आवाज़) [CE 1.109.18]:
@@ -229,7 +229,7 @@ ACTION [CE 1.111.21]: पांडु चिंता में डूब जा
 
 `[AD-14-01, AD-14-02, AD-14-04, AD-14-05] [CE 1.111.22, 26, 36; 1.112.1–2, 5; 1.113.1, 23, 29–31, 33–36, 38–39, 41, 43] EXT. LOC_SHATASHRINGA (a ledge above the clouds) — DUSK · 0:38:40`
 
-ACTION [CE 1.111.22]: एकांत में [DESIGN: बादलों के ऊपर एक चट्टान, शाम की रोशनी]। पांडु अपनी धर्मपत्नी कुंती (KUN_B) से कहते हैं।
+ACTION [CE 1.111.22]: एकांत में [DESIGN: बादलों के ऊपर एक चट्टान, शाम की रोशनी]। पांडु अपनी धर्मपत्नी कुंती (KUN_F) से कहते हैं।
 
 PĀṆḌU (PAN_B) [CE 1.111.26, 36]:
 "शाप से मेरी जनन-शक्ति नष्ट हो गई है… मेरी आज्ञा से, कल्याणी, तप में बढ़े किसी ब्राह्मण से संतान उत्पन्न करो।"
@@ -238,7 +238,7 @@ PĀṆḌU (PAN_B) [CE 1.111.26, 36]:
 
 ACTION [CE 1.112.1]: कुंती अपने पति, कुरुओं में श्रेष्ठ उस वीर राजा, की ओर मुड़ती है।
 
-KUNTĪ (KUN_B) [CE 1.112.2, 5]:
+KUNTĪ (KUN_F) [CE 1.112.2, 5]:
 "धर्मज्ञ, मुझसे ऐसा कभी मत कहो… तुम्हारे सिवा किसी और पुरुष के पास मैं मन से भी नहीं जाऊँगी।"
 
 ACTION [CE 1.113.1]: पांडु, धर्म को जानने वाले, फिर बोलते हैं।
@@ -423,12 +423,12 @@ ACTION [CE 1.114.63]: यह महान आश्चर्य देखकर,
 
 ACTION [CE 1.114.64]: पुत्रों के लोभ में, पांडु फिर कुंती से कहते हैं।
 
-KUNTĪ (KUN_B) [CE 1.114.65]:
+KUNTĪ (KUN_F) [CE 1.114.65]:
 "चौथी संतान… आपत्ति में भी नहीं, ऐसा कहते हैं। उसके बाद स्त्री स्वच्छंद कहलाती है, पाँचवीं पर… कुलटा।"
 
 ACTION [CE 1.115.1]: कुंती के और धृतराष्ट्र के पुत्रों के जन्म के बाद, माद्री एकांत में पांडु से कहती है।
 
-MĀDRĪ (MDR_A) [CE 1.115.4, 6]:
+MĀDRĪ (MDR_B) [CE 1.115.4, 6]:
 "मेरा बड़ा दुःख यह है… बराबरी की होकर भी, मैं निःसंतान हूँ। …तुम स्वयं कुंती से कहो।"
 
 ACTION [CE 1.115.9, 14]: पांडु एकांत में कुंती से कहते हैं: माद्री को, जैसे नाव से, पार लगा दो।

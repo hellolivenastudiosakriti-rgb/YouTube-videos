@@ -1,0 +1,91 @@
+# 06 · Vows, curses, secrets, wounds
+
+What this file is for: an actor must know, in every scene, what the character has already sworn, what the character knows, and what still hurts. A vow from Part 1 is paid in Part 3 with the same word, the same hand, the same look. This file ties the two ends together.
+
+- **PAID AT** gives the CE verse where the vow comes true. Payoffs from Parvas 5–18 are WAR SLOTS: the verse is checked, the whole chapter is read again when the scene is written.
+- **THE PAYOFF REPEATS** = the picture we must bring back.
+
+---
+
+## 1. Vows and promises
+
+| WHO | WHAT IS SWORN | WHERE | PAID AT | THE PAYOFF REPEATS |
+|---|---|---|---|---|
+| Bhīṣma | her son will be king (1.94.79); from today, no wife, no child (1.94.88) | A04, P1C01S18 | all his life; tested by Satyavatī 1.97.13–18, by Ambā, by the war | the wind that stops, the white flowers (P1C01S18 09, 18); every time he refuses, he is that young man for one breath |
+| Bhīṣma | "I will never leave the truth" (1.97.14–18) | A05, P1C02S15 | — | the same window |
+| Kṛṣṇa | he will bear a hundred offences of Śiśupāla (2.40.22) | A30, P1C06S41 | 2.42.21 | the aunt's face in the shadow play |
+| Droṇa | asks the pupils to do "the thing in his heart" when they are trained (1.122.42): all are silent, only Arjuna promises (1.122.43) | A11, P1C03S29 | 1.128: Drupada, tied, before him | the silence of the others, one boy speaking |
+| Droṇa | he will try that no archer in the world is Arjuna's equal (1.123.6) | A12 | Ekalavya's thumb (1.123.35) | the price of the promise |
+| Karṇa | friendship "without end" with Duryodhana (1.126.38–39) | A13, P1C04S06 | he keeps it when Kṛṣṇa offers him the earth (5.139.16–22) | water still running down his face |
+| Drupada | does not sleep over it: a son to kill Droṇa (1.128.16–17; 1.155) | A14, A19 | Droṇa's head (Parva 7) | the flames parting (P1C05S14 05) |
+| Ghaṭotkaca | "I will come when there is work" (1.143.37) | A17 | 3.145; 7.154 | the same bow of the head |
+| the five | whoever enters while a brother sits with her goes to the forest for twelve years (1.204) | A23, P1C05S50 | 1.205 | the closed armoury door |
+| Yudhiṣṭhira | challenged, he does not turn back (2.52.16; 2.53.13) | A31, A32 | 2.67.4: he turns the chariot round | the same words, tired |
+| Bhīma | tear open Duḥśāsana's breast and drink his blood (2.61.44–46; 2.68.21, 29) | A33, A35 | 8.61.5–8; he tells Gāndhārī it did not pass his teeth (11.14.15) | hand grinding on hand (2.61.43) |
+| Bhīma | break THAT thigh with the mace (2.63.14) | A34, P1C07S19 | 9.57.43–45 | the left thigh, shown (2.63.12). In the duel the blow breaks both |
+| Bhīma | his foot on the head (2.68.28) | A35, P1C07S30 | 9.58.4–5, 12: with the left foot | "गौः गौः" of 2.68.19: Bhīma gives it back twice, over Duḥśāsana (8.61.11) and over Duryodhana (9.58.4, 7), in the same rhythm |
+| Arjuna | Karṇa and all who follow him (2.68.32–35) | A35 | 8.67.24 | quiet, almost without anger |
+| Sahadeva | Śakuni with all his family (2.68.39–41) | A35 | 9.27.29 (Ulūka, his son, first), 9.27.55–59 | the great arm raised (2.68.37) |
+| Nakula | the sons of Dhṛtarāṣṭra who spoke those words (2.68.43–45) | A35 | the war | dust on his whole body (2.71.17) |
+| Draupadī | not a vow but a word: their women will come back with loose hair in the fourteenth year (2.71.19–20) | A36, P1C07S32 | the field of women, Parva 11 | loose hair, wet cloth, the same road, walking the other way |
+| Kṛṣṇa | the earth will drink the blood of four (3.13.5); "you will be queen of kings; my word will not be empty" (3.13.116–117) | B05, P2C01S21 | Part 3 | — |
+| Dhṛṣṭadyumna | "I will kill Droṇa; Śikhaṇḍin the grandfather; Bhīma Duryodhana; Arjuna Karṇa" (3.13.118) | B05 | all four | four names, four deaths, in this order in the war |
+| Karṇa | he will not wash his feet until Arjuna is dead (3.243.15; still kept at 8.46.38) | 1B | never paid | dust on his feet in every later scene until his death |
+| Arjuna | a secret vow: death to the one who tells him to give Gāṇḍīva away (8.49.9) | WAR SLOT | 8.49 | nobody on screen may say it earlier, even as a joke |
+
+## 2. Curses and boons
+
+| ON WHOM | BY WHOM | WHERE | COMES TRUE | NOTE |
+|---|---|---|---|---|
+| Pāṇḍu | the sage Kiṃdama as a deer (1.109.25–28) | A07 | 1.116 | the same spring light |
+| Kuntī's mantra | the guest (1.104) | A07 | 1.104; 1.114 | the look of the gods stays the same in every use |
+| Draupadī, in another birth | Śiva: five husbands (1.189.44–49) | A22 | 1.190 | told only to Drupada, in private, by Vyāsa |
+| Duryodhana | Maitreya: Bhīma's mace will break his thigh (3.11.34) | B03 | 9.57.44 | the second time his thigh is named; he scratches the earth with his foot (3.11.29) |
+| Karṇa | a brāhmaṇa: the earth will swallow the wheel (12.2.24) | WAR SLOT | 8.66 | the CE tells it only later: Karṇa to Śalya (8.29.31–39), Nārada (12.2). Do not show or hint at it before Part 3 |
+| Karṇa | Rāma Jāmadagnya: the Brahmāstra will not come at the hour of death (12.3.30–31) | WAR SLOT | 8.66 | Karṇa himself says it first in open court, in Part 2 (5.61.2–4); then to Śalya (8.29.3–7), then Nārada (12.2–12.3). In 1A and 1B nobody speaks of it, not even Karṇa's face |
+| Kṛṣṇa and the Vṛṣṇis | Gāndhārī (11.25.39–42) | WAR SLOT | Parva 16 | he half smiles (11.25.43): he already knows |
+
+## 3. Secrets: who knows, since when
+
+Before every scene ask: does this face know it yet?
+
+| SECRET | WHO KNOWS | SINCE | WHO DOES NOT | IT BREAKS AT |
+|---|---|---|---|---|
+| Karṇa is Kuntī's first son | Kuntī (birth; her spy tells her he lives as the sūta's son, 3.293.14; she sees him at 1.127.22), the Sun, her nurse, Vyāsa, Nārada | 1.104; 1.127 | the Pāṇḍavas, Draupadī, Dhṛtarāṣṭra, Duryodhana, Adhiratha and Rādhā (they only know he was found) | — |
+| — the same | Bhīṣma: from Nārada, Vyāsa and Kṛṣṇa (6.117.9) | the CE does not say when he first heard. In Parts 1–2 his face gives nothing away [DESIGN] | | 6.117 |
+| — the same | Kṛṣṇa | by 5.138 | | he tells Karṇa 5.138.8–11 |
+| — the same | **Karṇa himself: "I know it all" (5.139.2–4)** | the CE does not say since when. At 3.285.9 the Sun says there is a secret he will learn in time: so in 1A and at the armour scene he does NOT know | | 5.139 |
+| — the same | the five brothers | 11.27.6–13 | until the water-offering, never one suspicious look from them, only from Yudhiṣṭhira a fear (1.127.24) | 11.27 |
+| Vyāsa is Satyavatī's son | Satyavatī; she tells Bhīṣma at 1.99.5–12 | before 1.94 | Śaṃtanu is not told on screen | 1.99 |
+| the first attempt on Bhīma | Duryodhana, Karṇa, Śakuni (1.119.42); Yuyutsu warns (1.119.40); the Pāṇḍavas know and keep silent on Vidura's advice (1.119.43) | 1.119 | Dhṛtarāṣṭra is not told on screen | never spoken in court |
+| the lac house | Duryodhana, Dhṛtarāṣṭra in part, Purocana; Vidura; then Yudhiṣṭhira (1.133.18–29), the digger (1.135) | 1.132 | the town, Bhīṣma, Droṇa | 1.192 |
+| the Pāṇḍavas live | Vidura; Kṛṣṇa guesses at the svayaṃvara (1.180–1.181) | 1.137; 1.180 | everybody else | 1.192 |
+| how Bhīṣma can be made to fall | Śikhaṇḍin's story: Bhīṣma knows it (5.189–5.193) | — | in 1A and 1B nobody speaks of it | Parvas 5–6 |
+| Śakuni's skill | everybody; the CE calls it deceit in the narrator's own words (2.54.7 and on) | 2.44 | Yudhiṣṭhira knows and still plays | 2.53 |
+| Virāṭa's guests | the five, Draupadī, Dhaumya | 4.1–4.5 | Virāṭa, Sudeṣṇā, Uttara (until 4.40), the spies | 4.40; 4.64–4.66 |
+
+## 4. Wounds, scars and lost things
+
+| WHO | WHAT | SINCE | STAYS? | WHERE IT SHOWS |
+|---|---|---|---|---|
+| Dhṛtarāṣṭra | blind from birth (1.100) | 1.100 | always | he turns his ear, not his eyes |
+| Gāndhārī | blindfold by her own will (1.103.13) | 1.103 | always | she counts steps |
+| Pāṇḍu | pale from birth (1.100) | 1.100 | always | |
+| Bhīma | snake bites (1.119.36) | 1.119 | no scar told | |
+| Ekalavya | the right thumb (1.123.35–37) | 1.123 | always | at the Rājasūya he brings sandals (2.49.8): show the hand |
+| Arjuna | **two great bow-scars on his forearms** (4.2.21) | since the school | always | they are the reason for the conch bangles. In all his looks from the end of the school on, unless a sleeve, bangles or armour cover them |
+| Drupada | half a kingdom (1.128.14–18) | 1.128 | until the war | thin and joyless after it (1.128.15) |
+| Draupadī | the pulled hair, the blood on her cloth | 2.60 | in her word, until the end | `01` §2 |
+| Yudhiṣṭhira | a die in the face: blood from the nose (4.63.44–47) | 4.63 | no scar told | |
+| Karṇa | armour and earrings cut off | 3.294.35–38 | **no scar** (3.294.31–32) | smooth skin, a little too bare: that is the memory |
+| Karṇa | shot through by Arjuna (4.49; 4.55) | 4.55 | — | bandage in the next court scene [DESIGN] |
+| Jayadratha | head shaved in five tufts (3.256.9) | 3.256 | until it grows | covered by a helmet later |
+| Aśvatthāman | the jewel (10.16) | 10.16 | always | an open wound under a cloth |
+| Duryodhana | both thighs (9.57.44) | 9.57 | until death | |
+
+## 5. Debts and gifts that must be remembered
+
+- **Karṇa's head, wet with the consecration and then with his father's tears** (1.127.2–4): whenever Karṇa is offered a crown, his hand goes to his hair. [DESIGN]
+- **Khāṇḍava:** Maya's life (1.219.35–39) pays for the hall; Takṣaka's lost wife (1.218.4–11) pays with the serpent arrow and the snake sacrifice.
+- **The wet clothes in Maya's hall** (2.43) are in Duryodhana's mind in every scene until 2.60.
+- **"The boat"** (2.64.3): Karṇa himself says that she carried them ashore. In Part 3 he remembers it. [DESIGN]

@@ -60,7 +60,7 @@ Jab characters banenge, tab Captain dekhenge ki looks kaise ban rahe hain.
 |---|---|---|
 | Satyavatī | `CH_SATYAVATI`, look SVT_B (rājamātā) | Brought into Śaṃtanu's house (1.95.1); her counsel at each step (1.95.5; 1.96.1, 4, 46, 59) |
 | Śaṃtanu | `CH_SHANTANU`, look SHN_B | Dies before Vicitravīrya is grown (1.95.4) |
-| Bhīṣma | `CH_BHISHMA`, look BHS_A, then BHS_B (regent) from A05.2 | In armour (*varmabhṛt*), alone, one chariot (1.96.4); a voice like a thundercloud (1.96.7); "like a smokeless fire" (1.96.28); unwounded (1.96.43) |
+| Bhīṣma | `CH_BHISHMA`, look BHS_A, then BHS_B (regent) from A05.2; BHS_F (armoured) from the road to Kāśī to the way home (A05.3–A05.5) | In armour (*varmabhṛt*), alone, one chariot (1.96.4); a voice like a thundercloud (1.96.7); "like a smokeless fire" (1.96.28); unwounded (1.96.43) |
 | Citrāṅgada | `CH_CHITRANGADA_KURU`, look CKR_A | A hero above men in valour (1.95.2); scorns every king (1.95.6); "with a wondrous bow and arrows" (*vicitraśarakārmukam*, 1.95.10). CKR_A now carries the bow (Look Bible, 20 Dec) |
 | The gandharva Citrāṅgada | `CH_GANDHARVA_CHITRANGADA`, look GCH_A | A mighty gandharva king of the same name (1.95.7); superior in māyā (1.95.9); goes to heaven (1.95.10). The CE gives no look. The Look Bible already bars wings and glow (its NEVER column) |
 | Vicitravīrya | `CH_VICHITRAVIRYA`: look VCV_Y (boy, at the crowning), then VCV_A | A boy not yet grown (1.95.12); later like the Aśvins in form, strong as a god (1.96.56); consumption (1.96.57) |
@@ -167,7 +167,7 @@ ACTION [CE 1.96.2]: विचित्रवीर्य (VCV_A) अब यु�
 VAIŚAṂPĀYANA (V.O.) [CE 1.96.3]:
 "तब भीष्म ने सुना कि काशी के राजा की तीन कन्याएँ, अप्सराओं जैसी, एक साथ स्वयंवर में अपना वर चुनेंगी।"
 
-ACTION [CE 1.96.4]: माता की अनुमति लेकर, कवच पहने, रथियों में श्रेष्ठ भीष्म एक ही रथ से वाराणसी नगरी की ओर चल पड़ते हैं।
+ACTION [CE 1.96.4]: माता की अनुमति लेकर, कवच पहने, रथियों में श्रेष्ठ भीष्म (BHS_F) एक ही रथ से वाराणसी नगरी की ओर चल पड़ते हैं।
 
 ACTION [BRIDGE]: सत्यवती और भीष्म आमने-सामने। सत्यवती सिर हिलाती हैं। फिर खुली सड़क पर एक अकेला रथ।
 
@@ -183,7 +183,7 @@ SOUND: नाम पुकारती आवाज़ें, एक के ब�
 
 ACTION [CE 1.96.7]: कन्याओं को रथ पर चढ़ाकर, प्रहार करने वालों में श्रेष्ठ भीष्म, बादल जैसी गरजती आवाज़ में राजाओं से कहते हैं।
 
-BHĪṢMA (BHS_B) [CE 1.96.8, 11–12]:
+BHĪṢMA (BHS_F) [CE 1.96.8, 11–12]:
 "बुद्धिमानों ने कहा है: गुणवानों को बुलाकर… कन्या का दान।
 …क्षत्रिय स्वयंवर की प्रशंसा करते हैं, उसमें जाते हैं।
 पर धर्म के वक्ता कहते हैं… बल से मथकर हरी गई कन्या श्रेष्ठ है।
@@ -259,10 +259,10 @@ ACTION [CE 1.96.34]: शाल्व की फुर्ती देखकर �
 
 ACTION [CE 1.96.35]: क्षत्रियों के वे शब्द सुनकर, शत्रुओं के नगर जीतने वाले भीष्म क्रोध में बोलते हैं।
 
-BHĪṢMA (BHS_B) [CE 1.96.35]:
+BHĪṢMA (BHS_F) [CE 1.96.35]:
 "ठहर! ठहर!"
 
-BHĪṢMA (BHS_B, to his charioteer) [CE 1.96.36]:
+BHĪṢMA (BHS_F, to his charioteer) [CE 1.96.36]:
 "वहाँ चलो, जहाँ यह राजा है… आज मैं इसे मारूँगा, जैसे पक्षिराज साँप को।"
 
 ACTION [CE 1.96.37]: तब कौरव ठीक से वारुण अस्त्र का संधान करते हैं, और उससे शाल्वराज के चारों घोड़ों को कुचल देते हैं।

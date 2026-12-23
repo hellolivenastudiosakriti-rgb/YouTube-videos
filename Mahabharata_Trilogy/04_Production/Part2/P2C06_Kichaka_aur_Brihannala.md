@@ -150,7 +150,7 @@
 
 ## P2C06S06 · INT. HASTINAPURA — THE SPIES RETURN · ⏱ 1:00
 - **LOC:** LOC_HASTINAPURA_COURT (day)
-- **CAST:** DUR_D, KRN_C, SHK_B, BHS_C, SSM_A, X_COURTIER
+- **CAST:** DUR_D, KRN_D, SHK_B, BHS_C, SSM_A, X_COURTIER
 - **CE:** 4.24–4.29 (no trace, not even at Dvārakā 4.24.13–16; Kīcaka slain by invisible gandharvas 4.24.18–20; Duryodhana's clock 4.25.3–6; Suśarman's plan 4.29.2–11; the two-pronged raid 4.29.25–28)
 - **HOOK:** Duryodhana ke paas bas kuch hi din bache hain — aur Matsya ka sabse bada yoddha raaton-raat mar gaya hai.
 - **MUSIC:** MUS_P2C06_F
@@ -159,7 +159,7 @@
 |---|---|---|---|---|---|---|---|
 | 01 | 8 | ING | X_COURTIER, DUR_D | MS — dusty spies report | — | L01 | — |
 | 02 | 8×2 | F2V | DUR_D | MCU | — | L02 | — |
-| 03 | 8 | ING | SSM_A, DUR_D, KRN_C | MS | the plan | L03 | — |
+| 03 | 8 | ING | SSM_A, DUR_D, KRN_D | MS | the plan | L03 | — |
 
 **DIALOGUE**
 - L01 · X_COURTIER · VOX_U40 · [low] बहुत खोजा, राजन् — पर्वतों पर, नगरों में, द्वारका तक। पांडवों का कोई पता नहीं। …पर एक शुभ समाचार है — जिस सूत कीचक ने त्रिगर्तों को कुचला था, उसे रात में अदृश्य गंधर्वों ने मार डाला, भाइयों समेत। {CE 4.24.13–20}
@@ -248,7 +248,7 @@
 
 ## P2C06S10 · EXT. THE ŚAMĪ TREE — "DAS NAAM" · ⏱ 2:45
 - **LOC:** LOC_SHAMI_CREMATION (day)
-- **CAST:** UTR_A, ARJ_G, ARJ_H, CR_APE_BANNER
+- **CAST:** UTR_A, ARJ_G, ARJ_X, CR_APE_BANNER
 - **CE:** 4.38–4.41 (the "corpse" 4.38.9–12; "whose bow" 4.38.20; "where are the Pārthas" 4.39.1–4; identities 4.39.5–6; ten names 4.39.7–8; the vow 4.40.10–13; bangles, white cloth, Gāṇḍīva's roar 4.40.23–27; the ape banner 4.41.2–3)
 - **HOOK:** Ek kinnar ki chudiyan utarti hain — aur das naam hathode ki tarah girte hain.
 - **MUSIC:** MUS_P2C06_H (THM_ARJUNA, ten names like hammer-blows)
@@ -264,7 +264,7 @@
 | 06 | 8×2 | F2V | ARJ_G | MCU — the woman's softness falling away, name by name | — | L06 | MUS hammer-blows |
 | 07 | 8 | F2V | UTR_A, ARJ_G | two-shot | — | L07–L08 | — |
 | 08 | 8 | F2V | ARJ_G | insert — bangles slide off; arm-guards strapped on | — | — | bangles falling |
-| 09 | 8 | F2V | ARJ_H | MS — curly black hair tied up in white cloth; he strings Gāṇḍīva and draws it | — | — | SFX_GANDIVA_TWANG |
+| 09 | 8 | F2V | ARJ_X | MS — curly black hair tied up in white cloth; he strings Gāṇḍīva and draws it | — | — | SFX_GANDIVA_TWANG |
 | 10 | 6 | T2V | — | wide — the earth jolts, wind howls, birds wheel, great trees shake | — | — | SFX_EARTH_TREMOR |
 | 11 | 6 | F2V | CR_APE_BANNER | low angle — Uttara's lion standard comes down; the golden ape banner goes up | — | — | — |
 
@@ -282,7 +282,7 @@
 
 ## P2C06S11 · EXT. THE KURU CAMP — BHĪṢMA COUNTS · ⏱ 1:30
 - **LOC:** LOC_VIRATA_PLAINS (day)
-- **CAST:** DUR_D, BHS_D, DRO_D, KRP_B, KRN_C, ASW_B, CR_APE_BANNER
+- **CAST:** DUR_D, BHS_V, DRO_D, KRP_B, KRN_E, ASW_B, CR_APE_BANNER
 - **CE:** 4.42–4.48 (Duryodhana 4.42.3–5; the count 4.47.3–4; "they would choose death over a lie" 4.47.5, 4.47.9; the salute arrows 4.48.3–7)
 - **HOOK:** "Terah varsh poore nahi hue!" — "Ho chuke. Paanch maas aur baarah raatein upar." Phir do baan guru ke charnon mein aa girte hain.
 - **MUSIC:** —
@@ -291,22 +291,22 @@
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
 | 01 | 8 | F2V | DUR_D | MCU, triumphant | — | L01 | — |
-| 02 | 8×2 | F2V | BHS_D | MCU — counting on his fingers, calm | — | L02–L03 | — |
-| 03 | 6 | ING | DRO_D, KRP_B, KRN_C, ASW_B | MS — they listen; far off, a banner-top with an ape | — | — | distant twang |
+| 02 | 8×2 | F2V | BHS_V | MCU — counting on his fingers, calm | — | L02–L03 | — |
+| 03 | 6 | ING | DRO_D, KRP_B, KRN_E, ASW_B | MS — they listen; far off, a banner-top with an ape | — | — | distant twang |
 | 04 | 6 | F2V | DRO_D | insert — two arrows thud into the earth at Droṇa's feet; two more hiss past his ears | — | — | SFX_ARROW_WHISTLE |
 | 05 | 8 | F2V | DRO_D | MCU — moved | — | L04 | — |
 
 **DIALOGUE**
 - L01 · DUR_D · VOX_10 · [triumphant] शर्त थी — बारह वर्ष वन, और तेरहवाँ अज्ञात। उनका तेरहवाँ वर्ष अभी पूरा नहीं हुआ — और बीभत्सु सामने आ गया! तो पांडव फिर बारह वर्ष वन में रहेंगे! {CE 4.42.3–5}
-- L02 · BHS_D · VOX_01 · [calm] नक्षत्रों की गति से हर पाँचवें वर्ष दो मास अधिक आते हैं। तेरह वर्षों पर पाँच मास और बारह रातें अधिक बीत चुकी हैं — ऐसा मेरा मत है। {CE 4.47.3–4}
-- L03 · BHS_D · VOX_01 · जो-जो उन्होंने प्रतिज्ञा की, सब ठीक-ठीक निभाया। यह निश्चित जानकर ही बीभत्सु आया है। पार्थ झूठ के बदले मृत्यु चुन लेंगे। {CE 4.47.5, 4.47.9}
+- L02 · BHS_V · VOX_01 · [calm] नक्षत्रों की गति से हर पाँचवें वर्ष दो मास अधिक आते हैं। तेरह वर्षों पर पाँच मास और बारह रातें अधिक बीत चुकी हैं — ऐसा मेरा मत है। {CE 4.47.3–4}
+- L03 · BHS_V · VOX_01 · जो-जो उन्होंने प्रतिज्ञा की, सब ठीक-ठीक निभाया। यह निश्चित जानकर ही बीभत्सु आया है। पार्थ झूठ के बदले मृत्यु चुन लेंगे। {CE 4.47.5, 4.47.9}
 - L04 · DRO_D · VOX_14 · [quietly] वह पार्थ का ध्वज है — और वह वानर गरज रहा है। देखो — ये दो बाण मेरे चरणों में आ गिरे, और दो कानों को छूकर निकल गए। वनवास काटकर पार्थ मुझे प्रणाम कर रहा है — कानों में कुशल पूछ रहा है। {CE 4.48.4–7}
 
 ---
 
 ## P2C06S12 · EXT. NORTHERN PLAIN — ONE CHARIOT AGAINST ALL — ELEVATION #5 · ⏱ 3:30
 - **LOC:** LOC_VIRATA_PLAINS (day)
-- **CAST:** ARJ_H, UTR_A, KRN_C, DRO_D, ASW_B, KRP_B, BHS_D, DUR_D, CR_APE_BANNER, X_SOLDIER_KURU
+- **CAST:** ARJ_X, UTR_A, KRN_E, DRO_D, ASW_B, KRP_B, BHS_V, DUR_D, CR_APE_BANNER, X_SOLDIER_KURU
 - **CE:** 4.49–4.60 (Karṇa leaves the field 4.49.22–23; Droṇa 4.53.15–18; the sabhā debt 4.55.1–5, 4.55.7–8, 4.55.13; Karṇa struck through the chest 4.55.23–25; Bhīṣma carried off senseless 4.59.44; Duryodhana 4.60.15–19)
 - **HOOK:** Sabha ka hisaab — Karṇa se, isi maidan mein.
 - **MUSIC:** MUS_P2C06_I (THM_WAR with THM_ARJUNA on top)
@@ -315,28 +315,28 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | F2V | ARJ_H, UTR_A | MS — Devadatta; the boy clings to the rail | — | — | SFX_CONCH_DEVADATTA |
-| 02 | 8 | ING | ARJ_H, KRN_C | STY_ACTION — first clash; Karṇa pierced on arms, thighs, brow and neck — he wheels away | — | — | SFX_ARROW_VOLLEY |
-| 03 | 8 | F2V | ARJ_H, DRO_D | two-shot, chariot to chariot — Arjuna bows | — | L01 | — |
-| 04 | 8 | ING | ARJ_H, DRO_D | STY_ACTION — Droṇa looses twenty-odd arrows; Arjuna cuts every one in the air | — | — | SFX_ARROW_HIT_BRONZE |
-| 05 | 8 | ING | ARJ_H, ASW_B, KRP_B | STY_ACTION — beaten back | — | — | — |
-| 06 | 8×2 | F2V | ARJ_H, KRN_C | the return — two-shot, chariots circling | the sabhā debt | L02–L04 | — |
-| 07 | 8 | ING | ARJ_H, KRN_C | STY_ACTION — horses down; an arrow through the armour into the chest; Karṇa blacks out and is driven north | — | — | SFX_ARROW_HIT_FLESH |
-| 08 | 8×2 | ING | ARJ_H, BHS_D | a long, respectful, terrifying exchange — Bhīṣma falls senseless; his charioteer carries him out | — | — | — |
-| 09 | 8 | F2V | ARJ_H, DUR_D | MS — Duryodhana, pierced, spitting blood, runs; Arjuna's roar turns him | — | L05 | — |
+| 01 | 8 | F2V | ARJ_X, UTR_A | MS — Devadatta; the boy clings to the rail | — | — | SFX_CONCH_DEVADATTA |
+| 02 | 8 | ING | ARJ_X, KRN_E | STY_ACTION — first clash; Karṇa pierced on arms, thighs, brow and neck — he wheels away | — | — | SFX_ARROW_VOLLEY |
+| 03 | 8 | F2V | ARJ_X, DRO_D | two-shot, chariot to chariot — Arjuna bows | — | L01 | — |
+| 04 | 8 | ING | ARJ_X, DRO_D | STY_ACTION — Droṇa looses twenty-odd arrows; Arjuna cuts every one in the air | — | — | SFX_ARROW_HIT_BRONZE |
+| 05 | 8 | ING | ARJ_X, ASW_B, KRP_B | STY_ACTION — beaten back | — | — | — |
+| 06 | 8×2 | F2V | ARJ_X, KRN_E | the return — two-shot, chariots circling | the sabhā debt | L02–L04 | — |
+| 07 | 8 | ING | ARJ_X, KRN_E | STY_ACTION — horses down; an arrow through the armour into the chest; Karṇa blacks out and is driven north | — | — | SFX_ARROW_HIT_FLESH |
+| 08 | 8×2 | ING | ARJ_X, BHS_V | a long, respectful, terrifying exchange — Bhīṣma falls senseless; his charioteer carries him out | — | — | — |
+| 09 | 8 | F2V | ARJ_X, DUR_D | MS — Duryodhana, pierced, spitting blood, runs; Arjuna's roar turns him | — | L05 | — |
 
 **DIALOGUE**
-- L01 · ARJ_H · VOX_07 · [gently, bowing] हम वन में रहकर ऋण चुकाने आए हैं — आप हम पर क्रोध न करें, गुरुदेव। आप पहले प्रहार करें — उसके बाद ही मैं करूँगा। {CE 4.53.16–17}
-- L02 · ARJ_H · VOX_07 · [cold] कर्ण — सभा के बीच तुमने बहुत डींग मारी थी, "युद्ध में मेरे बराबर कोई नहीं।" वह घड़ी आ गई है। उस दिन सभा में दुष्टों के हाथों पांचाली को सताई जाती तुमने देखी थी — आज उसका फल भोगो। {CE 4.55.1, 4.55.4}
-- L03 · KRN_C · VOX_09 · [proud] जो वाणी से कहते हो, पार्थ, वह कर्म से करो। जो तुमने पहले सहा — वह असमर्थ होकर सहा। {CE 4.55.7–8}
-- L04 · ARJ_H · VOX_07 · [quiet, terrible] अभी-अभी तो तुम मेरे सामने से भागे थे, राधेय — इसीलिए जीवित हो। तुम्हारा छोटा भाई मारा गया। भाई को मरवाकर, रण का मुहाना छोड़कर — तुम्हारे सिवा कौन ऐसे बोलता? {CE 4.55.13–14}
-- L05 · ARJ_H · VOX_07 · [taunting, roaring] यश छोड़कर पीठ दिखाते हो? लौटो, मुँह दिखाओ — राजाओं का आचरण याद करो! तुम्हारा "दुर्योधन" नाम व्यर्थ है — रण छोड़कर भागने वाले में दुर्योधनता कहाँ? {CE 4.60.16–18}
+- L01 · ARJ_X · VOX_07 · [gently, bowing] हम वन में रहकर ऋण चुकाने आए हैं — आप हम पर क्रोध न करें, गुरुदेव। आप पहले प्रहार करें — उसके बाद ही मैं करूँगा। {CE 4.53.16–17}
+- L02 · ARJ_X · VOX_07 · [cold] कर्ण — सभा के बीच तुमने बहुत डींग मारी थी, "युद्ध में मेरे बराबर कोई नहीं।" वह घड़ी आ गई है। उस दिन सभा में दुष्टों के हाथों पांचाली को सताई जाती तुमने देखी थी — आज उसका फल भोगो। {CE 4.55.1, 4.55.4}
+- L03 · KRN_E · VOX_09 · [proud] जो वाणी से कहते हो, पार्थ, वह कर्म से करो। जो तुमने पहले सहा — वह असमर्थ होकर सहा। {CE 4.55.7–8}
+- L04 · ARJ_X · VOX_07 · [quiet, terrible] अभी-अभी तो तुम मेरे सामने से भागे थे, राधेय — इसीलिए जीवित हो। तुम्हारा छोटा भाई मारा गया। भाई को मरवाकर, रण का मुहाना छोड़कर — तुम्हारे सिवा कौन ऐसे बोलता? {CE 4.55.13–14}
+- L05 · ARJ_X · VOX_07 · [taunting, roaring] यश छोड़कर पीठ दिखाते हो? लौटो, मुँह दिखाओ — राजाओं का आचरण याद करो! तुम्हारा "दुर्योधन" नाम व्यर्थ है — रण छोड़कर भागने वाले में दुर्योधनता कहाँ? {CE 4.60.16–18}
 
 ---
 
 ## P2C06S13 · EXT. NORTHERN PLAIN — SAMMOHANA AND THE DOLLS' CLOTHS · ⏱ 2:00
 - **LOC:** LOC_VIRATA_PLAINS (day)
-- **CAST:** ARJ_H, UTR_A, BHS_D, DRO_D, KRP_B, KRN_C, ASW_B, DUR_D, X_SOLDIER_KURU
+- **CAST:** ARJ_X, UTR_A, BHS_V, DRO_D, KRP_B, KRN_E, ASW_B, DUR_D, X_SOLDIER_KURU
 - **CE:** 4.61 (sammohana and the conch 4.61.8–11; the cloths 4.61.12–14; Uttara 4.61.15; Bhīṣma's horses 4.61.17–18; "bind him" — "where was your valour" 4.61.20–22; Arjuna honours his gurus 4.61.25)
 - **HOOK:** Ek ladka soye hue mahayoddhaon ke beech se kapde utha raha hai — par Bhīṣma soye nahi hain.
 - **MUSIC:** MUS_P2C06_J (eerie-comic hush)
@@ -344,19 +344,19 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | F2V | ARJ_H | MCU — the sound-weapon, then the great conch | — | — | SFX_SAMMOHANA, SFX_CONCH_DEVADATTA |
-| 02 | 8 | ING | X_SOLDIER_KURU, DRO_D, KRN_C, DUR_D | wide — the whole host drops its bows, senseless, faces slack | — | — | weapons dropping |
-| 03 | 8×2 | F2V | ARJ_H, UTR_A | two-shot | — | L01 | — |
-| 04 | 8×2 | ING | UTR_A, DRO_D, KRP_B, KRN_C, ASW_B, DUR_D | tiptoeing among sleeping legends, pulling cloths — comic, eerie, unforgettable | — | — | breathing |
-| 05 | 8 | F2V | BHS_D | CU — his eyes are open; as the chariot passes he looses arrows | — | — | SFX_ARROW_VOLLEY |
-| 06 | 8 | ING | ARJ_H, BHS_D | STY_ACTION — Arjuna kills Bhīṣma's horses, ten arrows in his side, and breaks free "like the sun out of Rāhu" | — | — | — |
-| 07 | 8×2 | F2V | DUR_D, BHS_D | two-shot — Duryodhana comes to; Bhīṣma laughs | — | L02–L03 | — |
-| 08 | 8 | F2V | ARJ_H | MS — from a distance he follows them a moment, honouring his gurus | — | — | MUS resolve |
+| 01 | 8 | F2V | ARJ_X | MCU — the sound-weapon, then the great conch | — | — | SFX_SAMMOHANA, SFX_CONCH_DEVADATTA |
+| 02 | 8 | ING | X_SOLDIER_KURU, DRO_D, KRN_E, DUR_D | wide — the whole host drops its bows, senseless, faces slack | — | — | weapons dropping |
+| 03 | 8×2 | F2V | ARJ_X, UTR_A | two-shot | — | L01 | — |
+| 04 | 8×2 | ING | UTR_A, DRO_D, KRP_B, KRN_E, ASW_B, DUR_D | tiptoeing among sleeping legends, pulling cloths — comic, eerie, unforgettable | — | — | breathing |
+| 05 | 8 | F2V | BHS_V | CU — his eyes are open; as the chariot passes he looses arrows | — | — | SFX_ARROW_VOLLEY |
+| 06 | 8 | ING | ARJ_X, BHS_V | STY_ACTION — Arjuna kills Bhīṣma's horses, ten arrows in his side, and breaks free "like the sun out of Rāhu" | — | — | — |
+| 07 | 8×2 | F2V | DUR_D, BHS_V | two-shot — Duryodhana comes to; Bhīṣma laughs | — | L02–L03 | — |
+| 08 | 8 | F2V | ARJ_X | MS — from a distance he follows them a moment, honouring his gurus | — | — | MUS resolve |
 
 **DIALOGUE**
-- L01 · ARJ_H · VOX_07 · उतरो — जब तक ये अचेत हैं, बीच से निकल जाओ। आचार्य और कृप के उजले सफ़ेद वस्त्र, कर्ण का सुंदर पीला, अश्वत्थामा और दुर्योधन के नीले — ले आओ। पितामह को सचेत ही मानो — वे मेरे अस्त्र का प्रतिकार जानते हैं। उनके घोड़े अपनी बाईं ओर रखना। {CE 4.61.12–14}
+- L01 · ARJ_X · VOX_07 · उतरो — जब तक ये अचेत हैं, बीच से निकल जाओ। आचार्य और कृप के उजले सफ़ेद वस्त्र, कर्ण का सुंदर पीला, अश्वत्थामा और दुर्योधन के नीले — ले आओ। पितामह को सचेत ही मानो — वे मेरे अस्त्र का प्रतिकार जानते हैं। उनके घोड़े अपनी बाईं ओर रखना। {CE 4.61.12–14}
 - L02 · DUR_D · VOX_10 · [groggy, furious] यह आपसे छूट कैसे गया? बाँधो उसे — भागने न पाए! {CE 4.61.20}
-- L03 · BHS_D · VOX_01 · [laughing] तब तुम्हारी बुद्धि कहाँ गई थी, कहाँ था पराक्रम — जब धनुष-बाण छोड़कर शांत खड़े थे? बीभत्सु क्रूरता नहीं कर सकता — उसका मन पाप में नहीं लगता। तीनों लोकों के लिए भी वह अपना धर्म नहीं छोड़ेगा — इसीलिए इस रण में तुम सब मारे नहीं गए। लौट चलो, कुरुवीर — पार्थ गायें लेकर लौट जाए। {CE 4.61.20–22}
+- L03 · BHS_V · VOX_01 · [laughing] तब तुम्हारी बुद्धि कहाँ गई थी, कहाँ था पराक्रम — जब धनुष-बाण छोड़कर शांत खड़े थे? बीभत्सु क्रूरता नहीं कर सकता — उसका मन पाप में नहीं लगता। तीनों लोकों के लिए भी वह अपना धर्म नहीं छोड़ेगा — इसीलिए इस रण में तुम सब मारे नहीं गए। लौट चलो, कुरुवीर — पार्थ गायें लेकर लौट जाए। {CE 4.61.20–22}
 
 ---
 

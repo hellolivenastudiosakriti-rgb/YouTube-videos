@@ -138,7 +138,7 @@
 | 06 | 5×2 | F2V | GNG_A | MCU to CU | (1.92.12, 14) | L05 | river swells once |
 | 07 | 3 | ING | PRT_A, X_PRATIPA_QUEEN, X_NEWBORN | dissolve | (1.92.16–18) she is gone; the old king and queen at their tapas; in old age a son, Śaṃtanu | — | — |
 | 08 | 7×2 | F2V | PRT_A, SHN_Y | two-shot, the same bank, years on | (1.92.20–22) the father's charge to the grown son | L06 | — |
-| 09 | 3 | ING | PRT_A, SHN_Y | wide | (1.92.23) he crowns his son and walks away into the forest | — | — |
+| 09 | 3 | ING | PRT_A, SHN_Y | wide | (1.92.23) he sets his own gold diadem on his son's head and walks away into the forest | — | — |
 
 **DIALOGUE**
 - L01 · PRT_A · VOX_U58 · [gentle, old] कल्याणी, तुम्हारा क्या प्रिय करूँ? {CE 1.92.4}
@@ -325,7 +325,7 @@
 |---|---|---|---|---|---|---|---|
 | 01 | 4 | F2V | SHN_B | wide, wet sand, a shrunken stream | (1.94.21) after shooting a deer he follows the bank and sees how little water there is | — | a thin trickle |
 | 02 | 5 | F2V | SHN_B | tracking upstream, bow in hand; his thought is heard | (1.94.22) | L01 | SFX_ARROW_DAM, far |
-| 03 | 4 | F2V | BHS_A | from behind, against the light | (1.94.23) looking for the cause, he sees a tall young man; arrow after arrow | — | SFX_ARROW_DAM |
+| 03 | 4 | F2V | BHS_A | from behind, against the light | (1.94.23) looking for the cause, he sees a tall young man with a great composite bow; arrow after arrow | — | SFX_ARROW_DAM |
 | 04 | 8 | ING | BHS_A | the reveal, bank to bank, 120 fps | (1.94.24) sharp arrows cover the whole Gaṅgā, the water standing behind them; he works a divine weapon like Indra | — | SFX_TIMBER_GROAN |
 | 05 | 5×2 | F2V | BHS_A | the back, then the face, golden backlight and spray; name card: देवव्रत · गांगेय | [BRIDGE] | — | MUS_P1C01_F at full |
 | 06 | 4 | F2V | SHN_B | CU | (1.94.25–26) amazed; he saw his son once, at birth, and does not know him | — | — |
