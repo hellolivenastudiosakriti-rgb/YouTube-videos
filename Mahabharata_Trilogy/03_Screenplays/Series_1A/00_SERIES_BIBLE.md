@@ -127,6 +127,14 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | DHT_A | CH_DHATREYIKA | The nurse's daughter, mother of the eleven (1.98.25) | ~22, later ~38 | brown cotton, no jewels, a lamp in her hands; the CE gives her no name | S10 |
 | MDV_A | CH_MANDAVYA | Māṇḍavya under the vow of silence (1.101.2–3) | ~50 | arms raised for years, long matted hair, bark cloth, a bird's nest on one forearm [DESIGN] | S10 |
 | MDV_B | CH_MANDAVYA | Aṇī-Māṇḍavya (1.101.21) | ~60 | the same man, very upright, a slow walk, a white shawl from the neck to the ground | S10 |
+| VYT_A | CH_VYUSHITASHVA | King Vyuṣitāśva of Pūru's line (1.112.7) | ~35 | bright as the sun at winter's end (1.112.10), the strength of ten elephants (1.112.12); gold and white, a wide laugh [DESIGN] | S11 |
+| VYT_B | CH_VYUSHITASHVA | Vyuṣitāśva in his last illness (1.112.16–17) | ~37 | the same man, thin, grey-lipped, a shawl in summer | S11 |
+| BHK_A | CH_BHADRA_KAKSHIVATI | Bhadrā Kākṣīvatī, his queen (1.112.15) | ~26 | beauty without an equal on earth (1.112.15); deep blue silk, small pearls, eyes that laugh first [DESIGN] | S11 |
+| BHK_B | CH_BHADRA_KAKSHIVATI | Bhadrā in mourning (1.112.18) | ~28 | white cotton, loose hair, no jewel | S11 |
+| SDV_A | CH_SHARADVAT | Śaradvat Gautama, born with arrows (1.120.2) | ~30, later ~42 | matted hair, black deerskin (1.120.15), a bow on his shoulder; in film A11 only a shadow puppet | S11 |
+| JLP_A | CH_JALAPADI | Jālapadī, the divine maiden (1.120.6) | ageless, ~22 | one long sea-blue garment (1.120.8), water in her hair; in film A11 only a shadow puppet | S11 |
+| KRP_Y | CH_KRIPA | Kṛpa as a boy in Śaṃtanu's house (1.120.18) | ~10 | plain white cotton, a serious chin, a bow too big for him | S11 |
+| KPI_Y | CH_KRIPI | Kṛpī as a girl, his twin (1.120.18) | ~10 | plain white cotton, two braids, the same chin | S11 |
 
 ## 3. New places
 
@@ -173,6 +181,8 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | LOC_GANGA_DRIFT | The Gaṅgā, down through many countries (1.98.20) | seen from high above: bathing steps, towns, elephants, rain, night | S10 |
 | LOC_BALI_CITY | King Bali's city on the river (1.98.21) | broad stone steps, a green palace, a small clean house behind it where eleven boys read | S10 |
 | LOC_STAKE_FIELD | The place of the stake (1.101.11–20) | a bare rise outside a city, wide sky, one tall line against it; always seen from far away | S10 |
+| LOC_VYUSHITASHVA_CITY | The city of Vyuṣitāśva (1.112.8–17) | sun-yellow stone, open courts for the great sacrifices, one small lamp-lit room at the top | S11 |
+| LOC_REED_BANK | The clump of reeds in the forest (1.120.12–14) | a slow stream, tall silver-green reeds, wind | S11 |
 
 ## 4. New extras and creatures
 
@@ -210,6 +220,7 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | X_THIEVES | Robbers with stolen goods (1.101.4): four men, dusty, out of breath; in film A06 as shadow puppets | S10 |
 | X_GUARDS | The king's guards (1.101.4–12): spears, leather caps, a hurry that does not think; in film A06 as shadow puppets | S10 |
 | CR_NIGHT_BIRDS | The ṛṣis who come by night as birds (1.101.15): grey owls and herons with human stillness; for one breath, faces | S10 |
+| X_SHALVA_MADRA | Bhadrā's seven sons, three Śālvas and four Madras (1.112.33): boys of 2 to 9 with their father's laugh [DESIGN] | S11 |
 
 ## 5. The episodes
 
@@ -227,3 +238,4 @@ Built from `src/` by `tools/build_series.py`. The verse range is every verse of 
 | S08 | शकुंतला और भरत | 1.62–1.70 | 45:55 |
 | S09 | ययाति | 1.71–1.90 | 85:55 |
 | S10 | लंबा अंधकार, लंबी दृष्टि | 1.98, 1.101 | 16:25 |
+| S11 | भद्रा और कृप | 1.112.6–33, 1.120 | 13:55 |
