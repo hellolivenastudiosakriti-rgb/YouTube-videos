@@ -86,6 +86,17 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | GRK_A | CH_GIRIKA | Girikā, daughter of the mountain and the river (1.57.35) | ~20 | grey-green silk, river pearls, very still eyes [DESIGN] | S07 |
 | ADR_A | CH_ADRIKA | Adrikā, the apsaras cursed to be a fish (1.57.47) | ageless | freed: silver silk that moves like fins, light on wet hair [DESIGN] | S07 |
 | MHI_A | CH_PRITHVI | The Earth, "sick with her load" (1.58.37) | ageless | tall, wheat-brown skin, green silk, cracked feet, the walk of a great elephant (1.58.11) [DESIGN] | S07 |
+| DUS_A | CH_DUHSHANTA | Duḥṣanta on the hunt (1.63.1) | ~25 | tall, broad arms, vajra-hard build (1.62.11), short dark beard; crown, leather and bronze, a great bow; flowers in his hair | S08 |
+| DUS_B | CH_DUHSHANTA | Duḥṣanta without his royal signs (1.64.29) | ~25 | the same man in plain dusty cotton, bareheaded, no weapon | S08 |
+| DUS_C | CH_DUHSHANTA | Duḥṣanta in his court (1.68.14) | ~35 | crown, white silk, heavy gold; the first lines round his eyes [DESIGN] | S08 |
+| SKN_A | CH_SHAKUNTALA | Śakuntalā in an ascetic's dress (1.65.3) | ~18, later ~27 | dark eyes (1.65.4), a face that smiles before it speaks; bark cloth, a plait, one flower; very straight when she stands still | S08 |
+| SKN_B | CH_SHAKUNTALA | Śakuntalā, queen (1.69.43) | ~27 | the same plait, now over deep green silk; no crown on her head in the first shot [DESIGN] | S08 |
+| KNV_B | CH_KANVA | Kaṇva Kāśyapa in his āśrama (1.64.25) | ~65 | white beard, bark cloth, a load of fruit on his shoulder (1.67.30), eyes that see far (1.67.24) | S08 |
+| VSM_B | CH_VISHVAMITRA | Viśvāmitra at tapas (1.65.20) | ~45 | a warrior's shoulders gone thin, matted hair, ash, a glow like banked coals under the skin [DESIGN] | S08 |
+| SVD_A | CH_BHARATA | Sarvadamana, who will be Bharata (1.68.4–8) | 6, big for his age | lion's build, white pointed teeth, a wheel mark on his palm, a wide brow; bark cloth, a rope over his shoulder | S08 |
+| BRT_A | CH_BHARATA | Bharata the emperor (1.69.47) | ~30 | the same brow and palm; white and gold, a wheel of light behind him [DESIGN] | S08, S09 |
+| YAY_B | CH_YAYATI | Yayāti, old by the curse (1.70.33) | aged | in S08 only a bent leather shadow and a voice; face in S09 | S08, S09 |
+| PUU_A | CH_PURU | Pūru, the youngest (1.70.40) | ~18 | in S08 only a small leather shadow and a voice; face in S09 | S08, S09 |
 
 ## 3. New places
 
@@ -120,6 +131,9 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | LOC_CEDI | Vasu's land of Cedi, "the udder of the earth" (1.57.7–9) | gold fields, fat cattle, a lodge of tapas under trees; above it a palace of crystal hanging in the air | S07 |
 | LOC_SHUKTIMATI | The river Śuktimatī below Vasu's city, and mount Kolāhala (1.57.32) | a clear quick river; a dark mountain that leans over it; one cleft the shape of a foot | S07 |
 | LOC_LINEAGE_TREE | The tree of births (1.59–1.60) | one huge tree made only of lamps on a dark ground; a branch lights at each name; animals and birds settle on it as light [DESIGN] | S07 |
+| LOC_DUHSHANTA_CITY | Duḥṣanta's city on the day of the hunt (1.63.5) | tall roofs full of women with flowers, one long street, open gates, full barns | S08 |
+| LOC_HUNT_FOREST | The waterless forest (1.63.12–13, 21) | thorn, bilva, khadira; stones and slopes; a dry river bed; beyond it a white barren plain (1.64.2) | S08 |
+| LOC_MALINI_ASHRAMA | Kaṇva's āśrama on the Mālinī (1.64.14–25) | a clear river with islands, trees that rain flowers, fire-houses, flower seats, wild beasts at peace | S08 |
 
 ## 4. New extras and creatures
 
@@ -147,6 +161,8 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | CR_AMRITA_SERPENTS | The two serpents under the wheel (1.29.5–7): fire-coloured, lightning tongues, lidless eyes whose look burns to ash | S05 |
 | X_WOODGATHERER | The man up the banyan, looking for dry branches (1.46.29): ~35, thin, a cloth round his head, an axe at his back | S07 |
 | CR_HAWKS_VASU | The two hawks of Vasu's forest (1.57.42–46): one brown and quick, one larger and pale | S07 |
+| CR_SHAKUNTA | The birds that ring the child (1.66.10–11): many kinds, wings opened as one wall | S08 |
+| CR_FOREST_BEASTS | Tigers, lions, boars, elephants and buffaloes that the boy ties to trees (1.68.5–6): real animals, unhurt, ropes of creeper | S08 |
 
 ## 5. The episodes
 
@@ -161,3 +177,4 @@ Built from `src/` by `tools/build_series.py`. The verse range is every verse of 
 | S05 | गरुड | 1.20–1.30 | 29:15 |
 | S06 | परीक्षित | 1.31–1.44 | 46:20 |
 | S07 | सर्पसत्र | 1.45–1.53, 1.55, 1.57.1–54, 1.57.76–106, 1.58–1.61 | 63:40 |
+| S08 | शकुंतला और भरत | 1.62–1.70 | 45:55 |
