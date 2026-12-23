@@ -53,7 +53,7 @@ Every one of the 716 cards is assigned to at least one set (checked by the scrip
 | `LOC_DRUPADA_ALTAR` | Drupada's fire altar (the twins rise) | 3 | 1A | AD-17-03, AD-17-04, AD-17-05 |
 | `LOC_DVARAKA_SUDHARMA` | Sudharmā hall, Dvārakā | 3 | 1A | AD-19-12, AD-19-13, AD-20-01 |
 | `LOC_PYTHON_CAVE` | The python's cave | 3 | 1B | VA-22-01, VA-22-02, VA-22-03 |
-| `LOC_BRAHMA_SABHA_NEW` | Brahmā's hall (Mahābhiṣa sees Gaṅgā; the Vasus) | 2 | 1A | AD-12-01, AD-12-02 |
+| `LOC_BRAHMA_SABHA` | Brahmā's hall (Mahābhiṣa sees Gaṅgā; the Vasus) | 2 | 1A | AD-12-01, AD-12-02 |
 | `LOC_YAMUNA_FERRY` | Yamunā ferry (Parāśara; Śaṃtanu smells the fragrance) | 2 | 1A | AD-09-06, AD-12-09 |
 | `LOC_KURU_PLAIN` | Kurukṣetra and the Hiraṇvatī (Citrāṅgada's duel; the gate of Kurukṣetra) | 2 | 1A+1B | AD-12-12, VA-10-03 |
 | `LOC_ASHVA_RIVER` | Aśvanadī: the basket | 2 | 1A+1B | AD-13-04, VA-32-06 |
@@ -75,7 +75,7 @@ Every one of the 716 cards is assigned to at least one set (checked by the scrip
 | `LOC_STOREROOM` | The ghee-pot store (the 101 pots) | 1 | 1A | AD-13-08 |
 | `LOC_PALACE_GROUNDS` | Palace grounds where the boys play | 1 | 1A | AD-15-02 |
 | `LOC_PALACE_KITCHEN` | The dining room (eating in the dark) | 1 | 1A | AD-15-14 |
-| `LOC_VASISHTHA_HERMITAGE_NEW` | Vasiṣṭha's hermitage on Meru's flank and his wish-cow (Gaṅgā's telling; the CE does not name her Nandinī here) | 1 | 1A | AD-12-06 |
+| `LOC_VASISHTHA_HERMITAGE` | Vasiṣṭha's hermitage on Meru's flank and his wish-cow (Gaṅgā's telling; the CE does not name her Nandinī here) | 1 | 1A | AD-12-06 |
 | `LOC_GANGA_ARROWDAM` | Gaṅgā held by arrows | 1 | 1A | AD-12-08 |
 | `LOC_DASA_SETTLEMENT` | Fisher settlement: the vow | 1 | 1A | AD-12-11 |
 | `LOC_KASHI` | Kāśi svayaṃvara | 1 | 1A | AD-12-13 |

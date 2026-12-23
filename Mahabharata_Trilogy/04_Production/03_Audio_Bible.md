@@ -41,16 +41,16 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 ## 2. SCENE CUES — chapter-wise (MUS_*). TOOL: FLOW = Flow Music · ELM = ElevenLabs Music · SIL = jaan-boojh kar silence (no cue generation)
 | CUE | Moment | TOOL | PROMPT (base theme + scene change) | DUR |
 |---|---|---|---|---|
-| MUS_P1C01_A | Cold open — pit drums only | FLOW | earth drums only, 72 BPM, starting from near silence, slowly building, no melody | 1:40 |
-| MUS_P1C01_B | The charge | FLOW | THM_WAR full force, chariots colliding, ends on a cut | 1:30 |
+| MUS_P1C01_A | The first line (1.1.0): earth drums out of silence | FLOW | earth drums only, 72 BPM, starting from near silence, slowly building, no melody | 0:20 |
 | MUS_P1C01_C | Sarpasattra | FLOW | THM_FRAME with screaming-serpent textures underneath | 2:30 |
-| MUS_P1C01_D | TITLE — म…हा…भा…र…त | ELM | THM_MAIN chorus: deep male choir sings five separated hammer-blow syllables "Ma… ha… bhaa… ra… ta" over earth drums and conch horn, 7-second stretch, then orchestral hit | 0:45 |
+| MUS_P1C01_D | TITLE — म…हा…भा…र…त (the chapter-end title after the vow, A04.6) | ELM | THM_MAIN chorus: deep male choir sings five separated hammer-blow syllables "Ma… ha… bhaa… ra… ta" over earth drums and conch horn, 7-second stretch, then orchestral hit | 0:45 |
 | MUS_P1C01_E | Gaṅgā's seven sons | FLOW | THM_GANGA turned uneasy, a repeated splash-like harp figure | 2:30 |
 | MUS_P1C01_F | The arrow dam (only heroic Bhīṣma) | FLOW | THM_BHISHMA made heroic: cello + low brass + pit drums, building to a burst | 2:00 |
 | MUS_P1C01_G | Four golden years | FLOW | warm pastoral strings and bansuri, father and son | 0:50 |
 | MUS_P1C01_H | Fragrance on the wind | FLOW | mysterious romantic cue, santoor and strings, river at dusk | 2:00 |
 | MUS_P1C01_I | The vow | FLOW | THM_BHISHMA: one solitary cello note growing; at the vow a choir rises as flowers fall; ends in awe | 3:00 |
 | MUS_P1C01_J | The boon | FLOW | THM_BHISHMA resolving into the loneliest chord of the film | 1:30 |
+| MUS_P1C01_K | Brahmā\'s hall, the Vasus, Pratīpa, the puppet tale (added 23 Dec) | FLOW | weightless drone of conch overtones and a low bansuri, THM_GANGA hidden far beneath, no beat | 3:10 |
 | MUS_P1C02_A | The breaking line (montage) | FLOW | THM_KALA with strings, a heartbeat-like drum, montage pace | 3:00 |
 | MUS_P1C02_B | Niyoga | FLOW | dark lamp-lit texture, low reeds, unease | 1:30 |
 | MUS_P1C02_C | The blindfold | FLOW | one low drone that stops dead when the knot tightens | 1:00 |
@@ -597,6 +597,10 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | VOX_U53 | Drupada's purohita | a courteous, measured court priest's voice, giving the king's message in order (1.185.15) | Natural · 0.85 · 0.3 |
 | VOX_U54 | Dāruka | a charioteer's low, steady voice, urgent, hands folded (3.23.20–25) | Natural · 0.85 · 0.3 |
 | VOX_U55 | Mārkaṇḍeya | an ancient, unhurried voice, warm and gently smiling, great age without frailty (3.26.5–17) | Natural · 0.85 · 0.3 |
+| VOX_U56 | Brahmā | an ageless, even bass, no anger in it even when displeased (1.91.6) | Robust · 0.9 · 0.15 |
+| VOX_U57 | The eight Vasus | eight young male voices speaking as one, spent and low (1.91.11–21) | Robust · 0.85 · 0.2 |
+| VOX_U58 | Pratīpa | an old king's gentle, exact voice (1.92.4–22) | Natural · 0.85 · 0.25 |
+| VOX_U59 | Vasiṣṭha (puppet inlay) | an old seer's quiet voice, terrible because it does not rise (1.93.31–39) | Natural · 0.85 · 0.25 |
 | VOX_CROWD | Crowd lines ("धिक्!", "भीष्म!", "अर्जुन!") | build from 12 different utility voices, each line generated 3× with slight variation, layered and panned | — |
 
 ---

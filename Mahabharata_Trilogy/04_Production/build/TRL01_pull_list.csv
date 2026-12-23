@@ -1,7 +1,7 @@
 FILM_CLIP,PROMPT_FILE,TRAILER_CLIPS,TRAILER_TC,CAST,FILM_SHOT
-P1C01S12-09.3,build/P1C01_prompts.md,TRL01S02-01,0:24.0–0:28.5,BHS_A,"slow push-in from MCU to ECU, granite stillness — the vow"
-P1C01S12-11,build/P1C01_prompts.md,TRL01S02-02,0:28.5–0:30.0,—,"wide: every flame in the settlement leans the same way; reeds flatten in a downdraft — the air pressure drops, STY_DIVINE"
-P1C01S12-12,build/P1C01_prompts.md,TRL01S02-03,0:30.0–0:33.5,"BHS_A, X_KING","high angle, real white flowers falling slowly and thickly on his shoulders, the river, the kings' upturned faces — the flower-rain"
+P1C01S18-12,build/P1C01_prompts.md,TRL01S02-01,0:24.0–0:28.5,BHS_A,"MCU into ECU — (1.94.88) the vow, in the CE's own Sanskrit"
+P1C01S18-17,build/P1C01_prompts.md,TRL01S02-02,0:28.5–0:30.0,X_FISHERFOLK,"STY_DIVINE; wide: every hearth-flame leans the same way, the reeds flatten — [BRIDGE] the air itself bows"
+P1C01S18-18,build/P1C01_prompts.md,TRL01S02-03,0:30.0–0:33.5,"BHS_A, X_KING","high angle; white flowers fall slowly on his shoulders, on the nets, on the kings' upturned faces — (1.94.90) apsarases, gods and companies of ṛṣis in the sky"
 P1C02S08-04,build/P1C02_prompts.md,TRL01S02-04,0:33.5–0:36.0,GAN_A,ECU — she ties it over her eyes — her resolve
 P1C02S11-04,build/P1C02_prompts.md,TRL01S02-05,0:36.0–0:38.0,—,aerial following the basket downstream; seasons of rivers — Aśva → Carmaṇvatī → Yamunā → Gaṅgā
 P1C03S15-02,build/P1C03_prompts.md,TRL01S02-06,0:38.0–0:39.5,KRN_B,"low angle, golden dust, slow walk — through the dust walks Karṇa — like a mountain walking: bow in hand, sword at hip, the golden armour living on his chest, earrings lighting his face"

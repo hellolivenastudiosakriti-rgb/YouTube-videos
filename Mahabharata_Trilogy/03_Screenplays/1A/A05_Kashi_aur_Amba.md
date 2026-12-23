@@ -1,6 +1,6 @@
 # Film 1A · A05 · एक और सब · अम्बा (One against all; Ambā)
 
-**Screenplay · v1 · 19 Dec 2026 · register B (locked)**
+**Screenplay · v2 · 23 Dec 2026 (v1: 19 Dec 2026) · register B (locked)**
 
 - **Film:** 1A प्रतिज्ञा. **Sequence:** A05, 0:17–0:24 (7 minutes). Act I, "The word", begins here.
 - **Cards:** AD-12-12, AD-12-13, AD-12-14, AD-12-15.
@@ -49,6 +49,8 @@ Jab characters banenge, tab Captain dekhenge ki looks kaise ban rahe hain.
 **Do nayi cheezein [DESIGN]:**
 - Śālva ki naam-patti "शाल्व · सौभ का राजा", kyunki Ambā aage unka naam leti hai.
 - Kāśi ke yuddh ke liye naya music cue `MUS_P1C02_L`, Audio Bible mein jod diya hai.
+
+**Samay ka sudhaar (23 Dec):** Is sequence ki 1 lines apne samay mein nahi samaati thi. Film ke liye unhe chhota kiya hai, ek bhi line poori nahi hati. Poori lines section 9 mein hain, OTT version ke liye. Scene ke shuru hone ke samay bhi isi hisaab se badle hain; sequence ki kul lambaai wahi hai.
 
 ---
 
@@ -119,7 +121,7 @@ ACTION [CE 1.95.5]: दरबार। भीष्म युवा चित्
 
 ### A05.2 · हिरण्वती
 
-`[AD-12-12] [CE 1.95.6–14; 1.96.1] EXT. LOC_KURU_PLAIN → INT. LOC_HASTINAPURA_COURT — DAY [DESIGN] · 0:17:35`
+`[AD-12-12] [CE 1.95.6–14; 1.96.1] EXT. LOC_KURU_PLAIN → INT. LOC_HASTINAPURA_COURT — DAY [DESIGN] · 0:17:36`
 
 VAIŚAṂPĀYANA (V.O.) [CE 1.95.6]:
 "पर चित्रांगद अपने शौर्य में सब राजाओं का अपमान करता था। किसी मनुष्य को वह अपने बराबर नहीं मानता था।"
@@ -155,7 +157,7 @@ ACTION [BRIDGE]: छोटा राजा सिंहासन पर। उ�
 
 ### A05.3 · काशी
 
-`[AD-12-13] [CE 1.96.2–9, 11–13] INT. LOC_HASTINAPURA_CHAMBERS → EXT. LOC_KASHI — DAY [DESIGN] · 0:18:10`
+`[AD-12-13] [CE 1.96.2–9, 11–13] INT. LOC_HASTINAPURA_CHAMBERS → EXT. LOC_KASHI — DAY [DESIGN] · 0:18:20`
 
 ACTION [CE 1.96.2]: विचित्रवीर्य (VCV_A) अब युवा हैं। भाई को युवा देखकर भीष्म उनके विवाह का विचार करते हैं।
 
@@ -178,10 +180,9 @@ SOUND: नाम पुकारती आवाज़ें, एक के ब�
 
 ACTION [CE 1.96.7]: कन्याओं को रथ पर चढ़ाकर, प्रहार करने वालों में श्रेष्ठ भीष्म, बादल जैसी गरजती आवाज़ में राजाओं से कहते हैं।
 
-BHĪṢMA (BHS_B) [CE 1.96.8–9, 11–12]:
-"बुद्धिमानों ने कहा है: गुणवानों को बुलाकर, कन्या को यथाशक्ति सजाकर, धन भी देकर… कन्या का दान।
-कोई गायों के एक जोड़े के बदले कन्या देते हैं। कोई तय किए धन के बदले। कोई बल से, कोई सहमति लेकर…
-क्षत्रिय स्वयंवर की प्रशंसा करते हैं, उसमें जाते हैं।
+BHĪṢMA (BHS_B) [CE 1.96.8, 11–12]:
+"बुद्धिमानों ने कहा है: गुणवानों को बुलाकर… कन्या का दान।
+…क्षत्रिय स्वयंवर की प्रशंसा करते हैं, उसमें जाते हैं।
 पर धर्म के वक्ता कहते हैं… बल से मथकर हरी गई कन्या श्रेष्ठ है।
 राजाओं! इन्हें मैं यहाँ से बल से ले जाना चाहता हूँ।
 पूरी शक्ति से यत्न करो… जीत के लिए, या हार के लिए।
@@ -191,7 +192,7 @@ ACTION [CE 1.96.13]: राजाओं से और काशिराज (X_K
 
 ### A05.4 · एक और सब
 
-`[AD-12-13] [CE 1.96.14–24] EXT. LOC_KASHI (the road out of the city) — DAY [DESIGN] · 0:19:00`
+`[AD-12-13] [CE 1.96.14–24] EXT. LOC_KASHI (the road out of the city) — DAY [DESIGN] · 0:19:18`
 
 ACTION [CE 1.96.14]: सब राजा क्रोध में उठ खड़े होते हैं। अपनी भुजाएँ छूते हैं, होंठ चबाते हैं।
 
@@ -223,7 +224,7 @@ ACTION [CE 1.96.24]: उन्हें युद्ध में जीतक�
 
 ### A05.5 · "स्त्री के लोभी, ठहर!"
 
-`[AD-12-13] [CE 1.96.25–40] EXT. LOC_KASHI (the road out of the city) — DAY [DESIGN] · 0:20:00`
+`[AD-12-13] [CE 1.96.25–40] EXT. LOC_KASHI (the road out of the city) — DAY [DESIGN] · 0:20:06`
 
 **⏱ 0:20 · इंटेंसिटी 7**
 
@@ -296,7 +297,7 @@ ACTION [CE 1.96.46]: सज्जनों के धर्म से एक अ
 
 ### A05.7 · अम्बा
 
-`[AD-12-14] [CE 1.96.47–51] INT. LOC_HASTINAPURA_COURT — DAY [DESIGN] · 0:21:45`
+`[AD-12-14] [CE 1.96.47–51] INT. LOC_HASTINAPURA_COURT — DAY [DESIGN] · 0:21:40`
 
 ACTION [BRIDGE]: विवाह की तैयारी। ब्राह्मणों की सभा। भीष्म, सत्यवती, विचित्रवीर्य। तीनों कन्याएँ।
 
@@ -323,7 +324,7 @@ ACTION [BRIDGE]: हम उसे जाते नहीं देखते। �
 
 ### A05.8 · सूर्य की तरह अस्त
 
-`[AD-12-15] [CE 1.96.52–59] INT. LOC_HASTINAPURA_CHAMBERS → EXT. LOC_GANGA_HASTINAPURA → INT. LOC_HASTINAPURA_COURT — DAY → DUSK [DESIGN] · 0:22:40`
+`[AD-12-15] [CE 1.96.52–59] INT. LOC_HASTINAPURA_CHAMBERS → EXT. LOC_GANGA_HASTINAPURA → INT. LOC_HASTINAPURA_COURT — DAY → DUSK [DESIGN] · 0:22:36`
 
 ACTION [CE 1.96.52]: विधि से भीष्म अम्बिका और अम्बालिका को पत्नी के रूप में छोटे भाई विचित्रवीर्य को देते हैं।
 
@@ -547,3 +548,13 @@ None of these adds an event, a result or a fact. Each is camera, light, sound, a
 | "Hold on her face as she walks away" | 1.96.51 says only that he gave her leave; not where or how she went | We do not see her go; her place is empty |
 | Vicitravīrya "coughing blood on white linen" | 1.96.57: consumption; no blood, no cloth | He grows thinner through seven years; friends and physicians try (1.96.58) |
 | 1.95–1.96 as two montage lines inside an eight-minute montage | The Story Design gives them seven minutes with SET, QUIET and HOOK | Eight scenes of their own |
+
+---
+
+## 9. OTT version: the lines the film shortens (23 Dec 2026)
+
+The film's clock did not have room for these lines at a speaking pace of 2.3 words a second. The film now speaks the short form in section 3 ("…" marks the cut). The OTT version speaks the whole line below. Nothing is lost, and no word was added: every cut form is made only of the whole line's words.
+
+| Scene | Speaker | CE | The whole line (OTT) | In the film |
+|---|---|---|---|---|
+| A05.3 | BHĪṢMA | 1.96.8–9, 11–12 | "बुद्धिमानों ने कहा है: गुणवानों को बुलाकर, कन्या को यथाशक्ति सजाकर, धन भी देकर… कन्या का दान। कोई गायों के एक जोड़े के बदले कन्या देते हैं। कोई तय किए धन के बदले। कोई बल से, कोई सहमति लेकर… क्षत्रिय स्वयंवर की प्रशंसा करते हैं, उसमें जाते हैं। पर धर्म के वक्ता कहते हैं… बल से मथकर हरी गई कन्या श्रेष्ठ है। राजाओं! इन्हें मैं यहाँ से बल से ले जाना चाहता हूँ। पूरी शक्ति से यत्न करो… जीत के लिए, या हार के लिए। राजाओं! मैं युद्ध का निश्चय करके खड़ा हूँ।" | छोटी (CE 1.96.8, 11–12) |

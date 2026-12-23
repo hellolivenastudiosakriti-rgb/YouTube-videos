@@ -65,9 +65,9 @@ Table columns: `SEC` `=` = film clip ki lambai · `MODE` `PULL` film clip / `GFX
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND | TC | SOURCE |
 |---|---|---|---|---|---|---|---|---|---|
-| 01 | = | PULL | = | the take with the Sanskrit vow (L11): from MCU into the ECU, granite stillness | — | L01 | MUS_TRL_B: heartbeat begins under the first word | 0:24.0–0:28.5 | P1C01S12-09 |
-| 02 | = | PULL | = | every flame leans the same way; reeds flatten | — | — | SFX_PRESSURE_BOOM = hit 1 | 0:28.5–0:30.0 | P1C01S12-11 |
-| 03 | = | PULL | = | white flowers falling on his shoulders and on the kings' upturned faces | — | L02 | SFX_FLOWER_FALL, SFX_SKY_VOICE_BED | 0:30.0–0:33.5 | P1C01S12-12 |
+| 01 | = | PULL | = | the take with the Sanskrit vow (L07): from MCU into the ECU, granite stillness | — | L01 | MUS_TRL_B: heartbeat begins under the first word | 0:24.0–0:28.5 | P1C01S18-12 |
+| 02 | = | PULL | = | every flame leans the same way; reeds flatten | — | — | SFX_PRESSURE_BOOM = hit 1 | 0:28.5–0:30.0 | P1C01S18-17 |
+| 03 | = | PULL | = | white flowers falling on his shoulders and on the kings' upturned faces | — | L02 | SFX_FLOWER_FALL, SFX_SKY_VOICE_BED | 0:30.0–0:33.5 | P1C01S18-18 |
 | 04 | = | PULL | = | she speaks, then ties the band; cut on the knot | — | L03 | SFX_KNOT_TIGHTEN = hit 2 (music ducks to nothing for 0.5 s) | 0:33.5–0:36.0 | P1C02S08-04 |
 | 05 | = | PULL | = | the basket on the sunrise river, from above | — | — | THM_KARNA bansuri phrase inside MUS_TRL_B | 0:36.0–0:38.0 | P1C02S11-04 |
 | 06 | = | PULL | = | low angle, golden dust, the slow walk | — | — | the arena roar drops out | 0:38.0–0:39.5 | P1C03S15-02 |
@@ -83,8 +83,8 @@ Table columns: `SEC` `=` = film clip ki lambai · `MODE` `PULL` film clip / `GFX
 | 16 | = | PULL | = | ECU — water dripping from his face; the laughter cuts out | — | — | silence | 0:57.5–0:59.0 | P1C06S45-06 |
 
 **DIALOGUE**
-- L01 · BHS_A · VOX_01A · [slowly, each word a stone] अद्य प्रभृति मे दाश ब्रह्मचर्यं भविष्यति। {CE 1.94.88 · VO = P1C01S12 L11}
-- L02 · VO (sky) · VOX_24 · [whispers, many voices, from above] भीष्म… यह भीष्म है… भीष्म… {CE 1.94.90 · VO = P1C01S12 L14}
+- L01 · BHS_A · VOX_01A · [slowly, each word a stone] अद्य प्रभृति मे दाश ब्रह्मचर्यं भविष्यति। {CE 1.94.88 · VO = P1C01S18 L07}
+- L02 · VO (sky) · VOX_24 · [whispers, many voices, from above] भीष्म… यह भीष्म है… भीष्म… {CE 1.94.90 · VO = P1C01S18 L10}
 - L03 · GAN_A · VOX_17A · [very quiet, final] मैं अपने पति से आगे नहीं बढ़ूँगी। {CE 1.103.13 · VO = P1C02S08 L02}
 - L04 · KRN_B · VOX_09 · [thunder, unhurried] पार्थ! जो कुछ तुमने किया है — वह सब मैं इन सबके सामने उससे बढ़कर करूँगा। {CE 1.126.9 · VO = P1C03S15 L03}
 - L05 · VO (sky) · VOX_24 · [many voices, dark] सब स्त्रियों में श्रेष्ठ यह कृष्णा — क्षत्रियों का क्षय करेगी। {CE 1.155.44 · VO = P1C05S14 L08}
@@ -262,7 +262,7 @@ Table columns: `SEC` `=` = film clip ki lambai · `MODE` `PULL` film clip / `GFX
 | 04 | 8×2 | T2V | — | locked-off, 2.39:1, black void; slow molten-gold embers and thin smoke drifting upward through faint heat shimmer; one horizontal amber anamorphic flare crossing once, very slowly | title plate for every card in the trailer — keep the frame empty in the centre: no text, no letters, no symbols, no faces | — | — | layer | NEW |
 
 **DIALOGUE**
-- L01 · VAI_A (V.O.) · VOX_00 · जो यहाँ है, वही अन्यत्र है; जो यहाँ नहीं, वह कहीं नहीं। {CE 1.56.33 · VO = P1C01S04 L07}
+- L01 · VAI_A (V.O.) · VOX_00 · जो यहाँ है, वही अन्यत्र है; जो यहाँ नहीं, वह कहीं नहीं। {CE 1.56.33 · VO = P1C01S02 L10}
 
 **SUBTITLES**
 - L01 · EN · Whatever is here may be found elsewhere. What is not here is nowhere.

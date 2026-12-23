@@ -16,9 +16,9 @@ Paste each block into Google Flow. Attach the listed reference sheets as Ingredi
 
 ## TRL01S02 · ACT I — प्रतिज्ञा — VOWS AND FACES · 0:35
 
-**TRL01S02-01** · PULL ← `P1C01S12-09.3` · screen 0:24.0–0:28.5 · generate it from `build/P1C01_prompts.md`, do not regenerate here · use: the take with the Sanskrit vow (L11): from MCU into the ECU, granite stillness
-**TRL01S02-02** · PULL ← `P1C01S12-11` · screen 0:28.5–0:30.0 · generate it from `build/P1C01_prompts.md`, do not regenerate here · use: every flame leans the same way; reeds flatten
-**TRL01S02-03** · PULL ← `P1C01S12-12` · screen 0:30.0–0:33.5 · generate it from `build/P1C01_prompts.md`, do not regenerate here · use: white flowers falling on his shoulders and on the kings' upturned faces
+**TRL01S02-01** · PULL ← `P1C01S18-12` · screen 0:24.0–0:28.5 · generate it from `build/P1C01_prompts.md`, do not regenerate here · use: the take with the Sanskrit vow (L07): from MCU into the ECU, granite stillness
+**TRL01S02-02** · PULL ← `P1C01S18-17` · screen 0:28.5–0:30.0 · generate it from `build/P1C01_prompts.md`, do not regenerate here · use: every flame leans the same way; reeds flatten
+**TRL01S02-03** · PULL ← `P1C01S18-18` · screen 0:30.0–0:33.5 · generate it from `build/P1C01_prompts.md`, do not regenerate here · use: white flowers falling on his shoulders and on the kings' upturned faces
 **TRL01S02-04** · PULL ← `P1C02S08-04` · screen 0:33.5–0:36.0 · generate it from `build/P1C02_prompts.md`, do not regenerate here · use: she speaks, then ties the band; cut on the knot
 **TRL01S02-05** · PULL ← `P1C02S11-04` · screen 0:36.0–0:38.0 · generate it from `build/P1C02_prompts.md`, do not regenerate here · use: the basket on the sunrise river, from above
 **TRL01S02-06** · PULL ← `P1C03S15-02` · screen 0:38.0–0:39.5 · generate it from `build/P1C03_prompts.md`, do not regenerate here · use: low angle, golden dust, the slow walk

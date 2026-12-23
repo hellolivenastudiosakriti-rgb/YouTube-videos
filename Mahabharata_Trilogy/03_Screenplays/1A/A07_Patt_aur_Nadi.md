@@ -1,6 +1,6 @@
 # Film 1A · A07 · पट्ट और नदी (The cloth and the river)
 
-**Screenplay · v1 · 20 Dec 2026 · register B (locked)**
+**Screenplay · v2 · 23 Dec 2026 (v1: 20 Dec 2026) · register B (locked)**
 
 - **Film:** 1A प्रतिज्ञा. **Sequence:** A07, 0:30–0:36 (6 minutes).
 - **Cards:** AD-13-02, AD-13-03, AD-13-04, AD-13-06, AD-13-07. AD-13-05 (the armour given to Indra, 1.104.18–21) is held for 1B (deferral D01, sequence B22).
@@ -58,6 +58,8 @@
 - Svarṇa-yug par koi score nahi, sirf utsav ki awaazein (1.102.13).
 
 **Lambaai:** Bolne waali lines ~430 shabd ki hain (~3 minute), baaki samay montage aur chitron ka hai. Sahi timing table-read par pakki hogi. Chhoote hue shlok sirf chhah hain (1.102.6–7, 9; 1.103.2, 4, 6). Woh section 4 mein hain.
+
+**Samay ka sudhaar (23 Dec):** Is sequence ki 5 lines apne samay mein nahi samaati thi. Film ke liye unhe chhota kiya hai, ek bhi line poori nahi hati. Poori lines section 9 mein hain, OTT version ke liye. Scene ke shuru hone ke samay bhi isi hisaab se badle hain; sequence ki kul lambaai wahi hai.
 
 ---
 
@@ -131,7 +133,7 @@ ACTION [CE 1.102.1–3]: कुरुक्षेत्र (LOC_KURU_PLAIN) प�
 ACTION [BRIDGE]: कैमरा सुनहरे खेतों के ऊपर से उठता है, और क्षितिज पर एक नगर उभरता है।
 
 VAIŚAṂPĀYANA (V.O.) [CE 1.102.1–2]:
-"उन तीनों कुमारों के जन्म के बाद… कुरुजांगल, कुरु और कुरुक्षेत्र, तीनों बढ़ने लगे। धरती पर ऊँची फ़सलें थीं… और बादल ऋतु पर बरसते थे।"
+"उन तीनों कुमारों के जन्म के बाद… कुरुजांगल, कुरु और कुरुक्षेत्र, तीनों बढ़ने लगे। धरती पर ऊँची फ़सलें थीं…"
 
 ACTION [CE 1.102.4, 8]: हस्तिनापुर (LOC_HASTINAPURA_CITY): समुद्र की तरह भरा नगर। सैकड़ों महल; बादलों के ढेर जैसे ऊँचे द्वार, तोरण और कंगूरे; इंद्र की पुरी जैसा। गलियों में व्यापारी और शिल्पी (X_CRAFTSMAN)।
 
@@ -139,7 +141,7 @@ CITIZENS (X_CITIZEN, O.S.) [CE 1.102.14]:
 "दीजिए! खाइए!"
 
 VAIŚAṂPĀYANA (V.O.) [CE 1.102.5, 10, 12]:
-"कहीं कोई डाकू न था… न कोई कंजूस था, न कोई विधवा। राष्ट्र के कोने-कोने में कृतयुग चल रहा था। भीष्म का चलाया धर्म-चक्र घूम रहा था।"
+"कहीं कोई डाकू न था… न कोई कंजूस था, न कोई विधवा। …भीष्म का चलाया धर्म-चक्र घूम रहा था।"
 
 ACTION [CE 1.102.11, 15]: भीष्म (BHS_B) राज्य की रक्षा करते हैं। तीनों भाई, जिन्हें उन्होंने जन्म से पुत्र की तरह पाला है, अब युवा हैं।
 
@@ -157,9 +159,8 @@ ACTION [CE 1.102.18, 20]: ब्राह्मणों (X_BRAHMIN) के ब�
 
 ACTION [BRIDGE]: नाम-पट्टी: **विदुर**
 
-VAIŚAṂPĀYANA (V.O.) [CE 1.102.21–22]:
-"शांतनु का डूबा वंश फिर उठा देखकर… सब राष्ट्रों में एक कहावत चल पड़ी:
-वीर-जननियों में काशी की बेटियाँ… देशों में कुरुजांगल… धर्म जानने वालों में भीष्म… और नगरों में हस्तिनापुर।"
+VAIŚAṂPĀYANA (V.O.) [CE 1.102.22]:
+"…वीर-जननियों में काशी की बेटियाँ… देशों में कुरुजांगल… धर्म जानने वालों में भीष्म… और नगरों में हस्तिनापुर।"
 
 ACTION [BRIDGE]: राजसभा (LOC_HASTINAPURA_COURT)। कैमरा पत्थर और शाल के ऊँचे खंभों के बीच से धीरे-धीरे सिंहासन की ओर बढ़ता है।
 
@@ -172,21 +173,20 @@ ACTION [BRIDGE]: सभा में खड़े धृतराष्ट्र
 
 ### A07.2 · तीन कन्याएँ
 
-`[AD-13-03] [CE 1.103.1, 3, 5, 7–8] INT. LOC_HASTINAPURA_CHAMBERS — DAY [DESIGN] · 0:30:50`
+`[AD-13-03] [CE 1.103.1, 3, 5, 7–8] INT. LOC_HASTINAPURA_CHAMBERS — DAY [DESIGN] · 0:30:56`
 
 ACTION [CE 1.103.1]: भीष्म विदुर से कहते हैं।
 
-BHĪṢMA (BHS_B) [CE 1.103.1, 3, 5, 7]:
-"हमारा यह कुल… मैंने, सत्यवती ने और महात्मा कृष्ण द्वैपायन ने फिर से तुम सबमें स्थापित किया है।
-सुना है, एक यादव-कन्या है, हमारे कुल के योग्य… सुबल की बेटी… और मद्र-राज की बेटी।
+BHĪṢMA (BHS_B) [CE 1.103.5, 7]:
+"सुना है, एक यादव-कन्या है, हमारे कुल के योग्य… सुबल की बेटी… और मद्र-राज की बेटी।
 मेरे विचार से उन्हें वरा जाए… या, विदुर, तुम क्या सोचते हो?"
 
 VIDURA (VID_A) [CE 1.103.8]:
-"आप हमारे पिता हैं, आप माता हैं, आप ही हमारे परम गुरु हैं। स्वयं विचार करके… इस कुल का जो हित हो, वही कीजिए।"
+"आप हमारे पिता हैं, आप माता हैं… स्वयं विचार करके… इस कुल का जो हित हो, वही कीजिए।"
 
 ### A07.3 · पट्ट
 
-`[AD-13-03] [CE 1.103.9–13] INT. LOC_GANDHARA — DAY · 0:31:20`
+`[AD-13-03] [CE 1.103.9–13] INT. LOC_GANDHARA — DAY · 0:31:26`
 
 SOUND: `MUS_P1C02_C`, एक धीमा स्वर।
 
@@ -213,7 +213,7 @@ SOUND [BRIDGE]: गाँठ कसती है। धीमा स्वर �
 
 CUT TO:
 
-`[AD-13-03] [CE 1.103.14–17] EXT. LOC_HASTINAPURA_CITY → INT. LOC_HASTINAPURA_COURT — DAY · 0:31:55`
+`[AD-13-03] [CE 1.103.14–17] EXT. LOC_HASTINAPURA_CITY → INT. LOC_HASTINAPURA_COURT — DAY · 0:32:00`
 
 ACTION [CE 1.103.14]: गांधार-राज का पुत्र शकुनि (SHK_A), बड़ी शोभा से सजी अपनी बहन को लेकर, कुरुओं के पास आता है।
 
@@ -227,7 +227,7 @@ ACTION [BRIDGE]: सभा में धृतराष्ट्र और ग�
 
 ### A07.4 · मंत्र
 
-`[AD-13-04] [CE 1.104.1–12] INT. LOC_KUNTIBHOJA — DAY → DAWN [DESIGN] · 0:32:10`
+`[AD-13-04] [CE 1.104.1–12] INT. LOC_KUNTIBHOJA — DAY → DAWN [DESIGN] · 0:32:14`
 
 ACTION [BRIDGE]: काले परदे के बाद पहली रोशनी: कुंतिभोज के प्रासाद (LOC_KUNTIBHOJA) के ऊपर सूर्य।
 
@@ -268,7 +268,7 @@ ACTION [CE 1.104.12]: परम तेजस्वी देव उसे फि
 
 ### A07.5 · जल
 
-`[AD-13-04] [CE 1.104.13; 3.292.7, 23] EXT. LOC_ASHVA_RIVER — MIDNIGHT · 0:33:05`
+`[AD-13-04] [CE 1.104.13; 3.292.7, 23] EXT. LOC_ASHVA_RIVER — MIDNIGHT · 0:33:08`
 
 **⏱ 0:33 · इंटेंसिटी 6**
 
@@ -280,7 +280,7 @@ ACTION [BRIDGE]: अँधेरे पानी पर टोकरी छो�
 
 CUT TO:
 
-`[AD-13-04] [CE 1.104.14–17] EXT. LOC_CAMPA_GHAT — DAY [DESIGN] · 0:33:35`
+`[AD-13-04] [CE 1.104.14–17] EXT. LOC_CAMPA_GHAT — DAY [DESIGN] · 0:33:36`
 
 ACTION [CE 1.104.14]: राधा का पति, एक यशस्वी सूत (ADH_A), अपनी पत्नी राधा (RDH_A) के साथ, उस छोड़े हुए बालक को पुत्र बना लेता है।
 
@@ -671,3 +671,17 @@ None of these adds an event, a result or a fact. Each is camera, light, sound, a
 | No youth worshipping the sun | 1.104.16–17 | The back only; the face waits for the arena |
 | SEQ 4 ran 32:00–38:00 | The Story Design gives A07 six minutes for 1.102–1.106 | Karṇa takes about 1:50 here; the full scene is in 1B |
 | No svayaṃvara, Mādrī, conquest or forest | 1.105–1.106 | A07.6, A07.7 |
+
+---
+
+## 9. OTT version: the lines the film shortens (23 Dec 2026)
+
+The film's clock did not have room for these lines at a speaking pace of 2.3 words a second. The film now speaks the short form in section 3 ("…" marks the cut). The OTT version speaks the whole line below. Nothing is lost, and no word was added: every cut form is made only of the whole line's words.
+
+| Scene | Speaker | CE | The whole line (OTT) | In the film |
+|---|---|---|---|---|
+| A07.1 | VAIŚAṂPĀYANA (V.O.) | 1.102.1–2 | "उन तीनों कुमारों के जन्म के बाद… कुरुजांगल, कुरु और कुरुक्षेत्र, तीनों बढ़ने लगे। धरती पर ऊँची फ़सलें थीं… और बादल ऋतु पर बरसते थे।" | छोटी (CE 1.102.1–2) |
+| A07.1 | VAIŚAṂPĀYANA (V.O.) | 1.102.5, 10, 12 | "कहीं कोई डाकू न था… न कोई कंजूस था, न कोई विधवा। राष्ट्र के कोने-कोने में कृतयुग चल रहा था। भीष्म का चलाया धर्म-चक्र घूम रहा था।" | छोटी (CE 1.102.5, 10, 12) |
+| A07.1 | VAIŚAṂPĀYANA (V.O.) | 1.102.21–22 | "शांतनु का डूबा वंश फिर उठा देखकर… सब राष्ट्रों में एक कहावत चल पड़ी: वीर-जननियों में काशी की बेटियाँ… देशों में कुरुजांगल… धर्म जानने वालों में भीष्म… और नगरों में हस्तिनापुर।" | छोटी (CE 1.102.22) |
+| A07.2 | BHĪṢMA | 1.103.1, 3, 5, 7 | "हमारा यह कुल… मैंने, सत्यवती ने और महात्मा कृष्ण द्वैपायन ने फिर से तुम सबमें स्थापित किया है। सुना है, एक यादव-कन्या है, हमारे कुल के योग्य… सुबल की बेटी… और मद्र-राज की बेटी। मेरे विचार से उन्हें वरा जाए… या, विदुर, तुम क्या सोचते हो?" | छोटी (CE 1.103.5, 7) |
+| A07.2 | VIDURA | 1.103.8 | "आप हमारे पिता हैं, आप माता हैं, आप ही हमारे परम गुरु हैं। स्वयं विचार करके… इस कुल का जो हित हो, वही कीजिए।" | छोटी (CE 1.103.8) |

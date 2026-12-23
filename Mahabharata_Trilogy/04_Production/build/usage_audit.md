@@ -14,14 +14,15 @@ Har look / extra / creature / location ka asli istemaal (CAST + shot tables) vs 
 ## Creatures: 0 never used, 0 with wrong PARTS
 
 
-## Locations: 0 never used, 1 with wrong PARTS
+## Locations: 0 never used, 0 with wrong PARTS
 
-* `LOC_ASHVAMEDHA` PARTS P1,P3 → P3
 
-## Audio: 1 scene cues never placed · 1 SFX never used · 1 voices never used
+## Audio: 1 scene cues never placed · 2 SFX never used · 2 voices never used
 
 * cue `MUS_P1C02_L` not placed in any scene
+* SFX `SFX_BREATH_GIANT` not used
 * SFX `SFX_AMB_RAIN_FOREST` not used
+* voice `VOX_U01` (Sūtradhāra) not used
 * voice `VOX_U37` (The four chicks) not used
 
 ## Trailer: 0 sheets or places the film itself does not use

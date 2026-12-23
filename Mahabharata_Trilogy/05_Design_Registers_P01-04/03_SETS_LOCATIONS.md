@@ -78,11 +78,11 @@ These sets return after years. Each state is made from the first master plate.
 | LOC_KARNA_HOUSE_NEW | Karṇa's house and his midday worship | He worships the sun until it scorches his back; at japa time he refuses brāhmaṇas nothing (1.104.16–17); the Sun's dream-warning (3.284) | 5 |
 | LOC_BADARI_NEW | Badarī, the Nara-Nārāyaṇa hermitage | Ghaṭotkaca carries Draupadī there (3.145); six nights at Badarī before the lotus comes on the wind (3.146) | 4 |
 | LOC_KADALI_GROVE_NEW | The plantain grove where Hanumān lies | 3.146.42; he thumps his tail and the mountain echoes (3.146.59–64) | 4 |
-| LOC_BRAHMA_SABHA_NEW | Brahmā's hall | The wind lifts Gaṅgā's moon-white garment; Mahābhiṣa stares (1.91.4–5); the Vasus (1.91) | 2 |
+| LOC_BRAHMA_SABHA | Brahmā's hall | The wind lifts Gaṅgā's moon-white garment; Mahābhiṣa stares (1.91.4–5); the Vasus (1.91) | 2 |
 | LOC_MAHENDRA_NEW | Mount Mahendra | Ascetics of the Bhṛgu, Aṅgiras, Vasiṣṭha and Kaśyapa lines; Rāma Jāmadagnya shows himself on the 8th and 14th days (3.115.1–6) | 2 |
 | LOC_KUBERA_LAKE_NEW | Kubera's saugandhika lake | Near Kubera's palace, guarded by Krodhavaśa rākṣasas (3.151.10–15); "born of a mountain stream" (3.152) | 2 |
 | LOC_HASTINAPURA_OUTSKIRTS_NEW | The well outside Hāstinapura | The princes' ball falls in; Droṇa's reeds (1.122.12–18) | 1 |
-| LOC_VASISHTHA_HERMITAGE_NEW | Vasiṣṭha's hermitage | On Meru's flank; his wish-cow, born of Surabhi (1.93.5–9). The CE does not name her Nandinī here | 1 |
+| LOC_VASISHTHA_HERMITAGE | Vasiṣṭha's hermitage | On Meru's flank; his wish-cow, born of Surabhi (1.93.5–9). The CE does not name her Nandinī here | 1 |
 | LOC_MADRA_NEW | Madra court | Bhīṣma buys Mādrī from Śalya (1.105) | 1 |
 | LOC_BAKA_FOREST_NEW | Baka's forest | Bhīma eats Baka's food (1.151) | 1 |
 | LOC_BINDUSARAS_NEW | Bindusaras | North of Kailāsa near Maināka; Maya fetches Vṛṣaparvan's materials, the mace and the conch (2.3) | 1 |

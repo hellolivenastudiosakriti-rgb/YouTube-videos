@@ -5,8 +5,8 @@
 | 0:02.0 | DHR_C (V.O.) | धर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः। मामकाः पाण्डवाश्चैव किमकुर्वत संजय॥ | On the field of dharma, on the field of the Kurus — my sons and the sons of Pandu, gathered and eager to fight: what did they do, Sanjaya? | CE 6.23.1 | P3C01S03 L01 |
 | 0:18.0 | DHR_C | वहाँ जो कुछ हुआ, संजय — मुझे सब कुछ बताओ। | Tell me everything that happened there, Sanjaya. | CE 6.15.72 | P3C01S01 L03 |
 | 0:21.0 | card | **कलि और द्वापर के संधिकाल में** | At the turn of two ages | see TRAILER_BIBLE §6 | — |
-| 0:24.0 | BHS_A | अद्य प्रभृति मे दाश ब्रह्मचर्यं भविष्यति। | From this day on, fisher-chief, I shall live a celibate. | CE 1.94.88 | P1C01S12 L11 |
-| 0:30.0 | VO (sky) | भीष्म… यह भीष्म है… भीष्म… | Bhishma… He is Bhishma — the Terrible… Bhishma… | CE 1.94.90 | P1C01S12 L14 |
+| 0:24.0 | BHS_A | अद्य प्रभृति मे दाश ब्रह्मचर्यं भविष्यति। | From this day on, fisher-chief, I shall live a celibate. | CE 1.94.88 | P1C01S18 L07 |
+| 0:30.0 | VO (sky) | भीष्म… यह भीष्म है… भीष्म… | Bhishma… He is Bhishma — the Terrible… Bhishma… | CE 1.94.90 | P1C01S18 L10 |
 | 0:33.5 | GAN_A | मैं अपने पति से आगे नहीं बढ़ूँगी। | I will not rise above my husband. | CE 1.103.13 | P1C02S08 L02 |
 | 0:39.5 | KRN_B | पार्थ! जो कुछ तुमने किया है — वह सब मैं इन सबके सामने उससे बढ़कर करूँगा। | Partha! All that you have done — I will do better, before them all. | CE 1.126.9 | P1C03S15 L03 |
 | 0:44.0 | card | **एक वंश** | One bloodline | see TRAILER_BIBLE §6 | — |
@@ -30,7 +30,7 @@
 | 2:27.0 | KRS_C (V.O.) | कालोऽस्मि लोकक्षयकृत् प्रवृद्धः — | <i>Kalo'smi lokakshayakrit pravriddhah —</i> | CE 6.33.32 | P3C01S06 L05 |
 | 2:30.5 | KRS_C | मैं काल हूँ, लोकों का नाश करने वाला, बढ़ा हुआ — | I am Time — the destroyer of worlds, grown to my full — | CE 6.33.32 | P3C01S06 L05 |
 | 2:36.0 | card | **महाभारत** | MAHABHARATA | see TRAILER_BIBLE §6 | — |
-| 2:42.0 | VAI_A (V.O.) | जो यहाँ है, वही अन्यत्र है; जो यहाँ नहीं, वह कहीं नहीं। | Whatever is here may be found elsewhere. What is not here is nowhere. | CE 1.56.33 | P1C01S04 L07 |
+| 2:42.0 | VAI_A (V.O.) | जो यहाँ है, वही अन्यत्र है; जो यहाँ नहीं, वह कहीं नहीं। | Whatever is here may be found elsewhere. What is not here is nowhere. | CE 1.56.33 | P1C01S02 L10 |
 | 2:42.0 | card | **तीन भाग। एक महाकाव्य।** | Three parts. One epic. | see TRAILER_BIBLE §6 | — |
 | 2:45.0 | card | **भाग १ — प्रतिज्ञा और सभा · जल्द · महाभारत के समीक्षित संस्करण (Critical Edition) पर आधारित** | Part I: The Vow and the Assembly · Coming soon · Based on the Critical Edition of the Mahabharata | see TRAILER_BIBLE §6 | — |
 | 2:48.0 | DHR_B | क्या जीता? क्या जीता? | Has he won? …Has he won? | CE 2.58.41c | P1C07S07 L03 |

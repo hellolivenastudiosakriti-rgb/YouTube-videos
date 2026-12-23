@@ -1,6 +1,6 @@
 # Film 1A · A03 · बाणों का बाँध (The arrow dam)
 
-**Screenplay · v1 · 19 Dec 2026 · register B (locked)**
+**Screenplay · v2 · 23 Dec 2026 (v1: 19 Dec 2026) · register B (locked)**
 
 - **Film:** 1A प्रतिज्ञा. **Sequence:** A03, 0:08–0:10 (2 minutes).
 - **Cards:** AD-12-07 (MENTION), AD-12-08.
@@ -30,6 +30,8 @@
 **Ek aur baareeki:** "छत्तीस वर्ष बाद" nahi likha hai. CE (1.94.18) ka arth hai: chhattees varsh tak Śaṃtanu ko kisi stri mein sukh nahi mila, aur woh van mein ghoomte rahe. Caption mein yahi baat hai. (Ganguli section C mein iska ulta arth chhapa hai.)
 
 **Jo jaan-boojhkar nahi hai** (section 6): Gaṅgā ka "मैंने इसे पाला है, इसे ले जाओ" (*0969); Gaṅgā ka antardhaan hona (*0972), kyonki CE yahan nahi batata ki woh kaise jaati hain; Śaṃtanu ke roop ka varnan (*0964).
+
+**Samay ka sudhaar (23 Dec):** Is sequence ki 3 lines apne samay mein nahi samaati thi. Film ke liye unhe chhota kiya hai, aur unmein se 1 sirf OTT mein hai. Poori lines section 9 mein hain, OTT version ke liye. Scene ke shuru hone ke samay bhi isi hisaab se badle hain; sequence ki kul lambaai wahi hai.
 
 ---
 
@@ -72,8 +74,7 @@ VAIŚAṂPĀYANA (V.O.) [CE 1.93.45cd–46]:
 
 ACTION [CE 1.94.10]: सुंदर हस्तिनापुर। वहाँ से शांतनु सागर तक फैली पृथ्वी पर राज करते हैं।
 
-VAIŚAṂPĀYANA (V.O.) [CE 1.94.6, 13]:
-"धर्म पर चलते शांतनु को राजाओं ने राजाओं के राजा के रूप में अभिषेक किया। उनके राज्य में पशु, पक्षी… किसी का भी वध व्यर्थ नहीं होता था।"
+(OTT में: VAIŚAṂPĀYANA (V.O.), 1.94.6, 13। पूरी पंक्ति भाग 9 में।)
 
 ACTION [CE 1.94.18]: शांतनु अकेले, वन में।
 
@@ -83,13 +84,13 @@ VAIŚAṂPĀYANA (V.O.) [CE 1.94.18]:
 "सोलह, आठ, चार और आठ… छत्तीस वर्ष तक उन्हें किसी स्त्री में सुख नहीं मिला। वे वन में ही घूमते रहे।"
 
 VAIŚAṂPĀYANA (V.O.) [CE 1.94.19–20]:
-"और उनका पुत्र, गांगेय देवव्रत… रूप, आचरण और विद्या में पिता जैसा। सब अस्त्रों में निपुण। महाबली, महारथी।"
+"और उनका पुत्र, गांगेय देवव्रत… सब अस्त्रों में निपुण। महाबली, महारथी।"
 
 ACTION [BRIDGE]: इन शब्दों पर हम पुत्र को नहीं देखते। सिर्फ़ पिता, जंगल में।
 
 ### A03.2 · बाँध
 
-`[AD-12-08] [CE 1.94.21–27] EXT. LOC_GANGA_ARROWDAM — LATE AFTERNOON [DESIGN] · 0:08:25`
+`[AD-12-08] [CE 1.94.21–27] EXT. LOC_GANGA_ARROWDAM — LATE AFTERNOON [DESIGN] · 0:08:32`
 
 ACTION [CE 1.94.21]: एक दिन एक हिरण को बाण मारकर, गंगा के किनारे-किनारे चलते हुए, राजा शांतनु देखते हैं कि भागीरथी में बहुत कम पानी है।
 
@@ -120,7 +121,7 @@ ACTION [BRIDGE]: हवा में एक झिलमिलाहट। श�
 
 ### A03.3 · "दिखाओ"
 
-`[AD-12-08] [CE 1.94.28–40] EXT. LOC_GANGA_ARROWDAM → INT. LOC_HASTINAPURA_COURT — LATE AFTERNOON → DAY [DESIGN] · 0:09:15`
+`[AD-12-08] [CE 1.94.28–40] EXT. LOC_GANGA_ARROWDAM → INT. LOC_HASTINAPURA_COURT — LATE AFTERNOON → DAY [DESIGN] · 0:09:14`
 
 ACTION [CE 1.94.28]: यह अद्भुत बात देखकर, शंका करते हुए कि वह उनका पुत्र है, शांतनु गंगा से कहते हैं।
 
@@ -133,12 +134,11 @@ ACTION [CE 1.94.30]: गंगा आभूषणों से सजी है�
 
 ACTION [BRIDGE]: शांतनु का चेहरा। उसमें पहचान नहीं। गंगा का चेहरा, शांत।
 
-GAṄGĀ (GNG_A) [CE 1.94.31–36]:
-"राजन्, जो आठवाँ पुत्र तुमने पहले मुझसे पाया था… यही है। नरश्रेष्ठ, इसे घर ले जाओ।
+GAṄGĀ (GNG_A) [CE 1.94.31–33, 35–36]:
+"राजन्, जो आठवाँ पुत्र तुमने पहले मुझसे पाया था… यही है।
 इसने वसिष्ठ से अंगों सहित वेद पढ़े हैं। यह अस्त्रों में निपुण है, महान धनुर्धर, युद्ध में इंद्र के समान।
-उशना जो शास्त्र जानते हैं, वह यह पूरा जानता है। अंगिरा के पुत्र जो जानते हैं, वह भी।
-और जमदग्नि के पुत्र राम जो अस्त्र जानते हैं… वे भी इसमें हैं।
-राजधर्म और अर्थ जानने वाला यह महाधनुर्धर… मेरा अपना पुत्र… मैं तुम्हें देती हूँ। वीर, अपने वीर को घर ले जाओ।"
+…और जमदग्नि के पुत्र राम जो अस्त्र जानते हैं… वे भी इसमें हैं।
+…मेरा अपना पुत्र… मैं तुम्हें देती हूँ। वीर, अपने वीर को घर ले जाओ।"
 
 ACTION [CE 1.94.37]: गंगा की अनुमति पाकर शांतनु सूर्य जैसे दमकते अपने पुत्र को लेकर अपने नगर की ओर चलते हैं।
 
@@ -269,3 +269,15 @@ None of these adds an event, a result or a fact. Each is camera, light, sound, a
 | Gaṅgā "walks out of the white water" | The CE does not say how she comes; it says she showed him, in her supreme form, holding his right hand | 1.94.29–30, and Śaṃtanu does not recognise her |
 | The son kneels; the father touches his face and says "देवव्रत…" | Not in the CE (marked CREATIVE in the old draft) | Removed |
 | The yuvarāja crowning "with the citizens' roar"; a montage of "riding, judging, laughing" | The CE says he made him yuvarāja and that the son pleased the Pauravas, his father and the realm | 1.94.38–40, with a caption for the four years |
+
+---
+
+## 9. OTT version: the lines the film shortens (23 Dec 2026)
+
+The film's clock did not have room for these lines at a speaking pace of 2.3 words a second. The film now speaks the short form in section 3 ("…" marks the cut). The OTT version speaks the whole line below. Nothing is lost, and no word was added: every cut form is made only of the whole line's words.
+
+| Scene | Speaker | CE | The whole line (OTT) | In the film |
+|---|---|---|---|---|
+| A03.1 | VAIŚAṂPĀYANA (V.O.) | 1.94.6, 13 | "धर्म पर चलते शांतनु को राजाओं ने राजाओं के राजा के रूप में अभिषेक किया। उनके राज्य में पशु, पक्षी… किसी का भी वध व्यर्थ नहीं होता था।" | सिर्फ़ OTT |
+| A03.1 | VAIŚAṂPĀYANA (V.O.) | 1.94.19–20 | "और उनका पुत्र, गांगेय देवव्रत… रूप, आचरण और विद्या में पिता जैसा। सब अस्त्रों में निपुण। महाबली, महारथी।" | छोटी (CE 1.94.19–20) |
+| A03.3 | GAṄGĀ | 1.94.31–36 | "राजन्, जो आठवाँ पुत्र तुमने पहले मुझसे पाया था… यही है। नरश्रेष्ठ, इसे घर ले जाओ। इसने वसिष्ठ से अंगों सहित वेद पढ़े हैं। यह अस्त्रों में निपुण है, महान धनुर्धर, युद्ध में इंद्र के समान। उशना जो शास्त्र जानते हैं, वह यह पूरा जानता है। अंगिरा के पुत्र जो जानते हैं, वह भी। और जमदग्नि के पुत्र राम जो अस्त्र जानते हैं… वे भी इसमें हैं। राजधर्म और अर्थ जानने वाला यह महाधनुर्धर… मेरा अपना पुत्र… मैं तुम्हें देती हूँ। वीर, अपने वीर को घर ले जाओ।" | छोटी (CE 1.94.31–33, 35–36) |

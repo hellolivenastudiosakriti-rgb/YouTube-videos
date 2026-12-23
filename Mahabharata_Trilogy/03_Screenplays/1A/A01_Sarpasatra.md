@@ -1,6 +1,6 @@
 # Film 1A · A01 · सर्पसत्र की अग्नि (The snake-sacrifice fire)
 
-**Screenplay · v1 · 19 Dec 2026 · register B (locked)**
+**Screenplay · v2 · 23 Dec 2026 (v1: 19 Dec 2026) · register B (locked)**
 
 - **Film:** 1A प्रतिज्ञा. **Sequence:** A01, 0:00–0:02 (2 minutes), the cold open.
 - **Cards:** AD-08-08, AD-09-01, AD-09-03.
@@ -37,6 +37,8 @@
 - Mahābhārata ke paath ke phal wale lambe ansh (*0485–*0495, App. 32–34).
 
 **CE ki ek baareeki jo rakhi hai:** 1.56.8 mein "dono Pārtha (Bhīma aur Arjuna) aur Mādrī ke dono putra" hain. Spine card mein galti se "the twins and Arjuna" likha tha. Card theek kar diya hai.
+
+**Samay ka sudhaar (23 Dec):** Is sequence ki 7 lines apne samay mein nahi samaati thi. Film ke liye unhe chhota kiya hai, aur unmein se 1 sirf OTT mein hai. Poori lines section 9 mein hain, OTT version ke liye. Scene ke shuru hone ke samay bhi isi hisaab se badle hain; sequence ki kul lambaai wahi hai.
 
 ---
 
@@ -127,13 +129,13 @@ ACTION [BRIDGE]: हम उनकी बातें नहीं सुनत�
 
 ### A01.4 · प्रश्न
 
-`[AD-09-01] [CE 1.54.17–24] EXT. LOC_SARPASATTRA — NIGHT [DESIGN] · 0:00:50`
+`[AD-09-01] [CE 1.54.17–24] EXT. LOC_SARPASATTRA — NIGHT [DESIGN] · 0:00:40`
 
 ACTION [CE 1.54.17]: सबसे सम्मान पाए उन द्विजश्रेष्ठ से जनमेजय हाथ जोड़कर पूछते हैं।
 
 JANAMEJAYA (JAN_A) [CE 1.54.18–20]:
-"आपने कुरुओं और पांडवों को अपनी आँखों से देखा है। उनका चरित मैं आपसे सुनना चाहता हूँ।
-जो बड़े से बड़ा काम सहज कर जाते थे… उनमें फूट कैसे पड़ी?
+"आपने कुरुओं और पांडवों को अपनी आँखों से देखा है।
+…उनमें फूट कैसे पड़ी?
 और वह महायुद्ध, जिसने प्राणियों का अंत कर दिया… कैसे हुआ?"
 
 **⏱ 0:01 · HOOK · इंटेंसिटी 5**
@@ -146,7 +148,7 @@ ACTION [CE 1.54.21]: यह सुनकर कृष्ण द्वैपा�
 ACTION [BRIDGE]: नाम-पट्टी: **वैशंपायन**
 
 VYĀSA (VYA_B) [CE 1.54.22]:
-"कुरुओं और पांडवों में पहले जैसे फूट पड़ी… वह सब इन्हें बताओ। जो तुमने मुझसे सुना है।"
+"…पहले जैसे फूट पड़ी… वह सब इन्हें बताओ। जो तुमने मुझसे सुना है।"
 
 ACTION [CE 1.54.23–24]: गुरु की आज्ञा मानकर वैशंपायन राजा, सदस्यों और सब क्षत्रियों को वह पुराना इतिहास सुनाते हैं: कुरुओं और पांडवों की फूट, और राज्य का विनाश।
 
@@ -154,34 +156,30 @@ ACTION [BRIDGE]: हम वैशंपायन को बोलते दे�
 
 ### A01.5 · छह प्रश्न
 
-`[AD-09-03] [CE 1.56.1–11] EXT. LOC_SARPASATTRA — NIGHT [DESIGN] · 0:01:15`
+`[AD-09-03] [CE 1.56.1–11] EXT. LOC_SARPASATTRA — NIGHT [DESIGN] · 0:01:09`
 
 JANAMEJAYA [CE 1.56.1–3]:
-"आपने संक्षेप में सब कह दिया। अब विस्तार से कहिए। पूर्वजों का चरित सुनते हुए मेरा मन नहीं भरता।"
+"…अब विस्तार से कहिए। …मेरा मन नहीं भरता।"
 
 ACTION [BRIDGE]: हर प्रश्न पर आग की एक लौ उठती है। कैमरा सुनने वालों के चेहरों पर।
 
-JANAMEJAYA [CE 1.56.4–10]:
-"धर्म जानने वाले पांडवों ने उन्हें भी मारा जो मारे नहीं जाने चाहिए थे… और लोग फिर भी उनकी प्रशंसा करते हैं। यह कारण छोटा नहीं हो सकता।
-वे समर्थ थे, निर्दोष थे… फिर दुष्टों के दिए क्लेश उन्होंने क्यों सहे?
+JANAMEJAYA [CE 1.56.4, 6–7]:
+"धर्म जानने वाले पांडवों ने उन्हें भी मारा जो मारे नहीं जाने चाहिए थे… और लोग फिर भी उनकी प्रशंसा करते हैं।
 दस हज़ार हाथियों जितने बल वाले भीम ने… क्रोध कैसे रोका?
 और कृष्णा द्रौपदी… जो अपनी भयंकर दृष्टि से उन्हें भस्म कर सकती थी… उसने क्यों नहीं किया?"
 
 SOUND: एक पल के लिए आग की आवाज़ भी रुक जाती है।
 
-JANAMEJAYA [CE 1.56.8–10]:
-"जुए में जब दुष्ट बड़े भाई को छल रहे थे, तब दोनों पार्थ और माद्री के दोनों पुत्र उसके पीछे-पीछे कैसे चले?
-धर्म के पुत्र युधिष्ठिर ने वह क्लेश कैसे सहा, जिसके वे योग्य ही नहीं थे?
-और कृष्ण जिसके सारथी थे… उस अकेले अर्जुन ने इतनी सेनाओं को पितृलोक कैसे भेज दिया?"
+(OTT में: JANAMEJAYA, 1.56.8–10। पूरी पंक्ति भाग 9 में।)
 
 ### A01.6 · जय
 
-`[AD-09-03] [CE 1.56.12–13, 19, 33] EXT. LOC_SARPASATTRA — NIGHT [DESIGN] · 0:01:45`
+`[AD-09-03] [CE 1.56.12–13, 19, 33] EXT. LOC_SARPASATTRA — NIGHT [DESIGN] · 0:01:41`
 
 ACTION [CE 1.56.12]: वैशंपायन उत्तर देते हैं।
 
-VAIŚAṂPĀYANA (VAI_A) [CE 1.56.12–13]:
-"सब लोकों में पूजित महर्षि व्यास का पूरा मत मैं कहूँगा। सत्यवती के पुत्र ने इसे एक लाख श्लोकों में कहा है।"
+VAIŚAṂPĀYANA (VAI_A) [CE 1.56.12]:
+"…महर्षि व्यास का पूरा मत मैं कहूँगा।"
 
 VAIŚAṂPĀYANA [CE 1.56.19]:
 "…इस इतिहास का नाम है: जय।"
@@ -189,7 +187,7 @@ VAIŚAṂPĀYANA [CE 1.56.19]:
 ACTION [BRIDGE]: चुप्पी। आग की चटक।
 
 VAIŚAṂPĀYANA [CE 1.56.33]:
-"धर्म, अर्थ, काम और मोक्ष में… जो यहाँ है, वही और कहीं है। जो यहाँ नहीं है… वह कहीं नहीं।"
+"धर्म, अर्थ, काम और मोक्ष के विषय में… जो यहाँ है, वही अन्यत्र है। जो यहाँ नहीं… वह कहीं नहीं।"
 
 ACTION [BRIDGE]: आग की लपट पूरे परदे पर फैलती है…
 
@@ -320,3 +318,21 @@ The old draft was written before the CE read. This version fixes these points:
 | Janamejaya's question ends "किस दैव के वश में थे?" | 1.54.20 says their minds were possessed by fate; it is not a question about which fate | "जिनके मन पर दैव छा गया था" |
 | The six questions were missing | They are the CE's own list of what the story must answer (1.56.4–10) | A01.5 |
 | Title "महाभारत" after the cold open | The Story Design puts the film's title, "प्रतिज्ञा", after the vow | TITLE comes at the end of A04 |
+
+---
+
+## 9. OTT version: the lines the film shortens (23 Dec 2026)
+
+The film's clock did not have room for these lines at a speaking pace of 2.3 words a second. The film now speaks the short form in section 3 ("…" marks the cut). The OTT version speaks the whole line below. Nothing is lost, and no word was added: every cut form is made only of the whole line's words, except where the note under the table says so.
+
+| Scene | Speaker | CE | The whole line (OTT) | In the film |
+|---|---|---|---|---|
+| A01.4 | JANAMEJAYA | 1.54.18–20 | "आपने कुरुओं और पांडवों को अपनी आँखों से देखा है। उनका चरित मैं आपसे सुनना चाहता हूँ। जो बड़े से बड़ा काम सहज कर जाते थे… उनमें फूट कैसे पड़ी? और वह महायुद्ध, जिसने प्राणियों का अंत कर दिया… कैसे हुआ?" | छोटी (CE 1.54.18–20) |
+| A01.4 | VYĀSA | 1.54.22 | "कुरुओं और पांडवों में पहले जैसे फूट पड़ी… वह सब इन्हें बताओ। जो तुमने मुझसे सुना है।" | छोटी (CE 1.54.22) |
+| A01.5 | JANAMEJAYA | 1.56.1–3 | "आपने संक्षेप में सब कह दिया। अब विस्तार से कहिए। पूर्वजों का चरित सुनते हुए मेरा मन नहीं भरता।" | छोटी (CE 1.56.1–3) |
+| A01.5 | JANAMEJAYA | 1.56.4–10 | "धर्म जानने वाले पांडवों ने उन्हें भी मारा जो मारे नहीं जाने चाहिए थे… और लोग फिर भी उनकी प्रशंसा करते हैं। यह कारण छोटा नहीं हो सकता। वे समर्थ थे, निर्दोष थे… फिर दुष्टों के दिए क्लेश उन्होंने क्यों सहे? दस हज़ार हाथियों जितने बल वाले भीम ने… क्रोध कैसे रोका? और कृष्णा द्रौपदी… जो अपनी भयंकर दृष्टि से उन्हें भस्म कर सकती थी… उसने क्यों नहीं किया?" | छोटी (CE 1.56.4, 6–7) |
+| A01.5 | JANAMEJAYA | 1.56.8–10 | "जुए में जब दुष्ट बड़े भाई को छल रहे थे, तब दोनों पार्थ और माद्री के दोनों पुत्र उसके पीछे-पीछे कैसे चले? धर्म के पुत्र युधिष्ठिर ने वह क्लेश कैसे सहा, जिसके वे योग्य ही नहीं थे? और कृष्ण जिसके सारथी थे… उस अकेले अर्जुन ने इतनी सेनाओं को पितृलोक कैसे भेज दिया?" | सिर्फ़ OTT |
+| A01.6 | VAIŚAṂPĀYANA | 1.56.12–13 | "सब लोकों में पूजित महर्षि व्यास का पूरा मत मैं कहूँगा। सत्यवती के पुत्र ने इसे एक लाख श्लोकों में कहा है।" | छोटी (CE 1.56.12) |
+| A01.6 | VAIŚAṂPĀYANA | 1.56.33 | "धर्म, अर्थ, काम और मोक्ष में… जो यहाँ है, वही और कहीं है। जो यहाँ नहीं है… वह कहीं नहीं।" | छोटी (CE 1.56.33) |
+
+**Note:** 1.56.33 now uses the words of the trailer's take ("के विषय में…", "अन्यत्र"), so that the film and the trailer speak the same line. *anyatra* is the CE's own word (1.56.33).

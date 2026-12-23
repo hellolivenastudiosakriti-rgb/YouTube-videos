@@ -1,6 +1,6 @@
 # AD BREAKS — AUTO-GENERATED from `05_Scene_Index_GENERATED.md` (`tools/ad_breaks.py`)
 
-**56 breaks in 25 chapters.** Placed by rule; the Brain strengthens any weak hook in the script pass.
+**55 breaks in 25 chapters.** Placed by rule; the Brain strengthens any weak hook in the script pass.
 
 **YouTube facts (checked 5 Dec 2026):**
 - Mid-rolls are possible only on monetized videos of 8 minutes or more. Every chapter qualifies (17:30–32:15).
@@ -16,12 +16,11 @@
 5. About one break per 8 minutes. This is a rule of thumb, not a YouTube rule.
 6. Upload with these manual slots and automatic slots on.
 
-## P1C01 · शंखनाद (21:05) — 2 breaks
+## P1C01 · प्रतिज्ञा (17:00) — 1 break
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 5:40 | P1C01S05 TITLE | Lamba kheecha hua "म…हा…भा…र…त" (aapki maang ke mutabik). | P1C01S06 EXT. GAṄGĀ, HASTINAPURA — PRE-DAWN (YEARS EARLIER) |
-| 2 | 14:05 | P1C01S10 EXT. FISHERMEN'S SETTLEMENT — NIGHT | Ek machhuara raja se zyada taakatwar nikalta hai. | P1C01S11 INT. ŚAṀTANU'S CHAMBER — NIGHTS LATER |
+| 1 | 8:32 | P1C01S12 EXT. FOREST — DAY: THIRTY-SIX YEARS | Chhattees saal ek chehre par. | P1C01S13 EXT. GAṄGĀ — LATE AFTERNOON: THE RIVER HELD BY ARROWS |
 
 ## P1C02 · टूटता वंश (25:55) — 2 breaks
 

@@ -2,30 +2,36 @@
 
 | Part | Chapters | Runtime | Clips to generate (incl. auto alt-takes) | VO characters (ElevenLabs) |
 |---|---|---|---|---|
-| भाग १ — प्रतिज्ञा और सभा | 7 | 202 min 55 s | 2446 | 73,588 |
+| भाग १ — प्रतिज्ञा और सभा | 7 | 198 min 50 s | 2486 | 75,366 |
 | भाग २ — वन और शंख | 8 | 176 min 35 s | 1864 | 52,251 |
 | भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | 10 | 238 min 05 s | 2417 | 97,958 |
 | ट्रेलर (Trailer) | 1 | 2 min 54 s | 4 new + 64 film clips pulled | 0 new (25 lines cut from film takes) |
 
-## P1C01 · शंखनाद — भाग १, अध्याय १ (≈0:00 – 21:05) — 21:05 · 212 clips (47 auto alt-takes)
+## P1C01 · प्रतिज्ञा — भाग १, अध्याय १ (≈0:00 – 17:00) — 17:00 · 252 clips (54 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
-| P1C01S01 | EXT. KURUKṢETRA — PRE-DAWN, DAY ONE (COLD OPEN) | 1:30 | LOC_KURU_PLAIN | BHS_D KRS_C ARJ_H BHM_H YUD_H NAK_H SAH_H CR_HORSE_WHITE_ARJUNA CR_APE_BANNER X_SOLDIER_KURU X_SOLDIER_PANDAVA | 6.23.12–19 | Film ant se shuru hota hai. Chehre chhupe — sirf hoth, haath, dhvaj, shankh. (Chehre Part II ke ant mein khulenge.) |
-| P1C01S02 | EXT. KURUKṢETRA — SUNRISE — THE CHARGE | 0:50 | LOC_KURU_PLAIN | X_CHARIOT_WARRIOR CR_HORSE_WAR CR_ELEPHANT_WAR | CREATIVE — consistent with Bhīṣma Parva battle descriptions; 18 akṣauhiṇīs (7 + 11) 5.149, 5.152 | Ek sawaal jo poori trilogy chalaega — "yah bhed kaise pada?" |
-| P1C01S03 | EXT. SARPASATTRA, TAKṢAŚILĀ — DUSK | 1:10 | LOC_SARPASATTRA | JAN_A SUT_A AST_A X_PRIEST_BLACK CR_SNAKES_SATTRA | 1.47.10–25; 18.5.29 | Aag mein girte saanp — yeh raja kaun hai, aur itni nafrat kyon? Bheed ke kinare ek baalak — kisi ko dikhta nahi. (Payoff P3C10.) |
-| P1C01S04 | EXT. SARPASATTRA — THE GATE | 1:45 | LOC_SARPASATTRA | VYA_B VAI_A JAN_A X_BRAHMIN | 1.54.1–24; 1.1.0; 1.56.19, 33 | Jise koi andar nahi aa sakta, uske liye pehredaar khud peechhe hat jaate hain. |
-| P1C01S05 | TITLE | 0:25 | LOC_SARPASATTRA |  | CREATIVE | Lamba kheecha hua "म…हा…भा…र…त" (aapki maang ke mutabik). |
-| P1C01S06 | EXT. GAṄGĀ, HASTINAPURA — PRE-DAWN (YEARS EARLIER) | 2:45 | LOC_GANGA_HASTINAPURA | GNG_A SHN_A X_NEWBORN | 1.92.44–55; 1.93.43–44 | Ek rani apne hi navjaat bachchon ko doobati hai — saat baar — aur raja kuchh pooch nahi sakta. |
-| P1C01S07 | EXT. GAṄGĀ — DAY (36 YEARS LATER) — ELEVATION #1 "जिसने गंगा रोक दी" | 2:15 | LOC_GANGA_ARROWDAM | SHN_B BHS_A GNG_A | 1.94.18–36 (36 years = 16+8+4+8, 1.94.18; right hand 1.94.29; he does not recognise Gaṅgā 1.94.30) | Mahānadī ruk gayi hai. Kisne roki? |
-| P1C01S08 | INT. HASTINAPURA COURT — DAY — "चार स्वर्ण वर्ष" | 0:45 | LOC_HASTINAPURA_COURT | BHS_A SHN_B X_COURTIER X_CITIZEN | 1.94.37–40 | Sukh ke chaar saal — jinke baad sab badal jaayega. |
-| P1C01S09 | EXT. YAMUNĀ BANK — DUSK | 1:10 | LOC_YAMUNA_FERRY | SHN_B SVT_A | 1.94.41–45 | Hawa mein ek sugandh — jiska koi srot nahi. |
-| P1C01S10 | EXT. FISHERMEN'S SETTLEMENT — NIGHT | 1:30 | LOC_DASA_SETTLEMENT | SHN_B DAS_A X_FISHERFOLK | 1.94.46–53 | Ek machhuara raja se zyada taakatwar nikalta hai. |
-| P1C01S11 | INT. ŚAṀTANU'S CHAMBER — NIGHTS LATER | 1:30 | LOC_HASTINAPURA_CHAMBERS | SHN_B BHS_A MIN_A | 1.94.54–66 | Pita pyaar mein beta se jhooth bolta hai. Beta sach dhoondh nikaalta hai. |
-| P1C01S12 | EXT. DĀŚA'S ASSEMBLY — TWILIGHT — THE VOW | 4:00 | LOC_DASA_SETTLEMENT | BHS_A DAS_A SVT_A X_KING X_FISHERFOLK | 1.94.67–92 (Satyavatī present 1.94.91; vow before kings 1.94.77, 86) | Woh kya chhodne ko taiyaar hai jo koi aur kabhi na chhode? |
-| P1C01S13 | INT. HASTINAPURA COURT — NIGHT — THE BOON | 1:30 | LOC_HASTINAPURA_COURT | SHN_B BHS_A SVT_A X_KING X_COURTIER | 1.94.92–94 | (chapter end) Yeh vardan use teer ki shayya par 58 raatein zinda rakhega. — "pratigya ne sinhasan bacha liya… par vansh?" |
+| P1C01S01 | EXT. SARPASATTRA, TAKṢAŚILĀ — NIGHT: THE SNAKES, THE SAGE | 0:40 | LOC_SARPASATTRA | JAN_A VYA_B X_PRIEST_BLACK X_BRAHMIN X_KING CR_SNAKES_SATTRA CR_COW | 1.1.0 (the invocation, written, not spoken); 1.47.18–22 (image only: black garments, eyes red with smoke; snakes white, black and blue, old and young); 1.53.31 (tales told in the intervals of the rite); 1.54.1–16 (consecrated Janamejaya, "like Indra among the gods" 1.54.8; Vyāsa comes with his pupils 1.54.7; the king rises 1.54.10; golden seat 1.54.11; water, arghya, a cow 1.54.13; divided the one Veda 1.54.5; Takṣaśilā 18.5.29) | Aasman se saanp aag mein girte hain. Yeh raja kaun hai? |
+| P1C01S02 | EXT. SARPASATTRA — NIGHT: THE QUESTIONS; "JAYA" | 1:20 | LOC_SARPASATTRA | JAN_A VYA_B VAI_A X_BRAHMIN X_KING | 1.54.17–24; 1.56.1–13, 19, 33 (the other questions, 1.56.8–10, are in the OTT version: A01 §9) | "उनमें फूट कैसे पड़ी?" (1.54.19): poori trilogy isi sawaal ka jawab hai. |
+| P1C01S03 | INT. BRAHMĀ'S HALL — THE ONE RAISED FACE | 0:36 | LOC_BRAHMA_SABHA | MHB_A BRM_A GNG_A X_DEVA_SABHA | 1.91.1–8 (a thousand aśvamedhas, a hundred vājapeyas 1.91.2; the moon-bright garment lifted by the wind 1.91.4; the gods lower their faces 1.91.5; "be born among mortals; then you will regain the worlds" 1.91.6; he chooses Pratīpa 1.91.7; she leaves with him in her mind 1.91.8. NOT CE: *0911 "she will wrong you; when you grow angry you will be free") | Saikdon sir jhukte hain. Ek chehra nahi jhukta (1.91.5). |
+| P1C01S04 | EXT. THE PATH FROM BRAHMĀ'S HALL — THE EIGHT VASUS | 0:50 | LOC_BRAHMA_SABHA | GNG_A X_VASU | 1.91.9–22 (their forms wasted, their lustre struck down 1.91.9; Vasiṣṭha's curse 1.91.11–13; "throw us into the water as soon as we are born" 1.91.18; "let one son remain" 1.91.19; an eighth of each one's vigour; "a hero, but without a son" 1.91.20–21; 1.91.17 is in the OTT version: A02 §9) | "जन्म लेते ही… हमें जल में फेंक देना।" (1.91.18) |
+| P1C01S05 | EXT. GAṄGĀ BANK — DAWN: PRATĪPA'S RIGHT THIGH | 1:00 | LOC_GANGA_HASTINAPURA | PRT_A GNG_A X_PRATIPA_QUEEN SHN_Y X_NEWBORN | 1.92.1–23 (many years at japa 1.92.1; the right thigh "like a śāla trunk" 1.92.3; "that is the seat of children and daughters-in-law" 1.92.9; "let him not ask my family; whatever I do, let your son never question" 1.92.14; Śaṃtanu, "born of one at peace" 1.92.18; the charge 1.92.20–22; Pratīpa crowns him and goes to the forest 1.92.23. NOT CE: *0918; *0920–*0924) | Shart pehle hi rakh di gayi: "उस पर तुम्हारा पुत्र कभी प्रश्न न करे।" (1.92.14) |
+| P1C01S06 | EXT. GAṄGĀ BANK — DAY: THE WOMAN ON THE BANK | 0:46 | LOC_GANGA_HASTINAPURA | SHN_A GNG_A | 1.92.24–42 (the famed bowman, always in the forest 1.92.24; alone along the bank 1.92.25; like Śrī, divine ornaments, a fine garment 1.92.26–27; "whoever you are, be my wife" 1.92.30–31; her terms 1.92.33–35; "so be it" 1.92.36; years, seasons, months pass unnoticed 1.92.42. NOT CE: *0929–*0943, "your father sent me", the chariot, a gāndharva marriage) | "जिस दिन रोका… उसी दिन मैं तुम्हें छोड़ दूँगी।" (1.92.35) |
+| P1C01S07 | EXT. GAṄGĀ — DAWN: SEVEN RIPPLES | 1:10 | LOC_GANGA_HASTINAPURA | GNG_A SHN_A X_NEWBORN | 1.92.43–48 (eight sons, bright as gods 1.92.43; each is put into the water as he is born 1.92.44; he says nothing, afraid she will leave 1.92.45; the eighth, "as if laughing" 1.92.46; 1.92.47–48. NOT CE: *0946 strangling; *0947) | Saat lehrein. Aathvi baar raja bol padta hai (1.92.46–47). |
+| P1C01S08 | EXT. GAṄGĀ — DAWN: "I AM GAṄGĀ" | 0:38 | LOC_GANGA_HASTINAPURA | GNG_A SHN_A X_NEWBORN | 1.92.49–55 (daughter of Jahnu 1.92.49; the eight Vasus 1.92.50; the promise to the Vasus 1.92.53; "I go… know him as born of me, given by Gaṅgā" 1.92.54–55); 1.93.1–4 (his question. NOT CE: *0950) | "मैं गंगा हूँ, जह्नु की पुत्री।" (1.92.49) |
+| P1C01S09 | SHADOW-PUPPET INLAY — THE COW THAT GAVE EVERYTHING | 0:44 | LOC_VASISHTHA_HERMITAGE | GNG_A | 1.93.5–42 (Vasiṣṭha, son of Varuṇa 1.93.5; the wish-giving cow of his fire-rite 1.93.9; the Vasus and their wives 1.93.11–17; ten thousand years of youth in her milk 1.93.18–19; the theft 1.93.26; the curse 1.93.31; seven are freed within a year, Dyaus lives long among men and gives up women 1.93.36–39; the boon they asked of Gaṅgā 1.93.40–41. NOT CE here: the name Nandinī; "Prabhāsa"; *0953) | "यह द्यौ… बहुत समय मनुष्यों में रहेगा।" (1.93.37): wahi Bhīṣma hai. |
+| P1C01S10 | EXT. GAṄGĀ — DAWN: GAṄGĀ'S GIFT | 0:16 | LOC_GANGA_HASTINAPURA | GNG_A SHN_A X_NEWBORN | 1.93.43–45ab (she vanishes there, taking the boy 1.93.43; his two names, Devavrata and Gāṅgeya 1.93.44; Śaṃtanu goes home in grief 1.93.45. NOT CE: *0958 "grown, he will come back to you") | Nadi khaali hai. Bete ka naam reh gaya (1.93.44). |
+| P1C01S11 | EXT. HASTINAPURA — DAY: THE KING OF THE EARTH | 0:08 | LOC_HASTINAPURA_CITY | X_CITIZEN | 1.93.45cd–46; 1.94.10 (he rules the sea-girt earth from Hāstinapura; 1.94.6, 13 are in the OTT version: A03 §9) | "उन्हीं यशस्वी राजा का इतिहास महाभारत कहलाता है।" (1.93.46) |
+| P1C01S12 | EXT. FOREST — DAY: THIRTY-SIX YEARS | 0:24 | LOC_SAL_FOREST | SHN_B | 1.94.18–20 (sixteen, eight, four and eight more: no pleasure in women, a forest-goer 1.94.18; Gāṅgeya Devavrata, skilled in all weapons 1.94.19–20. NOT CE: *0966 "he wasted himself in tapas") | Chhattees saal ek chehre par. |
+| P1C01S13 | EXT. GAṄGĀ — LATE AFTERNOON: THE RIVER HELD BY ARROWS | 1:14 | LOC_GANGA_ARROWDAM | SHN_B BHS_A GNG_A | 1.94.21–36 (a deer shot; little water in the Bhāgīrathī 1.94.21; a youth, handsome and tall 1.94.23; a divine weapon like Indra; the whole Gaṅgā covered with sharp arrows 1.94.24; the king amazed, does not know him 1.94.25–26; the youth clouds his mind and vanishes 1.94.27; "show him!" 1.94.28; the right hand, the ornaments 1.94.29; he does not know Gaṅgā 1.94.30; 1.94.31–36. NOT CE: the dam bursting; *0969, *0972) | Mahanadi mein paani nahi hai. Kisne roka? |
+| P1C01S14 | INT. HASTINAPURA COURT — DAY: THE YUVARĀJA; FOUR YEARS | 0:14 | LOC_HASTINAPURA_COURT | SHN_B BHS_A X_CITIZEN X_COURTIER | 1.94.37–40 (shining like the sun 1.94.37; a city like Indra's; crowned Yuvarāja among the Pauravas 1.94.38; he pleases the Pauravas, his father, the kingdom 1.94.39; four years 1.94.40. NOT CE: *0974) | Sukh ke chaar saal, jinke baad sab badal jaayega. |
+| P1C01S15 | EXT. YAMUNĀ — LATE AFTERNOON: A FRAGRANCE WITHOUT A NAME | 1:16 | LOC_YAMUNA_FERRY | SHN_B SVT_A | 1.94.41–45 (an indescribable fragrance 1.94.41; a dāśa girl of divine form 1.94.42; dark-eyed 1.94.43; "I ply the boat for dharma" 1.94.44; he desires her 1.94.45) | Hawa mein ek sugandh, jiska varnan nahi ho sakta (1.94.41). |
+| P1C01S16 | EXT. THE FISHERS' SETTLEMENT — DUSK: THE PRICE | 0:58 | LOC_DASA_SETTLEMENT | SHN_B DAS_A X_FISHERFOLK | 1.94.46–53 (1.94.47–49 the wish; 1.94.50 "what can be given I will give"; 1.94.51 "her son alone shall be king after you"; he will not give it though desire burns him 1.94.52; back to Hāstinapura 1.94.53. NOT CE: *0975) | "आपके बाद वही राजा बने।" (1.94.51) |
+| P1C01S17 | INT. THE KING'S CHAMBER — NIGHT: HALF THE TRUTH | 1:30 | LOC_HASTINAPURA_CHAMBERS | SHN_B BHS_A MIN_A | 1.94.54–66 (sunk in thought 1.94.54; the son's question 1.94.55; "you are my only child… one son is no son" 1.94.56–59; "you are brave and always armed… that is the whole cause" 1.94.62–63; he goes away thinking 1.94.64; the old minister tells him the fisher's demand 1.94.65–66; 1.94.60 is in the OTT version: A04 §10. NOT CE: *0976–*0982; App. 54, the charioteer tells him) | Pita aadha sach bolte hain. Beta poora sach dhoondh leta hai. |
+| P1C01S18 | EXT. THE FISHERS' SETTLEMENT — DAY: THE VOW | 2:38 | LOC_DASA_SETTLEMENT | BHS_A DAS_A SVT_A X_KSHATRIYA_ELDERS X_KING X_FISHERFOLK | 1.94.67–92 (with aged kṣatriyas 1.94.67; the assembly of kings 1.94.68; the fisher's doubt 1.94.74–76; the first promise 1.94.78–79; the second doubt 1.94.82–84; 1.94.85–87; the vow 1.94.88; the hair stands on end, "I give" 1.94.89; the flowers, "this is Bhīṣma" 1.94.90; "Mother, mount the chariot" 1.94.91; the ride 1.94.92; 1.94.70, 72 are in the OTT version: A04 §10. NOT CE: *0983–*0988, the long vow with "I will be ūrdhvaretas") | Jo koi nahi chhod sakta, woh kya chhodega? |
+| P1C01S19 | INT. HASTINAPURA COURT — EVENING: THE BOON; TITLE | 0:38 | LOC_HASTINAPURA_COURT | BHS_A SHN_B SVT_A X_KING | 1.94.92–94 (he tells Śaṃtanu 1.94.92; the kings praise the hard deed, together and one by one 1.94.93; the glad father himself gives svacchanda-maraṇa 1.94.94. NOT CE: *0990 he grieved; *0991–*0993 "death will not touch you") | (chapter end) Mrityu, uski apni ichchha se (1.94.94). Title. |
 
-## P1C02 · टूटता वंश — भाग १, अध्याय २ (≈21:05 – 47:00) — 25:55 · 252 clips (118 auto alt-takes)
+## P1C02 · टूटता वंश — भाग १, अध्याय २ (≈17:00 – 42:55) — 25:55 · 252 clips (118 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -49,7 +55,7 @@
 | P1C02S18 | EXT. RIVER STEPS — SATYAVATĪ LEAVES | 1:30 | LOC_GANGA_HASTINAPURA | VYA_B SVT_C AMK_B AML_B | 1.119.5–12 | Jisne yeh sab shuru kiya, woh ant dekhne se pehle chali jaati hai. |
 | P1C02S19 | EXT. HASTINAPURA PALACE ROOF — DUSK (CHAPTER HOOK) | 0:30 | LOC_HASTINAPURA_CITY | DUR_A YUD_A BHM_A ARJ_A NAK_A SAH_A | CREATIVE (sets up 1.119.14–27) | (chapter end) Ek baalak ki aankhon mein pehli baar nafrat. |
 
-## P1C03 · विष और अंगूठा — भाग १, अध्याय ३ (≈47:00 – 70:35) — 23:35 · 235 clips (126 auto alt-takes)
+## P1C03 · विष और अंगूठा — भाग १, अध्याय ३ (≈42:55 – 66:30) — 23:35 · 235 clips (126 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -69,7 +75,7 @@
 | P1C03S14 | EXT. TOURNAMENT ARENA — AFTERNOON — THE DISPLAY | 2:45 | LOC_RANGABHUMI | DHR_B GAN_B BHS_C KRP_A VID_B KUN_C DRO_C ASW_A BHM_B DUR_B ARJ_B YUD_B NAK_B SAH_B X_CITIZEN X_MUSICIAN | 1.124–1.125.26 (Dhṛtarāṣṭra's envy 1.124.6; Droṇa all in white with his son 1.124.17–18; the princes by age 1.124.22; "Sādhu, sādhu!" 1.124.26; the maces stopped by Aśvatthāman 1.125.3–5; Droṇa's introduction 1.125.7; golden kavaca 1.125.9; the crowd's titles 1.125.11–12; Kuntī's tears 1.125.13; Dhṛtarāṣṭra and Vidura 1.125.15–17; the seven weapons 1.125.19–20; iron boar and cow-horn 1.125.23–24) | Ek khel jo asli yudh banne wala tha. |
 | P1C03S15 | EXT. ARENA — THE ENTRY | 1:30 | LOC_RANGABHUMI | KRN_B DRO_C KRP_A ARJ_B DUR_B KUN_C X_CITIZEN | 1.125.26–1.126.9 | (chapter end) Dwaar par vajra jaisi thaap. Bheed khud raasta deti hai. Ek parvat chal kar aata hai. Aur ek bhai apne anjaan bhai ko lalkaarta hai. |
 
-## P1C04 · रंगभूमि और लाक्षागृह — भाग १, अध्याय ४ (≈70:35 – 97:55) — 27:20 · 287 clips (114 auto alt-takes)
+## P1C04 · रंगभूमि और लाक्षागृह — भाग १, अध्याय ४ (≈66:30 – 93:50) — 27:20 · 287 clips (114 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -100,7 +106,7 @@
 | P1C04S25 | INT. HASTINAPURA COURT — "TODAY PĀṆḌU HAS DIED" | 0:45 | LOC_HASTINAPURA_COURT | X_SERVANT DHR_B VID_B DUR_B X_KAURAVA_YOUTHS | 1.137.9–16 | Sab rote hain. Ek chehra kam rota hai — kyunki woh aur bhi jaanta hai. |
 | P1C04S26 | EXT. DEEP FOREST — NIGHT TO DUSK — SOUTH BY THE STARS | 1:00 | LOC_FOREST_NIGHT | YUD_B BHM_B KUN_C ARJ_B NAK_B SAH_B | 1.137.17–23; 1.138.1–8 | (chapter end, INTERVAL) Hastinapura shok manaata hai; Vidura kam. Aur andhere jungle mein Bhīma sabko uthaaye dakshin jaata hai — jab tak koi aage nahi chal sakta. |
 
-## P1C05 · अग्निकन्या — भाग १, अध्याय ५ (≈97:55 – 140:55) — 43:00 · 557 clips (168 auto alt-takes)
+## P1C05 · अग्निकन्या — भाग १, अध्याय ५ (≈93:50 – 136:50) — 43:00 · 557 clips (168 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -172,7 +178,7 @@
 | P1C05S66 | EXT. YAMUNĀ PLEASURE-GROUND — AFTERNOON — "IT'S HOT, KṚṢṆA" | 0:12 | LOC_YAMUNA_GROVE | ARJ_D KRS_A X_MAID DRP_B SUB_A | 1.214.14–25 (NOT CE: Kṛṣṇa surveying Khāṇḍava, App. I No. 117; *2101; Satyabhāmā *2102; *2103) |  |
 | P1C05S67 | EXT. YAMUNĀ, A LOVELY SPOT NEARBY — AFTERNOON — A STRANGER (CHAPTER HOOK) | 0:13 | LOC_YAMUNA_GROVE | KRS_A ARJ_D AGN_A | 1.214.26–32 (NOT CE: a lion-throne *2104; "come to burn Khāṇḍava" *2105; Kṛṣṇa knowing it is Agni *2106; "dressed in rags", Ganguli) | (chapter end) Do mitra akele — aur ek brāhmaṇ, shaal vriksh-sa lamba, tape sone-sa, tej se jalta hua. |
 
-## P1C06 · खांडव और मय-सभा — भाग १, अध्याय ६ (≈140:55 – 170:55) — 30:00 · 389 clips (104 auto alt-takes)
+## P1C06 · खांडव और मय-सभा — भाग १, अध्याय ६ (≈136:50 – 166:50) — 30:00 · 389 clips (104 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -228,7 +234,7 @@
 | P1C06S50 | INT. DHṚTARĀṢṬRA'S CHAMBER → THE NEW HALL — "THE DICE ARE MY ARROWS" | 0:30 | LOC_HASTINAPURA_CHAMBERS LOC_DYUTA_SABHA | DHR_B DUR_C SHK_B X_CRAFTSMAN VID_B | 2.50.1–28; 2.51.1–26 (win or lie slain 2.50.27; "the dice my arrows" 2.51.3; the hall built 2.51.17–19; "the world moves under the Ordainer" 2.51.25. NOT CE: *0488–*0495) | Śakuni: "दाँवों को मेरे धनुष जानो, पासों को मेरे बाण।" |
 | P1C06S51 | INT. INDRAPRASTHA → THE ROAD → HĀSTINAPURA — "CHALLENGED, I NEVER TURN BACK" | 0:38 | LOC_INDRAPRASTHA_HALL LOC_HASTINAPURA_ROAD LOC_HASTINAPURA_CHAMBERS LOC_DYUTA_SABHA | YUD_D VID_B BHM_D ARJ_D NAK_D SAH_D DRP_B DHR_B GAN_B X_KURU_BRIDE BHS_C DRO_C KRN_C KRP_A DUR_C SHL_A SHK_B | 2.52.1–37 ("in dice there is quarrel" 2.52.10; "I tried to stop it" 2.52.11; the players 2.52.13; the vow 2.52.16; Draupadī first 2.52.17; the daughters-in-law 2.52.32; into the hall at dawn 2.52.37. NOT CE: the invitation at night; App. I No. 30) | (chapter end) Yudhiṣṭhira: "ललकारा जाकर, मैं कभी नहीं लौटता" — aur hazaar khambhon waali sabha ka darwaaza khulta hai. |
 
-## P1C07 · द्यूत — भाग १, अध्याय ७ (≈170:55 – 202:55) · PART I CLIMAX — 32:00 · 514 clips (110 auto alt-takes)
+## P1C07 · द्यूत — भाग १, अध्याय ७ (≈166:50 – 198:50) · PART I CLIMAX — 32:00 · 514 clips (110 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -589,11 +595,11 @@
 | Item | Count | Minutes |
 |---|---|---|
 | ELM | 4 | 3:25 |
-| FLOW | 241 | 425:53 |
+| FLOW | 241 | 426:13 |
 | SIL | 9 | 0:00 |
 | THEME-FLOW | 17 | 46:00 |
 | TRAILER-FLOW | 7 | 2:45 |
 | TRAILER-SIL | 4 | 0:00 |
 | ElevenLabs SFX defined (of which seamless loops) | 152 (48) | — |
-| Voices defined (VOX) | 121 | — |
-| Dialogue + narration lines | 1733 | 223,797 characters for TTS/STS |
+| Voices defined (VOX) | 125 | — |
+| Dialogue + narration lines | 1745 | 225,575 characters for TTS/STS |

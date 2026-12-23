@@ -1,4 +1,4 @@
-# P1C06 · खांडव और मय-सभा — भाग १, अध्याय ६ (≈140:55 – 170:55) — COMPILED CLIP PROMPTS (auto-generated)
+# P1C06 · खांडव और मय-सभा — भाग १, अध्याय ६ (≈136:50 – 166:50) — COMPILED CLIP PROMPTS (auto-generated)
 
 Paste each block into Google Flow. Attach the listed reference sheets as Ingredients. Line text is for lip-shape only; final voice = ElevenLabs (see _vo.csv).
 

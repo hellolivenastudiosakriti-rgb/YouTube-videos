@@ -2,7 +2,7 @@
 
 Har character look ki **pehli approved sheet** ko us character ki baaki sheets mein face-reference banaiye (00_PRODUCTION_WORKFLOW.md niyam 2–3). Ek bhi sheet badli to uske saare clips dobara.
 
-**38 character / group sheets · 6 extras · 3 creatures · 21 location plates**
+**38 character / group sheets · 7 extras · 3 creatures · 21 location plates**
 
 
 ### `SHK_B` — शकुनि (सौबल) · Saubala · 55–75
@@ -54,7 +54,13 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 ### `LOC_DASA_SETTLEMENT` — location plate
 Trailer: TRL01S02-01, TRL01S02-02, TRL01S02-03
 ```text
-a fishermen's settlement on the river: huts of reed and mud, drying nets on poles, smoke, fish-oil lamps, an open assembly ground under a great tree with a woven screen at its edge
+a fishermen's settlement on the river: huts of reed and mud, drying nets on poles, smoke, fish-oil lamps, an open assembly ground under a great tree
+```
+
+### `X_FISHERFOLK` — extras
+Trailer: TRL01S02-02
+```text
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: fishermen and women, nets, shell ornaments; six varied individuals, full body.
 ```
 
 ### `X_KING` — extras
