@@ -95,8 +95,29 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | VSM_B | CH_VISHVAMITRA | Viśvāmitra at tapas (1.65.20) | ~45 | a warrior's shoulders gone thin, matted hair, ash, a glow like banked coals under the skin [DESIGN] | S08 |
 | SVD_A | CH_BHARATA | Sarvadamana, who will be Bharata (1.68.4–8) | 6, big for his age | lion's build, white pointed teeth, a wheel mark on his palm, a wide brow; bark cloth, a rope over his shoulder | S08 |
 | BRT_A | CH_BHARATA | Bharata the emperor (1.69.47) | ~30 | the same brow and palm; white and gold, a wheel of light behind him [DESIGN] | S08, S09 |
-| YAY_B | CH_YAYATI | Yayāti, old by the curse (1.70.33) | aged | in S08 only a bent leather shadow and a voice; face in S09 | S08, S09 |
-| PUU_A | CH_PURU | Pūru, the youngest (1.70.40) | ~18 | in S08 only a small leather shadow and a voice; face in S09 | S08, S09 |
+| YAY_B | CH_YAYATI | Yayāti, old by the curse (1.70.33) | aged | in S08 only a bent leather shadow and a voice; in S09 the face: white beard and hair, a web of wrinkles, thin, the crown too big (1.79.5); later bark cloth in the forest (1.81.11) | S08, S09 |
+| PUU_A | CH_PURU | Pūru, the youngest (1.70.40) | ~18 | in S08 only a small leather shadow and a voice; in S09 the face: open, his mother's straight back, green cotton; old for a thousand years with eyes of eighteen [DESIGN] | S08, S09 |
+| SKR_A | CH_SHUKRA | Śukra, Kāvya Uśanas, teacher of the asuras (1.71.6) | ~60 | lean, iron-grey hair, one white streak, dark silver-grey silk, a gaze that weighs; hands always warm for his daughter [DESIGN] | S09 |
+| KAC_A | CH_KACA | Kaca, Bṛhaspati's eldest son (1.71.10–17) | ~20 for a thousand years | handsome (1.71.38), clean-shaven, white cotton, a flute in his sash; his father's calm mouth | S09 |
+| DVY_A | CH_DEVAYANI | Devayānī in her father's house (1.71.23) | ~18 | dark, copper-red nails, polished jewelled earrings (1.73.17); a saffron upper cloth; she looks straight at people | S09 |
+| DVY_B | CH_DEVAYANI | Devayānī, Yayāti's queen (1.77.1) | ~30 | the same earrings, deep red silk and gold; the right hand often closed [DESIGN] | S09 |
+| SMT_A | CH_SHARMISHTHA | Śarmiṣṭhā, Vṛṣaparvan's daughter (1.73.6) | ~18 | tall, sweet laugh (1.77.11), green silk and copper crown-band, a small sword at her side (1.73.11) | S09 |
+| SMT_B | CH_SHARMISHTHA | Śarmiṣṭhā as Devayānī's slave (1.75.18) | ~18, later ~28 | the same straight back in undyed cotton, no jewels, barefoot | S09 |
+| VPV_A | CH_VRISHAPARVAN | Vṛṣaparvan, king of the asuras (1.75.1) | ~50 | broad, copper crown, deep green and bronze, a heavy ring; a king who has to swallow his pride [DESIGN] | S09 |
+| GHN_A | CH_GHURNIKA | Ghūrṇikā, the maid (1.73.24) | ~20 | plain rust cotton, quick feet, hair coming loose | S09 |
+| YAY_A | CH_YAYATI | Yayāti, young king (1.73.14) | ~25 | calm, strong, famed (1.73.21); ivory and gold hunting dress, a light beard; Nahuṣa's high forehead | S09 |
+| YAY_C | CH_YAYATI | Yayāti in heaven and in his fall (1.82.1; 1.83.7) | looks ~25 | young, garlanded, bright as fire (1.83.7; 1.87.5); white and gold cloth that streams upward as he falls | S09 |
+| YDU_A | CH_YADU | Yadu, Devayānī's elder son (1.79.1) | ~28 | the eldest and best (1.79.1); red silk, a full beard, sure of the throne | S09 |
+| TRV_A | CH_TURVASU | Turvasu, Devayānī's second son (1.79.8) | ~26 | red and black, rings, scented | S09 |
+| DRY_A | CH_DRUHYU | Druhyu, Śarmiṣṭhā's eldest (1.79.15) | ~23 | green, a rider's belt | S09 |
+| ANU_A | CH_ANU | Anu, Śarmiṣṭhā's second (1.79.20) | ~21 | green and white, careful hands | S09 |
+| ASK_A | CH_ASHTAKA | King Aṣṭaka (1.83.6) | ~40 | royal ṛṣi, white and blue, the one who asks | S09 |
+| PRD_A | CH_PRATARDANA | King Pratardana (1.87.13) | ~38 | white and red, a warrior's arms | S09 |
+| VSN_A | CH_VASUMANAS | King Vasumanas, son of Ruśadaśva (1.88.1) | ~36 | white and yellow, a ready smile | S09 |
+| SIB_A | CH_SHIBI | King Śibi, son of Uśīnara (1.88.6) | ~34 | the plainest of the four, white cotton, no jewel left on him (1.88.18) | S09 |
+| SMV_A | CH_SAMVARANA | King Saṃvaraṇa, son of Ṛkṣa (1.89.30) | ~35 | travel-worn blue and gold; a king who has lost a kingdom once | S09, S12 |
+| VSH_A | CH_VASISHTHA | The ṛṣi Vasiṣṭha (1.89.36) | ~60 | white hair, white bark, a stillness that calms animals; no weapon ever | S09, S12 |
+| KRU_A | CH_KURU | Kuru, son of Saṃvaraṇa and Tapatī (1.89.42) | ~30 | sun-browned, plain ascetic cloth, his mother's light in his skin [DESIGN] | S09 |
 
 ## 3. New places
 
@@ -134,6 +155,11 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | LOC_DUHSHANTA_CITY | Duḥṣanta's city on the day of the hunt (1.63.5) | tall roofs full of women with flowers, one long street, open gates, full barns | S08 |
 | LOC_HUNT_FOREST | The waterless forest (1.63.12–13, 21) | thorn, bilva, khadira; stones and slopes; a dry river bed; beyond it a white barren plain (1.64.2) | S08 |
 | LOC_MALINI_ASHRAMA | Kaṇva's āśrama on the Mālinī (1.64.14–25) | a clear river with islands, trees that rain flowers, fire-houses, flower seats, wild beasts at peace | S08 |
+| LOC_VRISHAPARVAN_CITY | The city of Vṛṣaparvan, with Śukra's house (1.71.16; 1.75.1) | copper roofs, green stone, broad steps; the teacher's quiet court with a fire-house and a cow-yard beside the palace | S09 |
+| LOC_DRY_WELL | The wood like Caitraratha, the pool and the dry well (1.73.4, 15, 18) | flowering trees, a bathing pool, a stone well without water, hidden by creepers and grass | S09 |
+| LOC_YAYATI_CITY | Yayāti's city, like great Indra's (1.77.1), with the aśoka grove (1.77.2) | white palace, long pillared halls, a small house under red-flowering aśokas | S09 |
+| LOC_FOUR_KINGS_SACRIFICE | The ground of sacrifice of the four kings (1.84.21) | three fires on a high meadow, one tall column of smoke; the open sky above it is the real stage | S09 |
+| LOC_SINDHU_THICKET | The hiding place of the Bhāratas by the Sindhu (1.89.35) | river thickets under a mountain, cave-houses, children who have never seen their city | S09 |
 
 ## 4. New extras and creatures
 
@@ -163,6 +189,9 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | CR_HAWKS_VASU | The two hawks of Vasu's forest (1.57.42–46): one brown and quick, one larger and pale | S07 |
 | CR_SHAKUNTA | The birds that ring the child (1.66.10–11): many kinds, wings opened as one wall | S08 |
 | CR_FOREST_BEASTS | Tigers, lions, boars, elephants and buffaloes that the boy ties to trees (1.68.5–6): real animals, unhurt, ropes of creeper | S08 |
+| X_ASURA_PEOPLE | The asuras of Vṛṣaparvan's city (1.71.25; 1.75.25): tall people in copper, green and bronze cloth, well mannered, without horns or fangs [DESIGN] | S09 |
+| X_YAYATI_BOYS | Druhyu, Anu and Pūru as children of about 8, 6 and 4 (1.78.12): godlike boys in small green cloths | S09 |
+| CR_FIVE_CHARIOTS | Five golden chariots, blazing like tongues of fire (1.88.12), with horses of light | S09 |
 
 ## 5. The episodes
 
@@ -178,3 +207,4 @@ Built from `src/` by `tools/build_series.py`. The verse range is every verse of 
 | S06 | परीक्षित | 1.31–1.44 | 46:20 |
 | S07 | सर्पसत्र | 1.45–1.53, 1.55, 1.57.1–54, 1.57.76–106, 1.58–1.61 | 63:40 |
 | S08 | शकुंतला और भरत | 1.62–1.70 | 45:55 |
+| S09 | ययाति | 1.71–1.90 | 85:55 |
