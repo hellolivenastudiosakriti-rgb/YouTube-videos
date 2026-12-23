@@ -36,7 +36,7 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | BHG_A | CH_BHRIGU | Bhṛgu, head of the Bhārgava line (1.5.11) | ~55 | broad, copper-skinned, red-brown matted hair and beard, eyes that hold anger badly, wet bark cloth [DESIGN] | S03 |
 | PUL_A | CH_PULOMA | Pulomā, his wife, with child (1.5.11–12) | ~28 | gentle oval face, dark plait, white bark-dyed cotton, one hand always on her belly [DESIGN] | S03 |
 | RPL_A | CH_PULOMA_RAKSHASA | The rākṣasa Puloma (1.5.13; 1.7.26) | ageless | huge, grey-skinned, tusk-like lower teeth, a rich man's old gold on a beast's body, sad eyes for one moment [DESIGN] | S03 |
-| AGN_B | CH_AGNI | The fire in the fire-hall, speaking; "of seven flames" (1.5.26) | ageless | an altar fire with seven tongues that lean, rise and draw back like a face; no human features | S03 |
+| AGN_B | CH_AGNI | Agni as fire, speaking; "of seven flames" (1.5.26), "of every form" (1.20.6) | ageless | an altar fire with seven tongues that lean, rise and draw back like a face; no human features | S03, S05 |
 | SLK_A | CH_STHULAKESHA | The ṛṣi Sthūlakeśa (1.8.4) | ~65 → 80 | big soft man, a great mass of coarse white hair (his name), bark cloth | S03 |
 | MNK_A | CH_MENAKA | The apsaras Menakā (1.8.5) | ageless, ~22 | a slender dancer in mist-grey silk and pearls, hair loose as if always in wind, bare feet [DESIGN] | S03, S08 |
 | VSV_A | CH_VISHVAVASU | Viśvāvasu, king of the gandharvas (1.8.5) | ageless, ~40 | dark gold skin, a slim crown, a vīṇā across his back, sea-green silk [DESIGN] | S03 |
@@ -60,7 +60,14 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | SRI_A | CH_SHRI | Śrī, "clad in white" (1.16.34) | ageless | white silk, gold skin, a lotus; she looks at no one but Nārāyaṇa [DESIGN] | S04 |
 | SRD_A | CH_SURA | The goddess Surā (1.16.34) | ageless | amber silk, heavy-lidded, smiling at both sides alike [DESIGN] | S04 |
 | DHV_A | CH_DHANVANTARI | Dhanvantari with the white kamaṇḍalu (1.16.37) | ageless | a grave young physician-god, dark skin, white cloth still running with water [DESIGN] | S04 |
-| RHU_A | CH_RAHU | The dānava Rāhu in a god's form (1.17.4) | ageless | a handsome god's face over one that is not; his shadow falls the wrong way [DESIGN] | S04, S05 |
+| RHU_A | CH_RAHU | The dānava Rāhu in a god's form (1.17.4) | ageless | a handsome god's face over one that is not; his shadow falls the wrong way [DESIGN] | S04 |
+| NBR_A | CH_BRAHMIN_IN_THROAT | The brāhmaṇa in Garuḍa's throat (1.25.1) | ~40 | thin, sunburnt, fisher's cloth and a sacred thread, a faint ember light round him [DESIGN] | S05 |
+| NSI_A | CH_NISHADI_WIFE | His Niṣādī wife (1.25.3) | ~35 | strong sun-dark face, shell necklace, net-cord belt, dignity in every step [DESIGN] | S05 |
+| VBS_A | CH_VIBHAVASU | Vibhāvasu, the elder brother, "very wrathful" (1.25.10) | ~50 | heavy, slow, thick neck, bark cloth, a clenched fist [DESIGN] | S05 |
+| SPT_A | CH_SUPRATIKA_RISHI | Supratīka, the younger brother (1.25.10) | ~42 | tall, big-eared, restless, bark cloth, always turning towards the chest [DESIGN] | S05 |
+| BRP_A | CH_BRIHASPATI | Bṛhaspati, teacher of the gods (1.26.33) | ageless, ~60 | white beard, gold-yellow silk, a calm teacher who does not soften what he says [DESIGN] | S05, S08, S09 |
+| BHV_A | CH_BHAUVANA | Bhauvana, guardian of the soma, "like lightning and fire" (1.28.3) | ageless | a warrior whose body is one standing column of lightning, only the eyes steady [DESIGN] | S05 |
+| VYU_A | CH_VAYU | The Wind (1.28.8–9) | ageless | seen only by what he moves: dust, cloth and hair taking a tall man's shape for a moment [DESIGN] | S05 |
 
 ## 3. New places
 
@@ -80,6 +87,13 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | LOC_MERU | Mount Meru (1.15.5–9) | gold-lit peaks above the clouds, glowing herbs, a high terrace of raw jewels | S04, S05 |
 | LOC_CHURNED_SEA | The ocean that is churned, and its salt shore (1.15.12; 1.17.10) | a round blue sea under open sky; it turns white, then gold (1.16.27); the battle on a beach of black sand [DESIGN] | S04 |
 | LOC_SISTERS_SHORE | The ocean the sisters cross (1.19–1.20) | endless sea at sunrise, huge slow shapes below the surface, a far white strand where the horse stands | S04, S05 |
+| LOC_NAGA_ISLAND | Ramaṇīyaka, the nāgas' island (1.21.4; 1.23.1–5) | sea on every side, sandal trees that rain flowers, lotus lakes, bright water, painted houses | S05 |
+| LOC_NISHADA_COAST | The Niṣādas' home by the sea (1.24.2) | a wide fishing village at dawn: nets, boats, cooking fires, children [DESIGN] | S05 |
+| LOC_GAJA_KACCHAPA_LAKE | The lake of the elephant and the tortoise (1.25.20–23) | a lake between hills, broken banks, water never still [DESIGN] | S05 |
+| LOC_ALAMBA_TIRTHA | Alamba ford and the trees of the gods (1.25.27–33) | trees with gold boughs, others with gold and silver fruit and beryl branches, sea all round; one old tree larger than all | S05 |
+| LOC_SNOW_PEAK | The mountain without men (1.26.17–26) | snow-shut caves, peaks veined with gold and gems, no footprint anywhere | S05 |
+| LOC_AMRITA_FORT | Where the gods guard the amṛta (1.26.40–1.29.10) | a round plain above the clouds, a ring of fire, inside it the iron wheel over a dark well of gold light [DESIGN] | S05 |
+| LOC_KASHYAPA_SACRIFICE | Kaśyapa's sacrifice for a son (1.27.5) | an open sacrificial ground of the first age, hills of firewood, a path with one cow's hoof-print full of water | S05 |
 
 ## 4. New extras and creatures
 
@@ -100,6 +114,11 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | CR_AKUPARA | Akūpāra, king of tortoises (1.16.10): an island with slow, kind eyes | S04 |
 | CR_UCCHAIHSHRAVAS | The horse born of the churning (1.15.1–3): pure white, sea-foam mane, never quite still; the tail is kept out of clear sight till S05 | S04, S05 |
 | CR_KADRU_SONS | Kadrū's thousand nāga sons (1.14.8; 1.18.6): young snakes, every colour, one common movement | S04, S05, S06 |
+| X_VALAKHILYA | The Vālakhilyas, ṛṣis no bigger than a thumb-joint (1.27.8): hundreds, very thin, bark cloth, eyes shut in tapas; drinkers of sunbeams (1.26.11) | S05 |
+| CR_GAJA_SUPRATIKA | Supratīka as an elephant, six yojanas high (1.25.24): grey as a storm, the same restless ears | S05 |
+| CR_KACCHAPA_VIBHAVASU | Vibhāvasu as a tortoise, ten yojanas round (1.25.24): a hill with a fist of a head | S05 |
+| CR_ROHINA_TREE | The huge old rohiṇa tree that speaks (1.25.31): a face only when the bark moves | S05 |
+| CR_AMRITA_SERPENTS | The two serpents under the wheel (1.29.5–7): fire-coloured, lightning tongues, lidless eyes whose look burns to ash | S05 |
 
 ## 5. The episodes
 
@@ -111,3 +130,4 @@ Built from `src/` by `tools/build_series.py`. The verse range is every verse of 
 | S02 | उत्तंक | 1.3 | 27:50 |
 | S03 | पौलोम | 1.4–1.12 | 23:45 |
 | S04 | अमृत | 1.13–1.19 | 24:40 |
+| S05 | गरुड | 1.20–1.30 | 29:15 |
