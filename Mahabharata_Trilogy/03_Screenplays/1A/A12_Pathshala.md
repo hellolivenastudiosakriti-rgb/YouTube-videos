@@ -42,7 +42,7 @@
 
 **Look Bible, cards aur production mein CE sudhaar** (Captain ka niyam: "Abhi CE ke hisaab se hi chalte hai"):
 1. `EKL_A`: CE ke shabd: saanwla, dhool se sane ang, kaala mṛgcharm (1.123.18); jatā, cheer (1.123.30). Umr ~18 aur van ki lakdi ka dhanush [DESIGN].
-2. Naya look `KRN_Y` (Karṇa, paathshaala ka yuva): abhi sirf screenplay mein; production jab use karega tab Look Bible mein. Sahaj kavach aur kundal (1.104.11).
+2. Look `KRN_Y` (Karṇa, paathshaala ka yuva): Look Bible mein hai; A07 mein yehi yuva sirf peeth se dikhta hai, yahan pehli baar chehra. Sahaj kavach aur kundal (1.104.11).
 3. Cards AD-15-13 se 18: saari Lines aur Narration (CE), saare stars (*1382–*1404), App. 76–77, Ganguli ki galtiyan.
 4. Production `P1C03` S08–S13: CE ke bahar ki cheezein hatayi (section 8).
 
@@ -65,7 +65,7 @@
 | Vaiśaṃpāyana (voice only) | `CH_VAISHAMPAYANA` | Narrates 1.122.46–47; 1.123.1, 4, 9, 10–11, 37–44 |
 | Droṇa | `CH_DRONA`, look DRO_C (the ācārya). Its grey hair is [DESIGN] here: the CE gives it only in the war (7.165.49) | Teaches (1.122.45; 1.123.7–8); the tests (1.123.45–78) |
 | Princes of many lands | `X_KING` [DESIGN: young, in the dress of their lands] | Vṛṣṇis, Andhakas, kings of many lands (1.122.46; 1.123.9) |
-| Karṇa, young | `CH_KARNA`, NEW look `KRN_Y` (a youth at the school) [DESIGN: age]; the innate golden armour and the earrings (1.104.11); plain white lower garment as in KRN_B. Not yet in the Look Bible | Rādheya, the sūta's son (1.122.47) |
+| Karṇa, young | `CH_KARNA`, look `KRN_Y` (a youth at the school) [DESIGN: age]; the innate golden armour and the earrings (1.104.11); plain white lower garment as in KRN_B | Rādheya, the sūta's son (1.122.47) |
 | The Pāṇḍavas as boys (A12.1–A12.2) | YUD_A, BHM_A, ARJ_A, NAK_A, SAH_A | As at the end of A11 (1.122.45) |
 | The Pāṇḍavas as youths (from the A12.2 montage) | YUD_B, BHM_B, ARJ_B, NAK_B, SAH_B [DESIGN: time passes in the montage of 1.123.7–8] | "Accomplished in every skill" (1.123.45) |
 | Duryodhana and his brothers | DUR_A then DUR_B; `X_KAURAVA_BOYS`, then (after the montage of 1.123.7–8) `X_KAURAVA_YOUTHS` | 1.122.47; 1.123.40, 44, 56 |

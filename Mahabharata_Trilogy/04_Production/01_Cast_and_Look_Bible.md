@@ -15,6 +15,8 @@
 | CHAR | नाम | TIER | FACE DNA (locked, English for Flow/Veo) | NEVER | CE anchor | VOX |
 |---|---|---|---|---|---|---|
 | CH_BHISHMA | भीष्म (देवव्रत) | T1 | very tall, long-limbed, broad-shouldered man; long oval face, high cheekbones, deep-set steady eyes, strong straight nose, thin firm lips; wheat-brown skin; perfectly upright posture at every age | bronze conch, fantasy armour, crown of gems | white turban, white armour, white horses 6.16.40, 6.20.9; golden palm banner with five stars 6.16.41 | VOX_01 |
+| CH_BAHLIKA | बाह्लीक | T3 | the oldest of the Kurus, Śaṃtanu's brother (1.89.52; 1.90.46): very tall, stooped, long white beard to the waist, Śaṃtanu's straight nose, clouded kind eyes [face: DESIGN] | — | 1.89.52; 1.117.13; 1.124.2; 1.131.12 | — |
+| CH_SOMADATTA | सोमदत्त | T3 | a Kaurava elder (1.131.12; 1.177.14), father of great chariot-warriors: heavy, broad, square white beard, thick brows [face: DESIGN] | — | 1.117.13; 1.124.2; 1.131.12; 1.177.14 | — |
 | CH_KRISHNA | कृष्ण वासुदेव | T1 | lean medium-tall man with sapphire-dark skin, long almond eyes with a faint permanent half-smile, fine straight nose, full lips, smooth calm brow, black curling shoulder-length hair | peacock feather, blue body paint, halo, glowing aura, flute in battle | "pītakauśeyasaṁvīto maṇiśyāmo" 6.102.57; "pītavāsā" 5.92.52 | VOX_13 |
 | CH_ARJUNA | अर्जुन | T1 | dark-skinned (śyāma) lean man with high lion-like shoulders and long arms, long lotus-shaped eyes with intense focus, sharp straight nose, firm jaw; hard bowstring calluses and thin scars on both forearms | fair skin, bulky bodybuilder physique | "śyāmo yuvā… siṁhonnatāṁso… padmāyatākṣo" 15.32.7; bowstring scars 4.2.21 | VOX_07 |
 | CH_KARNA | कर्ण (वसुषेण, वैकर्तन) | T1 | very tall lion-built man (broad chest, narrow waist), warm golden-bronze skin with a natural sheen, large wide eyes, straight heavy brows, strong square jaw, calm proud mouth, long wavy dark hair | metal plate armour on the infant, modern gold jewellery | tall, "like a golden palm", lion-built, large-eyed 1.126.2–5 | VOX_09 |
@@ -25,10 +27,14 @@
 | CH_SAHADEVA | सहदेव | T1 | fair, handsome, a little slighter than his twin: squarer face, narrow thoughtful eyes, straight level brows, small mole on the left cheekbone, straight hair kept in a tight knot, watchful unsmiling mouth | identical face to Nakula | 15.32.8; pride of wisdom 17.2 | VOX_08S |
 | CH_DURYODHANA | दुर्योधन (सुयोधन) | T1 | tall, massively built mace-fighter with heavy shoulders and very thick powerful thighs, handsome hard face, thick black moustache, proud raised chin, hooded intense eyes, a sneer that turns into a laugh | cartoon villain makeup, horns, black eyeliner | thigh "like a plantain stem, elephant's trunk" 2.63.11; jewelled serpent banner 7.80.26 | VOX_10 |
 | CH_KUNTI | कुंती (पृथा) | T1 | fair woman of medium height, delicate but resolute face, large expressive dark eyes, fine nose, small firm mouth; silent endurance in the eyes | heavy makeup | daughter of Śūra, adopted by Kuntibhoja 1.104.1–3 | VOX_04 |
+| CH_KUNTIBHOJA | कुंतिभोज | T3 | a kindly, broad-faced Bhoja king of about fifty, full greying moustache and beard, the look of a man who loves guests [DESIGN: the CE gives no look] | — | 1.104.2–4 (Śūra's childless cousin and friend) | — |
+| CH_KUNTI_DHATRI | कुंती की धाय | T3 | a small, strong elderly nurse, square face, quick worried eyes, grey hair under a dark cloth [DESIGN: the CE gives no look] | — | 3.292.4, 7, 23 (1.104.13) | — |
 | CH_DHRITARASHTRA | धृतराष्ट्र | T1 | huge immensely strong man, broad heavy face, eyes open but unseeing (pale, unfocused, drifting), heavy brows, deep lines around the mouth, head always tilted to listen | dark glasses, closed sewn eyes | crushes the iron Bhīma 11.12 | VOX_02 |
 | CH_GANDHARI | गांधारी | T1 | tall regal woman with sharp high cheekbones, fine straight nose, composed lips, pale north-western complexion; eyes always covered by a dark cloth band folded many times | thin or transparent blindfold, visible eyes | blindfold "paṭṭa folded many times" 1.103.13 | VOX_17 |
+| CH_SUBALA | सुबल | T3 | an elderly mountain king of the north-west: tall, thin, hooked nose, pale weathered skin, deep doubtful eyes, short grey beard, a heavy ring he turns when he thinks; Gāndhārī's cheekbones, Śakuni's eyes [DESIGN: the CE gives no look] | — | 1.103.9–12 (his doubt, "eyeless", 1.103.11) | — |
 | CH_SHAKUNI | शकुनि (सौबल) | T1 | lean sharp-featured man from Gandhāra: pale skin, narrow clever light-brown eyes, hooked nose, thin lips with a habitual slight smile, thin pointed beard, long fingers; walks normally | limp, walking stick, bone dice, cartoon villain | portion of Dvāpara 1.61.72; dice-master 2.44 | VOX_11 |
 | CH_VIDURA | विदुर | T1 | slender man of medium height, calm intelligent face, deep-set kind eyes, prominent cheekbones, thin beard; always dressed simply | royal crown | son of a maidservant 1.100.23 | VOX_03 |
+| CH_DEVAKA_DAUGHTER | देवक की पुत्री (विदुर की पत्नी) | T3 | king Devaka's pāraśavī daughter, young and beautiful (1.106.12), brown skin, level calm eyes, a quiet smile [face: DESIGN] | — | 1.106.12–14 | — |
 | CH_DRONA | द्रोण | T1 | dark-skinned (śyāma) wiry brahmin-warrior, gaunt cheeks, piercing eyes under heavy brows, long nose, tight thin mouth; moves with the speed of a sixteen-year-old even in old age | fat, slow, white skin | "ākarṇapalitaḥ śyāmo vayasāśītipañcakaḥ … ṣoḍaśavarṣavat" 7.165.49 | VOX_14 |
 | CH_VYASA | व्यास (कृष्ण द्वैपायन) | T1 | very dark-skinned tall ascetic with tawny-brown matted hair and a tawny-brown beard, blazing deep-set eyes, gaunt powerful frame, the stillness of a mountain | white skin, neat white beard | "kr̥ṣṇasya kapilā jaṭā dīpte ca locane babhrūṇi … śmaśrūṇi" 1.100.5 | VOX_18 |
 | CH_SANJAYA | संजय | T1 | lean sūta in his fifties, clear watchful eyes, close-cropped grey beard, composed reporter's face | — | divine sight from Vyāsa 6.2 | VOX_20 |
@@ -46,11 +52,11 @@
 | CH_GANDHARVA_CHITRANGADA | चित्रांगद (गंधर्व) | T3 | otherworldly warrior with pale golden skin, long silver-black hair, cold eyes | wings, glow | 1.95 | — |
 | CH_AMBA | अंबा | T2 | princess with fierce eyes, strong jaw, wheat skin | — | 1.96; 5.170–193 | VOX_25 |
 | CH_AMBIKA | अंबिका | T3 | young princess, tall, dusky skin, blue-black curling hair, red nails, delicate face, frightened eyes | pale or very fair skin as her own colour | 1.96.54; 1.100 | — |
-| CH_AMBALIKA | अंबालिका | T3 | younger princess, tall, dusky skin, blue-black curling hair, red nails, soft face | pale or very fair skin as her own colour (she turns pale only from fear, 1.100.15–18) | 1.96.54; 1.100 | — |
+| CH_AMBALIKA | अंबालिका | T3 | younger princess, tall, dusky skin, blue-black curling hair, red nails, soft face | pale or very fair skin as her own colour (she turns pale only from fear, 1.100.15–18) | 1.96.54; 1.100 | VOX_U64 |
 | CH_SHALVA | शाल्व | T3 | proud king with a thick moustache and a cruel mouth | — | 1.96; 5.172 | VOX_U05 |
 | CH_VICHITRAVIRYA | विचित्रवीर्य | T3 | slender young king, handsome but sickly, hollow cheeks | — | 1.96 | — |
 | CH_DASI | दासी (विदुर-माता) | T3 | young maidservant with a calm dignified face, dark skin | — | 1.100.23 | — |
-| CH_PANDU | पांडु | T2 | tall king with very pale skin (pāṇḍu, 1.100.17–18); lion-chested, elephant-shouldered, bull-eyed, mighty (1.105.2, 6) | — | 1.100.17–18; 1.105.2, 6 | — |
+| CH_PANDU | पांडु | T2 | tall king with very pale skin (pāṇḍu, 1.100.17–18); lion-chested, elephant-shouldered, bull-eyed, mighty (1.105.2, 6) | — | 1.100.17–18; 1.105.2, 6 | VOX_U65 |
 | CH_DURVASAS | दुर्वासा | T3 | very tall, handsome brāhmaṇa blazing with tapas: honey-tawny (madhupiṅga), bearded, matted hair, a staff; fierce (ugra, ghora) yet sweet-spoken | white hair, an old man | 1.104.4–6; 3.287.4–5 | VOX_U06 |
 | CH_SURYA | सूर्य | T2 | a human-shaped blaze: tall man of golden-white light whose features show only at the edges, heat-shimmer around him | cartoon sun-god, chariot of seven horses | 1.104.8–12; 3.4.1; 5.144.1 | VOX_42 |
 | CH_RADHA | राधा | T3 | a sūta's wife of rare beauty (rūpeṇāsadṛśī, 3.293.2), childless and longing for a son, warm eyes | — | 1.104.14; 3.293.2 | — |
@@ -177,9 +183,11 @@
 
 | LOOK | CHAR | LOOK NAME | AGE | PARTS | SHEET | USED IN | LOOK DNA (locked) |
 |---|---|---|---|---|---|---|---|
-| BHS_A | CH_BHISHMA | Devavrata (Gaṅgā dam → vow) | 36–40 | P1 | full | P1C01 | age 38, black hair in a high topknot, short black beard, bare muscular torso, white cotton lower garment, plain gold armlets; for the vow a white upper cloth over one shoulder; great composite bow |
+| BHS_A | CH_BHISHMA | Devavrata (Gaṅgā dam → vow) | 36–40 | P1 | full | P1C01–P1C02 | age 38, black hair in a high topknot, short black beard, bare muscular torso, white cotton lower garment, plain gold armlets; for the vow a white upper cloth over one shoulder; great composite bow |
 | BHS_B | CH_BHISHMA | Regent (Kāśī) | ~60 | P1,P2 | full | P1C02, P2C08 (Ambā inlay) | age 60, black hair and beard heavily streaked with grey, topknot, white cotton garments with a plain gold neck-band; in battle a white quilted cotton cuirass with bronze scales and a white turban |
 | BHS_C | CH_BHISHMA | Pitāmaha (court) | ancient, appears 85–90 | P1,P2 | full | P1C02–P1C07, P2C06–P2C07 | very old but iron-strong, long white hair in a topknot, long white beard, deep lines, clear eyes; all-white cotton and wild-silk garments, white upper cloth, a plain gold ring |
+| BAH_A | CH_BAHLIKA | Kuru elder | ancient, appears ~90 | P1 | single | P1C02 | white wool and white cotton, a walking staff, an old-fashioned heavy gold torque [DESIGN] |
+| SMD_A | CH_SOMADATTA | Kuru elder | ~75 | P1 | single | P1C02 | white-and-maroon silk, gold armlets, a sheathed sword worn out of habit [DESIGN] |
 | BHS_D | CH_BHISHMA | Kurukṣetra (war) | same as C | P2,P3 | full | P2C06, P2C08, P3C01–P3C03, P3C10 | white turban, white armour of quilted cotton with silvered bronze scales, white upper cloth; white horses; tall pole with a golden palm-tree banner bearing five stars; white seashell conch with a copper rim |
 | BHS_E | CH_BHISHMA | Śaraśayyā | same as C | P3 | full | P3C03, P3C09 | lying held off the ground on hundreds of arrows through back and limbs, armour removed, white lower cloth stained with old blood and dust, white beard on the chest, head resting on three arrows driven into the earth, serene eyes |
 | KRS_A | CH_KRISHNA | Yuvā (Svayaṁvara → Rājasūya) | 25–36 | P1 | full | P1C05–P1C06 | clean-shaven, black curls tied with a narrow yellow cloth band, yellow silk lower garment and yellow upper cloth, simple gold earrings, a garland of wildflowers; when armed: thin razor-edged iron discus with a heavy hub, and a mace |
@@ -201,6 +209,7 @@
 | ARJ_L | CH_ARJUNA | Uttara-yātrī (armed muni) | ~37 | P2 | full | P2C02 | ARJ_E's matted locks and bark cloth, with a coat of mail, a leather arm-guard and iguana-skin finger-guards bound on, a sword, Gāṇḍīva and two inexhaustible great quivers (3.38.11, 15–16, 32) |
 | ARJ_M | CH_ARJUNA | Tapasvī (Himavat) | ~37 | P2 | full | P2C02–P2C03 | a garment of kuśa grass, a staff and a deerskin (3.39.21); wasting month by month; matted locks gleaming like lightning and lotus from constant bathing (3.39.24); Gāṇḍīva and the quivers kept by him |
 | KRN_A | CH_KARNA | Śiśu (newborn) | newborn | P1 | creature | P1C02 | newborn boy with living golden armour grown on his chest like fine skin-scales and two softly glowing earrings — organic, not metal plates |
+| KRN_Y | CH_KARNA | Vasuṣeṇa, a youth | ~17 | P1 | single | P1C02 | a lean, tall youth, hair loose to the shoulders; the born golden armour lies on his chest and back like living gold scales (1.104.11), two earrings that light his face; plain white lower cloth, bare feet [the age is DESIGN; the same face as KRN_B, younger] |
 | KRN_B | CH_KARNA | Kavacadhārī yuvā | 24–30 | P1 | full | P1C03–P1C05 | light stubble, hair loose to the shoulders, born-with golden armour covering chest and back like living gold scales that move with breath, two earrings of light on his face; plain white lower garment all through the arena, also after the consecration (his head wet, 1.127.2); red-and-gold Aṅga royal garments in later scenes [changed 21 Dec: the garments are DESIGN; crown and ornaments are star *1425, not shown] |
 | KRN_C | CH_KARNA | Aṅgarāja (mature, armoured) | 40–54 | P1,P2 | full | P1C06–P1C07, P2C01, P2C04–P2C06 | short beard, hair tied back, the same living golden armour and earrings, crimson-and-gold Aṅga royal garments, gold armlets; bow Vijaya |
 | KRN_D | CH_KARNA | Vaikartana (after the cutting) | 54–55 | P2,P3 | full | P2C05, P2C07–P2C08, P3C01, P3C03, P3C10 | short beard, bare unscarred chest with a faint sunlit radiance, simple white and saffron garments, no armour, bare whole earlobes |
@@ -259,6 +268,8 @@
 | KUN_A | CH_KUNTI | Kanyā | ~15 | P1 | full | P1C02 | slender girl, hair in a long braid, plain palace cotton |
 | KUN_B | CH_KUNTI | Rānī / Mātā | 20–32 | P1 | full | P1C02 | queen in red-and-gold cotton, then forest cotton, hair in a coiled braid |
 | KUN_C | CH_KUNTI | Vidhavā | 33–45 | P1 | full | P1C02–P1C06 | widow's plain white cotton, no ornaments, hair pulled back |
+| KBJ_A | CH_KUNTIBHOJA | Bhoja king | ~50 | P1 | single | P1C02 | saffron cotton and white silk, a gold diadem, garland; no arms, he receives guests [DESIGN] |
+| KDH_A | CH_KUNTI_DHATRI | At the river, midnight | ~60 | P1 | single | P1C02 | dark plain cotton, a shawl over her head, no ornaments; only ever seen in the dark in 1A (the full scene is in 1B, VA-32-06) [DESIGN] |
 | KUN_D | CH_KUNTI | Rājamātā | 55–72 | P1,P2,P3 | full | P1C07, P2C07–P2C08, P3C06, P3C09–P3C10 | grey streaks, plain white widow's cotton, a fine shawl, upright |
 | KUN_E | CH_KUNTI | Vanavāsinī | ~85 | P3 | full | P3C10 | white hair, bark cloth, frail, luminous calm |
 | DHR_A | CH_DHRITARASHTRA | Yuvā | 22–30 | P1 | full | P1C02 | huge young prince, black beard, white-and-gold silk, unseeing eyes |
@@ -266,11 +277,13 @@
 | DHR_C | CH_DHRITARASHTRA | Vṛddha | 78–95 | P2,P3 | full | P2C04, P2C07, P3C01, P3C07, P3C09–P3C10 | white beard, gaunt but still huge, plain white silk; in the forest bark cloth |
 | GAN_A | CH_GANDHARI | Vadhū | ~16 | P1 | full | P1C02 | bride in Gandhāra wool-and-silk, silver ornaments, the folded dark blindfold just tied |
 | GAN_B | CH_GANDHARI | Rājñī | 30–66 | P1,P2 | full | P1C02–P1C04, P1C06–P1C07, P2C07–P2C08 | dark wine-red silk, gold ornaments, the folded blindfold |
+| SBL_A | CH_SUBALA | King of Gāndhāra | ~55 | P1 | single | P1C02 | thick Gandhāra wool robe over silk, silver-and-lapis ornaments, a plain gold diadem [DESIGN] |
 | GAN_C | CH_GANDHARI | Mother of the dead | 76–92 | P3 | full | P3C07, P3C09–P3C10 | plain white mourning cotton with no ornaments (she is never a widow — she dies together with Dhṛtarāṣṭra in the forest fire), the folded blindfold, grey hair |
 | SHK_A | CH_SHAKUNI | Yuvā | ~18 | P1 | full | P1C02 | Gandhāra wool cloak over a silk tunic, silver earrings, clean-shaven |
 | SHK_B | CH_SHAKUNI | Saubala | 55–75 | P1,P2,P3 | full | P1C05–P1C07, P2C01, P2C04–P2C07, P3C07, P3C10 | grey pointed beard, dark wool shawl over black silk, silver rings, dice pouch at the belt |
 | VID_A | CH_VIDURA | Yuvā | 22–30 | P1 | full | P1C02 | plain white cotton, short beard, a minister's simple shawl |
 | VID_B | CH_VIDURA | Kṣattā (minister) | 45–76 | P1,P2 | full | P1C02–P1C07, P2C01, P2C07 | greying beard, plain white cotton, brown shawl |
+| DVK_A | CH_DEVAKA_DAUGHTER | Vadhū | ~20 | P1 | single | P1C02 | plain red-bordered white cotton, a few gold ornaments, flowers in the braid [DESIGN: Vidura's house is simple] |
 | VID_C | CH_VIDURA | Mahātmā (forest) | ~95 | P3 | full | P3C10 | skeleton-thin, matted white hair, a pebble in his mouth, smeared with forest dust, leaning on a tree; CE says digvāsā (naked, 15.33.17) — shown with a strip of bark cloth and framed with restraint |
 | DRO_A | CH_DRONA | Young (flashback) | 14–18 | P1 | single | P1C03 | dark young brahmacārin with matted hair (*jaṭila*, 1.122.25), āśrama cotton, sacred thread [changed 21 Dec: CE words; the age is DESIGN] |
 | DRO_B | CH_DRONA | Poor brahmin | ~50 | P1 | full | P1C03 | dark, poor (*dhanacyuta*, 1.122.3), threadbare white cloth, sacred thread [changed 21 Dec to CE words] |
@@ -286,7 +299,7 @@
 | AST_A | CH_ASTIKA | Bāla-muni | 12 | P3 | single | P3C10 | white cotton, sacred thread, small staff |
 | GNG_A | CH_GANGA | Devī | ageless | P1,P3 | full | P1C01, P3C09 | wet unbleached silk, river-pearl ornaments, water dripping, never fully dry |
 | SHN_A | CH_SHANTANU | Rājā | ~42 | P1 | full | P1C01 | black beard, gold diadem, white-and-red silk, hunting bow |
-| SHN_B | CH_SHANTANU | Vṛddha rājā | ~76 | P1 | full | P1C01 | grey hair and beard, still a vigorous hunter, faded royal cotton, gold armlet |
+| SHN_B | CH_SHANTANU | Vṛddha rājā | ~76 | P1 | full | P1C01–P1C02 | grey hair and beard, still a vigorous hunter, faded royal cotton, gold armlet |
 | SHN_Y | CH_SHANTANU | Yauvanastha (before his crown) | ~20 | P1 | single | P1C01 | short black beard just grown, plain white cotton, bare head until his father crowns him (*yauvanastha*, 1.92.20) [the age is DESIGN] |
 | MHB_A | CH_SHANTANU | Mahābhiṣa, his former life in heaven | ~40 | P1 | single | P1C01 | Śaṃtanu's own face, clean and fearless; white heavenly silk, a king's gold diadem, a garland (1.91.1–7; the same king is born as Śaṃtanu, 1.92.18) [the dress is DESIGN] |
 | PRT_A | CH_PRATIPA | Rājarṣi at japa | ~70 | P1 | single | P1C01 | plain white cotton on a spread deerskin, no ornaments while he sits at japa [DESIGN]; a gold diadem in his hands when he crowns his son (1.92.23) |
@@ -306,6 +319,7 @@
 | AML_B | CH_AMBALIKA | Kausalyā, Rājamātā | ~50 | P1 | single | P1C02 | Pāṇḍu's mother, named Kausalyā at his funeral (1.117.14; 1.118.23); white widow's silk, grey in the braid, no ornaments [DESIGN, added 20 Dec: the CE gives no look] |
 | SLV_A | CH_SHALVA | — | ~30 | P1,P2 | single | P1C02, P2C08 | bronze armour, red cloak |
 | VCV_A | CH_VICHITRAVIRYA | — | ~23 | P1 | single | P1C02 | fine white silk, gold diadem, white linen cloth at the mouth |
+| VCV_Y | CH_VICHITRAVIRYA | Bālarāja (at his crowning) | ~9 | P1 | single | P1C02 | a boy not yet grown (*bālam aprāptayauvanam*, 1.95.12): slender, large eyes, a full-size gold diadem a little too big for him, white silk [the age and dress are DESIGN; the same face as VCV_A] |
 | DSI_A | CH_DASI | — | ~20 | P1 | single | P1C02 | Ambikā's jewels over a plain cotton garment |
 | PAN_A | CH_PANDU | Rājā | ~25 | P1 | full | P1C02 | gold diadem, white silk, bow |
 | PAN_B | CH_PANDU | Vanavāsī | ~35 | P1 | full | P1C02 | lean from tapas (kṛśa), matted hair (jaṭā), bark cloth (valkala, cīra) and a hide (carma) (1.110.30–31); no crown and no ornaments, all given away (1.110.36–37); a beard [DESIGN]; no bow (Pāṇḍu armed at Śataśṛṅga is star *1209–*1210; changed 20 Dec) |
@@ -396,7 +410,7 @@
 | KRM_A | CH_KIRMIRA | — | ageless | P2 | single | P2C01 | glowing copper-red eyes, lip bitten under fangs, hair blazing upward, huge arms spread, a firebrand in hand (3.12.6–8); garments and ornaments (3.12.67) |
 | MTY_A | CH_MAITREYA | — | ~70 | P2 | single | P2C01 | bark cloth |
 | IND_A | CH_INDRA | Tapasvī (disguise, Indrakīla) | ageless | P2 | single | P2C02 | an ascetic at the root of a tree, glowing with a brāhmaṇa's splendour, tawny, matted-haired, lean (3.38.31); the CE gives no age; he names himself Śakra (3.38.36) with no change of form, then vanishes (3.38.45) |
-| IND_B | CH_INDRA | Devarāja | ageless | P1,P2,P3 | full | P1C06, P2C02–P2C03, P3C10 | gold diadem, white-and-gold garments, short golden vajra; in P2C02 on Airāvata's head with Indrāṇī, a white parasol over him (3.42.13–14) |
+| IND_B | CH_INDRA | Devarāja | ageless | P1,P2,P3 | full | P1C02, P1C06, P2C02–P2C03, P3C10 | gold diadem, white-and-gold garments, short golden vajra; in P2C02 on Airāvata's head with Indrāṇī, a white parasol over him (3.42.13–14) |
 | IND_C | CH_INDRA | Brāhmaṇa (kavaca) | old | P2 | single | P2C05 | old brahmin, white beard, begging bowl, sly eyes |
 | SHV_A | CH_SHIVA | Kirāta | ageless | P2 | full | P2C02 | immense hunter radiant like a golden tree, blazing like a second Meru (3.40.2–3), wild hair bound with vines, hunter's garb, great bow, serpent-like arrows |
 | SHV_B | CH_SHIVA | Mahādeva | ageless | P2,P3 | full | P2C02, P2C04, P2C08, P3C04, P3C08 | calm ancient face, ash-pale skin, matted locks piled high, bow Pināka, a dark throat, a faint vertical mark on the brow (CE: *pinākin, śitikaṇṭha* 3.39.25; *tryakṣa, śūladhara* 3.38.43) |
@@ -417,6 +431,7 @@
 | JYD_B | CH_JAYADRATHA | War | ~46 | P3 | full | P3C04 | armour, silver boar banner |
 | DHA_A | CH_DHARMA | Yakṣa | ageless | P2 | vfx | P2C05 | palm-tree-tall figure, misshapen eyes, body blazing like fire and sun, standing against a dam of stones |
 | DHA_B | CH_DHARMA | Dharmadeva | ageless | P2,P3 | full | P2C05, P3C10 | calm elder in dark-blue robes, white beard, staff |
+| DHA_C | CH_DHARMA | Yoga-form (at Yudhiṣṭhira's birth) | ageless | P1 | vfx | P1C02 | "bearing a yoga-form" (1.114.3): a still seated figure, a shape inside white noon light, no face, no colour, no ornament [DESIGN beyond the yoga-form] |
 | BRA_A | CH_BRAHMIN_ARANI | — | ~50 | P2 | single | P2C05 | white cotton |
 | VRT_A | CH_VIRATA | Rājā | ~70 | P2 | full | P2C05–P2C07 | Matsya royal silk, gold ornaments |
 | VRT_B | CH_VIRATA | War | ~71 | P3 | single | P3C04–P3C05 | armour |
@@ -528,6 +543,7 @@
 | X_DEVA_HOST | The gods in arms | P1 | the gods of 1.218.30–37 in the sky, each with his own weapon (Yama's staff, Kubera's śibikā, Varuṇa's noose, Śiva's vicakra, the Aśvins' blazing herbs, Tvaṣṭṛ's mountain, Mitra's razor-edged discus, bows and swords); gandharvas and yakṣas with them; the Maruts round Indra (1.225.7); faces kept in glare and smoke |
 | X_DEVA_SABHA | The gods in Brahmā's hall | P1 | gods and royal seers in attendance on Brahmā (1.91.3): calm faces, white and gold cloth, fresh garlands, no weapons [DESIGN: dress] |
 | X_VASU | The eight Vasus | P1 | eight gods of one family, their forms wasted and their lustre struck down (1.91.9): tall, hollow-cheeked, in faded pale silk and dull gold [DESIGN: dress] |
+| X_ASHVINS | The Aśvins | P1 | the twin gods who come when Mādrī thinks of them (1.115.16): two identical radiant youths, seen only as two equal dawn lights with the outline of two young men side by side [DESIGN] |
 | X_PRATIPA_QUEEN | Pratīpa's queen | P1 | one old queen in plain white, at tapas beside her husband (1.92.17) |
 
 ---

@@ -83,11 +83,11 @@ Agar Captain inhe pehle jaisa chahte hain, toh ek line mein wapas ho jaayega.
 | Three newborns | `X_NEWBORN` | The blind son (1.100.13); Pāṇḍu, "marked with auspicious signs" (1.100.21); Vidura (1.100.27) |
 | Vaiśaṃpāyana (voice only) | `CH_VAISHAMPAYANA` | Narrates 1.100.21, 1.100.27–28 and 1.101 |
 | **Inlay A06.3:** the young Satyavatī | `CH_SATYAVATI` (shadow figure from SVT_A), in `STY_INLAY` | Rowing her father's boat (1.57.56) |
-| **Inlay A06.3:** Parāśara | NEW `CH_PARASHARA`, in `STY_INLAY` | On pilgrimage (1.57.56); "best of those who keep dharma" (1.99.7) |
+| **Inlay A06.3:** Parāśara | `CH_PARASHARA` (voice VOX_U61), in `STY_INLAY` | On pilgrimage (1.57.56); "best of those who keep dharma" (1.99.7) |
 | **Inlay A06.3:** the son on the island | `CH_VYASA`, in `STY_INLAY` (a small shadow figure; the CE gives no age) [DESIGN] | Stands before his mother and sets his mind on tapas (1.57.70) |
 | **Inlay A06.3:** the ṛṣis on both banks | `X_RISHI`, in `STY_INLAY` | 1.57.58 |
-| **Inlay A06.8:** Māṇḍavya | NEW `CH_MANDAVYA`, in `STY_INLAY` | Arms raised, under a vow of silence (1.101.3) |
-| **Inlay A06.8:** thieves; guards; the king | NEW `X_THIEVES`; NEW `X_GUARDS` (the king's men); `X_KING`, in `STY_INLAY` | 1.101.4–12 |
+| **Inlay A06.8:** Māṇḍavya | `CH_MANDAVYA` (voice VOX_U63), in `STY_INLAY` | Arms raised, under a vow of silence (1.101.3) |
+| **Inlay A06.8:** thieves; guards; the king | `X_THIEVES`; `X_GUARDS` (the king's men); `X_KING`, in `STY_INLAY` | 1.101.4–12 |
 | **Inlay A06.8:** ṛṣis as birds | `X_RISHI` as shadow birds, in `STY_INLAY` | 1.101.15 |
 | **Inlay A06.8:** Dharma | `CH_DHARMA`, in `STY_INLAY` | Seated in his hall (1.101.22) |
 
@@ -95,8 +95,8 @@ Agar Captain inhe pehle jaisa chahte hain, toh ek line mein wapas ho jaayega.
 |---|---|
 | `LOC_HASTINAPURA_CHAMBERS` (A06.1–A06.4) [DESIGN: the CE does not name the room] | Lamps (*dīpeṣu dīpyamāneṣu*, 1.100.4) |
 | `LOC_NIYOGA_CHAMBER` (A06.5–A06.7) | Ambikā's ornaments on the slave-girl (1.100.23) |
-| Inlay: `LOC_YAMUNA_FERRY` (the boat on the river); NEW `LOC_YAMUNA_DVIPA_NEW` (the island) | The ferry boat (*tarī*, 1.99.6; *nāv*, 1.57.56) |
-| Inlay: `LOC_TAPOVANA` (the hermitage door, a tree); NEW `LOC_DHARMA_SADANA_NEW` (Dharma's hall) | The stake (*śūla*, 1.101.11); the reed (*iṣīkā*, 1.101.24) |
+| Inlay: `LOC_YAMUNA_FERRY` (the boat on the river); `LOC_YAMUNA_DVIPA` (the island) | The ferry boat (*tarī*, 1.99.6; *nāv*, 1.57.56) |
+| Inlay: `LOC_TAPOVANA` (the hermitage door, a tree); `LOC_DHARMA_SADANA` (Dharma's hall) | The stake (*śūla*, 1.101.11); the reed (*iṣīkā*, 1.101.24) |
 
 **Music** (cue IDs from `04_Production/03_Audio_Bible.md`): no music under the first refusal [DESIGN]; `MUS_P1C01_H` (fragrance) under the inlay; `MUS_P1C02_B` the niyoga.
 
@@ -163,7 +163,7 @@ BHĪṢMA (BHS_B) [CE 1.99.1–2]:
 
 ### A06.3 · नाव
 
-`[AD-12-18, AD-09-06] [CE 1.99.3–4, 6–11, 13–14, 16, 18, 20; 1.57.55–61, 63–71] INT. LOC_HASTINAPURA_CHAMBERS → STY_INLAY · LOC_YAMUNA_FERRY, LOC_YAMUNA_DVIPA_NEW → INT. LOC_HASTINAPURA_CHAMBERS · 0:25:26`
+`[AD-12-18, AD-09-06] [CE 1.99.3–4, 6–11, 13–14, 16, 18, 20; 1.57.55–61, 63–71] INT. LOC_HASTINAPURA_CHAMBERS → STY_INLAY · LOC_YAMUNA_FERRY, LOC_YAMUNA_DVIPA → INT. LOC_HASTINAPURA_CHAMBERS · 0:25:26`
 
 ACTION [CE 1.99.3]: सत्यवती की आवाज़ अटकती है। आधी हँसी, लाज के साथ, वह कहती हैं।
 
@@ -383,7 +383,7 @@ ACTION [BRIDGE]: तीनों नवजात, एक के बाद एक
 
 ### A06.8 · अणी-माण्डव्य (mirror)
 
-`[AD-13-01] [CE 1.101.2–15, 17, 19–27] STY_INLAY · LOC_TAPOVANA → LOC_DHARMA_SADANA_NEW · 0:29:22`
+`[AD-13-01] [CE 1.101.2–15, 17, 19–27] STY_INLAY · LOC_TAPOVANA → LOC_DHARMA_SADANA · 0:29:22`
 
 ACTION [BRIDGE]: कहानी परछाईं-कठपुतली की शैली में (STY_INLAY)। वैशंपायन की आवाज़ उसे चलाती है।
 

@@ -69,23 +69,23 @@
 |---|---|---|
 | Vaiśaṃpāyana (voice only) | `CH_VAISHAMPAYANA` | Narrates 1.107.9–10, 1.114.1, 1.114.14 |
 | Pāṇḍu | `CH_PANDU`, look PAN_A (A08.1–A08.2, until 1.110.30–31), then PAN_B. Look Bible changed 20 Dec | Five gold-feathered arrows (1.109.6); bark, skin and matted hair, lean (1.110.30–31); like a brahmarṣi (1.111.4); one foot, turning with the sun (1.114.20–21) |
-| Kiṃdama, the ṛṣi's son in deer form, and his wife | `CR_DEER_KINDAMA`; NEW voice `CH_KINDAMA` (a man's voice from the deer, 1.109.8) | Herd leader, mating (1.109.5); "a muni matchless in tapas" (1.109.26) |
+| Kiṃdama, the ṛṣi's son in deer form, and his wife | `CR_DEER_KINDAMA`; voice `CH_KINDAMA` (a man's voice from the deer, 1.109.8) | Herd leader, mating (1.109.5); "a muni matchless in tapas" (1.109.26) |
 | Kuntī | `CH_KUNTI`, look KUN_B | Durvāsas's mantra (1.113.32–35); calls Dharma, Vāyu, Śakra (1.114) |
 | Mādrī | `CH_MADRI`, look MDR_A | Thinks of the Aśvins (1.115.16) |
 | Brāhmaṇas who receive Pāṇḍu's jewels | `X_BRAHMIN` | 1.110.36–37 |
 | Pāṇḍu's attendants | `X_SERVANT` | Cry "hā hā", go to Nāgapura (1.110.39–40) |
 | Dhṛtarāṣṭra | `CH_DHRITARASHTRA`, look DHR_A | Grieves for Pāṇḍu (1.110.41); asks about the throne (1.107.26–27) |
-| Siddhas and cāraṇas; the ṛṣis of Śataśṛṅga | NEW `CH_SHATASHRINGA_SAGES` | Brother, friend, father to him (1.111.3); speak 1.111.5–10, 18–20; name the boys (1.115.19–21) |
+| Siddhas and cāraṇas; the ṛṣis of Śataśṛṅga | `CH_SHATASHRINGA_SAGES` (sheet `X_RISHI`; the eldest, RSS_A, gives their words [DESIGN]) | Brother, friend, father to him (1.111.3); speak 1.111.5–10, 18–20; name the boys (1.115.19–21) |
 | Gāndhārī | `CH_GANDHARI`, look GAN_B (the folded cloth always on) | Two years with child (1.107.9) |
 | Vyāsa (Kṛṣṇa Dvaipāyana) | `CH_VYASA`, look VYA_B; name card **व्यास** [BRIDGE] | "Hungry and tired" (1.107.7); "best of those who pray" (1.107.13) |
 | Guards at the pots | `X_SOLDIER_KURU` | *rakṣāṃ ca vyadadhāt* (1.107.21) |
 | Bhīṣma | `CH_BHISHMA`, look BHS_B (silent) | Summoned (1.107.25) |
 | Vidura | `CH_VIDURA`, look VID_A | Speaks with the brāhmaṇas (1.107.29–32) |
 | Brāhmaṇas at the court | `X_BRAHMIN` | "Many vipras" (1.107.25) |
-| Dharma | `CH_DHARMA`, "bearing a yoga-form" (1.114.3): a still figure of light seated in yoga [DESIGN] | 1.114.1–3 |
+| Dharma | `CH_DHARMA`, look DHA_C, "bearing a yoga-form" (1.114.3): a still figure of light seated in yoga [DESIGN] | 1.114.1–3 |
 | Vāyu | `CH_VAYU`: wind and light, no body [DESIGN]; his voice in the sky (1.114.36) | 1.114.9, 36 |
 | Indra | `CH_INDRA`, look IND_B (Devarāja) | Speaks to Pāṇḍu (1.114.22–23); comes (1.114.27) |
-| The Aśvins | `GRP_ASHVINS`: two identical radiant youths [DESIGN] | 1.115.16 |
+| The Aśvins | `GRP_ASHVINS` (sheet `X_ASHVINS`): two identical radiant youths [DESIGN] | 1.115.16 |
 | The newborns | `X_NEWBORN` (Yudhiṣṭhira, Bhīma, Arjuna, Nakula, Sahadeva; Duryodhana) | Bhīma "compact as a vajra" (1.114.13) |
 | A tiger (glimpsed) | `CR_TIGER` | *vyāghrabhayodvignā* (1.114.12) |
 | Jackals and flesh-eaters | `CR_JACKAL`, `CR_VULTURE` | 1.107.28 |
@@ -93,10 +93,10 @@
 
 | Sets | Props |
 |---|---|
-| `LOC_HIMAVAT_SOUTH_NEW` (A07): the great forest "of deer and beasts of prey" (1.109.5) | Pāṇḍu's bow and five gold-feathered arrows (`PR_BOW_ARROWS`, 1.109.6) |
-| `LOC_HIMAVAT_SOUTH_NEW` at sunset for the renunciation [DESIGN] | Crest-jewel, niṣka, armlets, earrings, costly garments, the women's ornaments (1.110.36) |
+| `LOC_HIMAVAT_SOUTH` (A07): the great forest "of deer and beasts of prey" (1.109.5) | Pāṇḍu's bow and five gold-feathered arrows (`PR_BOW_ARROWS`, 1.109.6) |
+| `LOC_HIMAVAT_SOUTH` at sunset for the renunciation [DESIGN] | Crest-jewel, niṣka, armlets, earrings, costly garments, the women's ornaments (1.110.36) |
 | `LOC_HASTINAPURA_COURT` (1.110.41; 1.107.25–33) | — |
-| NEW `LOC_PANDU_ROUTE_NEW`: aerial plates of Nāgasabha, Caitraratha, Vāriṣeṇa, Himavat, Indradyumna lake, Haṃsakūṭa; `LOC_GANDHAMADANA` for Gandhamādana (1.110.42–45) | — |
+| `LOC_PANDU_ROUTE`: aerial plates of Nāgasabha, Caitraratha, Vāriṣeṇa, Himavat, Indradyumna lake, Haṃsakūṭa; `LOC_GANDHAMADANA` for Gandhamādana (1.110.42–45) | — |
 | `LOC_SHATASHRINGA` (changed 20 Dec): the hundred-peaked holy mountain; the snowfield to the north (1.111.8); a ledge above the clouds at dusk [DESIGN] | Fire-altar for Kuntī's offering (`PR_FIRE_ALTAR`, *bali*, 1.114.2) |
 | `LOC_WOMENS_QUARTERS` (changed 20 Dec): Gāndhārī's chamber [DESIGN: the CE does not name the room] | The lump "like an iron ball" (1.107.12) |
 | `LOC_STOREROOM` (changed 20 Dec): the guarded places of the pots (1.107.21) | `PR_101_POTS`: a hundred pots of ghee; a hundred and one embryos the size of a thumb joint (1.107.18–20) |
@@ -115,7 +115,7 @@ The same rules as A04 (`A04_Pratigya_Bhishma.md`, section 2). In A08 the CE give
 
 ### A08.1 · किंदम
 
-`[AD-13-11] [CE 1.109.5–8, 12, 18, 26–31] EXT. LOC_HIMAVAT_SOUTH_NEW — DAY · 0:36:00`
+`[AD-13-11] [CE 1.109.5–8, 12, 18, 26–31] EXT. LOC_HIMAVAT_SOUTH — DAY · 0:36:00`
 
 **⏱ 0:36 · HOOK · इंटेंसिटी 7**
 
@@ -140,10 +140,14 @@ KIṂDAMA (CR_DEER_KINDAMA, मनुष्य की आवाज़) [CE 1.109
 "मृगों को मारने के लिए मैं तुम्हें दोष नहीं देता, राजन्… पर तुम्हें मिलन पूरा होने तक रुकना था।"
 
 KIṂDAMA [CE 1.109.26–27]:
-"मैं किंदम हूँ, तप में अतुल मुनि। मनुष्यों से लजाकर मैंने हिरणी के साथ मिलन किया… तुम नहीं जानते थे, इसलिए ब्रह्म-हत्या नहीं लगेगी।"
+"मैं किंदम हूँ, तप में अतुल मुनि।
+मनुष्यों से लजाकर मैंने हिरणी के साथ मिलन किया… तुम नहीं जानते थे, इसलिए ब्रह्म-हत्या नहीं लगेगी।"
 
 KIṂDAMA [CE 1.109.28–30]:
-"पर इसका फल, मूर्ख, तुम्हें ठीक ऐसा ही मिलेगा। काम में मोहित होकर जब तुम अपनी प्रिया से मिलोगे, उसी दशा में तुम प्रेत-लोक जाओगे। और अंत समय जिस प्रिया के साथ तुम होगे, वही भक्ति से तुम्हारे पीछे-पीछे आएगी… जैसे सुख में मुझे दुःख मिला, वैसे ही सुख में तुम्हें दुःख आएगा।"
+"पर इसका फल, मूर्ख, तुम्हें ठीक ऐसा ही मिलेगा।
+काम में मोहित होकर जब तुम अपनी प्रिया से मिलोगे, उसी दशा में तुम प्रेत-लोक जाओगे।
+और अंत समय जिस प्रिया के साथ तुम होगे, वही भक्ति से तुम्हारे पीछे-पीछे आएगी…
+जैसे सुख में मुझे दुःख मिला, वैसे ही सुख में तुम्हें दुःख आएगा।"
 
 ACTION [CE 1.109.31]: इतना कहकर, बहुत दुःख में, मृग के प्राण छूट जाते हैं। पांडु पल भर में शोक में डूब जाते हैं।
 
@@ -151,7 +155,7 @@ CUT TO:
 
 ### A08.2 · त्याग
 
-`[AD-13-12] [CE 1.110.1, 3–4, 14, 22, 25–31, 36–45] EXT. LOC_HIMAVAT_SOUTH_NEW (SUNSET) → INT. LOC_HASTINAPURA_COURT → EXT. LOC_PANDU_ROUTE_NEW → LOC_GANDHAMADANA → LOC_SHATASHRINGA — DAY · 0:37:05`
+`[AD-13-12] [CE 1.110.1, 3–4, 14, 22, 25–31, 36–45] EXT. LOC_HIMAVAT_SOUTH (SUNSET) → INT. LOC_HASTINAPURA_COURT → EXT. LOC_PANDU_ROUTE → LOC_GANDHAMADANA → LOC_SHATASHRINGA — DAY · 0:37:05`
 
 **⏱ 0:37 · QUIET · इंटेंसिटी 4**
 
@@ -160,7 +164,8 @@ SOUND: संगीत नहीं। सिर्फ़ हवा। [DESIGN]
 ACTION [CE 1.110.1]: डूबता सूरज [DESIGN]। मरे हुए मृग के पास, अपने ही किसी सगे की तरह, पांडु अपनी पत्नियों के साथ शोक करते हैं। कुंती (KUN_B), माद्री (MDR_A)।
 
 PĀṆḌU (PAN_A) [CE 1.110.3–4]:
-"मेरे पिता छोटी उम्र में ही, काम के कारण, जीवन के अंत तक पहुँचे… ऐसा हमने सुना है। उन्हीं के क्षेत्र में, स्वयं भगवान कृष्ण द्वैपायन ने मुझे जन्म दिया।"
+"मेरे पिता छोटी उम्र में ही, काम के कारण, जीवन के अंत तक पहुँचे… ऐसा हमने सुना है।
+उन्हीं के क्षेत्र में, स्वयं भगवान कृष्ण द्वैपायन ने मुझे जन्म दिया।"
 
 PĀṆḌU [CE 1.110.14]:
 "कोई मेरी बाँह बसूले से काटे, कोई चंदन से सींचे… मैं दोनों में से किसी का न भला सोचूँगा, न बुरा।"
@@ -168,7 +173,8 @@ PĀṆḌU [CE 1.110.14]:
 ACTION [CE 1.110.22]: लंबी साँस लेकर, वे कुंती और माद्री की ओर देखते हैं।
 
 KUNTĪ AND MĀDRĪ (KUN_B, MDR_A) [CE 1.110.25–28]:
-"और भी आश्रम हैं… हम दोनों, तुम्हारी धर्मपत्नियाँ, तुम्हारे साथ बड़ा तप करेंगी। यदि तुमने हमें त्याग दिया, तो हम आज ही प्राण त्याग देंगी।"
+"और भी आश्रम हैं… हम दोनों, तुम्हारी धर्मपत्नियाँ, तुम्हारे साथ बड़ा तप करेंगी।
+यदि तुमने हमें त्याग दिया, तो हम आज ही प्राण त्याग देंगी।"
 
 ACTION [CE 1.110.29–31]: पांडु मान जाते हैं: वल्कल, फल-मूल, दोनों समय अग्नि-होम, चीर, चर्म और जटा।
 
@@ -211,7 +217,8 @@ THE ASCETICS (CH_SHATASHRINGA_SAGES) [CE 1.111.9–10]:
 "आगे ऐसे देश हैं, जिन्हें पक्षी भी पार नहीं करते… वहाँ केवल वायु जाती है, और सिद्ध। ये दोनों राजपुत्रियाँ वहाँ कैसे टिकेंगी? मत जाओ, भरतश्रेष्ठ।"
 
 PĀṆḌU (PAN_B) [CE 1.111.11, 17]:
-"संतानहीन के लिए, कहते हैं, स्वर्ग का द्वार नहीं होता… जैसे मैं अपने पिता के क्षेत्र में उस महात्मा से जन्मा, वैसे ही मेरे क्षेत्र में संतान कैसे हो?"
+"संतानहीन के लिए, कहते हैं, स्वर्ग का द्वार नहीं होता…
+जैसे मैं अपने पिता के क्षेत्र में उस महात्मा से जन्मा, वैसे ही मेरे क्षेत्र में संतान कैसे हो?"
 
 THE ASCETICS [CE 1.111.18]:
 "है, धर्मात्मा। हम दिव्य दृष्टि से देखते हैं… तुम्हारी संतान है: देवताओं जैसी, शुभ, निष्पाप।"
@@ -249,7 +256,8 @@ PĀṆḌU [CE 1.113.29–30]:
 ACTION [CE 1.113.31]: पति के प्रिय और हित में लगी कुंती उत्तर देती है।
 
 KUNTĪ [CE 1.113.33–36, 38]:
-"दुर्वासा ने मुझे एक मंत्र दिया था: 'जिस-जिस देवता को तुम इससे बुलाओगी, वह चाहे या न चाहे, तुम्हारे वश में आएगा।' …उसका समय अब आ गया है। बताओ, किस देवता को बुलाऊँ?"
+"दुर्वासा ने मुझे एक मंत्र दिया था: 'जिस-जिस देवता को तुम इससे बुलाओगी, वह चाहे या न चाहे, तुम्हारे वश में आएगा।'
+…उसका समय अब आ गया है। बताओ, किस देवता को बुलाऊँ?"
 
 ACTION [BRIDGE]: एक पल के लिए A07.4 की तस्वीर: दुर्वासा (DVS_A) का हाथ, कुंती के सिर पर।
 
@@ -281,7 +289,8 @@ ACTION [CE 1.114.4–5]: दोपहर। सूरज ठीक आकाश 
 ACTION [BRIDGE]: दोपहर में परछाइयाँ लगभग मिट जाती हैं। सौ शिखरों पर पूरी धूप।
 
 AKĀŚAVĀṆĪ (बिना देह की वाणी, V.O.) [CE 1.114.5–7]:
-"यह धर्म धारण करने वालों में श्रेष्ठ होगा, इसमें संशय नहीं। पांडु का पहला पुत्र… युधिष्ठिर नाम से विख्यात। तीनों लोकों में प्रसिद्ध राजा होगा।"
+"यह धर्म धारण करने वालों में श्रेष्ठ होगा, इसमें संशय नहीं।
+पांडु का पहला पुत्र… युधिष्ठिर नाम से विख्यात। तीनों लोकों में प्रसिद्ध राजा होगा।"
 
 ACTION [BRIDGE]: नाम-पट्टी: **युधिष्ठिर**
 
@@ -310,10 +319,12 @@ VYĀSA (VYA_B) [CE 1.107.14]:
 "सौबलेयी… यह तुम क्या करना चाहती हो?"
 
 GĀNDHĀRĪ (GAN_B) [CE 1.107.14–16]:
-"कुंती का बड़ा पुत्र जन्मा है, सूर्य जैसा… यह सुनकर, परम दुःख में, मैंने यह गर्भ गिरा दिया। आपने मुझे सौ पुत्रों का वर दिया था… और यह मांस का पिंड जन्मा है, सौ पुत्रों के लिए!"
+"कुंती का बड़ा पुत्र जन्मा है, सूर्य जैसा… यह सुनकर, परम दुःख में, मैंने यह गर्भ गिरा दिया।
+आपने मुझे सौ पुत्रों का वर दिया था… और यह मांस का पिंड जन्मा है, सौ पुत्रों के लिए!"
 
 VYĀSA [CE 1.107.17–18]:
-"ऐसा ही है, सौबलेयी। यह कभी अन्यथा नहीं होगा। मैंने हँसी में भी कभी झूठ नहीं कहा… घी से भरे सौ कुंड बनवाओ, और इस पिंड पर ठंडा जल छिड़को।"
+"ऐसा ही है, सौबलेयी। यह कभी अन्यथा नहीं होगा। मैंने हँसी में भी कभी झूठ नहीं कहा…
+घी से भरे सौ कुंड बनवाओ, और इस पिंड पर ठंडा जल छिड़को।"
 
 ACTION [CE 1.107.19–20]: ठंडा जल। पिंड बँटने लगता है, समय के साथ, क्रम से: एक सौ एक गर्भ, हर एक अंगूठे के पोर जितना।
 
@@ -344,7 +355,8 @@ ACTION [CE 1.107.24]: कोठार। एक कुंड खुलता ह
 ACTION [CE 1.107.25]: राजसभा (LOC_HASTINAPURA_COURT)। पुत्र के जन्मते ही, धृतराष्ट्र (DHR_A) बहुत से ब्राह्मणों (X_BRAHMIN), भीष्म (BHS_B) और विदुर (VID_A) को बुलाते हैं। बच्चा उनकी बाँहों में [DESIGN]।
 
 DHṚTARĀṢṬRA (DHR_A) [CE 1.107.26–27]:
-"राजपुत्र युधिष्ठिर हमारे कुल का सबसे बड़ा है। उसने अपने गुणों से राज्य पाया है, उसमें हमें कुछ नहीं कहना। पर यह, जो उसके ठीक बाद जन्मा है… क्या यह भी राजा बनेगा? मुझे सच बताओ।"
+"राजपुत्र युधिष्ठिर हमारे कुल का सबसे बड़ा है। उसने अपने गुणों से राज्य पाया है, उसमें हमें कुछ नहीं कहना।
+पर यह, जो उसके ठीक बाद जन्मा है… क्या यह भी राजा बनेगा? मुझे सच बताओ।"
 
 SOUND [CE 1.107.28]: उनकी बात ख़त्म होते ही, सब दिशाओं में, मांस खाने वाले जीव भयानक आवाज़ में चीखते हैं। गीदड़ अशुभ स्वर में रोते हैं।
 
@@ -355,7 +367,8 @@ ACTION [BRIDGE]: सभा में कोई नहीं हिलता। �
 ACTION [CE 1.107.29]: वे भयानक संकेत देखकर, ब्राह्मण और महामति विदुर बोलते हैं।
 
 VIDURA AND THE BRĀHMAṆAS (VID_A, X_BRAHMIN) [CE 1.107.30–32]:
-"स्पष्ट है, तुम्हारा यह पुत्र कुल का अंत करने वाला होगा। इसे त्यागने में शांति है। निन्यानवे पुत्र ही रहें, महाराज… कुल के लिए एक को त्यागें, गाँव के लिए कुल को, देश के लिए गाँव को… और आत्मा के लिए पृथ्वी को।"
+"स्पष्ट है, तुम्हारा यह पुत्र कुल का अंत करने वाला होगा। इसे त्यागने में शांति है।
+निन्यानवे पुत्र ही रहें, महाराज… कुल के लिए एक को त्यागें, गाँव के लिए कुल को, देश के लिए गाँव को… और आत्मा के लिए पृथ्वी को।"
 
 ACTION [CE 1.107.33]: पुत्र-स्नेह में डूबे राजा वैसा नहीं करते। बच्चा उनकी बाँहों में ही रहता है।
 
@@ -394,7 +407,9 @@ ACTION [CE 1.114.28]: जन्मते ही, बिना देह की �
 **⏱ 0:43 · HOOK · इंटेंसिटी 7**
 
 VĀYU (आकाश में, V.O.) [CE 1.114.29, 32, 35–36]:
-"कुंती… यह कार्तवीर्य के समान है, शिबि जैसा पराक्रमी, इंद्र की तरह अजेय। यह तेरा यश फैलाएगा… इसकी भुजाओं के बल से, खांडव में अग्नि सब प्राणियों की चर्बी से परम तृप्ति पाएगा… यह सारे दिव्य अस्त्र लाएगा, और खोई हुई लक्ष्मी लौटा लाएगा।"
+"कुंती… यह कार्तवीर्य के समान है, शिबि जैसा पराक्रमी, इंद्र की तरह अजेय।
+यह तेरा यश फैलाएगा… इसकी भुजाओं के बल से, खांडव में अग्नि सब प्राणियों की चर्बी से परम तृप्ति पाएगा…
+यह सारे दिव्य अस्त्र लाएगा, और खोई हुई लक्ष्मी लौटा लाएगा।"
 
 ACTION [CE 1.114.37–39]: शतशृंग के तपस्वी परम हर्ष में। आकाश में नगाड़ों का भारी घोष। फूलों की वर्षा। देवताओं के समूह आकर पार्थ का सम्मान करते हैं।
 
@@ -430,7 +445,8 @@ ACTION [BRIDGE]: नाम-पट्टियाँ, एक के बाद ए
 ACTION [CE 1.115.22]: पांडु माद्री के लिए कुंती से फिर कहते हैं।
 
 KUNTĪ [CE 1.115.23–24]:
-"एक बार कहा, और इसने जोड़ा पा लिया। मैं ठगी गई। डरती हूँ, यह मुझे नीचा न दिखाए… मुझे फिर आज्ञा मत देना। यही मेरा वर हो।"
+"एक बार कहा, और इसने जोड़ा पा लिया। मैं ठगी गई। डरती हूँ, यह मुझे नीचा न दिखाए…
+मुझे फिर आज्ञा मत देना। यही मेरा वर हो।"
 
 ACTION [CE 1.115.25–27]: पाँचों बढ़ते हैं, देवताओं के दिए, महाबली, शेर जैसी चाल वाले, हिमालय के उस पुण्य पर्वत पर। इकट्ठा होते महर्षि विस्मय में।
 

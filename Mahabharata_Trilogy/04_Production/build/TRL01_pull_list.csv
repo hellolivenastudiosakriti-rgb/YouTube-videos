@@ -2,8 +2,8 @@ FILM_CLIP,PROMPT_FILE,TRAILER_CLIPS,TRAILER_TC,CAST,FILM_SHOT
 P1C01S18-12,build/P1C01_prompts.md,TRL01S02-01,0:24.0–0:28.5,BHS_A,"MCU into ECU — (1.94.88) the vow, in the CE's own Sanskrit"
 P1C01S18-17,build/P1C01_prompts.md,TRL01S02-02,0:28.5–0:30.0,X_FISHERFOLK,"STY_DIVINE; wide: every hearth-flame leans the same way, the reeds flatten — [BRIDGE] the air itself bows"
 P1C01S18-18,build/P1C01_prompts.md,TRL01S02-03,0:30.0–0:33.5,"BHS_A, X_KING","high angle; white flowers fall slowly on his shoulders, on the nets, on the kings' upturned faces — (1.94.90) apsarases, gods and companies of ṛṣis in the sky"
-P1C02S08-04,build/P1C02_prompts.md,TRL01S02-04,0:33.5–0:36.0,GAN_A,ECU — she ties it over her eyes — her resolve
-P1C02S11-04,build/P1C02_prompts.md,TRL01S02-05,0:36.0–0:38.0,—,aerial following the basket downstream; seasons of rivers — Aśva → Carmaṇvatī → Yamunā → Gaṅgā
+P1C02S33-04,build/P1C02_prompts.md,TRL01S02-04,0:33.5–0:36.0,GAN_A,"CU; sunlight on the snow outside, in her eyes; she folds a dark cloth, once, twice, many times; her lips do not move — (1.103.13) her resolve, in her own mind; then she ties the band"
+P1C02S38-01,build/P1C02_prompts.md,TRL01S02-05,0:36.0–0:38.0,—,from above: a tiny basket on a wide sunrise river — (1.104.13–14)
 P1C03S15-02,build/P1C03_prompts.md,TRL01S02-06,0:38.0–0:39.5,KRN_B,"low angle, golden dust, slow walk — through the dust walks Karṇa — like a mountain walking: bow in hand, sword at hip, the golden armour living on his chest, earrings lighting his face"
 P1C03S15-06,build/P1C03_prompts.md,TRL01S02-07,0:39.5–0:44.0,KRN_B,slow push-in to ECU; voice deep as a thundercloud — the challenge
 P1C05S14-08,build/P1C05_prompts.md,TRL01S02-09,0:45.5–0:49.5,DRP_A,120 fps: from the middle of the altar a dark maiden rises; dark-blue curling hair

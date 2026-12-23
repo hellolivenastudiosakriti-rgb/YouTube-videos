@@ -601,6 +601,12 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | VOX_U57 | The eight Vasus | eight young male voices speaking as one, spent and low (1.91.11–21) | Robust · 0.85 · 0.2 |
 | VOX_U58 | Pratīpa | an old king's gentle, exact voice (1.92.4–22) | Natural · 0.85 · 0.25 |
 | VOX_U59 | Vasiṣṭha (puppet inlay) | an old seer's quiet voice, terrible because it does not rise (1.93.31–39) | Natural · 0.85 · 0.25 |
+| VOX_U60 | Vāyu (the sky at Arjuna's birth) | a vast wind-deep male voice filling the whole sky (*mahāgambhīranirghoṣā*, 1.114.28; the speaker is Vāyu, 1.114.36) | Robust · 0.85 · 0.15 |
+| VOX_U61 | Parāśara (puppet inlay) | a wandering seer's low, sure voice (1.57.58–64) | Natural · 0.85 · 0.25 |
+| VOX_U62 | Vyāsa newborn on the island (puppet inlay) | a small child's voice, already ancient and calm (1.57.70) | Natural · 0.85 · 0.2 |
+| VOX_U63 | Māṇḍavya (puppet inlay) | a voice unused for years, dry and final (1.101.23–26) | Natural · 0.85 · 0.25 |
+| VOX_U64 | Kausalyā (Ambālikā, old) | an old queen's cracked cry (1.118.23) | Natural · 0.85 · 0.35 |
+| VOX_U65 | Pāṇḍu | a young king's warm, open baritone; after the curse quieter, lower, never bitter (1.109–1.114) | Natural · 0.85 · 0.3 |
 | VOX_CROWD | Crowd lines ("धिक्!", "भीष्म!", "अर्जुन!") | build from 12 different utility voices, each line generated 3× with slight variation, layered and panned | — |
 
 ---

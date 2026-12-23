@@ -18,7 +18,7 @@
 **Yeh kya hai:** Teen bhaiyon ke bade hone se Pāṇḍu ke van jaane tak. 6 minute, saat hisse:
 1. **Svarṇa-yug (0:30):** Bhīṣma ke raaj mein Kuru desh phalta hai. Gharon mein awaaz: "दीजिए! खाइए!" (1.102.14). Teeno bhaiyon ka abhyaas. Sab raashtron mein kahavat: "वीर-जननियों में काशी की बेटियाँ… धर्म जानने वालों में भीष्म…" (1.102.22). Aankhein na hone se Dhṛtarāṣṭra ko, aur janma ke kaaran Vidura ko raajya nahi mila. Pāṇḍu raja bane (1.102.23).
 2. **Teen kanyaayein (0:30:50):** Bhīṣma Vidura se poochhte hain: Yādava kanya, Subala ki beti, Madra-raj ki beti (1.103.5). Vidura: "आप हमारे पिता हैं, आप माता हैं…" (1.103.8).
-3. **Paṭṭ (HOOK@31):** Gāndhārī sunti hai ki pati andhe hain. Kapda kai baar mod kar apni aankhon par baandh leti hai. Mann mein nishchay: "मैं अपने पति से बढ़कर न रहूँ" (1.103.13). Śakuni bahan ko laata hai, aur Bhīṣma se sammaan paa kar apne nagar laut jaata hai (1.103.14–15).
+3. **Paṭṭ (HOOK@31):** Gāndhārī sunti hai ki pati andhe hain. Kapda kai baar mod kar apni aankhon par baandh leti hai. Mann mein nishchay: "मैं अपने पति से आगे नहीं बढ़ूँगी" (1.103.13). Śakuni bahan ko laata hai, aur Bhīṣma se sammaan paa kar apne nagar laut jaata hai (1.103.14–15).
 4. **Mantra (HOOK@32):** Pṛthā Durvāsā ki seva karti hai, mantra milta hai (1.104.7). Kautūhal se Sūrya ko bulaati hai. Kavach aur kuṇḍal ke saath Karṇa janmta hai (1.104.10–11).
 5. **Nadi (0:33):** Aadhi raat, ek tokri nadi mein. Phir Rādhā aur uska pati, ek sūta, bachche ko apna beta bana lete hain (1.104.13–15).
 6. **Svayaṃvara aur vijay (0:34):** Kuntī hazaaron rajaon mein se Pāṇḍu ko chunti hai. Mādrī "बड़े धन से ख़रीदी गई" (1.105.5). Dashārṇa, Magadha, Videha, Kāśi… Raja kehte hain: "खोई कीर्ति पांडु ने फिर उठा दी!" (1.105.20–22). Bhīṣma khushi se rote hain (1.105.26).
@@ -26,7 +26,7 @@
 
 **CE ki baatein jo is sequence ko badalti hain:**
 - **Koi rajyabhishek scene nahi:** CE (1.102.23) sirf kehta hai "पांडु राजा हुए"। Story Design ka purana note ("andha bada bhai chhote ko mukut deta hai") CE mein nahi hai, isliye hataya; spine card ka note bhi badla. Sequence Pāṇḍu ke sinhaasan par khatam hota hai, bas.
-- **Gāndhārī ka nishchay bola nahi gaya:** CE mein "nātyaśnīyāṃ patim aham… iti kṛtaniścayā" hai, yaani usne mann mein yeh nishchay kiya. Isliye film mein yeh uski andar ki awaaz hai, honth nahi hilte. Arth: "पति से बढ़कर न रहूँ"। Purane draft ka "अधिक नहीं **देखूँगी**" CE ka shabd nahi hai.
+- **Gāndhārī ka nishchay bola nahi gaya:** CE mein "nātyaśnīyāṃ patim aham… iti kṛtaniścayā" hai, yaani usne mann mein yeh nishchay kiya. Isliye film mein yeh uski andar ki awaaz hai, honth nahi hilte. Arth: pati se aage na badhna. (23 Dec: shabd ab wahi hain jo locked trailer mein hain, "मैं अपने पति से आगे नहीं बढ़ूँगी"; matlab wahi hai.) Purane draft ka "अधिक नहीं **देखूँगी**" CE ka shabd nahi hai.
 - **Gāndhārī aankhein Gāndhāra mein hi baandh leti hai** (1.103.12–13). Uske baad Śakuni use Kuruon ke paas laata hai aur **laut jaata hai** (1.103.15). Vivaah ka koi drishya CE mein nahi hai; "nakshatra par vivaah" waale *1110 aur *1111 star hain.
 - **Karṇa ki do kathayein (dono CE):** Ādi (1.104) chhota saar deta hai, aur Āraṇyaka (3.287–3.294) poora drishya. A07 sirf Ādi ka saar dikhata hai; poora drishya 1B mein hai (VA-32-04 se VA-32-07). Ādi mein sirf "jal mein chhod diya" hai; Ādi ki tokri star *1119 hai. Isliye tokri, aadhi raat aur saath mein dhaay, teeno Āraṇyaka ke CE shlok 3.292.7 aur 3.292.23 se liye gaye hain, aur wahi citation diya hai.
 - **Naam kisne rakha, iska ek naya CE knot:** Ādi kehta hai pati-patni dono ne "वसुषेण" naam rakha (1.104.15). Āraṇyaka kehta hai dvijon ne (3.293.12). Narration sirf "उसका नाम रखा गया" kehta hai, jo dono ke saath sach hai. Captain chahein toh is knot ko bhi "abhi dekhte hai" waali list mein rakh sakte hain.
@@ -53,7 +53,7 @@
 
 **Nayi cheezein [DESIGN]:**
 - Naye characters: Subala (`CH_SUBALA`), Kuntibhoja (`CH_KUNTIBHOJA`), Kuntī ki dhaay (`CH_KUNTI_DHATRI`, sirf andhere mein ek parchhaai), Vidura ki patni (`CH_DEVAKA_DAUGHTER`), aur Ambālikā maa ke roop mein (look `AML_B`).
-- Nayi jagahein: `LOC_MADRA_NEW` aur `LOC_HIMAVAT_SOUTH_NEW`.
+- Nayi jagahein: `LOC_MADRA` aur `LOC_HIMAVAT_SOUTH`.
 - Svarṇa-yug ka pehla shot Kurukṣetra (`LOC_KURU_PLAIN`) par hai, hare kheton ke saath. 1.102.1 mein Kurukṣetra ka naam aata hai.
 - Svarṇa-yug par koi score nahi, sirf utsav ki awaazein (1.102.13).
 
@@ -74,28 +74,28 @@
 | Vidura | `CH_VIDURA`, look VID_A; name card **विदुर** [BRIDGE] | None his equal in dharma in the three worlds (1.102.20) |
 | Townsfolk; merchants and craftsmen | `X_CITIZEN`, `X_CRAFTSMAN` | 1.102.4, 13–14 |
 | Brāhmaṇas | `X_BRAHMIN` | Tell Bhīṣma of Gāndhārī's boon (1.103.9) |
-| Subala, king of Gāndhāra | NEW `CH_SUBALA` | His doubt: "eyeless" (1.103.11) |
+| Subala, king of Gāndhāra | `CH_SUBALA`, look SBL_A | His doubt: "eyeless" (1.103.11) |
 | Gāndhārī | `CH_GANDHARI`, look GAN_A; name card **गांधारी · सुबल की पुत्री** [BRIDGE] | Binds her eyes with a cloth folded many times (1.103.13); "adorned with great splendour" (1.103.14) |
 | Śakuni | `CH_SHAKUNI`, look SHK_A; name card **शकुनि · गांधार-राज का पुत्र** [BRIDGE] | Brings his sister; honoured by Bhīṣma, goes home (1.103.14–15) |
 | Pṛthā (Kuntī) | `CH_KUNTI`, look KUN_A (girl), then KUN_B from A07.6; name card **पृथा · शूर की पुत्री** [BRIDGE] | "Matchless in beauty on earth" (1.104.1); "out of curiosity, still a maiden" (1.104.8) |
-| Kuntibhoja | NEW `CH_KUNTIBHOJA` | 1.104.2–3 |
+| Kuntibhoja | `CH_KUNTIBHOJA`, look KBJ_A | 1.104.2–3 |
 | Durvāsas | `CH_DURVASAS`, look DVS_A; name card **दुर्वासा** [BRIDGE] | Fierce, terrible, of sharpened vows (1.104.4); tall, bearded, staff, matted hair, honey-tawny, sweet-spoken (3.287.4–5). Look Bible changed 20 Dec |
 | Sūrya | `CH_SURYA`, look SUR_A: light only, no face [DESIGN] | "She saw Bhāskara coming" (1.104.9) |
 | The newborn Karṇa | `CH_KARNA`, look KRN_A | Born with his armour, his face lit by earrings (1.104.10–11) |
-| Kuntī's nurse | NEW `CH_KUNTI_DHATRI`, a figure in the dark | With her at midnight (3.292.23) |
+| Kuntī's nurse | `CH_KUNTI_DHATRI`, look KDH_A, a figure in the dark | With her at midnight (3.292.23) |
 | Rādhā | `CH_RADHA`, look RDH_A (no name card; the narration names her) | "Rādhā's husband… with his wife" (1.104.14); of rare beauty (3.293.2). Look Bible changed 20 Dec |
 | Rādhā's husband, the sūta | `CH_ADHIRATHA`, look ADH_A (no name card: the Ādi does not name him; 3.293.1 does, and 1B gives the card) | 1.104.14 |
-| The young Karṇa, seen from behind | `CH_KARNA`, look KRN_B, younger; back only [DESIGN] | Worships the sun until his back burns (1.104.16) |
+| The young Karṇa, seen from behind | `CH_KARNA`, look KRN_Y (younger than KRN_B; back only) [DESIGN] | Worships the sun until his back burns (1.104.16) |
 | Kings at the svayaṃvara; conquered kings | `X_KING` | "Among thousands of kings" (1.105.2); come with folded hands bearing wealth (1.105.16) |
 | Mādrī | `CH_MADRI`, look MDR_A; name card **माद्री · मद्र-राज की पुत्री** [BRIDGE] | Famed in the three worlds, matchless in beauty (1.105.4–5) |
 | Pāṇḍu's army | `X_SOLDIER_KURU`, `X_CHARIOT_WARRIOR` | Many banners; elephants, horses, chariots, foot (1.105.9) |
 | Kings and ministers, townsfolk | `X_KING`, `X_COURTIER`, `X_CITIZEN` | Speak 1.105.20–22 |
 | Drummers and trumpeters | `X_MUSICIAN` | 1.105.27 |
 | Satyavatī | `CH_SATYAVATI`, look SVT_B | Receives the spoils (1.106.1, 3) |
-| Ambālikā, Pāṇḍu's mother | `CH_AMBALIKA`, NEW look AML_B (mother of a grown king) [DESIGN] | Called Kausalyā here; embraces him (1.106.4) |
+| Ambālikā, Pāṇḍu's mother | `CH_AMBALIKA`, look AML_B (mother of a grown king) [DESIGN] | Called Kausalyā here; embraces him (1.106.4) |
 | Forest-dwellers | `X_NISHADA` | Take him for a god (1.106.10) |
 | Dhṛtarāṣṭra's men | `X_SERVANT` | Bring him supplies (1.106.11) |
-| Vidura's bride | NEW `CH_DEVAKA_DAUGHTER` | King Devaka's pāraśavī daughter, young and beautiful (1.106.12) |
+| Vidura's bride | `CH_DEVAKA_DAUGHTER`, look DVK_A | King Devaka's pāraśavī daughter, young and beautiful (1.106.12) |
 
 | Sets | Props |
 |---|---|
@@ -104,9 +104,9 @@
 | `LOC_GANDHARA` (A07.3) | `PR_GANDHARI_CLOTH`, the cloth folded many times (1.103.13) |
 | `LOC_KUNTIBHOJA` (A07.4; its assembly court for A07.6) [DESIGN] | `PR_KARNA_ARMOUR`, born on the newborn (1.104.11) |
 | `LOC_ASHVA_RIVER` at midnight (A07.5); `LOC_CAMPA_GHAT` (A07.5) [DESIGN: the place is from 3.292.26 and 3.293.1–3, shown in full in 1B] | `PR_KARNA_BASKET`: lined, wax-coated, lidded (3.292.6–7) |
-| NEW `LOC_MADRA_NEW`; `LOC_GIRIVRAJA` as Rājagṛha (1.105.10); `LOC_HASTINAPURA_ROAD` (A07.6) | Chests of wealth (1.105.5); tribute: gems, pearls, coral, gold, silver, cattle, horses, chariots, elephants (1.105.16–18) |
+| `LOC_MADRA`; `LOC_GIRIVRAJA` as Rājagṛha (1.105.10); `LOC_HASTINAPURA_ROAD` (A07.6) | Chests of wealth (1.105.5); tribute: gems, pearls, coral, gold, silver, cattle, horses, chariots, elephants (1.105.16–18) |
 | `LOC_ASHVAMEDHA` (reused in P1) (A07.7) | Sacrificial fire (`PR_FIRE_ALTAR`) for the hundred aśvamedhas (1.106.5) |
-| NEW `LOC_HIMAVAT_SOUTH_NEW`: the southern slope of Himavat, mountain tops and great sāla forests (1.106.8); `LOC_VIDURA_HOUSE` for the wedding [DESIGN] | Pāṇḍu's bow, arrows, sword and bright mail (1.106.10) |
+| `LOC_HIMAVAT_SOUTH`: the southern slope of Himavat, mountain tops and great sāla forests (1.106.8); `LOC_VIDURA_HOUSE` for the wedding [DESIGN] | Pāṇḍu's bow, arrows, sword and bright mail (1.106.10) |
 
 **Music** (cue IDs from `04_Production/03_Audio_Bible.md`): no score under A07.1, only festival sounds (1.102.13) [DESIGN]; `MUS_P1C02_C` the blindfold; `MUS_P1C02_D` Sūrya's mantra; `MUS_P1C02_E` the basket on the river; drums and trumpets in the story world for the return (1.105.27); no music in the forest [DESIGN].
 
@@ -207,7 +207,7 @@ ACTION [BRIDGE]: उसकी खुली आँखें। ऊँची ख�
 ACTION [CE 1.103.13]: वह एक पट्ट (PR_GANDHARI_CLOTH) उठाती है। उसे कई बार मोड़ती है… और अपनी आँखों पर बाँध लेती है।
 
 GĀNDHĀRĪ (GAN_A, मन में) [CE 1.103.13]:
-"मैं अपने पति से बढ़कर न रहूँ।"
+"मैं अपने पति से आगे नहीं बढ़ूँगी।"
 
 SOUND [BRIDGE]: गाँठ कसती है। धीमा स्वर उसी क्षण रुक जाता है। एक पूरा क्षण: काला परदा, पूरा मौन।
 
@@ -280,7 +280,7 @@ ACTION [BRIDGE]: अँधेरे पानी पर टोकरी छो�
 
 CUT TO:
 
-`[AD-13-04] [CE 1.104.14–17] EXT. LOC_CAMPA_GHAT — DAY [DESIGN] · 0:33:36`
+`[AD-13-04] [CE 1.104.14–17] EXT. LOC_CAMPA_GHAT — DAY [DESIGN] · 0:33:34`
 
 ACTION [CE 1.104.14]: राधा का पति, एक यशस्वी सूत (ADH_A), अपनी पत्नी राधा (RDH_A) के साथ, उस छोड़े हुए बालक को पुत्र बना लेता है।
 
@@ -289,9 +289,9 @@ VAIŚAṂPĀYANA (V.O.) [CE 1.104.15]:
 
 ACTION [BRIDGE]: राधा का चेहरा, बालक पर झुका हुआ। कुंडलों पर धूप।
 
-ACTION [CE 1.104.16]: बरसों बाद। एक युवक (KRN_B) सूर्य की ओर हाथ जोड़े खड़ा है।
+ACTION [CE 1.104.16]: बरसों बाद। एक युवक (KRN_Y) सूर्य की ओर हाथ जोड़े खड़ा है।
 
-ACTION [BRIDGE]: हम उसका चेहरा नहीं देखते। सिर्फ़ धूप में तपती पीठ, और कानों के कुंडलों की चमक।
+ACTION [BRIDGE]: हम उसका चेहरा नहीं देखते। सिर्फ़ धूप में तपती पीठ, उस पर जन्म का कवच, और कानों के कुंडलों की चमक।
 
 VAIŚAṂPĀYANA (V.O.) [CE 1.104.16–17]:
 "बड़ा होकर वह बलवान सब अस्त्रों में लगा रहा। पीठ तपने तक वह सूर्य की उपासना करता… और जप के समय, ब्राह्मणों को उसके पास न देने लायक कुछ न था।"
@@ -312,7 +312,7 @@ ACTION [BRIDGE]: वह उनके सामने रुकती है। �
 
 CUT TO:
 
-`[AD-13-06] [CE 1.105.4–6] INT. LOC_MADRA_NEW — DAY · 0:34:15`
+`[AD-13-06] [CE 1.105.4–6] INT. LOC_MADRA — DAY · 0:34:15`
 
 ACTION [CE 1.105.4–5]: देवव्रत (BHS_B) मद्रों के नगर आते हैं। धन से भरे संदूक भीतर ले जाए जाते हैं।
 
@@ -360,7 +360,7 @@ SOUND [CE 1.105.27]: सैकड़ों तूर्य और भेरि�
 
 ### A07.7 · वन
 
-`[AD-13-07] [CE 1.106.1–14] INT. LOC_HASTINAPURA_CHAMBERS → LOC_ASHVAMEDHA → EXT. LOC_HIMAVAT_SOUTH_NEW — DAY · 0:35:15`
+`[AD-13-07] [CE 1.106.1–14] INT. LOC_HASTINAPURA_CHAMBERS → LOC_ASHVAMEDHA → EXT. LOC_HIMAVAT_SOUTH — DAY · 0:35:15`
 
 **⏱ 0:35 · QUIET · इंटेंसिटी 4**
 
@@ -372,7 +372,7 @@ ACTION [CE 1.106.5]: उस धन से धृतराष्ट्र (DHR_A)
 
 SOUND: संगीत नहीं। हवा, पत्ते, दूर कोई पक्षी। [DESIGN]
 
-ACTION [CE 1.106.6, 8]: कुंती (KUN_B) और माद्री (MDR_A) के साथ पांडु। हिमालय की दक्षिणी ढलान (LOC_HIMAVAT_SOUTH_NEW): ऊपर बर्फ़ से ढके शिखर, नीचे बड़े शाल-वन।
+ACTION [CE 1.106.6, 8]: कुंती (KUN_B) और माद्री (MDR_A) के साथ पांडु। हिमालय की दक्षिणी ढलान (LOC_HIMAVAT_SOUTH): ऊपर बर्फ़ से ढके शिखर, नीचे बड़े शाल-वन।
 
 VAIŚAṂPĀYANA (V.O.) [CE 1.106.7]:
 "महल और सुंदर शय्याएँ छोड़कर… पांडु सदा वन में रहने लगे, शिकार में लगे।"
@@ -537,7 +537,7 @@ Every spoken line, with its verse. The Sanskrit is quoted only as a pāda for fi
 | 6 | Bhīṣma | "हमारा यह कुल…" | 1.103.1, 3, 5, 7 | *śrūyate yādavī kanyā anurūpā kulasya naḥ* | This line of ours… I, Satyavatī and the great Kṛṣṇa have set up again in you all. A Yādava maiden is spoken of, fit for our line… Subala's daughter… and the Madra lord's. I think they should be chosen… or what do you think, Vidura? (The CE has *kṛṣṇena*; the Hindi adds "द्वैपायन" so that no one takes him for Vāsudeva Kṛṣṇa.) |
 | 7 | Vidura | "आप हमारे पिता हैं…" | 1.103.8 | *bhavān pitā bhavān mātā bhavān naḥ paramo guruḥ* | You are our father, you our mother, you our highest guru. Weigh it yourself… and do what is good for this line. |
 | 8 | Vaiśaṃpāyana (narration) | "भीष्म ने ब्राह्मणों से सुना…" | 1.103.9, 11 | *acakṣur iti tatrāsīt subalasya vicāraṇā* | Bhīṣma heard from brāhmaṇas that Subala's daughter Gāndhārī, worshipping Hara who took Bhaga's eyes, had won a boon of a hundred sons. "Eyeless"… that was Subala's doubt. But weighing family, fame and conduct… he gave Gāndhārī to Dhṛtarāṣṭra. |
-| 9 | Gāndhārī (thought, not spoken aloud) | "मैं अपने पति से बढ़कर न रहूँ।" | 1.103.13 | *nātyaśnīyāṃ patim aham ity evaṃ kṛtaniścayā* | I will not surpass my husband. (*iti kṛtaniścayā*: "having so resolved". The CE gives it as her resolve, so the film gives it as her thought.) |
+| 9 | Gāndhārī (thought, not spoken aloud) | "मैं अपने पति से आगे नहीं बढ़ूँगी।" | 1.103.13 | *nātyaśnīyāṃ patim aham ity evaṃ kṛtaniścayā* | I will not surpass my husband. (*iti kṛtaniścayā*: "having so resolved". The CE gives it as her resolve, so the film gives it as her thought.) |
 | 10 | Vaiśaṃpāyana (narration) | "यदुओं में श्रेष्ठ शूर…" | 1.104.1–3 | *śūro nāma yaduśreṣṭho vasudevapitābhavat* | Śūra, best of the Yadus, Vasudeva's father… his daughter was Pṛthā, matchless in beauty on earth. This firstborn Śūra gave to his childless cousin and friend, Kuntibhoja. (*paitṛṣvaseya*: son of his father's sister, "फुफेरा भाई".) |
 | 11 | Durvāsas | "जिस-जिस देवता को तुम इस मंत्र से बुलाओगी…" | 1.104.7 | *tasya tasya prasādena putras tava bhaviṣyati* | Whatever god you call with this mantra… by that god's grace you will have a son. |
 | 12 | Vaiśaṃpāyana (narration) | "तपते सूर्य ने उसमें गर्भ रखा…" | 1.104.10–11 | *ajāyata sutaḥ karṇaḥ sarvalokeṣu viśrutaḥ* | Tapana (the Sun) placed a garbha in her… and a hero was born, wearing his armour from birth, his face shining with earrings… the son Karṇa. |
@@ -659,7 +659,7 @@ None of these adds an event, a result or a fact. Each is camera, light, sound, a
 | No golden age | 1.102.1–22 is a whole adhyāya | A07.1 montage, with the people's "दीजिए! खाइए!" and the saying |
 | No Bhīṣma–Vidura talk | 1.103.1–8 | A07.2 |
 | A maid tells Gāndhārī of the marriage | No speaker in the CE (1.103.12) | She hears it; no line |
-| Gāndhārī "to herself, very quiet": "मैं अपने पति से अधिक नहीं देखूँगी" | 1.103.13: *nātyaśnīyāṃ patim aham*, "I will not surpass my husband"; "seeing" is not in it; a resolve, not speech | Her thought: "मैं अपने पति से बढ़कर न रहूँ" |
+| Gāndhārī "to herself, very quiet": "मैं अपने पति से अधिक नहीं देखूँगी" | 1.103.13: *nātyaśnīyāṃ patim aham*, "I will not surpass my husband"; "seeing" is not in it; a resolve, not speech | Her thought: "मैं अपने पति से आगे नहीं बढ़ूँगी" |
 | SFX of the knot and one second of black | Kept as [BRIDGE] | A07.3 |
 | "Hold on Śakuni looking back once at the city" | A look that hints at a motive; the CE says only that he goes home honoured (1.103.15) | He hands her over and goes |
 | Durvāsas "flings food back, arrives at midnight" | Not in the Ādi; the Āraṇyaka's year of odd hours (3.289) is told in 1B | "With every effort she pleased him" (1.104.5) |

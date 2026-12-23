@@ -63,12 +63,12 @@ Jab characters banenge, tab Captain dekhenge ki looks kaise ban rahe hain.
 | Bhīṣma | `CH_BHISHMA`, look BHS_A, then BHS_B (regent) from A05.2 | In armour (*varmabhṛt*), alone, one chariot (1.96.4); a voice like a thundercloud (1.96.7); "like a smokeless fire" (1.96.28); unwounded (1.96.43) |
 | Citrāṅgada | `CH_CHITRANGADA_KURU`, look CKR_A | A hero above men in valour (1.95.2); scorns every king (1.95.6); "with a wondrous bow and arrows" (*vicitraśarakārmukam*, 1.95.10). CKR_A now carries the bow (Look Bible, 20 Dec) |
 | The gandharva Citrāṅgada | `CH_GANDHARVA_CHITRANGADA`, look GCH_A | A mighty gandharva king of the same name (1.95.7); superior in māyā (1.95.9); goes to heaven (1.95.10). The CE gives no look. The Look Bible already bars wings and glow (its NEVER column) |
-| Vicitravīrya | `CH_VICHITRAVIRYA`: NEW look VCV_Y (boy, at the crowning), then VCV_A | A boy not yet grown (1.95.12); later like the Aśvins in form, strong as a god (1.96.56); consumption (1.96.57) |
+| Vicitravīrya | `CH_VICHITRAVIRYA`: look VCV_Y (boy, at the crowning), then VCV_A | A boy not yet grown (1.95.12); later like the Aśvins in form, strong as a god (1.96.56); consumption (1.96.57) |
 | Ambā | `CH_AMBA`, look AMB_A; name card **अम्बा · काशी की राजकुमारी** | The eldest (1.96.47, 51); like an apsaras (1.96.3) |
 | Ambikā, Ambālikā | `CH_AMBIKA` AMK_A, `CH_AMBALIKA` AML_A (sheet `GRP_KASHI`) | Like apsarases (1.96.3); tall, *śyāme*, blue-black curling hair, red raised nails (1.96.54). The Look Bible follows this since 20 Dec |
 | Śālva | `CH_SHALVA`, look SLV_A; name card **शाल्व · सौभ का राजा** [DESIGN] | Lord of Saubha (1.96.48); a mahāratha (1.96.25) |
 | The Kāśi king | `X_KING` [DESIGN] | Bhīṣma speaks to him and takes leave (1.96.13) |
-| The kings | `X_KINGS_ASSEMBLY` | Gathered from everywhere (1.96.5); they rise in fury (1.96.14–18) |
+| The kings | `X_KING` | Gathered from everywhere (1.96.5); they rise in fury (1.96.14–18) |
 | Bhīṣma's charioteer; Śālva's charioteer | `X_CHARIOTEER` | 1.96.36; 1.96.38 |
 | Brāhmaṇas | `X_BRAHMIN` | The assembly of brāhmaṇas (1.96.50); those who have mastered the Veda (1.96.51); the ṛtviks (1.96.59) |
 | Friends, physicians, Kuru elders | `X_COURTIER` | 1.96.58–59 |
@@ -115,7 +115,8 @@ ACTION [CE 1.95.4]: रात। राजा शांतनु (SHN_B) का 
 ACTION [BRIDGE]: एक दीया। शांतनु का हाथ, स्थिर। पास में सत्यवती और भीष्म।
 
 VAIŚAṂPĀYANA (V.O.) [CE 1.95.4–5]:
-"विचित्रवीर्य अभी युवा भी नहीं हुए थे, कि बुद्धिमान राजा शांतनु काल-धर्म को प्राप्त हुए। शांतनु के स्वर्ग जाने पर, सत्यवती की सम्मति से, भीष्म ने चित्रांगद को राज्य पर बिठाया।"
+"विचित्रवीर्य अभी युवा भी नहीं हुए थे, कि बुद्धिमान राजा शांतनु काल-धर्म को प्राप्त हुए।
+शांतनु के स्वर्ग जाने पर, सत्यवती की सम्मति से, भीष्म ने चित्रांगद को राज्य पर बिठाया।"
 
 ACTION [CE 1.95.5]: दरबार। भीष्म युवा चित्रांगद (CKR_A) को सिंहासन पर बिठाते हैं। सत्यवती देखती हैं।
 
@@ -151,7 +152,9 @@ ACTION [BRIDGE]: नदी के किनारे चिता। आग क�
 ACTION [CE 1.95.12]: फिर तुरंत, महाबाहु भीष्म बालक विचित्रवीर्य (VCV_Y) का कुरु-राज्य पर अभिषेक करते हैं।
 
 VAIŚAṂPĀYANA (V.O.) [CE 1.95.13–14; 1.96.1]:
-"भीष्म के वचन पर चलते हुए विचित्रवीर्य ने पिता-दादा का राज्य चलाया। धर्मशास्त्र में कुशल वह राजा धर्म से भीष्म का आदर करता था, और भीष्म उसकी रक्षा करते थे। भाई अभी बालक था, इसलिए सत्यवती की सम्मति में रहते हुए राज्य का पालन भीष्म ने किया।"
+"भीष्म के वचन पर चलते हुए विचित्रवीर्य ने पिता-दादा का राज्य चलाया।
+धर्मशास्त्र में कुशल वह राजा धर्म से भीष्म का आदर करता था, और भीष्म उसकी रक्षा करते थे।
+भाई अभी बालक था, इसलिए सत्यवती की सम्मति में रहते हुए राज्य का पालन भीष्म ने किया।"
 
 ACTION [BRIDGE]: छोटा राजा सिंहासन पर। उसके पास खड़े भीष्म।
 
@@ -249,7 +252,7 @@ ACTION [CE 1.96.32]: शाल्वराज भीष्म को लाख�
 
 ACTION [CE 1.96.33]: पहले शाल्व को भीष्म पर भारी पड़ते देखकर राजा चकित होते हैं।
 
-KINGS (X_KINGS_ASSEMBLY) [CE 1.96.33]:
+KINGS (X_KING) [CE 1.96.33]:
 "वाह! वाह!"
 
 ACTION [CE 1.96.34]: शाल्व की फुर्ती देखकर सब राजा प्रसन्न होकर शब्दों से उसकी प्रशंसा करते हैं।

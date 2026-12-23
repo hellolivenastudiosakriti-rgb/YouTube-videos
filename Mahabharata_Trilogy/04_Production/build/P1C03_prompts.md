@@ -1,4 +1,4 @@
-# P1C03 · विष और अंगूठा — भाग १, अध्याय ३ (≈42:55 – 66:30) — COMPILED CLIP PROMPTS (auto-generated)
+# P1C03 · विष और अंगूठा — भाग १, अध्याय ३ (≈49:00 – 72:35) — COMPILED CLIP PROMPTS (auto-generated)
 
 Paste each block into Google Flow. Attach the listed reference sheets as Ingredients. Line text is for lip-shape only; final voice = ElevenLabs (see _vo.csv).
 

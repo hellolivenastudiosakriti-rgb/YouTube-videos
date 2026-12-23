@@ -352,7 +352,7 @@ This sequence is an intercut, in this order:
 - **The bird:** Arjuna sees "its head", not the eye (1.123.62–64).
 - **SET@63 · The crocodile:** Arjuna's five arrows (1.123.68–73); the Brahmaśiras given (1.123.74–77).
 - **Notes from the screenplay (21 Dec):**
-  - Karṇa's face is first seen here, as a youth with his innate armour and earrings (1.104.11); the voice-over names him "Rādheya, the sūta's son" (1.122.47). His name card stays for his entrance in A13. Look `KRN_Y` is new (screenplay only for now).
+  - Karṇa's face is first seen here, as a youth with his innate armour and earrings (1.104.11); the voice-over names him "Rādheya, the sūta's son" (1.122.47). His name card stays for his entrance in A13. Look `KRN_Y` (seen only from behind in A07).
   - The dark: Droṇa's order to the cook is spoken (1.123.2); the CE gives no reason, and the film gives none. "Do not tell Arjuna" is star (*1384). The montage of 1.123.7–8 is where the boys grow into youths (looks _A to _B).
   - Ekalavya: Droṇa's refusal has no words (1.123.11, narration). No blindfold (App. 77), no blood, no "two fingers" (*1395 has both thumbs). The seven arrows are the CE's "hitting by sound" (*śabdavedhitva*, 1.123.21). The Pāṇḍavas do not know him: "his look had changed" (1.123.23). Droṇa's fee is *vetana* (1.123.33). Arjuna is glad when it is done (1.123.39): no guilt is added.
   - The bird: Droṇa asks "do you see this bhāsa… the tree, me, your brothers?" (1.123.52–53, 61), not "what do you see?". Arjuna: "its head, not its body" (1.123.64). "Drupada is beaten" is a thought (1.123.67), shown as a flash of A11.4.

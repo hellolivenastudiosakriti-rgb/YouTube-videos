@@ -1,6 +1,6 @@
 # AD BREAKS — AUTO-GENERATED from `05_Scene_Index_GENERATED.md` (`tools/ad_breaks.py`)
 
-**55 breaks in 25 chapters.** Placed by rule; the Brain strengthens any weak hook in the script pass.
+**56 breaks in 25 chapters.** Placed by rule; the Brain strengthens any weak hook in the script pass.
 
 **YouTube facts (checked 5 Dec 2026):**
 - Mid-rolls are possible only on monetized videos of 8 minutes or more. Every chapter qualifies (17:30–32:15).
@@ -22,12 +22,13 @@
 |---|---|---|---|---|
 | 1 | 8:32 | P1C01S12 EXT. FOREST — DAY: THIRTY-SIX YEARS | Chhattees saal ek chehre par. | P1C01S13 EXT. GAṄGĀ — LATE AFTERNOON: THE RIVER HELD BY ARROWS |
 
-## P1C02 · टूटता वंश (25:55) — 2 breaks
+## P1C02 · टूटता वंश (32:00) — 3 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 8:55 | P1C02S07 INT. HASTINAPURA COURT — PĀṆḌU CROWNED |  | P1C02S08 INT. GĀNDHĀRA PALACE — THE BLINDFOLD |
-| 2 | 16:25 | P1C02S13 EXT. FOREST — PĀṆḌU'S HUNT — KINDAMA | Ek shaap jo do mautein bata deta hai. | P1C02S14 EXT. ŚATAŚṚṄGA / INT. HASTINAPURA — BIRTHS AND THE POTS |
+| 1 | 8:05 | P1C02S15 INT. SATYAVATĪ'S CHAMBER — NIGHT: "MY TRUTH, NEVER" | Jis pratigya ne use raani banaya, wahi pratigya ab uske vansh ke raaste mein khadi hai. | P1C02S16 INT. SATYAVATĪ'S CHAMBER — NIGHT: THE OLD WAY |
+| 2 | 16:08 | P1C02S36 INT. KUNTIBHOJA'S PALACE — DAY TO DAWN: THE MANTRA | Sirf kautuhal. Aur poora aakash neeche utar aata hai. | P1C02S37 EXT. THE AŚVA RIVER — MIDNIGHT: THE BASKET |
+| 3 | 24:05 | P1C02S56 INT. THE STOREROOM OF THE POTS | Sau diye, sau ghade, aur darwaze par pehra. | P1C02S57 EXT. ŚATAŚṚṄGA — THE SON OF THE WIND |
 
 ## P1C03 · विष और अंगूठा (23:35) — 2 breaks
 

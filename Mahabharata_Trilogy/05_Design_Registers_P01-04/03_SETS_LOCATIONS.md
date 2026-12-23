@@ -83,7 +83,7 @@ These sets return after years. Each state is made from the first master plate.
 | LOC_KUBERA_LAKE_NEW | Kubera's saugandhika lake | Near Kubera's palace, guarded by Krodhavaśa rākṣasas (3.151.10–15); "born of a mountain stream" (3.152) | 2 |
 | LOC_HASTINAPURA_OUTSKIRTS_NEW | The well outside Hāstinapura | The princes' ball falls in; Droṇa's reeds (1.122.12–18) | 1 |
 | LOC_VASISHTHA_HERMITAGE | Vasiṣṭha's hermitage | On Meru's flank; his wish-cow, born of Surabhi (1.93.5–9). The CE does not name her Nandinī here | 1 |
-| LOC_MADRA_NEW | Madra court | Bhīṣma buys Mādrī from Śalya (1.105) | 1 |
+| LOC_MADRA | Madra court | Bhīṣma buys Mādrī from Śalya (1.105) | 1 |
 | LOC_BAKA_FOREST_NEW | Baka's forest | Bhīma eats Baka's food (1.151) | 1 |
 | LOC_BINDUSARAS_NEW | Bindusaras | North of Kailāsa near Maināka; Maya fetches Vṛṣaparvan's materials, the mace and the conch (2.3) | 1 |
 | LOC_VAITARANI_ALTAR_NEW | Vaitaraṇī and the earth-altar | Dharma sacrificed here; Rudra seized the beast (3.114.4–12) | 1 |

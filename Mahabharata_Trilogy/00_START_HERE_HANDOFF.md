@@ -130,11 +130,14 @@
    - **Purane P2C03 S06–S12** abhi bhi purane design ke hain (fitcheck SUM MISMATCH); B10 onward inhe badlega.
    - **For B10:** `P2C03` S06 (Nala, 2:30) purana draft hai (3.49 onward). Story Design B10 entry, VA-03-14 aur VA-04 ke cards, star passages (*0201 onward) aur App. I No. 7–9 padho.
 
-**Ek khula kaam (1A production):** `Part1/P1C01`, `P1C02` aur `P1C03` S01–S05 (A01–A11 ka hissa) abhi purane pre-CE draft mein hain (jaise P1C01S01 "KURUKṢETRA… COLD OPEN"). CE se production sync A12 (`P1C03` S06) se shuru hua tha. Screenplays A01–A11 CE ke hain; sirf production tables baaki.
+**1A production sync (chal raha hai):** `P1C01` (A01–A04, 0:00–17:00) aur `P1C02` (A05–A09, 17:00–49:00) CE ke screenplays se naye ban gaye (23 Dec). Baaki: `P1C03` S01–S07 (A10–A11, 49:00–58:00), phir A12 aur A13 ke production scenes ko screenplay ke samay par laana.
 
 57. **Captain ke faisle (23 Dec): pehle 1A poora khatam, phir 1B (B10 se).** Is order mein:
    1. **Inputs:** 18 master files aur Gemini bibles ek alag **private** repo mein. Is public repo mein kabhi nahi (BORI text © BORI).
-   2. **Production sync A01–A11:** `P1C01`, `P1C02`, `P1C03` S01–S05 ko screenplays (70 scenes) se dobara banana hai.
+   2. **Production sync A01–A11:** `P1C01`, `P1C02`, `P1C03` S01–S05 ko screenplays (70 scenes) se dobara banana hai. **Ab tak:** P1C01 (19 scenes) aur P1C02 (73 scenes) ho gaye.
+      - Lambi lines screenplay ke andar hi paragraphs mein tooti hain (shabd nahi badle); har paragraph ek take hai, 8 second se kam.
+      - Trailer ki Gāndhārī wali line (1.103.13) ab film mein bhi wahi shabd hai: "मैं अपने पति से आगे नहीं बढ़ूँगी।" Yeh uska mann ka nishchay hai (V.O., honth nahi hilte), kyunki shlok "iti kṛtaniścayā" kehta hai.
+      - Ek look, ek ID: `KRN_Y` A07 mein peeth se aur A12 mein chehre se, wahi yuva Karṇa hai.
    3. **Continuity Bible (naya):** har character ki timeline (umar, look, baal, gehne, nishaan, vachan); har yoddha ke hathiyaar, dhvaja, rath, ghode, sārathi (kab, kisse mile); har astra ka ek hi look aur awaaz; har jagah ka haal samay ke saath; aur ise jaanchne wala script. Yuddh ke astra Parva 6–10 ka CE padhkar hi bharne hain.
    4. **Side-stories series, 1A ke 15 episodes (S01–S15):** lambaai CE tay karega (jitne shlok, utni lambaai). 77 EXT cards aur frame, lagbhag 4,100 shlok (Pauṣya gadya mein hai).
    5. **Aakhir mein:** poore 1A ki sab files ek zip mein Captain ko.

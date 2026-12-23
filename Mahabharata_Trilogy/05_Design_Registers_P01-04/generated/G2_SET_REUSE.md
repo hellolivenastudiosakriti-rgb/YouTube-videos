@@ -81,7 +81,7 @@ Every one of the 716 cards is assigned to at least one set (checked by the scrip
 | `LOC_KASHI` | Kāśi svayaṃvara | 1 | 1A | AD-12-13 |
 | `LOC_NIYOGA_CHAMBER` | Niyoga bedchamber | 1 | 1A | AD-12-19 |
 | `LOC_GANDHARA` | Gāndhāra palace (the blindfold) | 1 | 1A | AD-13-03 |
-| `LOC_MADRA_NEW` | Madra court (Mādrī bought from Śalya) | 1 | 1A | AD-13-06 |
+| `LOC_MADRA` | Madra court (Mādrī bought from Śalya) | 1 | 1A | AD-13-06 |
 | `LOC_CAMPA_GHAT` | Campā / the Gaṅgā where Adhiratha finds the basket | 1 | 1B | VA-32-07 |
 | `LOC_YAJA_ASHRAMA` | Yāja and Upayāja's holy dwelling of brāhmaṇas near the Kalmāṣī, on the Gaṅgā bank (1.155.5) | 1 | 1A | AD-17-02 |
 | `LOC_GANGA_SHALLOWS` | Gaṅgā shallows: the crocodile | 1 | 1A | AD-15-18 |

@@ -82,10 +82,10 @@ Trailer: TRL01S02-04
 a north-western mountain citadel of dressed stone and timber: wool and silk hangings, bronze braziers, snow peaks through tall windows
 ```
 
-### `LOC_ASHVA_RIVER` — location plate
+### `LOC_CAMPA_GHAT` — location plate
 Trailer: TRL01S02-05
 ```text
-a small forest river at midnight (niśīthe, 3.292.23), reeds, dark water
+a quiet bend of the Gaṅgā near Campā, where the waves bring the basket in (upahvara, 3.293.3), reeds and sand
 ```
 
 ### `KRN_B` — कर्ण (वसुषेण, वैकर्तन) · Kavacadhārī yuvā · 24–30

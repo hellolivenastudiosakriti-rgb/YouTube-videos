@@ -68,8 +68,8 @@ Table columns: `SEC` `=` = film clip ki lambai · `MODE` `PULL` film clip / `GFX
 | 01 | = | PULL | = | the take with the Sanskrit vow (L07): from MCU into the ECU, granite stillness | — | L01 | MUS_TRL_B: heartbeat begins under the first word | 0:24.0–0:28.5 | P1C01S18-12 |
 | 02 | = | PULL | = | every flame leans the same way; reeds flatten | — | — | SFX_PRESSURE_BOOM = hit 1 | 0:28.5–0:30.0 | P1C01S18-17 |
 | 03 | = | PULL | = | white flowers falling on his shoulders and on the kings' upturned faces | — | L02 | SFX_FLOWER_FALL, SFX_SKY_VOICE_BED | 0:30.0–0:33.5 | P1C01S18-18 |
-| 04 | = | PULL | = | she speaks, then ties the band; cut on the knot | — | L03 | SFX_KNOT_TIGHTEN = hit 2 (music ducks to nothing for 0.5 s) | 0:33.5–0:36.0 | P1C02S08-04 |
-| 05 | = | PULL | = | the basket on the sunrise river, from above | — | — | THM_KARNA bansuri phrase inside MUS_TRL_B | 0:36.0–0:38.0 | P1C02S11-04 |
+| 04 | = | PULL | = | her resolve, in her own mind (lips still), then she ties the band; cut on the knot | — | L03 | SFX_KNOT_TIGHTEN = hit 2 (music ducks to nothing for 0.5 s) | 0:33.5–0:36.0 | P1C02S33-04 |
+| 05 | = | PULL | = | the basket on the sunrise river, from above | — | — | THM_KARNA bansuri phrase inside MUS_TRL_B | 0:36.0–0:38.0 | P1C02S38-01 |
 | 06 | = | PULL | = | low angle, golden dust, the slow walk | — | — | the arena roar drops out | 0:38.0–0:39.5 | P1C03S15-02 |
 | 07 | = | PULL | = | the push-in on "पार्थ!" to the end of "करूँगा" | — | L04 | hit 3 on "पार्थ" | 0:39.5–0:44.0 | P1C03S15-06 |
 | 08 | — | GFX | — | molten-gold Devanagari over the title plate | CARD “एक वंश” ‖ EN “One bloodline” | — | SFX_TRL_WHOOSH, SFX_TRL_SUBDROP | 0:44.0–0:45.5 | — |
@@ -85,7 +85,7 @@ Table columns: `SEC` `=` = film clip ki lambai · `MODE` `PULL` film clip / `GFX
 **DIALOGUE**
 - L01 · BHS_A · VOX_01A · [slowly, each word a stone] अद्य प्रभृति मे दाश ब्रह्मचर्यं भविष्यति। {CE 1.94.88 · VO = P1C01S18 L07}
 - L02 · VO (sky) · VOX_24 · [whispers, many voices, from above] भीष्म… यह भीष्म है… भीष्म… {CE 1.94.90 · VO = P1C01S18 L10}
-- L03 · GAN_A · VOX_17A · [very quiet, final] मैं अपने पति से आगे नहीं बढ़ूँगी। {CE 1.103.13 · VO = P1C02S08 L02}
+- L03 · GAN_A (V.O.) · VOX_17A · [very quiet, final] मैं अपने पति से आगे नहीं बढ़ूँगी। {CE 1.103.13 · VO = P1C02S33 L03}
 - L04 · KRN_B · VOX_09 · [thunder, unhurried] पार्थ! जो कुछ तुमने किया है — वह सब मैं इन सबके सामने उससे बढ़कर करूँगा। {CE 1.126.9 · VO = P1C03S15 L03}
 - L05 · VO (sky) · VOX_24 · [many voices, dark] सब स्त्रियों में श्रेष्ठ यह कृष्णा — क्षत्रियों का क्षय करेगी। {CE 1.155.44 · VO = P1C05S14 L08}
 
