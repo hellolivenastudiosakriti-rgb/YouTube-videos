@@ -132,7 +132,14 @@
 
 **Ek khula kaam (1A production):** `Part1/P1C01`, `P1C02` aur `P1C03` S01–S05 (A01–A11 ka hissa) abhi purane pre-CE draft mein hain (jaise P1C01S01 "KURUKṢETRA… COLD OPEN"). CE se production sync A12 (`P1C03` S06) se shuru hua tha. Screenplays A01–A11 CE ke hain; sirf production tables baaki.
 
-**Agla kadam:** 1B film ke order mein: B10 (Nala; VA-03-14 onward; `P2C03` S06 onward), B11… Captain se poochna: 1B aage badhayein, ya pehle 1A production (A01–A11) sync / 1A ka review aur zip?
+57. **Captain ke faisle (23 Dec): pehle 1A poora khatam, phir 1B (B10 se).** Is order mein:
+   1. **Inputs:** 18 master files aur Gemini bibles ek alag **private** repo mein. Is public repo mein kabhi nahi (BORI text © BORI).
+   2. **Production sync A01–A11:** `P1C01`, `P1C02`, `P1C03` S01–S05 ko screenplays (70 scenes) se dobara banana hai.
+   3. **Continuity Bible (naya):** har character ki timeline (umar, look, baal, gehne, nishaan, vachan); har yoddha ke hathiyaar, dhvaja, rath, ghode, sārathi (kab, kisse mile); har astra ka ek hi look aur awaaz; har jagah ka haal samay ke saath; aur ise jaanchne wala script. Yuddh ke astra Parva 6–10 ka CE padhkar hi bharne hain.
+   4. **Side-stories series, 1A ke 15 episodes (S01–S15):** lambaai CE tay karega (jitne shlok, utni lambaai). 77 EXT cards aur frame, lagbhag 4,100 shlok (Pauṣya gadya mein hai).
+   5. **Aakhir mein:** poore 1A ki sab files ek zip mein Captain ko.
+
+**1A ke baad ka kadam:** 1B film ke order mein: B10 (Nala; VA-03-14 onward; `P2C03` S06 onward), B11… Captain se poochna: 1B aage badhayein, ya pehle 1A production (A01–A11) sync / 1A ka review aur zip?
 
 **आपकी तरफ़ से अभी बाकी:**
 - CE की उलझनें (दोनों Story Design फ़ाइलों का सेक्शन 7)।
