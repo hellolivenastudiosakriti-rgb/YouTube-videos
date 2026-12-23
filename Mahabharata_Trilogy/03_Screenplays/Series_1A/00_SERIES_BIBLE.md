@@ -29,7 +29,7 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | UTT_A | CH_UTTANKA | Uttaṅka, Veda's pupil | ~22 | upright, tense, thin beard, white cotton and antelope skin, a small bundle [DESIGN] | S02, S06, S07 |
 | PSY_A | CH_PAUSHYA | King Pauṣya (1.3.85) | ~45 | heavy, courteous, gold armlets, cream silk [DESIGN] | S02 |
 | PSW_A | CH_PAUSHYA_QUEEN | His queen, whom the impure cannot see (1.3.112) | ~35 | still, clear face, deep green silk, two heavy round gold earrings [DESIGN; the earrings are CE, their form is not] | S02 |
-| TAK_A | CH_TAKSHAKA | Takṣaka as a naked mendicant, "now seen, now unseen" (1.3.136) | — | only a tall shape in heat-haze and dust; no detail is ever visible | S02 |
+| TAK_A | CH_TAKSHAKA | Takṣaka as a naked mendicant, "now seen, now unseen" (1.3.136) | — | only a tall shape in heat-haze and dust; no detail is ever visible | S02, S15 |
 | TAK_B | CH_TAKSHAKA | Takṣaka, king of the nāgas | ageless | a huge copper-red serpent whose upper body can be a man's: hooded crown, gold-flecked eyes like the film's Aśvasena, his son [DESIGN] | S02, S06, S07 |
 | IND_D | CH_INDRA | Indra unnamed: the man on the bull; the fair man (1.3.101, 148) | ageless | the film's Indra, IND_B, without diadem or vajra; two black garments (1.3.152); on the bull a giant | S02 |
 | SAU_A | CH_SHAUNAKA | Śaunaka, head of the house at Naimiṣa (1.4.5–6) | ~70 | tall, very upright, long white beard, calm heavy-lidded eyes, white cotton, a kuśa ring; "honoured by us all" [DESIGN] | S03–S07 |
@@ -38,7 +38,7 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | RPL_A | CH_PULOMA_RAKSHASA | The rākṣasa Puloma (1.5.13; 1.7.26) | ageless | huge, grey-skinned, tusk-like lower teeth, a rich man's old gold on a beast's body, sad eyes for one moment [DESIGN] | S03 |
 | AGN_B | CH_AGNI | Agni as fire, speaking; "of seven flames" (1.5.26), "of every form" (1.20.6) | ageless | an altar fire with seven tongues that lean, rise and draw back like a face; no human features | S03, S05 |
 | SLK_A | CH_STHULAKESHA | The ṛṣi Sthūlakeśa (1.8.4) | ~65 → 80 | big soft man, a great mass of coarse white hair (his name), bark cloth | S03 |
-| MNK_A | CH_MENAKA | The apsaras Menakā (1.8.5) | ageless, ~22 | a slender dancer in mist-grey silk and pearls, hair loose as if always in wind, bare feet [DESIGN] | S03, S08 |
+| MNK_A | CH_MENAKA | The apsaras Menakā (1.8.5) | ageless, ~22 | a slender dancer in mist-grey silk and pearls, hair loose as if always in wind, bare feet [DESIGN] | S03, S08, S15 |
 | VSV_A | CH_VISHVAVASU | Viśvāvasu, king of the gandharvas (1.8.5) | ageless, ~40 | dark gold skin, a slim crown, a vīṇā across his back, sea-green silk [DESIGN] | S03 |
 | PMD_A | CH_PRAMADVARA | Pramadvarā, "better than all women" (1.8.10) | ~17 | bright laughing face, "lotus-coloured" (1.8.19), wild flowers in her plait, pale cotton; jewels only at the wedding | S03 |
 | RUR_A | CH_RURU | Ruru, son of Pramati (1.8.2) | ~22 | open eager face, first beard, bark cloth; after 1.9.15 one white lock at the temple [DESIGN] | S03 |
@@ -47,11 +47,11 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | SPD_A | CH_SAHASRAPAT | The ṛṣi Sahasrapāt, freed (1.10.7; 1.11.11) | ~75 | thin, supple, laughing eyes, hair like dry grass, bark cloth [DESIGN] | S03 |
 | KHG_A | CH_KHAGAMA | His boyhood friend Khagama (1.11.1) | ~12 | a grave thin boy at his fire, sharp eyebrows [DESIGN] | S03 |
 | JRT_A | CH_JARATKARU | Jaratkāru, best of the Yāyāvaras (1.13.10) | ~55 | dried thin by tapas, hollow cheeks, burning eyes, matted hair to the waist, a torn bark cloth, one water-pot | S04, S06 |
-| VSK_A | CH_VASUKI | Vāsuki, king of the nāgas, in a man's form (1.13.31) | ageless, ~45 | tall, green-gold skin that catches light like scales, a jewel on the brow, dark green silk, a worried elder brother's eyes [DESIGN] | S04, S06, S07 |
+| VSK_A | CH_VASUKI | Vāsuki, king of the nāgas, in a man's form (1.13.31) | ageless, ~45 | tall, green-gold skin that catches light like scales, a jewel on the brow, dark green silk, a worried elder brother's eyes [DESIGN] | S04, S06, S07, S15 |
 | JKN_A | CH_JARATKARU_NAGI | His sister Jaratkāru (1.13.34) | ageless, ~20 → 35 | slender, very quiet, green-gold skin, unbound straight black hair, white silk with a green edge [DESIGN] | S04, S06, S07 |
-| KSY_A | CH_KASHYAPA | Kaśyapa, "like a Prajāpati" (1.14.6) | ageless, ~60 | large calm man, white-brown beard, bark cloth over white cotton, eyes that already know [DESIGN] | S04, S05 |
+| KSY_A | CH_KASHYAPA | Kaśyapa, "like a Prajāpati" (1.14.6) | ageless, ~60 | large calm man, white-brown beard, bark cloth over white cotton, eyes that already know [DESIGN] | S04, S05, S15 |
 | KDR_A | CH_KADRU | Kadrū, mother of the nāgas (1.14.5–8) | ageless, ~30 | sharp beautiful face, black silk with a silver sheen like scales, silver snakes as armlets, quick hands [DESIGN] | S04, S05, S06 |
-| VNT_A | CH_VINATA | Vinatā, mother of Aruṇa and Garuḍa (1.14.5–8) | ageless, ~28 | open soft face, saffron and white, feathers of gold in her hair; as a slave (S05) undyed cotton and no gold [DESIGN] | S04, S05 |
+| VNT_A | CH_VINATA | Vinatā, mother of Aruṇa and Garuḍa (1.14.5–8) | ageless, ~28 | open soft face, saffron and white, feathers of gold in her hair; as a slave (S05) undyed cotton and no gold [DESIGN] | S04, S05, S15 |
 | ARU_A | CH_ARUNA | Aruṇa, formed only in the upper half (1.14.16) | ageless youth | a red-gold young man from the waist up; below, only red light that thins into nothing | S04, S05 |
 | NRY_A | CH_NARAYANA | Nārāyaṇa, Viṣṇu (1.15.11) | ageless | the film's Kṛṣṇa face, older than time and very still, deep blue-dark skin, yellow silk, later the Kaustubha on his breast (1.16.35) [DESIGN] | S04, S05, S08, S07 |
 | NRY_B | CH_NARAYANA | The wondrous woman's form (1.16.39) | ageless | a tall still woman wrapped in moon-white silk from head to foot, only her eyes seen; no dance | S04 |
@@ -88,7 +88,7 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | MHI_A | CH_PRITHVI | The Earth, "sick with her load" (1.58.37) | ageless | tall, wheat-brown skin, green silk, cracked feet, the walk of a great elephant (1.58.11) [DESIGN] | S07 |
 | DUS_A | CH_DUHSHANTA | Duḥṣanta on the hunt (1.63.1) | ~25 | tall, broad arms, vajra-hard build (1.62.11), short dark beard; crown, leather and bronze, a great bow; flowers in his hair | S08 |
 | DUS_B | CH_DUHSHANTA | Duḥṣanta without his royal signs (1.64.29) | ~25 | the same man in plain dusty cotton, bareheaded, no weapon | S08 |
-| DUS_C | CH_DUHSHANTA | Duḥṣanta in his court (1.68.14) | ~35 | crown, white silk, heavy gold; the first lines round his eyes [DESIGN] | S08 |
+| DUS_C | CH_DUHSHANTA | Duḥṣanta in his court (1.68.14) | ~35 | crown, white silk, heavy gold; the first lines round his eyes [DESIGN] | S08, S15 |
 | SKN_A | CH_SHAKUNTALA | Śakuntalā in an ascetic's dress (1.65.3) | ~18, later ~27 | dark eyes (1.65.4), a face that smiles before it speaks; bark cloth, a plait, one flower; very straight when she stands still | S08 |
 | SKN_B | CH_SHAKUNTALA | Śakuntalā, queen (1.69.43) | ~27 | the same plait, now over deep green silk; no crown on her head in the first shot [DESIGN] | S08 |
 | KNV_B | CH_KANVA | Kaṇva Kāśyapa in his āśrama (1.64.25) | ~65 | white beard, bark cloth, a load of fruit on his shoulder (1.67.30), eyes that see far (1.67.24) | S08 |
@@ -96,7 +96,7 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | SVD_A | CH_BHARATA | Sarvadamana, who will be Bharata (1.68.4–8) | 6, big for his age | lion's build, white pointed teeth, a wheel mark on his palm, a wide brow; bark cloth, a rope over his shoulder | S08 |
 | BRT_A | CH_BHARATA | Bharata the emperor (1.69.47) | ~30 | the same brow and palm; white and gold, a wheel of light behind him [DESIGN] | S08, S09 |
 | YAY_B | CH_YAYATI | Yayāti, old by the curse (1.70.33) | aged | in S08 only a bent leather shadow and a voice; in S09 the face: white beard and hair, a web of wrinkles, thin, the crown too big (1.79.5); later bark cloth in the forest (1.81.11) | S08, S09 |
-| PUU_A | CH_PURU | Pūru, the youngest (1.70.40) | ~18 | in S08 only a small leather shadow and a voice; in S09 the face: open, his mother's straight back, green cotton; old for a thousand years with eyes of eighteen [DESIGN] | S08, S09 |
+| PUU_A | CH_PURU | Pūru, the youngest (1.70.40) | ~18 | in S08 only a small leather shadow and a voice; in S09 the face: open, his mother's straight back, green cotton; old for a thousand years with eyes of eighteen [DESIGN] | S08, S09, S15 |
 | SKR_A | CH_SHUKRA | Śukra, Kāvya Uśanas, teacher of the asuras (1.71.6) | ~60 | lean, iron-grey hair, one white streak, dark silver-grey silk, a gaze that weighs; hands always warm for his daughter [DESIGN] | S09 |
 | KAC_A | CH_KACA | Kaca, Bṛhaspati's eldest son (1.71.10–17) | ~20 for a thousand years | handsome (1.71.38), clean-shaven, white cotton, a flute in his sash; his father's calm mouth | S09 |
 | DVY_A | CH_DEVAYANI | Devayānī in her father's house (1.71.23) | ~18 | dark, copper-red nails, polished jewelled earrings (1.73.17); a saffron upper cloth; she looks straight at people | S09 |
@@ -106,7 +106,7 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | VPV_A | CH_VRISHAPARVAN | Vṛṣaparvan, king of the asuras (1.75.1) | ~50 | broad, copper crown, deep green and bronze, a heavy ring; a king who has to swallow his pride [DESIGN] | S09 |
 | GHN_A | CH_GHURNIKA | Ghūrṇikā, the maid (1.73.24) | ~20 | plain rust cotton, quick feet, hair coming loose | S09 |
 | YAY_A | CH_YAYATI | Yayāti, young king (1.73.14) | ~25 | calm, strong, famed (1.73.21); ivory and gold hunting dress, a light beard; Nahuṣa's high forehead | S09 |
-| YAY_C | CH_YAYATI | Yayāti in heaven and in his fall (1.82.1; 1.83.7) | looks ~25 | young, garlanded, bright as fire (1.83.7; 1.87.5); white and gold cloth that streams upward as he falls | S09 |
+| YAY_C | CH_YAYATI | Yayāti in heaven and in his fall (1.82.1; 1.83.7) | looks ~25 | young, garlanded, bright as fire (1.83.7; 1.87.5); white and gold cloth that streams upward as he falls | S09, S15 |
 | YDU_A | CH_YADU | Yadu, Devayānī's elder son (1.79.1) | ~28 | the eldest and best (1.79.1); red silk, a full beard, sure of the throne | S09 |
 | TRV_A | CH_TURVASU | Turvasu, Devayānī's second son (1.79.8) | ~26 | red and black, rings, scented | S09 |
 | DRY_A | CH_DRUHYU | Druhyu, Śarmiṣṭhā's eldest (1.79.15) | ~23 | green, a rider's belt | S09 |
@@ -160,6 +160,18 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | TLT_A | CH_TILOTTAMA | Tilottamā, made of gems speck by speck (1.203.17; 1.204.9) | new-made, seems ~20 | a faint inner shimmer, one single red cloth (1.204.9), yellow karṇikāra flowers; eyes that ask a question [DESIGN] | S13 |
 | YBR_A | CH_YOUNG_BRAHMIN | The brāhmaṇa whom five apsarases could not move (1.208.16–21) | ~22 | handsome, thin, white cloth, a palm-leaf text on his knee, a light that leaves no shadow [DESIGN] | S14 |
 | MDP_A | CH_MANDAPALA | The ṛṣi Mandapāla (1.220.5–14, 22–31) | ~60 | grey matted hair, antelope skin, the stillness of a man who has finished everything except one thing [DESIGN] | S14 |
+| HRC_A | CH_HARISHCHANDRA | King Hariścandra in Indra's hall (2.7.11) | looks ~40 | white and gold, a plain old crown, a quiet face among ṛṣis [DESIGN] | S15 |
+| VRY_A | CH_VARUNI | Vāruṇī beside Varuṇa (2.9.6) | ageless | sea-white silk, pearls, hair that moves as in water [DESIGN] | S15 |
+| BRR_A | CH_BRIHADRATHA | Bṛhadratha of Magadha (2.16.12–2.17.24) | ~45, later ~65 | strong, thin from many consecrations (2.16.13), dark-red silk, a gold crown; the crown passes to his son [DESIGN] | S15 |
+| CKS_A | CH_CHANDAKAUSHIKA | Caṇḍakauśika, son of Kākṣīvat Gautama (2.16.22) | ~60 | tired from tapas (2.16.22), tawny matted hair, a faded deerskin, fierce brows and a soft mouth [DESIGN] | S15 |
+| JRR_A | CH_JARA_RAKSHASI | Jarā in her own form (2.16.38–46) | ageless | tall, night-coloured, a wild mane, big careful hands, eyes that go wide (2.16.41) [DESIGN] | S15 |
+| JRS_Y | CH_JARASANDHA | Jarāsaṃdha, prince, on the day of his anointing (2.17.21) | ~20 | broad-chested, long-armed, his father's crown; no seam on the body (2.16.40) [DESIGN] | S15 |
+| CDR_A | CH_CEDI_KING | The king of Cedi, Śiśupāla's father; not named here (2.40.2–12) | ~35 | green-gold silk, a rain-wet cloak on the first night [DESIGN] | S15 |
+| CDQ_A | CH_CEDI_QUEEN | His queen, Kṛṣṇa's father's sister, a Yādavī; not named here (2.40.6–21) | ~28 | yellow and green cotton-silk, Yādava ornaments, the family's dark eyes [DESIGN] | S15 |
+| PHL_A | CH_PRAHLADA | Prahlāda, king of the daityas (2.61.59–78) | ~60 | tall, dark, grey-bearded, a heavy plain crown, a gentle voice [DESIGN] | S15 |
+| VRC_A | CH_VIROCHANA | Virocana, his son (2.61.59) | ~22 | handsome, over-dressed, gold to the elbow [DESIGN] | S15 |
+| SUD_A | CH_SUDHANVAN | Sudhanvan, son of Aṅgiras (2.61.59) | ~22 | white cotton, black deerskin, a face that burns when angry (2.61.62) [DESIGN] | S15 |
+| UMA_B | CH_UMA | The Devī beside Śiva in Kubera's hall (2.10.21) | ageless | red silk, snow-white shawl, few ornaments, unwearied (2.10.21) [DESIGN: dress] | S15 |
 
 ## 3. New places
 
@@ -225,6 +237,15 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | LOC_VINDHYA_SHALA | The flat rock on the back of the Vindhya (1.204.6–10) | the same rock years later: flowering śāla trees, a river bank with karṇikāras | S13 |
 | LOC_YOUNG_BRAHMIN_GROVE | The forest lit by the brāhmaṇa's tapas (1.208.17) | tall trees, light from the middle and none from the sky | S14 |
 | LOC_SHARNGAKA_NEST | Jaritā's tree in the Khāṇḍava (1.220.17–1.225.4) | an old hollow tree, a rat-hole at its foot; the only green thing left at the end [DESIGN]; the hollow of the film's P1C06S11 | S14 |
+| LOC_INDRA_SABHA | Indra's hall, Puṣkaramālinī (2.7) | a hall that flies: open sides, gold trees, cloud below the floor; 100 by 150 yojanas, 5 high; names cut in the pillars [DESIGN] | S15 |
+| LOC_YAMA_SABHA | Yama's hall (2.8) | a hall of light without a sun, never crowded; rows of crowns in the half-dark [DESIGN]; no terror anywhere (2.8.3–6) | S15 |
+| LOC_VARUNA_SABHA | Varuṇa's hall under the water (2.9) | white, with gem-trees of six colours and birds; walls and gateways (2.9.1–5) | S15 |
+| LOC_KUBERA_SABHA | Kubera's hall in the sky (2.10) | a white peak carried by guhyakas; golden trees; a sun-like throne (2.10.1–6) | S15 |
+| LOC_MAGADHA_PALACE | Bṛhadratha's palace in Magadha (2.16.12–2.17.24) | dark timber and red stone, a women's court with one gate, a cradle kept dusted for years [DESIGN] | S15 |
+| LOC_MANGO_TREE | The mango tree where Caṇḍakauśika rests (2.16.23–30) | one old tree on open ground; not a leaf moving [DESIGN] | S15 |
+| LOC_CROSSROADS_JARA | The crossroads outside the women's gate (2.16.38) | four empty mud roads, one lamp-stone; later full of lamps (2.17.5) [DESIGN] | S15 |
+| LOC_CEDI_PALACE | The king's house in the Cedi city (2.40.1–22) | carved timber, rain in the courtyard; later packed with kings [DESIGN] | S15 |
+| LOC_DAITYA_COURT | Prahlāda's court (2.61.59–63, 77–79) | black stone, copper lamps, one high seat [DESIGN] | S15 |
 
 ## 4. New extras and creatures
 
@@ -283,6 +304,14 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | CR_AKHU | The flesh-eating rat of the hole (1.221.18) | S14 |
 | CR_SHYENA | The hawk that carried off the rat (1.222.1–9) | S14 |
 | CR_WILDCATS | The cats that troubled the chicks (1.223.24): eyes in the dark, nothing more | S14 |
+| X_DEAD_KINGS | The royal ṛṣis in Yama's hall (2.8.8–25): crowns of every age and country, calm faces | S15 |
+| X_SEA_ASURAS | The daityas and dānavas of Varuṇa's hall (2.9.12–17): garlands, crowns, a thin noose of light on each wrist [DESIGN] | S15 |
+| X_RIVERS | The rivers embodied (2.9.18–20): women in wet cloth, each the colour of her water | S15 |
+| X_GUHYAKA | The guhyakas who carry Kubera's hall (2.10.3) | S15 |
+| X_HALL_POWERS | The powers in Brahmā's hall (2.11.15–30): senses, elements, Vedas, seasons, moments: figures of light that change | S15 |
+| X_KASHI_TWINS | The twin daughters of the king of Kāśi (2.16.16): alike in all but one ring [DESIGN] | S15 |
+| X_HALF_CHILD | The two halves (2.16.34–35): two bundles and two breaths, never shown bare [DESIGN] | S15 |
+| X_NURSES | The two nurses (2.16.37) | S15 |
 
 ## 5. The episodes
 
@@ -304,3 +333,4 @@ Built from `src/` by `tools/build_series.py`. The verse range is every verse of 
 | S12 | तपती और वसिष्ठ | 1.160–1.173 | 52:25 |
 | S13 | पाँच इंद्र, दो भाई | 1.189, 1.201–1.204.25 | 26:35 |
 | S14 | ग्राह और शार्ङ्गक | 1.208–1.209.22, 1.220–1.225.4 | 34:05 |
+| S15 | सभाएँ | 2.6–2.11.42, 2.16.10–2.17, 2.40, 2.61.51–80 | 34:30 |
