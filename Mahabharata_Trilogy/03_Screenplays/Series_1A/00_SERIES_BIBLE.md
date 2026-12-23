@@ -32,6 +32,20 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | TAK_A | CH_TAKSHAKA | Takṣaka as a naked mendicant, "now seen, now unseen" (1.3.136) | — | only a tall shape in heat-haze and dust; no detail is ever visible | S02 |
 | TAK_B | CH_TAKSHAKA | Takṣaka, king of the nāgas | ageless | a huge copper-red serpent whose upper body can be a man's: hooded crown, gold-flecked eyes like the film's Aśvasena, his son [DESIGN] | S02, S06, S07 |
 | IND_D | CH_INDRA | Indra unnamed: the man on the bull; the fair man (1.3.101, 148) | ageless | the film's Indra, IND_B, without diadem or vajra; two black garments (1.3.152); on the bull a giant | S02 |
+| SAU_A | CH_SHAUNAKA | Śaunaka, head of the house at Naimiṣa (1.4.5–6) | ~70 | tall, very upright, long white beard, calm heavy-lidded eyes, white cotton, a kuśa ring; "honoured by us all" [DESIGN] | S03–S07 |
+| BHG_A | CH_BHRIGU | Bhṛgu, head of the Bhārgava line (1.5.11) | ~55 | broad, copper-skinned, red-brown matted hair and beard, eyes that hold anger badly, wet bark cloth [DESIGN] | S03 |
+| PUL_A | CH_PULOMA | Pulomā, his wife, with child (1.5.11–12) | ~28 | gentle oval face, dark plait, white bark-dyed cotton, one hand always on her belly [DESIGN] | S03 |
+| RPL_A | CH_PULOMA_RAKSHASA | The rākṣasa Puloma (1.5.13; 1.7.26) | ageless | huge, grey-skinned, tusk-like lower teeth, a rich man's old gold on a beast's body, sad eyes for one moment [DESIGN] | S03 |
+| AGN_B | CH_AGNI | The fire in the fire-hall, speaking; "of seven flames" (1.5.26) | ageless | an altar fire with seven tongues that lean, rise and draw back like a face; no human features | S03 |
+| SLK_A | CH_STHULAKESHA | The ṛṣi Sthūlakeśa (1.8.4) | ~65 → 80 | big soft man, a great mass of coarse white hair (his name), bark cloth | S03 |
+| MNK_A | CH_MENAKA | The apsaras Menakā (1.8.5) | ageless, ~22 | a slender dancer in mist-grey silk and pearls, hair loose as if always in wind, bare feet [DESIGN] | S03, S08 |
+| VSV_A | CH_VISHVAVASU | Viśvāvasu, king of the gandharvas (1.8.5) | ageless, ~40 | dark gold skin, a slim crown, a vīṇā across his back, sea-green silk [DESIGN] | S03 |
+| PMD_A | CH_PRAMADVARA | Pramadvarā, "better than all women" (1.8.10) | ~17 | bright laughing face, "lotus-coloured" (1.8.19), wild flowers in her plait, pale cotton; jewels only at the wedding | S03 |
+| RUR_A | CH_RURU | Ruru, son of Pramati (1.8.2) | ~22 | open eager face, first beard, bark cloth; after 1.9.15 one white lock at the temple [DESIGN] | S03 |
+| PMT_A | CH_PRAMATI | Pramati, son of Cyavana (1.8.1) | ~50 | the same open face as Ruru, grey beard, white cotton [DESIGN] | S03 |
+| DVD_B | CH_DEVADUTA | The messenger of the gods, "walker of the sky" (1.9.9) | ageless | a pale figure above the treetops whose feet never touch the ground, plain white, no wings [DESIGN] | S03 |
+| SPD_A | CH_SAHASRAPAT | The ṛṣi Sahasrapāt, freed (1.10.7; 1.11.11) | ~75 | thin, supple, laughing eyes, hair like dry grass, bark cloth [DESIGN] | S03 |
+| KHG_A | CH_KHAGAMA | His boyhood friend Khagama (1.11.1) | ~12 | a grave thin boy at his fire, sharp eyebrows [DESIGN] | S03 |
 
 ## 3. New places
 
@@ -42,6 +56,9 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | LOC_VEDA_HOUSE | Veda's house (1.3.83) | a brāhmaṇa's mud-walled house round a swept courtyard, one lamp niche, a plain clay altar [DESIGN] | S02 |
 | LOC_PAUSHYA_PALACE | King Pauṣya's palace (1.3.106) | a small painted timber palace, an audience porch, inner rooms with silk and lamps [DESIGN] | S02 |
 | LOC_TAKSHAKA_WORLD | The nāga world under the hole (1.3.138) | black wet stone, green light without a source, coils that turn out to be pillars; the loom and the wheel stand in the only white light [DESIGN] | S02 |
+| LOC_BHRIGU_ASHRAMA | Bhṛgu's hermitage (1.5.13) | a large leaf hut and a separate fire-hall under tall trees, river mist at dawn, wild fruit on a leaf plate [DESIGN] | S03 |
+| LOC_STHULAKESHA_ASHRAMA | Sthūlakeśa's hermitage by a river (1.8.6–9) | huts on a grassy river bank, flowering creepers, a play-ground worn into the grass [DESIGN] | S03 |
+| LOC_RURU_FOREST | The deep forest (1.9.1, 20) | dense old forest, fallen leaves, one pool; the same place at night with the messenger and by day with the ḍuṇḍubha [DESIGN] | S03 |
 
 ## 4. New extras and creatures
 
@@ -54,6 +71,8 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | X_WEAVERS | Two women at the loom, Dhātṛ and Vidhātṛ (1.3.147, 172): one in black, one in white, faces always bent | S02 |
 | X_SIX_BOYS | Six boys turning the wheel, the six seasons (1.3.148, 173): each in the colour of one season [DESIGN] | S02 |
 | CR_HORSE_AGNI | The horse that is Agni (1.3.170, 173): huge, smoke-dark, embers under the skin | S02 |
+| CR_BOAR_PULOMA | The rākṣasa as a boar, swift as thought and wind (1.6.1): black, house-high, the old gold still on its tusks | S03 |
+| CR_DUNDUBHA | The old ḍuṇḍubha, a harmless water-snake (1.9.20): thin, brown, dull-eyed, moving stiffly; he speaks | S03 |
 
 ## 5. The episodes
 
@@ -63,3 +82,4 @@ Built from `src/` by `tools/build_series.py`. The verse range is every verse of 
 |---|---|---|---|
 | S01 | नैमिष | 1.1–1.2 | 38:45 |
 | S02 | उत्तंक | 1.3 | 27:50 |
+| S03 | पौलोम | 1.4–1.12 | 23:45 |
