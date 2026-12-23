@@ -149,6 +149,15 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | AUR_A | CH_AURVA | Aurva, the thigh-born Bhārgava (1.170.6–8) | a child, then ~20 | red-gold hair, pale cloth, snow melting round him [DESIGN] | S12 |
 | PLS_A | CH_PULASTYA | Pulastya, forefather of the rākṣasas (1.172.9–12) | ageless, ~65 | dark, heavy-browed, grey beard, brown bark cloth, a gentle voice [DESIGN] | S12 |
 | BRN_A | CH_ANGIRASI | The brāhmaṇī of the forest spring, of Aṅgiras' line (1.173.8, 20) | ~20 | green cotton, wet hair, one flower | S12 |
+| SRI_B | CH_SHRI | The weeping woman in the Gaṅgā, who is Śrī (1.189.10–13, 29) | ageless | bright as fire (1.189.10), wet hair over half her face, tears that turn to gold; full face seen only at 1.189.29, and it is Draupadī's [DESIGN] | S13 |
+| SHV_C | CH_SHIVA | Giriśa as a handsome youth at dice (1.189.14–26) | ageless, seems ~20 | ash-pale skin, dark throat, loose black hair, a tiger-skin on a throne of rock, a lazy smile [DESIGN] | S13 |
+| RSK_A | CH_RISHI_KANYA | The ṛṣi's daughter who asked five times (1.189.41–46) | ~18 | bark cloth, one long braid, thin from tapas; Draupadī's eyes [DESIGN] | S13 |
+| SND_A | CH_SUNDA | Sunda at tapas on the Vindhya (1.201.7–8) | ~30 | matted hair, bark cloth, caked dirt, arms raised, on the tips of his toes | S13 |
+| UPS_A | CH_UPASUNDA | Upasunda at tapas on the Vindhya (1.201.7–8) | ~30 | the same; one shadow with his brother's [DESIGN] | S13 |
+| SND_B | CH_SUNDA | Sunda, lord of the three worlds (1.201.28) | ~32 | dark copper skin, crown, spotless dark-red silk, heavy gold, a mace; twin-like to his brother [DESIGN] | S13 |
+| UPS_B | CH_UPASUNDA | Upasunda, lord of the three worlds (1.201.28) | ~32 | the same in dark-blue silk; the only difference is the colour [DESIGN] | S13 |
+| VKR_A | CH_VISHVAKARMAN | Viśvakarman, maker of the gods (1.203.10–14) | ageless, ~60 | broad craftsman's hands, short white beard, plain cloth, tools at the belt [DESIGN] | S13 |
+| TLT_A | CH_TILOTTAMA | Tilottamā, made of gems speck by speck (1.203.17; 1.204.9) | new-made, seems ~20 | a faint inner shimmer, one single red cloth (1.204.9), yellow karṇikāra flowers; eyes that ask a question [DESIGN] | S13 |
 
 ## 3. New places
 
@@ -207,6 +216,11 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | LOC_BHRIGU_HOUSES | The houses of the Bhṛgus (1.169.14–18) | a long row of low houses, a lamp on every threshold | S12 |
 | LOC_VARUNA_SEA | The great ocean, Varuṇa's house (1.166.44; 1.171.21) | a dark shore at night; under the water a sleeping horse's head of fire | S12 |
 | LOC_RAKSHASA_SATTRA | Parāśara's sacrifice of the rākṣasas (1.172.2–9) | three great fires on a black plain, sky lit like noon | S12 |
+| LOC_GANGA_SOURCE | Where the Gaṅgā is ever born (1.189.10) | ice-blue water under a white cliff, golden lotuses | S13 |
+| LOC_INDRA_CAVE | The summit of the king of mountains and the cave inside it (1.189.14, 20, 32) | a rock throne on snow; under the peak a round chamber lit by four men | S13 |
+| LOC_VINDHYA_TAPAS | The Vindhya in the brothers' tapas (1.201.6–15) | bare smoking rock under a hard sky | S13 |
+| LOC_DAITYA_CITY | The city of Nikumbha's sons (1.201.26–32) | red stone, torches, a feast that does not stop, an unreal moon | S13 |
+| LOC_VINDHYA_SHALA | The flat rock on the back of the Vindhya (1.204.6–10) | the same rock years later: flowering śāla trees, a river bank with karṇikāras | S13 |
 
 ## 4. New extras and creatures
 
@@ -253,6 +267,11 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | X_PALACE_COOK | The cook of Ayodhyā (1.166.24–29): a stout, frightened man with a covered dish | S12 |
 | X_BHRIGU_PEOPLE | The Bhṛgus and their wives (1.169.12–19): white cotton, gold given at a soma rite | S12 |
 | X_KRITAVIRYA_KINGS | The kṣatriyas of Kṛtavīrya's house (1.169.13–25): bronze mail, bows; later blind on the mountain | S12 |
+| X_FORMER_INDRAS | The four Indras of before in the cave (1.189.20, 27): Indra's own splendour, tired; half-seen faces of the four Pāṇḍavas [DESIGN] | S13 |
+| X_DICE_COMPANION | The young woman beside the young god at dice, unnamed in the CE (1.189.14): seen from behind, ash-white silk | S13 |
+| X_DAITYA_HOST | The daitya army with maces, *paṭṭiśa*s, *śūla*s and *mudgara*s (1.202.3) | S13 |
+| CR_GOLD_LOTUS | The golden lotus that was a tear (1.189.11) | S13 |
+| CR_DAITYA_FORMS | The brothers as rutting elephants, lions, tigers (1.202.20–21): two always, always alike | S13 |
 
 ## 5. The episodes
 
@@ -272,3 +291,4 @@ Built from `src/` by `tools/build_series.py`. The verse range is every verse of 
 | S10 | लंबा अंधकार, लंबी दृष्टि | 1.98, 1.101 | 16:25 |
 | S11 | भद्रा और कृप | 1.112.6–33, 1.120 | 13:55 |
 | S12 | तपती और वसिष्ठ | 1.160–1.173 | 52:25 |
+| S13 | पाँच इंद्र, दो भाई | 1.189, 1.201–1.204.25 | 26:35 |
