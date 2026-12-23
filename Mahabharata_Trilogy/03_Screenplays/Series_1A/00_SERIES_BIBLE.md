@@ -42,7 +42,7 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | VSV_A | CH_VISHVAVASU | Viśvāvasu, king of the gandharvas (1.8.5) | ageless, ~40 | dark gold skin, a slim crown, a vīṇā across his back, sea-green silk [DESIGN] | S03 |
 | PMD_A | CH_PRAMADVARA | Pramadvarā, "better than all women" (1.8.10) | ~17 | bright laughing face, "lotus-coloured" (1.8.19), wild flowers in her plait, pale cotton; jewels only at the wedding | S03 |
 | RUR_A | CH_RURU | Ruru, son of Pramati (1.8.2) | ~22 | open eager face, first beard, bark cloth; after 1.9.15 one white lock at the temple [DESIGN] | S03 |
-| PMT_A | CH_PRAMATI | Pramati, son of Cyavana (1.8.1) | ~50 | the same open face as Ruru, grey beard, white cotton [DESIGN] | S03 |
+| PMT_A | CH_PRAMATI | Pramati, son of Cyavana (1.8.1) | ~50 | the same open face as Ruru, grey beard, white cotton [DESIGN] | S03, S06 |
 | DVD_B | CH_DEVADUTA | The messenger of the gods, "walker of the sky" (1.9.9) | ageless | a pale figure above the treetops whose feet never touch the ground, plain white, no wings [DESIGN] | S03 |
 | SPD_A | CH_SAHASRAPAT | The ṛṣi Sahasrapāt, freed (1.10.7; 1.11.11) | ~75 | thin, supple, laughing eyes, hair like dry grass, bark cloth [DESIGN] | S03 |
 | KHG_A | CH_KHAGAMA | His boyhood friend Khagama (1.11.1) | ~12 | a grave thin boy at his fire, sharp eyebrows [DESIGN] | S03 |
@@ -68,6 +68,17 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | BRP_A | CH_BRIHASPATI | Bṛhaspati, teacher of the gods (1.26.33) | ageless, ~60 | white beard, gold-yellow silk, a calm teacher who does not soften what he says [DESIGN] | S05, S08, S09 |
 | BHV_A | CH_BHAUVANA | Bhauvana, guardian of the soma, "like lightning and fire" (1.28.3) | ageless | a warrior whose body is one standing column of lightning, only the eyes steady [DESIGN] | S05 |
 | VYU_A | CH_VAYU | The Wind (1.28.8–9) | ageless | seen only by what he moves: dust, cloth and hair taking a tall man's shape for a moment [DESIGN] | S05 |
+| SSH_A | CH_SHESHA | Śeṣa in tapas, "flesh, skin and sinews dried" (1.32.5) | ageless | white-haired, thin as a root, matted locks and rag of bark, very calm wide eyes; as a serpent he is CR_ANANTA | S06 |
+| ELP_A | CH_ELAPATRA | Elāpatra, who heard the gods from his mother's lap (1.34.5) | ageless, ~20 | the slightest of the nāgas, pale green skin, large listening eyes, plain silk [DESIGN] | S06 |
+| PKT_B | CH_PARIKSHIT | Parikṣit, king of the Kurus, "sixty years old" (1.45.23) | 60 | the same face as the film's PKT_A, now grey: grey beard, hunting leathers and bow; on the seventh day gold diadem and white silk [DESIGN] | S06, S07 |
+| SHM_A | CH_SHAMIKA | Śamīka in his vow of silence (1.36.15–18) | ~70 | small, sun-brown, white hair, bark cloth, calves pressing round him [DESIGN] | S06, S07 |
+| SRN_A | CH_SHRINGIN | Śṛṅgin, his young son, "of great anger" (1.36.21) | ~16 | thin, sharp-faced, hair in a high knot, eyes that redden fast [DESIGN] | S06, S07 |
+| KRI_A | CH_KRISHA_FRIEND | Kṛśa, his playmate, a ṛṣi's son (1.36.23) | ~16 | very thin, laughing, a stick over his shoulder [DESIGN] | S06 |
+| GAU_A | CH_GAURAMUKHA | Gauramukha, Śamīka's pupil (1.38.14) | ~20 | fair face, white cotton, steady hands [DESIGN] | S06, S07 |
+| KSP_A | CH_KASHYAPA_HEALER | Kāśyapa, the learned healer (1.38.31) | ~50 | quick walker, clean old white cotton, a worn cloth bag of herbs; not Kaśyapa the progenitor (KSY_A) [DESIGN] | S06, S07 |
+| TAK_C | CH_TAKSHAKA | Takṣaka as a brāhmaṇa past his prime (1.38.34) | ~75 | stooped, white cotton, a stick; gold-flecked eyes that do not blink [DESIGN] | S06 |
+| JAN_C | CH_JANAMEJAYA | Janamejaya as the boy king, "a child" (1.40.6) | ~8 | the same eyes as JAN_B; a diadem too big for him, white silk [DESIGN] | S06, S07 |
+| VPT_A | CH_VAPUSTAMA | Vapuṣṭamā, daughter of Suvarṇavarman of Kāśi (1.40.8) | ~20 | red Kāśi silk, light gold, a smile that comes slowly [DESIGN] | S06 |
 
 ## 3. New places
 
@@ -94,6 +105,11 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | LOC_SNOW_PEAK | The mountain without men (1.26.17–26) | snow-shut caves, peaks veined with gold and gems, no footprint anywhere | S05 |
 | LOC_AMRITA_FORT | Where the gods guard the amṛta (1.26.40–1.29.10) | a round plain above the clouds, a ring of fire, inside it the iron wheel over a dark well of gold light [DESIGN] | S05 |
 | LOC_KASHYAPA_SACRIFICE | Kaśyapa's sacrifice for a son (1.27.5) | an open sacrificial ground of the first age, hills of firewood, a path with one cow's hoof-print full of water | S05 |
+| LOC_SHESHA_TAPAS | Śeṣa's places of tapas (1.32.3–4) | five skies over one seated figure: Gandhamādana, Badarī, Gokarṇa, the Puṣkara forest, the slopes of Himavat | S06 |
+| LOC_VASUKI_PALACE | Vāsuki's house (1.33; 1.43.3–6; 1.44) | under clear water, green-gold light, pillars like coils, a bright bedchamber with one west window of light [DESIGN] | S06, S07 |
+| LOC_SHAMIKA_PASTURE | The cattle-run where Śamīka sits (1.36.15) | short grass inside a deep forest, cows and calves, one bare tree-stump [DESIGN] | S06 |
+| LOC_ONE_PILLAR_PALACE | The palace on one pillar (1.38.28–30) | a single round room high on one stone column, a narrow stair, guards, healers and mantra-knowers on every step | S06, S07 |
+| LOC_BANYAN_ROAD | The road to Hastināpura, with a great banyan (1.38.34; 1.39.2) | a white dusty road at noon, one huge banyan, no one else for miles [DESIGN] | S06, S07 |
 
 ## 4. New extras and creatures
 
@@ -131,3 +147,4 @@ Built from `src/` by `tools/build_series.py`. The verse range is every verse of 
 | S03 | पौलोम | 1.4–1.12 | 23:45 |
 | S04 | अमृत | 1.13–1.19 | 24:40 |
 | S05 | गरुड | 1.20–1.30 | 29:15 |
+| S06 | परीक्षित | 1.31–1.44 | 46:20 |
