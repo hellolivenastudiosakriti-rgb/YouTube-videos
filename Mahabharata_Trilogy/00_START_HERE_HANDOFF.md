@@ -120,11 +120,19 @@
    - **Hypermetric pāda `padas.py` se nahi tootta** (3.41.7a): `?SPLIT?` dikhe to haath se do pāda likho.
    - **Ek purana scene aadha naye sequence mein ho** (S10: lokpāl + Mātali): naya hissa likho, baaki ko alag scene (S13) mein purane draft ke roop mein chhodo, taaki agla sequence use badle.
    - **Lokpālon ke look CE se:** Yama ke haath mein daṇḍ (3.42.10), Varuṇa ke pāś (3.42.27), Kubera jāmbūnad sone jaisa (3.42.7); "moti" CE nahi.
-   - **For B09:** `P2C02` S13 (Mātali, 0:16) aur `P2C03` S01 onward purana draft hai (3.43 onward). Story Design B09 entry, VA-03-07 onward ke cards, CE ke star passages (*0188 onward) aur App. I No. 6 (Urvaśī) padho.
+   - **For B09 (done 23 Dec):** `P2C02` S13 (Mātali, 0:16) aur `P2C03` S01 onward purana draft hai (3.43 onward). Story Design B09 entry, VA-03-07 onward ke cards, CE ke star passages (*0188 onward) aur App. I No. 6 (Urvaśī) padho.
+
+55. **B09 likha gaya (23 Dec):** Indra ka svarg (`03_Screenplays/1B/B09_Indra_Ka_Svarg.md`). Mātali: "भो भो शक्र-पुत्र!…" (3.43.11), "पार्थ, ये पुण्यात्मा हैं…" (3.43.35); Arjuna: "…तब मैं पीछे चढ़ूँगा…" (3.43.18), Mandar se vidaai (3.43.24); Indra: "कौंतेय, चित्रसेन से नृत्य और गीत पाओ…" (3.45.6–7), Lomaśa se: "…नर और नारायण… हृषीकेश और धनंजय…" (3.45.15–18); Dhṛtarāṣṭra: "कर्ण कोमल-हृदय है…" (3.46.10), Vidura ki baat (3.48.40); Saṃjaya: Bhīma ka vachan (3.46.29), "…हरि ने उनसे कहा, 'ऐसा ही हो।'" (3.48.15). 6 scenes, 3:00, 10 lines, 48 pāda, 0 galti. Naye: `CR_DEVARATHA`, `SFX_DEVARATHA`, `MUS_P2C03_K`; `CR_AIRAVATA` aur `MTL_A` CE se. Production `P2C02` S13 (0:45) + `P2C03` S01–S05 (2:15); purane `P2C03` S04–S10 ab S06–S12; trailer ka Hanumān shot ab `P2C03S11-02`. Part 2 ab 176:35; ad breaks 56.
+56. **B09 se seekh (23 Dec):**
+   - **CE ka kram do jagah kaat sakta hai** (svarg → Hāstinapura → Kāmyaka → Hāstinapura): scenes waise hi rakho.
+   - **Bina line waale scene** ke liye bhi tabs mein `@@DIALOGUE` lagao, phir khaali `**DIALOGUE**` hata do.
+   - **Ek kathā ki doosri zubaani (3.164 "aadha aasan")** apni jagah (B16); yahan 3.45.10.
+   - **Purane P2C03 S06–S12** abhi bhi purane design ke hain (fitcheck SUM MISMATCH); B10 onward inhe badlega.
+   - **For B10:** `P2C03` S06 (Nala, 2:30) purana draft hai (3.49 onward). Story Design B10 entry, VA-03-14 aur VA-04 ke cards, star passages (*0201 onward) aur App. I No. 7–9 padho.
 
 **Ek khula kaam (1A production):** `Part1/P1C01`, `P1C02` aur `P1C03` S01–S05 (A01–A11 ka hissa) abhi purane pre-CE draft mein hain (jaise P1C01S01 "KURUKṢETRA… COLD OPEN"). CE se production sync A12 (`P1C03` S06) se shuru hua tha. Screenplays A01–A11 CE ke hain; sirf production tables baaki.
 
-**Agla kadam:** 1B film ke order mein: B09 (Indra ka svarg; VA-03-07 onward; `P2C02` S13 aur `P2C03` onward), B10… Captain se poochna: 1B aage badhayein, ya pehle 1A production (A01–A11) sync / 1A ka review aur zip?
+**Agla kadam:** 1B film ke order mein: B10 (Nala; VA-03-14 onward; `P2C03` S06 onward), B11… Captain se poochna: 1B aage badhayein, ya pehle 1A production (A01–A11) sync / 1A ka review aur zip?
 
 **आपकी तरफ़ से अभी बाकी:**
 - CE की उलझनें (दोनों Story Design फ़ाइलों का सेक्शन 7)।
@@ -253,7 +261,7 @@ The full trailer scene list for both films is in the private file `past_decision
 2. ⏭ Gemini reconciliation — **skipped** (19 Dec). Gemini only reviews drafts.
 3. ✅ Design registers (19 Dec).
 4. ✅ Story Design Document 1A/1B with a beat/drop map (19 Dec).
-5. ▶ **Screenplay:** Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. **A01–A36 and B01–B08 are written** (19–22 Dec): all of 1A, from 0:00 to 3:15, the whole first half, A17–A26 (the whole Ādi Parva) and A27–A33 (the Sabhā: Maya's hall, Jarāsaṃdha, the four quarters, Śiśupāla, the hall of illusions and the plot, the first game, Draupadī in the hall, the thigh and the boons, the second game and the four vows, the walk-out, Nārada and the king's last words). 1B has begun: B01, the cold open at the śamī (Virāṭa 4.5), B02, out of the gate and the Sun's food (Vana 3.1–3.4), B03, Karṇa's plot and Maitreya's curse (3.5–3.11), B04, Kirmīra (3.12), B05, Kṛṣṇa's visit and Saubha (3.13–3.23), B06, Dvaitavana: anger and forgiveness (3.24–3.37), B07, Arjuna goes north: Indrakīla and the four months of tapas (3.38–3.39), and B08, the Kirāta, the Pāśupata and the world-guardians (3.40–3.42). The Captain locked the register (see 3.7). Next: B09, B10…, in film order. Open: the production tables of `P1C01`–`P1C03` S05 (A01–A11) are still the pre-CE draft.
+5. ▶ **Screenplay:** Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. **A01–A36 and B01–B09 are written** (19–22 Dec): all of 1A, from 0:00 to 3:15, the whole first half, A17–A26 (the whole Ādi Parva) and A27–A33 (the Sabhā: Maya's hall, Jarāsaṃdha, the four quarters, Śiśupāla, the hall of illusions and the plot, the first game, Draupadī in the hall, the thigh and the boons, the second game and the four vows, the walk-out, Nārada and the king's last words). 1B has begun: B01, the cold open at the śamī (Virāṭa 4.5), B02, out of the gate and the Sun's food (Vana 3.1–3.4), B03, Karṇa's plot and Maitreya's curse (3.5–3.11), B04, Kirmīra (3.12), B05, Kṛṣṇa's visit and Saubha (3.13–3.23), B06, Dvaitavana: anger and forgiveness (3.24–3.37), B07, Arjuna goes north: Indrakīla and the four months of tapas (3.38–3.39), B08, the Kirāta, the Pāśupata and the world-guardians (3.40–3.42), and B09, Indra's heaven and Hāstinapura's fear (3.43–3.48). The Captain locked the register (see 3.7). Next: B10, B11…, in film order. Open: the production tables of `P1C01`–`P1C03` S05 (A01–A11) are still the pre-CE draft.
 6. Fact-check index, then the QR verification video.
 7. Trailer script v1, second by second.
 
@@ -299,14 +307,14 @@ The full trailer scene list for both films is in the private file `past_decision
 | Scene spines, 716 cards, every verse covered | `01_Research/04_Scene_Spine_P01-04/` + `check_coverage.py` | Done |
 | Design registers: characters and ages, props/chariots/banners, sets, creatures, reusable kits, generated reuse lists | `05_Design_Registers_P01-04/` + `tools/build_registers.py` | Done |
 | Story Design Document 1A/1B: sequences, beat/drop maps, characters, mirrors, series tables, CE knots, not-shown lists | `06_Story_Design_P01-04/` + `tools/check_story.py` | Done |
-| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **1A done:** A01–A36 (0:00–3:15: the first half, then A17–A36). **1B:** `03_Screenplays/1B/`, B01–B08 done |
+| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **1A done:** A01–A36 (0:00–3:15: the first half, then A17–A36). **1B:** `03_Screenplays/1B/`, B01–B09 done |
 
 ### 5. Next step: the screenplay
 
 The Story Design Documents are done, and the Captain confirmed the lengths and the long Nala and Rāma mirrors (19 Dec 2026). A04 was written first as the tone sample; then A01, A02, A03, A05, A06, A07, A08, A09, A10, A11, A12, A13, A14, A15, A16, A17, A18, A19, A20, A21, A22, A23, A24 and A25. 1A is written from 0:00 to 2:13 (the INTERVAL, then A17–A18).
 
 1. **The tone is locked** (3.7): register B, and the one Sanskrit line is the vow.
-2. **Write 1B in film order:** B09, B10… (1A and B01–B08 are done). One file per sequence, in the same shape as A01–A36:
+2. **Write 1B in film order:** B10, B11… (1A and B01–B09 are done). One file per sequence, in the same shape as A01–A36:
    - the screenplay;
    - a table showing where each verse of its range is used;
    - the fact-check index of its spoken lines;

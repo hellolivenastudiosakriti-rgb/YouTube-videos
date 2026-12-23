@@ -360,6 +360,16 @@ How to read a note:
 - **HOOK@32 · Hāstinapura:** Dhṛtarāṣṭra: "Karṇa is soft-hearted and careless; the teacher is old" (3.46.10). Saṃjaya recalls Bhīma's vow: "I will break your thighs with my mace at the end of thirteen years" (3.46.28–29). Saṃjaya: Kṛṣṇa has agreed to be Arjuna's charioteer (3.48.15).
 - **Caption:** five years in Kāmyaka; Draupadī feeds everyone first, "like a mother" (3.47.10–12).
 - **Not CE:** the whole Urvaśī episode, her curse included (App. 6). In the CE, Urvaśī only dances.
+- **Notes from the screenplay (23 Dec):**
+  - Six scenes, 3:00, 10 spoken lines, 48 pādas checked, no [BRIDGE]. Speech 56%.
+  - The CE order makes the film cut heaven → Hāstinapura (3.46) → Kāmyaka (3.47) → Hāstinapura (3.48), and the screenplay keeps it.
+  - Arjuna asks Mātali to mount first, because no one without tapas can even see the chariot (3.43.17–18); he takes leave of Mandara (3.43.24).
+  - The "half seat" is the CE's own, seen through Lomaśa's eyes (3.45.10). Arjuna's later V.O. (3.164.52) stays in B16.
+  - Urvaśī only dances (3.44.29); App. I No. 6 is not used. Citrasena's training (3.45.6–7) stands behind Bṛhannaḍā.
+  - Airāvata is white and four-tusked (3.43.36): no longer [DESIGN].
+  - Lomaśa's arrival in Kāmyaka (3.45.38) is one line here; it plays at 3.89 (B11).
+  - Production: `P2C02` S13 now 0:45 from the CE; `P2C03` S01–S03 (5:15) become S01–S05 (2:15); old S04–S10 are now S06–S12. `P2C02` ≈18:45 – 30:45, `P2C03` ≈30:45 – 47:45. Part 2 is 176:35; the ad-break tool now finds 56 breaks (one fewer, because Part 2 is shorter).
+- **Screenplay:** `../03_Screenplays/1B/B09_Indra_Ka_Svarg.md` (v1, 23 Dec).
 
 **B10 · Nala: a king who lost at dice (0:33–0:40)**
 - **HOOK@33:** Bhīma: "count thirteen days as thirteen years" (3.49.21–23). Yudhiṣṭhira: "I cannot speak untruth" (3.49.26–28).

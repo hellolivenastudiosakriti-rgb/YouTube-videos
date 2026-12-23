@@ -313,37 +313,49 @@ VA-29-04 · Title · TAG · CE ref
 - Film: B08.5 (3.42.17ab, 20; 3.42.37cd–38 spoken).
 
 **VA-03-07 · Mātali's chariot; the stars** · `MAIN` · CE 3.43
-- 10,000 bay horses; the banner Vaijayanta. Arjuna has Mātali mount first; he bathes in the Gaṅgā and bids farewell to Mandara.
-- The stars seen from earth are the radiant worlds of the righteous (3.43.29–35).
+- 10,000 bay horses; the banner Vaijayanta. Lines (CE): Mātali: "Son of Śakra, Śakra wishes to see you; mount quickly" (3.43.11). Arjuna: "When you are set and the horses steady, I will mount after" (3.43.18). He bathes in the Gaṅgā and bids farewell to Mandara: "I take my leave of you; I lived happily on you" (3.43.24).
+- The stars seen from earth are the radiant worlds of the righteous. Lines (CE): Mātali: "These are men of merit… whom you saw on earth as stars" (3.43.35). At the gate the white, four-tusked Airāvata (3.43.36).
+- ⚠ Not CE: "like a child in his father's lap" (*0188).
+- Film: B09.1–B09.2.
 
 **VA-03-08 · Amarāvatī: on Indra's throne** · `MAIN` · CE 3.44
 - Indra seats Arjuna on his own throne, smells his head, takes him on his lap and strokes his bow-hardened arms (3.44.19–26).
 - Apsarases dance, Urvaśī among them (3.44.29).
+- ⚠ Not CE: flower showers; whisks fanned by divine women (*0190, *0191).
+- Film: B09.2 (QUIET@31).
 
 **VA-03-09 · Five years in heaven** · `MAIN` (short) · CE 3.45.1–8
 - Arjuna learns weapons, including the vajra, and lives five years in heaven (3.45.3–5).
 - Lines (CE): Śakra: "Kaunteya, learn dance and song from Citrasena, and the divine instrumental music that does not exist in the world of men; it will be for your good" (3.45.6–7). Indra gives him Citrasena as a friend (3.45.8).
 - ⚠ Not CE: the whole Urvaśī episode — her night visit, Arjuna's refusal ("mother of my line"), her curse of a year as a eunuch dancer, Indra's "it will serve you in the thirteenth year" (App. 6). The CE goes straight from Citrasena (3.45.8) to Lomaśa (3.45.9).
-- Film: Arjuna's disguise in Virāṭa cannot rest on Urvaśī's curse in the CE. But the CE does give the dance training (3.45.6–7, and his own account at 3.164.54). See the VI spine.
+- Film: Arjuna's disguise in Virāṭa cannot rest on Urvaśī's curse in the CE. But the CE does give the dance training (3.45.6–7, and his own account at 3.164.54). See the VI spine. B09.2 (3.45.6cd–7 spoken). Also not CE: *0192 (the music taught again; "he found no peace").
 
 **VA-03-10 · Indra sends Lomaśa** · `MAIN` (short) · CE 3.45.9–38
-- Lines (CE): Indra to Lomaśa: "Arjuna and Hṛṣīkeśa are Nara and Nārāyaṇa (3.45.18). He is needed against the Nivātakavacas (3.45.22–28). Tell Yudhiṣṭhira that Arjuna will return with weapons; Yudhiṣṭhira should tour the tīrthas; you guard him from rākṣasas" (3.45.29–36).
+- Lomaśa sees Arjuna on half of Indra's seat and wonders how a kṣatriya came there (3.45.10–13).
+- Lines (CE): Indra to Lomaśa: "No mere mortal… my son… Arjuna and Hṛṣīkeśa are Nara and Nārāyaṇa (3.45.15–18). He is needed against the Nivātakavacas (3.45.22–28). Tell Yudhiṣṭhira that Arjuna will return with weapons; Yudhiṣṭhira should tour the tīrthas; you guard him from rākṣasas" (3.45.29–36).
+- ⚠ Not CE: *0193–*0195.
+- Film: B09.3 (3.45.15–16ab, 18 spoken). Lomaśa's arrival in Kāmyaka plays at 3.89 (B11).
 
 **VA-03-11 · Dhṛtarāṣṭra fears Arjuna** · `MAIN` (short) · CE 3.46
 - Lines (CE): Dhṛtarāṣṭra: "Karṇa is soft-hearted and careless; the teacher is old" (3.46.10).
 - Lines (CE): Saṃjaya: seeing Duryodhana show both thighs to Draupadī, Bhīma said: "I will break your thighs with my mace at the end of thirteen years" (3.46.28–29).
 - Lines (CE): Dhṛtarāṣṭra: "What harm Karṇa did with his harsh words" (3.46.32).
+- ⚠ Not CE: "he also won the Pāśupata" (*0196).
+- Film: B09.4 (3.46.10, 29 spoken; HOOK@32).
 
 **VA-03-12 · Five years in Kāmyaka** · `MENTION` · CE 3.47
 - Game killed with clean arrows, first offered to brāhmaṇas; 10,000 snātakas fed. Draupadī feeds her husbands and the brāhmaṇas "like a mother" first, and eats what is left (3.47.10).
 - Yudhiṣṭhira hunts east, Bhīma south, the twins west and north. Five years pass in Kāmyaka (3.47.12).
+- Film: B09.5, a caption and two shots.
 
 **VA-03-13 · Saṃjaya's report: Kṛṣṇa will drive Arjuna's chariot** · `MAIN` (short) · CE 3.48
 - Visitors to the forest: Dhṛṣṭadyumna, Virāṭa, Dhṛṣṭaketu, the Kekayas (3.48.13).
 - Kṛṣṇa agreed to be Arjuna's charioteer in battle (3.48.15).
 - Kṛṣṇa's list of the Rājasūya's tributary peoples (3.48.18–21). Yudhiṣṭhira: "after the thirteenth year" (3.48.29).
 - The heroes' promise to Draupadī: birds and jackals will eat those who laughed (3.48.31–35).
-- Film: the CE seed of Kṛṣṇa as charioteer is here, not at Khāṇḍava.
+- Lines (CE): Dhṛtarāṣṭra: "What Vidura said at the game: … the end of the Kurus, a flood of blood" (3.48.40).
+- ⚠ Not CE: *0198–*0200.
+- Film: the CE seed of Kṛṣṇa as charioteer is here, not at Khāṇḍava. B09.6 (3.48.15, 40 spoken).
 
 **VA-03-14 · Bhīma's argument; Bṛhadaśva arrives** · `MAIN` · CE 3.49
 - Lines (CE): Bhīma: "A day and night is a year, say the knowers of dharma; the Veda says a year is fulfilled by a kṛcchra rite — count thirteen days as thirteen years" (3.49.21–23).

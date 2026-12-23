@@ -141,10 +141,10 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C02_E | Four months of tapas; the seers go to Śiva (S07) | FLOW | THM_KALA slowed, one phrase a month; a vast low drone under Śiva | 1:00 |
 | MUS_P2C02_F | Kirāta fight (S08–S10) | SIL | NO MUSIC — the forest falls silent (3.40.6); breath, bowstrings, blows, laughter | 0:00 |
 | MUS_P2C02_G | Śiva revealed, Pāśupata (S11) | FLOW | THM_KALA with a vast choir, then stillness | 1:15 |
-| MUS_P2C02_H | The world-guardians; Mātali (S12–S13) | FLOW | THM_MAIN on horns | 1:00 |
-| MUS_P2C03_A | Ascent to Amarāvatī | FLOW | soaring cue through cloud | 1:30 |
-| MUS_P2C03_B | Citrasena's lessons | FLOW | diegetic gandharva chamber music: vīṇā, drums, a voice singing sargam | 2:00 |
-| MUS_P2C03_C | Apsaras dance | FLOW | celestial dance music, anklet rhythm | 1:30 |
+| MUS_P2C02_H | The world-guardians; Mātali's chariot (S12–S13) | FLOW | THM_MAIN on horns | 1:30 |
+| MUS_P2C03_A | The road of stars; Amarāvatī; Indra's throne (S01) | FLOW | soaring cue through cloud and stars, settling warm at the throne | 0:30 |
+| MUS_P2C03_B | Gandharva music; Lomaśa (S02) | FLOW | diegetic gandharva chamber music: vīṇā, drums, a voice singing sargam | 0:30 |
+| MUS_P2C03_C | Apsaras dance; five years (S01) | FLOW | celestial dance music, anklet rhythm | 0:15 |
 | MUS_P2C03_D | Nala–Damayantī (shadow play) | FLOW | shadow-puppet ensemble, melancholy | 1:30 |
 | MUS_P2C03_E | Tīrthayātrā tales | FLOW | travelogue montage, changing regions | 2:00 |
 | MUS_P2C03_F | Gandhamādana storm | FLOW | storm cue, Ghaṭotkaca's drums | 2:00 |
@@ -152,6 +152,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C03_H | Hanumān's tail | FLOW | THM_BHIMA comic swagger draining into awe | 2:30 |
 | MUS_P2C03_I | Hanumān's form | FLOW | THM_KALA swell, then tender | 1:00 |
 | MUS_P2C03_J | Kubera's lake, Jaṭāsura | FLOW | short brutal action | 2:00 |
+| MUS_P2C03_K | Hāstinapura's fear; Kāmyaka; "so be it" (S03–S05) | FLOW | low THM_KALA pulse under the blind king; THM_VAN for Kāmyaka; one phrase of THM_KRISHNA at "so be it" | 1:00 |
 | MUS_P2C04_A | Arjuna returns | FLOW | THM_ARJUNA radiant | 1:30 |
 | MUS_P2C04_B | Nivātakavacas / Hiraṇyapura | FLOW | underwater and sky battle cue | 2:30 |
 | MUS_P2C04_C | The python | FLOW | coiling suspense | 1:30 |
@@ -452,6 +453,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | SFX_AMB_KITCHEN | Royal kitchen | EL | big kitchen, fires, pots, ladles | 30s LOOP |
 | SFX_AMB_UNDERWATER | Underwater | EL | deep underwater ambience | 30s LOOP |
 | SFX_AMB_HEAVEN | Heaven | EL | high, soft, airy ambience with faint distant music | 30s LOOP |
+| SFX_DEVARATHA | Indra's chariot (3.43.3) | EL | a divine chariot coming down through cloud: rolling thunder like a great rain-cloud, wind tearing the clouds, thousands of hooves like heavy rain, a deep resonant hum | 6s |
 | SFX_AMB_HELL | Hell road | EL | low groans, boiling liquid, flies, wind in razor leaves | 30s LOOP |
 | SFX_AMB_CAMP_NIGHT | Army camp night | EL | army camp at night, fires, horses, low voices | 30s LOOP |
 | SFX_AMB_VEDA_BOW | Veda and bowstrings at Dvaitavana (3.27.3–4) | EL | many voices reciting in a wordless, chant-like murmur by a lake, and under it bowstrings drawn and thrumming, birds at dusk | 20s LOOP |

@@ -11,12 +11,12 @@ Source: `01_Cast_and_Look_Bible.md` · generator: `tools/mbx.py census`
 | **Reference sheets to make** (group sheet = 1) | 143 | 103 | 93 | **261** |
 | VFX design boards (no face sheet) | 1 | 2 | 0 | **2** |
 | Extras crowd-type sheets | 28 | 23 | 20 | **41** |
-| Creature / animal / emblem sheets | 23 | 11 | 18 | **36** |
+| Creature / animal / emblem sheets | 23 | 12 | 18 | **37** |
 | Tier T1 characters | 18 | 18 | 18 | **18** |
 | Tier T2 characters | 34 | 30 | 33 | **52** |
 | Tier T3 characters | 39 | 29 | 26 | **83** |
 
-**Grand total reference images (characters + extras + creatures): 338** (+ 2 VFX design boards).
+**Grand total reference images (characters + extras + creatures): 339** (+ 2 VFX design boards).
 
 ## 2. Production order — sheets that must exist BEFORE each part starts
 
@@ -1765,7 +1765,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 
 **MTL_A · — · age ageless · P2**
 ```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: Indra's charioteer, lean ageless man, quick eyes; white-and-gold charioteer's garments. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: Indra's charioteer, lean ageless man, quick eyes; adorned with burnished gold (*taptahemavibhūṣita*, 3.43.9); bows low, courteous (3.43.10); [DESIGN] white-and-gold charioteer's garments. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 </details>
@@ -2375,7 +2375,8 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 * `CR_SNAKES_SATTRA` (P1, P3) — Falling serpents: `photoreal wildlife reference, natural light: white, black and blue snakes of all sizes; side, front and 3/4 views.`
 * `CR_SHARNGAKA` (P1) — Jaritā's four chicks: `photoreal wildlife reference, natural light: four unfledged chicks in a hollow tree; side, front and 3/4 views.`
 * `CR_BOAR_MUKA` (P2) — Giant boar (Mūka, son of Diti): `photoreal wildlife reference, natural light: a wondrous boar, dark as a rain-cloud, its body vast and hard as rock (3.40.7, 12, 14); dying, it takes again a terrifying rākṣasa form (3.40.16); side, front and 3/4 views.`
-* `CR_AIRAVATA` (P2) — Airāvata, Indra's elephant: `photoreal wildlife reference, natural light: a huge elephant; Indra rides on its head (3.42.13); [DESIGN] white; side, front and 3/4 views.`
+* `CR_AIRAVATA` (P2) — Airāvata, Indra's elephant: `photoreal wildlife reference, natural light: a huge white elephant with four tusks, like Kailāsa with its peaks, at the gate of Amarāvatī (*sitaṁ … caturdantaṁ kailāsam iva*, 3.43.36); Indra rides on its head (3.42.13); side, front and 3/4 views.`
+* `CR_DEVARATHA` (P2) — Indra's chariot, driven by Mātali: `photoreal wildlife reference, natural light: a divine chariot made of māyā, "that steals the eye", drawn by ten thousand bay (*hari*) horses swift as wind (3.43.7); swords, spears, maces, darts, lightning, thunderbolts on wheels; huge fiery-mouthed nāgas like white cloud-peaks (3.43.4–6); the banner Vaijayanta, deep blue like a blue lotus, on a bamboo staff adorned with gold (3.43.8); it thunders like a great cloud and tears the clouds (3.43.3); side, front and 3/4 views.`
 * `CR_PYTHON` (P2) — Nahuṣa as python: `photoreal wildlife reference, natural light: mountain-sized python with turmeric-yellow skin, chequered markings, a cave-like mouth with four fangs, copper-red blazing eyes [CE 3.175.13–14]; side, front and 3/4 views.`
 * `CR_CRANE` (P2) — The Yakṣa's crane: `photoreal wildlife reference, natural light: a crane on a dead tree by a still lake; side, front and 3/4 views.`
 * `CR_DEER_ARANI` (P2) — Deer with fire-sticks: `photoreal wildlife reference, natural light: a deer with fire-sticks caught in its antlers; side, front and 3/4 views.`

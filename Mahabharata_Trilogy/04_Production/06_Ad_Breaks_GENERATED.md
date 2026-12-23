@@ -1,6 +1,6 @@
 # AD BREAKS — AUTO-GENERATED from `05_Scene_Index_GENERATED.md` (`tools/ad_breaks.py`)
 
-**57 breaks in 25 chapters.** Placed by rule; the Brain strengthens any weak hook in the script pass.
+**56 breaks in 25 chapters.** Placed by rule; the Brain strengthens any weak hook in the script pass.
 
 **YouTube facts (checked 5 Dec 2026):**
 - Mid-rolls are possible only on monetized videos of 8 minutes or more. Every chapter qualifies (17:30–32:15).
@@ -77,18 +77,17 @@
 |---|---|---|---|---|
 | 1 | 9:20 | P2C01S11 INT. HASTINAPURA — THE KING'S ROOMS — DAY — VYĀSA; THE WEEPING COW |  | P2C01S12 INT. HASTINAPURA — THE GREAT HALL — DAY — MAITREYA'S CURSE |
 
-## P2C02 · क्रोध और तप (11:31) — 1 break
+## P2C02 · क्रोध और तप (12:00) — 1 break
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
 | 1 | 6:15 | P2C02S07 EXT. HIMĀLAYA — FOUR MONTHS OF TAPAS | Ṛṣi: "…वह दिशाओं को धुएँ से भर रहा है।" Śiva: "मैं उसके मन में स्थित संकल्प को जानता हूँ।" | P2C02S08 EXT. HIMĀLAYA — THE KIRĀTA COMES; MŪKA |
 
-## P2C03 · अमरावती और हनुमान (20:00) — 2 breaks
+## P2C03 · अमरावती और हनुमान (17:00) — 1 break
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 7:45 | P2C03S04 EXT. KĀMYAKA — "मुझसे अभागा कौन?" — NALA (SHADOW PLAY) | Ek raja jo paason mein sab haara — aur phir laut aaya. | P2C03S05 MONTAGE — TĪRTHAYĀTRĀ WITH LOMAŚA |
-| 2 | 13:00 | P2C03S07 EXT. MOUNTAIN MEADOW — THE LOTUS |  | P2C03S08 EXT. BANANA GROVE — THE TAIL — ELEVATION #2 |
+| 1 | 9:00 | P2C03S08 EXT. GANDHAMĀDANA PASS — STORM | Pita ek baar yaad karta hai — aur aasmaan mein ek parchhaai. | P2C03S09 EXT. MOUNTAIN MEADOW — THE LOTUS |
 
 ## P2C04 · अजगर, गंधर्व, जयद्रथ (25:35) — 2 breaks
 

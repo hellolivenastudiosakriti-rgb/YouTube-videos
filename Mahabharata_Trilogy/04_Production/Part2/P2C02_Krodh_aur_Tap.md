@@ -1,6 +1,6 @@
-# P2C02 · क्रोध और तप — भाग २, अध्याय २ (≈18:45 – 30:16)
+# P2C02 · क्रोध और तप — भाग २, अध्याय २ (≈18:45 – 30:45)
 **Logline:** Ek jheel ke kinare mahākāvya ki sabse badi bahas — krodh ya kshamā? Phir Arjuna akela Himālaya jaata hai, Indrakīla par ek tapasvī ("main Śakra hoon") ka imtihaan paas karta hai, chaar mahine tap karta hai, aur ek shikari se haar jaata hai… jo Śiva nikalta hai.
-**Chapter hook (end):** Baadal phatte hain — Indra ka rath parvat par utarta hai (3.43).
+**Chapter hook (end):** Baadal phatte hain — Indra ka rath utarta hai, aur Arjuna use lekar sooraj ki tarah upar uthte hain (3.43).
 
 ---
 
@@ -300,26 +300,34 @@
 
 ---
 
-## P2C02S13 · EXT. HIMĀLAYA — MĀTALI'S CHARIOT · ⏱ 0:16
-- **LOC:** LOC_HIMALAYA (peaks with clouds parting)
-- **CAST:** MTL_A, ARJ_M
-- **CE:** 3.43 (old draft: B09 will rewrite this scene from the CE)
-- **HOOK:** (chapter end) Aasmaan se Mātali ka rath utarta hai.
+## P2C02S13 · EXT. HIMĀLAYA — MĀTALI'S CHARIOT · ⏱ 0:45
+- **LOC:** LOC_HIMALAYA (Mandara; the Gaṅgā; day)
+- **CAST:** ARJ_M, MTL_A, CR_DEVARATHA
+- **CE:** 3.43.1–27 (the chariot comes, tearing the clouds 3.43.2–3; weapons, nāgas, 10,000 bay horses, the banner Vaijayanta 3.43.4–8; Mātali in burnished gold bows 3.43.9–10; "Śakra wishes to see you; mount quickly" 3.43.11; "you will come back with the weapons" 3.43.14; "mount first… when the horses are steady I will mount after" 3.43.15–18; the Gaṅgā bath, japa, tarpaṇa 3.43.20–21; farewell to Mandara 3.43.22–25; he rises like the sun 3.43.26–27. NOT CE: *0188 "like a child in his father's lap")
+- **HOOK:** (chapter end) Rath sooraj ki tarah upar uthta hai (3.43.26–27).
 - **MUSIC:** MUS_P2C02_H
-- **SFX:** SFX_THUNDER_CLEAR
+- **SFX:** SFX_DEVARATHA, SFX_HORSES_BLOW, SFX_RIVER_GANGA
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | T2V | — | sky — a chariot descending through cloud, thunder | — | — | SFX_THUNDER_CLEAR |
-| 02 | 8 | ING | MTL_A, ARJ_M | MS on the mountain | Mātali steps down | L01 | — |
+| 01 | 5 | T2V | CR_DEVARATHA | wide, sky over Himavat: the clouds torn open, thunder; the chariot of māyā comes down, ten thousand bay horses, huge fiery-mouthed nāgas like white cloud-peaks, the deep-blue banner Vaijayanta on its gold-bound bamboo | (3.43.1–8) | — | SFX_DEVARATHA |
+| 02 | 4 | F2V | MTL_A, ARJ_M | the charioteer in burnished gold; Arjuna stares, taking him for a god; Mātali bows | (3.43.9–10) | — | SFX_HORSES_BLOW |
+| 03 | 8 | F2V | MTL_A | MCU, bowed, courteous | (3.43.11–14) | L01 | — |
+| 04 | 5×2 | F2V | ARJ_M | MCU, hands joined | (3.43.15–18) | L02 | — |
+| 05 | 4 | T2V | MTL_A, ARJ_M | Mātali mounts and takes the reins; Arjuna in the Gaṅgā, japa, water offered to the fathers | (3.43.19–21) | — | SFX_RIVER_GANGA |
+| 06 | 5×2 | F2V | ARJ_M | MCU, wet-haired, to the mountain | (3.43.22–25) | L03 | — |
+| 07 | 4 | ING | ARJ_M, MTL_A, CR_DEVARATHA | he mounts; the chariot, like the sun, rises | (3.43.26–27) | — | SFX_DEVARATHA |
 
 **DIALOGUE**
-- L01 · MTL_A · VOX_46 · [crisp] देवराज ने भेजा है, कौंतेय। रथ पर चढ़िए। {CE 3.43.10–19}
+- L01 · MTL_A · VOX_46 · [crisp, courteous, bowed] भो भो शक्र-पुत्र! श्रीमान् शक्र आपको देखना चाहते हैं। इंद्र के प्रिय इस रथ पर आप शीघ्र चढ़ें। {CE 3.43.11}
+- L02 · ARJ_M · VOX_07 · [steady, humble] साधु, जब तुम रथ पर जम जाओ और घोड़े स्थिर हों, तब मैं पीछे चढ़ूँगा, जैसे पुण्यात्मा सन्मार्ग पर। {CE 3.43.18}
+- L03 · ARJ_M · VOX_07 · [tender, to the mountain] अद्रिराज, महाशैल, मुनियों के आश्रय, तीर्थों वाले! मैं जाता हूँ, तुमसे विदा लेता हूँ; तुम पर मैं सुख से रहा। {CE 3.43.24}
 
 ---
 
 ### P2C02 — NOT-CE guardrails
-* **Kirāta, Pāśupata, lokpāl (S08–S12):** saari lines CE ki (3.40–3.42, B08 screenplay). Barf nahi: phoolon ka van, jharne aur pakshi (3.40.6); "snowmelt" nahi. Kirāta sone ke ped jaisa (3.40.2). Mitti ki vedi aur maala (*0169–*0171), Arjuna ka stotra (*0174), aalingan aur Gaṅgā (*0175–*0176) nahi. Arjuna ki apni kathā (3.163, hazaaron roop) B16 mein, yahan nahi. Indra ke saath Indrāṇī, Airāvata (3.42.13). S13 (Mātali) abhi purana draft hai; B09 likhega.
+* **Mātali ka rath (S13):** lines CE ki (3.43.11, 18, 24; B09 screenplay). Mātali pehle chadhte hain (3.43.18); Gaṅgā snaan aur Mandar se vidaai (3.43.20–25). *0188 ("pita ki god mein bachche jaisa") nahi.
+* **Kirāta, Pāśupata, lokpāl (S08–S12):** saari lines CE ki (3.40–3.42, B08 screenplay). Barf nahi: phoolon ka van, jharne aur pakshi (3.40.6); "snowmelt" nahi. Kirāta sone ke ped jaisa (3.40.2). Mitti ki vedi aur maala (*0169–*0171), Arjuna ka stotra (*0174), aalingan aur Gaṅgā (*0175–*0176) nahi. Arjuna ki apni kathā (3.163, hazaaron roop) B16 mein, yahan nahi. Indra ke saath Indrāṇī, Airāvata (3.42.13). S13 (Mātali) ab B09 se, CE ke hisaab se.
 * **Arjuna uttar ki or, Indrakīla, tap (S05–S07):** saari lines CE ki (3.38–3.39, B07 screenplay). Ek hi din mein Indrakīla (3.38.28), "chhe din-raat" (*0159) nahi. Tapasvī ki umr CE mein nahi; uska roop badalta nahi dikhaaya (3.38.31, 36, 45), isliye IND_B nahi. Tap: phal, phal, gire patte, vaayu; angoothe ki nok par, bhujaayein upar (3.39.21–23); "ek pair", "paani" nahi. Himavat ki peeth phoolon ka van hai (3.39.17–19). "Suyodhana ne gaay kaha" (*0146), "Kṛṣṇā ka kataaksh" (*0155), "laut aao" CE nahi.
 * **Krodh aur kshamā, Vyāsa (S01–S04):** saari lines CE ki (3.28–3.37, B06 screenplay); har vakta ki 1–3 CE lines, ek hi shaam (3.28.1; 3.37.20). Purani lines "धर्म ने तुम्हें क्या दिया?", "हम वन में सड़ रहे हैं…", "अभी चलो, अभी लड़ो!", "मैं प्रतिज्ञा नहीं तोड़ूँगा" CE nahi; Arjuna ka Gāṇḍīva chamkaana, Bhīma ka ghada todna, Draupadī ka jheel ki or mudna bhi nahi. "Dharma ka vyaapaari" (*0111), muskuraate Yudhiṣṭhira (*0101), shaanti-vaktaon mein Kṛṣṇa (*0104), aur Vyāsa ki list mein Duryodhana–Duḥśāsana (*0137) CE nahi. Vidyā Arjuna ko 3.38 mein milti hai (S05), yahan nahi. Bachchi Draupadī ka flashback nahi (woh vedi se jawaan paida hui, 1.155).
 * Kirāta ko **saanwla** mat banana — CE 3.40.2: "kāñcanadrumasaṁnibha" (sone ke ped jaisa) · Mitti ka liṅga aur us par mala ka shikari ke sir par dikhna (NOT CE, *0171) · Urvaśī ka shaap (App. I.6) — agle chapter mein bhi nahi.

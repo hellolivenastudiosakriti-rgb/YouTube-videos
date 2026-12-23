@@ -1,65 +1,111 @@
-# P2C03 · अमरावती और हनुमान — भाग २, अध्याय ३ (≈30:16 – 50:16)
-**Logline:** Arjuna devtaon ke nagar mein astra aur nritya seekhta hai — jo ek din use stri ke vesh mein bachayega. Dharti par uske bhai teerth-teerth bhatakte hain, ek toofan mein Draupadī gir padti hai, aur Bhīma ek boodhe bandar ki poonch nahi utha paata.
+# P2C03 · अमरावती और हनुमान — भाग २, अध्याय ३ (≈30:45 – 47:45)
+**Logline:** Mātali ke rath se Arjuna taaron ke beech Amarāvatī pahunchte hain; Indra unhe apne singhaasan par bithaate hain, paanch saal vajra aur Citrasena se nritya-geet. Hāstinapura mein Dhṛtarāṣṭra darte hain, aur Saṃjaya batate hain ki Kṛṣṇa ne Arjuna ka sārathi banna maan liya hai. Phir dharti par bhai teerth-teerth bhatakte hain, ek toofan mein Draupadī gir padti hai, aur Bhīma ek boodhe bandar ki poonch nahi utha paata.
 **Chapter hook (end):** Hanumān ka vachan — *"main Arjuna ki dhvaja par baithunga"* — aur ek rākṣas jo brāhmaṇ bankar aaya tha.
 
 ---
 
-## P2C03S01 · EXT. SKY / AMARĀVATĪ — THE ASCENT · ⏱ 1:45
-- **LOC:** LOC_AMARAVATI (soft high light)
-- **CAST:** ARJ_E, MTL_A, IND_B, X_APSARA, CR_HORSE_WAR
-- **CE:** 3.43–3.44 (half of Indra's seat — Arjuna's own account 3.164.52)
-- **MUSIC:** MUS_P2C03_A
-- **SFX:** SFX_THUNDER_CLEAR, SFX_DIVINE_DRUMS
+## P2C03S01 · EXT. SKY → AMARĀVATĪ — THE STARS; INDRA'S THRONE · ⏱ 0:45
+- **LOC:** LOC_AMARAVATI (the road of stars; the city; Śakra's hall)
+- **CAST:** ARJ_M, MTL_A, CR_DEVARATHA, CR_AIRAVATA, IND_B, URV_A, CTS_A, X_APSARA, X_GANDHARVA_WARRIOR, X_RISHI
+- **CE:** 3.43.28–3.45.8 (no sun, moon or fire; each world shines by its own light; the stars are vast 3.43.29–31; "these are men of merit; you saw them on earth as stars" 3.43.35; white four-tusked Airāvata at the gate 3.43.36; Amarāvatī, Nandana 3.44.1–3; the gods honour him 3.44.10; Indra under the white parasol 3.44.17; Indra seats him on his own throne, smells his head, takes him on his lap, strokes his bow-hardened arms 3.44.19–26; "like sun and moon" 3.44.27; the apsarases dance, Urvaśī among them 3.44.29–31; the vajra; five years 3.45.3–5; "learn dance and song from Citrasena" 3.45.6–7; Citrasena his friend 3.45.8. NOT CE: *0189–*0191; *0192 the music taught again, "he found no peace"; App. I No. 6, Urvaśī's night visit and curse)
+- **HOOK:** Indra unki dhanush se kadi bhujaayein sehlaate hain (3.44.24).
+- **MUSIC:** MUS_P2C03_A, MUS_P2C03_C
+- **SFX:** SFX_AMB_HEAVEN, SFX_DIVINE_DRUMS, SFX_CONCH_FAR, SFX_THUNDER_CLEAR
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8×2 | ING | ARJ_E, MTL_A | the chariot rises through cloud; earth falls away | — | L01 | wind, SFX_THUNDER_CLEAR |
-| 02 | 8×2 | T2V | — | wide reveal — a city at impossible scale built of stone, gold leaf and cloth; cloud-gardens; music halls | Amarāvatī | — | SFX_AMB_HEAVEN |
-| 03 | 8 | ING | IND_B, ARJ_E, X_APSARA | MS, the hall of the gods | Indra rises, embraces him, and seats him on half his own throne | L02 | SFX_DIVINE_DRUMS |
+| 01 | 3 | T2V | ARJ_M, MTL_A, CR_DEVARATHA | beyond mortal sight: thousands of vimānas; no sun, no moon, no fire, each world lit by its own light | (3.43.28–34) | — | SFX_AMB_HEAVEN |
+| 02 | 5×2 | F2V | MTL_A, ARJ_M | two-shot in the chariot; the "stars" pass close, vast | (3.43.35) | L01 | — |
+| 03 | 3 | T2V | CR_AIRAVATA | at the gate the white, four-tusked Airāvata, like Kailāsa; beyond, Amarāvatī and the Nandana forest | (3.43.36–3.44.6) | — | — |
+| 04 | 4 | ING | ARJ_M, X_GANDHARVA_WARRIOR, X_APSARA, X_RISHI | he enters; gods, gandharvas and seers honour him; conches and drums on the road of stars | (3.44.7–18) | — | SFX_DIVINE_DRUMS, SFX_CONCH_FAR |
+| 05 | 6 | F2V | IND_B, ARJ_M | under the white parasol; Arjuna bows; Indra seats him on his own throne, smells his head, strokes his bow-hardened arms | (3.44.19–27) | — | — |
+| 06 | 4 | ING | URV_A, X_APSARA, X_GANDHARVA_WARRIOR | wide: gandharvas sing; the apsarases dance, Urvaśī among them | (3.44.28–32) | — | MUS_P2C03_C |
+| 07 | 3 | ING | ARJ_M, IND_B | the vajra from Indra's hand; caption: अमरावती · पाँच वर्ष | (3.45.1–5) | — | SFX_THUNDER_CLEAR |
+| 08 | 6×2 | F2V | IND_B, ARJ_M, CTS_A | MCU, warm; then the gandharva Citrasena at Arjuna's side | (3.45.6–8) | L02 | — |
 
 **DIALOGUE**
-- L01 · MTL_A · VOX_46 · [crisp, proud] नीचे देखिए, कौंतेय — जो तारे पृथ्वी से दिखते हैं, वे पुण्यात्माओं के लोक हैं। {CE 3.43.30–35}
-- L02 · ARJ_E (V.O.) · VOX_07 · [later, remembering] प्रसन्न होकर देवराज ने मुझे अपना आधा आसन दिया। {CE 3.164.52}
+- L01 · MTL_A · VOX_46 · [quiet wonder] पार्थ, ये पुण्यात्मा हैं, अपने-अपने स्थानों में स्थित; इन्हें ही, विभु, तुमने धरती पर तारों के रूप में देखा है। {CE 3.43.35}
+- L02 · IND_B · VOX_44 · [warm] कौंतेय, चित्रसेन से नृत्य और गीत पाओ; देवों का बनाया वह वाद्य, जो मनुष्य-लोक में नहीं है, उसे भी अर्जित करो, कौंतेय; इससे तुम्हारा कल्याण होगा। {CE 3.45.6cd–7}
 
 ---
 
-## P2C03S02 · INT. AMARĀVATĪ — WEAPONS AND MUSIC · ⏱ 2:15
-- **LOC:** LOC_AMARAVATI (music halls)
-- **CAST:** ARJ_F, IND_B, CTS_A
-- **CE:** 3.44–3.45 (Citrasena teaches dance, song and instruments 3.45.6–8)
-- **HOOK:** Yahi seekh ek din Bṛhannaḍā ki dhaal banegi.
-- **MUSIC:** MUS_P2C03_B (diegetic gandharva chamber music)
+## P2C03S02 · INT. AMARĀVATĪ — LOMAŚA: "NARA AND NĀRĀYAṆA" · ⏱ 0:30
+- **LOC:** LOC_AMARAVATI (Śakra's palace)
+- **CAST:** LMS_A, IND_B, ARJ_M
+- **CE:** 3.45.9–38 (Lomaśa sees Arjuna on half of Indra's seat 3.45.10; "how did a kṣatriya get Śakra's seat?" 3.45.12–13; "no mere mortal… my son… Nara and Nārāyaṇa are Hṛṣīkeśa and Dhanaṃjaya" 3.45.15–18; Badarī; the Nivātakavacas; Kapila 3.45.19–28; "do not pine for Phalguna; he will come soon" 3.45.30; "guard Yudhiṣṭhira from rākṣasas" 3.45.35–36; Lomaśa goes down 3.45.37. NOT CE: *0193–*0195)
+- **HOOK:** "…उन्हें इन हृषीकेश और धनंजय के रूप में पहचानिए।"
+- **MUSIC:** MUS_P2C03_B
+- **SFX:** SFX_AMB_HEAVEN
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8×2 | ING | ARJ_F, IND_B | montage — divine weapons learned on a training field of light and stone | — | — | SFX_ARROW_VOLLEY |
-| 02 | 8 | F2V | IND_B | MCU | — | L01 | — |
-| 03 | 8×3 | F2V | ARJ_F, CTS_A | inserts and MCUs — Arjuna's hands on a vīṇā, on a drum; a dancer's footwork taught by the laughing gandharva | music, song, dance | L02 | MUS_P2C03_B |
+| 01 | 4 | T2V | LMS_A, IND_B, ARJ_M | the hairy old seer enters and bows; Arjuna sits on half of Indra's seat | (3.45.9–11) | — | — |
+| 02 | 3 | F2V | LMS_A | MCU, wondering | (3.45.12–14) | — | — |
+| 03 | 7×3 | F2V | IND_B, LMS_A | Indra, laughing | (3.45.15–36) | L01 | — |
+| 04 | 2 | T2V | LMS_A | the seer goes down through cloud towards the earth | (3.45.37–38) | — | — |
 
 **DIALOGUE**
-- L01 · IND_B · VOX_44 · कौंतेय, चित्रसेन से नृत्य और गीत भी सीखो — देवताओं का वह वाद्य, जो मनुष्य-लोक में नहीं है। {CE 3.45.6–7}
-- L02 · CTS_A · VOX_47 · [laughing] ताल पर चलो, पार्थ — धनुष की तरह नहीं, नदी की तरह! {CREATIVE}
+- L01 · IND_B · VOX_44 · [laughing, then grave] ब्रह्मर्षि, सुनिए, जो आपके मन में कहने को है: यह केवल मनुष्य नहीं, जो क्षत्रिय बना है। महर्षि, यह मेरा पुत्र है, कुंती से जन्मा, महाभुज। … नर और नारायण, जो वे दो पुरातन ऋषि-श्रेष्ठ हैं, उन्हें इन हृषीकेश और धनंजय के रूप में पहचानिए। {CE 3.45.15–16ab, 18}
 
 ---
 
-## P2C03S03 · INT. AMARĀVATĪ — THE APSARASES · ⏱ 1:15
-- **LOC:** LOC_AMARAVATI (soft high light)
-- **CAST:** URV_A, X_APSARA, ARJ_F
-- **CE:** 3.44.29–30; five years 3.171.9 (NOT CE: Urvaśī's advances and curse, App. I.6)
-- **MUSIC:** MUS_P2C03_C
+## P2C03S03 · INT. HĀSTINAPURA — "KARṆA IS SOFT-HEARTED" · ⏱ 0:22
+- **LOC:** LOC_HASTINAPURA_CHAMBERS (day)
+- **CAST:** DHR_B, SNJ_A
+- **CE:** 3.46.1–41 (heard from Dvaipāyana 3.46.2; "my son will have the earth killed" 3.46.4; "Karṇa is soft-hearted and careless; the teacher is old" 3.46.10; "no one can kill or conquer Arjuna" 3.46.13; Saṃjaya: the Kirāta, the world-guardians 3.46.22–26; Bhīma's vow 3.46.28–29; "what harm Karṇa did" 3.46.32. NOT CE: *0196)
+- **HOOK:** "…तेरह वर्षों के अंत में मैं वज्र जैसी गदा से तेरी जाँघें तोड़ूँगा।"
+- **MUSIC:** MUS_P2C03_K
+- **SFX:** SFX_AMB_PALACE_DAY
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8×2 | ING | URV_A, X_APSARA | celestial dance, anklet rhythm, slow camera | apsarases dance — among them Urvaśī | — | MUS_P2C03_C |
-| 02 | 8 | F2V | ARJ_F | MCU | Arjuna watches — and returns to his practice | — | — |
-| 03 | 6 | INS | — | title card | "पाँच वर्ष" | L01 | — |
+| 01 | 4 | F2V | DHR_B, SNJ_A | the blind king on his seat, Saṃjaya beside him | (3.46.1–9) | — | SFX_AMB_PALACE_DAY |
+| 02 | 8 | F2V | DHR_B | MCU, unseeing eyes | (3.46.10) | L01 | — |
+| 03 | 2 | F2V | SNJ_A | MCU, grave | (3.46.11–28) | — | — |
+| 04 | 8 | F2V | SNJ_A, DHR_B | over the king's shoulder | (3.46.29–41) | L02 | — |
 
 **DIALOGUE**
-- L01 · VAI_A (V.O.) · VOX_00 · पाँच वर्ष अर्जुन इंद्रलोक में रहा। {CE 3.171.9}
+- L01 · DHR_B · VOX_02 · [low, afraid] कर्ण कोमल-हृदय है और असावधान; आचार्य बूढ़े गुरु हैं; और पार्थ असहनशील है, बलवान, क्रोधी, दृढ़ पराक्रम वाला। {CE 3.46.10}
+- L02 · SNJ_A · VOX_20 · [grave, quoting] पापी, कपट-जुए के खिलाड़ी, तेरह वर्षों के अंत में मैं वज्र जैसी गदा से तेरी जाँघें तोड़ूँगा। {CE 3.46.29}
 
 ---
 
-## P2C03S04 · EXT. KĀMYAKA — "मुझसे अभागा कौन?" — NALA (SHADOW PLAY) · ⏱ 2:30
+## P2C03S04 · EXT. KĀMYAKA — FIVE YEARS · ⏱ 0:08
+- **LOC:** LOC_KAMYAKA (day)
+- **CAST:** DRP_D, YUD_E, BHM_E, NAK_E, SAH_E, X_BRAHMIN
+- **CE:** 3.47.1–12 (game killed with clean arrows, first offered to brāhmaṇas 3.47.4; 10,000 snātakas 3.47.6; Draupadī feeds everyone first, "like a mother", and eats what is left 3.47.10; the four quarters of the hunt 3.47.11; five years without Arjuna 3.47.12. NOT CE: *0197)
+- **MUSIC:** MUS_P2C03_K
+- **SFX:** SFX_AMB_FOREST_DAY
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | T2V | DRP_D, YUD_E, X_BRAHMIN | Draupadī serves the brāhmaṇas and her husbands first, then eats what is left | (3.47.4–10) | — | SFX_AMB_FOREST_DAY |
+| 02 | 4 | T2V | YUD_E, BHM_E, NAK_E, SAH_E | four men with bows go out to four quarters; caption: काम्यक वन · पाँच वर्ष | (3.47.11–12) | — | — |
+
+---
+
+## P2C03S05 · INT. HĀSTINAPURA — NIGHT — "SO BE IT" · ⏱ 0:30
+- **LOC:** LOC_HASTINAPURA_CHAMBERS (night)
+- **CAST:** DHR_B, SNJ_A
+- **CE:** 3.48.1–41 (Dhṛtarāṣṭra on the twins, the Vṛṣṇis and Bhīma's mace 3.48.2–9; Saṃjaya: Kṛṣṇa and the Pāñcālas came to Kāmyaka 3.48.12–14; "Madhusūdana was chosen for Phalguna's charioteership; Hari said 'so be it'" 3.48.15; Kṛṣṇa's anger 3.48.16–26; "after the thirteenth year" 3.48.29; the promise to Draupadī 3.48.31–35; "what Vidura said at the game… a flood of blood" 3.48.40; "the war will surely come" 3.48.41. NOT CE: *0198–*0200)
+- **HOOK:** "…निश्चय ही यह कुरुओं का अंत-काल होगा, महाभयंकर, रक्त की बाढ़।"
+- **MUSIC:** MUS_P2C03_K
+- **SFX:** SFX_AMB_PALACE_NIGHT
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | F2V | DHR_B, SNJ_A | night, one lamp; the king's long, hot sigh | (3.48.1–14) | — | SFX_AMB_PALACE_NIGHT |
+| 02 | 5×2 | F2V | SNJ_A | MCU, quiet | (3.48.15) | L01 | — |
+| 03 | 2 | F2V | DHR_B | MCU, listening | (3.48.16–39) | — | — |
+| 04 | 7×2 | F2V | DHR_B | CU, unseeing eyes wet | (3.48.40–41) | L02 | — |
+
+**DIALOGUE**
+- L01 · SNJ_A · VOX_20 · [quiet] वहाँ मिलकर पांडवों ने मधुसूदन को युद्ध में फाल्गुन का सारथि बनने को चुना, और हरि ने उनसे कहा, 'ऐसा ही हो।' {CE 3.48.15}
+- L02 · DHR_B · VOX_02 · [broken, afraid] जुए के समय विदुर ने मुझसे जो कहा था: 'नरेंद्र, यदि तुम पांडवों को जीतोगे, तो निश्चय ही यह कुरुओं का अंत-काल होगा, महाभयंकर, रक्त की बाढ़।' {CE 3.48.40}
+
+---
+
+## P2C03S06 · EXT. KĀMYAKA — "मुझसे अभागा कौन?" — NALA (SHADOW PLAY) · ⏱ 2:30
 - **LOC:** LOC_KAMYAKA (day)
 - **CAST:** YUD_E, BRH_A, BHM_E, DRP_D
 - **CE:** 3.49–3.78 (Bṛhadaśva tells of Nala)
@@ -81,7 +127,7 @@
 
 ---
 
-## P2C03S05 · MONTAGE — TĪRTHAYĀTRĀ WITH LOMAŚA · ⏱ 2:00
+## P2C03S07 · MONTAGE — TĪRTHAYĀTRĀ WITH LOMAŚA · ⏱ 2:00
 - **LOC:** LOC_TIRTHA_FORDS (day), LOC_HIMALAYA (day), LOC_SEA_SHORE (dawn)
 - **CAST:** LMS_A, YUD_E, BHM_E, NAK_E, SAH_E, DRP_D, DHM_A
 - **CE:** 3.80–3.153
@@ -99,7 +145,7 @@
 
 ---
 
-## P2C03S06 · EXT. GANDHAMĀDANA PASS — STORM · ⏱ 2:15
+## P2C03S08 · EXT. GANDHAMĀDANA PASS — STORM · ⏱ 2:15
 - **LOC:** LOC_GANDHAMADANA (storm)
 - **CAST:** DRP_D, BHM_E, YUD_E, NAK_E, SAH_E, GHT_A, X_RAKSHASA
 - **CE:** 3.144–3.145 (Draupadī falls 3.144.2–4)
@@ -124,7 +170,7 @@
 
 ---
 
-## P2C03S07 · EXT. MOUNTAIN MEADOW — THE LOTUS · ⏱ 1:00
+## P2C03S09 · EXT. MOUNTAIN MEADOW — THE LOTUS · ⏱ 1:00
 - **LOC:** LOC_GANDHAMADANA (day)
 - **CAST:** DRP_D, BHM_E
 - **CE:** 3.146.1–15 (saugandhika 3.146.8)
@@ -141,7 +187,7 @@
 
 ---
 
-## P2C03S08 · EXT. BANANA GROVE — THE TAIL — ELEVATION #2 · ⏱ 3:15
+## P2C03S10 · EXT. BANANA GROVE — THE TAIL — ELEVATION #2 · ⏱ 3:15
 - **LOC:** LOC_GANDHAMADANA (day — banana grove, broad stone slab)
 - **CAST:** BHM_E, HAN_A
 - **CE:** 3.146.59–68 (Hanumān's look); 3.147.14–22 (the tail)
@@ -169,7 +215,7 @@
 
 ---
 
-## P2C03S09 · EXT. BANANA GROVE — THE FORM · ⏱ 1:45
+## P2C03S11 · EXT. BANANA GROVE — THE FORM · ⏱ 1:45
 - **LOC:** LOC_GANDHAMADANA (day)
 - **CAST:** HAN_A, BHM_E
 - **CE:** 3.149–3.150 (promise 3.150.15)
@@ -192,7 +238,7 @@
 
 ---
 
-## P2C03S10 · EXT. KUBERA'S LAKE / FOREST — LOTUSES AND A FALSE BRAHMIN · ⏱ 2:00
+## P2C03S12 · EXT. KUBERA'S LAKE / FOREST — LOTUSES AND A FALSE BRAHMIN · ⏱ 2:00
 - **LOC:** LOC_GANDHAMADANA (Kubera's lotus lake), LOC_FOREST_NIGHT (day)
 - **CAST:** BHM_E, X_YAKSHA_GUARD, JTS_A, YUD_E, NAK_E, SAH_E, DRP_D
 - **CE:** 3.151–3.152; 3.154
@@ -212,4 +258,5 @@
 
 ---
 ### P2C03 — NOT-CE guardrails
+* **Svarg, Lomaśa, Hāstinapura (S01–S05):** saari lines CE ki (3.43–3.48, B09 screenplay). Urvaśī sirf naachti hai (3.44.29); uska aana aur shaap App. I No. 6, nahi. Indra ka aadha aasan Lomaśa ki aankh se (3.45.10); 3.164 ki Arjuna V.O. yahan nahi (B16). Arjuna svarg mein ARJ_M mein; kirīṭa baad mein (3.165.13). Kṛṣṇa sārathi: Saṃjaya ki zubaani (3.48.15).
 * Urvaśī ka prem-prastav aur shaap (App. I.6) — Bṛhannaḍā ka kaaran **Citrasena ki seekh + Yudhiṣṭhira ka vachan-vyavastha**, shaap nahi · Hanumān ka "gadā", mukut, insaan jaisa chehra nahi · Hanumān ka vikaraal roop CGI chamak se nahi — forced perspective + baadal ki chhaaya.
