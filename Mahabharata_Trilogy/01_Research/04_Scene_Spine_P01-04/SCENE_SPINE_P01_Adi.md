@@ -2203,7 +2203,7 @@ Karṇa's birth and his gift of the armour are told twice in the CE. The Ādi gi
 
 **AD-21-18 · Mandapāla and his two wives** · `EXT` · CE 1.224–1.225.4
 - Mandapāla frets. Lines (CE): Lapitā, jealous: "You're pining for that rival of mine."
-- Jaritā returns, finds the chicks safe and embraces them weeping. The sons ignore Mandapāla. He asks which is the eldest. Lines (CE): Jaritā: "What do you care? Go to your Lapitā of the pretty smile."
+- Jaritā returns, finds the chicks safe and, crying aloud, goes to each one again and again (1.224.17–19; the embrace is *2153). The sons ignore Mandapāla. He asks which is the eldest. Lines (CE): Jaritā: "What do you care? Go to your Lapitā of the pretty smile."
 - Lines (CE): Mandapāla: co-wife jealousy is a woman's nature; "even Arundhatī suspected Vasiṣṭha"; never trust a wife once she has sons. Then the sons honour him.
 - Lines (CE): Mandapāla: "I knew Agni had promised, and I knew your mother's dharma and your strength; that is why I did not come." He leaves with his wife and sons (1.225.1–4).
 

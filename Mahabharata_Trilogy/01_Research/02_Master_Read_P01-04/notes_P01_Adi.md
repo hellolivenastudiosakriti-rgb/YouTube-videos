@@ -2212,7 +2212,7 @@ Parikṣit's death is all CE and very cinematic:
   - **Mandapāla and his two wives** (1.224):
     - He frets.
     - **Lapitā, jealous: "You're pining for that rival of mine."**
-    - Jaritā returns and finds the chicks safe; she embraces them weeping.
+    - Jaritā returns and finds the chicks safe; crying aloud, she goes to them one by one, again and again (1.224.17–19; the embrace and kisses are *2153).
     - **The sons ignore Mandapāla.** He asks which is the eldest. **Jaritā: "What do you care? Go to your Lapitā of the pretty smile."**
     - Mandapāla: co-wife jealousy is a woman's nature; **"even Arundhatī suspected Vasiṣṭha"**; "never trust a wife once she has sons".
     - Then the sons honour him.

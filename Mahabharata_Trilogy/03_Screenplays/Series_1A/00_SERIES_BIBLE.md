@@ -158,6 +158,8 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | UPS_B | CH_UPASUNDA | Upasunda, lord of the three worlds (1.201.28) | ~32 | the same in dark-blue silk; the only difference is the colour [DESIGN] | S13 |
 | VKR_A | CH_VISHVAKARMAN | Viśvakarman, maker of the gods (1.203.10–14) | ageless, ~60 | broad craftsman's hands, short white beard, plain cloth, tools at the belt [DESIGN] | S13 |
 | TLT_A | CH_TILOTTAMA | Tilottamā, made of gems speck by speck (1.203.17; 1.204.9) | new-made, seems ~20 | a faint inner shimmer, one single red cloth (1.204.9), yellow karṇikāra flowers; eyes that ask a question [DESIGN] | S13 |
+| YBR_A | CH_YOUNG_BRAHMIN | The brāhmaṇa whom five apsarases could not move (1.208.16–21) | ~22 | handsome, thin, white cloth, a palm-leaf text on his knee, a light that leaves no shadow [DESIGN] | S14 |
+| MDP_A | CH_MANDAPALA | The ṛṣi Mandapāla (1.220.5–14, 22–31) | ~60 | grey matted hair, antelope skin, the stillness of a man who has finished everything except one thing [DESIGN] | S14 |
 
 ## 3. New places
 
@@ -221,6 +223,8 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | LOC_VINDHYA_TAPAS | The Vindhya in the brothers' tapas (1.201.6–15) | bare smoking rock under a hard sky | S13 |
 | LOC_DAITYA_CITY | The city of Nikumbha's sons (1.201.26–32) | red stone, torches, a feast that does not stop, an unreal moon | S13 |
 | LOC_VINDHYA_SHALA | The flat rock on the back of the Vindhya (1.204.6–10) | the same rock years later: flowering śāla trees, a river bank with karṇikāras | S13 |
+| LOC_YOUNG_BRAHMIN_GROVE | The forest lit by the brāhmaṇa's tapas (1.208.17) | tall trees, light from the middle and none from the sky | S14 |
+| LOC_SHARNGAKA_NEST | Jaritā's tree in the Khāṇḍava (1.220.17–1.225.4) | an old hollow tree, a rat-hole at its foot; the only green thing left at the end [DESIGN]; the hollow of the film's P1C06S11 | S14 |
 
 ## 4. New extras and creatures
 
@@ -272,6 +276,13 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | X_DAITYA_HOST | The daitya army with maces, *paṭṭiśa*s, *śūla*s and *mudgara*s (1.202.3) | S13 |
 | CR_GOLD_LOTUS | The golden lotus that was a tear (1.189.11) | S13 |
 | CR_DAITYA_FORMS | The brothers as rutting elephants, lions, tigers (1.202.20–21): two always, always alike | S13 |
+| X_VARGA_FRIENDS | Saurabheyī, Samīcī, Budbudā, Latā (1.208.19): four apsarases, each in a different pale sea-colour [DESIGN] | S14 |
+| CR_JARITA | Jaritā, a śārṅgikā (1.220.16): small, brown, one worn wing-feather [DESIGN] | S14 |
+| CR_LAPITA | Lapitā, the other śārṅgikā (1.220.17): younger, glossy [DESIGN] | S14 |
+| CR_MANDAPALA | Mandapāla as a śārṅgaka (1.220.16): a grey ring round the neck like a string of beads [DESIGN]; his reflection is the ṛṣi | S14 |
+| CR_AKHU | The flesh-eating rat of the hole (1.221.18) | S14 |
+| CR_SHYENA | The hawk that carried off the rat (1.222.1–9) | S14 |
+| CR_WILDCATS | The cats that troubled the chicks (1.223.24): eyes in the dark, nothing more | S14 |
 
 ## 5. The episodes
 
@@ -292,3 +303,4 @@ Built from `src/` by `tools/build_series.py`. The verse range is every verse of 
 | S11 | भद्रा और कृप | 1.112.6–33, 1.120 | 13:55 |
 | S12 | तपती और वसिष्ठ | 1.160–1.173 | 52:25 |
 | S13 | पाँच इंद्र, दो भाई | 1.189, 1.201–1.204.25 | 26:35 |
+| S14 | ग्राह और शार्ङ्गक | 1.208–1.209.22, 1.220–1.225.4 | 34:05 |
