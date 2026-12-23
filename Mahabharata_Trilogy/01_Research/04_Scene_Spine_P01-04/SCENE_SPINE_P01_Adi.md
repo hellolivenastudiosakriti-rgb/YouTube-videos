@@ -1567,10 +1567,10 @@ Karṇa's birth and his gift of the armour are told twice in the CE. The Ādi gi
 - Twelve days of worship of the Sun; Vasiṣṭha flies to the Sun as matchmaker. Twelve years of pleasure in the forest bring a 12-year drought, until Vasiṣṭha brings the king home. Their son is Kuru.
 
 **AD-17-12 · Vasiṣṭha, Viśvāmitra and the cow Nandinī** · `EXT` · CE 1.164–1.165
-- Viśvāmitra offers 10,000 cows or his kingdom for Nandinī, the cow of plenty, then takes her by force.
+- Viśvāmitra offers an *arbuda* of cows (1.165.16; Ganguli: ten thousand) or his kingdom for Nandinī, the cow of plenty, then takes her by force.
 - Lines (CE): Vasiṣṭha: "A kṣatriya's strength is force, a brāhmaṇa's is forbearance — stay if you can."
-- Nandinī produces Pahlavas, Śakas, Yavanas, Śabaras, Puṇḍras, Kirātas, Siṃhalas, Khasas, Cīnas, Hūṇas and Keralas, who rout the army but kill no one.
-- Lines (CE): Viśvāmitra: "Fie on kṣatriya strength! Brahma-power is power" (1.165.28).
+- Nandinī produces Pahlavas, Śabaras, Śakas, Yavanas, Puṇḍras, Kirātas, Dramiḍas, Siṃhalas, Barbaras, Daradas and Mlecchas (1.165.35–36), who rout the army but kill no one (1.165.39).
+- Lines (CE): Viśvāmitra: "Fie on kṣatriya strength! Brahma-power is power" (1.165.42).
 
 **AD-17-13 · Kalmāṣapāda, the man-eating king** · `EXT` · CE 1.166–1.168, 1.173
 - He whips Śakti, Vasiṣṭha's eldest son, over the right of way and is cursed to be a man-eater; Viśvāmitra sends the rākṣasa Kiṃkara into him. A cook serves human flesh to a brāhmaṇa, who curses him again. He eats Śakti and Vasiṣṭha's other sons.
@@ -1582,9 +1582,9 @@ Karṇa's birth and his gift of the armour are told twice in the CE. The Ādi gi
 **AD-17-14 · Parāśara and Aurva** · `EXT` · CE 1.169–1.172
 - The child Parāśara calls Vasiṣṭha "father"; told the truth, he resolves to destroy the worlds.
 - Vasiṣṭha tells of Aurva: kṣatriyas slaughter the wealthy Bhṛgus, even embryos. A woman hides her embryo in her thigh; it bursts out and blinds them; they beg mercy. Aurva ("thigh-born") wants to burn the worlds.
-- Lines (CE): the Pitṛs: "We chose to die; we let the wealth be found." Aurva: "One who can punish wrong and does not is stained by it." He puts his wrath-fire into the ocean as the horse-headed Vaḍavāmukha.
-- Parāśara holds a rākṣasa-sacrifice instead. Lines (CE): Pulastya: "Śakti caused his own death by his curse; Viśvāmitra was only an instrument." Parāśara releases the fire north of the Himālaya.
-- ⚠ Not CE: the Viśvāmitra–Vasiṣṭha weapon duel (App. 97).
+- Lines (CE): the Pitṛs: "We chose to die; we let the wealth be found." Aurva: "One who can punish wrong and does not is stained by it." He puts his wrath-fire into the ocean as the great horse's head (*hayaśiras*, 1.171.22).
+- Parāśara holds a rākṣasa-sacrifice instead. Lines (CE): Pulastya: "This is the uprooting of the poor rākṣasas, child; and in this rite you have become only the instrument. Release this sacrifice" (1.172.14). Parāśara releases the fire north of the Himālaya.
+- ⚠ Not CE: the Viśvāmitra–Vasiṣṭha weapon duel (App. 97); Cīnas, Hūṇas and Keralas among Nandinī's peoples (*1770); "Śakti went by his own curse; Viśvāmitra was only an instrument" (*1793).
 - Film: Parāśara is Vyāsa's father (AD-09-06), so this can link to Satyavatī in an extended cut.
 
 **AD-17-15 · Dhaumya becomes purohita** · `MAIN` (short) · CE 1.174

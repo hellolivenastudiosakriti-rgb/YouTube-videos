@@ -135,6 +135,20 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | JLP_A | CH_JALAPADI | Jālapadī, the divine maiden (1.120.6) | ageless, ~22 | one long sea-blue garment (1.120.8), water in her hair; in film A11 only a shadow puppet | S11 |
 | KRP_Y | CH_KRIPA | Kṛpa as a boy in Śaṃtanu's house (1.120.18) | ~10 | plain white cotton, a serious chin, a bow too big for him | S11 |
 | KPI_Y | CH_KRIPI | Kṛpī as a girl, his twin (1.120.18) | ~10 | plain white cotton, two braids, the same chin | S11 |
+| TPT_A | CH_TAPATI | Tapatī, daughter of the Sun (1.160.6–9) | ageless, ~20 | very dark, large eyes (1.160.9); ornaments that look pale beside her (1.160.35); saffron-gold cloth, and wherever she stands stone and leaf turn gold (1.160.26) | S12 |
+| SCV_A | CH_SAMVARANA_MINISTER | Saṃvaraṇa's old minister, unnamed in the CE (1.162.2–6) | ~70 | thin, straight, white moustache, plain white cotton, the king's seal on a cord [DESIGN] | S12 |
+| VSM_C | CH_VISHVAMITRA | Viśvāmitra as king of Kanyakubja, Gādhi's son (1.165.3–4) | ~28 | black beard, red-and-gold hunting dress, whip, gold diadem; a man who has never heard "no" [DESIGN] | S12 |
+| KLM_A | CH_KALMASHAPADA | King Kalmāṣapāda, who is Mitrasaha and Saudāsa, of Ikṣvāku's line (1.166.1, 21; 1.168.8) | ~34 (after the curse ~46) | broad, proud, sun-bronze skin, white-and-gold cotton, a riding whip; later the same dress in rags [DESIGN] | S12 |
+| KLM_B | CH_KALMASHAPADA | The king with the rākṣasa Kiṃkara inside him (1.166.17, 33) | ~34–46 | the same face, eyes red-black, hair wild, bare feet, two shadows [DESIGN]; no fangs, no horns | S12 |
+| SKT_A | CH_SHAKTI | Śakti, eldest of Vasiṣṭha's hundred sons (1.166.4) | ~35 | tall, black beard, white bark cloth, his father's brow without his father's patience [DESIGN] | S12 |
+| ADS_A | CH_ADRISHYANTI | Adṛśyantī, Śakti's widow, an ascetic (1.167.12) | ~28 | undyed bark cloth, matted braid, a hand always on her belly, later on a boy's shoulder | S12 |
+| PSH_A | CH_PARASHARA | Parāśara as a child (1.169.3–5) | ~7 | shaved head and topknot, a serious small face with his dead father's brow | S12 |
+| PSH_B | CH_PARASHARA | Parāśara the young ṛṣi at the rākṣasa-sacrifice (1.172.2–7) | ~22 | matted black hair, black deerskin, a light round him like a fourth fire (1.172.5); in film A06 only a shadow puppet | S12 |
+| MDY_A | CH_MADAYANTI | Madayantī, Kalmāṣapāda's queen (1.168.21; 1.173.22) | ~30 | wine-red silk in Ayodhyā, the same silk torn in the forest; steady eyes | S12 |
+| AUM_A | CH_AURVA_MOTHER | The brāhmaṇī who hid her child in her thigh, unnamed in the CE (1.169.20) | ~30 | white cloth on snow, burning with her own light (1.169.20) | S12 |
+| AUR_A | CH_AURVA | Aurva, the thigh-born Bhārgava (1.170.6–8) | a child, then ~20 | red-gold hair, pale cloth, snow melting round him [DESIGN] | S12 |
+| PLS_A | CH_PULASTYA | Pulastya, forefather of the rākṣasas (1.172.9–12) | ageless, ~65 | dark, heavy-browed, grey beard, brown bark cloth, a gentle voice [DESIGN] | S12 |
+| BRN_A | CH_ANGIRASI | The brāhmaṇī of the forest spring, of Aṅgiras' line (1.173.8, 20) | ~20 | green cotton, wet hair, one flower | S12 |
 
 ## 3. New places
 
@@ -183,6 +197,16 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | LOC_STAKE_FIELD | The place of the stake (1.101.11–20) | a bare rise outside a city, wide sky, one tall line against it; always seen from far away | S10 |
 | LOC_VYUSHITASHVA_CITY | The city of Vyuṣitāśva (1.112.8–17) | sun-yellow stone, open courts for the great sacrifices, one small lamp-lit room at the top | S11 |
 | LOC_REED_BANK | The clump of reeds in the forest (1.120.12–14) | a slow stream, tall silver-green reeds, wind | S11 |
+| LOC_TAPATI_MOUNTAIN | The mountain where Saṃvaraṇa meets Tapatī (1.160.21–26; 1.163.10) | a long grassy ridge over deep forest, springs, wind; turns to gold when she stands there | S12 |
+| LOC_SUN_COURT | The place of Vivasvat in the sky (1.160.6; 1.162.16–18) | a threshold of light with no walls, dawn that does not move [DESIGN] | S12 |
+| LOC_SAMVARANA_CITY | The city of Saṃvaraṇa (1.163.12–20) | timber and pale brick, high terraces; twelve years of drought, then rain | S12 |
+| LOC_VASISHTHA_ASHRAMA | Vasiṣṭha's hermitage (1.165.6; 1.167.1; 1.169.1) | a small thatched hut, a cow-shed, a hundred seats of grass under one great tree, a low fence | S12 |
+| LOC_SHAKTI_ROAD | The path for one through the king's hunting forest (1.166.3; 1.167.16; 1.173.6) | a ledge between rock and drop; beyond it dense forest and a spring | S12 |
+| LOC_AYODHYA | Ayodhyā, city of the Ikṣvākus (1.168.14–20) | white walls, wide sprinkled roads, high banners; at midnight one kitchen fire | S12 |
+| LOC_VIPASHA | The rivers Vipāśā and Śatadru (1.167.2–9) | a brown river in flood carrying trees; then a cold river that breaks into a hundred streams | S12 |
+| LOC_BHRIGU_HOUSES | The houses of the Bhṛgus (1.169.14–18) | a long row of low houses, a lamp on every threshold | S12 |
+| LOC_VARUNA_SEA | The great ocean, Varuṇa's house (1.166.44; 1.171.21) | a dark shore at night; under the water a sleeping horse's head of fire | S12 |
+| LOC_RAKSHASA_SATTRA | Parāśara's sacrifice of the rākṣasas (1.172.2–9) | three great fires on a black plain, sky lit like noon | S12 |
 
 ## 4. New extras and creatures
 
@@ -221,6 +245,14 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | X_GUARDS | The king's guards (1.101.4–12): spears, leather caps, a hurry that does not think; in film A06 as shadow puppets | S10 |
 | CR_NIGHT_BIRDS | The ṛṣis who come by night as birds (1.101.15): grey owls and herons with human stillness; for one breath, faces | S10 |
 | X_SHALVA_MADRA | Bhadrā's seven sons, three Śālvas and four Madras (1.112.33): boys of 2 to 9 with their father's laugh [DESIGN] | S11 |
+| CR_NANDINI | Vasiṣṭha's wish-cow with her calf (1.165.9, 13–14, 30): white as swan and moon (1.165.21), full neck, fine horns, frog-round eyes; speaks with a woman's low voice | S12 |
+| CR_SAMVARANA_HORSE | Saṃvaraṇa's matchless horse (1.160.22): grey, dies of thirst on the mountain | S12 |
+| CR_VADAVAMUKHA | Aurva's wrath in the ocean, a great horse's head that breathes fire and drinks water (1.171.22) | S12 |
+| X_NANDINI_HOST | The peoples who rise from Nandinī's anger (1.165.35–37): each troop with its own armour and arms; they kill no one | S12 |
+| X_VASISHTHA_SONS | Vasiṣṭha's younger sons, about a hundred (1.166.38): white bark cloth, evening lamps | S12 |
+| X_PALACE_COOK | The cook of Ayodhyā (1.166.24–29): a stout, frightened man with a covered dish | S12 |
+| X_BHRIGU_PEOPLE | The Bhṛgus and their wives (1.169.12–19): white cotton, gold given at a soma rite | S12 |
+| X_KRITAVIRYA_KINGS | The kṣatriyas of Kṛtavīrya's house (1.169.13–25): bronze mail, bows; later blind on the mountain | S12 |
 
 ## 5. The episodes
 
@@ -239,3 +271,4 @@ Built from `src/` by `tools/build_series.py`. The verse range is every verse of 
 | S09 | ययाति | 1.71–1.90 | 85:55 |
 | S10 | लंबा अंधकार, लंबी दृष्टि | 1.98, 1.101 | 16:25 |
 | S11 | भद्रा और कृप | 1.112.6–33, 1.120 | 13:55 |
+| S12 | तपती और वसिष्ठ | 1.160–1.173 | 52:25 |
