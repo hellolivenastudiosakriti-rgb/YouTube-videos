@@ -149,7 +149,7 @@
       - **Folder:** `03_Screenplays/Series_1A/` (series bible `00_SERIES_BIBLE.md`; haath se likha source `src/`; `tools/build_series.py` samay, shlok-talika, index aur jaanch banata hai). **Kaunse ho gaye, kitni lambaai:** series bible ka section 5. AD-04-01 (CE 1.4) ab S03 kholta hai, taaki kram CE ka rahe.
       - **Saare 15 ho gaye (23 Dec).** `build_series.py`: "problems: none" har episode mein.
       - **S00 · विस्तार** (`S00_Film_ka_Vistaar.md`) episode nahi hai. A01–A11 ke 247 shlok, jo "extended cut" likh kar chhode gaye the, 34 insert scenes mein likhe hain; section 1 batata hai ki film ki kis line ke baad kaunsa insert jaata hai. Ab Ādi aur Sabhā ka har shlok film, series ya S00 mein hai; sirf 1.104.18–21 jaan-boojh kar 1B (B22) ke liye hai.
-      - **Abhi nahi likha:** A12–A36 mein har shlok maujood hai, par kai jagah sirf ACTION mein, poori line ke roop mein nahi (un files ka "Lambaai" note). Unke poore OTT samvaad alag kaam hai; Captain se poochna.
+      - **Abhi nahi likha:** A12–A36 mein har shlok maujood hai, par samvaad ke lagbhag 1,700 shlok sirf ACTION mein, poori line ke roop mein nahi (un files ka "Lambaai" note). Unke poore OTT samvaad alag kaam hai; Captain se poochna.
       - **Umar sudhaar:** Jayadratha svayaṃvara mein pratyaashi hai (1.177.19), isliye janm-varsh 8 se 2 kiya; JYD_A/JYD_C ~50, JYD_B ~53.
    5. **Aakhir mein:** poore 1A ki sab files ek zip mein Captain ko (23 Dec; zip repo mein nahi, sirf Captain ko).
 
