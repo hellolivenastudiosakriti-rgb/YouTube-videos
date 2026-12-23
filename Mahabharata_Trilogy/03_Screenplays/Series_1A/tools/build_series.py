@@ -75,6 +75,49 @@ def short(ks):
         s.append(h + (f'–{b[2]}' if b != a else '')); cur = a[:2]
     return ', '.join(s)
 
+HOW = '''
+
+**Scene lengths**
+
+{{SCENES}}
+
+---
+
+## 2. How to read the screenplay
+
+The rules are in `S01_Naimisha.md`, section 2, and in the series bible: the CE sets the length; every verse is heard or seen; **[RECALL P…]** is a finished shot of Film 1A; **[BRIDGE]** is only camera, light, sound, a face or a silence; **[DESIGN]** is where the CE is silent.
+
+## 3. Screenplay
+
+'''
+AFTER = '''
+---
+
+## 4. Every verse, and where it is
+
+"Spoken" = the verse is heard, in full or in the part named in the scene. "Seen" = it is in an ACTION block.
+
+{{VERSES}}
+
+## 5. Fact-check index (for the QR video)
+
+Every spoken line with its verse. The Sanskrit gives only the first words of each verse, for finding it, from the BORI e-text.
+
+{{INDEX}}
+
+'''
+TOP = '''# Series 1A · {ep} · {title}
+
+**Screenplay · v1 · {date} · register B (locked)**
+
+- **Series:** the side stories of Film 1A. **Length:** {{{{LENGTH}}}}. The CE sets it.
+- **Cards:** {cards}.
+- **CE:** {ce}, every verse. **Ganguli:** {ganguli}.
+- **Source of every line:** the BORI e-text, read verse by verse for this episode, with the star passages {stars}.
+
+---
+'''
+
 mmss = lambda t: f'{int(t) // 60}:{int(t) % 60:02d}'
 SPEAK = re.compile(r'^([^\n\[]+?)(?: \(([^)]*)\))? \[CE ([^\]]+)\]:\n"([^"]+)"\n= (.+)$', re.M)
 FIRST = re.compile(r'(?<![\u0900-\u097F])(मैं|मैंने|मुझे|मुझसे|मेरा|मेरी|मेरे|हम|हमें|हमने|हमारा|हमारी|हमारे)(?![\u0900-\u097F])')
@@ -84,6 +127,7 @@ def build(ep):
     src = rd(os.path.join(SER, 'src', ep + '.md')); bad = []
     head, src = src.split('\n---\n', 1); meta = dict(re.findall(r'^(\w+): (.*)$', head, re.M))
     want = [k for k, _ in refs(meta['ranges'])]; pre, rest = src.split('{{SCREENPLAY}}', 1); play, post = rest.split('{{END}}', 1)
+    if 'title' in meta: pre = TOP.format(ep=ep, **{k: meta[k] for k in ('title', 'date', 'cards', 'ce', 'ganguli', 'stars')}) + pre.rstrip() + HOW; post = AFTER + post.lstrip()
     scenes = re.split(r'(?m)^(?=### )', play)[1:]
     t = 0; out, rows, idx, tab = [], collections.OrderedDict(), [], []; prev = None; words_all = 0
     for sc in scenes:
@@ -143,6 +187,9 @@ def build(ep):
     full = (pre + '\n'.join(out) + post).replace('{{LENGTH}}', length).replace('{{SCENES}}', times).replace('{{VERSES}}', sec4).replace('{{INDEX}}', sec5)
     if '{{' in full: bad.append('unfilled marker')
     open(os.path.join(SER, meta['file']), 'w', encoding='utf-8').write(full.lstrip('\n'))
+    b = rd(SB); nb = re.sub(rf'(?m)^(\| {ep} \|.*\| )[\d:]+ \|$', lambda m: m[1] + mmss(t) + ' |', b)
+    if f'| {ep} |' not in b: bad.append('no row in the series bible, section 5')
+    if nb != b: open(SB, 'w', encoding='utf-8').write(nb)
     print(ep, length); print('  problems:', len(bad) or 'none')
     for b in bad: print('   -', b)
     return len(bad)

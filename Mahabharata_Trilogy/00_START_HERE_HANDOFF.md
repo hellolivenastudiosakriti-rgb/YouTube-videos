@@ -146,7 +146,7 @@
       - CE se do sudhaar: Kaumodakī **Varuṇa** ne di (1.216.25), Agni ne nahi; Duryodhana ka jhanda "nāga" yahan haathi hai (7.80.24–26 saath padhkar).
       - Sabha mein baithne ka naksha aur astron ke look **[DESIGN]** hain, ab locked. Parva 5–18 ki entries "WAR SLOT" hain: verse dekha hua hai, par scene poora parva padhkar hi banega.
    4. **Side-stories series, 1A ke 15 episodes (S01–S15):** lambaai CE tay karega (jitne shlok, utni lambaai). 77 EXT cards aur frame, lagbhag 4,100 shlok (Pauṣya gadya mein hai).
-      - **Folder:** `03_Screenplays/Series_1A/` (series bible `00_SERIES_BIBLE.md`; haath se likha source `src/`; `tools/build_series.py` samay, shlok-talika, index aur jaanch banata hai). **Ho gaye:** S01 (38:45; CE 1.1–1.2). AD-04-01 (CE 1.4) ab S03 kholta hai, taaki kram CE ka rahe.
+      - **Folder:** `03_Screenplays/Series_1A/` (series bible `00_SERIES_BIBLE.md`; haath se likha source `src/`; `tools/build_series.py` samay, shlok-talika, index aur jaanch banata hai). **Kaunse ho gaye, kitni lambaai:** series bible ka section 5. AD-04-01 (CE 1.4) ab S03 kholta hai, taaki kram CE ka rahe.
    5. **Aakhir mein:** poore 1A ki sab files ek zip mein Captain ko.
 
 **1A ke baad ka kadam:** 1B film ke order mein: B10 (Nala; VA-03-14 onward; `P2C03` S06 onward), B11… Captain se poochna: 1B aage badhayein, ya pehle 1A production (A01–A11) sync / 1A ka review aur zip?
