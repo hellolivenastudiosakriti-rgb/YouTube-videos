@@ -28,7 +28,7 @@
 - **Duryodhana akela.** CE: Duryodhana ne dheere se baandha aur giraaya (1.119.34). Purane draft ka "shadowy boy" hataya.
 - **Duryodhana ki yojana bolkar nahi:** woh uske mann ka *niścaya* hai (1.119.28), isliye "मन में" V.O. (A07 mein Gāndhārī jaisa).
 - **Gaṅgā ka naam:** 1.119 nadi ka naam nahi leta, par CE ke 1.55.10 aur 3.13.74 kehte hain "Gaṅgā". 1.55.10 yeh bhi kehta hai ki Duryodhana phir nagar laut gaya. Film use bas andhere mein jaata dikhati hai.
-- **Saanp kaale hain** (*kṛṣṇasarpa*, 1.55.12; 3.13.76). Saanp kisne chhode, kahan, kab: CE nahi batata, isliye koi haath nahi dikhaya. "Agle din" star *1315 hai.
+- **Saanp kaale hain** (*kṛṣṇasarpa*, 1.55.12; 3.13.76). CE saaf kehta hai ki Duryodhana ne dasvaaya (*daṃśayām āsa*, 1.119.36; *adaṃśayat*, 1.55.12); par kiske haath ne saanp chhode, kahan aur kab, yeh nahi batata. Isliye koi haath nahi dikhaya. "Agle din" star *1315 hai.
 - **Saarathi:** CE: "uske pyaare saarathi ko ulte haath se maara" (1.119.38). "Uske" yahan Duryodhana hai, jisne saanp dasvaaye. Saarathi wahan kyon tha, CE nahi batata; film bhi nahi batati. Ganguli ka anuvaad yeh teen shlok (1.119.36–38) chhod deta hai.
 - **Yuyutsu ke shabd nahi.** CE: "vaiśyā ka putra Pārthon ko batata hai" (1.119.40), par kya kaha, nahi. Purane draft ka "भीम के भोजन में विष है" CE line nahi thi; film mein hum uski awaaz nahi sunte. Aur Bhīma jaante hue bhi kha leta hai (1.119.40).
 - **Vidura ke shabd nahi.** CE: Pāṇḍav "Vidura ki salaah par tike rahe" aur kuch prakat nahi kiya (1.119.43). Purane draft ka "चुप रहो… और जीवित रहो" CE line nahi thi. Vidura ka salaah dena star *1316 hai.
@@ -44,7 +44,7 @@
 3. `CR_COBRA`: CE ke shabd jode: kaale saanp (*kṛṣṇasarpa*, 1.55.12), tez daant, bahut zehreele, gusse mein (1.119.36).
 4. `LOC_PRAMANAKOTI`: Gaṅgā (1.55.10), ek oonchi jagah (*sthala*), kapde-kambal ke bade mandap, krīḍā-griha, thandi jagah, gehra tez paani. "Underwater" ab sirf bandhan kaatne ke liye; Nāgaloka nahi.
 5. Cards AD-15-01 se 05: Lines (CE) jode (Vyāsa, Satyavatī, Ambikā ka "tathā", Duryodhana ka mann), narration, saare stars (*1303–*1323), App. 70–73, aur Ganguli ki galtiyan.
-6. Production `P1C03` S01–S05 aur `P1C02` S18: CE ke bahar ki lines aur actions hataye (section 8).
+6. Production `P1C03` S01–S05 aur `P1C02` S18: CE ke bahar ki lines aur actions hataye (section 8). Yeh purane number hain; 23 Dec se A10 poora `P1C03` S01–S15 mein hai.
 
 **Bhavyata (Captain ka faisla: "raja maharaja, Bāhubali style"; sab [DESIGN] ya [BRIDGE] mein, CE ki ghatna mein kuch nahi joda):**
 - Śrāddha: Gaṅgā tat par brāhmaṇon ki lambi panktiyan; thaalon mein ratnon ke dher.
@@ -67,7 +67,7 @@
 | Bhīṣma | `CH_BHISHMA`, look BHS_C | Gives the śrāddha with his kin (1.119.1); Satyavatī takes leave of him (1.119.11) |
 | Vyāsa | `CH_VYASA`, look VYA_B | Speaks to his mother (1.119.5–8) |
 | Satyavatī | `CH_SATYAVATI`, look SVT_C; for one second SVT_A (A04.1) [BRIDGE] | "Bewildered, stricken with grief" (1.119.5); "of good vows" (1.119.11) |
-| Ambikā, Dhṛtarāṣṭra's mother | `CH_AMBIKA`, NEW look AMK_B (Rājamātā, 21 Dec) | "So be it" (1.119.11) |
+| Ambikā, Dhṛtarāṣṭra's mother | `CH_AMBIKA`, look AMK_B (Rājamātā) | "So be it" (1.119.11) |
 | Kausalyā (Ambālikā), Pāṇḍu's mother | `CH_AMBALIKA`, look AML_B | "Stricken with grief for her son" (1.119.10) |
 | The five boys | `CH_YUDHISHTHIRA` YUD_A, `CH_BHIMA` BHM_A, `CH_ARJUNA` ARJ_A, `CH_NAKULA` NAK_A, `CH_SAHADEVA` SAH_A. Ages are [DESIGN]: the CE gives none | Purified, taken into the city (1.119.3) |
 | Bhīma | `CH_BHIMA`, look BHM_A | "Best of the strong" (1.119.26); "broad-chested" (1.119.37); "of terrible build" (1.119.41) |
@@ -78,7 +78,7 @@
 | Śakuni | `CH_SHAKUNI`, a shadow only (no look sheet needed here) | "Śakuni Saubala" (1.119.42) |
 | Karṇa | `CH_KARNA`, a shadow only; his face is first seen in A12 | Named with the plotters (1.119.42) |
 | Purohitas and brāhmaṇas; citizens | `X_BRAHMIN`, `X_CITIZEN` | Fed by thousands (1.119.2); "town and country" (1.119.4) |
-| Cooks and servers | `X_SERVANT` | — (the CE names no one who put in the poison) |
+| Cooks and servers | `X_SERVANT` | Duryodhana had the poison put in (*prākṣepayat*, 1.119.39; "gave", 1.55.9); the CE does not name whose hand did it |
 | The snakes | `CR_COBRA` (changed 21 Dec: CE words) | Angry, sharp-fanged, very venomous (1.119.36); black (1.55.12) |
 
 | Sets | Props |
@@ -122,14 +122,17 @@ ACTION [CE 1.119.5]: श्राद्ध का अंत। शोक मे�
 MUSIC: `MUS_P1C02_K`, केवल तार-वाद्य।
 
 VYĀSA (VYA_B) [CE 1.119.6–8]:
-"सुख के दिन बीत गए। कठोर दिन सामने खड़े हैं। हर आने वाला कल, आज से बुरा होगा। पृथ्वी का यौवन चला गया। …छल से भरा… एक भयानक समय आएगा। …त्याग अपनाकर जाओ… संयम से तपोवन में रहो। अपने इस कुल का भयानक विनाश, तुम अपनी आँखों से मत देखना।"
+"सुख के दिन बीत गए। कठोर दिन सामने खड़े हैं। हर आने वाला कल, आज से बुरा होगा। पृथ्वी का यौवन चला गया।
+…छल से भरा… एक भयानक समय आएगा। …त्याग अपनाकर जाओ… संयम से तपोवन में रहो।
+अपने इस कुल का भयानक विनाश, तुम अपनी आँखों से मत देखना।"
 
 ACTION [BRIDGE]: सत्यवती का बूढ़ा चेहरा। एक पल के लिए: A04.1 की नाव, यमुना पर, पतवार थामे युवा दाश-कन्या (SVT_A)। फिर वही बूढ़ा चेहरा।
 
 ACTION [CE 1.119.9]: वह सिर हिलाकर मान लेती है, और भीतर जाती है। अंतःपुर (LOC_WOMENS_QUARTERS)। अंबिका (AMK_B), सफ़ेद वस्त्रों में। पास ही कौसल्या (AML_B)।
 
 SATYAVATĪ (SVT_C) [CE 1.119.9–10]:
-"अंबिके… तुम्हारे पुत्र की दुर्नीति से, भरतवंशी अपने सब संबंधियों सहित नष्ट हो जाएँगे… पोते भी। ऐसा हमने सुना है। …तो इस कौसल्या को, जो पुत्र-शोक से पीड़ित है, साथ लेकर हम वन चलें… यदि तुम मानो।"
+"अंबिके… तुम्हारे पुत्र की दुर्नीति से, भरतवंशी अपने सब संबंधियों सहित नष्ट हो जाएँगे… पोते भी। ऐसा हमने सुना है।
+…तो इस कौसल्या को, जो पुत्र-शोक से पीड़ित है, साथ लेकर हम वन चलें… यदि तुम मानो।"
 
 ACTION [BRIDGE]: अंबिका का चेहरा। फिर कौसल्या का।
 
@@ -175,14 +178,16 @@ ACTION [BRIDGE]: पानी के भीतर की वही नीली 
 ACTION [CE 1.119.20–21]: आम के पेड़ पर फल तोड़ते बालक [DESIGN: कौन-सा पेड़]। नीचे से भीम तने पर एक लात मारता है। पेड़ झूमता है। बालक, फलों के साथ, धड़ाधड़ नीचे गिरते हैं।
 
 VAIŚAṂPĀYANA (V.O.) [CE 1.119.22–23]:
-"न कुश्ती में, न दौड़ में, न किसी अभ्यास में, वे बालक कभी वृकोदर से आगे निकल पाए। …यों होड़ करता भीम उन्हें बहुत अखरता रहा… बालपन से, मन में द्वेष रखकर नहीं।"
+"न कुश्ती में, न दौड़ में, न किसी अभ्यास में, वे बालक कभी वृकोदर से आगे निकल पाए।
+…यों होड़ करता भीम उन्हें बहुत अखरता रहा… बालपन से, मन में द्वेष रखकर नहीं।"
 
 ACTION [CE 1.119.24]: कुश्ती के मैदान की धूल में, होंठ पर मिट्टी लगाए, दुर्योधन (DUR_A)। वह भीम के बल को जान गया है। उसकी आँखों में बैर दिखता है।
 
 ACTION [CE 1.119.25]: संगीत रुकता है। धर्म से हटा हुआ, मोह और ऐश्वर्य के लोभ में, उसके मन में एक पापी विचार जन्म लेता है।
 
 DURYODHANA (DUR_A, मन में) [CE 1.119.26–27]:
-"यह कुंती का पुत्र वृकोदर… बलवानों में श्रेष्ठ, पांडु के पुत्रों में मँझला… इसे छल से मार दिया जाए। …फिर इसके छोटे भाई को, और बड़े, युधिष्ठिर को, बलपूर्वक बंदी बनाकर… मैं पृथ्वी पर राज करूँगा।"
+"यह कुंती का पुत्र वृकोदर… बलवानों में श्रेष्ठ, पांडु के पुत्रों में मँझला… इसे छल से मार दिया जाए।
+…फिर इसके छोटे भाई को, और बड़े, युधिष्ठिर को, बलपूर्वक बंदी बनाकर… मैं पृथ्वी पर राज करूँगा।"
 
 ACTION [BRIDGE]: दुर्योधन का स्थिर चेहरा। दूर, भीम की हँसी।
 
@@ -232,16 +237,17 @@ ACTION [BRIDGE]: किनारे पर, भीगा भीम, अकेल
 
 MUSIC: `MUS_P1C03_C`, रेंगते हुए तार।
 
-ACTION [CE 1.119.36; 1.55.12]: फिर एक बार, भीम सो रहा है। एक दीपक [DESIGN]। अँधेरे से फिसलते हुए काले, क्रोधित साँप (CR_COBRA), उसकी छाती पर, बाँहों पर, गर्दन पर (`SFX_COBRA`)। वे डसते हैं, हर अंग पर, हर मर्म पर। (साँप किसने छोड़े, CE नहीं कहता; कोई हाथ नहीं दिखता।)
+ACTION [CE 1.119.36; 1.55.12]: फिर एक बार, भीम सो रहा है। एक दीपक [DESIGN]। अँधेरे से फिसलते हुए काले, क्रोधित साँप (CR_COBRA), उसकी छाती पर, बाँहों पर, गर्दन पर (`SFX_COBRA`)। वे डसते हैं, हर अंग पर, हर मर्म पर। (CE: दुर्योधन ने डसवाया; किसके हाथ ने साँप छोड़े, यह नहीं कहता, इसलिए कोई हाथ नहीं दिखता।)
 
 ACTION [CE 1.119.37]: ECU: एक नुकीला दाँत उसकी त्वचा पर पड़ता है, और फिसल जाता है। त्वचा पर एक निशान तक नहीं।
 
 ACTION [CE 1.119.38]: भीम जागता है। वह सब साँपों को कुचल डालता है। अँधेरे में पास खड़ा एक आदमी (X_CHARIOTEER): भीम के उल्टे हाथ का एक वार। वह आदमी गिरता है, और नहीं उठता। (वह वहाँ क्यों था, CE नहीं कहता।)
 
 VAIŚAṂPĀYANA (V.O.) [CE 1.119.37–38]:
-"साँपों के दाँत, मर्मों पर पड़कर भी, उसकी त्वचा न भेद सके। …जागकर भीम ने सब साँपों को कुचल डाला… और दुर्योधन के प्रिय सारथी को, उल्टे हाथ के एक वार से, मार डाला।"
+"साँपों के दाँत, मर्मों पर पड़कर भी, उसकी त्वचा न भेद सके।
+…जागकर भीम ने सब साँपों को कुचल डाला… और दुर्योधन के प्रिय सारथी को, उल्टे हाथ के एक वार से, मार डाला।"
 
-ACTION [CE 1.119.39]: दिन। राजकीय रसोई (`SFX_AMB_KITCHEN`), ताँबे के बड़े बर्तन, आग [DESIGN]। भीम की थाली। एक हाथ, बिना चेहरे के, उसमें कुछ काला डालता है: कालकूट विष, ताज़ा, तीखा, रोंगटे खड़े कर देने वाला। (किसने डाला, CE नहीं कहता।)
+ACTION [CE 1.119.39]: दिन। राजकीय रसोई (`SFX_AMB_KITCHEN`), ताँबे के बड़े बर्तन, आग [DESIGN]। भीम की थाली। एक हाथ, बिना चेहरे के, उसमें कुछ काला डालता है: कालकूट विष, ताज़ा, तीखा, रोंगटे खड़े कर देने वाला। (CE: दुर्योधन ने डलवाया; हाथ किसका था, यह नहीं कहता।)
 
 ACTION [CE 1.119.40]: भोजनशाला। युयुत्सु (YUY_A), वैश्या का पुत्र, पाँचों पांडवों (YUD_A, BHM_A, ARJ_A, NAK_A, SAH_A) की ओर झुककर कुछ कहता है।
 
@@ -254,7 +260,8 @@ ACTION [CE 1.119.42]: दीपक की रोशनी में, महल �
 ACTION [BRIDGE]: तीसरे का चेहरा नहीं दिखता।
 
 VAIŚAṂPĀYANA (V.O.) [CE 1.119.42–43]:
-"ऐसे ही दुर्योधन, कर्ण, और सुबल का पुत्र शकुनि, अनेक उपायों से पांडवों को मारना चाहते रहे। …पांडव यह सब जानते थे… पर विदुर की सलाह पर टिके रहकर, उन्होंने कुछ प्रकट नहीं किया।"
+"ऐसे ही दुर्योधन, कर्ण, और सुबल का पुत्र शकुनि, अनेक उपायों से पांडवों को मारना चाहते रहे।
+…पांडव यह सब जानते थे… पर विदुर की सलाह पर टिके रहकर, उन्होंने कुछ प्रकट नहीं किया।"
 
 ACTION [CE 1.119.43]: भोजनशाला के दूसरे छोर पर विदुर (VID_B)।
 
@@ -452,7 +459,7 @@ None of these adds an event, a result or a fact. Each is camera, light, sound, a
 | Underwater at 120 fps; the vines snap; he kicks up | Staging of 1.119.35 | A10.3 |
 | "A **roar** that comes up through the water like an animal's" | Not in the CE | His breath only |
 | "Walks out onto the bank **where Duryodhana stands frozen**" | The CE says nothing of anyone seeing him; 1.55.10 says Duryodhana went back to the city | Alone on the bank |
-| "**Another night**"; "**hands** release black cobras" | "Another day" is *1315; the CE does not say who let them loose | Again, asleep; no hands |
+| "**Another night**"; "**hands** release black cobras" | "Another day" is *1315; the CE says Duryodhana had him bitten (*daṃśayām āsa*, 1.119.36), not whose hands held the snakes | Again, asleep; no hands |
 | "Crushes them like ropes… backhands a figure in the dark: Duryodhana's favourite charioteer" | Right (1.119.38) | A10.4 |
 | "**A cook** stirs something dark into Bhīma's plate" | The CE does not say who (*prākṣepayat*, "had it put in") | A hand, no face |
 | Yuyutsu "slips behind the Pāṇḍavas and **whispers**" | 1.119.40: he told the Pārthas; the CE gives no words | His words are not heard |

@@ -130,14 +130,15 @@
    - **Purane P2C03 S06–S12** abhi bhi purane design ke hain (fitcheck SUM MISMATCH); B10 onward inhe badlega.
    - **For B10:** `P2C03` S06 (Nala, 2:30) purana draft hai (3.49 onward). Story Design B10 entry, VA-03-14 aur VA-04 ke cards, star passages (*0201 onward) aur App. I No. 7–9 padho.
 
-**1A production sync (chal raha hai):** `P1C01` (A01–A04, 0:00–17:00) aur `P1C02` (A05–A09, 17:00–49:00) CE ke screenplays se naye ban gaye (23 Dec). Baaki: `P1C03` S01–S07 (A10–A11, 49:00–58:00), phir A12 aur A13 ke production scenes ko screenplay ke samay par laana.
+**1A production sync poora (23 Dec):** `P1C01` (A01–A04, 0:00–17:00), `P1C02` (A05–A09, 17:00–49:00), `P1C03` (A10–A13.4, 49:00–1:08:33) aur `P1C04` S01–S09 (A13.4–A13.9, 1:08:33–1:14:00) CE ke screenplays se naye bane. Ab Part 1 ke saaton chapter mil kar theek 3:15:00 (195 min) hain, screenplay ki ghadi ke barabar.
 
 57. **Captain ke faisle (23 Dec): pehle 1A poora khatam, phir 1B (B10 se).** Is order mein:
    1. **Inputs:** 18 master files aur Gemini bibles ek alag **private** repo mein. Is public repo mein kabhi nahi (BORI text © BORI).
-   2. **Production sync A01–A11:** `P1C01`, `P1C02`, `P1C03` S01–S05 ko screenplays (70 scenes) se dobara banana hai. **Ab tak:** P1C01 (19 scenes) aur P1C02 (73 scenes) ho gaye.
+   2. **Production sync A01–A11:** `P1C01`, `P1C02`, `P1C03` S01–S05 ko screenplays se dobara banana tha. **Ho gaya (23 Dec):** P1C01 (19 scenes), P1C02 (73), P1C03 (45), aur P1C04 ke S01–S09.
       - Lambi lines screenplay ke andar hi paragraphs mein tooti hain (shabd nahi badle); har paragraph ek take hai, 8 second se kam.
       - Trailer ki Gāndhārī wali line (1.103.13) ab film mein bhi wahi shabd hai: "मैं अपने पति से आगे नहीं बढ़ूँगी।" Yeh uska mann ka nishchay hai (V.O., honth nahi hilte), kyunki shlok "iti kṛtaniścayā" kehta hai.
       - Ek look, ek ID: `KRN_Y` A07 mein peeth se aur A12 mein chehre se, wahi yuva Karṇa hai.
+      - **"Kisne kiya" aur "kiske haath ne kiya" alag baatein hain.** 1.119.36 *daṃśayām āsa* aur 1.119.39 *prākṣepayat* causative kriya hain: Duryodhana ne dasvaaya, Duryodhana ne vish dalvaaya. CE sirf haath ka naam nahi deta. A10 ke notes isi hisaab se theek hue.
    3. **Continuity Bible (naya):** har character ki timeline (umar, look, baal, gehne, nishaan, vachan); har yoddha ke hathiyaar, dhvaja, rath, ghode, sārathi (kab, kisse mile); har astra ka ek hi look aur awaaz; har jagah ka haal samay ke saath; aur ise jaanchne wala script. Yuddh ke astra Parva 6–10 ka CE padhkar hi bharne hain.
    4. **Side-stories series, 1A ke 15 episodes (S01–S15):** lambaai CE tay karega (jitne shlok, utni lambaai). 77 EXT cards aur frame, lagbhag 4,100 shlok (Pauṣya gadya mein hai).
    5. **Aakhir mein:** poore 1A ki sab files ek zip mein Captain ko.
@@ -271,7 +272,7 @@ The full trailer scene list for both films is in the private file `past_decision
 2. ⏭ Gemini reconciliation — **skipped** (19 Dec). Gemini only reviews drafts.
 3. ✅ Design registers (19 Dec).
 4. ✅ Story Design Document 1A/1B with a beat/drop map (19 Dec).
-5. ▶ **Screenplay:** Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. **A01–A36 and B01–B09 are written** (19–22 Dec): all of 1A, from 0:00 to 3:15, the whole first half, A17–A26 (the whole Ādi Parva) and A27–A33 (the Sabhā: Maya's hall, Jarāsaṃdha, the four quarters, Śiśupāla, the hall of illusions and the plot, the first game, Draupadī in the hall, the thigh and the boons, the second game and the four vows, the walk-out, Nārada and the king's last words). 1B has begun: B01, the cold open at the śamī (Virāṭa 4.5), B02, out of the gate and the Sun's food (Vana 3.1–3.4), B03, Karṇa's plot and Maitreya's curse (3.5–3.11), B04, Kirmīra (3.12), B05, Kṛṣṇa's visit and Saubha (3.13–3.23), B06, Dvaitavana: anger and forgiveness (3.24–3.37), B07, Arjuna goes north: Indrakīla and the four months of tapas (3.38–3.39), B08, the Kirāta, the Pāśupata and the world-guardians (3.40–3.42), and B09, Indra's heaven and Hāstinapura's fear (3.43–3.48). The Captain locked the register (see 3.7). Next: B10, B11…, in film order. Open: the production tables of `P1C01`–`P1C03` S05 (A01–A11) are still the pre-CE draft.
+5. ▶ **Screenplay:** Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. **A01–A36 and B01–B09 are written** (19–22 Dec): all of 1A, from 0:00 to 3:15, the whole first half, A17–A26 (the whole Ādi Parva) and A27–A33 (the Sabhā: Maya's hall, Jarāsaṃdha, the four quarters, Śiśupāla, the hall of illusions and the plot, the first game, Draupadī in the hall, the thigh and the boons, the second game and the four vows, the walk-out, Nārada and the king's last words). 1B has begun: B01, the cold open at the śamī (Virāṭa 4.5), B02, out of the gate and the Sun's food (Vana 3.1–3.4), B03, Karṇa's plot and Maitreya's curse (3.5–3.11), B04, Kirmīra (3.12), B05, Kṛṣṇa's visit and Saubha (3.13–3.23), B06, Dvaitavana: anger and forgiveness (3.24–3.37), B07, Arjuna goes north: Indrakīla and the four months of tapas (3.38–3.39), B08, the Kirāta, the Pāśupata and the world-guardians (3.40–3.42), and B09, Indra's heaven and Hāstinapura's fear (3.43–3.48). The Captain locked the register (see 3.7). Next: B10, B11…, in film order. The production tables of all of 1A now follow the screenplays (23 Dec).
 6. Fact-check index, then the QR verification video.
 7. Trailer script v1, second by second.
 
@@ -464,7 +465,7 @@ done
 20. **More from A13 (21 Dec):**
    - **More register word traps.** "Armour" and "earrings" count `PR_KARNA_ARMOUR` (write *kavaca* for Arjuna's); "crown" and "diadem" count `PR_KIRITA` (write "consecrate" for Karṇa); "chariot-fighter" counts `PR_CHARIOTS` ("charioteer" does not). Re-run the register after every card edit and read `git diff -U0 generated`.
    - **Speaker strings.** A name inside the speaker part before `: "` counts that character as a speaker ("Droṇa, to Aśvatthāman:" made Aśvatthāman speak). Put the listener in the sentence before, and keep the speaker part under 45 characters, or the speaker is missed.
-   - **Trailer-locked rows.** The trailer pulls `P1C03S15-02`, `P1C03S15-06` and line L03 of P1C03S15. When a scene is rewritten, keep those row and line numbers, and keep the trailer line an excerpt of the new wording.
+   - **Trailer-locked rows.** The trailer pulls `P1C03S45-05`, `P1C03S45-10` and line L05 of P1C03S45 (until 23 Dec these were S15-02, S15-06 and L03). When a scene is rewritten, keep those row and line numbers, and keep the trailer line an excerpt of the new wording.
    - **A thought is voice-over.** "Yudhiṣṭhira came to believe…" (1.127.24) is not a speech: the narrator says it over his face.
    - **Trim, don't drop.** When a scene is over its time, shorten a speech with "…" or cut a verse in the film, and say in §8 that the OTT version keeps it whole.
    - **For A14:** card AD-16-03 and `P1C04` S10 use `LOC_KAMPILYA`, but Drupada is taken at Ahicchatrā (1.128.4, 18); check, and fix the register. The CE gives the capture one line; the long battle set-piece (the Kauravas routed first, Bhīma and the elephants, Arjuna leaping onto Drupada's chariot) is App. 78, not CE. (Done in A14.)

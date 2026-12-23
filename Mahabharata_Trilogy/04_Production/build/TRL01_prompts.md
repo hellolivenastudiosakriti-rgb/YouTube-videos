@@ -21,8 +21,8 @@ Paste each block into Google Flow. Attach the listed reference sheets as Ingredi
 **TRL01S02-03** · PULL ← `P1C01S18-18` · screen 0:30.0–0:33.5 · generate it from `build/P1C01_prompts.md`, do not regenerate here · use: white flowers falling on his shoulders and on the kings' upturned faces
 **TRL01S02-04** · PULL ← `P1C02S33-04` · screen 0:33.5–0:36.0 · generate it from `build/P1C02_prompts.md`, do not regenerate here · use: her resolve, in her own mind (lips still), then she ties the band; cut on the knot
 **TRL01S02-05** · PULL ← `P1C02S38-01` · screen 0:36.0–0:38.0 · generate it from `build/P1C02_prompts.md`, do not regenerate here · use: the basket on the sunrise river, from above
-**TRL01S02-06** · PULL ← `P1C03S15-02` · screen 0:38.0–0:39.5 · generate it from `build/P1C03_prompts.md`, do not regenerate here · use: low angle, golden dust, the slow walk
-**TRL01S02-07** · PULL ← `P1C03S15-06` · screen 0:39.5–0:44.0 · generate it from `build/P1C03_prompts.md`, do not regenerate here · use: the push-in on "पार्थ!" to the end of "करूँगा"
+**TRL01S02-06** · PULL ← `P1C03S45-05` · screen 0:38.0–0:39.5 · generate it from `build/P1C03_prompts.md`, do not regenerate here · use: low angle, golden dust, the slow walk
+**TRL01S02-07** · PULL ← `P1C03S45-10.1` · screen 0:39.5–0:44.0 · generate it from `build/P1C03_prompts.md`, do not regenerate here · use: the push-in on "पार्थ!" to the end of "करूँगा"
 **TRL01S02-08** · GFX card — made in the edit over the title plate, not generated · screen 0:44.0–0:45.5 · “एक वंश” / One bloodline
 **TRL01S02-09** · PULL ← `P1C05S14-08` · screen 0:45.5–0:49.5 · generate it from `build/P1C05_prompts.md`, do not regenerate here · use: 120 fps — she rises from the altar fire
 **TRL01S02-10** · PULL ← `P1C05S25-04` · screen 0:49.5–0:51.0 · generate it from `build/P1C05_prompts.md`, do not regenerate here · use: the dark calm eyes finding five men "like fires under ash"

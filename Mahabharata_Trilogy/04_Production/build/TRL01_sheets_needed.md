@@ -2,7 +2,7 @@
 
 Har character look ki **pehli approved sheet** ko us character ki baaki sheets mein face-reference banaiye (00_PRODUCTION_WORKFLOW.md niyam 2–3). Ek bhi sheet badli to uske saare clips dobara.
 
-**38 character / group sheets · 7 extras · 3 creatures · 21 location plates**
+**38 character / group sheets · 8 extras · 3 creatures · 21 location plates**
 
 
 ### `SHK_B` — शकुनि (सौबल) · Saubala · 55–75
@@ -93,6 +93,12 @@ Trailer: TRL01S02-06, TRL01S02-07
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: very tall lion-built man (broad chest, narrow waist), warm golden-bronze skin with a natural sheen, large wide eyes, straight heavy brows, strong square jaw, calm proud mouth, long wavy dark hair; light stubble, hair loose to the shoulders, born-with golden armour covering chest and back like living gold scales that move with breath, two earrings of light on his face; plain white lower garment all through the arena, also after the consecration (his head wet, 1.127.2); red-and-gold Aṅga royal garments in later scenes [changed 21 Dec: the garments are DESIGN; crown and ornaments are star *1425, not shown]. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
+```
+
+### `X_CITIZEN` — extras
+Trailer: TRL01S02-06
+```text
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: men, women and children of an Iron-Age town, hand-loom cotton, bare feet; six varied individuals, full body.
 ```
 
 ### `LOC_RANGABHUMI` — location plate

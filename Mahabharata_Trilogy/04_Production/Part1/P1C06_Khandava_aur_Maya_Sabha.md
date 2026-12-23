@@ -1,4 +1,4 @@
-# P1C06 · खांडव और मय-सभा — भाग १, अध्याय ६ (≈142:55 – 172:55)
+# P1C06 · खांडव और मय-सभा — भाग १, अध्याय ६ (≈133:00 – 163:00)
 **Logline:** Ek brāhmaṇ bhojan maangta hai aur kehta hai "mujhe Pāvak jaano"; Varuṇa Gāṇḍīva deta hai, aur Khāṇḍava jalta hai; usi aag se ek asur-shilpi bachta hai jo aisi sabha banata hai jismein paani farsh lagta hai aur farsh paani — aur usi sabha mein ek raja ka apmaan ek aisi aag jalata hai jo Khāṇḍava se bhi badi hogi.
 **Chapter hook (end):** Yudhiṣṭhira: *"ललकारा जाकर, मैं कभी नहीं लौटता: यही मेरा ठहराया हुआ, सनातन व्रत है।"* (2.52.16) — aur subah, hazaar khambhon waali sabha ka darwaaza; ek bheri.
 

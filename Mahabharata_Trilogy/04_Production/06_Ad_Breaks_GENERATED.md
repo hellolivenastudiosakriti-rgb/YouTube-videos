@@ -1,6 +1,6 @@
 # AD BREAKS — AUTO-GENERATED from `05_Scene_Index_GENERATED.md` (`tools/ad_breaks.py`)
 
-**56 breaks in 25 chapters.** Placed by rule; the Brain strengthens any weak hook in the script pass.
+**55 breaks in 25 chapters.** Placed by rule; the Brain strengthens any weak hook in the script pass.
 
 **YouTube facts (checked 5 Dec 2026):**
 - Mid-rolls are possible only on monetized videos of 8 minutes or more. Every chapter qualifies (17:30–32:15).
@@ -30,20 +30,19 @@
 | 2 | 16:08 | P1C02S36 INT. KUNTIBHOJA'S PALACE — DAY TO DAWN: THE MANTRA | Sirf kautuhal. Aur poora aakash neeche utar aata hai. | P1C02S37 EXT. THE AŚVA RIVER — MIDNIGHT: THE BASKET |
 | 3 | 24:05 | P1C02S56 INT. THE STOREROOM OF THE POTS | Sau diye, sau ghade, aur darwaze par pehra. | P1C02S57 EXT. ŚATAŚṚṄGA — THE SON OF THE WIND |
 
-## P1C03 · विष और अंगूठा (23:35) — 2 breaks
+## P1C03 · विष और अंगूठा (19:33) — 2 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 8:05 | P1C03S06 EXT. OUTSIDE HĀSTINAPURA — THE BALL IN THE WELL | Ek garib brāhmaṇ dheere se muskurata hai — aur saare raajkumaar chup. | P1C03S07 INT. BHĪṢMA'S HALL — DROṆA'S STORY AND HIS PRICE |
-| 2 | 16:05 | P1C03S11 EXT. EKALAVYA'S CLEARING — MORNING — THE THUMB | Woh muskurata hai — aur angootha kaat deta hai. Camera khoon par nahi, Arjuna ke chehre par. | P1C03S12 EXT. TRAINING GROUND — DAWN — THE BIRD |
+| 1 | 6:05 | P1C03S23 EXT. THE FOREST EDGE — RĀMA GIVES EVERYTHING AWAY | Dhan maangne aaya tha. Der se aaya. Isliye duniya ke saare astra mil gaye. | P1C03S24 INT. DRUPADA'S HALL — "A KING'S FRIEND" |
+| 2 | 12:50 | P1C03S38 EXT. DROṆA'S SCHOOL — WHO IS BEST AT WHAT | Har ek kisi ek cheez mein sabse achha. Ek, har cheez mein. | P1C03S39 EXT. DROṆA'S SCHOOL, THE TALL TREE — DAWN: THE BIRD |
 
-## P1C04 · रंगभूमि और लाक्षागृह (27:20) — 3 breaks
+## P1C04 · रंगभूमि और लाक्षागृह (21:27) — 2 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 6:45 | P1C04S05 EXT. ARENA — CORONATION OF AṄGA |  | P1C04S06 EXT. ARENA GATE — THE FATHER |
-| 2 | 13:55 | P1C04S13 EXT. HASTINAPURA SQUARES — THE TALK | Shehar ek naam le raha hai — aur woh naam Duryodhana ka nahi. | P1C04S14 INT. DHṚTARĀṢṬRA'S CHAMBER — FATHER AND SON |
-| 3 | 20:55 | P1C04S19 INT. "ŚIVA'S HOUSE", VĀRAṆĀVATA — THE SMELL | "Naam 'Shiv', par ashiv" — deewar se aati chārbi, ghee aur lākh ki gandh. | P1C04S20 INT. THE LAC HOUSE — NIGHT — VIDURA'S DIGGER |
+| 1 | 7:02 | P1C04S11 EXT. AHICCHATRĀ — THE CAPTURE AND THE HALF | Guru ka badla — Drupada ke apne hi shabdon mein. | P1C04S12 INT. KĀMPILYA — DRUPADA ALONE |
+| 2 | 15:02 | P1C04S19 INT. "ŚIVA'S HOUSE", VĀRAṆĀVATA — THE SMELL | "Naam 'Shiv', par ashiv" — deewar se aati chārbi, ghee aur lākh ki gandh. | P1C04S20 INT. THE LAC HOUSE — NIGHT — VIDURA'S DIGGER |
 
 ## P1C05 · अग्निकन्या (43:00) — 5 breaks
 

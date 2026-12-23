@@ -16,9 +16,9 @@
 ## कैप्टन के लिए
 
 **Yeh kya hai:** Kṛpa ke janm se Droṇa ke guru banne tak. 5 minute, chhe hisse:
-1. **Kṛpa (0:53:00):** parchhaai-kathputli (inlay), lagbhag 15 second. Śaradvat, jo baanon ke saath janme. Apsaras Jālapadī ek hi vastra mein; dhanush-baan haath se girte hain. Sarkandon ka jhurmut; judwaan. Śaṃtanu ka sainik unhe dhoondhta hai. Śaṃtanu: "मेरे बच्चे" (1.120.16). Kṛpā (daya) se paale, isliye naam Kṛpa aur Kṛpī (1.120.18). Phir asli Kṛpa (KRP_A) raajkumaaron ko dhanurved sikhaate hain (1.120.21). Bhīṣma ko isse bada guru chahiye (1.121.1–2).
-2. **Droṇa (0:53:30):** inlay mein janm: Bharadvāja, Ghṛtācī, hawa, droṇ-kalash (1.121.3–5). Āgneya astra haath se haath (1.121.6–7). Phir live: Droṇa aur Drupada bachpan mein saath khelte aur padhte hain (1.121.9). Drupada raja banta hai (1.121.10). Droṇa ka vivaah Kṛpī se. Aśvatthāman janmte hi ghode ki tarah hinhinaata hai. Aakaashvaani: "…यह बालक अश्वत्थामा नाम से जाना जाएगा" (1.121.13–14).
-3. **Rāma Jāmadagnya (0:54:15):** Rāma sab kuch daan kar chuke hain. Droṇa: "धन की इच्छा से आया हूँ"; Rāma: "अब बस यह शरीर बचा है… और मेरे अस्त्र। चुनो"; Droṇa: "सारे अस्त्र… रहस्य सहित"; Rāma: "ऐसा ही हो" (1.121.17–22).
+1. **Kṛpa (0:53:00):** parchhaai-kathputli (inlay), lagbhag 16 second. Śaradvat, jo baanon ke saath janme. Apsaras Jālapadī ek hi vastra mein; dhanush-baan haath se girte hain. Sarkandon ka jhurmut; judwaan. Śaṃtanu ka sainik unhe dhoondhta hai. Śaṃtanu: "मेरे बच्चे" (1.120.16). Kṛpā (daya) se paale, isliye naam Kṛpa aur Kṛpī (1.120.18). Phir asli Kṛpa (KRP_A) raajkumaaron ko dhanurved sikhaate hain (1.120.21). Bhīṣma ko isse bada guru chahiye (1.121.1–2).
+2. **Droṇa (0:53:35):** inlay mein janm: Bharadvāja, Ghṛtācī, hawa, droṇ-kalash (1.121.3–5). Āgneya astra haath se haath (1.121.6–7). Phir live: Droṇa aur Drupada bachpan mein saath khelte aur padhte hain (1.121.9). Drupada raja banta hai (1.121.10). Droṇa ka vivaah Kṛpī se. Aśvatthāman janmte hi ghode ki tarah hinhinaata hai. Aakaashvaani: "…यह बालक अश्वत्थामा नाम से जाना जाएगा" (1.121.13–14).
+3. **Rāma Jāmadagnya (0:54:20):** Rāma sab kuch daan kar chuke hain. Droṇa: "धन की इच्छा से आया हूँ"; Rāma: "अब बस यह शरीर बचा है… और मेरे अस्त्र। चुनो"; Droṇa: "सारे अस्त्र… रहस्य सहित"; Rāma: "ऐसा ही हो" (1.121.17–22).
 4. **Apmaan (HOOK@55):** Droṇa: "मुझे अपना सखा जानो" (1.122.1). Drupada hansta hai (1.122.34) aur kehta hai: "…मित्रता और विवाह, बराबर धन और बराबर कुल वालों में होते हैं… जो राजा नहीं, वह राजा का सखा नहीं" (1.122.2–9). Droṇa ek pal sochta hai, krodh se bhara, aur chala jaata hai (1.122.10–11).
 5. **Kuaan (HOOK@57):** Hāstinapura ke bahar raajkumaar khel rahe hain; vīṭā kuen mein gir jaati hai (1.122.12–13). Droṇa dheere se muskurata hai: "धिक्कार है तुम्हारे क्षत्रिय-बल को…"; seenkon ki zanjeer; vīṭā upar (1.122.14–18). Raajkumaar: "आप कौन हैं?"; Droṇa: "भीष्म को बताओ…" (1.122.19–20).
 6. **Guru (0:57:10):** Bhīṣma pehchaan lete hain: "यही उचित गुरु है" (mann mein, 1.122.22). Droṇa batata hai, aur pehli baar Drupada ki shapath sunaai deti hai: "राज्य तुम्हारे भोग के लिए होगा, सखा… सत्य की शपथ" (1.122.29–30). "क्रोध से भरा मैं… कुरुओं के पास आया हूँ" (1.122.38). Bhīṣma shishya saumpte hain (1.122.39–40). Akele mein Droṇa: "मेरे हृदय में एक कार्य घूमता रहता है…" (1.122.42). Kaurav chup; Arjuna vachan deta hai, bina shabd (1.122.43). Droṇa uska sir baar-baar soonghta hai, gale lagata hai, khushi se rota hai (1.122.44).
@@ -45,7 +45,7 @@
 3. `DRU_A`: umr 14–18.
 4. Naye sets: `LOC_HASTINAPURA_OUTSKIRTS` (shehar ke bahar ka kuaan, Location Bible mein) aur `LOC_AHICCHATRA` (uttar Pāñcāla; A14 se Location Bible mein). `LOC_PALACE_GROUNDS` se "sookha kuaan" hataya.
 5. Cards AD-15-06 se 12: saari Lines aur Narration (CE), saare stars (*1324–*1381), App. 74–75, Ganguli ki galtiyan. AD-15-12 ka "Arjuna promises" ab saaf hai: shabd nahi.
-6. Production `P1C03` S06–S07: CE ke bahar ki cheezein hatayi (section 8).
+6. Production `P1C03` S06–S07: CE ke bahar ki cheezein hatayi (section 8). Yeh purane number hain; 23 Dec se A11 `P1C03` S16–S29 mein hai.
 
 **Bhavyata (Captain ka faisla: "raja maharaja, Bāhubali style"; sab [DESIGN] ya [BRIDGE] mein, CE ki ghatna mein kuch nahi joda):**
 - Kṛpa ki kathputli: amber aur neel roshni; sarkandon mein do roshniyaan.
@@ -64,18 +64,18 @@
 | On screen | ID and look | CE marker |
 |---|---|---|
 | Vaiśaṃpāyana (voice only) | `CH_VAISHAMPAYANA` | Narrates 1.120.21; 1.121.2, 4–5 |
-| **Inlay A11.1:** Śaradvat Gautama | NEW `CH_SHARADVAT`, in `STY_INLAY` | Born with arrows (1.120.2); holds bow and arrows (1.120.7) |
+| **Inlay A11.1:** Śaradvat Gautama | `CH_SHARADVAT` (inlay figure only), in `STY_INLAY` | Born with arrows (1.120.2); holds bow and arrows (1.120.7) |
 | **Inlay A11.1:** Indra | `CH_INDRA`, in `STY_INLAY` (a shadow) | Sends Jālapadī (1.120.6) |
-| **Inlay A11.1:** Jālapadī | NEW `CH_JALAPADI`, in `STY_INLAY` | A divine maiden, in a single garment (1.120.6, 8) |
+| **Inlay A11.1:** Jālapadī | `CH_JALAPADI` (inlay figure only), in `STY_INLAY` | A divine maiden, in a single garment (1.120.6, 8) |
 | **Inlay A11.1:** the twins | `X_NEWBORN`, in `STY_INLAY` | A boy and a girl (1.120.13) |
 | **Inlay A11.1:** the soldier | `X_SOLDIER_KURU`, in `STY_INLAY` | A soldier (*senācara*) of Śaṃtanu's hunt (1.120.14) |
 | **Inlay A11.1:** Śaṃtanu | `CH_SHANTANU` (shadow figure from SHN_B), in `STY_INLAY` | "My children" (1.120.16) |
 | Kṛpa | `CH_KRIPA`, look KRP_A | A great teacher (1.120.20–21) |
 | The pupils | YUD_A, BHM_A, ARJ_A, NAK_A, SAH_A, DUR_A, `X_KAURAVA_BOYS`; Vṛṣṇi boys and princes of many lands [DESIGN: their dress] | 1.120.21 |
 | Bhīṣma | `CH_BHISHMA`, look BHS_C | Seeks a teacher (1.121.1); knows Droṇa (1.122.22); gives him the pupils (1.122.39–40) |
-| **Inlay A11.2:** Bharadvāja | NEW `CH_BHARADVAJA`, in `STY_INLAY` | At the havirdhāna (1.121.3) |
-| **Inlay A11.2:** Ghṛtācī | NEW `CH_GHRITACHI`, in `STY_INLAY` | The apsaras, just bathed (1.121.3) |
-| **Inlay A11.2:** Agniveśya | NEW `CH_AGNIVESHYA`, in `STY_INLAY` | Passes on the Āgneya weapon (1.121.6–7) |
+| **Inlay A11.2:** Bharadvāja | `CH_BHARADVAJA` (inlay figure only), in `STY_INLAY` | At the havirdhāna (1.121.3) |
+| **Inlay A11.2:** Ghṛtācī | `CH_GHRITACHI` (inlay figure only), in `STY_INLAY` | The apsaras, just bathed (1.121.3) |
+| **Inlay A11.2:** Agniveśya | `CH_AGNIVESHYA` (inlay figure only), in `STY_INLAY` | Passes on the Āgneya weapon (1.121.6–7) |
 | **Inlay A11.2:** Droṇa as a child | `CH_DRONA` (a small shadow figure), in `STY_INLAY` [DESIGN] | Studies the Vedas (1.121.5); receives the Āgneya (1.121.7) |
 | Droṇa, young | `CH_DRONA`, look DRO_A (changed 21 Dec) | Plays and studies with Drupada (1.121.9); a matted-haired brahmacārin at Agniveśya's (1.122.25) |
 | Drupada, young | `CH_DRUPADA`, look DRU_A (age changed 21 Dec) | Pṛṣata's son (1.121.8); the oath (1.122.29–30) |
@@ -83,7 +83,7 @@
 | Kṛpī | `CH_KRIPI`, look KPI_A | Devoted to the agnihotra, dharma and self-control (1.121.12) |
 | Aśvatthāman, newborn | `X_NEWBORN` | Neighs at birth (1.121.13) |
 | The voice from the sky | voice only (`SFX_SKY_VOICE_BED`) | "An unseen being standing in the sky" (1.121.13) |
-| Rāma Jāmadagnya | `CH_PARASHURAMA`, look PRM_A (its PARTS in the Look Bible are P2,P3; P1 goes in when a P1 production scene uses it) | Gives away all he has (1.121.16–20) |
+| Rāma Jāmadagnya | `CH_PARASHURAMA`, look PRM_A (first seen here, in P1C03) | Gives away all he has (1.121.16–20) |
 | Brāhmaṇas at Rāma's giving | `X_BRAHMIN` | 1.121.16, 18 |
 | Drupada, king | `CH_DRUPADA`, look DRU_B | King of the northern Pañcālas (1.121.10) |
 | Drupada's courtiers | `X_COURTIER` [DESIGN: Pāñcāla dress; the CE names no one else present] | — |
@@ -155,7 +155,7 @@ VAIŚAṂPĀYANA (V.O.) [CE 1.121.2]:
 
 ### A11.2 · द्रोण
 
-`[AD-15-07] [CE 1.121.3–15] STY_INLAY · LOC_TAPOVANA → EXT. LOC_TAPOVANA (BHARADVĀJA'S HERMITAGE) — DAY · 0:53:30`
+`[AD-15-07] [CE 1.121.3–15] STY_INLAY · LOC_TAPOVANA → EXT. LOC_TAPOVANA (BHARADVĀJA'S HERMITAGE) — DAY · 0:53:35`
 
 ACTION [BRIDGE]: फिर से दीये की लौ, फिर से परदा (STY_INLAY)।
 
@@ -193,7 +193,7 @@ ACTION [CE 1.121.15]: द्रोण शिशु को देखते है
 
 ### A11.3 · राम
 
-`[AD-15-08] [CE 1.121.16–23] EXT. LOC_TAPOVANA, THE FOREST EDGE [DESIGN] — DAY · 0:54:15`
+`[AD-15-08] [CE 1.121.16–23] EXT. LOC_TAPOVANA, THE FOREST EDGE [DESIGN] — DAY · 0:54:20`
 
 MUSIC: एक गहरा, अकेला स्वर [DESIGN]।
 
@@ -209,7 +209,9 @@ DROṆA (DRO_B) [CE 1.121.17]:
 ACTION [BRIDGE]: राम रुकते हैं। मुड़ते हैं।
 
 RĀMA (PRM_A) [CE 1.121.18–20]:
-"सोना, और जो भी धन था… सब मैंने ब्राह्मणों को दे दिया, तपोधन। समुद्र तक फैली यह पूरी पृथ्वी… कश्यप को दे दी। अब बस यह शरीर बचा है… और मेरे बहुमूल्य अस्त्र… चुनो, द्रोण, क्या दूँ? जल्दी बोलो।"
+"सोना, और जो भी धन था… सब मैंने ब्राह्मणों को दे दिया, तपोधन।
+समुद्र तक फैली यह पूरी पृथ्वी… कश्यप को दे दी। अब बस यह शरीर बचा है… और मेरे बहुमूल्य अस्त्र…
+चुनो, द्रोण, क्या दूँ? जल्दी बोलो।"
 
 DROṆA (DRO_B) [CE 1.121.21]:
 "मुझे सारे अस्त्र दीजिए, भार्गव… लौटाने की विधि सहित… प्रयोग और रहस्य सहित… बिना कुछ बचाए।"
@@ -223,7 +225,7 @@ ACTION [CE 1.121.23]: अस्त्रों में निपुण द्�
 
 ### A11.4 · अपमान
 
-`[AD-15-09] [CE 1.122.1–11; 1.122.34] INT. LOC_AHICCHATRA, DRUPADA'S HALL — DAY · 0:55:00`
+`[AD-15-09] [CE 1.122.1–11; 1.122.34] INT. LOC_AHICCHATRA, DRUPADA'S HALL — DAY · 0:55:05`
 
 **⏱ 0:55 · HOOK · इंटेंसिटी 7**
 
@@ -241,7 +243,11 @@ DROṆA (DRO_B) [CE 1.122.1]:
 ACTION [CE 1.122.34]: द्रुपद हँसते हैं, ऐसे, जैसे सामने कोई हो ही नहीं।
 
 DRUPADA (DRU_B) [CE 1.122.2–9]:
-"तुम्हारी यह बुद्धि कच्ची है, ब्राह्मण… कि तुम मुझसे यों ढिठाई से कहते हो, 'मैं तुम्हारा सखा हूँ'। ऊँचे राजाओं की, ऐसे लोगों से कभी मित्रता नहीं होती, मूर्ख… जो श्री से हीन हों, धन से गिरे हुए। …मित्रताएँ भी, समय के साथ, जीर्ण हो जाती हैं। …दरिद्र, धनवान का सखा नहीं होता… न कायर, शूर का। …मित्रता और विवाह, बराबर धन और बराबर कुल वालों में होते हैं। …जो राजा नहीं, वह राजा का सखा नहीं। पुरानी मित्रता क्यों चाहते हो?"
+"तुम्हारी यह बुद्धि कच्ची है, ब्राह्मण… कि तुम मुझसे यों ढिठाई से कहते हो, 'मैं तुम्हारा सखा हूँ'।
+ऊँचे राजाओं की, ऐसे लोगों से कभी मित्रता नहीं होती, मूर्ख… जो श्री से हीन हों, धन से गिरे हुए।
+…मित्रताएँ भी, समय के साथ, जीर्ण हो जाती हैं। …दरिद्र, धनवान का सखा नहीं होता… न कायर, शूर का।
+…मित्रता और विवाह, बराबर धन और बराबर कुल वालों में होते हैं। …जो राजा नहीं, वह राजा का सखा नहीं।
+पुरानी मित्रता क्यों चाहते हो?"
 
 ACTION [BRIDGE]: सन्नाटा। संगीत नहीं। केवल द्रोण की साँस।
 
@@ -253,7 +259,7 @@ ACTION [BRIDGE]: सभागृह के भारी द्वार उन�
 
 ### A11.5 · कुआँ
 
-`[AD-15-10] [CE 1.122.11–20] EXT. LOC_HASTINAPURA_OUTSKIRTS — DAY · 0:55:55`
+`[AD-15-10] [CE 1.122.11–20] EXT. LOC_HASTINAPURA_OUTSKIRTS — DAY · 0:56:00`
 
 **⏱ 0:56 · इंटेंसिटी 5**
 
@@ -268,7 +274,8 @@ ACTION [CE 1.122.14]: कुएँ की मुंडेर पर एक प�
 NAME CARD: **द्रोण · भारद्वाज**
 
 DROṆA (DRO_B, कोमल मुस्कान के साथ) [CE 1.122.15]:
-"धिक्कार है तुम्हारे क्षत्रिय-बल को… धिक्कार है तुम्हारी इस अस्त्र-विद्या को! भरत के वंश में जन्मे हो… और एक वीटा नहीं निकाल पाते!"
+"धिक्कार है तुम्हारे क्षत्रिय-बल को… धिक्कार है तुम्हारी इस अस्त्र-विद्या को!
+भरत के वंश में जन्मे हो… और एक वीटा नहीं निकाल पाते!"
 
 MUSIC: `MUS_P1C03_D`, एक अकेला तार।
 
@@ -277,7 +284,8 @@ ACTION [CE 1.122.16]: वे सींकों की एक मुट्ठी
 **⏱ 0:57 · HOOK · इंटेंसिटी 6**
 
 DROṆA (DRO_B) [CE 1.122.16–17]:
-"यह मुट्ठी भर सींकें… अस्त्र से अभिमंत्रित। इनका बल देखो… जो किसी और में नहीं। एक सींक से मैं वीटा को बेधूँगा… उस सींक को दूसरी से… उसे एक और से… और जुड़कर, ये वीटा को पकड़ लेंगी।"
+"यह मुट्ठी भर सींकें… अस्त्र से अभिमंत्रित। इनका बल देखो… जो किसी और में नहीं।
+एक सींक से मैं वीटा को बेधूँगा… उस सींक को दूसरी से… उसे एक और से… और जुड़कर, ये वीटा को पकड़ लेंगी।"
 
 ACTION [CE 1.122.17]: पहली सींक कुएँ में उतरती है और वीटा में धँस जाती है। दूसरी, पहली के सिरे में। तीसरी, दूसरी में। सींक पर सींक, एक लंबी डंडी बनती हुई, धूप में चमकती [DESIGN: slow motion]।
 

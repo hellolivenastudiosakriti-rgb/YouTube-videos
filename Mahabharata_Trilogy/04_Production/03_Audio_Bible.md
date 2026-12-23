@@ -607,6 +607,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | VOX_U63 | Māṇḍavya (puppet inlay) | a voice unused for years, dry and final (1.101.23–26) | Natural · 0.85 · 0.25 |
 | VOX_U64 | Kausalyā (Ambālikā, old) | an old queen's cracked cry (1.118.23) | Natural · 0.85 · 0.35 |
 | VOX_U65 | Pāṇḍu | a young king's warm, open baritone; after the curse quieter, lower, never bitter (1.109–1.114) | Natural · 0.85 · 0.3 |
+| VOX_U66 | Ambikā (old) | an old queen's low, tired, steady voice; only "so be it" (1.119.11) | Natural · 0.85 · 0.25 |
 | VOX_CROWD | Crowd lines ("धिक्!", "भीष्म!", "अर्जुन!") | build from 12 different utility voices, each line generated 3× with slight variation, layered and panned | — |
 
 ---

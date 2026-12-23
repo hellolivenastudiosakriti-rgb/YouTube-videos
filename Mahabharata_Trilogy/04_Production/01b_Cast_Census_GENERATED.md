@@ -5,15 +5,15 @@ Source: `01_Cast_and_Look_Bible.md` · generator: `tools/mbx.py census`
 
 | | भाग १ | भाग २ | भाग ३ | **पूरी त्रयी (unique)** |
 |---|---|---|---|---|
-| Named characters / beings (on screen) | 98 | 77 | 77 | **160** |
-| …of which speaking (own voice ID) | 74 | 53 | 41 | **108** |
-| Looks (age + costume states) | 154 | 111 | 99 | **294** |
-| **Reference sheets to make** (group sheet = 1) | 145 | 103 | 93 | **272** |
+| Named characters / beings (on screen) | 99 | 77 | 77 | **160** |
+| …of which speaking (own voice ID) | 76 | 53 | 41 | **109** |
+| Looks (age + costume states) | 155 | 111 | 99 | **294** |
+| **Reference sheets to make** (group sheet = 1) | 146 | 103 | 93 | **272** |
 | VFX design boards (no face sheet) | 2 | 2 | 0 | **3** |
 | Extras crowd-type sheets | 33 | 23 | 20 | **46** |
 | Creature / animal / emblem sheets | 23 | 12 | 18 | **37** |
 | Tier T1 characters | 18 | 18 | 18 | **18** |
-| Tier T2 characters | 35 | 30 | 33 | **52** |
+| Tier T2 characters | 36 | 30 | 33 | **52** |
 | Tier T3 characters | 45 | 29 | 26 | **90** |
 
 **Grand total reference images (characters + extras + creatures): 355** (+ 3 VFX design boards).
@@ -22,15 +22,15 @@ Source: `01_Cast_and_Look_Bible.md` · generator: `tools/mbx.py census`
 
 | Part | New character sheets | Carried over from earlier parts |
 |---|---|---|
-| भाग १ — प्रतिज्ञा और सभा | **145** | 0 |
-| भाग २ — वन और शंख | **77** | 26 |
+| भाग १ — प्रतिज्ञा और सभा | **146** | 0 |
+| भाग २ — वन और शंख | **76** | 27 |
 | भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | **50** | 43 |
 
 Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supporting (full sheet) · **T3** cameo (single sheet or group sheet).
 
 ## 3. Part-wise cast list (CHAR → looks used in that part)
 
-### भाग १ — प्रतिज्ञा और सभा — 98 characters · 154 looks · 145 sheets
+### भाग १ — प्रतिज्ञा और सभा — 99 characters · 155 looks · 146 sheets
 
 | Tier | CHAR | नाम | Looks in this part | Voice |
 |---|---|---|---|---|
@@ -86,6 +86,7 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T2 | `CH_GHATOTKACHA` | घटोत्कच | `GHT_A` | VOX_54 |
 | T2 | `CH_INDRA` | इंद्र | `IND_B` | VOX_44 |
 | T2 | `CH_DHARMA` | धर्म | `DHA_C` | VOX_48 |
+| T2 | `CH_PARASHURAMA` | परशुराम | `PRM_A` | VOX_51 |
 | T2 | `CH_BHAGADATTA` | भगदत्त | `BGD_B` | VOX_70 |
 | T3 | `CH_BAHLIKA` | बाह्लीक | `BAH_A` | — |
 | T3 | `CH_SOMADATTA` | सोमदत्त | `SMD_A` | — |
@@ -99,7 +100,7 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T3 | `CH_MINISTER_OLD` | वृद्ध अमात्य | `MIN_A` | — |
 | T3 | `CH_CHITRANGADA_KURU` | चित्रांगद (कुरु-राजा) | `CKR_A` | — |
 | T3 | `CH_GANDHARVA_CHITRANGADA` | चित्रांगद (गंधर्व) | `GCH_A` | — |
-| T3 | `CH_AMBIKA` | अंबिका | `AMK_A` · `AMK_B` | — |
+| T3 | `CH_AMBIKA` | अंबिका | `AMK_A` · `AMK_B` | VOX_U66 |
 | T3 | `CH_AMBALIKA` | अंबालिका | `AML_A` · `AML_B` | VOX_U64 |
 | T3 | `CH_SHALVA` | शाल्व | `SLV_A` | VOX_U05 |
 | T3 | `CH_VICHITRAVIRYA` | विचित्रवीर्य | `VCV_A` · `VCV_Y` | — |
@@ -2076,7 +2077,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 
 <details><summary><b>CH_PARASHURAMA</b> — परशुराम (T2, 1 looks)</summary>
 
-**PRM_A · — · age ancient · P2, P3**
+**PRM_A · — · age ancient · P1, P2, P3**
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: ancient massive warrior-ascetic, white matted hair, fierce eyes, axe; black deerskin, axe, bow, ash. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.

@@ -102,8 +102,8 @@ MBH/
 |---|---|---|---|---|
 | P1 | C01 | प्रतिज्ञा | 17:00 | Śaṃtanu ka var: mrityu uski apni ichchha se (1.94.94); title |
 | P1 | C02 | टूटता वंश | 32:00 | Satyavatī van mein; mahal ki chhat se baalak Duryodhana Pāṇḍavon ko dekhta hai |
-| P1 | C03 | विष और अंगूठा | 23:35 | Rangabhūmi mein Karṇa ka pravesh — "Pārtha!" → black |
-| P1 | C04 | रंगभूमि और लाक्षागृह | 27:20 | Hastinapura shok mein; Vidura ki aankh; jungle mein do laal aankhein khulti hain |
+| P1 | C03 | विष और अंगूठा | 19:33 | Rangabhūmi mein Karṇa ka pravesh — "Pārtha!" → black |
+| P1 | C04 | रंगभूमि और लाक्षागृह | 21:27 | Hastinapura shok mein; Vidura ki aankh; jungle mein do laal aankhein khulti hain |
 | P1 | C05 | अग्निकन्या | 43:00 | Yamunā tat par aag jaisa brāhmaṇ: "mujhe bhojan do… yah Khāṇḍava" |
 | P1 | C06 | खांडव और मय-सभा | 30:00 | "Sabhā mein lalkāra gaya to main kabhi peechhe nahi hat-ta" + bheri |
 | P1 | C07 | द्यूत | 32:00 | khaali sabhā, deepak bujhta hai, door ek shankh |
