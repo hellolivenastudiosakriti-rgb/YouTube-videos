@@ -26,7 +26,7 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | VED_A | CH_VEDA | The pupil Veda (1.3.79) | ~17 → 30 | broad shoulders, silent, "like an ox in the yoke" (1.3.81) | S02 |
 | VED_B | CH_VEDA | The teacher Veda (1.3.83) | ~50 | the same broad shoulders, kind tired eyes, greying beard, white cotton [DESIGN] | S02 |
 | VDW_A | CH_VEDA_WIFE | Veda's wife (1.3.98) | ~40 | proud, quick, white cotton with a red border; ears bare until the last scene [DESIGN] | S02 |
-| UTT_A | CH_UTTANKA | Uttaṅka, Veda's pupil | ~22 | upright, tense, thin beard, white cotton and antelope skin, a small bundle [DESIGN] | S02, S06 |
+| UTT_A | CH_UTTANKA | Uttaṅka, Veda's pupil | ~22 | upright, tense, thin beard, white cotton and antelope skin, a small bundle [DESIGN] | S02, S06, S07 |
 | PSY_A | CH_PAUSHYA | King Pauṣya (1.3.85) | ~45 | heavy, courteous, gold armlets, cream silk [DESIGN] | S02 |
 | PSW_A | CH_PAUSHYA_QUEEN | His queen, whom the impure cannot see (1.3.112) | ~35 | still, clear face, deep green silk, two heavy round gold earrings [DESIGN; the earrings are CE, their form is not] | S02 |
 | TAK_A | CH_TAKSHAKA | Takṣaka as a naked mendicant, "now seen, now unseen" (1.3.136) | — | only a tall shape in heat-haze and dust; no detail is ever visible | S02 |
@@ -53,7 +53,7 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | KDR_A | CH_KADRU | Kadrū, mother of the nāgas (1.14.5–8) | ageless, ~30 | sharp beautiful face, black silk with a silver sheen like scales, silver snakes as armlets, quick hands [DESIGN] | S04, S05, S06 |
 | VNT_A | CH_VINATA | Vinatā, mother of Aruṇa and Garuḍa (1.14.5–8) | ageless, ~28 | open soft face, saffron and white, feathers of gold in her hair; as a slave (S05) undyed cotton and no gold [DESIGN] | S04, S05 |
 | ARU_A | CH_ARUNA | Aruṇa, formed only in the upper half (1.14.16) | ageless youth | a red-gold young man from the waist up; below, only red light that thins into nothing | S04, S05 |
-| NRY_A | CH_NARAYANA | Nārāyaṇa, Viṣṇu (1.15.11) | ageless | the film's Kṛṣṇa face, older than time and very still, deep blue-dark skin, yellow silk, later the Kaustubha on his breast (1.16.35) [DESIGN] | S04, S05, S08 |
+| NRY_A | CH_NARAYANA | Nārāyaṇa, Viṣṇu (1.15.11) | ageless | the film's Kṛṣṇa face, older than time and very still, deep blue-dark skin, yellow silk, later the Kaustubha on his breast (1.16.35) [DESIGN] | S04, S05, S08, S07 |
 | NRY_B | CH_NARAYANA | The wondrous woman's form (1.16.39) | ageless | a tall still woman wrapped in moon-white silk from head to foot, only her eyes seen; no dance | S04 |
 | NRA_A | CH_NARA | Nara, with the divine bow (1.17.19, 27) | ageless | the film's Arjuna face, plain white, a diadem, a bow of light [DESIGN] | S04 |
 | SMA_A | CH_SOMA | Soma, the moon, risen from the sea (1.16.33) | ageless youth | a pale young god with cool silver light under the skin, wet hair | S04, S13 |
@@ -79,6 +79,13 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | TAK_C | CH_TAKSHAKA | Takṣaka as a brāhmaṇa past his prime (1.38.34) | ~75 | stooped, white cotton, a stick; gold-flecked eyes that do not blink [DESIGN] | S06 |
 | JAN_C | CH_JANAMEJAYA | Janamejaya as the boy king, "a child" (1.40.6) | ~8 | the same eyes as JAN_B; a diadem too big for him, white silk [DESIGN] | S06, S07 |
 | VPT_A | CH_VAPUSTAMA | Vapuṣṭamā, daughter of Suvarṇavarman of Kāśi (1.40.8) | ~20 | red Kāśi silk, light gold, a smile that comes slowly [DESIGN] | S06 |
+| STH_A | CH_STHAPATI | The master builder, a sūta who knows building and the old lore (1.47.14–15) | ~65 | broad hands, white cotton, chalk on his fingers, a measuring cord round his neck [DESIGN] | S07 |
+| LHT_A | CH_LOHITAKSHA | Lohitākṣa, the sūta who knows the purāṇa (1.51.6) | ~60 | red-brown eyes, as the name says, white beard, a string of palm-leaf ties at his belt [DESIGN] | S07 |
+| CBH_A | CH_CANDABHARGAVA | Caṇḍabhārgava, the hotṛ, of Cyavana's line (1.48.5) | ~55 | black robe, eyes red from smoke, a long ladle, a face that is rarely pleased (1.51.3) | S07 |
+| VSU_A | CH_VASU_UPARICARA | Vasu Uparicara, king of Cedi (1.57.1) | ~40 | bow laid aside, calm wide face, white and gold, the garland of lotuses that never wither (1.57.15) | S07 |
+| GRK_A | CH_GIRIKA | Girikā, daughter of the mountain and the river (1.57.35) | ~20 | grey-green silk, river pearls, very still eyes [DESIGN] | S07 |
+| ADR_A | CH_ADRIKA | Adrikā, the apsaras cursed to be a fish (1.57.47) | ageless | freed: silver silk that moves like fins, light on wet hair [DESIGN] | S07 |
+| MHI_A | CH_PRITHVI | The Earth, "sick with her load" (1.58.37) | ageless | tall, wheat-brown skin, green silk, cracked feet, the walk of a great elephant (1.58.11) [DESIGN] | S07 |
 
 ## 3. New places
 
@@ -107,9 +114,12 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | LOC_KASHYAPA_SACRIFICE | Kaśyapa's sacrifice for a son (1.27.5) | an open sacrificial ground of the first age, hills of firewood, a path with one cow's hoof-print full of water | S05 |
 | LOC_SHESHA_TAPAS | Śeṣa's places of tapas (1.32.3–4) | five skies over one seated figure: Gandhamādana, Badarī, Gokarṇa, the Puṣkara forest, the slopes of Himavat | S06 |
 | LOC_VASUKI_PALACE | Vāsuki's house (1.33; 1.43.3–6; 1.44) | under clear water, green-gold light, pillars like coils, a bright bedchamber with one west window of light [DESIGN] | S06, S07 |
-| LOC_SHAMIKA_PASTURE | The cattle-run where Śamīka sits (1.36.15) | short grass inside a deep forest, cows and calves, one bare tree-stump [DESIGN] | S06 |
+| LOC_SHAMIKA_PASTURE | The cattle-run where Śamīka sits (1.36.15) | short grass inside a deep forest, cows and calves, one bare tree-stump [DESIGN] | S06, S07 |
 | LOC_ONE_PILLAR_PALACE | The palace on one pillar (1.38.28–30) | a single round room high on one stone column, a narrow stair, guards, healers and mantra-knowers on every step | S06, S07 |
 | LOC_BANYAN_ROAD | The road to Hastināpura, with a great banyan (1.38.34; 1.39.2) | a white dusty road at noon, one huge banyan, no one else for miles [DESIGN] | S06, S07 |
+| LOC_CEDI | Vasu's land of Cedi, "the udder of the earth" (1.57.7–9) | gold fields, fat cattle, a lodge of tapas under trees; above it a palace of crystal hanging in the air | S07 |
+| LOC_SHUKTIMATI | The river Śuktimatī below Vasu's city, and mount Kolāhala (1.57.32) | a clear quick river; a dark mountain that leans over it; one cleft the shape of a foot | S07 |
+| LOC_LINEAGE_TREE | The tree of births (1.59–1.60) | one huge tree made only of lamps on a dark ground; a branch lights at each name; animals and birds settle on it as light [DESIGN] | S07 |
 
 ## 4. New extras and creatures
 
@@ -135,6 +145,8 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | CR_KACCHAPA_VIBHAVASU | Vibhāvasu as a tortoise, ten yojanas round (1.25.24): a hill with a fist of a head | S05 |
 | CR_ROHINA_TREE | The huge old rohiṇa tree that speaks (1.25.31): a face only when the bark moves | S05 |
 | CR_AMRITA_SERPENTS | The two serpents under the wheel (1.29.5–7): fire-coloured, lightning tongues, lidless eyes whose look burns to ash | S05 |
+| X_WOODGATHERER | The man up the banyan, looking for dry branches (1.46.29): ~35, thin, a cloth round his head, an axe at his back | S07 |
+| CR_HAWKS_VASU | The two hawks of Vasu's forest (1.57.42–46): one brown and quick, one larger and pale | S07 |
 
 ## 5. The episodes
 
@@ -148,3 +160,4 @@ Built from `src/` by `tools/build_series.py`. The verse range is every verse of 
 | S04 | अमृत | 1.13–1.19 | 24:40 |
 | S05 | गरुड | 1.20–1.30 | 29:15 |
 | S06 | परीक्षित | 1.31–1.44 | 46:20 |
+| S07 | सर्पसत्र | 1.45–1.53, 1.55, 1.57.1–54, 1.57.76–106, 1.58–1.61 | 63:40 |
