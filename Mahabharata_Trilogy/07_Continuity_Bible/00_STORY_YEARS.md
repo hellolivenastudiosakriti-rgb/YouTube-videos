@@ -282,7 +282,7 @@ Leave these open. Never "solve" one on screen.
 
 | Knot | CE | What we do |
 |---|---|---|
-| Arjuna's years away: the summary says one year and one month; the full telling says twelve years | 1.55.32 against 1.204.28; 1.205.30 | The full telling. The summary line is never spoken |
+| Arjuna's years away: the summary says one year and one month; Kṛpa says five years of brahmacarya; the full telling says twelve years | 1.55.32 and 4.44.6 against 1.204.28; 1.205.30 | The full telling. The two other numbers are never spoken |
 | "Many years" at Indraprastha come before the conquests in the summary | 1.55.26–32 | No number on screen |
 | The son of Rukmiṇī and Sāmba are named among the Vṛṣṇis at the svayaṃvara, when Kṛṣṇa himself is about twenty | 1.177.16 | Not shown and not named in A21. They are grown men from Raivataka (1.211.9) on |
 | Kṛpa and Kṛpī are found by Śaṃtanu, two generations before they should be | 1.120.13–18 | No age spoken; their looks are only what they appear |

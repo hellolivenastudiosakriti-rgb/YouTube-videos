@@ -59,7 +59,7 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | the ruru deerskins | 2.68.1; 2.70.11 | the five | the same five skins for the first months of the forest |
 | Dhaumya's kuśa | 2.71.21 | Dhaumya | pointed to the south-west |
 
-## 3. Things of Film 1B (up to B34, and the known ones after it)
+## 3. Things of Film 1B (up to B35, and the known ones after it)
 
 | PROP | FROM – TO | WHO HOLDS IT | LOCKED LOOK |
 |---|---|---|---|
@@ -115,8 +115,10 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | the bright hand-guards | 4.40.23, `P2C06S45-02` | Arjuna | leather, bright, "with the sound of a drum"; they cover the scars of the string (4.2.21) for the first time in a year |
 | the white cloth | 4.40.24, `P2C06S45-03` | Arjuna | plain, long, tied with two turns; he has no crown on this day |
 | the great conch | 4.41.7, `P2C06S46-03` | Arjuna | Devadatta (`02` §1); nobody says its name here: the CE names it at 4.61.28 |
+| Śakuni's dice pouch | 2.51.3; 4.45.22, `P2C06S50-04` | Śakuni | the same pouch as in the dice hall; in B35 his fingers only stop on it |
+| the crow on the elephant banner | 4.41.21, `P2C06S47-04` | Duryodhana's banner | it sits there while he mocks his teacher; it is gone in `P2C06S52` |
 | the map of sand | [DESIGN], `P2C06S22-02`–`S25-08` | the floor of the Kuru hall | coloured sand, clay seals for the kingdoms, white pebbles where the spies have looked; at the end two lines, both to the seal of Matsya |
-| the water-clock `PR_WATER_CLOCK` | [DESIGN], `P2C06S23-01`, `S24-10`, `S25-09` | beside the steps of the Kuru hall | a copper bowl with a pin-hole in a stone basin, a small bronze gong; comes back when Bhīṣma counts the time (4.47, B35) |
+| the water-clock `PR_WATER_CLOCK` | [DESIGN], `P2C06S23-01`, `S24-10`, `S25-09` | beside the steps of the Kuru hall | a copper bowl with a pin-hole in a stone basin, a small bronze gong; its rhythm comes back when Bhīṣma counts the time (4.47.4, `P2C06S52-01`): a water-skin that drips on a shield |
 | the five cloths | asked for in 4.35.22–23, `P2C06S35-06`; 4.61.13; 4.64.34 | Uttara; Uttarā's dolls | two white (Droṇa, Kṛpa), one bright yellow (Karṇa), two blue (Aśvatthāman, Duryodhana) |
 | the bronze vessel of blood | 4.63.47 | Draupadī | gold-bright bronze, full of water |
 

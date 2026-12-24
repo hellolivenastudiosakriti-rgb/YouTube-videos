@@ -903,6 +903,15 @@ How to read a note:
 - **The peace:** Bhīṣma makes peace among them (4.46.1–6). Droṇa: "If the forest term were not complete, Dhanaṃjaya would not show himself" (4.46.16).
 - **QUIET@167 · The count:** Bhīṣma: "For the thirteen years the excess is five months and twelve nights" (4.47.4). "They have done exactly what they promised" (4.47.5). Duryodhana: "I will not give the kingdom" (4.47.15). Bhīṣma divides the army (4.47.16–17).
 - **Not CE:** Karṇa as the one who attacks Droṇa (*0810). In the CE it is Duryodhana.
+- **Notes from the screenplay (24 Dec):**
+  - Six scenes, 4:00, 17 spoken lines, 59 pādas checked. Speech 81%: a quarrel, with a dot of gold growing in the dust behind it [BRIDGE].
+  - "Gāṇḍīva does not throw dice, no kṛta and no dvāpara" (4.45.23) answers Śakuni (2.51.3, A31) and comes back in 5.140.7–15.
+  - *Ṣaḍ rathāḥ* (4.44.21) are the same words as for the six round Abhimanyu (7.45.19): `P2C06S49-05` is locked for Film 3.
+  - Kṛpa's list is what the two films have shown; "a fire in a well" is Draupadī's image (4.18.10, B29).
+  - The narrator had already said that the thirteenth year was over (4.30.2–3).
+  - Not CE as well: Karṇa's insult to Kṛpa (App. I No. 41), the drawn swords (App. I No. 42), "not even a village" (*0859).
+  - Production: `P2C06` old S47 (1:30) becomes S47–S52 (4:00) and S53 (0:30, the salute, kept for B36); old S48–S51 are now S54–S57. `P2C06` ≈124:00 – 178:15. Part 2 is 233:15.
+- **Screenplay:** `../03_Screenplays/1B/B35_Kuru_Ka_Jhagda.md` (v1, 24 Dec).
 
 **B36 · Two arrows at the guru's feet (2:48–2:53)**
 - **HOOK@168:** the chariot's roar; the banner-top; Gāṇḍīva's sound (4.48.1–2).

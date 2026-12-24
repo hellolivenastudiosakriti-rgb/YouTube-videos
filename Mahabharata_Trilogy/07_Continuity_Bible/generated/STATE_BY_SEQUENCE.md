@@ -1765,3 +1765,18 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 **Places:**
 - `LOC_SHAMI_CREMATION`: the taking down
 - `LOC_VIRATA_PLAINS`: the north
+
+## B35 · The Kuru quarrel; the count · year 54
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_V | Bhishma · Virāṭa's plain | looks 85–90 (truly 151) |
+| KRN_E | Karna · Senāpati (war) | ~58 |
+| DUR_V | Duryodhana · On Virāṭa's plain | ~53 |
+| SHK_B | Shakuni · Saubala | ~74 |
+| DRO_D | Drona · War (85) | ~84 |
+| KRP_B | Kripa · War | looks 80 (truly 96–133) |
+| ASW_B | Ashvatthama · War | ~54 |
+
+**Places:**
+- `LOC_VIRATA_PLAINS`: the north

@@ -223,6 +223,8 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C06_Y | The ash sky (S39) | FLOW | no tune: one low bowed note that is slightly out of tune with itself, and a dry shaker like sand; stops with the wind on S39-08 | 0:50 |
 | MUS_P2C06_Z | Planets rising; whose? (S40-08 to S41-07) | FLOW | five notes, one for each bow, going up: the five string-notes of `MUS_P2C05_H` in reverse order, on glass and one deep string; the lowest, Gāṇḍīva's, stays and hums under S41-04 | 1:10 |
 | MUS_P2C06_AA | The golden banner (S46-01, 02) | FLOW | wheels as rhythm, one horn far off, then a wordless choir that opens like fire on the banner; cut off in full flight by the conch | 0:09 |
+| MUS_P2C06_AB | The dot in the dust (S47 to S51) | FLOW | one low heartbeat on a skin drum, nothing else; a hair faster in each scene; it stops dead on the shot from above (S49-05) and goes on; in S51 only every second beat | 3:00 |
+| MUS_P2C06_AC | "I will stay behind the whole army" (S52-06) | FLOW | THM_BHISHMA on low strings, one phrase, while the army opens; over it the first two notes of THM_ARJUNA from far away | 0:14 |
 | MUS_P2C07_A | Wedding at Upaplavya | FLOW | joyous wedding song with wordless women's chorus, shehnai, drums | 2:00 |
 | MUS_P2C07_B | Kṛṣṇa's choice | FLOW | THM_KRISHNA, a small smile in music | 1:30 |
 | MUS_P2C07_C | Śalya trapped | FLOW | ironic feast cue | 1:00 |
@@ -480,6 +482,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | SFX_VINA_STRING | A vīṇā string tightened (S32-08) | EL | one gut string on a gourd vīṇā, plucked and tuned slowly upward by a wooden peg, close, a dry room | 4s |
 | SFX_BANGLES_OFF | The conch bangles come off (4.40.23) | EL | thick shell bangles slid over a hand one after another, a soft knock on wood as they are laid down, then silence | 5s |
 | SFX_ROPE_UNTIED | Old ropes and cloths untied (4.38.16) | EL | dry stiff old rope pulled through a knot, heavy cloth unrolled, leaves, close | 4s |
+| SFX_WATER_SKIN | A water-skin drips on a shield (S52) [DESIGN] | EL | single slow drops from a leather water-skin onto a bronze shield lying on the ground, a little water in it, open plain; the same interval as SFX_WATER_CLOCK | 10s LOOP |
 | SFX_LAUGH_GIRLS | The girls laugh (4.35.18) | EL | a dozen girls of twelve to fifteen laughing until they cannot stand, friendly, anklets and bangles, a stone court | 5s |
 | SFX_LAUGH_SOLDIERS | Some soldiers laugh (4.36.28) | EL | rough laughter of a few dozen men outdoors, that thins out man by man into silence, wind | 5s |
 | SFX_HOOVES_GROUND | Chariot touches the earth | EL | a sound like a bone breaking under the earth, then hooves hitting ground | 3s |

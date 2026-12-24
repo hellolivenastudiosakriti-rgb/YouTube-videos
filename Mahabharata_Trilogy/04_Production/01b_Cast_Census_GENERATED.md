@@ -6,7 +6,7 @@ Source: `01_Cast_and_Look_Bible.md` · generator: `tools/mbx.py census`
 | | भाग १ | भाग २ | भाग ३ | **पूरी त्रयी (unique)** |
 |---|---|---|---|---|
 | Named characters / beings (on screen) | 99 | 100 | 77 | **173** |
-| …of which speaking (own voice ID) | 76 | 71 | 41 | **121** |
+| …of which speaking (own voice ID) | 76 | 72 | 41 | **121** |
 | Looks (age + costume states) | 200 | 184 | 102 | **401** |
 | **Reference sheets to make** (group sheet = 1) | 189 | 176 | 96 | **377** |
 | VFX design boards (no face sheet) | 2 | 2 | 0 | **3** |

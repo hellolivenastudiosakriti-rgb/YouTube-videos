@@ -1,4 +1,4 @@
-# P2C06 · कीचक और बृहन्नडा — भाग २, अध्याय ६ (≈124:00 – 175:15)
+# P2C06 · कीचक और बृहन्नडा — भाग २, अध्याय ६ (≈124:00 – 178:15)
 **Logline:** Ek senapati raja ke saamne rani ki dasi ko laat maarta hai — aur ek rasoiya andhere mein use woh "sparsh" deta hai jo usne pehle kabhi nahi chhua. Phir Kuru sena Matsya ki gaayein lootne aati hai, aur ek kinnar-vesh nritya-shikshak rath ki rassi pakad kar Gāṇḍīva uthata hai.
 **Chapter hook (end):** Virāṭa ke sinhasanon par shwet vastron mein paanch purush — "ye to Indra ke aasan ke yogya hain."
 > **CE note:** Bṛhannaḍā ka vesh Arjuna ka apna chuna hua chhal hai — "main ṣaṇḍhaka hoon" ki pratigya, kyunki pratyancha ke ghaav chhupaaye nahi chhupte (4.2.21–22). **Urvaśī ka shaap CE mein nahi** — woh Āraṇyaka App. I No. 6 (03_006_0135, 0147) hai.
@@ -1265,31 +1265,161 @@
 
 ---
 
-## P2C06S47 · EXT. THE KURU CAMP — BHĪṢMA COUNTS · ⏱ 1:30
+## P2C06S47 · EXT. THE NORTHERN PLAIN, THE KURU LINE — MORNING, A SKY LIKE ASH: WHERE PANDITS SHINE · ⏱ 0:48
+- **LOC:** LOC_VIRATA_PLAINS (the north; the sky the colour of ash; a ring of six great chariots before the ranks)
+- **CAST:** DRO_D, DUR_V, BHS_V, KRP_B, KRN_E, ASW_B, X_SOLDIER_KURU, CR_JACKAL, CR_APE_BANNER
+- **CE:** 4.41.19–23; 4.42.1–31 ("no other than Savyasācin" 4.41.19; no shine, no joy, no flame 4.41.20; crows on the banners 4.41.21; the jackal nobody strikes 4.41.22; "your army is as good as beaten" 4.41.23; "never tired of saying it" 4.42.2; "the thirteenth year is not over" 4.42.4–5; Bhīṣma should know 4.42.6; why do they stand confused 4.42.16–17; the teacher at the back 4.42.19; horses always neigh 4.42.23–25; where pandits shine 4.42.26–29). NOT CE: the riddle *0794–*0796; Karṇa as the speaker *0810; meteors, blood *0798–*0800
+- **HOOK:** Duniya ka sabse bada dhanurdhar aa raha hai, aur raja apne guru ke khaane ke nakhre gin raha hai.
+- **MUSIC:** MUS_P2C06_AB
+- **AMB:** wind; uneasy horses
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | ING | X_SOLDIER_KURU, CR_JACKAL | low along the ranks: dull blades, heads down; a jackal runs howling right through the army, between wheels and legs; nobody lifts a hand | (4.41.20–22) | — | SFX_JACKAL |
+| 02 | 7×2 | F2V | DRO_D, X_SOLDIER_KURU | he listens with his whole body: wheels, conch, earth; second half: he turns to them; and past his shoulder, far away in the dust, a point of gold no bigger than the point of a needle [BRIDGE] | (4.41.19, 23; 4.42.1–3) | L01 | far off, wheels |
+| 03 | 6×2 | F2V | DUR_V, BHS_V, KRP_B | he drives his chariot into the middle of the ring; second half: he throws up both arms, as one who has won | (4.42.4–5) | L02 | — |
+| 04 | 2 | INS | X_SOLDIER_KURU | the jewelled elephant on his banner; a crow comes down on its head and folds its wings | (4.41.21; 4.42.6–25) | — | small bells; one caw |
+| 05 | 8×2 | F2V | DUR_V, DRO_D | he says it to everybody except the one he means; second half: for "the faults of the cooking" he tastes something in the air with two fingers; a wave of laughter begins in the ranks, and dies; Droṇa changes the bow from one hand to the other [BRIDGE] | (4.42.19, 26–31) | L03 | the laugh, cut short |
+
+**DIALOGUE**
+- L01 · DRO_D · VOX_14 · [three proofs, one after the other, without turning his head] रथ की यह घरघराहट, शंख की यह ध्वनि, भूमि का यह काँपना: यह सव्यसाची के सिवा कोई और नहीं।… तुम्हारी सेना हारी हुई है; कोई लड़ना नहीं चाहता। {CE 4.41.19, 23ab}
+- L02 · DUR_V · VOX_10 · [a man who has been waiting for a door to open, and it opens] उनका तेरहवाँ वर्ष अभी पूरा नहीं हुआ, चल रहा है; और अज्ञातवास में ही बीभत्सु हमारे सामने आ गया।… तो पांडव फिर बारह वर्ष वन में रहेंगे! {CE 4.42.4, 5cd}
+- L03 · DUR_V · VOX_10 · [biting; then almost merry; the last words he has thought of only now, and they please him] आचार्य को पीछे करके नीति बनाओ!… आचार्य दयालु होते हैं, और संकट ही देखते हैं; बड़े भय में उनसे कभी न पूछो। पंडित शोभा देते हैं महलों में, सभाओं में, कथाएँ कहते हुए;… और भोजन के दोष निकालने में! {CE 4.42.19e, 26, 27, 29cd}
+
+---
+
+## P2C06S48 · EXT. THE RING OF SIX CHARIOTS — MORNING: THE SHORE AND THE OCEAN · ⏱ 0:26
+- **LOC:** LOC_VIRATA_PLAINS (the north)
+- **CAST:** KRN_E, DUR_V, BHS_V, DRO_D, KRP_B, ASW_B, CR_APE_BANNER
+- **CE:** 4.43.1–21 ("I see you all as if afraid" 4.43.1; the shore and the ocean 4.43.2; arrows like snakes 4.43.3; moths 4.43.4; thirteen years held in 4.43.6; in no way less 4.43.8; fireflies 4.43.9; the endless debt 4.43.10; Jāmadagnya's weapon 4.43.16; the monkey will fall 4.43.17; the dart in Duryodhana's heart 4.43.19; go with the cattle, or watch 4.43.21). NOT CE: *0818, *0828
+- **HOOK:** Ek hi aadmi hai jo akela aage jaane ko taiyaar hai. Aur woh karz utaarne jaa raha hai.
+- **MUSIC:** MUS_P2C06_AB
+- **AMB:** wind
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 8 | F2V | KRN_E, BHS_V, DRO_D, KRP_B, ASW_B | he looks along the famous faces, one after another; his open hand goes up like a wall | (4.43.1–9) | L01 | — |
+| 02 | 7×2 | F2V | KRN_E, DUR_V | to his friend alone; the dust of years on his unwashed feet (3.243.15); second half: he sends the whole army home with one gesture, laughing | (4.43.10–21) | L02 | — |
+| 03 | 4 | ING | DUR_V, KRN_E, CR_APE_BANNER | [BRIDGE] Duryodhana's eyes are wet; behind the two friends, out of focus, the gold is now as big as a thumbnail | (4.43.19) | — | the pulse, a hair faster |
+
+**DIALOGUE**
+- L01 · KRN_E · VOX_09 · [a glance along the row, half pity, half contempt] मैं आप सबको डरा हुआ देख रहा हूँ।… मैं उसे रोक लूँगा, जैसे तट समुद्र को रोकता है! {CE 4.43.1ab, 2cd}
+- L02 · KRN_E · VOX_09 · [no longer to them: to one man; it is a vow, and he has said it before] आज युद्ध में अर्जुन को मारकर मैं दुर्योधन का वह अक्षय ऋण चुकाऊँगा, जिसका पहले वचन दिया था।… कुरु चाहें तो गोधन लेकर चले जाएँ, या रथों पर खड़े-खड़े मेरा युद्ध देखें! {CE 4.43.10, 21}
+
+---
+
+## P2C06S49 · EXT. THE RING OF SIX CHARIOTS — MORNING: A FIRE IN A WELL · ⏱ 0:42
+- **LOC:** LOC_VIRATA_PLAINS (the north)
+- **CAST:** KRP_B, KRN_E, DUR_V, BHS_V, DRO_D, ASW_B
+- **CE:** 4.44.1–22 (the more cruel mind 4.44.1; alone: Agni 4.44.5; the vow, Subhadrā, Kṛṣṇā won back in this forest 4.44.6; five years with Śakra 4.44.7; Citrasena 4.44.8; the Nivātakavacas 4.44.9; "what have you ever done alone?" 4.44.10; the snake's fang 4.44.12; the elephant 4.44.13; the fire 4.44.14; the stone 4.44.15; the lion out of the noose 4.44.17; a fire in a well 4.44.18; "let us all fight" 4.44.20; six chariots 4.44.21–22; Karṇa's flight from the gandharvas 3.230.31). NOT CE: the fight with Śiva *0832; Pāñcālī *0834; Karṇa's insult to Kṛpa App. I No. 41
+- **HOOK:** "Aur akele tumne, Karṇa, kya kiya hai?" Phir ek yojana: chhe milkar ek ko gherenge. Film 3 mein yeh yojana chalegi.
+- **MUSIC:** MUS_P2C06_AB
+- **AMB:** wind; an axle far away
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 7×2 | F2V | KRP_B, KRN_E | an old hand on the rail; with every "alone" a finger folds; second half: Karṇa, at the name of Citrasena, finds something to look at far away [BRIDGE]; the hand is a fist; the question | (4.44.1–10) | L01 | — |
+| 02 | 3 | F2V | KRN_E, ASW_B | he has no answer ready; behind him somebody breathes out through his nose | (4.44.11–17) | — | — |
+| 03 | 5×2 | F2V | KRP_B | he looks into it as he says it: the lonely place, the covered well; second half: the light of it on his own face [BRIDGE] | (4.44.18) | L02 | a draught of fire, very far down |
+| 04 | 5×2 | F2V | KRP_B, DRO_D, DUR_V, BHS_V, KRN_E, ASW_B | he points at each of them, and last at himself; second half: they look at one another; six | (4.44.19–22) | L03 | — |
+| 05 | 5 | ING | DRO_D, DUR_V, BHS_V, KRN_E, ASW_B, KRP_B | LOCKED SHOT, for Film 3: from straight above, six chariots in a ring, their poles pointing inward; in the middle a round piece of empty ground; held a moment too long | (4.44.21) | — | the pulse stops; wind |
+
+**DIALOGUE**
+- L01 · KRP_B · VOX_30 · [very dry; a finger goes down with every "alone"; the question at the end is quite friendly] राधेय, युद्ध में तुम्हारी बुद्धि सदा क्रूर ही रहती है।… अकेले उसने अग्नि को तृप्त किया।… अकेले गंधर्वराज चित्रसेन को जीता।… अकेले निवातकवच गिराए।… और अकेले तुमने, कर्ण, पहले क्या किया है? {CE 4.44.1ab, 5d, 8, 9, 10ab}
+- L02 · KRP_B · VOX_30 · [lower; he sees it while he says it] एकांत में बैठे पार्थ पर, जैसे कुएँ में ढकी हुई आग पर, हम अनजाने में टूट पड़े, और बड़े भय में आ गए। {CE 4.44.18}
+- L03 · KRP_B · VOX_30 · [an order from an old soldier; the last sentence to everybody] द्रोण, दुर्योधन, भीष्म, तुम, द्रौणि और हम: सब पार्थ से लड़ें। कर्ण, दुस्साहस मत करो।… हम छह रथी मिलकर सामना करें। {CE 4.44.20, 21c}
+
+---
+
+## P2C06S50 · EXT. THE RING OF SIX CHARIOTS — MORNING: GĀṆḌĪVA DOES NOT THROW DICE · ⏱ 0:42
+- **LOC:** LOC_VIRATA_PLAINS (the north)
+- **CAST:** ASW_B, KRN_E, DUR_V, BHS_V, DRO_D, SHK_B, CR_APE_BANNER
+- **CE:** 4.45.1–26 (the cows not yet won 4.45.1; fire cooks without a word, the sun shines in silence 4.45.3; a kingdom by dice 4.45.7; the fowler 4.45.8; in which duel, which war 4.45.9–10; in which battle Kṛṣṇā; what did Vidura say 4.45.11–12; even ants have a limit 4.45.13–14; after the son the pupil 4.45.20; as you played, so fight 4.45.21; the uncle 4.45.22; Gāṇḍīva does not throw dice 4.45.23; "I will not fight Dhanaṃjaya" 4.45.26). NOT CE: *0842, *0846; the drawn swords App. I No. 42
+- **HOOK:** Terah saal baad pehli baar koi Kaurav-paksh ka aadmi seedha poochhta hai: us din kaun-sa yuddh jeeta tha?
+- **MUSIC:** MUS_P2C06_AB
+- **AMB:** wheels, now clearly there
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 7×2 | F2V | ASW_B, KRN_E | he begins almost lazily; second half: for the proverb he does not look at Karṇa any more, but at the pale sun | (4.45.1–3) | L01 | — |
+| 02 | 2 | F2V | ASW_B, DUR_V | [BRIDGE] he turns his whole chariot a hand's breadth: now he faces the king | (4.45.7–10) | — | an axle |
+| 03 | 6×2 | F2V | ASW_B, BHS_V, DRO_D | he says it without raising his voice; second half: "what did Vidura say then?"; along the ring one great head after another goes down | (4.45.11–20) | L02 | — |
+| 04 | 6×2 | F2V | ASW_B, SHK_B | "as you played at dice": past him, on a chariot in the second row, fingers stop in a pouch; second half: his own bow comes down from his shoulder and is laid across the rail | (4.45.21–26) | L03 | SFX_DICE_RATTLE, that stops |
+| 05 | 2 | INS | CR_APE_BANNER | the gold in the dust has a shape: a pole, and something alive on top of it | — | — | the pulse |
+
+**DIALOGUE**
+- L01 · ASW_B · VOX_31 · [cold; the second sentence like a proverb] गायें अभी जीती नहीं गईं, सीमा पार नहीं हुईं, हस्तिनापुर नहीं पहुँचीं; और कर्ण, तुम डींग हाँक रहे हो! आग बिना बोले पकाती है; सूर्य चुपचाप चमकता है। {CE 4.45.1, 3ab}
+- L02 · ASW_B · VOX_31 · [now to the king; he does not raise his voice, and it is much worse] किस युद्ध में तुमने द्रौपदी को जीता था, दुष्कर्मी, जो एक वस्त्र में, रजस्वला, सभा में लाई गईं?… तब विदुर ने क्या कहा था? {CE 4.45.11, 12d}
+- L03 · ASW_B · VOX_31 · [every word a throw; the last five words flat, and he puts his bow down] जैसे जुआ खेला था,… वैसे ही पांडव से लड़ो!… गांडीव पासे नहीं फेंकता, न कृत, न द्वापर; गांडीव जलते, तीखे बाण फेंकता है।… मैं धनंजय से नहीं लड़ूँगा। {CE 4.45.21ad, 23, 26b}
+
+---
+
+## P2C06S51 · EXT. THE RING OF SIX CHARIOTS — MORNING: DIVISION · ⏱ 0:30
+- **LOC:** LOC_VIRATA_PLAINS (the north)
+- **CAST:** BHS_V, ASW_B, DRO_D, DUR_V, KRN_E, KRP_B
+- **CE:** 4.46.1–18 (Droṇa sees rightly, Kṛpa sees rightly 4.46.1; no blame for the teacher 4.46.2; five enemies like suns 4.46.3; about their own interest all are confused 4.46.4; let the teacher's son forgive 4.46.5; no time for a quarrel 4.46.6; the chief disaster is division 4.46.11; "let the teacher himself forgive" 4.46.12; Duryodhana asks pardon, with Karṇa, Bhīṣma, Kṛpa 4.46.13; content with the first words 4.46.14; "he would not show himself" 4.46.16; let Gāṅgeya answer 4.46.18). NOT CE: *0850, *0853
+- **HOOK:** Sabse boodha aadmi beech mein aata hai, aur pehla vaakya khud par bhi lagta hai.
+- **MUSIC:** MUS_P2C06_AB, down to one beat in two
+- **AMB:** wheels
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 7×2 | F2V | BHS_V, ASW_B, KRN_E | the white umbrella moves into the middle and everybody makes room; the first sentence to nobody; second half: a hand lies on the young man's rail | (4.46.1–11) | L01 | — |
+| 02 | 4 | ING | DUR_V, DRO_D, KRN_E, KRP_B | the king bends his crown and folds his hands before the man he has just mocked; Karṇa beside him does the same | (4.46.12–13) | — | bells of the elephant banner |
+| 03 | 5×2 | F2V | DRO_D, BHS_V | he lifts the king up by the elbows, as he did when the boy was seven; second half: a teacher's proof, one finger | (4.46.14–16) | L02 | — |
+| 04 | 2 | F2V | BHS_V | all heads turn to him; the oldest eyes in the army go up to the sky | (4.46.17–18) | — | — |
+
+**DIALOGUE**
+- L01 · BHS_V · VOX_01 · [tired; the first sentence is not only about the others] अपने स्वार्थ में सब भ्रमित हो जाते हैं, धर्म जानने वाले भी।… कर्ण ने जो कहा, तेज जगाने के लिए कहा; आचार्यपुत्र क्षमा करें।… सेना का सबसे बड़ा संकट है फूट। {CE 4.46.4ab, 5, 11}
+- L02 · DRO_D · VOX_14 · [content; and then a teacher gives a proof] भीष्म ने जो पहली बात कही, मैं उसी से प्रसन्न हूँ।… वनवास पूरा न हुआ होता, तो धनंजय अपने को न दिखाता। {CE 4.46.14, 16ab}
+
+---
+
+## P2C06S52 · EXT. THE RING OF SIX CHARIOTS — MORNING: FIVE MONTHS AND TWELVE NIGHTS · ⏱ 0:52
+- **LOC:** LOC_VIRATA_PLAINS (the north; the ring; at the end the whole army opens like a hand)
+- **CAST:** BHS_V, DUR_V, DRO_D, KRP_B, KRN_E, ASW_B, X_SOLDIER_KURU, CR_COW, CR_APE_BANNER
+- **CE:** 4.47.1–19 (kalās, muhūrtas, days 4.47.1; the wheel of time 4.47.2; two months in every fifth year 4.47.3; five months and twelve nights 4.47.4; all done exactly 4.47.5; with Yudhiṣṭhira as king 4.47.6; the noose of dharma 4.47.8; death, not untruth 4.47.9; what is theirs 4.47.10; no victory is certain 4.47.12–13; war or dharma 4.47.14; "I will not give the kingdom" 4.47.15; the army divided 4.47.16–17; centre, left, right, front, rear 4.47.18–19). NOT CE: the leap-month formula *0855; "therefore make peace" *0858; "not even a village" *0859; named arrays *0870
+- **HOOK:** Ek boodha aadmi terah saal ko boond-boond gin deta hai. Aur ek vaakya mein sab bekaar ho jaata hai.
+- **MUSIC:** none until shot 06; then MUS_P2C06_AC
+- **AMB:** drops
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | INS | BHS_V | [DESIGN] a water-skin on the side of his chariot drips on a shield that lies on the ground: the same interval as the copper bowl of Hāstinapura; the drop, the ring in the water, a whole sky in it | (4.47.1–2) | — | SFX_WATER_SKIN |
+| 02 | 6×3 | F2V | BHS_V, DUR_V | he counts on the rail with his thumb; second third: the boy he brought up, who counts along with moving lips; last third: "that is why he has come"; Duryodhana's fist opens; nothing in it [BRIDGE] | (4.47.3–5) | L01 | SFX_WATER_SKIN, under every number |
+| 03 | 5×2 | F2V | BHS_V | the man of the terrible vow, about five other people who keep theirs; second half: he leans down to the boy: there are two roads now, and he shows him both with his eyes | (4.47.6–14) | L02 | one drop |
+| 04 | 4 | F2V | DUR_V | no anger, no thought; like a man who refuses a second helping | (4.47.15) | L03 | the drop that should come does not come |
+| 05 | 2 | INS | BHS_V | the water-skin hangs flat [BRIDGE] | — | — | silence |
+| 06 | 7×2 | F2V | BHS_V, DUR_V, KRN_E, KRP_B, ASW_B, DRO_D | he is a general again; second half: from above, the army opens: a quarter with the cows, a quarter with the king towards the city, Karṇa in front, the teacher in the middle, and at the very back one white umbrella; at the upper edge of the frame a golden monkey is looking at us [BRIDGE] | (4.47.16–19) | L04 | MUS_P2C06_AC; SFX_CHARIOT_ROLL |
+
+**DIALOGUE**
+- L01 · BHS_V · VOX_01 · [a man reading a clock; not a trace of triumph] हर पाँचवें वर्ष दो मास बढ़ जाते हैं। तेरह वर्षों में उनके पाँच मास और बारह रातें अधिक हो चुकी हैं; ऐसा मेरा मत है। उन्होंने जो-जो वचन दिया, सब ठीक-ठीक निभाया। यह निश्चित जानकर ही बीभत्सु आया है। {CE 4.47.3cd, 4, 5}
+- L02 · BHS_V · VOX_01 · [slower; he is proud of them, and hides it badly] पार्थ मृत्यु चुन लेंगे, झूठ किसी तरह नहीं। पर समय आने पर, जो पाना है, उसे छोड़ेंगे भी नहीं। {CE 4.47.9cd, 10ab}
+- L03 · DUR_V · VOX_10 · [short; he does not even think about it] पितामह, मैं पांडवों को राज्य नहीं दूँगा। {CE 4.47.15ab}
+- L04 · BHS_V · VOX_01 · [the soldier again; the last words quite soft] सेना का चौथाई भाग लेकर जल्दी नगर की ओर जाओ।… आधी सेना से हम पांडव का सामना करेंगे।… और मैं सारी सेना के पीछे रहूँगा, उसकी रक्षा करता हुआ। {CE 4.47.16cd, 17ab, 19cd}
+
+---
+
+## P2C06S53 · EXT. THE NORTHERN PLAIN — THE SALUTE (kept from the old design; B36 will rewrite it) · ⏱ 0:30
 - **LOC:** LOC_VIRATA_PLAINS (day)
-- **CAST:** DUR_D, BHS_V, DRO_D, KRP_B, KRN_E, ASW_B, CR_APE_BANNER
-- **CE:** 4.42–4.48 (Duryodhana 4.42.3–5; the count 4.47.3–4; "they would choose death over a lie" 4.47.5, 4.47.9; the salute arrows 4.48.3–7)
-- **HOOK:** "Terah varsh poore nahi hue!" — "Ho chuke. Paanch maas aur baarah raatein upar." Phir do baan guru ke charnon mein aa girte hain.
+- **CAST:** DRO_D, KRP_B, KRN_E, ASW_B, CR_APE_BANNER
+- **CE:** 4.48.1–7 (the sound of wheels and bow 4.48.1–2; Droṇa speaks 4.48.3–5; two arrows at his feet, two past his ears 4.48.6; "Pārtha greets me" 4.48.7)
+- **HOOK:** Do baan guru ke charnon mein aa girte hain: pranaam.
 - **MUSIC:** —
 - **SFX:** SFX_ARROW_WHISTLE, SFX_GANDIVA_TWANG
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | F2V | DUR_D | MCU, triumphant | — | L01 | — |
-| 02 | 8×2 | F2V | BHS_V | MCU — counting on his fingers, calm | — | L02–L03 | — |
-| 03 | 6 | ING | DRO_D, KRP_B, KRN_E, ASW_B | MS — they listen; far off, a banner-top with an ape | — | — | distant twang |
-| 04 | 6 | F2V | DRO_D | insert — two arrows thud into the earth at Droṇa's feet; two more hiss past his ears | — | — | SFX_ARROW_WHISTLE |
-| 05 | 8 | F2V | DRO_D | MCU — moved | — | L04 | — |
+| 01 | 6 | ING | DRO_D, KRP_B, KRN_E, ASW_B, CR_APE_BANNER | MS — they look up; far off, a banner-top with an ape | (4.48.1–5) | — | distant twang |
+| 02 | 8 | F2V | DRO_D | insert — two arrows stand in the earth at Droṇa's feet; two more hiss past his ears | (4.48.6) | — | SFX_ARROW_WHISTLE |
+| 03 | 8×2 | F2V | DRO_D | MCU — moved | (4.48.7) | L01 | — |
 
 **DIALOGUE**
-- L01 · DUR_D · VOX_10 · [triumphant] शर्त थी — बारह वर्ष वन, और तेरहवाँ अज्ञात। उनका तेरहवाँ वर्ष अभी पूरा नहीं हुआ — और बीभत्सु सामने आ गया! तो पांडव फिर बारह वर्ष वन में रहेंगे! {CE 4.42.3–5}
-- L02 · BHS_V · VOX_01 · [calm] नक्षत्रों की गति से हर पाँचवें वर्ष दो मास अधिक आते हैं। तेरह वर्षों पर पाँच मास और बारह रातें अधिक बीत चुकी हैं — ऐसा मेरा मत है। {CE 4.47.3–4}
-- L03 · BHS_V · VOX_01 · जो-जो उन्होंने प्रतिज्ञा की, सब ठीक-ठीक निभाया। यह निश्चित जानकर ही बीभत्सु आया है। पार्थ झूठ के बदले मृत्यु चुन लेंगे। {CE 4.47.5, 4.47.9}
-- L04 · DRO_D · VOX_14 · [quietly] वह पार्थ का ध्वज है — और वह वानर गरज रहा है। देखो — ये दो बाण मेरे चरणों में आ गिरे, और दो कानों को छूकर निकल गए। वनवास काटकर पार्थ मुझे प्रणाम कर रहा है — कानों में कुशल पूछ रहा है। {CE 4.48.4–7}
+- L01 · DRO_D · VOX_14 · [quietly] ये दो बाण एक साथ मेरे चरणों में आ ठहरे, और दूसरे दो मेरे कानों को छूते हुए निकल गए।… वन का वास पूरा करके, … पार्थ मुझे प्रणाम कर रहा है, और कान में कुशल पूछ रहा है। {CE 4.48.6, 7}
 
 ---
 
-## P2C06S48 · EXT. NORTHERN PLAIN — ONE CHARIOT AGAINST ALL — ELEVATION #5 · ⏱ 3:30
+## P2C06S54 · EXT. NORTHERN PLAIN — ONE CHARIOT AGAINST ALL — ELEVATION #5 · ⏱ 3:30
 - **LOC:** LOC_VIRATA_PLAINS (day)
 - **CAST:** ARJ_X, UTR_A, KRN_E, DRO_D, ASW_B, KRP_B, BHS_V, DUR_D, CR_APE_BANNER, X_SOLDIER_KURU
 - **CE:** 4.49–4.60 (Karṇa leaves the field 4.49.22–23; Droṇa 4.53.15–18; the sabhā debt 4.55.1–5, 4.55.7–8, 4.55.13; Karṇa struck through the chest 4.55.23–25; Bhīṣma carried off senseless 4.59.44; Duryodhana 4.60.15–19)
@@ -1319,7 +1449,7 @@
 
 ---
 
-## P2C06S49 · EXT. NORTHERN PLAIN — SAMMOHANA AND THE DOLLS' CLOTHS · ⏱ 2:00
+## P2C06S55 · EXT. NORTHERN PLAIN — SAMMOHANA AND THE DOLLS' CLOTHS · ⏱ 2:00
 - **LOC:** LOC_VIRATA_PLAINS (day)
 - **CAST:** ARJ_X, UTR_A, BHS_V, DRO_D, KRP_B, KRN_E, ASW_B, DUR_D, X_SOLDIER_KURU
 - **CE:** 4.61 (sammohana and the conch 4.61.8–11; the cloths 4.61.12–14; Uttara 4.61.15; Bhīṣma's horses 4.61.17–18; "bind him" — "where was your valour" 4.61.20–22; Arjuna honours his gurus 4.61.25)
@@ -1345,7 +1475,7 @@
 
 ---
 
-## P2C06S50 · INT. VIRĀṬA'S HALL — THE DROP OF BLOOD · ⏱ 2:15
+## P2C06S56 · INT. VIRĀṬA'S HALL — THE DROP OF BLOOD · ⏱ 2:15
 - **LOC:** LOC_VIRATA_COURT (day)
 - **CAST:** VRT_A, YUD_F, DRP_E, X_MATSYA_COURT
 - **CE:** 4.63 (Kaṅka on dice 4.63.33–35; "see what my son did" 4.63.36; Bṛhannaḍā 4.63.37; Virāṭa's anger 4.63.38–40; Indra and the Maruts 4.63.41–42; the strike 4.63.43–45; the golden vessel 4.63.46–47; the whisper 4.63.52–54)
@@ -1375,7 +1505,7 @@
 
 ---
 
-## P2C06S51 · INT. VIRĀṬA'S HALL — THE THIRD DAY — FIVE MEN ON THE THRONES · ⏱ 2:00
+## P2C06S57 · INT. VIRĀṬA'S HALL — THE THIRD DAY — FIVE MEN ON THE THRONES · ⏱ 2:00
 - **LOC:** LOC_VIRATA_COURT (day)
 - **CAST:** YUD_G, BHM_G, ARJ_I, NAK_G, SAH_G, DRP_F, VRT_A, UTA_A
 - **CE:** 4.65–4.67 (bathed, in white, on the kings' seats 4.65.1–3; "why on the throne?" 4.65.5–6; "worthy of Indra's seat" 4.65.7–9; "which is Arjuna?" 4.66.1–2; Arjuna names them 4.66.3–9; "like beings in the womb" 4.66.10; Uttarā as daughter-in-law 4.67.1–6)
@@ -1411,6 +1541,7 @@
 * **Trigarta yuddh (S26–S31):** Suśarman ko **kesh se pakadna, laat, ghutna nahi** (*0602–*0606); **"main daas hoon" aur rihaai nahi** (App. I Nos. 32–33); woh bhaagta nahi, use taane nahi milte (*0598–*0601). Bina sir ke dhad nahi (App. I No. 30). Kaṅka khud ladne ki baat nahi karte (*0559): Virāṭa pehchaante hain. Ped **khada rehta hai**: Bhīma use chhoote hain, ukhaadte nahi. Khoon aur ghaav parde par nahi; koi pashu ghaayal nahi dikhta. "Rotī hui bahu" (4.32.9) sirf V.O. mein: koi dulhan mat dikhao; raja ka chehra, aur mooh pherne wale log. Divya astra = sirf hawa ka kaanpna (4.32.22). Chaaron ka vesh borrowed kavach ke neeche wahi rehta hai (4.30.25).
 * **Uttara aur Bṛhannaḍā (S32–S38):** hansi kabhi **Bṛhannaḍā ke hone par nahi**: sirf ulte kavach par, aur sainik "bina jaane" (4.36.28). Arjuna Draupadī ko **sikha kar nahi bhejte** (*0623): ve khud aage aati hain (4.34.10). Uttara ka "main klība se baat nahi karta" nahi (*0626–*0628). Bhaagte Uttara ke mooh mein **"main tumhara daas", pair pakadna, "maa", kaanji peena nahi** (*0652–*0657, *0668–*0676): sirf sona, vaidūrya, rath, haathi (4.36.39–40). Kuru mein yahan **koi naam lekar nahi bolta** (*0660–*0666); Droṇa agle scene mein (4.37). Rajkumari ka sharir-varnan nahi (*0629–*0633): woh bachchi hai. Gwalon ki maar sirf awaaz se. Kesh wala shot 2 second, aur haath turant khulta hai.
 * **Śamī (S39–S46):** "klīb" **mazaak nahi**: Droṇa, Uttara aur khud Arjuna kehte hain, seedhe. Shav **kabhi nahi dikhta**; tane par sirf dhoosar, khaali rassiyan [DESIGN]. Ped se dhanush **khole** jaate hain, kaate nahi (4.38.16). Droṇa ki paheli aur Bhīṣma ka ishaara nahi (*0683, *0686). Naam **das**, gyarah nahi (App. I No. 37). Yudhiṣṭhira ke khoon wali pratigya yahan nahi (*0741). Utarte sirf **kangan** hain, kundal nahi (*0763); woh khud utaarte hain. Astra haath jodkar nahi aate (*0764–*0766). Rath aakaash se nahi girta (*0772): Uttara ka hi rath hai, sirf dhwaj badalta hai. Shankh ka naam aur "Hanumān" sunai nahi dete (*0783; 4.41.3). `P2C06S46-05` LOCKED: Film 3 mein isi kon se Arjuna baithega (6.23.47).
+* **Kuruon ka jhagda (S47–S52):** Droṇa ka apmaan **Duryodhana** karta hai (4.42), Karṇa nahi (*0810). Karṇa aur Aśvatthāman **talwar nahi kheenchte** (App. I No. 42); Karṇa Kṛpa ko "bhiksha maango" nahi kehta (App. I No. 41); jaati ka taana nahi (*0842). Sabha ka naam aata hai to **koi purana shot nahi kaata jaata**: sirf jhuke hue sir. Ginti Bhīṣma karte hain, unka "mat" hai (4.47.4); adhik maas ka formula nahi (*0855); "sandhi karo" nahi (*0858); "ek gaon bhi nahi" nahi (*0859). `P2C06S49-05` LOCKED: Film 3 mein isi gole ke beech Abhimanyu (7.45.19).
 * **"Yah Bhīma hai" — Duryodhana ka anumaan CE 4.24–4.29 mein nahi.** Jasoos sirf "adrishya gandharvon" ki baat karte hain (4.24.20); Duryodhana sirf samay ki chinta karta hai (4.25.3–6).
 * **Urvaśī ka shaap — nahi** (Āraṇyaka App. I No. 6). Bṛhannaḍā = Arjuna ki apni chuni hui pratigya (4.2.21–22).
 * Uttara-gograhaṇa mein Karṇa ki maut nahi — do baar ghayal hokar hatna (4.49.23, 4.55.25). Kīcaka-vadh mein Draupadī ka "naachna" — nahi.

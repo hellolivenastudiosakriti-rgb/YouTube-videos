@@ -701,26 +701,37 @@ VI-04-06 · Title · TAG · CE ref
 **VI-07-07 · Droṇa: "No other than Savyasācin"** · `MAIN` (short) · CE 4.41.19–23
 - Lines (CE): Droṇa: "From the chariot's roar, the conch, the trembling earth — this is no other than Savyasācin (4.41.19). Weapons don't shine, the horses are not cheerful, the fires don't blaze; crows settle on the banners; a jackal runs howling through the army (4.41.20–22). Our army looks beaten — no one wants to fight. Send the cows ahead and stand in array" (4.41.23).
 - ⚠ Not CE: Droṇa's riddle verses, "if she is a woman, she is the slayer of Śumbha and Niśumbha" (*0794–*0796).
-- Film: opens B35.
+- Film: B35.1. Ganguli: end of Section XLVI.
 
 **VI-07-08 · Duryodhana: "The thirteenth year is not complete"** · `MAIN` · CE 4.42
 - Lines (CE): Duryodhana: "The thirteenth year is not yet complete, and Bībhatsu has come; the Pāṇḍavas will go back to the forest for twelve years (4.42.1–5). Either they don't know the count or we are deluded; Bhīṣma should know (4.42.6–7). The Trigartas on the seventh, we on the eighth (4.42.11). Whether it is the Matsya or Bībhatsu, we must fight" (4.42.12–15).
 - Lines (CE): Duryodhana: "Put the ācārya at the back (4.42.18–19). He loves Arjuna — look how he praises him (4.42.20–21)… in the hot season (4.42.22). Teachers are soft-hearted and see only danger — never consult them in a crisis. They shine in palaces and gatherings, telling fine stories and finding others' faults, even faults in the cooking (4.42.26–29). Put the pandits behind" (4.42.30–31).
 - ⚠ Not CE: Karṇa as the speaker who attacks Droṇa (*0810). In the CE it is Duryodhana.
+- Lines (CE), exact: "The Pāṇḍavas will live in the forest for twelve years again!" (4.42.5); "in bright palaces, in gatherings and in houses, telling fine tales, there pandits shine… and in the faults of the cooking, there pandits shine" (4.42.27, 29).
+- ⚠ "Who would get back to Hāstinapura?" (4.42.18): Bhīṣma sends him there first (4.47.16).
+- Film: B35.1. Ganguli: Section XLVII.
 
 **VI-07-09 · Karṇa: "I am in no way inferior to Arjuna"** · `MAIN` · CE 4.43
 - Lines (CE): Karṇa: "I see you all trembling. I'll hold him back as the shore holds the sea (4.43.1–2). Bībhatsu has held himself in for five and eight years; now, eager for battle, he'll strike at me (4.43.6). I am in no way inferior to Arjuna (4.43.8). Today I'll pay my endless debt to Duryodhana by killing Arjuna (4.43.10). With Jāmadagnya's weapon I could fight even Vāsava (4.43.16). The monkey on his banner — struck by my arrow, let it fall howling (4.43.17–18). Today I'll pull out the dart lodged in Duryodhana's heart (4.43.19). Let the Kurus see Pārtha horseless and chariotless (4.43.20) — let them take the wealth and go, or stay and watch my fight" (4.43.21).
+- Lines (CE), exact: "Today, killing Arjuna in battle, I will pay to Dhṛtarāṣṭra's son that endless debt which I promised before with my word" (4.43.10). The promise: 3.243.15.
+- Film: B35.2. Ganguli: Section XLVIII.
 
 **VI-07-10 · Kṛpa: "What have you ever done alone, Karṇa?"** · `MAIN` · CE 4.44
 - Lines (CE): Kṛpa: "Rādheya, your mind is always the crueller one in war (4.44.1). Alone he protected the Kurus and satisfied Agni; alone he kept brahmacarya for five years; alone he carried off Subhadrā and challenged Kṛṣṇa to a chariot duel; in this very forest he won back the abducted Kṛṣṇā; alone he learnt weapons from Śakra for five years; alone he beat Citrasena and the Nivātakavacas (4.44.5–9). What have you ever done alone, Karṇa?" (4.44.10). "Even Indra cannot fight Pārtha" (4.44.11).
 - Lines (CE): "Reaching for an angry snake's fang with your forefinger… (4.44.12–15). We cheated him for thirteen years; a lion freed from the noose, he will leave none of us (4.44.17). Not knowing, we attacked him like fire hidden in a well (4.44.18). Droṇa, Duryodhana, Bhīṣma, you, Drauṇi and I — let the six of us fight him together" (4.44.19–22).
 - ⚠ Not CE: "alone he fought Śiva as a Kirāta" (*0832); "he won Pāñcālī at the svayaṃvara — where were you then?" (*0834); Karṇa insulting Kṛpa, "go home and live on alms" (App. 41).
+- ⚠ *ṣaḍ rathāḥ* (4.44.21): the same words for the six round Abhimanyu (7.45.19; 7.46.4; 7.51.10).
+- ⚠ *kūpe ’gnim iva saṁvr̥tam* (4.44.18) is Draupadī's image (4.18.10). Knots: five years of brahmacarya; a duel with Kṛṣṇa; "alone" with Jayadratha; Sāṃyaminī (4.44.6–7).
+- Film: B35.3. Ganguli: Section XLIX.
 
 **VI-07-11 · Aśvatthāman: "Gāṇḍīva does not throw dice"** · `MAIN` · CE 4.45
 - Lines (CE): Aśvatthāman: "The cows aren't won yet and you boast, Karṇa (4.45.1). Fire cooks without speaking; the sun shines in silence (4.45.2–3). What kṣatriya would be pleased to get a kingdom by dice, or boast of wealth won by fraud, like a fowler? (4.45.7–8) In which duel did you beat Dhanaṃjaya, Nakula, Sahadeva? In which battle Yudhiṣṭhira, Bhīma, Indraprastha? In which battle did you win Kṛṣṇā, whom you, evil-doer, brought into the hall in one cloth, menstruating? (4.45.9–11) You cut their great root; what did Vidura say then? (4.45.12) The Pāṇḍava cannot forgive Draupadī's suffering" (4.45.13–14).
 - Lines (CE): "'A pupil is next after a son' — so he is dear to Droṇa (4.45.20). As you played dice, so fight the Pāṇḍava; let your uncle Śakuni fight here (4.45.21–22). Gāṇḍīva does not throw dice — no kṛta, no dvāpara; it throws blazing arrows (4.45.23). I will not fight Dhanaṃjaya; it's the Matsya we should fight" (4.45.26).
 - ⚠ Not CE: "What caste is this sūta's son?" (*0842); the "razor, poison, snake, fire — and women" proverb (*0846); Karṇa and Aśvatthāman drawing swords, Duryodhana calming them (App. 42).
 - Film: one of the strongest CE speeches about the dice hall, from the enemy side.
+- ⚠ Answers Śakuni's "know the dice as my arrows" (2.51.3). *na kr̥taṁ dvāparaṁ na ca*: again five times in 5.140.7–15.
+- ⚠ 4.45.1 is said to Karṇa; "your uncle Śakuni" (4.45.22) to Duryodhana: the CE does not mark the change.
+- Film: B35.4. Ganguli: Section L.
 
 ---
 
@@ -732,17 +743,22 @@ VI-04-06 · Title · TAG · CE ref
 - Lines (CE): Aśvatthāman: "Let the ācārya himself forgive. When the guru was being abused, I spoke in anger" (4.46.12). Duryodhana, with Karṇa, Bhīṣma and Kṛpa, asks Droṇa's pardon (4.46.13).
 - Lines (CE): Droṇa: "I was pleased by Bhīṣma's very first words (4.46.14–15). If the forest term were not complete, Dhanaṃjaya would not show himself (4.46.16). Gāṅgeya, answer Duryodhana's question properly" (4.46.17–18).
 - ⚠ Not CE: Aśvatthāman's line "virtues are to be taken even from an enemy" (*0853).
+- Lines (CE), exact: "About their own interest all are confused, even people who know dharma" (4.46.4).
+- Film: B35.5. Ganguli: Section LI.
 
 **VI-08-02 · "Five months and twelve nights"** · `MAIN` · CE 4.47.1–14
 - Lines (CE): Bhīṣma: "Kalās, kāṣṭhās, muhūrtas, days, fortnights, months, stars, planets, seasons and years — by these the wheel of time turns (4.47.1–2). With the lights shifting, two extra months arise in every fifth year (4.47.3). For the thirteen years the excess is five months and twelve nights — that is my view (4.47.4). They have done exactly what they promised; knowing it for certain, Bībhatsu has come" (4.47.5).
 - Lines (CE): "With Yudhiṣṭhira as their king, why would they sin against dharma? They could have used force then, but, tied by dharma's noose, they did not leave the kṣatriya vow (4.47.6–8). They would choose death over falsehood; but when the time comes they will not give up what is theirs, even if the vajra-bearer guards it (4.47.9–10). I never see certain success in war (4.47.11–13). Quickly do either what war needs, or what dharma needs — Dhanaṃjaya is here" (4.47.14).
 - ⚠ Not CE: "it was completed the day before" (*0854); the intercalation formula (*0855).
 - Film: the CE verdict on the year — Bhīṣma (4.47.4–5) and Droṇa (4.46.16) both say the term was complete, against Duryodhana's claim (4.42.4–5).
+- ⚠ Two months in five years give five months and six days in thirteen years; Bhīṣma says twelve nights, and calls it his opinion (4.47.4). The narrator has already said that the time was over (4.30.2–3).
+- Film: B35.6. Ganguli: Section LII.
 
 **VI-08-03 · "I will not give the kingdom"; the array** · `MAIN` (short) · CE 4.47.15–19
 - Lines (CE): Duryodhana: "I will not give the kingdom to the Pāṇḍavas, grandfather. Let what war needs be arranged quickly" (4.47.15).
 - Lines (CE): Bhīṣma: "Take a quarter of the army towards the city; let another quarter go off with the cows. With half, we will fight the Pāṇḍava — or the Matsya, or even Śatakratu (4.47.16–17). The ācārya in the centre, Aśvatthāman on the left, Kṛpa on the right, Karṇa in front; I will guard the rear" (4.47.18–19).
 - ⚠ Not CE: "not even a village, an army, a slave-girl or a little wealth" (*0859); the named vyūha shapes and Bhīṣma's golden-palm banner here (*0870).
+- Film: B35.6. Ganguli: Section LII.
 
 **VI-08-04 · Two arrows at the guru's feet** · `MAIN` · CE 4.48.1–7
 - Arjuna comes on, the chariot roaring; they see the banner-top and hear Gāṇḍīva (4.48.1–2).

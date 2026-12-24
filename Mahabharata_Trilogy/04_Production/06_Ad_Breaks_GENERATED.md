@@ -106,16 +106,16 @@
 | 2 | 16:58 | P2C05S30 EXT. THE LAKE — SUNSET: WHAT MAKES THE SUN SET | "धर्म उसे अस्त करता है": yeh jawab woh kise de rahe hain, unhe nahi pata. | P2C05S31 EXT. THE LAKE — DUSK TO MOONLIGHT: WHAT A MAN IS |
 | 3 | 25:50 | P2C05S40 EXT. THE RIVER ROAD; THE FIRST FIELDS — AFTERNOON: "CARRY HER" | Ek kandhe par Gāṇḍīva, baahon mein Draupadī. Shaam tak dono neeche rakhne honge. | P2C05S41 EXT. THE ŚAMĪ BY THE CREMATION GROUND — LATE LIGHT: WITH FACES |
 
-## P2C06 · कीचक और बृहन्नडा (51:15) — 6 breaks
+## P2C06 · कीचक और बृहन्नडा (54:15) — 6 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
 | 1 | 7:36 | P2C06S09 INT. THE GREAT KITCHEN — NIGHT: "WHOSE HUSBAND IS YUDHIṢṬHIRA" | Ek rasoi mein woh us rasoi ki baat karti hai jahan ek lakh daasiyan mehmaanon ko khilaati thin. | P2C06S10 INT. THE GREAT KITCHEN; WHAT SHE HAS SEEN — NIGHT: WHAT THE QUEEN SAID |
-| 2 | 14:48 | P2C06S17 INT. THE DANCE HALL — MIDNIGHT: THE TORCHES | "आओ, पांचाली, इसे देखो।" | P2C06S18 INT./EXT. THE DANCE HALL; THE KING'S HALL; THE NIGHT STREET: FIVE NAMES |
-| 3 | 22:00 | P2C06S25 INT./EXT. HĀSTINAPURA, THE HALL; THE LAND OF MATSYA; THE KITCHEN WALL — DAY: TWO LINES IN THE SAND | Anaaj aur gaayein: abhi abhi kisi ne isi desh ka varnan kiya tha. Kisi ka sir nahi ghoomta. | P2C06S26 INT./EXT. THE KITCHEN WALL; VIRĀṬA'S HALL AND YARD; THE GATE — DAY: THE THIRTEENTH YEAR IS OVER |
-| 4 | 29:12 | P2C06S33 INT. THE WOMEN'S COURT — MORNING: IF ONLY I HAD A CHARIOTEER | Woh jis naam se darana chahta hai, us naam ki patni usi kamre mein khadi hai. | P2C06S34 INT. THE DANCE HALL; A GALLERY — MORNING: OUT OF LOVE |
-| 5 | 36:46 | P2C06S42 EXT. THE ŚAMĪ — MORNING: I AM ARJUNA | "Kahaan hain ve?" Rajmahal mein, tumhare ghode baandh rahe hain. | P2C06S43 EXT. THE ŚAMĪ — MORNING: THE TENTH NAME |
-| 6 | 45:00 | P2C06S48 EXT. NORTHERN PLAIN — ONE CHARIOT AGAINST ALL — ELEVATION #5 | Sabha ka hisaab — Karṇa se, isi maidan mein. | P2C06S49 EXT. NORTHERN PLAIN — SAMMOHANA AND THE DOLLS' CLOTHS |
+| 2 | 15:50 | P2C06S18 INT./EXT. THE DANCE HALL; THE KING'S HALL; THE NIGHT STREET: FIVE NAMES | Raja anumati de dete hain. Aur woh paanch naam pukaarti hain jo koi nahi jaanta. | P2C06S19 INT./EXT. THE KITCHEN; THE RAMPART; THE CREMATION GROUND — BEFORE DAWN: THE TREE |
+| 3 | 23:16 | P2C06S26 INT./EXT. THE KITCHEN WALL; VIRĀṬA'S HALL AND YARD; THE GATE — DAY: THE THIRTEENTH YEAR IS OVER | Deewar par ek hi bindu bacha tha. Ab woh bhi nahi. Aur raja ko apne rasoiye ki baahein dikh gayi hain. | P2C06S27 EXT. THE GRAZING GROUNDS OF MATSYA — SUNSET: FIREFLIES |
+| 4 | 30:38 | P2C06S35 INT./EXT. THE WOMEN'S COURT; THE CHARIOT YARD — MORNING: CLOTHS FOR OUR DOLLS | Jise Indra ne apna kavach diya tha, woh aaj ek kavach ulta pehen raha hai, taaki ek ladki hanse. | P2C06S36 EXT. THE NORTHERN PLAIN, BY THE CREMATION GROUND — MORNING: HAIR ON END |
+| 5 | 38:30 | P2C06S44 EXT. THE ŚAMĪ — MORNING: "I AM NOT A KLĪBA" | Jo subah se saarthi dhoondh raha tha, woh khud saarthi hai. | P2C06S45 EXT. THE ŚAMĪ; THE KURU LINE — MORNING: THE STRING |
+| 6 | 48:00 | P2C06S54 EXT. NORTHERN PLAIN — ONE CHARIOT AGAINST ALL — ELEVATION #5 | Sabha ka hisaab — Karṇa se, isi maidan mein. | P2C06S55 EXT. NORTHERN PLAIN — SAMMOHANA AND THE DOLLS' CLOTHS |
 
 ## P2C07 · शांतिदूत (30:45) — 3 breaks
 
