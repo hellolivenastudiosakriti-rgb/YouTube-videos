@@ -375,7 +375,7 @@ Every spoken line, with its verse. The Sanskrit is quoted only as a pāda for fi
 - B31.4: the same two shots again (fields, cows); the three old men who say nothing.
 
 **[DESIGN] (where the CE is silent):**
-- The sand map with clay seals, and the water-clock. A water-clock of this kind (a bowl with a hole that sinks) is known from later India; the CE does not name one here. It comes back when Bhīṣma counts the time (4.47, B36).
+- The sand map with clay seals, and the water-clock. A water-clock of this kind (a bowl with a hole that sinks) is known from later India; the CE does not name one here. It comes back when Bhīṣma counts the time (4.47, B35).
 - Suśarman's dress as a guest: dark hill-wool, an old scar, no armour.
 - The dots on the kitchen wall: thirteen after 4.23.27, one at the end of this sequence. The last one belongs to B32 (4.30.2: "their time was fully past").
 - Two lines drawn in the sand, two lines of dust.

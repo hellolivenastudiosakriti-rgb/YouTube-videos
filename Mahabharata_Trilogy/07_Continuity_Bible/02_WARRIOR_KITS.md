@@ -143,7 +143,7 @@ Two different armours: golden in the Virāṭa battle, white in the war. Do not 
 |---|---|---|---|
 | Duryodhana | 1.123.40; 1.124.30 | training mace | wood and iron, the twin of Bhīma's |
 | Maṇimat (B15 only) | 3.157.52–66 | a mace like lightning, an iron spear with a gold shaft, a burning trident | each is thrown once and lost: the mace misses, the spear goes through Bhīma's right arm, the trident breaks on his mace |
-| Duryodhana | 4.50.11 | golden armour in the Virāṭa battle | gold scales; the jewelled crown is shot off (4.61.27) |
+| Duryodhana | 4.50.11 | golden armour in the Virāṭa battle | look DUR_V, first seen in `P2C06S32-02`; gold scales; the jewelled crown is shot off (4.61.27) |
 | Duryodhana | 4.50.12; 6.17.25; 7.80.26 | **the elephant banner** | a jewelled elephant, gold-covered, with a hundred small bells. *Nāga* here is the elephant, not the serpent: read with 7.80.25, where Śala's silver elephant banner is like Indra's white elephant. [our reading; locked] |
 | Duḥśāsana | — | sword, bow | plain, rich hilt [DESIGN]. The hand that pulled the hair (2.60.22) is a prop: show it |
 | Śakuni | 2.44–2.67 | **the dice** | see `05_PROPS_CHAIN.md`. No sword on screen in Part 1 |
@@ -164,7 +164,7 @@ Two different armours: golden in the Virāṭa battle, white in the war. Do not 
 | Śatānīka, Madirāśva, Sūryadatta, Śaṅkha (Matsyas) | their armours, 4.30.10–14: see `05_PROPS_CHAIN.md`, `PR_ARMOUR_MATSYA` |
 | Suśarman of Trigarta | a golden chariot (4.31.18), a mace (4.32.5); a younger brother beside him (4.32.4) |
 | the four brothers under other names | borrowed coats of scales, "strong and supple" (4.30.24), bows of the Matsya armoury; nothing of their own: their weapons are in the śamī (4.5) |
-| Uttara | golden LION banner, white silver-like horses (4.33.17). The lion is left at the foot of the śamī (4.41.2); it is the same chariot under Arjuna's ape |
+| Uttara | golden LION banner, white silver-like horses (4.33.17). The lion is left at the foot of the śamī (4.41.2); it is the same chariot under Arjuna's ape. His own armour is like sunbeams (4.35.20), look UTR_C; the spare one he buckles on Bṛhannaḍā (4.35.19), look ARJ_Q. The bow he throws away (4.36.25) lies in the plain |
 | Prativindhya | white horses with black necks (7.22.20) |
 | Sutasoma | horses like bean flowers (7.22.21) |
 | Śatānīka | horses like śāla flowers (7.22.23) |

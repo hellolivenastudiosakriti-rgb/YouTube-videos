@@ -865,6 +865,16 @@ How to read a note:
 - **HOOK@154:** near the cremation ground they see the Kuru army, roaring like the sea (4.36.4–8). Uttara: "my hair is standing on end… turn back, Bṛhannaḍā" (4.36.9–16).
 - **HOOK@155:** he jumps down and runs (4.36.25). Arjuna runs after him, shaking his long braid and two red garments (4.36.27). The Kurus: "Something like a man, something like a woman… This is none but Dhanaṃjaya" (4.36.29–32).
 - **Cut:** after a hundred paces Arjuna catches him by the hair (4.36.37). Uttara: "a hundred niṣkas of gold… let me go!" (4.36.38–40). Arjuna, laughing: "If you don't dare fight, hold my horses" (4.36.42–45).
+- **Notes from the screenplay (24 Dec):**
+  - Seven scenes, 6:00, 30 spoken lines, 81 pādas checked. Speech 80%: it is a comedy of talk.
+  - The verb "to laugh" runs through 4.35–4.36 seven times: Arjuna laughs three times, is laughed at twice, and twice laughter is what the prince fears.
+  - Uttara wants the Kurus to ask, "is this not Arjuna himself?" (4.34.9). They do, about the man running behind him (4.36.30–32).
+  - Draupadī tells the plain truth (4.34.12–15). At Khāṇḍava the CE names no charioteer (1.217.1).
+  - *Keśapakṣe parāmr̥śat* (4.36.37) is Kīcaka's act (4.15.7) with the opposite end: "do not be afraid" (4.36.44).
+  - The month-long war (4.34.3) is a duration, not a date.
+  - Not CE as well: "I will not speak to a klība" (*0626–*0628); Droṇa, Karṇa, Duryodhana speaking here (*0660–*0666).
+  - Production: `P2C06` old S32–S33 (3:15) become S32–S38 (6:00); old S34–S39 are now S39–S44. `P2C06` ≈124:00 – 171:00. Part 2 is 226:00.
+- **Screenplay:** `../03_Screenplays/1B/B33_Uttar_aur_Brihannada.md` (v1, 24 Dec).
 
 **B34 · The śamī: "I am Arjuna" (2:37–2:44)**
 - **HOOK@157:** Droṇa reads the omens: "This is the great archer in a eunuch's dress — Pārtha, no doubt" (4.37.3–8). Karṇa: "Arjuna isn't a sixteenth part of me" (4.37.13). Duryodhana: "If this is Pārtha… they will wander twelve more years" (4.37.14–15).

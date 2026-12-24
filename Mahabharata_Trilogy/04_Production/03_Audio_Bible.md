@@ -202,7 +202,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C06_D | The dance hall (S16–S17) | SIL | NO MUSIC: two breaths, and a wall of ankle-bells | 0:00 |
 | MUS_P2C06_E | The tree; a hundred and five (S18-11, S19) | FLOW | begins as one low stroke on her last word; then low drums, running, no brass and no victory theme; it stops dead when he touches the knot (S19-08) | 0:45 |
 | MUS_P2C06_F | The spies; little of the time (S22–S23) | FLOW | THM_DURYODHANA very low, one drum and one reed, only in the gaps of the water-clock's drip | 1:50 |
-| MUS_P2C06_G | Uttara boasts | FLOW | comic cue | 1:00 |
+| MUS_P2C06_G | The prince without a charioteer (S33, S35, S36-01) | FLOW | one cheeky reed and a small hand-drum, strutting; it trips over its own feet on the name "Arjuna" (S33-04); in S35 it dances round the armour; in S36 it is cut off by the sight of the army, in the middle of a flourish | 2:30 |
 | MUS_P2C06_H | The śamī reveal | FLOW | THM_ARJUNA, ten names like hammer-blows | 2:00 |
 | MUS_P2C06_I | One chariot against six | FLOW | THM_WAR with THM_ARJUNA on top | 3:00 |
 | MUS_P2C06_J | Sammohana and the cloths | FLOW | eerie-comic hush | 1:30 |
@@ -217,6 +217,9 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C06_S | Fireflies (S27) | FLOW | one long string tone and a slow frame drum heard as if through dust; a single glassy shimmer when the arrows light up (S27-04); breaks off in the dark | 0:40 |
 | MUS_P2C06_T | The tree; the old man with the mace (S29-04 to S30) | FLOW | THM_BHIMA hinted on low drums and one happy double-reed; in S30-04 it turns into a stamping folk dance for an old man; ends on the lion's one bar | 0:55 |
 | MUS_P2C06_U | By the fire (S31) | FLOW | one plucked string, warm, unhurried; THM_DHARMA only in the last three notes of S31-06; it stops dead with the bangles (S31-09) | 0:40 |
+| MUS_P2C06_V | The raid at sunrise; the bow-vīṇā (S32) | FLOW | THM_DURYODHANA very low in mist, axles as its rhythm; it gives way to one plucked vīṇā string that is being tuned up, and up (S32-08) | 0:45 |
+| MUS_P2C06_W | The little elephant (S34) | FLOW | a vīṇā and two small bells; a big slow step and three quick ones | 0:20 |
+| MUS_P2C06_X | The run; a hundred paces (S37 to S38) | FLOW | dry frame-drum, running, half comic; under it, from S37-06 on, two notes of THM_ARJUNA that nobody has heard for a year; stops dead on the hand (S38-01); one low note at the end, towards the tree | 0:50 |
 | MUS_P2C07_A | Wedding at Upaplavya | FLOW | joyous wedding song with wordless women's chorus, shehnai, drums | 2:00 |
 | MUS_P2C07_B | Kṛṣṇa's choice | FLOW | THM_KRISHNA, a small smile in music | 1:30 |
 | MUS_P2C07_C | Śalya trapped | FLOW | ironic feast cue | 1:00 |
@@ -471,6 +474,9 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | SFX_WATER_CLOCK | A sinking-bowl clock [DESIGN] | EL | slow water drops into a small copper bowl floating in a basin, the bowl filling, a soft gulp as it sinks, then one stroke of a small bronze gong | 8s |
 | SFX_ARMY_MARCH_FAR | An army, very far below (4.29.27–28) | EL | thousands of feet, hooves and wooden wheels heard from very far away and high above, like surf | 10s |
 | SFX_CATTLE_DRIVEN | A herd driven off (4.30.3, 7) | EL | hundreds of humped cattle running, hooves on dry earth, frightened lowing, small brass bells, men whistling and shouting without words | 8s |
+| SFX_VINA_STRING | A vīṇā string tightened (S32-08) | EL | one gut string on a gourd vīṇā, plucked and tuned slowly upward by a wooden peg, close, a dry room | 4s |
+| SFX_LAUGH_GIRLS | The girls laugh (4.35.18) | EL | a dozen girls of twelve to fifteen laughing until they cannot stand, friendly, anklets and bangles, a stone court | 5s |
+| SFX_LAUGH_SOLDIERS | Some soldiers laugh (4.36.28) | EL | rough laughter of a few dozen men outdoors, that thins out man by man into silence, wind | 5s |
 | SFX_HOOVES_GROUND | Chariot touches the earth | EL | a sound like a bone breaking under the earth, then hooves hitting ground | 3s |
 | SFX_WATER_RISE | Duryodhana rises from the lake | EL | a big armoured man rising slowly out of a still lake, water pouring off bronze and a heavy iron mace, a long angry breath | 5s |
 | SFX_JEWEL_TEAR | The jewel given up | EL | a small wet tearing of skin and a click of stone, very close, then a held breath let out | 3s |
@@ -685,6 +691,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | VOX_U95 | An Upakīcaka | a big man of thirty-five, Kīcaka's voice but rougher; hoarse with real tears, then cold; thin with fear at the end (4.22.5–7; 4.22.23) | Creative · 0.85 · 0.4 |
 | VOX_U96 | A spy of Duryodhana | a man of forty; dry, tired, exact, used to speaking low; a little proud at the end (4.24.9–21) | Natural · 0.85 · 0.3 |
 | VOX_U97 | The head cowherd of Virāṭa | a man of forty-five, countryman; out of breath, ashamed that he was beaten (4.30.4–7) | Natural · 0.95 · 0.35 |
+| VOX_U98 | The overseer of Virāṭa's cattle | a stout man of fifty-five, half steward, half poet; panic first, then a flourish he has polished for years (4.33.7–20) | Natural · 1.0 · 0.4 |
 | VOX_CROWD | Crowd lines ("धिक्!", "भीष्म!", "अर्जुन!") | build from 12 different utility voices, each line generated 3× with slight variation, layered and panned | — |
 
 ---

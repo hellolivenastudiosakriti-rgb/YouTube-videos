@@ -554,9 +554,14 @@ VI-04-06 · Title · TAG · CE ref
 - The chief herdsman finds "the Matsya's proud son, Bhūmiṃjaya by name" (4.33.7–9). Lines (CE): "The king left you as guardian of the empty city (4.33.10–11). He boasts of you in the assembly (4.33.12–13). Play the bow-vīṇā among the enemy — its strings the bowstring, its notes the arrows (4.33.14–16). Let your white horses be yoked and your golden lion banner raised" (4.33.17).
 - He says this among the women; Uttara answers, boasting (4.33.21).
 - ⚠ Not CE: "as Arjuna is the refuge of the Pāṇḍavas, so are you" (*0618–*0622).
+- Lines (CE), exact: "Its rests are the loops, its string the bowstring, its neck the bow, its notes the arrows: play that resounding bow-vīṇā in the midst of the enemy" (4.33.16).
+- ⚠ *śūnya*, "empty": 4.33.11; 4.34.8; 4.36.15, 33. The hour: 4.42.11 (sunrise).
+- Film: B33.1. Ganguli: Section XXXV.
 
 **VI-06-02 · Uttara's boast** · `MAIN` · CE 4.34.1–9
-- Lines (CE): Uttara: "I'd follow the cattle today — if only I had a charioteer (4.34.1–2). Mine was killed in that battle twenty-eight nights or a month ago (4.34.3). I'd terrify Duryodhana, Bhīṣma, Karṇa, Kṛpa, and Droṇa with his son (4.34.4–7). Let the Kurus see my valour today — 'Is this Pārtha Arjuna himself attacking us?'" (4.34.9).
+- Lines (CE): Uttara: "I'd follow the cattle today — if only I had a charioteer (4.34.1–2). In that great battle of twenty-eight nights, or surely a whole month, my charioteer was killed (4.34.3). I'd terrify Duryodhana, Bhīṣma, Karṇa, Kṛpa, and Droṇa with his son (4.34.4–7). Let the Kurus see my valour today — 'Is this Pārtha Arjuna himself attacking us?'" (4.34.9).
+- ⚠ 4.34.3 has the accusative of duration: a battle that LASTED twenty-eight nights or a whole month. The CE tells of no such war. "What could I do, when I was not there?" (4.34.8).
+- Film: B33.2. Ganguli: Section XXXVI.
 
 **VI-06-03 · Draupadī names Bṛhannaḍā** · `MAIN` · CE 4.34.10–19
 - Pāñcālī cannot bear his repeated mention of Arjuna among the women (4.34.10); she comes forward, as if shy (4.34.11).
@@ -564,36 +569,51 @@ VI-04-06 · Title · TAG · CE ref
 - Uttara sends his sister to the dance hall (4.34.18–19).
 - ⚠ Not CE: Arjuna secretly prompting Draupadī (*0623); Uttara's "I won't speak to a eunuch" vow (*0625–*0628).
 - Film: in the CE Draupadī acts on her own, stung by his boasting.
+- ⚠ At Khāṇḍava the CE names no charioteer; the two are on two chariots (1.217.1). Every word she says is true of Arjuna himself.
+- ⚠ 4.2.27: he had planned to hide "like Nala"; Nala too became a charioteer (B10).
+- Film: B33.2. Ganguli: Section XXXVI.
 
 **VI-06-04 · Uttarā: "Or I will give up my life"** · `MAIN` · CE 4.35.1–13
 - He laughs to see his friend the princess (4.35.1–2). Lines (CE): Uttarā: "The Kurus are driving off our cattle; my brother's charioteer was killed; the sairandhrī told him of your skill. Be my brother's charioteer. If you won't do this when I ask you out of love, I will give up my life" (4.35.3–7).
 - She follows him "like a baby she-elephant after a rutting elephant" (4.35.8–9). Lines (CE): Uttara: "Hold my horses as you did for Arjuna" (4.35.10–13).
 - ⚠ Not CE: Uttarā as "śikhaṇḍinī" and her long description (*0629–*0630); "I'd walk into fire for you" (*0633).
+- ⚠ *praṇayāt*, "out of love" (4.35.7). Compare Kīcaka in 4.14.2.
+- Film: B33.3 and B33.4. Ganguli: Section XXXVII.
 
 **VI-06-05 · The armour upside-down; "cloths for our dolls"** · `MAIN` · CE 4.35.14–26
 - Lines (CE): Bṛhannaḍā: "What ability have I to drive in battle? Song, dance, instruments — those I'll do" (4.35.14–15). Uttara: "Be a dancer again later; get on my chariot" (4.35.16).
 - Knowing everything, he clowns before Uttarā; he throws the armour upward and pulls it onto his body as if he did not know how (ūrdhvam utkṣipya); the girls laugh; Uttara himself puts it on him (4.35.17–19).
 - Lines (CE): the girls: "Bring us fine colourful cloths for our dolls — after you beat Bhīṣma, Droṇa and the Kurus" (4.35.22–23). Arjuna, laughing, in a voice like thunder: "If this Uttara defeats those great warriors, I'll bring you divine cloths" (4.35.24–25).
 - ⚠ Not CE: women and brāhmaṇas blessing the chariot (*0643); "none equal to Bṛhannaḍā — Mātali, Dāruka…" (*0635).
-- Film: the CE comedy beat; pays off at 4.61 and 4.65 (the cloths).
+- Film: the CE comedy beat; pays off at 4.61.12–15 and 4.64.34–35 (the cloths).
+- ⚠ *pāñcālikā*, "doll", stands only here in the whole CE (4.35.23).
+- Film: B33.4. Ganguli: Section XXXVII.
 
 **VI-06-06 · "My hair is standing on end"** · `MAIN` · CE 4.36.1–24
 - Lines (CE): Uttara: "Drive to where the Kurus went" (4.36.1–2). Not far out, near the cremation ground, they come upon the Kuru army, roaring like the sea, its dust touching the sky (4.36.4–8).
 - Lines (CE): Uttara: "I can't fight the Kurus — look, my hair is standing on end (4.36.9–13). My father took the whole army and left me in an empty city. Alone, a boy, untrained — turn back, Bṛhannaḍā" (4.36.15–16).
 - Lines (CE): Arjuna: "You boasted of manhood to the women; if you go home without the cows, men and women will laugh at you. I too was praised by the sairandhrī; I can't go back without the cattle" (4.36.17–23). Uttara: "Let the Kurus take the Matsyas' wealth; let them laugh at me" (4.36.24).
 - ⚠ Not CE: "I'll drink sour gruel; I have no use for cows" (*0652–*0657, App. 35).
+- ⚠ *notsahe* (4.36.9) and *notsahase* (4.36.42): the same verb. *bālaḥ* (4.36.16) and *bālabhāvāt* (4.36.33).
+- ⚠ The verb "to laugh" seven times in 4.35–4.36: 4.35.1, 18, 24; 4.36.21, 24, 28, 41.
+- Film: B33.5. Ganguli: Section XXXVIII.
 
 **VI-06-07 · The prince runs; the braid flies** · `MAIN` · CE 4.36.25–36
 - He jumps down, earrings swinging, throws down his bow, and runs (4.36.25). Lines (CE): Bṛhannaḍā: "Flight is not a kṣatriya's dharma; better to die in battle" (4.36.26).
 - Arjuna leaps down and runs after him, shaking his long braid and his two red garments (4.36.27); soldiers who do not know him laugh at the sight (4.36.28).
 - Lines (CE): the Kurus: "Who is this, hidden like fire in ash? Something like a man, something like a woman; Arjuna's head and neck, the same arms, the same stride. This is none but Dhanaṃjaya (4.36.29–32)… Virāṭa's only son has made Arjuna his charioteer" (4.36.33–35). They debate and cannot decide (4.36.36).
 - ⚠ Not CE: Droṇa, Karṇa or Duryodhana naming him here (*0659–*0666). In the CE the speakers are not named.
+- Lines (CE), exact: "One son of Virāṭa, left in the empty city: it is he who has come out, from boyishness, not from manhood" (4.36.33).
+- ⚠ *rathāt praskandya kuṇḍalī*: also 4.30.4; 4.32.32; 4.38.14. *palāyanam*: compare 3.255.58.
+- Film: B33.6. Ganguli: Section XXXVIII.
 
 **VI-06-08 · Caught by the hair; the bribe** · `MAIN` · CE 4.36.37–47
 - After a hundred paces Arjuna catches him by the hair (4.36.37).
 - Lines (CE): Uttara: "I'll give you a hundred niṣkas of gold, eight beryls set in gold, a chariot with a golden pole, and ten rutting elephants — let me go, Bṛhannaḍā!" (4.36.38–40).
 - Lines (CE): Arjuna, laughing: "If you don't dare fight, hold my horses. Don't be afraid — you are a kṣatriya. I will fight the Kurus and win back your cattle; you be the charioteer" (4.36.42–45). He lifts the struggling boy onto the chariot (4.36.46–47).
 - ⚠ Not CE: "Don't grab me — I'm your slave" (*0668); clutching his feet (*0670); bribes of villages, horses and girls, "I want to see my mother" (*0671–*0676).
+- ⚠ *keśapakṣe parāmr̥śat*: in the Virāṭa Parva only here and in 4.15.7. Bhīma and Jayadratha: 3.256.2.
+- Film: B33.7. Ganguli: Section XXXVIII.
 
 **VI-06-09 · Droṇa reads the omens** · `MAIN` · CE 4.37
 - Seeing the eunuch-dressed figure drive to the śamī with Uttara, Bhīṣma, Droṇa and the Kuru leaders are frightened (4.37.1–2).

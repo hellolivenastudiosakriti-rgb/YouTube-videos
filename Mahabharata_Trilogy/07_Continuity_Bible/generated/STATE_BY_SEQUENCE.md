@@ -1725,3 +1725,25 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 - `LOC_VIRATA_PALACE`: the last dot
 - `LOC_VIRATA_PALACE`: the king is away
 - `LOC_VIRATA_PLAINS`: the raid and the night battle
+
+## B33 · Uttara and Bṛhannaḍā · year 54
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_V | Bhishma · Virāṭa's plain | looks 85–90 (truly 151) |
+| ARJ_G | Arjuna · Bṛhannaḍā | ~52 |
+| ARJ_Q | Arjuna · Bṛhannaḍā in the prince's spare armour | ~52 |
+| KRN_E | Karna · Senāpati (war) | ~58 |
+| DRP_E | Draupadi · Sairandhrī | ~50 |
+| DUR_V | Duryodhana · On Virāṭa's plain | ~53 |
+| DRO_D | Drona · War (85) | ~84 |
+| KRP_B | Kripa · War | looks 80 (truly 96–133) |
+| ASW_B | Ashvatthama · War | ~54 |
+| UTR_A | Uttara · The young prince | ~17 |
+| UTR_C | Uttara · In armour bright as the sun | ~17 |
+| UTA_A | Uttaraa · Rājakumārī | ~15 |
+
+**Places:**
+- `LOC_SHAMI_CREMATION`: seen from the plain
+- `LOC_VIRATA_PALACE`: the morning of the dolls
+- `LOC_VIRATA_PLAINS`: the north

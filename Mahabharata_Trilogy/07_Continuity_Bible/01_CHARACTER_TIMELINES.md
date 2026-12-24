@@ -95,8 +95,9 @@ Where the CE is silent, the detail is [DESIGN]. It is still locked.
 | ARJ_F | 3.161.17 – 3.173.22 | 47 | ~45 | groomed beard; **matted locks under the kirīṭa** (3.161.19; 3.162.10) | gold garland, new ornaments, heavenly garments (3.161.19; 3.171.4–6) | armour, any weapon in the look | He comes down in Indra's chariot; he tells his own tale in this dress (3.163–3.171) |
 | ARJ_Y | 3.165.13 – 3.170.62 ; 3.172.1 – 3.172.23 | 47 | ~45 | groomed beard; matted locks under the kirīṭa | **Indra's armour** (3.165.14; 3.172.5), Gāṇḍīva with the unwearing string, two quivers, the conch | the bark and deerskin of his tapas | In his tale after Indra arms him; and on the last morning, when he shows the weapons |
 | ARJ_Z | 3.232.21 – 3.235.25 ; 3.253.17 – 3.256.30 ; 3.295.11 – 3.298.28 | 52 to 53 | 50–51 | beard, matted locks tied up | uncuttable armour worked with river-gold (3.233.2) over bark and deerskin; two quivers, Gāṇḍīva | the kirīṭa; Indra's armour (ARJ_Y) | Against the gandharvas, after Jayadratha, and at the lake (3.295.12); there also a sword (3.296.21). It is put on over the bark, never instead of it |
-| ARJ_G | 4.10.1 – 4.40.22 ; 4.63.1 – 4.64.37 | 53 to 54 | 51–52 | long hair spread loose (4.10.2) with one braid in it (4.2.22; 4.10.5; 4.36.27); smooth face [DESIGN] | a woman's ornaments, big earrings, long gold-set conch bangles (4.10.1); two red garments when he runs (4.36.27) | weapons, kirīṭa, a claim that bangles "hide" the scars | Bṛhannaḍā |
-| ARJ_X | 4.40.23 – 4.62.11 | 54 | ~52 | smooth face; **white cloth tied over curly black hair (4.40.24)** | bright hand-guards (4.40.23), the two red garments girded tight, Gāṇḍīva, two quivers | bangles; the crown on his head [the CE calls him *kirīṭin* here, 4.49.2, as a name; read again at B39] | The battle in Virāṭa's plain |
+| ARJ_G | 4.10.1 – 4.35.18 ; 4.63.1 – 4.64.37 | 53 to 54 | 51–52 | long hair spread loose (4.10.2) with one braid in it (4.2.22; 4.10.5; 4.36.27); smooth face [DESIGN] | a woman's ornaments, big earrings, long gold-set conch bangles (4.10.1); two red garments when he runs (4.36.27) | weapons, kirīṭa, a claim that bangles "hide" the scars | Bṛhannaḍā |
+| ARJ_Q | 4.35.19 – 4.40.22 | 54 | ~52 | loose hair with one long braid (4.36.27); smooth face [DESIGN] | the bangles, the earrings, the two red garments (4.36.27), and a costly coat of armour that Uttara buckles on (4.35.19) | kirīṭa, Gāṇḍīva in the look | From the chariot yard to the foot of the śamī |
+| ARJ_X | 4.40.23 – 4.62.11 | 54 | ~52 | smooth face; **white cloth tied over curly black hair (4.40.24)** | bright hand-guards (4.40.23), the two red garments girded tight, Gāṇḍīva, two quivers | bangles; the crown on his head [the CE calls him *kirīṭin* here, 4.49.2, as a name; read again at B36] | The battle in Virāṭa's plain |
 | ARJ_H | 5.150 – 11 | 55 | ~53 | short beard with first grey [DESIGN]; the kirīṭa over a white cloth | bronze-scaled armour, Gāṇḍīva, two quivers, Devadatta | bangles | The war |
 | ARJ_I | 4.65.1 – 5 ; 12 – 15 | 54 to 72 | 52–70 | trimmed beard, grey at the temples | kirīṭa, white silk, gold border | | |
 | ARJ_J | 16 – 18 | 91 | ~89 | white hair and beard | bark cloth; Gāṇḍīva until Agni asks for it back (17.1.33–40) | Gāṇḍīva after 17.1.40 | |
@@ -179,7 +180,7 @@ His armour is another clock. It is not metal and not worn: it is skin that gleam
 | KRN_C | 1.205.1 – 3.294.36 | 24 to 53 | 28–57 | short beard, hair tied back | born armour, earrings, crimson-and-gold Aṅga silk | scars; the name "Vijaya" for his bow in Parts 1 and 2 | |
 | KRN_N | 3.284.1 – 3.294.38 | 53 | ~57 | short beard, hair loose | born armour, earrings, a plain white cloth with a crimson border | royal silk, armlets, any weapon | His bed on the night of the dream, and the river. The same body that stood in the arena in white (KRN_B) |
 | KRN_D | 3.294.37 – 5 | 53 to 55 | 57–59 | short beard; the same radiance (3.294.31–32) | **no born armour, whole bare earlobes, no scar**; he now holds Indra's Śakti | the born armour, the earrings | He cut them off (3.294.35–38) |
-| KRN_E | 4.35 – 4.62.11 ; 7 – 8 ; 15 ; 18 | 54 to 55 | 58–59 | beard, bronze helmet-band | ordinary armour; elephant-girth banner (4.50.15); the Śakti until Ghaṭotkaca falls (7.154); the bow Vijaya named (8.22; 8.42.52) | born armour; the Śakti after 7.154 | Every battle after the armour is gone |
+| KRN_E | 4.33.1 – 4.62.11 ; 7 – 8 ; 15 ; 18 | 54 to 55 | 58–59 | beard, bronze helmet-band | ordinary armour; elephant-girth banner (4.50.15); the Śakti until Ghaṭotkaca falls (7.154); the bow Vijaya named (8.22; 8.42.52) | born armour; the Śakti after 7.154 | Every battle after the armour is gone |
 
 ---
 
@@ -192,8 +193,9 @@ His armour is another clock. It is not metal and not worn: it is skin that gleam
 | DUR_O | 1.124.21 – 1.127.24 ; 1.128.3 – 1.128.6 | 18 to 19 | 17–18 | beard coming in | black-and-gold scaled cuirass, armlets, tight belt; a plain training mace (1.124.30) |  | The arena |
 | DUR_C | 1.175.1 – 3.11.39 | 22 to 41 | 21–40 | thick moustache, short beard | jewelled diadem, crimson-and-black silk | | From 3.11.33–34 he is under Maitreya's curse on the thigh |
 | DUR_F | 2.43.6 – 2.43.36 ; 2.46.26 – 2.46.35 | 40 | ~39 | as DUR_C, wet hair | the clothes the king has given him (2.43.6), not his own | diadem, his red-and-black silk | He rides home in them. 2.46.26–35 = he remembers it |
-| DUR_D | 3.225.1 – 5 ; 15 | 52 to 54 | 51–53 | moustache with grey | jewelled diadem, black-and-gold silk; an ELEPHANT ornament on the armlet | a serpent badge | In the Virāṭa battle: golden armour (4.50.11). Arjuna's arrow cuts his crown (4.61.27) |
+| DUR_D | 3.225.1 – 4.32.50 ; 4.63.1 – 5 ; 15 | 52 to 54 | 51–53 | moustache with grey | jewelled diadem, black-and-gold silk; an ELEPHANT ornament on the armlet | a serpent badge | In the Virāṭa battle he is DUR_V |
 | DUR_Z | 3.230.1 – 3.235.25 | 52 | ~51 | moustache with grey | a gold-washed cuirass over his black-and-gold silk, quiver, bow; from 3.231.6 dusty, the diadem crooked [DESIGN] | the golden armour of the Virāṭa battle | The lake. He goes home in it; at the camp he is DUR_D again |
+| DUR_V | 4.33.1 – 4.62.11 | 54 | ~53 | moustache with grey | golden armour (4.50.11), jewelled crown; the elephant banner (4.50.12) | black silk without armour | Virāṭa's plain. Arjuna's arrow cuts his crown (4.61.27) |
 | DUR_K | 3.239.16 – 3.240.40 | 52 | ~51 | loose hair, no diadem | kuśa and bark (3.239.17) | any gold, any weapon | One night. The man who came to laugh at bark cloth wears it |
 | DUR_E | 6 – 11 ; 18 | 55 | ~54 | moustache with grey | bronze-scaled armour, iron mace, jewelled elephant banner with bells (7.80.26) | a serpent banner | |
 | DUH_A | 1.107.34 – 1.123.3 | 1 to 15 | 0–14 | | white cotton, mud | | |
@@ -450,7 +452,8 @@ These people have one look, or two far apart. The window is what matters.
 | VRT_B | 5.150 – 7 | 55 | ~72 | |
 | SDS_A | 4.8 – 5 | 53 to 54 | 45–46 | |
 | KCK_A | 4.13.1 – 4.21.67 | 54 | ~41 | |
-| UTR_A | 4.12 – 4.67 | 53 to 54 | 16–17 | first seen beside his father at the dice (4.12.3) |
+| UTR_A | 4.12.1 – 4.35.18 ; 4.63.1 – 4.67 | 53 to 54 | 16–17 | first seen beside his father at the dice (4.12.3) |
+| UTR_C | 4.35.19 – 4.62.11 | 54 | ~17 | armour like sunbeams (4.35.20), earrings (4.36.25); he has it on all day |
 | UTR_B | 5.150 – 6 | 55 | ~18 | The war |
 | UTA_A | 4.10 – 5 | 53 to 54 | 14–15 | |
 | UTA_B | 7 – 14 | 55 | ~16 | |
@@ -517,10 +520,10 @@ The checker reads this table. Every row is a deliberate choice: a memory, a visi
 
 Only the looks in this list may have a weapon or armour inside their description. The checker stops everything else.
 
-- **The five brothers:** YUD_O, YUD_H, BHM_O, BHM_N, BHM_F, BHM_H, ARJ_O, ARJ_U, ARJ_N, ARJ_L, ARJ_Y, ARJ_Z, ARJ_X, ARJ_H, NAK_O, NAK_N, NAK_H, SAH_O, SAH_N, SAH_H, YUD_P, BHM_P, BHM_Q, BHM_U, BHM_V, BHM_Z, NAK_P, NAK_Z, SAH_P, SAH_Z, YUD_Z
+- **The five brothers:** YUD_O, YUD_H, BHM_O, BHM_N, BHM_F, BHM_H, ARJ_O, ARJ_U, ARJ_N, ARJ_L, ARJ_Y, ARJ_Z, ARJ_Q, ARJ_X, ARJ_H, NAK_O, NAK_N, NAK_H, SAH_O, SAH_N, SAH_H, YUD_P, BHM_P, BHM_Q, BHM_U, BHM_V, BHM_Z, NAK_P, NAK_Z, SAH_P, SAH_Z, YUD_Z
 - **Karṇa (born armour, or ordinary armour after 3.294):** KRN_A, KRN_Y, KRN_B, KRN_F, KRN_C, KRN_N, KRN_E
-- **The Kauravas:** DUR_O, DUR_Z, DUR_E, DUH_O, DUH_Z, DUH_C, VIK_Z, YUY_B, LKM_A, DSN_A
+- **The Kauravas:** DUR_O, DUR_Z, DUR_V, DUR_E, DUH_O, DUH_Z, DUH_C, VIK_Z, YUY_B, LKM_A, DSN_A
 - **The elders:** BHS_F, BHS_V, BHS_D, BHS_E, PAN_C, SMD_A, DRO_D, KRP_B, ASW_B, BHU_A
 - **Kṛṣṇa and the Vṛṣṇis:** KRS_F, KRS_C, SYK_A, KTV_A, ABH_A, SMB_B, PDY_A
-- **Kings and allies:** CKR_A, SLV_A, DRU_C, DHD_A, DHD_B, SKH_B, SHL_B, JYD_B, VRT_B, VRT_C, UTR_B, SNK_A, SSM_A, ULK_B, BGD_A, DKT_A, SBP_A, UTM_A, YDM_A, UPP_PRA, UPP_SUT, UPP_SKR, UPP_STN, UPP_SSN, EKL_A, BBV_A, IRV_A, JRH_A
+- **Kings and allies:** CKR_A, SLV_A, DRU_C, DHD_A, DHD_B, SKH_B, SHL_B, JYD_B, VRT_B, VRT_C, UTR_B, UTR_C, SNK_A, SSM_A, ULK_B, BGD_A, DKT_A, SBP_A, UTM_A, YDM_A, UPP_PRA, UPP_SUT, UPP_SKR, UPP_STN, UPP_SSN, EKL_A, BBV_A, IRV_A, JRH_A
 - **Gods, gandharvas, rākṣasas, Rāma Jāmadagnya:** SUR_C, SHV_A, SHV_B, GCH_A, ANG_A, CTS_B, GHT_A, GHT_B, ALM_A, PRM_A

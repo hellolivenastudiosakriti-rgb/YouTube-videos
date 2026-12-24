@@ -221,6 +221,7 @@
 | ARJ_Y | CH_ARJUNA | Armed by Indra | ~45 | P2 | full | P2C04 | groomed beard, matted locks under the gold diadem (3.165.13); Indra's armour, uncuttable, bright, close as skin (3.165.14; 3.172.5) [DESIGN: fine gold scales], ornaments that match his own beauty (3.165.13), Gāṇḍīva with its new string, two great quivers, a white conch at the hip (3.165.22) |
 | ARJ_Z | CH_ARJUNA | Armed in the forest | 50–51 | P2 | full | P2C04–P2C05 | beard, matted locks tied up; bark cloth and deerskin, and over them uncuttable armour worked with bright river-gold [CE 3.233.2] [DESIGN: dark scales with a gold-wire edge, forest dust on it]; a leather arm-guard, two great quivers, Gāṇḍīva |
 | ARJ_G | CH_ARJUNA | Bṛhannaḍā | 51–52 | P2 | full | P2C05–P2C06 | in a woman's guise: very long hair, one braid in it and the rest spread loose over the shoulders, large earrings, long conch bangles set with gold, two red garments of a woman (4.2.21–22; 4.10.1–2, 5; 4.36.27), kohl-lined eyes [clean-shaven and the kohl are DESIGN] |
+| ARJ_Q | CH_ARJUNA | Bṛhannaḍā in the prince's spare armour | ~52 | P2 | single | P2C06 | very long loose hair with one braid in it, large earrings, long conch bangles set with gold, a woman's two red garments, and over them a costly coat of gilded armour buckled on by somebody else, a little too narrow (4.35.19; 4.36.27) [the gilding and the fit are DESIGN] |
 | ARJ_H | CH_ARJUNA | Kirīṭī (war) | ~53 | P2,P3 | full | P2C08, P3C01–P3C08 | short beard with first grey at the temples, white cloth tied over the hair under the gold diadem, bronze-scaled armour over quilted cotton, two great quivers, Gāṇḍīva; Devadatta conch |
 | ARJ_I | CH_ARJUNA | Rāja (Upaplavya / Hastinapura) | 52–70 | P2,P3 | full | P2C06–P2C07, P3C09–P3C10 | trimmed beard with grey at the temples, gold diadem, white wild-silk garments with a gold border, gold armlets |
 | ARJ_J | CH_ARJUNA | Vṛddha | ~89 | P3 | full | P3C10 | white beard and hair, lean, slightly stooped, bark-cloth garments |
@@ -235,7 +236,7 @@
 | ARJ_U | CH_ARJUNA | Armed, before Gāṇḍīva | 22–33 | P1 | single | P1C05 | short trimmed black beard, hair tied high with a gold-threaded band, a leather-and-bronze cuirass over white and saffron cotton, a sword at his side, lizard-skin finger-guards, a plain dark horn bow, one quiver (1.205.21; 1.212.5) [the make of the bow and the cuirass is DESIGN] |
 | ARJ_V | CH_ARJUNA | Snātaka on the road east | ~38 | P1 | single | P1C06 | short trimmed black beard, hair tied plainly, the fine clean pale garments of a brāhmaṇa snātaka, bare arms marked by the bowstring, no gold, no weapon (2.18.22–23; 2.19.39) [the colour is DESIGN] |
 | ARJ_W | CH_ARJUNA | Tīrtha pilgrim (the twelve years) | 22–33 | P1 | single | P1C05 | short trimmed black beard, hair tied high with a plain white band, plain white cotton lower garment and upper cloth, no gold, barefoot [DESIGN: the CE says only that he is consecrated for brahmacarya, 1.205.30] |
-| ARJ_X | CH_ARJUNA | On Virāṭa's plain | ~52 | P2 | full | P2C06 | clean-shaven, curly black hair tied up in a white cloth, bright leather hand-guards (4.40.23–24), a woman's two red garments girded tight (4.36.27), Gāṇḍīva in hand, two great quivers [to be read again with the CE when B39 is written] |
+| ARJ_X | CH_ARJUNA | On Virāṭa's plain | ~52 | P2 | full | P2C06 | clean-shaven, curly black hair tied up in a white cloth, bright leather hand-guards (4.40.23–24), a woman's two red garments girded tight (4.36.27), Gāṇḍīva in hand, two great quivers [to be read again with the CE when B34 is written] |
 | KRN_A | CH_KARNA | Śiśu (newborn) | newborn | P1,P2 | creature | P1C02, P2C05 | newborn boy with living golden armour grown on his chest like fine skin-scales and two small gold earrings whose shine lights his face (1.104.11) — organic, not metal plates |
 | KRN_Y | CH_KARNA | Vasuṣeṇa, a youth | 17–21 | P1 | single | P1C02–P1C03 | a lean, tall youth, hair loose to the shoulders; the born golden armour lies on his chest and back like living gold scales (1.104.11), two earrings that light his face; plain white lower cloth, bare feet [the age is DESIGN; the same face as KRN_B, younger] |
 | KRN_B | CH_KARNA | Kavacadhārī yuvā (the arena) | ~22 | P1 | full | P1C03–P1C04 | light stubble, hair loose to the shoulders, born-with golden armour covering chest and back like living gold scales that move with breath, two gold earrings whose shine lights his face (1.104.11), plain white lower garment [the garment is DESIGN; crown and ornaments are star *1425, not shown] |
@@ -336,6 +337,7 @@
 | DUR_C | CH_DURYODHANA | Yuvarāja (Sabhā era) | 21–40 | P1,P2 | full | P1C05–P1C07, P2C01 | thick moustache and short beard, jewelled diadem, crimson-and-black silk, heavy gold ornaments |
 | DUR_D | CH_DURYODHANA | Rājā (forest years, Udyoga) | 51–53 | P2,P3 | full | P2C04–P2C08, P3C10 | moustache with grey, jewelled diadem, black-and-gold silk, a gold elephant ornament on the armlet |
 | DUR_Z | CH_DURYODHANA | Armed at the lake | ~51 | P2 | single | P2C04 | moustache with grey, jewelled diadem; a gold-washed scale cuirass buckled over black-and-gold silk [CE 3.230.4: all armoured; the shape is DESIGN], a full quiver, a great bow |
+| DUR_V | CH_DURYODHANA | On Virāṭa's plain | ~53 | P2 | single | P2C06 | moustache with grey, a jewelled crown, a full coat of golden armour over black-and-gold silk (4.50.11; 4.61.27) |
 | DUR_K | CH_DURYODHANA | On the kuśa grass | ~51 | P2 | single | P2C04 | moustache with grey, hair loose, no diadem, no ornament; a rough skirt and shoulder-cloth of kuśa fibre and bark [CE 3.239.17], bare feet, lips closed |
 | DUR_E | CH_DURYODHANA | War | ~54 | P3 | full | P3C01–P3C10 | bronze-scaled armour, huge iron mace on the shoulder, jewelled elephant banner with hundreds of bells |
 | DUR_F | CH_DURYODHANA | In the clothes given at Indraprastha | ~39 | P1 | single | P1C06 | thick moustache and short beard, wet hair, no diadem, plain fine white garments that are not his own, his jaw set (2.43.6) [the colour is DESIGN] |
@@ -548,6 +550,7 @@
 | SDS_A | CH_SUDESHNA | — | 45–46 | P2 | full | P2C05–P2C07 | Matsya royal silk |
 | KCK_A | CH_KICHAKA | — | ~41 | P2 | full | P2C06 | perfumed silks, garlands, gold |
 | UTR_A | CH_UTTARA | The young prince | 16–17 | P2 | full | P2C05–P2C06 | young prince's silks |
+| UTR_C | CH_UTTARA | In armour bright as the sun | ~17 | P2 | single | P2C06 | a slim good-looking boy, large earrings, a very new, very bright coat of golden armour like sunbeams over a young prince's silks (4.35.20; 4.36.25) [the gold is DESIGN] |
 | UTR_B | CH_UTTARA | Kurukṣetra | ~18 | P3 | single | P3C02 | bronze-scaled armour over a young prince's silks, a spear |
 | UTA_A | CH_UTTARAA | Rājakumārī | 14–15 | P2 | full | P2C05–P2C07 | golden-fair princess, Matsya silk, dolls |
 | UTA_B | CH_UTTARAA | Vidhavā-mātā | ~16 | P3 | full | P3C04, P3C08, P3C09 | white mourning cotton, pregnant |
@@ -666,6 +669,7 @@
 | X_KURU_BRIDE | Dhṛtarāṣṭra's daughters-in-law | P1 | young royal wives in silk and gold, gathered around Gāndhārī (2.52.27, 32) |
 | X_KURU_RANI | The Kaurava princes' wives, years later | P2 | queens of about thirty-five to fifty in heavy silk and gold (3.226.20; 3.227.23; 3.228.24; 3.231.8): the same women as X_KURU_BRIDE [DESIGN: the colours of Dhṛtarāṣṭra's house, black, crimson and gold] |
 | X_GOPA | The king's cowherds, Samaṅga among them | P2 | herdsmen in short undyed cotton, staffs, flutes, brass bells, garlands on festival days; they sing, dance and play well (3.228.2; 3.229.7–8) |
+| X_GAVADHYAKSHA | The overseer of Virāṭa's cattle | P2 | a stout man of fifty-five in good cotton with a green border, a knotted tally-cord at the belt, a carved staff (4.33.7) [dress DESIGN] |
 | X_MALLA | Wrestlers from every quarter | P2 | hundreds of huge wrestlers with lions' shoulders, waists and necks, scrubbed clean, proud (4.12.13–14); tight cloths in many colours, dust on the hands [DESIGN] |
 | X_WEDDING_KINGS | The kings on their way to the wedding | P2 | eight or ten kings and hill princes in travelling silk and garlands, umbrellas over them (3.248.7; 3.249.6–8): a great bow, a golden chariot, a dark young man, a wide-eyed hill prince [DESIGN: no names on screen] |
 | X_SAUVIRA_PRINCES | The twelve princes of the Sauvīras | P2 | twelve young princes who stand behind Jayadratha's chariot with banners in their hands; bright red horses (3.249.9–10); six of them go in with him (3.251.8) [DESIGN: ochre and silver] |
@@ -685,6 +689,7 @@
 | CRE | Being | PARTS | DNA |
 |---|---|---|---|
 | CR_HORSE_WHITE_ARJUNA | Arjuna's white gandharva horses | P1,P2,P3 | four silver-white horses with golden garlands, like white clouds, swift |
+| CR_HORSE_UTTARA | Uttara's horses | P2 | four white horses like silver, garlands of gold on the neck (4.33.17; 4.36.3); from 4.41 on they draw Arjuna |
 | CR_HORSE_SAINYA_SUGRIVA | Kṛṣṇa's horses | P1,P2,P3 | Kṛṣṇa's four chariot horses: in front Sainya, dappled grey, and Sugrīva, pale bay; behind them Meghapuṣpa and Balāhaka, both dark grey; gold harness [all four and their places: 10.13.2; Sainya and Sugrīva alone are named in 2.2.13 and 3.23.45; the same four in every part; the colours are DESIGN] |
 | CR_HORSE_WAR | Generic war horses | P1,P2,P3 | Iron-Age war horses, lean, leather tack |
 | CR_ELEPHANT_WAR | War elephants | P1,P2,P3 | Indian elephants with rope-and-leather howdahs, bells |

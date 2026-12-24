@@ -76,7 +76,7 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 
 ---
 
-## 3. Every place of Films 1A and 1B up to B32
+## 3. Every place of Films 1A and 1B up to B33
 
 | PLACE | STATE | WINDOW (CE) | HOW IT LOOKS NOW | NEVER CHANGES |
 |---|---|---|---|---|
@@ -234,7 +234,7 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 | LOC_MATSYA_BORDER | the river road and the first fields | 4.5.1 – 4.5.8 | days on the wild southern bank; then ploughed land, low sun | seen once; her father's country is across the water (4.5.3) |
 | LOC_VIRATA_COURT | the six come | 4.6.1 – 4.11.13 | painted timber, golden bulls, a warm noisy court; morning sun through the east door; cattle yard and stable yard in gold dust | plan §2.5; the brass water-bowl near the door [DESIGN] |
 | LOC_VIRATA_COURT | the months | 4.12.1 – 4.12.32 | the same hall, at ease now: a ring of cushions round a dice board, cups, lamps at the dance; the yard with trained horses and kneeling bulls | plan §2.5; Kaṅka always at the king's left hand |
-| LOC_VIRATA_COURT | the kick | 4.15.6 – 4.15.36 | the same hall in the morning; the sun stands in the east door and throws long shadows up the floor to the dice board; laughter, then nothing | plan §2.5: the doorway; it comes back in 4.65 (B42) |
+| LOC_VIRATA_COURT | the kick | 4.15.6 – 4.15.36 | the same hall in the morning; the sun stands in the east door and throws long shadows up the floor to the dice board; laughter, then nothing | plan §2.5: the doorway; it comes back in 4.65 (B41) |
 | LOC_VIRATA_COURT | the night after the kick | 4.16.1 – 4.20.34 | the cattle yard, starlight; white cows lying down; calf-skins on straw (4.18.30) | plan §2.5 |
 | LOC_VIRATA_COURT | the night of the torches | 4.22.7 – 4.22.8 | one lamp; torches fill the east door from outside | plan §2.5; the same doorway as the kick |
 | LOC_VIRATA_COURT | the morning after | 4.23.1 – 4.23.10 | whispering; a broad column of smoke beyond the east door (4.23.7); the commander's seat is empty [DESIGN] | plan §2.5 |
@@ -249,13 +249,16 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 | LOC_VIRATA_PALACE | the morning after the pyre | 4.23.11 – 4.23.28 | the basin again; an emptying lane; the kitchen door; the dance hall washed and wet, sun in it, the pegs empty; no bed any more [DESIGN]; the queen's room | the crack in the floor; a stump and a pit of earth at the rampart; thirteen dots under the ten strokes |
 | LOC_VIRATA_PALACE | the last dot | 4.24.1 – 4.30.3 | the kitchen wall: ten strokes, a row of smears, one dot [DESIGN] | the strokes |
 | LOC_VIRATA_PALACE | the king is away | 4.30.4 – 4.32.50 | a high window over the gate; the rampart at sunrise, girls on it, drums below (4.32.50) | the stump and the pit at the rampart (4.22.18); the wall in the kitchen has no dots any more |
+| LOC_VIRATA_PALACE | the morning of the dolls | 4.33.7 – 4.35.26 | the women's court with trees, birds; the dance hall full of sun, the bell-pegs empty; a long gallery; the chariot yard by the gate | the trees; the glass-dark floor; the empty pegs |
 | LOC_KICHAKA_HOUSE | the feast laid for two | 4.14.7 – 4.15.6 | gold garlands, wine jars; a golden vessel left lying on the floor [DESIGN] | a short run from the hall |
 | LOC_KICHAKA_HOUSE | his last evening | 4.21.19 – 4.21.23 | a bronze mirror, one lamp, garlands, open boxes of sandal and gold [DESIGN] | seen no more |
 | LOC_VIRATA_RANGA | the festival | 4.12.12 – 4.12.26 | full day, flags, dust; seen once | the king's stand in the west, as in his hall [DESIGN] |
 | LOC_VIRATA_PLAINS | the land without fear | 4.24.1 – 4.29.28 | villages with wells, a plain of ripe grain, rain on one side and sun on the other, white herds without end (4.27.13–18); at the end, from very high, a line of dust on one edge, and a longer one on the other [DESIGN] | low hills all round; the same well, the same plain of grain |
 | LOC_VIRATA_PLAINS | the raid and the night battle | 4.30.1 – 4.32.50 | afternoon, white herds; sunset in dust, birds in the grass (4.31.5); one black muhūrta (4.32.1); a half moon [DESIGN]; one great tree with a good trunk, which stays standing (4.32.16–18); fires on the field | the low hills; the great tree |
+| LOC_VIRATA_PLAINS | the north | 4.33.1 – 4.62.11 | sunrise mist, white cattle; then a hard clear morning; an army like a grey sea, dust to the top of the sky (4.36.5–6); an open flat plain between it and one small chariot | the low hills; to one side the hill of the cremation ground |
 | LOC_SHAMI_CREMATION | the hiding | 4.5 | late light [DESIGN: the CE gives no time], the same evening in `P2C01S01`–`S03` and `P2C05S41`; one long bundle high up, one wrapped body tied to the trunk | the hill, the great śamī, the path below |
 | LOC_SHAMI_CREMATION | a hundred and five | 4.22.18 – 4.22.30 | before dawn; torches round a pyre laid and not lit; a line of fallen banyans, pippals and kiṃśukas (4.22.20); at dawn grey, like a felled forest (4.22.28). The śamī stands far off on its hill [DESIGN: the CE does not say that this is the same cremation ground] | the hill; the long bundle, which nobody looks at |
+| LOC_SHAMI_CREMATION | seen from the plain | 4.36.1 – 4.37.2 | morning, far off: a bare hill, one great dark tree alone on it (4.36.4; 4.37.1) | the hill, the śamī |
 | LOC_SHAMI_CREMATION | the taking down | 4.38 – 4.41 | ten months later, the ropes grey, the corpse a bundle of bones [DESIGN] | the same branch |
 
 ## 4. Places waiting for their scenes

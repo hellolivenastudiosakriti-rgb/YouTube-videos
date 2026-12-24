@@ -34,7 +34,7 @@
 **Is sequence ki sabse badi khoj (QR video ke liye): teen baar chhua, teesri baar Mrityu ko.**
 - Sanskrit mein ek hi shabd: *parāmr̥śat*. Poore Virāṭa Parva mein yeh sirf chaar baar aata hai.
 - **Pehli baar** Kīcaka Draupadī ka **haath** pakadta hai (4.15.6). **Doosri baar** unke **kesh** (4.15.7). **Teesri baar**, andhere mein, woh **Mrityu** ko chhoota hai (4.21.42): *mr̥tyuṁ sūtaḥ parāmr̥śat*.
-- (Chauthi baar Arjuna ek darr kar bhaagte rajkumar ke kesh pakdenge, use bachaane ke liye: 4.36.37, B36.)
+- (Chauthi baar Arjuna ek darr kar bhaagte rajkumar ke kesh pakdenge, use bachaane ke liye: 4.36.37, B33.)
 - Aur Bhīma ka pehla waar? **Kesh** (4.21.47).
 
 **Doosri khoj: ek hi vaakya, do muh.**
@@ -464,7 +464,7 @@ Every spoken line, with its verse. The Sanskrit is quoted only as a pāda for fi
 | 35 | Draupadī | "केवल तेरह दिन राजा मुझे…" | 4.23.27 | *trayodaśāhamātraṁ me rājā kṣamatu bhāmini*; *kr̥takr̥tyā bhaviṣyanti gandharvās te na saṁśayaḥ* | Let the king bear with me for just thirteen days, lady: then the gandharvas will have done their work |
 
 **Words that matter:**
-- **4.21.42** *śayānaṁ śayane tatra mr̥tyuṁ sūtaḥ parāmr̥śat*: "Death was lying there on the bed, and the sūta touched it". The form *parāmr̥śat* comes four times in the Virāṭa Parva. Kīcaka: her right hand (4.15.6), her hair (4.15.7), Death (4.21.42). The fourth is Arjuna, who seizes the fleeing Uttara by the hair to bring him back to courage (4.36.37, B36).
+- **4.21.42** *śayānaṁ śayane tatra mr̥tyuṁ sūtaḥ parāmr̥śat*: "Death was lying there on the bed, and the sūta touched it". The form *parāmr̥śat* comes four times in the Virāṭa Parva. Kīcaka: her right hand (4.15.6), her hair (4.15.7), Death (4.21.42). The fourth is Arjuna, who seizes the fleeing Uttara by the hair to bring him back to courage (4.36.37, B33).
 - **4.21.46** *īdr̥śas tu tvayā sparśaḥ spr̥ṣṭapūrvo na karhi cit*: Bhīma's joke is on the same idea, touch. And his first grip is the hair (4.21.47).
 - **4.21.1, 14, 36** "So I will do, as you say": Bhīma (*tathā bhadre kariṣyāmi yathā tvaṁ bhīru bhāṣase*), Kīcaka (*evam etat kariṣyāmi yathā suśroṇi bhāṣase*), Bhīma (*evam etat kariṣyāmi yathā tvaṁ bhīru bhāṣase*). Kīcaka keeps his word too: he comes alone, in the dark, and tells nobody.
 - **4.21.3cd = 4.21.16cd** *divātra kanyā nr̥tyanti rātrau yānti yathāgr̥ham*: she gives Kīcaka Bhīma's sentence, word for word. Same Hindi.

@@ -1,4 +1,4 @@
-# P2C06 · कीचक और बृहन्नडा — भाग २, अध्याय ६ (≈124:00 – 168:15)
+# P2C06 · कीचक और बृहन्नडा — भाग २, अध्याय ६ (≈124:00 – 171:00)
 **Logline:** Ek senapati raja ke saamne rani ki dasi ko laat maarta hai — aur ek rasoiya andhere mein use woh "sparsh" deta hai jo usne pehle kabhi nahi chhua. Phir Kuru sena Matsya ki gaayein lootne aati hai, aur ek kinnar-vesh nritya-shikshak rath ki rassi pakad kar Gāṇḍīva uthata hai.
 **Chapter hook (end):** Virāṭa ke sinhasanon par shwet vastron mein paanch purush — "ye to Indra ke aasan ke yogya hain."
 > **CE note:** Bṛhannaḍā ka vesh Arjuna ka apna chuna hua chhal hai — "main ṣaṇḍhaka hoon" ki pratigya, kyunki pratyancha ke ghaav chhupaaye nahi chhupte (4.2.21–22). **Urvaśī ka shaap CE mein nahi** — woh Āraṇyaka App. I No. 6 (03_006_0135, 0147) hai.
@@ -870,62 +870,194 @@
 - L03 · YUD_K · VOX_05 · [mild; every word meant] सदा अक्रूरता में लगे रहिए, सदा बहुत सुखी रहिए।… राजन्, आपके दूत तुरंत नगर जाएँ। {CE 4.32.47a–d}
 - L04 · VAI_A (V.O.) · VOX_00 · [wide awake, bright] दूत रात भर चले, और सूर्योदय के समय विराट के नगर के पास विजय की घोषणा करने लगे। {CE 4.32.50}
 
-## P2C06S32 · INT. HAREM — "SĀRATHI HO TO…" · ⏱ 1:30
-- **LOC:** LOC_VIRATA_PALACE (day)
-- **CAST:** UTR_A, DRP_E, UTA_A, ARJ_G, X_MAID
-- **CE:** 4.34–4.35 (the boast 4.34.1–9; Draupadī 4.34.12–16; Uttarā 4.35.3–7; Bṛhannaḍā demurs 4.35.14–16; the armour joke 4.35.17–18; dolls 4.35.22–25)
-- **HOOK:** "Kaurav sochenge — kahin yeh saakshaat Arjuna to nahi!" — aur jo sach mein Arjuna hai, woh kavach ulta pehen kar ladkiyon ko hansa raha hai.
-- **MUSIC:** MUS_P2C06_G (comic)
+## P2C06S32 · EXT./INT. THE NORTHERN PASTURES; THE WOMEN'S COURT — SUNRISE, THEN MORNING: THE GUARDIAN OF THE EMPTY CITY · ⏱ 0:52
+- **LOC:** LOC_VIRATA_PLAINS (the north; sunrise, mist); LOC_VIRATA_PALACE (the women's court with trees; the dance hall, one insert)
+- **CAST:** BHS_V, DRO_D, KRN_E, KRP_B, ASW_B, DUR_V, X_SOLDIER_KURU, X_GOPA, CR_COW, X_GAVADHYAKSHA, UTR_A, X_MAID, ARJ_G
+- **CE:** 4.33.1–21 (Duryodhana comes when the Matsya is away 4.33.1; the roll of the Kurus 4.33.2–3; sixty thousand cows inside a wall of chariots 4.33.5; the cry of the cowherds 4.33.6; the overseer on a chariot 4.33.7–8; Bhūmiṃjaya 4.33.9; "guardian of the empty city" 4.33.11; "worthy of me, a hero" 4.33.12; the bow-vīṇā 4.33.16; white horses, the golden lion 4.33.17; among the women 4.33.21; the sunrise 4.42.11; the golden armour 4.50.11. NOT CE: "as Arjuna is the refuge of the Pāṇḍavas" *0621)
+- **HOOK:** "Dhanush-veena bajaiye!" Aur usi pal, do kamre door, ek haath sach mein veena ka taar kas raha hai.
+- **MUSIC:** MUS_P2C06_V
+- **AMB:** SFX_AMB_PASTURE; then SFX_AMB_PALACE_DAY
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8×2 | F2V | UTR_A, X_MAID | MS — the young prince boasts among women | — | L01 | giggles |
-| 02 | 8 | F2V | DRP_E | MCU — she cannot bear to hear Arjuna's name used so | — | L02 | — |
-| 03 | 8 | F2V | UTA_A, ARJ_G | two-shot, the dance hall | — | L03 | — |
-| 04 | 8 | F2V | ARJ_G | MCU, coy | — | L04 | — |
-| 05 | 6 | F2V | UTR_A | MCU | — | L05 | — |
-| 06 | 8 | F2V | ARJ_G, X_MAID | MS — he throws the armour up and puts it on wrong; the girls collapse laughing; Uttara buckles it on him himself | — | — | laughter |
-| 07 | 8 | F2V | UTA_A, ARJ_G | two-shot at the chariot | — | L06–L07 | — |
+| 01 | 8 | T2V | X_SOLDIER_KURU, CR_COW | the same sunrise, another horizon: white mist, white cattle asleep on their feet; the mist begins to have wheels in it | (4.33.1; 4.42.11) | L01 | SFX_ARMY_MARCH_FAR; MUS_P2C06_V |
+| 02 | 4 | ING | BHS_V, DRO_D, KRP_B, KRN_E, ASW_B, DUR_V | along the front line, banner after banner out of the mist: an old man in gold under a white umbrella, a teacher, an archer with a bare-eared face, and in the middle a king in golden armour | (4.33.2–3; 4.50.11) | — | cloth; axles |
+| 03 | 3 | ING | X_GOPA, CR_COW, X_SOLDIER_KURU | chariots close round the herd like a wall; men with staffs run between the horns | (4.33.4–6) | — | SFX_CATTLE_DRIVEN |
+| 04 | 2 | ING | X_GAVADHYAKSHA | a stout man on a light chariot, turned backwards, shouting at nobody | (4.33.7) | — | SFX_CHARIOT_ROLL |
+| 05 | 3 | ING | UTR_A, X_MAID, X_GAVADHYAKSHA | the women's court, birds, trees; a good-looking boy of sixteen is telling a story with both hands; the stout man falls into it | (4.33.8–9) | — | SFX_AMB_PALACE_DAY stops |
+| 06 | 7×2 | F2V | X_GAVADHYAKSHA, UTR_A | on his knees, then on his feet; second half: at "guardian" the boy looks behind him, to see who is meant [BRIDGE] | (4.33.10–11) | L02 | — |
+| 07 | 5×2 | F2V | X_GAVADHYAKSHA, UTR_A, X_MAID | the overseer quotes the king; with every word the boy's chin rises a little; the women look at him | (4.33.12–13, 17–20) | L03 | — |
+| 08 | 4×2 | INS | X_GAVADHYAKSHA, ARJ_G | his hands draw it in the air: loops, string, neck, notes; second half, on "play": [BRIDGE] another room, sun; a hand with conch bangles tightens the string of a real vīṇā | (4.33.16) | L04 | SFX_VINA_STRING |
 
 **DIALOGUE**
-- L01 · UTR_A · VOX_65 · [boastful] कोई कुशल सारथी मिल जाए, तो दुर्योधन, भीष्म, कर्ण, कृप, द्रोण — सबको इन्द्र जैसे डराकर गायें लौटा लाऊँ! कौरव सोचेंगे — कहीं यह साक्षात् पार्थ अर्जुन तो नहीं! {CE 4.34.6–9}
-- L02 · DRP_E · VOX_12 · [shy, quiet] वह बृहन्नडा… पार्थ का सारथी था, राजकुमार। खांडव में उसी ने अर्जुन के घोड़े सँभाले थे। आपकी छोटी बहन कहें, तो वह मना नहीं करेगा। {CE 4.34.12–16}
-- L03 · UTA_A · VOX_66 · [breathless] बृहन्नडा! कौरव हमारी गायें हाँक ले जा रहे हैं। भैया का सारथी मारा गया — तुम सारथी बनो! नहीं बनोगी, तो… मैं प्राण दे दूँगी! {CE 4.35.3–7}
-- L04 · ARJ_G · VOX_07 · [coy] युद्ध के मुहाने पर सारथ्य — मुझमें कहाँ वह शक्ति? गीत कहो, नृत्य कहो, वाद्य कहो — कर दूँगी। {CE 4.35.14–15}
-- L05 · UTR_A · VOX_65 · [impatient] गायिका-नर्तकी बाद में बन जाना, बृहन्नडा! अभी रथ पर चढ़ो — घोड़े सँभालो! {CE 4.35.16}
-- L06 · UTA_A · VOX_66 · [sweet, excited] बृहन्नडा! भीष्म-द्रोण वाले कौरवों को जीतकर हमारी गुड़ियों के लिए महीन, रंग-बिरंगे वस्त्र लाना! {CE 4.35.22–23}
-- L07 · ARJ_G · VOX_07 · [laughing, a thunder underneath] यदि यह उत्तर महारथियों को जीत ले — तो दिव्य, सुंदर वस्त्र ज़रूर लाऊँगी। {CE 4.35.25}
+- L01 · VAI_A (V.O.) · VOX_00 · [level; a chess-player who has seen the second move] मत्स्यराज अपने पशु छुड़ाने त्रिगर्तों के पीछे गए थे; तभी दुर्योधन मंत्रियों के साथ विराट पर चढ़ आया। {CE 4.33.1}
+- L02 · X_GAVADHYAKSHA · VOX_U98 · [out of breath; then remembering his manners] कुरु आपकी साठ हज़ार गायें हाँके ले जा रहे हैं! राष्ट्र को बढ़ाने वाला वह गोधन जीतने के लिए उठिए।… मत्स्यराज ने आप ही को यहाँ सूने नगर का रक्षक बनाया है। {CE 4.33.10, 11cd}
+- L03 · X_GAVADHYAKSHA · VOX_U98 · [quoting, with a flourish; the last sentence is a prayer] सभा के बीच वे आपकी प्रशंसा करते हैं: 'मेरा पुत्र मेरे योग्य है, शूर है, कुल को सँभालने वाला है।'… उन नरेंद्र का कहा सच ही हो! {CE 4.33.12, 13cd}
+- L04 · X_GAVADHYAKSHA · VOX_U98 · [a countryman who has waited all his life to say this] फंदे जिसका आधार, प्रत्यंचा जिसका तार, चाप जिसका दंड, और बाण जिसके स्वर: शत्रुओं के बीच वह गूँजती धनुष-वीणा बजाइए! {CE 4.33.16}
 
 ---
 
-## P2C06S33 · EXT. NORTHERN PLAIN — THE RUNAWAY PRINCE · ⏱ 1:45
-- **LOC:** LOC_VIRATA_PLAINS (northern plain with dust from the Kuru host)
-- **CAST:** UTR_A, ARJ_G, X_SOLDIER_KURU
-- **CE:** 4.36 (terror 4.36.9–16; Arjuna 4.36.17–23; flight 4.36.24–27; the Kurus wonder 4.36.29–31; a hundred paces, the bribes 4.36.37–40; "hold my horses" 4.36.42–45)
-- **MUSIC:** MUS_P2C06_G (turning tense)
-- **SFX:** SFX_CHARIOT_ROLL
+## P2C06S33 · INT. THE WOMEN'S COURT — MORNING: IF ONLY I HAD A CHARIOTEER · ⏱ 1:20
+- **LOC:** LOC_VIRATA_PALACE (the women's court)
+- **CAST:** UTR_A, X_MAID, X_GAVADHYAKSHA, DRP_E, UTA_A
+- **CE:** 4.34.1–19 (the track of the cows 4.34.1; twenty-eight nights 4.34.3; the list 4.34.6–7; "I was not there" 4.34.8; "is this not Arjuna himself?" 4.34.9; Pāñcālī cannot bear it 4.34.10; out from among the women, as if shy, softly 4.34.11; Pārtha's charioteer 4.34.12; no less with the bow 4.34.13; Khāṇḍava 4.34.14; "your younger sister" 4.34.16; "bring that Bṛhannaḍā" 4.34.18; she runs 4.34.19. NOT CE: Arjuna sends her *0623; "I do not speak to a klība" *0627)
+- **HOOK:** Woh jis naam se darana chahta hai, us naam ki patni usi kamre mein khadi hai.
+- **MUSIC:** MUS_P2C06_G
+- **AMB:** SFX_AMB_PALACE_DAY
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | T2V | X_SOLDIER_KURU | wide — the Kuru host on the horizon, dust to the sky | — | — | rumble |
-| 02 | 8 | F2V | UTR_A | MCU — his voice cracks | — | L01 | — |
-| 03 | 8 | F2V | ARJ_G | MCU | — | L02 | — |
-| 04 | 8 | ING | UTR_A, ARJ_G | STY_ACTION, comic-tense — he leaps down, flings away bow and arrows and runs; Bṛhannaḍā leaps after him, long braid and red garments flying | — | L03 | — |
-| 05 | 8 | ING | X_SOLDIER_KURU | MS — soldiers laugh, then stop | — | L04 | — |
-| 06 | 8 | F2V | UTR_A, ARJ_G | two-shot — caught by the hair after a hundred paces | — | L05 | — |
-| 07 | 8 | F2V | ARJ_G, UTR_A | MCU — he hauls him back to the chariot | — | L06 | — |
+| 01 | 8×2 | F2V | UTR_A, X_MAID | he stands on a step, one hand on a bow that is not there; second half: "a whole month": two women look at each other | (4.34.1, 3) | L01 | MUS_P2C06_G |
+| 02 | 4 | ING | UTR_A, X_GAVADHYAKSHA, X_MAID | he waits for somebody to run and look for a charioteer; nobody does; he raises his voice | (4.34.2, 4–5) | — | a bird |
+| 03 | 6×2 | F2V | UTR_A | he counts them on his fingers and runs out of hand; second half: arms wide, honestly injured | (4.34.6–8) | L02 | — |
+| 04 | 7 | F2V | UTR_A, DRP_E | he plays the frightened Kurus for them, hand over his eyes; behind him, out of focus, a woman in black has stopped working | (4.34.9) | L03 | the music trips on the name |
+| 05 | 5 | F2V | DRP_E | focus on her: two hands still; then she puts the work down and walks out from among the women, eyes lowered | (4.34.10–11) | — | — |
+| 06 | 8×2 | F2V | DRP_E, UTR_A | soft, as if shy; every word can be taken in two ways; second half: "no less with the bow", and for one moment her eyes come up | (4.34.12–13) | L04 | — |
+| 07 | 7×2 | F2V | DRP_E, UTR_A, UTA_A | she gives him the great fire in four words; second half: a tilt of the head towards the girl by the pillar; then she steps back, and the corner of her mouth is not quite under control [BRIDGE] | (4.34.14–17) | L05 | a far crackle under "Khāṇḍava" |
+| 08 | 4 | F2V | UTR_A, UTA_A | an elder brother, with a finger | (4.34.18) | L06 | — |
+| 09 | 2 | ING | UTA_A | she is gone before he has lowered it | (4.34.19) | — | running anklets |
 
 **DIALOGUE**
-- L01 · UTR_A · VOX_65 · [voice cracking] मैं कौरवों से नहीं लड़ सकता — देखो, मेरे रोंगटे खड़े हैं! पिताजी सारी सेना ले गए, मैं अकेला लड़का हूँ — लौटा ले चलो, बृहन्नडा! {CE 4.36.9, 4.36.15–16}
-- L02 · ARJ_G · VOX_07 · [hard] तुमने स्वयं कहा था — "मुझे कौरवों के पास ले चलो।" स्त्रियों में डींगें मारकर अब लड़ोगे नहीं? गायें जीते बिना लौटे, तो नगर के स्त्री-पुरुष तुम पर हँसेंगे। {CE 4.36.18–21}
-- L03 · ARJ_G · VOX_07 · [calling after him] भागना पूर्वजों का बताया क्षत्रिय-धर्म नहीं! डरकर भागने से अच्छा है युद्ध में मरना! {CE 4.36.26}
-- L04 · X_SOLDIER_KURU · VOX_U40 · [uneasy] कौन है यह — राख में ढकी आग जैसा? कुछ पुरुष जैसा, कुछ स्त्री जैसा… वही सिर, वही गर्दन, परिघ जैसी भुजाएँ — यह धनंजय के सिवा कोई नहीं! {CE 4.36.29–31}
-- L05 · UTR_A · VOX_65 · [wailing] सौ सोने के निष्क दूँगा! सोने में जड़ी आठ वैदूर्य मणियाँ! सोने के डंडों वाला रथ! दस मतवाले हाथी — छोड़ दो मुझे, बृहन्नडा! {CE 4.36.39–40}
-- L06 · ARJ_G · VOX_07 · [laughing, iron grip] मत डरो, राजपुत्र — तुम क्षत्रिय हो। लड़ नहीं सकते, तो घोड़े सँभालो। लड़ूँगी मैं — और तुम्हारी गायें जीत लाऊँगी। {CE 4.36.42–45}
+- L01 · UTR_A · VOX_65 · [splendid; every word in a larger size] दृढ़ है मेरा धनुष! मैं आज ही गायों के पीछे निकल पड़ूँ, यदि घोड़ों को जानने वाला कोई सारथि हो।… अट्ठाईस रात, या निश्चय ही पूरे महीने जो महायुद्ध चला था, उसी में मेरा सारथि मारा गया। {CE 4.34.1, 3}
+- L02 · UTR_A · VOX_65 · [a roll-call; then truly hurt] दुर्योधन, भीष्म, वैकर्तन कर्ण, कृप, और पुत्र सहित द्रोण:… युद्ध में इन्हें डराकर… इसी मुहूर्त पशु लौटा लाऊँ!… मैं क्या कर सकता था, जब मैं वहाँ था ही नहीं? {CE 4.34.6, 7, 8cd}
+- L03 · UTR_A · VOX_65 · [his own voice for himself, a squeaky one for the Kurus] जुटे हुए कुरु आज मेरा पराक्रम देखें: 'कहीं साक्षात् पार्थ अर्जुन तो हमें नहीं सता रहा?' {CE 4.34.9}
+- L04 · DRP_E · VOX_12 · [soft, as if shy; nothing in it can be proved] वह जो विशाल हाथी जैसा सुदर्शन युवक है, बृहन्नडा नाम से प्रसिद्ध, वह पार्थ का सारथि था। उन्हीं महात्मा का शिष्य, और धनुष में भी कम नहीं। वीर, पांडवों के यहाँ रहते मैंने उसे देखा था। {CE 4.34.12, 13}
+- L05 · DRP_E · VOX_12 · [soft; the fire only in the eyes] जब अग्नि ने विशाल खांडव वन जलाया, तब अर्जुन के उत्तम घोड़े उसी ने सँभाले थे।… उसके जैसा सारथि कोई नहीं है।… आपकी जो छोटी बहन है, उसकी बात वह अवश्य मानेगा। {CE 4.34.14, 15d, 16}
+- L06 · UTR_A · VOX_65 · [an elder brother] जाओ,… उस बृहन्नडा को ले आओ। {CE 4.34.18cd}
 
 ---
 
-## P2C06S34 · EXT. THE ŚAMĪ TREE — "DAS NAAM" · ⏱ 2:45
+## P2C06S34 · INT. THE DANCE HALL; A GALLERY — MORNING: OUT OF LOVE · ⏱ 0:30
+- **LOC:** LOC_VIRATA_PALACE (the dance hall, full of sun, the bell-pegs empty; a long gallery)
+- **CAST:** ARJ_G, UTA_A, X_MAID
+- **CE:** 4.35.1–9 (he laughs: "what brings you here?" 4.35.1; among her friends, with love 4.35.2; the cows of our kingdom 4.35.3; the charioteer killed; the sairandhrī has told 4.35.4–5; "drive my brother's chariot" 4.35.6; "or I will give up my life" 4.35.7; he goes 4.35.8; like a little elephant-cow 4.35.9. NOT CE: the description of the princess *0629–*0630; "I would walk into fire for you" *0633)
+- **HOOK:** Ek ladki ki sabse badi dhamki, aur duniya ka sabse bada dhanurdhar uth khada hota hai.
+- **MUSIC:** MUS_P2C06_W
+- **AMB:** SFX_AMB_PALACE_DAY
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | ING | ARJ_G, UTA_A, X_MAID | sun on a floor like dark glass; girls round a vīṇā; a princess comes in much too fast and slides the last yard | (4.34.19; 4.35.1) | — | anklets; one wrong note |
+| 02 | 3 | F2V | ARJ_G | the hand comes off the strings; a real laugh | (4.35.1) | L01 | — |
+| 03 | 5×2 | F2V | UTA_A, ARJ_G, X_MAID | out of breath, holding on to the red sleeve; second half: her friends have come closer | (4.35.2–6) | L02 | — |
+| 04 | 2 | F2V | ARJ_G | the face stays kind; behind it something very old has lifted its head | (4.35.6) | — | the vīṇā string, still sounding |
+| 05 | 7 | F2V | UTA_A | the largest threat she knows; she is already afraid it was too large | (4.35.7) | L03 | — |
+| 06 | 5 | ING | ARJ_G, UTA_A | the long gallery, from behind: a very tall figure in red walks off like an elephant in rut, and behind it, three steps to one, a small girl | (4.35.8–9) | — | MUS_P2C06_W |
+
+**DIALOGUE**
+- L01 · ARJ_G · VOX_07 · [still laughing] यहाँ कैसे आना हुआ? {CE 4.35.1cd}
+- L02 · UTA_A · VOX_66 · [one breath for all of it; then pleading] बृहन्नडे, कुरु हमारे राष्ट्र की गायें हाँके ले जा रहे हैं! उन्हें जीतने मेरे भाई धनुष लेकर जाएँगे।… मेरे भाई का सारथ्य करो ना, बृहन्नडे! {CE 4.35.3, 6ab}
+- L03 · UTA_A · VOX_66 · [fierce, and frightened of herself] मैं प्रेम से कह रही हूँ। आज मेरी यह बात नहीं मानोगी, तो मैं प्राण छोड़ दूँगी! {CE 4.35.7}
+
+---
+
+## P2C06S35 · INT./EXT. THE WOMEN'S COURT; THE CHARIOT YARD — MORNING: CLOTHS FOR OUR DOLLS · ⏱ 0:56
+- **LOC:** LOC_VIRATA_PALACE (the women's court; the chariot yard)
+- **CAST:** UTR_A, UTR_C, ARJ_G, ARJ_Q, UTA_A, X_MAID, DRP_E, CR_HORSE_UTTARA
+- **CE:** 4.35.10–26 (from afar: Khāṇḍava 4.35.10; "in the same way" 4.35.12; "what power have I?" 4.35.14–15; "a singer or a dancer again later" 4.35.16; play, knowing everything 4.35.17; the armour thrown upward, the girls laugh 4.35.18; Uttara buckles it on him 4.35.19; his own like sunbeams; the lion 4.35.20; bows, arrows 4.35.21; the dolls 4.35.22–23; laughing, a voice like cloud and drum 4.35.24; "if this Uttara" 4.35.25; the horses 4.35.26. NOT CE: women and brāhmaṇas bless the chariot *0643; none like Bṛhannalā *0635)
+- **HOOK:** Jise Indra ne apna kavach diya tha, woh aaj ek kavach ulta pehen raha hai, taaki ek ladki hanse.
+- **MUSIC:** MUS_P2C06_G
+- **AMB:** SFX_AMB_PALACE_DAY
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 8 | F2V | UTR_A, ARJ_G | he starts talking while the other is still at the far end of the court; an order in the form of a compliment | (4.35.10–13) | L01 | — |
+| 02 | 6×2 | F2V | ARJ_G, UTA_A, X_MAID | wide-eyed, one hand on the heart; "song" is a finger, "dance" a wrist, "instruments" a shrug; second half: "a charioteer?" the girls are already giggling | (4.35.14–15) | L02 | bangles, in time |
+| 03 | 7 | F2V | UTR_A | no patience at all | (4.35.16) | L03 | — |
+| 04 | 5 | ING | ARJ_G, UTA_A, X_MAID, DRP_E | a splendid coat of armour goes up into the air and comes down on him: head in the arm-hole, back to front [DESIGN]; a voice from inside asks where one gets out [no words]; the girls hold on to each other; [BRIDGE] by the wall, a woman in black bites her lip | (4.35.17–18) | — | SFX_LAUGH_GIRLS |
+| 05 | 4 | INS | UTR_C, ARJ_Q, CR_HORSE_UTTARA | one buckle, two: the prince does it himself; his own armour like a piece of sun; a golden lion goes up over white horses | (4.35.19–21) | — | SFX_ARMOUR_FOLEY |
+| 06 | 5×2 | F2V | UTA_A, X_MAID, ARJ_Q | all the girls at the wheel, all at once; second half: Uttarā holds up a small cloth doll, so that there shall be no mistake [DESIGN] | (4.35.22–23) | L04 | — |
+| 07 | 7 | F2V | ARJ_Q, UTA_A | he bends down to the doll and answers it, laughing; and the voice is suddenly not the dancing-teacher's: it is deep, like cloud and drum; the girl's eyes go round | (4.35.24–25) | L05 | the wood of the chariot hums |
+| 08 | 3 | ING | ARJ_Q, UTR_C, CR_HORSE_UTTARA | he takes the reins as one takes a hand; the horses' ears turn back; and they are through the gate | (4.35.26) | — | SFX_CHARIOT_ROLL |
+
+**DIALOGUE**
+- L01 · UTR_A · VOX_65 · [from the far end of the court] तुम्हें सारथि बनाकर पार्थ ने खांडव में अग्नि को तृप्त किया था!… बृहन्नडे, वैसे ही मेरे घोड़े भी सँभालो। {CE 4.35.10cd, 12ab}
+- L02 · ARJ_G · VOX_07 · [coy, musical; enjoying it very much] युद्ध के मुहाने पर सारथ्य करूँ, मुझमें कहाँ ऐसी शक्ति? गीत हो, नृत्य हो, या भाँति-भाँति के बाजे, वह करूँगा, आपका भला हो। पर सारथ्य मुझमें कहाँ? {CE 4.35.14cd, 15}
+- L03 · UTR_A · VOX_65 · [no time for this] बृहन्नडे, गायक या नर्तक फिर बन जाना! अभी जल्दी मेरे रथ पर चढ़ो और उत्तम घोड़ों को थामो। {CE 4.35.16}
+- L04 · UTA_A · VOX_66 · [breathless, very exact about the colours] बृहन्नडे, हमारी गुड़ियों के लिए सुंदर कपड़े लाना, महीन और रंग-बिरंगे, जब युद्ध में आए भीष्म, द्रोण आदि कुरुओं को जीत लो! {CE 4.35.22cd–23}
+- L05 · ARJ_Q · VOX_07 · [laughing; and underneath, thunder] यदि यह उत्तर युद्ध में उन महारथियों को जीत लेगा, तो मैं दिव्य और सुंदर वस्त्र ले आऊँगा। {CE 4.35.25}
+
+---
+
+## P2C06S36 · EXT. THE NORTHERN PLAIN, BY THE CREMATION GROUND — MORNING: HAIR ON END · ⏱ 1:06
+- **LOC:** LOC_VIRATA_PLAINS (the north); LOC_SHAMI_CREMATION (its hill and one dark tree, far off)
+- **CAST:** UTR_C, ARJ_Q, CR_HORSE_UTTARA, X_SOLDIER_KURU, BHS_V, DRO_D, KRP_B, KRN_E, ASW_B, DUR_V
+- **CE:** 4.36.1–24 ("drive to where the Kurus have gone" 4.36.1; back soon 4.36.2; horses that scratch the sky, gold garlands 4.36.3; not far, near the cremation ground 4.36.4; like the sea, like a forest moving in the air 4.36.5; dust that touches the sky 4.36.6; who guards it 4.36.7–8; "my hair" 4.36.9; the names 4.36.11–12; the left-handed archer listens 4.36.14; the empty city 4.36.15; "I am a boy" 4.36.16; "you told me yourself" 4.36.18; "boasting" 4.36.20; "they will laugh" 4.36.21; "stand firm" 4.36.23; "let them" 4.36.24. NOT CE: sour gruel *0652–*0657; six kinds of murderers *0651)
+- **HOOK:** Saarthi kehta hai: log hansenge. Aur rajkumar ko pehli baar pata chalta hai ki hansi se bhi bura kuch hota hai.
+- **MUSIC:** MUS_P2C06_G (shot 01 only); then none
+- **AMB:** the army: SFX_ARMY_MARCH_FAR, like surf
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 5×2 | ING | UTR_C, ARJ_Q, CR_HORSE_UTTARA | white horses at full stretch, their gold garlands flat in the wind, manes drawing lines on the sky; the prince stands, one hand on the lion's staff, enjoying himself very much | (4.36.1–3) | L01 | SFX_CHARIOT_ROLL; MUS_P2C06_G |
+| 02 | 7 | T2V | X_SOLDIER_KURU | over a rise, past the hill of the cremation ground; and the horizon is alive: an army like a grey sea with a voice, like a forest of thick trees sliding through the air, and dust above it up to the top of the sky | (4.36.4–6) | — | the music is simply gone; SFX_ARMY_MARCH_FAR |
+| 03 | 8×2 | F2V | UTR_C, ARJ_Q | he holds out his forearm to be looked at; second half: he talks faster and faster; the charioteer looks straight ahead | (4.36.9, 14–16) | L02 | his breath |
+| 04 | 4 | ING | BHS_V, DRO_D, KRP_B, KRN_E, ASW_B, DUR_V | as he sees them: banner after banner; under each a name his nurse frightened him with [DESIGN] | (4.36.7–8, 10–13) | — | SFX_HORSES_BLOW |
+| 05 | 8×2 | F2V | ARJ_Q, UTR_C | quite friendly, not slowing down; second half: he turns his head and looks at him for the first time | (4.36.17–20) | L03 | — |
+| 06 | 6 | F2V | ARJ_Q | the last word is laid down like a card | (4.36.21) | L04 | — |
+| 07 | 7 | F2V | UTR_C | his mouth opens; he looks at the army; he looks back at the city; and he decides | (4.36.22–24) | L05 | — |
+
+**DIALOGUE**
+- L01 · UTR_C · VOX_65 · [at the top of his voice, into the wind] जिधर वे कुरु गए हैं, उधर चलो! जीतने आए, जुटे हुए कुरुओं को जीतकर, उनसे गायें लेकर मैं जल्दी अपने नगर लौटूँगा। {CE 4.36.1cd, 2}
+- L02 · UTR_C · VOX_65 · [it cracks on the third word; then faster and faster] कुरुओं से लड़ने का मुझमें साहस नहीं! देखो, मेरे रोंगटे खड़े हैं।… पिता सारी सेना लेकर गए, मुझे सूने नगर में रखकर; मेरे पास सैनिक नहीं हैं।… मैं अकेला हूँ, बालक हूँ, अभ्यास नहीं किया;… लौट चलो, बृहन्नडे! {CE 4.36.9ab, 15, 16}
+- L03 · ARJ_Q · VOX_07 · [friendly; without slowing the horses] तुमने खुद मुझसे कहा: 'मुझे कौरवों के पास ले चलो।' सो मैं तुम्हें वहीं ले जाऊँगा, जहाँ ये बहुत-सी ध्वजाएँ हैं।… स्त्रियों में, पुरुषों में पौरुष का वचन देकर, डींग मारते निकले थे; अब लड़ना क्यों नहीं चाहते? {CE 4.36.18, 20}
+- L04 · ARJ_Q · VOX_07 · [mild; the last word laid down like a card] वे गायें जीते बिना घर लौटोगे, तो नर-नारी मिलकर तुम पर हँसेंगे, वीर। {CE 4.36.21}
+- L05 · UTR_C · VOX_65 · [a boy, and for once quite sincere] कुरु मत्स्यों का चाहे जितना धन ले जाएँ! स्त्रियाँ मुझ पर हँसें, या पुरुष भी, बृहन्नडे! {CE 4.36.24}
+
+---
+
+## P2C06S37 · EXT. THE NORTHERN PLAIN — MORNING: LIKE FIRE IN ASHES · ⏱ 0:38
+- **LOC:** LOC_VIRATA_PLAINS (the open plain between a chariot and an army)
+- **CAST:** UTR_C, ARJ_Q, CR_HORSE_UTTARA, X_SOLDIER_KURU
+- **CE:** 4.36.25–36 (with his earrings, leaping from the chariot; honour and bow thrown away 4.36.25; "the men of old" 4.36.26; he leaps after him; the long braid, two red garments 4.36.27; some soldiers laugh, not knowing him 4.36.28; fire in ashes 4.36.29; like a man, like a woman 4.36.30; the same head and arms and stride 4.36.31; from boyishness 4.36.33; nobody can decide 4.36.36. NOT CE: Droṇa, Karṇa, Duryodhana speak here *0660, *0662, *0666)
+- **HOOK:** Uttara chahta tha ki Kuru poochhein, "kahin yeh Arjuna to nahi?" Kuru poochh rahe hain. Bas, uske baare mein nahi.
+- **MUSIC:** MUS_P2C06_X
+- **AMB:** wind; far away an army that has stopped talking
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | ING | UTR_C | earrings, a jump; a costly bow and a sheaf of arrows spin in the dust where he was | (4.36.25) | — | the bow rattles, and is still |
+| 02 | 7 | F2V | ARJ_Q, CR_HORSE_UTTARA | on his feet on the car, calling after him; he has thrown the reins over the rail | (4.36.26) | L01 | — |
+| 03 | 4 | ING | ARJ_Q, UTR_C | wide and flat: the boy runs like a hare; and behind him, unhurried, eating the ground, a tall figure, one long braid straight out in the wind, two red cloths like two flames | (4.36.27) | — | MUS_P2C06_X |
+| 04 | 2 | ING | X_SOLDIER_KURU | the front rank: some men roar with laughter; and then, one by one, they do not | (4.36.28) | — | SFX_LAUGH_SOLDIERS, thinning out |
+| 05 | 8 | F2V | X_SOLDIER_KURU | an old soldier, eyes narrow; he has stood in many front lines | (4.36.29–30) | L02 | only the far footfall |
+| 06 | 7 | ING | ARJ_Q, X_SOLDIER_KURU | very long lens, through spears: the head, the neck, the arms, the stride | (4.36.31–32) | L03 | — |
+| 07 | 7 | F2V | X_SOLDIER_KURU | another voice, nearly sorry for the boy; along the rank each man works it out for himself, and nobody says it again | (4.36.33–36) | L04 | — |
+
+**DIALOGUE**
+- L01 · ARJ_Q · VOX_07 · [a teacher, loud across a field] क्षत्रिय का भागना पूर्वजों ने धर्म नहीं माना! युद्ध में मरना तुम्हारे लिए अच्छा है, डरकर भागना नहीं। {CE 4.36.26}
+- L02 · X_SOLDIER_KURU · VOX_U40 · [an old soldier, half to himself] यह कौन है, वेश में छिपा, जैसे राख में आग?… कुछ इसका पुरुष जैसा है, कुछ स्त्री जैसा। {CE 4.36.29cd, 30ab}
+- L03 · X_SOLDIER_KURU · VOX_U40 · [slowly, adding it up; the last words almost no voice] वही सिर और गर्दन, परिघ जैसी वही दोनों भुजाएँ, वही चाल: यह धनंजय के सिवा कोई नहीं। {CE 4.36.31}
+- L04 · X_SOLDIER_KURU · VOX_U40 · [another man; almost kindly] सूने नगर में रखा विराट का एक पुत्र: वही निकल आया है, लड़कपन से, पौरुष से नहीं। {CE 4.36.33}
+
+---
+
+## P2C06S38 · EXT. THE NORTHERN PLAIN — MORNING: A HUNDRED PACES · ⏱ 0:38
+- **LOC:** LOC_VIRATA_PLAINS (the open plain); LOC_SHAMI_CREMATION (the tree on its hill, far off)
+- **CAST:** ARJ_Q, UTR_C, CR_HORSE_UTTARA
+- **CE:** 4.36.37–47 (a hundred paces; the hair 4.36.37; he laments 4.36.38; gold, beryls 4.36.39; a chariot, ten elephants 4.36.40; laughing, he brings him to the chariot 4.36.41; "hold my horses" 4.36.42; "do not be afraid" 4.36.44; a muhūrta of comfort 4.36.46; the struggling boy lifted up 4.36.47); 4.37.1 (towards the śamī). NOT CE: "I am your slave" *0668; he clutches his feet *0670; "my mother" *0675–*0676
+- **HOOK:** Wahi frame, wahi do shabd (4.15.7). Is baar haath mein chudiyan hain, aur aage laat nahi hai.
+- **MUSIC:** MUS_P2C06_X (it stops on the hand; one low note of THM_ARJUNA on shot 07)
+- **AMB:** wind
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 2 | INS | ARJ_Q, UTR_C | against the sun, the frame of `P2C06S04-06`: a hand closes in long hair; on the wrist conch bangles set with gold [BRIDGE] | (4.36.37) | — | every sound stops |
+| 02 | 6×2 | F2V | UTR_C, ARJ_Q | in tears, eyes shut, bargaining like a child at a fair; second half: the elephants come last, with great dignity | (4.36.38–40) | L01 | — |
+| 03 | 3 | F2V | ARJ_Q, UTR_C | he laughs out loud; the hand has left the hair and lies on the boy's shoulder [BRIDGE]; they walk back | (4.36.41) | — | the wind again |
+| 04 | 8 | F2V | ARJ_Q, UTR_C | at the wheel, bent down to him, plain as a trade | (4.36.42–43) | L02 | SFX_HORSES_BLOW |
+| 05 | 6 | F2V | ARJ_Q | the voice like cloud and drum, very low | (4.36.44) | L03 | — |
+| 06 | 4 | ING | ARJ_Q, UTR_C | he picks him up, kicking a little, and puts him down in the charioteer's place; opens his fist, and lays the reins in it | (4.36.45–47) | — | leather |
+| 07 | 3 | ING | ARJ_Q, UTR_C, CR_HORSE_UTTARA | [BRIDGE] very wide: the small chariot turns, not to the city, not to the army: to a hill where one great dark tree stands alone | (4.37.1) | — | one low note |
+
+**DIALOGUE**
+- L01 · UTR_C · VOX_65 · [sobbing, and bargaining] शुद्ध सोने के सौ निष्क तुम्हें देता हूँ! सोने में जड़े, चमकते आठ वैदूर्य! सोने के डंडे वाला रथ, अच्छे घोड़ों समेत! और दस मतवाले हाथी! मुझे छोड़ दो, बृहन्नडे! {CE 4.36.39–40}
+- L02 · ARJ_Q · VOX_07 · [plain, like a man offering work] यदि तुममें शत्रुओं से लड़ने का साहस नहीं, तो आओ: शत्रुओं से मैं लड़ूँगा, तुम मेरे घोड़े सँभालो। {CE 4.36.42c–f}
+- L03 · ARJ_Q · VOX_07 · [very low; and it is Arjuna] डरो मत, राजपुत्र; तुम क्षत्रिय हो। कुरुओं से मैं लड़ूँगा, और तुम्हारे पशु जीत लाऊँगा। {CE 4.36.44}
+
+---
+
+## P2C06S39 · EXT. THE ŚAMĪ TREE — "DAS NAAM" · ⏱ 2:45
 - **LOC:** LOC_SHAMI_CREMATION (day)
 - **CAST:** UTR_A, ARJ_G, ARJ_X, CR_APE_BANNER
 - **CE:** 4.38–4.41 (the "corpse" 4.38.9–12; "whose bow" 4.38.20; "where are the Pārthas" 4.39.1–4; identities 4.39.5–6; ten names 4.39.7–8; the vow 4.40.10–13; bangles, white cloth, Gāṇḍīva's roar 4.40.23–27; the ape banner 4.41.2–3)
@@ -959,7 +1091,7 @@
 
 ---
 
-## P2C06S35 · EXT. THE KURU CAMP — BHĪṢMA COUNTS · ⏱ 1:30
+## P2C06S40 · EXT. THE KURU CAMP — BHĪṢMA COUNTS · ⏱ 1:30
 - **LOC:** LOC_VIRATA_PLAINS (day)
 - **CAST:** DUR_D, BHS_V, DRO_D, KRP_B, KRN_E, ASW_B, CR_APE_BANNER
 - **CE:** 4.42–4.48 (Duryodhana 4.42.3–5; the count 4.47.3–4; "they would choose death over a lie" 4.47.5, 4.47.9; the salute arrows 4.48.3–7)
@@ -983,7 +1115,7 @@
 
 ---
 
-## P2C06S36 · EXT. NORTHERN PLAIN — ONE CHARIOT AGAINST ALL — ELEVATION #5 · ⏱ 3:30
+## P2C06S41 · EXT. NORTHERN PLAIN — ONE CHARIOT AGAINST ALL — ELEVATION #5 · ⏱ 3:30
 - **LOC:** LOC_VIRATA_PLAINS (day)
 - **CAST:** ARJ_X, UTR_A, KRN_E, DRO_D, ASW_B, KRP_B, BHS_V, DUR_D, CR_APE_BANNER, X_SOLDIER_KURU
 - **CE:** 4.49–4.60 (Karṇa leaves the field 4.49.22–23; Droṇa 4.53.15–18; the sabhā debt 4.55.1–5, 4.55.7–8, 4.55.13; Karṇa struck through the chest 4.55.23–25; Bhīṣma carried off senseless 4.59.44; Duryodhana 4.60.15–19)
@@ -1013,7 +1145,7 @@
 
 ---
 
-## P2C06S37 · EXT. NORTHERN PLAIN — SAMMOHANA AND THE DOLLS' CLOTHS · ⏱ 2:00
+## P2C06S42 · EXT. NORTHERN PLAIN — SAMMOHANA AND THE DOLLS' CLOTHS · ⏱ 2:00
 - **LOC:** LOC_VIRATA_PLAINS (day)
 - **CAST:** ARJ_X, UTR_A, BHS_V, DRO_D, KRP_B, KRN_E, ASW_B, DUR_D, X_SOLDIER_KURU
 - **CE:** 4.61 (sammohana and the conch 4.61.8–11; the cloths 4.61.12–14; Uttara 4.61.15; Bhīṣma's horses 4.61.17–18; "bind him" — "where was your valour" 4.61.20–22; Arjuna honours his gurus 4.61.25)
@@ -1039,7 +1171,7 @@
 
 ---
 
-## P2C06S38 · INT. VIRĀṬA'S HALL — THE DROP OF BLOOD · ⏱ 2:15
+## P2C06S43 · INT. VIRĀṬA'S HALL — THE DROP OF BLOOD · ⏱ 2:15
 - **LOC:** LOC_VIRATA_COURT (day)
 - **CAST:** VRT_A, YUD_F, DRP_E, X_MATSYA_COURT
 - **CE:** 4.63 (Kaṅka on dice 4.63.33–35; "see what my son did" 4.63.36; Bṛhannaḍā 4.63.37; Virāṭa's anger 4.63.38–40; Indra and the Maruts 4.63.41–42; the strike 4.63.43–45; the golden vessel 4.63.46–47; the whisper 4.63.52–54)
@@ -1069,7 +1201,7 @@
 
 ---
 
-## P2C06S39 · INT. VIRĀṬA'S HALL — THE THIRD DAY — FIVE MEN ON THE THRONES · ⏱ 2:00
+## P2C06S44 · INT. VIRĀṬA'S HALL — THE THIRD DAY — FIVE MEN ON THE THRONES · ⏱ 2:00
 - **LOC:** LOC_VIRATA_COURT (day)
 - **CAST:** YUD_G, BHM_G, ARJ_I, NAK_G, SAH_G, DRP_F, VRT_A, UTA_A
 - **CE:** 4.65–4.67 (bathed, in white, on the kings' seats 4.65.1–3; "why on the throne?" 4.65.5–6; "worthy of Indra's seat" 4.65.7–9; "which is Arjuna?" 4.66.1–2; Arjuna names them 4.66.3–9; "like beings in the womb" 4.66.10; Uttarā as daughter-in-law 4.67.1–6)
@@ -1103,6 +1235,7 @@
 * **Court mein Bhīma ka ped ki ore dekhna — CE mein nahi.** 4.15.11 mein woh sirf daant peesta hai; ped wala prasang 4.32.16–20 (Suśarman ke yuddh) ka hai — wahin rakha gaya hai.
 * **Kuru sabha (S22–S25):** Duryodhana ke chehre par **shaq nahi** (*0511, App. I Nos. 27–28 nahi): woh waqt se darta hai, Matsya se nahi. Bhīṣma ka chehra kuch nahi batata. Jasoos kisi stri ka naam nahi lete (*0506–*0507 nahi). "Jahan dharma, wahan jaya" yahan nahi (*0532). Vidura, Śakuni, Dhṛtarāṣṭra frame mein nahi (4.24.7–8). Droṇa aur Kṛpa ko kaayar ya gaddaar mat dikhao; ve chup hain, bas. Matsya ke drishya (S24) sirf [BRIDGE] hain: koi shabd nahi, koi naam-patti nahi.
 * **Trigarta yuddh (S26–S31):** Suśarman ko **kesh se pakadna, laat, ghutna nahi** (*0602–*0606); **"main daas hoon" aur rihaai nahi** (App. I Nos. 32–33); woh bhaagta nahi, use taane nahi milte (*0598–*0601). Bina sir ke dhad nahi (App. I No. 30). Kaṅka khud ladne ki baat nahi karte (*0559): Virāṭa pehchaante hain. Ped **khada rehta hai**: Bhīma use chhoote hain, ukhaadte nahi. Khoon aur ghaav parde par nahi; koi pashu ghaayal nahi dikhta. "Rotī hui bahu" (4.32.9) sirf V.O. mein: koi dulhan mat dikhao; raja ka chehra, aur mooh pherne wale log. Divya astra = sirf hawa ka kaanpna (4.32.22). Chaaron ka vesh borrowed kavach ke neeche wahi rehta hai (4.30.25).
+* **Uttara aur Bṛhannaḍā (S32–S38):** hansi kabhi **Bṛhannaḍā ke hone par nahi**: sirf ulte kavach par, aur sainik "bina jaane" (4.36.28). Arjuna Draupadī ko **sikha kar nahi bhejte** (*0623): ve khud aage aati hain (4.34.10). Uttara ka "main klība se baat nahi karta" nahi (*0626–*0628). Bhaagte Uttara ke mooh mein **"main tumhara daas", pair pakadna, "maa", kaanji peena nahi** (*0652–*0657, *0668–*0676): sirf sona, vaidūrya, rath, haathi (4.36.39–40). Kuru mein yahan **koi naam lekar nahi bolta** (*0660–*0666); Droṇa agle scene mein (4.37). Rajkumari ka sharir-varnan nahi (*0629–*0633): woh bachchi hai. Gwalon ki maar sirf awaaz se. Kesh wala shot 2 second, aur haath turant khulta hai.
 * **"Yah Bhīma hai" — Duryodhana ka anumaan CE 4.24–4.29 mein nahi.** Jasoos sirf "adrishya gandharvon" ki baat karte hain (4.24.20); Duryodhana sirf samay ki chinta karta hai (4.25.3–6).
 * **Urvaśī ka shaap — nahi** (Āraṇyaka App. I No. 6). Bṛhannaḍā = Arjuna ki apni chuni hui pratigya (4.2.21–22).
 * Uttara-gograhaṇa mein Karṇa ki maut nahi — do baar ghayal hokar hatna (4.49.23, 4.55.25). Kīcaka-vadh mein Draupadī ka "naachna" — nahi.

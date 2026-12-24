@@ -59,7 +59,7 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | the ruru deerskins | 2.68.1; 2.70.11 | the five | the same five skins for the first months of the forest |
 | Dhaumya's kuśa | 2.71.21 | Dhaumya | pointed to the south-west |
 
-## 3. Things of Film 1B (up to B32, and the known ones after it)
+## 3. Things of Film 1B (up to B33, and the known ones after it)
 
 | PROP | FROM – TO | WHO HOLDS IT | LOCKED LOOK |
 |---|---|---|---|
@@ -72,7 +72,7 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | the fire-sticks and the deer `PR_ARANI_DEER` | 3.295.8–14, `P2C05S22` | a brāhmaṇa; a tree; the deer; asked for at 3.298.12, given back by Dharma 3.298.14, 20 (`P2C05S33-10`), handed to the brāhmaṇa 3.298.26 (`P2C05S34-02`); 4.1.3 tells the same thing again and is not shown twice | two sticks and the churning-stick, tied with grass [DESIGN]; the same bundle in B24 |
 | the empty royal chariots | 4.4.3, `P2C05S35-01`, `P2C05S39-05` | Indrasena drives them to Dvāravatī | tall, well kept, no banners up, nobody in them; the spies follow them and learn nothing (4.24.14–15, B31, `P2C06S22-05`); come back with him for the wedding (4.67) | the household goods left with the Kuṇinda king (3.141.28) came back with them |
 | Ballava's black sword | 4.7.1, `P2C05S43-01` | Bhīma, in the kitchen | black, no sheath, not one scratch; not one of the swords in the śamī |
-| Bṛhannaḍā's conch bangles | 4.10.1, `P2C05S45-03`, `-06`; 4.36–4.40 | Arjuna | long, white, set with gold; they do **not** hide the scars (an edge shows, `P2C05S45-06`) |
+| Bṛhannaḍā's conch bangles | 4.10.1, `P2C05S45-03`, `-06`; `P2C06S31-09`; on the hand that catches the prince, `P2C06S38-01`; taken off in 4.40 | Arjuna | long, white, set with gold; they do **not** hide the scars (an edge shows, `P2C05S45-06`) |
 | the brothers' market | 4.12.5–9, `P2C05S47-05`–`-07` | gold from Kaṅka; meat from Ballava; money for old clothes from Bṛhannaḍā; curd, milk and ghee from Tantipāla; rewards from Granthika | sold in public, because they may not give; Draupadī brings nothing: she looks (4.12.10) |
 | the charcoal strokes | [DESIGN], `P2C05S49-09` | Draupadī | four at the festival (4.12.12), ten in B28 (4.13.1), `P2C06S01-01`; he counts them in B29 while he says "a month and a half" more (4.20.13), `P2C06S12-06`; in B30 thirteen small dots under them (4.23.27), `P2C06S21-07`; at the end of B31 only one of them is left, `P2C06S25-11`; it is wiped away when the time is past (4.30.2), `P2C06S26-01` |
 | the bows, quivers and swords at the lake | 3.296.21; 3.297.2, `P2C05S28-05` | the four fallen brothers | Gāṇḍīva and its arrows lie scattered (CE); the arrows shot at the sky are gone; the two quivers never run out for good: they are full again when he wakes (`P2C05S33-01`) [DESIGN; 1.216] |
@@ -106,9 +106,13 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | the tree that stays `PR_GREAT_TREE_PLAIN` | 4.32.16–18, `P2C06S29-04`, `-08` | nobody | a trunk like a pillar, a round crown, silver in the moon; Bhīma only pats it. It must still be standing in every later shot of this field |
 | the five armours `PR_ARMOUR_MATSYA` | 4.30.10–14, `P2C06S26-07` | Śatānīka, Madirāśva, Virāṭa, Sūryadatta, Śaṅkha | iron core under gold; all iron; a hundred suns, whorls, dots and eyes; a hundred raised lotuses; white with a hundred eyes. Virāṭa and Śaṅkha wear the same ones in Part 3 |
 | Suśarman's golden chariot and his mace `CHR_SUSHARMAN` | 4.31.18; 4.32.5, `P2C06S26-02` | Suśarman; the mace is in Virāṭa's hand from 4.32.31, `P2C06S30-04` | plain heavy gold plates, a hill-country axle; the mace of black iron with a gold ring. The CE does not say who keeps it; in our film it stays with the old king [DESIGN] |
+| Uttara's chariot `CHR_UTTARA` | 4.33.17; 4.35.20, `P2C06S35-05` | Uttara; the reins go from Bṛhannaḍā's hand into his, `P2C06S38-06` | a light, new, painted royal car; a golden lion on its staff; four white horses with gold garlands. The same car carries Arjuna all day |
+| the armour that goes on upside down | 4.35.18–19, `P2C06S35-04`, `-05` | Bṛhannaḍā; buckled by Uttara | gilded, costly, one size too narrow [DESIGN] |
+| the cloth doll | [DESIGN], `P2C06S35-06` | Uttarā | a rag doll with a stitched face; she holds it up when she orders the cloths (4.35.22–23), and again when they come (4.64.34) |
+| the bow and arrows in the dust | 4.36.25, `P2C06S37-01` | thrown away by Uttara | costly, new, never drawn; it stays where it fell |
 | the map of sand | [DESIGN], `P2C06S22-02`–`S25-08` | the floor of the Kuru hall | coloured sand, clay seals for the kingdoms, white pebbles where the spies have looked; at the end two lines, both to the seal of Matsya |
-| the water-clock `PR_WATER_CLOCK` | [DESIGN], `P2C06S23-01`, `S24-10`, `S25-09` | beside the steps of the Kuru hall | a copper bowl with a pin-hole in a stone basin, a small bronze gong; comes back when Bhīṣma counts the time (4.47, B36) |
-| the five cloths | 4.61.13; 4.64.34 | Uttara; Uttarā's dolls | two white (Droṇa, Kṛpa), one bright yellow (Karṇa), two blue (Aśvatthāman, Duryodhana) |
+| the water-clock `PR_WATER_CLOCK` | [DESIGN], `P2C06S23-01`, `S24-10`, `S25-09` | beside the steps of the Kuru hall | a copper bowl with a pin-hole in a stone basin, a small bronze gong; comes back when Bhīṣma counts the time (4.47, B35) |
+| the five cloths | asked for in 4.35.22–23, `P2C06S35-06`; 4.61.13; 4.64.34 | Uttara; Uttarā's dolls | two white (Droṇa, Kṛpa), one bright yellow (Karṇa), two blue (Aśvatthāman, Duryodhana) |
 | the bronze vessel of blood | 4.63.47 | Draupadī | gold-bright bronze, full of water |
 
 ## 4. Never on screen in any part (not in the CE)
