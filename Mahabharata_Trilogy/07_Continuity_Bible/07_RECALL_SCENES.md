@@ -215,6 +215,10 @@ One event, two tellings. **The first telling we film is the master.** The second
 | Ekalavya | 1.123 | 7.156 | Kṛṣṇa's claim: read again with Parva 7 |
 | "No surā" cried in Dvārakā, by Āhuka's order | 3.16.12 (series S16.6) | 16.2.17–18 | the same crier's drum, the same street, a jar turned over |
 | A false message of a death, and the bow falls | 3.22.10–25 (`P2C01S23-01`; series S16.26–27) | 7.164.69–110 | Kṛṣṇa's face: he knows what such news does (our reading) |
+| Maṅkaṇaka's dance | 3.81.97–115 (series S18.26–27) | 9.37.33–50 | almost the same words; Balarāma stands where Bhīṣma stood |
+| Sārasvata teaches the lost Vedas | 3.83.43–45 (series S18.51) | 9.50.34–50 | the twelve years' famine, the river who feeds him, sixty thousand pupils older than he |
+| "Even the dust of Kurukṣetra" | 3.81.174 (series S18.33) | 9.52.17–18 | Indra sang it; King Kuru and his plough (9.52.4–16) |
+| Bhīṣma at Gaṅgādvāra | 3.80.12–28 (series S18.2–4) | 13.83.11–26 | his father's arm rises from the grass; the same ghāṭ and hut |
 
 ## 5. Before you shoot a return to an old place: the list
 

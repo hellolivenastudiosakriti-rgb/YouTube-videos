@@ -182,6 +182,7 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 | LOC_TIRTHA_FORDS | roads and rivers | 2.18 ; 3.80 – 3.140 | travel plates | — |
 | LOC_PRABHASA | the friends meet | 1.210 | bright sea, clean sand | the dunes and the eraka reeds: they stand there already, harmless |
 | LOC_PRABHASA | the Vṛṣṇis weep for the Pāṇḍavas | 3.118 – 3.120 | four fires in a ring on bare sand; an army on the dune crest | the same dune line and the same eraka reeds, again harmless |
+| LOC_SAMANTAPANCHAKA | Bhīṣma walks across it (Series S18) | 3.81 | generations before the war: empty, knee-high grass, dust at sunset; five lakes, clear, with reeds and frogs | the five pools at the same distance and angle as in the mace duel (9.54); from straight above, the same frame as the first morning of the war |
 | LOC_SAMANTAPANCHAKA | the gate of Kurukṣetra, years before the war | 3.129 | empty, wind in untrampled grass; five still dark pools (3.129.6) | the five pools at the same distance and angle as in the mace duel (9.54) |
 | LOC_PRABHASA | the end of the Vṛṣṇis | 16 | the same reeds | the same dune line, same angle as 1.210 |
 | LOC_RAIVATAKA | the first night of the two friends; the festival | 1.210 – 1.212 | quiet and decorated first (1.210.8); then lamp-trees, gem houses | the road down to the city |
@@ -207,7 +208,7 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 | LOC_NALA_SCREENS | told tale, inlay | 3.49.38 – 3.78.5 | leather screens, gold and indigo [DESIGN] | the same puppets from first screen to last. Series S17 opens with the film's Nala puppet; the leather becomes skin, and the tale is live action from there (its own places: `Series_1B/00_SERIES_BIBLE.md`) |
 | LOC_RAMA_SCREENS | told tale, inlay | 3.258.6 – 3.275.69 | leather screens, amber and indigo [DESIGN] | the same puppets from first screen to last; in Series S30 too. Hanumān's puppet has the face of the Hanumān of B13 |
 | LOC_SAVITRI_SCREENS | told tale, inlay | 3.277.4 – 3.283.14 | leather screens, silver and night blue [DESIGN] | the same puppets in Series S31 |
-| LOC_TIRTHA_MAP | the road as a map, inlay | 3.93 – 3.139 | painted leather; the red thread grows from scene to scene and is never cut back | the same map, the same thread; in Series S18–S25 too |
+| LOC_TIRTHA_MAP | the road as a map, inlay | 3.93 – 3.139 | painted leather; the red thread grows from scene to scene and is never cut back | the same map, the same thread; in Series S18–S25 too. In S18 Bhīṣma's road is a white thread; it closes into a full ring and lies under the red one |
 | LOC_HEMAKUTA | the mountain that answers | 3.109 | wind, slanting rain, loose stones | bare dark slope |
 | LOC_VAITARANI_ALTAR | the river and the earth-altar | 3.114 | river at dawn; the altar stands at the sea-edge, and after he climbs it, it is gone (3.114.24) | the north bank and its hill |
 | LOC_MAHENDRA | Rāma Jāmadagnya's mountain | 3.114.26 – 3.117 | one fire at night; dawn mist | the same old trees when Part 2 returns to him |

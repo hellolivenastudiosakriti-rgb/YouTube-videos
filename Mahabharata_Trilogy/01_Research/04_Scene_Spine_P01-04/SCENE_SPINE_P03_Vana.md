@@ -526,6 +526,14 @@ The whole tale is `EXT`. In the theatrical film it is a mirror for Yudhiṣṭhi
 - East and south: Gaṅgāsāgara, Mahendra, Śrīparvata, Kāverī, Gokarṇa, Godāvarī, Daṇḍaka, Śūrpāraka, Citrakūṭa and the Mandākinī, Śṛṅgaverapura where Rāma crossed (3.83.62). Prayāga, the confluence, "the loins of the earth" (3.83.65–80).
 - ⚠ Not CE: App. 13.
 - Film: a montage at most. Rāma's blood-lakes at Kurukṣetra foreshadow the war field.
+- **Series: `S18_Kurukshetra_ki_Dhool.md` (24 Dec, 82:40)** tells the whole card, all 542 verses. The voice is Pulastya's; the picture is the walk that Bhīṣma then makes (3.83.97). Found while writing it:
+  - 13.83.11–26: Bhīṣma himself tells of Gaṅgādvāra, where he went to give his dead father's śrāddha. The CE does not say that it is the same stay; we take it so [DESIGN].
+  - 3.81.174 (the dust) stands again in 9.52.18 as a *gāthā* of Indra; 9.52.4–16 tells how King Kuru ploughed the field.
+  - 3.81.97–115 (Maṅkaṇaka) is told again in 9.37.34–50; the bower of 3.81.92–93 in 9.36; Sārasvata of 3.83.43–45 in 9.50.34–50.
+  - 3.81.53 *mānuṣatvam upāgatāḥ* has the words of Gaṅgā about the Vasus (1.92.50).
+  - 3.82.85 ("many sons are to be wished for") is said by Bhīṣma himself in 13.88.14; also 3.85.7.
+  - 3.82.30: Lalitikā, "the excellent tīrtha of Śaṃtanu": one line, named only here.
+  - Yudhiṣṭhira is called by name eleven times inside Pulastya's speech to Bhīṣma: Nārada, who repeats it, slips through.
 
 **VA-05-03 · "Lomaśa will come"** · `MAIN` (short) · CE 3.83.99–114
 - Pulastya has vanished. Nārada: seers wait to join Yudhiṣṭhira, among them Vālmīki and Durvāsas (3.83.102–104); Lomaśa will come (3.83.106). "You will destroy your enemies and protect the people" (3.83.111).

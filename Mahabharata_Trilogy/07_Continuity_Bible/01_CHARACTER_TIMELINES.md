@@ -271,6 +271,8 @@ His armour is another clock. It is not metal and not worn: it is skin that gleam
 | VYA_B | 1 – 18 | -1 to 130 · looks ageless | looks ageless (truly 58–189) | tawny locks streaked with white | bark cloth, black deerskin, water-pot | gold | |
 | DHM_A | 1.174.1 – 14 | 22 to 57 · looks 50–60 | looks 50–60 (truly 50–85) | | white cotton, sacred thread, kuśa grass | | |
 
+**Series only (looks in `03_Screenplays/Series_1B/00_SERIES_BIBLE.md`):** Bhīṣma on his walk round the earth (S18; 3.80.12–28, 3.83.97) is BHS_G, story-years about −44 to −41 [DESIGN], between BHS_A and BHS_B: no gold, rough white cloth, bare feet, the first white in the beard only at the end. Rāma Jāmadagnya at the five lakes (S18, S21) is PRM_B, black-haired; the film's PRM_A is ancient.
+
 ---
 
 ## 6. Kṛṣṇa and the Vṛṣṇis

@@ -56,6 +56,11 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | SDE_A | CH_SUDEVA | The brāhmaṇa Sudeva, friend of Damayantī's brother (3.65.27) | ~35 | travel-thin, observant, a white shawl grey at the hem [DESIGN]. Not the Sudeva of any other tale | S17 |
 | PNA_A | CH_PARNADA | The brāhmaṇa Parṇāda (3.68.1) | ~50 | a good reciter: big voice, dusty feet, a leaf umbrella [DESIGN] | S17 |
 | KSN_A | CH_KESHINI | Keśinī (3.72.1) | ~22 | clever eyes, quiet feet, rust-red cloth tied for work [DESIGN] | S17 |
+| BHS_G | CH_BHISHMA | The fathers' vow at Gaṅgādvāra, and the walk round the earth (3.80.12–28; 3.83.97) | ~53 to ~56, looks 45–50 | the face of BHS_A, thin from discipline and study (3.80.21); no armlet, no gold; one plain rough white cloth and an upper cloth, a ring of kuśa on the ring finger; on the road a staff, bare feet, dust. The first white comes into the beard only in the last scene, before BHS_B [DESIGN] | S18 |
+| PRM_B | CH_PARASHURAMA | At the five lakes, just after the rage (3.81.22–32) | ~45 | the face of PRM_A, black hair and beard, iron arms, bark cloth, the axe; no wound and no blood on him, only its colour in the sky [DESIGN] | S18, S21 |
+| MKN_A | CH_MANKANAKA | The great ṛṣi Maṅkaṇaka (3.81.97) | ~70 | dry, upright, never seen to smile; bark cloth, a bundle of kuśa; then the whole face opens like a boy's [DESIGN] | S18 |
+| SRS_A | CH_SARASVATA | Sārasvata, the boy who kept the Vedas (3.83.43–45; 9.50.34–50, "a child", 9.50.45) | ~13 | a river child: wet hair, clear grey-brown eyes, bark cloth too big for him; speaks low, sits very straight [DESIGN] | S18 |
+| SKB_A | CH_SHAKAMBHARI | The goddess Śākaṃbharī (3.82.11–15) | ageless | a strong plain woman, leaf-stained fingers, a green-brown cloth tied for work, no ornament and no crown; a basket [DESIGN]. The CE does not say that she is Umā, so she has her own face | S18 |
 
 ## 3. New places
 
@@ -74,6 +79,21 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | LOC_CARAVAN_RIVER | The river crossing (3.61.106–125) | wide clear water, canes, sandbanks, cranes and geese; elephants, carts and hundreds of people in mid-stream | S17 |
 | LOC_CARAVAN_LAKE | The lotus lake (3.62.2–16) | lovely on every side, good grass and wood; beside a hill stream; at night only moving black hills | S17 |
 | LOC_BIBHITAKA | The vibhītaka tree (3.70.6–38) | one huge lonely tree with a black shade beside the road; afterwards a stump, two heaps of fruit and lines scratched on a stone [DESIGN] | S17 |
+| LOC_GANGADVARA | Gaṅgādvāra, "equal to heaven's door" (3.80.13; 3.82.23) | green hills open like two hands, the river comes out cold and fast onto the plain; a stone ghāṭ, a grass hut, a few pilgrims; the tīrthas of 3.82.24–31 are all in sight of the seat [DESIGN]. The same place as the Gaṅgādvāra state of LOC_GANGA_NIGHT (Arjuna and Ulūpī, A24), two generations earlier | S18, S19 |
+| LOC_PUSHKARA | Puṣkara (3.80.41–58) | a round lake between sand hills, lotuses, a ring of old stones | S18 |
+| LOC_PARIKRAMA_WEST | The western road (3.80.59–133) | dry gold country: rose-apple shade, the green gate of Kaṇva's grove, white rocks on the Narmadā, one lonely mountain (Arbuda), the western sea-coast, five rivers, the Devikā; at each tīrtha one rough stone with a painted sign [DESIGN] | S18 |
+| LOC_VINASHANA | Where the Sarasvatī goes under the desert (3.80.118–122) | a shining river that walks into the sand and stops; dunes; three springs far apart | S18 |
+| LOC_SARASVATI_BANK | The tīrthas of Kurukṣetra along the Sarasvatī (3.81.7–172) | a clear slow river, reeds, old trees, pools, low earth mounds; the level field of LOC_SAMANTAPANCHAKA always at the edge of the frame [DESIGN] | S18, S22 |
+| LOC_HIMAVAT_TIRTHAS | Foothills and high tīrthas (3.82.1–52, 127–132) | a spring under an anthill and a plakṣa tree; terraces of greens; snow, blue ice, the sources of the Yamunā and the Sindhu; the Grandfather's lake; Gaurī's white peak | S18 |
+| LOC_GANGA_PLAIN_TIRTHAS | The great plain: Sarayū, Gomatī, Gaṇḍakī, Śālagrāma, Campā, Śṛṅgaverapura (3.82.58–112, 133–143; 3.83.62–64) | wide brown and silver rivers, mist, ferry ghāṭs, black round stones in one river bed [DESIGN] | S18 |
+| LOC_GAYA | Gayā (3.82.71–88) | one banyan that has become a wood; a rock hill with small hoof-prints full of dew; a singing mountain with one huge footprint | S18 |
+| LOC_KAUSHIKI | The Kauśikī valley (3.82.113–126, 133–140) | a green valley, a fast cold river, yellow campaka roofs, Viśvāmitra's rock with the hollow of his knees [DESIGN] | S18, S20 |
+| LOC_SOUTH_COAST_TIRTHAS | From the mouth of the Gaṅgā to the southern cape (3.83.1–21) | red Lohitya water, the trembling line between river and sea, the Vaitaraṇī, Śrīparvata over its gorge, the Kāverī in mist, the last beach | S18 |
+| LOC_GOKARNA | Gokarṇa in the midst of the sea (3.83.22–25) | one black rock, one lamp, small boats, a night sea with lights under it [DESIGN] | S18 |
+| LOC_DANDAKA_TIRTHAS | Godāvarī, Veṇṇā, Payoṣṇī, the Daṇḍaka forest, Śūrpāraka (3.83.29–42) | monsoon green, huge trees, brown rivers, dripping leaf huts | S18 |
+| LOC_TUNGAKA | The Tuṅgaka forest (3.83.43–51) | once a dry wood after a long famine; now deep green | S18 |
+| LOC_CHITRAKUTA | Kālaṃjara and Citrakūṭa with the Mandākinī (3.83.52–61) | a washed green hill, a still river, an old empty leaf hut [DESIGN] | S18 |
+| LOC_PRAYAGA | Prayāga (3.83.65–83) | the point of land between a white and a dark river, three fire-pits, mist | S18 |
 
 ## 4. New extras and creatures
 
@@ -99,6 +119,15 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | X_CARAVAN | The merchants' caravan (3.61.106–3.62.11): men, women, children, oxen, donkeys, camels, horses, tame elephants | S17 |
 | CR_ELEPHANT_NIGHT | The wild herd at midnight (3.62.6–10): black shapes only | S17 |
 | X_CEDI_CHILDREN | The village boys who follow her (3.62.20) | S17 |
+| X_PILGRIMS | Five who walk the same road as Bhīṣma and never learn who he is [DESIGN, for *naraḥ*, *mānavaḥ*, "woman or man", the four varṇas and the poor man of 3.80.35–55]: an old poor man with a gourd; a mother with a small girl (3, then 6); a merchant with a heavy bag; a thin student with large dark eyes; an old soldier who limps. No lines | S18 |
+| X_DOOR_YAKSHA | The doorkeeper yakṣas of Kurukṣetra, Macakruka, Tarantuka and Arantuka (3.81.7, 13, 42, 171, 178): tall as trees, still as stone, only the eyes move | S18 |
+| X_BHARGAVA_PITARAH | The fathers of Rāma Jāmadagnya in the sky (3.81.24–32): faces of light, one behind another, all with his brow | S18, S21 |
+| X_DARBHIN | Darbhin (3.81.134–136): a small old man, dust to the knees, a yoke with four pots | S18 |
+| CR_FISH_VIMALA | The gold and silver fish of Vimala (3.80.103) | S18 |
+| CR_HARE_PUSHKARA | The Puṣkaras hidden in the form of hares (3.80.120–121): white, in moonlight | S18 |
+| CR_BLACK_ANTELOPES | The black antelopes who became human (3.81.53) | S18 |
+| CR_KAPILA_DHENUKA | The tawny cow and her calf on the mountain (3.82.77) | S18 |
+| CR_ASURA_KURMA | The asura in tortoise shape who carried off a crore of tīrthas (3.82.104): big as a hill, on tiptoe, pools of light on his back | S18 |
 
 ## 5. The episodes
 
@@ -108,5 +137,6 @@ Built from `src/` by `tools/build_series.py --series 1B`. The verse range is eve
 |---|---|---|---|
 | S16 | सौभ | 3.15–3.23.41 | 49:15 |
 | S17 | पुण्यश्लोक | 3.50–3.77 | 160:15 |
+| S18 | कुरुक्षेत्र की धूल | 3.80.11–3.83.98 | 82:40 |
 
-To come, in this order: S18 Pulastya's tīrthas; S19 Agastya to Bhagīratha; S20 Ṛśyaśṛṅga; S21 Paraśurāma; S22 Cyavana; S23 Māndhātṛ, Somaka, the hawk and the dove; S24 Aṣṭāvakra; S25 Yavakrīta; S26 and S27 Mārkaṇḍeya; S28 Skanda; S29 Mudgala; S30 Rāma; S31 Sāvitrī. The card ranges are in `06_Story_Design_P01-04/STORY_DESIGN_1B_Vana_Virata.md`, section 6.
+To come, in this order: S19 Agastya to Bhagīratha; S20 Ṛśyaśṛṅga; S21 Paraśurāma; S22 Cyavana; S23 Māndhātṛ, Somaka, the hawk and the dove; S24 Aṣṭāvakra; S25 Yavakrīta; S26 and S27 Mārkaṇḍeya; S28 Skanda; S29 Mudgala; S30 Rāma; S31 Sāvitrī. The card ranges are in `06_Story_Design_P01-04/STORY_DESIGN_1B_Vana_Virata.md`, section 6.

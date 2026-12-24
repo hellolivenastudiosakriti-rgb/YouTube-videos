@@ -439,7 +439,7 @@ Every spoken line, with its verse. The Sanskrit is quoted only as a pāda for fi
 | Passage | What it adds | Why not |
 |---|---|---|
 | *0374–*0377 | Yudhiṣṭhira downcast at his brothers' words; Nārada offered arghya, "may it be well" | Star passages |
-| *0378–*0452; App. I No. 13 | Additions inside Pulastya's list ("even the dust of Kurukṣetra…"; the ages and their tīrthas) | Star and appendix passages (series S18 keeps the CE only) |
+| *0378–*0452; App. I No. 13 | Additions inside Pulastya's list ("even the dust of Kurukṣetra…" put in a second time near the start, *0389; the verse itself is CE at 3.81.174; the ages and their tīrthas) | Star and appendix passages (series S18 keeps the CE only) |
 | *0453 | "He ruled the three worlds, his fever gone" (of Indra) | Star passage |
 | *0454 | "All are famous great car-warriors" (of the Kaurava side) | Star passage |
 | *0455–*0467 | Additions in Dhaumya's list; "this is Nārāyaṇa of the milk-ocean, who has left his serpent couch and come to Mathurā" | Star passages |
