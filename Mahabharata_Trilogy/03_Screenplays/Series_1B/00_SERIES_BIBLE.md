@@ -140,6 +140,19 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | SVK_C | CH_SHVETAKETU | Śvetaketu as a boy (3.132.16–3.134.38) | ~12 | the face of SVK_A four years younger; restless, hides nothing [DESIGN] | S24 |
 | UDL_B | CH_UDDALAKA | Uddālaka, younger (3.132.6–14) | ~48 | the face of UDL_A with a beard half black [DESIGN] | S24 |
 | SRW_A | CH_SARASVATI | Sarasvatī in a human body (3.132.2) | — | white cloth, wet hair, bare feet; where she steps the dew keeps the line of one letter for a moment [DESIGN]. She does not speak | S24 |
+| YVK_A | CH_YAVAKRITA | Yavakrī, or Yavakrīta, Bharadvāja's son: in tapas (3.135.15–40); risen (3.139.19–22) | ~22 | lean, quick, hands scorched by his fire, ash in his hair [DESIGN]; risen, the same without the ash | S25 |
+| YVK_B | CH_YAVAKRITA | The same after the boons (3.135.41–3.137.19) | ~23 | oiled hair, a new shawl, a laugh that comes first; sparks of letters behind his eyes when he recites [DESIGN] | S25 |
+| BRD_A | CH_BHARADVAJA_Y | Bharadvāja, Yavakrī's father (3.135.12–3.139.19) | ~70 | thin, silent, bark cloth, a bundle of firewood always on his arm; something of DRO_B round the eyes [DESIGN]. The CE does not say whether he is Droṇa's father; no line decides it | S25 |
+| RBH_A | CH_RAIBHYA | Raibhya (3.135.12–3.139.22) | ~70 | heavy, loud, warm, a load of matted locks to the shoulders; after 3.137.10 two gaps in them; at night a black antelope skin (3.139.4) | S25 |
+| PVS_A | CH_PARAVASU | Parāvasu, the elder son (3.138.15; 3.139.2–16) | ~35 | handsome, good clothes, first in every matter [DESIGN] | S25 |
+| ARV_A | CH_ARVAVASU | Arvāvasu, the younger (3.139.2–18) | ~28 | plain, quiet, useful hands; after his vow burnt black by the sun and thin [DESIGN] | S25 |
+| PBH_A | CH_PARAVASU_BHARYA | Parāvasu's wife, Raibhya's daughter-in-law (3.137.2–7); the CE gives no name | ~24 | yellow cotton, flowers in a fold of it, a face that thinks fast [DESIGN]. Never filmed through Yavakrī's eyes | S25 |
+| GHP_A | CH_GRIHAPALA | The blind doorkeeper of Bharadvāja's fire-hall (3.137.18; 3.138.3–8): "a blind śūdra", "the keeper of the house"; no name in the CE | ~50 | broad arms, eyes closed, a head that turns to sounds; clean, straight-backed, respected [DESIGN] | S25 |
+| IND_E | CH_INDRA | Indra as a brāhmaṇa "many hundreds of years old, weak, consumptive" (3.135.30–38) | very old | bones and skin, a cough, a wet cloth; on the backs of his hands pale round marks like closed eyes [DESIGN] | S25 |
+| BLD_A | CH_BALADHI | Bāladhi, who asked for a son that would not die (3.136.3–12) | ~60 | small against the mountains, an empty cradle [DESIGN] | S25 |
+| MHV_A | CH_MEDHAVIN | Medhāvin, Bāladhi's son (3.136.7–11) | ~14 | beautiful, stiff with pride, always about to be angry [DESIGN] | S25 |
+| DNK_A | CH_DHANUSHAKSHA | Dhanuṣākṣa (3.136.8–13) | ~65 | short, almost comic, eyebrows like a drawn bow (after his name) [DESIGN] | S25 |
+| BHD_A | CH_BRIHADDYUMNA | King Bṛhaddyumna, whom Raibhya served as priest (3.139.1–13) | ~50 | a consecrated king: white cloth, black antelope skin, no crown [DESIGN] | S25 |
 
 ## 3. New places
 
@@ -214,6 +227,12 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | LOC_USHINARA_YAJNA | Uśīnara's hall of sacrifice between the Jalā and the Upajalā (3.130.17–3.131.30) | open posts, a yūpa, two plantains at the door, a white curtain, the great brass scales for the gold of the gifts [DESIGN] | S23 |
 | LOC_MITHILA_ROAD | The king's road to the sacrifice (3.132.20–3.133.2) | straight and wide between lotus ponds; elephants, runners, drums [DESIGN] | S24 |
 | LOC_JANAKA_YAJNA | Janaka's place of sacrifice (3.132.4; 3.133.3–3.134.37) | a carved gate seven men high, a silk-cotton tree with a swollen knob on its stem beside it; inside, a fire altar, galleries for brāhmaṇas and kings, and in the middle a deep pool with two facing stairs of **thirteen steps**; the water is a pool by day and the sea underneath [DESIGN] | S24 |
+| LOC_KANAKHALA | From the Samaṅgā to Kanakhala (3.135.1–8) | a honey-coloured river, the green cleft at the foot of Maināka, the hills where the Gaṅgā comes out; the first snow close above [DESIGN] | S25 |
+| LOC_RAIBHYA_ASHRAMA | Raibhya's hermitage (3.135.9–3.139.24) | trees that flower and fruit at all seasons (3.139.24), a lotus pool, an open floor with a game of pebbles; in the frame story old, quiet, under flowers [DESIGN] | S25 |
+| LOC_BHARADVAJA_ASHRAMA | Bharadvāja's hermitage (3.135.42; 3.137.17–3.138.19) | at the next bend of the river, one small light; a fire-hall with three fires and one door, its posts worn at waist height by the keeper's hands [DESIGN] | S25 |
+| LOC_YAVAKRITA_TIRTHA | Yavakrī's bathing place on the Bhāgīrathī (3.135.31) | a bare bank, one big fire, fast grey water; later a dry bed of sand with a thin ridge across it [DESIGN] | S25 |
+| LOC_BALADHI_PARVATA | The mountains of Bāladhi's boon (3.136.6–13) | a chain of peaks with a gold thread from each to a cradle; seen first as fire-shadows on a wall [DESIGN] | S25 |
+| LOC_BRIHADDYUMNA_SATRA | Bṛhaddyumna's session (3.139.1–18) | an open hall, posts, an altar, a threshold [DESIGN] | S25 |
 
 ## 4. New extras and creatures
 
@@ -276,6 +295,10 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | X_JANAKA_PURUSHA | The king's men who sink the beaten (3.133.17): four, arms wet to the elbow, eyes down [DESIGN] | S24 |
 | CR_LIGHTNING_MARES | The two yoked mares that swoop like hawks (3.133.23): white, manes of fire, one yoke; seen for two seconds; nobody names them [DESIGN] | S24 |
 | CR_SHARABHA | The śarabha, eight-footed, the killer of lions (3.134.14): only as a shadow on a wall and in the lamplight on water; its outline is the boy's own shadow with the staff [DESIGN] | S24 |
+| X_PRESHYA | Bṛhaddyumna's servants (3.139.14–15) | S25 |
+| CR_JATA_NARI | The woman from the first lock (3.137.10, 13, 20): the face and flowers of PBH_A, but she never blinks and smells of burnt hair [DESIGN] | S25 |
+| CR_JATA_RAKSHASA | The rākṣasa from the second lock (3.137.11–20): a body of twisted matted hair, terrible eyes, a spear; no blood shown [DESIGN] | S25 |
+| CR_MAHISHA | The buffaloes that break the mountains (3.136.10, 13): wild, black, thousands [DESIGN] | S25 |
 
 ## 5. The episodes
 
@@ -292,5 +315,6 @@ Built from `src/` by `tools/build_series.py --series 1B`. The verse range is eve
 | S22 | मद | 3.121–3.125 | 55:35 |
 | S23 | तुला | 3.126–3.131 | 79:55 |
 | S24 | अंक | 3.132–3.134 | 61:10 |
+| S25 | रेत का पुल | 3.135–3.139 | 69:10 |
 
-To come, in this order: S25 Yavakrīta; S26 and S27 Mārkaṇḍeya; S28 Skanda; S29 Mudgala; S30 Rāma; S31 Sāvitrī. The card ranges are in `06_Story_Design_P01-04/STORY_DESIGN_1B_Vana_Virata.md`, section 6.
+To come, in this order: S26 and S27 Mārkaṇḍeya; S28 Skanda; S29 Mudgala; S30 Rāma; S31 Sāvitrī. The card ranges are in `06_Story_Design_P01-04/STORY_DESIGN_1B_Vana_Virata.md`, section 6.

@@ -236,6 +236,11 @@ One event, two tellings. **The first telling we film is the master.** The second
 | Sukanyā, Śaryāti's daughter | 3.122–3.123 (series S22) | 4.20.7 (film B29, Bhīma to Draupadī); 3.288.9 (film B22, Kuntī) | only the name; both heard it at the lake |
 | The four houses of Mada | 3.125.8 (series S22.39); the same four in 3.14.7 (film B05) | 16.4.14–31 (Part 4, the drinking at Prabhāsa) | a red-gold breath over the cups |
 | Śaryāti's sacrifice | 3.124 (series S22.30–40) | 7.60.18 (Part 3: Arjuna, Sātyaki, Kṛṣṇa on one chariot like Indra with the Aśvins) | three on one chariot in morning light |
+| Sand thrown into a river | 3.135.31–38 (series S24.48 teaser; S25.12–15) | S25.32 (the dry bed), S25.54 (Indra's open hand), S25.55 (the slate); 17.2.2 "an ocean of sand" (Part 4) | a fist, a thin ridge patted flat, the sound of dry sand falling |
+| "Let my father rise, and not remember the killing" | 3.139.17–18 (series S25.51) | 3.116.17 (series S21.18, Rāma for his mother) | the boon-asker looks at a brother, not at the god |
+| Taken for a deer | 3.139.4–6 (series S25.44) | 1.109.5–8 (film 1A, P1C02S48-01, S48-03); 16.5.19–20 (Part 4) | a dark back in leaves; a cry that is not a deer's |
+| A Bharadvāja's grief for an only son | 3.138.14–19 (series S25.40–42; Yudhiṣṭhira's face) | 7.164.106–110 (Part 3) | the same still close shot of Yudhiṣṭhira |
+| The elder did it, the younger bears it | 3.139.8–15 (series S25.45–49) | 2.61.6 (P1C07S12-02) | Bhīma looks at his own hands |
 | Fish, egg, stone, river: the four answers | 3.133.25–26 (series S24.25, Aṣṭāvakra to Janaka; Yudhiṣṭhira listens) | 3.297.42–43 (film B24.2, to the yakṣa) | the same four pictures: a sleeping fish with an open eye, an egg in grass, a stone, a river; a crane's one call |
 | The stake (*glaha*) | 2.58.11, 31, 37 (film A32, P1C07S06-08) | 3.134.2 (series S24.27) | Yudhiṣṭhira's shoulders |
 | "This is not your father's lap": a hand taken | 3.132.16 (series S24.11), paid back in S24.47 [BRIDGE] | 1.113.11 (series S00: a hand taken before Śvetaketu's eyes) | the same courtyard, the same pipal; a staff that rolls and stops |

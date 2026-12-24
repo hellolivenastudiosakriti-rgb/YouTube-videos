@@ -901,6 +901,16 @@ The whole tale is `EXT`.
 - Lines (CE): the gods to Yavakrīta: "You learned the Vedas easily, without a guru; Raibhya won them with long toil, pleasing his gurus."
 - ⚠ Not CE: Arvāvasu's tapas to the Sun (*0672–*0673).
 
+**Series: `S25_Ret_Ka_Pul.md` (24 Dec, 69:10)** tells the six cards whole, all 123 verses. Found while writing it:
+- The two ends of the tale use the same words. Indra's sand bridge will be an "easy (*sukha*) road", for people "toil" (*kliśyate*) crossing (3.135.36); the gods say at the end that Yavakrīta learned the Vedas "with ease" (*sukham*) and Raibhya "by toil" (*kleśāt*), "in a long time" (3.139.21–22); *kālena mahatā* was Yavakrīta's own complaint (3.135.21).
+- "Put away pride and anger here" (3.135.8) stands just before the tale: pride is Yavakrīta (3.136.2), anger is Raibhya (3.137.8).
+- Arvāvasu's boons (3.139.17–18: his father's rising, no memory of the killing) match Rāma Jāmadagnya's (3.116.17, S21). There the verse does not say who is to forget; here it is the father.
+- A father killed because he was taken for a deer (3.139.4–6) ↔ Pāṇḍu and the deer-sage (1.109.5–8) ↔ Jarā and Kṛṣṇa (16.5.19–20, Part 4).
+- In the curse itself Bharadvāja calls Raibhya "without offence" (3.138.15). "Eldest son" = the elder of two, Parāvasu.
+- 3.137.5 has no written subject. We read it of the woman (subject of 3.137.4; "answer given with forethought", 3.137.7): she makes him go under the water, and gets away.
+- The CE does not say whether this Bharadvāja is Droṇa's father (1.121.3–11; 1.154.1–6). The film and series do not decide it. Yudhiṣṭhira, who hears here of a Bharadvāja who dies of grief for his only son, will give Droṇa the false news in 7.164.106–108 (Part 3).
+- Yavakrīta later "came to peace" at Ujjānaka (3.130.14, S23).
+
 ---
 
 ## Act 13 · Toward Gandhamādana: the storm, Draupadī falls, Ghaṭotkaca (CE 3.140–3.145)

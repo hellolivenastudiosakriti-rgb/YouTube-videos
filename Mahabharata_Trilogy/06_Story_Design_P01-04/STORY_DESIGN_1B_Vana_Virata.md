@@ -1097,7 +1097,7 @@ In the film, a told tale appears only at the moment the CE tells it, in the inla
 
 ### Series table (checked by the script)
 
-These cards are not in the theatrical cut, or appear there only as a mirror. The episode numbers carry on from 1A (S01–S15). Written so far (`03_Screenplays/Series_1B/`, lengths in its series bible): S16, S17, S18, S19, S20, S21, S22, S23, S24.
+These cards are not in the theatrical cut, or appear there only as a mirror. The episode numbers carry on from 1A (S01–S15). Written so far (`03_Screenplays/Series_1B/`, lengths in its series bible): S16, S17, S18, S19, S20, S21, S22, S23, S24, S25.
 
 | Ep | Episode | Cards |
 |---|---|---|

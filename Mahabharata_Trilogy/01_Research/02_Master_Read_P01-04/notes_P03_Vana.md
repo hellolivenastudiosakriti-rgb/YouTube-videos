@@ -514,6 +514,7 @@ Every C and S line of 3.135–3.139, and every line of the star passages *0663�
 
 ### For the film (CE-only)
 - An embedded tale, no plot weight.
+- Links, found while writing series S25: the sand bridge is "an easy road" because people "toil" crossing (3.135.36), and the gods' last words are "with ease" and "by toil" (3.139.21–22); Arvāvasu's boons match Rāma's in 3.116.17; the father taken for a deer (3.139.4–6) matches 1.109.5–8 and 16.5.19–20; a Bharadvāja who dies of grief for his son (3.138.14–19) stands before Droṇa's end (7.164.106–110).
 - The point about knowledge without a guru being defeated by knowledge won through service fits the Ekalavya and Karṇa themes, if a thematic echo is wanted.
 
 ## Block 13 · Toward Gandhamādana; the storm; Draupadī collapses; Ghaṭotkaca; Badarī: CE 3.140–3.145 (L1 12335–12870)
