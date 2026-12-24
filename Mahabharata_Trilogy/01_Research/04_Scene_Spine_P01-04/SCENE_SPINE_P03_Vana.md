@@ -701,7 +701,7 @@ The whole tale is `EXT` (a cutaway at most in the film).
 - Bathing, Reṇukā sees King Citraratha of Mārttikāvata sporting in the water with his wives, desires him, and comes home defiled and afraid. Jamadagni cries "fie".
 - He orders his sons, one by one, to kill her — Rumaṇvān, Suṣeṇa, Vasu, Viśvāvasu. They stand stupefied; he curses them into the state of beasts.
 - Lines (CE): to Rāma, last: "Kill this sinful mother and do not grieve." Rāma takes the axe and cuts off her head (3.116.14).
-- His boons: his mother alive again; no memory of the killing for her; no taint of sin; his brothers restored; no equal in battle; long life (3.116.17–18).
+- His boons: his mother alive again; forgetfulness of the killing (the verse does not say whose); no taint of sin; his brothers restored; no equal in battle; long life (3.116.17–18).
 - Kārtavīrya, lord of Anūpa, spurns Reṇukā's welcome, takes the calf of the homa-cow by force while it cries, and breaks the great trees. Rāma cuts off his thousand arms with arrows (3.116.24).
 - Kārtavīrya's sons kill the unresisting Jamadagni with arrows while he cries "Rāma! Rāma!"; Rāma returns with firewood and finds him dead.
 - ⚠ Not CE: App. 15 (Dattātreya's boon, the golden vimāna, insulting Indra and Śacī, the gods' appeal to Viṣṇu).
@@ -715,6 +715,16 @@ The whole tale is `EXT` (a cutaway at most in the film).
 - Note: if Paraśurāma is needed for Bhīṣma or Karṇa, these are his CE facts.
 - Narration (CE), in Akṛtavraṇa's mouth: "Thrice seven times he made the earth empty of kṣatriyas; at Samantapañcaka he made five lakes of blood" (3.117.9).
 - Film: B11.6 (3.117.9 spoken; his appearance, silent, 3.117.16–18). The rest is Series S21.
+
+**Series: `S21_Ikkis_Baar.md` (24 Dec, 36:45)** tells cards VA-08-03 to VA-08-06 whole, all 77 verses. Found while writing it:
+- The boon *asmṛtiṁ ca vadhasya* (3.116.17) does not say **whose** forgetfulness: the mother's (usual reading) or Rāma's own (Ganguli). The Hindi leaves it open.
+- In this chapter the axe is used **once, on his mother** (3.116.14); Kārtavīrya's arms are cut off with **arrows** (3.116.24). The great axe is Mahādeva's gift, after the father's death (13.18.10–12). Other tellings: 13.14.137 and 14.29.11 (axe), 12.49.36–45 (the sons take the calf without their father's knowledge).
+- Jamadagni, to whom the whole Dhanurveda came by itself (3.115.30), dies without fighting (3.116.26; 3.117.3–4).
+- Akṛtavraṇa calls Yudhiṣṭhira "bull of the kṣatriyas" in the verse in which the kṣatriyas are crushed (3.117.8).
+- The one who stops Rāma is Ṛcīka, the grandfather (3.117.10; 1.2.6), whose marriage opens the tale.
+- The mother's son (3.115.26) is Viśvāmitra (12.49.28; 13.4.46); this chapter does not name him.
+- 12.258 (Cirakārin): Bhīṣma's tale of a son told to kill his mother, who waits, and whose father repents. For Part 4.
+- 5.117.4–8: what became of the thousand horses. 9.48.6–9: Rāmatīrtha, the place of the great sacrifice.
 
 **VA-08-07 · Prabhāsa: the Vṛṣṇis find them in the dirt** · `MAIN` · CE 3.118
 - The Godāvarī; the Draviḍa coast; Agastya-tīrtha and the women's tīrthas, where Yudhiṣṭhira hears of Arjuna's deed (the freed apsaras-crocodiles) and praises him. Śūrpāraka and the altar of Jamadagni; then Prabhāsa.

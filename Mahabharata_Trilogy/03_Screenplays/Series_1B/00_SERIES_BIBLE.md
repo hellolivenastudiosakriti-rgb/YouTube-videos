@@ -98,6 +98,21 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | VTS_A | CH_OLD_COURTESAN | The old woman who takes the task (3.110.33–3.111.5) | ~70 | white hair, straight back, undyed fine cotton, a stick she does not need; eyes that measure everything [DESIGN]. Unnamed in the CE | S20 |
 | RSY_A | CH_COURTESAN_DAUGHTER | Her daughter, "esteemed for her wit" (3.111.5–3.113.8) | ~24 | golden skin, long eyes (3.112.1–2); dressed as a brahmacārin, but the bark is silk and the matted hair is tied with gold cord (3.112.2, 6); a coloured cloth ball (3.111.15). Her body is never the subject of a shot. Unnamed in the CE | S20 |
 | ANM_A | CH_ANGA_SAGE | The best of the sages, who gives the king the advice (3.110.24–26) | ~65 | small, blunt, white cotton, dusty feet [DESIGN] | S20 |
+| GDH_A | CH_GADHI | Gādhi, king of Kanyakubja, who went to live in the forest (3.115.9–17) | ~50 | broad shoulders, a kind embarrassed face, plain cotton, his crown on a branch [DESIGN] | S21 |
+| GDQ_A | CH_GADHI_QUEEN | His queen, Satyavatī's mother (3.115.22–26). Unnamed in the CE; later the mother of Viśvāmitra (13.4.46) | ~42 | quick clever eyes, a laugh that starts late, plain red cotton [DESIGN] | S21 |
+| SYV_A | CH_SATYAVATI_GADHEYI | Satyavatī, Gādhi's daughter, "the equal of an apsaras" (3.115.10–28). Not the queen of Hāstinapura (SVT_) | ~20 | sun-browned, barefoot, wild flowers in a loose braid; hands always at work [DESIGN] | S21 |
+| RCK_A | CH_RICIKA | Ṛcīka the Bhārgava (3.115.10–20); a face among the fathers at the lakes (3.117.10; 1.2.6) | ~35, then ageless | thin, dusty, very calm; one water-pot and nothing else; an open palm that stops things [DESIGN] | S21 |
+| JMD_A | CH_JAMADAGNI | Jamadagni "of great tapas" (3.115.28–3.116.18) | ~20 (S21.11), ~45 after | lean, copper skin, a lustre like the sun's (3.115.30), dark matted hair; never lifts a weapon; anger comes over him like weather [DESIGN] | S21 |
+| JMD_B | CH_JAMADAGNI | Old (*vṛddhaḥ*, 3.117.3): Kārtavīrya's visit and his death | ~65 | the same man gone white and light, by his fire | S21 |
+| PSN_A | CH_PRASENAJIT | King Prasenajit, Reṇukā's father (3.116.2) | ~55 | grey beard, old gold; one shot [DESIGN] | S21 |
+| RNK_A | CH_RENUKA | Reṇukā (3.116.2–20) | ~18 in the hall; ~38; ~55 | a princess's straight back in bark cloth, bare wrists where the bangles were [DESIGN]. Never exposed, never a body in a shot | S21 |
+| RMV_A | CH_RUMANVAT | Rumaṇvān, the eldest son (3.116.10) | ~24 | tall, careful, sings at work [DESIGN] | S21 |
+| SSN_A | CH_SUSHENA_JAMADAGNYA | Suṣeṇa, the second (3.116.10) | ~23 | broad, slow smile [DESIGN] | S21 |
+| VAS_A | CH_VASU_JAMADAGNYA | Vasu, the third (3.116.10) | ~21 | freckled, always eating [DESIGN] | S21 |
+| VVS_A | CH_VISHVAVASU_JAMADAGNYA | Viśvāvasu, the fourth (3.116.10). Not the gandharva | ~20 | thin, a bird-caller [DESIGN] | S21 |
+| PRM_C | CH_PARASHURAMA | The youngest son in the hermitage (3.116.4–3.117.6) | ~19; ~24 after the calf | the face of PRM_A before everything: long arms, short dark matted hair, a boy's back; the small wood-axe [DESIGN]. Always a grown man in the scenes of 3.116.13–3.117.6 | S21 |
+| CIT_A | CH_CHITRARATHA_MARTTIKAVATA | Citraratha, king of Mārttikāvata (3.116.6–7). Not the gandharva | ~35 | a lotus garland (3.116.7), laughter, seen only far off through reeds [DESIGN] | S21 |
+| KVR_A | CH_KARTAVIRYA | Kārtavīrya Arjuna, lord of Anūpa (3.116.19–25) | ~45 | huge and handsome, gold and iron; two arms, and a shadow with more; then a thousand, opening behind him like a peacock's fan (3.116.24) [DESIGN] | S21 |
 
 ## 3. New places
 
@@ -153,6 +168,12 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | LOC_NAVYASHRAMA | The hermitage on the boat (3.111.1–4; 3.113.8–9) | a broad white boat carrying a whole wood: made trees with real fruit, creepers, a leaf hut, a thread of smoke | S20 |
 | LOC_RAJASHRAMA | Rājāśrama, the made wood on land at Campā (3.113.9) | the same trees, carried ashore on men's shoulders [DESIGN] | S20 |
 | LOC_ANGA_ROAD | The road to Campā with its cattle stations (3.113.11–18) | cow-bells, wet ploughland, four stations, each greener than the last [DESIGN] | S20 |
+| LOC_GADHI_VANA | The forest near Kanyakubja where king Gādhi lives (3.115.9–14) | golden morning wood, a badly thatched house, a crown on a branch with a nest in it [DESIGN] | S21 |
+| LOC_ASHVATIRTHA | Aśvatīrtha on the Gaṅgā at Kanyakubja (3.115.16–17; 5.117.6; 13.4.17) | a wide black river before dawn, a long sand bank, low steps [DESIGN] | S21 |
+| LOC_BHARGAVA_ASHRAMA | The hermitage of Ṛcīka, then of Jamadagni (3.115.19–3.117.6) | a leaf house, a fire, a swept yard, a chopping-block; two trees always in the frame, a pīpal and a gūlar, thin at first, huge at the end; height-marks on the door-post; a bow on the wall. After 3.116.21 the pīpal lies broken [DESIGN]. The CE names no place | S21 |
+| LOC_RENUKA_GHAT | The river bend where Reṇukā bathes (3.116.5–8) | noon, reeds, shallow green water; laughter from round the bend [DESIGN]. The CE names no river | S21 |
+| LOC_ANUPA | Anūpa, "the watery land", Kārtavīrya's country (3.116.19, 23–24; 3.117.7–8) | red dawn on endless shallow water like a mirror, reeds, mud banks; the same place at night in a storm; a hall with lamps on piles [DESIGN] | S21 |
+| LOC_RAMATIRTHA | Rāma's place of sacrifice near the Sarasvatī (9.48.6–9; 3.117.11–13) | hundreds of fires on a river bank; a golden altar ten fathoms by nine; afterwards only a square mark in the grass [DESIGN] | S21 |
 
 ## 4. New extras and creatures
 
@@ -198,6 +219,10 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | X_ANGA_GOPA | The strong cowherds of Lomapāda's stations (3.113.12–17): the youngest always forgets his line [DESIGN]. Not the Kuru king's cowherds (X_GOPA) | S20 |
 | X_RISHYA_CHILD | The child of Ṛśyaśṛṅga and Śāntā (3.113.21): about 3, no horn [DESIGN] | S20 |
 | CR_RISHYA_DOE | The doe who is Ṛśyaśṛṅga's mother (3.110.14–16): very large wet eyes; she comes to the water's edge at dusk; old at the end [DESIGN] | S20 |
+| X_MARTTIKAVATA_RANI | Citraratha's queens (3.116.7): colours and laughter on water, far off; never bodies [DESIGN] | S21 |
+| X_KARTAVIRYA_SUTA | The sons of Kārtavīrya (3.116.25–27; 3.117.1–7): young, rich, loud on the way in, silent on the way out [DESIGN] | S21 |
+| X_ANUPA_SAINYA | The kṣatriyas who followed them (3.117.8); their father's troops (S21.21) [DESIGN]: marsh-green cloth, bronze, reed shields | S21 |
+| CR_HORSE_SHYAMAKARNA | The thousand horses of Varuṇa (3.115.12–17): white, swift, one ear black as night. The same horses again in the tale of Gālava (5.104–5.117) | S21 |
 
 ## 5. The episodes
 
@@ -210,5 +235,6 @@ Built from `src/` by `tools/build_series.py --series 1B`. The verse range is eve
 | S18 | कुरुक्षेत्र की धूल | 3.80.11–3.83.98 | 82:40 |
 | S19 | सूखा समुद्र | 3.94–3.108 | 94:15 |
 | S20 | नाव पर आश्रम | 3.110–3.113 | 39:10 |
+| S21 | इक्कीस बार | 3.115–3.117 | 36:45 |
 
-To come, in this order: S21 Paraśurāma; S22 Cyavana; S23 Māndhātṛ, Somaka, the hawk and the dove; S24 Aṣṭāvakra; S25 Yavakrīta; S26 and S27 Mārkaṇḍeya; S28 Skanda; S29 Mudgala; S30 Rāma; S31 Sāvitrī. The card ranges are in `06_Story_Design_P01-04/STORY_DESIGN_1B_Vana_Virata.md`, section 6.
+To come, in this order: S22 Cyavana; S23 Māndhātṛ, Somaka, the hawk and the dove; S24 Aṣṭāvakra; S25 Yavakrīta; S26 and S27 Mārkaṇḍeya; S28 Skanda; S29 Mudgala; S30 Rāma; S31 Sāvitrī. The card ranges are in `06_Story_Design_P01-04/STORY_DESIGN_1B_Vana_Virata.md`, section 6.

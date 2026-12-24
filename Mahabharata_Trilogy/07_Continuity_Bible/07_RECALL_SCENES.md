@@ -228,6 +228,10 @@ One event, two tellings. **The first telling we film is the master.** The second
 | Rain comes with Ṛśyaśṛṅga | 3.113.10 (series S20.21) | 4.27.15 (film B31) | the first round drop on dust; where Yudhiṣṭhira lives "the rain falls rightly" |
 | Campā, the quiet bend | 3.113.9 (series S20.20) | 1.104.13–14 (P1C02S38); 3.293 (P2C05S17); 12.5.7 | the same reeds: a boat with a wood on it lands here, generations before a basket does |
 | Indrasenā and Mudgala | 3.113.24 (series S20.28) | 4.20.8 (film B29); series S29 | only a name and a star |
+| Rāma's "ठक", the wood-axe | 3.116.14, 28 (series S21.1, S21.22, S21.32) [DESIGN] | 5.174–5.187 (Part 2, Ambā); 12.3 (Karṇa) | one dry sound from up the mountain before he is seen |
+| The thousand horses, one ear black | 3.115.15–17 (series S21.5) | 5.104–5.117 (Part 2, Gālava) | the same horses, CR_HORSE_SHYAMAKARNA |
+| The five lakes, Ṛcīka's raised hand | 3.117.10 (series S21.28) | 12.48.7–14 (Part 4: Kṛṣṇa tells it again beside them) | five red mirrors, then five plain pools |
+| A son told to kill his mother | 3.116.11–14 (series S21.16–17) | 12.258 (Part 4, Cirakārin) | the same yard, the same chopping-block; this time he waits |
 
 ## 5. Before you shoot a return to an old place: the list
 

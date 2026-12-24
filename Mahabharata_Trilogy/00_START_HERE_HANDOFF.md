@@ -433,7 +433,15 @@
    - Aṅga desh aur Campā aage Karṇa ke hain (1.126.35–36; 12.5.7): do second ka recall, bina shabd. `LOC_CAMPA_GHAT` ka frame wahi rahe.
    - Naav kahan bani, CE nahi batata; hamne van ke chhor par rakhi hai, Campā mein nahi (3.110.36, 3.111.1).
 
-**Ab ka kadam:** Film 1A aur 1B poori; S16 se S20 poore. Aage: S21 (Paraśurāma, VA-08-04..06), phir S22–S31. Uske baad A12–A36 ki OTT lines.
+129. **S21 likha gaya (24 Dec): इक्कीस बार, Rāma Jāmadagnya** (`03_Screenplays/Series_1B/S21_Ikkis_Baar.md`, 3.115–3.117, 77 shlok, 32 scenes, 36:45).
+   - Teen peedhi: Ṛcīka aur Satyavatī (do ped, 3.115.23–27), Jamadagni aur Reṇukā, Rāma. Ant mein wahi dada unhe rokte hain (3.117.10).
+   - Poore episode ki ek awaaz: lakdi chirne ki **"ठक"** [DESIGN]. Maa ke scene mein woh awaaz nahi aati; wahan kuch bhi nahi dikhta, sirf Akṛtavraṇa ka ek vaakya (3.116.14).
+   - Is katha mein Kārtavīrya ki bhujayein **teeron se** kati hain (3.116.24); parashu sirf maa par chala. Bada parashu Mahādeva ne baad mein diya (13.18.10–12). Isliye do parashu, do looks: PRM_C (chhota), PRM_B/PRM_A (bada).
+   - "Vismṛti" kiski, CE nahi kehta (3.116.17). Reṇukā ne sirf chaaha, kuch kiya nahi (3.116.7).
+   - App. I 15 (Dattātreya, sone ka vimān, Viṣṇu) aur *0570 (do hāndi charu) **CE nahi hain**.
+   - Madad ki line ka card is episode ke liye bhi (S21.15–S21.18).
+
+**Ab ka kadam:** Film 1A aur 1B poori; S16 se S21 poore. Aage: S22 (Cyavana, VA-09-05..07), phir S23–S31. Uske baad A12–A36 ki OTT lines.
 
 **आपकी तरफ़ से अभी बाकी:**
 - CE की उलझनें (दोनों Story Design फ़ाइलों का सेक्शन 7)।
@@ -608,14 +616,14 @@ The full trailer scene list for both films is in the private file `past_decision
 | Scene spines, 716 cards, every verse covered | `01_Research/04_Scene_Spine_P01-04/` + `check_coverage.py` | Done |
 | Design registers: characters and ages, props/chariots/banners, sets, creatures, reusable kits, generated reuse lists | `05_Design_Registers_P01-04/` + `tools/build_registers.py` | Done |
 | Story Design Document 1A/1B: sequences, beat/drop maps, characters, mirrors, series tables, CE knots, not-shown lists | `06_Story_Design_P01-04/` + `tools/check_story.py` | Done |
-| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **1A done:** A01–A36 (0:00–3:15: the first half, then A17–A36). **Series 1A done:** S01–S15 and S00 (`03_Screenplays/Series_1A/`). **1B:** `03_Screenplays/1B/`, **B01–B42 done (complete)**. **Series 1B:** `03_Screenplays/Series_1B/`, S16–S20 done (24 Dec), S21–S31 to come |
+| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **1A done:** A01–A36 (0:00–3:15: the first half, then A17–A36). **Series 1A done:** S01–S15 and S00 (`03_Screenplays/Series_1A/`). **1B:** `03_Screenplays/1B/`, **B01–B42 done (complete)**. **Series 1B:** `03_Screenplays/Series_1B/`, S16–S21 done (24 Dec), S22–S31 to come |
 
 ### 5. Next step: the screenplay
 
 The Story Design Documents are done, and the Captain confirmed the lengths and the long Nala and Rāma mirrors (19 Dec 2026). A04 was written first as the tone sample; then A01, A02, A03, A05, A06, A07, A08, A09, A10, A11, A12, A13, A14, A15, A16, A17, A18, A19, A20, A21, A22, A23, A24 and A25. 1A is written from 0:00 to 2:13 (the INTERVAL, then A17–A18).
 
 1. **The tone is locked** (3.7): register B, and the one Sanskrit line is the vow.
-2. **1A and 1B are done (A01–A36, B01–B42).** Next: the series episodes S21–S31 (Story Design 1B; S16–S20 are done). One file per sequence, in the same shape as A01–A36:
+2. **1A and 1B are done (A01–A36, B01–B42).** Next: the series episodes S22–S31 (Story Design 1B; S16–S21 are done). One file per sequence, in the same shape as A01–A36:
    - the screenplay;
    - a table showing where each verse of its range is used;
    - the fact-check index of its spoken lines;
