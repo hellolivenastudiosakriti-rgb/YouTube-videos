@@ -161,7 +161,7 @@ Table columns: `SEC` `=` = film clip ki lambai · `MODE` `PULL` film clip / `GFX
 |---|---|---|---|---|---|---|---|---|---|
 | 01 | = | PULL | = | the immense radiant hunter stepping out of the trees | — | — | SFX_AMB_HIMAVAT_FOREST; MUS_TRL_E strings | 1:34.0–1:35.5 | P2C02S08-01 |
 | 02 | = | PULL | = | arrows vanishing into him | — | — | SFX_ARROW_VOLLEY | 1:35.5–1:36.5 | P2C02S09-05 |
-| 03 | = | PULL | = | the cloud shadow sweeping the valley — the form that leapt the ocean | — | — | SFX_EARTH_TREMOR | 1:36.5–1:38.5 | P2C03S20-02 |
+| 03 | = | PULL | = | the cloud shadow sweeping the valley — the form that leapt the ocean | — | — | SFX_EARTH_TREMOR | 1:36.5–1:38.5 | P2C03S27-02 |
 | 04 | = | PULL | = | the hair: blue-black, glossy as a great serpent | — | — | — | 1:38.5–1:39.5 | P2C07S09-03 |
 | 05 | = | PULL | = | the first take (L03): the hair held out; cut out "कमलनयन… चाहते हुए" | — | L01 | MUS_TRL_E drops to a single bansuri | 1:39.5–1:43.5 | P2C07S09-04 |
 | 06 | = | PULL | = | very calm; the last sentence of L01 | — | L02 | SFX_TRL_SUBDROP after "जाएगी" | 1:43.5–1:48.0 | P2C07S07-02 |

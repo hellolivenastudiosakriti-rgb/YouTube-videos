@@ -76,7 +76,7 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 
 ---
 
-## 3. Every place of Films 1A and 1B up to B10
+## 3. Every place of Films 1A and 1B up to B11
 
 | PLACE | STATE | WINDOW (CE) | HOW IT LOOKS NOW | NEVER CHANGES |
 |---|---|---|---|---|
@@ -170,6 +170,8 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 | LOC_TIRTHA_FORDS | the five fords | 1.208 | crocodiles, no people | five different waters |
 | LOC_TIRTHA_FORDS | roads and rivers | 2.18 ; 3.80 – 3.140 | travel plates | — |
 | LOC_PRABHASA | the friends meet | 1.210 | bright sea, clean sand | the dunes and the eraka reeds: they stand there already, harmless |
+| LOC_PRABHASA | the Vṛṣṇis weep for the Pāṇḍavas | 3.118 – 3.120 | four fires in a ring on bare sand; an army on the dune crest | the same dune line and the same eraka reeds, again harmless |
+| LOC_SAMANTAPANCHAKA | the gate of Kurukṣetra, years before the war | 3.129 | empty, wind in untrampled grass; five still dark pools (3.129.6) | the five pools at the same distance and angle as in the mace duel (9.54) |
 | LOC_PRABHASA | the end of the Vṛṣṇis | 16 | the same reeds | the same dune line, same angle as 1.210 |
 | LOC_RAIVATAKA | the first night of the two friends; the festival | 1.210 – 1.212 | quiet and decorated first (1.210.8); then lamp-trees, gem houses | the road down to the city |
 | LOC_DVARAKA_CITY | at its height | 1.210 – 5 | white houses, crowded balconies | the sea-gate |
@@ -192,7 +194,11 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 | LOC_GANGA_EXILE | the first nights | 3.1 – 3.4 | the great banyan Pramāṇa (3.1.39), fires, brāhmaṇas | the banyan |
 | LOC_KAMYAKA | Kirmīra's night | 3.12 | pitch dark, trees torn | the Sarasvatī bank, the desert edge |
 | LOC_NALA_SCREENS | told tale, inlay | 3.49.38 – 3.78.5 | leather screens, gold and indigo [DESIGN] | the same puppets from first screen to last; in Series S17 too |
-| LOC_KAMYAKA | the exile home | 3.6 – 3.7 ; 3.13 – 3.24 ; 3.37 – 3.90 ; 3.180 – 3.260 | bark huts, one fire-altar; in the later years the altar is higher and the huts are mended [DESIGN] | the same bank |
+| LOC_TIRTHA_MAP | the road as a map, inlay | 3.93 – 3.139 | painted leather; the red thread grows from scene to scene and is never cut back | the same map, the same thread; in Series S18–S25 too |
+| LOC_HEMAKUTA | the mountain that answers | 3.109 | wind, slanting rain, loose stones | bare dark slope |
+| LOC_VAITARANI_ALTAR | the river and the earth-altar | 3.114 | river at dawn; the altar stands at the sea-edge, and after he climbs it, it is gone (3.114.24) | the north bank and its hill |
+| LOC_MAHENDRA | Rāma Jāmadagnya's mountain | 3.114.26 – 3.117 | one fire at night; dawn mist | the same old trees when Part 2 returns to him |
+| LOC_KAMYAKA | the exile home | 3.6 – 3.7 ; 3.13 – 3.24 ; 3.37 – 3.91 ; 3.180 – 3.260 | bark huts, one fire-altar; in the later years the altar is higher and the huts are mended [DESIGN] | the same bank |
 | LOC_DVAITAVANA | the lake home | 3.25 – 3.37 ; 3.174 – 3.180 ; 3.227 – 3.243 ; 3.295 – 3.299 | end of the hot season, everything in flower (3.25.17–19); later visits other seasons | the great creeper-hung tree (3.25.24–26), the shape of the lake |
 | LOC_SAUBHA | over the sea | 3.15 – 3.23 | whole; sawn in two; on fire, falling | the shape like Meru's peak |
 | LOC_HIMALAYA | Arjuna's five months | 3.38 – 3.43 | thorns, then flowers; the boar's fall | the white slope |
@@ -208,4 +214,4 @@ These places have a design in the Location Bible. Their state row is written whe
 - **Part 2, second half of the Vana:** `LOC_NIVATAKAVACHA`, `LOC_PYTHON_CAVE`, `LOC_ROADSIDE_CAMP`, `LOC_UNDERWORLD`, `LOC_YAKSHA_LAKE`.
 - **Virāṭa's year:** `LOC_VIRATA_COURT` (plan in §2.5), `LOC_VIRATA_PALACE`, `LOC_VIRATA_PLAINS`.
 - **Before the war:** `LOC_UPAPLAVYA`, `LOC_DVARAKA_CHAMBER`, `LOC_SHALYA_ROAD`, `LOC_HIRANVATI_CAMP`, `LOC_KAURAVA_CAMP`.
-- **The war and after:** `LOC_KURU_ARROWBED`, `LOC_BANYAN_NIGHT`, `LOC_PANDAVA_CAMP_NIGHT`, `LOC_DVAIPAYANA_LAKE`, `LOC_SAMANTAPANCHAKA`, `LOC_OGHAVATI`, `LOC_GANGA_VYASA`, `LOC_STRI_FIELD`, `LOC_GANGA_TIRTHA`, `LOC_FOREST_HERMITAGE`, `LOC_KRISHNA_FOREST`, `LOC_WEST_ROAD`, `LOC_SEA_SHORE`, `LOC_HIMALAYA_SNOW`, `LOC_SVARGA`, `LOC_NARAKA_ROAD`.
+- **The war and after:** `LOC_KURU_ARROWBED`, `LOC_BANYAN_NIGHT`, `LOC_PANDAVA_CAMP_NIGHT`, `LOC_DVAIPAYANA_LAKE`, `LOC_SAMANTAPANCHAKA` (already seen empty in B11), `LOC_OGHAVATI`, `LOC_GANGA_VYASA`, `LOC_STRI_FIELD`, `LOC_GANGA_TIRTHA`, `LOC_FOREST_HERMITAGE`, `LOC_KRISHNA_FOREST`, `LOC_WEST_ROAD`, `LOC_SEA_SHORE`, `LOC_HIMALAYA_SNOW`, `LOC_SVARGA`, `LOC_NARAKA_ROAD`.

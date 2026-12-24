@@ -82,12 +82,12 @@
 |---|---|---|---|---|
 | 1 | 6:15 | P2C02S07 EXT. HIMĀLAYA — FOUR MONTHS OF TAPAS | Ṛṣi: "…वह दिशाओं को धुएँ से भर रहा है।" Śiva: "मैं उसके मन में स्थित संकल्प को जानता हूँ।" | P2C02S08 EXT. HIMĀLAYA — THE KIRĀTA COMES; MŪKA |
 
-## P2C03 · अमरावती और हनुमान (21:30) — 2 breaks
+## P2C03 · अमरावती और हनुमान (24:30) — 2 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 7:05 | P2C03S12 INLAY — "WHERE HAVE YOU GONE, GAMBLER?" | Paason ka raaz milte hi Kali zeher ugalta hua nikalta hai. | P2C03S13 INLAY — A SINGLE STAKE |
-| 2 | 14:30 | P2C03S18 EXT. MOUNTAIN MEADOW — THE LOTUS |  | P2C03S19 EXT. BANANA GROVE — THE TAIL — ELEVATION #2 |
+| 1 | 8:30 | P2C03S14 EXT. KĀMYAKA — NIGHT — THE HEART OF DICE | "मैं पूरा अक्ष-हृदय जानता हूँ… उसे ग्रहण करो, कौंतेय।" | P2C03S15 EXT. KĀMYAKA — DAY — "A FOREST WHOSE SUN IS LOST" |
+| 2 | 16:30 | P2C03S24 EXT. GANDHAMĀDANA PASS — STORM | Pita ek baar yaad karta hai — aur aasmaan mein ek parchhaai. | P2C03S25 EXT. MOUNTAIN MEADOW — THE LOTUS |
 
 ## P2C04 · अजगर, गंधर्व, जयद्रथ (25:35) — 2 breaks
 

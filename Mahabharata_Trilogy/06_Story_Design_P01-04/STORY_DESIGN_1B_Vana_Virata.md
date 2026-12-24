@@ -418,6 +418,17 @@ How to read a note:
 - **Cut:** at the gate of Kurukṣetra: "from here I see Arjuna, the white-horsed one" (3.129.19).
 - **Captions** for the MENTION places: VA-05-05, VA-06-05, VA-06-11, VA-08-01, VA-09-04, VA-09-08, VA-10-04, VA-12-01.
 - **[BRIDGE]:** a route line on a map, with CE place names only.
+- **Notes from the screenplay (24 Dec):**
+  - Eight scenes, 5:00, 20 spoken lines, 86 pādas checked. Speech 62%.
+  - The road is a red thread on a painted leather map (`LOC_TIRTHA_MAP`). Three told tales flash on it for two seconds each, where the CE tells them: Agastya and the sea (3.103.3–6), the Gaṅgā on Hara's forehead (3.108.8–9), the horned youth and the rain (3.113.8–10).
+  - Akṛtavraṇa's "five lakes of blood at Samantapañcaka" (3.117.9) and the lakes seen at the gate of Kurukṣetra (3.129.6) are the CE's own link; the plate is the field of Part 3.
+  - Kali "entered" the Daityas too (3.92.10), as he entered Nala (3.56.3).
+  - At Prabhāsa the armour is off: Balarāma sees bark, matted hair, dirt and "an ascetic's dress" (3.119.5, 18–19).
+  - Rāma Jāmadagnya has no word in the CE here (3.117.16–18): the 15-second mirror is one line of Akṛtavraṇa and one silent image.
+  - Sāmba's birth year on our clock was wrong (45); it is now 20, Pradyumna's 19 [DESIGN].
+  - The frame verses of 3.80–3.139 are all placed; the tales are Series S18–S25.
+  - Production: `P2C03` S16 (2:00) becomes S16–S23 (5:00); old S17–S21 are now S24–S28; the trailer's Hanumān shot is `P2C03S27-02`. `P2C03` ≈30:45 – 55:15. Part 2 is 184:05.
+- **Screenplay:** `../03_Screenplays/1B/B11_Tirthayatra.md` (v1, 24 Dec).
 
 **B12 · Gandhamādana: the storm; Ghaṭotkaca (0:45–0:49)**
 - **HOOK@45:** Lomaśa's warning (3.140). Yudhiṣṭhira: "Guard Kṛṣṇā… With Arjuna away, it is you Kṛṣṇā turns to in trouble" (3.140.16). Bhīma: "I will carry Pāñcālī." Draupadī, smiling: "I will go; do not worry about me" (3.141.21). Yudhiṣṭhira: "For five years I have not seen Dhanaṃjaya; that burns me like fire in cotton" (3.142.3–7).

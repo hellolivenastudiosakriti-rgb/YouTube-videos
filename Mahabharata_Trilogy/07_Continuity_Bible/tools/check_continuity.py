@@ -54,8 +54,15 @@ def scene_span(ce):
     refs = [(tuple(int(x) for x in m.group(1, 2, 3)), int(m[4]) if m[4] else int(m[3]))
             for m in re.finditer(r'(?<![\d.])(\d{1,2})\.(\d{1,3})\.(\d{1,3})(?:[a-f]{1,2})?(?:–(\d{1,3})(?![\d.]))?', ce)]
     if not refs: return None
+    # a range written across adhyāyas (3.121–3.128; 3.114.13–3.117.18) is one unbroken stretch
+    wide = []
+    for m in re.finditer(r'(?<![\d.])(\d{1,2}(?:\.\d{1,3}){1,2})–(\d{1,2}(?:\.\d{1,3}){1,2})(?![\d.])', ce):
+        u, v = ref(m[1]), ref(m[2], True)
+        if u[0] == v[0] and v > u: wide.append((u, v))
     lo = refs[0][0]; hi = (lo[0], lo[1], max(refs[0][1], lo[2]))
     for r, e in refs[1:]:
+        for u, v in sorted(wide):
+            if lo[:2] <= u[:2] and u[1] - hi[1] <= 1: hi = max(hi, v)
         if r[0] == lo[0] and lo <= r and r[1] - hi[1] <= 1: hi = max(hi, (r[0], r[1], e))
     return lo, hi
 
@@ -165,7 +172,7 @@ last = None
 for f in sorted(glob.glob(os.path.join(ROOT, '04_Production', 'Part[12]', 'P[12]C*.md'))):
     t = rd(f)
     for m in re.finditer(r'^## (P\dC\d\dS\d\d) · (.*?)\n(.*?)(?=^## P|\Z)', t, re.S | re.M):
-        if m[1] > 'P2C03S15': continue          # later 1B production is still the old design
+        if m[1] > 'P2C03S23': continue          # later 1B production is still the old design
         body = m[3]; g = lambda k: (re.search(rf'\*\*{k}:\*\* *(.*)', body) or [None, ''])[1]
         sp = scene_span(g('CE'))
         if not sp: bad(f'{m[1]}: no CE range'); continue

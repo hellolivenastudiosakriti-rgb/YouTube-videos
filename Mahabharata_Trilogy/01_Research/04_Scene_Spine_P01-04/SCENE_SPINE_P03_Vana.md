@@ -504,8 +504,9 @@ The whole tale is `EXT`. In the theatrical film it is a mirror for Yudhiṣṭhi
 ## Act 5 · The first pilgrimage: Nārada, Pulastya, Dhaumya (CE 3.80–3.88)
 
 **VA-05-01 · Nārada arrives** · `MAIN` (short) · CE 3.80.1–10
-- "As Sāvitrī does not leave the Vedas, Yājñasenī did not leave the Pārthas" (3.80.4).
 - Lines (CE): Yudhiṣṭhira asks what merit comes from circling the earth to the tīrthas (3.80.5–10).
+- Narration (CE): "As Sāvitrī does not leave the Vedas, nor the sun's light Mount Meru, so the good Yājñasenī, by dharma, did not leave the Pārthas" (3.80.4).
+- Film: B11.1.
 
 **VA-05-02 · Pulastya's tīrthas, as taught to Bhīṣma** · `EXT` (catalogue) · CE 3.80.11–3.83.98
 - Nārada recounts what Pulastya taught Bhīṣma at Gaṅgādvāra, where Bhīṣma kept a vow for his ancestors (3.80.11–28): the poor cannot afford sacrifices, but pilgrimage equals them (3.80.35–40).
@@ -518,13 +519,18 @@ The whole tale is `EXT`. In the theatrical film it is a mirror for Yudhiṣṭhi
 
 **VA-05-03 · "Lomaśa will come"** · `MAIN` (short) · CE 3.83.99–114
 - Pulastya has vanished. Nārada: seers wait to join Yudhiṣṭhira, among them Vālmīki and Durvāsas (3.83.102–104); Lomaśa will come (3.83.106). "You will destroy your enemies and protect the people" (3.83.111).
+- Lines (CE): Nārada: "This divine ṛṣi named Lomaśa, of measureless splendour, will meet with you; go with him" (3.83.106).
+- Film: B11.1. Nārada vanishes there (3.83.113).
 
 **VA-05-04 · Yudhiṣṭhira: Karṇa the fire, Arjuna the cloud** · `MAIN` · CE 3.84
 - Lines (CE): Yudhiṣṭhira to Dhaumya: Kṛṣṇa and Arjuna are Nara and Nārāyaṇa (3.84.4–5). He fears Karṇa as a world-ending fire that will burn his army, and Arjuna as the cloud that will quench it (3.84.8–12). Kāmyaka is joyless without Arjuna; he asks for a new forest.
 - Film: a strong beat — he says aloud that he dreads Karṇa.
+- Lines (CE), exact: "He who always longs to fight Pārtha… arrows are his flames, the sons of Dhṛtarāṣṭra the wind that fanned him; like the fire at the end of the age, let loose by Time, he will burn the dry grass that is my army" (3.84.8–10). "That Karṇa-fire this Arjuna-cloud, lifted by the wind of Kṛṣṇa, white horses for its cranes, Gāṇḍīva for its rainbow, will put out" (3.84.11–12).
+- Film: B11.2.
 
 **VA-05-05 · Dhaumya's tīrthas** · `MENTION` · CE 3.85–3.88
 - East: Naimiṣa, Gayā, the Kauśikī where Viśvāmitra became a brāhmaṇa, Prayāga, Mahendra. South: Godāvarī, Payoṣṇī, Nṛga's sacrifice, Agastya-tīrtha, Gokarṇa, Prabhāsa; Dvāravatī — "Kṛṣṇa is the eternal dharma" (3.86.21–24). West: Narmadā, Kubera's birthplace, Yayāti's fall, Puṣkara. North: Sarasvatī, Yamunā, Gaṅgādvāra, Kanakhala; Badarī, Nārāyaṇa's āśrama (3.88.21–27).
+- Film: B11.3 (seen: his finger goes round the four quarters).
 
 ---
 
@@ -535,22 +541,30 @@ The whole tale is `EXT`. In the theatrical film it is a mirror for Yudhiṣṭhi
 - Arjuna has the brahmaśiras from Rudra, "with mantra, withdrawal and expiation" (3.89.10–11), and other weapons from Yama, Kubera, Varuṇa and Indra; song, dance and Sāma from Viśvāvasu's son (3.89.13).
 - Lines (CE): Indra's message: "I know Karṇa; he is not worth a sixteenth of Pārtha in battle. The fear of him that sits in your mind, I will take away when Arjuna is back" (3.89.19–20).
 - Film: the set-up for Indra taking the earrings (3.284–3.294).
+- Lines (CE): Lomaśa: "That great, matchless weapon Pārtha has won from Rudra" (3.89.10).
+- Film: B11.3.
 
 **VA-06-02 · The citizens sent home; "travel light"** · `MAIN` (short) · CE 3.90
 - Arjuna's request to Lomaśa: guard Yudhiṣṭhira from rākṣasas on the pilgrimage. Lomaśa has made the round twice; this is his third. "Travel light" (3.90.18).
 - Yudhiṣṭhira sends the citizens and the brāhmaṇas who live on alms to Dhṛtarāṣṭra — "if he will not keep them, Pāñcāla will". Dhṛtarāṣṭra receives them kindly and pays them (3.90.19–23). Three more nights in Kāmyaka.
+- Lines (CE): Lomaśa: "Become light, great king; light, you will go as you please" (3.90.18).
+- Film: B11.3 (Arjuna's request), B11.4.
 
 **VA-06-03 · Setting out: ascetics in armour** · `MAIN` · CE 3.91
 - The forest brāhmaṇas beg to come along. Vyāsa, Nārada and Parvata arrive: "purity of mind is the divine vow" (3.91.19–22).
 - They leave after the Mārgaśīrṣa full moon, under Puṣya (3.91.25).
 - The look: bark, deerskin and matted hair, but in impenetrable armour, swords girt, quivers full; Indrasena and the servants, fourteen chariots, cooks; heading east (3.91.26–28).
-- Film: the CE costume for the whole pilgrimage.
+- The CE costume for the whole pilgrimage; at Prabhāsa they are in bark and dirt, during twelve days of tapas (3.118.17–19; 3.119.5, 18).
+- Film: B11.4. Looks YUD_P, BHM_P, NAK_P, SAH_P.
 
 **VA-06-04 · "Why do the unrighteous prosper?"** · `MAIN` (short) · CE 3.92
 - Lines (CE): Lomaśa: they grow by adharma, see good fortune, beat their rivals, then perish to the root (3.92.4). The asuras fell by pride, conceit, anger, shamelessness; Śrī left them and Kali entered (3.92.6–12). "The Dhārtarāṣṭras, ruled by pride and delusion, will soon perish like the Daityas" (3.92.22).
+- Lines (CE): Yudhiṣṭhira: "Our enemies I hold to be without virtue… yet, Lomaśa, by what cause do they thrive in this world?" (3.92.2).
+- Film: B11.4.
 
 **VA-06-05 · Naimiṣa, Prayāga, Gayā; Gaya's sacrifice** · `MENTION` · CE 3.93
 - Naimiṣa and the Gomatī, Prayāga, Gayā. A four-month rite at the undying banyan. Śamaṭha tells of King Gaya's sacrifice: mountains of food, rivers of ghee (3.93.16–27).
+- Film: B11.5 (caption on the map).
 
 **VA-06-06 · Agastya, Lopāmudrā and Vātāpi** · `EXT` · CE 3.94–3.97
 - Ilvala cooks his brother Vātāpi as a goat and calls him back out of the brāhmaṇa's body (3.94.4–10).
@@ -582,7 +596,10 @@ The whole tale is `EXT`. In the theatrical film it is a mirror for Yudhiṣṭhi
 - ⚠ Not CE: Jahnu (*0538).
 
 **VA-06-11 · Hemakūṭa: "Keep silent"** · `MENTION` · CE 3.109
-- Nandā and Aparanandā. On Hemakūṭa (Ṛṣabhakūṭa) the angry sage Ṛṣabha cursed the mountain so that anyone who speaks there is pelted with stones. Lines (CE): Lomaśa: "Keep silent" (3.109.14). Then the Kauśikī.
+- Nandā and Aparanandā. On Hemakūṭa (Ṛṣabhakūṭa) the angry sage Ṛṣabha told the mountain to throw stones at anyone who speaks there (3.109.7–9). Then the Kauśikī.
+- Lines (CE), exact: "In anger he said to the mountain: 'Whoever speaks here, let loose stones on him then'" (3.109.8); "Therefore keep your speech in check" (3.109.14).
+- ⚠ Not CE: *0540–*0542 (the unseen recitation, the biting flies).
+- Film: B11.5.
 
 ---
 
@@ -625,15 +642,18 @@ The whole tale is `EXT` (a cutaway at most in the film).
 **VA-08-01 · Gaṅgāsāgara; Kaliṅga; Rudra's share** · `MENTION` · CE 3.114.1–12
 - From the Kauśikī to the mouth of the Gaṅgā at the sea, then along the coast to Kaliṅga (3.114.1–3).
 - At the Vaitaraṇī, Dharma sacrificed; Rudra seized the beast ("this is my share"); the gods gave him the best share for ever (3.114.4–12).
+- Film: B11.5 (caption on the map).
 
 **VA-08-02 · "I see all the worlds"; the earth-altar** · `MAIN` (short) · CE 3.114.13–26
-- The Pāṇḍavas and Draupadī offer water to the ancestors at the Vaitaraṇī. Lines (CE): Yudhiṣṭhira: "I seem to have left the human world; I see all the worlds and hear the Vaikhānasas chanting." Lomaśa: "That is 300,000 yojanas away; be silent" (3.114.13–15).
+- The Pāṇḍavas and Draupadī offer water to the ancestors at the Vaitaraṇī. Lines (CE): Yudhiṣṭhira: "The moment I touched the water in this river, I passed beyond the realm of men… by your grace I see all the worlds; this is the sound of the great Vaikhānasas at their recitation" (3.114.14–15). Lomaśa: "Three hundred thousand yojanas… sit silent" (3.114.16).
 - Viśvakarman gave the whole earth to Kaśyapa as a fee; the Earth, angry at being given to a mortal, sank into Rasātala; appeased, she rose in the shape of an altar. "Climb it and you will be strong; once touched by a mortal it enters the sea" (3.114.17–24).
 - Lomaśa performs a blessing; Yudhiṣṭhira climbs it reciting the truth-formula (3.114.25), goes to the sea, and spends the night on Mahendra (3.114.26).
 - ⚠ Not CE: "cross the sea on it alone" (*0561); "not to be touched even with a blade of kuśa" (*0563).
+- Film: B11.6.
 
 **VA-08-03 · Mahendra: Akṛtavraṇa** · `MAIN` (short) · CE 3.115.1–8
 - On Mahendra they meet ascetics of the Bhṛgu, Aṅgiras, Vasiṣṭha and Kaśyapa lines. Akṛtavraṇa, Rāma's follower: Rāma shows himself to ascetics on the 8th and 14th days, and tomorrow is the 14th (3.115.1–6). Yudhiṣṭhira asks how Rāma conquered the kṣatriyas (3.115.8).
+- Film: B11.6.
 
 **VA-08-04 · Ṛcīka, Satyavatī and the swapped trees** · `EXT` · CE 3.115.9–30
 - Gādhi of Kānyakubja has a daughter in the forest. Ṛcīka Bhārgava asks for her; the bride-price is 1,000 white horses with one black ear. Varuṇa provides them from the Gaṅgā at Aśvatīrtha.
@@ -657,12 +677,15 @@ The whole tale is `EXT` (a cutaway at most in the film).
 - "Thrice seven times he made the earth empty of kṣatriyas"; five blood-lakes at Samantapañcaka (3.117.9). Ṛcīka appears and restrains him (3.117.10).
 - He gives the earth to the priests; a golden altar ten vyāmas by nine to Kaśyapa, cut up by the brāhmaṇas, hence "Khāṇḍavāyanas" (3.117.12–13). He lives on Mahendra.
 - On the 14th, Rāma shows himself; Yudhiṣṭhira honours him; they go south.
-- Film: if Paraśurāma is needed for Bhīṣma or Karṇa, these are his CE facts.
+- Note: if Paraśurāma is needed for Bhīṣma or Karṇa, these are his CE facts.
+- Narration (CE), in Akṛtavraṇa's mouth: "Thrice seven times he made the earth empty of kṣatriyas; at Samantapañcaka he made five lakes of blood" (3.117.9).
+- Film: B11.6 (3.117.9 spoken; his appearance, silent, 3.117.16–18). The rest is Series S21.
 
 **VA-08-07 · Prabhāsa: the Vṛṣṇis find them in the dirt** · `MAIN` · CE 3.118
 - The Godāvarī; the Draviḍa coast; Agastya-tīrtha and the women's tīrthas, where Yudhiṣṭhira hears of Arjuna's deed (the freed apsaras-crocodiles) and praises him. Śūrpāraka and the altar of Jamadagni; then Prabhāsa.
 - Twelve days of tapas on air and water, between fires. Balarāma and Kṛṣṇa come with troops. The Vṛṣṇis see the Pāṇḍavas lying on the ground smeared with dirt, and Draupadī suffering, and cry out (3.118.18–19).
 - Yudhiṣṭhira greets Rāma, Janārdana, Pradyumna, Sāmba and Sātyaki and tells them everything, including Arjuna's journey to Indra; the Vṛṣṇis weep (3.118.20–23).
+- Film: B11.7.
 
 ---
 
@@ -671,21 +694,25 @@ The whole tale is `EXT` (a cutaway at most in the film).
 **VA-09-01 · Balarāma: "Fie on Bhīṣma"** · `MAIN` · CE 3.119
 - Lines (CE): Balarāma: "Dharma does not lead to prosperity, nor adharma to ruin: Yudhiṣṭhira suffers in bark and matted hair while Duryodhana rules, and the earth does not split open for him. Fie on Bhīṣma, Kṛpa, the brāhmaṇa Droṇa and the old king (3.119.9). What will Dhṛtarāṣṭra tell his fathers in the next world? Surely he sees golden trees on the cremation ground."
 - Lines (CE): "At Bhīma's war-cry armies void their bowels and bladders" (3.119.14). The brothers' conquests: Bhīma in the east, Sahadeva over the southern kings at Dantakūra, Nakula in the west. Draupadī "sprang from the altar". "Why does the earth not sink?"
+- Film: B11.7 (3.119.9 spoken).
 
 **VA-09-02 · Sātyaki: "Let the Daśārha army march today"** · `MAIN` · CE 3.120.1–21
 - Lines (CE): Sātyaki: "This is no time for lament. Let the Daśārha army march today (3.120.5). Arjuna is my brother, friend and guru" (3.120.7). He would cut off Duryodhana's head.
 - Pradyumna's arrows cannot be borne by Kṛpa, Droṇa, Vikarṇa or Karṇa; Sāmba should crush Duḥśāsana with his charioteer and car; Kṛṣṇa would burn Droṇa, Bhīṣma and Somadatta with his sons; Aniruddha, Gada, Ulmuka, Bāhuka, Bhānu, Nītha, Niśaṭha, Sāraṇa, Cārudeṣṇa.
 - Lines (CE): "Then let Abhimanyu rule the earth while Yudhiṣṭhira completes his vow (3.120.20) — the earth without Dhārtarāṣṭras, with the sūta's son killed" (3.120.21).
-- Film: Sātyaki's CE bond with Arjuna, and Abhimanyu named as regent — a seed for Abhimanyu's arc.
+- Note: Sātyaki's CE bond with Arjuna, and Abhimanyu named as regent — a seed for Abhimanyu's arc.
+- Film: B11.7 (3.120.1, 5, 20 spoken).
 
 **VA-09-03 · Kṛṣṇa and Yudhiṣṭhira: "Truth, not the kingdom"** · `MAIN` · CE 3.120.22–30
 - Lines (CE): Kṛṣṇa: "True, but this bull of the Kurus would not want a land he had not won with his own arms. Not from desire, fear or greed would Yudhiṣṭhira give up his dharma, nor Bhīma, Arjuna, the twins or Kṛṣṇā. When Pāñcāla, the Kekayas, the Cedi king and we fight together, Suyodhana will leave the world of the living" (3.120.22–25).
-- Lines (CE): Yudhiṣṭhira: "Truth is to be guarded by me, not the kingdom. Only Kṛṣṇa knows me as I am, and I know Kṛṣṇa as he is. When this hero knows the time for valour, then you and Keśava will defeat Suyodhana. Go back now; do not neglect dharma" (3.120.26–28).
+- Lines (CE): Yudhiṣṭhira: "For me truth is what most must be guarded, not the kingdom. Only Kṛṣṇa knows me as I am, and I know Kṛṣṇa as he is. When this hero knows the time for valour, then you and Keśava will defeat Suyodhana. Go back now; do not neglect dharma" (3.120.26–28).
 - The Yādavas embrace elders and children and leave. Yudhiṣṭhira goes to the Payoṣṇī (3.120.29–30).
+- Film: B11.7 (3.120.22, 26 spoken); the parting, B11.8.
 
 **VA-09-04 · Payoṣṇī and Narmadā** · `MENTION` · CE 3.121
 - Nṛga's soma for Indra. Gaya, son of Āmūrtarayas, held seven horse sacrifices with everything of gold (3.121.1–14).
 - The Vaiḍūrya mountain and the Narmadā. "This is the junction of the Tretā and Dvāpara" (3.121.19). Śaryāti's sacrifice, where Indra drank soma with the Aśvins and Cyavana paralysed Indra (3.121.15–23).
+- Film: B11.8 (caption on the map).
 
 **VA-09-05 · Cyavana in the anthill; Sukanyā** · `EXT` · CE 3.122
 - Bhṛgu's son Cyavana stands so long that he becomes an anthill covered in creepers and ants.
@@ -705,6 +732,7 @@ The whole tale is `EXT` (a cutaway at most in the film).
 
 **VA-09-08 · The Ārcīka mountain; "Kṛṣṇa did tapas here"** · `MENTION` · CE 3.125.11–23
 - The lake; Sikatākṣa; the Saindhava forest; the Ārcīka mountain; three peaks and three springs. "Kṛṣṇa (Arjuna) did tapas here" (3.125.18). The Yamunā, where Māndhātṛ and Somaka sacrificed.
+- Film: B11.8 (caption on the map).
 
 ---
 
@@ -724,11 +752,13 @@ The whole tale is `EXT` (a cutaway at most in the film).
 - Yayāti's sacrifice, the earth sinking under his altars; a piśācī with mortars for ornaments: "spend the night, not two".
 - Lines (CE): Lomaśa: "This is the gate of Kurukṣetra" (3.129.11). Plakṣāvataraṇa, "the gate to heaven"; Bharata's horse sacrifice; Marutta's satra.
 - Lines (CE): Yudhiṣṭhira, after bathing: "I see all the worlds… from here I see Arjuna, the white-horsed one" (3.129.19). Lomaśa: "So the great ṛṣis see."
-- Film: his longing for Arjuna, at the gate of the future battlefield.
+- Note: his longing for Arjuna, at the gate of the future battlefield.
+- Film: B11.8. Rāma's lakes are seen here too (3.129.6).
 
 **VA-10-04 · The Sarasvatī and the north-west** · `MENTION` · CE 3.130.1–16
 - "Those who die here go to heaven"; thousands come here to die (3.130.1–2). Vinaśana: the Sarasvatī sank into the earth so the Niṣādas would not see her.
 - The Vipāśā, where Vasiṣṭha, grieving for his sons, bound himself and jumped in, and rose unbound (3.130.9). Kashmir; the gate of Mānasa; Rukmiṇī's hermitage, "where she was freed of anger"; Bhṛgutuṅga.
+- Film: B11.8 (caption on the map).
 
 **VA-10-05 · Uśīnara: the hawk and the dove** · `EXT` · CE 3.130.17–3.131
 - At the Jalā and Upajalā by the Yamunā. Indra becomes a hawk and Agni a dove; the dove hides on King Uśīnara's thigh.
@@ -766,6 +796,7 @@ The whole tale is `EXT`.
 
 **VA-12-01 · Samaṅgā and Kanakhala** · `MENTION` · CE 3.135.1–9
 - Indra, "joined with Alakṣmī" after killing Vṛtra, was freed by bathing in the Samaṅgā. "Climb this king of mountains and you will throw off your ill fortune" (3.135.4). Kanakhala; Raibhya's hermitage, where Yavakrīta perished.
+- Film: B11.8 (caption on the map).
 
 **VA-12-02 · Yavakrīta and the bridge of sand** · `EXT` · CE 3.135.10–42
 - Bharadvāja and Raibhya are friends. Raibhya's sons are Arvāvasu and Parāvasu; Bharadvāja's son is Yavakrīta. Stung that Raibhya is honoured, Yavakrīta does fierce tapas so that the Vedas will come to him without a teacher.

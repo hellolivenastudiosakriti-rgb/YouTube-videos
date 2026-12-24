@@ -5,25 +5,25 @@ Source: `01_Cast_and_Look_Bible.md` · generator: `tools/mbx.py census`
 
 | | भाग १ | भाग २ | भाग ३ | **पूरी त्रयी (unique)** |
 |---|---|---|---|---|
-| Named characters / beings (on screen) | 99 | 77 | 77 | **160** |
-| …of which speaking (own voice ID) | 76 | 55 | 41 | **109** |
-| Looks (age + costume states) | 200 | 124 | 102 | **353** |
-| **Reference sheets to make** (group sheet = 1) | 189 | 116 | 96 | **329** |
+| Named characters / beings (on screen) | 99 | 81 | 77 | **162** |
+| …of which speaking (own voice ID) | 76 | 57 | 41 | **110** |
+| Looks (age + costume states) | 200 | 133 | 102 | **360** |
+| **Reference sheets to make** (group sheet = 1) | 189 | 125 | 96 | **336** |
 | VFX design boards (no face sheet) | 2 | 2 | 0 | **3** |
-| Extras crowd-type sheets | 33 | 23 | 20 | **46** |
+| Extras crowd-type sheets | 33 | 24 | 20 | **47** |
 | Creature / animal / emblem sheets | 23 | 12 | 18 | **37** |
 | Tier T1 characters | 18 | 18 | 18 | **18** |
-| Tier T2 characters | 36 | 30 | 33 | **52** |
-| Tier T3 characters | 45 | 29 | 26 | **90** |
+| Tier T2 characters | 36 | 31 | 33 | **52** |
+| Tier T3 characters | 45 | 32 | 26 | **92** |
 
-**Grand total reference images (characters + extras + creatures): 412** (+ 3 VFX design boards).
+**Grand total reference images (characters + extras + creatures): 420** (+ 3 VFX design boards).
 
 ## 2. Production order — sheets that must exist BEFORE each part starts
 
 | Part | New character sheets | Carried over from earlier parts |
 |---|---|---|
 | भाग १ — प्रतिज्ञा और सभा | **189** | 0 |
-| भाग २ — वन और शंख | **88** | 28 |
+| भाग २ — वन और शंख | **95** | 30 |
 | भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | **52** | 44 |
 
 Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supporting (full sheet) · **T3** cameo (single sheet or group sheet).
@@ -134,7 +134,7 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T3 | `CH_VARUNA` | वरुण | `VRN_A` | — |
 | T3 | `CH_DARUKA` | दारुक | `DRK_A` | VOX_U54 |
 
-### भाग २ — वन और शंख — 77 characters · 124 looks · 116 sheets
+### भाग २ — वन और शंख — 81 characters · 133 looks · 125 sheets
 
 | Tier | CHAR | नाम | Looks in this part | Voice |
 |---|---|---|---|---|
@@ -143,10 +143,10 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T1 | `CH_ARJUNA` | अर्जुन | `ARJ_E` · `ARJ_F` · `ARJ_G` · `ARJ_H` · `ARJ_I` · `ARJ_L` · `ARJ_M` · `ARJ_R` · `ARJ_X` | VOX_07 |
 | T1 | `CH_KARNA` | कर्ण (वसुषेण, वैकर्तन) | `KRN_C` · `KRN_D` · `KRN_E` | VOX_09 |
 | T1 | `CH_DRAUPADI` | द्रौपदी (कृष्णा, याज्ञसेनी) | `DRP_D` · `DRP_E` · `DRP_F` · `DRP_L` | VOX_12 |
-| T1 | `CH_YUDHISHTHIRA` | युधिष्ठिर | `YUD_E` · `YUD_F` · `YUD_G` · `YUD_H` · `YUD_R` | VOX_05 |
-| T1 | `CH_BHIMA` | भीम (वृकोदर) | `BHM_E` · `BHM_F` · `BHM_G` · `BHM_H` · `BHM_R` | VOX_06 |
-| T1 | `CH_NAKULA` | नकुल | `NAK_E` · `NAK_F` · `NAK_G` · `NAK_H` · `NAK_R` | VOX_08N |
-| T1 | `CH_SAHADEVA` | सहदेव | `SAH_E` · `SAH_F` · `SAH_G` · `SAH_H` · `SAH_R` | VOX_08S |
+| T1 | `CH_YUDHISHTHIRA` | युधिष्ठिर | `YUD_E` · `YUD_P` · `YUD_F` · `YUD_G` · `YUD_H` · `YUD_R` | VOX_05 |
+| T1 | `CH_BHIMA` | भीम (वृकोदर) | `BHM_E` · `BHM_P` · `BHM_F` · `BHM_G` · `BHM_H` · `BHM_R` | VOX_06 |
+| T1 | `CH_NAKULA` | नकुल | `NAK_E` · `NAK_P` · `NAK_F` · `NAK_G` · `NAK_H` · `NAK_R` | VOX_08N |
+| T1 | `CH_SAHADEVA` | सहदेव | `SAH_E` · `SAH_P` · `SAH_F` · `SAH_G` · `SAH_H` · `SAH_R` | VOX_08S |
 | T1 | `CH_DURYODHANA` | दुर्योधन (सुयोधन) | `DUR_C` · `DUR_D` | VOX_10 |
 | T1 | `CH_KUNTI` | कुंती (पृथा) | `KUN_D` | VOX_04 |
 | T1 | `CH_DHRITARASHTRA` | धृतराष्ट्र | `DHR_B` · `DHR_C` | VOX_02 |
@@ -165,8 +165,9 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T2 | `CH_DHRISHTADYUMNA` | धृष्टद्युम्न | `DHD_B` · `DHD_C` | VOX_33 |
 | T2 | `CH_SHIKHANDI` | शिखंडी | `SKH_A` · `SKH_B` | — |
 | T2 | `CH_DHAUMYA` | धौम्य | `DHM_A` | VOX_35 |
-| T2 | `CH_BALARAMA` | बलराम | `BAL_B` | VOX_71 |
+| T2 | `CH_BALARAMA` | बलराम | `BAL_A` · `BAL_B` | VOX_71 |
 | T2 | `CH_SHALYA` | शल्य | `SHL_B` | VOX_36 |
+| T2 | `CH_NARADA` | नारद | `NRD_A` | VOX_37 |
 | T2 | `CH_SUBHADRA` | सुभद्रा | `SUB_D` | — |
 | T2 | `CH_ABHIMANYU` | अभिमन्यु | `ABH_B` · `ABH_C` · `ABH_A` | VOX_41 |
 | T2 | `CH_PRATIVINDHYA` | प्रतिविंध्य | `UPB_PRA` | — |
@@ -203,6 +204,7 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T3 | `CH_URVASHI` | उर्वशी | `URV_A` | — |
 | T3 | `CH_BRIHADASHVA` | बृहदश्व | `BRH_A` | VOX_U22 |
 | T3 | `CH_LOMASHA` | लोमश | `LMS_A` | VOX_U23 |
+| T3 | `CH_AKRITAVRANA` | अकृतव्रण | `AKR_A` | VOX_U72 |
 | T3 | `CH_JATASURA` | जटासुर | `JTS_A` | — |
 | T3 | `CH_NAHUSHA` | नहुष | `NAH_A` | VOX_50 |
 | T3 | `CH_BRAHMIN_ARANI` | अरणी वाला ब्राह्मण | `BRA_A` | VOX_U24 |
@@ -210,6 +212,8 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T3 | `CH_ULUKA` | उलूक | `ULK_A` | VOX_U26 |
 | T3 | `CH_STHUNAKARNA` | स्थूणाकर्ण (यक्ष) | `STK_A` | — |
 | T3 | `CH_SANATSUJATA` | सनत्सुजात | `SNT_A` | VOX_U28 |
+| T3 | `CH_SAMBA` | साम्ब | `SMB_B` | — |
+| T3 | `CH_PRADYUMNA` | प्रद्युम्न | `PDY_A` | — |
 | T3 | `CH_DARUKA` | दारुक | `DRK_A` | VOX_U54 |
 | T3 | `CH_DHRISHTAKETU` | धृष्टकेतु | `DKT_A` | — |
 | T3 | `CH_KARENUVATI` | करेणुवती | `KRV_A` | — |
@@ -628,7 +632,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 ```
 </details>
 
-<details><summary><b>CH_YUDHISHTHIRA</b> — युधिष्ठिर (T1, 14 looks)</summary>
+<details><summary><b>CH_YUDHISHTHIRA</b> — युधिष्ठिर (T1, 15 looks)</summary>
 
 **YUD_A · Bālaka · age 3–15 · P1**
 ```text
@@ -653,6 +657,11 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 **YUD_E · Vanavāsī · age 41–53 · P2**
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: tall man with golden-fair skin like pure gold, large lion-like frame, prominent strong nose, large long eyes, long face of coppery undertone, gentle steady gaze, head slightly inclined as if listening; beard left to grow, matted hair tied up, black deerskin and bark, no jewellery. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; dark skin, weak or timid posture.
+```
+**YUD_P · Tīrthayātrī (the armed pilgrim) · age 43–47 · P2**
+```text
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: tall man with golden-fair skin like pure gold, large lion-like frame, prominent strong nose, large long eyes, long face of coppery undertone, gentle steady gaze, head slightly inclined as if listening; beard left to grow, matted hair tied up; bark cloth and black deerskin, and over them a plain close-fitting scale cuirass; a sword at the belt, a full quiver and a bow on the back; no jewellery. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; dark skin, weak or timid posture.
 ```
 **YUD_F · Kaṅka · age 53–54 · P2**
@@ -702,7 +711,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 ```
 </details>
 
-<details><summary><b>CH_BHIMA</b> — भीम (वृकोदर) (T1, 16 looks)</summary>
+<details><summary><b>CH_BHIMA</b> — भीम (वृकोदर) (T1, 17 looks)</summary>
 
 **BHM_A · Bālaka · age 2–14 · P1**
 ```text
@@ -727,6 +736,11 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 **BHM_E · Vanavāsī · age 40–52 · P2**
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: giant man with warm sun-browned golden skin, enormously broad shoulders, very thick long arms, barrel chest, thick neck, wide open face with laughing eyes that turn terrifying in rage, broad nose, thick curly hair; heavy rolling gait like a rutting elephant; wild beard and long matted hair, black deerskin and bark. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; fat belly, cartoon muscles, pale skin.
+```
+**BHM_P · Tīrthayātrī (the armed pilgrim) · age 42–46 · P2**
+```text
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: giant man with warm sun-browned golden skin, enormously broad shoulders, very thick long arms, barrel chest, thick neck, wide open face with laughing eyes that turn terrifying in rage, broad nose, thick curly hair; heavy rolling gait like a rutting elephant; wild beard and long matted hair; black deerskin and bark, and over them a huge plain scale cuirass; a sword at the belt, a full quiver and a bow on the back. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; fat belly, cartoon muscles, pale skin.
 ```
 **BHM_F · Ballava (cook) · age 52–53 · P2**
@@ -786,7 +800,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 ```
 </details>
 
-<details><summary><b>CH_NAKULA</b> — नकुल (T1, 14 looks)</summary>
+<details><summary><b>CH_NAKULA</b> — नकुल (T1, 15 looks)</summary>
 
 **NAK_A · Bālaka · age 0–12 · P1**
 ```text
@@ -811,6 +825,11 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 **NAK_E · Vanavāsī · age 38–50 · P2**
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: the most handsome of the brothers: fair, perfectly proportioned, fine-boned oval face, bright open smile, elegant arched brows, wavy hair worn longer than his twin; bark and deerskin, hair tied up, beard. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; identical face to Sahadeva.
+```
+**NAK_P · Tīrthayātrī (the armed pilgrim) · age 40–44 · P2**
+```text
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: the most handsome of the brothers: fair, perfectly proportioned, fine-boned oval face, bright open smile, elegant arched brows, wavy hair worn longer than his twin; beard, hair tied up; bark and deerskin, and over them a plain light scale cuirass; a sword at the belt, a full quiver and a bow on the back. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; identical face to Sahadeva.
 ```
 **NAK_F · Granthika (horse-master) · age 50–51 · P2**
@@ -860,7 +879,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 ```
 </details>
 
-<details><summary><b>CH_SAHADEVA</b> — सहदेव (T1, 14 looks)</summary>
+<details><summary><b>CH_SAHADEVA</b> — सहदेव (T1, 15 looks)</summary>
 
 **SAH_A · Bālaka · age 0–12 · P1**
 ```text
@@ -885,6 +904,11 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 **SAH_E · Vanavāsī · age 38–50 · P2**
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: fair, handsome, a little slighter than his twin: squarer face, narrow thoughtful eyes, straight level brows, small mole on the left cheekbone, straight hair kept in a tight knot, watchful unsmiling mouth; bark and deerskin, tight knot, beard. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; identical face to Nakula.
+```
+**SAH_P · Tīrthayātrī (the armed pilgrim) · age 40–44 · P2**
+```text
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: fair, handsome, a little slighter than his twin: squarer face, narrow thoughtful eyes, straight level brows, small mole on the left cheekbone, straight hair kept in a tight knot, watchful unsmiling mouth; beard, tight knot; bark and deerskin, and over them a plain light scale cuirass; a sword at the belt, a full quiver and a bow on the back. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; identical face to Nakula.
 ```
 **SAH_F · Tantipāla (cowherd) · age 50–51 · P2**
@@ -1689,7 +1713,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 
 <details><summary><b>CH_BALARAMA</b> — बलराम (T2, 3 looks)</summary>
 
-**BAL_A · Yuvā · age 22–47 · P1**
+**BAL_A · Yuvā · age 22–47 · P1, P2**
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: giant man with white-radiant fair skin, huge shoulders, broad face, quick temper; dark-blue garments, a forest-flower garland, plough-weapon (hala), gold armlets. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
@@ -1734,7 +1758,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 
 <details><summary><b>CH_NARADA</b> — नारद (T2, 1 looks)</summary>
 
-**NRD_A · — · age ageless · P1, P3**
+**NRD_A · — · age ageless · P1, P2, P3**
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: radiant ageless sage, fair skin, white beard, playful knowing eyes; white garments, a simple arched vīṇā, sacred thread. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; halo.
@@ -2185,6 +2209,15 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 ```
 </details>
 
+<details><summary><b>CH_AKRITAVRANA</b> — अकृतव्रण (T3, 1 looks)</summary>
+
+**AKR_A · — · age ~70 · P2**
+```text
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: a straight-backed old fighter turned ascetic, lean and weathered, no scar anywhere on him (his name means "unwounded"), clear far-seeing eyes; black deerskin and bark, matted white hair, a single iron-tipped staff. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
+```
+</details>
+
 <details><summary><b>CH_HANUMAN</b> — हनुमान (T2, 1 looks)</summary>
 
 **HAN_A · Vṛddha vānara · age ancient · P2**
@@ -2507,11 +2540,25 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 ```
 </details>
 
-<details><summary><b>CH_SAMBA</b> — साम्ब (T3, 1 looks)</summary>
+<details><summary><b>CH_SAMBA</b> — साम्ब (T3, 2 looks)</summary>
 
 **SMB_A · — · age ~46 · P3**
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: handsome mischievous young Yādava; disguised as a pregnant woman (state); Yādava silks. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
+```
+**SMB_B · Vṛṣṇi warrior · age ~27 · P2**
+```text
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: handsome mischievous young Yādava; thickset young warrior with rounded thighs and very long stout arms, Vṛṣṇi armour, blue-and-yellow Yādava silks. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
+```
+</details>
+
+<details><summary><b>CH_PRADYUMNA</b> — प्रद्युम्न (T3, 1 looks)</summary>
+
+**PDY_A · Vṛṣṇi archer · age ~28 · P2**
+```text
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: Kṛṣṇa's son by Rukmiṇī: tall and dark like his father, long eyes, a quick proud smile; Vṛṣṇi armour over yellow silk, a tall bow, a full quiver, gold armlets. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 </details>
@@ -2715,6 +2762,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 * `X_CHARIOTEER` (P1, P3) — Sūtas: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: charioteers in short cotton, leather wrist guards, whips; six varied individuals, full body.`
 * `X_CHARIOT_WARRIOR` (P1) — Generic mahārathas: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: armoured chariot archers with banners; six varied individuals, full body.`
 * `X_YADAVA` (P1, P2, P3) — Dvārakā folk: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: Yādava men and women in bright coastal silks; six varied individuals, full body.`
+* `X_SOLDIER_VRISHNI` (P2) — Vṛṣṇi army: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: foot soldiers and chariot-men of Dvārakā in blue-and-yellow cloth, leather and bronze, spears and bows; six varied individuals, full body.`
 * `X_GANDHARVA_WARRIOR` (P2) — Gandharva host: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: beautiful warriors in silver armour and pale silks; six varied individuals, full body.`
 * `X_RAKSHASA` (P1, P2) — Rākṣasa host: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: huge rākṣasas, bald or wild-haired, hide and iron; six varied individuals, full body.`
 * `X_NAGA` (P2, P3) — Nāga court: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: Nāga men and women with a faint scaled sheen, pearl ornaments; six varied individuals, full body.`

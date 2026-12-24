@@ -149,7 +149,8 @@ What this file is for: one clock for the whole trilogy. Every age in the Cast & 
 | CH_VAISHAMPAYANA | 72 | [DESIGN] | |
 | CH_DARUKA | -6 | [DESIGN] | |
 | CH_INDRASENA | 12 | [DESIGN] | |
-| CH_SAMBA | 45 | [DESIGN] | |
+| CH_SAMBA | 20 | [DESIGN] | Corrected 24 Dec (it was 45): he fights Śālva's minister in year 41 (3.17.9–20) and drinks as a grown warrior at Raivataka (1.211.9) |
+| CH_PRADYUMNA | 19 | [DESIGN] | Kṛṣṇa's son by Rukmiṇī; a grown warrior at Raivataka (1.211.9) and against Śālva (3.17–3.20) |
 | CH_VAJRA | 71 | [DESIGN] | |
 
 ---
@@ -279,6 +280,7 @@ Leave these open. Never "solve" one on screen.
 |---|---|---|
 | Arjuna's years away: the summary says one year and one month; the full telling says twelve years | 1.55.32 against 1.204.28; 1.205.30 | The full telling. The summary line is never spoken |
 | "Many years" at Indraprastha come before the conquests in the summary | 1.55.26–32 | No number on screen |
+| The son of Rukmiṇī and Sāmba are named among the Vṛṣṇis at the svayaṃvara, when Kṛṣṇa himself is about twenty | 1.177.16 | Not shown and not named in A21. They are grown men from Raivataka (1.211.9) on |
 | Kṛpa and Kṛpī are found by Śaṃtanu, two generations before they should be | 1.120.13–18 | No age spoken; their looks are only what they appear |
 | Arjuna teaches Abhimanyu all of the bow; yet the boy is about three when Arjuna goes into exile | 1.213.65–70 | Show only the baby and the rites. No scene of a grown Abhimanyu learning at Indraprastha |
 | "Pārtha has held Gāṇḍīva for sixty-five years" | 4.38.41 | Not used for ages |

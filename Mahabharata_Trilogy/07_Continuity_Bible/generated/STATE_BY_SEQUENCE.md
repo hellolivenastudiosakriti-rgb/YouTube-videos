@@ -1166,3 +1166,38 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 **Places:**
 - `LOC_KAMYAKA`: the exile home
 - `LOC_NALA_SCREENS`: told tale, inlay
+
+## B11 · The pilgrimage · year 43 to 47
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| KRS_B | Krishna · Mādhava (forest visits, envoy) | 41–45 |
+| DRP_D | Draupadi · Vanavāsinī | 39–43 |
+| YUD_E | Yudhishthira · Vanavāsī | 43–47 |
+| YUD_P | Yudhishthira · Tīrthayātrī (the armed pilgrim) | 43–47 |
+| BHM_E | Bhima · Vanavāsī | 42–46 |
+| BHM_P | Bhima · Tīrthayātrī (the armed pilgrim) | 42–46 |
+| NAK_E | Nakula · Vanavāsī | 40–44 |
+| NAK_P | Nakula · Tīrthayātrī (the armed pilgrim) | 40–44 |
+| SAH_E | Sahadeva · Vanavāsī | 40–44 |
+| SAH_P | Sahadeva · Tīrthayātrī (the armed pilgrim) | 40–44 |
+| VYA_B | Vyasa · Maharṣi | looks ageless (truly 58–189) |
+| DHM_A | Dhaumya · — | looks 50–60 (truly 50–85) |
+| BAL_A | Balarama · Yuvā | 43–47 |
+| NRD_A | Narada · — | ageless |
+| LMS_A | Lomasha · — | 70 |
+| AKR_A | Akritavrana · — | 70 |
+| SYK_A | Satyaki · — | 38–42 |
+| PRM_A | Parashurama · — | ancient |
+| SMB_B | Samba · Vṛṣṇi warrior | ~27 |
+| PDY_A | Pradyumna · Vṛṣṇi archer | ~28 |
+| IDS_A | Indrasena · — | 31–35 |
+
+**Places:**
+- `LOC_HEMAKUTA`: the mountain that answers
+- `LOC_KAMYAKA`: the exile home
+- `LOC_MAHENDRA`: Rāma Jāmadagnya's mountain
+- `LOC_PRABHASA`: the Vṛṣṇis weep for the Pāṇḍavas
+- `LOC_SAMANTAPANCHAKA`: the gate of Kurukṣetra, years before the war
+- `LOC_TIRTHA_MAP`: the road as a map, inlay
+- `LOC_VAITARANI_ALTAR`: the river and the earth-altar

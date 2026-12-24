@@ -146,7 +146,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C03_B | Gandharva music; Lomaśa (S02) | FLOW | diegetic gandharva chamber music: vīṇā, drums, a voice singing sargam | 0:30 |
 | MUS_P2C03_C | Apsaras dance; five years (S01) | FLOW | celestial dance music, anklet rhythm | 0:15 |
 | MUS_P2C03_D | Nala–Damayantī (shadow play, S08–S13) | FLOW | one unbroken shadow-puppet ensemble: small drum, reed, bells; courtly at the svayaṃvara, thinning to one reed in the forest, a galloping drum for the drive, back to the first dance tune at the single stake | 3:50 |
-| MUS_P2C03_E | Tīrthayātrā tales | FLOW | travelogue montage, changing regions | 2:00 |
+| MUS_P2C03_E | The road and the map (S19–S20) | FLOW | a walking pulse on a frame drum with one folk reed; under the map it becomes the puppet ensemble, small and quick; it stops dead at Hemakūṭa | 1:00 |
 | MUS_P2C03_F | Gandhamādana storm | FLOW | storm cue, Ghaṭotkaca's drums | 2:00 |
 | MUS_P2C03_G | The saugandhika lotus | FLOW | delicate wonder | 1:00 |
 | MUS_P2C03_H | Hanumān's tail | FLOW | THM_BHIMA comic swagger draining into awe | 2:30 |
@@ -446,6 +446,8 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | SFX_AMB_HIMALAYA | High mountains | EL | high Himalayan wind, snow hiss, vast silence | 30s LOOP |
 | SFX_AMB_HIMAVAT_FOREST | Himavat's back (3.39.17–18) | EL | a mountain forest by day: a fast river with many eddies, swans and cranes calling, a cuckoo, peacocks, cool wind in flowering trees | 30s LOOP |
 | SFX_AMB_SEA | Sea shore | EL | ocean waves on a wide shore, wind in reeds | 30s LOOP |
+| SFX_VAIKHANASA_CHANT | The Vaikhānasas, 300,000 yojanas away (3.114.15–16) | EL | many male voices reciting at an immense distance, wordless, no syllable can be made out, more breath than voice, over total silence | 15s LOOP |
+| SFX_STONES_FALL | Hemakūṭa answers a voice (3.109.3, 8) | EL | loose stones starting to roll high on a bare mountainside in wind and rain, clattering closer, then stopping | 6s |
 | SFX_AMB_CITY | City street | EL | Iron-Age town street, voices, carts, animals, no modern sounds | 30s LOOP |
 | SFX_AMB_FISHER | Fisher village | EL | river village at night, nets creaking, water lapping, fire | 30s LOOP |
 | SFX_AMB_SATTRA | Snake-sacrifice pavilion | EL | great fire roaring, many priests murmuring, hissing far off | 30s LOOP |
@@ -614,6 +616,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | VOX_U69 | Puṣkara (puppet inlay) | a younger brother's easy, laughing voice with an edge (3.58.2–3) | Natural · 0.85 · 0.35 |
 | VOX_U70 | The dice as golden birds (puppet inlay) | several small bright voices speaking as one, mocking (3.58.15) | Creative · 0.85 · 0.4 |
 | VOX_U71 | Karkoṭaka (puppet inlay) | an old nāga's deep, dry, friendly voice (3.63.13–20) | Natural · 0.85 · 0.25 |
+| VOX_U72 | Akṛtavraṇa | an old fighter's dry, level voice; he says terrible numbers without raising it (3.117.9) | Natural · 0.85 · 0.25 |
 | VOX_CROWD | Crowd lines ("धिक्!", "भीष्म!", "अर्जुन!") | build from 12 different utility voices, each line generated 3× with slight variation, layered and panned | — |
 
 ---

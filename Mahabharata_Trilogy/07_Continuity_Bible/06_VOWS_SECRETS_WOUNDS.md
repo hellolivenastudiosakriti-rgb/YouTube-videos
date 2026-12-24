@@ -31,6 +31,8 @@ What this file is for: an actor must know, in every scene, what the character ha
 | Kṛṣṇa | the earth will drink the blood of four (3.13.5); "you will be queen of kings; my word will not be empty" (3.13.116–117) | B05, P2C01S21 | Part 3 | — |
 | Dhṛṣṭadyumna | "I will kill Droṇa; Śikhaṇḍin the grandfather; Bhīma Duryodhana; Arjuna Karṇa" (3.13.118) | B05 | all four | four names, four deaths, in this order in the war |
 | Karṇa | he will not wash his feet until Arjuna is dead (3.243.15; still kept at 8.46.38) | 1B | never paid | dust on his feet in every later scene until his death |
+| Indra | the fear of Karṇa that sits in Yudhiṣṭhira's mind he will take away when Arjuna is back (3.89.20) | B11, `P2C03S18` | 3.284–3.294: he begs the armour and the earrings (B22) | the same close-up of Yudhiṣṭhira by a small fire |
+| Yudhiṣṭhira | truth is to be guarded, not the kingdom (3.120.26) | B11, `P2C03S22` | tested in the war (Droṇa, Parva 7) | dirt on his face, and Kṛṣṇa beside him |
 | Arjuna | a secret vow: death to the one who tells him to give Gāṇḍīva away (8.49.9) | WAR SLOT | 8.49 | nobody on screen may say it earlier, even as a joke |
 
 ## 2. Curses and boons

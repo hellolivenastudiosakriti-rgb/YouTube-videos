@@ -1,5 +1,5 @@
-# P2C03 · अमरावती और हनुमान — भाग २, अध्याय ३ (≈30:45 – 52:15)
-**Logline:** Mātali ke rath se Arjuna taaron ke beech Amarāvatī pahunchte hain; Indra unhe apne singhaasan par bithaate hain, paanch saal vajra aur Citrasena se nritya-geet. Hāstinapura mein Dhṛtarāṣṭra darte hain, aur Saṃjaya batate hain ki Kṛṣṇa ne Arjuna ka sārathi banna maan liya hai. Kāmyaka mein ṛṣi Bṛhadaśva Yudhiṣṭhira ko raja Nala ki katha sunaate hain, jo jue mein sab haara aur phir jeeta, aur unhe paason ka poora raaz dete hain. Phir bhai teerth-teerth bhatakte hain, ek toofan mein Draupadī gir padti hai, aur Bhīma ek boodhe bandar ki poonch nahi utha paata.
+# P2C03 · अमरावती और हनुमान — भाग २, अध्याय ३ (≈30:45 – 55:15)
+**Logline:** Mātali ke rath se Arjuna taaron ke beech Amarāvatī pahunchte hain; Indra unhe apne singhaasan par bithaate hain, paanch saal vajra aur Citrasena se nritya-geet. Hāstinapura mein Dhṛtarāṣṭra darte hain, aur Saṃjaya batate hain ki Kṛṣṇa ne Arjuna ka sārathi banna maan liya hai. Kāmyaka mein ṛṣi Bṛhadaśva Yudhiṣṭhira ko raja Nala ki katha sunaate hain, jo jue mein sab haara aur phir jeeta, aur unhe paason ka poora raaz dete hain. Phir Yudhiṣṭhira apna dar bolte hain (Karṇa, yug ke ant ki aag), Lomaśa Indra ka sandesh laate hain, aur bhai chhaal ke upar kavach pehenkar tīrthayātrā par nikalte hain: Vaitaraṇī, Mahendra, Prabhāsa, Kurukṣetra ka dwar. Phir ek toofan mein Draupadī gir padti hai, aur Bhīma ek boodhe bandar ki poonch nahi utha paata.
 **Chapter hook (end):** Hanumān ka vachan — *"main Arjuna ki dhvaja par baithunga"* — aur ek rākṣas jo brāhmaṇ bankar aaya tha.
 
 ---
@@ -359,25 +359,206 @@
 
 ---
 
-## P2C03S16 · MONTAGE — TĪRTHAYĀTRĀ WITH LOMAŚA · ⏱ 2:00
-- **LOC:** LOC_TIRTHA_FORDS (day), LOC_HIMALAYA (day), LOC_SEA_SHORE (dawn)
-- **CAST:** LMS_A, YUD_E, BHM_E, NAK_E, SAH_E, DRP_D, DHM_A
-- **CE:** 3.80–3.153
-- **MUSIC:** MUS_P2C03_E
+## P2C03S16 · EXT. KĀMYAKA — MORNING — "LOMAŚA WILL MEET WITH YOU" · ⏱ 0:26
+- **LOC:** LOC_KAMYAKA (morning)
+- **CAST:** NRD_A, YUD_E, BHM_E, NAK_E, SAH_E, DRP_D
+- **CE:** 3.80.1–11 ; 3.83.99–114 (longing for Dhanaṃjaya 3.80.1; Nārada, blazing like fire 3.80.2; "as Sāvitrī does not leave the Vedas… Yājñasenī did not leave the Pārthas" 3.80.4; "what is the fruit of circling the earth?" 3.80.10; "Lomaśa will meet with you" 3.83.106; he vanishes 3.83.113. Pulastya's list, 3.80.12–3.83.98, is Series S18. NOT CE: *0374–*0377)
+- **HOOK:** "…वैसे ही सती याज्ञसेनी ने धर्म से पार्थों को नहीं छोड़ा।"
+- **MUSIC:** THM_VAN
+- **SFX:** SFX_AMB_FOREST_DAY
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | F2V | LMS_A | MCU — a hairy cheerful pilgrim-sage | — | L01 | — |
-| 02 | 8×3 | ING | YUD_E, BHM_E, NAK_E, SAH_E, DRP_D, DHM_A, LMS_A | travelogue montage of fords, mountains and seas | the pilgrimage | — | MUS_P2C03_E |
-| 03 | 8×2 | INS | — | STY_INLAY vignettes: Agastya drinking the ocean; Ṛṣyaśṛṅga; Paraśurāma's lakes of blood; Cyavana and Sukanyā | the tales | L02 | puppet theatre |
+| 01 | 4 | T2V | NRD_A, YUD_E, BHM_E, NAK_E, SAH_E, DRP_D | wide, first sun through sal trunks: Nārada stands bright among the huts; the king rises, his brothers round him like gods round Indra | (3.80.1–3) | — | SFX_AMB_FOREST_DAY |
+| 02 | 5×2 | F2V | DRP_D, YUD_E | slow push past the brothers to Draupadī, a water-pot on her hip; the low sun lies on one hill behind her and does not leave it | (3.80.4) | L01 | — |
+| 03 | 4 | F2V | YUD_E, NRD_A | joined hands; he asks; the sage answers, a palm turning to the four quarters | (3.80.5–11; 3.83.99–105) | — | — |
+| 04 | 6 | F2V | NRD_A | MCU, warm, certain | (3.83.106) | L02 | — |
+| 05 | 2 | F2V | YUD_E | [BRIDGE] where the sage stood, only grass moving; the king looks at it | (3.83.107–114) | — | — |
 
 **DIALOGUE**
-- L01 · LMS_A · VOX_U23 · [cheerful] अर्जुन इंद्रलोक में कुशल है, राजन्। तब तक — चलो, पृथ्वी के तीर्थ देखें। {CE 3.45.9–37; 3.80}
-- L02 · LMS_A (V.O.) · VOX_U23 · यहाँ अगस्त्य ने समुद्र पी लिया था… यहाँ परशुराम ने रक्त के सरोवर भरे थे… {CE 3.85–3.153}
+- L01 · VAI_A (V.O.) · VOX_00 · [unhurried, close] जैसे सावित्री वेदों को, और सूर्य की प्रभा मेरु को नहीं छोड़ती, वैसे ही सती याज्ञसेनी ने धर्म से पार्थों को नहीं छोड़ा। {CE 3.80.4}
+- L02 · NRD_A · VOX_37 · [warm, certain] यह लोमश नाम के, अमित तेज वाले देवर्षि तुमसे मिलेंगे; उनके साथ चलो। {CE 3.83.106}
 
 ---
 
-## P2C03S17 · EXT. GANDHAMĀDANA PASS — STORM · ⏱ 2:15
+## P2C03S17 · EXT. KĀMYAKA — BEFORE SUNRISE — THE KARṆA-FIRE · ⏱ 0:44
+- **LOC:** LOC_KAMYAKA (before sunrise; the fire-altar)
+- **CAST:** YUD_E, DHM_A
+- **CE:** 3.84.1–20 (to Dhaumya 3.84.1; "for weapons I sent him away" 3.84.2; the two Kṛṣṇas are Nara and Nārāyaṇa 3.84.5; Karṇa "like the fire at the end of the age… will burn the dry grass that is my army" 3.84.8–10; "this Arjuna-cloud… will put out the Karṇa-fire" 3.84.11–12; "name another forest… as men who want rain wait for a cloud" 3.84.17–18. NOT CE: *0454)
+- **HOOK:** "…वह मेरी सेना की सूखी घास को निःसंदेह जला देगा।"
+- **MUSIC:** THM_KALA
+- **SFX:** SFX_AMB_FOREST_NIGHT
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | T2V | YUD_E, DHM_A | wide, blue dark: two men by the one fire-altar of the huts | (3.84.1–4) | — | SFX_AMB_FOREST_NIGHT |
+| 02 | 2 | F2V | YUD_E | CU; his voice drops | (3.84.5–7) | — | — |
+| 03 | 7×3 | F2V | YUD_E | very slow push in; the fire in both his eyes | (3.84.8–10) | L01 | a small fire, close |
+| 04 | 2 | T2V | — | [BRIDGE] a tongue of the fire leaps; beyond it, far to the north, one dark cloud | (3.84.11) | — | a far roll of thunder |
+| 05 | 7×2 | F2V | YUD_E, DHM_A | from the flame up to his face, lifting; the priest listens | (3.84.11–12) | L02 | — |
+| 06 | 2 | F2V | DHM_A | the old priest looks north too, and nods | (3.84.13–20) | — | — |
+
+**DIALOGUE**
+- L01 · YUD_E · VOX_05 · [low, not hiding it any more] और जो महाबली सदा पार्थ से लड़ना चाहता है, वह सूतपुत्र कर्ण… बाण उसकी लपटें हैं, धृतराष्ट्र के पुत्र वह हवा, जिसने उसे भड़काया। काल की छोड़ी, युग के अंत की आग जैसा, वह मेरी सेना की सूखी घास को निःसंदेह जला देगा। {CE 3.84.8, 9b, 9d, 10}
+- L02 · YUD_E · VOX_05 · [lifting, slow] उस जलती हुई कर्ण-अग्नि को युद्ध में यह उमड़ा हुआ अर्जुन-मेघ, कृष्ण की हवा से उठा… श्वेत घोड़ों की बगुला-पाँत और गांडीव के इंद्रधनुष वाला, निरंतर बाणों की धाराओं से शांत करेगा। {CE 3.84.11a, 11c–12}
+
+---
+
+## P2C03S18 · EXT. KĀMYAKA — SUNRISE — "THAT FEAR TOO I WILL TAKE AWAY" · ⏱ 0:36
+- **LOC:** LOC_KAMYAKA (sunrise)
+- **CAST:** DHM_A, LMS_A, YUD_E, BHM_E, NAK_E, SAH_E, DRP_D, X_BRAHMIN
+- **CE:** 3.85.1–3.90.17 (Dhaumya names the tīrthas of the four quarters 3.85–3.88; Lomaśa comes 3.89.1; Arjuna on half of Śakra's seat 3.89.6; the weapon from Rudra 3.89.10; song and dance 3.89.13; Indra: Karṇa "not worth a sixteenth part of Pārtha… the fear in your mind I will take away" 3.89.19–20; "twice I have seen the tīrthas; this is the third time" 3.90.9; for joy he finds no answer 3.90.14. NOT CE: *0455–*0469, the praise of Karṇa as the Sun's son)
+- **HOOK:** "…वह भी मैं हर लूँगा, जब सव्यसाची यहाँ आ जाएगा।"
+- **MUSIC:** THM_ARJUNA
+- **SFX:** SFX_AMB_FOREST_DAY
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | F2V | DHM_A, YUD_E, BHM_E, NAK_E, SAH_E | the priest's finger moves through the four quarters; every eye follows it | (3.85.1–3.88.30) | — | SFX_AMB_FOREST_DAY |
+| 02 | 3 | T2V | LMS_A, YUD_E, X_BRAHMIN | an old hairy pilgrim walks in out of the sunrise; king and brāhmaṇas rise together | (3.89.1–9) | — | — |
+| 03 | 5 | F2V | LMS_A | MCU, delighted to be the one who tells it | (3.89.10) | L01 | — |
+| 04 | 3 | F2V | BHM_E, DRP_D | [BRIDGE] Bhīma's head comes up; Draupadī shuts her eyes | (3.89.11–18) | — | — |
+| 05 | 6×3 | F2V | LMS_A, YUD_E | over the king's shoulder, then CU: the smile gone, another's voice in his | (3.89.19–20) | L02 | — |
+| 06 | 2 | F2V | YUD_E | [BRIDGE] ECU: the god knows what he said by the fire | (3.89.20) | — | — |
+| 07 | 2 | F2V | YUD_E, LMS_A | he opens his mouth and for joy finds no answer | (3.89.21–3.90.17) | — | — |
+
+**DIALOGUE**
+- L01 · LMS_A · VOX_U23 · [delighted] वह अनुपम, महान अस्त्र पार्थ ने रुद्र से पा लिया।… {CE 3.89.10ab}
+- L02 · LMS_A · VOX_U23 · [grave, another's voice in his] 'और मैं कर्ण को ठीक-ठीक जानता हूँ, भरतश्रेष्ठ; युद्ध में वह पार्थ की सोलहवीं कला के भी योग्य नहीं। और उससे जो भय तुम्हारे मन में बैठा है, शत्रुदमन, वह भी मैं हर लूँगा, जब सव्यसाची यहाँ आ जाएगा।' {CE 3.89.19–20}
+
+---
+
+## P2C03S19 · EXT. KĀMYAKA → THE EAST ROAD — ASCETICS IN ARMOUR · ⏱ 0:37
+- **LOC:** LOC_KAMYAKA (day; the road going east)
+- **CAST:** LMS_A, YUD_E, X_CITIZEN, X_BRAHMIN, VYA_B, NRD_A, X_RISHI, YUD_P, BHM_P, NAK_P, SAH_P, DRP_D, DHM_A, IDS_A, X_SERVANT
+- **CE:** 3.90.18–3.92.22 ("become light" 3.90.18; the citizens to Dhṛtarāṣṭra 3.90.19–23; the forest brāhmaṇas come too 3.91.1–16; Vyāsa, Nārada and Parvata: a pure mind 3.91.17–24; bark, skins and matted hair, impenetrable armour, about fourteen chariots, swords, full quivers, facing east 3.91.25–28; "why do they thrive?" 3.92.2; "by adharma a man grows… but he perishes, root and all" 3.92.4; Kali entered the Daityas 3.92.10. NOT CE: *0470–*0475)
+- **HOOK:** Chhaal aur jaṭā ke upar abhedya kavach (3.91.26).
+- **MUSIC:** MUS_P2C03_E
+- **SFX:** SFX_AMB_FOREST_DAY, SFX_CHARIOT_ROLL
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | F2V | LMS_A, YUD_E | the sage looks over the crowd of huts and pots, amused | (3.90.18) | L01 | — |
+| 02 | 3 | T2V | X_CITIZEN, X_BRAHMIN | a long line of townsfolk under heavy bundles goes away through the trees | (3.90.19–24) | — | SFX_AMB_FOREST_DAY |
+| 03 | 2 | F2V | VYA_B, NRD_A, X_RISHI, YUD_E | three sages under one tree; the brothers bow to their feet | (3.91.1–24) | — | — |
+| 04 | 6 | ING | YUD_P, BHM_P, NAK_P, SAH_P, DRP_D, DHM_A, LMS_A, IDS_A, X_SERVANT | low wide, frost light: ascetics in bark and matted hair buckle armour over it, gird swords, sling full quivers; some fourteen chariots turn to the east | (3.91.25–28) | — | SFX_CHARIOT_ROLL |
+| 05 | 5×2 | F2V | YUD_P, LMS_A | walking two-shot, tracking back | (3.92.1–2) | L02 | — |
+| 06 | 5×2 | F2V | LMS_A | MCU, walking; the last words said without a smile | (3.92.3–4) | L03 | — |
+| 07 | 2 | T2V | YUD_P, BHM_P, NAK_P, SAH_P, DRP_D | from behind: the small armoured column goes into the sun | (3.92.5–22) | — | — |
+
+**DIALOGUE**
+- L01 · LMS_A · VOX_U23 · [amused] हल्के हो जाओ, महाराज; हल्के होकर तुम इच्छा से चलोगे। {CE 3.90.18cd}
+- L02 · YUD_P · VOX_05 · [walking, honest] और शत्रुओं को मैं गुणहीन मानता हूँ, धर्म में रत भी नहीं; फिर भी, लोमश, वे इस लोक में किस कारण बढ़ते हैं? {CE 3.92.2}
+- L03 · LMS_A · VOX_U23 · [even, then hard] अधर्म से मनुष्य बढ़ता है, फिर भले दिन देखता है, फिर प्रतिद्वंद्वियों को जीतता है; पर जड़ समेत नष्ट हो जाता है। {CE 3.92.4}
+
+---
+
+## P2C03S20 · THE MAP → HEMAKŪṬA — "KEEP YOUR SPEECH IN CHECK" · ⏱ 0:24
+- **LOC:** LOC_TIRTHA_MAP (inlay), LOC_HEMAKUTA (day)
+- **CAST:** LMS_A, YUD_P, BHM_P, NAK_P, SAH_P, DRP_D
+- **CE:** 3.93.1–27 ; 3.94–3.108 ; 3.109.1–20 ; 3.110–3.113 ; 3.114.1–12 (Naimiṣa, Prayāga, Gayā 3.93.1–10; Agastya drinks the sea 3.103.3–6; the Gaṅgā falls on Hara's forehead 3.108.8–9; Hemakūṭa: words become clouds, stones fall 3.109.3–4; "whoever speaks here…" 3.109.8; "keep your speech in check" 3.109.14; the horned youth and the rain 3.113.8–10; the Gaṅgā's mouth, the Kaliṅgas 3.114.1–4. The tales are Series S19, S20. NOT CE: *0476–*0478; *0540–*0542 the unseen recitation, the biting flies; App. I No. 14)
+- **HOOK:** Bhīma muh kholte hain, pahaad ko dekhte hain, aur band kar lete hain.
+- **MUSIC:** MUS_P2C03_E
+- **SFX:** SFX_STONES_FALL
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | INS | — | STY_INLAY; an old painted leather map; a red thread runs east over it; captions: नैमिष · प्रयाग · गया | (3.93.1–27) | — | a thread drawn through leather |
+| 02 | 2 | INS | — | STY_INLAY; a tiny leather sage rises from the map, lifts the painted sea to his mouth and drinks it dry | (3.103.3–6) | — | — |
+| 03 | 2 | INS | — | STY_INLAY; a white ribbon falls from the top of the screen and rests on a god's forehead like a string of pearls | (3.108.8–9) | — | — |
+| 04 | 3 | T2V | LMS_A, YUD_P, BHM_P, NAK_P, SAH_P, DRP_D | the painted hill becomes a real one: wind, slanting rain, loose stone; the travellers small below it | (3.109.1–7) | — | SFX_STONES_FALL |
+| 05 | 8 | F2V | LMS_A, YUD_P | MCU, a finger near his lips, his voice almost nothing | (3.109.8–14) | L01 | — |
+| 06 | 2 | F2V | BHM_P | [BRIDGE] Bhīma opens his mouth, looks up at the mountain, and shuts it | (3.109.14) | — | one pebble |
+| 07 | 2 | INS | — | STY_INLAY; a leather boat with a hut on it; a youth with one horn steps ashore, and leather rain begins | (3.113.8–10) | — | — |
+| 08 | 2 | INS | — | STY_INLAY; the thread reaches the painted sea; captions: गंगासागर · कलिंग | (3.114.1–12) | — | — |
+
+**DIALOGUE**
+- L01 · LMS_A · VOX_U23 · [almost no breath] …क्रोध से उन्होंने पर्वत से कहा, 'जो कोई यहाँ बोले, उस पर पत्थर छोड़ना।' … इसलिए वाणी रोककर रहो। {CE 3.109.8b–d, 14d}
+
+---
+
+## P2C03S21 · EXT. VAITARAṆĪ; MAHENDRA — "SIT SILENT" · ⏱ 0:46
+- **LOC:** LOC_VAITARANI_ALTAR (dawn), LOC_MAHENDRA (night; dawn of the fourteenth)
+- **CAST:** YUD_P, BHM_P, NAK_P, SAH_P, DRP_D, LMS_A, AKR_A, PRM_A, X_RISHI
+- **CE:** 3.114.13–3.117.18 (they go down into the Vaitaraṇī 3.114.13; "I have passed beyond the realm of men… I see all the worlds" 3.114.14–15; "three hundred thousand yojanas… sit silent" 3.114.16; the earth given to Kaśyapa sinks and rises as an altar 3.114.17–23; he climbs it, saying the words of truth 3.114.24–26; Akṛtavraṇa; the fourteenth and the eighth 3.115.1–8; "thrice seven times… five lakes of blood at Samantapañcaka" 3.117.9; Rāma shows himself 3.117.16–18. The tale is Series S21. NOT CE: *0559–*0566 "cross the sea alone", "not even with a blade of kuśa"; *0570; App. I No. 15)
+- **HOOK:** QUIET: "…मौन बैठो, प्रजानाथ।"
+- **MUSIC:** — (silence; one low drone)
+- **SFX:** SFX_VAIKHANASA_CHANT, SFX_AMB_SEA
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | T2V | YUD_P, BHM_P, NAK_P, SAH_P, DRP_D | dawn river; they go down into it and pour water from joined palms; as his hand touches the surface every other sound goes | (3.114.13) | — | sound drops away |
+| 02 | 8×2 | F2V | YUD_P, LMS_A | CU in the water, eyes wide and calm, seeing something behind the lens | (3.114.14–15) | L01 | SFX_VAIKHANASA_CHANT |
+| 03 | 6 | F2V | LMS_A | MCU, very low | (3.114.16) | L02 | — |
+| 04 | 3 | F2V | YUD_P, BHM_P, NAK_P, SAH_P, DRP_D | all sit; nobody moves; the far murmur, more breath than word | (3.114.16) | — | SFX_VAIKHANASA_CHANT |
+| 05 | 4 | ING | YUD_P, LMS_A | at the sea's edge a wide earth altar stands in the shallows; he climbs it, lips moving; it goes down under him into the sea | (3.114.17–26) | — | SFX_AMB_SEA |
+| 06 | 2 | T2V | AKR_A, YUD_P, X_RISHI | night on Mahendra: ascetics round a fire; one straight old man speaks | (3.115.1–3.117.8) | — | — |
+| 07 | 8 | F2V | AKR_A | CU, the fire low; he says the number like a weight he has carried | (3.117.9) | L03 | — |
+| 08 | 4 | F2V | PRM_A, YUD_P | dawn mist among trees: a huge ascetic with an axe on his shoulder, still; the king bows; the head is bent back to him | (3.117.10–18) | — | birds stop, then begin |
+
+**DIALOGUE**
+- L01 · YUD_P · VOX_05 · [wonder, very still] भगवन्, इस नदी में जल छूते ही मैं मनुष्यों के लोक से परे हो गया हूँ; देखिए, लोमश। आपकी कृपा से मैं सब लोक देख रहा हूँ; यह जप करते महात्मा वैखानसों का शब्द है। {CE 3.114.14–15}
+- L02 · LMS_A · VOX_U23 · [very low] तीन लाख योजन, युधिष्ठिर, जहाँ से तुम यह ध्वनि सुन रहे हो; मौन बैठो, प्रजानाथ। {CE 3.114.16}
+- L03 · AKR_A · VOX_U72 · [slow, heavy] इक्कीस बार पृथ्वी को क्षत्रियों से रहित करके, उन प्रभु ने समंतपंचक में रक्त के पाँच सरोवर बनाए। {CE 3.117.9}
+
+---
+
+## P2C03S22 · EXT. PRABHĀSA — DAY — "TRUTH, NOT THE KINGDOM" · ⏱ 1:04
+- **LOC:** LOC_PRABHASA (day; a ring of four fires on the sand)
+- **CAST:** YUD_E, BHM_E, NAK_E, SAH_E, DRP_D, LMS_A, BAL_A, KRS_B, SYK_A, PDY_A, SMB_B, X_SOLDIER_VRISHNI
+- **CE:** 3.118.1–3.120.28 (Godāvarī, the Draviḍas, Śūrpāraka, Prabhāsa 3.118.3–15; twelve days on water and air among fires 3.118.17; on the ground, limbs smeared with dirt 3.118.19; the Vṛṣṇis cry out, and weep 3.118.19, 23; Balarāma white as cow's milk 3.119.4; "fie on the chiefs of the Bharatas" 3.119.9; "no time for lament… let the Daśārha army march today" 3.120.1, 5; "let Abhimanyu rule the earth" 3.120.20; "not a land not won by his own two arms" 3.120.22; "truth… not the kingdom" 3.120.26; go home 3.120.28. NOT CE: *0581–*0589)
+- **HOOK:** "धिक्कार है पाप-बुद्धि वाले भरत-प्रधानों को!"
+- **MUSIC:** THM_KRISHNA
+- **SFX:** SFX_AMB_SEA
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | T2V | YUD_E, BHM_E, NAK_E, SAH_E, DRP_D | high wide: dunes, sea, four fires, five thin figures lying on bare sand grey with dirt, armour in a heap to one side; caption: प्रभास | (3.118.1–17) | — | SFX_AMB_SEA |
+| 02 | 4 | ING | BAL_A, KRS_B, SYK_A, PDY_A, SMB_B, X_SOLDIER_VRISHNI | over the dune crest a bright army stops dead; then one cry goes through all of it | (3.118.18–20) | — | a great cry of grief |
+| 03 | 3 | F2V | BAL_A, KRS_B, YUD_E | they sit in a ring round the king; Balarāma's huge white face, wet | (3.118.21–3.119.8) | — | — |
+| 04 | 5×2 | F2V | BAL_A, KRS_B | MCU, to Kṛṣṇa; the last sentence at full voice | (3.119.9) | L01 | — |
+| 05 | 3 | F2V | BHM_E, SAH_E, NAK_E, DRP_D | as he names them, each face: the hungry giant, the two princes in bark, the princess of the altar | (3.119.10–22) | — | — |
+| 06 | 5 | F2V | SYK_A, BAL_A | he is on his feet | (3.120.1–5) | L02 | — |
+| 07 | 3 | F2V | PDY_A, SMB_B, SYK_A | [BRIDGE] at their names two young warriors' eyes come up; hands on bows | (3.120.6–19) | — | bow-wood creak |
+| 08 | 6×2 | F2V | SYK_A, YUD_E | to the king now, hot and certain: he has found the way round the vow | (3.120.20–21) | L03 | — |
+| 09 | 7 | F2V | KRS_B, YUD_E | quiet; his eyes on the king, not on Sātyaki | (3.120.22–25) | L04 | — |
+| 10 | 6×2 | F2V | YUD_E, KRS_B | CU, dirt on his face; then the two of them in one frame | (3.120.26) | L05 | — |
+| 11 | 2 | F2V | SYK_A, YUD_E | the hot young warrior lowers his head; the king's hand on his arm | (3.120.27–28) | — | — |
+
+**DIALOGUE**
+- L01 · BAL_A · VOX_71 · [to Kṛṣṇa, rising to a shout] कैसे भीष्म, कृप, ब्राह्मण द्रोण और कुल के वृद्ध राजा, पार्थों को निकालकर, सुख पाते हैं? धिक्कार है पाप-बुद्धि वाले भरत-प्रधानों को! {CE 3.119.9}
+- L02 · SYK_A · VOX_67 · [on his feet, fierce] राम, यह विलाप का समय नहीं। … आज ही दशार्ह-सेना निकले… {CE 3.120.1a, 5a}
+- L03 · SYK_A · VOX_67 · [hot, certain] फिर अभिमन्यु पृथ्वी पर राज करे, जब तक धर्म धारण करने वालों में श्रेष्ठ महात्मा युधिष्ठिर वह व्रत पूरा करें, जो उन्होंने जुए में कहा था। {CE 3.120.20}
+- L04 · KRS_B · VOX_13 · [quiet] …पर कुरुओं का यह वृषभ अपनी भुजाओं से न जीती भूमि किसी तरह नहीं चाहेगा। {CE 3.120.22cd}
+- L05 · YUD_E · VOX_05 · [calm, final] …पर मेरे लिए सत्य सबसे बढ़कर रक्षा करने योग्य है, राज्य नहीं। एक कृष्ण ही मुझे ठीक-ठीक जानते हैं, और मैं कृष्ण को ठीक-ठीक जानता हूँ। {CE 3.120.26b–d}
+
+---
+
+## P2C03S23 · EXT. THE GATE OF KURUKṢETRA — "I SEE THE ONE WITH WHITE HORSES" · ⏱ 0:23
+- **LOC:** LOC_PRABHASA (day), LOC_TIRTHA_MAP (inlay), LOC_SAMANTAPANCHAKA (late afternoon; years before the war)
+- **CAST:** BAL_A, KRS_B, YUD_P, LMS_A, BHM_P, NAK_P, SAH_P, DRP_D
+- **CE:** 3.120.29–30 ; 3.121–3.128 ; 3.129.1–22 ; 3.130–3.139 (they embrace and part 3.120.29; the Payoṣṇī 3.120.30; Vaiḍūrya, Narmadā 3.121.15; the Ārcīka mountain 3.125.13; "see Rāma's lakes" 3.129.6; "this is the gate of Kurukṣetra" 3.129.11; he bathes 3.129.18; "standing here I see the one with white horses" 3.129.19; Vinaśana, Vipāśā, Kashmir 3.130.3–10; Kanakhala 3.135.5. The tales are Series S22–S25. NOT CE: *0590–*0673)
+- **HOOK:** Wahi paanch sarovar, aur khaali maidan (Part 3 ka).
+- **MUSIC:** THM_KALA
+- **SFX:** SFX_AMB_LAKE_STILL
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 2 | F2V | KRS_B, YUD_P, BAL_A | an embrace on the sand; the army already turning | (3.120.29–30) | — | — |
+| 02 | 3 | INS | — | STY_INLAY; the red thread again; captions: पयोष्णी · वैडूर्य पर्वत · नर्मदा · आर्चीक पर्वत · यमुना | (3.121–3.128) | — | a thread drawn through leather |
+| 03 | 3 | T2V | LMS_A, YUD_P, BHM_P, NAK_P, SAH_P, DRP_D | the map opens into a vast level field, empty, wind in the grass; five still dark pools | (3.129.1–10) | — | SFX_AMB_LAKE_STILL |
+| 04 | 3 | F2V | LMS_A | beside the king; not loud | (3.129.11) | L01 | — |
+| 05 | 8 | F2V | YUD_P | CU, wet from the Yamunā, a far light in his eyes | (3.129.12–19) | L02 | — |
+| 06 | 2 | T2V | YUD_P | [BRIDGE] very wide from behind: one man before the empty field; Arjuna is not shown | (3.129.19) | — | wind |
+| 07 | 2 | INS | — | STY_INLAY; the thread turns north, to a first line of painted snow; captions: सरस्वती · विनशन · विपाशा · कश्मीर · कनखल | (3.129.20–3.139.24) | — | — |
+
+**DIALOGUE**
+- L01 · LMS_A · VOX_U23 · [not loud] …यह कुरुक्षेत्र का द्वार है, कौंतेय। {CE 3.129.11cd}
+- L02 · YUD_P · VOX_05 · [far away] सब लोकों को मैं तप से देख रहा हूँ, सत्यविक्रम; यहीं खड़ा मैं पांडव-श्रेष्ठ श्वेतवाहन को देखता हूँ। {CE 3.129.19}
+
+---
+
+## P2C03S24 · EXT. GANDHAMĀDANA PASS — STORM · ⏱ 2:15
 - **LOC:** LOC_GANDHAMADANA (storm)
 - **CAST:** DRP_D, BHM_E, YUD_E, NAK_E, SAH_E, GHT_A, X_RAKSHASA
 - **CE:** 3.144–3.145 (Draupadī falls 3.144.2–4)
@@ -402,7 +583,7 @@
 
 ---
 
-## P2C03S18 · EXT. MOUNTAIN MEADOW — THE LOTUS · ⏱ 1:00
+## P2C03S25 · EXT. MOUNTAIN MEADOW — THE LOTUS · ⏱ 1:00
 - **LOC:** LOC_GANDHAMADANA (day)
 - **CAST:** DRP_D, BHM_E
 - **CE:** 3.146.1–15 (saugandhika 3.146.8)
@@ -419,7 +600,7 @@
 
 ---
 
-## P2C03S19 · EXT. BANANA GROVE — THE TAIL — ELEVATION #2 · ⏱ 3:15
+## P2C03S26 · EXT. BANANA GROVE — THE TAIL — ELEVATION #2 · ⏱ 3:15
 - **LOC:** LOC_GANDHAMADANA (day — banana grove, broad stone slab)
 - **CAST:** BHM_E, HAN_A
 - **CE:** 3.146.59–68 (Hanumān's look); 3.147.14–22 (the tail)
@@ -447,7 +628,7 @@
 
 ---
 
-## P2C03S20 · EXT. BANANA GROVE — THE FORM · ⏱ 1:45
+## P2C03S27 · EXT. BANANA GROVE — THE FORM · ⏱ 1:45
 - **LOC:** LOC_GANDHAMADANA (day)
 - **CAST:** HAN_A, BHM_E
 - **CE:** 3.149–3.150 (promise 3.150.15)
@@ -470,7 +651,7 @@
 
 ---
 
-## P2C03S21 · EXT. KUBERA'S LAKE / FOREST — LOTUSES AND A FALSE BRAHMIN · ⏱ 2:00
+## P2C03S28 · EXT. KUBERA'S LAKE / FOREST — LOTUSES AND A FALSE BRAHMIN · ⏱ 2:00
 - **LOC:** LOC_GANDHAMADANA (Kubera's lotus lake), LOC_FOREST_NIGHT (day)
 - **CAST:** BHM_E, X_YAKSHA_GUARD, JTS_A, YUD_E, NAK_E, SAH_E, DRP_D
 - **CE:** 3.151–3.152; 3.154
@@ -492,4 +673,5 @@
 ### P2C03 — NOT-CE guardrails
 * **Svarg, Lomaśa, Hāstinapura (S01–S05):** saari lines CE ki (3.43–3.48, B09 screenplay). Urvaśī sirf naachti hai (3.44.29); uska aana aur shaap App. I No. 6, nahi. Indra ka aadha aasan Lomaśa ki aankh se (3.45.10); 3.164 ki Arjuna V.O. yahan nahi (B16). Arjuna svarg mein ARJ_M mein; kirīṭa baad mein (3.165.13). Kṛṣṇa sārathi: Saṃjaya ki zubaani (3.48.15).
 * **Nala (S06–S15):** saari lines CE ki (3.49–3.79, B10 screenplay). Hans shaapit gandharva nahi (*0212); Kali ka roop-varnan nahi (App. I No. 9); Puṣkara ke prastaav par Nala chup rehta hai (3.58.4; *0243 nahi); Karkoṭaka ka shaap "ek brahmarṣi" ka, Nārada ka nahi (3.63.5). "Mujhe phir jue ke liye bulaya jaayega" Yudhiṣṭhira khud nahi kehte (*0203–*0204); Bṛhadaśva us dar ka naam lete hain (3.78.14).
+* **Tīrthayātrā (S16–S23):** saari lines CE ki (3.80–3.139, B11 screenplay). Vedi par chadhkar "samudra paar karna" nahi (*0561), "kuśa ki nok" nahi (*0563); Rāma Jāmadagnya ek shabd nahi bolte (3.117.16–18), aur Rāma Dāśarathi se unki pariksha nahi (App. I No. 14). Indra ke sandesh mein Karṇa ki stuti nahi (*0468). Arjuna Kurukṣetra ke dwar par dikhaya nahi jaata (3.129.19). Nakshe par sirf CE ke naam.
 * Urvaśī ka prem-prastav aur shaap (App. I.6) — Bṛhannaḍā ka kaaran **Citrasena ki seekh + Yudhiṣṭhira ka vachan-vyavastha**, shaap nahi · Hanumān ka "gadā", mukut, insaan jaisa chehra nahi · Hanumān ka vikaraal roop CGI chamak se nahi — forced perspective + baadal ki chhaaya.
