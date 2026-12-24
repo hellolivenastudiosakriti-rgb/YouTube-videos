@@ -490,7 +490,8 @@
 | LMS_A | CH_LOMASHA | — | ~70 | P2 | single | P2C03 | bark cloth, hairy arms, staff |
 | AKR_A | CH_AKRITAVRANA | — | ~70 | P2 | single | P2C03 | black deerskin and bark, matted white hair, a single iron-tipped staff [DESIGN] |
 | SBK_A | CH_SUBAHU_KUNINDA | — | ~50 | P2 | single | P2C03 | thick undyed wool with red bands, a fur-edged cloak, heavy silver and turquoise, a plain gold band on the brow [DESIGN] |
-| HAN_A | CH_HANUMAN | Vṛddha vānara | ancient | P2 | full | P2C03 | lying on a broad stone slab in a banana grove, very old, grey-tawny fur, tail across the path |
+| HAN_A | CH_HANUMAN | Vṛddha vānara | ancient | P2 | full | P2C03 | very old, thin at the waist and heavy at the shoulders; long fur yellow as lightning, dulled with age [DESIGN]; short thick neck, red lips, copper-red tongue, red ears, honey-yellow eyes half shut, a long tail with a small bend at the tip (3.146.65–73) |
+| HAN_B | CH_HANUMAN | The form that leapt the ocean | ancient | P2 | full | P2C03 | the same monkey grown to the height of the mountain: a second mountain of golden fur with the sun behind it, copper-red eyes, sharp fangs, knitted brows, the long tail swung round the whole sky (3.149.3–7); no added glow |
 | JTS_A | CH_JATASURA | — | ageless | P2 | single | P2C03 | brahmin's garb over a rākṣasa body |
 | NAH_A | CH_NAHUSHA | Freed king | ageless | P2 | single | P2C04 | radiant old king in white |
 | JYD_A | CH_JAYADRATHA | Sindhu-rāja | ~50 | P2 | full | P2C04 | royal Sindhu silks, oiled curls, gold armlets |

@@ -82,12 +82,12 @@
 |---|---|---|---|---|
 | 1 | 6:15 | P2C02S07 EXT. HIMĀLAYA — FOUR MONTHS OF TAPAS | Ṛṣi: "…वह दिशाओं को धुएँ से भर रहा है।" Śiva: "मैं उसके मन में स्थित संकल्प को जानता हूँ।" | P2C02S08 EXT. HIMĀLAYA — THE KIRĀTA COMES; MŪKA |
 
-## P2C03 · अमरावती और हनुमान (26:15) — 2 breaks
+## P2C03 · अमरावती और हनुमान (25:15) — 2 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
 | 1 | 8:30 | P2C03S14 EXT. KĀMYAKA — NIGHT — THE HEART OF DICE | "मैं पूरा अक्ष-हृदय जानता हूँ… उसे ग्रहण करो, कौंतेय।" | P2C03S15 EXT. KĀMYAKA — DAY — "A FOREST WHOSE SUN IS LOST" |
-| 2 | 17:41 | P2C03S29 EXT. GANDHAMĀDANA — "YOU REMEMBERED ME" | Pita ek baar yaad karta hai, aur gili chattaan par ek vishaal parchhaai. | P2C03S30 EXT. THE SKY → BADARĪ — A LOW FLIGHT |
+| 2 | 16:59 | P2C03S28 EXT. GANDHAMĀDANA, AFTER THE RAIN — DRAUPADĪ FALLS | "जुए के चाहने वाले मुझ मूर्ख ने यह क्या किया!" | P2C03S29 EXT. GANDHAMĀDANA — "YOU REMEMBERED ME" |
 
 ## P2C04 · अजगर, गंधर्व, जयद्रथ (25:35) — 2 breaks
 

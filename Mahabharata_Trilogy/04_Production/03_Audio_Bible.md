@@ -148,12 +148,13 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C03_D | Nala–Damayantī (shadow play, S08–S13) | FLOW | one unbroken shadow-puppet ensemble: small drum, reed, bells; courtly at the svayaṃvara, thinning to one reed in the forest, a galloping drum for the drive, back to the first dance tune at the single stake | 3:50 |
 | MUS_P2C03_E | The road and the map (S19–S20) | FLOW | a walking pulse on a frame drum with one folk reed; under the map it becomes the puppet ensemble, small and quick; it stops dead at Hemakūṭa | 1:00 |
 | MUS_P2C03_F | Gandhamādana storm (S27) | FLOW | storm cue: low strings and skins, no cymbal and no thunder-like hit; it stops dead for eight seconds of silence and slams back | 0:32 |
-| MUS_P2C03_G | The saugandhika lotus | FLOW | delicate wonder | 1:00 |
-| MUS_P2C03_H | Hanumān's tail | FLOW | THM_BHIMA comic swagger draining into awe | 2:30 |
-| MUS_P2C03_I | Hanumān's form | FLOW | THM_KALA swell, then tender | 1:00 |
+| MUS_P2C03_G | The saugandhika lotus (S31) | FLOW | delicate wonder: one bansuri and a few plucked notes, like something turning in the air | 0:28 |
+| MUS_P2C03_H | "Who is this Hanumān?"; the tail (S34–S35) | FLOW | THM_BHIMA as a comic swagger, very light under the talk; it stumbles at the left hand, strains at both arms, and stops on his shame | 1:20 |
+| MUS_P2C03_I | Hanumān's form; the embrace; the promise (S37–S38) | FLOW | a small tender line; THM_KALA swells to its full size for the form; tender again in the embrace; one deep brass phrase at "on Vijaya's banner" | 1:32 |
 | MUS_P2C03_J | Kubera's lake, Jaṭāsura | FLOW | short brutal action | 2:00 |
 | MUS_P2C03_K | Hāstinapura's fear; Kāmyaka; "so be it" (S03–S05) | FLOW | low THM_KALA pulse under the blind king; THM_VAN for Kāmyaka; one phrase of THM_KRISHNA at "so be it" | 1:00 |
 | MUS_P2C03_L | The low flight to Badarī (S30) | FLOW | Ghaṭotkaca's deep even drums, like big slow wings, under an opening string line; it widens at Kailāsa and ends on one small bell | 0:34 |
+| MUS_P2C03_M | The gandharvas' song of Rāma, far off (S36) | FLOW | high voices and one vīṇā from far across a valley, wordless, very old and very happy | 0:26 |
 | MUS_P2C04_A | Arjuna returns | FLOW | THM_ARJUNA radiant | 1:30 |
 | MUS_P2C04_B | Nivātakavacas / Hiraṇyapura | FLOW | underwater and sky battle cue | 2:30 |
 | MUS_P2C04_C | The python | FLOW | coiling suspense | 1:30 |

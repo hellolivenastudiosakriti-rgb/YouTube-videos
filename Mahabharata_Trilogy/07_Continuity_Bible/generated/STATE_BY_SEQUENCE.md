@@ -1220,3 +1220,21 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 **Places:**
 - `LOC_BADARI`: Nara and Nārāyaṇa's hermitage
 - `LOC_GANDHAMADANA`: passed by Pāṇḍu; the Pāṇḍavas' climb
+
+## B13 · Hanumān · year 47
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| DRP_D | Draupadi · Vanavāsinī | ~43 |
+| YUD_E | Yudhishthira · Vanavāsī | ~47 |
+| BHM_E | Bhima · Vanavāsī | ~46 |
+| NAK_E | Nakula · Vanavāsī | ~44 |
+| SAH_E | Sahadeva · Vanavāsī | ~44 |
+| LMS_A | Lomasha · — | 70 |
+| HAN_A | Hanuman · Vṛddha vānara | ancient |
+| HAN_B | Hanuman · The form that leapt the ocean | ancient |
+
+**Places:**
+- `LOC_BADARI`: Nara and Nārāyaṇa's hermitage
+- `LOC_GANDHAMADANA`: passed by Pāṇḍu; the Pāṇḍavas' climb
+- `LOC_KADALI_GROVE`: the plantain grove of Hanumān

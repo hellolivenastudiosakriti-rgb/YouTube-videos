@@ -881,31 +881,43 @@ The whole tale is `EXT`.
 **VA-14-01 · The lotus on the wind** · `MAIN` · CE 3.146.1–58
 - Six nights at Badarī. A north-east wind brings a thousand-petalled saugandhika lotus.
 - Lines (CE): Draupadī: "I will give this one to Dharmarāja; if I am dear to you, bring many more; I want to take them to Kāmyaka" (3.146.8–11).
-- Bhīma takes bow and arrows, thinking of Duryodhana's wrongs: "Arjuna is in heaven, I am away; Yudhiṣṭhira won't let the twins come" (3.146.35–36). He uproots trees, sets elephants and lions against each other, bathes in a lake, blows his conch, slaps his arms.
+- Bhīma takes bow and arrows, thinking of Duryodhana's wrongs: "what will Yudhiṣṭhira do?" (3.146.35–36). He uproots trees, sets elephants and lions against each other, bathes in a lake, blows his conch, slaps his arms.
+- Lines (CE), exact: Draupadī: "See, Bhīma, this divine, lovely, unsurpassed flower, full of fragrance and form, the delight of my mind. This one I will give to Dharmarāja… If I am dear to you, Pārtha, bring many of these; I want to take them back to the hermitage in Kāmyaka" (3.146.9–11). Bhīma's thought: "With Arjuna gone to heaven, and I come away for the flowers, what will noble Yudhiṣṭhira do? Out of love, and distrust of the forest, he will surely not let Nakula and Sahadeva go" (3.146.35–36).
+- ⚠ Not CE: *0694–*0706.
+- Film: B13.1–B13.2.
 
 **VA-14-02 · The old monkey on the path** · `MAIN` · CE 3.146.59–81
 - Hanumān, asleep in a plantain grove, wakes and thumps his tail; the mountain echoes (3.146.59–64).
 - Lines (CE): Hanumān: "Why wake me, sick as I am? You kill animals; you know no dharma; this is the gods' path; eat fruits and go back" (3.146.74–81).
-- ⚠ Not CE: Hanumān blocking the path to protect Bhīma from a curse (*0708).
+- ⚠ Not CE: that Hanumān first recognises Bhīma and lies down on the path to guard him (*0708). But the reason itself IS in the CE, said by Hanumān afterwards: "that is why I barred your way, so that no one should attack or curse you" (3.147.40).
+- Lines (CE), exact: "Why have you woken me? I am sick, I was happily asleep" (3.146.74). "You do not know dharma; you have not served the old" (3.146.77). "Eat these nectar-like roots and fruits, and turn back, if my word is worth taking" (3.146.81).
+- Film: B13.3.
 
 **VA-14-03 · The tail he cannot lift** · `MAIN` · CE 3.147
-- Bhīma names himself — Kaurava, son of Kuntī, son of Vāyu. "Step over me." He refuses: "otherwise I'd leap you as Hanumān leapt the ocean — my brother, famed in the Rāmāyaṇa" (3.147.11).
+- Bhīma names himself — Kaurava, son of Kuntī, son of Vāyu. "Step over me." He refuses: the supreme Self is in the monkey's body; "if I did not know Him from the scriptures, I would leap over you and this mountain, as Hanumān the ocean" (3.147.8–9).
 - Lines (CE): Hanumān: "Move my tail aside" (3.147.16). Bhīma fails with the left hand, then both; sweats; stands ashamed, head bowed, asks pardon (3.147.17–21).
 - Hanumān's story in short: son of Vāyu; Sugrīva; Rāma; Sītā taken; the leap; the boon "live as long as Rāma's story is told" (3.147.37). "This path is for gods; the lake is near" (3.147.41).
 - ⚠ Not CE: many Rāmāyaṇa details (*0727–*0738), including Laṅkā and the bridge (*0733–*0735); "I have put my life-force in my tail" (*0753).
+- Lines (CE), exact: "Who is this Hanumān, who leapt over the ocean?" (3.147.10). "My brother… full of understanding, courage and strength, very famous in the Rāmāyaṇa" (3.147.11). "Be gracious, sinless one; from old age I have no strength to rise. Out of pity for me move this tail, and go" (3.147.16). "Forgive my harsh words. Are you a siddha, a god, a gandharva or a guhyaka?" (3.147.21–22). "As long as Rāma's story is in the worlds, so long may I live." "So be it" (3.147.37).
+- Film: B13.4–B13.6.
 
 **VA-14-04 · The four ages; the giant form** · `MAIN` · CE 3.148–3.149
 - Bhīma asks to see the ocean-leaping form. Lines (CE): "Not possible now; the times differ" — the four yugas; "Kali soon begins" (3.148.37).
 - Bhīma insists; Hanumān swells; Bhīma shuts his eyes. Lines (CE): "You can see only this much" (3.149.2–9).
 - Lines (CE): Bhīma: "You alone could have destroyed Laṅkā." Hanumān: "Had I done it, Rāghava's glory would be lost" (3.149.19).
 - Lines (CE): "Don't pick by force; honour the deities; don't be rash" (3.149.23–25). A long teaching on kingship (3.149.26–52).
+- Lines (CE), exact: "The matchless form that was yours when you leapt the ocean, I wish to see it" (3.148.3). "That form cannot be seen by you, nor by anyone else; the state of the time was other then" (3.148.5). "You can see only this much of my form here; I grow even beyond this" (3.149.8–9). "Do not pluck the flowers yourself by force; the deities are to be honoured, by a man above all" (3.149.23).
+- He draws in the giant body only at 3.150.1: the teaching is spoken from that height.
+- Film: B13.7.
 
 **VA-14-05 · The embrace; "I will sit on Vijaya's banner"** · `MAIN` · CE 3.150
 - Hanumān embraces him; Bhīma's fatigue vanishes (3.150.1–2). Lines (CE): "Remember me; tell no one I am here (3.150.3–4). Touching a human body I remembered Rāghava."
 - Lines (CE): "Shall I kill the Dhārtarāṣṭras, or crush Hāstinapura with a rock?" (3.150.8–9). Bhīma: "You have done it already."
 - Lines (CE): Hanumān: "When you roar in battle I will swell your roar; seated on Vijaya's banner I will utter cries that take the enemies' lives" (3.150.14–15).
 - He vanishes. Bhīma goes on "with Draupadī's words as his provisions" (3.150.24) and at evening sees the river of golden lotuses (3.150.25–28).
-- Film: the CE seed of the monkey banner.
+- Film: B13.8. The CE seed of the monkey banner.
+- Lines (CE), exact: "My eyes too have borne fruit; I am reminded of Rāghava… If those mean sons of Dhṛtarāṣṭra are to be killed by me, going to Hāstinapura, I will do it now" (3.150.6, 8). "By your splendour alone we shall conquer all our enemies" (3.150.12).
+- ⚠ Not CE: *0746–*0756 ("I have put my life-force into my tail" is *0753).
 
 ---
 

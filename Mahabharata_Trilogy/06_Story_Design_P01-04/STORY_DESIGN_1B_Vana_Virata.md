@@ -450,7 +450,14 @@ How to read a note:
 - **HOOK@51:** "Move my tail aside" (3.147.16). Bhīma fails with one hand, then both; he sweats and asks pardon (3.147.17–21). Hanumān's story in short, ending on his boon: "live as long as Rāma's story is told" (3.147.37).
 - **SET@52 · The giant form:** "the times differ… Kali soon begins" (3.148.37). Hanumān swells; Bhīma shuts his eyes: "You can see only this much" (3.149.2–9).
 - **HOOK@53:** the embrace. "When you roar in battle I will swell your roar; seated on Vijaya's banner I will utter cries that take the enemies' lives" (3.150.14–15). He vanishes. Bhīma goes on "with Draupadī's words as his provisions" (3.150.24).
-- **Not CE:** "I have put my life-force in my tail" (*0753); Laṅkā and the bridge (*0733–*0735); Hanumān blocking the path to protect him (*0708).
+- **Not CE:** "I have put my life-force in my tail" (*0753); Laṅkā and the bridge (*0733–*0735); Hanumān recognising Bhīma first and lying down to guard him (*0708). His reason for barring the way is CE, told afterwards (3.147.40).
+- **Notes from the screenplay (24 Dec):**
+  - Eight scenes, 5:00, 21 spoken lines, 56 pādas checked. Speech 69%.
+  - The joke is the CE's own: Bhīma threatens Hanumān with Hanumān's name (3.147.9–11). Two sons of the Wind, and only one of them knows (3.147.4).
+  - Bhīma does not step over the monkey because the supreme Self is in him (3.147.8): played straight.
+  - "Do not pluck the flowers by force" (3.149.23) is spoken from the giant form, and planted for B14, where Bhīma does it (3.152).
+  - Production: `P2C03` S31–S33 (6:00) become S31–S38 (5:00); old S34 is now S39; the trailer's Hanumān shot is `P2C03S37-06`. `P2C03` ≈30:45 – 56:00. Part 2 is 184:50.
+- **Screenplay:** `../03_Screenplays/1B/B13_Hanuman.md` (v1, 24 Dec).
 
 **B14 · The lotus lake; Jaṭāsura (0:54–0:58)**
 - **SET@54:** Kubera's lake. Bhīma: "Kings do not beg; that is eternal dharma. This lake… belongs equally to all beings" (3.152.8–11). The rākṣasas: "let's cook and eat Bhīmasena" (3.152.14). With his gold-plated mace he kills more than a hundred (3.152.18). Kubera laughs: "I know it is for Kṛṣṇā" (3.152.24).

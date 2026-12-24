@@ -388,7 +388,8 @@ These people have one look, or two far apart. The window is what matters.
 | LMS_A | 3.45.9 – 3.173 | — | 70 | |
 | AKR_A | 3.115.3 – 3.117.18 | — | 70 | Rāma Jāmadagnya's follower on Mahendra (3.115.3–7) |
 | SBK_A | 3.141.24 – 3.141.29 ; 3.174.12 – 3.174.15 | — | 50 | King of the Kuṇindas; keeps the chariots and servants while they climb. The same dress when they come back (B17) |
-| HAN_A | 3.146 – 3.150 | — | ancient | |
+| HAN_A | 3.146.59 – 3.149.1 ; 3.150.1 – 3.150.15 | — | ancient | On the slab, then sitting, then standing for the embrace: the pose belongs to the shot |
+| HAN_B | 3.149.2 – 3.149.52 | — | ancient | He draws in this body only at 3.150.1, so the teaching (3.149.17–52) is spoken from this height |
 | JTS_A | 3.154 – 3.154.61 | — | ageless | |
 | NAH_A | 3.175 – 3.178 | — | ageless | |
 | JYD_A | 3.248 – 3.256.9 | 52 | ~50 |  |

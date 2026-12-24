@@ -3,7 +3,7 @@
 | Part | Chapters | Runtime | Clips to generate (incl. auto alt-takes) | VO characters (ElevenLabs) |
 |---|---|---|---|---|
 | भाग १ — प्रतिज्ञा और सभा | 7 | 195 min 00 s | 2906 | 84,542 |
-| भाग २ — वन और शंख | 8 | 185 min 50 s | 2075 | 58,767 |
+| भाग २ — वन और शंख | 8 | 184 min 50 s | 2096 | 60,360 |
 | भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | 10 | 238 min 05 s | 2417 | 97,958 |
 | ट्रेलर (Trailer) | 1 | 2 min 54 s | 4 new + 64 film clips pulled | 0 new (25 lines cut from film takes) |
 
@@ -407,7 +407,7 @@
 | P2C02S12 | EXT. HIMĀLAYAN PEAKS — THE WORLD-GUARDIANS | 0:45 | LOC_HIMALAYA | ARJ_M VRN_A KUB_A YAM_A IND_B SHC_A CR_AIRAVATA X_NAGA X_YAKSHA_GUARD X_PITR X_GANDHARVA_WARRIOR X_RISHI | 3.42.1–42 (Śiva vanishes like the setting sun 3.42.1; "I have seen and touched him" 3.42.3; Varuṇa with the waters 3.42.5–6; Kubera on a blazing vimāna with yakṣas 3.42.7–8; Yama with the Pitṛs, like a second sun 3.42.9–11; Śakra on Airāvata with Indrāṇī, a white parasol 3.42.13–15; Yama: "Karṇa, a portion of my father, is to be killed by you" 3.42.17, 20; the daṇḍa 3.42.23; Varuṇa's nooses 3.42.27; Kubera's antardhāna 3.42.33; Indra: "Mātali's chariot will come" 3.42.37–38; they go 3.42.41. NOT CE: *0181–*0182 Bhīṣma "to be overcome"; *0184–*0187) | Yama: "…वह महावीर्य कर्ण, तुम्हारे हाथों मारा जाएगा।" |
 | P2C02S13 | EXT. HIMĀLAYA — MĀTALI'S CHARIOT | 0:45 | LOC_HIMALAYA | ARJ_M MTL_A CR_DEVARATHA | 3.43.1–27 (the chariot comes, tearing the clouds 3.43.2–3; weapons, nāgas, 10,000 bay horses, the banner Vaijayanta 3.43.4–8; Mātali in burnished gold bows 3.43.9–10; "Śakra wishes to see you; mount quickly" 3.43.11; "you will come back with the weapons" 3.43.14; "mount first… when the horses are steady I will mount after" 3.43.15–18; the Gaṅgā bath, japa, tarpaṇa 3.43.20–21; farewell to Mandara 3.43.22–25; he rises like the sun 3.43.26–27. NOT CE: *0188 "like a child in his father's lap") | (chapter end) Rath sooraj ki tarah upar uthta hai (3.43.26–27). |
 
-## P2C03 · अमरावती और हनुमान — भाग २, अध्याय ३ (≈30:45 – 57:00) — 26:15 · 392 clips (121 auto alt-takes)
+## P2C03 · अमरावती और हनुमान — भाग २, अध्याय ३ (≈30:45 – 56:00) — 25:15 · 413 clips (101 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -441,12 +441,17 @@
 | P2C03S28 | EXT. GANDHAMĀDANA, AFTER THE RAIN — DRAUPADĪ FALLS | 0:44 | LOC_GANDHAMADANA | DRP_D NAK_P YUD_P BHM_P SAH_P DHM_A X_BRAHMIN | 3.144.1–21 (she sits down, not used to going on foot 3.144.1; faint, she holds herself up with her arms and falls, trembling like a plantain 3.144.2–4; Nakula catches her 3.144.5; "this dark-eyed daughter of the Pāñcāla king has fallen" 3.144.6; on the king's lap 3.144.9; "what have I done, a fool who longed for the dice!" 3.144.12–14; mantras, cool hands, a wind with water in it 3.144.15–18; a deerskin bed 3.144.19; the twins' calloused hands and her red-soled feet 3.144.20) | "जुए के चाहने वाले मुझ मूर्ख ने यह क्या किया!" |
 | P2C03S29 | EXT. GANDHAMĀDANA — "YOU REMEMBERED ME" | 0:42 | LOC_GANDHAMADANA | YUD_P BHM_P GHT_A DRP_D NAK_P SAH_P X_BRAHMIN | 3.144.22–3.145.5 ("how will Kṛṣṇā walk them?" "I will carry you myself" 3.144.22–23; "my son, who goes through the sky, will carry us all at your word" 3.144.24; as soon as he is remembered he stands there with joined hands 3.144.25; "you remembered me, and at once I have come" 3.144.27; the embrace 3.144.27; "let him carry his mother" 3.145.1; "your unconquered mother is worn out… a low flight, so that you do not hurt her" 3.145.4–5. NOT CE: *0683) | Pita ek baar yaad karta hai, aur gili chattaan par ek vishaal parchhaai. |
 | P2C03S30 | EXT. THE SKY → BADARĪ — A LOW FLIGHT | 0:34 | LOC_GANDHAMADANA LOC_BADARI | GHT_A DRP_D YUD_P BHM_P NAK_P SAH_P DHM_A LMS_A X_RAKSHASA X_BRAHMIN X_RISHI | 3.145.6–43 ("alone I am enough to carry them; how much more today, with companions" 3.145.6; Kṛṣṇā in the midst, others carry the Pāṇḍavas and brāhmaṇas 3.145.7, 9; Lomaśa by the Siddhas' path, a second sun 3.145.8; the lands below, the Uttara Kurus, Kailāsa 3.145.10–15; the great jujube 3.145.17–19; they come down slowly from the shoulders 3.145.22; "without darkness, untouched by the sun's rays… it took grief away" 3.145.24; the sages 3.145.29–33; Kṛṣṇā at play 3.145.43. NOT CE: *0684–*0693) | Doosre sooraj jaise Lomaśa, aur neeche se guzarta Kailāsa. |
-| P2C03S31 | EXT. MOUNTAIN MEADOW — THE LOTUS | 1:00 | LOC_GANDHAMADANA | DRP_D BHM_E | 3.146.1–15 (saugandhika 3.146.8) |  |
-| P2C03S32 | EXT. BANANA GROVE — THE TAIL — ELEVATION #2 | 3:15 | LOC_GANDHAMADANA | BHM_E HAN_A | 3.146.59–68 (Hanumān's look); 3.147.14–22 (the tail) | Duniya ka sabse balwaan purush ek boodhe bandar ki poonch nahi hila paata. |
-| P2C03S33 | EXT. BANANA GROVE — THE FORM | 1:45 | LOC_GANDHAMADANA | HAN_A BHM_E | 3.149–3.150 (promise 3.150.15) | (chapter promise) Yeh vachan Part III mein Arjuna ke rath ke jalne tak nibhaaya jayega. |
-| P2C03S34 | EXT. KUBERA'S LAKE / FOREST — LOTUSES AND A FALSE BRAHMIN | 2:00 | LOC_GANDHAMADANA LOC_FOREST_NIGHT | BHM_E X_YAKSHA_GUARD JTS_A YUD_E NAK_E SAH_E DRP_D | 3.151–3.152; 3.154 | (chapter end) Jo brāhmaṇ unke saath reh raha tha, woh rākṣas nikla. |
+| P2C03S31 | EXT. BADARĪ — A LOTUS ON THE WIND | 0:28 | LOC_BADARI | DRP_D BHM_E YUD_E NAK_E SAH_E LMS_A X_BRAHMIN | 3.146.1–13 (six nights 3.146.1; a north-east wind, by chance, brings a thousand-petalled lotus like the sun 3.146.6; she takes the saugandhika 3.146.8; "this one I will give to Dharmarāja… if I am dear to you, bring many" 3.146.9–11; she goes to the king with it 3.146.12. NOT CE: *0694) | Pehla phool raja ko; aur Bhīma ko ek pahaad chadhne ka kaam. |
+| P2C03S32 | EXT. GANDHAMĀDANA — INTO THE WIND | 0:26 | LOC_GANDHAMADANA LOC_KADALI_GROVE | BHM_E | 3.146.14–58 (facing the wind that brought the flower, the gold-backed bow 3.146.14–15; his father's cool touch 3.146.22; fearless deer 3.146.28; "Arjuna has gone to heaven, and I have come away" 3.146.35–36; plantain trunks thrown about 3.146.44; elephant against elephant, lion against lion 3.146.47; the wet-winged birds and the great lake 3.146.51–54; the conch, the arm-slaps, the mountain full of sound 3.146.55–58. NOT CE: *0695–*0706) | Jis hawa ne phool bheja, woh uske pita hain. |
+| P2C03S33 | EXT. THE GOLDEN PLANTAINS — THE OLD MONKEY | 0:30 | LOC_KADALI_GROVE | HAN_A BHM_E | 3.146.59–81 (asleep, he wakes, yawns, strikes the ground with a tail like Indra's banner 3.146.59–60; the caves give the sound back like a bull 3.146.61; Bhīma finds him on a broad slab 3.146.63–71; the roar; the eyes half open, honey-yellow, in contempt 3.146.72–73; "why have you woken me?… you have not served the old… eat, and turn back" 3.146.74–81. NOT CE: *0707–*0708: he does not recognise Bhīma first and lie down to guard him) | Ek poonch ki thaap, aur poora pahaad jawab deta hai. |
+| P2C03S34 | EXT. THE GOLDEN PLANTAINS — "WHO IS THIS HANUMĀN?" | 0:56 | LOC_KADALI_GROVE | BHM_E HAN_A | 3.147.1–15 ("who are you?… Bhīmasena, son of the Wind" 3.147.2–3; the smile of the Wind's son 3.147.4; "leap over me" 3.147.7; "the supreme Self pervades your body… else I would leap over you as Hanumān the ocean" 3.147.8–9; "who is this Hanumān?" 3.147.10; "my brother!" 3.147.11; a hundred yojanas in one stride 3.147.12; he laughs in his heart 3.147.15. NOT CE: *0721) | Bhīma Hanumān ko Hanumān ke naam se dhamkate hain. |
+| P2C03S35 | EXT. THE GOLDEN PLANTAINS — THE TAIL — ELEVATION #2 | 0:42 | LOC_KADALI_GROVE | BHM_E HAN_A | 3.147.14–22 ("get up… or see my manhood" 3.147.14; "from old age I have no strength… move this tail" 3.147.16; the left hand, smiling, in contempt 3.147.17; both arms 3.147.18; brows up, eyes rolling, the body running with sweat 3.147.19; beside him, face down with shame 3.147.20; "forgive my harsh words… who are you?" 3.147.21–22. NOT CE: *0722–*0725; *0753, "my life-force is in my tail") | Duniya ka sabse balwaan aadmi ek boodhe vānar ki poonch nahi hila paata. |
+| P2C03S36 | EXT. THE GOLDEN PLANTAINS — "AS LONG AS RĀMA'S STORY IS TOLD" | 0:26 | LOC_KADALI_GROVE | HAN_A BHM_E | 3.147.23–41 ("born in Kesarin's field, by the Wind… Hanumān" 3.147.24; Sugrīva, Rāma, the leap, the lady seen, the wife brought back 3.147.25–36; the boon 3.147.37; apsarases and gandharvas sing Rāma's deeds 3.147.39; "that is why I barred your way" 3.147.40; the lake is near 3.147.41. NOT CE: *0726–*0739, Laṅkā burnt, the bridge) | Jab tak Rāmakathā rahegi, tab tak woh jeeyenge. |
+| P2C03S37 | EXT. THE GOLDEN PLANTAINS — THE FORM | 0:46 | LOC_KADALI_GROVE | HAN_A HAN_B BHM_E | 3.148.1–3.149.52 ("the form that leapt the ocean, I wish to see it" 3.148.3; "the time was other then" 3.148.5; the four ages, Kali will soon begin 3.148.10–37; "I will not go" 3.149.1; he grows to the height of the mountain, a second mountain, the tail filling the quarters 3.149.3–5; like the sun, a golden mountain, a burning sky; Bhīma shuts his eyes 3.149.7; "you can see only this much" 3.149.8–9; Rāghava's glory 3.149.19; "do not pluck the flowers by force" 3.149.23. NOT CE: *0740–*0745) | Itna hi dikhega; aur itne mein bhi aankhein band ho jaati hain. |
+| P2C03S38 | EXT. THE GOLDEN PLANTAINS → THE GOLDEN RIVER — "ON VIJAYA'S BANNER" | 0:46 | LOC_KADALI_GROVE LOC_GANDHAMADANA | HAN_A BHM_E | 3.150.1–28 (he draws in his body and embraces him, the weariness goes 3.150.1–2; tears, "tell no one I am here" 3.150.3–4; "I am reminded of Rāghava… I will do it now" 3.150.6–8; "you have done everything already" 3.150.11–12; "I will swell your roar… on Vijaya's banner" 3.150.14–15; he vanishes 3.150.15; Draupadī's words his provisions 3.150.24; the river of golden lotuses at the turn of the day 3.150.25–28. NOT CE: *0746–*0756) | Yeh vachan yuddh tak jaayega: dhvajā par baitha vānar. |
+| P2C03S39 | EXT. KUBERA'S LAKE / FOREST — LOTUSES AND A FALSE BRAHMIN | 2:00 | LOC_GANDHAMADANA LOC_FOREST_NIGHT | BHM_E X_YAKSHA_GUARD JTS_A YUD_E NAK_E SAH_E DRP_D | 3.151–3.152; 3.154 | (chapter end) Jo brāhmaṇ unke saath reh raha tha, woh rākṣas nikla. |
 
-## P2C04 · अजगर, गंधर्व, जयद्रथ — भाग २, अध्याय ४ (≈57:00 – 82:35) — 25:35 · 244 clips (167 auto alt-takes)
+## P2C04 · अजगर, गंधर्व, जयद्रथ — भाग २, अध्याय ४ (≈56:00 – 81:35) — 25:35 · 244 clips (167 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -464,7 +469,7 @@
 | P2C04S12 | EXT. FOREST — FIVE TUFTS | 1:45 | LOC_KAMYAKA | BHM_E JYD_A YUD_E DRP_D ARJ_F | 3.255–3.256.21 (five tufts 3.256.9; "say you are a slave" 3.256.11; release 3.256.16–21) |  |
 | P2C04S13 | EXT. HIMĀLAYA — ŚIVA'S BOON (CHAPTER HOOK) | 1:30 | LOC_HIMALAYA | JYD_C SHV_B | 3.256.25–29 (no "one day" in CE here — the boon is to hold back the Pāṇḍavas, except Arjuna, who is protected by Kṛṣṇa) | (chapter end) Yeh vardaan Part III mein chakravyūha ke dwaar par khulega. |
 
-## P2C05 · कवच और यक्ष — भाग २, अध्याय ५ (≈82:35 – 100:05) — 17:30 · 171 clips (108 auto alt-takes)
+## P2C05 · कवच और यक्ष — भाग २, अध्याय ५ (≈81:35 – 99:05) — 17:30 · 171 clips (108 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -477,7 +482,7 @@
 | P2C05S07 | EXT. CREMATION GROUND OUTSIDE MATSYA — DUSK — THE ŚAMĪ TREE | 1:30 | LOC_SHAMI_CREMATION | YUD_E BHM_E ARJ_E NAK_E SAH_E DRP_D CR_JACKAL | 4.5 |  |
 | P2C05S08 | INT. VIRĀṬA'S COURT — DAYS — THE DISGUISES (MONTAGE) | 2:00 | LOC_VIRATA_COURT LOC_VIRATA_PALACE | YUD_F BHM_F ARJ_G NAK_F SAH_F DRP_E VRT_A SDS_A KCK_A | 4.1–4.13 (Kaṅka's dice 4.6.1; Bṛhannaḍā 4.2.21–24; Sairandhrī 4.8; NOT CE: hymn to Durgā App. I.4, Urvaśī's curse App. I.6) | (chapter end) Rani ka bhai — Kīcaka — Sairandhrī ko dekhta hai. |
 
-## P2C06 · कीचक और बृहन्नला — भाग २, अध्याय ६ (≈100:05 – 130:50) — 30:45 · 304 clips (168 auto alt-takes)
+## P2C06 · कीचक और बृहन्नला — भाग २, अध्याय ६ (≈99:05 – 129:50) — 30:45 · 304 clips (168 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -497,7 +502,7 @@
 | P2C06S14 | INT. VIRĀṬA'S HALL — THE DROP OF BLOOD | 2:15 | LOC_VIRATA_COURT | VRT_A YUD_F DRP_E X_MATSYA_COURT | 4.63 (Kaṅka on dice 4.63.33–35; "see what my son did" 4.63.36; Bṛhannaḍā 4.63.37; Virāṭa's anger 4.63.38–40; Indra and the Maruts 4.63.41–42; the strike 4.63.43–45; the golden vessel 4.63.46–47; the whisper 4.63.52–54) | Dharti par ek boond giri — to Bṛhannaḍā raja ko zinda nahi chhodegi. |
 | P2C06S15 | INT. VIRĀṬA'S HALL — THE THIRD DAY — FIVE MEN ON THE THRONES | 2:00 | LOC_VIRATA_COURT | YUD_G BHM_G ARJ_I NAK_G SAH_G DRP_F VRT_A UTA_A | 4.65–4.67 (bathed, in white, on the kings' seats 4.65.1–3; "why on the throne?" 4.65.5–6; "worthy of Indra's seat" 4.65.7–9; "which is Arjuna?" 4.66.1–2; Arjuna names them 4.66.3–9; "like beings in the womb" 4.66.10; Uttarā as daughter-in-law 4.67.1–6) | (chapter end) Pehchaan — aur ek beti jo bahu banegi. |
 
-## P2C07 · शांतिदूत — भाग २, अध्याय ७ (≈130:50 – 161:35) — 30:45 · 304 clips (181 auto alt-takes)
+## P2C07 · शांतिदूत — भाग २, अध्याय ७ (≈129:50 – 160:35) — 30:45 · 304 clips (181 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -516,7 +521,7 @@
 | P2C07S13 | INT. THE GREAT HALL — THE PLOT AND THE FORM | 3:00 | LOC_HASTINAPURA_COURT | KRS_B DUR_D KRN_D SHK_B DUH_B SYK_A KTV_A DHR_C BHS_C DRO_C VID_B SNJ_A X_KING X_RISHI | 5.128–5.129 (the four conspire 5.128.1–8; Sātyaki reads the signs 5.128.9–12; Kṛṣṇa to Dhṛtarāṣṭra 5.128.24–29; "you think me alone" 5.129.1–3; the laugh and the form 5.129.4–11; the kings shut their eyes 5.129.12; divine sight 5.129.13; drums, flowers, earth and ocean 5.129.14–15; withdrawn 5.129.16; out with Sātyaki and Kṛtavarman 5.129.17) | Unhone socha Kṛṣṇa akele hain. |
 | P2C07S14 | EXT. VIDURA'S HOUSE / CITY GATE — "THE TIME HAS COME" | 1:15 | LOC_VIDURA_HOUSE LOC_HASTINAPURA_ROAD | KUN_D KRS_B KRN_D SYK_A BHS_C | 5.135 (the message again 5.135.9; "protect my sons" 5.135.22; Kṛṣṇa circles her, leaves "with a lion's gait" 5.135.23; dismisses the elders, takes Karṇa onto his chariot 5.135.24) | (chapter end) Kṛṣṇa Karṇa ko apne rath par bitha lete hain — akele. |
 
-## P2C08 · कर्ण — भाग २, अध्याय ८ (≈161:35 – 185:50) — 24:15 · 242 clips (143 auto alt-takes)
+## P2C08 · कर्ण — भाग २, अध्याय ८ (≈160:35 – 184:50) — 24:15 · 242 clips (143 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -701,11 +706,11 @@
 | Item | Count | Minutes |
 |---|---|---|
 | ELM | 4 | 3:25 |
-| FLOW | 242 | 426:39 |
+| FLOW | 243 | 425:55 |
 | SIL | 9 | 0:00 |
 | THEME-FLOW | 17 | 46:00 |
 | TRAILER-FLOW | 7 | 2:45 |
 | TRAILER-SIL | 4 | 0:00 |
 | ElevenLabs SFX defined (of which seamless loops) | 156 (49) | — |
 | Voices defined (VOX) | 138 | — |
-| Dialogue + narration lines | 1969 | 241,267 characters for TTS/STS |
+| Dialogue + narration lines | 1980 | 242,860 characters for TTS/STS |

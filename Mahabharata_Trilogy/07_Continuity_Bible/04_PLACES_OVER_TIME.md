@@ -76,7 +76,7 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 
 ---
 
-## 3. Every place of Films 1A and 1B up to B12
+## 3. Every place of Films 1A and 1B up to B13
 
 | PLACE | STATE | WINDOW (CE) | HOW IT LOOKS NOW | NEVER CHANGES |
 |---|---|---|---|---|
@@ -128,7 +128,8 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 | LOC_ASHVAMEDHA | the hundred sacrifices | 1.106 | gold heaps, day | — |
 | LOC_HIMAVAT_SOUTH | Pāṇḍu's hunting years | 1.106 – 1.110 | sal trunks, mist, sunset at the deer's death | the clearing where the deer fell |
 | LOC_PANDU_ROUTE | the way north | 1.110 | one unbroken move | the hundred peaks at the end |
-| LOC_GANDHAMADANA | passed by Pāṇḍu; the Pāṇḍavas' climb | 1.110 ; 3.140 – 3.176 | first far off; later storm, meadow, plantain grove | the flowering range |
+| LOC_GANDHAMADANA | passed by Pāṇḍu; the Pāṇḍavas' climb | 1.110 ; 3.140 – 3.176 | first far off; later storm, blue-slabbed slopes, the river of golden lotuses | the flowering range |
+| LOC_KADALI_GROVE | the plantain grove of Hanumān | 3.146 – 3.150 | golden, tall as palmyras; some stems broken by Bhīma on the lake side (3.146.44) | seen once; nobody is told that he lives there (3.150.4) |
 | LOC_BADARI | Nara and Nārāyaṇa's hermitage | 3.145 – 3.155 ; 3.174 | the great jujube, soft shadowless light; no hunger, thirst, cold or heat | the same tree and the same light when they come back down (3.174) |
 | LOC_SHATASHRINGA | the years of births | 1.110.45 – 1.115 | huts new, then lived in; one more small bed after each birth [DESIGN] | the ledge above the clouds, three fire-altars |
 | LOC_SHATASHRINGA | the last spring | 1.116 – 1.117 | everything in flower; then the pyre | the same ledge |

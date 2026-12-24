@@ -7,8 +7,8 @@ Source: `01_Cast_and_Look_Bible.md` · generator: `tools/mbx.py census`
 |---|---|---|---|---|
 | Named characters / beings (on screen) | 99 | 82 | 77 | **163** |
 | …of which speaking (own voice ID) | 76 | 57 | 41 | **110** |
-| Looks (age + costume states) | 200 | 134 | 102 | **361** |
-| **Reference sheets to make** (group sheet = 1) | 189 | 126 | 96 | **337** |
+| Looks (age + costume states) | 200 | 135 | 102 | **362** |
+| **Reference sheets to make** (group sheet = 1) | 189 | 127 | 96 | **338** |
 | VFX design boards (no face sheet) | 2 | 2 | 0 | **3** |
 | Extras crowd-type sheets | 33 | 25 | 20 | **48** |
 | Creature / animal / emblem sheets | 23 | 12 | 18 | **37** |
@@ -16,14 +16,14 @@ Source: `01_Cast_and_Look_Bible.md` · generator: `tools/mbx.py census`
 | Tier T2 characters | 36 | 31 | 33 | **52** |
 | Tier T3 characters | 45 | 33 | 26 | **93** |
 
-**Grand total reference images (characters + extras + creatures): 422** (+ 3 VFX design boards).
+**Grand total reference images (characters + extras + creatures): 423** (+ 3 VFX design boards).
 
 ## 2. Production order — sheets that must exist BEFORE each part starts
 
 | Part | New character sheets | Carried over from earlier parts |
 |---|---|---|
 | भाग १ — प्रतिज्ञा और सभा | **189** | 0 |
-| भाग २ — वन और शंख | **96** | 30 |
+| भाग २ — वन और शंख | **97** | 30 |
 | भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | **52** | 44 |
 
 Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supporting (full sheet) · **T3** cameo (single sheet or group sheet).
@@ -134,7 +134,7 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T3 | `CH_VARUNA` | वरुण | `VRN_A` | — |
 | T3 | `CH_DARUKA` | दारुक | `DRK_A` | VOX_U54 |
 
-### भाग २ — वन और शंख — 82 characters · 134 looks · 126 sheets
+### भाग २ — वन और शंख — 82 characters · 135 looks · 127 sheets
 
 | Tier | CHAR | नाम | Looks in this part | Voice |
 |---|---|---|---|---|
@@ -176,7 +176,7 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T2 | `CH_SHIVA` | शिव | `SHV_A` · `SHV_B` | VOX_45 |
 | T2 | `CH_MATALI` | मातलि | `MTL_A` | VOX_46 |
 | T2 | `CH_CHITRASENA` | चित्रसेन (गंधर्व) | `CTS_A` · `CTS_B` | VOX_47 |
-| T2 | `CH_HANUMAN` | हनुमान | `HAN_A` | VOX_49 |
+| T2 | `CH_HANUMAN` | हनुमान | `HAN_A` · `HAN_B` | VOX_49 |
 | T2 | `CH_JAYADRATHA` | जयद्रथ | `JYD_A` · `JYD_C` | VOX_61 |
 | T2 | `CH_DHARMA` | धर्म | `DHA_A` · `DHA_B` | VOX_48 |
 | T2 | `CH_VIRATA` | विराट | `VRT_A` | VOX_62 |
@@ -2228,11 +2228,16 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 ```
 </details>
 
-<details><summary><b>CH_HANUMAN</b> — हनुमान (T2, 1 looks)</summary>
+<details><summary><b>CH_HANUMAN</b> — हनुमान (T2, 2 looks)</summary>
 
 **HAN_A · Vṛddha vānara · age ancient · P2**
 ```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: huge old monkey: lightning-tawny fur, broad shoulders, slender waist, short thick neck, red lips, copper-red tongue and mouth, red ears, mobile brows, rounded sharp fangs, face shining like the moon; tail raised like a banner; lying on a broad stone slab in a banana grove, very old, grey-tawny fur, tail across the path. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: huge old monkey: lightning-tawny fur, broad shoulders, slender waist, short thick neck, red lips, copper-red tongue and mouth, red ears, mobile brows, rounded sharp fangs, face shining like the moon; tail raised like a banner; very old, thin at the waist and heavy at the shoulders; long fur yellow as lightning, dulled with age; short thick neck, red lips, copper-red tongue, red ears, honey-yellow eyes half shut, a long tail with a small bend at the tip. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; human face, gada, crown, cartoon.
+```
+**HAN_B · The form that leapt the ocean · age ancient · P2**
+```text
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: huge old monkey: lightning-tawny fur, broad shoulders, slender waist, short thick neck, red lips, copper-red tongue and mouth, red ears, mobile brows, rounded sharp fangs, face shining like the moon; tail raised like a banner; the same monkey grown to the height of the mountain: a second mountain of golden fur with the sun behind it, copper-red eyes, sharp fangs, knitted brows, the long tail swung round the whole sky; no added glow. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; human face, gada, crown, cartoon.
 ```
 </details>

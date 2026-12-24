@@ -33,6 +33,7 @@ What this file is for: an actor must know, in every scene, what the character ha
 | Karṇa | he will not wash his feet until Arjuna is dead (3.243.15; still kept at 8.46.38) | 1B | never paid | dust on his feet in every later scene until his death |
 | Indra | the fear of Karṇa that sits in Yudhiṣṭhira's mind he will take away when Arjuna is back (3.89.20) | B11, `P2C03S18` | 3.284–3.294: he begs the armour and the earrings (B22) | the same close-up of Yudhiṣṭhira by a small fire |
 | Yudhiṣṭhira | truth is to be guarded, not the kingdom (3.120.26) | B11, `P2C03S22` | tested in the war (Droṇa, Parva 7) | dirt on his face, and Kṛṣṇa beside him |
+| Hanumān | he will swell Bhīma's lion-roar with his own, and cry out from Vijaya's banner (3.150.14–15) | B13, `P2C03S38` | the war (Arjuna's ape banner) | a tail raised like a flagstaff |
 | Arjuna | a secret vow: death to the one who tells him to give Gāṇḍīva away (8.49.9) | WAR SLOT | 8.49 | nobody on screen may say it earlier, even as a joke |
 
 ## 2. Curses and boons
@@ -65,6 +66,7 @@ Before every scene ask: does this face know it yet?
 | how Bhīṣma can be made to fall | Śikhaṇḍin's story: Bhīṣma knows it (5.189–5.193) | — | in 1A and 1B nobody speaks of it | Parvas 5–6 |
 | Śakuni's skill | everybody; the CE calls it deceit in the narrator's own words (2.54.7 and on) | 2.44 | Yudhiṣṭhira knows and still plays | 2.53 |
 | the heart of dice (*akṣa-hṛdaya*) | Bṛhadaśva; from now on **Yudhiṣṭhira** (3.78.17) | 3.78.14–17 | nobody at Hāstinapura or in Virāṭa's house is told on screen | he plays as Kaṅka (4.1, 4.6). From B10 on he is never again a helpless hand at a board |
+| Hanumān lives in the plantain grove | Bhīma, who is told to tell no one (3.150.4) | 3.150 | everybody else | not told later in the CE [check in Parts 2–3] |
 | Virāṭa's guests | the five, Draupadī, Dhaumya | 4.1–4.5 | Virāṭa, Sudeṣṇā, Uttara (until 4.40), the spies | 4.40; 4.64–4.66 |
 
 ## 4. Wounds, scars and lost things

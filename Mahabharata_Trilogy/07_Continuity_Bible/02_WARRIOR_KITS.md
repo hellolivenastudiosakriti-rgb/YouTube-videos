@@ -46,7 +46,8 @@ His kit grows in five steps. Never show a later step early.
 | 4.38.21 | — | his bow | golden elephants on the back, gold grip | war |
 | 4.38.28 | — | arrows | seven hundred, broad, long, all iron, half-moon heads | war |
 | 4.38.55 | — | a great sword | tiger-skin sheath | war |
-| 6.23.15 (WAR SLOT) | — | the conch **Pauṇḍra** | huge, tawny, rough mouth [DESIGN] | war |
+| 3.146.15 | — | a bow with a gold back | with arrows like snakes; used in the forest (B13–B14) | 4.5 |
+| 3.146.55 (B13); 6.23.15 (WAR SLOT) | — | the conch **Pauṇḍra** | huge, tawny, rough mouth [DESIGN]. On Gandhamādana the CE only says "a conch" and gives no name: we show this one [DESIGN], and nobody names it | war |
 
 **Never in his hand:** the mace in Virāṭa's kitchen; there he has a ladle, a spatula and a bare black sword (4.7.1–2). In the dice hall he only LOOKS at an iron bar (2.64.12); the mace is in his hand again on the way out (2.66.13). In the wrestling with Jarāsaṃdha both are bare-handed (2.21.10). He fights Sudharman bare-handed too (2.26.5).
 

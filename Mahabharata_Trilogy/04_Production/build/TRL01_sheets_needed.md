@@ -2,7 +2,7 @@
 
 Har character look ki **pehli approved sheet** ko us character ki baaki sheets mein face-reference banaiye (00_PRODUCTION_WORKFLOW.md niyam 2–3). Ek bhi sheet badli to uske saare clips dobara.
 
-**42 character / group sheets · 8 extras · 3 creatures · 21 location plates**
+**43 character / group sheets · 8 extras · 3 creatures · 21 location plates**
 
 
 ### `SHK_B` — शकुनि (सौबल) · Saubala · 43–75
@@ -306,17 +306,24 @@ Trailer: TRL01S04-01, TRL01S04-02
 Himavat's back below a great peak: a thorny forest, then trees in flower full of birdsong; rivers with many eddies, blue as vaidūrya; swans, kāraṇḍavas, cranes, cuckoos, krauñcas, peacocks; pure, cool, clear water. Indrakīla: an ascetic at the root of a tree. the mountain of white slopes, ridges and caves; bright, many-coloured peaks
 ```
 
-### `HAN_A` — हनुमान · Vṛddha vānara · ancient
+### `HAN_B` — हनुमान · The form that leapt the ocean · ancient
 Trailer: TRL01S04-03
 ```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: huge old monkey: lightning-tawny fur, broad shoulders, slender waist, short thick neck, red lips, copper-red tongue and mouth, red ears, mobile brows, rounded sharp fangs, face shining like the moon; tail raised like a banner; lying on a broad stone slab in a banana grove, very old, grey-tawny fur, tail across the path. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: huge old monkey: lightning-tawny fur, broad shoulders, slender waist, short thick neck, red lips, copper-red tongue and mouth, red ears, mobile brows, rounded sharp fangs, face shining like the moon; tail raised like a banner; the same monkey grown to the height of the mountain: a second mountain of golden fur with the sun behind it, copper-red eyes, sharp fangs, knitted brows, the long tail swung round the whole sky; no added glow. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 
-### `LOC_GANDHAMADANA` — location plate
+### `BHM_E` — भीम (वृकोदर) · Vanavāsī · 40–52
 Trailer: TRL01S04-03
 ```text
-the sill of the Himavat where the Gaṅgā shines in seven streams and a fire always burns; a ridge path; lakes, rivers and thick-shaded trees on the heights, always in flower and fruit; the passes in storm; alpine meadows; a banana grove with a broad stone slab; Kubera's lotus lake
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: giant man with warm sun-browned golden skin, enormously broad shoulders, very thick long arms, barrel chest, thick neck, wide open face with laughing eyes that turn terrifying in rage, broad nose, thick curly hair; heavy rolling gait like a rutting elephant; wild beard and long matted hair, black deerskin and bark. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
+```
+
+### `LOC_KADALI_GROVE` — location plate
+Trailer: TRL01S04-03
+```text
+on the slopes of Gandhamādana, many yojanas of plantains as tall as palmyras, golden, waving over the banks of a very large lake full of lotuses; in the middle one broad stone slab across a narrow path
 ```
 
 ### `DRP_F` — द्रौपदी (कृष्णा, याज्ञसेनी) · Udyoga · ~50

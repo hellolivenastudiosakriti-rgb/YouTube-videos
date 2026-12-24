@@ -1,4 +1,4 @@
-# P2C03 · अमरावती और हनुमान — भाग २, अध्याय ३ (≈30:45 – 57:00)
+# P2C03 · अमरावती और हनुमान — भाग २, अध्याय ३ (≈30:45 – 56:00)
 **Logline:** Mātali ke rath se Arjuna taaron ke beech Amarāvatī pahunchte hain; Indra unhe apne singhaasan par bithaate hain, paanch saal vajra aur Citrasena se nritya-geet. Hāstinapura mein Dhṛtarāṣṭra darte hain, aur Saṃjaya batate hain ki Kṛṣṇa ne Arjuna ka sārathi banna maan liya hai. Kāmyaka mein ṛṣi Bṛhadaśva Yudhiṣṭhira ko raja Nala ki katha sunaate hain, jo jue mein sab haara aur phir jeeta, aur unhe paason ka poora raaz dete hain. Phir Yudhiṣṭhira apna dar bolte hain (Karṇa, yug ke ant ki aag), Lomaśa Indra ka sandesh laate hain, aur bhai chhaal ke upar kavach pehenkar tīrthayātrā par nikalte hain: Vaitaraṇī, Mahendra, Prabhāsa, Kurukṣetra ka dwar. Gandhamādana ke toofan ke baad Draupadī gir padti hai; Bhīma ka raakshas beta Ghaṭotkaca use kandhe par uthakar Badarī le jaata hai. Wahan Bhīma ek boodhe bandar ki poonch nahi utha paata.
 **Chapter hook (end):** Hanumān ka vachan — *"main Arjuna ki dhvaja par baithunga"* — aur ek rākṣas jo brāhmaṇ bankar aaya tha.
 
@@ -729,75 +729,201 @@
 
 ---
 
-## P2C03S31 · EXT. MOUNTAIN MEADOW — THE LOTUS · ⏱ 1:00
-- **LOC:** LOC_GANDHAMADANA (day)
-- **CAST:** DRP_D, BHM_E
-- **CE:** 3.146.1–15 (saugandhika 3.146.8)
+## P2C03S31 · EXT. BADARĪ — A LOTUS ON THE WIND · ⏱ 0:28
+- **LOC:** LOC_BADARI (day)
+- **CAST:** DRP_D, BHM_E, YUD_E, NAK_E, SAH_E, LMS_A, X_BRAHMIN
+- **CE:** 3.146.1–13 (six nights 3.146.1; a north-east wind, by chance, brings a thousand-petalled lotus like the sun 3.146.6; she takes the saugandhika 3.146.8; "this one I will give to Dharmarāja… if I am dear to you, bring many" 3.146.9–11; she goes to the king with it 3.146.12. NOT CE: *0694)
+- **HOOK:** Pehla phool raja ko; aur Bhīma ko ek pahaad chadhne ka kaam.
 - **MUSIC:** MUS_P2C03_G
+- **SFX:** —
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | T2V | — | macro | a thousand-petalled saugandhika lotus drifts on the wind | — | wind chime-like rustle |
-| 02 | 8 | F2V | DRP_D | MCU, it lands at her feet; she lifts it, delighted | — | L01 | — |
-| 03 | 6 | ING | BHM_E | wide | Bhīma is already gone, crashing up the mountain | — | — |
+| 01 | 4 | T2V | YUD_E, NAK_E, SAH_E, LMS_A, X_BRAHMIN, DRP_D | wide, shadowless soft light: a still lake of lotuses, trees bent with fruit; for once nobody is walking | (3.146.1–5) | — | cuckoos, soft wind |
+| 02 | 3 | T2V | — | macro, slow: one lotus turning over in the air, a thousand petals, bright as a small sun; it settles on the grass | (3.146.6–7) | — | a rustle like silk |
+| 03 | 2 | F2V | DRP_D | she lifts it in both hands; [BRIDGE] a child's wonder on the sun-darkened face | (3.146.7–8) | — | — |
+| 04 | 8×2 | F2V | DRP_D, BHM_E | MCU over Bhīma's shoulder; the flower is between them; on the second half she looks straight at him | (3.146.9–11) | L01 | — |
+| 05 | 3 | F2V | DRP_D, YUD_E, BHM_E | she goes to the king with the flower; in the foreground Bhīma watches her go, and turns | (3.146.12–13) | — | — |
 
 **DIALOGUE**
-- L01 · DRP_D · VOX_12 · [delighted] देखो, भीम — कितना सुंदर! ऐसे और बहुत से ला सको… तो काम्यक में हमारे आश्रम ले चलें। {CE 3.146.8–10}
+- L01 · DRP_D · VOX_12 · [delighted, like a girl] देखो भीम, यह दिव्य, सुंदर, अनुपम फूल: सुगंध और रूप से भरा, मेरे मन का आनंद। इसे तो मैं धर्मराज को दूँगी।… यदि मैं तुम्हें प्रिय हूँ, पार्थ, तो ऐसे बहुत-से ले आओ; मैं इन्हें काम्यक के आश्रम ले जाना चाहती हूँ। {CE 3.146.9, 10ab, 11}
 
 ---
 
-## P2C03S32 · EXT. BANANA GROVE — THE TAIL — ELEVATION #2 · ⏱ 3:15
-- **LOC:** LOC_GANDHAMADANA (day — banana grove, broad stone slab)
-- **CAST:** BHM_E, HAN_A
-- **CE:** 3.146.59–68 (Hanumān's look); 3.147.14–22 (the tail)
-- **HOOK:** Duniya ka sabse balwaan purush ek boodhe bandar ki poonch nahi hila paata.
-- **MUSIC:** MUS_P2C03_H (THM_BHIMA swagger draining into awe)
+## P2C03S32 · EXT. GANDHAMĀDANA — INTO THE WIND · ⏱ 0:26
+- **LOC:** LOC_GANDHAMADANA (slopes, day), LOC_KADALI_GROVE (the lake)
+- **CAST:** BHM_E
+- **CE:** 3.146.14–58 (facing the wind that brought the flower, the gold-backed bow 3.146.14–15; his father's cool touch 3.146.22; fearless deer 3.146.28; "Arjuna has gone to heaven, and I have come away" 3.146.35–36; plantain trunks thrown about 3.146.44; elephant against elephant, lion against lion 3.146.47; the wet-winged birds and the great lake 3.146.51–54; the conch, the arm-slaps, the mountain full of sound 3.146.55–58. NOT CE: *0695–*0706)
+- **HOOK:** Jis hawa ne phool bheja, woh uske pita hain.
+- **MUSIC:** THM_BHIMA
+- **SFX:** SFX_CONCH_PAUNDRA
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | F2V | BHM_E | he shuts his eyes and turns his face into the wind, as into a hand; the gold-backed bow on his shoulder | (3.146.14–22) | — | wind |
+| 02 | 7×2 | T2V | BHM_E | tracking, two long moves: blue slabs, clouds hung on the peak like wings, waterfalls like strings of pearls; deer with grass in their mouths stand and look | (3.146.23–36) | L01 | — |
+| 03 | 4 | ING | BHM_E | plantain trunks tall as palmyras fly end over end; lions and tigers rush out of the green, meet him, and run | (3.146.37–48) | — | roars, then paws running away |
+| 04 | 2 | T2V | BHM_E | a thousand wet-winged birds go up; under them a great lake fanned by golden plantains, and he in it, playing like an elephant | (3.146.49–54) | — | wings |
+| 05 | 3 | F2V | BHM_E | low angle: he blows a huge tawny conch with his whole body and slaps his arms; every cave answers | (3.146.55–58) | — | SFX_CONCH_PAUNDRA |
+
+**DIALOGUE**
+- L01 · BHM_E (V.O.) · VOX_06 · [a thought, on the move] अर्जुन स्वर्ग गए हैं, और मैं फूलों के लिए चला आया। अब आर्य युधिष्ठिर क्या करेंगे? स्नेह से, और वन पर अविश्वास के कारण, वे नकुल और सहदेव को भी निश्चय ही नहीं भेजेंगे। {CE 3.146.35–36}
+
+---
+
+## P2C03S33 · EXT. THE GOLDEN PLANTAINS — THE OLD MONKEY · ⏱ 0:30
+- **LOC:** LOC_KADALI_GROVE (day)
+- **CAST:** HAN_A, BHM_E
+- **CE:** 3.146.59–81 (asleep, he wakes, yawns, strikes the ground with a tail like Indra's banner 3.146.59–60; the caves give the sound back like a bull 3.146.61; Bhīma finds him on a broad slab 3.146.63–71; the roar; the eyes half open, honey-yellow, in contempt 3.146.72–73; "why have you woken me?… you have not served the old… eat, and turn back" 3.146.74–81. NOT CE: *0707–*0708: he does not recognise Bhīma first and lie down to guard him)
+- **HOOK:** Ek poonch ki thaap, aur poora pahaad jawab deta hai.
+- **MUSIC:** — (THM_BHIMA cut dead by the tail)
 - **SFX:** SFX_TAIL_THUMP
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8×2 | ING | BHM_E | tracking — he crashes through the forest, roaring to scare beasts | — | — | roars |
-| 02 | 8 | ING | HAN_A | wide — on a broad stone slab in a banana grove an old monkey lies half-asleep, tail across the path | he slaps his tail on the ground like thunder | — | SFX_TAIL_THUMP |
-| 03 | 8×3 | F2V | BHM_E, HAN_A | alternating MCUs | the exchange | L01–L04 | — |
-| 04 | 8 | F2V | BHM_E | MCU — a contemptuous smile; left hand on the tail | it doesn't move | — | — |
-| 05 | 8 | F2V | BHM_E | 120 fps — both hands; veins; the ground cracking; brows raised, eyes rolling, sweat flying | it doesn't move | — | strain |
-| 06 | 8 | F2V | BHM_E | MCU — he stands aside, ashamed, face down; then folds his hands | — | L05 | silence |
-| 07 | 8 | F2V | HAN_A | CU — red lips, copper mouth, moon-bright face | — | L06 | — |
+| 01 | 3 | T2V | HAN_A | among golden stems something huge yawns; a tail rises like a flagstaff, and comes down | (3.146.59–60) | — | SFX_TAIL_THUMP |
+| 02 | 2 | T2V | — | the sound rolls out of cave after cave along the slope | (3.146.61–62) | — | the echo, like a bull |
+| 03 | 3 | F2V | BHM_E | his hair stands on end; he pushes through the golden stems, looking for it | (3.146.63–64) | — | — |
+| 04 | 3 | F2V | HAN_A | on a broad slab, hard to look at, yellow as lightning: red lips, red ears, brows that move, the tail curved over him like a banner | (3.146.64–71) | — | silence |
+| 05 | 3 | ING | BHM_E, HAN_A | Bhīma roars in his face; birds leave the trees; one honey-yellow eye opens, only a slit | (3.146.72–74) | — | a lion-roar, then nothing |
+| 06 | 8×2 | F2V | HAN_A | CU, not lifting his head from his arms; he smiles | (3.146.74–81) | L01 | — |
 
 **DIALOGUE**
-- L01 · BHM_E · VOX_06 · [loud, impatient] हटो! नहीं तो तुम्हें और इस पर्वत को ऐसे लाँघ जाऊँगा, जैसे हनुमान ने सागर लाँघा था! {CE 3.147.9}
-- L02 · BHM_E · VOX_06 · उठो, रास्ता दो — या आज मेरा पौरुष देखो! मेरी बात न मानी, तो यमलोक पहुँचा दूँगा। {CE 3.147.14}
-- L03 · HAN_A · VOX_49 · [sleepy, amused] प्रसन्न रहो, निष्पाप… बुढ़ापे से उठने की शक्ति नहीं रही। {CE 3.147.16}
-- L04 · HAN_A · VOX_49 · [a gleam] दया करके — मेरी पूँछ ही हटा दो, और चले जाओ। {CE 3.147.16}
-- L05 · BHM_E · VOX_06 · [humbled] प्रसन्न होइए, कपिश्रेष्ठ — मेरे कठोर वचन क्षमा कीजिए। आप सिद्ध हैं, देवता हैं, गंधर्व हैं या गुह्यक? कौन हैं आप, जो वानर का रूप धरे हैं? {CE 3.147.21–22}
-- L06 · HAN_A · VOX_49 · [warm] मैं वायु का पुत्र हूँ — हनुमान। तुम्हारा बड़ा भाई। {CE 3.147.23–3.148}
+- L01 · HAN_A · VOX_49 · [gravelly, half asleep, amused] मैं बीमार हूँ, सुख से सोया था; तुमने मुझे क्यों जगाया?… तुम धर्म नहीं जानते; तुमने बूढ़ों की सेवा नहीं की।… ये अमृत जैसे मूल और फल खाओ, और लौट जाओ, यदि मेरी बात मानने योग्य हो। {CE 3.146.74cd, 77ab, 81}
 
 ---
 
-## P2C03S33 · EXT. BANANA GROVE — THE FORM · ⏱ 1:45
-- **LOC:** LOC_GANDHAMADANA (day)
+## P2C03S34 · EXT. THE GOLDEN PLANTAINS — "WHO IS THIS HANUMĀN?" · ⏱ 0:56
+- **LOC:** LOC_KADALI_GROVE (day)
+- **CAST:** BHM_E, HAN_A
+- **CE:** 3.147.1–15 ("who are you?… Bhīmasena, son of the Wind" 3.147.2–3; the smile of the Wind's son 3.147.4; "leap over me" 3.147.7; "the supreme Self pervades your body… else I would leap over you as Hanumān the ocean" 3.147.8–9; "who is this Hanumān?" 3.147.10; "my brother!" 3.147.11; a hundred yojanas in one stride 3.147.12; he laughs in his heart 3.147.15. NOT CE: *0721)
+- **HOOK:** Bhīma Hanumān ko Hanumān ke naam se dhamkate hain.
+- **MUSIC:** MUS_P2C03_H
+- **SFX:** —
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 5×2 | F2V | BHM_E | MCU from the slab's height; polite in the first half, chest out in the second | (3.147.1–3) | L01 | — |
+| 02 | 4 | F2V | HAN_A, BHM_E | he smiles; [BRIDGE] at the name his eyes open fully for a moment; Bhīma is looking at the path | (3.147.4–6) | — | a breath of wind on both |
+| 03 | 8 | F2V | HAN_A | CU, a feeble hand on his own back | (3.147.7) | L02 | — |
+| 04 | 6×2 | F2V | BHM_E | MS: he has lifted one foot to step over, and puts it down again; he means every word | (3.147.8–9) | L03 | — |
+| 05 | 3 | F2V | HAN_A | [BRIDGE] the mouth goes hard, like someone holding back a laugh | (3.147.9–10) | — | — |
+| 06 | 5 | F2V | HAN_A | CU, wide innocent eyes | (3.147.10) | L04 | — |
+| 07 | 7 | F2V | BHM_E | MCU, his whole face lit up, a boy talking of his elder brother | (3.147.11) | L05 | — |
+| 08 | 4 | F2V | BHM_E, HAN_A | he shows with one sweep of the arm: a hundred yojanas, one stride; then a fist; the monkey's shoulders shake without a sound | (3.147.12–15) | — | — |
+| 09 | 3 | T2V | BHM_E, HAN_A | wide: a giant shouting at an old monkey; the tail lies right across the path | (3.147.15) | — | — |
+
+**DIALOGUE**
+- L01 · BHM_E · VOX_06 · [polite, proud] आप कौन हैं, और किस कारण वानर का शरीर लिए हैं?… कुंती के गर्भ से जन्मा, पांडव, वायु का पुत्र: मैं भीमसेन हूँ। {CE 3.147.2ab, 3b–d}
+- L02 · HAN_A · VOX_49 · [feeble, almost too feeble] मुझमें उठने की शक्ति नहीं; मैं रोग से पीड़ित हूँ। यदि जाना ही है, तो मुझे लाँघ जाओ। {CE 3.147.7}
+- L03 · BHM_E · VOX_06 · [firm, meaning it] निर्गुण परमात्मा तुम्हारी देह में व्याप्त है;… मैं उसे नहीं लाँघता। यदि शास्त्रों से उसे न जानता, तो तुम्हें और इस पर्वत को भी लाँघ जाता, जैसे हनुमान ने सागर को। {CE 3.147.8–9}
+- L04 · HAN_A · VOX_49 · [all innocence] यह हनुमान कौन है, जिसने सागर लाँघा?… बता सको, तो बताओ। {CE 3.147.10}
+- L05 · BHM_E · VOX_06 · [lighting up, like a boy] मेरे भाई हैं!… बुद्धि, सत्त्व और बल से भरे; रामायण में अति विख्यात, वीर, वानरों में श्रेष्ठ। {CE 3.147.11}
+
+---
+
+## P2C03S35 · EXT. THE GOLDEN PLANTAINS — THE TAIL — ELEVATION #2 · ⏱ 0:42
+- **LOC:** LOC_KADALI_GROVE (day)
+- **CAST:** BHM_E, HAN_A
+- **CE:** 3.147.14–22 ("get up… or see my manhood" 3.147.14; "from old age I have no strength… move this tail" 3.147.16; the left hand, smiling, in contempt 3.147.17; both arms 3.147.18; brows up, eyes rolling, the body running with sweat 3.147.19; beside him, face down with shame 3.147.20; "forgive my harsh words… who are you?" 3.147.21–22. NOT CE: *0722–*0725; *0753, "my life-force is in my tail")
+- **HOOK:** Duniya ka sabse balwaan aadmi ek boodhe vānar ki poonch nahi hila paata.
+- **MUSIC:** MUS_P2C03_H
+- **SFX:** —
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | F2V | BHM_E | MCU, leaning over him | (3.147.14) | L01 | — |
+| 02 | 8 | F2V | HAN_A | CU, sweet and tired; two fingers point to the tail | (3.147.16) | L02 | — |
+| 03 | 4 | F2V | BHM_E | a smile, not even looking; the left hand closes on the tail; it does not move; the smile stays a moment too long | (3.147.17) | — | the music stumbles |
+| 04 | 6 | F2V | BHM_E | very slow: both arms under the tail's high curve; brows up, eyes rolling, sweat running; his feet go into the ground | (3.147.18–19) | — | a strained breath |
+| 05 | 2 | T2V | — | [DESIGN] ECU: one blade of grass under the tail; it does not even tremble | (3.147.19) | — | — |
+| 06 | 5 | F2V | BHM_E, HAN_A | he stands beside the monkey with his head down; [BRIDGE] nothing in the whole forest makes a sound | (3.147.20) | — | total silence |
+| 07 | 3 | F2V | BHM_E | the great body goes down in a bow; the palms join | (3.147.21) | — | — |
+| 08 | 5×2 | F2V | BHM_E | MCU, low, looking up for the first time | (3.147.21–22) | L03 | — |
+
+**DIALOGUE**
+- L01 · BHM_E · VOX_06 · [at the end of his patience] उठो, मुझे मार्ग दो, या आज मेरा पौरुष देखो। {CE 3.147.14ab}
+- L02 · HAN_A · VOX_49 · [old, sweet, tired] प्रसन्न होओ, निष्पाप; बुढ़ापे से मुझमें उठने की शक्ति नहीं है। मुझ पर दया करके यह पूँछ हटाओ, और चले जाओ। {CE 3.147.16}
+- L03 · BHM_E · VOX_06 · [out of breath, humbled] प्रसन्न होइए, कपिश्रेष्ठ; मेरे दुर्वचन क्षमा कीजिए। आप सिद्ध हैं, देवता हैं, गंधर्व हैं, या गुह्यक?… वानर का रूप धरे आप कौन हैं? {CE 3.147.21cd–22}
+
+---
+
+## P2C03S36 · EXT. THE GOLDEN PLANTAINS — "AS LONG AS RĀMA'S STORY IS TOLD" · ⏱ 0:26
+- **LOC:** LOC_KADALI_GROVE (day)
 - **CAST:** HAN_A, BHM_E
-- **CE:** 3.149–3.150 (promise 3.150.15)
-- **HOOK:** (chapter promise) Yeh vachan Part III mein Arjuna ke rath ke jalne tak nibhaaya jayega.
-- **MUSIC:** MUS_P2C03_I (THM_KALA swell, then tender)
+- **CE:** 3.147.23–41 ("born in Kesarin's field, by the Wind… Hanumān" 3.147.24; Sugrīva, Rāma, the leap, the lady seen, the wife brought back 3.147.25–36; the boon 3.147.37; apsarases and gandharvas sing Rāma's deeds 3.147.39; "that is why I barred your way" 3.147.40; the lake is near 3.147.41. NOT CE: *0726–*0739, Laṅkā burnt, the bridge)
+- **HOOK:** Jab tak Rāmakathā rahegi, tab tak woh jeeyenge.
+- **MUSIC:** MUS_P2C03_M
+- **SFX:** —
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 8 | F2V | HAN_A, BHM_E | the monkey has sat up; two-shot; on the name, Bhīma's bent head comes up slowly | (3.147.23–24) | L01 | — |
+| 02 | 5 | F2V | HAN_A | [BRIDGE] his finger draws one long line across the wet stone: a sea; at its far end he lets a single petal lie | (3.147.25–36) | — | water dripping |
+| 03 | 5×2 | F2V | HAN_A | CU, moving in; the honey-yellow eyes are looking at someone who is not there | (3.147.37) | L02 | — |
+| 04 | 3 | T2V | HAN_A, BHM_E | [DESIGN] from very far a wordless song; both turn their heads to it; gold leaves move | (3.147.38–41) | — | the far song |
+
+**DIALOGUE**
+- L01 · HAN_A · VOX_49 · [plain, warm] कमल-दल जैसी आँखों वाले, मैं केसरी के क्षेत्र में, जगत के प्राण वायु से जन्मा, हनुमान नाम का वानर हूँ। {CE 3.147.24}
+- L02 · HAN_A · VOX_49 · [quiet, the happiest memory he has] जब राम प्रतिष्ठित हुए, तब मैंने उस वीर से माँगा: 'जब तक लोकों में रामकथा रहे, तब तक मैं जीऊँ।' और उन्होंने कहा: 'ऐसा ही हो।' {CE 3.147.37}
+
+---
+
+## P2C03S37 · EXT. THE GOLDEN PLANTAINS — THE FORM · ⏱ 0:46
+- **LOC:** LOC_KADALI_GROVE (day)
+- **CAST:** HAN_A, HAN_B, BHM_E
+- **CE:** 3.148.1–3.149.52 ("the form that leapt the ocean, I wish to see it" 3.148.3; "the time was other then" 3.148.5; the four ages, Kali will soon begin 3.148.10–37; "I will not go" 3.149.1; he grows to the height of the mountain, a second mountain, the tail filling the quarters 3.149.3–5; like the sun, a golden mountain, a burning sky; Bhīma shuts his eyes 3.149.7; "you can see only this much" 3.149.8–9; Rāghava's glory 3.149.19; "do not pluck the flowers by force" 3.149.23. NOT CE: *0740–*0745)
+- **HOOK:** Itna hi dikhega; aur itne mein bhi aankhein band ho jaati hain.
+- **MUSIC:** MUS_P2C03_I
 - **SFX:** SFX_EARTH_TREMOR
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | F2V | BHM_E | MCU | — | L01 | — |
-| 02 | 8×2 | T2V | HAN_A | forced perspective and a cloud shadow sweeping the valley — the form that leapt the ocean; no glowing CGI | Hanumān grows until his shadow covers the valley | — | SFX_EARTH_TREMOR |
-| 03 | 6 | F2V | BHM_E | CU | Bhīma shuts his eyes | — | — |
-| 04 | 8 | ING | HAN_A, BHM_E | MS | Hanumān shrinks back and embraces him | — | — |
-| 05 | 8×2 | F2V | HAN_A | MCU | the promise | L02–L03 | MUS swell |
+| 01 | 2 | F2V | BHM_E, HAN_A | he touches his brother's feet; [BRIDGE] the giant has the face of a younger brother | (3.148.1–2) | — | — |
+| 02 | 6 | F2V | BHM_E | MCU, looking up from below | (3.148.3) | L01 | — |
+| 03 | 8 | F2V | HAN_A | CU, smiling; the smile goes at the end | (3.148.4–5) | L02 | — |
+| 04 | 3 | F2V | HAN_A, BHM_E | he tells the ages on four fingers and folds them one by one until one is left; [BRIDGE] a golden leaf falls | (3.148.6–39) | — | — |
+| 05 | 5 | F2V | BHM_E | MCU, he has sat down on the path | (3.149.1) | L03 | — |
+| 06 | 6 | T2V | HAN_B, BHM_E | [DESIGN] forced perspective and real backlight, no added glow: over the plantains, over the forest, to the height of the peak; the cloud shadow sweeping the valley; the tail swings round the sky | (3.149.2–5) | — | SFX_EARTH_TREMOR |
+| 07 | 2 | F2V | BHM_E | gold light on his face; he laughs, and has to shut his eyes | (3.149.6–7) | — | — |
+| 08 | 8 | F2V | HAN_B, BHM_E | extreme low angle past the tiny man: copper eyes among clouds | (3.149.8–9) | L04 | the voice comes from the whole sky |
+| 09 | 6 | F2V | HAN_B, BHM_E | the same height, the voice now soft; Bhīma, hands joined, listens with his eyes still shut | (3.149.10–52) | L05 | — |
 
 **DIALOGUE**
-- L01 · BHM_E · VOX_06 · [in awe] समुद्र लाँघते समय आपका जो रूप था — वह देखना चाहता हूँ। {CE 3.149.1–4}
-- L02 · HAN_A · VOX_49 · [enormous resonance, then gentle] जब तुम युद्ध में सिंहनाद करोगे, वीर — मैं अपनी गर्जना से उसे और भयंकर कर दूँगा। {CE 3.150.13–14}
-- L03 · HAN_A · VOX_49 · विजय की ध्वजा पर बैठकर मैं ऐसे भयानक नाद छोड़ूँगा, जो शत्रुओं के प्राण हर लेंगे। {CE 3.150.15}
+- L01 · BHM_E · VOX_06 · [shy, eager] …सागर लाँघते समय आपका जो अनुपम रूप था, वीर, मैं उसे देखना चाहता हूँ। {CE 3.148.3}
+- L02 · HAN_A · VOX_49 · [kind, a door closing] वह रूप न तुम देख सकते हो, न कोई और। तब काल की अवस्था और थी; अब वह नहीं है। {CE 3.148.5}
+- L03 · BHM_E · VOX_06 · [stubborn, a younger brother] आपका पहले का रूप देखे बिना मैं किसी तरह नहीं जाऊँगा।… {CE 3.149.1ab}
+- L04 · HAN_B · VOX_49 · [from the height of the mountain, deep and loving] मेरा रूप तुम यहाँ इतना ही देख सकते हो, निष्पाप। मैं इससे भी अधिक बढ़ता हूँ, जितना मेरा मन चाहे।… {CE 3.149.8c–9b}
+- L05 · HAN_B · VOX_49 · [from above, slow] फूल स्वयं बलपूर्वक न तोड़ना; देवता मान्य हैं, मनुष्य के लिए विशेष रूप से। {CE 3.149.23}
 
 ---
 
-## P2C03S34 · EXT. KUBERA'S LAKE / FOREST — LOTUSES AND A FALSE BRAHMIN · ⏱ 2:00
+## P2C03S38 · EXT. THE GOLDEN PLANTAINS → THE GOLDEN RIVER — "ON VIJAYA'S BANNER" · ⏱ 0:46
+- **LOC:** LOC_KADALI_GROVE (day), LOC_GANDHAMADANA (the river, dusk)
+- **CAST:** HAN_A, BHM_E
+- **CE:** 3.150.1–28 (he draws in his body and embraces him, the weariness goes 3.150.1–2; tears, "tell no one I am here" 3.150.3–4; "I am reminded of Rāghava… I will do it now" 3.150.6–8; "you have done everything already" 3.150.11–12; "I will swell your roar… on Vijaya's banner" 3.150.14–15; he vanishes 3.150.15; Draupadī's words his provisions 3.150.24; the river of golden lotuses at the turn of the day 3.150.25–28. NOT CE: *0746–*0756)
+- **HOOK:** Yeh vachan yuddh tak jaayega: dhvajā par baitha vānar.
+- **MUSIC:** MUS_P2C03_I, THM_DRAUPADI
+- **SFX:** —
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | ING | HAN_A, BHM_E | the shadow runs back up the valley like a tide; and the old monkey has both arms round him; Bhīma's shoulders come down | (3.150.1–5) | — | the music turns tender |
+| 02 | 5×2 | F2V | HAN_A, BHM_E | CU over Bhīma's shoulder, still holding him: wet eyes; on the second half he says it as if offering to fetch water | (3.150.6–10) | L01 | — |
+| 03 | 7 | F2V | BHM_E | MCU, laughing, his hands joined | (3.150.10–13) | L02 | — |
+| 04 | 8×2 | F2V | HAN_A | MCU; the first half close to the ear; on the second he straightens, the tail rises behind him like a flagstaff in the wind; caption **विजय: अर्जुन** | (3.150.14–15) | L03 | the last word echoes in the caves |
+| 05 | 2 | T2V | — | the slab; only sunlight on it | (3.150.15) | — | one leaf |
+| 06 | 3 | F2V | BHM_E | he goes, faster; branches sway toward him like open hands | (3.150.16–24) | — | wind |
+| 07 | 4 | T2V | BHM_E | dusk: a wide river of golden lotuses laid on the mountain like a garland; his small dark shape stops | (3.150.25–28) | — | one phrase of THM_DRAUPADI |
+
+**DIALOGUE**
+- L01 · HAN_A · VOX_49 · [the throat full of tears; then a sudden, terrible lightness] मेरी आँखें भी सफल हुईं; मुझे राघव का स्मरण हो आया।… यदि मुझे हस्तिनापुर जाकर उन क्षुद्र धृतराष्ट्र-पुत्रों को मारना हो, तो मैं यह अभी कर दूँ। {CE 3.150.6ab, 8}
+- L02 · BHM_E · VOX_06 · [joyful, shaking his head] वानरश्रेष्ठ, आपने मेरे लिए सब कर ही दिया।… आपके ही तेज से हम सब शत्रुओं को जीतेंगे। {CE 3.150.11ab, 12cd}
+- L03 · HAN_A · VOX_49 · [low, then enormous] बाणों और शक्तियों से भरी शत्रु-सेना में घुसकर जब तुम सिंहनाद करोगे, वीर, तब मैं अपने नाद से तुम्हारा नाद बढ़ाऊँगा। और विजय की ध्वजा पर बैठकर ऐसे दारुण नाद करूँगा, जो तुम्हारे शत्रुओं के प्राण हर लेंगे। {CE 3.150.14–15}
+
+---
+
+## P2C03S39 · EXT. KUBERA'S LAKE / FOREST — LOTUSES AND A FALSE BRAHMIN · ⏱ 2:00
 - **LOC:** LOC_GANDHAMADANA (Kubera's lotus lake), LOC_FOREST_NIGHT (day)
 - **CAST:** BHM_E, X_YAKSHA_GUARD, JTS_A, YUD_E, NAK_E, SAH_E, DRP_D
 - **CE:** 3.151–3.152; 3.154
@@ -821,4 +947,5 @@
 * **Nala (S06–S15):** saari lines CE ki (3.49–3.79, B10 screenplay). Hans shaapit gandharva nahi (*0212); Kali ka roop-varnan nahi (App. I No. 9); Puṣkara ke prastaav par Nala chup rehta hai (3.58.4; *0243 nahi); Karkoṭaka ka shaap "ek brahmarṣi" ka, Nārada ka nahi (3.63.5). "Mujhe phir jue ke liye bulaya jaayega" Yudhiṣṭhira khud nahi kehte (*0203–*0204); Bṛhadaśva us dar ka naam lete hain (3.78.14).
 * **Tīrthayātrā (S16–S23):** saari lines CE ki (3.80–3.139, B11 screenplay). Vedi par chadhkar "samudra paar karna" nahi (*0561), "kuśa ki nok" nahi (*0563); Rāma Jāmadagnya ek shabd nahi bolte (3.117.16–18), aur Rāma Dāśarathi se unki pariksha nahi (App. I No. 14). Indra ke sandesh mein Karṇa ki stuti nahi (*0468). Arjuna Kurukṣetra ke dwar par dikhaya nahi jaata (3.129.19). Nakshe par sirf CE ke naam.
 * **Gandhamādana (S24–S30):** toofan mein bijli aur garaj nahi (*0682). "Saikdon raakshas sabko uthayenge" (*0684) aur "main dheere-dheere jaunga" (*0685) nahi. Naraka ki haddiyon ka pahaad aur Varāha nahi (App. I No. 16). Draupadī kandhe par hai, peeth par nahi (3.145.5).
+* **Hanumān (S31–S38):** woh Bhīma ko pehle se pehchaan kar raaste mein nahi lete (*0708); par "isliye maine tumhara maarg roka" CE hai (3.147.40). "Praan-shakti poonch mein" nahi (*0753). Laṅkā ka jalna aur setu yahan nahi (*0733–*0735). Seekh aur "phool balpoorvak na todna" bade roop se hi aate hain (sharir 3.150.1 mein samatta hai). Uske roop par koi jodi hui chamak nahi: asli suraj peeche.
 * Urvaśī ka prem-prastav aur shaap (App. I.6) — Bṛhannaḍā ka kaaran **Citrasena ki seekh + Yudhiṣṭhira ka vachan-vyavastha**, shaap nahi · Hanumān ka "gadā", mukut, insaan jaisa chehra nahi · Hanumān ka vikaraal roop CGI chamak se nahi — forced perspective + baadal ki chhaaya.
