@@ -219,6 +219,12 @@ One event, two tellings. **The first telling we film is the master.** The second
 | Sārasvata teaches the lost Vedas | 3.83.43–45 (series S18.51) | 9.50.34–50 | the twelve years' famine, the river who feeds him, sixty thousand pupils older than he |
 | "Even the dust of Kurukṣetra" | 3.81.174 (series S18.33) | 9.52.17–18 | Indra sang it; King Kuru and his plough (9.52.4–16) |
 | Bhīṣma at Gaṅgādvāra | 3.80.12–28 (series S18.2–4) | 13.83.11–26 | his father's arm rises from the grass; the same ghāṭ and hut |
+| Agastya eats Vātāpi | 3.97.5–7 (series S19.14) | 3.287.17; 12.139.67 | an empty golden dish; Kuntibhoja warns Kuntī with it, hungry Viśvāmitra excuses himself with it |
+| Lopāmudrā in bark | 3.95.9–12 (series S19.8–9) | 4.20.11 (film B29) | the same threshold, the ornaments on the floor |
+| Dadhīca's bones | 3.98.20–24 (series S19.22–23) | 9.50.26–33 | the same white cloth; many weapons, not one |
+| Indra hides in a lake | 3.99.15 (series S19.26) | 5.10.42–43; 5.14; 12.329.28 | two eyes above the water; then the lotus stalk; then Nahuṣa |
+| Sagara gives up Asamañjas | 3.106.10–16 (series S19.54) | 12.57.8–9 | the toy cart on the river; Bhīṣma tells it to Yudhiṣṭhira as the law of kings |
+| Bhagīratha and the Gaṅgā | 3.107–3.108 (series S19.61–66) | 12.29.56–62; 13.27.79 | the small lamp set on the water |
 
 ## 5. Before you shoot a return to an old place: the list
 

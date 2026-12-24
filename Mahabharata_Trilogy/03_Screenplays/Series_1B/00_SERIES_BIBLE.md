@@ -61,6 +61,35 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | MKN_A | CH_MANKANAKA | The great ṛṣi Maṅkaṇaka (3.81.97) | ~70 | dry, upright, never seen to smile; bark cloth, a bundle of kuśa; then the whole face opens like a boy's [DESIGN] | S18 |
 | SRS_A | CH_SARASVATA | Sārasvata, the boy who kept the Vedas (3.83.43–45; 9.50.34–50, "a child", 9.50.45) | ~13 | a river child: wet hair, clear grey-brown eyes, bark cloth too big for him; speaks low, sits very straight [DESIGN] | S18 |
 | SKB_A | CH_SHAKAMBHARI | The goddess Śākaṃbharī (3.82.11–15) | ageless | a strong plain woman, leaf-stained fingers, a green-brown cloth tied for work, no ornament and no crown; a basket [DESIGN]. The CE does not say that she is Umā, so she has her own face | S18 |
+| AGT_B | CH_AGASTYA | The seer of the tales: husband, eater of Vātāpi, drinker of the sea (3.94–3.103) | ageless | the face of AGT_A: small, very upright, dark and lean, a short beard still black, eyes that miss nothing; bark cloth, hair in a high knot, a water-pot; always the smallest man in the frame [DESIGN: the CE gives no height] | S19 |
+| AGT_C | CH_AGASTYA | In garland and ornaments, as she asked (3.95.18; 3.97.16) | ageless | the same bark-brown man in white silk, a garland, armlets, earrings, one of them crooked; the face still that of hard tapas [DESIGN] | S19 |
+| LPM_A | CH_LOPAMUDRA | Princess of Vidarbha (3.94.19–3.95.8) | ~18 | bright and quick, long eyes (3.95.9), a listening face that has already decided; gold and river-green silk [DESIGN] | S19 |
+| LPM_B | CH_LOPAMUDRA | In rags, bark and deerskin (3.95.10) | ~18 to ~40 | the same eyes, sun-brown, no ornament, hair in one plait; sure hands; laughs with a hand over her mouth when nobody looks [DESIGN] | S19 |
+| LPM_C | CH_LOPAMUDRA | In heavenly ornaments, once (3.95.18; 3.97.16–20) | ~24 | as in her father's palace, but the hands stay a hermit's hands [DESIGN] | S19 |
+| VDB_A | CH_VIDARBHA_KING_OLD | The king of Vidarbha, Lopāmudrā's father, unnamed in the CE (3.94.18; 3.95.1–7). Not Damayantī's father | ~50 | thin, nervous, tender; a crown a little too big; brick-red shawl of the house of Vidarbha [DESIGN] | S19 |
+| VDQ_A | CH_VIDARBHA_QUEEN_OLD | His queen (3.95.4–5) | ~42 | quiet, white at the temples, her daughter's long eyes [DESIGN] | S19 |
+| ILV_A | CH_ILVALA | The daitya Ilvala, lord of Maṇimatī (3.94.4; 3.97) | ~45 | heavy, handsome, the best of hosts; soft hands, many rings, a smile that never moves; a voice like someone calling a child home; no horns, no fangs [DESIGN] | S19 |
+| VTP_A | CH_VATAPI | His younger brother Vātāpi (3.94.4–10) | ~25 | thin, long, always about to laugh; the same eyes in the goat and in the ram [DESIGN] | S19 |
+| TBR_A | CH_TAPAS_BRAHMANA | The brāhmaṇa of great tapas who refused Ilvala a son like Indra (3.94.5–9) | ~60 | white beard, one white cloth, a straight unafraid look [DESIGN] | S19 |
+| SRV_A | CH_SHRUTARVAN | King Śrutarvan (3.96.1–6) | ~40 | saffron silk, round, worried, honest [DESIGN] | S19 |
+| VDY_A | CH_VADHRYASHVA | King Vadhryaśva (3.96.7–11) | ~55 | blue silk, tall, slow of speech [DESIGN] | S19 |
+| TRD_A | CH_TRASADASYU | King Trasadasyu, Purukutsa's son, of Ikṣvāku's line (3.96.12–17) | ~35 | white silk and gold, the richest and the most embarrassed [DESIGN] | S19 |
+| DRH_A | CH_DRIDHASYU | Dṛḍhasyu, called Idhmavāha, "the fuel-carrier" (3.97.23–24) | ~7 | small, dark, his father's straight back, lips always moving with the Veda, a load of firewood bigger than himself [DESIGN] | S19 |
+| VTR_A | CH_VRITRA | Vṛtra, who stands covering earth and sky (3.99.1); gold garland (3.99.14) | — | a black shape taken for a mountain range until it breathes; a chain of gold like a sunrise on its neck; never a whole face [DESIGN] | S19 |
+| DDC_A | CH_DADHICA | The ṛṣi Dadhīca (3.98.7–21) | ~70 | very large, very gentle, sun-bright skin (3.98.18), white hair to the ground; animals sleep against him [DESIGN] | S19 |
+| TVS_A | CH_TVASHTRI | Tvaṣṭṛ, the maker (3.98.22–24) | ageless, ~60 | bare arms scarred by sparks, leather apron, careful fingers [DESIGN] | S19 |
+| VND_A | CH_VINDHYA | The mountain Vindhya (3.102.3–13) | — | no face: a long green ridge like a sleeping elephant; it speaks as stones roll; when it bows, its brow of rock touches the plain [DESIGN] | S19 |
+| SGR_A | CH_SAGARA | Sagara of the Ikṣvākus, king and conqueror (3.104.6–3.105.17) | ~40 | broad brow, lotus eyes (3.106.34), used to winning; ivory and red silk, a sun disc on the crown [DESIGN] | S19 |
+| SGR_B | CH_SAGARA | After the news (3.106.5–34) | ~70 | the same man, white, without the crown at the sacrifice; hands that look for a child's head [DESIGN] | S19 |
+| SGV_A | CH_SAGARA_VAIDARBHI | His wife from Vidarbha (3.104.8–18) | ~28, later ~45 | proud and beautiful (3.104.8); brick-red shawl of Vidarbha; she is the one who heard the whole boon [DESIGN] | S19 |
+| SGS_A | CH_SAGARA_SHAIBYA | His wife from the Śibis (3.104.8–18; 3.106.10) | ~26 | proud and beautiful; pale blue, pearl bands [DESIGN] | S19 |
+| ASJ_A | CH_ASAMANJAS | Asamañjas, Śaibyā's son (3.106.10–15) | ~28 | handsome as a god (3.104.18), beautifully dressed, bored eyes [DESIGN] | S19 |
+| AMS_A | CH_AMSHUMAN | Aṃśumān, grandson of Sagara (3.106.6–32) | ~17 | straight eyes, a great bow on the back (3.106.17), bows before he looks at anything else [DESIGN] | S19 |
+| AMS_B | CH_AMSHUMAN | King Aṃśumān (3.106.35–36) | ~50 | the same eyes, grey beard, Sagara's crown [DESIGN] | S19 |
+| DLP_A | CH_DILIPA | Dilīpa, his son, who tries and fails (3.106.36–40) | ~55 | arms raised to an empty sky; a plain, tired, stubborn face [DESIGN]. Not to be mixed with any other Dilīpa | S19 |
+| BGR_A | CH_BHAGIRATHA | King Bhagīratha, "joy of the mind and eyes of all the world" (3.107.1) | ~25 | open face, great bow, white silk; people smile when he passes [DESIGN: dress] | S19 |
+| BGR_B | CH_BHAGIRATHA | At tapas, and walking before the river (3.107.13–3.108.17) | ageless after a thousand years, looks ~45 | burnt thin, matted hair, bark cloth, a small clay lamp in the hand; the smile is still there [DESIGN: the lamp] | S19 |
+| KPL_A | CH_KAPILA | Kapila, "whom they call Vāsudeva" (3.105.25–3.106.28) | ageless | seated, eyes closed, light like a flame without wind; tawny hair; in repose the film's Kṛṣṇa face for one moment [DESIGN, from 3.106.2 and 3.45.25] | S19 |
 
 ## 3. New places
 
@@ -70,7 +99,7 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | LOC_MARTTIKAVATA | Mārttikāvata, Śālva's town (3.15.16; 3.21.14) | red-earth walls on a dry plain; outside it a great round print of yellow grass, where Saubha used to rest [DESIGN]. The same town as Citraratha's in S21 (3.116.6) | S16, S21 |
 | LOC_SAUBHA_SEA | The ocean's womb and navel (3.21.16) | a whirl in deep blue water, Saubha still in the air above it, a krośa off (3.21.25); a long beach where Kṛṣṇa's chariot and army stand | S16 |
 | LOC_PRAGJYOTISHA_SKY | The sky of Prāgjyotiṣa, where Saubha shows itself again (3.23.9) | low hills, a wide brown river mouth, storm-light; Saubha hangs lower than before; it comes down at the water's edge [DESIGN; "in the ocean's womb", 7.10.14] | S16 |
-| LOC_KUNDINA | Kuṇḍina, city of Vidarbha (3.50.5; 3.71.2) | the only place of the tale with dark stone and red flowers; the swan garden, the girls' apartments, the svayaṃvara hall with gold pillars and a bright arch (3.54.3), the terrace (3.71.16), the chariot house (3.71.28), the kitchen, Damayantī's lamp-lit room [DESIGN] | S17 |
+| LOC_KUNDINA | Kuṇḍina, city of Vidarbha (3.50.5; 3.71.2) | the only place of the tale with dark stone and red flowers; the swan garden, the girls' apartments, the svayaṃvara hall with gold pillars and a bright arch (3.54.3), the terrace (3.71.16), the chariot house (3.71.28), the kitchen, Damayantī's lamp-lit room [DESIGN] | S17; S19 (long before Nala: the walls still low; the CE names no city there) |
 | LOC_NISHADHA | Nala's city among the Niṣadhas | pale stone on a high plain, horses everywhere, wide doors; the dice room with one low board and one window [DESIGN] | S17 |
 | LOC_NALA_ROAD | The great road between the two cities, and the road from Ayodhyā | white dust, neem and tamarind; the wedding banners, the exile and the flying chariot use the same bend [DESIGN] | S17 |
 | LOC_NALA_FOREST | The great forest (3.58.10–3.63.9) | from open scrub to deep wood: the birds' clearing; the rock with the two roads (3.58.20–22); the python's log; the crickets' wood (3.61.1–5); the flat rock (3.61.11); the mountain "like a raised banner" (3.61.36); the aśoka (3.61.97); the forest fire (3.63.1) | S17 |
@@ -94,6 +123,22 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | LOC_TUNGAKA | The Tuṅgaka forest (3.83.43–51) | once a dry wood after a long famine; now deep green | S18 |
 | LOC_CHITRAKUTA | Kālaṃjara and Citrakūṭa with the Mandākinī (3.83.52–61) | a washed green hill, a still river, an old empty leaf hut [DESIGN] | S18 |
 | LOC_PRAYAGA | Prayāga (3.83.65–83) | the point of land between a white and a dark river, three fire-pits, mist | S18 |
+| LOC_DURJAYA | Durjayā, Agastya's hermitage on the Bhāgīrathī (3.94.1; 3.97.26–27) | flowers of every season at once; an old cold hearth with black stones; a quiet river that is first only background; seen in Yudhiṣṭhira's time and in Agastya's own age [DESIGN] | S19 |
+| LOC_MANIMATI | Maṇimatī, Ilvala's city (3.94.4) | red stone, copper lamps, gems set in every pillar, one long low table with a covered golden dish [DESIGN] | S19 |
+| LOC_PITR_PIT | The pit where Agastya's fathers hang (3.94.11–15) | grey light, a deep shaft without a rope; at the end only sunlight in it [DESIGN] | S19 |
+| LOC_THREE_BORDERS | The borders of three kingdoms (3.96.2, 7, 13) | the same camera three times: a stone, a flag, a tent, a pair of scales; saffron, blue, white [DESIGN] | S19 |
+| LOC_VRITRA_FIELD | Between earth and sky, where Vṛtra stands (3.99.1–16) | dry cracked ground under a storm that never rains [DESIGN] | S19 |
+| LOC_REED_LAKE | The lake where Indra hides (3.99.15) | reeds, black water, two eyes | S19 |
+| LOC_DADHICA_ASHRAMA | Dadhīca's hermitage beyond the Sarasvatī (3.98.13–17) | "like heaven": bees, koels, elephants in the lake, deer that do not mind the tiger | S19 |
+| LOC_TVASHTAR_FORGE | Tvaṣṭṛ's forge (3.98.22–24) | a cave of white fire [DESIGN] | S19 |
+| LOC_NIGHT_HERMITAGES | The hermitages of Vasiṣṭha, Cyavana, Bharadvāja and others by night (3.100.2–10); the shore between them | lamps like a village of stars, then dark; at dawn mist, broken jars; footprints that come out of the sea [DESIGN] | S19 |
+| LOC_NARAYANA_VAIKUNTHA | Before Nārāyaṇa, whom the verse calls Vaikuṇṭha (3.100.17–3.101.10) | dark still water, one seated figure, no walls [DESIGN]. In the CE here *vaikuṇṭha* is his name, not a place | S19 |
+| LOC_AGASTYA_SOUTH | The hermitage where the gods find Agastya before the ocean (3.101.11–17; 3.102.16–18) | a leaf hut near a southern shore, a broom, a hearth, a child's bundle of firewood [DESIGN] | S19 |
+| LOC_VINDHYA_PASS | The Vindhya that grows and bows (3.102.3–13) | a long green ridge; then a wall without a top; then a low pass with trees grown over it, waiting | S19 |
+| LOC_DRY_SEA | The ocean without water (3.103.6–3.106.33; 3.108.16) | hills of salt, shells, hanging dry weed, a cleft in the floor; an old boat on the shore; at the end the first wave [DESIGN] | S19 |
+| LOC_KAILASA | Kailāsa, where Sagara and later Bhagīratha meet Śiva (3.104.9; 3.107.24) | blue ice, three seats in the snow [DESIGN] | S19 |
+| LOC_KAPILA_PATALA | Under the north-east of the sea, where Kapila sits (3.105.24–25) | grass, a soft light without a source, a horse grazing; later ash [DESIGN] | S19 |
+| LOC_BHAGIRATHA_HIMAVAT | The Himavat of Bhagīratha's tapas and of the descent (3.107.4–13; 3.108.3–12) | peaks coloured by minerals, clouds leaning on the wind, lakes with cranes, bark rubbed by the elephants of the quarters; in places gold, silver, black (3.107.5–12) | S19 |
 
 ## 4. New extras and creatures
 
@@ -128,6 +173,12 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | CR_BLACK_ANTELOPES | The black antelopes who became human (3.81.53) | S18 |
 | CR_KAPILA_DHENUKA | The tawny cow and her calf on the mountain (3.82.77) | S18 |
 | CR_ASURA_KURMA | The asura in tortoise shape who carried off a crore of tīrthas (3.82.104): big as a hill, on tiptoe, pools of light on his back | S18 |
+| X_AGASTYA_PITARAH | Agastya's own fathers (3.94.11–15; 3.97.25): old men hanging head down in the pit, white hair falling into the dark; at the end they rise upright. Not the Yāyāvaras of S04 and S06, though the picture rhymes | S19 |
+| X_KALEYA | The Kāleya or Kālakeya dānavas (3.98.3–4; 3.99.2, 6; 3.103.11): huge, gold mail, iron clubs, gold neck-rings, earrings, armlets; after 3.100 never shown at work, only their footprints. Not the Kālakeyas of Hiraṇyapura (X_KALAKEYA) | S19 |
+| X_SAGARA_SONS | Sagara's sixty thousand sons, the Sāgaras (3.105.2–3.106.3): one face in many ages of the same year, sun discs on their belts; in the sky they look like a dark cloud; later beards and worn spades [DESIGN] | S19 |
+| CR_GOAT_VATAPI | Vātāpi as a goat (*chāga*, 3.94.8) and as a ram (*meṣa*, 3.97.3): the eyes laugh | S19 |
+| CR_HORSE_VIVAJA | Vivāja and Suvāja, the two horses of Ilvala's golden chariot, "swift as thought" (3.97.13–15): pale gold, very calm [DESIGN] | S19 |
+| CR_HORSE_SAGARA | The horse of Sagara's sacrifice (3.105.9–3.106.31): white, a gold plate on the brow | S19 |
 
 ## 5. The episodes
 
@@ -138,5 +189,6 @@ Built from `src/` by `tools/build_series.py --series 1B`. The verse range is eve
 | S16 | सौभ | 3.15–3.23.41 | 49:15 |
 | S17 | पुण्यश्लोक | 3.50–3.77 | 160:15 |
 | S18 | कुरुक्षेत्र की धूल | 3.80.11–3.83.98 | 82:40 |
+| S19 | सूखा समुद्र | 3.94–3.108 | 94:15 |
 
-To come, in this order: S19 Agastya to Bhagīratha; S20 Ṛśyaśṛṅga; S21 Paraśurāma; S22 Cyavana; S23 Māndhātṛ, Somaka, the hawk and the dove; S24 Aṣṭāvakra; S25 Yavakrīta; S26 and S27 Mārkaṇḍeya; S28 Skanda; S29 Mudgala; S30 Rāma; S31 Sāvitrī. The card ranges are in `06_Story_Design_P01-04/STORY_DESIGN_1B_Vana_Virata.md`, section 6.
+To come, in this order: S20 Ṛśyaśṛṅga; S21 Paraśurāma; S22 Cyavana; S23 Māndhātṛ, Somaka, the hawk and the dove; S24 Aṣṭāvakra; S25 Yavakrīta; S26 and S27 Mārkaṇḍeya; S28 Skanda; S29 Mudgala; S30 Rāma; S31 Sāvitrī. The card ranges are in `06_Story_Design_P01-04/STORY_DESIGN_1B_Vana_Virata.md`, section 6.

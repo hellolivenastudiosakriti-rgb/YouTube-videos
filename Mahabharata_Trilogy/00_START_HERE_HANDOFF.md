@@ -416,7 +416,16 @@
    - 3.81.126, 3.82.57, 3.83.78 (tīrtha mein mrityu) par help-line card.
    - **Seekh:** *ṣaṣṭhakāla* = chhathi **bela** ka bhojan, "chhatha pahar" nahi. Nayi duniya ki cheezein (shakarkand, aalu, mirch, makka) kisi scene mein nahi.
 
-**Ab ka kadam:** Film 1A aur 1B poori; S16, S17 aur S18 poore. Aage: S19 (Agastya se Bhagīratha tak, VA-06-06..10), phir S20–S31. Uske baad A12–A36 ki OTT lines.
+127. **S19 likha gaya (24 Dec): सूखा समुद्र, Agastya se Bhagīratha tak** (`03_Screenplays/Series_1B/S19_Sookha_Samudra.md`, 3.94–3.108, 357 shlok, 67 scenes, 94:15).
+   - Paanch kathaayein, ek hi kahani: Agastya samudra khaali karte hain, Sagara ke kul ki paanch peedhiyan use bharti hain.
+   - Pehla frame (sookhe samudra par akela safed ghoda) ka jawab S19.49 mein.
+   - `LOC_GANGADVARA` S18 wali hi do pahaadiyan hain; S19.9 mein bina nadi ke, S19.65 mein nadi unke beech se aati hai. Frame ek hi rahe.
+   - *0489–*0490 ("Vātāpi, baahar aao", "pach jao"), *0493 (Ilvala bhasm), *0538 (Jahnu), App. I 14 (do Rāma ka saamna) **CE nahi hain**. Ghode ka chor CE mein kisi ka naam nahi.
+   - 9.30.12: Kṛṣṇa ke anusaar Ilvala bhi maara gaya; kaise, CE nahi batata.
+   - Help-line card: 3.98.21, 3.100.13. 3.106.10 (bachche) sirf awaaz mein.
+   - Kāleya (`X_KALEYA`) aur Hiraṇyapura ke Kālakeya (`X_KALAKEYA`) alag hain.
+
+**Ab ka kadam:** Film 1A aur 1B poori; S16 se S19 poore. Aage: S20 (Ṛśyaśṛṅga, VA-07-01..05), phir S21–S31. Uske baad A12–A36 ki OTT lines.
 
 **आपकी तरफ़ से अभी बाकी:**
 - CE की उलझनें (दोनों Story Design फ़ाइलों का सेक्शन 7)।
@@ -591,14 +600,14 @@ The full trailer scene list for both films is in the private file `past_decision
 | Scene spines, 716 cards, every verse covered | `01_Research/04_Scene_Spine_P01-04/` + `check_coverage.py` | Done |
 | Design registers: characters and ages, props/chariots/banners, sets, creatures, reusable kits, generated reuse lists | `05_Design_Registers_P01-04/` + `tools/build_registers.py` | Done |
 | Story Design Document 1A/1B: sequences, beat/drop maps, characters, mirrors, series tables, CE knots, not-shown lists | `06_Story_Design_P01-04/` + `tools/check_story.py` | Done |
-| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **1A done:** A01–A36 (0:00–3:15: the first half, then A17–A36). **Series 1A done:** S01–S15 and S00 (`03_Screenplays/Series_1A/`). **1B:** `03_Screenplays/1B/`, **B01–B42 done (complete)**. **Series 1B:** `03_Screenplays/Series_1B/`, S16–S18 done (24 Dec), S19–S31 to come |
+| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **1A done:** A01–A36 (0:00–3:15: the first half, then A17–A36). **Series 1A done:** S01–S15 and S00 (`03_Screenplays/Series_1A/`). **1B:** `03_Screenplays/1B/`, **B01–B42 done (complete)**. **Series 1B:** `03_Screenplays/Series_1B/`, S16–S19 done (24 Dec), S20–S31 to come |
 
 ### 5. Next step: the screenplay
 
 The Story Design Documents are done, and the Captain confirmed the lengths and the long Nala and Rāma mirrors (19 Dec 2026). A04 was written first as the tone sample; then A01, A02, A03, A05, A06, A07, A08, A09, A10, A11, A12, A13, A14, A15, A16, A17, A18, A19, A20, A21, A22, A23, A24 and A25. 1A is written from 0:00 to 2:13 (the INTERVAL, then A17–A18).
 
 1. **The tone is locked** (3.7): register B, and the one Sanskrit line is the vow.
-2. **1A and 1B are done (A01–A36, B01–B42).** Next: the series episodes S19–S31 (Story Design 1B; S16–S18 are done). One file per sequence, in the same shape as A01–A36:
+2. **1A and 1B are done (A01–A36, B01–B42).** Next: the series episodes S20–S31 (Story Design 1B; S16–S19 are done). One file per sequence, in the same shape as A01–A36:
    - the screenplay;
    - a table showing where each verse of its range is used;
    - the fact-check index of its spoken lines;

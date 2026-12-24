@@ -431,7 +431,7 @@ These people have one look, or two far apart. The window is what matters.
 | MNM_A | 3.157.52 – 3.157.68 ; 3.158.51 – 3.158.54 | — | ageless | The second window is Kubera's flashback |
 | NRB_A | 3.186.82 – 3.187.48 | — | ageless | The child of the one ocean. Kṛṣṇa's half smile and Kṛṣṇa's voice [DESIGN]; the lips stay closed when he speaks |
 | KTY_A | 3.239.21 – 3.240.28 | — | ageless | Made for one errand: she goes, brings, takes back, bows, and is gone (3.240.28) |
-| AGT_A | 3.158.52 – 3.158.57 | — | ageless | Only as Kubera tells it; his own tales (3.94–3.103) are series S19 |
+| AGT_A | 3.158.52 – 3.158.57 | — | ageless | Only as Kubera tells it; his own tales (3.94–3.103) are series S19 (looks AGT_B, AGT_C: the same face, the smallest man in every frame) |
 | NAH_A | 3.178.33 – 3.178.45 ; 4.51.9 – 4.51.17 ; 5 | — | ageless | King of heaven on the litter; the ornaments fall (3.178.38); freed, the same face with no ornament; so he stands among the kings on Indra's vimāna (4.51.9). His full story is Udyoga 5.11–5.17 |
 | JYD_A | 3.248 – 3.256.9 | 52 | ~50 |  |
 | JYD_C | 3.256.9 – 3.256.24 | 52 to 53 | 50–51 | Five tufts of hair (3.256.9) |

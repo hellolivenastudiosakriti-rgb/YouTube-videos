@@ -592,25 +592,34 @@ The whole tale is `EXT`. In the theatrical film it is a mirror for Yudhiṣṭhi
 - At Ilvala's he eats all of Vātāpi; when Ilvala calls, only wind comes out (3.97.6–7). Ilvala gives 10,000 cows and as much gold to each king, twice that to Agastya, and a golden chariot (3.97.12–15).
 - She asks for one son worth a thousand. Dṛḍhasyu is born after seven years in the womb, reciting the Vedas, and called Idhmavāha, "the fuel-carrier" (3.97.17–25).
 - ⚠ Not CE: App. 14; Ilvala burned to ashes (*0493). In the CE Ilvala pays and Agastya leaves.
+- **Series: `S19_Sookha_Samudra.md` (24 Dec, 94:15)** tells cards VA-06-06 to VA-06-10 whole, all 357 verses. Found while writing it:
+  - Vātāpi is a goat in 3.94.8 (*chāga*) and a ram in 3.97.3 (*meṣa*).
+  - 9.30.12: Kṛṣṇa says that Vātāpi **and Ilvala** were killed "by a means"; the CE does not tell how Ilvala died.
+  - "Vātāpi, come out" and "you are digested" as spoken lines are *0489–*0490, not CE; the CE has only Ilvala's call and the wind (3.97.6–7).
+  - 3.130.6 puts Lopāmudrā's choice of Agastya at the great tīrtha of the Sindhu; 3.95 has her given away in Vidarbha.
 
 **VA-06-07 · Vṛtra and Dadhīca's bones** · `EXT` · CE 3.98–3.99
 - The Kāleya dānavas follow Vṛtra. Brahmā's plan: Dadhīca gives his bones; Tvaṣṭṛ forges the six-edged vajra (3.98).
 - Indra falters; Viṣṇu and the gods pour their tejas into him; he hurls the vajra and Vṛtra falls. Indra, terrified, runs to hide in a lake, not believing he has thrown it or that Vṛtra is dead (3.99.15).
 - The Kāleyas flee into the ocean and plot to kill all ascetics, since the worlds rest on tapas (3.99.19–21).
+- Series: S19. The death of Vṛtra is told otherwise in 5.9–10 (sea-foam) and 12.329; Dadhīca again in 9.50.5–33. 1.59.34 knows the Kāleyas as sons of Kālā.
 
 **VA-06-08 · The night killers; the Vindhya; Agastya drinks the ocean** · `EXT` · CE 3.100–3.103
 - At night the Kāleyas devour ascetics: 188 (and 9 more) at Vasiṣṭha's, 100 at Cyavana's, 20 at Bharadvāja's (3.100.3–5). Bones lie "like heaps of conch shells" (3.100.9).
 - The gods praise Nārāyaṇa — Varāha, Narasiṃha, Vāmana (3.100.19–21). Viṣṇu: only Agastya can dry the ocean (3.101.10).
 - The Vindhya grows to block the Sun; Agastya asks it to wait until he returns from the south, "and to this day he has not returned" (3.102.2–13).
 - Agastya drinks the ocean (3.103.3); the gods kill the Kāleyas; survivors burrow into pātāla. Asked to refill it: "I have digested it" (3.103.16).
+- Series: S19. It is Viṣṇu who names Agastya (3.101.10), not Brahmā (*0506).
 
 **VA-06-09 · Sagara's sixty thousand sons and Kapila** · `EXT` · CE 3.104–3.106
 - Sagara of the Ikṣvākus, with two wives (Vaidarbhī and Śaibyā), does tapas on Kailāsa. Śiva's boon: 60,000 sons from one wife, all doomed; one heir from the other (3.104.14–15). A gourd; a voice says to keep the seeds in pots of ghee (3.104.18–21).
 - The 60,000 harass the worlds (3.105.3–5). The sacrificial horse vanishes at the dry ocean; they dig into it, killing its creatures (3.105.19–22), and find the horse near Kapila, "whom they call Vāsudeva" (3.106.2), who burns them with his eyes.
 - Asamañjas, Sagara's son, threw children into the river; Sagara exiled him for the people's sake (3.106.10–16). Aṃśumān brings back the horse; Kapila foretells that his grandson will bring the Gaṅgā (3.106.24–27). Sagara takes the ocean as his son (3.106.33). Dilīpa tries and fails.
+- Series: S19. No thief of the horse is named here. Kapila as Viṣṇu: 3.45.25–26. Asamañjas again in 12.57.8–9, where the river is the Sarayū; Sagara gave up his son for the citizens, as Dhṛtarāṣṭra would not (1.107.31–33).
 
 **VA-06-10 · Bhagīratha brings the Gaṅgā** · `EXT` · CE 3.107–3.108
 - Bhagīratha does a thousand years of tapas; Gaṅgā appears; only Śiva can bear her fall. Śiva catches her on his forehead "like a pearl necklace"; she becomes three streams, waters the ashes and fills the ocean; Bhagīratha takes her as his daughter.
+- Series: S19. Bhagīratha again in 12.29.56–62; Sagara's sons brought to heaven by the Gaṅgā in 13.27.79.
 - ⚠ Not CE: Jahnu (*0538).
 
 **VA-06-11 · Hemakūṭa: "Keep silent"** · `MENTION` · CE 3.109
