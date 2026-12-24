@@ -113,6 +113,13 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | PRM_C | CH_PARASHURAMA | The youngest son in the hermitage (3.116.4–3.117.6) | ~19; ~24 after the calf | the face of PRM_A before everything: long arms, short dark matted hair, a boy's back; the small wood-axe [DESIGN]. Always a grown man in the scenes of 3.116.13–3.117.6 | S21 |
 | CIT_A | CH_CHITRARATHA_MARTTIKAVATA | Citraratha, king of Mārttikāvata (3.116.6–7). Not the gandharva | ~35 | a lotus garland (3.116.7), laughter, seen only far off through reeds [DESIGN] | S21 |
 | KVR_A | CH_KARTAVIRYA | Kārtavīrya Arjuna, lord of Anūpa (3.116.19–25) | ~45 | huge and handsome, gold and iron; two arms, and a shadow with more; then a thousand, opening behind him like a peacock's fan (3.116.24) [DESIGN] | S21 |
+| GAY_A | CH_GAYA | Gaya, son of Amūrtarayas, the king of the seven golden sacrifices (3.121.3–13; 3.93.17) | ~45 | round, glad, open-handed; so much gold on him that he has stopped seeing it [DESIGN] | S22 |
+| CYV_A | CH_CYAVANA | Cyavana the Bhārgava, son of Bhṛgu (3.122.1–4; born in 1.6.2), before the anthill | ~28 | tall, fine-boned, copper skin like his father BHG_A, matted hair; stands like a post [DESIGN] | S22 |
+| CYV_B | CH_CYAVANA | The same, "old in tapas and old in years" (3.122.20–3.123.16) | ~80 | the same bones under white hair and earth; closed eyelids, then a strip of cloth over them; a face that forgets how to be angry [DESIGN] | S22 |
+| CYV_C | CH_CYAVANA | The same after the lake (3.123.17–3.125.10): "heavenly form, young, with burnished earrings". For one scene three times over, the other two being the Aśvins | ~25 | the face of CYV_A with a light in it, open eyes, bright earrings | S22 |
+| SRY_A | CH_SHARYATI | King Śaryāti (3.122.5–25; 3.124.1–3.125.9); elsewhere a son of Manu (1.70.13; 13.31.6) | ~50 | broad chest, open loud face, white and saffron silk; looks away when he is ashamed [DESIGN] | S22 |
+| SUK_A | CH_SUKANYA | Sukanyā, his only daughter, "decked with every ornament" (3.122.6–25) | ~20, a grown woman | quick bright walk "like lightning" (3.122.10), one long flame-red cloth, bangles, gold [DESIGN: colours] | S22 |
+| SUK_B | CH_SUKANYA | The same in the forest (3.122.26–3.125.10) | ~21–24 | one coarse undyed cloth, wrapped to the throat; mud on her feet (3.123.7); bare wrists; a strip of cloth in her hand or hair [DESIGN]. Never shown uncovered | S22 |
 
 ## 3. New places
 
@@ -135,7 +142,7 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | LOC_PUSHKARA | Puṣkara (3.80.41–58) | a round lake between sand hills, lotuses, a ring of old stones | S18 |
 | LOC_PARIKRAMA_WEST | The western road (3.80.59–133) | dry gold country: rose-apple shade, the green gate of Kaṇva's grove, white rocks on the Narmadā, one lonely mountain (Arbuda), the western sea-coast, five rivers, the Devikā; at each tīrtha one rough stone with a painted sign [DESIGN] | S18 |
 | LOC_VINASHANA | Where the Sarasvatī goes under the desert (3.80.118–122) | a shining river that walks into the sand and stops; dunes; three springs far apart | S18 |
-| LOC_SARASVATI_BANK | The tīrthas of Kurukṣetra along the Sarasvatī (3.81.7–172) | a clear slow river, reeds, old trees, pools, low earth mounds; the level field of LOC_SAMANTAPANCHAKA always at the edge of the frame [DESIGN] | S18, S22 |
+| LOC_SARASVATI_BANK | The tīrthas of Kurukṣetra along the Sarasvatī (3.81.7–172) | a clear slow river, reeds, old trees, pools, low earth mounds; the level field of LOC_SAMANTAPANCHAKA always at the edge of the frame [DESIGN] | S18 |
 | LOC_HIMAVAT_TIRTHAS | Foothills and high tīrthas (3.82.1–52, 127–132) | a spring under an anthill and a plakṣa tree; terraces of greens; snow, blue ice, the sources of the Yamunā and the Sindhu; the Grandfather's lake; Gaurī's white peak | S18 |
 | LOC_GANGA_PLAIN_TIRTHAS | The great plain: Sarayū, Gomatī, Gaṇḍakī, Śālagrāma, Campā, Śṛṅgaverapura (3.82.58–112, 133–143; 3.83.62–64) | wide brown and silver rivers, mist, ferry ghāṭs, black round stones in one river bed [DESIGN] | S18 |
 | LOC_GAYA | Gayā (3.82.71–88) | one banyan that has become a wood; a rock hill with small hoof-prints full of dew; a singing mountain with one huge footprint | S18 |
@@ -174,6 +181,11 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | LOC_RENUKA_GHAT | The river bend where Reṇukā bathes (3.116.5–8) | noon, reeds, shallow green water; laughter from round the bend [DESIGN]. The CE names no river | S21 |
 | LOC_ANUPA | Anūpa, "the watery land", Kārtavīrya's country (3.116.19, 23–24; 3.117.7–8) | red dawn on endless shallow water like a mirror, reeds, mud banks; the same place at night in a storm; a hall with lamps on piles [DESIGN] | S21 |
 | LOC_RAMATIRTHA | Rāma's place of sacrifice near the Sarasvatī (9.48.6–9; 3.117.11–13) | hundreds of fires on a river bank; a golden altar ten fathoms by nine; afterwards only a square mark in the grass [DESIGN] | S21 |
+| LOC_PAYOSHNI | The Payoṣṇī (3.121.1–15) | a broad bright river, a low bank with one old black brick; long ago the same bank full of golden posts, vessels and altars [DESIGN] | S22 |
+| LOC_VAIDURYA_NARMADA | The Vaiḍūrya mountain and the Narmadā (3.121.15–19; 3.86.15) | rock with a sliding green light in it like a cat's eye; the river deep and slow between white cliffs [DESIGN] | S22 |
+| LOC_CYAVANA_SARAS | Cyavana's lake (3.121.20; 3.122.1–3.124.3; 3.125.10–12) | small, round, loud with birds (3.125.11); an anthill, shoulder-high, on the bank; a leaf hut; palāśa trees in flower. Always one locked frame that serves both the tale and the listeners [DESIGN] | S22 |
+| LOC_SHARYATI_YAJNA | Śaryāti's hall of sacrifice beside the lake (3.121.20; 3.124.6–3.125.9) | bamboo and flowers, a brick altar, one row of soma cups; the roof is blown off by Mada [DESIGN] | S22 |
+| LOC_ARCHIKA | The Ārcīka mountain, with the Yamunā below (3.125.13–23) | trees in flower and fruit at once, hundreds of small mossy shrines, three peaks and three springs; Indra's spring; the river at sunset [DESIGN] | S22 |
 
 ## 4. New extras and creatures
 
@@ -223,6 +235,11 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | X_KARTAVIRYA_SUTA | The sons of Kārtavīrya (3.116.25–27; 3.117.1–7): young, rich, loud on the way in, silent on the way out [DESIGN] | S21 |
 | X_ANUPA_SAINYA | The kṣatriyas who followed them (3.117.8); their father's troops (S21.21) [DESIGN]: marsh-green cloth, bronze, reed shields | S21 |
 | CR_HORSE_SHYAMAKARNA | The thousand horses of Varuṇa (3.115.12–17): white, swift, one ear black as night. The same horses again in the tale of Gālava (5.104–5.117) | S21 |
+| X_SHARYATI_STRI | The four thousand women of Śaryāti's household (3.122.6), and among them his wife who comes with him (3.124.3): a river of parasols [DESIGN] | S22 |
+| X_SUKANYA_SAKHI | Sukanyā's friends (3.122.7–8): laughter, blossom in the hair [DESIGN] | S22 |
+| X_SHARYATI_SAINYA | Śaryāti's army (3.122.13–25; 3.124.1): white and saffron, drums; a drummer who is always in the worst place [DESIGN] | S22 |
+| CR_GOLD_COW | The golden cows made by Viśvakarman for Gaya's gifts (3.121.11): life-size, garlanded | S22 |
+| CR_MADA | Mada, "Intoxication", the great asura from the fire (3.124.19–3.125.8): one jaw on the earth and one in the sky, four fangs of a hundred yojanas and the others of ten, like ramparts, like spear-points; arms like mountains, ten thousand yojanas each; eyes like sun and moon; a tongue like lightning. Never whole in the frame; before and after he is only a red-gold breath of haze [DESIGN] | S22 |
 
 ## 5. The episodes
 
@@ -236,5 +253,6 @@ Built from `src/` by `tools/build_series.py --series 1B`. The verse range is eve
 | S19 | सूखा समुद्र | 3.94–3.108 | 94:15 |
 | S20 | नाव पर आश्रम | 3.110–3.113 | 39:10 |
 | S21 | इक्कीस बार | 3.115–3.117 | 36:45 |
+| S22 | मद | 3.121–3.125 | 55:35 |
 
-To come, in this order: S22 Cyavana; S23 Māndhātṛ, Somaka, the hawk and the dove; S24 Aṣṭāvakra; S25 Yavakrīta; S26 and S27 Mārkaṇḍeya; S28 Skanda; S29 Mudgala; S30 Rāma; S31 Sāvitrī. The card ranges are in `06_Story_Design_P01-04/STORY_DESIGN_1B_Vana_Virata.md`, section 6.
+To come, in this order: S23 Māndhātṛ, Somaka, the hawk and the dove; S24 Aṣṭāvakra; S25 Yavakrīta; S26 and S27 Mārkaṇḍeya; S28 Skanda; S29 Mudgala; S30 Rāma; S31 Sāvitrī. The card ranges are in `06_Story_Design_P01-04/STORY_DESIGN_1B_Vana_Virata.md`, section 6.

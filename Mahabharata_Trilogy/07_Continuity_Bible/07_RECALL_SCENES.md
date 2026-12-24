@@ -231,6 +231,11 @@ One event, two tellings. **The first telling we film is the master.** The second
 | Rāma's "ठक", the wood-axe | 3.116.14, 28 (series S21.1, S21.22, S21.32) [DESIGN] | 5.174–5.187 (Part 2, Ambā); 12.3 (Karṇa) | one dry sound from up the mountain before he is seen |
 | The thousand horses, one ear black | 3.115.15–17 (series S21.5) | 5.104–5.117 (Part 2, Gālava) | the same horses, CR_HORSE_SHYAMAKARNA |
 | The five lakes, Ṛcīka's raised hand | 3.117.10 (series S21.28) | 12.48.7–14 (Part 4: Kṛṣṇa tells it again beside them) | five red mirrors, then five plain pools |
+| Two equal lights: the Aśvins | 1.3.71 (series S02); 1.115.16 (film A08, P1C02S64-04); 3.123.1 (series S22.20) | every later scene of the Aśvins | two lights with the outline of two young men, one voice; never two different faces |
+| "Healers, workers for hire" | 3.124.12 (series S22.31) | 4.3.3, 4.3.6 (film B25): Nakula heals horses, Sahadeva counts cattle | the twins' faces only; nobody says it |
+| Sukanyā, Śaryāti's daughter | 3.122–3.123 (series S22) | 4.20.7 (film B29, Bhīma to Draupadī); 3.288.9 (film B22, Kuntī) | only the name; both heard it at the lake |
+| The four houses of Mada | 3.125.8 (series S22.39); the same four in 3.14.7 (film B05) | 16.4.14–31 (Part 4, the drinking at Prabhāsa) | a red-gold breath over the cups |
+| Śaryāti's sacrifice | 3.124 (series S22.30–40) | 7.60.18 (Part 3: Arjuna, Sātyaki, Kṛṣṇa on one chariot like Indra with the Aśvins) | three on one chariot in morning light |
 | A son told to kill his mother | 3.116.11–14 (series S21.16–17) | 12.258 (Part 4, Cirakārin) | the same yard, the same chopping-block; this time he waits |
 
 ## 5. Before you shoot a return to an old place: the list

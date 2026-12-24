@@ -762,7 +762,8 @@ The whole tale is `EXT` (a cutaway at most in the film).
 **VA-09-05 · Cyavana in the anthill; Sukanyā** · `EXT` · CE 3.122
 - Bhṛgu's son Cyavana stands so long that he becomes an anthill covered in creepers and ants.
 - King Śaryāti comes with 4,000 women and his only daughter Sukanyā. She sees two glowing eyes in the anthill and, curious, pierces them with a thorn. In anger Cyavana stops the urine and faeces of Śaryāti's army.
-- Lines (CE): Cyavana: "She pierced me out of contempt; give her to me and I will forgive." Śaryāti gives her; she serves him devotedly.
+- Lines (CE): Cyavana: "Your daughter, full of beauty and generosity, dragged by the force of greed and delusion: her I will accept, and forgive" (3.122.22–23). Śaryāti gives her "without deliberating" (3.122.24); she serves him devotedly.
+- ⚠ Not CE: "she pierced me out of contempt, full of pride" (*0597; also in Ganguli). This card had it as a CE line until 24 Dec.
 
 **VA-09-06 · The Aśvins: three identical husbands** · `EXT` · CE 3.123
 - The Aśvins see her just after bathing: "Why serve a decrepit husband? Choose one of us." She: "I am devoted to Cyavana." They: "We will make him young; then choose among the three of us."
@@ -776,8 +777,17 @@ The whole tale is `EXT` (a cutaway at most in the film).
 - Cyavana releases Indra and splits Mada into drink, women, dice and hunting (3.125.8).
 
 **VA-09-08 · The Ārcīka mountain; "Kṛṣṇa did tapas here"** · `MENTION` · CE 3.125.11–23
-- The lake; Sikatākṣa; the Saindhava forest; the Ārcīka mountain; three peaks and three springs. "Kṛṣṇa (Arjuna) did tapas here" (3.125.18). The Yamunā, where Māndhātṛ and Somaka sacrificed.
+- The lake; Sikatākṣa; the Saindhava forest; the Ārcīka mountain; three peaks and three springs. "Kṛṣṇa did tapas here" (3.125.18; the verse does not say whether Vāsudeva or Arjuna). The Yamunā, where Māndhātṛ and Somaka sacrificed.
 - Film: B11.8 (caption on the map).
+
+**Series: `S22_Mada.md` (24 Dec, 55:35)** tells cards VA-09-04 to VA-09-08 whole, all 120 verses. Found while writing it:
+- One word runs through the five chapters: *mada*. Indra at Nṛga's soma (3.121.1), Sukanyā breaking the branches (3.122.9), the asura (3.124.19), his four houses (3.125.8). Hence the title.
+- *Buddhi* loses and then wins: *buddhimohabalātkṛtā* when she takes the thorn (3.122.12), *niścitya manasā buddhyā* when she chooses (3.123.19).
+- The two whom Indra calls *cikitsakau karmakarau*, "healers, workers for hire" (3.124.12), are the fathers of two of the listeners (1.115.16–17). Later Nakula serves as a healer of horses (4.3.3).
+- Mada licks his jaws (3.124.23) and so, from fear, does Indra (3.125.2): the same verb.
+- The CE does not say when his eyes were healed, nor whether anyone asked Sukanyā.
+- Other tellings: Vāyu to Kārtavīrya (13.141.15–30), Agni to Indra (14.9.31–36); mentions 1.2.117–118, 3.288.9, 4.20.7, 5.115.11, 7.60.18, 12.329.14.
+- Śaryāti's line leads to Hehaya (13.31.6–7), Cyavana's to Ṛcīka (13.4.8): the two houses of S21.
 
 ---
 

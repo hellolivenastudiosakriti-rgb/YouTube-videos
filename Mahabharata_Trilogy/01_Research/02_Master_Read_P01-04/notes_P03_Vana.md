@@ -383,7 +383,7 @@ Every C and S line of 3.119–3.125, and the first line of each star passage *05
   - Bhṛgu's son **Cyavana** stands motionless so long that he **becomes an anthill covered in creepers and ants**.
   - King **Śaryāti** comes with **4,000 women and his only daughter Sukanyā**. She wanders alone, "in a single garment, adorned, like lightning". Cyavana, aroused, calls to her in a weak voice; she does not hear.
   - **She sees two glowing eyes in the anthill and, curious, pierces them with a thorn.** In anger he **stops the urine and faeces of Śaryāti's army**.
-  - Sukanyā confesses ("I pierced something like a glow-worm"). Cyavana: "**she pierced me out of contempt; give her to me and I will forgive**." Śaryāti gives her without hesitation. She serves him devotedly.
+  - Sukanyā confesses ("I pierced something like a glow-worm"). Cyavana: "**your daughter, full of beauty and generosity, dragged by the force of greed and delusion: her I will accept, and forgive**" (3.122.22–23; "she pierced me out of contempt" is star passage *0597, in Ganguli, not CE). Śaryāti gives her without hesitation. She serves him devotedly.
 - **3.123, the Aśvins:**
   - The Aśvins see her **just after bathing, uncovered** (*kṛtābhiṣekāṃ vivṛtām*). "Why serve a decrepit husband who can neither protect nor feed you? Choose one of us."
   - She: "I am devoted to Cyavana." They: "We will make him young; then choose among the three of us."
