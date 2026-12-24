@@ -38,7 +38,8 @@ Where the CE is silent, the detail is [DESIGN]. It is still locked.
 | YUD_E | 3.5.1 – 3.91.24 ; 3.118.1 – 3.120.28 ; 3.146.1 – 4.5.31 | 41 to 53 | 41–53 | long beard, matted hair (3.11.12) | black deerskin and bark | crown, pearls, any gold | The forest |
 | YUD_P | 3.91.25 – 3.117.18 ; 3.120.29 – 3.145.43 | 43 to 47 | 43–47 | long beard, matted hair | bark and black deerskin under a plain scale cuirass; sword, full quiver, bow (3.91.26–28) | crown, any gold | The pilgrimage: ascetics in armour. At Prabhāsa the armour is off (3.118–3.120, YUD_E). Worn to Badarī: strung bows, quivers, finger-guards of lizard hide, swords (3.142.26; 3.143.1). There it is laid by (B13 on: YUD_E) |
 | YUD_Z | 3.253.17 – 3.256.30 ; 3.295.11 – 3.298.28 | 52 to 53 | 52–53 | long beard, matted hair tied up | uncuttable armour worked with river-gold over bark and black deerskin; quiver, great bow; the banner with the two drums Nanda and Upananda (3.254.6) | crown, any other gold; the plain cuirass of the pilgrimage (YUD_P) | The day of Jayadratha, and the day of the lake (3.295.12: all girt). In B19 he did not arm himself (3.232.14); here he does |
-| YUD_F | 4.6.1 – 4.64.37 | 53 to 54 | 53–54 | a brāhmaṇa's hair-knot | white cotton; golden, beryl-like dice wrapped in cloth under the arm (4.6.1) | weapons, crown | Kaṅka. After 4.63.44 his nose is bruised |
+| YUD_F | 4.6.1 – 4.30.21 ; 4.63.1 – 4.64.37 | 53 to 54 | 53–54 | a brāhmaṇa's hair-knot | white cotton; golden, beryl-like dice wrapped in cloth under the arm (4.6.1) | weapons, crown | Kaṅka. After 4.63.44 his nose is bruised |
+| YUD_K | 4.30.22 – 4.32.50 | 54 | ~54 | a brāhmaṇa's hair-knot | white cotton, and a borrowed coat of scales over it (4.30.24) | crown, gold | "their form hidden" (4.30.25). Bow and one plain quiver in the SHOTS only |
 | YUD_G | 4.65.1 – 5 ; 12 – 15 | 54 to 72 | 54–72 | grey-flecked beard, greying more each year | gold diadem, white silk | | He takes the king's seat (4.65); later he rules |
 | YUD_H | 5.150 – 11 | 55 | ~55 | grey-flecked beard | bronze-scaled armour, spear, gold diadem | | The war |
 | YUD_I | 16 – 18 | 91 | ~91 | long white hair and beard | bark cloth, staff | crown | The last journey |
@@ -64,8 +65,9 @@ Where the CE is silent, the detail is [DESIGN]. It is still locked.
 | BHM_U | 3.157.28 – 3.157.61 | 47 | ~46 | wild beard, long matted hair, a garland of gold on it (3.158.38) | black deerskin and bark; sword, gold-backed bow, quivers, Maya's mace; the conch when the shot names it | armlets (left with Vṛṣaparvan, 3.155.22), a cuirass | He arms himself after Draupadī's words (3.157.28) |
 | BHM_V | 3.157.62 – 3.159.35 | 47 | ~46 | as BHM_U | as BHM_U; the right upper arm pierced (3.157.62), from 3.158.10 tied with bark cloth [DESIGN]; from 3.159.25 the weapons lie on the ground | armlets, a cuirass | "wounded, yet no fear and no weakness" (3.158.39) |
 | BHM_Z | 3.232.21 – 3.235.25 ; 3.253.17 – 3.256.30 ; 3.295.11 – 3.298.28 | 52 to 53 | 51–52 | wild beard, long matted hair | uncuttable armour worked with river-gold (3.233.2) over bark and deerskin; quiver, great bow; the mace when a shot names it | armlets | As ARJ_Z |
-| BHM_F | 4.7.1 – 4.22.16 ; 4.23.1 – 4.64.37 | 53 to 54 | 52–53 | hair tied up | very dark clothes; a churning-stick, a ladle and a bare black sword (4.7.1) | mace, gold, Maya's mace | Ballava the cook |
+| BHM_F | 4.7.1 – 4.22.16 ; 4.23.1 – 4.30.21 ; 4.63.1 – 4.64.37 | 53 to 54 | 52–53 | hair tied up | very dark clothes; a churning-stick, a ladle and a bare black sword (4.7.1) | mace, gold, Maya's mace | Ballava the cook |
 | BHM_W | 4.22.17 – 4.22.30 | 54 | ~53 | hair loose over the face | one dark cloth, earth and ash on the skin [DESIGN]; the uprooted tree | rags, ladle, sword, any ornament | "He changed his dress" (*veṣaṁ viparivartya*, 4.22.17). The city sees a gandharva. By morning he is BHM_F again (4.23.14) |
+| BHM_L | 4.30.22 – 4.32.50 | 54 | ~53 | hair tied up | dark clothes, borrowed iron scales, small earrings (4.32.32) | mace, ladle | Ballava on a chariot; the tree stays where it is (4.32.18) |
 | BHM_G | 4.65.1 – 5 ; 12 – 15 | 54 to 72 | 53–71 | beard, greying | red-and-gold silk, gold armlets | | |
 | BHM_H | 5.150 – 11 | 55 | ~54 | beard | bronze-scaled armour, Maya's mace, lion banner | | The war |
 | BHM_I | 16 – 18 | 91 | ~90 | white beard | bark cloth | mace | |
@@ -117,7 +119,8 @@ The twins are two different faces with the same beauty (1.115.17). Never one fac
 | NAK_E | 3.5.1 – 3.91.24 ; 3.118.1 – 3.120.28 ; 3.146.1 – 4.5.31 | 41 to 53 | 38–50 | beard, hair tied up | bark and deerskin | gold |  |
 | NAK_P | 3.91.25 – 3.117.18 ; 3.120.29 – 3.145.43 | 43 to 47 | 40–44 | beard, hair tied up | bark and deerskin under a scale cuirass; sword, quiver, bow (3.91.26–28) | gold | As YUD_P |
 | NAK_Z | 3.232.21 – 3.235.25 ; 3.253.17 – 3.256.30 ; 3.295.11 – 3.298.28 | 52 to 53 | 49–50 | beard, hair tied up | uncuttable armour worked with river-gold (3.233.2) over bark and deerskin; quiver, bow, sword | gold ornaments | As ARJ_Z |
-| NAK_F | 4.11.1 – 4.64.37 | 53 to 54 | 50–51 | hair tied in a cloth [DESIGN] | horse-keeper's dress, whip [DESIGN] | sword | Granthika (4.3.2–3) |
+| NAK_F | 4.11.1 – 4.30.21 ; 4.63.1 – 4.64.37 | 53 to 54 | 50–51 | hair tied in a cloth [DESIGN] | horse-keeper's dress, whip [DESIGN] | sword | Granthika (4.3.2–3) |
+| NAK_J | 4.30.22 – 4.32.50 | 54 | ~51 | hair tied in a cloth [DESIGN] | borrowed coat of scales | whip | Dāmagranthi (4.30.19) |
 | NAK_G | 4.65.1 – 5 ; 12 – 15 | 54 to 72 | 51–69 | trimmed beard | blue-and-gold silk | | |
 | NAK_H | 5.150 – 11 | 55 | ~52 | beard | bronze armour, sword, shield, bow | | |
 | NAK_I | 16 – 18 | 91 | ~88 | white hair | bark cloth | | |
@@ -133,7 +136,8 @@ The twins are two different faces with the same beauty (1.115.17). Never one fac
 | SAH_E | 3.5.1 – 3.91.24 ; 3.118.1 – 3.120.28 ; 3.146.1 – 4.5.31 | 41 to 53 | 38–50 | tight knot, beard | bark and deerskin | gold |  |
 | SAH_P | 3.91.25 – 3.117.18 ; 3.120.29 – 3.145.43 | 43 to 47 | 40–44 | tight knot, beard | bark and deerskin under a scale cuirass; sword, quiver, bow (3.91.26–28) | gold | As YUD_P |
 | SAH_Z | 3.232.21 – 3.235.25 ; 3.253.17 – 3.256.30 ; 3.295.11 – 3.298.28 | 52 to 53 | 49–50 | tight knot, beard | uncuttable armour worked with river-gold (3.233.2) over bark and deerskin; quiver, bow, sword | gold ornaments | As ARJ_Z |
-| SAH_F | 4.9.1 – 4.64.37 | 53 to 54 | 50–51 | hair tied up | a cowherd's dress and speech (4.9.1), **red** (*raktanepathya*, 4.18.27); staff, rope [DESIGN] | sword | Tantipāla |
+| SAH_F | 4.9.1 – 4.30.21 ; 4.63.1 – 4.64.37 | 53 to 54 | 50–51 | hair tied up | a cowherd's dress and speech (4.9.1), **red** (*raktanepathya*, 4.18.27); staff, rope [DESIGN] | sword | Tantipāla |
+| SAH_J | 4.30.22 – 4.32.50 | 54 | ~51 | hair tied up | red wrap, borrowed coat of scales | staff | the cowherd (4.30.19) |
 | SAH_G | 4.65.1 – 5 ; 12 – 15 | 54 to 72 | 51–69 | close beard | white-and-ochre silk | | |
 | SAH_H | 5.150 – 11 | 55 | ~52 | close beard | bronze armour, sword, bow | | |
 | SAH_I | 16 – 18 | 91 | ~88 | white hair | bark cloth | | |
@@ -441,7 +445,8 @@ These people have one look, or two far apart. The window is what matters.
 | DHA_B | 3.298 – 3.299 ; 17 – 18 | — | ageless | |
 | DHA_C | 1.114.1 – 1.114.7 | — | ageless | |
 | PRM_A | 1.121.16 – 1.121.23 ; 3.117.16 – 3.117.18 ; 5.178 – 5.187 ; 8 | — | ancient | |
-| VRT_A | 4.6 – 5 | 53 to 54 | 70–71 | |
+| VRT_A | 4.6.1 – 4.30.9 ; 4.63.1 – 5 | 53 to 54 | 70–71 | |
+| VRT_C | 4.30.10 – 4.32.50 | 54 | ~71 | the armour of a hundred suns (4.30.12); his crown falls when he is taken [DESIGN] |
 | VRT_B | 5.150 – 7 | 55 | ~72 | |
 | SDS_A | 4.8 – 5 | 53 to 54 | 45–46 | |
 | KCK_A | 4.13.1 – 4.21.67 | 54 | ~41 | |
@@ -517,5 +522,5 @@ Only the looks in this list may have a weapon or armour inside their description
 - **The Kauravas:** DUR_O, DUR_Z, DUR_E, DUH_O, DUH_Z, DUH_C, VIK_Z, YUY_B, LKM_A, DSN_A
 - **The elders:** BHS_F, BHS_V, BHS_D, BHS_E, PAN_C, SMD_A, DRO_D, KRP_B, ASW_B, BHU_A
 - **Kṛṣṇa and the Vṛṣṇis:** KRS_F, KRS_C, SYK_A, KTV_A, ABH_A, SMB_B, PDY_A
-- **Kings and allies:** CKR_A, SLV_A, DRU_C, DHD_A, DHD_B, SKH_B, SHL_B, JYD_B, VRT_B, UTR_B, SNK_A, SSM_A, ULK_B, BGD_A, DKT_A, SBP_A, UTM_A, YDM_A, UPP_PRA, UPP_SUT, UPP_SKR, UPP_STN, UPP_SSN, EKL_A, BBV_A, IRV_A, JRH_A
+- **Kings and allies:** CKR_A, SLV_A, DRU_C, DHD_A, DHD_B, SKH_B, SHL_B, JYD_B, VRT_B, VRT_C, UTR_B, SNK_A, SSM_A, ULK_B, BGD_A, DKT_A, SBP_A, UTM_A, YDM_A, UPP_PRA, UPP_SUT, UPP_SKR, UPP_STN, UPP_SSN, EKL_A, BBV_A, IRV_A, JRH_A
 - **Gods, gandharvas, rākṣasas, Rāma Jāmadagnya:** SUR_C, SHV_A, SHV_B, GCH_A, ANG_A, CTS_B, GHT_A, GHT_B, ALM_A, PRM_A

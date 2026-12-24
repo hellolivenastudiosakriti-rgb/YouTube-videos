@@ -160,7 +160,10 @@ Two different armours: golden in the Virāṭa battle, white in the war. Do not 
 | Dhṛṣṭadyumna | out of the fire with diadem, armour, sword, arrows, bow, on a chariot, roaring (1.155.37–40). War horses the colour of doves (7.22.33) |
 | Śikhaṇḍin | copper-red horses like unbaked clay pots (7.22.13) |
 | Drupada | golden umbrella; bay horses with forehead marks (7.22.6–7) |
-| Virāṭa | armour of a hundred suns, a hundred whorls, dots and eyes (4.30.12); horses the colour of pāṭala flowers (7.22.9) |
+| Virāṭa | armour of a hundred suns, a hundred whorls, dots and eyes (4.30.12), first worn on screen in B32, `P2C06S26-07`; a standard like sun and moon on a car plated with gold (4.30.17); horses the colour of pāṭala flowers (7.22.9) |
+| Śatānīka, Madirāśva, Sūryadatta, Śaṅkha (Matsyas) | their armours, 4.30.10–14: see `05_PROPS_CHAIN.md`, `PR_ARMOUR_MATSYA` |
+| Suśarman of Trigarta | a golden chariot (4.31.18), a mace (4.32.5); a younger brother beside him (4.32.4) |
+| the four brothers under other names | borrowed coats of scales, "strong and supple" (4.30.24), bows of the Matsya armoury; nothing of their own: their weapons are in the śamī (4.5) |
 | Uttara | golden LION banner, white silver-like horses (4.33.17). The lion is left at the foot of the śamī (4.41.2); it is the same chariot under Arjuna's ape |
 | Prativindhya | white horses with black necks (7.22.20) |
 | Sutasoma | horses like bean flowers (7.22.21) |

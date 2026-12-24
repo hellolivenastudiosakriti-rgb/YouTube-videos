@@ -1699,3 +1699,29 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 - `LOC_VIRATA_COURT`: the quiet days
 - `LOC_VIRATA_PALACE`: the last dot
 - `LOC_VIRATA_PLAINS`: the land without fear
+
+## B32 · The Trigarta battle · year 54
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| ARJ_G | Arjuna · Bṛhannaḍā | ~52 |
+| DRP_E | Draupadi · Sairandhrī | ~50 |
+| YUD_F | Yudhishthira · Kaṅka | ~54 |
+| YUD_K | Yudhishthira · Kaṅka in borrowed armour | ~54 |
+| BHM_F | Bhima · Ballava (cook) | ~53 |
+| BHM_L | Bhima · Ballava in borrowed armour | ~53 |
+| NAK_F | Nakula · Granthika (horse-master) | ~51 |
+| NAK_J | Nakula · Granthika in borrowed armour | ~51 |
+| SAH_F | Sahadeva · Tantipāla (cowherd) | ~51 |
+| SAH_J | Sahadeva · Tantipāla in borrowed armour | ~51 |
+| VRT_A | Virata · Rājā | ~71 |
+| VRT_C | Virata · In the armour of a hundred suns | ~71 |
+| UTA_A | Uttaraa · Rājakumārī | ~15 |
+| SSM_A | Susharman · — | ~50 |
+| SNK_A | Shankha · — | ~25 |
+
+**Places:**
+- `LOC_VIRATA_COURT`: the day of the cowherd
+- `LOC_VIRATA_PALACE`: the last dot
+- `LOC_VIRATA_PALACE`: the king is away
+- `LOC_VIRATA_PLAINS`: the raid and the night battle

@@ -847,6 +847,16 @@ How to read a note:
 - **HOOK@149 · "Let the tree be":** Yudhiṣṭhira: "Free him, Bhīma." Bhīma: "This great tree stands like a mace; I'll tear it up" (4.32.16). Yudhiṣṭhira: "If you do superhuman deeds with a tree, people will know: 'that is Bhīma'. Take a human weapon" (4.32.17–19).
 - **SET@150:** Bhīma pulls Suśarman's charioteer down (4.32.28–29). Virāṭa jumps down, grabs Suśarman's own mace and strikes him: "though old, he moved about, mace in hand, like a young man" (4.32.31). Bhīma seizes Suśarman "like a lion seizing a small deer" (4.32.32). Virāṭa: "you are all lords of the Matsyas" (4.32.36–39).
 - **Not CE:** Bhīma kicking Suśarman's head (*0602–*0606); Suśarman's release (App. 32). The CE does not tell the release.
+- **Notes from the screenplay (24 Dec):**
+  - Six scenes, 5:00, 16 spoken lines, 44 pādas checked. Speech 52%: it is a battle.
+  - *Rudatī*, "weeping", stands five times in the Virāṭa Parva: four times for Draupadī, once for this king, who had not helped her (4.15.13; 4.32.9). *Parāmr̥ṣṭaḥ* (4.32.12) is the word for Kīcaka's hand. The film uses the frame of the kick again, against the moon, and says nothing.
+  - "We lived happily… the debt of that stay… nothing rash… people will know" (4.32.13, 18) is the talk of Ekacakrā over again (1.150.5, 13, 20, 27), with Yudhiṣṭhira in his mother's place.
+  - Superhuman deeds are forbidden (4.32.18) and praised the same night (4.32.36).
+  - The only advice he gives the king: freedom from cruelty (4.32.47), the answer of the lake (3.297.55, 71).
+  - The victory is proclaimed towards the same sunrise that the Kurus had fixed for their raid (4.32.50; 4.42.11).
+  - Not CE as well: Kaṅka's "fourfold weapon" (*0559); headless fighters (App. 30); "a śūdra has saved me" (App. 33).
+  - Production: `P2C06` old S26 (1:15) becomes S26–S31 (5:00); old S27–S34 are now S32–S39. `P2C06` ≈124:00 – 168:15. Part 2 is 223:15.
+- **Screenplay:** `../03_Screenplays/1B/B32_Trigarta_Yuddh.md` (v1, 24 Dec).
 
 **B33 · Uttara and Bṛhannaḍā (2:31–2:37)**
 - **HOOK@151:** the Kuru raid from the north. The herdsman finds Prince Bhūmiṃjaya among the women: "The king left you as guardian of the empty city" (4.33.10–11).

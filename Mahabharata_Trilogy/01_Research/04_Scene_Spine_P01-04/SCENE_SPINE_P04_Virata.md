@@ -494,14 +494,25 @@ VI-04-06 · Title · TAG · CE ref
 - Lines (CE): Virāṭa to Śatānīka: "Kaṅka, Ballava, the cowherd and Dāmagranthi — they will fight, I think. Give them chariots and armour. Men with such limbs surely fight" (4.30.19–21).
 - The four brothers follow Virāṭa; Arjuna stays behind (4.30.25). The Matsya army: 8,000 chariots, 1,000 elephants, 60,000 horses (4.30.28).
 - ⚠ Not CE: Kaṅka asking to go, "I learned a fourfold weapon from a ṛṣi" (*0559); the cowherds fighting back (App. 29).
+- Line (CE), exact: the cowherd: "Having beaten us in battle and humiliated us with our kinsmen… save them, lord of men; let your cattle not be lost" (4.30.7).
+- ⚠ Dāmagranthi is Nakula (4.30.22; 4.18.32). *channarūpāḥ*, "their form hidden" (4.30.25).
+- ⚠ Echo: *rathāt praskandya kuṇḍalī*: the cowherd here (4.30.4), Bhīma in 4.32.32.
+- Film: B32.1. Ganguli: Section XXXI.
 
 **VI-05-09 · The battle at sunset** · `MAIN` · CE 4.31
 - They reach the Trigartas as the sun declines (4.31.1). Arrows hide the sun; blood settles the dust (4.31.2–14). Śatānīka kills a hundred, Viśālākṣa four hundred (4.31.15). Virāṭa kills 500 chariot-fighters (4.31.17) and meets Suśarman of the golden chariot (4.31.18–23). Night and dust hide the armies (4.31.24).
 - ⚠ Not CE: headless trunks fighting on (App. 30).
+- Narration (CE), exact: "The dust of the earth rose so that nothing could be made out; birds, covered by the army's dust, fell to the ground. By the arrows that came and went the sun was hidden, and the sky shone as if it were full of fireflies" (4.31.5–6).
+- Two bulls in one cow-pen (4.31.19).
+- Film: B32.2. Ganguli: Section XXXII.
 
 **VI-05-10 · Moonrise; Virāṭa taken "like a weeping bride"** · `MAIN` · CE 4.32.1–10
 - The moon rises and the battle resumes (4.32.1–3). Suśarman and his younger brother leap down with maces and kill Virāṭa's horses and rear-guards; they take the chariotless king alive (4.32.4–8).
 - Suśarman carries him off "like a weeping bride" on his own chariot (4.32.9). The Matsyas flee (4.32.10).
+- Narration (CE), exact: "In a world drowned in darkness and dust they stood for one muhūrta in battle order. Then the moon rose" (4.32.1–2); "Suśarman tore him away like a weeping young bride, lifted him on to his own chariot, and drove off" (4.32.9).
+- ⚠ Echo: *rudatī*: of Draupadī before this same king (4.15.13; also 4.14.17; 4.15.37; 4.16.3). *jīvagrāham*: Duryodhana in 3.231.6.
+- ⚠ 4.32.8 *pārṣṇisārathī*: the two drivers behind.
+- Film: B32.3. Ganguli: Section XXXIII.
 
 **VI-05-11 · "Let the tree be"** · `MAIN` · CE 4.32.11–21
 - Lines (CE): Yudhiṣṭhira: "The Matsya king has been seized. Free him, Bhīma. We have lived here happily; you must repay that lodging" (4.32.11–13).
@@ -509,6 +520,9 @@ VI-04-06 · Title · TAG · CE ref
 - Lines (CE): Yudhiṣṭhira: "Don't be rash, Bhīma; let the tree be. If you do superhuman deeds with a tree, people will know: 'that is Bhīma' (4.32.17–18). Take a human weapon — a bow, a spear, a sword, an axe" (4.32.19–20). "The twins will guard your wheels" (4.32.21).
 - ⚠ Not CE: Bhīma dropping the tree and taking a bow (*0593–*0594, App. 31).
 - Film: **the CE place of the famous "tree" line** — here, in the Trigarta battle, not in the Kīcaka hall.
+- ⚠ Echo: *parāmr̥ṣṭaḥ* (4.32.12): Kīcaka's hand in 4.15.6, 7. *uṣitāḥ sukham… vāsasya niṣkr̥tiḥ* (4.32.13): Kuntī in 1.150.13, 20; *sāhasam*: 1.150.5; people must not know: 1.150.27.
+- ⚠ The time is already past (4.30.2). The CE does not say why they still hide.
+- Film: B32.4. Ganguli: Section XXXIII.
 
 **VI-05-12 · Suśarman seized; the old king with a mace** · `MAIN` · CE 4.32.22–35
 - Yudhiṣṭhira kills a thousand, Bhīma seven hundred, Nakula seven hundred, Sahadeva three hundred (4.32.24–25).
@@ -516,12 +530,20 @@ VI-04-06 · Title · TAG · CE ref
 - Virāṭa jumps from Suśarman's chariot, grabs Suśarman's own mace and strikes him; "though old, he moved about, mace in hand, like a young man" (4.32.31).
 - Bhīma seizes the Trigarta king "like a lion seizing a small deer" (4.32.32). The cattle are turned back; they spend the night on the field (4.32.34–35).
 - ⚠ Not CE: a hawk formation and other kill counts (*0579); Suśarman fleeing and being taunted (*0598–*0601); Bhīma dragging him by the hair and kicking his head (*0602–*0606); "say 'I am a slave'" and his release (App. 32).
+- Narration (CE), exact: "Then Virāṭa leapt from Suśarman's chariot, took that man's own mace and struck him with it. Old as he was, he moved about, mace in hand, like a young man" (4.32.31).
+- ⚠ *vr̥ddho ’pi taruṇo yathā*: again of Droṇa in 7.7.9, who kills Virāṭa in 7.161.34. No hint of it in Part 2.
+- ⚠ "The divine weapon" (4.32.22), three verses after "a human weapon" (4.32.19–20).
+- Film: B32.5; the night on the field (4.32.35) B32.6. Ganguli: Section XXXIII.
 
 **VI-05-13 · "You are all lords of the Matsyas"** · `MAIN` · CE 4.32.36–50
 - Lines (CE): Virāṭa: "As my gems are mine, so they are yours; I'll give you adorned girls, wealth, whatever you wish. By your valour I am freed — you are all lords of the Matsyas" (4.32.36–39).
-- Lines (CE): to Yudhiṣṭhira: "Come, I will consecrate you; be our Matsya king… Vaiyāghrapadya, homage to you!" (4.32.42–45). Yudhiṣṭhira: "The enemy is in your power… let messengers go to your city with the news of victory" (4.32.45–47).
+- Lines (CE): to Yudhiṣṭhira: "Come, I will consecrate you; be our Matsya king… Vaiyāghrapadya, homage to you!" (4.32.42–45). Yudhiṣṭhira: "I am glad of your words… let messengers go to your city with the news of victory" (4.32.46–47).
 - The messengers ride through the night and proclaim the victory at sunrise (4.32.48–50).
 - ⚠ Not CE: Virāṭa praising "the śūdra Valala"; Kaṅka asking Suśarman's release (App. 33). The CE does not narrate Suśarman's release.
+- Lines (CE), exact: Virāṭa: "It is because of you that today I see my kingdom, and myself; and the enemy who began it is in our power" (4.32.45). Yudhiṣṭhira: "Be always given to freedom from cruelty, be always very happy" (4.32.47).
+- ⚠ Echo: *atimānuṣa*: forbidden in 4.32.18, praised in 4.32.36. *ānr̥śaṁsya*: 3.297.55, 71. "Come, I will consecrate you": compare 4.6.6, 11.
+- ⚠ The same sunrise: 4.32.50 and 4.42.11 (the Kurus on the eighth, "towards sunrise").
+- Film: B32.6. Ganguli: Section XXXIV.
 
 ---
 

@@ -67,7 +67,7 @@ What this file is for: an actor must know, in every scene, what the character ha
 | Bhīma to Draupadī | "a month and a half; you will be a king's queen" (4.20.13) | B29, `P2C06S12-06` | "thirteen days" (4.23.27), B30, `P2C06S21-06`; the year full: Bhīṣma counts it, 4.47.1–6 | the charcoal strokes |
 | Bhīma to Draupadī | "today I will kill that Kīcaka, with his kinsmen" (4.21.1) | B30, `P2C06S13-02` | 4.21.42–60; 4.22.25: a hundred and five kinsmen, one night later, `P2C06S19-07` | the word "kinsmen" is said last, quietly |
 | Bhīma to Draupadī | "then I will kill Duryodhana and win the earth" (4.21.34) | B30, `P2C06S15-05` | the war (9.57) [check when Part 3 is written] | she asks him to do it in secret, for the sake of the pledge (4.21.35) |
-| Draupadī to the queen | "let the king bear with me for just thirteen days" (4.23.27) | B30, `P2C06S21-06` | the raid, the thrones (4.65, B42) | thirteen dots on the kitchen wall |
+| Draupadī to the queen | "let the king bear with me for just thirteen days" (4.23.27) | B30, `P2C06S21-06` | "and the king too will be joined to good" (4.23.28): he is freed (4.32.39, 45, B32, `P2C06S31`); the thrones (4.65, B42) | thirteen dots on the kitchen wall; the last one is wiped away in `P2C06S26-01` |
 | Duryodhana | "if they are recognised before the time they will go into the forest again for just so long" (4.25.6; the stake of 2.67.10) | B31, `P2C06S23-04` | 4.42; Bhīṣma counts: the time is full (4.47.1–5, B36) | the water-clock |
 | Droṇa | "such men do not perish… they wait for the rising of their time" (4.26.1, 6) | B31, `P2C06S23-08` | 4.35 onward | Draupadī's own words in the kitchen (4.19.7, `P2C06S11`) |
 | Sudeṣṇā | "as a female crab conceives her own death, so I think it is to have you live here" (4.8.26) | B26, `P2C05S44-07` | her brother (4.21) and his hundred and five (4.22.25), B30 | she knew, and took her in |
@@ -114,7 +114,7 @@ Before every scene ask: does this face know it yet?
 | Rasātala: the body of vajra and flowers; the asuras in Bhīṣma, Droṇa and Kṛpa; Naraka in Karṇa; **Indra will take Karṇa's armour** (3.240.6–21) | Duryodhana alone, and he takes it for a dream (3.240.29) | 3.240 | everybody: "he told nobody" (3.240.34). So he never warns Karṇa. When the armour is gone (3.294.40) there is one second in which his face remembers [DESIGN], `P2C05S21-02` | never told. No character may speak of it in any part |
 | why Duryodhana went to Dvaitavana | Duryodhana, Karṇa, Śakuni, Duḥśāsana; Indra (3.235.3); Citrasena | 3.226–3.227 | Dhṛtarāṣṭra is told "to count the cattle" (3.228.20) | Citrasena says it to Arjuna (3.235.4), and Yudhiṣṭhira is told (3.235.11) |
 | Śiva's boon at Gaṅgādvāra (3.256.28) | Jayadratha alone | B20 | everybody. The CE does not say that he tells anyone; on the thirteenth day Dhṛtarāṣṭra has to ask how one man could hold them (7.41.8–10), and Saṃjaya knows | 7.41.11–17, 7.42.17–19. Until then no Pāṇḍava may speak of it |
-| Virāṭa's guests | the five, Draupadī, Dhaumya | 4.1–4.5 | Virāṭa, Sudeṣṇā, Uttara (until 4.40), the spies (4.24.17). At Hāstinapura **nobody** knows in B31: Bhīṣma describes the land without naming it (4.27.12–27), Suśarman and Duryodhana describe the same land (4.29.8–11, 24–26), and no face may show that it has noticed. App. I Nos. 27–28 are not CE | 4.40; 4.64–4.66 |
+| Virāṭa's guests | the five, Draupadī, Dhaumya | 4.1–4.5 | Virāṭa, Sudeṣṇā, Uttara (until 4.40), the spies (4.24.17). At Hāstinapura **nobody** knows in B31: Bhīṣma describes the land without naming it (4.27.12–27), Suśarman and Duryodhana describe the same land (4.29.8–11, 24–26), and no face may show that it has noticed. App. I Nos. 27–28 are not CE. In B32 Virāṭa sees that the four are fighting men (4.30.21) and that their valour is "superhuman" (4.32.36), and still does not know them | 4.40; 4.64–4.66 |
 
 ## 4. Wounds, scars and lost things
 
@@ -142,4 +142,6 @@ Before every scene ask: does this face know it yet?
 - **Karṇa's head, wet with the consecration and then with his father's tears** (1.127.2–4): whenever Karṇa is offered a crown, his hand goes to his hair. [DESIGN]
 - **Khāṇḍava:** Maya's life (1.219.35–39) pays for the hall; Takṣaka's lost wife (1.218.4–11) pays with the serpent arrow and the snake sacrifice.
 - **The wet clothes in Maya's hall** (2.43) are in Duryodhana's mind in every scene until 2.60.
+- **"The debt of that stay"** (4.32.13): Kuntī's words at Ekacakrā (1.150.13, 20). Yudhiṣṭhira says them now, and Bhīma pays, as he did then. After B32 the brothers owe Virāṭa nothing; he owes them (4.32.39).
+- **"Always freedom from cruelty"** (4.32.47): the answer of the lake (3.297.55, 71) given to a king. It is remembered when Virāṭa throws the dice at him (4.63, B41). [DESIGN]
 - **"The boat"** (2.64.3): Karṇa himself says that she carried them ashore. In Part 3 he remembers it. [DESIGN]

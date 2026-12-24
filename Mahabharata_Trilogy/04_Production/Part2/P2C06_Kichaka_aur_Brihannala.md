@@ -1,4 +1,4 @@
-# P2C06 · कीचक और बृहन्नडा — भाग २, अध्याय ६ (≈124:00 – 164:30)
+# P2C06 · कीचक और बृहन्नडा — भाग २, अध्याय ६ (≈124:00 – 168:15)
 **Logline:** Ek senapati raja ke saamne rani ki dasi ko laat maarta hai — aur ek rasoiya andhere mein use woh "sparsh" deta hai jo usne pehle kabhi nahi chhua. Phir Kuru sena Matsya ki gaayein lootne aati hai, aur ek kinnar-vesh nritya-shikshak rath ki rassi pakad kar Gāṇḍīva uthata hai.
 **Chapter hook (end):** Virāṭa ke sinhasanon par shwet vastron mein paanch purush — "ye to Indra ke aasan ke yogya hain."
 > **CE note:** Bṛhannaḍā ka vesh Arjuna ka apna chuna hua chhal hai — "main ṣaṇḍhaka hoon" ki pratigya, kyunki pratyancha ke ghaav chhupaaye nahi chhupte (4.2.21–22). **Urvaśī ka shaap CE mein nahi** — woh Āraṇyaka App. I No. 6 (03_006_0135, 0147) hai.
@@ -713,30 +713,164 @@
 
 ---
 
-## P2C06S26 · EXT. SOUTHERN FIELDS — VIRĀṬA FREED · ⏱ 1:15
-- **LOC:** LOC_VIRATA_PLAINS (day)
-- **CAST:** VRT_A, BHM_F, YUD_F, SSM_A, X_SAMSHAPTAKA, CR_COW
-- **CE:** 4.30–4.33 (Virāṭa taken alive "like a weeping bride" 4.32.8–9; "repay the stay" 4.32.12–13; the tree 4.32.16–20)
-- **MUSIC:** MUS_P2C06_E (short)
-- **SFX:** SFX_ARROW_VOLLEY, SFX_CHARIOT_ROLL
+## P2C06S26 · INT./EXT. THE KITCHEN WALL; VIRĀṬA'S HALL AND YARD; THE GATE — DAY: THE THIRTEENTH YEAR IS OVER · ⏱ 1:16
+- **LOC:** LOC_VIRATA_PALACE (the kitchen wall; a high window over the gate; day); LOC_VIRATA_PLAINS (the grazing grounds, afternoon); LOC_VIRATA_COURT (the hall; the armoury yard)
+- **CAST:** DRP_E, SSM_A, X_SAMSHAPTAKA, X_GOPA, CR_COW, VRT_A, VRT_C, X_MATSYA_COURT, X_MATSYA_KIN, SNK_A, YUD_F, BHM_F, NAK_F, SAH_F, YUD_K, BHM_L, NAK_J, SAH_J, X_SOLDIER_MATSYA, CR_ELEPHANT_WAR, CR_HORSE_WAR, ARJ_G
+- **CE:** 4.30.1–30 (the agreed time fully past 4.30.2; at the end of the thirteenth year Suśarman seizes the cattle 4.30.3; the cowherd in earrings leaps from his chariot 4.30.4; the hall, with the Pāṇḍavas in it 4.30.5–6; "by the hundred thousand" 4.30.7; five armours 4.30.10–14; the banner like sun and moon 4.30.17; "Kaṅka, Ballava, the cowherd and Dāmagranthi" 4.30.19; "limbs like heroes'" 4.30.21; chariots and armour for the four 4.30.20–24; "their form hidden… four brothers" 4.30.25; elephants of sixty years 4.30.26; 8,000 chariots 4.30.28. NOT CE: Kaṅka asks to go *0559; the cowherds fight back App. I No. 29)
+- **HOOK:** Deewar par ek hi bindu bacha tha. Ab woh bhi nahi. Aur raja ko apne rasoiye ki baahein dikh gayi hain.
+- **MUSIC:** MUS_P2C06_R
+- **AMB:** none on the wall; SFX_AMB_PASTURE; in the hall SFX_AMB_COURT
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | SSM_A, X_SAMSHAPTAKA, CR_COW | wide — the herds raided | — | — | cattle |
-| 02 | 8 | ING | VRT_A, SSM_A | MS — Virāṭa, chariotless, hauled onto Suśarman's car "like a weeping bride" | — | — | — |
-| 03 | 8 | F2V | YUD_F, BHM_F | two-shot | — | L01 | — |
-| 04 | 8 | F2V | BHM_F | MCU — eyeing a great tree like a mace | — | L02 | — |
-| 05 | 8 | F2V | YUD_F | MCU | — | L03 | — |
-| 06 | 8×2 | ING | BHM_F | STY_ACTION — with an ordinary bow and his bare hands he storms Suśarman's car; the king freed | — | — | SFX_ARROW_VOLLEY |
+| 01 | 4 | INS | DRP_E | the kitchen wall as in `P2C06S25-11`: ten strokes, a row of smears, one dot; a hard black thumb comes down on it, stays for a breath, and wipes it away [DESIGN] | (4.30.1–2) | — | silence; one breath let go |
+| 02 | 8 | ING | SSM_A, X_SAMSHAPTAKA, CR_COW, X_GOPA | afternoon; white herds on green; a line of horsemen with ash on their foreheads comes over a low hill like a second herd; on a golden chariot a man with an old scar; the cows begin to run, all one way | (4.30.2–3) | L01 | SFX_CATTLE_DRIVEN |
+| 03 | 3 | ING | X_GOPA | a light chariot, much too fast, in a cloud of its own dust; before it stands, a man in earrings has leapt off | (4.30.4) | — | SFX_CHARIOT_ROLL, stopping |
+| 04 | 3 | ING | VRT_A, X_MATSYA_COURT, YUD_F, BHM_F, NAK_F, SAH_F, X_GOPA | the hall: an old king among warriors and ministers; and, if one knows where to look, a gambler, a cook, a groom, a cowherd in red; the man in earrings falls on his knees between them | (4.30.5–6) | — | SFX_AMB_COURT dies |
+| 05 | 6×2 | F2V | X_GOPA, VRT_A | out of breath, ashamed; second half: the old king has begun to rise at "your cows" | (4.30.7) | L02 | — |
+| 06 | 3 | ING | X_MATSYA_COURT, VRT_A | a hall turns over: benches, shields, everybody at once; in the middle four men have not moved | (4.30.8–9) | — | SFX_ARMOUR_FOLEY; MUS_P2C06_R |
+| 07 | 5×2 | INS | X_MATSYA_KIN, VRT_C, SNK_A | five armours, two seconds each, buckled by hands: dark iron under molten gold; all iron, plate on plate; a hundred suns, a hundred whorls, a hundred dots, a hundred eyes, on an old broad chest; a hundred lotuses standing out on gold; white, with a hundred eyes, on a tall young man | (4.30.10–14) | — | one buckle for each |
+| 08 | 4 | ING | VRT_C, X_SOLDIER_MATSYA | the yard: on a car plated with gold a great standard goes up, and passes in front of the sun like a second one | (4.30.15–18) | — | cloth in the wind |
+| 09 | 7×2 | F2V | VRT_C, X_MATSYA_KIN, YUD_F, BHM_F, NAK_F, SAH_F | to his younger brother, across the yard, pointing with his chin; second half: what he looks at: four men with sleeves rolled up, trying to look like servants | (4.30.19, 21) | L03 | — |
+| 10 | 6 | ING | YUD_K, BHM_L, NAK_J, SAH_J | borrowed armour goes on over a white cotton cloth, over soot, over leather, over red; for a moment, while a strap is pulled tight, four backs straighten in exactly the same way | (4.30.20–25) | — | leather; four breaths |
+| 11 | 5 | ING | X_SOLDIER_MATSYA, CR_ELEPHANT_WAR, CR_HORSE_WAR | out of the gate: elephants like hills that walk, chariots, horses without end, all on one broad track of small hoofprints | (4.30.26–30) | — | SFX_ELEPHANT_TRUMPET |
+| 12 | 4 | F2V | ARJ_G | [BRIDGE] a high window over the gate; Bṛhannaḍā looks down; four fingers rest on the sill, and then the thumb | (4.30.25) | — | far drums |
 
 **DIALOGUE**
-- L01 · YUD_F · VOX_05 · [urgent] मत्स्यराज को त्रिगर्त ने पकड़ लिया है — छुड़ाओ उन्हें। हम यहाँ सुख से रहे हैं, भीमसेन — उस वास का ऋण तुम्हें चुकाना है। {CE 4.32.12–13}
-- L02 · BHM_F · VOX_06 · [eager] यह मोटे तने वाला वृक्ष — गदा जैसा खड़ा है। इसी को उखाड़कर शत्रुओं को भगाऊँगा! {CE 4.32.16}
-- L03 · YUD_F · VOX_05 · [sharp] मत करो यह साहस, भीम — वृक्ष यहीं रहने दो। वृक्ष से अमानुषी काम करते देखेंगे, तो लोग पहचान लेंगे — "यह भीम है!" कोई मानुषी शस्त्र लो — धनुष, शक्ति, खड्ग या फरसा। {CE 4.32.18–19}
+- L01 · VAI_A (V.O.) · VOX_00 · [quiet, a book being closed; then it opens again] उनका तय समय पूरा बीत चुका।… और उस तेरहवें वर्ष के अंत में सुशर्मा ने झपटकर बहुत-सा गोधन पकड़ लिया। {CE 4.30.2ab, 3}
+- L02 · X_GOPA · VOX_U97 · [out of breath, ashamed] हमें और हमारे बंधुओं को युद्ध में जीतकर, अपमानित करके, त्रिगर्त आपकी लाखों गायें हाँके ले जा रहे हैं! उन्हें बचाइए, नरेंद्र; आपके पशु नष्ट न हो जाएँ। {CE 4.30.7}
+- L03 · VRT_C · VOX_62 · [an old soldier who trusts his eyes; delighted by them at the end] कंक, बल्लव, ग्वाला और पराक्रमी दामग्रंथि भी लड़ेंगे: मेरी बुद्धि यही कहती है, इसमें संशय नहीं।… वीरों जैसे अंग, गजराज की सूँड़ जैसी भुजाएँ! ये कभी न लड़ें, यह मेरा मन नहीं मानता। {CE 4.30.19, 21}
 
 ---
 
-## P2C06S27 · INT. HAREM — "SĀRATHI HO TO…" · ⏱ 1:30
+## P2C06S27 · EXT. THE GRAZING GROUNDS OF MATSYA — SUNSET: FIREFLIES · ⏱ 0:44
+- **LOC:** LOC_VIRATA_PLAINS (sunset; dust)
+- **CAST:** X_SOLDIER_MATSYA, X_SAMSHAPTAKA, X_MATSYA_KIN, VRT_C, SSM_A, CR_ELEPHANT_WAR, CR_HORSE_WAR, CR_COW
+- **CE:** 4.31.1–24 (the sun declining 4.31.1; elephants under the goad 4.31.3; the sun hanging low 4.31.4; dust, birds 4.31.5; the sun hidden, fireflies 4.31.6; like against like 4.31.8; an earring, an arm with sandal paste 4.31.11–13; the dust laid 4.31.14; Śatānīka and Viśālākṣa, Sūryadatta and Madirāśva 4.31.15–16; the golden chariot 4.31.18; two bulls in a cow-pen 4.31.19; rain from two clouds 4.31.20; dusk 4.31.24. NOT CE: headless men fighting on App. I No. 30; the earth like a girl in red *0576)
+- **HOOK:** Baanon se soorya chhip jaata hai; aur phir unhi baanon se aasmaan chamakta hai.
+- **MUSIC:** MUS_P2C06_S
+- **AMB:** SFX_AMB_BATTLE_NEAR, inside dust: near and dull
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 5 | ING | X_SOLDIER_MATSYA, X_SAMSHAPTAKA, CR_COW | very wide, low sun: two long lines of dust run towards each other; between them, quite calm, a great white herd | (4.31.1–2) | — | SFX_ARMY_SHOUT, from both sides |
+| 02 | 4 | ING | CR_ELEPHANT_WAR, X_SOLDIER_MATSYA, X_SAMSHAPTAKA | elephants, goaded, come forward with the sun standing on their backs; then the shock [no wound is seen] | (4.31.3–4) | — | SFX_ELEPHANT_TRUMPET |
+| 03 | 5×2 | ING | X_SOLDIER_MATSYA | a wall of dust gets up from the ground and walks over men, horses, banners; second half: silence inside it; one after another small birds drop into the grass, grey with dust; one shakes itself | (4.31.5) | L01 | everything far off, as under water |
+| 04 | 7 | ING | X_SOLDIER_MATSYA | straight up: arrows cross and cross until the sun is a dull coin, and gone; then every arrow has caught the last gold, and the dark sky is full of fireflies | (4.31.6) | L02 | SFX_ARROW_VOLLEY, slowed to a hum; MUS_P2C06_S |
+| 05 | 5 | ING | X_SOLDIER_MATSYA, X_SAMSHAPTAKA, CR_HORSE_WAR | shapes in dust, chariot to chariot, foot to foot; an earring rolls out of the cloud and lies still; an arm with sandal paste on it; the dust sinks by itself, and the ground under it is dark | (4.31.7–14) | — | SFX_AMB_BATTLE_NEAR |
+| 06 | 4 | ING | X_MATSYA_KIN, X_SAMSHAPTAKA | the armour of iron and gold and another beside it go into the enemy's mass like two men into a river; two more after them | (4.31.15–16) | — | SFX_SWORD_CLASH |
+| 07 | 6 | ING | VRT_C, SSM_A | two golden chariots go round each other, closer and closer; an old man and a scarred man roar at each other like two bulls in one pen; arrows come down like rain from two clouds | (4.31.17–23) | — | SFX_CHARIOT_ROLL; two voices, no words |
+| 08 | 3 | ING | X_SOLDIER_MATSYA, X_SAMSHAPTAKA | dusk: friend and enemy are the same grey shape; the frame goes black | (4.31.24) | — | the music breaks off |
+
+**DIALOGUE**
+- L01 · VAI_A (V.O.) · VOX_00 · [level, inside the dust] धरती की धूल ऐसी उठी कि कुछ भी पहचाना न जाता था; सेना की धूल से ढके पक्षी भूमि पर गिर पड़े। {CE 4.31.5}
+- L02 · VAI_A (V.O.) · VOX_00 · [very soft, with wonder] आते-जाते बाणों से सूर्य छिप गया, और आकाश ऐसे चमका जैसे जुगनुओं से भरा हो। {CE 4.31.6}
+
+---
+
+## P2C06S28 · EXT. THE SAME FIELD — NIGHT, THEN MOON: LIKE A WEEPING YOUNG BRIDE · ⏱ 0:46
+- **LOC:** LOC_VIRATA_PLAINS (black night; then a half moon [DESIGN])
+- **CAST:** X_SOLDIER_MATSYA, X_SAMSHAPTAKA, SSM_A, VRT_C, YUD_K, BHM_L, NAK_J, SAH_J, CR_HORSE_WAR
+- **CE:** 4.32.1–11 (one muhūrta in the dark 4.32.1; the moon 4.32.2; the battle again 4.32.3; Suśarman and his younger brother 4.32.4; they leap down with maces 4.32.5; the Matsya army crushed 4.32.7; taken alive 4.32.8; "like a weeping young bride" 4.32.9; the Matsyas flee 4.32.10. NOT CE: *0588–*0589 the whole army running to all quarters)
+- **HOOK:** Wahi frame jo sabha ke dwaar par tha. Aaj us haath ke neeche raja khud hai.
+- **MUSIC:** none (SIL), from the moon on only the field
+- **AMB:** SFX_HORSES_BLOW; thousands of people breathing
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 7×2 | ING | X_SOLDIER_MATSYA, X_SAMSHAPTAKA | black; only breath, a horse, a bit of harness; nobody moves; second half: a half moon lifts out of the hills, and there they stand, two armies in perfect order, a spear's length apart | (4.32.1–2) | L01 | SFX_HORSES_BLOW |
+| 02 | 4 | ING | X_SOLDIER_MATSYA, X_SAMSHAPTAKA | one long moment they see each other; then all of it again, silver now | (4.32.3) | — | SFX_ARMY_SHOUT |
+| 03 | 5 | ING | SSM_A, X_SAMSHAPTAKA | two golden cars side by side; the man with the scar and a younger one with the same jaw leap down with maces and run, low, towards the horses | (4.32.4–7) | — | SFX_MACE_SWING |
+| 04 | 4 | ING | VRT_C | a splendid chariot that does not move any more; loose traces; on it, quite alone, an old man with a hundred suns on his chest looks round for his driver | (4.32.8) | — | SFX_HORSE_NEIGH, running away |
+| 05 | 2 | INS | VRT_C, SSM_A | the same frame as `P2C06S04-06`, against the moon instead of the sun: a hand closes, and pulls | (4.32.8) | — | every sound stops |
+| 06 | 8 | ING | SSM_A, VRT_C, CR_HORSE_WAR | he is shaken, lifted, thrown on to the other chariot like something that weighs nothing; four fast horses | (4.32.9) | L02 | SFX_CHARIOT_ROLL |
+| 07 | 4 | F2V | VRT_C | on the moving car, turned back; his crown is gone [DESIGN]; he looks at his people | (4.32.10) | — | wheels |
+| 08 | 3 | ING | X_SOLDIER_MATSYA | [BRIDGE] what he sees, framed like `P2C06S05-08`: a row of his own men; not one steps forward; one after another they turn, and run | (4.32.10) | — | feet |
+| 09 | 2 | ING | YUD_K, BHM_L, NAK_J, SAH_J | the crowd streams past four men who are standing | (4.32.11) | — | — |
+
+**DIALOGUE**
+- L01 · VAI_A (V.O.) · VOX_00 · [almost a whisper; it opens with the moon] अँधेरे और धूल में डूबे लोक में वे मुहूर्त भर व्यूह बाँधे खड़े रहे। फिर अँधेरे को हटाता चंद्रमा उगा, रात को निर्मल करता, युद्ध में क्षत्रियों को आनंदित करता। {CE 4.32.1–2}
+- L02 · VAI_A (V.O.) · VOX_00 · [without any colour] सुशर्मा ने उन्हें रोती हुई बहू की तरह झकझोरा, अपने रथ पर चढ़ाया, और तेज़ घोड़ों से निकल गया। {CE 4.32.9}
+
+---
+
+## P2C06S29 · EXT. THE SAME FIELD; A GREAT TREE — MOONLIGHT: LET THIS TREE STAND · ⏱ 0:52
+- **LOC:** LOC_VIRATA_PLAINS (moonlight; one great tree)
+- **CAST:** YUD_K, BHM_L, NAK_J, SAH_J, X_SOLDIER_MATSYA
+- **CE:** 4.32.11–21 ("laid hands on… free him" 4.32.12; "we have all lived happily… the debt of that stay" 4.32.13; "at your command" 4.32.14; "watch me" 4.32.15; "stands there like a mace" 4.32.16; he looks at the tree like an elephant in rut 4.32.17; "let this tree stand… this is Bhīma" 4.32.18; "a human weapon" 4.32.19–20; the twins at his wheels 4.32.21. NOT CE: "do not roar like a lion" *0592; he lets go of the tree and takes a bow *0593)
+- **HOOK:** Ek bhai ko raja chhudana hai, doosre ko bhai ko chhupana hai. Beech mein ek ped khada hai.
+- **MUSIC:** MUS_P2C06_T (from shot 04)
+- **AMB:** the battle going away; wind in leaves
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 6×2 | F2V | YUD_K, BHM_L | men run past between them and the camera; he speaks low, quickly; second half: he has slowed down; he means it: a debt | (4.32.11–13) | L01 | running feet |
+| 02 | 2 | F2V | BHM_L, YUD_K | [BRIDGE] at "happily" the cook had looked at him; he is still looking; then he bends his head | (4.32.13) | — | — |
+| 03 | 5×2 | F2V | BHM_L | the first word obedient; second half: his eyes have found something behind his brother, and a slow joy comes into his face | (4.32.14, 16) | L02 | wind |
+| 04 | 4 | INS | BHM_L | the tree: a trunk like a pillar, a round crown, every leaf silver; it does stand there like a mace; under it a man looks up like an elephant in rut | (4.32.17) | — | leaves; MUS_P2C06_T |
+| 05 | 5×2 | F2V | YUD_K, BHM_L | quick, under his breath; second half: he looks round to see who is listening; the last three words are almost no sound | (4.32.18) | L03 | — |
+| 06 | 7 | F2V | YUD_K, BHM_L | he counts human things off on his fingers, like a man buying at a stall | (4.32.19–20) | L04 | — |
+| 07 | 4 | ING | NAK_J, SAH_J, BHM_L | two chariots draw up, one at each of his wheels; two faces that are almost one face; nobody has to say anything | (4.32.21) | — | SFX_CHARIOT_ROLL |
+| 08 | 3 | INS | BHM_L | [BRIDGE] in passing, a palm like a shovel pats the trunk, twice, as one pats a friend who has to stay at home | (4.32.18) | — | two dull knocks; a few leaves |
+
+**DIALOGUE**
+- L01 · YUD_K · VOX_05 · [low and quick; the last sentence slow] त्रिगर्त सुशर्मा ने मत्स्यराज को पकड़ लिया है; उन्हें छुड़ाओ, महाबाहो।… हम सब सुख से रहे, हर मनचाही चीज़ से सम्मानित। भीमसेन, उस वास का ऋण तुम्हें चुकाना है। {CE 4.32.12a–c, 13}
+- L02 · BHM_L · VOX_06 · [obedient; then happy, for the first time in a year] राजन्, आपकी आज्ञा से मैं इन्हें बचाऊँगा।… यह मोटे तने वाला महावृक्ष गदा जैसा ही खड़ा है। इसी को उखाड़कर शत्रुओं को खदेड़ दूँगा। {CE 4.32.14ab, 16}
+- L03 · YUD_K · VOX_05 · [under his breath, sharp; the last words almost no sound] दुस्साहस मत करो, भीम। यह पेड़ खड़ा रहने दो। पेड़ से ऐसे अमानुषी काम करते देखकर लोग जान जाएँगे: 'यह भीम है!' {CE 4.32.18}
+- L04 · YUD_K · VOX_05 · [practical, a list] कोई और शस्त्र लो, मनुष्यों वाला: धनुष, शक्ति, खड्ग या फरसा;… और राजा को जल्दी छुड़ाओ। {CE 4.32.19, 20cd}
+
+---
+
+## P2C06S30 · EXT. THE SAME FIELD — MOONLIGHT: OLD AS HE WAS (SET PIECE) · ⏱ 0:38
+- **LOC:** LOC_VIRATA_PLAINS (moonlight)
+- **CAST:** YUD_K, BHM_L, NAK_J, SAH_J, VRT_C, SSM_A, X_SOLDIER_MATSYA, X_SAMSHAPTAKA, CR_HORSE_WAR, CR_COW
+- **CE:** 4.32.22–34 (they drive on, showing the divine weapon 4.32.22; the Matsya army turns 4.32.23; Yudhiṣṭhira and Suśarman 4.32.26–27; Bhīma crushes the horses, kills the men behind, takes the driver from his seat 4.32.28–29; Śoṇāśva deserts 4.32.30; Virāṭa with Suśarman's own mace 4.32.31; the lion and the small deer 4.32.32; the army breaks 4.32.33; the cows turned back 4.32.34. NOT CE: Suśarman runs and is mocked *0598–*0601; Bhīma seizes him by the hair and kicks his head *0602–*0606; "say: I am a slave" App. I No. 32)
+- **HOOK:** Raja ko chhudaya nahi jaata. Raja khud kood padta hai, dushman ki hi gada lekar.
+- **MUSIC:** MUS_P2C06_T
+- **AMB:** SFX_AMB_BATTLE_NEAR
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 5 | ING | YUD_K, BHM_L, NAK_J, SAH_J, X_SOLDIER_MATSYA | STY_ACTION: four chariots wheel round in one movement, against the stream; over their bowstrings the air trembles, no light, and at once dust hides it [DESIGN]; behind them running men stop, and turn too | (4.32.22–23) | — | four strings, almost one note |
+| 02 | 4 | ING | YUD_K, SSM_A | a gambler's quiet hands, and arrows without a gap; the man with the scar answers, nine, and four | (4.32.26–27) | — | SFX_ARROW_VOLLEY |
+| 03 | 5 | ING | BHM_L, SSM_A, X_SAMSHAPTAKA, CR_HORSE_WAR | STY_ACTION: a chariot goes into the golden one like a boulder; the yoke breaks, the horses are gone [not seen hurt]; a big hand comes over the rail and lifts the driver out of his seat; the famous man at the wheel looks at that hand, and drives away | (4.32.28–30) | — | SFX_CHARIOT_CRASH |
+| 04 | 6×2 | ING | VRT_C, SSM_A | the old king jumps off the car that was carrying him away, has the other man's mace in his fist, and swings; second half: white beard flying, he goes round and round with it, feet light, forty years gone | (4.32.31) | L01 | SFX_MACE_CLASH; MUS_P2C06_T, almost a dance |
+| 05 | 5 | ING | BHM_L, SSM_A | an earring flashes; a leap; a hand takes a king by the harness and lifts him off the ground, without any anger, as a lion picks up something small | (4.32.32) | — | one breath knocked out |
+| 06 | 4 | ING | X_SAMSHAPTAKA | an army sees it; ash-marked faces; then only backs | (4.32.33) | — | SFX_ARMY_MARCH_FAR, running |
+| 07 | 3 | ING | CR_COW, SAH_J | moonlight: the white herd turns, all together, for home; beside it a man in armour whistles as cowherds do | (4.32.34) | — | bells; a whistle |
+
+**DIALOGUE**
+- L01 · VAI_A (V.O.) · VOX_00 · [a storyteller who likes this old man] तब विराट सुशर्मा के रथ से कूदे, उसी की गदा हाथ में ली, और उसी पर चोट की।… बूढ़े होकर भी वे गदा लिए ऐसे घूमे, जैसे कोई तरुण। {CE 4.32.31}
+
+---
+
+## P2C06S31 · EXT. THE FIELD; THE ROAD; THE RAMPART — NIGHT, THEN SUNRISE: BE YOU OUR KING · ⏱ 0:44
+- **LOC:** LOC_VIRATA_PLAINS (night; fires on the field [DESIGN]); LOC_VIRATA_PALACE (the rampart, sunrise)
+- **CAST:** VRT_C, YUD_K, BHM_L, NAK_J, SAH_J, X_MATSYA_KIN, X_SOLDIER_MATSYA, X_MATSYA_COURT, X_CITIZEN, ARJ_G, UTA_A, X_MAID
+- **CE:** 4.32.35–50 (modest, on the battlefield, that night 4.32.35; "of superhuman valour" 4.32.36; "my gems are yours" 4.32.37–38; "you are all the lords of the Matsyas" 4.32.39; hands joined 4.32.40–41; "come, I will consecrate you" 4.32.42; gems, cows, gold 4.32.43–44; "because of you I see my kingdom, and myself" 4.32.45; "given to freedom from cruelty… messengers" 4.32.46–47; the order 4.32.48–49; victory proclaimed towards sunrise 4.32.50; the second raid was fixed for the same sunrise 4.42.11. NOT CE: "a śūdra has saved me"; Kaṅka asks for Suśarman's release App. I No. 33)
+- **HOOK:** Jisne apna raaj paason mein khoya, use koi apna raaj de raha hai. Aur woh sirf ek salaah deta hai.
+- **MUSIC:** MUS_P2C06_U (it stops with the bangles)
+- **AMB:** SFX_AMB_CAMP_NIGHT; then early birds
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | ING | YUD_K, BHM_L, NAK_J, SAH_J, X_SOLDIER_MATSYA | fires on a dark field; a little outside the light four men sit, armour half undone, embarrassed at being looked at; one of them is asleep sitting up [DESIGN] | (4.32.35) | — | SFX_AMB_CAMP_NIGHT |
+| 02 | 7 | F2V | VRT_C, YUD_K | the old king has come over to them himself; he has forgotten to put his crown on again [DESIGN]; he says it to all four, one after the other | (4.32.36–39) | L01 | MUS_P2C06_U |
+| 03 | 2 | F2V | YUD_K, BHM_L, NAK_J, SAH_J | four pairs of hands, joined: that he is free is enough | (4.32.40–41) | — | — |
+| 04 | 5×2 | F2V | VRT_C, YUD_K | he holds out both hands to the gambler; second half: he looks at his own hands in the firelight as if they had come back from a long way off | (4.32.42–45) | L02 | — |
+| 05 | 2 | F2V | YUD_K | [BRIDGE] a man who once had a crown; the smallest smile | (4.32.45) | — | the fire |
+| 06 | 7 | F2V | YUD_K, VRT_C | gently; the first sentence is not politeness; the king hears that, and does not know why | (4.32.46–47) | L03 | — |
+| 07 | 2 | ING | X_MATSYA_COURT, VRT_C | three riders go off into the dark | (4.32.48–49) | — | hooves |
+| 08 | 7 | ING | X_MATSYA_COURT, X_CITIZEN | a road, a night in three shots; then grey, then rose; under the walls of the city they rise in their stirrupless saddles and shout; gates, drums, people running out | (4.32.50) | L04 | hooves, birds, then drums |
+| 09 | 3 | INS | ARJ_G, UTA_A, X_MAID | [BRIDGE] the rampart, sunrise: girls wave and jump towards the drums; one tall figure stands with its back to them and looks the other way; on the wrist white conch bangles have begun to tremble, by themselves | (4.42.11) | — | the music has stopped; a very small rattle |
+
+**DIALOGUE**
+- L01 · VRT_C · VOX_62 · [simple; he has been very frightened] आपके पराक्रम से आज मैं मुक्त हूँ, सकुशल हूँ; इसलिए आप सब ही मत्स्यों के स्वामी हैं। {CE 4.32.39}
+- L02 · VRT_C · VOX_62 · [generous, too loud; then quite quiet] आइए, मैं आपका अभिषेक करूँगा; आप हमारे मत्स्यराज हों!… आप ही के कारण आज मैं राज्य को और अपने आप को देख रहा हूँ। {CE 4.32.42ef, 45ab}
+- L03 · YUD_K · VOX_05 · [mild; every word meant] सदा अक्रूरता में लगे रहिए, सदा बहुत सुखी रहिए।… राजन्, आपके दूत तुरंत नगर जाएँ। {CE 4.32.47a–d}
+- L04 · VAI_A (V.O.) · VOX_00 · [wide awake, bright] दूत रात भर चले, और सूर्योदय के समय विराट के नगर के पास विजय की घोषणा करने लगे। {CE 4.32.50}
+
+## P2C06S32 · INT. HAREM — "SĀRATHI HO TO…" · ⏱ 1:30
 - **LOC:** LOC_VIRATA_PALACE (day)
 - **CAST:** UTR_A, DRP_E, UTA_A, ARJ_G, X_MAID
 - **CE:** 4.34–4.35 (the boast 4.34.1–9; Draupadī 4.34.12–16; Uttarā 4.35.3–7; Bṛhannaḍā demurs 4.35.14–16; the armour joke 4.35.17–18; dolls 4.35.22–25)
@@ -764,7 +898,7 @@
 
 ---
 
-## P2C06S28 · EXT. NORTHERN PLAIN — THE RUNAWAY PRINCE · ⏱ 1:45
+## P2C06S33 · EXT. NORTHERN PLAIN — THE RUNAWAY PRINCE · ⏱ 1:45
 - **LOC:** LOC_VIRATA_PLAINS (northern plain with dust from the Kuru host)
 - **CAST:** UTR_A, ARJ_G, X_SOLDIER_KURU
 - **CE:** 4.36 (terror 4.36.9–16; Arjuna 4.36.17–23; flight 4.36.24–27; the Kurus wonder 4.36.29–31; a hundred paces, the bribes 4.36.37–40; "hold my horses" 4.36.42–45)
@@ -791,7 +925,7 @@
 
 ---
 
-## P2C06S29 · EXT. THE ŚAMĪ TREE — "DAS NAAM" · ⏱ 2:45
+## P2C06S34 · EXT. THE ŚAMĪ TREE — "DAS NAAM" · ⏱ 2:45
 - **LOC:** LOC_SHAMI_CREMATION (day)
 - **CAST:** UTR_A, ARJ_G, ARJ_X, CR_APE_BANNER
 - **CE:** 4.38–4.41 (the "corpse" 4.38.9–12; "whose bow" 4.38.20; "where are the Pārthas" 4.39.1–4; identities 4.39.5–6; ten names 4.39.7–8; the vow 4.40.10–13; bangles, white cloth, Gāṇḍīva's roar 4.40.23–27; the ape banner 4.41.2–3)
@@ -825,7 +959,7 @@
 
 ---
 
-## P2C06S30 · EXT. THE KURU CAMP — BHĪṢMA COUNTS · ⏱ 1:30
+## P2C06S35 · EXT. THE KURU CAMP — BHĪṢMA COUNTS · ⏱ 1:30
 - **LOC:** LOC_VIRATA_PLAINS (day)
 - **CAST:** DUR_D, BHS_V, DRO_D, KRP_B, KRN_E, ASW_B, CR_APE_BANNER
 - **CE:** 4.42–4.48 (Duryodhana 4.42.3–5; the count 4.47.3–4; "they would choose death over a lie" 4.47.5, 4.47.9; the salute arrows 4.48.3–7)
@@ -849,7 +983,7 @@
 
 ---
 
-## P2C06S31 · EXT. NORTHERN PLAIN — ONE CHARIOT AGAINST ALL — ELEVATION #5 · ⏱ 3:30
+## P2C06S36 · EXT. NORTHERN PLAIN — ONE CHARIOT AGAINST ALL — ELEVATION #5 · ⏱ 3:30
 - **LOC:** LOC_VIRATA_PLAINS (day)
 - **CAST:** ARJ_X, UTR_A, KRN_E, DRO_D, ASW_B, KRP_B, BHS_V, DUR_D, CR_APE_BANNER, X_SOLDIER_KURU
 - **CE:** 4.49–4.60 (Karṇa leaves the field 4.49.22–23; Droṇa 4.53.15–18; the sabhā debt 4.55.1–5, 4.55.7–8, 4.55.13; Karṇa struck through the chest 4.55.23–25; Bhīṣma carried off senseless 4.59.44; Duryodhana 4.60.15–19)
@@ -879,7 +1013,7 @@
 
 ---
 
-## P2C06S32 · EXT. NORTHERN PLAIN — SAMMOHANA AND THE DOLLS' CLOTHS · ⏱ 2:00
+## P2C06S37 · EXT. NORTHERN PLAIN — SAMMOHANA AND THE DOLLS' CLOTHS · ⏱ 2:00
 - **LOC:** LOC_VIRATA_PLAINS (day)
 - **CAST:** ARJ_X, UTR_A, BHS_V, DRO_D, KRP_B, KRN_E, ASW_B, DUR_D, X_SOLDIER_KURU
 - **CE:** 4.61 (sammohana and the conch 4.61.8–11; the cloths 4.61.12–14; Uttara 4.61.15; Bhīṣma's horses 4.61.17–18; "bind him" — "where was your valour" 4.61.20–22; Arjuna honours his gurus 4.61.25)
@@ -905,7 +1039,7 @@
 
 ---
 
-## P2C06S33 · INT. VIRĀṬA'S HALL — THE DROP OF BLOOD · ⏱ 2:15
+## P2C06S38 · INT. VIRĀṬA'S HALL — THE DROP OF BLOOD · ⏱ 2:15
 - **LOC:** LOC_VIRATA_COURT (day)
 - **CAST:** VRT_A, YUD_F, DRP_E, X_MATSYA_COURT
 - **CE:** 4.63 (Kaṅka on dice 4.63.33–35; "see what my son did" 4.63.36; Bṛhannaḍā 4.63.37; Virāṭa's anger 4.63.38–40; Indra and the Maruts 4.63.41–42; the strike 4.63.43–45; the golden vessel 4.63.46–47; the whisper 4.63.52–54)
@@ -935,7 +1069,7 @@
 
 ---
 
-## P2C06S34 · INT. VIRĀṬA'S HALL — THE THIRD DAY — FIVE MEN ON THE THRONES · ⏱ 2:00
+## P2C06S39 · INT. VIRĀṬA'S HALL — THE THIRD DAY — FIVE MEN ON THE THRONES · ⏱ 2:00
 - **LOC:** LOC_VIRATA_COURT (day)
 - **CAST:** YUD_G, BHM_G, ARJ_I, NAK_G, SAH_G, DRP_F, VRT_A, UTA_A
 - **CE:** 4.65–4.67 (bathed, in white, on the kings' seats 4.65.1–3; "why on the throne?" 4.65.5–6; "worthy of Indra's seat" 4.65.7–9; "which is Arjuna?" 4.66.1–2; Arjuna names them 4.66.3–9; "like beings in the womb" 4.66.10; Uttarā as daughter-in-law 4.67.1–6)
@@ -968,6 +1102,7 @@
 * **Nrityashala; ek sau paanch (S13–S21):** andhera; **sharir aur khoon parde par nahi** (4.21.59–60, 66 sirf pehredaaron ki pankti se). Bhīma stri-vesh mein nahi: sirf chhipe hue (*channa*, 4.21.38; safed kapda *0436 nahi). Bṛhannaḍā dhol nahi bajaate. Gala ghontna, mukka, aag jalaana nahi (App. I Nos. 24, 25; *0448–*0450). Kīcaka ko uska pal do (4.21.50, 54). Draupadī ko "chaara" ki tarah kabhi mat dikhao. Chita par baandhna: sirf rassi aur haath; koi rasm nahi, yeh hatya ki koshish hai. Ped parkote se (4.22.18), sookha taad nahi (*0466). Bhaagte hue log (4.22.24–25): bahut upar se, bina jeet ke sangeet ke. Bhīma ka badla hua vesh = BHM_W (4.22.17). Sudeṣṇā dosh nahi detin (*0490–*0491 nahi).
 * **Court mein Bhīma ka ped ki ore dekhna — CE mein nahi.** 4.15.11 mein woh sirf daant peesta hai; ped wala prasang 4.32.16–20 (Suśarman ke yuddh) ka hai — wahin rakha gaya hai.
 * **Kuru sabha (S22–S25):** Duryodhana ke chehre par **shaq nahi** (*0511, App. I Nos. 27–28 nahi): woh waqt se darta hai, Matsya se nahi. Bhīṣma ka chehra kuch nahi batata. Jasoos kisi stri ka naam nahi lete (*0506–*0507 nahi). "Jahan dharma, wahan jaya" yahan nahi (*0532). Vidura, Śakuni, Dhṛtarāṣṭra frame mein nahi (4.24.7–8). Droṇa aur Kṛpa ko kaayar ya gaddaar mat dikhao; ve chup hain, bas. Matsya ke drishya (S24) sirf [BRIDGE] hain: koi shabd nahi, koi naam-patti nahi.
+* **Trigarta yuddh (S26–S31):** Suśarman ko **kesh se pakadna, laat, ghutna nahi** (*0602–*0606); **"main daas hoon" aur rihaai nahi** (App. I Nos. 32–33); woh bhaagta nahi, use taane nahi milte (*0598–*0601). Bina sir ke dhad nahi (App. I No. 30). Kaṅka khud ladne ki baat nahi karte (*0559): Virāṭa pehchaante hain. Ped **khada rehta hai**: Bhīma use chhoote hain, ukhaadte nahi. Khoon aur ghaav parde par nahi; koi pashu ghaayal nahi dikhta. "Rotī hui bahu" (4.32.9) sirf V.O. mein: koi dulhan mat dikhao; raja ka chehra, aur mooh pherne wale log. Divya astra = sirf hawa ka kaanpna (4.32.22). Chaaron ka vesh borrowed kavach ke neeche wahi rehta hai (4.30.25).
 * **"Yah Bhīma hai" — Duryodhana ka anumaan CE 4.24–4.29 mein nahi.** Jasoos sirf "adrishya gandharvon" ki baat karte hain (4.24.20); Duryodhana sirf samay ki chinta karta hai (4.25.3–6).
 * **Urvaśī ka shaap — nahi** (Āraṇyaka App. I No. 6). Bṛhannaḍā = Arjuna ki apni chuni hui pratigya (4.2.21–22).
 * Uttara-gograhaṇa mein Karṇa ki maut nahi — do baar ghayal hokar hatna (4.49.23, 4.55.25). Kīcaka-vadh mein Draupadī ka "naachna" — nahi.

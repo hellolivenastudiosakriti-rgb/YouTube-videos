@@ -109,7 +109,7 @@ CE verses in the last column are the later places that speak of the moment.
 | P2C05S49-03 | the fan stops above the lions | DRP_E | 4.18.2: used in B29, `P2C06S10-02` |
 | P2C05S49-05 | the queen looks at the sairandhrī's face, and says something behind her hand | SDS_A, DRP_E | 4.18.3–8: used in B29, `P2C06S10-03`, now with her voice |
 | P2C05S49-06 | Bṛhannaḍā sings and turns in the hall | ARJ_G, VRT_A | 4.18.9–22: used in B29, `P2C06S10-05` |
-| P2C06S04-06 | a hand closes in long hair (as in `P1C07S10`) | DRP_E, KCK_A | 4.36.37 (the same words for Arjuna and Uttara, B36) |
+| P2C06S04-06 | a hand closes in long hair (as in `P1C07S10`) | DRP_E, KCK_A | 4.32.8 (B32, `P2C06S28-05`: the same frame, against the moon; the hand is on the king); 4.36.37 (the same words for Arjuna and Uttara, B36). The shot itself is not cut in |
 | P2C06S04-07 | the shadow of a foot over the dice board; the die | YUD_F, VRT_A | 4.17.5: used in B29, `P2C06S09-05` |
 | P2C06S04-08 | the commander falls like a tree cut at the root | KCK_A, X_MATSYA_COURT | 4.22.18 (a real tree, B30, `P2C06S19-04`; the shot itself is not cut in) |
 | P2C06S04-05 | the east door full of sun; a running figure | VRT_A, YUD_F, BHM_F, DRP_E | 4.27.17: used in B31, `P2C06S24-05` |
@@ -121,13 +121,16 @@ CE verses in the last column are the later places that speak of the moment.
 | P2C01S20-06 | she covers her face with a soft hand | DRP_D | 4.20.1: used in B29, `P2C06S12-02` |
 | P2C06S11-07 | he covers his face with her hands | BHM_F, DRP_E | 5.80.31 (she says 3.13.59 again, to Kṛṣṇa, before the war) |
 | P2C06S16-06 | a fist in garlanded hair | BHM_F, KCK_A | 5.88.24 (Kuntī: "he who killed Kīcaka with his kinsmen") [check when P2C07 is written] |
-| P2C06S19-04 | a great tree leaves the ground | BHM_W | 4.32.16–19 (B32: "I will tear up this tree"; "let the tree be") |
+| P2C06S19-04 | a great tree leaves the ground | BHM_W | 4.32.16–18 (B32, `P2C06S29-04`: another tree, and it stays standing; the shot itself is not cut in) |
 | P2C06S19-07 | a line of torches goes out from one end | BHM_W | 4.24.20 (told in B31, `P2C06S22-07`; the shot itself is not cut in) |
 | P2C06S21-04 | "Bṛhannaḍā too has a very great grief" | ARJ_G | 4.34.10–19 (B33: the sairandhrī tells Uttara who can drive) |
 | P2C05S39-05 | royal chariots run out into gold dust, empty | IDS_A | 4.24.15: used in B31, `P2C06S22-05` |
 | P2C06S24-04 | rain on a plain of ripe grain | X_CITIZEN | 4.29.8: used in B31, `P2C06S25-05` |
 | P2C06S24-06 | a herd without end; a tall cowherd in red | SAH_F, X_GOPA | 4.29.10: used in B31, `P2C06S25-05` |
 | P2C06S23-01 | a copper bowl sinks | DUR_D | 4.47.1–5 (B36: Bhīṣma counts the time) |
+| P2C06S30-04 | an old king whirls round with his enemy's mace | VRT_C, SSM_A | 4.63.1 (B41: he comes home after his victory) |
+| P2C06S31-06 | "always freedom from cruelty", by the fire | YUD_K, VRT_C | 4.63.44 (B41: the blow with the dice) |
+| P2C06S31-09 | white conch bangles tremble by themselves on the rampart | ARJ_G, UTA_A, X_MAID | 4.33.1–5 (B33: the second raid) |
 | P2C05S47-10 | five men look at an empty corner | YUD_F, BHM_F, ARJ_G, SAH_F, NAK_F | 4.18–4.19: not used in the film (B29); free for the long version |
 | P1C06S43-01…08 | Śiśupāla and the discus | SHP_A, KRS_A | 3.15.3; 5.22.25–28; 5.128.47 |
 | P1C06S45-02…08 | the crystal floor; the pool; the laughter | DUR_C, DUR_F, BHM_D | P1C06S47, S49 (used, warped); P1C06S46 |
