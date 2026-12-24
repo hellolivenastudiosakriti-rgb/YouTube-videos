@@ -76,7 +76,7 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 
 ---
 
-## 3. Every place of Films 1A and 1B up to B40
+## 3. Every place of Films 1A and 1B up to B41
 
 | PLACE | STATE | WINDOW (CE) | HOW IT LOOKS NOW | NEVER CHANGES |
 |---|---|---|---|---|
@@ -241,6 +241,7 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 | LOC_VIRATA_COURT | the quiet days | 4.24.1 – 4.29.28 | the hall door in the sun, people coming and going; Kaṅka on the threshold [BRIDGE] | plan §2.5 |
 | LOC_VIRATA_COURT | the day of the cowherd | 4.30.1 – 4.30.30 | the hall full of warriors and ministers, then in uproar; the yard: armour laid out in rows, a golden car with a standard like sun and moon (4.30.17) | plan §2.5 |
 | LOC_VIRATA_COURT | the day of two victories | 4.63.1 – 4.64.33 | first full and loud, then half empty in late sun, because everybody is in the street; the dice board by the king's couch; a clean dry place on the floor before Kaṅka's low seat; one die in a corner | plan §2.5; the same doorway, the same board as on the morning of the kick |
+| LOC_VIRATA_COURT | the third day | 4.65.1 – 4.67.12 | first empty, in the grey before the sun; five royal seats on three steps in the west; the sun comes over the sill of the east door and runs the whole length of the floor up to them; Kaṅka's low seat stands empty, the dice board is covered; high in the south wall a carved lattice of the women's side [DESIGN] | plan §2.5: the doorway of the kick, the floor, the seats; four days after the wedding Film 2 begins in this hall (5.1.1) |
 | LOC_VIRATA_PALACE | the queen's house; the girls' house; six rooms | 4.8.1 – 4.11.13 | terrace over the street; the queen's court with trees (4.8.22); a lamp-lit dance room; six small rooms round one dark yard [DESIGN] | the trees; the painted door that closes behind her |
 | LOC_VIRATA_PALACE | the months | 4.12.5 – 4.12.32 | the lane behind the kitchen, five small lamps; the inner court with a latticed gallery above it, torches; the queen's room with a bronze mirror [DESIGN] | charcoal strokes low on the kitchen wall: one a month; ten when B28 begins (4.13.1) |
 | LOC_VIRATA_PALACE | the tenth month | 4.13.1 – 4.14.20 | a pillared passage; the queen's room, flowers on the door for the feast day; the open court, low sun | ten strokes on the kitchen wall |

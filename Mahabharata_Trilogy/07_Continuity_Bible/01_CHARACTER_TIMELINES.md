@@ -68,7 +68,8 @@ Where the CE is silent, the detail is [DESIGN]. It is still locked.
 | BHM_F | 4.7.1 – 4.22.16 ; 4.23.1 – 4.30.21 ; 4.63.1 – 4.64.37 | 53 to 54 | 52–53 | hair tied up | very dark clothes; a churning-stick, a ladle and a bare black sword (4.7.1) | mace, gold, Maya's mace | Ballava the cook |
 | BHM_W | 4.22.17 – 4.22.30 | 54 | ~53 | hair loose over the face | one dark cloth, earth and ash on the skin [DESIGN]; the uprooted tree | rags, ladle, sword, any ornament | "He changed his dress" (*veṣaṁ viparivartya*, 4.22.17). The city sees a gandharva. By morning he is BHM_F again (4.23.14) |
 | BHM_L | 4.30.22 – 4.32.50 | 54 | ~53 | hair tied up | dark clothes, borrowed iron scales, small earrings (4.32.32) | mace, ladle | Ballava on a chariot; the tree stays where it is (4.32.18) |
-| BHM_G | 4.65.1 – 5 ; 12 – 15 | 54 to 72 | 53–71 | beard, greying | red-and-gold silk, gold armlets | | |
+| BHM_Y | 4.65.1 – 4.67.12 | 54 | ~53 | hair and beard combed | white silk (4.65.1), gold armlets, earrings | soot, ladle, mace, the red-and-gold of BHM_G | The third day |
+| BHM_G | 4.67.13 – 5 ; 12 – 15 | 54 to 72 | 53–71 | beard, greying | red-and-gold silk, gold armlets | | |
 | BHM_H | 5.150 – 11 | 55 | ~54 | beard | bronze-scaled armour, Maya's mace, lion banner | | The war |
 | BHM_I | 16 – 18 | 91 | ~90 | white beard | bark cloth | mace | |
 
@@ -98,8 +99,9 @@ Where the CE is silent, the detail is [DESIGN]. It is still locked.
 | ARJ_G | 4.10.1 – 4.35.18 ; 4.63.1 – 4.64.37 | 53 to 54 | 51–52 | long hair spread loose (4.10.2) with one braid in it (4.2.22; 4.10.5; 4.36.27); smooth face [DESIGN] | a woman's ornaments, big earrings, long gold-set conch bangles (4.10.1); two red garments when he runs (4.36.27); on the evening of the battle a strip of cloth round one hand and a thin dark line on the brow under the hair (`P2C06S84-07`) [DESIGN] | weapons, kirīṭa, a claim that bangles "hide" the scars | Bṛhannaḍā |
 | ARJ_Q | 4.35.19 – 4.40.23 | 54 | ~52 | loose hair with one long braid (4.36.27); smooth face [DESIGN] | the bangles, the earrings, the two red garments (4.36.27), and a costly coat of armour that Uttara buckles on (4.35.19) | kirīṭa, Gāṇḍīva in the look | From the chariot yard to the foot of the śamī |
 | ARJ_X | 4.40.23 – 4.62.11 | 54 | ~52 | smooth face; **white cloth tied over curly black hair (4.40.24)** | bright hand-guards (4.40.23), the coat of armour and a sword (4.41.6), the earrings, the two red garments girded tight, Gāṇḍīva; the quivers are tied to the chariot (4.40.4) | bangles; the crown on his head [read at B36: in all ten places from 4.49.2 to 4.61.29 *kirīṭin* / *kirīṭamālī* is a name; no verse puts a crown on him here] | The battle in Virāṭa's plain |
+| ARJ_P | 4.65.1 – 4.67.12 | 54 | ~52 | high knot, white at the temples; **almost smooth face: three days since he was Bṛhannaḍā** | white silk (4.65.1), earrings, armlets; the thin line on the brow, the strip of cloth round one palm | the kirīṭa, a grown beard, bangles, any weapon | The third day, in the hall |
 | ARJ_H | 5.150 – 11 | 55 | ~53 | short beard with first grey [DESIGN]; the kirīṭa over a white cloth | bronze-scaled armour, Gāṇḍīva, two quivers, Devadatta | bangles | The war |
-| ARJ_I | 4.65.1 – 5 ; 12 – 15 | 54 to 72 | 52–70 | trimmed beard, grey at the temples | kirīṭa, white silk, gold border | | |
+| ARJ_I | 4.67.13 – 5 ; 12 – 15 | 54 to 72 | 52–70 | trimmed beard, grey at the temples | kirīṭa, white silk, gold border | | |
 | ARJ_J | 16 – 18 | 91 | ~89 | white hair and beard | bark cloth; Gāṇḍīva until Agni asks for it back (17.1.33–40) | Gāṇḍīva after 17.1.40 | |
 
 ### Nakula and Sahadeva
@@ -122,7 +124,8 @@ The twins are two different faces with the same beauty (1.115.17). Never one fac
 | NAK_Z | 3.232.21 – 3.235.25 ; 3.253.17 – 3.256.30 ; 3.295.11 – 3.298.28 | 52 to 53 | 49–50 | beard, hair tied up | uncuttable armour worked with river-gold (3.233.2) over bark and deerskin; quiver, bow, sword | gold ornaments | As ARJ_Z |
 | NAK_F | 4.11.1 – 4.30.21 ; 4.63.1 – 4.64.37 | 53 to 54 | 50–51 | hair tied in a cloth [DESIGN] | horse-keeper's dress, whip [DESIGN] | sword | Granthika (4.3.2–3) |
 | NAK_J | 4.30.22 – 4.32.50 | 54 | ~51 | hair tied in a cloth [DESIGN] | borrowed coat of scales | whip | Dāmagranthi (4.30.19) |
-| NAK_G | 4.65.1 – 5 ; 12 – 15 | 54 to 72 | 51–69 | trimmed beard | blue-and-gold silk | | |
+| NAK_W | 4.65.1 – 4.67.12 | 54 | ~51 | wavy hair, trimmed beard | white silk (4.65.1), gold | whip, the blue-and-gold of NAK_G | The third day |
+| NAK_G | 4.67.13 – 5 ; 12 – 15 | 54 to 72 | 51–69 | trimmed beard | blue-and-gold silk | | |
 | NAK_H | 5.150 – 11 | 55 | ~52 | beard | bronze armour, sword, shield, bow | | |
 | NAK_I | 16 – 18 | 91 | ~88 | white hair | bark cloth | | |
 | SAH_A | 1.115.16 – 1.123.3 | 3 to 15 | 0–12 | straight hair in a knot; a serious face | white cotton | | |
@@ -139,7 +142,8 @@ The twins are two different faces with the same beauty (1.115.17). Never one fac
 | SAH_Z | 3.232.21 – 3.235.25 ; 3.253.17 – 3.256.30 ; 3.295.11 – 3.298.28 | 52 to 53 | 49–50 | tight knot, beard | uncuttable armour worked with river-gold (3.233.2) over bark and deerskin; quiver, bow, sword | gold ornaments | As ARJ_Z |
 | SAH_F | 4.9.1 – 4.30.21 ; 4.63.1 – 4.64.37 | 53 to 54 | 50–51 | hair tied up | a cowherd's dress and speech (4.9.1), **red** (*raktanepathya*, 4.18.27); staff, rope [DESIGN] | sword | Tantipāla |
 | SAH_J | 4.30.22 – 4.32.50 | 54 | ~51 | hair tied up | red wrap, borrowed coat of scales | staff | the cowherd (4.30.19) |
-| SAH_G | 4.65.1 – 5 ; 12 – 15 | 54 to 72 | 51–69 | close beard | white-and-ochre silk | | |
+| SAH_W | 4.65.1 – 4.67.12 | 54 | ~51 | tight knot, close beard | white silk (4.65.1), one gold earring, armlets | staff, red wrap | The third day |
+| SAH_G | 4.67.13 – 5 ; 12 – 15 | 54 to 72 | 51–69 | close beard | white-and-ochre silk | | |
 | SAH_H | 5.150 – 11 | 55 | ~52 | close beard | bronze armour, sword, bow | | |
 | SAH_I | 16 – 18 | 91 | ~88 | white hair | bark cloth | | |
 
@@ -160,7 +164,7 @@ Her hair is a clock. Coiled and flowered while she is queen; loose from the mome
 | DRP_D | 3.3.1 – 4.5.31 | 41 to 53 | 37–49 | loose, sun-darkened face | bark cloth and deerskin, one bead string [DESIGN] | braid, gold |  |
 | DRP_M | 3.248.1 – 3.256.30 | 52 to 53 | 48–49 | loose, sun-darkened face | as DRP_D, and over it an old silk upper cloth (3.250.1), taken from the bundles on Indrasena's chariot (3.24.4) [DESIGN] | braid, gold | He takes hold of the end of this cloth (3.252.23). She does not wear it again [DESIGN] |
 | DRP_E | 4.8.1 – 4.15.35 ; 4.15.36 – 4.64.37 | 53 to 54 | 49–50 | curled ends gathered and **hidden on the right side** (4.8.1); **loose again after the kick** (4.15.36) | ONE large, black, very dirty garment (4.8.2) | gold, ochre cloth, a neat braid | The sairandhrī |
-| DRP_F | 4.65.1 – 5 | 54 | ~50 | long hair, held in her left hand before Kṛṣṇa (5.80.33–34) | dark-blue silk, gold | | |
+| DRP_F | 4.65.1 – 5 | 54 | ~50 | long hair, loose; in 5.80.33–34 she takes it in her left hand (that is the shot, not the look) | dark-blue silk, gold | | |
 | DRP_G | 10 – 15 | 55 to 72 | 51–68 | loose | white mourning cotton | ornaments | Her five sons are dead (10.8) |
 | DRP_H | 16 – 17 | 91 | ~87 | white, long | bark cloth | | |
 | DRP_I | 18 | — | ageless | | lotus garlands, sunlight | | Śrī |

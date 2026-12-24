@@ -206,7 +206,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C06_H | The ten names; the tenth name (S42-06, S43) | FLOW | ten single strokes on one great drum, each a little nearer, the eighth almost only a breath; under the ninth and the tenth the first whole phrase of THM_ARJUNA for a year; in S43 only its shadow on low strings, and one flute for his father's name (S43-04) | 1:00 |
 | MUS_P2C06_I | One chariot against six | FLOW | THM_WAR with THM_ARJUNA on top | 3:00 |
 | MUS_P2C06_J | Sammohana and the cloths (S75-05 to S76) | FLOW | eerie, tender hush: one held glass note under wind; on S76-01 a doll's bell and four notes of the dancing-hall rhythm; for each cloth one plucked note, five in all; it stops when Bhīṣma's arrows come | 0:59 |
-| MUS_P2C06_K | Five men on the thrones | FLOW | THM_MAIN short statement | 1:00 |
+| MUS_P2C06_K | Even on Indra's seat (S88) | FLOW | THM_MAIN: nothing in S87; it begins on the name "Yudhiṣṭhira", with the sun, on low horns; earth drums at the pace of walking elephants under the shadows; full choir for four bars; it stops dead before the answer to the last question | 0:46 |
 | MUS_P2C06_L | The oath before the Sun (S03) | FLOW | one held high note, warm, almost nothing; it follows her out of the frame | 0:20 |
 | MUS_P2C06_M | Bhīma goes to Kīcaka in his mind (S12) | FLOW | one skin drum, very slow, like the pulse of a large animal; it goes on over black into B30 | 0:20 |
 | MUS_P2C06_N | The lamp before it goes out (S15) | FLOW | one bowed string that climbs and climbs, bright, almost beautiful; cut off with the lamp | 0:16 |
@@ -246,6 +246,8 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C06_AV | The flags (S81) | FLOW | street feast: drums, conches, a bell on an elephant, too many tunes at once; it is still heard, small, through the walls in S82 and S83 | 0:26 |
 | MUS_P2C06_AW | Some son of a god (S85) | FLOW | THM_ARJUNA on one plucked string, playful, hiding: it stops each time the king turns round | 0:26 |
 | MUS_P2C06_AX | For the dolls (S86) | FLOW | the doll's bell from MUS_P2C06_J and five plucked notes, one for each cloth; under the last shot one low drum: tomorrow | 0:12 |
+| MUS_P2C06_AY | Like a child in the womb (S90 to S92) | FLOW | one warm string line, a new small phrase for each name; for Draupadī the sarangi of the kitchen, for the first time in major; two notes of THM_ARJUNA on "I am Arjuna"; opens wide when the old king embraces them; holds its breath at the end | 1:16 |
+| MUS_P2C06_AZ | One look (S93) | FLOW | silence, one plucked string, the doll's bell from MUS_P2C06_AX | 0:14 |
 | MUS_P2C07_A | Wedding at Upaplavya | FLOW | joyous wedding song with wordless women's chorus, shehnai, drums | 2:00 |
 | MUS_P2C07_B | Kṛṣṇa's choice | FLOW | THM_KRISHNA, a small smile in music | 1:30 |
 | MUS_P2C07_C | Śalya trapped | FLOW | ironic feast cue | 1:00 |
@@ -517,6 +519,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | SFX_CROWN_FALL | Duryodhana's crown falls (4.61.27) | EL | a sharp metal ping, a jewelled crown spinning in air, a soft landing in grass, one jewel rolling | 3s |
 | SFX_BANGLES_ON | The bangle goes on again (4.62.11–4.63.50) | EL | one thick shell bangle sliding over a bandaged hand, a soft knock against a second one | 2s |
 | SFX_BLOOD_IN_BOWL | The blood that does not reach the ground (4.63.45–47) | EL | a single heavy drop falling into cupped hands, then slow drops into a bronze bowl full of water, very close, in a silent hall | 6s |
+| SFX_SHADOW_ELEPHANTS | The shadows on the wall (S88) | EL | many elephants walking past outside a hall: slow soft steps, a chain, one low bell to each animal; never a trumpet; the wood of the hall hums | 12s |
 | SFX_LAUGH_GIRLS | The girls laugh (4.35.18) | EL | a dozen girls of twelve to fifteen laughing until they cannot stand, friendly, anklets and bangles, a stone court | 5s |
 | SFX_LAUGH_SOLDIERS | Some soldiers laugh (4.36.28) | EL | rough laughter of a few dozen men outdoors, that thins out man by man into silence, wind | 5s |
 | SFX_HOOVES_GROUND | Chariot touches the earth | EL | a sound like a bone breaking under the earth, then hooves hitting ground | 3s |

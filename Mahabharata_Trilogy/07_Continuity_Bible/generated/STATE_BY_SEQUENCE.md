@@ -1873,3 +1873,19 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 - `LOC_VIRATA_COURT`: the day of two victories
 - `LOC_VIRATA_PALACE`: the evening of the dolls
 - `LOC_VIRATA_PLAINS`: the north
+
+## B41 · "This is Yudhiṣṭhira" · year 54
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| ARJ_P | Arjuna · The third day | ~52 |
+| DRP_F | Draupadi · Udyoga | ~50 |
+| YUD_G | Yudhishthira · Rāja (Upaplavya / Hastinapura) | ~54 |
+| BHM_Y | Bhima · The third day | ~53 |
+| NAK_W | Nakula · The third day | ~51 |
+| SAH_W | Sahadeva · The third day | ~51 |
+| VRT_A | Virata · Rājā | ~71 |
+| UTR_A | Uttara · The young prince | ~17 |
+
+**Places:**
+- `LOC_VIRATA_COURT`: the third day

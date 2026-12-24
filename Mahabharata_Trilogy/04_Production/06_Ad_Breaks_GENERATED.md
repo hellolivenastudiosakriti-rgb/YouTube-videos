@@ -106,18 +106,18 @@
 | 2 | 16:58 | P2C05S30 EXT. THE LAKE — SUNSET: WHAT MAKES THE SUN SET | "धर्म उसे अस्त करता है": yeh jawab woh kise de rahe hain, unhe nahi pata. | P2C05S31 EXT. THE LAKE — DUSK TO MOONLIGHT: WHAT A MAN IS |
 | 3 | 25:50 | P2C05S40 EXT. THE RIVER ROAD; THE FIRST FIELDS — AFTERNOON: "CARRY HER" | Ek kandhe par Gāṇḍīva, baahon mein Draupadī. Shaam tak dono neeche rakhne honge. | P2C05S41 EXT. THE ŚAMĪ BY THE CREMATION GROUND — LATE LIGHT: WITH FACES |
 
-## P2C06 · कीचक और बृहन्नडा (71:00) — 8 breaks
+## P2C06 · कीचक और बृहन्नडा (72:40) — 8 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
 | 1 | 7:36 | P2C06S09 INT. THE GREAT KITCHEN — NIGHT: "WHOSE HUSBAND IS YUDHIṢṬHIRA" | Ek rasoi mein woh us rasoi ki baat karti hai jahan ek lakh daasiyan mehmaanon ko khilaati thin. | P2C06S10 INT. THE GREAT KITCHEN; WHAT SHE HAS SEEN — NIGHT: WHAT THE QUEEN SAID |
 | 2 | 15:50 | P2C06S18 INT./EXT. THE DANCE HALL; THE KING'S HALL; THE NIGHT STREET: FIVE NAMES | Raja anumati de dete hain. Aur woh paanch naam pukaarti hain jo koi nahi jaanta. | P2C06S19 INT./EXT. THE KITCHEN; THE RAMPART; THE CREMATION GROUND — BEFORE DAWN: THE TREE |
 | 3 | 24:00 | P2C06S27 EXT. THE GRAZING GROUNDS OF MATSYA — SUNSET: FIREFLIES | Baanon se soorya chhip jaata hai; aur phir unhi baanon se aasmaan chamakta hai. | P2C06S28 EXT. THE SAME FIELD — NIGHT, THEN MOON: LIKE A WEEPING YOUNG BRIDE |
-| 4 | 31:44 | P2C06S36 EXT. THE NORTHERN PLAIN, BY THE CREMATION GROUND — MORNING: HAIR ON END | Saarthi kehta hai: log hansenge. Aur rajkumar ko pehli baar pata chalta hai ki hansi se bhi bura kuch hota hai. | P2C06S37 EXT. THE NORTHERN PLAIN — MORNING: LIKE FIRE IN ASHES |
-| 5 | 39:06 | P2C06S45 EXT. THE ŚAMĪ; THE KURU LINE — MORNING: THE STRING | Saal bhar pehle isi ped ke neeche yeh dori utri thi. Woh shot ab ulta chalta hai. | P2C06S46 EXT. THE ŚAMĪ; THE NORTHERN PLAIN — MORNING: THE MONKEY BANNER |
-| 6 | 47:16 | P2C06S56 EXT. THE NORTHERN PLAIN — MORNING: YOUNG MEN IN FINE CLOTHES | Uttara pehli baar dekhta hai ki yuddh mein marne waale bhi uski umar ke hote hain. | P2C06S57 EXT. THE NORTHERN PLAIN — MORNING: THAT IS KṚPA, THAT IS DROṆA |
-| 7 | 55:22 | P2C06S64 EXT. THE NORTHERN PLAIN — FORENOON: ITS HOUR IS HERE | Terah saal purani baat, wahi do aadmi, aur beech mein koi sabha nahi, koi paasa nahi. | P2C06S65 EXT. THE NORTHERN PLAIN — FORENOON: WHERE THE GOLD USED TO BE |
-| 8 | 62:58 | P2C06S75 EXT. THE NORTHERN PLAIN — NOON: THE CONCH | Hazaaron aadmi, aankhein khuli, aur koi ghar par nahi. | P2C06S76 EXT. THE NORTHERN PLAIN — EARLY AFTERNOON: FIVE CLOTHS |
+| 4 | 32:22 | P2C06S37 EXT. THE NORTHERN PLAIN — MORNING: LIKE FIRE IN ASHES | Uttara chahta tha ki Kuru poochhein, "kahin yeh Arjuna to nahi?" Kuru poochh rahe hain. Bas, uske baare mein nahi. | P2C06S38 EXT. THE NORTHERN PLAIN — MORNING: A HUNDRED PACES |
+| 5 | 40:00 | P2C06S46 EXT. THE ŚAMĪ; THE NORTHERN PLAIN — MORNING: THE MONKEY BANNER | Saarthi rath ki god mein baith gaya hai, aur yoddha poochhta hai: "vishaad kyon karte ho?" Yaad rakhiye: Kurukṣetra mein dono jagah badal lenge. | P2C06S47 EXT. THE NORTHERN PLAIN, THE KURU LINE — MORNING, A SKY LIKE ASH: WHERE PANDITS SHINE |
+| 6 | 48:32 | P2C06S57 EXT. THE NORTHERN PLAIN — MORNING: THAT IS KṚPA, THAT IS DROṆA | Yuddh ke beech ek ajeeb parichay: "yeh mere guru hain, inki parikrama karo." Aur jis se woh darta hai, woh uske dada hain. | P2C06S58 EXT. THE SKY OVER THE NORTHERN PLAIN — MORNING: SUDARŚANA |
+| 7 | 56:52 | P2C06S66 EXT. THE NORTHERN PLAIN — LATE FORENOON: RIGHT, OR LEFT? | Dushman ek hi sawaal poochega: yeh kis haath se chalaata hai? | P2C06S67 EXT. THE NORTHERN PLAIN — LATE FORENOON: FOUR BROTHERS |
+| 8 | 64:34 | P2C06S77 EXT. THE NORTHERN PLAIN — EARLY AFTERNOON: WHERE WAS YOUR WIT? | Woh jaagta hai aur pehla shabd bolta hai: "Baandho ise!" | P2C06S78 EXT. THE NORTHERN PLAIN — EARLY AFTERNOON: THE CROWN |
 
 ## P2C07 · शांतिदूत (30:45) — 3 breaks
 

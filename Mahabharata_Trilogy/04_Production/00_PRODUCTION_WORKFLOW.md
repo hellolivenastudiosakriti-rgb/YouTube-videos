@@ -112,7 +112,7 @@ MBH/
 | P2 | C03 | अमरावती और हनुमान | 31:15 | "Main Arjuna ki dhvaja par baithunga…" |
 | P2 | C04 | अजगर, गंधर्व, जयद्रथ | 28:00 | Śiva ka vardaan: "Arjuna ko chhod kar, sab Pāṇḍavon ko yuddh mein rok sakoge" (3.256.25–29 — "ek din" CE mein yahan nahi) |
 | P2 | C05 | कवच और यक्ष | 34:00 | Darpan mein rani ki aankhein sairandhrī ke chehre par |
-| P2 | C06 | कीचक और बृहन्नडा | 71:00 | Virāṭa ke sinhasanon par paanch purush — pehchaan |
+| P2 | C06 | कीचक और बृहन्नडा | 72:40 | Virāṭa ke sinhasanon par paanch purush — pehchaan |
 | P2 | C07 | शांतिदूत | 30:45 | Viśvarūpa — andha raja sab sunta hai, dekhta kuch nahi |
 | P2 | C08 | कर्ण | 24:15 | Gāṇḍīva haath se girta hai — THUD |
 | P3 | C01 | गीता | 19:25 | "Naṣṭo mohaḥ" — pehla tīr |

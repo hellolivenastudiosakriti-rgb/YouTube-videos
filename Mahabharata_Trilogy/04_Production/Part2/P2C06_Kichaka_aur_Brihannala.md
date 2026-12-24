@@ -1,4 +1,4 @@
-# P2C06 · कीचक और बृहन्नडा — भाग २, अध्याय ६ (≈124:00 – 195:00)
+# P2C06 · कीचक और बृहन्नडा — भाग २, अध्याय ६ (≈124:00 – 196:40)
 **Logline:** Ek senapati raja ke saamne rani ki dasi ko laat maarta hai — aur ek rasoiya andhere mein use woh "sparsh" deta hai jo usne pehle kabhi nahi chhua. Phir Kuru sena Matsya ki gaayein lootne aati hai, aur ek kinnar-vesh nritya-shikshak rath ki rassi pakad kar Gāṇḍīva uthata hai.
 **Chapter hook (end):** Virāṭa ke sinhasanon par shwet vastron mein paanch purush — "ye to Indra ke aasan ke yogya hain."
 > **CE note:** Bṛhannaḍā ka vesh Arjuna ka apna chuna hua chhal hai — "main ṣaṇḍhaka hoon" ki pratigya, kyunki pratyancha ke ghaav chhupaaye nahi chhupte (4.2.21–22). **Urvaśī ka shaap CE mein nahi** — woh Āraṇyaka App. I No. 6 (03_006_0135, 0147) hai.
@@ -2212,33 +2212,179 @@
 
 ---
 
-## P2C06S87 · INT. VIRĀṬA'S HALL — THE THIRD DAY — FIVE MEN ON THE THRONES · ⏱ 2:00
-- **LOC:** LOC_VIRATA_COURT (day)
-- **CAST:** YUD_G, BHM_G, ARJ_I, NAK_G, SAH_G, DRP_F, VRT_A, UTA_A
-- **CE:** 4.65–4.67 (bathed, in white, on the kings' seats 4.65.1–3; "why on the throne?" 4.65.5–6; "worthy of Indra's seat" 4.65.7–9; "which is Arjuna?" 4.66.1–2; Arjuna names them 4.66.3–9; "like beings in the womb" 4.66.10; Uttarā as daughter-in-law 4.67.1–6)
-- **HOOK:** (chapter end) Pehchaan — aur ek beti jo bahu banegi.
-- **MUSIC:** MUS_P2C06_K (THM_MAIN short statement)
+## P2C06S87 · INT. VIRĀṬA'S HALL — SUNRISE: THE THIRD DAY · ⏱ 0:24
+- **LOC:** LOC_VIRATA_COURT (first light; the hall is empty; the sun is not yet over the sill of the east door)
+- **CAST:** YUD_G, BHM_Y, ARJ_P, NAK_W, SAH_W, VRT_A, X_MATSYA_COURT
+- **CE:** 4.65.1–6 (on the third day the five brothers, bathed, in white, their vow kept, with every ornament, Yudhiṣṭhira in front 4.65.1–2; on the seats of kings, like fires on their hearths 4.65.3; Virāṭa comes to do the work of a king 4.65.4; Kaṅka like a god, like Indra among the Maruts 4.65.5; "I made you a member of my court… why on the king's seat?" 4.65.6). NOT CE: umbrella, chowrie, betel (*1121); the king afraid or angry (*1124–*1127)
+- **HOOK:** Woh aasan jis par baithna mana tha (4.4.22). Aaj koi rokne wala nahi, aur koi poochhne wala bhi nahi.
+- **MUSIC:** none: feet on stone, cloth
+- **AMB:** SFX_AMB_COURT (empty: sparrows in the beams)
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | YUD_G, BHM_G, ARJ_I, NAK_G, SAH_G | wide — five men, bathed, in white, blazing like fires on their altars, sit on Virāṭa's thrones | — | — | silence |
-| 02 | 8 | F2V | VRT_A, YUD_G | MS — the king enters | half-jest, half-anger | L01 | — |
-| 03 | 8 | F2V | ARJ_I | MCU, smiling | — | L02 | — |
-| 04 | 6 | F2V | VRT_A | CU — recognition beginning | — | L03 | — |
-| 05 | 8×2 | F2V | ARJ_I, BHM_G, DRP_F | moving MS — he names them one by one | — | L04–L05 | MUS swell |
-| 06 | 8 | F2V | VRT_A, ARJ_I | two-shot | the offer | L06 | — |
-| 07 | 8 | F2V | ARJ_I, UTA_A | MS — he looks at the girl he taught | the answer | L07 | — |
+| 01 | 5 | ING | YUD_G, BHM_Y, ARJ_P, NAK_W, SAH_W | from behind, low: five men in white walk up an empty hall towards five empty seats; the camera follows at the height of a child | (4.65.1–2) | — | ten bare feet |
+| 02 | 2 | F2V | YUD_G | at the king's left hand stands a low seat by a covered dice board; he goes past it, and does not look down [BRIDGE] | (4.65.2) | — | — |
+| 03 | 4 | ING | YUD_G, BHM_Y, ARJ_P, NAK_W, SAH_W | frontal, wide, a perfect line: they turn round and sit down, all at once; five white flames on five hearths | (4.65.3) | — | the wood of old seats |
+| 04 | 3 | ING | VRT_A, X_MATSYA_COURT | the old king comes in with the whole morning behind him, talking over his shoulder; the talk stops in the middle of a word; the courtiers run into his back | (4.65.4–5) | — | silence |
+| 05 | 5×2 | F2V | VRT_A, YUD_G | he looks at the low seat; at the high one; second half: he is almost ready to laugh | (4.65.6) | L01 | — |
 
 **DIALOGUE**
-- L01 · VRT_A · VOX_62 · [half-jesting] तुम्हें मैंने पासे फेंकने वाला सभासद बनाया था, कंक — फिर सज-धजकर राजसिंहासन पर क्यों बैठे हो? {CE 4.65.6}
-- L02 · ARJ_I · VOX_07 · [smiling] ये तो इन्द्र के आसन पर भी बैठने योग्य हैं, राजन्। ये कुरुओं में श्रेष्ठ — कुंतीपुत्र युधिष्ठिर हैं। इनकी कीर्ति उगते सूर्य की प्रभा जैसी संसार में फैली है। {CE 4.65.8–9}
-- L03 · VRT_A · VOX_62 · [stunned] यदि ये कुरुराज युधिष्ठिर हैं — तो इनका भाई अर्जुन कौन है? महाबली भीम कौन? {CE 4.66.1}
-- L04 · ARJ_I · VOX_07 · तुम्हारा रसोइया बल्लव — यही भीम है। दुष्ट कीचकों को मारने वाला "गंधर्व" यही है। अश्वपाल नकुल है, गोपाल सहदेव। और यह कमलनयनी सैरंध्री — द्रौपदी है, जिसके लिए कीचक मारे गए। {CE 4.66.3–8}
-- L05 · ARJ_I · VOX_07 · [quiet] और मैं अर्जुन हूँ, महाराज — भीम से छोटा, यमजों से बड़ा। हम आपके घर में सुख से रहे — अज्ञातवास ऐसे बिताया, जैसे गर्भ में शिशु। {CE 4.66.9–10}
-- L06 · VRT_A · VOX_62 · [overwhelmed] पांडवश्रेष्ठ — मेरी पुत्री उत्तरा को पत्नी रूप में स्वीकार करो। {CE 4.67.1}
-- L07 · ARJ_I · VOX_07 · [gentle] अंतःपुर में मैं सदा तुम्हारी पुत्री को देखता रहा, राजन् — एकांत में भी, सबके सामने भी। वह मुझ पर पिता जैसा विश्वास करती रही, सदा आचार्य मानती रही। एक वर्ष साथ रहे हैं — लोग शंका कर सकते हैं। इसलिए कलंक से डरकर, उत्तरा को मैं पुत्रवधू के रूप में स्वीकार करता हूँ — वासुदेव का भानजा, मेरा पुत्र अभिमन्यु, तुम्हारा जामाता होगा। {CE 4.67.2–9}
+- L01 · VRT_A · VOX_62 · [puzzled, almost laughing: it must be a joke] तुम तो पासे फेंकने वाले हो; मैंने तुम्हें सभासद बनाया था। फिर सज-धजकर राजा के आसन पर क्यों बैठे हो? {CE 4.65.6}
 
 ---
+
+## P2C06S88 · INT. VIRĀṬA'S HALL — SUNRISE: EVEN ON INDRA'S SEAT · ⏱ 0:54
+- **LOC:** LOC_VIRATA_COURT (the sun comes over the sill of the east door and climbs the hall)
+- **CAST:** ARJ_P, YUD_G, BHM_Y, NAK_W, SAH_W, VRT_A, DRP_F, X_MATSYA_COURT, CR_ELEPHANT_WAR
+- **CE:** 4.65.7–21 (Arjuna, smiling 4.65.7; "even on Indra's seat" 4.65.8; "Kuntī's son Yudhiṣṭhira… like the light of the rising sun" 4.65.9–10; ten thousand elephants, thirty thousand chariots 4.65.11–12; bards, kings, snātakas 4.65.13–16; the old and the lame, like sons 4.65.17; Suyodhana burns 4.65.19; "without cruelty… how does he not deserve it?" 4.65.20–21). NOT CE: "dharma in a body… nobody knows weapons like him" (*1128); "our strength comes from him" (*1129)
+- **HOOK:** Yeh sab Draupadī ek raat rasoi mein keh chuki hain (4.17). Tab sunne wala ek tha.
+- **MUSIC:** MUS_P2C06_K (from shot 03, with the sun)
+- **AMB:** SFX_AMB_COURT (nobody speaks)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 2 | F2V | YUD_G | he does not answer; his nose is still a little swollen; he looks at the king quite kindly | (4.65.7) | — | — |
+| 02 | 5 | F2V | ARJ_P, VRT_A | a white sleeve on the arm of the next seat; a smile that somebody in this hall ought to know | (4.65.8) | L01 | — |
+| 03 | 5×2 | F2V | ARJ_P, YUD_G | he says the name; second half: in the back of the shot, behind the king, the edge of the sun comes over the door-sill | (4.65.9) | L02 | MUS_P2C06_K begins on the name |
+| 04 | 4 | ING | YUD_G, BHM_Y, ARJ_P, NAK_W, SAH_W, VRT_A | crane, high: one long blade of light runs up the floor, over the place where a woman once fell, over a dice board, up three steps; five men in white catch fire; the old king stands in his own shadow | (4.65.10) | — | brass, very soft |
+| 05 | 6×2 | F2V | ARJ_P, CR_ELEPHANT_WAR, YUD_G | in the yard the king's elephants go to water, past the door, out of sight; second half: their shadows walk up the floor and over the wall behind the seats, trunk after trunk, as tall as the roof, and there is no end to them [DESIGN] | (4.65.11–16) | L03 | SFX_SHADOW_ELEPHANTS |
+| 06 | 2 | F2V | BHM_Y, DRP_F | Bhīma's head comes up: he knows these words; far down the hall a woman in dark blue stands in the door, against the sun [BRIDGE] | (4.65.11) | — | under the brass, one sarangi note of a night in a kitchen |
+| 07 | 5 | F2V | ARJ_P, X_MATSYA_COURT | rack to an old lame doorkeeper, who straightens his back [DESIGN] | (4.65.17) | L04 | — |
+| 08 | 6 | F2V | ARJ_P | dry; for the first time without the smile | (4.65.19) | L05 | — |
+| 09 | 8 | F2V | ARJ_P, VRT_A | and the smile is back: he really wants to know | (4.65.20–21) | L06 | the music stops before the answer |
+
+**DIALOGUE**
+- L01 · ARJ_P · VOX_07 · [smiling, as if it were a small matter] राजन्, ये तो इंद्र के आसन पर भी बैठने योग्य हैं। {CE 4.65.8ab}
+- L02 · ARJ_P · VOX_07 · [the smile stays; the voice becomes public] ये कुरुओं में श्रेष्ठ, कुंतीपुत्र युधिष्ठिर हैं। इनकी कीर्ति संसार में ऐसे फैली है, जैसे उगते सूर्य की प्रभा। {CE 4.65.9}
+- L03 · ARJ_P · VOX_07 · [to the whole hall] जब ये कुरुओं के बीच रहते थे, दस हज़ार वेगवान हाथी इनके पीछे चलते थे, और सोने की मालाओं वाले तीस हज़ार रथ। {CE 4.65.11–12}
+- L04 · ARJ_P · VOX_07 · [softer; to the lame doorkeeper as much as to the king] बूढ़ों, अनाथों, अंगहीनों और लँगड़ों को इन्होंने पुत्र की तरह पाला। {CE 4.65.17a–c}
+- L05 · ARJ_P · VOX_07 · [one dry sentence] इनकी श्री के ताप से वह सुयोधन जलता है, कर्ण और सौबल समेत। {CE 4.65.19}
+- L06 · ARJ_P · VOX_07 · [quite simple; then a real question] ये पांडव सदा धर्म में लगे हैं, और अक्रूर हैं।… तो ये पृथ्वीपति राजा के योग्य आसन के अधिकारी कैसे नहीं? {CE 4.65.20cd, 21cd}
+
+---
+
+## P2C06S89 · INT. VIRĀṬA'S HALL — MORNING: WHICH IS ARJUNA? · ⏱ 0:12
+- **LOC:** LOC_VIRATA_COURT (full sun)
+- **CAST:** VRT_A, YUD_G, BHM_Y, ARJ_P, NAK_W, SAH_W
+- **CE:** 4.66.1–2 ("if this is the Kaurava king, Kuntī's son Yudhiṣṭhira, which is Arjuna? Which the strong Bhīma? Nakula, Sahadeva, or the glorious Draupadī?" 4.66.1–2; since they lost at dice, nobody has known anything of them 4.66.2)
+- **HOOK:** Naam sab yaad hain. Chehre saal bhar se saamne the.
+- **MUSIC:** none
+- **AMB:** SFX_AMB_COURT (nobody speaks)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 5×2 | F2V | VRT_A, YUD_G | he takes one step nearer; he believes it, and that is worse; second half: his finger goes along the row of white men, and does not dare to point at anyone | (4.66.1–2) | L01 | — |
+| 02 | 2 | ING | BHM_Y, NAK_W, SAH_W, ARJ_P | what he sees: four faces that he has seen every day | (4.66.2) | — | — |
+
+**DIALOGUE**
+- L01 · VRT_A · VOX_62 · [the names come one after another, each more quietly than the last] यदि ये कुंतीपुत्र, कुरुराज युधिष्ठिर हैं, तो इनमें इनके भाई अर्जुन कौन हैं? बलवान भीम कौन? नकुल, सहदेव, या यशस्विनी द्रौपदी? {CE 4.66.1–2ab}
+
+---
+
+## P2C06S90 · INT. VIRĀṬA'S HALL — MORNING: LIKE A CHILD IN THE WOMB · ⏱ 0:40
+- **LOC:** LOC_VIRATA_COURT (full sun; the whole length of the floor)
+- **CAST:** ARJ_P, VRT_A, BHM_Y, NAK_W, SAH_W, DRP_F, YUD_G, X_MATSYA_COURT
+- **CE:** 4.66.3–10 (Ballava, your cook, is Bhīma 4.66.3; the gandharva who killed the Kīcakas 4.66.5; Nakula, Sahadeva 4.66.6; "this sairandhrī is Draupadī, for whose sake the Kīcakas were killed" 4.66.8; "I am Arjuna" 4.66.9; "like offspring in the womb" 4.66.10). NOT CE: Hiḍimba, Baka, Kirmīra, Jaṭāsura (*1133); "she whom they call Bṛhannalā" (*1134)
+- **HOOK:** Hall ek-ek karke samajhta hai ki saal bhar usne kinse kya kaam liya.
+- **MUSIC:** MUS_P2C06_AY
+- **AMB:** SFX_AMB_COURT, low
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 5×2 | F2V | ARJ_P, BHM_Y, VRT_A | Bhīma inclines his head, as a cook does when the soup is praised; second half: on "gandharva" the whole court takes one step back | (4.66.3–5) | L01 | — |
+| 02 | 5 | F2V | NAK_W, SAH_W, ARJ_P | two very handsome men, side by side; an old groom among the courtiers puts his hand over his mouth | (4.66.6) | L02 | a horse, outside |
+| 03 | 4 | ING | DRP_F, X_MATSYA_COURT | the court opens like water; she walks up the floor where she fell; dark blue silk, hair loose; she does not hurry | (4.66.8) | — | gold on an ankle |
+| 04 | 7 | F2V | ARJ_P, DRP_F, VRT_A | his eyes on her, not on the king; the king's eyes on the floor, on one place | (4.66.8) | L03 | — |
+| 05 | 6 | F2V | ARJ_P, VRT_A | he gets up; the shortest sentence of the morning; the old man hears it with his mouth open, like a boy | (4.66.9) | L04 | two notes of THM_ARJUNA |
+| 06 | 8 | F2V | ARJ_P, YUD_G, DRP_F | hands joined to the man whose dancing-teacher he was; behind him the others do the same | (4.66.10) | L05 | — |
+
+**DIALOGUE**
+- L01 · ARJ_P · VOX_07 · [warm, enjoying it] राजन्, अपने को बल्लव कहने वाले आपके ये रसोइया महाबाहु भीम हैं।… दुष्ट कीचकों को मारने वाले गंधर्व यही हैं। {CE 4.66.3, 5ab}
+- L02 · ARJ_P · VOX_07 · [lightly, affectionately] आपके घोड़े बाँधने वाला यह नकुल है; और गायें गिनने वाला, सहदेव। {CE 4.66.6}
+- L03 · ARJ_P · VOX_07 · [slower; nobody in the hall breathes] कमल की पंखुड़ियों जैसी आँखों वाली यह सैरंध्री, राजन्, द्रौपदी हैं, जिनके लिए कीचक मारे गए। {CE 4.66.8}
+- L04 · ARJ_P · VOX_07 · [plainly; the shortest sentence of the morning] महाराज, मैं अर्जुन हूँ; मेरा नाम आपके कानों तक पहुँचा ही होगा। {CE 4.66.9ab}
+- L05 · ARJ_P · VOX_07 · [kindly; it is thanks, and it is true] महाराज, हम आपके घर में सुख से रहे; अज्ञातवास ऐसे बिताया, जैसे शिशु गर्भ में। {CE 4.66.10}
+
+---
+
+## P2C06S91 · INT. VIRĀṬA'S HALL — MORNING: THIS IS HE · ⏱ 0:14
+- **LOC:** LOC_VIRATA_COURT (full sun)
+- **CAST:** UTR_A, ARJ_P, VRT_A
+- **CE:** 4.66.11–14 (Virāṭa's son tells what Arjuna did 4.66.11; "this is he: among the enemy like a lion among deer" 4.66.12; the great elephant 4.66.13; "by him the cows were won… by his conch my ears were made deaf" 4.66.14). NOT CE: everybody's looks (*1136); the river of blood, "this son of a god stopped me" (*1141–*1142)
+- **HOOK:** "कहाँ हैं वे देवपुत्र?" Yahan.
+- **MUSIC:** MUS_P2C06_AY, going on
+- **AMB:** SFX_AMB_COURT, low
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | ING | UTR_A, ARJ_P | the boy, who has kept it for three days, goes over and stands beside him; he comes up to his shoulder [BRIDGE] | (4.66.11) | — | — |
+| 02 | 5×2 | F2V | UTR_A, ARJ_P, VRT_A | it bursts out; second half: he knocks on his own ear with the flat of his hand, and laughs; and his father looks at him as if he saw him for the first time | (4.66.12–14) | L01 | — |
+| 03 | 1 | INS | ARJ_P | a hand with a strip of cloth round it lies down on a boy's shoulder | (4.66.14) | — | — |
+
+**DIALOGUE**
+- L01 · UTR_A · VOX_65 · [it bursts out of him; at the end he laughs] यही हैं वे!… गायें इन्होंने जीतीं, और युद्ध में कुरु भी इन्होंने जीते। इनके शंख के नाद ने मेरे कान बहरे कर दिए। {CE 4.66.12a, 14}
+
+---
+
+## P2C06S92 · INT. VIRĀṬA'S HALL — MORNING: WHATEVER WE SAID · ⏱ 0:22
+- **LOC:** LOC_VIRATA_COURT (full sun)
+- **CAST:** VRT_A, YUD_G, BHM_Y, ARJ_P, NAK_W, SAH_W, UTR_A, X_MATSYA_COURT
+- **CE:** 4.66.15–27 (guilty towards Yudhiṣṭhira 4.66.15; "it is time to win him over" 4.66.16; "Bhīmasena set me free" 4.66.18–19; "whatever was said by us, not knowing" 4.66.20; the whole kingdom, with rod, treasury and city 4.66.21; "what fortune!" 4.66.22; he smells their heads, embraces them again and again, and cannot look enough 4.66.23–25; "let the Pārthas take it all" 4.66.26; "let Savyasācin take Uttarā" 4.66.27). NOT CE: he throws himself on the ground; "I will go to the forest" (*1144)
+- **HOOK:** Woh shabdon ki maafi maangte hain. Paase ka naam koi nahi leta.
+- **MUSIC:** MUS_P2C06_AY, wide now
+- **AMB:** SFX_AMB_COURT, warm
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 7 | F2V | VRT_A, YUD_G, UTR_A | he comes up the steps to him, hands joined, and has to look up; behind him his son and all his ministers | (4.66.15–20) | L01 | — |
+| 02 | 2 | INS | YUD_G | on the arm of the royal seat lies one beryl die with a chipped corner; a hand is put down over it, quite naturally [BRIDGE] | (4.66.20) | — | a tiny click |
+| 03 | 3 | ING | VRT_A, YUD_G, BHM_Y, NAK_W, SAH_W, X_MATSYA_COURT | a rod and two keys are put down at Yudhiṣṭhira's feet [DESIGN]; and already he has his arms round all of them, one after another, and round the first one again | (4.66.21–25) | — | he laughs and cries |
+| 04 | 5×2 | F2V | VRT_A, ARJ_P, YUD_G | out of breath, his arm still round Bhīma's neck; second half: he has thought of one thing more, the best that he has; he beams at Arjuna | (4.66.26–27) | L02 | the music holds its breath |
+
+**DIALOGUE**
+- L01 · VRT_A · VOX_62 · [very low, hands joined] हमने अनजाने में राजा से जो कुछ भी कहा, वह सब ये धर्मात्मा पांडव क्षमा करें। {CE 4.66.20}
+- L02 · VRT_A · VOX_62 · [overflowing; an old man who wants to give everything away at once] यह हमारा राज्य, और जो भी धन है, वह सब पार्थ बिना शंका के स्वीकार करें। सव्यसाची धनंजय उत्तरा को ग्रहण करें। {CE 4.66.26, 27ab}
+
+---
+
+## P2C06S93 · INT. VIRĀṬA'S HALL — MORNING: A DAUGHTER-IN-LAW · ⏱ 0:14
+- **LOC:** LOC_VIRATA_COURT (full sun; high in the south wall a carved lattice)
+- **CAST:** YUD_G, ARJ_P, VRT_A, X_MAID
+- **CE:** 4.66.28–29 (Dharmarāja looks at Arjuna; looked at by his brother, Arjuna speaks 4.66.28; "I accept your daughter as a daughter-in-law… a fitting bond" 4.66.29). NOT CE: "we do not take your kingdom, we will take Duryodhana's" (*1145)
+- **HOOK:** Haan. Par jaise raja ne socha tha, waise nahi.
+- **MUSIC:** MUS_P2C06_AZ
+- **AMB:** SFX_AMB_COURT, low
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 2 | F2V | YUD_G, ARJ_P | the new king turns his head and looks at his brother. That is all | (4.66.28) | — | — |
+| 02 | 5×2 | F2V | ARJ_P, VRT_A | very friendly; second half: the old king's arms, which were already open, stay in the air: a daughter-in-law? | (4.66.29) | L01 | one plucked string |
+| 03 | 2 | INS | X_MAID | behind the lattice, out of focus, the edge of a maid's veil; on the sill in front of her a rag doll in a bright yellow cloth [BRIDGE] | (4.66.29) | — | the doll's bell |
+
+**DIALOGUE**
+- L01 · ARJ_P · VOX_07 · [gentle, clear; the word daughter-in-law without any weight on it, so that everybody hears it] राजन्, मैं आपकी पुत्री को पुत्रवधू के रूप में स्वीकार करता हूँ। मत्स्यों और भरतों में श्रेष्ठ, हम दोनों का यह संबंध उचित ही है। {CE 4.66.29}
+
+---
+
+## P2C06S94 · INT. VIRĀṬA'S HALL — MORNING: UTTARĀ (OLD DESIGN, B42 WILL REPLACE IT) · ⏱ 0:40
+- **LOC:** LOC_VIRATA_COURT (full sun)
+- **CAST:** ARJ_P, VRT_A
+- **CE:** 4.67.1–9 ("why do you not want her as your wife?" 4.67.1; "she trusted me as a father" 4.67.2–4; "as a daughter-in-law" 4.67.5–7; Abhimanyu 4.67.8–9)
+- **HOOK:** Pehchaan — aur ek beti jo bahu banegi.
+- **MUSIC:** MUS_P2C06_AZ
+- **AMB:** SFX_AMB_COURT, low
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 8 | F2V | VRT_A, ARJ_P | two-shot | the question | L01 | — |
+| 02 | 8×4 | F2V | ARJ_P, VRT_A | MS | the answer | L02 | — |
+
+**DIALOGUE**
+- L01 · VRT_A · VOX_62 · [puzzled] पांडवश्रेष्ठ, आप मेरी दी हुई पुत्री को पत्नी के रूप में क्यों नहीं लेना चाहते? {CE 4.67.1}
+- L02 · ARJ_P · VOX_07 · [gentle] अंतःपुर में मैं सदा आपकी पुत्री को देखता रहा, राजन्; एकांत में भी, सबके सामने भी। वह मुझ पर पिता जैसा विश्वास करती रही, सदा आचार्य मानती रही। एक वर्ष साथ रहे हैं; लोग शंका कर सकते हैं। इसलिए मिथ्या दोष से डरकर, उत्तरा को मैं पुत्रवधू के रूप में स्वीकार करता हूँ। वासुदेव का भानजा, मेरा पुत्र अभिमन्यु, आपका जामाता होगा। {CE 4.67.2–9}
+
+---
+
 ### P2C06 — NOT-CE guardrails
 * **Kīcaka; laat (S01–S06):** laat **parde par nahi** dikhti: ek chhaya, ek paasa, aur dekhne walon ke chehre. Khoon nahi (*0309). Kaṅka ka "ped" wala vaakya nahi (*0315, *0317); CE mein **angootha** (4.15.12) aur tirchhi nazar (4.20.2). Sabhasad pehle chup hain, baad mein "saadhu" (4.15.28; *0310 nahi). Rani zabardasti nahi karti (*0293); devtaon ki soochi nahi, sirf Sūrya (*0297). Kīcaka ki ichchha kabhi prem-drishya nahi; Draupadī ke shareer ki tareef (4.15.29) aur bistar (4.15.3) nahi.
 * **Rasoi ki raat (S07–S12):** nahaane mein sirf haath, jal aur kapda. Jagaane mein sirf kandhe par baanhein; 4.16.6 ki do upmaayein nahi. Vish dikhta nahi, sirf shabd (4.20.33). CE mein nahi: "paanch pati, isliye anant dukh" (*0386); Duḥśāsana yahan (*0354); doobna, aag, phaansi (*0357, *0393); "ped ko dekha tha" (*0394); Sāvitrī aur Damayantī (*0401, *0402); Kuntī ka Sahadeva se lipatna (*0381–*0382). Yaad ke chitra naye nahi bante: bane hue shots wapas aate hain (R1).
@@ -2254,6 +2400,7 @@
 * **Daahine, ya baayen (S66–S71):** Uttara khoon ki gandh se behosh nahi hota (App. I No. 49). Pāśupata soochi mein nahi (*0986). Śakuni nahi ladta (*0992). "Hum sab milkar usse ladein" Bhīṣma nahi kehte (*0998). Vṛṣasena pehle nahi aata (App. I No. 50). Bhīṣma ke shankh par Devadatta nahi bajta (*1017). Bhīṣma ke maathe par baan nahi (*1028), "boodhe ka seeng" wala mazaak nahi (*1029), "Pāṇḍavon ke bhale ke liye haar gaye" nahi (*1031). Khoon ki nadi sirf bahut oopar se. `P2C06S70-09` aur `-10` LOCKED: 6.55.52–55, 6.102.43–46.
 * **Paanch vastra (S72–S78):** Karṇa "jungle laut jao" nahi kehta (App. I No. 54). Jaangh aur god ka taana nahi (App. I No. 55). Kisi ki daadhi ya baal nahi moonde jaate (App. I No. 56, *1037), koi nanga nahi hota (*1038): sirf paanch upari vastra, do safed, ek peela, do neele (4.61.13). Arjuna naak par ungli rakhkar nahi hanste (*1036). Saṃmohana mein **koi roshni nahi**. Bhīṣma ki aankhein khuli (4.61.14). Duryodhana ke muh ka khoon (4.60.15) nahi dikhana. `P2C06S76-06` aur `-07` LOCKED: 8.57.46; 10.5.9 aur 10.8.
 * **Khoon ki boond (S79–S86):** Sainik "hum tumhare daas" nahi kehte (*1052). Śamī par waapsi, bandar ka udna, hathiyar waapas, "kehna ki tumne jeeta" nahi (*1059, App. I No. 57): sirf ek kangan [BRIDGE]. **Paasa**, haath ya thappad nahi (*1087); khoon **naak** se, sir se nahi (*1088); **paatra**, aanchal nahi (*1089); "baarah saal sookha" nahi (*1091, App. I No. 58). Kaṅka Draupadī ke daanv ka naam nahi lete (*1073). Bhīma ka gussa nahi (App. I No. 59). "षंढ" sirf Virāṭa bolte hain, teen baar, aur koi Bṛhannaḍā par nahi hansta. Zakhm ka close-up nahi. `P2C06S83-02` LOCKED.
+* **Ye Yudhiṣṭhira hain (S87–S93):** chhatra, chaamar, paan nahi (*1121). Raja na darte hain na gussa hote hain (*1124–*1127): bas hairaan. "Dharma ka shareer, sabse bada astravid" nahi (*1128). Hiḍimba, Baka, Kirmīra, Jaṭāsura ki soochi nahi (*1133). Uttara sabka roop-rang nahi ginaata (*1136). "Devtaon ne roop badalne ki shakti di" nahi (*1143). Virāṭa zameen par nahi girte, van jaane ki baat nahi (*1144); "Duryodhana ka rajya lenge" nahi (*1145). Yudhiṣṭhira **ek shabd nahi bolte**. Paanchon **safed** mein (4.65.1): BHM_Y, ARJ_P, NAK_W, SAH_W. Haathi sirf **parchhaai** (S88-05). Uttarā frame mein nahi: sirf jhilmil ke peechhe gudiya.
 * **"Yah Bhīma hai" — Duryodhana ka anumaan CE 4.24–4.29 mein nahi.** Jasoos sirf "adrishya gandharvon" ki baat karte hain (4.24.20); Duryodhana sirf samay ki chinta karta hai (4.25.3–6).
 * **Urvaśī ka shaap — nahi** (Āraṇyaka App. I No. 6). Bṛhannaḍā = Arjuna ki apni chuni hui pratigya (4.2.21–22).
 * Uttara-gograhaṇa mein Karṇa ki maut nahi — do baar ghayal hokar hatna (4.49.23, 4.55.25). Kīcaka-vadh mein Draupadī ka "naachna" — nahi.

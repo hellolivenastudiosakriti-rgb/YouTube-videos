@@ -91,7 +91,7 @@ LOOK IDs are the bible's. `NEW` marks a LOOK the bible did not have when this wa
 | Arjuna in heaven | ARJ_F Indraloka | VA-03-07 to VA-03-09; VA-19-02 to VA-20-07 | The kirīṭa tied on by Indra; armour; garland (3.165.13–14, 3.171.4–6) |
 | Virāṭa disguises | YUD_F, BHM_F, ARJ_G, NAK_F, SAH_F | VI-01-01 to VI-11-07 | See section 5 |
 | Arjuna revealed | ARJ_H | VI-07-01 to VI-10-09 | Bangles off; arm-guards; black curly hair tied with a white cloth (4.40.23–24) |
-| Recognised, royal again | `_G` Rāja | VI-11-08 to VI-12-05 | They sit on the royal seats (4.65) |
+| Recognised, royal again | `_G` Rāja | VI-11-08 to VI-12-05 | They sit on the royal seats (4.65). On that morning all five wear white (4.65.1): ARJ_P, BHM_Y, NAK_W, SAH_W until 4.67.12; YUD_G is white already |
 
 **3.254 descriptions (Draupadī names her husbands to Jayadratha, VA-29-07):**
 - Yudhiṣṭhira: golden-fair, prominent nose, long eyes (3.254.7);

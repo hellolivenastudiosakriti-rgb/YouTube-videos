@@ -1064,6 +1064,11 @@ VI-04-06 · Title · TAG · CE ref
 - Arjuna, smiling (4.65.7). Lines (CE): Arjuna: "He deserves to sit even on Indra's throne (4.65.8). This is the bull of the Kurus, Kuntī's son Yudhiṣṭhira (4.65.9–10). Among the Kurus, ten thousand elephants and thirty thousand chariots followed him; eight hundred sūtas sang his praises (4.65.11–13). All kings paid him tribute (4.65.14–15). Eighty-eight thousand snātakas lived on his support (4.65.16). He cared for the old, the helpless, the deformed and the lame like his own sons (4.65.17–18). Suyodhana, Karṇa and Saubala burn at his glory (4.65.19–20). How does he not deserve a royal seat?" (4.65.21).
 - ⚠ Not CE: Arjuna holding the umbrella, Bhīma the chowrie, Draupadī the betel vessel (*1121); "the vow of the thirteenth year has been completed before your eyes today" (*1132).
 - Film: a top CE scene — the unmasking in the hall.
+- Lines (CE), exact: Virāṭa: "But you are a thrower of dice; I made you a member of my court (*sabhāstāra*). Why then have you sat down, adorned, on the king's seat?" (4.65.6). Arjuna: "His fame stands in the world like the light of the rising sun" (4.65.9cd); "by the heat of his splendour that Suyodhana burns, with his following, with Karṇa and Saubala" (4.65.19).
+- ⚠ The list answers Draupadī's in the kitchen: elephants 4.17.15 / 4.65.11; bards 4.17.19 / 4.65.13 (*sumṛṣṭamaṇikuṇḍalāḥ*); the helpless 4.17.21 / 4.65.17; tribute 4.17.23 / 4.65.15; *sabhāstāra* 4.17.25 / 4.65.6.
+- ⚠ Yudhiṣṭhira has no line from 4.64.10 to the end of the parvan.
+- ⚠ All five in white (4.65.1). No anger, no fear in the king: *1124–*1127.
+- Film: B41.1, B41.2. Ganguli: Section LXX (with the anger and *1128).
 
 ---
 
@@ -1075,6 +1080,8 @@ VI-04-06 · Title · TAG · CE ref
 - Lines (CE): Uttara tells of Arjuna's valour: "He moved among the enemy like a lion among deer; he shot a great elephant with one arrow and it fell on its tusks; he won back the cows; his conch deafened my ears" (4.66.11–14).
 - ⚠ Not CE: "he killed Hiḍimba, Baka, Kirmīra and Jaṭāsura" (*1133); "the one they call Bṛhannalā" (*1134); Uttara describing each Pāṇḍava's looks — Arjuna "dark (śyāma)" etc. (*1136); "the gods gave us gifts that change our form" (*1143).
 - Film: "like beings in the womb" (4.66.10) — a strong CE line for the hiding year.
+- ⚠ *Vyaktaṃ te śrotram āgataḥ* (4.66.9) is also Nahuṣa's formula (3.176.13). *Garbhavāsa* (4.66.10): compare Viṣṇu in Aditi's womb (3.299.12).
+- Film: B41.3, B41.4, B41.5. Ganguli: Section LXXI (with *1136 and parts of *1140, *1142).
 
 **VI-12-02 · Virāṭa gives everything** · `MAIN` · CE 4.66.15–29
 - Lines (CE): Virāṭa, bowing to Yudhiṣṭhira: "It's time to make peace with the Pāṇḍava. I'll give Uttarā to Pārtha, if you agree" (4.66.15–16). Uttara: "They are to be honoured — the time is right" (4.66.17).
@@ -1082,6 +1089,8 @@ VI-04-06 · Title · TAG · CE ref
 - Virāṭa makes a compact and hands over his whole kingdom, with the rod, the treasury and the city (4.66.21). "Good fortune!"; he smells their heads, embraces them again and again (4.66.22–24). Lines (CE): "This kingdom and whatever wealth we have — let the Pārthas take it all (4.66.25–26). Let Savyasācin take Uttarā" (4.66.27).
 - Yudhiṣṭhira looks at Arjuna (4.66.28). Lines (CE): Arjuna: "I accept your daughter as my daughter-in-law, king. An alliance between the Matsyas and the Bhāratas is fitting" (4.66.29).
 - ⚠ Not CE: Virāṭa and his family prostrating; Virāṭa saying he'll go to the forest (*1144); "we'll take Duryodhana's kingdom, not yours" (*1145).
+- ⚠ He asks pardon for words (*uktaḥ*, 4.66.20); nobody names the die.
+- Film: B41.6, B41.7. Ganguli: Section LXXI.
 
 **VI-12-03 · "She trusted me as a father"** · `MAIN` · CE 4.67.1–12
 - Lines (CE): Virāṭa: "Why don't you want to take my daughter as your wife?" (4.67.1).

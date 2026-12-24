@@ -1008,6 +1008,14 @@ How to read a note:
 - **HOOK@193:** on the third day the five, bathed, in white, their vow completed, sit on the seats of kings "like fires on their altars" (4.65.1–3). Virāṭa: "You — a dice-thrower I made my courtier — why are you sitting on the royal throne?" (4.65.4–6).
 - **SET@194 (10):** Arjuna, smiling: "He deserves to sit even on Indra's throne. This is the bull of the Kurus, Kuntī's son Yudhiṣṭhira" (4.65.8–10).
 - **HOOK@195:** Arjuna names them all (4.66.3–9): "This sairandhrī is Draupadī, for whose sake the Kīcakas were killed. We lived happily in your house, our unknown dwelling, like beings in the womb" (4.66.8–10). Virāṭa hands over the kingdom, the rod and the treasury (4.66.21). Arjuna: "I accept your daughter as my daughter-in-law" (4.66.29).
+- **Notes from the screenplay (24 Dec):**
+  - Seven scenes, 3:00, 17 lines, 68 pādas checked. Speech 72%.
+  - Arjuna's list in the hall (4.65.9–20) is Draupadī's list in the kitchen (4.17.15–25, B29), said aloud. The shadows of elephants come back (`P2C06S09-07` → `P2C06S88-05`).
+  - He who says "even on Indra's seat" has sat on it (3.44.22, B09).
+  - Yudhiṣṭhira does not speak: 4.64.9 is his last line in the parvan. He looks once (4.66.28).
+  - All five in white (4.65.1): four new looks for this morning.
+  - Production: `P2C06` old S87 (2:00) becomes S87–S93 (3:00); S94 (0:40) keeps the rest of the old scene for B42. `P2C06` ≈124:00 – 196:40. Part 2 is 251:40.
+- **Screenplay:** `../03_Screenplays/1B/B41_Ye_Yudhishthira_Hain.md` (v1, 24 Dec).
 
 **B42 · Uttarā; Upaplavya; the wedding (3:16–3:20)**
 - **QUIET@196:** Virāṭa: "Why don't you want to take my daughter as your wife?" (4.67.1). Arjuna: "in private and in public she trusted me as a father… I fear slander. I take Uttarā as my daughter-in-law" (4.67.2–7).
