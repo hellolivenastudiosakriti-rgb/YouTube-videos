@@ -3,7 +3,7 @@
 | Part | Chapters | Runtime | Clips to generate (incl. auto alt-takes) | VO characters (ElevenLabs) |
 |---|---|---|---|---|
 | भाग १ — प्रतिज्ञा और सभा | 7 | 195 min 00 s | 2906 | 84,542 |
-| भाग २ — वन और शंख | 8 | 198 min 15 s | 2643 | 79,974 |
+| भाग २ — वन और शंख | 8 | 200 min 15 s | 2697 | 81,721 |
 | भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | 10 | 238 min 05 s | 2417 | 97,958 |
 | ट्रेलर (Trailer) | 1 | 2 min 54 s | 4 new + 64 film clips pulled | 0 new (25 lines cut from film takes) |
 
@@ -531,7 +531,7 @@
 | P2C04S59 | EXT. KĀMYAKA HERMITAGE — "YOU ARE NO SLAVE" | 0:26 | LOC_KAMYAKA | YUD_Z BHM_Z ARJ_Z DRP_M JYD_C X_BRAHMIN | 3.256.15–24 (the king laughs: "let him go" 3.256.15; "tell Draupadī: he is the Pāṇḍavas' slave" 3.256.16; "if you hold to us" 3.256.17; "let go this slave of the king" 3.256.18; he bows to the king and to the sages 3.256.19; "you are no slave; go" 3.256.21; "go in peace, Jayadratha" 3.256.23; face down, to Gaṅgādvāra 3.256.24; the same word as Draupadī's boon 2.63.28. NOT CE: *1220–*1222) | "Daas nahi ho." Yeh shabd pehle ek baar aur bola gaya tha, sabha mein. |
 | P2C04S60 | EXT. GAṄGĀDVĀRA — "EXCEPT FOR ARJUNA" (CHAPTER HOOK) | 0:25 | LOC_GANGA_NIGHT | JYD_D SHV_B | 3.256.24–30 (to Gaṅgādvāra 3.256.24; long tapas 3.256.25; the Three-eyed takes the offering with his own hand 3.256.26; "may I defeat all five"; "no" 3.256.27; "you will hold them back in battle, except for Arjuna" 3.256.28; "that Kṛṣṇa protects him" 3.256.29; home 3.256.30; thin, the veins showing 7.41.12. NOT CE: "one day" *1227, *1228; Nara *1224; the Pāśupata *1225; the hymn, Appendix I, No. 27) | (chapter end) Var mein ek naam kam hai. Abhimanyu ke din wahi naam door hoga. |
 
-## P2C05 · कवच और यक्ष — भाग २, अध्याय ५ (≈90:00 – 112:30) — 22:30 · 355 clips (102 auto alt-takes)
+## P2C05 · कवच और यक्ष — भाग २, अध्याय ५ (≈90:00 – 114:30) — 24:30 · 409 clips (102 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -563,11 +563,16 @@
 | P2C05S26 | EXT. THE BANYAN → THE LAKE: ARROWS AT NOBODY | 0:36 | LOC_YAKSHA_LAKE LOC_NYAGRODHA | YUD_Z ARJ_Z BHM_Z NAK_Z SAH_Z CR_CRANE | 3.296.20–31 ("your two brothers have been gone long" 3.296.20; the bow with its arrows, the sword girt 3.296.21; the two as if asleep 3.296.23; he looks through the forest and sees no being 3.296.24; "you cannot have it by force" 3.296.25; "stop me where you can be seen" 3.296.27; arrows with spells on that whole quarter, shooting by sound 3.296.28; on the sky 3.296.29; "what will you gain by this striking?" 3.296.30; his unfailing arrows spent, he drinks, and falls 3.296.31. NOT CE: the arrows turned into clouds *1364) | Duniya ka sabse bada dhanurdhar, aur dushman jiska shareer hi nahi. |
 | P2C05S27 | EXT. THE BANYAN → THE LAKE: "FIRST LET ME DRINK" | 0:19 | LOC_YAKSHA_LAKE LOC_NYAGRODHA | YUD_Z BHM_Z NAK_Z SAH_Z ARJ_Z | 3.296.32–38 ("they went long ago for water, and they do not come back" 3.296.32–33; he sees them; the work of yakṣas or rākṣasas 3.296.34–35; "today I shall certainly have to fight" 3.296.35; "first let me drink water" 3.296.36; the same words 3.296.37; he drinks, and falls 3.296.38) | Bhīma ka hisaab seedha hai: pehle paani, phir yuddh. |
 | P2C05S28 | EXT. THE LAKE — LATE AFTERNOON: "YOU WILL BE THE FIFTH" → INTERVAL | 1:02 | LOC_YAKSHA_LAKE LOC_NYAGRODHA | YUD_Z NAK_Z SAH_Z ARJ_Z BHM_Z CR_CRANE | 3.296.39–3.297.11 (he gets up, his mind burning 3.296.39; a great forest with no human sound: deer, boars, birds, dark shining trees, bees 3.296.40–41; the lake set round with nets of gold, as if Viśvakarman had made it 3.296.42; lotuses, sindhuvāra, reeds, ketaka, karavīra, pippala; he is amazed 3.296.43; his brothers like the guardians of the world fallen at the end of an age 3.297.1; Arjuna, his bow and arrows scattered 3.297.2; a long hot breath, tears, and he thinks 3.297.3; no weapon, no footprint 3.297.4; Duryodhana? the king of Gāndhāra? hidden men? 3.297.5–7; not poison: their faces are clear 3.297.8; "who else but Time, the Ender, Yama?" 3.297.9; he goes down into the water 3.297.10; "you will be the fifth" 3.297.11. NOT CE: the long lament App. I No. 31; "what shall I tell Droṇa, Bhīṣma, Vidura, Mother?" *1375–*1377) | (INTERVAL) Woh pehle chakit hota hai, kyunki jheel itni sundar hai. Phir neeche dekhta hai. |
-| P2C05S29 | EXT. THE STILL LAKE — YUDHIṢṬHIRA AND THE YAKṢA — SUSPENSE PEAK | 4:00 | LOC_YAKSHA_LAKE | YUD_E DHA_A DHA_B NAK_E SAH_E ARJ_F BHM_E CR_CRANE | 3.297–3.298 (the Yakṣa's form 3.297.20; questions 3.297.40–57; the choice 3.297.66–74; boon 3.298.15–18) | Ek bhai ko zinda karne ka vikalp — aur woh sabse kam taakatwar ko chunta hai. |
-| P2C05S30 | EXT. CREMATION GROUND OUTSIDE MATSYA — DUSK — THE ŚAMĪ TREE | 1:30 | LOC_SHAMI_CREMATION | YUD_E BHM_E ARJ_E NAK_E SAH_E DRP_D CR_JACKAL | 4.5 |  |
-| P2C05S31 | INT. VIRĀṬA'S COURT — DAYS — THE DISGUISES (MONTAGE) | 2:00 | LOC_VIRATA_COURT LOC_VIRATA_PALACE | YUD_F BHM_F ARJ_G NAK_F SAH_F DRP_E VRT_A SDS_A KCK_A | 4.1–4.13 (Kaṅka's dice 4.6.1; Bṛhannaḍā 4.2.21–24; Sairandhrī 4.8; NOT CE: hymn to Durgā App. I.4, Urvaśī's curse App. I.6) | (chapter end) Rani ka bhai — Kīcaka — Sairandhrī ko dekhta hai. |
+| P2C05S29 | EXT. THE LAKE — LATE AFTERNOON: "THIS WAS NOT DONE BY A BIRD" | 0:50 | LOC_YAKSHA_LAKE | YUD_Z CR_CRANE DHA_A NAK_Z SAH_Z ARJ_Z BHM_Z | 3.297.12–25 (the same words again 3.297.12; "what god are you? This was not done by a bird" 3.297.13; "by whose power were these four mountains thrown down?" 3.297.14; neither gods, gandharvas, asuras nor rākṣasas 3.297.15; curiosity and fear, a burning head 3.297.16–17; "I am a yakṣa" 3.297.18; he goes nearer, and stands 3.297.19; odd-eyed, tall as a palm, blazing, against the embankment 3.297.20–21; "I do not want what is already yours; ask me" 3.297.24–25) | Chaar bhai yahi sun kar pee gaye the. Paanchva haath khol deta hai. |
+| P2C05S30 | EXT. THE LAKE — SUNSET: WHAT MAKES THE SUN SET | 1:08 | LOC_YAKSHA_LAKE | DHA_A YUD_Z NAK_Z SAH_Z ARJ_Z BHM_Z | 3.297.26–53 (the sun: "dharma makes him set, and he stands firm in truth" 3.297.26–27; the learned man, the brāhmaṇa, the kṣatriya, the sacrifice, rain and seed 3.297.28–37; who breathes and does not live 3.297.38–39; the mother, the father, the mind, worry 3.297.40–41; fish, egg, stone, river 3.297.42–43; four friends 3.297.44–45; sun, moon, fire, earth 3.297.46–47; skill, giving, truth, conduct 3.297.48–49; contentment 3.297.52–53. NOT CE: "more numerous than grass"; *1382, *1383) | "धर्म उसे अस्त करता है": yeh jawab woh kise de rahe hain, unhe nahi pata. |
+| P2C05S31 | EXT. THE LAKE — DUSK TO MOONLIGHT: WHAT A MAN IS | 0:56 | LOC_YAKSHA_LAKE | DHA_A YUD_Z | 3.297.54–64 ("what is the highest dharma in the world?" 3.297.54; "freedom from cruelty" 3.297.55; what to give up 3.297.56–57; a dead man, a dead kingdom 3.297.58–59; the direction, poison; "or what do you think, yakṣa?" 3.297.60–61; "you have explained my questions truly" 3.297.62; "the sound of a good deed touches heaven and earth" 3.297.63; the man to whom all is equal 3.297.64. NOT CE: "who is happy", "the greatest wonder", "the path", "the news" App. I No. 32; *1384) | Sabse chhota prashn, sabse chhota jawab: "अक्रूरता।" |
+| P2C05S32 | EXT. THE LAKE — MOONLIGHT: "LET NAKULA LIVE" | 1:08 | LOC_YAKSHA_LAKE | DHA_A YUD_Z NAK_Z SAH_Z ARJ_Z BHM_Z | 3.297.65–74 ("let one of your brothers live, whichever you wish" 3.297.65; "this dark, red-eyed one… let Nakula live" 3.297.66; "why do you want the son of a co-wife to live?" 3.297.67; ten thousand elephants, the arms on which all lean 3.297.68–70; "freedom from cruelty is the highest dharma" 3.297.71; "as Kuntī is, so is Mādrī" 3.297.73; "let all your brothers live" 3.297.74. NOT CE: "my father had two wives" *1386; "dharma protects when protected" *1385) | Jise sabse pehle daanv par lagaya tha, usi ke liye sabse pehle jeevan. |
+| P2C05S33 | EXT. THE LAKE — MOONLIGHT: "I AM YOUR FATHER" | 1:10 | LOC_YAKSHA_LAKE | NAK_Z SAH_Z ARJ_Z BHM_Z YUD_Z CR_CRANE DHA_B | 3.298.1–25 (they rise, hunger and thirst gone 3.298.1; one standing on one foot in the lake 3.298.2; "are you a friend of ours, or are you our father?" 3.298.5; "I am your father, Dharma; I wished to see you" 3.298.6; fame, truth, self-control are his body 3.298.7–8; "pleased with your freedom from cruelty" 3.298.10; the first boon, the brāhmaṇa's fires 3.298.12; "in the dress of a deer" 3.298.13; the thirteenth year 3.298.15; "even in your own form nobody will know you" 3.298.17; hidden in Virāṭa's city 3.298.18; "Vidura has a portion of me" 3.298.21; greed, delusion, anger 3.298.23; "you are Dharma" 3.298.24; he vanishes 3.298.25. NOT CE: *1387–*1389) | "तुम्हें देखने की इच्छा से आया हूँ।" Pariksha baad mein; pehle ek pita ki ichchha. |
+| P2C05S34 | EXT. DVAITAVANA — NIGHT, THEN DAWN: THE HIDDEN GODS | 0:48 | LOC_DVAITAVANA | DRP_D YUD_E BHM_E ARJ_E NAK_E SAH_E BRA_A DHM_A X_RISHI | 3.298.26–3.299.29 (the fire-drill given back 3.298.26; they ask leave of the ascetics 3.299.1–4; Suyodhana, Karṇa and Saubala 3.299.5; "will it ever be again…?" 3.299.6; tears in his throat, he faints 3.299.7; Dhaumya: Indra among the Niṣadhas, the dwarf, Aurva in the thigh, Fire in the waters 3.299.10–16; Viṣṇu in Daśaratha's house 3.299.18; "so you too will conquer" 3.299.19; "whatever you set us to do" 3.299.24; the brāhmaṇas bless and go home 3.299.25–26; the five, Dhaumya and Kṛṣṇā get up and go 3.299.27; one krośa on they sit down to take counsel 3.299.28–29) | Unnees jawab dene wala, ek sawaal par behosh ho jaata hai: "क्या फिर कभी ऐसा होगा…?" |
+| P2C05S35 | EXT. CREMATION GROUND OUTSIDE MATSYA — DUSK — THE ŚAMĪ TREE | 1:30 | LOC_SHAMI_CREMATION | YUD_E BHM_E ARJ_E NAK_E SAH_E DRP_D CR_JACKAL | 4.5 |  |
+| P2C05S36 | INT. VIRĀṬA'S COURT — DAYS — THE DISGUISES (MONTAGE) | 2:00 | LOC_VIRATA_COURT LOC_VIRATA_PALACE | YUD_F BHM_F ARJ_G NAK_F SAH_F DRP_E VRT_A SDS_A KCK_A | 4.1–4.13 (Kaṅka's dice 4.6.1; Bṛhannaḍā 4.2.21–24; Sairandhrī 4.8; NOT CE: hymn to Durgā App. I.4, Urvaśī's curse App. I.6) | (chapter end) Rani ka bhai — Kīcaka — Sairandhrī ko dekhta hai. |
 
-## P2C06 · कीचक और बृहन्नला — भाग २, अध्याय ६ (≈112:30 – 143:15) — 30:45 · 304 clips (168 auto alt-takes)
+## P2C06 · कीचक और बृहन्नला — भाग २, अध्याय ६ (≈114:30 – 145:15) — 30:45 · 304 clips (168 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -587,7 +592,7 @@
 | P2C06S14 | INT. VIRĀṬA'S HALL — THE DROP OF BLOOD | 2:15 | LOC_VIRATA_COURT | VRT_A YUD_F DRP_E X_MATSYA_COURT | 4.63 (Kaṅka on dice 4.63.33–35; "see what my son did" 4.63.36; Bṛhannaḍā 4.63.37; Virāṭa's anger 4.63.38–40; Indra and the Maruts 4.63.41–42; the strike 4.63.43–45; the golden vessel 4.63.46–47; the whisper 4.63.52–54) | Dharti par ek boond giri — to Bṛhannaḍā raja ko zinda nahi chhodegi. |
 | P2C06S15 | INT. VIRĀṬA'S HALL — THE THIRD DAY — FIVE MEN ON THE THRONES | 2:00 | LOC_VIRATA_COURT | YUD_G BHM_G ARJ_I NAK_G SAH_G DRP_F VRT_A UTA_A | 4.65–4.67 (bathed, in white, on the kings' seats 4.65.1–3; "why on the throne?" 4.65.5–6; "worthy of Indra's seat" 4.65.7–9; "which is Arjuna?" 4.66.1–2; Arjuna names them 4.66.3–9; "like beings in the womb" 4.66.10; Uttarā as daughter-in-law 4.67.1–6) | (chapter end) Pehchaan — aur ek beti jo bahu banegi. |
 
-## P2C07 · शांतिदूत — भाग २, अध्याय ७ (≈143:15 – 174:00) — 30:45 · 304 clips (181 auto alt-takes)
+## P2C07 · शांतिदूत — भाग २, अध्याय ७ (≈145:15 – 176:00) — 30:45 · 304 clips (181 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -606,7 +611,7 @@
 | P2C07S13 | INT. THE GREAT HALL — THE PLOT AND THE FORM | 3:00 | LOC_HASTINAPURA_COURT | KRS_B DUR_D KRN_D SHK_B DUH_B SYK_A KTV_A DHR_C BHS_C DRO_C VID_B SNJ_A X_KING X_RISHI | 5.128–5.129 (the four conspire 5.128.1–8; Sātyaki reads the signs 5.128.9–12; Kṛṣṇa to Dhṛtarāṣṭra 5.128.24–29; "you think me alone" 5.129.1–3; the laugh and the form 5.129.4–11; the kings shut their eyes 5.129.12; divine sight 5.129.13; drums, flowers, earth and ocean 5.129.14–15; withdrawn 5.129.16; out with Sātyaki and Kṛtavarman 5.129.17) | Unhone socha Kṛṣṇa akele hain. |
 | P2C07S14 | EXT. VIDURA'S HOUSE / CITY GATE — "THE TIME HAS COME" | 1:15 | LOC_VIDURA_HOUSE LOC_HASTINAPURA_ROAD | KUN_D KRS_B KRN_D SYK_A BHS_C | 5.135 (the message again 5.135.9; "protect my sons" 5.135.22; Kṛṣṇa circles her, leaves "with a lion's gait" 5.135.23; dismisses the elders, takes Karṇa onto his chariot 5.135.24) | (chapter end) Kṛṣṇa Karṇa ko apne rath par bitha lete hain — akele. |
 
-## P2C08 · कर्ण — भाग २, अध्याय ८ (≈174:00 – 198:15) — 24:15 · 242 clips (143 auto alt-takes)
+## P2C08 · कर्ण — भाग २, अध्याय ८ (≈176:00 – 200:15) — 24:15 · 242 clips (143 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -791,11 +796,11 @@
 | Item | Count | Minutes |
 |---|---|---|
 | ELM | 4 | 3:25 |
-| FLOW | 261 | 435:55 |
+| FLOW | 261 | 436:49 |
 | SIL | 9 | 0:00 |
 | THEME-FLOW | 17 | 46:00 |
 | TRAILER-FLOW | 7 | 2:45 |
 | TRAILER-SIL | 4 | 0:00 |
 | ElevenLabs SFX defined (of which seamless loops) | 157 (49) | — |
 | Voices defined (VOX) | 160 | — |
-| Dialogue + narration lines | 2184 | 262,474 characters for TTS/STS |
+| Dialogue + narration lines | 2201 | 264,221 characters for TTS/STS |

@@ -76,7 +76,7 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 
 ---
 
-## 3. Every place of Films 1A and 1B up to B23
+## 3. Every place of Films 1A and 1B up to B24
 
 | PLACE | STATE | WINDOW (CE) | HOW IT LOOKS NOW | NEVER CHANGES |
 |---|---|---|---|---|
@@ -215,7 +215,8 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 | LOC_KAMYAKA | the last day | 3.294.40 – 3.294.43 | the same huts; bundles tied, chariots harnessed, the altar cold [DESIGN] | the same bank |
 | LOC_DVAITAVANA | the lake home | 3.25 – 3.37 ; 3.174 – 3.180 ; 3.227 – 3.244 ; 3.294.43 – 3.299 | end of the hot season, everything in flower (3.25.17–19); later visits other seasons | the great creeper-hung tree (3.25.24–26), the shape of the lake |
 | LOC_NYAGRODHA | the afternoon of the lake | 3.295.15 – 3.296.39 | one locked frame: five men, four, three, two, one; the shadow of the tree is longer each time | the frame itself, taken from `P1C05S01-01` (another banyan, in another forest) |
-| LOC_YAKSHA_LAKE | the day of the crane | 3.296.10 – 3.298.28 | nets of gold, lotuses, sārasas (3.296.11, 42–43); in S24–S27 only the near bank is seen, the whole lake first in `P2C05S28-03`; the birds are silent from the first voice on [DESIGN]; four men on the sand in the order they fell | the white crane on one leg, always in the same place; the embankment behind it, empty until 3.297.21 |
+| LOC_YAKSHA_LAKE | the day of the crane | 3.296.10 – 3.298.28 | nets of gold, lotuses, sārasas (3.296.11, 42–43); in S24–S27 only the near bank is seen, the whole lake first in `P2C05S28-03`; in S29–S33 the light goes from low sun to sunset, dusk and full moon, and the nets shine by moonlight; the birds are silent from the first voice on [DESIGN]; four men on the sand in the order they fell | the white crane on one leg, always in the same place; the embankment behind it, empty until 3.297.21 |
+| LOC_DVAITAVANA | the last night of the Vana | 3.298.26 – 3.299.29 | one fire, a ring of old men, one lamp in the yard; the yard empties; dawn on the path; a circle in the grass one krośa on (3.299.28) | the same huts, left standing, doors open [DESIGN] |
 | LOC_SAUBHA | over the sea | 3.15 – 3.23 | whole; sawn in two; on fire, falling | the shape like Meru's peak |
 | LOC_HIMALAYA | Arjuna's five months | 3.38 – 3.43 ; 3.163.9 – 3.164.34 | thorns, then flowers; the boar's fall | the white slope |
 | LOC_HIMALAYA | the climb of the others | 3.140 – 3.176 | storm, snow, meadow | the same white slope in the distance |

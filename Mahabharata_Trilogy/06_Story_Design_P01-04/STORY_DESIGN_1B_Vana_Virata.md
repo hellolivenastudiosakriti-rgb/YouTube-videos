@@ -679,12 +679,22 @@ How to read a note:
 
 **B24 · The questions; Dharma (1:45–1:51)**
 - **QUIET@105:** the second half opens on the rest of VA-33-03 (placed in B23): he sees the yakṣa, odd-eyed, tall as a palm tree, blazing, on the embankment (3.297.20–21). "I do not want what is yours; ask" (3.297.24–25).
-- **HOOK@106:** the nineteen CE exchanges, in order (3.297.26–64): "Heavier than earth? The mother. Higher than the sky? The father. Faster than wind? The mind. More numerous than grass? Worry" (3.297.40–41).
+- **HOOK@106:** the nineteen CE exchanges, in order (3.297.26–64): "Heavier than earth? The mother. Higher than the sky? The father. Faster than wind? The mind. What do men have most of? Worry" (3.297.40–41).
 - **HOOK@107:** "One brother may live; choose" (3.297.65). "Nakula" (3.297.66).
-- **TURN@108:** "Why not Bhīma, or Arjuna?" "Non-cruelty is the highest dharma; Kuntī and Mādrī are equal to me; let one son of each mother live" (3.297.71–73). "Then all your brothers live" (3.297.74).
+- **TURN@108:** "Why not Bhīma, or Arjuna?" "Non-cruelty is the highest dharma; as Kuntī is, so is Mādrī; I want what is equal for both mothers" (3.297.71–73). "Then all your brothers live" (3.297.74).
 - **HOOK@109:** they rise. "I am your father Dharma (3.298.6); I took the fire-drill as a deer, to test you" (3.298.13). The boon: in the thirteenth year no one will recognise them, in Virāṭa's city (3.298.15–19). "You are born of me, and Vidura is a portion of me" (3.298.21).
-- **Into hiding:** Yudhiṣṭhira faints (3.299.7). Dhaumya: the gods too lived hidden (3.299). Bhīma: "Arjuna and I held back out of regard for you" (3.299.22–23). The six sit down one krośa away to plan (3.299.27–29).
+- **Into hiding:** Yudhiṣṭhira faints (3.299.7). Dhaumya: the gods too lived hidden (3.299). Bhīma: "Arjuna and I held back out of regard for you" (3.299.22–23). The seven (with Dhaumya) sit down one krośa away to plan (3.299.27–29).
 - **Not CE:** "Who is happy?", "What is the greatest wonder?", "What is the path?", "What is the news?" (App. 32).
+- **Notes from the screenplay (24 Dec):**
+  - Six scenes, 6:00, 33 spoken lines, 66 pādas checked. Speech 75%. Six of the nineteen exchanges are spoken in the film; all are in the OTT version.
+  - "Let Nakula live" repeats the words with which he staked him (3.297.66; 2.58.11). The yakṣa's question is Śakuni's taunt (3.297.67; 2.58.16). "No difference" answers Mādrī (3.297.73; 1.116.27).
+  - The sun sets as he says "Dharma makes him set" to Dharma (3.297.27).
+  - B22 and B24 are a pair: the Sun hides that he is the father, Dharma says it first (3.285.9; 3.298.6).
+  - The father says "तुम", then "आप" (3.298.24).
+  - No line of App. 32; no "grass"; no "two wives" (*1386); no "dharmo rakṣati rakṣitaḥ" (*1385).
+  - The Vana Parva ends here.
+  - Production: new `P2C05` S29–S34 (6:00) for the old S29; the old S30–S31 are now S35–S36. `P2C05` ≈90:00 – 114:30. Part 2 is 200:15.
+- **Screenplay:** `../03_Screenplays/1B/B24_Yaksha_ke_Prashn.md` (v1, 24 Dec).
 
 **B25 · Five disguises (1:51–1:55)**
 - **See:** Yudhiṣṭhira gives back the fire-sticks (4.1.2–3): "this thirteenth, very hard to live through, has come" (4.1.5). Why Matsya: "He is righteous, generous, old and very wealthy" (4.1.13).

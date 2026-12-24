@@ -216,7 +216,7 @@
 | ARJ_C | CH_ARJUNA | Vipra disguise | 19–20 | P1 | full | P1C05 | wispy young beard, matted locks tied up, black deerskin upper wrap, bark-cloth lower garment [CE 1.144.3: *jaṭā*, bark and skins]; sacred thread [DESIGN] |
 | ARJ_D | CH_ARJUNA | Rājakumāra (Indraprastha) | 20–39 | P1 | full | P1C05–P1C07 | short trimmed black beard, hair tied high with a gold-threaded band, white and saffron cotton garments, gold armlets and earrings |
 | ARJ_E | CH_ARJUNA | Vanavāsī | 39–51 | P2 | full | P2C01–P2C02, P2C04–P2C05 | beard left to grow, matted locks tied up, black deerskin and bark-cloth garments, no jewellery |
-| ARJ_F | CH_ARJUNA | Come back from Indra's world | ~45 | P2 | full | P2C04–P2C05 | groomed beard, matted locks (3.162.10) bound high under a gold diadem, the kirīṭa (3.161.19), a garland of gold (3.171.4), new bright ornaments (3.161.19), white-and-gold heavenly garments (3.171.6) [cut and colour: DESIGN] |
+| ARJ_F | CH_ARJUNA | Come back from Indra's world | ~45 | P2 | full | P2C04 | groomed beard, matted locks (3.162.10) bound high under a gold diadem, the kirīṭa (3.161.19), a garland of gold (3.171.4), new bright ornaments (3.161.19), white-and-gold heavenly garments (3.171.6) [cut and colour: DESIGN] |
 | ARJ_Y | CH_ARJUNA | Armed by Indra | ~45 | P2 | full | P2C04 | groomed beard, matted locks under the gold diadem (3.165.13); Indra's armour, uncuttable, bright, close as skin (3.165.14; 3.172.5) [DESIGN: fine gold scales], ornaments that match his own beauty (3.165.13), Gāṇḍīva with its new string, two great quivers, a white conch at the hip (3.165.22) |
 | ARJ_Z | CH_ARJUNA | Armed in the forest | 50–51 | P2 | full | P2C04–P2C05 | beard, matted locks tied up; bark cloth and deerskin, and over them uncuttable armour worked with bright river-gold [CE 3.233.2] [DESIGN: dark scales with a gold-wire edge, forest dust on it]; a leather arm-guard, two great quivers, Gāṇḍīva |
 | ARJ_G | CH_ARJUNA | Bṛhannaḍā | 51–52 | P2 | full | P2C05–P2C06 | in a woman's guise: long hair in a braid, large earrings, many conch-shell and gold bangles, two red garments of a woman (4.2.21–22; 4.10.1–2; 4.36.27), kohl-lined eyes [clean-shaven and the kohl are DESIGN] |
@@ -440,7 +440,7 @@
 | YAJ_A | CH_YAJA | — | ~60 | P1 | group:GRP_YAJA | P1C05 | bark and white cotton, ash |
 | UPY_A | CH_UPAYAJA | — | ~50 | P1 | group:GRP_YAJA | P1C05 | bark and white cotton, ash |
 | PRS_A | CH_PRISHATI | Rājñī | ~39 | P1 | single | P1C05 | her face anointed with fragrant paste [CE 1.155.35: *avaliptaṁ me mukham … puṇyān gandhān*]; a queen's silk and gold ornaments [DESIGN] |
-| DHM_A | CH_DHAUMYA | — | appears 50–60 | P1,P2,P3 | full | P1C05–P1C07, P2C01–P2C04, P3C09 | white cotton, sacred thread, kuśa grass in hand |
+| DHM_A | CH_DHAUMYA | — | appears 50–60 | P1,P2,P3 | full | P1C05–P1C07, P2C01–P2C05, P3C09 | white cotton, sacred thread, kuśa grass in hand |
 | ANG_A | CH_ANGARAPARNA | — | ageless | P1 | group:GRP_GANDHARVA | P1C05 | garlands in his hair [CE 1.158.30], a great bow [CE 1.158.6]; silver-edged silks [DESIGN] |
 | KMB_A | CH_KUMBHINASI | — | ageless | P1 | group:GRP_GANDHARVA | P1C05 | pale silks |
 | BAL_A | CH_BALARAMA | Yuvā | 22–47 | P1,P2 | full | P1C05, P2C03 | dark-blue garments (*nīlavāsā*, 1.212.20), a forest-flower garland (*vanamālī*, 1.212.20), plough-weapon (hala), gold armlets |

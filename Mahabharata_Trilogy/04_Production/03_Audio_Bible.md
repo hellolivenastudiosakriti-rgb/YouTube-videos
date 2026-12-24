@@ -185,8 +185,8 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C05_C | Vaikartana | FLOW | THM_KARNA after the cut, brass rising like the sun | 1:30 |
 | MUS_P2C05_D | The deer and the thirst | FLOW | chase into exhaustion | 1:00 |
 | MUS_P2C05_E | The beautiful lake (S24–S28) | FLOW | one long, lovely, motionless chord (glass, tanpura, a distant female hum) that never resolves; it returns a little shorter for each brother; in S28 it opens to its full width and breaks off in the middle when he looks down | 2:00 |
-| MUS_P2C05_F | The questions | FLOW | sparse tanpura under question and answer | 1:30 |
-| MUS_P2C05_G | Dharma revealed | FLOW | THM_DHARMA blossoming | 1:00 |
+| MUS_P2C05_F | The questions (S30–S31) | FLOW | one tanpura string that begins with the first question; a new string joins every few answers; all of them stop together at "what is a man?" | 2:04 |
+| MUS_P2C05_G | "I am your father" (S32–S33) | FLOW | one voice, then THM_DHARMA in full, warm for the first time; the phrase that has hung open since the dice game is resolved on the last word | 1:20 |
 | MUS_P2C05_H | The śamī tree | FLOW | dark cremation-ground cue | 1:00 |
 | MUS_P2C05_I | Disguises | FLOW | playful-tense montage | 1:30 |
 | MUS_P2C05_J | The Rāma shadow play (S02–S07) | FLOW | the leather-puppet band: small drum, one reed, a plucked string, always walking; war drums in S06 that stop when the five lights go out; silence from Rāma's first word to Sītā until Vāyu's wind | 3:06 |

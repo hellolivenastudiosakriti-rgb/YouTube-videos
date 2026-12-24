@@ -1,4 +1,4 @@
-# P2C08 · कर्ण — भाग २, अध्याय ८ (≈174:00 – 198:15)
+# P2C08 · कर्ण — भाग २, अध्याय ८ (≈176:00 – 200:15)
 **Logline:** Kṛṣṇa Karṇa ko prithvi ka raja banne ka prastaav dete hain; Karṇa apni maut ko ek yajña ki tarah padh kar sunata hai. Gaṅgā kinare ek maa apne pehle bete ko pehli baar "putra" kehti hai. Senapati chune jaate hain, Ambā ki aag ki katha khulti hai — aur Kurukṣetra ki pehli subah Gāṇḍīva Arjuna ke haath se gir jaata hai.
 **Chapter hook (end — Part II end):** Arjuna rath mein baith jaata hai. Kṛṣṇa mud kar dekhte hain. **SMASH TO BLACK.**
 > **CE note:** Kuntī ke saamne Karṇa ka vachan CE mein yeh hai — "aapke paanch putra kabhi nasht nahi honge: Arjuna ke bina, Karṇa ke saath — ya Arjuna ke saath, mere marne par" (5.144.22). Ambā ki katha Bhīṣma khud Duryodhana ko sunate hain (5.169–5.193); yahan use STY_INLAY (chhaya-kathputli) mein dikhaya gaya hai.

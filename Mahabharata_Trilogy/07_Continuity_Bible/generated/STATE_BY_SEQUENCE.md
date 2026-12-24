@@ -1521,3 +1521,28 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 - `LOC_DVAITAVANA`: the lake home
 - `LOC_NYAGRODHA`: the afternoon of the lake
 - `LOC_YAKSHA_LAKE`: the day of the crane
+
+## B24 · The questions · year 53
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| ARJ_E | Arjuna · Vanavāsī | ~51 |
+| ARJ_Z | Arjuna · Armed in the forest | ~51 |
+| DRP_D | Draupadi · Vanavāsinī | ~49 |
+| YUD_E | Yudhishthira · Vanavāsī | ~53 |
+| YUD_Z | Yudhishthira · Armed in the forest | ~53 |
+| BHM_E | Bhima · Vanavāsī | ~52 |
+| BHM_Z | Bhima · Armed in the forest | ~52 |
+| NAK_E | Nakula · Vanavāsī | ~50 |
+| NAK_Z | Nakula · Armed in the forest | ~50 |
+| SAH_E | Sahadeva · Vanavāsī | ~50 |
+| SAH_Z | Sahadeva · Armed in the forest | ~50 |
+| DHM_A | Dhaumya · — | looks 50–60 (truly 50–85) |
+| DHA_A | Dharma · Yakṣa | ageless |
+| DHA_B | Dharma · Dharmadeva | ageless |
+| BRA_A | Brahmin Arani · — | 50 |
+
+**Places:**
+- `LOC_DVAITAVANA`: the lake home
+- `LOC_DVAITAVANA`: the last night of the Vana
+- `LOC_YAKSHA_LAKE`: the day of the crane

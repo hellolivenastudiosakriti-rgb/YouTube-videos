@@ -98,12 +98,12 @@
 | 2 | 13:58 | P2C04S30 EXT. THE HUTS — "THE GANDHARVAS HAVE DONE OUR WORK" | Bhīma sahi keh rahe hain. Isiliye jawaab mushkil hai. | P2C04S31 EXT. THE ALTAR — ONE EQUAL TO THREE |
 | 3 | 20:39 | P2C04S45 EXT. KĀMYAKA — LIGHTNING IN A DARK CLOUD | Sabke haath jud jaate hain. Ek ke haath sabse pehle khulte hain. | P2C04S46 EXT. KĀMYAKA — "WHO ARE YOU?" |
 
-## P2C05 · कवच और यक्ष (22:30) — 2 breaks
+## P2C05 · कवच और यक्ष (24:30) — 2 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 7:32 | P2C05S14 INT./EXT. KUNTIBHOJA'S PALACE — A YEAR, THEN DAWN: THE GIRL WHO CALLED THE SUN | 1A mein sirf safed roshni thi. Ab dekho usne kya dekha tha: wahi kavach, wahi kuṇḍal. | P2C05S15 EXT. THE EASTERN COURT — DAWN: ADITI'S EARRINGS |
-| 2 | 15:00 | P2C05S28 EXT. THE LAKE — LATE AFTERNOON: "YOU WILL BE THE FIFTH" → INTERVAL | (INTERVAL) Woh pehle chakit hota hai, kyunki jheel itni sundar hai. Phir neeche dekhta hai. | P2C05S29 EXT. THE STILL LAKE — YUDHIṢṬHIRA AND THE YAKṢA — SUSPENSE PEAK |
+| 1 | 7:56 | P2C05S15 EXT. THE EASTERN COURT — DAWN: ADITI'S EARRINGS | Kuṇḍal: Sūrya ki maa ke. Kavach: Sūrya ka apna. Jo kal katega, woh pita ka hai. | P2C05S16 EXT. THE AŚVA RIVER — MIDNIGHT: "I SHALL KNOW YOU BY THIS ARMOUR" |
+| 2 | 15:50 | P2C05S29 EXT. THE LAKE — LATE AFTERNOON: "THIS WAS NOT DONE BY A BIRD" | Chaar bhai yahi sun kar pee gaye the. Paanchva haath khol deta hai. | P2C05S30 EXT. THE LAKE — SUNSET: WHAT MAKES THE SUN SET |
 
 ## P2C06 · कीचक और बृहन्नला (30:45) — 3 breaks
 

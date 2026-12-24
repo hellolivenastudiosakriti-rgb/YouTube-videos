@@ -1,5 +1,5 @@
-# P2C05 · कवच और यक्ष — भाग २, अध्याय ५ (≈90:00 – 112:30)
-**Logline:** Ek boodha ṛṣi toote hue raja ko do kahaniyan sunaata hai: Rāma, jinki patni utha li gayi thi, aur Sāvitrī, jo pati ko mrityu se wapas laayi. Phir Sūrya apne bete ko sapne mein chetaata hai — par Karṇa mrityu se zyada asatya se darta hai; woh Indra ko pehchaan kar, badle mein ek shakti lekar, muskurate hue apna janm ka kavach kaat deta hai. Van ke ant mein ek bahut sundar jheel chaar bhaiyon ki jaan le leti hai — aur paanchva ek-ek prashn ka uttar deta hai.
+# P2C05 · कवच और यक्ष — भाग २, अध्याय ५ (≈90:00 – 114:30)
+**Logline:** Ek boodha ṛṣi toote hue raja ko do kahaniyan sunaata hai: Rāma, jinki patni utha li gayi thi, aur Sāvitrī, jo pati ko mrityu se wapas laayi. Phir Sūrya apne bete ko sapne mein chetaata hai — par Karṇa mrityu se zyada asatya se darta hai; woh Indra ko pehchaan kar, badle mein ek shakti lekar, muskurate hue apna janm ka kavach kaat deta hai. Van ke ant mein ek bahut sundar jheel chaar bhaiyon ki jaan le leti hai — aur paanchva ek-ek prashn ka uttar deta hai, us bhai ka jeevan maangta hai jise usne sabse pehle daanv par lagaya tha, aur paata hai ki poochhne wala uska pita hai.
 **Chapter hook (end):** Virāṭa ke mahal mein — Kīcaka ki nazar Sairandhrī par padti hai.
 > **CE correction (v1 screenplay):** "kim āścaryam? ahany ahani bhūtāni…" aur "mahājano yena gataḥ sa panthāḥ" **CE mein nahi hain** — yeh Āraṇyaka Appendix I No. 32 (03_032_0059–0068) hai. Yahan sirf CE 3.297 ke prashn.
 
@@ -708,46 +708,193 @@
 
 ---
 
-## P2C05S29 · EXT. THE STILL LAKE — YUDHIṢṬHIRA AND THE YAKṢA — SUSPENSE PEAK · ⏱ 4:00
-- **LOC:** LOC_YAKSHA_LAKE (eerie silence)
-- **CAST:** YUD_E, DHA_A, DHA_B, NAK_E, SAH_E, ARJ_F, BHM_E, CR_CRANE
-- **CE:** 3.297–3.298 (the Yakṣa's form 3.297.20; questions 3.297.40–57; the choice 3.297.66–74; boon 3.298.15–18)
-- **HOOK:** Ek bhai ko zinda karne ka vikalp — aur woh sabse kam taakatwar ko chunta hai.
-- **MUSIC:** MUS_P2C05_F (sparse tanpura) → MUS_P2C05_G (THM_DHARMA blossoming)
+## P2C05S29 · EXT. THE LAKE — LATE AFTERNOON: "THIS WAS NOT DONE BY A BIRD" · ⏱ 0:50
+- **LOC:** LOC_YAKSHA_LAKE (the same frame in which P2C05S28 went black)
+- **CAST:** YUD_Z, CR_CRANE, DHA_A, NAK_Z, SAH_Z, ARJ_Z, BHM_Z
+- **CE:** 3.297.12–25 (the same words again 3.297.12; "what god are you? This was not done by a bird" 3.297.13; "by whose power were these four mountains thrown down?" 3.297.14; neither gods, gandharvas, asuras nor rākṣasas 3.297.15; curiosity and fear, a burning head 3.297.16–17; "I am a yakṣa" 3.297.18; he goes nearer, and stands 3.297.19; odd-eyed, tall as a palm, blazing, against the embankment 3.297.20–21; "I do not want what is already yours; ask me" 3.297.24–25)
+- **HOOK:** Chaar bhai yahi sun kar pee gaye the. Paanchva haath khol deta hai.
+- **MUSIC:** — (no music; water)
+- **AMB:** SFX_AMB_LAKE_STILL
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | YUD_E, NAK_E, SAH_E, ARJ_F, BHM_E | wide — he walks out of the trees and sees four brothers dead by the water | he does not drink | — | silence |
-| 02 | 8 | F2V | CR_CRANE | the voice comes from the crane | — | L01 | — |
-| 03 | 8 | ING | DHA_A | the crane's shadow grows: a palm-tall figure, misshapen eyes, blazing like fire and sun, leaning against a dam of stones | — | L02 | low thunder |
-| 04 | 6 | F2V | YUD_E | MCU, unafraid | — | L03 | — |
-| 05 | 8×8 | F2V | DHA_A, YUD_E | rapid-fire alternating CUs, each cut tighter | the questions | L04–L11 | sparse tanpura |
-| 06 | 8×2 | F2V | DHA_A | MCU | the choice | L12 | — |
-| 07 | 8 | F2V | YUD_E | CU | — | L13 | — |
-| 08 | 8×2 | F2V | DHA_A, YUD_E | alternating MCUs | why Nakula | L14–L15 | — |
-| 09 | 8 | ING | DHA_B, NAK_E, SAH_E, ARJ_F, BHM_E | the shadow becomes a calm elder — Dharma, his father; all four breathe | — | L16 | MUS_P2C05_G |
+| 01 | 4 | INS | YUD_Z | [BRIDGE] black; one drop falls; a second; the picture opens on the same palm of water, an inch from the same dry lips | — | — | two drops, very close |
+| 02 | 8 | F2V | YUD_Z, CR_CRANE | over the water in his hand, out of focus: the white crane, its beak shut | (3.297.12) | L01 | SFX_AMB_LAKE_STILL |
+| 03 | 3 | INS | YUD_Z | [BRIDGE] his fingers open; the water goes back into the lake | — | — | water |
+| 04 | 6×2 | F2V | YUD_Z | MCU, he straightens up, waist-deep, and speaks to the sky; second half: the four on the sand behind him, like hills in the low light | (3.297.13–14) | L02 | — |
+| 05 | 3 | F2V | YUD_Z | CU, sweat on the forehead, a pulse in the neck; he is afraid, and he wants to know | (3.297.15–17) | — | a heartbeat |
+| 06 | 8 | F2V | CR_CRANE, YUD_Z | the crane's reflection, not the crane: in the water it is very tall and has no wings | (3.297.18) | L03 | the last word is a growl of cloud |
+| 07 | 4 | ING | DHA_A, YUD_Z | he does not step back, he steps forward; tilt up and up: against the embankment a huge figure, tall as a palm tree, eyes that do not match, burning like fire and sun | (3.297.19–21) | — | deep thunder, slow |
+| 08 | 8 | F2V | YUD_Z | low angle, the fire on one side of his face; he joins his palms; level voice | (3.297.22–25) | L04 | — |
 
 **DIALOGUE**
-- L01 · VO (yakṣa) · VOX_48 · [cold, from the crane] मैं बगुला हूँ — सेवार और मछलियाँ खाने वाला। तुम्हारे भाइयों को मैंने ही मृत्यु के वश में किया। {CE 3.297.11}
-- L02 · DHA_A · VOX_48 · [booming] मैं पक्षी नहीं — यक्ष हूँ। तुम्हारे सब भाइयों को मैंने ही मारा। {CE 3.297.18}
-- L03 · YUD_E · VOX_05 · [steady] पूछिए। अपनी बुद्धि के अनुसार उत्तर दूँगा। {CE 3.297.19–25}
-- L04 · DHA_A · VOX_48 · पृथ्वी से भारी क्या है? आकाश से ऊँचा क्या? वायु से तेज़ क्या? और मनुष्यों में घास से भी अधिक क्या? {CE 3.297.40}
-- L05 · YUD_E · VOX_05 · माता पृथ्वी से भारी है; पिता आकाश से ऊँचा; मन वायु से तेज़; और चिंता मनुष्यों में सबसे अधिक। {CE 3.297.41}
-- L06 · DHA_A · VOX_48 · परदेस में मित्र कौन? घर में? रोगी का? और मरने वाले का? {CE 3.297.44}
-- L07 · YUD_E · VOX_05 · परदेसी का मित्र — साथ चलने वाले; घर में — पत्नी; रोगी का — वैद्य; और मरने वाले का — दान। {CE 3.297.45}
-- L08 · DHA_A · VOX_48 · संसार में परम धर्म क्या है? {CE 3.297.54}
-- L09 · YUD_E · VOX_05 · आनृशंस्य — किसी के प्रति क्रूर न होना — परम धर्म है। {CE 3.297.55}
-- L10 · DHA_A · VOX_48 · क्या छोड़कर मनुष्य प्रिय होता है? क्या छोड़कर शोक नहीं करता? क्या छोड़कर धनवान, और क्या छोड़कर सुखी? {CE 3.297.56}
-- L11 · YUD_E · VOX_05 · मान छोड़कर प्रिय; क्रोध छोड़कर शोक-रहित; काम छोड़कर धनवान; और लोभ छोड़कर — सुखी। {CE 3.297.57}
-- L12 · DHA_A · VOX_48 · [satisfied, then sly] तुमने मेरे प्रश्नों का यथार्थ उत्तर दिया। तुम्हारे भाइयों में से — एक जीवित होगा। चुनो। {CE 3.297.62–65}
-- L13 · YUD_E · VOX_05 · [without hesitation] चौड़ी छाती वाला, महाबाहु — नकुल जीवित हो, यक्ष। {CE 3.297.66}
-- L14 · DHA_A · VOX_48 · भीम नहीं, जिसके बल पर तुम टिके हो? अर्जुन नहीं, जिसके बाणों पर? सौतेले नकुल को क्यों? {CE 3.297.67–70}
-- L15 · YUD_E · VOX_05 · [quiet] मेरे पिता की दो पत्नियाँ थीं। कुंती का एक पुत्र जीवित है — मैं। माद्री का भी एक पुत्र जीवित रहे। दोनों माताएँ समान हों। {CE 3.297.71–74}
-- L16 · DHA_B · VOX_48 · [warm, fatherly] मैं तुम्हारा जनक हूँ, तात — धर्म। तुम्हें परखने आया था। सब भाई जीवित हों। बारह वर्ष वन में बीते; तेरहवाँ आ गया — मेरी कृपा से उस वर्ष तुम्हें कोई नहीं पहचानेगा। {CE 3.298.5–18}
+- L01 · VO (yakṣa, unseen) · VOX_48 · [exactly the same words, exactly as mild] तात, यह दुस्साहस मत करो; यह पहले से मेरा है। कौन्तेय, मेरे प्रश्नों का उत्तर दो, फिर पियो और ले जाओ। {CE 3.297.12}
+- L02 · YUD_Z · VOX_05 · [awe, not anger] मैं पूछता हूँ, आप कौन देव हैं? यह किसी पक्षी का किया नहीं। हिमवान, पारियात्र, विंध्य और मलय: ये चार पर्वत किसने अपने तेज से धरती पर गिरा दिए? {CE 3.297.13c–14}
+- L03 · VO (yakṣa, unseen) · VOX_48 · [the mildness goes out of it as he speaks] मैं यक्ष हूँ, तुम्हारा भला हो; जल में चलने वाला पक्षी नहीं। तुम्हारे ये सब महान ओज वाले भाई मैंने ही मारे। {CE 3.297.18}
+- L04 · YUD_Z · VOX_05 · [plain; he means it] यक्ष, जो पहले से आपका है, उसे मैं नहीं चाहता।… अपनी बुद्धि के अनुसार आपके प्रश्नों का उत्तर दूँगा; पूछिए। {CE 3.297.24ab, 25cd}
 
 ---
 
-## P2C05S30 · EXT. CREMATION GROUND OUTSIDE MATSYA — DUSK — THE ŚAMĪ TREE · ⏱ 1:30
+## P2C05S30 · EXT. THE LAKE — SUNSET: WHAT MAKES THE SUN SET · ⏱ 1:08
+- **LOC:** LOC_YAKSHA_LAKE (sunset)
+- **CAST:** DHA_A, YUD_Z, NAK_Z, SAH_Z, ARJ_Z, BHM_Z
+- **CE:** 3.297.26–53 (the sun: "dharma makes him set, and he stands firm in truth" 3.297.26–27; the learned man, the brāhmaṇa, the kṣatriya, the sacrifice, rain and seed 3.297.28–37; who breathes and does not live 3.297.38–39; the mother, the father, the mind, worry 3.297.40–41; fish, egg, stone, river 3.297.42–43; four friends 3.297.44–45; sun, moon, fire, earth 3.297.46–47; skill, giving, truth, conduct 3.297.48–49; contentment 3.297.52–53. NOT CE: "more numerous than grass"; *1382, *1383)
+- **HOOK:** "धर्म उसे अस्त करता है": yeh jawab woh kise de rahe hain, unhe nahi pata.
+- **MUSIC:** MUS_P2C05_F
+- **AMB:** SFX_AMB_LAKE_STILL
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | ING | DHA_A, YUD_Z, NAK_Z, SAH_Z, ARJ_Z, BHM_Z | very wide: the burning figure on one shore, the sun touching the water behind him; a small man on the other; between them four on the sand | — | — | MUS_P2C05_F, one tanpura string |
+| 02 | 8 | F2V | DHA_A | low angle, the two unlike eyes | (3.297.26) | L01 | the voice makes the water shiver |
+| 03 | 8 | F2V | YUD_Z | MCU, no hurry; the last sunlight on his face | (3.297.27) | L02 | — |
+| 04 | 3 | T2V | DHA_A | [BRIDGE] on the word **dharma** the sun goes under; the fire of the yakṣa is now the only light; the eyes rest on him a moment too long | — | — | a second string |
+| 05 | 3×2 | ING | DHA_A, YUD_Z | time runs: red sky, violet sky; two mouths speaking, no words heard; with every answer one ring goes out over the water and reaches the four on the sand [DESIGN] | (3.297.28–39) | — | the tanpura under far voices |
+| 06 | 7 | F2V | DHA_A | faster now, one question over another | (3.297.40) | L03 | — |
+| 07 | 8 | F2V | YUD_Z | CU, tender at the first word, dry at the last | (3.297.41) | L04 | — |
+| 08 | 2 | F2V | DHA_A | [BRIDGE] at the word **father** the fire sinks, for one second, to a glow; he has not seen it | — | — | the thunder stops |
+| 09 | 4 | T2V | — | four pictures, one second each: a fish asleep with open eyes; an egg that does not move; a stone; a river rising | (3.297.42–43) | — | one ring each |
+| 10 | 7 | F2V | DHA_A | almost quiet | (3.297.44) | L05 | — |
+| 11 | 8 | F2V | YUD_Z | he looks at the four as he says the last word | (3.297.45) | L06 | — |
+| 12 | 4 | T2V | — | the first star; then the moon comes up, born again, and the nets of gold begin to shine | (3.297.46–53) | — | a third string |
+
+**DIALOGUE**
+- L01 · DHA_A · VOX_48 · [enormous, slow] सूर्य को कौन उदित करता है, और कौन उसके आस-पास चलते हैं? कौन उसे अस्त करता है, और वह किसमें टिका है? {CE 3.297.26}
+- L02 · YUD_Z · VOX_05 · [clear, unhurried] ब्रह्म सूर्य को उदित करता है, देव उसके आस-पास चलते हैं। धर्म उसे अस्त करता है, और वह सत्य में टिका है। {CE 3.297.27}
+- L03 · DHA_A · VOX_48 · [quicker; he is enjoying himself] पृथ्वी से भारी क्या है? आकाश से ऊँचा क्या? वायु से तेज़ क्या? मनुष्यों में सबसे अधिक क्या? {CE 3.297.40}
+- L04 · YUD_Z · VOX_05 · [the first two softly, the last with a dry breath] माता पृथ्वी से भारी है, पिता आकाश से ऊँचा। मन वायु से तेज़ है, और मनुष्यों में सबसे अधिक चिंता है। {CE 3.297.41}
+- L05 · DHA_A · VOX_48 · [lower] परदेस जाने वाले का मित्र कौन? घर में रहने वाले का? रोगी का मित्र कौन, और मरने वाले का? {CE 3.297.44}
+- L06 · YUD_Z · VOX_05 · [looking at the four] परदेस जाने वाले के मित्र साथ चलने वाले हैं, घर में पत्नी, रोगी का वैद्य, और मरने वाले का मित्र दान। {CE 3.297.45}
+
+---
+
+## P2C05S31 · EXT. THE LAKE — DUSK TO MOONLIGHT: WHAT A MAN IS · ⏱ 0:56
+- **LOC:** LOC_YAKSHA_LAKE (first moonlight)
+- **CAST:** DHA_A, YUD_Z
+- **CE:** 3.297.54–64 ("what is the highest dharma in the world?" 3.297.54; "freedom from cruelty" 3.297.55; what to give up 3.297.56–57; a dead man, a dead kingdom 3.297.58–59; the direction, poison; "or what do you think, yakṣa?" 3.297.60–61; "you have explained my questions truly" 3.297.62; "the sound of a good deed touches heaven and earth" 3.297.63; the man to whom all is equal 3.297.64. NOT CE: "who is happy", "the greatest wonder", "the path", "the news" App. I No. 32; *1384)
+- **HOOK:** Sabse chhota prashn, sabse chhota jawab: "अक्रूरता।"
+- **MUSIC:** MUS_P2C05_F
+- **AMB:** SFX_AMB_LAKE_STILL
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | F2V | DHA_A | the great head comes down, close | (3.297.54) | L01 | — |
+| 02 | 3 | F2V | YUD_Z | MCU, at once | (3.297.55) | L02 | — |
+| 03 | 4 | ING | DHA_A, YUD_Z | [BRIDGE] nobody speaks; one ring goes out, and goes on | — | — | the tanpura holds one note |
+| 04 | 8 | F2V | DHA_A | fast, hammering | (3.297.56) | L03 | — |
+| 05 | 8 | F2V | YUD_Z | just as fast; he has lost all four of these himself | (3.297.57) | L04 | — |
+| 06 | 3×2 | ING | YUD_Z, DHA_A | moonlight now; an empty bowl; an empty throne-shaped rock; an open begging hand reflected in the lake; at the end the small man asks something back, and the giant's eyes widen | (3.297.58–61) | — | the strings, all of them |
+| 07 | 6 | F2V | DHA_A | slowly; the last one | (3.297.62) | L05 | the strings stop |
+| 08 | 8×2 | F2V | YUD_Z | MCU, very slow push in; second half: past him, the four faces, for whom he is trying to mean it | (3.297.63–64) | L06 | silence, then his voice |
+| 09 | 2 | F2V | DHA_A | the fire no longer flickers | — | — | — |
+
+**DIALOGUE**
+- L01 · DHA_A · VOX_48 · [almost a whisper, and very big] संसार में परम धर्म क्या है?… {CE 3.297.54a}
+- L02 · YUD_Z · VOX_05 · [at once, as one gives one's own name] अक्रूरता परम धर्म है।… {CE 3.297.55a}
+- L03 · DHA_A · VOX_48 · [fast, like blows] क्या छोड़कर मनुष्य प्रिय होता है? क्या छोड़कर शोक नहीं करता? क्या छोड़कर धनवान होता है, और क्या छोड़कर सुखी? {CE 3.297.56}
+- L04 · YUD_Z · VOX_05 · [fast, without a stumble; each one cost him something] मान छोड़कर प्रिय होता है, क्रोध छोड़कर शोक नहीं करता; कामना छोड़कर धनवान होता है, और लोभ छोड़कर सुखी। {CE 3.297.57}
+- L05 · DHA_A · VOX_48 · [slow; the last question] …अब पुरुष को बताओ, और उस मनुष्य को जिसके पास सब धन है। {CE 3.297.62cd}
+- L06 · YUD_Z · VOX_05 · [very simply; he is not reciting] पुण्य कर्म का शब्द आकाश और पृथ्वी को छूता है; जब तक वह शब्द रहता है, तभी तक वह पुरुष कहलाता है। जिसके लिए प्रिय और अप्रिय, सुख और दुःख, बीता हुआ और आने वाला समान हैं, सब धन उसी के पास है। {CE 3.297.63–64}
+
+---
+
+## P2C05S32 · EXT. THE LAKE — MOONLIGHT: "LET NAKULA LIVE" · ⏱ 1:08
+- **LOC:** LOC_YAKSHA_LAKE (moonlight on gold)
+- **CAST:** DHA_A, YUD_Z, NAK_Z, SAH_Z, ARJ_Z, BHM_Z
+- **CE:** 3.297.65–74 ("let one of your brothers live, whichever you wish" 3.297.65; "this dark, red-eyed one… let Nakula live" 3.297.66; "why do you want the son of a co-wife to live?" 3.297.67; ten thousand elephants, the arms on which all lean 3.297.68–70; "freedom from cruelty is the highest dharma" 3.297.71; "as Kuntī is, so is Mādrī" 3.297.73; "let all your brothers live" 3.297.74. NOT CE: "my father had two wives" *1386; "dharma protects when protected" *1385)
+- **HOOK:** Jise sabse pehle daanv par lagaya tha, usi ke liye sabse pehle jeevan.
+- **MUSIC:** — (none until 3.297.74)
+- **AMB:** SFX_AMB_LAKE_STILL
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 5 | F2V | DHA_A | a gift with a blade in it | (3.297.65) | L01 | — |
+| 02 | 4×2 | ING | NAK_Z, SAH_Z, ARJ_Z, BHM_Z | [BRIDGE] slow track over four faces in the order they fell; it slows on Arjuna, without whom there is no war to win; it stops on Bhīma, who once carried all of them out of the fire | — | — | his breath |
+| 03 | 7 | F2V | YUD_Z, NAK_Z | he kneels by one of them and lays a hand on his chest; the same words, almost the same voice, as in the hall (`P1C07S05`) | (3.297.66) | L02 | — |
+| 04 | 5 | INS | YUD_Z | [BRIDGE] the hand that closed under the banyan (`P2C05S23-08`) opens in the moonlight; there is nothing in it | — | — | SFX_DICE_RATTLE, once, and gone |
+| 05 | 7 | F2V | DHA_A | leaning down; it sounds like a sneer he has heard before | (3.297.67) | L03 | — |
+| 06 | 5 | F2V | DHA_A, YUD_Z | he goes on, about elephants and arms; Yudhiṣṭhira does not take his hand away | (3.297.68–70) | — | low thunder |
+| 07 | 8 | F2V | YUD_Z | MCU, quiet, not a debate any more | (3.297.71) | L04 | — |
+| 08 | 2 | F2V | YUD_Z | he looks at the face under his hand; it is Mādrī's | (3.297.72) | — | — |
+| 09 | 5×2 | F2V | YUD_Z | CU; second half: Nakula's face, asleep | (3.297.73) | L05 | — |
+| 10 | 4 | T2V | — | [BRIDGE] a wind over the lotuses, from nowhere, warm; the nets of gold ring | — | — | a very soft ringing |
+| 11 | 7 | F2V | DHA_A | the fire turns from red to gold | (3.297.74) | L06 | MUS_P2C05_G begins, one voice |
+
+**DIALOGUE**
+- L01 · DHA_A · VOX_48 · [like a judge who has stopped being angry] …इसलिए तुम्हारे भाइयों में से एक, जिसे तुम चाहो, जीवित हो। {CE 3.297.65cd}
+- L02 · YUD_Z · VOX_05 · [low; a hand on his brother's chest] यह साँवला, लाल आँखों वाला, ऊँचे साल-सा, चौड़ी छाती वाला, महाबाहु नकुल, यक्ष, जीवित हो। {CE 3.297.66}
+- L03 · DHA_A · VOX_48 · [silky; an old sneer] यह भीमसेन तुम्हें प्रिय है, और अर्जुन तुम सबका सहारा। फिर, राजन्, सौतेले नकुल को जीवित क्यों चाहते हो? {CE 3.297.67}
+- L04 · YUD_Z · VOX_05 · [quiet and final] अक्रूरता परम धर्म है: यही मेरा मत है, परम अर्थ से भी ऊपर। मैं अक्रूरता करना चाहता हूँ; नकुल, यक्ष, जीवित हो। {CE 3.297.71}
+- L05 · YUD_Z · VOX_05 · [gently; it is not an argument] जैसी कुंती, वैसी माद्री; मेरे लिए दोनों में कोई भेद नहीं। मैं दोनों माताओं के लिए समान चाहता हूँ; नकुल, यक्ष, जीवित हो। {CE 3.297.73}
+- L06 · DHA_A · VOX_48 · [the thunder has turned to gold] तुम अक्रूरता को अर्थ और काम से भी ऊपर मानते हो; इसलिए, भरतश्रेष्ठ, तुम्हारे सब भाई जीवित हों। {CE 3.297.74}
+
+---
+
+## P2C05S33 · EXT. THE LAKE — MOONLIGHT: "I AM YOUR FATHER" · ⏱ 1:10
+- **LOC:** LOC_YAKSHA_LAKE (moonlight; every bird awake)
+- **CAST:** NAK_Z, SAH_Z, ARJ_Z, BHM_Z, YUD_Z, CR_CRANE, DHA_B
+- **CE:** 3.298.1–25 (they rise, hunger and thirst gone 3.298.1; one standing on one foot in the lake 3.298.2; "are you a friend of ours, or are you our father?" 3.298.5; "I am your father, Dharma; I wished to see you" 3.298.6; fame, truth, self-control are his body 3.298.7–8; "pleased with your freedom from cruelty" 3.298.10; the first boon, the brāhmaṇa's fires 3.298.12; "in the dress of a deer" 3.298.13; the thirteenth year 3.298.15; "even in your own form nobody will know you" 3.298.17; hidden in Virāṭa's city 3.298.18; "Vidura has a portion of me" 3.298.21; greed, delusion, anger 3.298.23; "you are Dharma" 3.298.24; he vanishes 3.298.25. NOT CE: *1387–*1389)
+- **HOOK:** "तुम्हें देखने की इच्छा से आया हूँ।" Pariksha baad mein; pehle ek pita ki ichchha.
+- **MUSIC:** MUS_P2C05_G
+- **SFX:** SFX_SARUS
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | ING | NAK_Z, SAH_Z, ARJ_Z, BHM_Z | four chests fill at the same moment; they sit up like boys after an afternoon's sleep | (3.298.1) | — | one breath; SFX_SARUS, everywhere |
+| 02 | 3 | T2V | CR_CRANE | no giant; far out in the moonlit shallows a white crane stands on one leg [DESIGN] | (3.298.2–4) | — | — |
+| 03 | 7 | F2V | YUD_Z | he walks into the water towards it; at the last word his voice goes | (3.298.2, 5) | L01 | — |
+| 04 | 3 | ING | CR_CRANE, DHA_B | [DESIGN] it puts its other foot down; the ring runs out; where it stood an old man stands, in dark blue, white-bearded, a staff in his hand; the same calm eye | — | — | the ring of water |
+| 05 | 6 | F2V | DHA_B | MCU, the same voice without the thunder | (3.298.6) | L02 | MUS_P2C05_G |
+| 06 | 3 | F2V | YUD_Z | [BRIDGE] fifty-three years old, and looking at his father's face for the first time | (3.298.7–11) | — | — |
+| 07 | 7 | F2V | YUD_Z | he folds his hands; he could ask for a kingdom | (3.298.12) | L03 | — |
+| 08 | 3 | F2V | DHA_B | [BRIDGE] a smile he had not meant to show | — | — | — |
+| 09 | 7 | F2V | DHA_B | he takes a bundle of sticks out of the fold of his robe [DESIGN] | (3.298.13) | L04 | — |
+| 10 | 2 | INS | YUD_Z | the fire-drill in his hands | (3.298.14–16) | — | — |
+| 11 | 5×2 | F2V | DHA_B, BHM_Z, ARJ_Z, NAK_Z, SAH_Z | he looks at all five; second half: the brothers, standing in the shallows, listening | (3.298.17–20) | L05 | — |
+| 12 | 4 | F2V | DHA_B | only to him | (3.298.21) | L06 | — |
+| 13 | 4 | F2V | YUD_Z | the third boon; he asks for work, not for a gift | (3.298.22–23) | L07 | — |
+| 14 | 8 | F2V | DHA_B, YUD_Z | from **तुम** to **आप**: the father joins his own palms; on the last word there is only moonlight on the water, and five brothers | (3.298.24–25) | L08 | MUS_P2C05_G resolves, for the first time since the dice |
+
+**DIALOGUE**
+- L01 · YUD_Z · VOX_05 · [a man who hardly dares to ask it] पूछता हूँ, आप कौन देव हैं? मैं आपको यक्ष नहीं मानता।… आप हमारे सुहृद हैं, या हमारे पिता? {CE 3.298.2cd, 5cd}
+- L02 · DHA_B · VOX_48 · [warm, tired, glad] तात, मैं तुम्हारा जनक हूँ, धर्म। तुम्हें देखने की इच्छा से आया हूँ।… {CE 3.298.6}
+- L03 · YUD_Z · VOX_05 · [without a pause] जिसकी अरणी मृग ले गया, उसकी अग्नियों का लोप न हो: यह मेरा पहला वर हो। {CE 3.298.12}
+- L04 · DHA_B · VOX_48 · [a little ashamed, very pleased] उस ब्राह्मण की अरणी मैंने ही हरी थी, कौन्तेय, मृग के वेश में, तुम्हारी परीक्षा के लिए। {CE 3.298.13}
+- L05 · DHA_B · VOX_48 · [grave; a promise] अपने ही रूप में इस धरती पर चलोगे, तो भी तीनों लोकों में कोई तुम्हें नहीं पहचानेगा।… विराट के नगर में छिपकर, अज्ञात, विचरोगे। {CE 3.298.17–18}
+- L06 · DHA_B · VOX_48 · [close, only for him] राजन्, तुम मुझसे उत्पन्न हो, और विदुर मेरे ही अंश हैं। {CE 3.298.21cd}
+- L07 · YUD_Z · VOX_05 · [low, honest] प्रभु, मैं लोभ, मोह और क्रोध को सदा जीतूँ।… {CE 3.298.23ab}
+- L08 · DHA_B · VOX_48 · [laughing softly; then, with joined palms, not laughing at all] पांडव, तुम स्वभाव से ही सब गुणों से युक्त हो। आप स्वयं धर्म हैं; फिर भी, जैसा कहा, वैसा होगा। {CE 3.298.24}
+
+---
+
+## P2C05S34 · EXT. DVAITAVANA — NIGHT, THEN DAWN: THE HIDDEN GODS · ⏱ 0:48
+- **LOC:** LOC_DVAITAVANA (the hermitage by lamplight; then the road)
+- **CAST:** DRP_D, YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, BRA_A, DHM_A, X_RISHI
+- **CE:** 3.298.26–3.299.29 (the fire-drill given back 3.298.26; they ask leave of the ascetics 3.299.1–4; Suyodhana, Karṇa and Saubala 3.299.5; "will it ever be again…?" 3.299.6; tears in his throat, he faints 3.299.7; Dhaumya: Indra among the Niṣadhas, the dwarf, Aurva in the thigh, Fire in the waters 3.299.10–16; Viṣṇu in Daśaratha's house 3.299.18; "so you too will conquer" 3.299.19; "whatever you set us to do" 3.299.24; the brāhmaṇas bless and go home 3.299.25–26; the five, Dhaumya and Kṛṣṇā get up and go 3.299.27; one krośa on they sit down to take counsel 3.299.28–29)
+- **HOOK:** Unnees jawab dene wala, ek sawaal par behosh ho jaata hai: "क्या फिर कभी ऐसा होगा…?"
+- **MUSIC:** THM_VAN
+- **SFX:** SFX_AMB_FOREST_NIGHT
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3×2 | F2V | DRP_D | [BRIDGE] one lamp; she watches the dark between the trees; one man comes out of it; two; three; four; second half: her lips stop counting at five | — | — | SFX_AMB_FOREST_NIGHT |
+| 02 | 2 | INS | YUD_E, BRA_A | two sticks and a churning-stick go from one pair of hands to another | (3.298.26) | — | — |
+| 03 | 3 | ING | YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, X_RISHI | wide, a ring of old men round a fire; the five sit before them with joined palms | (3.299.1–5) | — | THM_VAN |
+| 04 | 7 | F2V | YUD_E | MCU, it begins as a polite question | (3.299.6) | L01 | — |
+| 05 | 3 | ING | YUD_E, BHM_E, ARJ_E | his throat closes; he falls sideways, and four pairs of hands have him before he reaches the ground | (3.299.7–8) | — | the fire |
+| 06 | 6×2 | F2V | DHM_A, YUD_E | he bends to the king's ear, a priest and a friend; second half: Yudhiṣṭhira's eyes open; in the fire, small as sparks: a dwarf, a horse's head, a prince with a bow [DESIGN] | (3.299.9–20) | L02 | — |
+| 07 | 6 | F2V | BHM_E | rough, warm, one big hand on his brother's back | (3.299.21–24) | L03 | — |
+| 08 | 4 | ING | X_RISHI, DRP_D | the old men lift their hands in blessing, take up their bundles, and go off one by one into twelve years of memory; the yard empties [BRIDGE] | (3.299.25–26) | — | feet on dry leaves |
+| 09 | 5 | ING | YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D, DHM_A | dawn; seven people walk away from the lens; one krośa on, tiny in the grass, they sit down in a circle, heads together | (3.299.27–29) | — | THM_VAN, one flute; it does not finish |
+
+**DIALOGUE**
+- L01 · YUD_E · VOX_05 · [steady, until "अपने राज्य में"] क्या फिर कभी ऐसा होगा कि हम सब, ब्राह्मणों के साथ, अपने देश में, अपने राज्य में रहें? {CE 3.299.6}
+- L02 · DHM_A · VOX_35 · [close to his ear, like a story told to a child] विष्णु ने भी, दशरथ के घर में छिपकर रहते हुए, युद्ध में दशग्रीव को मारा। ऐसे ही जगह-जगह छिपे इन महात्माओं ने युद्ध में शत्रु जीते; तुम भी वैसे ही जीतोगे। {CE 3.299.18–19}
+- L03 · BHM_E · VOX_06 · [gruff; he will not let his voice shake] आप हमें जिस काम में लगाएँगे, हम उसे नहीं छोड़ेंगे।… हम शीघ्र शत्रुओं को जीतेंगे। {CE 3.299.24}
+
+---
+
+## P2C05S35 · EXT. CREMATION GROUND OUTSIDE MATSYA — DUSK — THE ŚAMĪ TREE · ⏱ 1:30
 - **LOC:** LOC_SHAMI_CREMATION (dusk)
 - **CAST:** YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D, CR_JACKAL
 - **CE:** 4.5
@@ -766,7 +913,7 @@
 
 ---
 
-## P2C05S31 · INT. VIRĀṬA'S COURT — DAYS — THE DISGUISES (MONTAGE) · ⏱ 2:00
+## P2C05S36 · INT. VIRĀṬA'S COURT — DAYS — THE DISGUISES (MONTAGE) · ⏱ 2:00
 - **LOC:** LOC_VIRATA_COURT (day), LOC_VIRATA_PALACE (day)
 - **CAST:** YUD_F, BHM_F, ARJ_G, NAK_F, SAH_F, DRP_E, VRT_A, SDS_A, KCK_A
 - **CE:** 4.1–4.13 (Kaṅka's dice 4.6.1; Bṛhannaḍā 4.2.21–24; Sairandhrī 4.8; NOT CE: hymn to Durgā App. I.4, Urvaśī's curse App. I.6)
@@ -789,7 +936,8 @@
 
 ---
 ### P2C05 — NOT-CE guardrails
+* **Prashn aur Dharma (S29–S34):** "किम् आश्चर्यम्", "महाजनो येन गतः", "को मोदते", "का वार्तिका" (**App. I No. 32**); "घास से भी अधिक" (CE: *nr̥ṇām*, 3.297.41); "धर्मो रक्षति रक्षितः" (*1385); "मेरे पिता की दो पत्नियाँ" (*1386); "छह" ka matlab kaam-krodh (*1387): kuch nahi, caption mein bhi nahi. Yudhiṣṭhira **paani nahi peete**. Pehla var brāhmaṇa ki agniyon ka hai, rajya ka nahi. Arjuna ke liye koi shaap nahi: chhipna Dharma ke var se surakshit hai (3.298.17–19).
 * **Jheel (S22–S28):** jheel **sundar** hai: sone ke jaal, kamal, saaras (3.296.11, 40–43); sookha ped nahi. **Durvāsas aur Draupadī ka patta** (App. I No. 30), Nakula ka apna pachhtaava (*1360), baanon ka baadal banna (*1364), Yudhiṣṭhira ka lamba vilaap (App. I No. 31), "Droṇa, Bhīṣma, Mātā se kya kahunga" (*1375–*1377): kuch nahi. Marne mein koi jhaag, dard, neela rang nahi: chehre **nirmal** hain (3.297.8). Hiran aur bagule ka raaz (3.298.13) S28 tak kisi line ya caption mein nahi. Kram na badle: Nakula, Sahadeva, Arjuna, Bhīma (3.296).
 * **Karṇa ka kavach (S11–S21):** Karṇa dhokha nahi khaata: woh Indra ko **pehle hi pehchaan** chuka hai (3.294.14). **Shakti pehle, kavach baad mein** (3.294.35). Zakhm, maans, daag kuch nahi dikhta; CE: koi kuroopata ya ghaav nahi (3.294.31). Mahal ki chhat aur sej (*1339), kaarigar (*1346), bhookha rota bachcha (*1348), Rādhā ka doodh yahan (*1349; par CE 5.139.6), "Karṇa" naam kuṇḍal se (*1350), Karṇa ki extra line (*1354), khush Indra (*1355): kuch nahi. Pṛthā dari hui ladki hai: sirf chehra aur roshni, koi sparsh nahi. S14–S17 flashback hai par **inlay nahi**: asli chehre.
 * **Rāma aur Sāvitrī (S01–S10):** **Agni-parīkṣā CE mein nahi** (App. I No. 28): koi chita, koi aag nahi; Sītā paanch mahaabhooton ki shapath leti hai (3.275.23–24). **Lakṣmaṇa-rekhā CE mein nahi**: zameen par koi lakeer nahi. Hiran **sone ka nahi**: seeng aur roen ratnon ke (3.262.11). Kumbhakarṇa aur Indrajit ko **Lakṣmaṇa** maarte hain. Garuḍa (*1288–*1289), sanjeevani (*1290), Kumbhakarṇa ke kaan-naak (*1284), ek aankh wala kauwa (*1273), Yama ki gawaahi (*1304): kuch nahi. "Chaudah baras" is katha mein nahi bola jaata (*1246, *1305). Yama se "aap khud kyon aaye?" Sāvitrī nahi poochhti (*1320). Sab kuch `STY_INLAY`: asli chehre sirf Kāmyaka mein. Sītā ke baal pakadna nahi dikhaate, sirf parchhaai.
-* Yakṣa ke "kim āścaryam" / "mahājano yena gataḥ" — **App. I.32, CE nahi** · Yudhiṣṭhira ki Durgā-stuti (App. I.4) nahi · Bṛhannaḍā ka kaaran Urvaśī ka shaap (App. I.6) nahi · Śamī par shav "180 saal ki maa" wali baat Yudhiṣṭhira ki chaal hai (4.5) — "asli shav" bhi wahan hai, dono dikhaana theek.
+* Yudhiṣṭhira ki Durgā-stuti (App. I.4) nahi · Bṛhannaḍā ka kaaran Urvaśī ka shaap (App. I.6) nahi · Śamī par shav "180 saal ki maa" wali baat Yudhiṣṭhira ki chaal hai (4.5) — "asli shav" bhi wahan hai, dono dikhaana theek.

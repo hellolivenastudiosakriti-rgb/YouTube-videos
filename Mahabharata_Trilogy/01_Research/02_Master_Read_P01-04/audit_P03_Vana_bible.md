@@ -156,7 +156,7 @@ I checked this bible against my full reading of the Vana master file: every BORI
 | 93 | The deer and the araṇi; the lake; Nakula, Sahadeva, Arjuna, Bhīma die; the Yakṣa as a crane | ✓ | 3.295–3.296 |
 | 94 | Yakṣa answers: Brahmā raises the sun; mother, father, mind, worry; non-cruelty the highest dharma; pride, anger, desire, greed | ✓ | 3.297.27, 3.297.41, 3.297.55, 3.297.57 verbatim |
 | 95 | ***ahany ahani bhūtāni … kim āścaryam ataḥ param* = App. 32, lines 63–64** | ✓ | App. 32 at 3.297.61, lines 0063–0064 exactly |
-| 96 | Nakula chosen: one son of Kuntī and one of Mādrī (cited 3.297.66–75) | ✓ | 3.297.66–74 (the adhyāya ends at 74) |
+| 96 | Nakula chosen: one son of Kuntī and one of Mādrī (cited 3.297.66–75) | ✓ | 3.297.66–74 (the adhyāya ends at 74). CE words: "as Kuntī is, so is Mādrī…; I want what is equal for both mothers"; the sentence with "two wives" is *1386 |
 | 97 | The Yakṣa is Dharma, who took the araṇi as the deer | ✓ | 3.298.10–13 |
 | 98 | Boons: the araṇi; unrecognised in the 13th year in any form; victory over greed, delusion and anger | ✓ | 3.298.12, 3.298.15–19, 3.298.23. (It leaves out that **Dharma names Virāṭa's city**, 3.298.18) |
 | 99 | The araṇi returned; secret counsel for the 13th year | ✓ | 3.298.26; 3.299.29 |
