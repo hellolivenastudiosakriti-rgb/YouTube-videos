@@ -1,5 +1,5 @@
-# P2C05 · कवच और यक्ष — भाग २, अध्याय ५ (≈90:00 – 112:15)
-**Logline:** Ek boodha ṛṣi toote hue raja ko do kahaniyan sunaata hai: Rāma, jinki patni utha li gayi thi, aur Sāvitrī, jo pati ko mrityu se wapas laayi. Phir Sūrya apne bete ko sapne mein chetaata hai — par Karṇa mrityu se zyada asatya se darta hai; woh Indra ko pehchaan kar, badle mein ek shakti lekar, muskurate hue apna janm ka kavach kaat deta hai. Van ke ant mein ek shaant jheel chaar bhaiyon ki jaan le leti hai — aur paanchva ek-ek prashn ka uttar deta hai.
+# P2C05 · कवच और यक्ष — भाग २, अध्याय ५ (≈90:00 – 112:30)
+**Logline:** Ek boodha ṛṣi toote hue raja ko do kahaniyan sunaata hai: Rāma, jinki patni utha li gayi thi, aur Sāvitrī, jo pati ko mrityu se wapas laayi. Phir Sūrya apne bete ko sapne mein chetaata hai — par Karṇa mrityu se zyada asatya se darta hai; woh Indra ko pehchaan kar, badle mein ek shakti lekar, muskurate hue apna janm ka kavach kaat deta hai. Van ke ant mein ek bahut sundar jheel chaar bhaiyon ki jaan le leti hai — aur paanchva ek-ek prashn ka uttar deta hai.
 **Chapter hook (end):** Virāṭa ke mahal mein — Kīcaka ki nazar Sairandhrī par padti hai.
 > **CE correction (v1 screenplay):** "kim āścaryam? ahany ahani bhūtāni…" aur "mahājano yena gataḥ sa panthāḥ" **CE mein nahi hain** — yeh Āraṇyaka Appendix I No. 32 (03_032_0059–0068) hai. Yahan sirf CE 3.297 ke prashn.
 
@@ -532,51 +532,183 @@
 
 ---
 
-## P2C05S22 · EXT. FOREST — THE DEER AND THE FIRE-STICKS · ⏱ 1:15
-- **LOC:** LOC_KAMYAKA (hunting day)
-- **CAST:** BRA_A, YUD_E, BHM_E, ARJ_F, NAK_E, SAH_E, CR_DEER_ARANI
-- **CE:** 3.295
+## P2C05S22 · EXT. DVAITAVANA → DEEP FOREST — DAY: FIRE IN A HORN · ⏱ 0:30
+- **LOC:** LOC_DVAITAVANA (the hermitage near Mārkaṇḍeya's; then deeper and deeper forest)
+- **CAST:** YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D, BRA_A, CR_DEER_ARANI, YUD_Z, BHM_Z, ARJ_Z, NAK_Z, SAH_Z
+- **CE:** 3.295.1–14 (from Kāmyaka back to Dvaitavana, sweet roots and fruit, near Mārkaṇḍeya's hermitage 3.295.2–4; a brāhmaṇa in haste, burning 3.295.7; "it caught in the horn of a deer that was rubbing itself" 3.295.8; the great deer leaps away 3.295.9; "so that the fire-offering is not lost" 3.295.10; he runs with his bow, his brothers with him, all girt, all with bows 3.295.11–12; barbed, tubed, iron arrows miss, though they see it near 3.295.13; it is no longer seen 3.295.14. NOT CE: Durvāsas and the leaf App. I No. 30; the story told twice *1358)
+- **HOOK:** Paas khada hiran, duniya ke paanch sabse bade dhanurdhar, aur ek bhi baan nahi lagta.
 - **MUSIC:** MUS_P2C05_D
+- **SFX:** SFX_AMB_FOREST_DAY, SFX_ARROW_VOLLEY
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | F2V | BRA_A | MCU | a brahmin's fire-sticks caught in a deer's antlers | L01 | — |
-| 02 | 8×2 | ING | YUD_E, BHM_E, ARJ_F, NAK_E, SAH_E, CR_DEER_ARANI | STY_ACTION — the chase, deeper and deeper into the forest | the deer vanishes | — | running |
-| 03 | 8 | ING | YUD_E, BHM_E, ARJ_F, NAK_E, SAH_E | MS — exhausted, thirsty, under a tree | — | L02 | — |
+| 01 | 3 | ING | YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D | wide, a bright yard between bark huts; the five sit close, Draupadī shares out fruit | (3.295.1–6) | — | SFX_AMB_FOREST_DAY |
+| 02 | 5×2 | F2V | BRA_A, CR_DEER_ARANI | he runs in, out of breath; second half, past his shoulder: a very big deer shakes its head, two sticks of wood and a churning-stick caught in its horn | (3.295.7–10) | L01 | — |
+| 03 | 2 | T2V | CR_DEER_ARANI | it leaps over the hedge in one bound | (3.295.9) | — | — |
+| 04 | 3 | ING | YUD_Z, BHM_Z, ARJ_Z, NAK_Z, SAH_Z | STY_ACTION, five men in gold-edged armour run out in one line, bows in hand | (3.295.11–12) | — | MUS_P2C05_D |
+| 05 | 3 | F2V | DRP_D | [BRIDGE] she stands alone in the yard and watches all five go into the trees; the last time they all went together was the day of Jayadratha | — | — | the drums go away with them |
+| 06 | 3×2 | ING | YUD_Z, BHM_Z, ARJ_Z, NAK_Z, SAH_Z, CR_DEER_ARANI | STY_ACTION, darker, older trees; the deer is always just ahead, always in range; arrows pass through the place where it was | (3.295.13) | — | SFX_ARROW_VOLLEY |
+| 07 | 3 | F2V | CR_DEER_ARANI | it turns and looks into the lens: no fear at all; in the dark eye a still, bright water [DESIGN]; then only leaves | (3.295.14) | — | everything stops |
 
 **DIALOGUE**
-- L01 · BRA_A · VOX_U24 · [worried] मेरी अरणी उस हिरण के सींगों में फँस गई — अब मेरा अग्निहोत्र कैसे होगा? पकड़िए उसे! {CE 3.295.8}
-- L02 · YUD_E · VOX_05 · [panting] नकुल — पेड़ पर चढ़कर देखो, कहीं जल है? {CE 3.296.5–6}
+- L01 · BRA_A · VOX_U24 · [out of breath; to him this is the end of the world] मेरी अरणी वृक्ष पर टँगी थी; देह रगड़ते एक मृग के सींग में वह अटक गई।… पांडवो, उसे ले आइए, कि अग्निहोत्र का लोप न हो। {CE 3.295.8, 10cd}
 
 ---
 
-## P2C05S23 · EXT. THE STILL LAKE — FOUR BROTHERS · ⏱ 2:30
-- **LOC:** LOC_YAKSHA_LAKE (eerie silence)
-- **CAST:** NAK_E, SAH_E, ARJ_F, BHM_E, CR_CRANE
-- **CE:** 3.296
-- **HOOK:** Horror staging — ek awaaz jo kahin se nahi aati.
-- **MUSIC:** MUS_P2C05_E (horror drones)
+## P2C05S23 · EXT. DEEP FOREST — AFTERNOON: THE BANYAN, "FOR WHAT CAUSE?" · ⏱ 0:48
+- **LOC:** LOC_NYAGRODHA (one locked wide frame, the same frame as `P1C05S01-01`)
+- **CAST:** NAK_Z, YUD_Z, BHM_Z, ARJ_Z, SAH_Z, CR_DEER_ARANI
+- **CE:** 3.295.15–3.296.4 (a banyan with cool shade in the deep forest; hunger and thirst in every limb 3.295.15; Nakula, unhappy, out of impatience 3.295.16; "for what cause then have we come into this danger, king?" 3.295.17; "dharma here deals out both, merit and sin" 3.296.1; "I did not kill him there" 3.296.2; "and I bore them" 3.296.3; "that is why we have come into this danger" 3.296.4. NOT CE: Nakula's own regret *1360)
+- **HOOK:** Teen bhai, teen pachhtaave, sab ek hi din ke. Aur jis dharma ki baat ho rahi hai, woh peeche khada sun raha hai.
+- **MUSIC:** — (no music; insects)
+- **SFX:** SFX_AMB_FOREST_DAY
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | ING | YUD_Z, BHM_Z, ARJ_Z, NAK_Z, SAH_Z | FRAME A, locked wide: a huge banyan, cool shade, the light burning beyond it; five men come in and drop where they stand | (3.295.15) | — | insects only |
+| 02 | 5×2 | F2V | NAK_Z, YUD_Z | MCU, dust on a handsome face; second half: the eldest listens and does not look up | (3.295.16–17) | L01 | — |
+| 03 | 8 | F2V | YUD_Z | MCU, dry lips, a level voice | (3.296.1) | L02 | — |
+| 04 | 2 | T2V | CR_DEER_ARANI | [BRIDGE] far behind him, between two trunks, out of focus: the deer, perfectly still, listening | — | — | one leaf falls |
+| 05 | 7 | F2V | BHM_Z | CU, he speaks to his own hands | (3.296.2) | L03 | — |
+| 06 | 5 | F2V | ARJ_Z | CU, eyes shut | (3.296.3) | L04 | — |
+| 07 | 5×2 | F2V | SAH_Z, YUD_Z | MCU; second half: the king takes the word **dice** without moving | (3.296.4) | L05 | — |
+| 08 | 3 | INS | YUD_Z | [BRIDGE] his fingers close slowly, as if there were something in them | — | — | SFX_DICE_RATTLE, so soft that it may be a dry seed-pod |
+
+**DIALOGUE**
+- L01 · NAK_Z · VOX_08N · [tired, and tired of being good] इस कुल में धर्म कभी नहीं डूबा, न आलस्य से अर्थ का नाश हुआ।… फिर हम किस कारण इस संकट में पड़े, राजन्? {CE 3.295.17}
+- L02 · YUD_Z · VOX_05 · [flat, quiet; he has thought about it for twelve years] विपत्तियों की न सीमा है, न निमित्त, न कारण। पुण्य और पाप, दोनों को यहाँ धर्म बाँटता है। {CE 3.296.1}
+- L03 · BHM_Z · VOX_06 · [low; he has said this to himself many times] तब प्रातिकामी कृष्णा को दासी की तरह सभा में ले आया, और मैंने उसे वहीं नहीं मारा… {CE 3.296.2a–c}
+- L04 · ARJ_Z · VOX_07 · [one breath, eyes shut] सूतपुत्र ने हड्डियाँ भेदने वाली तीखी बातें कहीं, और मैंने सह लीं… {CE 3.296.3a–c}
+- L05 · SAH_Z · VOX_08S · [sharp; he stops himself] भारत, जब शकुनि ने जुए में आपको जीता, मैंने उसे वहीं नहीं मारा; इसी से हम इस संकट में पड़े हैं। {CE 3.296.4}
+
+---
+
+## P2C05S24 · EXT. THE BANYAN → THE LAKE — AFTERNOON: "THIS IS MINE FROM BEFORE" · ⏱ 0:32
+- **LOC:** LOC_YAKSHA_LAKE (and LOC_NYAGRODHA)
+- **CAST:** NAK_Z, YUD_Z, CR_CRANE
+- **CE:** 3.296.5–13 ("climb a tree, look at the ten directions" 3.296.5–7; "there is water there, without doubt" 3.296.8; "go, good one" 3.296.9; clear water with sārasa cranes all round, a voice from the sky 3.296.10–11; "this is mine from before" 3.296.12; he takes no notice, drinks the cool water, and falls 3.296.13)
+- **HOOK:** Jheel daraavni nahi. Bahut sundar hai. Bas ek saath sab saaras chup ho jaate hain.
+- **MUSIC:** MUS_P2C05_E
 - **AMB:** SFX_AMB_LAKE_STILL
-- **SFX:** SFX_CRANE, SFX_ARROW_VOLLEY
+- **SFX:** SFX_SARUS, SFX_DICE_CLACK
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | NAK_E, CR_CRANE | wide — a perfectly still lake; a crane on a dead tree | Nakula kneels to drink | L01 | SFX_AMB_LAKE_STILL |
-| 02 | 6 | F2V | NAK_E | MCU — he drinks and falls | — | — | body falling |
-| 03 | 8 | ING | SAH_E | MS — he finds his brother, hears the voice, drinks, falls | — | L02 | — |
-| 04 | 8×2 | ING | ARJ_F | MS — he shoots arrows at the voice, drinks, falls | — | L03 | SFX_ARROW_VOLLEY |
-| 05 | 8 | ING | BHM_E | MS — "who is there?" — he drinks, falls | — | L04 | — |
-| 06 | 6 | T2V | CR_CRANE | the crane's head turns slowly | — | — | SFX_CRANE |
+| 01 | 2 | F2V | NAK_Z | from above: he comes up through the leaves into the sun | (3.296.5–7) | — | SFX_SARUS, far away |
+| 02 | 8 | F2V | NAK_Z | MCU at the top of the tree; behind him a line of darker, greener crowns | (3.296.8) | L01 | SFX_SARUS |
+| 03 | 3 | F2V | YUD_Z | from the tree: a small face looking up; he almost smiles | (3.296.9) | L02 | — |
+| 04 | 5 | ING | NAK_Z, CR_CRANE | the forest opens; bright clear water, tall grey sārasas all round it; among them one white crane on one leg, and nobody looks at it [DESIGN]; only this part of the lake is shown | (3.296.10–11) | — | MUS_P2C05_E, one lovely chord that does not resolve; SFX_SARUS |
+| 05 | 2 | F2V | NAK_Z | he bends; his face comes up to meet him in the water | (3.296.11) | — | every bird stops at once [DESIGN] |
+| 06 | 8 | F2V | NAK_Z | CU from the water; the voice is in the sky, near and mild; he looks up, then down again | (3.296.12) | L03 | SFX_AMB_LAKE_STILL |
+| 07 | 4 | F2V | NAK_Z | he drinks, and the reflection goes out like a lamp; no foam, no pain; a clear, calm face on the sand | (3.296.13) | — | no sound of a fall: SFX_DICE_CLACK, once |
 
 **DIALOGUE**
-- L01 · VO (yakṣa) · VOX_48 · [from nowhere] यह सरोवर मेरा है, वत्स। मेरे प्रश्नों का उत्तर दो — फिर पियो। {CE 3.296}
-- L02 · VO (yakṣa) · VOX_48 · साहस मत करो। पहले उत्तर। {CE 3.296}
-- L03 · ARJ_F · VOX_07 · [furious] कौन है? सामने आओ — बाणों से उत्तर दूँगा! {CE 3.296}
-- L04 · BHM_E · VOX_06 · [roaring] कौन है यह? …पहले जल पीऊँगा, फिर तुझसे निपटूँगा। {CE 3.296}
+- L01 · NAK_Z · VOX_08N · [glad; this is the one thing he can do for them] राजन्, जल के सहारे बढ़ने वाले बहुत-से वृक्ष दिखते हैं, और सारसों की बोली सुनाई देती है। वहाँ निःसंदेह जल है। {CE 3.296.8}
+- L02 · YUD_Z · VOX_05 · [warm] जाओ, सौम्य; शीघ्र पानी ले आओ। {CE 3.296.9cd}
+- L03 · VO (yakṣa, unseen) · VOX_48 · [very near and quite mild, like a father to a child; no echo] तात, यह दुस्साहस मत करो; यह पहले से मेरा है। माद्रीपुत्र, मेरे प्रश्नों का उत्तर दो, फिर पियो और ले जाओ। {CE 3.296.12}
 
 ---
 
-## P2C05S24 · EXT. THE STILL LAKE — YUDHIṢṬHIRA AND THE YAKṢA — SUSPENSE PEAK · ⏱ 4:00
+## P2C05S25 · EXT. THE BANYAN → THE LAKE: "YOUR BROTHER IS LONG IN COMING" · ⏱ 0:13
+- **LOC:** LOC_YAKSHA_LAKE (and LOC_NYAGRODHA)
+- **CAST:** YUD_Z, SAH_Z, NAK_Z, BHM_Z, ARJ_Z
+- **CE:** 3.296.14–19 ("bring him, your own brother, and bring water too" 3.296.15; he sees his brother killed on the ground 3.296.16; burning with grief, struck by thirst, he runs to the water 3.296.17; the same words 3.296.18; he drinks, and falls 3.296.19)
+- **HOOK:** Wahi bargad, wahi frame. Paanch the; ab chaar hain.
+- **MUSIC:** MUS_P2C05_E
+- **SFX:** SFX_DICE_CLACK
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 7 | ING | YUD_Z, SAH_Z, BHM_Z, ARJ_Z | FRAME A: four men, and a gap; Sahadeva is already getting up | (3.296.14–15) | L01 | insects |
+| 02 | 3 | F2V | SAH_Z, NAK_Z | he kneels by the twin; grief; and his own dry throat | (3.296.16–17) | — | SFX_AMB_LAKE_STILL |
+| 03 | 3 | F2V | SAH_Z | he runs into the shallows; the same words; he drinks through them; the ripples close | (3.296.18–19) | L02 | SFX_DICE_CLACK |
+
+**DIALOGUE**
+- L01 · YUD_Z · VOX_05 · [not worried yet] तात सहदेव, तुम्हारे बड़े भाई को देर हो रही है। अपने सगे भाई को ले आओ, और पानी भी। {CE 3.296.15}
+- L02 · VO (yakṣa, unseen) · VOX_48 · [exactly as before] तात, यह दुस्साहस मत करो… {CE 3.296.18a}
+
+---
+
+## P2C05S26 · EXT. THE BANYAN → THE LAKE: ARROWS AT NOBODY · ⏱ 0:36
+- **LOC:** LOC_YAKSHA_LAKE (and LOC_NYAGRODHA)
+- **CAST:** YUD_Z, ARJ_Z, BHM_Z, NAK_Z, SAH_Z, CR_CRANE
+- **CE:** 3.296.20–31 ("your two brothers have been gone long" 3.296.20; the bow with its arrows, the sword girt 3.296.21; the two as if asleep 3.296.23; he looks through the forest and sees no being 3.296.24; "you cannot have it by force" 3.296.25; "stop me where you can be seen" 3.296.27; arrows with spells on that whole quarter, shooting by sound 3.296.28; on the sky 3.296.29; "what will you gain by this striking?" 3.296.30; his unfailing arrows spent, he drinks, and falls 3.296.31. NOT CE: the arrows turned into clouds *1364)
+- **HOOK:** Duniya ka sabse bada dhanurdhar, aur dushman jiska shareer hi nahi.
+- **MUSIC:** MUS_P2C05_E
+- **SFX:** SFX_BOW_RELEASE, SFX_ARROW_VOLLEY, SFX_DICE_CLACK
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 7 | ING | YUD_Z, ARJ_Z, BHM_Z | FRAME A: three men; the longest shadow yet | (3.296.20) | L01 | insects |
+| 02 | 5 | ING | ARJ_Z, NAK_Z, SAH_Z | wide: two brothers side by side as if asleep; he turns a full circle with the bow drawn; nobody | (3.296.21–24) | — | — |
+| 03 | 5 | F2V | ARJ_Z | he lowers the bow and runs for the water; the voice stops him | (3.296.25) | L02 | SFX_AMB_LAKE_STILL |
+| 04 | 5 | F2V | ARJ_Z | CU, up at an empty sky | (3.296.27) | L03 | the string of Gāṇḍīva creaks |
+| 05 | 5 | ING | ARJ_Z, CR_CRANE | STY_ACTION: his eyes shut, he shoots at a sound [DESIGN]; the whole quarter, then the whole sky fills with arrows, a roof of them, the sun flickers; they come down and touch nothing; the white crane does not move a feather [DESIGN] | (3.296.28–29) | — | SFX_BOW_RELEASE, SFX_ARROW_VOLLEY |
+| 06 | 7 | F2V | ARJ_Z | an open hand reaching back into an empty quiver; the thirst is still there | (3.296.30) | L04 | silence after the volley |
+| 07 | 2 | F2V | ARJ_Z | he drinks; the bow slides out of his hand | (3.296.31) | — | SFX_DICE_CLACK |
+
+**DIALOGUE**
+- L01 · YUD_Z · VOX_05 · [worried now; he does not say so] बीभत्सु,… तुम्हारे दोनों भाइयों को गए बहुत देर हुई। उन दोनों को ले आओ,… और पानी भी। {CE 3.296.20}
+- L02 · VO (yakṣa, unseen) · VOX_48 · [dry, amused] पानी की ओर क्यों आ रहे हो? बल से यह तुम्हें नहीं मिलेगा। {CE 3.296.25cd}
+- L03 · ARJ_Z · VOX_07 · [furious, to an empty sky] सामने आकर रोको! मेरे बाणों से बिंधकर फिर ऐसा नहीं कहोगे। {CE 3.296.27b–d}
+- L04 · VO (yakṣa, unseen) · VOX_48 · [patient; a teacher] पार्थ, इस प्रहार से क्या मिलेगा? प्रश्नों का उत्तर दो, फिर पियो। उत्तर दिए बिना पिया, तो नहीं रहोगे। {CE 3.296.30}
+
+---
+
+## P2C05S27 · EXT. THE BANYAN → THE LAKE: "FIRST LET ME DRINK" · ⏱ 0:19
+- **LOC:** LOC_YAKSHA_LAKE (and LOC_NYAGRODHA)
+- **CAST:** YUD_Z, BHM_Z, NAK_Z, SAH_Z, ARJ_Z
+- **CE:** 3.296.32–38 ("they went long ago for water, and they do not come back" 3.296.32–33; he sees them; the work of yakṣas or rākṣasas 3.296.34–35; "today I shall certainly have to fight" 3.296.35; "first let me drink water" 3.296.36; the same words 3.296.37; he drinks, and falls 3.296.38)
+- **HOOK:** Bhīma ka hisaab seedha hai: pehle paani, phir yuddh.
+- **MUSIC:** MUS_P2C05_E
+- **SFX:** SFX_DICE_CLACK, SFX_EARTH_TREMOR
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 7 | ING | YUD_Z, BHM_Z | FRAME A: two men; the king counts the names on his fingers | (3.296.32–33) | L01 | insects |
+| 02 | 3 | ING | BHM_Z, NAK_Z, SAH_Z, ARJ_Z | over his great shoulder: three brothers on the sand | (3.296.34–35) | — | SFX_AMB_LAKE_STILL |
+| 03 | 4 | F2V | BHM_Z | MCU, he looks round for somebody to hit, and licks his lips | (3.296.35–36) | L02 | — |
+| 04 | 3 | F2V | BHM_Z | he is already wading in; he does not even turn his head | (3.296.37) | L03 | — |
+| 05 | 2 | T2V | — | the water jumps in rings; the lotuses rock | (3.296.38) | — | SFX_EARTH_TREMOR, small; SFX_DICE_CLACK |
+
+**DIALOGUE**
+- L01 · YUD_Z · VOX_05 · [he hears himself saying the same words again] नकुल, सहदेव, अपराजित बीभत्सु: पानी लेने गए बहुत देर हुई, वे नहीं लौटते। उन्हें ले आओ,… और पानी भी। {CE 3.296.32c–33}
+- L02 · BHM_Z · VOX_06 · [practical, almost cheerful] …आज मुझे निश्चय ही युद्ध करना है। पहले पानी पी लूँ। {CE 3.296.35f–36a}
+- L03 · VO (yakṣa, unseen) · VOX_48 · [exactly as before] तात, यह दुस्साहस मत करो… {CE 3.296.37a}
+
+---
+
+## P2C05S28 · EXT. THE LAKE — LATE AFTERNOON: "YOU WILL BE THE FIFTH" → INTERVAL · ⏱ 1:02
+- **LOC:** LOC_YAKSHA_LAKE (the whole lake, seen for the first time) (and LOC_NYAGRODHA)
+- **CAST:** YUD_Z, NAK_Z, SAH_Z, ARJ_Z, BHM_Z, CR_CRANE
+- **CE:** 3.296.39–3.297.11 (he gets up, his mind burning 3.296.39; a great forest with no human sound: deer, boars, birds, dark shining trees, bees 3.296.40–41; the lake set round with nets of gold, as if Viśvakarman had made it 3.296.42; lotuses, sindhuvāra, reeds, ketaka, karavīra, pippala; he is amazed 3.296.43; his brothers like the guardians of the world fallen at the end of an age 3.297.1; Arjuna, his bow and arrows scattered 3.297.2; a long hot breath, tears, and he thinks 3.297.3; no weapon, no footprint 3.297.4; Duryodhana? the king of Gāndhāra? hidden men? 3.297.5–7; not poison: their faces are clear 3.297.8; "who else but Time, the Ender, Yama?" 3.297.9; he goes down into the water 3.297.10; "you will be the fifth" 3.297.11. NOT CE: the long lament App. I No. 31; "what shall I tell Droṇa, Bhīṣma, Vidura, Mother?" *1375–*1377)
+- **HOOK:** (INTERVAL) Woh pehle chakit hota hai, kyunki jheel itni sundar hai. Phir neeche dekhta hai.
+- **MUSIC:** MUS_P2C05_E (it stops when he looks down)
+- **SFX:** SFX_SARUS, SFX_AMB_LAKE_STILL, SFX_DICE_RATTLE
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | F2V | YUD_Z | FRAME A: one man; he turns his head to send somebody, and there is nobody [BRIDGE] | (3.296.39) | — | insects; they stop |
+| 02 | 3 | F2V | YUD_Z | he walks through dark, shining blue-green trees; deer and boars look at him and do not run; bees | (3.296.40–41) | — | SFX_AMB_FOREST_DAY |
+| 03 | 5 | T2V | — | crane up over the reeds, very wide: a lake hung all round with nets of gold, thousands of lotuses, white and red blossom, pippala trees; the most beautiful place in the film | (3.296.42–43) | — | MUS_P2C05_E full; SFX_SARUS |
+| 04 | 3 | F2V | YUD_Z | CU: for one breath a tired man is simply amazed | (3.296.43) | — | — |
+| 05 | 5 | ING | YUD_Z, NAK_Z, SAH_Z, ARJ_Z, BHM_Z | his eyes go down; the camera goes down with them: four men in gold-edged armour on the sand, like fallen guardians of the world; Arjuna's bow and arrows scattered | (3.297.1–2) | — | the music stops in the middle of the chord |
+| 06 | 3 | F2V | YUD_Z | CU, one long hot breath; his eyes fill | (3.297.3) | — | his breath |
+| 07 | 8 | F2V | YUD_Z | he goes down on one knee; his hand moves over the armour, the skin, the smooth sand; he is thinking, not weeping | (3.297.4) | L01 | SFX_AMB_LAKE_STILL |
+| 08 | 4 | F2V | YUD_Z, BHM_Z | he bends over Bhīma and looks at the colour of his face: clear; not poison | (3.297.5–8) | — | — |
+| 09 | 8 | F2V | YUD_Z | MCU, almost a whisper, to the dead | (3.297.9) | L02 | — |
+| 10 | 3 | F2V | YUD_Z | he goes down into the water, to the knees, to the waist; water in his palm [DESIGN] | (3.297.10) | — | water |
+| 11 | 7×2 | F2V | YUD_Z, CR_CRANE | the palm an inch from his lips; second half: the white crane on one leg, filling the screen for the first time; its eye is the deer's eye [DESIGN] | (3.297.11) | L03 | SFX_CRANE, once, before the words |
+| 12 | 3 | INS | YUD_Z | water running out between closed fingers; the fifth clack does not come; BLACK [BRIDGE] | INTERVAL | — | SFX_DICE_RATTLE in a closed hand; cut |
+
+**DIALOGUE**
+- L01 · YUD_Z · VOX_05 · [a mind working; the voice is steady, the hands are not] इन पर शस्त्र का कोई प्रहार नहीं; यहाँ किसी के पैर का चिह्न भी नहीं। मानता हूँ, यह कोई महान प्राणी है… {CE 3.297.4a–c}
+- L02 · YUD_Z · VOX_05 · [a whisper; pride and grief] बाढ़ के-से बल वाले इन पुरुषश्रेष्ठों में से एक-एक का भी सामना, काल, अंतक, यम के सिवा और कौन कर सकता है? {CE 3.297.9}
+- L03 · VO (yakṣa, unseen) · VOX_48 · [slow, plain, without anger; "you" falls like a door] मैं बगुला हूँ, काई और मछली खाने वाला। तुम्हारे छोटे भाइयों को मैं ही प्रेतों के वश में ले गया।… मेरे पूछे प्रश्नों के उत्तर न दिए, राजपुत्र, तो पाँचवें तुम होगे। {CE 3.297.11}
+
+---
+
+## P2C05S29 · EXT. THE STILL LAKE — YUDHIṢṬHIRA AND THE YAKṢA — SUSPENSE PEAK · ⏱ 4:00
 - **LOC:** LOC_YAKSHA_LAKE (eerie silence)
 - **CAST:** YUD_E, DHA_A, DHA_B, NAK_E, SAH_E, ARJ_F, BHM_E, CR_CRANE
 - **CE:** 3.297–3.298 (the Yakṣa's form 3.297.20; questions 3.297.40–57; the choice 3.297.66–74; boon 3.298.15–18)
@@ -615,7 +747,7 @@
 
 ---
 
-## P2C05S25 · EXT. CREMATION GROUND OUTSIDE MATSYA — DUSK — THE ŚAMĪ TREE · ⏱ 1:30
+## P2C05S30 · EXT. CREMATION GROUND OUTSIDE MATSYA — DUSK — THE ŚAMĪ TREE · ⏱ 1:30
 - **LOC:** LOC_SHAMI_CREMATION (dusk)
 - **CAST:** YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D, CR_JACKAL
 - **CE:** 4.5
@@ -634,7 +766,7 @@
 
 ---
 
-## P2C05S26 · INT. VIRĀṬA'S COURT — DAYS — THE DISGUISES (MONTAGE) · ⏱ 2:00
+## P2C05S31 · INT. VIRĀṬA'S COURT — DAYS — THE DISGUISES (MONTAGE) · ⏱ 2:00
 - **LOC:** LOC_VIRATA_COURT (day), LOC_VIRATA_PALACE (day)
 - **CAST:** YUD_F, BHM_F, ARJ_G, NAK_F, SAH_F, DRP_E, VRT_A, SDS_A, KCK_A
 - **CE:** 4.1–4.13 (Kaṅka's dice 4.6.1; Bṛhannaḍā 4.2.21–24; Sairandhrī 4.8; NOT CE: hymn to Durgā App. I.4, Urvaśī's curse App. I.6)
@@ -657,6 +789,7 @@
 
 ---
 ### P2C05 — NOT-CE guardrails
+* **Jheel (S22–S28):** jheel **sundar** hai: sone ke jaal, kamal, saaras (3.296.11, 40–43); sookha ped nahi. **Durvāsas aur Draupadī ka patta** (App. I No. 30), Nakula ka apna pachhtaava (*1360), baanon ka baadal banna (*1364), Yudhiṣṭhira ka lamba vilaap (App. I No. 31), "Droṇa, Bhīṣma, Mātā se kya kahunga" (*1375–*1377): kuch nahi. Marne mein koi jhaag, dard, neela rang nahi: chehre **nirmal** hain (3.297.8). Hiran aur bagule ka raaz (3.298.13) S28 tak kisi line ya caption mein nahi. Kram na badle: Nakula, Sahadeva, Arjuna, Bhīma (3.296).
 * **Karṇa ka kavach (S11–S21):** Karṇa dhokha nahi khaata: woh Indra ko **pehle hi pehchaan** chuka hai (3.294.14). **Shakti pehle, kavach baad mein** (3.294.35). Zakhm, maans, daag kuch nahi dikhta; CE: koi kuroopata ya ghaav nahi (3.294.31). Mahal ki chhat aur sej (*1339), kaarigar (*1346), bhookha rota bachcha (*1348), Rādhā ka doodh yahan (*1349; par CE 5.139.6), "Karṇa" naam kuṇḍal se (*1350), Karṇa ki extra line (*1354), khush Indra (*1355): kuch nahi. Pṛthā dari hui ladki hai: sirf chehra aur roshni, koi sparsh nahi. S14–S17 flashback hai par **inlay nahi**: asli chehre.
 * **Rāma aur Sāvitrī (S01–S10):** **Agni-parīkṣā CE mein nahi** (App. I No. 28): koi chita, koi aag nahi; Sītā paanch mahaabhooton ki shapath leti hai (3.275.23–24). **Lakṣmaṇa-rekhā CE mein nahi**: zameen par koi lakeer nahi. Hiran **sone ka nahi**: seeng aur roen ratnon ke (3.262.11). Kumbhakarṇa aur Indrajit ko **Lakṣmaṇa** maarte hain. Garuḍa (*1288–*1289), sanjeevani (*1290), Kumbhakarṇa ke kaan-naak (*1284), ek aankh wala kauwa (*1273), Yama ki gawaahi (*1304): kuch nahi. "Chaudah baras" is katha mein nahi bola jaata (*1246, *1305). Yama se "aap khud kyon aaye?" Sāvitrī nahi poochhti (*1320). Sab kuch `STY_INLAY`: asli chehre sirf Kāmyaka mein. Sītā ke baal pakadna nahi dikhaate, sirf parchhaai.
 * Yakṣa ke "kim āścaryam" / "mahājano yena gataḥ" — **App. I.32, CE nahi** · Yudhiṣṭhira ki Durgā-stuti (App. I.4) nahi · Bṛhannaḍā ka kaaran Urvaśī ka shaap (App. I.6) nahi · Śamī par shav "180 saal ki maa" wali baat Yudhiṣṭhira ki chaal hai (4.5) — "asli shav" bhi wahan hai, dono dikhaana theek.

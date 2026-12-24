@@ -59,7 +59,7 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | the ruru deerskins | 2.68.1; 2.70.11 | the five | the same five skins for the first months of the forest |
 | Dhaumya's kuśa | 2.71.21 | Dhaumya | pointed to the south-west |
 
-## 3. Things of Film 1B (up to B22, and the known ones after it)
+## 3. Things of Film 1B (up to B23, and the known ones after it)
 
 | PROP | FROM – TO | WHO HOLDS IT | LOCKED LOOK |
 |---|---|---|---|
@@ -69,7 +69,8 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | the agnihotra fires | 3.143.14 | Sahadeva, in the storm | a small covered coal-pot held against his body; it never goes out |
 | the five men's weapons in the śamī | 4.5; 4.38 | Nakula ties them | `02` §1–4 |
 | the corpse on the branch | 4.5.27 | — | wrapped; they say: our mother, a hundred and eighty years old (4.5.28) |
-| the fire-sticks and the deer | 3.295 | a brāhmaṇa; a deer | two sticks tied with grass |
+| the fire-sticks and the deer `PR_ARANI_DEER` | 3.295.8–14, `P2C05S22` | a brāhmaṇa; a tree; the deer; asked for at 3.298.12, given back by the yakṣa 3.298.14, handed to the brāhmaṇa 3.298.26 (B24) | two sticks and the churning-stick, tied with grass [DESIGN]; the same bundle in B24 |
+| the bows, quivers and swords at the lake | 3.296.21; 3.297.2, `P2C05S28-05` | the four fallen brothers | Gāṇḍīva and its arrows lie scattered (CE); the arrows shot at the sky are gone; the two quivers never run out for good: they are full again in B24 [DESIGN; 1.216] |
 | the thousand-petalled saugandhika lotus | 3.146.6–12 | the wind; Draupadī; from 3.146.12 Yudhiṣṭhira | one flower, bright as the sun, no other colour like it; the heap Bhīma picks at the lake (3.152.22; 3.153.1) goes to Yudhiṣṭhira too (3.153.28, B14) |
 | the brothers' good clothes and ornaments | 3.155.22 | Vṛṣaparvan | a folded bundle of silk and gold; so after this Bhīma has no armlets. They pass his hermitage again on the way down (3.174.6–8); the CE does not say they took them back |
 | the five-coloured flowers | 3.157.16–19 | the wind; Draupadī's palm | white, red, yellow, blue, gold [DESIGN: the CE says only "of five colours"] |

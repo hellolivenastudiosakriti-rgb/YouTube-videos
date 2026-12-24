@@ -139,7 +139,8 @@ These are fixed. Design everything else around them.
 
 ### LOC_YAKSHA_LAKE
 
-- **CE:** the four brothers lie at the water "as if asleep" (3.296.27).
+- **CE:** clear water with sārasa cranes all round it (3.296.11); nets of gold, "as if Viśvakarman had made it" (3.296.42); lotuses, sindhuvāra, reeds, ketaka, karavīra, pippala (3.296.43); dark shining trees, bees, deer, boars, and no human sound (3.296.40–41).
+- **CE:** the first two brothers lie there "as if asleep" (3.296.23); no footprint (3.297.4).
 - **CE:** the yakṣa stands on the embankment — odd-eyed, tall as a palm tree, blazing like fire and sun (3.297.20–21).
 
 ### LOC_UPAPLAVYA

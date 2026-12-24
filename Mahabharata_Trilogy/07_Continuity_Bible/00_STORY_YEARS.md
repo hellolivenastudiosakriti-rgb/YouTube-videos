@@ -222,8 +222,8 @@ What this file is for: one clock for the whole trilogy. Every age in the Cast & 
 | B20 | 3.248.1 | 3.256.30 | 52 to 53 | Jayadratha |
 | B21 | 3.257.1 | 3.283.16 | 53 | Rāma and Sāvitrī, told |
 | B22 | 3.284.1 | 3.294.43 | 53 | Karṇa's armour |
-| B23 | 3.295.1 | 3.296.43 | 53 | The lake |
-| B24 | 3.297.1 | 3.299.29 | 53 | The questions |
+| B23 | 3.295.1 | 3.297.11 | 53 | The lake |
+| B24 | 3.297.12 | 3.299.29 | 53 | The questions |
 | B25 | 4.1.1 | 4.4.49 | 53 | Five disguises |
 | B26 | 4.5.1 | 4.11.13 | 53 | The śamī; into Virāṭa's hall |
 | B27 | 4.12.1 | 4.12.32 | 53 | How they lived; the wrestler |

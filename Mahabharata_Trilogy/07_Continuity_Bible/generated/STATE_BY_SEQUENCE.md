@@ -1417,16 +1417,16 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 | LOOK | WHO | AGE NOW |
 |---|---|---|
 | ARJ_E | Arjuna · Vanavāsī | 50–51 |
-| ARJ_Z | Arjuna · Armed in the forest | ~50 |
+| ARJ_Z | Arjuna · Armed in the forest | 50–51 |
 | DRP_M | Draupadi · The day of Jayadratha | 48–49 |
 | YUD_E | Yudhishthira · Vanavāsī | 52–53 |
 | YUD_Z | Yudhishthira · Armed in the forest | 52–53 |
 | BHM_E | Bhima · Vanavāsī | 51–52 |
-| BHM_Z | Bhima · Armed in the forest | ~51 |
+| BHM_Z | Bhima · Armed in the forest | 51–52 |
 | NAK_E | Nakula · Vanavāsī | 49–50 |
-| NAK_Z | Nakula · Armed in the forest | ~49 |
+| NAK_Z | Nakula · Armed in the forest | 49–50 |
 | SAH_E | Sahadeva · Vanavāsī | 49–50 |
-| SAH_Z | Sahadeva · Armed in the forest | ~49 |
+| SAH_Z | Sahadeva · Armed in the forest | 49–50 |
 | MRK_A | Markandeya · — | ancient |
 | DHM_A | Dhaumya · — | looks 50–60 (truly 50–85) |
 | SHV_B | Shiva · Mahādeva | ageless |
@@ -1499,3 +1499,25 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 - `LOC_KAMYAKA`: the last day
 - `LOC_KUNTIBHOJA`: told in full
 - `LOC_VIDURA_HOUSE`: Kuntī's thirteen years
+
+## B23 · The lake · year 53
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| ARJ_E | Arjuna · Vanavāsī | ~51 |
+| ARJ_Z | Arjuna · Armed in the forest | ~51 |
+| DRP_D | Draupadi · Vanavāsinī | ~49 |
+| YUD_E | Yudhishthira · Vanavāsī | ~53 |
+| YUD_Z | Yudhishthira · Armed in the forest | ~53 |
+| BHM_E | Bhima · Vanavāsī | ~52 |
+| BHM_Z | Bhima · Armed in the forest | ~52 |
+| NAK_E | Nakula · Vanavāsī | ~50 |
+| NAK_Z | Nakula · Armed in the forest | ~50 |
+| SAH_E | Sahadeva · Vanavāsī | ~50 |
+| SAH_Z | Sahadeva · Armed in the forest | ~50 |
+| BRA_A | Brahmin Arani · — | 50 |
+
+**Places:**
+- `LOC_DVAITAVANA`: the lake home
+- `LOC_NYAGRODHA`: the afternoon of the lake
+- `LOC_YAKSHA_LAKE`: the day of the crane

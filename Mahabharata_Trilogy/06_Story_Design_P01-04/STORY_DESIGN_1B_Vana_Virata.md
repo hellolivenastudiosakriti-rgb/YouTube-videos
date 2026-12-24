@@ -659,12 +659,21 @@ How to read a note:
 **B23 · The lake (1:41–1:45)**
 - **HOOK@101:** a brāhmaṇa's fire-drill catches on a deer's antlers and the deer runs off (3.295.8–10). Their arrows miss though it is near. Nakula, under a banyan: "Why have we, of all people, come to this?" (3.295.17).
 - **HOOK@102 · Each brother's regret:**
-  - Bhīma: "The usher dragged Kṛṣṇā into the hall and I did not kill him" (3.296.2);
+  - Bhīma: "The usher brought Kṛṣṇā into the hall like a servant, and I did not kill him" (3.296.2);
   - Arjuna: "I bore the sūta's son's bone-piercing words" (3.296.3);
   - Sahadeva: "I did not kill Śakuni".
 - **HOOK@103:** Nakula finds the water. A voice: "Don't be rash; this is mine; answer my questions, then drink" (3.296.12). He drinks and falls; then Sahadeva; Arjuna shoots at the sound (3.296.27–29) and falls; then Bhīma.
 - **TURN@104:** Yudhiṣṭhira comes to the lake, ringed with golden nets (3.296.42). The four lie like fallen guardians of the world: no wounds, no footprints (3.297.4–9).
 - **INTERVAL@105:** the voice: "I am a crane that eats moss and fish; I sent your brothers to the dead; you will be the fifth unless you answer" (3.297.11). Black.
+- **Notes from the screenplay (24 Dec):**
+  - Seven scenes, 4:00, 21 spoken lines, 43 pādas checked. Speech 65%.
+  - The brothers go to the lake in the order in which they were staked: Nakula, Sahadeva, Arjuna, Bhīma, then "the fifth" (2.58.11–29; 3.297.11). The film gives each fall one clack of a die and says nothing.
+  - One locked frame under the banyan, five times: five men, four, three, two, one. It is the frame that opens the second half of 1A (1.138.9–11: banyan, thirst, sārasas).
+  - The lake is beautiful, not dead (3.296.40–43). He is amazed before he looks down.
+  - They are in armour (3.295.12). Yudhiṣṭhira reasons like a detective and does not lament (3.297.3–9; the lament is App. 31).
+  - Hidden until B24: the deer and the crane have the same eye.
+  - Production: new `P2C05` S22–S28 (4:00) for the old S22–S23; the old S24–S26 are now S29–S31. `P2C05` ≈90:00 – 112:30. Part 2 is 198:15.
+- **Screenplay:** `../03_Screenplays/1B/B23_Sarovar.md` (v1, 24 Dec).
 
 ### Act IV · The hidden year (1:45–2:26)
 

@@ -95,6 +95,7 @@ CE verses in the last column are the later places that speak of the moment.
 | P2C05S16-02 | she whispers into the basket; a tiny fist on the edge of the armour | KUN_A, KRN_A | 5.142–5.143 (she goes to him at the river); 11.27 (she tells her sons) |
 | P2C05S18-01 | noon, a man of gold in the river, before | KRN_N, X_BRAHMIN | 5.142.27–30 (the same river, the same prayer; the gold is gone) |
 | P2C05S20-07 | something golden and wet is put into two old hands | KRN_N, IND_C | 7.155.14–22 (Kṛṣṇa tells Arjuna what that armour would have meant) [check when Part 3 is written] |
+| P2C05S28-05 | four men in gold-edged armour on the sand of a beautiful lake | NAK_Z, SAH_Z, ARJ_Z, BHM_Z | 17.2 (they fall one by one on the great road: Draupadī, Sahadeva, Nakula, Arjuna, Bhīma) [check when Part 3 is written] |
 | P1C06S43-01…08 | Śiśupāla and the discus | SHP_A, KRS_A | 3.15.3; 5.22.25–28; 5.128.47 |
 | P1C06S45-02…08 | the crystal floor; the pool; the laughter | DUR_C, DUR_F, BHM_D | P1C06S47, S49 (used, warped); P1C06S46 |
 
@@ -113,6 +114,7 @@ CE verses in the last column are the later places that speak of the moment.
 | P1C07S10-07 | nobody's: the hair remembers | the Rājasūya bath | DRP_B, the same hair, the same water |
 | P1C07S35-11…19 | Sañjaya and Dhṛtarāṣṭra telling | P1C07S21, S32, S33 | R6: only sound for the blind king; pictures belong to the teller |
 | P2C01S02 | nobody's: the bow falls slack | P1C06S03-07 | the same low angle, turned upside down |
+| P2C05S23-01 | nobody's: the banyan, thirst, sārasas (1.138.9–14 and 3.295.15–3.296.11) | P1C05S01-01 | the same locked frame and lens; another tree; YUD_Z, BHM_Z, ARJ_Z, NAK_Z, SAH_Z and no mother |
 
 ## 4. Stories the CE tells twice
 

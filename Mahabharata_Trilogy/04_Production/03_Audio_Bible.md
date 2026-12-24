@@ -184,7 +184,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C05_B | Cutting the armour | SIL | NO MUSIC during the cut — breath, blade, river | 0:00 |
 | MUS_P2C05_C | Vaikartana | FLOW | THM_KARNA after the cut, brass rising like the sun | 1:30 |
 | MUS_P2C05_D | The deer and the thirst | FLOW | chase into exhaustion | 1:00 |
-| MUS_P2C05_E | The still lake | FLOW | horror drones, no melody | 2:30 |
+| MUS_P2C05_E | The beautiful lake (S24–S28) | FLOW | one long, lovely, motionless chord (glass, tanpura, a distant female hum) that never resolves; it returns a little shorter for each brother; in S28 it opens to its full width and breaks off in the middle when he looks down | 2:00 |
 | MUS_P2C05_F | The questions | FLOW | sparse tanpura under question and answer | 1:30 |
 | MUS_P2C05_G | Dharma revealed | FLOW | THM_DHARMA blossoming | 1:00 |
 | MUS_P2C05_H | The śamī tree | FLOW | dark cremation-ground cue | 1:00 |
@@ -436,6 +436,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | SFX_CHICKS | Four chicks | EL | four tiny chicks chirping in a burning forest | 6s |
 | SFX_BOAR | Giant boar | EL | a huge boar charging through a mountain forest, crashing undergrowth, a deep grunt and squeal | 3s |
 | SFX_CRANE | The crane | EL | a crane's single harsh cry over still water | 2s |
+| SFX_SARUS | The sārasas | EL | a pair of sarus cranes calling together over open water, a loud ringing trumpet duet echoing off trees, then silence | 5s |
 | SFX_TAIL_THUMP | Hanumān's tail | EL | a huge tail slapping the ground like thunder, echo in mountains | 3s |
 | SFX_RAKSHASA_ROAR | Rākṣasa roar | EL | a giant man-eater's roar in a forest, trees shaking | 3s |
 | SFX_BONE_CRACK | Bones breaking | EL | a heavy body being broken, deep bone crack | 2s |

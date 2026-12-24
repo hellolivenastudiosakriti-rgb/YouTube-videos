@@ -1746,6 +1746,9 @@ The CE's fullest telling of Karṇa's birth is here, as a flashback inside Indra
 - A brāhmaṇa's fire-drill, hanging on a tree, catches on a deer's antlers; the deer runs off with it. The brāhmaṇa begs them to bring it back (3.295.8–10). Their arrows do not hit though the deer is near (3.295.13); it vanishes.
 - Lines (CE): Nakula, under a banyan: "Why have we, of all people, come to this?" (3.295.17).
 - ⚠ Not CE: Durvāsas sent by Duryodhana, Kṛṣṇa eating the leaf (App. 30); the deer story told twice (*1358).
+- Lines (CE), exact: the brāhmaṇa: "My fire-drill was hanging on a tree; it caught in the horn of a deer that was rubbing itself" (3.295.8); "bring it back, Pāṇḍavas, so that the fire-offering is not lost" (3.295.10). Nakula: "In this family dharma has never sunk, nor was wealth ever lost through sloth…. For what cause then have we come into this danger, king?" (3.295.17).
+- They set out girt and armed (*sannaddhā dhanvinaḥ sarve*, 3.295.12). Ganguli: CCCIX.
+- Film: B23.1–B23.2.
 
 **VA-33-02 · Each brother's regret; four fall** · `MAIN` · CE 3.296
 - Lines (CE): Bhīma: "The usher dragged Kṛṣṇā into the hall and I did not kill him" (3.296.2). Arjuna: "I bore the sūta's son's bone-piercing words" (3.296.3). Sahadeva: "I did not kill Śakuni when he beat you at dice" (3.296.4).
@@ -1753,12 +1756,18 @@ The CE's fullest telling of Karṇa's birth is here, as a flashback inside Indra
 - Arjuna sees them "as if asleep", says "Show yourself", and shoots at the sound (3.296.27–29); drinks; falls. Bhīma: "yakṣas or rākṣasas"; drinks first; falls.
 - Yudhiṣṭhira comes to the lake, ringed with golden nets as if built by Viśvakarman (3.296.42).
 - ⚠ Not CE: Nakula's own regret (*1360); Arjuna's arrows turning to clouds (*1364).
+- Lines (CE), exact: Yudhiṣṭhira: "Misfortunes have no limit, no sign and no cause; dharma here deals out both, merit and sin" (3.296.1). Bhīma: "The usher then brought Kṛṣṇā into the hall like a servant, and I did not kill him there" (3.296.2). Arjuna: "The sūta's son spoke sharp words that pierce the bones, and I bore them" (3.296.3). Sahadeva: "When Śakuni won you at the dice, I did not kill him there; that is why we have come into this danger" (3.296.4). Nakula: "I see many trees that live by water, and there is the calling of cranes; there is water there, without doubt" (3.296.8). Yudhiṣṭhira: "Go, good one, and quickly bring water" (3.296.9). The yakṣa: "Child, do not do this rash thing; this is mine from before. Son of Mādrī, answer my questions, then drink, and take it away" (3.296.12, 18, 37). Yudhiṣṭhira: "Child Sahadeva, your elder brother is long in coming; bring your own brother, and bring water too" (3.296.15); "Bībhatsu, your two brothers have been gone long; bring the two of them, and bring water too" (3.296.20); "Nakula, Sahadeva, and unconquered Bībhatsu went long ago for water, and they do not come back; bring them, and bring water too" (3.296.32–33). The yakṣa: "Why do you come near the water? You cannot have it by force" (3.296.25). Arjuna: "Stop me where you can be seen! Then, pierced by my arrows, you will not talk like this again" (3.296.27). The yakṣa: "What will you gain by this striking? Answer the questions, then drink; if you drink without answering, you will be no more" (3.296.30). Bhīma: "Today I shall certainly have to fight; first let me drink water" (3.296.35–36).
+- The order (Nakula, Sahadeva, Arjuna, Bhīma, "the fifth") is the order in which he staked them, 2.58.11–29. The CE does not say so. Ganguli: CCCX.
+- Film: B23.2–B23.7.
 
 **VA-33-03 · "I am a yakṣa"** · `MAIN` · CE 3.297.1–25
 - He sees the four like fallen guardians of the world: no wounds, no footprints, faces unchanged — "only Death could fell them" (3.297.4–9).
 - Lines (CE): the voice: "I am a crane that eats moss and fish; I sent your brothers to the dead; you will be the fifth unless you answer" (3.297.11). Yudhiṣṭhira: "Which god are you, who threw down these four mountains?" (3.297.14). "I am a yakṣa" (3.297.18).
 - He sees him: odd-eyed, tall as a palm tree, blazing like fire and sun, on the embankment, roaring like a cloud (3.297.20–21). Lines (CE): Yudhiṣṭhira: "I do not want what is yours; ask" (3.297.24–25).
 - ⚠ Not CE: Yudhiṣṭhira's long lament (App. 31); his worries and "what will I tell Droṇa, Bhīṣma, Vidura, Mother?" (*1369–*1371, *1375–*1377).
+- Lines (CE), exact: Yudhiṣṭhira: "There is no stroke of a weapon on them; there is nobody's footprint here; I think that this is some great being" (3.297.4); "Who else but Time, the Ender, Yama could stand against these best of men, strong as a flood, even one at a time?" (3.297.9). The yakṣa: "I am a crane, an eater of moss and fish; I have led your younger brothers into the power of the dead; prince, you will be the fifth, if you do not answer the questions I ask" (3.297.11).
+- He suspects Duryodhana, the king of Gāndhāra and hidden men (3.297.5–7); not poison, their faces are clear (3.297.8). Ganguli: CCCXI.
+- Film: B23.7 (3.297.1–11); the rest in B24.
 
 **VA-33-04 · The questions** · `MAIN` · CE 3.297.26–64
 - Nineteen CE exchanges, in order (3.297.26–64). Lines (CE), among them: "Heavier than earth? The mother. Higher than the sky? The father. Faster than wind? The mind. More numerous than grass? Worry" (3.297.40–41). "What sleeps with open eyes? A fish" … "the friend of the dying? Giving" … "the highest dharma? Non-cruelty" (3.297.55) … "who is a man? One equal to pleasant and unpleasant, joy and grief" (3.297.62–64).
