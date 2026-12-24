@@ -133,6 +133,7 @@
 | CH_BRIHADASHVA | बृहदश्व | T3 | gentle storyteller-sage; knows the whole heart of dice (3.78.15) | — | 3.49.29 – 3.78.17 | VOX_U22 |
 | CH_LOMASHA | लोमश | T3 | hairy cheerful pilgrim-sage | — | 3.80+ | VOX_U23 |
 | CH_AKRITAVRANA | अकृतव्रण | T3 | a straight-backed old fighter turned ascetic, lean and weathered, no scar anywhere on him (his name means "unwounded") [face: DESIGN], clear far-seeing eyes | — | 3.115.3–3.117.15 (Rāma's "heroic follower", 3.115.3; eyewitness of all his deeds, 3.115.7) | VOX_U72 |
+| CH_SUBAHU_KUNINDA | सुबाहु, कुणिंद-राज | T3 | the lord of the Kuṇindas in the Himavat: a broad, weathered hill king of about fifty with a kind, creased face [face: DESIGN] | — | 3.141.24–29; 3.174.12–15 | — |
 | CH_HANUMAN | हनुमान | T2 | huge old monkey: lightning-tawny fur, broad shoulders, slender waist, short thick neck, red lips, copper-red tongue and mouth, red ears, mobile brows, rounded sharp fangs, face shining like the moon; tail raised like a banner | human face, gada, crown, cartoon | 3.146.59–68; old age 3.147.16 | VOX_49 |
 | CH_JATASURA | जटासुर | T3 | rākṣasa disguised as a brahmin, sly smile | — | 3.154 | — |
 | CH_NAHUSHA | नहुष | T3 | as king freed from the python: radiant old king | — | 3.175–178 | VOX_50 |
@@ -247,7 +248,7 @@
 | YUD_C | CH_YUDHISHTHIRA | Vipra disguise | 21–22 | P1 | full | P1C05 | short beard, matted locks tied up, black deerskin upper wrap, bark-cloth lower garment [CE 1.144.3]; sacred thread [DESIGN] |
 | YUD_D | CH_YUDHISHTHIRA | Dharmarāja (Indraprastha) | 22–41 | P1 | full | P1C05–P1C07 | full neat beard, gold diadem, white wild-silk garments with a gold border, a string of pearls, calm hands |
 | YUD_E | CH_YUDHISHTHIRA | Vanavāsī | 41–53 | P2 | full | P2C01–P2C05 | beard left to grow, matted hair tied up, black deerskin and bark, no jewellery |
-| YUD_P | CH_YUDHISHTHIRA | Tīrthayātrī (the armed pilgrim) | 43–47 | P2 | full | P2C03 | beard left to grow, matted hair tied up; bark cloth and black deerskin, and over them a plain close-fitting scale cuirass; a sword at the belt, a full quiver and a bow on the back [CE 3.91.26–28]; no jewellery |
+| YUD_P | CH_YUDHISHTHIRA | Tīrthayātrī (the armed pilgrim) | 43–47 | P2 | full | P2C03 | beard left to grow, matted hair tied up; bark cloth and black deerskin, and over them a plain close-fitting scale cuirass; finger-guards of lizard hide [CE 3.143.1], a sword at the belt, a full quiver and a bow on the back [CE 3.91.26–28]; no jewellery |
 | YUD_F | CH_YUDHISHTHIRA | Kaṅka | 53–54 | P2 | full | P2C05–P2C06 | brahmin dice-companion: hair in a brahmin's knot, white cotton lower garment and upper cloth, sacred thread, golden beryl-like dice wrapped in cloth under his arm |
 | YUD_G | CH_YUDHISHTHIRA | Rāja (Upaplavya / Hastinapura) | 54–72 | P2,P3 | full | P2C06–P2C07, P3C09–P3C10 | grey-flecked beard, gold diadem, white silk with a gold border |
 | YUD_H | CH_YUDHISHTHIRA | War | ~55 | P2,P3 | full | P2C08, P3C01–P3C08 | grey-flecked beard, bronze-scaled armour, spear, gold diadem |
@@ -262,7 +263,7 @@
 | BHM_C | CH_BHIMA | Vipra disguise | 20–21 | P1 | full | P1C05 | huge, beard, matted locks tied up, black deerskin, bark-cloth lower garment [CE 1.144.3]; sacred thread, a tree-branch staff [DESIGN] |
 | BHM_D | CH_BHIMA | Rājakumāra | 21–40 | P1 | full | P1C05–P1C07 | thick curly beard, hair tied back with a red band, red-and-white cotton, gold armlets on huge arms |
 | BHM_E | CH_BHIMA | Vanavāsī | 40–52 | P2 | full | P2C01–P2C05 | wild beard and long matted hair, black deerskin and bark |
-| BHM_P | CH_BHIMA | Tīrthayātrī (the armed pilgrim) | 42–46 | P2 | full | P2C03 | wild beard and long matted hair; black deerskin and bark, and over them a huge plain scale cuirass; a sword at the belt, a full quiver and a bow on the back [CE 3.91.26–28] |
+| BHM_P | CH_BHIMA | Tīrthayātrī (the armed pilgrim) | 42–46 | P2 | full | P2C03 | wild beard and long matted hair; black deerskin and bark, and over them a huge plain scale cuirass; finger-guards of lizard hide [CE 3.143.1], a sword at the belt, a full quiver and a bow on the back [CE 3.91.26–28] |
 | BHM_F | CH_BHIMA | Ballava (cook) | 52–53 | P2 | full | P2C05–P2C06 | palace cook: very dark clothes, soot on the forearms, hair tied in a rag, a ladle and a spatula in hand and a bare black sword without a scratch (4.7.1–2) |
 | BHM_G | CH_BHIMA | Rāja | 53–71 | P2,P3 | full | P2C06–P2C07, P3C09–P3C10 | beard, red-and-gold silk, gold armlets |
 | BHM_H | CH_BHIMA | War | ~54 | P2,P3 | full | P2C08, P3C01–P3C02, P3C04–P3C08 | beard, bronze-scaled armour on a colossal frame, iron mace, lion banner |
@@ -279,7 +280,7 @@
 | NAK_C | CH_NAKULA | Vipra disguise | 18–19 | P1 | full | P1C05 | light beard, matted locks tied up, black deerskin, bark-cloth lower garment [CE 1.144.3]; sacred thread [DESIGN] |
 | NAK_D | CH_NAKULA | Rājakumāra | 19–38 | P1 | full | P1C05–P1C07 | elegant trimmed beard, blue-and-white silk, gold ornaments |
 | NAK_E | CH_NAKULA | Vanavāsī | 38–50 | P2 | full | P2C01–P2C05 | bark and deerskin, hair tied up, beard |
-| NAK_P | CH_NAKULA | Tīrthayātrī (the armed pilgrim) | 40–44 | P2 | full | P2C03 | beard, hair tied up; bark and deerskin, and over them a plain light scale cuirass; a sword at the belt, a full quiver and a bow on the back [CE 3.91.26–28] |
+| NAK_P | CH_NAKULA | Tīrthayātrī (the armed pilgrim) | 40–44 | P2 | full | P2C03 | beard, hair tied up; bark and deerskin, and over them a plain light scale cuirass; finger-guards of lizard hide [CE 3.143.1], a sword at the belt, a full quiver and a bow on the back [CE 3.91.26–28] |
 | NAK_F | CH_NAKULA | Granthika (horse-master) | 50–51 | P2 | full | P2C05 | stable-master's leather apron and cotton wrap, horse-whip, hair tied in a cloth |
 | NAK_G | CH_NAKULA | Rāja | 51–69 | P2,P3 | full | P2C06–P2C07, P3C09–P3C10 | blue-and-gold silk, trimmed beard |
 | NAK_H | CH_NAKULA | War | ~52 | P2,P3 | full | P2C08, P3C01–P3C02, P3C07–P3C08 | bronze armour, sword and shield, bow |
@@ -294,7 +295,7 @@
 | SAH_C | CH_SAHADEVA | Vipra disguise | 18–19 | P1 | full | P1C05 | light beard, matted locks tied up, black deerskin, bark-cloth lower garment [CE 1.144.3]; sacred thread [DESIGN] |
 | SAH_D | CH_SAHADEVA | Rājakumāra | 19–38 | P1 | full | P1C05–P1C07 | close-cropped beard, white-and-ochre silk, a single gold earring |
 | SAH_E | CH_SAHADEVA | Vanavāsī | 38–50 | P2 | full | P2C01–P2C05 | bark and deerskin, tight knot, beard |
-| SAH_P | CH_SAHADEVA | Tīrthayātrī (the armed pilgrim) | 40–44 | P2 | full | P2C03 | beard, tight knot; bark and deerskin, and over them a plain light scale cuirass; a sword at the belt, a full quiver and a bow on the back [CE 3.91.26–28] |
+| SAH_P | CH_SAHADEVA | Tīrthayātrī (the armed pilgrim) | 40–44 | P2 | full | P2C03 | beard, tight knot; bark and deerskin, and over them a plain light scale cuirass; finger-guards of lizard hide [CE 3.143.1], a sword at the belt, a full quiver and a bow on the back [CE 3.91.26–28] |
 | SAH_F | CH_SAHADEVA | Tantipāla (cowherd) | 50–51 | P2 | full | P2C05 | cowherd's coarse wrap, staff, rope coil on the shoulder |
 | SAH_G | CH_SAHADEVA | Rāja | 51–69 | P2,P3 | full | P2C06–P2C07, P3C09–P3C10 | white-and-ochre silk, close beard |
 | SAH_H | CH_SAHADEVA | War | ~52 | P2,P3 | full | P2C08, P3C01–P3C02, P3C07–P3C08 | bronze armour, sword, bow |
@@ -488,6 +489,7 @@
 | BRH_A | CH_BRIHADASHVA | — | ~70 | P2 | single | P2C03 | bark cloth |
 | LMS_A | CH_LOMASHA | — | ~70 | P2 | single | P2C03 | bark cloth, hairy arms, staff |
 | AKR_A | CH_AKRITAVRANA | — | ~70 | P2 | single | P2C03 | black deerskin and bark, matted white hair, a single iron-tipped staff [DESIGN] |
+| SBK_A | CH_SUBAHU_KUNINDA | — | ~50 | P2 | single | P2C03 | thick undyed wool with red bands, a fur-edged cloak, heavy silver and turquoise, a plain gold band on the brow [DESIGN] |
 | HAN_A | CH_HANUMAN | Vṛddha vānara | ancient | P2 | full | P2C03 | lying on a broad stone slab in a banana grove, very old, grey-tawny fur, tail across the path |
 | JTS_A | CH_JATASURA | — | ageless | P2 | single | P2C03 | brahmin's garb over a rākṣasa body |
 | NAH_A | CH_NAHUSHA | Freed king | ageless | P2 | single | P2C04 | radiant old king in white |
@@ -583,6 +585,7 @@
 | X_CHARIOT_WARRIOR | Generic mahārathas | P1 | armoured chariot archers with banners |
 | X_YADAVA | Dvārakā folk | P1,P2,P3 | Yādava men and women in bright coastal silks |
 | X_SOLDIER_VRISHNI | Vṛṣṇi army | P2 | foot soldiers and chariot-men of Dvārakā in blue-and-yellow cloth, leather and bronze, spears and bows [DESIGN: colours] |
+| X_KUNINDA | Hill people of the Himavat | P2 | Kirātas, Taṅgaṇas and Kuṇindas of Subāhu's country (3.141.25): undyed wool and hides, silver and turquoise, mountain horses and elephants [DESIGN: dress] |
 | X_GANDHARVA_WARRIOR | Gandharva host | P2 | beautiful warriors in silver armour and pale silks |
 | X_RAKSHASA | Rākṣasa host | P1,P2 | huge rākṣasas, bald or wild-haired, hide and iron |
 | X_NAGA | Nāga court | P2,P3 | Nāga men and women with a faint scaled sheen, pearl ornaments |

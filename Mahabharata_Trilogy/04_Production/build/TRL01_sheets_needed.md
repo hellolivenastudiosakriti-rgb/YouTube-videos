@@ -316,7 +316,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 ### `LOC_GANDHAMADANA` — location plate
 Trailer: TRL01S04-03
 ```text
-Himalayan passes in storm, alpine meadows, a banana grove with a broad stone slab, Kubera's lotus lake
+the sill of the Himavat where the Gaṅgā shines in seven streams and a fire always burns; a ridge path; lakes, rivers and thick-shaded trees on the heights, always in flower and fruit; the passes in storm; alpine meadows; a banana grove with a broad stone slab; Kubera's lotus lake
 ```
 
 ### `DRP_F` — द्रौपदी (कृष्णा, याज्ञसेनी) · Udyoga · ~50

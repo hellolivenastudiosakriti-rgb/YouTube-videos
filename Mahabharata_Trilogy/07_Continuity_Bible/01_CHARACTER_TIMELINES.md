@@ -36,7 +36,7 @@ Where the CE is silent, the detail is [DESIGN]. It is still locked.
 | YUD_T | 2.61.39 – 2.65.11 | 41 | ~41 | full neat beard, a plain knot | only the lower garment | an upper garment, any ornament | All five throw off their upper garments (2.61.39) |
 | YUD_R | 2.68.1 – 2.72.36 ; 3.1.1 – 3.4.10 | 41 | ~41 | the same neat beard as in the hall | ruru deerskin as an upper garment (2.68.1), plain white lower cloth | bark, a long beard, any gold | The day they go out, to the sunrise at the river |
 | YUD_E | 3.5.1 – 3.91.24 ; 3.118.1 – 3.120.28 ; 3.146.1 – 4.5.31 | 41 to 53 | 41–53 | long beard, matted hair (3.11.12) | black deerskin and bark | crown, pearls, any gold | The forest |
-| YUD_P | 3.91.25 – 3.117.18 ; 3.120.29 – 3.145.43 | 43 to 47 | 43–47 | long beard, matted hair | bark and black deerskin under a plain scale cuirass; sword, full quiver, bow (3.91.26–28) | crown, any gold | The pilgrimage: ascetics in armour. At Prabhāsa the armour is off (3.118–3.120, YUD_E). The end of the window is settled with B12 |
+| YUD_P | 3.91.25 – 3.117.18 ; 3.120.29 – 3.145.43 | 43 to 47 | 43–47 | long beard, matted hair | bark and black deerskin under a plain scale cuirass; sword, full quiver, bow (3.91.26–28) | crown, any gold | The pilgrimage: ascetics in armour. At Prabhāsa the armour is off (3.118–3.120, YUD_E). Worn to Badarī: strung bows, quivers, finger-guards of lizard hide, swords (3.142.26; 3.143.1). There it is laid by (B13 on: YUD_E) |
 | YUD_F | 4.6.1 – 4.64.37 | 53 to 54 | 53–54 | a brāhmaṇa's hair-knot | white cotton; golden, beryl-like dice wrapped in cloth under the arm (4.6.1) | weapons, crown | Kaṅka. After 4.63.44 his nose is bruised |
 | YUD_G | 4.65.1 – 5 ; 12 – 15 | 54 to 72 | 54–72 | grey-flecked beard, greying more each year | gold diadem, white silk | | He takes the king's seat (4.65); later he rules |
 | YUD_H | 5.150 – 11 | 55 | ~55 | grey-flecked beard | bronze-scaled armour, spear, gold diadem | | The war |
@@ -387,6 +387,7 @@ These people have one look, or two far apart. The window is what matters.
 | BRH_A | 3.49 – 3.78 | — | 70 | |
 | LMS_A | 3.45.9 – 3.173 | — | 70 | |
 | AKR_A | 3.115.3 – 3.117.18 | — | 70 | Rāma Jāmadagnya's follower on Mahendra (3.115.3–7) |
+| SBK_A | 3.141.24 – 3.141.29 ; 3.174.12 – 3.174.15 | — | 50 | King of the Kuṇindas; keeps the chariots and servants while they climb. The same dress when they come back (B17) |
 | HAN_A | 3.146 – 3.150 | — | ancient | |
 | JTS_A | 3.154 – 3.154.61 | — | ageless | |
 | NAH_A | 3.175 – 3.178 | — | ageless | |

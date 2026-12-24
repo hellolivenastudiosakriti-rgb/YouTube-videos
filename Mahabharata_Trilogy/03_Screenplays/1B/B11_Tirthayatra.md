@@ -456,7 +456,7 @@ Every spoken line, with its verse. The Sanskrit is quoted only as a pāda for fi
 | *0580–*0581 | "Taking leave of Rāma"; the Kāverī | Star passages |
 | *0582–*0589 | Small additions to Balarāma and Sātyaki | Star passages |
 | *0590–*0643 | Additions from the Payoṣṇī to the hawk and the dove; "to give up a refugee is like killing a brāhmaṇa" | Star passages |
-| *0644–*0673 | Additions to Uśīnara, Aṣṭāvakra and Yavakrīta (the river that straightens his eight bends, *0662; the Saura Veda, *0673) | Star passages |
+| *0644–*0674 | Additions to Uśīnara, Aṣṭāvakra and Yavakrīta (the river that straightens his eight bends, *0662; the Saura Veda, *0673) | Star passages |
 | Ganguli CXX | Kṛṣṇa "with his dice" in battle | The CE: *cakrāyudha*, "whose weapon is the discus" (3.120.16) |
 | Old production `P2C03` S16 | L01 "अर्जुन इंद्रलोक में कुशल है, राजन्…"; L02 "यहाँ अगस्त्य ने समुद्र पी लिया था…" | Paraphrases, not verses. Now 20 lines, each a CE verse |
 

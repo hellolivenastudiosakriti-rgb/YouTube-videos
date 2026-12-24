@@ -828,35 +828,51 @@ The whole tale is `EXT`.
 
 **VA-13-01 · Lomaśa's warning: "Guard Kṛṣṇā"** · `MAIN` (short) · CE 3.140
 - Lines (CE): Lomaśa: "We will enter the White Mountain and Mandara, where Maṇicara and Kubera live; 88,000 Gandharvas and four times as many Kiṃpuruṣas and Yakṣas serve Maṇibhadra; Kubera's ministers and rākṣasas guard it." He prays to the Gaṅgā for Yudhiṣṭhira.
-- Lines (CE): Yudhiṣṭhira: "Lomaśa's alarm is unprecedented. Guard Kṛṣṇā; keep yourselves pure." To Bhīma: "With Arjuna away, it is you Kṛṣṇā turns to in trouble" (3.140.16). He smells the twins' heads and says, in tears, "Do not fear."
+- Lines (CE): Yudhiṣṭhira: "Lomaśa's alarm is unprecedented. Guard Kṛṣṇā; keep yourselves pure." To Bhīma: "Without Arjuna, when he is not near, in hardships it is you who stand by Kṛṣṇā" (3.140.16; the verb is Bhīma's, *tvam eva kr̥ṣṇāṁ bhajase*). He smells the twins' heads and says, in tears, "Do not fear."
+- Lines (CE), exact: Lomaśa to the river: "On the peak of Indra's golden mountain I hear your roar, goddess Gaṅgā; fair one, guard this king, honoured by all the Ajamīḍhas, from these mountains" (3.140.14).
+- ⚠ Not CE: *0675–*0678.
+- Film: B12.1.
 
 **VA-13-02 · "I will carry Pāñcālī"; "I will go"** · `MAIN` · CE 3.141
 - Yudhiṣṭhira proposes that Bhīma turn back with Sahadeva, Dhaumya, the cooks, servants and weaker brāhmaṇas and guard Draupadī at Gaṅgādvāra.
 - Lines (CE): Bhīma: "She goes on only to see Śvetavāhana. I will not leave you on this rākṣasa-infested mountain. I will carry Pāñcālī where she cannot walk, and the twins too."
 - Lines (CE): Draupadī, smiling: "I will go; do not worry about me" (3.141.21). Lomaśa: "Together we will see Śvetavāhana."
 - At the kingdom of Subāhu of the Kuṇindas they leave Indrasena, the cooks, stewards and Draupadī's things, and go on on foot (3.141.24–30).
+- Lines (CE), exact: Yudhiṣṭhira: "Look at it with thought: how will Kṛṣṇā go?" (3.141.3). Bhīma: "The princess is worn with weariness and grief, and still this good lady walks on, for the wish to see the one with white horses" (3.141.8); "wherever Pāñcālī cannot walk, I will carry her" (3.141.16).
+- The chariots and servants are left with Subāhu and taken back on the way down (3.174.12–15).
+- Film: B12.2.
 
 **VA-13-03 · "Five years without Dhanaṃjaya"** · `MAIN` · CE 3.142
-- Lines (CE): Yudhiṣṭhira: "For five years I have not seen Dhanaṃjaya; that burns me like fire in cotton" (3.142.3–7). Refrain: "I do not see him, so I burn, Vṛkodara." Arjuna — "dark, curly-haired, lion-gaited… forgiving to the meanest, poison to the crooked, even if it were Indra… protector even of a fallen enemy… through his might I had the jewels and the hall that Suyodhana now holds" (3.142.8–21).
+- That they call each other weak and still go on, and that Dhanaṃjaya is not beside him, burns his limbs as fire burns a heap of cotton (3.142.3). Refrain: "by this I burn, Vṛkodara" (3.142.5, 7, 8, 9). Arjuna — "dark, curly-haired, lion-gaited… forgiving to the meanest, poison to the crooked, even if it were Indra… protector even of a fallen enemy… through his might I had the jewels and the hall that Suyodhana now holds" (3.142.8–21).
 - Lines (CE): "The impure meet flies, tigers and snakes; the restrained do not."
-- ⚠ Not CE: App. 16.
+- ⚠ Not CE: App. 16 (the bones of Naraka; the Boar).
+- Lines (CE), exact: "For five years I have not seen that hero true to his word, Dhanaṃjaya, Bībhatsu; by this I burn, Vṛkodara. That dark Guḍākeśa with the lion's stride… I do not see; by this I burn, Vṛkodara" (3.142.7–8).
+- Film: B12.3.
 
 **VA-13-04 · The storm** · `MAIN` · CE 3.143
 - Armed and gloved, they enter Gandhamādana. A wind and dust-storm blots out sky and earth; they cannot see or hear one another.
 - Bhīma takes his bow, holds Kṛṣṇā and stands against a tree. Yudhiṣṭhira and Dhaumya hide in the wood. Sahadeva carries the sacred fires to the mountain. Nakula, Lomaśa and the brāhmaṇas shelter behind trees.
 - Rain with stones; foaming torrents uprooting trees. When it clears they regroup.
+- Narration (CE): "'Is the sky falling on the earth? Are the mountains splitting?' So they all thought, bewildered by the wind" (3.143.11).
+- ⚠ Not CE: thunder and lightning in this storm (*0682).
+- Film: B12.4.
 
 **VA-13-05 · Draupadī falls; Nakula catches her** · `MAIN` · CE 3.144
 - Draupadī, unused to walking, exhausted and battered by wind and rain, faints; trying to hold herself up by her thighs she falls, trembling like a plantain. Nakula catches her (3.144.1–5).
 - Lines (CE): Yudhiṣṭhira, with her on his lap: "What have I done, a fool for dice! Her father gave her thinking she would be happy with the Pāṇḍavas; by my sins she lies on the ground" (3.144.9–14).
 - Dhaumya and the brāhmaṇas recite rākṣasa-dispelling mantras; she revives. The twins rub her red-soled feet with bow-calloused hands (3.144.20).
-- Lines (CE): Bhīma: "I will carry you all; or Ghaṭotkaca will." At Yudhiṣṭhira's word Bhīma thinks of his son; Ghaṭotkaca appears: "Command me." Bhīma embraces him.
+- Bhīma will carry them himself (3.144.23), or his son will. At Yudhiṣṭhira's word Bhīma thinks of his son; Ghaṭotkaca appears: "Command me." Bhīma embraces him.
+- Lines (CE): Nakula: "King, this dark-eyed daughter of the Pāñcāla king, worn out, has fallen on the earth; look to her" (3.144.6). Bhīma: "Or else that son of mine, who goes through the sky, my like in strength, Ghaṭotkaca, will carry us all at your word" (3.144.24). Ghaṭotkaca: "You remembered me, and at once I have come, eager to serve; command" (3.144.27).
+- Film: B12.5–B12.6.
 
 **VA-13-06 · Ghaṭotkaca carries his mother to Badarī** · `MAIN` · CE 3.145
-- Lines (CE): Bhīma: "Your mother is exhausted; carry her on your shoulders, flying low so as not to hurt her." Ghaṭotkaca: "I alone could carry all of them."
+- Lines (CE): Bhīma: "Your unconquered mother is worn out; set her on your shoulder and go in our midst through the air, with a low flight, so that you do not hurt her" (3.145.4–5). Ghaṭotkaca: "I alone am enough to carry them; how much more today, when I have companions" (3.145.6).
 - He carries Kṛṣṇā; other rākṣasas carry the Pāṇḍavas and brāhmaṇas; Lomaśa flies by the Siddhas' path "like a second sun".
 - Over Mleccha lands and the Uttara Kurus, they see Kailāsa and alight at the Nara-Nārāyaṇa hermitage by the great jujube tree — no hunger, thirst or cold. The brothers "delight in watching Kṛṣṇā's varied play" (3.145.43).
-- Film: a top visual sequence (the flight through the sky).
+- Note: a top visual sequence (the flight through the sky).
+- Narration (CE): "That holy hermitage was without darkness, untouched by the sun's rays, free from hunger, thirst, cold and heat; it took grief away" (3.145.24).
+- ⚠ Not CE: "hundreds of other heroes will carry you all" (*0684); "slowly, slowly I will go" (*0685).
+- Film: B12.6–B12.7.
 
 ---
 

@@ -18,7 +18,7 @@ What this file is for: an actor must know, in every scene, what the character ha
 | Droṇa | he will try that no archer in the world is Arjuna's equal (1.123.6) | A12 | Ekalavya's thumb (1.123.35) | the price of the promise |
 | Karṇa | friendship "without end" with Duryodhana (1.126.38–39) | A13, P1C04S06 | he keeps it when Kṛṣṇa offers him the earth (5.139.16–22) | water still running down his face |
 | Drupada | does not sleep over it: a son to kill Droṇa (1.128.16–17; 1.155) | A14, A19 | Droṇa's head (Parva 7) | the flames parting (P1C05S14 05) |
-| Ghaṭotkaca | "I will come when there is work" (1.143.37) | A17 | 3.145; 7.154 | the same bow of the head |
+| Ghaṭotkaca | "I will come when there is work" (1.143.37) | A17, P1C05 | 3.144.25–27 (B12, `P2C03S29`); 7.154 | the same bow of the head |
 | the five | whoever enters while a brother sits with her goes to the forest for twelve years (1.204) | A23, P1C05S50 | 1.205 | the closed armoury door |
 | Yudhiṣṭhira | challenged, he does not turn back (2.52.16; 2.53.13) | A31, A32 | 2.67.4: he turns the chariot round | the same words, tired |
 | Bhīma | tear open Duḥśāsana's breast and drink his blood (2.61.44–46; 2.68.21, 29) | A33, A35 | 8.61.5–8; he tells Gāndhārī it did not pass his teeth (11.14.15) | hand grinding on hand (2.61.43) |

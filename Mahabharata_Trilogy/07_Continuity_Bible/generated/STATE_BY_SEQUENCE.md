@@ -1201,3 +1201,22 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 - `LOC_SAMANTAPANCHAKA`: the gate of Kurukṣetra, years before the war
 - `LOC_TIRTHA_MAP`: the road as a map, inlay
 - `LOC_VAITARANI_ALTAR`: the river and the earth-altar
+
+## B12 · Gandhamādana · year 47
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| DRP_D | Draupadi · Vanavāsinī | ~43 |
+| YUD_P | Yudhishthira · Tīrthayātrī (the armed pilgrim) | ~47 |
+| BHM_P | Bhima · Tīrthayātrī (the armed pilgrim) | ~46 |
+| NAK_P | Nakula · Tīrthayātrī (the armed pilgrim) | ~44 |
+| SAH_P | Sahadeva · Tīrthayātrī (the armed pilgrim) | ~44 |
+| DHM_A | Dhaumya · — | looks 50–60 (truly 50–85) |
+| GHT_A | Ghatotkacha · Born of Hiḍimbā | ageless |
+| LMS_A | Lomasha · — | 70 |
+| SBK_A | Subahu Kuninda · — | 50 |
+| IDS_A | Indrasena · — | ~35 |
+
+**Places:**
+- `LOC_BADARI`: Nara and Nārāyaṇa's hermitage
+- `LOC_GANDHAMADANA`: passed by Pāṇḍu; the Pāṇḍavas' climb

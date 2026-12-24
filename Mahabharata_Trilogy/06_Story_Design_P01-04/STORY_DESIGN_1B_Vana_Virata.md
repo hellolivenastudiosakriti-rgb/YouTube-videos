@@ -431,10 +431,18 @@ How to read a note:
 - **Screenplay:** `../03_Screenplays/1B/B11_Tirthayatra.md` (v1, 24 Dec).
 
 **B12 · Gandhamādana: the storm; Ghaṭotkaca (0:45–0:49)**
-- **HOOK@45:** Lomaśa's warning (3.140). Yudhiṣṭhira: "Guard Kṛṣṇā… With Arjuna away, it is you Kṛṣṇā turns to in trouble" (3.140.16). Bhīma: "I will carry Pāñcālī." Draupadī, smiling: "I will go; do not worry about me" (3.141.21). Yudhiṣṭhira: "For five years I have not seen Dhanaṃjaya; that burns me like fire in cotton" (3.142.3–7).
+- **HOOK@45:** Lomaśa's warning (3.140). Yudhiṣṭhira: "Guard Kṛṣṇā… without Arjuna, in hardships it is you who stand by Kṛṣṇā" (3.140.16). Bhīma: "I will carry Pāñcālī." Draupadī, smiling: "I will go; do not worry about me" (3.141.21). Yudhiṣṭhira: "For five years I have not seen that hero… by this I burn, Vṛkodara" (3.142.7–8).
 - **SET@46 · The storm:** dust blots out sky and earth; Bhīma holds Kṛṣṇā against a tree; rain with stones (3.143).
 - **QUIET@47:** Draupadī falls and Nakula catches her (3.144.1–5). Yudhiṣṭhira, with her on his lap: "What have I done, a fool for dice!" (3.144.9–14). The twins rub her red-soled feet with bow-calloused hands (3.144.20).
 - **SET@48 · The flight:** Bhīma thinks of his son. Ghaṭotkaca: "Command me." Bhīma: "Your mother is exhausted; carry her… flying low" (3.145). Lomaśa flies "like a second sun"; Kailāsa; they alight at Badarī.
+- **Notes from the screenplay (24 Dec):**
+  - Seven scenes, 4:00, 15 spoken lines, 67 pādas checked. Speech 64%.
+  - 3.140.16 was turned round in our card: the verb is Bhīma's. It is the thread of Bhīma and Draupadī through B13, B14 and B28–B30.
+  - The storm has no thunder and no lightning (*0682 is a star passage): dust, dark, stones, water, and eight seconds of total silence for the narrator's question (3.143.11).
+  - Ghaṭotkaca's promise in A17 (1.143.37) is paid with the same bow of the head.
+  - Chariots, servants and Draupadī's goods stay with Subāhu of the Kuṇindas (3.141.28–29) until B17 (3.174.12–15).
+  - Production: `P2C03` S24 (2:15) becomes S24–S30 (4:00); old S25–S28 are now S31–S34; the trailer's Hanumān shot is `P2C03S33-02`. `P2C03` ≈30:45 – 57:00. Part 2 is 185:50.
+- **Screenplay:** `../03_Screenplays/1B/B12_Gandhamadana.md` (v1, 24 Dec).
 
 **B13 · Hanumān (0:49–0:54)**
 - **QUIET@49:** Badarī: no hunger, thirst or cold; "Kṛṣṇā's varied play" (3.145.43). A thousand-petalled saugandhika lotus comes on the north-east wind. Draupadī: "if I am dear to you, bring many more" (3.146.8–11).

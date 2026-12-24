@@ -59,13 +59,14 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | the ruru deerskins | 2.68.1; 2.70.11 | the five | the same five skins for the first months of the forest |
 | Dhaumya's kuśa | 2.71.21 | Dhaumya | pointed to the south-west |
 
-## 3. Things of Film 1B (up to B11, and the known ones after it)
+## 3. Things of Film 1B (up to B12, and the known ones after it)
 
 | PROP | FROM – TO | WHO HOLDS IT | LOCKED LOOK |
 |---|---|---|---|
 | the food that does not end | 3.4.1–3 | the Sun's word | **no vessel**: the CE has a boon, not a pot. Show an ordinary cooking fire and a pot of theirs |
 | the pilgrims' armour, swords, quivers | 3.91.26–28 | the four brothers | over bark and deerskin; taken off for the twelve days at Prabhāsa (3.118.17–19), on again after |
 | the fourteen chariots | 3.91.27 | Indrasena and the servants | plain travelling cars, no banners [DESIGN]; left with Subāhu, king of the Kuṇindas, before the climb (3.141.26–29, B12), and taken back on the way down (3.174.12–15) |
+| the agnihotra fires | 3.143.14 | Sahadeva, in the storm | a small covered coal-pot held against his body; it never goes out |
 | the five men's weapons in the śamī | 4.5; 4.38 | Nakula ties them | `02` §1–4 |
 | the corpse on the branch | 4.5.27 | — | wrapped; they say: our mother, a hundred and eighty years old (4.5.28) |
 | the fire-sticks and the deer | 3.295 | a brāhmaṇa; a deer | two sticks tied with grass |
