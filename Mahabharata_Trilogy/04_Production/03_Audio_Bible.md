@@ -189,6 +189,8 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C05_G | Dharma revealed | FLOW | THM_DHARMA blossoming | 1:00 |
 | MUS_P2C05_H | The śamī tree | FLOW | dark cremation-ground cue | 1:00 |
 | MUS_P2C05_I | Disguises | FLOW | playful-tense montage | 1:30 |
+| MUS_P2C05_J | The Rāma shadow play (S02–S07) | FLOW | the leather-puppet band: small drum, one reed, a plucked string, always walking; war drums in S06 that stop when the five lights go out; silence from Rāma's first word to Sītā until Vāyu's wind | 3:06 |
+| MUS_P2C05_K | Sāvitrī walks behind Death (S09) | FLOW | a few cold plucked notes and a walking step; at each boon one more string joins; it stops before "जीवित हो" | 0:40 |
 | MUS_P2C06_A | Kīcaka's desire | FLOW | heavy sensual threat | 1:00 |
 | MUS_P2C06_B | The kick in court | SIL | NO MUSIC | 0:00 |
 | MUS_P2C06_C | The kitchen at night | FLOW | THM_DRAUPADI sarangi, intimate | 2:00 |
@@ -649,6 +651,13 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | VOX_U84 | Koṭikāśya | a smooth young courtier's tenor, pleased with its own words (3.249) | Natural · 0.9 · 0.35 |
 | VOX_U85 | The nurse's daughter, Draupadī's maid | a young woman's voice raw from crying, fast and clear (3.253.15–16) | Natural · 0.9 · 0.3 |
 | VOX_U86 | Indrasena | a warm, rough charioteer's voice, out of breath (3.253.11–14) | Natural · 0.85 · 0.35 |
+| VOX_U87 | Rāma (puppet inlay); also Mārīca, who cries out in Rāma's own voice | a deep young king's voice, tired, very controlled (3.275.10–13); for Mārīca the same voice, breaking (3.262.22) | Natural · 0.9 · 0.25 |
+| VOX_U88 | Sītā (puppet inlay) | a clear, level woman's voice that never pleads (3.262.36; 3.265.20–25; 3.275.22–24) | Natural · 0.9 · 0.3 |
+| VOX_U89 | Rāvaṇa (puppet inlay) | huge, sweet and proud; "मेरी पत्नी बन जाओ" (3.262.34) on exactly the tune of Jayadratha's (3.251.18) | Creative · 0.85 · 0.4 |
+| VOX_U90 | Jaṭāyu (puppet inlay) | an old, cracked, enormous voice (3.263.3) | Natural · 0.85 · 0.35 |
+| VOX_U91 | The Ocean (puppet inlay) | deep, courteous, with surf under it (3.267.35–42) | Natural · 0.85 · 0.25 |
+| VOX_U92 | Vibhīṣaṇa (puppet inlay) | a quick, sure, modest voice (3.273.8–11; 3.274.16) | Natural · 0.9 · 0.3 |
+| VOX_U93 | Sāvitrī (puppet inlay) | a young princess's voice, even and exact; warmth only in her last line (3.278.26; 3.281.53) | Natural · 0.9 · 0.3 |
 | VOX_CROWD | Crowd lines ("धिक्!", "भीष्म!", "अर्जुन!") | build from 12 different utility voices, each line generated 3× with slight variation, layered and panned | — |
 
 ---

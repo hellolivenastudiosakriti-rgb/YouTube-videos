@@ -89,6 +89,8 @@ CE verses in the last column are the later places that speak of the moment.
 | P2C04S56-05, 07 | "remember Duḥśalā"; "he must be killed" | YUD_Z, DRP_M | 11.22.12–13 (Gāndhārī: "then they let him go for Duḥśalā's sake; why not today?"); 7.121 |
 | P2C04S58-01, 03 | the fist in the hair; the curls falling | BHM_Z, JYD_C | 5.162.31 (Bhīṣma: he will fight remembering this); 7.41.11; 3.257.7 |
 | P2C04S60-01, 03, 05 | the offering taken by a hand from the dark; half a face; the smile | JYD_D, SHV_B | 7.41.11–17 (there as a dream, 7.41.13); 7.42.17–19; 5.162.32 |
+| P2C05S07-04 | five men by one lamp who do not look at one another, and her open eyes | DRP_D, YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E | 4.20.9–10 (Bhīma to her in the kitchen at night: "if you have heard of Janaka's daughter, Vaidehī") |
+| P2C05S10-01, 03 | the old man: "she will carry you all across"; the blade of grass by the lamp | MRK_A, DRP_D | 12.1–12.18 (she speaks Yudhiṣṭhira back to his kingdom) [check when Part 3 is written] |
 | P1C06S43-01…08 | Śiśupāla and the discus | SHP_A, KRS_A | 3.15.3; 5.22.25–28; 5.128.47 |
 | P1C06S45-02…08 | the crystal floor; the pool; the laughter | DUR_C, DUR_F, BHM_D | P1C06S47, S49 (used, warped); P1C06S46 |
 

@@ -1,6 +1,6 @@
 # AD BREAKS — AUTO-GENERATED from `05_Scene_Index_GENERATED.md` (`tools/ad_breaks.py`)
 
-**58 breaks in 25 chapters.** Placed by rule; the Brain strengthens any weak hook in the script pass.
+**59 breaks in 25 chapters.** Placed by rule; the Brain strengthens any weak hook in the script pass.
 
 **YouTube facts (checked 5 Dec 2026):**
 - Mid-rolls are possible only on monetized videos of 8 minutes or more. Every chapter qualifies (17:30–32:15).
@@ -98,11 +98,12 @@
 | 2 | 13:58 | P2C04S30 EXT. THE HUTS — "THE GANDHARVAS HAVE DONE OUR WORK" | Bhīma sahi keh rahe hain. Isiliye jawaab mushkil hai. | P2C04S31 EXT. THE ALTAR — ONE EQUAL TO THREE |
 | 3 | 20:39 | P2C04S45 EXT. KĀMYAKA — LIGHTNING IN A DARK CLOUD | Sabke haath jud jaate hain. Ek ke haath sabse pehle khulte hain. | P2C04S46 EXT. KĀMYAKA — "WHO ARE YOU?" |
 
-## P2C05 · कवच और यक्ष (17:30) — 1 break
+## P2C05 · कवच और यक्ष (22:30) — 2 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 7:30 | P2C05S04 EXT. FOREST — THE DEER AND THE FIRE-STICKS |  | P2C05S05 EXT. THE STILL LAKE — FOUR BROTHERS |
+| 1 | 7:00 | P2C05S11 INT. KARṆA'S CHAMBER — NIGHT — THE DREAM | Pita beta ko bachana chahta hai. Beta apne yash ko. | P2C05S12 EXT. RIVER — NOON — THE ARMOUR — ELEVATION #3 |
+| 2 | 15:00 | P2C05S15 EXT. THE STILL LAKE — FOUR BROTHERS | Horror staging — ek awaaz jo kahin se nahi aati. | P2C05S16 EXT. THE STILL LAKE — YUDHIṢṬHIRA AND THE YAKṢA — SUSPENSE PEAK |
 
 ## P2C06 · कीचक और बृहन्नला (30:45) — 3 breaks
 

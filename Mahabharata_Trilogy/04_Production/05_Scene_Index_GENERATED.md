@@ -3,7 +3,7 @@
 | Part | Chapters | Runtime | Clips to generate (incl. auto alt-takes) | VO characters (ElevenLabs) |
 |---|---|---|---|---|
 | भाग १ — प्रतिज्ञा और सभा | 7 | 195 min 00 s | 2906 | 84,542 |
-| भाग २ — वन और शंख | 8 | 193 min 15 s | 2459 | 74,243 |
+| भाग २ — वन और शंख | 8 | 198 min 15 s | 2554 | 76,643 |
 | भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | 10 | 238 min 05 s | 2417 | 97,958 |
 | ट्रेलर (Trailer) | 1 | 2 min 54 s | 4 new + 64 film clips pulled | 0 new (25 lines cut from film takes) |
 
@@ -531,20 +531,30 @@
 | P2C04S59 | EXT. KĀMYAKA HERMITAGE — "YOU ARE NO SLAVE" | 0:26 | LOC_KAMYAKA | YUD_Z BHM_Z ARJ_Z DRP_M JYD_C X_BRAHMIN | 3.256.15–24 (the king laughs: "let him go" 3.256.15; "tell Draupadī: he is the Pāṇḍavas' slave" 3.256.16; "if you hold to us" 3.256.17; "let go this slave of the king" 3.256.18; he bows to the king and to the sages 3.256.19; "you are no slave; go" 3.256.21; "go in peace, Jayadratha" 3.256.23; face down, to Gaṅgādvāra 3.256.24; the same word as Draupadī's boon 2.63.28. NOT CE: *1220–*1222) | "Daas nahi ho." Yeh shabd pehle ek baar aur bola gaya tha, sabha mein. |
 | P2C04S60 | EXT. GAṄGĀDVĀRA — "EXCEPT FOR ARJUNA" (CHAPTER HOOK) | 0:25 | LOC_GANGA_NIGHT | JYD_D SHV_B | 3.256.24–30 (to Gaṅgādvāra 3.256.24; long tapas 3.256.25; the Three-eyed takes the offering with his own hand 3.256.26; "may I defeat all five"; "no" 3.256.27; "you will hold them back in battle, except for Arjuna" 3.256.28; "that Kṛṣṇa protects him" 3.256.29; home 3.256.30; thin, the veins showing 7.41.12. NOT CE: "one day" *1227, *1228; Nara *1224; the Pāśupata *1225; the hymn, Appendix I, No. 27) | (chapter end) Var mein ek naam kam hai. Abhimanyu ke din wahi naam door hoga. |
 
-## P2C05 · कवच और यक्ष — भाग २, अध्याय ५ (≈90:00 – 107:30) — 17:30 · 171 clips (108 auto alt-takes)
+## P2C05 · कवच और यक्ष — भाग २, अध्याय ५ (≈90:00 – 112:30) — 22:30 · 266 clips (124 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
-| P2C05S01 | INT. KARṆA'S CHAMBER — NIGHT — THE DREAM | 2:00 | LOC_HASTINAPURA_CHAMBERS | KRN_C SUR_A | 3.284–3.286 (warning 3.284.6–15) | Pita beta ko bachana chahta hai. Beta apne yash ko. |
-| P2C05S02 | EXT. RIVER — NOON — THE ARMOUR — ELEVATION #3 | 3:30 | LOC_GANGA_HASTINAPURA | KRN_C IND_C KRN_D | 3.294.1–40 (bargain 3.294.26–34; the cutting 3.294.35–38; Indra laughs 3.294.39) | Woh muskurata hai — baar-baar — jab sona chamdi se alag hota hai. |
-| P2C05S03 | EXT. KĀMYAKA / PĀṆḌAVA HUTS — THE NEWS | 0:45 | LOC_KAMYAKA LOC_HASTINAPURA_COURT | YUD_E BHM_E ARJ_F DUR_D SHK_B | 3.294.40 |  |
-| P2C05S04 | EXT. FOREST — THE DEER AND THE FIRE-STICKS | 1:15 | LOC_KAMYAKA | BRA_A YUD_E BHM_E ARJ_F NAK_E SAH_E CR_DEER_ARANI | 3.295 |  |
-| P2C05S05 | EXT. THE STILL LAKE — FOUR BROTHERS | 2:30 | LOC_YAKSHA_LAKE | NAK_E SAH_E ARJ_F BHM_E CR_CRANE | 3.296 | Horror staging — ek awaaz jo kahin se nahi aati. |
-| P2C05S06 | EXT. THE STILL LAKE — YUDHIṢṬHIRA AND THE YAKṢA — SUSPENSE PEAK | 4:00 | LOC_YAKSHA_LAKE | YUD_E DHA_A DHA_B NAK_E SAH_E ARJ_F BHM_E CR_CRANE | 3.297–3.298 (the Yakṣa's form 3.297.20; questions 3.297.40–57; the choice 3.297.66–74; boon 3.298.15–18) | Ek bhai ko zinda karne ka vikalp — aur woh sabse kam taakatwar ko chunta hai. |
-| P2C05S07 | EXT. CREMATION GROUND OUTSIDE MATSYA — DUSK — THE ŚAMĪ TREE | 1:30 | LOC_SHAMI_CREMATION | YUD_E BHM_E ARJ_E NAK_E SAH_E DRP_D CR_JACKAL | 4.5 |  |
-| P2C05S08 | INT. VIRĀṬA'S COURT — DAYS — THE DISGUISES (MONTAGE) | 2:00 | LOC_VIRATA_COURT LOC_VIRATA_PALACE | YUD_F BHM_F ARJ_G NAK_F SAH_F DRP_E VRT_A SDS_A KCK_A | 4.1–4.13 (Kaṅka's dice 4.6.1; Bṛhannaḍā 4.2.21–24; Sairandhrī 4.8; NOT CE: hymn to Durgā App. I.4, Urvaśī's curse App. I.6) | (chapter end) Rani ka bhai — Kīcaka — Sairandhrī ko dekhta hai. |
+| P2C05S01 | EXT. KĀMYAKA — NIGHT, ONE LAMP — "MORE UNLUCKY THAN I" | 0:39 | LOC_KAMYAKA | YUD_E MRK_A DRP_D BHM_E X_RISHI | 3.257.1–3.258.5 (Yudhiṣṭhira among the sages 3.257.2–3; "time is strong" 3.257.4; "like a false charge of theft on a pure man" 3.257.5; "is there really any man more unlucky than I?" 3.257.10; the whole tale in one breath: "Rāma came to matchless grief… he brought her back" 3.258.1–3; "tell me all of it" 3.258.4–5. NOT CE: *1229–*1234) | Wahi sawaal, doosri baar: "मुझसे अधिक अभागा कोई मनुष्य है…?" |
+| P2C05S02 | INLAY — THE ASCETIC AND THE DEER | 0:38 | LOC_RAMA_SCREENS LOC_KAMYAKA | DRP_D | 3.258.6–3.262.40 (Sītā made by Tvaṣṭṛ himself 3.258.9; the heads in the fire 3.259.20; "except man" 3.259.25–27; Kaikeyī's boon 3.261.21–26; the sandals 3.261.38; fourteen thousand 3.261.42; Śūrpaṇakhā 3.261.44–45; Mārīca 3.262.1–15; the ascetic and the deer 3.262.16; the cry 3.262.22; Lakṣmaṇa covers his ears 3.262.29; "be my wife" 3.262.34; "do not say such a thing!" 3.262.35–36; into the sky 3.262.40. NOT CE: a line drawn on the ground; a golden deer: its horns and coat are of jewels 3.262.11; "fourteen years" *1246; *1256) | Rāvaṇa ka vaakya wahi hai jo Jayadratha ka tha (3.251.18); jawaab bhi wahi. |
+| P2C05S03 | INLAY — THE VULTURE'S HEAD | 0:24 | LOC_RAMA_SCREENS |  | 3.262.41–3.263.23 (she cries "Rāma, Rāma" 3.262.41; "let go, let go of Maithilī!" 3.263.3; the wings cut with a sword 3.263.5; an ornament at every hermitage and river 3.263.7; the yellow cloth among five monkeys "like lightning between clouds" 3.263.8–9; Rāma draws his bow on him 3.263.16; he answers with his head, and dies 3.263.20; south 3.263.21; seats and jars thrown about 3.263.22. NOT CE: *1258–*1262) | Ek boodha gidh; usne sirf sir hilaaya, aur mar gaya. |
+| P2C05S04 | INLAY — A BLADE OF GRASS BETWEEN THEM | 0:25 | LOC_RAMA_SCREENS |  | 3.263.24–3.265.30 (Kabandha 3.263.25–35; Viśvāvasu: "go to Sugrīva" 3.263.39; Rāma makes Sugrīva king first 3.264.13; the garland 3.264.33; Vālin 3.264.36–38; the aśoka grove 3.264.41–45; Nalakūbara's curse 3.264.58–59; "be my wife, as Mandodarī is" 3.265.16; the blade of grass 3.265.17; "I am another's wife" 3.265.20; "I will not come to you if you do not want me" 3.265.27. NOT CE: *1263–*1270) | Das sir, aur beech mein ek tinka. |
+| P2C05S05 | INLAY — "I HAVE SEEN JĀNAKĪ"; THE BRIDGE | 0:24 | LOC_RAMA_SCREENS |  | 3.266.1–3.267.54 (Rāma reads it in his walk and the colour of his face 3.266.31; "I have seen that Jānakī" 3.266.36; the leap 3.266.57; the jewel 3.266.66; the reed thrown at the crow 3.266.67; the city burned 3.266.68; no taking of merchants' boats 3.267.28; the bed of kuśa 3.267.32; the Ocean in a dream 3.267.33–40; "wood, grass or stone" 3.267.42; Nala's Bridge 3.267.44–45; Vibhīṣaṇa made king 3.267.49. NOT CE: the crow with one eye *1273; *1275–*1277) | "मैंने उन जानकी को देखा है।" Aur samudra khud raasta batata hai. |
+| P2C05S06 | INLAY — THE FIVE ELEMENTS | 0:30 | LOC_RAMA_SCREENS |  | 3.268.1–3.274.31 (seven moats 3.268.3; Aṅgada and the four rākṣasas 3.268.18–20; the wall turned tawny 3.268.28; Kumbhakarṇa woken 3.270.20, killed by Lakṣmaṇa 3.271.11–17; the brothers fall "like sun and moon" 3.272.26; two birds in a cage 3.273.2; Kubera's water 3.273.9–14; three arrows 3.273.21–23; false Rāmas 3.274.8; Mātali 3.274.12; "this is no illusion" 3.274.16; one flame 3.274.28; "the five elements left him; not even ash was seen" 3.274.30–31. NOT CE: Garuḍa *1288–*1289; the herbs *1290; ears and nose *1284) | Paanchon mahaabhoot use chhod gaye. Raakh bhi nahi. |
+| P2C05S07 | INLAY — "LET THEM LEAVE MY LIFE" | 0:45 | LOC_RAMA_SCREENS LOC_KAMYAKA | DRP_D YUD_E BHM_E ARJ_E NAK_E SAH_E | 3.275.1–34 (Avindhya brings Sītā out 3.275.6–7; in tears, matted hair, black garment 3.275.8–9; "go, Vaidehī, you are free… like an oblation licked by a dog" 3.275.10–13; a cut plantain 3.275.14; the colour leaves her face like breath from a mirror 3.275.15; as if dead 3.275.16; the gods and Daśaratha 3.275.17–20; "I am not angry with you" 3.275.22; the oath by the five elements 3.275.23–24; Vāyu, Agni, Varuṇa, Brahmā 3.275.25–34. NOT CE: **the fire ordeal, App. I No. 28**; "not even in a dream" *1302; the hymn to Rāma as Viṣṇu *1303; Yama's testimony *1304) | Koi chita nahi. Paanch mahaabhoot, jo Rāvaṇa ko chhod gaye the, Sītā ko nahi chhodte. |
+| P2C05S08 | EXT. KĀMYAKA — NIGHT, ONE LAMP — "HIS FRIENDS WERE MONKEYS" | 0:25 | LOC_KAMYAKA LOC_RAMA_SCREENS | MRK_A YUD_E DRP_D BHM_E ARJ_E NAK_E SAH_E | 3.275.35–3.277.3 (Daśaratha 3.275.35; Rāma with Vaidehī again 3.275.38; the dead monkeys rise 3.275.42; Sītā's boon to Hanumān 3.275.43; Bharata behind the sandals 3.275.61; the consecration 3.275.65; "do not grieve" 3.276.2; "look at her here… brought back" 3.276.8–9; "without helpers Rāma brought Vaidehī back" 3.276.10–11; "not for myself… as for this daughter of Drupada" 3.277.1; "it was Kṛṣṇā who carried us across" 3.277.2; "has any devoted wife like this been seen or heard of?" 3.277.3. NOT CE: "fourteen years" *1305; the length of the reign *1307; the fruit of hearing *1308, App. I No. 29) | "…उनके मित्र तो वानर और काले मुँह वाले भालू थे…" |
+| P2C05S09 | INLAY — "I HAVE CHOSEN ONCE" | 0:40 | LOC_SAVITRI_SCREENS |  | 3.277.4–3.283.14 (the goddess rises from the fire 3.277.10–11; no suitor dares 3.277.27; the golden chariot 3.277.39; the clay horses 3.278.13; "he has one fault" 3.278.22; three things happen once 3.278.25; "I have chosen my husband once" 3.278.26; bark for ornaments 3.279.18; three nights standing 3.280.3–8; Yama himself 3.281.8–16; the four boons "except his life" 3.281.26, 31, 37, 44; "let this Satyavān live" 3.281.53; the noose opened 3.281.54; moonlight 3.281.104–105; the blind king sees 3.282.1. NOT CE: "why have you come yourself?" *1320; *1309–*1319, *1321–*1333) | Chaar var, "jeevan ko chhod kar". Paanchva var usi shart ko kaat deta hai. |
+| P2C05S10 | EXT. KĀMYAKA — NIGHT — "SHE WILL CARRY YOU ACROSS" | 0:10 | LOC_KAMYAKA | MRK_A YUD_E DRP_D | 3.283.15–16 ("in the same way this good Draupadī too… will carry you all across" 3.283.15; free of grief and fever he lives on in Kāmyaka 3.283.16. NOT CE: *1333) | "…तुम सबको पार लगाएगी।" |
+| P2C05S11 | INT. KARṆA'S CHAMBER — NIGHT — THE DREAM | 2:00 | LOC_HASTINAPURA_CHAMBERS | KRN_C SUR_A | 3.284–3.286 (warning 3.284.6–15) | Pita beta ko bachana chahta hai. Beta apne yash ko. |
+| P2C05S12 | EXT. RIVER — NOON — THE ARMOUR — ELEVATION #3 | 3:30 | LOC_GANGA_HASTINAPURA | KRN_C IND_C KRN_D | 3.294.1–40 (bargain 3.294.26–34; the cutting 3.294.35–38; Indra laughs 3.294.39) | Woh muskurata hai — baar-baar — jab sona chamdi se alag hota hai. |
+| P2C05S13 | EXT. KĀMYAKA / PĀṆḌAVA HUTS — THE NEWS | 0:45 | LOC_KAMYAKA LOC_HASTINAPURA_COURT | YUD_E BHM_E ARJ_F DUR_D SHK_B | 3.294.40 |  |
+| P2C05S14 | EXT. FOREST — THE DEER AND THE FIRE-STICKS | 1:15 | LOC_KAMYAKA | BRA_A YUD_E BHM_E ARJ_F NAK_E SAH_E CR_DEER_ARANI | 3.295 |  |
+| P2C05S15 | EXT. THE STILL LAKE — FOUR BROTHERS | 2:30 | LOC_YAKSHA_LAKE | NAK_E SAH_E ARJ_F BHM_E CR_CRANE | 3.296 | Horror staging — ek awaaz jo kahin se nahi aati. |
+| P2C05S16 | EXT. THE STILL LAKE — YUDHIṢṬHIRA AND THE YAKṢA — SUSPENSE PEAK | 4:00 | LOC_YAKSHA_LAKE | YUD_E DHA_A DHA_B NAK_E SAH_E ARJ_F BHM_E CR_CRANE | 3.297–3.298 (the Yakṣa's form 3.297.20; questions 3.297.40–57; the choice 3.297.66–74; boon 3.298.15–18) | Ek bhai ko zinda karne ka vikalp — aur woh sabse kam taakatwar ko chunta hai. |
+| P2C05S17 | EXT. CREMATION GROUND OUTSIDE MATSYA — DUSK — THE ŚAMĪ TREE | 1:30 | LOC_SHAMI_CREMATION | YUD_E BHM_E ARJ_E NAK_E SAH_E DRP_D CR_JACKAL | 4.5 |  |
+| P2C05S18 | INT. VIRĀṬA'S COURT — DAYS — THE DISGUISES (MONTAGE) | 2:00 | LOC_VIRATA_COURT LOC_VIRATA_PALACE | YUD_F BHM_F ARJ_G NAK_F SAH_F DRP_E VRT_A SDS_A KCK_A | 4.1–4.13 (Kaṅka's dice 4.6.1; Bṛhannaḍā 4.2.21–24; Sairandhrī 4.8; NOT CE: hymn to Durgā App. I.4, Urvaśī's curse App. I.6) | (chapter end) Rani ka bhai — Kīcaka — Sairandhrī ko dekhta hai. |
 
-## P2C06 · कीचक और बृहन्नला — भाग २, अध्याय ६ (≈107:30 – 138:15) — 30:45 · 304 clips (168 auto alt-takes)
+## P2C06 · कीचक और बृहन्नला — भाग २, अध्याय ६ (≈112:30 – 143:15) — 30:45 · 304 clips (168 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -564,7 +574,7 @@
 | P2C06S14 | INT. VIRĀṬA'S HALL — THE DROP OF BLOOD | 2:15 | LOC_VIRATA_COURT | VRT_A YUD_F DRP_E X_MATSYA_COURT | 4.63 (Kaṅka on dice 4.63.33–35; "see what my son did" 4.63.36; Bṛhannaḍā 4.63.37; Virāṭa's anger 4.63.38–40; Indra and the Maruts 4.63.41–42; the strike 4.63.43–45; the golden vessel 4.63.46–47; the whisper 4.63.52–54) | Dharti par ek boond giri — to Bṛhannaḍā raja ko zinda nahi chhodegi. |
 | P2C06S15 | INT. VIRĀṬA'S HALL — THE THIRD DAY — FIVE MEN ON THE THRONES | 2:00 | LOC_VIRATA_COURT | YUD_G BHM_G ARJ_I NAK_G SAH_G DRP_F VRT_A UTA_A | 4.65–4.67 (bathed, in white, on the kings' seats 4.65.1–3; "why on the throne?" 4.65.5–6; "worthy of Indra's seat" 4.65.7–9; "which is Arjuna?" 4.66.1–2; Arjuna names them 4.66.3–9; "like beings in the womb" 4.66.10; Uttarā as daughter-in-law 4.67.1–6) | (chapter end) Pehchaan — aur ek beti jo bahu banegi. |
 
-## P2C07 · शांतिदूत — भाग २, अध्याय ७ (≈138:15 – 169:00) — 30:45 · 304 clips (181 auto alt-takes)
+## P2C07 · शांतिदूत — भाग २, अध्याय ७ (≈143:15 – 174:00) — 30:45 · 304 clips (181 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -583,7 +593,7 @@
 | P2C07S13 | INT. THE GREAT HALL — THE PLOT AND THE FORM | 3:00 | LOC_HASTINAPURA_COURT | KRS_B DUR_D KRN_D SHK_B DUH_B SYK_A KTV_A DHR_C BHS_C DRO_C VID_B SNJ_A X_KING X_RISHI | 5.128–5.129 (the four conspire 5.128.1–8; Sātyaki reads the signs 5.128.9–12; Kṛṣṇa to Dhṛtarāṣṭra 5.128.24–29; "you think me alone" 5.129.1–3; the laugh and the form 5.129.4–11; the kings shut their eyes 5.129.12; divine sight 5.129.13; drums, flowers, earth and ocean 5.129.14–15; withdrawn 5.129.16; out with Sātyaki and Kṛtavarman 5.129.17) | Unhone socha Kṛṣṇa akele hain. |
 | P2C07S14 | EXT. VIDURA'S HOUSE / CITY GATE — "THE TIME HAS COME" | 1:15 | LOC_VIDURA_HOUSE LOC_HASTINAPURA_ROAD | KUN_D KRS_B KRN_D SYK_A BHS_C | 5.135 (the message again 5.135.9; "protect my sons" 5.135.22; Kṛṣṇa circles her, leaves "with a lion's gait" 5.135.23; dismisses the elders, takes Karṇa onto his chariot 5.135.24) | (chapter end) Kṛṣṇa Karṇa ko apne rath par bitha lete hain — akele. |
 
-## P2C08 · कर्ण — भाग २, अध्याय ८ (≈169:00 – 193:15) — 24:15 · 242 clips (143 auto alt-takes)
+## P2C08 · कर्ण — भाग २, अध्याय ८ (≈174:00 – 198:15) — 24:15 · 242 clips (143 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -768,11 +778,11 @@
 | Item | Count | Minutes |
 |---|---|---|
 | ELM | 4 | 3:25 |
-| FLOW | 258 | 430:53 |
+| FLOW | 260 | 434:39 |
 | SIL | 9 | 0:00 |
 | THEME-FLOW | 17 | 46:00 |
 | TRAILER-FLOW | 7 | 2:45 |
 | TRAILER-SIL | 4 | 0:00 |
 | ElevenLabs SFX defined (of which seamless loops) | 156 (49) | — |
-| Voices defined (VOX) | 152 | — |
-| Dialogue + narration lines | 2122 | 256,743 characters for TTS/STS |
+| Voices defined (VOX) | 159 | — |
+| Dialogue + narration lines | 2148 | 259,143 characters for TTS/STS |

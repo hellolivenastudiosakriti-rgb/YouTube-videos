@@ -1533,6 +1533,9 @@ The whole tale is `EXT`. The frame (VA-30-01, VA-30-12) is `MAIN`. Many familiar
 
 **VA-30-01 · "Is anyone more unlucky than I?"** · `MAIN` (short) · CE 3.257
 - Lines (CE): Yudhiṣṭhira to Mārkaṇḍeya: "Is there anyone more unlucky than I?" Draupadī did not deserve this.
+- Lines (CE), exact: Yudhiṣṭhira: "How could such a thing touch our wife, who knows dharma and lives by dharma, like a false charge of theft on a pure man?" (3.257.5); "Is there really any man more unlucky than I, whom you have seen before, or even heard of?" (3.257.10).
+- The same question as to Bṛhadaśva (3.49.34); its second line is word for word the same.
+- Film: B21.1.
 
 **VA-30-02 · Rāma, Sītā and the birth of Rāvaṇa** · `EXT` · CE 3.258–3.260
 - Lines (CE): Mārkaṇḍeya's one-verse summary: "Rāma built a bridge over the ocean and burned Laṅkā with sharp arrows" (3.258.3).
@@ -1540,58 +1543,83 @@ The whole tale is `EXT`. The frame (VA-30-01, VA-30-12) is `MAIN`. Many familiar
 - Viśravas' sons by three rākṣasīs: Kumbhakarṇa and Daśagrīva, Vibhīṣaṇa, Khara and Śūrpaṇakhā. Boons: Rāvaṇa safe from all "except humans"; Kumbhakarṇa asks for long sleep; Vibhīṣaṇa asks "never adharma" and is made immortal (3.259.31).
 - Rāvaṇa ousts Kubera and takes the Puṣpaka. Kubera's curse: "It will carry only the one who kills you" (3.259.34–35).
 - The gods beget monkeys and bears; the gandharvī Dundubhī is born as Mantharā (3.260.9–10).
+- Lines (CE), exact: Mārkaṇḍeya: "Best of Bharatas, Rāma came to matchless grief: a mighty rākṣasa carried off his wife Jānakī" (3.258.1); "building a bridge over the ocean and burning Laṅkā with sharp arrows, he brought her back" (3.258.3).
+- Film: B21.1 (the line), B21.2 (two pictures).
 
 **VA-30-03 · Exile; Khara; Śūrpaṇakhā** · `EXT` · CE 3.261
 - Kaikeyī uses her one boon: Bharata consecrated, Rāma to the forest. Daśaratha dies. Bharata rules from Nandigrāma with Rāma's sandals before him (3.261.38).
 - Rāma kills 14,000 rākṣasas with Khara and Dūṣaṇa (3.261.42–43). Śūrpaṇakhā, nose and lips cut, falls at Rāvaṇa's feet (3.261.44–45); the CE does not say who cut them.
-- ⚠ Not CE: "fourteen years" (*1246); the long sandals dialogue at Citrakūṭa (*1248–*1249).
+- ⚠ Not CE here: "fourteen years" (*1246; the number itself is CE elsewhere: 12.29.53); the long sandals dialogue at Citrakūṭa (*1248–*1249).
+- Film: B21.2, two pictures: the empty throne with the sandals; one bow against a wall.
 
-**VA-30-04 · The golden deer; Sītā taken** · `EXT` · CE 3.262–3.263
+**VA-30-04 · The jewelled deer; Sītā taken** · `EXT` · CE 3.262–3.263
 - Mārīca is forced. Rāvaṇa comes disguised as a shaven ascetic with water-pot and triple staff (3.262.16). At the cry "hā Sīte, Lakṣmaṇa", Sītā accuses Lakṣmaṇa of wanting her (3.262.25–28); he covers his ears and goes. Rāvaṇa seizes her by the hair (3.262.40).
 - Jaṭāyu wounds Rāvaṇa; Rāvaṇa cuts off his wings with a sword. Sītā drops her ornaments and her yellow upper cloth among five monkeys on a hill. Jaṭāyu dies pointing south with his head.
 - Kabandha seizes Lakṣmaṇa; the brothers cut off his arms; the gandharva Viśvāvasu comes out: "Go to Sugrīva."
 - ⚠ Not CE: the line drawn on the ground (no such line in the CE); the arrival at Laṅkā (*1259–*1261).
+- Lines (CE), exact: Mārkaṇḍeya: "Rāvaṇa became an ascetic, shaven, with water-pot and triple staff; and Mārīca became a deer and came to that place" (3.262.16). Mārīca, in Rāma's voice: "Ah Sītā! Lakṣmaṇa!" (3.262.22). Rāvaṇa: "Be my wife; leave the ascetic Rāghava" (3.262.34, the same half-verse as Jayadratha's, 3.251.18). Sītā: "Do not say such a thing! Let the sky fall with its stars, let the earth break to pieces, let fire grow cold: I will not leave the joy of the Raghus" (3.262.35–36). Jaṭāyu: "Let go, let go of Maithilī! How will you carry her off while I live, night-walker? You will not get away from me alive if you do not let go of the bride" (3.263.3). Mārkaṇḍeya: "Rāghava asked the vulture which way Rāvaṇa had gone; the vulture told him by moving his head, and died" (3.263.20).
+- The deer has horns of jewels and a coat speckled with jewels (3.262.11); the CE does not call it golden.
+- Film: B21.2–B21.4.
 
 **VA-30-05 · Sugrīva, Vālin, the aśoka grove** · `EXT` · CE 3.264–3.265
 - Hanumān meets them; Sītā's cloth is shown. Rāma consecrates Sugrīva king before Vālin's death (3.264.13). Hanumān hangs a garland on Sugrīva to mark him; Rāma shoots Vālin in the heart; Vālin reproaches him and falls (3.264.33–38).
 - In the aśoka grove: Trijaṭā; Avindhya, an old rākṣasa who wishes Rāma well; Nalakūbara's curse protects Sītā (3.264.58–59); Trijaṭā's dream.
 - Rāvaṇa's proposal; Sītā puts a blade of grass between them (3.265.17) and refuses.
+- Lines (CE), exact: Rāvaṇa: "Be my wife, as Mandodarī is" (3.265.16). Sītā: "Turn your mind away; I am another's wife, not to be won, and always devoted to my husband" (3.265.20); "What joy will you have from forcing a helpless woman?" (3.265.21). Rāvaṇa: "I will not come to you if you do not want me" (3.265.27).
+- Film: B21.4.
 
 **VA-30-06 · Hanumān's report** · `EXT` · CE 3.266
 - Rāma's anger at Sugrīva; the search parties; the Madhuvana raid.
 - Lines (CE): Hanumān: Sampāti, Jaṭāyu's brother, whose wings burned flying to the Sun (3.266.46–55); the leap of 100 yojanas; Sītā found through Avindhya; the jewel and the crow-and-grass token from Citrakūṭa (3.266.66–67); "he burned the city" (3.266.68).
+- Lines (CE), exact: Hanumān: "Rāma, I tell you what is dear to you: I have seen that Jānakī" (3.266.36).
+- Film: B21.5.
 
 **VA-30-07 · The bridge; Vibhīṣaṇa crowned** · `EXT` · CE 3.267–3.268
 - Rāma threatens to burn the Ocean; the Ocean, in a dream: "Nala, son of Viśvakarman, will build the bridge" (3.267.41–42).
 - Vibhīṣaṇa joins at the bridge with four ministers; Rāma consecrates him king of all rākṣasas (3.267.49). Śuka and Sāraṇa caught and released.
 - Aṅgada's embassy; four rākṣasas seize him; he leaps to the roof and they fall dead (3.268).
+- Lines (CE), exact: the Ocean: "There is a monkey here named Nala… Whatever wood, grass or stone he throws into me, I will hold all of it up; that will be your bridge" (3.267.41–42).
+- Nala is the son of Tvaṣṭṛ Viśvakarman (3.267.41); Tvaṣṭṛ made Sītā (3.258.9).
+- Film: B21.5–B21.6.
 
 **VA-30-08 · The war; Lakṣmaṇa kills Kumbhakarṇa** · `EXT` · CE 3.269–3.271
 - The duel pairs (3.269). Vibhīṣaṇa kills Prahasta; Hanumān kills Dhūmrākṣa (3.270).
 - Kumbhakarṇa eats monkeys and carries off Sugrīva. Lakṣmaṇa kills Kumbhakarṇa — arms first, then the brahmāstra (3.271.11–17).
 - ⚠ Not CE: Sugrīva tearing off his ears and nose (*1284).
+- Film: B21.6, one picture (Lakṣmaṇa and Kumbhakarṇa).
 
 **VA-30-09 · Indrajit** · `EXT` · CE 3.272–3.273
 - Indrajit, invisible, brings down Rāma and Lakṣmaṇa (3.272). Vibhīṣaṇa revives them with the prajñāstra; Sugrīva heals them with the viśalyā herb (3.273.5–6). Kubera sends water that makes the invisible visible (3.273.9–14).
 - Lakṣmaṇa kills Indrajit before he finishes his daily rite — three arrows: arm, arm, head (3.273.17–23). Rāvaṇa rushes at Sītā with a sword; Avindhya stops him (3.273.26–32).
 - ⚠ Not CE: Garuḍa freeing them (*1288–*1289); Rāvaṇa's spear in Lakṣmaṇa and Hanumān fetching the herbs (*1290).
+- Lines (CE), exact: Vibhīṣaṇa: "The great king Kubera gives you this water, to see beings that are hidden" (3.273.10).
+- Film: B21.6.
 
 **VA-30-10 · Rāvaṇa dies** · `EXT` · CE 3.274
 - Rāvaṇa's illusions; Mātali brings Indra's chariot. Lines (CE): Vibhīṣaṇa: "This is no illusion." The brahmāstra: Rāvaṇa burns away with chariot, horses and charioteer — "not even ash was seen" (3.274.28–31).
+- Lines (CE), exact: Vibhīṣaṇa: "Best of men, this is not wicked Rāvaṇa's illusion; quickly get up on this chariot of Indra" (3.274.16). Mārkaṇḍeya: "The five elements left the great Rāvaṇa… not even ash was seen" (3.274.30–31).
+- Film: B21.6.
 
 **VA-30-11 · "Like an oblation licked by a dog"; the elements testify** · `EXT` · CE 3.275.1–34
 - Avindhya brings Sītā out. Lines (CE): Rāma: "Go, you are free. I cannot take back a woman who was in another's hands, like an oblation licked by a dog" (3.275.10–13). Sītā falls like a cut plantain.
 - Brahmā, the gods and Daśaratha appear. Sītā swears by the five elements (3.275.23–24). Vāyu, Agni and Varuṇa testify that she is sinless. Brahmā: Nalakūbara's curse protected her.
 - ⚠ Not CE: the fire ordeal (App. 28) — there is none in the CE; Yama's testimony (*1304).
+- Lines (CE), exact: Rāma: "Go, Vaidehī, you are free; what had to be done, I have done" (3.275.10); "Whether your conduct is good or bad, Maithilī, I cannot enjoy you today, like an oblation licked by a dog" (3.275.13). Sītā: "King's son, I am not angry with you; I know the way of women and of men" (3.275.22); "Let fire, water, sky, earth and wind leave my life, if I do wrong" (3.275.24). Vāyu: "Rāghava, it is true; I am the Wind, always moving. Maithilī is without sin, king; be united with your wife" (3.275.26).
+- The same five elements have just left Rāvaṇa (3.274.30).
+- Film: B21.7.
 
 **VA-30-12 · Return and reign** · `EXT` · CE 3.275.35–69
 - Lines (CE): Daśaratha: "I am your father; go and rule." Boons: Avindhya, Trijaṭā, the dead monkeys revived. Sītā's boon to Hanumān: "You will live as long as Rāma's fame" (3.275.43).
 - The return by bridge and Puṣpaka; Aṅgada made crown prince; Bharata at Nandigrāma in bark with the sandals before him. Consecration by Vasiṣṭha and Vāmadeva; the Puṣpaka returned to Kubera; ten horse sacrifices on the Gomatī (3.275.69).
-- ⚠ Not CE: "fourteen years complete" (*1305); the reign-length verse (*1307).
+- ⚠ Not CE here: "fourteen years complete" (*1305; the number is CE at 12.29.53); the reign-length verse (*1307; Hanumān says it in the CE at 3.147.38).
+- CE knot: Hanumān says that he asked Rāma for his long life (3.147.37); here Sītā gives it (3.275.43).
+- Film: B21.8, one picture.
 
 **VA-30-13 · "Rāma had only monkeys; you have your brothers"** · `MAIN` (short) · CE 3.276
 - Lines (CE): Mārkaṇḍeya: Rāma won with only animals as allies; Yudhiṣṭhira has his brothers. Yudhiṣṭhira is consoled.
 - Film: the frame point — a wife taken, as Draupadī was just taken.
+- Lines (CE), exact: Mārkaṇḍeya: "Rāma was without helpers, and brought Vaidehī back" (3.276.10); "his friends were monkeys and black-faced bears, born of another kind" (3.276.11).
+- Film: B21.8.
 
 ---
 
@@ -1602,30 +1630,42 @@ The tale is `EXT`; the frame lines are `MAIN`.
 **VA-31-01 · A daughter from the goddess** · `EXT` · CE 3.277
 - Frame: Yudhiṣṭhira asks whether any woman was ever as devoted as Draupadī (3.277.1).
 - Aśvapati of Madra, childless, gives 100,000 oblations to the goddess Sāvitrī for 18 years; a daughter is born of the queen Mālavī and named Sāvitrī. No suitor dares ask; her father tells her to choose a husband herself (3.277.32–36).
+- Lines (CE), exact: Yudhiṣṭhira: "When the wicked tormented us at the dice, Kṛṣṇā carried us across" (3.277.2); "Has any devoted wife like this been seen or heard of before?" (3.277.3).
+- Film: B21.8 (the lines), B21.9 (one picture).
 
 **VA-31-02 · "I have chosen once"** · `EXT` · CE 3.278
 - She has chosen Satyavān, son of the blind, exiled Śālva king Dyumatsena; as a boy he made clay horses, hence "Citrāśva".
 - Lines (CE): Nārada: one fault only — he will die one year from today (3.278.22). Sāvitrī: "A portion falls once, a daughter is given once, 'I give' is said once; I have chosen once" (3.278.25–27).
+- Lines (CE), exact: Nārada: "He has one fault, no other: in a year from today Satyavān's life will run out and he will give up his body" (3.278.22). Sāvitrī, to her father: "Long-lived or short-lived, with virtues or without, I have chosen my husband once; I do not choose a second" (3.278.26).
+- Film: B21.9.
 
 **VA-31-03 · The marriage in bark** · `EXT` · CE 3.279–3.280
 - The wedding at the hermitage; she puts away her ornaments for bark and ochre and serves her in-laws, counting the days (3.279).
 - Four days before the end she keeps a three-night vow, standing and fasting; on the day she goes with Satyavān to the forest (3.280).
+- Film: B21.9, one picture.
 
 **VA-31-04 · Yama in person; the five boons** · `EXT` · CE 3.281.1–58
 - Splitting wood, Satyavān's head aches; he lies with his head in her lap. Yama comes in person — yellow garments, red eyes, noose in hand — and draws out a thumb-sized person (3.281.16), walking south.
 - She follows, speaking on dharma. Boons, each "anything but his life": sight for her father-in-law (3.281.26); his kingdom (3.281.31); a hundred sons for her father (3.281.37); a hundred sons of her own by Satyavān (3.281.44); then, openly, "may Satyavān live" (3.281.51–53). Yama grants 400 years (3.281.56); her brothers will be the Mālavas (3.281.58).
+- Lines (CE), exact: Sāvitrī: "You yourself gave me the boon of a hundred sons, and my husband is being taken away. I choose a boon: let this Satyavān live; it is your own word that will be true" (3.281.53).
+- "Except his life": 3.281.25, 30, 36, 43. In the fifth offer (3.281.50) Yama does not say it.
+- Film: B21.9.
 
 **VA-31-05 · Home by moonlight** · `EXT` · CE 3.281.59–108
 - Satyavān wakes at night; he weeps for his old parents; she takes a truth-oath for their safety (3.281.96–97).
 - She ties up her hair, lifts him, hangs the fruit basket on a branch, takes the axe, puts his arm over her left shoulder; he guides her by moonlight (3.281.100–108).
+- Film: B21.9, the last picture (moonlight).
 
 **VA-31-06 · "Satyavān lives"** · `EXT` · CE 3.282
 - Dyumatsena has regained his sight; he and Śaibyā run through the forest with bleeding feet. The sages each say "Satyavān lives" by some sign (3.282.10–19).
 - Lines (CE): Sāvitrī tells the whole truth: Nārada's prophecy, Yama, the five boons (3.282.36–42).
+- Film: B21.9, the last picture (the old man sees his hands).
 
 **VA-31-07 · The kingdom returns; the frame closes** · `EXT` (close `MAIN`) · CE 3.283
 - The usurper has been killed by his own minister; the people want Dyumatsena back, sighted or blind (3.283.3–5). Sāvitrī has a hundred sons; her father a hundred by Mālavī (3.283.12–13).
 - Lines (CE): Mārkaṇḍeya: "Draupadī will save you all as Sāvitrī did" (3.283.15). Yudhiṣṭhira lives on in Kāmyaka free of grief (3.283.16).
+- Lines (CE), exact: Mārkaṇḍeya: "In the same way this good Draupadī too… like Sāvitrī, the lady of her house, will carry you all across" (3.283.15).
+- Film: B21.10.
 
 ---
 

@@ -363,7 +363,7 @@
 | DRO_E | CH_DRONA | Raṅgabhūmi (the arena) | ~48 | P1 | full | P1C03–P1C04 | white hair and white beard, white garments, white sacred thread, white garlands, white sandal paste (1.124.17); dark skin [the skin is DESIGN] |
 | VYA_A | CH_VYASA | Niyoga | appears 40 | P1 | full | P1C02 | matted tawny hair piled high, rough tawny beard, bark-cloth lower garment, dark skin (kṛṣṇa, 1.99.14; 1.100.5) |
 | VYA_B | CH_VYASA | Maharṣi | appears ageless | P1,P2,P3 | full | P1C01–P1C03, P1C05–P1C06, P2C01–P2C04, P3C01, P3C07–P3C10 | tawny matted locks streaked with white, long tawny-white beard, bark cloth and black deerskin, wooden water-pot, barefoot |
-| MRK_A | CH_MARKANDEYA | — | ancient | P2 | full | P2C01, P2C04 | a very old ṛṣi of great splendour (3.26.4; 3.180.40); white matted hair and beard, bark cloth, a staff [DESIGN] |
+| MRK_A | CH_MARKANDEYA | — | ancient | P2 | full | P2C01, P2C04–P2C05 | a very old ṛṣi of great splendour (3.26.4; 3.180.40); white matted hair and beard, bark cloth, a staff [DESIGN] |
 | SNJ_A | CH_SANJAYA | Sūta (court) | 51–64 | P1,P2 | full | P1C07, P2C01, P2C03, P2C07 | white cotton, upper cloth, no weapon |
 | SNJ_B | CH_SANJAYA | Divya-dṛṣṭi narrator | 65–83 | P3 | full | P3C01, P3C03, P3C07–P3C10 | same garments, battlefield dust on face and shoulders, eyes that have seen too much |
 | JAN_A | CH_JANAMEJAYA | Dīkṣita | ~25 | P1,P3 | full | P1C01, P3C10 | black antelope-skin upper wrap, plain white lower cloth, sacred thread, ash on the forehead |

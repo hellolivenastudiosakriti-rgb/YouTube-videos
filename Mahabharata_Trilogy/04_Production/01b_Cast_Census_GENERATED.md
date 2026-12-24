@@ -612,7 +612,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: dark-skinned woman with a blue-lotus hue (śyāmā), very large long eyes shaped like lotus petals, strong dark brows, full lips, high forehead, extremely long black curling hair reaching the knees; long hair unbound, bark-cloth and deerskin garments, one bead string, sun-darkened face, burning eyes. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; fair skin, straight hair, sindoor, modern sari drape.
 ```
-**DRP_M · The day of Jayadratha · age ~48 · P2**
+**DRP_M · The day of Jayadratha · age 48–49 · P2**
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: dark-skinned woman with a blue-lotus hue (śyāmā), very large long eyes shaped like lotus petals, strong dark brows, full lips, high forehead, extremely long black curling hair reaching the knees; long hair unbound, bark-cloth and deerskin garments, one bead string, and over her shoulders an old upper cloth of silk; sun-darkened face, burning eyes. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; fair skin, straight hair, sindoor, modern sari drape.
@@ -691,7 +691,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: tall man with golden-fair skin like pure gold, large lion-like frame, prominent strong nose, large long eyes, long face of coppery undertone, gentle steady gaze, head slightly inclined as if listening; beard left to grow, matted hair tied up; bark cloth and black deerskin, and over them a plain close-fitting scale cuirass; finger-guards of lizard hide, a sword at the belt, a full quiver and a bow on the back; no jewellery. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; dark skin, weak or timid posture.
 ```
-**YUD_Z · Armed in the forest · age ~52 · P2**
+**YUD_Z · Armed in the forest · age 52–53 · P2**
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: tall man with golden-fair skin like pure gold, large lion-like frame, prominent strong nose, large long eyes, long face of coppery undertone, gentle steady gaze, head slightly inclined as if listening; long beard, matted hair tied up; bark cloth and black deerskin, and over them uncuttable armour worked with bright river-gold; a full quiver, a great bow; no jewellery. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; dark skin, weak or timid posture.
@@ -2421,12 +2421,12 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: handsome vain king of Sindhu, oiled curls, weak chin hidden in a beard; armour, silver boar banner. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
-**JYD_C · After Bhīma's razor-arrow · age ~50 · P2**
+**JYD_C · After Bhīma's razor-arrow · age 50–51 · P2**
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: handsome vain king of Sindhu, oiled curls, weak chin hidden in a beard; head shaved but for five tufts, torn Sindhu silks, dust. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
-**JYD_D · At Gaṅgādvāra · age ~50 · P2**
+**JYD_D · At Gaṅgādvāra · age ~51 · P2**
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: handsome vain king of Sindhu, oiled curls, weak chin hidden in a beard; very thin, the veins showing, five long tufts standing in short new stubble, a strip of bark cloth, no ornament, lips cracked. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
@@ -2827,7 +2827,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 
 <details><summary><b>CH_KOTIKASHYA</b> — कोटिकाश्य (T3, 1 looks)</summary>
 
-**KTK_A · — · age ~30 · P2**
+**KTK_A · — · age 30–31 · P2**
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: prince Koṭikāśya, son of Suratha: a smooth court face, thin moustache, quick eyes, a pleased mouth; earrings; a prince's travelling silk, dark green and silver, bright earrings, a wedding garland. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
@@ -2836,7 +2836,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 
 <details><summary><b>CH_DHATREYIKA</b> — धात्रेयिका (T3, 1 looks)</summary>
 
-**DTR_A · — · age ~22 · P2**
+**DTR_A · — · age 22–23 · P2**
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: the daughter of Draupadī's nurse, a young maid with a lovely face now muddy and drawn from crying; a maid's plain undyed cotton, hair fallen loose, dust and tears on her face. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.

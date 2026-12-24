@@ -1441,3 +1441,21 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 - `LOC_GANGA_NIGHT`: Jayadratha at Gaṅgādvāra
 - `LOC_KAMYAKA`: the exile home
 - `LOC_KAMYAKA`: the day of Jayadratha
+
+## B21 · Rāma and Sāvitrī, told · year 53
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| ARJ_E | Arjuna · Vanavāsī | ~51 |
+| DRP_D | Draupadi · Vanavāsinī | ~49 |
+| YUD_E | Yudhishthira · Vanavāsī | ~53 |
+| BHM_E | Bhima · Vanavāsī | ~52 |
+| NAK_E | Nakula · Vanavāsī | ~50 |
+| SAH_E | Sahadeva · Vanavāsī | ~50 |
+| MRK_A | Markandeya · — | ancient |
+
+**Places:**
+- `LOC_KAMYAKA`: the exile home
+- `LOC_KAMYAKA`: the night of the two tales
+- `LOC_RAMA_SCREENS`: told tale, inlay
+- `LOC_SAVITRI_SCREENS`: told tale, inlay

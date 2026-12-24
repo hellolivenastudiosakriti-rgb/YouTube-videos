@@ -610,11 +610,21 @@ How to read a note:
 - **TURN@94, the frame:** Mārkaṇḍeya: Rāma won Vaidehī back with monkeys and bears for friends; "with these allies, why do you grieve?" (3.276.5–11). "See: Draupadī was brought back from the Saindhava" (3.276.8–9).
 - **The Sāvitrī mirror, about 50 seconds:**
   - Yudhiṣṭhira: "Is there any woman, seen or heard of, as devoted as Drupada's daughter?" (3.277.2–3).
-  - Sāvitrī to Nārada: "Long-lived or short-lived… I have chosen my husband once; I will not choose a second" (3.278.26).
+  - Sāvitrī to her father, after Nārada's warning: "Long-lived or short-lived… I have chosen my husband once; I will not choose a second" (3.278.26).
   - Yama draws out a thumb-sized person (3.281.16). The boons; then "may Satyavān live" (3.281.53).
   - Mārkaṇḍeya: "So Draupadī too will save you all, as Sāvitrī did" (3.283.15). Yudhiṣṭhira lives on in Kāmyaka free of grief (3.283.16).
 - **Note:** a wife carried off, told just after Draupadī was carried off; the CE itself puts both tales here. Hanumān rhymes too: he told Bhīma Rāma's story at Gandhamādana (B13).
 - **Not CE:** the line drawn on the ground (VA-30-04); the fire ordeal (App. 28); Yama's testimony (*1304); Garuḍa freeing the brothers (*1288–*1289); Hanumān fetching the herbs (*1290).
+- **Notes from the screenplay (24 Dec):**
+  - Ten scenes, 5:00, 26 spoken lines, 60 pādas checked. Speech 70%.
+  - The question is asked for the second time; the CE repeats its own line (3.49.34; 3.257.10).
+  - Rāvaṇa's "be my wife" (3.262.34) is the same half-verse as Jayadratha's (3.251.18), and Sītā's answer begins with Draupadī's word (3.262.35; 3.251.20).
+  - One thread of grass runs through both tales, all of it CE: 3.265.17; 3.266.67; 3.267.32; 3.267.42.
+  - The heart is the pair 3.274.30 and 3.275.24: the five elements leave Rāvaṇa and do not leave Sītā. No fire.
+  - "Carried us across" (3.277.2), "will carry you all across" (3.283.15), and Karṇa's boat (2.64.3) use one Hindi word.
+  - The Rāma mirror is 3:06, the Sāvitrī mirror 0:40.
+  - Production: new `P2C05` S01–S10 (5:00); the old S01–S08 are now S11–S18. `P2C05` ≈90:00 – 112:30. Part 2 is 198:15.
+- **Screenplay:** `../03_Screenplays/1B/B21_Rama_aur_Savitri.md` (v1, 24 Dec).
 
 **B22 · Karṇa's armour (1:35–1:41)**
 - **HOOK@95:** caption: "the thirteenth year" (3.284.5). At night Sūrya comes to Karṇa at the end of a dream, as a Veda-knowing brāhmaṇa: "Indra will come in brāhmaṇa guise for your earrings and armour; refuse him" (3.284). Karṇa: "fame is worth more than life" (3.284.24–39).
