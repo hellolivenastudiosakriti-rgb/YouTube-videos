@@ -1,0 +1,128 @@
+# 07 · Recall scenes: the same moment, seen again
+
+The Captain's rule: *if Part 2 or Part 3 goes back to a hall we saw in Part 1, nothing in it may be different.* This file says which pictures come back, which shot file they must come from, and how a returning place is rebuilt.
+
+---
+
+## 1. The method
+
+**R1. A memory of something we have shown is not generated again.** We cut in the finished shot from Part 1. Only the grade changes: one stop darker, colour down by a third, edges soft, no text on screen. [DESIGN]
+
+**R2. A new angle of an old moment** (someone else's memory) is allowed only if the old shot cannot carry it. Then: open the old scene, copy its LOC, its CAST with the **same LOOK IDs**, its light and its seat plan (`04` §2); change only the camera. Use the last frame of the old shot as the reference image.
+
+**R3. A told story is what the teller says, not what happened.** If the CE lets a character tell it wrongly, the picture follows the teller and carries that teller's grade (Duryodhana's memories in 2.46 are cold and warped). Never mix his picture with the true one.
+
+**R4. Voices.** The old line is heard in the old take: same voice ID, same audio file. Never a new recording.
+
+**R5. A place that comes back for a new scene** (the court of Hāstinapura in Part 2, the arrow-bed ground) is not a memory: people have aged. Take the place from `04` §3 (state for that year) and the people from `01` (look for that year).
+
+**R6. What a character did not see, that character cannot remember.** Draupadī was not in the hall for the first stakes; Kṛṣṇa was not there at all (3.14.1); Dhṛtarāṣṭra never *sees* a memory: his recalls are black, with sound.
+
+**R7. A finished shot is frozen.** After a shot in §2 is approved, its video file, seed, reference sheet and audio go to `LOCKED/`, and nobody regenerates it. If it must change, every recall listed beside it changes on the same day.
+
+---
+
+## 2. Locked shots: these will be needed again
+
+CE verses in the last column are the later places that speak of the moment.
+
+### 2.1 The dice hall, first game (LOC_DYUTA_SABHA; one garment, one floor plan)
+
+| SHOT | WHAT IT HOLDS | LOOKS | COMES BACK IN |
+|---|---|---|---|
+| P1C06S51-07 | the five walk into the thousand-pillared hall | YUD_D, BHM_D, ARJ_D, NAK_D, SAH_D | 3.35.1–7 |
+| P1C07S01-02 | the dice turning between Śakuni's fingers | SHK_B | 3.35.3–4; 8.67.3 |
+| P1C07S01-10 | the master wide: seats, board, elders | all | any memory that begins in this hall |
+| P1C07S08 | "let her sweep the house" | DUR_C, VID_B | 5.29.33–34; 9.27.31 (Śakuni remembers Vidura) |
+| P1C07S10-06, 08, 11 | the hair; the drag; the hall doors | DRP_J → DRP_C, DUH_B | 3.13.54, 68; 5.80.36; 7.107.11; 8.61; 9.4.16 |
+| P1C07S10-15 | Karṇa laughs aloud | KRN_C | 3.13.113; 8.67.4 |
+| P1C07S14 | Karṇa's words, the order to take the clothes | KRN_C, DRP_C | 8.5.79 |
+| P1C07S15-01, 02, 03, 08 | the garment that does not end; the heap; Duḥśāsana sits | DRP_C, DUH_B | 5.88.85; 8.67.2; 9.58.10 |
+| P1C07S15-05, 06 | Bhīma's hands; the blood vow | BHM_T | 8.61.5–16 |
+| P1C07S18 | "choose another husband" | KRN_C, DRP_C | 5.29.36–37; 7.112.38–41; 8.46.39; 8.51.77–79 |
+| P1C07S19-02 | the thigh | DUR_C, DRP_C | 3.11.34; 9.57.43–45 |
+| P1C07S19-04 | the mace vow | BHM_T | 9.57.43–45 |
+| P1C07S22-03, 05, 08 | the two boons, the third refused | DRP_C, DHR_B | 5.29.35 (she pulled them out like a boat) |
+
+### 2.2 The dice hall, second game and the walk
+
+| SHOT | WHAT IT HOLDS | LOOKS | COMES BACK IN |
+|---|---|---|---|
+| P1C07S27 | the last throw: "won!" | SHK_B, YUD_D | 3.35.7–8; 8.67.5 |
+| P1C07S28 | "barren sesame" | DUH_B | 5.158.31 (Ulūka says it again); 9.58.11 |
+| P1C07S29-04 | he dances round Bhīma: "cow! cow!" | DUH_B, BHM_R | 8.61.11; 9.58.4, 7 |
+| P1C07S30-02, 05, 07, 09 | four vows at the door | BHM_R, ARJ_R, SAH_R, NAK_R | one at each death: 8.61; 8.67; 9.27; 9.57 |
+| P1C07S32-05…12 | how each of them walked | YUD_R … DRP_L | Parva 11: the women of the other side, the same road (2.71.19–20) |
+
+### 2.3 Before the hall
+
+| SHOT | WHAT IT HOLDS | LOOKS | COMES BACK IN |
+|---|---|---|---|
+| P1C01S18-12, 14 | the vow | BHS_A | 1.97.13–18; Parva 5 (Ambā); Parva 6 |
+| P1C01S18-20 | he bows before her | BHS_A, SVT_A | 1.97; 1.119.9 (P1C03S03-04 is this memory) |
+| P1C02S08-03, 15 | Ambā's eyes; Śālva let go | AMB_A, SLV_A | 5.170–5.172 |
+| P1C02S11 | three sisters, then two and a space | AMB_A, AMK_A, AML_A | 5.171; P2C08S07 |
+| P1C02S33-04, 05 | the folded cloth; black | GAN_A | 11.15.6–7 |
+| P1C02S37-02, 03, 04 | the basket goes | KUN_A, KRN_A | 3.292; 5.139.3–4; 5.142.19–25; 11.27.11; P2C08S04, P3C06S09, P3C09S05 |
+| P1C02S38-02, 03 | Adhiratha and Rādhā | ADH_A, RDH_A | 3.293; 5.139.5–8 |
+| P1C03S11, S12 | creepers; the bonds break | DUR_A, BHM_A | 8.61.12 (Pramāṇakoṭi, poison, snakes) |
+| P1C03S24-05, 10 | Drupada laughs | DRU_B, DRO_B | P1C03S28-01 (used); 1.128; Parva 7 |
+| P1C03S37-06, 07 | the thumb; the slower arrow | EKL_A | 2.49.8 (P1C06S49); 7.156.17 |
+| P1C04S05-05, 09 | Karṇa's face goes down, comes up | KRN_B | 5.139.2–4; [DESIGN] Part 3 |
+| P1C04S06-01…06 | water on his head; the embrace | KRN_B, DUR_O | 5.139.16–22; [DESIGN] P3C06 |
+| P1C04S07 | the old father, the sweat, the tears | ADH_B, KRN_B | 5.139.5–12 |
+| P1C04S09-04 | Kuntī's eyes follow one torch | KUN_C | 11.27.6–11 |
+| P1C04S21, S22 | the lac house burns | BHM_B, KUN_C | 5.49.18–20; 8.61.12 |
+| P1C05S14-05, 08 | the prince and the dark maiden from the fire | DHD_A, DRP_A | 2.71.38–42; Parva 7 (Droṇa's fear); P3C05S06 |
+| P1C05S26-04, 05, 06 | Arjuna and the bow | ARJ_C | 3.13.103 |
+| P1C06S03-04, 07 | Gāṇḍīva given and strung | VRN_A, ARJ_N | P2C01S02 (unstrung); P3C01S04, S07; P3C10S07 |
+| P1C06S43-01…08 | Śiśupāla and the discus | SHP_A, KRS_A | 3.15.3; 5.22.25–28; 5.128.47 |
+| P1C06S45-02…08 | the crystal floor; the pool; the laughter | DUR_C, DUR_F, BHM_D | P1C06S47, S49 (used, warped); P1C06S46 |
+
+## 3. Recalls already built: check these pairs together
+
+| RECALL | WHOSE MEMORY | COMES FROM | RULE |
+|---|---|---|---|
+| P1C02S11-08 | nobody's: the same frame, one sister missing | P1C02S11-02 | exact same frame |
+| P1C03S03-04 | Satyavatī | P1C01S15, the ferry | R1: SVT_A at the oar |
+| P1C03S28-01 | Droṇa | P1C03S24-05 | R1 |
+| P1C04S01-03 | nobody's: Karṇa repeats Arjuna | P1C03S44 | the same angles, faster, KRN_B in the place of ARJ_O |
+| P1C06S46-02, 03 | Duryodhana | P1C06S35–S39 | R3, his cold grade |
+| P1C06S47-03 | Duryodhana | Rājasūya | R3 |
+| P1C06S49-03…10 | Duryodhana | P1C06S45; Rājasūya | R3. Draupadī laughs **only here**: he says so (2.46.30, with Kṛṣṇa and Arjuna laughing too); in P1C06S45 neither she nor Kṛṣṇa is there |
+| P1C07S06-04, 05, 07 | Yudhiṣṭhira | LOC_INDRAPRASTHA_HALL, DRP_B | warm, slow |
+| P1C07S10-07 | nobody's: the hair remembers | the Rājasūya bath | DRP_B, the same hair, the same water |
+| P1C07S35-11…19 | Sañjaya and Dhṛtarāṣṭra telling | P1C07S21, S32, S33 | R6: only sound for the blind king; pictures belong to the teller |
+| P2C01S02 | nobody's: the bow falls slack | P1C06S03-07 | the same low angle, turned upside down |
+
+## 4. Stories the CE tells twice
+
+One event, two tellings. **The first telling we film is the master.** The second telling reuses it and adds only what the second telling adds.
+
+| EVENT | FIRST | AGAIN | WHAT THE SECOND ADDS |
+|---|---|---|---|
+| Karṇa's birth | 1.104 (P1C02S35–S38) | 3.287–3.293 | the Sun's talk, the sealed basket, the nurse, the river's road, Kuntī's spy |
+| his armour is cut | 1.104.18–21 (told in one breath) | 3.284–3.294 | the warning dream, the price, the spear. **The full scene is in 1B; in 1A nothing but the words** |
+| Drupada's insult | 1.122.1–11 | 1.154 | friendship in the hermitage |
+| Droṇa's cow, the rice-water | 1.122 | — | — |
+| the lac house | 1.136–1.137 | 1.192; 3.13.73–85; 5; 8.61.12 | Draupadī says Bhīma carried them all |
+| the garment | 2.60–2.62 | 3.13; 5.80; 8.67 | nothing new to see, only how it feels |
+| Maya's hall | 2.43 | 2.46 (Duryodhana's version) | Kṛṣṇa, Draupadī and the women laugh: only in his telling (2.46.30) |
+| the consecration | 2.33–2.42 | 2.48–2.49 | tribute, conch, the kings who fall |
+| Kirmīra | 3.12 (told by Vidura) | — | the whole fight is a told tale: keep the teller's voice at its edges |
+| the Kirāta | 3.40–3.42 | 3.163 | Arjuna tells it himself; the same frames, his voice |
+| Kīcaka's kick | 4.15 | 4.17–4.20 | what Draupadī felt; Yudhiṣṭhira's glance |
+| Bhīma's deeds | 1.143; 1.151; 3 | 4.66 (Arjuna names him) | — |
+| Ambā | 1.96 | 5.170–5.193 | her whole story. Śikhaṇḍin's face must hold hers from the first day |
+| Ekalavya | 1.123 | 7.156 | Kṛṣṇa's claim: read again with Parva 7 |
+
+## 5. Before you shoot a return to an old place: the list
+
+1. `04` §2: the floor plan. Who sits where? From which side does the light come?
+2. `04` §3: the state of the place in that year.
+3. `01`: the LOOK of every person for that year. Nobody wears an old look in a new scene.
+4. `02` and `03`: what is in every hand; is the weapon already given, or already gone?
+5. `05`: the small things: the dice, the cloth, the pillar with the beryl band.
+6. `06` §3: what does each face know by now?
+7. §2 and §3 here: is this picture already made? Then do not make it again.
+8. `python3 -I tools/check_continuity.py`

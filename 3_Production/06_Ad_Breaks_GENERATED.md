@@ -1,0 +1,197 @@
+# AD BREAKS — AUTO-GENERATED from `05_Scene_Index_GENERATED.md` (`tools/ad_breaks.py`)
+
+**55 breaks in 25 chapters.** Placed by rule; the Brain strengthens any weak hook in the script pass.
+
+**YouTube facts (checked 5 Dec 2026):**
+- Mid-rolls are possible only on monetized videos of 8 minutes or more. Every chapter qualifies (17:30–32:15).
+- YouTube places mid-rolls automatically by default, and creators may also set them by hand. Since 2025 both can run together. YouTube reported about 5% more ad revenue in its own tests of the two together.
+- YouTube advises against breaks mid-sentence or mid-action, and flags manual slots that look interruptive. A slot only marks where an ad may run.
+- Source: https://support.google.com/youtube/answer/6175006 and https://blog.youtube/creator-and-artist-stories/mid-roll-ads-updates-explained/
+
+**Our rules (B37):**
+1. A break sits only on a scene cut that ends on a hook (the right-hand column says why the viewer waits).
+2. Hold about 1 s before the cut: picture held, ambience only, the music resolved or on a stinger. This also lets the automatic system read it as a natural break.
+3. The first shot after the break pulls the viewer straight back in.
+4. No break in the first 4 minutes or the last 3. The chapter's end hook is for the next episode, not for an ad.
+5. About one break per 8 minutes. This is a rule of thumb, not a YouTube rule.
+6. Upload with these manual slots and automatic slots on.
+
+## P1C01 · प्रतिज्ञा (17:00) — 1 break
+
+| # | at | after scene | why they wait (hook) | back with |
+|---|---|---|---|---|
+| 1 | 8:32 | P1C01S12 EXT. FOREST — DAY: THIRTY-SIX YEARS | Chhattees saal ek chehre par. | P1C01S13 EXT. GAṄGĀ — LATE AFTERNOON: THE RIVER HELD BY ARROWS |
+
+## P1C02 · टूटता वंश (32:00) — 3 breaks
+
+| # | at | after scene | why they wait (hook) | back with |
+|---|---|---|---|---|
+| 1 | 8:05 | P1C02S15 INT. SATYAVATĪ'S CHAMBER — NIGHT: "MY TRUTH, NEVER" | Jis pratigya ne use raani banaya, wahi pratigya ab uske vansh ke raaste mein khadi hai. | P1C02S16 INT. SATYAVATĪ'S CHAMBER — NIGHT: THE OLD WAY |
+| 2 | 16:08 | P1C02S36 INT. KUNTIBHOJA'S PALACE — DAY TO DAWN: THE MANTRA | Sirf kautuhal. Aur poora aakash neeche utar aata hai. | P1C02S37 EXT. THE AŚVA RIVER — MIDNIGHT: THE BASKET |
+| 3 | 24:05 | P1C02S56 INT. THE STOREROOM OF THE POTS | Sau diye, sau ghade, aur darwaze par pehra. | P1C02S57 EXT. ŚATAŚṚṄGA — THE SON OF THE WIND |
+
+## P1C03 · विष और अंगूठा (19:33) — 2 breaks
+
+| # | at | after scene | why they wait (hook) | back with |
+|---|---|---|---|---|
+| 1 | 6:05 | P1C03S23 EXT. THE FOREST EDGE — RĀMA GIVES EVERYTHING AWAY | Dhan maangne aaya tha. Der se aaya. Isliye duniya ke saare astra mil gaye. | P1C03S24 INT. DRUPADA'S HALL — "A KING'S FRIEND" |
+| 2 | 12:50 | P1C03S38 EXT. DROṆA'S SCHOOL — WHO IS BEST AT WHAT | Har ek kisi ek cheez mein sabse achha. Ek, har cheez mein. | P1C03S39 EXT. DROṆA'S SCHOOL, THE TALL TREE — DAWN: THE BIRD |
+
+## P1C04 · रंगभूमि और लाक्षागृह (21:27) — 2 breaks
+
+| # | at | after scene | why they wait (hook) | back with |
+|---|---|---|---|---|
+| 1 | 7:02 | P1C04S11 EXT. AHICCHATRĀ — THE CAPTURE AND THE HALF | Guru ka badla — Drupada ke apne hi shabdon mein. | P1C04S12 INT. KĀMPILYA — DRUPADA ALONE |
+| 2 | 15:02 | P1C04S19 INT. "ŚIVA'S HOUSE", VĀRAṆĀVATA — THE SMELL | "Naam 'Shiv', par ashiv" — deewar se aati chārbi, ghee aur lākh ki gandh. | P1C04S20 INT. THE LAC HOUSE — NIGHT — VIDURA'S DIGGER |
+
+## P1C05 · अग्निकन्या (43:00) — 5 breaks
+
+| # | at | after scene | why they wait (hook) | back with |
+|---|---|---|---|---|
+| 1 | 7:35 | P1C05S08 INT. EKACAKRĀ — THE BRAHMIN'S INNER ROOMS — THE TURN | Ek ghar jismein har koi doosre ke badle marna chahta hai; aur ek bachcha ghaas ka tinka uthaata hai. | P1C05S09 INT. EKACAKRĀ — DAY TO DUSK — FIVE, AND ONE |
+| 2 | 14:25 | P1C05S16 INT./EXT. BRAHMIN'S HOUSE, EKACAKRĀ — DAY — "LET US GO TO PAÑCĀLA" | Ek kahaani ne paanch bhaiyon ko bechain kar diya. | P1C05S17 EXT. A HALT ON THE ROAD — DUSK — FIVE TIMES |
+| 3 | 20:55 | P1C05S25 EXT. ARENA — FIRES UNDER ASH — THE KINGS FAIL | Bheed mein ek saanwla purush paanch "brāhmaṇon" ko pehchaan leta hai. | P1C05S26 EXT. ARENA — THE BRĀHMAṆA — ELEVATION #5 |
+| 4 | 28:50 | P1C05S35 INT. POTTER'S WORKSHOP — DAY — THE PUROHITA | Drupada ka sandesh: "Arjuna dharm se meri beti ko paaye" — aur Yudhiṣṭhira ka jawaab, jo apna naam nahi batata. | P1C05S36 INT. DRUPADA'S PALACE — DAY — THE WEAPONS; "A LOTUS FROM ONE LAKE TO ANOTHER" |
+| 5 | 36:00 | P1C05S50 INT. INDRAPRASTHA ROYAL HALL — DAY — NĀRADA AND THE RULE (SHADOW PLAY) | Ek niyam banta hai: Draupadī ke saath baithe bhai ko jo dekhe, woh baarah saal van mein. | P1C05S51 EXT. INDRAPRASTHA, THE PALACE GATE — DAY — THE BRĀHMAṆA'S COWS |
+
+## P1C06 · खांडव और मय-सभा (30:00) — 3 breaks
+
+| # | at | after scene | why they wait (hook) | back with |
+|---|---|---|---|---|
+| 1 | 7:06 | P1C06S10 EXT. KHĀṆḌAVA — NIGHT — "NARA AND NĀRĀYAṆA" | Ek ashareeri awaaz Indra se: "ये दोनों देव नर और नारायण हैं।" | P1C06S11 EXT. KHĀṆḌAVA — NIGHT — AGNI SATISFIED; MAYA |
+| 2 | 15:00 | P1C06S24 EXT./INT. GIRIVRAJA — DAY — "BY NO DOOR" | Jarāsaṃdha: "सच कहो, कौन हो तुम?" — Kṛṣṇa: "शत्रु के घर में बिना द्वार…" | P1C06S25 INT. JARĀSAṂDHA'S HALL — DAY — "THE SLAUGHTER OF MEN HAS NEVER BEEN SEEN" |
+| 3 | 22:49 | P1C06S40 EXT. THE RĀJASŪYA GROUND — DAY — "THE THIRD NATURE"; AMBĀ; THE HAṂSA | Śiśupāla: "हंस की तरह तुम भी अब अपने ही जाति-बंधुओं से वध पाओगे।" | P1C06S41 EXT. THE RĀJASŪYA GROUND → SHADOW PLAY — THREE EYES, FOUR ARMS |
+
+## P1C07 · द्यूत (32:00) — 3 breaks
+
+| # | at | after scene | why they wait (hook) | back with |
+|---|---|---|---|---|
+| 1 | 7:55 | P1C07S08 INT. THE DYŪTA SABHĀ — DAY — "LET HER SWEEP THE HOUSE" | Duryodhana: "वह घर बुहारे" — aur Vidura: "कृष्णा दासी नहीं बनी है।" | P1C07S09 INT. THE DYŪTA SABHĀ → WOMEN'S QUARTERS — DAY — "WHOM DID YOU LOSE FIRST?" |
+| 2 | 16:10 | P1C07S16 INT. THE DYŪTA SABHĀ — DAY — VIDURA: "HALF THE FRUIT OF THE LIE" | Vidura: "जो उत्तर नहीं देता, वह झूठ के फल का आधा भागी है" — aur raja phir bhi chup. | P1C07S17 INT. THE DYŪTA SABHĀ — DAY — "SLAVE OR NOT SLAVE" |
+| 3 | 24:10 | P1C07S27 EXT. THE ROAD → INT. THE DYŪTA SABHĀ — DAY — "WON!" | Aadha raasta — aur ek sevak peeche se aata hai: "aao, Pāṇḍava, khelo." | P1C07S28 INT. THE DYŪTA SABHĀ — DAY — BARREN SESAME |
+
+## P2C01 · किर्मीर (18:45) — 1 break
+
+| # | at | after scene | why they wait (hook) | back with |
+|---|---|---|---|---|
+| 1 | 9:20 | P2C01S11 INT. HASTINAPURA — THE KING'S ROOMS — DAY — VYĀSA; THE WEEPING COW |  | P2C01S12 INT. HASTINAPURA — THE GREAT HALL — DAY — MAITREYA'S CURSE |
+
+## P2C02 · क्रोध और तप (12:00) — 1 break
+
+| # | at | after scene | why they wait (hook) | back with |
+|---|---|---|---|---|
+| 1 | 6:15 | P2C02S07 EXT. HIMĀLAYA — FOUR MONTHS OF TAPAS | Ṛṣi: "…वह दिशाओं को धुएँ से भर रहा है।" Śiva: "मैं उसके मन में स्थित संकल्प को जानता हूँ।" | P2C02S08 EXT. HIMĀLAYA — THE KIRĀTA COMES; MŪKA |
+
+## P2C03 · अमरावती और हनुमान (17:00) — 1 break
+
+| # | at | after scene | why they wait (hook) | back with |
+|---|---|---|---|---|
+| 1 | 9:00 | P2C03S08 EXT. GANDHAMĀDANA PASS — STORM | Pita ek baar yaad karta hai — aur aasmaan mein ek parchhaai. | P2C03S09 EXT. MOUNTAIN MEADOW — THE LOTUS |
+
+## P2C04 · अजगर, गंधर्व, जयद्रथ (25:35) — 2 breaks
+
+| # | at | after scene | why they wait (hook) | back with |
+|---|---|---|---|---|
+| 1 | 8:15 | P2C04S04 INT. HASTINAPURA — THE GHOṢAYĀTRĀ PLAN | "Unhe phate valkalon mein dekhenge — aur tum raajsi vaibhav mein." | P2C04S05 EXT. DVAITAVANA LAKE — THE GANDHARVAS |
+| 2 | 17:20 | P2C04S09 EXT. HASTINAPURA — THE VAIṢṆAVA SACRIFICE |  | P2C04S10 EXT. KĀMYAKA HERMITAGE — JAYADRATHA |
+
+## P2C05 · कवच और यक्ष (17:30) — 1 break
+
+| # | at | after scene | why they wait (hook) | back with |
+|---|---|---|---|---|
+| 1 | 7:30 | P2C05S04 EXT. FOREST — THE DEER AND THE FIRE-STICKS |  | P2C05S05 EXT. THE STILL LAKE — FOUR BROTHERS |
+
+## P2C06 · कीचक और बृहन्नला (30:45) — 3 breaks
+
+| # | at | after scene | why they wait (hook) | back with |
+|---|---|---|---|---|
+| 1 | 7:00 | P2C06S03 INT. PALACE KITCHEN — NIGHT — "देखो मेरे हाथ" | Bandh tootta hai. Ek rani jo chandan ghisti hai — aur ek rasoiya jo ro padta hai. | P2C06S04 INT. DANCE HALL — MIDNIGHT — ELEVATION #4 |
+| 2 | 15:00 | P2C06S08 INT. HAREM — "SĀRATHI HO TO…" | "Kaurav sochenge — kahin yeh saakshaat Arjuna to nahi!" — aur jo sach mein Arjuna hai, woh kavach ulta pehen kar ladkiyon ko hansa raha hai. | P2C06S09 EXT. NORTHERN PLAIN — THE RUNAWAY PRINCE |
+| 3 | 24:30 | P2C06S12 EXT. NORTHERN PLAIN — ONE CHARIOT AGAINST ALL — ELEVATION #5 | Sabha ka hisaab — Karṇa se, isi maidan mein. | P2C06S13 EXT. NORTHERN PLAIN — SAMMOHANA AND THE DOLLS' CLOTHS |
+
+## P2C07 · शांतिदूत (30:45) — 3 breaks
+
+| # | at | after scene | why they wait (hook) | back with |
+|---|---|---|---|---|
+| 1 | 7:00 | P2C07S03 INT. DVĀRAKĀ — KṚṢṆA'S CHAMBER — DAWN — THE CHOICE | Ek sota hua devta. Sirhane ek raja, paitane ek dhanurdhar. Aankh khulte hi jo pehle dikhe… | P2C07S04 EXT. THE ROAD TO UPAPLAVYA — ŚALYA TRAPPED |
+| 2 | 16:15 | P2C07S08 INT. UPAPLAVYA — "BHĪMA? ŚĀNTI?" | Jo Bhīma gada chhoo kar kasam khaata tha — aaj shaanti ki baat karta hai. Kṛṣṇa use waise bhadkaate hain jaise hawa aag ko. | P2C07S09 INT. UPAPLAVYA — DRAUPADĪ'S HAIR — EMOTIONAL ELEVATION |
+| 3 | 21:45 | P2C07S10 EXT./INT. HASTINAPURA — THE CITY, KUNTĪ, THE FEAST REFUSED | Raja ne Kṛṣṇa ko kharidne ke liye ratnon ke dher lagaye. Kṛṣṇa Vidura ke ghar ka saada bhojan chunte hain. | P2C07S11 INT. THE GREAT HALL — THE EMBASSY — ELEVATION #6 |
+
+## P2C08 · कर्ण (24:15) — 2 breaks
+
+| # | at | after scene | why they wait (hook) | back with |
+|---|---|---|---|---|
+| 1 | 7:00 | P2C08S03 EXT. KṚṢṆA'S CHARIOT — OMENS AND FAREWELL | "Jahan dharma hai, wahin jay hai" — yeh vaakya Karṇa ke munh se. | P2C08S04 EXT. GAṄGĀ BANK — NOON — KUNTĪ AND KARṆA — EMOTIONAL PEAK OF PART II |
+| 2 | 15:15 | P2C08S06 EXT. HIRAṆVATĪ CAMP — ULŪKA | Ek dūt, ek apmaan — "bina tel ke til". Aur Arjuna ka jawab: "kal suryoday par." | P2C08S07 INLAY — AMBĀ (I) — THE REJECTED BRIDE; RĀMA AGAINST BHĪṢMA |
+
+## P3C01 · गीता (19:25) — 2 breaks
+
+| # | at | after scene | why they wait (hook) | back with |
+|---|---|---|---|---|
+| 1 | 5:55 | P3C01S04 EXT. BETWEEN THE ARMIES — THE CHARIOT — "MAIN NAHI LADOONGA" | Jahan Part II khatm hua tha — Gāṇḍīva rath ke farsh par. Aur Kṛṣṇa ka pehla vaakya thappad jaisa. | P3C01S05 EXT. THE CHARIOT — THE TEACHING |
+| 2 | 12:25 | P3C01S06 EXT. THE CHARIOT — THE FORM OF TIME — ELEVATION #1 OF PART III | Trilogy ki sabse badi chhavi — neela devta nahi, **Kaal**. | P3C01S07 EXT. THE CHARIOT — "NAṢṬO MOHAḤ" — GĀṆḌĪVA LIFTED |
+
+## P3C02 · नौ दिन (21:00) — 2 breaks
+
+| # | at | after scene | why they wait (hook) | back with |
+|---|---|---|---|---|
+| 1 | 6:30 | P3C02S03 EXT. KURUKṢETRA — DAY TWO — BHĪMA AND THE KALIṄGAS | Film ka sabse shareerik drishya — gada chhod kar talwaar, aur haathi ke daanton par chadh kar ek rajkumar ke do tukde. | P3C02S04 EXT. KURUKṢETRA — DAY THREE — THE DISCUS — ELEVATION #2 OF PART III |
+| 2 | 14:45 | P3C02S06 EXT. KURUKṢETRA — DAY EIGHT — IRĀVAT | Ek ladka jo Indralok mein pita se pehli baar mila tha — aaj pita ko pata bhi nahi ki woh gir gaya. | P3C02S07 EXT. KURUKṢETRA — DAY NINE — THE WHIP |
+
+## P3C03 · शरशय्या (18:15) — 1 break
+
+| # | at | after scene | why they wait (hook) | back with |
+|---|---|---|---|---|
+| 1 | 8:30 | P3C03S03 EXT. THE ARROW-BED — DUSK — THE PILLOW AND THE WATER | Raja makhmal ke takiye laate hain — pitamah muskurate hain: "veer ki shayya par yeh shobha nahi dete." | P3C03S04 EXT. THE ARROW-BED — NIGHT — KARṆA |
+
+## P3C04 · चक्रव्यूह (24:15) — 2 breaks
+
+| # | at | after scene | why they wait (hook) | back with |
+|---|---|---|---|---|
+| 1 | 7:30 | P3C04S03 INSIDE THE WHEEL — LAKṢMAṆA; "HIS BOW — THEN FROM BEHIND" | Droṇa ko ladke par garv hai — aur wahi batate hain use kaise maarna hai. | P3C04S04 INSIDE THE WHEEL — SWORD, WHEEL AND MACE |
+| 2 | 16:45 | P3C04S07 EXT. KURUKṢETRA — DAY FOURTEEN — AROUND THE GURU | Guru ko haraana nahi — unki pradakshina kar ke aage nikal jaana. | P3C04S08 EXT. MID-BATTLE — THE HORSES BATHED |
+
+## P3C05 · रात्रि और द्रोण (21:00) — 2 breaks
+
+| # | at | after scene | why they wait (hook) | back with |
+|---|---|---|---|---|
+| 1 | 8:00 | P3C05S03 EXT. PĀṆḌAVA LINES — KṚṢṆA DANCES | Sab ro rahe hain — aur Kṛṣṇa hans rahe hain, naach rahe hain. | P3C05S04 EXT. KURUKṢETRA — DAY FIFTEEN — DRUPADA AND VIRĀṬA FALL |
+| 2 | 13:00 | P3C05S05 EXT. KURUKṢETRA — DAY FIFTEEN — "AŚVATTHĀMĀ HATAḤ" | Jisne kabhi jhooth nahi bola — uske munh se aadha sach. Aur rath, jo chaar angul upar chalta tha, zameen chhoo leta hai. | P3C05S06 EXT. DROṆA'S CHARIOT — DROṆA IN YOGA — THE HEAD TAKEN |
+
+## P3C06 · सूर्यपुत्र (21:25) — 2 breaks
+
+| # | at | after scene | why they wait (hook) | back with |
+|---|---|---|---|---|
+| 1 | 8:30 | P3C06S03 INT. YUDHIṢṬHIRA'S TENT — THE BROTHERS' QUARREL | Wo drishya jo koi serial nahi dikhata — Arjuna apne bade bhai par talwaar uthata hai. | P3C06S04 EXT. KURUKṢETRA — DAY SEVENTEEN — DUḤŚĀSANA — HORROR ELEVATION |
+| 2 | 15:15 | P3C06S06 EXT. KURUKṢETRA — KARṆA AND ARJUNA — THE SERPENT | Ek baan jo sir ke liye tha — Kṛṣṇa ke pairon ne rath ko dharti mein dhansa diya. | P3C06S07 EXT. KURUKṢETRA — THE WHEEL — "TAB DHARMA KAHĀN GAYĀ THĀ?" |
+
+## P3C07 · गदा (28:30) — 3 breaks
+
+| # | at | after scene | why they wait (hook) | back with |
+|---|---|---|---|---|
+| 1 | 8:25 | P3C07S04 EXT. DVAIPĀYANA LAKE — "PAANI KE NEECHE EK RAJA" | Sab kuch jeet chuka raja — ek vachan se sab phir daanv par laga deta hai. | P3C07S05 EXT. DVAIPĀYANA LAKE — "PHIR SE WAHI JUAA" |
+| 2 | 14:00 | P3C07S07 EXT. SAMANTAPAÑCAKA — THE THIGH | Ek kshan — aur dharti kaanp uthti hai. | P3C07S08 EXT. SAMANTAPAÑCAKA — "GĀY! GĀY!" |
+| 3 | 21:40 | P3C07S10 EXT. SAMANTAPAÑCAKA — DUSK — "MUJHSE ACHCHHA ANT KISKA?" | Haara hua raja jeetne walon ko unka sach sunaata hai — aur aasmaan uske paksh mein phool barsaata hai. | P3C07S11 EXT. THE EMPTY KAURAVA CAMP → THE OGHAVATĪ — THE CHARIOT BURNS |
+
+## P3C08 · सौप्तिक (29:15) — 3 breaks
+
+| # | at | after scene | why they wait (hook) | back with |
+|---|---|---|---|---|
+| 1 | 8:15 | P3C08S04 EXT. THE GATE — THE GOLDEN ALTAR — MAHĀDEVA | Ek manushya khud ko aag mein home karta hai — aur Mahādev muskura kar uske sharir mein utar aate hain. | P3C08S05 INT. PĀṆḌAVA CAMP — DHṚṢṬADYUMNA'S TENT |
+| 2 | 15:15 | P3C08S08 EXT. THE CAMP GATE — FIRE — "SAUBHĀGYA!" | Dwaar par do boodhe — aur koi bhi zinda bahar nahi nikalta. | P3C08S09 EXT. SAMANTAPAÑCAKA — GREY DAWN — "MAIN INDRA KE BARABAR" |
+| 3 | 22:45 | P3C08S12 EXT. THE BURNT CAMP — "WOH BRAHMAŚIRAS JAANTA HAI" | Woh aadmi jisne Kṛṣṇa se Sudarśana maanga tha — aur use hila bhi na saka. | P3C08S13 EXT. THE GAṄGĀ — "APĀṆḌAVĀYA!" |
+
+## P3C09 · शान्त (22:45) — 2 breaks
+
+| # | at | after scene | why they wait (hook) | back with |
+|---|---|---|---|---|
+| 1 | 6:45 | P3C09S03 EXT. THE FIELD OF WOMEN — "YATO DHARMAS TATO JAYAḤ" | Ek maa ki aankhon par patti hai — aur woh poora maidan dekh rahi hai. | P3C09S04 EXT. THE FIELD OF WOMEN — THE CURSE |
+| 2 | 14:30 | P3C09S07 EXT. THE ARROW-BED — "TUMHARE SAAMNE MAIN KYA BOLOON?" | Mṛtyu-shaiyya par pada guru — aur Bhagwān kehte hain: "ab peeda nahi hogi; bolo." | P3C09S08 EXT. THE ARROW-BED — THE FIFTY-EIGHTH NIGHT |
+
+## P3C10 · स्वर्गारोहण (32:15) — 3 breaks
+
+| # | at | after scene | why they wait (hook) | back with |
+|---|---|---|---|---|
+| 1 | 7:00 | P3C10S03 EXT. THE FOREST — THE FIRE | Hamara sutradhaar aakhri baar dikhta hai — aag se bachkar, Himālaya ki or akela. | P3C10S04 EXT. DVĀRAKĀ → PRABHĀSA — MAUSALA |
+| 2 | 15:15 | P3C10S06 EXT. THE SEA AND THE ROAD — "YEH AB NAHI RAHA" | Jis dhanush ne devtaon ko haraaya — woh aaj gwaalon ke saamne nahi jhukta. | P3C10S07 EXT. THE RED SEA → THE HIMĀLAYA — MAHĀPRASTHĀNA |
+| 3 | 23:45 | P3C10S09 SVARGA → THE ROAD DOWN — "MAIN YAHIN RAHOONGA" | Swarg mein shatru, narak mein bhai — aur raja narak chunta hai. | P3C10S10 SVARGA — THE ILLUSION ENDS |

@@ -1,0 +1,210 @@
+# 04 · Places over time: the same room, years later
+
+What this file is for: many places return after years. This file says what each place looks like at each time, what may change, and what must never change. If a hall from Part 1 comes back in Part 2 or 3, it is built from the same plan, with the same pillars, the same seats, and the marks that time has left on it.
+
+**How to read it**
+
+- **STATE** = the condition of the place in that window. **WINDOW** = CE verses. The checker takes every finished scene and looks for a state here.
+- **NEVER CHANGES** = the anchors: three or four things that let the audience know the place in one second.
+- Full picture text of each place: `04_Production/02_Location_Bible.md`. Sizes and set plans: `05_Design_Registers_P01-04/03_SETS_LOCATIONS.md`.
+- What the CE does not say is marked [DESIGN]. It is locked all the same.
+
+---
+
+## 1. Three rules
+
+1. **One plan, one north.** Each big hall has a fixed plan (§2). Doors, king's seat, light: always on the same side. The camera may cross the room, the room may not turn.
+2. **Time leaves marks, one way only.** Bronze gets darker, painted walls lose colour, steps get worn. Nothing becomes new again unless the CE says somebody rebuilt or decorated it. [DESIGN]
+3. **A memory is the old frame.** When a person remembers a place, we use the first film's own shots (`07_RECALL_SCENES.md`), not a new set in a new light.
+
+## 2. Fixed plans of the big halls
+
+### 2.1 The dyūta-sabhā (the dice hall)
+
+**CE:** a thousand pillars worked with gold and beryl, a hundred doors, gateways crowned with crystal, a krośa long and wide (2.51.17); painted golden seats (2.51.19); the kings come in behind Dhṛtarāṣṭra; Bhīṣma, Droṇa, Kṛpa and Vidura follow, not glad (2.53.17–18); they take the many lion-seats in pairs and singly (2.53.19).
+
+**Plan [DESIGN, locked]:**
+
+```
+                         NORTH  (long wall, fifty doors)
+      Karṇa   Duḥśāsana   Duryodhana   |   the other sons, Vikarṇa in the second row
+                             ŚAKUNI
+                               ▼
+ WEST  Dhṛtarāṣṭra's   ( open floor )   [ THE BOARD ]   ( long carpet )   great doors  EAST
+       raised seat      Draupadī stands                                   crystal arch
+                        here
+                               ▲
+                          YUDHIṢṬHIRA
+      Vidura  Bhīṣma   Bhīma  Arjuna  Nakula  Sahadeva   |   the kings, in pairs
+              Droṇa  Kṛpa
+                         SOUTH  (long wall, fifty doors)
+```
+
+- The blind king sits in the west, facing the great doors in the east. The morning sun comes in along the carpet, behind everybody who enters.
+- Śakuni sits north of the board, Yudhiṣṭhira south of it. Duryodhana sits behind Śakuni, near enough to put a hand on his shoulder (P1C07S01).
+- The elders sit at the king's right hand, in the south-west. Vidura's seat is nearest to the king: he only needs four steps (P1C07S03).
+- Behind them: Somadatta, Bāhlīka, Aśvatthāman, Yuyutsu, Bhūriśravas (all named at 2.66.25–26).
+- The open floor between the board and the king is where Draupadī stands, where the cloths fall, where Duḥśāsana sits down in shame.
+- She is brought in by the great doors in the east: she crosses the whole length of the hall, past every king.
+- The way to the inner rooms is the last door in the west wall, behind the king. Gāndhārī comes from there.
+- **Light over the first day:** sun on the carpet (the gems) → light only from above (the brothers) → side light, dust (Draupadī) → low red light through the western lattice (the boons). [DESIGN]
+- **Second game:** the same seats, half of them empty, the lamps not relit, the long carpet dragged out of line. [DESIGN]
+
+If the war ever makes someone remember "the hall", this is the hall. The empty seat of a man who has died stays in its place.
+
+### 2.2 Hāstinapura's royal court
+
+**Plan [DESIGN, locked]:** an older, heavier hall than the dice hall: sal-wood and stone, painted walls. The throne platform is in the north, six steps high, with ONE lion-footed gold seat. Great doors in the south. Elders on the king's right (west), ministers and sons on his left (east). High windows in the east wall: the court has morning light.
+
+**NEVER CHANGES:** the lion-footed seat, the six steps, the row of lamp niches behind it.
+
+### 2.3 Maya's hall
+
+**CE:** golden trees, ten thousand kiṣkus all round (2.3.19); inside, a lotus pond with beryl leaves and jewel stalks (2.3.27–29) that many kings do not recognise as water (2.3.30); shade trees, woods and ponds around it (2.3.31–32); eight thousand red-eyed Kiṃkaras guard it (2.3.25–26). The crystal floor that looks like water, the pond that looks like floor, the open door that is shut and the shut door that is open (2.43.3–10).
+
+**Plan [DESIGN, locked]:** main axis west–east. First the crystal floor, then, thirty steps on, the lotus pond, then the false door in the south wall and, six steps from it, the real one. The throne end is in the east. So Duryodhana's three mistakes happen in one walk, always in this order (floor, pond, door), and his own telling at 2.46 uses the same walk.
+
+### 2.4 The Rājasūya ground
+
+**CE:** the inner altar-space, full of ṛṣis like a sky full of stars, no one there without a vow (2.33.8–9); the sadas crowded with kings and brāhmaṇas (2.31.25); lodgings white as Kailāsa with golden lattices (2.31.20–23).
+
+**Plan [DESIGN, locked]:** the altar in the east, Yudhiṣṭhira west of it, facing east. Kṛṣṇa's seat of honour at his right hand. The kings in a half circle to the west and south. Śiśupāla rises from the south side, front row: between him and Kṛṣṇa there is only open floor. In 2.42 that floor is where he falls.
+
+### 2.5 Virāṭa's court (Part 2)
+
+Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-eye and gold by the king's couch [DESIGN]. The royal seats in the west. Kaṅka sits at the king's left hand. The doorway is where Kīcaka's kick happens (4.15) and where the Pāṇḍavas come in on the third day and sit down on the royal seats (4.65). Same doorway, same seats: that is the answer to the kick.
+
+---
+
+## 3. Every place of Films 1A and 1B up to B09
+
+| PLACE | STATE | WINDOW (CE) | HOW IT LOOKS NOW | NEVER CHANGES |
+|---|---|---|---|---|
+| LOC_SARPASATTRA | the snake sacrifice, burning | 1.1 – 1.56 | flames twenty feet high, dusk or night; every return to the frame is the same evening | the deep brick altar, the sal posts, the hills of Takṣaśilā behind |
+| LOC_BRAHMA_SABHA | timeless | 1.91 | no hour, no season | one plain seat, the long pale road |
+| LOC_VASISHTHA_HERMITAGE | told tale, inlay | 1.93 | leather screen | deer and all the seasons' flowers together |
+| LOC_GANGA_HASTINAPURA | Śaṃtanu's river | 1.92 – 1.94 | empty bank, fog, clear water, no steps [DESIGN] | the three black river-stones, the bend, the sal forest opposite |
+| LOC_GANGA_HASTINAPURA | the river of rites | 1.96 – 1.119 | packed-earth steps now; pyre smoke in 1.118 and 1.119 | the same three stones |
+| LOC_GANGA_HASTINAPURA | after the exile | 2 – 5 ; 11 – 15 | the steps are worn, the third stone has sunk to its shoulder [DESIGN] | the same three stones; Karṇa prays beside them |
+| LOC_GANGA_ARROWDAM | one afternoon | 1.94 | river held back by arrows | seen once, never again |
+| LOC_HASTINAPURA_CITY | Śaṃtanu's city | 1.93.45 – 1.95 | clean, half as many roofs | the citadel rise, the Vardhamāna gate |
+| LOC_HASTINAPURA_CITY | the golden age | 1.96 – 1.106 | full like the ocean, festival cloth, fields green up to the moat (1.102) | the same |
+| LOC_HASTINAPURA_CITY | mourning | 1.107 – 1.119.12 | omens at Duryodhana's birth; then white cloth for Pāṇḍu; Kuntī and the five boys come in by the Vardhamāna gate (1.117.8) | the same |
+| LOC_HASTINAPURA_CITY | Dhṛtarāṣṭra's city | 1.119.13 – 2.71 | richest and most crowded | the same |
+| LOC_HASTINAPURA_CITY | the walk-out | 2.71 – 3.1 | streets full of weeping people; they leave by the SAME Vardhamāna gate (3.1.9), now facing outward | the same gate as 1.117.8: same angle, turned round |
+| LOC_HASTINAPURA_CITY | the city without them | 3.2 – 5 | shutters, fewer lamps [DESIGN]; decorated again only for Kṛṣṇa's embassy | the same |
+| LOC_HASTINAPURA_CITY | after the war | 12 – 17 | widows' white on every roof [DESIGN], then Yudhiṣṭhira's slow repair | the same |
+| LOC_HASTINAPURA_COURT | Śaṃtanu, then the two boys | 1.94 – 1.96 | new gold, few people, morning | §2.2 |
+| LOC_HASTINAPURA_COURT | Bhīṣma's regency | 1.96.47 – 1.106 | the seat often empty, Bhīṣma on the lowest step beside it, never in it [DESIGN] | §2.2 |
+| LOC_HASTINAPURA_COURT | Pāṇḍu's crown; then the king away | 1.103.15 – 1.119 | captured banners on the west wall after his campaign [DESIGN] | §2.2 |
+| LOC_HASTINAPURA_COURT | Dhṛtarāṣṭra's court | 1.119 – 2.50 | a footstool and a rail for the blind king [DESIGN]; darker, more lamps | §2.2 |
+| LOC_HASTINAPURA_COURT | the thirteen years | 3.1 – 4 | less people, Vidura's seat empty in 3.6 and filled again in 3.7 | §2.2 |
+| LOC_HASTINAPURA_COURT | the embassies | 5 | packed with kings; Kṛṣṇa's day | §2.2 |
+| LOC_HASTINAPURA_COURT | Yudhiṣṭhira's | 12 – 17 | many empty seats; the same lion-footed seat | §2.2 |
+| LOC_HASTINAPURA_CHAMBERS | Satyavatī's years | 1.94.54 – 1.106 | silk, one lamp, a river-wind through the lattice [DESIGN] | carved window screen with lotus pattern |
+| LOC_HASTINAPURA_CHAMBERS | the blind king's rooms | 1.119 – 5 | no mirrors, everything within reach of a hand, one lamp for other people [DESIGN] | the same screen |
+| LOC_HASTINAPURA_CHAMBERS | after the war | 11 – 15 | almost bare | the same screen |
+| LOC_DYUTA_SABHA | being built | 2.45.46 – 2.51.19 | scaffolds, thousands of craftsmen, crystal lifted into place | §2.1 |
+| LOC_DYUTA_SABHA | the first game | 2.52.37 – 2.65 | new, glittering, packed; the light goes round from east to west | §2.1 |
+| LOC_DYUTA_SABHA | the second game and after | 2.66 – 2.72 | half empty, carpet out of line, lamps not relit | §2.1 |
+| LOC_WOMENS_QUARTERS | the birth years | 1.107 – 1.119 | lotus pool full, lamps, maids | latticed stone, lotus pool |
+| LOC_WOMENS_QUARTERS | the day of the dice | 2.60 – 2.70 | the Pāṇḍavas' guest rooms beside the king's women's rooms; a cloth left on the floor where she was seized [DESIGN]; that cloth still lies there at 2.70 | the same |
+| LOC_YAMUNA_FERRY | Satyavatī's landing | 1.94.41 – 1.94.45 ; 1.99.6 – 1.99.11 | late afternoon, mist; in the memory it is younger water and an older boat [DESIGN] | the long wooden boat |
+| LOC_YAMUNA_DVIPA | told tale, inlay | 1.57 ; 1.99 | leather screen | — |
+| LOC_DASA_SETTLEMENT | the king comes; the vow | 1.94.46 – 1.94.94 | dusk first; full day for the vow | the great tree over the open ground |
+| LOC_KASHI | the svayaṃvara broken | 1.96 | day | painted pavilions; the road north |
+| LOC_NIYOGA_CHAMBER | the nights | 1.100 – 1.101 | white linen, lamps; the lamps burn for Ambikā, one is put out in our minds only: the CE says they burned (1.100.4) | the same bed, three nights |
+| LOC_DHARMA_SADANA | told tale, inlay | 1.101 | leather screen | — |
+| LOC_KURU_PLAIN | Citrāṅgada's duel | 1.95 | fog on the Hiraṇvatī, two men, three years (1.95.8) | the river bend, the lone thorn tree |
+| LOC_KURU_PLAIN | the golden age | 1.102 | green, high crops, no army | the same bend and tree |
+| LOC_KURU_PLAIN | the war | 5 – 11 | red-brown, treeless but for that thorn tree, black with people | the same bend and tree |
+| LOC_GANDHARA | the asking | 1.103 | cold daylight, snow in the windows | — |
+| LOC_KUNTIBHOJA | the guest and the mantra | 1.104 | dawn terrace, one brazier | the east-facing court |
+| LOC_KUNTIBHOJA | the svayaṃvara | 1.105 | decorated, thousands of kings | the same court seen in the background |
+| LOC_KUNTIBHOJA | told in full | 3.287 – 3.292 | the SAME terrace, same light, same brazier as 1.104 | the same |
+| LOC_ASHVA_RIVER | midnight | 1.104 ; 3.292 | black water, reeds, no moon [DESIGN] | the bent reed-bank |
+| LOC_CAMPA_GHAT | the basket comes in | 1.104 ; 3.293 | day, sand, Gaṅgā | the leaning tree [DESIGN] |
+| LOC_MADRA | the bride-price | 1.105 | day | red brick, cedar doors |
+| LOC_ASHVAMEDHA | the hundred sacrifices | 1.106 | gold heaps, day | — |
+| LOC_HIMAVAT_SOUTH | Pāṇḍu's hunting years | 1.106 – 1.110 | sal trunks, mist, sunset at the deer's death | the clearing where the deer fell |
+| LOC_PANDU_ROUTE | the way north | 1.110 | one unbroken move | the hundred peaks at the end |
+| LOC_GANDHAMADANA | passed by Pāṇḍu; the Pāṇḍavas' climb | 1.110 ; 3.140 – 3.176 | first far off; later storm, meadow, plantain grove | the flowering range |
+| LOC_SHATASHRINGA | the years of births | 1.110.45 – 1.115 | huts new, then lived in; one more small bed after each birth [DESIGN] | the ledge above the clouds, three fire-altars |
+| LOC_SHATASHRINGA | the last spring | 1.116 – 1.117 | everything in flower; then the pyre | the same ledge |
+| LOC_STOREROOM | the hundred pots | 1.107 ; 1.114.8 – 1.114.14 | lamp light, guards | the long rows |
+| LOC_VIDURA_HOUSE | his wedding | 1.106 | clean courtyard, one mat, one lamp [DESIGN] | the doorstep |
+| LOC_VIDURA_HOUSE | Kuntī's thirteen years | 2.69 – 5 | the same courtyard, a second mat, a second lamp | the doorstep where she is led in (2.70.22–24) and where Kṛṣṇa will find her |
+| LOC_PALACE_GROUNDS | the boys' field | 1.102 – 1.121 | dust, fruit trees; the tree Bhīma shakes | the big fruit tree |
+| LOC_PRAMANAKOTI | the feast and the river | 1.119 | pavilions by day, lamps by night, black fast water | the raised spot over the deep water |
+| LOC_PALACE_KITCHEN | the princes' dining hall | 1.119 – 1.123 | mats in rows, clay hearths; the lamp that goes out (1.123.2–4) | the same mats |
+| LOC_TAPOVANA | hermitages of many years | 1.101 ; 1.120 – 1.122 ; 1.174 | each a different forest clearing: Māṇḍavya's, Śaradvat's, Bharadvāja's, Paraśurāma's, Dhaumya's at Utkocaka | leaf huts, one fire |
+| LOC_AHICCHATRA | the friend's gate; the city given to Droṇa | 1.121 – 1.128 | gate shut on Droṇa; later the same gate opens for him as king | the brick gate |
+| LOC_HASTINAPURA_OUTSKIRTS | the well | 1.122 | day | the stone-lined well |
+| LOC_DRONA_ASHRAMA | the school | 1.122.46 – 1.128 | bare new ground; year by year more marks on the target posts [DESIGN] | the tall tree with the target bird |
+| LOC_DRONA_ASHRAMA | Dhṛṣṭadyumna's school | 1.155 | the posts old and split | the same tree |
+| LOC_SAL_FOREST | forests of the road | 1.94 – 1.176 | Śaṃtanu's hunt; Ekalavya's clearing; the Hiḍimba farewell; the road north | the CE names different forests: never the same clearing twice, except Ekalavya's |
+| LOC_GANGA_SHALLOWS | the crocodile | 1.123 | warm shallow water, sand | — |
+| LOC_RANGABHUMI | the arena | 1.124 – 1.127 | morning, full; noon dust; torches at the end (1.127.18–19); the iron boar on its post after his arrows | the king's gold gallery in the north, the gate opposite [sides: DESIGN] |
+| LOC_KAMPILYA | the city that lost | 1.128 | dust, broken gate, Drupada tied | brick ramparts |
+| LOC_KAMPILYA | the wedding city | 1.176 – 1.199 | repaired, flags, feast; the gate has newer bricks [DESIGN] | the same ramparts |
+| LOC_YAJA_ASHRAMA | a year of service | 1.155 | through the seasons | the Kalmāṣī bank |
+| LOC_DRUPADA_ALTAR | born from fire | 1.155 | night; dark ash ring after | the altar shape: the flames open like a door |
+| LOC_VARANAVATA_TOWN | the welcome | 1.134 | day, decorated | the great gate |
+| LOC_VARANAVATA | the house, whole | 1.134.11 – 1.136 | beautiful, new, smelling of fat and lac (1.134.13) | the moat, the armoury side, the hidden floor door |
+| LOC_VARANAVATA | burning, then ash | 1.136.10 – 1.137 | wind and fire; at dawn six bodies and the burned builder (1.137.7–8) | the same moat |
+| LOC_FOREST_NIGHT | the night after the fire | 1.136 – 1.142 | the big banyan; six tired people under it | the banyan |
+| LOC_FOREST_NIGHT | other nights | 3.12 ; 3.60 | never the same banyan | — |
+| LOC_EKACHAKRA | the brāhmaṇa's house | 1.144 – 1.156 | poor, clean, two rooms; sorrow, then peace | the inner room wall they listen through |
+| LOC_BAKA_FOREST | Baka's | 1.151 | whole trees, then broken ones | — |
+| LOC_GANGA_NIGHT | the gandharva's river | 1.158 – 1.159 | black water, one burned chariot | — |
+| LOC_GANGA_NIGHT | Gaṅgādvāra | 1.206 | many agnihotra fires at evening; sunrise | where the river leaves the hills |
+| LOC_SVAYAMVARA_ARENA | the svayaṃvara | 1.176 – 1.181 | sixteenth day, full (1.176.28–30); flower rain; broken benches after the fight | canopy, white mansions, the target high above |
+| LOC_POTTER_HUT | the first home of the six | 1.176 – 1.185 | clay, one hearth; the row where they sleep: Kuntī at the head, Draupadī at the feet (1.184.9) | the wheel |
+| LOC_KHANDAVAPRASTHA | the wild place | 1.199.26 – 1.199.28 | terrible forest | the Yamunā bend |
+| LOC_KHANDAVAPRASTHA | the new city | 1.199.29 – 2.44 | white walls, gates like Garuḍa's wings, growing richer | the two-winged gate |
+| LOC_KHANDAVAPRASTHA | left behind | 2.45 – 5 | seen only from outside; nobody in the CE takes us in | the two-winged gate |
+| LOC_INDRAPRASTHA_HALL | the first hall | 1.199 – 2.1 | timber, lamps, weapons on racks | the armoury door Arjuna goes through (1.205.18–21) |
+| LOC_INDRAPRASTHA_HALL | the years of empire | 2.2 – 2.58 | richer cloth, more servants | the same armoury door |
+| LOC_NAGA_PALACE | under the river | 1.206 | blue light, a fire that burns under water | — |
+| LOC_MANALURA | Citrāṅgadā's city | 1.207 – 1.209 ; 14.77 – 14.82 | timber and shell; years later, a son of the same face | the sea wall |
+| LOC_TIRTHA_FORDS | the five fords | 1.208 | crocodiles, no people | five different waters |
+| LOC_TIRTHA_FORDS | roads and rivers | 2.18 ; 3.80 – 3.140 | travel plates | — |
+| LOC_PRABHASA | the friends meet | 1.210 | bright sea, clean sand | the dunes and the eraka reeds: they stand there already, harmless |
+| LOC_PRABHASA | the end of the Vṛṣṇis | 16 | the same reeds | the same dune line, same angle as 1.210 |
+| LOC_RAIVATAKA | the first night of the two friends; the festival | 1.210 – 1.212 | quiet and decorated first (1.210.8); then lamp-trees, gem houses | the road down to the city |
+| LOC_DVARAKA_CITY | at its height | 1.210 – 5 | white houses, crowded balconies | the sea-gate |
+| LOC_DVARAKA_CITY | the sea comes | 16 | the same street, water | the sea-gate |
+| LOC_DVARAKA_SUDHARMA | the council | 1.212 – 1.213 | a hundred lion-seats, the great drum | the drum |
+| LOC_YAMUNA_GROVE | the picnic | 1.214 – 1.216 | afternoon; two seats apart from the crowd | the two seats |
+| LOC_KHANDAVA | green | 1.214 – 1.216.31 | thick, wet, loud with birds | the line of the Yamunā |
+| LOC_KHANDAVA | burning | 1.216.32 – 1.219 | seven flames all round; storm and arrow-roof above | the same |
+| LOC_KHANDAVA | ash | 1.225 – 2.1 | black stumps, thin smoke, a green riverbank edge (1.225.19) | the same |
+| LOC_MAYA_SABHA | promised, measured | 2.1 – 2.3.18 | strings and pegs on ten thousand cubits of ground | §2.3 |
+| LOC_MAYA_SABHA | new | 2.3.19 – 2.42 | finished in fourteen months (2.3.34); Kiṃkaras above | §2.3 |
+| LOC_MAYA_SABHA | the guest who falls | 2.43 – 2.49 | nearly empty after the sacrifice: his steps echo | §2.3; the same walk in his own telling (2.46) |
+| LOC_GIRIVRAJA | on Pāṇḍu's road of conquest | 1.105 | far off, one plate; King Dārva of Magadha is killed there (1.105.10); Jarāsaṃdha comes later | five hills |
+| LOC_GIRIVRAJA | Jarāsaṃdha's city | 2.18 – 2.22 | festive; the Caitya peak broken after 2.19; the prison opened after 2.22 | five hills, the broken peak |
+| LOC_DIGVIJAYA | the four quarters | 2.23 – 2.29 | four roads, four colours of light | one banner per brother |
+| LOC_RAJASUYA | getting ready; the kings come | 2.30 – 2.32 | new shelters, white lodgings | §2.4 |
+| LOC_RAJASUYA | the first honour and Śiśupāla | 2.33 – 2.42 | full; the wind drops when he falls; rain from a clear sky (2.42.25) | §2.4 |
+| LOC_RAJASUYA | in Duryodhana's memory | 2.45 – 2.49 | the same frames, his colour: greener, sharper [DESIGN] | §2.4 |
+| LOC_HASTINAPURA_ROAD | roads of three generations | 1.96 – 5 ; 11 – 15 | the same avenue of trees, taller in each generation [DESIGN] | the milestone stone [DESIGN] |
+| LOC_GANGA_EXILE | the first nights | 3.1 – 3.4 | the great banyan Pramāṇa (3.1.39), fires, brāhmaṇas | the banyan |
+| LOC_KAMYAKA | Kirmīra's night | 3.12 | pitch dark, trees torn | the Sarasvatī bank, the desert edge |
+| LOC_KAMYAKA | the exile home | 3.6 – 3.7 ; 3.13 – 3.24 ; 3.37 – 3.90 ; 3.180 – 3.260 | bark huts, one fire-altar; in the later years the altar is higher and the huts are mended [DESIGN] | the same bank |
+| LOC_DVAITAVANA | the lake home | 3.25 – 3.37 ; 3.174 – 3.180 ; 3.227 – 3.243 ; 3.295 – 3.299 | end of the hot season, everything in flower (3.25.17–19); later visits other seasons | the great creeper-hung tree (3.25.24–26), the shape of the lake |
+| LOC_SAUBHA | over the sea | 3.15 – 3.23 | whole; sawn in two; on fire, falling | the shape like Meru's peak |
+| LOC_HIMALAYA | Arjuna's five months | 3.38 – 3.43 | thorns, then flowers; the boar's fall | the white slope |
+| LOC_HIMALAYA | the climb of the others | 3.140 – 3.176 | storm, snow, meadow | the same white slope in the distance |
+| LOC_AMARAVATI | Indra's city | 3.43 – 3.45 ; 3.161 – 3.171 | soft light without a sun | the gate with the elephant |
+| LOC_SHAMI_CREMATION | the hiding | 4.5 | dusk; bundles tied; a corpse on a branch | the hill, the great śamī, the path below |
+| LOC_SHAMI_CREMATION | the taking down | 4.38 – 4.41 | ten months later, the ropes grey, the corpse a bundle of bones [DESIGN] | the same branch |
+
+## 4. Places waiting for their scenes
+
+These places have a design in the Location Bible. Their state row is written when their scene is written from the CE.
+
+- **Part 2, second half of the Vana:** `LOC_NIVATAKAVACHA`, `LOC_PYTHON_CAVE`, `LOC_ROADSIDE_CAMP`, `LOC_UNDERWORLD`, `LOC_YAKSHA_LAKE`.
+- **Virāṭa's year:** `LOC_VIRATA_COURT` (plan in §2.5), `LOC_VIRATA_PALACE`, `LOC_VIRATA_PLAINS`.
+- **Before the war:** `LOC_UPAPLAVYA`, `LOC_DVARAKA_CHAMBER`, `LOC_SHALYA_ROAD`, `LOC_HIRANVATI_CAMP`, `LOC_KAURAVA_CAMP`.
+- **The war and after:** `LOC_KURU_ARROWBED`, `LOC_BANYAN_NIGHT`, `LOC_PANDAVA_CAMP_NIGHT`, `LOC_DVAIPAYANA_LAKE`, `LOC_SAMANTAPANCHAKA`, `LOC_OGHAVATI`, `LOC_GANGA_VYASA`, `LOC_STRI_FIELD`, `LOC_GANGA_TIRTHA`, `LOC_FOREST_HERMITAGE`, `LOC_KRISHNA_FOREST`, `LOC_WEST_ROAD`, `LOC_SEA_SHORE`, `LOC_HIMALAYA_SNOW`, `LOC_SVARGA`, `LOC_NARAKA_ROAD`.
