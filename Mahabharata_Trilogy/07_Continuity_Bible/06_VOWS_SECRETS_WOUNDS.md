@@ -25,6 +25,7 @@ What this file is for: an actor must know, in every scene, what the character ha
 | Bhīma | break THAT thigh with the mace (2.63.14) | A34, P1C07S19 | 9.57.43–45 | the left thigh, shown (2.63.12). In the duel the blow breaks both |
 | Bhīma | his foot on the head (2.68.28) | A35, P1C07S30 | 9.58.4–5, 12: with the left foot | "गौः गौः" of 2.68.19: Bhīma gives it back twice, over Duḥśāsana (8.61.11) and over Duryodhana (9.58.4, 7), in the same rhythm |
 | Arjuna | Karṇa and all who follow him (2.68.32–35) | A35 | 8.67.24 | quiet, almost without anger |
+| Arjuna | "Except to counter weapons, I will not use the divine weapons on human beings" (3.164.26); the rule is Śiva's (3.163.49–50) and Nārada's (3.172.18–21) | B16, `P2C04S05`, `P2C04S04`, `P2C04S09` | the whole war (WAR SLOT): each time he puts a divine arrow on the string, the target must already be a weapon | his hand that opens and leaves the string |
 | Sahadeva | Śakuni with all his family (2.68.39–41) | A35 | 9.27.29 (Ulūka, his son, first), 9.27.55–59 | the great arm raised (2.68.37) |
 | Nakula | the sons of Dhṛtarāṣṭra who spoke those words (2.68.43–45) | A35 | the war | dust on his whole body (2.71.17) |
 | Draupadī | not a vow but a word: their women will come back with loose hair in the fourteenth year (2.71.19–20) | A36, P1C07S32 | the field of women, Parva 11 | loose hair, wet cloth, the same road, walking the other way |
@@ -32,6 +33,7 @@ What this file is for: an actor must know, in every scene, what the character ha
 | Dhṛṣṭadyumna | "I will kill Droṇa; Śikhaṇḍin the grandfather; Bhīma Duryodhana; Arjuna Karṇa" (3.13.118) | B05 | all four | four names, four deaths, in this order in the war |
 | Karṇa | he will not wash his feet until Arjuna is dead (3.243.15; still kept at 8.46.38) | 1B | never paid | dust on his feet in every later scene until his death |
 | Indra | the fear of Karṇa that sits in Yudhiṣṭhira's mind he will take away when Arjuna is back (3.89.20) | B11, `P2C03S18` | 3.284–3.294: he begs the armour and the earrings (B22) | the same close-up of Yudhiṣṭhira by a small fire |
+| Nārada | to Yudhiṣṭhira: "you too will see them in battle" (3.172.22) | B16, `P2C04S09` | the war | the king's face when everyone else breathes out |
 | Yudhiṣṭhira | truth is to be guarded, not the kingdom (3.120.26) | B11, `P2C03S22` | tested in the war (Droṇa, Parva 7) | dirt on his face, and Kṛṣṇa beside him |
 | Hanumān | he will swell Bhīma's lion-roar with his own, and cry out from Vijaya's banner (3.150.14–15) | B13, `P2C03S38` | the war (Arjuna's ape banner) | a tail raised like a flagstaff |
 | Arjuna | a secret vow: death to the one who tells him to give Gāṇḍīva away (8.49.9) | WAR SLOT | 8.49 | nobody on screen may say it earlier, even as a joke |

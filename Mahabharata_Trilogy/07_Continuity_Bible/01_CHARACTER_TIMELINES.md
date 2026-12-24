@@ -86,8 +86,9 @@ Where the CE is silent, the detail is [DESIGN]. It is still locked.
 | ARJ_R | 2.68.1 – 2.72.36 ; 3.1.1 – 3.4.10 | 41 | ~39 | beard as in the hall | ruru deerskin, plain lower cloth; at the gate Gāṇḍīva and the quivers (3.1.9) | gold | He walks out scattering sand (2.71.5) |
 | ARJ_E | 3.5.1 – 3.38.13 ; 3.174 – 4.5.31 | 41 to 53 | 39–51 | longer beard, matted locks tied up | black deerskin and bark; Gāṇḍīva when a shot names it; after Indra's world the kirīṭa is packed away [DESIGN] | gold |  |
 | ARJ_L | 3.38.1 – 3.39.20 | 42 | ~40 | as ARJ_E | mail, arm-guard, iguana finger-guards, sword, Gāṇḍīva, two quivers (3.38.11, 15–16) | | The road north |
-| ARJ_M | 3.39.1 – 3.48.41 | 42 to 47 | 40–45 | matted locks bright from bathing (3.39.24) | kuśa garment, staff, deerskin (3.39.21); Gāṇḍīva | the kirīṭa (Indra gives it at 3.165.13) | Same dress in Indra's city: the CE names no change |
-| ARJ_F | 3.161.1 – 3.173.22 | 47 | ~45 | groomed beard, **the kirīṭa on his head** (3.161.19–20) | heavenly garland and garments, armour that cannot be cut (3.165.13–14) | | He comes down in Indra's chariot; also his own tale (3.163–3.171) |
+| ARJ_M | 3.39.1 – 3.48.41 ; 3.163.9 – 3.165.12 | 42 to 47 | 40–45 | matted locks bright from bathing (3.39.24) | kuśa garment, staff, deerskin (3.39.21); Gāṇḍīva | the kirīṭa (Indra gives it at 3.165.13) | Same dress in Indra's city: the CE names no change |
+| ARJ_F | 3.161.17 – 3.173.22 | 47 | ~45 | groomed beard; **matted locks under the kirīṭa** (3.161.19; 3.162.10) | gold garland, new ornaments, heavenly garments (3.161.19; 3.171.4–6) | armour, any weapon in the look | He comes down in Indra's chariot; he tells his own tale in this dress (3.163–3.171) |
+| ARJ_Y | 3.165.13 – 3.170.62 ; 3.172.1 – 3.172.23 | 47 | ~45 | groomed beard; matted locks under the kirīṭa | **Indra's armour** (3.165.14; 3.172.5), Gāṇḍīva with the unwearing string, two quivers, the conch | the bark and deerskin of his tapas | In his tale after Indra arms him; and on the last morning, when he shows the weapons |
 | ARJ_G | 4.10.1 – 4.40.22 ; 4.63.1 – 4.64.37 | 53 to 54 | 51–52 | long hair spread loose (4.10.2), braid (4.2.22; 4.36.27); smooth face [DESIGN] | a woman's ornaments, big earrings, long gold-set conch bangles (4.10.1); two red garments when he runs (4.36.27) | weapons, kirīṭa, a claim that bangles "hide" the scars | Bṛhannaḍā |
 | ARJ_X | 4.40.23 – 4.62.11 | 54 | ~52 | smooth face; **white cloth tied over curly black hair (4.40.24)** | bright hand-guards (4.40.23), the two red garments girded tight, Gāṇḍīva, two quivers | bangles; the crown on his head [the CE calls him *kirīṭin* here, 4.49.2, as a name; read again at B39] | The battle in Virāṭa's plain |
 | ARJ_H | 5.150 – 11 | 55 | ~53 | short beard with first grey [DESIGN]; the kirīṭa over a white cloth | bronze-scaled armour, Gāṇḍīva, two quivers, Devadatta | bangles | The war |
@@ -407,15 +408,15 @@ These people have one look, or two far apart. The window is what matters.
 | IND_A | 3.38.28 – 3.38.45 | — | ageless | |
 | IND_B | 1.57 – 1.225 ; 3.42 – 3.172 ; 18 | — | ageless | |
 | IND_C | 3.294 | — | old | |
-| SHV_A | 3.40.1 – 3.40.61 | — | ageless | |
-| SHV_B | 3.39.1 – 3.41.26 ; 3.256 ; 5 – 10 | — | ageless | |
-| UMA_A | 3.40.1 – 3.41.26 | — | ageless | |
+| SHV_A | 3.40.1 – 3.40.61 ; 3.163.19 – 3.163.39 | — | ageless | |
+| SHV_B | 3.39.1 – 3.41.26 ; 3.163.40 – 3.163.53 ; 3.172.14 ; 3.256 ; 5 – 10 | — | ageless | |
+| UMA_A | 3.40.1 – 3.41.26 ; 3.163.42 – 3.163.53 | — | ageless | |
 | YAM_A | 3.42 | — | ageless | |
 | VRN_A | 1.216.1 – 1.218.50 ; 3.42 | — | ageless | |
 | KUB_A | 3.42 ; 3.152.23 – 3.152.25 ; 3.158.14 – 3.159.32 | — | ageless | |
 | MTL_A | 3.43.1 – 3.172 | — | ageless | |
 | SHC_A | 3.42 – 3.48 | — | ageless | |
-| CTS_A | 3.43 – 3.48 | — | ageless | Teacher in Indra's city |
+| CTS_A | 3.43 – 3.48 ; 3.164.54 | — | ageless | Teacher in Indra's city |
 | CTS_B | 3.230 – 3.236 | — | ageless | The fight at the lake |
 | URV_A | 3.43 – 3.48 | — | ageless | |
 | DHA_A | 3.297 – 3.298 | — | ageless | |
@@ -482,7 +483,7 @@ The checker reads this table. Every row is a deliberate choice: a memory, a visi
 
 Only the looks in this list may have a weapon or armour inside their description. The checker stops everything else.
 
-- **The five brothers:** YUD_O, YUD_H, BHM_O, BHM_N, BHM_F, BHM_H, ARJ_O, ARJ_U, ARJ_N, ARJ_L, ARJ_F, ARJ_X, ARJ_H, NAK_O, NAK_N, NAK_H, SAH_O, SAH_N, SAH_H, YUD_P, BHM_P, BHM_Q, BHM_U, BHM_V, NAK_P, SAH_P
+- **The five brothers:** YUD_O, YUD_H, BHM_O, BHM_N, BHM_F, BHM_H, ARJ_O, ARJ_U, ARJ_N, ARJ_L, ARJ_Y, ARJ_X, ARJ_H, NAK_O, NAK_N, NAK_H, SAH_O, SAH_N, SAH_H, YUD_P, BHM_P, BHM_Q, BHM_U, BHM_V, NAK_P, SAH_P
 - **Karṇa (born armour, or ordinary armour after 3.294):** KRN_A, KRN_Y, KRN_B, KRN_F, KRN_C, KRN_E
 - **The Kauravas:** DUR_O, DUR_E, DUH_O, DUH_C, YUY_B, LKM_A, DSN_A
 - **The elders:** BHS_F, BHS_V, BHS_D, BHS_E, PAN_C, SMD_A, DRO_D, KRP_B, ASW_B, BHU_A

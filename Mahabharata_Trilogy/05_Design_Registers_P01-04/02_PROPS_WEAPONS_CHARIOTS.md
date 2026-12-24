@@ -63,7 +63,7 @@ A chariot in this film is a hero's second face. Build each hero chariot as a ful
 - the charioteer Mātali shines like molten gold.
 
 **More CE:**
-- Indra later gives Arjuna a chariot with peacock-hued horses (3.165.12).
+- Indra later gives Arjuna a chariot with peacock-hued horses (3.165.12). We show the same chariot and the same horses: 3.170.15 calls them *hari* again.
 - Mātali drops his golden goad in the Nivātakavaca darkness (3.168.14–21).
 - Arjuna returns on it to Gandhamādana; the family walks round it; Mātali leaves (3.161.17–25).
 

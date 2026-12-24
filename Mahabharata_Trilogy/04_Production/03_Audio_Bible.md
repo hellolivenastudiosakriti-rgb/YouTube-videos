@@ -159,8 +159,8 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C03_O | Four years; the road to the path that is not for men (S46) | FLOW | THM_VAN walking: bansuri and soft strings, rising with the mountain and thinning as the air thins | 0:30 |
 | MUS_P2C03_P | Kubera's peak: the conch; Maṇimat (S49–S50) | FLOW | small wind-bells alone, broken by the conch; then skins, low brass and iron; everything out for the leap | 0:43 |
 | MUS_P2C03_Q | Kubera's train; "Time had killed them already"; the curse (S52–S54) | FLOW | heavy, slow gold: deep horns and a hum of many voices that comes like anger and turns kind; one bare drone in the flashback; it goes off west with the horses | 1:20 |
-| MUS_P2C04_A | Arjuna returns | FLOW | THM_ARJUNA radiant | 1:30 |
-| MUS_P2C04_B | Nivātakavacas / Hiraṇyapura | FLOW | underwater and sky battle cue | 2:30 |
+| MUS_P2C04_A | Arjuna returns; Indra on the mountain (S02–S03) | FLOW | THM_ARJUNA radiant; it holds its breath while he speaks to Draupadī | 0:50 |
+| MUS_P2C04_B | The Nivātakavacas; Hiraṇyapura (S06–S07) | FLOW | sea-swell and iron, a festival tune far off for the flying city; everything out at "प्राणियों का कल्याण हो"; not a note of triumph after it | 1:21 |
 | MUS_P2C04_C | The python | FLOW | coiling suspense | 1:30 |
 | MUS_P2C04_D | Ghoṣayātrā plan | FLOW | THM_SHAKUNI with THM_DURYODHANA | 1:00 |
 | MUS_P2C04_E | Gandharva battle | FLOW | elegant silver action | 2:00 |
@@ -169,6 +169,9 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C04_H | Vaiṣṇava sacrifice | FLOW | ritual drums, golden plough | 0:40 |
 | MUS_P2C04_I | Jayadratha's abduction and chase | FLOW | chase cue, galloping drums | 2:30 |
 | MUS_P2C04_J | Five tufts, Śiva's boon | FLOW | humiliation sting then THM_KALA seed | 1:30 |
+| MUS_P2C04_K | The wheel of the sun; a day like a year (S01) | FLOW | THM_KALA as a slow turning wheel, one soft drum per turn | 0:24 |
+| MUS_P2C04_L | Arjuna's tale (S04–S05) | FLOW | a low tale-drone by the fire; it opens into strings when he remembers | 1:08 |
+| MUS_P2C04_M | The weapons shown; Nārada (S09) | FLOW | one rising note that takes away the sounds of the world one by one: leaves, water, wind, breath; it stops at Nārada's first word | 0:43 |
 | MUS_P2C05_A | Sūrya's warning | FLOW | THM_KARNA in a dream key | 1:30 |
 | MUS_P2C05_B | Cutting the armour | SIL | NO MUSIC during the cut — breath, blade, river | 0:00 |
 | MUS_P2C05_C | Vaikartana | FLOW | THM_KARNA after the cut, brass rising like the sun | 1:30 |

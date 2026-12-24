@@ -1287,3 +1287,35 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 - `LOC_GANDHAMADANA`: passed by Pāṇḍu; the Pāṇḍavas' climb
 - `LOC_KUBERA_PEAK`: Kubera's golden houses
 - `LOC_YAMUNA_BANK`: Agastya's tapas, told by Kubera
+
+## B16 · Arjuna comes down · year 47
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| ARJ_F | Arjuna · Come back from Indra's world | ~45 |
+| ARJ_Y | Arjuna · Armed by Indra | ~45 |
+| ARJ_M | Arjuna · Tapasvī (Himavat) | ~45 |
+| DRP_D | Draupadi · Vanavāsinī | ~43 |
+| YUD_E | Yudhishthira · Vanavāsī | ~47 |
+| BHM_E | Bhima · Vanavāsī | ~46 |
+| NAK_E | Nakula · Vanavāsī | ~44 |
+| SAH_E | Sahadeva · Vanavāsī | ~44 |
+| VAI_A | Vaishampayana · Kathāvācaka | ~58 |
+| BRM_A | Brahma · Pitāmaha | ageless |
+| DHM_A | Dhaumya · — | looks 50–60 (truly 50–85) |
+| NRD_A | Narada · — | ageless |
+| IND_B | Indra · Devarāja | ageless |
+| SHV_A | Shiva · Kirāta | ageless |
+| SHV_B | Shiva · Mahādeva | ageless |
+| UMA_A | Uma · — | ageless |
+| MTL_A | Matali · — | ageless |
+| CTS_A | Chitrasena · Musician of heaven | ageless |
+| ARS_A | Arshtishena · — | ageless |
+
+**Places:**
+- `LOC_AMARAVATI`: Indra's city
+- `LOC_HIMALAYA`: Arjuna's five months
+- `LOC_HIMALAYA`: the climb of the others
+- `LOC_HIRANYAPURA`: the flying city
+- `LOC_KUBERA_PEAK`: Kubera's golden houses
+- `LOC_NIVATAKAVACHA`: the Dānava city by the ocean

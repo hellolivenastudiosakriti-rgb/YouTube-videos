@@ -59,7 +59,7 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | the ruru deerskins | 2.68.1; 2.70.11 | the five | the same five skins for the first months of the forest |
 | Dhaumya's kuśa | 2.71.21 | Dhaumya | pointed to the south-west |
 
-## 3. Things of Film 1B (up to B15, and the known ones after it)
+## 3. Things of Film 1B (up to B16, and the known ones after it)
 
 | PROP | FROM – TO | WHO HOLDS IT | LOCKED LOOK |
 |---|---|---|---|
@@ -74,6 +74,9 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | the brothers' good clothes and ornaments | 3.155.22 | Vṛṣaparvan | a folded bundle of silk and gold; so after this Bhīma has no armlets. They pass his hermitage again on the way down (3.174.6–8); the CE does not say they took them back |
 | the five-coloured flowers | 3.157.16–19 | the wind; Draupadī's palm | white, red, yellow, blue, gold [DESIGN: the CE says only "of five colours"] |
 | Kubera's couch **Puṣpaka** | 3.158.35 | Kubera | made by Viśvakarman; a bright bordered couch, wide as a room. The same Puṣpaka in the Rāma tale (S30) |
+| the ornaments "bright as the sun" | 3.161.26 | Śakra → Arjuna → Draupadī | she holds them; she does not wear them in the forest (DRP_D has no gold) [DESIGN: tied in a cloth] |
+| Arjuna's diadem (kirīṭa) | 3.165.13; 3.171.5 | Indra ties it on, twice in the telling | a plain high band of gold with one row of points [DESIGN]; he sleeps in it the first night (3.161.29) |
+| Mātali's golden goad | 3.168.15 | Mātali; it falls in the darkness | a slim gold rod; the CE does not say he found it again, so after `P2C04S06` he drives with bare hands [DESIGN] |
 | Bṛhannaḍā's conch bangles | 4.10.1 | Arjuna | long, gold-set; they cover much of the forearms, but the CE says the bow-scars are hard to hide (4.2.21): let us see an edge of a scar |
 | Sudeṣṇā's golden vessel | 4.14.17; 4.15 | Draupadī | covered, narrow neck |
 | the five cloths | 4.61.13; 4.64.34 | Uttara; Uttarā's dolls | two white (Droṇa, Kṛpa), one bright yellow (Karṇa), two blue (Aśvatthāman, Duryodhana) |

@@ -76,7 +76,7 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 
 ---
 
-## 3. Every place of Films 1A and 1B up to B15
+## 3. Every place of Films 1A and 1B up to B16
 
 | PLACE | STATE | WINDOW (CE) | HOW IT LOOKS NOW | NEVER CHANGES |
 |---|---|---|---|---|
@@ -207,9 +207,11 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 | LOC_KAMYAKA | the exile home | 3.6 – 3.7 ; 3.13 – 3.24 ; 3.37 – 3.91 ; 3.180 – 3.260 | bark huts, one fire-altar; in the later years the altar is higher and the huts are mended [DESIGN] | the same bank |
 | LOC_DVAITAVANA | the lake home | 3.25 – 3.37 ; 3.174 – 3.180 ; 3.227 – 3.243 ; 3.295 – 3.299 | end of the hot season, everything in flower (3.25.17–19); later visits other seasons | the great creeper-hung tree (3.25.24–26), the shape of the lake |
 | LOC_SAUBHA | over the sea | 3.15 – 3.23 | whole; sawn in two; on fire, falling | the shape like Meru's peak |
-| LOC_HIMALAYA | Arjuna's five months | 3.38 – 3.43 | thorns, then flowers; the boar's fall | the white slope |
+| LOC_HIMALAYA | Arjuna's five months | 3.38 – 3.43 ; 3.163.9 – 3.164.34 | thorns, then flowers; the boar's fall | the white slope |
 | LOC_HIMALAYA | the climb of the others | 3.140 – 3.176 | storm, snow, meadow | the same white slope in the distance |
 | LOC_AMARAVATI | Indra's city | 3.43 – 3.45 ; 3.161 – 3.171 | soft light without a sun | the gate with the elephant |
+| LOC_NIVATAKAVACHA | the Dānava city by the ocean | 3.165.10 – 3.169.35 | gates shut; the field before it; a cave of fallen mountains; then daylight and an emptied city | on the ground, never under water (3.166.6–7) |
+| LOC_HIRANYAPURA | the flying city | 3.170.1 – 3.170.59 | whole, in the clouds; caged in arrows; broken on a plain; gone | seen once; nobody can ever go back to it |
 | LOC_SHAMI_CREMATION | the hiding | 4.5 | dusk; bundles tied; a corpse on a branch | the hill, the great śamī, the path below |
 | LOC_SHAMI_CREMATION | the taking down | 4.38 – 4.41 | ten months later, the ropes grey, the corpse a bundle of bones [DESIGN] | the same branch |
 
@@ -217,7 +219,7 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 
 These places have a design in the Location Bible. Their state row is written when their scene is written from the CE.
 
-- **Part 2, second half of the Vana:** `LOC_NIVATAKAVACHA`, `LOC_PYTHON_CAVE`, `LOC_ROADSIDE_CAMP`, `LOC_UNDERWORLD`, `LOC_YAKSHA_LAKE`.
+- **Part 2, second half of the Vana:** `LOC_PYTHON_CAVE`, `LOC_ROADSIDE_CAMP`, `LOC_UNDERWORLD`, `LOC_YAKSHA_LAKE`.
 - **Virāṭa's year:** `LOC_VIRATA_COURT` (plan in §2.5), `LOC_VIRATA_PALACE`, `LOC_VIRATA_PLAINS`.
 - **Before the war:** `LOC_UPAPLAVYA`, `LOC_DVARAKA_CHAMBER`, `LOC_SHALYA_ROAD`, `LOC_HIRANVATI_CAMP`, `LOC_KAURAVA_CAMP`.
 - **The war and after:** `LOC_KURU_ARROWBED`, `LOC_BANYAN_NIGHT`, `LOC_PANDAVA_CAMP_NIGHT`, `LOC_DVAIPAYANA_LAKE`, `LOC_SAMANTAPANCHAKA` (already seen empty in B11), `LOC_OGHAVATI`, `LOC_GANGA_VYASA`, `LOC_STRI_FIELD`, `LOC_GANGA_TIRTHA`, `LOC_FOREST_HERMITAGE`, `LOC_KRISHNA_FOREST`, `LOC_WEST_ROAD`, `LOC_SEA_SHORE`, `LOC_HIMALAYA_SNOW`, `LOC_SVARGA`, `LOC_NARAKA_ROAD`.

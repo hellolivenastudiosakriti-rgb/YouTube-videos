@@ -504,6 +504,16 @@ How to read a note:
 - **TURN@66:** next morning he begins to show the weapons: the earth shakes, the sun dims, fire will not burn (3.172.4–14). Nārada: "Arjuna, Arjuna, don't use the divine weapons without a target… you will see them in battle" (3.172.17–22).
 - **Caption:** VA-19-01 (Dhaumya shows the four directions).
 - **Not CE:** the narrator's "five years in Indra's abode" list of weapons (*0832). The five years are CE in Arjuna's own words (3.171.9).
+- **Notes from the screenplay (24 Dec):**
+  - Nine scenes, 5:00, 26 spoken lines, 57 pādas checked. Speech 65%.
+  - The caption VA-19-01 has one line now: the sun "does not stand still" (3.160.36), against "a day like a year" (3.161.13).
+  - He comes back matted-haired under the diadem (3.162.10), without armour; he wears Indra's armour only in his tale and on the last morning (3.172.5). Looks `ARJ_F` and `ARJ_Y`.
+  - The city of the Nivātakavacas is on the ground beyond the ocean (3.166.6–7), not under water.
+  - "Do not be afraid" is said twice, first to Mātali, then by Mātali (3.168.24; 3.169.12). "Arjuna, Arjuna" is called twice, once for the weapons and once against them (3.169.12; 3.172.18).
+  - Hiraṇyapura ends on the women and an empty sky (3.170.55–59), without a note of triumph.
+  - Nārada's last words are for Yudhiṣṭhira (3.172.22): the king who thought the war was won (3.171.14) has the last face of Act II.
+  - Production: `P2C04` S01–S09 (5:00) in place of two old scenes; the old S03–S13 are S10–S20. `P2C04` ≈62:00 – 88:05. Part 2 is 191:20.
+- **Screenplay:** `../03_Screenplays/1B/B16_Arjuna_Ka_Lautna.md` (v1, 24 Dec).
 
 ### Act III · The enemy's turn (1:07–1:45)
 

@@ -110,7 +110,7 @@ One event, two tellings. **The first telling we film is the master.** The second
 | Maya's hall | 2.43 | 2.46 (Duryodhana's version) | Kṛṣṇa, Draupadī and the women laugh: only in his telling (2.46.30) |
 | the consecration | 2.33–2.42 | 2.48–2.49 | tribute, conch, the kings who fall |
 | Kirmīra | 3.12 (told by Vidura) | — | the whole fight is a told tale: keep the teller's voice at its edges |
-| the Kirāta | 3.40–3.42 | 3.163 | Arjuna tells it himself; the same frames, his voice |
+| the Kirāta | 3.40–3.42 | 3.163 | Arjuna tells it himself (`P2C04S04`): new frames for what 3.40 does not tell (a hundred, a thousand, one again; the brahma-weapon), his voice |
 | Kīcaka's kick | 4.15 | 4.17–4.20 | what Draupadī felt; Yudhiṣṭhira's glance |
 | Bhīma's deeds | 1.143; 1.151; 3 | 4.66 (Arjuna names him) | — |
 | Ambā | 1.96 | 5.170–5.193 | her whole story. Śikhaṇḍin's face must hold hers from the first day |

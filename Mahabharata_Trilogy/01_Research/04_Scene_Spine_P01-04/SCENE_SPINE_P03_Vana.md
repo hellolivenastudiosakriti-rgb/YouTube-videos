@@ -1035,6 +1035,8 @@ The whole tale is `EXT`.
 
 **VA-19-01 · Dhaumya shows the four directions** · `MENTION` · CE 3.160
 - Holding Yudhiṣṭhira's right hand, Dhaumya shows Mandara (east), Yama's city (south), Asta (west), Meru (north), with Nārāyaṇa's abode beyond; the course of sun and moon round Meru.
+- Lines (CE), exact: Dhaumya: "In the same way, son of Pṛthā, the Sun, going untired round the wheel of time, turns and draws all beings after him. His motion is without a break; he does not stand still, Pāṇḍava" (3.160.35–36).
+- Film: B16.1 (caption "चार दिशाएँ").
 
 **VA-19-02 · Arjuna comes down in Indra's chariot** · `MAIN` · CE 3.161
 - Days "like a year"; "a month passed with difficulty on that mountain" (3.161.13–16).
@@ -1042,10 +1044,15 @@ The whole tale is `EXT`.
 - He gives Indra's sun-bright jewels to "Sutasoma's mother" (3.161.26). "Weapons from Śakra, Vāta and Śiva in person" (3.161.28). He sleeps with the twins (3.161.29).
 - ⚠ Not CE: the narrator's "having lived five years in Indra's abode" with the list of fifteen weapons (*0832). The five years are CE in Arjuna's own words (3.171.9).
 - Film: a big emotional beat and trailer shot.
+- Lines (CE), exact: narrator: "one night and one day became for them like a year" (3.161.13). Arjuna: "In this way I learned weapons from Śakra, from the Wind and from Śiva in person" (3.161.28).
+- What he says to Kṛṣṇā is not told (3.161.21). He keeps the diadem on when he sleeps (3.161.29); the ornaments for her are Śakra's gifts, not taken off his own body (*0833 is a star).
+- Film: B16.1–B16.2.
 
 **VA-19-03 · Indra: "Go back to Kāmyaka"** · `MAIN` (short) · CE 3.162
 - Next morning Indra comes with Gandharvas and Apsarases; Arjuna stands bowed "like a servant" (3.162.8–10).
 - Lines (CE): Indra: "You will rule this earth; go back to Kāmyaka. Pāṇḍava has got all the weapons from me; he cannot be conquered by the three worlds" (3.162.12–13).
+- He stands there matted-haired (*jaṭila*, 3.162.10), the diadem over it.
+- Film: B16.3.
 
 ---
 
@@ -1055,37 +1062,55 @@ The whole tale is `EXT`.
 - Four months of tapas; the boar; the hunter "with a band of women"; "Why did you break the rule of the hunt?" The hunter multiplies into thousands and changes size; Vāyavya, sthūṇākarṇa, an iron net, arrow-rain, rock-rain all swallowed "laughing"; the brahmāstra grows him; wrestling; Arjuna falls senseless (3.163.38).
 - Śiva appears with Umā and returns the bow and quivers. Lines (CE): Śiva: the Pāśupata (Raudra) is "never to be used on humans; use it only when hard pressed and your weapons are countered" (3.163.49–50).
 - Film: here the CE adds the multiplying hunter and the brahmāstra; use both tellings together.
+- Lines (CE), exact: Yudhiṣṭhira: "How did this time in heaven pass for you? How did you get the weapons, and how did you please the king of the gods?" (3.163.3). Arjuna: "His form became a hundredfold and a thousandfold… Then those bodies became one again… When the brahma-weapon too was destroyed, a great fear entered me" (3.163.26–27, 35). Śiva: "This must not be used on human beings in any way. When hard pressed you may use it, and to counter weapons" (3.163.49–50).
+- ⚠ Not CE: the sand Śiva whose flowers appear on the hunter's head (*0839).
+- Film: B16.4.
 
 **VA-20-02 · "Not on humans"** · `MAIN` (short) · CE 3.164
 - The guardians of the world give weapons (3.164.12–17). Lines (CE): Indra: "You'll do cruel deeds." Arjuna: "I will not use divine weapons on humans except to counter weapons" (3.164.25–26).
 - Lines (CE): Mātali: "You did not sway when the horses leapt; even Indra sways" (3.164.37–39).
 - Lines (CE): Arjuna: "Citrasena, son of Viśvāvasu, became my friend; he taught me the whole gāndharva (3.164.54). Hearing music and seeing the best Apsarases dance, I held only to the weapons" (3.164.56–57).
 - Film: Arjuna's own CE account has no Urvaśī.
+- Lines (CE), exact: "Knowing the weapons, you will do cruel deeds" (3.164.25). "Except to counter weapons, I will not use the divine weapons on human beings" (3.164.26). Indra said it to test him (3.164.28).
+- Film: B16.5.
 
 **VA-20-03 · The teacher's fee; crown, string and conch** · `MAIN` (short) · CE 3.165
 - Indra: fifteen weapons with five modes (3.165.5–6). Guru-fee: kill the Nivātakavacas, "three crores", in their sea-fortress (3.165.10–11).
 - Gifts: Mātali's chariot, the crown (kirīṭa) tied on his head, armour, the unwearing string fitted to Gāṇḍīva, the conch Devadatta (3.165.12–22).
+- Lines (CE), exact: "The Dānavas called Nivātakavacas are my enemies. They live in the womb of the ocean, in a fortress; they are said to be three crores… Kill them there; that will be your teacher's fee" (3.165.10–11). "He tied this excellent diadem on my head" (3.165.13).
+- Film: B16.5.
 
 **VA-20-04 · The Nivātakavacas** · `MAIN` (or EXT) · CE 3.166–3.169
 - The sea, the city; Devadatta blown; battle.
 - Lines (CE): Mātali, lost in the darkness, drops his golden goad: "I drove in the amṛta war, against Śambara, Vṛtra, Bali — I never lost my senses before" (3.168.14–21). Arjuna: "Don't fear, sūta" (3.168.24).
 - Rock-rain, water, fire, wind, darkness countered. Lines (CE): Mātali: "Arjuna, Arjuna, don't fear; use the vajra" (3.169.12). The vajra weapon kills them.
 - The city was once Indra's; Brahmā told Indra "you will be their end in another body" (3.169.31).
+- ⚠ The city is on the ground, beyond the ocean, not under water (3.166.6–7). He blows the conch softly (*śanaiḥ*, 3.166.11).
+- Lines (CE), exact: Mātali: "For the amṛta there was a very great war of the gods and the asuras; I saw it… But never before have I lost my senses" (3.168.17, 20). Arjuna: "Do not be afraid, charioteer. Be steady" (3.168.24). Mātali: "Arjuna, Arjuna, do not be afraid! Send out the vajra weapon!" (3.169.12); "the valour seen in you is not in the gods" (3.169.20).
+- Film: B16.6.
 
 **VA-20-05 · Hiraṇyapura: the Raudra weapon** · `MAIN` (or EXT) · CE 3.170
 - The flying city of the sons of Pulomā and Kālakā, safe from gods; Brahmā ordained "death from a human" (3.170.12). 60,000 chariots. Arjuna is afraid (3.170.37).
 - He bows to Rudra, says "svasti bhūtebhyaḥ", and releases the Raudra weapon: a three-headed, nine-eyed, six-armed being; endless creature-forms fill the world; all are killed in a moment (3.170.38–49). The asura women wail (3.170.55–59).
 - Lines (CE): Indra: "The earth won by your arms will be ruled by Yudhiṣṭhira" (3.170.69).
+- Lines (CE), exact: Mātali: "This great city is known as Hiraṇyapura. No god can kill them. Death by a man was fixed for them long ago by Brahmā" (3.170.11–12). Arjuna: "In that great battle I was shaken, and a great fear came over me" (3.170.37); "May it be well with all beings" (3.170.38); "Like a city of the gandharvas, like a lake whose nāga is slain, like a forest of dry trees, that city was seen no more" (3.170.59).
+- ⚠ Not CE: he asks Mātali why they do not die, the chariot turns back, the Dānavas cheer (*0856).
+- Film: B16.7.
 
 **VA-20-06 · "Not worth a sixteenth of you"** · `MAIN` (short) · CE 3.171
 - Lines (CE): Indra: "Bhīṣma, Droṇa, Kṛpa, Karṇa, Śakuni with the kings are not worth a sixteenth of you" (3.171.3). Gifts: armour, gold garland, Devadatta, crown, clothes (3.171.4–6).
 - Lines (CE): Arjuna: "Thus I lived five years in Indra's house, remembering the strife born of the dice" (3.171.9).
 - Lines (CE): Yudhiṣṭhira: "Today I see the whole earth won; show me the weapons" (3.171.14–15).
+- Lines (CE), exact: Yudhiṣṭhira: "Today I think this whole goddess Earth, garlanded with cities, is won… I wish to see those divine weapons of yours" (3.171.14–15).
+- Film: B16.8.
 
 **VA-20-07 · Nārada stops the weapons** · `MAIN` · CE 3.172
 - Next morning Arjuna, armoured, with Gāṇḍīva and Devadatta, begins to show the weapons: the earth shakes, rivers and sea churn, the sun dims, fire will not burn, the brāhmaṇas forget the Vedas; Brahmā, the guardians and Mahādeva arrive (3.172.4–14).
 - Lines (CE): Nārada: "Arjuna, Arjuna, don't use the divine weapons without a target; even with a target don't use them unless in distress… unguarded they destroy the three worlds… Ajātaśatru, you will see them in battle" (3.172.17–22).
 - Film: a striking beat — power that must not be shown.
+- He stands on the earth as on a chariot: the mountain its pole, the trees its limbs, the bamboos its *triveṇu* (3.172.4).
+- Lines (CE), exact: narrator: "The sun did not shine, the fire did not burn, and the Vedas did not come to the twice-born at all" (3.172.9). Nārada: "Arjuna, Arjuna, do not use the divine weapons! They are never used without a target. Even when there is a target, one who is not in distress should never use them… Unguarded, they become the ruin even of the three worlds… Ajātaśatru, you too will see them in battle, when Pārtha uses them to crush his enemies" (3.172.18–19, 21–22).
+- Film: B16.9.
 
 ---
 
