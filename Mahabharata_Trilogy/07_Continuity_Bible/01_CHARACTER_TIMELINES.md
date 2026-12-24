@@ -244,6 +244,7 @@ His armour is another clock. It is not metal and not worn: it is skin that gleam
 | DRO_D | 4.24.1 – 4.62.11 ; 5.150 – 7 ; 15 ; 18 | 54 to 55 | 84–85 | grey-white hair to the ears, dark (7.165.49) | armour over white cotton; red horses; golden altar banner | | |
 | KRP_A | 1.120.1 – 5 | 15 to 54 · looks 60 | looks 60 (truly 57–96) | grey beard | white cotton, sacred thread, bow | | |
 | KRP_B | 4.24.1 – 4.62.11 ; 5.150 – 17 | 54 to 91 · looks 80 | looks 80 (truly 96–133) | white beard | armour; in the Virāṭa battle a blue flag and tiger-skin chariot (4.50.4), in the war a bull banner (7.80.14–15) | | |
+| KRP_X | 4.52.14 – 4.52.28 | 54 · looks 80 | looks 80 (truly 96) | white beard | white cotton, sacred thread; bow after bow, a spear, a mace are in the shots | the armour (4.52.13) | From the moment the armour is off until they carry him away; at 4.58.1 he is KRP_B again |
 | KPI_A | 1.121.11 – 1.121.23 | 15 | ~23 | | coarse white cotton | gold | |
 | ASW_A | 1.121.12 – 5 | 15 to 54 · looks 18–35 | looks 18–35 (truly 15–54) | | white cotton, bow, **the jewel in his forehead** | a bare forehead | |
 | ASW_B | 4.24.1 – 4.62.11 ; 5.150 – 10.13 | 54 to 55 | 54–55 | the jewel | bronze armour; a bow on his banner in the Virāṭa (4.50.9), a lion's tail in the war (6.17.21) | | |

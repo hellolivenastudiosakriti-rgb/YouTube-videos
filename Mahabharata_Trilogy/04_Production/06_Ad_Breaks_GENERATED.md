@@ -1,6 +1,6 @@
 # AD BREAKS — AUTO-GENERATED from `05_Scene_Index_GENERATED.md` (`tools/ad_breaks.py`)
 
-**63 breaks in 25 chapters.** Placed by rule; the Brain strengthens any weak hook in the script pass.
+**64 breaks in 25 chapters.** Placed by rule; the Brain strengthens any weak hook in the script pass.
 
 **YouTube facts (checked 5 Dec 2026):**
 - Mid-rolls are possible only on monetized videos of 8 minutes or more. Every chapter qualifies (17:30–32:15).
@@ -106,16 +106,17 @@
 | 2 | 16:58 | P2C05S30 EXT. THE LAKE — SUNSET: WHAT MAKES THE SUN SET | "धर्म उसे अस्त करता है": yeh jawab woh kise de rahe hain, unhe nahi pata. | P2C05S31 EXT. THE LAKE — DUSK TO MOONLIGHT: WHAT A MAN IS |
 | 3 | 25:50 | P2C05S40 EXT. THE RIVER ROAD; THE FIRST FIELDS — AFTERNOON: "CARRY HER" | Ek kandhe par Gāṇḍīva, baahon mein Draupadī. Shaam tak dono neeche rakhne honge. | P2C05S41 EXT. THE ŚAMĪ BY THE CREMATION GROUND — LATE LIGHT: WITH FACES |
 
-## P2C06 · कीचक और बृहन्नडा (58:30) — 6 breaks
+## P2C06 · कीचक और बृहन्नडा (63:15) — 7 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 8:48 | P2C06S10 INT. THE GREAT KITCHEN; WHAT SHE HAS SEEN — NIGHT: WHAT THE QUEEN SAID | B27 mein rani ne hatheli ki oat mein kuch kaha tha. Ab hum sunte hain. | P2C06S11 INT. THE GREAT KITCHEN — NIGHT: "SEE MY HANDS" |
-| 2 | 16:48 | P2C06S19 INT./EXT. THE KITCHEN; THE RAMPART; THE CREMATION GROUND — BEFORE DAWN: THE TREE | Upar se mashaalon ki ek lambi pankti. Aur woh ek sire se bujhti chali jaati hai. | P2C06S20 INT./EXT. THE KING'S HALL; THE STREET; THE KITCHEN DOOR — MORNING: FREE OF DEBT |
-| 3 | 24:46 | P2C06S28 EXT. THE SAME FIELD — NIGHT, THEN MOON: LIKE A WEEPING YOUNG BRIDE | Wahi frame jo sabha ke dwaar par tha. Aaj us haath ke neeche raja khud hai. | P2C06S29 EXT. THE SAME FIELD; A GREAT TREE — MOONLIGHT: LET THIS TREE STAND |
-| 4 | 33:00 | P2C06S38 EXT. THE NORTHERN PLAIN — MORNING: A HUNDRED PACES | Wahi frame, wahi do shabd (4.15.7). Is baar haath mein chudiyan hain, aur aage laat nahi hai. | P2C06S39 EXT. THE NORTHERN PLAIN, THE KURU LINE — MORNING, A SKY LIKE ASH: TWELVE YEARS MORE |
-| 5 | 41:56 | P2C06S49 EXT. THE RING OF SIX CHARIOTS — MORNING: A FIRE IN A WELL | "Aur akele tumne, Karṇa, kya kiya hai?" Phir ek yojana: chhe milkar ek ko gherenge. Film 3 mein yeh yojana chalegi. | P2C06S50 EXT. THE RING OF SIX CHARIOTS — MORNING: GĀṆḌĪVA DOES NOT THROW DICE |
-| 6 | 49:00 | P2C06S58 EXT. THE SKY OVER THE NORTHERN PLAIN — MORNING: SUDARŚANA | Devta dekhne aate hain. Neeche sipahiyon ko sirf phoolon ki khushboo aati hai. | P2C06S59 EXT. NORTHERN PLAIN — ONE CHARIOT AGAINST ALL — ELEVATION #5 |
+| 1 | 7:36 | P2C06S09 INT. THE GREAT KITCHEN — NIGHT: "WHOSE HUSBAND IS YUDHIṢṬHIRA" | Ek rasoi mein woh us rasoi ki baat karti hai jahan ek lakh daasiyan mehmaanon ko khilaati thin. | P2C06S10 INT. THE GREAT KITCHEN; WHAT SHE HAS SEEN — NIGHT: WHAT THE QUEEN SAID |
+| 2 | 15:50 | P2C06S18 INT./EXT. THE DANCE HALL; THE KING'S HALL; THE NIGHT STREET: FIVE NAMES | Raja anumati de dete hain. Aur woh paanch naam pukaarti hain jo koi nahi jaanta. | P2C06S19 INT./EXT. THE KITCHEN; THE RAMPART; THE CREMATION GROUND — BEFORE DAWN: THE TREE |
+| 3 | 24:00 | P2C06S27 EXT. THE GRAZING GROUNDS OF MATSYA — SUNSET: FIREFLIES | Baanon se soorya chhip jaata hai; aur phir unhi baanon se aasmaan chamakta hai. | P2C06S28 EXT. THE SAME FIELD — NIGHT, THEN MOON: LIKE A WEEPING YOUNG BRIDE |
+| 4 | 31:44 | P2C06S36 EXT. THE NORTHERN PLAIN, BY THE CREMATION GROUND — MORNING: HAIR ON END | Saarthi kehta hai: log hansenge. Aur rajkumar ko pehli baar pata chalta hai ki hansi se bhi bura kuch hota hai. | P2C06S37 EXT. THE NORTHERN PLAIN — MORNING: LIKE FIRE IN ASHES |
+| 5 | 39:06 | P2C06S45 EXT. THE ŚAMĪ; THE KURU LINE — MORNING: THE STRING | Saal bhar pehle isi ped ke neeche yeh dori utri thi. Woh shot ab ulta chalta hai. | P2C06S46 EXT. THE ŚAMĪ; THE NORTHERN PLAIN — MORNING: THE MONKEY BANNER |
+| 6 | 47:16 | P2C06S56 EXT. THE NORTHERN PLAIN — MORNING: YOUNG MEN IN FINE CLOTHES | Uttara pehli baar dekhta hai ki yuddh mein marne waale bhi uski umar ke hote hain. | P2C06S57 EXT. THE NORTHERN PLAIN — MORNING: THAT IS KṚPA, THAT IS DROṆA |
+| 7 | 55:22 | P2C06S64 EXT. THE NORTHERN PLAIN — FORENOON: ITS HOUR IS HERE | Terah saal purani baat, wahi do aadmi, aur beech mein koi sabha nahi, koi paasa nahi. | P2C06S65 EXT. THE NORTHERN PLAIN — FORENOON: WHERE THE GOLD USED TO BE |
 
 ## P2C07 · शांतिदूत (30:45) — 3 breaks
 

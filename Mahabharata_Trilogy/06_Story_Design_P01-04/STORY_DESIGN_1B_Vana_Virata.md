@@ -941,6 +941,14 @@ How to read a note:
   - Karṇa: "Do in deeds what you say in words" (4.55.7); "If you really lived in the forest as agreed… you now want to break the agreement" (4.55.10);
   - Arjuna: "Just now you ran from battle with me… your younger brother was killed" (4.55.13–14);
   - Karṇa hits Arjuna in the hand and his grip loosens (4.55.19). A blazing arrow breaks Karṇa's armour and enters his chest; he leaves the battle (4.55.23–25).
+- **Notes from the screenplay (24 Dec):**
+  - Seven scenes, 7:00, 11 spoken lines, 36 pādas checked. Speech 34%. Four duels, four different Arjunas: respect (Kṛpa), love (Droṇa), joy (Aśvatthāman), thirteen years (Karṇa).
+  - The string of Gāṇḍīva is cut three times in the epic (4.54.6; 7.66.12; 8.66.53): `P2C06S63-04` is locked for Film 3. "You first" comes back in 7.66.1–5.
+  - Kṛpa without his armour is a new look, KRP_X. The voices in the sky praise Droṇa (VOX_24).
+  - 4.55.17 does not say whose horses and arms are hit; both sides are shown.
+  - Karṇa's boast "in the middle of the hall" (4.55.1) has no line of its own in 2.61–2.64: no flashback.
+  - Production: `P2C06` old S59 (3:15) becomes S59–S65 (7:00) and S66 (1:00: Bhīṣma, Duryodhana, until B38); old S60–S62 are now S67–S69. `P2C06` ≈124:00 – 187:15. Part 2 is 242:15.
+- **Screenplay:** `../03_Screenplays/1B/B37_Pehle_Aap.md` (v1, 24 Dec).
 
 **B38 · Bhīṣma (3:00–3:05)**
 - **HOOK@180:** Arjuna: "Take me to the division where the golden palm stands… they will wonder: 'Is he shooting with the right hand or the left?'" (4.56.1–4). Duḥśāsana, Vikarṇa, Duḥsaha and Viviṃśati are routed (4.56.18–27).

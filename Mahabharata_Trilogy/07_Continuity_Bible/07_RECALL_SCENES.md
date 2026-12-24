@@ -144,6 +144,9 @@ CE verses in the last column are the later places that speak of the moment.
 | P2C06S52-04 | "I will not give the kingdom" | DUR_V | 5.125.24–26 (the needle's point) |
 | P2C06S54-01 | from behind two men on a chariot, between the horses' ears: the whole Kuru army; "hold the horses, while I look" | ARJ_X, UTR_C | **6.23.21–22** (Film 3: "place my chariot between the two armies"). The SAME lens, height and place of the two men; only the charioteer is another |
 | P2C06S57-03 | "go round him": the golden water-pot, a white head | ARJ_X, KRP_B, DRO_D | 7.66.31–33 (he goes round Droṇa: "you are my guru, not my enemy") |
+| P2C06S60-05 | wheel against wheel: "do not be angry with us… you first" | ARJ_X, DRO_D | 7.66.1–5 (the day of Jayadratha: he stops before Droṇa again, with folded hands: "as Aśvatthāman is yours to protect, so am I"). Same two-shot, same distance of the wheels |
+| P2C06S63-04 | the string of Gāṇḍīva springs apart; silence | ARJ_X | **7.66.12** (Droṇa cuts it), **8.66.53** (Karṇa cuts it; the next thing is the wheel, 8.66.59). Same lens, same silence; the laugh comes only the first time. Also 7.47.26–28 (Droṇa teaches Karṇa how to cut Abhimanyu's string) |
+| P2C06S65-06 | his hand goes to the place where there was gold | KRN_E | 8.67 (the last arrow) [check when Part 3 is written] |
 | P2C05S47-10 | five men look at an empty corner | YUD_F, BHM_F, ARJ_G, SAH_F, NAK_F | 4.18–4.19: not used in the film (B29); free for the long version |
 | P1C06S43-01…08 | Śiśupāla and the discus | SHP_A, KRS_A | 3.15.3; 5.22.25–28; 5.128.47 |
 | P1C06S45-02…08 | the crystal floor; the pool; the laughter | DUR_C, DUR_F, BHM_D | P1C06S47, S49 (used, warped); P1C06S46 |

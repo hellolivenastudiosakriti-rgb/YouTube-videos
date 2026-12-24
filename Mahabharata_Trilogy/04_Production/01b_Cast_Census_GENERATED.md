@@ -7,8 +7,8 @@ Source: `01_Cast_and_Look_Bible.md` · generator: `tools/mbx.py census`
 |---|---|---|---|---|
 | Named characters / beings (on screen) | 99 | 100 | 77 | **173** |
 | …of which speaking (own voice ID) | 76 | 72 | 41 | **121** |
-| Looks (age + costume states) | 200 | 184 | 102 | **401** |
-| **Reference sheets to make** (group sheet = 1) | 189 | 176 | 96 | **377** |
+| Looks (age + costume states) | 200 | 185 | 102 | **402** |
+| **Reference sheets to make** (group sheet = 1) | 189 | 177 | 96 | **378** |
 | VFX design boards (no face sheet) | 2 | 2 | 0 | **3** |
 | Extras crowd-type sheets | 33 | 42 | 20 | **64** |
 | Creature / animal / emblem sheets | 23 | 21 | 18 | **43** |
@@ -16,14 +16,14 @@ Source: `01_Cast_and_Look_Bible.md` · generator: `tools/mbx.py census`
 | Tier T2 characters | 36 | 33 | 33 | **52** |
 | Tier T3 characters | 45 | 49 | 26 | **103** |
 
-**Grand total reference images (characters + extras + creatures): 484** (+ 3 VFX design boards).
+**Grand total reference images (characters + extras + creatures): 485** (+ 3 VFX design boards).
 
 ## 2. Production order — sheets that must exist BEFORE each part starts
 
 | Part | New character sheets | Carried over from earlier parts |
 |---|---|---|
 | भाग १ — प्रतिज्ञा और सभा | **189** | 0 |
-| भाग २ — वन और शंख | **137** | 39 |
+| भाग २ — वन और शंख | **138** | 39 |
 | भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | **51** | 45 |
 
 Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supporting (full sheet) · **T3** cameo (single sheet or group sheet).
@@ -134,7 +134,7 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T3 | `CH_VARUNA` | वरुण | `VRN_A` | — |
 | T3 | `CH_DARUKA` | दारुक | `DRK_A` | VOX_U54 |
 
-### भाग २ — वन और शंख — 100 characters · 184 looks · 176 sheets
+### भाग २ — वन और शंख — 100 characters · 185 looks · 177 sheets
 
 | Tier | CHAR | नाम | Looks in this part | Voice |
 |---|---|---|---|---|
@@ -161,7 +161,7 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T2 | `CH_ADHIRATHA` | अधिरथ | `ADH_A` | VOX_27 |
 | T2 | `CH_DUHSHASANA` | दुःशासन | `DUH_B` · `DUH_Z` | VOX_16 |
 | T2 | `CH_VIKARNA` | विकर्ण | `VIK_Z` | VOX_15V |
-| T2 | `CH_KRIPA` | कृप | `KRP_A` · `KRP_B` | VOX_30 |
+| T2 | `CH_KRIPA` | कृप | `KRP_A` · `KRP_B` · `KRP_X` | VOX_30 |
 | T2 | `CH_ASHVATTHAMA` | अश्वत्थामा | `ASW_B` | VOX_31 |
 | T2 | `CH_DRUPADA` | द्रुपद | `DRU_C` | VOX_32 |
 | T2 | `CH_DHRISHTADYUMNA` | धृष्टद्युम्न | `DHD_B` · `DHD_C` | VOX_33 |
@@ -1695,7 +1695,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 ```
 </details>
 
-<details><summary><b>CH_KRIPA</b> — कृप (T2, 2 looks)</summary>
+<details><summary><b>CH_KRIPA</b> — कृप (T2, 3 looks)</summary>
 
 **KRP_A · Ācārya · age appears 60 · P1, P2**
 ```text
@@ -1705,6 +1705,11 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 **KRP_B · War · age appears 80 · P2, P3**
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: lean brahmin-warrior with an ascetic's face, long beard (grey, later white); white beard, armour; bull banner. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
+```
+**KRP_X · In white cotton · age appears 80 · P2**
+```text
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: lean brahmin-warrior with an ascetic's face, long beard (grey, later white); white beard, a straight lean old body in plain white cotton, sacred thread, unhurt, almost shining in the clear light. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 </details>

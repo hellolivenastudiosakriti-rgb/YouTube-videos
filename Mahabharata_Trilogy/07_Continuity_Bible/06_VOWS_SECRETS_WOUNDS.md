@@ -74,10 +74,10 @@ What this file is for: an actor must know, in every scene, what the character ha
 | Arjuna to Uttara | "I will fight the Kurus, and win back your cattle" (4.36.44) | B33, `P2C06S38-05` | 4.61–4.62, the same day | the hand on the boy's shoulder |
 | Duryodhana | "recognised, they will wander twelve years more" (4.37.14) | B34, `P2C06S39-07` | Bhīṣma counts: the time is over (4.47.3–5, B35, `P2C06S52-02`); Droṇa agrees (4.46.16); the same fear had been Yudhiṣṭhira's (4.5.11) | his happy laugh |
 | Duryodhana | "Grandfather, I will not give the kingdom to the Pāṇḍavas" (4.47.15) | B35, `P2C06S52-04` | the needle's point (5.125.26); the war | the drop that does not fall |
-| Karṇa | "today I will pay my endless debt to Duryodhana by killing Arjuna" (4.43.10) | B35, `P2C06S48-02` | he leaves the field twice the same day (4.49.23, B36, `P2C06S56-10`; 4.55.25); the debt stays open until 8.67 | the dust on his feet (3.243.15) |
-| Aśvatthāman | "in which battle did you win Kṛṣṇā?… What did Vidura say then?" (4.45.11–12) | B35, `P2C06S50-03` | nobody answers; Arjuna says it to Karṇa's face the same day (4.55) | bowed heads |
+| Karṇa | "today I will pay my endless debt to Duryodhana by killing Arjuna" (4.43.10) | B35, `P2C06S48-02` | he leaves the field twice the same day (4.49.23, B36, `P2C06S56-10`; 4.55.25, B37, `P2C06S65-08`); the debt stays open until 8.67 | the dust on his feet (3.243.15) |
+| Aśvatthāman | "in which battle did you win Kṛṣṇā?… What did Vidura say then?" (4.45.11–12) | B35, `P2C06S50-03` | nobody answers; Arjuna says it to Karṇa's face the same day (4.55.4, B37, `P2C06S64-03`) | bowed heads |
 | Kṛpa | "let us six chariot-warriors stand together against him" (4.44.21) | B35, `P2C06S49-04`, `-05` | not against Arjuna; against his son (7.45.19; 7.46.4; 7.51.10) | the ring with the empty middle |
-| Arjuna to Uttara, about Droṇa | "go round him, keeping him on your right, without hostility; this is the eternal dharma" (4.50.7); he will not strike first (4.50.8) | B36, `P2C06S57-03` | the same day (4.53.14–17); in the war he goes round Droṇa again: "you are my guru, not my enemy" (7.66.31–33) | the white head under the golden water-pot |
+| Arjuna to Uttara, about Droṇa | "go round him, keeping him on your right, without hostility; this is the eternal dharma" (4.50.7); he will not strike first (4.50.8) | B36, `P2C06S57-03` | paid the same day (4.53.14–17, B37, `P2C06S60-05`), and he opens a way out for him (4.53.68, `P2C06S62-04`); in the war he goes round Droṇa again: "you are my guru, not my enemy" (7.66.31–33) | the white head under the golden water-pot |
 | Arjuna to Uttara, about Bhīṣma | "go to him last" (4.50.22) | B36, `P2C06S57-06` | 4.59, the same day | the boy's voice |
 | Arjuna to Uttara | "this lap of the chariot will be your city, guarded by me" (4.40.6) | B34, `P2C06S44-02` | Karṇa's arrows graze the boy (4.49.20, B36); he brings him home (4.62–4.64) | the boy's hand on the rail |
 | Sudeṣṇā | "as a female crab conceives her own death, so I think it is to have you live here" (4.8.26) | B26, `P2C05S44-07` | her brother (4.21) and his hundred and five (4.22.25), B30 | she knew, and took her in |
@@ -142,8 +142,11 @@ Before every scene ask: does this face know it yet?
 | Draupadī | the pulled hair, the blood on her cloth | 2.60 | in her word, until the end | `01` §2 |
 | Yudhiṣṭhira | a die in the face: blood from the nose (4.63.44–47) | 4.63 | no scar told | |
 | Karṇa | armour and earrings cut off, `P2C05S20` | 3.294.35–38 | **no scar, no ugliness** (3.294.31–32) | smooth skin, a little too bare: that is the memory |
-| Karṇa | shot through by Arjuna: arms, thighs, brow, neck (4.49.21–22, `P2C06S56-09`); then the chest (4.55) | 4.55 | — | bandage in the next court scene [DESIGN] |
+| Karṇa | shot through by Arjuna: arms, thighs, brow, neck (4.49.21–22, `P2C06S56-09`); then the chest (4.55.23–24, `P2C06S65-06`) | 4.55 | — | bandage in the next court scene [DESIGN] |
 | Uttara | grazed by Karṇa's arrows (4.49.20) | 4.49 | no scar told; he dies on the first day of the war (6.45.35–43) | a scratch on the left arm, `P2C06S56-08`, still there when his father embraces him (4.64) [DESIGN] |
+| Arjuna | an arrow in the hand: the fist falls open (4.55.19, `P2C06S65-03`); over the heart, by Aśvatthāman (4.54.7) | 4.55 | no scar told | a strip of cloth round the hand until 4.67; it is the hand that holds the dolls' cloths [DESIGN] |
+| Kṛpa | an arrow on the chest, "like a vajra" (4.52.23, `P2C06S59-10`) | 4.52 | no scar told | he walks stiffly in the next court scene [DESIGN] |
+| Droṇa | pierced by many arrows (4.53.69, `P2C06S62-05`) | 4.53 | no scar told | — |
 | Jayadratha | head shaved in five tufts (3.256.9) | 3.256 | until it grows | covered by a helmet later |
 | Aśvatthāman | the jewel (10.16) | 10.16 | always | an open wound under a cloth |
 | Duryodhana | both thighs (9.57.44) | 9.57 | until death | |

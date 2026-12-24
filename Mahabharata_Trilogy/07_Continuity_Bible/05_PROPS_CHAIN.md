@@ -59,7 +59,7 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | the ruru deerskins | 2.68.1; 2.70.11 | the five | the same five skins for the first months of the forest |
 | Dhaumya's kuśa | 2.71.21 | Dhaumya | pointed to the south-west |
 
-## 3. Things of Film 1B (up to B36, and the known ones after it)
+## 3. Things of Film 1B (up to B37, and the known ones after it)
 
 | PROP | FROM – TO | WHO HOLDS IT | LOCKED LOOK |
 |---|---|---|---|
@@ -120,6 +120,10 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | two arrows, side by side | 4.48.6, `P2C06S53-03` | the ground before Droṇa's feet | they stay in the earth when the army rolls; nobody pulls them out |
 | Karṇa's arrow in the rail | 4.49.20, `P2C06S56-08` | Uttara's chariot, left of his hand | it stays there until they are home (4.62–4.64) [DESIGN] |
 | Indra's vimāna Sudarśana | 4.51.3–7, `P2C06S58-02` | Indra | a palace on golden pillars, in the sky over the plain until 4.59.39 |
+| the string of Gāṇḍīva | cut 4.54.6, `P2C06S63-04`; a new one 4.54.8, `P2C06S63-07` | Arjuna; Uttara hands him the new one [DESIGN] | cut three times in the whole epic: Aśvatthāman (4.54.6), Droṇa (7.66.12), Karṇa (8.66.53). Always the same close-up and the same silence. Indra's string "does not age" (3.165.14); it can be cut |
+| Kṛpa's armour in pieces | 4.52.13, `P2C06S59-06` | the grass of the north | bronze scales, not one spot of blood; for the war he has a new one [DESIGN] |
+| Droṇa's banner and armour, cut | 4.53.69, `P2C06S62-05` | Droṇa | the golden altar hangs; whole again when he comes back (4.58.1) [DESIGN: a second chariot of the army] |
+| Karṇa's second quiver | 4.55.18–19, `P2C06S65-02`, `-03` | Karṇa | the first drops over the rail when its strap is cut; the arrow that opens Arjuna's fist comes from the second |
 | the map of sand | [DESIGN], `P2C06S22-02`–`S25-08` | the floor of the Kuru hall | coloured sand, clay seals for the kingdoms, white pebbles where the spies have looked; at the end two lines, both to the seal of Matsya |
 | the water-clock `PR_WATER_CLOCK` | [DESIGN], `P2C06S23-01`, `S24-10`, `S25-09` | beside the steps of the Kuru hall | a copper bowl with a pin-hole in a stone basin, a small bronze gong; its rhythm comes back when Bhīṣma counts the time (4.47.4, `P2C06S52-01`): a water-skin that drips on a shield |
 | the five cloths | asked for in 4.35.22–23, `P2C06S35-06`; 4.61.13; 4.64.34 | Uttara; Uttarā's dolls | two white (Droṇa, Kṛpa), one bright yellow (Karṇa), two blue (Aśvatthāman, Duryodhana) |

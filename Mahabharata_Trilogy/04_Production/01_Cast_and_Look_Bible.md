@@ -430,6 +430,7 @@
 | YUY_B | CH_YUYUTSU | Warrior | 54–90 | P3 | single | P3C01, P3C09 | bronze armour, spear |
 | KRP_A | CH_KRIPA | Ācārya | appears 60 | P1,P2 | full | P1C03–P1C07, P2C04, P2C06 | grey beard, white cotton, sacred thread |
 | KRP_B | CH_KRIPA | War | appears 80 | P2,P3 | full | P2C06, P2C08, P3C04–P3C08 | white beard, armour; bull banner |
+| KRP_X | CH_KRIPA | In white cotton | appears 80 | P2 | single | P2C06 | white beard, a straight lean old body in plain white cotton, sacred thread, unhurt, almost shining in the clear light (4.52.13–14) [the cotton is DESIGN] |
 | KPI_A | CH_KRIPI | — | ~23 | P1 | single | P1C03 | coarse white cotton |
 | ASW_A | CH_ASHVATTHAMA | Yuvā | appears 18–35 | P1 | single | P1C03–P1C05 | white cotton, the forehead jewel |
 | ASW_B | CH_ASHVATTHAMA | War | 54–55 | P2,P3 | full | P2C06, P2C08, P3C04–P3C08 | bronze armour, the jewel on the forehead catching light, lion's-tail banner |

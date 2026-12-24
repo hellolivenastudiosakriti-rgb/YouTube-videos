@@ -230,6 +230,10 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C06_AF | The first fight (S56-01 to 05, 08 to 10) | FLOW | THM_WAR without brass, dry drums; cut to nothing on the young men (S56-06, 07); after it only the drums, and at the end four broken notes of THM_KARNA | 0:40 |
 | MUS_P2C06_AG | Six banners (S57) | FLOW | six bars, one colour for each banner: an old low string, a temple-like bell-metal bowl, a tight high string, a slow nagara, a bansuri, and for the sixth nothing but a held breath and one cello note of THM_BHISHMA | 1:10 |
 | MUS_P2C06_AH | Sudarśana (S58) | FLOW | wordless choir very high and far, like light; no drums; it closes like a door when the wheels begin | 0:22 |
+| MUS_P2C06_AI | The old master (S59) | FLOW | a dry, quick duet of two damaru-like drums, an old one and a young one; everything stops on S59-04, one breath of a bansuri; then thirteen counted strokes on S59-09 and -10 | 1:00 |
+| MUS_P2C06_AJ | You first (S60, S62) | FLOW | THM_ARJUNA very soft on one bansuri over a held low string; no drums; a single plucked note on "you first"; its last eight bars come back in S62 when he opens the way | 1:10 |
+| MUS_P2C06_AK | The string (S63) | FLOW | two frame-drum patterns that chase each other; cut dead on S63-04; six seconds of nothing; after the laugh THM_WAR comes back in a major colour | 0:46 |
+| MUS_P2C06_AL | Its hour is here (S64) | FLOW | one sarangi, far down, and a heartbeat; four notes of the dice-hall music from P1C07 without its drums; it stops before "your younger brother"; at the end one note of THM_KARNA | 1:05 |
 | MUS_P2C07_A | Wedding at Upaplavya | FLOW | joyous wedding song with wordless women's chorus, shehnai, drums | 2:00 |
 | MUS_P2C07_B | Kṛṣṇa's choice | FLOW | THM_KRISHNA, a small smile in music | 1:30 |
 | MUS_P2C07_C | Śalya trapped | FLOW | ironic feast cue | 1:00 |
@@ -490,6 +494,9 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | SFX_WATER_SKIN | A water-skin drips on a shield (S52) [DESIGN] | EL | single slow drops from a leather water-skin onto a bronze shield lying on the ground, a little water in it, open plain; the same interval as SFX_WATER_CLOCK | 10s LOOP |
 | SFX_BANNER_BEINGS | The beings on the ape banner roar (4.48.4, 21–22) | EL | an enormous inhuman monkey roar with many strange voices under it, high above the listener, like wind in a huge sail; no lion sample | 5s |
 | SFX_HERD_HOME | Sixty thousand cows turn home (4.48.23) | EL | a vast herd of humped cattle bellowing and trotting home together, tens of thousands of hooves on dry grassland, hundreds of small brass bells, seen from high above; joyful, not frightened | 12s |
+| SFX_GANDIVA_SNAP | The string of Gāṇḍīva is cut (4.54.6) | EL | a huge taut bowstring cut by a blade, one dry crack and a short falling whip of the loose cord, then complete silence; close | 2s |
+| SFX_ARMOUR_RINGS | Kṛpa's armour comes off piece by piece (4.52.13) | EL | small bronze scales and plates springing loose one after another and ringing on dry ground, clear, almost musical, no impact on flesh | 4s |
+| SFX_LAUGH_ARJUNA | Arjuna laughs aloud (4.54.8) | EL | one deep, open, delighted laugh of a man of fifty outdoors, after a long silence; no mockery | 3s |
 | SFX_LAUGH_GIRLS | The girls laugh (4.35.18) | EL | a dozen girls of twelve to fifteen laughing until they cannot stand, friendly, anklets and bangles, a stone court | 5s |
 | SFX_LAUGH_SOLDIERS | Some soldiers laugh (4.36.28) | EL | rough laughter of a few dozen men outdoors, that thins out man by man into silence, wind | 5s |
 | SFX_HOOVES_GROUND | Chariot touches the earth | EL | a sound like a bone breaking under the earth, then hooves hitting ground | 3s |

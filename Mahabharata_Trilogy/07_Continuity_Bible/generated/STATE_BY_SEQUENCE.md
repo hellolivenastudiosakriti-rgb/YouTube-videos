@@ -1799,3 +1799,19 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 
 **Places:**
 - `LOC_VIRATA_PLAINS`: the north
+
+## B37 · Kṛpa, Droṇa, Aśvatthāman, Karṇa · year 54
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| ARJ_X | Arjuna · On Virāṭa's plain | ~52 |
+| KRN_E | Karna · Senāpati (war) | ~58 |
+| DRO_D | Drona · War (85) | ~84 |
+| KRP_B | Kripa · War | looks 80 (truly 96–133) |
+| KRP_X | Kripa · In white cotton | looks 80 (truly 96) |
+| ASW_B | Ashvatthama · War | ~54 |
+| IND_B | Indra · Devarāja | ageless |
+| UTR_C | Uttara · In armour bright as the sun | ~17 |
+
+**Places:**
+- `LOC_VIRATA_PLAINS`: the north

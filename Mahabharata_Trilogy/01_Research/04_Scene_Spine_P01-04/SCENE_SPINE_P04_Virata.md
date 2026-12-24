@@ -819,6 +819,8 @@ VI-04-06 · Title · TAG · CE ref
 - Kṛpa jumps down with a mace and throws it; Arjuna's arrows turn it back (4.52.24–25). Warriors shower Arjuna to rescue him; Uttara wheels the chariot in a "yamaka" circle to hold them off; they carry Kṛpa away (4.52.26–28).
 - ⚠ Not CE: Arjuna blowing Devadatta and announcing his name here (App. 47); Arjuna killing Kṛpa's named chariot-guards (*0928); Kṛpa with sword and shield, jumping onto "his sister's son" Aśvatthāman's chariot (*0934–*0936).
 - Film: CE chivalry beat — Arjuna does not strike a fallen guru (4.52.10).
+- Narration (CE), exact: "Seeing Gautama fallen from his place, the joy of the Kurus, killer of enemy heroes, did not shoot him, guarding his dignity" (4.52.10).
+- Film: B37.1. Ganguli: Section LVII.
 
 **VI-09-02 · "Strike me first, guru"** · `MAIN` · CE 4.53.1–17
 - Lines (CE): Arjuna: "Where the golden altar stands raised on a golden staff, adorned with flags — take me to Droṇa's division (4.53.1). His horses are red, like coral, copper-faced (4.53.2). Equal to Uśanas in intellect, to Bṛhaspati in policy; the four Vedas, brahmacarya, all divine weapons with their withdrawals, the whole science of archery (4.53.3–6). I want to fight that great man" (4.53.7).
@@ -826,6 +828,8 @@ VI-04-06 · Title · TAG · CE ref
 - Arjuna, smiling, brings his chariot up, salutes Droṇa and speaks gently (4.53.14–15). Lines (CE): Arjuna: "We have lived out our time in the forest and want to pay back the wrong. Don't be angry with us. I will strike you only after you strike first, sinless one — that is my resolve" (4.53.16–17).
 - ⚠ Not CE: Uttara losing his nerve before Droṇa (App. 48); Arjuna with folded hands (*0943).
 - Film: a top scene — the guru–pupil duel opens with a salute and a request.
+- ⚠ Comes back in 7.66.1–5 (the day of Jayadratha), there with folded hands.
+- Film: B37.2. Ganguli: Section LVIII.
 
 **VI-09-03 · Guru and pupil** · `MAIN` · CE 4.53.18–64
 - Droṇa sends more than twenty arrows; Arjuna cuts them before they arrive; then a thousand (4.53.18–19). Both bewilder the kings with nets of arrows; the warriors cry "Well done!" (4.53.20–22).
@@ -834,18 +838,25 @@ VI-04-06 · Title · TAG · CE ref
 - Lines (CE): a voice in the sky: "Droṇa has done something hard — he has fought Arjuna" (4.53.55–56). Droṇa himself marvels at Pārtha's tirelessness, training, lightness and long range (4.53.57).
 - Arjuna draws Gāṇḍīva with both arms; no gap between taking, fitting and loosing; hundreds of thousands of arrows fall around Droṇa's chariot (4.53.58–62). A great "hā hā!"; Indra, gandharvas and apsarases praise Arjuna (4.53.63–64).
 - ⚠ Not CE: extra embellishments (*0944–*0961).
+- Narration (CE), exact: "Seeing in battle how Pārtha never rested, his training, his lightness and how far he shot, even Droṇa was filled with wonder" (4.53.57). The voices in the sky, exact: "Droṇa has done a hard thing, that he fought with Arjuna,… the great warrior who conquers gods, daityas and serpents" (4.53.55cd, 56cd).
+- ⚠ 4.53.45: Droṇa "played" with Arjuna (*sahākrīḍat*).
+- Film: B37.3. Ganguli: Section LVIII.
 
 **VI-09-04 · Droṇa is let go** · `MAIN` (short) · CE 4.53.65–69
 - Aśvatthāman charges with a troop of chariots to hold off Arjuna — admiring his feat in his heart, yet furious with him (4.53.65–67).
 - Arjuna turns his horses towards Drauṇi and leaves Droṇa a gap to withdraw; Droṇa takes it and drives away, armour and banner cut, wounded (4.53.68–69).
 - Film: CE — Droṇa is not struck down; Arjuna deliberately opens the way.
+- Film: B37.4. Ganguli: Section LVIII.
 
 **VI-09-05 · Aśvatthāman cuts Gāṇḍīva's string** · `MAIN` · CE 4.54.1–14
 - Arjuna and Drauṇi meet like a storm-cloud; the sun does not shine, the wind does not blow (4.54.1–4). Arjuna leaves Aśvatthāman's horses barely alive; Aśvatthāman cannot tell one direction from another (4.54.5).
 - Spotting a tiny opening, Drauṇi cuts Arjuna's bowstring with a razor-arrow; the gods praise the feat (4.54.6). He steps back eight bow-lengths and strikes Arjuna's chest (4.54.7).
 - Arjuna laughs aloud and strings Gāṇḍīva with a new string (4.54.8). The duel goes on (4.54.9–12). Arjuna has the two inexhaustible quivers; Aśvatthāman's arrows run out — so Arjuna gains the upper hand (4.54.13–14).
 - ⚠ Not CE: Droṇa, Bhīṣma, Karṇa and Kṛpa crying "well done" at the cut (*0965–*0966); Arjuna cutting Aśvatthāman's bow and killing his horses and charioteer (*0968).
-- Film: a key CE beat — the one moment someone cuts Gāṇḍīva's string.
+- Film: a key CE beat — the first time someone cuts Gāṇḍīva's string.
+- Narration (CE), exact: "The great-souled Pāṇḍava's two divine quivers were inexhaustible; therefore the hero Pārtha stood in the battle like an unmoving mountain" (4.54.13).
+- ⚠ The string is cut twice more: by Droṇa (7.66.12) and by Karṇa (8.66.53).
+- Film: B37.5. Ganguli: Section LIX.
 
 **VI-09-06 · "That moment is here, Karṇa"** · `MAIN` · CE 4.54.15–4.55.14
 - Karṇa twangs his great bow; a great "hā hā" rises; Arjuna sees him and glares, wanting to kill him (4.54.15–17). While Arjuna looks away, men bring Drauṇi thousands of arrows (4.54.18). Arjuna leaves Drauṇi for Karṇa (4.54.19–20).
@@ -854,13 +865,17 @@ VI-04-06 · Title · TAG · CE ref
 - Lines (CE): Arjuna: "Just now you ran from battle with me — that's why you're alive, Rādheya; but your younger brother was killed. Who but you, having got his brother killed and left the front, would stand among good men and talk like this?" (4.55.13–14).
 - ⚠ Not CE: "the twelve years in the forest I endured — take the fruit of that counter-anger" (*0970); "a firefly shines till the moon rises" (*0971).
 - Film: a top CE exchange. Karṇa's 4.55.10 jab at the agreement echoes Duryodhana's count dispute (4.42.4–5).
+- ⚠ "Bound in the noose of dharma": 2.62.36; 4.15.19; 4.47.8; 4.55.5, 9; 5.136.4. *aśakta*: compare *aśaktān iva*, 2.72.16.
+- Film: B37.6. Ganguli: Sections LIX and LX.
 
 **VI-09-07 · Karṇa beaten a second time** · `MAIN` · CE 4.55.15–25
-- Arjuna attacks with armour-piercing arrows; Karṇa answers like a rain-cloud (4.55.15–16). Arjuna pierces Karṇa's horses, arms and arm-guard (4.55.17), and cuts the strap of his quiver (4.55.18).
+- Arjuna attacks with armour-piercing arrows; Karṇa answers like a rain-cloud (4.55.15–16). Horses, arms and hand-guards are pierced (4.55.17; the verse does not say whose); Arjuna, not bearing it, cuts the strap of Karṇa's quiver (4.55.18).
 - Karṇa takes arrows from a spare quiver and hits Arjuna in the hand — his grip loosens (4.55.19). Arjuna cuts Karṇa's bow; Karṇa's śakti is shattered (4.55.20). Karṇa's followers are sent to Yama (4.55.21).
 - Arjuna kills Karṇa's horses (4.55.22). A blazing arrow breaks his armour and enters his chest; darkness comes over him (4.55.23–24). In great pain he leaves the battle and goes north; Arjuna and Uttara shout after him (4.55.25).
 - ⚠ Not CE: another śakti line (*0974).
 - Film: CE — Karṇa wounds Arjuna's hand before he falls back (4.55.19). Twice beaten in this parva (4.49.23; 4.55.25).
+- ⚠ Karṇa is back at 4.58.1.
+- Film: B37.7. Ganguli: Section LX.
 
 **VI-09-08 · "Right hand or left?"** · `MAIN` · CE 4.56.1–17
 - Lines (CE): Arjuna: "Take me to the division where the golden palm stands — there is Śāṃtanava Bhīṣma, our grandfather; I'll take even his bowstring (4.56.1–2). The Kurus will see gold-backed Gāṇḍīva and wonder: 'Is he shooting with the right hand or the left?' (4.56.3–4) I'll set flowing a river of blood (4.56.5–8). At Indra's word I killed the Paulomas and Kālakhañjas (4.56.9). From Indra a firm grip, from Brahmā deftness of hand, from Prajāpati a varied, deep-piercing style (4.56.10). Beyond the sea I broke Hiraṇyapura, beating sixty thousand chariot-archers (4.56.11). I have the Raudra from Rudra, the Vāruṇa from Varuṇa, the Āgneya from Agni, the Vāyavya from Mātariśvan, the vajra and others from Śakra (4.56.14). Let your fear go, Vairāṭe" (4.56.12–15).

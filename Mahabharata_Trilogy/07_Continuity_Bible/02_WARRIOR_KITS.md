@@ -26,7 +26,7 @@ His kit grows in five steps. Never show a later step early.
 | 2 | 1.216.8–16 | Varuṇa | **the divine chariot** | horses silver-white like clouds, gold garlands; a very tall golden staff like Indra's bow; on it the divine ape with lion and tiger marks that seems to roar; many flags | it stands empty in the exile; sent to Dvārakā 4.4.3 |
 | 3 | 2.3.18 | Maya, from lake Bindusaras | **the conch Devadatta** | white, large, gold-ringed mouthpiece [DESIGN]; Varuṇa's own conch, "of great roar" (2.3.7) | war |
 | 4 | 3.41 | Śiva | the Pāśupata | see 03 | — |
-| 5 | 3.165.13–22; again 3.171.4–5 | Indra | **the diadem (kirīṭa)**, armour that cannot be cut, a string for Gāṇḍīva that does not wear out, "Devadatta" | gold like the sun (4.39.15); Indra himself ties it on | packed away in the forest and in Virāṭa's city [DESIGN]; war |
+| 5 | 3.165.13–22; again 3.171.4–5 | Indra | **the diadem (kirīṭa)**, armour that cannot be cut, a string for Gāṇḍīva that does not wear out (*ajarā*, 3.165.14; it can still be cut: 4.54.6; 7.66.12; 8.66.53), "Devadatta" | gold like the sun (4.39.15); Indra himself ties it on | packed away in the forest and in Virāṭa's city [DESIGN]; war |
 
 **When Gāṇḍīva is away:** swallowed by the Hunter and given back in the same scene (3.40 → 3.41.25; told again 3.163.33–44) · unstrung, wrapped and tied in the śamī (4.5.17–28) → taken down 4.38.16 (`P2C06S40-07`) and strung again 4.40.24 (`P2C06S45-04`) · slips from his hand on the field (6.23.30) → lifted again after the Gītā (6.40.73; 6.41) · will hardly bend (16.8) · thrown into the water with the quivers when Agni asks for it back (17.1.36–40).
 
