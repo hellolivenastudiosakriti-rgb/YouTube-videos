@@ -546,7 +546,7 @@ Copied unchanged from the audit file(s). ✗ = wrong / not in the CE. ◐ = righ
   - "The road belongs to the blind, the deaf, women, porters and the king — but when a brāhmaṇa comes, to him." The king yields: "**even Indra bows to brāhmaṇas**."
   - The gatekeeper, acting on Bandin's orders: "no boys; only old, learned brāhmaṇas."
   - Aṣṭāvakra: "**one is not old because one's head is grey; the gods call old the boy who knows**" (3.133.11); "the ṛṣis made the rule: the one who has learned the Veda is great among us" (3.133.12); "even a small fire burns."
-  - He addresses Janaka; the king tests him with riddles: **the wheel with 12 rims, 24 joints, 6 naves and 360 spokes** (the year); two "mares" yoked; "what does not close its eyes asleep?" (a fish); "what does not move when born?" (an egg); "what has no heart?" (a stone); "what grows by its own speed?" (a river).
+  - He addresses Janaka; the king tests him with riddles: **the wheel with 12 rims, 24 joints, 6 naves and 360 spokes** (the year); two "mares" yoked; "what does not close its eyes asleep?" (a fish); "what does not move when born?" (an egg); "what has no heart?" (a stone); "what grows by its speed?" (a river).
   - Janaka: "**you are not human, not a boy; I open the door. There is Bandin**" (3.133.27).
 - **3.134, the debate:**
   - A **number-riddle duel from one to thirteen**: one fire, one sun… two (Indra and Agni)… three… up to Bandin's "thirteenth tithi; the earth with thirteen islands". **Bandin stops halfway through the verse and Aṣṭāvakra completes it** (3.134.19–20).
@@ -559,6 +559,7 @@ Copied unchanged from the audit file(s). ✗ = wrong / not in the CE. ◐ = righ
 ### Film notes (CE only)
 
 - An embedded tale with no plot weight for the trilogy.
+- One link to the main story: the riddle of fish, egg, stone and river (3.133.25–26) is word for word 3.297.42–43, the yakṣa's question and Yudhiṣṭhira's answer. He hears it here.
 - The CE ends at "returned to the hermitage". The straightened body (Samaṅgā) is not in the CE.
 
 ## Act 12 · Samaṅgā, Kanakhala; Yavakrīta, Raibhya, Arvāvasu: CE 3.135–3.139

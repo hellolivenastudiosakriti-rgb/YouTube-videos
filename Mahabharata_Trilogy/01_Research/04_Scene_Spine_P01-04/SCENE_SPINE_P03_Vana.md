@@ -850,7 +850,7 @@ The whole tale is `EXT`.
 **VA-11-02 · At Janaka's gate: "The boy who knows is old"** · `EXT` · CE 3.133
 - Lines (CE): Aṣṭāvakra: "The road belongs to the blind, the deaf, women, porters and the king — but when a brāhmaṇa comes, to him." Janaka yields.
 - The gatekeeper: "No boys." Lines (CE): "One is not old because his head is grey; the gods call old the boy who knows" (3.133.11).
-- Janaka's riddles: the wheel with 12 rims, 24 joints, 6 naves and 360 spokes (the year); what does not close its eyes asleep (a fish); what does not move when born (an egg); what has no heart (a stone); what grows by its own speed (a river).
+- Janaka's riddles: the wheel with 12 rims, 24 joints, 6 naves and 360 spokes (the year); what does not close its eyes asleep (a fish); what does not move when born (an egg); what has no heart (a stone); what grows by its speed (a river).
 - Lines (CE): Janaka: "You are not human, not a boy; I open the door. There is Bandin" (3.133.27).
 
 **VA-11-03 · The number duel; the drowned rise** · `EXT` · CE 3.134
@@ -858,6 +858,16 @@ The whole tale is `EXT`.
 - Lines (CE): Bandin: "I am the son of King Varuṇa; I sent the best brāhmaṇas to his twelve-year sacrifice; they are coming back." The drowned brāhmaṇas rise, Kahoḍa among them.
 - Lines (CE): Kahoḍa: "This is why men want sons: what I could not do, my son did" (3.134.33). Bandin enters the sea.
 - ⚠ Not CE: the Samaṅgā river straightening his eight bends (*0662).
+
+**Series: `S24_Ank.md` (24 Dec, 61:10)** tells the three cards whole, all 86 verses. Found while writing it:
+- Janaka's last riddle and its answer (3.133.25–26: fish, egg, stone, river) are word for word the yakṣa's question and Yudhiṣṭhira's answer in 3.297.42–43 (film B24.2). He hears it here from Lomaśa.
+- The card leaves out one riddle: the two yoked "mares" that swoop like hawks (3.133.23–24). Neither they nor the wheel are named in the answers; "the year" is our reading.
+- The road rule (3.133.1) and "not by years, not by grey hairs" (3.133.12; the same verse in 9.50.47, and with another end in 5.165.14).
+- The numbers touch the tale: eight falls to Aṣṭāvakra, with the eight-footed śarabha that kills lions (3.134.14), after Bandin was "made a lion" (3.133.20); ten months (3.134.16 ↔ 3.132.12); twelve (3.134.18 ↔ 3.132.16, 3.134.24); Bandin stops at thirteen (3.134.19–20).
+- *glaha*, "stake" (3.134.2), is the word of the dice hall (2.58.11, 31, 37).
+- 3.134.3–5 are Bandin's; Ganguli gives them to Aṣṭāvakra. 3.134.35–36 are Bandin's blessing.
+- Those who sank the losers were the king's own men (3.133.17). Bandin too gets back to his father (3.134.25).
+- ⚠ Not CE: a court that laughs at his body; the CE has people object only to his age, and the king calls him "of divine form" (3.134.29). Not CE either: the Vedas learned in the womb (*0652).
 
 ---
 

@@ -456,7 +456,14 @@
    - **Purani galti theek:** card VA-10-01, notes aur Master Bible P03 mein "parched after a fast"; upvaas star *0614 hai. CE: sirf pyaas (3.126.8).
    - Content card S23.26 se pehle (bachche ki bali, dikhayi nahi jaati); madad ki line S23.42 aur S23.45 par.
 
-**Ab ka kadam:** Film 1A aur 1B poori; S16 se S23 poore. Aage: S24 (Aṣṭāvakra; VA-11-01..03), phir S25–S31. Uske baad A12–A36 ki OTT lines.
+132. **S24 likha gaya (24 Dec): अंक, Aṣṭāvakra** (`03_Screenplays/Series_1B/S24_Ank.md`, 3.132–3.134, 86 shlok, 48 scenes, 61:10).
+   - Naam ke do matlab: god (3.132.16, CE ka shabd) aur ginti (ek se terah). Doosra matlab sirf title card par.
+   - **Khoj:** 3.133.25–26 (machhli, anda, patthar, nadi) shabd-ba-shabd 3.297.42–43 hai: yakṣa ke sawaal (film B24). Yudhiṣṭhira yeh jawab yahan sunte hain. B24 mein note joda.
+   - Terah seedhiyan aur ikyaanve deeye [DESIGN]: har ank par dono vaadi ek seedhi neeche.
+   - **CE nahi hai:** sabha ka uski deh par hansna; Samaṅgā mein seedha hona (*0662); garbh mein Ved seekhna (*0652). Screen par koi uski deh par nahi bolta. Salah: divyang baal kalakaar.
+   - 3.134.3–5 Bandin ke hain (Ganguli mein Aṣṭāvakra ke).
+
+**Ab ka kadam:** Film 1A aur 1B poori; S16 se S24 poore. Aage: S25 (Yavakrīta; VA-12-02..06), phir S26–S31. Uske baad A12–A36 ki OTT lines.
 
 **आपकी तरफ़ से अभी बाकी:**
 - CE की उलझनें (दोनों Story Design फ़ाइलों का सेक्शन 7)।
@@ -631,14 +638,14 @@ The full trailer scene list for both films is in the private file `past_decision
 | Scene spines, 716 cards, every verse covered | `01_Research/04_Scene_Spine_P01-04/` + `check_coverage.py` | Done |
 | Design registers: characters and ages, props/chariots/banners, sets, creatures, reusable kits, generated reuse lists | `05_Design_Registers_P01-04/` + `tools/build_registers.py` | Done |
 | Story Design Document 1A/1B: sequences, beat/drop maps, characters, mirrors, series tables, CE knots, not-shown lists | `06_Story_Design_P01-04/` + `tools/check_story.py` | Done |
-| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **1A done:** A01–A36 (0:00–3:15: the first half, then A17–A36). **Series 1A done:** S01–S15 and S00 (`03_Screenplays/Series_1A/`). **1B:** `03_Screenplays/1B/`, **B01–B42 done (complete)**. **Series 1B:** `03_Screenplays/Series_1B/`, S16–S23 done (24 Dec), S24–S31 to come |
+| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **1A done:** A01–A36 (0:00–3:15: the first half, then A17–A36). **Series 1A done:** S01–S15 and S00 (`03_Screenplays/Series_1A/`). **1B:** `03_Screenplays/1B/`, **B01–B42 done (complete)**. **Series 1B:** `03_Screenplays/Series_1B/`, S16–S24 done (24 Dec), S25–S31 to come |
 
 ### 5. Next step: the screenplay
 
 The Story Design Documents are done, and the Captain confirmed the lengths and the long Nala and Rāma mirrors (19 Dec 2026). A04 was written first as the tone sample; then A01, A02, A03, A05, A06, A07, A08, A09, A10, A11, A12, A13, A14, A15, A16, A17, A18, A19, A20, A21, A22, A23, A24 and A25. 1A is written from 0:00 to 2:13 (the INTERVAL, then A17–A18).
 
 1. **The tone is locked** (3.7): register B, and the one Sanskrit line is the vow.
-2. **1A and 1B are done (A01–A36, B01–B42).** Next: the series episodes S24–S31 (Story Design 1B; S16–S23 are done). One file per sequence, in the same shape as A01–A36:
+2. **1A and 1B are done (A01–A36, B01–B42).** Next: the series episodes S25–S31 (Story Design 1B; S16–S24 are done). One file per sequence, in the same shape as A01–A36:
    - the screenplay;
    - a table showing where each verse of its range is used;
    - the fact-check index of its spoken lines;

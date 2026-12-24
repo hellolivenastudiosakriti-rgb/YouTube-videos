@@ -174,9 +174,9 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | UMA_B | CH_UMA | The Devī beside Śiva in Kubera's hall (2.10.21) | ageless | red silk, snow-white shawl, few ornaments, unwearied (2.10.21) [DESIGN: dress] | S15 |
 | DSL_A | CH_DUHSHALA | Duḥśalā, the one sister, on her wedding day (1.108.18) | ~21 | the family's wide brow, red silk, Hāstinapura gold, a steady look [DESIGN] | S00 |
 | JYD_Y | CH_JAYADRATHA | Jayadratha, the young king of Sindhu, at his wedding (1.108.18) | ~20 | the face of the film's JYD_A, twenty years old: first beard, oiled curls, pale Sindhu silk, gold armlets [DESIGN] | S00 |
-| UDL_A | CH_UDDALAKA | The great ṛṣi Uddālaka (1.113.9) | ~62 | the face of ARN_A grown old [DESIGN]: lean, white beard, calm eyes, bark cloth | S00 |
+| UDL_A | CH_UDDALAKA | The great ṛṣi Uddālaka (1.113.9) | ~62 | the face of ARN_A grown old [DESIGN]: lean, white beard, calm eyes, bark cloth | S00; 1B S24 |
 | UDW_A | CH_UDDALAKA_WIFE | His wife, Śvetaketu's mother (1.113.11) | ~38 | undyed cotton, one glass bangle, a quick smile; unnamed in the CE, and she has no line [DESIGN] | S00 |
-| SVK_A | CH_SHVETAKETU | Śvetaketu, son of Uddālaka (1.113.9–20) | ~16 | thin, burning eyes, antelope skin, the first down on his lip; a voice that does not shake [DESIGN] | S00 |
+| SVK_A | CH_SHVETAKETU | Śvetaketu, son of Uddālaka (1.113.9–20) | ~16 | thin, burning eyes, antelope skin, the first down on his lip; a voice that does not shake [DESIGN] | S00; 1B S24 |
 | SVK_B | CH_SHVETAKETU | An old ṛṣi at the snake sacrifice; no name on screen (1.48.7) | ~90 | SVK_A's eyes in a very old face, an old burn across one palm [DESIGN] | S00 |
 | SDY_A | CH_SHARADANDAYANI | Śāradaṇḍāyanī, a hero's wife (1.111.33–35) | ~26 | wet black hair, plain white cloth, straight back; she looks before she chooses [DESIGN] | S00 |
 | SDB_A | CH_SHARADANDA_BRAHMANA | The perfected brāhmaṇa she chooses (1.111.34) | ~50 | dusty feet, a small lamp, grey hair tied up, a kind tired face [DESIGN] | S00 |
@@ -248,14 +248,14 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | LOC_SHARNGAKA_NEST | Jaritā's tree in the Khāṇḍava (1.220.17–1.225.4) | an old hollow tree, a rat-hole at its foot; the only green thing left at the end [DESIGN]; the hollow of the film's P1C06S11 | S14 |
 | LOC_INDRA_SABHA | Indra's hall, Puṣkaramālinī (2.7) | a hall that flies: open sides, gold trees, cloud below the floor; 100 by 150 yojanas, 5 high; names cut in the pillars [DESIGN] | S15 |
 | LOC_YAMA_SABHA | Yama's hall (2.8) | a hall of light without a sun, never crowded; rows of crowns in the half-dark [DESIGN]; no terror anywhere (2.8.3–6) | S15 |
-| LOC_VARUNA_SABHA | Varuṇa's hall under the water (2.9) | white, with gem-trees of six colours and birds; walls and gateways (2.9.1–5) | S15 |
+| LOC_VARUNA_SABHA | Varuṇa's hall under the water (2.9) | white, with gem-trees of six colours and birds; walls and gateways (2.9.1–5) | S15; 1B S24 |
 | LOC_KUBERA_SABHA | Kubera's hall in the sky (2.10) | a white peak carried by guhyakas; golden trees; a sun-like throne (2.10.1–6) | S15 |
 | LOC_MAGADHA_PALACE | Bṛhadratha's palace in Magadha (2.16.12–2.17.24) | dark timber and red stone, a women's court with one gate, a cradle kept dusted for years [DESIGN] | S15 |
 | LOC_MANGO_TREE | The mango tree where Caṇḍakauśika rests (2.16.23–30) | one old tree on open ground; not a leaf moving [DESIGN] | S15 |
 | LOC_CROSSROADS_JARA | The crossroads outside the women's gate (2.16.38) | four empty mud roads, one lamp-stone; later full of lamps (2.17.5) [DESIGN] | S15 |
 | LOC_CEDI_PALACE | The king's house in the Cedi city (2.40.1–22) | carved timber, rain in the courtyard; later packed with kings [DESIGN] | S15 |
 | LOC_DAITYA_COURT | Prahlāda's court (2.61.59–63, 77–79) | black stone, copper lamps, one high seat [DESIGN] | S15 |
-| LOC_UDDALAKA_ASHRAMA | Uddālaka's hermitage (1.113.11–15) | a swept courtyard, three fires, a pipal, cows, a wooden gate; morning light with nothing hidden in it [DESIGN] | S00 |
+| LOC_UDDALAKA_ASHRAMA | Uddālaka's hermitage (1.113.11–15) | a swept courtyard, three fires, a pipal, cows, a wooden gate; morning light with nothing hidden in it [DESIGN] | S00; 1B S24 |
 | LOC_CROSSROADS_SHARADANDA | The place where four roads meet (1.111.34) | open ground, four pale roads, no house; one small fire at night; the same place by day with three young men [DESIGN] | S00 |
 
 ## 4. New extras and creatures

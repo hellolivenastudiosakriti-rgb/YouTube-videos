@@ -130,6 +130,16 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | JNT_A | CH_JANTU | Jantu, the one son of a hundred mothers (3.127.4–11) | ~4 | round cheeks, a clay ox in his hand [DESIGN]. Never shown in fear or at the rite: only one small right hand and one small left | S23 |
 | JNT_B | CH_JANTU | Jantu born again, eldest of the hundred (3.128.7–8) | newborn | a golden mark on the left side | S23 |
 | USN_A | CH_USHINARA | Uśīnara, king of the Śibis (3.130.17–3.131.31) | ~50 | a plain straight face, one cotton cloth, ghee on his hands; kin to his son SIB_A (S09). After the scales: a very thin figure wrapped in white from head to foot; no wound, no blood | S23 |
+| AVK_A | CH_ASHTAVAKRA | Aṣṭāvakra, Kahoḍa's son (3.132.16–3.134.38); also the voice before birth (3.132.8) | ~12 | bent in eight places (3.132.9–10; the CE does not say which), a wooden staff, quick hands, a level gaze that waits for an answer; bark cloth; his father's old shawl on one shoulder [DESIGN]. Cast a boy with a disability; the camera never uses his body for a laugh, pity or fear; he is not straightened at the end | S24 |
+| SUJ_A | CH_SUJATA | Sujātā, Uddālaka's daughter, Kahoḍa's wife (3.132.7–18) | ~18, later ~30 | her father's calm eyes; turmeric on her forehead at the wedding; undyed cotton, patched [DESIGN] | S24 |
+| KHD_A | CH_KAHODA | Kahoḍa, the pupil (3.132.6–13) | ~28 | thin, stooped from sitting last, lips that go on moving; one brown shawl [DESIGN] | S24 |
+| KHD_B | CH_KAHODA | The same, risen from the water (3.134.32–38) | ~40 | dry, brighter than before (3.134.37), a garland from Varuṇa [DESIGN]; the same way of sitting last | S24 |
+| BND_A | CH_BANDIN | Bandin, "the sūta's son", son of Varuṇa (3.132.13–3.134.37) | looks ~35, does not age | tall, handsome, a low voice, sea-green eyes; wherever he has walked the stone stays wet [DESIGN]. No villain's face | S24 |
+| JNK_A | CH_JANAKA | Janaka, king of Videha, "Indradyumna's son" (3.133.4) in this tale | ~55 | a fresh lotus garland (3.133.13), plain white silk, a listener's face [DESIGN]. The CE uses "Janaka" for many kings of this house; do not take him for Sītā's father of S30 | S24 |
+| DKP_A | CH_DVARAPALA_JANAKA | The gatekeeper of the sacrifice (3.133.5–15) | ~45 | broad, a spear, a grey moustache, the tired politeness of a man who has said "no boys" all day [DESIGN] | S24 |
+| SVK_C | CH_SHVETAKETU | Śvetaketu as a boy (3.132.16–3.134.38) | ~12 | the face of SVK_A four years younger; restless, hides nothing [DESIGN] | S24 |
+| UDL_B | CH_UDDALAKA | Uddālaka, younger (3.132.6–14) | ~48 | the face of UDL_A with a beard half black [DESIGN] | S24 |
+| SRW_A | CH_SARASVATI | Sarasvatī in a human body (3.132.2) | — | white cloth, wet hair, bare feet; where she steps the dew keeps the line of one letter for a moment [DESIGN]. She does not speak | S24 |
 
 ## 3. New places
 
@@ -202,6 +212,8 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | LOC_SOMAKA_ASHRAMA | Somaka's place of sacrifice, later his hermitage (3.128.2–5, 18–19) | river grass, a square brick altar, ospreys over the water; in the frame story overgrown and quiet [DESIGN] | S23 |
 | LOC_NARAKA_AGNI | The hell where the priest burns (3.128.10–17) | darkness without walls; one fire, square, the same altar brick for brick; a bright road that passes it by [DESIGN] | S23 |
 | LOC_USHINARA_YAJNA | Uśīnara's hall of sacrifice between the Jalā and the Upajalā (3.130.17–3.131.30) | open posts, a yūpa, two plantains at the door, a white curtain, the great brass scales for the gold of the gifts [DESIGN] | S23 |
+| LOC_MITHILA_ROAD | The king's road to the sacrifice (3.132.20–3.133.2) | straight and wide between lotus ponds; elephants, runners, drums [DESIGN] | S24 |
+| LOC_JANAKA_YAJNA | Janaka's place of sacrifice (3.132.4; 3.133.3–3.134.37) | a carved gate seven men high, a silk-cotton tree with a swollen knob on its stem beside it; inside, a fire altar, galleries for brāhmaṇas and kings, and in the middle a deep pool with two facing stairs of **thirteen steps**; the water is a pool by day and the sea underneath [DESIGN] | S24 |
 
 ## 4. New extras and creatures
 
@@ -260,6 +272,10 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | X_SOMAKA_RANI | The hundred wives of Somaka, Jantu's hundred mothers (3.127.2–3.128.8): a hundred colours, bangles, one circle | S23 |
 | CR_HAWK_DOVE | The hawk and the dove: Indra and Agni (3.130.19–3.131.28). The hawk: big, dark, still, speaks like a good advocate. The dove: white, a handful, no voice; at the end its wings are fire [DESIGN]. Real birds in every way except the voice and the eyes | S23 |
 | CR_PISHACHI | The piśācī with mortars for ornaments (3.129.8–10): long arms, round shining eyes, two wooden mortars as earrings that knock together, many teeth, the warmth of a neighbour [DESIGN] | S23 |
+| X_UDDALAKA_SHISHYA | Uddālaka's pupils (3.132.7), and Kahoḍa's own (3.132.9): boys and young men, quick to laugh | S24 |
+| X_JANAKA_PURUSHA | The king's men who sink the beaten (3.133.17): four, arms wet to the elbow, eyes down [DESIGN] | S24 |
+| CR_LIGHTNING_MARES | The two yoked mares that swoop like hawks (3.133.23): white, manes of fire, one yoke; seen for two seconds; nobody names them [DESIGN] | S24 |
+| CR_SHARABHA | The śarabha, eight-footed, the killer of lions (3.134.14): only as a shadow on a wall and in the lamplight on water; its outline is the boy's own shadow with the staff [DESIGN] | S24 |
 
 ## 5. The episodes
 
@@ -275,5 +291,6 @@ Built from `src/` by `tools/build_series.py --series 1B`. The verse range is eve
 | S21 | इक्कीस बार | 3.115–3.117 | 36:45 |
 | S22 | मद | 3.121–3.125 | 55:35 |
 | S23 | तुला | 3.126–3.131 | 79:55 |
+| S24 | अंक | 3.132–3.134 | 61:10 |
 
-To come, in this order: S24 Aṣṭāvakra; S25 Yavakrīta; S26 and S27 Mārkaṇḍeya; S28 Skanda; S29 Mudgala; S30 Rāma; S31 Sāvitrī. The card ranges are in `06_Story_Design_P01-04/STORY_DESIGN_1B_Vana_Virata.md`, section 6.
+To come, in this order: S25 Yavakrīta; S26 and S27 Mārkaṇḍeya; S28 Skanda; S29 Mudgala; S30 Rāma; S31 Sāvitrī. The card ranges are in `06_Story_Design_P01-04/STORY_DESIGN_1B_Vana_Virata.md`, section 6.
