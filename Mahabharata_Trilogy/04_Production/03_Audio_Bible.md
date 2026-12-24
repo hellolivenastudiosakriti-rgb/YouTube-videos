@@ -162,11 +162,11 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C04_A | Arjuna returns; Indra on the mountain (S02–S03) | FLOW | THM_ARJUNA radiant; it holds its breath while he speaks to Draupadī | 0:50 |
 | MUS_P2C04_B | The Nivātakavacas; Hiraṇyapura (S06–S07) | FLOW | sea-swell and iron, a festival tune far off for the flying city; everything out at "प्राणियों का कल्याण हो"; not a note of triumph after it | 1:21 |
 | MUS_P2C04_C | The python (S12) | FLOW | a low coil of a pulse that gets slower as it gets tighter; out at Bhīma's "न तुम पर क्रोध करता हूँ" | 0:34 |
-| MUS_P2C04_D | Ghoṣayātrā plan | FLOW | THM_SHAKUNI with THM_DURYODHANA | 1:00 |
-| MUS_P2C04_E | Gandharva battle | FLOW | elegant silver action | 2:00 |
-| MUS_P2C04_F | Arjuna vs Citrasena — "Guru!" | FLOW | duel cue breaking into laughter | 1:00 |
-| MUS_P2C04_G | Duryodhana's fast, the underworld | FLOW | dark THM_FRAME variation, red-fire cavern | 2:00 |
-| MUS_P2C04_H | Vaiṣṇava sacrifice | FLOW | ritual drums, golden plough | 0:40 |
+| MUS_P2C04_D | The honey; the plan; the march (S24–S26) | FLOW | THM_SHAKUNI with THM_DURYODHANA, sweet and a hair out of tune; it swells to a whole city on the road | 1:17 |
+| MUS_P2C04_E | The gandharvas; Karṇa runs; taken alive (S28–S29) | FLOW | cold silver action: harp-like plucks turned into arrows; it stops dead at "दंड दो", and again when a hand closes on a wrist | 0:47 |
+| MUS_P2C04_F | Four against thousands; the unseen archer (S32–S33) | FLOW | THM_ARJUNA at full strength; it stops when he shuts his eyes; one vīṇā note when he knows his friend | 0:40 |
+| MUS_P2C04_G | The fast; Rasātala; told to nobody (S37–S39) | FLOW | a dark turn of THM_FRAME, lower and lower; a red, breathing cavern; at the oath THM_KARNA with a wrong note under it | 1:39 |
+| MUS_P2C04_H | The golden plough; the oblation of wrath (S41) | FLOW | ritual drums that never become joyful; far away under Bhīma's words | 0:26 |
 | MUS_P2C04_I | Jayadratha's abduction and chase | FLOW | chase cue, galloping drums | 2:30 |
 | MUS_P2C04_J | Five tufts, Śiva's boon | FLOW | humiliation sting then THM_KALA seed | 1:30 |
 | MUS_P2C04_K | The wheel of the sun; a day like a year (S01) | FLOW | THM_KALA as a slow turning wheel, one soft drum per turn | 0:24 |
@@ -177,6 +177,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C04_P | Rains, autumn; Kṛṣṇa comes (S17) | FLOW | THM_VAN under rain, then clear and high under the stars; THM_KRISHNA arrives with the wheels | 0:21 |
 | MUS_P2C04_Q | The one ocean; "this Janārdana" (S20–S21) | FLOW | one low tone without a pulse; it stops dead when the child speaks; it turns into THM_KRISHNA when the camera finds him on the ground | 0:37 |
 | MUS_P2C04_R | The two friends; five names (S22–S23) | FLOW | light plucks and a little frame drum, laughing; under the names THM_DRAUPADI on five single sarangi notes | 1:01 |
+| MUS_P2C04_S | The deer; eleven years (S43) | FLOW | THM_VAN very old and thin, one flute; a little warmth under Vyāsa's hand | 0:31 |
 | MUS_P2C05_A | Sūrya's warning | FLOW | THM_KARNA in a dream key | 1:30 |
 | MUS_P2C05_B | Cutting the armour | SIL | NO MUSIC during the cut — breath, blade, river | 0:00 |
 | MUS_P2C05_C | Vaikartana | FLOW | THM_KARNA after the cut, brass rising like the sun | 1:30 |
@@ -638,6 +639,11 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | VOX_U76 | Ārṣṭiṣeṇa | very old, thin and dry, quite clear, with a smile somewhere in it (3.156.12–13) | Natural · 0.8 · 0.25 |
 | VOX_U77 | Maṇimat | a big, well-kept, amused voice that does not need to be loud (3.157.53–54) | Creative · 0.85 · 0.3 |
 | VOX_U78 | Satyabhāmā | a quick, warm, laughing voice that can drop and become quite serious (3.222.1; 3.224.8–9) | Creative · 0.9 · 0.35 |
+| VOX_U79 | The kṛtyā | a low, drowsy, beautiful woman's voice with a yawn still in it (3.239.22) | Creative · 0.8 · 0.4 |
+| VOX_U80 | The Dānavas of Pātāla | many deep voices speaking as one, close, tender and proud, no growling (3.239.26; 3.240.25) | Creative · 0.85 · 0.35 |
+| VOX_U81 | Duryodhana's old ministers | an old courtier's voice breaking with fear (3.231.10, 14) | Natural · 0.85 · 0.3 |
+| VOX_U82 | The gandharva guards | clear, light, musical, amused by human beings (3.229.25–28; 3.233.14–16) | Creative · 0.85 · 0.35 |
+| VOX_U83 | The deer of Dvaitavana | a soft whisper of many throats, choked with tears (3.244.3–8) | Creative · 0.8 · 0.4 |
 | VOX_CROWD | Crowd lines ("धिक्!", "भीष्म!", "अर्जुन!") | build from 12 different utility voices, each line generated 3× with slight variation, layered and panned | — |
 
 ---

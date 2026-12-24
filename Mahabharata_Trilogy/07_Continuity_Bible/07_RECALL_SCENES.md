@@ -77,6 +77,13 @@ CE verses in the last column are the later places that speak of the moment.
 | P1C05S26-04, 05, 06 | Arjuna and the bow | ARJ_C | 3.13.103 |
 | P1C06S03-04, 07 | Gāṇḍīva given and strung | VRN_A, ARJ_N | P2C01S02 (unstrung); P3C01S04, S07; P3C10S07 |
 | P2C04S20-02, 03, 04 | the child on the banyan; the mouth with the world in it; the blue foot, the half smile | NRB_A, MRK_A | 5.92.52 (Kṛṣṇa in the Kuru hall, the same flax blue); 6.26.7 (the same verse); 6.33 (the mouths) |
+| P2C04S28-08, 09 | Karṇa's chariot goes to pieces; the jump; Vikarṇa's chariot getting small | KRN_C, VIK_Z | 3.241.6 (Bhīṣma); 5.48.39 (Bhīṣma: "where was the sūta's son then?"); 7.133.16 (Kṛpa: "you alone, Karṇa, ran") |
+| P2C04S29-02 | the hand on the wrist: taken alive | DUR_Z, CTS_B | 5.23.25; 5.53.9; 5.136.8; 7.160.17 |
+| P2C04S34-02, 03 | "they came to laugh"; "he is our brother" | DUR_Z, CTS_B, ARJ_Z | 5.136.8 |
+| P2C04S35-02, 03 | "never again do such a rash thing"; the hand that does not touch his shoulder | DUR_Z, YUD_E | 3.237–3.238 (his own telling); 5.23.25 |
+| P2C04S32-05, 06 | four against thousands; the net of arrows | ARJ_Z, BHM_Z, NAK_Z, SAH_Z | 4.44.8 (Kṛpa); 5.48.40; 5.155.25 (Arjuna: "who was my helper at the cattle march?") |
+| P2C04S33-03, 04 | the shut eyes; the friend in the empty air | ARJ_Z, CTS_B | 4.44.8 |
+| P2C04S38-05 | lightning above the waist, a petal below it | DUR_K, X_DANAVA_PATALA | 9.57.43–45: the thighs. Three frames, no word |
 | P1C06S43-01…08 | Śiśupāla and the discus | SHP_A, KRS_A | 3.15.3; 5.22.25–28; 5.128.47 |
 | P1C06S45-02…08 | the crystal floor; the pool; the laughter | DUR_C, DUR_F, BHM_D | P1C06S47, S49 (used, warped); P1C06S46 |
 

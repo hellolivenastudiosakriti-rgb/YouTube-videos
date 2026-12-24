@@ -1324,76 +1324,110 @@ All `EXT`. Nothing here is a Pāṇḍava event.
 
 **VA-27-01 · Dhṛtarāṣṭra's unease** · `MAIN` (short) · CE 3.225
 - A brāhmaṇa tells Dhṛtarāṣṭra how the Pāṇḍavas live. He laments: he fears Bhīma's anger, and Arjuna is back from heaven.
+- Lines (CE), exact: Dhṛtarāṣṭra: "Duryodhana, Śakuni, the sūta's son and slow-witted Duḥśāsana see the honey, but not the precipice: Vṛkodara and Dhanaṃjaya" (3.225.21); "What man, having gone to heaven in his own body, would wish to come back, except one who sees the many Kurus, struck by time, about to die?" (3.225.29).
+- Film: B19.1.
 
 **VA-27-02 · Karṇa: "Let Kṛṣṇā in bark see your wives"** · `MAIN` · CE 3.226–3.227
 - Karṇa urges Duryodhana to show his wealth at Dvaitavana, so that Kṛṣṇā, in bark, sees his adorned wives (3.226).
 - Duryodhana wants to see Draupadī in ochre in the forest; Karṇa thinks up the ruse — a cattle-marking expedition (3.227).
+- Lines (CE), exact: Karṇa: "One who lives in comfort and looks at his enemies in distress, like one on a mountain at those on the ground: what happiness is greater than that?" (3.226.17); "Let your well-dressed wives look at unhappy Kṛṣṇā in bark and deerskin…" (3.226.20). Duryodhana: "But where the Pāṇḍavas are, I shall not get leave to go" (3.227.2). Karṇa: "Under the pretext of the cattle march we shall go, there is no doubt" (3.227.19).
+- They laugh and give each other their palms (*talān daduḥ*, 3.227.24).
+- Film: B19.2.
 
 **VA-27-03 · The king agrees, unwillingly** · `MAIN` (short) · CE 3.228
 - The cowherd Samaṅga. Dhṛtarāṣṭra refuses at first; Śakuni promises they will keep away from the Pāṇḍavas; he agrees unwillingly. The force: 8,000 chariots, 30,000 elephants, 9,000 horses, women and townsfolk.
+- Lines (CE), exact: Dhṛtarāṣṭra: "Dharmarāja will not be angry, but Bhīmasena does not forgive; and Yajñasena's daughter is nothing but fire" (3.228.9). Śakuni: "We wish to count the cattle, not to see the Pāṇḍavas… And we shall not go where they live" (3.228.20–21).
+- Film: B19.3.
 
 **VA-27-04 · The gandharvas block the lake** · `MAIN` · CE 3.229
 - The cattle are counted. Yudhiṣṭhira is holding a one-day royal sacrifice at Dvaitavana (3.229.14).
 - Gandharvas from Kubera's realm, under Citrasena, block the lake and mock "slow-witted Suyodhana".
+- Lines (CE), exact: the vanguard: "The king named Duryodhana, Dhṛtarāṣṭra's strong son, is coming here to enjoy himself: move away" (3.229.24). The gandharvas: "Your slow-witted king Suyodhana does not understand, that he gives orders like this to us who live in heaven, as if we were his servants" (3.229.26).
+- Film: B19.4.
 
 **VA-27-05 · Karṇa flees on Vikarṇa's chariot** · `MAIN` · CE 3.230
 - Karṇa fights well at first; then Citrasena uses illusion. Karṇa's chariot is cut to pieces; he jumps down with sword and shield and flees on Vikarṇa's chariot (3.230.29–31).
 - Film: CE — do not soften it.
+- Lines (CE), exact: Duryodhana: "Punish these men who know no dharma and do what I dislike, even if Indra himself with all the gods is playing here" (3.230.3). Citrasena: "Punish these ignoble ones!" (3.230.8). The same verb, *śāsata*.
+- ⚠ Not CE: Karṇa running with his bow on his shoulder (*1113), or looking back (*1160).
+- Film: B19.5.
 
 **VA-27-06 · Duryodhana taken alive** · `MAIN` · CE 3.231
 - Citrasena takes Duryodhana alive (3.231.6); Duḥśāsana, Viviṃśati, Vinda, Anuvinda and the royal women are taken too.
 - Duryodhana's ministers beg Yudhiṣṭhira for help. Lines (CE): Bhīma: "The gandharvas have done our work."
+- Lines (CE), exact: the old ministers: "The handsome, long-armed, mighty king, Dhṛtarāṣṭra's son, is being carried off by the gandharvas; Pārthas, run after him!" (3.231.11). Bhīma: "What we had to do, the gandharvas have done… By good luck there is some man in the world who wishes what is dear to us, and who has taken our burden while we sat still" (3.231.15, 17). Yudhiṣṭhira: "This is not the time for harsh words" (3.231.21).
+- Film: B19.6–B19.7.
 
 **VA-27-07 · Yudhiṣṭhira: "Free them"** · `MAIN` · CE 3.232
 - Lines (CE): Yudhiṣṭhira: feuds among kin are one thing, attacks by outsiders another; try conciliation first. "Freeing an enemy equals winning a kingdom or the birth of a son" (3.232.12). He would go himself but for the sacrifice (3.232.14).
 - Lines (CE): Arjuna vows that the earth will drink the gandharva king's blood (3.232.20).
 - ⚠ Not CE: "When outsiders attack, we are 105" (*1119, *1121, *1122); Bhīma recalling the lac house and the disrobing, Duryodhana's appeal (App. 23).
+- Lines (CE), exact: Yudhiṣṭhira: "There are splits and quarrels among kinsmen, Vṛkodara, and feuds go on; but the duty of kinsmen does not perish" (3.232.2); "By the gandharva's taking Duryodhana by force in battle, and by outsiders touching our women, our family is struck dead" (3.232.5); "A boon granted, a kingdom, and the birth of a son, Pāṇḍava: to free an enemy from distress is alone equal to these three" (3.232.12).
+- Film: B19.8.
 
 **VA-27-08 · Arjuna against the gandharvas; Citrasena revealed** · `MAIN` · CE 3.233–3.234
 - Four Pāṇḍavas fight; Yudhiṣṭhira stays at the sacrifice.
 - Arjuna uses the sthūṇākarṇa, indrajāla, saura, āgneya and saumya weapons and a net of arrows that cages the gandharvas; cuts Citrasena's mace into seven pieces; shoots by sound at the invisible Citrasena.
 - Citrasena reveals himself as Arjuna's friend (3.234.25–26).
 - ⚠ Not CE: Citrasena tying Duryodhana's arms with rope (*1114).
+- Lines (CE), exact: Arjuna: "Let go these mighty sons of Dhṛtarāṣṭra, and free their wives too, by the order of Dharmarāja" (3.233.13). The gandharvas: "Friend, we do the word of one alone in the world… We have no ruler other than that lord of the gods" (3.233.15–16).
+- ⚠ Not CE: "Know me as your friend in battle" (*1129).
+- Film: B19.9–B19.10.
 
 **VA-27-09 · Freed: "Never do such a thing again"** · `MAIN` · CE 3.235
 - Lines (CE): Citrasena: Indra sent him, knowing Duryodhana and Karṇa came "to mock you and Draupadī"; "this sinner does not deserve release."
 - Yudhiṣṭhira frees them all; Indra revives the dead gandharvas with amṛta.
 - Lines (CE): Yudhiṣṭhira to Duryodhana: "Never do such a rash thing again" (3.235.21). Duryodhana leaves in shame.
+- Lines (CE), exact: Arjuna: "Hero, what do you intend in holding the Kauravas down? And why has this Suyodhana been seized with his wives?" (3.235.2); "Citrasena, let Suyodhana go, he is our brother: by Dharmarāja's message, if you wish to do what is dear to me" (3.235.8). Yudhiṣṭhira: "Go home safe, with all your brothers, as you like, joy of the Kurus, and do not be downhearted" (3.235.22).
+- ⚠ Not CE: the Kauravas in fetters on the ground before Yudhiṣṭhira (*1133).
+- Film: B19.11–B19.12.
 
 **VA-27-10 · Karṇa congratulates him** · `MAIN` · CE 3.236–3.237
 - Karṇa, who knows nothing, congratulates Duryodhana on "beating the gandharvas"; Duryodhana tells him what happened.
+- Lines (CE), exact: Karṇa: "By good luck you live, son of Gāndhārī; by good luck we meet again; by good luck you have beaten the gandharvas, who take any form they like" (3.236.9). Duryodhana: "You do not know, Rādheya; so I do not take your words ill" (3.237.1).
+- Film: B19.13.
 
 **VA-27-11 · The fast to death** · `MAIN` · CE 3.238–3.239
 - Duryodhana resolves to fast to death and tells Duḥśāsana to be king; Duḥśāsana weeps at his feet.
 - Lines (CE): Karṇa: "Freeing the king is a subject's duty. The Pāṇḍavas did not fast to death after the hall."
 - Lines (CE): Śakuni: "Give the Pārthas their father's kingdom" (3.239.7–8).
 - He fasts on darbha grass. The Dānavas of Pātāla perform an Atharvan rite; a kṛtyā carries him to Rasātala.
+- Lines (CE), exact: Duryodhana: "Those I have always cast off, those whose enemy I have always been, have freed me, fool that I am; my life is their gift" (3.238.7); "I will sit here and fast to death; go home, all of you" (3.238.10). Duḥśāsana: "Without you, king, I would not rule the earth… You alone will be king in our family for a hundred years" (3.238.31). Karṇa: "You enjoy the Pāṇḍavas' jewels even today. Look at the steadfast Pāṇḍavas: they did not sit down to fast to death" (3.238.45). Śakuni: "Make brotherhood with the Pāṇḍavas, set them up again, and give them their father's kingdom; then you will find happiness" (3.239.8). The kṛtyā: "What shall I do?" (3.239.22).
+- ⚠ Not CE: the kṛtyā's sharp teeth and blazing hair (*1151).
+- Film: B19.13–B19.15.
 
 **VA-27-12 · Rasātala: the Dānavas' secret** · `MAIN` · CE 3.240
 - Lines (CE): the Dānavas: his upper body was made of vajra by Maheśvara, his lower body of flowers by the Devī (3.240.6–7). Dānavas will possess Bhīṣma, Droṇa and Kṛpa so that they fight without pity (3.240.11–14). Naraka's soul has entered Karṇa (3.240.19). "Indra will take Karṇa's earrings and armour" (3.240.21). The saṃśaptakas are dānavas and rākṣasas set to kill Arjuna (3.240.22).
 - He wakes, thinks it a dream, and tells no one.
 - Lines (CE): Karṇa vows to kill Arjuna and, after the thirteenth year, to bring the Pārthas under Duryodhana (3.240.38–39). They return to Hāstinapura.
 - Film: a strong, CE-solid dark scene. The flower-thighs pay off at the mace duel.
+- Film: B19.15–B19.16. Karṇa: "By the truth I touch my weapon" (3.240.39).
 
 **VA-27-13 · Bhīṣma: "Not worth a quarter"; the golden plough** · `MAIN` · CE 3.241
 - Lines (CE): Bhīṣma: "Karṇa ran from the gandharvas while you were shouting (3.241.6). Karṇa is not worth a quarter of the Pāṇḍavas" (3.241.8). Duryodhana laughs and leaves with Śakuni.
 - Lines (CE): Karṇa: "Today the earth has no rival for you" (3.241.16); "all kings obey you" (3.241.20).
 - Duryodhana wants a rājasūya. The priest: impossible while Yudhiṣṭhira and Dhṛtarāṣṭra live (3.241.26–27); instead, an equal sacrifice, its ground ploughed with a golden plough made from tribute (3.241.28–33).
 - ⚠ Not CE: "kept looking back" (*1160); Karṇa's whole world conquest and Duryodhana's "the Pāṇḍavas are not worth a sixteenth of you" (App. 24). Karṇa conquers nothing in the CE.
+- Lines (CE), exact: the priest: "Best of Kauravas, that best of sacrifices cannot be performed in your family while Yudhiṣṭhira lives" (3.241.26).
+- Film: B19.17–B19.18.
 
 **VA-27-14 · The invitation; "the oblation of wrath"** · `MAIN` (short) · CE 3.242
 - Vidura organises. Duḥśāsana sends a messenger to invite the Pāṇḍavas.
 - Lines (CE): Yudhiṣṭhira: "We will come, but after the thirteenth year." Bhīma: "We will come when Yudhiṣṭhira pours the oblation of wrath on the Dhārtarāṣṭras in the battle-sacrifice" (3.242.13–15).
+- Film: B19.18. The line is a message: "tell that Suyodhana" (3.242.15). The "he" who pours the oblation is Yudhiṣṭhira.
 
 **VA-27-15 · Karṇa's vow: no foot-washing** · `MAIN` · CE 3.243
 - Critics say the sacrifice is "not a sixteenth of Yudhiṣṭhira's" (3.243.3).
 - Lines (CE): Karṇa: "I will not have my feet washed until Arjuna is killed" (3.243.15).
 - Yudhiṣṭhira hears it from spies and is troubled; he thinks Karṇa's armour impenetrable (3.243.20) and decides to leave Dvaitavana.
 - ⚠ Not CE: the rest of the vow — no meat or liquor, never refuse a request (*1167).
+- Film: B19.19.
 
 **VA-27-16 · The deer's dream** · `MAIN` (short) · CE 3.244
 - The surviving deer come to Yudhiṣṭhira in a dream and ask him to move. Lines (CE): "For a year and eight months we have been living off them" (3.244.12).
 - They move to Kāmyaka, near Lake Tṛṇabindu.
+- Lines (CE), exact: the deer: "We are deer of Dvaitavana, those left from the killing, Bhārata. Let us not perish, great king: change your dwelling" (3.244.5).
+- Film: B19.20.
 
 ---
 
@@ -1402,6 +1436,8 @@ All `EXT`. Nothing here is a Pāṇḍava event.
 **VA-28-01 · "Eleven years passed"; the sleepless king** · `MAIN` · CE 3.245
 - "Eleven years passed" (3.245.1). Yudhiṣṭhira cannot sleep and remembers Karṇa's harsh words (3.245.5).
 - Lines (CE): Vyāsa: joy and sorrow come in turn; tapas; giving is the hardest of all, because wealth is won with pain; a gift from wealth gained unjustly does not save.
+- Narration (CE), exact: "While the great Pāṇḍavas lived in the forest, eleven years passed, with hardship" (3.245.1).
+- Film: B19.20 (Vyāsa's teaching in the OTT version).
 
 **VA-28-02 · Mudgala and the naked Durvāsas** · `EXT` · CE 3.246
 - Mudgala of Kurukṣetra lives by gleaning; each fortnight's droṇa of rice grows as he gives it to guests.
@@ -1411,6 +1447,8 @@ All `EXT`. Nothing here is a Pāṇḍava event.
 - The messenger describes heaven; its fault: you only use up merit, then fall (3.247.28–31). Mudgala refuses heaven and reaches liberation (3.247.38–43).
 - Lines (CE): Vyāsa: "You will get your father's kingdom after the thirteenth year" (3.247.46). He leaves.
 - ⚠ Not CE: Durvāsas with 10,000 disciples sent by Duryodhana, Draupadī's hymn, Kṛṣṇa eating the one leaf (App. 25, App. 30). The CE Durvāsas of this stretch is only in Vyāsa's Mudgala tale.
+- Lines (CE), exact: Vyāsa: "After the thirteenth year, man of measureless valour, you will get the kingdom of your fathers and grandfathers; let the fever of your mind go" (3.247.46).
+- Film: B19.20 (3.247.44–47); the tale in series S29.
 
 ---
 

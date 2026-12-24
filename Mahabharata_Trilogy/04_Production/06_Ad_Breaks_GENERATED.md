@@ -90,13 +90,13 @@
 | 2 | 15:43 | P2C03S26 EXT. THE RIDGE PATH — "FOR FIVE YEARS" | "…इसी से जलता हूँ, वृकोदर।" | P2C03S27 EXT. GANDHAMĀDANA — THE STORM |
 | 3 | 23:15 | P2C03S38 EXT. THE GOLDEN PLANTAINS → THE GOLDEN RIVER — "ON VIJAYA'S BANNER" | Yeh vachan yuddh tak jaayega: dhvajā par baitha vānar. | P2C03S39 EXT. KUBERA'S LAKE — "KINGS DO NOT BEG" |
 
-## P2C04 · अजगर, गंधर्व, जयद्रथ (29:35) — 3 breaks
+## P2C04 · अजगर, गंधर्व, जयद्रथ (28:15) — 3 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 7:36 | P2C04S15 INT. THE CAVE — WHO IS A BRĀHMAṆA? | Gada se nahi, dhanush se nahi: do jawaab, aur ajgar haar gaya. | P2C04S16 INT. THE CAVE / THE SKY / DVAITAVANA — THE LITTER |
-| 2 | 14:45 | P2C04S25 EXT. DVAITAVANA LAKE — THE GANDHARVAS |  | P2C04S26 EXT. PĀṆḌAVA HUTS — "BAAHARI HAATH" |
-| 3 | 21:20 | P2C04S29 EXT. HASTINAPURA — THE VAIṢṆAVA SACRIFICE |  | P2C04S30 EXT. KĀMYAKA HERMITAGE — JAYADRATHA |
+| 1 | 6:52 | P2C04S14 EXT. VIŚĀKHAYŪPA — "WHERE IS BHĪMA?" | Kauwa bolta hai: jaa, jaa. | P2C04S15 INT. THE CAVE — WHO IS A BRĀHMAṆA? |
+| 2 | 13:58 | P2C04S30 EXT. THE HUTS — "THE GANDHARVAS HAVE DONE OUR WORK" | Bhīma sahi keh rahe hain. Isiliye jawaab mushkil hai. | P2C04S31 EXT. THE ALTAR — ONE EQUAL TO THREE |
+| 3 | 20:00 | P2C04S43 EXT. DVAITAVANA → KĀMYAKA — ELEVEN YEARS | Jinhein bachaana tha, unhone aakar maanga: ab yahan se jaaiye. | P2C04S44 EXT. KĀMYAKA HERMITAGE — JAYADRATHA |
 
 ## P2C05 · कवच और यक्ष (17:30) — 1 break
 

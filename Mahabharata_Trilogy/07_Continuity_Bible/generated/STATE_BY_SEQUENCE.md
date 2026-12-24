@@ -1369,3 +1369,45 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 - `LOC_DVAITAVANA`: the lake home
 - `LOC_EKARNAVA`: the end of an age, told by Mārkaṇḍeya
 - `LOC_KAMYAKA`: the exile home
+
+## B19 · The cattle march (Mudgala, 3.246–3.247.43, is told by Vyāsa) · year 52
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_C | Bhishma · Pitāmaha (court) | looks 85–90 (truly 111–151) |
+| ARJ_E | Arjuna · Vanavāsī | ~50 |
+| ARJ_Z | Arjuna · Armed in the forest | ~50 |
+| KRN_C | Karna · Aṅgarāja (mature, armoured) | ~56 |
+| DRP_D | Draupadi · Vanavāsinī | ~48 |
+| YUD_E | Yudhishthira · Vanavāsī | ~52 |
+| BHM_E | Bhima · Vanavāsī | ~51 |
+| BHM_Z | Bhima · Armed in the forest | ~51 |
+| NAK_E | Nakula · Vanavāsī | ~49 |
+| NAK_Z | Nakula · Armed in the forest | ~49 |
+| SAH_E | Sahadeva · Vanavāsī | ~49 |
+| SAH_Z | Sahadeva · Armed in the forest | ~49 |
+| DUR_D | Duryodhana · Rājā (forest years, Udyoga) | ~51 |
+| DUR_Z | Duryodhana · Armed at the lake | ~51 |
+| DUR_K | Duryodhana · On the kuśa grass | ~51 |
+| DHR_C | Dhritarashtra · Vṛddha | ~75 |
+| SHK_B | Shakuni · Saubala | ~72 |
+| DRO_C | Drona · Ācārya | ~82 |
+| VYA_B | Vyasa · Maharṣi | looks ageless (truly 58–189) |
+| VAI_A | Vaishampayana · Kathāvācaka | ~58 |
+| DUH_B | Duhshasana · Yuvā / Sabhā | ~51 |
+| DUH_Z | Duhshasana · Armed at the lake | ~51 |
+| VIK_Z | Vikarna · Armed at the lake | looks 28–40 (truly 51) |
+| KRP_A | Kripa · Ācārya | looks 60 (truly 57–96) |
+| CTS_B | Chitrasena · Armed | ageless |
+| KTY_A | Kritya · Out of the fire | ageless |
+| IDS_A | Indrasena · — | ~40 |
+
+**Places:**
+- `LOC_DVAITAVANA`: the lake home
+- `LOC_HASTINAPURA_CHAMBERS`: the blind king's rooms
+- `LOC_HASTINAPURA_COURT`: the thirteen years
+- `LOC_HASTINAPURA_ROAD`: roads of three generations
+- `LOC_KAMYAKA`: the exile home
+- `LOC_ROADSIDE_CAMP`: one evening, one night, one sunrise
+- `LOC_UNDERWORLD`: Rasātala, that night
+- `LOC_VAISHNAVA_YAJNA`: Duryodhana's sacrifice

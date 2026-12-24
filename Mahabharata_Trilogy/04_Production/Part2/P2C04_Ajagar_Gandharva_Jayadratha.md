@@ -1,4 +1,4 @@
-# P2C04 · अजगर, गंधर्व, जयद्रथ — भाग २, अध्याय ४ (≈62:00 – 91:35)
+# P2C04 · अजगर, गंधर्व, जयद्रथ — भाग २, अध्याय ४ (≈62:00 – 90:15)
 **Logline:** Arjuna devtaon ke shatruon ko jeet kar lautta hai. Bhīma ek ajagar ki pakad mein baalak ban jaata hai — aur Yudhiṣṭhira ke uttar use mukt karte hain. Duryodhana Pāṇḍavon ka mazaak udane aata hai aur unhi ke haathon bachaaya jaata hai. Aur Jayadratha Draupadī ko utha le jaata hai — ek vardaan lekar lautne ke liye.
 **Chapter hook (end):** Śiva: *"Arjuna ko chhod kar — tum sab Pāṇḍavon ko yuddh mein rok sakoge."*
 
@@ -522,130 +522,458 @@
 - L01 · STB_A · VOX_U78 · [low, no laughter left] दर्प में चूर जो कुरु-स्त्रियाँ तुम्हें वन जाते देख हँसी थीं, उनके मनोरथ टूटते तुम जल्दी देखोगी। तुम्हारे दुख में जिन्होंने बुरा किया, उन सबको यम के घर निकला हुआ जानो, कृष्णा। {CE 3.224.8, 9}
 - L02 · STB_A · VOX_U78 · [one name at a time] प्रतिविंध्य, सुतसोम, अर्जुन का श्रुतकर्मा, नकुल का शतानीक, सहदेव का श्रुतसेन: तुम्हारे सब पुत्र कुशल हैं, वीर हैं, अस्त्र सीख चुके हैं। {CE 3.224.10, 11ab}
 
-## P2C04S24 · INT. HASTINAPURA — THE GHOṢAYĀTRĀ PLAN · ⏱ 1:15
-- **LOC:** LOC_HASTINAPURA_CHAMBERS (day)
-- **CAST:** KRN_C, SHK_B, DUR_D, DHR_C
-- **CE:** 3.226–3.228
-- **HOOK:** "Unhe phate valkalon mein dekhenge — aur tum raajsi vaibhav mein."
-- **MUSIC:** MUS_P2C04_D (THM_SHAKUNI with THM_DURYODHANA)
+## P2C04S24 · INT. HASTINAPURA, NIGHT — HONEY AND THE PRECIPICE · ⏱ 0:21
+- **LOC:** LOC_HASTINAPURA_CHAMBERS (night, one lamp)
+- **CAST:** DHR_C, X_BRAHMIN, DUR_D, SHK_B
+- **CE:** 3.225.1–30 (a brāhmaṇa good at tales 3.225.4; thin from wind and sun 3.225.6; sighs and tears, "all of it came from himself" 3.225.8; woken by birds 3.225.10; hand pressed on hand 3.225.18; "they see the honey, but not the precipice" 3.225.21; Dhanaṃjaya back from Śakra's world 3.225.28; "who would wish to come back?" 3.225.29)
+- **HOOK:** Boodha raja sab dekh raha hai. Bas aankhon se nahi.
+- **MUSIC:** MUS_P2C04_D
+- **SFX:** SFX_AMB_PALACE_NIGHT
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8×2 | F2V | KRN_C, SHK_B | two-shot | the idea | L01–L02 | — |
-| 02 | 8 | F2V | DUR_D | CU — he likes it | — | — | — |
-| 03 | 8 | F2V | DHR_C | MCU | the excuse is granted | L03 | — |
+| 01 | 2 | F2V | DHR_C, X_BRAHMIN | the tale has just ended; the brāhmaṇa's hands are still in the air; a tear runs into a white beard, honey-gold in the lamp | (3.225.4–8) | — | SFX_AMB_PALACE_NIGHT |
+| 02 | 8 | F2V | DHR_C | slow push on the unseeing eyes: he counts four names on the arm of the seat, and with the last two his finger goes over the edge | (3.225.9–21) | L01 | — |
+| 03 | 8 | F2V | DHR_C, X_BRAHMIN | his head comes up as if he had heard a chariot a long way off | (3.225.22–29) | L02 | — |
+| 04 | 3 | F2V | DUR_D, SHK_B | [DESIGN] rack focus to the lattice behind him: two shadows; one of them has a pointed beard | (3.225.31) | — | one bead of the screen clicks |
 
 **DIALOGUE**
-- L01 · KRN_C · VOX_09 · [smiling] द्वैतवन चलो, राजन् — गायों की गिनती के बहाने। उन्हें वल्कल पहने देखो — और वे तुम्हें राज-वैभव में। {CE 3.226.19–20}
-- L02 · SHK_B · VOX_11 · [silk] शत्रु को दुःख में देखना — इससे बड़ा सुख क्या? {CE 3.226–3.227}
-- L03 · DHR_C · VOX_02 · [uneasy] जाओ… पर पांडवों के पास मत जाना। {CE 3.228}
+- L01 · DHR_C · VOX_02 · [counting; the last two names low] दुर्योधन, शकुनि, सूतपुत्र और मंदबुद्धि दुःशासन शहद को देखते हैं, पर खाई को नहीं, वृकोदर को और धनंजय को। {CE 3.225.21}
+- L02 · DHR_C · VOX_02 · [slowly, to nobody in the room] सशरीर स्वर्ग जाकर कौन मनुष्य फिर लौटना चाहेगा, सिवाय उसके जिसे काल के मारे, मरने को खड़े अनेक कुरु दिखते हों? {CE 3.225.29}
 
 ---
 
-## P2C04S25 · EXT. DVAITAVANA LAKE — THE GANDHARVAS · ⏱ 2:30
-- **LOC:** LOC_DVAITAVANA (battle)
-- **CAST:** CTS_B, DUR_D, KRN_C, DUH_B, X_GANDHARVA_WARRIOR, X_SOLDIER_KURU, X_MAID
-- **CE:** 3.229–3.231 (Karṇa escapes on Vikarṇa's chariot 3.230.31)
-- **MUSIC:** MUS_P2C04_E
-- **SFX:** SFX_ARROW_VOLLEY, SFX_CHARIOT_CRASH
+## P2C04S25 · INT. HASTINAPURA — THE MAN ON THE MOUNTAIN · ⏱ 0:35
+- **LOC:** LOC_HASTINAPURA_CHAMBERS (night; low morning sun)
+- **CAST:** KRN_C, DUR_D, SHK_B, DUH_B
+- **CE:** 3.225.31–3.227.24 (in private 3.225.31; "go in the highest splendour" 3.226.13; as people saw Yayāti 3.226.16; like one on a mountain 3.226.17; the well-dressed wives 3.226.20; glad, then sad 3.227.1; "I shall not get leave" 3.227.2; "no other purpose in Dvaitavana" 3.227.6; the pretext 3.227.19; palms given to each other 3.227.24. NOT CE: *1099–*1102, *1104)
+- **HOOK:** Teen log hans rahe hain. Yeh is film ki sabse khatarnaak hansi hai.
+- **MUSIC:** MUS_P2C04_D
+- **SFX:** —
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | CTS_B, X_GANDHARVA_WARRIOR, X_SOLDIER_KURU | wide | the gandharva king forbids them the lake | L01 | — |
-| 02 | 8×2 | ING | X_GANDHARVA_WARRIOR, KRN_C | STY_ACTION — silver-armoured warriors pour down | battle | — | SFX_ARROW_VOLLEY |
-| 03 | 8 | ING | KRN_C | MS — his chariot broken, he leaps onto Vikarṇa's chariot and drives off | Karṇa flees | — | SFX_CHARIOT_CRASH |
-| 04 | 8 | ING | DUR_D, DUH_B, X_MAID, X_GANDHARVA_WARRIOR | MS | Duryodhana, his brothers and their women captured and bound | — | screams |
+| 01 | 5×2 | F2V | KRN_C, DUR_D, SHK_B | Karṇa is standing, the other two sit; low angle, his armour the only light; he looks down at the floor as from a height | (3.225.31–3.226.17) | L01 | night |
+| 02 | 5×2 | F2V | KRN_C, DUR_D | he says it lightly; second half on Duryodhana: something wakes in his eyes, and it is not joy | (3.226.18–22) | L02 | — |
+| 03 | 5 | F2V | DUR_D | the light goes out of the face again | (3.227.1–18) | L03 | — |
+| 04 | 2 | T2V | — | [BRIDGE] the lamp dies, the same screen throws long morning shadows | (3.227.19) | — | cattle bells, far away |
+| 05 | 4 | F2V | KRN_C | in the doorway, already laughing | (3.227.19) | L04 | — |
+| 06 | 4 | ING | KRN_C, DUR_D, SHK_B, DUH_B | all of them laugh; palm strikes palm, twice; on the second one the sound is dry, like dice [BRIDGE] | (3.227.20–24) | — | SFX_DICE_CLACK, very soft |
 
 **DIALOGUE**
-- L01 · CTS_B · VOX_47 · [cold, beautiful] यह सरोवर गंधर्वराज की क्रीड़ा का स्थान है। लौट जाओ — या मरो। {CE 3.229.18–23}
+- L01 · KRN_C · VOX_09 · [easy, warm, enjoying the thought] जो सुख में रहकर अपने शत्रुओं को दुःख में देखे, जैसे पहाड़ पर खड़ा आदमी नीचे वालों को, उससे बड़ा सुख क्या? {CE 3.226.17}
+- L02 · KRN_C · VOX_09 · [lightly; it is the cruellest line he has] सजी-धजी तुम्हारी पत्नियाँ वल्कल और मृगचर्म पहनी दुखी कृष्णा को देखें; वह फिर निराश हो, और धन से वंचित, अपने को और अपने जीवन को कोसे। {CE 3.226.20}
+- L03 · DUR_D · VOX_10 · [flat] पर जहाँ पांडव हैं, वहाँ जाने की अनुमति मुझे नहीं मिलेगी। {CE 3.227.2cd}
+- L04 · KRN_C · VOX_09 · [laughing] घोष-यात्रा के बहाने हम जाएँगे, इसमें संदेह नहीं। {CE 3.227.19cd}
 
 ---
 
-## P2C04S26 · EXT. PĀṆḌAVA HUTS — "BAAHARI HAATH" · ⏱ 2:00
-- **LOC:** LOC_DVAITAVANA (day)
-- **CAST:** BHM_E, YUD_E, ARJ_F, NAK_E, SAH_E, X_SOLDIER_KURU
-- **CE:** 3.231–3.233 (Yudhiṣṭhira 3.232.1–11; NOT CE: "vayaṁ pañcottaraṁ śatam" *1119/*1122)
-- **HOOK:** Dushman ka bhai daudta aata hai — aur Yudhiṣṭhira woh kehte hain jo koi aur nahi kehta.
+## P2C04S26 · INT./EXT. HASTINAPURA — "NOTHING BUT FIRE" · ⏱ 0:21
+- **LOC:** LOC_HASTINAPURA_CHAMBERS (day), LOC_HASTINAPURA_ROAD (day)
+- **CAST:** DHR_C, X_GOPA, KRN_C, SHK_B, DUR_D, X_KURU_RANI, X_MAID, X_CITIZEN, X_SOLDIER_KURU, CR_ELEPHANT_WAR, CR_HORSE_WAR
+- **CE:** 3.228.1–29 (Samaṅga, instructed before 3.228.2; the counting and the hunt 3.228.4–5; "won by fraud" 3.228.8; "Yajñasena's daughter is nothing but fire" 3.228.9; "they will burn you" 3.228.10; "to count the cattle, not to see the Pāṇḍavas" 3.228.20; not willingly 3.228.22; 8,000 chariots, 30,000 elephants, 9,000 horses 3.228.26; a noise like the great wind of the rains 3.228.28)
+- **HOOK:** Gaayein ginne ke liye tees hazaar haathi.
+- **MUSIC:** MUS_P2C04_D
+- **SFX:** SFX_ELEPHANT_TRUMPET, SFX_AMB_CITY
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 2 | F2V | X_GOPA, SHK_B | a cowherd recites, too well; behind him Śakuni's lips move with the words [DESIGN] | (3.228.1–5) | — | — |
+| 02 | 7 | F2V | DHR_C | his fingers stop [BRIDGE]; the third name he says more softly than the others | (3.228.6–19) | L01 | — |
+| 03 | 7 | F2V | SHK_B, DHR_C, KRN_C, DUR_D | silk; on the last word the old head moves once, down | (3.228.18–22) | L02 | — |
+| 04 | 5 | T2V | X_SOLDIER_KURU, X_KURU_RANI, X_MAID, X_CITIZEN, CR_ELEPHANT_WAR, CR_HORSE_WAR | crane up from one calf's ear with an old mark on it to a road full to the horizon: elephants, chariots, litters, carts, cooking pots, a whole city going to count cattle | (3.228.23–29) | — | SFX_ELEPHANT_TRUMPET, a roar like monsoon wind |
+
+**DIALOGUE**
+- L01 · DHR_C · VOX_02 · [the third name almost in a whisper] धर्मराज क्रोध नहीं करेगा, पर भीमसेन सहने वाला नहीं; और यज्ञसेन की बेटी तो केवल तेज है। {CE 3.228.9}
+- L02 · SHK_B · VOX_11 · [silk; every word reasonable] हम गायों की गिनती करना चाहते हैं, पांडवों को देखना नहीं।… जहाँ उनका ठिकाना है, वहाँ हम जाएँगे भी नहीं। {CE 3.228.20cd, 21cd}
+
+---
+
+## P2C04S27 · EXT. DVAITAVANA — WHO IS AT THE LAKE? · ⏱ 0:23
+- **LOC:** LOC_DVAITAVANA (the cattle stations; the lake; the huts)
+- **CAST:** DUR_D, X_GOPA, CR_COW, YUD_E, DRP_D, X_SOLDIER_KURU, X_GANDHARVA_WARRIOR
+- **CE:** 3.229.1–29 (counting and branding 3.229.4–5; the herdsmen dance 3.229.7–8; the hunt 3.229.9–10; a one-day royal seer's sacrifice, by chance 3.229.14–15; pleasure houses 3.229.16; the gandharva king came before, from Kubera's house, with apsarases 3.229.19–20; "move away" 3.229.24; they laugh 3.229.25; "as if we were his servants" 3.229.26. NOT CE: *1106–*1109)
+- **HOOK:** "Raja aa raha hai, hato." Woh hans padte hain.
 - **MUSIC:** —
+- **SFX:** SFX_AMB_FOREST_DAY
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | X_SOLDIER_KURU, YUD_E | MS — a Kaurava soldier runs to the huts begging help | — | L01 | panting |
-| 02 | 8 | F2V | BHM_E | MCU, laughing | — | L02 | laughter |
-| 03 | 8×4 | F2V | YUD_E | slow push-in MCU | the answer | L03–L06 | — |
-| 04 | 8 | ING | ARJ_F, BHM_E, NAK_E, SAH_E | MS | they arm and run | — | SFX_ARMOUR_FOLEY |
+| 01 | 3 | T2V | X_GOPA, CR_COW, DUR_D | dust, horns, calves; herdsmen dancing; Duryodhana throws gold and drinks milk from a clay cup | (3.229.1–13) | — | herdsmen's song |
+| 02 | 3 | T2V | YUD_E, DRP_D | the same moment, across the water: two people in bark at a small altar; one thin straight line of smoke [BRIDGE] | (3.229.14–15) | — | — |
+| 03 | 7 | F2V | X_SOLDIER_KURU, X_GANDHARVA_WARRIOR | an officer rides up to the first trees and shouts into the shade without looking; then he looks: silver, silk, beautiful faces | (3.229.16–24) | L01 | — |
+| 04 | 8 | F2V | X_GANDHARVA_WARRIOR | they laugh, like glass; then one of them answers | (3.229.25–28) | L02 | laughter |
+| 05 | 2 | ING | X_SOLDIER_KURU | the officer's horse is already running the other way | (3.229.29) | — | SFX_HOOVES_GROUND |
 
 **DIALOGUE**
-- L01 · X_SOLDIER_KURU · VOX_U40 · [panicked] गंधर्व महाराज दुर्योधन को बाँधकर ले जा रहे हैं — रानियों को भी! बचाइए! {CE 3.231}
-- L02 · BHM_E · VOX_06 · [laughing] अच्छा हुआ! जो हम करना चाहते थे, गंधर्वों ने कर दिया! {CE 3.231.14–20}
-- L03 · YUD_E · VOX_05 · [quiet, stern] डरकर शरण माँगने आए कौरवों के लिए तुम ऐसा कैसे कह सकते हो, तात? {CE 3.232.1}
-- L04 · YUD_E · VOX_05 · जाति-भाइयों में भेद होते हैं, कलह होते हैं, वैर चलते हैं, वृकोदर — पर जाति-धर्म नष्ट नहीं होता। {CE 3.232.2}
-- L05 · YUD_E · VOX_05 · और जब कोई बाहरी कुल पर हाथ डालता है — तो सज्जन बाहरी का यह अपमान सहन नहीं करते। दुर्योधन का पकड़ा जाना, हमारी स्त्रियों को बाहरी का छूना — इससे हमारा कुल मारा गया। {CE 3.232.3–5}
-- L06 · YUD_E · VOX_05 · [commanding] उठो, नरव्याघ्रो! शरणागत के लिए, अपने कुल के लिए — अर्जुन, यमलो, और तुम, अजेय भीम — सुयोधन को छुड़ाओ। {CE 3.232.6–7}
+- L01 · X_SOLDIER_KURU · VOX_U40 · [bored, official] धृतराष्ट्र का बलवान पुत्र राजा दुर्योधन यहाँ क्रीड़ा के लिए आ रहा है; हट जाओ। {CE 3.229.24}
+- L02 · X_GANDHARVA_WARRIOR · VOX_U82 · [clear as glass, amused] तुम्हारा मंदबुद्धि राजा सुयोधन समझता नहीं, जो हम स्वर्गवासियों को ऐसे आज्ञा देता है, जैसे हम उसके दास हों। {CE 3.229.26}
 
 ---
 
-## P2C04S27 · EXT. DVAITAVANA — ARJUNA VS CITRASENA — "GURU!" · ⏱ 1:30
+## P2C04S28 · EXT. DVAITAVANA — KARṆA RUNS · ⏱ 0:40
 - **LOC:** LOC_DVAITAVANA (battle)
-- **CAST:** ARJ_F, CTS_B, DUR_D, YUD_E, X_GANDHARVA_WARRIOR
-- **CE:** 3.234–3.235
-- **MUSIC:** MUS_P2C04_F (duel cue breaking into laughter)
-- **SFX:** SFX_ARROW_VOLLEY
+- **CAST:** DUR_Z, KRN_C, SHK_B, DUH_Z, VIK_Z, CTS_B, X_GANDHARVA_WARRIOR, X_SOLDIER_KURU
+- **CE:** 3.230.1–31 ("punish them" 3.230.3; "punish these ignoble ones" 3.230.8; all run, Karṇa does not turn 3.230.10–11; he scatters the host in a moment 3.230.12–14; they come again by hundreds and thousands 3.230.15; the earth is all gandharvas 3.230.16; the Kurus shout 3.230.20; the weapon of illusion 3.230.21–22; ten round every warrior 3.230.23; Karṇa like a mountain 3.230.25; the chariot in pieces 3.230.28–30; Vikarṇa's chariot 3.230.31. NOT CE: *1110; *1113 with his bow on his shoulder; *1160 looking back)
+- **HOOK:** Jo sabse aakhir tak khada raha, wahi bhaag gaya.
+- **MUSIC:** MUS_P2C04_E
+- **SFX:** SFX_ARMY_SHOUT, SFX_ARROW_VOLLEY, SFX_CHARIOT_CRASH, SFX_WHIP_CRACK
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8×2 | ING | ARJ_F, CTS_B | STY_ACTION — arrows meeting in the air | — | — | SFX_ARROW_VOLLEY |
-| 02 | 8 | F2V | CTS_B, ARJ_F | two-shot — both stop; they know each other | — | L01 | — |
-| 03 | 8×2 | F2V | CTS_B | MCU, laughing | why | L02 | — |
-| 04 | 8×2 | F2V | YUD_E, DUR_D | two-shot — Duryodhana freed by the men he came to mock | — | L03 | — |
+| 01 | 8 | F2V | DUR_Z, X_SOLDIER_KURU | he gets into his armour as he speaks; the last buckle on the last word | (3.230.1–4) | L01 | SFX_ARMOUR_FOLEY |
+| 02 | 3 | T2V | X_SOLDIER_KURU, X_GANDHARVA_WARRIOR | a wall of men breaks into the flowering wood; silk is trampled | (3.230.4–7) | — | SFX_ARMY_SHOUT |
+| 03 | 3 | F2V | CTS_B | one word, very quiet, from a man with a musician's hands | (3.230.8) | L02 | all music stops |
+| 04 | 3 | ING | X_GANDHARVA_WARRIOR, X_SOLDIER_KURU, DUR_Z | they come down out of the light; the Kuru army runs past Duryodhana on both sides like water round a stone | (3.230.9–10) | — | SFX_HAHAKARA |
+| 05 | 6 | ING | KRN_C, X_GANDHARVA_WARRIOR | the one chariot that stays; a 180° move round Karṇa, arrow after arrow, and a whole army in the sky breaks and scatters like birds | (3.230.11–14) | — | SFX_ARROW_VOLLEY |
+| 06 | 3 | ING | DUR_Z, SHK_B, DUH_Z, VIK_Z, KRN_C, X_GANDHARVA_WARRIOR | they come back, more; the brothers close up round Karṇa; for one moment they are winning | (3.230.15–20) | — | SFX_CROWD_ROAR |
+| 07 | 4 | ING | CTS_B, X_GANDHARVA_WARRIOR, X_SOLDIER_KURU | Citrasena rises from his seat; a shimmer that goes flat; round every man there are suddenly ten | (3.230.21–24) | — | a string plucked backwards |
+| 08 | 5 | ING | KRN_C, X_GANDHARVA_WARRIOR | very fast, one thing per cut: yoke, banner, pole, horses, driver, umbrella; Karṇa in the middle, still standing, on less and less | (3.230.25–30) | — | SFX_CHARIOT_CRASH |
+| 09 | 5 | ING | KRN_C, VIK_Z | sword and shield, a jump, Vikarṇa's chariot; he takes the whip himself. The camera does not follow; the chariot gets small [BRIDGE] | (3.230.31) | — | SFX_WHIP_CRACK; then only dust |
 
 **DIALOGUE**
-- L01 · CTS_B · VOX_47 · [laughing] मैं तुम्हारा सखा हूँ, पार्थ — चित्रसेन! {CE 3.234.25–26}
-- L02 · CTS_B · VOX_47 · इंद्र की आज्ञा थी। यह दुर्बुद्धि तुम्हें वन में दुःखी देखकर हँसने आया था — इसलिए हमने इसे बाँधा। {CE 3.235}
-- L03 · YUD_E · VOX_05 · [kind] फिर ऐसा साहस कभी मत करना, तात। सुखी होकर घर जाओ। {CE 3.235}
+- L01 · DUR_Z · VOX_10 · [cold with rage] मेरा अप्रिय करने वाले इन अधर्मियों को दंड दो, चाहे सब देवों के साथ इंद्र ही यहाँ क्रीड़ा कर रहा हो। {CE 3.230.3}
+- L02 · CTS_B · VOX_47 · [not loud; an order] इन अनार्यों को दंड दो! {CE 3.230.8c}
 
 ---
 
-## P2C04S28 · EXT. ROADSIDE CAMP — NIGHT — THE FAST · ⏱ 2:15
-- **LOC:** LOC_ROADSIDE_CAMP (night), LOC_UNDERWORLD (trance)
-- **CAST:** DUR_D, KRN_C, SHK_B, DUH_B, X_DANAVA
-- **CE:** 3.236–3.240 (fast 3.238; Dānavas 3.239–3.240; Karṇa's oath 3.240.38)
-- **HOOK:** Jise Pāṇḍavon ne bachaya, woh mar jaana chahta hai. Paatal use phir se jeene ki wajah deta hai.
+## P2C04S29 · EXT. DVAITAVANA — TAKEN ALIVE · ⏱ 0:10
+- **LOC:** LOC_DVAITAVANA (battle)
+- **CAST:** DUR_Z, CTS_B, DUH_Z, X_KURU_RANI, X_GANDHARVA_WARRIOR, X_SOLDIER_KURU
+- **CE:** 3.231.1–10 (he does not turn his back 3.231.2; the chariot cut small as sesame 3.231.5; taken alive 3.231.6; Duḥśāsana 3.231.7; the king's wives 3.231.8; the army goes to the Pāṇḍavas for refuge 3.231.9–10. NOT CE: *1114, the arms tied with a rope)
+- **HOOK:** Ek bhi shabd nahi.
+- **MUSIC:** MUS_P2C04_E (breaks off)
+- **SFX:** SFX_CHARIOT_CRASH
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | ING | DUR_Z, X_GANDHARVA_WARRIOR | alone, shooting, not one step back; the chariot under him goes to splinters as small as seed | (3.231.1–5) | — | SFX_CHARIOT_CRASH |
+| 02 | 3 | ING | CTS_B, DUR_Z | he is on the ground; a silver hand closes on his wrist, and that is all | (3.231.6) | — | music stops |
+| 03 | 3 | T2V | DUH_Z, X_KURU_RANI, X_GANDHARVA_WARRIOR, X_SOLDIER_KURU | from below: small bright figures rise into the sky, with silk among the silver; under them a whole army is running to one thin line of smoke | (3.231.7–10) | — | women's voices, going up |
+
+**DIALOGUE**
+
+
+---
+
+## P2C04S30 · EXT. THE HUTS — "THE GANDHARVAS HAVE DONE OUR WORK" · ⏱ 0:28
+- **LOC:** LOC_DVAITAVANA (the one-day altar, day)
+- **CAST:** YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D, X_MINISTER, X_SOLDIER_KURU
+- **CE:** 3.231.9–21 ("Pārthas, run after him!" 3.231.11; the king's wives too 3.231.12–13; the old ministers beg 3.231.14; "what we had to do, the gandharvas have done" 3.231.15; "some man in the world who wishes what is dear to us" 3.231.17; he wished to see us thin from cold and wind 3.231.18; "not the time for harsh words" 3.231.21. NOT CE: App. 23, the lac house and the disrobing recalled; *1116, *1117)
+- **HOOK:** Bhīma sahi keh rahe hain. Isiliye jawaab mushkil hai.
+- **MUSIC:** — (silence)
+- **SFX:** —
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 7 | F2V | X_MINISTER, YUD_E, X_SOLDIER_KURU | an old man in court silk falls on his knees in the ash of the altar | (3.231.9–14) | L01 | panting |
+| 02 | 3 | F2V | BHM_E, DRP_D | Bhīma is silent; then his shoulders begin to shake; he is laughing; Draupadī looks at the sky [BRIDGE] | (3.231.15) | — | — |
+| 03 | 7×2 | F2V | BHM_E, ARJ_E, NAK_E, SAH_E | he says it like good news; second half: thirteen years come up under the laughter | (3.231.15–20) | L02 | — |
+| 04 | 4 | F2V | YUD_E | one hand still on the ladle; he does not raise his voice | (3.231.21) | L03 | the fire |
+
+**DIALOGUE**
+- L01 · X_MINISTER · VOX_U81 · [broken, out of breath] प्रियदर्शन, महाबाहु, महाबली राजा दुर्योधन को गंधर्व हर ले जा रहे हैं; पार्थो, उनके पीछे दौड़िए! {CE 3.231.11}
+- L02 · BHM_E · VOX_06 · [laughing out loud; then not laughing] जो काम हमें करना था, वह गंधर्वों ने कर दिया।… सौभाग्य से संसार में कोई पुरुष तो है जो हमारा प्रिय चाहता है; हम बैठे रहे, और उसने हमारा बोझ उठा लिया। {CE 3.231.15cd, 17cdef}
+- L03 · YUD_E · VOX_05 · [quiet] यह कठोर बोलने का समय नहीं है। {CE 3.231.21c}
+
+---
+
+## P2C04S31 · EXT. THE ALTAR — ONE EQUAL TO THREE · ⏱ 0:42
+- **LOC:** LOC_DVAITAVANA (the one-day altar, day)
+- **CAST:** YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D, IDS_A, X_MINISTER, X_SOLDIER_KURU
+- **CE:** 3.232.1–21 (they seek refuge 3.232.1; "the duty of kinsmen does not perish" 3.232.2; the good do not bear an outsider's hand 3.232.3; "outsiders touching our women" 3.232.5; Arjuna, the twins and Bhīma 3.232.7; the chariots harnessed by Indrasena 3.232.8; one equal to three 3.232.12; "I would run myself, but for this sacrifice" 3.232.14; kindness, soft force, any means 3.232.15–17; the gandharva king's blood 3.232.20; they breathe again 3.232.21. NOT CE: "we are a hundred and five" *1119, *1121, *1122)
+- **HOOK:** "Ham ek sau paanch hain" yahan nahi hai. Jo hai, woh usse bada hai.
+- **MUSIC:** — (one held note after L03)
+- **SFX:** SFX_SACRIFICE_FIRE
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 5×2 | F2V | YUD_E, BHM_E, X_MINISTER | he cannot get up from the altar, so they have to come to him; he looks only at Bhīma | (3.232.1–4) | L01 | SFX_SACRIFICE_FIRE |
+| 02 | 6×2 | F2V | YUD_E, DRP_D | second half: on the word "women" Draupadī turns, for the first time, and looks at him [BRIDGE] | (3.232.5–11) | L02 | — |
+| 03 | 5×2 | F2V | YUD_E, BHM_E, IDS_A | behind him Indrasena is already backing horses into the poles; second half: Bhīma's fist, which slowly opens [BRIDGE] | (3.232.12–19) | L03 | one held note |
+| 04 | 7 | F2V | ARJ_E, NAK_E, SAH_E | he is stringing the bow; he says it to the string | (3.232.20) | L04 | SFX_BOW_DRAW |
+| 05 | 3 | F2V | X_MINISTER, X_SOLDIER_KURU | men in the dust begin to breathe again | (3.232.21) | — | breath |
+
+**DIALOGUE**
+- L01 · YUD_E · VOX_05 · [quiet, to Bhīma alone] भाई-बंधुओं में फूट होती है, कलह होते हैं, वृकोदर, वैर चलते रहते हैं; पर कुटुंब का धर्म नष्ट नहीं होता। {CE 3.232.2}
+- L02 · YUD_E · VOX_05 · [the first anger in his voice] गंधर्व के दुर्योधन को रण में बल से पकड़ने से, और बाहर वालों के हमारी स्त्रियों को छूने से, हमारा कुल मारा जाता है। {CE 3.232.5}
+- L03 · YUD_E · VOX_05 · [simply, like a sum] वरदान, राज्य और पुत्र का जन्म, पांडव: शत्रु को क्लेश से छुड़ाना अकेला इन तीनों के बराबर है। {CE 3.232.12}
+- L04 · ARJ_E · VOX_07 · [without raising his voice] यदि समझाने से गंधर्व धृतराष्ट्र के पुत्रों को न छोड़ें, तो आज धरती गंधर्वराज का रक्त पिएगी। {CE 3.232.20}
+
+---
+
+## P2C04S32 · EXT. DVAITAVANA — FOUR AGAINST THOUSANDS · ⏱ 0:29
+- **LOC:** LOC_DVAITAVANA (battle)
+- **CAST:** ARJ_Z, BHM_Z, NAK_Z, SAH_Z, X_GANDHARVA_WARRIOR, DUR_Z, X_KURU_RANI, CR_HORSE_WAR
+- **CE:** 3.233.1–3.234.19 (glad faces 3.233.1; uncuttable armour worked with gold 3.233.2; like burning fires 3.233.3; "let them go, by the order of Dharmarāja" 3.233.13; "we do the word of one alone" 3.233.15–16; they try to cut the chariots as they cut Karṇa's 3.234.2–4; the Āgneya 3.234.6; they fly up with the captives 3.234.10; the net of arrows 3.234.11; like birds in a cage 3.234.12; Sthūṇākarṇa, Indrajāla, Saura, Āgneya, Saumya 3.234.17; no way up, no way down 3.234.18–19)
+- **HOOK:** Aasmaan ek pinjra ban jaata hai.
+- **MUSIC:** MUS_P2C04_F
+- **SFX:** SFX_CHARIOT_ROLL, SFX_ARROW_VOLLEY, SFX_ARROW_ROOF_RAIN
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 2 | ING | ARJ_Z, BHM_Z, NAK_Z, SAH_Z | gold-worked armour closes over bark cloth, four times; four faces almost happy | (3.233.1–3) | — | SFX_ARMOUR_FOLEY |
+| 02 | 2 | T2V | ARJ_Z, BHM_Z, NAK_Z, SAH_Z, CR_HORSE_WAR | four chariots, four banners, out of the trees in one line, like four fires | (3.233.3–8) | — | SFX_CHARIOT_ROLL |
+| 03 | 7 | F2V | ARJ_Z, DUR_Z, X_KURU_RANI | he calls it up to them, politely; above, in the crowd of silver, a man with his head down | (3.233.9–14) | L01 | — |
+| 04 | 7 | F2V | X_GANDHARVA_WARRIOR | amused, looking down from the air | (3.233.15–16) | L02 | — |
+| 05 | 4 | ING | BHM_Z, NAK_Z, SAH_Z, ARJ_Z, X_GANDHARVA_WARRIOR | thousands in gold garlands close round four chariots; they reach for the yokes, and nobody can come near; a low wall of flame runs out from Arjuna's string | (3.233.17–3.234.9) | — | SFX_ARROW_VOLLEY |
+| 06 | 5 | T2V | ARJ_Z, X_GANDHARVA_WARRIOR, DUR_Z | they rise with the captives; he looks up; line by line the whole sky is woven shut, and the silver host flutters under it like birds in a cage | (3.234.10–14) | — | SFX_ARROW_ROOF_RAIN |
+| 07 | 2 | ING | ARJ_Z, X_GANDHARVA_WARRIOR | three lights in two seconds: a net of thin shadow, a glare, a cold white mist | (3.234.15–19) | — | each with its own silence |
+
+**DIALOGUE**
+- L01 · ARJ_Z · VOX_07 · [calling up, courteous] धृतराष्ट्र के इन महावीर पुत्रों को छोड़ दो, और इनकी पत्नियों को भी; यह धर्मराज का आदेश है। {CE 3.233.13}
+- L02 · X_GANDHARVA_WARRIOR · VOX_U82 · [amused, from above] तात, धरती पर हम एक ही का वचन मानते हैं।… उस देवराज के सिवा हमारा कोई शासक नहीं। {CE 3.233.15ab, 16cd}
+
+---
+
+## P2C04S33 · EXT. DVAITAVANA — THE UNSEEN ARCHER · ⏱ 0:19
+- **LOC:** LOC_DVAITAVANA (battle)
+- **CAST:** ARJ_Z, CTS_B, BHM_Z, NAK_Z, SAH_Z
+- **CE:** 3.234.20–28 (the mace all of iron, cut into seven 3.234.21; hidden by his art 3.234.22–23; by sound 3.234.24; the dear friend shows himself 3.234.25; Arjuna draws the weapon back 3.234.26; horses, arrows, bows are stopped 3.234.27; they ask after each other's health, standing on their chariots 3.234.28. NOT CE: *1129 "know me as your friend in battle")
+- **HOOK:** Khaali aasmaan se teer aa rahe hain. Woh aankhein band kar leta hai.
+- **MUSIC:** MUS_P2C04_F (stops when he shuts his eyes)
+- **SFX:** SFX_MACE_SWING, SFX_GANDIVA_TWANG
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | ING | CTS_B, ARJ_Z | an iron mace comes straight at the lens; seven strokes of light; seven pieces fall past us | (3.234.20–21) | — | SFX_MACE_SWING |
+| 02 | 3 | ING | ARJ_Z | Citrasena folds himself out of the air; empty sky; an arrow comes out of it, and another | (3.234.22–23) | — | SFX_ARROW_WHISTLE |
+| 03 | 6 | F2V | ARJ_Z | he shuts his eyes and turns his ear; one sound after another leaves the world, horses, men, leaves; what remains is somebody breathing; he shoots | (3.234.24) | — | one breath; SFX_GANDIVA_TWANG |
+| 04 | 4 | F2V | CTS_B, ARJ_Z | in the empty air a tired man in silver takes shape, holding his arm; Arjuna opens his eyes and knows him; the next arrow comes off the string | (3.234.25–26) | — | a vīṇā string, one note |
+| 05 | 3 | ING | ARJ_Z, BHM_Z, NAK_Z, SAH_Z, CTS_B | four bows go down; five men on five chariots ask each other how they are | (3.234.27–28) | — | horses blow |
+
+**DIALOGUE**
+
+
+---
+
+## P2C04S34 · EXT. DVAITAVANA — BY WHOSE ORDER · ⏱ 0:31
+- **LOC:** LOC_DVAITAVANA (day, after the fight)
+- **CAST:** ARJ_Z, CTS_B, DUR_Z, BHM_Z, X_GANDHARVA_WARRIOR
+- **CE:** 3.235.1–10 (laughing 3.235.1; "what do you intend?" 3.235.2; "they came to laugh at you" 3.235.4; "bind Duryodhana and bring him" 3.235.5; "he is your dear friend and your pupil" 3.235.6; "he is our brother" 3.235.8; "this sinner does not deserve release" 3.235.9. NOT CE: *1130, *1131)
+- **HOOK:** Jis par hansne aaya tha, wahi use "bhai" keh raha hai.
+- **MUSIC:** —
+- **SFX:** —
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 7 | F2V | ARJ_Z, CTS_B | he is laughing, in the middle of an army that was shooting at him a minute ago | (3.235.1–2) | L01 | — |
+| 02 | 6×2 | F2V | CTS_B, DUR_Z | he does not lower his voice; second half on Duryodhana, between two guards, who hears all of it with his head down [BRIDGE] | (3.235.3–7) | L02 | — |
+| 03 | 8 | F2V | ARJ_Z, DUR_Z | no laughter now; on the last word Duryodhana's face, as if he had been struck | (3.235.8) | L03 | — |
+| 04 | 4 | F2V | CTS_B, BHM_Z, X_GANDHARVA_WARRIOR | the playful eyes go hard; he shakes his head, and then points to the smoke: let Dharmarāja hear it first | (3.235.9–10) | — | — |
+
+**DIALOGUE**
+- L01 · ARJ_Z · VOX_07 · [laughing] वीर, कौरवों को पकड़ने में तुम्हारा क्या अभिप्राय है? पत्नियों सहित यह सुयोधन क्यों पकड़ा गया? {CE 3.235.2}
+- L02 · CTS_B · VOX_47 · [clearly, so that everybody hears] ये आप पर और यशस्विनी द्रौपदी पर हँसने आए थे।… यह जानकर देवराज ने मुझसे कहा: 'जाओ, दुर्योधन को मंत्रियों सहित बाँधकर यहाँ ले आओ।' {CE 3.235.4cd, 5}
+- L03 · ARJ_Z · VOX_07 · [no laughter now] चित्रसेन, यदि मेरा प्रिय चाहते हो, तो धर्मराज के संदेश से सुयोधन को छोड़ दो; वह हमारा भाई है। {CE 3.235.8}
+
+---
+
+## P2C04S35 · EXT. THE ALTAR — "NEVER AGAIN" · ⏱ 0:21
+- **LOC:** LOC_DVAITAVANA (the one-day altar, late day)
+- **CAST:** YUD_E, DUR_Z, DUH_Z, CTS_B, X_GANDHARVA_WARRIOR, X_APSARA, X_KURU_RANI, DRP_D
+- **CE:** 3.235.11–25 (told everything, he frees them all 3.235.12; "strong as you are, you did not kill him" 3.235.13–14; the rain of amṛta 3.235.17; with affection 3.235.20; "never again" 3.235.21; "do not be downhearted" 3.235.22; torn by shame 3.235.23. NOT CE: *1133, *1134, in fetters, rolling on the ground)
+- **HOOK:** Sazaa se zyada bhaari cheez: sneh.
+- **MUSIC:** — (silence)
+- **SFX:** SFX_RAIN_CLEAR_SKY
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | T2V | X_GANDHARVA_WARRIOR, X_APSARA, CTS_B | out of a clear sky, a fine shining rain on the field; silver men sit up, look at their hands, and rise into the light | (3.235.16–17) | — | SFX_RAIN_CLEAR_SKY |
+| 02 | 7 | F2V | YUD_E, DUR_Z, X_KURU_RANI | he speaks as one speaks to a younger brother who has fallen out of a tree | (3.235.18–21) | L01 | — |
+| 03 | 7 | F2V | YUD_E, DUR_Z, DUH_Z | he lifts a hand as if to touch his shoulder, and does not; Duryodhana has not once looked up | (3.235.22) | L02 | — |
+| 04 | 3 | F2V | DUR_Z, DRP_D | he turns and goes without a word; Draupadī's eyes are on him, once, and then on the fire [BRIDGE] | (3.235.23–25) | — | steps in ash |
+
+**DIALOGUE**
+- L01 · YUD_E · VOX_05 · [with affection] तात, फिर कभी ऐसा दुस्साहस मत करना। दुस्साहस करने वाले सुख से नहीं फलते, भारत। {CE 3.235.21}
+- L02 · YUD_E · VOX_05 · [gently] सब भाइयों के साथ कुशल से, अपनी इच्छा से घर जाओ, कुरुनंदन; और मन छोटा मत करना। {CE 3.235.22}
+
+---
+
+## P2C04S36 · EXT. ROADSIDE CAMP, DUSK — "YOU DO NOT KNOW, RĀDHEYA" · ⏱ 0:30
+- **LOC:** LOC_ROADSIDE_CAMP (dusk)
+- **CAST:** DUR_D, KRN_C, X_SOLDIER_KURU
+- **CE:** 3.236.1–3.238.9 (a place with good grass and water 3.236.7; the couch bright as fire; like the moon seized by Rāhu 3.236.8; "by good luck" three times 3.236.9; "driven off before your eyes" 3.236.11; torn by arrows 3.236.12; choked with tears 3.236.15; "you do not know, Rādheya" 3.237.1; the net of arrows 3.237.11–12; a hole in the earth 3.238.4; bound, before the women 3.238.6; "my life is their gift" 3.238.7. NOT CE: *1139)
+- **HOOK:** Karṇa badhai dene aaya hai.
+- **MUSIC:** — (silence)
+- **SFX:** SFX_AMB_CAMP_NIGHT
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | T2V | DUR_D, X_SOLDIER_KURU | an army camped without a sound; in the middle a gold couch as bright as a fire, and a man on it like an eclipse | (3.236.5–8) | — | SFX_AMB_CAMP_NIGHT |
+| 02 | 5×2 | F2V | KRN_C, DUR_D | arrow cuts on his arms, dust to the eyes, and a radiant smile; second half: he takes both of Duryodhana's hands | (3.236.9–14) | L01 | — |
+| 03 | 6 | F2V | DUR_D, KRN_C | the hands are not pressed back | (3.236.15–3.237.1) | L02 | — |
+| 04 | 2 | F2V | KRN_C | [BRIDGE] we do not hear the telling; we see it arrive in Karṇa's face, and the smile die | (3.237.2–3.238.6) | — | — |
+| 05 | 3×3 | F2V | DUR_D | he says it to the fire; the last words almost without breath | (3.238.7–9) | L03 | fire |
+
+**DIALOGUE**
+- L01 · KRN_C · VOX_09 · [radiant] सौभाग्य से तुम जीवित हो, गांधारी-पुत्र, सौभाग्य से हम फिर मिले; सौभाग्य से तुमने इच्छानुसार रूप धरने वाले गंधर्वों को जीत लिया। {CE 3.236.9}
+- L02 · DUR_D · VOX_10 · [without looking up] तुम जानते नहीं, राधेय, इसलिए मैं तुम्हारी बात का बुरा नहीं मानता। {CE 3.237.1ab}
+- L03 · DUR_D · VOX_10 · [to the fire] जिन्हें मैंने सदा ठुकराया, जिनका मैं सदा शत्रु रहा, उन्हीं ने मुझ दुर्बुद्धि को छुड़ाया; मेरा जीवन उन्हीं का दिया है। {CE 3.238.7}
+
+---
+
+## P2C04S37 · EXT. ROADSIDE CAMP, NIGHT — ON THE KUŚA GRASS · ⏱ 0:36
+- **LOC:** LOC_ROADSIDE_CAMP (night, torches)
+- **CAST:** DUR_D, DUR_K, DUH_B, KRN_C, SHK_B, X_SOLDIER_KURU
+- **CE:** 3.238.10–3.239.17 ("I will sit here and fast to death" 3.238.10; what shall I say to Bhīṣma? 3.238.14; "you be king" 3.238.22; at his feet; the earth may split 3.238.28–30; "without you" 3.238.31; loud weeping 3.238.32; "they did not sit down to fast to death" 3.238.45; Śakuni: "give them their father's kingdom" 3.239.8; he smells Duḥśāsana's head 3.239.10; darbha grass, water, kuśa and bark, silence 3.239.16–17. NOT CE: *1140–*1149)
+- **HOOK:** Jisne paasa phenka tha, wahi keh raha hai: sab lauta do.
 - **MUSIC:** MUS_P2C04_G
+- **SFX:** SFX_AMB_CAMP_NIGHT
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | F2V | DUR_D | MS — sitting on kuśa grass in bark clothes | he will fast to death | L01 | — |
-| 02 | 8×2 | ING | KRN_C, SHK_B, DUH_B, DUR_D | MS | they beg | L02 | — |
-| 03 | 8×2 | ING | X_DANAVA, DUR_D | STY_DREAM — a trance: dānavas carry him to a cavern of black stone lit by red fire | — | L03 | low roar |
-| 04 | 8 | F2V | DUR_D | CU — he wakes, changed | — | — | — |
-| 05 | 8 | F2V | KRN_C | MCU, hand on his bow | the oath | L04 | — |
+| 01 | 4 | F2V | DUR_D | he takes the diadem off and sets it down | (3.238.10–21) | L01 | — |
+| 02 | 7 | F2V | DUH_B, DUR_D | the man who dragged a queen by her hair lies in the dust and holds his brother's feet | (3.238.22–32) | L02 | sobbing |
+| 03 | 7 | F2V | KRN_C, DUR_D | kneeling, so that their eyes are level | (3.238.33–49) | L03 | — |
+| 04 | 8 | F2V | SHK_B, KRN_C | no silk in the voice this time; Karṇa slowly turns his head and stares at him [BRIDGE] | (3.239.1–8) | L04 | — |
+| 05 | 4 | ING | DUR_D, DUH_B | he lifts his brother up and smells his head, as a father does; and waves them all away | (3.239.9–15) | — | — |
+| 06 | 6 | T2V | DUR_K, X_SOLDIER_KURU | wide: kuśa and bark on the man who came to laugh at bark; he sits down on the grass; one torch after another goes away, until there is only the dark | (3.239.16–17) | — | SFX_TORCH |
 
 **DIALOGUE**
-- L01 · DUR_D · VOX_10 · [hollow] जिनका नाश चाहा, उन्हीं के हाथों बचाया गया… अब किस मुँह से जिऊँ? यहीं अन्न-जल छोड़कर प्राण दूँगा। {CE 3.238.10–19}
-- L02 · KRN_C · VOX_09 · उठो, राजन्! तुम्हारे सेवकों ने राज्य में रहकर तुम्हें छुड़ाया — यह तो उनका कर्तव्य था। शोक क्यों? {CE 3.236–3.239}
-- L03 · VO (dānava) · VOX_U40 · [many voices, from the dark] प्राण मत त्यागो! भीष्म, द्रोण, कर्ण में हम प्रवेश करेंगे — वे अर्जुन को मारेंगे। शोक मत करो। {CE 3.240.1–22}
-- L04 · KRN_C · VOX_09 · [swearing] सच्ची प्रतिज्ञा करता हूँ, राजन् — रण में अर्जुन को मारूँगा। {CE 3.240.38}
+- L01 · DUR_D · VOX_10 · [hollow] मैं यहीं अन्न-जल छोड़कर बैठूँगा; तुम सब घर जाओ। {CE 3.238.10cd}
+- L02 · DUH_B · VOX_16 · [sobbing] आपके बिना, राजन्, मैं धरती पर राज नहीं करूँगा।… हमारे कुल में आप ही सौ बरस राजा रहेंगे। {CE 3.238.31abef}
+- L03 · KRN_C · VOX_09 · [level, close] पांडवों के रत्न तुम आज भी भोग रहे हो; धीरज रखे पांडवों को देखो: उन्होंने तो अन्न-जल नहीं छोड़ा। {CE 3.238.45abcd}
+- L04 · SHK_B · VOX_11 · [without silk] पांडवों से भाईचारा करके, उन्हें फिर स्थापित करके, उनका पैतृक राज्य उन्हें दे दो; तब सुख पाओगे। {CE 3.239.8cdef}
 
 ---
 
-## P2C04S29 · EXT. HASTINAPURA — THE VAIṢṆAVA SACRIFICE · ⏱ 0:50
-- **LOC:** LOC_HASTINAPURA_CITY (festival)
-- **CAST:** DUR_D, X_BRAHMIN
-- **CE:** 3.241–3.243
+## P2C04S38 · INT. RASĀTALA — VAJRA AND FLOWERS · ⏱ 0:46
+- **LOC:** LOC_UNDERWORLD (night, red fire), LOC_ROADSIDE_CAMP (night)
+- **CAST:** KTY_A, X_DANAVA_PATALA, X_BRAHMIN, DUR_K
+- **CE:** 3.239.18–3.240.28 (beaten long ago by the gods 3.239.18; milk in the fire 3.239.21; the kṛtyā, yawning 3.239.22; in the blink of an eye 3.239.24; wide eyes, pride 3.239.26; got from Maheśvara, vajra above 3.240.6; flowers below, by the Devī 3.240.7; other asuras will enter Bhīṣma, Droṇa, Kṛpa 3.240.11; Naraka's soul in Karṇa 3.240.19; the earrings and the armour, by a trick 3.240.21; "you are our refuge, the Pāṇḍavas the gods'" 3.240.24; embraced like a son 3.240.25; she takes him back 3.240.27–28. NOT CE: *1149, *1151 sharp teeth, blazing hair; *1152)
+- **HOOK:** Uski deh ka raaz: neeche ka hissa phool hai.
+- **MUSIC:** MUS_P2C04_G
+- **SFX:** SFX_SACRIFICE_FIRE, SFX_HEARTBEAT
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | T2V | X_BRAHMIN, X_DANAVA_PATALA | [BRIDGE] down through grass, roots, black rock, to a red point that becomes a fire; white milk goes into it from a hundred ladles | (3.239.18–21) | — | SFX_SACRIFICE_FIRE; whispered chant without words |
+| 02 | 2 | ING | KTY_A | out of the smoke a woman stands up, yawning, as if she had been asleep for an age | (3.239.22) | — | the fire draws in its breath |
+| 03 | 2 | F2V | KTY_A | her face, close; she is already bored | (3.239.22) | L01 | — |
+| 04 | 3 | ING | KTY_A, DUR_K | the camp, one blink: she is beside him; the next blink: the grass is there, he is not | (3.239.23–25) | — | silence |
+| 05 | 6×2 | F2V | X_DANAVA_PATALA, DUR_K | hundreds of eyes open in the dark; hands of black stone and gold point to his chest; second half: lines of lightning run under the skin and stop at the waist; from the edge of the kuśa cloth one petal falls [DESIGN] | (3.239.26–3.240.10) | L02 | SFX_FLOWER_FALL |
+| 06 | 7 | F2V | X_DANAVA_PATALA | in the fire, three shapes we know from their beards and their backs only; something enters each of them like smoke into a house | (3.240.11–18) | L03 | — |
+| 07 | 8 | F2V | X_DANAVA_PATALA, DUR_K | in the fire, an armour with a light of its own, and nobody inside it, and then somebody | (3.240.19–20) | L04 | SFX_HEARTBEAT |
+| 08 | 6 | F2V | X_DANAVA_PATALA | in the fire, a beggar's open hand; two earrings lie down in it | (3.240.21–23) | L05 | — |
+| 09 | 3 | ING | KTY_A, DUR_K, X_DANAVA_PATALA | they embrace him like a son; grass, night, torches far off; the kṛtyā bows, and there is nobody there | (3.240.24–28) | — | crickets start again |
+
+**DIALOGUE**
+- L01 · KTY_A · VOX_U79 · [a yawn still in it] मैं क्या करूँ? {CE 3.239.22d}
+- L02 · X_DANAVA_PATALA · VOX_U80 · [many voices, one breath, tender] हमने तप से तुम्हें महेश्वर से पाया। तुम्हारा सारा ऊपरी शरीर वज्रों से बना है;… और नीचे का शरीर देवी ने फूलों से बनाया है। {CE 3.240.6, 7bc}
+- L03 · X_DANAVA_PATALA · VOX_U80 · [tender, proud] भीष्म, द्रोण, कृप आदि में दूसरे असुर घुसेंगे; उनके वश में वे दया छोड़कर तुम्हारे शत्रुओं से लड़ेंगे। {CE 3.240.11}
+- L04 · X_DANAVA_PATALA · VOX_U80 · [lower] मारे गए नरक की आत्मा कर्ण की देह में बसी है; वह वैर याद करके, वीर, केशव और अर्जुन से लड़ेगी। {CE 3.240.19}
+- L05 · X_DANAVA_PATALA · VOX_U80 · [a whisper] यह जानकर वज्रधारी, सव्यसाची की रक्षा के लिए, छल से कर्ण के कुंडल और कवच हर लेगा। {CE 3.240.21}
+
+---
+
+## P2C04S39 · EXT. ROADSIDE CAMP, BEFORE DAWN — TOLD TO NOBODY · ⏱ 0:17
+- **LOC:** LOC_ROADSIDE_CAMP (before dawn; sunrise)
+- **CAST:** DUR_K, DUR_D, KRN_C, SHK_B, DUH_B, X_SOLDIER_KURU, CR_ELEPHANT_WAR
+- **CE:** 3.240.29–47 (like a dream; "I shall beat the Pāṇḍavas" 3.240.29; Naraka's soul in Karṇa's mind 3.240.32; he told nobody 3.240.34; Karṇa, smiling, palms joined 3.240.35; embraces him 3.240.37; "I will kill Arjuna"; the thirteenth year 3.240.38–39; he rises 3.240.40; the army like the Gaṅgā's flood 3.240.42. NOT CE: *1155, *1156)
+- **HOOK:** Usne yeh baat kisi ko nahi bataayi. Ab sirf hum jaante hain.
+- **MUSIC:** MUS_P2C04_G
+- **SFX:** SFX_HORSES_BLOW
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 2 | F2V | DUR_K | grey light on the grass; there is a petal in his palm; he closes the hand [DESIGN] | (3.240.29–34) | — | one bird |
+| 02 | 6×2 | F2V | KRN_C, DUR_K | Karṇa comes smiling, palms joined, and his shadow on the tent-cloth turns a moment after he does [DESIGN]; second half: he touches the sword | (3.240.32, 35–39) | L01 | — |
+| 03 | 3 | T2V | DUR_D, KRN_C, SHK_B, DUH_B, X_SOLDIER_KURU, CR_ELEPHANT_WAR | sunrise: white umbrellas, flags, fans, an army like the Gaṅgā in flood; at its head a shining man with closed lips | (3.240.40–47) | — | SFX_HORSES_BLOW |
+
+**DIALOGUE**
+- L01 · KRN_C · VOX_09 · [smiling; then very still] सच्ची प्रतिज्ञा करता हूँ: रण में अर्जुन को मारूँगा। सत्य की शपथ, शस्त्र छूता हूँ: तेरहवाँ वर्ष बीतने पर पार्थों को तुम्हारे वश में ले आऊँगा, राजन्। {CE 3.240.38cd, 39}
+
+---
+
+## P2C04S40 · INT. HASTINAPURA COURT — "NOT EVEN A QUARTER" · ⏱ 0:19
+- **LOC:** LOC_HASTINAPURA_COURT (day)
+- **CAST:** BHS_C, DRO_C, KRP_A, DUR_D, KRN_C, SHK_B, DUH_B
+- **CE:** 3.241.1–12 ("I did not like your going" 3.241.4; "the Pāṇḍavas freed you, and you are not ashamed" 3.241.5; "the sūta's son ran" 3.241.6; "not worth a quarter" 3.241.8; peace 3.241.9; he laughs and goes with Saubala 3.241.10; Bhīṣma, ashamed, goes home 3.241.12. NOT CE: *1160)
+- **HOOK:** Sach bola gaya, bhari sabha mein. Aur ek aadmi hans pada.
+- **MUSIC:** — (silence)
+- **SFX:** SFX_AMB_COURT
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 8 | F2V | BHS_C, DUR_D, DRO_C, KRP_A | he is not shouting; it carries to the last pillar | (3.241.1–7) | L01 | SFX_AMB_COURT dies |
+| 02 | 7 | F2V | BHS_C, KRN_C | he says it looking at the king; we hear it looking at Karṇa | (3.241.8–9) | L02 | — |
+| 03 | 2 | ING | DUR_D, SHK_B, KRN_C, DUH_B | a sudden laugh, too loud; they walk out | (3.241.10–11) | — | laughter echoes |
+| 04 | 2 | T2V | BHS_C | a very big hall with one old man in it; he gets up and goes home | (3.241.12) | — | his staff |
+
+**DIALOGUE**
+- L01 · BHS_C · VOX_01 · [with Droṇa, Vidura and the other elders, not loud] गांधारी-पुत्र, सेना समेत तुम्हारी आँखों के सामने, तुम चिल्लाते रहे, और सूतपुत्र गंधर्वों से डरकर रण से भाग गया। {CE 3.241.6}
+- L02 · BHS_C · VOX_01 · [with Droṇa, Vidura and the other elders, to the king; it falls on somebody else] कर्ण पांडवों की चौथाई के बराबर भी नहीं, न धनुर्वेद में, न शौर्य में, न धर्म में। {CE 3.241.8}
+
+---
+
+## P2C04S41 · EXT. THE GOLDEN PLOUGH; DVAITAVANA — THE OBLATION OF WRATH · ⏱ 0:26
+- **LOC:** LOC_VAISHNAVA_YAJNA (day), LOC_DVAITAVANA (day)
+- **CAST:** DUR_D, KRN_C, X_BRAHMIN, X_SERVANT, YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D
+- **CE:** 3.241.13–3.242.24 (the wish for a Rājasūya 3.241.19–22; "not while Yudhiṣṭhira lives" 3.241.26; and your father lives 3.241.27; the plough of gold from the kings' tribute 3.241.29–30; it is called Vaiṣṇava 3.241.32; Duḥśāsana's messenger 3.242.7; "we shall come, but not now" 3.242.11–12; the sacrifice of battle 3.242.14; the oblation of wrath 3.242.15; the others say nothing unkind 3.242.16. NOT CE: App. 24; *1162, *1163)
+- **HOOK:** Nimantran ka jawaab: hum aayenge. Terah baras baad.
 - **MUSIC:** MUS_P2C04_H
+- **SFX:** SFX_SACRIFICE_FIRE
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | X_BRAHMIN, DUR_D | MS | the priests: the Rājasūya is impossible while Yudhiṣṭhira lives | L01 | — |
-| 02 | 8 | ING | DUR_D | wide — a golden plough furrowing the ground | the Vaiṣṇava rite instead | — | drums |
+| 01 | 5 | F2V | X_BRAHMIN, DUR_D, KRN_C | the priest looks for the least dangerous words, and there are none | (3.241.13–27) | L01 | — |
+| 02 | 3 | T2V | X_BRAHMIN, DUR_D | macro: a ploughshare of pure gold opens black earth; pull back: priests, tents, kings | (3.241.28–3.242.6) | — | drums |
+| 03 | 2 | F2V | X_SERVANT, YUD_E, BHM_E, DRP_D | a nervous messenger before the huts; Yudhiṣṭhira answers him kindly, a hand on his arm; behind him somebody has stood up | (3.242.7–13) | — | — |
+| 04 | 7×2 | F2V | BHM_E, X_SERVANT | he bends down to the messenger, quite friendly; second half: the altar fire is behind his head | (3.242.13–15) | L02 | SFX_SACRIFICE_FIRE |
+| 05 | 2 | F2V | ARJ_E, NAK_E, SAH_E, DRP_D | the others say nothing at all | (3.242.16–24) | — | drums, far away |
 
 **DIALOGUE**
-- L01 · X_BRAHMIN · VOX_U10 · [careful] युधिष्ठिर के जीते जी, राजन्, राजसूय नहीं हो सकता। इसके समान एक और यज्ञ है — वैष्णव। {CE 3.241.32}
+- L01 · X_BRAHMIN · VOX_U10 · [very careful] कौरव-श्रेष्ठ, युधिष्ठिर के जीते-जी तुम्हारे कुल में वह उत्तम यज्ञ नहीं हो सकता। {CE 3.241.26cdef}
+- L02 · BHM_E · VOX_06 · [friendly, almost cheerful] उस सुयोधन से कहना: तेरहवें वर्ष के बाद, रण के यज्ञ में, जब राजा उसे अस्त्र-शस्त्रों से धधकती आग में गिराएँगे, और धृतराष्ट्र के पुत्रों पर क्रोध की आहुति छोड़ेंगे, तब हम आएँगे। {CE 3.242.14–15}
 
 ---
 
-## P2C04S30 · EXT. KĀMYAKA HERMITAGE — JAYADRATHA · ⏱ 2:45
+## P2C04S42 · INT./EXT. HASTINAPURA; DVAITAVANA, NIGHT — THE FEET · ⏱ 0:15
+- **LOC:** LOC_HASTINAPURA_CHAMBERS (night), LOC_DVAITAVANA (night)
+- **CAST:** DUR_D, KRN_C, DUH_B, X_MAID, X_CITIZEN, X_SERVANT, YUD_E
+- **CE:** 3.243.1–24 (parched rice and sandal powder 3.243.2; "not worth a sixteenth" 3.243.3; "when will that Rājasūya be?" 3.243.13–14; "I will not have my feet washed" 3.243.15; they shout as if the Pāṇḍavas were already beaten 3.243.16; the spies 3.243.19; the armour that cannot be cut 3.243.20; the thought of leaving 3.243.21. NOT CE: *1167, no meat, the asura vow, never saying no; *1169)
+- **HOOK:** Ek katora paani. Woh ab kai saal waise hi rahega.
+- **MUSIC:** — (silence after the line)
+- **SFX:** SFX_CROWD_ROAR
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | ING | KRN_C, X_MAID, DUR_D, X_CITIZEN | parched rice still in his hair from the streets; a girl sets a bronze bowl of water at his dusty feet; he draws them back [DESIGN] | (3.243.1–14) | — | water |
+| 02 | 5 | F2V | KRN_C, DUR_D | quietly, to one man | (3.243.15) | L01 | — |
+| 03 | 2 | ING | DUR_D, DUH_B | the room roars; on the floor, rings run over the water and go still | (3.243.16–17) | — | SFX_CROWD_ROAR |
+| 04 | 5 | F2V | YUD_E, X_SERVANT | match cut: still water, the lake at night; a spy whispers and goes; Yudhiṣṭhira sits awake; in the water, for one moment, a shine like scales of gold [BRIDGE] | (3.243.18–24) | — | SFX_AMB_LAKE_STILL |
+
+**DIALOGUE**
+- L01 · KRN_C · VOX_09 · [quietly] सुनो, राजश्रेष्ठ: जब तक अर्जुन मारा नहीं जाता, मैं पैर नहीं धुलवाऊँगा। {CE 3.243.15}
+
+---
+
+## P2C04S43 · EXT. DVAITAVANA → KĀMYAKA — ELEVEN YEARS · ⏱ 0:31
+- **LOC:** LOC_DVAITAVANA (night; dawn), LOC_KAMYAKA (days; day)
+- **CAST:** YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D, IDS_A, VYA_B, CR_DVAITAVANA_DEER
+- **CE:** 3.244.1–3.245.34; 3.247.44–47 (the deer, choked with tears, palms joined 3.244.2–3; "those left from the killing" 3.244.5; only the seed 3.244.8; "a year and eight months" 3.244.12; near Lake Tṛṇabindu 3.244.13; "eleven years passed" 3.245.1; thorns in the heart 3.245.4; the sūta's son's words 3.245.5; little time is left, as if other bodies 3.245.7; Vyāsa, his voice choked with tears 3.245.8–11; "you will get the kingdom" 3.247.46; back to his hermitage 3.247.47. Mudgala, 3.246–3.247.43, is series S29. NOT CE: App. 25, App. 30, Durvāsas and the leaf)
+- **HOOK:** Jinhein bachaana tha, unhone aakar maanga: ab yahan se jaaiye.
+- **MUSIC:** MUS_P2C04_S
+- **SFX:** SFX_AMB_FOREST_NIGHT
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 7 | F2V | YUD_E, CR_DVAITAVANA_DEER | STY_DREAM: moonlight without a moon; he is asleep; round him, very close, stand a few thin deer, trembling, eyes wet; their mouths do not move | (3.244.1–8) | L01 | SFX_AMB_FOREST_NIGHT, slowed |
+| 02 | 5 | F2V | YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E | dawn; he tells his brothers, looking at a deerskin on the hut wall | (3.244.9–12) | L02 | — |
+| 03 | 2 | T2V | IDS_A, CR_DVAITAVANA_DEER | carts gone; between the empty huts one deer, then three [BRIDGE] | (3.244.13–16) | — | — |
+| 04 | 6 | T2V | YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D | THM_KALA: rains, dust, frost over one hut; at night five sleep and one sits up | (3.245.1–7) | L03 | — |
+| 05 | 3 | ING | VYA_B, YUD_E, DRP_D | an old man with a water-pot stops at the edge of the clearing; he sees how thin they are, and cannot speak | (3.245.8–11) | — | — |
+| 06 | 6 | F2V | VYA_B, YUD_E | his hand on his grandson's head | (3.245.12–34; 3.247.44–46) | L04 | — |
+| 07 | 2 | F2V | YUD_E | the old man has gone; the shoulders are straight [BRIDGE] | (3.247.47) | — | one flute note |
+
+**DIALOGUE**
+- L01 · CR_DVAITAVANA_DEER (V.O.) · VOX_U83 · [a very soft, many-throated whisper] हम द्वैतवन में मारे जाने से बचे मृग हैं, भारत। हम मिट न जाएँ, महाराज; आप निवास बदल लीजिए। {CE 3.244.5}
+- L02 · YUD_E · VOX_05 · [ashamed] एक बरस आठ महीने से हम इन्हीं पर जी रहे हैं। {CE 3.244.12cd}
+- L03 · VAI_A (V.O.) · VOX_00 · [thin and far away] वन में रहते उन महात्मा पांडवों के ग्यारह बरस कष्ट से बीत गए। {CE 3.245.1}
+- L04 · VYA_B · VOX_18 · [his voice not quite steady] तेरहवें वर्ष के बाद, अमित-पराक्रमी, तुम बाप-दादों का राज्य पाओगे; तुम्हारे मन का ताप दूर हो। {CE 3.247.46}
+
+## P2C04S44 · EXT. KĀMYAKA HERMITAGE — JAYADRATHA · ⏱ 2:45
 - **LOC:** LOC_KAMYAKA (day)
 - **CAST:** JYD_A, DRP_D, DHM_A, X_SOLDIER_KURU
 - **CE:** 3.248–3.252
@@ -669,7 +997,7 @@
 
 ---
 
-## P2C04S31 · EXT. FOREST — THE CHASE — "VOH DHARMARAJ HAIN…" · ⏱ 2:15
+## P2C04S45 · EXT. FOREST — THE CHASE — "VOH DHARMARAJ HAIN…" · ⏱ 2:15
 - **LOC:** LOC_KAMYAKA (hunting day)
 - **CAST:** YUD_E, BHM_E, ARJ_F, NAK_E, SAH_E, JYD_A, DRP_D, X_SOLDIER_KURU
 - **CE:** 3.253–3.255 (Draupadī names each Pāṇḍava to her captor 3.254)
@@ -690,7 +1018,7 @@
 
 ---
 
-## P2C04S32 · EXT. FOREST — FIVE TUFTS · ⏱ 1:45
+## P2C04S46 · EXT. FOREST — FIVE TUFTS · ⏱ 1:45
 - **LOC:** LOC_KAMYAKA (day)
 - **CAST:** BHM_E, JYD_A, YUD_E, DRP_D, ARJ_F
 - **CE:** 3.255–3.256.21 (five tufts 3.256.9; "say you are a slave" 3.256.11; release 3.256.16–21)
@@ -710,7 +1038,7 @@
 
 ---
 
-## P2C04S33 · EXT. HIMĀLAYA — ŚIVA'S BOON (CHAPTER HOOK) · ⏱ 1:30
+## P2C04S47 · EXT. HIMĀLAYA — ŚIVA'S BOON (CHAPTER HOOK) · ⏱ 1:30
 - **LOC:** LOC_HIMALAYA (snow)
 - **CAST:** JYD_C, SHV_B
 - **CE:** 3.256.25–29 (no "one day" in CE here — the boon is to hold back the Pāṇḍavas, except Arjuna, who is protected by Kṛṣṇa)
@@ -734,4 +1062,5 @@
 * **Arjuna ka lautna (S01–S09):** narrator ki "paanch baras aur pandrah astra" ki list nahi (*0832); woh apne tan se gehne utaar kar Draupadī ko nahi dete (*0833). Hunter ke sir par Arjuna ke chadhaye phool nahi (*0839). Hiraṇyapura mein Arjuna Mātali se "yeh marte kyun nahi" nahi poochhte (*0856). Nivātakavacon ka nagar **paani ke andar nahi** (3.166.6–7). Kisi mare hue ka paas se shot nahi; auratein sirf door se, peeth se.
 * **Ajgar (S10–S16):** Bhīma ped ukhaad kar garajte nahi (App. I.18). Gufa sookhe kaanton ke registaan mein nahi (*0881): van thanda aur phoolon waala hai (3.175.7–10). "Tum bhi kal mera bhojan banoge" wali dhamki nahi (*0882). Paalki ki baat Bhīma se nahi (*0875), sirf Yudhiṣṭhira se (3.178.36). Bhāiyon ka gale milna aur Nahuṣa ki stuti nahi (App. I.20). Shlok 3.177.20–21 mein "janm se" shabd nahi. Nigalne, haddi tootne ya khoon ka koi shot nahi.
 * **Kṛṣṇa, Satyabhāmā, Mārkaṇḍeya (S17–S23):** baalak bargad ke **patte** par nahi, daal par rakhe palang par baitha hai (3.186.82–83, 114); paanv ka angootha muh mein nahi. Mārkaṇḍeya boodhe hain (3.180.40), pachchees saal ke nahi (*0895). "How fortunate that you are united with Dhanaṃjaya" nahi (*0892). Satyabhāmā jhagdaalu nahi; Syamantaka maṇi, Pārijāta yahan nahi. Durvāsas aur chaawal ka daana nahi (App. I.25).
-* "Bahar walon ke liye hum ek sau paanch hain" (*1119/*1122) — CE ka sthaan-path: "jāti-dharm nasht nahi hota… bahari ka apmaan sajjan sahan nahi karte" (3.232.2–3) · Karṇa ka vistṛt digvijaya (App. I.24) — nahi · Śiva ke vardaan mein "ek din" CE 3.256 mein nahi.
+* **Ghoṣa-yātrā (S24–S43):** "Hum ek sau paanch hain" nahi (*1119, *1121, *1122): CE ki line "कुटुंब का धर्म नष्ट नहीं होता" hai (3.232.2). Karṇa bhaagta hai, Vikarṇa ke rath par (3.230.31): naram nahi karna; par peeche mud-mud kar dekhna nahi (*1160), dhanush kandhe par nahi (*1113). Citrasena **rassi se nahi baandhta** (*1114): woh haath pakadta hai (3.231.6). "Main tumhara sakha hoon" nahi bola jaata (*1129): sirf chehre (3.234.25–26). "Guru!" nahi. Beḍiyaan pehne zameen par lotna nahi (*1133). Kṛtyā ke nukeele daant aur jalte baal nahi (*1151): woh jamhaai leti hai (3.239.22). Karṇa ka digvijaya nahi (App. I.24); vrat sirf paanv ka (3.243.15), maans aur "kisi ko mana nahi" nahi (*1167). Rasātala ki baat Duryodhana kisi se nahi kehta (3.240.34). Durvāsas aur chaawal ka daana nahi (App. I.25, I.30).
+* **Jayadratha (S44–S47, purana design; B20 mein naya hoga):** Śiva ke vardaan mein "ek din" CE 3.256 mein nahi.

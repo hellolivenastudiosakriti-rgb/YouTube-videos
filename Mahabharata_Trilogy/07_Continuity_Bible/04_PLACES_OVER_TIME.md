@@ -76,7 +76,7 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 
 ---
 
-## 3. Every place of Films 1A and 1B up to B18
+## 3. Every place of Films 1A and 1B up to B19
 
 | PLACE | STATE | WINDOW (CE) | HOW IT LOOKS NOW | NEVER CHANGES |
 |---|---|---|---|---|
@@ -205,7 +205,7 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 | LOC_VAITARANI_ALTAR | the river and the earth-altar | 3.114 | river at dawn; the altar stands at the sea-edge, and after he climbs it, it is gone (3.114.24) | the north bank and its hill |
 | LOC_MAHENDRA | Rāma Jāmadagnya's mountain | 3.114.26 – 3.117 | one fire at night; dawn mist | the same old trees when Part 2 returns to him |
 | LOC_KAMYAKA | the exile home | 3.6 – 3.7 ; 3.13 – 3.24 ; 3.37 – 3.91 ; 3.180 – 3.260 | bark huts, one fire-altar; in the later years the altar is higher and the huts are mended [DESIGN] | the same bank |
-| LOC_DVAITAVANA | the lake home | 3.25 – 3.37 ; 3.174 – 3.180 ; 3.227 – 3.243 ; 3.295 – 3.299 | end of the hot season, everything in flower (3.25.17–19); later visits other seasons | the great creeper-hung tree (3.25.24–26), the shape of the lake |
+| LOC_DVAITAVANA | the lake home | 3.25 – 3.37 ; 3.174 – 3.180 ; 3.227 – 3.244 ; 3.295 – 3.299 | end of the hot season, everything in flower (3.25.17–19); later visits other seasons | the great creeper-hung tree (3.25.24–26), the shape of the lake |
 | LOC_SAUBHA | over the sea | 3.15 – 3.23 | whole; sawn in two; on fire, falling | the shape like Meru's peak |
 | LOC_HIMALAYA | Arjuna's five months | 3.38 – 3.43 ; 3.163.9 – 3.164.34 | thorns, then flowers; the boar's fall | the white slope |
 | LOC_HIMALAYA | the climb of the others | 3.140 – 3.176 | storm, snow, meadow | the same white slope in the distance |
@@ -215,6 +215,9 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 | LOC_VISHAKHAYUPA | the hunting forest, the eleventh year | 3.174.16 – 3.178.50 | green and cool, one year of seasons; after Bhīma's run a straight line of leaning trees (3.176.50) | snow like a shawl on red ridges |
 | LOC_PYTHON_CAVE | the cave of Nahuṣa | 3.175.12 – 3.178.45 | first closed by the body; at the end an empty skin on the floor (3.178.45) | the light moves from day to late day during the questions |
 | LOC_EKARNAVA | the end of an age, told by Mārkaṇḍeya | 3.186.77 – 3.187.48 | live action, not the inlay: he says "I saw" [DESIGN]; the water never breaks into waves; the branch and the couch are exactly the same before and after he goes inside | the child is dry, the old man is wet |
+| LOC_ROADSIDE_CAMP | one evening, one night, one sunrise | 3.236.7 – 3.240.47 | dusk with the gold couch; torches; then only grass and dark; sunrise with flags | the same patch of darbha grass, with the mark of a man in it at dawn |
+| LOC_UNDERWORLD | Rasātala, that night | 3.239.18 – 3.240.27 | one red fire, eyes at the edge of the light | the way down goes through grass, roots and rock [DESIGN]; nobody ever comes here again |
+| LOC_VAISHNAVA_YAJNA | Duryodhana's sacrifice | 3.241.29 – 3.243.1 | black earth, one furrow of a golden plough | smaller than the ground of the Rājasūya (3.243.3), and nobody says so in front of him |
 | LOC_SHAMI_CREMATION | the hiding | 4.5 | dusk; bundles tied; a corpse on a branch | the hill, the great śamī, the path below |
 | LOC_SHAMI_CREMATION | the taking down | 4.38 – 4.41 | ten months later, the ropes grey, the corpse a bundle of bones [DESIGN] | the same branch |
 
@@ -222,7 +225,7 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 
 These places have a design in the Location Bible. Their state row is written when their scene is written from the CE.
 
-- **Part 2, second half of the Vana:** `LOC_ROADSIDE_CAMP`, `LOC_UNDERWORLD`, `LOC_YAKSHA_LAKE`.
+- **Part 2, second half of the Vana:** `LOC_YAKSHA_LAKE`.
 - **Virāṭa's year:** `LOC_VIRATA_COURT` (plan in §2.5), `LOC_VIRATA_PALACE`, `LOC_VIRATA_PLAINS`.
 - **Before the war:** `LOC_UPAPLAVYA`, `LOC_DVARAKA_CHAMBER`, `LOC_SHALYA_ROAD`, `LOC_HIRANVATI_CAMP`, `LOC_KAURAVA_CAMP`.
 - **The war and after:** `LOC_KURU_ARROWBED`, `LOC_BANYAN_NIGHT`, `LOC_PANDAVA_CAMP_NIGHT`, `LOC_DVAIPAYANA_LAKE`, `LOC_SAMANTAPANCHAKA` (already seen empty in B11), `LOC_OGHAVATI`, `LOC_GANGA_VYASA`, `LOC_STRI_FIELD`, `LOC_GANGA_TIRTHA`, `LOC_FOREST_HERMITAGE`, `LOC_KRISHNA_FOREST`, `LOC_WEST_ROAD`, `LOC_SEA_SHORE`, `LOC_HIMALAYA_SNOW`, `LOC_SVARGA`, `LOC_NARAKA_ROAD`.

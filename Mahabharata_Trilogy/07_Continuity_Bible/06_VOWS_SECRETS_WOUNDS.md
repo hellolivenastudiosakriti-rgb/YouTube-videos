@@ -31,13 +31,16 @@ What this file is for: an actor must know, in every scene, what the character ha
 | Draupadī | not a vow but a word: their women will come back with loose hair in the fourteenth year (2.71.19–20) | A36, P1C07S32 | the field of women, Parva 11 | loose hair, wet cloth, the same road, walking the other way |
 | Kṛṣṇa | the earth will drink the blood of four (3.13.5); "you will be queen of kings; my word will not be empty" (3.13.116–117) | B05, P2C01S21 | Part 3 | — |
 | Dhṛṣṭadyumna | "I will kill Droṇa; Śikhaṇḍin the grandfather; Bhīma Duryodhana; Arjuna Karṇa" (3.13.118) | B05 | all four | four names, four deaths, in this order in the war |
-| Karṇa | he will not wash his feet until Arjuna is dead (3.243.15; still kept at 8.46.38) | 1B | never paid | dust on his feet in every later scene until his death |
+| Karṇa | "until Arjuna is killed, I will not have my feet washed" (3.243.15). That is the whole vow in the CE: no meat, no "never refusing" (*1167) | B19, `P2C04S42` | never paid. Dhṛtarāṣṭra remembers it (8.5.76), Yudhiṣṭhira too (8.46.38) | dust on his feet in every later scene until his death |
 | Indra | the fear of Karṇa that sits in Yudhiṣṭhira's mind he will take away when Arjuna is back (3.89.20) | B11, `P2C03S18` | 3.284–3.294: he begs the armour and the earrings (B22) | the same close-up of Yudhiṣṭhira by a small fire |
 | Nārada | to Yudhiṣṭhira: "you too will see them in battle" (3.172.22) | B16, `P2C04S09` | the war | the king's face when everyone else breathes out |
 | Yudhiṣṭhira | to Kubera's mountain: "having conquered my rivals and got back my kingdom, I shall see you again for tapas" (3.173.19) | B17, `P2C04S10` | the last journey: they see the Himavat again (17.2.1) | he turns back once and looks at the mountain; the same frame, about thirty-nine years older |
 | Agastya (or one unseen, 3.178.37) | "Dharmarāja Yudhiṣṭhira will free you" (3.178.40) | told in B17 | `P2C04S16` | a voice and nobody to be seen |
 | Yudhiṣṭhira | to Kṛṣṇa: "when the hidden life is completed by the rule, the sons of Pāṇḍu are yours, Keśava" (3.180.38). He refuses the army that is ready today (3.180.31–35) | B18, `P2C04S19` | 4.67; 5.1 onward | palms joined, and Bhīma's fist behind him |
 | Satyabhāmā | to Draupadī: "the Kuru women who laughed at you… you will soon see with their wishes destroyed; those who did you wrong have all set out for Yama's house" (3.224.8–9) | B18, `P2C04S23` | the Strī Parva (11) | no laughter; Draupadī does not enjoy the sight |
+| Karṇa | "I will kill Arjuna in battle… when the thirteenth year has passed I will bring the Pārthas under your power" (3.240.38–39), touching his weapon | B19, `P2C04S39` | 8.67: it goes the other way | his shadow turns a moment late [DESIGN, once only] |
+| Bhīma | in the sacrifice of battle, after the thirteenth year, "when he lets the oblation of wrath fall on Dhṛtarāṣṭra's sons, then we shall come" (3.242.14–15) | B19, `P2C04S41` | the war | the altar fire behind his head |
+| Vyāsa | to Yudhiṣṭhira: "after the thirteenth year you will get the kingdom of your fathers and grandfathers" (3.247.46) | B19, `P2C04S43` | 12.38 onward | an old hand on a bent head |
 | Yudhiṣṭhira | truth is to be guarded, not the kingdom (3.120.26) | B11, `P2C03S22` | tested in the war (Droṇa, Parva 7) | dirt on his face, and Kṛṣṇa beside him |
 | Hanumān | he will swell Bhīma's lion-roar with his own, and cry out from Vijaya's banner (3.150.14–15) | B13, `P2C03S38` | the war (Arjuna's ape banner) | a tail raised like a flagstaff |
 | Arjuna | a secret vow: death to the one who tells him to give Gāṇḍīva away (8.49.9) | WAR SLOT | 8.49 | nobody on screen may say it earlier, even as a joke |
@@ -74,6 +77,8 @@ Before every scene ask: does this face know it yet?
 | Śakuni's skill | everybody; the CE calls it deceit in the narrator's own words (2.54.7 and on) | 2.44 | Yudhiṣṭhira knows and still plays | 2.53 |
 | the heart of dice (*akṣa-hṛdaya*) | Bṛhadaśva; from now on **Yudhiṣṭhira** (3.78.17) | 3.78.14–17 | nobody at Hāstinapura or in Virāṭa's house is told on screen | he plays as Kaṅka (4.1, 4.6). From B10 on he is never again a helpless hand at a board |
 | Hanumān lives in the plantain grove | Bhīma, who is told to tell no one (3.150.4) | 3.150 | everybody else | not told later in the CE [check in Parts 2–3] |
+| Rasātala: the body of vajra and flowers; the asuras in Bhīṣma, Droṇa and Kṛpa; Naraka in Karṇa; **Indra will take Karṇa's armour** (3.240.6–21) | Duryodhana alone, and he takes it for a dream (3.240.29) | 3.240 | everybody: "he told nobody" (3.240.34). So he never warns Karṇa. When the armour is gone (3.294.40) there is one second in which his face remembers [DESIGN] | never told. No character may speak of it in any part |
+| why Duryodhana went to Dvaitavana | Duryodhana, Karṇa, Śakuni, Duḥśāsana; Indra (3.235.3); Citrasena | 3.226–3.227 | Dhṛtarāṣṭra is told "to count the cattle" (3.228.20) | Citrasena says it to Arjuna (3.235.4), and Yudhiṣṭhira is told (3.235.11) |
 | Virāṭa's guests | the five, Draupadī, Dhaumya | 4.1–4.5 | Virāṭa, Sudeṣṇā, Uttara (until 4.40), the spies | 4.40; 4.64–4.66 |
 
 ## 4. Wounds, scars and lost things
@@ -85,6 +90,7 @@ Before every scene ask: does this face know it yet?
 | Pāṇḍu | pale from birth (1.100) | 1.100 | always | |
 | Bhīma | snake bites (1.119.36) | 1.119 | no scar told | |
 | Bhīma | the right upper arm pierced by Maṇimat's spear (3.157.61–62) | 3.157 | no scar told; tied until 3.159.35 [DESIGN] | in the kitchen of Virāṭa a small round scar may show [DESIGN, not required] |
+| Karṇa | limbs torn by the gandharvas' arrows (3.236.12) | 3.230 | no scar told | at the roadside camp only: cuts on the arms, where the born armour does not reach [DESIGN] |
 | Ekalavya | the right thumb (1.123.35–37) | 1.123 | always | at the Rājasūya he brings sandals (2.49.8): show the hand |
 | Arjuna | **two great bow-scars on his forearms** (4.2.21) | since the school | always | they are the reason for the conch bangles. In all his looks from the end of the school on, unless a sleeve, bangles or armour cover them |
 | Drupada | half a kingdom (1.128.14–18) | 1.128 | until the war | thin and joyless after it (1.128.15) |

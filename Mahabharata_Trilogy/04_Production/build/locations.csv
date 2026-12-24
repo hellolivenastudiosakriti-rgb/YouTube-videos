@@ -86,8 +86,9 @@ LOC_BADARI,विशाला बदरी — नर-नारायण का 
 LOC_VISHAKHAYUPA,विशाखयूप का वन,P2,"the forest under the Yāmuna mountain: waterfalls, red and pale ridges with snow for an upper garment; boar, deer, birds; trees always in flower and fruit, cool as snow, thick with shade; rivers clear as beryl with geese and ducks; deodar woods like nets for the clouds; below them level dry ground",day; seasons; a hard light under the omens (3.176.40–45) (added 24 Dec)
 LOC_PYTHON_CAVE,अजगर की गुफा,P2,"a cave high in a hard mountain place, its mouth closed by a giant python's body",day; late day
 LOC_EKARNAVA,एक ही समुद्र; बरगद,P2,"the end of an age: one water to every horizon, no land, no sky-line, no waves breaking anywhere; in it one banyan of enormous size, and on a wide-spread branch a couch with heavenly covers. Inside the child: the whole earth with its kingdoms and towns, rivers, seas, a sky with sun and moon, forests, Himavat, the golden Meru","no day, no night; inside, full daylight (added 24 Dec)"
-LOC_ROADSIDE_CAMP,मार्ग का शिविर,P2,a Kaurava roadside camp with kuśa grass spread for a fast,night
-LOC_UNDERWORLD,पाताल (दानव),P2,a vast cavern of black stone lit by red fire,trance
+LOC_ROADSIDE_CAMP,मार्ग का शिविर,P2,"a camp on the road to Hāstinapura, at a fair level place with good grass and water: elephants, horses, chariots and men each in their lines; in the middle a gold couch that shines like fire; at night a spread of darbha grass on the bare earth",dusk; torches; one night with no fire near the grass; sunrise
+LOC_UNDERWORLD,पाताल / रसातल (दानव),P2,"Rasātala, under the earth: a vast cavern of black stone lit by one red ritual fire, hundreds of wide eyes at the edge of the light",trance; no day
+LOC_VAISHNAVA_YAJNA,वैष्णव यज्ञ की भूमि,P2,"the sacrifice ground outside Hāstinapura: black earth ploughed with a plough of gold, altars, tents for kings and brāhmaṇas, great heaps of food",day (added 24 Dec)
 LOC_YAKSHA_LAKE,यक्ष का सरोवर,P2,"a perfectly still lake in a deep forest, a dead tree with a crane, a dam of stones",day; eerie silence
 LOC_SHAMI_CREMATION,श्मशान का शमी वृक्ष,P2,a cremation ground outside the Matsya capital with a huge śamī tree where a corpse hangs,dusk; dawn pyre
 LOC_VIRATA_COURT,विराट की सभा,P2,"Virāṭa's court hall: painted timber pillars, a dice board, thrones",day

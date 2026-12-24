@@ -1,4 +1,4 @@
-# P2C07 · शांतिदूत — भाग २, अध्याय ७ (≈139:50 – 170:35) — COMPILED CLIP PROMPTS (auto-generated)
+# P2C07 · शांतिदूत — भाग २, अध्याय ७ (≈138:30 – 169:15) — COMPILED CLIP PROMPTS (auto-generated)
 
 Paste each block into Google Flow. Attach the listed reference sheets as Ingredients. Line text is for lip-shape only; final voice = ElevenLabs (see _vo.csv).
 

@@ -563,6 +563,17 @@ How to read a note:
   - The deer's dream: "a year and eight months we have been living off them" (3.244.12). "Eleven years passed" (3.245.1); the sleepless king.
 - **Cut:** Vyāsa's closing line from the Mudgala tale, 10 seconds (VA-28-03): "You will get your father's kingdom after the thirteenth year" (3.247.46).
 - **Not CE:** "against outsiders we are 105" (*1119, *1121, *1122); Citrasena tying Duryodhana with rope (*1114); Karṇa's world conquest (App. 24); Durvāsas and the one leaf (App. 25, App. 30).
+- **Notes from the screenplay (24 Dec):**
+  - Twenty scenes, 9:00, 48 spoken lines, 101 pādas checked. Speech 68%. Two scenes have no word at all (B19.6, B19.10).
+  - One picture holds it: honey and the precipice (3.225.21); Karṇa "on a mountain" (3.226.17); then who falls.
+  - The CE says the same verse first of Karṇa and then of Duryodhana, "he did not turn his back" (3.230.11; 3.231.2). Between the two, Karṇa has gone.
+  - The line everybody expects, "we are a hundred and five", is a star passage. The scene stands on "the duty of kinsmen does not perish" (3.232.2) and on one that is equal to three (3.232.12).
+  - Citrasena does not say "I am your friend" (*1129): Arjuna shoots at a breath with his eyes shut, and then knows the face (3.234.24–26).
+  - Śakuni gives the best advice of the film: "give them their father's kingdom" (3.239.8).
+  - Rasātala explains the thighs (3.240.6–7), and Duryodhana tells nobody (3.240.34); so he never warns Karṇa about the armour.
+  - The fast is handled with care: no method, four people who argue for life, a help-line card for streaming.
+  - Production: new `P2C04` S24–S43 (9:00) in place of the old S24–S29 (10:20); the old S30–S33 are S44–S47. `P2C04` ≈62:00 – 90:15. Part 2 is 193:30.
+- **Screenplay:** `../03_Screenplays/1B/B19_Ghosha_Yatra.md` (v1, 24 Dec).
 
 **B20 · Jayadratha (1:22–1:30)**
 - **QUIET@82:** the brothers hunt in four directions; Draupadī stays at the hermitage with Dhaumya (3.248).

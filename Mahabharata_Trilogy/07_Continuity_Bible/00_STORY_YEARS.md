@@ -216,8 +216,8 @@ What this file is for: one clock for the whole trilogy. Every age in the Cast & 
 | B16 | 3.160.1 | 3.172.24 | 47 | Arjuna comes down |
 | B17 | 3.173.1 | 3.178.50 | 47 to 52 | Four years on the mountain; the python |
 | B18 | 3.179.1 | 3.224.17 | 52 | Kṛṣṇa, Satyabhāmā, Mārkaṇḍeya |
-| B19 | 3.225.1 | 3.245.34 | 52 | The cattle march |
-| B20 | 3.246.1 | 3.256.30 | 52 to 53 | Jayadratha |
+| B19 | 3.225.1 | 3.247.47 | 52 | The cattle march (Mudgala, 3.246–3.247.43, is told by Vyāsa) |
+| B20 | 3.248.1 | 3.256.30 | 52 to 53 | Jayadratha |
 | B21 | 3.257.1 | 3.283.16 | 53 | Rāma and Sāvitrī, told |
 | B22 | 3.284.1 | 3.294.43 | 53 | Karṇa's armour |
 | B23 | 3.295.1 | 3.296.43 | 53 | The lake |

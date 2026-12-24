@@ -62,6 +62,7 @@ Where the CE is silent, the detail is [DESIGN]. It is still locked.
 | BHM_Q | 3.146.14 – 3.153.31 | 47 | ~46 | wild beard, long matted hair | black deerskin and bark; gold armlets (3.151.11), sword, gold-backed bow, Maya's mace | a cuirass | The one time in the forest the CE puts gold on him. The guards ask about exactly this: a muni's dress and weapons (3.151.12–15) |
 | BHM_U | 3.157.28 – 3.157.61 | 47 | ~46 | wild beard, long matted hair, a garland of gold on it (3.158.38) | black deerskin and bark; sword, gold-backed bow, quivers, Maya's mace; the conch when the shot names it | armlets (left with Vṛṣaparvan, 3.155.22), a cuirass | He arms himself after Draupadī's words (3.157.28) |
 | BHM_V | 3.157.62 – 3.159.35 | 47 | ~46 | as BHM_U | as BHM_U; the right upper arm pierced (3.157.62), from 3.158.10 tied with bark cloth [DESIGN]; from 3.159.25 the weapons lie on the ground | armlets, a cuirass | "wounded, yet no fear and no weakness" (3.158.39) |
+| BHM_Z | 3.232.21 – 3.235.25 ; 3.253.17 – 3.256.30 | 52 | ~51 | wild beard, long matted hair | uncuttable armour worked with river-gold (3.233.2) over bark and deerskin; quiver, great bow; the mace when a shot names it | armlets | As ARJ_Z |
 | BHM_F | 4.7.1 – 4.64.37 | 53 to 54 | 52–53 | hair tied up | very dark clothes; a ladle, a spatula and a bare black sword (4.7.1) | mace, gold, Maya's mace | Ballava the cook |
 | BHM_G | 4.65.1 – 5 ; 12 – 15 | 54 to 72 | 53–71 | beard, greying | red-and-gold silk, gold armlets | | |
 | BHM_H | 5.150 – 11 | 55 | ~54 | beard | bronze-scaled armour, Maya's mace, lion banner | | The war |
@@ -89,6 +90,7 @@ Where the CE is silent, the detail is [DESIGN]. It is still locked.
 | ARJ_M | 3.39.1 – 3.48.41 ; 3.163.9 – 3.165.12 | 42 to 47 | 40–45 | matted locks bright from bathing (3.39.24) | kuśa garment, staff, deerskin (3.39.21); Gāṇḍīva | the kirīṭa (Indra gives it at 3.165.13) | Same dress in Indra's city: the CE names no change |
 | ARJ_F | 3.161.17 – 3.173.22 | 47 | ~45 | groomed beard; **matted locks under the kirīṭa** (3.161.19; 3.162.10) | gold garland, new ornaments, heavenly garments (3.161.19; 3.171.4–6) | armour, any weapon in the look | He comes down in Indra's chariot; he tells his own tale in this dress (3.163–3.171) |
 | ARJ_Y | 3.165.13 – 3.170.62 ; 3.172.1 – 3.172.23 | 47 | ~45 | groomed beard; matted locks under the kirīṭa | **Indra's armour** (3.165.14; 3.172.5), Gāṇḍīva with the unwearing string, two quivers, the conch | the bark and deerskin of his tapas | In his tale after Indra arms him; and on the last morning, when he shows the weapons |
+| ARJ_Z | 3.232.21 – 3.235.25 ; 3.253.17 – 3.256.30 | 52 | ~50 | beard, matted locks tied up | uncuttable armour worked with river-gold (3.233.2) over bark and deerskin; two quivers, Gāṇḍīva | the kirīṭa; Indra's armour (ARJ_Y) | Against the gandharvas, and after Jayadratha. It is put on over the bark, never instead of it |
 | ARJ_G | 4.10.1 – 4.40.22 ; 4.63.1 – 4.64.37 | 53 to 54 | 51–52 | long hair spread loose (4.10.2), braid (4.2.22; 4.36.27); smooth face [DESIGN] | a woman's ornaments, big earrings, long gold-set conch bangles (4.10.1); two red garments when he runs (4.36.27) | weapons, kirīṭa, a claim that bangles "hide" the scars | Bṛhannaḍā |
 | ARJ_X | 4.40.23 – 4.62.11 | 54 | ~52 | smooth face; **white cloth tied over curly black hair (4.40.24)** | bright hand-guards (4.40.23), the two red garments girded tight, Gāṇḍīva, two quivers | bangles; the crown on his head [the CE calls him *kirīṭin* here, 4.49.2, as a name; read again at B39] | The battle in Virāṭa's plain |
 | ARJ_H | 5.150 – 11 | 55 | ~53 | short beard with first grey [DESIGN]; the kirīṭa over a white cloth | bronze-scaled armour, Gāṇḍīva, two quivers, Devadatta | bangles | The war |
@@ -112,6 +114,7 @@ The twins are two different faces with the same beauty (1.115.17). Never one fac
 | NAK_R | 2.68.1 – 2.72.36 ; 3.1.1 – 3.4.10 | 41 | ~38 | beard as in the hall; **every limb smeared with dust at the gate (2.71.5, 17)** | ruru deerskin, plain lower cloth | gold | So that no woman's heart is taken on the way (2.71.17) |
 | NAK_E | 3.5.1 – 3.91.24 ; 3.118.1 – 3.120.28 ; 3.146.1 – 4.5.31 | 41 to 53 | 38–50 | beard, hair tied up | bark and deerskin | gold |  |
 | NAK_P | 3.91.25 – 3.117.18 ; 3.120.29 – 3.145.43 | 43 to 47 | 40–44 | beard, hair tied up | bark and deerskin under a scale cuirass; sword, quiver, bow (3.91.26–28) | gold | As YUD_P |
+| NAK_Z | 3.232.21 – 3.235.25 ; 3.253.17 – 3.256.30 | 52 | ~49 | beard, hair tied up | uncuttable armour worked with river-gold (3.233.2) over bark and deerskin; quiver, bow, sword | gold ornaments | As ARJ_Z |
 | NAK_F | 4.11.1 – 4.64.37 | 53 to 54 | 50–51 | hair tied in a cloth [DESIGN] | horse-keeper's dress, whip [DESIGN] | sword | Granthika (4.3.2–3) |
 | NAK_G | 4.65.1 – 5 ; 12 – 15 | 54 to 72 | 51–69 | trimmed beard | blue-and-gold silk | | |
 | NAK_H | 5.150 – 11 | 55 | ~52 | beard | bronze armour, sword, shield, bow | | |
@@ -127,6 +130,7 @@ The twins are two different faces with the same beauty (1.115.17). Never one fac
 | SAH_R | 2.68.1 – 2.72.36 ; 3.1.1 – 3.4.10 | 41 | ~38 | beard as in the hall; **his FACE smeared at the gate (2.71.4, 16)** | ruru deerskin, plain lower cloth | gold | So that no one may know his face that day (2.71.16) |
 | SAH_E | 3.5.1 – 3.91.24 ; 3.118.1 – 3.120.28 ; 3.146.1 – 4.5.31 | 41 to 53 | 38–50 | tight knot, beard | bark and deerskin | gold |  |
 | SAH_P | 3.91.25 – 3.117.18 ; 3.120.29 – 3.145.43 | 43 to 47 | 40–44 | tight knot, beard | bark and deerskin under a scale cuirass; sword, quiver, bow (3.91.26–28) | gold | As YUD_P |
+| SAH_Z | 3.232.21 – 3.235.25 ; 3.253.17 – 3.256.30 | 52 | ~49 | tight knot, beard | uncuttable armour worked with river-gold (3.233.2) over bark and deerskin; quiver, bow, sword | gold ornaments | As ARJ_Z |
 | SAH_F | 4.9.1 – 4.64.37 | 53 to 54 | 50–51 | hair tied up | a cowherd's dress and speech (4.9.1); staff, rope [DESIGN] | sword | Tantipāla |
 | SAH_G | 4.65.1 – 5 ; 12 – 15 | 54 to 72 | 51–69 | close beard | white-and-ochre silk | | |
 | SAH_H | 5.150 – 11 | 55 | ~52 | close beard | bronze armour, sword, bow | | |
@@ -181,12 +185,16 @@ His armour is another clock. It is not metal and not worn: it is skin that gleam
 | DUR_C | 1.175.1 – 3.11.39 | 22 to 41 | 21–40 | thick moustache, short beard | jewelled diadem, crimson-and-black silk | | From 3.11.33–34 he is under Maitreya's curse on the thigh |
 | DUR_F | 2.43.6 – 2.43.36 ; 2.46.26 – 2.46.35 | 40 | ~39 | as DUR_C, wet hair | the clothes the king has given him (2.43.6), not his own | diadem, his red-and-black silk | He rides home in them. 2.46.26–35 = he remembers it |
 | DUR_D | 3.225.1 – 5 ; 15 | 52 to 54 | 51–53 | moustache with grey | jewelled diadem, black-and-gold silk; an ELEPHANT ornament on the armlet | a serpent badge | In the Virāṭa battle: golden armour (4.50.11). Arjuna's arrow cuts his crown (4.61.27) |
+| DUR_Z | 3.230.1 – 3.235.25 | 52 | ~51 | moustache with grey | a gold-washed cuirass over his black-and-gold silk, quiver, bow; from 3.231.6 dusty, the diadem crooked [DESIGN] | the golden armour of the Virāṭa battle | The lake. He goes home in it; at the camp he is DUR_D again |
+| DUR_K | 3.239.16 – 3.240.40 | 52 | ~51 | loose hair, no diadem | kuśa and bark (3.239.17) | any gold, any weapon | One night. The man who came to laugh at bark cloth wears it |
 | DUR_E | 6 – 11 ; 18 | 55 | ~54 | moustache with grey | bronze-scaled armour, iron mace, jewelled elephant banner with bells (7.80.26) | a serpent banner | |
 | DUH_A | 1.107.34 – 1.123.3 | 1 to 15 | 0–14 | | white cotton, mud | | |
 | DUH_B | 1.123.4 – 5 | 15 to 54 | 14–53 | beard from the svayaṃvara on [DESIGN] | red-and-black silk, gold, sword | | From 2.61.44 Bhīma has vowed to drink his blood |
 | DUH_O | 1.124.21 – 1.127.24 ; 1.128.3 – 1.128.6 | 18 to 19 | 17–18 |  | bronze-scaled cuirass over red silk |  | The arena |
+| DUH_Z | 3.230.4 – 3.235.25 | 52 | ~51 | beard | bronze-scaled cuirass over red-and-black silk, quiver, bow | | The lake |
 | DUH_C | 6 – 8 ; 15 ; 18 | 55 | ~54 | | bronze armour, sword, mace | | |
 | VIK_A | 1.107.34 – 8 | 22 to 55 · looks 28–40 | looks 28–40 (truly 21–54) | clean, boyish | white-and-saffron silk | | Karṇa calls him childish (2.61.30–32) |
+| VIK_Z | 3.230.4 – 3.231.10 | 52 · looks 28–40 | looks 28–40 (truly 51) | clean, boyish | bronze cuirass over white-and-saffron silk | | Karṇa escapes on his chariot (3.230.31) |
 | YUY_A | 1.107.36 – 1.123.78 | 14 to 15 | 13–14 | | plain cotton | | |
 | YUY_B | 5.150 – 17 | 55 to 91 | 54–90 | | bronze armour, spear; later an elder | | |
 | SHK_A | 1.103.9 – 1.103.17 | -2 | ~18 | clean-shaven | Gandhāra wool cloak, silver earrings | dice (none yet) | He brings his sister |
@@ -401,6 +409,7 @@ These people have one look, or two far apart. The window is what matters.
 | ARS_A | 3.155.89 – 3.160.2 ; 3.173.22 | — | ageless | |
 | MNM_A | 3.157.52 – 3.157.68 ; 3.158.51 – 3.158.54 | — | ageless | The second window is Kubera's flashback |
 | NRB_A | 3.186.82 – 3.187.48 | — | ageless | The child of the one ocean. Kṛṣṇa's half smile and Kṛṣṇa's voice [DESIGN]; the lips stay closed when he speaks |
+| KTY_A | 3.239.21 – 3.240.28 | — | ageless | Made for one errand: she goes, brings, takes back, bows, and is gone (3.240.28) |
 | AGT_A | 3.158.52 – 3.158.57 | — | ageless | Only as Kubera tells it; his own tales (3.94–3.103) are series S19 |
 | NAH_A | 3.178.33 – 3.178.45 ; 5 | — | ageless | King of heaven on the litter; the ornaments fall (3.178.38); freed, the same face with no ornament. His full story is Udyoga 5.11–5.17 |
 | JYD_A | 3.248 – 3.256.9 | 52 | ~50 |  |
@@ -485,9 +494,9 @@ The checker reads this table. Every row is a deliberate choice: a memory, a visi
 
 Only the looks in this list may have a weapon or armour inside their description. The checker stops everything else.
 
-- **The five brothers:** YUD_O, YUD_H, BHM_O, BHM_N, BHM_F, BHM_H, ARJ_O, ARJ_U, ARJ_N, ARJ_L, ARJ_Y, ARJ_X, ARJ_H, NAK_O, NAK_N, NAK_H, SAH_O, SAH_N, SAH_H, YUD_P, BHM_P, BHM_Q, BHM_U, BHM_V, NAK_P, SAH_P
+- **The five brothers:** YUD_O, YUD_H, BHM_O, BHM_N, BHM_F, BHM_H, ARJ_O, ARJ_U, ARJ_N, ARJ_L, ARJ_Y, ARJ_Z, ARJ_X, ARJ_H, NAK_O, NAK_N, NAK_H, SAH_O, SAH_N, SAH_H, YUD_P, BHM_P, BHM_Q, BHM_U, BHM_V, BHM_Z, NAK_P, NAK_Z, SAH_P, SAH_Z
 - **Karṇa (born armour, or ordinary armour after 3.294):** KRN_A, KRN_Y, KRN_B, KRN_F, KRN_C, KRN_E
-- **The Kauravas:** DUR_O, DUR_E, DUH_O, DUH_C, YUY_B, LKM_A, DSN_A
+- **The Kauravas:** DUR_O, DUR_Z, DUR_E, DUH_O, DUH_Z, DUH_C, VIK_Z, YUY_B, LKM_A, DSN_A
 - **The elders:** BHS_F, BHS_V, BHS_D, BHS_E, PAN_C, SMD_A, DRO_D, KRP_B, ASW_B, BHU_A
 - **Kṛṣṇa and the Vṛṣṇis:** KRS_F, KRS_C, SYK_A, KTV_A, ABH_A, SMB_B, PDY_A
 - **Kings and allies:** CKR_A, SLV_A, DRU_C, DHD_A, DHD_B, SKH_B, SHL_B, JYD_B, VRT_B, UTR_B, SNK_A, SSM_A, ULK_B, BGD_A, DKT_A, SBP_A, UTM_A, YDM_A, UPP_PRA, UPP_SUT, UPP_SKR, UPP_STN, UPP_SSN, EKL_A, BBV_A, IRV_A, JRH_A
