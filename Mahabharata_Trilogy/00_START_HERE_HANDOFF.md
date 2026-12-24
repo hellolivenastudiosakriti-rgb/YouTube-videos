@@ -425,7 +425,15 @@
    - Help-line card: 3.98.21, 3.100.13. 3.106.10 (bachche) sirf awaaz mein.
    - Kāleya (`X_KALEYA`) aur Hiraṇyapura ke Kālakeya (`X_KALAKEYA`) alag hain.
 
-**Ab ka kadam:** Film 1A aur 1B poori; S16 se S19 poore. Aage: S20 (Ṛśyaśṛṅga, VA-07-01..05), phir S21–S31. Uske baad A12–A36 ki OTT lines.
+128. **S20 likha gaya (24 Dec): नाव पर आश्रम, Ṛśyaśṛṅga** (`03_Screenplays/Series_1B/S20_Naav_Par_Ashram.md`, 3.110–3.113, 101 shlok, 29 scenes, 39:10).
+   - Sabse halka episode: comedy, jiske andar ek pita ka dil. 3.112 (18 shlok) ka varnan camera pita ke chehre par rakhta hai.
+   - Ṛśyaśṛṅga (RSG_A) **poore vayask, 24 saal ke**; CE ka *bāla* = "chhoti umar ka". Gale lagna sirf paani mein parchhaai.
+   - Lubhane wali Śāntā nahi, boodhi veśyā ki beti hai (3.110.8 ka sawaal, 3.111 ka jawab).
+   - Śāntā Lomapāda ki beti hai. Daśaratha wala putreṣṭi aur *0543, *0548, *0558 **CE nahi hain**.
+   - Aṅga desh aur Campā aage Karṇa ke hain (1.126.35–36; 12.5.7): do second ka recall, bina shabd. `LOC_CAMPA_GHAT` ka frame wahi rahe.
+   - Naav kahan bani, CE nahi batata; hamne van ke chhor par rakhi hai, Campā mein nahi (3.110.36, 3.111.1).
+
+**Ab ka kadam:** Film 1A aur 1B poori; S16 se S20 poore. Aage: S21 (Paraśurāma, VA-08-04..06), phir S22–S31. Uske baad A12–A36 ki OTT lines.
 
 **आपकी तरफ़ से अभी बाकी:**
 - CE की उलझनें (दोनों Story Design फ़ाइलों का सेक्शन 7)।
@@ -600,14 +608,14 @@ The full trailer scene list for both films is in the private file `past_decision
 | Scene spines, 716 cards, every verse covered | `01_Research/04_Scene_Spine_P01-04/` + `check_coverage.py` | Done |
 | Design registers: characters and ages, props/chariots/banners, sets, creatures, reusable kits, generated reuse lists | `05_Design_Registers_P01-04/` + `tools/build_registers.py` | Done |
 | Story Design Document 1A/1B: sequences, beat/drop maps, characters, mirrors, series tables, CE knots, not-shown lists | `06_Story_Design_P01-04/` + `tools/check_story.py` | Done |
-| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **1A done:** A01–A36 (0:00–3:15: the first half, then A17–A36). **Series 1A done:** S01–S15 and S00 (`03_Screenplays/Series_1A/`). **1B:** `03_Screenplays/1B/`, **B01–B42 done (complete)**. **Series 1B:** `03_Screenplays/Series_1B/`, S16–S19 done (24 Dec), S20–S31 to come |
+| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **1A done:** A01–A36 (0:00–3:15: the first half, then A17–A36). **Series 1A done:** S01–S15 and S00 (`03_Screenplays/Series_1A/`). **1B:** `03_Screenplays/1B/`, **B01–B42 done (complete)**. **Series 1B:** `03_Screenplays/Series_1B/`, S16–S20 done (24 Dec), S21–S31 to come |
 
 ### 5. Next step: the screenplay
 
 The Story Design Documents are done, and the Captain confirmed the lengths and the long Nala and Rāma mirrors (19 Dec 2026). A04 was written first as the tone sample; then A01, A02, A03, A05, A06, A07, A08, A09, A10, A11, A12, A13, A14, A15, A16, A17, A18, A19, A20, A21, A22, A23, A24 and A25. 1A is written from 0:00 to 2:13 (the INTERVAL, then A17–A18).
 
 1. **The tone is locked** (3.7): register B, and the one Sanskrit line is the vow.
-2. **1A and 1B are done (A01–A36, B01–B42).** Next: the series episodes S20–S31 (Story Design 1B; S16–S19 are done). One file per sequence, in the same shape as A01–A36:
+2. **1A and 1B are done (A01–A36, B01–B42).** Next: the series episodes S21–S31 (Story Design 1B; S16–S20 are done). One file per sequence, in the same shape as A01–A36:
    - the screenplay;
    - a table showing where each verse of its range is used;
    - the fact-check index of its spoken lines;

@@ -90,6 +90,14 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | BGR_A | CH_BHAGIRATHA | King Bhagīratha, "joy of the mind and eyes of all the world" (3.107.1) | ~25 | open face, great bow, white silk; people smile when he passes [DESIGN: dress] | S19 |
 | BGR_B | CH_BHAGIRATHA | At tapas, and walking before the river (3.107.13–3.108.17) | ageless after a thousand years, looks ~45 | burnt thin, matted hair, bark cloth, a small clay lamp in the hand; the smile is still there [DESIGN: the lamp] | S19 |
 | KPL_A | CH_KAPILA | Kapila, "whom they call Vāsudeva" (3.105.25–3.106.28) | ageless | seated, eyes closed, light like a flame without wind; tawny hair; in repose the film's Kṛṣṇa face for one moment [DESIGN, from 3.106.2 and 3.45.25] | S19 |
+| RSG_A | CH_RISHYASHRINGA | Ṛśyaśṛṅga in the forest (3.110.16–3.113.8; 3.113.22–24) | ~24, a grown man (the CE's *bāla* = young) | tall, thin, a face so open that nothing was ever hidden on it; one small velvet antelope's horn above the brow (3.110.17); matted hair, bark cloth, a grass girdle and a rosary (3.112.4–5); lifts the head first, then the ears listen, then he moves, like a deer [DESIGN] | S20 |
+| RSG_B | CH_RISHYASHRINGA | In Campā, "like the god Indra in heaven" (3.113.19) | ~25 | the same man in white cotton and garlands, a thin gold band on the horn, one lock always coming loose [DESIGN] | S20 |
+| VBK_A | CH_VIBHANDAKA | Vibhāṇḍaka, the Kāśyapa, his father (3.110.11–14; 3.111.19–3.113.22) | ageless, ~60 | lion-tawny eyes; hair on all his body to the tips of the nails (3.111.19); big, bent like an old tree, a staff [DESIGN]; under the anger a frightened, tender father | S20 |
+| LMP_A | CH_LOMAPADA | Lomapāda, king of the Aṅgas, friend of Daśaratha (3.110.19–3.113.20). Not Karṇa's line | ~45 | kind, soft-chinned, a man who puts things off; ochre silk, a plain gold band; after the drought dust on the crown, and an honest look [DESIGN] | S20 |
+| SHT_A | CH_SHANTA | Śāntā, his daughter, "firm in her vow" (3.110.5, 8; 3.113.11, 19–24) | ~21 | calm dark eyes, quick bright step "like lightning on its way" (3.113.19); pale green silk in Campā, bark cloth in the forest [DESIGN] | S20 |
+| VTS_A | CH_OLD_COURTESAN | The old woman who takes the task (3.110.33–3.111.5) | ~70 | white hair, straight back, undyed fine cotton, a stick she does not need; eyes that measure everything [DESIGN]. Unnamed in the CE | S20 |
+| RSY_A | CH_COURTESAN_DAUGHTER | Her daughter, "esteemed for her wit" (3.111.5–3.113.8) | ~24 | golden skin, long eyes (3.112.1–2); dressed as a brahmacārin, but the bark is silk and the matted hair is tied with gold cord (3.112.2, 6); a coloured cloth ball (3.111.15). Her body is never the subject of a shot. Unnamed in the CE | S20 |
+| ANM_A | CH_ANGA_SAGE | The best of the sages, who gives the king the advice (3.110.24–26) | ~65 | small, blunt, white cotton, dusty feet [DESIGN] | S20 |
 
 ## 3. New places
 
@@ -116,7 +124,7 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | LOC_HIMAVAT_TIRTHAS | Foothills and high tīrthas (3.82.1–52, 127–132) | a spring under an anthill and a plakṣa tree; terraces of greens; snow, blue ice, the sources of the Yamunā and the Sindhu; the Grandfather's lake; Gaurī's white peak | S18 |
 | LOC_GANGA_PLAIN_TIRTHAS | The great plain: Sarayū, Gomatī, Gaṇḍakī, Śālagrāma, Campā, Śṛṅgaverapura (3.82.58–112, 133–143; 3.83.62–64) | wide brown and silver rivers, mist, ferry ghāṭs, black round stones in one river bed [DESIGN] | S18 |
 | LOC_GAYA | Gayā (3.82.71–88) | one banyan that has become a wood; a rock hill with small hoof-prints full of dew; a singing mountain with one huge footprint | S18 |
-| LOC_KAUSHIKI | The Kauśikī valley (3.82.113–126, 133–140) | a green valley, a fast cold river, yellow campaka roofs, Viśvāmitra's rock with the hollow of his knees [DESIGN] | S18, S20 |
+| LOC_KAUSHIKI | The Kauśikī valley (3.82.113–126, 133–140; 3.110.1; 3.113.25) | a green valley, a fast cold river, yellow campaka roofs, Viśvāmitra's rock with the hollow of his knees [DESIGN] | S18, S20 |
 | LOC_SOUTH_COAST_TIRTHAS | From the mouth of the Gaṅgā to the southern cape (3.83.1–21) | red Lohitya water, the trembling line between river and sea, the Vaitaraṇī, Śrīparvata over its gorge, the Kāverī in mist, the last beach | S18 |
 | LOC_GOKARNA | Gokarṇa in the midst of the sea (3.83.22–25) | one black rock, one lamp, small boats, a night sea with lights under it [DESIGN] | S18 |
 | LOC_DANDAKA_TIRTHAS | Godāvarī, Veṇṇā, Payoṣṇī, the Daṇḍaka forest, Śūrpāraka (3.83.29–42) | monsoon green, huge trees, brown rivers, dripping leaf huts | S18 |
@@ -139,6 +147,12 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | LOC_KAILASA | Kailāsa, where Sagara and later Bhagīratha meet Śiva (3.104.9; 3.107.24) | blue ice, three seats in the snow [DESIGN] | S19 |
 | LOC_KAPILA_PATALA | Under the north-east of the sea, where Kapila sits (3.105.24–25) | grass, a soft light without a source, a horse grazing; later ash [DESIGN] | S19 |
 | LOC_BHAGIRATHA_HIMAVAT | The Himavat of Bhagīratha's tapas and of the descent (3.107.4–13; 3.108.3–12) | peaks coloured by minerals, clouds leaning on the wind, lakes with cranes, bark rubbed by the elephants of the quarters; in places gold, silver, black (3.107.5–12) | S19 |
+| LOC_VIBHANDAKA | The hermitage of Vibhāṇḍaka on the great lake by the Kauśikī (3.110.2, 12–18; 3.111.6–3.113.5; 3.113.22–25) | a leaf hut, a fire, jambū branches hanging into very wide still water, the far shore always in mist; sarja, aśoka and tilaka in flower (3.111.16); only two pairs of footprints [DESIGN] | S20 |
+| LOC_ANGA_FIELDS | The rice land of Aṅga (3.110.21, 27; 3.113.10) | earth cracked like potsherds; then the first rain; then green [DESIGN] | S20 |
+| LOC_CAMPA_COURT | Lomapāda's palace in Campā (3.110.20–35; 3.113.10–21) | pale stone, a wide inner court open to the sky, a balcony with a withered creeper; dust on the throne in the drought [DESIGN]. The CE names Campā in 3.113.15 | S20 |
+| LOC_NAVYASHRAMA | The hermitage on the boat (3.111.1–4; 3.113.8–9) | a broad white boat carrying a whole wood: made trees with real fruit, creepers, a leaf hut, a thread of smoke | S20 |
+| LOC_RAJASHRAMA | Rājāśrama, the made wood on land at Campā (3.113.9) | the same trees, carried ashore on men's shoulders [DESIGN] | S20 |
+| LOC_ANGA_ROAD | The road to Campā with its cattle stations (3.113.11–18) | cow-bells, wet ploughland, four stations, each greener than the last [DESIGN] | S20 |
 
 ## 4. New extras and creatures
 
@@ -179,6 +193,11 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | CR_GOAT_VATAPI | Vātāpi as a goat (*chāga*, 3.94.8) and as a ram (*meṣa*, 3.97.3): the eyes laugh | S19 |
 | CR_HORSE_VIVAJA | Vivāja and Suvāja, the two horses of Ilvala's golden chariot, "swift as thought" (3.97.13–15): pale gold, very calm [DESIGN] | S19 |
 | CR_HORSE_SAGARA | The horse of Sagara's sacrifice (3.105.9–3.106.31): white, a gold plate on the brow | S19 |
+| X_CAMPA_VESHYA | The chief courtesans of Campā and the young women on the boat (3.110.30–36; 3.113.8): proud, skilled, well dressed; they stand before the king as equals [DESIGN] | S20 |
+| X_ANGA_PEOPLE | The people of Aṅga (3.110.21, 27; 3.113.10): dust-coloured, then wet; among them always one small girl with her mouth open to the sky [DESIGN] | S20 |
+| X_ANGA_GOPA | The strong cowherds of Lomapāda's stations (3.113.12–17): the youngest always forgets his line [DESIGN]. Not the Kuru king's cowherds (X_GOPA) | S20 |
+| X_RISHYA_CHILD | The child of Ṛśyaśṛṅga and Śāntā (3.113.21): about 3, no horn [DESIGN] | S20 |
+| CR_RISHYA_DOE | The doe who is Ṛśyaśṛṅga's mother (3.110.14–16): very large wet eyes; she comes to the water's edge at dusk; old at the end [DESIGN] | S20 |
 
 ## 5. The episodes
 
@@ -190,5 +209,6 @@ Built from `src/` by `tools/build_series.py --series 1B`. The verse range is eve
 | S17 | पुण्यश्लोक | 3.50–3.77 | 160:15 |
 | S18 | कुरुक्षेत्र की धूल | 3.80.11–3.83.98 | 82:40 |
 | S19 | सूखा समुद्र | 3.94–3.108 | 94:15 |
+| S20 | नाव पर आश्रम | 3.110–3.113 | 39:10 |
 
-To come, in this order: S20 Ṛśyaśṛṅga; S21 Paraśurāma; S22 Cyavana; S23 Māndhātṛ, Somaka, the hawk and the dove; S24 Aṣṭāvakra; S25 Yavakrīta; S26 and S27 Mārkaṇḍeya; S28 Skanda; S29 Mudgala; S30 Rāma; S31 Sāvitrī. The card ranges are in `06_Story_Design_P01-04/STORY_DESIGN_1B_Vana_Virata.md`, section 6.
+To come, in this order: S21 Paraśurāma; S22 Cyavana; S23 Māndhātṛ, Somaka, the hawk and the dove; S24 Aṣṭāvakra; S25 Yavakrīta; S26 and S27 Mārkaṇḍeya; S28 Skanda; S29 Mudgala; S30 Rāma; S31 Sāvitrī. The card ranges are in `06_Story_Design_P01-04/STORY_DESIGN_1B_Vana_Virata.md`, section 6.

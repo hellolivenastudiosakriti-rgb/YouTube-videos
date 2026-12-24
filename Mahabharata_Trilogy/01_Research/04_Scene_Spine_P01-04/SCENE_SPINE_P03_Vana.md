@@ -634,6 +634,13 @@ The whole tale is `EXT`. In the theatrical film it is a mirror for Yudhiṣṭhi
 
 The whole tale is `EXT` (a cutaway at most in the film).
 
+**Series: `S20_Naav_Par_Ashram.md` (24 Dec, 39:10)** tells cards VA-07-01 to VA-07-05 whole, all 101 verses. Found while writing it:
+- Yudhiṣṭhira asks how **Śāntā** drew his mind (3.110.8); in the tale it is the old woman's **daughter** who lures him (3.111.5–17). Śāntā is given to him after the rain (3.113.11).
+- The visitor speaks of herself in the masculine (*āgato 'smi*, 3.111.7): she plays a fellow brahmacārin.
+- Śāntā is Lomapāda's own daughter (3.110.5; 3.113.11; 12.226.35). The sacrifice for Daśaratha's sons is not in the CE (3.258 does not name Ṛśyaśṛṅga).
+- 12.285.10–16: Janaka asks the question of 3.110.6 again, and Parāśara names Ṛśyaśṛṅga among those who came to their nature by tapas.
+- 3.91.8: the brāhmaṇas have already promised Yudhiṣṭhira the worlds of Lomapāda.
+
 **VA-07-01 · The boy with a horn** · `EXT` · CE 3.110.1–18
 - At the Kauśikī, Lomaśa shows Viśvāmitra's hermitage and that of Kāśyapa (Vibhāṇḍaka), whose son Ṛśyaśṛṅga made Indra rain in a drought; Lomapāda gave him his daughter Śāntā (3.110.1–5).
 - Vibhāṇḍaka, worn by long tapas at a great lake, sheds seed on seeing the apsaras Urvaśī. A thirsty doe drinks it with the water and conceives. The boy has a horn on his head, hence his name. He has never seen any human being except his father (3.110.11–18).
@@ -660,6 +667,7 @@ The whole tale is `EXT` (a cutaway at most in the film).
 - The king places him in the inner palace, and at once the god rains (3.113.10). Lomapāda gives him Śāntā, and lines the road with cattle and fields, herdsmen told to say "these are your son's; we are your slaves" (3.113.11–13).
 - Vibhāṇḍaka sets out for Campā to burn the king and his realm; honoured at every station, his anger fades; he sees his son "like Indra in heaven" and is pleased (3.113.14–20).
 - Lines (CE): "When a son is born to you, do all that pleases the king, then come back to the forest" (3.113.21). Śāntā serves him as Rohiṇī serves the Moon, Arundhatī Vasiṣṭha, Damayantī Nala, Indrasenā Mudgala (3.113.22–24). "Bathe here and go on" (3.113.25).
+- *Ugrakarman*, "of fierce deeds", is the boy's praise for the visitor (3.112.18) and the father's word for the rākṣasas (3.113.2).
 - ⚠ Not CE: the comparison with Sītā and "your Draupadī" (*0558).
 
 ---

@@ -225,6 +225,9 @@ One event, two tellings. **The first telling we film is the master.** The second
 | Indra hides in a lake | 3.99.15 (series S19.26) | 5.10.42–43; 5.14; 12.329.28 | two eyes above the water; then the lotus stalk; then Nahuṣa |
 | Sagara gives up Asamañjas | 3.106.10–16 (series S19.54) | 12.57.8–9 | the toy cart on the river; Bhīṣma tells it to Yudhiṣṭhira as the law of kings |
 | Bhagīratha and the Gaṅgā | 3.107–3.108 (series S19.61–66) | 12.29.56–62; 13.27.79 | the small lamp set on the water |
+| Rain comes with Ṛśyaśṛṅga | 3.113.10 (series S20.21) | 4.27.15 (film B31) | the first round drop on dust; where Yudhiṣṭhira lives "the rain falls rightly" |
+| Campā, the quiet bend | 3.113.9 (series S20.20) | 1.104.13–14 (P1C02S38); 3.293 (P2C05S17); 12.5.7 | the same reeds: a boat with a wood on it lands here, generations before a basket does |
+| Indrasenā and Mudgala | 3.113.24 (series S20.28) | 4.20.8 (film B29); series S29 | only a name and a star |
 
 ## 5. Before you shoot a return to an old place: the list
 
