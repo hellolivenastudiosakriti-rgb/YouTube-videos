@@ -449,7 +449,8 @@ These people have one look, or two far apart. The window is what matters.
 | UTR_B | 5.150 – 6 | 55 | ~18 | The war |
 | UTA_A | 4.10 – 5 | 53 to 54 | 14–15 | |
 | UTA_B | 7 – 14 | 55 | ~16 | |
-| SSM_A | 4.29 – 8 | 54 to 55 | 50–51 | |
+| SSM_A | 4.30 – 8 | 54 to 55 | 50–51 | armed; the same scar |
+| SSM_B | 4.24.1 – 4.29.28 | 54 | ~50 | the guest in the Kuru hall (4.24.8): hill-wool, silver torque, the scar |
 | SNK_A | 4.30 – 6 | 54 to 55 | 25–26 | |
 | BGD_B | 2.23.11 – 2.52.37 | — | old | |
 | BGD_A | 5 – 7 | — | ancient | |

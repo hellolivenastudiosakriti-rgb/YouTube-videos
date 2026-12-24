@@ -106,14 +106,14 @@
 | 2 | 16:58 | P2C05S30 EXT. THE LAKE — SUNSET: WHAT MAKES THE SUN SET | "धर्म उसे अस्त करता है": yeh jawab woh kise de rahe hain, unhe nahi pata. | P2C05S31 EXT. THE LAKE — DUSK TO MOONLIGHT: WHAT A MAN IS |
 | 3 | 25:50 | P2C05S40 EXT. THE RIVER ROAD; THE FIRST FIELDS — AFTERNOON: "CARRY HER" | Ek kandhe par Gāṇḍīva, baahon mein Draupadī. Shaam tak dono neeche rakhne honge. | P2C05S41 EXT. THE ŚAMĪ BY THE CREMATION GROUND — LATE LIGHT: WITH FACES |
 
-## P2C06 · कीचक और बृहन्नडा (37:30) — 4 breaks
+## P2C06 · कीचक और बृहन्नडा (40:30) — 4 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
 | 1 | 7:36 | P2C06S09 INT. THE GREAT KITCHEN — NIGHT: "WHOSE HUSBAND IS YUDHIṢṬHIRA" | Ek rasoi mein woh us rasoi ki baat karti hai jahan ek lakh daasiyan mehmaanon ko khilaati thin. | P2C06S10 INT. THE GREAT KITCHEN; WHAT SHE HAS SEEN — NIGHT: WHAT THE QUEEN SAID |
-| 2 | 14:48 | P2C06S17 INT. THE DANCE HALL — MIDNIGHT: THE TORCHES | "आओ, पांचाली, इसे देखो।" | P2C06S18 INT./EXT. THE DANCE HALL; THE KING'S HALL; THE NIGHT STREET: FIVE NAMES |
-| 3 | 21:45 | P2C06S24 INT. HAREM — "SĀRATHI HO TO…" | "Kaurav sochenge — kahin yeh saakshaat Arjuna to nahi!" — aur jo sach mein Arjuna hai, woh kavach ulta pehen kar ladkiyon ko hansa raha hai. | P2C06S25 EXT. NORTHERN PLAIN — THE RUNAWAY PRINCE |
-| 4 | 31:15 | P2C06S28 EXT. NORTHERN PLAIN — ONE CHARIOT AGAINST ALL — ELEVATION #5 | Sabha ka hisaab — Karṇa se, isi maidan mein. | P2C06S29 EXT. NORTHERN PLAIN — SAMMOHANA AND THE DOLLS' CLOTHS |
+| 2 | 15:50 | P2C06S18 INT./EXT. THE DANCE HALL; THE KING'S HALL; THE NIGHT STREET: FIVE NAMES | Raja anumati de dete hain. Aur woh paanch naam pukaarti hain jo koi nahi jaanta. | P2C06S19 INT./EXT. THE KITCHEN; THE RAMPART; THE CREMATION GROUND — BEFORE DAWN: THE TREE |
+| 3 | 24:45 | P2C06S27 INT. HAREM — "SĀRATHI HO TO…" | "Kaurav sochenge — kahin yeh saakshaat Arjuna to nahi!" — aur jo sach mein Arjuna hai, woh kavach ulta pehen kar ladkiyon ko hansa raha hai. | P2C06S28 EXT. NORTHERN PLAIN — THE RUNAWAY PRINCE |
+| 4 | 30:45 | P2C06S30 EXT. THE KURU CAMP — BHĪṢMA COUNTS | "Terah varsh poore nahi hue!" — "Ho chuke. Paanch maas aur baarah raatein upar." Phir do baan guru ke charnon mein aa girte hain. | P2C06S31 EXT. NORTHERN PLAIN — ONE CHARIOT AGAINST ALL — ELEVATION #5 |
 
 ## P2C07 · शांतिदूत (30:45) — 3 breaks
 

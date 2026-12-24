@@ -1673,3 +1673,29 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 - `LOC_VIRATA_COURT`: the morning after
 - `LOC_VIRATA_PALACE`: the day and night of the dance hall
 - `LOC_VIRATA_PALACE`: the morning after the pyre
+
+## B31 · The Kuru council · year 54
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_C | Bhishma · Pitāmaha (court) | looks 85–90 (truly 111–151) |
+| KRN_D | Karna · Vaikartana (after the cutting) | ~58 |
+| DRP_E | Draupadi · Sairandhrī | ~50 |
+| YUD_F | Yudhishthira · Kaṅka | ~54 |
+| BHM_F | Bhima · Ballava (cook) | ~53 |
+| SAH_F | Sahadeva · Tantipāla (cowherd) | ~51 |
+| DUR_D | Duryodhana · Rājā (forest years, Udyoga) | ~53 |
+| DRO_C | Drona · Ācārya | ~84 |
+| DUH_B | Duhshasana · Yuvā / Sabhā | ~53 |
+| KRP_A | Kripa · Ācārya | looks 60 (truly 57–96) |
+| VRT_A | Virata · Rājā | ~71 |
+| SSM_B | Susharman · Guest in the Kuru hall | ~50 |
+| IDS_A | Indrasena · — | ~42 |
+
+**Places:**
+- `LOC_HASTINAPURA_COURT`: the thirteen years
+- `LOC_HASTINAPURA_COURT`: the council of the last weeks
+- `LOC_HASTINAPURA_ROAD`: roads of three generations
+- `LOC_VIRATA_COURT`: the quiet days
+- `LOC_VIRATA_PALACE`: the last dot
+- `LOC_VIRATA_PLAINS`: the land without fear

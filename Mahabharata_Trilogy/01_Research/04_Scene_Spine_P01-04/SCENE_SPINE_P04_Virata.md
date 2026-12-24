@@ -438,26 +438,43 @@ VI-04-06 · Title · TAG · CE ref
 
 **VI-05-01 · "Killed by gandharvas"** · `MENTION` · CE 4.24.1–4
 - Everyone talks of Kīcaka killed with his brothers: "a smiter of men and a violator of wives — killed by gandharvas".
+- Lines (CE), exact: people everywhere: "He was a smiter of men, one who touched other men's wives, a man of evil mind. That sinner, that wicked man has been killed by gandharvas" (4.24.3).
+- ⚠ *vallabho rājñaḥ* (4.24.2) is "the king's favourite", not the cook Vallava (Ganguli).
+- Film: B31.1. Ganguli: Section XXV.
 
 **VI-05-02 · The spies return** · `MAIN` · CE 4.24.5–21
 - The spies find Duryodhana in his hall with Droṇa, Karṇa, Kṛpa, Bhīṣma, his brothers and the Trigartas (4.24.7–8).
 - Lines (CE): spies: "We searched forests, mountains, countries and cities; they have vanished (4.24.9–13). The sūtas reached Dvāravatī without the Pārthas (4.24.14–16). And good news: Kīcaka, the Matsya's sūta, who crushed the Trigartas, lies killed by gandharvas at night, unseen, with his brothers" (4.24.19–20).
+- Lines (CE), exact: a spy: "We made the utmost effort… we looked for their footprints" (4.24.9, 11); "The charioteers reached Dvāravatī, without the Pārthas" (4.24.15); "They are lost in every way. Homage to you" (4.24.16).
+- ⚠ Echo: the trick of 4.4.3–5 has worked. The spies do not mention any woman (*0506–*0507 are star passages).
+- Film: B31.1. Ganguli: Section XXV.
 
 **VI-05-03 · "Little of the time is left"** · `MAIN` · CE 4.25
 - Lines (CE): Duryodhana: "Little of the time is left of their hidden life in this thirteenth year (4.25.2–3). If they get through it they will be like rutting elephants (4.25.4–5). If they are recognised before the time, they must go back to the forest (4.25.6)."
 - Lines (CE): Karṇa: send sharper spies, disguised, to assemblies, ascetics, tīrthas, mines, villages, hermitages and caves (4.25.8–12). Duḥśāsana: "They have gone across the sea, or been eaten by beasts… be easy in mind" (4.25.13–17).
 - ⚠ Not CE: Duryodhana secretly seeing through it (*0511); his deduction that only Bhīma could kill Kīcaka, so the sairandhrī is Draupadī (App. 27–28).
+- Lines (CE), exact: Duryodhana: "for just so long" (*tāvad eva*, 4.25.6): the stake of 2.67.10.
+- Film: B31.2. Ganguli: Section XXVI.
 
 **VI-05-04 · Droṇa: "Such men do not perish"** · `MAIN` (short) · CE 4.26
 - Lines (CE): Droṇa: "Such men do not perish — brave, wise, self-controlled, devoted to Dharmarāja. They wait carefully for their time to rise (4.26.1–6). Yudhiṣṭhira could take away the very eyes of anyone who looks" (4.26.8–10).
+- Lines (CE), exact: Droṇa: "Such men do not perish, nor are they defeated… They are waiting with care for the rising of their time" (4.26.1, 6).
+- ⚠ Echo: *pratīkṣ-* and *udaya*: Draupadī in 4.19.3, 7. Droṇa too ends with "let us search again" (4.26.10).
+- Film: B31.2. Ganguli: Section XXVII.
 
 **VI-05-05 · Bhīṣma: the signs of Yudhiṣṭhira's land** · `MAIN` · CE 4.27
 - Lines (CE): Bhīṣma: "Where King Yudhiṣṭhira is, the people will be without envy or spite; the rain-god will rain well; the earth full of crops; cows plentiful and easy to milk; speech auspicious… (4.27.12–25). In him are truth, steadiness, generosity, patience, modesty, compassion and straightness (4.27.26). So his dwelling is hidden" (4.27.27–28).
 - ⚠ Not CE: "Kurus and Pāṇḍavas are equal to me… where dharma is, there is victory" (*0532). In the CE Bhīṣma never names Virāṭa.
 - Film: a strong Bhīṣma beat — he describes the Matsya land without naming it.
+- Lines (CE), exact: Bhīṣma: "I do not think of this as these other people do" (4.27.12); "Fear will not enter there, where King Yudhiṣṭhira is" (4.27.17); "Even the twice-born cannot see who that righteous man is; how then should ordinary people?" (4.27.25).
+- ⚠ Echo: *yatra rājā yudhiṣṭhiraḥ* six times here (4.27.12, 17, 19, 20, 23, 24); before that in the Virāṭa Parva only in 4.15.6, when Draupadī runs to the hall.
+- ⚠ Echo: crops and cows (4.27.15, 18) are what Suśarman and Duryodhana want to seize (4.29.8, 10, 24, 26). Nobody in the CE says so.
+- Film: B31.3. Ganguli: Section XXVIII.
 
 **VI-05-06 · Kṛpa: "Know your own strength"** · `MAIN` (short) · CE 4.28
 - Lines (CE): Kṛpa: "An enemy must not be despised, much less the Pāṇḍavas (4.28.4–6). Arrange army, treasury and policy; know the strength of all allies; win them by conciliation, division, gifts and force" (4.28.7–14).
+- Lines (CE), exact: Kṛpa: "Even an ordinary enemy is not to be despised by one who wishes to thrive; how much less the Pāṇḍavas, skilled in battle with every weapon" (4.28.4).
+- Film: B31.3. Ganguli: Section XXIX.
 
 **VI-05-07 · Suśarman's proposal; the two-wave plan** · `MAIN` · CE 4.29
 - Lines (CE): Suśarman of Trigarta: "I have been oppressed again and again by the Matsyas and the Sālveyas, and by Kīcaka (4.29.1–3). With Kīcaka dead, Virāṭa is without support (4.29.4–6); let us take his cattle" (4.29.7–13).
@@ -466,6 +483,9 @@ VI-04-06 · Title · TAG · CE ref
 - Suśarman goes south-east and seizes the cattle on the seventh; the Kauravas seize thousands of herds on the eighth (4.29.27–28).
 - ⚠ Not CE: the plan "if the Pāṇḍavas are there they'll be exposed" (*0549, App. 27–28); "because of Duryodhana, Bhīṣma went on the raid" (*0550).
 - Film: the CE word is "the hot fortnight" (gharmapakṣa), not "the dark fortnight".
+- Lines (CE), exact: Suśarman: "Now that he is killed, Virāṭa will be without pride, without support, without spirit" (4.29.6). Narration (CE): "Suśarman seized the cows on the seventh of the hot fortnight; and the next day, on the eighth, all the Kauravas together seized the herds by thousands" (4.29.27–28).
+- ⚠ Karṇa and Duryodhana both say "after consulting the elders" (4.29.16–17, 21); the CE gives no answer from them.
+- Film: B31.4. Ganguli: Section XXX.
 
 **VI-05-08 · "These men surely fight"** · `MAIN` · CE 4.30
 - Their pledged time "passed fully"; "at the end of the thirteenth year" Suśarman seizes the cattle (4.30.1–3).

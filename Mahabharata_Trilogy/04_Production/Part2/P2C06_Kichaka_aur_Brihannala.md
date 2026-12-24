@@ -1,4 +1,4 @@
-# P2C06 · कीचक और बृहन्नडा — भाग २, अध्याय ६ (≈124:00 – 161:30)
+# P2C06 · कीचक और बृहन्नडा — भाग २, अध्याय ६ (≈124:00 – 164:30)
 **Logline:** Ek senapati raja ke saamne rani ki dasi ko laat maarta hai — aur ek rasoiya andhere mein use woh "sparsh" deta hai jo usne pehle kabhi nahi chhua. Phir Kuru sena Matsya ki gaayein lootne aati hai, aur ek kinnar-vesh nritya-shikshak rath ki rassi pakad kar Gāṇḍīva uthata hai.
 **Chapter hook (end):** Virāṭa ke sinhasanon par shwet vastron mein paanch purush — "ye to Indra ke aasan ke yogya hain."
 > **CE note:** Bṛhannaḍā ka vesh Arjuna ka apna chuna hua chhal hai — "main ṣaṇḍhaka hoon" ki pratigya, kyunki pratyancha ke ghaav chhupaaye nahi chhupte (4.2.21–22). **Urvaśī ka shaap CE mein nahi** — woh Āraṇyaka App. I No. 6 (03_006_0135, 0147) hai.
@@ -591,27 +591,129 @@
 
 ---
 
-## P2C06S22 · INT. HASTINAPURA — THE SPIES RETURN · ⏱ 1:00
-- **LOC:** LOC_HASTINAPURA_COURT (day)
-- **CAST:** DUR_D, KRN_D, SHK_B, BHS_C, SSM_A, X_COURTIER
-- **CE:** 4.24–4.29 (no trace, not even at Dvārakā 4.24.13–16; Kīcaka slain by invisible gandharvas 4.24.18–20; Duryodhana's clock 4.25.3–6; Suśarman's plan 4.29.2–11; the two-pronged raid 4.29.25–28)
-- **HOOK:** Duryodhana ke paas bas kuch hi din bache hain — aur Matsya ka sabse bada yoddha raaton-raat mar gaya hai.
+## P2C06S22 · EXT./INT. THE ROYAL ROAD; HĀSTINAPURA, THE HALL — DAY: "LOST IN EVERY WAY" · ⏱ 0:52
+- **LOC:** LOC_HASTINAPURA_ROAD (day, dust); LOC_HASTINAPURA_COURT (day; a map of sand on the floor); the finished shot of `P2C05S39` (R1, no new set)
+- **CAST:** X_CITIZEN, X_SPY, DUR_D, KRN_D, DUH_B, BHS_C, DRO_C, KRP_A, SSM_B, X_SAMSHAPTAKA, X_COURTIER, IDS_A, X_SERVANT
+- **CE:** 4.24.1–21 (people marvel 4.24.1–2; "one who touched other men's wives" 4.24.3; the spies come back 4.24.5–6; who sits in the hall 4.24.7–8; footprints 4.24.11; the charioteers reached Dvāravatī without the Pārthas 4.24.14–15; "lost in every way" 4.24.16; the good news 4.24.18–20; "command what comes next" 4.24.21. NOT CE: a woman in the spies' story *0506–*0507; Duryodhana on a golden seat *0498; App. I No. 27)
+- **HOOK:** Jasoos khaali haath laute hain, aur unki "achchhi khabar" hi asli suraag hai. Koi nahi pakadta.
 - **MUSIC:** MUS_P2C06_F
+- **AMB:** SFX_AMB_CITY; in the hall SFX_AMB_COURT
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | X_COURTIER, DUR_D | MS — dusty spies report | — | L01 | — |
-| 02 | 8×2 | F2V | DUR_D | MCU | — | L02 | — |
-| 03 | 8 | ING | SSM_A, DUR_D, KRN_D | MS | the plan | L03 | — |
+| 01 | 8 | F2V | X_CITIZEN | a dusty road; the sentence goes from mouth to mouth: a carter begins it, a salt-seller goes on, a woman at a well ends it; four different faces, one sentence | (4.24.1–4) | L01 | cart wheels |
+| 02 | 4 | ING | X_SPY, DUR_D, KRN_D, DUH_B, BHS_C, DRO_C, KRP_A, SSM_B, X_SAMSHAPTAKA, X_COURTIER | the great hall; an ascetic, a salt-seller, a bangle-man walk in side by side, and kneel as soldiers do; on the floor before them all of Bhārata in coloured sand, with clay seals [DESIGN]; nobody sits on the lion-footed seat; Duryodhana is below it, in the middle | (4.24.5–8) | — | bare feet; SFX_AMB_COURT dies |
+| 03 | 5×2 | F2V | X_SPY | he shows the sole of a sandal, worn through; second half: over the sand map, small white pebbles everywhere, wherever they have looked | (4.24.9–13) | L02 | — |
+| 04 | 6 | F2V | X_SPY | with a finger he follows a thin line in the sand, all the way to the western sea | (4.24.14–15) | L03 | — |
+| 05 | 2 | INS | IDS_A, X_SERVANT | the finished shot `P2C05S39-05` (R1): royal chariots run out into gold dust, with nobody in them | (4.4.3) | — | SFX_CHARIOT_ROLL, far |
+| 06 | 4 | F2V | X_SPY, DUR_D | he bows down to the floor; he is glad to be able to say it | (4.24.16–17) | L04 | — |
+| 07 | 7×2 | F2V | X_SPY, X_SAMSHAPTAKA | with a small smile: he has kept the best for the end; second half: along the row of the Trigartas, faces lift one after another | (4.24.18–20) | L05 | — |
+| 08 | 4 | F2V | SSM_B | the last in the row: a man in dark hill-wool, an old scar; slowly he sits up straight | (4.24.21) | — | MUS_P2C06_F, one low stroke |
 
 **DIALOGUE**
-- L01 · X_COURTIER · VOX_U40 · [low] बहुत खोजा, राजन् — पर्वतों पर, नगरों में, द्वारका तक। पांडवों का कोई पता नहीं। …पर एक शुभ समाचार है — जिस सूत कीचक ने त्रिगर्तों को कुचला था, उसे रात में अदृश्य गंधर्वों ने मार डाला, भाइयों समेत। {CE 4.24.13–20}
-- L02 · DUR_D · VOX_10 · [tight] तेरहवें वर्ष का बहुत थोड़ा बचा है। ये दिन भी बीत गए, तो वे मदमत्त हाथियों जैसे, विषैले साँपों जैसे लौटेंगे। उससे पहले ढूँढो — पहचाने गए, तो फिर वन! {CE 4.25.3–6}
-- L03 · SSM_A · VOX_U25 · [grim] कीचक ने हमें बार-बार कुचला था। अब वह नहीं रहा — विराट निराश्रय है। मैं पहले जाकर उसकी गायें घेरता हूँ; अगले दिन आप उत्तर से। {CE 4.29.2–11, 4.29.27–28}
+- L01 · X_CITIZEN · VOX_CROWD · [many voices, one sentence, passed on; horror and pleasure] वह लोगों को मारने वाला, पराई स्त्रियों को छूने वाला दुर्बुद्धि था। उस पापी, दुष्ट पुरुष को गंधर्वों ने मार डाला! {CE 4.24.3}
+- L02 · X_SPY · VOX_U96 · [a tired, exact report] पांडवों को खोजने में हमने पूरा जतन किया, राजन्।… जगह-जगह उनके पैरों के निशान ढूँढते रहे; पर नहीं जानते, वे पार्थ किस राह गए। {CE 4.24.9, 11}
+- L03 · X_SPY · VOX_U96 · [flat; the trail that ended] कुछ समय हम उनके सारथियों के पीछे चले।… सारथी द्वारवती पहुँच गए, पार्थों के बिना। {CE 4.24.14cd, 15cd}
+- L04 · X_SPY · VOX_U96 · [relieved, bowing] वे हर तरह से मिट गए हैं। आपको नमस्कार, भरतश्रेष्ठ। {CE 4.24.16cd}
+- L05 · X_SPY · VOX_U96 · [proud of it; softly at the end] और हमारी यह प्रिय, मंगल बात भी सुनिए। जिसने बड़े बल से त्रिगर्तों को कुचला था, मत्स्यराज का वह सूत कीचक मारा पड़ा है: रात में, अदृश्य गंधर्वों के हाथों, अपने भाइयों समेत। {CE 4.24.18cd, 19, 20}
 
 ---
 
-## P2C06S23 · EXT. SOUTHERN FIELDS — VIRĀṬA FREED · ⏱ 1:15
+## P2C06S23 · INT. HĀSTINAPURA, THE HALL — DAY: LITTLE OF THE TIME · ⏱ 1:04
+- **LOC:** LOC_HASTINAPURA_COURT (day; the sand map; a water-clock beside the steps)
+- **CAST:** DUR_D, KRN_D, DUH_B, DRO_C, BHS_C, KRP_A
+- **CE:** 4.25.1–17; 4.26.1–10 (long lost in himself 4.25.1; "the course of things is hard to know" 4.25.2; "little of the time is left" 4.25.3; elephants, snakes 4.25.4–5; "if they are recognised before the time" 4.25.6; Karṇa: more cunning men 4.25.8–12; Duḥśāsana: the ocean, the beasts 4.25.13–17; Droṇa: "such men do not perish" 4.26.1; brothers who follow a brother 4.26.2–5; "the rising of their time" 4.26.6; the eyes 4.26.9; "let us search again" 4.26.10. NOT CE: Duryodhana hides what he knows *0511; "kings see by their spies" *0522)
+- **HOOK:** Ek taambe ka katora doobta hai. Duryodhana waqt gin raha hai.
+- **MUSIC:** MUS_P2C06_F
+- **AMB:** SFX_WATER_CLOCK
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 5 | INS | DUR_D | [DESIGN] macro: a copper bowl with a pin-hole, floating in a basin; the water inside it climbs; upside down in the water, Duryodhana's face, far away in himself; the bowl goes under | (4.25.1) | — | SFX_WATER_CLOCK: the drip, the gulp, one stroke of a gong |
+| 02 | 7 | F2V | DUR_D | half to himself; a servant's hand empties the bowl and sets it on the water again | (4.25.2–3) | L01 | the drip begins again |
+| 03 | 6×2 | F2V | DUR_D | he sees them; second half: the whole hall sees that he sees them | (4.25.4–5) | L02 | — |
+| 04 | 6 | F2V | DUR_D, KRN_D | a way out; he turns with it to his friend | (4.25.6–7) | L03 | — |
+| 05 | 6 | F2V | KRN_D | bare ears, bare chest; quick, practical, not unkind to the tired men on the floor | (4.25.8–12) | L04 | — |
+| 06 | 6×2 | F2V | DUH_B | he drops a white pebble into the painted sea; second half: he laughs, and looks round for others who laugh | (4.25.13–17) | L05 | a pebble in sand |
+| 07 | 3 | F2V | DRO_C, BHS_C, KRP_A | three old men in white; the one in the middle has got up | (4.26.1) | — | the laugh dies |
+| 08 | 5×2 | F2V | DRO_C | a teacher, about his pupils; second half: quite softly, the words she used in the kitchen | (4.26.1–6) | L06 | — |
+| 09 | 3 | F2V | DUR_D, DRO_C | a look between them, and Duryodhana is the first who looks away | (4.26.7–10) | — | the drip |
+
+**DIALOGUE**
+- L01 · DUR_D · VOX_10 · [low, to himself] उनके अज्ञातवास के इस तेरहवें बरस का थोड़ा ही समय बचा है, ज़्यादातर तो बीत चुका। {CE 4.25.3}
+- L02 · DUR_D · VOX_10 · [he is not acting; he can see them] इस बरस का बचा हिस्सा भी पांडवों ने काट लिया, तो … वे मद बहाते गजराजों जैसे, विषैले साँपों जैसे, क्रोध में भरे, निश्चय ही कौरवों के लिए दुख बन जाएँगे। {CE 4.25.4ab, 5}
+- L03 · DUR_D · VOX_10 · [quick; a way out] समय से पहले पहचाने गए, तो क्रोध जीतकर फिर उतने ही समय वन में जाएँगे। {CE 4.25.6}
+- L04 · KRN_D · VOX_09 · [a commander, clear and dry] भारत, तुरंत दूसरे लोग जाएँ: ज़्यादा धूर्त, निपुण, छिपकर रहने वाले, काम साधने वाले। {CE 4.25.8}
+- L05 · DUH_B · VOX_16 · [coarse, laughing; he wants the hall to laugh] या तो वे बहुत गहरे छिपे हैं, या समुद्र के पार चले गए; या महावन में अपने को शूर मानने वाले उन लोगों को हिंसक पशु खा गए। {CE 4.25.15cd, 16ab}
+- L06 · DRO_C · VOX_14 · [dry as steel; the last sentence almost tender] ऐसे लोग न नष्ट होते हैं, न हारते हैं।… वे जतन से अपने समय के उदय की प्रतीक्षा कर रहे हैं। {CE 4.26.1cd, 6ab}
+
+---
+
+## P2C06S24 · INT./EXT. HĀSTINAPURA, THE HALL; THE LAND OF MATSYA — DAY: WHERE KING YUDHIṢṬHIRA IS · ⏱ 1:00
+- **LOC:** LOC_HASTINAPURA_COURT (day); LOC_VIRATA_PLAINS (villages, fields, pastures; rain, then sun); LOC_VIRATA_COURT (the hall door, day); the finished shot of `P2C06S04` (R1, no new set)
+- **CAST:** BHS_C, KRP_A, DRO_C, DUR_D, KRN_D, DUH_B, X_CITIZEN, X_GOPA, CR_COW, SAH_F, YUD_F, X_BRAHMIN, DRP_E, VRT_A, BHM_F, X_MATSYA_COURT
+- **CE:** 4.27.1–28; 4.28.1–14 (after Droṇa, Bhīṣma 4.27.1–3; "not from malice" 4.27.9; "I do not think as these others do" 4.27.12; no envy, no spite 4.27.13; chants, sacrifices 4.27.14; rain, crops 4.27.15; the wind; "fear will not enter there" 4.27.17; cows 4.27.18; food, drink, garlands, a contented people 4.27.16, 19–24; "even the twice-born cannot see who he is" 4.27.25; truth, steadiness, giving 4.27.26; hidden 4.27.27; Kṛpa: "even an ordinary enemy" 4.28.4; the Pāṇḍavas will rise; army, treasury, policy 4.28.5–14. NOT CE: "Kurus and Pāṇḍavas are equal to me… where dharma is, there is victory" *0532; no thieves, no prisons *0535–*0541)
+- **HOOK:** Bhīṣma ek desh ka varnan karte hain jo unhone dekha nahi. Hum use dekh rahe hain.
+- **MUSIC:** MUS_P2C06_P (it stops for shot 05, and goes on)
+- **AMB:** SFX_AMB_COURT, hushed; in Matsya SFX_AMB_PASTURE
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | F2V | BHS_C | he has not moved; only the hall has: every head has turned to him | (4.27.1–11) | — | the drip, very clear |
+| 02 | 8 | F2V | BHS_C, DUR_D, KRN_D, DUH_B | without raising his voice; on the last words his eyes go to the high east windows | (4.27.12) | L01 | MUS_P2C06_P |
+| 03 | 8 | F2V | X_CITIZEN | [BRIDGE] a village lane in Matsya, morning: at a well one woman lifts the pot on to another's head; two men weigh grain, and one of them puts a handful back on the other's side | (4.27.13–14) | L02 | a rope, water, somebody laughs |
+| 04 | 7 | ING | X_CITIZEN | [BRIDGE] very wide: a blue-black cloud walks over a plain of ripe grain, and the rain comes down exactly on it; children run out into it | (4.27.15) | L03 | rain; SFX_AMB_PASTURE |
+| 05 | 4 | INS | VRT_A, YUD_F, BHM_F, X_MATSYA_COURT, DRP_E | the finished shot `P2C06S04-05` (R1): the hall, dice, a cook with a dish; the east door full of sun, and in it a running figure | (4.27.17) | L04 | no sound at all |
+| 06 | 5 | ING | SAH_F, X_GOPA, CR_COW | [BRIDGE] a herd that goes over the edge of the world; a tall cowherd in red, his forehead against a white cow's side; milk into a brass pot | (4.27.18) | L05 | milk on brass; bells; MUS_P2C06_P again |
+| 07 | 5 | ING | X_CITIZEN, X_BRAHMIN | [BRIDGE] garlands, a fire with ghee, a leaf-plate pushed over to a stranger; a whole street eating together | (4.27.16, 19–24) | — | a hum of chanting, without words |
+| 08 | 6 | F2V | YUD_F, X_BRAHMIN | [BRIDGE] the door of Virāṭa's hall: a brāhmaṇa from the road joins his palms to a man with dice under his arm, and walks on; the man looks after him, and smiles a little | (4.27.25) | L06 | — |
+| 09 | 5×2 | F2V | KRP_A, BHS_C, DRO_C | back in the great hall; the leanest of the three, dry as a stick; second half: to Duryodhana, who is not listening | (4.27.26–4.28.4) | L07 | the drip |
+| 10 | 4 | F2V | DUR_D | [BRIDGE] his eyes are on the copper bowl; it is half full | (4.28.5–14) | — | SFX_WATER_CLOCK |
+
+**DIALOGUE**
+- L01 · BHS_C · VOX_01 · [quiet; the hall has to lean forward] ये दूसरे लोग जैसा मानते हैं, मैं वैसा नहीं मानता। जिस नगर में, जिस जनपद में राजा युधिष्ठिर होंगे… {CE 4.27.12}
+- L02 · BHS_C (V.O.) · VOX_01 · [even, a man describing what he sees] …वहाँ के लोग न दोष निकालेंगे, न जलेंगे, न बढ़-चढ़कर बोलेंगे, न डाह रखेंगे; सब अपने-अपने धर्म पर चलेंगे। {CE 4.27.13}
+- L03 · BHS_C (V.O.) · VOX_01 · [the rain in the voice] वहाँ मेघ सदा ठीक-ठीक बरसेगा, इसमें संशय नहीं; धरती भरी फ़सल वाली और विपदाओं से मुक्त होगी। {CE 4.27.15}
+- L04 · BHS_C (V.O.) · VOX_01 · [the same quiet; he does not know what we see] जहाँ राजा युधिष्ठिर होंगे, वहाँ भय भीतर नहीं आएगा। {CE 4.27.17cd}
+- L05 · BHS_C (V.O.) · VOX_01 · [a smile somewhere in it] गायें वहाँ बहुत होंगी; न दुबली, न दुहने में कठिन। {CE 4.27.18ab}
+- L06 · BHS_C (V.O.) · VOX_01 · [very simple] तात, उन धर्मात्मा को ब्राह्मण भी नहीं पहचान सकते; फिर साधारण लोग कैसे पहचानेंगे? {CE 4.27.25}
+- L07 · KRP_A · VOX_30 · [lean, dry, a warning] बढ़ना चाहने वाला साधारण शत्रु को भी तुच्छ न समझे, तात; फिर पांडवों को कैसे, जो रण में सब अस्त्रों में कुशल हैं? {CE 4.28.4}
+
+---
+
+## P2C06S25 · INT./EXT. HĀSTINAPURA, THE HALL; THE LAND OF MATSYA; THE KITCHEN WALL — DAY: TWO LINES IN THE SAND · ⏱ 1:04
+- **LOC:** LOC_HASTINAPURA_COURT (day, late); LOC_VIRATA_PLAINS (from above, dust); LOC_VIRATA_PALACE (the kitchen wall)
+- **CAST:** SSM_B, X_SAMSHAPTAKA, DUR_D, KRN_D, DUH_B, BHS_C, DRO_C, KRP_A, X_CITIZEN, SAH_F, X_GOPA, CR_COW, X_SOLDIER_KURU, DRP_E
+- **CE:** 4.29.1–28 (Suśarman, beaten again and again 4.29.1–2; he looks at Karṇa 4.29.3; "he has harried my realm" 4.29.4; without pride, support, spirit 4.29.6; full of grain, cows by thousands 4.29.8–11; a treaty, or his army killed 4.29.12–13; Karṇa: well said; as the elders think 4.29.14–17; "what have we to do with the Pāṇḍavas?" 4.29.18; Duḥśāsana, yoke the army 4.29.20–21; Suśarman first, we a day later 4.29.22–24; in two parts 4.29.26; the seventh, the eighth 4.29.27–28. NOT CE: a trap for the Pāṇḍavas *0549, App. I Nos. 27–28; "because of Duryodhana Bhīṣma went" *0550)
+- **HOOK:** Anaaj aur gaayein: abhi abhi kisi ne isi desh ka varnan kiya tha. Kisi ka sir nahi ghoomta.
+- **MUSIC:** MUS_P2C06_Q (from 08)
+- **AMB:** SFX_AMB_COURT; SFX_WATER_CLOCK
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 5 | F2V | SSM_B, KRN_D, DUR_D, X_SAMSHAPTAKA | he gets up into the silence; first a look at Karṇa, and Karṇa gives him a small nod; then he turns to Duryodhana | (4.29.1–3) | — | heavy boots on stone |
+| 02 | 6 | F2V | SSM_B | he does not hide that he was beaten; his thumb goes along the scar | (4.29.4–5) | L01 | — |
+| 03 | 8 | F2V | SSM_B | three fingers, folded down one by one: pride, support, spirit | (4.29.6–7) | L02 | — |
+| 04 | 7 | F2V | SSM_B, X_SAMSHAPTAKA | now he smiles; behind him his men have begun to smile too | (4.29.8–11) | L03 | — |
+| 05 | 4 | INS | X_CITIZEN, SAH_F, X_GOPA, CR_COW | the finished shots `P2C06S24-04` and `P2C06S24-06` (R1), two seconds each: the ripe plain; the herd | (4.29.8, 10) | — | no sound |
+| 06 | 4 | F2V | BHS_C, DRO_C, KRP_A, KRN_D | Karṇa bows, correctly, to the three old men; [BRIDGE] none of them says anything; nobody in the hall turns his head | (4.29.12–17) | — | the drip |
+| 07 | 8 | F2V | KRN_D, DUR_D | light, hard, winning; Duryodhana's shoulders come down for the first time today | (4.29.18–19) | L04 | — |
+| 08 | 8 | F2V | DUR_D, SSM_B | from above: a finger with a ring draws a line through the sand; then, from another side, a second one [DESIGN]; both end at one small clay seal | (4.29.20–26) | L05 | the finger in the sand; MUS_P2C06_Q |
+| 09 | 3 | ING | DUH_B, X_SOLDIER_KURU | doors thrown open; Duḥśāsana goes out into the light, shouting; the copper bowl goes under | (4.29.20–21) | — | SFX_WATER_CLOCK: the gong |
+| 10 | 8 | ING | X_SAMSHAPTAKA, X_SOLDIER_KURU, CR_COW | from very high: green land, white herds like spilt rice; on one edge a line of dust; the shadow of a cloud passes; on the other edge a second one, much longer | (4.29.27–28) | L06 | SFX_ARMY_MARCH_FAR |
+| 11 | 3 | INS | DRP_E | the kitchen wall: ten strokes, a row of smears, one dot; a hard black fingertip stops just above it [DESIGN] | (4.23.27) | — | cut to silence |
+
+**DIALOGUE**
+- L01 · SSM_B · VOX_U25 · [a proud man who says that he was beaten] मत्स्यराज ने मेरे राष्ट्र को बार-बार बल से सताया। बलवान कीचक पहले उसका सेनापति था। {CE 4.29.4}
+- L02 · SSM_B · VOX_U25 · [he counts it on his fingers] राजन्, उसके मारे जाने पर विराट बिना दर्प, बिना सहारे, बिना उत्साह का रह जाएगा, ऐसा मेरा मत है। {CE 4.29.6}
+- L03 · SSM_B · VOX_U25 · [warmer; he is selling] उसके बहुत धान्य से भरे राष्ट्र पर तुरंत चढ़ाई हो।… या उसकी हज़ारों सुंदर गायें … हम हर लें। {CE 4.29.8cd, 10ab, 11cd}
+- L04 · KRN_D · VOX_09 · [light, contemptuous, winning] धन, बल और पौरुष से हीन पांडवों से हमें क्या काम? वे एकदम मिट गए, या यम के घर पहुँच गए। {CE 4.29.18}
+- L05 · DUR_D · VOX_10 · [a king again; short orders] महारथी सुशर्मा त्रिगर्तों के साथ … पहले ही मत्स्य के देश को जाएँ; उनके पीछे, एक दिन बाद, हम जाएँगे। {CE 4.29.22cd, 23, 24ab}
+- L06 · VAI_A (V.O.) · VOX_00 · [an account-book] …गर्मी के पखवाड़े की सप्तमी को सुशर्मा ने गायें छीन लीं; अगले दिन, अष्टमी को, सब कौरवों ने मिलकर हज़ारों गोकुल। {CE 4.29.27cd, 28}
+
+---
+
+## P2C06S26 · EXT. SOUTHERN FIELDS — VIRĀṬA FREED · ⏱ 1:15
 - **LOC:** LOC_VIRATA_PLAINS (day)
 - **CAST:** VRT_A, BHM_F, YUD_F, SSM_A, X_SAMSHAPTAKA, CR_COW
 - **CE:** 4.30–4.33 (Virāṭa taken alive "like a weeping bride" 4.32.8–9; "repay the stay" 4.32.12–13; the tree 4.32.16–20)
@@ -634,7 +736,7 @@
 
 ---
 
-## P2C06S24 · INT. HAREM — "SĀRATHI HO TO…" · ⏱ 1:30
+## P2C06S27 · INT. HAREM — "SĀRATHI HO TO…" · ⏱ 1:30
 - **LOC:** LOC_VIRATA_PALACE (day)
 - **CAST:** UTR_A, DRP_E, UTA_A, ARJ_G, X_MAID
 - **CE:** 4.34–4.35 (the boast 4.34.1–9; Draupadī 4.34.12–16; Uttarā 4.35.3–7; Bṛhannaḍā demurs 4.35.14–16; the armour joke 4.35.17–18; dolls 4.35.22–25)
@@ -662,7 +764,7 @@
 
 ---
 
-## P2C06S25 · EXT. NORTHERN PLAIN — THE RUNAWAY PRINCE · ⏱ 1:45
+## P2C06S28 · EXT. NORTHERN PLAIN — THE RUNAWAY PRINCE · ⏱ 1:45
 - **LOC:** LOC_VIRATA_PLAINS (northern plain with dust from the Kuru host)
 - **CAST:** UTR_A, ARJ_G, X_SOLDIER_KURU
 - **CE:** 4.36 (terror 4.36.9–16; Arjuna 4.36.17–23; flight 4.36.24–27; the Kurus wonder 4.36.29–31; a hundred paces, the bribes 4.36.37–40; "hold my horses" 4.36.42–45)
@@ -689,7 +791,7 @@
 
 ---
 
-## P2C06S26 · EXT. THE ŚAMĪ TREE — "DAS NAAM" · ⏱ 2:45
+## P2C06S29 · EXT. THE ŚAMĪ TREE — "DAS NAAM" · ⏱ 2:45
 - **LOC:** LOC_SHAMI_CREMATION (day)
 - **CAST:** UTR_A, ARJ_G, ARJ_X, CR_APE_BANNER
 - **CE:** 4.38–4.41 (the "corpse" 4.38.9–12; "whose bow" 4.38.20; "where are the Pārthas" 4.39.1–4; identities 4.39.5–6; ten names 4.39.7–8; the vow 4.40.10–13; bangles, white cloth, Gāṇḍīva's roar 4.40.23–27; the ape banner 4.41.2–3)
@@ -723,7 +825,7 @@
 
 ---
 
-## P2C06S27 · EXT. THE KURU CAMP — BHĪṢMA COUNTS · ⏱ 1:30
+## P2C06S30 · EXT. THE KURU CAMP — BHĪṢMA COUNTS · ⏱ 1:30
 - **LOC:** LOC_VIRATA_PLAINS (day)
 - **CAST:** DUR_D, BHS_V, DRO_D, KRP_B, KRN_E, ASW_B, CR_APE_BANNER
 - **CE:** 4.42–4.48 (Duryodhana 4.42.3–5; the count 4.47.3–4; "they would choose death over a lie" 4.47.5, 4.47.9; the salute arrows 4.48.3–7)
@@ -747,7 +849,7 @@
 
 ---
 
-## P2C06S28 · EXT. NORTHERN PLAIN — ONE CHARIOT AGAINST ALL — ELEVATION #5 · ⏱ 3:30
+## P2C06S31 · EXT. NORTHERN PLAIN — ONE CHARIOT AGAINST ALL — ELEVATION #5 · ⏱ 3:30
 - **LOC:** LOC_VIRATA_PLAINS (day)
 - **CAST:** ARJ_X, UTR_A, KRN_E, DRO_D, ASW_B, KRP_B, BHS_V, DUR_D, CR_APE_BANNER, X_SOLDIER_KURU
 - **CE:** 4.49–4.60 (Karṇa leaves the field 4.49.22–23; Droṇa 4.53.15–18; the sabhā debt 4.55.1–5, 4.55.7–8, 4.55.13; Karṇa struck through the chest 4.55.23–25; Bhīṣma carried off senseless 4.59.44; Duryodhana 4.60.15–19)
@@ -777,7 +879,7 @@
 
 ---
 
-## P2C06S29 · EXT. NORTHERN PLAIN — SAMMOHANA AND THE DOLLS' CLOTHS · ⏱ 2:00
+## P2C06S32 · EXT. NORTHERN PLAIN — SAMMOHANA AND THE DOLLS' CLOTHS · ⏱ 2:00
 - **LOC:** LOC_VIRATA_PLAINS (day)
 - **CAST:** ARJ_X, UTR_A, BHS_V, DRO_D, KRP_B, KRN_E, ASW_B, DUR_D, X_SOLDIER_KURU
 - **CE:** 4.61 (sammohana and the conch 4.61.8–11; the cloths 4.61.12–14; Uttara 4.61.15; Bhīṣma's horses 4.61.17–18; "bind him" — "where was your valour" 4.61.20–22; Arjuna honours his gurus 4.61.25)
@@ -803,7 +905,7 @@
 
 ---
 
-## P2C06S30 · INT. VIRĀṬA'S HALL — THE DROP OF BLOOD · ⏱ 2:15
+## P2C06S33 · INT. VIRĀṬA'S HALL — THE DROP OF BLOOD · ⏱ 2:15
 - **LOC:** LOC_VIRATA_COURT (day)
 - **CAST:** VRT_A, YUD_F, DRP_E, X_MATSYA_COURT
 - **CE:** 4.63 (Kaṅka on dice 4.63.33–35; "see what my son did" 4.63.36; Bṛhannaḍā 4.63.37; Virāṭa's anger 4.63.38–40; Indra and the Maruts 4.63.41–42; the strike 4.63.43–45; the golden vessel 4.63.46–47; the whisper 4.63.52–54)
@@ -833,7 +935,7 @@
 
 ---
 
-## P2C06S31 · INT. VIRĀṬA'S HALL — THE THIRD DAY — FIVE MEN ON THE THRONES · ⏱ 2:00
+## P2C06S34 · INT. VIRĀṬA'S HALL — THE THIRD DAY — FIVE MEN ON THE THRONES · ⏱ 2:00
 - **LOC:** LOC_VIRATA_COURT (day)
 - **CAST:** YUD_G, BHM_G, ARJ_I, NAK_G, SAH_G, DRP_F, VRT_A, UTA_A
 - **CE:** 4.65–4.67 (bathed, in white, on the kings' seats 4.65.1–3; "why on the throne?" 4.65.5–6; "worthy of Indra's seat" 4.65.7–9; "which is Arjuna?" 4.66.1–2; Arjuna names them 4.66.3–9; "like beings in the womb" 4.66.10; Uttarā as daughter-in-law 4.67.1–6)
@@ -865,6 +967,7 @@
 * **Rasoi ki raat (S07–S12):** nahaane mein sirf haath, jal aur kapda. Jagaane mein sirf kandhe par baanhein; 4.16.6 ki do upmaayein nahi. Vish dikhta nahi, sirf shabd (4.20.33). CE mein nahi: "paanch pati, isliye anant dukh" (*0386); Duḥśāsana yahan (*0354); doobna, aag, phaansi (*0357, *0393); "ped ko dekha tha" (*0394); Sāvitrī aur Damayantī (*0401, *0402); Kuntī ka Sahadeva se lipatna (*0381–*0382). Yaad ke chitra naye nahi bante: bane hue shots wapas aate hain (R1).
 * **Nrityashala; ek sau paanch (S13–S21):** andhera; **sharir aur khoon parde par nahi** (4.21.59–60, 66 sirf pehredaaron ki pankti se). Bhīma stri-vesh mein nahi: sirf chhipe hue (*channa*, 4.21.38; safed kapda *0436 nahi). Bṛhannaḍā dhol nahi bajaate. Gala ghontna, mukka, aag jalaana nahi (App. I Nos. 24, 25; *0448–*0450). Kīcaka ko uska pal do (4.21.50, 54). Draupadī ko "chaara" ki tarah kabhi mat dikhao. Chita par baandhna: sirf rassi aur haath; koi rasm nahi, yeh hatya ki koshish hai. Ped parkote se (4.22.18), sookha taad nahi (*0466). Bhaagte hue log (4.22.24–25): bahut upar se, bina jeet ke sangeet ke. Bhīma ka badla hua vesh = BHM_W (4.22.17). Sudeṣṇā dosh nahi detin (*0490–*0491 nahi).
 * **Court mein Bhīma ka ped ki ore dekhna — CE mein nahi.** 4.15.11 mein woh sirf daant peesta hai; ped wala prasang 4.32.16–20 (Suśarman ke yuddh) ka hai — wahin rakha gaya hai.
+* **Kuru sabha (S22–S25):** Duryodhana ke chehre par **shaq nahi** (*0511, App. I Nos. 27–28 nahi): woh waqt se darta hai, Matsya se nahi. Bhīṣma ka chehra kuch nahi batata. Jasoos kisi stri ka naam nahi lete (*0506–*0507 nahi). "Jahan dharma, wahan jaya" yahan nahi (*0532). Vidura, Śakuni, Dhṛtarāṣṭra frame mein nahi (4.24.7–8). Droṇa aur Kṛpa ko kaayar ya gaddaar mat dikhao; ve chup hain, bas. Matsya ke drishya (S24) sirf [BRIDGE] hain: koi shabd nahi, koi naam-patti nahi.
 * **"Yah Bhīma hai" — Duryodhana ka anumaan CE 4.24–4.29 mein nahi.** Jasoos sirf "adrishya gandharvon" ki baat karte hain (4.24.20); Duryodhana sirf samay ki chinta karta hai (4.25.3–6).
 * **Urvaśī ka shaap — nahi** (Āraṇyaka App. I No. 6). Bṛhannaḍā = Arjuna ki apni chuni hui pratigya (4.2.21–22).
 * Uttara-gograhaṇa mein Karṇa ki maut nahi — do baar ghayal hokar hatna (4.49.23, 4.55.25). Kīcaka-vadh mein Draupadī ka "naachna" — nahi.

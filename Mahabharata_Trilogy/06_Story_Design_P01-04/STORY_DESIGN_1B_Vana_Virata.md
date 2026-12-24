@@ -827,6 +827,16 @@ How to read a note:
 - **HOOK@144:** Bhīṣma: "Where King Yudhiṣṭhira is, the people will be without envy… the rain-god will rain well" (4.27.12–25). He describes the Matsya land without naming it. Kṛpa: "Know your own strength" (4.28).
 - **TURN@145:** Suśarman of Trigarta: "With Kīcaka dead, Virāṭa is without support; let us take his cattle" (4.29.1–6). Karṇa: "They are lost, or gone to Yama's house" (4.29.14–19). Duryodhana: "Suśarman goes first; we follow a day later" (4.29.20–26).
 - **Not CE:** Duryodhana working out that the sairandhrī is Draupadī (App. 27–28).
+- **Notes from the screenplay (24 Dec):**
+  - Four scenes, 4:00, 24 spoken lines, 54 pādas checked. Speech 81%: so Bhīṣma's speech is laid over the land he describes.
+  - *Yatra rājā yudhiṣṭhiraḥ*, "where King Yudhiṣṭhira is": six times in 4.27; before that only in 4.15.6, when Draupadī runs to the hall. On "fear will not enter there" (4.27.17) the film shows that run again.
+  - The land Bhīṣma describes (crops, cows) is the land Suśarman and Duryodhana want to rob (4.29.8, 10, 24, 26). Nobody in the hall notices.
+  - Droṇa's "waiting for the rising of their time" (4.26.6) is Draupadī's word in the kitchen (4.19.7).
+  - The empty chariots of B25 have misled the spies (4.4.3; 4.24.15).
+  - Not CE as well: Bhīṣma's "where dharma is, there is victory" (*0532); "kings see by their spies" (*0522).
+  - [DESIGN]: a map of sand; a sinking-bowl clock, which comes back in B36 (4.47).
+  - Production: `P2C06` old S22 (1:00) becomes S22–S25 (4:00); old S23–S31 are now S26–S34. `P2C06` ≈124:00 – 164:30. Part 2 is 219:30.
+- **Screenplay:** `../03_Screenplays/1B/B31_Kuru_Sabha.md` (v1, 24 Dec).
 
 ### Act V · The cattle raid (2:26–3:13)
 

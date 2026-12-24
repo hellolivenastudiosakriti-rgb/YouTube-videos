@@ -59,7 +59,7 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | the ruru deerskins | 2.68.1; 2.70.11 | the five | the same five skins for the first months of the forest |
 | Dhaumya's kuśa | 2.71.21 | Dhaumya | pointed to the south-west |
 
-## 3. Things of Film 1B (up to B30, and the known ones after it)
+## 3. Things of Film 1B (up to B31, and the known ones after it)
 
 | PROP | FROM – TO | WHO HOLDS IT | LOCKED LOOK |
 |---|---|---|---|
@@ -70,11 +70,11 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | the five men's weapons in the śamī | 4.5.24–26, `P2C01S02`, `P2C05S41-04`–`-09`; 4.38 | Nakula ties them | `02` §1–4; five bows without strings, long swords, quivers and arrows in one long bundle, high up where rain does not reach. 4.38.5 also speaks of banners and armour [CE knot, B26 §7] |
 | the corpse on the branch | 4.5.27, `P2C01S03-01`, `P2C05S41-10` | — | wrapped, no face; they say: our mother, a hundred and eighty years old (4.5.28) |
 | the fire-sticks and the deer `PR_ARANI_DEER` | 3.295.8–14, `P2C05S22` | a brāhmaṇa; a tree; the deer; asked for at 3.298.12, given back by Dharma 3.298.14, 20 (`P2C05S33-10`), handed to the brāhmaṇa 3.298.26 (`P2C05S34-02`); 4.1.3 tells the same thing again and is not shown twice | two sticks and the churning-stick, tied with grass [DESIGN]; the same bundle in B24 |
-| the empty royal chariots | 4.4.3, `P2C05S35-01`, `P2C05S39-05` | Indrasena drives them to Dvāravatī | tall, well kept, no banners up, nobody in them; come back with him for the wedding (4.67) | the household goods left with the Kuṇinda king (3.141.28) came back with them |
+| the empty royal chariots | 4.4.3, `P2C05S35-01`, `P2C05S39-05` | Indrasena drives them to Dvāravatī | tall, well kept, no banners up, nobody in them; the spies follow them and learn nothing (4.24.14–15, B31, `P2C06S22-05`); come back with him for the wedding (4.67) | the household goods left with the Kuṇinda king (3.141.28) came back with them |
 | Ballava's black sword | 4.7.1, `P2C05S43-01` | Bhīma, in the kitchen | black, no sheath, not one scratch; not one of the swords in the śamī |
 | Bṛhannaḍā's conch bangles | 4.10.1, `P2C05S45-03`, `-06`; 4.36–4.40 | Arjuna | long, white, set with gold; they do **not** hide the scars (an edge shows, `P2C05S45-06`) |
 | the brothers' market | 4.12.5–9, `P2C05S47-05`–`-07` | gold from Kaṅka; meat from Ballava; money for old clothes from Bṛhannaḍā; curd, milk and ghee from Tantipāla; rewards from Granthika | sold in public, because they may not give; Draupadī brings nothing: she looks (4.12.10) |
-| the charcoal strokes | [DESIGN], `P2C05S49-09` | Draupadī | four at the festival (4.12.12), ten in B28 (4.13.1), `P2C06S01-01`; he counts them in B29 while he says "a month and a half" more (4.20.13), `P2C06S12-06`; in B30 thirteen small dots under them (4.23.27), `P2C06S21-07` |
+| the charcoal strokes | [DESIGN], `P2C05S49-09` | Draupadī | four at the festival (4.12.12), ten in B28 (4.13.1), `P2C06S01-01`; he counts them in B29 while he says "a month and a half" more (4.20.13), `P2C06S12-06`; in B30 thirteen small dots under them (4.23.27), `P2C06S21-07`; at the end of B31 only one of them is left, `P2C06S25-11` |
 | the bows, quivers and swords at the lake | 3.296.21; 3.297.2, `P2C05S28-05` | the four fallen brothers | Gāṇḍīva and its arrows lie scattered (CE); the arrows shot at the sky are gone; the two quivers never run out for good: they are full again when he wakes (`P2C05S33-01`) [DESIGN; 1.216] |
 | the thousand-petalled saugandhika lotus | 3.146.6–12 | the wind; Draupadī; from 3.146.12 Yudhiṣṭhira | one flower, bright as the sun, no other colour like it; the heap Bhīma picks at the lake (3.152.22; 3.153.1) goes to Yudhiṣṭhira too (3.153.28, B14) |
 | the brothers' good clothes and ornaments | 3.155.22 | Vṛṣaparvan | a folded bundle of silk and gold; so after this Bhīma has no armlets. They pass his hermitage again on the way down (3.174.6–8); the CE does not say they took them back |
@@ -103,6 +103,8 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | the strong bed `PR_KICAKA_BED` | 4.21.4; 4.21.42, `P2C06S16-01`–`-06` | the dance hall | dark heavy wood, low, in the middle of the hall; gone in the morning scene |
 | the ankle-bells on the wall | [DESIGN; the shaking hall is 4.21.53], `P2C06S16-01`, `-08`, `-09`, `-12` | the girls of the dance hall | small brass bells on cloth bands, hundreds, on wooden pegs; by day on the girls' feet (`P2C06S21-01`) |
 | the tree from the rampart `PR_UPROOTED_TREE` | 4.22.18–19, `P2C06S19-04` | Bhīma, for a few minutes | ten fathoms, with its trunk and its branches (4.22.19), green leaves on it; the pit it leaves at the rampart stays |
+| the map of sand | [DESIGN], `P2C06S22-02`–`S25-08` | the floor of the Kuru hall | coloured sand, clay seals for the kingdoms, white pebbles where the spies have looked; at the end two lines, both to the seal of Matsya |
+| the water-clock `PR_WATER_CLOCK` | [DESIGN], `P2C06S23-01`, `S24-10`, `S25-09` | beside the steps of the Kuru hall | a copper bowl with a pin-hole in a stone basin, a small bronze gong; comes back when Bhīṣma counts the time (4.47, B36) |
 | the five cloths | 4.61.13; 4.64.34 | Uttara; Uttarā's dolls | two white (Droṇa, Kṛpa), one bright yellow (Karṇa), two blue (Aśvatthāman, Duryodhana) |
 | the bronze vessel of blood | 4.63.47 | Draupadī | gold-bright bronze, full of water |
 
