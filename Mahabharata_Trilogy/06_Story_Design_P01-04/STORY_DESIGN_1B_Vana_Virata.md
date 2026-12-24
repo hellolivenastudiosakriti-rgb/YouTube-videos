@@ -768,6 +768,15 @@ How to read a note:
   - Draupadī: "bound by the noose of dharma… How can they bear it like eunuchs?" (4.15.15–22). Virāṭa: "what can I do?" (4.15.27).
 - **TURN@128:** sweat on Yudhiṣṭhira's forehead (4.15.30). Kaṅka: "you run about like an actress" (4.15.33–34). Draupadī: "I am all too dharmic for those soft-hearted ones whose eldest is a dice-player" (4.15.35). Sudeṣṇā: "I will have Kīcaka killed if you wish." Draupadī: "Others will kill him" (4.15.40–41).
 - **Not CE:** blood from her mouth (*0309); Kaṅka's "tree" line here (*0315, *0317). The CE "tree" line is in B32.
+- **Notes from the screenplay (24 Dec):**
+  - Six scenes, 5:00, 29 spoken lines, 58 pādas checked. Speech 79%.
+  - Draupadī's refrain in Virāṭa's hall uses Bhīma's own words from the dice hall: 4.15.15 = 2.62.34; 4.15.19 = 2.62.36. The Hindi repeats A33. That she is answering him is our reading.
+  - "As the king watched" (4.15.7) and the king's "out of my sight" (4.15.27).
+  - Kaṅka's speech is a coded message: "your husbands do not see this as a time for anger"; it ends in a promise (4.15.33–34).
+  - The kick is not shown: a shadow, a die, the faces. The Sun, who sent her guard (4.14.20), stands in the east door.
+  - "This very day" (4.15.41): he dies in the night of the next day (4.21.7).
+  - Production: `P2C06` S01–S02 (4:00) become S01–S06 (5:00); old S03–S15 are now S07–S19. `P2C06` ≈124:00 – 155:45. Part 2 is 210:45. "बृहन्नला" is now "बृहन्नडा" in `P2C06`.
+- **Screenplay:** `../03_Screenplays/1B/B28_Kichaka.md` (v1, 24 Dec).
 
 **B29 · Night: the kitchen (2:09–2:15)**
 - **QUIET@129:** she bathes and weeps: "No one but Bhīma will do my heart's wish today" (4.16.1–4).

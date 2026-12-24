@@ -286,6 +286,8 @@ VI-04-06 · Title · TAG · CE ref
 - Lines (CE): Kīcaka to Sudeṣṇā: "She maddens me like wine by her scent… let her rule me and all I have" (4.13.5–9). To Draupadī: "I will abandon my old wives; let them be your slaves; I will be your slave" (4.13.11–12).
 - Lines (CE): Draupadī: "Sūtaputra, you desire a sairandhrī of low class (4.13.13). I am another man's wife (4.13.14). Gandharvas are my husbands; angry, they would kill you (4.13.18). Even if you go into the earth or fly up, you won't escape them (4.13.20). Why do you beg for me as a sick man begs for the Night of Doom?" (4.13.21).
 - ⚠ Not CE: "when the year was nearly over, Kīcaka back from a victory at the frontier" (*0263–*0264); her sermon on marrying within one's caste (*0269); a Rāma–Rāvaṇa comparison (*0276–*0277); Kīcaka's long love-speech (App. 12) and boasts (App. 13–14).
+- Lines (CE), exact: narration: "While the Pārthas… lived hidden…, ten months went by… Yājñasenī, who herself deserved to be served, lived in great pain, serving Sudeṣṇā" (4.13.1–2); "like a jackal in the forest to a lion's daughter" (4.13.10). Kīcaka to Sudeṣṇā: "I have never before seen this fair one… like ripened wine with its scent" (4.13.6); "the work she does for you does not suit her; let her rule me, and whatever is mine" (4.13.8). Draupadī: "To leave what must not be done: that is the vow of good men" (4.13.15).
+- Film: B28.1, B28.2. Ganguli: Section XIV.
 
 **VI-03-06 · Sudeṣṇā's plan; the golden vessel** · `MAIN` · CE 4.14
 - Lines (CE): Kīcaka: "Kaikeyī, win her for me, or I will give up my life" (4.14.1–2). Sudeṣṇā: "On a festival day have wine and food prepared; I will send her to you to fetch wine; in a lonely place coax her" (4.14.5–6).
@@ -294,6 +296,8 @@ VI-04-06 · Title · TAG · CE ref
 - She gives her a golden covered vessel (4.14.17). Lines (CE): Draupadī's truth-oath: "As I know no man other than the Pāṇḍavas, by that truth may Kīcaka not overpower me" (4.14.18).
 - She worships Sūrya for a moment; Sūrya sends an invisible rākṣasa to guard her (4.14.19–20).
 - ⚠ Not CE: Sudeṣṇā saying the king himself once desired her (App. 15); forcing her "by force" (*0290–*0293); invoking many gods (*0297) — the CE has Sūrya only.
+- Narration (CE), exact: "The Sun understood everything about her, and ordered a hidden rākṣasa to protect her" (4.14.19–20). Also: "a frightened doe"; "like one who wants to cross and has found a boat" (4.14.21).
+- Film: B28.3, B28.4. Ganguli: Section XV.
 
 **VI-03-07 · The kick in the hall** · `MAIN` · CE 4.15.1–29
 - Lines (CE): Kīcaka: "My night has dawned well… drink madhu-mādhavī wine with me" (4.15.1–3). Draupadī: "The princess sent me for wine" (4.15.4).
@@ -303,6 +307,9 @@ VI-04-06 · Title · TAG · CE ref
 - Lines (CE): Virāṭa: "I don't know your quarrel, which happened out of my sight; what can I do?" (4.15.27). The courtiers praise her and condemn Kīcaka (4.15.28–29).
 - ⚠ Not CE: blood from her mouth (*0309); Kaṅka's "tree" line — "Cook, don't be rash; if you need firewood, cut a tree outside the city" — and Bhīma staring at a tree (*0315, *0317); "where dharma is pierced by adharma in an assembly" (*0324); Draupadī's long appeal on royal duty (App. 16).
 - Film: the CE restraint is only the thumb-press (4.15.12). The CE word means "thumb" or "big toe"; the CE does not say "foot".
+- Narration (CE), exact: "as the king watched, he threw her down and kicked her" (4.15.7). The courtiers: "He whose wife this is would never grieve" (4.15.29).
+- ⚠ Echo: her refrain has Bhīma's own words from the dice hall: *padā bhūmim upaspr̥śan* (2.62.34 = 4.15.15) and *dharmapāśasita* (2.62.36 = 4.15.19). Bhīma later: "Dharmarāja stopped me with a sidelong glance" (4.20.2).
+- Film: B28.4, B28.5. Ganguli: Section XVI.
 
 **VI-03-08 · "Like an actress"; "whose eldest is a dice-player"** · `MAIN` · CE 4.15.30–41
 - As the courtiers praise her, sweat breaks out on Yudhiṣṭhira's forehead from anger (4.15.30).
@@ -310,6 +317,8 @@ VI-04-06 · Title · TAG · CE ref
 - Lines (CE): Draupadī: "I am all too dharmic for those soft-hearted ones whose eldest is a dice-player. They deserve to be killed by anyone!" (4.15.35).
 - Lines (CE): Sudeṣṇā: "Who struck you?" (4.15.38). Draupadī: "Kīcaka struck me in the hall as the king watched" (4.15.39). Sudeṣṇā: "I will have Kīcaka killed if you wish" (4.15.40). Draupadī: "Others will kill him — those he has wronged; I think he will go to the other world this very day" (4.15.41).
 - ⚠ Not CE: Kaṅka's sermon on women's duty and the year-riddle (App. 17, *0316); "give your brother his funeral rite while alive" (App. 18); the origin of the Kīcakas, 105 sons of Mālavī, Virāṭa's first queen, Kīcaka's conquests (App. 19).
+- ⚠ "This very day" (4.15.41) is not literal: Kīcaka dies in the night of the next day (4.21.7ff).
+- Film: B28.5, B28.6. Ganguli: Section XVI.
 
 **VI-03-09 · Night: to Bhīma in the kitchen** · `MAIN` · CE 4.16
 - She bathes, weeps, and thinks: "No one but Bhīma will do my heart's wish today" (4.16.1–4). At night she runs to Bhīma in the kitchen (4.16.5–6), embraces him and wakes him "like a lioness waking a sleeping lion" (4.16.7).

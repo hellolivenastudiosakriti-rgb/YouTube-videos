@@ -56,6 +56,11 @@ What this file is for: an actor must know, in every scene, what the character ha
 | Bhīma | "I will not kill them… I will throw them so that they do not die" (4.2.6, B25) | broken in B27, `P2C05S48-11` | the wrestler dies (4.12.23–24); he had agreed "only with pain" (4.12.17) | he looks at his hands; nobody speaks of it |
 | the hundredfold whirl | Jarāsaṃdha (2.22.6), Jīmūta (4.12.23): the same words | `P1C06S27-02`, `P2C05S48-10` | nobody at Virāṭa's understands | the same frame from above |
 | Draupadī to the queen | "the man who covets me… that very night he will enter another body" (4.8.30) | B26, `P2C05S44-09` | true to the night: Kīcaka (4.21, B29) | she says it softly |
+| Draupadī to Kīcaka | "gandharvas are my husbands; if they grow angry they will kill you" (4.13.18) | B28, `P2C06S02-05` | 4.21 (B29) | not a servant's eyes |
+| Draupadī, before the Sun | "as I know nobody other than the Pāṇḍavas, by that truth…" (4.14.18) | B28, `P2C06S03-07` | at once: a hidden rākṣasa who never leaves her (4.14.20; 4.15.8) | a patch of sunlight that follows; the light in the doorway |
+| Bhīma's words in the dice hall | "whose foot touches the earth…" (2.62.34); "bound by the noose of dharma" (2.62.36) | A33 | Draupadī says them in Virāṭa's hall (4.15.15, 19), `P2C06S05-02`, `-04` | the cook's head comes up |
+| Kaṅka to the sairandhrī | "the gandharvas will do what you want" (4.15.34) | B28, `P2C06S05-11` | 4.21 (B29) | an insult for the hall, a promise for her |
+| Draupadī to the queen, again | "others will kill him, those whom he has wronged" (4.15.41) | B28, `P2C06S06-05` | the night of the next day (4.21.7; B29) | an empty mirror |
 | Sudeṣṇā | "as a female crab conceives her own death, so I think it is to have you live here" (4.8.26) | B26, `P2C05S44-07` | her brother (B29) and his hundred and five (4.22.25, B30) | she knew, and took her in |
 | Virāṭa | "as I am lord in this land, so is Kaṅka" (4.6.13); "you deserve the ocean-rimmed earth" (4.7.9; 4.10.10) | B26, `P2C05S42-07`, `S43-04`, `S45-08` | the blow with the dice (4.63.44); then he learns who they were (4.65–4.66, B42) | he guesses right every time |
 | Yudhiṣṭhira | may he always conquer greed, delusion and anger (3.298.23) | B24, `P2C05S33-13` | the war will test it | an open, empty hand |

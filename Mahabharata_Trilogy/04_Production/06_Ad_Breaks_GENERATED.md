@@ -106,13 +106,13 @@
 | 2 | 16:58 | P2C05S30 EXT. THE LAKE — SUNSET: WHAT MAKES THE SUN SET | "धर्म उसे अस्त करता है": yeh jawab woh kise de rahe hain, unhe nahi pata. | P2C05S31 EXT. THE LAKE — DUSK TO MOONLIGHT: WHAT A MAN IS |
 | 3 | 25:50 | P2C05S40 EXT. THE RIVER ROAD; THE FIRST FIELDS — AFTERNOON: "CARRY HER" | Ek kandhe par Gāṇḍīva, baahon mein Draupadī. Shaam tak dono neeche rakhne honge. | P2C05S41 EXT. THE ŚAMĪ BY THE CREMATION GROUND — LATE LIGHT: WITH FACES |
 
-## P2C06 · कीचक और बृहन्नला (30:45) — 3 breaks
+## P2C06 · कीचक और बृहन्नडा (31:45) — 3 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 7:00 | P2C06S03 INT. PALACE KITCHEN — NIGHT — "देखो मेरे हाथ" | Bandh tootta hai. Ek rani jo chandan ghisti hai — aur ek rasoiya jo ro padta hai. | P2C06S04 INT. DANCE HALL — MIDNIGHT — ELEVATION #4 |
-| 2 | 15:00 | P2C06S08 INT. HAREM — "SĀRATHI HO TO…" | "Kaurav sochenge — kahin yeh saakshaat Arjuna to nahi!" — aur jo sach mein Arjuna hai, woh kavach ulta pehen kar ladkiyon ko hansa raha hai. | P2C06S09 EXT. NORTHERN PLAIN — THE RUNAWAY PRINCE |
-| 3 | 24:30 | P2C06S12 EXT. NORTHERN PLAIN — ONE CHARIOT AGAINST ALL — ELEVATION #5 | Sabha ka hisaab — Karṇa se, isi maidan mein. | P2C06S13 EXT. NORTHERN PLAIN — SAMMOHANA AND THE DOLLS' CLOTHS |
+| 1 | 8:00 | P2C06S07 INT. PALACE KITCHEN — NIGHT — "देखो मेरे हाथ" | Bandh tootta hai. Ek rani jo chandan ghisti hai — aur ek rasoiya jo ro padta hai. | P2C06S08 INT. DANCE HALL — MIDNIGHT — ELEVATION #4 |
+| 2 | 16:00 | P2C06S12 INT. HAREM — "SĀRATHI HO TO…" | "Kaurav sochenge — kahin yeh saakshaat Arjuna to nahi!" — aur jo sach mein Arjuna hai, woh kavach ulta pehen kar ladkiyon ko hansa raha hai. | P2C06S13 EXT. NORTHERN PLAIN — THE RUNAWAY PRINCE |
+| 3 | 25:30 | P2C06S16 EXT. NORTHERN PLAIN — ONE CHARIOT AGAINST ALL — ELEVATION #5 | Sabha ka hisaab — Karṇa se, isi maidan mein. | P2C06S17 EXT. NORTHERN PLAIN — SAMMOHANA AND THE DOLLS' CLOTHS |
 
 ## P2C07 · शांतिदूत (30:45) — 3 breaks
 

@@ -59,7 +59,7 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | the ruru deerskins | 2.68.1; 2.70.11 | the five | the same five skins for the first months of the forest |
 | Dhaumya's kuśa | 2.71.21 | Dhaumya | pointed to the south-west |
 
-## 3. Things of Film 1B (up to B27, and the known ones after it)
+## 3. Things of Film 1B (up to B28, and the known ones after it)
 
 | PROP | FROM – TO | WHO HOLDS IT | LOCKED LOOK |
 |---|---|---|---|
@@ -74,7 +74,7 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | Ballava's black sword | 4.7.1, `P2C05S43-01` | Bhīma, in the kitchen | black, no sheath, not one scratch; not one of the swords in the śamī |
 | Bṛhannaḍā's conch bangles | 4.10.1, `P2C05S45-03`, `-06`; 4.36–4.40 | Arjuna | long, white, set with gold; they do **not** hide the scars (an edge shows, `P2C05S45-06`) |
 | the brothers' market | 4.12.5–9, `P2C05S47-05`–`-07` | gold from Kaṅka; meat from Ballava; money for old clothes from Bṛhannaḍā; curd, milk and ghee from Tantipāla; rewards from Granthika | sold in public, because they may not give; Draupadī brings nothing: she looks (4.12.10) |
-| the charcoal strokes | [DESIGN], `P2C05S49-09` | Draupadī | four at the festival (4.12.12), ten in B28 (4.13.1), "a month and a half" more in B29 (4.20.13) [check when written] |
+| the charcoal strokes | [DESIGN], `P2C05S49-09` | Draupadī | four at the festival (4.12.12), ten in B28 (4.13.1), `P2C06S01-01`; "a month and a half" more in B29 (4.20.13) [check when written] |
 | the bows, quivers and swords at the lake | 3.296.21; 3.297.2, `P2C05S28-05` | the four fallen brothers | Gāṇḍīva and its arrows lie scattered (CE); the arrows shot at the sky are gone; the two quivers never run out for good: they are full again when he wakes (`P2C05S33-01`) [DESIGN; 1.216] |
 | the thousand-petalled saugandhika lotus | 3.146.6–12 | the wind; Draupadī; from 3.146.12 Yudhiṣṭhira | one flower, bright as the sun, no other colour like it; the heap Bhīma picks at the lake (3.152.22; 3.153.1) goes to Yudhiṣṭhira too (3.153.28, B14) |
 | the brothers' good clothes and ornaments | 3.155.22 | Vṛṣaparvan | a folded bundle of silk and gold; so after this Bhīma has no armlets. They pass his hermitage again on the way down (3.174.6–8); the CE does not say they took them back |
@@ -97,7 +97,8 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | the sharp blade of the cutting | 3.294.35, `P2C05S20-01` | Karṇa | short, plain, without ornament [DESIGN]; it stays on the river-bed |
 | **the cut armour and the earrings** `PR_KARNA_ARMOUR` | 3.294.38, `P2C05S20-07` | Karṇa → Indra | still wet; first the armour, then the earrings. The armour was the Sun's own, the earrings were Aditi's (3.291.21). After this no scene on earth shows them |
 | the beggar's bowl and the open hand | 3.293.23, `P2C05S18` | Indra | the hand of Rasātala in Duryodhana's one second (`P2C05S21-02`) is this hand |
-| Sudeṣṇā's golden vessel | 4.14.17; 4.15 | Draupadī | covered, narrow neck |
+| Sudeṣṇā's golden vessel `PR_GOLDEN_VESSEL_WINE` | 4.14.17, `P2C06S03-06`; `P2C06S04-03`, `-04` | the queen → Draupadī → the floor of Kīcaka's house [DESIGN] | covered, narrow neck; one tear on the lid. The CE does not say what became of it: she comes back with empty hands (`P2C06S06-01`) |
+| the die that rolled | [DESIGN], `P2C06S04-07`, `P2C06S05-12` | Kaṅka | one die of the bundle; it lies where it fell while she speaks |
 | the five cloths | 4.61.13; 4.64.34 | Uttara; Uttarā's dolls | two white (Droṇa, Kṛpa), one bright yellow (Karṇa), two blue (Aśvatthāman, Duryodhana) |
 | the bronze vessel of blood | 4.63.47 | Draupadī | gold-bright bronze, full of water |
 

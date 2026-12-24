@@ -196,8 +196,8 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C05_N | Bṛhannaḍā (S45) | FLOW | begins as footsteps, a slow great drum with bangles on the off-beat; thins to one veena string under his voice; ends as a veena and mṛdaṅga lesson with girls' voices. Majestic, never comic | 1:00 |
 | MUS_P2C05_O | The string; the back lane (S47) | FLOW | one plucked string that is pulled and let go, a soft hand-drum walking under it, sly in the hall, tender in the lane; ends on the string let go | 0:55 |
 | MUS_P2C05_P | Brahmā's festival (S48) | FLOW | a hundred festival drums, reeds and conches, broad and joyful; thins out when the king points; returns for the walk into the ring; stops dead at the whirl and does not come back | 0:50 |
-| MUS_P2C06_A | Kīcaka's desire | FLOW | heavy sensual threat | 1:00 |
-| MUS_P2C06_B | The kick in court | SIL | NO MUSIC | 0:00 |
+| MUS_P2C06_A | Kīcaka (S01–S03) | FLOW | a low, slow pulse of threat, one bowed string and a skin drum; never sensual, never a love theme; thins to one string when she answers | 1:50 |
+| MUS_P2C06_B | The kick, the words, the queen (S04–S06) | SIL | NO MUSIC | 0:00 |
 | MUS_P2C06_C | The kitchen at night | FLOW | THM_DRAUPADI sarangi, intimate | 2:00 |
 | MUS_P2C06_D | The dance hall | SIL | NO MUSIC — only bodies | 0:00 |
 | MUS_P2C06_E | 105 Upakīcakas | FLOW | explosive action | 1:30 |
@@ -207,6 +207,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C06_I | One chariot against six | FLOW | THM_WAR with THM_ARJUNA on top | 3:00 |
 | MUS_P2C06_J | Sammohana and the cloths | FLOW | eerie-comic hush | 1:30 |
 | MUS_P2C06_K | Five men on the thrones | FLOW | THM_MAIN short statement | 1:00 |
+| MUS_P2C06_L | The oath before the Sun (S03) | FLOW | one held high note, warm, almost nothing; it follows her out of the frame | 0:20 |
 | MUS_P2C07_A | Wedding at Upaplavya | FLOW | joyous wedding song with wordless women's chorus, shehnai, drums | 2:00 |
 | MUS_P2C07_B | Kṛṣṇa's choice | FLOW | THM_KRISHNA, a small smile in music | 1:30 |
 | MUS_P2C07_C | Śalya trapped | FLOW | ironic feast cue | 1:00 |

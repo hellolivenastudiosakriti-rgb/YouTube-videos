@@ -76,7 +76,7 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 
 ---
 
-## 3. Every place of Films 1A and 1B up to B27
+## 3. Every place of Films 1A and 1B up to B28
 
 | PLACE | STATE | WINDOW (CE) | HOW IT LOOKS NOW | NEVER CHANGES |
 |---|---|---|---|---|
@@ -233,8 +233,12 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 | LOC_MATSYA_BORDER | the river road and the first fields | 4.5.1 – 4.5.8 | days on the wild southern bank; then ploughed land, low sun | seen once; her father's country is across the water (4.5.3) |
 | LOC_VIRATA_COURT | the six come | 4.6.1 – 4.11.13 | painted timber, golden bulls, a warm noisy court; morning sun through the east door; cattle yard and stable yard in gold dust | plan §2.5; the brass water-bowl near the door [DESIGN] |
 | LOC_VIRATA_COURT | the months | 4.12.1 – 4.12.32 | the same hall, at ease now: a ring of cushions round a dice board, cups, lamps at the dance; the yard with trained horses and kneeling bulls | plan §2.5; Kaṅka always at the king's left hand |
+| LOC_VIRATA_COURT | the kick | 4.15.6 – 4.15.36 | the same hall in the morning; the sun stands in the east door and throws long shadows up the floor to the dice board; laughter, then nothing | plan §2.5: the doorway; it comes back in 4.65 (B42) |
 | LOC_VIRATA_PALACE | the queen's house; the girls' house; six rooms | 4.8.1 – 4.11.13 | terrace over the street; the queen's court with trees (4.8.22); a lamp-lit dance room; six small rooms round one dark yard [DESIGN] | the trees; the painted door that closes behind her |
 | LOC_VIRATA_PALACE | the months | 4.12.5 – 4.12.32 | the lane behind the kitchen, five small lamps; the inner court with a latticed gallery above it, torches; the queen's room with a bronze mirror [DESIGN] | charcoal strokes low on the kitchen wall: one a month; ten when B28 begins (4.13.1) |
+| LOC_VIRATA_PALACE | the tenth month | 4.13.1 – 4.14.20 | a pillared passage; the queen's room, flowers on the door for the feast day; the open court, low sun | ten strokes on the kitchen wall |
+| LOC_VIRATA_PALACE | after the kick | 4.15.36 – 4.15.41 | the queen's room by day; the bronze mirror, empty | the same mirror as `P2C05S49-11` |
+| LOC_KICHAKA_HOUSE | the feast laid for two | 4.14.7 – 4.15.6 | gold garlands, wine jars; a golden vessel left lying on the floor [DESIGN] | a short run from the hall |
 | LOC_VIRATA_RANGA | the festival | 4.12.12 – 4.12.26 | full day, flags, dust; seen once | the king's stand in the west, as in his hall [DESIGN] |
 | LOC_SHAMI_CREMATION | the hiding | 4.5 | late light [DESIGN: the CE gives no time], the same evening in `P2C01S01`–`S03` and `P2C05S41`; one long bundle high up, one wrapped body tied to the trunk | the hill, the great śamī, the path below |
 | LOC_SHAMI_CREMATION | the taking down | 4.38 – 4.41 | ten months later, the ropes grey, the corpse a bundle of bones [DESIGN] | the same branch |

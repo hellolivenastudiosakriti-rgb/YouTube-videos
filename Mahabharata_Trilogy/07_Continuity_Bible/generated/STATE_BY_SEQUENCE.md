@@ -1610,3 +1610,20 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 - `LOC_VIRATA_COURT`: the months
 - `LOC_VIRATA_PALACE`: the months
 - `LOC_VIRATA_RANGA`: the festival
+
+## B28 · Kīcaka; the kick · year 54
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| DRP_E | Draupadi · Sairandhrī | ~50 |
+| YUD_F | Yudhishthira · Kaṅka | ~54 |
+| BHM_F | Bhima · Ballava (cook) | ~53 |
+| VRT_A | Virata · Rājā | ~71 |
+| SDS_A | Sudeshna · — | ~46 |
+| KCK_A | Kichaka · — | ~41 |
+
+**Places:**
+- `LOC_KICHAKA_HOUSE`: the feast laid for two
+- `LOC_VIRATA_COURT`: the kick
+- `LOC_VIRATA_PALACE`: the tenth month
+- `LOC_VIRATA_PALACE`: after the kick

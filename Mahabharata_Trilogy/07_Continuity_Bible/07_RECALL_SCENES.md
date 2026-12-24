@@ -109,6 +109,11 @@ CE verses in the last column are the later places that speak of the moment.
 | P2C05S49-03 | the fan stops above the lions | DRP_E | 4.18.2–6 (B29: she tells Bhīma, and what the queen said) |
 | P2C05S49-05 | the queen looks at the sairandhrī's face, and says something behind her hand | SDS_A, DRP_E | 4.18.3–6 (B29) |
 | P2C05S49-06 | Bṛhannaḍā sings and turns in the hall | ARJ_G, VRT_A | 4.18.9–21 (B29: "he is a dancer of girls") |
+| P2C06S04-06 | a hand closes in long hair (as in `P1C07S10`) | DRP_E, KCK_A | 4.16–4.20 (B29: she tells Bhīma); 4.36.37 (the same words for Arjuna and Uttara, B36) |
+| P2C06S04-07 | the shadow of a foot over the dice board; the die | YUD_F, VRT_A | 4.17.5; 4.20.29 (B29) |
+| P2C06S04-08 | the commander falls like a tree cut at the root | KCK_A, X_MATSYA_COURT | 4.21 (B29) |
+| P2C06S04-10 | thumb upon thumb, and a sidelong glance | YUD_F, BHM_F | 4.20.2 (B29: "he stopped me with a sidelong glance") |
+| P2C06S05-01 | she stands in the east door, the sun behind her | DRP_E | 4.65 (B42: the same door, the royal seats) |
 | P2C05S47-10 | five men look at an empty corner | YUD_F, BHM_F, ARJ_G, SAH_F, NAK_F | 4.18–4.19 (B29) |
 | P1C06S43-01…08 | Śiśupāla and the discus | SHP_A, KRS_A | 3.15.3; 5.22.25–28; 5.128.47 |
 | P1C06S45-02…08 | the crystal floor; the pool; the laughter | DUR_C, DUR_F, BHM_D | P1C06S47, S49 (used, warped); P1C06S46 |
