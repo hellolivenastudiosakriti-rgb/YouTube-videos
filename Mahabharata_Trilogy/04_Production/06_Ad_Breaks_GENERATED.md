@@ -82,13 +82,13 @@
 |---|---|---|---|---|
 | 1 | 6:15 | P2C02S07 EXT. HIMĀLAYA — FOUR MONTHS OF TAPAS | Ṛṣi: "…वह दिशाओं को धुएँ से भर रहा है।" Śiva: "मैं उसके मन में स्थित संकल्प को जानता हूँ।" | P2C02S08 EXT. HIMĀLAYA — THE KIRĀTA COMES; MŪKA |
 
-## P2C03 · अमरावती और हनुमान (27:15) — 3 breaks
+## P2C03 · अमरावती और हनुमान (31:15) — 3 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 7:05 | P2C03S12 INLAY — "WHERE HAVE YOU GONE, GAMBLER?" | Paason ka raaz milte hi Kali zeher ugalta hua nikalta hai. | P2C03S13 INLAY — A SINGLE STAKE |
-| 2 | 13:52 | P2C03S22 EXT. PRABHĀSA — DAY — "TRUTH, NOT THE KINGDOM" | "धिक्कार है पाप-बुद्धि वाले भरत-प्रधानों को!" | P2C03S23 EXT. THE GATE OF KURUKṢETRA — "I SEE THE ONE WITH WHITE HORSES" |
-| 3 | 20:35 | P2C03S34 EXT. THE GOLDEN PLANTAINS — "WHO IS THIS HANUMĀN?" | Bhīma Hanumān ko Hanumān ke naam se dhamkate hain. | P2C03S35 EXT. THE GOLDEN PLANTAINS — THE TAIL — ELEVATION #2 |
+| 1 | 7:40 | P2C03S13 INLAY — A SINGLE STAKE | Ek daav: Damayantī, saara dhan, praan. | P2C03S14 EXT. KĀMYAKA — NIGHT — THE HEART OF DICE |
+| 2 | 15:43 | P2C03S26 EXT. THE RIDGE PATH — "FOR FIVE YEARS" | "…इसी से जलता हूँ, वृकोदर।" | P2C03S27 EXT. GANDHAMĀDANA — THE STORM |
+| 3 | 23:15 | P2C03S38 EXT. THE GOLDEN PLANTAINS → THE GOLDEN RIVER — "ON VIJAYA'S BANNER" | Yeh vachan yuddh tak jaayega: dhvajā par baitha vānar. | P2C03S39 EXT. KUBERA'S LAKE — "KINGS DO NOT BEG" |
 
 ## P2C04 · अजगर, गंधर्व, जयद्रथ (25:35) — 2 breaks
 

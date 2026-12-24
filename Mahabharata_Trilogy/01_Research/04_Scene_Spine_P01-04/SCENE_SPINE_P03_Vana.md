@@ -970,10 +970,15 @@ The whole tale is `EXT`.
 **VA-17-01 · "Four years have passed"; north to Gandhamādana** · `MAIN` (short) · CE 3.155.1–88
 - Lines (CE): Yudhiṣṭhira: "Four years have passed in the forest; Bībhatsu set the fifth year at Mount Śveta — he said, 'I will live five years learning weapons'" (3.155.3–5).
 - They reach the Himavat on the 17th day (3.155.15); seven nights at Vṛṣaparvan's, where they leave the brāhmaṇas (3.155.19–22); Mount Śveta, Mālyavat, Gandhamādana; "no one fell behind" (3.155.31). Lines (CE): "We have reached a non-human path" (3.155.70).
+- They leave their best clothes and ornaments with Vṛṣaparvan (3.155.22): no gold on Bhīma's arms after this.
+- Lines (CE), exact: "Look, Bhīma, at these playgrounds of the gods; we have reached a path that is not for men" (3.155.70).
+- Film: B15.1.
 
 **VA-17-02 · Ārṣṭiṣeṇa: "Stay until you see Arjuna"** · `MAIN` (short) · CE 3.155.89–3.156
 - Ārṣṭiṣeṇa, "thin, all veins", questions Yudhiṣṭhira on dharma: "the ancestors weep and laugh at a descendant's deeds" (3.156.12–13).
 - Lines (CE): "Beyond this summit rākṣasas kill the rash; stay here, eat fruits, until you see Arjuna; then you will rule the earth" (3.156.20–31).
+- Lines (CE), exact: "They say that when a son or a grandson is born in their own line, the fathers in the world of the fathers both grieve and laugh: What shall we get by his bad deeds? What fine thing by his good ones?" (3.156.12–13). "Here all beings hate a man who is even a little rash, and the rākṣasas strike him" (3.156.22). "Stay here until you see Arjuna" (3.156.30).
+- Film: B15.2.
 
 ---
 
@@ -984,29 +989,45 @@ The whole tale is `EXT`.
 - Lines (CE): Ghaṭotkaca: "I will be there when the time for action comes" (3.157.10).
 - Garuḍa snatches a great serpent from a lake; the wind drops five-coloured flowers (3.157.14–17).
 - Film: the set-up for Ghaṭotkaca's return in the war.
+- He had said this and gone already (3.157.10). The word is kept first on the way down (3.173.20).
+- Film: B15.2–B15.3.
 
 **VA-18-02 · Draupadī's dare** · `MAIN` · CE 3.157.18–25
 - Lines (CE): Draupadī to Bhīma, alone: "Your brother at Khāṇḍava held off Gandharvas, Nāgas and Indra and won Gāṇḍīva; you too have Indra-like strength. Drive the rākṣasas off this peak so your friends can see the summit without fear; I have long wanted to see it, relying on your arm" (3.157.18–24).
 - Bhīma takes it "like a blow", like a good bull struck (3.157.25).
+- Lines (CE), exact: "For a long time my mind has been set on this, Bhīma: I wish to see this peak, relying on your arms" (3.157.24).
+- ⚠ Not CE: her wish to worship the gods with the flowers and the lotus she asks for (*0802); "with Vāsudeva's help" (*0803).
+- Film: B15.3.
 
 **VA-18-03 · Bhīma kills Maṇimat** · `MAIN` · CE 3.157.26–70
 - He climbs armed, sees Kubera's golden palace, blows his conch (3.157.33–40); routs the yakṣas and rākṣasas (3.157.43–51).
 - Lines (CE): Maṇimat: "What will you tell the Lord of Wealth — many beaten by one man?" (3.157.52–54).
-- Maṇimat's flaming spear pierces Bhīma's right arm (3.157.61–62); Bhīma breaks the trident, leaps into the sky and kills him with his mace (3.157.63–69).
+- Maṇimat's flaming spear pierces Bhīma's right arm (3.157.61–62); Bhīma breaks the trident, leaps into the sky and kills him with the thrown mace (3.157.63–69).
 - ⚠ Not CE: the alternative line for Maṇimat's death (*0811).
+- He THROWS the mace: "leaping into the sky, whirling the mace, he threw it… like Indra's bolt" (3.157.67–68).
+- Lines (CE), exact: "One man has beaten many in battle! When you reach Kubera's house, what will you tell the Lord of Wealth?" (3.157.54).
+- Film: B15.4–B15.5.
 
 **VA-18-04 · "Like a lie in a muni"** · `MAIN` (short) · CE 3.158.1–12
 - The brothers leave Draupadī with Ārṣṭiṣeṇa, climb armed, find Bhīma and embrace him.
 - Lines (CE): Yudhiṣṭhira: "Rashly or in delusion, Bhīma, you did a sin; it does not suit you, like a lie in a muni; a deed the gods hate; don't do it again if you want to please me" (3.158.10–12).
+- Lines (CE), exact: "From rashness or from delusion, Bhīma, you have done this sin. Hero, it does not suit you, like a lie in a muni" (3.158.10). The last half-verse (3.158.12ef) is word for word 3.153.27cd: keep the same Hindi.
+- Film: B15.6.
 
 **VA-18-05 · Kubera comes; the curse lifted** · `MAIN` · CE 3.158.13–59
 - Kubera, angry at "a second offence", comes with his yakṣas (3.158.21–28), and is pleased on seeing the Pāṇḍavas (3.158.30). The brothers stand with joined palms; Bhīma stands with bow and arrows, wounded but unafraid (3.158.38–40).
 - Lines (CE): Kubera: "Don't be angry with Bhīma; they were killed by Time; your brother was the instrument… I am freed from a terrible curse" (3.158.41–48).
 - The curse: flying over Agastya's tapas by the Yamunā, Maṇimat spat on his head (3.158.54). Agastya: "He and your army will be killed by a man; you will be freed when you see that man" (3.158.55–58).
+- Bhīma stands before him with "a garland of gold on his head" (3.158.38).
+- Lines (CE), exact: the rākṣasas: "The mountain is taken, we have got away, and your friend Maṇimat is killed. It is the work of a man; do what comes next" (3.158.20). Kubera: "How?" (3.158.21); "Let it be yoked!" (3.158.22); "Do not be angry with Bhīmasena. Time had killed them already; your younger brother is the instrument" (3.158.42), almost the words of the Gītā (6.33.33); "Bhīma, this rash thing that you did for Kṛṣṇā is not on my mind… today I am freed from a terrible curse" (3.158.45–46).
+- Film: B15.7–B15.9.
 
 **VA-18-06 · "Discipline him"** · `MAIN` (short) · CE 3.159
 - Lines (CE): Kubera: "This Bhīmasena knows no dharma, is proud, childish, intolerant, fearless — discipline him" (3.159.9). "Stay at Ārṣṭiṣeṇa's; yakṣas will guard and feed you" (3.159.10–14). Śaṃtanu, in Indra's world, asks after Yudhiṣṭhira (3.159.17–24).
 - Bhīma lays down spear, mace, sword and bow and bows to Kubera (3.159.25). Lines (CE): "Guḍākeśa, sent by Maghavan himself, will soon come" (3.159.28).
+- Lines (CE), exact: "This Bhīmasena does not know dharma; he is proud, childish in mind, unforbearing, without fear. Teach him, best of men" (3.159.9). "Dhanaṃjaya, his weapons learned, will very soon arrive, sent by Indra himself" (3.159.28).
+- ⚠ Not CE: "look straight, not crooked; speak truth" (*0824).
+- Film: B15.9.
 
 ---
 

@@ -476,11 +476,21 @@ How to read a note:
 **B15 · Maṇimat; Kubera (0:58–1:02)**
 - **QUIET@58:** caption: "Four years have passed" (3.155.3–5). Ārṣṭiṣeṇa, "thin, all veins": "stay here… until you see Arjuna" (3.156.20–31). Ghaṭotkaca leaves: "I will be there when the time for action comes" (3.157.10).
 - **HOOK@59 · Draupadī's dare,** alone with Bhīma: drive the rākṣasas off the peak; "I have long wanted to see it, relying on your arms" (3.157.18–25). He takes it "like a blow" (3.157.25).
-- **SET@60:** Kubera's golden palace; the conch. Maṇimat: "What will you tell the Lord of Wealth — many beaten by one man?" (3.157.52–54). A flaming spear pierces Bhīma's right arm; he leaps into the sky and kills him with his mace (3.157.61–69).
+- **SET@60:** Kubera's golden palace; the conch. Maṇimat: "What will you tell the Lord of Wealth — many beaten by one man?" (3.157.52–54). A flaming spear pierces Bhīma's right arm; he leaps into the sky and kills him with the thrown mace (3.157.61–69).
 - **QUIET@61:**
   - Yudhiṣṭhira: "it does not suit you, like a lie in a muni" (3.158.10–12);
   - Kubera comes angry, and is pleased on seeing them: "they were killed by Time… I am freed from a terrible curse" (3.158.41–48);
   - "This Bhīmasena… discipline him" (3.159.9). Bhīma lays down spear, mace, sword and bow and bows (3.159.25). "Guḍākeśa… will soon come" (3.159.28).
+- **Notes from the screenplay (24 Dec):**
+  - Nine scenes, 4:00, 16 spoken lines, 48 pādas checked. Speech 67%.
+  - The caption "four years have passed" is now Yudhiṣṭhira's own line by the fire (3.155.3).
+  - Bhīma's armlets stay with Vṛṣaparvan (3.155.22); on the peak he has a garland of gold on his head (3.158.38). Looks `BHM_U` and `BHM_V` (the right arm pierced, 3.157.62).
+  - The mace is thrown (3.157.67–68).
+  - "Time had killed them already; your younger brother is the instrument" (3.158.42) prepares the Gītā line 6.33.33.
+  - "Do not do it again if you wish to please me" (3.158.12) repeats B14's words (3.153.27) exactly.
+  - Draupadī is not on the peak (3.158.3).
+  - Production: new scenes `P2C03` S46–S54 (4:00). `P2C03` ≈30:45 – 62:00. Part 2 is 190:50.
+- **Screenplay:** `../03_Screenplays/1B/B15_Maniman_Kubera.md` (v1, 24 Dec).
 
 **B16 · Arjuna comes down (1:02–1:07)**
 - **HOOK@62:** "a month passed with difficulty on that mountain" (3.161.13–16). Indra's chariot comes down out of the sky.

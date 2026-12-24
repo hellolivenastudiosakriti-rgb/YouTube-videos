@@ -1260,3 +1260,30 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 - `LOC_BADARI`: Nara and Nārāyaṇa's hermitage
 - `LOC_GANDHAMADANA`: passed by Pāṇḍu; the Pāṇḍavas' climb
 - `LOC_KUBERA_LAKE`: the lotus lake of Kubera
+
+## B15 · Maṇimat; Kubera · year 47
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| DRP_D | Draupadi · Vanavāsinī | ~43 |
+| YUD_E | Yudhishthira · Vanavāsī | ~47 |
+| BHM_E | Bhima · Vanavāsī | ~46 |
+| BHM_U | Bhima · The climb to Kubera's peak | ~46 |
+| BHM_V | Bhima · On the peak, wounded | ~46 |
+| NAK_E | Nakula · Vanavāsī | ~44 |
+| SAH_E | Sahadeva · Vanavāsī | ~44 |
+| DHM_A | Dhaumya · — | looks 50–60 (truly 50–85) |
+| GHT_A | Ghatotkacha · Born of Hiḍimbā | ageless |
+| KUB_A | Kubera · — | ageless |
+| LMS_A | Lomasha · — | 70 |
+| VRP_A | Vrshaparvan · — | 70 |
+| ARS_A | Arshtishena · — | ageless |
+| MNM_A | Manimat · — | ageless |
+| AGT_A | Agastya · At tapas by the Yamunā | ageless |
+
+**Places:**
+- `LOC_ARSHTISHENA_ASHRAMA`: the hermitage below the peak
+- `LOC_BADARI`: Nara and Nārāyaṇa's hermitage
+- `LOC_GANDHAMADANA`: passed by Pāṇḍu; the Pāṇḍavas' climb
+- `LOC_KUBERA_PEAK`: Kubera's golden houses
+- `LOC_YAMUNA_BANK`: Agastya's tapas, told by Kubera

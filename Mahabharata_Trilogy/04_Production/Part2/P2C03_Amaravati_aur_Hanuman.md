@@ -1,6 +1,6 @@
-# P2C03 · अमरावती और हनुमान — भाग २, अध्याय ३ (≈30:45 – 58:00)
+# P2C03 · अमरावती और हनुमान — भाग २, अध्याय ३ (≈30:45 – 62:00)
 **Logline:** Mātali ke rath se Arjuna taaron ke beech Amarāvatī pahunchte hain; Indra unhe apne singhaasan par bithaate hain, paanch saal vajra aur Citrasena se nritya-geet. Hāstinapura mein Dhṛtarāṣṭra darte hain, aur Saṃjaya batate hain ki Kṛṣṇa ne Arjuna ka sārathi banna maan liya hai. Kāmyaka mein ṛṣi Bṛhadaśva Yudhiṣṭhira ko raja Nala ki katha sunaate hain, jo jue mein sab haara aur phir jeeta, aur unhe paason ka poora raaz dete hain. Phir Yudhiṣṭhira apna dar bolte hain (Karṇa, yug ke ant ki aag), Lomaśa Indra ka sandesh laate hain, aur bhai chhaal ke upar kavach pehenkar tīrthayātrā par nikalte hain: Vaitaraṇī, Mahendra, Prabhāsa, Kurukṣetra ka dwar. Gandhamādana ke toofan ke baad Draupadī gir padti hai; Bhīma ka raakshas beta Ghaṭotkaca use kandhe par uthakar Badarī le jaata hai. Wahan Bhīma ek boodhe bandar ki poonch nahi utha paata.
-**Chapter hook (end):** Hanumān ka vachan — *"main Arjuna ki dhvaja par baithunga"* — aur ek rākṣas jo brāhmaṇ bankar aaya tha.
+**Chapter hook (end):** Hanumān ka vachan — *"main Arjuna ki dhvaja par baithunga"* — aur Kubera ka: *"Dhanaṃjaya jald aa pahunchenge"*; raja taaron ko dekhte hain.
 
 ---
 
@@ -1087,6 +1087,200 @@
 
 ---
 
+## P2C03S46 · EXT. BADARĪ → THE ROAD NORTH — FOUR YEARS · ⏱ 0:30
+- **LOC:** LOC_BADARI (evening), LOC_GANDHAMADANA (the road, days)
+- **CAST:** YUD_E, BHM_E, NAK_E, SAH_E, DRP_D, LMS_A, DHM_A, GHT_A, VRP_A, X_RAKSHASA, X_BRAHMIN
+- **CE:** 3.155.1–88 ("four years have passed… about the fifth, on Mount Śveta" 3.155.3–4; "we will see him come back from the world of the gods" 3.155.6; on foot and carried by rākṣasas 3.155.12; the seventeenth day 3.155.15; seven nights with Vṛṣaparvan, the good clothes and ornaments left there 3.155.19–22; no one left behind 3.155.31; trees of all seasons, peacocks, four-tusked elephants in a beryl lake 3.155.39–77; "a path not for men" 3.155.70. NOT CE: *0787–*0798)
+- **HOOK:** Chaar baras, aur ek khaali jagah aag ke paas.
+- **MUSIC:** MUS_P2C03_O
+- **SFX:** —
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 7×2 | F2V | YUD_E, BHM_E, NAK_E, SAH_E, DRP_D | the family round one low fire under the great jujube; he speaks to the flames; on the second half slow push to a place in the circle where nobody sits | (3.155.1–6) | L01 | fire |
+| 02 | 3 | T2V | GHT_A, X_RAKSHASA, LMS_A, X_BRAHMIN | giants walking a ridge line with people on their shoulders; then a file of people on foot | (3.155.10–15) | — | wind |
+| 03 | 2 | F2V | VRP_A, YUD_E | an old royal seer's gate among flowering trees: a folded bundle of silk and gold is put into his hands | (3.155.16–23) | — | — |
+| 04 | 3 | T2V | DHM_A, DRP_D, LMS_A, NAK_E, SAH_E | a white mountain like a cloud, then a wood with every season at once: fruit, flower, peacocks with open tails; nobody has fallen behind | (3.155.24–68) | — | peacocks |
+| 05 | 8 | F2V | YUD_E, BHM_E | MS from behind the two brothers on a ledge, then round to his face: four-tusked elephants stir a blue-green lake far below | (3.155.69–88) | L02 | — |
+
+**DIALOGUE**
+- L01 · YUD_E · VOX_05 · [quiet, to the fire] वन में कुशल से घूमते चार बरस बीत गए। अर्जुन ने पाँचवें बरस के आसपास श्वेत पर्वत पर मिलना तय किया है।… वहाँ हम गांडीवधारी को, अस्त्र पाकर, देवलोक से लौटा देखेंगे। {CE 3.155.3–4b, 6}
+- L02 · YUD_E · VOX_05 · [full of wonder, like a boy] भीम, चारों ओर ये सुंदर देश देखो, देवताओं के क्रीड़ा-स्थान। हम उस राह पर आ पहुँचे हैं, जो मनुष्यों की नहीं।… {CE 3.155.70}
+
+---
+
+## P2C03S47 · EXT. ĀRṢṬIṢEṆA'S HERMITAGE — "THE FATHERS GRIEVE AND LAUGH" · ⏱ 0:34
+- **LOC:** LOC_ARSHTISHENA_ASHRAMA (day)
+- **CAST:** ARS_A, YUD_E, BHM_E, NAK_E, SAH_E, DRP_D, DHM_A, GHT_A
+- **CE:** 3.155.89–3.157.13 (thin, all veins 3.155.90; he bows, saying his name 3.156.1; the questions 3.156.6–11; "the fathers grieve and laugh" 3.156.12–13; drums on the peak; hear them from here 3.156.19–20; "even a little rash… stay until you see Arjuna" 3.156.22, 30; the fifth year 3.157.9; "I will be there when the time for action comes" 3.157.10. NOT CE: *0798a an answer by Yudhiṣṭhira)
+- **HOOK:** Woh sabse bolte hain; par ek hi aadmi upar dekh raha hai.
+- **MUSIC:** — (near silence)
+- **SFX:** —
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 2 | T2V | ARS_A | a tiny hut under trees bent with fruit; above it, very high, something golden catches the sun | (3.155.89) | — | bees |
+| 02 | 3 | F2V | ARS_A, YUD_E, DRP_D, BHM_E, NAK_E, SAH_E, DHM_A | they bow one by one; a hand that is only veins lifts each head | (3.155.90–3.156.5) | — | — |
+| 03 | 7×2 | F2V | ARS_A, YUD_E | MCU of the old face, half in play; on the second half the king's eyes go down | (3.156.6–14) | L01 | leaves |
+| 04 | 6×2 | F2V | ARS_A, BHM_E | he lifts a finger to the peak, and everybody looks at the finger; rack focus: Bhīma looks at the peak | (3.156.15–31) | L02 | very far, a drum |
+| 05 | 3 | F2V | GHT_A, BHM_E | [BRIDGE] a kneeling mountain touches his father's feet; the next moment there is only sky | (3.157.1–13) | L03 | one beat of huge wings of wind |
+
+**DIALOGUE**
+- L01 · ARS_A · VOX_U76 · [old, dry, a smile in it] कहते हैं, अपने कुल में बेटा या पोता जन्मे, तो पितृलोक के पितर रोते भी हैं, हँसते भी: 'इसके पाप से हमें क्या मिलेगा? और इसके पुण्य से क्या शुभ मिलेगा?' {CE 3.156.12–13}
+- L02 · ARS_A · VOX_U76 · [no smile now] यहाँ ज़रा-सी चपलता करने वाले मनुष्य से भी सब प्राणी द्वेष करते हैं, और राक्षस उसे मारते हैं।… अर्जुन के दर्शन होने तक यहीं रहो। {CE 3.156.22, 30cd}
+- L03 · GHT_A · VOX_54 · [deep, simple, a promise] काम के समय आ पहुँचूँगा। {CE 3.157.10a}
+
+---
+
+## P2C03S48 · EXT. A LEDGE ABOVE THE HERMITAGE — THE DARE · ⏱ 0:35
+- **LOC:** LOC_ARSHTISHENA_ASHRAMA (a lonely ledge, day)
+- **CAST:** DRP_D, BHM_E, BHM_U, CR_SUPARNA
+- **CE:** 3.157.14–29 (Suparṇa takes the great nāga 3.157.14; the mountain shakes 3.157.15; flowers of five colours 3.157.17; "at Khāṇḍava your brother… you too" 3.157.20–21; "let the rākṣasas leave this mountain" 3.157.22; "relying on your arms" 3.157.24; like a blow to a good bull 3.157.25; gold-backed bow, sword, quivers 3.157.28. NOT CE: *0802 her worship and her pain; *0803 "with Vāsudeva's help"; *0805)
+- **HOOK:** Ek khwahish; use sunaai deta hai taana.
+- **MUSIC:** MUS_P2C03_G
+- **SFX:** SFX_EARTH_TREMOR
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | T2V | CR_SUPARNA | a wing as wide as a valley; a lake opens, and a hooded shape as long as a river goes up in the claws; trees snap | (3.157.14–15) | — | SFX_EARTH_TREMOR |
+| 02 | 2 | T2V | — | quiet: from over the golden peak five colours of flowers come down slowly | (3.157.16–17) | — | — |
+| 03 | 7×3 | F2V | DRP_D, BHM_E | two-shot on the ledge, the peak behind them; she counts it out, a flower in her palm for each point; third part, on "strength of arm", she looks up at him | (3.157.18–23) | L01 | wind |
+| 04 | 6 | F2V | DRP_D | MCU: not a dare at all now, a wish; her eyes on the peak | (3.157.24) | L02 | — |
+| 05 | 3 | F2V | BHM_U | [DESIGN] close on hands: bow, sword, quivers, a garland of gold wound round matted hair; he has not said a word, and he is already walking | (3.157.25–29) | — | the flowers stirred by his step |
+
+**DIALOGUE**
+- L01 · DRP_D · VOX_12 · [bright, counting] खांडव में तुम्हारे सत्यप्रतिज्ञ भाई ने गंधर्वों, नागों, राक्षसों को और इंद्र को भी रोका,… और गांडीव पाया। तेज तुममें भी बहुत बड़ा है, और बाहुबल भी,… इंद्र के बल जैसा। तुम्हारी बाँहों के वेग से डरकर सब राक्षस यह पर्वत छोड़ें, और दसों दिशाओं में चले जाएँ। {CE 3.157.20–22}
+- L02 · DRP_D · VOX_12 · [low, a wish] बहुत समय से मेरा मन इसी पर लगा है, भीम: तुम्हारे बाहुबल के सहारे यह शिखर देखूँ। {CE 3.157.24}
+
+---
+
+## P2C03S49 · EXT. KUBERA'S PEAK — THE CONCH · ⏱ 0:18
+- **LOC:** LOC_KUBERA_PEAK (day)
+- **CAST:** BHM_U, X_YAKSHA_GUARD, X_KRODHAVASHA
+- **CE:** 3.157.30–51 (the path for one man 3.157.33; no weariness, no fear 3.157.32; golden crystal houses 3.157.35; the net of jewels 3.157.38; like a mountain, his life given up 3.157.39; the conch, the bowstring, the palms 3.157.40; like the sun behind clouds 3.157.47–48; they drop their arms and run south 3.157.51. NOT CE: *0806 the dancing women, his sadness; *0807–*0809)
+- **HOOK:** Itni khoobsurat jagah, aur woh shankh honthon tak le jaata hai.
+- **MUSIC:** MUS_P2C03_P
+- **SFX:** SFX_CONCH_PAUNDRA
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | T2V | BHM_U | a dizzy cliff, a path as wide as one foot, one man climbing it upright, the mace on his shoulder | (3.157.30–34) | — | his even breath |
+| 02 | 4 | F2V | BHM_U | over his shoulder as he comes up: houses of gold and crystal under a net of jewels, blossoms of every colour, not a soul | (3.157.35–38) | — | small wind-bells |
+| 03 | 4 | F2V | BHM_U | low angle: he stands like a rock, fills his chest, and blows; a flock of bright birds leaves every roof | (3.157.39–40) | — | SFX_CONCH_PAUNDRA |
+| 04 | 4 | ING | BHM_U, X_YAKSHA_GUARD, X_KRODHAVASHA | STY_ACTION, high angle: a dark ring closes on him from ground and air; for a moment he is gone, then arrows come out of the ring on all sides like rays | (3.157.41–49) | — | iron rain |
+| 05 | 3 | T2V | X_YAKSHA_GUARD, X_KRODHAVASHA | bright weapons left lying on golden steps; huge backs running | (3.157.50–51) | — | — |
+
+**DIALOGUE**
+
+
+---
+
+## P2C03S50 · EXT. KUBERA'S PEAK — MAṆIMAT · ⏱ 0:25
+- **LOC:** LOC_KUBERA_PEAK (day)
+- **CAST:** MNM_A, BHM_U, BHM_V, X_YAKSHA_GUARD, X_KRODHAVASHA
+- **CE:** 3.157.52–70 (Vaiśravaṇa's friend with trident and mace 3.157.52; "one man has beaten many…" 3.157.54; the thrown mace that arrows cannot stop 3.157.57–60; the iron spear through the right arm, in flames 3.157.61–62; the trident broken 3.157.65–66; the leap, the mace THROWN like Indra's bolt 3.157.67–68; the rest go east 3.157.70. NOT CE: *0811 a blow on the head)
+- **HOOK:** Pehla dushman jo us par hansta hai, aur use ghaayal karta hai.
+- **MUSIC:** MUS_P2C03_P
+- **SFX:** SFX_MACE_SWING, SFX_EARTH_TREMOR
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 8 | F2V | MNM_A, X_YAKSHA_GUARD, X_KRODHAVASHA | the runners split round one who does not move: chest like a gate, a trident, almost a smile | (3.157.52–54) | L01 | the running stops |
+| 02 | 4 | ING | MNM_A, BHM_U | STY_ACTION: a mace flies like lightning; arrows burst on it and it does not slow; Bhīma turns his body one hand's width | (3.157.55–60) | — | SFX_MACE_SWING |
+| 03 | 3 | ING | BHM_V | and in that turn a burning spear goes through the right arm and out into the ground; his face first surprised, then glad | (3.157.61–64) | — | a hiss of fire |
+| 04 | 3 | ING | BHM_V, MNM_A | running: a flaming trident breaks on the head of the mace | (3.157.65–66) | — | iron breaking |
+| 05 | 4 | ING | BHM_V | slow motion: he goes up against the sun, whirls the mace, and lets it go | (3.157.67) | — | all sound out |
+| 06 | 3 | T2V | X_YAKSHA_GUARD | the bolt lands beyond a wall; dust; the net of jewels swings over an empty court; far figures run toward the east | (3.157.68–70) | — | SFX_EARTH_TREMOR, then bells |
+
+**DIALOGUE**
+- L01 · MNM_A · VOX_U77 · [amused, not raising his voice] एक मनुष्य ने युद्ध में बहुतों को हरा दिया! कुबेर के भवन पहुँचकर धनेश्वर से क्या कहोगे? {CE 3.157.54}
+
+---
+
+## P2C03S51 · EXT. KUBERA'S PEAK — "LIKE A LIE IN A MUNI" · ⏱ 0:18
+- **LOC:** LOC_KUBERA_PEAK (late day)
+- **CAST:** YUD_E, BHM_V, NAK_E, SAH_E
+- **CE:** 3.158.1–13 (Draupadī left with Ārṣṭiṣeṇa 3.158.3; Bhīma among the fallen, like Indra 3.158.5–6; the embraces 3.158.7; "from rashness or delusion… like a lie in a muni" 3.158.10; "do not do it again if you wish to please me" 3.158.12; he falls silent, thinking 3.158.13. NOT CE: *0812–*0814)
+- **HOOK:** Wahi vaakya, wahi bhai, doosri baar.
+- **MUSIC:** — (nothing)
+- **SFX:** —
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | F2V | BHM_V, YUD_E, NAK_E, SAH_E | the three come up the narrow path, bows in hand, and stop; then they step over great dark shapes and hold him | (3.158.1–8) | — | wind-bells |
+| 02 | 7×2 | F2V | YUD_E, BHM_V | side by side on a golden step, the elder binding the arm with a strip of bark cloth [DESIGN]; he speaks without raising his eyes from the knot | (3.158.9–12) | L01 | — |
+| 03 | 1 | F2V | YUD_E | the knot is tied; he says nothing more | (3.158.13) | — | — |
+
+**DIALOGUE**
+- L01 · YUD_E · VOX_05 · [very low, not angry, worse] साहस से, या मोह से, भीम, तुमने यह पाप किया। वीर, यह तुम्हें शोभा नहीं देता, जैसे मुनि को झूठ।… यदि मेरा प्रिय चाहते हो, तो फिर ऐसा मत करना। {CE 3.158.10, 12ef}
+
+---
+
+## P2C03S52 · EXT. KUBERA'S GATE — "LET IT BE YOKED!" · ⏱ 0:16
+- **LOC:** LOC_KUBERA_PEAK (the king's gate, late day)
+- **CAST:** KUB_A, X_KRODHAVASHA, X_YAKSHA_GUARD, CR_KUBERA_RATHA, X_GANDHARVA_WARRIOR
+- **CE:** 3.158.14–28 (hair loose, clothes bloody, no weapons 3.158.16; "the mountain is taken… your friend Maṇimat is killed" 3.158.20; eyes red: "how?" 3.158.21; the second offence, "let it be yoked" 3.158.22; the chariot like a cloud, gāndharva horses 3.158.23–25; the golden, red-eyed host 3.158.27–28. NOT CE: *0815–*0818)
+- **HOOK:** Jo kal hansa tha, aaj uski aankhein laal hain.
+- **MUSIC:** MUS_P2C03_Q
+- **SFX:** —
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 5×2 | F2V | X_KRODHAVASHA, X_YAKSHA_GUARD, KUB_A | the bruised guards fall on the steps; on the second half the golden lord gets up | (3.158.14–20) | L01 | — |
+| 02 | 3 | F2V | KUB_A | ECU: the red rises in the eyes; one word; a breath; the order | (3.158.21–22) | L02 | — |
+| 03 | 3 | T2V | CR_KUBERA_RATHA, X_YAKSHA_GUARD, X_GANDHARVA_WARRIOR | a chariot as big as a thundercloud lifts over the roofs, and behind it a sky full of golden giants | (3.158.23–28) | — | a deep hum of praise |
+
+**DIALOGUE**
+- L01 · X_KRODHAVASHA · VOX_U73 · [one of them, out of breath] पर्वत ले लिया गया, हम बच निकले, और आपका सखा मणिमान मारा गया। यह एक मनुष्य का काम है; आगे जो करना हो, कीजिए। {CE 3.158.20}
+- L02 · KUB_A · VOX_U75 · [one word, then an order] कैसे?… रथ जोता जाए! {CE 3.158.21d, 22d}
+
+---
+
+## P2C03S53 · EXT. KUBERA'S PEAK — "TIME HAD KILLED THEM ALREADY" · ⏱ 0:27
+- **LOC:** LOC_KUBERA_PEAK (dusk)
+- **CAST:** KUB_A, YUD_E, NAK_E, SAH_E, BHM_V, CR_KUBERA_RATHA, X_YAKSHA_GUARD, X_GANDHARVA_WARRIOR, X_APSARA
+- **CE:** 3.158.29–48 (he sees them with bows and swords, and is pleased 3.158.30; they bow, like offenders 3.158.33–34; Puṣpaka, made by Viśvakarman 3.158.35; Bhīma, a garland of gold on his head, takes out sharp arrows 3.158.38–40; "Time had killed them already; he is the instrument" 3.158.42; "I am freed from a terrible curse" 3.158.46. NOT CE: *0819–*0820; *0822 Kubera rising to embrace them)
+- **HOOK:** Teen bhai haath jode khade hain; chautha teer nikaal raha hai.
+- **MUSIC:** MUS_P2C03_Q
+- **SFX:** —
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | F2V | KUB_A, CR_KUBERA_RATHA, YUD_E, NAK_E, SAH_E, BHM_V | from the chariot rail: four small ragged men with bows on a golden terrace; the anger goes out of the god's face | (3.158.29–34) | — | the hum stops |
+| 02 | 3 | F2V | BHM_V, YUD_E, NAK_E, SAH_E | three with joined palms; the fourth, gold in his hair, blood on his arm, slowly draws an arrow from the quiver | (3.158.35–40) | — | a feather on leather |
+| 03 | 8 | F2V | KUB_A, YUD_E | MCU: seated on the bright couch, he looks at Bhīma and speaks to the elder | (3.158.41–44) | L01 | — |
+| 04 | 6×2 | F2V | KUB_A, BHM_V | he leans forward to the giant; on the second half the voice drops, like a man putting down a weight | (3.158.45–48) | L02 | — |
+| 05 | 1 | F2V | BHM_V | the arrow goes back into the quiver | (3.158.48) | — | one click |
+
+**DIALOGUE**
+- L01 · KUB_A · VOX_U75 · [warm, reasonable] पांडव, भीमसेन पर क्रोध मत करना। इन्हें काल पहले ही मार चुका था; तुम्हारा छोटा भाई तो निमित्त है। {CE 3.158.42}
+- L02 · KUB_A · VOX_U75 · [easy, then with great relief] भीम, कृष्णा के लिए तुमने जो यह साहस किया, वह मेरे मन में नहीं है।… मैं तुमसे प्रसन्न हूँ। वृकोदर, आज मैं एक घोर शाप से छूट गया। {CE 3.158.45c–f, 46d–f}
+
+---
+
+## P2C03S54 · EXT. THE YAMUNĀ (FLASHBACK) → KUBERA'S PEAK — THE CURSE; "TEACH HIM" · ⏱ 0:37
+- **LOC:** LOC_KUBERA_PEAK (dusk, night), LOC_YAMUNA_BANK (flashback)
+- **CAST:** KUB_A, YUD_E, BHM_V, NAK_E, SAH_E, AGT_A, MNM_A, X_YAKSHA_GUARD, CR_KUBERA_RATHA
+- **CE:** 3.158.49–3.159.35 (the council of the gods at Kuśavatī 3.158.51; Agastya by the Yamunā, arms raised, facing the sun 3.158.52–53; Maṇimat spits on his head 3.158.54; the curse 3.158.55–58; "teach him" 3.159.9; Bhīma lays down spear, mace, sword and bow 3.159.25; "Dhanaṃjaya will very soon arrive" 3.159.28; horses that drag the clouds 3.159.32; the dead taken away 3.159.33; the night in Kubera's houses 3.159.35. NOT CE: *0824 "look straight, not crooked")
+- **HOOK:** Ek ghamandi thook, aur ek poori sena ki maut.
+- **MUSIC:** MUS_P2C03_Q
+- **SFX:** —
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 6×3 | T2V | AGT_A, MNM_A, X_YAKSHA_GUARD | the past, sun-bleached: a cloud of laughing yakṣas crosses the sky above a river; far below one man with raised arms, burning like a fed fire; Maṇimat leans over and spits; third part: the seer turns his face up, and the whole sky goes the colour of flame | (3.158.49–59) | L01 | laughter, cut off |
+| 02 | 7 | F2V | KUB_A, YUD_E, BHM_V | the present, dusk: he counts Bhīma's faults on golden fingers, not unkindly; Bhīma studies his own feet | (3.159.1–9) | L02 | — |
+| 03 | 3 | F2V | BHM_V | spear, mace, sword and bow go down one by one on the gold floor, and the big back bends | (3.159.10–25) | — | iron on stone, softly |
+| 04 | 6 | F2V | KUB_A, YUD_E, CR_KUBERA_RATHA | already on the chariot, half turned, as if remembering a small thing | (3.159.26–28) | L03 | — |
+| 05 | 3 | T2V | YUD_E, NAK_E, SAH_E, BHM_V, CR_KUBERA_RATHA | night on the terrace: horses pull the last clouds away to the west; [BRIDGE] the king looks up at the stars | (3.159.29–35) | — | wind-bells |
+
+**DIALOGUE**
+- L01 · KUB_A (V.O.) · VOX_U75 · [telling an old shame; the curse itself flat and hard] …मेरे सखा मणिमान ने मूर्खता, अज्ञान, घमंड और मोह में आकाश से महर्षि अगस्त्य के सिर पर थूक दिया।… 'यह तुम्हारी इन सेनाओं के साथ मनुष्य के हाथों मारा जाएगा।… उसी मनुष्य को देखकर तुम इस पाप से छूटोगे।' {CE 3.158.52b, 54, 56cd, 57cd}
+- L02 · KUB_A · VOX_U75 · [half a scolding, half fond] यह भीमसेन धर्म नहीं जानता; घमंडी है, बालबुद्धि है, सहता नहीं, डरता नहीं। पुरुषश्रेष्ठ, इसे सिखाओ। {CE 3.159.9}
+- L03 · KUB_A · VOX_U75 · [light, over the shoulder] अस्त्र सीखकर धनंजय शीघ्र ही आ पहुँचेंगे, स्वयं इंद्र के भेजे हुए। {CE 3.159.28}
+
+---
+
 ### P2C03 — NOT-CE guardrails
 * **Svarg, Lomaśa, Hāstinapura (S01–S05):** saari lines CE ki (3.43–3.48, B09 screenplay). Urvaśī sirf naachti hai (3.44.29); uska aana aur shaap App. I No. 6, nahi. Indra ka aadha aasan Lomaśa ki aankh se (3.45.10); 3.164 ki Arjuna V.O. yahan nahi (B16). Arjuna svarg mein ARJ_M mein; kirīṭa baad mein (3.165.13). Kṛṣṇa sārathi: Saṃjaya ki zubaani (3.48.15).
 * **Nala (S06–S15):** saari lines CE ki (3.49–3.79, B10 screenplay). Hans shaapit gandharva nahi (*0212); Kali ka roop-varnan nahi (App. I No. 9); Puṣkara ke prastaav par Nala chup rehta hai (3.58.4; *0243 nahi); Karkoṭaka ka shaap "ek brahmarṣi" ka, Nārada ka nahi (3.63.5). "Mujhe phir jue ke liye bulaya jaayega" Yudhiṣṭhira khud nahi kehte (*0203–*0204); Bṛhadaśva us dar ka naam lete hain (3.78.14).
@@ -1094,4 +1288,5 @@
 * **Gandhamādana (S24–S30):** toofan mein bijli aur garaj nahi (*0682). "Saikdon raakshas sabko uthayenge" (*0684) aur "main dheere-dheere jaunga" (*0685) nahi. Naraka ki haddiyon ka pahaad aur Varāha nahi (App. I No. 16). Draupadī kandhe par hai, peeth par nahi (3.145.5).
 * **Hanumān (S31–S38):** woh Bhīma ko pehle se pehchaan kar raaste mein nahi lete (*0708); par "isliye maine tumhara maarg roka" CE hai (3.147.40). "Praan-shakti poonch mein" nahi (*0753). Laṅkā ka jalna aur setu yahan nahi (*0733–*0735). Seekh aur "phool balpoorvak na todna" bade roop se hi aate hain (sharir 3.150.1 mein samatta hai). Uske roop par koi jodi hui chamak nahi: asli suraj peeche.
 * **Kubera ki jheel, Jaṭāsura (S39–S45):** Bhīma poochh kar phool nahi lete (3.152.8–11). Aakaashvaani "wapas jao" nahi (App. I No. 17). Jaṭāsura Paraśurāma ka shishya nahi (*0773). Sahadeva talwar chheen kar nahi, "yatna karke" chhootte hain (3.154.7; *0777 nahi); woh nihatthe hain. Raakshas ka sir katna dikhaya nahi jaata: phal girta hai (3.154.60).
+* **Maṇimat aur Kubera (S46–S54):** Draupadī phoolon se devpooja ya milan nahi maangti (*0802); Khāṇḍava mein "Vāsudeva ki madad" nahi bolti (*0803). Kubera ke mahal mein naachti striyaan aur udaas Bhīma nahi (*0806). Maṇimat ke sir par gadā nahi maari jaati (*0811): gadā **phenki** jaati hai (3.157.67). Kubera ka "seedha dekho, tedha nahi" nahi (*0824). Kisi laash ya ghaav ka paas se shot nahi, sirf Bhīma ki baanh.
 * Urvaśī ka prem-prastav aur shaap (App. I.6) — Bṛhannaḍā ka kaaran **Citrasena ki seekh + Yudhiṣṭhira ka vachan-vyavastha**, shaap nahi · Hanumān ka "gadā", mukut, insaan jaisa chehra nahi · Hanumān ka vikaraal roop CGI chamak se nahi — forced perspective + baadal ki chhaaya.

@@ -313,7 +313,7 @@ photoreal character reference sheet, 65mm large-format film still look, Iron Age
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 
-### `BHM_Q` — भीम (वृकोदर) · On the quest for the lotus · 46
+### `BHM_Q` — भीम (वृकोदर) · On the quest for the lotus · ~46
 Trailer: TRL01S04-03
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: giant man with warm sun-browned golden skin, enormously broad shoulders, very thick long arms, barrel chest, thick neck, wide open face with laughing eyes that turn terrifying in rage, broad nose, thick curly hair; heavy rolling gait like a rutting elephant; wild beard and long matted hair; black deerskin and bark, and on it gold armlets, a sword girt at the waist, a gold-backed bow and a quiver, and on the back the great gold-dotted mace of Maya, bound with gold plates. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.

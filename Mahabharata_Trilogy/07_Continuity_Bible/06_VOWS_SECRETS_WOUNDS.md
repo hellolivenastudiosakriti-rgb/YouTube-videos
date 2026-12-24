@@ -18,7 +18,7 @@ What this file is for: an actor must know, in every scene, what the character ha
 | Droṇa | he will try that no archer in the world is Arjuna's equal (1.123.6) | A12 | Ekalavya's thumb (1.123.35) | the price of the promise |
 | Karṇa | friendship "without end" with Duryodhana (1.126.38–39) | A13, P1C04S06 | he keeps it when Kṛṣṇa offers him the earth (5.139.16–22) | water still running down his face |
 | Drupada | does not sleep over it: a son to kill Droṇa (1.128.16–17; 1.155) | A14, A19 | Droṇa's head (Parva 7) | the flames parting (P1C05S14 05) |
-| Ghaṭotkaca | "I will come when there is work" (1.143.37) | A17, P1C05 | 3.144.25–27 (B12, `P2C03S29`); 7.154 | the same bow of the head |
+| Ghaṭotkaca | "I will come when there is work" (1.143.37; again 3.157.10) | A17, P1C05; B15, `P2C03S47` | 3.144.25–27 (B12, `P2C03S29`); 3.173.20 (B17); 7.154 | the same bow of the head |
 | the five | whoever enters while a brother sits with her goes to the forest for twelve years (1.204) | A23, P1C05S50 | 1.205 | the closed armoury door |
 | Yudhiṣṭhira | challenged, he does not turn back (2.52.16; 2.53.13) | A31, A32 | 2.67.4: he turns the chariot round | the same words, tired |
 | Bhīma | tear open Duḥśāsana's breast and drink his blood (2.61.44–46; 2.68.21, 29) | A33, A35 | 8.61.5–8; he tells Gāndhārī it did not pass his teeth (11.14.15) | hand grinding on hand (2.61.43) |
@@ -44,6 +44,7 @@ What this file is for: an actor must know, in every scene, what the character ha
 | Kuntī's mantra | the guest (1.104) | A07 | 1.104; 1.114 | the look of the gods stays the same in every use |
 | Draupadī, in another birth | Śiva: five husbands (1.189.44–49) | A22 | 1.190 | told only to Drupada, in private, by Vyāsa |
 | Duryodhana | Maitreya: Bhīma's mace will break his thigh (3.11.34) | B03 | 9.57.44 | the second time his thigh is named; he scratches the earth with his foot (3.11.29) |
+| Kubera, Maṇimat and his army | Agastya: they will be killed by a man; Kubera will be free when he sees that man (3.158.55–58) | B15, `P2C03S54` | already done by Bhīma (3.157) | told only after it has come true: Kubera is relieved, not cruel |
 | Karṇa | a brāhmaṇa: the earth will swallow the wheel (12.2.24) | WAR SLOT | 8.66 | the CE tells it only later: Karṇa to Śalya (8.29.31–39), Nārada (12.2). Do not show or hint at it before Part 3 |
 | Karṇa | Rāma Jāmadagnya: the Brahmāstra will not come at the hour of death (12.3.30–31) | WAR SLOT | 8.66 | Karṇa himself says it first in open court, in Part 2 (5.61.2–4); then to Śalya (8.29.3–7), then Nārada (12.2–12.3). In 1A and 1B nobody speaks of it, not even Karṇa's face |
 | Kṛṣṇa and the Vṛṣṇis | Gāndhārī (11.25.39–42) | WAR SLOT | Parva 16 | he half smiles (11.25.43): he already knows |
@@ -77,6 +78,7 @@ Before every scene ask: does this face know it yet?
 | Gāndhārī | blindfold by her own will (1.103.13) | 1.103 | always | she counts steps |
 | Pāṇḍu | pale from birth (1.100) | 1.100 | always | |
 | Bhīma | snake bites (1.119.36) | 1.119 | no scar told | |
+| Bhīma | the right upper arm pierced by Maṇimat's spear (3.157.61–62) | 3.157 | no scar told; tied until 3.159.35 [DESIGN] | in the kitchen of Virāṭa a small round scar may show [DESIGN, not required] |
 | Ekalavya | the right thumb (1.123.35–37) | 1.123 | always | at the Rājasūya he brings sandals (2.49.8): show the hand |
 | Arjuna | **two great bow-scars on his forearms** (4.2.21) | since the school | always | they are the reason for the conch bangles. In all his looks from the end of the school on, unless a sleeve, bangles or armour cover them |
 | Drupada | half a kingdom (1.128.14–18) | 1.128 | until the war | thin and joyless after it (1.128.15) |

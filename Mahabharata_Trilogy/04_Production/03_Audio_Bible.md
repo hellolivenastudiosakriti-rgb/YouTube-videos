@@ -148,7 +148,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C03_D | Nala–Damayantī (shadow play, S08–S13) | FLOW | one unbroken shadow-puppet ensemble: small drum, reed, bells; courtly at the svayaṃvara, thinning to one reed in the forest, a galloping drum for the drive, back to the first dance tune at the single stake | 3:50 |
 | MUS_P2C03_E | The road and the map (S19–S20) | FLOW | a walking pulse on a frame drum with one folk reed; under the map it becomes the puppet ensemble, small and quick; it stops dead at Hemakūṭa | 1:00 |
 | MUS_P2C03_F | Gandhamādana storm (S27) | FLOW | storm cue: low strings and skins, no cymbal and no thunder-like hit; it stops dead for eight seconds of silence and slams back | 0:32 |
-| MUS_P2C03_G | The saugandhika lotus (S31) | FLOW | delicate wonder: one bansuri and a few plucked notes, like something turning in the air | 0:28 |
+| MUS_P2C03_G | The saugandhika lotus (S31); the same tune under Draupadī's second wish (S48) | FLOW | delicate wonder: one bansuri and a few plucked notes, like something turning in the air; in S48 it stops on his first step | 1:03 |
 | MUS_P2C03_H | "Who is this Hanumān?"; the tail (S34–S35) | FLOW | THM_BHIMA as a comic swagger, very light under the talk; it stumbles at the left hand, strains at both arms, and stops on his shame | 1:20 |
 | MUS_P2C03_I | Hanumān's form; the embrace; the promise (S37–S38) | FLOW | a small tender line; THM_KALA swells to its full size for the form; tender again in the embrace; one deep brass phrase at "on Vijaya's banner" | 1:32 |
 | MUS_P2C03_J | The fight in the lake; the fight in the wood (S40, S45) | FLOW | short brutal action: skins and low brass, no melody; cut dead by Kubera's laugh, and in the wood by the fruit | 0:58 |
@@ -156,6 +156,9 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C03_L | The low flight to Badarī (S30) | FLOW | Ghaṭotkaca's deep even drums, like big slow wings, under an opening string line; it widens at Kailāsa and ends on one small bell | 0:34 |
 | MUS_P2C03_M | The gandharvas' song of Rāma, far off (S36) | FLOW | high voices and one vīṇā from far across a valley, wordless, very old and very happy | 0:26 |
 | MUS_P2C03_N | Sahadeva against the sunset (S44) | FLOW | one low string held like a drawn bow, slowly tightening; it stops when Bhīma appears | 0:20 |
+| MUS_P2C03_O | Four years; the road to the path that is not for men (S46) | FLOW | THM_VAN walking: bansuri and soft strings, rising with the mountain and thinning as the air thins | 0:30 |
+| MUS_P2C03_P | Kubera's peak: the conch; Maṇimat (S49–S50) | FLOW | small wind-bells alone, broken by the conch; then skins, low brass and iron; everything out for the leap | 0:43 |
+| MUS_P2C03_Q | Kubera's train; "Time had killed them already"; the curse (S52–S54) | FLOW | heavy, slow gold: deep horns and a hum of many voices that comes like anger and turns kind; one bare drone in the flashback; it goes off west with the horses | 1:20 |
 | MUS_P2C04_A | Arjuna returns | FLOW | THM_ARJUNA radiant | 1:30 |
 | MUS_P2C04_B | Nivātakavacas / Hiraṇyapura | FLOW | underwater and sky battle cue | 2:30 |
 | MUS_P2C04_C | The python | FLOW | coiling suspense | 1:30 |
@@ -624,6 +627,8 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | VOX_U73 | The Krodhavaśa rākṣasas | broad, rough, slow voices; one speaks, the rest growl under him (3.151.14; 3.152.4–7, 14) | Creative · 0.85 · 0.35 |
 | VOX_U74 | Jaṭāsura as a brāhmaṇa | a smooth, modest, well-taught voice, a shade too pleased with itself (3.154.3) | Natural · 0.85 · 0.25 |
 | VOX_U75 | Kubera | a rich, round, unhurried voice with laughter in it (3.152.24) | Natural · 0.85 · 0.3 |
+| VOX_U76 | Ārṣṭiṣeṇa | very old, thin and dry, quite clear, with a smile somewhere in it (3.156.12–13) | Natural · 0.8 · 0.25 |
+| VOX_U77 | Maṇimat | a big, well-kept, amused voice that does not need to be loud (3.157.53–54) | Creative · 0.85 · 0.3 |
 | VOX_CROWD | Crowd lines ("धिक्!", "भीष्म!", "अर्जुन!") | build from 12 different utility voices, each line generated 3× with slight variation, layered and panned | — |
 
 ---

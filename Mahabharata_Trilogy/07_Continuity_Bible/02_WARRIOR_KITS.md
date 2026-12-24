@@ -46,8 +46,8 @@ His kit grows in five steps. Never show a later step early.
 | 4.38.21 | — | his bow | golden elephants on the back, gold grip | war |
 | 4.38.28 | — | arrows | seven hundred, broad, long, all iron, half-moon heads | war |
 | 4.38.55 | — | a great sword | tiger-skin sheath | war |
-| 3.146.15 | — | a bow with a gold back | with arrows like snakes; used in the forest (B13–B14) | 4.5 |
-| 3.146.55 (B13); 6.23.15 (WAR SLOT) | — | the conch **Pauṇḍra** | huge, tawny, rough mouth [DESIGN]. On Gandhamādana the CE only says "a conch" and gives no name: we show this one [DESIGN], and nobody names it | war |
+| 3.146.15 | — | a bow with a gold back | with arrows like snakes; used in the forest (B13–B15; 3.157.28) | 4.5 |
+| 3.146.55 (B13); 3.157.40 (B15); 6.23.15 (WAR SLOT) | — | the conch **Pauṇḍra** | huge, tawny, rough mouth [DESIGN]. On Gandhamādana the CE both times only says "a conch" and gives no name: we show this one [DESIGN], and nobody names it | war |
 
 **Never in his hand:** the mace in Virāṭa's kitchen; there he has a ladle, a spatula and a bare black sword (4.7.1–2). In the dice hall he only LOOKS at an iron bar (2.64.12); the mace is in his hand again on the way out (2.66.13). In the wrestling with Jarāsaṃdha both are bare-handed (2.21.10). He fights Sudharman bare-handed too (2.26.5).
 
@@ -142,6 +142,7 @@ Two different armours: golden in the Virāṭa battle, white in the war. Do not 
 | WHO | SINCE | WHAT | LOCKED LOOK |
 |---|---|---|---|
 | Duryodhana | 1.123.40; 1.124.30 | training mace | wood and iron, the twin of Bhīma's |
+| Maṇimat (B15 only) | 3.157.52–66 | a mace like lightning, an iron spear with a gold shaft, a burning trident | each is thrown once and lost: the mace misses, the spear goes through Bhīma's right arm, the trident breaks on his mace |
 | Duryodhana | 4.50.11 | golden armour in the Virāṭa battle | gold scales; the jewelled crown is shot off (4.61.27) |
 | Duryodhana | 4.50.12; 6.17.25; 7.80.26 | **the elephant banner** | a jewelled elephant, gold-covered, with a hundred small bells. *Nāga* here is the elephant, not the serpent: read with 7.80.25, where Śala's silver elephant banner is like Indra's white elephant. [our reading; locked] |
 | Duḥśāsana | — | sword, bow | plain, rich hilt [DESIGN]. The hand that pulled the hair (2.60.22) is a prop: show it |

@@ -76,7 +76,7 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 
 ---
 
-## 3. Every place of Films 1A and 1B up to B14
+## 3. Every place of Films 1A and 1B up to B15
 
 | PLACE | STATE | WINDOW (CE) | HOW IT LOOKS NOW | NEVER CHANGES |
 |---|---|---|---|---|
@@ -130,7 +130,10 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 | LOC_PANDU_ROUTE | the way north | 1.110 | one unbroken move | the hundred peaks at the end |
 | LOC_GANDHAMADANA | passed by Pāṇḍu; the Pāṇḍavas' climb | 1.110 ; 3.140 – 3.176 | first far off; later storm, blue-slabbed slopes, the river of golden lotuses | the flowering range |
 | LOC_KADALI_GROVE | the plantain grove of Hanumān | 3.146 – 3.150 | golden, tall as palmyras; some stems broken by Bhīma on the lake side (3.146.44) | seen once; nobody is told that he lives there (3.150.4) |
-| LOC_KUBERA_LAKE | the lotus lake of Kubera | 3.151 – 3.153 | golden lotuses, beryl stalks; after 3.152.18 the slain guards on the shore | many flowers have been pulled up on one side (3.153.1); the guards are at peace with them after 3.153.31 |
+| LOC_KUBERA_LAKE | the lotus lake of Kubera | 3.151 – 3.153 ; 3.174.9 – 3.174.11 | golden lotuses, beryl stalks; after 3.152.18 the slain guards on the shore | many flowers have been pulled up on one side (3.153.1); the guards are at peace with them after 3.153.31 |
+| LOC_ARSHTISHENA_ASHRAMA | the hermitage below the peak | 3.155.89 – 3.160 | one hut, trees in fruit; the gold glint high above | the peak stands behind the same ledge in every shot |
+| LOC_KUBERA_PEAK | Kubera's golden houses | 3.157.33 – 3.173 | after 3.157.70 the fallen guards; from 3.159.33 clean, given to the Pāṇḍavas to live in (3.159.35; 3.173.3–5) | the net of jewels over the court; the path for one man; the wind-bells [DESIGN] |
+| LOC_YAMUNA_BANK | Agastya's tapas, told by Kubera | 3.158.52 – 3.158.57 | birds, flowering trees, one burning figure | seen only from the sky |
 | LOC_BADARI | Nara and Nārāyaṇa's hermitage | 3.145 – 3.146.13 ; 3.153.2 – 3.153.22 ; 3.155 ; 3.174 | the great jujube, soft shadowless light; no hunger, thirst, cold or heat. Once only, under the omens (3.153.2–5), the light goes brown and gravel runs on the ground | the same tree and the same light when they come back down (3.174) |
 | LOC_SHATASHRINGA | the years of births | 1.110.45 – 1.115 | huts new, then lived in; one more small bed after each birth [DESIGN] | the ledge above the clouds, three fire-altars |
 | LOC_SHATASHRINGA | the last spring | 1.116 – 1.117 | everything in flower; then the pyre | the same ledge |

@@ -211,8 +211,8 @@ What this file is for: one clock for the whole trilogy. Every age in the Cast & 
 | B12 | 3.140.1 | 3.145.43 | 47 | Gandhamādana |
 | B13 | 3.146.1 | 3.150.28 | 47 | Hanumān |
 | B14 | 3.151.1 | 3.154.61 | 47 | The lotus lake; Jaṭāsura |
-| B15 | 3.155.1 | 3.160.37 | 47 | Maṇimat; Kubera |
-| B16 | 3.161.1 | 3.172.24 | 47 | Arjuna comes down |
+| B15 | 3.155.1 | 3.159.35 | 47 | Maṇimat; Kubera |
+| B16 | 3.160.1 | 3.172.24 | 47 | Arjuna comes down |
 | B17 | 3.173.1 | 3.178.50 | 47 to 52 | Four years on the mountain; the python |
 | B18 | 3.179.1 | 3.224.17 | 52 | Kṛṣṇa, Satyabhāmā, Mārkaṇḍeya |
 | B19 | 3.225.1 | 3.245.34 | 52 | The cattle march |

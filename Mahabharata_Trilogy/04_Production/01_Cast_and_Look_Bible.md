@@ -136,6 +136,10 @@
 | CH_SUBAHU_KUNINDA | सुबाहु, कुणिंद-राज | T3 | the lord of the Kuṇindas in the Himavat: a broad, weathered hill king of about fifty with a kind, creased face [face: DESIGN] | — | 3.141.24–29; 3.174.12–15 | — |
 | CH_HANUMAN | हनुमान | T2 | huge old monkey: lightning-tawny fur, broad shoulders, slender waist, short thick neck, red lips, copper-red tongue and mouth, red ears, mobile brows, rounded sharp fangs, face shining like the moon; tail raised like a banner | human face, gada, crown, cartoon | 3.146.59–68; old age 3.147.16 | VOX_49 |
 | CH_JATASURA | जटासुर | T3 | rākṣasa disguised as a brahmin, sly smile | — | 3.154 | VOX_U74 |
+| CH_VRSHAPARVAN | वृषपर्वा (राजर्षि) | T3 | the royal seer of the Himavat (3.155.18), about seventy: a king's straight back in bark cloth, white beard, a father's hands (3.155.19, 23) [face: DESIGN]. Not the asura Vṛṣaparvan of 1.75 | — | 3.155.17–25; 3.174.6–8 | — |
+| CH_ARSHTISHENA | आर्ष्टिषेण (राजर्षि) | T3 | the royal seer below Kubera's peak: thin from fierce tapas, a body that is only a net of veins (3.155.90), eyes that see what is far (3.156.4), a dry half smile [DESIGN] | — | 3.155.89–3.156.31; 3.160.1; 3.173.22 | VOX_U76 |
+| CH_MANIMAT | मणिमान | T3 | Kubera's friend, lord of his rākṣasas (3.157.52; 3.158.54): a broad chest, great arms, handsome and vain, almost always a small smile (3.157.53) [face: DESIGN] | — | 3.157.52–68; 3.158.54 | VOX_U77 |
+| CH_AGASTYA | अगस्त्य | T3 | the best of seers (3.158.52): small, very upright, dark and lean, a short grey beard, a gaze like fire when he is angry (3.158.55) [face: DESIGN] | — | 3.158.52–57; tales of 3.94–3.103 and 3.176–3.178 | — |
 | CH_NAHUSHA | नहुष | T3 | as king freed from the python: radiant old king | — | 3.175–178 | VOX_50 |
 | CH_JAYADRATHA | जयद्रथ | T2 | handsome vain king of Sindhu, oiled curls, weak chin hidden in a beard | — | 3.248–256; silver boar banner 7.80.20 | VOX_61 |
 | CH_DHARMA | धर्म | T2 | as Yakṣa: palm-tree-tall, misshapen-eyed, blazing like fire and sun; revealed: dignified elder, calm stern kind eyes | — | "virūpākṣaṁ mahākāyaṁ yakṣaṁ tālasamucchrayam jvalanārkapratīkāśam" 3.297.20 | VOX_48 |
@@ -265,6 +269,8 @@
 | BHM_E | CH_BHIMA | Vanavāsī | 40–52 | P2 | full | P2C01–P2C05 | wild beard and long matted hair, black deerskin and bark |
 | BHM_P | CH_BHIMA | Tīrthayātrī (the armed pilgrim) | 42–46 | P2 | full | P2C03 | wild beard and long matted hair; black deerskin and bark, and over them a huge plain scale cuirass; finger-guards of lizard hide [CE 3.143.1], a sword at the belt, a full quiver and a bow on the back [CE 3.91.26–28] |
 | BHM_Q | CH_BHIMA | On the quest for the lotus | ~46 | P2 | full | P2C03 | wild beard and long matted hair; black deerskin and bark, and on it gold armlets [CE 3.151.11], a sword girt at the waist [CE 3.151.12], a gold-backed bow and a quiver [CE 3.146.15], and on the back the great gold-dotted mace of Maya, bound with gold plates [CE 3.152.15] |
+| BHM_U | CH_BHIMA | The climb to Kubera's peak | ~46 | P2 | full | P2C03 | wild beard and long matted hair with a garland of gold wound round it [CE 3.158.38]; black deerskin and bark, no other ornament; a sword girt at the waist, a gold-backed bow, quivers [CE 3.157.28], and the great gold-dotted mace of Maya [CE 3.157.31] |
+| BHM_V | CH_BHIMA | On the peak, wounded | ~46 | P2 | full | P2C03 | exactly as BHM_U: the garland of gold on matted hair, deerskin and bark, sword, gold-backed bow, quivers, the great mace; and the right upper arm pierced by a spear [CE 3.157.62], a line of dried blood to the wrist |
 | BHM_F | CH_BHIMA | Ballava (cook) | 52–53 | P2 | full | P2C05–P2C06 | palace cook: very dark clothes, soot on the forearms, hair tied in a rag, a ladle and a spatula in hand and a bare black sword without a scratch (4.7.1–2) |
 | BHM_G | CH_BHIMA | Rāja | 53–71 | P2,P3 | full | P2C06–P2C07, P3C09–P3C10 | beard, red-and-gold silk, gold armlets |
 | BHM_H | CH_BHIMA | War | ~54 | P2,P3 | full | P2C08, P3C01–P3C02, P3C04–P3C08 | beard, bronze-scaled armour on a colossal frame, iron mace, lion banner |
@@ -495,6 +501,10 @@
 | HAN_B | CH_HANUMAN | The form that leapt the ocean | ancient | P2 | full | P2C03 | the same monkey grown to the height of the mountain: a second mountain of golden fur with the sun behind it, copper-red eyes, sharp fangs, knitted brows, the long tail swung round the whole sky (3.149.3–7); no added glow |
 | JTS_A | CH_JATASURA | The brāhmaṇa | ageless | P2 | single | P2C03 | a clean, smiling ascetic of about forty: neat matted topknot, white thread, bark cloth, a water-jar; nothing of the rākṣasa shows but the length of the arms [DESIGN] |
 | JTS_B | CH_JATASURA | The rākṣasa | ageless | P2 | single | P2C03 | huge, misshapen, frightful (3.154.5): the same face pulled out of shape, the topknot burst into a mane, arms like tree trunks, rags of the bark cloth still on him [DESIGN] |
+| VRP_A | CH_VRSHAPARVAN | — | ~70 | P2 | single | P2C03 | bark cloth, white beard, a rosary; a bundle of silk and gold laid in his hands |
+| ARS_A | CH_ARSHTISHENA | — | ageless | P2 | single | P2C03 | a strip of bark cloth on a body that is all veins (3.155.90), white hair in one thin knot, a deerskin to sit on [DESIGN] |
+| MNM_A | CH_MANIMAT | — | ageless | P2 | single | P2C03 | huge; painted leather and jewels at the neck, heavy gold ear-rings, long oiled hair [DESIGN: dress] |
+| AGT_A | CH_AGASTYA | At tapas by the Yamunā | ageless | P2 | single | P2C03 | both arms raised, face to the sun, like a fed fire (3.158.53); bark cloth, matted hair in a high knot [DESIGN] |
 | NAH_A | CH_NAHUSHA | Freed king | ageless | P2 | single | P2C04 | radiant old king in white |
 | JYD_A | CH_JAYADRATHA | Sindhu-rāja | ~50 | P2 | full | P2C04 | royal Sindhu silks, oiled curls, gold armlets |
 | JYD_B | CH_JAYADRATHA | War | ~53 | P3 | full | P3C04 | armour, silver boar banner |
@@ -595,7 +605,7 @@
 | X_NAGA | Nāga court | P2,P3 | Nāga men and women with a faint scaled sheen, pearl ornaments |
 | X_BHUTA | Śiva's followers | P2,P3 | strange beings of many guises (bhūtas) and hunter-women |
 | X_APSARA | Amarāvatī dancers | P2 | apsaras dancers in sheer silks |
-| X_YAKSHA_GUARD | Kubera's guards | P2 | squat powerful yakṣas with clubs |
+| X_YAKSHA_GUARD | Kubera's guards | P2 | yakṣas of huge body, gold-coloured, red-eyed (3.158.27), with ears like spikes (3.158.36), swords girt (3.158.28), clubs, spears and axes (3.157.42); terrible to see when angry, quite still when their lord is pleased (3.158.32) |
 | X_PITR | The Pitṛs with Yama | P2 | the ancestors, some embodied, some formless (3.42.9); [DESIGN] figures of light and shadow |
 | X_DANAVA | Nivātakavaca / Kālakeya | P2 | armoured asuras in black iron |
 | X_MATSYA_COURT | Virāṭa's court | P2 | Matsya courtiers, guards, door-keepers |
@@ -645,6 +655,8 @@
 | CR_BOAR_MUKA | Giant boar (Mūka, son of Diti) | P2 | a wondrous boar, dark as a rain-cloud, its body vast and hard as rock (3.40.7, 12, 14); dying, it takes again a terrifying rākṣasa form (3.40.16) |
 | CR_AIRAVATA | Airāvata, Indra's elephant | P2 | a huge white elephant with four tusks, like Kailāsa with its peaks, at the gate of Amarāvatī (*sitaṁ … caturdantaṁ kailāsam iva*, 3.43.36); Indra rides on its head (3.42.13) |
 | CR_DEVARATHA | Indra's chariot, driven by Mātali | P2 | a divine chariot made of māyā, "that steals the eye", drawn by ten thousand bay (*hari*) horses swift as wind (3.43.7); swords, spears, maces, darts, lightning, thunderbolts on wheels; huge fiery-mouthed nāgas like white cloud-peaks (3.43.4–6); the banner Vaijayanta, deep blue like a blue lotus, on a bamboo staff adorned with gold (3.43.8); it thunders like a great cloud and tears the clouds (3.43.3) |
+| CR_KUBERA_RATHA | Kubera's chariot | P2 | like a mass of dark cloud, tall as a mountain peak (3.158.23), yoked with gāndharva horses, clear-eyed, covered with many jewels, that seem to swim ahead like arrows (3.158.24–25), dragging the clouds and drinking the wind (3.159.32) |
+| CR_SUPARNA | Suparṇa taking a great nāga | P2 | seen only in parts and never whole: one wing as wide as a valley, a claw, a hooded serpent as long as a river lifted out of a lake (3.157.14) [DESIGN: gold-brown feathers] |
 | CR_PYTHON | Nahuṣa as python | P2 | mountain-sized python with turmeric-yellow skin, chequered markings, a cave-like mouth with four fangs, copper-red blazing eyes [CE 3.175.13–14] |
 | CR_CRANE | The Yakṣa's crane | P2 | a crane on a dead tree by a still lake |
 | CR_DEER_ARANI | Deer with fire-sticks | P2 | a deer with fire-sticks caught in its antlers |
