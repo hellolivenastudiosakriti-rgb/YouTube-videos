@@ -37,6 +37,7 @@ Where the CE is silent, the detail is [DESIGN]. It is still locked.
 | YUD_R | 2.68.1 – 2.72.36 ; 3.1.1 – 3.4.10 | 41 | ~41 | the same neat beard as in the hall | ruru deerskin as an upper garment (2.68.1), plain white lower cloth | bark, a long beard, any gold | The day they go out, to the sunrise at the river |
 | YUD_E | 3.5.1 – 3.91.24 ; 3.118.1 – 3.120.28 ; 3.146.1 – 4.5.31 | 41 to 53 | 41–53 | long beard, matted hair (3.11.12) | black deerskin and bark | crown, pearls, any gold | The forest |
 | YUD_P | 3.91.25 – 3.117.18 ; 3.120.29 – 3.145.43 | 43 to 47 | 43–47 | long beard, matted hair | bark and black deerskin under a plain scale cuirass; sword, full quiver, bow (3.91.26–28) | crown, any gold | The pilgrimage: ascetics in armour. At Prabhāsa the armour is off (3.118–3.120, YUD_E). Worn to Badarī: strung bows, quivers, finger-guards of lizard hide, swords (3.142.26; 3.143.1). There it is laid by (B13 on: YUD_E) |
+| YUD_Z | 3.253.17 – 3.256.30 | 52 to 53 | 52–53 | long beard, matted hair tied up | uncuttable armour worked with river-gold over bark and black deerskin; quiver, great bow; the banner with the two drums Nanda and Upananda (3.254.6) | crown, any other gold; the plain cuirass of the pilgrimage (YUD_P) | One afternoon and evening: the day of Jayadratha. In B19 he did not arm himself (3.232.14); here he does |
 | YUD_F | 4.6.1 – 4.64.37 | 53 to 54 | 53–54 | a brāhmaṇa's hair-knot | white cotton; golden, beryl-like dice wrapped in cloth under the arm (4.6.1) | weapons, crown | Kaṅka. After 4.63.44 his nose is bruised |
 | YUD_G | 4.65.1 – 5 ; 12 – 15 | 54 to 72 | 54–72 | grey-flecked beard, greying more each year | gold diadem, white silk | | He takes the king's seat (4.65); later he rules |
 | YUD_H | 5.150 – 11 | 55 | ~55 | grey-flecked beard | bronze-scaled armour, spear, gold diadem | | The war |
@@ -151,6 +152,7 @@ Her hair is a clock. Coiled and flowered while she is queen; loose from the mome
 | DRP_C | 2.60.22 – 2.69.21 | 41 | ~37 | **seized: loose, tangled, fallen over her** (2.60.22–28), red eyes | the same one garment, half slipped (2.60.28) | ornaments, a braid, a second cloth on the shoulders | From Duḥśāsana's hand on |
 | DRP_L | 2.70.1 – 2.72.36 ; 3.1.1 – 3.2.79 | 41 | ~37 | loose, over her face at the gate (2.71.6) | the same one garment, **wet and marked with blood** (2.70.9; 2.71.18) | ornaments, a braid, bark | She walks out in it and says why (2.71.18–20) |
 | DRP_D | 3.3.1 – 4.5.31 | 41 to 53 | 37–49 | loose, sun-darkened face | bark cloth and deerskin, one bead string [DESIGN] | braid, gold |  |
+| DRP_M | 3.248.1 – 3.256.30 | 52 to 53 | 48–49 | loose, sun-darkened face | as DRP_D, and over it an old silk upper cloth (3.250.1), taken from the bundles on Indrasena's chariot (3.24.4) [DESIGN] | braid, gold | He takes hold of the end of this cloth (3.252.23). She does not wear it again [DESIGN] |
 | DRP_E | 4.8.1 – 4.15.35 ; 4.15.36 – 4.64.37 | 53 to 54 | 49–50 | curled ends gathered and **hidden on the right side** (4.8.1); **loose again after the kick** (4.15.36) | ONE large, black, very dirty garment (4.8.2) | gold, ochre cloth, a neat braid | The sairandhrī |
 | DRP_F | 4.65.1 – 5 | 54 | ~50 | long hair, held in her left hand before Kṛṣṇa (5.80.33–34) | dark-blue silk, gold | | |
 | DRP_G | 10 – 15 | 55 to 72 | 51–68 | loose | white mourning cotton | ornaments | Her five sons are dead (10.8) |
@@ -413,7 +415,8 @@ These people have one look, or two far apart. The window is what matters.
 | AGT_A | 3.158.52 – 3.158.57 | — | ageless | Only as Kubera tells it; his own tales (3.94–3.103) are series S19 |
 | NAH_A | 3.178.33 – 3.178.45 ; 5 | — | ageless | King of heaven on the litter; the ornaments fall (3.178.38); freed, the same face with no ornament. His full story is Udyoga 5.11–5.17 |
 | JYD_A | 3.248 – 3.256.9 | 52 | ~50 |  |
-| JYD_C | 3.256.9 – 3.256.30 | 52 | ~50 | Five tufts of hair (3.256.9) |
+| JYD_C | 3.256.9 – 3.256.24 | 52 to 53 | 50–51 | Five tufts of hair (3.256.9) |
+| JYD_D | 3.256.24 – 3.256.30 ; 7.41.11 – 7.41.17 | 53 | ~51 | His tapas at Gaṅgādvāra: thin, the veins showing (7.41.12). The second window is Saṃjaya's flashback |
 | JYD_B | 5 – 7 | 55 | ~53 | |
 | BRA_A | 3.295 – 3.299 | — | 50 | |
 | IND_A | 3.38.28 – 3.38.45 | — | ageless | |
@@ -458,6 +461,8 @@ These people have one look, or two far apart. The window is what matters.
 | STK_A | 5.192 – 5.193 | — | ageless | |
 | SNT_A | 5.42 – 5.45 | — | ageless | |
 | IDS_A | 2.30 – 5 | 40 to 54 | 28–42 | He takes the empty chariots to Dvārakā (4.4.3) and comes back (4.67) |
+| KTK_A | 3.248.16 – 3.255.26 | 52 to 53 | 30–31 | He dies in the battle at the end of the same day (3.255.24–26) |
+| DTR_A | 3.253.9 – 3.253.21 | 52 to 53 | 22–23 | One of the nurses' and maids' people who came with Indrasena (3.24.4) [DESIGN: in later scenes of the exile she may stand at a hut door] |
 | UPB_PRA | 3.13.1 – 3.23.51 | 41 | ~6 | |
 | UPB_SUT | 3.13.1 – 3.23.51 | 41 | ~5 | |
 | UPB_SKR | 3.13.1 – 3.23.51 | 41 | ~4 | |
@@ -494,7 +499,7 @@ The checker reads this table. Every row is a deliberate choice: a memory, a visi
 
 Only the looks in this list may have a weapon or armour inside their description. The checker stops everything else.
 
-- **The five brothers:** YUD_O, YUD_H, BHM_O, BHM_N, BHM_F, BHM_H, ARJ_O, ARJ_U, ARJ_N, ARJ_L, ARJ_Y, ARJ_Z, ARJ_X, ARJ_H, NAK_O, NAK_N, NAK_H, SAH_O, SAH_N, SAH_H, YUD_P, BHM_P, BHM_Q, BHM_U, BHM_V, BHM_Z, NAK_P, NAK_Z, SAH_P, SAH_Z
+- **The five brothers:** YUD_O, YUD_H, BHM_O, BHM_N, BHM_F, BHM_H, ARJ_O, ARJ_U, ARJ_N, ARJ_L, ARJ_Y, ARJ_Z, ARJ_X, ARJ_H, NAK_O, NAK_N, NAK_H, SAH_O, SAH_N, SAH_H, YUD_P, BHM_P, BHM_Q, BHM_U, BHM_V, BHM_Z, NAK_P, NAK_Z, SAH_P, SAH_Z, YUD_Z
 - **Karṇa (born armour, or ordinary armour after 3.294):** KRN_A, KRN_Y, KRN_B, KRN_F, KRN_C, KRN_E
 - **The Kauravas:** DUR_O, DUR_Z, DUR_E, DUH_O, DUH_Z, DUH_C, VIK_Z, YUY_B, LKM_A, DSN_A
 - **The elders:** BHS_F, BHS_V, BHS_D, BHS_E, PAN_C, SMD_A, DRO_D, KRP_B, ASW_B, BHU_A

@@ -1457,36 +1457,60 @@ All `EXT`. Nothing here is a Pāṇḍava event.
 **VA-29-01 · "Like lightning against a dark cloud"** · `MAIN` · CE 3.248
 - The Pāṇḍavas go hunting in four directions; Draupadī stays at the hermitage, with Tṛṇabindu's leave and with Dhaumya.
 - Jayadratha, king of Sindhu, son of Vṛddhakṣatra, on his way to seek a bride among the Śālveyas with many kings, sees Draupadī "like lightning against a dark cloud". Lines (CE): "I want no wedding now. I will take her" (3.248.13). He sends Koṭikāśya.
+- Lines (CE), exact: Jayadratha: "Whose is this woman of faultless form? Or is she not human at all?" (3.248.12); "Now that I have seen this most beautiful one, I have no use for a wedding; I will take just her and go home" (3.248.13); "Go, Koṭika, find out who her lord is" (3.248.16).
+- He goes to her "like a jackal to a tiger's wife" (3.248.17).
+- CE knot: Jayadratha is on the list of the svayaṃvara (1.177.19), at the Rājasūya (2.31.8) and in Hāstinapura before the dice (2.52.25), yet he asks who she is.
+- Film: B20.1–B20.2.
 
 **VA-29-02 · Koṭikāśya asks who she is** · `MAIN` (short) · CE 3.249
 - Koṭikāśya, son of Suratha, asks who she is and names the retinue: Kṣemaṃkara the Trigarta king, the Kuṇinda prince, Subala's son, twelve named Sauvīra princes, Jayadratha with 6,000 chariots.
+- Lines (CE), exact: Koṭikāśya: "Who are you, standing alone in the hermitage, bending down a branch of the kadamba, blazing like a flame of fire at night when the wind shakes it?" (3.249.1).
+- Film: B20.3.
 
 **VA-29-03 · Draupadī answers** · `MAIN` (short) · CE 3.250
 - She speaks only because she is alone. Lines (CE): she names her husbands and where they went — Yudhiṣṭhira east, Bhīma south, Arjuna west, the twins north (3.250.7) — and invites them to wait as guests.
+- Lines (CE), exact: Draupadī: "King's son, I know that one like me ought not to talk with you. But there is nobody else here to speak; I am alone, and so I speak" (3.250.2–3); "I am the child of King Drupada; people call me Kṛṣṇā. I have chosen five men as husbands" (3.250.5); "The king has gone east, Bhīmasena south, Arjuna west, the twins north; it is just the time for those best of chariot-warriors to come back" (3.250.7).
+- She wears a silk upper cloth (3.250.1).
+- Film: B20.3.
 
 **VA-29-04 · "Be my wife"** · `MAIN` · CE 3.251
 - Jayadratha enters "himself the seventh" (3.251.8). Draupadī offers foot-water, a seat and fifty deer for breakfast.
 - Lines (CE): Jayadratha: "The Pārthas have lost their fortune. Be my wife and have all Sindhu-Sauvīra." Draupadī: "Shame on you!"
+- Lines (CE), exact: Jayadratha: "Now that I have seen her, other women seem to me like she-monkeys" (3.251.3). Koṭikāśya: "This is the famous princess Draupadī Kṛṣṇā, the highly honoured queen of the five sons of Pāṇḍu" (3.251.5). Draupadī: "King's son, take this water for your feet, and this seat. I give you fifty deer for your morning meal" (3.251.11). Jayadratha: "All is well with the morning meal; you have done me every honour. Come, get up on my chariot and have nothing but happiness" (3.251.14); "Be my wife, leave these men, be happy; have all Sindhu and Sauvīra with me" (3.251.18). Draupadī: "Do not say such a thing!… Be ashamed" (3.251.20).
+- She keeps him in talk, longing for her husbands to come (3.251.21).
+- Film: B20.4–B20.5.
 
 **VA-29-05 · She throws him down; taken** · `MAIN` · CE 3.252
 - Lines (CE): Draupadī: plucking a sleeping lion's whiskers, stepping on black snakes; he is like a crab conceiving its own death. "I have never strayed from my husbands even in mind. By that truth I will see you dragged by the Pārthas" (3.252.20).
 - Jayadratha grabs her upper garment; she shoves him and he falls like a tree cut at the root (3.252.23). Dragged again, she bows to Dhaumya's feet and climbs onto the chariot.
 - Lines (CE): Dhaumya: "You cannot take her without defeating them." He follows on foot (3.252.25–27).
 - ⚠ Not CE: Draupadī reminding him he is Duḥśalā's husband, and his reply that kings may take any woman (*1202).
+- Lines (CE), exact: Draupadī: "When you see the angry Bhīmasena, you will be the fool who kicked a mighty sleeping lion, plucked the lashes from his face, and is now running away" (3.252.6). Jayadratha: "I know, Kṛṣṇā, what those princes are like. But you cannot frighten us today with this fear" (3.252.10). Draupadī: "A woman in whose track the two Kṛṣṇas would go, together on one chariot, not even Indra could carry off; how then a mere wretched man?" (3.252.14); "Do not touch me!" (3.252.22). Dhaumya: "You cannot take her away without defeating the great chariot-warriors. Look to the ancient law of the kṣatriyas, Jayadratha!" (3.252.25).
+- Film: B20.6–B20.7.
 
 **VA-29-06 · The maid's news** · `MAIN` · CE 3.253
 - Omens: birds cry; a jackal howls on the left.
 - Lines (CE): Draupadī's weeping foster-sister maid to Indrasena: "Jayadratha carried off Kṛṣṇā." The tracks are fresh (3.253.15–16). Yudhiṣṭhira silences her harsh words. Dhaumya is found among the foot-soldiers, crying "Bhīma, run!"
+- Lines (CE), exact: Yudhiṣṭhira: "Turn back quickly, enough of the deer; my mind aches, it burns" (3.253.4); "It is quite clear: the wicked Kurus have insulted us and attacked by force" (3.253.8). Indrasena: "Why are you crying, fallen on the ground?" (3.253.11); "What fool does not know that she has protectors, that she is the heart of the Pāṇḍavas walking outside their bodies?" (3.253.13). The maid: "Despising men who are like five Indras, Jayadratha has carried off Kṛṣṇā by force" (3.253.15); "These tracks are still new, and the broken trees have not withered… The princess has not gone far" (3.253.16). Yudhiṣṭhira: "Good woman, be silent… Kings or king's sons, when they are drunk with strength they only come to be deceived" (3.253.21). Dhaumya: "Bhīma! Run!" (3.253.23).
+- They put on "great and fine armour" (3.253.17).
+- ⚠ Not CE: the maid beating her breast (*1204); her extra pictures (*1207–*1211).
+- Film: B20.8–B20.10.
 
 **VA-29-07 · She names her husbands from his chariot** · `MAIN` · CE 3.254
 - Lines (CE): Jayadratha asks her to point out each husband, and she does (3.254.4–20): Yudhiṣṭhira, the drums Nanda and Upananda on his banner — "he gives life even to an enemy who seeks refuge; fold your hands"; Bhīma — "he never forgets a feud"; Arjuna; Nakula; Sahadeva — "he would enter fire rather than speak against dharma".
 - Film: a top CE scene for Draupadī.
+- Lines (CE), exact: Jayadratha: "Five great chariots are coming; Kṛṣṇā, these must be your husbands. Tell us who stands on which chariot" (3.254.3). Draupadī: "One who is about to die has asked, so everything must be told; that is dharma" (3.254.5); "He at the top of whose banner two drums sound, Nanda and Upananda… he is my husband Yudhiṣṭhira" (3.254.6–7); "Even to an enemy who comes for refuge he grants life. Fool, for your own good run to him with folded hands, unarmed" (3.254.8); "Tall as a śāla tree, biting his lip, he is my husband Vṛkodara… He never forgets an enmity" (3.254.9, 11); "He is my husband Dhanaṃjaya, Yudhiṣṭhira's brother and his pupil too. Not from desire, fear or greed does he leave dharma" (3.254.12–13); "He whom all the Pāṇḍavas protect as dearer than their lives, he is my husband Nakula" (3.254.14–15); "He is my husband Sahadeva; he would give up his life, he would walk into fire, but he would not speak outside dharma" (3.254.17–18); "If you get away from these with your body unhurt, you will have a second birth while still alive" (3.254.20).
+- Film: B20.11 (all five names).
 
 **VA-29-08 · The rescue; "He must be killed"** · `MAIN` · CE 3.255
 - Bhīma clubs an elephant and fourteen foot-soldiers; Arjuna kills 500 mountaineers; Yudhiṣṭhira kills 100 Sauvīras. The Trigarta kills Yudhiṣṭhira's horses; Yudhiṣṭhira kills him with a crescent arrow (3.255.12–14). Nakula kills Kṣemaṃkara and Mahāmukha. Bhīma kills Koṭikāśya (3.255.24–26). Arjuna cuts down the twelve Sauvīras.
 - Jayadratha sets Draupadī down and runs (3.255.32–33); Sahadeva puts her on the chariot. Lines (CE): Arjuna: "Why kill soldiers? Find Jayadratha" (3.255.37–38).
 - Lines (CE): Yudhiṣṭhira: "Do not kill him; remember Duḥśalā and Gāndhārī" (3.255.43). Draupadī: "If you want to please me, he must be killed… he cannot live even if he begs" (3.255.45–46).
 - Arjuna kills Jayadratha's horses from a krośa away. Lines (CE): "With this valour you seize women?" (3.255.58). Arjuna to Bhīma: "Do not kill."
+- Lines (CE), exact: Jayadratha: "Stand! Strike! Surround them, quick!" (3.255.1). Arjuna: "The one by whose offence this suffering came on us, that Jayadratha, is not to be seen here. Look for him; what is the use of killing soldiers?" (3.255.37–38). Bhīma: "That foolish Sindhu king will not get away from me alive, not if he is in Pātāla, not if Indra is his driver" (3.255.42). Yudhiṣṭhira: "He is wicked, and still he is not to be killed; remember Duḥśalā and famous Gāndhārī" (3.255.43). Draupadī: "If you want to do what is dear to me, that lowest of men must be killed… One who without any enmity carries off a wife, and one who takes a kingdom: even if he begs in battle, he does not deserve to live" (3.255.45–46). Arjuna: "With this valour did you want a woman by force? King's son, turn back; running away does not become you" (3.255.58); "Do not kill him!" (3.255.59).
+- ⚠ Not CE: Jayadratha hiding under creepers (*1218); the long field of the dead (App. I.26).
+- CE knot: Kṣemaṃkara, the slayer of the king's horses and Suratha are all from the Trigartas (3.249.6; 3.255.12, 16, 18).
+- Film: B20.12–B20.14.
 
 **VA-29-09 · Five tufts; "I am a slave"; Śiva's boon** · `MAIN` · CE 3.256
 - Bhīma seizes him by the hair, throws him down, kicks his head and knees him (3.256.2–5). Arjuna reminds him of Duḥśalā.
@@ -1495,6 +1519,11 @@ All `EXT`. Nothing here is a Pāṇḍava event.
 - He does tapas to Śiva at Gaṅgādvāra. Lines (CE): the boon: "You will hold back all the Pāṇḍavas in battle except Arjuna — Kṛṣṇa, the unconquered god with conch, discus and mace, protects him" (3.256.27–29).
 - ⚠ Not CE: "for one day only" (*1227–*1228); Arjuna as Nara (*1224); "guarded by my Pāśupata" (*1225); the avatāra hymn (App. 27).
 - Film: the boon sets up the day of Abhimanyu's death.
+- Lines (CE), exact: Bhīma: "What can I do, when the king is always merciful, and you too, with a childish mind, always hold us back?" (3.256.8); "If you want to live, fool, hear my condition: in assemblies and in halls you must say, 'I am a slave'" (3.256.10–11). Jayadratha: "So be it" (3.256.12). Bhīma: "Tell Draupadī: this wicked man is now the slave of the Pāṇḍavas" (3.256.16). Draupadī: "Let go this slave of the king; you have made him a man with five tufts" (3.256.18). Yudhiṣṭhira: "You are no slave; go, you are free. Never do such a thing again. Shame on you, luster after women!" (3.256.21); "May your mind grow in dharma; go in peace, Jayadratha" (3.256.23). Jayadratha: "May I defeat all five Pāṇḍavas, with their chariots, in battle" (3.256.27). Śiva: "No… They cannot be conquered and cannot be killed; but you will hold them back in battle, except for mighty-armed Arjuna" (3.256.27–28); "He whom they call the unconquered god, bearer of conch, discus and mace, that Kṛṣṇa protects him" (3.256.29).
+- *adāso gaccha* (3.256.21) answers *adāso 'stu yudhiṣṭhiraḥ*, Draupadī's boon in the hall (2.63.28).
+- CE knot: the boon in a dream, "the four sons of Pāṇḍu" (7.41.13–17); "caught by Savyasācin" (3.256.20) although Bhīma caught him.
+- ⚠ Not CE: "Bhīma let him go, told so by his brother and Kṛṣṇā" (*1220, *1221); standing on the tip of a toe (*1223).
+- Film: B20.15–B20.17.
 
 ---
 

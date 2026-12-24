@@ -167,8 +167,8 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C04_F | Four against thousands; the unseen archer (S32–S33) | FLOW | THM_ARJUNA at full strength; it stops when he shuts his eyes; one vīṇā note when he knows his friend | 0:40 |
 | MUS_P2C04_G | The fast; Rasātala; told to nobody (S37–S39) | FLOW | a dark turn of THM_FRAME, lower and lower; a red, breathing cavern; at the oath THM_KARNA with a wrong note under it | 1:39 |
 | MUS_P2C04_H | The golden plough; the oblation of wrath (S41) | FLOW | ritual drums that never become joyful; far away under Bhīma's words | 0:26 |
-| MUS_P2C04_I | Jayadratha's abduction and chase | FLOW | chase cue, galloping drums | 2:30 |
-| MUS_P2C04_J | Five tufts, Śiva's boon | FLOW | humiliation sting then THM_KALA seed | 1:30 |
+| MUS_P2C04_I | The chase and the fight (S51–S53, S55, S57) | FLOW | horse-drums without a tune, starting under Yudhiṣṭhira's second line; THM_DRAUPADI cut into them; it stops when he says "मारना नहीं" | 1:34 |
+| MUS_P2C04_J | Five tufts; the boon (S58, S60) | FLOW | one dry plucked note for each tuft; silence; then a single very low pulse by the river, the seed of THM_KALA for Abhimanyu's day | 0:49 |
 | MUS_P2C04_K | The wheel of the sun; a day like a year (S01) | FLOW | THM_KALA as a slow turning wheel, one soft drum per turn | 0:24 |
 | MUS_P2C04_L | Arjuna's tale (S04–S05) | FLOW | a low tale-drone by the fire; it opens into strings when he remembers | 1:08 |
 | MUS_P2C04_M | The weapons shown; Nārada (S09) | FLOW | one rising note that takes away the sounds of the world one by one: leaves, water, wind, breath; it stops at Nārada's first word | 0:43 |
@@ -178,6 +178,8 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C04_Q | The one ocean; "this Janārdana" (S20–S21) | FLOW | one low tone without a pulse; it stops dead when the child speaks; it turns into THM_KRISHNA when the camera finds him on the ground | 0:37 |
 | MUS_P2C04_R | The two friends; five names (S22–S23) | FLOW | light plucks and a little frame drum, laughing; under the names THM_DRAUPADI on five single sarangi notes | 1:01 |
 | MUS_P2C04_S | The deer; eleven years (S43) | FLOW | THM_VAN very old and thin, one flute; a little warmth under Vyāsa's hand | 0:31 |
+| MUS_P2C04_T | A morning; a wedding drum in the wood (S44–S48) | FLOW | THM_VAN with birds; a merry wedding drum coming nearer, a little too loud; it stops when he talks past the pot | 1:46 |
+| MUS_P2C04_U | She names them (S54) | FLOW | THM_DRAUPADI, broad and sure, and in it for a moment each brother's own colour: two drums, low brass, one plucked string, a flute, a held high note; it stops before "जीते जी" | 1:06 |
 | MUS_P2C05_A | Sūrya's warning | FLOW | THM_KARNA in a dream key | 1:30 |
 | MUS_P2C05_B | Cutting the armour | SIL | NO MUSIC during the cut — breath, blade, river | 0:00 |
 | MUS_P2C05_C | Vaikartana | FLOW | THM_KARNA after the cut, brass rising like the sun | 1:30 |
@@ -644,6 +646,9 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | VOX_U81 | Duryodhana's old ministers | an old courtier's voice breaking with fear (3.231.10, 14) | Natural · 0.85 · 0.3 |
 | VOX_U82 | The gandharva guards | clear, light, musical, amused by human beings (3.229.25–28; 3.233.14–16) | Creative · 0.85 · 0.35 |
 | VOX_U83 | The deer of Dvaitavana | a soft whisper of many throats, choked with tears (3.244.3–8) | Creative · 0.8 · 0.4 |
+| VOX_U84 | Koṭikāśya | a smooth young courtier's tenor, pleased with its own words (3.249) | Natural · 0.9 · 0.35 |
+| VOX_U85 | The nurse's daughter, Draupadī's maid | a young woman's voice raw from crying, fast and clear (3.253.15–16) | Natural · 0.9 · 0.3 |
+| VOX_U86 | Indrasena | a warm, rough charioteer's voice, out of breath (3.253.11–14) | Natural · 0.85 · 0.35 |
 | VOX_CROWD | Crowd lines ("धिक्!", "भीष्म!", "अर्जुन!") | build from 12 different utility voices, each line generated 3× with slight variation, layered and panned | — |
 
 ---

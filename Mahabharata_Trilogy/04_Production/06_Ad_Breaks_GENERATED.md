@@ -90,13 +90,13 @@
 | 2 | 15:43 | P2C03S26 EXT. THE RIDGE PATH — "FOR FIVE YEARS" | "…इसी से जलता हूँ, वृकोदर।" | P2C03S27 EXT. GANDHAMĀDANA — THE STORM |
 | 3 | 23:15 | P2C03S38 EXT. THE GOLDEN PLANTAINS → THE GOLDEN RIVER — "ON VIJAYA'S BANNER" | Yeh vachan yuddh tak jaayega: dhvajā par baitha vānar. | P2C03S39 EXT. KUBERA'S LAKE — "KINGS DO NOT BEG" |
 
-## P2C04 · अजगर, गंधर्व, जयद्रथ (28:15) — 3 breaks
+## P2C04 · अजगर, गंधर्व, जयद्रथ (28:00) — 3 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
 | 1 | 6:52 | P2C04S14 EXT. VIŚĀKHAYŪPA — "WHERE IS BHĪMA?" | Kauwa bolta hai: jaa, jaa. | P2C04S15 INT. THE CAVE — WHO IS A BRĀHMAṆA? |
 | 2 | 13:58 | P2C04S30 EXT. THE HUTS — "THE GANDHARVAS HAVE DONE OUR WORK" | Bhīma sahi keh rahe hain. Isiliye jawaab mushkil hai. | P2C04S31 EXT. THE ALTAR — ONE EQUAL TO THREE |
-| 3 | 20:00 | P2C04S43 EXT. DVAITAVANA → KĀMYAKA — ELEVEN YEARS | Jinhein bachaana tha, unhone aakar maanga: ab yahan se jaaiye. | P2C04S44 EXT. KĀMYAKA HERMITAGE — JAYADRATHA |
+| 3 | 20:39 | P2C04S45 EXT. KĀMYAKA — LIGHTNING IN A DARK CLOUD | Sabke haath jud jaate hain. Ek ke haath sabse pehle khulte hain. | P2C04S46 EXT. KĀMYAKA — "WHO ARE YOU?" |
 
 ## P2C05 · कवच और यक्ष (17:30) — 1 break
 

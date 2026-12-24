@@ -59,7 +59,7 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | the ruru deerskins | 2.68.1; 2.70.11 | the five | the same five skins for the first months of the forest |
 | Dhaumya's kuśa | 2.71.21 | Dhaumya | pointed to the south-west |
 
-## 3. Things of Film 1B (up to B19, and the known ones after it)
+## 3. Things of Film 1B (up to B20, and the known ones after it)
 
 | PROP | FROM – TO | WHO HOLDS IT | LOCKED LOOK |
 |---|---|---|---|
@@ -82,6 +82,11 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | the petal | [DESIGN], `P2C04S38`, `P2C04S39` | Duryodhana's palm | one pale petal from the edge of his cloth; he closes his hand on it and shows it to nobody. It comes back once: 9.57 |
 | the plough of gold `PR_GOLDEN_PLOUGH` | 3.241.29 – 3.242.2 | the craftsmen; the priests | a real ploughshare shape, all gold, made from the kings' tribute; earth sticks to it |
 | the water-bowl at Karṇa's feet | [DESIGN], `P2C04S42` | a maid | plain bronze, full, never used. A bowl like it stands near his seat in later scenes, always dry |
+| the old silk upper cloth | 3.250.1 – 3.252.23 | Draupadī | from the bundles on Indrasena's chariot (3.24.4) [DESIGN]; a hand takes it by the end; she tears it out of his hand with one turn. It never comes off her |
+| the clay water-pot | 3.251.11, `P2C04S46`–`P2C04S50` | Draupadī | filled for the guest's feet; held out; dropped; its pieces are in the yard when the brothers come back [DESIGN after the first] |
+| the drums Nanda and Upananda | 3.254.6 | the top of Yudhiṣṭhira's banner | small, bronze-bound, they beat by themselves. The same two in the war |
+| the crescent arrow of the five tufts | 3.256.9 | Bhīma's quiver | used flat, as a razor |
+| the offering | 3.256.26 | Jayadratha, then Śiva's hand | something small in a leaf; we do not see what [DESIGN] |
 | Bṛhannaḍā's conch bangles | 4.10.1 | Arjuna | long, gold-set; they cover much of the forearms, but the CE says the bow-scars are hard to hide (4.2.21): let us see an edge of a scar |
 | Sudeṣṇā's golden vessel | 4.14.17; 4.15 | Draupadī | covered, narrow neck |
 | the five cloths | 4.61.13; 4.64.34 | Uttara; Uttarā's dolls | two white (Droṇa, Kṛpa), one bright yellow (Karṇa), two blue (Aśvatthāman, Duryodhana) |

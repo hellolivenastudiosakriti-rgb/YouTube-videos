@@ -83,7 +83,7 @@ His kit grows in five steps. Never show a later step early.
 
 When the brothers leave the hall, Nakula takes a sword and a shield with eight moons (2.66.14, as Duryodhana has heard it). In the forest Nakula jumps from his chariot with the sword; Sahadeva shoots from his (3.255.10–11).
 
-**All five in the forest:** they do have chariots, bows and armour there. Against the gandharvas they wear uncuttable armour worked with Jāmbūnada gold and ride bannered chariots with swift horses (3.233.2–4). It is NOT Varuṇa's divine chariot [DESIGN: plain wood, forest dust]. Looks `ARJ_Z`, `BHM_Z`, `NAK_Z`, `SAH_Z` (B19, B20); Yudhiṣṭhira stays at his altar and is not armed in B19 (3.232.14).
+**All five in the forest:** they do have chariots, bows and armour there. Against the gandharvas they wear uncuttable armour worked with Jāmbūnada gold and ride bannered chariots with swift horses (3.233.2–4). It is NOT Varuṇa's divine chariot [DESIGN: plain wood, forest dust]. Looks `ARJ_Z`, `BHM_Z`, `NAK_Z`, `SAH_Z` (B19, B20); Yudhiṣṭhira stays at his altar and is not armed in B19 (3.232.14). In B20 he is (`YUD_Z`, 3.253.17): his banner has two drums that sound by themselves, Nanda and Upananda (3.254.6); Indrasena drives him; when his horses are killed he goes over to Sahadeva's chariot (3.255.15). Nakula fights on foot with sword and shield (3.255.10, 20–22). The horses of all five are horses of Sindhu (3.253.6).
 
 ## 5. Draupadī
 

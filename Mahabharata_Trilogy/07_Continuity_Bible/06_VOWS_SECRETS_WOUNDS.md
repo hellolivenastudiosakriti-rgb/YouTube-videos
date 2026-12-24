@@ -41,6 +41,9 @@ What this file is for: an actor must know, in every scene, what the character ha
 | Karṇa | "I will kill Arjuna in battle… when the thirteenth year has passed I will bring the Pārthas under your power" (3.240.38–39), touching his weapon | B19, `P2C04S39` | 8.67: it goes the other way | his shadow turns a moment late [DESIGN, once only] |
 | Bhīma | in the sacrifice of battle, after the thirteenth year, "when he lets the oblation of wrath fall on Dhṛtarāṣṭra's sons, then we shall come" (3.242.14–15) | B19, `P2C04S41` | the war | the altar fire behind his head |
 | Vyāsa | to Yudhiṣṭhira: "after the thirteenth year you will get the kingdom of your fathers and grandfathers" (3.247.46) | B19, `P2C04S43` | 12.38 onward | an old hand on a bent head |
+| Draupadī | a truth-word to Jayadratha: "I have never, even in my mind, gone against my husbands; by this truth I shall today see you in the Pārthas' power, being dragged along" (3.252.20) | B20, `P2C04S49` | the same evening (3.256.13–16) | she does not smile when it happens |
+| Draupadī | "that lowest of men must be killed" (3.255.45–46) | B20, `P2C04S56` | not that day; on the fourteenth day of the war, 7.121 | in Part 3 one look at her when the news comes [DESIGN] |
+| Jayadratha | "I am a slave", to be said in every assembly (3.256.11) | B20, `P2C04S58` | taken off him in the same hour: "you are no slave; go" (3.256.21) | nobody ever makes him say it; he remembers it |
 | Yudhiṣṭhira | truth is to be guarded, not the kingdom (3.120.26) | B11, `P2C03S22` | tested in the war (Droṇa, Parva 7) | dirt on his face, and Kṛṣṇa beside him |
 | Hanumān | he will swell Bhīma's lion-roar with his own, and cry out from Vijaya's banner (3.150.14–15) | B13, `P2C03S38` | the war (Arjuna's ape banner) | a tail raised like a flagstaff |
 | Arjuna | a secret vow: death to the one who tells him to give Gāṇḍīva away (8.49.9) | WAR SLOT | 8.49 | nobody on screen may say it earlier, even as a joke |
@@ -79,6 +82,7 @@ Before every scene ask: does this face know it yet?
 | Hanumān lives in the plantain grove | Bhīma, who is told to tell no one (3.150.4) | 3.150 | everybody else | not told later in the CE [check in Parts 2–3] |
 | Rasātala: the body of vajra and flowers; the asuras in Bhīṣma, Droṇa and Kṛpa; Naraka in Karṇa; **Indra will take Karṇa's armour** (3.240.6–21) | Duryodhana alone, and he takes it for a dream (3.240.29) | 3.240 | everybody: "he told nobody" (3.240.34). So he never warns Karṇa. When the armour is gone (3.294.40) there is one second in which his face remembers [DESIGN] | never told. No character may speak of it in any part |
 | why Duryodhana went to Dvaitavana | Duryodhana, Karṇa, Śakuni, Duḥśāsana; Indra (3.235.3); Citrasena | 3.226–3.227 | Dhṛtarāṣṭra is told "to count the cattle" (3.228.20) | Citrasena says it to Arjuna (3.235.4), and Yudhiṣṭhira is told (3.235.11) |
+| Śiva's boon at Gaṅgādvāra (3.256.28) | Jayadratha alone | B20 | everybody. The CE does not say that he tells anyone; on the thirteenth day Dhṛtarāṣṭra has to ask how one man could hold them (7.41.8–10), and Saṃjaya knows | 7.41.11–17, 7.42.17–19. Until then no Pāṇḍava may speak of it |
 | Virāṭa's guests | the five, Draupadī, Dhaumya | 4.1–4.5 | Virāṭa, Sudeṣṇā, Uttara (until 4.40), the spies | 4.40; 4.64–4.66 |
 
 ## 4. Wounds, scars and lost things

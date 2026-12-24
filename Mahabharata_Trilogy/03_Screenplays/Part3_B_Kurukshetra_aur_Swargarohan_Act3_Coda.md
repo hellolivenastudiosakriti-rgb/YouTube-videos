@@ -151,7 +151,7 @@ Janamejaya dismisses the brahmins — and rides home **from Takṣaśilā to Has
 | Gaṅgā takes the 8th son | I · 1.1 | III · 15.1 (Gaṅgā weeps) |
 | Aśvasena escapes Khāṇḍava | I · 14.3 | III · 11.2 (serpent arrow) |
 | Hanumān will sit on the banner | II · 9.4 | III · 12.5 (ape vanishes, chariot burns) |
-| Jayadratha's one-day boon | II · 13.4 | III · 6.2 (cakravyūha gate) |
+| Jayadratha's boon, all but Arjuna (CE: no "one day") | II · 13.4 | III · 6.2 (cakravyūha gate) |
 | Kṛṣṇa takes the reins | II · 25.2 | III · 1 (Gītā) / 11 (Aśvasena) |
 | Bhīma's blood & thigh oaths | I · 17.6–17.7 | III · 10 / 12.3 |
 | Sahadeva: "not dice, arrows" | I · 18.3 | III · 12.1 |

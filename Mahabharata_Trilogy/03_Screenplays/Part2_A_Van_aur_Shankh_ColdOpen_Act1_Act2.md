@@ -162,7 +162,7 @@ Duryodhana sits on kuśa grass in bark clothes: **he will fast to death** `[CE 3
 **SCENE 13.1 — EXT. KĀMYAKA HERMITAGE — DAY**: the brothers out hunting; **Draupadī** alone at the hut door with Dhaumya. A royal procession: **JAYADRATHA** `CH_JAYADRATHA` of Sindhu (Duryodhana's brother-in-law). Courtesy → desire → force: he **drags her onto his chariot**. Dhaumya runs behind it, shouting.
 **SCENE 13.2 — THE CHASE**: the brothers return, read the trampled ground, give chase. Battle in the forest; from Jayadratha's chariot **Draupadī points out each Pāṇḍava** to her captor as they cut his army down — *"वह जो सबसे आगे है — धर्मराज… वह जिसके हाथ में गदा है…"* — with icy satisfaction.
 **SCENE 13.3 — THE SHAVING** `[CE 3.256]`: Jayadratha runs; Bhīma catches him, beats him, **shaves his head leaving five tufts**, drags him before Yudhiṣṭhira: *"कह — मैं पांडवों का दास हूँ।"* Yudhiṣṭhira frees him for Duḥśalā's sake.
-**SCENE 13.4 — THE BOON**: Jayadratha in the Himālaya, starving himself before Śiva. **ŚIVA** `[CE 3.256]` — **एक दिन — अर्जुन को छोड़कर — सब पांडवों को तुम रोक सकोगे।** *(Callback anchor for Part III: the cakravyūha gate.)*
+**SCENE 13.4 — THE BOON**: Jayadratha at Gaṅgādvāra, thin from tapas, before Śiva. **ŚIVA** `[CE 3.256.28]` — **अर्जुन को छोड़कर, युद्ध में तुम उन्हें रोक लोगे।** *(Corrected 24 Dec: "ek din" is a star passage, *1227–*1228. The film version is `1B/B20_Jayadratha.md`.)* *(Callback anchor for Part III: the cakravyūha gate.)*
 
 ### SEQ 14 — कवच-कुंडल (1:42 – 1:48) `[CE 3.284–3.294]` — **RAJAMOULI ELEVATION #3**
 **SCENE 14.1 — INT. KARṆA'S CHAMBER — NIGHT (DREAM)** `[CE 3.284–3.286]`

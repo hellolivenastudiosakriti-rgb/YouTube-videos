@@ -84,6 +84,11 @@ CE verses in the last column are the later places that speak of the moment.
 | P2C04S32-05, 06 | four against thousands; the net of arrows | ARJ_Z, BHM_Z, NAK_Z, SAH_Z | 4.44.8 (Kṛpa); 5.48.40; 5.155.25 (Arjuna: "who was my helper at the cattle march?") |
 | P2C04S33-03, 04 | the shut eyes; the friend in the empty air | ARJ_Z, CTS_B | 4.44.8 |
 | P2C04S38-05 | lightning above the waist, a petal below it | DUR_K, X_DANAVA_PATALA | 9.57.43–45: the thighs. Three frames, no word |
+| P2C04S50-02, 03 | the hand on the silk; the king on his back; an old man running behind the wheels | DRP_M, JYD_A, DHM_A | 4.17.4 (Draupadī: "the second time"); 6.87.27; 9.60.45 (Kṛṣṇa over the fallen Duryodhana); 11.22.12 (Gāndhārī) |
+| P2C04S54-05, 07, 08 | her arm pointing: the two drums; the big man biting his lip; the still chariot | DRP_M, YUD_Z, BHM_Z, ARJ_Z | 5.49.19 (Bhīma was the island there); 4.44.6 |
+| P2C04S56-05, 07 | "remember Duḥśalā"; "he must be killed" | YUD_Z, DRP_M | 11.22.12–13 (Gāndhārī: "then they let him go for Duḥśalā's sake; why not today?"); 7.121 |
+| P2C04S58-01, 03 | the fist in the hair; the curls falling | BHM_Z, JYD_C | 5.162.31 (Bhīṣma: he will fight remembering this); 7.41.11; 3.257.7 |
+| P2C04S60-01, 03, 05 | the offering taken by a hand from the dark; half a face; the smile | JYD_D, SHV_B | 7.41.11–17 (there as a dream, 7.41.13); 7.42.17–19; 5.162.32 |
 | P1C06S43-01…08 | Śiśupāla and the discus | SHP_A, KRS_A | 3.15.3; 5.22.25–28; 5.128.47 |
 | P1C06S45-02…08 | the crystal floor; the pool; the laughter | DUR_C, DUR_F, BHM_D | P1C06S47, S49 (used, warped); P1C06S46 |
 

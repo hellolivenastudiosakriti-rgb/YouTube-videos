@@ -1,4 +1,4 @@
-# P2C06 · कीचक और बृहन्नला — भाग २, अध्याय ६ (≈107:45 – 138:30) — COMPILED CLIP PROMPTS (auto-generated)
+# P2C06 · कीचक और बृहन्नला — भाग २, अध्याय ६ (≈107:30 – 138:15) — COMPILED CLIP PROMPTS (auto-generated)
 
 Paste each block into Google Flow. Attach the listed reference sheets as Ingredients. Line text is for lip-shape only; final voice = ElevenLabs (see _vo.csv).
 

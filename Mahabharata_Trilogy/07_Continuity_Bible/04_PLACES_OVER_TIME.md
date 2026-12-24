@@ -76,7 +76,7 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 
 ---
 
-## 3. Every place of Films 1A and 1B up to B19
+## 3. Every place of Films 1A and 1B up to B20
 
 | PLACE | STATE | WINDOW (CE) | HOW IT LOOKS NOW | NEVER CHANGES |
 |---|---|---|---|---|
@@ -164,6 +164,7 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 | LOC_BAKA_FOREST | Baka's | 1.151 | whole trees, then broken ones | — |
 | LOC_GANGA_NIGHT | the gandharva's river | 1.158 – 1.159 | black water, one burned chariot | — |
 | LOC_GANGA_NIGHT | Gaṅgādvāra | 1.206 | many agnihotra fires at evening; sunrise | where the river leaves the hills |
+| LOC_GANGA_NIGHT | Jayadratha at Gaṅgādvāra | 3.256.24 – 3.256.30 ; 7.41.11 – 7.41.17 | before dawn, no fires, no camp, one man | the same stones where Ulūpī took Arjuna's hand thirty years before [DESIGN] |
 | LOC_SVAYAMVARA_ARENA | the svayaṃvara | 1.176 – 1.181 | sixteenth day, full (1.176.28–30); flower rain; broken benches after the fight | canopy, white mansions, the target high above |
 | LOC_POTTER_HUT | the first home of the six | 1.176 – 1.185 | clay, one hearth; the row where they sleep: Kuntī at the head, Draupadī at the feet (1.184.9) | the wheel |
 | LOC_KHANDAVAPRASTHA | the wild place | 1.199.26 – 1.199.28 | terrible forest | the Yamunā bend |
@@ -205,6 +206,7 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 | LOC_VAITARANI_ALTAR | the river and the earth-altar | 3.114 | river at dawn; the altar stands at the sea-edge, and after he climbs it, it is gone (3.114.24) | the north bank and its hill |
 | LOC_MAHENDRA | Rāma Jāmadagnya's mountain | 3.114.26 – 3.117 | one fire at night; dawn mist | the same old trees when Part 2 returns to him |
 | LOC_KAMYAKA | the exile home | 3.6 – 3.7 ; 3.13 – 3.24 ; 3.37 – 3.91 ; 3.180 – 3.260 | bark huts, one fire-altar; in the later years the altar is higher and the huts are mended [DESIGN] | the same bank |
+| LOC_KAMYAKA | the day of Jayadratha | 3.248 – 3.256 | trees in flower, a kadamba at the gate (3.249.1); in the afternoon cushions and jars thrown about (3.255.48), broken branches still fresh (3.253.16); a broken water-pot in the yard [DESIGN] | the same huts and altar; the next morning everything is swept again [DESIGN] |
 | LOC_DVAITAVANA | the lake home | 3.25 – 3.37 ; 3.174 – 3.180 ; 3.227 – 3.244 ; 3.295 – 3.299 | end of the hot season, everything in flower (3.25.17–19); later visits other seasons | the great creeper-hung tree (3.25.24–26), the shape of the lake |
 | LOC_SAUBHA | over the sea | 3.15 – 3.23 | whole; sawn in two; on fire, falling | the shape like Meru's peak |
 | LOC_HIMALAYA | Arjuna's five months | 3.38 – 3.43 ; 3.163.9 – 3.164.34 | thorns, then flowers; the boar's fall | the white slope |

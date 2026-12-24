@@ -590,6 +590,15 @@ How to read a note:
   - Arjuna: "With this valour you seize women?" (3.255.58). Bhīma seizes him by the hair and shaves his head into five tufts: "say 'I am a slave' in every assembly" (3.256.2–12).
 - **QUIET@89:** Yudhiṣṭhira laughs. Draupadī: "Release him… you have given him five tufts" (3.256.18). Yudhiṣṭhira: "Go free, no slave. Shame on you, lecher" (3.256.21). At Gaṅgādvāra, Śiva's boon: "You will hold back all the Pāṇḍavas in battle except Arjuna" (3.256.27–29). This is the plant for Abhimanyu's day in Part 3.
 - **Not CE:** "for one day only" (*1227–*1228); "remember, you are Duḥśalā's husband" (*1202).
+- **Notes from the screenplay (24 Dec):**
+  - Seventeen scenes, 8:00, 52 spoken lines, 127 pādas checked. Speech 71%. Nineteen of the lines are Draupadī's.
+  - The centre is not the rescue but 3.254: she stands on her captor's chariot and introduces five men, and each portrait ends on "my husband". The camera follows her arm.
+  - Two words come back from the dice hall: "slave" and "no slave" (2.63.28 → 3.256.21).
+  - She asks for his death, Yudhiṣṭhira asks for his life (3.255.43–46). The film takes no side, and neither does the CE; on the fourteenth day she gets it.
+  - He never says his own name; Koṭikāśya says it. A caption tells the audience that he is Duḥśalā's husband (1.108.18), because the CE never lets Draupadī say it (*1202).
+  - Three trees and one lion: 3.252.6, 3.252.23, 3.255.14. A jackal on the left (3.253.7) after a jackal at the gate (3.248.17).
+  - Production: new `P2C04` S44–S60 (8:00) in place of the old S44–S47 (8:15). `P2C04` ≈62:00 – 90:00, all new now. Part 2 is 193:15.
+- **Screenplay:** `../03_Screenplays/1B/B20_Jayadratha.md` (v1, 24 Dec).
 
 **B21 · Rāma and Sāvitrī: Mārkaṇḍeya's answer (1:30–1:35)**
 - **QUIET@90:** Yudhiṣṭhira to Mārkaṇḍeya: "Is there anyone more unlucky than I?" (3.257). Mārkaṇḍeya gives the whole tale in one verse first: Rāma "built a bridge over the ocean and burned Laṅkā with sharp arrows" (3.258.3).
