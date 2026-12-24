@@ -34,6 +34,8 @@ What this file is for: an actor must know, in every scene, what the character ha
 | Karṇa | he will not wash his feet until Arjuna is dead (3.243.15; still kept at 8.46.38) | 1B | never paid | dust on his feet in every later scene until his death |
 | Indra | the fear of Karṇa that sits in Yudhiṣṭhira's mind he will take away when Arjuna is back (3.89.20) | B11, `P2C03S18` | 3.284–3.294: he begs the armour and the earrings (B22) | the same close-up of Yudhiṣṭhira by a small fire |
 | Nārada | to Yudhiṣṭhira: "you too will see them in battle" (3.172.22) | B16, `P2C04S09` | the war | the king's face when everyone else breathes out |
+| Yudhiṣṭhira | to Kubera's mountain: "having conquered my rivals and got back my kingdom, I shall see you again for tapas" (3.173.19) | B17, `P2C04S10` | the last journey: they see the Himavat again (17.2.1) | he turns back once and looks at the mountain; the same frame, about thirty-nine years older |
+| Agastya (or one unseen, 3.178.37) | "Dharmarāja Yudhiṣṭhira will free you" (3.178.40) | told in B17 | `P2C04S16` | a voice and nobody to be seen |
 | Yudhiṣṭhira | truth is to be guarded, not the kingdom (3.120.26) | B11, `P2C03S22` | tested in the war (Droṇa, Parva 7) | dirt on his face, and Kṛṣṇa beside him |
 | Hanumān | he will swell Bhīma's lion-roar with his own, and cry out from Vijaya's banner (3.150.14–15) | B13, `P2C03S38` | the war (Arjuna's ape banner) | a tail raised like a flagstaff |
 | Arjuna | a secret vow: death to the one who tells him to give Gāṇḍīva away (8.49.9) | WAR SLOT | 8.49 | nobody on screen may say it earlier, even as a joke |

@@ -90,12 +90,12 @@
 | 2 | 15:43 | P2C03S26 EXT. THE RIDGE PATH — "FOR FIVE YEARS" | "…इसी से जलता हूँ, वृकोदर।" | P2C03S27 EXT. GANDHAMĀDANA — THE STORM |
 | 3 | 23:15 | P2C03S38 EXT. THE GOLDEN PLANTAINS → THE GOLDEN RIVER — "ON VIJAYA'S BANNER" | Yeh vachan yuddh tak jaayega: dhvajā par baitha vānar. | P2C03S39 EXT. KUBERA'S LAKE — "KINGS DO NOT BEG" |
 
-## P2C04 · अजगर, गंधर्व, जयद्रथ (26:05) — 2 breaks
+## P2C04 · अजगर, गंधर्व, जयद्रथ (26:35) — 2 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 8:45 | P2C04S11 INT. HASTINAPURA — THE GHOṢAYĀTRĀ PLAN | "Unhe phate valkalon mein dekhenge — aur tum raajsi vaibhav mein." | P2C04S12 EXT. DVAITAVANA LAKE — THE GANDHARVAS |
-| 2 | 17:00 | P2C04S15 EXT. ROADSIDE CAMP — NIGHT — THE FAST | Jise Pāṇḍavon ne bachaya, woh mar jaana chahta hai. Paatal use phir se jeene ki wajah deta hai. | P2C04S16 EXT. HASTINAPURA — THE VAIṢṆAVA SACRIFICE |
+| 1 | 9:15 | P2C04S17 INT. HASTINAPURA — THE GHOṢAYĀTRĀ PLAN | "Unhe phate valkalon mein dekhenge — aur tum raajsi vaibhav mein." | P2C04S18 EXT. DVAITAVANA LAKE — THE GANDHARVAS |
+| 2 | 17:30 | P2C04S21 EXT. ROADSIDE CAMP — NIGHT — THE FAST | Jise Pāṇḍavon ne bachaya, woh mar jaana chahta hai. Paatal use phir se jeene ki wajah deta hai. | P2C04S22 EXT. HASTINAPURA — THE VAIṢṆAVA SACRIFICE |
 
 ## P2C05 · कवच और यक्ष (17:30) — 1 break
 

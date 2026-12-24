@@ -1319,3 +1319,31 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 - `LOC_HIRANYAPURA`: the flying city
 - `LOC_KUBERA_PEAK`: Kubera's golden houses
 - `LOC_NIVATAKAVACHA`: the Dānava city by the ocean
+
+## B17 · Four years on the mountain; the python · year 47 to 52
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| ARJ_E | Arjuna · Vanavāsī | 45–50 |
+| ARJ_F | Arjuna · Come back from Indra's world | ~45 |
+| DRP_D | Draupadi · Vanavāsinī | 43–48 |
+| YUD_E | Yudhishthira · Vanavāsī | 47–52 |
+| BHM_E | Bhima · Vanavāsī | 46–51 |
+| NAK_E | Nakula · Vanavāsī | 44–49 |
+| SAH_E | Sahadeva · Vanavāsī | 44–49 |
+| VAI_A | Vaishampayana · Kathāvācaka | ~58 |
+| DHM_A | Dhaumya · — | looks 50–60 (truly 50–85) |
+| GHT_A | Ghatotkacha · Born of Hiḍimbā | ageless |
+| LMS_A | Lomasha · — | 70 |
+| SBK_A | Subahu Kuninda · — | 50 |
+| NAH_A | Nahusha · King of heaven; freed | ageless |
+| IDS_A | Indrasena · — | 35–40 |
+
+**Places:**
+- `LOC_BADARI`: Nara and Nārāyaṇa's hermitage
+- `LOC_DVAITAVANA`: the lake home
+- `LOC_GANDHAMADANA`: passed by Pāṇḍu; the Pāṇḍavas' climb
+- `LOC_KUBERA_LAKE`: the lotus lake of Kubera
+- `LOC_KUBERA_PEAK`: Kubera's golden houses
+- `LOC_PYTHON_CAVE`: the cave of Nahuṣa
+- `LOC_VISHAKHAYUPA`: the hunting forest, the eleventh year

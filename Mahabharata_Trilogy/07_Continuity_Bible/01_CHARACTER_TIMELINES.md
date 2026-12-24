@@ -400,7 +400,7 @@ These people have one look, or two far apart. The window is what matters.
 | ARS_A | 3.155.89 – 3.160.2 ; 3.173.22 | — | ageless | |
 | MNM_A | 3.157.52 – 3.157.68 ; 3.158.51 – 3.158.54 | — | ageless | The second window is Kubera's flashback |
 | AGT_A | 3.158.52 – 3.158.57 | — | ageless | Only as Kubera tells it; his own tales (3.94–3.103) are series S19 |
-| NAH_A | 3.175 – 3.178 | — | ageless | |
+| NAH_A | 3.178.33 – 3.178.45 ; 5 | — | ageless | King of heaven on the litter; the ornaments fall (3.178.38); freed, the same face with no ornament. His full story is Udyoga 5.11–5.17 |
 | JYD_A | 3.248 – 3.256.9 | 52 | ~50 |  |
 | JYD_C | 3.256.9 – 3.256.30 | 52 | ~50 | Five tufts of hair (3.256.9) |
 | JYD_B | 5 – 7 | 55 | ~53 | |

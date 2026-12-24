@@ -2319,9 +2319,9 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 
 <details><summary><b>CH_NAHUSHA</b> — नहुष (T3, 1 looks)</summary>
 
-**NAH_A · Freed king · age ageless · P2**
+**NAH_A · King of heaven; freed · age ageless · P2**
 ```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: as king freed from the python: radiant old king; radiant old king in white. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: the ancestor of the Kurus, son of Āyu, fifth from Soma: a radiant old king, proud on his litter, humble when freed; a radiant king in white heavenly dress and heavy gold ornaments, silver hair, a proud lifted chin; as a freed king the same face without a single ornament. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 </details>
@@ -2900,7 +2900,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 * `CR_KUBERA_RATHA` (P2) — Kubera's chariot: `photoreal wildlife reference, natural light: like a mass of dark cloud, tall as a mountain peak, yoked with gāndharva horses, clear-eyed, covered with many jewels, that seem to swim ahead like arrows, dragging the clouds and drinking the wind; side, front and 3/4 views.`
 * `CR_SUPARNA` (P2) — Suparṇa taking a great nāga: `photoreal wildlife reference, natural light: seen only in parts and never whole: one wing as wide as a valley, a claw, a hooded serpent as long as a river lifted out of a lake; side, front and 3/4 views.`
 * `CR_RAUDRA_PURUSHA` (P2) — The being of the Raudra weapon: `photoreal wildlife reference, natural light: a man of light and heat: three heads, three mouths, nine eyes, six arms, hair like the sun and fire, great serpents with flickering tongues about the heads; the same tall dark figure that stood beside Arjuna at P2C02S11; seen only through heat; side, front and 3/4 views.`
-* `CR_PYTHON` (P2) — Nahuṣa as python: `photoreal wildlife reference, natural light: mountain-sized python with turmeric-yellow skin, chequered markings, a cave-like mouth with four fangs, copper-red blazing eyes; side, front and 3/4 views.`
+* `CR_PYTHON` (P2) — Nahuṣa as python: `photoreal wildlife reference, natural light: mountain-sized python with turmeric-yellow skin and patterned markings, coils like the discs of sun and moon, a cave-like mouth with four fangs, copper-red blazing eyes, a tongue that licks the corners of the mouth, a hissing breath like a threat; side, front and 3/4 views.`
 * `CR_CRANE` (P2) — The Yakṣa's crane: `photoreal wildlife reference, natural light: a crane on a dead tree by a still lake; side, front and 3/4 views.`
 * `CR_DEER_ARANI` (P2) — Deer with fire-sticks: `photoreal wildlife reference, natural light: a deer with fire-sticks caught in its antlers; side, front and 3/4 views.`
 * `CR_MONGOOSE` (P3) — Half-golden mongoose: `photoreal wildlife reference, natural light: mongoose whose head and half its body are golden; side, front and 3/4 views.`

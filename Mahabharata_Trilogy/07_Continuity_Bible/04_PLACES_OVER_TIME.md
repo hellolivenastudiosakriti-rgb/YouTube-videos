@@ -76,7 +76,7 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 
 ---
 
-## 3. Every place of Films 1A and 1B up to B16
+## 3. Every place of Films 1A and 1B up to B17
 
 | PLACE | STATE | WINDOW (CE) | HOW IT LOOKS NOW | NEVER CHANGES |
 |---|---|---|---|---|
@@ -212,6 +212,8 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 | LOC_AMARAVATI | Indra's city | 3.43 – 3.45 ; 3.161 – 3.171 | soft light without a sun | the gate with the elephant |
 | LOC_NIVATAKAVACHA | the Dānava city by the ocean | 3.165.10 – 3.169.35 | gates shut; the field before it; a cave of fallen mountains; then daylight and an emptied city | on the ground, never under water (3.166.6–7) |
 | LOC_HIRANYAPURA | the flying city | 3.170.1 – 3.170.59 | whole, in the clouds; caged in arrows; broken on a plain; gone | seen once; nobody can ever go back to it |
+| LOC_VISHAKHAYUPA | the hunting forest, the eleventh year | 3.174.16 – 3.178.50 | green and cool, one year of seasons; after Bhīma's run a straight line of leaning trees (3.176.50) | snow like a shawl on red ridges |
+| LOC_PYTHON_CAVE | the cave of Nahuṣa | 3.175.12 – 3.178.45 | first closed by the body; at the end an empty skin on the floor (3.178.45) | the light moves from day to late day during the questions |
 | LOC_SHAMI_CREMATION | the hiding | 4.5 | dusk; bundles tied; a corpse on a branch | the hill, the great śamī, the path below |
 | LOC_SHAMI_CREMATION | the taking down | 4.38 – 4.41 | ten months later, the ropes grey, the corpse a bundle of bones [DESIGN] | the same branch |
 
@@ -219,7 +221,7 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 
 These places have a design in the Location Bible. Their state row is written when their scene is written from the CE.
 
-- **Part 2, second half of the Vana:** `LOC_PYTHON_CAVE`, `LOC_ROADSIDE_CAMP`, `LOC_UNDERWORLD`, `LOC_YAKSHA_LAKE`.
+- **Part 2, second half of the Vana:** `LOC_ROADSIDE_CAMP`, `LOC_UNDERWORLD`, `LOC_YAKSHA_LAKE`.
 - **Virāṭa's year:** `LOC_VIRATA_COURT` (plan in §2.5), `LOC_VIRATA_PALACE`, `LOC_VIRATA_PLAINS`.
 - **Before the war:** `LOC_UPAPLAVYA`, `LOC_DVARAKA_CHAMBER`, `LOC_SHALYA_ROAD`, `LOC_HIRANVATI_CAMP`, `LOC_KAURAVA_CAMP`.
 - **The war and after:** `LOC_KURU_ARROWBED`, `LOC_BANYAN_NIGHT`, `LOC_PANDAVA_CAMP_NIGHT`, `LOC_DVAIPAYANA_LAKE`, `LOC_SAMANTAPANCHAKA` (already seen empty in B11), `LOC_OGHAVATI`, `LOC_GANGA_VYASA`, `LOC_STRI_FIELD`, `LOC_GANGA_TIRTHA`, `LOC_FOREST_HERMITAGE`, `LOC_KRISHNA_FOREST`, `LOC_WEST_ROAD`, `LOC_SEA_SHORE`, `LOC_HIMALAYA_SNOW`, `LOC_SVARGA`, `LOC_NARAKA_ROAD`.

@@ -1,4 +1,4 @@
-# P2C04 · अजगर, गंधर्व, जयद्रथ — भाग २, अध्याय ४ (≈62:00 – 88:05)
+# P2C04 · अजगर, गंधर्व, जयद्रथ — भाग २, अध्याय ४ (≈62:00 – 88:35)
 **Logline:** Arjuna devtaon ke shatruon ko jeet kar lautta hai. Bhīma ek ajagar ki pakad mein baalak ban jaata hai — aur Yudhiṣṭhira ke uttar use mukt karte hain. Duryodhana Pāṇḍavon ka mazaak udane aata hai aur unhi ke haathon bachaaya jaata hai. Aur Jayadratha Draupadī ko utha le jaata hai — ek vardaan lekar lautne ke liye.
 **Chapter hook (end):** Śiva: *"Arjuna ko chhod kar — tum sab Pāṇḍavon ko yuddh mein rok sakoge."*
 
@@ -222,35 +222,161 @@
 - L02 · NRD_A · VOX_37 · [quick, clear, not loud] अर्जुन, अर्जुन, दिव्य अस्त्र मत चलाओ, भारत! लक्ष्य के बिना ये कभी नहीं चलाए जाते। लक्ष्य हो, तब भी जो संकट में न हो, वह इन्हें कभी न चलाए।… {CE 3.172.18, 19ab}
 - L03 · NRD_A · VOX_37 · [grave to one, gentle to the other] …रक्षा न की जाए, तो ये तीनों लोकों के विनाश का कारण बनते हैं, पांडव।… अजातशत्रु, तुम भी इन्हें युद्ध में देखोगे, जब पार्थ शत्रुओं को रौंदने में इन्हें चलाएँगे। {CE 3.172.21abc, 22}
 
-## P2C04S10 · EXT. MOUNTAIN CAVE — THE PYTHON · ⏱ 2:30
-- **LOC:** LOC_PYTHON_CAVE (day)
-- **CAST:** BHM_E, YUD_E, NAH_A, CR_PYTHON
-- **CE:** 3.175–3.178 (the python's look 3.175.12–16; "who is a brahmin" 3.177.16)
-- **HOOK:** Duniya ka sabse balwaan aadmi hil bhi nahi paata.
+## P2C04S10 · EXT. KUBERA'S PEAK — LIKE ONE NIGHT · ⏱ 0:31
+- **LOC:** LOC_KUBERA_PEAK (day; four years)
+- **CAST:** ARJ_F, BHM_E, NAK_E, SAH_E, YUD_E
+- **CE:** 3.173.1–19 (four years like one night, with the earlier six ten 3.173.5; Bhīma, Jiṣṇu and the twins sit with the king in private 3.173.6; "the eleventh year" 3.173.8; "on this mountain like heaven grief can be destroyed; your fame would perish" 3.173.11–12; he walks round Kubera's dwelling and takes leave of houses, rivers, lakes and rākṣasas 3.173.17–18; "I shall see you again for tapas" 3.173.19. NOT CE: *0874)
+- **HOOK:** Bhīma badla nahi maangte. Woh kehte hain: yahan bahut sukh hai, isliye chalo.
+- **MUSIC:** MUS_P2C04_N
+- **SFX:** —
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 6 | T2V | ARJ_F | locked frame on one terrace: a man under a diadem looses an arrow; flowers, snow, flowers, and the same arrow is still in the air; caption "पहले के छह मिलाकर: वन में दस बरस" | (3.173.1–5) | L01 | bowstring |
+| 02 | 6×2 | F2V | BHM_E, YUD_E | a private corner; Bhīma sits lower than the king and speaks up to him; second half: the golden houses behind them, out of focus, as beautiful as a trap | (3.173.6–12) | L02 | — |
+| 03 | 2 | F2V | ARJ_F, NAK_E, SAH_E | three brothers who have agreed on this beforehand | (3.173.12–16) | — | wind-bells |
+| 04 | 3 | T2V | YUD_E | from above: he walks once round the shining house; at the edge of the court shy yakṣa shapes bow [DESIGN] | (3.173.17–18) | — | — |
+| 05 | 8 | F2V | YUD_E | he looks at the road; he turns back to the mountain and speaks as one speaks to a person | (3.173.18–19) | L03 | wind |
+
+**DIALOGUE**
+- L01 · VAI_A (V.O.) · VOX_00 · [light, as if it were nothing] पार्थ से मिलकर वे वहाँ चार बरस ऐसे रहे, जैसे एक रात।… {CE 3.173.5ab}
+- L02 · BHM_E · VOX_06 · [low, private; he has thought about it] हम यह ग्यारहवाँ बरस बिता रहे हैं… स्वर्ग जैसे इस पर्वत पर घूमते हुए शोक मिट सकता है, नरदेव; पर तुम्हारी पवित्र सुगंध वाली कीर्ति लोकों में मिट जाएगी।… {CE 3.173.8a, 11cd, 12ab}
+- L03 · YUD_E · VOX_05 · [to the mountain, under his breath] …शत्रुओं को जीतकर, राज्य फिर पाकर, शैलराज, मैं मन साधकर तप के लिए फिर तुम्हें देखने आऊँगा। {CE 3.173.19}
+
+---
+
+## P2C04S11 · EXT. GANDHAMĀDANA / VIŚĀKHAYŪPA — DOWN · ⏱ 0:13
+- **LOC:** LOC_GANDHAMADANA, LOC_KUBERA_LAKE, LOC_BADARI, LOC_VISHAKHAYUPA (days; one year)
+- **CAST:** GHT_A, YUD_E, DRP_D, LMS_A, SBK_A, IDS_A, ARJ_E, NAK_E, SAH_E
+- **CE:** 3.173.20–3.174.19 (Ghaṭotkaca carries them over the torrents 3.173.20; Lomaśa teaches them like a father and goes to the gods 3.173.21; one night with Vṛṣaparvan 3.174.8; a month at Badarī 3.174.11; Subāhu, the sūtas, Indrasena, the cooks, the chariots; Ghaṭotkaca dismissed 3.174.12–15; the Yāmuna mountain, snow its upper garment 3.174.16; a year of hunting 3.174.17; "there Vṛkodara came upon a snake" 3.174.18)
+- **HOOK:** Lambi chadhaai ka utaar, terah second mein. Aur neeche kuch bhookha baitha hai.
+- **MUSIC:** MUS_P2C04_N
+- **SFX:** —
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 2 | T2V | GHT_A, YUD_E, DRP_D | big dark shapes go down through waterfall spray with people on their shoulders | (3.173.20) | — | water |
+| 02 | 3 | F2V | LMS_A, YUD_E | the hairy old pilgrim touches one head after another, laughing; [BRIDGE] then a rock with only light on it | (3.173.21–22) | — | — |
+| 03 | 8 | T2V | SBK_A, IDS_A, ARJ_E, NAK_E, SAH_E | one long dissolve downhill: golden lotuses, the great jujube, a hill town where a man runs to horses he knows, then red and pale ridges with snow for a shawl and a forest full of boar; the green goes darker with every season; last frame: a slope, and a black opening in it | (3.174.1–18) | L01 | hooves, forest, then nothing |
+
+**DIALOGUE**
+- L01 · VAI_A (V.O.) · VOX_00 · [plain; the last words slower] …एक बरस वे उसी वन में घूमे। वहाँ वृकोदर को एक महाबली सर्प मिला, भूख से पीड़ित, मृत्यु जैसा भयानक… {CE 3.174.17d, 18abc}
+
+---
+
+## P2C04S12 · EXT. VIŚĀKHAYŪPA / THE CAVE — THE PYTHON · ⏱ 0:34
+- **LOC:** LOC_VISHAKHAYUPA (day); LOC_PYTHON_CAVE
+- **CAST:** BHM_E, CR_PYTHON
+- **CE:** 3.175.1–3.176.24 (bow in hand, sword tied 3.175.5; level dry ground 3.175.11; it blocks the cave with its body 3.175.12; turmeric skin, a mouth like a cave, four fangs, red burning eyes 3.175.13–14; both arms seized 3.175.16; his senses go 3.175.17; it winds round him and lets the arms go 3.176.8–9; "I am Nahuṣa" 3.176.13–14; "very dear to see… see what fate is" 3.176.15. NOT CE: App. 18 he tears up trees and roars; *0875 the litter told to Bhīma; *0881)
+- **HOOK:** Jisne das hazaar haathiyon ka bal paaya, uske haath khule hain aur kisi kaam ke nahi.
 - **MUSIC:** MUS_P2C04_C
 - **SFX:** SFX_PYTHON
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | CR_PYTHON, BHM_E | a mountain-sized python with turmeric-yellow skin fills a cave mouth | it seizes Bhīma by both arms | — | SFX_PYTHON |
-| 02 | 8 | F2V | BHM_E | MCU — the strongest man alive cannot move | — | L01 | strain |
-| 03 | 8 | F2V | CR_PYTHON | ECU — copper-red blazing eyes, cave-like mouth with four fangs | it speaks | L02 | — |
-| 04 | 8 | ING | YUD_E | wide — he arrives running | — | — | — |
-| 05 | 8×4 | F2V | YUD_E, CR_PYTHON | alternating MCUs | the questions | L03–L06 | — |
-| 06 | 8 | ING | CR_PYTHON, NAH_A, BHM_E | MS, STY_DIVINE — the python loosens; a radiant old king rises out of it | — | L07 | — |
+| 01 | 3 | ING | BHM_E | side tracking, very fast: a huge man runs on flat dry ground, bow in hand, sword at his hip; the trees he passes bend | (3.175.1–11) | — | feet, breath |
+| 02 | 4 | T2V | CR_PYTHON | what looked like a yellow rock face has a pattern, and the pattern moves; four fangs; a tongue that wets the corners of a mouth as big as the cave | (3.175.12–15) | — | SFX_PYTHON |
+| 03 | 3 | ING | CR_PYTHON, BHM_E | one strike: both arms are held; his eyes go dull; the bow drops [BRIDGE] | (3.175.16–18) | — | a bow on stone |
+| 04 | 2 | F2V | BHM_E | he pulls with everything he has; a shiver goes over his shoulders; that is all | (3.175.19–3.176.2) | — | strain, then no sound |
+| 05 | 6 | F2V | BHM_E, CR_PYTHON | MCU, almost a whisper, polite for once | (3.176.2–7) | L01 | — |
+| 06 | 8×2 | F2V | CR_PYTHON, BHM_E | coil after coil closes, slowly, and the arms are let go: his open hands lie on turmeric scales; second half: the great head comes close and looks at him the way an old man looks at a grandchild | (3.176.8–24) | L02 | SFX_PYTHON (low) |
 
 **DIALOGUE**
-- L01 · BHM_E · VOX_06 · [straining, bewildered] मुझमें दस हज़ार हाथियों का बल है… और तुमने मुझे बच्चे की तरह पकड़ लिया? कौन हो तुम? {CE 3.176.3}
-- L02 · VO (python) · VOX_50 · [hollow] मैं तुम्हारा पूर्वज नहुष हूँ — अगस्त्य के शाप से अजगर बना। जो मेरे प्रश्नों का उत्तर देगा, वही मुझे मुक्त करेगा। {CE 3.176.13–20}
-- L03 · VO (python) · VOX_50 · ब्राह्मण कौन है, युधिष्ठिर? {CE 3.177.15}
-- L04 · YUD_E · VOX_05 · जिसमें सत्य, दान, क्षमा, शील, अनृशंसता, दम और करुणा दिखें — वही ब्राह्मण है। {CE 3.177.16}
-- L05 · VO (python) · VOX_50 · ये गुण तो शूद्र में भी हो सकते हैं। {CE 3.177.18}
-- L06 · YUD_E · VOX_05 · [firm] तो वह शूद्र, शूद्र नहीं — और जिस ब्राह्मण में ये न हों, वह ब्राह्मण नहीं। जन्म से नहीं, आचरण से। {CE 3.177.20–21}
-- L07 · VAI_A (V.O.) · VOX_00 · नहुष ने अजगर का शरीर छोड़ा — और दिव्य रूप में स्वर्ग चला गया। {CE 3.178}
+- L01 · BHM_E · VOX_06 · [bewildered, no breath] …दस हज़ार हाथियों के बल वाला मैं, तुम्हारे वश में कैसे आ गया? {CE 3.176.3cd}
+- L02 · VO (Nahuṣa, the python) · VOX_50 · [hollow, slow, almost tender] नहुष नाम का राजर्षि, तुम्हारे पूर्वजों का भी पूर्वज: मैं वही हूँ। ब्राह्मणों का अपमान करके, अगस्त्य के शाप से इस दशा में पड़ा हूँ।… तुम देखने में इतने प्यारे हो, और आज मैं तुम्हें खाऊँगा। देखो, विधान कैसा है! {CE 3.176.13ac, 14, 15}
 
 ---
 
-## P2C04S11 · INT. HASTINAPURA — THE GHOṢAYĀTRĀ PLAN · ⏱ 1:15
+## P2C04S13 · INT. THE CAVE — "OUR POOR MOTHER" · ⏱ 0:24
+- **LOC:** LOC_PYTHON_CAVE (day)
+- **CAST:** BHM_E, CR_PYTHON
+- **CE:** 3.176.25–39 ("I am not angry with you, nor do I blame myself" 3.176.25; "not for my own destruction as for my brothers" 3.176.29; "I pressed them, greedy for the kingdom" 3.176.31; "our poor mother, who always hopes we shall be greater than others" 3.176.35; the twins, held up by the strength of his arms 3.176.37)
+- **HOOK:** Bhīma, jo har baat par gussa karte the: "main tum par krodh nahi karta."
+- **MUSIC:** — (the coil's pulse stops at his first word)
+- **SFX:** —
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 5 | F2V | BHM_E | CU from the side; one shaft of day on his face | (3.176.25) | L01 | drip of water |
+| 02 | 8 | F2V | BHM_E | the same frame, slowly closer; his eyes are on the light at the cave mouth, looking for people who are not there | (3.176.26–34) | L02 | — |
+| 03 | 7 | F2V | BHM_E | the same frame; on the pause he has to look down | (3.176.35–36) | L03 | — |
+| 04 | 4 | F2V | BHM_E, CR_PYTHON | his free hand closes, once more; the coil does not even notice; the red eye watches, and waits | (3.176.37–39) | — | scales, one breath |
+
+**DIALOGUE**
+- L01 · BHM_E · VOX_06 · [quiet] महासर्प, मैं न तुम पर क्रोध करता हूँ, न अपनी निंदा। {CE 3.176.25cd}
+- L02 · BHM_E · VOX_06 · [his own death already set aside] …अपने नाश का आज वैसा शोक नहीं, जैसा वन में पड़े, राज्य से गिरे भाइयों का। {CE 3.176.29}
+- L03 · BHM_E · VOX_06 · [breaking on one word] और उस दीन… माँ का, जो सदा आशा करती है कि हम औरों से बड़े बनें। {CE 3.176.35}
+
+---
+
+## P2C04S14 · EXT. VIŚĀKHAYŪPA — "WHERE IS BHĪMA?" · ⏱ 0:10
+- **LOC:** LOC_VISHAKHAYUPA (day, a hard light)
+- **CAST:** YUD_E, DRP_D, ARJ_E, NAK_E, SAH_E, DHM_A
+- **CE:** 3.176.40–50 (the jackal on the right 3.176.41; the quail with one wing, one eye, one foot 3.176.42; the harsh wind with gravel 3.176.43; the crow's "go, go", the right arm 3.176.44; the left eye 3.176.45; "where is Bhīma?" 3.176.46; long gone 3.176.47; Arjuna guards her, the twins the brāhmaṇas 3.176.48; trees broken by the wind of his thighs 3.176.50. NOT CE: *0878 "he went to hunt"; *0879–*0880)
+- **HOOK:** Kauwa bolta hai: jaa, jaa.
+- **MUSIC:** —
+- **SFX:** SFX_JACKAL
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | T2V | — | four cuts, less than a second each: a she-jackal cries on the right; a crippled quail against the sun; gravel runs in the wind; a black crow behind a man's shoulder | (3.176.40–45) | — | SFX_JACKAL; crow, two notes |
+| 02 | 3 | F2V | YUD_E, DRP_D | his right arm jumps; he holds it with the other; he turns to her | (3.176.44–46) | L01 | — |
+| 03 | 2 | F2V | DRP_D, ARJ_E, NAK_E, SAH_E, DHM_A, YUD_E | she looks at how low the sun is; Arjuna steps to her side, the twins turn to the brāhmaṇas; the king and the priest are already walking | (3.176.47–48) | — | — |
+| 04 | 2 | T2V | YUD_E, DHM_A | from above: a straight line of leaning trees through a whole forest, and two small men in it | (3.176.49–50) | — | wind |
+
+**DIALOGUE**
+- L01 · YUD_E · VOX_05 · [too quickly] भीम कहाँ है? {CE 3.176.46d}
+
+---
+
+## P2C04S15 · INT. THE CAVE — WHO IS A BRĀHMAṆA? · ⏱ 0:44
+- **LOC:** LOC_PYTHON_CAVE (late day)
+- **CAST:** YUD_E, BHM_E, CR_PYTHON, DHM_A
+- **CE:** 3.176.51–3.178.29 (motionless in the coil 3.176.51; "what food shall I give, how will you free him?" 3.177.5; the bargain 3.177.12; "who is a brāhmaṇa?" 3.177.15–16; "in śūdras too" 3.177.18; "that śūdra is not a śūdra" 3.177.20–21; birth is hard to test 3.177.25–27; "why should I eat your brother?" 3.177.33; the king asks, the snake teaches 3.178.1–28. NOT CE: *0882 "go, or tomorrow I eat you too"; App. 19)
+- **HOOK:** Gada se nahi, dhanush se nahi: do jawaab, aur ajgar haar gaya.
+- **MUSIC:** —
+- **SFX:** SFX_PYTHON
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | ING | YUD_E, DHM_A, BHM_E, CR_PYTHON | a man stops in the mouth of the cave; in the coil, a face he knows | (3.176.51–3.177.4) | — | SFX_PYTHON (low) |
+| 02 | 7 | F2V | CR_PYTHON, YUD_E | the head rises to the king's height; between them, small, Bhīma | (3.177.5–15) | L01 | — |
+| 03 | 8 | F2V | YUD_E | MCU; seven words, and he looks at the snake, not at his brother | (3.177.16–17) | L02 | — |
+| 04 | 4 | F2V | CR_PYTHON | ECU: a red eye, very near, narrowing | (3.177.18) | L03 | — |
+| 05 | 6×2 | F2V | YUD_E, CR_PYTHON, DHM_A | he does not raise his voice; second half: on "this conduct" Dhaumya, the brāhmaṇa behind him, slowly bows his head [BRIDGE] | (3.177.20–32) | L04 | — |
+| 06 | 6 | F2V | CR_PYTHON, BHM_E | the tongue does not come out any more; the head sinks to the ground | (3.177.33) | L05 | one long breath out |
+| 07 | 4 | T2V | YUD_E, CR_PYTHON, BHM_E | the light has moved: the king sits on the floor of the cave like a pupil and asks; the old snake answers; Bhīma, still wound round, listens to both | (3.178.1–29) | — | water; no words |
+
+**DIALOGUE**
+- L01 · VO (Nahuṣa, the python) · VOX_50 · [old, exact] मेरे पूछे प्रश्नों का उत्तर दोगे, तो तुम्हारे भाई वृकोदर को छोड़ दूँगा।… ब्राह्मण कौन है, राजन्?… {CE 3.177.12, 15a}
+- L02 · YUD_E · VOX_05 · [without searching for it] सत्य, दान, क्षमा, शील, अक्रूरता, संयम और करुणा: नागराज, ये जिसमें दिखें, वही ब्राह्मण कहा गया है। {CE 3.177.16}
+- L03 · VO (Nahuṣa, the python) · VOX_50 · [testing him] सत्य, दान, अक्रोध… शूद्रों में भी हैं, युधिष्ठिर। {CE 3.177.18cdef}
+- L04 · YUD_E · VOX_05 · [level; every word weighed] शूद्र में यह लक्षण हो और द्विज में न हो, तो वह शूद्र शूद्र नहीं, वह ब्राह्मण ब्राह्मण नहीं। सर्प, जिसमें यह आचरण दिखे, वही ब्राह्मण है… {CE 3.177.20, 21ab}
+- L05 · VO (Nahuṣa, the python) · VOX_50 · [laid down like a weapon] …तुम्हारी बात सुन ली, युधिष्ठिर। अब तुम्हारे भाई वृकोदर को मैं क्यों खाऊँ? {CE 3.177.33}
+
+---
+
+## P2C04S16 · INT. THE CAVE / THE SKY / DVAITAVANA — THE LITTER · ⏱ 0:24
+- **LOC:** LOC_PYTHON_CAVE; the sky (Nahuṣa's tale); LOC_VISHAKHAYUPA; LOC_DVAITAVANA
+- **CAST:** CR_PYTHON, NAH_A, YUD_E, BHM_E, DHM_A, ARJ_E, NAK_E, SAH_E, DRP_D, X_BRAHMIN
+- **CE:** 3.178.30–50; 3.174.20–24 ("prosperity deludes even a wise and brave man" 3.178.30; a thousand brahmarṣis carry the litter 3.178.36; his foot touches Agastya, an unseen one says "fall, snake" 3.178.37; ornaments gone, head down 3.178.38; "not birth, not family" 3.178.43; Bhīma free 3.178.44; he leaves the body 3.178.45; shame, scolding, joy 3.178.48–50; the twelfth year, the Sarasvatī, lake Dvaitavana 3.174.20–22. NOT CE: App. 20 the embrace and the praise; *0890 the flying car)
+- **HOOK:** Jo raja sabke kandhon par chalta tha, ab pet ke bal chalta hai.
+- **MUSIC:** MUS_P2C04_O
+- **SFX:** —
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 5 | T2V | NAH_A, X_BRAHMIN | cloud light: from far below, one litter on a thousand white shoulders; a jewelled foot comes down out of it; a hand tightens on the pole; then bells of gold falling past us, and a king, head down, whose shadow on the cloud is a snake's | (3.178.31–42) | L01 | falling ornaments |
+| 02 | 6×2 | F2V | CR_PYTHON, YUD_E, BHM_E | the coil goes slack, turn by turn; second half: Bhīma sits up and holds his own arms as if they were new | (3.178.43–44) | L02 | — |
+| 03 | 2 | T2V | NAH_A | an empty skin on the cave floor; a man of light stands up out of it, and the cave mouth is only sky | (3.178.45) | — | one chord |
+| 04 | 2 | F2V | BHM_E, X_BRAHMIN, DRP_D, ARJ_E, NAK_E, SAH_E, YUD_E, DHM_A | firelight: old men shake their fingers at the strongest man alive; the others look at their feet; then somebody smiles | (3.178.46–50) | — | scolding, far off |
+| 05 | 3 | T2V | YUD_E, DRP_D | caption "बारहवाँ बरस": a wide holy river with a desert on one side, then the lake of the first year, and hermits coming with grass and water | (3.174.20–24) | — | geese |
+
+**DIALOGUE**
+- L01 · VO (Nahuṣa, the python) · VOX_50 · [a man who knows it from inside] समृद्धि, बुद्धिमान और शूर मनुष्य को भी मोह में डाल देती है।… {CE 3.178.30ab}
+- L02 · VO (Nahuṣa, the python) · VOX_50 · [free already] सत्य, संयम, तप, योग, अहिंसा, नित्य दान: मनुष्यों को सदा ये ही सिद्धि देते हैं, न जाति, न कुल।… महाराज, तुम्हारा कल्याण हो; मैं फिर स्वर्ग जाता हूँ। {CE 3.178.43, 44cd}
+
+## P2C04S17 · INT. HASTINAPURA — THE GHOṢAYĀTRĀ PLAN · ⏱ 1:15
 - **LOC:** LOC_HASTINAPURA_CHAMBERS (day)
 - **CAST:** KRN_C, SHK_B, DUR_D, DHR_C
 - **CE:** 3.226–3.228
@@ -270,7 +396,7 @@
 
 ---
 
-## P2C04S12 · EXT. DVAITAVANA LAKE — THE GANDHARVAS · ⏱ 2:30
+## P2C04S18 · EXT. DVAITAVANA LAKE — THE GANDHARVAS · ⏱ 2:30
 - **LOC:** LOC_DVAITAVANA (battle)
 - **CAST:** CTS_B, DUR_D, KRN_C, DUH_B, X_GANDHARVA_WARRIOR, X_SOLDIER_KURU, X_MAID
 - **CE:** 3.229–3.231 (Karṇa escapes on Vikarṇa's chariot 3.230.31)
@@ -289,7 +415,7 @@
 
 ---
 
-## P2C04S13 · EXT. PĀṆḌAVA HUTS — "BAAHARI HAATH" · ⏱ 2:00
+## P2C04S19 · EXT. PĀṆḌAVA HUTS — "BAAHARI HAATH" · ⏱ 2:00
 - **LOC:** LOC_DVAITAVANA (day)
 - **CAST:** BHM_E, YUD_E, ARJ_F, NAK_E, SAH_E, X_SOLDIER_KURU
 - **CE:** 3.231–3.233 (Yudhiṣṭhira 3.232.1–11; NOT CE: "vayaṁ pañcottaraṁ śatam" *1119/*1122)
@@ -313,7 +439,7 @@
 
 ---
 
-## P2C04S14 · EXT. DVAITAVANA — ARJUNA VS CITRASENA — "GURU!" · ⏱ 1:30
+## P2C04S20 · EXT. DVAITAVANA — ARJUNA VS CITRASENA — "GURU!" · ⏱ 1:30
 - **LOC:** LOC_DVAITAVANA (battle)
 - **CAST:** ARJ_F, CTS_B, DUR_D, YUD_E, X_GANDHARVA_WARRIOR
 - **CE:** 3.234–3.235
@@ -334,7 +460,7 @@
 
 ---
 
-## P2C04S15 · EXT. ROADSIDE CAMP — NIGHT — THE FAST · ⏱ 2:15
+## P2C04S21 · EXT. ROADSIDE CAMP — NIGHT — THE FAST · ⏱ 2:15
 - **LOC:** LOC_ROADSIDE_CAMP (night), LOC_UNDERWORLD (trance)
 - **CAST:** DUR_D, KRN_C, SHK_B, DUH_B, X_DANAVA
 - **CE:** 3.236–3.240 (fast 3.238; Dānavas 3.239–3.240; Karṇa's oath 3.240.38)
@@ -357,7 +483,7 @@
 
 ---
 
-## P2C04S16 · EXT. HASTINAPURA — THE VAIṢṆAVA SACRIFICE · ⏱ 0:50
+## P2C04S22 · EXT. HASTINAPURA — THE VAIṢṆAVA SACRIFICE · ⏱ 0:50
 - **LOC:** LOC_HASTINAPURA_CITY (festival)
 - **CAST:** DUR_D, X_BRAHMIN
 - **CE:** 3.241–3.243
@@ -373,7 +499,7 @@
 
 ---
 
-## P2C04S17 · EXT. KĀMYAKA HERMITAGE — JAYADRATHA · ⏱ 2:45
+## P2C04S23 · EXT. KĀMYAKA HERMITAGE — JAYADRATHA · ⏱ 2:45
 - **LOC:** LOC_KAMYAKA (day)
 - **CAST:** JYD_A, DRP_D, DHM_A, X_SOLDIER_KURU
 - **CE:** 3.248–3.252
@@ -397,7 +523,7 @@
 
 ---
 
-## P2C04S18 · EXT. FOREST — THE CHASE — "VOH DHARMARAJ HAIN…" · ⏱ 2:15
+## P2C04S24 · EXT. FOREST — THE CHASE — "VOH DHARMARAJ HAIN…" · ⏱ 2:15
 - **LOC:** LOC_KAMYAKA (hunting day)
 - **CAST:** YUD_E, BHM_E, ARJ_F, NAK_E, SAH_E, JYD_A, DRP_D, X_SOLDIER_KURU
 - **CE:** 3.253–3.255 (Draupadī names each Pāṇḍava to her captor 3.254)
@@ -418,7 +544,7 @@
 
 ---
 
-## P2C04S19 · EXT. FOREST — FIVE TUFTS · ⏱ 1:45
+## P2C04S25 · EXT. FOREST — FIVE TUFTS · ⏱ 1:45
 - **LOC:** LOC_KAMYAKA (day)
 - **CAST:** BHM_E, JYD_A, YUD_E, DRP_D, ARJ_F
 - **CE:** 3.255–3.256.21 (five tufts 3.256.9; "say you are a slave" 3.256.11; release 3.256.16–21)
@@ -438,7 +564,7 @@
 
 ---
 
-## P2C04S20 · EXT. HIMĀLAYA — ŚIVA'S BOON (CHAPTER HOOK) · ⏱ 1:30
+## P2C04S26 · EXT. HIMĀLAYA — ŚIVA'S BOON (CHAPTER HOOK) · ⏱ 1:30
 - **LOC:** LOC_HIMALAYA (snow)
 - **CAST:** JYD_C, SHV_B
 - **CE:** 3.256.25–29 (no "one day" in CE here — the boon is to hold back the Pāṇḍavas, except Arjuna, who is protected by Kṛṣṇa)
@@ -460,4 +586,5 @@
 ---
 ### P2C04 — NOT-CE guardrails
 * **Arjuna ka lautna (S01–S09):** narrator ki "paanch baras aur pandrah astra" ki list nahi (*0832); woh apne tan se gehne utaar kar Draupadī ko nahi dete (*0833). Hunter ke sir par Arjuna ke chadhaye phool nahi (*0839). Hiraṇyapura mein Arjuna Mātali se "yeh marte kyun nahi" nahi poochhte (*0856). Nivātakavacon ka nagar **paani ke andar nahi** (3.166.6–7). Kisi mare hue ka paas se shot nahi; auratein sirf door se, peeth se.
+* **Ajgar (S10–S16):** Bhīma ped ukhaad kar garajte nahi (App. I.18). Gufa sookhe kaanton ke registaan mein nahi (*0881): van thanda aur phoolon waala hai (3.175.7–10). "Tum bhi kal mera bhojan banoge" wali dhamki nahi (*0882). Paalki ki baat Bhīma se nahi (*0875), sirf Yudhiṣṭhira se (3.178.36). Bhāiyon ka gale milna aur Nahuṣa ki stuti nahi (App. I.20). Shlok 3.177.20–21 mein "janm se" shabd nahi. Nigalne, haddi tootne ya khoon ka koi shot nahi.
 * "Bahar walon ke liye hum ek sau paanch hain" (*1119/*1122) — CE ka sthaan-path: "jāti-dharm nasht nahi hota… bahari ka apmaan sajjan sahan nahi karte" (3.232.2–3) · Karṇa ka vistṛt digvijaya (App. I.24) — nahi · Śiva ke vardaan mein "ek din" CE 3.256 mein nahi.

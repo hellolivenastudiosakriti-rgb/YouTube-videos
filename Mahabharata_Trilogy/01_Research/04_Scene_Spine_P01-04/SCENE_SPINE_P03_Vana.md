@@ -1120,12 +1120,16 @@ The whole tale is `EXT`.
 - "With Pārtha they lived four years there as if one night; with the earlier six, ten years passed" (3.173.5).
 - Lines (CE): Bhīma, Arjuna and the twins, privately: "To keep your promise we have not gone to kill Suyodhana; this is the eleventh year; we will live the hidden year easily, they will think us far away… then we'll uproot that lowest of men. Kṛṣṇa and Śini's grandson are working for you" (3.173.6–16).
 - Lines (CE): Yudhiṣṭhira to the mountain: "After I win the kingdom I will come back to you for tapas" (3.173.17–19). Ghaṭotkaca carries them (3.173.20). Lomaśa leaves for heaven (3.173.21).
+- Lines (CE), exact: narrator: "With Pārtha they lived there four years like one night" (3.173.5). Bhīma (*abravīt* is singular; the others sit with him): "This is the eleventh year we are living… Walking on this mountain that is like heaven, grief can be destroyed, king of men; but your fame, with its pure fragrance, would perish in the worlds" (3.173.8, 11–12). Yudhiṣṭhira: "Having conquered my rivals and got back my kingdom, king of mountains, I shall see you again for tapas" (3.173.19).
+- Film: B17.1–B17.2.
 
 **VA-21-02 · Down to Dvaitavana** · `MAIN` (short) · CE 3.174
 - A month at Badarī; Subāhu, king of the Kirātas (3.174.11); they pick up the charioteers led by Viśoka, Indrasena, the servants and cooks, and dismiss Ghaṭotkaca (3.174.13–15).
 - A year of hunting in the Viśākhayūpa forest (3.174.16–17). There Bhīma is caught by a snake and Yudhiṣṭhira frees him (3.174.18–19, told in full in Act 22).
 - In the twelfth year, along the desert edge to the Sarasvatī and Dvaitavana lake (3.174.20–24).
 - Film: the CE time-ladder — 4 years (3.155.3), 10 years (3.173.5), the 11th (3.173.8), the 12th begins (3.174.20).
+- Lines (CE), exact: narrator: "For a year they roamed in that forest. There Vṛkodara came upon a snake of great strength, tormented by hunger, terrible like death" (3.174.17–18). Yudhiṣṭhira was his "island" (*dvīpa*, 3.174.19).
+- Film: B17.2; the twelfth year at the end of B17.7.
 
 ---
 
@@ -1136,15 +1140,27 @@ The whole tale is `EXT`.
 - Lines (CE): Bhīma: "I am now sure that human valour is false" (3.176.2–7). The snake: "I am Nahuṣa, your ancestor, cursed by Agastya for insulting brāhmaṇas; freed when someone answers my questions" (3.176.13–24).
 - Lines (CE): Bhīma's lament: "I don't grieve for myself but for my brothers… Arjuna will not despair… I grieve for my poor mother, who always hoped we'd be greater than our enemies… the twins, who lean on my arms, will lose heart" (3.176.25–38).
 - Film: Bhīma's most tender CE speech in the Vana.
+- It seizes both arms (3.175.16); then it winds its whole length round him and lets the arms go (3.176.9).
+- Lines (CE), exact: Bhīma: "With the strength of ten thousand elephants, how have I come under your power?" (3.176.3). Nahuṣa: "The royal sage called Nahuṣa, the ancestor of your ancestors: I am he. Having insulted brāhmaṇas, by the curse of Agastya I have come to this state… You are very dear to see, and today I shall eat you. See what fate is!" (3.176.13–15). Bhīma: "Great snake, I am not angry with you, nor do I blame myself… I do not grieve today for my own destruction as for my brothers, cast in the forest, fallen from the kingdom… and for our poor mother, who always hopes that we shall be greater than others" (3.176.25, 29, 35).
+- ⚠ Not CE: he tears up trees before it (App. I.18); the litter told to Bhīma (*0875).
+- Film: B17.3–B17.4.
 
 **VA-22-02 · Yudhiṣṭhira follows the omens** · `MAIN` (short) · CE 3.176.40–51
 - Omens: a jackal on the right, a one-winged bird vomiting blood, a crow crying "go, go", his right arm twitching (3.176.40–45). He leaves Arjuna to guard Draupadī and the twins to guard the brāhmaṇas, and tracks Bhīma with Dhaumya (3.176.46–51).
+- Lines (CE), exact: Yudhiṣṭhira: "Where is Bhīma?" (3.176.46). Draupadī says only that he has been gone long (3.176.47).
+- The trail: trees broken by the wind of his thighs (3.176.50).
+- ⚠ Not CE: "he went to hunt" (*0878); "I will eat you too tomorrow" (*0882).
+- Film: B17.5.
 
 **VA-22-03 · "Who is a brāhmaṇa?"** · `MAIN` · CE 3.177–3.178
-- Lines (CE): Yudhiṣṭhira: "One in whom truth, giving, patience, good conduct, non-cruelty, self-control and compassion are seen" (3.177.16). "A śūdra is not a śūdra by birth, nor a brāhmaṇa by birth; conduct decides" (3.177.20–21). The snake: "Why should I eat your brother?" (3.177.33). More questions on giving, truth, the senses, mind and intellect (3.178.1–27).
+- Lines (CE): Yudhiṣṭhira: "One in whom truth, giving, patience, good conduct, non-cruelty, self-control and compassion are seen" (3.177.16). "That śūdra is not a śūdra, that brāhmaṇa is not a brāhmaṇa; conduct decides" (3.177.20–21). The snake: "Why should I eat your brother?" (3.177.33). More questions on giving, truth, the senses, mind and intellect (3.178.1–27).
 - Lines (CE): Nahuṣa: "A thousand brahmarṣis carried my litter; my foot touched Agastya — 'Fall, become a snake!'" (3.178.33–38). "Truth, self-control, tapas, yoga, non-violence, giving — not birth or family" (3.178.43).
 - Bhīma is freed; Nahuṣa goes to heaven (3.178.44–45). The brāhmaṇas, the brothers and Draupadī are ashamed for Bhīma; the brāhmaṇas scold his rashness (3.178.48–49).
 - ⚠ Not CE: App. 19; Nahuṣa's back-story carried by sages (*0875–*0876).
+- ⚠ Correction (24 Dec): the verse 3.177.20–21 does not contain "by birth". Exact: "If this mark is in a śūdra and is not found in a twice-born, that śūdra is not a śūdra, that brāhmaṇa is not a brāhmaṇa. He in whom this conduct is seen, snake, is a brāhmaṇa." Birth (*jāti*) comes in 3.177.25–26 and 3.178.43.
+- Lines (CE), exact: Nahuṣa: "If you answer the questions I speak, I shall set free your brother Vṛkodara… Who is a brāhmaṇa, king?" (3.177.12, 15); "Truth, giving, freedom from anger… are in śūdras too, Yudhiṣṭhira" (3.177.18); "I have heard your words. Why should I eat your brother Vṛkodara?" (3.177.33); "Prosperity deludes even a wise and brave man" (3.178.30); "Truth, self-control, tapas, yoga, non-violence, constant giving: these always bring men to their goal, not birth, not family… Be well, great king; I shall go to heaven again" (3.178.43–44).
+- The curse is spoken by one unseen (*adṛṣṭena*, 3.178.37); 13.103.13–23 says that Bhṛgu was hidden in Agastya's hair; in 5.17.13–15 Agastya speaks it himself.
+- Film: B17.6–B17.7.
 
 ---
 

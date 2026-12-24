@@ -520,8 +520,17 @@ How to read a note:
 **B17 · The python (1:07–1:10)**
 - **QUIET@67:** caption: "with the earlier six, ten years passed" (3.173.5). The four brothers, privately: "this is the eleventh year; we will live the hidden year easily" (3.173.6–16). Yudhiṣṭhira to the mountain: "After I win the kingdom I will come back to you for tapas" (3.173.17–19). Lomaśa leaves for heaven (3.173.21).
 - **HOOK@68:** a python seizes both of Bhīma's arms. He has the strength of ten thousand elephants and cannot move (3.175.12–21). "I am Nahuṣa, your ancestor" (3.176.13–24). Bhīma's lament: "I don't grieve for myself but for my brothers… my poor mother" (3.176.25–38).
-- **TURN@69:** Yudhiṣṭhira follows the omens (3.176.40–45). "A śūdra is not a śūdra by birth, nor a brāhmaṇa by birth; conduct decides" (3.177.20–21). Nahuṣa is freed and goes to heaven (3.178.44–45). The brāhmaṇas scold Bhīma's rashness (3.178.48–49).
+- **TURN@69:** Yudhiṣṭhira follows the omens (3.176.40–45). "That śūdra is not a śūdra, that brāhmaṇa is not a brāhmaṇa; he in whom this conduct is seen…" (3.177.20–21). Nahuṣa is freed and goes to heaven (3.178.44–45). The brāhmaṇas scold Bhīma's rashness (3.178.48–49).
 - **Caption:** "In the twelfth year… Dvaitavana" (3.174.20–24).
+- **Notes from the screenplay (24 Dec):**
+  - Seven scenes, 3:00, 17 spoken lines, 42 pādas checked. Speech 72%.
+  - "A day like a year" (B16) is answered by "four years like one night" (3.173.5).
+  - Bhīma does not ask for revenge first. He says that comfort destroys fame (3.173.11–12). Nahuṣa, who fell through prosperity (3.178.30), says it again; B19 shows Duryodhana's prosperity.
+  - The python lets Bhīma's arms go after it has wound round him (3.176.9): free hands that can do nothing.
+  - "By birth" is not in 3.177.20–21 (corrected here, in the card and in the notes).
+  - The twelfth year (3.174.20–24) is shown at the end, in the order of time.
+  - Production: `P2C04` S10–S16 (3:00) in place of the old S10; the old S11–S20 are S17–S26. `P2C04` ≈62:00 – 88:35. Part 2 is 191:50.
+- **Screenplay:** `../03_Screenplays/1B/B17_Ajagar_Nahusha.md` (v1, 24 Dec).
 
 **B18 · Kṛṣṇa, Satyabhāmā, Mārkaṇḍeya (1:10–1:13)**
 - **QUIET@70:** autumn, back to Kāmyaka (VA-23-01). Kṛṣṇa arrives with Satyabhāmā "like Maghavan with Paulomī" (3.180.7). Arjuna: "How are Subhadrā and Abhimanyu?" (3.180.14). Kṛṣṇa: the sons are in Ānarta; Abhimanyu trains them in mace, sword and chariot (3.180.23–30).
