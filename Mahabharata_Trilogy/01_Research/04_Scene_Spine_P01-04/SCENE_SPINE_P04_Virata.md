@@ -116,34 +116,49 @@ VI-04-06 · Title · TAG · CE ref
 - Lines (CE): Yudhiṣṭhira: "Matsya Virāṭa is strong; he would protect the Pāṇḍavas. He is righteous, generous, old and very wealthy (4.1.13). We will spend this year in his city doing his work; let each say what work he can do" (4.1.14–15).
 - ⚠ Not CE: the brāhmaṇas' farewell, Yudhiṣṭhira fainting and Dhaumya's hidden-gods comfort placed here (App. 1; the CE has its own shorter version at 3.299); "Virāṭanagara" named in Arjuna's list (*0013–*0014).
 - Film: the CE Virāṭa is an old king.
+- Lines (CE), exact: Yudhiṣṭhira: "These twelve years we have lived away from our kingdom; now this thirteenth has come, a hard one, very hard to live through" (4.1.5). Arjuna: "King, by the boon of that same Dharma we shall move about unknown among men…. Which of these places pleases you?" (4.1.7, 10). Yudhiṣṭhira: "Virāṭa of the Matsyas is strong; he would protect the Pāṇḍavas; he is righteous, generous, old, and very rich…. Joys of the Kurus, let each say what work for him he can do" (4.1.13, 15).
+- The ten lands lie "around the Kurus" (*paritaḥ kurūn*, 4.1.9). The fire-drill (4.1.3) was already shown in B24.6 (3.298.26).
+- Film: B25.1. Ganguli: Section I.
 
 **VI-01-02 · Kaṅka** · `MAIN` · CE 4.1.16–23
 - Lines (CE): Arjuna: "You are gentle, generous, modest, and never knew hardship; how will you cross this?" (4.1.16–18).
 - Lines (CE): Yudhiṣṭhira: "I will be the king's courtier, a brāhmaṇa named Kaṅka, skilled at dice and fond of play (4.1.20); I will cast dice of beryl, gold and ivory (4.1.21). If asked: 'I was formerly Yudhiṣṭhira's friend, dear as his own life'" (4.1.22).
 - ⚠ Not CE: Kaṅka as a wandering ascetic expert in astrology and omens (*0023).
+- Lines (CE), exact: Arjuna: "You are gentle, generous, modest, righteous, your valour is truth…. Now that this terrible misfortune has come to you, how will you cross it?" (4.1.17–18). Yudhiṣṭhira: "I will be a courtier of that great-souled king: a twice-born named Kaṅka, who knows the dice and is fond of the game" (4.1.20); "before, I was Yudhiṣṭhira's friend, as dear to him as his life…. Wolf-belly, what work will you enjoy at Virāṭa's?" (4.1.22–23).
+- Film: B25.2.
 
 **VI-01-03 · Ballava** · `MAIN` · CE 4.2.1–8
 - Lines (CE): Bhīma: "I will be head of the kitchen, named Ballava (4.2.1); I will make curries better than the king's cooks, carry huge loads of firewood, subdue strong elephants or bulls (4.2.2–4). I will throw the festival wrestlers, but I will not kill them (4.2.5–6). My story: I was Yudhiṣṭhira's cook, bull-handler, sauce-maker and wrestler" (4.2.7).
 - ⚠ Not CE: the list of his past kills (*0027); killing lions and tigers for sport (*0033–*0035).
+- Lines (CE), exact: Bhīma: "I will say that I am the head of the kitchen, by name Ballava…. I will cook his dishes; I am skilled in the kitchen" (4.2.1–2); "whatever fighters fight at the gatherings, I will strike down… but I will not kill them in any way; I will throw them so that they do not die" (4.2.5–6).
+- Film: B25.2.
 
 **VI-01-04 · Yudhiṣṭhira's praise of Arjuna** · `MAIN` (short) · CE 4.2.9–20
 - Lines (CE): Yudhiṣṭhira: Agni came to him as a brāhmaṇa at Khāṇḍava; "not inferior to Indra or Vāsudeva (4.2.16); he lived five years in the house of the thousand-eyed and won divine weapons (4.2.17); I count him the twelfth Rudra, the thirteenth Āditya; his arms are hardened by bowstring scars on right and left alike" (4.2.18).
+- Line (CE), exact: "This one is not less than Indra, nor than Vāsudeva; the bearer of the Gāṇḍīva, the man of the white horses, Bībhatsu: what will he do?" (4.2.16).
+- Film: B25.3.
 
 **VI-01-05 · Bṛhannaḍā: "My bowstring scars are hard to hide"** · `MAIN` · CE 4.2.21–27
 - Lines (CE): Arjuna: "I will declare 'I am a ṣaṇḍhaka' (a eunuch), for these great bowstring scars of mine are hard to hide (4.2.21). With bright earrings and braided hair, named Bṛhannaḍā (4.2.22), I will tell tales in a woman's manner (4.2.23) and teach the palace women song, dance and instruments (4.2.24). My story: I served Draupadī in Yudhiṣṭhira's house (4.2.26). Disguised like Nala, I will live happily in Virāṭa's palace" (4.2.27).
 - ⚠ Not CE: "I was cursed before by Urvaśī" (*0053); "by Urvaśī's curse I am a ṣaṇḍha; by Indra's grace freed at the end of the thirteenth year" (*0062); bangles to hide the scars (*0055, *0058, *0059); carrying off Ulūpī (*0040).
 - Film: **the CE answer to the Urvaśī question.** In the CE Arjuna gives only the bowstring scars as his reason (4.2.21), and later a year's vow at Yudhiṣṭhira's order (4.40.12–13; see VI-07-04). Urvaśī's curse is not in the CE in Vana or Virāṭa.
+- Lines (CE), exact: Arjuna: "Lord of the earth, I will make this declaration: I am a ṣaṇḍhaka; for these two great scars of the bowstring, king, are hard to hide" (4.2.21); "in my ears, earrings that blaze like fire, my hair in a braid, by name Bṛhannaḍā…. I will teach the women of Virāṭa's house song, dance, and instruments of many kinds" (4.2.22, 24); "if the king asks I will say: I lived in Yudhiṣṭhira's house, a serving-woman of Draupadī…. Hidden in this made-up way, like Nala, I will live happily" (4.2.26–27).
+- Film: B25.3.
 
 **VI-01-06 · Granthika and Tantipāla** · `MAIN` (short) · CE 4.3.1–11
 - Lines (CE): Nakula: "I will be Virāṭa's horse-keeper, named Granthika; horses are as dear to me as to you" (4.3.2–3).
 - Lines (CE): Sahadeva: "I will be Virāṭa's cattle-counter, known as Tantipāla (4.3.6–7); you yourself once put me over the cows (4.3.8); I know the bulls by sniffing whose urine even a barren woman conceives" (4.3.9–10).
 - ⚠ Not CE: Nakula's "I was Yudhiṣṭhira's horse-keeper" story here (*0073–*0077); Sahadeva "dearer to our mother Kuntī" (*0084).
+- Lines (CE), exact: Nakula: "I will be the horse-keeper of King Virāṭa, by name Granthika; this work is very dear to me" (4.3.2). Sahadeva: "I will be the counter of King Virāṭa's cows…; I will be known by the name Tantipāla…. Let the fever of your mind go" (4.3.6–7).
+- Film: B25.3.
 
 **VI-01-07 · The sairandhrī** · `MAIN` · CE 4.3.12–19
 - Lines (CE): Yudhiṣṭhira: "She is dearer than life, to be cherished like a mother, honoured like an elder sister (4.3.12). What work will Kṛṣṇā do? She knows only garlands, scents, ornaments and clothes" (4.3.13–15).
 - Lines (CE): Draupadī: "There are sairandhrīs in the world, unprotected maid-servants (4.3.16). I will call myself a sairandhrī skilled in hair-dressing and go about self-guarded (4.3.17). I will attend Sudeṣṇā, the king's queen; she will protect me. Let no grief be yours" (4.3.18).
 - ⚠ Not CE: the name "Vratacāriṇī" and the story "I was Draupadī's maid" (*0094–*0097).
 - Film: Damayantī's sairandhrī in the Vana (VA-04-11) is the model.
+- Lines (CE), exact: Yudhiṣṭhira: "And this is our dear wife, more precious than our lives, to be cared for like a mother, to be honoured like an elder sister. What work will Kṛṣṇā do?" (4.3.12–13). Draupadī: "There are sairandhrīs in the world, unprotected, servants of others…. I will say that I am a sairandhrī, skilled in dressing hair; I will go about guarding myself" (4.3.16–17); "I will wait on Sudeṣṇā, the famous wife of the king; when I come to her she will protect me; let there be no such grief for you" (4.3.18).
+- Film: B25.4.
 
 **VI-01-08 · Dhaumya's rules for a king's court** · `MAIN` · CE 4.4.1–46
 - Dhaumya and the cooks go to Drupada's house to guard the sacred fires (4.4.2); Indrasena goes to Dvāravatī with the empty chariots (4.4.3); the maids go to the Pāñcālas (4.4.4). All are to say: "We do not know where the Pāṇḍavas are; they left us at Dvaitavana" (4.4.5).
@@ -151,10 +166,13 @@ VI-04-06 · Title · TAG · CE ref
 - Lines (CE): Yudhiṣṭhira: "No one but our mother Kuntī and the wise Vidura would tell us this" (4.4.45).
 - ⚠ Not CE: "then in the fourteenth year you will live as you like" (*0108); Dhaumya's blessing speech (*0123–*0125).
 - Film: a short "rules" montage; each rule is later broken or tested in the palace.
+- Lines (CE), exact: Dhaumya: "Let him not trust kings; let him look for the seat that nobody else wants…. The great seat in front is always forbidden" (4.4.9, 22); "he who is not elated by gain and not hurt by insult… may live in a king's house" (4.4.31). Yudhiṣṭhira: "You have taught us…. There is nobody who would tell us this except our mother Kuntī and the wise Vidura" (4.4.45).
+- Film: B25.5. Ganguli: Section IV.
 
 **VI-01-09 · The six set out** · `MAIN` (short) · CE 4.4.47–49
 - Dhaumya performs the departure rites and offers oblations for victory. They circle the fire and the brāhmaṇas, and "putting Yājñasenī in front, the six set out" (4.4.49).
 - ⚠ Not CE: leaving at midnight (*0102); running from forest to forest with Dhaumya (*0129).
+- Film: B25.5.
 
 ---
 

@@ -697,12 +697,23 @@ How to read a note:
 - **Screenplay:** `../03_Screenplays/1B/B24_Yaksha_ke_Prashn.md` (v1, 24 Dec).
 
 **B25 · Five disguises (1:51–1:55)**
-- **See:** Yudhiṣṭhira gives back the fire-sticks (4.1.2–3): "this thirteenth, very hard to live through, has come" (4.1.5). Why Matsya: "He is righteous, generous, old and very wealthy" (4.1.13).
+- **See:** (The fire-sticks, 4.1.2–3, were given back in B24.) "This thirteenth, very hard to live through, has come" (4.1.5). Why Matsya: "He is righteous, generous, old and very wealthy" (4.1.13).
 - **HOOK@112:** Arjuna: "how will you cross this?" (4.1.16–18). Yudhiṣṭhira: "a brāhmaṇa named Kaṅka, skilled at dice" (4.1.20). Bhīma: Ballava, head of the kitchen (4.2.1–4).
 - **HOOK@113:** Arjuna: "I will declare 'I am a ṣaṇḍhaka', for these great bowstring scars of mine are hard to hide (4.2.21). With bright earrings and braided hair, named Bṛhannaḍā" (4.2.22). Nakula: Granthika; Sahadeva: Tantipāla (4.3.2–10).
 - **The sairandhrī:** Yudhiṣṭhira: "What work will Kṛṣṇā do?" (4.3.13–15). Draupadī: "I will call myself a sairandhrī… and go about self-guarded" (4.3.17).
 - **Cut:** Dhaumya's rules as a 30-second montage ("seek the seat no one else wants", 4.4.9). Indrasena goes to Dvāravatī with the empty chariots (4.4.3). "No one but our mother Kuntī and the wise Vidura would tell us this" (4.4.45). "Putting Yājñasenī in front, the six set out" (4.4.49).
 - **Not CE:** Urvaśī's curse as his reason (*0053, *0062); bangles to hide the scars (*0055); Kaṅka as an astrologer (*0023).
+- **Notes from the screenplay (24 Dec):**
+  - Five scenes, 4:00, 20 spoken lines, 50 pādas checked. Speech 70%. The sequence is told through hands: two pebbles, two scars, a queen's hard palms.
+  - The place: the clearing one krośa from the hermitage (3.299.28), at dawn; the ten lands lie "around the Kurus" (4.1.9): they hide next door.
+  - "Like Nala" (4.2.27): dice, kitchen, horses, sairandhrī are the household of Nala, divided (3.62.26; 3.64.2–3; 3.70.26). The match is our observation; the CE names Nala only in Arjuna's line.
+  - Every cover story says "I was Yudhiṣṭhira's" (4.1.22; 4.2.7, 26; 4.9.8; 4.11.6).
+  - The queen who was dragged by the hair chooses to dress hair (4.3.17; 2.60.22; then 4.15.7).
+  - The rules as a rehearsal [DESIGN]: he gets up from the stone that is the king's seat; pay-off in B42 (4.65.3–6).
+  - Six set out, Draupadī in front (4.4.49); the mirror is 17.1.23–30.
+  - Nobody laughs at the word *ṣaṇḍhaka*. The name is Bṛhannaḍā.
+  - Production: new `P2C05` S35–S39 (4:00); the old S35–S36 are now S40–S41. `P2C05` ≈90:00 – 118:30. Part 2 is 204:15.
+- **Screenplay:** `../03_Screenplays/1B/B25_Paanch_Bhes.md` (v1, 24 Dec).
 
 **B26 · The śamī; into Virāṭa's hall (1:55–2:01)**
 - **QUIET@115:** Draupadī: "my weariness is great." Yudhiṣṭhira: "Dhanaṃjaya, lift Pāñcālī and carry her" (4.5.5–8).

@@ -1545,4 +1545,21 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 **Places:**
 - `LOC_DVAITAVANA`: the lake home
 - `LOC_DVAITAVANA`: the last night of the Vana
+- `LOC_DVAITAVANA`: the clearing, one krośa on
 - `LOC_YAKSHA_LAKE`: the day of the crane
+
+## B25 · Five disguises · year 53
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| ARJ_E | Arjuna · Vanavāsī | ~51 |
+| DRP_D | Draupadi · Vanavāsinī | ~49 |
+| YUD_E | Yudhishthira · Vanavāsī | ~53 |
+| BHM_E | Bhima · Vanavāsī | ~52 |
+| NAK_E | Nakula · Vanavāsī | ~50 |
+| SAH_E | Sahadeva · Vanavāsī | ~50 |
+| DHM_A | Dhaumya · — | looks 50–60 (truly 50–85) |
+| IDS_A | Indrasena · — | ~41 |
+
+**Places:**
+- `LOC_DVAITAVANA`: the clearing, one krośa on

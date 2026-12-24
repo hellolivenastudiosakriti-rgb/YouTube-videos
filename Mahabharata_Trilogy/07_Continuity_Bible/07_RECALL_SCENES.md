@@ -98,6 +98,8 @@ CE verses in the last column are the later places that speak of the moment.
 | P2C05S28-05 | four men in gold-edged armour on the sand of a beautiful lake | NAK_Z, SAH_Z, ARJ_Z, BHM_Z | 17.2 (they fall one by one on the great road: Draupadī, Sahadeva, Nakula, Arjuna, Bhīma) [check when Part 3 is written] |
 | P2C05S32-03, 09 | he kneels by Nakula in the moonlight, one hand on his chest | YUD_Z, NAK_Z | 17.3.18–19 (Dharma: "once before, in Dvaitavana, I tested you…; you gave up Bhīma and Arjuna and wanted Nakula to live") [check when Part 3 is written] |
 | P2C05S33-04, 05 | an old man in dark blue where the crane stood; "I am your father" | DHA_B, YUD_Z | 17.3.16–17 (the dog; the same old man, the same eye); 15.33.25–31 (Vidura) [check when Part 3 is written] |
+| P2C05S39-01 | Yudhiṣṭhira gets up from the stone that stands for the king's seat, and sits in the grass | DHM_A, YUD_E | 4.65.3–6 (B42: they sit on the seats of kings; "why have you sat down on the king's seat?") |
+| P2C05S39-06 | six set out, Draupadī in front | DRP_D, YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E | 17.1.23–30 (six again, Draupadī last, and a dog the seventh) [check when Part 3 is written] |
 | P1C06S43-01…08 | Śiśupāla and the discus | SHP_A, KRS_A | 3.15.3; 5.22.25–28; 5.128.47 |
 | P1C06S45-02…08 | the crystal floor; the pool; the laughter | DUR_C, DUR_F, BHM_D | P1C06S47, S49 (used, warped); P1C06S46 |
 

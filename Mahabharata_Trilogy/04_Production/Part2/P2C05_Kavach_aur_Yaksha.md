@@ -1,4 +1,4 @@
-# P2C05 · कवच और यक्ष — भाग २, अध्याय ५ (≈90:00 – 114:30)
+# P2C05 · कवच और यक्ष — भाग २, अध्याय ५ (≈90:00 – 118:30)
 **Logline:** Ek boodha ṛṣi toote hue raja ko do kahaniyan sunaata hai: Rāma, jinki patni utha li gayi thi, aur Sāvitrī, jo pati ko mrityu se wapas laayi. Phir Sūrya apne bete ko sapne mein chetaata hai — par Karṇa mrityu se zyada asatya se darta hai; woh Indra ko pehchaan kar, badle mein ek shakti lekar, muskurate hue apna janm ka kavach kaat deta hai. Van ke ant mein ek bahut sundar jheel chaar bhaiyon ki jaan le leti hai — aur paanchva ek-ek prashn ka uttar deta hai, us bhai ka jeevan maangta hai jise usne sabse pehle daanv par lagaya tha, aur paata hai ki poochhne wala uska pita hai.
 **Chapter hook (end):** Virāṭa ke mahal mein — Kīcaka ki nazar Sairandhrī par padti hai.
 > **CE correction (v1 screenplay):** "kim āścaryam? ahany ahani bhūtāni…" aur "mahājano yena gataḥ sa panthāḥ" **CE mein nahi hain** — yeh Āraṇyaka Appendix I No. 32 (03_032_0059–0068) hai. Yahan sirf CE 3.297 ke prashn.
@@ -894,7 +894,137 @@
 
 ---
 
-## P2C05S35 · EXT. CREMATION GROUND OUTSIDE MATSYA — DUSK — THE ŚAMĪ TREE · ⏱ 1:30
+## P2C05S35 · EXT. A CLEARING IN DVAITAVANA — DAWN: THE THIRTEENTH YEAR · ⏱ 0:44
+- **LOC:** LOC_DVAITAVANA (a clearing one krośa from the hermitage; mist; first grey light)
+- **CAST:** YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D, DHM_A, IDS_A, X_SERVANT, X_MAID
+- **CE:** 4.1.1–15 (he gathers his brothers 4.1.4; "these twelve years…; now this thirteenth" 4.1.5; "choose us a place" 4.1.6; "by Dharma's boon we shall move about unknown" 4.1.7; ten lands around the Kurus 4.1.9; "Virāṭa is strong, righteous, generous, old, very rich" 4.1.13; "let each say what he can do" 4.1.15. NOT CE: Virāṭa's city named by Arjuna *0014; the farewell told again App. I No. 1)
+- **HOOK:** Das desh, aur dason dushman ke chaaron or. Chhipna hai, magar paas mein.
+- **MUSIC:** — (birds; no music yet)
+- **AMB:** SFX_AMB_FOREST_DAY
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 5 | ING | YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D, DHM_A | from high above: the small circle of seven in wet grass, as we left it; the frame widens: behind them in the mist a long row of tall royal chariots with nobody in them [DESIGN] | (4.1.4) | — | SFX_AMB_FOREST_DAY; SFX_HORSES_BLOW |
+| 02 | 4×2 | F2V | YUD_E | MCU; he has slept no more than the others; second half: seven faces, listening | (4.1.5) | L01 | — |
+| 03 | 6 | INS | ARJ_E | a twig draws in the dust; a white pebble in the middle; ring after ring round it, ten of them [DESIGN] | (4.1.6–9) | — | the twig |
+| 04 | 8 | F2V | ARJ_E, YUD_E | Arjuna sits back on his heels; the map between them | (4.1.7, 10) | L02 | — |
+| 05 | 3 | INS | YUD_E | [BRIDGE] a finger goes slowly over the rings and stops at one that touches the white pebble | (4.1.11–12) | — | — |
+| 06 | 5×2 | F2V | YUD_E | he looks up from the map; second half: past him, the brothers begin to look at one another | (4.1.13–15) | L03 | — |
+| 07 | 4 | F2V | IDS_A, X_SERVANT, X_MAID | the people who have followed them for twelve years stand by the wheels and understand that they will not be asked to come | (4.1.14) | — | a horse shakes its head |
+
+**DIALOGUE**
+- L01 · YUD_E · VOX_05 · [plain, tired; he is counting, not complaining] ये बारह वर्ष हम राष्ट्र से दूर रहे। अब यह तेरहवाँ आ पहुँचा: कष्ट भरा, बिताने में सबसे कठिन। {CE 4.1.5}
+- L02 · ARJ_E · VOX_07 · [bright, practical] राजन्, उसी धर्म के वरदान से हम मनुष्यों के बीच अज्ञात विचरेंगे।… इनमें से कौन-सा निवास आपको रुचता है? {CE 4.1.7, 10ab}
+- L03 · YUD_E · VOX_05 · [reading a man from memory; the last sentence to all of them] मत्स्यराज विराट बलवान हैं; वे पांडवों की रक्षा करेंगे। धर्मशील हैं, उदार, वृद्ध, और बहुत धनवान।… कुरुनंदनो, उनका जो काम जो कर सके, वह बताए। {CE 4.1.13, 15}
+
+---
+
+## P2C05S36 · EXT. THE CLEARING — DAWN: KAṄKA AND BALLAVA · ⏱ 0:56
+- **LOC:** LOC_DVAITAVANA (the light turns gold at the tree-tops)
+- **CAST:** ARJ_E, YUD_E, BHM_E, DRP_D, DHM_A, NAK_E, SAH_E
+- **CE:** 4.1.16–4.2.8 ("you are gentle, generous, modest…; how will you cross this?" 4.1.17–18; "a twice-born named Kaṅka, who knows the dice" 4.1.20; beryl, gold and ivory, black-eyed and red-eyed 4.1.21; "I was Yudhiṣṭhira's friend, dear as his life" 4.1.22; Ballava, head of the kitchen 4.2.1–2; firewood, elephants, bulls 4.2.3–4; "I will throw them so that they do not die" 4.2.5–6. NOT CE: Kaṅka the astrologer *0023; Yudhiṣṭhira's tears *0026; the list of Bhīma's kills *0027)
+- **HOOK:** Jo haath kal raat khaali khula tha, woh subah do kankad utha leta hai.
+- **MUSIC:** MUS_P2C05_I
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 7 | F2V | ARJ_E, YUD_E | Arjuna, not as a warrior; as a younger brother | (4.1.16–18) | L01 | — |
+| 02 | 5 | INS | YUD_E | [BRIDGE] the same hand that opened in the moonlight (`P2C05S32-04`); it picks two pebbles out of the grass, a black one and a red one; they click | — | — | SFX_DICE_RATTLE, very soft |
+| 03 | 2 | F2V | DRP_D | [BRIDGE] her eyes come up at the sound | — | — | — |
+| 04 | 7 | F2V | YUD_E | he looks at the pebbles, not at her | (4.1.19–21) | L02 | MUS_P2C05_I begins with the rattle |
+| 05 | 5×2 | F2V | YUD_E, BHM_E | he weighs the first sentence, and finds that it is true; second half: a change of tone, almost light, to Bhīma | (4.1.22–23) | L03 | — |
+| 06 | 8 | F2V | BHM_E | he has thought about it a good deal | (4.2.1–2) | L04 | a ladle on a pot joins the rhythm |
+| 07 | 4 | ING | NAK_E, SAH_E, ARJ_E, BHM_E | [BRIDGE] three brothers look at one another: of course, the kitchen; behind them he shows with both arms how much firewood | (4.2.3–4) | — | — |
+| 08 | 8 | F2V | BHM_E, DHM_A | big hands throw an invisible wrestler and then set him down with care; the last words go to Dhaumya | (4.2.5–6) | L05 | — |
+| 09 | 5 | ING | YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D, DHM_A | [BRIDGE] a laugh goes round the circle, a small one; it surprises them | (4.2.7–8) | — | birds, all at once |
+
+**DIALOGUE**
+- L01 · ARJ_E · VOX_07 · [softly; he does not want to hear the answer] आप कोमल, उदार, लज्जाशील, धर्मात्मा, सत्य के पराक्रमी।… यह घोर आपदा पाकर आप इसे कैसे पार करेंगे? {CE 4.1.17ab, 18cd}
+- L02 · YUD_E · VOX_05 · [dry, exact] मैं उन महात्मा राजा का सभासद बनूँगा: कंक नाम का द्विज, पासों का जानकार, खेल का प्रेमी। {CE 4.1.20}
+- L03 · YUD_E · VOX_05 · [the first part slowly, as if testing a plank; the second almost cheerful] राजा पूछेंगे, तो कहूँगा: पहले मैं युधिष्ठिर का सखा था, उन्हें प्राणों के समान।… वृकोदर, विराट के यहाँ तुम किस काम में मन लगाओगे? {CE 4.1.22–23}
+- L04 · BHM_E · VOX_06 · [very seriously] मैं कहूँगा: मैं पाकशाला का मुखिया हूँ, नाम बल्लव।… उनके लिए व्यंजन बनाऊँगा; रसोई में मैं कुशल हूँ। {CE 4.2.1, 2ab}
+- L05 · BHM_E · VOX_06 · [reluctantly good] उत्सवों में जो पहलवान लड़ेंगे, उन्हें पछाड़ूँगा।… पर मारूँगा किसी तरह नहीं; ऐसे गिराऊँगा कि मरें नहीं। {CE 4.2.5–6}
+
+---
+
+## P2C05S37 · EXT. THE CLEARING — SUNRISE: THE TWO SCARS · ⏱ 1:02
+- **LOC:** LOC_DVAITAVANA (first direct sun)
+- **CAST:** YUD_E, ARJ_E, BHM_E, DRP_D, NAK_E, SAH_E
+- **CE:** 4.2.9–4.3.11 (Agni at Khāṇḍava 4.2.9–11; "not less than Indra or Vāsudeva; what will he do?" 4.2.16; five years in Indra's house 4.2.17; scars on both arms like the yoke-mark of oxen 4.2.18; "I will declare: I am a ṣaṇḍhaka; these two scars are hard to hide" 4.2.21; earrings, a braid, Bṛhannaḍā 4.2.22; song, dance, instruments 4.2.24; "a serving-woman of Draupadī" 4.2.26; "like Nala" 4.2.27; Granthika 4.3.2; Tantipāla 4.3.6–7; "you yourself set me over the cows" 4.3.8. NOT CE: Urvaśī's curse *0053, *0062; bangles that hide the scars *0055, *0058; *0084)
+- **HOOK:** Jise poora sansaar kalaai ke nishaan se pehchaanta hai, use woh nishaan chhupaane hain.
+- **MUSIC:** MUS_P2C05_I
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | F2V | ARJ_E, YUD_E | the laugh dies; everyone's eyes have come to Arjuna | (4.2.9–11, 17–20) | — | the rhythm drops out |
+| 02 | 7 | F2V | YUD_E | with pride, and then the pride has nowhere to go | (4.2.16) | L01 | — |
+| 03 | 4 | INS | ARJ_E | he holds out both wrists; the first ray of the sun lies across them: a ridge of hard skin on the right, and one on the left | (4.2.18) | — | silence |
+| 04 | 8 | F2V | ARJ_E | MCU, level, as one takes a vow | (4.2.21) | L02 | — |
+| 05 | 2 | F2V | BHM_E | [BRIDGE] nobody laughs; not even he | — | — | one bird |
+| 06 | 5×2 | F2V | ARJ_E | his hands leave the wrists and make, very exactly, the opening gesture of a dance he learned in Indra's hall; second half: Nakula and Sahadeva, lips apart; it is beautiful [DESIGN] | (4.2.22–25) | L03 | an ankle-bell, far off; the rhythm comes back |
+| 07 | 5×2 | F2V | ARJ_E, DRP_D | he says it to the king, with his eyes on her; second half: one eyebrow goes up; he bows his head to his mistress [BRIDGE] | (4.2.26–27) | L04 | — |
+| 08 | 6 | F2V | NAK_E | at once, glad; behind him, out of focus, a horse has put its nose on his shoulder [DESIGN] | (4.3.1–4) | L05 | a hoof joins |
+| 09 | 8 | F2V | SAH_E, YUD_E | the quiet one; the last words are for his brother alone | (4.3.5–7) | L06 | a cow-bell joins |
+| 10 | 4 | F2V | YUD_E, SAH_E | he lays a hand on the youngest head | (4.3.8–11) | — | — |
+
+**DIALOGUE**
+- L01 · YUD_E · VOX_05 · [pride, and then a question with no bottom] यह इंद्र से कम नहीं, वासुदेव से कम नहीं। गांडीव-धनुषधारी, श्वेत घोड़ों वाला बीभत्सु क्या करेगा? {CE 4.2.16}
+- L02 · ARJ_E · VOX_07 · [level, as one takes a vow] महीपति, मैं यह प्रतिज्ञा करूँगा: मैं षंढक हूँ। नृप, डोरी के ये दो बड़े घट्ठे छिपाना कठिन है। {CE 4.2.21}
+- L03 · ARJ_E · VOX_07 · [without shame; an artist talks about his art] कानों में अग्नि-से दमकते कुंडल, सिर पर वेणी, नाम बृहन्नडा।… विराट के भवन की स्त्रियों को गीत, नृत्य और तरह-तरह के वाद्य सिखाऊँगा। {CE 4.2.22, 24}
+- L04 · ARJ_E · VOX_07 · [a small private joke, kept very straight] राजा पूछेंगे, तो कहूँगा: मैं युधिष्ठिर के घर में द्रौपदी की परिचारिका रही।… जैसे नल, वैसे ही बनावटी रूप में छिपा, सुख से रहूँगा। {CE 4.2.26–27}
+- L05 · NAK_E · VOX_08N · [eager] मैं राजा विराट का अश्व-सेवक बनूँगा, नाम ग्रंथिक। यह काम मुझे बहुत प्रिय है। {CE 4.3.2}
+- L06 · SAH_E · VOX_08S · [quiet; the last sentence close and warm] मैं राजा विराट की गायें गिनूँगा…; तंतिपाल नाम से जाना जाऊँगा।… आपके मन का ज्वर दूर हो। {CE 4.3.6ab, 7}
+
+---
+
+## P2C05S38 · EXT. THE CLEARING — SUNRISE: THE SAIRANDHRĪ · ⏱ 0:42
+- **LOC:** LOC_DVAITAVANA (sun through the mist)
+- **CAST:** YUD_E, DRP_D, BHM_E, ARJ_E, NAK_E, SAH_E
+- **CE:** 4.3.12–19 ("our dear wife, more precious than our lives; like a mother, like an elder sister; what work will Kṛṣṇā do?" 4.3.12–13; she knows only garlands, scents, ornaments, clothes 4.3.14–15; "there are sairandhrīs in the world, unprotected" 4.3.16; "skilled in dressing hair; I will guard myself" 4.3.17; "Sudeṣṇā will protect me" 4.3.18; "you speak well" 4.3.19. NOT CE: the name Vratacāriṇī *0094; "I was Draupadī's maid" *0096)
+- **HOOK:** Jis rani ko baal pakad kar ghaseeta gaya, woh kaam chunti hai: baal sanwaarna.
+- **MUSIC:** MUS_P2C05_I
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | ING | BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D | [BRIDGE] five men find something to look at in the grass; she waits | — | — | the rhythm thins out |
+| 02 | 5×2 | F2V | YUD_E, DRP_D | he says it to the others and cannot look at her; second half: she hears "mother", "sister" | (4.3.12–13) | L01 | — |
+| 03 | 3 | INS | DRP_D | [BRIDGE] her hands in her lap, dark and hard from twelve years of forest; she does not hide them | (4.3.14–15) | — | — |
+| 04 | 5×2 | F2V | DRP_D | she has had this ready for a long time; second half: the word **hair**; her own, loose | (4.3.16–17) | L02 | a comb through hair; everything stops |
+| 05 | 2 | F2V | BHM_E | [BRIDGE] he looks at the grass | — | — | — |
+| 06 | 8 | F2V | DRP_D, YUD_E | gently: she is comforting him | (4.3.18) | L03 | — |
+| 07 | 3×2 | ING | DRP_D, YUD_E, ARJ_E | the king bows his head to her; second half: on the word **protect** a cloud goes over the clearing and is gone [BRIDGE] | (4.3.19) | — | wind |
+
+**DIALOGUE**
+- L01 · YUD_E · VOX_05 · [he cannot look at her] और यह हमारी प्रिय भार्या, प्राणों से भी बढ़कर; माँ की तरह पालने योग्य, बड़ी बहन की तरह पूज्य। कृष्णा कौन-सा काम करेगी? {CE 4.3.12–13ab}
+- L02 · DRP_D · VOX_12 · [ready, unsentimental] संसार में सैरंध्रियाँ होती हैं, अरक्षित, दूसरों की सेविकाएँ।… मैं कहूँगी: सैरंध्री हूँ, केश सँवारने में कुशल। अपनी रक्षा आप करूँगी। {CE 4.3.16ab, 17}
+- L03 · DRP_D · VOX_12 · [gently, as one comforts a child] राजा की यशस्विनी भार्या सुदेष्णा की सेवा में रहूँगी। वे मेरी रक्षा करेंगी। आपको ऐसा दुःख न हो। {CE 4.3.18}
+
+---
+
+## P2C05S39 · EXT. THE CLEARING — EARLY MORNING: IN A KING'S HOUSE · ⏱ 0:36
+- **LOC:** LOC_DVAITAVANA (full morning, gold dust)
+- **CAST:** DHM_A, YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D, IDS_A, X_SERVANT, X_MAID, X_RISHI
+- **CE:** 4.4.1–49 (Dhaumya and the cooks to Drupada, Indrasena with the empty chariots to Dvāravatī, the maids to the Pāñcālas 4.4.2–4; "say: they left us in Dvaitavana" 4.4.5; do not trust kings, the seat nobody wants 4.4.9; keep away from the king's wives 4.4.14; the great seat in front 4.4.22; "not elated by gain, not hurt by insult" 4.4.31; spring up first when another is sent 4.4.38; "nobody but Kuntī and Vidura" 4.4.45; the fire 4.4.47–48; "putting Yājñasenī in front, the six set out" 4.4.49. NOT CE: midnight *0102; the fourteenth year *0108; Dhaumya's blessing *0123–*0125)
+- **HOOK:** Raja ghaas par baithna seekhta hai; rajaon ke rath bina rajaon ke chale jaate hain.
+- **MUSIC:** THM_VAN
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 8 | F2V | DHM_A, YUD_E | Dhaumya before a flat stone, which is the king's seat [DESIGN]; at the end of the line Yudhiṣṭhira, tired, is about to sit down on it; a look; he gets up and sits in the grass | (4.4.1–9, 22) | L01 | the light rhythm, one last time |
+| 02 | 3 | ING | BHM_E, NAK_E, SAH_E, ARJ_E | the rehearsal: a bow that is not low enough; two who jump up when one is called; one who learns to keep his eyes down | (4.4.14, 38) | — | — |
+| 03 | 7 | F2V | DHM_A | to all of them; he is not playing any more | (4.4.31) | L02 | the rhythm stops |
+| 04 | 7 | F2V | YUD_E | he bows to him as to a father | (4.4.45) | L03 | — |
+| 05 | 5 | ING | IDS_A, DHM_A, X_SERVANT, X_MAID | wide, low: ghee on the fire, the flame leaps; behind it Indrasena lets the reins go, and the royal chariots run out one after another into gold dust, with nobody in them | (4.4.2–5, 47–48) | — | SFX_CHARIOT_ROLL; THM_VAN |
+| 06 | 6 | ING | DRP_D, YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, X_RISHI | once round the fire and a few old men; then she walks towards the lens, and five men behind her; rack to the grass: two pebbles, a black one and a red one, left where they fell [BRIDGE] | (4.4.49) | — | feet in grass; THM_VAN ends, for good |
+
+**DIALOGUE**
+- L01 · DHM_A · VOX_35 · [a teacher's voice] राजाओं पर विश्वास न करे; वही आसन खोजे जिसे कोई दूसरा न चाहे।… सामने का बड़ा आसन सदा वर्जित है। {CE 4.4.9b–d, 22ef}
+- L02 · DHM_A · VOX_35 · [slowly; he knows that it will be needed] लाभ में जो हर्षित न हो, अपमान में जो व्यथित न हो…, वही राजा के घर में रहे। {CE 4.4.31}
+- L03 · YUD_E · VOX_05 · [moved; formal, because he is moved] आपने हमें सिखा दिया।… माता कुंती और महामति विदुर के सिवा ऐसा कहने वाला कोई नहीं। {CE 4.4.45}
+
+---
+
+## P2C05S40 · EXT. CREMATION GROUND OUTSIDE MATSYA — DUSK — THE ŚAMĪ TREE · ⏱ 1:30
 - **LOC:** LOC_SHAMI_CREMATION (dusk)
 - **CAST:** YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D, CR_JACKAL
 - **CE:** 4.5
@@ -913,7 +1043,7 @@
 
 ---
 
-## P2C05S36 · INT. VIRĀṬA'S COURT — DAYS — THE DISGUISES (MONTAGE) · ⏱ 2:00
+## P2C05S41 · INT. VIRĀṬA'S COURT — DAYS — THE DISGUISES (MONTAGE) · ⏱ 2:00
 - **LOC:** LOC_VIRATA_COURT (day), LOC_VIRATA_PALACE (day)
 - **CAST:** YUD_F, BHM_F, ARJ_G, NAK_F, SAH_F, DRP_E, VRT_A, SDS_A, KCK_A
 - **CE:** 4.1–4.13 (Kaṅka's dice 4.6.1; Bṛhannaḍā 4.2.21–24; Sairandhrī 4.8; NOT CE: hymn to Durgā App. I.4, Urvaśī's curse App. I.6)
@@ -936,6 +1066,7 @@
 
 ---
 ### P2C05 — NOT-CE guardrails
+* **Paanch bhes (S35–S39):** **Urvaśī ka shaap nahi** (*0053, *0062); nishaan chhupaane wali chudiyan nahi (*0055, *0058): Arjuna sirf ek kaaran deta hai, do nishaan jo chhupte nahi (4.2.21). Us par **koi hansta nahi**, koi comic music nahi. Kaṅka jyotishi nahi (*0023). Virāṭa ka naam Yudhiṣṭhira lete hain, Arjuna nahi (*0014). Naam **बृहन्नडा** (CE), बृहन्नला nahi. Aadhi raat ko nikalna nahi (*0102).
 * **Prashn aur Dharma (S29–S34):** "किम् आश्चर्यम्", "महाजनो येन गतः", "को मोदते", "का वार्तिका" (**App. I No. 32**); "घास से भी अधिक" (CE: *nr̥ṇām*, 3.297.41); "धर्मो रक्षति रक्षितः" (*1385); "मेरे पिता की दो पत्नियाँ" (*1386); "छह" ka matlab kaam-krodh (*1387): kuch nahi, caption mein bhi nahi. Yudhiṣṭhira **paani nahi peete**. Pehla var brāhmaṇa ki agniyon ka hai, rajya ka nahi. Arjuna ke liye koi shaap nahi: chhipna Dharma ke var se surakshit hai (3.298.17–19).
 * **Jheel (S22–S28):** jheel **sundar** hai: sone ke jaal, kamal, saaras (3.296.11, 40–43); sookha ped nahi. **Durvāsas aur Draupadī ka patta** (App. I No. 30), Nakula ka apna pachhtaava (*1360), baanon ka baadal banna (*1364), Yudhiṣṭhira ka lamba vilaap (App. I No. 31), "Droṇa, Bhīṣma, Mātā se kya kahunga" (*1375–*1377): kuch nahi. Marne mein koi jhaag, dard, neela rang nahi: chehre **nirmal** hain (3.297.8). Hiran aur bagule ka raaz (3.298.13) S28 tak kisi line ya caption mein nahi. Kram na badle: Nakula, Sahadeva, Arjuna, Bhīma (3.296).
 * **Karṇa ka kavach (S11–S21):** Karṇa dhokha nahi khaata: woh Indra ko **pehle hi pehchaan** chuka hai (3.294.14). **Shakti pehle, kavach baad mein** (3.294.35). Zakhm, maans, daag kuch nahi dikhta; CE: koi kuroopata ya ghaav nahi (3.294.31). Mahal ki chhat aur sej (*1339), kaarigar (*1346), bhookha rota bachcha (*1348), Rādhā ka doodh yahan (*1349; par CE 5.139.6), "Karṇa" naam kuṇḍal se (*1350), Karṇa ki extra line (*1354), khush Indra (*1355): kuch nahi. Pṛthā dari hui ladki hai: sirf chehra aur roshni, koi sparsh nahi. S14–S17 flashback hai par **inlay nahi**: asli chehre.

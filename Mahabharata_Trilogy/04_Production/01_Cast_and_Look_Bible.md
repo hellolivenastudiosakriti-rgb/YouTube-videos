@@ -581,7 +581,7 @@
 | VSD_A | CH_VASUDEVA | Māyā | old | P2 | single | P2C01 | an old king falling through the sky: turban loosened and slipping, garment and hair scattered (3.22.24), arms and legs spread like a falling bird (3.22.27) |
 | SBP_A | CH_SHALVA_SAUBHA | — | ~40 | P2 | single | P2C01 | a king in armour on his flying city, a heavy mace (3.23.36) [DESIGN: armour] |
 | DRK_A | CH_DARUKA | — | 44–61 | P1,P2,P3 | single | P1C06, P2C01, P3C07, P3C10 | Yādava charioteer's short cotton tunic, leather wrist-guards, a whip |
-| IDS_A | CH_INDRASENA | — | 28–42 | P2 | single | P2C01, P2C03–P2C04 | a royal servant on a chariot, short cotton tunic [DESIGN] |
+| IDS_A | CH_INDRASENA | — | 28–42 | P2 | single | P2C01, P2C03–P2C05 | a royal servant on a chariot, short cotton tunic [DESIGN] |
 | KTK_A | CH_KOTIKASHYA | — | 30–31 | P2 | single | P2C04 | a prince's travelling silk, dark green and silver [DESIGN], bright earrings [CE 3.248.17], a wedding garland |
 | DTR_A | CH_DHATREYIKA | — | 22–23 | P2 | single | P2C04 | a maid's plain undyed cotton, hair fallen loose, dust and tears on her face |
 | KLR_A | CH_KALARATRI | — | ageless | P3 | full | P3C08 | red garlands and red unguent, red garments, a noose in one hand; men, horses and elephants bound in her nooses, the dead led behind her with loosened hair |
