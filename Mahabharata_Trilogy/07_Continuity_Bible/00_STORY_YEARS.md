@@ -110,6 +110,7 @@ What this file is for: one clock for the whole trilogy. Every age in the Cast & 
 | CH_SATYAKI | 5 | [DESIGN] | |
 | CH_KRITAVARMAN | 3 | [DESIGN] | |
 | CH_SUBHADRA | 17 | [DESIGN] | 18 at Raivataka |
+| CH_SATYABHAMA | 10 | [DESIGN] | Kṛṣṇa's queen before the exile: she and Draupadī know each other well (3.222.2; 4.8.17) |
 | CH_ULUPI | 4 | [DESIGN] | A nāga; 20 when they meet |
 | CH_CHITRANGADAA | 5 | [DESIGN] | |
 | CH_CHITRAVAHANA | -30 | [DESIGN] | |

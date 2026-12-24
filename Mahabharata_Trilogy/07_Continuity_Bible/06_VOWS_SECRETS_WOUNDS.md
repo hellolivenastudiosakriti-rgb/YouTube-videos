@@ -36,6 +36,8 @@ What this file is for: an actor must know, in every scene, what the character ha
 | Nārada | to Yudhiṣṭhira: "you too will see them in battle" (3.172.22) | B16, `P2C04S09` | the war | the king's face when everyone else breathes out |
 | Yudhiṣṭhira | to Kubera's mountain: "having conquered my rivals and got back my kingdom, I shall see you again for tapas" (3.173.19) | B17, `P2C04S10` | the last journey: they see the Himavat again (17.2.1) | he turns back once and looks at the mountain; the same frame, about thirty-nine years older |
 | Agastya (or one unseen, 3.178.37) | "Dharmarāja Yudhiṣṭhira will free you" (3.178.40) | told in B17 | `P2C04S16` | a voice and nobody to be seen |
+| Yudhiṣṭhira | to Kṛṣṇa: "when the hidden life is completed by the rule, the sons of Pāṇḍu are yours, Keśava" (3.180.38). He refuses the army that is ready today (3.180.31–35) | B18, `P2C04S19` | 4.67; 5.1 onward | palms joined, and Bhīma's fist behind him |
+| Satyabhāmā | to Draupadī: "the Kuru women who laughed at you… you will soon see with their wishes destroyed; those who did you wrong have all set out for Yama's house" (3.224.8–9) | B18, `P2C04S23` | the Strī Parva (11) | no laughter; Draupadī does not enjoy the sight |
 | Yudhiṣṭhira | truth is to be guarded, not the kingdom (3.120.26) | B11, `P2C03S22` | tested in the war (Droṇa, Parva 7) | dirt on his face, and Kṛṣṇa beside him |
 | Hanumān | he will swell Bhīma's lion-roar with his own, and cry out from Vijaya's banner (3.150.14–15) | B13, `P2C03S38` | the war (Arjuna's ape banner) | a tail raised like a flagstaff |
 | Arjuna | a secret vow: death to the one who tells him to give Gāṇḍīva away (8.49.9) | WAR SLOT | 8.49 | nobody on screen may say it earlier, even as a joke |

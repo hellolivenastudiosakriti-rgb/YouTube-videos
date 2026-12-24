@@ -1347,3 +1347,25 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 - `LOC_KUBERA_PEAK`: Kubera's golden houses
 - `LOC_PYTHON_CAVE`: the cave of Nahuṣa
 - `LOC_VISHAKHAYUPA`: the hunting forest, the eleventh year
+
+## B18 · Kṛṣṇa, Satyabhāmā, Mārkaṇḍeya · year 52
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| KRS_B | Krishna · Mādhava (forest visits, envoy) | ~50 |
+| ARJ_E | Arjuna · Vanavāsī | ~50 |
+| DRP_D | Draupadi · Vanavāsinī | ~48 |
+| YUD_E | Yudhishthira · Vanavāsī | ~52 |
+| BHM_E | Bhima · Vanavāsī | ~51 |
+| NAK_E | Nakula · Vanavāsī | ~49 |
+| SAH_E | Sahadeva · Vanavāsī | ~49 |
+| MRK_A | Markandeya · — | ancient |
+| DHM_A | Dhaumya · — | looks 50–60 (truly 50–85) |
+| NRD_A | Narada · — | ageless |
+| STB_A | Satyabhama · Rānī, on a visit | ~42 |
+| NRB_A | Narayana Child · On the banyan | ageless |
+
+**Places:**
+- `LOC_DVAITAVANA`: the lake home
+- `LOC_EKARNAVA`: the end of an age, told by Mārkaṇḍeya
+- `LOC_KAMYAKA`: the exile home

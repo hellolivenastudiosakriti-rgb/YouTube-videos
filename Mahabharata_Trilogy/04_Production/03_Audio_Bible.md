@@ -174,6 +174,9 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C04_M | The weapons shown; Nārada (S09) | FLOW | one rising note that takes away the sounds of the world one by one: leaves, water, wind, breath; it stops at Nārada's first word | 0:43 |
 | MUS_P2C04_N | Four years like one night; the way down (S10–S11) | FLOW | THM_KALA, its wheel weightless and quick, high strings; the low notes come back one by one on the way down | 0:44 |
 | MUS_P2C04_O | The litter; Nahuṣa freed; the twelfth year (S16) | FLOW | a hymn-like rise that breaks into falling bells, silence under his words, one clear chord when he stands up | 0:24 |
+| MUS_P2C04_P | Rains, autumn; Kṛṣṇa comes (S17) | FLOW | THM_VAN under rain, then clear and high under the stars; THM_KRISHNA arrives with the wheels | 0:21 |
+| MUS_P2C04_Q | The one ocean; "this Janārdana" (S20–S21) | FLOW | one low tone without a pulse; it stops dead when the child speaks; it turns into THM_KRISHNA when the camera finds him on the ground | 0:37 |
+| MUS_P2C04_R | The two friends; five names (S22–S23) | FLOW | light plucks and a little frame drum, laughing; under the names THM_DRAUPADI on five single sarangi notes | 1:01 |
 | MUS_P2C05_A | Sūrya's warning | FLOW | THM_KARNA in a dream key | 1:30 |
 | MUS_P2C05_B | Cutting the armour | SIL | NO MUSIC during the cut — breath, blade, river | 0:00 |
 | MUS_P2C05_C | Vaikartana | FLOW | THM_KARNA after the cut, brass rising like the sun | 1:30 |
@@ -634,6 +637,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | VOX_U75 | Kubera | a rich, round, unhurried voice with laughter in it (3.152.24) | Natural · 0.85 · 0.3 |
 | VOX_U76 | Ārṣṭiṣeṇa | very old, thin and dry, quite clear, with a smile somewhere in it (3.156.12–13) | Natural · 0.8 · 0.25 |
 | VOX_U77 | Maṇimat | a big, well-kept, amused voice that does not need to be loud (3.157.53–54) | Creative · 0.85 · 0.3 |
+| VOX_U78 | Satyabhāmā | a quick, warm, laughing voice that can drop and become quite serious (3.222.1; 3.224.8–9) | Creative · 0.9 · 0.35 |
 | VOX_CROWD | Crowd lines ("धिक्!", "भीष्म!", "अर्जुन!") | build from 12 different utility voices, each line generated 3× with slight variation, layered and panned | — |
 
 ---

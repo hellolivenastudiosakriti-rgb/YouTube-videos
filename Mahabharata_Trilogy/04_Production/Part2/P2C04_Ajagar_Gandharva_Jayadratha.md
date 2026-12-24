@@ -1,4 +1,4 @@
-# P2C04 · अजगर, गंधर्व, जयद्रथ — भाग २, अध्याय ४ (≈62:00 – 88:35)
+# P2C04 · अजगर, गंधर्व, जयद्रथ — भाग २, अध्याय ४ (≈62:00 – 91:35)
 **Logline:** Arjuna devtaon ke shatruon ko jeet kar lautta hai. Bhīma ek ajagar ki pakad mein baalak ban jaata hai — aur Yudhiṣṭhira ke uttar use mukt karte hain. Duryodhana Pāṇḍavon ka mazaak udane aata hai aur unhi ke haathon bachaaya jaata hai. Aur Jayadratha Draupadī ko utha le jaata hai — ek vardaan lekar lautne ke liye.
 **Chapter hook (end):** Śiva: *"Arjuna ko chhod kar — tum sab Pāṇḍavon ko yuddh mein rok sakoge."*
 
@@ -376,7 +376,153 @@
 - L01 · VO (Nahuṣa, the python) · VOX_50 · [a man who knows it from inside] समृद्धि, बुद्धिमान और शूर मनुष्य को भी मोह में डाल देती है।… {CE 3.178.30ab}
 - L02 · VO (Nahuṣa, the python) · VOX_50 · [free already] सत्य, संयम, तप, योग, अहिंसा, नित्य दान: मनुष्यों को सदा ये ही सिद्धि देते हैं, न जाति, न कुल।… महाराज, तुम्हारा कल्याण हो; मैं फिर स्वर्ग जाता हूँ। {CE 3.178.43, 44cd}
 
-## P2C04S17 · INT. HASTINAPURA — THE GHOṢAYĀTRĀ PLAN · ⏱ 1:15
+## P2C04S17 · EXT. DVAITAVANA → KĀMYAKA — AUTUMN · ⏱ 0:21
+- **LOC:** LOC_DVAITAVANA (rains; autumn night), LOC_KAMYAKA (day)
+- **CAST:** YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D, DHM_A, X_RISHI, X_BRAHMIN, KRS_B, STB_A, CR_HORSE_SAINYA_SUGRIVA
+- **CE:** 3.179.1–3.180.15 (black clouds day and night 3.179.2; nobody can tell level ground from river 3.179.5; cool nights with planets, stars and moon 3.179.12; the full Sarasvatī 3.179.15; the Kārttika night 3.179.16; to Kāmyaka as the dark half begins 3.179.18; "even as he was speaking" 3.180.6; like Maghavan with Paulomī 3.180.7; bows, embraces "again and again" 3.180.8–10; the two women 3.180.11; "How is Subhadrā, and Abhimanyu?" 3.180.14)
+- **HOOK:** Brāhmaṇa ka vaakya poora nahi hota, aur rath aa jaata hai.
+- **MUSIC:** MUS_P2C04_P
+- **SFX:** SFX_AMB_RAIN_FOREST, SFX_CHARIOT_ROLL
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | T2V | — | top shot: rain on brown water with no edge; a soaked deer on the last dry hump; frogs | (3.179.1–9) | — | SFX_AMB_RAIN_FOREST |
+| 02 | 3 | T2V | YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D | [BRIDGE] the same frame, no cut: the last drops stop, the water clears and is full of stars; white water-lilies; six people on the bank; caption "शरद · कार्तिक की पूर्णिमा" | (3.179.10–17) | — | one swan; then nothing |
+| 03 | 2 | T2V | YUD_E, DHM_A, X_RISHI | first dark night after the full moon: a file of torches goes away through tall white grass | (3.179.18) | — | — |
+| 04 | 3 | F2V | X_BRAHMIN, ARJ_E, CR_HORSE_SAINYA_SUGRIVA | a brāhmaṇa talks to Arjuna with one finger raised; over his shoulder, between the trees, something golden with a grey horse and a bay is already coming | (3.180.1–7) | — | SFX_CHARIOT_ROLL |
+| 05 | 3 | ING | KRS_B, YUD_E, BHM_E, NAK_E, SAH_E, DHM_A | Kṛṣṇa is down before the wheels stop: his head at Yudhiṣṭhira's feet, at Bhīma's; the twins at his | (3.180.8–9) | — | — |
+| 06 | 2 | ING | STB_A, DRP_D | silk and bark: Satyabhāmā runs the last steps and holds Draupadī | (3.180.11) | — | anklets |
+| 07 | 3 | ING | ARJ_E, KRS_B | they have embraced, and they embrace again; Arjuna talks with both hands, five years of forest in one breath | (3.180.10, 13–14) | — | — |
+| 08 | 2 | F2V | ARJ_E | he stops, and asks what he wanted to ask first | (3.180.14–15) | L01 | — |
+
+**DIALOGUE**
+- L01 · ARJ_E · VOX_07 · [lightly, too lightly] सुभद्रा कैसी हैं, और अभिमन्यु? {CE 3.180.14d}
+
+---
+
+## P2C04S18 · EXT. KĀMYAKA — "WHO BUT YOU?" · ⏱ 0:29
+- **LOC:** LOC_KAMYAKA (day)
+- **CAST:** KRS_B, YUD_E, DRP_D, ARJ_E, BHM_E, DHM_A
+- **CE:** 3.180.16–30 (dharma above the winning of a kingdom 3.180.16; "by nature you are Dharmarāja" 3.180.18; "who but you could have borne it?" 3.180.20; the children 3.180.23; not at home with Drupada or the uncles 3.180.24; Subhadrā as Draupadī or Kuntī would 3.180.26; Raukmiṇeya their teacher 3.180.27; "young Abhimanyu teaches them constantly" 3.180.28. NOT CE: *0891, *0892 "how fortunate that you are united with Dhanaṃjaya")
+- **HOOK:** Yudhiṣṭhira ki tareef, aur jis par beeti woh saamne baithi hai.
+- **MUSIC:** — (birds only)
+- **SFX:** —
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 6×2 | F2V | KRS_B, YUD_E, DRP_D | MCU on Kṛṣṇa beside the king; second half: the focus goes past the king's lowered eyes to Draupadī, who looks at no one [BRIDGE] | (3.180.16–22) | L01 | birds |
+| 02 | 7×2 | F2V | KRS_B, DRP_D | he turns to her and his voice changes; second half stays on her: she looks at her own hands and forgets to breathe | (3.180.23–30) | L02 | — |
+| 03 | 3 | F2V | ARJ_E | at the name of his son he smiles, looks down, and goes on smiling [BRIDGE] | (3.180.28–29) | — | — |
+
+**DIALOGUE**
+- L01 · KRS_B · VOX_13 · [level; only the last words are for him alone] जब कुरुजांगल की भीड़ ने सभा में कृष्णा को बेबस देखा, तब धर्म और आचार से गिरी वह बात आपके सिवा कौन सह पाता, पांडव? {CE 3.180.20}
+- L02 · KRS_B · VOX_13 · [warm, unhurried, giving her one thing at a time] कृष्णा, तुम्हारे बच्चे सत्यव्रती हैं, सुशील हैं, धनुर्वेद में रमे हुए।… जैसा तुम उनसे बरततीं, या आर्या कुंती, सुभद्रा सदा वैसा ही करती है।… और कुमार अभिमन्यु उन्हें सदा सिखाता है। {CE 3.180.23cd, 26, 28d}
+
+---
+
+## P2C04S19 · EXT. KĀMYAKA — "THEY ARE YOURS" · ⏱ 0:32
+- **LOC:** LOC_KAMYAKA (day; noon)
+- **CAST:** KRS_B, YUD_E, BHM_E, DRP_D, ARJ_E, NAK_E, SAH_E, MRK_A, NRD_A
+- **CE:** 3.180.31–49 (Dāśārhas, Kukuras, Andhakas at his command 3.180.31; the plough-bearer's army 3.180.32; the road of Saubha 3.180.33; "stay with the agreement you made in the hall… let Nāgapura wait for you" 3.180.34; palms joined 3.180.36; "all twelve years… the sons of Pāṇḍu are yours" 3.180.37–38; an old seer of many thousand years 3.180.40; old tales of kings, women, seers 3.180.43; Nārada smiling 3.180.47; like the noon sun 3.180.49. NOT CE: *0893, *0894; *0895 he looks twenty-five)
+- **HOOK:** Ek haan, aur vanvaas aaj khatm. Woh haath jod lete hain.
+- **MUSIC:** — (silence)
+- **SFX:** —
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 8×2 | F2V | KRS_B, BHM_E, DRP_D | level, almost gentle: he offers a war as one offers water; second half: Bhīma's fist closes on his knee, Draupadī's head comes up | (3.180.31–35) | L01 | — |
+| 02 | 3 | ING | YUD_E, ARJ_E, NAK_E, SAH_E | everyone has turned to one man; a leaf falls [BRIDGE] | (3.180.36) | — | complete silence |
+| 03 | 5×2 | F2V | YUD_E, KRS_B, BHM_E | he looks at Kṛṣṇa, and the palms come together; second half: behind him, out of focus, the fist opens | (3.180.36–38) | L02 | — |
+| 04 | 3 | ING | MRK_A, KRS_B, YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, NRD_A | noon, no shadows: an ancient man sits in a ring of people; Kṛṣṇa asks with joined palms; Nārada, smiling, opens one hand: begin | (3.180.39–49) | — | the forest goes quiet |
+
+**DIALOGUE**
+- L01 · KRS_B · VOX_13 · [almost gentle; a war offered like water] दाशार्ह, कुकुर और अंधक योद्धा आपके आदेश पर हैं।… सुयोधन को सौभ और सौभ-पति के रास्ते भेज दिया जाए, पांडव।… चाहें तो सभा में की प्रतिज्ञा पर ही टिके रहिए;… हस्तिनापुर आपकी राह देखे। {CE 3.180.31bc, 33abd, 34abd}
+- L02 · YUD_E · VOX_05 · [slow, very sure; the last word is the whole answer] …केशव, पांडवों की गति आप ही हैं।… प्रतिज्ञा के अनुसार बारहों बरस निर्जन में बीत गए। अज्ञातवास विधिवत पूरा करके, केशव, पांडव आपके ही हैं। {CE 3.180.37ab, 38}
+
+---
+
+## P2C04S20 · EXT. THE ONE OCEAN — THE CHILD ON THE BANYAN · ⏱ 0:25
+- **LOC:** LOC_EKARNAVA (Mārkaṇḍeya tells it)
+- **CAST:** MRK_A, NRB_A
+- **CE:** 3.186.77–129 (one ocean 3.186.77; tired, no refuge 3.186.80; the banyan 3.186.81; the couch on its branch 3.186.82; face like the full moon 3.186.83; blue as the flax flower, the Śrīvatsa 3.186.86; "enter my body and stay" 3.186.89; the mouth 3.186.91; the whole earth 3.186.92–108; over a hundred years 3.186.110; out with the speed of wind 3.186.113; in yellow, as if laughing 3.186.116; the copper-red soles 3.186.119); 3.187.1–48 ("whenever there is a waning of dharma" 3.187.26). NOT CE: a banyan leaf; a toe in the mouth
+- **HOOK:** Baalak ka muh khulta hai, aur woh bolne ke liye nahi khulta.
+- **MUSIC:** MUS_P2C04_Q
+- **SFX:** SFX_AMB_SEA (without a shore: no breaking waves)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 8 | T2V | MRK_A | match cut on his white hair: from very high, water to every horizon, no sun; one white head, one old arm, swimming | (3.186.77–80) | L01 | SFX_AMB_SEA |
+| 02 | 4 | F2V | NRB_A, MRK_A | STY_DIVINE: a tree as big as a country stands in the water; on one wide branch a couch; the child sits on it, dry, awake; his lips do not move | (3.186.81–89) | L02 | every sound stops |
+| 03 | 5 | ING | NRB_A, MRK_A | the mouth opens; wind; then we are flying over rivers, white towns, a golden mountain, a sea with its own moon; far below an old man runs and does not get any nearer to the end | (3.186.90–112) | — | wind, then a whole world, faint |
+| 04 | 8 | F2V | NRB_A, MRK_A | the same branch; two copper-red soles on a wet white head; tilt up yellow silk to the half smile, and stay there | (3.186.113–129; 3.187.1–48) | L03 | — |
+
+**DIALOGUE**
+- L01 · MRK_A (V.O.) · VOX_U55 · [old, far away, without fear now] उस भयानक एक ही समुद्र में, जब चर-अचर सब नष्ट हो चुके थे… मैं अकेला भटकता था। {CE 3.186.77ab, 78d}
+- L02 · NRB_A (V.O.) · VOX_13 · [very quiet, close to the ear; the lips do not move] मुनिश्रेष्ठ, मेरे शरीर के भीतर आकर रहो। {CE 3.186.89abc}
+- L03 · NRB_A (V.O.) · VOX_13 · [the same quiet voice, a smile in it] जब-जब धर्म की ग्लानि होती है, साधुश्रेष्ठ, और अधर्म बढ़ता है, तब-तब मैं स्वयं को रचता हूँ। {CE 3.187.26}
+
+---
+
+## P2C04S21 · EXT. KĀMYAKA — "THIS JANĀRDANA" · ⏱ 0:12
+- **LOC:** LOC_KAMYAKA (day)
+- **CAST:** MRK_A, KRS_B, YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D
+- **CE:** 3.187.49–3.188.2 ("that god is this kinsman of yours, Janārdana" 3.187.50; memory does not leave him 3.187.51; "seeing him this memory came back to me" 3.187.54; "go to him for refuge" 3.187.55; they bow 3.188.1; he comforts them with very sweet words 3.188.2)
+- **HOOK:** Kahaani ka baalak saamne zameen par baitha hai.
+- **MUSIC:** MUS_P2C04_Q (it becomes THM_KRISHNA)
+- **SFX:** —
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 5×2 | F2V | MRK_A, KRS_B | the old eyes open and do not look at the king; second half: slow turn along the ring of faces to a man in yellow on the ground, with a half smile we have just seen | (3.187.49–55) | L01 | — |
+| 02 | 2 | ING | YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D, KRS_B | heads go down; Kṛṣṇa's hand is already on Arjuna's shoulder, raising him [BRIDGE] | (3.188.1–2) | — | birds come back |
+
+**DIALOGUE**
+- L01 · MRK_A · VOX_U55 · [to the king, looking past him] पहले जिस कमल-नयन देव को मैंने देखा था, वही ये तुम्हारे संबंधी जनार्दन हैं।… इन्हीं की शरण जाओ, कौरवश्रेष्ठो। {CE 3.187.50, 55cd}
+
+---
+
+## P2C04S22 · INT. A HUT, KĀMYAKA — THE CHARM · ⏱ 0:33
+- **LOC:** LOC_KAMYAKA (inside a bark hut, day)
+- **CAST:** STB_A, DRP_D, KRS_B
+- **CE:** 3.222.1–3.223.12 (laughing, they go in together 3.222.1; in private 3.222.3; "never angry with you?" 3.222.4; vow, tapas, mantra, root 3.222.6; "so that Kṛṣṇa may always be under my sway" 3.222.7; "the conduct of bad women" 3.222.9; the snake in the house 3.222.11; eight thousand brāhmaṇas at gold plates 3.222.40; a hundred thousand servants, each name known 3.222.44–46; income and expense 3.222.51; the treasury like the sea 3.222.54; first awake, last asleep 3.222.56; "forgive me" 3.222.59; rise when you hear his voice 3.223.6)
+- **HOOK:** Ek saamrajya ka hisaab rakhne waali, tooti chataai par baithi hai.
+- **MUSIC:** MUS_P2C04_R
+- **SFX:** —
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 2 | ING | STB_A, DRP_D | two women come through a low door bent double with laughing and fall down on a mat | (3.222.1–2) | — | laughter |
+| 02 | 6 | F2V | STB_A, DRP_D | very close, one eye on the door: she counts the possible charms on her ringed fingers | (3.222.3–7) | L01 | — |
+| 03 | 6×2 | F2V | DRP_D, STB_A | Draupadī stops laughing with her mouth and not with her eyes; second half on Satyabhāmā, whose hand goes slowly behind her back | (3.222.8–16) | L02 | — |
+| 04 | 5×2 | F2V | DRP_D, STB_A | she says it without pride, as one reads out an account, and straightens one broken straw of the mat; second half: closer, tired, amused | (3.222.17–57) | L03 | — |
+| 05 | 3 | F2V | STB_A, DRP_D, KRS_B | Satyabhāmā, open-mouthed, joins her palms: forgive me; both are laughing again; through the door, far off, Kṛṣṇa turns his head as if he had heard [BRIDGE] | (3.222.58–3.223.12) | — | laughter |
+
+**DIALOGUE**
+- L01 · STB_A · VOX_U78 · [whispering, half joking, half not] व्रत, तप, मंत्र, जड़ी… मुझे बताओ, पांचाली… जिससे कृष्ण सदा मेरे वश में रहें। {CE 3.222.6, 7}
+- L02 · DRP_D · VOX_12 · [dry; her eyes are laughing] सत्या, तुम मुझसे बुरी स्त्रियों का आचरण पूछ रही हो।… स्त्री को मंत्र-जड़ी में लगी जानते ही पति उससे घर में घुसे साँप की तरह डरने लगता है। {CE 3.222.9ab, 11}
+- L03 · DRP_D · VOX_12 · [plainly, like a day's account; then softer] राजा की सारी आय और व्यय मैं अकेली जानती थी।… सबसे पहले जागती हूँ, सबसे बाद में सोती हूँ: सत्या, यही मेरा वशीकरण है। {CE 3.222.51, 56}
+
+---
+
+## P2C04S23 · EXT. KĀMYAKA — FIVE NAMES · ⏱ 0:28
+- **LOC:** LOC_KAMYAKA (late day)
+- **CAST:** STB_A, DRP_D, KRS_B, YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, CR_HORSE_SAINYA_SUGRIVA
+- **CE:** 3.224.1–17 (he calls Satyā to the chariot 3.224.2; "no longing, no pain, no sleepless nights" 3.224.4; the Kuru women who laughed 3.224.8; "all set out for Yama's house" 3.224.9; the five sons 3.224.10; well, brave, trained 3.224.11; the father-in-law feeds and clothes them 3.224.14; she walks round Kṛṣṇā 3.224.16; he smiles, consoles her, turns them back 3.224.17. NOT CE: *1097, *1098)
+- **HOOK:** Paanch naam, bina aawaaz ke dohraaye hue.
+- **MUSIC:** MUS_P2C04_R (five single notes)
+- **SFX:** SFX_CHARIOT_ROLL
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 7×2 | F2V | STB_A, DRP_D, KRS_B | the chariot waits behind them, out of focus; she has embraced Draupadī and speaks into her loose hair; there is no laughter left in the voice | (3.224.1–9) | L01 | a horse blows |
+| 02 | 5×2 | F2V | DRP_D, STB_A | CU on Draupadī over a silk shoulder: at each name her lips say it after her, without sound [BRIDGE] | (3.224.10–15) | L02 | — |
+| 03 | 4 | ING | KRS_B, STB_A, DRP_D, YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, CR_HORSE_SAINYA_SUGRIVA | Kṛṣṇa smiles, says something to her that we do not hear, and is gone; the dust comes down; she is still looking at the five fingers of one hand | (3.224.16–17) | — | SFX_CHARIOT_ROLL (away) |
+
+**DIALOGUE**
+- L01 · STB_A · VOX_U78 · [low, no laughter left] दर्प में चूर जो कुरु-स्त्रियाँ तुम्हें वन जाते देख हँसी थीं, उनके मनोरथ टूटते तुम जल्दी देखोगी। तुम्हारे दुख में जिन्होंने बुरा किया, उन सबको यम के घर निकला हुआ जानो, कृष्णा। {CE 3.224.8, 9}
+- L02 · STB_A · VOX_U78 · [one name at a time] प्रतिविंध्य, सुतसोम, अर्जुन का श्रुतकर्मा, नकुल का शतानीक, सहदेव का श्रुतसेन: तुम्हारे सब पुत्र कुशल हैं, वीर हैं, अस्त्र सीख चुके हैं। {CE 3.224.10, 11ab}
+
+## P2C04S24 · INT. HASTINAPURA — THE GHOṢAYĀTRĀ PLAN · ⏱ 1:15
 - **LOC:** LOC_HASTINAPURA_CHAMBERS (day)
 - **CAST:** KRN_C, SHK_B, DUR_D, DHR_C
 - **CE:** 3.226–3.228
@@ -396,7 +542,7 @@
 
 ---
 
-## P2C04S18 · EXT. DVAITAVANA LAKE — THE GANDHARVAS · ⏱ 2:30
+## P2C04S25 · EXT. DVAITAVANA LAKE — THE GANDHARVAS · ⏱ 2:30
 - **LOC:** LOC_DVAITAVANA (battle)
 - **CAST:** CTS_B, DUR_D, KRN_C, DUH_B, X_GANDHARVA_WARRIOR, X_SOLDIER_KURU, X_MAID
 - **CE:** 3.229–3.231 (Karṇa escapes on Vikarṇa's chariot 3.230.31)
@@ -415,7 +561,7 @@
 
 ---
 
-## P2C04S19 · EXT. PĀṆḌAVA HUTS — "BAAHARI HAATH" · ⏱ 2:00
+## P2C04S26 · EXT. PĀṆḌAVA HUTS — "BAAHARI HAATH" · ⏱ 2:00
 - **LOC:** LOC_DVAITAVANA (day)
 - **CAST:** BHM_E, YUD_E, ARJ_F, NAK_E, SAH_E, X_SOLDIER_KURU
 - **CE:** 3.231–3.233 (Yudhiṣṭhira 3.232.1–11; NOT CE: "vayaṁ pañcottaraṁ śatam" *1119/*1122)
@@ -439,7 +585,7 @@
 
 ---
 
-## P2C04S20 · EXT. DVAITAVANA — ARJUNA VS CITRASENA — "GURU!" · ⏱ 1:30
+## P2C04S27 · EXT. DVAITAVANA — ARJUNA VS CITRASENA — "GURU!" · ⏱ 1:30
 - **LOC:** LOC_DVAITAVANA (battle)
 - **CAST:** ARJ_F, CTS_B, DUR_D, YUD_E, X_GANDHARVA_WARRIOR
 - **CE:** 3.234–3.235
@@ -460,7 +606,7 @@
 
 ---
 
-## P2C04S21 · EXT. ROADSIDE CAMP — NIGHT — THE FAST · ⏱ 2:15
+## P2C04S28 · EXT. ROADSIDE CAMP — NIGHT — THE FAST · ⏱ 2:15
 - **LOC:** LOC_ROADSIDE_CAMP (night), LOC_UNDERWORLD (trance)
 - **CAST:** DUR_D, KRN_C, SHK_B, DUH_B, X_DANAVA
 - **CE:** 3.236–3.240 (fast 3.238; Dānavas 3.239–3.240; Karṇa's oath 3.240.38)
@@ -483,7 +629,7 @@
 
 ---
 
-## P2C04S22 · EXT. HASTINAPURA — THE VAIṢṆAVA SACRIFICE · ⏱ 0:50
+## P2C04S29 · EXT. HASTINAPURA — THE VAIṢṆAVA SACRIFICE · ⏱ 0:50
 - **LOC:** LOC_HASTINAPURA_CITY (festival)
 - **CAST:** DUR_D, X_BRAHMIN
 - **CE:** 3.241–3.243
@@ -499,7 +645,7 @@
 
 ---
 
-## P2C04S23 · EXT. KĀMYAKA HERMITAGE — JAYADRATHA · ⏱ 2:45
+## P2C04S30 · EXT. KĀMYAKA HERMITAGE — JAYADRATHA · ⏱ 2:45
 - **LOC:** LOC_KAMYAKA (day)
 - **CAST:** JYD_A, DRP_D, DHM_A, X_SOLDIER_KURU
 - **CE:** 3.248–3.252
@@ -523,7 +669,7 @@
 
 ---
 
-## P2C04S24 · EXT. FOREST — THE CHASE — "VOH DHARMARAJ HAIN…" · ⏱ 2:15
+## P2C04S31 · EXT. FOREST — THE CHASE — "VOH DHARMARAJ HAIN…" · ⏱ 2:15
 - **LOC:** LOC_KAMYAKA (hunting day)
 - **CAST:** YUD_E, BHM_E, ARJ_F, NAK_E, SAH_E, JYD_A, DRP_D, X_SOLDIER_KURU
 - **CE:** 3.253–3.255 (Draupadī names each Pāṇḍava to her captor 3.254)
@@ -544,7 +690,7 @@
 
 ---
 
-## P2C04S25 · EXT. FOREST — FIVE TUFTS · ⏱ 1:45
+## P2C04S32 · EXT. FOREST — FIVE TUFTS · ⏱ 1:45
 - **LOC:** LOC_KAMYAKA (day)
 - **CAST:** BHM_E, JYD_A, YUD_E, DRP_D, ARJ_F
 - **CE:** 3.255–3.256.21 (five tufts 3.256.9; "say you are a slave" 3.256.11; release 3.256.16–21)
@@ -564,7 +710,7 @@
 
 ---
 
-## P2C04S26 · EXT. HIMĀLAYA — ŚIVA'S BOON (CHAPTER HOOK) · ⏱ 1:30
+## P2C04S33 · EXT. HIMĀLAYA — ŚIVA'S BOON (CHAPTER HOOK) · ⏱ 1:30
 - **LOC:** LOC_HIMALAYA (snow)
 - **CAST:** JYD_C, SHV_B
 - **CE:** 3.256.25–29 (no "one day" in CE here — the boon is to hold back the Pāṇḍavas, except Arjuna, who is protected by Kṛṣṇa)
@@ -587,4 +733,5 @@
 ### P2C04 — NOT-CE guardrails
 * **Arjuna ka lautna (S01–S09):** narrator ki "paanch baras aur pandrah astra" ki list nahi (*0832); woh apne tan se gehne utaar kar Draupadī ko nahi dete (*0833). Hunter ke sir par Arjuna ke chadhaye phool nahi (*0839). Hiraṇyapura mein Arjuna Mātali se "yeh marte kyun nahi" nahi poochhte (*0856). Nivātakavacon ka nagar **paani ke andar nahi** (3.166.6–7). Kisi mare hue ka paas se shot nahi; auratein sirf door se, peeth se.
 * **Ajgar (S10–S16):** Bhīma ped ukhaad kar garajte nahi (App. I.18). Gufa sookhe kaanton ke registaan mein nahi (*0881): van thanda aur phoolon waala hai (3.175.7–10). "Tum bhi kal mera bhojan banoge" wali dhamki nahi (*0882). Paalki ki baat Bhīma se nahi (*0875), sirf Yudhiṣṭhira se (3.178.36). Bhāiyon ka gale milna aur Nahuṣa ki stuti nahi (App. I.20). Shlok 3.177.20–21 mein "janm se" shabd nahi. Nigalne, haddi tootne ya khoon ka koi shot nahi.
+* **Kṛṣṇa, Satyabhāmā, Mārkaṇḍeya (S17–S23):** baalak bargad ke **patte** par nahi, daal par rakhe palang par baitha hai (3.186.82–83, 114); paanv ka angootha muh mein nahi. Mārkaṇḍeya boodhe hain (3.180.40), pachchees saal ke nahi (*0895). "How fortunate that you are united with Dhanaṃjaya" nahi (*0892). Satyabhāmā jhagdaalu nahi; Syamantaka maṇi, Pārijāta yahan nahi. Durvāsas aur chaawal ka daana nahi (App. I.25).
 * "Bahar walon ke liye hum ek sau paanch hain" (*1119/*1122) — CE ka sthaan-path: "jāti-dharm nasht nahi hota… bahari ka apmaan sajjan sahan nahi karte" (3.232.2–3) · Karṇa ka vistṛt digvijaya (App. I.24) — nahi · Śiva ke vardaan mein "ek din" CE 3.256 mein nahi.

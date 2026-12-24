@@ -270,6 +270,7 @@ Kṛṣṇa has no peacock feather and no flute in the CE of these books. His th
 | SUB_C | 1.213.14 – 1.213.21 | 36 | ~19 | flowers | red silk tied like a cowherd girl's (1.213.17) | crown | |
 | SUB_D | 3.13.1 – 3.23.51 | 41 | ~24 | | royal travelling silk | bark cloth: she does not go into exile | |
 | SUB_B | 4.67.1 – 14 | 54 to 57 | 37–40 | grey first hairs | wedding silk at 4.67; white mourning cotton after 7.50 | | |
+| STB_A | 3.180.6 – 3.224.17 | 52 | ~42 | coiled black braid, pearls | sea-green wild silk, gold border, conch bangles [DESIGN] | crown; bark cloth | A queen on a visit to friends in huts. She is seen again in Kṛṣṇa's inner room (5.58.4) and at the end (16.4.23; 16.8.72): a new look there |
 | ABH_B | 3.13.1 – 3.23.51 | 41 | ~3 | | a very small boy in royal silk | a bow | Three years old |
 | ABH_A | 5.150 – 11 ; 15 ; 18 | 55 | ~17 | first down on the lip | bronze-scaled armour, bow, gold earrings | grey-beard maturity | The CE calls him a child in the war (6.80.42; 7.170.31). It gives no number of years |
 | ABH_C | 4.67.1 – 5.149 | 54 | ~16 | no beard | white silk, garland, gold earrings | armour | The wedding |
@@ -399,6 +400,7 @@ These people have one look, or two far apart. The window is what matters.
 | VRP_A | 3.155.17 – 3.155.25 ; 3.174.6 – 3.174.8 | — | 70 | He keeps their good clothes and ornaments (3.155.22) until they come back |
 | ARS_A | 3.155.89 – 3.160.2 ; 3.173.22 | — | ageless | |
 | MNM_A | 3.157.52 – 3.157.68 ; 3.158.51 – 3.158.54 | — | ageless | The second window is Kubera's flashback |
+| NRB_A | 3.186.82 – 3.187.48 | — | ageless | The child of the one ocean. Kṛṣṇa's half smile and Kṛṣṇa's voice [DESIGN]; the lips stay closed when he speaks |
 | AGT_A | 3.158.52 – 3.158.57 | — | ageless | Only as Kubera tells it; his own tales (3.94–3.103) are series S19 |
 | NAH_A | 3.178.33 – 3.178.45 ; 5 | — | ageless | King of heaven on the litter; the ornaments fall (3.178.38); freed, the same face with no ornament. His full story is Udyoga 5.11–5.17 |
 | JYD_A | 3.248 – 3.256.9 | 52 | ~50 |  |

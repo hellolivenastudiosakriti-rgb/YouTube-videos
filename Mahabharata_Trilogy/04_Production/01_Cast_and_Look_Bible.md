@@ -139,6 +139,8 @@
 | CH_VRSHAPARVAN | वृषपर्वा (राजर्षि) | T3 | the royal seer of the Himavat (3.155.18), about seventy: a king's straight back in bark cloth, white beard, a father's hands (3.155.19, 23) [face: DESIGN]. Not the asura Vṛṣaparvan of 1.75 | — | 3.155.17–25; 3.174.6–8 | — |
 | CH_ARSHTISHENA | आर्ष्टिषेण (राजर्षि) | T3 | the royal seer below Kubera's peak: thin from fierce tapas, a body that is only a net of veins (3.155.90), eyes that see what is far (3.156.4), a dry half smile [DESIGN] | — | 3.155.89–3.156.31; 3.160.1; 3.173.22 | VOX_U76 |
 | CH_MANIMAT | मणिमान | T3 | Kubera's friend, lord of his rākṣasas (3.157.52; 3.158.54): a broad chest, great arms, handsome and vain, almost always a small smile (3.157.53) [face: DESIGN] | — | 3.157.52–68; 3.158.54 | VOX_U77 |
+| CH_SATYABHAMA | सत्यभामा | T3 | Kṛṣṇa's beloved queen (3.180.11; 3.222.3), daughter of Satrājit (*sātrājitī*), slender-waisted (3.222.3): a handsome dark woman with a wide laughing mouth and quick, bright eyes [face: DESIGN] | jealous scowl | 3.180.7, 11; 3.222–3.224; 4.8.17; 5.58.4 | VOX_U78 |
+| CH_NARAYANA_CHILD | बरगद पर बालक (नारायण) | T3 | a small boy: a face like the full moon, eyes wide as open lotuses (3.186.83), skin the blue of the flax flower, the Śrīvatsa curl on the chest (3.186.86), copper-red soles (3.186.119); the same faint half-smile as CH_KRISHNA [DESIGN] | banyan leaf under him, toe in the mouth, peacock feather, flute, halo, glowing aura | 3.186.82–129; 3.187.1–48 | VOX_13 |
 | CH_AGASTYA | अगस्त्य | T3 | the best of seers (3.158.52): small, very upright, dark and lean, a short grey beard, a gaze like fire when he is angry (3.158.55) [face: DESIGN] | — | 3.158.52–57; tales of 3.94–3.103 and 3.176–3.178 | — |
 | CH_NAHUSHA | नहुष | T3 | the ancestor of the Kurus, son of Āyu, fifth from Soma (3.177.6): a radiant old king, proud on his litter, humble when freed [DESIGN: face] | — | 3.175–178 | VOX_50 |
 | CH_JAYADRATHA | जयद्रथ | T2 | handsome vain king of Sindhu, oiled curls, weak chin hidden in a beard | — | 3.248–256; silver boar banner 7.80.20 | VOX_61 |
@@ -200,7 +202,7 @@
 | BHS_V | CH_BHISHMA | Virāṭa's plain | appears 85–90 | P2 | full | P2C06 | white beard, golden helmet, golden armour over white cloth, a great bow; a white umbrella over his chariot, a blue banner with five stars (4.50.17–20) |
 | BHS_E | CH_BHISHMA | Śaraśayyā | appears 85–90 | P3 | full | P3C03, P3C09 | lying held off the ground on hundreds of arrows through back and limbs, armour removed, white lower cloth stained with old blood and dust, white beard on the chest, head resting on three arrows driven into the earth, serene eyes |
 | KRS_A | CH_KRISHNA | Yuvā (Svayaṁvara → Rājasūya) | 20–39 | P1 | full | P1C05–P1C06 | clean-shaven, black curls tied with a narrow yellow cloth band, yellow silk lower garment and yellow upper cloth, simple gold earrings, a garland of wildflowers |
-| KRS_B | CH_KRISHNA | Mādhava (forest visits, envoy) | 39–55 | P2,P3 | full | P2C01, P2C03, P2C07–P2C08, P3C07–P3C10 | thin moustache, close beard shadow, black curls with one gold pin, royal yellow silk with a dark-blue border, gold armlets, a single pearl string |
+| KRS_B | CH_KRISHNA | Mādhava (forest visits, envoy) | 39–55 | P2,P3 | full | P2C01, P2C03–P2C04, P2C07–P2C08, P3C07–P3C10 | thin moustache, close beard shadow, black curls with one gold pin, royal yellow silk with a dark-blue border, gold armlets, a single pearl string |
 | KRS_C | CH_KRISHNA | Pārthasārathi (charioteer) | ~53 | P2,P3 | full | P2C08, P3C01–P3C07 | black curls tied back, dust on cheekbones, yellow silk girded tight for driving, light leather-and-bronze cuirass, leather wrist guards, white leather reins, braided whip; Pāñcajanya (white seashell conch) at the belt |
 | KRS_D | CH_KRISHNA | Elder Vāsudeva (Mausala) | ~89 | P3 | full | P3C10 | lean and still upright, white hair and short white beard, skin still sapphire-dark, faded yellow silk, simple gold earrings, serene tired eyes |
 | KRS_E | CH_KRISHNA | Snātaka (in Girivraja) | ~38 | P1 | full | P1C06 | clean-shaven, garments of bright colours, a garland, polished earrings, arms bright with sandal and aguru, no weapon (2.19.21, 24, 26) [DESIGN beyond that] |
@@ -350,7 +352,7 @@
 | DRO_E | CH_DRONA | Raṅgabhūmi (the arena) | ~48 | P1 | full | P1C03–P1C04 | white hair and white beard, white garments, white sacred thread, white garlands, white sandal paste (1.124.17); dark skin [the skin is DESIGN] |
 | VYA_A | CH_VYASA | Niyoga | appears 40 | P1 | full | P1C02 | matted tawny hair piled high, rough tawny beard, bark-cloth lower garment, dark skin (kṛṣṇa, 1.99.14; 1.100.5) |
 | VYA_B | CH_VYASA | Maharṣi | appears ageless | P1,P2,P3 | full | P1C01–P1C03, P1C05–P1C06, P2C01–P2C03, P3C01, P3C07–P3C10 | tawny matted locks streaked with white, long tawny-white beard, bark cloth and black deerskin, wooden water-pot, barefoot |
-| MRK_A | CH_MARKANDEYA | — | ancient | P2 | full | P2C01 | a very old ṛṣi of great splendour (3.26.4; 3.180.40); white matted hair and beard, bark cloth, a staff [DESIGN] |
+| MRK_A | CH_MARKANDEYA | — | ancient | P2 | full | P2C01, P2C04 | a very old ṛṣi of great splendour (3.26.4; 3.180.40); white matted hair and beard, bark cloth, a staff [DESIGN] |
 | SNJ_A | CH_SANJAYA | Sūta (court) | 51–64 | P1,P2 | full | P1C07, P2C01, P2C03, P2C07 | white cotton, upper cloth, no weapon |
 | SNJ_B | CH_SANJAYA | Divya-dṛṣṭi narrator | 65–83 | P3 | full | P3C01, P3C03, P3C07–P3C10 | same garments, battlefield dust on face and shoulders, eyes that have seen too much |
 | JAN_A | CH_JANAMEJAYA | Dīkṣita | ~25 | P1,P3 | full | P1C01, P3C10 | black antelope-skin upper wrap, plain white lower cloth, sacred thread, ash on the forehead |
@@ -505,6 +507,8 @@
 | VRP_A | CH_VRSHAPARVAN | — | ~70 | P2 | single | P2C03 | bark cloth, white beard, a rosary; a bundle of silk and gold laid in his hands |
 | ARS_A | CH_ARSHTISHENA | — | ageless | P2 | single | P2C03–P2C04 | a strip of bark cloth on a body that is all veins (3.155.90), white hair in one thin knot, a deerskin to sit on [DESIGN] |
 | MNM_A | CH_MANIMAT | — | ageless | P2 | single | P2C03 | huge; painted leather and jewels at the neck, heavy gold ear-rings, long oiled hair [DESIGN: dress] |
+| STB_A | CH_SATYABHAMA | Rānī, on a visit | ~42 | P2 | single | P2C04 | sea-green wild silk with a gold border, conch-shell and gold bangles, a rope of small pearls wound in a coiled black braid, rings on the fingers, no crown [DESIGN] |
+| NRB_A | CH_NARAYANA_CHILD | On the banyan | ageless | P2 | single | P2C04 | a small blue-skinned boy sitting on a couch with heavenly covers, one length of yellow silk (3.186.116), black curls, bare feet; quite dry in a world of water |
 | AGT_A | CH_AGASTYA | At tapas by the Yamunā | ageless | P2 | single | P2C03 | both arms raised, face to the sun, like a fed fire (3.158.53); bark cloth, matted hair in a high knot [DESIGN] |
 | NAH_A | CH_NAHUSHA | King of heaven; freed | ageless | P2 | single | P2C04 | a radiant king in white heavenly dress and heavy gold ornaments (they fall from him, 3.178.38), silver hair, a proud lifted chin [DESIGN: face and dress]; as a freed king the same face without a single ornament |
 | JYD_A | CH_JAYADRATHA | Sindhu-rāja | ~50 | P2 | full | P2C04 | royal Sindhu silks, oiled curls, gold armlets |
@@ -641,7 +645,7 @@
 | CRE | Being | PARTS | DNA |
 |---|---|---|---|
 | CR_HORSE_WHITE_ARJUNA | Arjuna's white gandharva horses | P1,P2,P3 | four silver-white horses with golden garlands, like white clouds, swift |
-| CR_HORSE_SAINYA_SUGRIVA | Kṛṣṇa's horses | P1,P3 | Kṛṣṇa's four chariot horses: in front Sainya, dappled grey, and Sugrīva, pale bay; behind them Meghapuṣpa and Balāhaka, both dark grey; gold harness [all four and their places: 10.13.2; Sainya and Sugrīva alone are named in 2.2.13 and 3.23.45; the same four in every part; the colours are DESIGN] |
+| CR_HORSE_SAINYA_SUGRIVA | Kṛṣṇa's horses | P1,P2,P3 | Kṛṣṇa's four chariot horses: in front Sainya, dappled grey, and Sugrīva, pale bay; behind them Meghapuṣpa and Balāhaka, both dark grey; gold harness [all four and their places: 10.13.2; Sainya and Sugrīva alone are named in 2.2.13 and 3.23.45; the same four in every part; the colours are DESIGN] |
 | CR_HORSE_WAR | Generic war horses | P1,P2,P3 | Iron-Age war horses, lean, leather tack |
 | CR_ELEPHANT_WAR | War elephants | P1,P2,P3 | Indian elephants with rope-and-leather howdahs, bells |
 | CR_SUPRATIKA | Bhagadatta's elephant | P3 | colossal old bull elephant, painted tusks, chain armour |

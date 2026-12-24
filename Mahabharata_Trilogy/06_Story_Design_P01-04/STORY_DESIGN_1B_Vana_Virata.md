@@ -537,6 +537,15 @@ How to read a note:
 - **HOOK@71:** Kṛṣṇa: "keep your vow, and the Dāśārha army will wait for you at Nāgapura" (3.180.31–35). Yudhiṣṭhira: "after the hidden year we are yours" (3.180.37–38).
 - **Mārkaṇḍeya:** he arrives, then Nārada (3.180.39–46). A 20-second insert of his vision: the child on the banyan (VA-23-10). The child: "Whenever dharma declines and adharma rises, I create myself" (3.187.26). Mārkaṇḍeya: "That god is this Janārdana, your kinsman" (3.187.50–55).
 - **Satyabhāmā and Draupadī:** "What charm do you use?" (3.222.4–7). Draupadī: "That is the conduct of bad women" (3.222.9). Her account of running Indraprastha's house and treasury (3.222.40–50). Satyabhāmā: "those who wronged you are already on the road to Yama" (3.224.7–9). The five sons are named (3.224.10). Kṛṣṇa smiles and drives away (3.224.17).
+- **Notes from the screenplay (24 Dec):**
+  - Seven scenes, 3:00, 14 spoken lines, 54 pādas checked. Speech 72%.
+  - The chariot comes while the brāhmaṇa is still speaking (3.180.6): the cut is on his word.
+  - One silence decides the scene: the army is ready today, and Yudhiṣṭhira joins his palms (3.180.36).
+  - The child sits on a **couch** on the branch (3.186.82–83), not on a leaf. His voice is Kṛṣṇa's [DESIGN]; his mouth opens only to take the world in.
+  - The verse "whenever dharma wanes" (3.187.26) has the same Hindi as in the Gītā (Part 3).
+  - Satyabhāmā is a friend who laughs, asks and says sorry (3.222.1, 59).
+  - Production: new `P2C04` S17–S23 (3:00); the old S17–S26 are S24–S33. `P2C04` ≈62:00 – 91:35. Part 2 is 194:50.
+- **Screenplay:** `../03_Screenplays/1B/B18_Krishna_Satyabhama_Markandeya.md` (v1, 24 Dec).
 
 **B19 · The cattle march (Ghoṣa-yātrā) (1:13–1:22)**
 - **HOOK@73:** Dhṛtarāṣṭra's unease (3.225). Karṇa: show your wealth so that Kṛṣṇā, in bark, sees your adorned wives (3.226). The ruse: a cattle-marking expedition (3.227). The king agrees unwillingly (3.228).

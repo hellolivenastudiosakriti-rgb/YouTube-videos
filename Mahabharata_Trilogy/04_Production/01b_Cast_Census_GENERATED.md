@@ -5,25 +5,25 @@ Source: `01_Cast_and_Look_Bible.md` · generator: `tools/mbx.py census`
 
 | | भाग १ | भाग २ | भाग ३ | **पूरी त्रयी (unique)** |
 |---|---|---|---|---|
-| Named characters / beings (on screen) | 99 | 87 | 77 | **167** |
-| …of which speaking (own voice ID) | 76 | 61 | 41 | **114** |
-| Looks (age + costume states) | 200 | 145 | 102 | **371** |
-| **Reference sheets to make** (group sheet = 1) | 189 | 137 | 96 | **347** |
+| Named characters / beings (on screen) | 99 | 89 | 77 | **169** |
+| …of which speaking (own voice ID) | 76 | 63 | 41 | **116** |
+| Looks (age + costume states) | 200 | 147 | 102 | **373** |
+| **Reference sheets to make** (group sheet = 1) | 189 | 139 | 96 | **349** |
 | VFX design boards (no face sheet) | 2 | 2 | 0 | **3** |
 | Extras crowd-type sheets | 33 | 28 | 20 | **51** |
-| Creature / animal / emblem sheets | 23 | 15 | 18 | **40** |
+| Creature / animal / emblem sheets | 23 | 16 | 18 | **40** |
 | Tier T1 characters | 18 | 18 | 18 | **18** |
 | Tier T2 characters | 36 | 31 | 33 | **52** |
-| Tier T3 characters | 45 | 38 | 26 | **97** |
+| Tier T3 characters | 45 | 40 | 26 | **99** |
 
-**Grand total reference images (characters + extras + creatures): 438** (+ 3 VFX design boards).
+**Grand total reference images (characters + extras + creatures): 440** (+ 3 VFX design boards).
 
 ## 2. Production order — sheets that must exist BEFORE each part starts
 
 | Part | New character sheets | Carried over from earlier parts |
 |---|---|---|
 | भाग १ — प्रतिज्ञा और सभा | **189** | 0 |
-| भाग २ — वन और शंख | **106** | 31 |
+| भाग २ — वन और शंख | **108** | 31 |
 | भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | **52** | 44 |
 
 Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supporting (full sheet) · **T3** cameo (single sheet or group sheet).
@@ -134,7 +134,7 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T3 | `CH_VARUNA` | वरुण | `VRN_A` | — |
 | T3 | `CH_DARUKA` | दारुक | `DRK_A` | VOX_U54 |
 
-### भाग २ — वन और शंख — 87 characters · 145 looks · 137 sheets
+### भाग २ — वन और शंख — 89 characters · 147 looks · 139 sheets
 
 | Tier | CHAR | नाम | Looks in this part | Voice |
 |---|---|---|---|---|
@@ -211,6 +211,8 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T3 | `CH_VRSHAPARVAN` | वृषपर्वा (राजर्षि) | `VRP_A` | — |
 | T3 | `CH_ARSHTISHENA` | आर्ष्टिषेण (राजर्षि) | `ARS_A` | VOX_U76 |
 | T3 | `CH_MANIMAT` | मणिमान | `MNM_A` | VOX_U77 |
+| T3 | `CH_SATYABHAMA` | सत्यभामा | `STB_A` | VOX_U78 |
+| T3 | `CH_NARAYANA_CHILD` | बरगद पर बालक (नारायण) | `NRB_A` | VOX_13 |
 | T3 | `CH_AGASTYA` | अगस्त्य | `AGT_A` | — |
 | T3 | `CH_NAHUSHA` | नहुष | `NAH_A` | VOX_50 |
 | T3 | `CH_BRAHMIN_ARANI` | अरणी वाला ब्राह्मण | `BRA_A` | VOX_U24 |
@@ -2308,6 +2310,24 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 ```
 </details>
 
+<details><summary><b>CH_SATYABHAMA</b> — सत्यभामा (T3, 1 looks)</summary>
+
+**STB_A · Rānī, on a visit · age ~42 · P2**
+```text
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: Kṛṣṇa's beloved queen, daughter of Satrājit (*sātrājitī*), slender-waisted: a handsome dark woman with a wide laughing mouth and quick, bright eyes; sea-green wild silk with a gold border, conch-shell and gold bangles, a rope of small pearls wound in a coiled black braid, rings on the fingers, no crown. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; jealous scowl.
+```
+</details>
+
+<details><summary><b>CH_NARAYANA_CHILD</b> — बरगद पर बालक (नारायण) (T3, 1 looks)</summary>
+
+**NRB_A · On the banyan · age ageless · P2**
+```text
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: a small boy: a face like the full moon, eyes wide as open lotuses, skin the blue of the flax flower, the Śrīvatsa curl on the chest, copper-red soles; the same faint half-smile as CH_KRISHNA; a small blue-skinned boy sitting on a couch with heavenly covers, one length of yellow silk, black curls, bare feet; quite dry in a world of water. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; banyan leaf under him, toe in the mouth, peacock feather, flute, halo, glowing aura.
+```
+</details>
+
 <details><summary><b>CH_AGASTYA</b> — अगस्त्य (T3, 1 looks)</summary>
 
 **AGT_A · At tapas by the Yamunā · age ageless · P2**
@@ -2880,7 +2900,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 * `X_ASHVINS` (P1) — The Aśvins: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: the twin gods who come when Mādrī thinks of them: two identical radiant youths, seen only as two equal dawn lights with the outline of two young men side by side; six varied individuals, full body.`
 * `X_PRATIPA_QUEEN` (P1) — Pratīpa's queen: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: one old queen in plain white, at tapas beside her husband; six varied individuals, full body.`
 * `CR_HORSE_WHITE_ARJUNA` (P1, P2, P3) — Arjuna's white gandharva horses: `photoreal wildlife reference, natural light: four silver-white horses with golden garlands, like white clouds, swift; side, front and 3/4 views.`
-* `CR_HORSE_SAINYA_SUGRIVA` (P1, P3) — Kṛṣṇa's horses: `photoreal wildlife reference, natural light: Kṛṣṇa's four chariot horses: in front Sainya, dappled grey, and Sugrīva, pale bay; behind them Meghapuṣpa and Balāhaka, both dark grey; gold harness; side, front and 3/4 views.`
+* `CR_HORSE_SAINYA_SUGRIVA` (P1, P2, P3) — Kṛṣṇa's horses: `photoreal wildlife reference, natural light: Kṛṣṇa's four chariot horses: in front Sainya, dappled grey, and Sugrīva, pale bay; behind them Meghapuṣpa and Balāhaka, both dark grey; gold harness; side, front and 3/4 views.`
 * `CR_HORSE_WAR` (P1, P2, P3) — Generic war horses: `photoreal wildlife reference, natural light: Iron-Age war horses, lean, leather tack; side, front and 3/4 views.`
 * `CR_ELEPHANT_WAR` (P1, P2, P3) — War elephants: `photoreal wildlife reference, natural light: Indian elephants with rope-and-leather howdahs, bells; side, front and 3/4 views.`
 * `CR_SUPRATIKA` (P3) — Bhagadatta's elephant: `photoreal wildlife reference, natural light: colossal old bull elephant, painted tusks, chain armour; side, front and 3/4 views.`

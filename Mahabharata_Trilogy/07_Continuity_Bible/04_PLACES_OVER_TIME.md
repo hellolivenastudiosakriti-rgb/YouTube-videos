@@ -76,7 +76,7 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 
 ---
 
-## 3. Every place of Films 1A and 1B up to B17
+## 3. Every place of Films 1A and 1B up to B18
 
 | PLACE | STATE | WINDOW (CE) | HOW IT LOOKS NOW | NEVER CHANGES |
 |---|---|---|---|---|
@@ -214,6 +214,7 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 | LOC_HIRANYAPURA | the flying city | 3.170.1 – 3.170.59 | whole, in the clouds; caged in arrows; broken on a plain; gone | seen once; nobody can ever go back to it |
 | LOC_VISHAKHAYUPA | the hunting forest, the eleventh year | 3.174.16 – 3.178.50 | green and cool, one year of seasons; after Bhīma's run a straight line of leaning trees (3.176.50) | snow like a shawl on red ridges |
 | LOC_PYTHON_CAVE | the cave of Nahuṣa | 3.175.12 – 3.178.45 | first closed by the body; at the end an empty skin on the floor (3.178.45) | the light moves from day to late day during the questions |
+| LOC_EKARNAVA | the end of an age, told by Mārkaṇḍeya | 3.186.77 – 3.187.48 | live action, not the inlay: he says "I saw" [DESIGN]; the water never breaks into waves; the branch and the couch are exactly the same before and after he goes inside | the child is dry, the old man is wet |
 | LOC_SHAMI_CREMATION | the hiding | 4.5 | dusk; bundles tied; a corpse on a branch | the hill, the great śamī, the path below |
 | LOC_SHAMI_CREMATION | the taking down | 4.38 – 4.41 | ten months later, the ropes grey, the corpse a bundle of bones [DESIGN] | the same branch |
 

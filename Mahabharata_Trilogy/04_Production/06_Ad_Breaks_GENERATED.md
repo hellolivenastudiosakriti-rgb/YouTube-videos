@@ -1,6 +1,6 @@
 # AD BREAKS — AUTO-GENERATED from `05_Scene_Index_GENERATED.md` (`tools/ad_breaks.py`)
 
-**57 breaks in 25 chapters.** Placed by rule; the Brain strengthens any weak hook in the script pass.
+**58 breaks in 25 chapters.** Placed by rule; the Brain strengthens any weak hook in the script pass.
 
 **YouTube facts (checked 5 Dec 2026):**
 - Mid-rolls are possible only on monetized videos of 8 minutes or more. Every chapter qualifies (17:30–32:15).
@@ -90,12 +90,13 @@
 | 2 | 15:43 | P2C03S26 EXT. THE RIDGE PATH — "FOR FIVE YEARS" | "…इसी से जलता हूँ, वृकोदर।" | P2C03S27 EXT. GANDHAMĀDANA — THE STORM |
 | 3 | 23:15 | P2C03S38 EXT. THE GOLDEN PLANTAINS → THE GOLDEN RIVER — "ON VIJAYA'S BANNER" | Yeh vachan yuddh tak jaayega: dhvajā par baitha vānar. | P2C03S39 EXT. KUBERA'S LAKE — "KINGS DO NOT BEG" |
 
-## P2C04 · अजगर, गंधर्व, जयद्रथ (26:35) — 2 breaks
+## P2C04 · अजगर, गंधर्व, जयद्रथ (29:35) — 3 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 9:15 | P2C04S17 INT. HASTINAPURA — THE GHOṢAYĀTRĀ PLAN | "Unhe phate valkalon mein dekhenge — aur tum raajsi vaibhav mein." | P2C04S18 EXT. DVAITAVANA LAKE — THE GANDHARVAS |
-| 2 | 17:30 | P2C04S21 EXT. ROADSIDE CAMP — NIGHT — THE FAST | Jise Pāṇḍavon ne bachaya, woh mar jaana chahta hai. Paatal use phir se jeene ki wajah deta hai. | P2C04S22 EXT. HASTINAPURA — THE VAIṢṆAVA SACRIFICE |
+| 1 | 7:36 | P2C04S15 INT. THE CAVE — WHO IS A BRĀHMAṆA? | Gada se nahi, dhanush se nahi: do jawaab, aur ajgar haar gaya. | P2C04S16 INT. THE CAVE / THE SKY / DVAITAVANA — THE LITTER |
+| 2 | 14:45 | P2C04S25 EXT. DVAITAVANA LAKE — THE GANDHARVAS |  | P2C04S26 EXT. PĀṆḌAVA HUTS — "BAAHARI HAATH" |
+| 3 | 21:20 | P2C04S29 EXT. HASTINAPURA — THE VAIṢṆAVA SACRIFICE |  | P2C04S30 EXT. KĀMYAKA HERMITAGE — JAYADRATHA |
 
 ## P2C05 · कवच और यक्ष (17:30) — 1 break
 

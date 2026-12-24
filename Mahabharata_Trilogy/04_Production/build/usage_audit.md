@@ -17,10 +17,9 @@ Har look / extra / creature / location ka asli istemaal (CAST + shot tables) vs 
 ## Locations: 0 never used, 0 with wrong PARTS
 
 
-## Audio: 0 scene cues never placed · 3 SFX never used · 3 voices never used
+## Audio: 0 scene cues never placed · 2 SFX never used · 3 voices never used
 
 * SFX `SFX_BREATH_GIANT` not used
-* SFX `SFX_AMB_RAIN_FOREST` not used
 * SFX `SFX_AMB_UNDERWATER` not used
 * voice `VOX_04A` (Kuntī (15)) not used
 * voice `VOX_U01` (Sūtradhāra) not used

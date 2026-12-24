@@ -1168,6 +1168,7 @@ The whole tale is `EXT`.
 
 **VA-23-01 · Autumn; back to Kāmyaka** · `MENTION` · CE 3.179
 - Rains, then autumn at Dvaitavana. On the Kārttika full moon they leave Dvaitavana for Kāmyaka with Dhaumya, the charioteers and cooks (3.179.16–18).
+- Film: B18.1: rain, autumn stars, the Kārttika night (3.179.16), the road at the start of the dark half (3.179.18).
 
 **VA-23-02 · Kṛṣṇa and Satyabhāmā; news of the sons** · `MAIN` · CE 3.180.1–30
 - A brāhmaṇa friend of Arjuna: "Śauri will come, and long-lived Mārkaṇḍeya" (3.180.3–5).
@@ -1175,14 +1176,23 @@ The whole tale is `EXT`.
 - Lines (CE): Kṛṣṇa to Yudhiṣṭhira: "Who but you could have borne it when the crowd saw Kṛṣṇā helpless in the hall?" (3.180.16–20).
 - Lines (CE): Kṛṣṇa to Draupadī: "Your sons are well-behaved and love archery; they refused Drupada's and your brothers' homes and went to Ānarta. Subhadrā treats them as you and Kuntī would. Pradyumna teaches them as he teaches Aniruddha, Abhimanyu, Sunītha and Bhānu. Abhimanyu trains them in mace, sword, shield, weapons, chariot and horse" (3.180.23–30).
 - Film: Abhimanyu's first CE mention as a trainer.
+- Lines (CE), exact: Arjuna: "How is Subhadrā, and Abhimanyu?" (3.180.14). Kṛṣṇa: "When the crowd of the Kurujāṅgalas saw Kṛṣṇā helpless in the hall, who but you, Pāṇḍava, could have borne that act, fallen from dharma, custom and conduct?" (3.180.20); "Kṛṣṇā, your children are true to their vows and well-behaved, their delight is in archery… As you yourself would behave towards them, or the noble Kuntī, so Subhadrā always does… And young Abhimanyu teaches them constantly" (3.180.23, 26, 28).
+- The chariot appears while the brāhmaṇa is still speaking (*tathaiva tasya bruvataḥ*, 3.180.6).
+- ⚠ Not CE: "How fortunate that you are united with Dhanaṃjaya" (*0892).
+- Film: B18.1–B18.2.
 
 **VA-23-03 · Kṛṣṇa's army offered; "After the hidden year we are yours"** · `MAIN` · CE 3.180.31–38
 - Lines (CE): Kṛṣṇa: "The Dāśārha, Kukura and Andhaka warriors await your order. Send Suyodhana with his friends the way of Saubha and its lord; or keep your vow, and the Dāśārha army will wait for you at Nāgapura" (3.180.31–35).
 - Lines (CE): Yudhiṣṭhira: "Keśava, you are the Pāṇḍavas' refuge… we have spent the twelve years as promised; after the hidden year we are yours" (3.180.37–38).
+- Lines (CE), exact: Kṛṣṇa: "The Dāśārha, Kukura and Andhaka warriors stand at your command… Let Suyodhana be sent, Pāṇḍava, on the road of Saubha and Saubha's lord… If you wish, stay with that agreement as you made it in the hall… let Nāgapura wait for you" (3.180.31, 33–34). Yudhiṣṭhira (palms joined, *bhavān*): "Keśava, you are the Pāṇḍavas' way… As promised, all twelve years have been spent in places without people. When they have completed the hidden life by the rule, the sons of Pāṇḍu are yours, Keśava" (3.180.37–38).
+- ⚠ Not CE: "with our gifts, our people and our wives we are at your refuge" (*0894).
+- Film: B18.3.
 
 **VA-23-04 · Mārkaṇḍeya and Nārada arrive** · `MAIN` (short) · CE 3.180.39–49
 - Mārkaṇḍeya arrives, then Nārada (3.180.39–46). Kṛṣṇa asks Mārkaṇḍeya to tell old tales of kings, women and sages (3.180.43).
 - Film: the frame for all of Mārkaṇḍeya's tales (Acts 23–25 and the Rāma, Sāvitrī tales).
+- ⚠ Not CE: Mārkaṇḍeya looks twenty-five (*0895). The CE: an old seer of many thousand years (3.180.40).
+- Film: the end of B18.3.
 
 **VA-23-05 · "Your deeds follow you like a shadow"** · `EXT` · CE 3.181
 - Lines (CE): Yudhiṣṭhira: "Is man the doer, or God?" Mārkaṇḍeya: "Your deeds follow like a shadow" (3.181.25); four kinds of men (3.181.34–38); "you came to earth for the gods' work; do not doubt" (3.181.39–41).
@@ -1203,11 +1213,16 @@ The whole tale is `EXT`.
 **VA-23-10 · The end of the age; the child on the banyan** · `EXT` (the vision usable as a short insert) · CE 3.186
 - Yuga lengths (3.186.18–23). Signs of the end of an age (3.186.24–55). Drought, seven suns, the fire of dissolution, twelve years of rain, one ocean (3.186.56–77).
 - Mārkaṇḍeya alone wanders the ocean; sees a banyan; on a couch a child marked with the Śrīvatsa: "Enter my body and rest." He enters through the mouth, sees the whole world inside for over a hundred years, comes out and bows to the child's feet (3.186.78–129).
+- Lines (CE), exact: Mārkaṇḍeya: "In that terrible single ocean, when all that stands and moves had perished… I wandered alone" (3.186.77–78). The child: "Best of seers, enter my body and stay" (3.186.89).
+- ⚠ The child sits on a **couch** on the branch (3.186.82–83, 114), not on a leaf.
+- Film: B18.4 (20 seconds); the whole chapter in series S26.
 
 **VA-23-11 · "I am Nārāyaṇa"; "That god is your kinsman Janārdana"** · `MAIN` (short) · CE 3.187
 - Lines (CE): the child: "I am Nārāyaṇa… Viṣṇu, Brahmā, Śakra… brāhmaṇas are my mouth, kṣatriyas my arms… Whenever dharma declines and adharma rises, I create myself" (3.187.26). Colours by age: white, yellow, red, black (3.187.31).
 - Lines (CE): Mārkaṇḍeya: "That god is this Janārdana, your kinsman… take refuge in him" (3.187.50–55).
 - Film: the CE names Kṛṣṇa as Nārāyaṇa in front of the Pāṇḍavas — a strong short insert.
+- Lines (CE), exact: the child: "Whenever there is a waning of dharma, best of the good, and a rising of adharma, then I create myself" (3.187.26 = 6.26.7 but for *ca* and the vocative). Mārkaṇḍeya: "That lotus-eyed god whom I saw long ago is this kinsman of yours, Janārdana… Go to him for refuge" (3.187.50, 55). They bow; he comforts them with very sweet words (3.188.1–2).
+- Film: B18.4–B18.5.
 
 **VA-23-12 · The Kali age; Kalki** · `EXT` · CE 3.188–3.189
 - The Pāṇḍavas and Draupadī bow to Janārdana (3.188.1). Kali-age prophecy (3.188.9–88). Kalki Viṣṇuyaśas, a brāhmaṇa of Śambhala village, will rise and destroy the mlecchas (3.188.89–93); his horse sacrifice; the Kṛta age returns.
@@ -1286,15 +1301,22 @@ All `EXT`. Nothing here is a Pāṇḍava event.
 - Lines (CE): at Indraprastha she ran the household — 8,000 brāhmaṇas fed daily on gold plates; 88,000 snātakas; 10,000 yatis; 100,000 slave-girls whose names she knew (3.222.40–50). "I alone knew the king's income, expenditure and the whole treasury" (3.222.51–54). She woke first and slept last (3.222.56).
 - Satyabhāmā: "Friends may speak in jest" (3.222.59).
 - Film: CE ground for Draupadī as Indraprastha's administrator.
+- Lines (CE), exact: Satyabhāmā: "A vow, tapas, a mantra, a root… tell me, Pāñcālī… the thing by which Kṛṣṇa may always be under my sway" (3.222.6–7). Draupadī: "Satyā, you are asking me about the conduct of bad women… The moment a husband knows that his wife is given to mantras and roots, he fears her like a snake that has come into the house" (3.222.9, 11); "The whole of the king's revenue, his income and his expense, I alone knew… I wake first and I lie down last, always: Satyā, this is my charm" (3.222.51, 56).
+- Film: B18.6.
 
 **VA-26-02 · Draupadī's advice** · `MAIN` (short) · CE 3.223
 - Lines (CE): rise when you hear his voice at the door; do the work yourself; do not repeat his words; avoid his enemies; "never be alone even with your sons Pradyumna and Sāmba" (3.223.10).
+- Film: B18.6 (ACTION; the full advice in the OTT version).
 
 **VA-26-03 · Satyabhāmā's farewell** · `MAIN` · CE 3.224
 - Lines (CE): Satyabhāmā: "You will see the earth under Yudhiṣṭhira. The Kuru women who laughed at you as you left for exile will soon have their hopes destroyed; those who wronged you are already on the road to Yama" (3.224.7–9).
 - The five sons, named: Prativindhya, Sutasoma, Śrutakarman, Śatānīka, Śrutasena — well and armed in Dvārakā like Abhimanyu (3.224.10–11); Subhadrā and Rukmiṇī care for them; Kṛṣṇa favours them above his own sons (3.224.12–14).
 - Kṛṣṇa smiles, consoles Draupadī and drives away (3.224.17).
 - Film: here Arjuna's son is "Śrutakarman, Ārjuni" and Sahadeva's is Śrutasena (3.224.10), as at 1.213. At 3.13.65–66 Arjuna's son is Śrutakīrti and Sahadeva's is Śrutakarman. See "Notes" at the top.
+- Lines (CE), exact: Satyabhāmā: "Those Kuru women who, deluded by pride, laughed at you as you were driven out, you will soon see with their wishes destroyed. Those who did you wrong when you had fallen into grief: know that they have all set out for Yama's house, Kṛṣṇā" (3.224.8–9); "Prativindhya, Sutasoma, Arjuna's son Śrutakarman, Nakula's Śatānīka, and Śrutasena, born of Sahadeva: all your sons are well, brave, and have learned their weapons" (3.224.10–11).
+- *me śvaśuraḥ* (3.224.14) is the father-in-law, Vasudeva; Ganguli has "mother-in-law".
+- ⚠ Not CE: "she grieves with their grief" (*1098).
+- Film: B18.7.
 
 ---
 
