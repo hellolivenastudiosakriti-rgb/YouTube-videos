@@ -125,7 +125,7 @@
 | CH_UMA | उमा | T3 | goddess in hunter-woman guise, golden, serene | — | "devyā sahomayā … samānavrataveṣayā" 3.40.4 | — |
 | CH_YAMA | यम | T3 | dark stern lord with a noose | — | 3.42 | VOX_U41 |
 | CH_VARUNA | वरुण | T3 | sea-dark lord with a noose of rope and pearls | — | 3.42 | — |
-| CH_KUBERA | कुबेर | T3 | stout golden lord with a heavy necklace | — | 3.42 | — |
+| CH_KUBERA | कुबेर | T3 | stout golden lord with a heavy necklace | — | 3.42; 3.152.23–24; 3.158–3.159 | VOX_U75 |
 | CH_MATALI | मातलि | T2 | Indra's charioteer, lean ageless man, quick eyes | — | 3.43 | VOX_46 |
 | CH_SHACI | शची (इंद्राणी) | T3 | Indra's queen, regal and serene [DESIGN] | — | "sahendrāṇyā" 3.42.13 | — |
 | CH_CHITRASENA | चित्रसेन (गंधर्व) | T2 | beautiful gandharva king with musician's hands and playful eyes | wings | 3.45; 3.235 | VOX_47 |
@@ -135,7 +135,7 @@
 | CH_AKRITAVRANA | अकृतव्रण | T3 | a straight-backed old fighter turned ascetic, lean and weathered, no scar anywhere on him (his name means "unwounded") [face: DESIGN], clear far-seeing eyes | — | 3.115.3–3.117.15 (Rāma's "heroic follower", 3.115.3; eyewitness of all his deeds, 3.115.7) | VOX_U72 |
 | CH_SUBAHU_KUNINDA | सुबाहु, कुणिंद-राज | T3 | the lord of the Kuṇindas in the Himavat: a broad, weathered hill king of about fifty with a kind, creased face [face: DESIGN] | — | 3.141.24–29; 3.174.12–15 | — |
 | CH_HANUMAN | हनुमान | T2 | huge old monkey: lightning-tawny fur, broad shoulders, slender waist, short thick neck, red lips, copper-red tongue and mouth, red ears, mobile brows, rounded sharp fangs, face shining like the moon; tail raised like a banner | human face, gada, crown, cartoon | 3.146.59–68; old age 3.147.16 | VOX_49 |
-| CH_JATASURA | जटासुर | T3 | rākṣasa disguised as a brahmin, sly smile | — | 3.154 | — |
+| CH_JATASURA | जटासुर | T3 | rākṣasa disguised as a brahmin, sly smile | — | 3.154 | VOX_U74 |
 | CH_NAHUSHA | नहुष | T3 | as king freed from the python: radiant old king | — | 3.175–178 | VOX_50 |
 | CH_JAYADRATHA | जयद्रथ | T2 | handsome vain king of Sindhu, oiled curls, weak chin hidden in a beard | — | 3.248–256; silver boar banner 7.80.20 | VOX_61 |
 | CH_DHARMA | धर्म | T2 | as Yakṣa: palm-tree-tall, misshapen-eyed, blazing like fire and sun; revealed: dignified elder, calm stern kind eyes | — | "virūpākṣaṁ mahākāyaṁ yakṣaṁ tālasamucchrayam jvalanārkapratīkāśam" 3.297.20 | VOX_48 |
@@ -264,6 +264,7 @@
 | BHM_D | CH_BHIMA | Rājakumāra | 21–40 | P1 | full | P1C05–P1C07 | thick curly beard, hair tied back with a red band, red-and-white cotton, gold armlets on huge arms |
 | BHM_E | CH_BHIMA | Vanavāsī | 40–52 | P2 | full | P2C01–P2C05 | wild beard and long matted hair, black deerskin and bark |
 | BHM_P | CH_BHIMA | Tīrthayātrī (the armed pilgrim) | 42–46 | P2 | full | P2C03 | wild beard and long matted hair; black deerskin and bark, and over them a huge plain scale cuirass; finger-guards of lizard hide [CE 3.143.1], a sword at the belt, a full quiver and a bow on the back [CE 3.91.26–28] |
+| BHM_Q | CH_BHIMA | On the quest for the lotus | ~46 | P2 | full | P2C03 | wild beard and long matted hair; black deerskin and bark, and on it gold armlets [CE 3.151.11], a sword girt at the waist [CE 3.151.12], a gold-backed bow and a quiver [CE 3.146.15], and on the back the great gold-dotted mace of Maya, bound with gold plates [CE 3.152.15] |
 | BHM_F | CH_BHIMA | Ballava (cook) | 52–53 | P2 | full | P2C05–P2C06 | palace cook: very dark clothes, soot on the forearms, hair tied in a rag, a ladle and a spatula in hand and a bare black sword without a scratch (4.7.1–2) |
 | BHM_G | CH_BHIMA | Rāja | 53–71 | P2,P3 | full | P2C06–P2C07, P3C09–P3C10 | beard, red-and-gold silk, gold armlets |
 | BHM_H | CH_BHIMA | War | ~54 | P2,P3 | full | P2C08, P3C01–P3C02, P3C04–P3C08 | beard, bronze-scaled armour on a colossal frame, iron mace, lion banner |
@@ -480,7 +481,7 @@
 | UMA_A | CH_UMA | — | ageless | P2 | single | P2C02 | hunter-woman's garb matching the Kirāta |
 | YAM_A | CH_YAMA | — | ageless | P2 | group:GRP_LOKAPALA | P2C02 | the staff (daṇḍa) in hand, on a shining vimāna, with the Pitṛs, "like a second sun" (3.42.9–11); [DESIGN] dark robes |
 | VRN_A | CH_VARUNA | — | ageless | P1,P2 | group:GRP_LOKAPALA | P1C06, P2C02 | dark as a rain-cloud, with a vaidūrya sheen, among water creatures, nāgas and rivers (3.42.5–6, 25); his nooses (3.42.27) |
-| KUB_A | CH_KUBERA | — | ageless | P2 | group:GRP_LOKAPALA | P2C02 | a body like jāmbūnada gold, on a blazing vimāna, with yakṣas (3.42.7–8); [DESIGN] a heavy necklace |
+| KUB_A | CH_KUBERA | — | ageless | P2 | group:GRP_LOKAPALA | P2C02–P2C03 | a body like jāmbūnada gold, on a blazing vimāna, with yakṣas (3.42.7–8); [DESIGN] a heavy necklace |
 | MTL_A | CH_MATALI | — | ageless | P2 | full | P2C02–P2C04 | adorned with burnished gold (*taptahemavibhūṣita*, 3.43.9); bows low, courteous (3.43.10); [DESIGN] white-and-gold charioteer's garments |
 | SHC_A | CH_SHACI | — | ageless | P2 | single | P2C02 | beside Indra on Airāvata's head, under the white parasol (3.42.13–14); [DESIGN] white-and-gold garments, gold ornaments |
 | CTS_A | CH_CHITRASENA | Musician of heaven | ageless | P2 | full | P2C03 | flowing pale silks, vīṇā |
@@ -492,7 +493,8 @@
 | SBK_A | CH_SUBAHU_KUNINDA | — | ~50 | P2 | single | P2C03 | thick undyed wool with red bands, a fur-edged cloak, heavy silver and turquoise, a plain gold band on the brow [DESIGN] |
 | HAN_A | CH_HANUMAN | Vṛddha vānara | ancient | P2 | full | P2C03 | very old, thin at the waist and heavy at the shoulders; long fur yellow as lightning, dulled with age [DESIGN]; short thick neck, red lips, copper-red tongue, red ears, honey-yellow eyes half shut, a long tail with a small bend at the tip (3.146.65–73) |
 | HAN_B | CH_HANUMAN | The form that leapt the ocean | ancient | P2 | full | P2C03 | the same monkey grown to the height of the mountain: a second mountain of golden fur with the sun behind it, copper-red eyes, sharp fangs, knitted brows, the long tail swung round the whole sky (3.149.3–7); no added glow |
-| JTS_A | CH_JATASURA | — | ageless | P2 | single | P2C03 | brahmin's garb over a rākṣasa body |
+| JTS_A | CH_JATASURA | The brāhmaṇa | ageless | P2 | single | P2C03 | a clean, smiling ascetic of about forty: neat matted topknot, white thread, bark cloth, a water-jar; nothing of the rākṣasa shows but the length of the arms [DESIGN] |
+| JTS_B | CH_JATASURA | The rākṣasa | ageless | P2 | single | P2C03 | huge, misshapen, frightful (3.154.5): the same face pulled out of shape, the topknot burst into a mane, arms like tree trunks, rags of the bark cloth still on him [DESIGN] |
 | NAH_A | CH_NAHUSHA | Freed king | ageless | P2 | single | P2C04 | radiant old king in white |
 | JYD_A | CH_JAYADRATHA | Sindhu-rāja | ~50 | P2 | full | P2C04 | royal Sindhu silks, oiled curls, gold armlets |
 | JYD_B | CH_JAYADRATHA | War | ~53 | P3 | full | P3C04 | armour, silver boar banner |
@@ -587,6 +589,7 @@
 | X_YADAVA | Dvārakā folk | P1,P2,P3 | Yādava men and women in bright coastal silks |
 | X_SOLDIER_VRISHNI | Vṛṣṇi army | P2 | foot soldiers and chariot-men of Dvārakā in blue-and-yellow cloth, leather and bronze, spears and bows [DESIGN: colours] |
 | X_KUNINDA | Hill people of the Himavat | P2 | Kirātas, Taṅgaṇas and Kuṇindas of Subāhu's country (3.141.25): undyed wool and hides, silver and turquoise, mountain horses and elephants [DESIGN: dress] |
+| X_KRODHAVASHA | The Krodhavaśa rākṣasas | P2 | Kubera's guards of the lotus lake, a hundred thousand of them (3.151.10): big, broad, wide-eyed (3.152.14), in bright many-coloured gear with bright weapons: lances and spears (3.152.16), rocks (3.153.29) [DESIGN: painted leather, brass, beryl beads] |
 | X_GANDHARVA_WARRIOR | Gandharva host | P2 | beautiful warriors in silver armour and pale silks |
 | X_RAKSHASA | Rākṣasa host | P1,P2 | huge rākṣasas, bald or wild-haired, hide and iron |
 | X_NAGA | Nāga court | P2,P3 | Nāga men and women with a faint scaled sheen, pearl ornaments |

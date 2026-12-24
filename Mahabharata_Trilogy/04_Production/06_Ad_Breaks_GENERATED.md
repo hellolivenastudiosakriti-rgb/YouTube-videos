@@ -1,6 +1,6 @@
 # AD BREAKS — AUTO-GENERATED from `05_Scene_Index_GENERATED.md` (`tools/ad_breaks.py`)
 
-**56 breaks in 25 chapters.** Placed by rule; the Brain strengthens any weak hook in the script pass.
+**57 breaks in 25 chapters.** Placed by rule; the Brain strengthens any weak hook in the script pass.
 
 **YouTube facts (checked 5 Dec 2026):**
 - Mid-rolls are possible only on monetized videos of 8 minutes or more. Every chapter qualifies (17:30–32:15).
@@ -82,12 +82,13 @@
 |---|---|---|---|---|
 | 1 | 6:15 | P2C02S07 EXT. HIMĀLAYA — FOUR MONTHS OF TAPAS | Ṛṣi: "…वह दिशाओं को धुएँ से भर रहा है।" Śiva: "मैं उसके मन में स्थित संकल्प को जानता हूँ।" | P2C02S08 EXT. HIMĀLAYA — THE KIRĀTA COMES; MŪKA |
 
-## P2C03 · अमरावती और हनुमान (25:15) — 2 breaks
+## P2C03 · अमरावती और हनुमान (27:15) — 3 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 8:30 | P2C03S14 EXT. KĀMYAKA — NIGHT — THE HEART OF DICE | "मैं पूरा अक्ष-हृदय जानता हूँ… उसे ग्रहण करो, कौंतेय।" | P2C03S15 EXT. KĀMYAKA — DAY — "A FOREST WHOSE SUN IS LOST" |
-| 2 | 16:59 | P2C03S28 EXT. GANDHAMĀDANA, AFTER THE RAIN — DRAUPADĪ FALLS | "जुए के चाहने वाले मुझ मूर्ख ने यह क्या किया!" | P2C03S29 EXT. GANDHAMĀDANA — "YOU REMEMBERED ME" |
+| 1 | 7:05 | P2C03S12 INLAY — "WHERE HAVE YOU GONE, GAMBLER?" | Paason ka raaz milte hi Kali zeher ugalta hua nikalta hai. | P2C03S13 INLAY — A SINGLE STAKE |
+| 2 | 13:52 | P2C03S22 EXT. PRABHĀSA — DAY — "TRUTH, NOT THE KINGDOM" | "धिक्कार है पाप-बुद्धि वाले भरत-प्रधानों को!" | P2C03S23 EXT. THE GATE OF KURUKṢETRA — "I SEE THE ONE WITH WHITE HORSES" |
+| 3 | 20:35 | P2C03S34 EXT. THE GOLDEN PLANTAINS — "WHO IS THIS HANUMĀN?" | Bhīma Hanumān ko Hanumān ke naam se dhamkate hain. | P2C03S35 EXT. THE GOLDEN PLANTAINS — THE TAIL — ELEVATION #2 |
 
 ## P2C04 · अजगर, गंधर्व, जयद्रथ (25:35) — 2 breaks
 

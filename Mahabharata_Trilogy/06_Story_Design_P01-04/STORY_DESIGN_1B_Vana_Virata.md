@@ -465,6 +465,13 @@ How to read a note:
 - **HOOK@56 · Jaṭāsura:** the "brāhmaṇa" who lived with them takes a huge form and seizes the weapons, Draupadī, Yudhiṣṭhira and the twins (3.154.3–6). Yudhiṣṭhira: "touching this woman you have drunk poison" (3.154.8–18). Sahadeva: "If the sun sets with this rākṣasa alive, I will never again call myself a kṣatriya" (3.154.23–27).
 - **SET@57:** Bhīma, "like Indra with the vajra": "I swear by myself, my brothers, dharma… that I will kill him" (3.154.43–44). He cuts off the head with his forearm (3.154.56–60).
 - **Not CE:** Sahadeva's sword "Kauśika" (*0777).
+- **Notes from the screenplay (24 Dec):**
+  - Seven scenes, 4:00, 14 spoken lines, 46 pādas checked. Speech 64%.
+  - Bhīma wears gold armlets and a sword over his deerskin (3.151.11–12): new look `BHM_Q`, from 3.146.14 (B13's second scene).
+  - Hanumān's "not by force" (B13) and "I cannot beg" (3.152.8) answer each other; the CE does not comment, and we show one look back.
+  - Sahadeva is unarmed when he makes his oath on the sunset (3.154.6, 26–27): his first great moment. It rhymes with Arjuna's sunset oath in Part 3.
+  - Production: `P2C03` S39 (2:00) becomes S39–S45 (4:00). `P2C03` ≈30:45 – 58:00. Part 2 is 186:50.
+- **Screenplay:** `../03_Screenplays/1B/B14_Kamal_Sarovar_Jatasur.md` (v1, 24 Dec).
 
 **B15 · Maṇimat; Kubera (0:58–1:02)**
 - **QUIET@58:** caption: "Four years have passed" (3.155.3–5). Ārṣṭiṣeṇa, "thin, all veins": "stay here… until you see Arjuna" (3.156.20–31). Ghaṭotkaca leaves: "I will be there when the time for action comes" (3.157.10).

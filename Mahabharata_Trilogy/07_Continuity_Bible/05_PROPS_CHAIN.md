@@ -59,7 +59,7 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | the ruru deerskins | 2.68.1; 2.70.11 | the five | the same five skins for the first months of the forest |
 | Dhaumya's kuśa | 2.71.21 | Dhaumya | pointed to the south-west |
 
-## 3. Things of Film 1B (up to B13, and the known ones after it)
+## 3. Things of Film 1B (up to B14, and the known ones after it)
 
 | PROP | FROM – TO | WHO HOLDS IT | LOCKED LOOK |
 |---|---|---|---|
@@ -70,7 +70,7 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | the five men's weapons in the śamī | 4.5; 4.38 | Nakula ties them | `02` §1–4 |
 | the corpse on the branch | 4.5.27 | — | wrapped; they say: our mother, a hundred and eighty years old (4.5.28) |
 | the fire-sticks and the deer | 3.295 | a brāhmaṇa; a deer | two sticks tied with grass |
-| the thousand-petalled saugandhika lotus | 3.146.6–12 | the wind; Draupadī; from 3.146.12 Yudhiṣṭhira | one flower, bright as the sun, no other colour like it; the ones Bhīma picks are at 3.151–3.153 (B14) |
+| the thousand-petalled saugandhika lotus | 3.146.6–12 | the wind; Draupadī; from 3.146.12 Yudhiṣṭhira | one flower, bright as the sun, no other colour like it; the heap Bhīma picks at the lake (3.152.22; 3.153.1) goes to Yudhiṣṭhira too (3.153.28, B14) |
 | Bṛhannaḍā's conch bangles | 4.10.1 | Arjuna | long, gold-set; they cover much of the forearms, but the CE says the bow-scars are hard to hide (4.2.21): let us see an edge of a scar |
 | Sudeṣṇā's golden vessel | 4.14.17; 4.15 | Draupadī | covered, narrow neck |
 | the five cloths | 4.61.13; 4.64.34 | Uttara; Uttarā's dolls | two white (Droṇa, Kṛpa), one bright yellow (Karṇa), two blue (Aśvatthāman, Duryodhana) |

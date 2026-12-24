@@ -42,7 +42,7 @@ His kit grows in five steps. Never show a later step early.
 |---|---|---|---|---|
 | 1.123.40 | Droṇa's school | a plain training mace | wood and iron, short | 1.143 |
 | 1.190 | — | a plain iron mace | no gold [DESIGN] | 2.3.18 |
-| 2.3.18 | Maya, from Bindusaras | **the gold-dotted mace** | once King Yauvanāśva's; heavy, strong, "equal to a hundred thousand", dotted with gold (2.3.5–6); taller than a boy, eight-sided head [DESIGN]; a low bell-like ring when it lands [DESIGN] | war |
+| 2.3.18 | Maya, from Bindusaras | **the gold-dotted mace** | once King Yauvanāśva's; heavy, strong, "equal to a hundred thousand", dotted with gold (2.3.5–6) and bound with gold plates (3.152.15; [DESIGN] three broad bands: the same in every part); taller than a boy, eight-sided head [DESIGN]; a low bell-like ring when it lands [DESIGN] | war |
 | 4.38.21 | — | his bow | golden elephants on the back, gold grip | war |
 | 4.38.28 | — | arrows | seven hundred, broad, long, all iron, half-moon heads | war |
 | 4.38.55 | — | a great sword | tiger-skin sheath | war |

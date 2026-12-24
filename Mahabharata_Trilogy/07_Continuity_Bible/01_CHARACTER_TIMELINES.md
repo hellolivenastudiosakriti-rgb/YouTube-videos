@@ -57,8 +57,9 @@ Where the CE is silent, the detail is [DESIGN]. It is still locked.
 | BHM_S | 2.58.9 – 2.61.39 | 41 | ~40 | beard, plain cord | the clothes of BHM_D | any ornament, mace | The hall |
 | BHM_T | 2.61.39 – 2.65.11 | 41 | ~40 | beard, plain cord | only the lower garment | upper garment, ornament, mace: he only LOOKS at an iron bar (2.64.12) | Here he makes the two vows (2.61.44–46; 2.63.14) |
 | BHM_R | 2.68.1 – 2.72.36 ; 3.1.1 – 3.4.10 | 41 | ~40 | beard as in the hall | ruru deerskin, plain lower cloth; at the gate Maya's mace (3.1.9 "armed") | gold | He walks out with both arms spread (2.71.4) |
-| BHM_E | 3.5.1 – 3.91.24 ; 3.118.1 – 3.120.28 ; 3.146.1 – 4.5.31 | 41 to 53 | 40–52 | wild beard, long matted hair | black deerskin and bark; Maya's mace when a shot names it | gold | He owes two vows: the blood (2.61.44–46) and the thigh (2.63.14) |
+| BHM_E | 3.5.1 – 3.91.24 ; 3.118.1 – 3.120.28 ; 3.146.1 – 3.146.13 ; 3.154.1 – 4.5.31 | 41 to 53 | 40–52 | wild beard, long matted hair | black deerskin and bark; Maya's mace when a shot names it | gold | He owes two vows: the blood (2.61.44–46) and the thigh (2.63.14) |
 | BHM_P | 3.91.25 – 3.117.18 ; 3.120.29 – 3.145.43 | 43 to 47 | 42–46 | wild beard, long matted hair | bark and black deerskin under a huge scale cuirass; sword, quiver, bow (3.91.26–28) | gold | As YUD_P |
+| BHM_Q | 3.146.14 – 3.153.31 | 47 | ~46 | wild beard, long matted hair | black deerskin and bark; gold armlets (3.151.11), sword, gold-backed bow, Maya's mace | a cuirass | The one time in the forest the CE puts gold on him. The guards ask about exactly this: a muni's dress and weapons (3.151.12–15) |
 | BHM_F | 4.7.1 – 4.64.37 | 53 to 54 | 52–53 | hair tied up | very dark clothes; a ladle, a spatula and a bare black sword (4.7.1) | mace, gold, Maya's mace | Ballava the cook |
 | BHM_G | 4.65.1 – 5 ; 12 – 15 | 54 to 72 | 53–71 | beard, greying | red-and-gold silk, gold armlets | | |
 | BHM_H | 5.150 – 11 | 55 | ~54 | beard | bronze-scaled armour, Maya's mace, lion banner | | The war |
@@ -390,7 +391,8 @@ These people have one look, or two far apart. The window is what matters.
 | SBK_A | 3.141.24 – 3.141.29 ; 3.174.12 – 3.174.15 | — | 50 | King of the Kuṇindas; keeps the chariots and servants while they climb. The same dress when they come back (B17) |
 | HAN_A | 3.146.59 – 3.149.1 ; 3.150.1 – 3.150.15 | — | ancient | On the slab, then sitting, then standing for the embrace: the pose belongs to the shot |
 | HAN_B | 3.149.2 – 3.149.52 | — | ancient | He draws in this body only at 3.150.1, so the teaching (3.149.17–52) is spoken from this height |
-| JTS_A | 3.154 – 3.154.61 | — | ageless | |
+| JTS_A | 3.153.28 – 3.154.5 | — | ageless | He waits on them daily and tries their bows (3.154.3–4). Seen first in the crowd at the lake [DESIGN] |
+| JTS_B | 3.154.5 – 3.154.61 | — | ageless | |
 | NAH_A | 3.175 – 3.178 | — | ageless | |
 | JYD_A | 3.248 – 3.256.9 | 52 | ~50 |  |
 | JYD_C | 3.256.9 – 3.256.30 | 52 | ~50 | Five tufts of hair (3.256.9) |
@@ -404,7 +406,7 @@ These people have one look, or two far apart. The window is what matters.
 | UMA_A | 3.40.1 – 3.41.26 | — | ageless | |
 | YAM_A | 3.42 | — | ageless | |
 | VRN_A | 1.216.1 – 1.218.50 ; 3.42 | — | ageless | |
-| KUB_A | 3.42 | — | ageless | |
+| KUB_A | 3.42 ; 3.152.23 – 3.152.25 | — | ageless | |
 | MTL_A | 3.43.1 – 3.172 | — | ageless | |
 | SHC_A | 3.42 – 3.48 | — | ageless | |
 | CTS_A | 3.43 – 3.48 | — | ageless | Teacher in Indra's city |
@@ -474,7 +476,7 @@ The checker reads this table. Every row is a deliberate choice: a memory, a visi
 
 Only the looks in this list may have a weapon or armour inside their description. The checker stops everything else.
 
-- **The five brothers:** YUD_O, YUD_H, BHM_O, BHM_N, BHM_F, BHM_H, ARJ_O, ARJ_U, ARJ_N, ARJ_L, ARJ_F, ARJ_X, ARJ_H, NAK_O, NAK_N, NAK_H, SAH_O, SAH_N, SAH_H, YUD_P, BHM_P, NAK_P, SAH_P
+- **The five brothers:** YUD_O, YUD_H, BHM_O, BHM_N, BHM_F, BHM_H, ARJ_O, ARJ_U, ARJ_N, ARJ_L, ARJ_F, ARJ_X, ARJ_H, NAK_O, NAK_N, NAK_H, SAH_O, SAH_N, SAH_H, YUD_P, BHM_P, BHM_Q, NAK_P, SAH_P
 - **Karṇa (born armour, or ordinary armour after 3.294):** KRN_A, KRN_Y, KRN_B, KRN_F, KRN_C, KRN_E
 - **The Kauravas:** DUR_O, DUR_E, DUH_O, DUH_C, YUY_B, LKM_A, DSN_A
 - **The elders:** BHS_F, BHS_V, BHS_D, BHS_E, PAN_C, SMD_A, DRO_D, KRP_B, ASW_B, BHU_A

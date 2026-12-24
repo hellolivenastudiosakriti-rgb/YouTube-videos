@@ -928,6 +928,10 @@ The whole tale is `EXT`.
 - Lines (CE): Bhīma: "I am Bhīmasena, next after Dharmaputra; Pāñcālī saw a saugandhika; I come to do what my lawful wife wants" (3.152.1–3). Rākṣasas: "This is Kubera's pleasure-ground." Bhīma: "Kings do not beg; that is eternal dharma. This lake was born of a mountain stream; it belongs equally to all beings" (3.152.8–11).
 - Lines (CE): rākṣasas: "Seize him, bind him, cut him; let's cook and eat Bhīmasena" (3.152.14). With his gold-plated mace he kills more than a hundred (3.152.18); the rest flee to Kailāsa. The water restores his strength (3.152.22).
 - Lines (CE): Kubera laughs: "Let Bhīma take the lotuses as he likes; I know it is for Kṛṣṇā" (3.152.24).
+- They see him "in deerskins, wearing gold armlets, armed, sword girt, unafraid" (3.151.11–12): look `BHM_Q`.
+- Lines (CE), exact: "Slighting him, you want to take the lotuses by force; how then do you call yourself Dharmarāja's brother?" (3.152.7). "I do not see the lord of wealth here; and even if I saw him, I could not beg" (3.152.8). "Let Bhīma take the lotuses as he likes. It is for Kṛṣṇā: this is known to me" (3.152.24).
+- ⚠ Not CE: *0757–*0765.
+- Film: B14.1–B14.2.
 
 **VA-15-02 · "What have you done?"** · `MAIN` · CE 3.153
 - Omens: wind with gravel, a meteor, the sun dark, an earthquake (3.153.2–5). Lines (CE): Yudhiṣṭhira: "Is he doing something rash?" Draupadī, smiling, tells of the lotus (3.153.12–15).
@@ -935,6 +939,9 @@ The whole tale is `EXT`.
 - They find Bhīma on the bank, mace raised "like Death at the end of the world", among slain yakṣas (3.153.24–25).
 - Lines (CE): Yudhiṣṭhira embraces him again and again: "Kaunteya, what have you done? A rash act, displeasing even to the gods; don't do it again if you want to please me" (3.153.26–27). The guards are pacified (3.153.29–31).
 - ⚠ Not CE: App. 17.
+- Lines (CE), exact: "Pāñcālī, does Bhīma perhaps want to do something? Or has that hero, who loves rash acts, already done one?" (3.153.10). "That saugandhika brought by the wind I lovingly set before Bhīmasena today, and I told him: 'If you see many like it, take them all and come quickly'" (3.153.13–14). "Kaunteya, what have you done? Bless you; this was rash, and displeasing even to the gods. If you wish to please me, it must not be done again" (3.153.26–27).
+- Knot: at 3.146.12 she takes the first flower to Dharmarāja; here she says she "set it before" (*upapāditam*, or "gave it to") Bhīma. Both stand.
+- Film: B14.3–B14.4.
 
 ---
 
@@ -945,11 +952,16 @@ The whole tale is `EXT`.
 - Lines (CE): Yudhiṣṭhira, being carried: "You ate our food and lived in our shelter… give back our weapons and take Draupadī by fighting… touching this woman you have drunk poison" (3.154.8–18). He makes himself heavy, and the demon slows (3.154.19).
 - Lines (CE): Sahadeva: "If the sun sets with this rākṣasa alive, I will never again call myself a kṣatriya. Ho, rākṣasa, stand! I am Sahadeva Pāṇḍava" (3.154.23–27).
 - ⚠ Not CE: Sahadeva snatching the sword "Kauśika" (*0777).
+- Lines (CE), exact: Jaṭāsura: "A brāhmaṇa, skilled in mantras, the best of all who know weapons" (3.154.3). Yudhiṣṭhira: "Fool, your dharma is wasting away, and you do not see it" (3.154.8); "honoured and at ease under our roof, having eaten our food, how can you carry us off?" (3.154.14); "by touching this human woman, rākṣasa, you have drunk poison stirred in a jar" (3.154.18). Sahadeva: "Kill me and take them, or be killed and sleep here today!" (3.154.27).
+- ⚠ Not CE: "a pupil of Rāma Jāmadagnya" (*0773).
+- Film: B14.5–B14.6.
 
 **VA-16-02 · Bhīma's oath; the fight** · `MAIN` · CE 3.154.28–61
 - Bhīma appears "like Indra with the vajra" (3.154.28). Lines (CE): "I knew you when you examined our weapons, but you were a guest in brāhmaṇa form (3.154.32–33)… you go the way of Baka and Hiḍimba" (3.154.35–36).
 - Lines (CE): Bhīma stops the twins, laughing: "Watch; I swear by myself, my brothers, dharma, good deeds and sacrifices that I will kill him" (3.154.43–44).
 - Trees "like Vālin and Sugrīva" (3.154.49), rocks, wrestling; he cuts off the head with his forearm (3.154.56–60).
+- Lines (CE), exact: "I knew you when you were trying our weapons" (3.154.32). "You have swallowed the hook that hangs on Time's line" (3.154.35). "I am enough for this rākṣasa; watch!" (3.154.43).
+- Film: B14.6–B14.7.
 
 ---
 

@@ -151,10 +151,11 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C03_G | The saugandhika lotus (S31) | FLOW | delicate wonder: one bansuri and a few plucked notes, like something turning in the air | 0:28 |
 | MUS_P2C03_H | "Who is this Hanumān?"; the tail (S34–S35) | FLOW | THM_BHIMA as a comic swagger, very light under the talk; it stumbles at the left hand, strains at both arms, and stops on his shame | 1:20 |
 | MUS_P2C03_I | Hanumān's form; the embrace; the promise (S37–S38) | FLOW | a small tender line; THM_KALA swells to its full size for the form; tender again in the embrace; one deep brass phrase at "on Vijaya's banner" | 1:32 |
-| MUS_P2C03_J | Kubera's lake, Jaṭāsura | FLOW | short brutal action | 2:00 |
+| MUS_P2C03_J | The fight in the lake; the fight in the wood (S40, S45) | FLOW | short brutal action: skins and low brass, no melody; cut dead by Kubera's laugh, and in the wood by the fruit | 0:58 |
 | MUS_P2C03_K | Hāstinapura's fear; Kāmyaka; "so be it" (S03–S05) | FLOW | low THM_KALA pulse under the blind king; THM_VAN for Kāmyaka; one phrase of THM_KRISHNA at "so be it" | 1:00 |
 | MUS_P2C03_L | The low flight to Badarī (S30) | FLOW | Ghaṭotkaca's deep even drums, like big slow wings, under an opening string line; it widens at Kailāsa and ends on one small bell | 0:34 |
 | MUS_P2C03_M | The gandharvas' song of Rāma, far off (S36) | FLOW | high voices and one vīṇā from far across a valley, wordless, very old and very happy | 0:26 |
+| MUS_P2C03_N | Sahadeva against the sunset (S44) | FLOW | one low string held like a drawn bow, slowly tightening; it stops when Bhīma appears | 0:20 |
 | MUS_P2C04_A | Arjuna returns | FLOW | THM_ARJUNA radiant | 1:30 |
 | MUS_P2C04_B | Nivātakavacas / Hiraṇyapura | FLOW | underwater and sky battle cue | 2:30 |
 | MUS_P2C04_C | The python | FLOW | coiling suspense | 1:30 |
@@ -620,6 +621,9 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | VOX_U70 | The dice as golden birds (puppet inlay) | several small bright voices speaking as one, mocking (3.58.15) | Creative · 0.85 · 0.4 |
 | VOX_U71 | Karkoṭaka (puppet inlay) | an old nāga's deep, dry, friendly voice (3.63.13–20) | Natural · 0.85 · 0.25 |
 | VOX_U72 | Akṛtavraṇa | an old fighter's dry, level voice; he says terrible numbers without raising it (3.117.9) | Natural · 0.85 · 0.25 |
+| VOX_U73 | The Krodhavaśa rākṣasas | broad, rough, slow voices; one speaks, the rest growl under him (3.151.14; 3.152.4–7, 14) | Creative · 0.85 · 0.35 |
+| VOX_U74 | Jaṭāsura as a brāhmaṇa | a smooth, modest, well-taught voice, a shade too pleased with itself (3.154.3) | Natural · 0.85 · 0.25 |
+| VOX_U75 | Kubera | a rich, round, unhurried voice with laughter in it (3.152.24) | Natural · 0.85 · 0.3 |
 | VOX_CROWD | Crowd lines ("धिक्!", "भीष्म!", "अर्जुन!") | build from 12 different utility voices, each line generated 3× with slight variation, layered and panned | — |
 
 ---

@@ -1228,6 +1228,7 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 | DRP_D | Draupadi · Vanavāsinī | ~43 |
 | YUD_E | Yudhishthira · Vanavāsī | ~47 |
 | BHM_E | Bhima · Vanavāsī | ~46 |
+| BHM_Q | Bhima · On the quest for the lotus | ~46 |
 | NAK_E | Nakula · Vanavāsī | ~44 |
 | SAH_E | Sahadeva · Vanavāsī | ~44 |
 | LMS_A | Lomasha · — | 70 |
@@ -1238,3 +1239,24 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 - `LOC_BADARI`: Nara and Nārāyaṇa's hermitage
 - `LOC_GANDHAMADANA`: passed by Pāṇḍu; the Pāṇḍavas' climb
 - `LOC_KADALI_GROVE`: the plantain grove of Hanumān
+
+## B14 · The lotus lake; Jaṭāsura · year 47
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| DRP_D | Draupadi · Vanavāsinī | ~43 |
+| YUD_E | Yudhishthira · Vanavāsī | ~47 |
+| BHM_E | Bhima · Vanavāsī | ~46 |
+| BHM_Q | Bhima · On the quest for the lotus | ~46 |
+| NAK_E | Nakula · Vanavāsī | ~44 |
+| SAH_E | Sahadeva · Vanavāsī | ~44 |
+| GHT_A | Ghatotkacha · Born of Hiḍimbā | ageless |
+| KUB_A | Kubera · — | ageless |
+| LMS_A | Lomasha · — | 70 |
+| JTS_A | Jatasura · The brāhmaṇa | ageless |
+| JTS_B | Jatasura · The rākṣasa | ageless |
+
+**Places:**
+- `LOC_BADARI`: Nara and Nārāyaṇa's hermitage
+- `LOC_GANDHAMADANA`: passed by Pāṇḍu; the Pāṇḍavas' climb
+- `LOC_KUBERA_LAKE`: the lotus lake of Kubera
