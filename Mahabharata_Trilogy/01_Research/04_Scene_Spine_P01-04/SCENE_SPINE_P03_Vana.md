@@ -794,14 +794,15 @@ The whole tale is `EXT` (a cutaway at most in the film).
 ## Act 10 · Māndhātṛ, Jantu, the gate of Kurukṣetra, the hawk and the dove (CE 3.126–3.131)
 
 **VA-10-01 · Māndhātṛ: the king who bore a son** · `EXT` · CE 3.126
-- The childless Yuvanāśva, parched after a fast, drinks at night the mantra-charged water the sages left for his wife. Bhṛgu's son: "You yourself will bear the son."
+- The childless Yuvanāśva, "yoked by himself to himself by the rule", his heart dry with thirst (3.126.8), drinks at night the mantra-charged water the sages left for his wife. Bhṛgu's son: "You yourself will bear the son."
 - After a hundred years the son breaks out of his left side and the king does not die (3.126.25–26). Indra puts his forefinger in the baby's mouth: "He will suck me" (māṃ dhāsyati) — hence "Māndhātṛ" (3.126.27–28).
+- ⚠ Not CE: that he was worn by a fast (*0614; also in Ganguli). This card had it as CE until 24 Dec.
 - He gets half of Indra's throne, makes it rain in a twelve-year drought "while Indra watched" (3.126.39), and kills the Gāndhāra king. His sacrificial ground is in the middle of Kurukṣetra.
 
 **VA-10-02 · Somaka and Jantu** · `EXT` · CE 3.127–3.128
 - Somaka has a hundred wives and one son, Jantu. An ant bites the boy; all hundred mothers wail. Lines (CE): Somaka: "Fie on having one son." The priest: "Sacrifice Jantu; the mothers will smell the smoke and bear a hundred sons; Jantu will be reborn with a golden mark on his left side" (3.127.19–21).
 - The mothers pull the boy by the right hand, the priest by the left, "like ospreys crying"; he is offered. A hundred sons are born, Jantu the eldest.
-- In the afterlife Somaka sees the priest burning in hell and takes his place. Lines (CE): "I want no heaven without him; equal deed, equal fruit." They go to heaven together (3.128.10–17).
+- In the afterlife Somaka sees the priest burning in hell, asks to take his place, and shares the fire with him for an equal time. Lines (CE): "I want no heaven without him; equal deed, equal fruit." They go to heaven together (3.128.10–17).
 
 **VA-10-03 · The gate of Kurukṣetra: "From here I see Arjuna"** · `MAIN` (short) · CE 3.129
 - Yayāti's sacrifice, the earth sinking under his altars; a piśācī with mortars for ornaments: "spend the night, not two".
@@ -821,6 +822,19 @@ The whole tale is `EXT` (a cutaway at most in the film).
 - He cuts piece after piece; the dove stays heavier; he climbs onto the scale himself (3.131.25–27). "I am Indra; this is Agni; your fame will last as long as men tell it."
 - ⚠ Not CE: "killing a brāhmaṇa or a cow equals abandoning a refugee" (*0642); "all sacrifices on one side, a saved life on the other" (*0643).
 - The king in the CE Vana is Uśīnara (ruler of the Śibis, 3.131.20), not "Śibi".
+
+**Series: `S23_Tula.md` (24 Dec, 79:55)** tells cards VA-10-01 to VA-10-05 whole, all 157 verses. Found while writing it:
+- One question runs through the three tales: what is equal (*sama*: 3.126.3, 10, 24; 3.128.15–16; 3.131.23, 27) and what is heavy or light (3.127.16; *gurulāghava* 3.131.11–12). Hence the title.
+- Uśīnara "exceeds" Indra (*atyaricyata*, 3.130.17); the dove "exceeds" his flesh (*vyatiricyate*, 3.131.26): the same root.
+- The hawk: "when you know the way, do not climb (*āruha*) the stem of a plantain" (3.131.19); the king "himself climbed (*āruroha*) the scales" (3.131.27). *mārgam ājñāya* is "knowing the way", not "without knowing it".
+- The CE does not say whether the scales came level, nor what became of the king's body (*0648 heals it).
+- The CE has two names for the king of the dove: Uśīnara here; Śibi in 1.2.115 and 13.66.9 (which names Lomaśa as the teller); "Śibi Auśīnara" gives his flesh in 3.199.6 and 14.93.75. The Śibi telling with other tests is Appendix I, no. 21.
+- All three kings sit in Yama's hall (2.8.8, 13) and stand in one verse of cow-givers (13.75.25).
+- Śakuntalā's scales: a thousand horse sacrifices against truth, and truth is heavier (1.69.22). Yuvanāśva has offered the thousand (3.126.6) and owns the truth in one word (3.126.17). In 1.69.21 truth is also better than a hundred sons.
+- The piśācī's verse (3.129.9) comes back in Karṇa's mouth with milk for curds and another end (8.30.42), and "let no ārya stay there two days" (8.30.43).
+- Why the Sarasvatī vanished is told again in 9.36.1–2, with other names for the people she hated.
+- Another Māndhātṛ telling: 12.29.74–84. Half of Indra's seat: 3.126.35, and Arjuna in 3.45.10, 3.164.52.
+- For Part 4: Somaka stays in the fire with his priest (3.128.14–16); Yudhiṣṭhira stays at the edge of hell with his brothers (18.2.52). Uśīnara will not hand back the dove; Yudhiṣṭhira will not leave the dog, and names the handing back of a refugee (17.3.15).
 
 ---
 

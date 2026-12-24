@@ -407,7 +407,7 @@ Every C and S line of 3.126–3.131, and every line of the star passages *0612�
 
 ### What the CE says
 - **3.126, Māndhātṛ:**
-  - Yuvanāśva of the Ikṣvākus has performed a thousand horse sacrifices and has no son. He retires to the forest and, **parched after a fast, enters Bhṛgu's hermitage at night**.
+  - Yuvanāśva of the Ikṣvākus has performed a thousand horse sacrifices and has no son. He retires to the forest and, **yoked to himself by the rule of the śāstra, his heart dry with thirst, enters Bhṛgu's hermitage at night** (3.126.8; the fast is star passage *0614, in Ganguli, not CE).
   - There the sages have left a **jar of mantra-charged water meant for his wife**, so that she would bear an Indra-like son. While they sleep he drinks it.
   - Bhṛgu's son: "it is done; it is fate; **you yourself will bear the son**."
   - After a hundred years **the son breaks out of his left side and the king does not die** (3.126.25–26).
@@ -1574,6 +1574,7 @@ Every line of L2 11068–11483.
 CXXVI = 3.126 · CXXVII = 3.127 · CXXVIII = 3.128 · CXXIX = 3.129 · CXXX = 3.130 · CXXXI = 3.131.
 
 ### Non-CE material Ganguli prints
+- *0614: the king had observed a fast.
 - *0616: "nor wilt thou suffer labour pains".
 - *0619: the gods ask "what will he suck?".
 - *0621: the Vaiśaṃpāyana link to Somaka.
@@ -1584,7 +1585,7 @@ CXXVI = 3.126 · CXXVII = 3.127 · CXXVIII = 3.128 · CXXIX = 3.129 · CXXX = 3.
 - *0647: Uśīnara ascends to heaven "in a radiant shape".
 
 ### Non-CE material Ganguli does NOT print
-- *0612–*0615, *0617, *0618, *0620, *0622–*0628.
+- *0612, *0613, *0615, *0617, *0618, *0620, *0622–*0628.
 - **\*0630:** a 15-line doublet of the Kauśikī and Viśvāmitra passage, misplaced here.
 - *0631–*0637, *0640, *0641, *0643–*0646.
 - *0648: the gods restore Uśīnara's body.

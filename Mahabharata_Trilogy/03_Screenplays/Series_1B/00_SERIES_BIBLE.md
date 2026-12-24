@@ -120,6 +120,16 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | SRY_A | CH_SHARYATI | King Śaryāti (3.122.5–25; 3.124.1–3.125.9); elsewhere a son of Manu (1.70.13; 13.31.6) | ~50 | broad chest, open loud face, white and saffron silk; looks away when he is ashamed [DESIGN] | S22 |
 | SUK_A | CH_SUKANYA | Sukanyā, his only daughter, "decked with every ornament" (3.122.6–25) | ~20, a grown woman | quick bright walk "like lightning" (3.122.10), one long flame-red cloth, bangles, gold [DESIGN: colours] | S22 |
 | SUK_B | CH_SUKANYA | The same in the forest (3.122.26–3.125.10) | ~21–24 | one coarse undyed cloth, wrapped to the throat; mud on her feet (3.123.7); bare wrists; a strip of cloth in her hand or hair [DESIGN]. Never shown uncovered | S22 |
+| YVN_A | CH_YUVANASHVA | Yuvanāśva of Ikṣvāku's line, "Saudyumni" (3.126.5–26) | ~50, then a hundred years more | broad, tired, kindly; bark cloth; under his left ribs a light that grows from a glow-worm to a lamp [DESIGN] | S23 |
+| BGV_A | CH_BHARGAVA_RISHI | "The delight of the Bhṛgus", the great seer who made the offering (3.126.9–24); the CE does not name him | ~60 | lean, copper skin of the Bhṛgus, a face that is always reckoning [DESIGN]; not BHG_A and not Cyavana | S23 |
+| MDH_A | CH_MANDHATRI | Māndhātṛ, grown (3.126.29–41) | looks ~18, later ~30 | thirteen *kiṣku*s tall (3.126.29): always from below, or only his knees; a shy laugh; bright as a second sun; armour, the bow Ājagava, arrows of horn (3.126.31) | S23 |
+| SMK_A | CH_SOMAKA | King Somaka (3.127.2–3.128.9) | ~30 in one shot, then ~70 | white beard, thin hands that shake, good clothes worn carelessly [DESIGN] | S23 |
+| SMK_B | CH_SOMAKA | The same in the other world (3.128.10–17), "lotus-eyed" | looks ~30 | young, plain white, a bright road under his feet that he leaves [DESIGN] | S23 |
+| RTV_A | CH_SOMAKA_RITVIJ | Somaka's priest (*ṛtvij*, *yājaka*, *guru*) (3.127.8–3.128.5); the CE does not name him | ~55 | still, learned, exact; clean white cotton; hands that shine with ghee [DESIGN] | S23 |
+| RTV_B | CH_SOMAKA_RITVIJ | The same in the fire of hell (3.128.10–17) | — | the same man seated inside the altar he built; no wounds shown; hands that go on making the offering [DESIGN] | S23 |
+| JNT_A | CH_JANTU | Jantu, the one son of a hundred mothers (3.127.4–11) | ~4 | round cheeks, a clay ox in his hand [DESIGN]. Never shown in fear or at the rite: only one small right hand and one small left | S23 |
+| JNT_B | CH_JANTU | Jantu born again, eldest of the hundred (3.128.7–8) | newborn | a golden mark on the left side | S23 |
+| USN_A | CH_USHINARA | Uśīnara, king of the Śibis (3.130.17–3.131.31) | ~50 | a plain straight face, one cotton cloth, ghee on his hands; kin to his son SIB_A (S09). After the scales: a very thin figure wrapped in white from head to foot; no wound, no blood | S23 |
 
 ## 3. New places
 
@@ -141,7 +151,7 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | LOC_GANGADVARA | Gaṅgādvāra, "equal to heaven's door" (3.80.13; 3.82.23) | green hills open like two hands, the river comes out cold and fast onto the plain; a stone ghāṭ, a grass hut, a few pilgrims; the tīrthas of 3.82.24–31 are all in sight of the seat [DESIGN]. The same place as the Gaṅgādvāra state of LOC_GANGA_NIGHT (Arjuna and Ulūpī, A24), two generations earlier | S18, S19 |
 | LOC_PUSHKARA | Puṣkara (3.80.41–58) | a round lake between sand hills, lotuses, a ring of old stones | S18 |
 | LOC_PARIKRAMA_WEST | The western road (3.80.59–133) | dry gold country: rose-apple shade, the green gate of Kaṇva's grove, white rocks on the Narmadā, one lonely mountain (Arbuda), the western sea-coast, five rivers, the Devikā; at each tīrtha one rough stone with a painted sign [DESIGN] | S18 |
-| LOC_VINASHANA | Where the Sarasvatī goes under the desert (3.80.118–122) | a shining river that walks into the sand and stops; dunes; three springs far apart | S18 |
+| LOC_VINASHANA | Where the Sarasvatī goes under the desert (3.80.118–122) | a shining river that walks into the sand and stops; dunes; three springs far apart | S18, S23 |
 | LOC_SARASVATI_BANK | The tīrthas of Kurukṣetra along the Sarasvatī (3.81.7–172) | a clear slow river, reeds, old trees, pools, low earth mounds; the level field of LOC_SAMANTAPANCHAKA always at the edge of the frame [DESIGN] | S18 |
 | LOC_HIMAVAT_TIRTHAS | Foothills and high tīrthas (3.82.1–52, 127–132) | a spring under an anthill and a plakṣa tree; terraces of greens; snow, blue ice, the sources of the Yamunā and the Sindhu; the Grandfather's lake; Gaurī's white peak | S18 |
 | LOC_GANGA_PLAIN_TIRTHAS | The great plain: Sarayū, Gomatī, Gaṇḍakī, Śālagrāma, Campā, Śṛṅgaverapura (3.82.58–112, 133–143; 3.83.62–64) | wide brown and silver rivers, mist, ferry ghāṭs, black round stones in one river bed [DESIGN] | S18 |
@@ -186,6 +196,12 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | LOC_CYAVANA_SARAS | Cyavana's lake (3.121.20; 3.122.1–3.124.3; 3.125.10–12) | small, round, loud with birds (3.125.11); an anthill, shoulder-high, on the bank; a leaf hut; palāśa trees in flower. Always one locked frame that serves both the tale and the listeners [DESIGN] | S22 |
 | LOC_SHARYATI_YAJNA | Śaryāti's hall of sacrifice beside the lake (3.121.20; 3.124.6–3.125.9) | bamboo and flowers, a brick altar, one row of soma cups; the roof is blown off by Mada [DESIGN] | S22 |
 | LOC_ARCHIKA | The Ārcīka mountain, with the Yamunā below (3.125.13–23) | trees in flower and fruit at once, hundreds of small mossy shrines, three peaks and three springs; Indra's spring; the river at sunset [DESIGN] | S22 |
+| LOC_YAMUNA_KSHETRA | The Yamunā at the edge of Kurukṣetra (3.126.42; 3.128.18; 3.129.2–18; 3.130.17) | a low bank, old giant bricks under the grass, one big tree, a bathing place; two thin streams that come in from both sides, the Jalā and the Upajalā; the river as a mirror in which far lands are seen (3.129.17) [DESIGN] | S23 |
+| LOC_MANDHATRI_YAJNA | Māndhātṛ's altars and wars (3.126.32–42) | altars from edge to edge of the earth, everything built for a giant [DESIGN] | S23 |
+| LOC_SOMAKA_GRIHA | Somaka's palace (3.127.2–21; 3.128.1, 6–8) | one long passage with a hundred doors and a lamp at every door; an open court with a mat; the council hall [DESIGN] | S23 |
+| LOC_SOMAKA_ASHRAMA | Somaka's place of sacrifice, later his hermitage (3.128.2–5, 18–19) | river grass, a square brick altar, ospreys over the water; in the frame story overgrown and quiet [DESIGN] | S23 |
+| LOC_NARAKA_AGNI | The hell where the priest burns (3.128.10–17) | darkness without walls; one fire, square, the same altar brick for brick; a bright road that passes it by [DESIGN] | S23 |
+| LOC_USHINARA_YAJNA | Uśīnara's hall of sacrifice between the Jalā and the Upajalā (3.130.17–3.131.30) | open posts, a yūpa, two plantains at the door, a white curtain, the great brass scales for the gold of the gifts [DESIGN] | S23 |
 
 ## 4. New extras and creatures
 
@@ -240,6 +256,10 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | X_SHARYATI_SAINYA | Śaryāti's army (3.122.13–25; 3.124.1): white and saffron, drums; a drummer who is always in the worst place [DESIGN] | S22 |
 | CR_GOLD_COW | The golden cows made by Viśvakarman for Gaya's gifts (3.121.11): life-size, garlanded | S22 |
 | CR_MADA | Mada, "Intoxication", the great asura from the fire (3.124.19–3.125.8): one jaw on the earth and one in the sky, four fangs of a hundred yojanas and the others of ten, like ramparts, like spear-points; arms like mountains, ten thousand yojanas each; eyes like sun and moon; a tongue like lightning. Never whole in the frame; before and after he is only a red-gold breath of haze [DESIGN] | S22 |
+| X_YUVANASHVA_RANI | Yuvanāśva's wife (3.126.10), for whom the water was meant: patient, amused, ageing beside him [DESIGN] | S23 |
+| X_SOMAKA_RANI | The hundred wives of Somaka, Jantu's hundred mothers (3.127.2–3.128.8): a hundred colours, bangles, one circle | S23 |
+| CR_HAWK_DOVE | The hawk and the dove: Indra and Agni (3.130.19–3.131.28). The hawk: big, dark, still, speaks like a good advocate. The dove: white, a handful, no voice; at the end its wings are fire [DESIGN]. Real birds in every way except the voice and the eyes | S23 |
+| CR_PISHACHI | The piśācī with mortars for ornaments (3.129.8–10): long arms, round shining eyes, two wooden mortars as earrings that knock together, many teeth, the warmth of a neighbour [DESIGN] | S23 |
 
 ## 5. The episodes
 
@@ -254,5 +274,6 @@ Built from `src/` by `tools/build_series.py --series 1B`. The verse range is eve
 | S20 | नाव पर आश्रम | 3.110–3.113 | 39:10 |
 | S21 | इक्कीस बार | 3.115–3.117 | 36:45 |
 | S22 | मद | 3.121–3.125 | 55:35 |
+| S23 | तुला | 3.126–3.131 | 79:55 |
 
-To come, in this order: S23 Māndhātṛ, Somaka, the hawk and the dove; S24 Aṣṭāvakra; S25 Yavakrīta; S26 and S27 Mārkaṇḍeya; S28 Skanda; S29 Mudgala; S30 Rāma; S31 Sāvitrī. The card ranges are in `06_Story_Design_P01-04/STORY_DESIGN_1B_Vana_Virata.md`, section 6.
+To come, in this order: S24 Aṣṭāvakra; S25 Yavakrīta; S26 and S27 Mārkaṇḍeya; S28 Skanda; S29 Mudgala; S30 Rāma; S31 Sāvitrī. The card ranges are in `06_Story_Design_P01-04/STORY_DESIGN_1B_Vana_Virata.md`, section 6.

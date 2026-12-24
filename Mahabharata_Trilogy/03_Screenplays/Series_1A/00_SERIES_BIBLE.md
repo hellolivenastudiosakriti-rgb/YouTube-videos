@@ -191,7 +191,7 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | LOC_VEDA_HOUSE | Veda's house (1.3.83) | a brāhmaṇa's mud-walled house round a swept courtyard, one lamp niche, a plain clay altar [DESIGN] | S02 |
 | LOC_PAUSHYA_PALACE | King Pauṣya's palace (1.3.106) | a small painted timber palace, an audience porch, inner rooms with silk and lamps [DESIGN] | S02 |
 | LOC_TAKSHAKA_WORLD | The nāga world under the hole (1.3.138) | black wet stone, green light without a source, coils that turn out to be pillars; the loom and the wheel stand in the only white light [DESIGN] | S02 |
-| LOC_BHRIGU_ASHRAMA | Bhṛgu's hermitage (1.5.13) | a large leaf hut and a separate fire-hall under tall trees, river mist at dawn, wild fruit on a leaf plate [DESIGN] | S03 |
+| LOC_BHRIGU_ASHRAMA | Bhṛgu's hermitage (1.5.13) | a large leaf hut and a separate fire-hall under tall trees, river mist at dawn, wild fruit on a leaf plate [DESIGN] | S03; 1B S23 |
 | LOC_STHULAKESHA_ASHRAMA | Sthūlakeśa's hermitage by a river (1.8.6–9) | huts on a grassy river bank, flowering creepers, a play-ground worn into the grass [DESIGN] | S03 |
 | LOC_RURU_FOREST | The deep forest (1.9.1, 20) | dense old forest, fallen leaves, one pool; the same place at night with the messenger and by day with the ḍuṇḍubha [DESIGN] | S03 |
 | LOC_ANCESTOR_PIT | The great pit where the forefathers hang (1.13.11) | a round dry shaft in empty scrubland; one tuft of vīraṇa grass on its lip; no floor to be seen | S04, S06 |
@@ -235,7 +235,7 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | LOC_VASISHTHA_ASHRAMA | Vasiṣṭha's hermitage (1.165.6; 1.167.1; 1.169.1) | a small thatched hut, a cow-shed, a hundred seats of grass under one great tree, a low fence | S12 |
 | LOC_SHAKTI_ROAD | The path for one through the king's hunting forest (1.166.3; 1.167.16; 1.173.6) | a ledge between rock and drop; beyond it dense forest and a spring | S12 |
 | LOC_AYODHYA | Ayodhyā, city of the Ikṣvākus (1.168.14–20) | white walls, wide sprinkled roads, high banners; at midnight one kitchen fire | S12 |
-| LOC_VIPASHA | The rivers Vipāśā and Śatadru (1.167.2–9) | a brown river in flood carrying trees; then a cold river that breaks into a hundred streams | S12 |
+| LOC_VIPASHA | The rivers Vipāśā and Śatadru (1.167.2–9) | a brown river in flood carrying trees; then a cold river that breaks into a hundred streams | S12; 1B S23 |
 | LOC_BHRIGU_HOUSES | The houses of the Bhṛgus (1.169.14–18) | a long row of low houses, a lamp on every threshold | S12 |
 | LOC_VARUNA_SEA | The great ocean, Varuṇa's house (1.166.44; 1.171.21) | a dark shore at night; under the water a sleeping horse's head of fire | S12 |
 | LOC_RAKSHASA_SATTRA | Parāśara's sacrifice of the rākṣasas (1.172.2–9) | three great fires on a black plain, sky lit like noon | S12 |

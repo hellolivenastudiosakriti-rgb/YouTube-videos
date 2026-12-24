@@ -236,6 +236,11 @@ One event, two tellings. **The first telling we film is the master.** The second
 | Sukanyā, Śaryāti's daughter | 3.122–3.123 (series S22) | 4.20.7 (film B29, Bhīma to Draupadī); 3.288.9 (film B22, Kuntī) | only the name; both heard it at the lake |
 | The four houses of Mada | 3.125.8 (series S22.39); the same four in 3.14.7 (film B05) | 16.4.14–31 (Part 4, the drinking at Prabhāsa) | a red-gold breath over the cups |
 | Śaryāti's sacrifice | 3.124 (series S22.30–40) | 7.60.18 (Part 3: Arjuna, Sātyaki, Kṛṣṇa on one chariot like Indra with the Aśvins) | three on one chariot in morning light |
+| "I will stay in the fire with him": Somaka | 3.128.12–16 (series S23.31–33) | 18.2.52 (Part 4: Yudhiṣṭhira at the edge of hell, "I will not go there; here I stay") | Yudhiṣṭhira's face beside the small fire on the Yamunā; the square altar, one bright road |
+| The one who came for refuge: the dove | 3.130.20–3.131.27 (series S23.49–60) | 17.3.7–15 (Part 4: the dog; 17.3.15 names the handing back of a refugee) | the brass scales with the beam still moving; the curtain; no wound is ever shown |
+| Half of Indra's seat | 3.126.35 (series S23.15, Māndhātṛ) | 3.45.10 (film B09, P2C03S02-01); 3.164.52 (film B16) | two equal shoulders on one seat |
+| The piśācī's verse | 3.129.9 (series S23.37–38) | 8.30.42–43 (Part 3: Karṇa to Śalya, with milk for curds and another end) | the sound of mortars, "ठक" |
+| The gate of Kurukṣetra, the five pools | 3.129.6, 11 (film B11.8; series S23.36, 39) | 9.54 (Part 3: the mace duel at Samantapañcaka) | the same field, the same light, the same five pools |
 | A son told to kill his mother | 3.116.11–14 (series S21.16–17) | 12.258 (Part 4, Cirakārin) | the same yard, the same chopping-block; this time he waits |
 
 ## 5. Before you shoot a return to an old place: the list
