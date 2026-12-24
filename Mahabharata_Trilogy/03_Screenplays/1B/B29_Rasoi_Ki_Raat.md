@@ -455,7 +455,7 @@ Every spoken line, with its verse. The Sanskrit is quoted only as a pāda for fi
 - **Who brought her into the hall?** Here the usher, "calling me a slave" (4.17.2). In 2.60 the usher only carries the message, and Duḥśāsana drags her by the hair (2.60.22–26). Both are in the CE. A star passage (*0354) repairs it.
 - **"That rogue" (4.17.5):** Yudhiṣṭhira or Virāṭa? See above.
 - **How much time is left?** "A month and a half" (4.20.13); two days later she tells the queen "thirteen days" (4.23.27).
-- **"Before the sun rises" (4.20.33):** the sun does rise on Kīcaka: he comes to her the next morning (4.21.6), and dies the night after. Bhīma answers this in B30 (4.21.1).
+- **"Before the sun rises" (4.20.33):** the sun does rise on Kīcaka: he comes to her the next morning (4.21.7), and dies the night after. Bhīma answers this in B30 (4.21.1).
 - **Buffaloes:** 4.18.2 adds them to the tigers and lions of 4.12.27–28.
 - **Nāḍāyanī Indrasenā (4.20.8):** a wife who followed a husband a thousand years old. The CE tells no more here.
 - **Who thinks what of the queen?** "She is afraid the king will want me" (4.20.16) is Draupadī's reading; Sudeṣṇā herself said it on the first day (4.8.20–26, B26).

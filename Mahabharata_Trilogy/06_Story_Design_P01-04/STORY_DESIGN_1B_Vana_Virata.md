@@ -809,6 +809,17 @@ How to read a note:
 - **SET@140:** he leaps out, not by the door, tears up a tree from beside the rampart and charges (4.22.17–19). "The gandharva comes with a tree raised!" (4.22.21). He sends 105 of them to Yama's house (4.22.25).
 - **QUIET@141:** the city is afraid. Virāṭa: "Tell the sairandhrī from me: go wherever you like" (4.23.8–10). At the kitchen door: "Homage to the gandharva king who freed me" (4.23.14–15). Bṛhannaḍā: "How were you freed?" (4.23.20). Draupadī: "Let the king bear with me for just thirteen days" (4.23.27).
 - **Not CE:** strangling or a fist-blow (App. 24, App. 25); a fire lit to show the body (*0449).
+- **Notes from the screenplay (24 Dec):**
+  - Nine scenes, 7:00, 35 spoken lines, 69 pādas checked. Speech 66%; thirty-seven seconds without a word in the fight.
+  - *Parāmr̥śat*, "touched, seized": her hand, her hair, Death (4.15.6; 4.15.7; 4.21.42).
+  - Bhīma and Kīcaka both say "so I will do, as you say" (4.21.1, 14, 36), and Draupadī traps Kīcaka with Bhīma's own sentence (4.21.3 = 4.21.16).
+  - "Lord of the army" (4.21.9) becomes the king's title only after Kīcaka is dead (4.23.6).
+  - She washes with the same half-verse after the kick and after the pyre (4.16.2 = 4.23.12). The dance hall of the night is the dance hall of the morning (4.23.17).
+  - The body is never shown: a wall of ankle-bells [DESIGN], her face, the torches.
+  - Not CE as well: Virāṭa's warning (App. 22); a white cloth (*0436); a woman's dress; a drum to cover the noise; the queen's reproach (*0490–*0491).
+  - Bhīma changes his dress before the tree (4.22.17): new look BHM_W.
+  - Production: `P2C06` old S13–S14 (4:15) become S13–S21 (7:00); old S15–S24 are now S22–S31. `P2C06` ≈124:00 – 161:30. Part 2 is 216:30.
+- **Screenplay:** `../03_Screenplays/1B/B30_Nrityashala.md` (v1, 24 Dec).
 
 **B31 · The Kuru council (2:22–2:26)**
 - **HOOK@142:** the spies: "they have vanished" (4.24.9–13), "and good news: Kīcaka… is dead". The caption for VI-05-01: "killed by gandharvas".

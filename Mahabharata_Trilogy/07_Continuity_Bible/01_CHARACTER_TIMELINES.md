@@ -64,7 +64,8 @@ Where the CE is silent, the detail is [DESIGN]. It is still locked.
 | BHM_U | 3.157.28 – 3.157.61 | 47 | ~46 | wild beard, long matted hair, a garland of gold on it (3.158.38) | black deerskin and bark; sword, gold-backed bow, quivers, Maya's mace; the conch when the shot names it | armlets (left with Vṛṣaparvan, 3.155.22), a cuirass | He arms himself after Draupadī's words (3.157.28) |
 | BHM_V | 3.157.62 – 3.159.35 | 47 | ~46 | as BHM_U | as BHM_U; the right upper arm pierced (3.157.62), from 3.158.10 tied with bark cloth [DESIGN]; from 3.159.25 the weapons lie on the ground | armlets, a cuirass | "wounded, yet no fear and no weakness" (3.158.39) |
 | BHM_Z | 3.232.21 – 3.235.25 ; 3.253.17 – 3.256.30 ; 3.295.11 – 3.298.28 | 52 to 53 | 51–52 | wild beard, long matted hair | uncuttable armour worked with river-gold (3.233.2) over bark and deerskin; quiver, great bow; the mace when a shot names it | armlets | As ARJ_Z |
-| BHM_F | 4.7.1 – 4.64.37 | 53 to 54 | 52–53 | hair tied up | very dark clothes; a churning-stick, a ladle and a bare black sword (4.7.1) | mace, gold, Maya's mace | Ballava the cook |
+| BHM_F | 4.7.1 – 4.22.16 ; 4.23.1 – 4.64.37 | 53 to 54 | 52–53 | hair tied up | very dark clothes; a churning-stick, a ladle and a bare black sword (4.7.1) | mace, gold, Maya's mace | Ballava the cook |
+| BHM_W | 4.22.17 – 4.22.30 | 54 | ~53 | hair loose over the face | one dark cloth, earth and ash on the skin [DESIGN]; the uprooted tree | rags, ladle, sword, any ornament | "He changed his dress" (*veṣaṁ viparivartya*, 4.22.17). The city sees a gandharva. By morning he is BHM_F again (4.23.14) |
 | BHM_G | 4.65.1 – 5 ; 12 – 15 | 54 to 72 | 53–71 | beard, greying | red-and-gold silk, gold armlets | | |
 | BHM_H | 5.150 – 11 | 55 | ~54 | beard | bronze-scaled armour, Maya's mace, lion banner | | The war |
 | BHM_I | 16 – 18 | 91 | ~90 | white beard | bark cloth | mace | |
@@ -496,6 +497,11 @@ The checker reads this table. Every row is a deliberate choice: a memory, a visi
 | P1C07S10 | DRP_B | One flash: the water of the Rājasūya's last bath on the same hair (2.60.23) |
 | P2C06S10 | DRP_L | One shot from 1A (`P1C07S31-05`): Kuntī takes leave of her at Hāstinapura (2.70.8), while she repeats Kuntī's words (4.18.29) |
 | P2C06S12 | DRP_D | One shot from B05 (`P2C01S20-06`): she covers her face with a hand soft as a lotus bud (3.13.109), while Bhīma holds the same hand, callused (4.20.1) |
+| P2C06S18 | YUD_E | One shot from B26 (`P2C05S41-13`): the five secret names are given under the śamī (4.5.30), while Draupadī calls them from the bier (4.22.12) |
+| P2C06S18 | BHM_E | One shot from B26 (`P2C05S41-13`): the five secret names are given under the śamī (4.5.30), while Draupadī calls them from the bier (4.22.12) |
+| P2C06S18 | ARJ_E | One shot from B26 (`P2C05S41-13`): the five secret names are given under the śamī (4.5.30), while Draupadī calls them from the bier (4.22.12) |
+| P2C06S18 | NAK_E | One shot from B26 (`P2C05S41-13`): the five secret names are given under the śamī (4.5.30), while Draupadī calls them from the bier (4.22.12) |
+| P2C06S18 | SAH_E | One shot from B26 (`P2C05S41-13`): the five secret names are given under the śamī (4.5.30), while Draupadī calls them from the bier (4.22.12) |
 
 ---
 

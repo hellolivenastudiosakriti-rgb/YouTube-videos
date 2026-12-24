@@ -373,10 +373,14 @@ VI-04-06 · Title · TAG · CE ref
 
 **VI-04-05 · The trap: the dance hall** · `MAIN` · CE 4.21.1–37
 - Lines (CE): Bhīma: "Today I will kill Kīcaka. In the dance hall the girls dance by day and go home at night; there is a strong bed there; there I will show him his dead forefathers (4.21.2–4). No one must see you arrange it" (4.21.5).
-- Lines (CE): Kīcaka, next morning: "I kicked you in the hall as the king watched, and you found no protection. He is king of the Matsyas only in name; I am the real king, the lord of the army (4.21.7–9). A hundred niṣkas a day, a hundred slave-women, a chariot with mules" (4.21.10–11).
+- Lines (CE): Kīcaka, next morning: "I kicked you in the hall as the king watched, and you found no protection. He is king of the Matsyas only in name; I am the real king, the lord of the army (4.21.7–9). A hundred niṣkas at once, a hundred slave-women, a chariot with mules" (4.21.10–11).
 - Lines (CE): Draupadī: "No friend or brother must know (4.21.12–13)… go to the dance hall in the dark" (4.21.16–17). Half a day feels like a month (4.21.18). Kīcaka adorns himself; his beauty blazes "like a lamp's wick just before it goes out" (4.21.19–23).
 - Lines (CE): Bhīma: "I want no helper (4.21.30). By truth, my brothers and dharma I swear: I will kill Kīcaka as Indra killed Vṛtra (4.21.32). If they find out, I'll kill the Matsyas too, then Duryodhana" (4.21.33–34). Draupadī: "So that you don't give up the truth for my sake, kill him in secret" (4.21.35).
 - ⚠ Not CE: Virāṭa warning Kīcaka by omens (App. 22 — the CE Virāṭa never warns him).
+- Lines (CE), exact: Bhīma: "So I will do, good lady, as you say: today I will kill that Kīcaka, with his kinsmen" (4.21.1). Kīcaka: "So I will do, fair one, as you say" (4.21.14). Draupadī to Bhīma: "Pull him up, as an elephant pulls up a reed. Wipe away my tears" (4.21.28–29). Narration (CE): "for Kṛṣṇā that half a day became as long as a month" (4.21.18); "the splendour of him who was about to let go of splendour grew greater, like that of a lamp at the moment of going out" (4.21.22).
+- ⚠ *ahnāya* (4.21.10) is "at once", not "a day". Kṛṣṇa and the serpent Kāliya (Ganguli at 4.21.28) are not in the CE: an elephant and a reed.
+- ⚠ Echo: 4.21.3cd = 4.21.16cd: she traps Kīcaka with Bhīma's own sentence.
+- Film: B30.1, B30.2, B30.3. Ganguli: Section XXII.
 
 **VI-04-06 · "A touch like this you have never felt"** · `MAIN` · CE 4.21.38–67
 - Bhīma goes first at night and sits hidden, "like a lion waiting for a deer" (4.21.38). Kīcaka comes into the dark hall (4.21.39–41); "the sūta touched Death lying on the bed" (4.21.42).
@@ -386,6 +390,10 @@ VI-04-06 · Title · TAG · CE ref
 - Lines (CE): Draupadī to the guards: "Kīcaka lies here, killed by my gandharva husbands" (4.21.63–64). With torches they find him: "Where is his neck, his feet, his hands, his head?" (4.21.65–67).
 - ⚠ Not CE: Bhīma walking to the hall in white with Draupadī behind him (*0435–*0436); a fist-blow to the head (*0448, App. 25); Bhīma lighting a fire to show the body (*0449–*0450); strangling him (App. 24).
 - Film: a top action set-piece; Kīcaka gets a real moment (4.21.50).
+- Lines (CE), exact: Draupadī: "Here lies Kīcaka, killed by the gandharvas, my husbands, drunk with desire for another man's wife. Come here and see" (4.21.64). Narration (CE): "Death was lying there on the bed, and the sūta touched it" (4.21.42).
+- ⚠ Echo: *parāmr̥śat*: her hand (4.15.6), her hair (4.15.7), Death (4.21.42); then Arjuna and Uttara (4.36.37).
+- ⚠ Not CE either: Bhīma in a woman's dress; Arjuna drumming to cover the noise. He sits "hidden" (*channa*, 4.21.38).
+- Film: B30.4, B30.5 (the body is never shown). Ganguli: Section XXII.
 
 **VI-04-07 · Bound for the pyre: "Jaya, Jayanta…"** · `MAIN` · CE 4.22.1–14
 - His kinsmen see every limb broken in, "like a tortoise dragged onto land" (4.22.1–3); they see Kṛṣṇā clinging to a pillar (4.22.4).
@@ -393,17 +401,26 @@ VI-04-06 · Title · TAG · CE ref
 - They bind the fainting Kṛṣṇā and carry her to the cremation ground (4.22.9–10). Lines (CE): Draupadī: "Jaya, Jayanta, Vijaya, Jayatsena, Jayadbala — let them hear my voice; the sūtaputras are taking me!" (4.22.11–14).
 - ⚠ Not CE: tied to the corpse by the hair and feet (*0462).
 - Film: payoff of the secret names (VI-02-04).
+- Lines (CE), exact: an Upakīcaka: "Kill the unchaste woman quickly, for whose sake Kīcaka was killed. Or let her not be killed here: let her be burnt with the man who desired her" (4.22.5–6); to Virāṭa: "Let her be burnt with him today: be pleased to allow it" (4.22.7). Narration (CE): "But, knowing the strength of the sūtas, the king agreed" (4.22.8); "Kṛṣṇā cried out, having protectors, and looking for a protector" (4.22.11). Draupadī: "They whose bowstrings sound like the crash of the thunderbolt… let them know my voice" (4.22.13–14).
+- ⚠ Echo: 4.22.11 = 4.16.5. The word *bhīma* ("terrible") is in her cry: *bhīmaghoṣaḥ* (4.22.13).
+- Film: B30.6. Ganguli: Section XXIII.
 
 **VI-04-08 · The tree; one hundred and five** · `MAIN` · CE 4.22.15–30
 - Lines (CE): Bhīma: "I hear your voice, sairandhrī; you have nothing to fear" (4.22.15–16).
 - He changes his appearance, leaps out — not by the door — tears up a tree from beside the rampart and charges (4.22.17–19). Lines (CE): the sūtas: "The gandharva comes with a tree raised! Free the sairandhrī!" (4.22.21–23). They drop her and run (4.22.24).
 - He sends 105 of them to Yama's house (4.22.25). Lines (CE): "Thus are killed those who torment you. Go to the city; I will go to the kitchen another way" (4.22.26–27). "105 Kīcakas, and the army-chief before them — 106 sūtas in all" (4.22.28–29).
 - ⚠ Not CE: a dry palm-tall tree near the pyre (*0466); killing in batches (*0469); "500 charioteers" (*0475–*0476).
+- Lines (CE), exact: Bhīma: "I hear, sairandhrī, the words that you have spoken" (4.22.16); "So are they killed, timid one, who torment you, who have done no wrong" (4.22.27). Narration (CE): "a hundred and five Kīcakas were killed, king; and before them that commander: a hundred and six of the sūtas" (4.22.29).
+- ⚠ They had let her go and were running away when he killed them (4.22.24–25). *Advāreṇa* (4.22.17): compare 2.19.49.
+- Film: B30.7 (Bhīma in the look BHM_W). Ganguli: Section XXIII.
 
 **VI-04-09 · "Go wherever you like"** · `MAIN` · CE 4.23.1–13
 - Lines (CE): the people: "Gandharvas have killed more than a hundred sūtaputras… make a policy so your city is not destroyed because of her" (4.23.1–5).
 - Lines (CE): Virāṭa: "Burn all the Kīcakas in one great fire (4.23.6–7)." To Sudeṣṇā, afraid: "Tell the sairandhrī from me: go wherever you like; the king fears the gandharvas. I cannot tell her myself" (4.23.8–10).
 - She bathes and returns; men run in all directions, some shut their eyes for fear (4.23.11–13).
+- Lines (CE), exact: Virāṭa: "I do not dare to tell her myself, protected as she is by gandharvas; but women can say it to her without fault, and so I tell you" (4.23.10).
+- ⚠ Echo: 4.23.12cd = 4.16.2cd (she washes after the kick and after the pyre). *Virāṭo vāhinīpatiḥ* (4.23.6): the title Kīcaka claimed (4.21.9) is the king's for the first time.
+- Film: B30.8. Ganguli: Section XXIV.
 
 **VI-04-10 · "Homage to the gandharva king"; "Bṛhannaḍā too suffers"** · `MAIN` · CE 4.23.14–28
 - Lines (CE): Draupadī at the kitchen door, by signs: "Homage to the gandharva king who freed me" (4.23.14–15). Bhīma, in code: "Men who live here under someone's command go free of debt when they hear her word" (4.23.16).
@@ -411,6 +428,9 @@ VI-04-06 · Title · TAG · CE ref
 - Lines (CE): Sudeṣṇā: "Go quickly wherever you want; the king fears the gandharvas" (4.23.24–26). Draupadī: "Let the king bear with me for just thirteen days; the gandharvas will then have finished their work" (4.23.27–28).
 - ⚠ Not CE: Sudeṣṇā blaming her for her kin's death (*0490–*0491); "protect my husband and my sons" (*0492–*0493).
 - Film: the key Arjuna–Draupadī exchange of the Virāṭa.
+- Lines (CE), exact: Bhīma: "The men who move about here under the will of a woman, when they have heard these words of hers, go about free of debt" (4.23.16). Draupadī: "You do not come by the grief that the sairandhrī has; that is why you ask me, who am in grief, as if you were laughing" (4.23.22); "Let the king bear with me for just thirteen days, lady: then the gandharvas will have done their work" (4.23.27).
+- ⚠ The dance hall of 4.23.17 is the hall of the night (4.21.3).
+- Film: B30.8, B30.9. Ganguli: Section XXIV.
 
 ---
 

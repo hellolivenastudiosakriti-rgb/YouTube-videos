@@ -1647,3 +1647,29 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 **Places:**
 - `LOC_VIRATA_COURT`: the night after the kick
 - `LOC_VIRATA_PALACE`: the night after the kick
+
+## B30 · The dance hall · year 54
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| ARJ_E | Arjuna · Vanavāsī | 39–51 |
+| ARJ_G | Arjuna · Bṛhannaḍā | ~52 |
+| DRP_E | Draupadi · Sairandhrī | ~50 |
+| YUD_E | Yudhishthira · Vanavāsī | 41–53 |
+| BHM_E | Bhima · Vanavāsī | 40–52 |
+| BHM_F | Bhima · Ballava (cook) | ~53 |
+| BHM_W | Bhima · "The gandharva" (one night) | ~53 |
+| NAK_E | Nakula · Vanavāsī | 38–50 |
+| SAH_E | Sahadeva · Vanavāsī | 38–50 |
+| VRT_A | Virata · Rājā | ~71 |
+| SDS_A | Sudeshna · — | ~46 |
+| KCK_A | Kichaka · — | ~41 |
+| UTA_A | Uttaraa · Rājakumārī | ~15 |
+
+**Places:**
+- `LOC_KICHAKA_HOUSE`: his last evening
+- `LOC_SHAMI_CREMATION`: a hundred and five
+- `LOC_VIRATA_COURT`: the night of the torches
+- `LOC_VIRATA_COURT`: the morning after
+- `LOC_VIRATA_PALACE`: the day and night of the dance hall
+- `LOC_VIRATA_PALACE`: the morning after the pyre

@@ -102,16 +102,16 @@ CE verses in the last column are the later places that speak of the moment.
 | P2C05S39-06 | six set out, Draupadī in front | DRP_D, YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E | 17.1.23–30 (six again, Draupadī last, and a dog the seventh) [check when Part 3 is written] |
 | P2C05S40-08, 09 | he lifts her at once and carries her, her head beside the bow | ARJ_E, DRP_D | 17.2.3–7 (she falls, and nobody turns round) [check when Part 3 is written] |
 | P2C05S41-08, 09 | Nakula ties the long bundle high in the śamī | NAK_E | 4.38 (B37: Uttara climbs the same tree) |
-| P2C05S41-13 | five heads close together; five names | YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E | 4.22.12 (B30: she calls them from the bier) |
+| P2C05S41-13 | five heads close together; five names | YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E | 4.22.12: used in B30, `P2C06S18-10` |
 | P2C05S42-08 | Kaṅka sits down low, at the king's left hand | YUD_F, VRT_A | 4.63 (the dice in the face); 4.65.3–6 (B42: the royal seat) |
-| P2C05S44-09 | "that very night he will enter another body" | DRP_E | 4.21 (B29) |
+| P2C05S44-09 | "that very night he will enter another body" | DRP_E | 4.21.42 (answered in B30, `P2C06S16-03`; the shot itself is not cut in) |
 | P2C05S46-03 | the king asks how Yudhiṣṭhira lives; he stands behind him | VRT_A, YUD_F | 4.65–4.66 (B42) |
 | P2C05S49-03 | the fan stops above the lions | DRP_E | 4.18.2: used in B29, `P2C06S10-02` |
 | P2C05S49-05 | the queen looks at the sairandhrī's face, and says something behind her hand | SDS_A, DRP_E | 4.18.3–8: used in B29, `P2C06S10-03`, now with her voice |
 | P2C05S49-06 | Bṛhannaḍā sings and turns in the hall | ARJ_G, VRT_A | 4.18.9–22: used in B29, `P2C06S10-05` |
 | P2C06S04-06 | a hand closes in long hair (as in `P1C07S10`) | DRP_E, KCK_A | 4.36.37 (the same words for Arjuna and Uttara, B36) |
 | P2C06S04-07 | the shadow of a foot over the dice board; the die | YUD_F, VRT_A | 4.17.5: used in B29, `P2C06S09-05` |
-| P2C06S04-08 | the commander falls like a tree cut at the root | KCK_A, X_MATSYA_COURT | 4.21 (B30) |
+| P2C06S04-08 | the commander falls like a tree cut at the root | KCK_A, X_MATSYA_COURT | 4.22.18 (a real tree, B30, `P2C06S19-04`; the shot itself is not cut in) |
 | P2C06S04-10 | thumb upon thumb, and a sidelong glance | YUD_F, BHM_F | 4.20.2: used in B29, `P2C06S12-04` |
 | P2C06S05-01 | she stands in the east door, the sun behind her | DRP_E | 4.65 (B42: the same door, the royal seats) |
 | P2C05S47-05 | hands divide gold into heaps on a white cloth | YUD_F | 4.17.22: used in B29, `P2C06S09-08` |
@@ -119,6 +119,10 @@ CE verses in the last column are the later places that speak of the moment.
 | P1C07S31-05 | the farewell in the inner rooms: Kuntī and Draupadī | DRP_L, KUN_D | 4.18.29: used in B29, `P2C06S10-07` |
 | P2C01S20-06 | she covers her face with a soft hand | DRP_D | 4.20.1: used in B29, `P2C06S12-02` |
 | P2C06S11-07 | he covers his face with her hands | BHM_F, DRP_E | 5.80.31 (she says 3.13.59 again, to Kṛṣṇa, before the war) |
+| P2C06S16-06 | a fist in garlanded hair | BHM_F, KCK_A | 5.88.24 (Kuntī: "he who killed Kīcaka with his kinsmen") [check when P2C07 is written] |
+| P2C06S19-04 | a great tree leaves the ground | BHM_W | 4.32.16–19 (B32: "I will tear up this tree"; "let the tree be") |
+| P2C06S19-07 | a line of torches goes out from one end | BHM_W | 4.24.17–21 (B31: the spies tell it at Hāstinapura) |
+| P2C06S21-04 | "Bṛhannaḍā too has a very great grief" | ARJ_G | 4.34.10–19 (B33: the sairandhrī tells Uttara who can drive) |
 | P2C05S47-10 | five men look at an empty corner | YUD_F, BHM_F, ARJ_G, SAH_F, NAK_F | 4.18–4.19: not used in the film (B29); free for the long version |
 | P1C06S43-01…08 | Śiśupāla and the discus | SHP_A, KRS_A | 3.15.3; 5.22.25–28; 5.128.47 |
 | P1C06S45-02…08 | the crystal floor; the pool; the laughter | DUR_C, DUR_F, BHM_D | P1C06S47, S49 (used, warped); P1C06S46 |

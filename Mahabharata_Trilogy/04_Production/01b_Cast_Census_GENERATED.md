@@ -7,8 +7,8 @@ Source: `01_Cast_and_Look_Bible.md` · generator: `tools/mbx.py census`
 |---|---|---|---|---|
 | Named characters / beings (on screen) | 99 | 99 | 77 | **173** |
 | …of which speaking (own voice ID) | 76 | 70 | 41 | **121** |
-| Looks (age + costume states) | 200 | 173 | 102 | **391** |
-| **Reference sheets to make** (group sheet = 1) | 189 | 165 | 96 | **367** |
+| Looks (age + costume states) | 200 | 174 | 102 | **392** |
+| **Reference sheets to make** (group sheet = 1) | 189 | 166 | 96 | **368** |
 | VFX design boards (no face sheet) | 2 | 2 | 0 | **3** |
 | Extras crowd-type sheets | 33 | 37 | 20 | **59** |
 | Creature / animal / emblem sheets | 23 | 20 | 18 | **42** |
@@ -16,14 +16,14 @@ Source: `01_Cast_and_Look_Bible.md` · generator: `tools/mbx.py census`
 | Tier T2 characters | 36 | 33 | 33 | **52** |
 | Tier T3 characters | 45 | 48 | 26 | **103** |
 
-**Grand total reference images (characters + extras + creatures): 468** (+ 3 VFX design boards).
+**Grand total reference images (characters + extras + creatures): 469** (+ 3 VFX design boards).
 
 ## 2. Production order — sheets that must exist BEFORE each part starts
 
 | Part | New character sheets | Carried over from earlier parts |
 |---|---|---|
 | भाग १ — प्रतिज्ञा और सभा | **189** | 0 |
-| भाग २ — वन और शंख | **126** | 39 |
+| भाग २ — वन और शंख | **127** | 39 |
 | भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | **52** | 44 |
 
 Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supporting (full sheet) · **T3** cameo (single sheet or group sheet).
@@ -134,7 +134,7 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T3 | `CH_VARUNA` | वरुण | `VRN_A` | — |
 | T3 | `CH_DARUKA` | दारुक | `DRK_A` | VOX_U54 |
 
-### भाग २ — वन और शंख — 99 characters · 173 looks · 165 sheets
+### भाग २ — वन और शंख — 99 characters · 174 looks · 166 sheets
 
 | Tier | CHAR | नाम | Looks in this part | Voice |
 |---|---|---|---|---|
@@ -144,7 +144,7 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T1 | `CH_KARNA` | कर्ण (वसुषेण, वैकर्तन) | `KRN_A` · `KRN_C` · `KRN_N` · `KRN_D` · `KRN_E` | VOX_09 |
 | T1 | `CH_DRAUPADI` | द्रौपदी (कृष्णा, याज्ञसेनी) | `DRP_D` · `DRP_M` · `DRP_E` · `DRP_F` · `DRP_L` | VOX_12 |
 | T1 | `CH_YUDHISHTHIRA` | युधिष्ठिर | `YUD_E` · `YUD_P` · `YUD_Z` · `YUD_F` · `YUD_G` · `YUD_H` · `YUD_R` | VOX_05 |
-| T1 | `CH_BHIMA` | भीम (वृकोदर) | `BHM_E` · `BHM_P` · `BHM_Q` · `BHM_U` · `BHM_V` · `BHM_Z` · `BHM_F` · `BHM_G` · `BHM_H` · `BHM_R` | VOX_06 |
+| T1 | `CH_BHIMA` | भीम (वृकोदर) | `BHM_E` · `BHM_P` · `BHM_Q` · `BHM_U` · `BHM_V` · `BHM_Z` · `BHM_F` · `BHM_W` · `BHM_G` · `BHM_H` · `BHM_R` | VOX_06 |
 | T1 | `CH_NAKULA` | नकुल | `NAK_E` · `NAK_P` · `NAK_Z` · `NAK_F` · `NAK_G` · `NAK_H` · `NAK_R` | VOX_08N |
 | T1 | `CH_SAHADEVA` | सहदेव | `SAH_E` · `SAH_P` · `SAH_Z` · `SAH_F` · `SAH_G` · `SAH_H` · `SAH_R` | VOX_08S |
 | T1 | `CH_DURYODHANA` | दुर्योधन (सुयोधन) | `DUR_C` · `DUR_D` · `DUR_Z` · `DUR_K` | VOX_10 |
@@ -754,7 +754,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 ```
 </details>
 
-<details><summary><b>CH_BHIMA</b> — भीम (वृकोदर) (T1, 21 looks)</summary>
+<details><summary><b>CH_BHIMA</b> — भीम (वृकोदर) (T1, 22 looks)</summary>
 
 **BHM_A · Bālaka · age 2–14 · P1**
 ```text
@@ -809,6 +809,11 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 **BHM_F · Ballava (cook) · age 52–53 · P2**
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: giant man with warm sun-browned golden skin, enormously broad shoulders, very thick long arms, barrel chest, thick neck, wide open face with laughing eyes that turn terrifying in rage, broad nose, thick curly hair; heavy rolling gait like a rutting elephant; palace cook: very dark clothes, soot on the forearms, hair tied in a rag, a churning-stick and a ladle in hand and a bare black sword without a scratch. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; fat belly, cartoon muscles, pale skin.
+```
+**BHM_W · "The gandharva" (one night) · age ~53 · P2**
+```text
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: giant man with warm sun-browned golden skin, enormously broad shoulders, very thick long arms, barrel chest, thick neck, wide open face with laughing eyes that turn terrifying in rage, broad nose, thick curly hair; heavy rolling gait like a rutting elephant; thick curly hair loose over the face so that only the eyes show, huge bare arms and chest rubbed with earth and ash, one dark cloth tied tight round the hips, no ornament, nothing of a cook on him. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; fat belly, cartoon muscles, pale skin.
 ```
 **BHM_G · Rāja · age 53–71 · P2, P3**

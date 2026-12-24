@@ -199,8 +199,8 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C06_A | Kīcaka (S01–S03) | FLOW | a low, slow pulse of threat, one bowed string and a skin drum; never sensual, never a love theme; thins to one string when she answers | 1:50 |
 | MUS_P2C06_B | The kick, the words, the queen (S04–S06) | SIL | NO MUSIC | 0:00 |
 | MUS_P2C06_C | The kitchen at night (S07–S11) | FLOW | THM_DRAUPADI on one sarangi, very near, no drone; it stops in the middle of a note when her hands come into the light (S11-03) | 3:30 |
-| MUS_P2C06_D | The dance hall | SIL | NO MUSIC — only bodies | 0:00 |
-| MUS_P2C06_E | 105 Upakīcakas | FLOW | explosive action | 1:30 |
+| MUS_P2C06_D | The dance hall (S16–S17) | SIL | NO MUSIC: two breaths, and a wall of ankle-bells | 0:00 |
+| MUS_P2C06_E | The tree; a hundred and five (S18-11, S19) | FLOW | begins as one low stroke on her last word; then low drums, running, no brass and no victory theme; it stops dead when he touches the knot (S19-08) | 0:45 |
 | MUS_P2C06_F | The spies return; Suśarman's plan | FLOW | THM_DURYODHANA sting | 0:40 |
 | MUS_P2C06_G | Uttara boasts | FLOW | comic cue | 1:00 |
 | MUS_P2C06_H | The śamī reveal | FLOW | THM_ARJUNA, ten names like hammer-blows | 2:00 |
@@ -209,6 +209,8 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C06_K | Five men on the thrones | FLOW | THM_MAIN short statement | 1:00 |
 | MUS_P2C06_L | The oath before the Sun (S03) | FLOW | one held high note, warm, almost nothing; it follows her out of the frame | 0:20 |
 | MUS_P2C06_M | Bhīma goes to Kīcaka in his mind (S12) | FLOW | one skin drum, very slow, like the pulse of a large animal; it goes on over black into B30 | 0:20 |
+| MUS_P2C06_N | The lamp before it goes out (S15) | FLOW | one bowed string that climbs and climbs, bright, almost beautiful; cut off with the lamp | 0:16 |
+| MUS_P2C06_O | Free of debt; thirteen days (S20–S21) | FLOW | THM_DRAUPADI on one sarangi, for the first time light; it stops while Bṛhannaḍā speaks (S21-04) and ends on one small bell | 1:00 |
 | MUS_P2C07_A | Wedding at Upaplavya | FLOW | joyous wedding song with wordless women's chorus, shehnai, drums | 2:00 |
 | MUS_P2C07_B | Kṛṣṇa's choice | FLOW | THM_KRISHNA, a small smile in music | 1:30 |
 | MUS_P2C07_C | Śalya trapped | FLOW | ironic feast cue | 1:00 |
@@ -458,6 +460,8 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | SFX_KNIFE_CUT | Ekalavya's knife | EL | a quick iron knife cut, restrained, no gore | 1s |
 | SFX_ARMOUR_PEEL | Karṇa cuts his armour | EL | a blade slowly sliding under living metal skin, wet, restrained, water around | 6s |
 | SFX_TIMBER_GROAN | Structure groans | EL | timber lattice groaning under pressure | 3s |
+| SFX_GHUNGROO_WALL | A wall of ankle-bells (4.21.53) | EL | hundreds of small brass ankle-bells hanging on wooden pegs, all shaken at once by a heavy blow to the building, then settling one by one | 6s |
+| SFX_TREE_UPROOT | A great tree torn out (4.22.18) | EL | a huge old tree torn out of the ground, roots snapping like ropes, earth raining down | 4s |
 | SFX_HOOVES_GROUND | Chariot touches the earth | EL | a sound like a bone breaking under the earth, then hooves hitting ground | 3s |
 | SFX_WATER_RISE | Duryodhana rises from the lake | EL | a big armoured man rising slowly out of a still lake, water pouring off bronze and a heavy iron mace, a long angry breath | 5s |
 | SFX_JEWEL_TEAR | The jewel given up | EL | a small wet tearing of skin and a click of stone, very close, then a held breath let out | 3s |
@@ -668,6 +672,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | VOX_U92 | Vibhīṣaṇa (puppet inlay) | a quick, sure, modest voice (3.273.8–11; 3.274.16) | Natural · 0.9 · 0.3 |
 | VOX_U93 | Sāvitrī (puppet inlay) | a young princess's voice, even and exact; warmth only in her last line (3.278.26; 3.281.53) | Natural · 0.9 · 0.3 |
 | VOX_U94 | Kuntibhoja | a kindly man of fifty, warm, a little breathless; he is ashamed of being afraid (3.287.12–29) | Natural · 0.9 · 0.3 |
+| VOX_U95 | An Upakīcaka | a big man of thirty-five, Kīcaka's voice but rougher; hoarse with real tears, then cold; thin with fear at the end (4.22.5–7; 4.22.23) | Creative · 0.85 · 0.4 |
 | VOX_CROWD | Crowd lines ("धिक्!", "भीष्म!", "अर्जुन!") | build from 12 different utility voices, each line generated 3× with slight variation, layered and panned | — |
 
 ---

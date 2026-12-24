@@ -245,7 +245,7 @@ The bible's GRP_ and X_ entries cover:
 - non-human groups: gandharvas, rākṣasas, nāgas.
 
 Two counts matter for design:
-- the 105 Upakīcakas (4.23);
+- the 105 Upakīcakas (4.22);
 - the 8,000 Kiṃkara rākṣasas who carry and guard Maya's hall: red and tawny eyes, ears like shells (2.3.19–34).
 
 Build a crowd kit for each with varied faces, not copies.

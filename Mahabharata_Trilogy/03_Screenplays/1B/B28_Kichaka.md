@@ -424,12 +424,12 @@ Every spoken line, with its verse. The Sanskrit is quoted only as a pāda for fi
 - "क्लीब" is aimed at her five warriors, not at Bṛhannaḍā. Bṛhannaḍā is not in this hall.
 
 **CE knots (for the QR video):**
-- **"This very day" (4.15.41):** in the CE Kīcaka dies in the night of the *next* day: she goes to Bhīma that night (4.16), Kīcaka comes to her again the next morning (4.21.6), and dies the night after. *Adyaiva* is anger, not a timetable.
+- **"This very day" (4.15.41):** in the CE Kīcaka dies in the night of the *next* day: she goes to Bhīma that night (4.16), Kīcaka comes to her again the next morning (4.21.7), and dies the night after. *Adyaiva* is anger, not a timetable.
 - **Thumb or toe?** *Aṅguṣṭha* can be both. Two men sitting side by side at a dice board: we show thumbs, behind the edge of the board.
 - **Did the king see?** 4.15.7 says yes; the king says no (4.15.27).
 - **Where are Arjuna, Nakula and Sahadeva?** The CE names only Bhīma and Yudhiṣṭhira in the hall (4.15.10), though she looks at "those husbands" (*patīṁs tān*, plural, 4.15.13).
 - **Whose sister?** Sudeṣṇā is "Kaikeyī" (4.14.2) and Kīcaka a *sūta*; the CE does not explain how. The story of their birth is App. I No. 19.
-- **Who carries Kīcaka out?** The CE does not say. He is well again the next morning (4.21.6).
+- **Who carries Kīcaka out?** The CE does not say. He is well again the next morning (4.21.7).
 
 ## 8. What changed in production `P2C06`
 
