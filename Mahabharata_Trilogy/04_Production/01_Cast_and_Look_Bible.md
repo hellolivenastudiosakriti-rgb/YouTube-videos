@@ -203,7 +203,7 @@
 | BAH_A | CH_BAHLIKA | Kuru elder | appears 90 | P1 | single | P1C02–P1C03 | white wool and white cotton, a walking staff, an old-fashioned heavy gold torque [DESIGN] |
 | SMD_A | CH_SOMADATTA | Kuru elder | appears 75 | P1 | single | P1C02–P1C03 | white-and-maroon silk, gold armlets, a sheathed sword [DESIGN: worn out of habit] |
 | BHS_D | CH_BHISHMA | Kurukṣetra (war) | appears 85–90 | P2,P3 | full | P2C08, P3C01–P3C03, P3C10 | white turban, white armour of quilted cotton with silvered bronze scales, white upper cloth; white horses; tall pole with a golden palm-tree banner bearing five stars; white seashell conch with a copper rim |
-| BHS_V | CH_BHISHMA | Virāṭa's plain | appears 85–90 | P2 | full | P2C06 | white beard, golden helmet, golden armour over white cloth, a great bow; a white umbrella over his chariot, a blue banner with five stars (4.50.17–20) |
+| BHS_V | CH_BHISHMA | Virāṭa's plain | appears 85–90 | P2 | full | P2C06 | white beard, golden helmet, golden armour over white cloth, a great bow; a white umbrella over his chariot, a blue banner with a golden palm tree and five stars (4.50.17–20; 4.56.1) |
 | BHS_E | CH_BHISHMA | Śaraśayyā | appears 85–90 | P3 | full | P3C03, P3C09 | lying held off the ground on hundreds of arrows through back and limbs, armour removed, white lower cloth stained with old blood and dust, white beard on the chest, head resting on three arrows driven into the earth, serene eyes |
 | KRS_A | CH_KRISHNA | Yuvā (Svayaṁvara → Rājasūya) | 20–39 | P1 | full | P1C05–P1C06 | clean-shaven, black curls tied with a narrow yellow cloth band, yellow silk lower garment and yellow upper cloth, simple gold earrings, a garland of wildflowers |
 | KRS_B | CH_KRISHNA | Mādhava (forest visits, envoy) | 39–55 | P2,P3 | full | P2C01, P2C03–P2C04, P2C07–P2C08, P3C07–P3C10 | thin moustache, close beard shadow, black curls with one gold pin, royal yellow silk with a dark-blue border, gold armlets, a single pearl string |
@@ -421,7 +421,7 @@
 | RSS_A | CH_RISHI_SHATASHRINGA | — | ~80 | P1 | single | P1C02 | the eldest of the sages (vṛddhatama), matted hair and a deerskin (jaṭājinī, 1.117.19; changed 20 Dec); a staff [DESIGN] |
 | DUH_A | CH_DUHSHASANA | Bālaka | 0–14 | P1 | single | P1C03 | white cotton, mud |
 | DUH_B | CH_DUHSHASANA | Yuvā / Sabhā | 14–53 | P1,P2 | full | P1C04–P1C05, P1C07, P2C01, P2C04–P2C07 | red-and-black silk, gold ornaments |
-| DUH_Z | CH_DUHSHASANA | Armed at the lake | ~51 | P2 | single | P2C04 | a bronze-scaled cuirass over red-and-black silk [CE 3.230.4: all armoured; the shape is DESIGN], gold ornaments, a full quiver, a bow |
+| DUH_Z | CH_DUHSHASANA | Armed at the lake | 51–53 | P2 | single | P2C04, P2C06 | a bronze-scaled cuirass over red-and-black silk [CE 3.230.4: all armoured; the shape is DESIGN], gold ornaments, a full quiver, a bow |
 | DUH_C | CH_DUHSHASANA | War | ~54 | P3 | full | P3C03, P3C06, P3C10 | bronze armour, sword, mace |
 | DUH_O | CH_DUHSHASANA | Raṅgabhūmi (the arena) | 17–18 | P1 | single | P1C03–P1C04 | a bronze-scaled cuirass over red silk, gold ornaments, tight belt, a full quiver (1.124.21) [the metal is DESIGN] |
 | VIK_A | CH_VIKARNA | — | appears 28–40 | P1 | single | P1C05, P1C07 | white-and-saffron silk |
@@ -518,7 +518,7 @@
 | KUB_A | CH_KUBERA | — | ageless | P2 | group:GRP_LOKAPALA | P2C02–P2C03 | a body like jāmbūnada gold, on a blazing vimāna, with yakṣas (3.42.7–8); [DESIGN] a heavy necklace |
 | MTL_A | CH_MATALI | — | ageless | P2 | full | P2C02–P2C04 | adorned with burnished gold (*taptahemavibhūṣita*, 3.43.9); bows low, courteous (3.43.10); [DESIGN] white-and-gold charioteer's garments |
 | SHC_A | CH_SHACI | — | ageless | P2 | single | P2C02 | beside Indra on Airāvata's head, under the white parasol (3.42.13–14); [DESIGN] white-and-gold garments, gold ornaments |
-| CTS_A | CH_CHITRASENA | Musician of heaven | ageless | P2 | full | P2C03–P2C04 | flowing pale silks, vīṇā |
+| CTS_A | CH_CHITRASENA | Musician of heaven | ageless | P2 | full | P2C03–P2C04, P2C06 | flowing pale silks, vīṇā |
 | CTS_B | CH_CHITRASENA | Armed | ageless | P2 | full | P2C04 | silver armour over pale silks, a gandharva's great bow |
 | URV_A | CH_URVASHI | — | ageless | P2 | single | P2C03 | dancer's silks |
 | BRH_A | CH_BRIHADASHVA | — | ~70 | P2 | single | P2C03 | bark cloth |
@@ -632,6 +632,8 @@
 | X_SERVANT | Male servants | P1,P2,P3 | servants with water-pots, fans, torches |
 | X_SOLDIER_KURU | Kaurava infantry | P1,P2,P3 | foot soldiers in red-and-black cloth, leather and bronze, spears and shields |
 | X_SANGRAMAJIT | Karṇa's younger brother (4.49.7, 18) | P2 | a man of about fifty with an old charioteer's kind mouth and greying beard, plain bronze armour, a chariot with red horses and one simple umbrella [the red horses are CE; face and dress are DESIGN] |
+| X_DUHSAHA | Duḥsaha, a brother of Duryodhana (4.56.19, 25–27) | P2 | a heavy man of about fifty with a short grey beard, a bronze cuirass over green silk, a bright garland and jewels, a bow [garland and jewels are CE, 4.56.18; the rest is DESIGN] |
+| X_VIVIMSHATI | Viviṃśati, a brother of Duryodhana (4.56.19, 25–27; 4.58.1) | P2 | a thin quick man of about fifty with a pointed beard, a bronze cuirass over blue-grey silk, a bright garland and jewels, a bow [garland and jewels are CE, 4.56.18; the rest is DESIGN] |
 | X_SOLDIER_PANDAVA | Pāṇḍava infantry | P1,P2,P3 | foot soldiers in white-and-ochre cloth, leather and bronze, spears and bows |
 | X_CHARIOTEER | Sūtas | P1,P3 | charioteers in short cotton, leather wrist guards, whips |
 | X_CHARIOT_WARRIOR | Generic mahārathas | P1 | armoured chariot archers with banners |

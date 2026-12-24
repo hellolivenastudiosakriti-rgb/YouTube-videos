@@ -238,8 +238,8 @@ What this file is for: one clock for the whole trilogy. Every age in the Cast & 
 | B35 | 4.41.19 | 4.47.19 | 54 | The Kuru quarrel; the count |
 | B36 | 4.48.1 | 4.51.17 | 54 | Two arrows at the guru's feet |
 | B37 | 4.52.1 | 4.55.25 | 54 | Kṛpa, Droṇa, Aśvatthāman, Karṇa |
-| B38 | 4.56.1 | 4.60.19 | 54 | Bhīṣma |
-| B39 | 4.61.1 | 4.61.29 | 54 | The stupefier |
+| B38 | 4.56.1 | 4.59.44 | 54 | Bhīṣma |
+| B39 | 4.60.1 | 4.61.29 | 54 | Duryodhana; the stupefier |
 | B40 | 4.62.1 | 4.64.37 | 54 | The return; the die |
 | B41 | 4.65.1 | 4.66.29 | 54 | "This is Yudhiṣṭhira" |
 | B42 | 4.67.1 | 4.67.38 | 54 | The wedding |

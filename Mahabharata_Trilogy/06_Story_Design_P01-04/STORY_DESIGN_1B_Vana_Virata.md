@@ -957,6 +957,14 @@ How to read a note:
 - **Bhīṣma and Arjuna:** the white umbrella; Bhīṣma's eight arrows strike the monkey on the banner (4.59.6–7); the umbrella is cut (4.59.8). "The Pāṇḍava outdid Bhīṣma and Bhīṣma outdid the Pāṇḍava" (4.59.26–29). Citrasena to Indra: "Men would not believe this" (4.59.33–36).
 - **SET@184 (10):** Bhīṣma strikes him in the left side (4.59.40). Bībhatsu laughs, cuts Bhīṣma's bow and pierces his chest with ten arrows (4.59.41–42). Bhīṣma holds on to the chariot-pole a long time; his charioteer carries him away (4.59.43–44).
 - **Not CE:** an arrow in Bhīṣma's forehead (*1028); Vṛṣasena attacking first (App. 50).
+- **Notes from the screenplay (24 Dec):**
+  - Six scenes, 5:00, 10 spoken lines, 27 pādas checked. Speech 37%. The question of the first scene ("right hand or left?", 4.56.4) is answered in the last one: Bhīṣma hits the left side of Savyasācin (4.59.40).
+  - "Well done, Pārtha!" (4.59.22) and the bow strung in the blink of an eye (4.59.25) come back in 6.55.52–55 and 6.102.43–46: `P2C06S70-09` and `-10` are locked for Film 3.
+  - Only peace (*śāntiparāḥ*): 4.57.15, 4.58.12, 4.61.11.
+  - Ganguli has no text for 4.58, and leaves out the thirteen years of 4.57.14: the QR video must show the Sanskrit.
+  - Duryodhana's own duel (4.60) belongs to B39; `00_STORY_YEARS.md` is corrected.
+  - Production: `P2C06` old S66 (1:00) becomes S66–S71 (5:00) and S72 (0:30: Duryodhana, until B39); old S67–S69 are now S73–S75. `P2C06` ≈124:00 – 191:45. Part 2 is 246:45.
+- **Screenplay:** `../03_Screenplays/1B/B38_Dahine_Ya_Bayen.md` (v1, 24 Dec).
 
 **B39 · The stupefier; the cloths (3:05–3:09)**
 - **HOOK@185:** Duryodhana shoots Arjuna in the middle of the forehead; the blood streams like a garland of golden flowers (4.60.2–4). Arjuna pierces his chest; he flees (4.60.12–15). "No drums beat for you as you leave the field" (4.60.16).

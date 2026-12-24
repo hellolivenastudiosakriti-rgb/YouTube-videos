@@ -1815,3 +1815,23 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 
 **Places:**
 - `LOC_VIRATA_PLAINS`: the north
+
+## B38 · Bhīṣma · year 54
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_V | Bhishma · Virāṭa's plain | looks 85–90 (truly 151) |
+| ARJ_X | Arjuna · On Virāṭa's plain | ~52 |
+| KRN_E | Karna · Senāpati (war) | ~58 |
+| DUR_V | Duryodhana · On Virāṭa's plain | ~53 |
+| DRO_D | Drona · War (85) | ~84 |
+| DUH_Z | Duhshasana · Armed at the lake | ~53 |
+| VIK_Z | Vikarna · Armed at the lake | looks 28–40 (truly 51) |
+| KRP_B | Kripa · War | looks 80 (truly 96–133) |
+| ASW_B | Ashvatthama · War | ~54 |
+| IND_B | Indra · Devarāja | ageless |
+| CTS_A | Chitrasena · Musician of heaven | ageless |
+| UTR_C | Uttara · In armour bright as the sun | ~17 |
+
+**Places:**
+- `LOC_VIRATA_PLAINS`: the north

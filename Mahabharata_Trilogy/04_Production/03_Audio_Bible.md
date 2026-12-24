@@ -234,6 +234,11 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C06_AJ | You first (S60, S62) | FLOW | THM_ARJUNA very soft on one bansuri over a held low string; no drums; a single plucked note on "you first"; its last eight bars come back in S62 when he opens the way | 1:10 |
 | MUS_P2C06_AK | The string (S63) | FLOW | two frame-drum patterns that chase each other; cut dead on S63-04; six seconds of nothing; after the laugh THM_WAR comes back in a major colour | 0:46 |
 | MUS_P2C06_AL | Its hour is here (S64) | FLOW | one sarangi, far down, and a heartbeat; four notes of the dice-hall music from P1C07 without its drums; it stops before "your younger brother"; at the end one note of THM_KARNA | 1:05 |
+| MUS_P2C06_AM | Right, or left? (S66, S67) | FLOW | one plucked phrase that is played by the right hand, then the same phrase by the left, until nobody can say which is which; for the four brothers only its drums stay; they stop for one breath on S67-03 | 1:15 |
+| MUS_P2C06_AN | Ten years and three (S68) | FLOW | the dancing-hall rhythm of Bṛhannaḍā, first hardly heard, then as the beat of the whole field; under S68-05 it burns down to one low tone; over the river only wind and the deepest string | 0:46 |
+| MUS_P2C06_AO | Two fingers (S69) | FLOW | seven lines of strings that close in, one semitone at a time, until they are one; black silence for the laugh; then one glassy note that opens into THM_ARJUNA in full light | 0:32 |
+| MUS_P2C06_AP | Each one the greater (S70) | FLOW | THM_BHISHMA and THM_ARJUNA as question and answer, playful, never at the same time; in S70-11 for the first time both in one phrase; in the vimāna a vīṇā that laughs | 1:28 |
+| MUS_P2C06_AQ | The pole of the chariot (S71) | FLOW | nothing at all until S71-07; then one cello note of THM_BHISHMA over the white umbrella; it does not resolve, the roar cuts it off | 0:06 |
 | MUS_P2C07_A | Wedding at Upaplavya | FLOW | joyous wedding song with wordless women's chorus, shehnai, drums | 2:00 |
 | MUS_P2C07_B | Kṛṣṇa's choice | FLOW | THM_KRISHNA, a small smile in music | 1:30 |
 | MUS_P2C07_C | Śalya trapped | FLOW | ironic feast cue | 1:00 |
@@ -497,6 +502,9 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | SFX_GANDIVA_SNAP | The string of Gāṇḍīva is cut (4.54.6) | EL | a huge taut bowstring cut by a blade, one dry crack and a short falling whip of the loose cord, then complete silence; close | 2s |
 | SFX_ARMOUR_RINGS | Kṛpa's armour comes off piece by piece (4.52.13) | EL | small bronze scales and plates springing loose one after another and ringing on dry ground, clear, almost musical, no impact on flesh | 4s |
 | SFX_LAUGH_ARJUNA | Arjuna laughs aloud (4.54.8) | EL | one deep, open, delighted laugh of a man of fifty outdoors, after a long silence; no mockery | 3s |
+| SFX_RIVER_FAR_DEEP | The river that Time makes, from very high up (4.57.17–18) | EL | a very deep slow river heard from a great height, more pressure than water, under a thin wind, far conch and drum inside it | 8s |
+| SFX_UMBRELLA_FALL | Bhīṣma's white umbrella falls (4.59.8) | EL | a tall silk umbrella pole cut through, a soft whoosh of silk, the rim rolling once round in dry grass and settling | 3s |
+| SFX_POLE_GRIP | He takes hold of the pole of the chariot (4.59.43) | EL | two old hands closing slowly on a wooden chariot pole, leather and rings, one held breath, no voice | 4s |
 | SFX_LAUGH_GIRLS | The girls laugh (4.35.18) | EL | a dozen girls of twelve to fifteen laughing until they cannot stand, friendly, anklets and bangles, a stone court | 5s |
 | SFX_LAUGH_SOLDIERS | Some soldiers laugh (4.36.28) | EL | rough laughter of a few dozen men outdoors, that thins out man by man into silence, wind | 5s |
 | SFX_HOOVES_GROUND | Chariot touches the earth | EL | a sound like a bone breaking under the earth, then hooves hitting ground | 3s |

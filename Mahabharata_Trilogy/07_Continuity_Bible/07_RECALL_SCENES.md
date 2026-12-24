@@ -147,6 +147,10 @@ CE verses in the last column are the later places that speak of the moment.
 | P2C06S60-05 | wheel against wheel: "do not be angry with us… you first" | ARJ_X, DRO_D | 7.66.1–5 (the day of Jayadratha: he stops before Droṇa again, with folded hands: "as Aśvatthāman is yours to protect, so am I"). Same two-shot, same distance of the wheels |
 | P2C06S63-04 | the string of Gāṇḍīva springs apart; silence | ARJ_X | **7.66.12** (Droṇa cuts it), **8.66.53** (Karṇa cuts it; the next thing is the wheel, 8.66.59). Same lens, same silence; the laugh comes only the first time. Also 7.47.26–28 (Droṇa teaches Karṇa how to cut Abhimanyu's string) |
 | P2C06S65-06 | his hand goes to the place where there was gold | KRN_E | 8.67 (the last arrow) [check when Part 3 is written] |
+| P2C06S67-03 | the arrow that follows a running back, and sinks | DUH_Z, ARJ_X | 8.61 (Bhīma) [check when Part 3 is written] |
+| P2C06S68-06 | one man after another lowers his bow and only wants to go home | DUR_V, X_SOLDIER_KURU | 4.61.11 (B39: under the stupefying weapon, the same word, *śāntiparāḥ*); Parva 5, when he is asked for peace |
+| P2C06S70-09, 10 | "well done, Pārtha!"; a bow falls apart, blink, another one, strung | BHS_V, ARJ_X | **6.55.52–55** and **6.102.43–46** (days 3 and 9 of the war: the same cut, the same blink, and now Bhīṣma says the words himself). Same lens, same hands; the armour is white there |
+| P2C06S71-04 | two old hands on the pole of the chariot | BHS_V | 6.94.8–9 (Bhīṣma tells Duryodhana: "he defeated Droṇa and me"); 6.103.85–88 (Arjuna: "how shall I fight him?… as a child I sat on his lap") |
 | P2C05S47-10 | five men look at an empty corner | YUD_F, BHM_F, ARJ_G, SAH_F, NAK_F | 4.18–4.19: not used in the film (B29); free for the long version |
 | P1C06S43-01…08 | Śiśupāla and the discus | SHP_A, KRS_A | 3.15.3; 5.22.25–28; 5.128.47 |
 | P1C06S45-02…08 | the crystal floor; the pool; the laughter | DUR_C, DUR_F, BHM_D | P1C06S47, S49 (used, warped); P1C06S46 |

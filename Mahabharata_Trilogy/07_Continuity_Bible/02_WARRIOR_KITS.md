@@ -122,7 +122,7 @@ No weapon, ever. What belongs to her is her hair (`01` §2) and three things she
 |---|---|---|
 | 1.94 – 1.96 | one bow, one chariot | the arrow dam (1.94.23–24); one chariot against all kings (1.96.4) |
 | 1.96.4 – 1.96.41 | armour on the road from Kāśī | white quilted cuirass, white turban [DESIGN] |
-| 4.50.17–20 | **Virāṭa's plain** | GOLDEN armour like moon and sun, GOLDEN helmet, white umbrella, blue flag with five stars, a banner bright with stars and sun. The umbrella is cut down (4.59.8) |
+| 4.50.17–20 | **Virāṭa's plain** | GOLDEN armour like moon and sun, GOLDEN helmet, white umbrella, blue flag with five stars, a banner bright with stars and sun, on it a golden palm (4.56.1). The umbrella is cut down (4.59.8, `P2C06S70-05`); from then on he has none. Two gold-worked bows are cut (4.59.24, 41) |
 | 6.16.40–41; 6.17.18 (WAR SLOT) | **the war** | white turban, white armour, white horses, a SILVER chariot, a golden palm-tree banner with five stars |
 
 Two different armours: golden in the Virāṭa battle, white in the war. Do not mix them.

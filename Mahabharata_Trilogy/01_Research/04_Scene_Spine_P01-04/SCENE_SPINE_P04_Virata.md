@@ -881,17 +881,25 @@ VI-04-06 · Title · TAG · CE ref
 - Lines (CE): Arjuna: "Take me to the division where the golden palm stands — there is Śāṃtanava Bhīṣma, our grandfather; I'll take even his bowstring (4.56.1–2). The Kurus will see gold-backed Gāṇḍīva and wonder: 'Is he shooting with the right hand or the left?' (4.56.3–4) I'll set flowing a river of blood (4.56.5–8). At Indra's word I killed the Paulomas and Kālakhañjas (4.56.9). From Indra a firm grip, from Brahmā deftness of hand, from Prajāpati a varied, deep-piercing style (4.56.10). Beyond the sea I broke Hiraṇyapura, beating sixty thousand chariot-archers (4.56.11). I have the Raudra from Rudra, the Vāruṇa from Varuṇa, the Āgneya from Agni, the Vāyavya from Mātariśvan, the vajra and others from Śakra (4.56.14). Let your fear go, Vairāṭe" (4.56.12–15).
 - Uttara drives into Bhīṣma's division; Bhīṣma, unshaken, holds Arjuna back (4.56.16–17).
 - ⚠ Not CE: Uttara faint from the smell of blood (App. 49); the long weapon-giver list, Pāśupata included (*0986); tapas "like a pillar" (*0988).
+- Lines (CE), exact: "That division, where the golden palm is…" (4.56.1cd). "Stand on the chariot without confusion, on even ground and on uneven" (4.56.8ab).
+- ⚠ The question of 4.56.4 is answered in 4.59.40: Bhīṣma finds the open place on the LEFT side of Savyasācin.
+- Film: B38.1. Ganguli: Section LXI.
 
 **VI-09-09 · Four brothers routed** · `MAIN` · CE 4.56.18–28
 - Duḥśāsana, Vikarṇa, Duḥsaha and Viviṃśati surround Arjuna (4.56.18–19). Duḥśāsana hits Uttara with a bhalla and Arjuna in the chest (4.56.20). Arjuna cuts his bow and hits his chest with five; Duḥśāsana flees (4.56.21–22).
 - Vikarṇa is struck in the forehead and falls from his chariot (4.56.23–24). Duḥsaha and Viviṃśati lose their horses; their followers carry them off (4.56.25–27). Kirīṭin sweeps every direction (4.56.28).
 - ⚠ Not CE: Duḥśāsana's sixty arrows (*0989–*0991); Śakuni's crown cut and chariot smashed (*0992).
+- ⚠ Duḥśāsana is let go; Bhīma's vow is 2.61.44–46. Vikarṇa comes back on an elephant (4.60.7).
+- Film: B38.2. Ganguli: Section LXI.
 
 **VI-09-10 · Thirteen years of anger; the river of blood** · `MAIN` · CE 4.57
 - All the Kuru chariot-fighters attack together; he covers them like mist on mountains (4.57.1–4). Warriors leap from chariots and horses in terror; heads with earrings and turbans fall like a rain of stones (4.57.5–13).
 - "Held back for ten years and three, the Pāṇḍava released the terrible fire of his anger on the Dhārtarāṣṭras" (4.57.14). The warriors fall quiet before Duryodhana's eyes (4.57.15–16).
 - He sets flowing a terrible river of blood — bones its moss, bows its rafts, flesh its mud, chariots its islands, conches and drums its roar — like one made by Time at the end of an age (4.57.17–18). No gap between taking, fitting, drawing and loosing (4.57.19).
 - ⚠ Not CE: Bhīṣma to Droṇa, "let us all fight him together" (*0998); extra blood-river verses (*0999–*1010).
+- Narration (CE), exact: "Pārtha, with the might of Rudra, showed himself in his terrible form. The Pāṇḍava, who had wandered held back for ten years and three, let loose the dreadful fire of his anger on the sons of Dhṛtarāṣṭra" (4.57.14).
+- ⚠ *śāntiparāḥ*, "wishing for nothing but peace": 4.57.15; 4.58.12; 4.61.11. Ganguli leaves out the thirteen years.
+- Film: B38.3. Ganguli: Section LXII.
 
 ---
 
@@ -901,6 +909,8 @@ VI-04-06 · Title · TAG · CE ref
 - Duryodhana, Karṇa, Duḥśāsana, Viviṃśati, Droṇa with his son and Kṛpa surround Arjuna and cover him with arrows till not two finger-breadths of him can be seen (4.58.1–7).
 - Bībhatsu laughs and fits the divine aindra weapon, bright as the sun, to Gāṇḍīva (4.58.8). Gāṇḍīva like lightning in a cloud, like a rainbow (4.58.9–11). The armies break and flee in every direction (4.58.12–13).
 - ⚠ Not CE: arrow-counts at each Kuru (*1013).
+- Narration (CE), exact: "Covered in this way by their divine weapons on every side, not even two fingers' breadth of him could be seen uncovered" (4.58.7).
+- Film: B38.4. Ganguli: no text for 4.58.
 
 **VI-10-02 · Bhīṣma and Arjuna** · `MAIN` · CE 4.59.1–39
 - Bhīṣma, white umbrella over his head, rushes at Arjuna (4.59.1–3); blows his conch, wheels keeping Arjuna on his right, and blocks him (4.59.4–5).
@@ -910,11 +920,17 @@ VI-04-06 · Title · TAG · CE ref
 - Arjuna cuts Bhīṣma's bow; in the blink of an eye Bhīṣma strings another (4.59.24–25). "The Pāṇḍava outdid Bhīṣma and Bhīṣma outdid the Pāṇḍava" (4.59.26–29). Bhīṣma's chariot-guards lie dead around Arjuna's chariot (4.59.30–32).
 - Lines (CE): Citrasena the gandharva to Indra: "Look at these arrows flying as if linked together! Men would not believe this — a wonderful meeting of ancient great weapons" (4.59.33–36). Indra showers flowers on the duel (4.59.37–39).
 - ⚠ Not CE: Vṛṣasena attacking first (App. 50); the gods' praise speech (App. 51); Devadatta against Bhīṣma's conch (*1017).
+- Narration (CE), exact: "The Pāṇḍava surpassed Bhīṣma, and Bhīṣma surpassed the Pāṇḍava. In that battle, O king, in this world, it was a wonder" (4.59.29).
+- ⚠ *sādhu pārtha mahābāho* comes back in 6.55.55 and 6.102.46, from Bhīṣma's own mouth; *nimeṣāntaramātreṇa* in 6.55.53 and 6.102.44.
+- Film: B38.5. Ganguli: Section LXIII.
 
 **VI-10-03 · Bhīṣma carried off** · `MAIN` (short) · CE 4.59.40–44
 - Finding an opening, Bhīṣma strikes Arjuna in the left side (4.59.40). Bībhatsu laughs, cuts Bhīṣma's bow, and pierces his chest with ten arrows (4.59.41–42).
 - In pain, Bhīṣma holds on to the chariot-pole a long time, as if ill (4.59.43). His charioteer, remembering the instruction, carries the unconscious warrior away (4.59.44).
 - ⚠ Not CE: an arrow in Bhīṣma's forehead (*1028); a jeer about "the old man's horn" (*1029); "he lost for the Pāṇḍavas' good" (*1031); the long regrouping passages (App. 52, App. 53).
+- Narration (CE), exact: "He was unconscious. The driver of the chariot-horses, remembering what he had been taught, carried him away, guarding the great warrior" (4.59.44).
+- ⚠ 4.60.1 calls the same thing "fleeing" (*palāyamāne*). Bhīṣma speaks of this defeat in 6.94.9.
+- Film: B38.6. Ganguli: Section LXIII.
 
 **VI-10-04 · An arrow in Arjuna's forehead; Duryodhana runs** · `MAIN` · CE 4.60.1–15
 - With Bhīṣma gone, Duryodhana raises his banner and charges (4.60.1). He shoots Arjuna in the middle of the forehead with a bhalla drawn to the ear; hot blood streams like a garland of golden flowers (4.60.2–4). They wound each other (4.60.5–6).

@@ -59,7 +59,7 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | the ruru deerskins | 2.68.1; 2.70.11 | the five | the same five skins for the first months of the forest |
 | Dhaumya's kuśa | 2.71.21 | Dhaumya | pointed to the south-west |
 
-## 3. Things of Film 1B (up to B37, and the known ones after it)
+## 3. Things of Film 1B (up to B38, and the known ones after it)
 
 | PROP | FROM – TO | WHO HOLDS IT | LOCKED LOOK |
 |---|---|---|---|
@@ -124,6 +124,9 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | Kṛpa's armour in pieces | 4.52.13, `P2C06S59-06` | the grass of the north | bronze scales, not one spot of blood; for the war he has a new one [DESIGN] |
 | Droṇa's banner and armour, cut | 4.53.69, `P2C06S62-05` | Droṇa | the golden altar hangs; whole again when he comes back (4.58.1) [DESIGN: a second chariot of the army] |
 | Karṇa's second quiver | 4.55.18–19, `P2C06S65-02`, `-03` | Karṇa | the first drops over the rail when its strap is cut; the arrow that opens Arjuna's fist comes from the second |
+| Bhīṣma's white umbrella | cut 4.59.8, `P2C06S70-05`; full of flowers `P2C06S71-07` | the grass of the north | silk on a tall pole; it lies open, upside down. Nobody picks it up; the chariots go round it in B39 [DESIGN] |
+| Bhīṣma's gold-worked bows | 4.59.2, 24–25, 41; `P2C06S70-10`, `P2C06S71-02` | Bhīṣma | the first is cut, the second is strung in the blink of an eye, the second is cut too; the same picture in the war (6.55.52–54; 6.102.43–45) |
+| the pole of Bhīṣma's chariot | 4.59.43, `P2C06S71-04` | Bhīṣma | dark polished wood with gold rings; the two hands on it are the picture of the whole duel |
 | the map of sand | [DESIGN], `P2C06S22-02`–`S25-08` | the floor of the Kuru hall | coloured sand, clay seals for the kingdoms, white pebbles where the spies have looked; at the end two lines, both to the seal of Matsya |
 | the water-clock `PR_WATER_CLOCK` | [DESIGN], `P2C06S23-01`, `S24-10`, `S25-09` | beside the steps of the Kuru hall | a copper bowl with a pin-hole in a stone basin, a small bronze gong; its rhythm comes back when Bhīṣma counts the time (4.47.4, `P2C06S52-01`): a water-skin that drips on a shield |
 | the five cloths | asked for in 4.35.22–23, `P2C06S35-06`; 4.61.13; 4.64.34 | Uttara; Uttarā's dolls | two white (Droṇa, Kṛpa), one bright yellow (Karṇa), two blue (Aśvatthāman, Duryodhana) |

@@ -201,7 +201,7 @@ His armour is another clock. It is not metal and not worn: it is skin that gleam
 | DUH_A | 1.107.34 – 1.123.3 | 1 to 15 | 0–14 | | white cotton, mud | | |
 | DUH_B | 1.123.4 – 5 | 15 to 54 | 14–53 | beard from the svayaṃvara on [DESIGN] | red-and-black silk, gold, sword | | From 2.61.44 Bhīma has vowed to drink his blood |
 | DUH_O | 1.124.21 – 1.127.24 ; 1.128.3 – 1.128.6 | 18 to 19 | 17–18 |  | bronze-scaled cuirass over red silk |  | The arena |
-| DUH_Z | 3.230.4 – 3.235.25 | 52 | ~51 | beard | bronze-scaled cuirass over red-and-black silk, quiver, bow | | The lake |
+| DUH_Z | 3.230.4 – 3.235.25 ; 4.33.1 – 4.62.11 | 52 to 54 | 51–53 | beard | bronze-scaled cuirass over red-and-black silk, quiver, bow | | The lake; Virāṭa's plain: his gold-worked bow is cut, five arrows in the chest, he leaves the field (4.56.20–22) |
 | DUH_C | 6 – 8 ; 15 ; 18 | 55 | ~54 | | bronze armour, sword, mace | | |
 | VIK_A | 1.107.34 – 8 | 22 to 55 · looks 28–40 | looks 28–40 (truly 21–54) | clean, boyish | white-and-saffron silk | | Karṇa calls him childish (2.61.30–32) |
 | VIK_Z | 3.230.4 – 3.231.10 ; 4.33.1 – 4.62.11 | 52 · looks 28–40 | looks 28–40 (truly 51) | clean, boyish | bronze cuirass over white-and-saffron silk | | Karṇa escapes on his chariot (3.230.31). On Virāṭa's plain his banner is cut down (4.49.10) |
@@ -227,7 +227,7 @@ His armour is another clock. It is not metal and not worn: it is skin that gleam
 | BHS_B | 1.95.6 – 1.96.3 ; 1.96.42 – 1.115.28 ; 5.170 – 5.193 | -37 to 3 · looks 60 | looks 60 (truly 60–100) | hair and beard streaked with grey | white cotton, a plain gold neck-band | armour | The regent |
 | BHS_F | 1.96.4 – 1.96.41 ; 5.170 – 5.188 | -31 · looks 60 | looks 60 (truly 66) | streaked with grey, white turban | white quilted cuirass, great bow (1.96.4 *varmabhṛt*) | a second chariot: he goes alone | Kāśī and the road home; the duel with Rāma told in Part 2 |
 | BHS_C | 1.116.1 – 5 | 14 to 54 · looks 85–90 | looks 85–90 (truly 111–151) | long white hair in a topknot, long white beard | all white; a plain gold ring | black hair; colour | One look from Pāṇḍu's funeral to the embassy |
-| BHS_V | 4.24.1 – 4.62.11 | 54 · looks 85–90 | looks 85–90 (truly 151) | as BHS_C under the helmet | **golden armour, golden helmet, white umbrella, a five-star banner on blue** (4.50.17–20) | the all-white war look | Only in the Virāṭa battle. New look, added with this bible |
+| BHS_V | 4.24.1 – 4.62.11 | 54 · looks 85–90 | looks 85–90 (truly 151) | as BHS_C under the helmet | **golden armour, golden helmet, white umbrella (until 4.59.8), a golden palm and five stars on a blue banner** (4.50.17–20; 4.56.1) | the all-white war look | Only in the Virāṭa battle. New look, added with this bible |
 | BHS_D | 5.150 – 6 ; 18 | 55 · looks 85–90 | looks 85–90 (truly 152) | white | all-white war look: white turban, white armour, white horses; golden palm banner with five stars (6.17.18) | golden armour | |
 | BHS_E | 6.114 – 13 | 55 · looks 85–90 | looks 85–90 (truly 152) | white | on the bed of arrows, no armour | | |
 | BAH_A | 1.95 – 8 | 14 to 55 · looks 90 | looks 90 (truly 149–190) | white | white wool, staff | | |
@@ -441,7 +441,7 @@ These people have one look, or two far apart. The window is what matters.
 | KUB_A | 3.42 ; 3.152.23 – 3.152.25 ; 3.158.14 – 3.159.32 | — | ageless | |
 | MTL_A | 3.43.1 – 3.172 | — | ageless | |
 | SHC_A | 3.42 – 3.48 | — | ageless | |
-| CTS_A | 3.43 – 3.48 ; 3.164.54 | — | ageless | Teacher in Indra's city |
+| CTS_A | 3.43 – 3.48 ; 3.164.54 ; 4.59.34 – 4.59.36 | — | ageless | Teacher in Indra's city; in Indra's vimāna over Virāṭa's plain |
 | CTS_B | 3.230 – 3.236 | — | ageless | The fight at the lake |
 | URV_A | 3.43 – 3.48 | — | ageless | |
 | DHA_A | 3.297 – 3.298 | — | ageless | |
