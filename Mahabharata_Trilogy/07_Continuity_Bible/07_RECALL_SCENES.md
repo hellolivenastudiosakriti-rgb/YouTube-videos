@@ -236,6 +236,12 @@ One event, two tellings. **The first telling we film is the master.** The second
 | Sukanyā, Śaryāti's daughter | 3.122–3.123 (series S22) | 4.20.7 (film B29, Bhīma to Draupadī); 3.288.9 (film B22, Kuntī) | only the name; both heard it at the lake |
 | The four houses of Mada | 3.125.8 (series S22.39); the same four in 3.14.7 (film B05) | 16.4.14–31 (Part 4, the drinking at Prabhāsa) | a red-gold breath over the cups |
 | Śaryāti's sacrifice | 3.124 (series S22.30–40) | 7.60.18 (Part 3: Arjuna, Sātyaki, Kṛṣṇa on one chariot like Indra with the Aśvins) | three on one chariot in morning light |
+| "As a child with toys" | 3.31.36 (film B06, P2C02S02-03) | 3.186.83, 3.187.52–55 (film B18, P2C04S20; series S26.1, S26.85–87, S26.114) | Draupadī's face; clay toys in a dark hand; her two palms joined |
+| The child on the banyan | 3.186.82–121 (film B18, P2C04S20-01 to -04) | series S26.64–72, the same four shots with every verse around them | lips closed, a voice near the ear; two copper soles on wet white hair |
+| The crossroads and the one banyan | 3.186.36; 3.188.51 (series S26, all four parts) | the same mark, height and lens each time [DESIGN]; the crown above the single ocean stands over it | four roads, a well, a trunk; in the last age a stump with a clay bull in its roots |
+| "Ah, father! Ah, son!" | 3.188.84 (series S26.104) | 3.189.6 (series S26.107) | the same two voices' words, no music, the second time from the robbers |
+| "That I may not fall from my own dharma" | 3.184.2 (series S26.28) | 3.189.20 (series S26.110) | the same Hindi; the fire of the agnihotra for one second |
+| Taken for a deer, and alive | 3.182.4, 13–15 (series S26.15–17) | 1.109.5–8 (P1C02S48-01); 3.139.4–6 (S25.44); 16.5.19–20 (Part 4) | a black skin in high grass; the sole of Kṛṣṇa's foot |
 | Sand thrown into a river | 3.135.31–38 (series S24.48 teaser; S25.12–15) | S25.32 (the dry bed), S25.54 (Indra's open hand), S25.55 (the slate); 17.2.2 "an ocean of sand" (Part 4) | a fist, a thin ridge patted flat, the sound of dry sand falling |
 | "Let my father rise, and not remember the killing" | 3.139.17–18 (series S25.51) | 3.116.17 (series S21.18, Rāma for his mother) | the boon-asker looks at a brother, not at the god |
 | Taken for a deer | 3.139.4–6 (series S25.44) | 1.109.5–8 (film 1A, P1C02S48-01, S48-03); 16.5.19–20 (Part 4) | a dark back in leaves; a cry that is not a deer's |

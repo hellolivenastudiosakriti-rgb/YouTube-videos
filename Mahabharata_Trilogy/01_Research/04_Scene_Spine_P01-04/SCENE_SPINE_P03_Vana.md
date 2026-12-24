@@ -1314,8 +1314,17 @@ The whole tale is `EXT`.
 - Film: B18.4–B18.5.
 
 **VA-23-12 · The Kali age; Kalki** · `EXT` · CE 3.188–3.189
-- The Pāṇḍavas and Draupadī bow to Janārdana (3.188.1). Kali-age prophecy (3.188.9–88). Kalki Viṣṇuyaśas, a brāhmaṇa of Śambhala village, will rise and destroy the mlecchas (3.188.89–93); his horse sacrifice; the Kṛta age returns.
+- The Pāṇḍavas and Draupadī bow to Janārdana (3.188.1). Kali-age prophecy (3.188.9–88). Kalki Viṣṇuyaśas, a brāhmaṇa of Sambhala village, will rise and destroy the mlecchas (3.188.89–93); his horse sacrifice; the Kṛta age returns.
 - Lines (CE): to Yudhiṣṭhira: "Never slight a brāhmaṇa… be compassionate… you will conquer the earth" (3.189.17–27).
+
+**Series: `S26_Jaise_Balak.md` (24 Dec, 188:20, in four parts)** tells cards VA-23-05 to VA-23-12 whole, all 481 verses (3.181–3.189). Found while writing it:
+- Draupadī's words of the first year come back one by one. "The Lord plays with creatures as a child with toys" (3.31.36) ↔ the child (3.186.83) and "Hari sits here as if at play" (3.187.52); "homage to Dhātṛ and Vidhātṛ" (3.31.1) ↔ "he is Dhātṛ and Vidhātṛ" (3.187.53); "Dhātṛ does not treat creatures like a mother and father" (3.31.37) ↔ "Mādhava is father and mother of all beings" (3.187.55). The next verse names Draupadī among those who bow (3.188.1). The CE does not explain it.
+- Yudhiṣṭhira's opening question (3.181.4–5) is the one Draupadī asked in 3.31.38–42 and he called unbelief (3.32.1). "Some from fate, some by chance, some from one's own deeds" (3.181.32) is nearly her own verse (3.33.32).
+- "That I may not fall from my own dharma": Tārkṣya to Sarasvatī (3.184.2) and Yudhiṣṭhira at the end (3.189.20).
+- "Ah, father! Ah, son!" is the cry of the lost on the road (3.188.84), and then, in the same words, of the robbers whom Kalki destroys (3.189.6).
+- The two lists of colours of the ages differ: white, red, yellow, black (Hanumān, 3.148.16–33); white, yellow, red, black (the child, 3.187.31).
+- The fish says "I am Prajāpati Brahmā" (3.185.48). The child sits on a couch on a branch (3.186.82). Kalki has no white horse and no sword of fire here, grows old and goes to the forest (3.189.2); in the Kṛta the hermitages stand on truth "with the heretics" (3.189.9).
+- 3.186.36 = 3.188.51 (the riddle of the stakes). Hard or harsh verses are kept in ACTION with their numbers and are not spoken: 3.186.26–31, 35–36, 42, 52, 55; 3.188.18, 41, 48, 51–52, 57–58, 62–67, 70, 77–78, 93.
 
 ---
 

@@ -470,7 +470,15 @@
    - **Captain se poochna:** Bharadvāja ka sambodhan "शूद्र" (3.138.4, CE ka shabd) screen par rahe, ya "गृहपाल" (3.138.3 ka shabd)? Abhi CE ka shabd rakha hai. Salah: rakhwale ke role mein netraheen kalakaar.
    - **CE nahi hai:** Arvāvasu ka Surya-tap (*0672–*0673); Yavakrīta ka 48 saal ka brahmacharya (*0674).
 
-**Ab ka kadam:** Film 1A aur 1B poori; S16 se S25 poore. Aage: S26 (Mārkaṇḍeya I; VA-23-05..10, 12), phir S27–S31. Uske baad A12–A36 ki OTT lines.
+134. **S26 likha gaya (24 Dec): जैसे बालक, Mārkaṇḍeya I** (`03_Screenplays/Series_1B/S26_Jaise_Balak.md`, 3.181–3.189, 481 shlok, 114 scenes, 188:20, chaar bhaag: 47:55 + 22:30 + 70:25 + 47:30).
+   - **Khoj:** Draupadī ki pehle baras ki baat "jaise baalak khilonon se" (3.31.36) ↔ bargad par baalak (3.186.83) ↔ "maano khel rahe hon" (3.187.52); dhātā–vidhātā (3.31.1 ↔ 3.187.53); maata-pita (3.31.37 ↔ 3.187.55); agle shlok mein Draupadī bhi namaskaar karti hain (3.188.1). CE samjhata nahi; hum bhi nahi.
+   - "Hā tāta! hā suta!" do baar: bichhde log (3.188.84), phir luterey (3.189.6).
+   - **Frame [DESIGN]:** Kṛṣṇa ke haath mein mitti ke khilone; ek chauraaha, ek bargad, ek camera mark; Kali ke hisse mein raah par ek baap aur chhota beta.
+   - **Kathor shlok** (varna-kram, "mleccha", aath jan-naam, striyon ko dosh, bachpan) sab ACTION mein hain, spoken nahi; parde par kisi desh, dharm ya samudaay ka chihn nahi.
+   - **CE nahi hai:** Kalki ka safed ghoda/jalti talwaar; patte par baalak; machhli = Viṣṇu (CE: Prajāpati Brahmā, 3.185.48).
+   - Content card: S26.52 aur S26.91 se pehle. Salah: chaar alag episodes ki tarah release.
+
+**Ab ka kadam:** Film 1A aur 1B poori; S16 se S26 poore. Aage: S27 (Mārkaṇḍeya II; VA-24-01..05, 3.190–3.206), phir S28–S31. Uske baad A12–A36 ki OTT lines.
 
 **आपकी तरफ़ से अभी बाकी:**
 - CE की उलझनें (दोनों Story Design फ़ाइलों का सेक्शन 7)।
@@ -645,14 +653,14 @@ The full trailer scene list for both films is in the private file `past_decision
 | Scene spines, 716 cards, every verse covered | `01_Research/04_Scene_Spine_P01-04/` + `check_coverage.py` | Done |
 | Design registers: characters and ages, props/chariots/banners, sets, creatures, reusable kits, generated reuse lists | `05_Design_Registers_P01-04/` + `tools/build_registers.py` | Done |
 | Story Design Document 1A/1B: sequences, beat/drop maps, characters, mirrors, series tables, CE knots, not-shown lists | `06_Story_Design_P01-04/` + `tools/check_story.py` | Done |
-| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **1A done:** A01–A36 (0:00–3:15: the first half, then A17–A36). **Series 1A done:** S01–S15 and S00 (`03_Screenplays/Series_1A/`). **1B:** `03_Screenplays/1B/`, **B01–B42 done (complete)**. **Series 1B:** `03_Screenplays/Series_1B/`, S16–S25 done (24 Dec), S26–S31 to come |
+| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **1A done:** A01–A36 (0:00–3:15: the first half, then A17–A36). **Series 1A done:** S01–S15 and S00 (`03_Screenplays/Series_1A/`). **1B:** `03_Screenplays/1B/`, **B01–B42 done (complete)**. **Series 1B:** `03_Screenplays/Series_1B/`, S16–S26 done (24 Dec), S27–S31 to come |
 
 ### 5. Next step: the screenplay
 
 The Story Design Documents are done, and the Captain confirmed the lengths and the long Nala and Rāma mirrors (19 Dec 2026). A04 was written first as the tone sample; then A01, A02, A03, A05, A06, A07, A08, A09, A10, A11, A12, A13, A14, A15, A16, A17, A18, A19, A20, A21, A22, A23, A24 and A25. 1A is written from 0:00 to 2:13 (the INTERVAL, then A17–A18).
 
 1. **The tone is locked** (3.7): register B, and the one Sanskrit line is the vow.
-2. **1A and 1B are done (A01–A36, B01–B42).** Next: the series episodes S26–S31 (Story Design 1B; S16–S25 are done). One file per sequence, in the same shape as A01–A36:
+2. **1A and 1B are done (A01–A36, B01–B42).** Next: the series episodes S27–S31 (Story Design 1B; S16–S26 are done). One file per sequence, in the same shape as A01–A36:
    - the screenplay;
    - a table showing where each verse of its range is used;
    - the fact-check index of its spoken lines;

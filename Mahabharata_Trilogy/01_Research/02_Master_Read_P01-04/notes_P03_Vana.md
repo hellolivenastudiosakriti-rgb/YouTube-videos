@@ -712,13 +712,14 @@ Every C line of 3.179–3.189; stars *0891–*0959.
 - 3.185: **Matsya**: Manu Vaivasvata saves a small fish; it grows; jar → pond → Gaṅgā → sea; "make a strong ship with ropes, take the seven ṛṣis and all seeds; I will come horned"; the ship tied to the horn; dragged for many years; moored to the Himalaya peak "**Naubandhana**"; the fish: "**I am Prajāpati Brahmā**" (3.185.48). (In the CE the fish is Brahmā, not Viṣṇu.)
 - 3.186: Yuga lengths (Kṛta 4000, Tretā 3000, Dvāpara 2000, Kali 1000 + twilights; 12,000 = a yuga cycle; 1000 = a day of Brahmā) (3.186.18–23). Signs of the end of a yuga (śūdras chanting, brahmins not; mleccha kings: Andhras, Śakas, Pulindas, Yavanas, Kāmbojas, Ābhīras; girls bearing at 7–8; grey at 16) (3.186.24–55). Drought, seven suns, saṃvartaka fire, twelve years of rain, one ocean (3.186.56–77). **Mārkaṇḍeya alone wanders the ocean; sees a banyan; on a couch a child, Śrīvatsa-marked; "enter my body and rest"; he enters through the mouth and sees the whole world inside for over a hundred years; comes out; bows to the child's feet** (3.186.78–129).
 - 3.187: The child: "**I am Nārāyaṇa… Viṣṇu, Brahmā, Śakra…**; brahmins my mouth, kṣatriyas my arms…"; "**whenever dharma declines and adharma rises, I create myself**" (3.187.26); colours by yuga (white, yellow, red, black) (3.187.31). **Mārkaṇḍeya: "that god is this Janārdana, your kinsman… take refuge in him"** (3.187.50–55).
-- 3.188: The Pāṇḍavas and Draupadī bow to Janārdana (3.188.1). Kali-yuga prophecy (3.188.9–88). **Kalki Viṣṇuyaśas, a brahmin of Śambhala village, will rise, a dharma-conquering cakravartin, destroy the mlecchas** (3.188.89–93).
+- 3.188: The Pāṇḍavas and Draupadī bow to Janārdana (3.188.1). Kali-yuga prophecy (3.188.9–88). **Kalki Viṣṇuyaśas, a brahmin of Sambhala village, will rise, a dharma-conquering cakravartin, destroy the mlecchas** (3.188.89–93).
 - 3.189: Kalki's aśvamedha; Kṛta returns. Advice to Yudhiṣṭhira: "never slight a brahmin… be compassionate… you will conquer the earth" (3.189.17–27).
 ### For the film (CE-only)
 - **Kṛṣṇa's visit with Satyabhāmā** (3.180) is the Part 1 scene that updates the audience on **Draupadī's sons, Subhadrā and Abhimanyu in Dvārakā**; a natural place for Abhimanyu's first mention as a trainer.
 - Kṛṣṇa's offer of the Yādava army and Yudhiṣṭhira's "after the incognito year we are yours" (3.180.31–38) set up Part 2.
 - Mārkaṇḍeya's banyan-child vision identifies **Kṛṣṇa as Nārāyaṇa** in CE text (3.187.50–55) and contains the "yadā yadā" idea (3.187.26). Usable as a short visionary insert.
 - Matsya and Kalki are CE but tangential; keep out or brief.
+- Links, found while writing series S26: 3.31.36 "as a child with toys" ↔ 3.186.83 the child ↔ 3.187.52 "as if at play"; 3.31.1 ↔ 3.187.53 (Dhātṛ, Vidhātṛ); 3.31.37 ↔ 3.187.55 (father and mother); 3.31.38–42 ↔ 3.181.4–5 (the same question, now asked by Yudhiṣṭhira); 3.33.32 ↔ 3.181.32; 3.184.2 ↔ 3.189.20 ("not to fall from my own dharma"); 3.188.84 ↔ 3.189.6 (the same cry, the lost and the robbers). The fish is Prajāpati Brahmā (3.185.48).
 
 ## Block 24 · Mārkaṇḍeya II: brahmin and kṣatriya greatness, Indradyumna, Dhundhumāra, pativratā, Dharmavyādha: CE 3.190–3.206 (L1 17624–19632)
 ### Read
@@ -1795,7 +1796,7 @@ Every line of L2 15635–16990 read (CLXXXI to the end of CLXL).
 - CLXL "as narrated by Vayu in the Purana" = CE vāyuproktam … purāṇam (3.189.14). This is faithful, and it shows the text itself presents the Kali list as purāṇa lore.
 ### Correct (matches the CE)
 - The banyan child, the universe inside his body, his speech as Nārāyaṇa, the Pāṇḍavas bowing to Janārdana (3.187–3.188.1).
-- Lifespan of sixteen years (3.188.47); the bone-relic shrines (eḍūka, 3.188.66); Kalki born in Śambhala (3.188.89–93).
+- Lifespan of sixteen years (3.188.47); the bone-relic shrines (eḍūka, 3.188.66); Kalki born in Sambhala (3.188.89–93).
 - Mārkaṇḍeya's advice, and Yudhiṣṭhira's promise to follow it (3.189).
 
 ## Ganguli CLXLI–CCXXX (L2 16991–20672) = CE 3.190–3.221 (+ App. 21, App. 22, and one Vulgate block not in the CE file)

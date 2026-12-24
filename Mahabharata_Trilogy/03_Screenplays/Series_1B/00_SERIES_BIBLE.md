@@ -153,6 +153,21 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | MHV_A | CH_MEDHAVIN | Medhāvin, Bāladhi's son (3.136.7–11) | ~14 | beautiful, stiff with pride, always about to be angry [DESIGN] | S25 |
 | DNK_A | CH_DHANUSHAKSHA | Dhanuṣākṣa (3.136.8–13) | ~65 | short, almost comic, eyebrows like a drawn bow (after his name) [DESIGN] | S25 |
 | BHD_A | CH_BRIHADDYUMNA | King Bṛhaddyumna, whom Raibhya served as priest (3.139.1–13) | ~50 | a consecrated king: white cloth, black antelope skin, no crown [DESIGN] | S25 |
+| HKP_A | CH_HAIHAYA_KUMARA | The young Haihaya king who shot a sage for a deer (3.182.3–21); no name in the CE | ~19 | handsome, strong, a green hunting shawl, a new bow he is proud of; afterwards he never holds it by the grip again [DESIGN] | S26 |
+| TKS_A | CH_TARKSHYA | Tārkṣya Ariṣṭanemi, over whose house death has no power (3.182.8–21) | ~65 | white beard, broad calm hands, bark cloth; he hears bad news as other men hear rain [DESIGN] | S26 |
+| TKS_B | CH_TARKSHYA | The sage Tārkṣya who questions Sarasvatī (3.184) | ~30 | the same face thirty-five years younger, black beard, ink and ash on his fingers [DESIGN]. The CE calls both "Tārkṣya" and does not say that they are one man | S26 |
+| TKP_A | CH_TARKSHYA_PUTRA | Tārkṣya's son, taken for a deer (3.182.4, 13–15); no name in the CE | ~25 | a black antelope skin over the shoulders (*kr̥ṣṇājinottarāsaṅga*), his father's calm, a basket of roots [DESIGN] | S26 |
+| ATR_A | CH_ATRI | Atri at Vainya's sacrifice (3.183) | ~65 | tall, thin, a carrying voice, patched bark cloth; easily hurt [DESIGN] | S26 |
+| ATB_A | CH_ATRI_BHARYA | Atri's wife (3.183.4–5); no name here | ~58 | small, exact, flour on her wrists; counts mouths before she counts merit [DESIGN] | S26 |
+| GTA_A | CH_GAUTAMA | Gautama, who warns Atri and then quarrels with him (3.183.6–19) | ~65 | stout, short white beard, a finger that is always raised [DESIGN]. The CE does not say which Gautama | S26 |
+| KVD_A | CH_KASHYAPA_SADASYA | The Kāśyapa "who knows every dharma" (3.183.18) | ~70 | a tired master of ceremonies with a ladle in his hand [DESIGN] | S26 |
+| VNA_A | CH_VAINYA | King Vainya (3.183); elsewhere the CE calls him Pṛthu (12.29.129) | ~40 | a consecrated king: white cloth, black antelope skin, no crown; earth under his nails [DESIGN] | S26 |
+| SNA_A | CH_SANATKUMARA | Sanatkumāra, who settles the quarrel (3.183.20–27) | a boy, ageless | a boy's body, very old eyes, one white cloth; of the family of SNT_A in face [DESIGN, after *kumāra* in his name] | S26 |
+| SRW_B | CH_SARASVATI | Sarasvatī, "come from the agnihotra" (3.184.17) | — | the face of SRW_A, but dry and bright: white and gold cloth, the light of an oblation on her skin; she grows a little brighter with each offering (3.184.19) [DESIGN]. Here she speaks, and the CE says she sang (3.184.1) | S26 |
+| MNU_A | CH_MANU | Manu Vaivasvata in his tapas and with the fish (3.185.2–33) | ageless, ~50 | wet bark cloth and wet matted hair (3.185.6), one foot, arms up, eyes that do not blink; later a man who carries a jar as one carries a child [DESIGN] | S26 |
+| MNU_B | CH_MANU | On the ship and after it (3.185.34–52) | ageless, ~50 | the same, salt-white, a rope burn across both palms, a pouch of seeds at the neck [DESIGN] | S26 |
+| KLK_A | CH_KALKI | Kalki Viṣṇuyaśas, a brāhmaṇa of the village Sambhala (3.188.89–3.189.5) | ~20 | a brāhmaṇa boy grown up: plain white cotton, black antelope skin, a clear quiet face; arms and mail come only at his thought (3.188.90) and never shine more than his eyes [DESIGN]. The CE names no white horse and no sword of fire here | S26 |
+| KLK_B | CH_KALKI | Old, going to the forest (3.189.2) | ~75 | the same man, white hair, bark cloth, a staff, no arms [DESIGN] | S26 |
 
 ## 3. New places
 
@@ -233,6 +248,20 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | LOC_YAVAKRITA_TIRTHA | Yavakrī's bathing place on the Bhāgīrathī (3.135.31) | a bare bank, one big fire, fast grey water; later a dry bed of sand with a thin ridge across it [DESIGN] | S25 |
 | LOC_BALADHI_PARVATA | The mountains of Bāladhi's boon (3.136.6–13) | a chain of peaks with a gold thread from each to a cradle; seen first as fire-shadows on a wall [DESIGN] | S25 |
 | LOC_BRIHADDYUMNA_SATRA | Bṛhaddyumna's session (3.139.1–18) | an open hall, posts, an altar, a threshold [DESIGN] | S25 |
+| LOC_CHATUSHPATHA | One crossroads (*catuṣpatha*, 3.186.36; 3.188.51), seen from the same spot in every age [DESIGN] | a low hill, four roads that meet, one banyan, a well; in the first age only grass and light; at the end of an age sheds, scales, walls, crows; in the last frame of the ocean the crown of the same tree. The camera never moves from its mark | S26 |
+| LOC_HAIHAYA_VANA | The Haihaya prince's hunting ground (3.182.3–7) | high grass and creepers, broken light, a dark patch that breathes | S26 |
+| LOC_TARKSHYA_ASHRAMA | Ariṣṭanemi Tārkṣya's hermitage (3.182.8–21) | a hut with its door always open, a tray of food for whoever comes [DESIGN] | S26 |
+| LOC_ATRI_ASHRAMA | Atri's hermitage (3.183.2–9, 31–32) | one hut, many children, an empty granary [DESIGN] | S26 |
+| LOC_VAINYA_YAJNA | Vainya's horse sacrifice (3.183.10–31) | an open hall on brick floors, posts, fires, rows of sages; outside, fields where the earth itself looks fed [DESIGN] | S26 |
+| LOC_SARASVATI_AGNIHOTRA | The fire where Tārkṣya asks (3.184) | a small fire-hut above a clear river, dusk and dawn at once [DESIGN] | S26 |
+| LOC_VETASA | The reed tree of a thousand branches (3.184.23–25) | one white-gold tree, rivers of honey-water from its root, banks of rice-milk; no ground under it [DESIGN] | S26 |
+| LOC_VIRINI | The Vīriṇī by Viśālā Badarī (3.185.4–11) | a fast, narrow, green mountain stream, one flat stone worn by one foot [DESIGN] | S26 |
+| LOC_MANU_JALA | The four waters of the fish (3.185.11–33): the jar, the pond two yojanas long and one wide, the Gaṅgā, the sea | each filmed from the same height, so that the fish and not the water is the measure [DESIGN] | S26 |
+| LOC_JALA_PRALAYA | The flood of Manu's ship (3.185.34–43) | salt water, wind, no land and no quarter of the sky; everything is water, even heaven (3.185.41) | S26 |
+| LOC_NAUBANDHANA | The highest peak of Himavat, Naubandhana, "the binding of the ship" (3.185.44–51) | a snow peak a hand's breadth above the sea; in the frame story, a far white point | S26 |
+| LOC_YUGANTA_AGNI | The burning and the rain at the end of the thousandth cycle (3.186.56–76) | seven suns, dry sea-beds, fire from below; clouds like herds of elephants, lotus-blue, turmeric, vermilion; twelve years of rain | S26 |
+| LOC_KUKSHI | The world inside the child (3.186.92–112) | the whole earth with its rivers, mountains, towns and its own sun and moon; the light is warm and has no source [DESIGN] | S26 |
+| LOC_SAMBHALA | The village Sambhala, and the roads from it (3.188.89–3.189.6) | mud walls, one clean courtyard, a well that still has water [DESIGN] | S26 |
 
 ## 4. New extras and creatures
 
@@ -299,6 +328,16 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | CR_JATA_NARI | The woman from the first lock (3.137.10, 13, 20): the face and flowers of PBH_A, but she never blinks and smells of burnt hair [DESIGN] | S25 |
 | CR_JATA_RAKSHASA | The rākṣasa from the second lock (3.137.11–20): a body of twisted matted hair, terrible eyes, a spear; no blood shown [DESIGN] | S25 |
 | CR_MAHISHA | The buffaloes that break the mountains (3.136.10, 13): wild, black, thousands [DESIGN] | S25 |
+| X_ADI_MANAVA | The first people (3.181.11–16): clear bodies, no gold, no fear, at home in the sky; they throw no shadow till their feet touch the ground [DESIGN] | S26 |
+| X_HAIHAYA_RAJA | The Haihaya kings (3.182.5–21): lotus-eyed (3.182.6), rich, honest, ashamed | S26 |
+| X_VAINYA_SADAS | The priests and sages of Vainya's session (3.183.16–20) | S26 |
+| X_SAPTARSHI | The seven seers on Manu's ship (3.185.29, 42–48): seven old faces, seven kinds of silence [DESIGN] | S26 |
+| X_YUGANTA_JANA | The people at the end of an age (3.186.24–55; 3.188.14–84): undyed, patched, timeless cloth; no mark of any people, country or faith that lives today [DESIGN, a fixed rule] | S26 |
+| X_ADHVAGA | "Those on the road" (3.188.80, 84): a father and his small son, whom we follow from the first sign to the last [DESIGN] | S26 |
+| X_DASYU | The robbers (*cora*, *dasyu*, 3.188.61; 3.189.1–6): men of every sort, some of them once honest; they too have fathers and sons (3.189.6) | S26 |
+| X_KRITA_JANA | The people of the Kṛta that comes back (3.189.7–13), and those inside the child (3.186.99–100) | S26 |
+| CR_MATSYA | The fish (3.185.6–51): bright as a moonbeam and no longer than a finger; then jar, pond, Gaṅgā, sea; at last horned and high as a mountain; eyes that never blink (3.185.48). He is Prajāpati Brahmā | S26 |
+| CR_VRISHA_DHARMA | Dharma as a bull (3.188.10–12): white, on four feet, then three, two, one; he is never hurt on screen, he only lifts a foot and does not put it down [DESIGN] | S26 |
 
 ## 5. The episodes
 
@@ -316,5 +355,6 @@ Built from `src/` by `tools/build_series.py --series 1B`. The verse range is eve
 | S23 | तुला | 3.126–3.131 | 79:55 |
 | S24 | अंक | 3.132–3.134 | 61:10 |
 | S25 | रेत का पुल | 3.135–3.139 | 69:10 |
+| S26 | जैसे बालक | 3.181–3.189 | 188:20 |
 
-To come, in this order: S26 and S27 Mārkaṇḍeya; S28 Skanda; S29 Mudgala; S30 Rāma; S31 Sāvitrī. The card ranges are in `06_Story_Design_P01-04/STORY_DESIGN_1B_Vana_Virata.md`, section 6.
+To come, in this order: S27 Mārkaṇḍeya, second part; S28 Skanda; S29 Mudgala; S30 Rāma; S31 Sāvitrī. The card ranges are in `06_Story_Design_P01-04/STORY_DESIGN_1B_Vana_Virata.md`, section 6.
