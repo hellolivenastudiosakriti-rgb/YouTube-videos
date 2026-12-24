@@ -1853,3 +1853,23 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 
 **Places:**
 - `LOC_VIRATA_PLAINS`: the north
+
+## B40 · The return; the die · year 54
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| ARJ_G | Arjuna · Bṛhannaḍā | ~52 |
+| ARJ_X | Arjuna · On Virāṭa's plain | ~52 |
+| DRP_E | Draupadi · Sairandhrī | ~50 |
+| YUD_F | Yudhishthira · Kaṅka | ~54 |
+| BHM_F | Bhima · Ballava (cook) | ~53 |
+| NAK_F | Nakula · Granthika (horse-master) | ~51 |
+| SAH_F | Sahadeva · Tantipāla (cowherd) | ~51 |
+| VRT_A | Virata · Rājā | ~71 |
+| UTR_C | Uttara · In armour bright as the sun | ~17 |
+| UTA_A | Uttaraa · Rājakumārī | ~15 |
+
+**Places:**
+- `LOC_VIRATA_COURT`: the day of two victories
+- `LOC_VIRATA_PALACE`: the evening of the dolls
+- `LOC_VIRATA_PLAINS`: the north

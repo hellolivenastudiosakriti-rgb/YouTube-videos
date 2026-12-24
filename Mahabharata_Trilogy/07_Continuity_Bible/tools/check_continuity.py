@@ -172,7 +172,7 @@ last = None
 for f in sorted(glob.glob(os.path.join(ROOT, '04_Production', 'Part[12]', 'P[12]C*.md'))):
     t = rd(f)
     for m in re.finditer(r'^## (P\dC\d\dS\d\d) · (.*?)\n(.*?)(?=^## P|\Z)', t, re.S | re.M):
-        if m[1] > 'P2C06S78': continue          # later 1B production is still the old design
+        if m[1] > 'P2C06S86': continue          # later 1B production is still the old design
         body = m[3]; g = lambda k: (re.search(rf'\*\*{k}:\*\* *(.*)', body) or [None, ''])[1]
         sp = scene_span(g('CE'))
         if not sp: bad(f'{m[1]}: no CE range'); continue

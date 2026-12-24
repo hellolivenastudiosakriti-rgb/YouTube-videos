@@ -985,6 +985,9 @@ VI-04-06 · Title · TAG · CE ref
 - Lines (CE): Arjuna: "Prince, look over the cattle and the cowherds (4.62.8). We'll go to Virāṭa's city in the afternoon, once the horses have rested, drunk and been bathed (4.62.9). Let cowherds go ahead and proclaim your victory" (4.62.10). Uttara orders messengers: "Announce my victory" (4.62.11).
 - ⚠ Not CE: "we are your slaves" (*1052); back to the śamī to put the weapons back, the monkey flying off, the lion banner re-yoked, Arjuna re-braiding his hair and "don't praise the Pārthas" (*1059, App. 57). **The CE adhyāya ends at 4.62.11.**
 - Film: anything showing the weapons going back to the śamī, or Arjuna becoming Bṛhannaḍā again on the road, must be marked [BRIDGE] (see Notes).
+- Lines (CE), exact: soldiers: "Pārtha, what shall we do for you?" (4.62.4d). Arjuna: "Go safely, be blessed; do not be afraid in any way. I do not want to kill people in distress; I give you my full assurance" (4.62.5).
+- ⚠ 4.62.10 repeats 4.32.47ef word for word: *priyam ākhyātuṃ ghoṣayantu ca te jayam*, the one brother to the son, the other to the father.
+- Film: B40.1. Ganguli: Section LXVI (with "we are thy slaves" and the śamī, both not CE).
 
 ---
 
@@ -997,6 +1000,8 @@ VI-04-06 · Title · TAG · CE ref
 - Lines (CE): Yudhiṣṭhira, laughing: "If Bṛhannaḍā is his charioteer, the enemy won't take your cows today. Well served by that charioteer, your son can beat all the kings and the Kurus together — even gods, asuras, yakṣas and nāgas" (4.63.15–16).
 - ⚠ Not CE: "neither Mātali nor Kṛṣṇa's charioteer equals Bṛhannalā" (*1064).
 - Film: dramatic irony — Virāṭa does not know who his own courtiers are.
+- ⚠ *ṣaṇḍha* (4.63.14, 38; 4.64.4): the word that Arjuna used of himself in 4.2.21.
+- Film: B40.2. Ganguli: Section LXVII.
 
 **VI-11-02 · "Let Uttarā go out to meet Bṛhannaḍā"** · `MAIN` · CE 4.63.17–28
 - Uttara's messengers arrive: the cows are won back, the Kurus beaten, Uttara safe with his charioteer (4.63.17–19).
@@ -1004,6 +1009,8 @@ VI-04-06 · Title · TAG · CE ref
 - Virāṭa rewards the messengers (4.63.22). Lines (CE): Virāṭa: "Decorate the royal roads with flags; worship the gods with flowers. Let princes, warriors, finely dressed courtesans and musicians go out to meet my son. Let a man on a rutting elephant proclaim my victory at every crossroads. And let Uttarā, with many girls, in festive dress, go out to meet Bṛhannaḍā" (4.63.23–26).
 - Everyone goes out with svastika tokens, drums, conches, sūtas and māgadhas (4.63.27–28).
 - ⚠ Not CE: the procession of citizens in white and chanting brāhmaṇas (*1065–*1068).
+- ⚠ Yudhiṣṭhira says it four times: 4.63.15, 21, 37, 42; the fifth time it is "Bṛhannaḍā must not be let in" (4.63.52).
+- Film: B40.3. Ganguli: Section LXVII (he lets Uttarā go out to meet "my son"; the CE has Bṛhannaḍā).
 
 **VI-11-03 · The die strikes the king's face** · `MAIN` · CE 4.63.29–47
 - Lines (CE): Virāṭa: "Bring the dice, sairandhrī! Kaṅka, let the game begin" (4.63.29).
@@ -1013,12 +1020,17 @@ VI-04-06 · Title · TAG · CE ref
 - Enraged, the king strikes Yudhiṣṭhira hard in the face with a die: "Not so!" (4.63.44). Blood comes from his nose; before it can reach the ground, he catches it in his two hands (4.63.45). He looks at Draupadī; she knows his mind (4.63.46). She catches the flowing blood in a golden vessel (4.63.47).
 - ⚠ Not CE: a blow with the right arm to the right ear (*1087); blood from the head (*1088); Draupadī's upper cloth (*1089); "twelve years of drought for each drop" (*1091; App. 58); "he staked Kṛṣṇā" in Kaṅka's lines (*1073); Virāṭa calling him "parivrāj" (*1078).
 - Film: a top CE scene — face, nose-blood, hands, vessel. The reason is given at 4.63.53 and 4.64.8.
+- ⚠ *devitavyam*: only here (4.63.30) and in 2.67.3, both Yudhiṣṭhira. *Yantā* (4.63.14, 21, 37) and *niyantā* (4.63.43) are one root.
+- ⚠ The vessel: *sauvarṇaṃ pātraṃ kāṃsyam*; compare 4.14.17.
+- Film: B40.4, B40.5. Ganguli: Section LXVII.
 
 **VI-11-04 · "Bṛhannaḍā must not come in"** · `MAIN` (short) · CE 4.63.48–54
 - Uttara enters the city, showered with perfumes and garlands (4.63.48–49). The doorkeeper: "Your son Uttara, with Bṛhannaḍā, is at the door." Virāṭa: "Bring them both in" (4.63.50–51).
 - Lines (CE): Yudhiṣṭhira whispers in the chamberlain's ear: "Let Uttara come in alone. Bṛhannaḍā must not be let in (4.63.52). He has made this vow: whoever wounds my body or draws my blood, except in battle, shall not live (4.63.53). Seeing me bleeding, he would kill Virāṭa here with his ministers, army and mounts" (4.63.54).
 - ⚠ Not CE: Arjuna stating this vow himself at the śamī (*0741); "he would crush Indra, Kubera, Yama or Varuṇa" (*1098).
 - Film: the CE source of Arjuna's blood vow is Yudhiṣṭhira's whisper here.
+- ⚠ The vow is told only here; when it was made the CE does not say.
+- Film: B40.5. Ganguli: Section LXVII.
 
 **VI-11-05 · "Who struck him?"** · `MAIN` · CE 4.64.1–10
 - Pṛthivīṃjaya, the king's eldest son, enters, salutes his father's feet, and sees Dharmarāja covered in blood, sitting on the ground apart, the sairandhrī beside him (4.64.1–2).
@@ -1027,6 +1039,7 @@ VI-04-06 · Title · TAG · CE ref
 - When the bleeding has stopped, Bṛhannaḍā comes in, salutes Virāṭa and waits on Kaṅka (4.64.10).
 - ⚠ Not CE: "fall at his feet" (*1103); Virāṭa's self-justification (*1099–*1101).
 - Film: CE reason for catching the blood — 4.64.8 (with 4.63.53–54). No drought line.
+- Film: B40.6. Ganguli: Section LXVIII.
 
 **VI-11-06 · "A god's son did it"** · `MAIN` · CE 4.64.11–33
 - Lines (CE): Virāṭa, while Savyasācin listens: "Through you I have an heir, joy of Kaikeyī! (4.64.11–12) How did you fare against Karṇa, Bhīṣma, Droṇa, Aśvatthāman, Kṛpa, Duryodhana?" (4.64.13–18).
@@ -1035,12 +1048,15 @@ VI-04-06 · Title · TAG · CE ref
 - Virāṭa does not recognise Arjuna, living there disguised, even as he is described (4.64.33).
 - ⚠ Not CE: Uttara's cloth colours — red from Karṇa, white from Bhīṣma, etc. (*1116; CE colours are at 4.61.13); "I'll give him my daughter" here (*1117); Uttara's fuller account (*1114–*1115).
 - Film: Uttara keeps the secret in CE words; the "tomorrow or the day after" line sets up 4.65.1.
+- ⚠ In 4.61.15 it is Uttara who takes the cloths; here he gives that to the god's son too (4.64.28).
+- Film: B40.7. Ganguli: Sections LXVIII, LXIX.
 
 **VI-11-07 · The cloths go to Uttarā** · `MAIN` (short) · CE 4.64.34–37
 - With Virāṭa's leave, Pārtha himself gives the clothes to Virāṭa's daughter; Uttarā is delighted (4.64.34–35).
 - Arjuna consults in secret with Uttara about everything to be done for Yudhiṣṭhira, and carries it out with him (4.64.36–37).
 - ⚠ Not CE: Bhīma wanting to kill Virāṭa; "tomorrow at dawn we'll sit on the thrones" (App. 59).
 - Film: payoff of 4.35.22–25.
+- Film: B40.8. Ganguli: Section LXIX.
 
 **VI-11-08 · On the royal seats: "This is Yudhiṣṭhira"** · `MAIN` · CE 4.65
 - On the third day the five brothers, bathed, in white, their vow completed, with Yudhiṣṭhira in front, go to Virāṭa's hall and sit on the seats of kings, like fires on their altars (4.65.1–3).

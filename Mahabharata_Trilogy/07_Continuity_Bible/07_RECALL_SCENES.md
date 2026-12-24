@@ -103,7 +103,7 @@ CE verses in the last column are the later places that speak of the moment.
 | P2C05S40-08, 09 | he lifts her at once and carries her, her head beside the bow | ARJ_E, DRP_D | 17.2.3–7 (she falls, and nobody turns round) [check when Part 3 is written] |
 | P2C05S41-08, 09 | Nakula ties the long bundle high in the śamī | NAK_E | 4.38.14–16: used in B34, `P2C06S40-06`, `-07` |
 | P2C05S41-13 | five heads close together; five names | YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E | 4.22.12: used in B30, `P2C06S18-10` |
-| P2C05S42-08 | Kaṅka sits down low, at the king's left hand | YUD_F, VRT_A | 4.63 (the dice in the face); 4.65.3–6 (B41: the royal seat) |
+| P2C05S42-08 | Kaṅka sits down low, at the king's left hand | YUD_F, VRT_A | 4.63 (B40, `P2C06S82-09`: the die in the face); 4.65.3–6 (B41: the royal seat) |
 | P2C05S44-09 | "that very night he will enter another body" | DRP_E | 4.21.42 (answered in B30, `P2C06S16-03`; the shot itself is not cut in) |
 | P2C05S46-03 | the king asks how Yudhiṣṭhira lives; he stands behind him | VRT_A, YUD_F | 4.65–4.66 (B41) |
 | P2C05S49-03 | the fan stops above the lions | DRP_E | 4.18.2: used in B29, `P2C06S10-02` |
@@ -128,10 +128,10 @@ CE verses in the last column are the later places that speak of the moment.
 | P2C06S24-04 | rain on a plain of ripe grain | X_CITIZEN | 4.29.8: used in B31, `P2C06S25-05` |
 | P2C06S24-06 | a herd without end; a tall cowherd in red | SAH_F, X_GOPA | 4.29.10: used in B31, `P2C06S25-05` |
 | P2C06S23-01 | a copper bowl sinks | DUR_D | 4.47.1–5: its rhythm only, in B35, `P2C06S52-01` |
-| P2C06S30-04 | an old king whirls round with his enemy's mace | VRT_C, SSM_A | 4.63.1 (B40: he comes home after his victory) |
-| P2C06S31-06 | "always freedom from cruelty", by the fire | YUD_K, VRT_C | 4.63.44 (B40: the blow with the dice) |
+| P2C06S30-04 | an old king whirls round with his enemy's mace | VRT_C, SSM_A | 4.63.1 (B40, `P2C06S80-01`: he comes home after his victory) |
+| P2C06S31-06 | "always freedom from cruelty", by the fire | YUD_K, VRT_C | 4.63.44 (B40, `P2C06S82-08`: his hand closes round a die); 4.64.7 (`P2C06S84-06`: "I forgave this long ago") |
 | P2C06S31-09 | white conch bangles tremble by themselves on the rampart | ARJ_G, UTA_A, X_MAID | 4.33.1–5: used in B33, `P2C06S32-01` |
-| P2C06S35-06, 07 | a cloth doll held up; a voice that is suddenly not a dancing-teacher's | UTA_A, ARJ_Q, X_MAID | 4.61.12 (B39, `P2C06S76-01`: he remembers her words); 4.64.34 (B40: the cloths) |
+| P2C06S35-06, 07 | a cloth doll held up; a voice that is suddenly not a dancing-teacher's | UTA_A, ARJ_Q, X_MAID | 4.61.12 (B39, `P2C06S76-01`: he remembers her words); 4.64.34 (B40, `P2C06S86-02`: the doll in yellow) |
 | P2C06S32-08 | the bow-vīṇā in the air; a hand on a real string | X_GAVADHYAKSHA, ARJ_G | 4.40.23 onward: used in B34, `P2C06S45-04` |
 | P2C06S38-06 | the reins laid in a boy's fist | ARJ_Q, UTR_C | 4.61.12 (B39, `P2C06S76-04`: he lets go of the reins, and goes in alone) |
 | P2C06S46-05 | from straight above: a charioteer has sat down in the lap of the chariot, hands open, the reins fallen | UTR_C | **6.23.47** (Film 3: Arjuna sits down in the lap of the chariot, the bow thrown away "with its arrow"). The SAME lens, height and light; only the man is another. "विषाद", "रथ की गोद" are the locked words |
@@ -157,6 +157,10 @@ CE verses in the last column are the later places that speak of the moment.
 | P2C06S77-02 | "bind him!" | DUR_V, BHS_V | 5.128.4–8 (he wants to bind Kṛṣṇa); same voice, same hand |
 | P2C06S77-03 | "Bībhatsu is not able to do a cruel thing" | BHS_V, ARJ_X | 6.94.9 (Bhīṣma tells Duryodhana of this day, and of the cloths); **9.30.31** (Yudhiṣṭhira at the lake: "where has that manliness of yours gone?", *kva te… kva ca*: the question of 4.61.20) |
 | P2C06S78-03 | a crown jumps off, turns in the sun, falls in flowers | DUR_V | 9.58.5 (Bhīma's foot) |
+| P2C06S82-02 | "you have heard of, or seen, the Pāṇḍava Yudhiṣṭhira" | YUD_F, VRT_A | 4.65.7–21 (B41: the king is told who it is) |
+| P2C06S83-02 | one look, and she knows his mind | YUD_F, DRP_E | the answer to 4.15.34 (B28, "you do not know the time"); 4.65 (B41); Film 2, whenever the two decide something without a word. LOCKED |
+| P2C06S84-07 | kohl-lined eyes stop at a vessel of pink water | ARJ_G, YUD_F | 4.65–4.66 (B41: what Arjuna says to the king, and how) |
+| P2C06S85-04 | "tomorrow or the day after, I think, he will appear" | UTR_C, ARJ_G, YUD_F | 4.65.1 (B41: "then, on the third day") |
 | P2C05S47-10 | five men look at an empty corner | YUD_F, BHM_F, ARJ_G, SAH_F, NAK_F | 4.18–4.19: not used in the film (B29); free for the long version |
 | P1C06S43-01…08 | Śiśupāla and the discus | SHP_A, KRS_A | 3.15.3; 5.22.25–28; 5.128.47 |
 | P1C06S45-02…08 | the crystal floor; the pool; the laughter | DUR_C, DUR_F, BHM_D | P1C06S47, S49 (used, warped); P1C06S46 |

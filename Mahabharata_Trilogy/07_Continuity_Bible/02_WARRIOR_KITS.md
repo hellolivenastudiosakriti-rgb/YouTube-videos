@@ -87,7 +87,7 @@ When the brothers leave the hall, Nakula takes a sword and a shield with eight m
 
 ## 5. Draupadī
 
-No weapon, ever. What belongs to her is her hair (`01` §2) and three things she holds: the golden vessel and white garland (1.176.30; 1.179.22), the golden vessel of wine (4.14.17), and the bronze vessel that catches Yudhiṣṭhira's blood (4.63.47).
+No weapon, ever. What belongs to her is her hair (`01` §2) and three things she holds: the golden vessel and white garland (1.176.30; 1.179.22), the golden vessel of wine (4.14.17), and the bronze vessel that catches Yudhiṣṭhira's blood (4.63.47, `P2C06S83-03`).
 
 ## 6. Kṛṣṇa
 

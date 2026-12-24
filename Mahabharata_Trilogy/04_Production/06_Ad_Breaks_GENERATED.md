@@ -106,18 +106,18 @@
 | 2 | 16:58 | P2C05S30 EXT. THE LAKE — SUNSET: WHAT MAKES THE SUN SET | "धर्म उसे अस्त करता है": yeh jawab woh kise de rahe hain, unhe nahi pata. | P2C05S31 EXT. THE LAKE — DUSK TO MOONLIGHT: WHAT A MAN IS |
 | 3 | 25:50 | P2C05S40 EXT. THE RIVER ROAD; THE FIRST FIELDS — AFTERNOON: "CARRY HER" | Ek kandhe par Gāṇḍīva, baahon mein Draupadī. Shaam tak dono neeche rakhne honge. | P2C05S41 EXT. THE ŚAMĪ BY THE CREMATION GROUND — LATE LIGHT: WITH FACES |
 
-## P2C06 · कीचक और बृहन्नडा (69:15) — 8 breaks
+## P2C06 · कीचक और बृहन्नडा (71:00) — 8 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
 | 1 | 7:36 | P2C06S09 INT. THE GREAT KITCHEN — NIGHT: "WHOSE HUSBAND IS YUDHIṢṬHIRA" | Ek rasoi mein woh us rasoi ki baat karti hai jahan ek lakh daasiyan mehmaanon ko khilaati thin. | P2C06S10 INT. THE GREAT KITCHEN; WHAT SHE HAS SEEN — NIGHT: WHAT THE QUEEN SAID |
 | 2 | 15:50 | P2C06S18 INT./EXT. THE DANCE HALL; THE KING'S HALL; THE NIGHT STREET: FIVE NAMES | Raja anumati de dete hain. Aur woh paanch naam pukaarti hain jo koi nahi jaanta. | P2C06S19 INT./EXT. THE KITCHEN; THE RAMPART; THE CREMATION GROUND — BEFORE DAWN: THE TREE |
-| 3 | 23:16 | P2C06S26 INT./EXT. THE KITCHEN WALL; VIRĀṬA'S HALL AND YARD; THE GATE — DAY: THE THIRTEENTH YEAR IS OVER | Deewar par ek hi bindu bacha tha. Ab woh bhi nahi. Aur raja ko apne rasoiye ki baahein dikh gayi hain. | P2C06S27 EXT. THE GRAZING GROUNDS OF MATSYA — SUNSET: FIREFLIES |
-| 4 | 30:38 | P2C06S35 INT./EXT. THE WOMEN'S COURT; THE CHARIOT YARD — MORNING: CLOTHS FOR OUR DOLLS | Jise Indra ne apna kavach diya tha, woh aaj ek kavach ulta pehen raha hai, taaki ek ladki hanse. | P2C06S36 EXT. THE NORTHERN PLAIN, BY THE CREMATION GROUND — MORNING: HAIR ON END |
-| 5 | 38:30 | P2C06S44 EXT. THE ŚAMĪ — MORNING: "I AM NOT A KLĪBA" | Jo subah se saarthi dhoondh raha tha, woh khud saarthi hai. | P2C06S45 EXT. THE ŚAMĪ; THE KURU LINE — MORNING: THE STRING |
-| 6 | 46:16 | P2C06S55 EXT. THE NORTHERN PLAIN, THE HERD — MORNING: TAILS IN THE AIR | Saath hazaar gaayein, aur unhe koi haankta nahi: sirf ek aawaaz. | P2C06S56 EXT. THE NORTHERN PLAIN — MORNING: YOUNG MEN IN FINE CLOTHES |
-| 7 | 54:10 | P2C06S63 EXT. THE NORTHERN PLAIN — FORENOON: THE STRING | Koi Gāṇḍīva ki dori kaat deta hai. Aur Arjuna zor se hans padte hain. | P2C06S64 EXT. THE NORTHERN PLAIN — FORENOON: ITS HOUR IS HERE |
-| 8 | 61:32 | P2C06S72 EXT. THE NORTHERN PLAIN — NOON: A GARLAND OF GOLDEN FLOWERS | Aaj ka sabse gehra ghaav Arjuna ko Duryodhana deta hai. Aur CE use phoolon ki maala kehti hai. | P2C06S73 EXT. THE NORTHERN PLAIN — NOON: AN EMPTY NAME |
+| 3 | 24:00 | P2C06S27 EXT. THE GRAZING GROUNDS OF MATSYA — SUNSET: FIREFLIES | Baanon se soorya chhip jaata hai; aur phir unhi baanon se aasmaan chamakta hai. | P2C06S28 EXT. THE SAME FIELD — NIGHT, THEN MOON: LIKE A WEEPING YOUNG BRIDE |
+| 4 | 31:44 | P2C06S36 EXT. THE NORTHERN PLAIN, BY THE CREMATION GROUND — MORNING: HAIR ON END | Saarthi kehta hai: log hansenge. Aur rajkumar ko pehli baar pata chalta hai ki hansi se bhi bura kuch hota hai. | P2C06S37 EXT. THE NORTHERN PLAIN — MORNING: LIKE FIRE IN ASHES |
+| 5 | 39:06 | P2C06S45 EXT. THE ŚAMĪ; THE KURU LINE — MORNING: THE STRING | Saal bhar pehle isi ped ke neeche yeh dori utri thi. Woh shot ab ulta chalta hai. | P2C06S46 EXT. THE ŚAMĪ; THE NORTHERN PLAIN — MORNING: THE MONKEY BANNER |
+| 6 | 47:16 | P2C06S56 EXT. THE NORTHERN PLAIN — MORNING: YOUNG MEN IN FINE CLOTHES | Uttara pehli baar dekhta hai ki yuddh mein marne waale bhi uski umar ke hote hain. | P2C06S57 EXT. THE NORTHERN PLAIN — MORNING: THAT IS KṚPA, THAT IS DROṆA |
+| 7 | 55:22 | P2C06S64 EXT. THE NORTHERN PLAIN — FORENOON: ITS HOUR IS HERE | Terah saal purani baat, wahi do aadmi, aur beech mein koi sabha nahi, koi paasa nahi. | P2C06S65 EXT. THE NORTHERN PLAIN — FORENOON: WHERE THE GOLD USED TO BE |
+| 8 | 62:58 | P2C06S75 EXT. THE NORTHERN PLAIN — NOON: THE CONCH | Hazaaron aadmi, aankhein khuli, aur koi ghar par nahi. | P2C06S76 EXT. THE NORTHERN PLAIN — EARLY AFTERNOON: FIVE CLOTHS |
 
 ## P2C07 · शांतिदूत (30:45) — 3 breaks
 

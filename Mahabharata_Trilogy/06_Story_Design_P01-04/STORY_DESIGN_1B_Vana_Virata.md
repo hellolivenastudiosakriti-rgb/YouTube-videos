@@ -992,6 +992,15 @@ How to read a note:
 - **HOOK@192:** Yudhiṣṭhira whispers: "Let Uttara come in alone. Bṛhannaḍā must not be let in" (4.63.52). Uttara: "King, who struck him?" (4.64.3). Yudhiṣṭhira: "If this blood from my nose had fallen on the ground, you would surely have perished" (4.64.8). Uttara: "A god's son did it all" (4.64.19); "I think he'll appear tomorrow or the day after" (4.64.32). The cloths go to Uttarā (4.64.34–35).
 - **[BRIDGE]:** how Arjuna becomes Bṛhannaḍā again before 4.64.10 is not told. Show only a cut. The weapons going back to the śamī is not CE (*1059).
 - **Not CE:** "twelve years of drought for each drop" (*1091, App. 58).
+- **Notes from the screenplay (24 Dec):**
+  - Eight scenes, 4:00, 22 short lines, 81 pādas checked. Speech 64%.
+  - "To play" (*devitavyam*) stands in the CE only twice, both times in Yudhiṣṭhira's mouth: before the second game (2.67.3) and here with "not" (4.63.30).
+  - Four times "Bṛhannaḍā" (4.63.15, 21, 37, 42); the fifth time "she must not be let in" (4.63.52).
+  - The same words for two victories: Yudhiṣṭhira to Virāṭa (4.32.47), Arjuna to Uttara (4.62.10).
+  - The king strikes the man whom he wanted to consecrate the day before (4.32.42).
+  - `P2C06S83-02` (the look) is locked.
+  - Production: `P2C06` old S79 (2:15) becomes S79–S86 (4:00); old S80 is now S87. `P2C06` ≈124:00 – 195:00. Part 2 is 250:00.
+- **Screenplay:** `../03_Screenplays/1B/B40_Khoon_Ki_Boond.md` (v1, 24 Dec).
 
 ### Act VI · The masks come off (3:13–3:20)
 

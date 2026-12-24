@@ -242,6 +242,10 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C06_AR | A garland of golden flowers (S72) | FLOW | one gong stroke that does not stop; over it a very slow golden phrase, like petals; from S72-04 the drums come in under it, and break off in the middle of a bar | 0:32 |
 | MUS_P2C06_AS | The goad (S74) | FLOW | one drum, then four, then the whole army's drums that lock into one rhythm round it | 0:20 |
 | MUS_P2C06_AT | The farewell (S78) | FLOW | THM_ARJUNA warm and light, no drums; a rest of one beat for the crown; at the end only a tiny bell | 0:26 |
+| MUS_P2C06_AU | The road home (S79) | FLOW | a herdsman's flute, two notes, over cattle bells; when the bangle goes on, for one second the ankle-bells of the dance hall | 0:30 |
+| MUS_P2C06_AV | The flags (S81) | FLOW | street feast: drums, conches, a bell on an elephant, too many tunes at once; it is still heard, small, through the walls in S82 and S83 | 0:26 |
+| MUS_P2C06_AW | Some son of a god (S85) | FLOW | THM_ARJUNA on one plucked string, playful, hiding: it stops each time the king turns round | 0:26 |
+| MUS_P2C06_AX | For the dolls (S86) | FLOW | the doll's bell from MUS_P2C06_J and five plucked notes, one for each cloth; under the last shot one low drum: tomorrow | 0:12 |
 | MUS_P2C07_A | Wedding at Upaplavya | FLOW | joyous wedding song with wordless women's chorus, shehnai, drums | 2:00 |
 | MUS_P2C07_B | Kṛṣṇa's choice | FLOW | THM_KRISHNA, a small smile in music | 1:30 |
 | MUS_P2C07_C | Śalya trapped | FLOW | ironic feast cue | 1:00 |
@@ -511,6 +515,8 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | SFX_BOWS_DROP | An army lets its bows fall (4.61.11) | EL | thousands of wooden bows dropping on dry earth in a wave that runs away from the listener, then nothing but wind | 7s |
 | SFX_SILK_LIFT | A cloth is lifted from a sleeping man's shoulder (4.61.15) | EL | light silk sliding slowly over metal scales, very close, one careful breath | 2s |
 | SFX_CROWN_FALL | Duryodhana's crown falls (4.61.27) | EL | a sharp metal ping, a jewelled crown spinning in air, a soft landing in grass, one jewel rolling | 3s |
+| SFX_BANGLES_ON | The bangle goes on again (4.62.11–4.63.50) | EL | one thick shell bangle sliding over a bandaged hand, a soft knock against a second one | 2s |
+| SFX_BLOOD_IN_BOWL | The blood that does not reach the ground (4.63.45–47) | EL | a single heavy drop falling into cupped hands, then slow drops into a bronze bowl full of water, very close, in a silent hall | 6s |
 | SFX_LAUGH_GIRLS | The girls laugh (4.35.18) | EL | a dozen girls of twelve to fifteen laughing until they cannot stand, friendly, anklets and bangles, a stone court | 5s |
 | SFX_LAUGH_SOLDIERS | Some soldiers laugh (4.36.28) | EL | rough laughter of a few dozen men outdoors, that thins out man by man into silence, wind | 5s |
 | SFX_HOOVES_GROUND | Chariot touches the earth | EL | a sound like a bone breaking under the earth, then hooves hitting ground | 3s |
