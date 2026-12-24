@@ -106,18 +106,18 @@
 | 2 | 16:58 | P2C05S30 EXT. THE LAKE — SUNSET: WHAT MAKES THE SUN SET | "धर्म उसे अस्त करता है": yeh jawab woh kise de rahe hain, unhe nahi pata. | P2C05S31 EXT. THE LAKE — DUSK TO MOONLIGHT: WHAT A MAN IS |
 | 3 | 25:50 | P2C05S40 EXT. THE RIVER ROAD; THE FIRST FIELDS — AFTERNOON: "CARRY HER" | Ek kandhe par Gāṇḍīva, baahon mein Draupadī. Shaam tak dono neeche rakhne honge. | P2C05S41 EXT. THE ŚAMĪ BY THE CREMATION GROUND — LATE LIGHT: WITH FACES |
 
-## P2C06 · कीचक और बृहन्नडा (67:45) — 8 breaks
+## P2C06 · कीचक और बृहन्नडा (69:15) — 8 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
 | 1 | 7:36 | P2C06S09 INT. THE GREAT KITCHEN — NIGHT: "WHOSE HUSBAND IS YUDHIṢṬHIRA" | Ek rasoi mein woh us rasoi ki baat karti hai jahan ek lakh daasiyan mehmaanon ko khilaati thin. | P2C06S10 INT. THE GREAT KITCHEN; WHAT SHE HAS SEEN — NIGHT: WHAT THE QUEEN SAID |
-| 2 | 14:48 | P2C06S17 INT. THE DANCE HALL — MIDNIGHT: THE TORCHES | "आओ, पांचाली, इसे देखो।" | P2C06S18 INT./EXT. THE DANCE HALL; THE KING'S HALL; THE NIGHT STREET: FIVE NAMES |
-| 3 | 22:00 | P2C06S25 INT./EXT. HĀSTINAPURA, THE HALL; THE LAND OF MATSYA; THE KITCHEN WALL — DAY: TWO LINES IN THE SAND | Anaaj aur gaayein: abhi abhi kisi ne isi desh ka varnan kiya tha. Kisi ka sir nahi ghoomta. | P2C06S26 INT./EXT. THE KITCHEN WALL; VIRĀṬA'S HALL AND YARD; THE GATE — DAY: THE THIRTEENTH YEAR IS OVER |
-| 4 | 29:42 | P2C06S34 INT. THE DANCE HALL; A GALLERY — MORNING: OUT OF LOVE | Ek ladki ki sabse badi dhamki, aur duniya ka sabse bada dhanurdhar uth khada hota hai. | P2C06S35 INT./EXT. THE WOMEN'S COURT; THE CHARIOT YARD — MORNING: CLOTHS FOR OUR DOLLS |
-| 5 | 37:34 | P2C06S43 EXT. THE ŚAMĪ — MORNING: THE TENTH NAME | Nau naam duniya ne diye. Dasvaan pitaji ne. | P2C06S44 EXT. THE ŚAMĪ — MORNING: "I AM NOT A KLĪBA" |
-| 6 | 45:38 | P2C06S54 EXT. THE NORTHERN PLAIN — MORNING: NO FIGHT WITHOUT A PREY | Poori Kuru sena saamne khadi hai, aur woh sabko chhodkar ek aadmi ko dhoondh raha hai. | P2C06S55 EXT. THE NORTHERN PLAIN, THE HERD — MORNING: TAILS IN THE AIR |
-| 7 | 52:48 | P2C06S61 EXT. THE NORTHERN PLAIN, AND THE SKY OVER IT — FORENOON: THE GURU PLAYS | Guru sawaal poochh rahe hain, baanon se. Har sawaal ka jawab unhi ka sikhaya hua hai. | P2C06S62 EXT. THE NORTHERN PLAIN — FORENOON: A WAY OUT |
-| 8 | 60:14 | P2C06S70 EXT. THE NORTHERN PLAIN, AND THE SKY OVER IT — NOON: EACH ONE THE GREATER | Pota aur dada. CE ka shabd hai: "khel rahe the". | P2C06S71 EXT. THE NORTHERN PLAIN — NOON: THE POLE OF THE CHARIOT |
+| 2 | 15:50 | P2C06S18 INT./EXT. THE DANCE HALL; THE KING'S HALL; THE NIGHT STREET: FIVE NAMES | Raja anumati de dete hain. Aur woh paanch naam pukaarti hain jo koi nahi jaanta. | P2C06S19 INT./EXT. THE KITCHEN; THE RAMPART; THE CREMATION GROUND — BEFORE DAWN: THE TREE |
+| 3 | 23:16 | P2C06S26 INT./EXT. THE KITCHEN WALL; VIRĀṬA'S HALL AND YARD; THE GATE — DAY: THE THIRTEENTH YEAR IS OVER | Deewar par ek hi bindu bacha tha. Ab woh bhi nahi. Aur raja ko apne rasoiye ki baahein dikh gayi hain. | P2C06S27 EXT. THE GRAZING GROUNDS OF MATSYA — SUNSET: FIREFLIES |
+| 4 | 30:38 | P2C06S35 INT./EXT. THE WOMEN'S COURT; THE CHARIOT YARD — MORNING: CLOTHS FOR OUR DOLLS | Jise Indra ne apna kavach diya tha, woh aaj ek kavach ulta pehen raha hai, taaki ek ladki hanse. | P2C06S36 EXT. THE NORTHERN PLAIN, BY THE CREMATION GROUND — MORNING: HAIR ON END |
+| 5 | 38:30 | P2C06S44 EXT. THE ŚAMĪ — MORNING: "I AM NOT A KLĪBA" | Jo subah se saarthi dhoondh raha tha, woh khud saarthi hai. | P2C06S45 EXT. THE ŚAMĪ; THE KURU LINE — MORNING: THE STRING |
+| 6 | 46:16 | P2C06S55 EXT. THE NORTHERN PLAIN, THE HERD — MORNING: TAILS IN THE AIR | Saath hazaar gaayein, aur unhe koi haankta nahi: sirf ek aawaaz. | P2C06S56 EXT. THE NORTHERN PLAIN — MORNING: YOUNG MEN IN FINE CLOTHES |
+| 7 | 54:10 | P2C06S63 EXT. THE NORTHERN PLAIN — FORENOON: THE STRING | Koi Gāṇḍīva ki dori kaat deta hai. Aur Arjuna zor se hans padte hain. | P2C06S64 EXT. THE NORTHERN PLAIN — FORENOON: ITS HOUR IS HERE |
+| 8 | 61:32 | P2C06S72 EXT. THE NORTHERN PLAIN — NOON: A GARLAND OF GOLDEN FLOWERS | Aaj ka sabse gehra ghaav Arjuna ko Duryodhana deta hai. Aur CE use phoolon ki maala kehti hai. | P2C06S73 EXT. THE NORTHERN PLAIN — NOON: AN EMPTY NAME |
 
 ## P2C07 · शांतिदूत (30:45) — 3 breaks
 

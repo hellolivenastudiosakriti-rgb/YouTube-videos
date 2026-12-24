@@ -59,7 +59,7 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | the ruru deerskins | 2.68.1; 2.70.11 | the five | the same five skins for the first months of the forest |
 | Dhaumya's kuśa | 2.71.21 | Dhaumya | pointed to the south-west |
 
-## 3. Things of Film 1B (up to B38, and the known ones after it)
+## 3. Things of Film 1B (up to B39, and the known ones after it)
 
 | PROP | FROM – TO | WHO HOLDS IT | LOCKED LOOK |
 |---|---|---|---|
@@ -114,7 +114,7 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | the bangles on the root | 4.40.23, `P2C06S45-01`; `P2C06S46-01` | Bṛhannaḍā | the place is DESIGN; he will need them again at Virāṭa's door (4.63) |
 | the bright hand-guards | 4.40.23, `P2C06S45-02` | Arjuna | leather, bright, "with the sound of a drum"; they cover the scars of the string (4.2.21) for the first time in a year |
 | the white cloth | 4.40.24, `P2C06S45-03` | Arjuna | plain, long, tied with two turns; he has no crown on this day |
-| the great conch | 4.41.7, `P2C06S46-03` | Arjuna | Devadatta (`02` §1); nobody says its name here: the CE names it at 4.61.28 |
+| the great conch | 4.41.7, `P2C06S46-03` | Arjuna | Devadatta (`02` §1); nobody says its name here: the CE names it at 4.61.28 (`P2C06S78-04`). It also carries the stupefier (4.61.10, `P2C06S75-03`) |
 | Śakuni's dice pouch | 2.51.3; 4.45.22, `P2C06S50-04` | Śakuni | the same pouch as in the dice hall; in B35 his fingers only stop on it |
 | the crow on the elephant banner | 4.41.21, `P2C06S47-04` | Duryodhana's banner | it sits there while he mocks his teacher; it is gone in `P2C06S52` |
 | two arrows, side by side | 4.48.6, `P2C06S53-03` | the ground before Droṇa's feet | they stay in the earth when the army rolls; nobody pulls them out |
@@ -129,7 +129,8 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | the pole of Bhīṣma's chariot | 4.59.43, `P2C06S71-04` | Bhīṣma | dark polished wood with gold rings; the two hands on it are the picture of the whole duel |
 | the map of sand | [DESIGN], `P2C06S22-02`–`S25-08` | the floor of the Kuru hall | coloured sand, clay seals for the kingdoms, white pebbles where the spies have looked; at the end two lines, both to the seal of Matsya |
 | the water-clock `PR_WATER_CLOCK` | [DESIGN], `P2C06S23-01`, `S24-10`, `S25-09` | beside the steps of the Kuru hall | a copper bowl with a pin-hole in a stone basin, a small bronze gong; its rhythm comes back when Bhīṣma counts the time (4.47.4, `P2C06S52-01`): a water-skin that drips on a shield |
-| the five cloths | asked for in 4.35.22–23, `P2C06S35-06`; 4.61.13; 4.64.34 | Uttara; Uttarā's dolls | two white (Droṇa, Kṛpa), one bright yellow (Karṇa), two blue (Aśvatthāman, Duryodhana) |
+| the five cloths | asked for in 4.35.22–23, `P2C06S35-06`; taken 4.61.13–15, `P2C06S76-05` to `-08`; in Uttara's lap `P2C06S78-06`; 4.64.34 | Uttara; Uttarā's dolls | two white (Droṇa, Kṛpa), one bright yellow (Karṇa), two blue (Aśvatthāman, Duryodhana). Thin upper cloths, knotted at the left shoulder over the armour, clean, no blood on them [DESIGN]. After `P2C06S76` the five men are without them |
+| Duryodhana's jewelled crown | 4.61.27, `P2C06S78-03` | the grass of the north | gold with many jewels, cut through by one arrow. He wears another one at home [DESIGN]; Bhīma's foot touches his crowned head in 9.58.5 |
 | the bronze vessel of blood | 4.63.47 | Draupadī | gold-bright bronze, full of water |
 
 ## 4. Never on screen in any part (not in the CE)

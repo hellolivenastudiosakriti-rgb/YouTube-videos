@@ -224,7 +224,7 @@ MDR_C,CH_MADRI,माद्री,The spring day,~29,P1,full,P1C02,VOX_28,"fair 
 RSS_A,CH_RISHI_SHATASHRINGA,शतशृंग ऋषि-प्रमुख,—,~80,P1,single,P1C02,VOX_U08,"tall serene elder ascetic with a long white beard; the eldest of the sages (vṛddhatama), matted hair and a deerskin; a staff",—
 DUH_A,CH_DUHSHASANA,दुःशासन,Bālaka,0–14,P1,single,P1C03,VOX_16,"thick-set coarse-featured man, low brow, wet grin, small hot eyes; white cotton, mud",—
 DUH_B,CH_DUHSHASANA,दुःशासन,Yuvā / Sabhā,14–53,P1 P2,full,"P1C04–P1C05, P1C07, P2C01, P2C04–P2C07",VOX_16,"thick-set coarse-featured man, low brow, wet grin, small hot eyes; red-and-black silk, gold ornaments",—
-DUH_Z,CH_DUHSHASANA,दुःशासन,Armed at the lake,~51,P2,single,"P2C04, P2C06",VOX_16,"thick-set coarse-featured man, low brow, wet grin, small hot eyes; a bronze-scaled cuirass over red-and-black silk, gold ornaments, a full quiver, a bow",—
+DUH_Z,CH_DUHSHASANA,दुःशासन,Armed at the lake,51–53,P2,single,"P2C04, P2C06",VOX_16,"thick-set coarse-featured man, low brow, wet grin, small hot eyes; a bronze-scaled cuirass over red-and-black silk, gold ornaments, a full quiver, a bow",—
 DUH_C,CH_DUHSHASANA,दुःशासन,War,~54,P3,full,"P3C03, P3C06, P3C10",VOX_16,"thick-set coarse-featured man, low brow, wet grin, small hot eyes; bronze armour, sword, mace",—
 DUH_O,CH_DUHSHASANA,दुःशासन,Raṅgabhūmi (the arena),17–18,P1,single,P1C03–P1C04,VOX_16,"thick-set coarse-featured man, low brow, wet grin, small hot eyes; a bronze-scaled cuirass over red silk, gold ornaments, tight belt, a full quiver",—
 VIK_A,CH_VIKARNA,विकर्ण,—,appears 28–40,P1,single,"P1C05, P1C07",VOX_15V,"slender young Kaurava with an earnest, frightened, brave face; white-and-saffron silk",—

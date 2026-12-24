@@ -1650,7 +1650,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: thick-set coarse-featured man, low brow, wet grin, small hot eyes; red-and-black silk, gold ornaments. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
-**DUH_Z · Armed at the lake · age ~51 · P2**
+**DUH_Z · Armed at the lake · age 51–53 · P2**
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: thick-set coarse-featured man, low brow, wet grin, small hot eyes; a bronze-scaled cuirass over red-and-black silk, gold ornaments, a full quiver, a bow. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.

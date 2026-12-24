@@ -131,9 +131,9 @@ CE verses in the last column are the later places that speak of the moment.
 | P2C06S30-04 | an old king whirls round with his enemy's mace | VRT_C, SSM_A | 4.63.1 (B40: he comes home after his victory) |
 | P2C06S31-06 | "always freedom from cruelty", by the fire | YUD_K, VRT_C | 4.63.44 (B40: the blow with the dice) |
 | P2C06S31-09 | white conch bangles tremble by themselves on the rampart | ARJ_G, UTA_A, X_MAID | 4.33.1–5: used in B33, `P2C06S32-01` |
-| P2C06S35-06, 07 | a cloth doll held up; a voice that is suddenly not a dancing-teacher's | UTA_A, ARJ_Q, X_MAID | 4.61.12 (B39: he remembers her words); 4.64.34 (B40: the cloths) |
+| P2C06S35-06, 07 | a cloth doll held up; a voice that is suddenly not a dancing-teacher's | UTA_A, ARJ_Q, X_MAID | 4.61.12 (B39, `P2C06S76-01`: he remembers her words); 4.64.34 (B40: the cloths) |
 | P2C06S32-08 | the bow-vīṇā in the air; a hand on a real string | X_GAVADHYAKSHA, ARJ_G | 4.40.23 onward: used in B34, `P2C06S45-04` |
-| P2C06S38-06 | the reins laid in a boy's fist | ARJ_Q, UTR_C | 4.61.12 (B39: "go in, and take the cloths") |
+| P2C06S38-06 | the reins laid in a boy's fist | ARJ_Q, UTR_C | 4.61.12 (B39, `P2C06S76-04`: he lets go of the reins, and goes in alone) |
 | P2C06S46-05 | from straight above: a charioteer has sat down in the lap of the chariot, hands open, the reins fallen | UTR_C | **6.23.47** (Film 3: Arjuna sits down in the lap of the chariot, the bow thrown away "with its arrow"). The SAME lens, height and light; only the man is another. "विषाद", "रथ की गोद" are the locked words |
 | P2C06S46-06 | the warrior kneels and holds his charioteer | ARJ_X, UTR_C | 6.24.1 (Film 3: the charioteer speaks to the despairing warrior) |
 | P2C06S37-01 | a bow and its arrow thrown into the dust | UTR_C | 6.23.47 (*visr̥jya saśaraṁ*: only here and there in the CE) |
@@ -148,9 +148,15 @@ CE verses in the last column are the later places that speak of the moment.
 | P2C06S63-04 | the string of Gāṇḍīva springs apart; silence | ARJ_X | **7.66.12** (Droṇa cuts it), **8.66.53** (Karṇa cuts it; the next thing is the wheel, 8.66.59). Same lens, same silence; the laugh comes only the first time. Also 7.47.26–28 (Droṇa teaches Karṇa how to cut Abhimanyu's string) |
 | P2C06S65-06 | his hand goes to the place where there was gold | KRN_E | 8.67 (the last arrow) [check when Part 3 is written] |
 | P2C06S67-03 | the arrow that follows a running back, and sinks | DUH_Z, ARJ_X | 8.61 (Bhīma) [check when Part 3 is written] |
-| P2C06S68-06 | one man after another lowers his bow and only wants to go home | DUR_V, X_SOLDIER_KURU | 4.61.11 (B39: under the stupefying weapon, the same word, *śāntiparāḥ*); Parva 5, when he is asked for peace |
+| P2C06S68-06 | one man after another lowers his bow and only wants to go home | DUR_V, X_SOLDIER_KURU | 4.61.11 (B39, `P2C06S75-04`: under the stupefying weapon, the same word, *śāntiparāḥ*); Parva 5, when he is asked for peace |
 | P2C06S70-09, 10 | "well done, Pārtha!"; a bow falls apart, blink, another one, strung | BHS_V, ARJ_X | **6.55.52–55** and **6.102.43–46** (days 3 and 9 of the war: the same cut, the same blink, and now Bhīṣma says the words himself). Same lens, same hands; the armour is white there |
 | P2C06S71-04 | two old hands on the pole of the chariot | BHS_V | 6.94.8–9 (Bhīṣma tells Duryodhana: "he defeated Droṇa and me"); 6.103.85–88 (Arjuna: "how shall I fight him?… as a child I sat on his lap") |
+| P2C06S73-03 | "empty is this name of yours" | ARJ_X, DUR_V | 9.30 (he hides in a lake, and Yudhiṣṭhira calls him out) |
+| P2C06S76-06 | a yellow cloth slides off a broken breastplate | UTR_C, KRN_E | **8.57.46** (Karṇa himself, to Śalya, on his last day: "he took the cloths of the great warriors") |
+| P2C06S76-07 | Aśvatthāman, asleep on his feet, empty-handed; the jewel on his brow; a hand that takes only a cloth | UTR_C, ASW_B | **10.5.9** (Kṛpa: "to kill the sleeping is not honoured in this world") and **10.8** (he does it). Same lens, same side of his face |
+| P2C06S77-02 | "bind him!" | DUR_V, BHS_V | 5.128.4–8 (he wants to bind Kṛṣṇa); same voice, same hand |
+| P2C06S77-03 | "Bībhatsu is not able to do a cruel thing" | BHS_V, ARJ_X | 6.94.9 (Bhīṣma tells Duryodhana of this day, and of the cloths); **9.30.31** (Yudhiṣṭhira at the lake: "where has that manliness of yours gone?", *kva te… kva ca*: the question of 4.61.20) |
+| P2C06S78-03 | a crown jumps off, turns in the sun, falls in flowers | DUR_V | 9.58.5 (Bhīma's foot) |
 | P2C05S47-10 | five men look at an empty corner | YUD_F, BHM_F, ARJ_G, SAH_F, NAK_F | 4.18–4.19: not used in the film (B29); free for the long version |
 | P1C06S43-01…08 | Śiśupāla and the discus | SHP_A, KRS_A | 3.15.3; 5.22.25–28; 5.128.47 |
 | P1C06S45-02…08 | the crystal floor; the pool; the laughter | DUR_C, DUR_F, BHM_D | P1C06S47, S49 (used, warped); P1C06S46 |

@@ -972,6 +972,15 @@ How to read a note:
 - **QUIET@187:** Arjuna blows the conch with the saṃmohana weapon; the Kuru heroes drop their bows and fall still (4.61.8–11). In the silence: "Take the white cloths of the ācārya and Śāradvata, Karṇa's yellow cloth, and the blue cloths of Drauṇi and the king… Keep Bhīṣma's horses on your left" (4.61.12–14).
 - **HOOK@188:** Duryodhana: "Tie him up!" Bhīṣma, laughing: "Bībhatsu does no cruel deed… that is why we were not all killed" (4.61.19–22). Arjuna bows his head to Bhīṣma and Droṇa (4.61.26), cuts Duryodhana's jewelled crown (4.61.27) and blows Devadatta (4.61.28).
 - **Not CE:** shaving heads and beards, stripping the warriors (App. 56, *1037, *1038). The CE has five cloths, colour by colour.
+- **Notes from the screenplay (24 Dec):**
+  - Seven scenes, 4:00, 9 spoken lines, 40 pādas checked. Speech 45%.
+  - The five cloths come back twice in the war: Bhīṣma (6.94.9) and Karṇa himself (8.57.46). `P2C06S76-06` is locked for that.
+  - The sleeping enemy: here Aśvatthāman stands senseless and loses one cloth; in Parva 10 he kills sleeping men, against Kṛpa's words (10.5.9). `P2C06S76-07` is locked.
+  - Two names in one hour: "Duryodhana" is empty (4.60.18), "Bībhatsu" is true (4.61.21; 4.39.16).
+  - Bhīṣma knows the counter because he has such weapons himself (5.184.11–15; 5.186.1–7: Film 2).
+  - In the morning the boy ran away with *praskandya* (4.36.25), and Arjuna jumped after him with *avaplutya* (4.36.27); now the boy has Arjuna's verb (4.61.15).
+  - Production: `P2C06` old S72 (0:30) and S73 (2:00) become S72–S78 (4:00); old S74, S75 are now S79, S80. `P2C06` ≈124:00 – 193:15. Part 2 is 248:15.
+- **Screenplay:** `../03_Screenplays/1B/B39_Paanch_Vastra.md` (v1, 24 Dec).
 
 **B40 · The return; the die (3:09–3:13)**
 - **QUIET@189:** Kuru soldiers come out of the forest, hair loose, hands folded. Arjuna: "Go safely; don't be afraid at all" (4.62.5). Rest the horses; go home in the afternoon (4.62.9).

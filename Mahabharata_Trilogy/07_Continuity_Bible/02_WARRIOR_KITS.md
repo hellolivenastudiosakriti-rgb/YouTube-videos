@@ -143,7 +143,7 @@ Two different armours: golden in the Virāṭa battle, white in the war. Do not 
 |---|---|---|---|
 | Duryodhana | 1.123.40; 1.124.30 | training mace | wood and iron, the twin of Bhīma's |
 | Maṇimat (B15 only) | 3.157.52–66 | a mace like lightning, an iron spear with a gold shaft, a burning trident | each is thrown once and lost: the mace misses, the spear goes through Bhīma's right arm, the trident breaks on his mace |
-| Duryodhana | 4.50.11 | golden armour in the Virāṭa battle | look DUR_V, first seen in `P2C06S32-02`; gold scales; the jewelled crown is shot off (4.61.27) |
+| Duryodhana | 4.50.11 | golden armour in the Virāṭa battle | look DUR_V, first seen in `P2C06S32-02`; gold scales; the elephant banner; the jewelled crown is shot off (4.61.27, `P2C06S78-03`) |
 | Duryodhana | 4.50.12; 6.17.25; 7.80.26 | **the elephant banner** | a jewelled elephant, gold-covered, with a hundred small bells. *Nāga* here is the elephant, not the serpent: read with 7.80.25, where Śala's silver elephant banner is like Indra's white elephant. [our reading; locked] |
 | Duḥśāsana | — | sword, bow | plain, rich hilt [DESIGN]. The hand that pulled the hair (2.60.22) is a prop: show it |
 | Śakuni | 2.44–2.67 | **the dice** | see `05_PROPS_CHAIN.md`. No sword on screen in Part 1 |

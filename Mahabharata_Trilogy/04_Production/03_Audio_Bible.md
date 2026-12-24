@@ -205,7 +205,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C06_G | The prince without a charioteer (S33, S35, S36-01) | FLOW | one cheeky reed and a small hand-drum, strutting; it trips over its own feet on the name "Arjuna" (S33-04); in S35 it dances round the armour; in S36 it is cut off by the sight of the army, in the middle of a flourish | 2:30 |
 | MUS_P2C06_H | The ten names; the tenth name (S42-06, S43) | FLOW | ten single strokes on one great drum, each a little nearer, the eighth almost only a breath; under the ninth and the tenth the first whole phrase of THM_ARJUNA for a year; in S43 only its shadow on low strings, and one flute for his father's name (S43-04) | 1:00 |
 | MUS_P2C06_I | One chariot against six | FLOW | THM_WAR with THM_ARJUNA on top | 3:00 |
-| MUS_P2C06_J | Sammohana and the cloths | FLOW | eerie-comic hush | 1:30 |
+| MUS_P2C06_J | Sammohana and the cloths (S75-05 to S76) | FLOW | eerie, tender hush: one held glass note under wind; on S76-01 a doll's bell and four notes of the dancing-hall rhythm; for each cloth one plucked note, five in all; it stops when Bhīṣma's arrows come | 0:59 |
 | MUS_P2C06_K | Five men on the thrones | FLOW | THM_MAIN short statement | 1:00 |
 | MUS_P2C06_L | The oath before the Sun (S03) | FLOW | one held high note, warm, almost nothing; it follows her out of the frame | 0:20 |
 | MUS_P2C06_M | Bhīma goes to Kīcaka in his mind (S12) | FLOW | one skin drum, very slow, like the pulse of a large animal; it goes on over black into B30 | 0:20 |
@@ -239,6 +239,9 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C06_AO | Two fingers (S69) | FLOW | seven lines of strings that close in, one semitone at a time, until they are one; black silence for the laugh; then one glassy note that opens into THM_ARJUNA in full light | 0:32 |
 | MUS_P2C06_AP | Each one the greater (S70) | FLOW | THM_BHISHMA and THM_ARJUNA as question and answer, playful, never at the same time; in S70-11 for the first time both in one phrase; in the vimāna a vīṇā that laughs | 1:28 |
 | MUS_P2C06_AQ | The pole of the chariot (S71) | FLOW | nothing at all until S71-07; then one cello note of THM_BHISHMA over the white umbrella; it does not resolve, the roar cuts it off | 0:06 |
+| MUS_P2C06_AR | A garland of golden flowers (S72) | FLOW | one gong stroke that does not stop; over it a very slow golden phrase, like petals; from S72-04 the drums come in under it, and break off in the middle of a bar | 0:32 |
+| MUS_P2C06_AS | The goad (S74) | FLOW | one drum, then four, then the whole army's drums that lock into one rhythm round it | 0:20 |
+| MUS_P2C06_AT | The farewell (S78) | FLOW | THM_ARJUNA warm and light, no drums; a rest of one beat for the crown; at the end only a tiny bell | 0:26 |
 | MUS_P2C07_A | Wedding at Upaplavya | FLOW | joyous wedding song with wordless women's chorus, shehnai, drums | 2:00 |
 | MUS_P2C07_B | Kṛṣṇa's choice | FLOW | THM_KRISHNA, a small smile in music | 1:30 |
 | MUS_P2C07_C | Śalya trapped | FLOW | ironic feast cue | 1:00 |
@@ -505,6 +508,9 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | SFX_RIVER_FAR_DEEP | The river that Time makes, from very high up (4.57.17–18) | EL | a very deep slow river heard from a great height, more pressure than water, under a thin wind, far conch and drum inside it | 8s |
 | SFX_UMBRELLA_FALL | Bhīṣma's white umbrella falls (4.59.8) | EL | a tall silk umbrella pole cut through, a soft whoosh of silk, the rim rolling once round in dry grass and settling | 3s |
 | SFX_POLE_GRIP | He takes hold of the pole of the chariot (4.59.43) | EL | two old hands closing slowly on a wooden chariot pole, leather and rings, one held breath, no voice | 4s |
+| SFX_BOWS_DROP | An army lets its bows fall (4.61.11) | EL | thousands of wooden bows dropping on dry earth in a wave that runs away from the listener, then nothing but wind | 7s |
+| SFX_SILK_LIFT | A cloth is lifted from a sleeping man's shoulder (4.61.15) | EL | light silk sliding slowly over metal scales, very close, one careful breath | 2s |
+| SFX_CROWN_FALL | Duryodhana's crown falls (4.61.27) | EL | a sharp metal ping, a jewelled crown spinning in air, a soft landing in grass, one jewel rolling | 3s |
 | SFX_LAUGH_GIRLS | The girls laugh (4.35.18) | EL | a dozen girls of twelve to fifteen laughing until they cannot stand, friendly, anklets and bangles, a stone court | 5s |
 | SFX_LAUGH_SOLDIERS | Some soldiers laugh (4.36.28) | EL | rough laughter of a few dozen men outdoors, that thins out man by man into silence, wind | 5s |
 | SFX_HOOVES_GROUND | Chariot touches the earth | EL | a sound like a bone breaking under the earth, then hooves hitting ground | 3s |

@@ -938,10 +938,16 @@ VI-04-06 · Title · TAG · CE ref
 - Arjuna pierces Duryodhana in the chest (4.60.12). Everyone runs; Duryodhana turns his chariot and flees (4.60.13–14). Kirīṭin roars after him as he runs, wounded and vomiting blood (4.60.15).
 - ⚠ Not CE: Karṇa: "we have seen Arjuna — back to the forest" (App. 54).
 - Film: CE — Duryodhana draws Arjuna's blood (4.60.2–4) before he runs.
+- Narration (CE), exact: "Then from him, torn by the arrow, warm blood came out and did not stop. It shone on him like a bright garland, many-coloured with flowers of gold" (4.60.4).
+- ⚠ 4.60.6 calls the two men *ājamīḍhau*, sons of one line.
+- Film: B39.1. Ganguli: Section LXIV.
 
 **VI-10-05 · "Your name is empty, Duryodhana"** · `MAIN` (short) · CE 4.60.16–19
 - Lines (CE): Arjuna: "Throwing away your great fame, why do you turn and run? No drums beat for you as you leave the field (4.60.16). I carry out Yudhiṣṭhira's orders — I am Pārtha, the third brother. Turn round and show your face (4.60.17). The name 'Duryodhana' given you long ago is empty here (4.60.18). I see no one guarding you. Run, and save your dear life" (4.60.19).
 - ⚠ Not CE: the thigh and "sit on my lap" taunt (App. 55); "Suyodhana, chief of deceit" (*1033); "you will not enjoy the earth" (*1032).
+- Lines (CE), exact: "Empty on this earth is this name of yours, 'Duryodhana', that was given you long ago! There is no Duryodhana-ness in you here, as you run and leave the battle" (4.60.18).
+- ⚠ *duryodhanatā*: only here in the whole CE.
+- Film: B39.2. Ganguli: Section LXIV.
 
 **VI-10-06 · The stupefier; Uttarā's cloths** · `MAIN` · CE 4.61.1–16
 - Stung like an elephant by a goad, Duryodhana turns back (4.61.1–2). Karṇa, wounded, comes up on his right (4.61.3); Bhīṣma guards him from behind (4.61.4); Droṇa, Kṛpa, Viviṃśati and Duḥśāsana come in front (4.61.5). They shower Arjuna like clouds on a mountain (4.61.6–7).
@@ -950,12 +956,19 @@ VI-04-06 · Title · TAG · CE ref
 - Uttara drops the reins, jumps down, takes the cloths and climbs back (4.61.15). The four white horses carry Arjuna out of the army (4.61.16).
 - ⚠ Not CE: the sleep weapon and shaving half the heads and beards (App. 56); "heads and beards shaven" (*1037); stripping the warriors naked (*1038); a heap of silks and jewels (*1035); Arjuna laughing, finger at his nose (*1036).
 - Film: the payoff of 4.35.22–25. CE — five cloths, colour by colour; no shaving, no stripping.
+- Narration (CE), exact: "Those Kuru heroes were stunned by the sound of the conch that Pārtha blew. They let go of their bows that nobody can approach, and then all were sunk in peace" (4.61.11).
+- ⚠ *uttarāyāḥ* (4.61.12) is the girl; Ganguli prints "Uttara". The CE does not say where the weapon comes from (Ganguli: "obtained from Indra"; the Sanskrit *aindriḥ* is Arjuna).
+- ⚠ Remembered in 6.94.9 (Bhīṣma) and 8.57.46 (Karṇa). Bhīṣma's own weapons of sleep and waking: 5.184.11–15; 5.186.1–7.
+- Film: B39.3–B39.5. Ganguli: Section LXV.
 
 **VI-10-07 · Bhīṣma: "That is why we were not all killed"** · `MAIN` · CE 4.61.17–24
 - Bhīṣma strikes at him; Arjuna kills Bhīṣma's horses and pierces his side with ten arrows (4.61.17). He stands clear like the sun breaking free of Rāhu (4.61.18).
 - Lines (CE): Duryodhana, coming round: "How did he get away from you? Tie him up!" (4.61.19). Bhīṣma, laughing: "Where were your wits and your valour when you lay there in peace, your arrows and your fine bow dropped? (4.61.20–21) Bībhatsu does no cruel deed; his mind is not set on evil. He would not give up his dharma for the three worlds — that is why we were not all killed. Go back to the Kurus; let Pārtha go with the cattle" (4.61.21–22).
 - The king sighs and falls silent (4.61.23). All decide to turn back, guarding Duryodhana (4.61.24).
 - ⚠ Not CE: Bhīṣma mocking Duryodhana for losing his cloth (*1038); "your clothes and ornaments were taken" (*1039–*1041); Duryodhana ashamed (*1042).
+- Lines (CE), exact: Duryodhana: "How did this man get free from you all? Bind him so that he does not get free" (4.61.20ab). Bhīṣma: "Where had that wit of yours gone, and where was your valour, when you stood there in peace and had let go of your arrows and your fine bow?" (4.61.20d–21b).
+- ⚠ *bībhatsu*: compare 4.39.16. *Prabadhnīta*, "bind him": compare 5.128.4–8.
+- Film: B39.5 (4.61.17–18), B39.6. Ganguli: Section LXV.
 
 **VI-10-08 · The salute, the crown, Devadatta** · `MAIN` (short) · CE 4.61.25–29
 - Arjuna follows them a little way, talking and honouring his gurus (4.61.25). He bows his head to Bhīṣma and Droṇa, and salutes Drauṇi, Kṛpa and all his gurus with arrows (4.61.26).
@@ -963,6 +976,8 @@ VI-04-06 · Title · TAG · CE ref
 - Lines (CE): Arjuna: "Turn the horses. Your cattle are won, the enemy is gone. Go back to the city happily" (4.61.29).
 - ⚠ Not CE: Arjuna leaving the Kurus their wealth (*1043–*1044); the gods going home (*1047, *1050).
 - Film: CE has two salutes — to Droṇa at the start (4.48.6–7) and to all the gurus at the end (4.61.26).
+- Lines (CE), exact: "Turn the horses. Your cattle are won, the enemies are gone. Go to the city with a glad heart" (4.61.29cd).
+- Film: B39.7. Ganguli: Section LXV.
 
 **VI-10-09 · "Go safely"; "announce my victory"** · `MAIN` · CE 4.62
 - Arjuna brings back Virāṭa's wealth (4.62.1). Kuru soldiers come out of the forest, hair loose, hands folded, hungry and dazed: "Pārtha, what shall we do for you?" (4.62.2–4).
