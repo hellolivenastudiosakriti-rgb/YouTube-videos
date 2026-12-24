@@ -31,7 +31,7 @@
 
 **CE ki baatein jo is sequence ko badalti hain:**
 - **"Chaar kaaranon se tumhe meri raksha karni hai" (*0066) aur "Mādrī ka beta Śakuni ko maarega" (*0071) CE nahi.** Arjuna ka "mat ro" (*0070) bhi nahi.
-- **Saubha "lohe ka nagar" nahi:** CE mein aakaash mein chalne waala nagar (3.16.3), Meru ki choti jaisa, attaalikaaon aur gopuron wala (3.23.39); woh "Tripura ki tarah" girta hai (3.23.34), samudra mein girna CE mein nahi.
+- **Saubha "lohe ka nagar" nahi:** CE mein aakaash mein chalne waala nagar (3.16.3), Meru ki choti jaisa, attaalikaaon aur gopuron wala (3.23.39); woh "Tripura ki tarah" girta hai (3.23.34). Is adhyaya mein samudra mein girna nahi likha; par 7.10.14 kehta hai ki Mādhava ne Saubha ko *samudrakukṣau*, "samudra ki kokh mein", giraya (24 Dec ko theek kiya).
 - **Saubha ka Śālva aur Ambā wala Śālva** purane production mein ek hi look (SLV_A) the; CE unhe ek nahi kehta. Naya look `SBP_A`.
 - **Draupadī ke beton ke naam** yahan (3.13.65–66) aur 1.213 / 3.224 mein alag hain: CE ki gaanth. Film mein naam bole nahi jaate.
 - **Abhimanyu aur Draupadī ke bete yahan bachche hain** (CE umar nahi deta): naye looks [DESIGN].
@@ -328,7 +328,7 @@ Every spoken line, with its verse. The Sanskrit is quoted only as a pāda for fi
 | *0080–*0091 | More Saubha fighting; *0090 "had I come, there would have been no dice"; *0091 "what shall I do now" | Star passages |
 | *0092 | Arjuna embraces Kṛṣṇa; Draupadī honours him with tears | Star passage |
 | Old production `P2C01` S18 | L02 paraphrase ("जैसे तुम्हें कोई दुःख ही न हो"); Draupadī "believes him" | Paraphrase; not in the CE |
-| Old production `P2C01` S19 | "Iron" flying city; "falls burning into the sea"; Śālva laughing on the walls; L03 paraphrase | The CE: a city in the sky (*vaihāyasa*, 3.16.3), shaped like Meru's peak, with watchtowers and gate-towers (3.23.39); it falls "like Tripura" (3.23.34); no "iron", no sea-fall. Saubha's Śālva was given the look of Ambā's Śālva (SLV_A); the CE does not make them one man |
+| Old production `P2C01` S19 | "Iron" flying city; "falls burning into the sea"; Śālva laughing on the walls; L03 paraphrase | The CE: a city in the sky (*vaihāyasa*, 3.16.3), shaped like Meru's peak, with watchtowers and gate-towers (3.23.39); it falls "like Tripura" (3.23.34); no "iron"; these chapters do not say where it falls (7.10.14 says "in the ocean's womb"). Saubha's Śālva was given the look of Ambā's Śālva (SLV_A); the CE does not make them one man |
 
 ## 7. Every [BRIDGE] in this sequence
 

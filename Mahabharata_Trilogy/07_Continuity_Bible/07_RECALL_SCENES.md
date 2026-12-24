@@ -213,6 +213,8 @@ One event, two tellings. **The first telling we film is the master.** The second
 | Bhīma's deeds | 1.143; 1.151; 3 | 4.66 (Arjuna names him) | — |
 | Ambā | 1.96 | 5.170–5.193 | her whole story. Śikhaṇḍin's face must hold hers from the first day |
 | Ekalavya | 1.123 | 7.156 | Kṛṣṇa's claim: read again with Parva 7 |
+| "No surā" cried in Dvārakā, by Āhuka's order | 3.16.12 (series S16.6) | 16.2.17–18 | the same crier's drum, the same street, a jar turned over |
+| A false message of a death, and the bow falls | 3.22.10–25 (`P2C01S23-01`; series S16.26–27) | 7.164.69–110 | Kṛṣṇa's face: he knows what such news does (our reading) |
 
 ## 5. Before you shoot a return to an old place: the list
 

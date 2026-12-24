@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Build and check the side-story series of Film 1A.
+"""Build and check the side-story series of Film 1A and Film 1B.
 
-  python3 -I tools/build_series.py S01 [S02 ...]     (no name = every episode in src/)
+  python3 -I tools/build_series.py S01 [S02 ...]              (no name = every episode in Series_1A/src/)
+  python3 -I tools/build_series.py --series 1B [S16 ...]      (the same for ../Series_1B/)
 
 src/S01.md is written by hand; this script writes S01_*.md next to it:
   - the clock of every scene: spoken words at 138 a minute, plus the seconds of pure picture ("pic")
@@ -11,17 +12,19 @@ It then checks:
   2. every cited verse exists in the BORI e-text, and the scenes follow the CE order
   3. ACTION never quotes: no quotation marks, no first person, no direct imperative
   4. every spoken line has a CE verse and an English gloss
-  5. every LOOK, LOC_, CR_ and X_ is in the film's bibles or in 00_SERIES_BIBLE.md
-  6. every [RECALL shot] is a finished shot of Film 1A; its description is written in from 04_Production/build
+  5. every LOOK, LOC_, CR_ and X_ is in the film's bibles or in 00_SERIES_BIBLE.md (1B may also use the 1A series bible)
+  6. every [RECALL shot] is a finished shot of the films (1A; for the 1B series also 1B); its description is written in from 04_Production/build
 Verses are read from the e-text in the folder given by BORI_CE (default /opt/bori_ce).
 """
 import re, os, sys, glob, csv, collections
-HERE = os.path.dirname(os.path.abspath(__file__)); SER = os.path.dirname(HERE); ROOT = os.path.dirname(os.path.dirname(SER))
+HERE = os.path.dirname(os.path.abspath(__file__)); ARGS = sys.argv[1:]
+SET = ARGS[1] if ARGS[:1] == ['--series'] else '1A'; ARGS = ARGS[2:] if ARGS[:1] == ['--series'] else ARGS
+SER = os.path.join(os.path.dirname(os.path.dirname(HERE)), 'Series_' + SET); ROOT = os.path.dirname(os.path.dirname(SER))
 BORI = os.environ.get('BORI_CE', '/opt/bori_ce')
 WPS = 2.3
 rd = lambda p: open(p, encoding='utf-8').read()
 CE = collections.OrderedDict()
-for pv in (1, 2):
+for pv in (1, 2, 3):
     for l in open(os.path.join(BORI, f'MBh{pv:02d}_UR.txt'), encoding='utf-8'):
         m = re.match(r'^(\d\d)(\d{3})(\d{3})([a-zA-Z]?)\s+(.*)$', l.rstrip('\n'))
         if m: CE.setdefault((int(m[1]), int(m[2]), int(m[3])), {})[(m[4] or 'a').lower()] = m[5]
@@ -29,11 +32,12 @@ LAST = {}
 for p, a, v in CE: LAST[(p, a)] = max(v, LAST.get((p, a), 0))
 known = rd(os.path.join(ROOT, '04_Production', '01_Cast_and_Look_Bible.md')) + rd(os.path.join(ROOT, '04_Production', '02_Location_Bible.md'))
 SB = os.path.join(SER, '00_SERIES_BIBLE.md')
-if os.path.exists(SB): known += rd(SB)
+for b in {SB, os.path.join(os.path.dirname(HERE), '00_SERIES_BIBLE.md')}:
+    if os.path.exists(b): known += rd(b)
 IDS = set(re.findall(r'\b(?:[A-Z]{3}_[A-Z]|LOC_[A-Z0-9_]+|CR_[A-Z0-9_]+|X_[A-Z0-9_]+)\b', known))
 
 SHOT = {}
-for f in glob.glob(os.path.join(ROOT, '04_Production', 'build', 'P1C*_shots.csv')):
+for f in glob.glob(os.path.join(ROOT, '04_Production', 'build', 'P1C*_shots.csv' if SET == '1A' else 'P[12]C*_shots.csv')):
     for r in csv.reader(open(f, encoding='utf-8')): SHOT.setdefault(re.sub(r'\.\w+$', '', r[0]), r[5].strip())
 
 def refs(s):
@@ -85,7 +89,7 @@ HOW = '''
 
 ## 2. How to read the screenplay
 
-The rules are in `S01_Naimisha.md`, section 2, and in the series bible: the CE sets the length; every verse is heard or seen; **[RECALL P…]** is a finished shot of Film 1A; **[BRIDGE]** is only camera, light, sound, a face or a silence; **[DESIGN]** is where the CE is silent.
+The rules are in `<S01>`, section 2, and in the series bible: the CE sets the length; every verse is heard or seen; **[RECALL P…]** is a finished shot of <FILMS>; **[BRIDGE]** is only camera, light, sound, a face or a silence; **[DESIGN]** is where the CE is silent.
 
 ## 3. Screenplay
 
@@ -106,7 +110,7 @@ Every spoken line with its verse. The Sanskrit gives only the first words of eac
 {{INDEX}}
 
 '''
-TOP = '''# Series 1A · {ep} · {title}
+TOP = '''# Series {set} · {ep} · {title}
 
 **Screenplay · v1 · {date} · register B (locked)**
 
@@ -127,7 +131,7 @@ def build(ep):
     src = rd(os.path.join(SER, 'src', ep + '.md')); bad = []
     head, src = src.split('\n---\n', 1); meta = dict(re.findall(r'^(\w+): (.*)$', head, re.M))
     want = [k for k, _ in refs(meta['ranges'])]; pre, rest = src.split('{{SCREENPLAY}}', 1); play, post = rest.split('{{END}}', 1)
-    if 'title' in meta: pre = TOP.format(ep=ep, series=meta.get('series', 'the side stories of Film 1A').rstrip('.'), **{k: meta[k] for k in ('title', 'date', 'cards', 'ce', 'ganguli', 'stars')}) + pre.rstrip() + HOW; post = AFTER + post.lstrip()
+    if 'title' in meta: pre = TOP.format(ep=ep, set=SET, series=meta.get('series', 'the side stories of Film ' + SET).rstrip('.'), **{k: meta[k] for k in ('title', 'date', 'cards', 'ce', 'ganguli', 'stars')}) + pre.rstrip() + HOW; post = AFTER + post.lstrip()
     scenes = re.split(r'(?m)^(?=### )', play)[1:]
     t = 0; out, rows, idx, tab = [], collections.OrderedDict(), [], []; prev = None; words_all = 0
     for sc in scenes:
@@ -185,6 +189,7 @@ def build(ep):
     length = f"{mmss(t)} ({len(scenes)} scenes, {len(idx)} spoken lines, {words_all} words; {sp} of {len(want)} verses are heard in full or in part, all {len(want)} are used)"
     times = '| Scene | Title | Starts | Length | Words |\n|---|---|---|---|---|\n' + '\n'.join(tab)
     full = (pre + '\n'.join(out) + post).replace('{{LENGTH}}', length).replace('{{SCENES}}', times).replace('{{VERSES}}', sec4).replace('{{INDEX}}', sec5)
+    full = full.replace('<S01>', 'S01_Naimisha.md' if SET == '1A' else '../Series_1A/S01_Naimisha.md').replace('<FILMS>', 'Film 1A' if SET == '1A' else 'the films (P1C… = 1A, P2C… = 1B)')
     if '{{' in full: bad.append('unfilled marker')
     open(os.path.join(SER, meta['file']), 'w', encoding='utf-8').write(full.lstrip('\n'))
     b = rd(SB); nb = re.sub(rf'(?m)^(\| {ep} \|.*\| )[\d:]+ \|$', lambda m: m[1] + mmss(t) + ' |', b)
@@ -194,5 +199,5 @@ def build(ep):
     for b in bad: print('   -', b)
     return len(bad)
 
-eps = sys.argv[1:] or sorted(os.path.basename(p)[:-3] for p in glob.glob(os.path.join(SER, 'src', 'S*.md')))
+eps = ARGS or sorted(os.path.basename(p)[:-3] for p in glob.glob(os.path.join(SER, 'src', 'S*.md')))
 sys.exit(1 if sum(build(e) for e in eps) else 0)

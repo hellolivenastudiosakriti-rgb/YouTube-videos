@@ -172,12 +172,14 @@ VA-29-04 · Title · TAG · CE ref
 **VA-02-05 · Saubha: Śālva attacks Dvārakā** · `EXT` · CE 3.15–3.17
 - Kṛṣṇa's account. Śālva of Mārttikāvata, angry at Śiśupāla's death ("my brother", 3.15.13), attacks Dvārakā while Kṛṣṇa is at the Rājasūya, in his flying city Saubha (3.15.5–15).
 - Dvārakā's defences: liquor forbidden in the city (3.16.12); actors, dancers and singers sent out; bridges broken; soldiers paid (3.16).
+- **Series: `S16_Saubha.md` (24 Dec).** Nobody is paid in base metal or late (3.16.22). Knot: 2.31.15–16 has Pradyumna, Sāmba, Cārudeṣṇa, Gada and "all the Vṛṣṇis" at the Rājasūya, yet here they hold Dvārakā during it. 3.15.22 has no verb in the CE (star *0076 supplies one).
 - Sāmba beats Kṣemavṛddhi and kills Vegavat; Cārudeṣṇa kills Vivindhya (3.17).
 
 **VA-02-06 · Pradyumna against Śālva** · `EXT` · CE 3.18–3.20
 - Pradyumna duels Śālva and falls stunned; Dāruka's son drives him off the field (3.18–3.19).
 - Lines (CE): Pradyumna: "No Vṛṣṇi flees battle, or kills a fallen man, one who says 'I am yours', a woman, a child, an old man, the chariotless or the disarmed" (3.19.13–14). He goes back (3.20).
 - About to kill Śālva with a blessed arrow, he is stopped by Nārada and Vāyu sent by the gods: "Kṛṣṇa is ordained to be his death" (3.20.21–24). Śālva flees.
+- **Series: `S16_Saubha.md`.** He puts the arrow back "greatly delighted" (3.20.25). "What will Mādhava say to me?" (3.19.17) is answered, unknown to him, by 3.22.16.
 
 **VA-02-07 · Kṛṣṇa against the flying city** · `EXT` · CE 3.21–3.23.41
 - Kṛṣṇa returns after the Rājasūya, sees Dvārakā dimmed, hears it from Hārdikya (3.21.1–5), and pursues Śālva to the sea (3.21.14–16).
@@ -187,7 +189,8 @@ VA-29-04 · Title · TAG · CE ref
 - Kṛṣṇa throws Sudarśana: it saws Saubha in two "like Tripura", returns, and cuts Śālva in two as he whirls a mace (3.23.28–36).
 - Lines (CE): "That is why I did not come to Hāstinapura; had I come, Suyodhana would not be alive" (3.23.41).
 - Lines (CE): Kṛṣṇa: "then it became certain in my mind: this is māyā" (3.22.30); Dāruka: "Put away gentleness and friendship toward Śālva today; kill him; do not let him live" (3.23.21–22).
-- Film: here, unlike Khāṇḍava, the CE names the discus Sudarśana. The Kṛṣṇa-faints illusion is a strong flashback. B05.6 (30-second mirror); the whole tale is series S16.
+- Film: here, unlike Khāṇḍava, the CE names the discus Sudarśana. The Kṛṣṇa-faints illusion is a strong flashback. B05.6 (30-second mirror); the whole tale is series S16 (`S16_Saubha.md`, 49:15).
+- **Found while writing S16:** *āgneyam astraṃ dayitam* (3.23.28) is word for word 1.216.21, Agni's gift of the discus: one weapon, not two. The monkey-shaped dānava (3.23.10) is named in 5.128.41: Dvivida. Saubha falls "in the ocean's womb" (7.10.14). Dāruka: "it is to be stood, so I stand" (3.22.5).
 
 **VA-02-08 · The kin go home** · `MAIN` (short) · CE 3.23.42–51
 - Kṛṣṇa bows to Yudhiṣṭhira and leaves for Dvārakā with Subhadrā and Abhimanyu (3.23.42–44).

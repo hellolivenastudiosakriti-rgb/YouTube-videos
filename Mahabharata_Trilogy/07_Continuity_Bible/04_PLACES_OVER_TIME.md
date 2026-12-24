@@ -220,7 +220,7 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 | LOC_YAKSHA_LAKE | the day of the crane | 3.296.10 – 3.298.28 | nets of gold, lotuses, sārasas (3.296.11, 42–43); in S24–S27 only the near bank is seen, the whole lake first in `P2C05S28-03`; in S29–S33 the light goes from low sun to sunset, dusk and full moon, and the nets shine by moonlight; the birds are silent from the first voice on [DESIGN]; four men on the sand in the order they fell | the white crane on one leg, always in the same place; the embankment behind it, empty until 3.297.21 |
 | LOC_DVAITAVANA | the last night of the Vana | 3.298.26 – 3.299.29 | one fire, a ring of old men, one lamp in the yard; the yard empties; dawn on the path; a circle in the grass one krośa on (3.299.28) | the same huts, left standing, doors open [DESIGN] |
 | LOC_DVAITAVANA | the clearing, one krośa on | 3.299.28 – 4.4.49 | a round clearing in wet grass, mist, a flat stone; a map drawn in the dust; a row of empty royal chariots (4.4.3) [DESIGN: mist, stone, map] | the grass pressed flat in a circle; two pebbles, one black, one red |
-| LOC_SAUBHA | over the sea | 3.15 – 3.23 | whole; sawn in two; on fire, falling | the shape like Meru's peak |
+| LOC_SAUBHA | over the sea | 3.15 – 3.23 | whole; sawn in two; on fire, falling at the sea's edge (7.10.14) | the shape like Meru's peak |
 | LOC_HIMALAYA | Arjuna's five months | 3.38 – 3.43 ; 3.163.9 – 3.164.34 | thorns, then flowers; the boar's fall | the white slope |
 | LOC_HIMALAYA | the climb of the others | 3.140 – 3.176 | storm, snow, meadow | the same white slope in the distance |
 | LOC_AMARAVATI | Indra's city | 3.43 – 3.45 ; 3.161 – 3.171 | soft light without a sun | the gate with the elephant |

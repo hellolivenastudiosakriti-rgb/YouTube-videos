@@ -394,8 +394,13 @@
    - **Teen baar haathi:** bartan (4.17.15), parchhaai (4.65.11), sachmuch (4.67.23). Film 2 mein yeh chaal dobara mat dohraana.
    - **Subhadrā:** SUB_E 7.50 tak, uske baad SUB_B. **Uttarā:** shaadi se UTA_C.
    - **11.20 (Film 3)** likhte waqt B42 ke shabd wahi rakhna: "वासुदेव का भानजा", "बालक".
+124. **S16 likha gaya (24 Dec): Saubha** (`03_Screenplays/Series_1B/S16_Saubha.md`, 3.15–3.23.41, 271 shlok, 33 scenes, 49:15). Captain ne kaha: pehle side-stories S16–S31, A12–A36 ki OTT lines baad mein.
+   - **Tool:** `python3 -I ../Series_1A/tools/build_series.py --series 1B [S16]`; 1A ki tarah hi src → build → jaanch. 1B dono series bible ke naam padh sakta hai.
+   - **Seekh:** "CE mein nahi" likhne se pehle **poore CE** mein khojo. Saubha ka samudra mein girna 3.23 mein nahi, par 7.10.14 mein hai; B05 aur P2C01 ke note theek kiye.
+   - 3.23.28 ka "aag ka astra" = Sudarśana (1.216.21 ke hi shabd). Bandar jaisa dānava = Dvivida (5.128.41), S16 mein naam nahi.
+   - **"pic" sirf woh second hain jin par koi awaaz nahi chalti**; V.O. ke neeche ki tasveer dobara mat gino.
 
-**Ab ka kadam:** Film 1A aur 1B poori. Aage: 1B ke side-story episodes S16–S31; Captain se poochhna: A12–A36 ki OTT lines pehle ya baad mein.
+**Ab ka kadam:** Film 1A aur 1B poori; S16 poora. Aage: S17 (Nala, VA-04-01..20), phir S18–S31. Uske baad A12–A36 ki OTT lines.
 
 **आपकी तरफ़ से अभी बाकी:**
 - CE की उलझनें (दोनों Story Design फ़ाइलों का सेक्शन 7)।
@@ -570,7 +575,7 @@ The full trailer scene list for both films is in the private file `past_decision
 | Scene spines, 716 cards, every verse covered | `01_Research/04_Scene_Spine_P01-04/` + `check_coverage.py` | Done |
 | Design registers: characters and ages, props/chariots/banners, sets, creatures, reusable kits, generated reuse lists | `05_Design_Registers_P01-04/` + `tools/build_registers.py` | Done |
 | Story Design Document 1A/1B: sequences, beat/drop maps, characters, mirrors, series tables, CE knots, not-shown lists | `06_Story_Design_P01-04/` + `tools/check_story.py` | Done |
-| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **1A done:** A01–A36 (0:00–3:15: the first half, then A17–A36). **Series 1A done:** S01–S15 and S00 (`03_Screenplays/Series_1A/`). **1B:** `03_Screenplays/1B/`, **B01–B42 done (complete)**. Series 1B (S16–S31): not begun |
+| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **1A done:** A01–A36 (0:00–3:15: the first half, then A17–A36). **Series 1A done:** S01–S15 and S00 (`03_Screenplays/Series_1A/`). **1B:** `03_Screenplays/1B/`, **B01–B42 done (complete)**. **Series 1B:** `03_Screenplays/Series_1B/`, S16 done (24 Dec), S17–S31 to come |
 
 ### 5. Next step: the screenplay
 
