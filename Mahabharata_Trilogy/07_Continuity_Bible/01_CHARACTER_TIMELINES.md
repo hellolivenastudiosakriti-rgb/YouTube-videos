@@ -132,7 +132,7 @@ The twins are two different faces with the same beauty (1.115.17). Never one fac
 | SAH_E | 3.5.1 – 3.91.24 ; 3.118.1 – 3.120.28 ; 3.146.1 – 4.5.31 | 41 to 53 | 38–50 | tight knot, beard | bark and deerskin | gold |  |
 | SAH_P | 3.91.25 – 3.117.18 ; 3.120.29 – 3.145.43 | 43 to 47 | 40–44 | tight knot, beard | bark and deerskin under a scale cuirass; sword, quiver, bow (3.91.26–28) | gold | As YUD_P |
 | SAH_Z | 3.232.21 – 3.235.25 ; 3.253.17 – 3.256.30 ; 3.295.11 – 3.298.28 | 52 to 53 | 49–50 | tight knot, beard | uncuttable armour worked with river-gold (3.233.2) over bark and deerskin; quiver, bow, sword | gold ornaments | As ARJ_Z |
-| SAH_F | 4.9.1 – 4.64.37 | 53 to 54 | 50–51 | hair tied up | a cowherd's dress and speech (4.9.1); staff, rope [DESIGN] | sword | Tantipāla |
+| SAH_F | 4.9.1 – 4.64.37 | 53 to 54 | 50–51 | hair tied up | a cowherd's dress and speech (4.9.1), **red** (*raktanepathya*, 4.18.27); staff, rope [DESIGN] | sword | Tantipāla |
 | SAH_G | 4.65.1 – 5 ; 12 – 15 | 54 to 72 | 51–69 | close beard | white-and-ochre silk | | |
 | SAH_H | 5.150 – 11 | 55 | ~52 | close beard | bronze armour, sword, bow | | |
 | SAH_I | 16 – 18 | 91 | ~88 | white hair | bark cloth | | |
@@ -494,6 +494,8 @@ The checker reads this table. Every row is a deliberate choice: a memory, a visi
 | WHERE | LOOK | WHY |
 |---|---|---|
 | P1C07S10 | DRP_B | One flash: the water of the Rājasūya's last bath on the same hair (2.60.23) |
+| P2C06S10 | DRP_L | One shot from 1A (`P1C07S31-05`): Kuntī takes leave of her at Hāstinapura (2.70.8), while she repeats Kuntī's words (4.18.29) |
+| P2C06S12 | DRP_D | One shot from B05 (`P2C01S20-06`): she covers her face with a hand soft as a lotus bud (3.13.109), while Bhīma holds the same hand, callused (4.20.1) |
 
 ---
 

@@ -326,6 +326,9 @@ VI-04-06 · Title · TAG · CE ref
 - Lines (CE): Bhīma: "Why have you come in such a hurry? You look thin and pale (4.16.12–14). I alone am to be trusted by you in all things; I free you from dangers again and again (4.16.15). Say quickly what you want and go back to bed before anyone wakes" (4.16.16).
 - ⚠ Not CE: the long similes and Bhīma's "what shall I do for you, dear?" (*0343–*0353).
 - Film: a top CE scene.
+- Lines (CE), exact: Draupadī to herself: "What shall I do? Where shall I go? How can my purpose be done?" (4.16.3); "Today nobody but Bhīma can do what my heart wishes" (4.16.4). Narration (CE): "Kṛṣṇā left her bed and ran: having protectors, and looking for a protector" (4.16.5).
+- ⚠ Echo: *kr̥ṣṇā nāthavatī satī* (4.16.5) returns in 4.22.11, 5.88.86 and 5.135.18; compare 2.60.24.
+- Film: B29.1, B29.2. Ganguli: Section XVII.
 
 ---
 
@@ -336,6 +339,9 @@ VI-04-06 · Title · TAG · CE ref
 - Lines (CE): "Kīcaka, Virāṭa's army-chief and brother-in-law, keeps saying 'Be my wife' (4.17.7–8). Blame your eldest brother, the evil gambler (4.17.10). Who but an evil gambler would throw away his kingdom and himself, just to go into exile? (4.17.11)"
 - Lines (CE): she recalls his glory at Indraprastha — ten thousand elephants, a thousand ṛṣis in his hall (4.17.15–21) — "and now he calls himself Kaṅka, a gambler in the king's hall" (4.17.22). "Why don't you see me in this sea of grief?" (4.17.29).
 - ⚠ Not CE: Duḥśāsana dragging her by the hair here (*0354 — the CE names only the usher); "may no woman bear such a son"; "crush his head with your left foot" (*0358); "the eldest is the disgrace of the family" (*0359).
+- Lines (CE), exact: "He behind whom ten thousand elephants with golden garlands used to walk now lives by dice" (4.17.15).
+- ⚠ "That rogue" (*dhūrta*, 4.17.5) can be Yudhiṣṭhira (*akṣadhūrta*, 4.19.1) or Virāṭa (so Ganguli). The usher here, Duḥśāsana in 2.60.22: both are CE.
+- Film: B29.3. Ganguli: Section XVIII.
 
 **VI-04-02 · The queen's gossip; her husbands' plight** · `MAIN` · CE 4.18
 - Lines (CE): "When you fight tigers and lions while the Kaikeyī watches, I faint (4.18.2). She says to her women: 'This sweet-smiling one grieves for the cook… I think they suit each other'" (4.18.3–7).
@@ -343,12 +349,17 @@ VI-04-06 · Title · TAG · CE ref
 - Lines (CE): on Sahadeva: "The noble lady always said to me: 'Look after Sahadeva in the forests, Yājñasenī, even at night'" (4.18.28–29). On Nakula: crowds watch "Dāmagranthi" break horses before the king (4.18.31–33).
 - ⚠ Not CE: "a woman with one husband suffers; I have five, so my sorrow is endless" (*0386); Kuntī's embrace of Sahadeva (*0381–*0382).
 - Film: the CE also calls Nakula "Dāmagranthi" (4.18.32).
+- Lines (CE), exact: the queen: "The sairandhrī is lovely, and Ballava too is very handsome… to my mind these two suit each other" (4.18.5). Draupadī: "Pārtha in the women's house, like a fire covered over in a well" (4.18.10); Kuntī's words (4.18.29); "Seeing that Sahadeva busy among cows, spending his nights on calf-skins, how do I live?" (4.18.30); "He who is always rich in beauty, weapons and mind ties up Virāṭa's horses: see how time turns" (4.18.31).
+- ⚠ Echo: Kuntī really said it at the farewell (2.70.8). Sahadeva wears red (4.18.27).
+- Film: B29.4. Ganguli: Section XIX.
 
 **VI-04-03 · The callused hands** · `MAIN` · CE 4.19
 - Lines (CE): Draupadī: "In sairandhrī's dress I am Sudeṣṇā's toilet-attendant — because of the dice-cheat (4.19.1). Success and defeat are impermanent (4.19.2–8)… I whose face you all looked to now look to the faces of lesser women (4.19.18). I who never ground unguent except for Kuntī now grind sandal. See my hands" (4.19.22).
 - She shows him her two callused hands (4.19.23). Lines (CE): "'Is the paste well made?' — the Matsya likes no sandal ground by anyone else" (4.19.25).
 - Bhīma takes her swollen hands, brings them to his face and weeps (4.19.29–30).
 - Film: a key visual of the CE.
+- Lines (CE), exact: "Where water stood before, there it stands again: wishing for that turn, I wait for the rise again" (4.19.7); "What will the king say to me: is the paste well made, or not?" (4.19.25).
+- Film: B29.5. Ganguli: Section XX.
 
 **VI-04-04 · "If the sun rises on him alive"** · `MAIN` · CE 4.20
 - Lines (CE): Bhīma: "Shame on my arm-strength and on Phalguna's Gāṇḍīva (4.20.1). I would have made a slaughter in Virāṭa's hall, but Dharmarāja stopped me with a sidelong glance (4.20.2). Don't abandon dharma; abandon anger (4.20.4)." Faithful wives: Sukanyā, Indrasenā, Sītā, Lopāmudrā (4.20.7–12). "Bear it a month and a half more; when the thirteenth year is full you will be a queen" (4.20.13).
@@ -356,6 +367,9 @@ VI-04-06 · Title · TAG · CE ref
 - Bhīma embraces her and thinks of Kīcaka, licking the corners of his mouth (4.20.34).
 - ⚠ Not CE: drowning, fire and hanging added to the poison (*0357); Sāvitrī and Damayantī as examples (*0401, *0402); "looked at a tree to fight" (*0394 — the glance itself is CE).
 - Film: two CE tellings of the restraint — the narrator's thumb-press (4.15.12) and Bhīma's "glance" (4.20.2). The time left: "a month and a half" (4.20.13) against "thirteen days" two days later (4.23.27). Both are CE; see "Notes".
+- Lines (CE), exact: Bhīma: "If King Yudhiṣṭhira hears this reproach from you, he will give up his life" (4.20.5). Draupadī: "I shed these tears in pain… I do not reproach the king" (4.20.14); "While Dharmarāja looked on, Kīcaka kicked me; and before you too" (4.20.29). Narration (CE): "in his mind he went to Kīcaka, licking the corners of his mouth" (4.20.34).
+- ⚠ Echo: 4.20.1 = 3.13.59 and 3.13.70 (Draupadī's own words in Kāmyaka); 4.20.27 = 3.13.61; *sr̥kkiṇī parisaṁlihan* (4.20.34) = 3.154.40 (Bhīma before Jaṭāsura).
+- Film: B29.6. Ganguli: Section XXI.
 
 **VI-04-05 · The trap: the dance hall** · `MAIN` · CE 4.21.1–37
 - Lines (CE): Bhīma: "Today I will kill Kīcaka. In the dance hall the girls dance by day and go home at night; there is a strong bed there; there I will show him his dead forefathers (4.21.2–4). No one must see you arrange it" (4.21.5).

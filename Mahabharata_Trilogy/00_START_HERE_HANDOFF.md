@@ -288,9 +288,18 @@
    - **Bhīma ke hi shabd:** 2.62.34 = 4.15.15; 2.62.36 = 4.15.19. Hindi bhi wahi (A33).
    - **Laat dikhai nahi:** chhaya, paasa, chehre. Khoon CE mein nahi (*0309); "ped" wala vaakya yahan CE mein nahi (*0315, *0317).
    - **"Aaj hi" (4.15.41):** Kīcaka agli raat marta hai (4.21.7).
-   - **For B29:** 4.16–4.21 (VI-04-01 onward), 2:09 se. Bhīma: "tirchhi nazar se roka" (4.20.2); rani ka shak (4.18.2–6); Sukanyā, Indrasenā, Sītā, Lopāmudrā (4.20.7–12); "dedh maheena aur" (4.20.13). Production: `P2C06` S07–S08 (purane S03–S04).
+   - **For B29 (done 24 Dec):** 4.16–4.20; naye scene `P2C06` S07–S12. Kīcaka ka vadh (4.21) B30 mein hai.
 
-**Ab ka kadam:** 1B film ke order mein: B29 (raat ki rasoi; Kīcaka-vadh; VI-04-01 onward), B30…
+96. **B29 likha gaya (24 Dec):** rasoi ki raat (`03_Screenplays/1B/B29_Rasoi_Ki_Raat.md`). "भीमसेन, मरे हुए की तरह क्यों सोए हो?" (4.16.9); "देखो, कौंतेय, मेरे हाथ" (4.19.22); "यदि सवेरे सूर्य उसके जीते-जी उग आया…" (4.20.33). 6 scenes, 6:00, 33 lines, 66 pādas.
+97. **B29 se seekh (24 Dec):**
+   - **Draupadī ke hi shabd, Bhīma ke muh se:** 3.13.59, 70 (B05) → 4.20.1. "धिक्कार है" dono jagah.
+   - **Kuntī ki baat sach thi:** 2.70.8 (A35) → 4.18.29.
+   - **Yaad = bana hua shot (R1):** `P2C06` S09, S10, S12 mein saat purane shots wapas aate hain; naye nahi bante. Look khidki se baahar ho to `01` §8 mein row (DRP_L, DRP_D).
+   - **Sahadeva ka vesh laal hai** (4.18.27): SAH_F badla.
+   - **CE mein nahi:** *0354, *0357, *0386, *0394, *0401, *0402.
+   - **For B30:** 4.21–4.23 (VI-04-05 onward), 2:15 se. Bhīma: "adya" aur "pradoṣe" (4.21.1–2); subah Kīcaka (4.21.7); gupt naam (4.22.12); *kr̥ṣṇā nāthavatī satī* phir (4.22.11); "terah din" (4.23.27). Production: `P2C06` S13–S14 (purane S04–S05).
+
+**Ab ka kadam:** 1B film ke order mein: B30 (nrityashala; ek sau paanch; VI-04-05 onward), B31…
 
 **आपकी तरफ़ से अभी बाकी:**
 - CE की उलझनें (दोनों Story Design फ़ाइलों का सेक्शन 7)।
@@ -419,7 +428,7 @@ The full trailer scene list for both films is in the private file `past_decision
 2. ⏭ Gemini reconciliation — **skipped** (19 Dec). Gemini only reviews drafts.
 3. ✅ Design registers (19 Dec).
 4. ✅ Story Design Document 1A/1B with a beat/drop map (19 Dec).
-5. ▶ **Screenplay:** Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. **A01–A36 and B01–B28 are written** (19–24 Dec): all of 1A, from 0:00 to 3:15, the whole first half, A17–A26 (the whole Ādi Parva) and A27–A33 (the Sabhā: Maya's hall, Jarāsaṃdha, the four quarters, Śiśupāla, the hall of illusions and the plot, the first game, Draupadī in the hall, the thigh and the boons, the second game and the four vows, the walk-out, Nārada and the king's last words). 1B has begun: B01, the cold open at the śamī (Virāṭa 4.5), B02, out of the gate and the Sun's food (Vana 3.1–3.4), B03, Karṇa's plot and Maitreya's curse (3.5–3.11), B04, Kirmīra (3.12), B05, Kṛṣṇa's visit and Saubha (3.13–3.23), B06, Dvaitavana: anger and forgiveness (3.24–3.37), B07, Arjuna goes north: Indrakīla and the four months of tapas (3.38–3.39), B08, the Kirāta, the Pāśupata and the world-guardians (3.40–3.42), B09, Indra's heaven and Hāstinapura's fear (3.43–3.48), B10, Nala and the heart of dice (3.49–3.79), B11, the pilgrimage (3.80–3.139), B12, Gandhamādana: the storm and Ghaṭotkaca (3.140–3.145), B13, Hanumān (3.146–3.150), B14, Kubera's lake and Jaṭāsura (3.151–3.154), B15, Maṇimat and Kubera (3.155–3.159), B16, Arjuna comes down (3.160–3.172), B17, the python (3.173–3.178), B18, Kṛṣṇa, Satyabhāmā and Mārkaṇḍeya (3.179–3.224), B19, the cattle march (3.225–3.245), B20, Jayadratha (3.248–3.256), B21, Rāma and Sāvitrī (3.257–3.283), B22, Karṇa's armour (3.284–3.294), B23, the lake, up to the INTERVAL (3.295–3.297.11), B24, the questions and Dharma (3.297.12–3.299): the Vana Parva is complete, B25, the five disguises (Virāṭa 4.1–4.4), B26, the śamī and Virāṭa's hall (4.5–4.11), B27, how they lived and Jīmūta (4.12), and B28, Kīcaka and the kick (4.13–4.15). The Captain locked the register (see 3.7). Next: B29, B30…, in film order. The production tables of all of 1A now follow the screenplays (23 Dec).
+5. ▶ **Screenplay:** Hindi, every line tagged with its card ID and [CE]/[BRIDGE]. **A01–A36 and B01–B29 are written** (19–24 Dec): all of 1A, from 0:00 to 3:15, the whole first half, A17–A26 (the whole Ādi Parva) and A27–A33 (the Sabhā: Maya's hall, Jarāsaṃdha, the four quarters, Śiśupāla, the hall of illusions and the plot, the first game, Draupadī in the hall, the thigh and the boons, the second game and the four vows, the walk-out, Nārada and the king's last words). 1B has begun: B01, the cold open at the śamī (Virāṭa 4.5), B02, out of the gate and the Sun's food (Vana 3.1–3.4), B03, Karṇa's plot and Maitreya's curse (3.5–3.11), B04, Kirmīra (3.12), B05, Kṛṣṇa's visit and Saubha (3.13–3.23), B06, Dvaitavana: anger and forgiveness (3.24–3.37), B07, Arjuna goes north: Indrakīla and the four months of tapas (3.38–3.39), B08, the Kirāta, the Pāśupata and the world-guardians (3.40–3.42), B09, Indra's heaven and Hāstinapura's fear (3.43–3.48), B10, Nala and the heart of dice (3.49–3.79), B11, the pilgrimage (3.80–3.139), B12, Gandhamādana: the storm and Ghaṭotkaca (3.140–3.145), B13, Hanumān (3.146–3.150), B14, Kubera's lake and Jaṭāsura (3.151–3.154), B15, Maṇimat and Kubera (3.155–3.159), B16, Arjuna comes down (3.160–3.172), B17, the python (3.173–3.178), B18, Kṛṣṇa, Satyabhāmā and Mārkaṇḍeya (3.179–3.224), B19, the cattle march (3.225–3.245), B20, Jayadratha (3.248–3.256), B21, Rāma and Sāvitrī (3.257–3.283), B22, Karṇa's armour (3.284–3.294), B23, the lake, up to the INTERVAL (3.295–3.297.11), B24, the questions and Dharma (3.297.12–3.299): the Vana Parva is complete, B25, the five disguises (Virāṭa 4.1–4.4), B26, the śamī and Virāṭa's hall (4.5–4.11), B27, how they lived and Jīmūta (4.12), B28, Kīcaka and the kick (4.13–4.15), and B29, the kitchen at night (4.16–4.20). The Captain locked the register (see 3.7). Next: B30, B31…, in film order. The production tables of all of 1A now follow the screenplays (23 Dec).
 6. Fact-check index, then the QR verification video.
 7. Trailer script v1, second by second.
 
@@ -465,14 +474,14 @@ The full trailer scene list for both films is in the private file `past_decision
 | Scene spines, 716 cards, every verse covered | `01_Research/04_Scene_Spine_P01-04/` + `check_coverage.py` | Done |
 | Design registers: characters and ages, props/chariots/banners, sets, creatures, reusable kits, generated reuse lists | `05_Design_Registers_P01-04/` + `tools/build_registers.py` | Done |
 | Story Design Document 1A/1B: sequences, beat/drop maps, characters, mirrors, series tables, CE knots, not-shown lists | `06_Story_Design_P01-04/` + `tools/check_story.py` | Done |
-| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **1A done:** A01–A36 (0:00–3:15: the first half, then A17–A36). **Series 1A done:** S01–S15 and S00 (`03_Screenplays/Series_1A/`). **1B:** `03_Screenplays/1B/`, B01–B28 done |
+| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **1A done:** A01–A36 (0:00–3:15: the first half, then A17–A36). **Series 1A done:** S01–S15 and S00 (`03_Screenplays/Series_1A/`). **1B:** `03_Screenplays/1B/`, B01–B29 done |
 
 ### 5. Next step: the screenplay
 
 The Story Design Documents are done, and the Captain confirmed the lengths and the long Nala and Rāma mirrors (19 Dec 2026). A04 was written first as the tone sample; then A01, A02, A03, A05, A06, A07, A08, A09, A10, A11, A12, A13, A14, A15, A16, A17, A18, A19, A20, A21, A22, A23, A24 and A25. 1A is written from 0:00 to 2:13 (the INTERVAL, then A17–A18).
 
 1. **The tone is locked** (3.7): register B, and the one Sanskrit line is the vow.
-2. **Write 1B in film order:** B29, B30… (1A and B01–B28 are done). One file per sequence, in the same shape as A01–A36:
+2. **Write 1B in film order:** B30, B31… (1A and B01–B29 are done). One file per sequence, in the same shape as A01–A36:
    - the screenplay;
    - a table showing where each verse of its range is used;
    - the fact-check index of its spoken lines;

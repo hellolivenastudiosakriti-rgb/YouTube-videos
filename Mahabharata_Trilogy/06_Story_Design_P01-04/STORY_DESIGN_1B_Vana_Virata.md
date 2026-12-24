@@ -785,6 +785,17 @@ How to read a note:
 - **HOOK@133 · The hands:** "In sairandhrī's dress I am Sudeṣṇā's toilet-attendant" (4.19.1). She shows her two callused hands (4.19.23): "the Matsya likes no sandal ground by anyone else" (4.19.25). Bhīma takes them to his face and weeps (4.19.29–30).
 - **TURN@134:** Bhīma: "Shame on my arm-strength… Dharmarāja stopped me with a sidelong glance (4.20.1–2). Bear it a month and a half more" (4.20.13). Draupadī: "If the sun rises on him alive, I will mix poison and drink it" (4.20.33). Bhīma embraces her and thinks of Kīcaka, licking the corners of his mouth (4.20.34).
 - **Not CE:** "may no woman bear such a son" and "the eldest is the disgrace of the family" (*0358, *0359).
+- **Notes from the screenplay (24 Dec):**
+  - Six scenes, 6:00, 33 spoken lines, 66 pādas checked. Speech 74%; seventeen seconds without a word at the hands.
+  - Bhīma's first line (4.20.1) is Draupadī's own reproach from Kāmyaka (3.13.59, 70; B05). In B28 she gave him back his words; here he gives back hers. The link is our reading.
+  - Kuntī's words about Sahadeva (4.18.29) were really said at the farewell (2.70.8, A35).
+  - The usher (4.17.2) against Duḥśāsana (2.60.22): a CE knot; *0354 repairs it.
+  - What the queen said behind her hand in B27 is heard now (4.18.5).
+  - Memories are finished shots, not new pictures (Continuity Bible 07, R1).
+  - Not CE as well: "I have five husbands, so my grief has no end" (*0386); "I had looked at a tree" (*0394); Sāvitrī and Damayantī in Bhīma's list (*0401, *0402).
+  - Bhīma's plan for the dance hall (4.21.1–5) belongs to B30.
+  - Production: `P2C06` old S07 (3:00) becomes S07–S12 (6:00); old S08–S19 are now S13–S24. `P2C06` ≈124:00 – 158:45. Part 2 is 213:45.
+- **Screenplay:** `../03_Screenplays/1B/B29_Rasoi_Ki_Raat.md` (v1, 24 Dec).
 
 **B30 · The dance hall; the hundred and five (2:15–2:22)**
 - **HOOK@135:** Bhīma: "In the dance hall… there I will show him his dead forefathers" (4.21.2–4). Next morning Kīcaka: "He is king of the Matsyas only in name; I am the real king" (4.21.7–9). Draupadī: "go to the dance hall in the dark" (4.21.16–17).

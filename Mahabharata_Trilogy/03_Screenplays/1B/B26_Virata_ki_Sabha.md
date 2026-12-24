@@ -33,7 +33,7 @@
 
 **Aur do dhaage:**
 - **Kekde wali baat:** rani khud kehti hain ki ise ghar mein rakhna apni maut paalna hai (4.8.26), aur rakh leti hain.
-- **"Usi raat":** Draupadī ki yeh line dhamki nahi, bhavishyavani hai. B29 mein shabdshah sach hogi.
+- **"Usi raat":** Draupadī ki yeh line dhamki nahi, bhavishyavani hai. B30 mein sach hogi: raat mein.
 
 **CE ki baatein jo sabse zyada poochhi jaayengi:**
 - **Durgā-stuti: CE mein nahi** (App. I No. 4; Ganguli ka Section VI). Film mein nahi hai.
@@ -373,7 +373,7 @@ Every spoken line, with its verse. The Sanskrit is quoted only as a pāda for fi
 - **4.6.12** *na me jitaḥ kaś cana dhārayed dhanam*: "let nobody whom I have beaten keep the money". The man who lost everything because he paid every stake asks that others pay theirs.
 - **4.7.1** *asiṁ ca kālāṅgam akośam avraṇam*: a cook with a ladle, and a naked black sword without one scratch.
 - **4.7.6; 4.6.5** To Virāṭa both Kaṅka and Ballava look like Indra. The one who is Indra's son comes later, in earrings (4.10.3).
-- **4.8.26** *yathā karkaṭakī garbham ādhatte mr̥tyum ātmanaḥ*: the crab that dies of her own young. The queen says it, and takes her in. The death will be her brother's (B29) and the hundred and five of his house (B30).
+- **4.8.26** *yathā karkaṭakī garbham ādhatte mr̥tyum ātmanaḥ*: the crab that dies of her own young. The queen says it, and takes her in. The death will be her brother's (B30) and the hundred and five of his house (B30).
 - **4.8.30** *tām eva sa tato rātriṁ praviśed aparāṁ tanum*: "that very night he will enter another body". It is not a threat but a forecast, and it will come true to the night.
 - **4.10.7** *naivaṁvidhāḥ klībarūpā bhavanti*: the king's mind tells him the truth again, and he lets himself be talked out of it.
 - **4.10.9** *sutaṁ sutāṁ vā*: "a son or a daughter". He gives no lie about his birth; he leaves it open.

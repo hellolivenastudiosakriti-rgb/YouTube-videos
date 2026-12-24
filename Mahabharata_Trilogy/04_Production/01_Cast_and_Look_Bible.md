@@ -247,7 +247,7 @@
 | DRP_A | CH_DRAUPADI | Yājñasenī (fire-born) | ~15 | P1 | full | P1C05 | dark-blue curling hair loose, a single unbleached cotton garment, ash on the shoulders, no jewellery [hair 1.155.41–42; the garment is DESIGN] |
 | DRP_B | CH_DRAUPADI | Samrājñī (Indraprastha) | 19–37 | P1 | full | P1C05–P1C07 | hair in a heavy coiled braid with flowers, indigo-and-gold wild silk, gold ornaments, gold hair ornament at the parting |
 | DRP_C | CH_DRAUPADI | Ekavastrā, dragged into the hall | ~37 | P1 | full | P1C07 | one plain white cotton garment, long dark hair pulled loose and tangled by a hand, no ornaments, red-rimmed furious eyes (2.60.22–28) |
-| DRP_D | CH_DRAUPADI | Vanavāsinī | 37–49 | P2 | full | P2C01–P2C05 | long hair unbound, bark-cloth and deerskin garments, one bead string, sun-darkened face, burning eyes |
+| DRP_D | CH_DRAUPADI | Vanavāsinī | 37–49 | P2 | full | P2C01–P2C06 | long hair unbound, bark-cloth and deerskin garments, one bead string, sun-darkened face, burning eyes |
 | DRP_M | CH_DRAUPADI | The day of Jayadratha | 48–49 | P2 | full | P2C04 | long hair unbound, bark-cloth and deerskin garments, one bead string, and over her shoulders an old upper cloth of silk [CE 3.250.1] [DESIGN: faded dawn-red, mended at one edge]; sun-darkened face, burning eyes |
 | DRP_E | CH_DRAUPADI | Sairandhrī | 49–50 | P2 | full | P2C05–P2C06 | palace maid: one large black garment, very dirty, her long dark hair gathered to the right side and hidden (4.8.1–2), sandal-paste stains and calluses on the palms, no gold |
 | DRP_F | CH_DRAUPADI | Udyoga | ~50 | P2 | full | P2C06–P2C07 | royal again: dark-blue silk with a gold border, gold ornaments, but her long hair held loose; she holds a lock of it in her left hand |
@@ -256,7 +256,7 @@
 | DRP_I | CH_DRAUPADI | Śrī (svarga) | ageless | P3 | single | P3C10 | young again and ageless, garlands of lotus and blue water-lily, a radiance made only of sunlight on skin and silk (18.4.7, 18.4.9) |
 | DRP_J | CH_DRAUPADI | Ekavastrā, before the dragging | ~37 | P1 | full | P1C07 | one plain white cotton garment tied low, no ornaments, long dark rippling hair loose and combed, a still, calm face (2.60.15, 22, 25) |
 | DRP_K | CH_DRAUPADI | The bride (svayaṃvara, weddings) | 18–19 | P1 | full | P1C05 | bathed and adorned, dark-blue curling hair dressed with white flowers, fine white linen with a red border, every ornament of gold (1.176.29; linen 1.191.3) [the border and the flowers are DESIGN] |
-| DRP_L | CH_DRAUPADI | The day of the going-out | ~37 | P1,P2 | full | P1C07, P2C01 | one plain white cotton garment, wet and marked with blood, long dark hair loose over the shoulders, no ornaments, a tear-wet face (2.70.9; 2.71.18) |
+| DRP_L | CH_DRAUPADI | The day of the going-out | ~37 | P1,P2 | full | P1C07, P2C01, P2C06 | one plain white cotton garment, wet and marked with blood, long dark hair loose over the shoulders, no ornaments, a tear-wet face (2.70.9; 2.71.18) |
 | YUD_A | CH_YUDHISHTHIRA | Bālaka | 3–15 | P1 | full | P1C02–P1C03 | serious golden-fair boy, hair in a knot, white cotton |
 | YUD_B | CH_YUDHISHTHIRA | Yuvā | 15–21 | P1 | full | P1C03–P1C05 | first beard, hair tied with a white band, white cotton with a thin gold border |
 | YUD_C | CH_YUDHISHTHIRA | Vipra disguise | 21–22 | P1 | full | P1C05 | short beard, matted locks tied up, black deerskin upper wrap, bark-cloth lower garment [CE 1.144.3]; sacred thread [DESIGN] |
@@ -301,7 +301,7 @@
 | NAK_E | CH_NAKULA | Vanavāsī | 38–50 | P2 | full | P2C01–P2C05 | bark and deerskin, hair tied up, beard |
 | NAK_P | CH_NAKULA | Tīrthayātrī (the armed pilgrim) | 40–44 | P2 | full | P2C03 | beard, hair tied up; bark and deerskin, and over them a plain light scale cuirass; finger-guards of lizard hide [CE 3.143.1], a sword at the belt, a full quiver and a bow on the back [CE 3.91.26–28] |
 | NAK_Z | CH_NAKULA | Armed in the forest | 49–50 | P2 | full | P2C04–P2C05 | beard, hair tied up; bark and deerskin, and over them uncuttable armour worked with bright river-gold [CE 3.233.2] [DESIGN: dark scales with a gold-wire edge, forest dust on it]; a quiver, a bow, a sword at the belt |
-| NAK_F | CH_NAKULA | Granthika (horse-master) | 50–51 | P2 | full | P2C05 | stable-master's leather apron and cotton wrap, horse-whip, hair tied in a cloth |
+| NAK_F | CH_NAKULA | Granthika (horse-master) | 50–51 | P2 | full | P2C05–P2C06 | stable-master's leather apron and cotton wrap, horse-whip, hair tied in a cloth |
 | NAK_G | CH_NAKULA | Rāja | 51–69 | P2,P3 | full | P2C06–P2C07, P3C09–P3C10 | blue-and-gold silk, trimmed beard |
 | NAK_H | CH_NAKULA | War | ~52 | P2,P3 | full | P2C08, P3C01–P3C02, P3C07–P3C08 | bronze armour, sword and shield, bow |
 | NAK_I | CH_NAKULA | Mahāprasthāna | ~88 | P3 | full | P3C10 | white hair and beard, still handsome, bark garments |
@@ -317,7 +317,7 @@
 | SAH_E | CH_SAHADEVA | Vanavāsī | 38–50 | P2 | full | P2C01–P2C05 | bark and deerskin, tight knot, beard |
 | SAH_P | CH_SAHADEVA | Tīrthayātrī (the armed pilgrim) | 40–44 | P2 | full | P2C03 | beard, tight knot; bark and deerskin, and over them a plain light scale cuirass; finger-guards of lizard hide [CE 3.143.1], a sword at the belt, a full quiver and a bow on the back [CE 3.91.26–28] |
 | SAH_Z | CH_SAHADEVA | Armed in the forest | 49–50 | P2 | full | P2C04–P2C05 | beard, tight knot; bark and deerskin, and over them uncuttable armour worked with bright river-gold [CE 3.233.2] [DESIGN: dark scales with a gold-wire edge, forest dust on it]; a quiver, a bow, a sword at the belt |
-| SAH_F | CH_SAHADEVA | Tantipāla (cowherd) | 50–51 | P2 | full | P2C05 | cowherd's coarse wrap, staff, rope coil on the shoulder |
+| SAH_F | CH_SAHADEVA | Tantipāla (cowherd) | 50–51 | P2 | full | P2C05–P2C06 | a cowherd's coarse wrap, dyed red (4.18.27), staff, rope coil on the shoulder |
 | SAH_G | CH_SAHADEVA | Rāja | 51–69 | P2,P3 | full | P2C06–P2C07, P3C09–P3C10 | white-and-ochre silk, close beard |
 | SAH_H | CH_SAHADEVA | War | ~52 | P2,P3 | full | P2C08, P3C01–P3C02, P3C07–P3C08 | bronze armour, sword, bow |
 | SAH_I | CH_SAHADEVA | Mahāprasthāna | ~88 | P3 | full | P3C10 | white hair, bark garments |
@@ -340,7 +340,7 @@
 | KUN_C | CH_KUNTI | Vidhavā | 33–60 | P1 | full | P1C02–P1C06 | widow's plain white cotton, no ornaments, hair pulled back |
 | KBJ_A | CH_KUNTIBHOJA | Bhoja king | ~50 | P1,P2 | single | P1C02, P2C05 | saffron cotton and white silk, a gold diadem, garland; no arms, he receives guests [DESIGN] |
 | KDH_A | CH_KUNTI_DHATRI | At the river, midnight | ~60 | P1,P2 | single | P1C02, P2C05 | dark plain cotton, a shawl over her head, no ornaments; only ever seen in the dark in 1A (the full scene is in 1B, VA-32-06) [DESIGN] |
-| KUN_D | CH_KUNTI | Rājamātā | 60–89 | P1,P2,P3 | full | P1C07, P2C05, P2C07–P2C08, P3C06, P3C09–P3C10 | grey streaks, plain white widow's cotton, a fine shawl, upright |
+| KUN_D | CH_KUNTI | Rājamātā | 60–89 | P1,P2,P3 | full | P1C07, P2C05–P2C08, P3C06, P3C09–P3C10 | grey streaks, plain white widow's cotton, a fine shawl, upright |
 | KUN_E | CH_KUNTI | Vanavāsinī | 89–92 | P3 | full | P3C10 | white hair, bark cloth, frail, luminous calm |
 | KUN_F | CH_KUNTI | In the hills with Pāṇḍu | 18–33 | P1 | full | P1C02 | a hermit's wife: bark cloth and a deerskin wrap, hair in a plain coil, no ornaments, sun-browned [the CE gives bark and skins to Pāṇḍu, 1.110.30–31, and says the queens' ornaments were given away, 1.110.36; the wives' dress is DESIGN] |
 | KUN_G | CH_KUNTI | Disguised as an ascetic | 40–41 | P1 | full | P1C05 | hair matted and tied up, bark-cloth garment and a black deerskin upper wrap, no ornaments (1.144.3) |

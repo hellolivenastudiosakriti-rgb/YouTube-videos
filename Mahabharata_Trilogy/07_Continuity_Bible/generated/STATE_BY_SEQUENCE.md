@@ -1627,3 +1627,23 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 - `LOC_VIRATA_COURT`: the kick
 - `LOC_VIRATA_PALACE`: the tenth month
 - `LOC_VIRATA_PALACE`: after the kick
+
+## B29 · Night: the kitchen · year 54
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| ARJ_G | Arjuna · Bṛhannaḍā | ~52 |
+| DRP_D | Draupadi · Vanavāsinī | 37–49 |
+| DRP_E | Draupadi · Sairandhrī | ~50 |
+| DRP_L | Draupadi · The day of the going-out | ~37 |
+| YUD_F | Yudhishthira · Kaṅka | ~54 |
+| BHM_F | Bhima · Ballava (cook) | ~53 |
+| NAK_F | Nakula · Granthika (horse-master) | ~51 |
+| SAH_F | Sahadeva · Tantipāla (cowherd) | ~51 |
+| KUN_D | Kunti · Rājamātā | ~73 |
+| VRT_A | Virata · Rājā | ~71 |
+| SDS_A | Sudeshna · — | ~46 |
+
+**Places:**
+- `LOC_VIRATA_COURT`: the night after the kick
+- `LOC_VIRATA_PALACE`: the night after the kick
