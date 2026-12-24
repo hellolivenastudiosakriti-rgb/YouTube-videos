@@ -100,6 +100,12 @@ CE verses in the last column are the later places that speak of the moment.
 | P2C05S33-04, 05 | an old man in dark blue where the crane stood; "I am your father" | DHA_B, YUD_Z | 17.3.16–17 (the dog; the same old man, the same eye); 15.33.25–31 (Vidura) [check when Part 3 is written] |
 | P2C05S39-01 | Yudhiṣṭhira gets up from the stone that stands for the king's seat, and sits in the grass | DHM_A, YUD_E | 4.65.3–6 (B42: they sit on the seats of kings; "why have you sat down on the king's seat?") |
 | P2C05S39-06 | six set out, Draupadī in front | DRP_D, YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E | 17.1.23–30 (six again, Draupadī last, and a dog the seventh) [check when Part 3 is written] |
+| P2C05S40-08, 09 | he lifts her at once and carries her, her head beside the bow | ARJ_E, DRP_D | 17.2.3–7 (she falls, and nobody turns round) [check when Part 3 is written] |
+| P2C05S41-08, 09 | Nakula ties the long bundle high in the śamī | NAK_E | 4.38 (B37: Uttara climbs the same tree) |
+| P2C05S41-13 | five heads close together; five names | YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E | 4.22.12 (B30: she calls them from the bier) |
+| P2C05S42-08 | Kaṅka sits down low, at the king's left hand | YUD_F, VRT_A | 4.63 (the dice in the face); 4.65.3–6 (B42: the royal seat) |
+| P2C05S44-09 | "that very night he will enter another body" | DRP_E | 4.21 (B29) |
+| P2C05S46-03 | the king asks how Yudhiṣṭhira lives; he stands behind him | VRT_A, YUD_F | 4.65–4.66 (B42) |
 | P1C06S43-01…08 | Śiśupāla and the discus | SHP_A, KRS_A | 3.15.3; 5.22.25–28; 5.128.47 |
 | P1C06S45-02…08 | the crystal floor; the pool; the laughter | DUR_C, DUR_F, BHM_D | P1C06S47, S49 (used, warped); P1C06S46 |
 

@@ -111,7 +111,7 @@ MBH/
 | P2 | C02 | क्रोध और तप | 12:00 | Pāśupata — aasmaan se Mātali ka rath utarta hai |
 | P2 | C03 | अमरावती और हनुमान | 31:15 | "Main Arjuna ki dhvaja par baithunga…" |
 | P2 | C04 | अजगर, गंधर्व, जयद्रथ | 28:00 | Śiva ka vardaan: "Arjuna ko chhod kar, sab Pāṇḍavon ko yuddh mein rok sakoge" (3.256.25–29 — "ek din" CE mein yahan nahi) |
-| P2 | C05 | कवच और यक्ष | 28:30 | Virāṭa ke mahal mein Kīcaka ki nazar Sairandhrī par |
+| P2 | C05 | कवच और यक्ष | 31:00 | Chhah diye, ek mahal: "समुद्र से घिरी पृथ्वी के स्वामी, बहुत दुखी" |
 | P2 | C06 | कीचक और बृहन्नला | 30:45 | Virāṭa ke sinhasanon par paanch purush — pehchaan |
 | P2 | C07 | शांतिदूत | 30:45 | Viśvarūpa — andha raja sab sunta hai, dekhta kuch nahi |
 | P2 | C08 | कर्ण | 24:15 | Gāṇḍīva haath se girta hai — THUD |

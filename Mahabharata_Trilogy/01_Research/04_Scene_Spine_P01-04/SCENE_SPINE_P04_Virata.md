@@ -183,6 +183,8 @@ VI-04-06 · Title · TAG · CE ref
 - Lines (CE): Draupadī: "Look, footpaths and fields; the capital must still be far. Let us stay one more night; my weariness is great" (4.5.5–6). Yudhiṣṭhira: "Dhanaṃjaya, lift Pāñcālī and carry her" (4.5.7).
 - Arjuna lifts her like a king of elephants and sets her down near the city (4.5.8).
 - ⚠ Not CE: Nakula and Sahadeva refusing first (*0143); Arjuna carrying her on his shoulder (*0146).
+- Lines (CE), exact: Draupadī: "Look, footpaths are seen, and fields of many kinds; clearly Virāṭa's capital must still be far. Let us stay here one more night; my weariness is great" (4.5.5–6). Yudhiṣṭhira: "Dhanaṃjaya, lift the Pāñcālī and carry her. We are free of this forest; we will live in the capital itself" (4.5.7).
+- Film: B26.1. Ganguli: Section V.
 
 **VI-02-02 · The śamī by the cremation ground** · `MAIN` · CE 4.5.9–14
 - Lines (CE): Yudhiṣṭhira: "Where do we hang the weapons? Armed, we will alarm the people (4.5.9–10). If even one of us is recognised, we must go back to the forest for twelve years — that was our pledge" (4.5.11).
@@ -196,23 +198,30 @@ VI-04-06 · Title · TAG · CE ref
 - They tie a corpse to the tree so the stench keeps people away (4.5.27). Lines (CE): the Pāṇḍavas ("they" say it; no one is named): "This is our mother, 180 years old; it is our family custom, kept by our ancestors too", hanging her on this tree (4.5.28). They tell everyone, down to the cowherds (4.5.29).
 - ⚠ Not CE: Sahadeva climbing (*0159, *0175); a man-figure of bones and skin (*0153); a dead deer and an ascetic's corpse (*0175); the weapons entrusted to the gods, "not to Bhīma" (App. 3).
 - Film: B01.2, B01.3 (the cold open, an excerpt); B26 (the whole scene).
+- Narration (CE), exact, for Bhīma's bow: "whose twang, when they heard it, made enemies run in battle, as at the bursting of a split mountain, as at a thunderbolt… Bhīmasena took down its string-noose" (4.5.20–21).
 
 **VI-02-04 · Five secret names** · `MAIN` (short) · CE 4.5.30–31
 - Yudhiṣṭhira gives them secret names: Jaya, Jayanta, Vijaya, Jayatsena, Jayadbala (4.5.30). The CE does not say which name is whose. They enter the city (4.5.31).
 - ⚠ Not CE: Yudhiṣṭhira's hymn to Durgā on the way in, and Durgā's promise (App. 4A–4G, seven versions); bathing in the Gaṅgā and Dharma transforming them (App. 5).
+- Line (CE), exact: the five names themselves (4.5.30ab); in the film Yudhiṣṭhira says them. Draupadī calls them at 4.22.12.
+- Film: B26.2.
 
 **VI-02-05 · Kaṅka in the hall** · `MAIN` · CE 4.6
-- Yudhiṣṭhira goes first, golden beryl-studded dice in his cloth under his arm (4.6.1), like fire covered by ash (4.6.2–3).
+- Yudhiṣṭhira goes first, golden, beryl-like dice wrapped in cloth under his arm (4.6.1), like fire covered by ash (4.6.2–3).
 - Lines (CE): Virāṭa: "Who is this? He is no brāhmaṇa; a lord of the earth, I think… no slave, no chariot, no earrings, yet he shines like Indra" (4.6.4–6).
 - Lines (CE): Yudhiṣṭhira: "I was formerly Yudhiṣṭhira's friend; a brāhmaṇa of the Vaiyāghrapadya gotra, skilled at dice; my name is Kaṅka" (4.6.10). Virāṭa: "Rule the Matsyas — I am in your hands" (4.6.11). Kaṅka's boon: "No dispute with low people; and let no one I beat keep the stakes" (4.6.12).
 - Lines (CE): Virāṭa: "Kaṅka is lord in this land as I am (4.6.13). You will ride as I ride; my door is open to you" (4.6.14).
 - ⚠ Not CE: Kaṅka as a shaven renunciant who lost everything by gambling, the whole hall rising (*0180).
+- Lines (CE), exact: Virāṭa: "This cannot be a twice-born; he is the best of men, a lord of the earth: so my mind tells me. No slave, no chariot, no earrings; and yet from near he shines like Indra" (4.6.5). Yudhiṣṭhira: "Let the sovereign know me: a twice-born who has come here looking for a living, one who has lost everything he had" (4.6.7). Virāṭa: "Let the people of the country who have come here listen: as I am lord in this land, so is Kaṅka" (4.6.13).
+- Film: B26.3. Ganguli: Section VII.
 
 **VI-02-06 · Ballava, with a sword** · `MAIN` · CE 4.7
-- Bhīma comes next with a lion's gait, in black, holding a ladle and a spoon — and an unsheathed black-hilted sword (4.7.1–2).
+- Bhīma comes next with a lion's gait, in black, holding a ladle and a spoon — and a black sword, unsheathed, without a scratch (4.7.1–2).
 - Lines (CE): Bhīma: "I am a cook, Ballava; employ me (4.7.5). I know the curries King Yudhiṣṭhira himself used to taste (4.7.7). No one equals me in strength; I have fought elephants and lions" (4.7.8).
 - Lines (CE): Virāṭa: "I don't believe you are a cook; you look like the thousand-eyed (4.7.6)… Be chief of my kitchen" (4.7.9–10).
 - ⚠ Not CE: "I am a śūdra named Valala" (*0188, *0191) — the CE name is Ballava and no varṇa is given; command of the elephant corps (*0191).
+- Lines (CE), exact: Bhīma: "Lord of men, I am a cook, your servant…. I know all the dishes that King Yudhiṣṭhira himself tasted before" (4.7.7). Virāṭa: "But I do not think this work is equal to you; you deserve the earth with the ocean for its rim" (4.7.9).
+- Film: B26.4. Ganguli: Section VIII.
 
 **VI-02-07 · Sudeṣṇā and the sairandhrī Mālinī** · `MAIN` · CE 4.8
 - Draupadī hides her hair on her right side and wears one large, very dirty black garment (4.8.1–2). People do not believe she is a slave (4.8.3–5). Queen Sudeṣṇā, the Kekaya princess, sees her from the terrace (4.8.6–7).
@@ -221,12 +230,17 @@ VI-04-06 · Title · TAG · CE ref
 - Lines (CE): Sudeṣṇā: "Even the trees in my house seem to bow to you (4.8.21–22). The king would leave me for you (4.8.23). As the female crab conceives her own death, so would it be to house you" (4.8.26).
 - Lines (CE): Draupadī: "My husbands are five young gandharvas (4.8.27–28). They are pleased where I am not given leftovers and not made to wash feet (4.8.29). A man who lusts after me — that same night he enters another body" (4.8.30). Sudeṣṇā agrees (4.8.32).
 - ⚠ Not CE: bark and deer-skin dress, the long beauty catalogue (*0194–*0198, App. 6); "seized by the hair, I fled to the forest twelve years" (*0208); "struck by pestles" (*0219); her longer cover story (App. 7).
+- Lines (CE), exact: Sudeṣṇā: "Tell me, good woman, who are you? You are no slave in any way. Are you a yakṣī, or a goddess, a gandharvī, or an apsaras?" (4.8.13); "Look, even these trees in my house seem to bow to you…. As a female crab conceives her own death, so I think it is to have you live here" (4.8.22, 26). Draupadī: "I am not a goddess, nor a gandharvī, nor an asurī, nor a rākṣasī. I am a sairandhrī, a serving-woman; this I tell you truly" (4.8.15); "neither Virāṭa can have me, nor any other man. My husbands are five young gandharvas" (4.8.27); "the man who covets me, as if I were one of the common women, will that very night enter another body" (4.8.30).
+- Film: B26.5. Ganguli: Section IX. The catalogue of her body (4.8.10–12) is neither spoken nor shown.
 
 **VI-02-08 · Ariṣṭanemi, called Tantipāla** · `MAIN` (short) · CE 4.9
 - Sahadeva comes in cowherd's dress, speaking their dialect (4.9.1).
 - Lines (CE): Sahadeva: "I am a vaiśya named Ariṣṭanemi, cattle-counter of the Kurus (4.9.4); I do not know where the Pārthas are (4.9.5). Yudhiṣṭhira had 800,000 herds; they knew me as Tantipāla (4.9.8–9)."
 - Lines (CE): Virāṭa: "You are a brāhmaṇa or a kṣatriya (4.9.6)… A hundred thousand cattle I give to you" (4.9.14).
 - ⚠ Not CE: Sahadeva with staff and noose, refusing a ministry (App. 8).
+- Line (CE), exact: Virāṭa: "You are a brāhmaṇa or a kṣatriya; you have the look of a lord of the ocean-rimmed earth…. The work of a vaiśya does not suit you" (4.9.6).
+- Sahadeva's reference (4.9.8ab) and Nakula's (4.11.6ab) are the same half-verse.
+- Film: B26.6. Ganguli: Section X.
 
 ---
 
@@ -238,11 +252,15 @@ VI-04-06 · Title · TAG · CE ref
 - Lines (CE): Arjuna: "I sing, I dance, I play; give me to Uttarā; I will be the princess's dance-master (4.10.8). Why recount how I got this form? Know me as Bṛhannaḍā, a son or daughter without father or mother" (4.10.9).
 - Virāṭa examines him in the arts and, having learned that his non-maleness is permanent, sends him to the maidens' quarters (4.10.11). He teaches Uttarā and her friends song and instruments (4.10.12).
 - ⚠ Not CE: Virāṭa testing him with bows (*0234); women examining him (*0239); Virāṭa's guesses "son of Indra? of Kubera?" (App. 9).
+- Lines (CE), exact: Virāṭa: "…be a bowman, in armour, with arrows; mount a chariot and drive; be equal to my sons, or to me…. Men like this do not in any way have the form of a klība, so my mind tells me" (4.10.6–7). Arjuna: "I sing, I dance, I play instruments…. God among men, give me yourself to Uttarā; I will be the princess's dancer" (4.10.8); "What use is it to tell how I came by this form? It would only increase sorrow greatly. Know me as Bṛhannaḍā: without father or mother, a son or a daughter" (4.10.9). Virāṭa: "I grant you this, Bṛhannaḍā; make my daughter dance…. But I do not think this work is equal to you; you deserve the earth with the ocean for its rim" (4.10.10).
+- Film: B26.6. Ganguli: Section XI.
 
 **VI-03-02 · Granthika** · `MAIN` (short) · CE 4.11
 - Nakula studies Virāṭa's horses (4.11.1–3). Lines (CE): Nakula: "Yudhiṣṭhira put me over his horses (4.11.6–7). No horse of mine is timid; people, and Yudhiṣṭhira himself, called me Granthika" (4.11.8).
 - Lines (CE): Virāṭa: "Seeing you is as pleasing to me as seeing Yudhiṣṭhira. How does that blameless Pāṇḍava live in the forest without his servants?" (4.11.11).
 - Film: dramatic irony.
+- Lines (CE), exact: Nakula: "The eldest of the five sons of Pāṇḍu, King Yudhiṣṭhira, once set me over his horses" (4.11.6). Virāṭa: "To see you is to me like seeing Yudhiṣṭhira himself. How does that blameless Pāṇḍava live in the forest without his servants, how does he find joy?" (4.11.11). Narration (CE): "So the Pāṇḍavas lived among the Matsyas…, and went on, carefully, in their life unknown: lords of the ocean-rimmed earth, and very sad" (4.11.13).
+- Film: B26.7. Ganguli: Section XII.
 
 **VI-03-03 · How they lived** · `MAIN` (short) · CE 4.12.1–11
 - Kaṅka makes the courtiers play the dice as he wills, "like birds tied on a string" (4.12.4); he wins money from Virāṭa without Virāṭa knowing and shares it with his brothers (4.12.5).

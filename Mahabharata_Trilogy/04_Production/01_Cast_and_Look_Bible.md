@@ -219,7 +219,7 @@
 | ARJ_F | CH_ARJUNA | Come back from Indra's world | ~45 | P2 | full | P2C04 | groomed beard, matted locks (3.162.10) bound high under a gold diadem, the kirīṭa (3.161.19), a garland of gold (3.171.4), new bright ornaments (3.161.19), white-and-gold heavenly garments (3.171.6) [cut and colour: DESIGN] |
 | ARJ_Y | CH_ARJUNA | Armed by Indra | ~45 | P2 | full | P2C04 | groomed beard, matted locks under the gold diadem (3.165.13); Indra's armour, uncuttable, bright, close as skin (3.165.14; 3.172.5) [DESIGN: fine gold scales], ornaments that match his own beauty (3.165.13), Gāṇḍīva with its new string, two great quivers, a white conch at the hip (3.165.22) |
 | ARJ_Z | CH_ARJUNA | Armed in the forest | 50–51 | P2 | full | P2C04–P2C05 | beard, matted locks tied up; bark cloth and deerskin, and over them uncuttable armour worked with bright river-gold [CE 3.233.2] [DESIGN: dark scales with a gold-wire edge, forest dust on it]; a leather arm-guard, two great quivers, Gāṇḍīva |
-| ARJ_G | CH_ARJUNA | Bṛhannaḍā | 51–52 | P2 | full | P2C05–P2C06 | in a woman's guise: long hair in a braid, large earrings, many conch-shell and gold bangles, two red garments of a woman (4.2.21–22; 4.10.1–2; 4.36.27), kohl-lined eyes [clean-shaven and the kohl are DESIGN] |
+| ARJ_G | CH_ARJUNA | Bṛhannaḍā | 51–52 | P2 | full | P2C05–P2C06 | in a woman's guise: very long hair, one braid in it and the rest spread loose over the shoulders, large earrings, long conch bangles set with gold, two red garments of a woman (4.2.21–22; 4.10.1–2, 5; 4.36.27), kohl-lined eyes [clean-shaven and the kohl are DESIGN] |
 | ARJ_H | CH_ARJUNA | Kirīṭī (war) | ~53 | P2,P3 | full | P2C08, P3C01–P3C08 | short beard with first grey at the temples, white cloth tied over the hair under the gold diadem, bronze-scaled armour over quilted cotton, two great quivers, Gāṇḍīva; Devadatta conch |
 | ARJ_I | CH_ARJUNA | Rāja (Upaplavya / Hastinapura) | 52–70 | P2,P3 | full | P2C06–P2C07, P3C09–P3C10 | trimmed beard with grey at the temples, gold diadem, white wild-silk garments with a gold border, gold armlets |
 | ARJ_J | CH_ARJUNA | Vṛddha | ~89 | P3 | full | P3C10 | white beard and hair, lean, slightly stooped, bark-cloth garments |
@@ -282,7 +282,7 @@
 | BHM_U | CH_BHIMA | The climb to Kubera's peak | ~46 | P2 | full | P2C03 | wild beard and long matted hair with a garland of gold wound round it [CE 3.158.38]; black deerskin and bark, no other ornament; a sword girt at the waist, a gold-backed bow, quivers [CE 3.157.28], and the great gold-dotted mace of Maya [CE 3.157.31] |
 | BHM_V | CH_BHIMA | On the peak, wounded | ~46 | P2 | full | P2C03 | exactly as BHM_U: the garland of gold on matted hair, deerskin and bark, sword, gold-backed bow, quivers, the great mace; and the right upper arm pierced by a spear [CE 3.157.62], a line of dried blood to the wrist |
 | BHM_Z | CH_BHIMA | Armed in the forest | 51–52 | P2 | full | P2C04–P2C05 | wild beard and long matted hair; bark and black deerskin, and over them a huge uncuttable armour worked with bright river-gold [CE 3.233.2] [DESIGN: dark scales with a gold-wire edge, forest dust on it]; a quiver, a great bow |
-| BHM_F | CH_BHIMA | Ballava (cook) | 52–53 | P2 | full | P2C05–P2C06 | palace cook: very dark clothes, soot on the forearms, hair tied in a rag, a ladle and a spatula in hand and a bare black sword without a scratch (4.7.1–2) |
+| BHM_F | CH_BHIMA | Ballava (cook) | 52–53 | P2 | full | P2C05–P2C06 | palace cook: very dark clothes, soot on the forearms, hair tied in a rag, a churning-stick and a ladle in hand and a bare black sword without a scratch (4.7.1–2) |
 | BHM_G | CH_BHIMA | Rāja | 53–71 | P2,P3 | full | P2C06–P2C07, P3C09–P3C10 | beard, red-and-gold silk, gold armlets |
 | BHM_H | CH_BHIMA | War | ~54 | P2,P3 | full | P2C08, P3C01–P3C02, P3C04–P3C08 | beard, bronze-scaled armour on a colossal frame, iron mace, lion banner |
 | BHM_I | CH_BHIMA | Mahāprasthāna | ~90 | P3 | full | P3C10 | still huge but slowed, white beard, bark garments |
@@ -539,10 +539,10 @@
 | VRT_A | CH_VIRATA | Rājā | 70–71 | P2 | full | P2C05–P2C07 | Matsya royal silk, gold ornaments |
 | VRT_B | CH_VIRATA | War | ~72 | P3 | single | P3C04–P3C05 | armour |
 | SDS_A | CH_SUDESHNA | — | 45–46 | P2 | full | P2C05–P2C07 | Matsya royal silk |
-| KCK_A | CH_KICHAKA | — | ~41 | P2 | full | P2C05–P2C06 | perfumed silks, garlands, gold |
+| KCK_A | CH_KICHAKA | — | ~41 | P2 | full | P2C06 | perfumed silks, garlands, gold |
 | UTR_A | CH_UTTARA | The young prince | ~17 | P2 | full | P2C06 | young prince's silks |
 | UTR_B | CH_UTTARA | Kurukṣetra | ~18 | P3 | single | P3C02 | bronze-scaled armour over a young prince's silks, a spear |
-| UTA_A | CH_UTTARAA | Rājakumārī | 14–15 | P2 | full | P2C06–P2C07 | golden-fair princess, Matsya silk, dolls |
+| UTA_A | CH_UTTARAA | Rājakumārī | 14–15 | P2 | full | P2C05–P2C07 | golden-fair princess, Matsya silk, dolls |
 | UTA_B | CH_UTTARAA | Vidhavā-mātā | ~16 | P3 | full | P3C04, P3C08, P3C09 | white mourning cotton, pregnant |
 | SSM_A | CH_SUSHARMAN | — | 50–51 | P2,P3 | single | P2C06, P3C03 | Trigarta armour |
 | SYK_A | CH_SATYAKI | — | 35–52 | P2,P3 | full | P2C03, P2C07–P2C08, P3C02, P3C04, P3C07–P3C09 | Vṛṣṇi armour |

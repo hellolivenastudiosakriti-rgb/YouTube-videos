@@ -72,11 +72,11 @@ If the war ever makes someone remember "the hall", this is the hall. The empty s
 
 ### 2.5 Virāṭa's court (Part 2)
 
-Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-eye and gold by the king's couch [DESIGN]. The royal seats in the west. Kaṅka sits at the king's left hand. The doorway is where Kīcaka's kick happens (4.15) and where the Pāṇḍavas come in on the third day and sit down on the royal seats (4.65). Same doorway, same seats: that is the answer to the kick.
+Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-eye and gold by the king's couch [DESIGN]. The royal seats in the west. Kaṅka sits at the king's left hand. The doorway is where Kīcaka's kick happens (4.15) and where the Pāṇḍavas come in on the third day and sit down on the royal seats (4.65). Same doorway, same seats: that is the answer to the kick. The great door is in the east, opposite the king, so whoever comes in the morning comes with the sun behind him (`P2C05S42-02`). North of the hall the cattle yard, south of it the stable yard, both reached by the rampart walk on which Bṛhannaḍā first appears (4.10.1). [DESIGN, locked 24 Dec]
 
 ---
 
-## 3. Every place of Films 1A and 1B up to B25
+## 3. Every place of Films 1A and 1B up to B26
 
 | PLACE | STATE | WINDOW (CE) | HOW IT LOOKS NOW | NEVER CHANGES |
 |---|---|---|---|---|
@@ -230,13 +230,16 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 | LOC_ROADSIDE_CAMP | one evening, one night, one sunrise | 3.236.7 – 3.240.47 | dusk with the gold couch; torches; then only grass and dark; sunrise with flags | the same patch of darbha grass, with the mark of a man in it at dawn |
 | LOC_UNDERWORLD | Rasātala, that night | 3.239.18 – 3.240.27 | one red fire, eyes at the edge of the light | the way down goes through grass, roots and rock [DESIGN]; nobody ever comes here again |
 | LOC_VAISHNAVA_YAJNA | Duryodhana's sacrifice | 3.241.29 – 3.243.1 | black earth, one furrow of a golden plough | smaller than the ground of the Rājasūya (3.243.3), and nobody says so in front of him |
-| LOC_SHAMI_CREMATION | the hiding | 4.5 | dusk; bundles tied; a corpse on a branch | the hill, the great śamī, the path below |
+| LOC_MATSYA_BORDER | the river road and the first fields | 4.5.1 – 4.5.8 | days on the wild southern bank; then ploughed land, low sun | seen once; her father's country is across the water (4.5.3) |
+| LOC_VIRATA_COURT | the six come | 4.6.1 – 4.11.13 | painted timber, golden bulls, a warm noisy court; morning sun through the east door; cattle yard and stable yard in gold dust | plan §2.5; the brass water-bowl near the door [DESIGN] |
+| LOC_VIRATA_PALACE | the queen's house; the girls' house; six rooms | 4.8.1 – 4.11.13 | terrace over the street; the queen's court with trees (4.8.22); a lamp-lit dance room; six small rooms round one dark yard [DESIGN] | the trees; the painted door that closes behind her |
+| LOC_SHAMI_CREMATION | the hiding | 4.5 | late light [DESIGN: the CE gives no time], the same evening in `P2C01S01`–`S03` and `P2C05S41`; one long bundle high up, one wrapped body tied to the trunk | the hill, the great śamī, the path below |
 | LOC_SHAMI_CREMATION | the taking down | 4.38 – 4.41 | ten months later, the ropes grey, the corpse a bundle of bones [DESIGN] | the same branch |
 
 ## 4. Places waiting for their scenes
 
 These places have a design in the Location Bible. Their state row is written when their scene is written from the CE.
 
-- **Virāṭa's year:** `LOC_VIRATA_COURT` (plan in §2.5), `LOC_VIRATA_PALACE`, `LOC_VIRATA_PLAINS`.
+- **Virāṭa's year:** `LOC_VIRATA_PLAINS`.
 - **Before the war:** `LOC_UPAPLAVYA`, `LOC_DVARAKA_CHAMBER`, `LOC_SHALYA_ROAD`, `LOC_HIRANVATI_CAMP`, `LOC_KAURAVA_CAMP`.
 - **The war and after:** `LOC_KURU_ARROWBED`, `LOC_BANYAN_NIGHT`, `LOC_PANDAVA_CAMP_NIGHT`, `LOC_DVAIPAYANA_LAKE`, `LOC_SAMANTAPANCHAKA` (already seen empty in B11), `LOC_OGHAVATI`, `LOC_GANGA_VYASA`, `LOC_STRI_FIELD`, `LOC_GANGA_TIRTHA`, `LOC_FOREST_HERMITAGE`, `LOC_KRISHNA_FOREST`, `LOC_WEST_ROAD`, `LOC_SEA_SHORE`, `LOC_HIMALAYA_SNOW`, `LOC_SVARGA`, `LOC_NARAKA_ROAD`.

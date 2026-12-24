@@ -722,14 +722,24 @@ How to read a note:
   - each bow is unstrung with its line; Gāṇḍīva, "with which he conquered gods, men and snakes on a single chariot" (4.5.16–17);
   - Nakula climbs; the corpse; "our mother, 180 years old" (4.5.28).
   - The five secret names: Jaya, Jayanta, Vijaya, Jayatsena, Jayadbala (4.5.30). The CE does not say which is whose.
-- **Kaṅka in the hall:** golden beryl dice in his cloth, "like fire covered by ash" (4.6.1–3). Virāṭa: "He is no brāhmaṇa… he shines like Indra" (4.6.4–6). Yudhiṣṭhira: "I was formerly Yudhiṣṭhira's friend" (4.6.10). Virāṭa: "Kaṅka is lord in this land as I am" (4.6.13).
+- **Kaṅka in the hall:** golden, beryl-like dice wrapped in cloth, "like fire covered by ash" (4.6.1–3). Virāṭa: "He is no brāhmaṇa… he shines like Indra" (4.6.4–6). Yudhiṣṭhira: "I was formerly Yudhiṣṭhira's friend" (4.6.10). Virāṭa: "Kaṅka is lord in this land as I am" (4.6.13).
 - **HOOK@118:**
-  - Ballava, in black, with a ladle, a spoon and an unsheathed black-hilted sword (4.7.1–2): "I know the curries King Yudhiṣṭhira himself used to taste" (4.7.7);
+  - Ballava, in black, with a ladle, a spoon and a black sword, unsheathed, without a scratch (4.7.1–2): "I know the curries King Yudhiṣṭhira himself used to taste" (4.7.7);
   - the sairandhrī: one very dirty black garment, hair hidden on her right (4.8.1–2). Sudeṣṇā: "Even the trees in my house seem to bow to you… as the female crab conceives her own death" (4.8.21–26). Draupadī: "My husbands are five young gandharvas" (4.8.27–28);
   - Sahadeva as Ariṣṭanemi, in cowherd's dress (4.9).
 - **HOOK@119:** Bṛhannaḍā arrives; the ground shakes as he walks (4.10.1–2). Virāṭa: "Such men are never eunuchs, I feel" (4.10.7). Arjuna: "Know me as Bṛhannaḍā, a son or daughter without father or mother" (4.10.9). He teaches Uttarā and her friends (4.10.12).
 - **Cut:** Virāṭa to Granthika: "How does that blameless Pāṇḍava live in the forest without his servants?" (4.11.11).
 - **Not CE:** the Durgā hymn on the way in (App. 4A–4G); "Valala, a śūdra" (*0188).
+- **Notes from the screenplay (24 Dec):**
+  - Seven scenes, 6:00, 26 spoken lines, 51 pādas checked. Speech 63%.
+  - **The king guesses right every time:** a lord of the earth (4.6.5), "you deserve the ocean-rimmed earth" (4.7.9 = 4.10.10, the same half-line), the look of its lord (4.9.6), "like a king" (4.11.10). The narrator answers him with the same word: *samudranemīpatayo ’tiduḥkhitāḥ* (4.11.13). So the sequence ends there, not on 4.11.11.
+  - They tell the truth: "one who has lost everything he had" (4.6.7). The twins give the same half-verse as a reference (4.9.8, 4.11.6).
+  - The śamī repeats the frames of the cold open, now with faces; the same Hindi; new are Bhīma's bow (4.5.20–21) and the five names (4.5.30).
+  - The CE order at the king's door: Kaṅka, Ballava, the sairandhrī, Tantipāla, Bṛhannaḍā, Granthika.
+  - Planted: the crab (4.8.26) and "that very night" (4.8.30) for B29; the names for B30; the tree for B37; the king's question (4.11.11) for B42.
+  - Kīcaka is not in B26: he sees her ten months later (4.13.1–3).
+  - Production: `P2C05` S40–S46 (6:00) replace the old S40–S41 (3:30). `P2C05` ≈90:00 – 121:00. Part 2 is 206:45.
+- **Screenplay:** `../03_Screenplays/1B/B26_Virata_ki_Sabha.md` (v1, 24 Dec).
 
 **B27 · How they lived; Jīmūta (2:01–2:04)**
 - **See:** Kaṅka makes the courtiers play "like birds tied on a string" (4.12.4) and shares the winnings. Bhīma sells him the meats; Arjuna sells the worn clothes (4.12.5–9).

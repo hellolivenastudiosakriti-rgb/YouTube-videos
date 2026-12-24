@@ -98,13 +98,13 @@
 | 2 | 13:58 | P2C04S30 EXT. THE HUTS — "THE GANDHARVAS HAVE DONE OUR WORK" | Bhīma sahi keh rahe hain. Isiliye jawaab mushkil hai. | P2C04S31 EXT. THE ALTAR — ONE EQUAL TO THREE |
 | 3 | 20:39 | P2C04S45 EXT. KĀMYAKA — LIGHTNING IN A DARK CLOUD | Sabke haath jud jaate hain. Ek ke haath sabse pehle khulte hain. | P2C04S46 EXT. KĀMYAKA — "WHO ARE YOU?" |
 
-## P2C05 · कवच और यक्ष (28:30) — 3 breaks
+## P2C05 · कवच और यक्ष (31:00) — 3 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 6:50 | P2C05S13 EXT. THE GAṄGĀ — MORNING: "SO IT IS" | Woh apna sapna usi ko suna raha hai jo sapne mein aaya tha. | P2C05S14 INT./EXT. KUNTIBHOJA'S PALACE — A YEAR, THEN DAWN: THE GIRL WHO CALLED THE SUN |
-| 2 | 13:58 | P2C05S27 EXT. THE BANYAN → THE LAKE: "FIRST LET ME DRINK" | Bhīma ka hisaab seedha hai: pehle paani, phir yuddh. | P2C05S28 EXT. THE LAKE — LATE AFTERNOON: "YOU WILL BE THE FIFTH" → INTERVAL |
-| 3 | 21:44 | P2C05S35 EXT. A CLEARING IN DVAITAVANA — DAWN: THE THIRTEENTH YEAR | Das desh, aur dason dushman ke chaaron or. Chhipna hai, magar paas mein. | P2C05S36 EXT. THE CLEARING — DAWN: KAṄKA AND BALLAVA |
+| 1 | 7:56 | P2C05S15 EXT. THE EASTERN COURT — DAWN: ADITI'S EARRINGS | Kuṇḍal: Sūrya ki maa ke. Kavach: Sūrya ka apna. Jo kal katega, woh pita ka hai. | P2C05S16 EXT. THE AŚVA RIVER — MIDNIGHT: "I SHALL KNOW YOU BY THIS ARMOUR" |
+| 2 | 15:50 | P2C05S29 EXT. THE LAKE — LATE AFTERNOON: "THIS WAS NOT DONE BY A BIRD" | Chaar bhai yahi sun kar pee gaye the. Paanchva haath khol deta hai. | P2C05S30 EXT. THE LAKE — SUNSET: WHAT MAKES THE SUN SET |
+| 3 | 23:42 | P2C05S37 EXT. THE CLEARING — SUNRISE: THE TWO SCARS | Jise poora sansaar kalaai ke nishaan se pehchaanta hai, use woh nishaan chhupaane hain. | P2C05S38 EXT. THE CLEARING — SUNRISE: THE SAIRANDHRĪ |
 
 ## P2C06 · कीचक और बृहन्नला (30:45) — 3 breaks
 

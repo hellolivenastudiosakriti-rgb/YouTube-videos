@@ -1,6 +1,6 @@
-# P2C05 · कवच और यक्ष — भाग २, अध्याय ५ (≈90:00 – 118:30)
+# P2C05 · कवच और यक्ष — भाग २, अध्याय ५ (≈90:00 – 121:00)
 **Logline:** Ek boodha ṛṣi toote hue raja ko do kahaniyan sunaata hai: Rāma, jinki patni utha li gayi thi, aur Sāvitrī, jo pati ko mrityu se wapas laayi. Phir Sūrya apne bete ko sapne mein chetaata hai — par Karṇa mrityu se zyada asatya se darta hai; woh Indra ko pehchaan kar, badle mein ek shakti lekar, muskurate hue apna janm ka kavach kaat deta hai. Van ke ant mein ek bahut sundar jheel chaar bhaiyon ki jaan le leti hai — aur paanchva ek-ek prashn ka uttar deta hai, us bhai ka jeevan maangta hai jise usne sabse pehle daanv par lagaya tha, aur paata hai ki poochhne wala uska pita hai.
-**Chapter hook (end):** Virāṭa ke mahal mein — Kīcaka ki nazar Sairandhrī par padti hai.
+**Chapter hook (end):** Chhah diye, ek hi mahal. "समुद्र से घिरी पृथ्वी के स्वामी, बहुत दुखी" (4.11.13). Agla: B27 (Jīmūta), phir B28 (Kīcaka).
 > **CE correction (v1 screenplay):** "kim āścaryam? ahany ahani bhūtāni…" aur "mahājano yena gataḥ sa panthāḥ" **CE mein nahi hain** — yeh Āraṇyaka Appendix I No. 32 (03_032_0059–0068) hai. Yahan sirf CE 3.297 ke prashn.
 
 ---
@@ -1024,51 +1024,199 @@
 
 ---
 
-## P2C05S40 · EXT. CREMATION GROUND OUTSIDE MATSYA — DUSK — THE ŚAMĪ TREE · ⏱ 1:30
-- **LOC:** LOC_SHAMI_CREMATION (dusk)
-- **CAST:** YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D, CR_JACKAL
-- **CE:** 4.5
+## P2C05S40 · EXT. THE RIVER ROAD; THE FIRST FIELDS — AFTERNOON: "CARRY HER" · ⏱ 0:50
+- **LOC:** LOC_MATSYA_BORDER (days on the river bank; then the first fields, sun going down)
+- **CAST:** YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D, X_CITIZEN
+- **CE:** 4.5.1–8 (swords, bows, quivers, lizard-skin guards 4.5.1; the southern bank of the Kālindī, on foot 4.5.1–2; mountain and forest fastnesses, hunting 4.5.2–3; south of the Pāñcālas 4.5.3; "hunters" 4.5.4; "one more night; my weariness is great" 4.5.5–6; "lift the Pāñcālī and carry her" 4.5.7; like a king of elephants 4.5.8. NOT CE: Nakula and Sahadeva asked first *0143; on his shoulder *0146)
+- **HOOK:** Ek kandhe par Gāṇḍīva, baahon mein Draupadī. Shaam tak dono neeche rakhne honge.
 - **MUSIC:** MUS_P2C05_H
+- **AMB:** SFX_AMB_FOREST_DAY
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 6 | T2V | YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D | from very high: a wide river, bright as metal; six small figures in single file on its southern bank | (4.5.1–2) | — | water; MUS_P2C05_H, low |
+| 02 | 5 | ING | BHM_E, NAK_E, SAH_E, ARJ_E | night in a cleft of rock; no fire, bows across knees; swords at the waist, lizard-skin on the fingers | (4.5.1–3) | — | an owl |
+| 03 | 4 | F2V | DRP_D | [BRIDGE] she walks last and looks across the water: on the other side is her father's country | (4.5.3) | — | — |
+| 04 | 6 | ING | YUD_E, DRP_D, X_CITIZEN | the forest ends like a wall; ploughed land, green, brown, yellow; a farmer looks up from his work: hunters | (4.5.4) | — | a far bullock bell |
+| 05 | 5×2 | F2V | DRP_D, YUD_E | she has stopped; she says it as one reports a fact; second half: her feet, dust to the ankle | (4.5.5–6) | L01 | — |
+| 06 | 3 | F2V | YUD_E | [BRIDGE] he looks at her feet, then at the sun | — | — | — |
+| 07 | 7 | F2V | YUD_E, ARJ_E | gently, and leaving no room | (4.5.7) | L02 | — |
+| 08 | 5 | ING | ARJ_E, DRP_D | he lifts her at once, as a king of elephants lifts a branch, and is already walking fast | (4.5.8) | — | MUS_P2C05_H opens, warm for the only time |
+| 09 | 4 | F2V | ARJ_E, DRP_D | [BRIDGE] her head comes to rest beside the great bow; her eyes close; behind them, far off, the roofs of a city | (4.5.8) | — | his breath, even |
+
+**DIALOGUE**
+- L01 · DRP_D · VOX_12 · [a fact, not a complaint] देखिए, पगडंडियाँ दिखती हैं, और तरह-तरह के खेत। साफ़ है, विराट की राजधानी अभी दूर होगी। एक रात और यहीं रहें; मेरी थकान बहुत है। {CE 4.5.5cd–6}
+- L02 · YUD_E · VOX_05 · [gently; it is not a question] धनंजय, पांचाली को उठाकर ले चलो। इस वन से हम छूट चुके; राजधानी में ही रहेंगे। {CE 4.5.7}
+
+---
+
+## P2C05S41 · EXT. THE ŚAMĪ BY THE CREMATION GROUND — LATE LIGHT: WITH FACES · ⏱ 1:10
+- **LOC:** LOC_SHAMI_CREMATION (late light; the same frames as `P2C01S01–S03`)
+- **CAST:** YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D, X_CITIZEN
+- **CE:** 4.5.9–31 ("if even one is recognised, twelve years" 4.5.11; the śamī 4.5.12–14; Gāṇḍīva 4.5.16–17; the four other bows 4.5.18–23; swords, quivers, arrows 4.5.24; Nakula climbs 4.5.25–26; the body 4.5.27; "our mother" 4.5.28–29; five secret names 4.5.30; into the city 4.5.31. NOT CE: Gāṇḍīva known to all *0148; a figure of hide and bones *0153; Sahadeva climbs *0159, *0175; worship of the śamī App. I No. 2; the hymn to Durgā App. I No. 4; Dharma changes their bodies App. I No. 5)
+- **HOOK:** Wahi scene jisse film khuli thi. Tab chehre nahi dikhe the. Ab dekhiye.
+- **MUSIC:** MUS_P2C05_H (one bowstring note for each bow; then none)
 - **AMB:** SFX_AMB_CREMATION
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8×2 | ING | ARJ_E, NAK_E, BHM_E | MS — they wrap Gāṇḍīva and their weapons in hide | — | — | leather |
-| 02 | 8 | ING | NAK_E | low angle — he climbs the huge śamī tree beside the burning-ground and ties the bundle high | — | — | rope |
-| 03 | 8 | ING | NAK_E, YUD_E | MS — a corpse hung from a branch so no one comes near | — | L01 | — |
-| 04 | 6 | T2V | CR_JACKAL | a jackal watches | — | — | SFX_JACKAL |
+| 01 | 5 | ING | YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E | the frame of `P2C01S01-02`, dusty feet and tied swords; this time it does not cut: it tilts up, to five faces | (4.5.1, 9) | — | SFX_AMB_CREMATION; wind |
+| 02 | 8 | F2V | YUD_E, ARJ_E | the frame of `P2C01S01-03` from the other side: we see him say it | (4.5.9–11) | L01 | — |
+| 03 | 4 | ING | ARJ_E, YUD_E | crane up from Arjuna's pointing hand: the hilltop, the great dense śamī, the burning-ground beside it | (4.5.12–15) | — | SFX_JACKAL (far) |
+| 04 | 5×2 | F2V | ARJ_E | he sits with the huge bow over his knee; the string goes slack; we look at his face, not at the bow | (4.5.16–17) | L02 | one bowstring note, falling |
+| 05 | 2 | INS | ARJ_E | [BRIDGE] his hand stays on the grip; it has to be told | — | — | — |
+| 06 | 5 | ING | YUD_E, NAK_E, SAH_E | three men, three bows, three strings: Kurukṣetra, the west, the south | (4.5.18, 22–23) | — | three notes |
+| 07 | 5×2 | F2V | BHM_E | Bhīma's bow, thick as a branch; he pulls the noose off with two fingers; second half: he lays it down as one lays down a sleeping child [DESIGN] | (4.5.19–21) | L03 | the lowest note, like far thunder; then no music |
+| 08 | 4 | ING | NAK_E | from below: Nakula climbs into the fearsome branches | (4.5.25) | — | bark, breath |
+| 09 | 4 | ING | NAK_E | high in the tree, where the rain will not reach, the long bundle is tied fast with strong ropes | (4.5.24–26) | — | rope |
+| 10 | 3 | ING | BHM_E, NAK_E | from behind, wide: a wrapped body is tied to the trunk; no face, never close | (4.5.27) | — | flies |
+| 11 | 4 | F2V | YUD_E, X_CITIZEN | cowherds on the path cover their noses; he tells them, evenly | (4.5.28–29) | L04 | — |
+| 12 | 3 | F2V | YUD_E | [BRIDGE] they have gone; the son of Dharma looks at the ground | — | — | wind |
+| 13 | 4 | ING | YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E | five heads close together, from above; the lens goes round and stops on nobody | (4.5.30) | L05 | — |
+| 14 | 4 | ING | YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D | very wide: the tree, black against the light; six people go down the hill toward the city by six different ways [BRIDGE: different ways] | (4.5.31) | — | SFX_JACKAL; silence |
 
 **DIALOGUE**
-- L01 · YUD_E · VOX_05 · [low] यहाँ कोई नहीं आएगा। लोग कहेंगे — एक सौ अस्सी वर्ष की बुढ़िया माँ का शव है, कुल की रीति से बाँधा गया। {CE 4.5.28}
+- L01 · YUD_E · VOX_05 · [low; now we see him say it] और एक के भी पहचाने जाने पर फिर बारह वर्ष वन में जाना होगा; हमने ऐसी ही प्रतिज्ञा की है। {CE 4.5.11}
+- L02 · VAI_A (V.O.) · VOX_00 · [slow, each word a weight] जिससे एक ही रथ पर देवों, मनुष्यों और नागों को… जीता था,… उस अभय देने वाले गांडीव की डोरी पार्थ ने उतार दी। {CE 4.5.16ab, 17cd}
+- L03 · VAI_A (V.O.) · VOX_00 · [with awe; the last words quietly] जिसकी टंकार सुनकर रण में शत्रु भाग जाते थे, जैसे फटते पर्वत का, जैसे वज्र का धमाका हो,… उस धनुष का डोरी-पाश भीमसेन ने उतार दिया। {CE 4.5.20–21}
+- L04 · YUD_E · VOX_05 · [flat, to strangers] यह हमारी माँ है, एक सौ अस्सी वर्ष की।… {CE 4.5.28ab}
+- L05 · YUD_E · VOX_05 · [almost without voice, one name at a time] जय। जयंत। विजय। जयत्सेन। जयद्बल। {CE 4.5.30ab}
 
 ---
 
-## P2C05S41 · INT. VIRĀṬA'S COURT — DAYS — THE DISGUISES (MONTAGE) · ⏱ 2:00
-- **LOC:** LOC_VIRATA_COURT (day), LOC_VIRATA_PALACE (day)
-- **CAST:** YUD_F, BHM_F, ARJ_G, NAK_F, SAH_F, DRP_E, VRT_A, SDS_A, KCK_A
-- **CE:** 4.1–4.13 (Kaṅka's dice 4.6.1; Bṛhannaḍā 4.2.21–24; Sairandhrī 4.8; NOT CE: hymn to Durgā App. I.4, Urvaśī's curse App. I.6)
-- **HOOK:** (chapter end) Rani ka bhai — Kīcaka — Sairandhrī ko dekhta hai.
-- **MUSIC:** MUS_P2C05_I
+## P2C05S42 · INT. VIRĀṬA'S HALL — MORNING: KAṄKA · ⏱ 0:50
+- **LOC:** LOC_VIRATA_COURT (day; morning light through the great door)
+- **CAST:** VRT_A, YUD_F, X_MATSYA_COURT
+- **CE:** 4.6.1–16 (golden, beryl-like dice wrapped in cloth under his arm 4.6.1; sun behind clouds, fire under ash 4.6.2–3; "a lord of the earth, my mind tells me; no slave, no chariot, no earrings" 4.6.5; "one who has lost everything he had" 4.6.7; "I was Yudhiṣṭhira's friend…; Kaṅka" 4.6.10; the boon 4.6.11–12; "as I am lord, so is Kaṅka" 4.6.13; nobody knew 4.6.16. NOT CE: a longer entrance *0180)
+- **HOOK:** Raja pehli nazar mein sach pakad lete hain. Aur phir use jaane dete hain.
+- **MUSIC:** MUS_P2C05_M
+- **AMB:** SFX_AMB_COURT
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | F2V | YUD_F, VRT_A | MS — a brahmin dice-companion with golden dice like beryl wrapped in cloth under his arm | Kaṅka | L01 | SFX_DICE_RATTLE |
-| 02 | 8 | F2V | BHM_F | MS — a giant cook with a ladle | Ballava | — | SFX_AMB_KITCHEN |
-| 03 | 8 | F2V | ARJ_G, VRT_A | MS — braids, earrings, bangles hiding the bowstring scars | Bṛhannaḍā | L02 | bangles |
-| 04 | 8 | F2V | NAK_F, SAH_F | MS — a horse-master; a cowherd | Granthika, Tantipāla | — | horses, cattle |
-| 05 | 8 | F2V | DRP_E, SDS_A | MS — a maid in coarse ochre cotton before the queen | Sairandhrī | L03 | — |
-| 06 | 8 | F2V | KCK_A | slow push-in to CU — huge, perfumed, heavy-jawed — his eyes find Sairandhrī | Kīcaka | — | MUS sting |
+| 01 | 4 | ING | VRT_A, X_MATSYA_COURT | painted timber, golden bulls, a warm, noisy, rustic court; an old king, laughing at something [DESIGN] | (4.6.1) | — | SFX_AMB_COURT; MUS_P2C05_M |
+| 02 | 4 | ING | YUD_F, VRT_A | the great door, white with sun; a man in white cotton stands in it, a small cloth bundle under his arm; the noise goes down by itself | (4.6.1–4) | — | the murmur sinks |
+| 03 | 6×2 | F2V | VRT_A, YUD_F | the old king leans to his ministers and does not lower his voice; second half: what he sees: no slave, no chariot, no earrings | (4.6.4–6) | L01 | the tune stumbles on one note |
+| 04 | 6 | F2V | YUD_F | he bows; he chooses words that are true | (4.6.7) | L02 | — |
+| 05 | 5×2 | F2V | YUD_F, VRT_A | the king has asked: which land, what line, what name, what art; second half: the king's face lights up at the word dice | (4.6.8–10) | L03 | SFX_DICE_RATTLE, once, inside cloth |
+| 06 | 4 | INS | YUD_F | [BRIDGE] while he asks his one boon, two fingers pull the knot of the bundle tight | (4.6.11–12) | — | a knot |
+| 07 | 7 | F2V | VRT_A, X_MATSYA_COURT | the king is on his feet, to the whole hall | (4.6.13) | L04 | the court shouts approval |
+| 08 | 3 | F2V | YUD_F, VRT_A | [BRIDGE] offered a great seat, he sits down low, at the king's left hand, near the floor | (4.6.14–16) | — | — |
 
 **DIALOGUE**
-- L01 · YUD_F · VOX_05 · [mild] मैं कंक नाम का ब्राह्मण हूँ, राजन् — पासों का जानकार। आपका सभासद बनना चाहता हूँ। {CE 4.6}
-- L02 · ARJ_G · VOX_07 · [softened voice] मैं बृहन्नला हूँ, महाराज। राजकुमारी उत्तरा को नृत्य, गीत और वाद्य सिखाऊँगी। {CE 4.2.21–24; 4.10}
-- L03 · DRP_E · VOX_12 · [quiet] मैं सैरंध्री हूँ, देवी — न देवी, न गंधर्वी, न असुरी, न राक्षसी। केवल सेवा करूँगी। मेरे पति पाँच युवा गंधर्व हैं — वे गुप्त रूप से मेरी रक्षा करते हैं। {CE 4.8.15–27}
+- L01 · VRT_A · VOX_62 · [frankly amazed, not lowering his voice] यह द्विज नहीं होगा; नरों में उत्तम, पृथ्वी का स्वामी है, मेरा मन कहता है। न दास, न रथ, न कुंडल; फिर भी पास से इंद्र-सा दमकता है। {CE 4.6.5}
+- L02 · YUD_F · VOX_05 · [mild; every word is true] सम्राट जानें: मैं जीविका चाहता हुआ आया द्विज हूँ, जिसका सब कुछ नष्ट हो गया। {CE 4.6.7cd}
+- L03 · YUD_F · VOX_05 · [a clerk's modesty] पहले मैं युधिष्ठिर का सखा था; वैयाघ्रपद्य ब्राह्मण हूँ। पासे फेंकने में कुशल खिलाड़ी हूँ, विराट; कंक नाम से जाना जाता हूँ। {CE 4.6.10}
+- L04 · VRT_A · VOX_62 · [delighted, to the whole hall] आए हुए जनपद के लोग सुन लें: इस देश का जैसा स्वामी मैं, वैसे ही कंक। {CE 4.6.13cd}
 
 ---
+
+## P2C05S43 · INT. VIRĀṬA'S HALL — DAY: BALLAVA · ⏱ 0:26
+- **LOC:** LOC_VIRATA_COURT (day; the sun higher)
+- **CAST:** BHM_F, VRT_A, YUD_F, X_MATSYA_COURT
+- **CE:** 4.7.1–11 (a lion's walk; churning-stick, ladle, a black sword without sheath or scratch; very dark clothes 4.7.1–2; "you look like the thousand-eyed" 4.7.6; "the dishes that King Yudhiṣṭhira himself tasted" 4.7.7; "you deserve the earth with the ocean for its rim" 4.7.9; chief of the kitchen 4.7.10–11. NOT CE: "Valala, a śūdra" *0188, *0191; the king's long wonder *0184–*0186)
+- **HOOK:** Ek rasoiya, kalchhi ke saath. Doosre haath mein nangi kaali talwar.
+- **MUSIC:** MUS_P2C05_M
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 5 | ING | BHM_F, X_MATSYA_COURT | a shadow comes over the floor and goes on coming; courtiers step back without knowing it [BRIDGE]; then the man: black clothes, a churning-stick and a ladle, a bare black sword | (4.7.1–4) | — | slow steps; a ladle against iron |
+| 02 | 8 | F2V | BHM_F, VRT_A | he tries to look like less than he is | (4.7.5–8) | L01 | — |
+| 03 | 3 | F2V | YUD_F | [BRIDGE] Kaṅka looks straight ahead; his throat moves, once | — | — | silence |
+| 04 | 7 | F2V | VRT_A | he means it as a compliment; he has no idea what he has said | (4.7.6, 9) | L02 | the tune stumbles on the same note |
+| 05 | 3 | F2V | BHM_F, YUD_F | [BRIDGE] on his way out to the kitchen: two pairs of eyes meet and part | (4.7.10–11) | — | the ladle, going away |
+
+**DIALOGUE**
+- L01 · BHM_F · VOX_06 · [a big man making himself small] नरेंद्र, मैं रसोइया हूँ, आपका सेवक।… वे सारे व्यंजन जानता हूँ जो पहले राजा युधिष्ठिर ने भी चखे थे। {CE 4.7.7}
+- L02 · VRT_A · VOX_62 · [warm, admiring, quite serious] पर मैं यह काम तुम्हारे योग्य नहीं मानता; तुम तो समुद्र से घिरी पृथ्वी के योग्य हो। {CE 4.7.9cd}
+
+---
+
+## P2C05S44 · EXT./INT. THE QUEEN'S PALACE — DAY: THE SAIRANDHRĪ · ⏱ 1:04
+- **LOC:** LOC_VIRATA_PALACE (the street below, the terrace, the queen's room)
+- **CAST:** DRP_E, SDS_A, X_CITIZEN, X_MAID
+- **CE:** 4.8.1–33 (hair hidden on the right; one large, black, very dirty garment 4.8.1–2; men and women run after her; nobody believes it 4.8.3–5; the Kekaya queen on the terrace 4.8.6–7; "a yakṣī, a goddess, a gandharvī, an apsaras?" 4.8.13; "this I tell you truly" 4.8.15; hair, unguents, garlands; Satyabhāmā, Kṛṣṇā, Mālinī 4.8.16–19; "even these trees seem to bow" 4.8.22; the crab 4.8.26; "five young gandharvas" 4.8.27; no leavings, no washing of feet 4.8.29; "that very night he will enter another body" 4.8.30. NOT CE: seized by the hair *0208; Rambhā, Tilottamā *0204; pestles *0219; the praise of her body App. I No. 6. The queen's catalogue 4.8.10–12 is not spoken and not shown)
+- **HOOK:** "…वह उसी रात दूसरी देह में प्रवेश करेगा।" Yeh dhamki nahi hai.
+- **MUSIC:** — until 08; then THM_DRAUPADI, one phrase, very low
+- **AMB:** SFX_AMB_CITY; inside: SFX_AMB_PALACE_DAY
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | INS | DRP_E | hands gather long dark hair with curling ends, bring it to the right side, and hide it under black cloth | (4.8.1–2) | — | cloth |
+| 02 | 5 | ING | DRP_E, X_CITIZEN | a town street; one black, stained garment walks through all the colours; behind her more and more people; they ask, and shake their heads at the answer | (4.8.3–5) | — | SFX_AMB_CITY |
+| 03 | 3 | F2V | SDS_A, X_MAID | on the terrace the queen stops in the middle of a sentence and looks down | (4.8.6–8) | — | the street, far below |
+| 04 | 7 | F2V | SDS_A, DRP_E | the queen walks once round her; the lens stays on the two faces | (4.8.9–14) | L01 | SFX_AMB_PALACE_DAY |
+| 05 | 7 | F2V | DRP_E | hands folded, back straight | (4.8.15) | L02 | — |
+| 06 | 6 | F2V | DRP_E, SDS_A | she tells what she can do and whom she has served: Satyabhāmā, and Kṛṣṇā, wife of the Pāṇḍavas; [BRIDGE] she speaks of herself and does not blink | (4.8.16–19) | — | a comb is put down |
+| 07 | 6×2 | F2V | SDS_A, DRP_E | half laughing: she points at the trees in the court; second half: the laugh has gone; she says the thing about the crab very quietly | (4.8.20–26) | L03 | wind in leaves |
+| 08 | 7 | F2V | DRP_E | she comforts the queen | (4.8.27–29) | L04 | THM_DRAUPADI, one phrase, low |
+| 09 | 7 | F2V | DRP_E | the same soft voice; it is not a threat, it is what will happen | (4.8.30) | L05 | all other sound goes |
+| 10 | 3 | F2V | SDS_A | [BRIDGE] the queen's smile stays where it was a moment too long; then she nods | (4.8.31–32) | — | — |
+| 11 | 3 | ING | DRP_E, X_MAID | [BRIDGE] from behind: she goes in among coloured maids, and a painted door closes | (4.8.33) | — | a wooden bolt |
+
+**DIALOGUE**
+- L01 · SDS_A · VOX_63 · [astonished] भद्रे, बताओ, तुम कौन हो? दासी तो किसी तरह नहीं। यक्षी हो, या देवी? गंधर्वी, या अप्सरा? {CE 4.8.13}
+- L02 · DRP_E · VOX_12 · [calm, hands folded] न देवी हूँ, न गंधर्वी, न असुरी, न राक्षसी। सैरंध्री हूँ, सेविका; यह आपसे सच कहती हूँ। {CE 4.8.15}
+- L03 · SDS_A · VOX_63 · [half laughing at first; then very quietly] देखो, मेरे घर के ये पेड़ भी तुम्हारी ओर झुकते-से हैं…। जैसे मादा केकड़ा अपनी ही मृत्यु का गर्भ धारण करती है, तुम्हारा यहाँ रहना मैं वैसा ही मानती हूँ। {CE 4.8.22a–c, 26}
+- L04 · DRP_E · VOX_12 · [comforting her] भामिनी, न विराट मुझे पा सकते हैं, न कोई और। मेरे पाँच युवा गंधर्व पति हैं। {CE 4.8.27}
+- L05 · DRP_E · VOX_12 · [the same soft voice, as one says what the weather will be] जो पुरुष मुझे, साधारण स्त्रियों की तरह, लालसा से चाहेगा, वह उसी रात दूसरी देह में प्रवेश करेगा। {CE 4.8.30}
+
+---
+
+## P2C05S45 · EXT./INT. VIRĀṬA'S YARD AND HALL — DAY: TANTIPĀLA; BṚHANNAḌĀ · ⏱ 1:06
+- **LOC:** LOC_VIRATA_COURT (the cattle yard, then the hall); LOC_VIRATA_PALACE (the girls' house, lamps)
+- **CAST:** SAH_F, VRT_A, ARJ_G, X_MATSYA_COURT, UTA_A, X_MAID, CR_COW
+- **CE:** 4.9.1–4.10.13 (a cowherd's dress and speech 4.9.1; "I do not know where the Pārthas are" 4.9.5; "the look of a lord of the ocean-rimmed earth" 4.9.6; Tantipāla, ten yojanas 4.9.9–10; a hundred thousand 4.9.14; a tall man in women's ornaments, by the rampart, long gold-set conch bangles 4.10.1; hair loose, an elephant's walk that shakes the ground 4.10.2; "be a bowman…; not in any way a klība" 4.10.6–7; "I sing, I dance, I play" 4.10.8; "a son or a daughter" 4.10.9; "you deserve the earth" 4.10.10; the girls' house, Uttarā 4.10.11–13. NOT CE: a test with bows *0234; women examine him *0239; "son of Indra?" App. I No. 9; Sahadeva refuses a ministry App. I No. 8)
+- **HOOK:** Zameen kaanpti hai, aur chudiyan bajti hain.
+- **MUSIC:** MUS_P2C05_M; from 03 MUS_P2C05_N
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | ING | SAH_F, VRT_A, CR_COW | the cattle yard, gold dust; a young cowherd talks to the king in the cowherds' own speech; a cow follows him with her eyes [DESIGN] | (4.9.1–5) | — | cow-bells |
+| 02 | 8 | F2V | VRT_A, SAH_F | this time he is almost annoyed: how can they all look like this? | (4.9.6–14) | L01 | the tune stumbles again |
+| 03 | 5 | ING | ARJ_G, X_MATSYA_COURT | water in a brass bowl trembles in rings [DESIGN]; the hall turns; along the rampart, against the sun, a tall figure walks with an elephant's walk: loose long hair with one braid in it, great earrings, gold-set conch bangles | (4.10.1–4) | — | footsteps like a slow drum; bangles; MUS_P2C05_N |
+| 04 | 6×2 | F2V | VRT_A, ARJ_G | nobody laughs; the old king has come down from his seat; second half: he looks up into that face, and does not believe a word of the costume | (4.10.5–7) | L02 | — |
+| 05 | 8 | F2V | ARJ_G | a low, clear voice, a dancer's stillness | (4.10.8) | L03 | one veena string |
+| 06 | 2 | INS | ARJ_G | [BRIDGE] a conch bangle slips; under it the edge of a hard scar; the other hand pushes it back | — | — | bangles |
+| 07 | 5×2 | F2V | ARJ_G, VRT_A | the first words are nearly Arjuna's own; second half: the last ones are Bṛhannaḍā's, and light | (4.10.9) | L04 | — |
+| 08 | 5×2 | F2V | VRT_A, ARJ_G | he gives in; he is still shaking his head; second half: he says it to a man's back | (4.10.10) | L05 | the tune, and the same wrong note |
+| 09 | 7 | ING | ARJ_G, UTA_A, X_MAID | lamps, a veena, a drum; the hand that held Gāṇḍīva opens like a flower; a row of girls, and the princess among them, open theirs [DESIGN: the gesture] | (4.10.11–13) | — | veena, mṛdaṅga, girls' laughter; MUS_P2C05_N ends |
+
+**DIALOGUE**
+- L01 · VRT_A · VOX_62 · [nearly annoyed] तुम ब्राह्मण हो या क्षत्रिय; तुम्हारा रूप समुद्र से घिरी पृथ्वी के स्वामी का है।… वैश्य का काम तुम में नहीं जँचता। {CE 4.9.6}
+- L02 · VRT_A · VOX_62 · [an old king, dazzled; the last sentence with certainty] …धनुष, कवच और बाण धारण करो; रथ पर चढ़कर दौड़ो; मेरे पुत्रों के समान हो जाओ, या मेरे।… ऐसे रूप वाले क्लीब किसी तरह नहीं होते, मेरा मन यही कहता है। {CE 4.10.6b–d, 7cd}
+- L03 · ARJ_G · VOX_07 · [a low, clear, trained voice; no parody] मैं गाता हूँ, नाचता हूँ, बजाता हूँ।… नरदेव, मुझे स्वयं उत्तरा को सौंप दीजिए; मैं देवी का नर्तक बनूँगा। {CE 4.10.8}
+- L04 · ARJ_G · VOX_07 · [the first words nearly Arjuna's own; the last ones light] यह रूप मुझे कैसे मिला, उसे कहने से क्या? वह शोक ही बहुत बढ़ाएगा। नरदेव, मुझे बृहन्नडा जानिए: माता-पिता से रहित, पुत्र या पुत्री। {CE 4.10.9}
+- L05 · VRT_A · VOX_62 · [giving in, shaking his head] बृहन्नडे, यह वर देता हूँ; मेरी पुत्री को नृत्य सिखाओ…। पर यह काम तुम्हारे योग्य नहीं; तुम तो समुद्र से घिरी पृथ्वी के योग्य हो। {CE 4.10.10}
+
+---
+
+## P2C05S46 · EXT./INT. THE STABLE YARD; SIX ROOMS — EVENING, NIGHT: LORDS OF THE EARTH · ⏱ 0:34
+- **LOC:** LOC_VIRATA_COURT (the stable yard, evening); LOC_VIRATA_PALACE (six small rooms, night)
+- **CAST:** NAK_F, VRT_A, YUD_F, BHM_F, DRP_E, ARJ_G, SAH_F, CR_HORSE_WAR
+- **CE:** 4.11.1–13 (he looks at the horses, like the sun's disc freed from cloud 4.11.1–2; "King Yudhiṣṭhira set me over his horses" 4.11.6; Granthika 4.11.8; "to see you is like seeing Yudhiṣṭhira…; how does he live in the forest without his servants?" 4.11.11; "lords of the ocean-rimmed earth, and very sad" 4.11.13. NOT CE: the longer entrance *0240–*0241)
+- **HOOK:** Raja Yudhiṣṭhira ko yaad kar rahe hain. Yudhiṣṭhira unke peechhe khade hain.
+- **MUSIC:** — ; THM_DHARMA, one phrase, in 06
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | ING | NAK_F, CR_HORSE_WAR, VRT_A | evening; a stranger comes through the king's horses; the one that was rearing puts its head down [DESIGN] | (4.11.1–5) | — | SFX_HORSES_BLOW |
+| 02 | 6 | F2V | NAK_F, VRT_A | proudly, before he can stop himself | (4.11.6–8) | L01 | — |
+| 03 | 5×2 | F2V | VRT_A, YUD_F | the old king, moved; second half: rack behind his shoulder: Kaṅka is standing there [DESIGN], and has heard | (4.11.9–11) | L02 | no music at all |
+| 04 | 3 | F2V | NAK_F | [BRIDGE] his eyes want to go to that face; they stay on the mane | — | — | a horse breathes |
+| 05 | 3 | ING | YUD_F, BHM_F | night: a small lamp, a man wiping dice; a small lamp, a man lying on warm ash [DESIGN] | (4.11.12–13) | — | SFX_AMB_PALACE_NIGHT |
+| 06 | 8 | ING | DRP_E, ARJ_G, SAH_F, NAK_F | a small lamp, a woman threading someone else's flowers; bangles laid in a row; straw; a stable door; then from above: one dark palace, six points of light [DESIGN] | (4.11.13) | L03 | THM_DHARMA, one phrase; the lamps go out one by one |
+
+**DIALOGUE**
+- L01 · NAK_F · VOX_08N · [proud, before he can stop himself] पाँच पांडवों में सबसे बड़े, राजा युधिष्ठिर ने पहले मुझे घोड़ों पर नियुक्त किया था। {CE 4.11.6}
+- L02 · VRT_A · VOX_62 · [moved; he truly wants to know] तुम्हें देखना मुझे युधिष्ठिर को ही देखने जैसा लगता है। वे अनिंद्य पांडव सेवकों के बिना वन में कैसे रहते होंगे, कैसे सुख पाते होंगे? {CE 4.11.11}
+- L03 · VAI_A (V.O.) · VOX_00 · [very quietly; the last two words alone] इस प्रकार मत्स्य में पांडव रहे…, और सावधान होकर अज्ञातवास करते रहे: समुद्र से घिरी पृथ्वी के स्वामी, बहुत दुखी। {CE 4.11.13}
+
 ### P2C05 — NOT-CE guardrails
+* **Śamī aur Virāṭa ki sabha (S40–S46):** **Durgā-stuti nahi** (App. I No. 4, saat roop), śamī ki pooja nahi (App. I No. 2), Dharma unke shareer nahi badalte (App. I No. 5). Arjuna Draupadī ko **baahon mein** le jaate hain, kandhe par nahi (*0146); Nakula-Sahadeva se pehle nahi kaha gaya (*0143). Ped par **Nakula** chadhte hain (*0159 nahi). Shav: **ek mrit shareer**, lipta hua, chehra nahi, paas se nahi. Bhīma **बल्लव** hain, Valala nahi, aur apni jaati nahi batate (*0188). Draupadī rani ko sabha ki baat **nahi** batati (*0208). Rani ka roop-varnan (4.8.10–12) na bola jaata hai, na dikhaaya. Bṛhannaḍā ki dhanush-pariksha nahi (*0234), striyon se jaanch nahi (*0239). Koi hansta nahi. Kram: Kaṅka, Ballava, sairandhrī, Tantipāla, Bṛhannaḍā, Granthika. Paanch gupt naam kiske hain, kabhi na dikhaayein (4.5.30). Kīcaka yahan nahi hai (4.13.3: das maheene baad).
 * **Paanch bhes (S35–S39):** **Urvaśī ka shaap nahi** (*0053, *0062); nishaan chhupaane wali chudiyan nahi (*0055, *0058): Arjuna sirf ek kaaran deta hai, do nishaan jo chhupte nahi (4.2.21). Us par **koi hansta nahi**, koi comic music nahi. Kaṅka jyotishi nahi (*0023). Virāṭa ka naam Yudhiṣṭhira lete hain, Arjuna nahi (*0014). Naam **बृहन्नडा** (CE), बृहन्नला nahi. Aadhi raat ko nikalna nahi (*0102).
 * **Prashn aur Dharma (S29–S34):** "किम् आश्चर्यम्", "महाजनो येन गतः", "को मोदते", "का वार्तिका" (**App. I No. 32**); "घास से भी अधिक" (CE: *nr̥ṇām*, 3.297.41); "धर्मो रक्षति रक्षितः" (*1385); "मेरे पिता की दो पत्नियाँ" (*1386); "छह" ka matlab kaam-krodh (*1387): kuch nahi, caption mein bhi nahi. Yudhiṣṭhira **paani nahi peete**. Pehla var brāhmaṇa ki agniyon ka hai, rajya ka nahi. Arjuna ke liye koi shaap nahi: chhipna Dharma ke var se surakshit hai (3.298.17–19).
 * **Jheel (S22–S28):** jheel **sundar** hai: sone ke jaal, kamal, saaras (3.296.11, 40–43); sookha ped nahi. **Durvāsas aur Draupadī ka patta** (App. I No. 30), Nakula ka apna pachhtaava (*1360), baanon ka baadal banna (*1364), Yudhiṣṭhira ka lamba vilaap (App. I No. 31), "Droṇa, Bhīṣma, Mātā se kya kahunga" (*1375–*1377): kuch nahi. Marne mein koi jhaag, dard, neela rang nahi: chehre **nirmal** hain (3.297.8). Hiran aur bagule ka raaz (3.298.13) S28 tak kisi line ya caption mein nahi. Kram na badle: Nakula, Sahadeva, Arjuna, Bhīma (3.296).
 * **Karṇa ka kavach (S11–S21):** Karṇa dhokha nahi khaata: woh Indra ko **pehle hi pehchaan** chuka hai (3.294.14). **Shakti pehle, kavach baad mein** (3.294.35). Zakhm, maans, daag kuch nahi dikhta; CE: koi kuroopata ya ghaav nahi (3.294.31). Mahal ki chhat aur sej (*1339), kaarigar (*1346), bhookha rota bachcha (*1348), Rādhā ka doodh yahan (*1349; par CE 5.139.6), "Karṇa" naam kuṇḍal se (*1350), Karṇa ki extra line (*1354), khush Indra (*1355): kuch nahi. Pṛthā dari hui ladki hai: sirf chehra aur roshni, koi sparsh nahi. S14–S17 flashback hai par **inlay nahi**: asli chehre.
 * **Rāma aur Sāvitrī (S01–S10):** **Agni-parīkṣā CE mein nahi** (App. I No. 28): koi chita, koi aag nahi; Sītā paanch mahaabhooton ki shapath leti hai (3.275.23–24). **Lakṣmaṇa-rekhā CE mein nahi**: zameen par koi lakeer nahi. Hiran **sone ka nahi**: seeng aur roen ratnon ke (3.262.11). Kumbhakarṇa aur Indrajit ko **Lakṣmaṇa** maarte hain. Garuḍa (*1288–*1289), sanjeevani (*1290), Kumbhakarṇa ke kaan-naak (*1284), ek aankh wala kauwa (*1273), Yama ki gawaahi (*1304): kuch nahi. "Chaudah baras" is katha mein nahi bola jaata (*1246, *1305). Yama se "aap khud kyon aaye?" Sāvitrī nahi poochhti (*1320). Sab kuch `STY_INLAY`: asli chehre sirf Kāmyaka mein. Sītā ke baal pakadna nahi dikhaate, sirf parchhaai.
-* Yudhiṣṭhira ki Durgā-stuti (App. I.4) nahi · Bṛhannaḍā ka kaaran Urvaśī ka shaap (App. I.6) nahi · Śamī par shav "180 saal ki maa" wali baat Yudhiṣṭhira ki chaal hai (4.5) — "asli shav" bhi wahan hai, dono dikhaana theek.
+* Yudhiṣṭhira ki Durgā-stuti (App. I.4) nahi · Bṛhannaḍā ka kaaran Urvaśī ka shaap (App. I.6) nahi · "180 saal ki maa" (4.5.28) shabd hain, aur shav alag se bandha hai (4.5.27): dono CE mein hain.

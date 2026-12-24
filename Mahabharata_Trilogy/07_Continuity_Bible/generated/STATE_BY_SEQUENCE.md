@@ -1563,3 +1563,29 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 
 **Places:**
 - `LOC_DVAITAVANA`: the clearing, one krośa on
+
+## B26 · The śamī; into Virāṭa's hall · year 53
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| ARJ_E | Arjuna · Vanavāsī | ~51 |
+| ARJ_G | Arjuna · Bṛhannaḍā | ~51 |
+| DRP_D | Draupadi · Vanavāsinī | ~49 |
+| DRP_E | Draupadi · Sairandhrī | ~49 |
+| YUD_E | Yudhishthira · Vanavāsī | ~53 |
+| YUD_F | Yudhishthira · Kaṅka | ~53 |
+| BHM_E | Bhima · Vanavāsī | ~52 |
+| BHM_F | Bhima · Ballava (cook) | ~52 |
+| NAK_E | Nakula · Vanavāsī | ~50 |
+| NAK_F | Nakula · Granthika (horse-master) | ~50 |
+| SAH_E | Sahadeva · Vanavāsī | ~50 |
+| SAH_F | Sahadeva · Tantipāla (cowherd) | ~50 |
+| VRT_A | Virata · Rājā | ~70 |
+| SDS_A | Sudeshna · — | ~45 |
+| UTA_A | Uttaraa · Rājakumārī | ~14 |
+
+**Places:**
+- `LOC_MATSYA_BORDER`: the river road and the first fields
+- `LOC_SHAMI_CREMATION`: the hiding
+- `LOC_VIRATA_COURT`: the six come
+- `LOC_VIRATA_PALACE`: the queen's house; the girls' house; six rooms
