@@ -265,6 +265,9 @@ VI-04-06 · Title · TAG · CE ref
 **VI-03-03 · How they lived** · `MAIN` (short) · CE 4.12.1–11
 - Kaṅka makes the courtiers play the dice as he wills, "like birds tied on a string" (4.12.4); he wins money from Virāṭa without Virāṭa knowing and shares it with his brothers (4.12.5).
 - Bhīma sells Yudhiṣṭhira the meats the king gives him (4.12.6); Arjuna sells the worn clothes from the inner palace (4.12.7); Sahadeva brings curd, milk and ghee (4.12.8); Nakula gives his reward money (4.12.9). They keep watch over Kṛṣṇā (4.12.10–11).
+- Narration (CE), exact: Janamejaya: "Living like this in the city of the Matsyas, what did those very brave Pāṇḍavas do after that, twice-born?" (4.12.1). "He knew the heart of the dice…; in the game he made them all play just as he wished, like birds tied with a string" (4.12.4). "And the wealth he won, without Virāṭa knowing, the King of Dharma… shared among his brothers as was right" (4.12.5). "Kṛṣṇā too, the poor lady, kept looking at all those brothers, and moved about in such a way that she still stayed unknown" (4.12.10).
+- The adhyāya has no conversation: only Janamejaya's question and the telling.
+- Film: B27.1. Ganguli: Section XIII.
 
 **VI-03-04 · Brahmā's festival: the wrestler Jīmūta** · `MAIN` · CE 4.12.12–32
 - "In the fourth month" there is a great festival of Brahmā (4.12.12). Thousands of wrestlers come; one great wrestler challenges all, and no one will face him (4.12.13–15).
@@ -273,6 +276,10 @@ VI-04-06 · Title · TAG · CE ref
 - Virāṭa then makes him fight tigers, lions and elephants, even in the inner palace among the women (4.12.27–28). Arjuna pleases the king with song and dance; Nakula with horses; Sahadeva with bulls (4.12.29–31).
 - ⚠ Not CE: a festival of Paśupati (*0247); Kīcaka unable to beat the wrestler (*0248, *0250); Kaṅka volunteering Ballava (App. 10); the long wrestling description (App. 11).
 - Film: Bhīma's first public set-piece in hiding.
+- Narration (CE), exact: "Then, in the fourth month, came the great festival of Brahmā, very rich among the Matsyas, much loved by the people" (4.12.12). "Among them one was huge; he challenged all the wrestlers. As he leapt about in the ring, nobody stood up to him" (4.12.15). "Pressed to it, Bhīma made up his mind only with pain; for in the open he could not refuse the king" (4.12.17). "When the wrestler Jīmūta, famous in the world, was killed, Virāṭa and his kinsmen felt the highest joy" (4.12.24). "When no man there was his equal any more, the king made him fight tigers, lions and elephants too" (4.12.27). "Again, in the inner palace, among the women, Virāṭa used to make Wolf-belly fight maddened lions of great strength" (4.12.28). "So those best of men lived there hidden, doing the work of King Virāṭa" (4.12.32).
+- *bhrāmayitvā śataguṇam* (4.12.23) = Jarāsaṃdha (2.22.6). He had promised not to kill (4.2.6).
+- ⚠ Not CE: Draupadī's sigh (*0262).
+- Film: B27.2, B27.3. Ganguli: Section XIII.
 
 **VI-03-05 · Ten months; Kīcaka sees her** · `MAIN` · CE 4.13
 - "Ten months passed" (4.13.1). Kīcaka, Virāṭa's army commander, sees her and desires her (4.13.3–4).

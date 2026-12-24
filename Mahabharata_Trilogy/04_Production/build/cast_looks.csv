@@ -344,7 +344,7 @@ VRT_A,CH_VIRATA,विराट,Rājā,70–71,P2,full,P2C05–P2C07,VOX_62,"old
 VRT_B,CH_VIRATA,विराट,War,~72,P3,single,P3C04–P3C05,VOX_62,"old king of Matsya: florid, boastful, kind at heart; armour",—
 SDS_A,CH_SUDESHNA,सुदेष्णा,—,45–46,P2,full,P2C05–P2C07,VOX_63,"queen of Matsya, handsome, nervous; Matsya royal silk",—
 KCK_A,CH_KICHAKA,कीचक,—,~41,P2,full,P2C06,VOX_64,"huge perfumed brutal commander, heavy jaw; perfumed silks, garlands, gold",—
-UTR_A,CH_UTTARA,उत्तर (भूमिंजय),The young prince,~17,P2,full,P2C06,VOX_65,"boastful teenage prince, soft face; young prince's silks",—
+UTR_A,CH_UTTARA,उत्तर (भूमिंजय),The young prince,16–17,P2,full,P2C05–P2C06,VOX_65,"boastful teenage prince, soft face; young prince's silks",—
 UTR_B,CH_UTTARA,उत्तर (भूमिंजय),Kurukṣetra,~18,P3,single,P3C02,VOX_65,"boastful teenage prince, soft face; bronze-scaled armour over a young prince's silks, a spear",—
 UTA_A,CH_UTTARAA,उत्तरा,Rājakumārī,14–15,P2,full,P2C05–P2C07,VOX_66,"golden-fair girl, bright shy eyes; golden-fair princess, Matsya silk, dolls",—
 UTA_B,CH_UTTARAA,उत्तरा,Vidhavā-mātā,~16,P3,full,"P3C04, P3C08, P3C09",VOX_66,"golden-fair girl, bright shy eyes; white mourning cotton, pregnant",—
@@ -387,5 +387,6 @@ SBP_A,CH_SHALVA_SAUBHA,"शाल्व, सौभपति",—,~40,P2,single,P
 DRK_A,CH_DARUKA,दारुक,—,44–61,P1 P2 P3,single,"P1C06, P2C01, P3C07, P3C10",VOX_U54,"Kṛṣṇa's charioteer: lean, weathered, quiet, utterly steady hands, short Yādava beard; Yādava charioteer's short cotton tunic, leather wrist-guards, a whip",—
 IDS_A,CH_INDRASENA,इंद्रसेन,—,28–42,P2,single,"P2C01, P2C03–P2C05",VOX_U86,"Yudhiṣṭhira's man, who follows by chariot with Draupadī's clothes, nurses and maids; a royal servant on a chariot, short cotton tunic",—
 KTK_A,CH_KOTIKASHYA,कोटिकाश्य,—,30–31,P2,single,P2C04,VOX_U84,"prince Koṭikāśya, son of Suratha: a smooth court face, thin moustache, quick eyes, a pleased mouth; earrings; a prince's travelling silk, dark green and silver, bright earrings, a wedding garland",—
+JMT_A,CH_JIMUTA,जीमूत,The wrestler,~32,P2,single,P2C05,—,"a wrestler famous in the world, huge, like Vṛtra: a head taller than all others, lion's shoulders and neck, shaved head with a short topknot, broken nose, small merry eyes; bare-armed and bare-chested, scrubbed clean, a tight dark-red wrestler's cloth, a cord with one silver bead on the arm",—
 DTR_A,CH_DHATREYIKA,धात्रेयिका,—,22–23,P2,single,P2C04,VOX_U85,"the daughter of Draupadī's nurse, a young maid with a lovely face now muddy and drawn from crying; a maid's plain undyed cotton, hair fallen loose, dust and tears on her face",—
 KLR_A,CH_KALARATRI,कालरात्रि,—,ageless,P3,full,P3C08,—,"the Night of Death seen in dreams: a black-skinned woman, alone, red mouth and red eyes, hair in a single tuft, a faint smile; red garlands and red unguent, red garments, a noose in one hand; men, horses and elephants bound in her nooses, the dead led behind her with loosened hair","many arms, protruding tongue, skull garland, blue skin, any weapon but the noose, glow"

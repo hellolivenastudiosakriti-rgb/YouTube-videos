@@ -106,6 +106,10 @@ CE verses in the last column are the later places that speak of the moment.
 | P2C05S42-08 | Kaṅka sits down low, at the king's left hand | YUD_F, VRT_A | 4.63 (the dice in the face); 4.65.3–6 (B42: the royal seat) |
 | P2C05S44-09 | "that very night he will enter another body" | DRP_E | 4.21 (B29) |
 | P2C05S46-03 | the king asks how Yudhiṣṭhira lives; he stands behind him | VRT_A, YUD_F | 4.65–4.66 (B42) |
+| P2C05S49-03 | the fan stops above the lions | DRP_E | 4.18.2–6 (B29: she tells Bhīma, and what the queen said) |
+| P2C05S49-05 | the queen looks at the sairandhrī's face, and says something behind her hand | SDS_A, DRP_E | 4.18.3–6 (B29) |
+| P2C05S49-06 | Bṛhannaḍā sings and turns in the hall | ARJ_G, VRT_A | 4.18.9–21 (B29: "he is a dancer of girls") |
+| P2C05S47-10 | five men look at an empty corner | YUD_F, BHM_F, ARJ_G, SAH_F, NAK_F | 4.18–4.19 (B29) |
 | P1C06S43-01…08 | Śiśupāla and the discus | SHP_A, KRS_A | 3.15.3; 5.22.25–28; 5.128.47 |
 | P1C06S45-02…08 | the crystal floor; the pool; the laughter | DUR_C, DUR_F, BHM_D | P1C06S47, S49 (used, warped); P1C06S46 |
 

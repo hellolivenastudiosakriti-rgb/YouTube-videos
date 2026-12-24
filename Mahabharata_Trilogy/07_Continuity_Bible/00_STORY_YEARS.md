@@ -151,6 +151,7 @@ What this file is for: one clock for the whole trilogy. Every age in the Cast & 
 | CH_DARUKA | -6 | [DESIGN] | |
 | CH_INDRASENA | 12 | [DESIGN] | |
 | CH_KOTIKASHYA | 22 | [DESIGN] | a prince; his father Suratha is on the same road (3.249.6) |
+| CH_JIMUTA | 21 | [DESIGN] | |
 | CH_DHATREYIKA | 30 | [DESIGN] | a young maid (3.253.15) |
 | CH_SAMBA | 20 | [DESIGN] | Corrected 24 Dec (it was 45): he fights Śālva's minister in year 41 (3.17.9–20) and drinks as a grown warrior at Raivataka (1.211.9) |
 | CH_PRADYUMNA | 19 | [DESIGN] | Kṛṣṇa's son by Rukmiṇī; a grown warrior at Raivataka (1.211.9) and against Śālva (3.17–3.20) |

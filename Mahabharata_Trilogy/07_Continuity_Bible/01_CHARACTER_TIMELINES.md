@@ -444,7 +444,7 @@ These people have one look, or two far apart. The window is what matters.
 | VRT_B | 5.150 – 7 | 55 | ~72 | |
 | SDS_A | 4.8 – 5 | 53 to 54 | 45–46 | |
 | KCK_A | 4.13.1 – 4.21.67 | 54 | ~41 | |
-| UTR_A | 4.33 – 4.67 | 54 | ~17 |  |
+| UTR_A | 4.12 – 4.67 | 53 to 54 | 16–17 | first seen beside his father at the dice (4.12.3) |
 | UTR_B | 5.150 – 6 | 55 | ~18 | The war |
 | UTA_A | 4.10 – 5 | 53 to 54 | 14–15 | |
 | UTA_B | 7 – 14 | 55 | ~16 | |
@@ -465,6 +465,7 @@ These people have one look, or two far apart. The window is what matters.
 | SNT_A | 5.42 – 5.45 | — | ageless | |
 | IDS_A | 2.30 – 5 | 40 to 54 | 28–42 | He takes the empty chariots to Dvārakā (4.4.3) and comes back (4.67) |
 | KTK_A | 3.248.16 – 3.255.26 | 52 to 53 | 30–31 | He dies in the battle at the end of the same day (3.255.24–26) |
+| JMT_A | 4.12.15 – 4.12.24 | 53 | ~32 | dies in the ring (4.12.24) |
 | DTR_A | 3.253.9 – 3.253.21 | 52 to 53 | 22–23 | One of the nurses' and maids' people who came with Indrasena (3.24.4) [DESIGN: in later scenes of the exile she may stand at a hut door] |
 | UPB_PRA | 3.13.1 – 3.23.51 | 41 | ~6 | |
 | UPB_SUT | 3.13.1 – 3.23.51 | 41 | ~5 | |

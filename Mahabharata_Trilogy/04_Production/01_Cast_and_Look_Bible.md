@@ -143,6 +143,7 @@
 | CH_NARAYANA_CHILD | बरगद पर बालक (नारायण) | T3 | a small boy: a face like the full moon, eyes wide as open lotuses (3.186.83), skin the blue of the flax flower, the Śrīvatsa curl on the chest (3.186.86), copper-red soles (3.186.119); the same faint half-smile as CH_KRISHNA [DESIGN] | banyan leaf under him, toe in the mouth, peacock feather, flute, halo, glowing aura | 3.186.82–129; 3.187.1–48 | VOX_13 |
 | CH_KRITYA | कृत्या | T3 | a being made by an Atharvan rite, very wondrous, yawning as she rises (3.239.22): a tall ash-grey woman with a calm, sleepy, ageless face and slow heavy eyelids [face: DESIGN] | fangs, blazing hair, claws, tongue out | 3.239.21–26; 3.240.27–28 | VOX_U79 |
 | CH_KOTIKASHYA | कोटिकाश्य | T3 | prince Koṭikāśya, son of Suratha (3.249.6): a smooth court face, thin moustache, quick eyes, a pleased mouth [face: DESIGN]; earrings (3.248.17) | — | 3.248.16–3.251.6; 3.255.24–26 | VOX_U84 |
+| CH_JIMUTA | जीमूत | T3 | a wrestler famous in the world (4.12.24), huge (4.12.15), like Vṛtra (4.12.19): a head taller than all others, lion's shoulders and neck (4.12.14), shaved head with a short topknot, broken nose, small merry eyes [face: DESIGN] | — | 4.12.15–24 | — |
 | CH_DHATREYIKA | धात्रेयिका | T3 | the daughter of Draupadī's nurse, a young maid with a lovely face now muddy and drawn from crying (3.253.9, 15) [features: DESIGN] | — | 3.253.9–21 | VOX_U85 |
 | CH_AGASTYA | अगस्त्य | T3 | the best of seers (3.158.52): small, very upright, dark and lean, a short grey beard, a gaze like fire when he is angry (3.158.55) [face: DESIGN] | — | 3.158.52–57; tales of 3.94–3.103 and 3.176–3.178 | — |
 | CH_NAHUSHA | नहुष | T3 | the ancestor of the Kurus, son of Āyu, fifth from Soma (3.177.6): a radiant old king, proud on his litter, humble when freed [DESIGN: face] | — | 3.175–178 | VOX_50 |
@@ -540,7 +541,7 @@
 | VRT_B | CH_VIRATA | War | ~72 | P3 | single | P3C04–P3C05 | armour |
 | SDS_A | CH_SUDESHNA | — | 45–46 | P2 | full | P2C05–P2C07 | Matsya royal silk |
 | KCK_A | CH_KICHAKA | — | ~41 | P2 | full | P2C06 | perfumed silks, garlands, gold |
-| UTR_A | CH_UTTARA | The young prince | ~17 | P2 | full | P2C06 | young prince's silks |
+| UTR_A | CH_UTTARA | The young prince | 16–17 | P2 | full | P2C05–P2C06 | young prince's silks |
 | UTR_B | CH_UTTARA | Kurukṣetra | ~18 | P3 | single | P3C02 | bronze-scaled armour over a young prince's silks, a spear |
 | UTA_A | CH_UTTARAA | Rājakumārī | 14–15 | P2 | full | P2C05–P2C07 | golden-fair princess, Matsya silk, dolls |
 | UTA_B | CH_UTTARAA | Vidhavā-mātā | ~16 | P3 | full | P3C04, P3C08, P3C09 | white mourning cotton, pregnant |
@@ -583,6 +584,7 @@
 | DRK_A | CH_DARUKA | — | 44–61 | P1,P2,P3 | single | P1C06, P2C01, P3C07, P3C10 | Yādava charioteer's short cotton tunic, leather wrist-guards, a whip |
 | IDS_A | CH_INDRASENA | — | 28–42 | P2 | single | P2C01, P2C03–P2C05 | a royal servant on a chariot, short cotton tunic [DESIGN] |
 | KTK_A | CH_KOTIKASHYA | — | 30–31 | P2 | single | P2C04 | a prince's travelling silk, dark green and silver [DESIGN], bright earrings [CE 3.248.17], a wedding garland |
+| JMT_A | CH_JIMUTA | The wrestler | ~32 | P2 | single | P2C05 | bare-armed and bare-chested, scrubbed clean (4.12.14), a tight dark-red wrestler's cloth, a cord with one silver bead on the arm [DESIGN] |
 | DTR_A | CH_DHATREYIKA | — | 22–23 | P2 | single | P2C04 | a maid's plain undyed cotton, hair fallen loose, dust and tears on her face |
 | KLR_A | CH_KALARATRI | — | ageless | P3 | full | P3C08 | red garlands and red unguent, red garments, a noose in one hand; men, horses and elephants bound in her nooses, the dead led behind her with loosened hair |
 
@@ -655,6 +657,7 @@
 | X_KURU_BRIDE | Dhṛtarāṣṭra's daughters-in-law | P1 | young royal wives in silk and gold, gathered around Gāndhārī (2.52.27, 32) |
 | X_KURU_RANI | The Kaurava princes' wives, years later | P2 | queens of about thirty-five to fifty in heavy silk and gold (3.226.20; 3.227.23; 3.228.24; 3.231.8): the same women as X_KURU_BRIDE [DESIGN: the colours of Dhṛtarāṣṭra's house, black, crimson and gold] |
 | X_GOPA | The king's cowherds, Samaṅga among them | P2 | herdsmen in short undyed cotton, staffs, flutes, brass bells, garlands on festival days; they sing, dance and play well (3.228.2; 3.229.7–8) |
+| X_MALLA | Wrestlers from every quarter | P2 | hundreds of huge wrestlers with lions' shoulders, waists and necks, scrubbed clean, proud (4.12.13–14); tight cloths in many colours, dust on the hands [DESIGN] |
 | X_WEDDING_KINGS | The kings on their way to the wedding | P2 | eight or ten kings and hill princes in travelling silk and garlands, umbrellas over them (3.248.7; 3.249.6–8): a great bow, a golden chariot, a dark young man, a wide-eyed hill prince [DESIGN: no names on screen] |
 | X_SAUVIRA_PRINCES | The twelve princes of the Sauvīras | P2 | twelve young princes who stand behind Jayadratha's chariot with banners in their hands; bright red horses (3.249.9–10); six of them go in with him (3.251.8) [DESIGN: ochre and silver] |
 | X_SOLDIER_SINDHU | The army of Sindhu and Sauvīra | P2 | foot-soldiers, hillmen with big bows, riders, elephant-men with goads (3.249.11; 3.255.7–11) [DESIGN: ochre cotton, leather, round shields] |
@@ -677,7 +680,8 @@
 | CR_ELEPHANT_WAR | War elephants | P1,P2,P3 | Indian elephants with rope-and-leather howdahs, bells |
 | CR_SUPRATIKA | Bhagadatta's elephant | P3 | colossal old bull elephant, painted tusks, chain armour |
 | CR_DEER_KINDAMA | Kindama and his mate | P1 | a stag and a doe in a spring forest |
-| CR_TIGER | Tiger at Śataśṛṅga | P1 | Himalayan tiger prowling at a cave mouth |
+| CR_TIGER | Tiger at Śataśṛṅga | P1,P2 | Himalayan tiger prowling at a cave mouth |
+| CR_LION | The lion of the inner court | P2 | a big maned lion, seen only as a shadow on a torch-lit wall (4.12.27–28) [the shadow: DESIGN] |
 | CR_COBRA | Black cobras | P1 | black snakes (*kṛṣṇasarpa*, 1.55.12), angry, sharp-fanged and very venomous (1.119.36) |
 | CR_CROCODILE | Crocodiles | P1 | mugger crocodiles in shallow water |
 | CR_DOG_HUNT | The servant's dog | P1 | lean village hunting dog |

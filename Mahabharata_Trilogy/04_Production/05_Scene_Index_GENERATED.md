@@ -3,7 +3,7 @@
 | Part | Chapters | Runtime | Clips to generate (incl. auto alt-takes) | VO characters (ElevenLabs) |
 |---|---|---|---|---|
 | भाग १ — प्रतिज्ञा और सभा | 7 | 195 min 00 s | 2906 | 84,542 |
-| भाग २ — वन और शंख | 8 | 206 min 45 s | 2816 | 85,947 |
+| भाग २ — वन और शंख | 8 | 209 min 45 s | 2860 | 86,879 |
 | भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | 10 | 238 min 05 s | 2417 | 97,958 |
 | ट्रेलर (Trailer) | 1 | 2 min 54 s | 4 new + 64 film clips pulled | 0 new (25 lines cut from film takes) |
 
@@ -531,7 +531,7 @@
 | P2C04S59 | EXT. KĀMYAKA HERMITAGE — "YOU ARE NO SLAVE" | 0:26 | LOC_KAMYAKA | YUD_Z BHM_Z ARJ_Z DRP_M JYD_C X_BRAHMIN | 3.256.15–24 (the king laughs: "let him go" 3.256.15; "tell Draupadī: he is the Pāṇḍavas' slave" 3.256.16; "if you hold to us" 3.256.17; "let go this slave of the king" 3.256.18; he bows to the king and to the sages 3.256.19; "you are no slave; go" 3.256.21; "go in peace, Jayadratha" 3.256.23; face down, to Gaṅgādvāra 3.256.24; the same word as Draupadī's boon 2.63.28. NOT CE: *1220–*1222) | "Daas nahi ho." Yeh shabd pehle ek baar aur bola gaya tha, sabha mein. |
 | P2C04S60 | EXT. GAṄGĀDVĀRA — "EXCEPT FOR ARJUNA" (CHAPTER HOOK) | 0:25 | LOC_GANGA_NIGHT | JYD_D SHV_B | 3.256.24–30 (to Gaṅgādvāra 3.256.24; long tapas 3.256.25; the Three-eyed takes the offering with his own hand 3.256.26; "may I defeat all five"; "no" 3.256.27; "you will hold them back in battle, except for Arjuna" 3.256.28; "that Kṛṣṇa protects him" 3.256.29; home 3.256.30; thin, the veins showing 7.41.12. NOT CE: "one day" *1227, *1228; Nara *1224; the Pāśupata *1225; the hymn, Appendix I, No. 27) | (chapter end) Var mein ek naam kam hai. Abhimanyu ke din wahi naam door hoga. |
 
-## P2C05 · कवच और यक्ष — भाग २, अध्याय ५ (≈90:00 – 121:00) — 31:00 · 528 clips (113 auto alt-takes)
+## P2C05 · कवच और यक्ष — भाग २, अध्याय ५ (≈90:00 – 124:00) — 34:00 · 572 clips (122 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -581,8 +581,11 @@
 | P2C05S44 | EXT./INT. THE QUEEN'S PALACE — DAY: THE SAIRANDHRĪ | 1:04 | LOC_VIRATA_PALACE | DRP_E SDS_A X_CITIZEN X_MAID | 4.8.1–33 (hair hidden on the right; one large, black, very dirty garment 4.8.1–2; men and women run after her; nobody believes it 4.8.3–5; the Kekaya queen on the terrace 4.8.6–7; "a yakṣī, a goddess, a gandharvī, an apsaras?" 4.8.13; "this I tell you truly" 4.8.15; hair, unguents, garlands; Satyabhāmā, Kṛṣṇā, Mālinī 4.8.16–19; "even these trees seem to bow" 4.8.22; the crab 4.8.26; "five young gandharvas" 4.8.27; no leavings, no washing of feet 4.8.29; "that very night he will enter another body" 4.8.30. NOT CE: seized by the hair *0208; Rambhā, Tilottamā *0204; pestles *0219; the praise of her body App. I No. 6. The queen's catalogue 4.8.10–12 is not spoken and not shown) | "…वह उसी रात दूसरी देह में प्रवेश करेगा।" Yeh dhamki nahi hai. |
 | P2C05S45 | EXT./INT. VIRĀṬA'S YARD AND HALL — DAY: TANTIPĀLA; BṚHANNAḌĀ | 1:06 | LOC_VIRATA_COURT LOC_VIRATA_PALACE | SAH_F VRT_A ARJ_G X_MATSYA_COURT UTA_A X_MAID CR_COW | 4.9.1–4.10.13 (a cowherd's dress and speech 4.9.1; "I do not know where the Pārthas are" 4.9.5; "the look of a lord of the ocean-rimmed earth" 4.9.6; Tantipāla, ten yojanas 4.9.9–10; a hundred thousand 4.9.14; a tall man in women's ornaments, by the rampart, long gold-set conch bangles 4.10.1; hair loose, an elephant's walk that shakes the ground 4.10.2; "be a bowman…; not in any way a klība" 4.10.6–7; "I sing, I dance, I play" 4.10.8; "a son or a daughter" 4.10.9; "you deserve the earth" 4.10.10; the girls' house, Uttarā 4.10.11–13. NOT CE: a test with bows *0234; women examine him *0239; "son of Indra?" App. I No. 9; Sahadeva refuses a ministry App. I No. 8) | Zameen kaanpti hai, aur chudiyan bajti hain. |
 | P2C05S46 | EXT./INT. THE STABLE YARD; SIX ROOMS — EVENING, NIGHT: LORDS OF THE EARTH | 0:34 | LOC_VIRATA_COURT LOC_VIRATA_PALACE | NAK_F VRT_A YUD_F BHM_F DRP_E ARJ_G SAH_F CR_HORSE_WAR | 4.11.1–13 (he looks at the horses, like the sun's disc freed from cloud 4.11.1–2; "King Yudhiṣṭhira set me over his horses" 4.11.6; Granthika 4.11.8; "to see you is like seeing Yudhiṣṭhira…; how does he live in the forest without his servants?" 4.11.11; "lords of the ocean-rimmed earth, and very sad" 4.11.13. NOT CE: the longer entrance *0240–*0241) | Raja Yudhiṣṭhira ko yaad kar rahe hain. Yudhiṣṭhira unke peechhe khade hain. |
+| P2C05S47 | INT./EXT. VIRĀṬA'S HALL; A BACK LANE — DAY, NIGHT: THE STRING | 0:54 | LOC_VIRATA_COURT LOC_VIRATA_PALACE | YUD_F VRT_A UTR_A X_MATSYA_COURT BHM_F ARJ_G SAH_F NAK_F DRP_E | 4.12.1–11 (Janamejaya asks 4.12.1; dear to the court, to Virāṭa and his son 4.12.3; the heart of the dice; "like birds tied with a string" 4.12.4; the money shared 4.12.5; Bhīma sells him meat 4.12.6; worn clothes 4.12.7; curd, milk, ghee 4.12.8; the horses' rewards 4.12.9; she looks at them all 4.12.10; they watch over her 4.12.11. NOT CE: the favour of Tṛṇabindu *0243; "as if in the womb" *0246) | Wahi pakshi jo Nala ka vastra le ude the. Ab dori kisi aur ke haath mein hai. |
+| P2C05S48 | EXT. THE GREAT RING — DAY: JĪMŪTA | 1:06 | LOC_VIRATA_RANGA | JMT_A BHM_F YUD_F VRT_A UTR_A X_MALLA X_CITIZEN X_MATSYA_COURT | 4.12.12–26 (the fourth month, Brahmā's festival 4.12.12; thousands of wrestlers like the Kālakhañjas 4.12.13–14; one challenges all 4.12.15; the king makes his cook fight 4.12.16; "only with pain" 4.12.17; the loose walk of a tiger 4.12.18; like Vṛtra 4.12.19; two elephants 4.12.20; he pulls him up and whirls him 4.12.21–22; a hundred times, then the ground 4.12.23; Virāṭa's joy 4.12.24; like Kubera 4.12.25. NOT CE: Kaṅka names him App. I No. 10; the long wrestling App. I No. 11; Paśupati *0247; Kīcaka and the wrestler *0248, *0250) | Ek rasoiya sabke saamne wahi kar deta hai jo Bhīma ne Jarāsaṃdha ke saath kiya tha. |
+| P2C05S49 | INT./EXT. THE QUEEN'S PALACE — EVENINGS: AMONG THE WOMEN | 1:00 | LOC_VIRATA_PALACE LOC_VIRATA_COURT | BHM_F DRP_E SDS_A X_MAID ARJ_G VRT_A NAK_F SAH_F X_MATSYA_COURT CR_TIGER CR_LION CR_ELEPHANT_WAR CR_HORSE_WAR CR_COW | 4.12.27–32 (tigers, lions, elephants 4.12.27; in the inner palace, among the women, maddened lions 4.12.28; Arjuna's song and dance 4.12.29; Nakula's horses 4.12.30; Sahadeva's bulls 4.12.31; "hidden, doing the king's work" 4.12.32; the fan and the queen's look come from 4.18.2–5, told in B29. NOT CE: Draupadī's sigh *0262) | Sab sher ko dekh rahe hain. Rani nahi. |
 
-## P2C06 · कीचक और बृहन्नला — भाग २, अध्याय ६ (≈121:00 – 151:45) — 30:45 · 304 clips (168 auto alt-takes)
+## P2C06 · कीचक और बृहन्नला — भाग २, अध्याय ६ (≈124:00 – 154:45) — 30:45 · 304 clips (168 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -602,7 +605,7 @@
 | P2C06S14 | INT. VIRĀṬA'S HALL — THE DROP OF BLOOD | 2:15 | LOC_VIRATA_COURT | VRT_A YUD_F DRP_E X_MATSYA_COURT | 4.63 (Kaṅka on dice 4.63.33–35; "see what my son did" 4.63.36; Bṛhannaḍā 4.63.37; Virāṭa's anger 4.63.38–40; Indra and the Maruts 4.63.41–42; the strike 4.63.43–45; the golden vessel 4.63.46–47; the whisper 4.63.52–54) | Dharti par ek boond giri — to Bṛhannaḍā raja ko zinda nahi chhodegi. |
 | P2C06S15 | INT. VIRĀṬA'S HALL — THE THIRD DAY — FIVE MEN ON THE THRONES | 2:00 | LOC_VIRATA_COURT | YUD_G BHM_G ARJ_I NAK_G SAH_G DRP_F VRT_A UTA_A | 4.65–4.67 (bathed, in white, on the kings' seats 4.65.1–3; "why on the throne?" 4.65.5–6; "worthy of Indra's seat" 4.65.7–9; "which is Arjuna?" 4.66.1–2; Arjuna names them 4.66.3–9; "like beings in the womb" 4.66.10; Uttarā as daughter-in-law 4.67.1–6) | (chapter end) Pehchaan — aur ek beti jo bahu banegi. |
 
-## P2C07 · शांतिदूत — भाग २, अध्याय ७ (≈151:45 – 182:30) — 30:45 · 304 clips (181 auto alt-takes)
+## P2C07 · शांतिदूत — भाग २, अध्याय ७ (≈154:45 – 185:30) — 30:45 · 304 clips (181 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -621,7 +624,7 @@
 | P2C07S13 | INT. THE GREAT HALL — THE PLOT AND THE FORM | 3:00 | LOC_HASTINAPURA_COURT | KRS_B DUR_D KRN_D SHK_B DUH_B SYK_A KTV_A DHR_C BHS_C DRO_C VID_B SNJ_A X_KING X_RISHI | 5.128–5.129 (the four conspire 5.128.1–8; Sātyaki reads the signs 5.128.9–12; Kṛṣṇa to Dhṛtarāṣṭra 5.128.24–29; "you think me alone" 5.129.1–3; the laugh and the form 5.129.4–11; the kings shut their eyes 5.129.12; divine sight 5.129.13; drums, flowers, earth and ocean 5.129.14–15; withdrawn 5.129.16; out with Sātyaki and Kṛtavarman 5.129.17) | Unhone socha Kṛṣṇa akele hain. |
 | P2C07S14 | EXT. VIDURA'S HOUSE / CITY GATE — "THE TIME HAS COME" | 1:15 | LOC_VIDURA_HOUSE LOC_HASTINAPURA_ROAD | KUN_D KRS_B KRN_D SYK_A BHS_C | 5.135 (the message again 5.135.9; "protect my sons" 5.135.22; Kṛṣṇa circles her, leaves "with a lion's gait" 5.135.23; dismisses the elders, takes Karṇa onto his chariot 5.135.24) | (chapter end) Kṛṣṇa Karṇa ko apne rath par bitha lete hain — akele. |
 
-## P2C08 · कर्ण — भाग २, अध्याय ८ (≈182:30 – 206:45) — 24:15 · 242 clips (143 auto alt-takes)
+## P2C08 · कर्ण — भाग २, अध्याय ८ (≈185:30 – 209:45) — 24:15 · 242 clips (143 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -806,11 +809,11 @@
 | Item | Count | Minutes |
 |---|---|---|
 | ELM | 4 | 3:25 |
-| FLOW | 263 | 440:39 |
+| FLOW | 265 | 442:24 |
 | SIL | 9 | 0:00 |
 | THEME-FLOW | 17 | 46:00 |
 | TRAILER-FLOW | 7 | 2:45 |
 | TRAILER-SIL | 4 | 0:00 |
-| ElevenLabs SFX defined (of which seamless loops) | 157 (49) | — |
+| ElevenLabs SFX defined (of which seamless loops) | 158 (49) | — |
 | Voices defined (VOX) | 160 | — |
-| Dialogue + narration lines | 2243 | 268,447 characters for TTS/STS |
+| Dialogue + narration lines | 2254 | 269,379 characters for TTS/STS |

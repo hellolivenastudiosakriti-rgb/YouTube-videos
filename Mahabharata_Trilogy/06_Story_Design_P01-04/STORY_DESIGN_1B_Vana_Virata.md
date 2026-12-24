@@ -746,6 +746,16 @@ How to read a note:
 - **SET@122 · Jīmūta:** "in the fourth month", Brahmā's festival; one wrestler challenges all; Virāṭa makes his cook fight. Bhīma whirls him a hundred times and crushes him on the ground (4.12.12–24).
 - **HOOK@123:** Virāṭa makes him fight tigers, lions and elephants, even among the women (4.12.27–28). Draupadī watches; this is set up for 4.18.2.
 - **Not CE:** a festival of Paśupati (*0247); Kaṅka volunteering Ballava (App. 10).
+- **Notes from the screenplay (24 Dec):**
+  - Three scenes, 3:00, 11 spoken lines, 22 pādas checked. Speech 45%. Nobody on screen speaks: 4.12 has no conversation.
+  - Birds and dice: 4.12.4 answers 3.58.13–15 (B10); the heart of the dice is Bṛhadaśva's gift (3.78.17).
+  - "Whirled a hundred times": the same words for Jarāsaṃdha (2.22.6) and Jīmūta (4.12.23), so the same frame from above.
+  - Bhīma's promise not to kill (4.2.6) breaks here, "only with pain" (4.12.17).
+  - The market in the lane: they sell to one another, because they may not give (4.12.6–9).
+  - The queen looks at the sairandhrī and not at the lion: from 4.18.2–6; the words come in B29.
+  - A device for the months: charcoal strokes on the kitchen wall [DESIGN]: four here, ten in B28.
+  - Production: new `P2C05` S47–S49 (3:00). `P2C05` ≈90:00 – 124:00. Part 2 is 209:45.
+- **Screenplay:** `../03_Screenplays/1B/B27_Jimuta.md` (v1, 24 Dec).
 
 **B28 · Kīcaka; the kick (2:04–2:09)**
 - **QUIET@124:** "Ten months passed" (4.13.1). Kīcaka, the army commander, sees her (4.13.3–4).

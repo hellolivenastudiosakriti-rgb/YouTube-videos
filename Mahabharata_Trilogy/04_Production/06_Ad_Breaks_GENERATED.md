@@ -98,13 +98,13 @@
 | 2 | 13:58 | P2C04S30 EXT. THE HUTS — "THE GANDHARVAS HAVE DONE OUR WORK" | Bhīma sahi keh rahe hain. Isiliye jawaab mushkil hai. | P2C04S31 EXT. THE ALTAR — ONE EQUAL TO THREE |
 | 3 | 20:39 | P2C04S45 EXT. KĀMYAKA — LIGHTNING IN A DARK CLOUD | Sabke haath jud jaate hain. Ek ke haath sabse pehle khulte hain. | P2C04S46 EXT. KĀMYAKA — "WHO ARE YOU?" |
 
-## P2C05 · कवच और यक्ष (31:00) — 3 breaks
+## P2C05 · कवच और यक्ष (34:00) — 3 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 7:56 | P2C05S15 EXT. THE EASTERN COURT — DAWN: ADITI'S EARRINGS | Kuṇḍal: Sūrya ki maa ke. Kavach: Sūrya ka apna. Jo kal katega, woh pita ka hai. | P2C05S16 EXT. THE AŚVA RIVER — MIDNIGHT: "I SHALL KNOW YOU BY THIS ARMOUR" |
-| 2 | 15:50 | P2C05S29 EXT. THE LAKE — LATE AFTERNOON: "THIS WAS NOT DONE BY A BIRD" | Chaar bhai yahi sun kar pee gaye the. Paanchva haath khol deta hai. | P2C05S30 EXT. THE LAKE — SUNSET: WHAT MAKES THE SUN SET |
-| 3 | 23:42 | P2C05S37 EXT. THE CLEARING — SUNRISE: THE TWO SCARS | Jise poora sansaar kalaai ke nishaan se pehchaanta hai, use woh nishaan chhupaane hain. | P2C05S38 EXT. THE CLEARING — SUNRISE: THE SAIRANDHRĪ |
+| 1 | 8:24 | P2C05S16 EXT. THE AŚVA RIVER — MIDNIGHT: "I SHALL KNOW YOU BY THIS ARMOUR" | Maa ne jin devon se raksha maangi, unmein Indra ka naam bhi hai. | P2C05S17 EXT. THE GAṄGĀ NEAR CAMPĀ — DAY: GIVEN BY THE GODS |
+| 2 | 16:58 | P2C05S30 EXT. THE LAKE — SUNSET: WHAT MAKES THE SUN SET | "धर्म उसे अस्त करता है": yeh jawab woh kise de rahe hain, unhe nahi pata. | P2C05S31 EXT. THE LAKE — DUSK TO MOONLIGHT: WHAT A MAN IS |
+| 3 | 25:50 | P2C05S40 EXT. THE RIVER ROAD; THE FIRST FIELDS — AFTERNOON: "CARRY HER" | Ek kandhe par Gāṇḍīva, baahon mein Draupadī. Shaam tak dono neeche rakhne honge. | P2C05S41 EXT. THE ŚAMĪ BY THE CREMATION GROUND — LATE LIGHT: WITH FACES |
 
 ## P2C06 · कीचक और बृहन्नला (30:45) — 3 breaks
 

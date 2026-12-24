@@ -1,6 +1,6 @@
-# P2C05 · कवच और यक्ष — भाग २, अध्याय ५ (≈90:00 – 121:00)
+# P2C05 · कवच और यक्ष — भाग २, अध्याय ५ (≈90:00 – 124:00)
 **Logline:** Ek boodha ṛṣi toote hue raja ko do kahaniyan sunaata hai: Rāma, jinki patni utha li gayi thi, aur Sāvitrī, jo pati ko mrityu se wapas laayi. Phir Sūrya apne bete ko sapne mein chetaata hai — par Karṇa mrityu se zyada asatya se darta hai; woh Indra ko pehchaan kar, badle mein ek shakti lekar, muskurate hue apna janm ka kavach kaat deta hai. Van ke ant mein ek bahut sundar jheel chaar bhaiyon ki jaan le leti hai — aur paanchva ek-ek prashn ka uttar deta hai, us bhai ka jeevan maangta hai jise usne sabse pehle daanv par lagaya tha, aur paata hai ki poochhne wala uska pita hai.
-**Chapter hook (end):** Chhah diye, ek hi mahal. "समुद्र से घिरी पृथ्वी के स्वामी, बहुत दुखी" (4.11.13). Agla: B27 (Jīmūta), phir B28 (Kīcaka).
+**Chapter hook (end):** Kaanse ke darpan mein rani ki aankhein: woh apne baal nahi, sairandhrī ka chehra dekh rahi hain. Agla: `P2C06`, Kīcaka (4.13).
 > **CE correction (v1 screenplay):** "kim āścaryam? ahany ahani bhūtāni…" aur "mahājano yena gataḥ sa panthāḥ" **CE mein nahi hain** — yeh Āraṇyaka Appendix I No. 32 (03_032_0059–0068) hai. Yahan sirf CE 3.297 ke prashn.
 
 ---
@@ -1212,7 +1212,98 @@
 - L02 · VRT_A · VOX_62 · [moved; he truly wants to know] तुम्हें देखना मुझे युधिष्ठिर को ही देखने जैसा लगता है। वे अनिंद्य पांडव सेवकों के बिना वन में कैसे रहते होंगे, कैसे सुख पाते होंगे? {CE 4.11.11}
 - L03 · VAI_A (V.O.) · VOX_00 · [very quietly; the last two words alone] इस प्रकार मत्स्य में पांडव रहे…, और सावधान होकर अज्ञातवास करते रहे: समुद्र से घिरी पृथ्वी के स्वामी, बहुत दुखी। {CE 4.11.13}
 
+---
+
+## P2C05S47 · INT./EXT. VIRĀṬA'S HALL; A BACK LANE — DAY, NIGHT: THE STRING · ⏱ 0:54
+- **LOC:** LOC_VIRATA_COURT (the hall, day); LOC_VIRATA_PALACE (the lane behind the kitchen, night)
+- **CAST:** YUD_F, VRT_A, UTR_A, X_MATSYA_COURT, BHM_F, ARJ_G, SAH_F, NAK_F, DRP_E
+- **CE:** 4.12.1–11 (Janamejaya asks 4.12.1; dear to the court, to Virāṭa and his son 4.12.3; the heart of the dice; "like birds tied with a string" 4.12.4; the money shared 4.12.5; Bhīma sells him meat 4.12.6; worn clothes 4.12.7; curd, milk, ghee 4.12.8; the horses' rewards 4.12.9; she looks at them all 4.12.10; they watch over her 4.12.11. NOT CE: the favour of Tṛṇabindu *0243; "as if in the womb" *0246)
+- **HOOK:** Wahi pakshi jo Nala ka vastra le ude the. Ab dori kisi aur ke haath mein hai.
+- **MUSIC:** MUS_P2C05_O
+- **AMB:** SFX_AMB_COURT; in the lane: SFX_AMB_PALACE_NIGHT
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | INS | YUD_F | golden dice, clear as beryl, fall on a board; in their gleam, for a few frames, gold wings open and close [DESIGN: the birds of the shadow play in B10] | (4.12.4) | — | SFX_DICE_RATTLE; a flutter |
+| 02 | 7 | ING | YUD_F, VRT_A, UTR_A, X_MATSYA_COURT | the hall, months easier than before: a ring of men on cushions, the old king, a handsome boy of sixteen who laughs loudest; in the middle the quiet man in white | (4.12.1–3) | L01 | SFX_AMB_COURT |
+| 03 | 4×2 | F2V | YUD_F, X_MATSYA_COURT | his hand; second half: [BRIDGE] one finger lifts a little, and every head in the ring turns the same way | (4.12.4) | L02 | MUS_P2C05_O: one string, pulled |
+| 04 | 3 | F2V | VRT_A, YUD_F | [BRIDGE] the king has lost; he laughs and pushes the gold across without counting | — | — | gold on wood |
+| 05 | 6 | INS | YUD_F | night; the same hands divide the gold into heaps on a white cloth; no heap is larger than another needs | (4.12.5) | L03 | SFX_AMB_PALACE_NIGHT |
+| 06 | 6 | F2V | BHM_F, YUD_F | the lane behind the kitchen; the cook lifts the cover from a dish; the courtier shakes his head at the price; two faces of stone [BRIDGE]; small coins are counted by a man who was an emperor | (4.12.6) | — | small coins, one by one |
+| 07 | 6 | ING | ARJ_G, SAH_F, NAK_F | tall Bṛhannaḍā with an armful of worn silks and a maid's bargain; pots of curd, milk and ghee from a cowherd's shoulder; a horse-keeper drops a purse beside a sack and walks on | (4.12.7–9) | — | bangles; a pot set down; a purse |
+| 08 | 4 | ING | YUD_F, BHM_F, ARJ_G, SAH_F, NAK_F | from above: one lane, five strangers, five little lamps; [BRIDGE] nobody greets anybody | — | — | — |
+| 09 | 7 | F2V | DRP_E | the sairandhrī comes through with a basket of flowers; her eyes stop on each face for one heartbeat; the lens counts with her | (4.12.10) | L04 | the string, let go |
+| 10 | 3 | ING | DRP_E, YUD_F, BHM_F, ARJ_G, SAH_F, NAK_F | she has gone round the corner; five men look at an empty corner | (4.12.11) | — | silence |
+
+**DIALOGUE**
+- L01 · JAN_A (V.O.) · VOX_19 · [eager, young] इस प्रकार मत्स्य के नगर में बसते हुए उन महावीर पांडवों ने इसके बाद क्या किया, द्विज? {CE 4.12.1}
+- L02 · VAI_A (V.O.) · VOX_00 · [amused; he likes this part] वे पासों का हृदय जानते थे…; जुए में उन सबको जैसा चाहते वैसा खिलाते थे, डोरी से बँधे पक्षियों की तरह। {CE 4.12.4}
+- L03 · VAI_A (V.O.) · VOX_00 · [dry] और विराट के अनजाने जीता हुआ धन धर्मराज… भाइयों में यथायोग्य बाँट देते थे। {CE 4.12.5}
+- L04 · VAI_A (V.O.) · VOX_00 · [softly] तपस्विनी कृष्णा भी उन सब भाइयों को देखती रहतीं, और ऐसे विचरतीं कि फिर भी पहचानी न जाएँ। {CE 4.12.10}
+
+---
+
+## P2C05S48 · EXT. THE GREAT RING — DAY: JĪMŪTA · ⏱ 1:06
+- **LOC:** LOC_VIRATA_RANGA (day, dust and flags)
+- **CAST:** JMT_A, BHM_F, YUD_F, VRT_A, UTR_A, X_MALLA, X_CITIZEN, X_MATSYA_COURT
+- **CE:** 4.12.12–26 (the fourth month, Brahmā's festival 4.12.12; thousands of wrestlers like the Kālakhañjas 4.12.13–14; one challenges all 4.12.15; the king makes his cook fight 4.12.16; "only with pain" 4.12.17; the loose walk of a tiger 4.12.18; like Vṛtra 4.12.19; two elephants 4.12.20; he pulls him up and whirls him 4.12.21–22; a hundred times, then the ground 4.12.23; Virāṭa's joy 4.12.24; like Kubera 4.12.25. NOT CE: Kaṅka names him App. I No. 10; the long wrestling App. I No. 11; Paśupati *0247; Kīcaka and the wrestler *0248, *0250)
+- **HOOK:** Ek rasoiya sabke saamne wahi kar deta hai jo Bhīma ne Jarāsaṃdha ke saath kiya tha.
+- **MUSIC:** MUS_P2C05_P (stops dead in 10)
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 6 | T2V | X_CITIZEN, X_MALLA | from the air: a vast ring of beaten earth before the city, thousands of people, a forest of flags; processions of men come in on every road | (4.12.12) | L01 | MUS_P2C05_P; SFX_CROWD_ROAR |
+| 02 | 5 | ING | X_MALLA | low, against the sun: the wrestlers walk in by hundreds, lions' shoulders and lions' necks, bodies scrubbed clean | (4.12.13–14) | — | drums, feet |
+| 03 | 7 | F2V | JMT_A, X_MALLA | one man a head taller than all of them leaps about in the ring, his arms open to everybody; along the line one head after another goes down | (4.12.15) | L02 | his palm on his thigh |
+| 04 | 4 | F2V | VRT_A, BHM_F | the king looks round, ashamed for his feast; his eyes and then his finger stop at a big cook who is holding a tray | (4.12.16) | — | the drums thin out |
+| 05 | 8 | F2V | BHM_F, YUD_F | MCU; he looks for Kaṅka's eyes; [BRIDGE] Kaṅka cannot even nod; everybody is watching | (4.12.17) | L03 | — |
+| 06 | 4 | ING | BHM_F, X_CITIZEN | he puts down the tray and goes into the ring with the loose walk of a tiger; the people like him at once | (4.12.18) | — | SFX_CROWD_ROAR |
+| 07 | 4 | F2V | BHM_F, JMT_A | he ties his cloth tight and slaps his arm: come; the other stands against the sun like a mountain with arms | (4.12.19) | — | one slap |
+| 08 | 6 | ING | BHM_F, JMT_A | they meet, two old bull elephants; the ground-level lens is shaken; dust; feet that plough the earth | (4.12.20) | — | breath, earth |
+| 09 | 3 | F2V | BHM_F, JMT_A | both arms: the giant comes off the ground, shouting | (4.12.21) | — | a shout |
+| 10 | 6 | ING | BHM_F, JMT_A, YUD_F, X_MALLA | the frame of `P1C06S27-02` from straight above: a man whirled in a circle, on and on; second half: [BRIDGE] Kaṅka's hand closes on the edge of the bench | (4.12.22–23) | — | all music stops; only the air, round and round |
+| 11 | 4 | ING | X_CITIZEN | the ground jumps; dust covers the lens; nothing else is seen | (4.12.23) | — | one thud; SFX_CROWD_GASP; silence |
+| 12 | 5 | F2V | VRT_A, UTR_A, X_MATSYA_COURT | the king and all his house on their feet; gold is thrown like grain | (4.12.24–25) | L04 | SFX_CROWD_ROAR |
+| 13 | 4 | F2V | BHM_F | [BRIDGE] in the rain of gold he looks at his two hands: the hands that once set an invisible wrestler down with care (`P2C05S36-08`) | — | — | the roar goes under water |
+
+**DIALOGUE**
+- L01 · VAI_A (V.O.) · VOX_00 · [like the crier at a fair] फिर चौथे महीने में ब्रह्मा का महोत्सव आया, मत्स्यों में बहुत समृद्ध, लोगों का बड़ा प्रिय। {CE 4.12.12}
+- L02 · VAI_A (V.O.) · VOX_00 · [excitement, held in] उनमें एक विशाल था; उसने सब मल्लों को ललकारा। अखाड़े में उछलते हुए उसके सामने कोई खड़ा न हुआ। {CE 4.12.15}
+- L03 · VAI_A (V.O.) · VOX_00 · [the fair is gone from his voice] कहे जाने पर भीम ने दुख से ही मन बनाया, क्योंकि खुले में राजा को मना नहीं कर सकते थे। {CE 4.12.17}
+- L04 · VAI_A (V.O.) · VOX_00 · [flat; he does not share the joy] लोक-प्रसिद्ध मल्ल जीमूत के मारे जाने पर विराट को बंधुओं सहित परम हर्ष हुआ। {CE 4.12.24}
+
+---
+
+## P2C05S49 · INT./EXT. THE QUEEN'S PALACE — EVENINGS: AMONG THE WOMEN · ⏱ 1:00
+- **LOC:** LOC_VIRATA_PALACE (the inner court with its gallery, torches; the queen's room, one lamp); LOC_VIRATA_COURT (the hall and the yard)
+- **CAST:** BHM_F, DRP_E, SDS_A, X_MAID, ARJ_G, VRT_A, NAK_F, SAH_F, X_MATSYA_COURT, CR_TIGER, CR_LION, CR_ELEPHANT_WAR, CR_HORSE_WAR, CR_COW
+- **CE:** 4.12.27–32 (tigers, lions, elephants 4.12.27; in the inner palace, among the women, maddened lions 4.12.28; Arjuna's song and dance 4.12.29; Nakula's horses 4.12.30; Sahadeva's bulls 4.12.31; "hidden, doing the king's work" 4.12.32; the fan and the queen's look come from 4.18.2–5, told in B29. NOT CE: Draupadī's sigh *0262)
+- **HOOK:** Sab sher ko dekh rahe hain. Rani nahi.
+- **MUSIC:** — until 10; then THM_DRAUPADI, one phrase
+- **AMB:** SFX_AMB_PALACE_NIGHT
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 7 | ING | BHM_F, CR_TIGER, CR_ELEPHANT_WAR | only shadows on a torch-lit wall, as tall as the house: a tiger, then an elephant; and each time the same one man [DESIGN] | (4.12.27) | L01 | SFX_TIGER |
+| 02 | 6 | ING | SDS_A, DRP_E, X_MAID | an inner court; above it a latticed gallery, lamps, silk, laughter; the queen in front, and behind her the sairandhrī with a fan | (4.12.28) | L02 | women's voices |
+| 03 | 5 | F2V | DRP_E | below something roars, very near; the fan stops | (4.12.28; 4.18.2) | — | SFX_LION |
+| 04 | 5 | ING | BHM_F, CR_LION | on the wall of the court: the shadow of a lion rises, and the shadow of a man takes it in both arms | (4.12.28) | — | SFX_LION |
+| 05 | 4 | F2V | SDS_A, DRP_E, X_MAID | [BRIDGE, from 4.18.3–5] the queen is not looking down; she is looking at the sairandhrī's face; behind her hand she says something to the next woman, and we do not hear it | — | — | the roar stops; the fan starts again |
+| 06 | 6 | ING | ARJ_G, VRT_A, X_MATSYA_COURT | the hall: Bṛhannaḍā sings and turns, once, slowly; the whole court has forgotten its cups | (4.12.29) | — | his voice, wordless; ankle-bells |
+| 07 | 4 | ING | NAK_F, CR_HORSE_WAR | horses wheel all together at a click of the tongue | (4.12.30) | — | hooves |
+| 08 | 5 | ING | SAH_F, VRT_A, CR_COW | great white bulls kneel at a cowherd's touch; the king pulls the rings from his own fingers | (4.12.31) | — | cow-bells |
+| 09 | 4 | INS | DRP_E | [DESIGN] strokes of charcoal low on a kitchen wall: four; a hand adds the fifth; then the light changes, and there are six, seven | — | — | charcoal |
+| 10 | 7 | F2V | DRP_E, SDS_A | night; one lamp; the sairandhrī combs the queen's long hair; behind her the palace, asleep | (4.12.32) | L03 | THM_DRAUPADI, one phrase |
+| 11 | 7 | INS | SDS_A, DRP_E | [BRIDGE] a bronze mirror: the queen's eyes are not on her own hair; they are on the face above it; slow push-in; the comb goes on | — | — | the comb |
+
+**DIALOGUE**
+- L01 · VAI_A (V.O.) · VOX_00 · [matter-of-fact] जब वहाँ उनके समान कोई पुरुष न रहा, तब राजा उन्हें बाघों, सिंहों और हाथियों से भी लड़वाने लगे। {CE 4.12.27}
+- L02 · VAI_A (V.O.) · VOX_00 · [lower; he does not like it] फिर अंतःपुर में, स्त्रियों के बीच, विराट वृकोदर को मतवाले, महाबली सिंहों से लड़वाते। {CE 4.12.28}
+- L03 · VAI_A (V.O.) · VOX_00 · [quietly closing a door] इस प्रकार वे पुरुषश्रेष्ठ वहाँ छिपे हुए रहे, राजा विराट के काम करते हुए। {CE 4.12.32}
+
+---
 ### P2C05 — NOT-CE guardrails
+* **Kaise rahe; Jīmūta (S47–S49):** parde par **koi nahi bolta** (4.12 mein samvaad nahi). Kaṅka Ballava ka naam **nahi** dete (App. I No. 10); lambi kushti nahi (App. I No. 11); utsav **Brahmā** ka, Paśupati ka nahi (*0247); Kīcaka yahan nahi (*0248, *0250); Draupadī ki aah nahi (*0262). Malla ki maut: sirf dhool. Janwar sirf parchhaai mein, koi ghaav nahi. Rani ne kya kaha, yeh yahan sunaai nahi deta: B29 mein Draupadī batayengi (4.18.3–6).
 * **Śamī aur Virāṭa ki sabha (S40–S46):** **Durgā-stuti nahi** (App. I No. 4, saat roop), śamī ki pooja nahi (App. I No. 2), Dharma unke shareer nahi badalte (App. I No. 5). Arjuna Draupadī ko **baahon mein** le jaate hain, kandhe par nahi (*0146); Nakula-Sahadeva se pehle nahi kaha gaya (*0143). Ped par **Nakula** chadhte hain (*0159 nahi). Shav: **ek mrit shareer**, lipta hua, chehra nahi, paas se nahi. Bhīma **बल्लव** hain, Valala nahi, aur apni jaati nahi batate (*0188). Draupadī rani ko sabha ki baat **nahi** batati (*0208). Rani ka roop-varnan (4.8.10–12) na bola jaata hai, na dikhaaya. Bṛhannaḍā ki dhanush-pariksha nahi (*0234), striyon se jaanch nahi (*0239). Koi hansta nahi. Kram: Kaṅka, Ballava, sairandhrī, Tantipāla, Bṛhannaḍā, Granthika. Paanch gupt naam kiske hain, kabhi na dikhaayein (4.5.30). Kīcaka yahan nahi hai (4.13.3: das maheene baad).
 * **Paanch bhes (S35–S39):** **Urvaśī ka shaap nahi** (*0053, *0062); nishaan chhupaane wali chudiyan nahi (*0055, *0058): Arjuna sirf ek kaaran deta hai, do nishaan jo chhupte nahi (4.2.21). Us par **koi hansta nahi**, koi comic music nahi. Kaṅka jyotishi nahi (*0023). Virāṭa ka naam Yudhiṣṭhira lete hain, Arjuna nahi (*0014). Naam **बृहन्नडा** (CE), बृहन्नला nahi. Aadhi raat ko nikalna nahi (*0102).
 * **Prashn aur Dharma (S29–S34):** "किम् आश्चर्यम्", "महाजनो येन गतः", "को मोदते", "का वार्तिका" (**App. I No. 32**); "घास से भी अधिक" (CE: *nr̥ṇām*, 3.297.41); "धर्मो रक्षति रक्षितः" (*1385); "मेरे पिता की दो पत्नियाँ" (*1386); "छह" ka matlab kaam-krodh (*1387): kuch nahi, caption mein bhi nahi. Yudhiṣṭhira **paani nahi peete**. Pehla var brāhmaṇa ki agniyon ka hai, rajya ka nahi. Arjuna ke liye koi shaap nahi: chhipna Dharma ke var se surakshit hai (3.298.17–19).

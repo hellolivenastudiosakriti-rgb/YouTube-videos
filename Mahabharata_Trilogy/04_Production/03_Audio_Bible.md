@@ -194,6 +194,8 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C05_L | The girl who called the Sun (S14–S17) | FLOW | the heat drone of MUS_P1C02_D, but nearer and lower; it holds its breath in S15; then THM_KUNTI, a hum, over black water; THM_KARNA on a bansuri alone when the basket reaches the great river | 1:46 |
 | MUS_P2C05_M | Virāṭa's hall (S42, S43, S45) | FLOW | a warm, rustic court tune, small drums, a nasal reed and a plucked string; it stumbles on the same wrong note each time the king guesses right, and goes on | 1:20 |
 | MUS_P2C05_N | Bṛhannaḍā (S45) | FLOW | begins as footsteps, a slow great drum with bangles on the off-beat; thins to one veena string under his voice; ends as a veena and mṛdaṅga lesson with girls' voices. Majestic, never comic | 1:00 |
+| MUS_P2C05_O | The string; the back lane (S47) | FLOW | one plucked string that is pulled and let go, a soft hand-drum walking under it, sly in the hall, tender in the lane; ends on the string let go | 0:55 |
+| MUS_P2C05_P | Brahmā's festival (S48) | FLOW | a hundred festival drums, reeds and conches, broad and joyful; thins out when the king points; returns for the walk into the ring; stops dead at the whirl and does not come back | 0:50 |
 | MUS_P2C06_A | Kīcaka's desire | FLOW | heavy sensual threat | 1:00 |
 | MUS_P2C06_B | The kick in court | SIL | NO MUSIC | 0:00 |
 | MUS_P2C06_C | The kitchen at night | FLOW | THM_DRAUPADI sarangi, intimate | 2:00 |
@@ -430,6 +432,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | SFX_PYTHON | Python | EL | a giant serpent's heavy breathing hiss and scales grinding on rock | 6s |
 | SFX_CROCODILE | Crocodile | EL | a crocodile lunging from shallow water, jaws snapping | 2s |
 | SFX_TIGER | Tiger | EL | a tiger's low growl at a cave mouth | 3s |
+| SFX_LION | Lion | EL | a male lion's full roar in a walled stone court, very near, with the echo | 4s |
 | SFX_JACKAL | Jackal | EL | a jackal howling at night, answered by others | 5s |
 | SFX_DONKEY | Donkeys | EL | many donkeys braying from all sides | 4s |
 | SFX_CROWS_VULTURES | Carrion birds | EL | crows and vultures screaming over a battlefield | 10s LOOP |

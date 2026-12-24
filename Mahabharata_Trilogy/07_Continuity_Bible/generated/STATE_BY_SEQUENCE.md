@@ -1589,3 +1589,24 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 - `LOC_SHAMI_CREMATION`: the hiding
 - `LOC_VIRATA_COURT`: the six come
 - `LOC_VIRATA_PALACE`: the queen's house; the girls' house; six rooms
+
+## B27 · How they lived; the wrestler · year 53
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| ARJ_G | Arjuna · Bṛhannaḍā | ~51 |
+| DRP_E | Draupadi · Sairandhrī | ~49 |
+| YUD_F | Yudhishthira · Kaṅka | ~53 |
+| BHM_F | Bhima · Ballava (cook) | ~52 |
+| NAK_F | Nakula · Granthika (horse-master) | ~50 |
+| SAH_F | Sahadeva · Tantipāla (cowherd) | ~50 |
+| JAN_A | Janamejaya · Dīkṣita | ~25 |
+| VRT_A | Virata · Rājā | ~70 |
+| SDS_A | Sudeshna · — | ~45 |
+| UTR_A | Uttara · The young prince | ~16 |
+| JMT_A | Jimuta · The wrestler | ~32 |
+
+**Places:**
+- `LOC_VIRATA_COURT`: the months
+- `LOC_VIRATA_PALACE`: the months
+- `LOC_VIRATA_RANGA`: the festival
