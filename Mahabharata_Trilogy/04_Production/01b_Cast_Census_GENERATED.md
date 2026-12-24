@@ -10,13 +10,13 @@ Source: `01_Cast_and_Look_Bible.md` · generator: `tools/mbx.py census`
 | Looks (age + costume states) | 200 | 184 | 102 | **401** |
 | **Reference sheets to make** (group sheet = 1) | 189 | 176 | 96 | **377** |
 | VFX design boards (no face sheet) | 2 | 2 | 0 | **3** |
-| Extras crowd-type sheets | 33 | 41 | 20 | **63** |
+| Extras crowd-type sheets | 33 | 42 | 20 | **64** |
 | Creature / animal / emblem sheets | 23 | 21 | 18 | **43** |
 | Tier T1 characters | 18 | 18 | 18 | **18** |
 | Tier T2 characters | 36 | 33 | 33 | **52** |
 | Tier T3 characters | 45 | 49 | 26 | **103** |
 
-**Grand total reference images (characters + extras + creatures): 483** (+ 3 VFX design boards).
+**Grand total reference images (characters + extras + creatures): 484** (+ 3 VFX design boards).
 
 ## 2. Production order — sheets that must exist BEFORE each part starts
 
@@ -3026,6 +3026,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 * `X_MAID` (P1, P2, P3) — Palace maids: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: maids in plain coloured cotton, braided hair; six varied individuals, full body.`
 * `X_SERVANT` (P1, P2, P3) — Male servants: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: servants with water-pots, fans, torches; six varied individuals, full body.`
 * `X_SOLDIER_KURU` (P1, P2, P3) — Kaurava infantry: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: foot soldiers in red-and-black cloth, leather and bronze, spears and shields; six varied individuals, full body.`
+* `X_SANGRAMAJIT` (P2) — Karṇa's younger brother (4.49.7, 18): `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: a man of about fifty with an old charioteer's kind mouth and greying beard, plain bronze armour, a chariot with red horses and one simple umbrella; six varied individuals, full body.`
 * `X_SOLDIER_PANDAVA` (P1, P2, P3) — Pāṇḍava infantry: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: foot soldiers in white-and-ochre cloth, leather and bronze, spears and bows; six varied individuals, full body.`
 * `X_CHARIOTEER` (P1, P3) — Sūtas: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: charioteers in short cotton, leather wrist guards, whips; six varied individuals, full body.`
 * `X_CHARIOT_WARRIOR` (P1) — Generic mahārathas: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: armoured chariot archers with banners; six varied individuals, full body.`

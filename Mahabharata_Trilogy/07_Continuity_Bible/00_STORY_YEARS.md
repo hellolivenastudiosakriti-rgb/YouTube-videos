@@ -236,8 +236,8 @@ What this file is for: one clock for the whole trilogy. Every age in the Cast & 
 | B33 | 4.33.1 | 4.36.47 | 54 | Uttara and Bṛhannaḍā |
 | B34 | 4.37.1 | 4.41.18 | 54 | The śamī: "I am Arjuna" |
 | B35 | 4.41.19 | 4.47.19 | 54 | The Kuru quarrel; the count |
-| B36 | 4.48.1 | 4.50.23 | 54 | Two arrows at the guru's feet |
-| B37 | 4.51.1 | 4.55.25 | 54 | Kṛpa, Droṇa, Aśvatthāman, Karṇa |
+| B36 | 4.48.1 | 4.51.17 | 54 | Two arrows at the guru's feet |
+| B37 | 4.52.1 | 4.55.25 | 54 | Kṛpa, Droṇa, Aśvatthāman, Karṇa |
 | B38 | 4.56.1 | 4.60.19 | 54 | Bhīṣma |
 | B39 | 4.61.1 | 4.61.29 | 54 | The stupefier |
 | B40 | 4.62.1 | 4.64.37 | 54 | The return; the die |

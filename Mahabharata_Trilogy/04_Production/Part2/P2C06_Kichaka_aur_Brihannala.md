@@ -1,4 +1,4 @@
-# P2C06 · कीचक और बृहन्नडा — भाग २, अध्याय ६ (≈124:00 – 178:15)
+# P2C06 · कीचक और बृहन्नडा — भाग २, अध्याय ६ (≈124:00 – 182:30)
 **Logline:** Ek senapati raja ke saamne rani ki dasi ko laat maarta hai — aur ek rasoiya andhere mein use woh "sparsh" deta hai jo usne pehle kabhi nahi chhua. Phir Kuru sena Matsya ki gaayein lootne aati hai, aur ek kinnar-vesh nritya-shikshak rath ki rassi pakad kar Gāṇḍīva uthata hai.
 **Chapter hook (end):** Virāṭa ke sinhasanon par shwet vastron mein paanch purush — "ye to Indra ke aasan ke yogya hain."
 > **CE note:** Bṛhannaḍā ka vesh Arjuna ka apna chuna hua chhal hai — "main ṣaṇḍhaka hoon" ki pratigya, kyunki pratyancha ke ghaav chhupaaye nahi chhupte (4.2.21–22). **Urvaśī ka shaap CE mein nahi** — woh Āraṇyaka App. I No. 6 (03_006_0135, 0147) hai.
@@ -1400,45 +1400,164 @@
 
 ---
 
-## P2C06S53 · EXT. THE NORTHERN PLAIN — THE SALUTE (kept from the old design; B36 will rewrite it) · ⏱ 0:30
-- **LOC:** LOC_VIRATA_PLAINS (day)
-- **CAST:** DRO_D, KRP_B, KRN_E, ASW_B, CR_APE_BANNER
-- **CE:** 4.48.1–7 (the sound of wheels and bow 4.48.1–2; Droṇa speaks 4.48.3–5; two arrows at his feet, two past his ears 4.48.6; "Pārtha greets me" 4.48.7)
-- **HOOK:** Do baan guru ke charnon mein aa girte hain: pranaam.
-- **MUSIC:** —
-- **SFX:** SFX_ARROW_WHISTLE, SFX_GANDIVA_TWANG
+## P2C06S53 · EXT. THE NORTHERN PLAIN — MORNING, A SKY LIKE ASH: TWO ARROWS · ⏱ 0:40
+- **LOC:** LOC_VIRATA_PLAINS (the north; the Kuru army in the order of 4.47.18–19)
+- **CAST:** ARJ_X, UTR_C, DRO_D, X_SOLDIER_KURU, CR_HORSE_UTTARA, CR_APE_BANNER
+- **CE:** 4.48.1–7 (he fills the air with the roar of his chariot 4.48.1; the banner-top, the wheels, Gāṇḍīva 4.48.2; "that is the top of Pārtha's banner… the monkey roars" 4.48.4; two arrows at the feet, two past the ears 4.48.6; "Pārtha salutes me, and asks after me in my ear" 4.48.7). NOT CE: salutes to Bhīṣma and Kṛpa *0871, *0872; more praise *0873–*0883
+- **HOOK:** Terah saal baad shishya guru se milta hai, aur pranaam baanon se karta hai. Kaan mein haal bhi baan hi poochhta hai.
+- **MUSIC:** MUS_P2C06_AD
+- **AMB:** wheels; one bowstring
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 6 | ING | DRO_D, KRP_B, KRN_E, ASW_B, CR_APE_BANNER | MS — they look up; far off, a banner-top with an ape | (4.48.1–5) | — | distant twang |
-| 02 | 8 | F2V | DRO_D | insert — two arrows stand in the earth at Droṇa's feet; two more hiss past his ears | (4.48.6) | — | SFX_ARROW_WHISTLE |
-| 03 | 8×2 | F2V | DRO_D | MCU — moved | (4.48.7) | L01 | — |
+| 01 | 3 | ING | ARJ_X, UTR_C, CR_HORSE_UTTARA, CR_APE_BANNER | the dot of the last six scenes at full size: white horses, wheels, and over them the monkey with his mouth open | (4.48.1–2) | — | SFX_CHARIOT_ROLL; SFX_GANDIVA_TWANG |
+| 02 | 6×2 | F2V | DRO_D, X_SOLDIER_KURU | every soldier leans back a little; he leans forward; second half: his face counts the signs | (4.48.3–4) | L01 | the monkey, far off |
+| 03 | 4 | INS | DRO_D | two arrows, together, into the earth before his feet, side by side like folded hands; two more: his white hair lifts at both ears, and falls again | (4.48.5–6) | — | SFX_ARROW_WHISTLE, two and two |
+| 04 | 7×3 | F2V | DRO_D | he looks down at the two shafts that still tremble; second third: his hand goes to one ear; last third: he straightens like a man at whose door somebody has knocked; wet eyes [BRIDGE] | (4.48.6–7) | L02 | wind |
 
 **DIALOGUE**
-- L01 · DRO_D · VOX_14 · [quietly] ये दो बाण एक साथ मेरे चरणों में आ ठहरे, और दूसरे दो मेरे कानों को छूते हुए निकल गए।… वन का वास पूरा करके, … पार्थ मुझे प्रणाम कर रहा है, और कान में कुशल पूछ रहा है। {CE 4.48.6, 7}
+- L01 · DRO_D · VOX_14 · [a hunter who hears, before the others, what is coming] वह पार्थ के ध्वज का अग्रभाग है, जो दूर से चमक रहा है। यह घोष सजल मेघ का-सा है, और वह वानर गरजे जा रहा है। {CE 4.48.4}
+- L02 · DRO_D · VOX_14 · [almost a whisper, for himself; at "salutes me" the voice does not hold] ये दो बाण एक साथ मेरे चरणों में आ ठहरे, और दूसरे दो मेरे कानों को छूते हुए निकल गए। वन का वास पूरा करके, मनुष्य से परे काम करके, पार्थ मुझे प्रणाम कर रहा है, और कान में कुशल पूछ रहा है। {CE 4.48.6–7}
 
 ---
 
-## P2C06S54 · EXT. NORTHERN PLAIN — ONE CHARIOT AGAINST ALL — ELEVATION #5 · ⏱ 3:30
-- **LOC:** LOC_VIRATA_PLAINS (day)
-- **CAST:** ARJ_X, UTR_A, KRN_E, DRO_D, ASW_B, KRP_B, BHS_V, DUR_D, CR_APE_BANNER, X_SOLDIER_KURU
-- **CE:** 4.49–4.60 (Karṇa leaves the field 4.49.22–23; Droṇa 4.53.15–18; the sabhā debt 4.55.1–5, 4.55.7–8, 4.55.13; Karṇa struck through the chest 4.55.23–25; Bhīṣma carried off senseless 4.59.44; Duryodhana 4.60.15–19)
-- **HOOK:** Sabha ka hisaab — Karṇa se, isi maidan mein.
-- **MUSIC:** MUS_P2C06_I (THM_WAR with THM_ARJUNA on top)
-- **SFX:** SFX_CONCH_DEVADATTA, SFX_ARROW_VOLLEY, SFX_CHARIOT_ROLL, SFX_ARROW_HIT_BRONZE
+## P2C06S54 · EXT. THE NORTHERN PLAIN — MORNING: NO FIGHT WITHOUT A PREY · ⏱ 0:58
+- **LOC:** LOC_VIRATA_PLAINS (the north; one bow-shot from the army)
+- **CAST:** ARJ_X, UTR_C, DRO_D, KRP_B, KRN_E, ASW_B, BHS_V, CR_HORSE_UTTARA, X_SOLDIER_KURU
+- **CE:** 4.48.8–17 ("hold the horses… while I look" 4.48.8; on his head alone 4.48.9; Droṇa, Drauṇi, Bhīṣma, Kṛpa, Karṇa 4.48.10; "I do not see the king" 4.48.11; "no fight without a prey" 4.48.12; Uttara turns the horses 4.48.13; Droṇa understands 4.48.14; "not short of the king" 4.48.15; only Indra or Kṛṣṇa 4.48.16; a boat in Pārtha's water 4.48.17). NOT CE: the army in two wings with other kings *0885; Bhīṣma as speaker *0886; "or except Droṇa" *0888
+- **HOOK:** Poori Kuru sena saamne khadi hai, aur woh sabko chhodkar ek aadmi ko dhoondh raha hai.
+- **MUSIC:** MUS_P2C06_AD
+- **AMB:** horses blowing
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 6×2 | F2V | ARJ_X, UTR_C | LOCKED SHOT, for Film 3 (6.23.21–22): from behind the two men, the chariot between the horses' ears, the whole army across the frame; second half: he stands up to see better | (4.48.8–9) | L01 | SFX_HORSES_BLOW |
+| 02 | 2 | ING | DRO_D, ASW_B, BHS_V, KRP_B, KRN_E | what he sees: great chariots side by side, and in the line one gap [BRIDGE] | (4.48.10) | — | — |
+| 03 | 7×3 | F2V | ARJ_X, UTR_C | his eyes go along the row; second third: they stop at the gap, then far to the right: dust, and in it a jewelled elephant on a golden pole; last third: the hunter's smile | (4.48.10–12) | L02 | very far, a hundred small bells |
+| 04 | 2 | ING | ARJ_X, UTR_C, CR_HORSE_UTTARA, X_SOLDIER_KURU | the chariot swings round before the noses of the whole army and is gone | (4.48.13) | — | SFX_CHARIOT_ROLL |
+| 05 | 7×3 | F2V | DRO_D, KRP_B, KRN_E | he has understood first; second third: "the thousand-eyed god, or Kṛṣṇa"; last third: he is already driving, the reins in his own hand [BRIDGE] | (4.48.14–17) | L03 | the whole army begins to roll |
+
+**DIALOGUE**
+- L01 · ARJ_X · VOX_07 · [level; already looking] सारथि, सेना से एक बाण की दूरी पर घोड़े रोको, जब तक मैं देखूँ कि इस सेना में वह कुरुकुल का अधम कहाँ है। {CE 4.48.8}
+- L02 · ARJ_X · VOX_07 · [counting quickly, like a teacher with a register; then he has it; the last sentence nearly merry] ये द्रोण हैं, उनके बाद द्रौणि; भीष्म, कृप और कर्ण।… राजा यहाँ नहीं दिखता। लगता है, गायें लेकर दाहिने मार्ग से जा रहा है, प्राण बचाता हुआ। यह रथ-सेना छोड़ो, वहाँ चलो जहाँ सुयोधन है। मैं वहीं लड़ूँगा, वैराटि; बिना शिकार के कोई युद्ध नहीं। {CE 4.48.10–11, 12a–d}
+- L03 · DRO_D · VOX_14 · [fast; the general is awake; the boat with real fear] बीभत्सु राजा के सिवा कहीं रुकना नहीं चाहता।… क्रुद्ध होने पर उससे अकेला कोई नहीं लड़ सकता, सिवा सहस्राक्ष इंद्र के, या देवकीपुत्र कृष्ण के। गायें हमारे किस काम की, या ढेर सारा धन? दुर्योधन पार्थ के जल में नाव की तरह डूबने को है! {CE 4.48.15ab, 16, 17}
+
+---
+
+## P2C06S55 · EXT. THE NORTHERN PLAIN, THE HERD — MORNING: TAILS IN THE AIR · ⏱ 0:38
+- **LOC:** LOC_VIRATA_PLAINS (the north; the stolen herd, a quarter of the army round it)
+- **CAST:** ARJ_X, UTR_C, DUR_V, X_SOLDIER_KURU, CR_COW, CR_APE_BANNER, CR_HORSE_UTTARA
+- **CE:** 4.48.18–23 (he announces his name; arrows like locusts 4.48.18; no ground, no sky 4.48.19; no mind to fight or to flee, "they worshipped his speed" 4.48.20; the conch, the bow, the beings on the banner 4.48.21–22; tails up, bellowing, the cows turn back to the south 4.48.23). NOT CE: the earth quakes *0895; gods and men shout *0897; the cowherds set free by hand *0889, App. I No. 43
+- **HOOK:** Saath hazaar gaayein, aur unhe koi haankta nahi: sirf ek aawaaz.
+- **MUSIC:** MUS_P2C06_AE, only after shot 05
+- **AMB:** the herd
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | ING | ARJ_X, UTR_C, DUR_V, X_SOLDIER_KURU | the king looks over his shoulder; behind him the monkey is as large as a house | (4.48.18) | — | wheels |
+| 02 | 5 | ING | X_SOLDIER_KURU | arrows like a cloud of locusts; the light goes brown; the ground is gone, the sky is gone; nobody is hit in the frame | (4.48.18–19) | — | SFX_ARROW_VOLLEY, as a wind |
+| 03 | 6×2 | F2V | X_SOLDIER_KURU | in the dusk under the arrows: a spearman with his mouth open; second half: he has forgotten the spear; he only follows the hand that shoots, like a man at a dance | (4.48.20) | L01 | the string, too fast to count |
+| 04 | 4 | F2V | ARJ_X, CR_APE_BANNER | the conch; the string; over his head the beings on the banner lift their faces and answer | (4.48.21–22) | — | SFX_CONCH_DEVADATTA; SFX_GANDIVA_TWANG; SFX_BANNER_BEINGS |
+| 05 | 4 | INS | CR_COW | one ear turns; one tail goes up; ten; a thousand | (4.48.23) | — | one low bellow, then all |
+| 06 | 5 | ING | CR_COW | LOCKED SHOT: from straight above: sixty thousand backs bend like a river and pour home to the south | (4.48.23) | — | SFX_HERD_HOME |
+| 07 | 4 | ING | CR_COW, ARJ_X, UTR_C, CR_HORSE_UTTARA | the same height: one single chariot goes against the stream, and the stream opens round it | (4.48.23; 4.49.1) | — | SFX_HERD_HOME, passing |
+
+**DIALOGUE**
+- L01 · VAI_A (V.O.) · VOX_00 · [dry wonder] उनका मन न लड़ने में था, न भागने में; मन ही मन वे पार्थ की फुर्ती की ही पूजा कर रहे थे। {CE 4.48.20}
+
+---
+
+## P2C06S56 · EXT. THE NORTHERN PLAIN — MORNING: YOUNG MEN IN FINE CLOTHES · ⏱ 1:00
+- **LOC:** LOC_VIRATA_PLAINS (the north)
+- **CAST:** ARJ_X, UTR_C, KRN_E, VIK_Z, X_SANGRAMAJIT, X_KING, X_SOLDIER_KURU, CR_HORSE_UTTARA, CR_HORSE_WAR
+- **CE:** 4.49.1–23 (the cows won, he turns on Duryodhana again 4.49.1; the Kurus fall upon him 4.49.2; "take me to the sūta's son" 4.49.4–5; Citrasena, Saṃgrāmajit, Śatrusaha, Jaya 4.49.7; as fire burns a wood 4.49.8; Vikarṇa's banner 4.49.9–10; Śatruṃtapa, a tree from a mountain-top 4.49.11–13; young men in fine clothes 4.49.15; leaves in spring 4.49.17; the red horses; Saṃgrāmajit 4.49.18; Karṇa like a tiger 4.49.19; twelve arrows, the horses, Virāṭa's son 4.49.20; arms, thighs, head, brow, neck 4.49.21–22; he leaves the front of the battle 4.49.23). NOT CE: Uttara: "why fight in vain?" *0902; the arrow-by-arrow duel App. I No. 44; his horses and bow lost App. I No. 45; the vīṇā simile *0908
+- **HOOK:** Uttara pehli baar dekhta hai ki yuddh mein marne waale bhi uski umar ke hote hain.
+- **MUSIC:** MUS_P2C06_AF; none under shot 06
 - **AMB:** SFX_AMB_BATTLE_NEAR
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | F2V | ARJ_X, UTR_A | MS — Devadatta; the boy clings to the rail | — | — | SFX_CONCH_DEVADATTA |
-| 02 | 8 | ING | ARJ_X, KRN_E | STY_ACTION — first clash; Karṇa pierced on arms, thighs, brow and neck — he wheels away | — | — | SFX_ARROW_VOLLEY |
-| 03 | 8 | F2V | ARJ_X, DRO_D | two-shot, chariot to chariot — Arjuna bows | — | L01 | — |
-| 04 | 8 | ING | ARJ_X, DRO_D | STY_ACTION — Droṇa looses twenty-odd arrows; Arjuna cuts every one in the air | — | — | SFX_ARROW_HIT_BRONZE |
-| 05 | 8 | ING | ARJ_X, ASW_B, KRP_B | STY_ACTION — beaten back | — | — | — |
-| 06 | 8×2 | F2V | ARJ_X, KRN_E | the return — two-shot, chariots circling | the sabhā debt | L02–L04 | — |
-| 07 | 8 | ING | ARJ_X, KRN_E | STY_ACTION — horses down; an arrow through the armour into the chest; Karṇa blacks out and is driven north | — | — | SFX_ARROW_HIT_FLESH |
-| 08 | 8×2 | ING | ARJ_X, BHS_V | a long, respectful, terrifying exchange — Bhīṣma falls senseless; his charioteer carries him out | — | — | — |
-| 09 | 8 | F2V | ARJ_X, DUR_D | MS — Duryodhana, pierced, spitting blood, runs; Arjuna's roar turns him | — | L05 | — |
+| 01 | 3 | ING | ARJ_X, UTR_C, X_SOLDIER_KURU | a wall of banners falls towards one chariot | (4.49.1–3) | — | the army's shout |
+| 02 | 7×2 | F2V | ARJ_X, UTR_C, KRN_E | he points with the end of the bow; second half: between the banners a golden elephant-rope, and under it Karṇa, who has seen them too | (4.49.4–5) | L01 | — |
+| 03 | 4 | ING | ARJ_X, X_KING, X_SOLDIER_KURU | four chariots throw themselves before Karṇa; the arrows go through the row as fire goes through a dry wood | (4.49.6–8) | — | SFX_ARROW_VOLLEY |
+| 04 | 4 | F2V | VIK_Z, ARJ_X | his banner falls across his own horses; for a moment Gāṇḍīva rests on him, and then looks elsewhere; he goes, fast [the moment is BRIDGE] | (4.49.9–10) | — | the string is not heard |
+| 05 | 3 | ING | X_KING, ARJ_X | King Śatruṃtapa rises to throw; cut: high above, a banner bends like a tree on a cliff, and goes over | (4.49.11–14) | — | a branch breaks |
+| 06 | 7×2 | F2V | X_SOLDIER_KURU, UTR_C | along the ground, slowly: a hand with rings, a border of good silk, hair that somebody combed this morning; faces as if asleep, no wound in the frame; second half: the boy looks at them from the driver's place; dry leaves blow over the cloth | (4.49.15–17) | L02 | silence; leaves |
+| 07 | 4 | ING | X_SANGRAMAJIT, KRN_E, CR_HORSE_WAR | red horses stand still; a younger man's face with old Adhiratha's kind mouth; an arrow leaves; cut to an umbrella that falls, and stay on Karṇa's face | (4.49.18) | — | everything stops |
+| 08 | 6 | ING | KRN_E, ARJ_X, UTR_C, CR_HORSE_UTTARA | he comes as a tiger comes at a bull; twelve shafts; the horses scream; one grazes the boy's arm, one stands in the rail beside his hand | (4.49.19–20) | — | SFX_ARROW_HIT_BRONZE |
+| 09 | 4 | ING | ARJ_X, KRN_E | the string to the ear; bolts; arms, thighs, brow, neck: each one a blow on bronze; no gore | (4.49.21–22) | — | SFX_ARROW_VOLLEY |
+| 10 | 4 | F2V | KRN_E | his chariot turns; he looks back once, not at Arjuna but at the fallen umbrella [BRIDGE] | (4.49.23) | — | THM_KARNA, four broken notes |
+
+**DIALOGUE**
+- L01 · ARJ_X · VOX_07 · [over the wheels; cold] पूरे वेग से चलो।… हाथी जैसे हाथी से, वह दुरात्मा सूतपुत्र मुझसे लड़ना चाहता है; दुर्योधन के सहारे से उसमें घमंड पैदा हुआ है। राजकुमार, मुझे उसी के पास पहुँचाओ! {CE 4.49.4cd, 5}
+- L02 · VAI_A (V.O.) · VOX_00 · [very quiet; as one speaks beside a cradle] पार्थ के मारे हुए वे नरवीर, वे युवक, सुंदर वस्त्रों में भूमि पर सो रहे थे: धन देने वाले, इंद्र जैसे बल वाले, इंद्र के पुत्र से युद्ध में हारे हुए। {CE 4.49.15a–d}
+
+---
+
+## P2C06S57 · EXT. THE NORTHERN PLAIN — MORNING: THAT IS KṚPA, THAT IS DROṆA · ⏱ 1:16
+- **LOC:** LOC_VIRATA_PLAINS (the north)
+- **CAST:** ARJ_X, UTR_C, KRP_B, DRO_D, ASW_B, DUR_V, KRN_E, BHS_V, CR_HORSE_UTTARA
+- **CE:** 4.50.1–23 (Karṇa gone, Duryodhana leads the rest 4.50.1; "against which division?" 4.50.3; Kṛpa's tiger-skin and blue flag 4.50.4–5; Droṇa's golden water-pot, "go round him… this is the eternal dharma" 4.50.6–7; he must strike first 4.50.8; Aśvatthāman's bow 4.50.9–10; Suyodhana's elephant 4.50.11–14; Karṇa's rope, "you know him already" 4.50.15–16; Bhīṣma: five stars, white umbrella, golden armour, "who seems to frighten my mind", "go to him last" 4.50.17–22; Uttara drives to Kṛpa 4.50.23). NOT CE: other banners (a bull, a lion's tail, five palms) *0910, *0911; the taunt to Karṇa App. I No. 46
+- **HOOK:** Yuddh ke beech ek ajeeb parichay: "yeh mere guru hain, inki parikrama karo." Aur jis se woh darta hai, woh uske dada hain.
+- **MUSIC:** MUS_P2C06_AG
+- **AMB:** SFX_AMB_BATTLE_NEAR, held far away
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | ING | DUR_V, KRP_B, DRO_D, ASW_B, BHS_V, KRN_E | the dust opens: six great chariots, each before its own army | (4.50.1–2) | — | — |
+| 02 | 5×2 | F2V | UTR_C, ARJ_X | the charioteer turns half round, sweat and dust on the new gold; second half: he waits for the order, the reins quite steady | (4.50.3) | L01 | — |
+| 03 | 6×3 | F2V | ARJ_X, KRP_B, DRO_D | he shows them one after another as one shows a village from a hill: tiger-skin, a blue flag; second third: a golden water-pot, and under it a white head that is looking at him; last third: "go round him": Uttara's open mouth [BRIDGE] | (4.50.4–8) | L02 | — |
+| 04 | 6×3 | F2V | ARJ_X, ASW_B, DUR_V, KRN_E | a bow on a banner; second third: the elephant with a hundred bells; last third: the rope; the golden point dances in the wind | (4.50.9–16) | L03 | bells |
+| 05 | 3 | INS | UTR_C | the scratch on his arm; the arrow in the rail beside it; he nods [BRIDGE] | (4.50.15) | — | — |
+| 06 | 8×3 | F2V | ARJ_X, BHS_V | five stars on blue; second third: a white umbrella, a golden helmet, a white beard, quite still, like the sun before a cloud; last third: Arjuna's face; for a moment he is eight years old | (4.50.17–23) | L04 | the battle goes silent; one breath |
+
+**DIALOGUE**
+- L01 · UTR_C · VOX_65 · [proud of his job; it is the first time he calls him by this name] जिष्णु, इस सुंदर रथ पर, मुझ सारथि के साथ, आप किस सेना की ओर जाएँगे? आप कहें, मैं चलूँगा। {CE 4.50.3}
+- L02 · ARJ_X · VOX_07 · [not in a hurry; "eternal dharma" as if it were a rule of the road] बाघ के चमड़े वाला रथ, नीली पताका: वे कृप हैं।… जिनके ध्वज पर सोने का सुंदर कमंडलु है, वे आचार्य द्रोण हैं। वीर, प्रसन्न मन से उनकी प्रदक्षिणा करो, बिना विरोध के; यही सनातन धर्म है। {CE 4.50.4–5a, 6, 7}
+- L03 · ARJ_X · VOX_07 · [friendly; friendly; then drily; then between his teeth] ध्वज पर धनुष: आचार्य के पुत्र, महारथी अश्वत्थामा, मेरे लिए सदा माननीय।… सोने के ध्वज पर हाथी: धृतराष्ट्र का पुत्र, राजा सुयोधन।… हाथी की सुंदर रस्सी: वैकर्तन कर्ण; उसे तुम पहले से जानते हो।… वह सदा मुझसे होड़ करता है। {CE 4.50.9–10b, 12, 15, 16d}
+- L04 · ARJ_X · VOX_07 · [slower and slower; he does not know that his voice has become a boy's voice] और पाँच तारों वाला नीला ध्वज, सिर पर निर्मल सफ़ेद छत्र: जो मेघ के आगे सूर्य जैसे आगे खड़े हैं,… जो मेरे मन को जैसे डरा देते हैं: वे शांतनु के पुत्र भीष्म हैं, हम सबके पितामह, राजलक्ष्मी से बँधे, दुर्योधन के वश में। उनके पास सबसे अंत में जाना। {CE 4.50.17ab, 18cd, 19cd, 20d, 21, 22ab}
+
+---
+
+## P2C06S58 · EXT. THE SKY OVER THE NORTHERN PLAIN — MORNING: SUDARŚANA · ⏱ 0:28
+- **LOC:** LOC_VIRATA_PLAINS (the north, and the sky over it)
+- **CAST:** IND_B, NAH_A, X_DEVA_SABHA, ARJ_X, UTR_C, KRP_B, X_SOLDIER_KURU
+- **CE:** 4.51.1–17 (the armies like clouds at the end of the hot season 4.51.1; Śakra on Sudarśana with the Viśve, Aśvins and Maruts 4.51.3; the sky as if without clouds, with planets 4.51.4; to see the weapons and the meeting of Bhīṣma and Arjuna 4.51.5; a hundred times a hundred thousand golden pillars 4.51.6; the thirty-three, the Fathers, the kings of old 4.51.8–10; the guardians' own vimānas 4.51.11–12; the scent of garlands 4.51.14; the dust settles, light everywhere, a scented wind serves the warriors 4.51.16). NOT CE: Pāṇḍu in a vimāna *0917
+- **HOOK:** Devta dekhne aate hain. Neeche sipahiyon ko sirf phoolon ki khushboo aati hai.
+- **MUSIC:** MUS_P2C06_AH
+- **AMB:** none
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | ING | X_SOLDIER_KURU | slow lines of men and elephants like clouds in a tired wind; the dust sinks as if somebody had let go of it; shafts of light through the ash | (4.51.1–2, 16) | — | the noise goes away |
+| 02 | 5×2 | F2V | IND_B, X_DEVA_SABHA | through the light: pillars, gold, more than the eye can hold; a palace that stands on nothing; second half: umbrellas and garlands, red and pale, over a crowd of calm faces | (4.51.3–15) | L01 | MUS_P2C06_AH |
+| 03 | 4 | F2V | NAH_A, IND_B | among the kings of old, one without a single ornament: we have seen him as a python (B17); beside him the lord of the gods, and he looks at only one chariot | (4.51.9) | — | — |
+| 04 | 3 | F2V | X_SOLDIER_KURU | a spearman lifts his face: flowers? there are no flowers here | (4.51.14, 16) | — | — |
+| 05 | 7 | F2V | ARJ_X, UTR_C, KRP_B | he does not look up; he knows this scent, he lived in it for five years; he smiles [BRIDGE], nods to the boy; before them a blue flag on a tiger-skin chariot | (4.50.23; 4.51.16) | — | wheels begin |
+
+**DIALOGUE**
+- L01 · VAI_A (V.O.) · VOX_00 · [light; the first soft sentence of the day] वहाँ दिव्य मालाओं की पवित्र गंध सब ओर फैल गई, जैसे वसंत के आरंभ में फूले हुए वनों की। {CE 4.51.14}
+
+---
+
+## P2C06S59 · EXT. NORTHERN PLAIN — ONE CHARIOT AGAINST ALL — ELEVATION #5 · ⏱ 3:15
+- **LOC:** LOC_VIRATA_PLAINS (day)
+- **CAST:** ARJ_X, UTR_C, KRN_E, DRO_D, ASW_B, KRP_B, BHS_V, DUR_V, CR_APE_BANNER, X_SOLDIER_KURU
+- **CE:** 4.52–4.60 (kept from the old design; B37 and B38 will rewrite it; Droṇa 4.53.15–18; the sabhā debt 4.55.1–5, 4.55.7–8, 4.55.13; Karṇa struck through the chest 4.55.23–25; Bhīṣma carried off senseless 4.59.44; Duryodhana 4.60.15–19)
+- **HOOK:** Sabha ka hisaab — Karṇa se, isi maidan mein.
+- **MUSIC:** MUS_P2C06_I (THM_WAR with THM_ARJUNA on top)
+- **SFX:** SFX_ARROW_VOLLEY, SFX_CHARIOT_ROLL, SFX_ARROW_HIT_BRONZE
+- **AMB:** SFX_AMB_BATTLE_NEAR
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 8 | F2V | ARJ_X, DRO_D | two-shot, chariot to chariot — Arjuna bows | — | L01 | — |
+| 02 | 8 | ING | ARJ_X, DRO_D | STY_ACTION — Droṇa looses twenty-odd arrows; Arjuna cuts every one in the air | — | — | SFX_ARROW_HIT_BRONZE |
+| 03 | 8 | ING | ARJ_X, ASW_B, KRP_B | STY_ACTION — beaten back | — | — | — |
+| 04 | 8×2 | F2V | ARJ_X, KRN_E | the return — two-shot, chariots circling | the sabhā debt | L02–L04 | — |
+| 05 | 8 | ING | ARJ_X, KRN_E | STY_ACTION — horses down; an arrow through the armour into the chest; Karṇa blacks out and is driven north | — | — | SFX_ARROW_HIT_FLESH |
+| 06 | 8×2 | ING | ARJ_X, BHS_V | a long, respectful, terrifying exchange — Bhīṣma falls senseless; his charioteer carries him out | — | — | — |
+| 07 | 8 | F2V | ARJ_X, DUR_V | MS — Duryodhana, pierced, spitting blood, runs; Arjuna's roar turns him | — | L05 | — |
 
 **DIALOGUE**
 - L01 · ARJ_X · VOX_07 · [gently, bowing] हम वन में रहकर ऋण चुकाने आए हैं — आप हम पर क्रोध न करें, गुरुदेव। आप पहले प्रहार करें — उसके बाद ही मैं करूँगा। {CE 4.53.16–17}
@@ -1449,7 +1568,7 @@
 
 ---
 
-## P2C06S55 · EXT. NORTHERN PLAIN — SAMMOHANA AND THE DOLLS' CLOTHS · ⏱ 2:00
+## P2C06S60 · EXT. NORTHERN PLAIN — SAMMOHANA AND THE DOLLS' CLOTHS · ⏱ 2:00
 - **LOC:** LOC_VIRATA_PLAINS (day)
 - **CAST:** ARJ_X, UTR_A, BHS_V, DRO_D, KRP_B, KRN_E, ASW_B, DUR_D, X_SOLDIER_KURU
 - **CE:** 4.61 (sammohana and the conch 4.61.8–11; the cloths 4.61.12–14; Uttara 4.61.15; Bhīṣma's horses 4.61.17–18; "bind him" — "where was your valour" 4.61.20–22; Arjuna honours his gurus 4.61.25)
@@ -1475,7 +1594,7 @@
 
 ---
 
-## P2C06S56 · INT. VIRĀṬA'S HALL — THE DROP OF BLOOD · ⏱ 2:15
+## P2C06S61 · INT. VIRĀṬA'S HALL — THE DROP OF BLOOD · ⏱ 2:15
 - **LOC:** LOC_VIRATA_COURT (day)
 - **CAST:** VRT_A, YUD_F, DRP_E, X_MATSYA_COURT
 - **CE:** 4.63 (Kaṅka on dice 4.63.33–35; "see what my son did" 4.63.36; Bṛhannaḍā 4.63.37; Virāṭa's anger 4.63.38–40; Indra and the Maruts 4.63.41–42; the strike 4.63.43–45; the golden vessel 4.63.46–47; the whisper 4.63.52–54)
@@ -1505,7 +1624,7 @@
 
 ---
 
-## P2C06S57 · INT. VIRĀṬA'S HALL — THE THIRD DAY — FIVE MEN ON THE THRONES · ⏱ 2:00
+## P2C06S62 · INT. VIRĀṬA'S HALL — THE THIRD DAY — FIVE MEN ON THE THRONES · ⏱ 2:00
 - **LOC:** LOC_VIRATA_COURT (day)
 - **CAST:** YUD_G, BHM_G, ARJ_I, NAK_G, SAH_G, DRP_F, VRT_A, UTA_A
 - **CE:** 4.65–4.67 (bathed, in white, on the kings' seats 4.65.1–3; "why on the throne?" 4.65.5–6; "worthy of Indra's seat" 4.65.7–9; "which is Arjuna?" 4.66.1–2; Arjuna names them 4.66.3–9; "like beings in the womb" 4.66.10; Uttarā as daughter-in-law 4.67.1–6)
@@ -1542,6 +1661,7 @@
 * **Uttara aur Bṛhannaḍā (S32–S38):** hansi kabhi **Bṛhannaḍā ke hone par nahi**: sirf ulte kavach par, aur sainik "bina jaane" (4.36.28). Arjuna Draupadī ko **sikha kar nahi bhejte** (*0623): ve khud aage aati hain (4.34.10). Uttara ka "main klība se baat nahi karta" nahi (*0626–*0628). Bhaagte Uttara ke mooh mein **"main tumhara daas", pair pakadna, "maa", kaanji peena nahi** (*0652–*0657, *0668–*0676): sirf sona, vaidūrya, rath, haathi (4.36.39–40). Kuru mein yahan **koi naam lekar nahi bolta** (*0660–*0666); Droṇa agle scene mein (4.37). Rajkumari ka sharir-varnan nahi (*0629–*0633): woh bachchi hai. Gwalon ki maar sirf awaaz se. Kesh wala shot 2 second, aur haath turant khulta hai.
 * **Śamī (S39–S46):** "klīb" **mazaak nahi**: Droṇa, Uttara aur khud Arjuna kehte hain, seedhe. Shav **kabhi nahi dikhta**; tane par sirf dhoosar, khaali rassiyan [DESIGN]. Ped se dhanush **khole** jaate hain, kaate nahi (4.38.16). Droṇa ki paheli aur Bhīṣma ka ishaara nahi (*0683, *0686). Naam **das**, gyarah nahi (App. I No. 37). Yudhiṣṭhira ke khoon wali pratigya yahan nahi (*0741). Utarte sirf **kangan** hain, kundal nahi (*0763); woh khud utaarte hain. Astra haath jodkar nahi aate (*0764–*0766). Rath aakaash se nahi girta (*0772): Uttara ka hi rath hai, sirf dhwaj badalta hai. Shankh ka naam aur "Hanumān" sunai nahi dete (*0783; 4.41.3). `P2C06S46-05` LOCKED: Film 3 mein isi kon se Arjuna baithega (6.23.47).
 * **Kuruon ka jhagda (S47–S52):** Droṇa ka apmaan **Duryodhana** karta hai (4.42), Karṇa nahi (*0810). Karṇa aur Aśvatthāman **talwar nahi kheenchte** (App. I No. 42); Karṇa Kṛpa ko "bhiksha maango" nahi kehta (App. I No. 41); jaati ka taana nahi (*0842). Sabha ka naam aata hai to **koi purana shot nahi kaata jaata**: sirf jhuke hue sir. Ginti Bhīṣma karte hain, unka "mat" hai (4.47.4); adhik maas ka formula nahi (*0855); "sandhi karo" nahi (*0858); "ek gaon bhi nahi" nahi (*0859). `P2C06S49-05` LOCKED: Film 3 mein isi gole ke beech Abhimanyu (7.45.19).
+* **Do baan (S53–S58):** baan se pranaam **sirf Droṇa ko** (4.48.6–7; *0871, *0872 nahi). Raja ke peechhe lagne ki baat **Droṇa** karte hain (4.48.14), Bhīṣma nahi (*0886). Gaayein **sirf aawaaz se** lautti hain (4.48.22–23); gwaale chhudaane ka scene nahi (App. I No. 43). Mare hue yuvak: koi ghaav nahi, koi sangeet nahi. Karṇa ka rath, ghode, dhanush yahan nahi toote (App. I No. 45). Arjuna ke sir par mukut nahi: *kirīṭin* yahan naam hai. Vimaan mein Pāṇḍu nahi (*0917). `P2C06S54-01` LOCKED: Film 3 (6.23.21–22).
 * **"Yah Bhīma hai" — Duryodhana ka anumaan CE 4.24–4.29 mein nahi.** Jasoos sirf "adrishya gandharvon" ki baat karte hain (4.24.20); Duryodhana sirf samay ki chinta karta hai (4.25.3–6).
 * **Urvaśī ka shaap — nahi** (Āraṇyaka App. I No. 6). Bṛhannaḍā = Arjuna ki apni chuni hui pratigya (4.2.21–22).
 * Uttara-gograhaṇa mein Karṇa ki maut nahi — do baar ghayal hokar hatna (4.49.23, 4.55.25). Kīcaka-vadh mein Draupadī ka "naachna" — nahi.

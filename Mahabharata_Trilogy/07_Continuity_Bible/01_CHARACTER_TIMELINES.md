@@ -97,7 +97,7 @@ Where the CE is silent, the detail is [DESIGN]. It is still locked.
 | ARJ_Z | 3.232.21 – 3.235.25 ; 3.253.17 – 3.256.30 ; 3.295.11 – 3.298.28 | 52 to 53 | 50–51 | beard, matted locks tied up | uncuttable armour worked with river-gold (3.233.2) over bark and deerskin; two quivers, Gāṇḍīva | the kirīṭa; Indra's armour (ARJ_Y) | Against the gandharvas, after Jayadratha, and at the lake (3.295.12); there also a sword (3.296.21). It is put on over the bark, never instead of it |
 | ARJ_G | 4.10.1 – 4.35.18 ; 4.63.1 – 4.64.37 | 53 to 54 | 51–52 | long hair spread loose (4.10.2) with one braid in it (4.2.22; 4.10.5; 4.36.27); smooth face [DESIGN] | a woman's ornaments, big earrings, long gold-set conch bangles (4.10.1); two red garments when he runs (4.36.27) | weapons, kirīṭa, a claim that bangles "hide" the scars | Bṛhannaḍā |
 | ARJ_Q | 4.35.19 – 4.40.23 | 54 | ~52 | loose hair with one long braid (4.36.27); smooth face [DESIGN] | the bangles, the earrings, the two red garments (4.36.27), and a costly coat of armour that Uttara buckles on (4.35.19) | kirīṭa, Gāṇḍīva in the look | From the chariot yard to the foot of the śamī |
-| ARJ_X | 4.40.23 – 4.62.11 | 54 | ~52 | smooth face; **white cloth tied over curly black hair (4.40.24)** | bright hand-guards (4.40.23), the coat of armour and a sword (4.41.6), the earrings, the two red garments girded tight, Gāṇḍīva; the quivers are tied to the chariot (4.40.4) | bangles; the crown on his head [the CE calls him *kirīṭin* here, 4.49.2, as a name; read again at B36] | The battle in Virāṭa's plain |
+| ARJ_X | 4.40.23 – 4.62.11 | 54 | ~52 | smooth face; **white cloth tied over curly black hair (4.40.24)** | bright hand-guards (4.40.23), the coat of armour and a sword (4.41.6), the earrings, the two red garments girded tight, Gāṇḍīva; the quivers are tied to the chariot (4.40.4) | bangles; the crown on his head [read at B36: in all ten places from 4.49.2 to 4.61.29 *kirīṭin* / *kirīṭamālī* is a name; no verse puts a crown on him here] | The battle in Virāṭa's plain |
 | ARJ_H | 5.150 – 11 | 55 | ~53 | short beard with first grey [DESIGN]; the kirīṭa over a white cloth | bronze-scaled armour, Gāṇḍīva, two quivers, Devadatta | bangles | The war |
 | ARJ_I | 4.65.1 – 5 ; 12 – 15 | 54 to 72 | 52–70 | trimmed beard, grey at the temples | kirīṭa, white silk, gold border | | |
 | ARJ_J | 16 – 18 | 91 | ~89 | white hair and beard | bark cloth; Gāṇḍīva until Agni asks for it back (17.1.33–40) | Gāṇḍīva after 17.1.40 | |
@@ -204,7 +204,7 @@ His armour is another clock. It is not metal and not worn: it is skin that gleam
 | DUH_Z | 3.230.4 – 3.235.25 | 52 | ~51 | beard | bronze-scaled cuirass over red-and-black silk, quiver, bow | | The lake |
 | DUH_C | 6 – 8 ; 15 ; 18 | 55 | ~54 | | bronze armour, sword, mace | | |
 | VIK_A | 1.107.34 – 8 | 22 to 55 · looks 28–40 | looks 28–40 (truly 21–54) | clean, boyish | white-and-saffron silk | | Karṇa calls him childish (2.61.30–32) |
-| VIK_Z | 3.230.4 – 3.231.10 | 52 · looks 28–40 | looks 28–40 (truly 51) | clean, boyish | bronze cuirass over white-and-saffron silk | | Karṇa escapes on his chariot (3.230.31) |
+| VIK_Z | 3.230.4 – 3.231.10 ; 4.33.1 – 4.62.11 | 52 · looks 28–40 | looks 28–40 (truly 51) | clean, boyish | bronze cuirass over white-and-saffron silk | | Karṇa escapes on his chariot (3.230.31). On Virāṭa's plain his banner is cut down (4.49.10) |
 | YUY_A | 1.107.36 – 1.123.78 | 14 to 15 | 13–14 | | plain cotton | | |
 | YUY_B | 5.150 – 17 | 55 to 91 | 54–90 | | bronze armour, spear; later an elder | | |
 | SHK_A | 1.103.9 – 1.103.17 | -2 | ~18 | clean-shaven | Gandhāra wool cloak, silver earrings | dice (none yet) | He brings his sister |
@@ -423,14 +423,14 @@ These people have one look, or two far apart. The window is what matters.
 | NRB_A | 3.186.82 – 3.187.48 | — | ageless | The child of the one ocean. Kṛṣṇa's half smile and Kṛṣṇa's voice [DESIGN]; the lips stay closed when he speaks |
 | KTY_A | 3.239.21 – 3.240.28 | — | ageless | Made for one errand: she goes, brings, takes back, bows, and is gone (3.240.28) |
 | AGT_A | 3.158.52 – 3.158.57 | — | ageless | Only as Kubera tells it; his own tales (3.94–3.103) are series S19 |
-| NAH_A | 3.178.33 – 3.178.45 ; 5 | — | ageless | King of heaven on the litter; the ornaments fall (3.178.38); freed, the same face with no ornament. His full story is Udyoga 5.11–5.17 |
+| NAH_A | 3.178.33 – 3.178.45 ; 4.51.9 – 4.51.17 ; 5 | — | ageless | King of heaven on the litter; the ornaments fall (3.178.38); freed, the same face with no ornament; so he stands among the kings on Indra's vimāna (4.51.9). His full story is Udyoga 5.11–5.17 |
 | JYD_A | 3.248 – 3.256.9 | 52 | ~50 |  |
 | JYD_C | 3.256.9 – 3.256.24 | 52 to 53 | 50–51 | Five tufts of hair (3.256.9) |
 | JYD_D | 3.256.24 – 3.256.30 ; 7.41.11 – 7.41.17 | 53 | ~51 | His tapas at Gaṅgādvāra: thin, the veins showing (7.41.12). The second window is Saṃjaya's flashback |
 | JYD_B | 5 – 7 | 55 | ~53 | |
 | BRA_A | 3.295 – 3.299 | — | 50 | |
 | IND_A | 3.38.28 – 3.38.45 | — | ageless | |
-| IND_B | 1.57 – 1.225 ; 3.42 – 3.172 ; 3.290.18 – 3.290.20 ; 3.294.39 – 3.294.39 ; 18 | — | ageless | |
+| IND_B | 1.57 – 1.225 ; 3.42 – 3.172 ; 3.290.18 – 3.290.20 ; 3.294.39 – 3.294.39 ; 4.51.3 – 4.59.39 ; 18 | — | ageless | |
 | IND_C | 3.294 | — | old | |
 | SHV_A | 3.40.1 – 3.40.61 ; 3.163.19 – 3.163.39 | — | ageless | |
 | SHV_B | 3.39.1 – 3.41.26 ; 3.163.40 – 3.163.53 ; 3.172.14 ; 3.256 ; 5 – 10 | — | ageless | |

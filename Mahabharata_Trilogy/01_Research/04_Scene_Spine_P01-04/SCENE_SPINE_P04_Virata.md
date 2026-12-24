@@ -765,14 +765,19 @@ VI-04-06 · Title · TAG · CE ref
 - Lines (CE): Droṇa: "That is Pārtha's banner-top; that roar like a rain-cloud; the monkey howls (4.48.3–5). These two arrows have landed together at my feet, and two more have passed me, brushing my ears. Having lived in the forest and done superhuman deeds, Pārtha salutes me and asks after me in my ear" (4.48.6–7).
 - ⚠ Not CE: arrow-salutes to Bhīṣma and Kṛpa too (*0871–*0872); Droṇa's extra praise (*0873–*0883).
 - Film: a signature CE image — the salute goes to Droṇa only.
+- Film: B36.1. Ganguli: Section LIII.
 
 **VI-08-05 · "No fight without the prize"; the cows turn** · `MAIN` · CE 4.48.8–23
-- Lines (CE): Arjuna: "Hold the horses at bow-shot while I look for the lowest of the Kuru line (4.48.8–9). Droṇa, Drauṇi, Bhīṣma, Kṛpa, Karṇa are here — I don't see the king. He is going off with the cows by the southern road, thinking of his own life (4.48.10–11). Leave this division and go where Suyodhana is; there is no fight without the prize. When I've beaten him I'll come back with the cows" (4.48.12).
+- Lines (CE): Arjuna: "Hold the horses at bow-shot while I look for the lowest of the Kuru line (4.48.8–9). Droṇa, Drauṇi, Bhīṣma, Kṛpa, Karṇa are here — I don't see the king. He is going off with the cows by the right-hand road, thinking of his own life (4.48.10–11). Leave this division and go where Suyodhana is; there is no fight without the prize. When I've beaten him I'll come back with the cows" (4.48.12).
 - Uttara drives towards Duryodhana (4.48.13). Lines (CE): Droṇa: "Bībhatsu won't stop short of the king; let's fall on his rear (4.48.14–15). No one could fight him alone except the thousand-eyed god or Kṛṣṇa Devakī's son (4.48.16). Duryodhana is about to sink like a boat in Pārtha's water" (4.48.17).
 - Announcing his own name, Bībhatsu covers that force with arrows like locusts; no ground or sky can be seen (4.48.18–20).
 - He blows the conch, twangs the bow, urges on the beings on his banner; the cows raise their tails, bellow, turn back and head south (4.48.21–23).
 - ⚠ Not CE: the cowherds sent home with the cows (App. 43; *0898); Uttara: "the cows are won, why fight in vain?" (*0902).
 - Film: the cattle turning is a CE visual — the sound alone turns them.
+- Narration (CE), exact: "Their mind was neither on fighting nor on fleeing; in their hearts they only worshipped Pārtha's speed" (4.48.20).
+- ⚠ 4.48.8 *hayān saṁyaccha… yāvat samīkṣe* is the seed of 6.23.21–22. *nirāmiṣam*: *āmiṣa* is the prey of a lion or hawk, then any prize.
+- ⚠ *dakṣiṇaṁ mārgam* (4.48.11) can be "right-hand" or "southern"; the cows go south (*diśam… dakṣiṇām*, 4.48.23).
+- Film: B36.2, B36.3. Ganguli: Section LIII (gives Droṇa's speech to Kṛpa).
 
 **VI-08-06 · Karṇa's brother falls; Karṇa runs** · `MAIN` · CE 4.49
 - The cows won, Arjuna again makes for Duryodhana; the Kuru heroes fall on him (4.49.1–2). Lines (CE): Arjuna: "Take me to the evil sūta's son who wants to fight me like elephant against elephant, proud from leaning on Duryodhana" (4.49.3–5).
@@ -781,6 +786,8 @@ VI-04-06 · Title · TAG · CE ref
 - Karṇa rushes in like a tiger at a bull, hits Arjuna with twelve arrows, wounds the horses and Virāṭa's son (4.49.19–20). Arjuna pierces his arms, thighs, head, forehead and neck (4.49.21–22). Karṇa leaves the front of the battle and goes, burning from the arrows (4.49.23).
 - ⚠ Not CE: an extended first Karṇa–Arjuna duel (App. 44); Karṇa's horses and charioteer killed and bow cut (App. 45); a list of princes defending Karṇa (*0908).
 - Film: Karṇa's first defeat — CE has him leave the field. Saṃgrāmajit is "Vaikartana's brother" (4.49.18).
+- Narration (CE), exact: "Killed by Pārtha, those heroes, young men in fine clothes, slept on the ground: givers of wealth, in strength like Vāsava, defeated by Vāsava's son" (4.49.15).
+- Film: B36.4. Ganguli: Section LIV.
 
 **VI-08-07 · Arjuna names the banners** · `MAIN` · CE 4.50
 - Lines (CE): Uttara: "Which division will you go against?" (4.50.1–3).
@@ -788,6 +795,8 @@ VI-04-06 · Title · TAG · CE ref
 - Uttara drives to Kṛpa (4.50.23).
 - ⚠ Not CE: fuller banner lists — Kṛpa's bull, Aśvatthāman's lion-tail, Bhīṣma's five palms (*0909–*0911); Aśvatthāman taunting Karṇa and the five surrounding Arjuna (App. 46); the long battle-piece with arrow-counts (App. 45).
 - Film: CE production design for banners. Two more CE banner images come later: Droṇa's golden altar (4.53.1) and Bhīṣma's golden palm (4.56.1).
+- ⚠ Seed of 7.66.31–33 (he goes round Droṇa: "you are my guru, not my enemy"). "You know him already" (4.50.15): Karṇa has just hit Uttara (4.49.20).
+- Film: B36.5. Ganguli: Section LV.
 
 **VI-08-08 · The gods come to watch** · `MAIN` · CE 4.51
 - The Kuru divisions move like clouds at the end of the hot season (4.51.1–2).
@@ -795,6 +804,8 @@ VI-04-06 · Title · TAG · CE ref
 - The thirty-three gods, gandharvas, rākṣasas, serpents, pitṛs and maharṣis; kings Vasumanas, Balākṣa, Supratardana, Aṣṭaka, Śibi, Yayāti, Nahuṣa, Gaya, Manu, Kṣupa, Raghu, Bhānu, Kṛśāśva, Sagara and Śala (4.51.8–10). The vimānas of Agni, Īśa, Soma, Varuṇa, Prajāpati, Dhātṛ, Vidhātṛ, Kubera, Yama, Alambuṣā, Ugrasena and Tumburu (4.51.11–12). Divine perfumes, umbrellas and garlands fill the sky (4.51.13–17).
 - ⚠ Not CE: Pāṇḍu watching from a vimāna, and the longer audience list (*0917).
 - Film: a big CE spectacle shot. Pāṇḍu is not in it.
+- Narration (CE), exact: "The holy scent of divine garlands spread there on every side, as of forests flowering at the beginning of spring" (4.51.14).
+- Film: B36.6. Ganguli: Section LVI.
 
 ---
 

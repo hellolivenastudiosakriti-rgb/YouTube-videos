@@ -918,8 +918,17 @@ How to read a note:
 - **HOOK@169:** Droṇa: "These two arrows have landed together at my feet, and two more have passed me, brushing my ears" (4.48.6–7). The salute goes to Droṇa only.
 - **SET@170:** Arjuna: "there is no fight without the prize" (4.48.12). He blows the conch and twangs the bow; the cows raise their tails, bellow, turn back and head south (4.48.21–23). The sound alone turns them.
 - **SET@171:** Arjuna kills the red horses of Karṇa's brother and cuts off Saṃgrāmajit's head with one arrow (4.49.18). Karṇa strikes back and is pierced; he leaves the field (4.49.19–23). This is his first defeat.
-- **HOOK@172:** Arjuna names the banners: "The golden water-pot on the banner is the ācārya Droṇa: go round him keeping him on your right" (4.50.4–5). Śakra arrives on the vimāna Sudarśana with the gods to watch (4.51.3–5).
+- **HOOK@172:** Arjuna names the banners: "The golden water-pot on the banner is the ācārya Droṇa: go round him keeping him on your right" (4.50.6–7). Śakra arrives on the vimāna Sudarśana with the gods to watch (4.51.3–5).
 - **Not CE:** arrow-salutes to Bhīṣma and Kṛpa too (*0871–*0872); Pāṇḍu watching from a vimāna (*0917).
+- **Notes from the screenplay (24 Dec):**
+  - Six scenes, 5:00, 13 spoken lines, 56 pādas checked. Speech 62%: action, with one quiet human thing in each scene. CE 4.48.1–4.51.17: the gods close the sequence.
+  - "Hold the horses… while I look" (4.48.8) is the seed of 6.23.21–22: `P2C06S54-01` is locked for Film 3.
+  - "Go round him" (4.50.7) comes back in 7.66.31–33.
+  - The dead young men (4.49.15) are in the narrator's words, without music and without a wound; Uttara sees them.
+  - "Like a boat" is spoken by Droṇa (4.48.17); Ganguli gives the speech to Kṛpa.
+  - *Kirīṭin* is a name here; no crown on ARJ_X. Vikarṇa: look VIK_Z again.
+  - Production: `P2C06` old S53 (0:30) and the first two shots of old S54 become S53–S58 (5:00); the rest of old S54 is S59 (3:15, for B37 and B38); old S55–S57 are now S60–S62. `P2C06` ≈124:00 – 182:30. Part 2 is 237:30.
+- **Screenplay:** `../03_Screenplays/1B/B36_Do_Baan.md` (v1, 24 Dec).
 
 **B37 · Kṛpa, Droṇa, Aśvatthāman, Karṇa (2:53–3:00)**
 - **HOOK@173 · Kṛpa:** thrown from his place by his rearing horses; Arjuna does not strike him (4.52.8–10). His armour is broken without hurting his body, "like a snake that has shed its skin" (4.52.11–14). The thirteen arrows (4.52.18–23).

@@ -225,6 +225,11 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C06_AA | The golden banner (S46-01, 02) | FLOW | wheels as rhythm, one horn far off, then a wordless choir that opens like fire on the banner; cut off in full flight by the conch | 0:09 |
 | MUS_P2C06_AB | The dot in the dust (S47 to S51) | FLOW | one low heartbeat on a skin drum, nothing else; a hair faster in each scene; it stops dead on the shot from above (S49-05) and goes on; in S51 only every second beat | 3:00 |
 | MUS_P2C06_AC | "I will stay behind the whole army" (S52-06) | FLOW | THM_BHISHMA on low strings, one phrase, while the army opens; over it the first two notes of THM_ARJUNA from far away | 0:14 |
+| MUS_P2C06_AD | The pupil's greeting (S53, S54) | FLOW | the heartbeat of _AB becomes hooves; on the two arrows it stops; one soft plucked note, then a second, like a bow of the head; the hooves come back with S54-04 | 1:20 |
+| MUS_P2C06_AE | The herd goes home (S55-06, 07) | FLOW | only here, for ten seconds: THM_MAIN on high strings over thousands of bells, wide and happy | 0:12 |
+| MUS_P2C06_AF | The first fight (S56-01 to 05, 08 to 10) | FLOW | THM_WAR without brass, dry drums; cut to nothing on the young men (S56-06, 07); after it only the drums, and at the end four broken notes of THM_KARNA | 0:40 |
+| MUS_P2C06_AG | Six banners (S57) | FLOW | six bars, one colour for each banner: an old low string, a temple-like bell-metal bowl, a tight high string, a slow nagara, a bansuri, and for the sixth nothing but a held breath and one cello note of THM_BHISHMA | 1:10 |
+| MUS_P2C06_AH | Sudarśana (S58) | FLOW | wordless choir very high and far, like light; no drums; it closes like a door when the wheels begin | 0:22 |
 | MUS_P2C07_A | Wedding at Upaplavya | FLOW | joyous wedding song with wordless women's chorus, shehnai, drums | 2:00 |
 | MUS_P2C07_B | Kṛṣṇa's choice | FLOW | THM_KRISHNA, a small smile in music | 1:30 |
 | MUS_P2C07_C | Śalya trapped | FLOW | ironic feast cue | 1:00 |
@@ -483,6 +488,8 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | SFX_BANGLES_OFF | The conch bangles come off (4.40.23) | EL | thick shell bangles slid over a hand one after another, a soft knock on wood as they are laid down, then silence | 5s |
 | SFX_ROPE_UNTIED | Old ropes and cloths untied (4.38.16) | EL | dry stiff old rope pulled through a knot, heavy cloth unrolled, leaves, close | 4s |
 | SFX_WATER_SKIN | A water-skin drips on a shield (S52) [DESIGN] | EL | single slow drops from a leather water-skin onto a bronze shield lying on the ground, a little water in it, open plain; the same interval as SFX_WATER_CLOCK | 10s LOOP |
+| SFX_BANNER_BEINGS | The beings on the ape banner roar (4.48.4, 21–22) | EL | an enormous inhuman monkey roar with many strange voices under it, high above the listener, like wind in a huge sail; no lion sample | 5s |
+| SFX_HERD_HOME | Sixty thousand cows turn home (4.48.23) | EL | a vast herd of humped cattle bellowing and trotting home together, tens of thousands of hooves on dry grassland, hundreds of small brass bells, seen from high above; joyful, not frightened | 12s |
 | SFX_LAUGH_GIRLS | The girls laugh (4.35.18) | EL | a dozen girls of twelve to fifteen laughing until they cannot stand, friendly, anklets and bangles, a stone court | 5s |
 | SFX_LAUGH_SOLDIERS | Some soldiers laugh (4.36.28) | EL | rough laughter of a few dozen men outdoors, that thins out man by man into silence, wind | 5s |
 | SFX_HOOVES_GROUND | Chariot touches the earth | EL | a sound like a bone breaking under the earth, then hooves hitting ground | 3s |
