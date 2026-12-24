@@ -400,7 +400,14 @@
    - 3.23.28 ka "aag ka astra" = Sudarśana (1.216.21 ke hi shabd). Bandar jaisa dānava = Dvivida (5.128.41), S16 mein naam nahi.
    - **"pic" sirf woh second hain jin par koi awaaz nahi chalti**; V.O. ke neeche ki tasveer dobara mat gino.
 
-**Ab ka kadam:** Film 1A aur 1B poori; S16 poora. Aage: S17 (Nala, VA-04-01..20), phir S18–S31. Uske baad A12–A36 ki OTT lines.
+125. **S17 likha gaya (24 Dec): पुण्यश्लोक, Nala aur Damayantī** (`03_Screenplays/Series_1B/S17_Punyashloka.md`, 3.50–3.77, 878 shlok, 87 scenes, 160:15). Paanch bhaag; chaaho to paanch alag episode bhi ban sakte hain.
+   - Film (B10) mein yeh katha kathputli hai; series mein kathputli pehle minute mein asli insaan banti hai, phir poori live action.
+   - 28 naye looks aur 9 nayi jagahein sirf `Series_1B/00_SERIES_BIBLE.md` mein. Sunandā = `SNN_A` (`SND_A` S13 ka hai).
+   - **Seekh:** likhne ke baad har line ko uske shlok ke bagal mein rakh kar padho. Isse nikla: "राजर्षि" (shlok mein *rājarṣabha*), Agni ka var 3.54.30 (31 nahi), aur "kathakaar pehli baar raja kehta hai" jaisa galat daawa.
+   - Bṛhadaśva Nala ko "वह" kehte hain; Kali par krodh rokne ke baad (3.70.35 se) "वे".
+   - 3.69.6 kabhi 3.69.7 ke bina nahi; Part 1 aur 3 ke ant mein help-line card.
+
+**Ab ka kadam:** Film 1A aur 1B poori; S16 aur S17 poore. Aage: S18 (Pulastya ke tīrtha, VA-05-02), phir S19–S31. Uske baad A12–A36 ki OTT lines.
 
 **आपकी तरफ़ से अभी बाकी:**
 - CE की उलझनें (दोनों Story Design फ़ाइलों का सेक्शन 7)।
@@ -575,14 +582,14 @@ The full trailer scene list for both films is in the private file `past_decision
 | Scene spines, 716 cards, every verse covered | `01_Research/04_Scene_Spine_P01-04/` + `check_coverage.py` | Done |
 | Design registers: characters and ages, props/chariots/banners, sets, creatures, reusable kits, generated reuse lists | `05_Design_Registers_P01-04/` + `tools/build_registers.py` | Done |
 | Story Design Document 1A/1B: sequences, beat/drop maps, characters, mirrors, series tables, CE knots, not-shown lists | `06_Story_Design_P01-04/` + `tools/check_story.py` | Done |
-| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **1A done:** A01–A36 (0:00–3:15: the first half, then A17–A36). **Series 1A done:** S01–S15 and S00 (`03_Screenplays/Series_1A/`). **1B:** `03_Screenplays/1B/`, **B01–B42 done (complete)**. **Series 1B:** `03_Screenplays/Series_1B/`, S16 done (24 Dec), S17–S31 to come |
+| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **1A done:** A01–A36 (0:00–3:15: the first half, then A17–A36). **Series 1A done:** S01–S15 and S00 (`03_Screenplays/Series_1A/`). **1B:** `03_Screenplays/1B/`, **B01–B42 done (complete)**. **Series 1B:** `03_Screenplays/Series_1B/`, S16 and S17 done (24 Dec), S18–S31 to come |
 
 ### 5. Next step: the screenplay
 
 The Story Design Documents are done, and the Captain confirmed the lengths and the long Nala and Rāma mirrors (19 Dec 2026). A04 was written first as the tone sample; then A01, A02, A03, A05, A06, A07, A08, A09, A10, A11, A12, A13, A14, A15, A16, A17, A18, A19, A20, A21, A22, A23, A24 and A25. 1A is written from 0:00 to 2:13 (the INTERVAL, then A17–A18).
 
 1. **The tone is locked** (3.7): register B, and the one Sanskrit line is the vow.
-2. **1A and 1B are done (A01–A36, B01–B42).** Next: the series episodes S16–S31 (Story Design 1B). One file per sequence, in the same shape as A01–A36:
+2. **1A and 1B are done (A01–A36, B01–B42).** Next: the series episodes S18–S31 (Story Design 1B; S16 and S17 are done). One file per sequence, in the same shape as A01–A36:
    - the screenplay;
    - a table showing where each verse of its range is used;
    - the fact-check index of its spoken lines;

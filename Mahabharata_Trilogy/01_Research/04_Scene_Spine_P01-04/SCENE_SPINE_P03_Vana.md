@@ -379,7 +379,14 @@ The whole tale is `EXT`. In the theatrical film it is a mirror for Yudhiṣṭhi
 **VA-04-01 · Nala, Damayantī and the golden swan** · `EXT` · CE 3.50
 - Nala, son of Vīrasena, king of Niṣadha, "fond of dice" (3.50.3). Damayantī, daughter of Bhīma of Vidarbha, born through the sage Damana's boon. A golden swan, caught by Nala, carries the message.
 - ⚠ Not CE: the swans as cursed gandharvas (*0212).
-- Film: B10.3 (seen; no line). Whole in Series S17, with all the cards of this tale.
+- Film: B10.3 (seen; no line).
+- **Series: `S17_Punyashloka.md` (24 Dec, 160:15)** tells VA-04-01 to VA-04-20 whole, all 878 verses of 3.50–3.77. Found while writing it:
+  - 3.52.1–3: Nala says "I will do it" before he asks who they are and what the work is.
+  - 3.59.19 has almost the same words as Draupadī's 2.62.5 ("whom neither wind nor sun…", "today in the middle of the hall"); the two verses stand alone in the CE.
+  - 3.62.26 *sairandhrī* and the terms of 3.62.38–39 come back in 4.3 and 4.8.
+  - 3.67.15 *ānṛśaṃsyaṃ paro dharmaḥ* is Yudhiṣṭhira's answer in 3.297.55, 71.
+  - 3.69.28 and 3.69.31: Vārṣṇeya first thinks "this is not Nala", and in the end that he is. Both stand in the CE.
+  - 3.72.28 breaks off without "she should not be angry", which ends 3.68.11.
 
 **VA-04-02 · The gods' messenger** · `EXT` · CE 3.51–3.53
 - Nārada and Parvata tell Indra of the svayaṃvara; the four guardians of the world go. They meet Nala and make him their messenger; he enters her palace invisibly.
@@ -407,7 +414,7 @@ The whole tale is `EXT`. In the theatrical film it is a mirror for Yudhiṣṭhi
 - Film: B10.4.
 
 **VA-04-06 · The children sent away** · `EXT` · CE 3.57
-- Through the nurse Bṛhatsenā, Damayantī calls the charioteer Vārṣṇeya, who drives the twins Indrasena and Indrasenā to Kuṇḍina (3.57.21), then goes to Ayodhyā to serve Ṛtuparṇa.
+- Through the nurse Bṛhatsenā, Damayantī calls the charioteer Vārṣṇeya, who drives the pair of children (*mithuna*: the CE does not say twins), Indrasenā and Indrasena, to Kuṇḍina (3.57.20–21), then goes to Ayodhyā to serve Ṛtuparṇa.
 - Film: B10.4 (seen).
 
 **VA-04-07 · One cloth; the birds take it** · `EXT` · CE 3.58

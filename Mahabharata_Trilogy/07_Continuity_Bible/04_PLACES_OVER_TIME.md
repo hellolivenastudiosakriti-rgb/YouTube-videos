@@ -204,7 +204,7 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 | LOC_HASTINAPURA_ROAD | roads of three generations | 1.96 – 5 ; 11 – 15 | the same avenue of trees, taller in each generation [DESIGN] | the milestone stone [DESIGN] |
 | LOC_GANGA_EXILE | the first nights | 3.1 – 3.4 | the great banyan Pramāṇa (3.1.39), fires, brāhmaṇas | the banyan |
 | LOC_KAMYAKA | Kirmīra's night | 3.12 | pitch dark, trees torn | the Sarasvatī bank, the desert edge |
-| LOC_NALA_SCREENS | told tale, inlay | 3.49.38 – 3.78.5 | leather screens, gold and indigo [DESIGN] | the same puppets from first screen to last; in Series S17 too |
+| LOC_NALA_SCREENS | told tale, inlay | 3.49.38 – 3.78.5 | leather screens, gold and indigo [DESIGN] | the same puppets from first screen to last. Series S17 opens with the film's Nala puppet; the leather becomes skin, and the tale is live action from there (its own places: `Series_1B/00_SERIES_BIBLE.md`) |
 | LOC_RAMA_SCREENS | told tale, inlay | 3.258.6 – 3.275.69 | leather screens, amber and indigo [DESIGN] | the same puppets from first screen to last; in Series S30 too. Hanumān's puppet has the face of the Hanumān of B13 |
 | LOC_SAVITRI_SCREENS | told tale, inlay | 3.277.4 – 3.283.14 | leather screens, silver and night blue [DESIGN] | the same puppets in Series S31 |
 | LOC_TIRTHA_MAP | the road as a map, inlay | 3.93 – 3.139 | painted leather; the red thread grows from scene to scene and is never cut back | the same map, the same thread; in Series S18–S25 too |
