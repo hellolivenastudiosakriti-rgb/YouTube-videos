@@ -234,8 +234,8 @@ What this file is for: one clock for the whole trilogy. Every age in the Cast & 
 | B31 | 4.24.1 | 4.29.28 | 54 | The Kuru council |
 | B32 | 4.30.1 | 4.32.50 | 54 | The Trigarta battle |
 | B33 | 4.33.1 | 4.36.47 | 54 | Uttara and Bṛhannaḍā |
-| B34 | 4.37.1 | 4.41.23 | 54 | The śamī: "I am Arjuna" |
-| B35 | 4.42.1 | 4.47.19 | 54 | The Kuru quarrel; the count |
+| B34 | 4.37.1 | 4.41.18 | 54 | The śamī: "I am Arjuna" |
+| B35 | 4.41.19 | 4.47.19 | 54 | The Kuru quarrel; the count |
 | B36 | 4.48.1 | 4.50.23 | 54 | Two arrows at the guru's feet |
 | B37 | 4.51.1 | 4.55.25 | 54 | Kṛpa, Droṇa, Aśvatthāman, Karṇa |
 | B38 | 4.56.1 | 4.60.19 | 54 | Bhīṣma |

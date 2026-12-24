@@ -203,7 +203,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C06_E | The tree; a hundred and five (S18-11, S19) | FLOW | begins as one low stroke on her last word; then low drums, running, no brass and no victory theme; it stops dead when he touches the knot (S19-08) | 0:45 |
 | MUS_P2C06_F | The spies; little of the time (S22–S23) | FLOW | THM_DURYODHANA very low, one drum and one reed, only in the gaps of the water-clock's drip | 1:50 |
 | MUS_P2C06_G | The prince without a charioteer (S33, S35, S36-01) | FLOW | one cheeky reed and a small hand-drum, strutting; it trips over its own feet on the name "Arjuna" (S33-04); in S35 it dances round the armour; in S36 it is cut off by the sight of the army, in the middle of a flourish | 2:30 |
-| MUS_P2C06_H | The śamī reveal | FLOW | THM_ARJUNA, ten names like hammer-blows | 2:00 |
+| MUS_P2C06_H | The ten names; the tenth name (S42-06, S43) | FLOW | ten single strokes on one great drum, each a little nearer, the eighth almost only a breath; under the ninth and the tenth the first whole phrase of THM_ARJUNA for a year; in S43 only its shadow on low strings, and one flute for his father's name (S43-04) | 1:00 |
 | MUS_P2C06_I | One chariot against six | FLOW | THM_WAR with THM_ARJUNA on top | 3:00 |
 | MUS_P2C06_J | Sammohana and the cloths | FLOW | eerie-comic hush | 1:30 |
 | MUS_P2C06_K | Five men on the thrones | FLOW | THM_MAIN short statement | 1:00 |
@@ -220,6 +220,9 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C06_V | The raid at sunrise; the bow-vīṇā (S32) | FLOW | THM_DURYODHANA very low in mist, axles as its rhythm; it gives way to one plucked vīṇā string that is being tuned up, and up (S32-08) | 0:45 |
 | MUS_P2C06_W | The little elephant (S34) | FLOW | a vīṇā and two small bells; a big slow step and three quick ones | 0:20 |
 | MUS_P2C06_X | The run; a hundred paces (S37 to S38) | FLOW | dry frame-drum, running, half comic; under it, from S37-06 on, two notes of THM_ARJUNA that nobody has heard for a year; stops dead on the hand (S38-01); one low note at the end, towards the tree | 0:50 |
+| MUS_P2C06_Y | The ash sky (S39) | FLOW | no tune: one low bowed note that is slightly out of tune with itself, and a dry shaker like sand; stops with the wind on S39-08 | 0:50 |
+| MUS_P2C06_Z | Planets rising; whose? (S40-08 to S41-07) | FLOW | five notes, one for each bow, going up: the five string-notes of `MUS_P2C05_H` in reverse order, on glass and one deep string; the lowest, Gāṇḍīva's, stays and hums under S41-04 | 1:10 |
+| MUS_P2C06_AA | The golden banner (S46-01, 02) | FLOW | wheels as rhythm, one horn far off, then a wordless choir that opens like fire on the banner; cut off in full flight by the conch | 0:09 |
 | MUS_P2C07_A | Wedding at Upaplavya | FLOW | joyous wedding song with wordless women's chorus, shehnai, drums | 2:00 |
 | MUS_P2C07_B | Kṛṣṇa's choice | FLOW | THM_KRISHNA, a small smile in music | 1:30 |
 | MUS_P2C07_C | Śalya trapped | FLOW | ironic feast cue | 1:00 |
@@ -475,6 +478,8 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | SFX_ARMY_MARCH_FAR | An army, very far below (4.29.27–28) | EL | thousands of feet, hooves and wooden wheels heard from very far away and high above, like surf | 10s |
 | SFX_CATTLE_DRIVEN | A herd driven off (4.30.3, 7) | EL | hundreds of humped cattle running, hooves on dry earth, frightened lowing, small brass bells, men whistling and shouting without words | 8s |
 | SFX_VINA_STRING | A vīṇā string tightened (S32-08) | EL | one gut string on a gourd vīṇā, plucked and tuned slowly upward by a wooden peg, close, a dry room | 4s |
+| SFX_BANGLES_OFF | The conch bangles come off (4.40.23) | EL | thick shell bangles slid over a hand one after another, a soft knock on wood as they are laid down, then silence | 5s |
+| SFX_ROPE_UNTIED | Old ropes and cloths untied (4.38.16) | EL | dry stiff old rope pulled through a knot, heavy cloth unrolled, leaves, close | 4s |
 | SFX_LAUGH_GIRLS | The girls laugh (4.35.18) | EL | a dozen girls of twelve to fifteen laughing until they cannot stand, friendly, anklets and bangles, a stone court | 5s |
 | SFX_LAUGH_SOLDIERS | Some soldiers laugh (4.36.28) | EL | rough laughter of a few dozen men outdoors, that thins out man by man into silence, wind | 5s |
 | SFX_HOOVES_GROUND | Chariot touches the earth | EL | a sound like a bone breaking under the earth, then hooves hitting ground | 3s |

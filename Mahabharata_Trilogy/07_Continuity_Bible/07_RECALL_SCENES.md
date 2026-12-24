@@ -101,7 +101,7 @@ CE verses in the last column are the later places that speak of the moment.
 | P2C05S39-01 | Yudhiṣṭhira gets up from the stone that stands for the king's seat, and sits in the grass | DHM_A, YUD_E | 4.65.3–6 (B41: they sit on the seats of kings; "why have you sat down on the king's seat?") |
 | P2C05S39-06 | six set out, Draupadī in front | DRP_D, YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E | 17.1.23–30 (six again, Draupadī last, and a dog the seventh) [check when Part 3 is written] |
 | P2C05S40-08, 09 | he lifts her at once and carries her, her head beside the bow | ARJ_E, DRP_D | 17.2.3–7 (she falls, and nobody turns round) [check when Part 3 is written] |
-| P2C05S41-08, 09 | Nakula ties the long bundle high in the śamī | NAK_E | 4.38 (B34: Uttara climbs the same tree) |
+| P2C05S41-08, 09 | Nakula ties the long bundle high in the śamī | NAK_E | 4.38.14–16: used in B34, `P2C06S40-06`, `-07` |
 | P2C05S41-13 | five heads close together; five names | YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E | 4.22.12: used in B30, `P2C06S18-10` |
 | P2C05S42-08 | Kaṅka sits down low, at the king's left hand | YUD_F, VRT_A | 4.63 (the dice in the face); 4.65.3–6 (B41: the royal seat) |
 | P2C05S44-09 | "that very night he will enter another body" | DRP_E | 4.21.42 (answered in B30, `P2C06S16-03`; the shot itself is not cut in) |
@@ -132,8 +132,13 @@ CE verses in the last column are the later places that speak of the moment.
 | P2C06S31-06 | "always freedom from cruelty", by the fire | YUD_K, VRT_C | 4.63.44 (B40: the blow with the dice) |
 | P2C06S31-09 | white conch bangles tremble by themselves on the rampart | ARJ_G, UTA_A, X_MAID | 4.33.1–5: used in B33, `P2C06S32-01` |
 | P2C06S35-06, 07 | a cloth doll held up; a voice that is suddenly not a dancing-teacher's | UTA_A, ARJ_Q, X_MAID | 4.61.12 (B39: he remembers her words); 4.64.34 (B40: the cloths) |
-| P2C06S32-08 | the bow-vīṇā in the air; a hand on a real string | X_GAVADHYAKSHA, ARJ_G | 4.40.23 onward (B34: the string of Gāṇḍīva) |
+| P2C06S32-08 | the bow-vīṇā in the air; a hand on a real string | X_GAVADHYAKSHA, ARJ_G | 4.40.23 onward: used in B34, `P2C06S45-04` |
 | P2C06S38-06 | the reins laid in a boy's fist | ARJ_Q, UTR_C | 4.61.12 (B39: "go in, and take the cloths") |
+| P2C06S46-05 | from straight above: a charioteer has sat down in the lap of the chariot, hands open, the reins fallen | UTR_C | **6.23.47** (Film 3: Arjuna sits down in the lap of the chariot, the bow thrown away "with its arrow"). The SAME lens, height and light; only the man is another. "विषाद", "रथ की गोद" are the locked words |
+| P2C06S46-06 | the warrior kneels and holds his charioteer | ARJ_X, UTR_C | 6.24.1 (Film 3: the charioteer speaks to the despairing warrior) |
+| P2C06S37-01 | a bow and its arrow thrown into the dust | UTR_C | 6.23.47 (*visr̥jya saśaraṁ*: only here and there in the CE) |
+| P2C06S41-05 | a hand with bangles on the back of Gāṇḍīva | ARJ_Q | 17.1.36–40 (Agni asks for the bow back) |
+| P2C06S45-04 | the bow strung in one pull | ARJ_X, UTR_C | 16.8 (it will hardly bend) |
 | P2C05S47-10 | five men look at an empty corner | YUD_F, BHM_F, ARJ_G, SAH_F, NAK_F | 4.18–4.19: not used in the film (B29); free for the long version |
 | P1C06S43-01…08 | Śiśupāla and the discus | SHP_A, KRS_A | 3.15.3; 5.22.25–28; 5.128.47 |
 | P1C06S45-02…08 | the crystal floor; the pool; the laughter | DUR_C, DUR_F, BHM_D | P1C06S47, S49 (used, warped); P1C06S46 |

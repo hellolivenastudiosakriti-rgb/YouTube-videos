@@ -1747,3 +1747,21 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 - `LOC_SHAMI_CREMATION`: seen from the plain
 - `LOC_VIRATA_PALACE`: the morning of the dolls
 - `LOC_VIRATA_PLAINS`: the north
+
+## B34 · The śamī: "I am Arjuna" · year 54
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_V | Bhishma · Virāṭa's plain | looks 85–90 (truly 151) |
+| ARJ_Q | Arjuna · Bṛhannaḍā in the prince's spare armour | ~52 |
+| ARJ_X | Arjuna · On Virāṭa's plain | ~52 |
+| KRN_E | Karna · Senāpati (war) | ~58 |
+| DUR_V | Duryodhana · On Virāṭa's plain | ~53 |
+| DRO_D | Drona · War (85) | ~84 |
+| KRP_B | Kripa · War | looks 80 (truly 96–133) |
+| ASW_B | Ashvatthama · War | ~54 |
+| UTR_C | Uttara · In armour bright as the sun | ~17 |
+
+**Places:**
+- `LOC_SHAMI_CREMATION`: the taking down
+- `LOC_VIRATA_PLAINS`: the north

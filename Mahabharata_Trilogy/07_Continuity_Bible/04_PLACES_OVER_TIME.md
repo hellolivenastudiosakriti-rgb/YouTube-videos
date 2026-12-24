@@ -76,7 +76,7 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 
 ---
 
-## 3. Every place of Films 1A and 1B up to B33
+## 3. Every place of Films 1A and 1B up to B34
 
 | PLACE | STATE | WINDOW (CE) | HOW IT LOOKS NOW | NEVER CHANGES |
 |---|---|---|---|---|
@@ -259,7 +259,7 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 | LOC_SHAMI_CREMATION | the hiding | 4.5 | late light [DESIGN: the CE gives no time], the same evening in `P2C01S01`–`S03` and `P2C05S41`; one long bundle high up, one wrapped body tied to the trunk | the hill, the great śamī, the path below |
 | LOC_SHAMI_CREMATION | a hundred and five | 4.22.18 – 4.22.30 | before dawn; torches round a pyre laid and not lit; a line of fallen banyans, pippals and kiṃśukas (4.22.20); at dawn grey, like a felled forest (4.22.28). The śamī stands far off on its hill [DESIGN: the CE does not say that this is the same cremation ground] | the hill; the long bundle, which nobody looks at |
 | LOC_SHAMI_CREMATION | seen from the plain | 4.36.1 – 4.37.2 | morning, far off: a bare hill, one great dark tree alone on it (4.36.4; 4.37.1) | the hill, the śamī |
-| LOC_SHAMI_CREMATION | the taking down | 4.38 – 4.41 | ten months later, the ropes grey, the corpse a bundle of bones [DESIGN] | the same branch |
+| LOC_SHAMI_CREMATION | the taking down | 4.38 – 4.41 | the next year, morning, under a sky the colour of ash (4.37.4); on the trunk the old ropes, grey, tied round nothing: "there is no body here" (4.38.12) [the empty ropes are DESIGN]; at the end the golden lion and a pair of bangles lie on the root | the same branch, the long bundle; the same camera places as `P2C01S01` |
 
 ## 4. Places waiting for their scenes
 

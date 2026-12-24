@@ -28,11 +28,11 @@ His kit grows in five steps. Never show a later step early.
 | 4 | 3.41 | Śiva | the Pāśupata | see 03 | — |
 | 5 | 3.165.13–22; again 3.171.4–5 | Indra | **the diadem (kirīṭa)**, armour that cannot be cut, a string for Gāṇḍīva that does not wear out, "Devadatta" | gold like the sun (4.39.15); Indra himself ties it on | packed away in the forest and in Virāṭa's city [DESIGN]; war |
 
-**When Gāṇḍīva is away:** swallowed by the Hunter and given back in the same scene (3.40 → 3.41.25; told again 3.163.33–44) · unstrung, wrapped and tied in the śamī (4.5.17–28) → strung again 4.40.24 · slips from his hand on the field (6.23.30) → lifted again after the Gītā (6.40.73; 6.41) · will hardly bend (16.8) · thrown into the water with the quivers when Agni asks for it back (17.1.36–40).
+**When Gāṇḍīva is away:** swallowed by the Hunter and given back in the same scene (3.40 → 3.41.25; told again 3.163.33–44) · unstrung, wrapped and tied in the śamī (4.5.17–28) → taken down 4.38.16 (`P2C06S40-07`) and strung again 4.40.24 (`P2C06S45-04`) · slips from his hand on the field (6.23.30) → lifted again after the Gītā (6.40.73; 6.41) · will hardly bend (16.8) · thrown into the water with the quivers when Agni asks for it back (17.1.36–40).
 
 **Knot (CE), locked as an answer:** Devadatta is given twice: by Maya (2.3.18) and by Indra (3.165.21–22). We show the SAME conch both times: in Indra's city it is lifted from Arjuna's own bundle and blessed [DESIGN]. No line explains it.
 
-**His other chariots:** Kṛṣṇa's golden chariot for the abduction (1.212.3–5) · Indra's sky-chariot with Mātali (3.43; 3.161) · **Uttara's chariot in Virāṭa's plain, with white horses; the ape banner alone comes to it (4.41.2–4)** · in the war Kṛṣṇa drives: white horses, ape banner (6.23.14; 7.80.8–9).
+**His other chariots:** Kṛṣṇa's golden chariot for the abduction (1.212.3–5) · Indra's sky-chariot with Mātali (3.43; 3.161) · **Uttara's chariot in Virāṭa's plain, with white horses; the ape banner alone comes to it (4.41.2–4), `P2C06S46-02`; the quivers are tied to this chariot (4.40.4)** · in the war Kṛṣṇa drives: white horses, ape banner (6.23.14; 7.80.8–9).
 
 **Charioteer:** Pūru in Indraprastha (2.30.30) · Uttara (4.41.1) · Kṛṣṇa (the war).
 
@@ -164,7 +164,7 @@ Two different armours: golden in the Virāṭa battle, white in the war. Do not 
 | Śatānīka, Madirāśva, Sūryadatta, Śaṅkha (Matsyas) | their armours, 4.30.10–14: see `05_PROPS_CHAIN.md`, `PR_ARMOUR_MATSYA` |
 | Suśarman of Trigarta | a golden chariot (4.31.18), a mace (4.32.5); a younger brother beside him (4.32.4) |
 | the four brothers under other names | borrowed coats of scales, "strong and supple" (4.30.24), bows of the Matsya armoury; nothing of their own: their weapons are in the śamī (4.5) |
-| Uttara | golden LION banner, white silver-like horses (4.33.17). The lion is left at the foot of the śamī (4.41.2); it is the same chariot under Arjuna's ape. His own armour is like sunbeams (4.35.20), look UTR_C; the spare one he buckles on Bṛhannaḍā (4.35.19), look ARJ_Q. The bow he throws away (4.36.25) lies in the plain |
+| Uttara | golden LION banner, white silver-like horses (4.33.17). The lion is left at the foot of the śamī (4.41.2, `P2C06S46-01`); it is the same chariot under Arjuna's ape. His own armour is like sunbeams (4.35.20), look UTR_C; the spare one he buckles on Bṛhannaḍā (4.35.19), look ARJ_Q. The bow he throws away (4.36.25) lies in the plain |
 | Prativindhya | white horses with black necks (7.22.20) |
 | Sutasoma | horses like bean flowers (7.22.21) |
 | Śatānīka | horses like śāla flowers (7.22.23) |

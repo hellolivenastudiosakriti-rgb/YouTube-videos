@@ -412,6 +412,7 @@ Every spoken line, with its verse. The Sanskrit is quoted only as a pāda for fi
 - **4.36.9 and 4.36.42** *notsahe… notsahase*: "I dare not", and "if you dare not". Arjuna takes the boy's own word and makes a post out of it: the reins.
 - **4.36.16 and 4.36.33** *bālaḥ… bālabhāvāt*: "I am a boy", he says; "from boyishness", say the Kurus. Enemy and coward agree, and neither is cruel about it.
 - **4.36.25** *rathāt praskandya kuṇḍalī*, "with his earrings, leaping from the chariot": the half-line of the cowherd who brought the news (4.30.4) and of Bhīma who ended the battle (4.32.32). Now it is a boy who runs away; and soon the same boy, when he jumps down to climb the śamī (4.38.14).
+- **4.36.25** *visr̥jya saśaraṁ dhanuḥ*, "throwing away the bow with its arrow": the words *visr̥jya saśaraṁ* stand together only once more in the whole CE, before the Gītā: *visr̥jya saśaraṁ cāpaṁ* (6.23.47), and there it is Arjuna who does it. See B34.
 - **4.36.26** *palāyanam*, twice in one verse. In 3.255.58 Arjuna had called to the fleeing Jayadratha: *rājaputra nivartasva na te yuktaṁ palāyanam*; and Bhīma caught that prince by the hair (3.256.2, B20).
 - **4.36.29** *bhasmaneva hutāśanaḥ*: "like fire by ashes".
 - **4.36.37** *keśapakṣe parāmr̥śat*: in the Virāṭa Parva only here and in 4.15.7 (Kīcaka, Draupadī). The film uses the same frame and gives it the opposite end.
@@ -476,5 +477,5 @@ Every spoken line, with its verse. The Sanskrit is quoted only as a pāda for fi
 | S32 (1:30), the harem; S33 (1:45), the runaway prince | S32 (0:52) the guardian of the empty city; S33 (1:20) if only I had a charioteer; S34 (0:30) out of love; S35 (0:56) cloths for our dolls; S36 (1:06) hair on end; S37 (0:38) fire in ashes; S38 (0:38) a hundred paces |
 | 3:15 | 6:00 |
 | the raid, the overseer, the bow-vīṇā, "what could I do, I was not there", the little elephant, "from boyishness" were missing | S32, S33, S34, S37 |
-| old S34 onward | renumbered S39 onward (B34 will rewrite the next one) |
+| old S34 onward | renumbered S39 onward (B34 rewrote the next one) |
 

@@ -418,7 +418,7 @@ Every spoken line, with its verse. The Sanskrit is quoted only as a pāda for fi
 **Handled with care:** the dead body has no face and is never close. The queen's praise of Draupadī's body (4.8.10–12) is not spoken, and the camera does not illustrate it. Bṛhannaḍā's entrance is majestic: nobody laughs; the hall forgets to breathe. The word *klība* is said once, by the king, as doubt, not as an insult.
 
 **CE knots (for the QR video):**
-- **Is there a body in the tree?** In 4.5.27 they tie one there; ten months later Arjuna tells Uttara: "there is no body here" (4.38.12). The CE does not explain it; B34 will have to face it.
+- **Is there a body in the tree?** In 4.5.27 they tie one there; ten months later Arjuna tells Uttara: "there is no body here" (4.38.12). The CE does not explain it. B34 shows the old ropes on the trunk, empty [DESIGN].
 - **What else is in the tree?** Here swords, quivers and arrows go with the bows (4.5.24); in 4.38.5 there are also banners and divine armour.
 - **Two names:** Sahadeva says "by name Ariṣṭanemi" and then "they know me as Tantipāla" (4.9.4, 9).
 - **Whose is which?** The five secret names are not assigned to anyone (4.5.30); we do not assign them.

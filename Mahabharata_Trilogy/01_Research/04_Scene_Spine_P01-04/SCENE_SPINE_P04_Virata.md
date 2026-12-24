@@ -622,11 +622,17 @@ VI-04-06 · Title · TAG · CE ref
 - Lines (CE): Duryodhana: "If this is Pārtha, Rādheya, my work is done — recognised, they will wander twelve more years. If it's another man, I'll bring him down" (4.37.14–15).
 - Bhīṣma, Droṇa, Kṛpa and Drauṇi honour Duryodhana's manly words (4.37.16).
 - ⚠ Not CE: Droṇa's coded riddle to Bhīṣma and Bhīṣma's sign "the term is over" (*0683, *0686).
+- Lines (CE), exact: "Dry, restless winds blow with a harsh voice; the sky is covered by a darkness the colour of ashes" (4.37.4); "the banners tremble though nothing moves them" (4.37.6); "I see nobody here to stand against him" (4.37.12).
+- ⚠ "Recognised, twelve years more": Yudhiṣṭhira under this tree (4.5.11), Duryodhana now (4.37.14).
+- Film: B34.1. Ganguli: Section XXXIX.
 
 **VI-06-10 · "We've heard a corpse is tied in this tree"** · `MAIN` · CE 4.38.1–18
 - Lines (CE): Arjuna: "Climb this śamī, Bhūmiṃjaya; in it are the Pāṇḍavas' bows, banners, arrows and armour — and Gāṇḍīva, alone equal to a hundred thousand" (4.38.1–8).
 - Lines (CE): Uttara: "We've heard a corpse is tied in this tree. How can I, a prince, touch it? I'll be unclean like a corpse-carrier" (4.38.9–11). Bṛhannaḍā: "These are bows; there is no corpse. Would I make the Matsya heir do something shameful?" (4.38.12–13).
 - He climbs unwillingly and unties the wrappings (4.38.14–16); a divine radiance comes out of the bows "like planets rising"; they look like yawning serpents and his hair stands on end (4.38.17–18).
+- Lines (CE), exact: "These bows of yours will not bear my strength" (4.38.2); "as those bows, brilliant as the sun, were being unwrapped, a divine light came out of them, as when planets rise" (4.38.17).
+- ⚠ "There is no body here" (4.38.12) against 4.5.27, where one is tied to the tree: CE knot. *Rathāt praskandya kuṇḍalī* (4.38.14) as in 4.36.25.
+- Film: B34.2. Ganguli: Sections XL and XLI.
 
 **VI-06-11 · "This is Gāṇḍīva"** · `MAIN` · CE 4.38.19–58
 - Lines (CE): Uttara asks whose each bow, quiver and sword is (4.38.19–35).
@@ -634,6 +640,9 @@ VI-04-06 · Title · TAG · CE ref
 - The arrows: Arjuna's thousand razor-like arrows, inexhaustible (4.38.47–48); Bhīma's half-moon heads (4.38.49); Nakula's five-tiger quiver, "with which he conquered the west" (4.38.50–51); Sahadeva's all-iron arrows (4.38.52); the king's three-jointed arrows (4.38.53). The swords, each with its owner (4.38.54–58).
 - ⚠ Not CE: other weapon descriptions and owners (*0703–*0722); "Agni took it from Varuṇa" here (*0711).
 - Film: "sixty-five years" (4.38.41) is how long the CE says Pārtha holds Gāṇḍīva in all — not his age now.
+- ⚠ *kasya*, "whose?", fifteen times (4.38.20–34). The sword in the golden sheath (4.38.34) gets no owner; 4.38.30 is two swords in 4.38.54–55.
+- ⚠ The words for Gāṇḍīva (4.38.6–7, 36–39) are those of 1.216.5–7.
+- Film: B34.3. Ganguli: Sections XLII and XLIII.
 
 ---
 
@@ -644,15 +653,21 @@ VI-04-06 · Title · TAG · CE ref
 - Lines (CE): Arjuna: "I am Arjuna Pārtha. The courtier is Yudhiṣṭhira. Ballava, your father's cook, is Bhīmasena. The horse-keeper is Nakula; Sahadeva is in the cow-pens. Know the sairandhrī to be Draupadī, for whose sake the Kīcakas were killed" (4.39.5–6).
 - ⚠ Not CE: "we are the Pāṇḍavas… after the twelfth year we lived here hidden" (*0729); "killed by Bhīmasena with his brothers" (*0730).
 - Film: a top reveal scene.
+- Film: B34.4. Ganguli: Section XLIV.
 
 **VI-07-02 · The ten names** · `MAIN` · CE 4.39.7–23
 - Lines (CE): Uttara: "Tell me Pārtha's ten names and I'll believe it" (4.39.7). Arjuna: "Arjuna, Phalguna, Jiṣṇu, Kirīṭin, Śvetavāhana, Bībhatsu, Vijaya, Kṛṣṇa, Savyasācin, Dhanaṃjaya" (4.39.8). Uttara asks the reason for each (4.39.9–10).
 - Lines (CE): the reasons (4.39.11–20): Dhanaṃjaya — "I stood in the middle of the wealth I won"; Vijaya — "I never come back unconquering"; Śvetavāhana — white horses; Phalguna — born on Himavat under the Phalgunī stars; Kirīṭin — Śakra's diadem; Bībhatsu — "I never do a loathsome deed in battle"; Savyasācin — both hands draw Gāṇḍīva; Arjuna — rare colour and pure deeds; Jiṣṇu — son of Indra; Kṛṣṇa — "my father's name for a dark, shining boy".
 - Uttara salutes him (4.39.21). Lines (CE): Uttara: "I am Bhūmiṃjaya by name, and also Uttara (4.39.21). Good fortune that I see you, Pārtha — welcome, Dhanaṃjaya! Forgive what I said to you in ignorance. Because you have done such hard deeds before, my fear is gone and I feel great affection for you" (4.39.22–23).
 - ⚠ Not CE: an eleventh name "Pārtha" and Brahmā naming him at Khāṇḍava (App. 37); "I will be your slave" (*0748).
+- Lines (CE), exact: "Both my hands are right hands in drawing Gāṇḍīva" (4.39.17); "the tenth name, Kṛṣṇa, my father gave: to a dark, bright boy whom he loved" (4.39.20).
+- ⚠ "What I said to you in ignorance, please forgive me" (4.39.22): compare Arjuna to Kṛṣṇa, 6.33.41–42.
+- ⚠ Not CE as well: the vow about Yudhiṣṭhira's blood here (*0741); the CE has it in 4.63.53.
+- Film: B34.4 and B34.5. Ganguli: Section XLIV.
 
 **VI-07-03 · "The chariot-seat will be your city"** · `MAIN` (short) · CE 4.40.1–8
 - Lines (CE): Uttara: "With me as charioteer, which division will you go against?" (4.40.1). Arjuna: "I'm pleased; you have nothing to fear (4.40.2–3). Tie all these quivers onto my chariot and bring that gold-worked sword (4.40.4). The chariot-seat will be your city, guarded by me; the bowstring's twang its war-drum" (4.40.5–7). Uttara: "I'm not afraid of them; I know you are steady in battle, equal to Keśava or Indra himself" (4.40.8).
+- Film: B34.6. Ganguli: Section XLV.
 
 **VI-07-04 · "I am not a klība": the vow** · `MAIN` · CE 4.40.9–17
 - Lines (CE): Uttara: "By what ripening of karma did this klība state come on one with a hero's body? I think you are the trident-bearer in a klība's dress" (4.40.9–11).
@@ -660,12 +675,18 @@ VI-04-06 · Title · TAG · CE ref
 - Lines (CE): Uttara: "My guess was not wrong — such best of men are not klības (4.40.14). With you beside me I could fight even the gods; my fear is gone (4.40.15). I'll hold your horses; I was trained by a master — as Dāruka is to Vāsudeva and Mātali to Śakra" (4.40.16–17).
 - ⚠ Not CE: Urvaśī's curse as the cause (*0757–*0758).
 - Film: **the CE reason for Bṛhannaḍā** — the bowstring scars (4.2.21) and a year's brahmacarya vow at Yudhiṣṭhira's order (4.40.12–13).
+- ⚠ Father and son: *naivaṁvidhāḥ klībarūpā bhavanti* (4.10.7), *na hīdr̥śāḥ klībarūpā bhavanti* (4.40.14). The word had been thrown at the brothers in 2.68.10 and 4.15.21.
+- ⚠ The prince who had no charioteer (4.34.1) is a trained one (4.40.16).
+- Film: B34.6. Ganguli: Section XLV.
 
 **VI-07-05 · Gāṇḍīva strung** · `MAIN` · CE 4.40.18–27
-- Uttara praises the chariot's horses, matching them for speed with Sugrīva, Meghapuṣpa and Balāhaka; "this chariot is fit to carry you" (4.40.18–22).
+- Uttara praises the chariot's horses, matching them for speed with Sugrīva, Meghapuṣpa, Sainya and Balāhaka; "this chariot is fit to carry you" (4.40.18–22).
 - Arjuna takes off the bracelets and puts on arm-guards; ties up his curly black hair with a white cloth; strings Gāṇḍīva and twangs it (4.40.23–24). The sound is like a mountain struck by a mountain; the earth rings, trees shake; the Kurus know it as Arjuna's bow (4.40.25–27).
 - ⚠ Not CE: the weapons appearing in person, "we are your servants" (*0764–*0766); taking off divine earrings (*0763).
 - Film: a top trailer beat — the transformation.
+- Lines (CE), exact: "The Kurus knew that sound as if a thunderbolt had burst: Arjuna, on the chariot, has drawn his best of bows with both his arms" (4.40.27).
+- ⚠ *apajyam akarot* (4.5.17) and *adhijyaṁ kr̥tvā* (4.40.24): the same string, off and on.
+- Film: B34.6 and B34.7. Ganguli: Section XLV.
 
 **VI-07-06 · The monkey banner; the conch** · `MAIN` · CE 4.41.1–18
 - He circles the śamī, takes the weapons, takes down the lion banner and puts it at the foot of the tree (4.41.1–2).
@@ -673,10 +694,14 @@ VI-04-06 · Title · TAG · CE ref
 - He blows his great conch (4.41.7); the horses sink to their knees and Uttara sits down on the floor (4.41.8). Arjuna steadies the horses and embraces him: "Don't be afraid — you are a kṣatriya" (4.41.9–12).
 - Lines (CE): Uttara: "I have heard conches and drums before, but never a conch like this, never a banner like this, never such a bow's roar (4.41.13–14). The conch, the bow and the chariot's roar bewilder my mind; the banner hides every direction; my ears are deafened by Gāṇḍīva" (4.41.15–16). Arjuna: "Brace with your feet, hold the reins tight; I'll blow it again" (4.41.17). The earth shakes (4.41.18).
 - ⚠ Not CE: the conch named Devadatta here (*0783, App. 47 — in the Virāṭa the CE names it only at 4.61.28); a divine chariot falling from the sky (*0770–*0772). The CE does not name Hanumān on the banner here.
+- Lines (CE), exact: "Do not be afraid, prince; you are a kṣatriya. Tiger among men, why do you despair in the midst of the enemy?" (4.41.10).
+- ⚠ *rathopastha upāviśat*: Uttara 4.41.8, Arjuna 6.23.47. *viṣīdasi* 4.41.10, *viṣīdantam* 6.24.1. Horses on their knees: also 8.24.110 and 8.66.11.
+- Film: B34.8. Ganguli: Section XLVI.
 
 **VI-07-07 · Droṇa: "No other than Savyasācin"** · `MAIN` (short) · CE 4.41.19–23
 - Lines (CE): Droṇa: "From the chariot's roar, the conch, the trembling earth — this is no other than Savyasācin (4.41.19). Weapons don't shine, the horses are not cheerful, the fires don't blaze; crows settle on the banners; a jackal runs howling through the army (4.41.20–22). Our army looks beaten — no one wants to fight. Send the cows ahead and stand in array" (4.41.23).
 - ⚠ Not CE: Droṇa's riddle verses, "if she is a woman, she is the slayer of Śumbha and Niśumbha" (*0794–*0796).
+- Film: opens B35.
 
 **VI-07-08 · Duryodhana: "The thirteenth year is not complete"** · `MAIN` · CE 4.42
 - Lines (CE): Duryodhana: "The thirteenth year is not yet complete, and Bībhatsu has come; the Pāṇḍavas will go back to the forest for twelve years (4.42.1–5). Either they don't know the count or we are deluded; Bhīṣma should know (4.42.6–7). The Trigartas on the seventh, we on the eighth (4.42.11). Whether it is the Matsya or Bībhatsu, we must fight" (4.42.12–15).

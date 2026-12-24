@@ -885,6 +885,14 @@ How to read a note:
 - **SET@162 (10) · Gāṇḍīva strung:** he takes off the bracelets, puts on arm-guards, ties up his curly black hair with a white cloth, strings Gāṇḍīva and twangs it (4.40.23–24).
 - **HOOK@163:** the lion banner comes down; the golden banner marked with a monkey goes up (4.41.1–4). He blows his great conch: the horses sink to their knees, and Uttara sits down on the floor (4.41.7–8). "Don't be afraid — you are a kṣatriya" (4.41.9–10).
 - **Not CE:** Urvaśī's curse (*0757–*0758); the weapons appearing in person (*0764–*0766); the conch named here (*0783); Hanumān named on the banner.
+- **Notes from the screenplay (24 Dec):**
+  - Eight scenes, 7:00, 28 spoken lines, 91 pādas checked. B34 ends with 4.41.18; Droṇa's "no other than Savyasācin" (4.41.19–23) opens B35.
+  - **A small Gītā before the Gītā, with the places changed:** *visr̥jya saśaraṁ* (4.36.25; 6.23.47: only these two in the CE), *rathopastha upāviśat* (4.41.8; 6.23.47), *viṣīdasi* (4.41.10; 6.24.1), "forgive what I said in ignorance" (4.39.22; 6.33.41–42), *klībatvam* and *klaibyam* (4.40.10; 6.24.3). Locked for Film 3: `P2C06S46-05`, and the Hindi words "रथ की गोद" and "विषाद".
+  - "I am not a klība" (4.40.13) answers Duḥśāsana (2.68.10, A35) and Draupadī (4.15.21, B28). What Virāṭa asked for on the first day (4.10.5–7) happens in 4.40.23–4.41.6.
+  - "There is no body here" (4.38.12): the ropes on the trunk are empty [DESIGN]; the CE does not say what became of the body of 4.5.27.
+  - Not CE as well: the vow about Yudhiṣṭhira's blood here (*0741); an eleventh name (App. I No. 37); earrings taken off or put on (*0763).
+  - Production: `P2C06` old S39 (2:45) becomes S39–S46 (7:00); old S40–S44 are now S47–S51. `P2C06` ≈124:00 – 175:15. Part 2 is 230:15.
+- **Screenplay:** `../03_Screenplays/1B/B34_Main_Arjun_Hoon.md` (v1, 24 Dec).
 
 **B35 · The Kuru quarrel; the count (2:44–2:48)**
 - **HOOK@164:** Droṇa: "this is no other than Savyasācin" (4.41.19). Duryodhana: "The thirteenth year is not yet complete" (4.42.1–5), and "put the ācārya at the back" (4.42.18–19).
