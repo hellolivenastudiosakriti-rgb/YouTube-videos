@@ -91,6 +91,10 @@ CE verses in the last column are the later places that speak of the moment.
 | P2C04S60-01, 03, 05 | the offering taken by a hand from the dark; half a face; the smile | JYD_D, SHV_B | 7.41.11–17 (there as a dream, 7.41.13); 7.42.17–19; 5.162.32 |
 | P2C05S07-04 | five men by one lamp who do not look at one another, and her open eyes | DRP_D, YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E | 4.20.9–10 (Bhīma to her in the kitchen at night: "if you have heard of Janaka's daughter, Vaidehī") |
 | P2C05S10-01, 03 | the old man: "she will carry you all across"; the blade of grass by the lamp | MRK_A, DRP_D | 12.1–12.18 (she speaks Yudhiṣṭhira back to his kingdom) [check when Part 3 is written] |
+| P2C05S12-05 | the light falls on the Sun's face: Karṇa's own, very old | SUR_B, KRN_N | 5.144.1–2 (the voice from the Sun after Kuntī has spoken) |
+| P2C05S16-02 | she whispers into the basket; a tiny fist on the edge of the armour | KUN_A, KRN_A | 5.142–5.143 (she goes to him at the river); 11.27 (she tells her sons) |
+| P2C05S18-01 | noon, a man of gold in the river, before | KRN_N, X_BRAHMIN | 5.142.27–30 (the same river, the same prayer; the gold is gone) |
+| P2C05S20-07 | something golden and wet is put into two old hands | KRN_N, IND_C | 7.155.14–22 (Kṛṣṇa tells Arjuna what that armour would have meant) [check when Part 3 is written] |
 | P1C06S43-01…08 | Śiśupāla and the discus | SHP_A, KRS_A | 3.15.3; 5.22.25–28; 5.128.47 |
 | P1C06S45-02…08 | the crystal floor; the pool; the laughter | DUR_C, DUR_F, BHM_D | P1C06S47, S49 (used, warped); P1C06S46 |
 

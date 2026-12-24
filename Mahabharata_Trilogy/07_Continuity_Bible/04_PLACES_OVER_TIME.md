@@ -76,7 +76,7 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 
 ---
 
-## 3. Every place of Films 1A and 1B up to B21
+## 3. Every place of Films 1A and 1B up to B22
 
 | PLACE | STATE | WINDOW (CE) | HOW IT LOOKS NOW | NEVER CHANGES |
 |---|---|---|---|---|
@@ -86,6 +86,7 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 | LOC_GANGA_HASTINAPURA | Śaṃtanu's river | 1.92 – 1.94 | empty bank, fog, clear water, no steps [DESIGN] | the three black river-stones, the bend, the sal forest opposite |
 | LOC_GANGA_HASTINAPURA | the river of rites | 1.96 – 1.119 | packed-earth steps now; pyre smoke in 1.118 and 1.119 | the same three stones |
 | LOC_GANGA_HASTINAPURA | after the exile | 2 – 5 ; 11 – 15 | the steps are worn, the third stone has sunk to its shoulder [DESIGN] | the same three stones; Karṇa prays beside them |
+| LOC_GANGA_HASTINAPURA | Karṇa's hour | 3.286.17 – 3.294.40 | the same worn steps; morning, then noon glare with no shadows, one cloud; red in the water for a moment, then clear [DESIGN] | the same three stones; the mark of a spear-foot in the wet sand beside the third |
 | LOC_GANGA_ARROWDAM | one afternoon | 1.94 | river held back by arrows | seen once, never again |
 | LOC_HASTINAPURA_CITY | Śaṃtanu's city | 1.93.45 – 1.95 | clean, half as many roofs | the citadel rise, the Vardhamāna gate |
 | LOC_HASTINAPURA_CITY | the golden age | 1.96 – 1.106 | full like the ocean, festival cloth, fields green up to the moat (1.102) | the same |
@@ -103,6 +104,7 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 | LOC_HASTINAPURA_COURT | Yudhiṣṭhira's | 12 – 17 | many empty seats; the same lion-footed seat | §2.2 |
 | LOC_HASTINAPURA_CHAMBERS | Satyavatī's years | 1.94.54 – 1.106 | silk, one lamp, a river-wind through the lattice [DESIGN] | carved window screen with lotus pattern |
 | LOC_HASTINAPURA_CHAMBERS | the blind king's rooms | 1.119 – 5 | no mirrors, everything within reach of a hand, one lamp for other people [DESIGN] | the same screen |
+| LOC_HASTINAPURA_CHAMBERS | Karṇa's bedroom | 3.284 – 3.294 | a costly bed with precious covers (3.284.7); no lamp burning; river-grey in the lattice at the end [DESIGN] | the same carved screen |
 | LOC_HASTINAPURA_CHAMBERS | after the war | 11 – 15 | almost bare | the same screen |
 | LOC_DYUTA_SABHA | being built | 2.45.46 – 2.51.19 | scaffolds, thousands of craftsmen, crystal lifted into place | §2.1 |
 | LOC_DYUTA_SABHA | the first game | 2.52.37 – 2.65 | new, glittering, packed; the light goes round from east to west | §2.1 |
@@ -119,9 +121,9 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 | LOC_KURU_PLAIN | the golden age | 1.102 | green, high crops, no army | the same bend and tree |
 | LOC_KURU_PLAIN | the war | 5 – 11 | red-brown, treeless but for that thorn tree, black with people | the same bend and tree |
 | LOC_GANDHARA | the asking | 1.103 | cold daylight, snow in the windows | — |
-| LOC_KUNTIBHOJA | the guest and the mantra | 1.104 | dawn terrace, one brazier | the east-facing court |
+| LOC_KUNTIBHOJA | the guest and the mantra | 1.104 | dawn in the court, one brazier | the east-facing court |
 | LOC_KUNTIBHOJA | the svayaṃvara | 1.105 | decorated, thousands of kings | the same court seen in the background |
-| LOC_KUNTIBHOJA | told in full | 3.287 – 3.292 | the SAME terrace, same light, same brazier as 1.104 | the same |
+| LOC_KUNTIBHOJA | told in full | 3.287 – 3.293 | the SAME court, same light, same brazier as 1.104 (no terrace: star *1339); one doorway for the whole year; a lattice window where the spy finds her (3.293.14) [DESIGN] | the same |
 | LOC_ASHVA_RIVER | midnight | 1.104 ; 3.292 | black water, reeds, no moon [DESIGN] | the bent reed-bank |
 | LOC_CAMPA_GHAT | the basket comes in | 1.104 ; 3.293 | day, sand, Gaṅgā | the leaning tree [DESIGN] |
 | LOC_MADRA | the bride-price | 1.105 | day | red brick, cedar doors |
@@ -210,7 +212,8 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 | LOC_KAMYAKA | the exile home | 3.6 – 3.7 ; 3.13 – 3.24 ; 3.37 – 3.91 ; 3.180 – 3.260 | bark huts, one fire-altar; in the later years the altar is higher and the huts are mended [DESIGN] | the same bank |
 | LOC_KAMYAKA | the day of Jayadratha | 3.248 – 3.256 | trees in flower, a kadamba at the gate (3.249.1); in the afternoon cushions and jars thrown about (3.255.48), broken branches still fresh (3.253.16); a broken water-pot in the yard [DESIGN] | the same huts and altar; the next morning everything is swept again [DESIGN] |
 | LOC_KAMYAKA | the night of the two tales | 3.257 – 3.283 | one lamp in the yard, old men round it; the pieces of the water-pot gathered in a corner [DESIGN] | the same huts and altar, swept |
-| LOC_DVAITAVANA | the lake home | 3.25 – 3.37 ; 3.174 – 3.180 ; 3.227 – 3.244 ; 3.295 – 3.299 | end of the hot season, everything in flower (3.25.17–19); later visits other seasons | the great creeper-hung tree (3.25.24–26), the shape of the lake |
+| LOC_KAMYAKA | the last day | 3.294.40 – 3.294.43 | the same huts; bundles tied, chariots harnessed, the altar cold [DESIGN] | the same bank |
+| LOC_DVAITAVANA | the lake home | 3.25 – 3.37 ; 3.174 – 3.180 ; 3.227 – 3.244 ; 3.294.43 – 3.299 | end of the hot season, everything in flower (3.25.17–19); later visits other seasons | the great creeper-hung tree (3.25.24–26), the shape of the lake |
 | LOC_SAUBHA | over the sea | 3.15 – 3.23 | whole; sawn in two; on fire, falling | the shape like Meru's peak |
 | LOC_HIMALAYA | Arjuna's five months | 3.38 – 3.43 ; 3.163.9 – 3.164.34 | thorns, then flowers; the boar's fall | the white slope |
 | LOC_HIMALAYA | the climb of the others | 3.140 – 3.176 | storm, snow, meadow | the same white slope in the distance |

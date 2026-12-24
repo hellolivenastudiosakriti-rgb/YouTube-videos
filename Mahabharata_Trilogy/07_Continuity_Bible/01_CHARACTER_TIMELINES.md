@@ -172,6 +172,7 @@ His armour is another clock. It is not metal and not worn: it is skin that gleam
 | KRN_B | 1.104.15 – 1.104.17 ; 1.125.27 – 1.127.24 | 18 | ~22 | light stubble, loose hair | born armour, earrings, bow and sword (1.126.2–5); white cloth. King of Aṅga from 1.126.36, still in plain white that day | a crown before 1.126.36 | The arena |
 | KRN_F | 1.128.1 – 1.204.30 | 19 to 24 | 23–28 | light stubble, hair tied back | born armour, earrings, crimson-and-gold cloth, armlets | scars | The young king of Aṅga |
 | KRN_C | 1.205.1 – 3.294.36 | 24 to 53 | 28–57 | short beard, hair tied back | born armour, earrings, crimson-and-gold Aṅga silk | scars; the name "Vijaya" for his bow in Parts 1 and 2 | |
+| KRN_N | 3.284.1 – 3.294.38 | 53 | ~57 | short beard, hair loose | born armour, earrings, a plain white cloth with a crimson border | royal silk, armlets, any weapon | His bed on the night of the dream, and the river. The same body that stood in the arena in white (KRN_B) |
 | KRN_D | 3.294.37 – 5 | 53 to 55 | 57–59 | short beard; the same radiance (3.294.31–32) | **no born armour, whole bare earlobes, no scar**; he now holds Indra's Śakti | the born armour, the earrings | He cut them off (3.294.35–38) |
 | KRN_E | 4.35 – 4.62.11 ; 7 – 8 ; 15 ; 18 | 54 to 55 | 58–59 | beard, bronze helmet-band | ordinary armour; elephant-girth banner (4.50.15); the Śakti until Ghaṭotkaca falls (7.154); the bow Vijaya named (8.22; 8.42.52) | born armour; the Śakti after 7.154 | Every battle after the armour is gone |
 
@@ -334,12 +335,14 @@ These people have one look, or two far apart. The window is what matters.
 | VCV_A | 1.96.1 – 1.96.57 | -31 to -24 | 16–23 | Seven years without one grey hair |
 | VCV_B | 1.96.57 – 1.96.59 | -24 | ~23 | The illness |
 | DSI_A | 1.100.23 – 1.101.1 | — | 20 | |
-| DVS_A | 1.104.4 – 1.104.7 ; 1.111.34 – 1.113.35 | — | ageless | Named in the Ādi; unnamed in 3.287–3.290 |
+| DVS_A | 1.104.4 – 1.104.7 ; 1.111.34 – 1.113.35 ; 3.287.4 – 3.289.23 | — | ageless | Named in the Ādi; unnamed in 3.287–3.290 |
 | SUR_A | 1.104.8 – 1.104.12 ; 3.3 – 3.4 ; 3.284 – 3.294 ; 5 | — | ageless | |
+| SUR_B | 3.284.8 – 3.286.17 | — | ageless | Only in Karṇa's dream; his face is seen once |
+| SUR_C | 3.290.5 – 3.291.28 | — | ageless | Only as Pṛthā saw him, before Karṇa's birth. In 1A the same moment is only white light (P1C02S36) |
 | RDH_A | 1.104.14 – 1.104.16 ; 3.293 | -4 | ~25 | |
 | ADH_A | 1.104.14 – 1.104.16 ; 3.293 | -4 | ~30 | |
 | ADH_B | 1.127.1 – 1.127.5 | 18 | ~52 | |
-| KBJ_A | 1.104.1 – 1.105.27 ; 3.287 – 3.289 | — | 50 | |
+| KBJ_A | 1.104.1 – 1.105.27 ; 3.287 – 3.290 | — | 50 | |
 | KDH_A | 1.104.13 – 1.104.13 ; 3.292 | — | 60 | |
 | SBL_A | 1.103.9 – 1.103.17 | — | 55 | |
 | DVK_A | 1.106.12 – 1.106.14 | -1 | ~19 | |
@@ -420,7 +423,7 @@ These people have one look, or two far apart. The window is what matters.
 | JYD_B | 5 – 7 | 55 | ~53 | |
 | BRA_A | 3.295 – 3.299 | — | 50 | |
 | IND_A | 3.38.28 – 3.38.45 | — | ageless | |
-| IND_B | 1.57 – 1.225 ; 3.42 – 3.172 ; 18 | — | ageless | |
+| IND_B | 1.57 – 1.225 ; 3.42 – 3.172 ; 3.290.18 – 3.290.20 ; 3.294.39 – 3.294.39 ; 18 | — | ageless | |
 | IND_C | 3.294 | — | old | |
 | SHV_A | 3.40.1 – 3.40.61 ; 3.163.19 – 3.163.39 | — | ageless | |
 | SHV_B | 3.39.1 – 3.41.26 ; 3.163.40 – 3.163.53 ; 3.172.14 ; 3.256 ; 5 – 10 | — | ageless | |
@@ -500,9 +503,9 @@ The checker reads this table. Every row is a deliberate choice: a memory, a visi
 Only the looks in this list may have a weapon or armour inside their description. The checker stops everything else.
 
 - **The five brothers:** YUD_O, YUD_H, BHM_O, BHM_N, BHM_F, BHM_H, ARJ_O, ARJ_U, ARJ_N, ARJ_L, ARJ_Y, ARJ_Z, ARJ_X, ARJ_H, NAK_O, NAK_N, NAK_H, SAH_O, SAH_N, SAH_H, YUD_P, BHM_P, BHM_Q, BHM_U, BHM_V, BHM_Z, NAK_P, NAK_Z, SAH_P, SAH_Z, YUD_Z
-- **Karṇa (born armour, or ordinary armour after 3.294):** KRN_A, KRN_Y, KRN_B, KRN_F, KRN_C, KRN_E
+- **Karṇa (born armour, or ordinary armour after 3.294):** KRN_A, KRN_Y, KRN_B, KRN_F, KRN_C, KRN_N, KRN_E
 - **The Kauravas:** DUR_O, DUR_Z, DUR_E, DUH_O, DUH_Z, DUH_C, VIK_Z, YUY_B, LKM_A, DSN_A
 - **The elders:** BHS_F, BHS_V, BHS_D, BHS_E, PAN_C, SMD_A, DRO_D, KRP_B, ASW_B, BHU_A
 - **Kṛṣṇa and the Vṛṣṇis:** KRS_F, KRS_C, SYK_A, KTV_A, ABH_A, SMB_B, PDY_A
 - **Kings and allies:** CKR_A, SLV_A, DRU_C, DHD_A, DHD_B, SKH_B, SHL_B, JYD_B, VRT_B, UTR_B, SNK_A, SSM_A, ULK_B, BGD_A, DKT_A, SBP_A, UTM_A, YDM_A, UPP_PRA, UPP_SUT, UPP_SKR, UPP_STN, UPP_SSN, EKL_A, BBV_A, IRV_A, JRH_A
-- **Gods, gandharvas, rākṣasas, Rāma Jāmadagnya:** SHV_A, SHV_B, GCH_A, ANG_A, CTS_B, GHT_A, GHT_B, ALM_A, PRM_A
+- **Gods, gandharvas, rākṣasas, Rāma Jāmadagnya:** SUR_C, SHV_A, SHV_B, GCH_A, ANG_A, CTS_B, GHT_A, GHT_B, ALM_A, PRM_A

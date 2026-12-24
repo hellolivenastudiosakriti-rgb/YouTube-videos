@@ -191,6 +191,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C05_I | Disguises | FLOW | playful-tense montage | 1:30 |
 | MUS_P2C05_J | The Rāma shadow play (S02–S07) | FLOW | the leather-puppet band: small drum, one reed, a plucked string, always walking; war drums in S06 that stop when the five lights go out; silence from Rāma's first word to Sītā until Vāyu's wind | 3:06 |
 | MUS_P2C05_K | Sāvitrī walks behind Death (S09) | FLOW | a few cold plucked notes and a walking step; at each boon one more string joins; it stops before "जीवित हो" | 0:40 |
+| MUS_P2C05_L | The girl who called the Sun (S14–S17) | FLOW | the heat drone of MUS_P1C02_D, but nearer and lower; it holds its breath in S15; then THM_KUNTI, a hum, over black water; THM_KARNA on a bansuri alone when the basket reaches the great river | 1:46 |
 | MUS_P2C06_A | Kīcaka's desire | FLOW | heavy sensual threat | 1:00 |
 | MUS_P2C06_B | The kick in court | SIL | NO MUSIC | 0:00 |
 | MUS_P2C06_C | The kitchen at night | FLOW | THM_DRAUPADI sarangi, intimate | 2:00 |
@@ -658,6 +659,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | VOX_U91 | The Ocean (puppet inlay) | deep, courteous, with surf under it (3.267.35–42) | Natural · 0.85 · 0.25 |
 | VOX_U92 | Vibhīṣaṇa (puppet inlay) | a quick, sure, modest voice (3.273.8–11; 3.274.16) | Natural · 0.9 · 0.3 |
 | VOX_U93 | Sāvitrī (puppet inlay) | a young princess's voice, even and exact; warmth only in her last line (3.278.26; 3.281.53) | Natural · 0.9 · 0.3 |
+| VOX_U94 | Kuntibhoja | a kindly man of fifty, warm, a little breathless; he is ashamed of being afraid (3.287.12–29) | Natural · 0.9 · 0.3 |
 | VOX_CROWD | Crowd lines ("धिक्!", "भीष्म!", "अर्जुन!") | build from 12 different utility voices, each line generated 3× with slight variation, layered and panned | — |
 
 ---

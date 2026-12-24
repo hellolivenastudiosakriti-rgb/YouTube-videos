@@ -19,7 +19,7 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | **Draupadī's hair** (treated as a prop because the CE does) | wet with the water of the last bath, mantra-pure (2.60.23) | seized (2.60.22) → loose, blood-wet garment (2.70.9; 2.71.18) → gathered on the right side and hidden in Virāṭa's house (4.8.1) → seized again by Kīcaka (4.15.7) → loosed in anger (4.15.36) → **held out to Kṛṣṇa in her left hand: "raised by Duḥśāsana's hand" (5.80.34–36)** | WAR SLOT | long, dark, rippling, curled at the ends (5.80.33–34). Which look has it loose: `01_CHARACTER_TIMELINES.md` §2 |
 | **the one garment** `PR_DRAUPADI_ONE_CLOTH` | 2.60.15 | the same kind of cloth appears again and again (2.61.41): same colour, same weave → the heap in the middle of the hall → she leaves in one blood-stained garment (2.70.9) | 2.71 | plain white cotton, no border [DESIGN, looks DRP_J, DRP_C, DRP_L]; every garment in the heap is identical |
 | **Gāndhārī's cloth** `PR_GANDHARI_CLOTH` | 1.103.13 | folded many times, tied by herself → one glimpse from under its edge after the war: the tips of Yudhiṣṭhira's toes, and his nails lose their beauty (11.15.6–7, WAR SLOT) [toes, not fingers: our reading, he is bowing to her feet] | 15.45 | dark cloth, folded many times [the colour is DESIGN, set in P1C02S33]; older and thinner each time, never changed for a new one |
-| **Karṇa's basket** `PR_KARNA_BASKET` | 1.104.13; in full 3.292.6–7 | wicker, spread inside, sealed with wax, smooth, with a lid → Aśvanadī → Carmaṇvatī → Yamunā → Gaṅgā → Campā (3.292.25–26) → Rādhā | 3.293 | the same basket in both tellings, with the same saffron thread on the lid [thread: DESIGN] |
+| **Karṇa's basket** `PR_KARNA_BASKET` | 1.104.13; in full 3.292.6–7 | wicker, spread inside, sealed with wax, smooth, with a lid → Aśvanadī → Carmaṇvatī → Yamunā → Gaṅgā → Campā (3.292.25–26) → Rādhā | 3.293 | the same basket in both tellings (`P1C02S37`; `P2C05S16`–`P2C05S17`), with the same saffron thread round it: the protecting threads are CE (3.293.3), the colour is [DESIGN] |
 | **Aśvatthāman's jewel** | birth | in his forehead all his life → asked for (10.15.27) and given up (10.16.19) → Bhīma hands it to Draupadī (10.16.25) → by her word Yudhiṣṭhira wears it on his head (10.16.33–35) | Part 3 | a clear oval stone set in the skin, no gold round it [DESIGN]; after it a plain wound |
 | **Varuṇa's conch of the consecration** | 2.49.14 | Kṛṣṇa pours from it; hundreds of conches answer; kings fall (2.49.15–18) | 2.49 | larger than any war conch, gold-washed inside |
 | **the iron Bhīma** | WAR SLOT 11.11.15–23 | made ready by Kṛṣṇa; crushed in the blind king's arms | 11.11 | same height as BHM in the war looks |
@@ -59,7 +59,7 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | the ruru deerskins | 2.68.1; 2.70.11 | the five | the same five skins for the first months of the forest |
 | Dhaumya's kuśa | 2.71.21 | Dhaumya | pointed to the south-west |
 
-## 3. Things of Film 1B (up to B21, and the known ones after it)
+## 3. Things of Film 1B (up to B22, and the known ones after it)
 
 | PROP | FROM – TO | WHO HOLDS IT | LOCKED LOOK |
 |---|---|---|---|
@@ -88,6 +88,9 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | the crescent arrow of the five tufts | 3.256.9 | Bhīma's quiver | used flat, as a razor |
 | the offering | 3.256.26 | Jayadratha, then Śiva's hand | something small in a leaf; we do not see what [DESIGN] |
 | the blade of kuśa | 3.257 – 3.283, `P2C05S01`–`P2C05S10` | Mārkaṇḍeya, then Draupadī | turned in his fingers while he tells; its shadow is Rāma's bow; at the end she takes it and lays it by the lamp [DESIGN]. The CE blades it answers: 3.265.17; 3.266.67; 3.267.32; 3.267.42 |
+| the sharp blade of the cutting | 3.294.35, `P2C05S20-01` | Karṇa | short, plain, without ornament [DESIGN]; it stays on the river-bed |
+| **the cut armour and the earrings** `PR_KARNA_ARMOUR` | 3.294.38, `P2C05S20-07` | Karṇa → Indra | still wet; first the armour, then the earrings. The armour was the Sun's own, the earrings were Aditi's (3.291.21). After this no scene on earth shows them |
+| the beggar's bowl and the open hand | 3.293.23, `P2C05S18` | Indra | the hand of Rasātala in Duryodhana's one second (`P2C05S21-02`) is this hand |
 | Bṛhannaḍā's conch bangles | 4.10.1 | Arjuna | long, gold-set; they cover much of the forearms, but the CE says the bow-scars are hard to hide (4.2.21): let us see an edge of a scar |
 | Sudeṣṇā's golden vessel | 4.14.17; 4.15 | Draupadī | covered, narrow neck |
 | the five cloths | 4.61.13; 4.64.34 | Uttara; Uttarā's dolls | two white (Droṇa, Kṛpa), one bright yellow (Karṇa), two blue (Aśvatthāman, Duryodhana) |

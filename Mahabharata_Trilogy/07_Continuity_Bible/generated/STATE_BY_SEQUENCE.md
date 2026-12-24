@@ -1459,3 +1459,43 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 - `LOC_KAMYAKA`: the night of the two tales
 - `LOC_RAMA_SCREENS`: told tale, inlay
 - `LOC_SAVITRI_SCREENS`: told tale, inlay
+
+## B22 · Karṇa's armour · year 53
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| ARJ_E | Arjuna · Vanavāsī | ~51 |
+| KRN_A | Karna · Śiśu (newborn) | newborn |
+| KRN_N | Karna · At prayer and asleep | ~57 |
+| KRN_D | Karna · Vaikartana (after the cutting) | ~57 |
+| DRP_D | Draupadi · Vanavāsinī | ~49 |
+| YUD_E | Yudhishthira · Vanavāsī | ~53 |
+| BHM_E | Bhima · Vanavāsī | ~52 |
+| NAK_E | Nakula · Vanavāsī | ~50 |
+| SAH_E | Sahadeva · Vanavāsī | ~50 |
+| DUR_D | Duryodhana · Rājā (forest years, Udyoga) | ~52 |
+| KUN_A | Kunti · Kanyā | ~15 |
+| KBJ_A | Kuntibhoja · Bhoja king | 50 |
+| KDH_A | Kunti Dhatri · At the river, midnight | 60 |
+| KUN_D | Kunti · Rājamātā | ~72 |
+| DVS_A | Durvasas · — | ageless |
+| SUR_A | Surya · — | ageless |
+| SUR_B | Surya · The brāhmaṇa in the dream | ageless |
+| SUR_C | Surya · As divine sight shows him | ageless |
+| RDH_A | Radha · — | ~25 |
+| ADH_A | Adhiratha · Young sārathi | ~30 |
+| DUH_B | Duhshasana · Yuvā / Sabhā | ~52 |
+| IND_B | Indra · Devarāja | ageless |
+| IND_C | Indra · Brāhmaṇa (kavaca) | old |
+
+**Places:**
+- `LOC_ASHVA_RIVER`: midnight
+- `LOC_CAMPA_GHAT`: the basket comes in
+- `LOC_DVAITAVANA`: the lake home
+- `LOC_GANGA_HASTINAPURA`: after the exile
+- `LOC_GANGA_HASTINAPURA`: Karṇa's hour
+- `LOC_HASTINAPURA_CHAMBERS`: the blind king's rooms
+- `LOC_HASTINAPURA_CHAMBERS`: Karṇa's bedroom
+- `LOC_KAMYAKA`: the last day
+- `LOC_KUNTIBHOJA`: told in full
+- `LOC_VIDURA_HOUSE`: Kuntī's thirteen years

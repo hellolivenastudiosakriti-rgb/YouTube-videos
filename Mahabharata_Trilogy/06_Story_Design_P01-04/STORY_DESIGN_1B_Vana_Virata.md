@@ -634,7 +634,7 @@ How to read a note:
   - she watches the rising sun and calls him "out of curiosity" (3.290.7);
   - he threatens to curse her, her father and the brāhmaṇa (3.290.15–17);
   - "A maiden is free… you will be a virgin again" (3.291.13, 16); "Aditi's earrings… I will give him, and this armour" (3.291.21).
-- **HOOK@98:** the wax-sealed basket on the Aśvanadī at midnight. Kuntī: "I will know you in a far land by your armour" (3.292.15). Rādhā: "The gods gave a son to the childless" (3.293.9). He is named Vasuṣeṇa (3.293.12).
+- **HOOK@98:** the wax-sealed basket on the Aśvanadī at midnight. Kuntī: "I will know you in a far land by your armour" (3.292.15). Adhiratha: "The gods gave a son to the childless" (3.293.9). He is named Vasuṣeṇa (3.293.12).
 - **SET@99 · The cutting:**
   - Karṇa: "I knew you were Indra; give me a boon in exchange" (3.294.14–17);
   - Indra: "The spear will kill one powerful, roaring enemy and then return to me" (3.294.25);
@@ -645,6 +645,16 @@ How to read a note:
 - **AD-13-05, received from 1A:** the Ādi tells it briefly and differently: Karṇa dejected, Indra amazed (1.104.18–21). Stage it once, from 3.294, and show both verses in the QR video.
 - **[BRIDGE]:** reuse 1A's river shot (A07) inside the flashback.
 - **Not CE:** Kuntī on the palace terrace (*1339); Rādhā's milk (*1349); the name "Karṇa" from the earrings (*1350).
+- **Notes from the screenplay (24 Dec):**
+  - Eleven scenes, 6:00, 33 spoken lines, 67 pādas checked. Speech 67%; almost no words from the blade to the last drum.
+  - The Sun and Indra are brothers, both sons of Aditi (1.59.14–15), and the earrings were hers (3.291.21). The film shows it and does not say it.
+  - The armour is the Sun's own (3.290.5; 3.291.21): Pṛthā sees it on him, and we see it with her.
+  - Indra is in Kuntī's prayer (3.292.14) and in the sky that smiles at her (3.290.18). He is the one who comes to beg.
+  - A chain of smiles, all CE: 3.286.19; 3.290.18; 3.294.9, 13, 37, 39.
+  - The spear comes first, the cutting second (3.294.35). "Roaring and burning" (3.294.25) is the enemy, not the spear.
+  - Karṇa's bare ears end the sequence: Kuntī could now not know him by his armour (3.292.15).
+  - Production: new `P2C05` S11–S21 (6:00) for the old S11–S13; the old S14–S18 are now S22–S26. `P2C05` ≈90:00 – 112:15. Part 2 is 198:00.
+- **Screenplay:** `../03_Screenplays/1B/B22_Karna_ka_Kavach.md` (v1, 24 Dec).
 
 **B23 · The lake (1:41–1:45)**
 - **HOOK@101:** a brāhmaṇa's fire-drill catches on a deer's antlers and the deer runs off (3.295.8–10). Their arrows miss though it is near. Nakula, under a banyan: "Why have we, of all people, come to this?" (3.295.17).

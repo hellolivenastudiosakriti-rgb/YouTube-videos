@@ -1677,36 +1677,55 @@ The CE's fullest telling of Karṇa's birth is here, as a flashback inside Indra
 - Frame: Janamejaya asks about the fear of Karṇa Indra promised to remove (3.284.1–3). In the thirteenth year Indra sets out to beg from Karṇa (3.284.5).
 - Sūrya comes to Karṇa at night, at the end of a dream, as a Veda-knowing brāhmaṇa. Lines (CE): "Indra will come in brāhmaṇa guise for your earrings and armour; refuse him; offer jewels, women, wealth; with them you cannot be killed; both were born of amṛta" (3.284.11–20). "I am the thousand-rayed one" (3.284.22).
 - Lines (CE): Karṇa: "My vow is known; I give even my life to brāhmaṇas; fame is worth more than life" (3.284.24–39).
+- Lines (CE), exact: Vaiśaṃpāyana: "Twelve years had passed, the thirteenth had come; Śakra, who works for the Pāṇḍavas' good, was ready to beg from Karṇa" (3.284.5). Sūrya: "Karṇa, Śakra, wishing the good of the Pāṇḍavas, will come to you in the false dress of a brāhmaṇa, to take away your earrings" (3.284.11); "If you give these earrings you were born with, you will lose your life and fall into the power of Death" (3.284.18). Karṇa: "Who are you, who say this to me and show the highest affection? Holy one, tell me who you are, in the dress of a brāhmaṇa" (3.284.21). Sūrya: "Child, I am the thousand-rayed one; out of affection I show you this" (3.284.22). Karṇa: "The whole world knows this vow of mine: to the best of brāhmaṇas I would surely give even my life" (3.284.25); "that will bring me fame in the world, and him disgrace" (3.284.30).
+- He comes "out of love for his son" (3.284.8): the narrator says it, the Sun does not.
+- Film: B22.1–B22.2.
 
 **VA-32-02 · "Fame for the dead is a garland on a corpse"** · `MAIN` · CE 3.285
 - Lines (CE): Sūrya: "Fame for the dead is like a garland on a corpse (3.285.5–6). There is a divine secret you cannot know now; you will know it in time (3.285.9). With the earrings even Arjuna cannot beat you, even if Indra himself were his arrow" (3.285.16).
+- Lines (CE), exact: Sūrya: "What use is fame to a dead man whose body is ash?… A dead man's fame is like a garland on one whose life is gone" (3.285.5–6); "This is a secret of the gods; you cannot know it, so I do not tell it to you; in time you will know it" (3.285.9).
+- He also says: do no harm "to your mother, nor to your father" (3.285.1).
+- Film: B22.2.
 
 **VA-32-03 · "Then ask for his spear"** · `MAIN` · CE 3.286
 - Lines (CE): Karṇa: "I fear untruth more than death (3.286.6). I will beat Arjuna; I have weapons from Jāmadagnya and Droṇa" (3.286.8). Sūrya: "Then give them only in exchange for Indra's unfailing spear" (3.286.10–16).
 - In the morning Karṇa tells Sūrya the dream; Sūrya says "so it is", smiling. Karṇa waits for Indra, wanting the spear (3.286.17–20).
 - ⚠ Not CE: Karṇa waking and resolving (*1335).
+- Lines (CE), exact: Karṇa: "I am not as afraid of death as I am of untruth" (3.286.6). Sūrya: "Child, if you do give these earrings to the bearer of the vajra, then you too say to him…: give me the unfailing spear that destroys enemies" (3.286.10, 14); "So it is" (3.286.19). Janamejaya: "What was that secret, which the hot-rayed one did not tell Karṇa?" (3.287.1).
+- He tells the dream to the Sun himself, in order, all that the two of them said (3.286.18).
+- Film: B22.2–B22.3.
 
 **VA-32-04 · The fierce brāhmaṇa at Kuntibhoja's** · `MAIN` (flashback) · CE 3.287–3.289
 - A fierce, tall brāhmaṇa, bearded, with staff and matted hair, asks to lodge with King Kuntibhoja; he is not named here (the Ādi names him Durvāsas, 1.104.5). Kuntibhoja's long charge to Pṛthā — Śūra's daughter, Vasudeva's sister, given to him as a child (3.287.23–24).
 - Kuntī promises (3.288); she serves him for a full year though he comes at odd hours and demands rare food (3.289.12). She declines boons (3.289.15); he gives her mantras "heard in the Atharvaśiras" that bring any god under her power (3.289.20), and vanishes.
+- Lines (CE), exact: Kuntibhoja: "If that best of brāhmaṇas is angered, my whole house will burn" (3.287.29).
+- Film: B22.4.
 
 **VA-32-05 · She calls the Sun** · `MAIN` (flashback) · CE 3.290–3.291
 - Her first menses, still a maiden (3.290.3). She watches the rising sun, gets divine sight and sees him armoured and with earrings (3.290.4–5); out of curiosity she calls him (3.290.7). He comes, splitting himself in two by yoga (3.290.9).
 - Lines (CE): Kuntī asks him to go back. Sūrya: a god cannot be called for nothing; he threatens to curse her, her father and the brāhmaṇa (3.290.15–17), and shows her all the gods in the sky (3.290.18–20).
 - Lines (CE): Sūrya: "A maiden is free (3.291.13); you will be a virgin again (3.291.16)." She agrees if the son has earrings and armour of amṛta. "Aditi's earrings, given to me, I will give him, and this armour" (3.291.21). He enters her by yoga and touches her navel (3.291.23); "he did not defile her" (3.291.28).
 - ⚠ Not CE: Kuntī on the palace terrace on a costly bed (*1339).
+- Lines (CE), exact: Kuntī: "Holy one, go back to the place you came from; I called you out of curiosity; be gracious, holy one" (3.290.11). Sūrya: "I will go, as you say; but it is not right to call a god and send him back for nothing" (3.290.12); "In anger I will curse you, and the brāhmaṇa, and your father" (3.290.15). Kuntī: "If I should have a son from you, who drive away all darkness, let him have earrings and armour, a hero, great-armed, of great strength" (3.291.17). Sūrya: "Queen, Aditi gave me these earrings; I will give them to him, and this best of armours too" (3.291.21).
+- The armour is the Sun's own: she has seen it on him (3.290.5).
+- Film: B22.4–B22.5. The film does not show or mention 3.290.3; her face and light only.
 
 **VA-32-06 · The basket on the Aśvanadī** · `MAIN` (flashback) · CE 3.292
 - Only her nurse knows (3.292.3). The child is born with armour and golden earrings, lion-eyed, bull-shouldered (3.292.4–5). A wax-sealed, lined basket; she sets it on the Aśvanadī at midnight (3.292.6–7, 23).
 - Lines (CE): Kuntī's lament: "I will know you in a far land by your armour (3.292.15)… blessed is the woman who will take you as her son" (3.292.10–21).
 - The river route: Aśvanadī → Carmaṇvatī → Yamunā → Gaṅgā → Campā (3.292.25–26).
 - ⚠ Not CE: the craftsmen and floats (*1346); the baby crying from hunger (*1348).
+- Lines (CE), exact: Kuntī: "May the Ādityas, the Vasus, the Rudras,… the Maruts with Indra,… all the gods protect you on smooth ground and on rough. Even in a foreign land I shall know you, marked by this armour" (3.292.14–15); "Blessed is the woman who will take you as her son…. Son, blessed are they who will see you crawling on the ground, covered with dust, speaking sweet half-words" (3.292.17, 20).
+- Film: B22.6; reuses the place and frame of P1C02S37.
 
 **VA-32-07 · Rādhā and Adhiratha** · `MAIN` (flashback) · CE 3.293
-- Adhiratha, a sūta and friend of Dhṛtarāṣṭra, at the Gaṅgā with his childless wife Rādhā. She sees the basket; a child like the rising sun. Lines (CE): "The gods gave a son to the childless" (3.293.9).
+- Adhiratha, a sūta and friend of Dhṛtarāṣṭra, at the Gaṅgā with his childless wife Rādhā. She sees the basket; a child like the rising sun. Lines (CE): Adhiratha: "The gods gave a son to the childless" (3.293.9).
 - Named Vasuṣeṇa (3.293.12), also Vṛṣa (3.293.13); their own sons are born later (3.293.11). Pṛthā knew of him through a spy (3.293.14).
 - Trained by Droṇa, Kṛpa and Rāma (3.293.17); friend of Duryodhana, rival of Arjuna. Yudhiṣṭhira grieves that Karṇa is unkillable (3.293.20). At midday Karṇa praises the Sun standing in water and refuses brāhmaṇas nothing (3.293.21–22). Indra comes then: "Give alms."
 - ⚠ Not CE: Rādhā's milk flowing (*1349); the boy named "Karṇa" for his earrings (*1350); "this was Sūrya's secret" (*1351).
+- Lines (CE), exact: Adhiratha: "The gods have surely given this son to me, who had no child" (3.293.9). Indra, as a brāhmaṇa: "Give alms" (3.293.23).
+- Protecting threads are tied on the basket (3.293.3). Rādhā's milk is CE only in Karṇa's own words, 5.139.6 (Part 2).
+- Film: B22.7–B22.8.
 
 **VA-32-08 · The cutting; "Vaikartana"; Indra laughs** · `MAIN` · CE 3.294
 - Karṇa offers women, villages, cows, land; Indra wants only the armour and earrings. Lines (CE): Karṇa: "I knew you were Indra; give me a boon in exchange" (3.294.14–17). Indra: "Anything but the vajra" (3.294.19).
@@ -1715,6 +1734,9 @@ The CE's fullest telling of Karṇa's birth is here, as a flashback inside Indra
 - Indra laughs, having cheated Karṇa while giving him fame, and flies up (3.294.39). The Dhārtarāṣṭras are crushed; the Pāṇḍavas rejoice (3.294.40). Then the Pāṇḍavas return to Dvaitavana (3.294.41–43).
 - ⚠ Not CE: Karṇa's extra line (*1354); Indra pleased (*1355).
 - Film: a top scene and trailer beat. Pays off 3.89.19–20 and 3.240.21.
+- Lines (CE), exact: Karṇa: "Shall I give women with necklaces of gold, or villages with many herds? What shall I give?" (3.294.2). Indra: "This armour you were born with, sinless one, and these earrings: cut them off and give them to me, if your vow is true" (3.294.4). Karṇa: "My armour was born with me, brāhmaṇa, and my earrings came out of amṛta; because of them no one in the worlds can kill me, and so I do not give this" (3.294.10); "Lord of the gods, I knew you beforehand…; make an exchange, and take the earrings and the best of armours, Śakra; otherwise I will not give them" (3.294.14, 17). Indra: "In your hand it will kill one strong enemy, roaring and burning; then it will come back to me, sūta's son" (3.294.25). Karṇa: "I want to kill just one enemy in the great battle,… one of whom I am afraid" (3.294.26). Indra: "But the one whom you want… is protected by Kṛṣṇa, whom those who know the Veda call Nārāyaṇa" (3.294.27–28); "As your father's colour is, and his radiance, of that very colour you will be again, Karṇa" (3.294.32). Vaiśaṃpāyana: "By this deed Karṇa became Vaikartana" (3.294.38); "Then Śakra, laughing, having cheated Karṇa and joined him with fame in the world, thought the Pāṇḍavas' work was done, and flew up to heaven" (3.294.39); "Hearing that Karṇa had been robbed, all the sons of Dhṛtarāṣṭra were wretched, as if their pride were broken; and hearing it the Pārthas in the forest rejoiced" (3.294.40).
+- He takes the spear first, and cuts afterwards (3.294.35).
+- Film: B22.8–B22.11.
 
 ---
 

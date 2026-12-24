@@ -731,6 +731,7 @@ Karṇa's birth and his gift of the armour are told twice in the CE. The Ādi gi
 - Indra, amazed, gives the Śakti: whoever he hurls it at in anger will not survive (1.104.20). From that "cutting" he is Vaikartana (1.104.21).
 - ⚠ Not CE in Ādi: Sūrya's dream-warning (App. 60); "it returns to me after killing one" (*1127). Both are CE in the Āraṇyaka telling (3.284, 3.294.25).
 - ⚠ The two CE tellings differ: Ādi has Karṇa dejected and Indra amazed; Āraṇyaka has Karṇa smiling, showing no pain, and Indra laughing at having cheated him (3.294.35–39). The scene belongs to the Āraṇyaka timeline (year 13 of the exile). Film: stage it there; cite both.
+- Film: staged once, in B22.10, from 3.294; this telling is cited in the QR video.
 
 **AD-13-06 · Kuntī's svayaṃvara; Mādrī bought; Pāṇḍu's conquest** · `MAIN` (short) · CE 1.105
 - Kuntī chooses Pāṇḍu among thousands of kings (1.105.1–3).

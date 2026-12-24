@@ -32,7 +32,7 @@ What this file is for: an actor must know, in every scene, what the character ha
 | Kṛṣṇa | the earth will drink the blood of four (3.13.5); "you will be queen of kings; my word will not be empty" (3.13.116–117) | B05, P2C01S21 | Part 3 | — |
 | Dhṛṣṭadyumna | "I will kill Droṇa; Śikhaṇḍin the grandfather; Bhīma Duryodhana; Arjuna Karṇa" (3.13.118) | B05 | all four | four names, four deaths, in this order in the war |
 | Karṇa | "until Arjuna is killed, I will not have my feet washed" (3.243.15). That is the whole vow in the CE: no meat, no "never refusing" (*1167) | B19, `P2C04S42` | never paid. Dhṛtarāṣṭra remembers it (8.5.76), Yudhiṣṭhira too (8.46.38) | dust on his feet in every later scene until his death |
-| Indra | the fear of Karṇa that sits in Yudhiṣṭhira's mind he will take away when Arjuna is back (3.89.20) | B11, `P2C03S18` | 3.284–3.294: he begs the armour and the earrings (B22) | the same close-up of Yudhiṣṭhira by a small fire |
+| Indra | the fear of Karṇa that sits in Yudhiṣṭhira's mind he will take away when Arjuna is back (3.89.20) | B11, `P2C03S18` | paid: 3.294.35–40; he begs the armour and the earrings (B22, `P2C05S18`–`P2C05S21`) | the same close-up of Yudhiṣṭhira by a small fire |
 | Nārada | to Yudhiṣṭhira: "you too will see them in battle" (3.172.22) | B16, `P2C04S09` | the war | the king's face when everyone else breathes out |
 | Yudhiṣṭhira | to Kubera's mountain: "having conquered my rivals and got back my kingdom, I shall see you again for tapas" (3.173.19) | B17, `P2C04S10` | the last journey: they see the Himavat again (17.2.1) | he turns back once and looks at the mountain; the same frame, about thirty-nine years older |
 | Agastya (or one unseen, 3.178.37) | "Dharmarāja Yudhiṣṭhira will free you" (3.178.40) | told in B17 | `P2C04S16` | a voice and nobody to be seen |
@@ -44,6 +44,9 @@ What this file is for: an actor must know, in every scene, what the character ha
 | Draupadī | a truth-word to Jayadratha: "I have never, even in my mind, gone against my husbands; by this truth I shall today see you in the Pārthas' power, being dragged along" (3.252.20) | B20, `P2C04S49` | the same evening (3.256.13–16) | she does not smile when it happens |
 | Draupadī | "that lowest of men must be killed" (3.255.45–46) | B20, `P2C04S56` | not that day; on the fourteenth day of the war, 7.121 | in Part 3 one look at her when the news comes [DESIGN] |
 | Jayadratha | "I am a slave", to be said in every assembly (3.256.11) | B20, `P2C04S58` | taken off him in the same hour: "you are no slave; go" (3.256.21) | nobody ever makes him say it; he remembers it |
+| Pṛthā (Kuntī) | "even in a foreign land I shall know you, marked by this armour" (3.292.15) | told in B22, `P2C05S16` | in the arena she knows him, and faints (1.126.27; "by his divine marks", 1.127.22; 1A). When she goes to him in 5.143 it is gone | her hand closes on something: a basket's rim, a lattice, a doorstep |
+| Karṇa | to Indra: he will throw the spear only in the last danger (3.294.34) | B22, `P2C05S19` | 7.154: at night, for the whole army, on Ghaṭotkaca | one finger raised; the vein of light in the iron |
+| Sūrya | "in time you will know it" (3.285.9) | B22, `P2C05S12` | by 5.139.2–4 he knows; 5.144 the Sun speaks aloud | light moving off a shoulder on to a face |
 | Yudhiṣṭhira | truth is to be guarded, not the kingdom (3.120.26) | B11, `P2C03S22` | tested in the war (Droṇa, Parva 7) | dirt on his face, and Kṛṣṇa beside him |
 | Hanumān | he will swell Bhīma's lion-roar with his own, and cry out from Vijaya's banner (3.150.14–15) | B13, `P2C03S38` | the war (Arjuna's ape banner) | a tail raised like a flagstaff |
 | Arjuna | a secret vow: death to the one who tells him to give Gāṇḍīva away (8.49.9) | WAR SLOT | 8.49 | nobody on screen may say it earlier, even as a joke |
@@ -70,7 +73,7 @@ Before every scene ask: does this face know it yet?
 | Karṇa is Kuntī's first son | Kuntī (birth; her spy tells her he lives as the sūta's son, 3.293.14; she sees him at 1.127.22), the Sun, her nurse, Vyāsa, Nārada | 1.104; 1.127 | the Pāṇḍavas, Draupadī, Dhṛtarāṣṭra, Duryodhana, Adhiratha and Rādhā (they only know he was found) | — |
 | — the same | Bhīṣma: from Nārada, Vyāsa and Kṛṣṇa (6.117.9) | the CE does not say when he first heard. In Parts 1–2 his face gives nothing away [DESIGN] | | 6.117 |
 | — the same | Kṛṣṇa | by 5.138 | | he tells Karṇa 5.138.8–11 |
-| — the same | **Karṇa himself: "I know it all" (5.139.2–4)** | the CE does not say since when. At 3.285.9 the Sun says there is a secret he will learn in time: so in 1A and at the armour scene he does NOT know | | 5.139 |
+| — the same | **Karṇa himself: "I know it all" (5.139.2–4)** | the CE does not say since when. At 3.285.9 the Sun says there is a secret he will learn in time: so in 1A and at the armour scene (`P2C05S12`) he does NOT know. Indra says "your father's colour" to his face (3.294.32), and Karṇa does not ask (`P2C05S19-09` [BRIDGE]) | | 5.139 |
 | — the same | the five brothers | 11.27.6–13 | until the water-offering, never one suspicious look from them, only from Yudhiṣṭhira a fear (1.127.24) | 11.27 |
 | Vyāsa is Satyavatī's son | Satyavatī; she tells Bhīṣma at 1.99.5–12 | before 1.94 | Śaṃtanu is not told on screen | 1.99 |
 | the first attempt on Bhīma | Duryodhana, Karṇa, Śakuni (1.119.42); Yuyutsu warns (1.119.40); the Pāṇḍavas know and keep silent on Vidura's advice (1.119.43) | 1.119 | Dhṛtarāṣṭra is not told on screen | never spoken in court |
@@ -80,7 +83,7 @@ Before every scene ask: does this face know it yet?
 | Śakuni's skill | everybody; the CE calls it deceit in the narrator's own words (2.54.7 and on) | 2.44 | Yudhiṣṭhira knows and still plays | 2.53 |
 | the heart of dice (*akṣa-hṛdaya*) | Bṛhadaśva; from now on **Yudhiṣṭhira** (3.78.17) | 3.78.14–17 | nobody at Hāstinapura or in Virāṭa's house is told on screen | he plays as Kaṅka (4.1, 4.6). From B10 on he is never again a helpless hand at a board |
 | Hanumān lives in the plantain grove | Bhīma, who is told to tell no one (3.150.4). When Mārkaṇḍeya tells of Hanumān (B21) Bhīma sits there and says nothing | 3.150 | everybody else | not told later in the CE [check in Parts 2–3] |
-| Rasātala: the body of vajra and flowers; the asuras in Bhīṣma, Droṇa and Kṛpa; Naraka in Karṇa; **Indra will take Karṇa's armour** (3.240.6–21) | Duryodhana alone, and he takes it for a dream (3.240.29) | 3.240 | everybody: "he told nobody" (3.240.34). So he never warns Karṇa. When the armour is gone (3.294.40) there is one second in which his face remembers [DESIGN] | never told. No character may speak of it in any part |
+| Rasātala: the body of vajra and flowers; the asuras in Bhīṣma, Droṇa and Kṛpa; Naraka in Karṇa; **Indra will take Karṇa's armour** (3.240.6–21) | Duryodhana alone, and he takes it for a dream (3.240.29) | 3.240 | everybody: "he told nobody" (3.240.34). So he never warns Karṇa. When the armour is gone (3.294.40) there is one second in which his face remembers [DESIGN], `P2C05S21-02` | never told. No character may speak of it in any part |
 | why Duryodhana went to Dvaitavana | Duryodhana, Karṇa, Śakuni, Duḥśāsana; Indra (3.235.3); Citrasena | 3.226–3.227 | Dhṛtarāṣṭra is told "to count the cattle" (3.228.20) | Citrasena says it to Arjuna (3.235.4), and Yudhiṣṭhira is told (3.235.11) |
 | Śiva's boon at Gaṅgādvāra (3.256.28) | Jayadratha alone | B20 | everybody. The CE does not say that he tells anyone; on the thirteenth day Dhṛtarāṣṭra has to ask how one man could hold them (7.41.8–10), and Saṃjaya knows | 7.41.11–17, 7.42.17–19. Until then no Pāṇḍava may speak of it |
 | Virāṭa's guests | the five, Draupadī, Dhaumya | 4.1–4.5 | Virāṭa, Sudeṣṇā, Uttara (until 4.40), the spies | 4.40; 4.64–4.66 |
@@ -100,7 +103,7 @@ Before every scene ask: does this face know it yet?
 | Drupada | half a kingdom (1.128.14–18) | 1.128 | until the war | thin and joyless after it (1.128.15) |
 | Draupadī | the pulled hair, the blood on her cloth | 2.60 | in her word, until the end | `01` §2 |
 | Yudhiṣṭhira | a die in the face: blood from the nose (4.63.44–47) | 4.63 | no scar told | |
-| Karṇa | armour and earrings cut off | 3.294.35–38 | **no scar** (3.294.31–32) | smooth skin, a little too bare: that is the memory |
+| Karṇa | armour and earrings cut off, `P2C05S20` | 3.294.35–38 | **no scar, no ugliness** (3.294.31–32) | smooth skin, a little too bare: that is the memory |
 | Karṇa | shot through by Arjuna (4.49; 4.55) | 4.55 | — | bandage in the next court scene [DESIGN] |
 | Jayadratha | head shaved in five tufts (3.256.9) | 3.256 | until it grows | covered by a helmet later |
 | Aśvatthāman | the jewel (10.16) | 10.16 | always | an open wound under a cloth |

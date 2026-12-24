@@ -1,5 +1,5 @@
-# P2C05 · कवच और यक्ष — भाग २, अध्याय ५ (≈90:00 – 112:30)
-**Logline:** Ek boodha ṛṣi toote hue raja ko do kahaniyan sunaata hai: Rāma, jinki patni utha li gayi thi, aur Sāvitrī, jo pati ko mrityu se wapas laayi. Phir Sūrya apne bete ko sapne mein chetaata hai — par Karṇa ka vachan devtaon se bada hai; woh muskurate hue apna jīvit kavach kaat deta hai. Van ke ant mein ek shaant jheel chaar bhaiyon ki jaan le leti hai — aur paanchva ek-ek prashn ka uttar deta hai.
+# P2C05 · कवच और यक्ष — भाग २, अध्याय ५ (≈90:00 – 112:15)
+**Logline:** Ek boodha ṛṣi toote hue raja ko do kahaniyan sunaata hai: Rāma, jinki patni utha li gayi thi, aur Sāvitrī, jo pati ko mrityu se wapas laayi. Phir Sūrya apne bete ko sapne mein chetaata hai — par Karṇa mrityu se zyada asatya se darta hai; woh Indra ko pehchaan kar, badle mein ek shakti lekar, muskurate hue apna janm ka kavach kaat deta hai. Van ke ant mein ek shaant jheel chaar bhaiyon ki jaan le leti hai — aur paanchva ek-ek prashn ka uttar deta hai.
 **Chapter hook (end):** Virāṭa ke mahal mein — Kīcaka ki nazar Sairandhrī par padti hai.
 > **CE correction (v1 screenplay):** "kim āścaryam? ahany ahani bhūtāni…" aur "mahājano yena gataḥ sa panthāḥ" **CE mein nahi hain** — yeh Āraṇyaka Appendix I No. 32 (03_032_0059–0068) hai. Yahan sirf CE 3.297 ke prashn.
 
@@ -253,77 +253,286 @@
 
 ---
 
-## P2C05S11 · INT. KARṆA'S CHAMBER — NIGHT — THE DREAM · ⏱ 2:00
-- **LOC:** LOC_HASTINAPURA_CHAMBERS (night)
-- **CAST:** KRN_C, SUR_A
-- **CE:** 3.284–3.286 (warning 3.284.6–15)
-- **HOOK:** Pita beta ko bachana chahta hai. Beta apne yash ko.
-- **MUSIC:** MUS_P2C05_A (THM_KARNA in a dream key)
+## P2C05S11 · INT. KARṆA'S BEDROOM — NIGHT: THE BRĀHMAṆA IN THE DREAM · ⏱ 0:45
+- **LOC:** LOC_HASTINAPURA_CHAMBERS (Karṇa's bedroom [DESIGN]; night)
+- **CAST:** KRN_N, SUR_B
+- **CE:** 3.284.1–22 (the fear Yudhiṣṭhira tells nobody 3.284.1–3; "the thirteenth year had come; Śakra was ready to beg from Karṇa" 3.284.5; the Sun knows, and pities, and loves his son 3.284.6–8; a costly bed, at the end of a dream, at night, as a handsome Veda-knowing brāhmaṇa 3.284.7–9; "Śakra will come in the false dress of a brāhmaṇa" 3.284.11; put him off with jewels, women, wealth, reasons 3.284.14–17; "into the power of Death" 3.284.18; both came out of amṛta 3.284.20; "who are you?" 3.284.21; "the thousand-rayed one" 3.284.22. NOT CE: *1334)
+- **HOOK:** Chor ka naam, din se pehle, sapne mein. Aur chetaane waala apna chehra chhupa raha hai.
+- **MUSIC:** MUS_P2C05_A
+- **SFX:** SFX_AMB_PALACE_NIGHT
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | F2V | KRN_C | MS, asleep; the armour rising and falling with his breath | — | — | — |
-| 02 | 8×2 | ING | SUR_A, KRN_C | STY_DREAM — a brahmin made of light at his bedside | the warning | L01–L02 | SFX_SUN_BLAZE (low) |
-| 03 | 8×2 | F2V | KRN_C | MCU, in the dream, calm | his vow | L03 | — |
-| 04 | 8 | ING | SUR_A | MS | the last advice | L04 | — |
+| 01 | 3 | F2V | KRN_N | [BRIDGE] the gold disc of B21's lamp, out of focus, shrinks to one small point: an earring on a sleeping man | — | — | SFX_AMB_PALACE_NIGHT |
+| 02 | 7 | T2V | KRN_N | a costly bed; he sleeps without a care; the gold on his chest rises and falls with his breath | (3.284.1–7) | L01 | — |
+| 03 | 2 | F2V | SUR_B | a brāhmaṇa where there was nobody; so much light behind him that he has no face [DESIGN] | (3.284.8–9) | — | the night sounds stop |
+| 04 | 8 | F2V | SUR_B, KRN_N | over the sleeper; one shining hand near his ear, not touching | (3.284.10–11) | L02 | — |
+| 05 | 2 | F2V | KRN_N | he listens, polite, unafraid | (3.284.12–17) | — | — |
+| 06 | 7 | F2V | SUR_B | MCU, still faceless | (3.284.18) | L03 | — |
+| 07 | 2 | F2V | KRN_N | CU: the earrings and the edge of the armour, lit from in front | (3.284.19–20) | — | THM_KARNA, one phrase |
+| 08 | 8 | F2V | KRN_N | he sits up; nobody has ever spoken to him in this voice | (3.284.21) | L04 | — |
+| 09 | 6 | F2V | SUR_B | the outline trembles like the air over a road | (3.284.22) | L05 | SFX_SUN_BLAZE, very far |
 
 **DIALOGUE**
-- L01 · SUR_A · VOX_42 · [fatherly, urgent] कर्ण, कल इंद्र ब्राह्मण के वेश में तुम्हारे कुंडल और कवच माँगने आएगा। {CE 3.284.11–14}
-- L02 · SUR_A · VOX_42 · माँगे, तब भी कुंडल मत देना — इन्हीं में तुम्हारा जीवन है। {CE 3.284.15}
-- L03 · KRN_C · VOX_09 · [quiet, immovable] यदि स्वयं इंद्र याचक बनकर आए… तो मैं मना नहीं कर सकता। यही मेरा व्रत है। प्राण जाएँ, पर यश रहे। {CE 3.284.24–28}
-- L04 · SUR_A · VOX_42 · [sighs] तो कम से कम उसकी अमोघ शक्ति माँग लेना। {CE 3.286.14–20}
+- L01 · VAI_A (V.O.) · VOX_00 · [low, close; it is an old family story] बारह वर्ष बीते, तेरहवाँ आया; पांडवों का हित करने वाले शक्र कर्ण से भीख माँगने को तैयार हुए। {CE 3.284.5}
+- L02 · SUR_B · VOX_42 · [gentle, in no hurry; only the voice, no face] कर्ण, पांडवों का हित चाहने वाले शक्र ब्राह्मण का छद्म वेश धरकर तुम्हारे पास आएँगे, तुम्हारे कुंडल हर लेने। {CE 3.284.11}
+- L03 · SUR_B · VOX_42 · [the same gentleness, with fear under it] यदि तुम ये जन्मजात कुंडल दे दोगे, कर्ण, तो आयु खोकर मृत्यु के वश में हो जाओगे। {CE 3.284.18}
+- L04 · KRN_N · VOX_09 · [awake now; moved, not suspicious] परम स्नेह दिखाते हुए मुझसे ऐसा कहने वाले आप कौन हैं? भगवन्, बताइए, ब्राह्मण के वेश में आप कौन हैं? {CE 3.284.21}
+- L05 · SUR_B · VOX_42 · [simply; he has said as much as he is allowed to] तात, मैं सहस्र किरणों वाला हूँ; स्नेह से तुम्हें यह दिखा रहा हूँ। {CE 3.284.22a–b}
 
 ---
 
-## P2C05S12 · EXT. RIVER — NOON — THE ARMOUR — ELEVATION #3 · ⏱ 3:30
-- **LOC:** LOC_GANGA_HASTINAPURA (noon glare)
-- **CAST:** KRN_C, IND_C, KRN_D
-- **CE:** 3.294.1–40 (bargain 3.294.26–34; the cutting 3.294.35–38; Indra laughs 3.294.39)
-- **HOOK:** Woh muskurata hai — baar-baar — jab sona chamdi se alag hota hai.
-- **MUSIC:** MUS_P2C05_B (SIL during the cut) → MUS_P2C05_C (after)
+## P2C05S12 · INT. THE DREAM — A GARLAND ON A CORPSE · ⏱ 0:53
+- **LOC:** LOC_HASTINAPURA_CHAMBERS (the dream)
+- **CAST:** KRN_N, SUR_B
+- **CE:** 3.284.23–3.286.16 ("this whole world knows my vow; I would surely give even my life" 3.284.25; "to me fame, to him disgrace" 3.284.30; "do no harm to your mother, nor to your father" 3.285.1; "what use is fame to one who is ash?" 3.285.5; "like a garland on one whose life is gone" 3.285.6; something inward, made by the gods 3.285.8; "a secret of the gods; in time you will know" 3.285.9; nobody is as dear to him as the Sun 3.286.1–4; "not as afraid of death as of untruth" 3.286.6; weapons from Jāmadagnya and Droṇa 3.286.8; "then ask him for the unfailing spear" 3.286.10–16)
+- **HOOK:** Pita kehta hai "apne pita ka ahit mat karna", aur bata nahi paata ki pita kaun hai.
+- **MUSIC:** MUS_P2C05_A
+- **SFX:** SFX_AMB_PALACE_NIGHT
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 6×2 | F2V | KRN_N | MS, palms joined, glad; he is explaining the one thing he is sure of | (3.284.23–39) | L01 | — |
+| 02 | 3 | F2V | SUR_B | he comes one step nearer; at one word, **father**, he stops [BRIDGE] | (3.285.1–4) | — | the music holds one note |
+| 03 | 5×2 | F2V | SUR_B, KRN_N | two-shot against the light; second half: Karṇa's earring turns slowly | (3.285.5–6) | L02 | — |
+| 04 | 7 | F2V | SUR_B | CU, almost a face now | (3.285.6–9) | L03 | — |
+| 05 | 3 | F2V | SUR_B, KRN_N | [BRIDGE] the light moves off his shoulder and on to his face: Karṇa's brow, Karṇa's jaw, very old [DESIGN]; Karṇa sees, and does not understand | — | — | silence |
+| 06 | 2 | F2V | KRN_N | he bows his head; he asks pardon | (3.285.10–3.286.5) | — | — |
+| 07 | 4 | F2V | KRN_N | CU, level eyes | (3.286.6–9) | L04 | — |
+| 08 | 5×2 | F2V | SUR_B | he gives way, as fathers do; practical now, and quick | (3.286.10–16) | L05 | THM_KARNA |
+| 09 | 2 | T2V | — | the light goes out all at once; an empty room, a bed, first grey in the lattice | (3.286.17) | — | SFX_AMB_PALACE_NIGHT |
+
+**DIALOGUE**
+- L01 · KRN_N · VOX_09 · [glad, frank, no pride in it] मेरा यह व्रत सारा संसार जानता है: श्रेष्ठ ब्राह्मणों को मैं निश्चय ही अपने प्राण भी दे दूँ।… उससे लोक में मेरी कीर्ति होगी, और उनकी अपकीर्ति। {CE 3.284.25, 30cd}
+- L02 · SUR_B · VOX_42 · [hard, because nothing soft has worked] …देह राख हो जाने पर, मरे हुए को कीर्ति से क्या काम?… मरे हुए मनुष्य की कीर्ति वैसी है, जैसे शव पर माला। {CE 3.285.5cd, 6ab}
+- L03 · SUR_B · VOX_42 · [it costs him something not to say more] …देवों का यह रहस्य तुम नहीं जान सकते, इसलिए नहीं बताता; समय आने पर तुम जान जाओगे। {CE 3.285.9}
+- L04 · KRN_N · VOX_09 · [a plain fact about himself] मैं मृत्यु से उतना नहीं डरता, जितना असत्य से। {CE 3.286.6ab}
+- L05 · SUR_B · VOX_42 · [beaten, and practical] तात, यदि ये कुंडल वज्रधारी को देते ही हो, तो तुम भी उनसे कहना…: शत्रुओं का नाश करने वाली अमोघ शक्ति मुझे दीजिए…। {CE 3.286.10a–c, 14ab}
+
+---
+
+## P2C05S13 · EXT. THE GAṄGĀ — MORNING: "SO IT IS" · ⏱ 0:12
+- **LOC:** LOC_GANGA_HASTINAPURA (morning; the three black stones)
+- **CAST:** KRN_N
+- **CE:** 3.286.17–3.287.3 (at the end of his prayer he tells the dream to the Sun, in order, all that the two of them said 3.286.17–18; "so it is", as if smiling 3.286.19; he waits for Vāsava and wants only the spear 3.286.20; "what was the secret?" 3.287.1; what were the earrings and the armour, and from where? 3.287.2–3. NOT CE: *1335, his waking and his resolve)
+- **HOOK:** Woh apna sapna usi ko suna raha hai jo sapne mein aaya tha.
+- **MUSIC:** MUS_P2C05_A
+- **SFX:** SFX_RIVER_GANGA
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 4 | F2V | KRN_N | waist-deep, face lifted; his lips move, he counts things off on his fingers; we hear only the river [BRIDGE] | (3.286.17–18) | — | SFX_RIVER_GANGA |
+| 02 | 2 | T2V | — | the light on the water shakes, as if somebody had smiled | (3.286.19) | L01 | — |
+| 03 | 4 | F2V | KRN_N | he lowers his joined hands; he looks along the empty bank, expecting somebody | (3.286.20–3.287.1) | L02 | — |
+| 04 | 2 | T2V | — | [BRIDGE] the disc of the Sun sinks in the river and rises in a water-jar in another courtyard | (3.287.2–3) | — | a heat drone begins |
+
+**DIALOGUE**
+- L01 · SUR_A (V.O.) · VOX_42 · [as if smiling] ऐसा ही है। {CE 3.286.19c}
+- L02 · JAN_A (V.O.) · VOX_19 · [he cannot wait to know] वह रहस्य क्या था, जो सूर्य ने कर्ण को नहीं बताया? {CE 3.287.1ab}
+
+---
+
+## P2C05S14 · INT./EXT. KUNTIBHOJA'S PALACE — A YEAR, THEN DAWN: THE GIRL WHO CALLED THE SUN · ⏱ 0:42
+- **LOC:** LOC_KUNTIBHOJA (the gate; one doorway three times; the east-facing court at dawn [DESIGN])
+- **CAST:** KBJ_A, KUN_A, DVS_A, SUR_C, IND_B, X_DEVA_SABHA
+- **CE:** 3.287.4–3.290.26 (the very tall brāhmaṇa, beard, staff, matted hair, honey-tawny, blazing 3.287.4–5; "my whole house will burn" 3.287.29; "evening, morning, night or midnight" 3.288.2–3; he comes at the wrong hours and asks for what is hard to find 3.289.2–7; a full year 3.289.12; the mantras heard in the Atharvaśiras 3.289.20; divine sight: the god in armour, with earrings 3.290.5; he makes himself two 3.290.9; "go back" 3.290.11; "not right to call a god for nothing" 3.290.12; "I will curse you, the brāhmaṇa, and your father" 3.290.15; all the gods, Indra first, as if smiling 3.290.18–20; "this body is my father's and mother's to give" 3.290.22–24. NOT CE: *1337–*1342: a terrace, a bed)
+- **HOOK:** 1A mein sirf safed roshni thi. Ab dekho usne kya dekha tha: wahi kavach, wahi kuṇḍal.
+- **MUSIC:** MUS_P2C05_L
+- **SFX:** SFX_SUN_BLAZE, SFX_AMB_HEAVEN
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 2 | F2V | DVS_A | a painted gate; a man too tall for it, the colour of honey | (3.287.4–11) | — | the heat drone |
+| 02 | 4 | F2V | KBJ_A, KUN_A | the king to his daughter, low, one eye on the guest-house | (3.287.12–29) | L01 | — |
+| 03 | 2 | F2V | KUN_A | she bows: she will not let him be hurt through her | (3.288.1–19) | — | — |
+| 04 | 2×3 | F2V | DVS_A, KUN_A | one locked frame, one doorway: evening, midnight, dawn; each time the same man, the same girl, a full plate, less sleep in her eyes | (3.289.1–11) | — | a plate set down, three times |
+| 05 | 2 | F2V | DVS_A, KUN_A | his lips at her ear-height, a breath away; then only the doorway | (3.289.12–23) | — | one bell-like note |
+| 06 | 3 | F2V | KUN_A | dawn; she looks at the rising sun and cannot look enough | (3.290.1–5) | — | one bird |
+| 07 | 3 | T2V | SUR_C | STY_DIVINE; the white of 1A, and now a man inside it: a crown, a neck like a conch, **the same armour, the same earrings**; he is in the court and he is still in the sky | (3.290.5–10) | — | SFX_SUN_BLAZE |
+| 08 | 7 | F2V | KUN_A | from his height: a girl with her palms joined, very small in her own courtyard | (3.290.11) | L02 | — |
+| 09 | 6 | F2V | SUR_C | MCU, still smiling | (3.290.12–14) | L03 | — |
+| 10 | 5 | F2V | SUR_C, KUN_A | the smile goes; the shadows in the court all turn toward her | (3.290.15–17) | L04 | — |
+| 11 | 2 | T2V | X_DEVA_SABHA, IND_B | low angle: the sky full of gods in their places, Indra in front, as if smiling | (3.290.18–26) | — | SFX_AMB_HEAVEN |
+
+**DIALOGUE**
+- L01 · KBJ_A · VOX_U94 · [low; he is ashamed to ask this of a child] …वे द्विजश्रेष्ठ कुपित हुए, तो मेरा सारा कुल जल जाएगा। {CE 3.287.29cd}
+- L02 · KUN_A · VOX_04A · [frightened, very polite] भगवन्, वहीं लौट जाइए, जहाँ से आप आए हैं। कौतूहल से मैंने बुला लिया; प्रसन्न होइए, भगवन्। {CE 3.290.11}
+- L03 · SUR_C · VOX_42 · [still amused] जैसा तुम कहती हो, मैं चला जाऊँगा; पर देवता को बुलाकर व्यर्थ लौटा देना न्याय नहीं। {CE 3.290.12}
+- L04 · SUR_C · VOX_42 · [quite quiet; the heat goes up] …क्रुद्ध होकर मैं तुम्हें शाप दूँगा, उस ब्राह्मण को और तुम्हारे पिता को भी। {CE 3.290.15cd}
+
+---
+
+## P2C05S15 · EXT. THE EASTERN COURT — DAWN: ADITI'S EARRINGS · ⏱ 0:24
+- **LOC:** LOC_KUNTIBHOJA (the east-facing court [DESIGN]; dawn)
+- **CAST:** KUN_A, SUR_C
+- **CE:** 3.291.1–28 (she cannot move him, and thinks for a long time, afraid for her father and the guiltless brāhmaṇa 3.291.1–7; "if I should have a son from you… with earrings and armour" 3.291.17; both of amṛta 3.291.18; "Aditi gave me these earrings; I will give them to him, and this best of armours" 3.291.21; by yoga 3.291.23; she faints and wakes 3.291.25–28; "the Sun did not defile her" 3.291.28. NOT CE: *1343–*1345)
+- **HOOK:** Kuṇḍal: Sūrya ki maa ke. Kavach: Sūrya ka apna. Jo kal katega, woh pita ka hai.
+- **MUSIC:** MUS_P2C05_L
+- **SFX:** SFX_SUN_BLAZE
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | F2V | KUN_A | only her face, frightened, thinking; of the god only light [DESIGN] | (3.291.1–16) | — | the drone, held |
+| 02 | 8 | F2V | KUN_A | the same frame; she lifts her eyes and asks for the only thing she can ask for | (3.291.17) | L01 | — |
+| 03 | 7 | F2V | SUR_C | MCU | (3.291.18–21) | L02 | THM_KARNA, bansuri |
+| 04 | 2 | F2V | SUR_C | [BRIDGE] his hand goes to his own ear, then lies flat on his own armour | (3.291.21) | — | — |
+| 05 | 2 | T2V | — | nobody in frame: sunlight climbs the courtyard wall, and goes down it [DESIGN] | (3.291.22–28) | — | SFX_SUN_BLAZE, then nothing |
+| 06 | 2 | F2V | KUN_A | she opens her eyes; an empty court | (3.291.27–28) | — | one bird |
+
+**DIALOGUE**
+- L01 · KUN_A · VOX_04A · [small and exact; every word chosen] यदि आपसे मुझे पुत्र हो, सब अंधकार हरने वाले, तो वह कुंडल और कवच वाला हो, शूर, महाबाहु, महाबली। {CE 3.291.17}
+- L02 · SUR_C · VOX_42 · [a father already] रानी, अदिति ने मुझे ये कुंडल दिए थे; ये मैं उसे दूँगा, और यह उत्तम कवच भी। {CE 3.291.21}
+
+---
+
+## P2C05S16 · EXT. THE AŚVA RIVER — MIDNIGHT: "I SHALL KNOW YOU BY THIS ARMOUR" · ⏱ 0:28
+- **LOC:** LOC_ASHVA_RIVER (midnight)
+- **CAST:** KUN_A, KDH_A, KRN_A
+- **CE:** 3.292.1–27 (only a nurse knows 3.292.3; armour bound on, earrings of bright gold, lion-eyed, like his father 3.292.4–5; the basket, spread, waxed, smooth, lidded 3.292.6; "the Maruts with Indra… protect you" 3.292.14–15; "even in a foreign land I shall know you by your armour" 3.292.15; "blessed is the woman…" 3.292.17; "covered with dust, speaking half-words" 3.292.20; midnight, with the nurse 3.292.23; Aśvanadī, Carmaṇvatī, Yamunā, Gaṅgā, Campā 3.292.25–26; the armour, the earrings and fate keep him alive 3.292.27. NOT CE: *1346, craftsmen and floats; *1348, a hungry crying child)
+- **HOOK:** Maa ne jin devon se raksha maangi, unmein Indra ka naam bhi hai.
+- **MUSIC:** MUS_P2C05_L
+- **SFX:** SFX_AMB_FOREST_NIGHT
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 2 | F2V | KUN_A, KDH_A, KRN_A | the frame of 1A (P1C02S37-02), nearer: the nurse holds the basket; gold light on a wet face | (3.292.1–9) | — | reeds, frogs |
+| 02 | 6×2 | F2V | KUN_A, KRN_A | she whispers into the basket; second half: [BRIDGE] at **with Indra** a tiny fist holds the edge of the armour | (3.292.10–15) | L01 | THM_KUNTI, a hum |
+| 03 | 5×2 | F2V | KUN_A | CU; she is smiling a little at what she sees; second half: the smile breaks | (3.292.16–21) | L02 | — |
+| 04 | 2 | F2V | KUN_A | her hands on the rim, in the water; they open | (3.292.22–24) | — | the hum stops |
+| 05 | 2 | T2V | — | four rivers in one move, each wider, night to day, one speck of gold | (3.292.25–27) | — | THM_KARNA, bansuri alone |
+
+**DIALOGUE**
+- L01 · KUN_A · VOX_04A · [a whisper, fast, counting the gods on her fingers] आदित्य, वसु, रुद्र,… इंद्र समेत मरुत,… सब देवता सुख में और संकट में तुम्हारी रक्षा करें। परदेस में भी मैं तुम्हें इस कवच से पहचान लूँगी। {CE 3.292.14ac, 15}
+- L02 · KUN_A · VOX_04A · [slower; she can see it] धन्य है वह स्त्री, जो तुम्हें अपना पुत्र बनाएगी…। पुत्र, धन्य हैं वे, जो तुम्हें धूल में सने, धरती पर सरकते, तुतलाते देखेंगे। {CE 3.292.17ab, 20}
+
+---
+
+## P2C05S17 · EXT. THE GAṄGĀ NEAR CAMPĀ — DAY: GIVEN BY THE GODS · ⏱ 0:12
+- **LOC:** LOC_CAMPA_GHAT (day); LOC_KUNTIBHOJA (one window [DESIGN])
+- **CAST:** ADH_A, RDH_A, KRN_A, KUN_A
+- **CE:** 3.293.1–20 (Adhiratha, Dhṛtarāṣṭra's friend 3.293.1; Rādhā, matchless, childless 3.293.2; Rādhā sees the basket first, with its protecting threads 3.293.3–4; a child like the young sun 3.293.6; "surely the gods have given this son to me, who had no child" 3.293.9; to Rādhā 3.293.10; Vasuṣeṇa 3.293.12; Pṛthā knows of him through a spy 3.293.14. NOT CE: *1349, Rādhā's milk here (but CE 5.139.6); *1350, the name from the earrings)
+- **HOOK:** "देवताओं ने दिया है।" Woh sahi keh raha hai, aur jaanta nahi ki kitna.
+- **MUSIC:** MUS_P2C05_L
+- **SFX:** SFX_RIVER_GANGA
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 2 | F2V | ADH_A, RDH_A | she sees it first: a basket turning toward them on the waves, a protecting thread tied round it | (3.293.1–5) | — | SFX_RIVER_GANGA |
+| 02 | 2 | F2V | ADH_A, RDH_A, KRN_A | the lid; light on two astonished faces | (3.293.6–7) | — | an infant's breath |
+| 03 | 4 | F2V | ADH_A, KRN_A | he has lifted him to his chest; he can hardly say it | (3.293.8–9) | L01 | — |
+| 04 | 2 | F2V | RDH_A, KRN_A | her arms; she does not say anything | (3.293.10–13) | — | THM_KARNA |
+| 05 | 2 | F2V | KUN_A | behind a lattice window [DESIGN] a man whispers and goes; her hand closes on the wood | (3.293.14–20) | — | THM_KUNTI, one note |
+
+**DIALOGUE**
+- L01 · ADH_A · VOX_27 · [he can hardly get it out] मुझ निःसंतान को निश्चय ही देवताओं ने यह पुत्र दिया है। {CE 3.293.9ab}
+
+---
+
+## P2C05S18 · EXT. THE GAṄGĀ — NOON: "GIVE ALMS" · ⏱ 0:33
+- **LOC:** LOC_GANGA_HASTINAPURA (noon; the three black stones)
+- **CAST:** KRN_N, IND_C, X_BRAHMIN
+- **CE:** 3.293.21–3.294.13 (noon, risen from the water, palms joined; brāhmaṇas come for wealth; nothing he will not give then 3.293.21–22; "give alms"; "welcome" 3.293.23; he does not know the man's mind 3.294.1; women with necklaces of gold, villages with herds 3.294.2; "give those to those who want them" 3.294.3; "cut them off, if your vow is true" 3.294.4; land, women, cows, food for years 3.294.6; as if laughing 3.294.9; "no one can kill me; so I do not give this" 3.294.10; the whole earth 3.294.11; he laughs 3.294.13. NOT CE: *1352, *1353)
+- **HOOK:** Ek khaali haath. Poori prithvi bhi use bhar nahi paati.
+- **MUSIC:** THM_KARNA
+- **SFX:** SFX_RIVER_GANGA
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 3 | T2V | KRN_N, X_BRAHMIN | noon, no shadows; a man of gold in the river; on the bank a line of brāhmaṇas going away with full hands | (3.293.21–22) | — | SFX_RIVER_GANGA |
+| 02 | 6 | F2V | IND_C, KRN_N | over an old open hand, alone on the bank [DESIGN]; Karṇa turns, welcomes him, already giving | (3.293.23–3.294.2) | L01, L02 | — |
+| 03 | 2 | F2V | IND_C | the white beard moves: not that | (3.294.3) | — | — |
+| 04 | 8 | F2V | IND_C, KRN_N | the old finger points; the light from the armour lies on the old face | (3.294.4) | L03 | — |
+| 05 | 3 | INS | IND_C | the open hand, in one locked frame; behind it, out of focus, Karṇa offers and offers | (3.294.5–8) | — | the river only |
+| 06 | 8 | F2V | KRN_N | MCU, nearly laughing; polite | (3.294.9–10) | L04 | — |
+| 07 | 3 | F2V | KRN_N, IND_C | he has offered the earth; the hand is where it was; he laughs aloud | (3.294.11–13) | — | the laugh crosses the water |
+
+**DIALOGUE**
+- L01 · IND_C · VOX_44 · [an old cracked voice] भिक्षा दो। {CE 3.293.23b}
+- L02 · KRN_N · VOX_09 · [open-handed, easy] सोने के कंठहार वाली स्त्रियाँ दूँ, या बहुत गायों वाले गाँव? क्या दूँ? {CE 3.294.2a–c}
+- L03 · IND_C · VOX_44 · [the same cracked voice; no beggar speaks like this] निष्पाप, यह जो तुम्हारा जन्मजात कवच है, और ये कुंडल, इन्हें काटकर मुझे दो, यदि तुम्हारा व्रत सच्चा है। {CE 3.294.4}
+- L04 · KRN_N · VOX_09 · [nearly laughing; courteous] विप्र, मेरा कवच जन्मजात है, कुंडल अमृत से निकले हैं; इनसे मैं लोकों में अवध्य हूँ, इसलिए यह नहीं देता। {CE 3.294.10}
+
+---
+
+## P2C05S19 · EXT. THE GAṄGĀ — NOON: THE PRICE OF THE SPEAR · ⏱ 0:48
+- **LOC:** LOC_GANGA_HASTINAPURA (noon)
+- **CAST:** KRN_N, IND_C
+- **CE:** 3.294.14–34 ("I knew you beforehand, lord of the gods" 3.294.14; "I shall be one who can be killed, and you one who can be laughed at" 3.294.16; an exchange 3.294.17; "the Sun has told you everything"; anything but the vajra 3.294.18–19; the unfailing spear 3.294.21; he thinks for a moment 3.294.22; "it will kill one… and come back to me, sūta's son" 3.294.25; "one enemy, of whom I am afraid" 3.294.26; "he is protected by Kṛṣṇa, whom they call Nārāyaṇa" 3.294.27–28; no ugliness 3.294.29–31; "as your father's colour is" 3.294.32; carelessly thrown it falls on you 3.294.33; "only in the last danger" 3.294.34. NOT CE: *1354)
+- **HOOK:** "मैं आपको पहले ही जान गया था।" Yeh thagi nahi, sauda hai.
+- **MUSIC:** THM_KARNA
+- **SFX:** SFX_RIVER_GANGA, SFX_SHAKTI
+
+| # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
+|---|---|---|---|---|---|---|---|
+| 01 | 8 | F2V | KRN_N | CU, still smiling; he bows to the beggar as one bows to a king | (3.294.14–17) | L01 | the music drops to one low string |
+| 02 | 3 | F2V | IND_C | he looks up at the Sun: so that is where it came from | (3.294.18–19) | — | — |
+| 03 | 2 | F2V | KRN_N, IND_C | Karṇa comes near, glad; the old man thinks for a moment | (3.294.20–24) | — | SFX_SHAKTI, a hum under the ground |
+| 04 | 8 | F2V | IND_C | MCU; every word a condition | (3.294.25) | L02 | — |
+| 05 | 5 | F2V | KRN_N | CU, quiet; the first time he says it aloud | (3.294.26) | L03 | — |
+| 06 | 7 | F2V | IND_C, KRN_N | profile two-shot, the river between them | (3.294.27–28) | L04 | — |
+| 07 | 2 | F2V | KRN_N | he nods: even so | (3.294.29–30) | — | — |
+| 08 | 7 | F2V | IND_C | he says it lightly, as a boon | (3.294.31–32) | L05 | — |
+| 09 | 3 | F2V | KRN_N | [BRIDGE] CU: at **father** his eyes stop; he asks nothing; the sunlight on his face trembles | — | — | bansuri, two notes, cut |
+| 10 | 3 | F2V | IND_C, KRN_N | a raised finger; a warning; Karṇa gives his word | (3.294.33–34) | — | — |
+
+**DIALOGUE**
+- L01 · KRN_N · VOX_09 · [smiling; a bow in the voice] देवदेवेश, मैं आपको पहले ही जान गया था…। इसलिए बदले में कुछ देकर… ले जाइए, शक्र; नहीं तो मैं नहीं दूँगा। {CE 3.294.14ab, 17}
+- L02 · IND_C · VOX_44 · [dry, exact, like a contract] यह तुम्हारे हाथ में आकर एक ही शत्रु को मारेगी, बलवान, गरजते, तपाते शत्रु को; फिर मेरे ही पास लौट आएगी, सूतपुत्र। {CE 3.294.25}
+- L03 · KRN_N · VOX_09 · [quiet; no smile now] महायुद्ध में मैं एक ही शत्रु को मारना चाहता हूँ,… जिससे मुझे भय है। {CE 3.294.26ab, d}
+- L04 · IND_C · VOX_44 · [not a threat; almost a kindness] पर जिस एक को तुम चाहते हो,… उसकी रक्षा कृष्ण करते हैं, जिन्हें वेद के विद्वान… नारायण कहते हैं। {CE 3.294.27c, 28acd}
+- L05 · IND_C · VOX_44 · [lightly, as a gift] जैसा तुम्हारे पिता का वर्ण और तेज है, कर्ण, ठीक वैसे ही वर्ण के तुम फिर हो जाओगे। {CE 3.294.32}
+
+---
+
+## P2C05S20 · EXT. THE GAṄGĀ — NOON: VAIKARTANA — ELEVATION #3 · ⏱ 0:38
+- **LOC:** LOC_GANGA_HASTINAPURA (noon; one cloud)
+- **CAST:** KRN_N, KRN_D, IND_C, IND_B, X_DEVA_SABHA
+- **CE:** 3.294.35–39 (he takes the blazing spear, then a sharp blade, and cuts all his limbs 3.294.35; gods, men, Dānavas and siddhas cry out; no change in his face 3.294.36; heavenly drums, a rain of flowers; he smiles again and again 3.294.37; the armour still wet, then the earrings; Vaikartana 3.294.38; Śakra laughs, having cheated him, having joined him with fame, and flies up 3.294.39. NOT CE: *1355. The other telling, 1.104.18–21: Karṇa dejected, Indra amazed)
+- **HOOK:** Sangeet band. Woh muskuraata hai. Phir ek baar. Phir ek baar.
+- **MUSIC:** MUS_P2C05_B
 - **SFX:** SFX_ARMOUR_PEEL, SFX_DIVINE_DRUMS, SFX_FLOWER_FALL
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | F2V | KRN_C | MS — waist-deep, back burning in the sun, palms joined | — | — | SFX_RIVER_GANGA |
-| 02 | 8 | F2V | IND_C | MCU — an old brahmin on the bank | — | L01 | — |
-| 03 | 8×2 | F2V | KRN_C, IND_C | alternating MCUs | the asking | L02–L03 | — |
-| 04 | 6 | F2V | KRN_C | CU — silence; he smiles: he knows who this is | — | — | — |
-| 05 | 8×3 | F2V | KRN_C, IND_C | alternating MCUs | the bargain | L04–L06 | — |
-| 06 | 8×3 | F2V | KRN_C | 120 fps, 85mm — a sharp blade slides under gold that is skin; blood mixing with river water; he smiles — again, and again | — | — | SFX_ARMOUR_PEEL, his breath |
-| 07 | 8 | T2V | — | sky (height) | gods, men and siddhas cry out; divine drums; flowers fall | — | SFX_DIVINE_DRUMS, SFX_FLOWER_FALL |
-| 08 | 8 | F2V | KRN_C, IND_C | MS — he holds out the armour, still wet, and cuts the earrings from his ears | — | — | — |
-| 09 | 8 | ING | IND_C | wide — the brahmin, laughing, rises into the sky | — | — | laughter |
-| 10 | 8 | F2V | KRN_D | MS — whole, unscarred, glowing like his father, empty-handed in the river | — | L07 | MUS_P2C05_C |
+| 01 | 3 | F2V | KRN_N | he stands the blazing spear in the wet sand [DESIGN]; he takes up a sharp blade | (3.294.35) | — | the music is cut off |
+| 02 | 5 | F2V | KRN_N | his face, and his reflection; no wound in frame; the gold in the reflection dissolves in red water [DESIGN] | (3.294.35–36) | — | SFX_ARMOUR_PEEL, far too quiet; his breath |
+| 03 | 2 | T2V | X_DEVA_SABHA | the sky and the bank cry out together | (3.294.36) | — | one great cry, then nothing |
+| 04 | 3 | F2V | KRN_N | CU: he smiles; and again; and again | (3.294.36–37) | — | the river |
+| 05 | 2 | T2V | — | [BRIDGE] one cloud comes before the Sun; the shadow runs over the water | — | — | a wind |
+| 06 | 2 | T2V | — | flowers fall on red water | (3.294.37) | — | SFX_DIVINE_DRUMS, SFX_FLOWER_FALL |
+| 07 | 4 | F2V | KRN_N, IND_C | two hands give something golden and wet into two old hands; then two small lights | (3.294.38) | — | drops |
+| 08 | 3 | F2V | KRN_D | the cloud passes: a chest without a wound, bare ears, a new light in the skin | (3.294.38) | L01 | MUS_P2C05_C, first bars |
+| 09 | 2 | F2V | IND_C | the old man laughs, and the beard, the stoop and the bowl melt in light | (3.294.39) | — | the laugh |
+| 10 | 6×2 | F2V | IND_B, KRN_D | Indra, the armour across his hands, going up; second half, from above: one man in a river, smaller and smaller, the spear beside him | (3.294.39) | L02 | MUS_P2C05_C |
 
 **DIALOGUE**
-- L01 · IND_C · VOX_44 · [old, sly] भिक्षा दो, राजन्। {CE 3.294}
-- L02 · KRN_C · VOX_09 · [warm] माँगिए, ब्राह्मण। गाय, भूमि, स्वर्ण, सुंदर स्त्रियाँ — जो चाहें। {CE 3.294}
-- L03 · IND_C · VOX_44 · [quietly] मुझे और कुछ नहीं चाहिए। तुम्हारे सहज कवच और कुंडल। {CE 3.294.16}
-- L04 · KRN_C · VOX_09 · [smiling] दूँगा, देवराज — पर बदले में वह शक्ति, जो शत्रुओं के समूह को भी मारे। और काटने के बाद मेरा शरीर विरूप न हो। {CE 3.294.26–30}
-- L05 · IND_C · VOX_44 · यह शक्ति एक को मारेगी — गरजते हुए बलवान शत्रु को। पर जिसे तुम चाहते हो, उसकी रक्षा स्वयं नारायण कृष्ण करते हैं। कोई घाव नहीं रहेगा। पर अन्य शस्त्र रहते यदि असावधानी से छोड़ी — तो तुम्हीं पर गिरेगी। {CE 3.294.29–33}
-- L06 · KRN_C · VOX_09 · परम संकट में ही छोड़ूँगा। {CE 3.294.34}
-- L07 · VAI_A (V.O.) · VOX_00 · [quiet] उस दिन से वह वैकर्तन कहलाया — जिसने अपने शरीर से कवच काट दिया। {CE 3.294.38}
+- L01 · VAI_A (V.O.) · VOX_00 · [one sentence, set down like a stone] …इसी कर्म से कर्ण वैकर्तन हुआ। {CE 3.294.38d}
+- L02 · VAI_A (V.O.) · VOX_00 · [level; he does not judge] फिर हँसते हुए शक्र ने, कर्ण को ठगकर और संसार में उसे यश देकर, माना कि पांडवों का काम हो गया; और वे स्वर्ग को उड़ गए। {CE 3.294.39}
 
 ---
 
-## P2C05S13 · EXT. KĀMYAKA / PĀṆḌAVA HUTS — THE NEWS · ⏱ 0:45
-- **LOC:** LOC_KAMYAKA (day), LOC_HASTINAPURA_COURT (day)
-- **CAST:** YUD_E, BHM_E, ARJ_F, DUR_D, SHK_B
-- **CE:** 3.294.40
-- **MUSIC:** MUS_P2C05_C (tail)
+## P2C05S21 · EXT. THE GAṄGĀ / HASTINAPURA / KĀMYAKA — AFTERNOON: SUN ON HIS EARS · ⏱ 0:25
+- **LOC:** LOC_GANGA_HASTINAPURA (afternoon), LOC_HASTINAPURA_CHAMBERS (day), LOC_KAMYAKA (day), LOC_VIDURA_HOUSE (day), LOC_DVAITAVANA (the lake)
+- **CAST:** KRN_D, DUR_D, DUH_B, YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D, KUN_D
+- **CE:** 3.294.40–43 (the sons of Dhṛtarāṣṭra wretched, as if their pride were broken; the Pārthas in the forest glad 3.294.40; where were they, who told them, what did they do? 3.294.41; the hard life of the forest passed, Mārkaṇḍeya's old tales heard, back from Kāmyaka to holy Dvaitavana with brāhmaṇas, chariots, cooks 3.294.42–43. NOT CE: *1356–*1358)
+- **HOOK:** Sab ko khabar mil gayi: koi dukhi, koi khush. Ek maa chup hai.
+- **MUSIC:** MUS_P2C05_C
+- **SFX:** SFX_CHARIOT_ROLL, SFX_AMB_LAKE_STILL
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | ING | DUR_D, SHK_B | MS, Hastinapura | the Kauravas, hearing, sink into gloom | — | — |
-| 02 | 8 | ING | YUD_E, BHM_E, ARJ_F | MS, the forest | the Pāṇḍavas rejoice | L01 | — |
+| 01 | 4 | F2V | KRN_D | [BRIDGE] his back to the Sun: smooth, no mark, warm for the first time in his life; his hand goes to his ear and finds nothing there | — | — | the river; the brass dies away |
+| 02 | 5×2 | F2V | DUR_D, DUH_B, YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E | first half: Hāstinapura, two bent heads; for one second in Duryodhana's eyes the red cavern and an open hand with two earrings on it (P2C04S39) [DESIGN]; second half: Kāmyaka, five faces open like shutters | (3.294.40) | L01 | — |
+| 03 | 3 | F2V | YUD_E | [BRIDGE] he lets out a breath he has held for years; nobody asks him why | (3.294.40) | — | his breath |
+| 04 | 3 | F2V | KUN_D | [BRIDGE] Vidura's doorstep; somebody has just told her too; she says nothing | — | — | THM_KUNTI, one note |
+| 05 | 5 | T2V | YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D | chariots, cooks and brāhmaṇas come back to Dvaitavana; the dust settles: a lake, perfectly still [BRIDGE] | (3.294.41–43) | — | SFX_CHARIOT_ROLL, then SFX_AMB_LAKE_STILL |
 
 **DIALOGUE**
-- L01 · VAI_A (V.O.) · VOX_00 · कर्ण को कवच से रहित सुनकर धार्तराष्ट्र दीन हो गए… और वन में पांडव प्रसन्न। {CE 3.294.40}
+- L01 · VAI_A (V.O.) · VOX_00 · [quiet, even] सुनकर कि कर्ण लुट गया, धृतराष्ट्र के सब पुत्र दीन हो गए, मानो उनका घमंड टूट गया; और वन में… पार्थ हर्षित हुए। {CE 3.294.40}
 
 ---
 
-## P2C05S14 · EXT. FOREST — THE DEER AND THE FIRE-STICKS · ⏱ 1:15
+## P2C05S22 · EXT. FOREST — THE DEER AND THE FIRE-STICKS · ⏱ 1:15
 - **LOC:** LOC_KAMYAKA (hunting day)
 - **CAST:** BRA_A, YUD_E, BHM_E, ARJ_F, NAK_E, SAH_E, CR_DEER_ARANI
 - **CE:** 3.295
@@ -341,7 +550,7 @@
 
 ---
 
-## P2C05S15 · EXT. THE STILL LAKE — FOUR BROTHERS · ⏱ 2:30
+## P2C05S23 · EXT. THE STILL LAKE — FOUR BROTHERS · ⏱ 2:30
 - **LOC:** LOC_YAKSHA_LAKE (eerie silence)
 - **CAST:** NAK_E, SAH_E, ARJ_F, BHM_E, CR_CRANE
 - **CE:** 3.296
@@ -367,7 +576,7 @@
 
 ---
 
-## P2C05S16 · EXT. THE STILL LAKE — YUDHIṢṬHIRA AND THE YAKṢA — SUSPENSE PEAK · ⏱ 4:00
+## P2C05S24 · EXT. THE STILL LAKE — YUDHIṢṬHIRA AND THE YAKṢA — SUSPENSE PEAK · ⏱ 4:00
 - **LOC:** LOC_YAKSHA_LAKE (eerie silence)
 - **CAST:** YUD_E, DHA_A, DHA_B, NAK_E, SAH_E, ARJ_F, BHM_E, CR_CRANE
 - **CE:** 3.297–3.298 (the Yakṣa's form 3.297.20; questions 3.297.40–57; the choice 3.297.66–74; boon 3.298.15–18)
@@ -406,7 +615,7 @@
 
 ---
 
-## P2C05S17 · EXT. CREMATION GROUND OUTSIDE MATSYA — DUSK — THE ŚAMĪ TREE · ⏱ 1:30
+## P2C05S25 · EXT. CREMATION GROUND OUTSIDE MATSYA — DUSK — THE ŚAMĪ TREE · ⏱ 1:30
 - **LOC:** LOC_SHAMI_CREMATION (dusk)
 - **CAST:** YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E, DRP_D, CR_JACKAL
 - **CE:** 4.5
@@ -425,7 +634,7 @@
 
 ---
 
-## P2C05S18 · INT. VIRĀṬA'S COURT — DAYS — THE DISGUISES (MONTAGE) · ⏱ 2:00
+## P2C05S26 · INT. VIRĀṬA'S COURT — DAYS — THE DISGUISES (MONTAGE) · ⏱ 2:00
 - **LOC:** LOC_VIRATA_COURT (day), LOC_VIRATA_PALACE (day)
 - **CAST:** YUD_F, BHM_F, ARJ_G, NAK_F, SAH_F, DRP_E, VRT_A, SDS_A, KCK_A
 - **CE:** 4.1–4.13 (Kaṅka's dice 4.6.1; Bṛhannaḍā 4.2.21–24; Sairandhrī 4.8; NOT CE: hymn to Durgā App. I.4, Urvaśī's curse App. I.6)
@@ -448,5 +657,6 @@
 
 ---
 ### P2C05 — NOT-CE guardrails
+* **Karṇa ka kavach (S11–S21):** Karṇa dhokha nahi khaata: woh Indra ko **pehle hi pehchaan** chuka hai (3.294.14). **Shakti pehle, kavach baad mein** (3.294.35). Zakhm, maans, daag kuch nahi dikhta; CE: koi kuroopata ya ghaav nahi (3.294.31). Mahal ki chhat aur sej (*1339), kaarigar (*1346), bhookha rota bachcha (*1348), Rādhā ka doodh yahan (*1349; par CE 5.139.6), "Karṇa" naam kuṇḍal se (*1350), Karṇa ki extra line (*1354), khush Indra (*1355): kuch nahi. Pṛthā dari hui ladki hai: sirf chehra aur roshni, koi sparsh nahi. S14–S17 flashback hai par **inlay nahi**: asli chehre.
 * **Rāma aur Sāvitrī (S01–S10):** **Agni-parīkṣā CE mein nahi** (App. I No. 28): koi chita, koi aag nahi; Sītā paanch mahaabhooton ki shapath leti hai (3.275.23–24). **Lakṣmaṇa-rekhā CE mein nahi**: zameen par koi lakeer nahi. Hiran **sone ka nahi**: seeng aur roen ratnon ke (3.262.11). Kumbhakarṇa aur Indrajit ko **Lakṣmaṇa** maarte hain. Garuḍa (*1288–*1289), sanjeevani (*1290), Kumbhakarṇa ke kaan-naak (*1284), ek aankh wala kauwa (*1273), Yama ki gawaahi (*1304): kuch nahi. "Chaudah baras" is katha mein nahi bola jaata (*1246, *1305). Yama se "aap khud kyon aaye?" Sāvitrī nahi poochhti (*1320). Sab kuch `STY_INLAY`: asli chehre sirf Kāmyaka mein. Sītā ke baal pakadna nahi dikhaate, sirf parchhaai.
 * Yakṣa ke "kim āścaryam" / "mahājano yena gataḥ" — **App. I.32, CE nahi** · Yudhiṣṭhira ki Durgā-stuti (App. I.4) nahi · Bṛhannaḍā ka kaaran Urvaśī ka shaap (App. I.6) nahi · Śamī par shav "180 saal ki maa" wali baat Yudhiṣṭhira ki chaal hai (4.5) — "asli shav" bhi wahan hai, dono dikhaana theek.

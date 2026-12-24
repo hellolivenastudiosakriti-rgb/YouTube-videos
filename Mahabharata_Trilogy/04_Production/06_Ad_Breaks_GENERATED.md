@@ -98,12 +98,12 @@
 | 2 | 13:58 | P2C04S30 EXT. THE HUTS — "THE GANDHARVAS HAVE DONE OUR WORK" | Bhīma sahi keh rahe hain. Isiliye jawaab mushkil hai. | P2C04S31 EXT. THE ALTAR — ONE EQUAL TO THREE |
 | 3 | 20:39 | P2C04S45 EXT. KĀMYAKA — LIGHTNING IN A DARK CLOUD | Sabke haath jud jaate hain. Ek ke haath sabse pehle khulte hain. | P2C04S46 EXT. KĀMYAKA — "WHO ARE YOU?" |
 
-## P2C05 · कवच और यक्ष (22:30) — 2 breaks
+## P2C05 · कवच और यक्ष (22:15) — 2 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 7:00 | P2C05S11 INT. KARṆA'S CHAMBER — NIGHT — THE DREAM | Pita beta ko bachana chahta hai. Beta apne yash ko. | P2C05S12 EXT. RIVER — NOON — THE ARMOUR — ELEVATION #3 |
-| 2 | 15:00 | P2C05S15 EXT. THE STILL LAKE — FOUR BROTHERS | Horror staging — ek awaaz jo kahin se nahi aati. | P2C05S16 EXT. THE STILL LAKE — YUDHIṢṬHIRA AND THE YAKṢA — SUSPENSE PEAK |
+| 1 | 7:32 | P2C05S14 INT./EXT. KUNTIBHOJA'S PALACE — A YEAR, THEN DAWN: THE GIRL WHO CALLED THE SUN | 1A mein sirf safed roshni thi. Ab dekho usne kya dekha tha: wahi kavach, wahi kuṇḍal. | P2C05S15 EXT. THE EASTERN COURT — DAWN: ADITI'S EARRINGS |
+| 2 | 14:45 | P2C05S23 EXT. THE STILL LAKE — FOUR BROTHERS | Horror staging — ek awaaz jo kahin se nahi aati. | P2C05S24 EXT. THE STILL LAKE — YUDHIṢṬHIRA AND THE YAKṢA — SUSPENSE PEAK |
 
 ## P2C06 · कीचक और बृहन्नला (30:45) — 3 breaks
 
