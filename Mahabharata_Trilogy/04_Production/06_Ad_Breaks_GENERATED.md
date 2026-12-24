@@ -1,6 +1,6 @@
 # AD BREAKS — AUTO-GENERATED from `05_Scene_Index_GENERATED.md` (`tools/ad_breaks.py`)
 
-**65 breaks in 25 chapters.** Placed by rule; the Brain strengthens any weak hook in the script pass.
+**66 breaks in 25 chapters.** Placed by rule; the Brain strengthens any weak hook in the script pass.
 
 **YouTube facts (checked 5 Dec 2026):**
 - Mid-rolls are possible only on monetized videos of 8 minutes or more. Every chapter qualifies (17:30–32:15).
@@ -106,26 +106,27 @@
 | 2 | 16:58 | P2C05S30 EXT. THE LAKE — SUNSET: WHAT MAKES THE SUN SET | "धर्म उसे अस्त करता है": yeh jawab woh kise de rahe hain, unhe nahi pata. | P2C05S31 EXT. THE LAKE — DUSK TO MOONLIGHT: WHAT A MAN IS |
 | 3 | 25:50 | P2C05S40 EXT. THE RIVER ROAD; THE FIRST FIELDS — AFTERNOON: "CARRY HER" | Ek kandhe par Gāṇḍīva, baahon mein Draupadī. Shaam tak dono neeche rakhne honge. | P2C05S41 EXT. THE ŚAMĪ BY THE CREMATION GROUND — LATE LIGHT: WITH FACES |
 
-## P2C06 · कीचक और बृहन्नडा (72:40) — 8 breaks
+## P2C06 · कीचक और बृहन्नडा (76:00) — 9 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
 | 1 | 7:36 | P2C06S09 INT. THE GREAT KITCHEN — NIGHT: "WHOSE HUSBAND IS YUDHIṢṬHIRA" | Ek rasoi mein woh us rasoi ki baat karti hai jahan ek lakh daasiyan mehmaanon ko khilaati thin. | P2C06S10 INT. THE GREAT KITCHEN; WHAT SHE HAS SEEN — NIGHT: WHAT THE QUEEN SAID |
-| 2 | 15:50 | P2C06S18 INT./EXT. THE DANCE HALL; THE KING'S HALL; THE NIGHT STREET: FIVE NAMES | Raja anumati de dete hain. Aur woh paanch naam pukaarti hain jo koi nahi jaanta. | P2C06S19 INT./EXT. THE KITCHEN; THE RAMPART; THE CREMATION GROUND — BEFORE DAWN: THE TREE |
-| 3 | 24:00 | P2C06S27 EXT. THE GRAZING GROUNDS OF MATSYA — SUNSET: FIREFLIES | Baanon se soorya chhip jaata hai; aur phir unhi baanon se aasmaan chamakta hai. | P2C06S28 EXT. THE SAME FIELD — NIGHT, THEN MOON: LIKE A WEEPING YOUNG BRIDE |
-| 4 | 32:22 | P2C06S37 EXT. THE NORTHERN PLAIN — MORNING: LIKE FIRE IN ASHES | Uttara chahta tha ki Kuru poochhein, "kahin yeh Arjuna to nahi?" Kuru poochh rahe hain. Bas, uske baare mein nahi. | P2C06S38 EXT. THE NORTHERN PLAIN — MORNING: A HUNDRED PACES |
-| 5 | 40:00 | P2C06S46 EXT. THE ŚAMĪ; THE NORTHERN PLAIN — MORNING: THE MONKEY BANNER | Saarthi rath ki god mein baith gaya hai, aur yoddha poochhta hai: "vishaad kyon karte ho?" Yaad rakhiye: Kurukṣetra mein dono jagah badal lenge. | P2C06S47 EXT. THE NORTHERN PLAIN, THE KURU LINE — MORNING, A SKY LIKE ASH: WHERE PANDITS SHINE |
-| 6 | 48:32 | P2C06S57 EXT. THE NORTHERN PLAIN — MORNING: THAT IS KṚPA, THAT IS DROṆA | Yuddh ke beech ek ajeeb parichay: "yeh mere guru hain, inki parikrama karo." Aur jis se woh darta hai, woh uske dada hain. | P2C06S58 EXT. THE SKY OVER THE NORTHERN PLAIN — MORNING: SUDARŚANA |
-| 7 | 56:52 | P2C06S66 EXT. THE NORTHERN PLAIN — LATE FORENOON: RIGHT, OR LEFT? | Dushman ek hi sawaal poochega: yeh kis haath se chalaata hai? | P2C06S67 EXT. THE NORTHERN PLAIN — LATE FORENOON: FOUR BROTHERS |
-| 8 | 64:34 | P2C06S77 EXT. THE NORTHERN PLAIN — EARLY AFTERNOON: WHERE WAS YOUR WIT? | Woh jaagta hai aur pehla shabd bolta hai: "Baandho ise!" | P2C06S78 EXT. THE NORTHERN PLAIN — EARLY AFTERNOON: THE CROWN |
+| 2 | 14:48 | P2C06S17 INT. THE DANCE HALL — MIDNIGHT: THE TORCHES | "आओ, पांचाली, इसे देखो।" | P2C06S18 INT./EXT. THE DANCE HALL; THE KING'S HALL; THE NIGHT STREET: FIVE NAMES |
+| 3 | 23:16 | P2C06S26 INT./EXT. THE KITCHEN WALL; VIRĀṬA'S HALL AND YARD; THE GATE — DAY: THE THIRTEENTH YEAR IS OVER | Deewar par ek hi bindu bacha tha. Ab woh bhi nahi. Aur raja ko apne rasoiye ki baahein dikh gayi hain. | P2C06S27 EXT. THE GRAZING GROUNDS OF MATSYA — SUNSET: FIREFLIES |
+| 4 | 30:38 | P2C06S35 INT./EXT. THE WOMEN'S COURT; THE CHARIOT YARD — MORNING: CLOTHS FOR OUR DOLLS | Jise Indra ne apna kavach diya tha, woh aaj ek kavach ulta pehen raha hai, taaki ek ladki hanse. | P2C06S36 EXT. THE NORTHERN PLAIN, BY THE CREMATION GROUND — MORNING: HAIR ON END |
+| 5 | 37:34 | P2C06S43 EXT. THE ŚAMĪ — MORNING: THE TENTH NAME | Nau naam duniya ne diye. Dasvaan pitaji ne. | P2C06S44 EXT. THE ŚAMĪ — MORNING: "I AM NOT A KLĪBA" |
+| 6 | 45:38 | P2C06S54 EXT. THE NORTHERN PLAIN — MORNING: NO FIGHT WITHOUT A PREY | Poori Kuru sena saamne khadi hai, aur woh sabko chhodkar ek aadmi ko dhoondh raha hai. | P2C06S55 EXT. THE NORTHERN PLAIN, THE HERD — MORNING: TAILS IN THE AIR |
+| 7 | 53:18 | P2C06S62 EXT. THE NORTHERN PLAIN — FORENOON: A WAY OUT | Ek yoddha apne guru ko haraata nahi: unke liye darwaza khol deta hai. | P2C06S63 EXT. THE NORTHERN PLAIN — FORENOON: THE STRING |
+| 8 | 61:00 | P2C06S71 EXT. THE NORTHERN PLAIN — NOON: THE POLE OF THE CHARIOT | Mahābhārata ka sabse bada yoddha girta nahi. Woh bas rath ka dand pakad leta hai. | P2C06S72 EXT. THE NORTHERN PLAIN — NOON: A GARLAND OF GOLDEN FLOWERS |
+| 9 | 68:22 | P2C06S84 INT. VIRĀṬA'S HALL — LATE AFTERNOON: WHO HAS DONE THIS? | Poore hall mein sirf ek ladka jaanta hai ki zameen par kaun baitha hai. | P2C06S85 INT. VIRĀṬA'S HALL — LATE AFTERNOON: SOME SON OF A GOD |
 
-## P2C07 · शांतिदूत (30:45) — 3 breaks
+## P2C07 · शांतिदूत (29:05) — 3 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 7:00 | P2C07S03 INT. DVĀRAKĀ — KṚṢṆA'S CHAMBER — DAWN — THE CHOICE | Ek sota hua devta. Sirhane ek raja, paitane ek dhanurdhar. Aankh khulte hi jo pehle dikhe… | P2C07S04 EXT. THE ROAD TO UPAPLAVYA — ŚALYA TRAPPED |
-| 2 | 16:15 | P2C07S08 INT. UPAPLAVYA — "BHĪMA? ŚĀNTI?" | Jo Bhīma gada chhoo kar kasam khaata tha — aaj shaanti ki baat karta hai. Kṛṣṇa use waise bhadkaate hain jaise hawa aag ko. | P2C07S09 INT. UPAPLAVYA — DRAUPADĪ'S HAIR — EMOTIONAL ELEVATION |
-| 3 | 21:45 | P2C07S10 EXT./INT. HASTINAPURA — THE CITY, KUNTĪ, THE FEAST REFUSED | Raja ne Kṛṣṇa ko kharidne ke liye ratnon ke dher lagaye. Kṛṣṇa Vidura ke ghar ka saada bhojan chunte hain. | P2C07S11 INT. THE GREAT HALL — THE EMBASSY — ELEVATION #6 |
+| 1 | 7:20 | P2C07S04 EXT. THE ROAD TO UPAPLAVYA — ŚALYA TRAPPED | Mama Pāṇḍavon ki or ja rahe the — ek daawat ne unhe Kauravon ka bana diya. Par woh Karṇa ke liye ek zeher ki sui chhupa lete hain. | P2C07S05 EXT. UPAPLAVYA — SAÑJAYA AND THE FIVE VILLAGES |
+| 2 | 14:35 | P2C07S08 INT. UPAPLAVYA — "BHĪMA? ŚĀNTI?" | Jo Bhīma gada chhoo kar kasam khaata tha — aaj shaanti ki baat karta hai. Kṛṣṇa use waise bhadkaate hain jaise hawa aag ko. | P2C07S09 INT. UPAPLAVYA — DRAUPADĪ'S HAIR — EMOTIONAL ELEVATION |
+| 3 | 23:20 | P2C07S11 INT. THE GREAT HALL — THE EMBASSY — ELEVATION #6 | Shaanti ka aakhri prastaav — aur pehli baar Kṛṣṇa ki aawaaz mein aag: "kul ke liye ek purush ko tyag do." | P2C07S12 INT. THE GREAT HALL — GĀNDHĀRĪ |
 
 ## P2C08 · कर्ण (24:15) — 2 breaks
 

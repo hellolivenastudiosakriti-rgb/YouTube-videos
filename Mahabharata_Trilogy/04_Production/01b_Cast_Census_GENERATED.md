@@ -5,26 +5,26 @@ Source: `01_Cast_and_Look_Bible.md` · generator: `tools/mbx.py census`
 
 | | भाग १ | भाग २ | भाग ३ | **पूरी त्रयी (unique)** |
 |---|---|---|---|---|
-| Named characters / beings (on screen) | 99 | 100 | 77 | **173** |
+| Named characters / beings (on screen) | 99 | 101 | 77 | **173** |
 | …of which speaking (own voice ID) | 76 | 72 | 41 | **121** |
-| Looks (age + costume states) | 200 | 189 | 102 | **406** |
-| **Reference sheets to make** (group sheet = 1) | 189 | 181 | 96 | **382** |
+| Looks (age + costume states) | 200 | 198 | 102 | **409** |
+| **Reference sheets to make** (group sheet = 1) | 189 | 186 | 96 | **385** |
 | VFX design boards (no face sheet) | 2 | 2 | 0 | **3** |
 | Extras crowd-type sheets | 33 | 44 | 20 | **66** |
 | Creature / animal / emblem sheets | 23 | 21 | 18 | **43** |
 | Tier T1 characters | 18 | 18 | 18 | **18** |
-| Tier T2 characters | 36 | 33 | 33 | **52** |
+| Tier T2 characters | 36 | 34 | 33 | **52** |
 | Tier T3 characters | 45 | 49 | 26 | **103** |
 
-**Grand total reference images (characters + extras + creatures): 491** (+ 3 VFX design boards).
+**Grand total reference images (characters + extras + creatures): 494** (+ 3 VFX design boards).
 
 ## 2. Production order — sheets that must exist BEFORE each part starts
 
 | Part | New character sheets | Carried over from earlier parts |
 |---|---|---|
 | भाग १ — प्रतिज्ञा और सभा | **189** | 0 |
-| भाग २ — वन और शंख | **142** | 39 |
-| भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | **51** | 45 |
+| भाग २ — वन और शंख | **146** | 40 |
+| भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | **50** | 46 |
 
 Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supporting (full sheet) · **T3** cameo (single sheet or group sheet).
 
@@ -134,12 +134,12 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T3 | `CH_VARUNA` | वरुण | `VRN_A` | — |
 | T3 | `CH_DARUKA` | दारुक | `DRK_A` | VOX_U54 |
 
-### भाग २ — वन और शंख — 100 characters · 189 looks · 181 sheets
+### भाग २ — वन और शंख — 101 characters · 198 looks · 186 sheets
 
 | Tier | CHAR | नाम | Looks in this part | Voice |
 |---|---|---|---|---|
 | T1 | `CH_BHISHMA` | भीष्म (देवव्रत) | `BHS_B` · `BHS_C` · `BHS_D` · `BHS_V` | VOX_01 |
-| T1 | `CH_KRISHNA` | कृष्ण वासुदेव | `KRS_B` · `KRS_C` | VOX_13 |
+| T1 | `CH_KRISHNA` | कृष्ण वासुदेव | `KRS_B` · `KRS_H` · `KRS_C` | VOX_13 |
 | T1 | `CH_ARJUNA` | अर्जुन | `ARJ_E` · `ARJ_F` · `ARJ_Y` · `ARJ_Z` · `ARJ_G` · `ARJ_Q` · `ARJ_H` · `ARJ_I` · `ARJ_L` · `ARJ_M` · `ARJ_R` · `ARJ_X` · `ARJ_P` | VOX_07 |
 | T1 | `CH_KARNA` | कर्ण (वसुषेण, वैकर्तन) | `KRN_A` · `KRN_C` · `KRN_N` · `KRN_D` · `KRN_E` | VOX_09 |
 | T1 | `CH_DRAUPADI` | द्रौपदी (कृष्णा, याज्ञसेनी) | `DRP_D` · `DRP_M` · `DRP_E` · `DRP_F` · `DRP_L` | VOX_12 |
@@ -156,6 +156,7 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T1 | `CH_DRONA` | द्रोण | `DRO_C` · `DRO_D` | VOX_14 |
 | T1 | `CH_VYASA` | व्यास (कृष्ण द्वैपायन) | `VYA_B` | VOX_18 |
 | T1 | `CH_SANJAYA` | संजय | `SNJ_A` | VOX_20 |
+| T2 | `CH_JANAMEJAYA` | जनमेजय | `JAN_A` | VOX_19 |
 | T2 | `CH_AMBA` | अंबा | `AMB_A` · `AMB_B` | VOX_25 |
 | T2 | `CH_SURYA` | सूर्य | `SUR_A` · `SUR_B` · `SUR_C` | VOX_42 |
 | T2 | `CH_ADHIRATHA` | अधिरथ | `ADH_A` | VOX_27 |
@@ -170,9 +171,9 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T2 | `CH_BALARAMA` | बलराम | `BAL_A` · `BAL_B` | VOX_71 |
 | T2 | `CH_SHALYA` | शल्य | `SHL_B` | VOX_36 |
 | T2 | `CH_NARADA` | नारद | `NRD_A` | VOX_37 |
-| T2 | `CH_SUBHADRA` | सुभद्रा | `SUB_D` | — |
+| T2 | `CH_SUBHADRA` | सुभद्रा | `SUB_D` · `SUB_E` | — |
 | T2 | `CH_ABHIMANYU` | अभिमन्यु | `ABH_B` · `ABH_C` · `ABH_A` | VOX_41 |
-| T2 | `CH_PRATIVINDHYA` | प्रतिविंध्य | `UPB_PRA` | — |
+| T2 | `CH_PRATIVINDHYA` | प्रतिविंध्य | `UPB_PRA` · `UPP_PRA` | — |
 | T2 | `CH_GHATOTKACHA` | घटोत्कच | `GHT_A` | VOX_54 |
 | T2 | `CH_INDRA` | इंद्र | `IND_A` · `IND_B` · `IND_C` | VOX_44 |
 | T2 | `CH_SHIVA` | शिव | `SHV_A` · `SHV_B` | VOX_45 |
@@ -185,7 +186,7 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T2 | `CH_SUDESHNA` | सुदेष्णा | `SDS_A` | VOX_63 |
 | T2 | `CH_KICHAKA` | कीचक | `KCK_A` | VOX_64 |
 | T2 | `CH_UTTARA` | उत्तर (भूमिंजय) | `UTR_A` · `UTR_C` | VOX_65 |
-| T2 | `CH_UTTARAA` | उत्तरा | `UTA_A` | VOX_66 |
+| T2 | `CH_UTTARAA` | उत्तरा | `UTA_A` · `UTA_C` | VOX_66 |
 | T2 | `CH_SATYAKI` | सात्यकि (युयुधान) | `SYK_A` | VOX_67 |
 | T2 | `CH_KRITAVARMAN` | कृतवर्मा | `KTV_A` | VOX_68 |
 | T2 | `CH_PARASHURAMA` | परशुराम | `PRM_A` | VOX_51 |
@@ -195,10 +196,10 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T3 | `CH_SHALVA` | शाल्व | `SLV_A` | VOX_U05 |
 | T3 | `CH_DURVASAS` | दुर्वासा | `DVS_A` | VOX_U06 |
 | T3 | `CH_RADHA` | राधा | `RDH_A` | — |
-| T3 | `CH_SUTASOMA` | सुतसोम | `UPB_SUT` | — |
-| T3 | `CH_SHRUTAKARMAN` | श्रुतकर्मा | `UPB_SKR` | — |
-| T3 | `CH_SHATANIKA` | शतानीक | `UPB_STN` | — |
-| T3 | `CH_SHRUTASENA` | श्रुतसेन (10.8.57 में "श्रुतकीर्ति") | `UPB_SSN` | — |
+| T3 | `CH_SUTASOMA` | सुतसोम | `UPB_SUT` · `UPP_SUT` | — |
+| T3 | `CH_SHRUTAKARMAN` | श्रुतकर्मा | `UPB_SKR` · `UPP_SKR` | — |
+| T3 | `CH_SHATANIKA` | शतानीक | `UPB_STN` · `UPP_STN` | — |
+| T3 | `CH_SHRUTASENA` | श्रुतसेन (10.8.57 में "श्रुतकीर्ति") | `UPB_SSN` · `UPP_SSN` | — |
 | T3 | `CH_KIRMIRA` | किर्मीर | `KRM_A` | VOX_56 |
 | T3 | `CH_MAITREYA` | मैत्रेय | `MTY_A` | VOX_U21 |
 | T3 | `CH_MARKANDEYA` | मार्कंडेय | `MRK_A` | VOX_U55 |
@@ -395,7 +396,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 ```
 </details>
 
-<details><summary><b>CH_KRISHNA</b> — कृष्ण वासुदेव (T1, 7 looks)</summary>
+<details><summary><b>CH_KRISHNA</b> — कृष्ण वासुदेव (T1, 8 looks)</summary>
 
 **KRS_A · Yuvā (Svayaṁvara → Rājasūya) · age 20–39 · P1**
 ```text
@@ -405,6 +406,11 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 **KRS_B · Mādhava (forest visits, envoy) · age 39–55 · P2, P3**
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: lean medium-tall man with sapphire-dark skin, long almond eyes with a faint permanent half-smile, fine straight nose, full lips, smooth calm brow, black curling shoulder-length hair; thin moustache, close beard shadow, black curls with one gold pin, royal yellow silk with a dark-blue border, gold armlets, a single pearl string. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; peacock feather, blue body paint, halo, glowing aura, flute in battle.
+```
+**KRS_H · Vanamālī (the wedding) · age ~52 · P2**
+```text
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: lean medium-tall man with sapphire-dark skin, long almond eyes with a faint permanent half-smile, fine straight nose, full lips, smooth calm brow, black curling shoulder-length hair; thin moustache, close beard shadow, black curls with one gold pin, royal yellow silk with a dark-blue border, gold armlets, a long garland of forest flowers down to the knees. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; peacock feather, blue body paint, halo, glowing aura, flute in battle.
 ```
 **KRS_C · Pārthasārathi (charioteer) · age ~53 · P2, P3**
@@ -1355,7 +1361,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 
 <details><summary><b>CH_JANAMEJAYA</b> — जनमेजय (T2, 1 looks)</summary>
 
-**JAN_A · Dīkṣita · age ~25 · P1, P3**
+**JAN_A · Dīkṣita · age ~25 · P1, P2, P3**
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: young king in his twenties, gaunt intense face, eyes bright with grief and hatred, unshaven dark stubble, long unbound hair, wheat-brown skin; black antelope-skin upper wrap, plain white lower cloth, sacred thread, ash on the forehead. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; crown during the rite.
@@ -1984,7 +1990,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 ```
 </details>
 
-<details><summary><b>CH_SUBHADRA</b> — सुभद्रा (T2, 4 looks)</summary>
+<details><summary><b>CH_SUBHADRA</b> — सुभद्रा (T2, 5 looks)</summary>
 
 **SUB_A · Kanyā · age 18–24 · P1**
 ```text
@@ -1999,6 +2005,11 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 **SUB_D · Rājavadhū · age ~24 · P2**
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: golden-fair young woman with a golden radiance, bright fearless eyes; royal travelling silk, gold ornaments; she leaves Kāmyaka with Kṛṣṇa. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
+```
+**SUB_E · Mother of the bridegroom · age ~37 · P2**
+```text
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: golden-fair young woman with a golden radiance, bright fearless eyes; royal silk in saffron and dark blue, gold ornaments, flowers in the hair, the first grey hairs at the temples. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 **SUB_C · Gopālikā · age ~19 · P1**
@@ -2593,11 +2604,16 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 ```
 </details>
 
-<details><summary><b>CH_UTTARAA</b> — उत्तरा (T2, 2 looks)</summary>
+<details><summary><b>CH_UTTARAA</b> — उत्तरा (T2, 3 looks)</summary>
 
 **UTA_A · Rājakumārī · age 14–15 · P2**
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: golden-fair girl, bright shy eyes; golden-fair princess, Matsya silk, dolls. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
+```
+**UTA_C · Vadhū (the bride) · age ~15 · P2**
+```text
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: golden-fair girl, bright shy eyes; a very young bride, golden-fair, straight-backed and serious; red silk with a broad gold border, covered from neck to foot, a veil over the hair, every ornament. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 **UTA_B · Vidhavā-mātā · age ~16 · P3**

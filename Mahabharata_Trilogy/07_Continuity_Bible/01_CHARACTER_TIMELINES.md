@@ -283,23 +283,25 @@ Kṛṣṇa has no peacock feather and no flute in the CE of these books. His th
 | KRS_F | 1.216.21 – 1.225.19 | 36 | ~34 | clean-shaven, black curls | yellow silk girded; **the discus with its hub of vajra; the mace Kaumodakī** (1.216.21–25) | peacock feather; flute | Khāṇḍava |
 | KRS_G | 2.18.21 – 2.19.23 | 40 | ~38 | curls tied plainly | the clean pale dress of a snātaka | discus, any weapon, garland | The road to Magadha |
 | KRS_E | 2.19.24 – 2.22.31 | 40 | ~38 | curls | bright clothes, garland, earrings, sandal paste (2.19.24–26) | discus, any weapon | Girivraja |
-| KRS_B | 3.13.1 – 5 ; 9 – 14 | 41 to 57 | 39–55 | thin moustache, close beard shadow | royal yellow silk with dark-blue border, one pearl string | peacock feather | |
+| KRS_B | 3.13.1 – 4.67.19 ; 5 ; 9 – 14 | 41 to 57 | 39–55 | thin moustache, close beard shadow | royal yellow silk with dark-blue border, one pearl string | peacock feather | |
+| KRS_H | 4.67.20 – 4.67.38 | 54 | ~52 | as KRS_B | royal yellow silk with dark-blue border, **a long garland of forest flowers** (4.67.20) | peacock feather, any weapon | The wedding |
 | KRS_C | 5.150 – 9 | 55 | ~53 | curls tied back, dust | yellow silk girded, light cuirass, reins, whip, Pāñcajanya | a drawn weapon as a rule: he drives | |
 | KRS_D | 16 | 91 | ~89 | white hair, short white beard | faded yellow silk | | |
 | BAL_A | 1.176.1 – 3.120 | 22 to 47 | 22–47 | | dark-blue garments, forest garland, plough | | He goes on pilgrimage with the Vṛṣṇis to Prabhāsa (3.118–3.120) |
-| BAL_B | 5 – 9 | 54 to 55 | 54–55 | white streaks | dark-blue garments, plough | | |
+| BAL_B | 4.67.20 – 9 | 54 to 55 | 54–55 | white streaks | dark-blue garments, plough | | |
 | BAL_C | 16 | 91 | ~91 | white | dark-blue garment | | |
 | SUB_A | 1.211.1 – 2.72.36 | 35 to 41 | 18–24 | flowers | saffron-red festival silk | | |
 | SUB_C | 1.213.14 – 1.213.21 | 36 | ~19 | flowers | red silk tied like a cowherd girl's (1.213.17) | crown | |
 | SUB_D | 3.13.1 – 3.23.51 | 41 | ~24 | | royal travelling silk | bark cloth: she does not go into exile | |
-| SUB_B | 4.67.1 – 14 | 54 to 57 | 37–40 | grey first hairs | wedding silk at 4.67; white mourning cotton after 7.50 | | |
+| SUB_E | 4.67.15 – 7.50 | 54 to 55 | 37–38 | first grey hairs, flowers | saffron and dark-blue silk, gold | white mourning cotton | She brings her son (4.67.21) |
+| SUB_B | 7.51 – 14 | 55 to 57 | 38–40 | grey first hairs | white mourning cotton | | |
 | STB_A | 3.180.6 – 3.224.17 | 52 | ~42 | coiled black braid, pearls | sea-green wild silk, gold border, conch bangles [DESIGN] | crown; bark cloth | A queen on a visit to friends in huts. She is seen again in Kṛṣṇa's inner room (5.58.4) and at the end (16.4.23; 16.8.72): a new look there |
 | ABH_B | 3.13.1 – 3.23.51 | 41 | ~3 | | a very small boy in royal silk | a bow | Three years old |
 | ABH_A | 5.150 – 11 ; 15 ; 18 | 55 | ~17 | first down on the lip | bronze-scaled armour, bow, gold earrings | grey-beard maturity | The CE calls him a child in the war (6.80.42; 7.170.31). It gives no number of years |
 | ABH_C | 4.67.1 – 5.149 | 54 | ~16 | no beard | white silk, garland, gold earrings | armour | The wedding |
 | SYK_A | 2.49.1 – 14 | 40 to 57 | 35–52 | | Vṛṣṇi armour | | He holds the umbrella at the consecration (2.49.13) |
 | SYK_B | 16 | 91 | ~86 | | | | |
-| KTV_A | 5 – 14 | 54 to 57 | 51–54 | | Bhoja armour | | |
+| KTV_A | 4.67.20 – 14 | 54 to 57 | 51–54 | | Bhoja armour | | |
 | KTV_B | 16 | 91 | ~88 | | | | |
 | DRK_A | 2.2.1 – 16 | 38 to 55 | 44–61 | | charioteer's tunic, wrist-guards, whip | | |
 | SMB_A | 16 | 91 · looks 45–50 | looks 45–50 (truly 71) | | | | The CE gives no age. He already fought before Dvārakā in year 41 (3.17), so he cannot be young here; kept strong and unlined [DESIGN] |
@@ -368,7 +370,7 @@ These people have one look, or two far apart. The window is what matters.
 | DHD_C | 1.155.51 – 5.149 | 19 to 54 | 17–52 | The prince; no armour at court |
 | DHD_B | 5.150 – 10 | 55 | ~53 | The war |
 | SKH_A | 5.189 – 5.193 | 23 | ~18 | |
-| SKH_B | 5 – 10 | 54 to 55 | 49–50 | |
+| SKH_B | 4.67.17 – 10 | 54 to 55 | 49–50 | |
 | YAJ_A | 1.155.1 – 1.155.52 | — | 60 | |
 | UPY_A | 1.155.1 – 1.155.52 | — | 50 | |
 | PRS_A | 1.155.34 – 1.155.36 | 19 | ~39 | |
@@ -460,7 +462,8 @@ These people have one look, or two far apart. The window is what matters.
 | UTR_A | 4.12.1 – 4.35.18 ; 4.65.1 – 4.67 | 53 to 54 | 16–17 | first seen beside his father at the dice (4.12.3) |
 | UTR_C | 4.35.19 – 4.64.37 | 54 | ~17 | armour like sunbeams (4.35.20), earrings (4.36.25); he has it on all day, also when he comes home; from `P2C06S84-01` dust and petals on it (4.63.48) |
 | UTR_B | 5.150 – 6 | 55 | ~18 | The war |
-| UTA_A | 4.10 – 5 | 53 to 54 | 14–15 | |
+| UTA_A | 4.10 – 4.67.24 | 53 to 54 | 14–15 | |
+| UTA_C | 4.67.25 – 5 | 54 | ~15 | the bride; every ornament (4.67.31); no doll in her hands |
 | UTA_B | 7 – 14 | 55 | ~16 | |
 | SSM_A | 4.30 – 8 | 54 to 55 | 50–51 | armed; the same scar |
 | SSM_B | 4.24.1 – 4.29.28 | 54 | ~50 | the guest in the Kuru hall (4.24.8): hill-wool, silver torque, the scar |

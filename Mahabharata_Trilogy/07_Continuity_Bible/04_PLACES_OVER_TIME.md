@@ -76,11 +76,12 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 
 ---
 
-## 3. Every place of Films 1A and 1B up to B41
+## 3. Every place of Films 1A and 1B up to B42
 
 | PLACE | STATE | WINDOW (CE) | HOW IT LOOKS NOW | NEVER CHANGES |
 |---|---|---|---|---|
 | LOC_SARPASATTRA | the snake sacrifice, burning | 1.1 – 1.56 | flames twenty feet high, dusk or night; every return to the frame is the same evening | the deep brick altar, the sal posts, the hills of Takṣaśilā behind |
+| LOC_SARPASATTRA | the last word of the Virāṭa Parva | 4.67.38 | the same fire, the same evening as `P1C01`; one face, no speech | the king's seat before the fire (`P2C06S99-02`) |
 | LOC_BRAHMA_SABHA | timeless | 1.91 | no hour, no season | one plain seat, the long pale road |
 | LOC_VASISHTHA_HERMITAGE | told tale, inlay | 1.93 | leather screen | deer and all the seasons' flowers together |
 | LOC_GANGA_HASTINAPURA | Śaṃtanu's river | 1.92 – 1.94 | empty bank, fog, clear water, no steps [DESIGN] | the three black river-stones, the bend, the sal forest opposite |
@@ -263,10 +264,12 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 | LOC_SHAMI_CREMATION | a hundred and five | 4.22.18 – 4.22.30 | before dawn; torches round a pyre laid and not lit; a line of fallen banyans, pippals and kiṃśukas (4.22.20); at dawn grey, like a felled forest (4.22.28). The śamī stands far off on its hill [DESIGN: the CE does not say that this is the same cremation ground] | the hill; the long bundle, which nobody looks at |
 | LOC_SHAMI_CREMATION | seen from the plain | 4.36.1 – 4.37.2 | morning, far off: a bare hill, one great dark tree alone on it (4.36.4; 4.37.1) | the hill, the śamī |
 | LOC_SHAMI_CREMATION | the taking down | 4.38 – 4.41 | the next year, morning, under a sky the colour of ash (4.37.4); on the trunk the old ropes, grey, tied round nothing: "there is no body here" (4.38.12) [the empty ropes are DESIGN]; at the end the golden lion and a pair of bangles lie on the root | the same branch, the long bundle; the same camera places as `P2C01S01` |
+| LOC_UPAPLAVYA | the gathering | 4.67.13 – 4.67.24 | dawn mist, a small white town with one gate, an empty plain; then banners and dust on every side; by the evening the plain is full [DESIGN] | the white wall (shadows of elephants walk over it, `P2C06S96-06`); the gate; the plain |
+| LOC_UPAPLAVYA | the wedding | 4.67.25 – 4.67.38 | the king's house and its court in flowers, a bronze mirror on a pillar, a pavilion; first lamps, then night; round the town, to the horizon, the fires of the armies [DESIGN] | the same wall, gate and plain; in Film 2 it is the camp from which Kṛṣṇa leaves as envoy (5.82.18) |
 
 ## 4. Places waiting for their scenes
 
 These places have a design in the Location Bible. Their state row is written when their scene is written from the CE.
 
-- **Before the war:** `LOC_UPAPLAVYA`, `LOC_DVARAKA_CHAMBER`, `LOC_SHALYA_ROAD`, `LOC_HIRANVATI_CAMP`, `LOC_KAURAVA_CAMP`.
+- **Before the war:** `LOC_DVARAKA_CHAMBER`, `LOC_SHALYA_ROAD`, `LOC_HIRANVATI_CAMP`, `LOC_KAURAVA_CAMP`.
 - **The war and after:** `LOC_KURU_ARROWBED`, `LOC_BANYAN_NIGHT`, `LOC_PANDAVA_CAMP_NIGHT`, `LOC_DVAIPAYANA_LAKE`, `LOC_SAMANTAPANCHAKA` (already seen empty in B11), `LOC_OGHAVATI`, `LOC_GANGA_VYASA`, `LOC_STRI_FIELD`, `LOC_GANGA_TIRTHA`, `LOC_FOREST_HERMITAGE`, `LOC_KRISHNA_FOREST`, `LOC_WEST_ROAD`, `LOC_SEA_SHORE`, `LOC_HIMALAYA_SNOW`, `LOC_SVARGA`, `LOC_NARAKA_ROAD`.

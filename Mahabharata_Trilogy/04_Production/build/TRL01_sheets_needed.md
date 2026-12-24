@@ -336,7 +336,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 ### `LOC_UPAPLAVYA` — location plate
 Trailer: TRL01S04-04, TRL01S04-05
 ```text
-a Pāṇḍava town near Virāṭa's kingdom: council hall, wedding pavilion
+a town of the Matsya king: a white wall with one gate, the king's house with a court, a council hall, a pavilion of flowers; outside the wall a wide plain
 ```
 
 ### `DUR_D` — दुर्योधन (सुयोधन) · Rājā (forest years, Udyoga) · 51–53

@@ -1097,6 +1097,9 @@ VI-04-06 · Title · TAG · CE ref
 - Lines (CE): Arjuna: "I lived in the inner palace, always seeing your daughter; in private and in public she trusted me as a father (4.67.2). I was her dancer, skilled in song; she always regarded me as her teacher (4.67.3). I lived a year with her, and she is of age; you and the world might rightly suspect something (4.67.4). I am pure and restrained; between a daughter-in-law and a daughter there is no ground for suspicion — so her purity will be shown (4.67.5–6). I fear slander. I take Uttarā as my daughter-in-law (4.67.7). My son Abhimanyu — Vāsudeva's sister's son, dear to the discus-bearer, skilled in weapons though a boy — is a fit husband for her" (4.67.8–9).
 - Lines (CE): Virāṭa: "That is worthy of Dhanaṃjaya. All my wishes are fulfilled, since Arjuna is my kinsman" (4.67.10–11). Yudhiṣṭhira consents (4.67.12).
 - Film: a top CE dialogue — the reason Arjuna refuses Uttarā for himself.
+- ⚠ *Atiśaṅkā bhavet sthāne* (4.67.4): "a great suspicion would be in place"; *abhiṣaṅgāt* (4.67.7): "a false charge". *Saṃbandhī* (4.67.11): a kinsman by marriage, Hindi "समधी".
+- ⚠ *Svasrīyo vāsudevasya* (4.67.8) comes back in Uttarā's own mouth over his body (11.20.15).
+- Film: B42.1. Ganguli: Section LXXII.
 
 **VI-12-04 · Upaplavya: the allies gather** · `MAIN` · CE 4.67.13–24
 - Kaunteya and Virāṭa send word to all their friends and to Vāsudeva (4.67.13).
@@ -1106,6 +1109,10 @@ VI-04-06 · Title · TAG · CE ref
 - Indrasena and the others come with the chariots, after a full year in Dvārakā (4.67.22). Ten thousand elephants, a hundred ayutas of horses, an arbuda of chariots, a nikharva of foot-soldiers; many Vṛṣṇis, Andhakas and Bhojas follow Vāsudeva (4.67.23–24).
 - ⚠ Not CE: Duryodhana's messenger, "Pārtha was seen — go back to the forest" (App. 60; CE's answer is Bhīṣma's count, 4.47.1–5); the Pāṇḍavas weeping at Kṛṣṇa's feet and Kṛṣṇa's oath to Draupadī "by Abhimanyu" (App. 61); "the seven akṣauhiṇī-lords" as a list (*1162).
 - Film: payoff of 4.4.2–5 (Indrasena and the chariots sent to Dvārakā).
+- Narration (CE), exact, for the voice of Vaiśaṃpāyana: 4.67.13–14; 4.67.16–18b; 4.67.20c–21; 4.67.22; 4.67.23a, 24.
+- ⚠ *Daśa nāgasahasrāṇi* (4.67.23) is word for word Draupadī's 4.17.15. *Vanamālī* (4.67.20) can go with either name.
+- ⚠ Kāśi and Śaibya come with two akṣauhiṇīs together (4.67.16, dual).
+- Film: B42.2, B42.3. Ganguli: Section LXXII.
 
 **VI-12-05 · Abhimanyu and Uttarā** · `MAIN` · CE 4.67.25–38
 - Kṛṣṇa gives the Pāṇḍavas wedding gifts — women, jewels and clothes; the wedding goes ahead with due rites (4.67.25).
@@ -1116,3 +1123,7 @@ VI-04-06 · Title · TAG · CE ref
 - The Matsya city shines like a great festival (4.67.38). **End of CE Virāṭa.**
 - ⚠ Not CE: Dhaumya kindling the fire; Virāṭa pouring water into Pārtha's hand (*1160–*1161); "Saubhadra, circling the fire, took her hand" (*1165); the extra gift lists (*1166–*1175; App. 62); "four dawns later, to Virāṭa's hall" (*1178).
 - Film: closing image for Part 1B. Draupadī shines brightest (4.67.29–30). Abhimanyu and Uttarā pay off in later parts.
+- Narration (CE), exact, for the voice of Vaiśaṃpāyana: 4.67.26; 4.67.29–30; 4.67.31; 4.67.32–33; 4.67.34; 4.67.38.
+- ⚠ The last word of the parvan is an address to Janamejaya (*bharatarṣabha*), who is the grandson of this couple (1.90.90–93).
+- ⚠ Yudhiṣṭhira gives away all that Kṛṣṇa brought (4.67.36–37).
+- Film: B42.4, B42.5, B42.6. Ganguli: Section LXXII (with *1169, *1170).

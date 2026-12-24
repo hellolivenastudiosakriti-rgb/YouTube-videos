@@ -1889,3 +1889,44 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 
 **Places:**
 - `LOC_VIRATA_COURT`: the third day
+
+## B42 · The wedding · year 54
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| KRS_H | Krishna · Vanamālī (the wedding) | ~52 |
+| ARJ_I | Arjuna · Rāja (Upaplavya / Hastinapura) | ~52 |
+| ARJ_P | Arjuna · The third day | ~52 |
+| DRP_F | Draupadi · Udyoga | ~50 |
+| YUD_G | Yudhishthira · Rāja (Upaplavya / Hastinapura) | ~54 |
+| BHM_Y | Bhima · The third day | ~53 |
+| BHM_G | Bhima · Rāja | ~53 |
+| NAK_W | Nakula · The third day | ~51 |
+| NAK_G | Nakula · Rāja | ~51 |
+| SAH_W | Sahadeva · The third day | ~51 |
+| SAH_G | Sahadeva · Rāja | ~51 |
+| JAN_A | Janamejaya · Dīkṣita | ~25 |
+| DRU_C | Drupada · Vṛddha (war) | ~84 |
+| DHD_C | Dhrishtadyumna · The prince of Pañcāla | ~52 |
+| SKH_B | Shikhandi · War | ~49 |
+| BAL_B | Balarama · Mature | ~54 |
+| SUB_E | Subhadra · Mother of the bridegroom | ~37 |
+| ABH_C | Abhimanyu · The wedding | ~16 |
+| UPP_PRA | Prativindhya · — | ~19 |
+| UPP_SUT | Sutasoma · — | ~18 |
+| UPP_SKR | Shrutakarman · — | ~17 |
+| UPP_STN | Shatanika · — | ~16 |
+| UPP_SSN | Shrutasena · — | ~15 |
+| VRT_A | Virata · Rājā | ~71 |
+| SDS_A | Sudeshna · — | ~46 |
+| UTR_A | Uttara · The young prince | ~17 |
+| UTA_C | Uttaraa · Vadhū (the bride) | ~15 |
+| SYK_A | Satyaki · — | ~49 |
+| KTV_A | Kritavarman · — | ~51 |
+| IDS_A | Indrasena · — | ~42 |
+
+**Places:**
+- `LOC_SARPASATTRA`: the last word of the Virāṭa Parva
+- `LOC_UPAPLAVYA`: the gathering
+- `LOC_UPAPLAVYA`: the wedding
+- `LOC_VIRATA_COURT`: the third day

@@ -17,7 +17,7 @@
 ## 2. LOCATIONS
 | LOC | Location | PARTS | DNA (locked) | Light / state variants |
 |---|---|---|---|---|
-| LOC_SARPASATTRA | सर्पसत्र मंडप, तक्षशिला | P1,P3 | vast open sacrificial pavilion of sal timber posts and woven-mat roof on a mud-brick platform, a deep brick-lined fire altar with flames twenty feet high, ghee pots, kuśa grass, rows of priests, smoke rising into the sky, the stone city of Takṣaśilā on hills behind | dusk; night (fire banked); grey dawn (fire dying); ridge above the empty pavilion |
+| LOC_SARPASATTRA | सर्पसत्र मंडप, तक्षशिला | P1,P2,P3 | vast open sacrificial pavilion of sal timber posts and woven-mat roof on a mud-brick platform, a deep brick-lined fire altar with flames twenty feet high, ghee pots, kuśa grass, rows of priests, smoke rising into the sky, the stone city of Takṣaśilā on hills behind | dusk; night (fire banked); grey dawn (fire dying); ridge above the empty pavilion |
 | LOC_BRAHMA_SABHA | ब्रह्मा की सभा | P1 | Brahmā's hall, where the gods attend him (1.91.3) an open hall of pale stone without an end, white cloud drifting between the pillars, one high plain seat, a long pale road leading out [DESIGN] | timeless light; the road outside (1.91.9) (added 23 Dec) |
 | LOC_VASISHTHA_HERMITAGE | वसिष्ठ का आश्रम | P1 | the hermitage of Vasiṣṭha on the flank of Meru, full of deer and birds, with the flowers of every season (1.93.5–6), sweet roots, fruit and water (1.93.7); always a painted screen of the shadow-puppet inlay | lamp-lit leather screen (added 23 Dec) |
 | LOC_KURU_PLAIN | कुरुक्षेत्र (हिरण्वती तट सहित) | P1,P2,P3 | an endless flat plain of red-brown earth beside the small Hiraṇvatī river, scattered thorn trees, two vast armies of chariots, elephants and infantry facing each other across an empty strip, forests of banner poles, dust | pre-dawn mist; sunrise; harsh noon; sunset; night with torches; aftermath (strewn with dead); Hiraṇvatī bank in fog (Citrāṅgada's 3-year duel, 1.95.8); golden age: green with tall crops, no armies (1.102.1–2) |
@@ -118,7 +118,7 @@
 | LOC_VIRATA_COURT | विराट की सभा | P2 | Virāṭa's court hall: painted timber pillars, a dice board, thrones | day |
 | LOC_VIRATA_PALACE | विराट का अंतःपुर / रसोई / नृत्यशाला | P2 | the queen's palace, the royal kitchen with a sleeping cook, the dance hall with a bed in the centre | day; midnight darkness |
 | LOC_VIRATA_PLAINS | मत्स्य के मैदान | P2 | open grazing plains with huge herds of cattle; a northern plain with dust from the Kuru host | day |
-| LOC_UPAPLAVYA | उपप्लव्य | P2,P3 | a Pāṇḍava town near Virāṭa's kingdom: council hall, wedding pavilion | day |
+| LOC_UPAPLAVYA | उपप्लव्य | P2,P3 | a town of the Matsya king (4.67.14): a white wall with one gate, the king's house with a court (4.67.26), a council hall, a pavilion of flowers; outside the wall a wide plain [DESIGN] | dawn; day; night with lamps |
 | LOC_SHALYA_ROAD | शल्य के मार्ग के मंडप | P2 | roadside pavilions with lavish feasts | night |
 | LOC_TAPOVANA | तपोवन | P1,P2,P3 | a forest of ascetics, fires and huts | day; night; a fire pit |
 | LOC_DHARMA_SADANA | धर्म का भवन | P1 | the house of Dharma, where he sits on his seat (1.101.22); always a painted screen of the shadow-puppet inlay | lamp-lit leather screen (added 23 Dec) |

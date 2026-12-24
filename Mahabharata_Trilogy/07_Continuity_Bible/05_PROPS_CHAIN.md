@@ -59,7 +59,7 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | the ruru deerskins | 2.68.1; 2.70.11 | the five | the same five skins for the first months of the forest |
 | Dhaumya's kuśa | 2.71.21 | Dhaumya | pointed to the south-west |
 
-## 3. Things of Film 1B (up to B41, and the known ones after it)
+## 3. Things of Film 1B (up to B42, and the known ones after it)
 
 | PROP | FROM – TO | WHO HOLDS IT | LOCKED LOOK |
 |---|---|---|---|
@@ -70,7 +70,7 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | the five men's weapons in the śamī | 4.5.24–26, `P2C01S02`, `P2C05S41-04`–`-09`; taken down 4.38.16, `P2C06S40-07`, `P2C06S41` | Nakula ties them; Uttara unties them; all of them go on the chariot (4.41.1) | `02` §1–4; five bows without strings, long swords, quivers and arrows in one long bundle, high up where rain does not reach. 4.38.5 also speaks of banners and armour [CE knot, B26 §7] |
 | the corpse on the branch | 4.5.27, `P2C01S03-01`, `P2C05S41-10` | — | wrapped, no face; they say: our mother, a hundred and eighty years old (4.5.28) |
 | the fire-sticks and the deer `PR_ARANI_DEER` | 3.295.8–14, `P2C05S22` | a brāhmaṇa; a tree; the deer; asked for at 3.298.12, given back by Dharma 3.298.14, 20 (`P2C05S33-10`), handed to the brāhmaṇa 3.298.26 (`P2C05S34-02`); 4.1.3 tells the same thing again and is not shown twice | two sticks and the churning-stick, tied with grass [DESIGN]; the same bundle in B24 |
-| the empty royal chariots | 4.4.3, `P2C05S35-01`, `P2C05S39-05` | Indrasena drives them to Dvāravatī | tall, well kept, no banners up, nobody in them; the spies follow them and learn nothing (4.24.14–15, B31, `P2C06S22-05`); come back with him for the wedding (4.67) | the household goods left with the Kuṇinda king (3.141.28) came back with them |
+| the empty royal chariots | 4.4.3, `P2C05S35-01`, `P2C05S39-05` | Indrasena drives them to Dvāravatī | tall, well kept, no banners up, nobody in them; the spies follow them and learn nothing (4.24.14–15, B31, `P2C06S22-05`); come back with him for the wedding, after a full year (4.67.22, B42, `P2C06S96-05`) | the household goods left with the Kuṇinda king (3.141.28) came back with them |
 | Ballava's black sword | 4.7.1, `P2C05S43-01` | Bhīma, in the kitchen | black, no sheath, not one scratch; not one of the swords in the śamī |
 | Bṛhannaḍā's conch bangles | 4.10.1, `P2C05S45-03`, `-06`; `P2C06S31-09`; on the hand that catches the prince, `P2C06S38-01`; taken off in 4.40.23, `P2C06S45-01` | Arjuna | long, white, set with gold; they do **not** hide the scars (an edge shows, `P2C05S45-06`) |
 | the brothers' market | 4.12.5–9, `P2C05S47-05`–`-07` | gold from Kaṅka; meat from Ballava; money for old clothes from Bṛhannaḍā; curd, milk and ghee from Tantipāla; rewards from Granthika | sold in public, because they may not give; Draupadī brings nothing: she looks (4.12.10) |
@@ -108,7 +108,7 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | Suśarman's golden chariot and his mace `CHR_SUSHARMAN` | 4.31.18; 4.32.5, `P2C06S26-02` | Suśarman; the mace is in Virāṭa's hand from 4.32.31, `P2C06S30-04` | plain heavy gold plates, a hill-country axle; the mace of black iron with a gold ring. The CE does not say who keeps it; in our film it stays with the old king [DESIGN] |
 | Uttara's chariot `CHR_UTTARA` | 4.33.17; 4.35.20, `P2C06S35-05` | Uttara; the reins go from Bṛhannaḍā's hand into his, `P2C06S38-06` | a light, new, painted royal car; a golden lion on its staff; four white horses with gold garlands. The same car carries Arjuna all day |
 | the armour that goes on upside down | 4.35.18–19, `P2C06S35-04`, `-05` | Bṛhannaḍā; buckled by Uttara | gilded, costly, one size too narrow [DESIGN] |
-| the cloth doll | [DESIGN], `P2C06S35-06` | Uttarā | a rag doll with a stitched face; she holds it up when she orders the cloths (4.35.22–23), and again when they come (4.64.34, `P2C06S86-02`), wrapped in Karṇa's yellow cloth [DESIGN]; on the sill behind the lattice, `P2C06S93-03` [BRIDGE] |
+| the cloth doll | [DESIGN], `P2C06S35-06` | Uttarā | a rag doll with a stitched face; she holds it up when she orders the cloths (4.35.22–23), and again when they come (4.64.34, `P2C06S86-02`), wrapped in Karṇa's yellow cloth [DESIGN]; on the sill behind the lattice, `P2C06S93-03` [BRIDGE]; on a windowsill in Upaplavya on the wedding night, `P2C06S99-03` [BRIDGE]. Uttarā does not carry it as a bride |
 | the bow and arrows in the dust | 4.36.25, `P2C06S37-01` | thrown away by Uttara | costly, new, never drawn; it stays where it fell |
 | the golden lion of Uttara's banner | 4.33.17; laid down in 4.41.2, `P2C06S46-01` | Uttara | a small gold lion on a staff; it lies at the foot of the śamī while the chariot fights; the CE does not say that it goes up again (only *1059 and App. I No. 57 do): not shown |
 | the bangles on the root | 4.40.23, `P2C06S45-01`; `P2C06S46-01` | Bṛhannaḍā | the place is DESIGN; one of them goes on again in `P2C06S79-06` [BRIDGE]; all of them are on in `P2C06S84-07` (4.64.10) |
@@ -133,6 +133,9 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | Duryodhana's jewelled crown | 4.61.27, `P2C06S78-03` | the grass of the north | gold with many jewels, cut through by one arrow. He wears another one at home [DESIGN]; Bhīma's foot touches his crowned head in 9.58.5 |
 | the bronze vessel of blood | 4.63.47, `P2C06S83-03`; `P2C06S84-06` | Draupadī | gold-bright bronze, full of water; the twin of the wine vessel of 4.14.17 (`P2C06S03-06`), without a lid [DESIGN] |
 | the rod and two keys | 4.66.21, `P2C06S92-03` | Virāṭa, to Yudhiṣṭhira | "with the rod, the treasury and the city": a plain gilded rod with a bull's head, a small key and a great one [DESIGN]. The CE does not say that they are taken; in Film 2 Virāṭa is still king |
+| the garland of forest flowers | 4.67.20, `P2C06S96-03` | Kṛṣṇa | long, to the knees, wild flowers and leaves; only in B42 (KRS_H). In 1.212.20 the word belongs to Balarāma |
+| Kṛṣṇa's gifts | 4.67.25, 36–37, `P2C06S97-01`, `P2C06S98-04` | Kṛṣṇa, then Yudhiṣṭhira, then the brāhmaṇas | jewels and cloths; the same evening they are given away, all of them |
+| the bronze mirror | [DESIGN], `P2C05S49-11`; `P2C06S97-03` | the queen's room; a pillar at the wedding | first the queen's eyes on the maid's face; now two faces in gold, and the queen lowers her eyes |
 
 ## 4. Never on screen in any part (not in the CE)
 

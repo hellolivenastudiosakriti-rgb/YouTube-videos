@@ -3,7 +3,7 @@
 | Part | Chapters | Runtime | Clips to generate (incl. auto alt-takes) | VO characters (ElevenLabs) |
 |---|---|---|---|---|
 | भाग १ — प्रतिज्ञा और सभा | 7 | 195 min 00 s | 2906 | 84,542 |
-| भाग २ — वन और शंख | 8 | 251 min 40 s | 3638 | 109,058 |
+| भाग २ — वन और शंख | 8 | 253 min 20 s | 3673 | 110,616 |
 | भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | 10 | 238 min 05 s | 2417 | 97,958 |
 | ट्रेलर (Trailer) | 1 | 2 min 54 s | 4 new + 64 film clips pulled | 0 new (25 lines cut from film takes) |
 
@@ -585,7 +585,7 @@
 | P2C05S48 | EXT. THE GREAT RING — DAY: JĪMŪTA | 1:06 | LOC_VIRATA_RANGA | JMT_A BHM_F YUD_F VRT_A UTR_A X_MALLA X_CITIZEN X_MATSYA_COURT | 4.12.12–26 (the fourth month, Brahmā's festival 4.12.12; thousands of wrestlers like the Kālakhañjas 4.12.13–14; one challenges all 4.12.15; the king makes his cook fight 4.12.16; "only with pain" 4.12.17; the loose walk of a tiger 4.12.18; like Vṛtra 4.12.19; two elephants 4.12.20; he pulls him up and whirls him 4.12.21–22; a hundred times, then the ground 4.12.23; Virāṭa's joy 4.12.24; like Kubera 4.12.25. NOT CE: Kaṅka names him App. I No. 10; the long wrestling App. I No. 11; Paśupati *0247; Kīcaka and the wrestler *0248, *0250) | Ek rasoiya sabke saamne wahi kar deta hai jo Bhīma ne Jarāsaṃdha ke saath kiya tha. |
 | P2C05S49 | INT./EXT. THE QUEEN'S PALACE — EVENINGS: AMONG THE WOMEN | 1:00 | LOC_VIRATA_PALACE LOC_VIRATA_COURT | BHM_F DRP_E SDS_A X_MAID ARJ_G VRT_A NAK_F SAH_F X_MATSYA_COURT CR_TIGER CR_LION CR_ELEPHANT_WAR CR_HORSE_WAR CR_COW | 4.12.27–32 (tigers, lions, elephants 4.12.27; in the inner palace, among the women, maddened lions 4.12.28; Arjuna's song and dance 4.12.29; Nakula's horses 4.12.30; Sahadeva's bulls 4.12.31; "hidden, doing the king's work" 4.12.32; the fan and the queen's look come from 4.18.2–5, told in B29. NOT CE: Draupadī's sigh *0262) | Sab sher ko dekh rahe hain. Rani nahi. |
 
-## P2C06 · कीचक और बृहन्नडा — भाग २, अध्याय ६ (≈124:00 – 196:40) — 72:40 · 1082 clips (252 auto alt-takes)
+## P2C06 · कीचक और बृहन्नडा — भाग २, अध्याय ६ (≈124:00 – 200:00) — 76:00 · 1130 clips (261 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -682,13 +682,18 @@
 | P2C06S91 | INT. VIRĀṬA'S HALL — MORNING: THIS IS HE | 0:14 | LOC_VIRATA_COURT | UTR_A ARJ_P VRT_A | 4.66.11–14 (Virāṭa's son tells what Arjuna did 4.66.11; "this is he: among the enemy like a lion among deer" 4.66.12; the great elephant 4.66.13; "by him the cows were won… by his conch my ears were made deaf" 4.66.14). NOT CE: everybody's looks (*1136); the river of blood, "this son of a god stopped me" (*1141–*1142) | "कहाँ हैं वे देवपुत्र?" Yahan. |
 | P2C06S92 | INT. VIRĀṬA'S HALL — MORNING: WHATEVER WE SAID | 0:22 | LOC_VIRATA_COURT | VRT_A YUD_G BHM_Y ARJ_P NAK_W SAH_W UTR_A X_MATSYA_COURT | 4.66.15–27 (guilty towards Yudhiṣṭhira 4.66.15; "it is time to win him over" 4.66.16; "Bhīmasena set me free" 4.66.18–19; "whatever was said by us, not knowing" 4.66.20; the whole kingdom, with rod, treasury and city 4.66.21; "what fortune!" 4.66.22; he smells their heads, embraces them again and again, and cannot look enough 4.66.23–25; "let the Pārthas take it all" 4.66.26; "let Savyasācin take Uttarā" 4.66.27). NOT CE: he throws himself on the ground; "I will go to the forest" (*1144) | Woh shabdon ki maafi maangte hain. Paase ka naam koi nahi leta. |
 | P2C06S93 | INT. VIRĀṬA'S HALL — MORNING: A DAUGHTER-IN-LAW | 0:14 | LOC_VIRATA_COURT | YUD_G ARJ_P VRT_A X_MAID | 4.66.28–29 (Dharmarāja looks at Arjuna; looked at by his brother, Arjuna speaks 4.66.28; "I accept your daughter as a daughter-in-law… a fitting bond" 4.66.29). NOT CE: "we do not take your kingdom, we will take Duryodhana's" (*1145) | Haan. Par jaise raja ne socha tha, waise nahi. |
-| P2C06S94 | INT. VIRĀṬA'S HALL — MORNING: UTTARĀ (OLD DESIGN, B42 WILL REPLACE IT) | 0:40 | LOC_VIRATA_COURT | ARJ_P VRT_A | 4.67.1–9 ("why do you not want her as your wife?" 4.67.1; "she trusted me as a father" 4.67.2–4; "as a daughter-in-law" 4.67.5–7; Abhimanyu 4.67.8–9) | Pehchaan — aur ek beti jo bahu banegi. |
+| P2C06S94 | INT. VIRĀṬA'S HALL — MORNING: AS A FATHER | 1:22 | LOC_VIRATA_COURT | VRT_A ARJ_P YUD_G BHM_Y NAK_W SAH_W DRP_F UTR_A X_MATSYA_COURT X_MAID | 4.67.1–12 ("why do you not want her as your wife?" 4.67.1; "in private and in public she trusted me as a father" 4.67.2; "she always thinks of me as of a teacher" 4.67.3; "a great suspicion would not be out of place" 4.67.4; a daughter-in-law and a daughter 4.67.5–6; "I am afraid of a false charge" 4.67.7; Abhimanyu 4.67.8–9; "all my wishes are fulfilled" 4.67.10–11; Yudhiṣṭhira consents 4.67.12). NOT CE: Duryodhana's messenger (App. 60). CARE: she is a pupil and a child in every frame; nobody smiles at the wrong place | Saal bhar jis bharose par ghungroo baje, uska naam yahan liya jaata hai. |
+| P2C06S95 | EXT. UPAPLAVYA — DAWN: THE THIRTEENTH YEAR IS OVER | 0:18 | LOC_UPAPLAVYA | YUD_G BHM_G ARJ_I NAK_G SAH_G X_SOLDIER_MATSYA | 4.67.13–14 (Kaunteya and Virāṭa send word to all friends and to Vāsudeva 4.67.13; "when the thirteenth year had passed" the five come together in Virāṭa's Upaplavya 4.67.14) | Ek saal mein pehli baar koi poochhta hai "kaun?", aur jawab chhupaana nahi padta. |
+| P2C06S96 | EXT. UPAPLAVYA — DAY: TEN THOUSAND ELEPHANTS | 0:52 | LOC_UPAPLAVYA | X_KING DRU_C SKH_B DHD_C UPP_PRA UPP_SUT UPP_SKR UPP_STN UPP_SSN DRP_F VRT_A KRS_H BAL_B SYK_A KTV_A ABH_C SUB_E ARJ_I IDS_A BHM_G X_YADAVA X_SOLDIER_PANDAVA X_SOLDIER_VRISHNI CR_ELEPHANT_WAR | 4.67.15–24 (from Ānarta Janārdana, the Dāśārhas, Abhimanyu 4.67.15; Kāśi and Śaibya with two akṣauhiṇīs 4.67.16; Yajñasena, Draupadī's sons, Śikhaṇḍin 4.67.17; Dhṛṣṭadyumna; heroes who give their bodies 4.67.18; Virāṭa is glad 4.67.19; Vāsudeva with a forest garland, Halāyudha, Kṛtavarman, Sātyaki 4.67.20; Abhimanyu with his mother 4.67.21; Indrasena and the chariots after a full year 4.67.22; ten thousand elephants 4.67.23; Vṛṣṇis, Andhakas, Bhojas 4.67.24). NOT CE: weeping at Kṛṣṇa's feet (App. 61); Pradyumna and Ulmuka (*1155) | Rasoi ki deewar par jo bartan the, ab woh sachmuch chal kar aaye hain. |
+| P2C06S97 | INT./EXT. UPAPLAVYA — THE WEDDING DAY: LIKE INDRA'S DAUGHTER | 0:32 | LOC_UPAPLAVYA | KRS_H YUD_G X_MUSICIAN SDS_A DRP_F UTA_C X_MAID | 4.67.25–31 (Kṛṣṇa's gifts; the wedding begins by the rule 4.67.25; conches, kettledrums, cow-horns, āḍambaras 4.67.26; singers, tellers of tales, actors, sūtas, māgadhas 4.67.28; the women with Sudeṣṇā at their head 4.67.29; Kṛṣṇā surpasses them all 4.67.30; Uttarā like great Indra's daughter 4.67.31). NOT CE: old women with lucky things (*1159). CARE: 4.67.25 (women among the gifts) and 4.67.27 (animals, wine) are not shown | Kal tak jo rani ke baal banaati thi, aaj rani ke bagal mein chalti hai. |
+| P2C06S98 | EXT. UPAPLAVYA — EVENING: THE WEDDING OF SAUBHADRA | 0:30 | LOC_UPAPLAVYA | ARJ_I YUD_G UTA_C ABH_C KRS_H VRT_A SUB_E DRP_F X_BRAHMIN CR_ELEPHANT_WAR | 4.67.32–37 (Dhanaṃjaya accepts her for his son 4.67.32; Yudhiṣṭhira, bearing the form of Indra, accepts her as a daughter-in-law 4.67.33; with Janārdana at the head Pārtha has the wedding performed 4.67.34; seven thousand horses, two hundred elephants 4.67.35; Yudhiṣṭhira gives to the brāhmaṇas all that Acyuta brought 4.67.36–37). NOT CE: water into Pārtha's hand (*1161); fire, circling, taking her hand (*1160, *1163, *1165). CARE: two children; no touch, no glance | Sab is pal ko ashirvaad dete hain. Ek aadmi jaanta hai. |
+| P2C06S99 | EXT. UPAPLAVYA — NIGHT: LIKE A GREAT FESTIVAL | 0:26 | LOC_UPAPLAVYA LOC_SARPASATTRA | X_YADAVA X_MUSICIAN JAN_A X_SOLDIER_PANDAVA | 4.67.38 ("like a great festival, full of glad and well-fed people, the city of the Matsya king shone, bull of the Bharatas"). The listener: 1.90.90–93 (Abhimanyu and Uttarā; Parikṣit; Janamejaya). NOT CE: "your father's father" (*1164); four dawns later (*1178; it is CE in 5.1.1) | Ek shabd, "bharataśreṣṭha", aur pata chalta hai ki yeh kahaani kise sunaayi ja rahi thi. |
 
-## P2C07 · शांतिदूत — भाग २, अध्याय ७ (≈196:40 – 227:25) — 30:45 · 304 clips (181 auto alt-takes)
+## P2C07 · शांतिदूत — भाग २, अध्याय ७ (≈200:00 – 229:05) — 29:05 · 291 clips (171 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
-| P2C07S01 | EXT. UPAPLAVYA — THE WEDDING | 2:00 | LOC_UPAPLAVYA | ABH_C UTA_A ARJ_I YUD_G KRS_B BAL_B VRT_A SDS_A DRP_F DRU_C X_YADAVA X_MUSICIAN | 4.67.14–38 (thirteenth year over 4.67.14; the allies arrive 4.67.15–24; Kṛṣṇa's gifts 4.67.25; conches and drums 4.67.26; Kṛṣṇā outshines all 4.67.30; Uttarā "like Indra's daughter" 4.67.31; Arjuna accepts her for Saubhadra 4.67.32–34; Virāṭa's dowry 4.67.35) | Ek ladka aur ek ladki — dono solah ke. Darshak inhe pyaar karne lagein; Part III mein inhe kya dekhna hai, yeh hum jaante hain. |
+| P2C07S01 | INT. VIRĀṬA'S HALL — MORNING: FOUR DAWNS LATER | 0:20 | LOC_VIRATA_COURT | YUD_G BHM_G ARJ_I NAK_G SAH_G KRS_B BAL_B SYK_A DRU_C VRT_A | 5.1.1–2 (having performed Abhimanyu's wedding, glad with their own people, the Kuru heroes rest for four dawns and go to Virāṭa's hall 5.1.1; the hall, rich in jewels, with seats set out, garlands and good scents 5.1.2) | Film 2 yahan se shuru hoti hai: wahi hall, wahi aasan, naye log. |
 | P2C07S02 | INT. VIRĀṬA'S HALL — THE COUNCIL | 2:00 | LOC_VIRATA_COURT | KRS_B BAL_B SYK_A YUD_G VRT_A DRU_C ARJ_I BHM_G | 5.1–5.3 (Kṛṣṇa 5.1.10–14; Balarāma 5.2.9–12; Sātyaki 5.3.1–4) | Kṛṣṇa ke bade bhai kehte hain — dosh Yudhiṣṭhira ka tha, Śakuni ka nahi. Aur sabha mein ek yoddha uchhal padta hai. |
 | P2C07S03 | INT. DVĀRAKĀ — KṚṢṆA'S CHAMBER — DAWN — THE CHOICE | 3:00 | LOC_DVARAKA_CHAMBER | KRS_B DUR_D ARJ_I BAL_B KTV_A | 5.7 (at the head / at the feet 5.7.5–7; Arjuna seen first 5.7.8; Duryodhana's claim 5.7.9–12; the offer 5.7.13–18; Arjuna chooses 5.7.19; Duryodhana delighted 5.7.20; Balarāma stands aside 5.7.21–28; Kṛtavarman's akṣauhiṇī 5.7.29; "why me?" 5.7.31–35) | Ek sota hua devta. Sirhane ek raja, paitane ek dhanurdhar. Aankh khulte hi jo pehle dikhe… |
 | P2C07S04 | EXT. THE ROAD TO UPAPLAVYA — ŚALYA TRAPPED | 2:00 | LOC_SHALYA_ROAD LOC_UPAPLAVYA | SHL_B DUR_D YUD_G X_SERVANT | 5.8 (jewelled halls on the road 5.8.6–9; "who made these?" 5.8.10; Duryodhana steps out 5.8.11; the boon 5.8.12–13; Yudhiṣṭhira's request 5.8.25–27; Śalya's promise 5.8.29–31) | Mama Pāṇḍavon ki or ja rahe the — ek daawat ne unhe Kauravon ka bana diya. Par woh Karṇa ke liye ek zeher ki sui chhupa lete hain. |
@@ -703,7 +708,7 @@
 | P2C07S13 | INT. THE GREAT HALL — THE PLOT AND THE FORM | 3:00 | LOC_HASTINAPURA_COURT | KRS_B DUR_D KRN_D SHK_B DUH_B SYK_A KTV_A DHR_C BHS_C DRO_C VID_B SNJ_A X_KING X_RISHI | 5.128–5.129 (the four conspire 5.128.1–8; Sātyaki reads the signs 5.128.9–12; Kṛṣṇa to Dhṛtarāṣṭra 5.128.24–29; "you think me alone" 5.129.1–3; the laugh and the form 5.129.4–11; the kings shut their eyes 5.129.12; divine sight 5.129.13; drums, flowers, earth and ocean 5.129.14–15; withdrawn 5.129.16; out with Sātyaki and Kṛtavarman 5.129.17) | Unhone socha Kṛṣṇa akele hain. |
 | P2C07S14 | EXT. VIDURA'S HOUSE / CITY GATE — "THE TIME HAS COME" | 1:15 | LOC_VIDURA_HOUSE LOC_HASTINAPURA_ROAD | KUN_D KRS_B KRN_D SYK_A BHS_C | 5.135 (the message again 5.135.9; "protect my sons" 5.135.22; Kṛṣṇa circles her, leaves "with a lion's gait" 5.135.23; dismisses the elders, takes Karṇa onto his chariot 5.135.24) | (chapter end) Kṛṣṇa Karṇa ko apne rath par bitha lete hain — akele. |
 
-## P2C08 · कर्ण — भाग २, अध्याय ८ (≈227:25 – 251:40) — 24:15 · 242 clips (143 auto alt-takes)
+## P2C08 · कर्ण — भाग २, अध्याय ८ (≈229:05 – 253:20) — 24:15 · 242 clips (143 auto alt-takes)
 
 | Scene | Heading | Dur | LOC | Cast | CE | Hook |
 |---|---|---|---|---|---|---|
@@ -888,11 +893,11 @@
 | Item | Count | Minutes |
 |---|---|---|
 | ELM | 4 | 3:25 |
-| FLOW | 306 | 474:39 |
+| FLOW | 310 | 476:59 |
 | SIL | 9 | 0:00 |
 | THEME-FLOW | 17 | 46:00 |
 | TRAILER-FLOW | 7 | 2:45 |
 | TRAILER-SIL | 4 | 0:00 |
-| ElevenLabs SFX defined (of which seamless loops) | 184 (51) | — |
+| ElevenLabs SFX defined (of which seamless loops) | 185 (51) | — |
 | Voices defined (VOX) | 164 | — |
-| Dialogue + narration lines | 2468 | 291,558 characters for TTS/STS |
+| Dialogue + narration lines | 2483 | 293,116 characters for TTS/STS |

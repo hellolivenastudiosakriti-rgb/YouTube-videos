@@ -97,7 +97,7 @@
 
 **The bookend:**
 - **Opening:** a corpse-bundle tied in a tree by a cremation ground (4.5.27–28). We do not know who the five armed men are.
-- **Ending:** the same five, "like beings in the womb" for a year (4.66.10), are born again in their own names. The last image is Kṛṣṇā outshining every woman at the wedding (4.67.29–31).
+- **Ending:** the same five, "like beings in the womb" for a year (4.66.10), are born again in their own names. Kṛṣṇā outshines every woman at the wedding (4.67.29–31); the last image is the army round the shining town.
 - **The first big image** is a hidden bow. **The last** is a gathering army (4.67.13–24), which is where Part 2 begins.
 
 **Karṇa's thread (1B half):**
@@ -1023,6 +1023,13 @@ How to read a note:
 - **HOOK@199 · The wedding:** conches and drums (4.67.26). The Matsya ladies come, led by Sudeṣṇā, but Kṛṣṇā outshines them all (4.67.29–31). Dhanaṃjaya accepts Uttarā for his son Saubhadra (4.67.32).
 - **END@200:** the Matsya city shines like a great festival (4.67.38). The last image: the gathered army.
 - **Not CE:** Duryodhana's messenger, "Pārtha was seen — go back to the forest" (App. 60); Virāṭa pouring water into Pārtha's hand (*1161).
+- **Notes from the screenplay (24 Dec):**
+  - Six scenes, 4:00, 18 lines, 95 pādas checked. Speech 70%.
+  - "Ten thousand elephants" for the third time: pots (4.17.15, B29), shadows (4.65.11, B41), the elephants themselves (4.67.23).
+  - The last word of the parvan, *bharatarṣabha*, is said to Janamejaya, the grandson of Abhimanyu and Uttarā (1.90.90–93): one shot of his face.
+  - Two children: no touch, no glance. Kṛṣṇa's eyes know (11.20.26: "six months").
+  - Production: `P2C06` S94–S99. The old wedding scene has left `P2C07`; its S01 is now "four dawns later" (5.1.1), 0:20. **`P2C01`–`P2C06` = 200:00 = Film 1B.** Part 2 is 253:20.
+- **Screenplay:** `../03_Screenplays/1B/B42_Uttara_Ka_Vivah.md` (v1, 24 Dec). **Film 1B is written.**
 
 ## 5. Character introduction plan
 

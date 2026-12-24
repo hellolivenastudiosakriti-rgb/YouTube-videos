@@ -124,7 +124,7 @@ CE verses in the last column are the later places that speak of the moment.
 | P2C06S19-04 | a great tree leaves the ground | BHM_W | 4.32.16–18 (B32, `P2C06S29-04`: another tree, and it stays standing; the shot itself is not cut in) |
 | P2C06S19-07 | a line of torches goes out from one end | BHM_W | 4.24.20 (told in B31, `P2C06S22-07`; the shot itself is not cut in) |
 | P2C06S21-04 | "Bṛhannaḍā too has a very great grief" | ARJ_G | 4.34.10–19: used in B33, `P2C06S33-06` |
-| P2C05S39-05 | royal chariots run out into gold dust, empty | IDS_A | 4.24.15: used in B31, `P2C06S22-05` |
+| P2C05S39-05 | royal chariots run out into gold dust, empty | IDS_A | 4.24.15: used in B31, `P2C06S22-05`; 4.67.22 (B42, `P2C06S96-05`: they come back, full) |
 | P2C06S24-04 | rain on a plain of ripe grain | X_CITIZEN | 4.29.8: used in B31, `P2C06S25-05` |
 | P2C06S24-06 | a herd without end; a tall cowherd in red | SAH_F, X_GOPA | 4.29.10: used in B31, `P2C06S25-05` |
 | P2C06S23-01 | a copper bowl sinks | DUR_D | 4.47.1–5: its rhythm only, in B35, `P2C06S52-01` |
@@ -163,6 +163,11 @@ CE verses in the last column are the later places that speak of the moment.
 | P2C06S85-04 | "tomorrow or the day after, I think, he will appear" | UTR_C, ARJ_G, YUD_F | 4.65.1 (B41, `P2C06S87-01`: "then, on the third day") |
 | P2C06S87-03 | five white flames on five seats, frontal | YUD_G, BHM_Y, ARJ_P, NAK_W, SAH_W | 5.1.1–9 (Film 2 opens in the same hall, four dawns after the wedding: the same seats, other men on them) |
 | P2C06S91-02 | a boy knocks on his ear and laughs beside Arjuna | UTR_A, ARJ_P, VRT_A | 6.45.35–43 (he dies on the first day of the war) |
+| P2C06S96-02 | a hand goes up from the height of a small child to a young man's chin | DRP_F, UPP_PRA, UPP_SUT, UPP_SKR, UPP_STN, UPP_SSN | 10.8 and 10.11 (the night raid; she hears of it). Same five, same order |
+| P2C06S96-04 | a father smells his son's hair and does not let go | ARJ_I, ABH_C | 7.50 (he comes back to the camp, and the boy does not run to meet him) |
+| P2C06S98-02 | two children under flowers, side by side, looking at elephants | ABH_C, UTA_C | **11.20.4–26** (Uttarā on the field: "six months; in the seventh you died"). LOCKED |
+| P2C06S98-03 | Kṛṣṇa's smile stays on his lips and leaves his eyes | KRS_H | 7.54 (he comforts Subhadrā); 11.20.9 ("his eyes were like yours") |
+| P2C06S99-04 | one small warm light, and campfires to the horizon | X_SOLDIER_PANDAVA | the eve of the war (Film 2); 9.28 onward (the empty camp). Same height, same lens |
 | P2C05S47-10 | five men look at an empty corner | YUD_F, BHM_F, ARJ_G, SAH_F, NAK_F | 4.18–4.19: not used in the film (B29); free for the long version |
 | P1C06S43-01…08 | Śiśupāla and the discus | SHP_A, KRS_A | 3.15.3; 5.22.25–28; 5.128.47 |
 | P1C06S45-02…08 | the crystal floor; the pool; the laughter | DUR_C, DUR_F, BHM_D | P1C06S47, S49 (used, warped); P1C06S46 |
@@ -184,6 +189,9 @@ CE verses in the last column are the later places that speak of the moment.
 | P2C01S02 | nobody's: the bow falls slack | P1C06S03-07 | the same low angle, turned upside down |
 | P2C05S23-01 | nobody's: the banyan, thirst, sārasas (1.138.9–14 and 3.295.15–3.296.11) | P1C05S01-01 | the same locked frame and lens; another tree; YUD_Z, BHM_Z, ARJ_Z, NAK_Z, SAH_Z and no mother |
 | P2C06S88-05 | nobody's; Bhīma and Draupadī alone could know it | P2C06S09-07 | the same procession of shadows, the same height and pace: then pots by firelight on a kitchen wall, now the king's elephants by sunlight on the wall behind the thrones (4.17.15; 4.65.11) |
+| P2C06S96-06 | Bhīma's and Draupadī's | P2C06S88-05 | the third time: shadows on a wall, the same height and pace; and then the only time that we see the elephants themselves (4.67.23, the words of 4.17.15) |
+| P2C06S97-03 | Draupadī's and Sudeṣṇā's | P2C05S49-11 | the same mirror, the same two faces, the same angle; other clothes (4.8.20–26; 4.67.30) |
+| P2C06S99-02 | the listener | P1C01S01-04 | the same fire, the same seat, the same lens; no words |
 
 ## 4. Stories the CE tells twice
 

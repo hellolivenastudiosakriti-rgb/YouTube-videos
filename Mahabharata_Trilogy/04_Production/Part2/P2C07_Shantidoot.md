@@ -1,30 +1,26 @@
-# P2C07 · शांतिदूत — भाग २, अध्याय ७ (≈196:40 – 227:25)
-**Logline:** Ek shaadi, ek chunaav, ek daawat ka jaal — phir paanch gaon ki maang aur "sui ki nok bhar bhi nahi". Draupadī apne khule kesh Kṛṣṇa ke haath mein rakh deti hai; Kṛṣṇa shaanti lekar Hastinapura jaate hain — aur jab unhe baandhne ki saazish hoti hai, sabha unka asli roop dekhti hai.
+# P2C07 · शांतिदूत — भाग २, अध्याय ७ (≈200:00 – 229:05)
+**Logline:** (Film 2 yahan se; Uttarā aur Abhimanyu ki shaadi ab `P2C06S95`–`S99` mein, Film 1B ke ant par.) Shaadi ke chaar din baad: ek chunaav, ek daawat ka jaal — phir paanch gaon ki maang aur "sui ki nok bhar bhi nahi". Draupadī apne khule kesh Kṛṣṇa ke haath mein rakh deti hai; Kṛṣṇa shaanti lekar Hastinapura jaate hain — aur jab unhe baandhne ki saazish hoti hai, sabha unka asli roop dekhti hai.
 **Chapter hook (end):** Kuntī ka sandesh — "jiske liye kshatrani putra janti hai, woh samay aa gaya." Aur Kṛṣṇa Karṇa ko apne rath par bitha lete hain.
 > **CE note:** Viśvarūpa ke samay Dhṛtarāṣṭra ko drishti milna aur phir andha hone ki maang — **CE mein nahi** (5.*495). CE mein divya drishti sirf Droṇa, Bhīṣma, Vidura, Sañjaya aur ṛṣiyon ko milti hai (5.129.13).
 
 ---
 
-## P2C07S01 · EXT. UPAPLAVYA — THE WEDDING · ⏱ 2:00
-- **LOC:** LOC_UPAPLAVYA (festive day)
-- **CAST:** ABH_C, UTA_A, ARJ_I, YUD_G, KRS_B, BAL_B, VRT_A, SDS_A, DRP_F, DRU_C, X_YADAVA, X_MUSICIAN
-- **CE:** 4.67.14–38 (thirteenth year over 4.67.14; the allies arrive 4.67.15–24; Kṛṣṇa's gifts 4.67.25; conches and drums 4.67.26; Kṛṣṇā outshines all 4.67.30; Uttarā "like Indra's daughter" 4.67.31; Arjuna accepts her for Saubhadra 4.67.32–34; Virāṭa's dowry 4.67.35)
-- **HOOK:** Ek ladka aur ek ladki — dono solah ke. Darshak inhe pyaar karne lagein; Part III mein inhe kya dekhna hai, yeh hum jaante hain.
+## P2C07S01 · INT. VIRĀṬA'S HALL — MORNING: FOUR DAWNS LATER · ⏱ 0:20
+- **LOC:** LOC_VIRATA_COURT (early light; the hall is dressed for guests)
+- **CAST:** YUD_G, BHM_G, ARJ_I, NAK_G, SAH_G, KRS_B, BAL_B, SYK_A, DRU_C, VRT_A
+- **CE:** 5.1.1–2 (having performed Abhimanyu's wedding, glad with their own people, the Kuru heroes rest for four dawns and go to Virāṭa's hall 5.1.1; the hall, rich in jewels, with seats set out, garlands and good scents 5.1.2)
+- **HOOK:** Film 2 yahan se shuru hoti hai: wahi hall, wahi aasan, naye log.
 - **MUSIC:** MUS_P2C07_A
-- **AMB:** SFX_AMB_PALACE_DAY
+- **AMB:** SFX_AMB_COURT
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | T2V | X_YADAVA | wide — the Vṛṣṇi host rolls into Upaplavya: elephants, horses, chariots without end | — | — | SFX_ELEPHANT_TRUMPET, SFX_HORSE_NEIGH |
-| 02 | 8 | ING | KRS_B, BAL_B, ABH_C | MS — Kṛṣṇa garlanded, Balarāma with his plough; between them a boy of sixteen | — | L01 | — |
-| 03 | 8 | F2V | VRT_A, SDS_A, UTA_A | MS — Sudeṣṇā leads the Matsya women; Uttarā, adorned like Indra's daughter | — | — | conches, drums |
-| 04 | 8 | F2V | DRP_F | MCU — Kṛṣṇā outshines them all; a rare smile | — | — | — |
-| 05 | 8×2 | F2V | ARJ_I, YUD_G, UTA_A, ABH_C | MS — Arjuna accepts the bride for his son; Yudhiṣṭhira receives her as daughter-in-law | — | L02 | MUS shehnai |
-| 06 | 8 | F2V | ABH_C, UTA_A | CU two-shot — hold a beat: a glance, a hidden smile | — | — | — |
+| 01 | 4 | T2V | — | a wedding garland on a door, four times in one frame: fresh, tired, brown, dry [DESIGN] | (5.1.1) | — | the wedding song, far away, its last bar |
+| 02 | 5×2 | ING | YUD_G, BHM_G, ARJ_I, NAK_G, SAH_G, KRS_B, BAL_B, SYK_A, DRU_C, VRT_A | the east door, the same sun, the same long floor; second half: this time a whole crowd of kings walks up it | (5.1.1) | L01 | many feet on stone |
+| 03 | 6 | ING | YUD_G, KRS_B, VRT_A, DRU_C | jewelled seats, garlands; everybody sits down, and nobody speaks first | (5.1.2) | — | silence |
 
 **DIALOGUE**
-- L01 · VAI_A (V.O.) · VOX_00 · तेरहवाँ वर्ष पूरा हुआ। उपप्लव्य में पांडव इकट्ठे हुए — और धनंजय आनर्त से जनार्दन को, दाशार्हों को और अभिमन्यु को ले आया। {CE 4.67.14–15}
-- L02 · VAI_A (V.O.) · VOX_00 · शंख बजे, भेरियाँ गूँजीं। जनार्दन को आगे रखकर पार्थ ने सौभद्र का विवाह कराया — विराट की पुत्री उत्तरा से। {CE 4.67.26, 4.67.32–34}
+- L01 · VAI_A (V.O.) · VOX_00 · [a new book is opened] अभिमन्यु का विवाह करके, अपने पक्ष के साथ प्रसन्न वे कुरुवीर चार प्रभात विश्राम करके विराट की सभा में गए। {CE 5.1.1}
 
 ---
 
