@@ -221,6 +221,56 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | MDS_A | CH_MUDGALA_PUTRA | Their son; the verse says only "with son and wife" (3.246.5, 20) | ~19 | tall, all elbows, an open face that hides nothing [DESIGN]. He is a grown man who keeps the vow by his own will | S29 |
 | DVS_B | CH_DURVASAS | Durvāsas "whose garment is the quarters", "like a madman" (3.246.11–29) | ageless | the face and eyes of DVS_A with no hair and no beard (*vikacaḥ*, 3.246.12), ash, dust, a few hanging rags of no order (*aniyataṁ veṣam*); always framed by tall grass, shadow or the shoulders; never uncovered in the frame. The audience may know him only by the eyes [DESIGN] | S29 |
 | DVD_C | CH_DEVADUTA | The messenger of the gods who brings the vimāna (3.246.30–3.247.36) | ageless | the face of DVD_A (18.2.14) in white and pale gold, with a fresh garland; well-mannered, a little proud of the place he comes from. The CE does not say that the two messengers are one [DESIGN] | S29 |
+| RGV_A | CH_RAMA_DASHARATHI | Rāma, Daśaratha's eldest, prince of Ayodhyā (3.261.6–16) | ~25 | red at the corners of the eyes, long arms, broad chest, dark curling hair, the walk of an elephant (3.261.9–10); white silk, one string of pearls [DESIGN]. Not Rāma Jāmadagnya (Paraśurāma, S21) and not Rāma of the Vṛṣṇis (CH_BALARAMA) | S30 |
+| RGV_B | CH_RAMA_DASHARATHI | Rāma in the forest and in the war (3.261.37–3.275.60) | ~26 to ~39 | the same man in bark, "the ascetics' ornament" (3.261.37), hair tied up, a fine bow, a sword, guards of lizard-skin (3.262.19; 3.267.17); leaner in every part [DESIGN] | S30 |
+| RGV_C | CH_RAMA_DASHARATHI | Rāma the king (3.275.65–69) | ~40 | crown and white silk; the forest stays in his feet, which are never quite clean [DESIGN] | S30 |
+| STA_A | CH_SITA | Sītā of Videha, whom Tvaṣṭṛ made (3.258.9; 3.261.28; 3.262) | ~20 to ~32 | dark gold skin, very direct eyes, a quick laugh; deep yellow outer cloth (3.263.9), ornaments that go one by one (3.263.7) [DESIGN for the rest]. | S30 |
+| STA_B | CH_SITA | Sītā in the aśoka grove and on the field (3.264.41–3.275.38) | ~32 | thin, an ascetic's dress (3.264.42), one long braid like a black snake (3.265.25), later matted, dust on her limbs (3.266.58), at the end dark clothes (3.275.9); one jewel until Hanumān comes (3.265.1; 3.266.66). Always fully covered [DESIGN] | S30 |
+| STA_C | CH_SITA | Sītā on the way home and as queen (3.275.50–69) | ~33 | yellow again, no crown on the road; she looks at everything twice [DESIGN] | S30 |
+| LMN_A | CH_LAKSHMANA | Lakṣmaṇa the prince (3.261.28) | ~23 | fairer than his brother, "with good marks" (3.272.9), a bow always strung [DESIGN] | S30 |
+| LMN_B | CH_LAKSHMANA | Lakṣmaṇa in the forest and the war (3.261.37–3.275.62) | ~24 to ~37 | bark, matted hair, a frown that goes when Rāma speaks; from 3.263.29 to 3.275.1 he does not laugh [DESIGN] | S30 |
+| BHA_A | CH_BHARATA_KAIKEYA | Bharata, Kaikeyī's son, called home (3.261.30–38) | ~23 | road dust on princely white, an open face that closes in one scene [DESIGN]. Not CH_BHARATA, Duḥṣanta's son | S30 |
+| BHA_B | CH_BHARATA_KAIKEYA | Bharata at Nandigrāma: dust on his limbs, bark cloth, the sandals before him (3.275.61) | ~37 | thin as his brother; his palms are smooth from polishing wood [DESIGN] | S30 |
+| STN_A | CH_SHATRUGHNA | Śatrughna, Lakṣmaṇa's brother (3.258.7–8; 3.261.35; 3.275.62–63) | ~23 | Lakṣmaṇa's face, rounder; always half a step behind Bharata [DESIGN] | S30 |
+| DSG_A | CH_DASHARATHA | King Daśaratha, Aja's son, always at his Veda (3.258.6–8; 3.261.1–29) | ~65 | silver hair, ink on his thumb, a warm loud voice that stops in S30.19 and is not heard again until S30.109 [DESIGN] | S30 |
+| DSG_B | CH_DASHARATHA | Daśaratha after death, "of heavenly, shining form", on a vimāna yoked with swans (3.275.19, 35–37) | ageless | the same face without its tiredness, light coming through the edge of him [DESIGN] | S30 |
+| KLY_A | CH_KAUSALYA_AYODHYA | Kausalyā, Rāma's mother (3.258.8; 3.261.13, 35) | ~48 | white and dull gold, grey at the parting, quiet hands [DESIGN]. Not the Kausalyā of the Kuru house | S30 |
+| KYI_A | CH_KAIKEYI | Kaikeyī, Bharata's mother (3.258.8; 3.261.16–35) | ~42 | the most beautiful of the three, "waist slender as an altar" (3.261.19), red silk; she loves Rāma until one evening [DESIGN] | S30 |
+| SMR_A | CH_SUMITRA | Sumitrā, mother of Lakṣmaṇa and Śatrughna (3.258.8; 3.261.35) | ~44 | leaf green, says nothing, notices everything [DESIGN] | S30 |
+| MTH_A | CH_MANTHARA | Mantharā the hunchback (3.260.10–15; 3.261.16–18) | ~55 | bent, quick, a bunch of keys at her waist, eyes that were once a dancer's [DESIGN]; never a figure of fun | S30 |
+| DDB_A | CH_MANTHARA | Dundubhī the gandharvī, before she becomes Mantharā (3.260.9–10) | ageless | the best dancer in Brahmā's hall, ankle-bells, peacock blue [DESIGN] | S30 |
+| VIS_A | CH_VISHRAVAS | Viśravas, "half" of Pulastya, born from his anger (3.258.14; 3.259.1–6) | ~45 | PLS_A's face made young, with the anger left in it [DESIGN] | S30 |
+| KUB_B | CH_KUBERA | Kubera Vaiśravaṇa as a boy, as lord of Laṅkā and after (3.258.12–3.259.37; 3.275.18, 68) | ageless | KUB_A's gold skin before the heavy necklace; one eyelid that drops when he is hurt [DESIGN]; carried by men (3.259.3) | S30 |
+| PUS_A | CH_PUSHPOTKATA | Puṣpotkaṭā, mother of Rāvaṇa and Kumbhakarṇa (3.259.5–7) | ~30 | the tallest of the three, copper silk, a dancer's neck [DESIGN] | S30 |
+| RAK_A | CH_RAKA | Rākā, mother of Khara and Śūrpaṇakhā (3.259.5–8) | ~28 | moon-pale (her name is the full moon), a singer [DESIGN] | S30 |
+| MLI_A | CH_MALINI_RAKSHASI | Mālinī, mother of Vibhīṣaṇa (3.259.5–8) | ~26 | the quiet one, flowers in her hair [DESIGN] | S30 |
+| RVA_A | CH_RAVANA | Daśagrīva the boy and the ascetic on one foot (3.259.7–27) | ~10 to ~25 | the big brother who carries the others on his back; ten heads as ten turns of one face, never all in the same focus [DESIGN] | S30 |
+| RVA_B | CH_RAVANA | Rāvaṇa, king of Laṅkā (3.259.32–3.274.31) | looks ~45 | "like spring in a body", heavenly clothes, polished jewelled ear-rings, garlands, a crown (3.265.4–5); from behind, ash and smoke [DESIGN]; ten crowned faces: the middle one speaks [DESIGN] | S30 |
+| RVA_C | CH_RAVANA | Rāvaṇa as an ascetic, shaven, water-pot, triple staff (3.262.16, 30–32) | ~50 | one head, clean ochre cloth, a kind face; the grass scorches under the staff [DESIGN] | S30 |
+| KUM_A | CH_KUMBHAKARNA | Kumbhakarṇa (3.259.7–28; 3.270.20–3.271.18) | — | a hill that breathes: slate skin, moss in the folds, sleepy, good-natured eyes; he laughs when he is struck (3.271.4) [DESIGN]; he has no spoken line in the CE | S30 |
+| VBI_A | CH_VIBHISHANA | Vibhīṣaṇa, handsomest of them all (3.259.9), who chose dharma and was given immortality (3.259.30–31) | ~20, later ~40 | Rāvaṇa's features without the hunger, plain white, a turban only as king (3.264.66) [DESIGN]. He is still alive in the days of the Pāṇḍavas (2.28.50–52) | S30 |
+| KHA_A | CH_KHARA | Khara the archer, Śūrpaṇakhā's twin (3.259.8, 12, 19; 3.261.41–43) | ~20, later ~40 | red eyes, a great bow; he laughs only with his sister [DESIGN] | S30 |
+| SPN_A | CH_SHURPANAKHA | Śūrpaṇakhā the girl (3.259.8, 12, 19) | ~10 to ~20 | long nails, river-weed ribbons, a stifled giggle [DESIGN] | S30 |
+| SPN_B | CH_SHURPANAKHA | Śūrpaṇakhā after the wound (3.261.44–51) | ~40 | a dark cloth over the face, always; one eye is seen, never the wound [DESIGN] | S30 |
+| MRI_A | CH_MARICHA | Mārīca, once Rāvaṇa's minister, now an ascetic out of fear of Rāma (3.261.55–3.262.22) | ~70 | an old rākṣasa in bark, a scar on the chest he covers with his hand [DESIGN], good manners | S30 |
+| HAN_C | CH_HANUMAN | Hanumān young, Sugrīva's counsellor (3.264.10–3.275.60) | — | HAN_A many years earlier: fur bright as lightning, red face, honey eyes wide open; "standing like Himavat" (3.264.10); the walk Rāma reads (3.266.31) [DESIGN for the rest] | S30 |
+| SUG_A | CH_SUGRIVA | Sugrīva (3.264.10–3.275.67) | — | red-gold fur, quick eyes, an old scar through one ear [DESIGN]; from 3.264.33 a garland of white creeper flowers | S30 |
+| VLI_A | CH_VALIN | Vālin of the golden garland (3.264.16–39) | — | Sugrīva's double, so like him that Rāma cannot shoot (3.264.33); the golden garland comes off before the fight [DESIGN] | S30 |
+| TAR_A | CH_TARA_VANARI | Tārā, moon-faced, who knows the speech of all creatures (3.264.16–25, 38–39; 3.275.57) | — | silver-white fur, a listening tilt of the head [DESIGN]. Not CH_TARA, Bṛhaspati's wife | S30 |
+| AGD_A | CH_ANGADA_VALIPUTRA | Aṅgada, Vālin's son (3.266.27; 3.268.7–22; 3.272.14–18; 3.275.57) | young | his father's gold, his mother's ears; he speaks Rāma's words in Rāma's own cadence (3.268.10–16) [DESIGN]. Not ANG_A | S30 |
+| JBV_A | CH_JAMBAVAN | Jāmbavān, king of bears (3.264.23; 3.267.8; 3.274.3) | old | black, a pale mark on the brow (3.267.8), slow [DESIGN] | S30 |
+| NIL_A | CH_NILA_VANARA | Nīla, who kills Pramāthin with a rock (3.267.19; 3.271.25) | — | blue-grey fur, broad [DESIGN]. Not King Nīla of Māhiṣmatī | S30 |
+| NAL_A | CH_NALA_VANARA | Nala, son of Tvaṣṭṛ, who builds the bridge (3.267.41–45) | young | small, easily overlooked, his father's spark-scarred hands [DESIGN]. Not King Nala (NLA_*) | S30 |
+| TRI_A | CH_TRIJATA | Trijaṭā, the rākṣasī who knows dharma (3.264.53–73; 3.265.30; 3.275.39) | ~50 | three thin plaits, a rough palm, downcast eyes [DESIGN] | S30 |
+| AVI_A | CH_AVINDHYA | Avindhya, an old and wise rākṣasa, minister of Laṅkā (3.264.55–57; 3.266.65; 3.273.28–32; 3.275.6–7, 39) | ~80 | bent, a stick, a steady voice and fingers that shake [DESIGN] | S30 |
+| INJ_A | CH_INDRAJIT | Indrajit, Rāvaṇa's son, who once bound Indra (3.272.2–3.273.24) | ~25 | Lakṣmaṇa's height and build exactly [DESIGN], bright ear-rings (3.273.23), a smile | S30 |
+| PRH_A | CH_PRAHASTA | Prahasta, with the mace (3.269.13–3.270.4) | ~50 | iron-grey, thick wrists [DESIGN] | S30 |
+| DMR_A | CH_DHUMRAKSHA | Dhūmrākṣa, "smoke-eyed" (3.270.5–14) | ~40 | grey smoke in the whites of his eyes [DESIGN, from his name] | S30 |
+| VJV_A | CH_VAJRAVEGA | Vajravega, younger brother of Dūṣaṇa (3.270.27–3.271.24) | ~35 | lean, an iron comb in his hair [DESIGN] | S30 |
+| PMH_A | CH_PRAMATHIN_RAKSHASA | Pramāthin, "the churner", younger brother of Dūṣaṇa (3.270.27–3.271.25) | ~33 | his brother's double, a churning-club [DESIGN]. Not PMT_A | S30 |
+| SGD_A | CH_SAGARA_DEVA | The Ocean as a god, in a dream: "I am an Ikṣvāku, a kinsman of yours" (3.267.33–43) | ageless | a face of standing water, pearls in the beard, shoals over the shoulders [DESIGN]. Not King Sagara (SGR_*) | S30 |
+| SKS_A | CH_SHUKA_SARANA | Śuka and Sāraṇa, two ministers of Rāvaṇa disguised as monkeys (3.267.52–53) | ~40 | two monkeys who are more monkey than any monkey; then two embarrassed rākṣasas [DESIGN] | S30 |
+| PBV_A | CH_PRABHAVATI_TAPASI | Prabhāvatī, the ascetic in Maya's house (3.266.40–41) | ~70 | silver hair, bark cloth in a golden room; she asks no questions [DESIGN] | S30 |
 
 ## 3. New places
 
@@ -346,6 +396,32 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | LOC_MUDGALA_KSHETRA | The harvested rice land of Kurukṣetra, with Mudgala's hut at its edge (3.246.3–3.247.41) | stubble to the horizon, a hut of straw and clay, one tree, a well; the same flat earth as LOC_KURU_PLAIN, long before the war [DESIGN] | S29 |
 | LOC_SVARGA_SOPANA | Heaven as the messenger tells it (3.247.2–32) | Meru as terraces of light, each lit by the one above it: gardens, pavilions, vimānas; no dust, no shadow, and nobody at work [DESIGN] | S29 |
 | LOC_RIBHU_LOKA | The worlds of the Ṛbhus, "gods even of the gods" (3.247.19–24) | above the last terrace: no colour, no shape, a light that does not come from anywhere, and no sound [DESIGN] | S29 |
+| LOC_VISHRAVAS_ASHRAMA | Pulastya's and Viśravas' hermitage, on Gandhamādana (3.258.12–3.259.13) | a hut with a door that stays shut on one side, a courtyard full of children on the other [DESIGN] | S30 |
+| LOC_LANKA | Laṅkā, over the sea, in a hollow of Trikūṭa (3.258.16; 3.259.3; 3.266.55; 3.268.2–6) | a golden city in terraces above black water; seven moats full of fish and crocodiles, walls, towers with engines (3.268.3–5); it is the rākṣasas' home before it is anyone's prison [DESIGN] | S30 |
+| LOC_DAKSHINA_SHILA | The rock of the thousand years' tapas (3.259.15–31) | a red sea-rock in the south (cf. 5.107.12), a footprint worn into it [DESIGN]; the CE does not name the place here | S30 |
+| LOC_KISHKINDHA | Kiṣkindhā, the monkeys' city with its cave mouth (3.264.15–39; 3.266.12–20; 3.275.55–57) | a city in the belly of a hill, bridges of living root, torches [DESIGN] | S30 |
+| LOC_JAMBU_VANA | The woods where bears and monkeys are born (3.260.11–13) | rose-apple trees, every branch a cradle [DESIGN] | S30 |
+| LOC_KAIKEYI_BHAVANA | Kaikeyī's rooms in Ayodhyā (3.261.16–33) | red silk, a bronze mirror, one lamp too few [DESIGN] | S30 |
+| LOC_NANDIGRAMA | Nandigrāma, from which Bharata rules (3.261.38; 3.275.60–64) | a hut that is a capital; a throne with two sandals on it; the man sits below and behind [DESIGN] | S30 |
+| LOC_DANDAKA_KUTI | The hermitage by the Godāvarī (3.261.40; 3.262.17–40; 3.263.22) | leaves, a creeper at the door, three seats, water-pots; then all of it scattered | S30 |
+| LOC_DANDAKA | The Daṇḍaka forest (3.261.39–43; 3.262.18–21; 3.263.10–43) | tall sāl, broken light, bamboo that creaks [DESIGN] | S30 |
+| LOC_JANASTHANA | Janasthāna, Khara's country (3.261.41–43) | white grass and black rock [DESIGN] | S30 |
+| LOC_SAGARA_TATA | The southern shore (3.262.14; 3.266.43–57; 3.267.22–43; 3.275.53) | grey sand, a wood along the beach (3.267.22), a harbour with merchants' boats [DESIGN] | S30 |
+| LOC_AKASHA_DAKSHINA | The sky road to the south (3.262.40–3.263.9; 3.275.52–58) | above the clouds: gold tops, blue holes with rivers in them [DESIGN] | S30 |
+| LOC_RISHYAMUKA | Mount Ṛśyamūka by Pampā, where five monkeys live (3.263.8–9, 40; 3.264.9–14) | a bare peak with one overhanging rock [DESIGN] | S30 |
+| LOC_PAMPA | Lake Pampā (3.263.40; 3.264.1–8) | red and blue lotuses, geese, still water that shows a face | S30 |
+| LOC_MALYAVAT | Mount Mālyavat near Kiṣkindhā (3.264.26–40; 3.266.1–68; 3.267.1–13) | a long green back, a cave with a curtain of rain [DESIGN] | S30 |
+| LOC_ASHOKA_VANA | The house like Nandana beside the aśoka grove (3.264.41–3.265.30; 3.266.58–67; 3.273.27) | red flowers, one flat rock, a ring of torches; four pebbles and a blade of grass [DESIGN] | S30 |
+| LOC_SVAPNA | The place of dreams (3.264.64–70; 3.267.33–43) | the same ground as the waking scene, with the colour drained to one hue [DESIGN] | S30 |
+| LOC_MADHUVANA | The Honey-wood that Vālin guarded (3.266.26–28) | combs like lanterns, honey running down bark [DESIGN] | S30 |
+| LOC_MAYA_GUHA | The long cave and in it the house of Maya the daitya (3.266.37–42) | many yojanas of dark, then a sun inside the earth; floors like water and water like floors, a cousin of LOC_MAYA_SABHA [DESIGN] | S30 |
+| LOC_SAMPATI_SHAILA | The rock on Malaya where Sampāti lives (3.266.43–56) | a shelf of stone over the sea, old feathers, guano white [DESIGN] | S30 |
+| LOC_SAGARA | The great ocean, a hundred yojanas wide (3.266.57) | open water from horizon to horizon; one shadow running over it [DESIGN] | S30 |
+| LOC_DAKSHINA_PATH | The army's road to the sea (3.267.14–21) | hill slopes, honey, water, a farmer's field of rice at sunrise (3.267.18) | S30 |
+| LOC_NALASETU | Nala's Bridge, ten yojanas by a hundred, "famous to this day" (3.267.43–50; 3.275.51) | grass, wood, stone and hills, a yellow line on blue [DESIGN] | S30 |
+| LOC_LANKA_RANA | The field before Laṅkā's wall (3.268.1–3.275.49) | trampled gardens, red dust, the wall behind: white, tawny, black (3.268.28, 34) | S30 |
+| LOC_KUMBHAKARNA_GUHA | Where Kumbhakarṇa sleeps (3.270.20–28) | a cave that breathes in and out [DESIGN] | S30 |
+| LOC_GOMATI | The bank of the Gomatī, ten horse-sacrifices (3.275.69) | long rows of guests on grass, smoke, open gates | S30 |
 
 ## 4. New extras and creatures
 
@@ -450,6 +526,15 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | CR_HAMSA_VIMANA | The swans and cranes that draw the vimāna (3.246.31): white and grey, in step, a net of small bells above them | S29 |
 | CR_NEVLA_KHET | A small brown mongoose in a hole beside the field [DESIGN]: a seed for Part 4, where a mongoose tells of another gleaner of Kurukṣetra (14.92–14.93). No gold on it here | S29 |
 | CR_DOG_KAMYAKA | A lean tawny dog that belongs to the hermitages of Kāmyaka and to nobody [DESIGN]: a seed for 17.3. It stays behind in Kāmyaka and is not CR_DOG_DHARMA | S29 |
+| X_AYODHYA_JANA | The people of Ayodhyā and its villages (3.261.6, 34–39; 3.275.65): a whole city that walks into the forest | S30 |
+| X_VANARA | The monkeys (3.260.11–13; 3.264–3.275): tawny, śirīṣa-flower, rice-ear, reed-white, dawn-red (3.267.10–11; 3.268.25–27); real langur and macaque movement, no human faces on them [DESIGN] | S30 |
+| X_LANKA_RAKSHASI | The guards of the aśoka grove (3.264.43–52, 73): each a different kind of night; dread, never mockery of a body [DESIGN] | S30 |
+| CR_RATNA_MRIGA | The deer with horns of jewels and a coat speckled with jewels (3.262.11, 17–22) that is Mārīca | S30 |
+| CR_JATAYU | Jaṭāyus, king of vultures, Aruṇa's son, Daśaratha's friend (3.262.41–3.263.21): a hill of slate feathers, an old soldier's eye [DESIGN] | S30 |
+| CR_SAMPATI | Sampāti, his elder brother, with burned wings (3.263.1; 3.266.46–56): the same bird, larger, two scorched stumps [DESIGN] | S30 |
+| CR_KABANDHA | Kabandha: like a cloud and a hill, eyes in the chest, a great belly and mouth, huge arms (3.263.25–36); inside him Viśvāvasu (VSV_A) | S30 |
+| CR_JALA_RAKSHASI | The rākṣasī of the water whom Hanumān kills in his leap (3.266.57): a wave as high as a hill with two eyes in it [DESIGN] | S30 |
+| CR_PUSHPAKA | The flying car Puṣpaka, taken from Kubera and given back (3.259.34–35; 3.275.52–58, 68): a golden cloud with rooms, flowers that open as it rises [DESIGN]; later Kubera's seat (3.158.35) | S30 |
 
 ## 5. The episodes
 
@@ -471,5 +556,6 @@ Built from `src/` by `tools/build_series.py --series 1B`. The verse range is eve
 | S27 | उससे पूछो | 3.190–3.206 | 261:00 |
 | S28 | किसका बेटा? | 3.207–3.221 | 183:50 |
 | S29 | सात क़दम | 3.245–3.247 | 71:20 |
+| S30 | एक तिनका | 3.258–3.275 | 217:45 |
 
-To come, in this order: S30 Rāma; S31 Sāvitrī. The card ranges are in `06_Story_Design_P01-04/STORY_DESIGN_1B_Vana_Virata.md`, section 6.
+To come: S31 Sāvitrī. The card ranges are in `06_Story_Design_P01-04/STORY_DESIGN_1B_Vana_Virata.md`, section 6.

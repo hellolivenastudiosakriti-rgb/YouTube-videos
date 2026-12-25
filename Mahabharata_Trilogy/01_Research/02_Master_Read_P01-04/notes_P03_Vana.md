@@ -1123,6 +1123,7 @@ Every C line, every star passage **in full** (new reader rd3.awk), and Appendix 
   - the **bridge = Nala, son of Viśvakarman**.
 - Inside the Vana CE, Sampāti and "burned the city" are CE **here (3.266)**, even though in the Hanumān–Bhīma episode (3.147–3.150) the parallel lines are stars.
 - **Parallel framing:** Rāma's wife was abducted; Yudhiṣṭhira's wife was just abducted. Mārkaṇḍeya's point (3.276.10–11) is "Rāma had monkeys, you have brothers".
+- Links, found while writing series S30: Mārkaṇḍeya himself saw Rāma on Ṛśyamūka (3.26.7–9); 3.262.34–35 = 3.251.18, 20 and 3.263.22 = 3.255.48 (Sītā's abduction in the words of Draupadī's); 3.264.69 ↔ 5.141.30 (the heap of bones, a dream); 3.268.15 ↔ 5.157.6, 13, 15 ("be a man"); 3.267.35 ↔ 3.106.33 (the Ocean as kinsman); 3.274.30 ↔ 3.275.24 (the five elements leave Rāvaṇa and do not leave Sītā); 3.275.69 ↔ 12.29.53 (*jārūthyān nirargalān*); 3.258–3.275 ↔ 4.20.9–10 (Bhīma names Sītā to Draupadī). Brahmā says "except man" aloud and Rāvaṇa is pleased (3.259.26–27).
 
 ## Block 31 · Sāvitrī: CE 3.277–3.283 (L1 25383–26121)
 ### Read

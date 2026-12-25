@@ -250,6 +250,14 @@ One event, two tellings. **The first telling we film is the master.** The second
 | The gleaner and the mongoose | 3.246.3–5 (series S29.12, S29.20, S29.36) | 14.92.5–14.93.90 (Part 4) | a small brown mongoose at its hole, no gold on it yet [DESIGN] |
 | Friendship of seven steps | 3.246.35 (series S29.25) | 3.281.22 (film B21; series S31) | bare footprints in the dust, counted; the dog's prints beside them (S29.40) |
 | The sound of the die that is not a die | 2.53 onward (the hall, A32) | series S29.1, S29.40; any night of the exile | a dry fruit falling into a wooden trough |
+| The seer saw him | 3.26.7–9 (film B06, `P2C01S26-02`) | series S30.44 | Mārkaṇḍeya's face, the same look, on the path up Ṛśyamūka; nobody says it |
+| "Be my wife" / "not so" | 3.251.18–20 (film B20) | 3.262.34–35 (series S30.32–33) | the same Hindi for the same half-lines; Draupadī's eyes on the shadow |
+| The pot in pieces | 3.255.48 (film B20–B21) | 3.263.22 (series S30.39); all of S30 | one piece is never found; dawn comes through the hole [DESIGN] |
+| A blade of grass | 3.265.17 (series S30.56–58) | 3.283 (film B21, the blade passes to Draupadī) [DESIGN] | nobody steps over it |
+| "Be a man" | 3.268.15 (series S30.78) | 5.157.6, 13, 15 (Part 2, Ulūka) | the same three words, from an enemy |
+| The heap of bones, the milk-rice | 3.264.69 (series S30.53, Trijaṭā's dream) | 5.141.30 (Part 2, Karṇa's dream) | white hill, white bowl, one man eating calmly |
+| The five elements | 3.274.30 (series S30.100) | 3.275.24 (S30.104) | they leave one body; they stay in the other |
+| Sītā's name in a kitchen | 3.258–3.275 (series S30) | 4.20.9–10 (film B29) | Draupadī has heard it all already, in one night |
 | "So long he is called a man" | 3.191.21 (series S27.36) | 3.297.63 (film B24, the last answer) | the same Hindi, letter for letter; Yudhiṣṭhira's face at the fire of Kāmyaka |
 | "Not being cruel is the highest dharma" | 3.203.41 (series S27.121); 3.206.3 (S27.132) | 3.297.55, 71 (film B24); 3.67.15 (S17) | "अक्रूरता" each time; the hunter's clean hands |
 | The hunter, the brāhmaṇa Kauśika, blind parents | 3.197–3.206 (series S27.73–136) | 8.49.28–46 (Part 3): Balāka and another Kauśika | Kṛṣṇa's one glance at 3.200.3 (S27.102). They are other people: no shared faces |

@@ -499,7 +499,14 @@
    - **CE nahi:** *1193 (Viṣṇu ka param pad), App. I No. 25 (Durvāsas ke das hazaar chele, ek patta).
    - **Captain ka faisla baaki:** Durvāsas digambara (kabhi dikhta nahi) theek hai?; devdoot ke liye ek hi abhineta S29 aur Part 4 mein; Kāmyaka ka kutta [DESIGN] rakhein ya hataayein; 3.247.3 ("nāstika") bola jaaye ya ACTION.
 
-**Ab ka kadam:** Film 1A aur 1B poori; S16 se S29 poore. Aage: S30 (Rāma; VA-30-02..12), phir S31 (Sāvitrī; VA-31-01..07). Uske baad A12–A36 ki OTT lines (A13 mein 1.127.12–13 zaroor).
+138. **S30 likha gaya (25 Dec): एक तिनका, Rāma** (`03_Screenplays/Series_1B/S30_Ek_Tinka.md`, 3.258–3.275, 704 shlok, 117 scenes, 217:45, chhah parts).
+   - **Khoj:** sunaane wala khud gawaah hai: Mārkaṇḍeya ne Rāma ko Ṛśyamūka par dekha tha (3.26.7–9; B06). Kahani ke kai log abhi zinda hain aur Pāṇḍavon se mil chuke hain (Hanumān, Kubera, Mātali ka rath; Vibhīṣaṇa ne Sahadeva ko bhent bheji, 2.28.50–52).
+   - Sītā ka haran unhi aadhe-shlokon mein hai jin mein Draupadī ka (3.262.34–35 = 3.251.18, 20; 3.263.22 = 3.255.48). Paanch mahābhūta Rāvaṇa ko chhodte hain (3.274.30), Sītā ko nahi (3.275.24).
+   - "Puruṣo bhava" (3.268.15) Udyoga mein lautega (5.157.6). Bhīma yahi kahani Draupadī ko rasoi mein yaad dilaayenge (4.20.9–10; B29).
+   - **CE nahi:** agni-parīkṣā (App. I No. 28), Lakṣmaṇa-rekhā, sone ka hiran, Garuḍa (*1288–*1289), sañjīvanī (*1290), Kumbhakarṇa ke naak-kaan (*1284), "chaudah saal poore" (*1305).
+   - **Captain ka faisla baaki:** Rāma ke kathor shabd 3.275.10–13 bole jaayein (film jaisa)?; Sītā–Lakṣmaṇa ka jhagda 3.262.25, 27 ACTION mein theek?; Śūrpaṇakhā ka chehra kabhi nahi dikhta; rajyabhishek mein Kaikeyī aur Mantharā [DESIGN] rakhein ya hataayein; parts 2 aur 5 se pehle content card.
+
+**Ab ka kadam:** Film 1A aur 1B poori; S16 se S30 poore. Aage: S31 (Sāvitrī; VA-31-01..07), 1B ki aakhri side-story. Uske baad A12–A36 ki OTT lines (A13 mein 1.127.12–13 zaroor).
 
 **आपकी तरफ़ से अभी बाकी:**
 - CE की उलझनें (दोनों Story Design फ़ाइलों का सेक्शन 7)।
@@ -674,14 +681,14 @@ The full trailer scene list for both films is in the private file `past_decision
 | Scene spines, 716 cards, every verse covered | `01_Research/04_Scene_Spine_P01-04/` + `check_coverage.py` | Done |
 | Design registers: characters and ages, props/chariots/banners, sets, creatures, reusable kits, generated reuse lists | `05_Design_Registers_P01-04/` + `tools/build_registers.py` | Done |
 | Story Design Document 1A/1B: sequences, beat/drop maps, characters, mirrors, series tables, CE knots, not-shown lists | `06_Story_Design_P01-04/` + `tools/check_story.py` | Done |
-| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **1A done:** A01–A36 (0:00–3:15: the first half, then A17–A36). **Series 1A done:** S01–S15 and S00 (`03_Screenplays/Series_1A/`). **1B:** `03_Screenplays/1B/`, **B01–B42 done (complete)**. **Series 1B:** `03_Screenplays/Series_1B/`, S16–S29 done (25 Dec), S30–S31 to come |
+| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **1A done:** A01–A36 (0:00–3:15: the first half, then A17–A36). **Series 1A done:** S01–S15 and S00 (`03_Screenplays/Series_1A/`). **1B:** `03_Screenplays/1B/`, **B01–B42 done (complete)**. **Series 1B:** `03_Screenplays/Series_1B/`, S16–S30 done (25 Dec), S31 to come |
 
 ### 5. Next step: the screenplay
 
 The Story Design Documents are done, and the Captain confirmed the lengths and the long Nala and Rāma mirrors (19 Dec 2026). A04 was written first as the tone sample; then A01, A02, A03, A05, A06, A07, A08, A09, A10, A11, A12, A13, A14, A15, A16, A17, A18, A19, A20, A21, A22, A23, A24 and A25. 1A is written from 0:00 to 2:13 (the INTERVAL, then A17–A18).
 
 1. **The tone is locked** (3.7): register B, and the one Sanskrit line is the vow.
-2. **1A and 1B are done (A01–A36, B01–B42).** Next: the series episodes S30–S31 (Story Design 1B; S16–S29 are done). One file per sequence, in the same shape as A01–A36:
+2. **1A and 1B are done (A01–A36, B01–B42).** Next: the series episode S31 (Story Design 1B; S16–S30 are done). One file per sequence, in the same shape as A01–A36:
    - the screenplay;
    - a table showing where each verse of its range is used;
    - the fact-check index of its spoken lines;

@@ -1740,6 +1740,17 @@ The whole tale is `EXT`. The frame (VA-30-01, VA-30-12) is `MAIN`. Many familiar
 - CE knot: Hanumān says that he asked Rāma for his long life (3.147.37); here Sītā gives it (3.275.43).
 - Film: B21.8, one picture.
 
+**Series: `S30_Ek_Tinka.md` (25 Dec, 217:45, six parts)** tells cards VA-30-02 to VA-30-12 whole, all 704 verses of 3.258–3.275. The frame lines of VA-30-01 and VA-30-13 stay in the film (B21.1, B21.8). Found while writing it:
+- The teller is an eye-witness: Mārkaṇḍeya saw Rāma with Lakṣmaṇa on the ridge of Ṛśyamūka (3.26.7–9; film B06). The CE does not repeat it in this tale.
+- Sītā's abduction repeats Draupadī's half-line by half-line: *bhāryā me bhava suśroṇi* 3.262.34 = 3.251.18; *maivam ity abravīt* 3.262.35 = 3.251.20; *vyapaviddhabr̥sīghaṭam* 3.263.22 = 3.255.48.
+- Straw or reed four times: 3.265.17 (between Sītā and Rāvaṇa), 3.266.67 (the crow), 3.267.32 (the bed by the sea), 3.267.42 (the bridge).
+- *puruṣo bhava*, "be a man" (3.268.15), comes back in Duryodhana's message by Ulūka (5.157.6, 13, 15).
+- Trijaṭā's dream of Lakṣmaṇa on a heap of bones, eating milk-rice (3.264.69) is Karṇa's dream of Yudhiṣṭhira (5.141.30).
+- The Ocean calls himself Rāma's kinsman (3.267.35): Sagara took the ocean for his son (3.106.33).
+- People of the tale whom the Pāṇḍavas meet or hear from: Hanumān (3.146–3.150), Kubera on the Puṣpaka (3.158.35), Indra's chariot with Mātali (3.43; 3.161), Vibhīṣaṇa, who sends gifts to Sahadeva (2.28.50–52).
+- Bhīma repeats Sītā's story to Draupadī in the kitchen of Virāṭa (4.20.9–10; film B29).
+- CE silences: what Vālin said to Rāma (3.264.38); how the city caught fire (3.266.68); who cut Śūrpaṇakhā (3.261.44–45). Kumbhakarṇa has no line of speech. Nobody tells Rāma that he is Viṣṇu; Brahmā says it to the gods (3.260.5).
+
 **VA-30-13 · "Rāma had only monkeys; you have your brothers"** · `MAIN` (short) · CE 3.276
 - Lines (CE): Mārkaṇḍeya: Rāma won with only animals as allies; Yudhiṣṭhira has his brothers. Yudhiṣṭhira is consoled.
 - Film: the frame point — a wife taken, as Draupadī was just taken.
