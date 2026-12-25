@@ -216,6 +216,11 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | VNT_B | CH_VINATA | Vinatā, mother of Garuḍa, who asks Skanda to be her son (3.219.12–13); Śakuni when she is a seizer (3.219.26) | ~70 | the face of VNT_A grown old, a feather-grey shawl, a head that turns like a bird's [DESIGN] | S28 |
 | MHS_A | CH_MAHISHA | Mahiṣa the dānava (3.221.52–66) | — | a giant, black as wet slate, a bull's neck and brow, horns as part of his helmet or of his head: one cannot tell [DESIGN]. The CE gives only his name, which means buffalo, and "his great head" (3.221.66) | S28 |
 | PNG_A | CH_PINGALA | Piṅgala, lord of yakṣas, Rudra's friend, who carries the banner and works in the burning-ground (3.221.22) | ~50 | tawny, ash to the elbows, a cheerful walk [DESIGN] | S28 |
+| MDG_A | CH_MUDGALA | Mudgala of Kurukṣetra, who lives by gleaning (3.246.3–3.247.43) | ~55 | thin, very dark from the sun, a short grey beard, one mended cloth the colour of straw, the backs of his hands scratched by stubble; he smiles first with his eyes [DESIGN] | S29 |
+| MDW_A | CH_MUDGALA_PATNI | His wife, whom the chapter does not name (3.246.5, 20) | ~48 | the same straw-coloured cotton, a dry laugh, a winnowing basket; she sees everything before the men do [DESIGN]. Elsewhere the CE names Indrasenā Nāḍāyanī beside a Mudgala (3.113.24; cf. 4.20.8) and does not say that he is this one: not used on screen | S29 |
+| MDS_A | CH_MUDGALA_PUTRA | Their son; the verse says only "with son and wife" (3.246.5, 20) | ~19 | tall, all elbows, an open face that hides nothing [DESIGN]. He is a grown man who keeps the vow by his own will | S29 |
+| DVS_B | CH_DURVASAS | Durvāsas "whose garment is the quarters", "like a madman" (3.246.11–29) | ageless | the face and eyes of DVS_A with no hair and no beard (*vikacaḥ*, 3.246.12), ash, dust, a few hanging rags of no order (*aniyataṁ veṣam*); always framed by tall grass, shadow or the shoulders; never uncovered in the frame. The audience may know him only by the eyes [DESIGN] | S29 |
+| DVD_C | CH_DEVADUTA | The messenger of the gods who brings the vimāna (3.246.30–3.247.36) | ageless | the face of DVD_A (18.2.14) in white and pale gold, with a fresh garland; well-mannered, a little proud of the place he comes from. The CE does not say that the two messengers are one [DESIGN] | S29 |
 
 ## 3. New places
 
@@ -338,6 +343,9 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | LOC_CHAITRARATHA | The wood Caitraratha, where people talk (3.215.2–3, 6) | clearings, a well, small groups with their heads together [DESIGN] | S28 |
 | LOC_BHADRAVATA_PATH | The road through the sky to Bhadravaṭa (3.221.1–28) | cloud as a floor, a thousand lions, a procession from one edge of the world to the other | S28 |
 | LOC_DEVASURA_RANA | The battlefield under Rudra's road (3.221.29–72) | a red plain under a burning sky; then darkness; then one gold light | S28 |
+| LOC_MUDGALA_KSHETRA | The harvested rice land of Kurukṣetra, with Mudgala's hut at its edge (3.246.3–3.247.41) | stubble to the horizon, a hut of straw and clay, one tree, a well; the same flat earth as LOC_KURU_PLAIN, long before the war [DESIGN] | S29 |
+| LOC_SVARGA_SOPANA | Heaven as the messenger tells it (3.247.2–32) | Meru as terraces of light, each lit by the one above it: gardens, pavilions, vimānas; no dust, no shadow, and nobody at work [DESIGN] | S29 |
+| LOC_RIBHU_LOKA | The worlds of the Ṛbhus, "gods even of the gods" (3.247.19–24) | above the last terrace: no colour, no shape, a light that does not come from anywhere, and no sound [DESIGN] | S29 |
 
 ## 4. New extras and creatures
 
@@ -437,6 +445,11 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | CR_GARUDI | The she-kite, "golden-feathered", that is Svāhā (3.214.9–12; 3.215.3–4) | S28 |
 | CR_LION_RUDRA | The thousand lions of Rudra's chariot, with beautiful manes, who seem to drink the sky (3.221.2–3) | S28 |
 | CR_MATSYA_AGNI | The fish who told where fire was hiding (3.212.9–10) | S28 |
+| X_SVARGA_VASI | Those who live in heaven (3.247.4–16, 28–32): bodies of light, fresh garlands, smooth hands without one callus [DESIGN]; each of them looks at the terrace above | S29 |
+| CR_KAPOTA_KHET | The pigeons of the stubble field, whose way of living Mudgala follows (*kāpotī vr̥ttiḥ*, 3.246.4–5) | S29 |
+| CR_HAMSA_VIMANA | The swans and cranes that draw the vimāna (3.246.31): white and grey, in step, a net of small bells above them | S29 |
+| CR_NEVLA_KHET | A small brown mongoose in a hole beside the field [DESIGN]: a seed for Part 4, where a mongoose tells of another gleaner of Kurukṣetra (14.92–14.93). No gold on it here | S29 |
+| CR_DOG_KAMYAKA | A lean tawny dog that belongs to the hermitages of Kāmyaka and to nobody [DESIGN]: a seed for 17.3. It stays behind in Kāmyaka and is not CR_DOG_DHARMA | S29 |
 
 ## 5. The episodes
 
@@ -457,5 +470,6 @@ Built from `src/` by `tools/build_series.py --series 1B`. The verse range is eve
 | S26 | जैसे बालक | 3.181–3.189 | 188:20 |
 | S27 | उससे पूछो | 3.190–3.206 | 261:00 |
 | S28 | किसका बेटा? | 3.207–3.221 | 183:50 |
+| S29 | सात क़दम | 3.245–3.247 | 71:20 |
 
-To come, in this order: S29 Mudgala; S30 Rāma; S31 Sāvitrī. The card ranges are in `06_Story_Design_P01-04/STORY_DESIGN_1B_Vana_Virata.md`, section 6.
+To come, in this order: S30 Rāma; S31 Sāvitrī. The card ranges are in `06_Story_Design_P01-04/STORY_DESIGN_1B_Vana_Virata.md`, section 6.

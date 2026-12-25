@@ -1567,6 +1567,14 @@ All `EXT`. Nothing here is a Pāṇḍava event.
 - Lines (CE), exact: Vyāsa: "After the thirteenth year, man of measureless valour, you will get the kingdom of your fathers and grandfathers; let the fever of your mind go" (3.247.46).
 - Film: B19.20 (3.247.44–47); the tale in series S29.
 
+**Series: `S29_Saat_Kadam.md` (25 Dec, 71:20)** tells cards VA-28-01 to VA-28-03 whole, all 117 verses (3.245–3.247). VA-28-01 is included so that Vyāsa's teaching on giving, only summarised in film B19.20, is heard. Found while writing it:
+- The messenger's fault of heaven, burning at the sight of a brighter *śrī* (3.247.30), is what happens to Yudhiṣṭhira when he sees Duryodhana in heaven (18.1.4–6). Mudgala sends the messenger of the gods away (3.247.38); so will Yudhiṣṭhira (18.2.51–52). "In this very body": 3.246.29 and 17.3.6. The CE does not link them.
+- The gleaner in the mongoose's tale also lives at Kurukṣetra "like a pigeon" (14.92.7; 14.93.2), and his gift too is proclaimed in heaven (14.93.58; cf. 3.246.29). He goes to heaven; Mudgala does not.
+- 3.245.13 says that nobody meets a **sorrow** (*asukham*) without end. Ganguli has "unbroken happiness".
+- 3.245.19ab = 3.247.35ab, word for word. *śubhānuśaya*: 3.245.25 and 3.247.33.
+- "Friendship of seven steps": 3.246.35 and 3.281.22 (Sāvitrī to Yama; film B21, series S31).
+- Not CE: Mudgala's second question and Viṣṇu's highest place (*1193); Durvāsas with ten thousand disciples and the one leaf (App. I, No. 25).
+
 ---
 
 ## Act 29 · Draupadī taken: Jayadratha (CE 3.248–3.256)

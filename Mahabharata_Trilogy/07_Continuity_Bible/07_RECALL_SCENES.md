@@ -227,7 +227,7 @@ One event, two tellings. **The first telling we film is the master.** The second
 | Bhagīratha and the Gaṅgā | 3.107–3.108 (series S19.61–66) | 12.29.56–62; 13.27.79 | the small lamp set on the water |
 | Rain comes with Ṛśyaśṛṅga | 3.113.10 (series S20.21) | 4.27.15 (film B31) | the first round drop on dust; where Yudhiṣṭhira lives "the rain falls rightly" |
 | Campā, the quiet bend | 3.113.9 (series S20.20) | 1.104.13–14 (P1C02S38); 3.293 (P2C05S17); 12.5.7 | the same reeds: a boat with a wood on it lands here, generations before a basket does |
-| Indrasenā and Mudgala | 3.113.24 (series S20.28) | 4.20.8 (film B29); series S29 | only a name and a star |
+| Indrasenā and Mudgala | 3.113.24 (series S20.28) | 4.20.8 (film B29) | only a name and a star; the Mudgala of series S29 has a wife whom the CE does not name, so nobody says "Indrasenā" there |
 | Rāma's "ठक", the wood-axe | 3.116.14, 28 (series S21.1, S21.22, S21.32) [DESIGN] | 5.174–5.187 (Part 2, Ambā); 12.3 (Karṇa) | one dry sound from up the mountain before he is seen |
 | The thousand horses, one ear black | 3.115.15–17 (series S21.5) | 5.104–5.117 (Part 2, Gālava) | the same horses, CR_HORSE_SHYAMAKARNA |
 | The five lakes, Ṛcīka's raised hand | 3.117.10 (series S21.28) | 12.48.7–14 (Part 4: Kṛṣṇa tells it again beside them) | five red mirrors, then five plain pools |
@@ -244,6 +244,12 @@ One event, two tellings. **The first telling we film is the master.** The second
 | The six stars | 3.219.11 (series S28.68) | every autumn night after it | a small cluster in the east; one tiny star beside one of the seven in the north |
 | *svāhā* | 1.7.13 (S03); 3.220.5–6 (series S28.77) | every fire offering in all four parts | the flame leans once, as if two faces were in it; soot on fingertips |
 | Heard of as dead | 3.211.28 (series S28.19) | 1.137.15 (film A16) | a man with a bundle at his own gate |
+| A brighter fortune in heaven | 3.245.22; 3.247.30 (series S29.7, S29.32) | 18.1.4–6 (Part 4: Yudhiṣṭhira sees Duryodhana blazing with *śrī*) | faces on a terrace lit from the one above; Vyāsa's long look at Yudhiṣṭhira |
+| The messenger sent away | 3.247.38 (series S29.35–36) | 18.2.14–16, 51–52 (Part 4) | the same actor (DVD_A, DVD_C) [DESIGN]; the empty vimāna going up; folded hands |
+| "In this very body" | 3.246.29 (series S29.23) | 17.3.6 (Part 4, Indra to Yudhiṣṭhira) | the camera turns to Yudhiṣṭhira and stays one beat |
+| The gleaner and the mongoose | 3.246.3–5 (series S29.12, S29.20, S29.36) | 14.92.5–14.93.90 (Part 4) | a small brown mongoose at its hole, no gold on it yet [DESIGN] |
+| Friendship of seven steps | 3.246.35 (series S29.25) | 3.281.22 (film B21; series S31) | bare footprints in the dust, counted; the dog's prints beside them (S29.40) |
+| The sound of the die that is not a die | 2.53 onward (the hall, A32) | series S29.1, S29.40; any night of the exile | a dry fruit falling into a wooden trough |
 | "So long he is called a man" | 3.191.21 (series S27.36) | 3.297.63 (film B24, the last answer) | the same Hindi, letter for letter; Yudhiṣṭhira's face at the fire of Kāmyaka |
 | "Not being cruel is the highest dharma" | 3.203.41 (series S27.121); 3.206.3 (S27.132) | 3.297.55, 71 (film B24); 3.67.15 (S17) | "अक्रूरता" each time; the hunter's clean hands |
 | The hunter, the brāhmaṇa Kauśika, blind parents | 3.197–3.206 (series S27.73–136) | 8.49.28–46 (Part 3): Balāka and another Kauśika | Kṛṣṇa's one glance at 3.200.3 (S27.102). They are other people: no shared faces |

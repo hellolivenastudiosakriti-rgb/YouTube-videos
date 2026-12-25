@@ -936,6 +936,7 @@ Every C line, star and Appendix line, L1 22510–22953. That includes **App. 25 
 - The CE Durvāsas of this stretch belongs to the **Mudgala story**, told by Vyāsa, not to the Pāṇḍavas.
 - Timeline anchor: **3.245.1, 11 years passed.** Combine with 3.244.12 (1 year and 8 months at Dvaitavana).
 - The usable CE beat: Vyāsa visits a sleepless Yudhiṣṭhira and promises the kingdom after the 13th year. Mudgala is an inset tale and would be cut or put in voice-over.
+- Links, found while writing series S29: 3.247.30 ↔ 18.1.4–6 (burning at another's *śrī*, in heaven); 3.247.38 ↔ 18.2.51–52 (the messenger sent away); 3.246.29 ↔ 17.3.6 (heaven in this very body) and 14.93.58 (the gift proclaimed); 3.246.4 ↔ 14.93.2 (the gleaner of Kurukṣetra who lives like a pigeon); 3.246.35 ↔ 3.281.22 (seven steps); 3.247.28–29 ↔ 6.31.20–21; 3.247.40 ↔ 6.37.4; 3.247.42 ↔ 6.34.19; 3.247.14–15 ↔ 3.54.23–24 (no sweat, no dust, garlands that do not wither). 3.245.13: no *sorrow* is without an end (Ganguli has "happiness").
 
 ## Block 29 · Draupadī-haraṇa (Jayadratha): CE 3.248–3.256 (L1 22954–23642)
 ### Read
