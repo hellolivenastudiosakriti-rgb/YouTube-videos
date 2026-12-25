@@ -168,6 +168,35 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | MNU_B | CH_MANU | On the ship and after it (3.185.34–52) | ageless, ~50 | the same, salt-white, a rope burn across both palms, a pouch of seeds at the neck [DESIGN] | S26 |
 | KLK_A | CH_KALKI | Kalki Viṣṇuyaśas, a brāhmaṇa of the village Sambhala (3.188.89–3.189.5) | ~20 | a brāhmaṇa boy grown up: plain white cotton, black antelope skin, a clear quiet face; arms and mail come only at his thought (3.188.90) and never shine more than his eyes [DESIGN]. The CE names no white horse and no sword of fire here | S26 |
 | KLK_B | CH_KALKI | Old, going to the forest (3.189.2) | ~75 | the same man, white hair, bark cloth, a staff, no arms [DESIGN] | S26 |
+| PKA_A | CH_PARIKSHIT_AYODHYA | Parikṣit, an Ikṣvāku king of Ayodhyā (3.190.3–43). Not Abhimanyu's son, who will have the same name | ~26 | quick, sunburnt, a hunter's short green tunic; later a robe worn inside out, unshaven, the eyes of a man who has not slept [DESIGN] | S27 |
+| SSB_A | CH_SUSHOBHANA | Suśobhanā, the frog king's daughter (3.190.10–41) | ~20 | long hair that never looks quite dry, pale green silk without a crease, a throat that beats very lightly when she is still; she blinks slowly [DESIGN]. Nothing in her dress or bearing is a dancer's | S27 |
+| AYU_A | CH_AYU_MANDUKARAJA | Āyu, king of the frogs, "in the dress of an ascetic" (3.190.32–42) | ~60 | short, broad, bark cloth damp at the hem, a wide mouth, large round eyes that close one after the other [DESIGN] | S27 |
+| MTP_A | CH_PRADHANAMATYA | The chief minister of Ayodhyā (3.190.21–23); no name in the CE | ~58 | grey, exact, a palm-leaf list always in his hand; the only man in the palace who is afraid of nobody [DESIGN] | S27 |
+| SLA_A | CH_SHALA | Śala, eldest son of Parikṣit and Suśobhanā (3.190.43–69) | ~30 | his father's quick hands, his mother's wide eyes; gold at ears and wrists, a whip he does not need [DESIGN] | S27 |
+| DLA_A | CH_DALA | Dala, the second son (3.190.68–82) | ~28 | the same eyes, softer mouth; the crown is his brother's and too large for him [DESIGN] | S27 |
+| DLR_A | CH_DALA_MAHISHI | Dala's queen, "daughter of a king" (3.190.78–82); no name in the CE | ~27 | plain cream cotton, one thin gold thread, bare feet; the steadiest face in the house [DESIGN] | S27 |
+| SYJ_A | CH_SHYENAJIT | Śyenajit, Dala's son, ten years old (3.190.73–74) | 10 | a wooden horse in his hand, ink on his chin [DESIGN]. His death is not shown | S27 |
+| VMD_A | CH_VAMADEVA | The sage Vāmadeva (3.190.48–82) | ~60 | lean, upright, a rope-burnt palm, straw on his bark cloth: a man who grooms his own horses [DESIGN] | S27 |
+| ATY_A | CH_ATREYA_SHISHYA | Ātreya, Vāmadeva's pupil (3.190.55–58) | ~18 | tall, shy, dusty to the knee [DESIGN] | S27 |
+| IDY_A | CH_INDRADYUMNA | The royal seer Indradyumna, fallen from heaven (3.191.2–25) | ageless, ~60 | white silk gone the colour of ash, a garland with one flower left, a forehead still used to a crown; people look past him [DESIGN]. The CE does not say that he is the "Indradyumna" whose son is Janaka in 3.133.4 | S27 |
+| UTT_B | CH_UTTANKA_MARU | Uttaṅka of the desert (3.192.8–3.195.33) | ~75 | the face of UTT_A grown old: burnt dark, white beard full of sand, cracked feet, very clear eyes [DESIGN]. The CE does not say here that he is Veda's pupil of 1.3 | S27 |
+| BDS_A | CH_BRIHADASHVA_RAJA | King Bṛhadaśva, on his way to the forest (3.193.4–3.194.5). Not the sage Bṛhadaśva of S17 | ~62 | white bark cloth already on, sword-callus on an empty hand, a back that will not bend [DESIGN] | S27 |
+| KVA_A | CH_KUVALASHVA | Kuvalāśva, afterwards Dhundhumāra, "slayer of Dhundhu" (3.193.4–3.195.36) | ~40 | patient and quick (3.194.3): broad, sand-coloured mail, a digger's forearms, few words [DESIGN] | S27 |
+| NRY_C | CH_NARAYANA | Viṣṇu on the coils of Śeṣa, crowned, with the Kaustubha, in yellow silk (3.194.9–30); the same form comes to Uttaṅka (3.192.10–29) | ageless | the face of NRY_A, asleep and then awake; a light "like a thousand suns" that does not hurt the eye [DESIGN] | S27 |
+| MDU_A | CH_MADHU | Madhu (3.194.13–30) | — | twice a man's height, honey-brown, laughing, beautiful; no horns, no fangs [DESIGN] | S27 |
+| KTB_A | CH_KAITABHA | Kaiṭabha (3.194.13–30) | — | his brother's equal, blue-grey, the one who thinks before he laughs [DESIGN] | S27 |
+| DND_A | CH_DHUNDHU | Dhundhu, son of Madhu and Kaiṭabha (3.193.16–3.195.28) | — | thin as a root in his tapas, veins like ropes (3.195.2); under the sand a body as long as a ridge, lit from within like a sun (3.195.20); the honey-brown and the blue-grey both in his skin [DESIGN] | S27 |
+| KSK_A | CH_KAUSHIKA_VIPRA | The brāhmaṇa Kauśika (3.197.1–3.206.30) | ~27 | thin, clean, handsome, a frown that he takes for wisdom; a patched blanket at the bottom of his bundle that he does not like to look at [DESIGN]. Not Viśvāmitra | S27 |
+| EKP_A | CH_EKAPATNI | The housewife who knows about the crane (3.197.8–44); no name in the CE | ~33 | dark eyes (3.197.11), turmeric on her fingers, a wet hem, an ordinary cotton sari and an unhurried voice [DESIGN] | S27 |
+| PTI_A | CH_EKAPATNI_PATI | Her husband (3.197.9–20); no name | ~38 | a tired carrier of loads, dust to the eyebrows, kind [DESIGN] | S27 |
+| VYD_A | CH_DHARMAVYADHA | The hunter of Mithilā, seller of meat (3.198.10–3.206.29); no name in the CE | ~45 | strong, slow, very clean hands; a leather apron that he takes off before he bows; a voice that never rises [DESIGN] | S27 |
+| VYD_B | CH_DHARMAVYADHA | In his former body, a brāhmaṇa and an archer (3.205.22–3.206.7) | ~24 | another face with the same eyes: pale, proud, a borrowed bow [DESIGN] | S27 |
+| VYP_A | CH_VYADHA_PITA | The hunter's old father (3.204.7–15) | ~78 | white cloth, garlanded, laughs without teeth [DESIGN] | S27 |
+| VYM_A | CH_VYADHA_MATA | The hunter's old mother (3.204.7–15) | ~74 | white cloth, garlanded, small, oiled silver hair [DESIGN] | S27 |
+| RJS_A | CH_DHANURDHARA_RAJA | The king who was the hunter's friend in his former life (3.205.23–24) | ~25 | loud, generous, always drawing a bow [DESIGN] | S27 |
+| VDM_A | CH_VIDDHA_MUNI | The sage struck by the arrow (3.205.25–3.206.7) | ~60 | a dark deerskin, grey locks; anger, and behind it pity [DESIGN]. He lives (3.206.7) | S27 |
+| KPT_A | CH_KAUSHIKA_PITA | Kauśika's father, blind with grief (3.205.7–8; 3.206.30) | ~66 | thin, a hand on a rope tied from door to well [DESIGN] | S27 |
+| KMT_A | CH_KAUSHIKA_MATA | Kauśika's mother, blind with grief (3.205.7–8; 3.206.30) | ~62 | sews patches by touch [DESIGN] | S27 |
 
 ## 3. New places
 
@@ -262,6 +291,22 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | LOC_YUGANTA_AGNI | The burning and the rain at the end of the thousandth cycle (3.186.56–76) | seven suns, dry sea-beds, fire from below; clouds like herds of elephants, lotus-blue, turmeric, vermilion; twelve years of rain | S26 |
 | LOC_KUKSHI | The world inside the child (3.186.92–112) | the whole earth with its rivers, mountains, towns and its own sun and moon; the light is warm and has no source [DESIGN] | S26 |
 | LOC_SAMBHALA | The village Sambhala, and the roads from it (3.188.89–3.189.6) | mud walls, one clean courtyard, a well that still has water [DESIGN] | S26 |
+| LOC_MANDUKA_SARAS | The dark grove and its lake (3.190.5–19) | blue-green shade like the inside of a leaf, lotus stalks, still water, no footprint of man (3.190.9) | S27 |
+| LOC_ANUDAKA_VANA | The wood made without water (3.190.23–30) | great trees, flowers, fruit, and no sound of water; in its middle a bower of *atimukta* creeper and in the bower a plastered basin full to the lip (3.190.24–25) | S27 |
+| LOC_VAMADEVA_ASHRAMA | Vāmadeva's hermitage (3.190.49–58) | a hut, a fire, and the best-kept stable in the country [DESIGN] | S27 |
+| LOC_ULUKA_HIMAVAT | The owl's place on Himavat (3.191.4–9) | a hollow in a dead deodar above the snow line, stars very near [DESIGN] | S27 |
+| LOC_INDRADYUMNA_SARAS | The lake called Indradyumna's (3.191.9–24) | wide, shallow at the edge, its whole shore pressed with old hoof-marks turned to stone [DESIGN, from 3.191.18] | S27 |
+| LOC_UTTANKA_MARU | Uttaṅka's hermitage in the desert (3.192.8–29; 3.193.14–23; 3.195.7–9) | one hut, one thorn tree, level sand to every side | S27 |
+| LOC_UJJANAKA | Ujjānaka, "a sea full of sand", many yojanas long and wide (3.193.15; 3.195.7–28) | dunes that move like slow swells; under them something breathes; in S23 a dry white bed (3.130.14) | S27 |
+| LOC_SHESHA_SHAYYA | The couch on Śeṣa on the single ocean (3.194.8–30) | the ocean of LOC_EKARNAVA; white coils like a country, a lotus on a stem from the sleeper's navel, bright as the sun (3.194.11) | S27 |
+| LOC_KAUSHIKA_VRIKSHA | The tree under which Kauśika recites (3.197.2–6) | one tree by a dusty road, a ring of swept earth | S27 |
+| LOC_EKAPATNI_GRIHA | The housewife's yard in the village (3.197.7–44) | a mud-plastered yard, a brass pot in the sun, a door-step worn in the middle [DESIGN] | S27 |
+| LOC_MITHILA_CITY | Janaka's Mithilā (3.198.5–9) | gate-towers, wide well-divided roads, shops, chariots, a festival every day | S27 |
+| LOC_MITHILA_SUNA | The meat market (3.198.10–16) | awnings, blocks, scales, a crowd; the camera stays on faces and hands and shows no carcass | S27 |
+| LOC_VYADHA_GRIHA | The hunter's house (3.198.17–3.206.29) | outside a plain verandah open to the lane, a well, a closed inner door; inside a white-plastered house of four halls, "like a house of the gods", beds, seats, incense (3.204.5–6) | S27 |
+| LOC_DEHA | Inside a human body (3.203.15–27) | a night country: a fire on a high hill, ten rivers from a red lake, winds that do not stop [DESIGN, from the verses] | S27 |
+| LOC_VIDDHA_ASHRAMA | The hermitage by the hunting ground (3.205.24–3.206.7) | morning mist, black antelopes, one that is not an antelope | S27 |
+| LOC_KAUSHIKA_GRIHA | The house Kauśika left (3.205.7–8; 3.206.30) | a small swept house, a rope from the door to the well, a lamp that nobody in it can see [DESIGN] | S27 |
 
 ## 4. New extras and creatures
 
@@ -338,6 +383,18 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | X_KRITA_JANA | The people of the Kṛta that comes back (3.189.7–13), and those inside the child (3.186.99–100) | S26 |
 | CR_MATSYA | The fish (3.185.6–51): bright as a moonbeam and no longer than a finger; then jar, pond, Gaṅgā, sea; at last horned and high as a mountain; eyes that never blink (3.185.48). He is Prajāpati Brahmā | S26 |
 | CR_VRISHA_DHARMA | Dharma as a bull (3.188.10–12): white, on four feet, then three, two, one; he is never hurt on screen, he only lifts a foot and does not put it down [DESIGN] | S26 |
+| X_IKSHVAKU_JANA | The Ikṣvākus and people of Ayodhyā (3.190.19–31, 69–77) | S27 |
+| X_ANTAHPURA_STRI | The women near the king, who notice that no water is brought (3.190.21–22) | S27 |
+| X_YATUDHANA | The rākṣasas with iron spears that rise at Vāmadeva's word (3.190.64–69): iron, huge, without faces [DESIGN] | S27 |
+| X_KUVALASHVA_PUTRA | Kuvalāśva's 21,000 sons (3.193.5; 3.195.11–25). Three are left: Dṛḍhāśva, Kapilāśva, Candrāśva (3.195.34) | S27 |
+| X_MITHILA_JANA | The people of Mithilā, buyers in the market (3.198.8–10) | S27 |
+| X_VYADHA_KULA | The hunter's wife and children (3.204.22): four children, clean, noisy [DESIGN] | S27 |
+| CR_MANDUKA | The frogs (3.190.30–31): thousands, gold-eyed, never comic when they are afraid [DESIGN] | S27 |
+| CR_HORSE_VAMYA | Vāmadeva's two horses, "swift as thought" (3.190.46–82): small, grey-white, with an old man's patience in the eye [DESIGN] | S27 |
+| CR_HORSE_INDRADYUMNA | King Indradyumna as a horse (3.191.5): white, courteous, one flower in the mane [DESIGN] | S27 |
+| CR_ULUKA_PRAKARAKARNA | The owl Prākārakarṇa, "whose ears are ramparts" (3.191.4–9, 25): grey, huge ear-tufts, deaf in one of them [DESIGN] | S27 |
+| CR_BAKA_NADIJANGHA | The crane Nāḍījaṅgha, "whose shanks are reeds" (3.191.9–15). A crane king of the same name is in 12.163.18 | S27 |
+| CR_BALAKA | The hen-crane that Kauśika's look burns (3.197.3–5): white, tired, a twig in her beak [DESIGN]. She falls; no flame is shown on her | S27 |
 
 ## 5. The episodes
 
@@ -356,5 +413,6 @@ Built from `src/` by `tools/build_series.py --series 1B`. The verse range is eve
 | S24 | अंक | 3.132–3.134 | 61:10 |
 | S25 | रेत का पुल | 3.135–3.139 | 69:10 |
 | S26 | जैसे बालक | 3.181–3.189 | 188:20 |
+| S27 | उससे पूछो | 3.190–3.206 | 261:00 |
 
-To come, in this order: S27 Mārkaṇḍeya, second part; S28 Skanda; S29 Mudgala; S30 Rāma; S31 Sāvitrī. The card ranges are in `06_Story_Design_P01-04/STORY_DESIGN_1B_Vana_Virata.md`, section 6.
+To come, in this order: S28 Skanda; S29 Mudgala; S30 Rāma; S31 Sāvitrī. The card ranges are in `06_Story_Design_P01-04/STORY_DESIGN_1B_Vana_Virata.md`, section 6.

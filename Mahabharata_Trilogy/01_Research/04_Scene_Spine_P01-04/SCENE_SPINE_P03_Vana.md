@@ -1339,7 +1339,7 @@ All `EXT`. The on-screen anchor is the listening circle at Kāmyaka.
 - ⚠ Not CE: App. 21 after 3.190.82 — Baka and Indra; Suhotra and Śibi on the road; the Śibi hawk-and-dove story; Śibi cooking his son. The CE hawk-and-dove is Uśīnara (VA-10-05).
 
 **VA-24-02 · Indradyumna: "A man lasts as long as his fame"** · `EXT` · CE 3.191
-- Fallen from heaven because his fame has lapsed, he is carried by Mārkaṇḍeya, as a horse, to the owl Prākārakarṇa, the crane Nāḍījaṅgha and the tortoise Akūpāra, who remembers him: the lake was dug by the hooves of the cows he gave (3.191.18). "A man lasts as long as his fame" (3.191.21). Kṛṣṇa too raised Nṛga to heaven (3.191.28).
+- Fallen from heaven because his fame has lapsed, he turns himself into a horse and carries Mārkaṇḍeya (3.191.5) to the owl Prākārakarṇa, the crane Nāḍījaṅgha and the tortoise Akūpāra, who remembers him: the lake was dug by the hooves of the cows he gave (3.191.18). "A man lasts as long as his fame" (3.191.21). Kṛṣṇa too raised Nṛga to heaven (3.191.28).
 
 **VA-24-03 · Dhundhumāra** · `EXT` · CE 3.192–3.195
 - Uttaṅka's hymn to Viṣṇu (3.192.11–19); Viṣṇu foretells that Kuvalāśva will kill Dhundhu. Śrāvasta founds Śrāvastī (3.193.4). Lines (CE): Uttaṅka: "Protecting subjects is the greater dharma" (3.193.12). Dhundhu lies under the sand-sea; his breath shakes the earth (3.193.21–22).
@@ -1356,6 +1356,15 @@ All `EXT`. The on-screen anchor is the listening circle at Kāmyaka.
 - He shows his parents as his gods (3.204.17–27); tells Kauśika to go back to his own parents, blind with grief; his past life as a brāhmaṇa cursed for shooting a sage (3.205.22–29).
 - Lines (CE): "A śūdra steadfast in self-control, truth and dharma I deem a brāhmaṇa; one becomes twice-born by conduct" (3.206.12).
 - Film: echoes Yudhiṣṭhira's answer to the python (3.177.20).
+
+**Series: `S27_Usse_Poochho.md` (25 Dec, 261:00, in four parts)** tells cards VA-24-01 to VA-24-05 whole, all 668 verses (3.190–3.206). Found while writing it:
+- The verse from heaven to Indradyumna (3.191.21) is **word for word** Yudhiṣṭhira's answer to the Yakṣa's last question (3.297.63, card of film B24). "Not being cruel is the highest dharma" (3.203.41) is his answer at 3.297.55 and 71. "Contentment is the highest happiness" (3.206.20) ↔ 3.297.53. He has heard them here. The CE does not say so.
+- The hunter's verse on truth and falsehood (3.200.3) is nearly Kṛṣṇa's to Arjuna at 8.49.29, just before Kṛṣṇa's two tales of a hunter with blind parents (Balāka) and a brāhmaṇa named Kauśika (8.49.34–46). Both are listening here.
+- 3.202.24 ≈ 6.24.67 (the wind and the boat); 3.203.36 ↔ 6.28.19 (the lamp); 3.199.3 ↔ 6.33.33 (*nimitta*); 3.202.21 ≈ 5.34.57 (the body a chariot).
+- "What does it seem to you?" is asked ten times (3.199.13–33). The hunter justifies his work in several ways and calls it dreadful himself (3.199.1).
+- Uttaṅka's desert: *sameṣu marudhanvasu* (3.193.14) stands again at 14.52.7, where Kṛṣṇa meets a sage Uttaṅka after the war.
+- Not CE: "I am no crane" (*1001, *1003); two thousand **cows** at Rantideva's (*1019; the CE has "animals"); the queen's wish that her son live (*0967). The CE does not say whether the boy lives.
+- Hard or harsh verses are kept in ACTION with their numbers and are not spoken: 3.196.20; 3.197.12–13; 3.198.24, 27, 35; 3.203.18, 23–25.
 
 ---
 

@@ -851,7 +851,7 @@ A time marker: four years done; Arjuna is due in the fifth. Useful for Part 1's 
   - Śibi cooking his son Bṛhadgarbha for a brahmin, who turns out to be Vidhātā.
   - **None of this is constituted text.**
   - The hawk-dove story in the CE is the *Uśīnara* version at 3.130–3.131. The CE names Śibi Auśīnara giving his flesh only as a one-line example, at 3.199.6.
-- **3.191 Indradyumna.** He falls from heaven because his fame on earth has lapsed. Mārkaṇḍeya, as a horse, carries him in turn to:
+- **3.191 Indradyumna.** He falls from heaven because his fame on earth has lapsed. He turns himself into a horse and carries Mārkaṇḍeya (3.191.5) in turn to:
   - the owl Prākārakarṇa on Himavat;
   - the crane Nāḍījaṅgha of Indradyumna-lake;
   - the tortoise Akūpāra, who weeps and remembers him: the lake was dug by the hooves of the cows he gave as sacrificial fees (3.191.18).
@@ -880,6 +880,7 @@ A time marker: four years done; Arjuna is due in the fifth. Useful for Part 1's 
 - The whole block is frame-story. Its only on-screen anchor is the Pāṇḍavas, Kṛṣṇa, Satyabhāmā and the sages listening at Kāmyaka. None of the embedded tales are Pāṇḍava events. A brief Mārkaṇḍeya montage at most.
 - **Do not use the Śibi hawk-and-dove from App. 21**, or the Śibi son-cooking story. If a Śibi/Uśīnara beat is wanted, the CE one is 3.130–3.131 (Uśīnara, at the Lomaśa tīrtha tour).
 - The pativratā and Dharmavyādha line "one becomes twice-born by conduct" (3.206.12) is CE. It echoes Yudhiṣṭhira's own answer to the python at 3.177.20.
+- Links, found while writing series S27: 3.191.21 = 3.297.63, word for word (the last answer at the lake); 3.203.41 ↔ 3.297.55, 71 ("not being cruel is the highest dharma"); 3.206.20 ↔ 3.297.53 (contentment); 3.200.3 ≈ 8.49.29 and the hunter and Kauśika of 8.49.34–46; 3.202.24 ≈ 6.24.67; 3.203.36 ↔ 6.28.19; 3.199.3 ↔ 6.33.33; 3.193.14 ↔ 14.52.7 (the desert of Uttaṅka). "I am no crane" (*1001, *1003) and the two thousand cows (*1019) are not CE.
 
 ## Act 25 · Mārkaṇḍeya III: the Āṅgirasa fires and the birth of Skanda: CE 3.207–3.221
 

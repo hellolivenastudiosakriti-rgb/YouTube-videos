@@ -236,6 +236,12 @@ One event, two tellings. **The first telling we film is the master.** The second
 | Sukanyā, Śaryāti's daughter | 3.122–3.123 (series S22) | 4.20.7 (film B29, Bhīma to Draupadī); 3.288.9 (film B22, Kuntī) | only the name; both heard it at the lake |
 | The four houses of Mada | 3.125.8 (series S22.39); the same four in 3.14.7 (film B05) | 16.4.14–31 (Part 4, the drinking at Prabhāsa) | a red-gold breath over the cups |
 | Śaryāti's sacrifice | 3.124 (series S22.30–40) | 7.60.18 (Part 3: Arjuna, Sātyaki, Kṛṣṇa on one chariot like Indra with the Aśvins) | three on one chariot in morning light |
+| "So long he is called a man" | 3.191.21 (series S27.36) | 3.297.63 (film B24, the last answer) | the same Hindi, letter for letter; Yudhiṣṭhira's face at the fire of Kāmyaka |
+| "Not being cruel is the highest dharma" | 3.203.41 (series S27.121); 3.206.3 (S27.132) | 3.297.55, 71 (film B24); 3.67.15 (S17) | "अक्रूरता" each time; the hunter's clean hands |
+| The hunter, the brāhmaṇa Kauśika, blind parents | 3.197–3.206 (series S27.73–136) | 8.49.28–46 (Part 3): Balāka and another Kauśika | Kṛṣṇa's one glance at 3.200.3 (S27.102). They are other people: no shared faces |
+| The empty driver's place | 3.202.22 (series S27.114) | Kṛṣṇa as charioteer (Parts 2 and 3) | a clay chariot, two clay horses, nobody at the reins |
+| Uttaṅka's desert | 3.192–3.195 (series S27.40–66) | 14.52–54 (Part 4) | one thorn tree, level sand; UTT_B, old |
+| The sand that breathes | 3.193.21–22; 3.195.21 (series S27.49, S27.62) | 17.2.2, the ocean of sand (Part 4) | the dune higher than the others |
 | "As a child with toys" | 3.31.36 (film B06, P2C02S02-03) | 3.186.83, 3.187.52–55 (film B18, P2C04S20; series S26.1, S26.85–87, S26.114) | Draupadī's face; clay toys in a dark hand; her two palms joined |
 | The child on the banyan | 3.186.82–121 (film B18, P2C04S20-01 to -04) | series S26.64–72, the same four shots with every verse around them | lips closed, a voice near the ear; two copper soles on wet white hair |
 | The crossroads and the one banyan | 3.186.36; 3.188.51 (series S26, all four parts) | the same mark, height and lens each time [DESIGN]; the crown above the single ocean stands over it | four roads, a well, a trunk; in the last age a stump with a clay bull in its roots |

@@ -478,7 +478,14 @@
    - **CE nahi hai:** Kalki ka safed ghoda/jalti talwaar; patte par baalak; machhli = Viṣṇu (CE: Prajāpati Brahmā, 3.185.48).
    - Content card: S26.52 aur S26.91 se pehle. Salah: chaar alag episodes ki tarah release.
 
-**Ab ka kadam:** Film 1A aur 1B poori; S16 se S26 poore. Aage: S27 (Mārkaṇḍeya II; VA-24-01..05, 3.190–3.206), phir S28–S31. Uske baad A12–A36 ki OTT lines.
+135. **S27 likha gaya (25 Dec): उससे पूछो, Mārkaṇḍeya II** (`03_Screenplays/Series_1B/S27_Usse_Poochho.md`, 3.190–3.206, 668 shlok, 137 scenes, 261:00, chaar bhaag: 55:25 + 49:50 + 67:05 + 88:40).
+   - **Khoj:** Indradyumna ko aakaash se mila shlok (3.191.21) **shabd-shabd** wahi hai jo Yudhiṣṭhira Yakṣa ke aakhri sawaal ke jawab mein kehte hain (3.297.63, film B24). "Akroorta param dharma hai" bhi (3.203.41 ↔ 3.297.55, 71). Hindi dono jagah ek hi. CE yeh jod nahi batata; hum bhi koi line nahi jodte.
+   - Vyaadh ka shlok "jhooth sach ho sakta hai" (3.200.3) ≈ Kṛṣṇa, 8.49.29; wahan bhi ek vyaadh (Balāka, andhe maata-pita) aur ek brahman Kauśika. Gītā jaise shlok: 3.202.24, 3.203.36, 3.199.3.
+   - **CE nahi hai:** "main bagula nahi hoon" (*1001, *1003); Rantideva ki "gaay" (*1019; CE: pashu); rani ka "beta jee uthe" (*0967).
+   - **Captain ka faisla baaki:** S27.97 (Rantideva ki rasoi) bola jaaye ya ACTION; "शूद्र" shabd S27.116, S27.130–133 mein.
+   - Purani research ki ek galti theek ki: ghoda **raja Indradyumna** bante hain, Mārkaṇḍeya nahi (3.191.5).
+
+**Ab ka kadam:** Film 1A aur 1B poori; S16 se S27 poore. Aage: S28 (Agni aur Skanda; VA-25-01..08, 3.207–3.221), phir S29–S31. Uske baad A12–A36 ki OTT lines.
 
 **आपकी तरफ़ से अभी बाकी:**
 - CE की उलझनें (दोनों Story Design फ़ाइलों का सेक्शन 7)।
@@ -653,14 +660,14 @@ The full trailer scene list for both films is in the private file `past_decision
 | Scene spines, 716 cards, every verse covered | `01_Research/04_Scene_Spine_P01-04/` + `check_coverage.py` | Done |
 | Design registers: characters and ages, props/chariots/banners, sets, creatures, reusable kits, generated reuse lists | `05_Design_Registers_P01-04/` + `tools/build_registers.py` | Done |
 | Story Design Document 1A/1B: sequences, beat/drop maps, characters, mirrors, series tables, CE knots, not-shown lists | `06_Story_Design_P01-04/` + `tools/check_story.py` | Done |
-| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **1A done:** A01–A36 (0:00–3:15: the first half, then A17–A36). **Series 1A done:** S01–S15 and S00 (`03_Screenplays/Series_1A/`). **1B:** `03_Screenplays/1B/`, **B01–B42 done (complete)**. **Series 1B:** `03_Screenplays/Series_1B/`, S16–S26 done (24 Dec), S27–S31 to come |
+| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **1A done:** A01–A36 (0:00–3:15: the first half, then A17–A36). **Series 1A done:** S01–S15 and S00 (`03_Screenplays/Series_1A/`). **1B:** `03_Screenplays/1B/`, **B01–B42 done (complete)**. **Series 1B:** `03_Screenplays/Series_1B/`, S16–S27 done (25 Dec), S28–S31 to come |
 
 ### 5. Next step: the screenplay
 
 The Story Design Documents are done, and the Captain confirmed the lengths and the long Nala and Rāma mirrors (19 Dec 2026). A04 was written first as the tone sample; then A01, A02, A03, A05, A06, A07, A08, A09, A10, A11, A12, A13, A14, A15, A16, A17, A18, A19, A20, A21, A22, A23, A24 and A25. 1A is written from 0:00 to 2:13 (the INTERVAL, then A17–A18).
 
 1. **The tone is locked** (3.7): register B, and the one Sanskrit line is the vow.
-2. **1A and 1B are done (A01–A36, B01–B42).** Next: the series episodes S27–S31 (Story Design 1B; S16–S26 are done). One file per sequence, in the same shape as A01–A36:
+2. **1A and 1B are done (A01–A36, B01–B42).** Next: the series episodes S28–S31 (Story Design 1B; S16–S27 are done). One file per sequence, in the same shape as A01–A36:
    - the screenplay;
    - a table showing where each verse of its range is used;
    - the fact-check index of its spoken lines;

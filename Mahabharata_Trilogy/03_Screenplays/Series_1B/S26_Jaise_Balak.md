@@ -2,7 +2,7 @@
 
 **Screenplay · v1 · 24 Dec 2026 · register B (locked)**
 
-- **Series:** the side stories of Film 1B. **Length:** 188:20 (114 scenes, 349 spoken lines, 7600 words; 368 of 481 verses are heard in full or in part, all 481 are used). The CE sets it.
+- **Series:** the side stories of Film 1B. **Length:** 188:20 (114 scenes, 349 spoken lines, 7597 words; 368 of 481 verses are heard in full or in part, all 481 are used). The CE sets it.
 - **Cards:** VA-23-05 to VA-23-12.
 - **CE:** 3.181.1–3.189.31 (481 verses), every verse. **Ganguli:** Vana Parva, Sections CLXXXII to CLXL.
 - **Source of every line:** the BORI e-text, read verse by verse for this episode, with the star passages *0897 to *0959.
@@ -188,7 +188,7 @@
 | S26.97 | सोलह | 155:45 | 1:30 | 57 |
 | S26.98 | बेचने का समय | 157:15 | 1:35 | 57 |
 | S26.99 | पेड़ | 158:50 | 1:40 | 41 |
-| S26.100 | कौओं की तरह | 160:30 | 1:30 | 48 |
+| S26.100 | कौओं की तरह | 160:30 | 1:30 | 45 |
 | S26.101 | फूल में फूल | 162:00 | 1:40 | 54 |
 | S26.102 | "धन के हिसाब से" | 163:40 | 1:50 | 84 |
 | S26.103 | बंद द्वार | 165:30 | 1:50 | 43 |
@@ -425,7 +425,7 @@ ACTION [DESIGN]: चौथी राह का आदमी चौराहे �
 MĀRKAṆḌEYA (MRK_A) [CE 3.181.39]:
 "तुम सब अत्यंत पराक्रमी हो, दिव्य ओज वाले, गठी हुई देह वाले; तुमने विद्याएँ अच्छी तरह पढ़ी हैं। देवताओं के काम के लिए तुम उस लोक से पृथ्वी पर आए हो।"
 
-ACTION [BRIDGE]: पाँचों स्थिर। अर्जुन की आँखें एक पल को ऊपर जाती हैं। द्रौपदी की नहीं: वे आग से आई थीं, और यह उन्होंने अभी-अभी पहली बार सबके साथ सुना है।
+ACTION [BRIDGE]: पाँचों स्थिर। अर्जुन की आँखें एक पल को ऊपर जाती हैं। द्रौपदी की नहीं: वे आग से आई थीं।
 
 MĀRKAṆḌEYA (MRK_A) [CE 3.181.40–41ab]:
 "शूर हो तुम; तप, दम और आचार में रमते हो। बड़े-बड़े काम करके, और देवताओं, ऋषियों और सब पितरों को उत्तम विधि से तृप्त करके, तुम अपने कर्मों से, क्रम से, परम स्वर्ग पाओगे, पुण्य करने वालों का घर।"
@@ -2129,7 +2129,7 @@ MĀRKAṆḌEYA (MRK_A, V.O.) [CE 3.188.59]:
 **⏱ 1:30 · BIG · इंटेंसिटी 8**
 
 MĀRKAṆḌEYA (MRK_A, V.O.) [CE 3.188.60]:
-"कुरुकुल को उठाने वाले, भागते हुए, डरे हुए द्विज नदियों की, पर्वतों की, और बीहड़ जगहों की शरण लेंगे।"
+"कुरुकुलोद्वह, भागते हुए, डरे हुए द्विज नदियों की, पर्वतों की, और बीहड़ जगहों की शरण लेंगे।"
 
 MĀRKAṆḌEYA (MRK_A, V.O.) [CE 3.188.61]:
 "राजन्, दस्युओं से पीड़ित वे श्रेष्ठ द्विज कौओं की तरह होंगे, और बुरे राजाओं के कर के बोझ से सदा दबे हुए।"
@@ -2983,7 +2983,7 @@ Every spoken line with its verse. The Sanskrit gives only the first words of eac
 | 300 | Mārkaṇḍeya | "युग का क्षय आ जाने…" | 3.188.55 | *svabhāvāt krūrakarmāṇaś* | When the wane of the age has come, all people will be cruel in their deeds by nature, and will suspect one another. |
 | 301 | Mārkaṇḍeya | "वे बिना किसी व्यथा के…" | 3.188.56 | *ārāmāṁś caiva vr̥kṣāṁś ca* | They will destroy the groves and the trees and feel no pain at it; and there will be a wasting, in the world, of the life of all that have bodies. |
 | 302 | Mārkaṇḍeya | "जब मनुष्य जीवन का अंत…" | 3.188.59 | *jīvitāntakarā raudrāḥ* | When men have become enders of life, savage and cruel, doing harm to all that breathes, then the age will draw in. |
-| 303 | Mārkaṇḍeya | "कुरुकुल को उठाने वाले, भागते…" | 3.188.60 | *āśrayiṣyanti ca nadīḥ* | Running, and in terror, the twice-born will go for shelter, upholder of the line of Kuru, to the rivers and the mountains and the rough places. |
+| 303 | Mārkaṇḍeya | "कुरुकुलोद्वह, भागते हुए, डरे हुए…" | 3.188.60 | *āśrayiṣyanti ca nadīḥ* | Running, and in terror, the twice-born will go for shelter, upholder of the line of Kuru, to the rivers and the mountains and the rough places. |
 | 304 | Mārkaṇḍeya | "राजन्, दस्युओं से पीड़ित वे…" | 3.188.61 | *dasyuprapīḍitā rājan* | Hard pressed by robbers, king, the best of the twice-born will be like crows, and for ever pressed down by bad kings under the burden of their taxes. |
 | 305 | Mārkaṇḍeya | "यह लोक उलट जाएगा, नीचे…" | 3.188.64ab | *viparītaś ca loko ’yaṁ* | And this world will be turned about, what was under on top. |
 | 306 | Mārkaṇḍeya | "राजन्, महाराज, जब फूल में…" | 3.188.68 | *puṣpe puṣpaṁ yadā rājan* | When a flower is born within a flower, king, and fruit is lodged upon fruit, great king, then the age will draw in. |
