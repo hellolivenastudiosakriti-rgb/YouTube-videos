@@ -1803,6 +1803,16 @@ The tale is `EXT`; the frame lines are `MAIN`.
 - Lines (CE), exact: Mārkaṇḍeya: "In the same way this good Draupadī too… like Sāvitrī, the lady of her house, will carry you all across" (3.283.15).
 - Film: B21.10.
 
+**Series: `S31_Ek_Hi_Baar.md` (25 Dec, 141:40, four parts)** tells cards VA-31-01 to VA-31-07 whole, all 297 verses of 3.277–3.283. Found while writing it:
+- *jīvatu satyavān ayam* (3.281.51, 53) comes back as *nakulo yakṣa jīvatu* (3.297.66, 73; film B24) and *mṛto jīvatv ayam* (14.68.20); the oath "never an untruth, not even in play" is in 3.281.97 and 14.68.19 (*svaireṣv api*).
+- Aśvapati's Madra (3.277.5) is Mādrī's country (1.105.4). Pāṇḍu too died in a flowering wood in his wife's arms (1.116.2–13).
+- The goddess Sāvitrī is the Sun's daughter and Tapatī's elder sister (1.160.7); Yama is the Sun's son (3.281.40).
+- *mitratāṁ ca puraskṛtya*, "putting friendship first" after seven steps: 3.281.22 = 3.246.35 (series S29).
+- Yama leaves out "except his life" only at 3.281.50. The first half of 3.281.51 is obscure; Ganguli finds there the argument "no sons without my husband". There is no trick in the CE.
+- Her brothers' line, the Mālavas (3.281.58), is defeated by Nakula (2.29.6) and fights for Duryodhana (6.47.16).
+- Satyavān later argues with his father against putting men to death (12.259).
+- CE silences and knots: how the two met (3.278.10); what the parents knew (3.279.7 against 3.280.4–7; 3.282.33–37); Yama came himself (3.281.15), "with his servants" (3.282.38); *vṛddhayor andhayoḥ* in the dual (3.281.87).
+
 ---
 
 ## Act 32 · Karṇa's earrings (Kuṇḍalāharaṇa) and Karṇa's birth (CE 3.284–3.294)

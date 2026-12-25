@@ -271,6 +271,18 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | SGD_A | CH_SAGARA_DEVA | The Ocean as a god, in a dream: "I am an Ikṣvāku, a kinsman of yours" (3.267.33–43) | ageless | a face of standing water, pearls in the beard, shoals over the shoulders [DESIGN]. Not King Sagara (SGR_*) | S30 |
 | SKS_A | CH_SHUKA_SARANA | Śuka and Sāraṇa, two ministers of Rāvaṇa disguised as monkeys (3.267.52–53) | ~40 | two monkeys who are more monkey than any monkey; then two embarrassed rākṣasas [DESIGN] | S30 |
 | PBV_A | CH_PRABHAVATI_TAPASI | Prabhāvatī, the ascetic in Maya's house (3.266.40–41) | ~70 | silver hair, bark cloth in a golden room; she asks no questions [DESIGN] | S30 |
+| SVR_A | CH_SAVITRI_MADRA | Sāvitrī, Aśvapati's daughter, princess of Madra (3.277.23–3.279.17) | ~18 | eyes like lotus petals, limbs like a golden image, "burning with splendour" (3.277.23, 26–27); red wool and gold of the north-west, a horsewoman's straight back, she looks at hands before faces [DESIGN]. Not the goddess (SVI_A), whose name she bears | S31 |
+| SVR_B | CH_SAVITRI_MADRA | Sāvitrī in the hermitage, on the road south and home (3.279.18–3.283.12) | ~18 to ~19 | bark cloth and ochre (3.279.18), no ornament, one ochre band in her hair [DESIGN]; from 3.280.3 thin with fasting (3.280.20), hair tied up only at 3.281.100; bare feet that are heard | S31 |
+| SVI_A | CH_SAVITRI_DEVI | The goddess Sāvitrī, who rises from the fire-offering (3.277.10–20) | ageless | TPT_A's great dark eyes in an older face: she is Tapatī's elder sister, the Sun's daughter (1.160.7); a flame that does not come down; gold looks pale beside her [DESIGN] | S31 |
+| STV_A | CH_SATYAVAN | Satyavān, also called Citrāśva, Dyumatsena's son (3.278.10–3.283.12) | ~20 | strong, dear to look at, like one of the Aśvins (3.278.17–18); bark cloth, dry clay under his nails, a small dent in the chin from a fall off a horse, a laugh without a shadow [DESIGN] | S31 |
+| DYM_A | CH_DYUMATSENA | Dyumatsena, the blind king of Śālva in the forest (3.278.7–3.280.28) | ~55 | white hair, still eyes, head a little tilted as if to a sound, a kuśa seat under a śāla tree (3.279.4) [DESIGN for the rest]. Cast a blind actor if possible | S31 |
+| DYM_B | CH_DYUMATSENA | Dyumatsena with his sight, that night (3.282.1–3.283.8) | ~55 | the same man; now the eyes run everywhere and the hands do not know what to do [DESIGN]; torn feet are not shown close | S31 |
+| DYM_C | CH_DYUMATSENA | Dyumatsena the king again (3.283.9–11) | ~55 | the crown, and the rolled kuśa mat under his arm [DESIGN] | S31 |
+| SBY_A | CH_SHAIBYA_SHALVA | Śaibyā, Dyumatsena's queen, Satyavān's mother (3.279.20–3.283.10) | ~52 | small, thin, following her husband by the hand for years; grey hair that he remembers black [DESIGN] | S31 |
+| ASP_A | CH_ASHVAPATI | Aśvapati, king of Madra, "lord of horses" (3.277.5–8) | ~42 | broad, wind-burned, rides without a saddle, hands that hold other people's children [DESIGN] | S31 |
+| ASP_B | CH_ASHVAPATI | Aśvapati after the eighteen years, Sāvitrī's father (3.277.9–3.279.16; 3.283.13) | ~60 to ~80 | the same man burned thin by a fire, smoke in his voice; a father who asks | S31 |
+| MLV_A | CH_MALAVI | Mālavī, his eldest queen (3.277.21–23; 3.281.58; 3.283.13) | ~40 | quiet, a dry smile, river-green silk [DESIGN] | S31 |
+| YAM_B | CH_YAMA | Yama as Sāvitrī sees him (3.281.8–59) | ageless | a yellow garment, a bound crest, splendid, bright as the sun; dark and clear, red-eyed, the noose in his hand (3.281.8–9); neither horns nor a buffalo: the CE has none here. YAM_A is Yama among the world-guardians, with the staff (3.42) | S31 |
 
 ## 3. New places
 
@@ -422,6 +434,11 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | LOC_LANKA_RANA | The field before Laṅkā's wall (3.268.1–3.275.49) | trampled gardens, red dust, the wall behind: white, tawny, black (3.268.28, 34) | S30 |
 | LOC_KUMBHAKARNA_GUHA | Where Kumbhakarṇa sleeps (3.270.20–28) | a cave that breathes in and out [DESIGN] | S30 |
 | LOC_GOMATI | The bank of the Gomatī, ten horse-sacrifices (3.275.69) | long rows of guests on grass, smoke, open gates | S30 |
+| LOC_RAJARSHI_TAPOVANA | The royal seers' forests of austerity (3.277.39–41) | cedar and snow, a hill river, a sea of grass; in each a hut and an old king without a crown [DESIGN] | S31 |
+| LOC_DYUMATSENA_ASHRAMA | Dyumatsena's hermitage in the holy forest (3.279.3–3.280.29; 3.282.1–3.283.9) | a śāla tree with a kuśa seat (3.279.4), a yard, a fire, one cow, a window ledge where clay horses stand, one for each full moon [DESIGN] | S31 |
+| LOC_SAVITRI_VANA | The forest of the last day (3.280.30–3.281.18; 3.281.60–108) | flowering hills, peacocks, clear rivers (3.280.30–31); by night a burned patch with one tree still glowing (3.281.76), a stand of palāśa where the path divides (3.281.107) | S31 |
+| LOC_YAMA_PATHA | The road to the south behind Yama (3.281.18–59) | the same forest losing one thing after another: birdsong, colour, shadow, wind; then black still water [DESIGN]. The CE says only "facing south" | S31 |
+| LOC_SHALVA_PURA | The Śālva king's city (3.278.10; 3.283.7–11) | seen first as a father's last sight, and at the end as a city that looks at him [DESIGN]. Not Saubha, the flying city of S16 | S31 |
 
 ## 4. New extras and creatures
 
@@ -535,6 +552,19 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | CR_KABANDHA | Kabandha: like a cloud and a hill, eyes in the chest, a great belly and mouth, huge arms (3.263.25–36); inside him Viśvāvasu (VSV_A) | S30 |
 | CR_JALA_RAKSHASI | The rākṣasī of the water whom Hanumān kills in his leap (3.266.57): a wave as high as a hill with two eyes in it [DESIGN] | S30 |
 | CR_PUSHPAKA | The flying car Puṣpaka, taken from Kubera and given back (3.259.34–35; 3.275.52–58, 68): a golden cloud with rooms, flowers that open as it rises [DESIGN]; later Kubera's seat (3.158.35) | S30 |
+| X_YAMA_KINKARA | Yama's servants (3.281.15; 3.282.38): two still shapes behind the trees that never come nearer [DESIGN] | S31 |
+| X_SAVITRI_BALA | Sāvitrī as a child, newborn and ~6, among horses (3.277.23–25) [DESIGN] | S31 |
+| X_SATYAVAN_BALA | Satyavān at ~5, the last face his father saw (3.278.8) [DESIGN] | S31 |
+| X_MADRA_MANTRI | The aged ministers who travel with Sāvitrī (3.277.37–41; 3.278.2): three old men under one parasol [DESIGN] | S31 |
+| X_MADRA_JANA | The people of Madra, who love their king (3.277.6) | S31 |
+| X_SHALVA_PRAJA | The people of Śālva, who come to fetch their king "with eyes or without eyes" (3.283.3–8) | S31 |
+| X_SUVARCHAS | Suvarcas, the first who says "Satyavān lives" (3.282.10) | S31 |
+| X_GAUTAMA_SHALVA | Gautama of the hermitages, who knows what others mean to do (3.282.11–13, 33–35). The CE does not say that he is any other Gautama | S31 |
+| X_SHISHYA_GAUTAMA | Gautama's pupil, ~14, whose voice breaks (3.282.14) [DESIGN] | S31 |
+| X_BHARADVAJA_SHALVA | Bhāradvāja of the hermitages (3.282.16) | S31 |
+| X_DALBHYA | Dālbhya (3.282.17) | S31 |
+| X_MANDAVYA_SHALVA | Māṇḍavya of the hermitages, who listens to birds (3.282.18). The CE does not say that he is the Māṇḍavya of the stake | S31 |
+| X_DHAUMYA_SHALVA | Dhaumya of the hermitages (3.282.19). Not the Pāṇḍavas' priest (DHM_A) | S31 |
 
 ## 5. The episodes
 
@@ -557,5 +587,6 @@ Built from `src/` by `tools/build_series.py --series 1B`. The verse range is eve
 | S28 | किसका बेटा? | 3.207–3.221 | 183:50 |
 | S29 | सात क़दम | 3.245–3.247 | 71:20 |
 | S30 | एक तिनका | 3.258–3.275 | 217:45 |
+| S31 | एक ही बार | 3.277–3.283 | 141:40 |
 
-To come: S31 Sāvitrī. The card ranges are in `06_Story_Design_P01-04/STORY_DESIGN_1B_Vana_Virata.md`, section 6.
+All sixteen episodes of 1B, S16 to S31, are written. The card ranges are in `06_Story_Design_P01-04/STORY_DESIGN_1B_Vana_Virata.md`, section 6.

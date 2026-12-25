@@ -1153,6 +1153,7 @@ Every C line of 3.277–3.283, all star passages *1310–*1333 printed in full (
 - Usable set pieces: Nārada's "one year" scene; the bark-dress marriage; the three-night vow; the head-in-lap death; Yama in person drawing out a thumb-sized soul; five boons in the CE order; the walk home by moonlight carrying the axe; the parents running with bleeding feet; the ministers' "sighted or blind" return.
 - The Sāvitrī story is told to Yudhiṣṭhira as a comfort about Draupadī (3.283.15). It is an embedded tale, so in a 3h film it is a candidate for cutting or a short told scene.
 - Note: in the CE, Sāvitrī does not argue Yama into a "trick"; she asks for sons by Satyavān as boon 4, and Yama's grant leads to boon 5 ("Satyavān live"), which she asks openly.
+- Links, found while writing series S31: 3.281.51, 53 ↔ 3.297.66, 73–74 ↔ 14.68.20 ("let him live"); 3.281.97 ↔ 14.68.19 (the same oath); 3.281.22 = 3.246.35 (seven steps, *mitratāṁ ca puraskr̥tya*); 3.277.5 ↔ 1.105.4 (Madra, Mādrī's country); 3.277.10 ↔ 1.160.7 and 3.281.40 (the goddess and Yama are both the Sun's children); 3.281.58 ↔ 2.29.6; 6.47.16 (the Mālavas); 3.283.5 ↔ 1.102.23 (a blind king); 3.278.10 ↔ 12.259 (Satyavān against killing); 3.277.2 ↔ 3.283.15 ("carried us across", "will carry you across").
 
 ## Block 32 · Kuṇḍalāharaṇa (Karṇa's earrings): CE 3.284–3.294 (L1 26122–26821)
 ### Read

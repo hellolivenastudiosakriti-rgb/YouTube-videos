@@ -258,6 +258,12 @@ One event, two tellings. **The first telling we film is the master.** The second
 | The heap of bones, the milk-rice | 3.264.69 (series S30.53, Trijaṭā's dream) | 5.141.30 (Part 2, Karṇa's dream) | white hill, white bowl, one man eating calmly |
 | The five elements | 3.274.30 (series S30.100) | 3.275.24 (S30.104) | they leave one body; they stay in the other |
 | Sītā's name in a kitchen | 3.258–3.275 (series S30) | 4.20.9–10 (film B29) | Draupadī has heard it all already, in one night |
+| "Let him live" | 3.281.51, 53 (film B21; series S31.45) | 3.297.66, 73–74 (film B24); 14.68.20 (Part 4) | the same Hindi verb, "जीवित हो"; Yudhiṣṭhira's lips move here first |
+| "Never an untruth, not even in play" | 3.281.97 (series S31.53) | 14.68.19 (Part 4, Kṛṣṇa) | the same Hindi for the oath: "हँसी में भी… झूठ" |
+| Seven steps | 3.246.35 (series S29) | 3.281.22 (series S31.38) | the same saying, once to a messenger of heaven, once to Yama |
+| A flowering wood, his head in her arms | 1.116.2–13 (film A09, `P1C02S66-07`, `P1C02S67-05`) | 3.281.6 (series S31.34) | the twins' faces by the lamp |
+| "Carried across" | 2.64.3 (film A34); 3.277.2 (film B21) | 3.283.15 (film B21; series S31.67) | "पार" each time |
+| Clay horses, twelve and one [DESIGN] | series S31.24–25 | S31.64; the thirteenth year (3.284.5; film B22) | the last horse stands on four legs only after the return |
 | "So long he is called a man" | 3.191.21 (series S27.36) | 3.297.63 (film B24, the last answer) | the same Hindi, letter for letter; Yudhiṣṭhira's face at the fire of Kāmyaka |
 | "Not being cruel is the highest dharma" | 3.203.41 (series S27.121); 3.206.3 (S27.132) | 3.297.55, 71 (film B24); 3.67.15 (S17) | "अक्रूरता" each time; the hunter's clean hands |
 | The hunter, the brāhmaṇa Kauśika, blind parents | 3.197–3.206 (series S27.73–136) | 8.49.28–46 (Part 3): Balāka and another Kauśika | Kṛṣṇa's one glance at 3.200.3 (S27.102). They are other people: no shared faces |
