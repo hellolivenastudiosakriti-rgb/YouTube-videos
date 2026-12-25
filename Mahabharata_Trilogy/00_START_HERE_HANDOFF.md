@@ -513,7 +513,11 @@
    - **CE nahi:** "aapke doot aate hain, aap swayam kyun?" (*1320), vaṭa-vṛkṣa aur vrat, bhainsa, phalaśruti (*1333).
    - **Captain ka faisla baaki:** bina shabd ki pehli mulaqaat (S31.11) aur terah mitti ke ghode [DESIGN] rakhein?; help-line card; Dyumatsena ke liye drishtiheen abhineta.
 
-**Ab ka kadam:** Film 1A aur 1B poori; series S01–S31 poori. Aage: A12–A36 ki OTT lines (lagbhag 1,700 shlok; A13 mein 1.127.12–13 zaroor).
+140. **Captain ka faisla (25 Dec):** S16–S31 default branch par (ho gaya, `878a061`). **A12–A36 ki OTT lines ROKI hui hain:** Captain ne apne doosre Claude account mein final script thodi badli hai. Woh badli hui script abhi is repo mein **nahi** hai; aane par pehle CE se jaanch, phir Story Design, production aur Continuity Bible usse milaana.
+   - 1B ka poora zip Captain ko diya (`Mahabharata_1B_Complete_25Dec2026.zip`), 1A wale zip ke dhaanche mein.
+   - Parva 5–18 ka film-naksha: `00_PLAN_P05-18_FILMS.md` (2A = 5+6, 2B = 7, 3A = 8–10, 3B = 11–18). **Prastaav hai, "haan" ka intezaar.**
+
+**Ab ka kadam:** Film 1A aur 1B poori; series S01–S31 poori. Captain ki "haan" ke baad Parva 5 (Udyoga) ka poora padhna. OTT lines (A12–A36, lagbhag 1,700 shlok; A13 mein 1.127.12–13) Captain ke kehne par hi.
 
 **आपकी तरफ़ से अभी बाकी:**
 - CE की उलझनें (दोनों Story Design फ़ाइलों का सेक्शन 7)।
@@ -695,7 +699,7 @@ The full trailer scene list for both films is in the private file `past_decision
 The Story Design Documents are done, and the Captain confirmed the lengths and the long Nala and Rāma mirrors (19 Dec 2026). A04 was written first as the tone sample; then A01, A02, A03, A05, A06, A07, A08, A09, A10, A11, A12, A13, A14, A15, A16, A17, A18, A19, A20, A21, A22, A23, A24 and A25. 1A is written from 0:00 to 2:13 (the INTERVAL, then A17–A18).
 
 1. **The tone is locked** (3.7): register B, and the one Sanskrit line is the vow.
-2. **1A and 1B are done (A01–A36, B01–B42).** The series S01–S31 is done too. Next: the OTT lines of A12–A36 (speech verses that the film has only as ACTION; A13 must bring back 1.127.12–13). One file per sequence, in the same shape as A01–A36:
+2. **1A and 1B are done (A01–A36, B01–B42).** The series S01–S31 is done too. The OTT lines of A12–A36 are ON HOLD (25 Dec: the Captain has changed the final script in another account). Next, once the Captain agrees to `00_PLAN_P05-18_FILMS.md`: read Parva 5. One file per sequence, in the same shape as A01–A36:
    - the screenplay;
    - a table showing where each verse of its range is used;
    - the fact-check index of its spoken lines;
