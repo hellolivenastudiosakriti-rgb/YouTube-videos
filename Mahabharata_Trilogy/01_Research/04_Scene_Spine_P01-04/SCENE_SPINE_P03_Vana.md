@@ -1398,6 +1398,16 @@ All `EXT`. Nothing here is a Pāṇḍava event.
 - At Rudra's procession to Bhadravaṭa, Mahiṣa seizes the yoke of Rudra's chariot; Rudra "remembers Skanda"; Skanda's spear splits Mahiṣa's head (3.221.65–66). He conquers the three worlds in one day (3.221.79).
 - ⚠ Not CE: Mahiṣa's fallen head blocking the way to the Uttarakurus (*1088). In this CE account it is Skanda, not Durgā, who kills Mahiṣa.
 
+**Series: `S28_Kiska_Beta.md` (25 Dec, 183:50, in five parts)** tells cards VA-25-01 to VA-25-08 whole, all 488 verses (3.207–3.221). Found while writing it:
+- Yudhiṣṭhira's question (3.207.4) is almost the list Duryodhana gave in the arena when he defended Karṇa's birth (1.127.13). That verse was cut from film A13 for time; **bring it back in the OTT lines of A13**.
+- Skanda's armour is "born with him" (*sahaja*, 3.218.33), as Karṇa's is (*sahajaṁ kavacam*, 1.104.11). Here Indra bows to the one who wears it (3.216.14); at 3.294 he comes to beg it of Karṇa (film B22). Skanda refuses Indra's throne (3.218.14); Karṇa will refuse the kingdom (5.139.21–22). The CE does not link the two.
+- Indra's warning to Skanda (3.218.16–18: people will divide us, the world will split in two, there will be war), heard by Yudhiṣṭhira.
+- Mahiṣa: only a name and "his great head" (3.221.66); no buffalo shape is described. Skanda kills him wherever the CE speaks of it: 3.221.66; 7.141.15; 9.45.65.
+- 3.221.21cd belongs with 3.221.22: "he whose word the gods obey at the head of the army" is Piṅgala.
+- Not in these chapters: a peacock (the banner is a cock, 3.218.32), Tāraka, Gaṅgā as mother, Durgā. Skanda marries (3.218.46).
+- Mind and illness: a mind upset by the humours has its remedy "according to the science" (3.219.53); one upset by fear, in steadiness (3.219.54).
+- Verses kept in ACTION with their numbers and not spoken: 3.211.27, 31; 3.213.42–49; 3.214.2, 6–7; 3.217.1; 3.218.27; 3.219.19, 24–38; 3.220.10–12, 16; 3.221.68–69, 75.
+
 ---
 
 ## Act 26 · Draupadī and Satyabhāmā; Kṛṣṇa leaves (CE 3.222–3.224)

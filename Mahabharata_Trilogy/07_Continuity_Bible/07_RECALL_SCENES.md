@@ -236,6 +236,14 @@ One event, two tellings. **The first telling we film is the master.** The second
 | Sukanyā, Śaryāti's daughter | 3.122–3.123 (series S22) | 4.20.7 (film B29, Bhīma to Draupadī); 3.288.9 (film B22, Kuntī) | only the name; both heard it at the lake |
 | The four houses of Mada | 3.125.8 (series S22.39); the same four in 3.14.7 (film B05) | 16.4.14–31 (Part 4, the drinking at Prabhāsa) | a red-gold breath over the cups |
 | Śaryāti's sacrifice | 3.124 (series S22.30–40) | 7.60.18 (Part 3: Arjuna, Sātyaki, Kṛṣṇa on one chariot like Indra with the Aśvins) | three on one chariot in morning light |
+| Whose son? | 1.127.13 (arena; cut from film A13, to come back in its OTT lines); 3.207.4 (series S28.1) | 9.45.85–86 (Part 3) | Arjuna's face, no line |
+| The armour born with him | 3.218.33 (series S28.62) | 1.104.11; the arena `P1C03S45-05`; 3.294 (film B22, Indra begs it) | gold sinking into skin like water into sand; for Karṇa it never sinks in |
+| "I am your servant" | 3.218.14 (series S28.58) | 1.94.79 (A04, a throne given up); 5.139.21–22 (Part 2, Karṇa) | a young man in front of a throne that is offered him |
+| "The world will split in two" | 3.218.16–18 (series S28.58) | Part 2: two camps, two armies | Yudhiṣṭhira's fingers locked together |
+| "Among generals I am Skanda" | 3.221.70 (series S28.90) | 6.32.24 (Part 2); 7.5.37 (Part 3, Droṇa consecrated) | the small clay spear on Kṛṣṇa's palm |
+| The six stars | 3.219.11 (series S28.68) | every autumn night after it | a small cluster in the east; one tiny star beside one of the seven in the north |
+| *svāhā* | 1.7.13 (S03); 3.220.5–6 (series S28.77) | every fire offering in all four parts | the flame leans once, as if two faces were in it; soot on fingertips |
+| Heard of as dead | 3.211.28 (series S28.19) | 1.137.15 (film A16) | a man with a bundle at his own gate |
 | "So long he is called a man" | 3.191.21 (series S27.36) | 3.297.63 (film B24, the last answer) | the same Hindi, letter for letter; Yudhiṣṭhira's face at the fire of Kāmyaka |
 | "Not being cruel is the highest dharma" | 3.203.41 (series S27.121); 3.206.3 (S27.132) | 3.297.55, 71 (film B24); 3.67.15 (S17) | "अक्रूरता" each time; the hunter's clean hands |
 | The hunter, the brāhmaṇa Kauśika, blind parents | 3.197–3.206 (series S27.73–136) | 8.49.28–46 (Part 3): Balāka and another Kauśika | Kṛṣṇa's one glance at 3.200.3 (S27.102). They are other people: no shared faces |

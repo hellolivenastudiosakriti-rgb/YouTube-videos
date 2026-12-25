@@ -485,7 +485,14 @@
    - **Captain ka faisla baaki:** S27.97 (Rantideva ki rasoi) bola jaaye ya ACTION; "शूद्र" shabd S27.116, S27.130–133 mein.
    - Purani research ki ek galti theek ki: ghoda **raja Indradyumna** bante hain, Mārkaṇḍeya nahi (3.191.5).
 
-**Ab ka kadam:** Film 1A aur 1B poori; S16 se S27 poore. Aage: S28 (Agni aur Skanda; VA-25-01..08, 3.207–3.221), phir S29–S31. Uske baad A12–A36 ki OTT lines.
+136. **S28 likha gaya (25 Dec): किसका बेटा?, Agni aur Skanda** (`03_Screenplays/Series_1B/S28_Kiska_Beta.md`, 3.207–3.221, 488 shlok, 93 scenes, 183:50, paanch bhaag: 46:25 + 44:00 + 32:20 + 32:30 + 28:35).
+   - **Khoj:** Skanda ↔ Karṇa. Duryodhana ne Karṇa ke bachaav mein isi Guha ke janm ki soochi di thi (1.127.13); dono ka kavach "saath janma" hai (3.218.33; 1.104.11); yahan Indra kavach wale ke aage jhukte hain, 3.294 mein wahi kavach maangte hain. **1.127.13 film A13 se kata hua hai: OTT lines mein lautaana hai.**
+   - Indra ki chetaavani: "log hum mein phoot daalenge, duniya do ho jaayegi, yuddh hoga" (3.218.16–18). Skanda: "main to aapka sevak hoon" (3.218.14).
+   - **Mahiṣa ko Skanda maarte hain** (3.221.66; 7.141.15; 9.45.65). CE mein Durgā kahin yeh nahi kartin. Mahiṣa ka bhainsa-roop CE nahi batata.
+   - **Yahan nahi hai:** mor (jhanda murga hai, 3.218.32), Tāraka, Gaṅgā maa ke roop mein. *1088, *1087, *1065 CE nahi.
+   - **Captain ka faisla baaki:** S28.72–73 (3.219.24–43, shishuon ke "graha") jaise likhe hain waise rakhein ya chhote karein; S28.74–75 ke liye mansik swaasthya visheshagya ki salah aur help-line card.
+
+**Ab ka kadam:** Film 1A aur 1B poori; S16 se S28 poore. Aage: S29 (Mudgala; VA-28-02, 03), phir S30 (Rāma) aur S31 (Sāvitrī). Uske baad A12–A36 ki OTT lines (A13 mein 1.127.12–13 zaroor).
 
 **आपकी तरफ़ से अभी बाकी:**
 - CE की उलझनें (दोनों Story Design फ़ाइलों का सेक्शन 7)।
@@ -660,14 +667,14 @@ The full trailer scene list for both films is in the private file `past_decision
 | Scene spines, 716 cards, every verse covered | `01_Research/04_Scene_Spine_P01-04/` + `check_coverage.py` | Done |
 | Design registers: characters and ages, props/chariots/banners, sets, creatures, reusable kits, generated reuse lists | `05_Design_Registers_P01-04/` + `tools/build_registers.py` | Done |
 | Story Design Document 1A/1B: sequences, beat/drop maps, characters, mirrors, series tables, CE knots, not-shown lists | `06_Story_Design_P01-04/` + `tools/check_story.py` | Done |
-| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **1A done:** A01–A36 (0:00–3:15: the first half, then A17–A36). **Series 1A done:** S01–S15 and S00 (`03_Screenplays/Series_1A/`). **1B:** `03_Screenplays/1B/`, **B01–B42 done (complete)**. **Series 1B:** `03_Screenplays/Series_1B/`, S16–S27 done (25 Dec), S28–S31 to come |
+| Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **1A done:** A01–A36 (0:00–3:15: the first half, then A17–A36). **Series 1A done:** S01–S15 and S00 (`03_Screenplays/Series_1A/`). **1B:** `03_Screenplays/1B/`, **B01–B42 done (complete)**. **Series 1B:** `03_Screenplays/Series_1B/`, S16–S28 done (25 Dec), S29–S31 to come |
 
 ### 5. Next step: the screenplay
 
 The Story Design Documents are done, and the Captain confirmed the lengths and the long Nala and Rāma mirrors (19 Dec 2026). A04 was written first as the tone sample; then A01, A02, A03, A05, A06, A07, A08, A09, A10, A11, A12, A13, A14, A15, A16, A17, A18, A19, A20, A21, A22, A23, A24 and A25. 1A is written from 0:00 to 2:13 (the INTERVAL, then A17–A18).
 
 1. **The tone is locked** (3.7): register B, and the one Sanskrit line is the vow.
-2. **1A and 1B are done (A01–A36, B01–B42).** Next: the series episodes S28–S31 (Story Design 1B; S16–S27 are done). One file per sequence, in the same shape as A01–A36:
+2. **1A and 1B are done (A01–A36, B01–B42).** Next: the series episodes S29–S31 (Story Design 1B; S16–S28 are done). One file per sequence, in the same shape as A01–A36:
    - the screenplay;
    - a table showing where each verse of its range is used;
    - the fact-check index of its spoken lines;

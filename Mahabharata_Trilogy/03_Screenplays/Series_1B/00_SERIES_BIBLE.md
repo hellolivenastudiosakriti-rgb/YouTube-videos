@@ -197,6 +197,25 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | VDM_A | CH_VIDDHA_MUNI | The sage struck by the arrow (3.205.25–3.206.7) | ~60 | a dark deerskin, grey locks; anger, and behind it pity [DESIGN]. He lives (3.206.7) | S27 |
 | KPT_A | CH_KAUSHIKA_PITA | Kauśika's father, blind with grief (3.205.7–8; 3.206.30) | ~66 | thin, a hand on a rope tied from door to well [DESIGN] | S27 |
 | KMT_A | CH_KAUSHIKA_MATA | Kauśika's mother, blind with grief (3.205.7–8; 3.206.30) | ~62 | sews patches by touch [DESIGN] | S27 |
+| AGN_C | CH_AGNI | Agni, "the wonderful one" (*adbhuta*), who carries the offerings (3.207.6–19; 3.212.7–19; 3.213.40–3.214.7; 3.215.19–20) | ageless, ~35 | the face of AGN_A before the matted hair: tawny, smooth-chinned, copper cloth, no ornament; there is always light on his face from below, as if he were bending over a fire; when he is tired the light is only a red edge on his nails [DESIGN] | S28 |
+| NGM_A | CH_NAIGAMEYA | Agni goat-faced, with a crowd of children (3.215.23; 3.217.3, 11) | — | a mild brown goat's face on AGN_C's body, amber eyes with level pupils, a string of clay toys round the neck; tender, never comic at his cost [DESIGN] | S28 |
+| ANR_A | CH_ANGIRAS | Aṅgiras, who became fire (3.207.2–19; 3.212.15) | ~60 | spare, upright, white bark cloth, a face lit from inside like a lamp behind horn [DESIGN] | S28 |
+| ATV_A | CH_ATHARVAN | Atharvan, who churned the sea (3.212.8–19) | ~45 | broad, dark, short beard, the scarred hands of a man who makes fire by rubbing wood [DESIGN] | S28 |
+| SVH_A | CH_SVAHA | Svāhā, daughter of Dakṣa, who has loved Agni since she was a child (3.213.50; 3.214.10–3.215.6; 3.220.1–7) | ageless, ~25 | ash-grey cotton with one flame-coloured thread, hair always a little loose, soot on her fingertips; people walk past her [DESIGN] | S28 |
+| SVH_B | CH_SVAHA | Svāhā in the forms of six of the seven sages' wives, one after another (3.214.1–15) | — | the look of each wife in turn; under every one of them the soot stays on her fingertips [DESIGN] | S28 |
+| SIV_A | CH_SHIVA_ANGIRASI | Śivā, Aṅgiras' wife, first of the six (3.214.1–3; 3.219.1–11) | ~32 | rust-red cotton, a grinding-stone callus, a straight gaze [DESIGN] | S28 |
+| ARD_A | CH_ARUNDHATI | Arundhatī, wife of Vasiṣṭha, whose form cannot be taken (3.214.14; 3.215.5) | ~40 | undyed cotton, no ornament, a lamp in her hand; the light does not flicker near her [DESIGN] | S28 |
+| DVN_A | CH_DEVASENA | Devasenā, "army of the gods", daughter of Prajāpati (3.213.7–37; 3.218.42–48) | ageless, ~22 | sea-white silk, a bruise on one wrist in the first scene, a soldier's way of standing still [DESIGN] | S28 |
+| DTS_A | CH_DAITYASENA | Daityasenā, "army of the daityas", her sister, who wanted Keśin (3.213.16–19) | ~22 | the same face in dark copper silk, laughing over her shoulder [DESIGN] | S28 |
+| KES_A | CH_KESHIN | Keśin the asura (3.213.8–18) | — | a mountain streaked with ores (3.213.9): black, red and ochre skin, a crown, a mace, long hair (his name) [DESIGN] | S28 |
+| SKD_A | CH_SKANDA | Skanda, new-born to five days old (3.214.16–3.215.23) | looks 0 to ~8 | one body, one neck, six heads (3.214.17): the six are six directions of one gaze and are never all in the same focus [DESIGN]; twelve arms, seen only while they are doing something; gold-brown skin, red cloth, mass of small curls | S28 |
+| SKD_B | CH_SKANDA | Skanda on the sixth day and after, "a youth" (*yuvānam*, 3.218.3; 3.216–3.221) | looks ~20 | golden mail that is part of his body (3.218.33), gold garland, gold crest and crown, gold eyes, sharp teeth, two spotless red cloths (3.218.1–2, 31), a spear; at rest the camera sees one face [DESIGN] | S28 |
+| VKH_A | CH_VISHAKHA | Viśākha, born from the wound of the thunderbolt (3.216.13; 3.217.2; 3.220.19) | ~20 | golden mail, a spear, bright ear-rings (3.216.13); Skanda's face without the smile [DESIGN] | S28 |
+| KRJ_A | CH_KRODHAJA_MATA | The Mother born of anger, spike in hand, Skanda's nurse (3.215.21) | ~50 | huge, black-browed, an iron spike; the gentlest hands in the film [DESIGN] | S28 |
+| LTN_A | CH_LOHITAYANI | The daughter of the red sea, Lohitāyani (3.215.22; 3.219.39) | ~45 | wet red-brown skin, red weed in her hair, a drinker of blood who holds a child as if he were glass [DESIGN] | S28 |
+| VNT_B | CH_VINATA | Vinatā, mother of Garuḍa, who asks Skanda to be her son (3.219.12–13); Śakuni when she is a seizer (3.219.26) | ~70 | the face of VNT_A grown old, a feather-grey shawl, a head that turns like a bird's [DESIGN] | S28 |
+| MHS_A | CH_MAHISHA | Mahiṣa the dānava (3.221.52–66) | — | a giant, black as wet slate, a bull's neck and brow, horns as part of his helmet or of his head: one cannot tell [DESIGN]. The CE gives only his name, which means buffalo, and "his great head" (3.221.66) | S28 |
+| PNG_A | CH_PINGALA | Piṅgala, lord of yakṣas, Rudra's friend, who carries the banner and works in the burning-ground (3.221.22) | ~50 | tawny, ash to the elbows, a cheerful walk [DESIGN] | S28 |
 
 ## 3. New places
 
@@ -307,6 +326,18 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | LOC_DEHA | Inside a human body (3.203.15–27) | a night country: a fire on a high hill, ten rivers from a red lake, winds that do not stop [DESIGN, from the verses] | S27 |
 | LOC_VIDDHA_ASHRAMA | The hermitage by the hunting ground (3.205.24–3.206.7) | morning mist, black antelopes, one that is not an antelope | S27 |
 | LOC_KAUSHIKA_GRIHA | The house Kauśika left (3.205.7–8; 3.206.30) | a small swept house, a rope from the door to the well, a lamp that nobody in it can see [DESIGN] | S27 |
+| LOC_ANGIRAS_ASHRAMA | Aṅgiras' hermitage, where the light is (3.207.7–17) | a hut that throws shadows outward at midnight [DESIGN] | S28 |
+| LOC_AGNI_VANA | The forest into which Agni goes, twice (3.207.6, 9–12; 3.213.49–3.214.7) | wet, dark, very green; nothing in it is dry enough to burn [DESIGN] | S28 |
+| LOC_AGNI_SAGARA | The sea where fire hides (3.212.7–19) | black water with one coal moving under it; shoals of silver fish | S28 |
+| LOC_DHATU_GARBHA | Under the earth, where Agni's body becomes ores (3.212.12–15) | veins of gold, crystal, emerald, black iron, mica and coral that light up as something passes [DESIGN, from the verses] | S28 |
+| LOC_YAJNA_BHUMI | The sacrificing-ground of many fires (3.207.20–3.212.6) | rows of brick altars at dusk, one a bird with two wings (3.210.17), a different flame on each; beside it a village where every house has its own hearth [DESIGN] | S28 |
+| LOC_MANASA_SHAILA | The Mānasa mountain (3.213.6–25) | cold high meadows above cloud, a cliff, a lake like an eye [DESIGN] | S28 |
+| LOC_UDAYA_GIRI | The mountain of sunrise (3.213.26–33) | black rock on the edge of a red sea; sun and moon come up together | S28 |
+| LOC_SAPTARSHI_ASHRAMA | The seven sages' sacrifice and their seven hermitages (3.213.37–49; 3.215.5–12) | seven huts in a half circle round one great fire, seven household fires, seven doors [DESIGN] | S28 |
+| LOC_SHVETA_PARVATA | The White Mountain (3.214.10–3.220.27) | white rock, thickets of reeds, a golden pit on the summit, seven-headed serpents "with poison in their eyes" round its foot; after the consecration it is all flower (3.220.23–24) | S28 |
+| LOC_CHAITRARATHA | The wood Caitraratha, where people talk (3.215.2–3, 6) | clearings, a well, small groups with their heads together [DESIGN] | S28 |
+| LOC_BHADRAVATA_PATH | The road through the sky to Bhadravaṭa (3.221.1–28) | cloud as a floor, a thousand lions, a procession from one edge of the world to the other | S28 |
+| LOC_DEVASURA_RANA | The battlefield under Rudra's road (3.221.29–72) | a red plain under a burning sky; then darkness; then one gold light | S28 |
 
 ## 4. New extras and creatures
 
@@ -395,6 +426,17 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | CR_ULUKA_PRAKARAKARNA | The owl Prākārakarṇa, "whose ears are ramparts" (3.191.4–9, 25): grey, huge ear-tufts, deaf in one of them [DESIGN] | S27 |
 | CR_BAKA_NADIJANGHA | The crane Nāḍījaṅgha, "whose shanks are reeds" (3.191.9–15). A crane king of the same name is in 12.163.18 | S27 |
 | CR_BALAKA | The hen-crane that Kauśika's look burns (3.197.3–5): white, tired, a twig in her beak [DESIGN]. She falls; no flame is shown on her | S27 |
+| X_KRITTIKA | Six wives of the seven sages: Śivā (SIV_A) and five whom the CE does not name; cast out, then the Kṛttikās (3.213.42–3.219.11): six ages, six colours of plain cotton, one way of walking together [DESIGN] | S28 |
+| X_YAJNAMUSH | The fifteen thieves of the sacrifice, in three gangs of five (3.210.10–17): smoke-coloured, long-fingered, the gangs told apart by build, by smile and by armour [DESIGN, from their names] | S28 |
+| X_MATRI_GANA | The Mothers of the world (3.215.16–22; 3.219.14–23): every age, every colour, every kind of face, some with beaks, some with spears; dread first, then arms that ache [DESIGN] | S28 |
+| X_SKANDA_KUMARA | The boys and girls born from the stroke of the thunderbolt, and the seizers (*graha*) (3.217.1–10; 3.219.24–42): seen only as long shadows of children with no child in front of them [DESIGN] | S28 |
+| X_SKANDA_PARISHADA | Skanda's followers "of every colour" (3.214.29; 3.216.1–2; 3.220.12, 21; 3.221.68–69): people and beings who came to him frightened and stayed | S28 |
+| X_RUDRA_YATRA | Those who walk in Rudra's procession (3.221.5–23): Jambhaka yakṣas with garlands, Maruts, Vasus, Rudras, the hundred diseases with Yama, rivers, trees, stars, the young of the gods, the Sciences as women | S28 |
+| CR_KUKKUTA | The great cock with the copper crest, "strongest of the strong" (3.214.23–24), afterwards the red banner on Skanda's chariot, Agni's gift (3.218.32) | S28 |
+| CR_GAJA_CITRA | Citra and Airāvata, "two great nāgas" (3.214.22–23), taken here as elephants, since Airāvata is one (3.216.3); the child holds one in each hand | S28 |
+| CR_GARUDI | The she-kite, "golden-feathered", that is Svāhā (3.214.9–12; 3.215.3–4) | S28 |
+| CR_LION_RUDRA | The thousand lions of Rudra's chariot, with beautiful manes, who seem to drink the sky (3.221.2–3) | S28 |
+| CR_MATSYA_AGNI | The fish who told where fire was hiding (3.212.9–10) | S28 |
 
 ## 5. The episodes
 
@@ -414,5 +456,6 @@ Built from `src/` by `tools/build_series.py --series 1B`. The verse range is eve
 | S25 | रेत का पुल | 3.135–3.139 | 69:10 |
 | S26 | जैसे बालक | 3.181–3.189 | 188:20 |
 | S27 | उससे पूछो | 3.190–3.206 | 261:00 |
+| S28 | किसका बेटा? | 3.207–3.221 | 183:50 |
 
-To come, in this order: S28 Skanda; S29 Mudgala; S30 Rāma; S31 Sāvitrī. The card ranges are in `06_Story_Design_P01-04/STORY_DESIGN_1B_Vana_Virata.md`, section 6.
+To come, in this order: S29 Mudgala; S30 Rāma; S31 Sāvitrī. The card ranges are in `06_Story_Design_P01-04/STORY_DESIGN_1B_Vana_Virata.md`, section 6.

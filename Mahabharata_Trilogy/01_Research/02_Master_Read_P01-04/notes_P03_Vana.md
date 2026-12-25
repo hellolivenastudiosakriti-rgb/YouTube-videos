@@ -775,7 +775,7 @@ Every C/S line, plus stars *0960–*1046 and Appendix I No. 21. App. 21 is 314 l
 
 ## Block 25 · Mārkaṇḍeya III: the Āṅgirasa fires and the birth of Skanda: CE 3.207–3.221 (L1 19633–20884)
 ### Read
-Every C/S line, plus stars *1047–*1091 and App. 22 (67 lines after 3.221.80: Yudhiṣṭhira asks for Skanda's names; a name-list and hymn). App. 22 is not CE.
+Every C/S line, plus stars *1047–*1091 and App. 22 (63 lines after 3.221.80: Yudhiṣṭhira asks for Skanda's names; a name-list and hymn). App. 22 is not CE.
 ### What the CE says
 - **3.207–3.212: the fires.**
   - Agni, eclipsed by Aṅgiras' tapas, hands over his office. Aṅgiras asks to be his first son; Bṛhaspati is Aṅgiras' son.
@@ -806,6 +806,7 @@ Every C/S line, plus stars *1047–*1091 and App. 22 (67 lines after 3.221.80: Y
 ### For the film (CE-only)
 - Pure frame-story. Nothing in it is a Pāṇḍava event, and it can be cut entirely.
 - Note for any bible claim: in this CE account **Skanda kills Mahiṣa** (3.221.66). There is no Durgā here.
+- Links, found while writing series S28: 3.207.4 ↔ 1.127.13 (whose son is Guha?); 3.218.33 ↔ 1.104.11 (armour "born with him": Skanda, Karṇa); 3.218.14 ↔ 5.139.21–22 (a throne refused); 3.218.16–18 (division makes war); 3.220.5–6 ↔ 1.7.13 (the word *svāhā*); 3.211.28 ↔ 1.137.15 (the living heard of as dead). Later: 6.32.24; 7.5.37; 6.107.44; 7.141.15; 7.35.41; 7.38.2; 6.117.3; 5.163.21. Other tellings of the birth: 9.43–45; 13.84–86; 1.60.22–23. *1088 (the head that blocks the Uttarakurus), *1087 (Rudra calls Skanda) and *1065 ("I cannot kill a child") are not CE.
 
 ## Block 26 · Draupadī and Satyabhāmā; Kṛṣṇa leaves: CE 3.222–3.224 (L1 20885–21080)
 ### Read
