@@ -125,39 +125,52 @@ UD-08-07 · Title · TAG · CE ref
 - The same hall of Virāṭa, rich with gems and garlands. In front: Virāṭa and Drupada, and an old man honoured by the kings, a grandfather (1.3, not named), with Rāma and Janārdana. By the king of Pañcāla: Sātyaki and Balarāma. By the king of Matsya: Kṛṣṇa and Yudhiṣṭhira (1.4). Drupada's sons, Bhīma, Arjuna, the twins, Pradyumna, Sāmba, Virāṭa's son, Abhimanyu (1.5). Draupadī's sons, boys, on gold-inlaid seats (1.6).
 - They talk of this and that, then sit thinking for a moment, all looking at Kṛṣṇa (1.8–9).
 - Film: the last image of 1B (P2C06S87-03) is this room. Same seats, no new look.
+- Narration (CE), exact: Vaiśaṃpāyana: 5.1.1.
+- Film: C02.1.
 
 **UD-01-02 · Kṛṣṇa: "nobody knows Duryodhana's mind"** · `MAIN` · CE 5.1.10–25
 - He tells the kings what they already know: the dice won by a trick, the thirteen years kept in truth, the attempts on the brothers' lives as children (1.10–18). He asks them to think what is good for Yudhiṣṭhira and for Duryodhana (1.12–13).
 - Lines (CE): Kṛṣṇa: "By unrighteousness he would not want even the kingdom of the gods; with righteousness he would wish for lordship in some one village" (1.14). "What Duryodhana's mind is, what he will do, is not truly known" (1.23). "So let a man go from here, righteous, clean, of good family, careful: an envoy able to calm them, for half the kingdom to be given to Yudhiṣṭhira" (1.24).
 - Film: the first offer of the film is **half the kingdom**.
+- Lines (CE), added for C02: Kṛṣṇa 1.10; 1.13.
+- Film: C02.2.
 
 **UD-01-03 · Balarāma: "in that Śakuni had no fault"** · `MAIN` · CE 5.2
 - He praises the plan. The envoy must bow to every elder and speak humbly; the wealth is in the others' hands (2.4–8).
 - Lines (CE): Balarāma: "There were other gamblers there, by thousands, whom Yudhiṣṭhira could have beaten; he passed them by and called Saubala alone to the game" (2.10). "He grew hot and was beaten by force; in that Śakuni had no fault" (2.11).
 - While Balarāma is still speaking, Sātyaki leaps up, angry (2.13).
 - Film: the brother who will take no side blames the victim, gently. Plant for 154.
+- Film: C02.3. Sātyaki and Balarāma share a seat (1.4).
 
 **UD-01-04 · Sātyaki: "I blame those who listen"** · `MAIN` · CE 5.3
 - Lines (CE): Sātyaki: "As a man's inner self is, so he speaks" (3.1). "In one family two are born, a coward and a man of great strength; as on one tree, a branch with fruit and a branch without" (3.3). "I do not blame your words, you of the plough banner; I blame those who listen to your words" (3.4).
 - If they had beaten him in his own house, playing with his brothers, that would be a win by dharma; they called a man who did not know the dice (3.6–7). He himself will bring them to Yudhiṣṭhira's feet with sharp arrows, or they will go to Yama with their ministers (3.13–14).
 - Lines (CE): "Today Pāṇḍu's son Yudhiṣṭhira gets the kingdom, or all of them lie killed on the earth" (3.23).
 - ⚠ Not CE: offering to cut off Bhīṣma's head too (*0017); the "six kinds of attackers" (*0019).
+- Lines (CE), added for C02: Sātyaki 3.6; 3.13.
+- Film: C02.4.
 
 **UD-01-05 · Drupada: "good men help whoever asks first"** · `MAIN` · CE 5.4
 - He agrees with Sātyaki. Dhṛtarāṣṭra will follow his son out of love for him, Bhīṣma and Droṇa out of dependence, Karṇa and Śakuni out of folly (4.2–3).
 - Lines (CE): Drupada: "One who would speak softly to that evil mind, Duryodhana, would be soft with a donkey and harsh with cows" (4.5). "A wicked man takes the soft speaker for a weak one" (4.6). "Let swift messengers go" (4.8). "Good men, asked first, stand by the one who called them first" (4.9). "This learned brahmin, king, my own priest, let him be sent to Dhṛtarāṣṭra; tell him what to say" (4.26–27, sense).
 - The long list of kings to be called: Śalya, Bhagadatta, Hārdikya, Rukmin, Ekalavya's son, Śālva's son and many more (4.10–25).
 - Film: faces and banners for the names, no roll-call.
+- Lines (CE), added for C02: Drupada 4.1.
+- ⚠ Śalya is the first name on the list (4.8), and again (4.11). *Kārpaṇyāt* (4.2): the same word as Arjuna's in 6.24.7.
+- Film: C02.5.
 
 **UD-01-06 · Kṛṣṇa: "our tie is equal"; the armies gather** · `MAIN` · CE 5.5
 - Lines (CE): Kṛṣṇa: "Our tie to the Kurus and the Pāṇḍus is equal, however the Pāṇḍavas and they may behave" (5.3). "We were brought here for the wedding, and so were you; the wedding done, we shall go home glad" (5.4). "If in pride and folly he does not make peace, send to the others first, and then call us" (5.9).
 - Virāṭa sends him home with honour. Yudhiṣṭhira, Virāṭa and Drupada send for the kings; Duryodhana does the same; the earth is crowded with armies and seems to move (5.11–17). Drupada chooses his old priest (5.18).
 - Film: first of three times the words "our tie is equal" are said (5.3; 7.10; 7.24).
+- Film: C02.5, C02.6.
 
 **UD-01-07 · Drupada briefs the old priest** · `MAIN` (short) · CE 5.6
 - They will not give it back of themselves. The priest's words will turn the hearts of their fighters; Vidura will back him; Bhīṣma, Droṇa and Kṛpa will be divided (6.8–10). While they mend their unity, the Pāṇḍavas gather men and stores (6.11–12).
 - Lines (CE): Drupada: "You need have no fear of them: you are a brahmin who knows the Veda, you are on an envoy's work, and you are old" (6.16). "Go quickly to the Kauravas under Puṣya, at the hour of Victory" (6.17).
 - Film: for Drupada the peace mission also buys time. Only this place in the CE says it so openly.
+- Lines (CE), added for C02: Drupada 6.11.
+- Film: C02.6.
 
 **UD-01-08 · Dvārakā: the head and the feet** · `MAIN` · CE 5.7.1–9
 - Duryodhana learns through spies that Kṛṣṇa has gone home; he rides with fast horses and a small force. On the same day Arjuna arrives (7.1–4).

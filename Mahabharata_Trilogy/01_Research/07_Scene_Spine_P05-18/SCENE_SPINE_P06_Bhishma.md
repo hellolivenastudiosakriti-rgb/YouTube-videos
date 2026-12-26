@@ -118,6 +118,9 @@ BH-07-08 · Title · TAG · CE ref
 - Kṛṣṇa and Arjuna on one car blow their conches (1.17). Animals and men of the other side foul themselves with fear, like deer at a lion's voice (1.18–19). Dust; the sun is gone; a cloud rains flesh and blood on the armies (1.20–21); a low wind full of grit (1.22). Two seas at the end of an age (1.24).
 - ⚠ CE knot: 5.196.11 puts the Kurus in the western half. For the war: Pāṇḍavas west, Kurus east (1.5; 20.5; 77.20).
 - Film: the badges and passwords are a gift: every later night scene can use them.
+- Narration (CE), exact: Janamejaya: 6.1.1. Vaiśaṃpāyana: 6.1.2; 6.1.7.
+- ⚠ *Tapaḥkṣetre* (6.1.2): "on the field of tapas"; the same plain is *dharmakṣetre* in 6.23.1.
+- Film: C01.1 (excerpt); the whole card is C26.
 
 **BH-01-02 · The covenant** · `MAIN` · CE 6.1.26–34
 - Kurus, Pāṇḍavas and Somakas make an agreement and set the laws of the fight (1.26).
@@ -126,12 +129,15 @@ BH-07-08 · Title · TAG · CE ref
 - Film: the measuring stick of 2A, 2B and 3A. Every later wrong is a breach of one of these lines. No speaker is named: give it to both sides together, one line each.
 
 **BH-01-03 · "I do not like to see the killing of kin"** · `MAIN` · CE 6.2.1–15
-- At dusk Vyāsa comes to Dhṛtarāṣṭra in private; the king is grieving over the bad ways of his sons (2.1–3).
+- Vyāsa comes to Dhṛtarāṣṭra in private; the king is grieving over the bad ways of his sons (2.1–3).
 - Lines (CE): Vyāsa: "King, the time of your sons and of the other kings has gone round. They will meet in battle and kill each other" (2.4). "If you wish to see it in battle, I give you eyes; look at this war" (2.6).
 - Lines (CE): Dhṛtarāṣṭra: "I do not like to see the killing of kin, best of brahmin seers; but let me hear of this war completely, by your power" (2.7).
 - Lines (CE): Vyāsa: "This Saṃjaya will tell you the war, king" (2.9). "Open or secret, by night or by day, even what is thought in the mind, Saṃjaya will know it all" (2.11). "Weapons will not cut him, tiredness will not trouble him; this son of Gavalgaṇa will come out of this war alive" (2.12). "And I will spread the fame of all these Kurus and Pāṇḍavas; do not grieve" (2.13). "This was fixed long ago; it cannot be held back. Where dharma is, there is victory" (2.14, sense).
 - ⚠ Not CE: a touch, a light in the eyes, a mirror or screen in which Sañjaya sees the war. The gift is given by word.
 - Film: he is offered sight at last, and refuses it. Hold his face.
+- ⚠ *Pūrvāpare saṃdhye samīkṣya* (6.2.1): he has "looked at both twilights", morning and evening; the CE gives no hour for the visit. The night is [DESIGN].
+- ⚠ Dhṛtarāṣṭra is blind because Ambikā shut her eyes when she saw this same Vyāsa (1.100.5–6, 10; A06). He now offers her son eyes.
+- Film: C01.2 (excerpt, up to 6.2.7); C26 from 6.2.8.
 
 **BH-01-04 · The signs (I)** · `MAIN` (three images) · CE 6.2.16–33
 - Hawks, vultures, crows, herons gather at the edge of the woods (2.17). Herons cry and fly through the middle to the south (2.19). Morning and evening the sun is ringed by headless trunks; three-coloured bars with lightning shut it in (2.20–21). The moon on the full night of Kārttika is lightless, the colour of fire, in a sky of one colour (2.23). A boar and a cat fight in the air at night (2.25).

@@ -247,6 +247,7 @@ How to read a note:
 - **[BRIDGE]:** an excerpt of C26, shot once. The title in the dark: for one moment the audience has the king's eyes.
 - **Cut:** full light. Virāṭa's hall, gems and garlands. Caption from 5.1.1: four dawns after Abhimanyu's wedding.
 - **Not CE:** a touch, a ray, a mirror or a vision-screen. The gift is given by word (6.2.9–12).
+- **Who offers:** Vyāsa is the king's own begetter, and it was at the sight of him that Ambikā shut her eyes, so that her son was born blind (1.100.5–6, 10; A06). One second of recall [BRIDGE].
 - **Why this opening:** every person in the first half has eyes and does not use them. The king says it aloud. 1A opened on a snake sacrifice, 1B on a corpse in a tree, 2A opens on a refusal.
 
 ### Act I · Whose side? (0:03–0:16)
@@ -262,7 +263,7 @@ How to read a note:
   - Drupada to his old priest: "You need have no fear of them: you are a brahmin who knows the Veda, you are on an envoy's work, and you are old" (5.6.16).
 - **Beats:** HOOK@5: Sātyaki is on his feet; the first council has already split.
 - **[BRIDGE]:** Drupada's list of kings (5.4.10–25) is a run of banners and ferries, no roll-call.
-- **Cut:** the priest's slow ox-pace out of the gate [DESIGN]; two fast riders overtake the frame from two sides: Dvārakā.
+- **Cut:** the priest's slow ox-pace out of the gate [DESIGN]; Arjuna's car with white horses overtakes him and turns the other way: Dvārakā (5.7.4).
 - **Not CE:** Sātyaki offering to cut off Bhīṣma's head (*0017).
 
 **C03 · Dvārakā: the head and the feet (0:07–0:11)**
