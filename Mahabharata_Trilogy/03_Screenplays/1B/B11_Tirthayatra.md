@@ -29,7 +29,7 @@
 8. **Kurukṣetra ka dwar (0:44:37):** wahi paanch sarovar ab saamne hain. **"…यहीं खड़ा मैं पांडव-श्रेष्ठ श्वेतवाहन को देखता हूँ।"** (3.129.19) → B12.
 
 **CE ki baatein jo is sequence ko badalti hain:**
-- **Paanch sarovar do baar:** Akṛtavraṇa unka naam lete hain (3.117.9), aur Lomaśa unhe Kurukṣetra ke dwar par dikhate hain (3.129.6). Yahi Part 3 ka maidan hai (`LOC_SAMANTAPANCHAKA`). Bina ek bhi shabd jode, ant yahin baandh diya.
+- **Paanch sarovar do baar:** Akṛtavraṇa unka naam lete hain (3.117.9), aur Lomaśa unhe Kurukṣetra ke dwar par dikhate hain (3.129.6). Yahi Film 3A ka maidan hai (`LOC_SAMANTAPANCHAKA`). Bina ek bhi shabd jode, ant yahin baandh diya.
 - **Kali yahan bhi ghusta hai:** daityon mein darp aaya, Lakṣmī gayi, phir Kali ghusa (3.92.7–11). B10 mein yahi Nala ke saath hua tha.
 - **"Samudra paar kar lo, akele"** (*0561) aur "kuśa ki nok se bhi samudra na chhuo" (*0563) CE nahi. CE: vedi par chadhna, aur vedi ka samudra mein utar jaana (3.114.23–25).
 - **Rāma Jāmadagnya banaam Rāma Dāśarathi** (dhanush ki pariksha, App. I No. 14) CE nahi. **Do hāndi charu** (*0570) bhi nahi: CE mein sirf do ped hain (S21).
@@ -475,7 +475,7 @@ Every spoken line, with its verse. The Sanskrit is quoted only as a pāda for fi
 - The three puppets on the map (Agastya, the falling Gaṅgā, the horned youth), two seconds each.
 - Rāma Jāmadagnya among trees in the dawn mist, silent. The CE gives him no word here (3.117.16–18).
 - At Prabhāsa the armour and swords lie to one side during the twelve days of tapas; the CE says only bark, matted hair, dirt and an ascetic's dress (3.118.19; 3.119.5, 18–19).
-- The colour and stillness of Rāma's lakes, and one plate for them here and in Part 3.
+- The colour and stillness of Rāma's lakes, and one plate for them here and in Film 3A.
 - The look of Akṛtavraṇa, Pradyumna and Sāmba beyond the CE's words (3.115.3 "hero"; 3.120.13 "round thighs, long stout arms").
 
 ## 8. What changed from production `P2C03` S16 (now `P2C03` S16–S23)

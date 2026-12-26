@@ -36,7 +36,7 @@ An astra is a weapon released by mantra. The object on the string can be a plain
 | **Vajra astra** | from Indra, dear to him (3.169.12–13) | iron arrows that feel like the thunderbolt; the great shells fall in heaps (3.169.14–18) | plain iron arrows; each hit cracks like a struck cliff | a dry crack, no roll | the same |
 | **Sthūṇākarṇa, Indrajāla, Saura, Saumya** | Arjuna (3.163.32; 3.234.17) | only the names | Sthūṇākarṇa: arrows standing like posts. Indrajāla: a net of thin shadows on the ground. Saura: heat and glare. Saumya: cold white mist [all DESIGN] | by the picture | the gandharva fight 3.234 |
 | **Brahmāstra** | Arjuna; Pradyumna (3.20.17); others in the war | against the hunter: blazing arrows on every side, the four directions and the sky lit in one instant (3.163.33–34) | white daylight at the wrong hour, with no source | everything stops; then a wind | 3.163; WAR SLOT |
-| **Brahmaśiras** | Droṇa → Arjuna (1.123.74–78) | never on men: thrown at one of small power it would burn the world (1.123.75) | in the hand: a light no bigger than a seed, and the river round them goes flat (P1C03S40 12). Released: WAR SLOT (10.13–10.16) | `SFX_BRAHMASHIRAS` only when released; at the gift, silence | P1C03S40; Part 3 |
+| **Brahmaśiras** | Droṇa → Arjuna (1.123.74–78) | never on men: thrown at one of small power it would burn the world (1.123.75) | in the hand: a light no bigger than a seed, and the river round them goes flat (P1C03S40 12). Released: WAR SLOT (10.13–10.16) | `SFX_BRAHMASHIRAS` only when released; at the gift, silence | P1C03S40; Film 3A |
 | **Pāśupata / Raudra** | Śiva → Arjuna (3.41.7–22; 3.163.48–50) | made to end a world at the age's end; thousands of spears, clubs and serpent arrows come out of it; sent by mind, eye, word or bow. It stands beside him in a body, blazing like Death. Released once in our books: a man with three heads, nine eyes, six arms, hair like sun and fire, great serpents round the heads (3.170.39), then beasts of every kind fill the world (3.170.42–47) | **the same body both times**: tall, dark, standing at Arjuna's right shoulder, seen through heat; serpents move on the three heads. At the release the beasts pour out of his shadow | mountains shake; conches and drums far away; one crack without cloud (3.41.20–21) | P2C02S11; Hiraṇyapura 3.170 (`P2C04S07`); WAR SLOT |
 | **Yama's staff** | Yama → Arjuna (3.42.23–24) | cannot be turned back | a plain black staff given with both hands; in use WAR SLOT | the birds stop | P2C02S12; 4.59.21 (Yāmya) |
 | **Varuṇa's nooses** | Varuṇa → Arjuna (3.42.27–30) | they bound thousands of Daityas | ropes of moving dark water | a rope under strain, wet | P2C02S12 |
@@ -54,7 +54,7 @@ An astra is a weapon released by mantra. The object on the string can be a plain
 | **the Dānavas' crafts** | Nivātakavacas | rains of rock, water, fire, wind, then darkness (3.168) | always from all sides at once, never from one hand: that is how the audience knows māyā from an astra |
 | **the gandharva's māyā** | Aṅgāraparṇa, Citrasena | "melts like foam" before one who knows astras (1.158.24) | a shimmer that goes flat |
 
-## 4. WAR SLOTS (Part 3, to be read in the CE before they are drawn)
+## 4. WAR SLOTS (Films 2A, 2B, 3A, to be read in the CE before they are drawn)
 
 | ASTRA | BOOK | WHAT WE HOLD NOW |
 |---|---|---|

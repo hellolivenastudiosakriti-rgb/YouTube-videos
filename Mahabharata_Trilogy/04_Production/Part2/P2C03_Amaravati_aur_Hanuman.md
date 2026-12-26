@@ -538,7 +538,7 @@
 - **LOC:** LOC_PRABHASA (day), LOC_TIRTHA_MAP (inlay), LOC_SAMANTAPANCHAKA (late afternoon; years before the war)
 - **CAST:** BAL_A, KRS_B, YUD_P, LMS_A, BHM_P, NAK_P, SAH_P, DRP_D
 - **CE:** 3.120.29–30 ; 3.121–3.128 ; 3.129.1–22 ; 3.130–3.139 (they embrace and part 3.120.29; the Payoṣṇī 3.120.30; Vaiḍūrya, Narmadā 3.121.15; the Ārcīka mountain 3.125.13; "see Rāma's lakes" 3.129.6; "this is the gate of Kurukṣetra" 3.129.11; he bathes 3.129.18; "standing here I see the one with white horses" 3.129.19; Vinaśana, Vipāśā, Kashmir 3.130.3–10; Kanakhala 3.135.5. The tales are Series S22–S25. NOT CE: *0590–*0673)
-- **HOOK:** Wahi paanch sarovar, aur khaali maidan (Part 3 ka).
+- **HOOK:** Wahi paanch sarovar, aur khaali maidan (Film 3A ka).
 - **MUSIC:** THM_KALA
 - **SFX:** SFX_AMB_LAKE_STILL
 

@@ -68,7 +68,7 @@ CE verses in the last column are the later places that speak of the moment.
 | P1C03S11, S12 | creepers; the bonds break | DUR_A, BHM_A | 8.61.12 (Pramāṇakoṭi, poison, snakes) |
 | P1C03S24-05, 10 | Drupada laughs | DRU_B, DRO_B | P1C03S28-01 (used); 1.128; Parva 7 |
 | P1C03S37-06, 07 | the thumb; the slower arrow | EKL_A | 2.49.8 (P1C06S49); 7.156.17 |
-| P1C04S05-05, 09 | Karṇa's face goes down, comes up | KRN_B | 5.139.2–4; [DESIGN] Part 3 |
+| P1C04S05-05, 09 | Karṇa's face goes down, comes up | KRN_B | 5.139.2–4; [DESIGN] Film 2A |
 | P1C04S06-01…06 | water on his head; the embrace | KRN_B, DUR_O | 5.139.16–22; [DESIGN] P3C06 |
 | P1C04S07 | the old father, the sweat, the tears | ADH_B, KRN_B | 5.139.5–12 |
 | P1C04S09-04 | Kuntī's eyes follow one torch | KUN_C | 11.27.6–11 |
@@ -90,17 +90,17 @@ CE verses in the last column are the later places that speak of the moment.
 | P2C04S58-01, 03 | the fist in the hair; the curls falling | BHM_Z, JYD_C | 5.162.31 (Bhīṣma: he will fight remembering this); 7.41.11; 3.257.7 |
 | P2C04S60-01, 03, 05 | the offering taken by a hand from the dark; half a face; the smile | JYD_D, SHV_B | 7.41.11–17 (there as a dream, 7.41.13); 7.42.17–19; 5.162.32 |
 | P2C05S07-04 | five men by one lamp who do not look at one another, and her open eyes | DRP_D, YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E | 4.20.9–10 (Bhīma to her in the kitchen at night: "if you have heard of Janaka's daughter, Vaidehī") |
-| P2C05S10-01, 03 | the old man: "she will carry you all across"; the blade of grass by the lamp | MRK_A, DRP_D | 12.1–12.18 (she speaks Yudhiṣṭhira back to his kingdom) [check when Part 3 is written] |
+| P2C05S10-01, 03 | the old man: "she will carry you all across"; the blade of grass by the lamp | MRK_A, DRP_D | 12.1–12.18 (she speaks Yudhiṣṭhira back to his kingdom) [check when Film 3B is written] |
 | P2C05S12-05 | the light falls on the Sun's face: Karṇa's own, very old | SUR_B, KRN_N | 5.144.1–2 (the voice from the Sun after Kuntī has spoken) |
 | P2C05S16-02 | she whispers into the basket; a tiny fist on the edge of the armour | KUN_A, KRN_A | 5.142–5.143 (she goes to him at the river); 11.27 (she tells her sons) |
 | P2C05S18-01 | noon, a man of gold in the river, before | KRN_N, X_BRAHMIN | 5.142.27–30 (the same river, the same prayer; the gold is gone) |
-| P2C05S20-07 | something golden and wet is put into two old hands | KRN_N, IND_C | 7.155.14–22 (Kṛṣṇa tells Arjuna what that armour would have meant) [check when Part 3 is written] |
-| P2C05S28-05 | four men in gold-edged armour on the sand of a beautiful lake | NAK_Z, SAH_Z, ARJ_Z, BHM_Z | 17.2 (they fall one by one on the great road: Draupadī, Sahadeva, Nakula, Arjuna, Bhīma) [check when Part 3 is written] |
-| P2C05S32-03, 09 | he kneels by Nakula in the moonlight, one hand on his chest | YUD_Z, NAK_Z | 17.3.18–19 (Dharma: "once before, in Dvaitavana, I tested you…; you gave up Bhīma and Arjuna and wanted Nakula to live") [check when Part 3 is written] |
-| P2C05S33-04, 05 | an old man in dark blue where the crane stood; "I am your father" | DHA_B, YUD_Z | 17.3.16–17 (the dog; the same old man, the same eye); 15.33.25–31 (Vidura) [check when Part 3 is written] |
+| P2C05S20-07 | something golden and wet is put into two old hands | KRN_N, IND_C | 7.155.14–22 (Kṛṣṇa tells Arjuna what that armour would have meant) [check when Film 2B is written] |
+| P2C05S28-05 | four men in gold-edged armour on the sand of a beautiful lake | NAK_Z, SAH_Z, ARJ_Z, BHM_Z | 17.2 (they fall one by one on the great road: Draupadī, Sahadeva, Nakula, Arjuna, Bhīma) [check when Film 3B is written] |
+| P2C05S32-03, 09 | he kneels by Nakula in the moonlight, one hand on his chest | YUD_Z, NAK_Z | 17.3.18–19 (Dharma: "once before, in Dvaitavana, I tested you…; you gave up Bhīma and Arjuna and wanted Nakula to live") [check when Film 3B is written] |
+| P2C05S33-04, 05 | an old man in dark blue where the crane stood; "I am your father" | DHA_B, YUD_Z | 17.3.16–17 (the dog; the same old man, the same eye); 15.33.25–31 (Vidura) [check when Film 3B is written] |
 | P2C05S39-01 | Yudhiṣṭhira gets up from the stone that stands for the king's seat, and sits in the grass | DHM_A, YUD_E | 4.65.3–6 (B41, `P2C06S87-03`: they sit on the seats of kings; "why have you sat down on the king's seat?") |
-| P2C05S39-06 | six set out, Draupadī in front | DRP_D, YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E | 17.1.23–30 (six again, Draupadī last, and a dog the seventh) [check when Part 3 is written] |
-| P2C05S40-08, 09 | he lifts her at once and carries her, her head beside the bow | ARJ_E, DRP_D | 17.2.3–7 (she falls, and nobody turns round) [check when Part 3 is written] |
+| P2C05S39-06 | six set out, Draupadī in front | DRP_D, YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E | 17.1.23–30 (six again, Draupadī last, and a dog the seventh) [check when Film 3B is written] |
+| P2C05S40-08, 09 | he lifts her at once and carries her, her head beside the bow | ARJ_E, DRP_D | 17.2.3–7 (she falls, and nobody turns round) [check when Film 3B is written] |
 | P2C05S41-08, 09 | Nakula ties the long bundle high in the śamī | NAK_E | 4.38.14–16: used in B34, `P2C06S40-06`, `-07` |
 | P2C05S41-13 | five heads close together; five names | YUD_E, BHM_E, ARJ_E, NAK_E, SAH_E | 4.22.12: used in B30, `P2C06S18-10` |
 | P2C05S42-08 | Kaṅka sits down low, at the king's left hand | YUD_F, VRT_A | 4.63 (B40, `P2C06S82-09`: the die in the face); 4.65.3–6 (B41, `P2C06S87-02`: he goes past the low seat) |
@@ -134,20 +134,20 @@ CE verses in the last column are the later places that speak of the moment.
 | P2C06S35-06, 07 | a cloth doll held up; a voice that is suddenly not a dancing-teacher's | UTA_A, ARJ_Q, X_MAID | 4.61.12 (B39, `P2C06S76-01`: he remembers her words); 4.64.34 (B40, `P2C06S86-02`: the doll in yellow) |
 | P2C06S32-08 | the bow-vīṇā in the air; a hand on a real string | X_GAVADHYAKSHA, ARJ_G | 4.40.23 onward: used in B34, `P2C06S45-04` |
 | P2C06S38-06 | the reins laid in a boy's fist | ARJ_Q, UTR_C | 4.61.12 (B39, `P2C06S76-04`: he lets go of the reins, and goes in alone) |
-| P2C06S46-05 | from straight above: a charioteer has sat down in the lap of the chariot, hands open, the reins fallen | UTR_C | **6.23.47** (Film 3: Arjuna sits down in the lap of the chariot, the bow thrown away "with its arrow"). The SAME lens, height and light; only the man is another. "विषाद", "रथ की गोद" are the locked words |
-| P2C06S46-06 | the warrior kneels and holds his charioteer | ARJ_X, UTR_C | 6.24.1 (Film 3: the charioteer speaks to the despairing warrior) |
+| P2C06S46-05 | from straight above: a charioteer has sat down in the lap of the chariot, hands open, the reins fallen | UTR_C | **6.23.47** (Film 2A: Arjuna sits down in the lap of the chariot, the bow thrown away "with its arrow"). The SAME lens, height and light; only the man is another. "विषाद", "रथ की गोद" are the locked words |
+| P2C06S46-06 | the warrior kneels and holds his charioteer | ARJ_X, UTR_C | 6.24.1 (Film 2A: the charioteer speaks to the despairing warrior) |
 | P2C06S37-01 | a bow and its arrow thrown into the dust | UTR_C | 6.23.47 (*visr̥jya saśaraṁ*: only here and there in the CE) |
 | P2C06S41-05 | a hand with bangles on the back of Gāṇḍīva | ARJ_Q | 17.1.36–40 (Agni asks for the bow back) |
 | P2C06S45-04 | the bow strung in one pull | ARJ_X, UTR_C | 16.8 (it will hardly bend) |
-| P2C06S49-05 | from straight above: six chariots in a ring, a round piece of empty ground in the middle | DRO_D, DUR_V, BHS_V, KRN_E, ASW_B, KRP_B | **7.45.19; 7.46.4** (Film 3: six chariots round Abhimanyu; Droṇa, Kṛpa, Karṇa, Aśvatthāman are the same men). The SAME lens, height and ring; only the middle is not empty |
+| P2C06S49-05 | from straight above: six chariots in a ring, a round piece of empty ground in the middle | DRO_D, DUR_V, BHS_V, KRN_E, ASW_B, KRP_B | **7.45.19; 7.46.4** (Film 2B: six chariots round Abhimanyu; Droṇa, Kṛpa, Karṇa, Aśvatthāman are the same men). The SAME lens, height and ring; only the middle is not empty |
 | P2C06S50-04 | "Gāṇḍīva does not throw dice"; fingers stop in the pouch | ASW_B, SHK_B | 5.140.7–15 (Kṛṣṇa to Karṇa: "no tretā, no kṛta, no dvāpara"); 9.27 (Śakuni's last day) |
 | P2C06S52-04 | "I will not give the kingdom" | DUR_V | 5.125.24–26 (the needle's point) |
-| P2C06S54-01 | from behind two men on a chariot, between the horses' ears: the whole Kuru army; "hold the horses, while I look" | ARJ_X, UTR_C | **6.23.21–22** (Film 3: "place my chariot between the two armies"). The SAME lens, height and place of the two men; only the charioteer is another |
+| P2C06S54-01 | from behind two men on a chariot, between the horses' ears: the whole Kuru army; "hold the horses, while I look" | ARJ_X, UTR_C | **6.23.21–22** (Film 2A: "place my chariot between the two armies"). The SAME lens, height and place of the two men; only the charioteer is another |
 | P2C06S57-03 | "go round him": the golden water-pot, a white head | ARJ_X, KRP_B, DRO_D | 7.66.31–33 (he goes round Droṇa: "you are my guru, not my enemy") |
 | P2C06S60-05 | wheel against wheel: "do not be angry with us… you first" | ARJ_X, DRO_D | 7.66.1–5 (the day of Jayadratha: he stops before Droṇa again, with folded hands: "as Aśvatthāman is yours to protect, so am I"). Same two-shot, same distance of the wheels |
 | P2C06S63-04 | the string of Gāṇḍīva springs apart; silence | ARJ_X | **7.66.12** (Droṇa cuts it), **8.66.53** (Karṇa cuts it; the next thing is the wheel, 8.66.59). Same lens, same silence; the laugh comes only the first time. Also 7.47.26–28 (Droṇa teaches Karṇa how to cut Abhimanyu's string) |
-| P2C06S65-06 | his hand goes to the place where there was gold | KRN_E | 8.67 (the last arrow) [check when Part 3 is written] |
-| P2C06S67-03 | the arrow that follows a running back, and sinks | DUH_Z, ARJ_X | 8.61 (Bhīma) [check when Part 3 is written] |
+| P2C06S65-06 | his hand goes to the place where there was gold | KRN_E | 8.67 (the last arrow) [check when Film 3A is written] |
+| P2C06S67-03 | the arrow that follows a running back, and sinks | DUH_Z, ARJ_X | 8.61 (Bhīma) [check when Film 3A is written] |
 | P2C06S68-06 | one man after another lowers his bow and only wants to go home | DUR_V, X_SOLDIER_KURU | 4.61.11 (B39, `P2C06S75-04`: under the stupefying weapon, the same word, *śāntiparāḥ*); Parva 5, when he is asked for peace |
 | P2C06S70-09, 10 | "well done, Pārtha!"; a bow falls apart, blink, another one, strung | BHS_V, ARJ_X | **6.55.52–55** and **6.102.43–46** (days 3 and 9 of the war: the same cut, the same blink, and now Bhīṣma says the words himself). Same lens, same hands; the armour is white there |
 | P2C06S71-04 | two old hands on the pole of the chariot | BHS_V | 6.94.8–9 (Bhīṣma tells Duryodhana: "he defeated Droṇa and me"); 6.103.85–88 (Arjuna: "how shall I fight him?… as a child I sat on his lap") |
@@ -158,16 +158,16 @@ CE verses in the last column are the later places that speak of the moment.
 | P2C06S77-03 | "Bībhatsu is not able to do a cruel thing" | BHS_V, ARJ_X | 6.94.9 (Bhīṣma tells Duryodhana of this day, and of the cloths); **9.30.31** (Yudhiṣṭhira at the lake: "where has that manliness of yours gone?", *kva te… kva ca*: the question of 4.61.20) |
 | P2C06S78-03 | a crown jumps off, turns in the sun, falls in flowers | DUR_V | 9.58.5 (Bhīma's foot) |
 | P2C06S82-02 | "you have heard of, or seen, the Pāṇḍava Yudhiṣṭhira" | YUD_F, VRT_A | 4.65.7–21 (B41, `P2C06S88-03`: the king is told who it is) |
-| P2C06S83-02 | one look, and she knows his mind | YUD_F, DRP_E | the answer to 4.15.34 (B28, "you do not know the time"); 4.65 (B41); Film 2, whenever the two decide something without a word. LOCKED |
+| P2C06S83-02 | one look, and she knows his mind | YUD_F, DRP_E | the answer to 4.15.34 (B28, "you do not know the time"); 4.65 (B41); Film 2A, whenever the two decide something without a word. LOCKED |
 | P2C06S84-07 | kohl-lined eyes stop at a vessel of pink water | ARJ_G, YUD_F | 4.65–4.66 (B41, `P2C06S88-02`: he smiles) |
 | P2C06S85-04 | "tomorrow or the day after, I think, he will appear" | UTR_C, ARJ_G, YUD_F | 4.65.1 (B41, `P2C06S87-01`: "then, on the third day") |
-| P2C06S87-03 | five white flames on five seats, frontal | YUD_G, BHM_Y, ARJ_P, NAK_W, SAH_W | 5.1.1–9 (Film 2 opens in the same hall, four dawns after the wedding: the same seats, other men on them) |
+| P2C06S87-03 | five white flames on five seats, frontal | YUD_G, BHM_Y, ARJ_P, NAK_W, SAH_W | 5.1.1–9 (Film 2A opens in the same hall, four dawns after the wedding: the same seats, other men on them) |
 | P2C06S91-02 | a boy knocks on his ear and laughs beside Arjuna | UTR_A, ARJ_P, VRT_A | 6.45.35–43 (he dies on the first day of the war) |
 | P2C06S96-02 | a hand goes up from the height of a small child to a young man's chin | DRP_F, UPP_PRA, UPP_SUT, UPP_SKR, UPP_STN, UPP_SSN | 10.8 and 10.11 (the night raid; she hears of it). Same five, same order |
 | P2C06S96-04 | a father smells his son's hair and does not let go | ARJ_I, ABH_C | 7.50 (he comes back to the camp, and the boy does not run to meet him) |
 | P2C06S98-02 | two children under flowers, side by side, looking at elephants | ABH_C, UTA_C | **11.20.4–26** (Uttarā on the field: "six months; in the seventh you died"). LOCKED |
 | P2C06S98-03 | Kṛṣṇa's smile stays on his lips and leaves his eyes | KRS_H | 7.54 (he comforts Subhadrā); 11.20.9 ("his eyes were like yours") |
-| P2C06S99-04 | one small warm light, and campfires to the horizon | X_SOLDIER_PANDAVA | the eve of the war (Film 2); 9.28 onward (the empty camp). Same height, same lens |
+| P2C06S99-04 | one small warm light, and campfires to the horizon | X_SOLDIER_PANDAVA | the eve of the war (Film 2A); 9.28 onward (the empty camp). Same height, same lens |
 | P2C05S47-10 | five men look at an empty corner | YUD_F, BHM_F, ARJ_G, SAH_F, NAK_F | 4.18–4.19: not used in the film (B29); free for the long version |
 | P1C06S43-01…08 | Śiśupāla and the discus | SHP_A, KRS_A | 3.15.3; 5.22.25–28; 5.128.47 |
 | P1C06S45-02…08 | the crystal floor; the pool; the laughter | DUR_C, DUR_F, BHM_D | P1C06S47, S49 (used, warped); P1C06S46 |
@@ -228,68 +228,68 @@ One event, two tellings. **The first telling we film is the master.** The second
 | Rain comes with Ṛśyaśṛṅga | 3.113.10 (series S20.21) | 4.27.15 (film B31) | the first round drop on dust; where Yudhiṣṭhira lives "the rain falls rightly" |
 | Campā, the quiet bend | 3.113.9 (series S20.20) | 1.104.13–14 (P1C02S38); 3.293 (P2C05S17); 12.5.7 | the same reeds: a boat with a wood on it lands here, generations before a basket does |
 | Indrasenā and Mudgala | 3.113.24 (series S20.28) | 4.20.8 (film B29) | only a name and a star; the Mudgala of series S29 has a wife whom the CE does not name, so nobody says "Indrasenā" there |
-| Rāma's "ठक", the wood-axe | 3.116.14, 28 (series S21.1, S21.22, S21.32) [DESIGN] | 5.174–5.187 (Part 2, Ambā); 12.3 (Karṇa) | one dry sound from up the mountain before he is seen |
-| The thousand horses, one ear black | 3.115.15–17 (series S21.5) | 5.104–5.117 (Part 2, Gālava) | the same horses, CR_HORSE_SHYAMAKARNA |
-| The five lakes, Ṛcīka's raised hand | 3.117.10 (series S21.28) | 12.48.7–14 (Part 4: Kṛṣṇa tells it again beside them) | five red mirrors, then five plain pools |
+| Rāma's "ठक", the wood-axe | 3.116.14, 28 (series S21.1, S21.22, S21.32) [DESIGN] | 5.174–5.187 (Film 2A, Ambā); 12.3 (Karṇa) | one dry sound from up the mountain before he is seen |
+| The thousand horses, one ear black | 3.115.15–17 (series S21.5) | 5.104–5.117 (Film 2A, Gālava) | the same horses, CR_HORSE_SHYAMAKARNA |
+| The five lakes, Ṛcīka's raised hand | 3.117.10 (series S21.28) | 12.48.7–14 (Film 3B: Kṛṣṇa tells it again beside them) | five red mirrors, then five plain pools |
 | Two equal lights: the Aśvins | 1.3.71 (series S02); 1.115.16 (film A08, P1C02S64-04); 3.123.1 (series S22.20) | every later scene of the Aśvins | two lights with the outline of two young men, one voice; never two different faces |
 | "Healers, workers for hire" | 3.124.12 (series S22.31) | 4.3.3, 4.3.6 (film B25): Nakula heals horses, Sahadeva counts cattle | the twins' faces only; nobody says it |
 | Sukanyā, Śaryāti's daughter | 3.122–3.123 (series S22) | 4.20.7 (film B29, Bhīma to Draupadī); 3.288.9 (film B22, Kuntī) | only the name; both heard it at the lake |
-| The four houses of Mada | 3.125.8 (series S22.39); the same four in 3.14.7 (film B05) | 16.4.14–31 (Part 4, the drinking at Prabhāsa) | a red-gold breath over the cups |
-| Śaryāti's sacrifice | 3.124 (series S22.30–40) | 7.60.18 (Part 3: Arjuna, Sātyaki, Kṛṣṇa on one chariot like Indra with the Aśvins) | three on one chariot in morning light |
-| Whose son? | 1.127.13 (arena; cut from film A13, to come back in its OTT lines); 3.207.4 (series S28.1) | 9.45.85–86 (Part 3) | Arjuna's face, no line |
+| The four houses of Mada | 3.125.8 (series S22.39); the same four in 3.14.7 (film B05) | 16.4.14–31 (Film 3B, the drinking at Prabhāsa) | a red-gold breath over the cups |
+| Śaryāti's sacrifice | 3.124 (series S22.30–40) | 7.60.18 (Film 2B: Arjuna, Sātyaki, Kṛṣṇa on one chariot like Indra with the Aśvins) | three on one chariot in morning light |
+| Whose son? | 1.127.13 (arena; cut from film A13, to come back in its OTT lines); 3.207.4 (series S28.1) | 9.45.85–86 (Film 3A) | Arjuna's face, no line |
 | The armour born with him | 3.218.33 (series S28.62) | 1.104.11; the arena `P1C03S45-05`; 3.294 (film B22, Indra begs it) | gold sinking into skin like water into sand; for Karṇa it never sinks in |
-| "I am your servant" | 3.218.14 (series S28.58) | 1.94.79 (A04, a throne given up); 5.139.21–22 (Part 2, Karṇa) | a young man in front of a throne that is offered him |
+| "I am your servant" | 3.218.14 (series S28.58) | 1.94.79 (A04, a throne given up); 5.139.21–22 (Film 2A, Karṇa) | a young man in front of a throne that is offered him |
 | "The world will split in two" | 3.218.16–18 (series S28.58) | Part 2: two camps, two armies | Yudhiṣṭhira's fingers locked together |
-| "Among generals I am Skanda" | 3.221.70 (series S28.90) | 6.32.24 (Part 2); 7.5.37 (Part 3, Droṇa consecrated) | the small clay spear on Kṛṣṇa's palm |
+| "Among generals I am Skanda" | 3.221.70 (series S28.90) | 6.32.24 (Film 2A); 7.5.37 (Film 2B, Droṇa consecrated) | the small clay spear on Kṛṣṇa's palm |
 | The six stars | 3.219.11 (series S28.68) | every autumn night after it | a small cluster in the east; one tiny star beside one of the seven in the north |
 | *svāhā* | 1.7.13 (S03); 3.220.5–6 (series S28.77) | every fire offering in all four parts | the flame leans once, as if two faces were in it; soot on fingertips |
 | Heard of as dead | 3.211.28 (series S28.19) | 1.137.15 (film A16) | a man with a bundle at his own gate |
-| A brighter fortune in heaven | 3.245.22; 3.247.30 (series S29.7, S29.32) | 18.1.4–6 (Part 4: Yudhiṣṭhira sees Duryodhana blazing with *śrī*) | faces on a terrace lit from the one above; Vyāsa's long look at Yudhiṣṭhira |
-| The messenger sent away | 3.247.38 (series S29.35–36) | 18.2.14–16, 51–52 (Part 4) | the same actor (DVD_A, DVD_C) [DESIGN]; the empty vimāna going up; folded hands |
-| "In this very body" | 3.246.29 (series S29.23) | 17.3.6 (Part 4, Indra to Yudhiṣṭhira) | the camera turns to Yudhiṣṭhira and stays one beat |
-| The gleaner and the mongoose | 3.246.3–5 (series S29.12, S29.20, S29.36) | 14.92.5–14.93.90 (Part 4) | a small brown mongoose at its hole, no gold on it yet [DESIGN] |
+| A brighter fortune in heaven | 3.245.22; 3.247.30 (series S29.7, S29.32) | 18.1.4–6 (Film 3B: Yudhiṣṭhira sees Duryodhana blazing with *śrī*) | faces on a terrace lit from the one above; Vyāsa's long look at Yudhiṣṭhira |
+| The messenger sent away | 3.247.38 (series S29.35–36) | 18.2.14–16, 51–52 (Film 3B) | the same actor (DVD_A, DVD_C) [DESIGN]; the empty vimāna going up; folded hands |
+| "In this very body" | 3.246.29 (series S29.23) | 17.3.6 (Film 3B, Indra to Yudhiṣṭhira) | the camera turns to Yudhiṣṭhira and stays one beat |
+| The gleaner and the mongoose | 3.246.3–5 (series S29.12, S29.20, S29.36) | 14.92.5–14.93.90 (Film 3B) | a small brown mongoose at its hole, no gold on it yet [DESIGN] |
 | Friendship of seven steps | 3.246.35 (series S29.25) | 3.281.22 (film B21; series S31) | bare footprints in the dust, counted; the dog's prints beside them (S29.40) |
 | The sound of the die that is not a die | 2.53 onward (the hall, A32) | series S29.1, S29.40; any night of the exile | a dry fruit falling into a wooden trough |
 | The seer saw him | 3.26.7–9 (film B06, `P2C01S26-02`) | series S30.44 | Mārkaṇḍeya's face, the same look, on the path up Ṛśyamūka; nobody says it |
 | "Be my wife" / "not so" | 3.251.18–20 (film B20) | 3.262.34–35 (series S30.32–33) | the same Hindi for the same half-lines; Draupadī's eyes on the shadow |
 | The pot in pieces | 3.255.48 (film B20–B21) | 3.263.22 (series S30.39); all of S30 | one piece is never found; dawn comes through the hole [DESIGN] |
 | A blade of grass | 3.265.17 (series S30.56–58) | 3.283 (film B21, the blade passes to Draupadī) [DESIGN] | nobody steps over it |
-| "Be a man" | 3.268.15 (series S30.78) | 5.157.6, 13, 15 (Part 2, Ulūka) | the same three words, from an enemy |
-| The heap of bones, the milk-rice | 3.264.69 (series S30.53, Trijaṭā's dream) | 5.141.30 (Part 2, Karṇa's dream) | white hill, white bowl, one man eating calmly |
+| "Be a man" | 3.268.15 (series S30.78) | 5.157.6, 13, 15 (Film 2A, Ulūka) | the same three words, from an enemy |
+| The heap of bones, the milk-rice | 3.264.69 (series S30.53, Trijaṭā's dream) | 5.141.30 (Film 2A, Karṇa's dream) | white hill, white bowl, one man eating calmly |
 | The five elements | 3.274.30 (series S30.100) | 3.275.24 (S30.104) | they leave one body; they stay in the other |
 | Sītā's name in a kitchen | 3.258–3.275 (series S30) | 4.20.9–10 (film B29) | Draupadī has heard it all already, in one night |
-| "Let him live" | 3.281.51, 53 (film B21; series S31.45) | 3.297.66, 73–74 (film B24); 14.68.20 (Part 4) | the same Hindi verb, "जीवित हो"; Yudhiṣṭhira's lips move here first |
-| "Never an untruth, not even in play" | 3.281.97 (series S31.53) | 14.68.19 (Part 4, Kṛṣṇa) | the same Hindi for the oath: "हँसी में भी… झूठ" |
+| "Let him live" | 3.281.51, 53 (film B21; series S31.45) | 3.297.66, 73–74 (film B24); 14.68.20 (Film 3B) | the same Hindi verb, "जीवित हो"; Yudhiṣṭhira's lips move here first |
+| "Never an untruth, not even in play" | 3.281.97 (series S31.53) | 14.68.19 (Film 3B, Kṛṣṇa) | the same Hindi for the oath: "हँसी में भी… झूठ" |
 | Seven steps | 3.246.35 (series S29) | 3.281.22 (series S31.38) | the same saying, once to a messenger of heaven, once to Yama |
 | A flowering wood, his head in her arms | 1.116.2–13 (film A09, `P1C02S66-07`, `P1C02S67-05`) | 3.281.6 (series S31.34) | the twins' faces by the lamp |
 | "Carried across" | 2.64.3 (film A34); 3.277.2 (film B21) | 3.283.15 (film B21; series S31.67) | "पार" each time |
 | Clay horses, twelve and one [DESIGN] | series S31.24–25 | S31.64; the thirteenth year (3.284.5; film B22) | the last horse stands on four legs only after the return |
 | "So long he is called a man" | 3.191.21 (series S27.36) | 3.297.63 (film B24, the last answer) | the same Hindi, letter for letter; Yudhiṣṭhira's face at the fire of Kāmyaka |
 | "Not being cruel is the highest dharma" | 3.203.41 (series S27.121); 3.206.3 (S27.132) | 3.297.55, 71 (film B24); 3.67.15 (S17) | "अक्रूरता" each time; the hunter's clean hands |
-| The hunter, the brāhmaṇa Kauśika, blind parents | 3.197–3.206 (series S27.73–136) | 8.49.28–46 (Part 3): Balāka and another Kauśika | Kṛṣṇa's one glance at 3.200.3 (S27.102). They are other people: no shared faces |
+| The hunter, the brāhmaṇa Kauśika, blind parents | 3.197–3.206 (series S27.73–136) | 8.49.28–46 (Film 3A): Balāka and another Kauśika | Kṛṣṇa's one glance at 3.200.3 (S27.102). They are other people: no shared faces |
 | The empty driver's place | 3.202.22 (series S27.114) | Kṛṣṇa as charioteer (Parts 2 and 3) | a clay chariot, two clay horses, nobody at the reins |
-| Uttaṅka's desert | 3.192–3.195 (series S27.40–66) | 14.52–54 (Part 4) | one thorn tree, level sand; UTT_B, old |
-| The sand that breathes | 3.193.21–22; 3.195.21 (series S27.49, S27.62) | 17.2.2, the ocean of sand (Part 4) | the dune higher than the others |
+| Uttaṅka's desert | 3.192–3.195 (series S27.40–66) | 14.52–54 (Film 3B) | one thorn tree, level sand; UTT_B, old |
+| The sand that breathes | 3.193.21–22; 3.195.21 (series S27.49, S27.62) | 17.2.2, the ocean of sand (Film 3B) | the dune higher than the others |
 | "As a child with toys" | 3.31.36 (film B06, P2C02S02-03) | 3.186.83, 3.187.52–55 (film B18, P2C04S20; series S26.1, S26.85–87, S26.114) | Draupadī's face; clay toys in a dark hand; her two palms joined |
 | The child on the banyan | 3.186.82–121 (film B18, P2C04S20-01 to -04) | series S26.64–72, the same four shots with every verse around them | lips closed, a voice near the ear; two copper soles on wet white hair |
 | The crossroads and the one banyan | 3.186.36; 3.188.51 (series S26, all four parts) | the same mark, height and lens each time [DESIGN]; the crown above the single ocean stands over it | four roads, a well, a trunk; in the last age a stump with a clay bull in its roots |
 | "Ah, father! Ah, son!" | 3.188.84 (series S26.104) | 3.189.6 (series S26.107) | the same two voices' words, no music, the second time from the robbers |
 | "That I may not fall from my own dharma" | 3.184.2 (series S26.28) | 3.189.20 (series S26.110) | the same Hindi; the fire of the agnihotra for one second |
-| Taken for a deer, and alive | 3.182.4, 13–15 (series S26.15–17) | 1.109.5–8 (P1C02S48-01); 3.139.4–6 (S25.44); 16.5.19–20 (Part 4) | a black skin in high grass; the sole of Kṛṣṇa's foot |
-| Sand thrown into a river | 3.135.31–38 (series S24.48 teaser; S25.12–15) | S25.32 (the dry bed), S25.54 (Indra's open hand), S25.55 (the slate); 17.2.2 "an ocean of sand" (Part 4) | a fist, a thin ridge patted flat, the sound of dry sand falling |
+| Taken for a deer, and alive | 3.182.4, 13–15 (series S26.15–17) | 1.109.5–8 (P1C02S48-01); 3.139.4–6 (S25.44); 16.5.19–20 (Film 3B) | a black skin in high grass; the sole of Kṛṣṇa's foot |
+| Sand thrown into a river | 3.135.31–38 (series S24.48 teaser; S25.12–15) | S25.32 (the dry bed), S25.54 (Indra's open hand), S25.55 (the slate); 17.2.2 "an ocean of sand" (Film 3B) | a fist, a thin ridge patted flat, the sound of dry sand falling |
 | "Let my father rise, and not remember the killing" | 3.139.17–18 (series S25.51) | 3.116.17 (series S21.18, Rāma for his mother) | the boon-asker looks at a brother, not at the god |
-| Taken for a deer | 3.139.4–6 (series S25.44) | 1.109.5–8 (film 1A, P1C02S48-01, S48-03); 16.5.19–20 (Part 4) | a dark back in leaves; a cry that is not a deer's |
-| A Bharadvāja's grief for an only son | 3.138.14–19 (series S25.40–42; Yudhiṣṭhira's face) | 7.164.106–110 (Part 3) | the same still close shot of Yudhiṣṭhira |
+| Taken for a deer | 3.139.4–6 (series S25.44) | 1.109.5–8 (film 1A, P1C02S48-01, S48-03); 16.5.19–20 (Film 3B) | a dark back in leaves; a cry that is not a deer's |
+| A Bharadvāja's grief for an only son | 3.138.14–19 (series S25.40–42; Yudhiṣṭhira's face) | 7.164.106–110 (Film 2B) | the same still close shot of Yudhiṣṭhira |
 | The elder did it, the younger bears it | 3.139.8–15 (series S25.45–49) | 2.61.6 (P1C07S12-02) | Bhīma looks at his own hands |
 | Fish, egg, stone, river: the four answers | 3.133.25–26 (series S24.25, Aṣṭāvakra to Janaka; Yudhiṣṭhira listens) | 3.297.42–43 (film B24.2, to the yakṣa) | the same four pictures: a sleeping fish with an open eye, an egg in grass, a stone, a river; a crane's one call |
 | The stake (*glaha*) | 2.58.11, 31, 37 (film A32, P1C07S06-08) | 3.134.2 (series S24.27) | Yudhiṣṭhira's shoulders |
 | "This is not your father's lap": a hand taken | 3.132.16 (series S24.11), paid back in S24.47 [BRIDGE] | 1.113.11 (series S00: a hand taken before Śvetaketu's eyes) | the same courtyard, the same pipal; a staff that rolls and stops |
-| "I will stay in the fire with him": Somaka | 3.128.12–16 (series S23.31–33) | 18.2.52 (Part 4: Yudhiṣṭhira at the edge of hell, "I will not go there; here I stay") | Yudhiṣṭhira's face beside the small fire on the Yamunā; the square altar, one bright road |
-| The one who came for refuge: the dove | 3.130.20–3.131.27 (series S23.49–60) | 17.3.7–15 (Part 4: the dog; 17.3.15 names the handing back of a refugee) | the brass scales with the beam still moving; the curtain; no wound is ever shown |
+| "I will stay in the fire with him": Somaka | 3.128.12–16 (series S23.31–33) | 18.2.52 (Film 3B: Yudhiṣṭhira at the edge of hell, "I will not go there; here I stay") | Yudhiṣṭhira's face beside the small fire on the Yamunā; the square altar, one bright road |
+| The one who came for refuge: the dove | 3.130.20–3.131.27 (series S23.49–60) | 17.3.7–15 (Film 3B: the dog; 17.3.15 names the handing back of a refugee) | the brass scales with the beam still moving; the curtain; no wound is ever shown |
 | Half of Indra's seat | 3.126.35 (series S23.15, Māndhātṛ) | 3.45.10 (film B09, P2C03S02-01); 3.164.52 (film B16) | two equal shoulders on one seat |
-| The piśācī's verse | 3.129.9 (series S23.37–38) | 8.30.42–43 (Part 3: Karṇa to Śalya, with milk for curds and another end) | the sound of mortars, "ठक" |
-| The gate of Kurukṣetra, the five pools | 3.129.6, 11 (film B11.8; series S23.36, 39) | 9.54 (Part 3: the mace duel at Samantapañcaka) | the same field, the same light, the same five pools |
-| A son told to kill his mother | 3.116.11–14 (series S21.16–17) | 12.258 (Part 4, Cirakārin) | the same yard, the same chopping-block; this time he waits |
+| The piśācī's verse | 3.129.9 (series S23.37–38) | 8.30.42–43 (Film 3A: Karṇa to Śalya, with milk for curds and another end) | the sound of mortars, "ठक" |
+| The gate of Kurukṣetra, the five pools | 3.129.6, 11 (film B11.8; series S23.36, 39) | 9.54 (Film 3A: the mace duel at Samantapañcaka) | the same field, the same light, the same five pools |
+| A son told to kill his mother | 3.116.11–14 (series S21.16–17) | 12.258 (Film 3B, Cirakārin) | the same yard, the same chopping-block; this time he waits |
 
 ## 5. Before you shoot a return to an old place: the list
 

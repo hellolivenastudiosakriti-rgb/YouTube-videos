@@ -1,5 +1,5 @@
 # P2C07 · शांतिदूत — भाग २, अध्याय ७ (≈200:00 – 229:05)
-**Logline:** (Film 2 yahan se; Uttarā aur Abhimanyu ki shaadi ab `P2C06S95`–`S99` mein, Film 1B ke ant par.) Shaadi ke chaar din baad: ek chunaav, ek daawat ka jaal — phir paanch gaon ki maang aur "sui ki nok bhar bhi nahi". Draupadī apne khule kesh Kṛṣṇa ke haath mein rakh deti hai; Kṛṣṇa shaanti lekar Hastinapura jaate hain — aur jab unhe baandhne ki saazish hoti hai, sabha unka asli roop dekhti hai.
+**Logline:** (Film 2A yahan se; Uttarā aur Abhimanyu ki shaadi ab `P2C06S95`–`S99` mein, Film 1B ke ant par.) Shaadi ke chaar din baad: ek chunaav, ek daawat ka jaal — phir paanch gaon ki maang aur "sui ki nok bhar bhi nahi". Draupadī apne khule kesh Kṛṣṇa ke haath mein rakh deti hai; Kṛṣṇa shaanti lekar Hastinapura jaate hain — aur jab unhe baandhne ki saazish hoti hai, sabha unka asli roop dekhti hai.
 **Chapter hook (end):** Kuntī ka sandesh — "jiske liye kshatrani putra janti hai, woh samay aa gaya." Aur Kṛṣṇa Karṇa ko apne rath par bitha lete hain.
 > **CE note:** Viśvarūpa ke samay Dhṛtarāṣṭra ko drishti milna aur phir andha hone ki maang — **CE mein nahi** (5.*495). CE mein divya drishti sirf Droṇa, Bhīṣma, Vidura, Sañjaya aur ṛṣiyon ko milti hai (5.129.13).
 
@@ -9,7 +9,7 @@
 - **LOC:** LOC_VIRATA_COURT (early light; the hall is dressed for guests)
 - **CAST:** YUD_G, BHM_G, ARJ_I, NAK_G, SAH_G, KRS_B, BAL_B, SYK_A, DRU_C, VRT_A
 - **CE:** 5.1.1–2 (having performed Abhimanyu's wedding, glad with their own people, the Kuru heroes rest for four dawns and go to Virāṭa's hall 5.1.1; the hall, rich in jewels, with seats set out, garlands and good scents 5.1.2)
-- **HOOK:** Film 2 yahan se shuru hoti hai: wahi hall, wahi aasan, naye log.
+- **HOOK:** Film 2A yahan se shuru hoti hai: wahi hall, wahi aasan, naye log.
 - **MUSIC:** MUS_P2C07_A
 - **AMB:** SFX_AMB_COURT
 

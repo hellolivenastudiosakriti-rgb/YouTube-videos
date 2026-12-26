@@ -1,6 +1,6 @@
 # 06 · Vows, curses, secrets, wounds
 
-What this file is for: an actor must know, in every scene, what the character has already sworn, what the character knows, and what still hurts. A vow from Part 1 is paid in Part 3 with the same word, the same hand, the same look. This file ties the two ends together.
+What this file is for: an actor must know, in every scene, what the character has already sworn, what the character knows, and what still hurts. A vow from Part 1 is paid in a later film with the same word, the same hand, the same look. This file ties the two ends together.
 
 - **PAID AT** gives the CE verse where the vow comes true. Payoffs from Parvas 5–18 are WAR SLOTS: the verse is checked, the whole chapter is read again when the scene is written.
 - **THE PAYOFF REPEATS** = the picture we must bring back.
@@ -29,7 +29,7 @@ What this file is for: an actor must know, in every scene, what the character ha
 | Sahadeva | Śakuni with all his family (2.68.39–41) | A35 | 9.27.29 (Ulūka, his son, first), 9.27.55–59 | the great arm raised (2.68.37) |
 | Nakula | the sons of Dhṛtarāṣṭra who spoke those words (2.68.43–45) | A35 | the war | dust on his whole body (2.71.17) |
 | Draupadī | not a vow but a word: their women will come back with loose hair in the fourteenth year (2.71.19–20) | A36, P1C07S32 | the field of women, Parva 11 | loose hair, wet cloth, the same road, walking the other way |
-| Kṛṣṇa | the earth will drink the blood of four (3.13.5); "you will be queen of kings; my word will not be empty" (3.13.116–117) | B05, P2C01S21 | Part 3 | — |
+| Kṛṣṇa | the earth will drink the blood of four (3.13.5); "you will be queen of kings; my word will not be empty" (3.13.116–117) | B05, P2C01S21 | the war films | — |
 | Dhṛṣṭadyumna | "I will kill Droṇa; Śikhaṇḍin the grandfather; Bhīma Duryodhana; Arjuna Karṇa" (3.13.118) | B05 | all four | four names, four deaths, in this order in the war |
 | Karṇa | "until Arjuna is killed, I will not have my feet washed" (3.243.15). That is the whole vow in the CE: no meat, no "never refusing" (*1167) | B19, `P2C04S42` | never paid. Dhṛtarāṣṭra remembers it (8.5.76), Yudhiṣṭhira too (8.46.38) | dust on his feet in every later scene until his death |
 | Indra | the fear of Karṇa that sits in Yudhiṣṭhira's mind he will take away when Arjuna is back (3.89.20) | B11, `P2C03S18` | paid: 3.294.35–40; he begs the armour and the earrings (B22, `P2C05S18`–`P2C05S21`) | the same close-up of Yudhiṣṭhira by a small fire |
@@ -42,7 +42,7 @@ What this file is for: an actor must know, in every scene, what the character ha
 | Bhīma | in the sacrifice of battle, after the thirteenth year, "when he lets the oblation of wrath fall on Dhṛtarāṣṭra's sons, then we shall come" (3.242.14–15) | B19, `P2C04S41` | the war | the altar fire behind his head |
 | Vyāsa | to Yudhiṣṭhira: "after the thirteenth year you will get the kingdom of your fathers and grandfathers" (3.247.46) | B19, `P2C04S43` | 12.38 onward | an old hand on a bent head |
 | Draupadī | a truth-word to Jayadratha: "I have never, even in my mind, gone against my husbands; by this truth I shall today see you in the Pārthas' power, being dragged along" (3.252.20) | B20, `P2C04S49` | the same evening (3.256.13–16) | she does not smile when it happens |
-| Draupadī | "that lowest of men must be killed" (3.255.45–46) | B20, `P2C04S56` | not that day; on the fourteenth day of the war, 7.121 | in Part 3 one look at her when the news comes [DESIGN] |
+| Draupadī | "that lowest of men must be killed" (3.255.45–46) | B20, `P2C04S56` | not that day; on the fourteenth day of the war, 7.121 | in Film 2B one look at her when the news comes [DESIGN] |
 | Jayadratha | "I am a slave", to be said in every assembly (3.256.11) | B20, `P2C04S58` | taken off him in the same hour: "you are no slave; go" (3.256.21) | nobody ever makes him say it; he remembers it |
 | Pṛthā (Kuntī) | "even in a foreign land I shall know you, marked by this armour" (3.292.15) | told in B22, `P2C05S16` | in the arena she knows him, and faints (1.126.27; "by his divine marks", 1.127.22; 1A). When she goes to him in 5.143 it is gone | her hand closes on something: a basket's rim, a lattice, a doorstep |
 | Karṇa | to Indra: he will throw the spear only in the last danger (3.294.34) | B22, `P2C05S19` | 7.154: at night, for the whole army, on Ghaṭotkaca | one finger raised; the vein of light in the iron |
@@ -66,7 +66,7 @@ What this file is for: an actor must know, in every scene, what the character ha
 | Draupadī to Bhīma | "if the sun rises on him alive I will mix poison and drink it" (4.20.33) | B29, `P2C06S12-10` | Bhīma: "so I will do; today I will kill him" (4.21.1), B30, `P2C06S13-02`. The sun does rise on him once more (4.21.7) | she looks at the sky through the smoke-hole |
 | Bhīma to Draupadī | "a month and a half; you will be a king's queen" (4.20.13) | B29, `P2C06S12-06` | "thirteen days" (4.23.27), B30, `P2C06S21-06`; the year full: Bhīṣma counts it, 4.47.1–6 | the charcoal strokes |
 | Bhīma to Draupadī | "today I will kill that Kīcaka, with his kinsmen" (4.21.1) | B30, `P2C06S13-02` | 4.21.42–60; 4.22.25: a hundred and five kinsmen, one night later, `P2C06S19-07` | the word "kinsmen" is said last, quietly |
-| Bhīma to Draupadī | "then I will kill Duryodhana and win the earth" (4.21.34) | B30, `P2C06S15-05` | the war (9.57) [check when Part 3 is written] | she asks him to do it in secret, for the sake of the pledge (4.21.35) |
+| Bhīma to Draupadī | "then I will kill Duryodhana and win the earth" (4.21.34) | B30, `P2C06S15-05` | the war (9.57) [check when Film 3A is written] | she asks him to do it in secret, for the sake of the pledge (4.21.35) |
 | Draupadī to the queen | "let the king bear with me for just thirteen days" (4.23.27) | B30, `P2C06S21-06` | "and the king too will be joined to good" (4.23.28): he is freed (4.32.39, 45, B32, `P2C06S31`); the thrones (4.65, B41, `P2C06S87-03`) | thirteen dots on the kitchen wall; the last one is wiped away in `P2C06S26-01` |
 | Duryodhana | "if they are recognised before the time they will go into the forest again for just so long" (4.25.6; the stake of 2.67.10) | B31, `P2C06S23-04` | 4.42; Bhīṣma counts: the time is full (4.47.3–5, B35, `P2C06S52-02`) | the water-clock |
 | Droṇa | "such men do not perish… they wait for the rising of their time" (4.26.1, 6) | B31, `P2C06S23-08` | 4.35 onward | Draupadī's own words in the kitchen (4.19.7, `P2C06S11`) |
@@ -101,7 +101,7 @@ What this file is for: an actor must know, in every scene, what the character ha
 | Draupadī, in another birth | Śiva: five husbands (1.189.44–49) | A22 | 1.190 | told only to Drupada, in private, by Vyāsa |
 | Duryodhana | Maitreya: Bhīma's mace will break his thigh (3.11.34) | B03 | 9.57.44 | the second time his thigh is named; he scratches the earth with his foot (3.11.29) |
 | Kubera, Maṇimat and his army | Agastya: they will be killed by a man; Kubera will be free when he sees that man (3.158.55–58) | B15, `P2C03S54` | already done by Bhīma (3.157) | told only after it has come true: Kubera is relieved, not cruel |
-| Karṇa | a brāhmaṇa: the earth will swallow the wheel (12.2.24) | WAR SLOT | 8.66 | the CE tells it only later: Karṇa to Śalya (8.29.31–39), Nārada (12.2). Do not show or hint at it before Part 3 |
+| Karṇa | a brāhmaṇa: the earth will swallow the wheel (12.2.24) | WAR SLOT | 8.66 | the CE tells it only later: Karṇa to Śalya (8.29.31–39), Nārada (12.2). Do not show or hint at it before Film 3A |
 | Karṇa | Rāma Jāmadagnya: the Brahmāstra will not come at the hour of death (12.3.30–31) | WAR SLOT | 8.66 | Karṇa himself says it first in open court, in Part 2 (5.61.2–4); then to Śalya (8.29.3–7), then Nārada (12.2–12.3). In 1A and 1B nobody speaks of it, not even Karṇa's face |
 | Kṛṣṇa and the Vṛṣṇis | Gāndhārī (11.25.39–42) | WAR SLOT | Parva 16 | he half smiles (11.25.43): he already knows |
 
@@ -165,4 +165,4 @@ Before every scene ask: does this face know it yet?
 - **The wet clothes in Maya's hall** (2.43) are in Duryodhana's mind in every scene until 2.60.
 - **"The debt of that stay"** (4.32.13): Kuntī's words at Ekacakrā (1.150.13, 20). Yudhiṣṭhira says them now, and Bhīma pays, as he did then. After B32 the brothers owe Virāṭa nothing; he owes them (4.32.39).
 - **"Always freedom from cruelty"** (4.32.47): the answer of the lake (3.297.55, 71) given to a king. It is remembered when Virāṭa throws the die at him (4.63.44, B40), and he answers with it: "I forgave this long ago" (4.64.7). [DESIGN]
-- **"The boat"** (2.64.3): Karṇa himself says that she carried them ashore. In Part 3 he remembers it. [DESIGN]
+- **"The boat"** (2.64.3): Karṇa himself says that she carried them ashore. In Film 2A he remembers it. [DESIGN]

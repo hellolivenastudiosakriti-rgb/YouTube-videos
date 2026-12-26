@@ -138,7 +138,7 @@ Each Kuru hero's chariot carries his own banner (section B). The CE describes:
 
 **DESIGN:**
 - Bhīṣma's Virāṭa chariot is golden, to match his golden armour (4.50.20).
-- His all-white war chariot of Kurukṣetra (6.16.40–41, 6.20.8–9) is Part 3 — keep the two looks apart.
+- His all-white war chariot of Kurukṣetra (6.16.40–41, 6.20.8–9) is Film 2A — keep the two looks apart.
 
 ### Other chariots in Part 1
 

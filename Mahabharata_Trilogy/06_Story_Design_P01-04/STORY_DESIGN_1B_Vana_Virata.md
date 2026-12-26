@@ -421,7 +421,7 @@ How to read a note:
 - **Notes from the screenplay (24 Dec):**
   - Eight scenes, 5:00, 20 spoken lines, 86 pādas checked. Speech 62%.
   - The road is a red thread on a painted leather map (`LOC_TIRTHA_MAP`). Three told tales flash on it for two seconds each, where the CE tells them: Agastya and the sea (3.103.3–6), the Gaṅgā on Hara's forehead (3.108.8–9), the horned youth and the rain (3.113.8–10).
-  - Akṛtavraṇa's "five lakes of blood at Samantapañcaka" (3.117.9) and the lakes seen at the gate of Kurukṣetra (3.129.6) are the CE's own link; the plate is the field of Part 3.
+  - Akṛtavraṇa's "five lakes of blood at Samantapañcaka" (3.117.9) and the lakes seen at the gate of Kurukṣetra (3.129.6) are the CE's own link; the plate is the field of Film 3A.
   - Kali "entered" the Daityas too (3.92.10), as he entered Nala (3.56.3).
   - At Prabhāsa the armour is off: Balarāma sees bark, matted hair, dirt and "an ascetic's dress" (3.119.5, 18–19).
   - Rāma Jāmadagnya has no word in the CE here (3.117.16–18): the 15-second mirror is one line of Akṛtavraṇa and one silent image.
@@ -469,7 +469,7 @@ How to read a note:
   - Seven scenes, 4:00, 14 spoken lines, 46 pādas checked. Speech 64%.
   - Bhīma wears gold armlets and a sword over his deerskin (3.151.11–12): new look `BHM_Q`, from 3.146.14 (B13's second scene).
   - Hanumān's "not by force" (B13) and "I cannot beg" (3.152.8) answer each other; the CE does not comment, and we show one look back.
-  - Sahadeva is unarmed when he makes his oath on the sunset (3.154.6, 26–27): his first great moment. It rhymes with Arjuna's sunset oath in Part 3.
+  - Sahadeva is unarmed when he makes his oath on the sunset (3.154.6, 26–27): his first great moment. It rhymes with Arjuna's sunset oath in Film 2B.
   - Production: `P2C03` S39 (2:00) becomes S39–S45 (4:00). `P2C03` ≈30:45 – 58:00. Part 2 is 186:50.
 - **Screenplay:** `../03_Screenplays/1B/B14_Kamal_Sarovar_Jatasur.md` (v1, 24 Dec).
 
@@ -542,7 +542,7 @@ How to read a note:
   - The chariot comes while the brāhmaṇa is still speaking (3.180.6): the cut is on his word.
   - One silence decides the scene: the army is ready today, and Yudhiṣṭhira joins his palms (3.180.36).
   - The child sits on a **couch** on the branch (3.186.82–83), not on a leaf. His voice is Kṛṣṇa's [DESIGN]; his mouth opens only to take the world in.
-  - The verse "whenever dharma wanes" (3.187.26) has the same Hindi as in the Gītā (Part 3).
+  - The verse "whenever dharma wanes" (3.187.26) has the same Hindi as in the Gītā (Film 2A).
   - Satyabhāmā is a friend who laughs, asks and says sorry (3.222.1, 59).
   - Production: new `P2C04` S17–S23 (3:00); the old S17–S26 are S24–S33. `P2C04` ≈62:00 – 91:35. Part 2 is 194:50.
 - **Screenplay:** `../03_Screenplays/1B/B18_Krishna_Satyabhama_Markandeya.md` (v1, 24 Dec).
@@ -588,7 +588,7 @@ How to read a note:
 - **SET@88 · The rescue:** Bhīma clubs an elephant; Yudhiṣṭhira kills the Trigarta king with a crescent arrow (3.255.12–14). Jayadratha sets her down and runs (3.255.32–33).
   - Yudhiṣṭhira: "Do not kill him; remember Duḥśalā and Gāndhārī" (3.255.43). Draupadī: "If you want to please me, he must be killed" (3.255.45–46).
   - Arjuna: "With this valour you seize women?" (3.255.58). Bhīma seizes him by the hair and shaves his head into five tufts: "say 'I am a slave' in every assembly" (3.256.2–12).
-- **QUIET@89:** Yudhiṣṭhira laughs. Draupadī: "Release him… you have given him five tufts" (3.256.18). Yudhiṣṭhira: "Go free, no slave. Shame on you, lecher" (3.256.21). At Gaṅgādvāra, Śiva's boon: "You will hold back all the Pāṇḍavas in battle except Arjuna" (3.256.27–29). This is the plant for Abhimanyu's day in Part 3.
+- **QUIET@89:** Yudhiṣṭhira laughs. Draupadī: "Release him… you have given him five tufts" (3.256.18). Yudhiṣṭhira: "Go free, no slave. Shame on you, lecher" (3.256.21). At Gaṅgādvāra, Śiva's boon: "You will hold back all the Pāṇḍavas in battle except Arjuna" (3.256.27–29). This is the plant for Abhimanyu's day in Film 2B.
 - **Not CE:** "for one day only" (*1227–*1228); "remember, you are Duḥśalā's husband" (*1202).
 - **Notes from the screenplay (24 Dec):**
   - Seventeen scenes, 8:00, 52 spoken lines, 127 pādas checked. Speech 71%. Nineteen of the lines are Draupadī's.
@@ -887,7 +887,7 @@ How to read a note:
 - **Not CE:** Urvaśī's curse (*0757–*0758); the weapons appearing in person (*0764–*0766); the conch named here (*0783); Hanumān named on the banner.
 - **Notes from the screenplay (24 Dec):**
   - Eight scenes, 7:00, 28 spoken lines, 91 pādas checked. B34 ends with 4.41.18; Droṇa's "no other than Savyasācin" (4.41.19–23) opens B35.
-  - **A small Gītā before the Gītā, with the places changed:** *visr̥jya saśaraṁ* (4.36.25; 6.23.47: only these two in the CE), *rathopastha upāviśat* (4.41.8; 6.23.47), *viṣīdasi* (4.41.10; 6.24.1), "forgive what I said in ignorance" (4.39.22; 6.33.41–42), *klībatvam* and *klaibyam* (4.40.10; 6.24.3). Locked for Film 3: `P2C06S46-05`, and the Hindi words "रथ की गोद" and "विषाद".
+  - **A small Gītā before the Gītā, with the places changed:** *visr̥jya saśaraṁ* (4.36.25; 6.23.47: only these two in the CE), *rathopastha upāviśat* (4.41.8; 6.23.47), *viṣīdasi* (4.41.10; 6.24.1), "forgive what I said in ignorance" (4.39.22; 6.33.41–42), *klībatvam* and *klaibyam* (4.40.10; 6.24.3). Locked for Film 2A: `P2C06S46-05`, and the Hindi words "रथ की गोद" and "विषाद".
   - "I am not a klība" (4.40.13) answers Duḥśāsana (2.68.10, A35) and Draupadī (4.15.21, B28). What Virāṭa asked for on the first day (4.10.5–7) happens in 4.40.23–4.41.6.
   - "There is no body here" (4.38.12): the ropes on the trunk are empty [DESIGN]; the CE does not say what became of the body of 4.5.27.
   - Not CE as well: the vow about Yudhiṣṭhira's blood here (*0741); an eleventh name (App. I No. 37); earrings taken off or put on (*0763).
@@ -906,7 +906,7 @@ How to read a note:
 - **Notes from the screenplay (24 Dec):**
   - Six scenes, 4:00, 17 spoken lines, 59 pādas checked. Speech 81%: a quarrel, with a dot of gold growing in the dust behind it [BRIDGE].
   - "Gāṇḍīva does not throw dice, no kṛta and no dvāpara" (4.45.23) answers Śakuni (2.51.3, A31) and comes back in 5.140.7–15.
-  - *Ṣaḍ rathāḥ* (4.44.21) are the same words as for the six round Abhimanyu (7.45.19): `P2C06S49-05` is locked for Film 3.
+  - *Ṣaḍ rathāḥ* (4.44.21) are the same words as for the six round Abhimanyu (7.45.19): `P2C06S49-05` is locked for Film 2B.
   - Kṛpa's list is what the two films have shown; "a fire in a well" is Draupadī's image (4.18.10, B29).
   - The narrator had already said that the thirteenth year was over (4.30.2–3).
   - Not CE as well: Karṇa's insult to Kṛpa (App. I No. 41), the drawn swords (App. I No. 42), "not even a village" (*0859).
@@ -922,7 +922,7 @@ How to read a note:
 - **Not CE:** arrow-salutes to Bhīṣma and Kṛpa too (*0871–*0872); Pāṇḍu watching from a vimāna (*0917).
 - **Notes from the screenplay (24 Dec):**
   - Six scenes, 5:00, 13 spoken lines, 56 pādas checked. Speech 62%: action, with one quiet human thing in each scene. CE 4.48.1–4.51.17: the gods close the sequence.
-  - "Hold the horses… while I look" (4.48.8) is the seed of 6.23.21–22: `P2C06S54-01` is locked for Film 3.
+  - "Hold the horses… while I look" (4.48.8) is the seed of 6.23.21–22: `P2C06S54-01` is locked for Film 2A.
   - "Go round him" (4.50.7) comes back in 7.66.31–33.
   - The dead young men (4.49.15) are in the narrator's words, without music and without a wound; Uttara sees them.
   - "Like a boat" is spoken by Droṇa (4.48.17); Ganguli gives the speech to Kṛpa.
@@ -943,7 +943,7 @@ How to read a note:
   - Karṇa hits Arjuna in the hand and his grip loosens (4.55.19). A blazing arrow breaks Karṇa's armour and enters his chest; he leaves the battle (4.55.23–25).
 - **Notes from the screenplay (24 Dec):**
   - Seven scenes, 7:00, 11 spoken lines, 36 pādas checked. Speech 34%. Four duels, four different Arjunas: respect (Kṛpa), love (Droṇa), joy (Aśvatthāman), thirteen years (Karṇa).
-  - The string of Gāṇḍīva is cut three times in the epic (4.54.6; 7.66.12; 8.66.53): `P2C06S63-04` is locked for Film 3. "You first" comes back in 7.66.1–5.
+  - The string of Gāṇḍīva is cut three times in the epic (4.54.6; 7.66.12; 8.66.53): `P2C06S63-04` is locked for Film 3A. "You first" comes back in 7.66.1–5.
   - Kṛpa without his armour is a new look, KRP_X. The voices in the sky praise Droṇa (VOX_24).
   - 4.55.17 does not say whose horses and arms are hit; both sides are shown.
   - Karṇa's boast "in the middle of the hall" (4.55.1) has no line of its own in 2.61–2.64: no flashback.
@@ -959,7 +959,7 @@ How to read a note:
 - **Not CE:** an arrow in Bhīṣma's forehead (*1028); Vṛṣasena attacking first (App. 50).
 - **Notes from the screenplay (24 Dec):**
   - Six scenes, 5:00, 10 spoken lines, 27 pādas checked. Speech 37%. The question of the first scene ("right hand or left?", 4.56.4) is answered in the last one: Bhīṣma hits the left side of Savyasācin (4.59.40).
-  - "Well done, Pārtha!" (4.59.22) and the bow strung in the blink of an eye (4.59.25) come back in 6.55.52–55 and 6.102.43–46: `P2C06S70-09` and `-10` are locked for Film 3.
+  - "Well done, Pārtha!" (4.59.22) and the bow strung in the blink of an eye (4.59.25) come back in 6.55.52–55 and 6.102.43–46: `P2C06S70-09` and `-10` are locked for Film 2A.
   - Only peace (*śāntiparāḥ*): 4.57.15, 4.58.12, 4.61.11.
   - Ganguli has no text for 4.58, and leaves out the thirteen years of 4.57.14: the QR video must show the Sanskrit.
   - Duryodhana's own duel (4.60) belongs to B39; `00_STORY_YEARS.md` is corrected.
@@ -977,7 +977,7 @@ How to read a note:
   - The five cloths come back twice in the war: Bhīṣma (6.94.9) and Karṇa himself (8.57.46). `P2C06S76-06` is locked for that.
   - The sleeping enemy: here Aśvatthāman stands senseless and loses one cloth; in Parva 10 he kills sleeping men, against Kṛpa's words (10.5.9). `P2C06S76-07` is locked.
   - Two names in one hour: "Duryodhana" is empty (4.60.18), "Bībhatsu" is true (4.61.21; 4.39.16).
-  - Bhīṣma knows the counter because he has such weapons himself (5.184.11–15; 5.186.1–7: Film 2).
+  - Bhīṣma knows the counter because he has such weapons himself (5.184.11–15; 5.186.1–7: Film 2A).
   - In the morning the boy ran away with *praskandya* (4.36.25), and Arjuna jumped after him with *avaplutya* (4.36.27); now the boy has Arjuna's verb (4.61.15).
   - Production: `P2C06` old S72 (0:30) and S73 (2:00) become S72–S78 (4:00); old S74, S75 are now S79, S80. `P2C06` ≈124:00 – 193:15. Part 2 is 248:15.
 - **Screenplay:** `../03_Screenplays/1B/B39_Paanch_Vastra.md` (v1, 24 Dec).

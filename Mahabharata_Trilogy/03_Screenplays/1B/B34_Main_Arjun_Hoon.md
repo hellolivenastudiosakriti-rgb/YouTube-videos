@@ -41,7 +41,7 @@
 | "yeh klībatā kaise aayi?" *klībatvam* (4.40.10), poochha Arjuna se | "klībatā mein mat jao, Pārtha" *klaibyaṁ mā sma gamaḥ* (6.24.3), kaha Arjuna se |
 
 - Yahan saarthi kaanpta hai aur yoddha samjhata hai. Wahan yoddha kaanpega, aur saarthi samjhayega. Dono baar rath do senaon ke saamne akela khada hai.
-- Isliye hum teen Hindi shabd yahin **lock** karte hain, taaki Film 3 mein wahi sunai dein: **रथ की गोद** (*rathopastha*), **विषाद**, **बाण सहित धनुष**. Shot bhi lock: `P2C06S46-05` (upar se, rath mein baitha hua ladka) = Gītā se pehle ka Arjuna.
+- Isliye hum teen Hindi shabd yahin **lock** karte hain, taaki Film 2A mein wahi sunai dein: **रथ की गोद** (*rathopastha*), **विषाद**, **बाण सहित धनुष**. Shot bhi lock: `P2C06S46-05` (upar se, rath mein baitha hua ladka) = Gītā se pehle ka Arjuna.
 - Yeh jodna hamari padhai hai (CE khud nahi kehti). Shabd CE ke hain.
 
 **Doosri khoj: "klīb" teen juban se.**
@@ -100,7 +100,7 @@
 
 The same rules as A04 (`../1A/A04_Pratigya_Bhishma.md`, section 2). "…" in a line marks a cut inside the CE speech.
 
-**Locked words, to be used again in Film 3:** *rathopastha* = "रथ की गोद"; *viṣīdasi* = "विषाद करते हो". *Indragopaka* (4.38.22, 44) is the small red velvet beetle of the rains, "बीरबहूटी".
+**Locked words, to be used again in Film 2A:** *rathopastha* = "रथ की गोद"; *viṣīdasi* = "विषाद करते हो". *Indragopaka* (4.38.22, 44) is the small red velvet beetle of the rains, "बीरबहूटी".
 
 ---
 

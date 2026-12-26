@@ -541,7 +541,7 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | X_SVARGA_VASI | Those who live in heaven (3.247.4–16, 28–32): bodies of light, fresh garlands, smooth hands without one callus [DESIGN]; each of them looks at the terrace above | S29 |
 | CR_KAPOTA_KHET | The pigeons of the stubble field, whose way of living Mudgala follows (*kāpotī vr̥ttiḥ*, 3.246.4–5) | S29 |
 | CR_HAMSA_VIMANA | The swans and cranes that draw the vimāna (3.246.31): white and grey, in step, a net of small bells above them | S29 |
-| CR_NEVLA_KHET | A small brown mongoose in a hole beside the field [DESIGN]: a seed for Part 4, where a mongoose tells of another gleaner of Kurukṣetra (14.92–14.93). No gold on it here | S29 |
+| CR_NEVLA_KHET | A small brown mongoose in a hole beside the field [DESIGN]: a seed for Film 3B, where a mongoose tells of another gleaner of Kurukṣetra (14.92–14.93). No gold on it here | S29 |
 | CR_DOG_KAMYAKA | A lean tawny dog that belongs to the hermitages of Kāmyaka and to nobody [DESIGN]: a seed for 17.3. It stays behind in Kāmyaka and is not CR_DOG_DHARMA | S29 |
 | X_AYODHYA_JANA | The people of Ayodhyā and its villages (3.261.6, 34–39; 3.275.65): a whole city that walks into the forest | S30 |
 | X_VANARA | The monkeys (3.260.11–13; 3.264–3.275): tawny, śirīṣa-flower, rice-ear, reed-white, dawn-red (3.267.10–11; 3.268.25–27); real langur and macaque movement, no human faces on them [DESIGN] | S30 |

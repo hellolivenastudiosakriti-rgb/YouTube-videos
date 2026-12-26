@@ -49,4 +49,4 @@ Yeh **nahi** pakadta: rang, chehra, baithne ki jagah, roshni. Woh aankh se dekhn
 
 ## Abhi kahan tak
 
-Screenplay A01–A36 aur B01–B42 poore (Film 1A aur 1B poori). Production Part 1 (P1C01–P1C07) aur Part 2 ke P2C01 – P2C06S99 tak jaancha jaata hai. Uske aage ka production abhi purana design hai; jaise jaise Film 2 likhi jayegi, checker ki seema (`P2C06S99`) aage badhani hogi.
+Screenplay A01–A36 aur B01–B42 poore (Film 1A aur 1B poori). Production Part 1 (P1C01–P1C07) aur Part 2 ke P2C01 – P2C06S99 tak jaancha jaata hai. Uske aage ka production abhi purana design hai; jaise jaise Film 2A likhi jayegi, checker ki seema (`P2C06S99`) aage badhani hogi.

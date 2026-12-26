@@ -30,7 +30,7 @@
 - yahan: **"घोड़े रोको, जब तक मैं देखूँ"** (*yāvat samīkṣe*, 4.48.8);
 - Kurukṣetra mein: rath do senaon ke beech khada karo, **"jab tak main dekhun"** (*yāvad etān nirīkṣe ’ham*, 6.23.21–22).
 
-Wahi aadmi, wahi baat, wahi log saamne: Droṇa, Bhīṣma, Kṛpa. Aaj dekh kar woh muskuraata hai aur ladta hai. Us din dekh kar dhanush rakh dega. Isliye shot `P2C06S54-01` (do aadmiyon ke peeche se, ghodon ke kaanon ke beech poori sena) **LOCKED** hai Film 3 ke liye: bas saarathi badal jaayega.
+Wahi aadmi, wahi baat, wahi log saamne: Droṇa, Bhīṣma, Kṛpa. Aaj dekh kar woh muskuraata hai aur ladta hai. Us din dekh kar dhanush rakh dega. Isliye shot `P2C06S54-01` (do aadmiyon ke peeche se, ghodon ke kaanon ke beech poori sena) **LOCKED** hai Film 2A ke liye: bas saarathi badal jaayega.
 
 **Doosri khoj: "guru ki parikrama" waada hai, ek baar ka shisht-aachaar nahi.** Aaj: "unki pradakṣiṇā karo" (4.50.7). Jayadratha-vadh waale din Arjuna sach mein Droṇa ki pradakṣiṇā karke aage nikal jaate hain, aur Droṇa muskura kar poochhte hain, kahan chale? Jawab: **"आप मेरे गुरु हैं, शत्रु नहीं"** (7.66.31–33). Yeh beej yahan boya gaya hai.
 

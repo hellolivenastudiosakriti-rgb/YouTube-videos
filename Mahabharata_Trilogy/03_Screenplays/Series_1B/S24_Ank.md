@@ -1045,7 +1045,7 @@ Every spoken line with its verse. The Sanskrit gives only the first words of eac
 - **3.133.5** *bandeḥ samādeśakarāḥ*: the doormen take their orders from Bandin.
 - **3.133.8** *ekākṣarām*: "of one syllable".
 - **3.133.9** *aṣṭhīlā śālmaleḥ*: the hard swollen knob of a silk-cotton tree; the same picture in 5.73.19.
-- **3.133.12**: the same verse, word for word, in 9.50.47, about the young Sārasvata, Sarasvatī's son (Part 3); with another end, about reckoning who is a great chariot-warrior, in 5.165.14 (Part 3).
+- **3.133.12**: the same verse, word for word, in 9.50.47, about the young Sārasvata, Sarasvatī's son (Film 3A); with another end, about reckoning who is a great chariot-warrior, in 5.165.14 (Film 2A).
 - **3.133.13** *puṣkaramāline*: "wearing a garland of lotuses".
 - **3.133.17** *tvayā nisr̥ṣṭaiḥ puruṣaiḥ*: "by men whom you have released, or given". The king's own men do the drowning.
 - **3.133.21–22** *triṣaṣṭiśatāra*: "of three hundred and sixty spokes". Twenty-four joints, six naves, twelve axles (or rims): the half-months, seasons and months; the CE does not say the word "year". A wheel with the same numbers, three hundred and sixty and twenty-four joints, turned by six boys, is sung in 1.3.150 (S02); another, with seven hundred and twenty spokes, in 1.3.64.
@@ -1083,7 +1083,7 @@ Every spoken line with its verse. The Sanskrit gives only the first words of eac
 | *0662a | Another end to Lomaśa's last verse | Star passage |
 | The court that laughs at his body, and his answer that they are "judges of skin" | — | Not in the CE. In these chapters people object only to his age |
 | The *Aṣṭāvakra Gītā*, his teaching to Janaka | — | A separate work, not in the CE |
-| 13.19–22 | The grown Aṣṭāvakra, sent north before his marriage, and the old lady of the north | CE, but a later tale of his life, told by Bhīṣma; Part 4 |
+| 13.19–22 | The grown Aṣṭāvakra, sent north before his marriage, and the old lady of the north | CE, but a later tale of his life, told by Bhīṣma; Film 3B |
 | 12.35.22; 12.57.10 | How Śvetaketu was begotten; how Uddālaka later gave him up | CE, but other tales; nothing here depends on them |
 
 ## 7. [BRIDGE] and [DESIGN]

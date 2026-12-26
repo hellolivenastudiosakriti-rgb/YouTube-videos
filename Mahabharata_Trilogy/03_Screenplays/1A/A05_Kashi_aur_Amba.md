@@ -23,7 +23,7 @@
 
 **CE ki apni ek baat (koi line jodi nahi gayi):** Śālva brahmachārī Bhīṣma ko "स्त्री का लोभी" kehta hai. Thodi der baad Vaiśaṃpāyana batate hain ki Bhīṣma kanyaon ko "बहुओं की तरह, छोटी बहनों की तरह, बेटियों की तरह" laaye (1.96.44). Dono lines CE ki hain; film bas unhe paas-paas rakhti hai.
 
-**Naya CE knot (abhi faisla nahi chahiye):** Ādi mein Ambā kehti hai "यही मेरे पिता की भी इच्छा थी" (1.96.48). Udyoga mein wahi Ambā kehti hai ki Śālva ne use "पिता से छिपकर" chuna tha (5.171.6). 1A Ādi ke hisaab se chalti hai. Part 2 mein Ambā ki kahani aane par yeh sawaal aayega.
+**Naya CE knot (abhi faisla nahi chahiye):** Ādi mein Ambā kehti hai "यही मेरे पिता की भी इच्छा थी" (1.96.48). Udyoga mein wahi Ambā kehti hai ki Śālva ne use "पिता से छिपकर" chuna tha (5.171.6). 1A Ādi ke hisaab se chalti hai. Film 2A mein Ambā ki kahani aane par yeh sawaal aayega.
 
 **Ek shlok chhota kiya hai:** Bhīṣma ki lalkaar mein vivaah ke roopon ki list ka ek shlok (1.96.10) "…" se kaata gaya hai, taaki lalkaar tez rahe. Extended cut mein poora rahega.
 
@@ -506,7 +506,7 @@ Every star passage of 1.95–1.96 is listed here.
 | **Bhīṣma's reasoning: "She loves another… she must be given up"** | *1019 | 1.96.50–51: he thinks, and decides with the brāhmaṇas. The CE gives him no words |
 | "Bound in love, as if of one mind" | *1020 | — |
 | "Gāṅgeya sank in worry and grief" | *1021 | — |
-| **Vicitravīrya refuses Ambā; she goes to Śālva and is rejected; her tapas; Śikhaṇḍin** | App. I No. 55 (the BORI note calls it an interpolation, "much abbreviated and discrepant") | The Ādi ends her story at 1.96.51. Her later story is CE in the Udyoga (5.170–5.193), for Part 2 |
+| **Vicitravīrya refuses Ambā; she goes to Śālva and is rejected; her tapas; Śikhaṇḍin** | App. I No. 55 (the BORI note calls it an interpolation, "much abbreviated and discrepant") | The Ādi ends her story at 1.96.51. Her later story is CE in the Udyoga (5.170–5.193), for Film 2A |
 | Bhīṣma's opponent "king Salya" | Ganguli CII | Śālva, lord of Saubha (1.96.25, 48). Śalya is the Madra king, a different man |
 | The second weapon named "Aindra" | Ganguli CII | 1.96.38 calls it just "a weapon". The first is the Vāruṇa (1.96.37) |
 | The fight "on the banks of the Saraswati" | Ganguli CI | The Hiraṇvatī (1.95.8) |

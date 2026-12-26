@@ -317,7 +317,7 @@ Every spoken line, with its verse. The Sanskrit is quoted only as a pāda for fi
 - **3.154.8** *dharmas te hīyate*: "your dharma wastes away". Carried off, he worries about the kidnapper.
 - **3.154.18** *viṣam etat samāloḍya kumbhena prāśitaṁ tvayā*: "you have stirred poison in a jar and drunk it".
 - **3.154.19** *bhārikaḥ samapadyata*: he "became heavy". The CE does not say how. Truth has weight in this story.
-- **3.154.26** *ravir astam iyād yadi*: "if the sun sets". Another oath on a sunset waits in Part 3. We light this fight for it.
+- **3.154.26** *ravir astam iyād yadi*: "if the sun sets". Another oath on a sunset waits in Film 2B. We light this fight for it.
 - **3.154.27** *sahadevo 'smi pāṇḍavaḥ*: "I am Sahadeva, the Pāṇḍava". The youngest, without a weapon.
 - **3.154.32** *brahmarūpapraticchannaḥ*: "covered by a brāhmaṇa's form". Bhīma knew, and kept the law of the guest.
 - **3.154.35** *baḍiśaḥ … kālasūtreṇa lambitaḥ*: "the hook hung on Time's thread".

@@ -52,7 +52,7 @@
 - **Pāṇḍava Kṛṣṇa ke pairon mein rote hain?** App. I, No. 61.
 - **Mehndi, doli, geet?** CE: shankh, bheri, gomukh, āḍambara; gaayak, nat, sūta, māgadha (4.67.26–28).
 
-**Production mein:** `P2C06` S94–S99 (4:00); stub S94 hata. Purani shaadi `P2C07S01` se yahan aa gayi; uski jagah ab 5.1.1 ka chhota scene hai (0:20). **`P2C01`–`P2C06` = theek 200 minute = Film 1B.** `P2C07` se Film 2.
+**Production mein:** `P2C06` S94–S99 (4:00); stub S94 hata. Purani shaadi `P2C07S01` se yahan aa gayi; uski jagah ab 5.1.1 ka chhota scene hai (0:20). **`P2C01`–`P2C06` = theek 200 minute = Film 1B.** `P2C07` se Film 2A.
 
 **Lambaai:** Bolne waali lines 387 shabd hain (4 minute mein: 70%).
 
@@ -227,7 +227,7 @@ ACTION [BRIDGE]: खिड़की पर एक गुड़िया, पी�
 
 ACTION [CE 4.67.16–18, 23–24; DESIGN]: कैमरा ऊपर उठता है: नगर एक छोटा-सा उजाला है, और उसके चारों ओर, क्षितिज तक, सेनाओं के अलाव। गीत दूर होता जाता है। कहीं एक शंख। अंधेरा। शीर्षक: "अज्ञातवास · समाप्त" [DESIGN]।
 
-**⏱ 3:20 · 1B समाप्त। Film 2 (उद्योग पर्व 5.1–) चार भोर बाद शुरू होती है।**
+**⏱ 3:20 · 1B समाप्त। Film 2A (उद्योग पर्व 5.1–) चार भोर बाद शुरू होती है।**
 
 
 ---
@@ -320,7 +320,7 @@ Every spoken line, with its verse. The Sanskrit is quoted only as a pāda for fi
 | *1162 | A list of seven lords of akṣauhiṇīs | Star passage |
 | *1164 | "The wedding of Saubhadra, **your father's father**" | Star passage. The film gets the same thought from 1.90.90–93 and from the last word of the parvan |
 | *1166 to *1174 | Longer lists of gifts; the fire is fed; "kingdom, army, treasury and himself" | Star passages (Ganguli has *1169 and *1170) |
-| *1175 to *1178 | They live outside the town; "what did Yudhiṣṭhira say?"; the count of the verses; four dawns later | Star passages here. The four dawns are CE in 5.1.1: that is where Film 2 begins |
+| *1175 to *1178 | They live outside the town; "what did Yudhiṣṭhira say?"; the count of the verses; four dawns later | Star passages here. The four dawns are CE in 5.1.1: that is where Film 2A begins |
 
 ## 7. Every [BRIDGE] in this sequence
 
@@ -360,7 +360,7 @@ Every spoken line, with its verse. The Sanskrit is quoted only as a pāda for fi
 | Old | New |
 |---|---|
 | `P2C06S94` (0:40), stub from B41 | S94 (1:22) as a father; S95 (0:18) the thirteenth year is over; S96 (0:52) ten thousand elephants; S97 (0:32) like Indra's daughter; S98 (0:30) the wedding of Saubhadra; S99 (0:26) like a great festival |
-| `P2C07S01` (2:00), the wedding, "a glance, a hidden smile" | the wedding is in `P2C06` S95–S99, without the glance; `P2C07S01` is now 0:20, "four dawns later" (5.1.1), a door for Film 2 |
+| `P2C07S01` (2:00), the wedding, "a glance, a hidden smile" | the wedding is in `P2C06` S95–S99, without the glance; `P2C07S01` is now 0:20, "four dawns later" (5.1.1), a door for Film 2A |
 | L01–L02 of the old scene, 4.67.14–15 and a joined 4.67.26 + 32–34 | nine lines, each from its own verses |
 | "dono solah ke" | she is 14 to 15 |
 | Subhadrā in one look for wedding and mourning | SUB_E for the wedding, SUB_B for the mourning |

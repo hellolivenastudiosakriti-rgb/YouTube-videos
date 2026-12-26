@@ -62,7 +62,7 @@ Every register is built from the four scene spines in `01_Research/04_Scene_Spin
 
 1. **Karṇa has no armour and no earrings in the Virāṭa.** He gives them to Indra in VA-32-08 (3.294), before the Virāṭa battle (01).
 2. **Arjuna does not ride his Varuṇa chariot in the Virāṭa.** He drives Uttara's chariot. Only his ape banner comes to it at the śamī (4.41.3) (02).
-3. **Bhīṣma in the Virāṭa wears golden armour and a golden helmet** (4.50.20). His all-white look is Part 3 (01, 02).
+3. **Bhīṣma in the Virāṭa wears golden armour and a golden helmet** (4.50.20). His all-white look is Film 2A (01, 02).
 4. **Duryodhana's banner is an elephant**, not a serpent (4.50.12, read with 7.80.25–26) (02).
 5. **Draupadī as the sairandhrī wears one large black, dirty garment, her hair hidden on her right side** (4.8.1–2) (01).
 6. **The Pāṇḍavas in hiding after the lac house have matted hair, bark and deerskin** (1.144.3) (01).

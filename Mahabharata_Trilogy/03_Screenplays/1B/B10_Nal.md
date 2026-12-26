@@ -532,7 +532,7 @@ Every spoken line, with its verse. The Sanskrit is quoted only as a pāda for fi
 
 **Words that matter:**
 - **3.49.23** *divasād ūrdhvam … trayodaśa samāḥ kālo jñāyatāṁ pariniṣṭhitaḥ*: "after one day, let the term of thirteen years be known as completed". Not "thirteen days". Ganguli: "a day and something more".
-- **3.49.27** *anr̥taṁ notsahe vaktuṁ na hy etan mayi vidyate*: untruth "is not found in me". This is the man who will speak one half-truth about an elephant (Part 3).
+- **3.49.27** *anr̥taṁ notsahe vaktuṁ na hy etan mayi vidyate*: untruth "is not found in me". This is the man who will speak one half-truth about an elephant (Film 2B).
 - **3.54.24** *chāyādvitīyo mlānasrag*: literally "having a shadow for his second". The gods cast none.
 - **3.56.6** *vr̥ṣo bhūtvā gavām*: Kali "becoming the bull of the cows" goes with Puṣkara. Ganguli (whose text has Dvāpara here): "becoming the principal die called Vrisha". The CE has Kali. The puppet is a bull; the reading stays open.
 - **3.56.18; 3.54.25** *puṇyaśloka*: "of pure fame", Nala's name through the whole tale.

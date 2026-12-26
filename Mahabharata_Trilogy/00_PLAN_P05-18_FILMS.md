@@ -1,6 +1,6 @@
-# Parva 5–18: kaun-si film mein kya (prastaav, 25 Dec 2026)
+# Parva 5–18: kaun-si film mein kya (LOCKED, 26 Dec 2026)
 
-> **Status: PRASTAAV. Captain ki "haan" ka intezaar hai.** Yahan ke mod (shuruaat, interval, ant) CE ke Sanskrit se jaanche gaye hain. Parva 5–18 abhi poora nahi padha gaya; pakka minute-hisaab har parva ke scene spine ke baad hi banega.
+> **Status: PAKKA.** Captain, 26 Dec: "6 film wala batwara pakka karke Parva 5 (Udyoga) ko poora padhna shuru karo aur aage ka sb ready kro." Yahan ke mod (shuruaat, interval, ant) CE ke Sanskrit se jaanche gaye hain. Parva 5–18 abhi poora nahi padha gaya; pakka minute-hisaab har parva ke scene spine ke baad hi banega.
 
 **Niyam:** teen Part, har Part mein do film, jaisa Part 1 (1A + 1B). Kul chhah film.
 
@@ -34,7 +34,12 @@
 
 ## Purane drafts is naksha mein kahan jaate hain
 
-`P2C07`, `P2C08`, `P3C01`–`P3C03` → 2A · `P3C04`, `P3C05` → 2B · `P3C06`–`P3C08` → 3A · `P3C09`, `P3C10` → 3B. Yeh purane design hain; Part 1 ki tarah CE se dobara likhe jaayenge. "Haan" ke baad hi folder aur Continuity Bible ke "Film 2 / Film 3 / Part 4" naam badalne hain (Film 2 = 2A; Film 3 = 2A, 2B ya 3A, parva ke hisaab se; Part 4 = 3B).
+`P2C07`, `P2C08`, `P3C01`–`P3C03` → 2A · `P3C04`, `P3C05` → 2B · `P3C06`–`P3C08` → 3A · `P3C09`, `P3C10` → 3B. Yeh purane design hain; Part 1 ki tarah CE se dobara likhe jaayenge. Film ke naam 26 Dec ko saari files mein badal diye gaye hain.
+
+**Naam ki chaabi (purani files ke liye):**
+- **Part 2 = Film 2A + 2B. Part 3 = Film 3A + 3B.** "Part 4" ab nahi hai; woh Film 3B hai.
+- Purana "Film 2" = 2A. Purana "Film 3" parva se tay hota hai: 5–6 → 2A, 7 → 2B, 8–10 → 3A, 11–18 → 3B.
+- **Dhyan:** `04_Production/Part2/` folder purane batware ka hai: `P2C01`–`P2C06` = Film **1B**; `P2C07`, `P2C08` = Film 2A ke purane drafts. "Part 2" jahan `P2C` ke saath likha hai, wahan matlab yahi folder hai.
 
 ## Kaam ka kram (har parva)
 

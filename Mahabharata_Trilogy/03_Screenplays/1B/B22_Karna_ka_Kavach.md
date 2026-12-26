@@ -38,7 +38,7 @@
 - **Koi zakhm ya daag nahi rehta** (3.294.31–32), kyunki Karṇa asatya nahi chahta.
 - **"Vaikartana" naam isi kaam se** (3.294.38). "Karṇa" naam kuṇḍal se pada, yeh star hai (*1350).
 - **"देवों ने पुत्र दिया" Adhiratha kehte hain, Rādhā nahi** (3.293.9). Hamare Story Design mein galat tha; theek kar diya.
-- **Rādhā ka doodh** yahan star hai (*1349), par 5.139.6 mein Karṇa khud kehta hai. Isliye woh Part 2 mein aayega.
+- **Rādhā ka doodh** yahan star hai (*1349), par 5.139.6 mein Karṇa khud kehta hai. Isliye woh Film 2A mein aayega.
 - **Mahal ki chhat** (*1339), kaarigar (*1346), bhookha rota bachcha (*1348): CE nahi.
 
 **Ek khoj jo QR video mein daalne layak hai:** Aditi ke baarah beton mein **Sūrya (Vivasvat) aur Indra dono** hain (1.59.14–15). Kuṇḍal Aditi ke the (3.291.21). Yaani maa ke kuṇḍal ek bete se pote ko mile, aur doosra beta unhe maang kar le gaya. Upar do bhai apne-apne bete ke liye lad rahe hain; neeche unke bete bhi bhai hain. CE yeh jod kar nahi kehta; hum bhi film mein nahi kehte, sirf shlok dikhate hain.
@@ -552,7 +552,7 @@ Every spoken line, with its verse. The Sanskrit is quoted only as a pāda for fi
 | *1341–*1345 | More threats and more bargaining between the Sun and the girl | Star passages |
 | ***1346** | **Craftsmen make the box, with floats and soft skins** | Star passage. In the CE only the nurse knows |
 | *1347, *1348 | The wind and the current push the basket; **the baby's face is faded, he is crying with hunger** | Star passages. In the CE the armour, the earrings and fate keep him alive |
-| *1349 | Rādhā's milk flows | Star passage **here**. Karṇa himself says it in the CE at 5.139.6 (Part 2) |
+| *1349 | Rādhā's milk flows | Star passage **here**. Karṇa himself says it in the CE at 5.139.6 (Film 2A) |
 | ***1350** | **They call him "Karṇa" because of his earrings** | Star passage. The CE's name is Vasuṣeṇa |
 | *1351, *1352 | "This was the Sun's great secret"; "at that very time, for the Pāṇḍavas' good" | Star passages |
 | *1353 | "Except for the armour and earrings" added to Karṇa's offers | Star passage |

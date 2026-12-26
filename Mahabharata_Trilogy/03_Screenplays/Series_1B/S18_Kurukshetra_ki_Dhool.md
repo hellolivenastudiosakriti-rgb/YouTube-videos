@@ -1718,7 +1718,7 @@ Every spoken line with its verse. The Sanskrit gives only the first words of eac
 | 136 | Nārada | "और इस विधि से जो…" | 3.83.98 | *anena vidhinā yas tu* | And whoever goes about the earth by this rule will enjoy, after death, the highest fruit of a hundred horse sacrifices. |
 
 **Words that matter:**
-- **3.80.12** *pitryaṁ vratam*: "a vow for the fathers". **13.83.11–26**: Bhīṣma's own memory of Gaṅgādvāra: he went there to give his dead father's śrāddha, his mother Jāhnavī helped him, and his father's arm rose out of the grass. That scene belongs to Film 3; here it is the reason for the time.
+- **3.80.12** *pitryaṁ vratam*: "a vow for the fathers". **13.83.11–26**: Bhīṣma's own memory of Gaṅgādvāra: he went there to give his dead father's śrāddha, his mother Jāhnavī helped him, and his father's arm rose out of the grass. That scene belongs to Film 3A; here it is the reason for the time.
 - **3.80.23** *pitr̥bhaktyāśritaḥ*: his dharma "rests on devotion to the fathers". The fathers of Rāma use the same word to him (3.81.24, 29).
 - **3.80.33** *ātmopamaś ca bhūteṣu*: "to whom all beings are like himself". The words return in 13.114.6.
 - **3.80.39** *daridro nāma jāyate*: poor is not he who has nothing, but he who never fasted, never went, never gave.

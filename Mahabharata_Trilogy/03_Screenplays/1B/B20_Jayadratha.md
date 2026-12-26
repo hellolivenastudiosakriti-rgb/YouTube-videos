@@ -721,7 +721,7 @@ Every spoken line, with its verse. The Sanskrit is quoted only as a pāda for fi
 - **He ought to know her.** Jayadratha is on the list of kings at her svayaṃvara (1.177.19), at the Rājasūya (2.31.8) and in Hāstinapura before the dice (2.52.25). Here he asks who she is. The CE does not explain it. We do not either: in twelve years, silk has become bark.
 - **Three kings of the Trigartas in one battle:** Kṣemaṃkara (3.249.6; 3.255.16), the one who kills the king's horses (3.255.12) and Suratha with the elephant (3.255.18), who also has the name of Koṭikāśya's father (3.249.6). We name none of them aloud in the battle.
 - **Who caught him?** Bhīma (3.256.2–14), but Yudhiṣṭhira sees him "caught by Savyasācin" (3.256.20): Arjuna killed his horses.
-- **The boon, twice:** here Śiva takes the offering with his own hand (3.256.26); in the Droṇa Parva he speaks to him in a dream, and says "four of Pāṇḍu's sons" (7.41.13–17). The sense is the same. If Part 3 shows it again, the picture is this one.
+- **The boon, twice:** here Śiva takes the offering with his own hand (3.256.26); in the Droṇa Parva he speaks to him in a dream, and says "four of Pāṇḍu's sons" (7.41.13–17). The sense is the same. If Film 2B shows it again, the picture is this one.
 
 ## 8. What changed in production `P2C04`
 

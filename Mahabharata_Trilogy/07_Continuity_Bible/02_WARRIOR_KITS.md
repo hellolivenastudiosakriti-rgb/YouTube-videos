@@ -189,7 +189,7 @@ Two different armours: golden in the Virāṭa battle, white in the war. Do not 
 
 ## 13. Indra's things
 
-The vajra: short, gold, two-pronged, the light inside it only at the moment it is thrown [DESIGN] · the elephant (1.218) · the sky-chariot with Mātali: lightning aboard, banner Vaijayanta dark as a blue lotus on a gold-ringed bamboo (3.43.3–9). The same in Khāṇḍava, in his city, in Karṇa's scene and in Part 3.
+The vajra: short, gold, two-pronged, the light inside it only at the moment it is thrown [DESIGN] · the elephant (1.218) · the sky-chariot with Mātali: lightning aboard, banner Vaijayanta dark as a blue lotus on a gold-ringed bamboo (3.43.3–9). The same in Khāṇḍava, in his city, in Karṇa's scene and in the war films.
 
 ## 14. The chariot from Magadha
 

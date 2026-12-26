@@ -366,7 +366,7 @@ Every spoken line, with its verse. The Sanskrit is quoted only as a pāda for fi
 - **3.158.10** *muner iva mr̥ṣāvacaḥ*: "like a false word in a muni".
 - **3.158.12** *punar evaṁ na kartavyaṁ mama ced icchasi priyam*: the very words of 3.153.27. We keep the very same Hindi.
 - **3.158.38** *kāñcanīṁ śirasā bibhrad … srajam*: "bearing on his head a garland of gold". The CE does not say where he got it.
-- **3.158.42** *nimittam anujas tava*: "Time had killed them already; your younger brother is the instrument". In the Gītā Kṛṣṇa says it to Arjuna in almost the same words: *mayaivaite nihatāḥ pūrvam eva, nimittamātraṁ bhava* (6.33.33). The Hindi of that line in Part 3 must rhyme with this one: "पहले ही मार चुका", "निमित्त".
+- **3.158.42** *nimittam anujas tava*: "Time had killed them already; your younger brother is the instrument". In the Gītā Kṛṣṇa says it to Arjuna in almost the same words: *mayaivaite nihatāḥ pūrvam eva, nimittamātraṁ bhava* (6.33.33). The Hindi of that line in Film 2A must rhyme with this one: "पहले ही मार चुका", "निमित्त".
 - **3.158.45** *kr̥ṣṇārthe*: "for Kṛṣṇā's sake": the same knowledge as at the lake (3.152.24).
 - **3.159.9** *taṁ śādhi*: "teach him, rule him": the root of *śiṣya* and *śāsana*.
 - **3.159.25** *prādhvaṁ kr̥tvā*: he makes his weapons lie down: a bow of the whole arsenal.

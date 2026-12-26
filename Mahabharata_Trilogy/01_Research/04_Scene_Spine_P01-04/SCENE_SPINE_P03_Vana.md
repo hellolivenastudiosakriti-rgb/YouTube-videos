@@ -723,7 +723,7 @@ The whole tale is `EXT` (a cutaway at most in the film).
 - Akṛtavraṇa calls Yudhiṣṭhira "bull of the kṣatriyas" in the verse in which the kṣatriyas are crushed (3.117.8).
 - The one who stops Rāma is Ṛcīka, the grandfather (3.117.10; 1.2.6), whose marriage opens the tale.
 - The mother's son (3.115.26) is Viśvāmitra (12.49.28; 13.4.46); this chapter does not name him.
-- 12.258 (Cirakārin): Bhīṣma's tale of a son told to kill his mother, who waits, and whose father repents. For Part 4.
+- 12.258 (Cirakārin): Bhīṣma's tale of a son told to kill his mother, who waits, and whose father repents. For Film 3B.
 - 5.117.4–8: what became of the thousand horses. 9.48.6–9: Rāmatīrtha, the place of the great sacrifice.
 
 **VA-08-07 · Prabhāsa: the Vṛṣṇis find them in the dirt** · `MAIN` · CE 3.118
@@ -834,7 +834,7 @@ The whole tale is `EXT` (a cutaway at most in the film).
 - The piśācī's verse (3.129.9) comes back in Karṇa's mouth with milk for curds and another end (8.30.42), and "let no ārya stay there two days" (8.30.43).
 - Why the Sarasvatī vanished is told again in 9.36.1–2, with other names for the people she hated.
 - Another Māndhātṛ telling: 12.29.74–84. Half of Indra's seat: 3.126.35, and Arjuna in 3.45.10, 3.164.52.
-- For Part 4: Somaka stays in the fire with his priest (3.128.14–16); Yudhiṣṭhira stays at the edge of hell with his brothers (18.2.52). Uśīnara will not hand back the dove; Yudhiṣṭhira will not leave the dog, and names the handing back of a refugee (17.3.15).
+- For Film 3B: Somaka stays in the fire with his priest (3.128.14–16); Yudhiṣṭhira stays at the edge of hell with his brothers (18.2.52). Uśīnara will not hand back the dove; Yudhiṣṭhira will not leave the dog, and names the handing back of a refugee (17.3.15).
 
 ---
 
@@ -905,10 +905,10 @@ The whole tale is `EXT`.
 - The two ends of the tale use the same words. Indra's sand bridge will be an "easy (*sukha*) road", for people "toil" (*kliśyate*) crossing (3.135.36); the gods say at the end that Yavakrīta learned the Vedas "with ease" (*sukham*) and Raibhya "by toil" (*kleśāt*), "in a long time" (3.139.21–22); *kālena mahatā* was Yavakrīta's own complaint (3.135.21).
 - "Put away pride and anger here" (3.135.8) stands just before the tale: pride is Yavakrīta (3.136.2), anger is Raibhya (3.137.8).
 - Arvāvasu's boons (3.139.17–18: his father's rising, no memory of the killing) match Rāma Jāmadagnya's (3.116.17, S21). There the verse does not say who is to forget; here it is the father.
-- A father killed because he was taken for a deer (3.139.4–6) ↔ Pāṇḍu and the deer-sage (1.109.5–8) ↔ Jarā and Kṛṣṇa (16.5.19–20, Part 4).
+- A father killed because he was taken for a deer (3.139.4–6) ↔ Pāṇḍu and the deer-sage (1.109.5–8) ↔ Jarā and Kṛṣṇa (16.5.19–20, Film 3B).
 - In the curse itself Bharadvāja calls Raibhya "without offence" (3.138.15). "Eldest son" = the elder of two, Parāvasu.
 - 3.137.5 has no written subject. We read it of the woman (subject of 3.137.4; "answer given with forethought", 3.137.7): she makes him go under the water, and gets away.
-- The CE does not say whether this Bharadvāja is Droṇa's father (1.121.3–11; 1.154.1–6). The film and series do not decide it. Yudhiṣṭhira, who hears here of a Bharadvāja who dies of grief for his only son, will give Droṇa the false news in 7.164.106–108 (Part 3).
+- The CE does not say whether this Bharadvāja is Droṇa's father (1.121.3–11; 1.154.1–6). The film and series do not decide it. Yudhiṣṭhira, who hears here of a Bharadvāja who dies of grief for his only son, will give Droṇa the false news in 7.164.106–108 (Film 2B).
 - Yavakrīta later "came to peace" at Ujjānaka (3.130.14, S23).
 
 ---
@@ -1870,7 +1870,7 @@ The CE's fullest telling of Karṇa's birth is here, as a flashback inside Indra
 - Trained by Droṇa, Kṛpa and Rāma (3.293.17); friend of Duryodhana, rival of Arjuna. Yudhiṣṭhira grieves that Karṇa is unkillable (3.293.20). At midday Karṇa praises the Sun standing in water and refuses brāhmaṇas nothing (3.293.21–22). Indra comes then: "Give alms."
 - ⚠ Not CE: Rādhā's milk flowing (*1349); the boy named "Karṇa" for his earrings (*1350); "this was Sūrya's secret" (*1351).
 - Lines (CE), exact: Adhiratha: "The gods have surely given this son to me, who had no child" (3.293.9). Indra, as a brāhmaṇa: "Give alms" (3.293.23).
-- Protecting threads are tied on the basket (3.293.3). Rādhā's milk is CE only in Karṇa's own words, 5.139.6 (Part 2).
+- Protecting threads are tied on the basket (3.293.3). Rādhā's milk is CE only in Karṇa's own words, 5.139.6 (Film 2A).
 - Film: B22.7–B22.8.
 
 **VA-32-08 · The cutting; "Vaikartana"; Indra laughs** · `MAIN` · CE 3.294

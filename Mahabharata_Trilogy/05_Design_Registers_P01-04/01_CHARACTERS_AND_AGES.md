@@ -130,7 +130,7 @@ The Ādi tells the cutting as a one-line summary (AD-13-05, 1.104.18–21). Show
 |---|---|
 | Duryodhana | Newborn (one of the 101 pieces, AD-13-08); DUR_A boy (AD-15-02 to AD-15-18); DUR_B youth (AD-15-19 to AD-16); DUR_C yuvarāja (AD-17 to SA-07); DUR_D king (VA to VI). Virāṭa: golden armour (4.50.11); jewelled crown, cut by Arjuna (4.61.27) |
 | Duḥśāsana and brothers | Same stages as Duryodhana. Viviṃśati, Vikarṇa, Citrasena, Duḥsaha appear by name (section 6) |
-| Bhīṣma | BHS_A Devavrata (AD-12-08 to AD-12-11); BHS_B regent (AD-12-12 to AD-13); BHS_C pitāmaha (AD-14-14 to VI-08-01); **NEW BHS_V Virāṭa battle look** (VI-08-02 to VI-10-07): golden armour like moon and sun, golden helmet (4.50.20), white umbrella (4.50.18). BHS_D (white war look) is Part 3 only |
+| Bhīṣma | BHS_A Devavrata (AD-12-08 to AD-12-11); BHS_B regent (AD-12-12 to AD-13); BHS_C pitāmaha (AD-14-14 to VI-08-01); **NEW BHS_V Virāṭa battle look** (VI-08-02 to VI-10-07): golden armour like moon and sun, golden helmet (4.50.20), white umbrella (4.50.18). BHS_D (white war look) is Film 2A only |
 | Droṇa | Young student of Agniveśya, matted hair (1.122.26 ff.), in the Drupada flashbacks (AD-15-07, AD-15-09); DRO_A poor teacher (AD-15-10 to AD-15-12); DRO_B ācārya (AD-15-13 onward). In the arena "all in white, with his son" (1.124.17–18) |
 | Kṛpa | Infant in the reeds with bow, arrows and black deerskin (1.120.14–18), AD-15-06; adult from AD-15 onward |
 | Dhṛtarāṣṭra | DHR_A (AD-12-19 birth → AD-13); DHR_B from AD-13 onward |
@@ -177,7 +177,7 @@ These are where the old bible breaks a CE fact or states an inference as fact.
 | DRP_E Sairandhrī | Coarse ochre cotton; single plain braid | One large BLACK, very dirty garment (4.8.2); hair gathered and hidden on her right side (4.8.1) | Black garment; hair hidden on the right |
 | BHM_F Ballava | Cotton wrap, soot, iron ladle, hair in a rag | Ladle and spatula, an unsheathed black sword, very black garments (4.7.1–2) | Add the black sword and the spatula; black clothes |
 | ARJ_G Bṛhannaḍā | "Bangles hiding the bowstring scars"; red-bordered garment | Big man in women's ornaments, earrings, long gold-adorned conch bangles (4.10.1); long hair spread loose (4.10.2); "dark young man" (4.10.5); braid (4.2.22); two red garments (4.36.27). He says his scars are hard to hide (4.2.21) | Keep the bangles but drop "hiding the scars" as a CE claim. The red garments are CE |
-| BHS_D | White armour used for the Virāṭa (P2C06) | In the Virāṭa: golden armour, golden helmet (4.50.20) | New LOOK BHS_V for the Virāṭa; BHS_D for Part 3 only |
+| BHS_D | White armour used for the Virāṭa (P2C06) | In the Virāṭa: golden armour, golden helmet (4.50.20) | New LOOK BHS_V for the Virāṭa; BHS_D for Film 2A only |
 | KRN_A, KRN_B | "Two earrings of light", glowing VFX | Gold-bright earrings (kanakojjvala); tawny lion eyes (3.292.5) | Real gold that catches the light; no glow effect. Tawny eyes |
 | KRN_C, KRN_E | "Bow Vijaya" | The name is not given in Parvas 1–4 | Do not caption the bow by name in Part 1 |
 | KRN_C mapping | Armour in all of P2 | The armour is gone from VA-32-08 onward (3.294) | KRN_D in the whole Virāṭa |

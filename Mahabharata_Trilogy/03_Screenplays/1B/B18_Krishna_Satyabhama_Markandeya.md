@@ -316,7 +316,7 @@ Every spoken line, with its verse. The Sanskrit is quoted only as a pāda for fi
 - **3.180.37–38** *bhavān … bhavadgatāḥ*: Yudhiṣṭhira, palms joined, uses the respectful *bhavān*. So here he says "आप" to Kṛṣṇa.
 - **3.186.82** *paryaṅke … divyāstaraṇasaṁstr̥te*: the child is on a **couch** with heavenly covers, on a spread branch of the banyan. He **sits** (*upaviṣṭam* 83, *āste* 114, *āsīnam* 115). No banyan leaf, no toe in the mouth: that picture is later.
 - **3.186.86** *atasīpuṣpavarṇābhaḥ*: the blue of the flax flower. The same flower is Kṛṣṇa's colour when he sits in the Kuru hall as envoy (*atasīpuṣpasaṁkāśaḥ pītavāsā janārdanaḥ*, 5.92.52) and in Bhīṣma's hymn (12.47.60).
-- **3.187.26**: word for word the verse of 6.26.7, except *ca* for *hi* and "best of the good" for "Bhārata". So the Hindi is the same as in Part 3. The Pāṇḍavas, and Arjuna among them, hear it here, years before the war.
+- **3.187.26**: word for word the verse of 6.26.7, except *ca* for *hi* and "best of the good" for "Bhārata". So the Hindi is the same as in Film 2A. The Pāṇḍavas, and Arjuna among them, hear it here, years before the war.
 - **3.187.54** *dr̥ṣṭvemaṁ vr̥ṣṇiśārdūlaṁ smr̥tir mām iyam āgatā*: it is the sight of Kṛṣṇa that brings the memory back.
 - **3.222.11** *sarpād veśmagatād iva*: "like a snake come into the house".
 - **3.222.51** *samudayam āyaṁ ca vyayam eva ca / ekāhaṁ vedmi*: revenue, income and expense, "I alone know it". The woman in bark ran the finances of an empire.
