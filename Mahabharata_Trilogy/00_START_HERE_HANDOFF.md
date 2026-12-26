@@ -517,7 +517,7 @@
    - 1B ka poora zip Captain ko diya (`Mahabharata_1B_Complete_25Dec2026.zip`), 1A wale zip ke dhaanche mein.
    - Parva 5–18 ka film-naksha: `00_PLAN_P05-18_FILMS.md` (2A = 5+6, 2B = 7, 3A = 8–10, 3B = 11–18). **Captain ne 26 Dec ko pakka kiya.** Purane naam (Film 2, Film 3, Part 4) ki chaabi usi file mein.
 
-**Ab ka kadam:** Film 1A aur 1B poori; series S01–S31 poori. Parva 5 (Udyoga) ka poora padhna chal raha hai: `01_Research/05_Master_Read_P05-18/PROGRESS.md`. OTT lines (A12–A36, lagbhag 1,700 shlok; A13 mein 1.127.12–13) Captain ke kehne par hi.
+**Ab ka kadam:** Film 1A aur 1B poori; series S01–S31 poori. Parva 5 (Udyoga) ka poora padhna ho gaya: `01_Research/05_Master_Read_P05-18/`; uski master bible: `01_Research/06_Master_Bibles_P05-18/`. Agla: scene spine (`01_Research/07_Scene_Spine_P05-18/`), phir registers, phir Parva 6. OTT lines (A12–A36, lagbhag 1,700 shlok; A13 mein 1.127.12–13) Captain ke kehne par hi.
 
 **आपकी तरफ़ से अभी बाकी:**
 - CE की उलझनें (दोनों Story Design फ़ाइलों का सेक्शन 7)।

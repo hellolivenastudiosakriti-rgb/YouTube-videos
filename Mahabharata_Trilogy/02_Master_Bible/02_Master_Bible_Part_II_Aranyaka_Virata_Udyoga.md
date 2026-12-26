@@ -77,6 +77,8 @@ At **Virāṭa's city (Matsya)**: **Yudhiṣṭhira = Kaṅka**, a brahmin dice-
 
 ## C. UDYOGA PARVA — PEACE THAT FAILS (5.1–5.197)
 
+> **26 Dec 2026:** replaced by `01_Research/06_Master_Bibles_P05-18/MASTER_BIBLE_P05_Udyoga.md`. Its Part B lists what is wrong below. Do not write scenes from this section.
+
 ### C1. The council & the choice (5.1–5.8)
 * At Virāṭa's court Kṛṣṇa proposes an envoy for peace; Balarāma blames Yudhiṣṭhira's gambling; Sātyaki rebukes Balarāma; Drupada sends his priest to Hastinapura (5.1–5.6).
 * **Kṛṣṇa's choice (5.7):** Duryodhana and Arjuna reach Dvārakā the same day; Kṛṣṇa is asleep; **Duryodhana sits at his head, Arjuna stands at his feet with folded hands**. Kṛṣṇa wakes, sees Arjuna first, gives the younger first choice: *one army of a hundred million Nārāyaṇa cowherd warriors equal to me — or I alone, who will not fight.* **Arjuna chooses Kṛṣṇa**; Duryodhana happily takes the army. Balarāma stays neutral.

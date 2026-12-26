@@ -1,0 +1,96 @@
+"""Build a CE-only master bible from the reading notes and two hand-written front files.
+
+Run from anywhere:  python3 -I build_bible.py 05
+Part C and Part D are copied from the notes, never edited here: to correct the
+story, correct the notes and build again.
+"""
+import re
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent.parent
+NOTES = HERE.parent / "05_Master_Read_P05-18"
+P = {
+    "05": dict(lab="Udyoga", name="Udyoga Parva", film="Film 2A (Parvas 5–6)",
+               ce="CE 5.1–5.197 (197 adhyāyas, 6,063 verses)", gg="Ganguli Sections I–CXCIX"),
+}
+
+
+def rd(p):
+    return Path(p).read_text(encoding="utf-8")
+
+
+def build(n):
+    c = P[n]
+    notes = rd(NOTES / f"notes_P{n}_{c['lab']}.md")
+    m = re.search(r"^## Running table: NOT in the CE[^\n]*\n(.*?)^---\s*$", notes, re.S | re.M)
+    notce = m.group(1).strip()
+    body, gang = notes.split("\n# Part A ·", 1)[1].split("\n# Part B ·", 1)
+    acts, out = [], []
+    for ln in body.split("\n")[1:]:
+        h = re.match(r"^## Block (\d+) · (.*)$", ln)
+        if h:
+            acts.append(f"| {h[1]} | {h[2]} |")
+            ln = f"## Act {h[1]} · {h[2]}"
+        elif ln.strip() == "---":
+            continue
+        out.append(re.sub(r"\b([Bb])lock (\d+)\b", lambda k: ("A" if k[1] == "B" else "a") + f"ct {k[2]}", ln))
+    assert [a.split("|")[1].strip() for a in acts] == [str(i + 1) for i in range(len(acts))]
+    gang = "\n".join(gang.split("\n")[1:]).strip()
+    doc = f"""# MASTER BIBLE · Parva {int(n)} · {c['name']}
+
+**Mahābhārata film series, {c['film']} · CE-only story bible**
+
+- **Scope:** {c['ce']}. {c['gg']} (for cross-reference only).
+- **Source of truth:** BORI Critical Edition constituted text.
+- **Built from:** the full line-by-line reading notes `../05_Master_Read_P05-18/notes_P{n}_{c['lab']}.md`, by `tools/build_bible.py`. Part C and Part D are copied from those notes, not rewritten.
+
+{rd(HERE / 'front/common.md').strip()}
+
+---
+
+# Part A · Before you write a scene
+
+## Act map
+
+| Act | Title and CE range |
+|---|---|
+""" + "\n".join(acts) + f"""
+
+## Not CE vs CE
+
+### NOT in the CE (star or Appendix I), although widely told
+
+{notce}
+
+{rd(HERE / f'front/P{n}_front.md').strip()}
+
+---
+
+# Part B · Corrections to the earlier bible and drafts
+
+{rd(HERE / f'front/P{n}_audit.md').strip()}
+
+---
+
+# Part C · The story, act by act (CE only)
+
+""" + "\n".join(out).strip() + f"""
+
+---
+
+# Part D · Appendix: Ganguli compared with the CE
+
+Use this only to answer "but Ganguli says…". Ganguli is **not** the film's source.
+
+{gang}
+"""
+    doc = re.sub(r"\n{3,}", "\n\n", doc)
+    f = HERE / f"MASTER_BIBLE_P{n}_{c['lab']}.md"
+    f.write_text(doc, encoding="utf-8")
+    bad = [i for i, l in enumerate(doc.split("\n"), 1) if l.count("**") % 2]
+    print(f.name, len(acts), "acts,", len(doc.split("\n")), "lines; lines with an odd number of **:", bad or "none")
+
+
+for a in sys.argv[1:] or sorted(P):
+    build(a)

@@ -1,0 +1,11 @@
+# Master bibles, Parvas 5–18 (CE only)
+
+One CE-only story bible for each parva, in the same four parts as `../03_Master_Bibles_P01-04/`.
+
+| File | Parva | CE range | Acts |
+|---|---|---|---|
+| `MASTER_BIBLE_P05_Udyoga.md` | 5 Udyoga | 5.1–5.197 | 14 |
+
+**The four parts:** A · before you write a scene (act map, what is not CE, what is easy to miss, knots, calendar, verses that come twice) · B · corrections to our earlier papers · C · the story, act by act · D · Ganguli compared with the CE.
+
+**How they are made.** `tools/build_bible.py 05` builds the file from the reading notes (`../05_Master_Read_P05-18/notes_P05_Udyoga.md`) and the two hand-written files in `front/`. Do not edit `MASTER_BIBLE_*.md` by hand: correct the notes or the front files, then build again.
