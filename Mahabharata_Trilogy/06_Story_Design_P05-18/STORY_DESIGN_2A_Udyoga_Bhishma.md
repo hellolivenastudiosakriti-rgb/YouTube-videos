@@ -169,7 +169,7 @@ An ID written with `~` is an excerpt: C01 shows a piece of C26 in advance and is
 | C04 | 11 | 14 | The halls on the road; "it should not be done; do it, uncle" | UD-02-01, UD-02-02, UD-02-11, UD-02-12 | 5 5 7 | HOOK@13 |
 | C05 | 14 | 16 | Rivers into two seas; the priest before the Kurus | UD-03-01..UD-03-03 | 6 6 | HOOK@15 |
 | C06 | 16 | 22 | Sañjaya at Upaplavya: lamp-black on white cloth | UD-04-01..UD-04-10 | 4 4 5 6 7 6 | QUIET@16, HOOK@20 |
-| C07 | 22 | 25 | The king cannot sleep | UD-04-11, UD-05-01, UD-05-03, UD-05-10, UD-05-12, UD-06-01 | 3 4 6 | QUIET@22, HOOK@24 |
+| C07 | 22 | 25 | The king cannot sleep | UD-04-11, UD-05-01, UD-05-03, ~UD-05-07, UD-05-10, UD-05-12, UD-06-01 | 3 4 6 | QUIET@22, HOOK@24 |
 | C08 | 25 | 29 | "Then he will repent of this war" | UD-07-01..UD-07-06 | 5 6 7 6 | HOOK@27 |
 | C09 | 29 | 32 | Father and son: the consecrated beast | UD-07-07..UD-07-11 | 4 5 7 | QUIET@29, HOOK@31 |
 | C10 | 32 | 37 | The room of the two dark ones; Karṇa lays down his weapons | UD-07-12..UD-07-19 | 5 6 8 5 5 | TURN@34, QUIET@36 |
@@ -323,6 +323,7 @@ How to read a note:
   - Dhṛtarāṣṭra: "I lie awake, burning; tell me the good you see" (5.33.11, sense);
   - Vidura: "Sleeplessness comes to a weak man, without means, attacked by a strong one; to one who has lost what he had; to a lover; to a thief" (5.33.13); "I hope you do not burn with greed for another's wealth" (5.33.14, sense);
   - Vidura: "Give them their fitting share of the kingdom, father, and be glad" (5.33.104, sense);
+  - Vidura: "Drink your anger, great king, and be at peace" (5.36.66cd): word for word what Sañjaya said to the other king (5.27.23cd);
   - Dhṛtarāṣṭra: "But I cannot leave my son. Where dharma is, there is victory" (5.39.7, sense);
   - Dhṛtarāṣṭra: "this understanding, made up though it is towards the Pāṇḍavas, turns round again when I meet Duryodhana" (5.40.29).
 - **Beats:** QUIET@22: one lamp. HOOK@24: "I cannot leave my son."

@@ -153,7 +153,7 @@ def build(ep):
     T0 = d['start'] * 60; t = T0; out, rows, idx = [], collections.OrderedDict(), []; prev = None; words_all = 0; used_beats = []
     for sc in scenes:
         title, slug, body = sc.split('\n', 2); sid = re.match(r'### (\w\d\d\.\d+)', title)[1]
-        m = re.fullmatch(r'@ (.*?) · (\d+)s(?: · beats ([A-Z@\d, ]+))?(?: · (order free))?', slug.strip())
+        m = re.fullmatch(r'@ (.*?) · (\d+)s(?: · beats ([A-Z@\d, -]+))?(?: · (order free))?', slug.strip())
         if not m: bad.append(f'{sid}: slug not readable'); continue
         dur = int(m[2]); speeches = SPEAK.findall(body); n = sum(len(x[3].split()) for x in speeches); words_all += n
         if n / WPS > dur: bad.append(f'{sid}: {n} words need {n / WPS:.0f} s, the scene has {dur}')
@@ -187,7 +187,7 @@ def build(ep):
         inten = [d['inten'][x - d['start']] for x in mins if d['start'] <= x < d['end']]
         last = sc is scenes[-1]
         bts = [f'{b}@{x}' for b, x in d['beats'] if (t <= x * 60 < t + dur or (last and x == d['end'])) ]
-        if m[3] is not None: bts = [x.strip() for x in m[3].split(',') if x.strip()]
+        if m[3] is not None: bts = [x.strip() for x in m[3].split(',') if x.strip(' -')]
         used_beats += bts
         cards, place = re.match(r'((?:\[[A-Z]{2}-\d\d-\d\d\] ?)+)(.*)', m[1]).groups()
         for c in re.findall(r'[A-Z]{2}-\d\d-\d\d', cards):

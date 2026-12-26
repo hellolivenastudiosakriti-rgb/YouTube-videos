@@ -296,28 +296,37 @@ UD-08-07 · Title · TAG · CE ref
 - He briefs Sañjaya. He can find no false act of the Pāṇḍavas; all they won they laid before him (22.3–4). Nobody hates them but Duryodhana and Karṇa (22.7). He counts Arjuna, Kṛṣṇa, Bhīma, the twins, Dhṛṣṭadyumna, old Virāṭa, the five driven-out Kekayas, Sātyaki (22.10–23); he remembers Śiśupāla's death, when kings ran like small animals from a lion (22.24–28).
 - Lines (CE): Dhṛtarāṣṭra: "I do not fear Arjuna or Vāsudeva, Bhīma or the twins, as I always fear the anger of the king when it is lit, Sūta" (22.33). "He is full of tapas and brahmacarya; what his mind wills will succeed. I know, Sañjaya, that his anger is just, and today I am greatly afraid" (22.34). "Say among the kings whatever you think fits the time and is good for the Bhāratas: nothing that would inflame, nothing that would bring war" (22.39).
 - Film: he admits everything and **offers nothing**. No word about giving the kingdom back.
+- Lines (CE), added for C06: Dhṛtarāṣṭra 22.3.
+- Film: C06.1.
 
 **UD-04-02 · Upaplavya: "Do they remember us?"** · `MAIN` · CE 5.23–5.24
 - Sañjaya greets; asks after each brother and Draupadī (23.1–5). Lines (CE): Yudhiṣṭhira: "After long I hear that the old king of the Kurus is well. Seeing you, Sañjaya, I feel, for joy, that I have seen the king himself" (23.7).
 - He asks after everyone: Bhīṣma, Droṇa, Kṛpa, Yuyutsu, Karṇa "whom dull Suyodhana obeys", the old mothers, the cooks, the slave-women; are his gifts to the brahmins still paid (23.8–17)? When robbers come, do they remember Arjuna (23.18–21)? Bhīma, Sahadeva, Nakula (23.22–24)? Dvaitavana, when they were freed (23.25–26)?
 - Lines (CE): Yudhiṣṭhira: "By one good deed, Sañjaya, he cannot be won, if with all we are we cannot win over Dhṛtarāṣṭra's son" (23.27).
 - Lines (CE): Sañjaya: "The old man does not approve; he burns, he grieves inside, Ajātaśatru" (24.4). "Hear the words your father Dhṛtarāṣṭra spoke to me in the night" (24.10).
+- Lines (CE), added for C06: Yudhiṣṭhira 23.14; 23.19.
+- Film: C06.2.
 
 **UD-04-03 · Lamp-black on white cloth** · `MAIN` · CE 5.25
 - Before Kṛṣṇa, Sātyaki, Cekitāna, Virāṭa, old Drupada and Dhṛṣṭadyumna (25.1–3).
 - Lines (CE): Sañjaya: "A low deed does not suit you … on you a fault would show like a drop of lamp-black on a white cloth" (25.6). "Who, knowing it, would ever do that deed where the ruin of all is seen, where defeat and victory are the same?" (25.7). "I find no good at all, in victory or in defeat" (25.12). "I bow and beg Vāsudeva, and the old lord of the Pāñcālas" (25.13); "with folded hands I come to you for refuge: how can there be good for the Kurus and the Sṛñjayas?" (25.14).
+- Film: C06.3.
 
 **UD-04-04 · Yudhiṣṭhira: "not-war is better than war"** · `MAIN` · CE 5.26
 - Lines (CE): Yudhiṣṭhira: "What word of mine do you hear, Sañjaya, that wants war, that you fear war? Not-war, my friend, is better than war; who, having got it, would ever fight?" (26.1). The king is like a man who lights a fire in deep dry wood in the hot season and then, when the wind has made it great, wants to escape it (26.9, sense). "Even then, Sañjaya, while I was playing, I felt: the end of the Kurus has come, when Vidura, speaking wise words, got no praise from Dhṛtarāṣṭra" (26.15). "There were great wars before; why was Karṇa not an island for them then?" (26.20).
 - Lines (CE): "You know the pain that came to us; honouring you, Sañjaya, I would forgive it" (26.27). "Let it be now as it was then; I will go to peace, as you say. Let the kingdom be mine at Indraprastha; let Suyodhana give it" (26.28).
+- Film: C06.3.
 
 **UD-04-05 · Sañjaya's hardest speech: "Drink your anger"** · `MAIN` · CE 5.27
 - Lines (CE): Sañjaya: "If the Kurus will not give you a share without war, Ajātaśatru, I think it better to live by begging in the kingdom of the Andhakas and Vṛṣṇis than to have a kingdom by war" (27.2). Why, if he meant to fight, the years in the forest? Why fight now, when the enemy is grown and his own time is less (27.16–20)?
 - Lines (CE): "A bitter headache that comes from no illness, a thief of fame, whose fruit is evil: good men drink it, the bad cannot. Drink your anger, great king, and be at peace" (27.23). "Where Bhīṣma, Śaṃtanu's son, would be killed, and Droṇa with his son" (27.24), "Kṛpa, Śalya, Somadatta's son, Vikarṇa, Viviṃśati, Karṇa, Duryodhana: having killed these, what joy would that be? Tell me, Pārtha, what you would gain" (27.25). "Even with this whole earth to the edge of the sea, you would not leave age and death behind" (27.26).
 - Film: 27.23cd = 2.57.19cd = 5.36.66cd. Vidura says it to the other side the same night: one Hindi for both.
+- ⚠ "Having killed these, what joy would that be?" (27.25) is Arjuna's own question in 6.23.36–37.
+- Film: C06.4.
 
 **UD-04-06 · Yudhiṣṭhira: "here is Kṛṣṇa, let him say"** · `MAIN` (short) · CE 5.28
 - When is dharma dharma? Sometimes adharma wears its shape (28.1–6). Lines (CE): "Whatever wealth there is on this earth, or with the gods, or beyond them … I do not want it by adharma, Sañjaya" (28.8). Let Kṛṣṇa say whether he is to blame if he gives up, or if he fights (28.9–10, sense). "I do not go beyond Keśava's word" (28.14).
+- Film: C06.4.
 
 **UD-04-07 · Kṛṣṇa: the hymn to work; the hall; the thief** · `MAIN` · CE 5.29.1–39
 - Lines (CE): Kṛṣṇa: "I want the Pāṇḍavas not to perish, Sañjaya, and I want their good; and I always want king Dhṛtarāṣṭra with his many sons to prosper" (29.1). "My wish is always for peace; I say no other word to them" (29.2, sense).
@@ -326,12 +335,15 @@ UD-08-07 · Title · TAG · CE ref
 - Lines (CE): "You did not speak dharma in that hall, and you want to teach it to the Pāṇḍava" (29.35, sense). "Kṛṣṇā did a pure and very hard thing, coming to the hall: she lifted the Pāṇḍavas out of trouble, and herself, like a boat out of the flood of the sea" (29.35).
 - The word-arrow from Karṇa that stuck in Phalguna's heart (29.36–37); Duḥśāsana's "barren sesame-husks" (29.38); Śakuni's words (29.39).
 - Film: the hymn to work comes before the Gītā and says one part of it: the seed.
+- ⚠ *Kārpaṇyāt* (29.34): out of it the kings in the hall could not answer; the same word at 5.4.2 and 6.24.7.
+- Film: C06.5.
 
 **UD-04-08 · "I will go myself"; the two trees** · `MAIN` · CE 5.29.40–51
 - Lines (CE): Kṛṣṇa: "I myself want to go there, to mend what has gone wrong" (29.40, sense). "Suyodhana is a great tree of anger: Karṇa its trunk, Śakuni its branches, Duḥśāsana its rich flowers and fruit; its root, the witless king Dhṛtarāṣṭra" (29.45). "Yudhiṣṭhira is a great tree of dharma: Arjuna its trunk, Bhīmasena its branches, Mādrī's sons its rich flowers and fruit; its root, I, and brahman, and the brahmins" (29.46).
 - The forest and the tigers: without the forest the tiger is killed, without the tiger the forest is cut (29.47–48).
 - Lines (CE): "The Pārthas stand ready to serve; they stand ready to fight, those tamers of foes. Let the king do what he has to do" (29.50).
 - Film: the only place in the films for the two trees (also 1.1.65–66 in S01). Here Kṛṣṇa says "I". 29.50ab returns at 93.61ab.
+- Film: C06.5.
 
 **UD-04-09 · The greetings: a whole city named** · `MAIN` · CE 5.30
 - Sañjaya takes leave (30.1–2). Lines (CE): Yudhiṣṭhira: "You are the most trusted of envoys, dear to us, good of speech … either you would come here, or Vidura as the second" (30.3–6, sense).
@@ -339,12 +351,17 @@ UD-08-07 · Title · TAG · CE ref
 - Lines (CE): to the poor: "Do not be afraid … When I have held my enemies down and gladdened my friends, I will keep you with clothes and food" (30.40, sense). To Suyodhana: "Give me back my own city of Śakra, or fight, first hero of the Bhāratas" (30.47).
 - ⚠ Not CE: greetings for traders, farmers, Śalya, Purumitra, Jaya (*0150–*0153, *0156); Gāndhārī and Kuntī by name (*0157).
 - Film: one long take: a city greeted by a man who may not enter it.
+- Lines (CE), added for C06: Yudhiṣṭhira 30.12–13; 30.29; 30.39.
+- ⚠ He sends no greeting to Kuntī by name: only "the old women who are known as mothers" (30.30); the name is *0157.
+- Film: C06.6.
 
 **UD-04-10 · "Give five villages to five brothers"** · `MAIN` · CE 5.31
 - Lines (CE): Yudhiṣṭhira, to Dhṛtarāṣṭra: "By your strength the Pāṇḍavas live happily, Kaurava" (31.5). "By your grace those boys got a kingdom; you set them on it first; do not look on now while they perish" (31.6). "All this is not enough for any one man; father, let us live together" (31.7, sense).
 - To Bhīṣma, head bowed: he raised Śaṃtanu's sinking line; now let his grandsons live in love (31.8–10). To Suyodhana: "They saw me looking on, and Kṛṣṇā alone, come into the hall: that pain we bore, thinking, let us not kill the Kurus" (31.13). Duḥśāsana seized her by the hair: that too they pass over (31.16).
 - Lines (CE): "Give us even one part of the kingdom; we want peace" (31.18). "Kuśasthala, Vṛkasthala, Āsandī, Vāraṇāvata, and some fifth one to end it" (31.19). "To five brothers, Suyodhana, give five villages. Let there be peace for us, wise Sañjaya, with our kin" (31.20). "Let the Pāñcālas meet the Kurus, smiling. I want to see the Kurus and Pāñcālas unhurt" (31.21–22, sense). "I am able for peace, Sañjaya, and for war as well; for dharma and for gain; for the soft and for the terrible" (31.23).
 - Film: at 31.13 he names **his own** silence in the dice hall, and nobody else does it for him: the quietest confession of the parva. (Ganguli's text turns it into a reproach to Duryodhana; the CE does not.) **Vāraṇāvata**, where they tried to burn him, is on his list. The CE makes no comment; only the camera may.
+- Lines (CE), added for C06: Yudhiṣṭhira 31.9–10; 31.13.
+- Film: C06.7.
 
 **UD-04-11 · Sañjaya at the door: "I blame you"** · `MAIN` · CE 5.32
 - Night. He comes quickly to the inner rooms (32.1–4). Lines (CE): Dhṛtarāṣṭra: "I am never not ready to see him; why does he stand at the door?" (32.5, sense).
@@ -352,6 +369,8 @@ UD-08-07 · Title · TAG · CE ref
 - Lines (CE): "Give me leave, lion of men. Shaken by the speed of the chariot, tired, I go to my bed. In the morning, in the hall, the Kurus together will hear Ajātaśatru's words" (32.30).
 - ⚠ Not CE: the whole road in a single day, at nightfall (*0160).
 - Film: he has said the worst and not given the message. The king is left with a night to get through.
+- ⚠ He says his own name to the blind king (32.7), and so does Vidura (33.8).
+- Film: C07.1.
 
 ## Act 5 · The king cannot sleep: Vidura speaks through the night (CE 5.33–5.40)
 
@@ -360,6 +379,7 @@ UD-08-07 · Title · TAG · CE ref
 - Lines (CE): Dhṛtarāṣṭra: "Sañjaya has come, Vidura, blamed me, and gone. Tomorrow in the hall he will speak Ajātaśatru's words" (33.9). "I do not know today the words of that Kuru hero; it burns my limbs, it has made me sleepless" (33.10). "I lie awake, burning; tell me the good you see" (33.11, sense).
 - Lines (CE): Vidura: "Sleeplessness comes to a weak man, without means, attacked by a strong one; to one who has lost what he had; to a lover; to a thief" (33.13). "I hope none of these great faults has touched you, king; I hope you do not burn with greed for another's wealth" (33.14).
 - Film: the finest opening of the night, in two verses. Heard in full in 2A.
+- Film: C07.2.
 
 **UD-05-02 · Who is wise, who is a fool; one to ten** · `EXT` · CE 5.33.16–102
 - The marks of the wise man and the fool (33.16–38); who eats well alone (33.40); one does the wrong, many eat its fruit (33.41); one arrow may kill one man or none, a wise man's thought a kingdom with its king (33.42). The ladder of numbers from one to ten (33.43–83). The man whom all love (33.84–102).
@@ -368,6 +388,7 @@ UD-08-07 · Title · TAG · CE ref
 
 **UD-05-03 · "Give them their fitting kingdom"** · `MAIN` (short) · CE 5.33.103–104
 - Lines (CE): Vidura: "In the forest, to king Pāṇḍu, burned by a curse, five sons were born, like five Indras. Those boys you raised and taught, Āmbikeya; and they obey you" (33.103). "Give them their fitting share of the kingdom, father, and be glad, happy with your sons; then neither gods nor men will suspect you" (33.104, sense).
+- Film: C07.3.
 
 **UD-05-04 · The hook in the bait; the word-arrow** · `EXT` · CE 5.34
 - On ruling (34.6–38): the fish and the iron hook (34.13), the unripe fruit (34.15), the bee and the flower (34.17–18). Conduct above birth (34.39). The drunkenness of power (34.51). The body a chariot (34.57–58). Wet wood burns with dry (34.67).
@@ -391,6 +412,8 @@ UD-08-07 · Title · TAG · CE ref
 - Lines (CE): Dhṛtarāṣṭra: "The king, a high thin flame, I have treated falsely; in battle he will make an end of my dull sons" (36.47). "All this is always trembling, this mind is always trembling; tell me, wise one, of the place that does not tremble" (36.48).
 - Lines (CE): Vidura: "Kinsmen apart only smoke, and together they blaze, like firebrands, Dhṛtarāṣṭra" (36.58). "I told you before, king, when I saw Draupadī won at the dice: hold Duryodhana back … you did not do my word" (36.68, sense). "Today you are the post of the Kurus; the family of the Kurus rests on you, Ājamīḍha" (36.71, sense).
 - Film: 36.66cd = 27.23cd (see UD-04-05).
+- Lines (CE), added for C07: Vidura 36.66 ("drink your anger", the same half-verse as 27.23).
+- Film: one line in C07.3; the whole in S33.
 
 **UD-05-08 · Six swords; peacocks and crows** · `EXT` · CE 5.37
 - The seventeen who beat the sky with their fists (37.1–6). Six swords cut a man's life, not death (37.8–10).
@@ -405,6 +428,7 @@ UD-08-07 · Title · TAG · CE ref
 **UD-05-10 · "I cannot leave my son"** · `MAIN` (short) · CE 5.39.1–7
 - Lines (CE): Dhṛtarāṣṭra: "A man is no master of what is and is not; like a wooden doll strung on a thread … so speak, I am ready to hear" (39.1, sense). "All you say is fit for the time to come and approved by the wise. But I cannot leave my son. Where dharma is, there is victory" (39.7).
 - Film: he states the law and refuses it in one breath. The wooden doll is Sañjaya's own image from the evening (32.12): he has been thinking about it.
+- Film: C07.3.
 
 **UD-05-11 · "Think of it now"** · `EXT` · CE 5.39.8–70
 - The wicked friend (39.8–14); raise your kin, give them a few villages to live on (39.15–20). Lines (CE): Vidura: "Afterwards you will burn, best of men, when you hear of them killed, or of your sons; think of it" (39.26, sense). "Conquer anger with no-anger, the bad with the good; conquer the miser with giving, and the lie with truth" (39.58). "I say it to you again, king: be equal to your sons, if there is evenness in you for your own and for Pāṇḍu's sons" (39.70, sense).
@@ -415,6 +439,7 @@ UD-08-07 · Title · TAG · CE ref
 - Lines (CE): Vidura: "Pāṇḍu's son is falling away from the kṣatriya's dharma; set him, king, in the king's dharma" (40.27, sense).
 - Lines (CE): Dhṛtarāṣṭra: "It is so, as you teach me always. My mind too goes that way, gentle one, as you say to me" (40.28). "But this understanding, made up though it is towards the Pāṇḍavas, turns round again when I meet Duryodhana" (40.29). "What is fated no mortal can pass over. I think fate alone has done it; a man's effort is useless" (40.30).
 - Film: `MAIN` = 40.28–30: the exact description of the next forty adhyāyas.
+- Film: the tail (40.27–30) in C07.3.
 
 ## Act 6 · "There is no death": Sanatsujāta (CE 5.41–5.45)
 
@@ -422,6 +447,7 @@ UD-08-07 · Title · TAG · CE ref
 - Is anything left unsaid? Vidura: the eternal boy Sanatsujāta taught that there is no death (41.2–3, sense). "Do you not know it yourself?" (41.4, sense). Lines (CE): Vidura: "I am born from a śūdra womb; I cannot bring myself to say more than this. What the Kumāra knows, that eternal knowledge, I know" (41.5).
 - He thinks of the seer; the seer knows it and appears; Vidura honours him and asks for the king (41.8–11).
 - Film: shown as **his pain and the text's rule**, never approved (see the notes on "śūdra" lines in S25 and S27).
+- Film: C07.3, one silent shot of the boy-seer; the teaching is S34.
 
 **UD-06-02 · "I call carelessness death"** · `EXT` · CE 5.42
 - Lines (CE): Dhṛtarāṣṭra: "Sanatsujāta, I hear that you teach there is no death; yet gods and asuras lived in brahmacarya so as not to die: which of these is true?" (42.2, sense). Sanatsujāta: "Both are true, kṣatriya … delusion the poets hold to be death; I call carelessness death, and I call it carefulness that is deathlessness, always" (42.3–4, sense). "Death does not eat living creatures like a tiger; his form is not found" (42.5, sense).
