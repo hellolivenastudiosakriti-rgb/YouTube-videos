@@ -18,11 +18,11 @@ Cards whose CE text names the prop (keyword search: it over-collects). What each
 | `PR_HAIR` | Draupadī's hair | 4 | UD-04-10, UD-08-07, UD-08-17, UD-12-12 |
 | `PR_NEEDLE` | The needle's point | 2 | UD-07-11, UD-09-18 |
 | `PR_ROPE_BINDING` | The ropes for binding Kṛṣṇa | 10 | UD-08-02, UD-08-13, UD-08-17, UD-09-19, UD-09-20, UD-09-21, UD-09-24, UD-11-12, UD-11-16, UD-11-17 |
-| `PR_SEATS` | Seats, stools, couches | 11 | UD-01-01, UD-01-08, UD-05-05, UD-07-01, UD-07-12, UD-08-14, UD-08-16, UD-08-18, UD-09-01, UD-11-13, UD-12-09 |
+| `PR_SEATS` | Seats, stools, couches | 12 | UD-01-01, UD-01-03, UD-01-08, UD-05-05, UD-07-01, UD-07-12, UD-08-14, UD-08-16, UD-08-18, UD-09-01, UD-11-13, UD-12-09 |
 | `PR_GOLDEN_FOOTSTOOL` | Arjuna's golden footstool | 1 | UD-07-12 |
 | `PR_JEWEL_DAY_NIGHT` | Dhṛtarāṣṭra's gifts (cars, elephants, the jewel) | 10 | UD-01-01, UD-02-01, UD-04-02, UD-07-12, UD-08-08, UD-08-12, UD-08-18, UD-09-09, UD-09-11, UD-10-01 |
 | `PR_FOOD_VIDURA` | Food: Vidura's, Duryodhana's | 14 | UD-03-03, UD-04-09, UD-05-02, UD-06-02, UD-08-16, UD-08-17, UD-09-03, UD-09-04, UD-09-07, UD-09-09, UD-10-01, UD-11-02, UD-11-05, UD-11-11 |
-| `PR_FIRE_ALTAR` | Fire, altar, sacrifice | 33 | UD-02-02, UD-02-05, UD-02-07, UD-02-08, UD-02-09, UD-02-12, UD-04-04, UD-04-07, UD-04-11, UD-05-08, UD-05-09, UD-07-11, UD-07-16, UD-08-03, UD-08-04, UD-08-07, UD-08-08, UD-09-13, UD-09-24, UD-09-25, UD-09-26, UD-09-27, UD-10-02, UD-11-03, UD-11-05, UD-12-03, UD-12-09, UD-12-13, UD-13-12, UD-13-13, UD-13-15, UD-14-01, UD-14-04 |
+| `PR_FIRE_ALTAR` | Fire, altar, sacrifice | 34 | UD-02-02, UD-02-05, UD-02-07, UD-02-08, UD-02-09, UD-02-12, UD-04-04, UD-04-07, UD-04-11, UD-05-08, UD-05-09, UD-07-02, UD-07-11, UD-07-16, UD-08-03, UD-08-04, UD-08-07, UD-08-08, UD-09-13, UD-09-24, UD-09-25, UD-09-26, UD-09-27, UD-10-02, UD-11-03, UD-11-05, UD-12-03, UD-12-09, UD-12-13, UD-13-12, UD-13-13, UD-13-15, UD-14-01, UD-14-04 |
 | `PR_TURBANS` | Turbans, white and red | 3 | UD-11-05, UD-11-16, UD-13-10 |
 | `PR_UPPER_CLOTH` | Karṇa's upper cloth and its shadow | 5 | UD-04-03, UD-05-07, UD-07-12, UD-09-24, UD-11-08 |
 | `PR_CONSECRATION` | Water and jars of a consecration | 5 | UD-07-11, UD-11-01, UD-11-14, UD-12-02, UD-12-09 |

@@ -472,19 +472,25 @@ UD-08-07 · Title · TAG · CE ref
 **UD-07-01 · The hall fills; Sañjaya leaps down** · `MAIN` (short) · CE 5.46
 - The night has gone in talk (46.1). The hall is white with lime-wash, wide, with a golden court, bright as the moon, sprinkled with fine water, seats of gold, wood, stone and ivory (46.4–5). Bhīṣma, Droṇa, Kṛpa, Śalya, Vidura, Yuyutsu and the rest come in with the king (46.6–7); Duryodhana with Karṇa, Śakuni, Duḥśāsana (46.8–9), like lions entering a mountain cave (46.10).
 - The doorkeeper announces the chariot that went to the Pāṇḍavas; Sañjaya, in earrings, leaps down and enters (46.13–14). He gives the greetings of Pāṇḍu's sons (46.15–17).
+- Lines (CE), added for C08: Sañjaya 46.15.
+- Film: C08.1.
 
 **UD-07-02 · Arjuna's message: the refrain** · `MAIN` · CE 5.47.1–60
 - Lines (CE): Sañjaya: "Let Duryodhana hear this word that Arjuna spoke, ready to fight, with great-souled Yudhiṣṭhira's leave, Keśava listening" (47.2).
 - The refrain, about thirty times: "then Dhṛtarāṣṭra's son will repent of this war." When Yudhiṣṭhira lets go his anger (47.12–13); when Bhīma vomits the poison of his anger (47.14); Nakula, Sahadeva, Draupadī's sons, Abhimanyu, Virāṭa and Drupada (47.20–34).
-- Lines (CE): Arjuna (through Sañjaya): "When that best of the Kurus, Śaṃtanu's son, is killed in battle by Śikhaṇḍin, our enemies will not hold: I speak the truth, there is no doubt" (47.35–36, sense). "When he sees in the chariot the Gāṇḍīva, Vāsudeva, the divine conch Pāñcajanya, the horses, the two quivers that never empty, Devadatta and me: then Dhṛtarāṣṭra's son will repent of this war" (47.58, sense).
+- Lines (CE): Arjuna (through Sañjaya): "When that best of the Kurus, Śaṃtanu's son, is killed in battle by Śikhaṇḍin, our enemies will not hold: I speak the truth, there is no doubt" (47.35–36, sense). "When he sees in the chariot the Gāṇḍīva, Vāsudeva, the divine conch Pāñcajanya, the horses, the two quivers that never empty, Devadatta and me …" (47.58).
 - ⚠ Not CE: "that foul-mouthed Sūta's son who always wants to fight me" (*0307); elephants vomiting blood (*0312).
 - Film: Bhīṣma's and Droṇa's deaths are said aloud in the hall, with both of them sitting there (47.35–38). The refrain can be carried by picture and only four or five times by voice.
+- Lines (CE), added for C08: Arjuna's message 47.12; 47.14; 47.35–36; 47.58.
+- ⚠ 47.58 has no refrain of its own: it runs on into 47.59, "when I burn the Kauravas like fire, then Dhṛtarāṣṭra will burn with his son".
+- Film: C08.2.
 
 **UD-07-03 · The brahmin at the water; Kṛṣṇa's deeds; the weapons stir** · `MAIN` (short) + `MENTION` · CE 5.47.61–103
 - The brahmin who told Arjuna to choose: Indra before him, or Kṛṣṇa behind him (47.61–63). Kṛṣṇa's deeds in a list: Rukmiṇī, Nagnajit's sons, Vārāṇasī, Ekalavya, Kaṃsa, Saubha, Naraka (47.64–82).
 - Lines (CE): Arjuna: "Untouched, the bow Gāṇḍīva yawns; untouched, my bowstring trembles; and my arrows, coming out of the quiver's mouth, want to go again and again" (47.96, sense). "My sword slides clean from its sheath, like a snake leaving its worn skin; in the banner fierce voices speak: when will your chariot be yoked, Kirīṭin?" (47.97, sense).
 - Lines (CE): "What old Bhīṣma, Śaṃtanu's son, and Kṛpa, and Droṇa with his son, and wise Vidura all say, let it be so. May all the Kurus live long" (47.103).
 - Film: 47.96–99 is a whole supernatural scene the CE gives for free: the weapons in the dark, wanting to go. Do not mix 47.63 with the choice in Dvārakā (5.7).
+- Film: C08.2.
 
 **UD-07-04 · Bhīṣma: Nara and Nārāyaṇa; "you follow three"** · `MAIN` · CE 5.48
 - Bhīṣma tells the hall what he heard: the two old gods who passed by Brahmā's court (48.2–14).
@@ -493,24 +499,32 @@ UD-08-07 · Title · TAG · CE ref
 - Droṇa: do as Bhīṣma says (48.43–45). The king passes both over and asks Sañjaya again. In that moment all the Kurus lost hope of life (48.47): the narrator's own words.
 - ⚠ Not CE: "I will kill all the Pāṇḍavas; how can there be peace?" said here (*0320).
 - Film: 48.47 is a silent beat. Any words about Karṇa's birth are his enemies' words, never ours.
+- ⚠ *Smartāsi* (48.24), "you will remember my word": the father says it in 57.25, 26, 28, the mother in 67.10, the elders in 136.26. One Hindi.
+- Film: C08.3.
 
 **UD-07-05 · Sañjaya falls; whom did they yoke against us?** · `MAIN` (short) · CE 5.49
 - Asked with what men Yudhiṣṭhira is ready, Sañjaya sighs, thinks, and faints without a cause (49.9–10); someone in the hall cries out (49.11). Recovered, he counts them: Yudhiṣṭhira; Bhīma, their island out of the lac-house; Arjuna; the twins; Śikhaṇḍin, once the Kāśi girl who wants Bhīṣma's death, made a man by a yakṣa (49.31–34); the old kings; Abhimanyu; Kṛṣṇa (49.13–45).
 - Film: from here the whole hall knows who Śikhaṇḍin was. Ambā's tale comes whole from Bhīṣma's mouth in act 13. 49.14: all the brothers have grown thin.
+- Film: C08.4.
 
 **UD-07-06 · Dhṛtarāṣṭra's fear of Bhīma** · `MAIN` · CE 5.50
 - Lines (CE): Dhṛtarāṣṭra: "All these you have named have great spirit; but all together on one side, and Bhīma alone on the other" (50.1). "I lie awake all the nights, sighing long and hot, afraid of Wolf-belly, like some small deer of a lion" (50.3, sense). "Broad-shouldered, matchless in strength, fair, tall as a palm: in height Bhīmasena is a span more than Arjuna" (50.19). "They see the honey, my sons, they do not see the fall, though I cry out" (50.26, sense). "What shall I do? How shall I act? Where shall I go, Sañjaya?" (50.59, sense). "I shall hear the cry of the women when the hundred are killed; how can death touch me?" (50.60, sense).
 - Film: the source of Bhīma's look: fair, a palm-tree's height, honey-eyed; and of his six-edged mace (50.24, 28).
+- Film: C08.4.
 
 **UD-07-07 · "Lightning leaves something; his arrows leave nothing"** · `MAIN` (short) · CE 5.51–5.53
 - On Arjuna: Karṇa is pitying and careless, the teacher old and his guru (51.5); he called out the thirty-three at Khāṇḍava (51.9). Lines (CE): Dhṛtarāṣṭra: "Lightning, falling blazing on a head, might leave something; arrows sent by Kirīṭin leave nothing" (51.13, sense). On Yudhiṣṭhira, thin and tall like pure gold (52.13). Lines (CE): "I think it better not to fight with them; hear it, Kurus" (52.14, sense).
 - Lines (CE): Sañjaya: "'This is won, this is got': hearing at the dice that they were beaten, king, you smiled at everything like a boy" (53.6–10, sense). "All this wailing of yours, as if you had no power, king, has no use" (53.19, sense).
 - Film: 51.1–6 repeats 3.46.5–11 (B09): the same Hindi.
+- Lines (CE), added for C09: Sañjaya 53.5; 53.19.
+- Film: C09.1.
 
 **UD-07-08 · Duryodhana: "do not be afraid, great king"** · `MAIN` · CE 5.54
 - He tells how, when the allies gathered after the exile, he himself was afraid, and the elders gave him courage: "do not fear" (54.2–22). He counts his strength: his mace, Bhīṣma's boon, Droṇa, Aśvatthāman, Kṛpa, Karṇa, the Saṃśaptakas, eleven against seven (54.31–66).
 - Lines (CE): Duryodhana: "Do not be afraid, great king; you need not grieve for us" (54.1, sense). "Yudhiṣṭhira gives up the city and begs five villages, afraid of my army and of my power, lord" (54.29, sense). "With the mace there is no one on earth my equal; there never was, and there never will be" (54.31, sense). "I would like to see Wolf-belly, mace in hand, king: for a very long time that has been my wish" (54.36).
 - Film: the elders themselves raised this pride. Look at Bhīṣma and Droṇa while he says it.
+- ⚠ "Do not fear" (54.18) is what the elders told him; "do not fear" (54.1) is what he tells his father.
+- Film: C09.2.
 
 **UD-07-09 · The banner and the horses** · `MAIN` (short) · CE 5.55
 - Lines (CE): Duryodhana: "You praise the Pārthas, beaten at dice, and take joy in them. Tell me: on Arjuna's chariot, how are the horses, how is the banner?" (55.6).
@@ -518,16 +532,21 @@ UD-08-07 · Title · TAG · CE ref
 - The horses: Arjuna's white, given by Citraratha, a hundred that stay a hundred; Yudhiṣṭhira's large, tooth-white; Bhīma's the colour of antelope; Sahadeva's dappled, partridge-backed, his brother's gift; Nakula's bay, from Indra; the sons' tall horses from the gods (55.12–16).
 - ⚠ Not CE: Hanumān putting his image in the banner (*0341).
 - Film: he asks out of real interest. A design insert for the registers.
+- Lines (CE), added for C09: Sañjaya 55.10.
+- Film: C09.3.
 
 **UD-07-10 · The shares of the war** · `MENTION` · CE 5.56
 - Who has come (56.2–9) and who is whose share (56.12–23): Bhīṣma = Śikhaṇḍin; Droṇa = Dhṛṣṭadyumna; Karṇa, Aśvatthāman, Vikarṇa, Jayadratha = Arjuna; Duryodhana and the hundred = Bhīma; Śakuni = Sahadeva; Ulūka = Nakula. Dhṛṣṭadyumna's boast and Yudhiṣṭhira's prayer to him (56.46–58).
 - Film: the later pairing (5.161) is the one we show; this is Sañjaya's report.
+- Film: one shot in C09.3.
 
 **UD-07-11 · The needle's point** · `MAIN` · CE 5.57
 - Lines (CE): Dhṛtarāṣṭra: "Duryodhana, turn back from war, best of the Bhāratas; no war is praised, whatever the need, tamer of foes" (57.2, sense). "Half the earth is enough for you and your ministers to live on; give Pāṇḍu's sons what is fitting" (57.3, sense). "I do not want war, nor Bāhlika; nor Bhīṣma, nor Droṇa, nor Aśvatthāman, nor Sañjaya" (57.6, sense). "You do not do this from your own wish: Karṇa makes you do it, and wicked Duḥśāsana, and Śakuni" (57.9, sense).
 - Lines (CE): Duryodhana: "I and Karṇa, father, have spread out the sacrifice of battle, and consecrated Yudhiṣṭhira as the beast" (57.12, sense). "Either I kill the Pāṇḍavas and rule this earth, or Pāṇḍu's sons kill me and enjoy this earth" (57.16, sense). "I have given up life, king, and wealth and kingdom; I would never live together with the Pāṇḍavas" (57.17, sense). "As much of the ground, father, as the point of a sharp needle can pierce, even so much is not to be given up by us to the Pāṇḍavas" (57.18).
 - Lines (CE): Dhṛtarāṣṭra: "I have given up Duryodhana; I grieve for all of you who will follow this fool to Yama's house" (57.19, sense).
 - Film: the famous line, said first to **his father**. He says it again to Kṛṣṇa (125.26). In the film once at full size; decide which in Story Design.
+- ⚠ "I have given up Duryodhana" (57.19), the morning after "I cannot leave my son" (39.7).
+- Film: C09.4; 57.18 only in the QR video, the line is kept for 125.26 (C16).
 
 **UD-07-12 · The room of the two dark ones; "she cried Govinda"** · `MAIN` · CE 5.58
 - Sañjaya tells what he saw: he went into the inner rooms looking at his toes, hands folded (58.3); where the two Kṛṣṇas are, with Kṛṣṇā and Satyabhāmā, neither Abhimanyu nor the twins go (58.4). Both have drunk honey-wine, smeared with sandal, garlanded, in fine clothes (58.5). Both on one golden seat; Keśava's feet in Arjuna's lap, Arjuna's in Kṛṣṇā's and Satyā's (58.5–7). He touched the golden footstool and sat on the ground (58.8). Great fear came into him (58.10).
@@ -535,11 +554,16 @@ UD-08-07 · Title · TAG · CE ref
 - Lines (CE): "Who fights the man whose bow is the fiery, unconquerable Gāṇḍīva, with me as his second?" (58.22, sense). "One against many: what was seen in Virāṭa's city is proof enough" (58.26, sense).
 - ⚠ Not CE: one bed, Kṛṣṇa leaning on Satyabhāmā's lap (*0346–*0347; the CE has one seat); his tears (Ganguli only).
 - Film: **KEY.** With 80.26 this is the CE's whole witness for her cry. It is his debt, never "I sent the cloth". The feet in laps: friends at ease, no more.
+- Lines (CE), added for C10: Sañjaya 58.3–4; 58.10. Kṛṣṇa 58.22.
+- ⚠ Draupadī is in the room (58.4, 7) while he speaks of her cry.
+- Film: C10.1.
 
 **UD-07-13 · "I sleep neither day nor night"; the boast of the solid water** · `MAIN` (short) · CE 5.59–5.60
 - The blind king weighs the two sides (59.1–20). Lines (CE): Dhṛtarāṣṭra: "I sleep neither day nor night and find no joy, for the sake of peace for the Kurus" (59.21, sense).
 - Lines (CE): Duryodhana, very angry: "Over waters I have made stiff go chariots and foot-soldiers; I alone set moving the powers of gods and asuras" (60.14). "What I have said, 'this will be', has never been otherwise; so they know me as one who speaks truth" (60.22, sense). He says it to comfort his father, not to praise himself (60.23–24).
 - Film: **plant for 3A:** the lake whose water he stiffens (9.28.52; 9.29.7).
+- Lines (CE), added for C10: Duryodhana 60.23.
+- Film: C10.2.
 
 **UD-07-14 · Karṇa lays down his weapons** · `MAIN` · CE 5.61
 - Lines (CE): Karṇa: "By a false claim I once got the weapon from Rāma … he said to me then: at your last hour it will not come to your mind" (61.2, sense). The guru, that great seer, only cursed him, though the fault was great; the weapon is still his (61.3–4). "Let the grandfather sit beside you, and Droṇa, and all the chief kings. I will go with the best of the army and kill the Pārthas; this load is mine" (61.6, sense).
@@ -547,31 +571,40 @@ UD-08-07 · Title · TAG · CE ref
 - Lines (CE): Karṇa: "No doubt the lord of the Vṛṣṇis is as you say, and more than that. But let the grandfather hear the fruit of the hard word said to me" (61.12). "I lay down my weapons. Never will the grandfather see me in battle; he will see me in the hall. When you have gone quiet, all the kings on earth will see my power" (61.13). He leaves the hall for his own house (61.14).
 - Bhīṣma, laughing, to Duryodhana: how will the truthful Sūta's son bear his load now (61.14–17)?
 - Film: the vow that keeps Karṇa out of Bhīṣma's ten days. The CE says it three times (61.13; 153.25; 165.27).
+- Film: C10.3.
 
 **UD-07-15 · Two birds in one net; the honey on the cliff** · `MAIN` (short, one of the two) · CE 5.62
 - Duryodhana: he leans on none of the elders (62.1–5, sense). Vidura's first tale: two birds fly up with the net; the hunter runs on foot below; when they quarrel they fall into his hand (62.6–14).
 - The second: on Gandhamādana, on a bare cliff, a jar of yellow honey guarded by snakes; whoever eats it gains sight and youth; the kirātas saw it, wanted it, and died (62.20–27). Lines (CE): Vidura: "So this son of yours wants the earth for himself alone; in his folly he sees the honey and does not look at the fall" (62.27, sense).
 - ⚠ Not CE: Vidura's sermon on self-control before the tales (App. I no. 3).
 - Film: honey that gives sight, told to a blind king.
+- Lines (CE), added for C10: Vidura 62.23; 62.25.
+- Film: C10.4 (the honey spoken, the birds as one sentence of action).
 
 **UD-07-16 · Arjuna's last word** · `MENTION` · CE 5.63–5.64
 - Dhṛtarāṣṭra to his son once more (63.1–16). Sañjaya brings Arjuna's last words: come together, so that no oblation is made in this great battle-sacrifice (64.13); if you do not give him his share, I send you to the fathers (64.14).
+- Film: OTT of C10.4.
 
 **UD-07-17 · "Bring his father and Gāndhārī": Kṛṣṇa's greatness** · `MAIN` (short) · CE 5.65–5.66
 - Duryodhana does not welcome the words; all are silent; the kings get up and go (65.1). Alone, the king asks which side is stronger (65.2–5). Lines (CE): Sañjaya: "I will tell you nothing alone, king; envy might enter you. Bring your father of great vows, and queen Gāndhārī" (65.6, sense). Vyāsa comes and bids him speak (65.8–9).
 - Lines (CE): Sañjaya: "On one side the whole world, on the other Janārdana; in weight Janārdana is more than the whole world" (66.7, sense). "Where truth is, where dharma, where modesty and uprightness, there is Govinda; where Kṛṣṇa is, there is victory" (66.9, sense).
 - ⚠ Not CE: Vidura fetching Gāndhārī and Vyāsa (*0359).
+- ⚠ "Bring your *father*" (65.6, *pitaram*) and "his own son" (65.8, *ātmajasya*): the CE itself calls Vyāsa the king's father (see C01).
+- Film: C10.5.
 
 **UD-07-18 · Gāndhārī: "you will remember your father's word"** · `MAIN` · CE 5.67
 - Lines (CE): Dhṛtarāṣṭra: "Duryodhana, go to Hṛṣīkeśa, to Janārdana; … go to Keśava for refuge" (67.6, sense). Duryodhana: "Even if the blessed son of Devakī were to destroy the world, saying his friendship for Arjuna, I do not go to Keśava today" (67.7, sense).
 - Lines (CE): Dhṛtarāṣṭra: "Gāndhārī, this very evil-minded son of yours goes downward; envious, wicked, proud, he passes over the words of his betters" (67.8). Gāndhārī: "Lover of lordship, wicked soul, who pass over the commands of the old: giving up lordship and life, and your father and me, fool" (67.9), "swelling the joy of your enemies and swelling my grief: killed by Bhīmasena, you will remember your father's word" (67.10).
 - Vyāsa: the king is dear to Kṛṣṇa (67.11); men led by their own deeds are like the blind led by the blind (67.14).
 - Film: Gāndhārī's first scene in 2A.
+- ⚠ The CE gives Duryodhana no answer to his mother.
+- Film: C10.5.
 
 **UD-07-19 · The names; "I envy those who have eyes"** · `MAIN` (short) · CE 5.68–5.69
 - Sañjaya gives the names and their meanings (68.3–13); Acyuta will come with sages, so that there may be no cruelty (68.14).
 - Lines (CE): Dhṛtarāṣṭra: "I envy those who have eyes, Sañjaya: they will look on Vāsudeva close by, shining in his highest form" (69.1, sense). "I go for refuge to him" (69.7, sense).
 - Film: the blind king's one true prayer, days before he fails the same Vāsudeva in the hall. His sight there is **not** CE (*0495).
+- Film: C10.6.
 
 ## Act 8 · Kṛṣṇa's embassy: from Upaplavya to the silent hall (CE 5.70–5.93)
 

@@ -333,7 +333,7 @@ How to read a note:
 **C08 · "Then he will repent of this war" (0:25–0:29)**
 - **See:** the hall white with lime-wash, sprinkled with fine water, seats of gold, wood, stone and ivory (5.46.4–5). The Kurus enter like lions into a mountain cave (5.46.10). Sañjaya leaps down in his earrings. While he speaks, Arjuna's message becomes picture: the bow yawns, the string trembles, the arrows want to leave the quiver, the sword slides out like a snake from its old skin (5.47.96–97).
 - **Lines:**
-  - Sañjaya (Arjuna's words): "When he sees in the chariot the Gāṇḍīva, Vāsudeva, the divine conch Pāñcajanya, the horses, the two quivers that never empty, Devadatta and me: then Dhṛtarāṣṭra's son will repent of this war" (5.47.58, sense). The refrain four times by voice, the rest by picture;
+  - Sañjaya (Arjuna's words): "When he sees in the chariot the Gāṇḍīva, Vāsudeva, the divine conch Pāñcajanya, the horses, the two quivers that never empty, Devadatta and me …" (5.47.58): the sentence breaks off, for this verse has no refrain of its own. The refrain "then Dhṛtarāṣṭra's son will repent of this war" by voice with Yudhiṣṭhira and Bhīma (5.47.12, 14), the rest by picture;
   - "When Śaṃtanu's son is killed in battle by Śikhaṇḍin, our enemies will not hold" (5.47.35–36, sense), with Bhīṣma sitting there;
   - Bhīṣma: "Nārāyaṇa and Nara are one being, made two" (5.48.20, sense); "You alone follow the counsel of three" (5.48.27, sense);
   - Dhṛtarāṣṭra: "I lie awake all the nights, sighing long and hot, afraid of Wolf-belly, like some small deer of a lion" (5.50.3, sense); "They see the honey, my sons, they do not see the fall, though I cry out" (5.50.26, sense); "I shall hear the cry of the women when the hundred are killed" (5.50.60, sense).
