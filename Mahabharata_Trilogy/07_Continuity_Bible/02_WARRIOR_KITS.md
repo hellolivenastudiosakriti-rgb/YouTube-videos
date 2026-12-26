@@ -7,7 +7,8 @@ What this file is for: every warrior has a set of things that belongs to that on
 - **SINCE / UNTIL** = CE verses. Before SINCE the thing may not be on screen. After UNTIL it is gone for good.
 - **LOCKED LOOK** = the CE's words first; what the CE does not say is marked [DESIGN]. Both are locked now.
 - Full design sheets for each object: `05_Design_Registers_P01-04/02_PROPS_WEAPONS_CHARIOTS.md` (the `PR_`, `CHR_`, `BNR_` codes). Divine weapons that are released by mantra are in `03_ASTRAS.md`.
-- **WAR SLOT** rows come from Parvas 5–10. The verses below are already checked in the CE, but those books are not yet read from end to end. When Part 2 (second half) and Part 3 are written, each slot is read again with its whole chapter. Nothing is filled from outside the CE.
+- **Parva 5 is read** (every verse; see §5A–§5B rows marked 5.x below and `../05_Design_Registers_P05-18/02_PROPS_WEAPONS_CHARIOTS.md`).
+- **WAR SLOT** rows come from Parvas 6–10. The verses below are already checked in the CE, but those books are not yet read from end to end. When Part 2 (second half) and Part 3 are written, each slot is read again with its whole chapter. Nothing is filled from outside the CE.
 - **Weapon in the shot, not in the look.** A look has a weapon only if it is on the armed list (`01_CHARACTER_TIMELINES.md` §9). In all other shots, name the weapon in the shot.
 
 ---
@@ -35,6 +36,11 @@ His kit grows in five steps. Never show a later step early.
 **His other chariots:** Kṛṣṇa's golden chariot for the abduction (1.212.3–5) · Indra's sky-chariot with Mātali (3.43; 3.161) · **Uttara's chariot in Virāṭa's plain, with white horses; the ape banner alone comes to it (4.41.2–4), `P2C06S46-02`; the quivers are tied to this chariot (4.40.4)** · in the war Kṛṣṇa drives: white horses, ape banner (6.23.14; 7.80.8–9).
 
 **Charioteer:** Pūru in Indraprastha (2.30.30) · Uttara (4.41.1) · Kṛṣṇa (the war).
+**What the Udyoga adds (Parva 5, read in full):**
+- **The banner** (5.55.7–11): made by divine craft, it fills a yojana across and upward and does not catch in trees; many colours like Indra's bow; like the smoke of a fire going up with its own colours; it has no weight. **LOCKED: it moves like coloured smoke that keeps its shape.** The ape on it is terrible, a king of monkeys (5.47.46; 5.140.3).
+- **The horses** (5.55.12): white, swift as wind, given by Citraratha; the hundred is always full again, however many are killed. The same silver-white team as in 1A.
+- **The weapons stir by themselves** (5.47.96–97): untouched, Gāṇḍīva yawns, its string trembles, arrows come out of the quiver again and again, the sword slides from its sheath like a snake from its old skin, fierce voices speak in the banner. Only here; no hand in the frame.
+- **The armour for the war** (5.166.32): divine mail that cannot be cut (Indra's, 3.165), two endless quivers. Look ARJ_W.
 
 ## 2. Bhīma
 
@@ -42,7 +48,7 @@ His kit grows in five steps. Never show a later step early.
 |---|---|---|---|---|
 | 1.123.40 | Droṇa's school | a plain training mace | wood and iron, short | 1.143 |
 | 1.190 | — | a plain iron mace | no gold [DESIGN] | 2.3.18 |
-| 2.3.18 | Maya, from Bindusaras | **the gold-dotted mace** | once King Yauvanāśva's; heavy, strong, "equal to a hundred thousand", dotted with gold (2.3.5–6) and bound with gold plates (3.152.15; [DESIGN] three broad bands: the same in every part); taller than a boy, eight-sided head [DESIGN]; a low bell-like ring when it lands [DESIGN] | war |
+| 2.3.18 | Maya, from Bindusaras | **the gold-dotted mace** | once King Yauvanāśva's; heavy, strong, "equal to a hundred thousand", dotted with gold (2.3.5–6) and bound with gold plates (3.152.15; [DESIGN] three broad bands: the same in every part); taller than a boy, a SIX-edged head (5.50.24, 28: iron and golden, four *kiṣku* long, *ṣaḍaśri*; the earlier "eight-sided" was our own design and is withdrawn); a low bell-like ring when it lands [DESIGN] | war |
 | 4.38.21 | — | his bow | golden elephants on the back, gold grip | war |
 | 4.38.28 | — | arrows | seven hundred, broad, long, all iron, half-moon heads | war |
 | 4.38.55 | — | a great sword | tiger-skin sheath | war |
@@ -52,6 +58,8 @@ His kit grows in five steps. Never show a later step early.
 **Never in his hand:** the mace in Virāṭa's kitchen; there he has a ladle, a spatula and a bare black sword (4.7.1–2). In the dice hall he only LOOKS at an iron bar (2.64.12); the mace is in his hand again on the way out (2.66.13). In the wrestling with Jarāsaṃdha both are bare-handed (2.21.10). He fights Sudharman bare-handed too (2.26.5).
 
 **Banner:** a lion [DESIGN until the war books are read; do not show it in Parts 1–2]. **Charioteer:** Viśoka (2.30.30). **Horses in the war:** dark like antelopes (7.22.2).
+
+**Horses in the war:** the colour of *ṛśya* antelopes, dark brown, equal to the wind in speed (5.55.13; 7.22.2).
 
 ## 3. Yudhiṣṭhira
 
@@ -64,7 +72,7 @@ His kit grows in five steps. Never show a later step early.
 | 3.254.6 | **his banner** | two sweet-sounding drums at the top, **Nanda and Upananda**: small bronze-bound mṛdaṅgas that beat by themselves in the wind [how: DESIGN] |
 | 6.23.16 (WAR SLOT) | the conch **Anantavijaya** | white with a gold lip [DESIGN] |
 
-**Charioteer:** Indrasena (2.30.30; 3.255.15). **Horses in the war:** covered in the best gold, swift as wind (7.22.5). **A mace in his hand:** no. A spear in the arena is a star passage; not used.
+**Charioteer:** Indrasena (2.30.30; 3.255.15). **Horses in the war:** big, ivory-white (5.55.13), covered in the best gold, swift as wind (7.22.5): one team. **A mace in his hand:** no. A spear in the arena is a star passage; not used.
 
 ## 4. Nakula and Sahadeva
 
@@ -74,12 +82,12 @@ His kit grows in five steps. Never show a later step early.
 | Nakula | 4.38.23 | bow | three golden suns |
 | Nakula | 4.38.26–27 | arrows, quiver | turmeric-yellow, gold-feathered; a black quiver with five tiger marks |
 | Nakula | 6.23.16 (WAR SLOT) | conch **Sughoṣa** | slim, pale gold [DESIGN] |
-| Nakula | 7.22.3 (WAR SLOT) | horses | handsome Kāmboja horses with parrot-feather trappings |
+| Nakula | 5.55.15; 7.22.3 (WAR SLOT) | horses | handsome Kāmboja horses with parrot-feather trappings; a gift of great Indra. One team: bright bays, green trappings |
 | Sahadeva | 1.123.40 | the sword | spotless blade, cow-leather sheath (4.38.32, 58) |
 | Sahadeva | 4.38.24 | bow | golden moths, gems |
 | Sahadeva | 4.38.52 | arrows | sun-shaped heads, all iron |
 | Sahadeva | 6.23.16 (WAR SLOT) | conch **Maṇipuṣpaka** | small, jewelled [DESIGN] |
-| Sahadeva | 7.22.4 (WAR SLOT) | horses | black as clouds |
+| Sahadeva | 5.55.14; 7.22.4 (WAR SLOT) | horses | black as clouds, their backs speckled like a partridge; a gift of Arjuna. One team |
 
 When the brothers leave the hall, Nakula takes a sword and a shield with eight moons (2.66.14, as Duryodhana has heard it). In the forest Nakula jumps from his chariot with the sword; Sahadeva shoots from his (3.255.10–11).
 
@@ -103,6 +111,8 @@ No weapon, ever. What belongs to her is her hair (`01` §2) and three things she
 
 **Charioteer:** Dāruka (2.2.14; 2.42.54; 4.40.17). **Never:** a peacock feather, a flute: not in these books. In Magadha he has no weapon at all (2.18.22).
 
+**The embassy (5.81–5.129): the full look of his chariot.** Two wheels like moon and sun; half-moons, moons, fish, beasts, birds, flowers in gold and gems; the colour of a young sun; a tiger skin round it; the king of birds on the banner; a deep sound (5.81.15–21). On the day he leaves the hall: white, large, small bells, a net of gold (5.129.21–22). It is one and the same car: gold body, white cloth, ivory rails [the join: DESIGN]. **All his weapons are aboard** (conch, wheel, mace, quivers, spears: 5.81.12), but **none is in his hand in the city**. **The Kaustubha** is on his chest from 5.92.13; it is not named on his body earlier in Parvas 1–5. In the war he drives and does not fight (5.7.17–19); so no weapon of his own is in his hand on Arjuna's car until the CE itself says so.
+
 **At the Rājasūya:** he guards the rite holding bow, discus and mace (2.42.34); the discus is in his hand only when Śiśupāla falls (2.42.21). **After it:** he drives home in his own chariot (2.42.54). The chariot he took from Magadha is another one (§14).
 
 ## 7. Karṇa
@@ -114,6 +124,8 @@ No weapon, ever. What belongs to her is her hair (`01` §2) and three things she
 | 1.126.36 | king of Aṅga | consecrated that day; he stays in plain white cloth that day; crimson and gold after | |
 | 3.294.24–35 | **Indra's Śakti** | a spear as long as a man, one bright vein of lightning in the iron [DESIGN]; it kills one enemy and goes back to Indra | 7.154: thrown at Ghaṭotkaca |
 | 4.50.15; 7.80.12–13 | banner | a bright golden elephant girth-rope at the top; it seems to dance in the wind | |
+| 5.61.10 | **an arrow with a snake's mouth**, honoured always with the best garlands | a long narrow case in his house, fresh flowers on it every day [case: DESIGN]. Bhīṣma names it in open court. **A plant for Film 3A** | WAR SLOT, Parva 8 |
+| 5.61.13; 5.153.25; 5.165.27 | **he lays his weapons down** | in the hall: "I lay down my weapons"; he goes home. Again before Bhīṣma's consecration, and again before the kings. From UD-07-14 on **no weapon in his hand**; the bow lies wrapped in cloth [cloth: DESIGN] | until Bhīṣma falls (7.1–7.5, WAR SLOT) |
 | 8.22.36; 8.42.52 (WAR SLOT) | the bow **Vijaya** | | only in Parva 8. Rukmin's bow (5.155.5) has the same name and is another bow |
 
 ## 8. Bhīṣma
@@ -123,9 +135,11 @@ No weapon, ever. What belongs to her is her hair (`01` §2) and three things she
 | 1.94 – 1.96 | one bow, one chariot | the arrow dam (1.94.23–24); one chariot against all kings (1.96.4) |
 | 1.96.4 – 1.96.41 | armour on the road from Kāśī | white quilted cuirass, white turban [DESIGN] |
 | 4.50.17–20 | **Virāṭa's plain** | GOLDEN armour like moon and sun, GOLDEN helmet, white umbrella, blue flag with five stars, a banner bright with stars and sun, on it a golden palm (4.56.1). The umbrella is cut down (4.59.8, `P2C06S70-05`); from then on he has none. Two gold-worked bows are cut (4.59.24, 41) |
+| 5.179.10–14 (told by himself) | **the duel with Rāma** | everything white: clothes, turban, mail, bow, umbrella, fans, horses; a silver chariot with a tiger skin. Look BHS_W; memory grade |
+| 5.153.26 – | consecrated commander | gold, cows and all the drums at the rite (5.153.27, 32); look BHS_D from here |
 | 6.16.40–41; 6.17.18 (WAR SLOT) | **the war** | white turban, white armour, white horses, a SILVER chariot, a golden palm-tree banner with five stars |
 
-Two different armours: golden in the Virāṭa battle, white in the war. Do not mix them.
+Two different armours: golden in the Virāṭa battle, white in the war. Do not mix them. White already in his own memory of the duel (5.179): the audience knows the silver car when it rolls out on the first morning.
 
 ## 9. Droṇa, Kṛpa, Aśvatthāman
 
@@ -174,11 +188,16 @@ Two different armours: golden in the Virāṭa battle, white in the war. Do not 
 | Sātyaki | silver horses (7.22.2); he holds Yudhiṣṭhira's umbrella at the consecration (2.49.13) |
 | Dhṛṣṭaketu | spotted Kāmboja horses (7.22.15–16) |
 
+**The Udyoga's own details:** Nīla of Māhiṣmatī: blue armour, blue weapons (5.163.4) · the five Kekaya brothers on the Pāṇḍava side: all red banners (5.168.13) · Kuru chariots: four horses, one driver for the yoke pair and two for the side horses, gold garlands, a hundred bows on every car (5.152.10–12) · **a war elephant carries seven men**: two with goads, two archers, two swordsmen, one with a spear and a flag (5.152.13–14). Use this crew for every war elephant of 2A, 2B and 3A.
+
 ## 12. The great ones outside the armies
 
 | WHO | KIT | WINDOW |
 |---|---|---|
 | Rāma Jāmadagnya | axe, bow; gives all his weapons to Droṇa and his body to no one (1.121.16–23) | 1.121; told in 5.178–5.187 |
+| — in Bhīṣma's memory | matted hair, bark, bow, sword, axe (5.176.16–17); then "the earth is my chariot, the Vedas are my horses" (5.180.3–4) and a chariot made by his mind, wide as a city, moon on the banner, Akṛtavraṇa driving (5.180.6–9); quiver, lizard-skin guards (5.180.8) | 5.176–5.187 |
+| Rukmin | mail, sword, arrows, bow, finger-guards, chariot (5.155.18); a banner the colour of the sun (5.155.18); the bow **Vijaya, Indra's**, from Druma, one of three divine bows with Gāṇḍīva and Śārṅga (5.155.4–10): it sounds like a cloud. Nobody takes his help; he goes home | 5.155 only |
+| Balarāma | no weapon: he comes to the camp, sits, and goes to the tīrthas (5.154.15–34) | 5.154; then 9 |
 | Jarāsaṃdha | no weapon in our film: he chooses the fight with bare arms (2.21) | dies 2.22 |
 | Śiśupāla | crown and jewels; no sword drawn; he only shouts | dies 2.42.21–24 |
 | Bhagadatta | an elephant (WAR SLOT 6.17.36); in Part 1 he fights Arjuna for eight days and laughs (2.23.18–20) | 2.23; war |

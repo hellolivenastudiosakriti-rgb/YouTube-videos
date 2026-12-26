@@ -155,6 +155,9 @@ What this file is for: one clock for the whole trilogy. Every age in the Cast & 
 | CH_DHATREYIKA | 30 | [DESIGN] | a young maid (3.253.15) |
 | CH_SAMBA | 20 | [DESIGN] | Corrected 24 Dec (it was 45): he fights Śālva's minister in year 41 (3.17.9–20) and drinks as a grown warrior at Raivataka (1.211.9) |
 | CH_PRADYUMNA | 19 | [DESIGN] | Kṛṣṇa's son by Rukmiṇī; a grown warrior at Raivataka (1.211.9) and against Śālva (3.17–3.20) |
+| CH_VRISHNI_ELDER | -38 | [DESIGN] | "The grandfather of Rāma and Janārdana" (5.1.3); no name in the CE |
+| CH_RUKMIN | 4 | [DESIGN] | Rukmiṇī's brother (5.155.11); a little younger than Kṛṣṇa |
+| CH_DRUPADA_PUROHITA | -20 | [DESIGN] | "Eminent in age" (5.6.3) |
 | CH_VAJRA | 71 | [DESIGN] | |
 
 ---

@@ -92,6 +92,27 @@ What this file is for: an actor must know, in every scene, what the character ha
 | Hanumān | he will swell Bhīma's lion-roar with his own, and cry out from Vijaya's banner (3.150.14–15) | B13, `P2C03S38` | the war (Arjuna's ape banner) | a tail raised like a flagstaff |
 | Arjuna | a secret vow: death to the one who tells him to give Gāṇḍīva away (8.49.9) | WAR SLOT | 8.49 | nobody on screen may say it earlier, even as a joke |
 
+### 1A. Sworn or promised in Parva 5 (Udyoga), Film 2A
+
+| WHO | WHAT IS SWORN | WHERE | PAID AT | THE PAYOFF REPEATS |
+|---|---|---|---|---|
+| Kṛṣṇa | he will not fight and will bear no weapon; one side may have him, the other his army (5.7.17–19) | UD-01-09 | tested on the third and the ninth day of the war, Parva 6 (WAR SLOT) | two men at a bed: one at the head, one at the feet |
+| Śalya | to Yudhiṣṭhira: as Karṇa's driver he will break Karṇa's fire (5.8.25–35) | UD-02-02 | Parva 8 (WAR SLOT) | a man who has eaten at the wrong table |
+| Kṛṣṇa's debt | "that Kṛṣṇā cried out 'Govinda' to me when I was far away: that debt has grown, and does not leave my heart" (5.58.21). She herself: "I longed for you in my mind: 'Save me, Govinda!'" (5.80.26) | UD-07-12; UD-08-07 | the whole war | **The CE's only witness for her cry. No verse says that he sent the cloth, and nobody says it on screen.** A debt is what is still unpaid |
+| Yudhiṣṭhira | "they saw me looking on when Kṛṣṇā alone came into the hall" (5.31.13): he names his OWN silence | UD-04-10 | — | the frame of `P1C07S14`–`S15` with his lowered head; no other voice accuses him here |
+| Yudhiṣṭhira | five villages for five brothers, and there is peace (5.31.19–20) | UD-04-10 | refused: the needle (5.57.18; 5.125.26) | an open hand |
+| Kṛṣṇa to Draupadī | "the Himavat may move… my word will not be empty" (5.80.48 = 3.13.117) | UD-08-07 | Parva 11 | B05's words, the same Hindi, letter for letter |
+| Draupadī | "remember this hair at every moment when you wish for peace" (5.80.36); Duḥśāsana's dark arm cut off and in the dust (5.80.39) | UD-08-07 | 8.61 | her left hand |
+| **Karṇa** | "I lay down my weapons; grandfather will see me in the hall, never in battle" (5.61.13); "while Gāṅgeya lives I will not fight" (5.153.25; 5.165.27) | UD-07-14; UD-12-02 (in full, once); UD-12-12 | 6.117; 7.1–7.5 (WAR SLOT) | a wrapped bow |
+| **Bhīṣma** | he will fight for Duryodhana by his pact; he will tell the Pāṇḍavas what is good for them; he will not root them out; ten thousand fighters, always (5.153.16–21); a thousand chariots a day (5.194.11–12) | UD-12-02; UD-14-01 | Parva 6 (WAR SLOT) | "as you are to me, so are they" |
+| Bhīṣma | he will not kill Śikhaṇḍin (5.169.16–20; 5.170–5.193), nor Kuntī's sons (5.169.21) | UD-12-14; UD-13 | 6.103–6.114 (WAR SLOT) | a boy's face that holds hers |
+| **Arjuna** | "Bhīṣma I will kill first, while all the bowmen look on" (5.160.8, 13) | UD-12-09 | 6.23 takes the bow out of his hand; 6.114 | said in anger, in public: so the audience knows what sits down with him in the chariot |
+| Arjuna | not to kill common men with divine weapons (5.195.15) | UD-14-02 | the whole war | the hand that leaves the string |
+| Sātyaki, Dhṛṣṭadyumna, Bhīma, the twins | their answers to Ulūka (5.159–5.160) | UD-12-08, UD-12-09 | the war | — |
+| **Karṇa to Kuntī** | "you will never have fewer than five sons": he will not kill the four though he can (5.144.20–22) | UD-11-10 | he lets each of them go: 7.114; 7.142; 8.17; 8.33 (WAR SLOTS) [check when the books are read] | her hand in his |
+| Karṇa to Kṛṣṇa | "keep this talk secret… if the king knows that I am Kuntī's first son he will not take the kingdom" (5.139.20–21) | UD-11-02 | kept until 11.27 | two chariots, one of them empty |
+| Kuntī to her sons | "the time for which a kṣatriya woman gives birth has come" (5.135.9) | UD-10-05 | Duryodhana sends the same words to Arjuna as an insult (5.157.7) | the same Hindi in both mouths |
+
 ## 2. Curses and boons
 
 | ON WHOM | BY WHOM | WHERE | COMES TRUE | NOTE |
@@ -113,7 +134,7 @@ Before every scene ask: does this face know it yet?
 |---|---|---|---|---|
 | Karṇa is Kuntī's first son | Kuntī (birth; her spy tells her he lives as the sūta's son, 3.293.14; she sees him at 1.127.22), the Sun, her nurse, Vyāsa, Nārada | 1.104; 1.127 | the Pāṇḍavas, Draupadī, Dhṛtarāṣṭra, Duryodhana, Adhiratha and Rādhā (they only know he was found) | — |
 | — the same | Bhīṣma: from Nārada, Vyāsa and Kṛṣṇa (6.117.9) | the CE does not say when he first heard. In Parts 1–2 his face gives nothing away [DESIGN] | | 6.117 |
-| — the same | Kṛṣṇa | by 5.138 | | he tells Karṇa 5.138.8–11 |
+| — the same | Kṛṣṇa | by 5.138 | | he tells Karṇa 5.138.8–11. **From here Karṇa and Kṛṣṇa keep it together** (5.139.20–21); but Sañjaya tells the whole talk to Dhṛtarāṣṭra, who asks for it (5.138.1–3): so the king has heard it, and the CE gives him no word about it. On screen he turns his face away and is silent [DESIGN]; he never uses it |
 | — the same | **Karṇa himself: "I know it all" (5.139.2–4)** | the CE does not say since when. At 3.285.9 the Sun says there is a secret he will learn in time: so in 1A and at the armour scene (`P2C05S12`) he does NOT know. Indra says "your father's colour" to his face (3.294.32), and Karṇa does not ask (`P2C05S19-09` [BRIDGE]) | | 5.139 |
 | — the same | the five brothers | 11.27.6–13 | until the water-offering, never one suspicious look from them, only from Yudhiṣṭhira a fear (1.127.24) | 11.27 |
 | Vyāsa is Satyavatī's son | Satyavatī; she tells Bhīṣma at 1.99.5–12 | before 1.94 | Śaṃtanu is not told on screen | 1.99 |
@@ -165,4 +186,7 @@ Before every scene ask: does this face know it yet?
 - **The wet clothes in Maya's hall** (2.43) are in Duryodhana's mind in every scene until 2.60.
 - **"The debt of that stay"** (4.32.13): Kuntī's words at Ekacakrā (1.150.13, 20). Yudhiṣṭhira says them now, and Bhīma pays, as he did then. After B32 the brothers owe Virāṭa nothing; he owes them (4.32.39).
 - **"Always freedom from cruelty"** (4.32.47): the answer of the lake (3.297.55, 71) given to a king. It is remembered when Virāṭa throws the die at him (4.63.44, B40), and he answers with it: "I forgave this long ago" (4.64.7). [DESIGN]
+- **"Govinda"** (5.58.21; 5.80.26): Kṛṣṇa's own word for it is *debt* (ṛṇa). Use it as his private reason in all the war films; never as a miracle told.
+- **Duryodhana's life, saved by the gandharvas' defeat** (3.235): Sañjaya, Bhīṣma and the elders remind him (5.23.25; 5.53.9; 5.136.8). He never answers it.
+
 - **"The boat"** (2.64.3): Karṇa himself says that she carried them ashore. In Film 2A he remembers it. [DESIGN]

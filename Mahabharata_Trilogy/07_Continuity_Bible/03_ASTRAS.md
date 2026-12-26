@@ -67,6 +67,17 @@ An astra is a weapon released by mantra. The object on the string can be a plain
 
 When a slot is filled, first look here for an astra the audience has already seen. An Āgneya in the war is the same Āgneya that burned the gandharva's chariot.
 
+## 4A. What the Udyoga shows or names (Parva 5, read in full)
+
+| WHAT | THE CE SAYS | LOCKED LOOK | WHERE |
+|---|---|---|---|
+| **the brahma-weapons of Bhīṣma and Rāma** | both throw the *brahmāstra*; between the two it blazes, the sky is on fire, all living things cry out (5.185.15–21) | the "white daylight at the wrong hour" of §2, from two sides, with a black line of shadow where they meet | Bhīṣma's memory (UD-13-12, UD-13-13). The first time the audience sees two of them face to face: it comes back in Film 3A (10.13–10.16), so keep the picture small here |
+| **Prasvāpa, the sleep-weapon** | the eight Vasus give it back to him in a dream: no man on earth knows it, not even Rāma; Rāma will sleep and not perish; and with the *saṃbodhana* Bhīṣma can wake him again (5.184.11–15). In the morning he has it on the string when a cry goes through the sky and Nārada stops his hand; he draws it back (5.186.1–7) | **never released, so never seen working** [DESIGN, proposal]: every small sound of the field goes out one after another, a bird stands still in the air; then he lowers the bow and the sounds come back. The Captain decides | UD-13-13, UD-13-14 |
+| **the many astras of Arjuna** | Bhīṣma counts them on Arjuna's car: Māhendra, Raudra, Kaubera, Yāmya, Vāruṇa, clubs, "the vajra and the rest" (5.166.32–33) | nothing new: the looks of §2 | words only |
+| **Nara's reeds** | one ascetic, a handful of reeds: eyes, ears and noses of a whole army full of them, the sky white (5.94.23–30) | the plant of Droṇa's reeds in 1A [DESIGN] | told tale, UD-09-01 |
+| **the Pāśupata, kept back** | "it is not right to kill common men in battle with divine weapons; we shall win by plain fighting" (5.195.12–15) | not shown: his hand opens and leaves the string (the picture of 3.164.26) | UD-14-02, the last night. **It is the rule of all the war films** |
+| **Karṇa's brahma-weapon** | Karṇa himself tells the hall how Rāma cursed it: it will not come at the last hour (5.61.2–4); Bhīṣma throws it in his face (5.61.17) | no picture | UD-07-14 |
+
 ## 5. Loss of the astras
 
 At Dvārakā's end Arjuna can hardly string Gāṇḍīva and does not remember the astras (16.8.52–54, 63). Show this with the rules of §1 broken: he becomes still, and nothing comes. The quivers that never emptied are empty (16.8.59).

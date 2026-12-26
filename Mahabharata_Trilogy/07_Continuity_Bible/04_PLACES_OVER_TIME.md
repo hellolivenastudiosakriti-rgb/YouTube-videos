@@ -57,6 +57,7 @@ If the war ever makes someone remember "the hall", this is the hall. The empty s
 **Plan [DESIGN, locked]:** an older, heavier hall than the dice hall: sal-wood and stone, painted walls. The throne platform is in the north, six steps high, with ONE lion-footed gold seat. Great doors in the south. Elders on the king's right (west), ministers and sons on his left (east). High windows in the east wall: the court has morning light.
 
 **NEVER CHANGES:** the lion-footed seat, the six steps, the row of lamp niches behind it.
+**The seating on Kṛṣṇa's day (5.92.27–53), locked on this plan:** Kṛṣṇa on the *sarvatobhadra* seat, on the axis, in the open floor, facing north to the king. Vidura on a jewelled stool with a white deerskin, touching Kṛṣṇa's seat, on its west side. Bhīṣma, Droṇa, Kṛpa, Bāhlika, Somadatta in the west. The seers in a half ring in front of the steps. **Karṇa and Duryodhana on ONE seat at Kṛṣṇa's right front (east)**; Duḥśāsana, Viviṃśati and the brothers behind them; Śakuni with Ulūka among his Gāndhāras. Sātyaki and Kṛtavarman behind Kṛṣṇa. Kings in rows on both sides. Drawing and reasons: `../05_Design_Registers_P05-18/03_SETS_LOCATIONS.md` §3. The line king–Kṛṣṇa is not crossed until he laughs (5.129.4).
 
 ### 2.3 Maya's hall
 
@@ -268,9 +269,41 @@ Smaller than Hāstinapura's: painted wood, cattle signs, a dice board of cat's-e
 | LOC_UPAPLAVYA | the gathering | 4.67.13 – 4.67.24 | dawn mist, a small white town with one gate, an empty plain; then banners and dust on every side; by the evening the plain is full [DESIGN] | the white wall (shadows of elephants walk over it, `P2C06S96-06`); the gate; the plain |
 | LOC_UPAPLAVYA | the wedding | 4.67.25 – 4.67.38 | the king's house and its court in flowers, a bronze mirror on a pillar, a pavilion; first lamps, then night; round the town, to the horizon, the fires of the armies [DESIGN] | the same wall, gate and plain; in Film 2A it is the camp from which Kṛṣṇa leaves as envoy (5.82.18) |
 
+## 3A. The places of Film 2A, Parva 5 (Udyoga)
+
+Designed from the CE in `../05_Design_Registers_P05-18/03_SETS_LOCATIONS.md`. Shots are not written yet; these rows are the state each place must have when they are.
+
+| PLACE | STATE | WINDOW (CE) | HOW IT LOOKS NOW | NEVER CHANGES |
+|---|---|---|---|---|
+| LOC_VIRATA_COURT | the council of allies | 5.1.1 – 5.6.18 | dawn; the hall of B41 again, inlaid with gems, garlands, scent (5.1.2); on the steps now Virāṭa, Drupada and the old honoured one (5.1.3); the brothers sit with the Matsya king; Draupadī's sons on gold-inlaid seats (5.1.6) | plan §2.5; the five seats on three steps; the sun over the sill (`P2C06S87-03`) |
+| LOC_DVARAKA_CHAMBER | he is asleep | 5.7.1 – 5.7.36 | day; a bed across the frame, head left, feet right [DESIGN]; a fine seat at its head for one man, room at its foot for another (5.7.6–7) | the bed; the seat at the head |
+| LOC_SHALYA_ROAD | the halls of welcome | 5.8.1 – 5.8.37 | halls in lovely places, gem-set, garlands, food; one like a god's house (5.8.6–12); lamps going on over the hill [DESIGN] | the curtain behind which the host stands [DESIGN] |
+| LOC_UPAPLAVYA | seven armies | 5.5 – 5.31 | tents round the white town like a sea round a rock; the council hall with open sides [DESIGN] | the white wall, the gate, the plain |
+| LOC_UPAPLAVYA | Kṛṣṇa's leaving | 5.70 – 5.83 | the edge of winter (5.81.7): breath in the air, clean sun; the golden chariot before the gate | the same |
+| LOC_UPAPLAVYA | the last council and the march | 5.145 – 5.149.66 | evening after the prayer (5.145.3); then carts, machines, drums; at last an almost empty town where Draupadī and the women stay (5.149.53–55) | the same |
+| LOC_KRISHNA_INNER_ROOM_NEW | the two on one seat | 5.58 | no window; lamps low on the floor, feet lit first, faces last [DESIGN]; one broad golden seat with many covers (5.58.6), a golden footstool (5.58.8) | the seat; the footstool |
+| LOC_HASTINAPURA_COURT | the old priest | 5.20 – 5.21 | half full; he has a long way to walk | §2.2 |
+| LOC_HASTINAPURA_COURT | Sañjaya's morning | 5.46.2 – 5.68 | fresh white lime, a floor sprinkled with the best water, seats of gold, wood, stone and ivory (5.46.4–10); at the end empty, two old men and a blindfolded woman (5.65; 5.67) | §2.2 |
+| LOC_HASTINAPURA_COURT | Kṛṣṇa's day | 5.92.27 – 5.129.18 | packed; the seating above; morning light from the east crosses the floor and is gone by the end; armed men in the south door when Kṛtavarman goes out (5.128.9–12) | §2.2 |
+| LOC_HASTINAPURA_COURT | the empty seat | 5.136 – 5.137 ; 5.153 | the *sarvatobhadra* seat still stands on the axis and nobody sits on it [DESIGN] | §2.2 |
+| LOC_HASTINAPURA_CHAMBERS | the night of no sleep | 5.32 – 5.45 | one lamp for Vidura; for Sanatsujāta the lamp is out and a grey light comes from nowhere [DESIGN]; the doorkeeper at the curtain (5.32.2–6) | the carved screen |
+| LOC_HASTINAPURA_CITY | the day everybody is out | 5.87.1 – 5.87.10 ; 5.92.24 – 5.92.25 | the road heaped with gems; roofs so full of women that the houses seem to sway; the horses cannot go fast (5.87.6–10) | the Vardhamāna gate |
+| LOC_HASTINAPURA_CITY | the sea at moonrise | 5.150.23 – 5.150.27 | flags for foam, chariots for whirlpools; ten thousand fires outside the walls [fires: DESIGN] | the same gate |
+| LOC_VRIKASTHALA_NEW | one night in a village | 5.82.20 – 5.84.2 | clear red sunset; the horses loose without harness (5.82.21–22); one well, one tree [DESIGN]; at the edge of the frame a lamp-lit hall he does not look at (5.83.15–18) | the well; the tree |
+| LOC_VIDURA_HOUSE | the guest | 5.87.22 – 5.91 | the same courtyard at noon and by one lamp; a meal on leaf plates, first for the brāhmaṇas (5.89) | the doorstep of 2.70; Kuntī's room looks on it |
+| LOC_DURYODHANA_PALACE_NEW | the refused meal | 5.89.1 – 5.89.35 | three courts, a mansion like a mass of clouds (5.89.2–4); polished floors like Maya's hall [DESIGN]; the golden couch (5.89.8) | the couch |
+| LOC_GANGA_HASTINAPURA | Kuntī's hour | 5.142.26 – 5.144.26 | morning till his back is hot (5.142.30); glare; one narrow piece of shade, his upper cloth (5.142.29) | the three black stones; no mark of the spear-foot any more |
+| LOC_HIRANVATI_CAMP | the camp is laid out | 5.149.67 – 5.196 | level sweet ground, good fords, a moat (5.149.67–74); kings' tents apart, each like a *vimāna* (5.149.77); heaps of bowstrings, honey, ghee, resin-dust like mountains (5.149.79) | the river bend; the moat; one coloured edge for each king's tent [DESIGN] |
+| LOC_KAURAVA_CAMP | a second Hāstinapura | 5.153.34 – 5.196.19 | streets, lamps, traders, bards, women, people who came to watch (5.153.35; 5.196.12–19) | it copies the capital: a south gate like the Vardhamāna gate [DESIGN] |
+| LOC_KURU_PLAIN | the empty circle | 5.196.11 – 5.197.21 | a clear dawn; Kauravas in the western half; a circle of five yojanas left free (5.196.15) | the river bend, the lone thorn tree |
+| LOC_RAMA_DUEL_NEW | two generations earlier | 5.177.23 – 5.187.9 | the same plain, green, the Sarasvatī full, the thorn tree a sapling [DESIGN]; ascetics and Kurus stand and watch (5.183.11) | the river bend |
+| LOC_SHALVA_GATE_NEW | "I do not want you" | 5.172.1 – 5.173.1 | seen from inside: a bright gate, one small figure going out [DESIGN] | the gate |
+| LOC_AMBA_RIVER_NEW | her years; the crooked river; the fire | 5.187.18 – 5.188.18 | seasons pass and she does not move; a river full only in the rains (5.187.34–40); of the pyre only the wood she gathers and the faces of the seers [DESIGN] | the bank |
+| LOC_STHUNA_HOUSE_NEW | a house people avoid | 5.192.20 – 5.193.45 | lime and clay, high wall, smoke with a smell of parched rice (5.192.21); later garlands and flags (5.193.31–32) | the wall and gate |
+
 ## 4. Places waiting for their scenes
 
 These places have a design in the Location Bible. Their state row is written when their scene is written from the CE.
 
-- **Before the war:** `LOC_DVARAKA_CHAMBER`, `LOC_SHALYA_ROAD`, `LOC_HIRANVATI_CAMP`, `LOC_KAURAVA_CAMP`.
+- **Before the war:** nothing waits any more; the rows are in §3A.
 - **The war and after:** `LOC_KURU_ARROWBED`, `LOC_BANYAN_NIGHT`, `LOC_PANDAVA_CAMP_NIGHT`, `LOC_DVAIPAYANA_LAKE`, `LOC_SAMANTAPANCHAKA` (already seen empty in B11), `LOC_OGHAVATI`, `LOC_GANGA_VYASA`, `LOC_STRI_FIELD`, `LOC_GANGA_TIRTHA`, `LOC_FOREST_HERMITAGE`, `LOC_KRISHNA_FOREST`, `LOC_WEST_ROAD`, `LOC_SEA_SHORE`, `LOC_HIMALAYA_SNOW`, `LOC_SVARGA`, `LOC_NARAKA_ROAD`.

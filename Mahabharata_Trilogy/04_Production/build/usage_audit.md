@@ -2,14 +2,28 @@
 
 Har look / extra / creature / location ka asli istemaal (CAST + shot tables) vs bible ke PARTS aur USED IN.
 
+## 0. Looks that wait for a film not yet in production: 10
+
+* `BHS_W` (CH_BHISHMA) — Film 2A
+* `KRS_S` (CH_KRISHNA) — Film 2A
+* `KRS_I` (CH_KRISHNA) — Film 2A
+* `KRS_K` (CH_KRISHNA) — Film 2A
+* `KRN_U` (CH_KARNA) — Film 2A
+* `STB_B` (CH_SATYABHAMA) — Film 2A
+* `PDY_B` (CH_PRADYUMNA) — Film 2A
+* `VRE_A` (CH_VRISHNI_ELDER) — Film 2A
+* `RKM_A` (CH_RUKMIN) — Film 2A
+* `DPR_A` (CH_DRUPADA_PUROHITA) — Film 2A
+
 ## 1. Looks never on screen: 0
 
 
 ## 2. Looks whose PARTS / USED IN differ from the scripts: 0
 
 
-## Extras: 0 never used, 0 with wrong PARTS
+## Extras: 1 never used, 0 with wrong PARTS
 
+* unused `X_VASU_VIPRA` — PARTS P2
 
 ## Creatures: 0 never used, 0 with wrong PARTS
 

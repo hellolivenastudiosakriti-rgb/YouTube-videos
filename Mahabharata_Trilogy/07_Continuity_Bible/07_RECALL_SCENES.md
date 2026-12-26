@@ -120,7 +120,7 @@ CE verses in the last column are the later places that speak of the moment.
 | P1C07S31-05 | the farewell in the inner rooms: Kuntī and Draupadī | DRP_L, KUN_D | 4.18.29: used in B29, `P2C06S10-07` |
 | P2C01S20-06 | she covers her face with a soft hand | DRP_D | 4.20.1: used in B29, `P2C06S12-02` |
 | P2C06S11-07 | he covers his face with her hands | BHM_F, DRP_E | 5.80.31 (she says 3.13.59 again, to Kṛṣṇa, before the war) |
-| P2C06S16-06 | a fist in garlanded hair | BHM_F, KCK_A | 5.88.24 (Kuntī: "he who killed Kīcaka with his kinsmen") [check when P2C07 is written] |
+| P2C06S16-06 | a fist in garlanded hair | BHM_F, KCK_A | 5.88.24 (Kuntī: "he who killed Kīcaka with his kinsmen"): words only, §4A |
 | P2C06S19-04 | a great tree leaves the ground | BHM_W | 4.32.16–18 (B32, `P2C06S29-04`: another tree, and it stays standing; the shot itself is not cut in) |
 | P2C06S19-07 | a line of torches goes out from one end | BHM_W | 4.24.20 (told in B31, `P2C06S22-07`; the shot itself is not cut in) |
 | P2C06S21-04 | "Bṛhannaḍā too has a very great grief" | ARJ_G | 4.34.10–19: used in B33, `P2C06S33-06` |
@@ -255,7 +255,7 @@ One event, two tellings. **The first telling we film is the master.** The second
 | The pot in pieces | 3.255.48 (film B20–B21) | 3.263.22 (series S30.39); all of S30 | one piece is never found; dawn comes through the hole [DESIGN] |
 | A blade of grass | 3.265.17 (series S30.56–58) | 3.283 (film B21, the blade passes to Draupadī) [DESIGN] | nobody steps over it |
 | "Be a man" | 3.268.15 (series S30.78) | 5.157.6, 13, 15 (Film 2A, Ulūka) | the same three words, from an enemy |
-| The heap of bones, the milk-rice | 3.264.69 (series S30.53, Trijaṭā's dream) | 5.141.30 (Film 2A, Karṇa's dream) | white hill, white bowl, one man eating calmly |
+| The heap of bones, the milk-rice | 3.264.69 (series S30.53, Trijaṭā's dream) | 5.141.30 (Film 2A, Karṇa's dream) | a white hill of bones, a bowl of milk-rice (golden in Karṇa's dream), one man eating calmly |
 | The five elements | 3.274.30 (series S30.100) | 3.275.24 (S30.104) | they leave one body; they stay in the other |
 | Sītā's name in a kitchen | 3.258–3.275 (series S30) | 4.20.9–10 (film B29) | Draupadī has heard it all already, in one night |
 | "Let him live" | 3.281.51, 53 (film B21; series S31.45) | 3.297.66, 73–74 (film B24); 14.68.20 (Film 3B) | the same Hindi verb, "जीवित हो"; Yudhiṣṭhira's lips move here first |
@@ -290,6 +290,50 @@ One event, two tellings. **The first telling we film is the master.** The second
 | The piśācī's verse | 3.129.9 (series S23.37–38) | 8.30.42–43 (Film 3A: Karṇa to Śalya, with milk for curds and another end) | the sound of mortars, "ठक" |
 | The gate of Kurukṣetra, the five pools | 3.129.6, 11 (film B11.8; series S23.36, 39) | 9.54 (Film 3A: the mace duel at Samantapañcaka) | the same field, the same light, the same five pools |
 | A son told to kill his mother | 3.116.11–14 (series S21.16–17) | 12.258 (Film 3B, Cirakārin) | the same yard, the same chopping-block; this time he waits |
+
+## 4A. Film 2A, Parva 5: who remembers what, and which old shot is used
+
+Rule R1 or R3 of §1 for all of these. **Each voice gets one frame, never the same frame twice** in the embassy scenes, or the dice hall becomes a rerun.
+
+| SPOKEN IN | BY | OLD MOMENT | WHAT WE CUT IN | RULE |
+|---|---|---|---|---|
+| 5.29.33–37 | Kṛṣṇa to Sañjaya | Duḥśāsana drags her; the kings silent; Vidura alone speaks; the boat; Karṇa's "choose another husband"; the word-arrow in Arjuna's heart | the hall from outside its doors: feet of kings that do not move. He was not there (3.14.1): **no picture he could not have**, only voice over the present [R6] | R6 |
+| 5.31.13–16 | Yudhiṣṭhira | "they saw me looking on when Kṛṣṇā alone came into the hall" | his own point of view: her feet, the floor (`P1C07S10`, `S14`) | R1. The only time the film looks through his eyes at that hour |
+| 5.58.21 | Kṛṣṇa, told by Sañjaya | "Govinda" | nothing: his face, a lamp near the floor. Sound of the hall far away [DESIGN] | R6: he heard it from far; the CE does not say how |
+| 5.80.24–26 | Draupadī | seized by the hair while the husbands look on; the cry in her mind | her face now; the old wind-less moment before the cloth (`P1C07S15-01`), one second, no cloth pulled | R1. **Nobody explains the garment** |
+| 5.88.24 | Kuntī | Bhīma, who killed Kīcaka with his kinsmen | none: she was not there; she says it proudly | R6 |
+| 5.88.85 | Kuntī | Draupadī dragged into the hall in one cloth | sound only | R6 |
+| 5.49.18–20 | Sañjaya to Dhṛtarāṣṭra | the lac house, Hiḍimba, Jayadratha: "Bhīma was the island there" | black, with sound: fire, water, a wheel | R6: the blind king sees nothing |
+| 5.23.25; 5.48.39–40; 5.53.9; 5.136.8; 5.155.25 | Yudhiṣṭhira, Bhīṣma, Sañjaya, the elders, Arjuna | the cattle march | the hand on the wrist (`P2C04S29-02`) at 5.48.39 only; the others are words | R1 |
+| 5.92.52 | the narrator | dark blue like the flax flower, in yellow | the same blue as `P2C04S20-04` | colour match, no cut |
+| 5.128.4–8 | Duryodhana | "bind him!" | the same hand and voice as `P2C06S77-02` | match, no cut |
+| 5.128.17–52 (47) | Vidura | Śiśupāla, Jarāsaṃdha, the killed kings | one flash, the discus back on the finger (`P1C06S43`) | R1 |
+| 5.138.8; 5.139.3–8; 5.142.19–25; 5.143.2–5 | Kṛṣṇa, Karṇa, Kuntī | the basket, Rādhā's milk, the arena | Kṛṣṇa: words only. Karṇa: Rādhā's arms (`P1C02S38`). Kuntī: the basket goes (`P1C02S37`). One each | R1 |
+| 5.140.7–15 | Kṛṣṇa to Karṇa | "there will be no kṛta, no tretā, no dvāpara" | the throws of the old game as sound: "खट्" once each | the dice of 2.53–2.67 |
+| 5.141.30 | Karṇa's dream | Yudhiṣṭhira, glad, on a heap of bones, eating ghee and milk-rice from a GOLDEN bowl | the picture of series S30.53 (Trijaṭā's dream of Lakṣmaṇa), same height and light [DESIGN] | match |
+| 5.144.1–2 | the Sun | a father's voice | the light of `P2C05S12-05` on his shoulder | light match, no figure |
+| 5.142.26–30 | Karṇa at the river | the noon of the armour | `P2C05S18-01`: the same river, the same prayer, the gold is gone | same frame, new shot |
+| 5.157.6, 13, 15; 5.158.31 | Duryodhana; Ulūka | "be a man"; the braid in Virāṭa's city; "barren sesame" | none: insults get no pictures. Arjuna's wrist with the bow-scar | — |
+| 5.158.28–30 | Ulūka | "blameless Kṛṣṇā set you free" (sense) | her face in the present, if she could hear it: she is at Upaplavya (5.149.55) and does not | R6 |
+| 5.162.31–32 | Bhīṣma, on Jayadratha | the shaved head, Śiva's boon | the five tufts under a helmet's edge (`P2C04S58`) | R1 |
+| 5.170–5.171 | Bhīṣma, "I" | Kāśī; Ambā's word | the locked frames of A05 (`P1C02S06`–`S11`), his voice over them | R1; the knot 1.96.48 / 5.171.6 |
+
+**Pictures of Film 2A that later films need (they will be locked when they are shot):**
+
+| MOMENT | CARD | COMES BACK IN |
+|---|---|---|
+| the head and the feet of the bed | UD-01-08 | the war: where Kṛṣṇa sits on the chariot |
+| Karṇa's bow on the floor of the court | UD-07-14 | 7.1–7.5: he takes it up |
+| the garlanded case with the snake-mouthed arrow | UD-07-14 | Parva 8 |
+| Draupadī's hair in her left hand | UD-08-07 | 8.61; 10.16; Parva 11 |
+| the laugh of lightning | UD-09-26 | 6.33 (the greater form, seen by Arjuna alone): **this one must stay smaller** |
+| two men on one chariot, one empty chariot behind | UD-11-01 to UD-11-06 | 8.29 onward; 8.66; 11.27 |
+| the sacrifice of weapons | UD-11-03 | each spoon, each cup is a death: a checklist for Parvas 6–11 |
+| the dream | UD-11-05 | 9; 11; 18 |
+| the shade of the upper cloth | UD-11-08 | 11.27 |
+| eight hold him above the ground | UD-13-12 | 6.114: arrows hold him above the ground |
+| a pupil on foot before his teacher's chariot | UD-13-11 | 6.41 |
+| an open hand leaves the string | UD-14-02 | the war |
 
 ## 5. Before you shoot a return to an old place: the list
 

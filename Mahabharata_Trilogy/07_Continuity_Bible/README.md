@@ -49,4 +49,6 @@ Yeh **nahi** pakadta: rang, chehra, baithne ki jagah, roshni. Woh aankh se dekhn
 
 ## Abhi kahan tak
 
+**Parva 5 (Udyoga, Film 2A)** ki halat, cheezein, kasam aur yaadein pehle se likhi hui hain: `02` (5.x wali rows), `03` §4A, `04` §3A aur §2.2, `05` §3A, `06` §1A, `07` §4A. Shots abhi nahi likhe gaye.
+
 Screenplay A01–A36 aur B01–B42 poore (Film 1A aur 1B poori). Production Part 1 (P1C01–P1C07) aur Part 2 ke P2C01 – P2C06S99 tak jaancha jaata hai. Uske aage ka production abhi purana design hai; jaise jaise Film 2A likhi jayegi, checker ki seema (`P2C06S99`) aage badhani hogi.

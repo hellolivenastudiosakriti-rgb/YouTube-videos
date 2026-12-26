@@ -1070,7 +1070,12 @@ def cmd_audit(fix=False):
     w('# ZERO-DRIFT AUDIT — AUTO-GENERATED (`tools/mbx.py audit`)\n')
     w('Har look / extra / creature / location ka asli istemaal (CAST + shot tables) vs bible ke PARTS aur USED IN.\n')
     # looks
-    unused = [l for l in looks if not use.get(l)]
+    waiting = [l for l in looks if not use.get(l) and looks[l]['used'].startswith('Film ')]
+    unused = [l for l in looks if not use.get(l) and l not in waiting]
+    w(f'## 0. Looks that wait for a film not yet in production: {len(waiting)}\n')
+    for l in waiting:
+        w(f"* `{l}` ({looks[l]['char']}) — {looks[l]['used']}")
+    w('')
     w(f'## 1. Looks never on screen: {len(unused)}\n')
     for l in unused:
         vo = sorted(voice.get(l, ()))
@@ -1122,7 +1127,7 @@ def cmd_audit(fix=False):
     os.makedirs(BUILD, exist_ok=True)
     with open(os.path.join(BUILD, 'usage_audit.md'), 'w', encoding='utf-8') as f:
         f.write('\n'.join(rep) + '\n')
-    print(f'audit: {len(unused)} looks never on screen, {len(drift)} look rows drifted, '
+    print(f'audit: {len(waiting)} looks wait for a later film, {len(unused)} looks never on screen, {len(drift)} look rows drifted, '
           f'{sum(1 for v in edits.values() if v[1] is None)} extra/creature/location PARTS drifted, '
           f'{len(trl_problems)} trailer-only sheets -> build/usage_audit.md')
     if fix and edits:

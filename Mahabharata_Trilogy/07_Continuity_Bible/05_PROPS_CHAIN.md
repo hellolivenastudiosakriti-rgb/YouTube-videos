@@ -137,6 +137,28 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | Kṛṣṇa's gifts | 4.67.25, 36–37, `P2C06S97-01`, `P2C06S98-04` | Kṛṣṇa, then Yudhiṣṭhira, then the brāhmaṇas | jewels and cloths; the same evening they are given away, all of them |
 | the bronze mirror | [DESIGN], `P2C05S49-11`; `P2C06S97-03` | the queen's room; a pillar at the wedding | first the queen's eyes on the maid's face; now two faces in gold, and the queen lowers her eyes |
 
+## 3A. Things of Film 2A, Parva 5 (Udyoga)
+
+| PROP | FROM – TO | WHO HOLDS IT | LOCKED LOOK |
+|---|---|---|---|
+| **Draupadī's hair**, once more | 5.80.33–36 | her own LEFT hand | softly gathered, curling at the ends, deep blue-black, scented, bright like a great snake. **Not wild, not unbound since the hall, no word of blood** (NOT CE). The same hair as in 2.60.22 and 4.8 |
+| the golden footstool | 5.58.8 | Arjuna pushes it to Sañjaya, who touches it and sits on the ground | low, gold; the only gift anyone gives an envoy in this parva |
+| **the needle** | words in 5.57.18 and 5.125.26 | Duryodhana | a real needle in one close-up, in a hand that does not shake [DESIGN]. Only once: which of the two is the Captain's choice; the same Hindi in both |
+| the drop of lamp-black | 5.25.6 | a white cloth | one black drop on Sañjaya's sleeve [DESIGN] |
+| the five villages | 5.31.19–20 | Yudhiṣṭhira's five fingers [DESIGN] | Kuśasthala, Vṛkasthala, Āsandī, Vāraṇāvata "and some fifth one". He counts them once; at 5.80.7 Draupadī says the same list to Kṛṣṇa |
+| Kṛṣṇa's weapons | aboard his chariot, 5.81.12 | nobody | seen when they are loaded, then under a cloth until 5.129 |
+| **the Kaustubha** | on his chest 5.92.13 – 5.141 | Kṛṣṇa | deep red-gold on a thin chain; it takes light and gives none [DESIGN] |
+| the gifts of the Kurus | 5.84.6–12 | Dhṛtarāṣṭra's order; never given | sixteen golden cars with black Bāhli horses, eight elephants, woollens, skins, a jewel that shines day and night, a car with she-mules |
+| **the *sarvatobhadra* seat** | 5.92.37 – 5.129; then empty | Kṛṣṇa | square, gold-plated, four lion paws, no back [DESIGN] |
+| the one seat for two | 5.92.48 | Karṇa and Duryodhana | a wide seat for one: their shoulders touch |
+| the ropes | words in 5.86.12–14; 5.128.4–8 | nobody ever ties one | men's hands that reach, and stop [DESIGN] |
+| **Karṇa's weapons, laid down** | 5.61.13 → 5.153.25 → until Bhīṣma falls | the floor of the court, then a cloth in his house [DESIGN] | see `02` §7 |
+| the shade of an upper cloth | 5.142.29 | Karṇa wears it, Kuntī stands in it | wide, white, wet at the hem: the only shelter he ever gives her |
+| the consecration jars | words in 5.138.14–16; in fact 5.153.26 | for Karṇa in Kṛṣṇa's offer; for Bhīṣma in truth | gold, silver, clay; the SAME jars in both pictures [DESIGN] |
+| the dream's turbans | 5.141 | Karṇa's dream | white on the Pāṇḍava side, red on the other. On the last morning the Kauravas really wear white (5.196.2) |
+| Śakuni's pouch | — | Śakuni | the pouch of ivory-coloured cloth is on his belt in the hall and stays tied: no die is thrown in this parva [DESIGN] |
+| Ulūka's empty hands | 5.157–5.160 | Ulūka | no letter: he carries the words in his mouth. A letter is NOT CE |
+
 ## 4. Never on screen in any part (not in the CE)
 
 Dice of bone · a jar called *akṣaya-pātra* · a fish or a reflection at the svayaṃvara · a ring in the well · a boatman after the lac house · a prayer or a hand from the sky at the garment · Draupadī laughing alone at Duryodhana ("the blind man's son") · a peacock feather or a flute on Kṛṣṇa.
