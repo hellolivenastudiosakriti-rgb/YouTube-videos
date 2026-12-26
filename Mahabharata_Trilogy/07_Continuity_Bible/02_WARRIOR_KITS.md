@@ -8,7 +8,8 @@ What this file is for: every warrior has a set of things that belongs to that on
 - **LOCKED LOOK** = the CE's words first; what the CE does not say is marked [DESIGN]. Both are locked now.
 - Full design sheets for each object: `05_Design_Registers_P01-04/02_PROPS_WEAPONS_CHARIOTS.md` (the `PR_`, `CHR_`, `BNR_` codes). Divine weapons that are released by mantra are in `03_ASTRAS.md`.
 - **Parva 5 is read** (every verse; see §5A–§5B rows marked 5.x below and `../05_Design_Registers_P05-18/02_PROPS_WEAPONS_CHARIOTS.md`).
-- **WAR SLOT** rows come from Parvas 6–10. The verses below are already checked in the CE, but those books are not yet read from end to end. When Part 2 (second half) and Part 3 are written, each slot is read again with its whole chapter. Nothing is filled from outside the CE.
+- **Parva 6 is read** (every verse; the rows marked 6.x are filled; the whole kit list is in the same register, Part II §7–§10).
+- **WAR SLOT** rows come from Parvas 7–10. The verses below are already checked in the CE, but those books are not yet read from end to end. When Part 2 (second half) and Part 3 are written, each slot is read again with its whole chapter. Nothing is filled from outside the CE.
 - **Weapon in the shot, not in the look.** A look has a weapon only if it is on the armed list (`01_CHARACTER_TIMELINES.md` §9). In all other shots, name the weapon in the shot.
 
 ---
@@ -40,7 +41,7 @@ His kit grows in five steps. Never show a later step early.
 - **The banner** (5.55.7–11): made by divine craft, it fills a yojana across and upward and does not catch in trees; many colours like Indra's bow; like the smoke of a fire going up with its own colours; it has no weight. **LOCKED: it moves like coloured smoke that keeps its shape.** The ape on it is terrible, a king of monkeys (5.47.46; 5.140.3).
 - **The horses** (5.55.12): white, swift as wind, given by Citraratha; the hundred is always full again, however many are killed. The same silver-white team as in 1A.
 - **The weapons stir by themselves** (5.47.96–97): untouched, Gāṇḍīva yawns, its string trembles, arrows come out of the quiver again and again, the sword slides from its sheath like a snake from its old skin, fierce voices speak in the banner. Only here; no hand in the frame.
-- **The armour for the war** (5.166.32): divine mail that cannot be cut (Indra's, 3.165), two endless quivers. Look ARJ_W.
+- **The armour for the war** (5.166.32): divine mail that cannot be cut (Indra's, 3.165), two endless quivers. Look ARJ_H.
 
 ## 2. Bhīma
 
@@ -53,11 +54,15 @@ His kit grows in five steps. Never show a later step early.
 | 4.38.28 | — | arrows | seven hundred, broad, long, all iron, half-moon heads | war |
 | 4.38.55 | — | a great sword | tiger-skin sheath | war |
 | 3.146.15 | — | a bow with a gold back | with arrows like snakes; used in the forest (B13–B15; 3.157.28; B17: bow in hand and a sword tied on, no mace, 3.175.5; the bow falls at the cave) | 4.5 |
-| 3.146.55 (B13); 3.157.40 (B15); 6.23.15 (WAR SLOT) | — | the conch **Pauṇḍra** | huge, tawny, rough mouth [DESIGN]. On Gandhamādana the CE both times only says "a conch" and gives no name: we show this one [DESIGN], and nobody names it | war |
+| 3.146.55 (B13); 3.157.40 (B15); 6.23.15 | — | the conch **Pauṇḍra** | huge, tawny, rough mouth [DESIGN]. On Gandhamādana the CE both times only says "a conch" and gives no name: we show this one [DESIGN], and nobody names it | war |
 
 **Never in his hand:** the mace in Virāṭa's kitchen; there he has a ladle, a spatula and a bare black sword (4.7.1–2). In the dice hall he only LOOKS at an iron bar (2.64.12); the mace is in his hand again on the way out (2.66.13). In the wrestling with Jarāsaṃdha both are bare-handed (2.21.10). He fights Sudharman bare-handed too (2.26.5).
 
-**Banner:** a lion [DESIGN until the war books are read; do not show it in Parts 1–2]. **Charioteer:** Viśoka (2.30.30). **Horses in the war:** dark like antelopes (7.22.2).
+**Banner:** a **lion of gold** (CE: *jāmbūnadamayaḥ ketuḥ kesarī*, 6.45.33; 6.91.70). First seen on the first morning of the war, never before. It is cut down on day 1 (6.45.32–33) and on day 8 (6.91.70); each time there is a new one the next dawn [DESIGN].
+
+**Charioteer:** Viśoka (2.30.30; 6.60.8; 6.73.18–22), look VSK_A. In 6.50.64 the CE calls the driver who brings him a car "Aśoka": a knot, we use one man.
+
+**Day 2, on foot:** a sword and a matchless shield of bull's hide with golden stars and half-moons (6.50.24–25). They hang inside his car from the first day.
 
 **Horses in the war:** the colour of *ṛśya* antelopes, dark brown, equal to the wind in speed (5.55.13; 7.22.2).
 
@@ -70,7 +75,7 @@ His kit grows in five steps. Never show a later step early.
 | 4.38.29 | his arrows | sharp, yellow, long, gold-feathered |
 | 4.38.31, 56 | his sword | fine blade, many-coloured sheath, gold hilt |
 | 3.254.6 | **his banner** | two sweet-sounding drums at the top, **Nanda and Upananda**: small bronze-bound mṛdaṅgas that beat by themselves in the wind [how: DESIGN] |
-| 6.23.16 (WAR SLOT) | the conch **Anantavijaya** | white with a gold lip [DESIGN] |
+| 6.23.16 | the conch **Anantavijaya** | white with a gold lip [DESIGN] |
 
 **Charioteer:** Indrasena (2.30.30; 3.255.15). **Horses in the war:** big, ivory-white (5.55.13), covered in the best gold, swift as wind (7.22.5): one team. **A mace in his hand:** no. A spear in the arena is a star passage; not used.
 
@@ -81,12 +86,12 @@ His kit grows in five steps. Never show a later step early.
 | Nakula | 1.123.40 | best at the sword | sword in a five-clawed animal's hide (4.38.33, 57) |
 | Nakula | 4.38.23 | bow | three golden suns |
 | Nakula | 4.38.26–27 | arrows, quiver | turmeric-yellow, gold-feathered; a black quiver with five tiger marks |
-| Nakula | 6.23.16 (WAR SLOT) | conch **Sughoṣa** | slim, pale gold [DESIGN] |
+| Nakula | 6.23.16 | conch **Sughoṣa** | slim, pale gold [DESIGN] |
 | Nakula | 5.55.15; 7.22.3 (WAR SLOT) | horses | handsome Kāmboja horses with parrot-feather trappings; a gift of great Indra. One team: bright bays, green trappings |
 | Sahadeva | 1.123.40 | the sword | spotless blade, cow-leather sheath (4.38.32, 58) |
 | Sahadeva | 4.38.24 | bow | golden moths, gems |
 | Sahadeva | 4.38.52 | arrows | sun-shaped heads, all iron |
-| Sahadeva | 6.23.16 (WAR SLOT) | conch **Maṇipuṣpaka** | small, jewelled [DESIGN] |
+| Sahadeva | 6.23.16 | conch **Maṇipuṣpaka** | small, jewelled [DESIGN] |
 | Sahadeva | 5.55.14; 7.22.4 (WAR SLOT) | horses | black as clouds, their backs speckled like a partridge; a gift of Arjuna. One team |
 
 When the brothers leave the hall, Nakula takes a sword and a shield with eight moons (2.66.14, as Duryodhana has heard it). In the forest Nakula jumps from his chariot with the sword; Sahadeva shoots from his (3.255.10–11).
@@ -137,7 +142,8 @@ No weapon, ever. What belongs to her is her hair (`01` §2) and three things she
 | 4.50.17–20 | **Virāṭa's plain** | GOLDEN armour like moon and sun, GOLDEN helmet, white umbrella, blue flag with five stars, a banner bright with stars and sun, on it a golden palm (4.56.1). The umbrella is cut down (4.59.8, `P2C06S70-05`); from then on he has none. Two gold-worked bows are cut (4.59.24, 41) |
 | 5.179.10–14 (told by himself) | **the duel with Rāma** | everything white: clothes, turban, mail, bow, umbrella, fans, horses; a silver chariot with a tiger skin. Look BHS_W; memory grade |
 | 5.153.26 – | consecrated commander | gold, cows and all the drums at the rite (5.153.27, 32); look BHS_D from here |
-| 6.16.40–41; 6.17.18 (WAR SLOT) | **the war** | white turban, white armour, white horses, a SILVER chariot, a golden palm-tree banner with five stars |
+| 6.16.40–41; 6.17.18; 6.44.48; 6.45.25; 6.56.21 | **the war** | white turban, white armour, white horses, a SILVER chariot, white umbrella and white bow (6.20.9); the palm banner "five palms high", silver edged with gold, five gold stars |
+| 6.114.24–29, 62–65 | **the last day** | bow after bow is cut; a spear cut in five; a second spear cut in three; a gold-decked shield and a sword; the shield breaks before he can step down |
 
 Two different armours: golden in the Virāṭa battle, white in the war. Do not mix them. White already in his own memory of the duel (5.179): the audience knows the silver car when it rolls out on the first morning.
 
@@ -145,7 +151,7 @@ Two different armours: golden in the Virāṭa battle, white in the war. Do not 
 
 | WHO | VIRĀṬA BATTLE (4.50; 4.53) | THE WAR (WAR SLOT) | LOCKED |
 |---|---|---|---|
-| Droṇa | golden water-pot banner (4.50.6); golden altar on a golden staff, with flags (4.53.1); **red horses with copper faces, like coral** (4.53.2) | golden altar with water-pot and bow (6.17.24) | one banner that shows all three: a gold altar, a water-pot on it, a bow behind |
+| Droṇa | golden water-pot banner (4.50.6); golden altar on a golden staff, with flags (4.53.1); **red horses with copper faces, like coral** (4.53.2) | golden altar with water-pot and bow (6.17.24); golden car, red horses (6.20.11) | one banner that shows all three: a gold altar, a water-pot on it, a bow behind |
 | Kṛpa | blue flag, chariot covered with tiger skin (4.50.4) | a bull (7.80.14–15) | two banners, one per battle |
 | Aśvatthāman | a bow on the banner (4.50.9) | a lion's tail, like the young sun (6.17.21; 7.80.10–11) | the jewel in his forehead from birth to 10.16.32 |
 
@@ -158,21 +164,26 @@ Two different armours: golden in the Virāṭa battle, white in the war. Do not 
 | Duryodhana | 1.123.40; 1.124.30 | training mace | wood and iron, the twin of Bhīma's |
 | Maṇimat (B15 only) | 3.157.52–66 | a mace like lightning, an iron spear with a gold shaft, a burning trident | each is thrown once and lost: the mace misses, the spear goes through Bhīma's right arm, the trident breaks on his mace |
 | Duryodhana | 4.50.11 | golden armour in the Virāṭa battle | look DUR_V, first seen in `P2C06S32-02`; gold scales; the elephant banner; the jewelled crown is shot off (4.61.27, `P2C06S78-03`) |
-| Duryodhana | 4.50.12; 6.17.25; 7.80.26 | **the elephant banner** | a jewelled elephant, gold-covered, with a hundred small bells. *Nāga* here is the elephant, not the serpent: read with 7.80.25, where Śala's silver elephant banner is like Indra's white elephant. [our reading; locked] |
+| Duryodhana | 6.20.7–8 | on the first morning he rides a lotus-coloured elephant with a gold girth, under a moon-white umbrella | later days a car |
+| Duryodhana | 4.50.12; 6.17.25; 6.75.13–14 (cut down on day 6); 7.80.26 | **the elephant banner** | a jewelled elephant, gold-covered, with a hundred small bells. *Nāga* here is the elephant, not the serpent: read with 7.80.25, where Śala's silver elephant banner is like Indra's white elephant. [our reading; locked] |
 | Duḥśāsana | — | sword, bow | plain, rich hilt [DESIGN]. The hand that pulled the hair (2.60.22) is a prop: show it |
 | Śakuni | 2.44–2.67 | **the dice** | see `05_PROPS_CHAIN.md`. No sword on screen in Part 1 |
-| Jayadratha (WAR SLOT) | 6.17.29; 7.80.20 | silver boar banner | from Part 2 he has only five tufts of hair (3.256.9) until it grows |
-| Śalya (WAR SLOT) | 7.80.18 | a golden furrow at the top of the banner, like a flame | |
+| Jayadratha | 6.17.29; 7.80.20 | silver boar banner | from Part 2 he has only five tufts of hair (3.256.9) until it grows |
+| Śalya | 6.45.36–42; 7.80.18 | a golden furrow at the top of the banner, like a flame; day 1: an all-iron spear like a snake, then a sword | the spear that ends Uttara |
 | Vṛṣasena (WAR SLOT) | 7.80.16 | a golden jewelled peacock | |
-| Bhūriśravas (WAR SLOT) | 7.80.22–23 | a golden sacrificial post | |
+| Bhūriśravas | 6.70.9, 12; 7.80.22–23 | a golden sacrificial post (*yūpa*); a great bow the colours of the rainbow | |
+| the ten commanders | 6.16.33–38 | black deerskins bound over the mail, garlands of muñja grass, a banner each | only on the first morning |
+| Bṛhadbala of Kosala | 6.111.31 | a lion banner: small and silver [DESIGN], never beside Bhīma's | |
+| the king of Kaliṅga | 6.17.32–34 | a tree on the banner, white umbrella, elephants with engines | falls on day 2 (6.50.68) |
+| Alambusa | 6.86.45–70; 6.97 | no banner told; his magic: horsemen, limbs that grow again, the bird Suparṇa, darkness | |
 | Śala (WAR SLOT) | 7.80.24 | a great silver elephant with golden peacocks | |
 
-## 11. The Pāñcālas, the Matsyas, the sons (WAR SLOTS)
+## 11. The Pāñcālas, the Matsyas, the sons
 
 | WHO | KIT |
 |---|---|
-| Dhṛṣṭadyumna | out of the fire with diadem, armour, sword, arrows, bow, on a chariot, roaring (1.155.37–40). War horses the colour of doves (7.22.33) |
-| Śikhaṇḍin | copper-red horses like unbaked clay pots (7.22.13) |
+| Dhṛṣṭadyumna | out of the fire with diadem, armour, sword, arrows, bow, on a chariot, roaring (1.155.37–40). War horses the colour of doves, a car covered in gold, a **kovidāra tree** on the banner (6.50.89; 7.22.33); day 1: mace, then a shield of a hundred moons and a sword (6.49.28–31) |
+| Śikhaṇḍin | copper-red horses like unbaked clay pots (7.22.13). His banner is called "inauspicious" by Bhīṣma and Droṇa (6.103.74, 78; 6.108.19); **the CE does not say what is on it.** Ours is a plain dark cloth without a figure [DESIGN], and nobody explains it |
 | Drupada | golden umbrella; bay horses with forehead marks (7.22.6–7) |
 | Virāṭa | armour of a hundred suns, a hundred whorls, dots and eyes (4.30.12), first worn on screen in B32, `P2C06S26-07`; a standard like sun and moon on a car plated with gold (4.30.17); horses the colour of pāṭala flowers (7.22.9) |
 | Śatānīka, Madirāśva, Sūryadatta, Śaṅkha (Matsyas) | their armours, 4.30.10–14: see `05_PROPS_CHAIN.md`, `PR_ARMOUR_MATSYA` |
@@ -184,7 +195,11 @@ Two different armours: golden in the Virāṭa battle, white in the war. Do not 
 | Śatānīka | horses like śāla flowers (7.22.23) |
 | Śrutakarman | horses like a peacock's neck, golden traces (7.22.24) |
 | Śrutakīrti | horses like blue-jay feathers (7.22.25) |
-| Abhimanyu | tawny horses (7.22.26) |
+| Abhimanyu | tawny horses (6.45.7; 7.22.26); a **golden karṇikāra tree** on the banner (6.45.8; 6.111.31) |
+| Irāvat | many-coloured horses of the best breeds with gold crests (6.86.3–16); sword and small shield on foot (6.86.36–43), an axe (6.86.61); crown and earrings (6.86.70) |
+| Uttara, in the war | an elephant, a goad, a lance (6.45.35–39) |
+| Cekitāna | a mace and a sword (6.80.23, 27) |
+| Nīla of Anūpa | a great bow, a banner (6.90.28, 32) |
 | Sātyaki | silver horses (7.22.2); he holds Yudhiṣṭhira's umbrella at the consecration (2.49.13) |
 | Dhṛṣṭaketu | spotted Kāmboja horses (7.22.15–16) |
 
@@ -200,7 +215,7 @@ Two different armours: golden in the Virāṭa battle, white in the war. Do not 
 | Balarāma | no weapon: he comes to the camp, sits, and goes to the tīrthas (5.154.15–34) | 5.154; then 9 |
 | Jarāsaṃdha | no weapon in our film: he chooses the fight with bare arms (2.21) | dies 2.22 |
 | Śiśupāla | crown and jewels; no sword drawn; he only shouts | dies 2.42.21–24 |
-| Bhagadatta | an elephant (WAR SLOT 6.17.36); in Part 1 he fights Arjuna for eight days and laughs (2.23.18–20) | 2.23; war |
+| Bhagadatta | the elephant Supratīka, streaming at seven places (6.17.36; 6.91.32–33), a spear with a gold shaft that Ghaṭotkaca breaks over his knee (6.91.59–62); in Part 1 he fights Arjuna for eight days and laughs (2.23.18–20) | 2.23; war |
 | Citrasena / Aṅgāraparṇa | bows; Aṅgāraparṇa's many-coloured chariot is burned (1.158) | |
 | Ghaṭotkaca | born grown, a great bow [DESIGN], no crown | 1.143; 3.144–3.154; dies 7.154 |
 | Baladeva | the plough; dark-blue garments | |
@@ -237,6 +252,8 @@ The checker reads every production shot. If one of these things is named beside 
 | Pāñcajanya | CH_KRISHNA | `Pāñcajanya` | 3.13 – 16 |
 | a peacock feather | CH_KRISHNA | `peacock` | 99 |
 | a flute | CH_KRISHNA | `flute¦bansuri` | 99 |
+| Bhīma's lion banner | CH_BHIMA | `lion banner¦banner of a lion` | 5.150 – 11 |
+| Karṇa armed while Bhīṣma stands | CH_KARNA | `(bow¦sword¦arrow) in (his¦Karṇa's) hand` | 1.104 – 5.61.12 ; 7 – 8 |
 | a snake badge on Duryodhana | CH_DURYODHANA | `serpent (banner¦armlet)¦snake (banner¦armlet)` | 99 |
 | dice | CH_SHAKUNI | `\bdice\b¦\bdie\b` | 2.43 – 5 |
 | Ekalavya's right thumb | CH_EKALAVYA | `both thumbs¦right thumb on the string` | 1.123.10 – 1.123.36 |

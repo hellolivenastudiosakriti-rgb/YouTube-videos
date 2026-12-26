@@ -159,6 +159,33 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | Śakuni's pouch | — | Śakuni | the pouch of ivory-coloured cloth is on his belt in the hall and stays tied: no die is thrown in this parva [DESIGN] |
 | Ulūka's empty hands | 5.157–5.160 | Ulūka | no letter: he carries the words in his mouth. A letter is NOT CE |
 
+## 3B. Things of Film 2A, Parva 6 (Bhīṣma)
+
+| PROP | FROM – TO | WHO HOLDS IT | LOCKED LOOK |
+|---|---|---|---|
+| **the mail of Yudhiṣṭhira** | off 6.41.7, on again 6.41.96; off 6.103.53; off 6.115.27 | himself; then a servant [DESIGN] | bright, shining like gold (6.41.96). The same buckle, the same small sound, three times |
+| the ten deerskins and the muñja grass | 6.16.37 | the ten commanders | black skins over mail; a scrap of the grass stays on the mail until each of them falls [DESIGN] |
+| **the palm banner** | up 6.16.41; down 6.45.24–25; up the next dawn [DESIGN]; down for good 6.114.23 | Bhīṣma's silver car | silver edged with gold, five gold stars |
+| Bhīma's lion | up 6.19; down 6.45.32–33; up; down 6.91.70; up | Bhīma's car | gold |
+| Uttara's goad | 6.45.39 | falls from his hand | an elephant hook with a small red cloth, tied on by Uttarā [DESIGN]. Abhimanyu finds it in the evening [DESIGN] |
+| **the wheel** | 6.55.86 – 6.55.101 | Kṛṣṇa lifts it and takes it back to the car | the discus of 1A, never let go |
+| **the whip** | in his hand every day; at 6.102.54 the only thing in it | Kṛṣṇa | an ordinary horse whip, worn wood and leather [DESIGN] |
+| the reins | dropped twice (6.55.86; 6.102.53) | nobody: the horses stand still by themselves [DESIGN] | white leather |
+| the herb | 6.77.10 | Bhīṣma's hand to Duryodhana's | a small dark bundle in a leaf; no glow |
+| **the golden lamps** | 6.93.30 | carried round the king | scented oil; forty hero lamps |
+| the golden seat | 6.93.34 | carried into the plain tent [DESIGN] | gold, precious cover; not the seat of 5.92.37 |
+| Irāvat's crown | 6.86.70 | lies on the field | a slim gold crown; seen again in 6.92.73–75 among the jewels [DESIGN] |
+| Ghaṭotkaca's catch | 6.91.59–62 | Bhagadatta's gold-shafted spear, broken over the knee | two pieces; one stays stuck in the ground |
+| Bhīṣma's bows | five on the car at the dawn of day 10 [DESIGN; the CE: "each one he took", 6.114.25] | cut one after another by Arjuna | the audience can count |
+| the last shield | 6.114.64–65 | Bhīṣma | decked with gold; it breaks before he steps down |
+| **three arrows** | 6.115.42 | Arjuna → under his head | plain, from the same quiver as the others |
+| the silk pillows | 6.115.33–34 | the kings bring them; not used | a heap at the edge of the frame until the end |
+| the physicians' trays | 6.115.51–55 | sent away with honour | covered with cloth; never opened |
+| **the water** | 6.116.22–24 | out of the earth on his right | clear, cool, sweet-scented. It still runs in Film 3B [DESIGN] |
+| a garland on the thorn tree | the last morning [DESIGN] | a child | |
+
 ## 4. Never on screen in any part (not in the CE)
+
+Five golden arrows set apart for the five · Draupadī veiled at Bhīṣma's feet · a chariot wheel torn from the mud as Kṛṣṇa's weapon on the third day · a flower or a sign on Śikhaṇḍin's banner · Śikhaṇḍin standing on Arjuna's car · a warrior Śveta's duel on day one · Irāvat's wedding night. (All about Parva 6; checked verse by verse, see the front of the scene spine.)
 
 Dice of bone · a jar called *akṣaya-pātra* · a fish or a reflection at the svayaṃvara · a ring in the well · a boatman after the lac house · a prayer or a hand from the sky at the garment · Draupadī laughing alone at Duryodhana ("the blind man's son") · a peacock feather or a flute on Kṛṣṇa.

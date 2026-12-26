@@ -158,6 +158,9 @@ What this file is for: one clock for the whole trilogy. Every age in the Cast & 
 | CH_VRISHNI_ELDER | -38 | [DESIGN] | "The grandfather of Rāma and Janārdana" (5.1.3); no name in the CE |
 | CH_RUKMIN | 4 | [DESIGN] | Rukmiṇī's brother (5.155.11); a little younger than Kṛṣṇa |
 | CH_DRUPADA_PUROHITA | -20 | [DESIGN] | "Eminent in age" (5.6.3) |
+| CH_VISHOKA | 5 | [DESIGN] | Bhīma's charioteer since Indraprastha (2.30.30) |
+| CH_CEKITANA | 10 | [DESIGN] | |
+| CH_NILA_ANUPA | -5 | [DESIGN] | "Bhīma's dear friend" (6.90.27) |
 | CH_VAJRA | 71 | [DESIGN] | |
 
 ---

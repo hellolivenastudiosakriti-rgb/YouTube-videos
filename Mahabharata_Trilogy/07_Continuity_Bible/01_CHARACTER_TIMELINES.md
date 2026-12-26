@@ -42,6 +42,7 @@ Where the CE is silent, the detail is [DESIGN]. It is still locked.
 | YUD_K | 4.30.22 – 4.32.50 | 54 | ~54 | a brāhmaṇa's hair-knot | white cotton, and a borrowed coat of scales over it (4.30.24) | crown, gold | "their form hidden" (4.30.25). Bow and one plain quiver in the SHOTS only |
 | YUD_G | 4.65.1 – 5 ; 12 – 15 | 54 to 72 | 54–72 | grey-flecked beard, greying more each year | gold diadem, white silk | | He takes the king's seat (4.65); later he rules |
 | YUD_H | 5.149.47 – 11 | 55 | ~55 | grey-flecked beard | bronze-scaled armour, spear, gold diadem | | The war Mail from the march on (5.149.47, 50). When they sit in council in the camp (5.151 – 5.195) they are in the clothes of before: YUD_G |
+| YUD_NM | 6.41.7 – 6.41.95 ; 6.46.1 – 6.46.38 ; 6.82.52 – 6.82.56 ; 6.103.10 – 6.103.101 ; 6.115.27 – 6.116.51 | 55 | ~55 | grey-flecked beard, hair in a plain knot | plain quilted white tunic, belt, bare feet [DESIGN] | mail, weapon, diadem | He takes mail and arms off himself (6.41.7) and puts the bright gold-shining mail on again (6.41.96). The same dress when they ask Bhīṣma how he can be killed (6.103.53) and at the bed (6.115.27; 6.116.5) |
 | YUD_I | 16 – 18 | 91 | ~91 | long white hair and beard | bark cloth, staff | crown | The last journey |
 
 ### Bhīma
@@ -71,6 +72,7 @@ Where the CE is silent, the detail is [DESIGN]. It is still locked.
 | BHM_Y | 4.65.1 – 4.67.12 | 54 | ~53 | hair and beard combed | white silk (4.65.1), gold armlets, earrings | soot, ladle, mace, the red-and-gold of BHM_G | The third day |
 | BHM_G | 4.67.13 – 5 ; 12 – 15 | 54 to 72 | 53–71 | beard, greying | red-and-gold silk, gold armlets | | |
 | BHM_H | 5.149.47 – 11 | 55 | ~54 | beard | bronze-scaled armour, Maya's mace, lion banner | | The war Mail from the march on (5.149.47, 50). When they sit in council in the camp (5.151 – 5.195) they are in the clothes of before: BHM_G |
+| BHM_NM | 6.46.1 – 6.46.38 ; 6.82.52 – 6.82.56 ; 6.103.10 – 6.103.101 ; 6.115.27 – 6.116.51 | 55 | ~54 | beard | sleeveless undyed tunic, bare arms [DESIGN] | mail, mace | Camp nights, the walk to Bhīṣma (6.103.53), the bed (6.115.27; 6.116.5). At 6.41 only Yudhiṣṭhira is without mail; the brothers follow in armour |
 | BHM_I | 16 – 18 | 91 | ~90 | white beard | bark cloth | mace | |
 
 ### Arjuna
@@ -101,6 +103,7 @@ Where the CE is silent, the detail is [DESIGN]. It is still locked.
 | ARJ_X | 4.40.23 – 4.62.11 | 54 | ~52 | smooth face; **white cloth tied over curly black hair (4.40.24)** | bright hand-guards (4.40.23), the coat of armour and a sword (4.41.6), the earrings, the two red garments girded tight, Gāṇḍīva; the quivers are tied to the chariot (4.40.4) | bangles; the crown on his head [read at B36: in all ten places from 4.49.2 to 4.61.29 *kirīṭin* / *kirīṭamālī* is a name; no verse puts a crown on him here] | The battle in Virāṭa's plain |
 | ARJ_P | 4.65.1 – 4.67.12 | 54 | ~52 | high knot, white at the temples; **almost smooth face: three days since he was Bṛhannaḍā** | white silk (4.65.1), earrings, armlets; the thin line on the brow, the strip of cloth round one palm | the kirīṭa, a grown beard, bangles, any weapon | The third day, in the hall |
 | ARJ_H | 5.149.47 – 11 | 55 | ~53 | short beard with first grey [DESIGN]; the kirīṭa over a white cloth | bronze-scaled armour, Gāṇḍīva, two quivers, Devadatta | bangles | The war Mail from the march on (5.149.47, 50). When they sit in council in the camp (5.151 – 5.195) they are in the clothes of before: ARJ_I |
+| ARJ_NM | 6.46.1 – 6.46.38 ; 6.82.52 – 6.82.56 ; 6.103.10 – 6.103.101 ; 6.115.27 – 6.116.51 | 55 | ~53 | first grey at the temples; a white cloth over the hair | sleeveless white tunic; the two bow-marks show (4.2.21) | mail, diadem | Camp nights, the walk to Bhīṣma (6.103.53), the bed (6.115.27; 6.116.5). At 6.41 only Yudhiṣṭhira is without mail; the brothers follow in armour. For the pillow and the water Gāṇḍīva is put in his hand by the shot (6.115.41; 6.116.19) |
 | ARJ_I | 4.67.13 – 5 ; 12 – 15 | 54 to 72 | 52–70 | trimmed beard, grey at the temples | kirīṭa, white silk, gold border | | |
 | ARJ_J | 16 – 18 | 91 | ~89 | white hair and beard | bark cloth; Gāṇḍīva until Agni asks for it back (17.1.33–40) | Gāṇḍīva after 17.1.40 | |
 
@@ -127,6 +130,7 @@ The twins are two different faces with the same beauty (1.115.17). Never one fac
 | NAK_W | 4.65.1 – 4.67.12 | 54 | ~51 | wavy hair, trimmed beard | white silk (4.65.1), gold | whip, the blue-and-gold of NAK_G | The third day |
 | NAK_G | 4.67.13 – 5 ; 12 – 15 | 54 to 72 | 51–69 | trimmed beard | blue-and-gold silk | | |
 | NAK_H | 5.149.47 – 11 | 55 | ~52 | beard | bronze armour, sword, shield, bow | | Mail from the march on (5.149.47, 50). When they sit in council in the camp (5.151 – 5.195) they are in the clothes of before: NAK_G |
+| NAK_NM | 6.46.1 – 6.46.38 ; 6.82.52 – 6.82.56 ; 6.103.10 – 6.103.101 ; 6.115.27 – 6.116.51 | 55 | ~52 | beard | white tunic, green edge [DESIGN] | mail, weapon | Camp nights, the walk to Bhīṣma (6.103.53), the bed (6.115.27; 6.116.5). At 6.41 only Yudhiṣṭhira is without mail; the brothers follow in armour |
 | NAK_I | 16 – 18 | 91 | ~88 | white hair | bark cloth | | |
 | SAH_A | 1.115.16 – 1.123.3 | 3 to 15 | 0–12 | straight hair in a knot; a serious face | white cotton | | |
 | SAH_B | 1.123.4 – 1.124.20 ; 1.128.1 – 1.143.38 | 15 to 21 | 12–18 | beardless, tight knot | white cotton; at practice a sword |  |  |
@@ -145,6 +149,7 @@ The twins are two different faces with the same beauty (1.115.17). Never one fac
 | SAH_W | 4.65.1 – 4.67.12 | 54 | ~51 | tight knot, close beard | white silk (4.65.1), one gold earring, armlets | staff, red wrap | The third day |
 | SAH_G | 4.67.13 – 5 ; 12 – 15 | 54 to 72 | 51–69 | close beard | white-and-ochre silk | | |
 | SAH_H | 5.149.47 – 11 | 55 | ~52 | close beard | bronze armour, sword, bow | | Mail from the march on (5.149.47, 50). When they sit in council in the camp (5.151 – 5.195) they are in the clothes of before: SAH_G |
+| SAH_NM | 6.46.1 – 6.46.38 ; 6.82.52 – 6.82.56 ; 6.103.10 – 6.103.101 ; 6.115.27 – 6.116.51 | 55 | ~52 | close beard | white tunic, dark edge [DESIGN] | mail, weapon | Camp nights, the walk to Bhīṣma (6.103.53), the bed (6.115.27; 6.116.5). At 6.41 only Yudhiṣṭhira is without mail; the brothers follow in armour |
 | SAH_I | 16 – 18 | 91 | ~88 | white hair | bark cloth | | |
 
 ---
@@ -183,7 +188,7 @@ His armour is another clock. It is not metal and not worn: it is skin that gleam
 | KRN_F | 1.128.1 – 1.204.30 | 19 to 24 | 23–28 | light stubble, hair tied back | born armour, earrings, crimson-and-gold cloth, armlets | scars | The young king of Aṅga |
 | KRN_C | 1.205.1 – 3.294.36 | 24 to 53 | 28–57 | short beard, hair tied back | born armour, earrings, crimson-and-gold Aṅga silk | scars; the name "Vijaya" for his bow in Parts 1 and 2 | |
 | KRN_N | 3.284.1 – 3.294.38 | 53 | ~57 | short beard, hair loose | born armour, earrings, a plain white cloth with a crimson border | royal silk, armlets, any weapon | His bed on the night of the dream, and the river. The same body that stood in the arena in white (KRN_B) |
-| KRN_D | 3.294.37 – 6 | 53 to 55 | 57–59 | short beard; the same radiance (3.294.31–32) | **no born armour, whole bare earlobes, no scar**; he now holds Indra's Śakti | the born armour, the earrings ; **from 5.61.13 no weapon in his hand**: he has laid them down until Bhīṣma falls (5.61.13; 5.153.25) | He cut them off (3.294.35–38) |
+| KRN_D | 3.294.37 – 6 | 53 to 55 | 57–59 | short beard; the same radiance (3.294.31–32) | **no born armour, whole bare earlobes, no scar**; he now holds Indra's Śakti | the born armour, the earrings ; **from 5.61.13 no weapon in his hand**: he has laid them down until Bhīṣma falls (5.61.13; 5.153.25) | He cut them off (3.294.35–38) In the camp, unarmed, through all of Parva 6 (6.17.13–14; 6.41.85–92). He comes to the bed when the kings have gone (6.117.1–5) |
 | KRN_U | 5.142.26 – 5.144.26 | 54 | ~58 | short beard, hair loose and wet | plain white lower cloth, **a very wide white upper cloth** (5.142.29), bare arms | any ornament, any weapon, saffron | The bank where he prayed in KRN_N. She stands in the shade of the cloth |
 | KRN_E | 4.33.1 – 4.62.11 ; 7 – 8 ; 15 ; 18 | 54 to 55 | 58–59 | beard, bronze helmet-band | ordinary armour; elephant-girth banner (4.50.15); the Śakti until Ghaṭotkaca falls (7.154); the bow Vijaya named (8.22; 8.42.52) | born armour; the Śakti after 7.154 | Every battle after the armour is gone |
 
@@ -203,8 +208,10 @@ His armour is another clock. It is not metal and not worn: it is skin that gleam
 | DUR_V | 4.33.1 – 4.62.11 | 54 | ~53 | moustache with grey | golden armour (4.50.11), jewelled crown; the elephant banner (4.50.12) | black silk without armour | Virāṭa's plain. A blue upper cloth over the armour until Uttara takes it (4.61.13, 15; `P2C06S76-08`); Arjuna's arrow cuts his crown (4.61.27, `P2C06S78-03`); after that bare-headed |
 | DUR_K | 3.239.16 – 3.240.40 | 52 | ~51 | loose hair, no diadem | kuśa and bark (3.239.17) | any gold, any weapon | One night. The man who came to laugh at bark cloth wears it |
 | DUR_E | 6 – 11 ; 18 | 55 | ~54 | moustache with grey | bronze-scaled armour, iron mace, jewelled elephant banner with bells (7.80.26) | a serpent banner | |
+| DUR_NM | 6.60.78 – 6.64.18 ; 6.76.1 – 6.77.10 ; 6.93.1 – 6.93.17 ; 6.94.19 – 6.94.20 ; 6.115.27 – 6.116.51 ; 6.117.34 – 6.117.34 | 55 | ~54 | moustache with grey, hair loose | quilted black tunic, gold edge [DESIGN] | mail, crown | The nights he goes to the old man. On the sixth night blood runs on his limbs (6.76.3); then the herb (6.77.10) |
+| DUR_N | 6.93.18 – 6.94.20 | 55 | ~54 | bound crown | gold armlets, hand ornaments, sandal paste, a cloth without dust (6.93.20–22) | mail, a weapon; dust | Once only: the most beautiful he looks in the war, on the way to weep (6.93.34) |
 | DUH_A | 1.107.34 – 1.123.3 | 1 to 15 | 0–14 | | white cotton, mud | | |
-| DUH_B | 1.123.4 – 5 | 15 to 54 | 14–53 | beard from the svayaṃvara on [DESIGN] | red-and-black silk, gold, sword | | From 2.61.44 Bhīma has vowed to drink his blood |
+| DUH_B | 1.123.4 – 5 ; 6.93.1 – 6.94.20 ; 6.115.27 – 6.116.51 | 15 to 54 | 14–53 | beard from the svayaṃvara on [DESIGN] | red-and-black silk, gold, sword | | From 2.61.44 Bhīma has vowed to drink his blood |
 | DUH_O | 1.124.21 – 1.127.24 ; 1.128.3 – 1.128.6 | 18 to 19 | 17–18 |  | bronze-scaled cuirass over red silk |  | The arena |
 | DUH_Z | 3.230.4 – 3.235.25 ; 4.33.1 – 4.62.11 | 52 to 54 | 51–53 | beard | bronze-scaled cuirass over red-and-black silk, quiver, bow | | The lake; Virāṭa's plain: his gold-worked bow is cut, five arrows in the chest, he leaves the field (4.56.20–22) |
 | DUH_C | 6 – 8 ; 15 ; 18 | 55 | ~54 | | bronze armour, sword, mace | | |
@@ -234,8 +241,9 @@ His armour is another clock. It is not metal and not worn: it is skin that gleam
 | BHS_W | 5.179.10 – 5.187.17 | -30 · looks 60 | looks 60 (truly 67) | streaked with grey, white turban | white mail, white bow, all ornaments white (5.179.12–14); wounds as the days go on | bronze scales; colour; a palm banner (the CE names none here) | The duel with Rāma, in his own telling. Silver car, white horses, tiger skin, white parasol and fans: kit in `02_WARRIOR_KITS.md` |
 | BHS_C | 1.116.1 – 5.153.25 | 14 to 54 · looks 85–90 | looks 85–90 (truly 111–151) | long white hair in a topknot, long white beard | all white; a plain gold ring | black hair; colour | One look from Pāṇḍu's funeral to the embassy |
 | BHS_V | 4.24.1 – 4.62.11 | 54 · looks 85–90 | looks 85–90 (truly 151) | as BHS_C under the helmet | **golden armour, golden helmet, white umbrella (until 4.59.8), a golden palm and five stars on a blue banner** (4.50.17–20; 4.56.1) | the all-white war look | Only in the Virāṭa battle. New look, added with this bible |
-| BHS_D | 5.153.26 – 6 ; 18 | 55 · looks 85–90 | looks 85–90 (truly 152) | white | all-white war look: white turban, white armour, white horses; golden palm banner with five stars (6.17.18) | golden armour | White from his consecration on |
-| BHS_E | 6.114 – 13 | 55 · looks 85–90 | looks 85–90 (truly 152) | white | on the bed of arrows, no armour | | |
+| BHS_D | 5.153.26 – 6 ; 18 | 55 · looks 85–90 | looks 85–90 (truly 152) | white | all-white war look: white turban, white armour, white horses; golden palm banner with five stars (6.17.18) | golden armour | White from his consecration on . The palm is golden in 6.16.41 and silver decked with gold in 6.44.48 and 6.45.25: ours is silver edged with gold. It falls on day 1 (6.45.24–25) and is up again [new one: DESIGN]; on day 10 it is cut and stays down (6.114.23) |
+| BHS_N | 6.61.24 – 6.64.18 ; 6.76.3 – 6.77.10 ; 6.93.33 – 6.94.20 ; 6.103.53 – 6.103.83 | 55 · looks 85–90 | looks 85–90 (truly 152) | long white hair loose | plain white lower cloth, white shawl [DESIGN] | turban, mail, bow | His house in the camp (6.93.33); the bed (6.64.17) |
+| BHS_E | 6.114 – 13 | 55 · looks 85–90 | looks 85–90 (truly 152) | white | on the bed of arrows, no armour | the palm banner; a silk pillow | He falls with his head to the east (6.114.81), above the ground (6.114.84). Pillow of three arrows the same evening (6.115.42), water the next morning (6.116.22–24) |
 | BAH_A | 1.95 – 8 | 14 to 55 · looks 90 | looks 90 (truly 149–190) | white | white wool, staff | | |
 | SMD_A | 1.95 – 8 | 14 to 55 · looks 75 | looks 75 (truly 75–116) | grey | white-and-maroon silk, a sheathed sword | | |
 | VID_A | 1.102.1 – 1.115.28 | -9 to 3 | 12–24 | short beard | plain white cotton, a minister's shawl | gold | |
@@ -245,10 +253,10 @@ His armour is another clock. It is not metal and not worn: it is skin that gleam
 | SNJ_B | 6 – 15 | 55 to 73 | 65–83 | | the same dress with battle dust | | |
 | DRO_A | 1.121.8 – 1.121.10 ; 1.122.25 – 1.122.29 | -14 | ~16 | dark, matted hair (1.122.25) | āśrama cotton | | A student |
 | DRO_B | 1.121.10 – 1.122.45 | 9 to 15 | 39–45 | dark, poor | threadbare white cloth | gold | |
-| DRO_C | 1.122.46 – 1.124.16 ; 1.128.1 – 5 | 15 to 54 | 45–84 | white hair and beard (1.124.17), dark skin | white cotton, deerskin; a bow when a shot names it | a wealthy man's gold |  |
+| DRO_C | 1.122.46 – 1.124.16 ; 1.128.1 – 5 ; 6.115.27 – 6.116.51 | 15 to 54 | 45–84 | white hair and beard (1.124.17), dark skin | white cotton, deerskin; a bow when a shot names it | a wealthy man's gold |  |
 | DRO_E | 1.124.17 – 1.127.24 | 18 | ~48 | white hair and beard | **all white: clothes, thread, garlands, sandal paste** (1.124.17) | the deerskin | The arena |
 | DRO_D | 4.24.1 – 4.62.11 ; 5.150.18 – 7 ; 15 ; 18 | 54 to 55 | 84–85 | grey-white hair to the ears, dark (7.165.49) | armour over white cotton; red horses; golden altar banner | | |
-| KRP_A | 1.120.1 – 5 | 15 to 54 · looks 60 | looks 60 (truly 57–96) | grey beard | white cotton, sacred thread, bow | | |
+| KRP_A | 1.120.1 – 5 ; 6.115.27 – 6.116.51 | 15 to 54 · looks 60 | looks 60 (truly 57–96) | grey beard | white cotton, sacred thread, bow | | |
 | KRP_B | 4.24.1 – 4.62.11 ; 5.150 – 17 | 54 to 91 · looks 80 | looks 80 (truly 96–133) | white beard | armour; in the Virāṭa battle a blue flag and tiger-skin chariot (4.50.4), in the war a bull banner (7.80.14–15) | | |
 | KRP_X | 4.52.14 – 4.52.28 | 54 · looks 80 | looks 80 (truly 96) | white beard | white cotton, sacred thread; bow after bow, a spear, a mace are in the shots | the armour (4.52.13) | From the moment the armour is off until they carry him away; at 4.58.1 he is KRP_B again |
 | KPI_A | 1.121.11 – 1.121.23 | 15 | ~23 | | coarse white cotton | gold | |
@@ -287,12 +295,12 @@ Kṛṣṇa has no peacock feather and no flute in the CE of these books. His th
 | KRS_F | 1.216.21 – 1.225.19 | 36 | ~34 | clean-shaven, black curls | yellow silk girded; **the discus with its hub of vajra; the mace Kaumodakī** (1.216.21–25) | peacock feather; flute | Khāṇḍava |
 | KRS_G | 2.18.21 – 2.19.23 | 40 | ~38 | curls tied plainly | the clean pale dress of a snātaka | discus, any weapon, garland | The road to Magadha |
 | KRS_E | 2.19.24 – 2.22.31 | 40 | ~38 | curls | bright clothes, garland, earrings, sandal paste (2.19.24–26) | discus, any weapon | Girivraja |
-| KRS_B | 3.13.1 – 4.67.19 ; 5.1.1 – 5.92.4 ; 5.145.1 – 5.195.20 ; 9 – 14 | 41 to 57 | 39–55 | thin moustache, close beard shadow | royal yellow silk with dark-blue border, one pearl string | peacock feather | |
+| KRS_B | 3.13.1 – 4.67.19 ; 5.1.1 – 5.92.4 ; 5.145.1 – 5.195.20 ; 6.46.1 – 6.46.38 ; 6.82.52 – 6.82.56 ; 6.103.10 – 6.103.101 ; 6.115.27 – 6.117.34 ; 9 – 14 | 41 to 57 | 39–55 | thin moustache, close beard shadow | royal yellow silk with dark-blue border, one pearl string | peacock feather | |
 | KRS_H | 4.67.20 – 4.67.38 | 54 | ~52 | as KRS_B | royal yellow silk with dark-blue border, **a long garland of forest flowers** (4.67.20) | peacock feather, any weapon | The wedding |
 | KRS_S | 5.7.1 – 5.7.36 | 54 | ~52 | curls loose on the pillow | one plain yellow cloth | any ornament, any weapon | Asleep when two men come (5.7.5); he sits up and speaks to both. The first thing he sees is the man at the lower end of the bed (5.7.8) |
 | KRS_I | 5.58.2 – 5.58.30 | 54 | ~52 | curls loose | fine yellow silk, sandal paste, a garland, rich ornaments, bare feet (5.58.5) | any weapon; the Kaustubha (first seen at 5.92.13) | The inner room at Upaplavya, seen by Sañjaya alone |
 | KRS_K | 5.92.5 – 5.141.49 | 54 | ~52 | as KRS_B | plain royal yellow silk; **the Kaustubha on his chest** (5.92.13; 5.92.52) | a weapon in his hand (the weapons of 5.129.9–10 are part of the vision) | One day, one dress: morning prayer, the hall, the laugh, Kuntī, Karṇa on his chariot |
-| KRS_C | 5.149.47 – 9 | 55 | ~53 | curls tied back, dust | yellow silk girded, light cuirass, reins, whip, Pāñcajanya | a drawn weapon as a rule: he drives | In the camp councils he is KRS_B |
+| KRS_C | 5.149.47 – 9 | 55 | ~53 | curls tied back, dust | yellow silk girded, light cuirass, reins, whip, Pāñcajanya | a drawn weapon as a rule: he drives | In the camp councils he is KRS_B . Two leaps from the car: day 3 with the wheel (6.55.86–101), day 9 with only the whip (6.102.53–70) |
 | KRS_D | 16 | 91 | ~89 | white hair, short white beard | faded yellow silk | | |
 | BAL_A | 1.176.1 – 3.120 | 22 to 47 | 22–47 | | dark-blue garments, forest garland, plough | | He goes on pilgrimage with the Vṛṣṇis to Prabhāsa (3.118–3.120) |
 | BAL_B | 4.67.20 – 9 | 54 to 55 | 54–55 | white streaks | dark-blue garments, plough | | |
@@ -398,7 +406,7 @@ These people have one look, or two far apart. The window is what matters.
 | CTR_B | 14 – 15 | 56 | ~51 | |
 | VRG_A | 1.208.1 – 1.209.24 | — | ageless | |
 | BBV_A | 14 | 56 | ~29 | |
-| IRV_A | 6 | 55 | ~30 | |
+| IRV_A | 6.45 – 6.86.70 | 55 | ~30 | Crown and earrings (6.86.70). He met his father once, in Indra's palace (6.86.10–14); we see it only as a memory. Arjuna does not know that he has fallen (6.86.75) until 6.92.1 |
 | AGN_A | 1.214.26 – 1.225.19 ; 17 | — | ageless | |
 | MAY_A | 1.219.35 – 2.3.34 | — | ageless | |
 | JRS_A | 2.13 – 2.21.5 | 40 | ~55 | Crown and silk |
@@ -470,13 +478,13 @@ These people have one look, or two far apart. The window is what matters.
 | KCK_A | 4.13.1 – 4.21.67 | 54 | ~41 | |
 | UTR_A | 4.12.1 – 4.35.18 ; 4.65.1 – 5.149.46 | 53 to 54 | 16–17 | first seen beside his father at the dice (4.12.3) |
 | UTR_C | 4.35.19 – 4.64.37 | 54 | ~17 | armour like sunbeams (4.35.20), earrings (4.36.25); he has it on all day, also when he comes home; from `P2C06S84-01` dust and petals on it (4.63.48) |
-| UTR_B | 5.149.47 – 6 | 55 | ~18 | The war |
+| UTR_B | 5.149.47 – 6 | 55 | ~18 | The war . On an elephant (6.45.35). Falls on day 1 (6.45.39) |
 | UTA_A | 4.10 – 4.67.24 | 53 to 54 | 14–15 | |
 | UTA_C | 4.67.25 – 5 | 54 | ~15 | the bride; every ornament (4.67.31); no doll in her hands |
 | UTA_B | 7 – 14 | 55 | ~16 | |
 | SSM_A | 4.30 – 8 | 54 to 55 | 50–51 | armed; the same scar |
 | SSM_B | 4.24.1 – 4.29.28 | 54 | ~50 | the guest in the Kuru hall (4.24.8): hill-wool, silver torque, the scar |
-| SNK_A | 4.30 – 6 | 54 to 55 | 25–26 | |
+| SNK_A | 4.30 – 6 | 54 to 55 | 25–26 | Falls on day 7, beside his father, on one car (6.78.19–22) |
 | BGD_B | 2.23.11 – 2.52.37 | — | old | |
 | BGD_A | 5 – 7 | — | ancient | |
 | ULK_A | 5 | 54 | ~35 | |
@@ -492,6 +500,9 @@ These people have one look, or two far apart. The window is what matters.
 | VRE_A | 5.1.1 – 5.5.18 | 54 | ~92 | The honoured old man who sits in front with the two kings (5.1.3). The CE gives no name: nor do we |
 | DPR_A | 5.6.1 – 5.6.18 ; 5.20.1 – 5.21.21 | 54 | ~74 | Drupada's priest, the first envoy. Dust to the knee when he stands in the Kuru hall |
 | RKM_A | 5.155.1 – 5.155.38 | 55 | ~51 | He comes in mail to both camps and goes home from both |
+| VSK_A | 5.149.47 – 11 | 55 | ~50 | Bhīma's charioteer; the man who waits beside an empty car (6.73.18–22). Hit on day 8 (6.91.71) |
+| CKT_A | 5.149.47 – 9 | 55 | ~45 | Day 7: he and Kṛpa fall senseless together (6.80.20–32) |
+| NIL_A | 5.149.47 – 7 | 55 | ~60 | Day 8 (6.90.27–33). Not the Nīla of Māhiṣmatī (5.163.4) |
 | SNT_A | 5.42 – 5.45 | — | ageless | |
 | IDS_A | 2.30 – 5 | 40 to 54 | 28–42 | He takes the empty chariots to Dvārakā (4.4.3) and comes back (4.67) |
 | KTK_A | 3.248.16 – 3.255.26 | 52 to 53 | 30–31 | He dies in the battle at the end of the same day (3.255.24–26) |
@@ -545,5 +556,5 @@ Only the looks in this list may have a weapon or armour inside their description
 - **The Kauravas:** DUR_O, DUR_Z, DUR_V, DUR_E, DUH_O, DUH_Z, DUH_C, VIK_Z, YUY_B, LKM_A, DSN_A
 - **The elders:** BHS_F, BHS_W, BHS_V, BHS_D, BHS_E, PAN_C, SMD_A, DRO_D, KRP_B, ASW_B, BHU_A
 - **Kṛṣṇa and the Vṛṣṇis:** KRS_F, KRS_C, SYK_A, KTV_A, ABH_A, SMB_B, PDY_A
-- **Kings and allies:** CKR_A, SLV_A, DRU_C, DHD_A, DHD_B, SKH_B, SHL_B, JYD_B, VRT_B, VRT_C, UTR_B, UTR_C, SNK_A, SSM_A, ULK_B, BGD_A, DKT_A, SBP_A, UTM_A, YDM_A, UPP_PRA, UPP_SUT, UPP_SKR, UPP_STN, UPP_SSN, EKL_A, BBV_A, IRV_A, JRH_A, RKM_A
+- **Kings and allies:** CKR_A, SLV_A, DRU_C, DHD_A, DHD_B, SKH_B, SHL_B, JYD_B, VRT_B, VRT_C, UTR_B, UTR_C, SNK_A, SSM_A, ULK_B, BGD_A, DKT_A, CKT_A, NIL_A, SBP_A, UTM_A, YDM_A, UPP_PRA, UPP_SUT, UPP_SKR, UPP_STN, UPP_SSN, EKL_A, BBV_A, IRV_A, JRH_A, RKM_A
 - **Gods, gandharvas, rākṣasas, Rāma Jāmadagnya:** SUR_C, SHV_A, SHV_B, GCH_A, ANG_A, CTS_B, GHT_A, GHT_B, ALM_A, PRM_A

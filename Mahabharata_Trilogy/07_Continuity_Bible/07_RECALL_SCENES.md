@@ -335,6 +335,41 @@ Rule R1 or R3 of §1 for all of these. **Each voice gets one frame, never the sa
 | a pupil on foot before his teacher's chariot | UD-13-11 | 6.41 |
 | an open hand leaves the string | UD-14-02 | the war |
 
+## 4B. Film 2A, Parva 6: who remembers what, and which old shot is used
+
+**The rule for the battle days: at most one recall a day.** The old man's death and the last night carry most of them.
+
+| SPOKEN IN | BY | OLD MOMENT | WHAT WE CUT IN | RULE |
+|---|---|---|---|---|
+| 6.15.66–68 | Dhṛtarāṣṭra | the dice hall: a game with the bodies of men for the board | his own hand on the arm of the throne that day; no other face | R1, one frame |
+| 6.33.41–42 | Arjuna | "Hey Kṛṣṇa, hey Yādava, hey friend": years of play, bed, seat and meals | three seconds of silent friendship from A24–A26 (a boat, a meal, a joke) | R1, three frames |
+| 6.41 | — | a pupil on foot before his teacher's chariot (5.179) | nothing cut in: the same height of the camera as UD-13-11 | match |
+| 6.61–6.62 | Bhīṣma | an old song of Brahmā | inlay | told tale |
+| 6.86.10–14 | Sañjaya | Irāvat in Indra's palace | new shot in the light of `P2C03S01`–`S02` (B09) | R3 |
+| 6.94.5–10 | Bhīṣma | Khāṇḍava; the Gandharvas and Karṇa who ran; Virāṭa's cattle; the cloths; the Nivātakavacas | one locked frame each, no sound but his voice; at "Karṇa ran" stay on Duryodhana | R1. **Six times "that is proof enough"** |
+| 6.102.66 | Arjuna | "I will not fight" (5.7.17) | nothing: his hands round Kṛṣṇa's arms | R6 |
+| 6.103.86–88 | Arjuna | the dusty child on the lap | a new shot (INL_LAP), ARJ_A and BHS_C, memory grade | R3; comes back once, on day 10, as dust on white cloth |
+| 6.114.33 | Bhīṣma | "when my father married Kālī" | the locked frame of the boon in A04 | R1 |
+| 6.114.34 | the Vasus | eight brothers, seven thrown into the river | the locked frame of A02: water, a white hand | R1 |
+| 6.114.54–60 | Bhīṣma | — | no picture. He knows each arrow by its feel | |
+| 6.117.23–26 | Karṇa | the arena; the signs that were seen and told in the hall | no picture: his face, the old man's hand | R6 |
+
+**Pictures of Parva 6 that later films need (they will be locked when they are shot):**
+
+| MOMENT | CARD | COMES BACK IN |
+|---|---|---|
+| the tripod mark K24: dawn, two lines | every day | Parvas 7–9: the field gets emptier |
+| Arjuna sits down in the car, the bow slides | BH-04-04 | 8.67; 11; 16.8 (the hands that cannot string the bow) |
+| "I am Time" | BH-04-21 | 11; 16; 18 |
+| Droṇa: "when I hear something very bitter" | BH-05-04 | 7.164–7.165 |
+| ten sons and the sacrificial post | BH-09-04 | 7.117–7.118 |
+| a father who does not know | BH-10-07 | 7.50 |
+| a spear broken over a knee | BH-10-13 | 7.154: the spear that cannot be broken |
+| the golden lamps | BH-10-17 | 9.28–9.29: the same man at night, alone, on foot |
+| the lap | BH-11-17 | 13.153–13.154 |
+| three arrows; the water | BH-13-04; BH-13-08 | 12.47–; 13.153 |
+| the empty place, one man coming | BH-13-10 | 11.27; 12.1 |
+
 ## 5. Before you shoot a return to an old place: the list
 
 1. `04` §2: the floor plan. Who sits where? From which side does the light come?

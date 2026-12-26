@@ -96,22 +96,39 @@ What this file is for: an actor must know, in every scene, what the character ha
 
 | WHO | WHAT IS SWORN | WHERE | PAID AT | THE PAYOFF REPEATS |
 |---|---|---|---|---|
-| Kṛṣṇa | he will not fight and will bear no weapon; one side may have him, the other his army (5.7.17–19) | UD-01-09 | tested on the third and the ninth day of the war, Parva 6 (WAR SLOT) | two men at a bed: one at the head, one at the feet |
+| Kṛṣṇa | he will not fight and will bear no weapon; one side may have him, the other his army (5.7.17–19) | UD-01-09 | tested on the third day (6.55.86–101) and on the ninth (6.102.53–70). Both times Arjuna holds him at the tenth step; the second time he says it aloud: "You said: I will not fight" (6.102.66) | two men at a bed: one at the head, one at the feet |
 | Śalya | to Yudhiṣṭhira: as Karṇa's driver he will break Karṇa's fire (5.8.25–35) | UD-02-02 | Parva 8 (WAR SLOT) | a man who has eaten at the wrong table |
 | Kṛṣṇa's debt | "that Kṛṣṇā cried out 'Govinda' to me when I was far away: that debt has grown, and does not leave my heart" (5.58.21). She herself: "I longed for you in my mind: 'Save me, Govinda!'" (5.80.26) | UD-07-12; UD-08-07 | the whole war | **The CE's only witness for her cry. No verse says that he sent the cloth, and nobody says it on screen.** A debt is what is still unpaid |
 | Yudhiṣṭhira | "they saw me looking on when Kṛṣṇā alone came into the hall" (5.31.13): he names his OWN silence | UD-04-10 | — | the frame of `P1C07S14`–`S15` with his lowered head; no other voice accuses him here |
 | Yudhiṣṭhira | five villages for five brothers, and there is peace (5.31.19–20) | UD-04-10 | refused: the needle (5.57.18; 5.125.26) | an open hand |
 | Kṛṣṇa to Draupadī | "the Himavat may move… my word will not be empty" (5.80.48 = 3.13.117) | UD-08-07 | Parva 11 | B05's words, the same Hindi, letter for letter |
 | Draupadī | "remember this hair at every moment when you wish for peace" (5.80.36); Duḥśāsana's dark arm cut off and in the dust (5.80.39) | UD-08-07 | 8.61 | her left hand |
-| **Karṇa** | "I lay down my weapons; grandfather will see me in the hall, never in battle" (5.61.13); "while Gāṅgeya lives I will not fight" (5.153.25; 5.165.27) | UD-07-14; UD-12-02 (in full, once); UD-12-12 | 6.117; 7.1–7.5 (WAR SLOT) | a wrapped bow |
-| **Bhīṣma** | he will fight for Duryodhana by his pact; he will tell the Pāṇḍavas what is good for them; he will not root them out; ten thousand fighters, always (5.153.16–21); a thousand chariots a day (5.194.11–12) | UD-12-02; UD-14-01 | Parva 6 (WAR SLOT) | "as you are to me, so are they" |
-| Bhīṣma | he will not kill Śikhaṇḍin (5.169.16–20; 5.170–5.193), nor Kuntī's sons (5.169.21) | UD-12-14; UD-13 | 6.103–6.114 (WAR SLOT) | a boy's face that holds hers |
+| **Karṇa** | "I lay down my weapons; grandfather will see me in the hall, never in battle" (5.61.13); "while Gāṅgeya lives I will not fight" (5.153.25; 5.165.27) | UD-07-14; UD-12-02 (in full, once); UD-12-12 | kept through ten days; Kṛṣṇa asks him to change sides and he says no (6.41.85–92); released at the bed (6.117.29–34); 7.1–7.5 (WAR SLOT) | a wrapped bow |
+| **Bhīṣma** | he will fight for Duryodhana by his pact; he will tell the Pāṇḍavas what is good for them; he will not root them out; ten thousand fighters, always (5.153.16–21); a thousand chariots a day (5.194.11–12) | UD-12-02; UD-14-01 | ten thousand a day for ten days (6.113.20–21); and he does tell them what is good for them: how he can be killed (6.103.70–82) | "as you are to me, so are they" |
+| Bhīṣma | he will not kill Śikhaṇḍin (5.169.16–20; 5.170–5.193), nor Kuntī's sons (5.169.21) | UD-12-14; UD-13 | five times he turns away: 6.65.28; 6.82.26; 6.104.41; 6.112.80; 6.114.32 | a boy's face that holds hers |
 | **Arjuna** | "Bhīṣma I will kill first, while all the bowmen look on" (5.160.8, 13) | UD-12-09 | 6.23 takes the bow out of his hand; 6.114 | said in anger, in public: so the audience knows what sits down with him in the chariot |
 | Arjuna | not to kill common men with divine weapons (5.195.15) | UD-14-02 | the whole war | the hand that leaves the string |
 | Sātyaki, Dhṛṣṭadyumna, Bhīma, the twins | their answers to Ulūka (5.159–5.160) | UD-12-08, UD-12-09 | the war | — |
 | **Karṇa to Kuntī** | "you will never have fewer than five sons": he will not kill the four though he can (5.144.20–22) | UD-11-10 | he lets each of them go: 7.114; 7.142; 8.17; 8.33 (WAR SLOTS) [check when the books are read] | her hand in his |
 | Karṇa to Kṛṣṇa | "keep this talk secret… if the king knows that I am Kuntī's first son he will not take the kingdom" (5.139.20–21) | UD-11-02 | kept until 11.27 | two chariots, one of them empty |
 | Kuntī to her sons | "the time for which a kṣatriya woman gives birth has come" (5.135.9) | UD-10-05 | Duryodhana sends the same words to Arjuna as an insult (5.157.7) | the same Hindi in both mouths |
+
+### 1B. Sworn, broken or paid in Parva 6 (Bhīṣma), Film 2A
+
+| WHO | WHAT | WHERE | PAID AT | THE PAYOFF REPEATS |
+|---|---|---|---|---|
+| **both armies** | the rules of the war: like with like, only after a call, never one who has laid down his weapon, never drivers and drummers (6.1.26–32); "when the fight stops, let there be love between us as before" (6.1.27) | BH-01-01 | the love comes back only once, round the bed (6.116.6: "loving each other, as before"). The rules break one by one in 2B and 3A | the same Hindi for "as before" in both places |
+| Yudhiṣṭhira | he asks leave of Bhīṣma, Droṇa, Kṛpa, Śalya before he fights them (6.41.32–83) | BH-05-02 to 05-06 | each names his own weak place: Bhīṣma "not yet the time of my death, come again" (6.41.43); Droṇa "when I hear something very bitter from a man whose word is trusted" (6.41.61) | 6.103; 7.164 |
+| Bhīṣma | "come again" (6.41.43) | BH-05-03 | they come again on the ninth night (6.103.53) | the same bow of the head |
+| Śalya | he will take away Karṇa's fire (6.41.81; as 5.8.27) | BH-05-06 | Parva 8 (WAR SLOT) | |
+| **Arjuna** | to Kṛṣṇa, by his sons and brothers: "I will not give up the work I promised" (6.55.100); again by friendship, truth and good deeds (6.102.68) | BH-07-08; BH-11-11 | 6.114 | the second time Kṛṣṇa does not answer (6.102.70) |
+| Bhīṣma | "tomorrow I will make a great battle that people will speak of as long as the earth stands" (6.94.18) | BH-10-20 | the ninth day | he says it to make a man sleep |
+| **Śikhaṇḍin** | "I swear it by the truth, before your eyes: I will kill you" (6.104.46) | BH-12-02 | 6.114. **The arrows are Arjuna's:** "these are not Śikhaṇḍin's arrows" (6.114.54–60) | |
+| Bhīma | the hundred brothers (2.68; 5.160) | | in this parva twenty-five: eight on day 4 (6.60.27–32), eight on day 8 (6.84.12–28), nine that evening (6.92.22–26) | each has a name; he licks the corners of his mouth like a wolf (6.60.27) |
+| Bhīṣma's warning | "whomever of Dhṛtarāṣṭra's sons Bhīma sees in the battle he will kill" (6.84.41) | BH-10-03 | true to the last | Duryodhana hears a curse where there is only knowledge |
+| **Bhīṣma** | he will hold his breath until the sun turns north (6.114.96–100; 6.115.48–49) | BH-12-21; BH-13-05 | 13.153–13.154 | the swans, the south, the sun |
+| **Bhīṣma** | "let the war end with me" (6.116.46) | BH-13-09 | no one answers | the last chance; after 5.31, 5.93, 5.122 |
+| Bhīṣma to Karṇa | "if this terrible enmity cannot be laid down, I give you leave, Karṇa: fight" (6.117.29, sense) | BH-13-13 | Parva 8 | one arm round him (6.117.7) |
 
 ## 2. Curses and boons
 
@@ -178,6 +195,20 @@ Before every scene ask: does this face know it yet?
 | Jayadratha | head shaved in five tufts (3.256.9) | 3.256 | until it grows | covered by a helmet later |
 | Aśvatthāman | the jewel (10.16) | 10.16 | always | an open wound under a cloth |
 | Duryodhana | both thighs (9.57.44) | 9.57 | until death | |
+
+### 4A. Wounds of Parva 6 (Film 2A): seen as cloth, light and gait, never as gore
+
+| WHO | WHAT | SINCE | STAYS? | WHERE IT SHOWS |
+|---|---|---|---|---|
+| Duryodhana | blood on his limbs on the sixth night (6.76.3) | day 6 | no: the herb takes the arrow-pain (6.77.10) | the next dawn he is whole, and he believes in victory |
+| Bhīma | faints against the banner-pole (6.60.46–47); hit in the chest, holds on to the banner staff (6.90.3–5) | days 4, 8 | no scar told | he always stands up by holding on to his own lion |
+| Yudhiṣṭhira | his mail pierced by Śrutāyus (6.80.1–6) | day 7 | no scar told | a hole in the bright mail; the smith mends it at night [DESIGN] |
+| Cekitāna, Kṛpa | senseless, lying side by side (6.80.30) | day 7 | — | |
+| Viśoka | hit, sits down in the car (6.91.71) | day 8 | he drives again (6.109.23) | an arm tied up [DESIGN] |
+| **Arjuna** | Irāvat (6.92.1) | day 8 | always | from this evening his voice is lower [DESIGN] |
+| Virāṭa | two sons (6.45.39; 6.78.20–22), then a brother (6.113.24) | days 1, 7, 10 | until 7.161 | he fights on without looking round |
+| Sātyaki | ten sons (6.70.24) | day 5 | until 7.118 | he never speaks of it before 7.117 [check when Parva 7 is read] |
+| **Bhīṣma** | not one finger's breadth without an arrow (6.114.80) | day 10 | until 13.154 | |
 
 ## 5. Debts and gifts that must be remembered
 

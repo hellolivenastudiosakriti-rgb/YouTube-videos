@@ -1,4 +1,4 @@
-# 01 · Characters, ages and looks · Parva 5 (Udyoga), Film 2A
+# 01 · Characters, ages and looks · Parvas 5–6, Film 2A
 
 What this file is for:
 - who is on screen in the 180 cards of the Udyoga, and in which LOOK;
@@ -9,7 +9,12 @@ The full list with every card is `generated/P05_G1_CHARACTER_APPEARANCES.md`. Th
 
 Marks: **CE** = said by the verse given. **[DESIGN]** = our choice where the CE is silent. **NOT CE** = star or Appendix passage.
 
+
+**Two parts:** Part I is Parva 5 (Udyoga), Part II is Parva 6 (Bhīṣma).
+
 ---
+
+# PART I · Parva 5 (Udyoga)
 
 ## 1. The count
 
@@ -198,3 +203,169 @@ They get inlay sheets when their episode is written. CE anchors, so that nothing
 | Vidurā and her son (5.131–5.134) | a mother who has known plenty and now has nothing to give; a son lying down | 5.131–5.132 |
 
 **Mādhavī.** The CE lets four men use her as payment and then gives her the last word: she steps down from the chariot, bows to her family, and chooses the forest (5.118.5–6). Film her from that end. She is never a prize in the frame: when the kings talk about her (5.114.2–3), the camera is on their faces, not on her body.
+
+---
+
+# PART II · Parva 6 (Bhīṣma), second half of Film 2A
+
+All cards with every name: `generated/P06_G1_CHARACTER_APPEARANCES.md` (197 cards, BH-01-01 to BH-13-13). Section numbers go on from Part I.
+
+## 8. The count
+
+| | Count |
+|---|---|
+| Characters and groups in the 197 cards | 76 |
+| …in the Cast and Look Bible before this parva | 57 |
+| …NEW in the lists | 19, of which three men now have a sheet (Viśoka, Cekitāna, Nīla of Anūpa) and seven groups have a crowd entry |
+| Only spoken of, never on the field | Draupadī (3 cards), Kuntī (3), Gāndhārī (1), Vidura (9), Ulūka (2) |
+
+The busiest: Bhīṣma (131 cards), Arjuna (98), Kṛṣṇa (74), Duryodhana (71), Bhīma (51), Dhṛtarāṣṭra (49), Yudhiṣṭhira and Droṇa (48 each), Sañjaya and Śikhaṇḍin (27 each).
+
+**What this means for the film.** The second half of 2A is one old man's film. Bhīṣma is in two cards out of three. Every other face is there to look at him: with love (Arjuna), with fear (Yudhiṣṭhira), with a demand (Duryodhana), with a claim (Śikhaṇḍin), and last with a wound (Karṇa).
+
+**No woman of the family is in the field.** The CE names women twice only: the girls, women and children who come to the bed of arrows on the last morning (6.116.3), and Gaṅgā, who sends the seers (6.114.90). Draupadī is at Upaplavya (5.149.55). Do not put her in a tent.
+
+## 9. The year and the ages
+
+Everything from the first dawn (6.16.21) to Karṇa's car driving away (6.117.34) is story year 55: ten days of battle and the morning after. The CE gives no date; do not print one. Ages: §2, plus one year for those who have had their day. The young ones who fall in this parva are the ages of students:
+
+| Who | Age | Falls |
+|---|---|---|
+| Uttara | ~18 [DESIGN] | day 1 (6.45.35–39) |
+| Śaṅkha | ~26 [DESIGN] | day 7 (6.78.20–22) |
+| Sātyaki's ten sons | 16 to 25 [DESIGN] | day 5 (6.70.14–24) |
+| Irāvat | ~30 [DESIGN] | day 8 (6.86.69–70) |
+
+## 10. What the CE says about bodies and faces in this parva
+
+| Who | CE facts | Verse |
+|---|---|---|
+| Bhīṣma | white turban, white mail, white horses: "like the moon that has risen" | 6.16.40–41 |
+| | like a white hill, on the field at sunrise | 6.20.9 |
+| | he laughs when he sees Duryodhana's anger (sixth night) | 6.76.7 |
+| | he answers a cruel word with tears in his eyes (eighth day) | 6.84.38 |
+| | on the ninth morning he takes the king's night talk as a dismissal, sinks into deep despair, and thinks for a long time | 6.95.2–3 |
+| | he takes Arjuna's arrows smiling, like a man in the heat taking the rain | 6.112.99–100 |
+| | on the bed: hurt, holding the pain with firmness, not very glad | 6.116.9 |
+| | at Karṇa's coming: eyes closed; he opens them slowly, with love, sends the guards away, and holds him with one arm "like a father a son" | 6.117.4–7 |
+| Yudhiṣṭhira | he loses heart when he sees the great army and the array nobody can break | 6.21.1–4 |
+| | in anger: he licks the corners of his mouth, his body as terrible as the sun of the end; then he holds the anger back | 6.80.8–14 |
+| Bhīma | he drags the terrible mace, like a gate-bar, and the army after him; like the burning sun, hard to look at even from near | 6.19.32–33 |
+| | on foot with sword and shield: leaps, turns, kicks; people are astonished | 6.50.56–59 |
+| Arjuna | limbs sinking, mouth dry, shaking, hair on end, skin burning, the bow slipping from his hand, the mind whirling | 6.23.29–30 |
+| | eyes full of tears when he makes the pillow | 6.115.37 |
+| Kṛṣṇa | "laughing, as it were", before he teaches | 6.24.10 |
+| | with the wheel: yellow silk trailing, like a cloud with lightning; his neck-piece, armlets and earrings shaken, dust on his curled eyelashes, white teeth | 6.55.88, 103 |
+| | with the whip: yellow silk, dark as a jewel, eyes copper-red with anger, his arms his only weapon | 6.102.53–57 |
+| Abhimanyu | dark, tall as a great śāla tree, like a younger brother of Indra, "a second Phālguna" (Droṇa's words) | 6.108.38 |
+| Irāvat | handsome, strong, full of good qualities | 6.86.10 |
+| | he falls with crown and earrings on; a face bright as lotus and moon | 6.86.70 |
+| Śikhaṇḍin | "the colour of your face has no joy" (Yudhiṣṭhira's words, in anger) | 6.81.22 |
+| Ghaṭotkaca | burning mouth, burning eyes; he makes himself terrible | 6.91.56 |
+| Bhagadatta | shining, on the best of elephants, like the bearer of the thunderbolt | 6.17.36 |
+| Nīla of Anūpa | like a dark rain-cloud; Bhīma's dear friend | 6.90.27 |
+| Duryodhana | moon-white umbrella, gold on the elephant; praised by bards | 6.20.7–8 |
+| | after his banner falls: hurt, blood running, lost in thought | 6.76.3 |
+| | on the ride by night: armlets, bound crown, ornaments on his hands, sandal like bhāṇḍī flowers and gold, a cloth without dust, the walk of a playing lion | 6.93.20–22 |
+| | minutes later: eyes full of tears, voice stopped | 6.93.34 |
+| Karṇa | he comes in haste, a little afraid; tears in his throat; he falls at the old man's feet | 6.117.2–4 |
+
+**Two men the audience must learn to read.** Bhīṣma laughs at anger (6.76.7), weeps at a cruel word (6.84.38), is silent at an insult (6.95.3) and smiles at arrows (6.112.99). Yudhiṣṭhira's anger is the one thing on the field that frightens the gods, and he is the one who holds it back (6.80.8–14). Give both actors these verses first.
+
+## 11. Which LOOK in which cards
+
+### The five and Kṛṣṇa
+
+| Character | LOOK | Cards | Note |
+|---|---|---|---|
+| The five in armour | YUD_H, BHM_H, ARJ_H, NAK_H, SAH_H | every day of battle | Yudhiṣṭhira's mail is "bright, shining like gold" when he puts it on again (6.41.96) |
+| The five without mail | **YUD_NM, BHM_NM, ARJ_NM, NAK_NM, SAH_NM** | Yudhiṣṭhira in BH-05-01 to BH-05-08 (6.41.7); all five at night: BH-06-01, 06-02, BH-09-21, BH-11-12 to 11-18 (6.103.53); at the bed of arrows: BH-13-03 to BH-13-09 (6.115.27; 6.116.5) | what is under the armour: plain quilted white, belt, bare arms [DESIGN]. The same clothes three times: when he asks leave to fight, when they ask him how to kill him, when they sit round him |
+| | | BH-05-01: his brothers get off their cars and follow him; only he has taken off the mail (6.41.7, 9–11) | they stay in armour, the diadem stays on Arjuna |
+| Kṛṣṇa as driver | KRS_C | all days | |
+| Kṛṣṇa in camp | KRS_B | BH-06-01, BH-11-12 to 11-18; BH-13-06 to 13-09 | he too goes to Bhīṣma without weapon or mail (6.103.53) |
+| The form of Time | the sheet of 04 §F | BH-04-20 to 04-22 | Arjuna alone sees it |
+
+### Bhīṣma
+
+| LOOK | Cards | Note |
+|---|---|---|
+| BHS_D | BH-03-06 to BH-12-19 | white from turban to horse; a silver car |
+| **BHS_N** | BH-08-08 to 08-11, BH-09-12, 09-13, BH-10-18 to 10-20, BH-11-15, 11-16 | in his house of the camp at night: plain white cotton, no turban, long white hair loose, no weapon near [DESIGN; the CE says only that he sits or goes to his bed, 6.64.17] |
+| BHS_E | BH-12-20 to BH-13-13 | on the arrows; mail and banner broken (6.115.10) |
+
+### The Kuru side
+
+| Character | LOOK | Cards | Note |
+|---|---|---|---|
+| Duryodhana | DUR_E | all days | |
+| | **DUR_NM** | BH-08-06 to 08-11 (4th night), BH-09-12, 09-13 (6th night, bleeding), BH-10-16, BH-13-04 to 13-09 | without mail, black-and-gold cloth, no crown [DESIGN] |
+| | **DUR_N** | BH-10-17 to 10-20 | the ride of golden lamps (6.93.18–34): the most beautiful he looks in the whole war, on the worst night |
+| Karṇa | KRN_D | BH-03-07, BH-05-07, BH-10-16, BH-13-02, BH-13-10 to 13-13 | no weapon in his hand in any card of this parva. In BH-05-07 he stands apart from the line, near the Kuru ranks |
+| Droṇa, Kṛpa, Aśvatthāman | DRO_D, KRP_B, ASW_B | days | at the bed DRO_C, KRP_A, ASW_A |
+| Duḥśāsana | DUH_C | days; DUH_B by night and at the bed | day 10 is his best hour (6.106.24–45; 6.112.89–97): film him as a brave man that day, without comment |
+| Dhṛtarāṣṭra, Sañjaya | DHR_C, SNJ_A → SNJ_B | BH-01-03 to BH-03-04; interruptions | Sañjaya goes to the field in the CE and comes back (6.14.1): from BH-03-01 he has battle dust on him |
+| Śalya, Jayadratha, Bhagadatta, Bhūriśravas, Kṛtavarman, Vikarṇa, Lakṣmaṇa, Suśarman | SHL_B, JYD_B, BGD_A, BHU_A, KTV_A, VIK_Z, LKM_A, SSM_A | as in G1 | |
+| Yuyutsu | YUY_B | BH-05-08 | he crosses with a drum sounding (6.41.95) |
+| Alambusa | ALM_A | BH-05-10, BH-09-15, BH-10-06, 10-07, BH-11-03 | one name on screen |
+
+### The Pāṇḍava side
+
+| Character | LOOK | Cards |
+|---|---|---|
+| Abhimanyu; Draupadī's five | ABH_A; UPP_PRA … UPP_SSN | all days |
+| Ghaṭotkaca | GHT_B | BH-08-05, BH-09-16, BH-10-08 to 10-13 |
+| Irāvat | IRV_A **(corrected: crown, earrings, sword)** | BH-05-10, BH-09-16, BH-10-05 to 10-07 |
+| Dhṛṣṭadyumna, Śikhaṇḍin, Drupada | DHD_B, SKH_B, DRU_C | all days; in BH-09-11 Yudhiṣṭhira smells the heads of Dhṛṣṭadyumna and Bhīma (6.75.59) |
+| Virāṭa, Uttara, Śaṅkha | VRT_B, UTR_B, SNK_A | Uttara on an elephant (BH-05-13, 6.45.35); Śaṅkha at his father's side when he falls (BH-09-15, 6.78.22) |
+| Sātyaki; his ten sons | SYK_A; **X_SATYAKI_SONS** | BH-09-04 |
+| Viśoka | **VSK_A** | BH-06-08, BH-08-04, BH-09-07, BH-10-13 |
+| Cekitāna | **CKT_A** | BH-09-18, BH-12-01 |
+| Nīla of Anūpa | **NIL_A** | BH-10-10 |
+
+### Two memories
+
+- **INL_LAP** (BH-11-17, Arjuna tells it): live action, memory grade. The child is ARJ_A, grey with dust; the old man is BHS_C. One small handprint of dust on a white cloth [the print: DESIGN; the dust and the lap are CE, 6.103.86–87].
+- **INL_IRAVAT_BIRTH** (BH-10-05, Sañjaya tells it): Indra's palace as in 1B, a young man bowing to a father who did not know him (6.86.10–14). The mother is not named here (6.86.6–8): we may see ULP_A's face for one second (1A), and nobody says a name.
+
+## 12. The new people of this half
+
+| ID | Who | Design (CE first) |
+|---|---|---|
+| CH_VISHOKA · VSK_A | Bhīma's charioteer | CE: Bhīma speaks to him as he climbs the car (6.60.8); hands folded, he tells Dhṛṣṭadyumna what his master said, "with love": hold the horses and wait for me a moment, driver (6.73.20–22); he is hit and sits down (6.91.71). [DESIGN]: about fifty, thick wrists, a flat nose broken long ago, a man who has learned to wait beside an empty car. The empty car with Viśoka on it is the shot |
+| CH_CEKITANA · CKT_A | a Vṛṣṇi who fights for the Pāṇḍavas (6.80.20) | CE: he and Kṛpa cut each other's cars away, go at each other with swords, and both fall senseless (6.80.21–32). [DESIGN]: forty-five, blue-and-yellow under bronze, a short beard |
+| CH_NILA_ANUPA · NIL_A | the king of Anūpa, Bhīma's dear friend (6.90.27) | CE: like a dark rain-cloud; he measures himself always against Aśvatthāman; hit in the chest he sits down in his car (90.33). [DESIGN]: sixty, heavy, laughing. **Knot of names:** another Nīla, of Māhiṣmatī, stands with Duryodhana in Parva 5 (5.19.23; 5.163.4). On screen only this one is called by name |
+| X_SATYAKI_SONS | the ten sons of Sātyaki (6.70.11–24) | CE: known as great car-fighters, with bright mail, weapons and banners; "or we shall beat you, and give our father joy" (70.14); he takes on all ten at once; their bows are cut in the blink of an eye, then they fall like trees struck by the thunderbolt (70.23–24). [DESIGN]: ten faces of one family, the youngest with no beard. **Before BH-09-04 the audience must have seen them twice** with their father: at a well, and on the march (Story Design) |
+| X_TEN_COMMANDERS | the ten lords of the Kuru armies: Śakuni, Śalya, Jayadratha, Vinda and Anuvinda of Avanti, Sudakṣiṇa of Kāmboja, Śrutāyudha of Kaliṅga, Jayatsena, Bṛhadbala of Kosala, Kṛtavarman (6.16.33–35) | the look is CE: in mail, black deerskins bound on, banners, garlands of muñja grass, given up for Duryodhana's sake, consecrated for the world of Brahmā (6.16.37–38). The same people as SHK_B, SHL_B, JYD_B, KTV_A, with the skin tied over the armour. Only on the first morning |
+| X_PHYSICIANS | the surgeons who come to the bed (6.115.51–55) | CE: skilled in drawing out arrows, well trained, with all their tools; honoured, paid and sent home. [DESIGN]: seven old men in clean undyed cotton, trays of bronze tools they never use |
+| X_MOURNERS | the last morning (6.116.3–4) | CE: girls with sandal powder, parched grain and garlands; women, children, old men, people who came to look; musicians, courtesans, actors, dancers, common people |
+| X_LAMP_BEARERS | the ride (6.93.29–32) | CE: golden lamps fed with scented oil; bards; men in tunics and turbans with canes and rattles in their hands who gently move the crowd |
+| X_NAGA_RIDERS | Irāvat's horsemen (6.86.15–23); later the snakes of his mother's line (6.86.66–68) | [DESIGN]: men with a faint sheen on the skin, pearl at the ear, many-coloured horses with gold crests |
+| X_SUBALA_BROTHERS | Gaja, Gavākṣa, Vṛṣaka, Carmavat, Ārjava, Śuka: sons of Subala, on fine young horses (6.86.22–24, 37) | [DESIGN]: six riders with Śakuni's nose, wool cloaks; five fall, Vṛṣaka rides away wounded (6.86.42–43) |
+
+**The seven who fight round Aśvatthāman in front of Bhīṣma** on the first morning (6.17.21–23) and **the king of Vaṅga** (6.88) are filled from X_KING.
+
+## 13. The kings: signs that this parva fixes
+
+This table goes on from §6. Only what the CE says; the rest of the line stays as in §6.
+
+| King | The sign | CE |
+|---|---|---|
+| Śaibya Govāsana | on a king elephant with a flag, the colour of a lotus, in front of all | 6.17.20 |
+| Jayadratha | a silver boar | 6.17.29 |
+| the king of Magadha | a bull | 6.17.27 |
+| the king of Kaliṅga | a tree on the banner, white umbrella, a gold neck-piece, yak-tail fans; elephants like hills with engines, lances and quivers | 6.17.32–34 |
+| Ketumat | on an elephant, with a wonderful fine hook, "like the sun on a cloud" | 6.17.35 |
+| Bhagadatta | on the best of elephants, like Indra | 6.17.36 |
+| Vinda and Anuvinda | on the shoulders of elephants too | 6.17.37 |
+| Bhūriśravas | the sacrificial post; a great bow coloured like the rainbow | 6.70.9, 12 |
+| Bṛhadbala of Kosala | a lion | 6.111.31 |
+| Abhimanyu | a golden karṇikāra tree in flower | 6.45.8; 6.111.31 |
+| Dhṛṣṭadyumna | a kovidāra tree; horses the colour of doves; a car covered in gold | 6.50.89 |
+| Bhīma | a golden lion | 6.45.33; 6.91.70 |
+| Śikhaṇḍin | "an inauspicious banner": the CE does not say what is on it | 6.103.74, 78; 6.108.19 |
+
+**Four trees.** Palm (Bhīṣma), karṇikāra (Abhimanyu), kovidāra (Dhṛṣṭadyumna), and the Kaliṅga's tree. Make four silhouettes that a child can tell apart: a tall single trunk with a crown of blades; a round tree full of gold flowers; a wide tree with split leaves; a dark banyan shape [the last shape: DESIGN].
+
+**Three lions.** Bhīma (whole golden lion), Aśvatthāman (only the tail, 6.17.21), Bṛhadbala (a lion, 6.111.31; keep it small, silver and far away [DESIGN]).
+
+**Śikhaṇḍin's banner.** Do not explain it and do not draw a sign on it. [DESIGN]: a plain dark cloth without any figure, the only one of its kind on the field. The word "inauspicious" is Bhīṣma's and Droṇa's; the film does not take their side.

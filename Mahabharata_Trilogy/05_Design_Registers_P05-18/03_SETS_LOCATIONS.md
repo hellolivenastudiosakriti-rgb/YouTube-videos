@@ -1,8 +1,13 @@
-# 03 · Sets and locations · Parva 5 (Udyoga), Film 2A
+# 03 · Sets and locations · Parvas 5–6, Film 2A
 
 What this file is for: where every card happens, which sets already exist, which are new, and the facts the CE fixes about each. All cards with their set: `generated/P05_G2_SET_REUSE.md`. The master-plate rule and the fixed plans of the big halls are in `../05_Design_Registers_P01-04/03_SETS_LOCATIONS.md` §1 and `../07_Continuity_Bible/04_PLACES_OVER_TIME.md` §2: **the camera may cross the room, the room may not turn.**
 
+
+**Two parts:** Part I is Parva 5 (Udyoga), Part II is Parva 6 (Bhīṣma).
+
 ---
+
+# PART I · Parva 5 (Udyoga)
 
 ## 1. The count
 
@@ -100,7 +105,7 @@ The fixed plan is §2.2: throne platform in the north, six steps, one lion-foote
 | LOC_GANGA_HASTINAPURA | he faces east, arms raised (5.142.28); her body in the sun; the shade of his upper cloth | the three black river-stones; the mark of the spear-foot of 3.294 is long gone |
 | LOC_HIRANVATI_CAMP | level, soft, sweet ground without salt, much grass and wood; away from cemeteries, temples, hermitages, tīrthas (5.149.67–69); the river Hiraṇvatī with good fords and clean water, no gravel, no mud (5.149.73); a moat dug by Kṛṣṇa's order (5.149.74); kings' tents each apart, like *vimāna*s set down on the earth (5.149.77); hundreds of craftsmen on wages, physicians with their tools (5.149.78); heaps like mountains (5.149.79); water, grass, husk-coal in every tent (5.149.80) | tents of undyed cloth with one coloured edge for each king |
 | LOC_KAURAVA_CAMP | level sweet ground; it looks just like Hāstinapura (5.153.34–35; 5.196.12–13); hundreds of forts for the kings (5.196.14); traders, bards, courtesans and people who came to watch, all fed (5.196.18–19) | streets and lamps; people selling garlands. A city that is only a camp |
-| LOC_KURU_PLAIN | the armies stand in the western half (Kauravas) (5.196.11); a circle of five yojanas is left free for the battle (5.196.15) | the empty circle at dawn, with the one thorn tree and the river bend. The last quiet shot before 6.1 |
+| LOC_KURU_PLAIN | the Kauravas in the western half (5.196.11): a CE knot, Parva 6 puts them in the **east** and the film follows it (Part II §8); a circle of five yojanas is left free for the battle (5.196.15) | the empty circle at dawn, with the one thorn tree and the river bend. The last quiet shot before 6.1 |
 
 ## 5. NEW sets (7)
 
@@ -126,3 +131,109 @@ The fixed plan is §2.2: throne platform in the north, six steps, one lion-foote
 | A dream | live action with one thing wrong in each frame | INL_KARNA_DREAM (UD-11-05) |
 
 **The birds and the honey** (UD-07-15) are the only inlay in the film's first half that must stay in the short cut: Vidura's honey-gatherer over the cliff (5.62.20–31) says the whole war in thirty seconds.
+
+---
+
+# PART II · Parva 6 (Bhīṣma)
+
+All cards with their set: `generated/P06_G2_SET_REUSE.md`. Section numbers go on from Part I.
+
+## 7. The count
+
+| | Count |
+|---|---|
+| Sets used by the 197 cards | 7 |
+| …already in the Location Bible | 6 |
+| …new | 1: Bhīṣma's house in the camp (LOC_BHISHMA_TENT_NEW) |
+| Pictures inside speeches (inlay) | 6 |
+
+**One place, ten faces.** 145 of the 197 cards are on the plain. If it looks the same twice, the film is lost. The CE itself changes it: by the hour, by the wind, by the array, and by what lies on the ground.
+
+## 8. Who stands where (one rule for all of Parvas 6–9)
+
+- **The Pāṇḍavas stand in the west and look east. The Kurus stand in the east and look west** (6.1.5; 6.20.5; 6.41.8, 11; 6.77.20).
+- **Knot:** in 5.196.11 the Kauravas are in the western half. Parva 6 says the other thing four times; the film follows Parva 6.
+- So the **morning sun is in the Pāṇḍavas' eyes** and behind the Kurus; the **evening sun is in the Kurus' eyes** and behind the Pāṇḍavas. In the morning Bhīṣma is a black shape with a rim of light; in the evening his face is the brightest thing on the field. He falls with "a little of the sun left" (6.114.81): the light comes from behind Arjuna and is full on him.
+- Bhīṣma falls with his **head to the east** (6.114.81): his own army's side. His feet are to the west, towards the five.
+
+```
+        WEST                                                          EAST
+   Hiraṇvatī river                                          the road to Hāstinapura [DESIGN]
+   LOC_HIRANVATI_CAMP                                          LOC_KAURAVA_CAMP
+   tents, moat, wells                                          Bhīṣma's house (its west edge)
+        |                                                             |
+        |     PĀṆḌAVAS ►►        the open ground        ◄◄ KURUS      |
+        |     looking east       (five yojanas)         looking west  |
+        |                                                             |
+        |                    · the thorn tree                         |
+        |                    · the river bend (north) [DESIGN]        |
+        |                    · the arrow bed: day 10, evening         |
+        |                      (on the Kuru side of the middle) [DESIGN]
+```
+
+- **Camera rule.** Pāṇḍavas always move left to right, Kurus right to left, as on a map with north at the top. This is the rule that lets the audience understand ten days of battle. It is broken two times: when Arjuna sits down (6.23.47) and when Yudhiṣṭhira walks (6.41) the camera goes round to the other side of the line for the only time.
+- The Kuru camp is behind the Kurus, the Pāṇḍava camp behind the Pāṇḍavas. Nobody sees both camps in one shot until the ninth night.
+
+## 9. The ten days: light, air, ground
+
+What the CE gives, in the order of the film. Everything not marked CE is [DESIGN].
+
+| Day | Dawn and weather (CE) | Arrays (CE; Kurus / Pāṇḍavas) | How it ends (CE) | The look [DESIGN] |
+|---|---|---|---|---|
+| before | the hawks, the red moon, the images of gods that sweat (6.2.17–33) | | | ash-blue, a copper line on the horizon |
+| 1 | wind from under with grit and rain, thunder without cloud; a great meteor breaks on the rising sun; dust until nothing is seen (6.19.36–40) | "like a bird" / *vajra* (6.19.34) | the sun goes down, retreat (6.45.62–63) | green field, clean colours, everybody's cloth is new |
+| 2 | they wait for sunrise | / the red *krauñca* (6.46.39–40) | retreat at sunset, praise of Arjuna (6.51) | first brown paths in the green |
+| 3 | dawn | *Garuḍa* / half-moon (6.52) | rays gathered in, a red-streaked dusk, thousands of torches (6.55.127–132) | gold and yellow; the wheel is the brightest thing of the film's second half |
+| 4 | dawn | as before (6.56) | the Kurus go home ashamed (6.60.73–77) | elephants' dust, grey |
+| 5 | dawn | *makara* / hawk (6.65) | afternoon: ten sons (6.70.18–24); then dusk | hot white noon, long afternoon |
+| 6 | dawn | *krauñca* / *makara* (6.71) | the battle goes on a while after the sun has set (6.75.56) | wind, torn cloud |
+| 7 | dawn | *maṇḍala* / *vajra* (6.77) | dark; jackals, ghosts on the field (6.82.42–44) | still, glassy air at noon for one man's anger (6.80) |
+| 8 | dawn | "like the ocean" / *śṛṅgāṭaka* (6.83) | night battle with a rākṣasa's magic; then the field "like the sky with its stars" (6.90; 6.92.75) | water-light of the Nāga horses in the morning, black and jewels in the night |
+| 9 | meteor, dust, animals weeping (6.95.45–51) | *sarvatobhadra* / one with no name (6.95) | sunset (6.102.77–78; 6.103.1) | dry yellow storm light |
+| 10 | clear and clean at sunrise (6.104.2–3); later the bad signs that Droṇa reads (6.108.5–15) | / Śikhaṇḍin at the point (6.104.4) | the fall, a little sun left (6.114.81) | the whole day turns slowly from white to gold |
+| the evening | darkness covers the sky, sun without light, the earth cries out (6.115.7–10) | nobody stands in ranks any more | they go home, thinking (6.115.59) | first grey-blue evening: no fire colour |
+| the morning after | the night has passed (6.116.1) | both families sit together (6.116.5–6) | the kings go home; Karṇa (6.117.1–2) | soft white sun, like the first morning of the film |
+
+**What lies on the ground.** The CE's own pictures: umbrellas, banners, fans, garlands, broken cars, ornaments; the earth shines like the autumn sky with its planets and stars (6.92.60–75). The field is dressed with **things**, not with wounds: day 1 nothing; day 3 fallen banners; day 5 cars without wheels; day 8 jewels; day 10 so much that the horses walk.
+
+**One mark that never moves:** the thorn tree from the last quiet shot of Parva 5. Day 1 a bird sits in it. Day 4 a torn flag hangs in it. Day 8 it is broken in the middle. On the last morning somebody has hung a garland on it.
+
+## 10. The tent: LOC_BHISHMA_TENT_NEW
+
+- CE: Bhīṣma has a "house" (*sadana*) in the camp; the king comes there on the fourth night (6.61.24–26), the sixth (6.76.3–4), again on the eighth afternoon in the field (6.91.1–3), and on the eighth night (6.93.33). In it: a golden *sarvatobhadra* seat with precious covers (6.93.34), and a bed (6.64.17). On the ninth night the five and Kṛṣṇa come (6.103.53–54).
+- [DESIGN]: white cloth walls, one lamp, one low bed, one stool; an empty weapon stand on the left; the flap opens to the west: from his bed he sees the fires of the other camp. The king's golden seat is brought in by the king's servants and taken away again: it is the only gold in the room.
+- The same three camera places every time: at the bed's foot, at the flap, over the lamp. Six meetings, one geography.
+- On the ninth night the five bow with their heads to the ground (6.103.54). The camera is at the height of the lamp, on the floor.
+
+## 11. The two camps by night
+
+| | Pāṇḍava camp (LOC_HIRANVATI_CAMP) | Kuru camp (LOC_KAURAVA_CAMP) |
+|---|---|---|
+| Night 1 | Yudhiṣṭhira goes to Kṛṣṇa with his brothers and all the kings: "see how Bhīṣma burns my army like dry grass" (6.46.1–4) | joy |
+| Night 4 | glad, Bhīma and Ghaṭotkaca in front, conches (6.60.75–77) | Duryodhana in tears, thinking (6.60.78–79) |
+| Night 7 | **both camps:** guards posted, arrows drawn out, baths, blessings, bards, song and music; "for a moment all this was like heaven"; nobody speaks of the war (6.82.52–56) | the same |
+| Night 8 | | the ride of the golden lamps (6.93) |
+| Night 9 | Kṛṣṇa, the five and the Vṛṣṇis in council (6.103) | sleep |
+
+## 12. The bed of arrows: LOC_KURU_ARROWBED
+
+- 16 cards: the evening, the next morning, and Karṇa.
+- It is **on the plain itself**, where he fell. No hill, no temple, no tree over it. A trench round it by the next morning (6.115.50). Guards on every side (6.115.59).
+- First evening: all without mail, standing (6.115.27–29). Next morning: the crowd of girls, women, children, old men (6.116.3); the two families sitting round him, each by his age (6.116.5–6). Arjuna's stream rises on his **right** (6.116.22), which is the **north** side when his head is to the east and he looks up at the sky: the river side [DESIGN].
+- After the kings have gone: one man lying, one man coming on foot from far away (6.117.1–4). The same axis as Yudhiṣṭhira's walk on day one, from the other side.
+- This set stays standing until Film 3B (Parva 13).
+
+## 13. Pictures inside speeches (6)
+
+| Inlay | Card | Style |
+|---|---|---|
+| INL_BHUMI | the map of the world (BH-02-01 to 02-08); mostly for the series, at most one minute in the film | inlay: a painted cloth on which rivers begin to move |
+| INL_GITA_IMAGES | the pictures inside the Gītā: worn clothes, the tortoise, the lamp, the torn cloud, the lotus leaf, pearls on a thread, the tree upside down (14 cards) | live action, very short (1 to 3 seconds), all of them shot **on this same field on this same morning**: a soldier changes his shirt, a tortoise in the river mud, a lamp in a tent out of the wind |
+| INL_GITA_FORM | the form of Time (BH-04-20 to 04-23) | the sheet of 04 §7 |
+| INL_VISHVOPAKHYANA | the old song: Brahmā sees the car in the sky (BH-08-09, 08-10; 6.61–6.62) | inlay |
+| INL_IRAVAT_BIRTH | Irāvat finds his father in Indra's palace (BH-10-05) | live action, memory grade |
+| INL_LAP | the dusty child (BH-11-17) | live action, memory grade; **new shot**, kept for this one place |
+
+The boon "when my father married Kālī" (BH-12-17) is a recall of 1A, A04: no new shot.
+
+**Do not fall into the trap of flashbacks.** On day ten three old things come back in ten minutes (the boon, the Vasus, the lap). Only the first two are pictures; the lap has already been seen the night before. On the field show only the dust on a white cloth.

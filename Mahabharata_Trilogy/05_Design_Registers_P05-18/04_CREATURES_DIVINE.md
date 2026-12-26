@@ -1,8 +1,13 @@
-# 04 · Horses, divine beings, creatures and omens · Parva 5 (Udyoga), Film 2A
+# 04 · Horses, divine beings, creatures and omens · Parvas 5–6, Film 2A
 
 What this file is for: everything that is not a plain human being, with the CE words that fix its look. Beings that already have a sheet in `../05_Design_Registers_P01-04/04_CREATURES_DIVINE.md` keep it.
 
+
+**Two parts:** Part I is Parva 5 (Udyoga), Part II is Parva 6 (Bhīṣma).
+
 ---
+
+# PART I · Parva 5 (Udyoga)
 
 ## A. Horses
 
@@ -64,3 +69,96 @@ Each set belongs to one scene. Never mix them; every omen was given by the CE fo
 | E6 The weapons in the box | 5.47.96–99 | see 02 §D | UD-07-03 |
 
 **Restraint:** E1 and E4 are the only two that fill the screen. E2 is told by Karṇa in a low voice with two or three of its signs behind him in the evening sky; the rest is his words.
+
+---
+
+# PART II · Parva 6 (Bhīṣma)
+
+## F. Horses
+
+| Team | CE | Cards |
+|---|---|---|
+| Bhīṣma's white horses | white like the moon and the mail (6.16.40); like a white hill (6.20.9) | every battle card with him |
+| Arjuna's white horses | silver-bright (6.102.53); held by Kṛṣṇa, who is "like a second sun" with the reins (6.78.11) | |
+| Droṇa's red horses | (6.20.11) | |
+| Dhṛṣṭadyumna's dove-coloured horses | (6.50.89) | BH-06-09 |
+| Abhimanyu's tawny horses | (6.45.7) | BH-05-12 |
+| **Irāvat's riders** | Kāmboja, river-country, Āraṭṭa, Mahī, Sindhu, Vanāyu and hill breeds, and the fast ones of the *tittira* breed; gold and armour on them (6.86.3–5); gold crests, many colours, "like swans on the great sea" (6.86.16) | BH-10-05, 10-06 |
+| Śakuni's brothers' horses | well-mannered, in the best of their youth, fast as wind (6.86.23) | BH-10-06 |
+| Duryodhana's riding horse | Duḥśāsana helps him up (6.93.19) | BH-10-17 |
+
+**The two whites.** Two white teams meet on this field for ten days. Separate them: Arjuna's four are warm white with bright silver harness; Bhīṣma's are cool white, long-maned, with no colour on the harness at all [DESIGN].
+
+## G. The form of Time (BH-04-20 to 04-23; 6.33)
+
+The largest picture of the six films. The laugh in the hall (§B, 5.129) was its small sister: there everybody saw a little, here one man sees all.
+
+**What the CE gives, in its order:**
+1. many mouths and eyes, many wonderful sights, divine ornaments, many divine weapons lifted (33.10); divine garlands, cloths, scents; a face on every side (33.11);
+2. light as if a thousand suns rose together in the sky (33.12);
+3. the whole world in one place, divided in many ways, in the body of the god of gods (33.13);
+4. Arjuna: hair on end, head bowed, hands folded (33.14);
+5. all the gods inside; Brahmā on the lotus seat; seers; divine snakes (33.15); no end, no middle, no beginning (33.16); crown, mace, wheel; hard to look at (33.17);
+6. sun and moon for eyes, a mouth of blazing fire (33.19); he fills all between sky and earth (33.20);
+7. hosts of gods go into him, some afraid, hands folded (33.21);
+8. touching the sky, many colours, open mouths, great burning eyes (33.24); tusks (33.25);
+9. **the sons of Dhṛtarāṣṭra, with crowds of kings, Bhīṣma, Droṇa, Karṇa, and our own best fighters too, run into the mouths** (33.26–27); as rivers run to the sea (33.28); as moths run into a flame (33.29);
+10. "Who are you, of the terrible form?" (33.31). "I am Time" (33.32);
+11. then the crown, mace, wheel, four arms Arjuna asks to see again (33.46), then **his own gentle human form** (33.50–51).
+
+**Design rules:**
+- Do not build a giant with many heads. Build a **place**: the plain of Kurukṣetra itself folds up at its edges until it is all around him, and everywhere in it is a face looking [DESIGN].
+- The people who run into the mouths have the faces of our actors. We see each of them only one second: Bhīṣma walks, he does not run. They run "of themselves, in haste" (33.27, *tvaramāṇāḥ*). No body is broken in the frame: they go into light.
+- Rivers first, then moths: two real pictures, shot for real, between the big ones.
+- Sound: no music at "I am Time". One breath, one horse's bell.
+- Only Arjuna sees it. When it ends, dust in the air has moved the width of a hand.
+- The same light is used only one more time: a rim of it on Bhīṣma as he falls (6.114.81), because "they have already been killed by me" (33.33) has come true.
+
+## H. Divine beings and voices
+
+| Being | CE | How we show it | Cards |
+|---|---|---|---|
+| Vyāsa | he comes to the blind king, offers him eyes, gives Sañjaya the sight (6.2); comes again and speaks of Time (6.4) | the look of 1A and 1B, older by a grey | BH-01-03 to BH-01-07 |
+| The gods over the field | they wonder at the broken spear (6.91.62) | never bodies in the sky. Light on the underside of a cloud | |
+| Seers and Vasus in the sky, tenth day | they tell him: turn your mind from battle; a scented wind with drops of water, god-drums, a rain of flowers; heard by nobody but Bhīṣma, and by Sañjaya (6.114.34–39) | the eight brothers of §B: eight lights over the evening, then one line of voices. Only Bhīṣma lifts his face. **1A's cold open pays here** | BH-12-17 |
+| The voice in the sky | "How can Gāṅgeya, best of men, die while the sun is on its southern road?" (6.114.87–88) | a voice; the crowd does not look up | BH-12-20 |
+| **The swans** | Gaṅgā, daughter of Himavat, sends seers in the form of swans, who live on lake Mānasa; they go round him with the right side to him, and fly to the south (6.114.90–95) | real bar-headed white birds, seven, low over the plain in the last light; they walk round him once on the ground. No talking beaks: their words come while they fly away | BH-12-21 |
+| Gaṅgā | she sends them; she does not come (6.114.90) | do not show her. One drop on his forehead [DESIGN] | |
+
+**Kṛṣṇa's two leaps are not divine forms.** In both he is a man who jumps off a car in a yellow cloth. The wheel shines like the sun (6.55.86) and nothing else does. No size change, no halo.
+
+## I. Non-humans on the field
+
+| Being | CE | Rule |
+|---|---|---|
+| Ghaṭotkaca | vanishes, comes back on an Airāvata he has made himself, with three more quarter-elephants, Añjana, Vāmana, Mahāpadma, each ridden by rākṣasas, all with four tusks (6.60.48–55); a great magic at sunset in which the Kurus see one another lying cut down (6.90.39–46); burning mouth and eyes (6.91.56) | the magic is **made of what is there**: dust, light, elephants. The Kurus' vision: each man sees the next man lying on the ground, and that man sees him so. Shot twice with the roles changed |
+| Alambusa | the killer of Irāvat; called Ārśyaśṛṅgi here; hates Bhīma since Baka (6.86.45); limbs that grow again (6.86.59–60); takes the shape of Suparṇa (6.86.68) | one actor with ALM_A; the bird-shape is a shadow that falls over the snakes |
+| The Nāgas of Irāvat | he is ringed by many snakes, and takes a great form "like Ananta" (6.86.66–67) | water-light, coils like waves; they come up out of the trampled ground as water does |
+| Ghaṭotkaca's rākṣasas | four of the chief ones, Vegavat, Mahāraudra, Vidyujjihva, Pramāthin, fall to Duryodhana's four arrows (6.87.18–20): he is brave that evening | X_RAKSHASA |
+
+**No gore rule for this parva.** The CE says "rivers of blood" (6.55; 6.99). We film rivers of **banners and umbrellas** in low sun: the CE's own comparison made visible.
+
+## J. Elephants
+
+| Elephant | CE | Cards |
+|---|---|---|
+| Supratīka, Bhagadatta's | streams at seven places like a hill with springs (6.91.32–33); hides Bhīma, streams with blood "like a cloud sewn with sunbeams" (6.60) | BH-08-05, BH-10-13 |
+| Duryodhana's lotus-coloured one | gold girth and armour, rutting (6.20.7) | BH-03-11 |
+| Uttara's | it puts its foot on the yoke of Śalya's car and kills the four horses; Śalya cuts its trunk (6.45.36–41) | BH-05-13. The trunk: sound and the driver's face only |
+| Yudhiṣṭhira's ten thousand | gold nets, scent of lotus, like walking hills (6.19.30–31) | BH-03-10 |
+| Śaibya Govāsana's, the Kaliṅga's | see `01` §13 | |
+| The four of the magic | Airāvata, Añjana, Vāmana, Mahāpadma (6.60.50–51) | BH-08-05 |
+
+## K. The omen kit of this parva
+
+Goes on from E1–E6. Each set belongs to one hour.
+
+| Set | CE | Signs | Card |
+|---|---|---|---|
+| E7 Vyāsa tells them | 6.2.17–33; 6.3 | hawks and crows at the edge of the wood; three-coloured bars across the evening sun; the full moon of Kārttika without light; a boar and a cat fighting in the night sky; images of gods that tremble, laugh, sweat, fall; drums and cars that move by themselves; children who play war with sticks (3.9); trees out of season; two eclipses in one month (3.29); horses and elephants weep (3.42) | BH-01-04, 01-05 |
+| E8 The first sunrise | 6.17.2–3; 6.19.36–42 | the moon near Maghā; seven planets like fires; the sun as if cut in two; wind from below, grit, rain without cloud; a meteor to the east that breaks on the rising sun; small bells on the shaken banners like wind in palm trees | BH-03-07, 03-11 |
+| E9 The ninth morning | 6.95.45–51 | birds, a dull sun, jackals, burning quarters, rain of dust, animals that weep, voices without bodies, meteors | BH-11-02 |
+| E10 Droṇa reads the tenth day | 6.108.5–15 | arrows jump up, the bow throbs, weapons will not join; vultures low; a meteor out of the middle of the sun; a bar with a headless shape over the sun; the moon head down; gods' images laugh and dance and weep | BH-12-08 |
+| E11 The fall | 6.114.86; 6.115.8–10 | a rain cloud rains, the earth shakes; darkness over the sky, a sun without light | BH-12-20, BH-13-01 to 13-03 |
+
+**Restraint.** E7 is spoken in a dark room by one old man to another. Only one of its signs is seen, and it is the smallest: **children who build a little town of mud and besiege it with sticks.** E8 fills the screen. E10 is a teacher who looks at his own hands.

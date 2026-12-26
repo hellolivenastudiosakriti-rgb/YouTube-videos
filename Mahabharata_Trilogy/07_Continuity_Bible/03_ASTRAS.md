@@ -78,6 +78,22 @@ When a slot is filled, first look here for an astra the audience has already see
 | **the Pāśupata, kept back** | "it is not right to kill common men in battle with divine weapons; we shall win by plain fighting" (5.195.12–15) | not shown: his hand opens and leaves the string (the picture of 3.164.26) | UD-14-02, the last night. **It is the rule of all the war films** |
 | **Karṇa's brahma-weapon** | Karṇa himself tells the hall how Rāma cursed it: it will not come at the last hour (5.61.2–4); Bhīṣma throws it in his face (5.61.17) | no picture | UD-07-14 |
 
+## 4B. What the Bhīṣma Parva shows (Parva 6, read in full)
+
+Only looks the audience already knows. One astra has at most one big picture in Film 2A.
+
+| WHAT | THE CE SAYS | LOCKED LOOK | WHERE |
+|---|---|---|---|
+| **Aindra** | on the evening of day 3 Arjuna's weapon of Indra covers the field; the Kurus go home by thousands of torches (6.55.127–132) | the look of §2: the sun stands behind him and nothing on the field has a shadow | BH-07-09 |
+| **Pramohana / Prajñā** | Dhṛṣṭadyumna throws the weapon that takes the senses; Droṇa undoes it with the weapon of clear mind (6.73.42–49) | Pramohana = the slow, soundless air of Saṃmohana (4.61). Prajñā = one clean bell, and the sound of the field comes back | BH-09-08 |
+| **darkness / Bhāskara** | Alambusa makes a great darkness, nobody sees his own hand; Abhimanyu's sun-weapon gives the light back (6.97.21–24) | black screen with only breathing; then sunlight that comes from the boy's side | BH-11-03 |
+| **Vāyavya / Śaila** | Arjuna's wind shakes the sky and throws down trees; Droṇa's rock-weapon stills it (6.98.18–21) | both looks of §2: the turning column of dust and leaves; then raw rock pushes up, and behind it the air is still and the sky clean (6.98.21) | BH-11-05 |
+| **Pārjanya** | one arrow, spoken over, joined to the weapon of the rain-god, into the earth on Bhīṣma's right (6.116.22–24) | no cloud this time: a crack, then clear water. The gentlest astra of the six films | BH-13-08 |
+| **Ghaṭotkaca's magic** | not an astra: *māyā* (6.60.48–55; 6.90.39–46) | see register `04` §I | BH-08-05, BH-10-11 |
+| **the wheel** | a thing, not a mantra (6.55.86–101). He goes back to the car with it | the wheel of A26 and A30; it is lifted, never let go | BH-07-07 |
+
+**Arjuna fights softly** (*mṛdu-yuddha*, 6.55.63, 80; 6.102.50): when he faces Bhīṣma no astra leaves his hand that he could not call back. Kṛṣṇa sees it both times, and both times it makes him jump.
+
 ## 5. Loss of the astras
 
 At Dvārakā's end Arjuna can hardly string Gāṇḍīva and does not remember the astras (16.8.52–54, 63). Show this with the rules of §1 broken: he becomes still, and nothing comes. The quivers that never emptied are empty (16.8.59).

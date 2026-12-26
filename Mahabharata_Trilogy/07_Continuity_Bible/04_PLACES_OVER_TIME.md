@@ -295,15 +295,35 @@ Designed from the CE in `../05_Design_Registers_P05-18/03_SETS_LOCATIONS.md`. Sh
 | LOC_GANGA_HASTINAPURA | Kuntī's hour | 5.142.26 – 5.144.26 | morning till his back is hot (5.142.30); glare; one narrow piece of shade, his upper cloth (5.142.29) | the three black stones; no mark of the spear-foot any more |
 | LOC_HIRANVATI_CAMP | the camp is laid out | 5.149.67 – 5.196 | level sweet ground, good fords, a moat (5.149.67–74); kings' tents apart, each like a *vimāna* (5.149.77); heaps of bowstrings, honey, ghee, resin-dust like mountains (5.149.79) | the river bend; the moat; one coloured edge for each king's tent [DESIGN] |
 | LOC_KAURAVA_CAMP | a second Hāstinapura | 5.153.34 – 5.196.19 | streets, lamps, traders, bards, women, people who came to watch (5.153.35; 5.196.12–19) | it copies the capital: a south gate like the Vardhamāna gate [DESIGN] |
-| LOC_KURU_PLAIN | the empty circle | 5.196.11 – 5.197.21 | a clear dawn; Kauravas in the western half; a circle of five yojanas left free (5.196.15) | the river bend, the lone thorn tree |
+| LOC_KURU_PLAIN | the empty circle | 5.196.11 – 5.197.21 | a clear dawn; a circle of five yojanas left free (5.196.15). **CE knot:** 5.196.11 puts the Kauravas in the western half; Parva 6 four times in the EAST (6.1.5; 6.20.5; 6.41.8; 6.77.20). The film: Pāṇḍavas west, Kauravas east, from the first shot | the river bend, the lone thorn tree |
 | LOC_RAMA_DUEL_NEW | two generations earlier | 5.177.23 – 5.187.9 | the same plain, green, the Sarasvatī full, the thorn tree a sapling [DESIGN]; ascetics and Kurus stand and watch (5.183.11) | the river bend |
 | LOC_SHALVA_GATE_NEW | "I do not want you" | 5.172.1 – 5.173.1 | seen from inside: a bright gate, one small figure going out [DESIGN] | the gate |
 | LOC_AMBA_RIVER_NEW | her years; the crooked river; the fire | 5.187.18 – 5.188.18 | seasons pass and she does not move; a river full only in the rains (5.187.34–40); of the pyre only the wood she gathers and the faces of the seers [DESIGN] | the bank |
 | LOC_STHUNA_HOUSE_NEW | a house people avoid | 5.192.20 – 5.193.45 | lime and clay, high wall, smoke with a smell of parched rice (5.192.21); later garlands and flags (5.193.31–32) | the wall and gate |
+
+## 3B. The places of Film 2A, Parva 6 (Bhīṣma)
+
+The design is in `../05_Design_Registers_P05-18/03_SETS_LOCATIONS.md`, Part II. **North is at the top of the map: Pāṇḍavas west, Kauravas east, river north [river: DESIGN].** Morning sun behind the Kauravas, evening sun behind the Pāṇḍavas.
+
+| PLACE | STATE | WINDOW (CE) | HOW IT LOOKS NOW | NEVER CHANGES |
+|---|---|---|---|---|
+| LOC_HASTINAPURA_CHAMBERS | two old men | 6.2.1 – 6.13.50 | night, one lamp; Vyāsa comes and goes | the carved screen |
+| LOC_HASTINAPURA_CHAMBERS | Sañjaya back from the field | 6.14.1 – 6.16.20 ; 6.61.1 – 6.61.23 ; 6.72.1 – 6.72.26 ; 6.79.1 – 6.79.9 ; 6.85.1 – 6.85.13 ; 6.115.1 – 6.115.6 | "Bhīṣma is killed" (6.14.3): dust on Sañjaya's clothes; each time we come back the lamp is lower [DESIGN] | the same |
+| LOC_KURU_PLAIN | before the first arrow | 6.16.21 – 6.42.30 | green, clean colours; a meteor breaks on the rising sun, dust, small bells (6.19.36–42) | the thorn tree; the river bend; K24, one tripod mark |
+| LOC_KURU_PLAIN | days 1 to 3 | 6.43.1 – 6.55.132 | brown paths in the green; a red-streaked dusk with thousands of torches (6.55.131–132) | the same |
+| LOC_KURU_PLAIN | days 4 to 7 | 6.56.1 – 6.82.51 | dust, cars without wheels, a flag in the thorn tree [DESIGN] | the same |
+| LOC_KURU_PLAIN | days 8 and 9 | 6.83.1 – 6.102.78 | by night the earth shines like the autumn sky (6.92.75); by day dry yellow storm light [DESIGN]; the thorn tree broken [DESIGN] | the same |
+| LOC_KURU_PLAIN | day 10 | 6.104.1 – 6.114.112 | clear dawn (6.104.2); white light that turns to gold; so many things on the ground that the horses walk [DESIGN] | the same |
+| LOC_HIRANVATI_CAMP | nights of the war | 6.46.1 – 6.46.38 ; 6.60.74 – 6.60.77 ; 6.82.52 – 6.82.56 ; 6.103.10 – 6.103.101 | fewer lamps each time; on the seventh night music, and nobody speaks of the war (6.82.54–55) | the moat; one coloured edge for each king's tent |
+| LOC_KAURAVA_CAMP | nights of the war | 6.60.78 – 6.61.25 ; 6.93.1 – 6.93.32 ; 6.94.19 – 6.94.20 | more lamps each time, until the golden ride (6.93.29–32) | the south gate |
+| LOC_BHISHMA_TENT_NEW | four visits | 6.61.24 – 6.64.18 ; 6.76.3 – 6.77.10 ; 6.93.33 – 6.94.20 ; 6.103.53 – 6.103.83 | white cloth, one lamp, one low bed; the king's golden seat is carried in and out (6.93.34) [the carrying: DESIGN] | the flap opens to the west; three camera places |
+| LOC_KURU_ARROWBED | the evening | 6.114.81 – 6.115.65 | where he fell, on the plain itself; head to the east (6.114.81); sky dark, sun without light (6.115.8–10) | the place; no tree, no hill |
+| LOC_KURU_ARROWBED | the morning after | 6.116.1 – 6.116.51 | a fresh trench (6.115.50), guards, garlands; both families without mail round him (6.116.5–6); the stream on his right (6.116.22–24), the north side | the same |
+| LOC_KURU_ARROWBED | one man comes | 6.117.1 – 6.117.34 | empty; the guards sent away (6.117.7) | the same |
 
 ## 4. Places waiting for their scenes
 
 These places have a design in the Location Bible. Their state row is written when their scene is written from the CE.
 
 - **Before the war:** nothing waits any more; the rows are in §3A.
-- **The war and after:** `LOC_KURU_ARROWBED`, `LOC_BANYAN_NIGHT`, `LOC_PANDAVA_CAMP_NIGHT`, `LOC_DVAIPAYANA_LAKE`, `LOC_SAMANTAPANCHAKA` (already seen empty in B11), `LOC_OGHAVATI`, `LOC_GANGA_VYASA`, `LOC_STRI_FIELD`, `LOC_GANGA_TIRTHA`, `LOC_FOREST_HERMITAGE`, `LOC_KRISHNA_FOREST`, `LOC_WEST_ROAD`, `LOC_SEA_SHORE`, `LOC_HIMALAYA_SNOW`, `LOC_SVARGA`, `LOC_NARAKA_ROAD`.
+- **The war and after:** `LOC_KURU_ARROWBED` (again from 12.47 to 13.154), `LOC_BANYAN_NIGHT`, `LOC_PANDAVA_CAMP_NIGHT`, `LOC_DVAIPAYANA_LAKE`, `LOC_SAMANTAPANCHAKA` (already seen empty in B11), `LOC_OGHAVATI`, `LOC_GANGA_VYASA`, `LOC_STRI_FIELD`, `LOC_GANGA_TIRTHA`, `LOC_FOREST_HERMITAGE`, `LOC_KRISHNA_FOREST`, `LOC_WEST_ROAD`, `LOC_SEA_SHORE`, `LOC_HIMALAYA_SNOW`, `LOC_SVARGA`, `LOC_NARAKA_ROAD`.

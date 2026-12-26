@@ -125,5 +125,5 @@ def build(pno):
     return bool(problems)
 
 if __name__ == '__main__':
-    todo = sys.argv[1:] or sorted(re.search(r'P(\d\d)', p)[1] for p in glob.glob(os.path.join(HERE, 'registers_P*.py')))
+    todo = sys.argv[1:] or sorted(re.search(r'registers_P(\d\d)\.py', p)[1] for p in glob.glob(os.path.join(HERE, 'registers_P*.py')))
     sys.exit(max([build(p) for p in todo] or [0]))

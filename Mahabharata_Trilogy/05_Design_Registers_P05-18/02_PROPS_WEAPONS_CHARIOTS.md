@@ -1,10 +1,15 @@
-# 02 · Props, weapons, chariots, banners · Parva 5 (Udyoga), Film 2A
+# 02 · Props, weapons, chariots, banners · Parvas 5–6, Film 2A
 
 What this file is for: every object of the Udyoga that must look the same each time it is on screen. Objects that already have a sheet in `../05_Design_Registers_P01-04/02_PROPS_WEAPONS_CHARIOTS.md` keep it; here only what this parva adds.
 
 Marks: **CE** = said by the verse. **[DESIGN]** = our choice where the CE is silent. **NOT CE** = star or Appendix passage, or later tradition: do not design it. Keyword list of all cards: `generated/P05_G3_PROP_REUSE.md`.
 
+
+**Two parts:** Part I is Parva 5 (Udyoga), Part II is Parva 6 (Bhīṣma).
+
 ---
+
+# PART I · Parva 5 (Udyoga)
 
 ## A. Chariots (CHR_)
 
@@ -131,3 +136,90 @@ Never quote the one list against the other on screen.
 - **Barbarika, his three arrows, his head:** not in the CE at all.
 - **Aravan's or anyone's human sacrifice before the war:** not in the CE of this parva.
 - **The garland of lotuses that no king will take from Ambā, hung on Drupada's gate:** not in the CE.
+
+---
+
+# PART II · Parva 6 (Bhīṣma)
+
+Generated list with every card: `generated/P06_G3_PROP_REUSE.md` (28 props). Section numbers go on from Part I. Where Part I left a **[WAR SLOT: 6–9]**, this part fills it with what Parva 6 says; Parvas 7–9 may still add.
+
+## 7. War slots now filled
+
+| Slot | What Parva 6 says | Verse |
+|---|---|---|
+| Bhīṣma's car | **silver**, with white horses | 6.16.40–41 |
+| Bhīṣma's banner | a great palm. Golden in 6.16.41, silver decked with gold in 6.44.48 and 6.45.25, with **five stars** in 6.17.18 and 6.44.48; "five palms high" in 6.56.21 | as listed |
+| → **rule for the build** | silver trunk and blades, edged with gold, five gold stars above the crown. In low sun it reads gold, at noon silver: both words of the CE are true | [DESIGN from the CE] |
+| Bhīma's banner | a **lion of gold** | 6.45.32–33; 6.91.70 |
+| Dhṛṣṭadyumna | car covered in gold, horses the colour of doves, **kovidāra tree** | 6.50.89 |
+| Abhimanyu | tawny horses, **golden karṇikāra tree** | 6.45.7–8; 6.111.31 |
+| Duryodhana's banner | the jewelled elephant (*nāga*), "blazing", cut down on day six | 6.17.25; 6.75.13–14 |
+| Duryodhana's elephant | lotus-coloured, gold girth, armour, in the middle of the Kurus | 6.20.7 |
+| Aśvatthāman | the lion's tail | 6.17.21 |
+| Droṇa | the golden altar with the water-pot, and a bow; red horses; a golden car | 6.17.24; 6.20.11 |
+| Bhūriśravas | the sacrificial post; a great bow the colours of the rainbow | 6.70.9, 12 |
+| Śikhaṇḍin | "an inauspicious banner"; the CE does not say what is on it | 6.103.74, 78 |
+| Arjuna's banner | not caught in any tree, risen like a comet, many-coloured, divine, with the ape | 6.67.3 |
+| Yudhiṣṭhira's car | like Indra's, set with gold and gems; a very white umbrella with an ivory frame | 6.22.5–6 |
+
+**Banners that fall in this parva, and come back.** Bhīṣma's palm (day 1, 6.45.24–25; and on day 10, 6.114.23). Bhīma's lion (day 1, 6.45.32–33; day 8, 6.91.70). Duryodhana's elephant (day 6, 6.75.13–14). The CE never shows a new one being put up. [DESIGN]: each man has a second one in his camp; the new one is a little less worn than the car. On day ten Bhīṣma's palm is cut and **stays down**.
+
+## 8. The conches, all in one place
+
+Built already for 1A and 1B: Pāñcajanya, Devadatta. The ten named in 6.23.14–18 sound once, one after another (K25). No other scene names them again.
+
+| Man | Conch | CE |
+|---|---|---|
+| Kṛṣṇa | Pāñcajanya | 6.23.15 |
+| Arjuna | Devadatta | 6.23.15 |
+| Bhīma | Pauṇḍra, the great one | 6.23.15 |
+| Yudhiṣṭhira | Anantavijaya | 6.23.16 |
+| Nakula, Sahadeva | Sughoṣa, Maṇipuṣpaka | 6.23.16 |
+| Bhīṣma | he roars like a lion and blows his conch: it is not named | 6.23.12 |
+
+When Yudhiṣṭhira comes back from his walk, the conches are "white as cow's milk" (6.41.104). At the bed of arrows the Pāṇḍavas' conches are in nets of gold (6.115.17).
+
+## 9. New weapons and tools
+
+| Prop | What the CE gives | Rule |
+|---|---|---|
+| PR_CHAKRA_WAR, day 3 | a good hub, bright as the sun, edge like a razor, raised in his arm (6.55.86); called *sudarśana* (55.89) | the same wheel as A26 and A30. He gets back on the car **with it** (55.101). It is not thrown |
+| PR_KRISHNA_WHIP, day 9 | the driver's whip, in his hand, when he runs with no weapon but his arms (6.102.53–54) | an ordinary horse whip: worn wood, leather [DESIGN]. It must be seen in his hand from day one |
+| Yellow silk | both leaps (6.55.88; 6.102.57) | a second copy with a long free end for the leap; heavy raw silk so that it trails and does not flutter [DESIGN] |
+| Bhīma's sword and bull-hide shield, day 2 | a matchless shield with golden stars and half-moons (6.50.25) | hangs inside his car from day one |
+| Dhṛṣṭadyumna's shield and sword, day 1 | broad, shining, a hundred moons (6.49.30) | |
+| Mace, Bhīma's | "terrible, like a gate-bar"; he drags it (6.19.32) | the six-edged mace of Maya's gift (2.3; 5.50.24) |
+| Uttara's goad and lance | they fall from his hands when he falls (6.45.39) | the elephant's hook with a red cloth tied on it, a gift from Uttarā [DESIGN: say so in the script] |
+| Śalya's spear | all iron, like a snake (6.45.38) | seen leaving the hand, never arriving |
+| Bhagadatta's spear | gold on the shaft; Ghaṭotkaca catches it in the air and breaks it over his knee (6.91.59–62) | a breakaway copy |
+| Irāvat's axe and sword | he cuts the rākṣasa's body again and again (6.86.61) | |
+| The healing herb | "*viśalyakaraṇī*", and then he is free of the arrows' pain (6.77.10) | a small dark bundle in a leaf; no glow. **He gives it to the man who insults him** |
+| Bhīṣma's last weapons | bow after bow is cut; a spear, cut in five (6.114.24–29); later a second spear, cut in three, then a gold-decked shield and a sword; the shield is broken in a hundred pieces before he can step down from the car (114.62–65) | five bows on the car's rack at dawn of day ten; the audience can count them go |
+
+## 10. The bed, the pillow, the water
+
+| Prop | CE | Rule |
+|---|---|---|
+| PR_ARROWBED | not one finger's breadth of the body without an arrow (6.114.80); he falls from the car with his head to the **east** (114.81); he does not touch the ground (114.84) | one built bed, two states: dusk, morning. White fletching, dark reed. We never see where the shafts meet the body: cloth, hair, light |
+| PR_PILLOW | the kings bring fine soft pillows (6.115.33); he laughs a little and says they do not suit this bed (115.34); three sharp arrows lift the head (115.42) | silk pillows from X_KING tents, then three plain arrows. Hold the pile of silk pillows in the edge of the frame until the end |
+| The trench | he asks for it round him (6.115.50) | dug in the night; at dawn the earth is fresh |
+| Physicians' tools | "with all their tools" (6.115.51); paid, honoured, sent home (115.52–55) | trays with cloth over them |
+| Water jars and food | brought by the kings, not taken (6.116.11–13) | bronze jars with drops on them |
+| PR_WATER_ARROW | one shining arrow; the earth on the **right** side; a clean, cool, sweet-smelling stream (6.116.22–24) | real water, no glow. A stream, not a fountain show |
+| The lamps of the ride | gold, scented oil (6.93.30–31) | forty hero lamps, the rest by light |
+| *sarvatobhadra* seat | gold, with a precious cover, in Bhīṣma's house (6.93.34) | |
+
+## 11. Clothes with a meaning
+
+- **Black deerskin and muñja grass** (6.16.37–38): ten great lords dressed like men before a sacrifice. Only on the first morning. When each of them falls in 2B and 3A, a scrap of the grass is still on the mail [DESIGN].
+- **White** belongs to one man on the field. On the first morning he is "like the risen moon" (6.16.40). No other white turban in the Kuru lines [DESIGN].
+- **The mail that comes off.** Yudhiṣṭhira before the war (6.41.7). The five and Kṛṣṇa on the ninth night (6.103.53). Everyone at the bed (6.115.27; 6.116.5). Three times the same small sound of a buckle [DESIGN].
+- **Upper cloths in the air** when the water rises (6.116.27): the old sign of wonder. The last time both sides do one thing together.
+
+## 12. What the CE does not have
+
+- No flower, sign or face on Śikhaṇḍin's banner. No golden arrows set apart for the five.
+- No wheel torn from a broken chariot: Kṛṣṇa's wheel is his own (6.55.86, 89).
+- No conch called Gaṅgā's. Bhīṣma's conch has no name in this parva.
+- No Hanumān speaking from the banner in this parva; only the ape as a sign (6.67.3) [the promise is 3.150].
+- No water from Gaṅgā in person when the arrow opens the earth (6.116.22–24).
