@@ -13,6 +13,8 @@ NOTES = HERE.parent / "05_Master_Read_P05-18"
 P = {
     "05": dict(lab="Udyoga", name="Udyoga Parva", film="Film 2A (Parvas 5–6)",
                ce="CE 5.1–5.197 (197 adhyāyas, 6,063 verses)", gg="Ganguli Sections I–CXCIX"),
+    "06": dict(lab="Bhishma", name="Bhīṣma Parva", film="Film 2A (Parvas 5–6)",
+               ce="CE 6.1–6.117 (117 adhyāyas, 5,406 verses)", gg="Ganguli Sections I–CXXIV"),
 }
 
 
