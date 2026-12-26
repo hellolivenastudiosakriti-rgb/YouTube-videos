@@ -5,8 +5,9 @@ Step 1 of the screenplay work for Films 2A, 2B, 3A and 3B. Every event of the CE
 | File | Parva | CE range | Film | Status |
 |---|---|---|---|---|
 | `SCENE_SPINE_P05_Udyoga.md` | Udyoga | 5.1–5.197 | 2A | done · 180 cards · every verse covered |
+| `SCENE_SPINE_P06_Bhishma.md` | Bhīṣma | 6.1–6.117 | 2A | done · 197 cards · every verse covered |
 
-- ID prefix: `UD` Udyoga. The middle number is the act in the master bible.
+- ID prefix: `UD` Udyoga, `BH` Bhīṣma. The middle number is the act in the master bible.
 - Tags and card format: as in the README of `../04_Scene_Spine_P01-04/`, with one addition: "⚠ CE knot" marks two CE places that do not say the same; both are respected.
 - Only "Lines (CE)" may be spoken as dialogue. Anything written to connect scenes is marked [BRIDGE] in the screenplay and states no fact.
 - The cards come from `../06_Master_Bibles_P05-18/` (Part C of each bible) and were compared again with the BORI CE e-text, line by line. The e-text is © BORI and is not copied here; only verse numbers and short renderings are given.

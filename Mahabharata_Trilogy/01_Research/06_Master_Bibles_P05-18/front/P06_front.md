@@ -35,7 +35,7 @@
 - "**These are not Śikhaṇḍin's arrows**" (6.114.55–60).
 - "**The hearts of all of us fell with Bhīṣma**" (6.114.83).
 - "**Let the war end with me**" (6.116.46). The CE gives Duryodhana no answer.
-- "**A kingdom worse than hell, got by killing those who must not be killed, or the hardships of the forest: which would be my good deed?**": Arjuna, face down, before the second leap (6.102.35–36).
+- "**To kill those who must not be killed, and a kingdom with hell at its end; or the pains of life in the forest: which would be my good deed?**": Arjuna, face down, before the second leap (6.102.35–36).
 - "**Come, come, my rival**" (6.117.8), with one arm round Karṇa (117.7).
 - "Where dharma is, there is victory": Bhīṣma's last word to Karṇa (6.117.33), after "I made the effort for peace a long, long time, and I could not do it".
 

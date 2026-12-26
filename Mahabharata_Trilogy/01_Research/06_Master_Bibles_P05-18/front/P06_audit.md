@@ -44,7 +44,7 @@ There is **no Gemini bible for Bhīṣma**. What had to be checked are our own o
 | S05 | Eight brothers fall | ◐ | The list in L01 mixes the fourteen who attack (60.24–25) with the eight who die (60.27–32) |
 | S05 | Ghaṭotkaca's roar "at night" | ✗ | It is the afternoon of day eight, right after Irāvat's death (6.87.1–6), and that is **why** he roars |
 | S06 | Irāvat | ◐ | Missing: he and his horsemen first kill five of Śakuni's brothers (86.24–43); **Arjuna's question** (92.5–9) is there and is the point of the scene |
-| S07 | The whip | ✓ | 6.102.50–70. Missing: before it, Arjuna's answer to Kṛṣṇa: "a kingdom worse than hell" (102.36) |
+| S07 | The whip | ✓ | 6.102.50–70. Missing: before it, Arjuna's answer to Kṛṣṇa: "a kingdom with hell at its end" (102.36) |
 | S08 | The tent | ◐ | Missing: the council before it, Kṛṣṇa's offer to fight himself, and that the idea to ask Bhīṣma is **Yudhiṣṭhira's** (103.13–49). Bhīṣma's list of whom he will not fight must be handled with care (103.72–73) |
 
 ### Audit 4 · Draft P3C03 "Sharshayya", S01–S04
