@@ -5,4 +5,4 @@ The same method and columns as `../02_Master_Read_P01-04/PROGRESS.md`. "L1" is t
 | # | Parva | L1 read (BORI adhyāyas) | L2 read (Ganguli sections) | Notes file |
 |---|---|---|---|---|
 | 5 | Udyoga | 5.1–5.197 (all), App. I 1–14 | I–CXCIX (all) | `notes_P05_Udyoga.md` (blocks 1–14, complete) |
-| 6 | Bhīṣma | 6.1–6.117 (all), App. I 1–5 | in progress | `notes_P06_Bhishma.md` (Part A, blocks 1–13, complete; Part B in progress) |
+| 6 | Bhīṣma | 6.1–6.117 (all), App. I 1–5 | I–CXXIV (all) | `notes_P06_Bhishma.md` (Part A, blocks 1–13; Part B; complete) |

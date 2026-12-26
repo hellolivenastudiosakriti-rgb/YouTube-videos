@@ -9,7 +9,7 @@ How to read these notes:
 
 Files read:
 * **L1** = the BORI layer of Bhīṣma: 117 adhyāyas, with the star passages in the flow of the text and the Appendix I passages (App. 1–5) read on their own.
-* **L2** = Ganguli's 125 sections (see Part B for how far the reading has come).
+* **L2** = Ganguli's 124 sections and his footnotes, all read (Part B).
 * The L1 copy was first compared with the independent BORI e-text: 11,199 constituted lines and 253 speaker lines, none missing, none extra; 44 trivial differences (word divisions, single letters).
 
 ---
@@ -319,7 +319,7 @@ Files read:
 
 **6.65 (33).** Day five: Bhīṣma's **makara** against the Pāṇḍavas' **hawk (*śyena*)**: Bhīma the beak, Śikhaṇḍin and Dhṛṣṭadyumna the eyes, Sātyaki the head, Arjuna at the neck swinging Gāṇḍīva (65.4–12). Bhīma enters the makara by the mouth (65.13). Duryodhana to Droṇa, remembering his brothers: "Teacher, you always want my good …" (65.17–19). **When Śikhaṇḍin comes before him, Bhīṣma turns away from him, remembering that he had been a woman** (65.28) [the first time in battle]; Droṇa comes to guard; Śikhaṇḍin avoids Droṇa like the fire at the end of an age (65.29–30).
 
-**6.66 (22), 6.67 (41).** Bhīṣma fights the forenoon "to bring your sons across from the fear of Bhīma" (66.1). Men wrestle with arms, fists, knees, palms (66.18–19). Arjuna with Pāñcajanya's and Gāṇḍīva's sound: **the banner "not caught by trees, like a risen comet, many-coloured, divine, with the mark of the ape"** (67.2–3) [for the design: the banner passes through trees]. The Kurus cling to each other and shelter in Bhīṣma (67.8–9). An elephant smells the scent of a rutting elephant and… (67.34); elephants drag cars locked together **like lotus nets out of a lake** (67.40).
+**6.66 (22), 6.67 (41).** Bhīṣma fights the forenoon "to bring your sons across from the fear of Bhīma" (66.1). Men wrestle with arms, fists, knees, palms (66.18–19). Arjuna with Pāñcajanya's and Gāṇḍīva's sound: **the banner "not caught by trees, like a risen comet, many-coloured, divine, with the mark of the ape"** (67.2–3) [for the design: the banner passes through trees]. The Kurus cling to each other and shelter in Bhīṣma (67.8–9). Many elephants smell the flow of rut from the scent-elephants where the masses meet (67.34); elephants drag cars locked together **like lotus nets out of a lake** (67.40).
 
 **6.68 (33), 6.69 (41).** Noon (68.12). Bhīṣma cuts Bhīma's bow, kills Sātyaki's driver; the horses bolt "with the speed of thought and wind" (68.20–27); "Catch them! hold them!" (68.29). **Aśvatthāman** hits Arjuna and Kṛṣṇa; Arjuna pierces him; he does not shake; "**He is my teacher's son, Droṇa's dearest son, a brahmin besides, and I must honour him**": Arjuna leaves him out of pity (69.3–15). **Duryodhana's jewel on a gold thread on his chest, ringed by arrows, like the sun ringed by planets** (69.19). Abhimanyu "dances", and beats **Lakṣmaṇa** (69.30–36): Kṛpa takes the boy on his car. Men fight with loosened hair, without mail, with their arms (69.39).
 
@@ -401,7 +401,7 @@ Files read:
 **6.95 (53).** Dawn. Duryodhana: "Today Bhīṣma in anger will kill the Somakas" (95.1). **Bhīṣma took the night's long lament as a dismissal; he fell into deep disgust, blamed being ruled by another (*paravācyatām*), thought long, wishing to fight Arjuna** (95.2–3). Duryodhana sees it; sets **thirty-two** divisions (*dvātriṃśat*) to guard him (95.4–5). "This is come that we thought of for heaps of years" (95.6). He repeats Bhīṣma's words on Śikhaṇḍin: "**The world knows that to please my father I gave up a wide kingdom and women**" (95.8–13). "**Let us not have the tiger killed by a wolf, by Śikhaṇḍin**" (95.15). Yudhāmanyu and Uttamaujas guard Arjuna's wheels, Arjuna guards Śikhaṇḍin (95.21–22). Arjuna to Dhṛṣṭadyumna: "Set Śikhaṇḍin before Bhīṣma today; I am his guard" (95.25).
 - Array ***sarvatobhadra*** (95.26–33). Omens: the bright sun without light; dust, blood, bones; **the horses weep** (95.45–51).
 
-**6.96 (51), 6.97 (57).** **Abhimanyu behind tawny horses**: "they thought this world had two Phālgunas" (96.17); like bees from a flowering wood (96.13). Duryodhana sends **Alambusa** (96.21–24). Draupadī's five sons ring him "like five planets the sun, the moon" (96.35–36); he unhorses all five (96.45–47). Abhimanyu; **darkness magic; "none saw Abhimanyu, nor their own, nor the others"; he answers with the sun weapon (*bhāskara*) and the whole world is light** (97.21–24). Alambusa leaves his car and flees (97.27) [he lives: killed in Droṇaparvan].
+**6.96 (51), 6.97 (57).** **Abhimanyu behind tawny horses**: "they thought this world had two Phālgunas" (96.17); like bees from a flowering wood (96.13). Duryodhana sends **Alambusa** (96.21–24). Draupadī's five sons run at him "like five planets at the sun"; pressed by them he is "like the moon among five planets at the terrible end of an age" (96.35–36); he unhorses all five (96.45–47). Abhimanyu; **darkness magic; "none saw Abhimanyu, nor their own, nor the others"; he answers with the sun weapon (*bhāskara*) and the whole world is light** (97.21–24). Alambusa leaves his car and flees (97.27) [he lives: killed in Droṇaparvan].
 - The great cars ring Abhimanyu and cut at him, "one by many" (97.29–30); **"he did there the deeds of both, his father and his uncle"** (97.31–32) [⚠ plant of 7.48: the same act, the same boy; here his father comes through "seeking his son", *putraprepsuḥ*, 97.33].
 - Sātyaki and Aśvatthāman (97.38–52).
 
@@ -465,7 +465,7 @@ Files read:
 - **The seers and the Vasus, standing in the sky: "What you have resolved, hero, is very dear to us too. Do that, great bowman: turn your mind back from the war"** (114.34–35) [**the eight Vasus of 1.91–93, his own brothers**: 1A plant pays]. A gentle, scented wind with drops; the drums of gods; a rain of flowers on Bhīṣma. **"None heard them speak, king, but Bhīṣma; and I, by the sage's power"** (114.36–38).
 - **He no longer turned to Bībhatsu** (114.40, 49). Śikhaṇḍin's nine arrows: he does not shake, "as a mountain in an earthquake" (114.41–42).
 - **To Duḥśāsana, smiling (114.50–61): "This is Pārtha, angry in battle, the great car-fighter of the Pāṇḍavas; he hits only me with many thousand arrows … These that come like the touch of thunderbolt, one unbroken line: these are not Śikhaṇḍin's arrows. That cut my vital parts, break strong mail, strike me like clubs: these are not Śikhaṇḍin's arrows. Like the touch of Brahman's staff … these are not Śikhaṇḍin's arrows. Like angry snakes, tongues out … like messengers of Yama … these are not Śikhaṇḍin's arrows. They cut my limbs as in the month of Māgha the cows: these are Arjuna's arrows, these are not Śikhaṇḍin's arrows. No other king could give me pain, but the hero with Gāṇḍīva, Jiṣṇu, whose banner is the ape."** [Refrain ×6, *neme bāṇāḥ śikhaṇḍinaḥ*: said with a smile, to the man of the hall. Whole on screen.]
-- He throws a flaming spear, cut in three (114.62–63); takes a **gold-decked shield and a sword**, "wanting one of two: death or victory"; the shield falls in a hundred pieces before he is down from the car (114.64–65). "Do not have the least fear! Run at Gāṅgeya!" (114.66). "Throw him down! Seize him! Pierce him! Drag him!" (114.79). **"There was not a finger's breadth on his limbs not pierced"** (114.80).
+- He throws a flaming spear, cut in three (114.62–63); takes a **gold-decked shield and a sword**, "wanting one of two: death or victory"; the shield falls in a hundred pieces before he is down from the car (114.64–65). Then a voice urges its own armies on, roaring like a lion: "Do not have the least fear! Run at Gāṅgeya!" (114.66) [⚠ the CE names no speaker here; Ganguli prints "king Yudhishthira"]. "Throw him down! Seize him! Pierce him! Drag him!" (114.79). **"There was not a finger's breadth on his limbs not pierced"** (114.80).
 - **"So your father, broken in pieces by arrows, by the sharp-pointed arrows of Phalguna, fell from the car, his head to the east, when little of the day was left, before the eyes of your sons"** (114.81). "Hā! Hā!" in heaven and among kings (114.82). **"When we saw the great grandfather falling, the hearts of all of us fell with Bhīṣma"** (114.83). Like Indra's banner thrown down; the earth sounded; **he did not touch the earth, held by the mass of arrows** (114.84) [pair of 5.183.11–14, eight brahmins held him above the ground in the fight with Rāma]. A divine state enters him; rain; earthquake; the sun small (114.85–86).
 - **Voices in the sky: "How will Gāṅgeya, best of all weapon-bearers, die while the sun is on its southern road?" "I am here (*sthito 'smi*)", said Gāṅgeya** (114.87–89). **Gaṅgā, daughter of Himavat, sends the great seers in the form of swans**; from lake Mānasa they come, see him, walk round him, speak to each other: "Bhīṣma is great-souled: will he end in the southern course?" and go south; he thinks: "I will not go while the sun goes south. I shall go to my own place, which was mine of old, when the sun turns north. Swans, I tell you the truth: I will hold my breath … Let the boon that my great father gave me, death at will, be true" (114.90–100) [⚠ "my own old place": he is a Vasu, 1.93].
 - The Pāṇḍavas roar (114.101); "your sons did not know what to do" (114.102); **kings led by Duryodhana sigh and weep** (114.103). **Bhīmasena slaps his arms hard and dances** (114.108). Both armies lay down weapons and stand in thought; some cry, some fall, some faint; "**others blamed the kṣatriya order, others honoured Bhīṣma**" (114.109–110). He takes up the great upaniṣad, yoga, murmuring, waiting for his time (114.112).
@@ -499,4 +499,103 @@ Files read:
 
 # Part B · Ganguli layer vs the CE
 
-(In progress.)
+Ganguli's Bhīṣma Parva has **124 sections** (I–CXXIV). It is his English of the vulgate. All 124 and his footnotes were read, after the CE. What follows is only the map and the points where he and the CE part company; where nothing is said, no difference that matters for a scene was noted.
+
+## Concordance (Ganguli section = CE adhyāya)
+
+| Ganguli | CE | Ganguli | CE | Ganguli | CE |
+|---|---|---|---|---|---|
+| I | 6.1 | XLIV | 6.42 | LXXXIV | 6.79 |
+| II | 6.2 | XLV | 6.43 | LXXXV | 6.80 |
+| III | 6.3 and 6.4 | XLVI | 6.44 | LXXXVI | 6.81 |
+| IV | 6.5 | XLVII | 6.45.1–43, then App. 4 | LXXXVII | 6.82 |
+| V | 6.6 | **XLVIII** | **App. 4 only** | LXXXVIII | 6.83 |
+| VI | 6.7 | XLIX | App. 4, then 6.45.43–63 | LXXXIX | 6.84 |
+| VII | 6.8 | L | 6.46 | XC | 6.85 |
+| VIII | 6.9 | LI | 6.47 | XCI | 6.86 |
+| IX | 6.10 | LII | 6.48 | XCII | 6.87 |
+| X | 6.11 | LIII | 6.49 | XCIII | 6.88 |
+| XI | 6.12 | LIV | 6.50 | XCIV | 6.89 |
+| XII | 6.13 | LV | 6.51 | XCV | 6.90 |
+| XIII | 6.14 | LVI | 6.52 | XCVI | 6.91 |
+| XIV | 6.15 | LVII | 6.53 | XCVII | 6.92 |
+| XV | 6.16.1–20 | LVIII | 6.54 | XCVIII | 6.93 |
+| XVI | 6.16.21–46 | LIX | 6.55 | XCIX | 6.94 and 6.95.1–25 |
+| XVII | 6.17 | LX | 6.56 | C | 6.95.26–53 |
+| XVIII | 6.18 | LXI | 6.57 | CI | 6.96 |
+| XIX | 6.19 | LXII | 6.58 | CII | 6.97 |
+| XX | 6.20 | LXIII | 6.59 | CIII | 6.98 |
+| XXI | 6.21 | LXIV | 6.60 | CIV | 6.99 |
+| XXII | 6.22.1–16 | LXV | 6.61 | CV | 6.100 |
+| **XXIII** | **App. 1 (Durgā hymn) only** | LXVI | 6.62 | CVI | 6.101 |
+| XXIV | 6.22.17–22 | LXVII | 6.63 | CVII | 6.102 |
+| XXV | 6.23 (Gītā 1) | LXVIII | 6.64 | CVIII | 6.103 |
+| XXVI | 6.24 (Gītā 2) | LXIX | 6.65 | CIX | 6.104 |
+| XXVII | 6.25 (Gītā 3) | LXX | 6.66 | CX | 6.105 |
+| XXVIII | 6.26 (Gītā 4) | LXXI | 6.67 | CXI | 6.106 |
+| XXIX | 6.27 (Gītā 5) | LXXII | 6.68 | CXII | 6.107 |
+| XXX | 6.28 (Gītā 6) | LXXIII | 6.69 | CXIII | 6.108 |
+| XXXI | 6.29 (Gītā 7) | LXXIV | 6.70 | CXIV | 6.109 |
+| XXXII | 6.30 (Gītā 8) | LXXV | 6.71 | CXV | 6.110 |
+| XXXIII | 6.31 (Gītā 9) | LXXVI | 6.72 | CXVI | 6.111 |
+| XXXIV | 6.32 (Gītā 10) | LXXVII | 6.73 | CXVII | 6.112.1–77 |
+| XXXV | 6.33 (Gītā 11) | LXXVIII | 6.74.1–17ab | CXVIII | 6.112.78–138 |
+| XXXVI | 6.34 (Gītā 12) | LXXIX | 6.74.17cd–36 | CXIX | 6.113 |
+| XXXVII | 6.35 (Gītā 13) | LXXX | 6.75 | CXX | 6.114 |
+| XXXVIII–XLII | 6.36–6.40 (Gītā 14–18) | LXXXI | 6.76 | CXXI | 6.115.1–36 |
+| XLIII | 6.41 | LXXXII | 6.77 | CXXII | 6.115.37–65 |
+| | | LXXXIII | 6.78 | CXXIII, CXXIV | 6.116, 6.117 |
+
+Rule of thumb: from XXV to XLII Ganguli = CE + 2 (the Gītā chapter = CE minus 22); from L to LXXVII = CE + 4; from LXXX to CXVII = CE + 5.
+
+## The three big blocks that are Ganguli's and not the CE's
+
+1. **XXIII: Arjuna's hymn to Durgā.** App. 1. In the CE Kṛṣṇa's word "want the fight with the bull of the Bharatas" (22.16) is followed at once by Dhṛtarāṣṭra's question who struck first (22.17). No goddess, no promise of victory before the Gītā.
+2. **XLVII (end), XLVIII, XLIX (first half): Śveta.** App. 4. Ganguli himself says in his note that this whole stretch is *regarded as an interpolation*, that Bhīṣma's count of warriors in Udyoga names no Śveta, that the Burdwan editors leave it out, and: "I myself believe them to be an interpolation". **The CE agrees with his doubt.** So on the first day: no smashed car of Bhīṣma, no voice from the sky, no Brahmā weapon, no dance of Duḥśāsana, no "commander Śveta". After Uttara falls the CE goes straight to his brother **Śaṅkha**'s anger (45.43–46).
+3. **Scattered lines, each with its star:** Kṛṣṇa's answer to Bhīṣma in the first leap, "you are the root", and Bhīṣma's word on Kaṃsa (*0204); "strike me as you please, I am your slave" (*0414); "like a dying man refusing medicine" (*0503). See the table at the head of these notes.
+
+## Points of difference that matter for a scene
+
+| Where | Ganguli | CE | Use |
+|---|---|---|---|
+| XVI | adds "the Kekaya brothers" to the leaders of the eleven armies | exactly ten names (16.33–35); eleven armies (16.44) | CE count |
+| XVII | "the chief of the Aṅgas (Karṇa's son Vṛṣaketu)" guards the easterners | only "the lord of the Aṅgas" and Kṛpa (17.28); Karṇa himself has gone out of the war (17.13) | the bracket is Ganguli's guess: **CE knot**, show no named man |
+| XVII, LXXX | Duryodhana's banner is "an elephant worked in gems" | *nāga* set with jewels (17.25; 75.15): the word can mean elephant or serpent | keep the choice already made in the banner register; do not cite Ganguli for it |
+| XXII | Bhīṣma has done "three hundred horse sacrifices" | *triṃśataḥ* = **thirty** (22.15) | thirty |
+| XXV, LI | our army is "less than sufficient" / in a later note he doubts his own choice | *aparyāptam* / *paryāptam* (23.10; 47.6, the same words said again next morning) | both senses stay open; the Hindi should leave the double edge |
+| XXXV | "I am Death" | *kāla* (33.32) | **Time**; his note 254 says "Kala here is death" and that others render Time |
+| XLIII | "I speak like a eunuch" ×4 | *klībavat* (41.37, 41.52, 41.67, 41.78) | say "like a powerless man": no slur |
+| L | Arjuna "an indifferent spectator" | *madhyastham iva*, "like a man standing in the middle" (46.16); Duryodhana says the same word to Bhīṣma on day eight (84.37) | **same Hindi in both** |
+| LIV | driver "Aśoka" | the same (50.64); Viśoka in 60.8, 73.18, 91.71, 109.23 | CE knot: use Viśoka in the film, never both |
+| LX | "having five palmyras on his standard" (he has it right in XVII and XLVI) | one palm **with five stars** (17.18; 44.48) | CE |
+| LXII | the king of Magadha is killed on day four | the same (58.44), without a name; Magadhans stand again later (77.3), and **Jayatsena** of Magadha by name (104.14; 110.31) | do not call the dead man Jayatsena |
+| LXIV | the son is "Vīrabāhu" | **Bhīmabāhu** (60.25, 60.30) | CE name; the eight dead of day four are the same eight |
+| LXXI | Arjuna's banner has "the device of a lion's tail", "a blazing mountain" | that line is *0279; the CE has the **ape-marked**, many-coloured, divine banner that no tree stops (67.3) | CE |
+| LXXXI | Bhīma has broken "our Makara array" | on day six the Kuru array is a **krauñca** (71.14), and still Duryodhana says makara (76.5) | CE knot; the word "vyūha" alone is enough |
+| LXXIV | Arjuna kills twenty-five thousand car-fighters at sunset | the same (70.31) | keep as Sañjaya's count, not as a shot count |
+| LXXXII | the Maṇḍala array "facing the west" | *pratyaṅmukhaḥ* (77.20) | **agrees with 1.5 and 20.5: the Kurus stand in the EAST and look west** |
+| XCI | the Nāga king's daughter, husband killed by Garuḍa, is given to Arjuna by Airāvata | the same (86.6–8); mother **unnamed** | CE; no name on screen |
+| XCI | Śakuni's brother "Vrishava" alone escapes | **Vṛṣaka** (86.24, 86.43) | CE |
+| XCVI | "muskets" for *nālīka* | a kind of arrow, named beside the barbed *karṇin* (91.30; 102.11) | **no gun of any kind on this field** |
+| XCVII | Arjuna, on Irāvat's death, speaks to "Vāsava" | Vāsudeva (92.2) | a slip of the print |
+| XCIX | "two and twenty divisions" | thirty-two (95.5) | CE |
+| CVIII | Bhīṣma will not strike "a vulgar fellow" | *aprasūte ca duṣprekṣye* (103.73): one with no child, one hard to look at | the list is a rule of mercy; if used, only 103.72 and the last line |
+| CXVII, CXIX | a second Suśarman | Citrasena fights a Suśarman (112.27–28) and a Suśarman stands among the Pāṇḍava men (113.38) | **CE knot:** the Trigarta king is on the other side; Ganguli's note 480 says the same, another man on the Pāṇḍava side. Leave the name out in both places |
+| CXX | not two fingers' breadth unpierced | not **one** finger's breadth (114.80) | CE |
+| CXX | "the mighty **Viṣṇu** himself" guards them | *Viṣvaksena* (114.31) | CE |
+| CXX | the sun "in the southern solstice" | *dakṣiṇāyana*, the **southern course** (114.88–96), about half a year, not one day | say "southern road", never "solstice" |
+| CXXIV | Karṇa is ready to give up "my children and my wife" for Duryodhana | wealth, body, fame (117.23) | CE |
+| CXXIV | Bhīṣma's eyes "covered with film" | his lids are shut; he opens them "by force", slowly (117.6) | CE |
+
+## What the second reading gave (seen again because Ganguli tells it at full length)
+
+* **The four nights** of Duryodhana with Bhīṣma stand out as one line of story: LXV–LXVIII (day four), LXXXI–LXXXII (day six), XCVI (day eight, afternoon), XCVIII–XCIX (day eight, night). In each, the question is the same and the king hears less.
+* **"That is proof enough"** (94.4–10) counts five scenes the audience has already seen in Films 1A and 1B: Khāṇḍava, the Gandharvas, Virāṭa's cattle, the robes, the Nivātakavacas.
+* **Bhīṣma's last speeches before the fall go to two grandsons, one on each side:** to Yudhiṣṭhira "if you want to please me, try to kill me" (111.13–15), to Duḥśāsana "these are not Śikhaṇḍin's arrows" (114.50–61). Both times he is calm.
+* **Duḥśāsana** carries the tenth day for the Kurus (106.24–43; 112.89–97) and then has to carry the news to Droṇa (115.21–25). The man who dragged Draupadī is also this. The film should not soften the first by the second, and should not hide the second.
+* **Both armies' reaction to the fall is not joy against grief**: some blame the law of the kṣatriya, some honour Bhīṣma (114.109–110). The kings led by Duryodhana weep (114.103), and soon after Bhīma slaps his arms and dances (114.108).
+* Word pictures that put a woman's body or shame beside a beaten army (71.33; 96.18) are not for the screen; the fact under them is.
+
+## Kumbhakonam (L3)
+
+Targeted checks only; the scan is poor OCR, so a word not found there proves nothing. Śveta's duel with Bhīṣma is in it, and so is the Durgā hymn (its adhyāya 23). Under the hymn its editor has a note which, as far as the damaged scan can be read, says that the hymn is found only in a printed book and not in the southern manuscripts. It was not read through, and no CE fact above rests on it.
