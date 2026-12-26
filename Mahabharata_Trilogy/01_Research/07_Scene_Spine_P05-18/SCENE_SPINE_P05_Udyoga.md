@@ -177,22 +177,28 @@ UD-08-07 · Title · TAG · CE ref
 - Kṛṣṇa is asleep. Duryodhana goes in first and sits on a fine seat at his head. Arjuna follows and stands at the hinder end of the bed, bowed, hands folded (7.5–7). Kṛṣṇa wakes and sees Arjuna first; he welcomes both and asks why they came (7.8–9).
 - ⚠ Not CE: "I did not know you had come", noticing Duryodhana second (*0034–*0038).
 - Film: Kṛṣṇa's sleep is not called a pretence in the CE. Do not wink.
+- Film: C03.1.
 
 **UD-01-09 · Duryodhana: "I came first"; the choice** · `MAIN` · CE 5.7.10–20
 - Lines (CE): Duryodhana, almost smiling: "In this war you should give me help" (7.9). "Your friendship is equal, for me and for Arjuna; and our tie with you is equal" (7.10). "And I came to you first today, Slayer of Madhu; good men stand by the one who came first" (7.11).
 - Lines (CE): Kṛṣṇa: "That you came first, king, I have no doubt; Pārtha Dhanaṃjaya I saw first" (7.13). "The younger should be given the first choice, so we have heard" (7.15). "There is a great *arbuda* of cowherds, my equals in build, known as the Nārāyaṇas, all fighters in battle" (7.16). "Let them, hard to beat in war, be the soldiers of one; and I, not fighting in the battle, my weapons laid down, on the one side alone" (7.17).
 - Arjuna chooses Keśava, who will not fight (7.19): narrated, no spoken word. Duryodhana, with thousands on thousands of fighters, thinks Kṛṣṇa has been taken from the war and is overjoyed (7.20).
 - Film: Arjuna's choice has no line in the CE. Silence, his face.
+- Lines (CE), added for C03: Kṛṣṇa 7.14 ("I will help both").
+- ⚠ *Santo bhajante pūrvasāriṇaḥ* (7.11) turns Drupada's own rule (4.9) round.
+- Film: C03.2.
 
 **UD-01-10 · Balarāma: "I cannot live a moment without Kṛṣṇa"** · `MAIN` (short) · CE 5.7.21–30
 - Lines (CE): Balarāma to Duryodhana: "What I said at Virāṭa's, at the wedding, you should know it all" (7.23). "I held Hṛṣīkeśa back and spoke, for your sake, joy of the Kurus: our tie is equal, king, I said again and again" (7.24). "Keśava did not accept that word. And I cannot bear to stand without Kṛṣṇa even for a moment" (7.25). "I am no helper of the Pārthas, nor of Duryodhana" (7.26). "Go, fight by the kṣatriya's dharma" (7.27).
 - Duryodhana embraces him and thinks the war won (7.28). Kṛtavarman gives him an akṣauhiṇī (7.29). He goes home, his friends glad (7.30).
+- Film: C03.3.
 
 **UD-01-11 · "Drive my chariot"** · `MAIN` · CE 5.7.31–36
 - Lines (CE): Kṛṣṇa: "With what thought did you choose me, who will not fight?" (7.31). Arjuna: "You are able to kill them all, no doubt; I too, alone, am able to kill them" (7.32). "But you are famous in the world, and that fame will go to you; I too want fame; that is why I chose you" (7.33). "And that you should drive my chariot has always been in my mind, a wish of many nights; please do it" (7.34).
 - Lines (CE): Kṛṣṇa: "This is fitting in you, Pārtha, that you measure yourself with me. I will be your charioteer. Let your wish come true" (7.35).
 - Together they go back to Yudhiṣṭhira with the best of the Dāśārhas (7.36).
 - Film: the reason is fame, said with a friend's honesty. The scene's surprise.
+- Film: C03.4. Arjuna's तुम for Kṛṣṇa stays (as in B05) until 6.33.41–42.
 
 ## Act 2 · Śalya's word; the Victory of Indra (CE 5.8–5.18)
 
@@ -201,6 +207,7 @@ UD-08-07 · Title · TAG · CE ref
 - Duryodhana runs ahead and has halls built on the road, bright with gems; from hall to hall Śalya is honoured like a god, until he thinks himself more than Indra (8.6–9).
 - Lines (CE): Śalya: "Which of Yudhiṣṭhira's men made these halls? Let the builders be brought; I think they deserve a gift" (8.10). Duryodhana, hidden there, shows himself. Śalya, understanding whose work it was, embraces him: "Take the thing you wish" (8.11). Duryodhana: "Be true to your word, good man; give me a boon. Be the leader of my whole army" (8.12). Śalya: "Done. What else shall I do?" Duryodhana: "It is done", again and again (8.13).
 - ⚠ Not CE: artists and games, wells, tanks and water-houses on the road (*0047–*0048); "I depend on you", "come back soon" (*0052–*0053).
+- Film: C04.1.
 
 **UD-02-02 · "It should not be done; do it, uncle"** · `MAIN` · CE 5.8.14–37
 - Śalya goes on to Upaplavya; water, guest-gift, a cow; he embraces Yudhiṣṭhira, Bhīma, Arjuna and his sister's twins (8.14–18). He praises what they bore, with "this Kṛṣṇā" (8.19–23), and tells of his promise (8.24).
@@ -209,6 +216,8 @@ UD-08-07 · Title · TAG · CE ref
 - Lines (CE): Śalya: "The pain you met at the dice, with Kṛṣṇā, and the harsh words of the Sūta's son" (8.33) … "all this pain, hero, will end in joy; do not be angry, for fate is stronger" (8.35). "Indra too, king, great as he is, had great sorrow with his wife" (8.37, sense).
 - ⚠ Not CE: Draupadī, Subhadrā and Abhimanyu greeting him (*0058); "Kṛṣṇa will be Pārtha's charioteer" said here (*0064).
 - Film: the most uncomfortable request Yudhiṣṭhira ever makes; he names it wrong himself. Pay-off in 3A (Karṇa Parva).
+- Lines (CE), added for C04: Śalya 8.36 ("even the gods have met with sorrows").
+- Film: C04.2, C04.3.
 
 **UD-02-03 · Triśiras: three faces** · `EXT` · CE 5.9.1–21
 - Yudhiṣṭhira asks how Indra and his wife suffered (9.1–2). Tvaṣṭṛ, hating Indra, makes a three-headed son who wants Indra's place: with one mouth he reads the Veda, with one he drinks wine, with one he looks at the quarters as if drinking them (9.3–5). He is mild, and his tapas is fierce (9.6). The apsarases dance and fail; he stays like a full ocean (9.7–18). Indra decides on the thunderbolt (9.19–21).
@@ -249,12 +258,15 @@ UD-08-07 · Title · TAG · CE ref
 - The seers, tired of carrying him, ask whether the mantras of the cow are an authority for him. "No" (17.8–9). Arguing, he touches Agastya's head with his foot (17.10–11).
 - Lines (CE): Agastya: "Fall, wretch, your merit spent, to the earth. For ten thousand years you will go about in the great body of a snake; when they are full you will gain heaven again" (17.15).
 - ⚠ Not CE: "you will be freed when you see Yudhiṣṭhira" said here (*0114); in the Vana it is CE (3.178.40).
+- Film: C04.3 (mirror: Śalya's voice over `P2C04S16-01`).
 
 **UD-02-12 · The Victory of Indra; Śalya goes to Duryodhana** · `EXT` with a `MAIN` tail · CE 5.18
 - Indra on Airāvata, Śacī beside him; Aṅgiras gets his name and share (18.1–8).
 - Lines (CE): Śalya: "So you too, king, will get your kingdom, as Śakra did when he had killed Vṛtra" (18.12). "A king who wants victory should hear this tale, the Victory of Śakra, when the armies are drawn up" (18.16).
 - Yudhiṣṭhira asks once more: "You will surely drive Karṇa; there you must break Karṇa's fire, with praise of me" (18.23). "I will do it as you tell me" (18.24). Śalya takes his army to Duryodhana (18.25).
 - Film: Yudhiṣṭhira, who freed that snake himself (B17), hears this tale and the text gives him no word about it. Only his face [BRIDGE].
+- ⚠ Indra too "lived unknown", *ajñātavāsaś ca kṛtaḥ* (18.10): the word that is 1B's title.
+- Film: C04.3 (the tail, 18.10–25).
 
 ## Act 3 · The armies come in; the priest before the Kurus (CE 5.19–5.21)
 
@@ -263,15 +275,20 @@ UD-08-07 · Title · TAG · CE ref
 - To Duryodhana: Bhagadatta with Cīnas and Kirātas, golden as a karṇikāra grove (19.14–15); Bhūriśravas, Śalya (19.16); Kṛtavarman's men in wood-flower garlands (19.17–18); Jayadratha (19.19–20); Sudakṣiṇa with Yavanas and Śakas (19.21–22); Nīla of Māhiṣmatī (19.23); the two kings of Avanti (19.24); five Kekaya brothers (19.25); others: **eleven** (19.26–27).
 - There is no room in Hāstinapura even for the chiefs (19.28); the camps spread from the Five Rivers to the Gaṅgā (19.29–31). The priest sees this army (19.32).
 - Film: the best "armies gather" image of the parva; the old envoy walks through it.
+- Narration (CE), exact: Vaiśaṃpāyana: 5.19.6; 5.19.28.
+- Film: C05.1.
 
 **UD-03-02 · The priest speaks: "do not let the time pass"** · `MAIN` · CE 5.20
 - Lines (CE): Priest: "Dhṛtarāṣṭra and Pāṇḍu are known as the sons of one man; their father's wealth is equal for them, no doubt" (20.4). "Dhṛtarāṣṭra's sons have got their father's wealth; why have Pāṇḍu's sons not got it?" (20.5). "They have put behind them all the wrong done before; those bulls of the Kurus want only peace with the Kurus" (20.12). "On one side eleven armies come together; on the other, long-armed Dhanaṃjaya of many forms" (20.18). "Give what should be given, by dharma and by the agreement; do not let this time pass you by" (20.21).
+- Film: C05.2.
 
 **UD-03-03 · Karṇa cuts in; Bhīṣma: "we shall eat dust"** · `MAIN` · CE 5.21
 - Lines (CE): Bhīṣma: "By good luck all the Pāṇḍavas are well, with their kin" (21.2). "You have said the truth, all of it, no doubt; but your words are too sharp, from your being a brahmin, I think" (21.4).
 - While he speaks, Karṇa breaks in, looking at Duryodhana (21.8). Lines (CE): Karṇa: "Out of fear Duryodhana would not give even a last foot of ground; by dharma he would give the whole earth, even to an enemy" (21.12). Let them live out the term in the forest as they promised, then live without fear at Duryodhana's side (21.13–14).
 - Lines (CE): Bhīṣma: "What use is your talk, Rādheya? Remember that deed, when Pārtha alone beat six chariot-warriors in battle" (21.16). "If we do not do what this brahmin said, we shall surely be killed by him in battle and eat dust" (21.17).
 - Dhṛtarāṣṭra calms Bhīṣma, scolds Karṇa (21.18); he will send Sañjaya; he honours the priest and sends him back the same day (21.19–21).
+- ⚠ Drupada sent the priest to split them (6.8–10); after one speech Bhīṣma and Karṇa quarrel before the kings (21.8–18).
+- Film: C05.2.
 
 ## Act 4 · Sañjaya's embassy (CE 5.22–5.32)
 

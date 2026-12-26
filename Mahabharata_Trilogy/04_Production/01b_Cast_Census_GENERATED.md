@@ -10,13 +10,13 @@ Source: `01_Cast_and_Look_Bible.md` · generator: `tools/mbx.py census`
 | Looks (age + costume states) | 200 | 219 | 102 | **430** |
 | **Reference sheets to make** (group sheet = 1) | 189 | 207 | 96 | **406** |
 | VFX design boards (no face sheet) | 2 | 2 | 0 | **3** |
-| Extras crowd-type sheets | 33 | 52 | 20 | **74** |
+| Extras crowd-type sheets | 33 | 53 | 21 | **75** |
 | Creature / animal / emblem sheets | 23 | 21 | 18 | **43** |
 | Tier T1 characters | 18 | 18 | 18 | **18** |
 | Tier T2 characters | 36 | 34 | 33 | **52** |
 | Tier T3 characters | 45 | 55 | 26 | **109** |
 
-**Grand total reference images (characters + extras + creatures): 523** (+ 3 VFX design boards).
+**Grand total reference images (characters + extras + creatures): 524** (+ 3 VFX design boards).
 
 ## 2. Production order — sheets that must exist BEFORE each part starts
 
@@ -3244,6 +3244,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 * `X_KURU_BRIDE` (P1) — Dhṛtarāṣṭra's daughters-in-law: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: young royal wives in silk and gold, gathered around Gāndhārī; six varied individuals, full body.`
 * `X_KURU_RANI` (P2) — The Kaurava princes' wives, years later: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: queens of about thirty-five to fifty in heavy silk and gold: the same women as X_KURU_BRIDE; six varied individuals, full body.`
 * `X_GOPA` (P2) — The king's cowherds, Samaṅga among them: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: herdsmen in short undyed cotton, staffs, flutes, brass bells, garlands on festival days; they sing, dance and play well; six varied individuals, full body.`
+* `X_NARAYANA` (P2, P3) — The Nārāyaṇas, Kṛṣṇa's cowherd army: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: tall well-made cowherds, all of Kṛṣṇa's build, dark-blue cloth, plain bronze helmets, long spears held upright; from behind any one of them could be he; six varied individuals, full body.`
 * `X_GAVADHYAKSHA` (P2) — The overseer of Virāṭa's cattle: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: a stout man of fifty-five in good cotton with a green border, a knotted tally-cord at the belt, a carved staff; six varied individuals, full body.`
 * `X_MALLA` (P2) — Wrestlers from every quarter: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: hundreds of huge wrestlers with lions' shoulders, waists and necks, scrubbed clean, proud; tight cloths in many colours, dust on the hands; six varied individuals, full body.`
 * `X_WEDDING_KINGS` (P2) — The kings on their way to the wedding: `photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: eight or ten kings and hill princes in travelling silk and garlands, umbrellas over them: a great bow, a golden chariot, a dark young man, a wide-eyed hill prince; six varied individuals, full body.`

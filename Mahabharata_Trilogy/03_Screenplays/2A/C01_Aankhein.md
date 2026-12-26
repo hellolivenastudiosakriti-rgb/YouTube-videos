@@ -39,7 +39,7 @@
 | Dhṛtarāṣṭra | look DHR_C (voice VOX_02) | 6.2.3, 7 |
 | Vyāsa | look VYA_B (voice VOX_18) | 6.2.1–6 |
 | Children, old men and women | X_CITIZEN: only children and the old | 6.1.7, 25 |
-| Two armies, far off | X_SOLDIER_PANDAVA, X_SOLDIER_KAURAVA | 6.1.3–6, 24 |
+| Two armies, far off | X_SOLDIER_PANDAVA, X_SOLDIER_KURU | 6.1.3–6, 24 |
 
 | Set | Props |
 |---|---|

@@ -707,6 +707,7 @@
 | X_KURU_BRIDE | Dhṛtarāṣṭra's daughters-in-law | P1 | young royal wives in silk and gold, gathered around Gāndhārī (2.52.27, 32) |
 | X_KURU_RANI | The Kaurava princes' wives, years later | P2 | queens of about thirty-five to fifty in heavy silk and gold (3.226.20; 3.227.23; 3.228.24; 3.231.8): the same women as X_KURU_BRIDE [DESIGN: the colours of Dhṛtarāṣṭra's house, black, crimson and gold] |
 | X_GOPA | The king's cowherds, Samaṅga among them | P2 | herdsmen in short undyed cotton, staffs, flutes, brass bells, garlands on festival days; they sing, dance and play well (3.228.2; 3.229.7–8) |
+| X_NARAYANA | The Nārāyaṇas, Kṛṣṇa's cowherd army | P2,P3 | tall well-made cowherds, all of Kṛṣṇa's build ("my equals in build", 5.7.16), dark-blue cloth, plain bronze helmets, long spears held upright; from behind any one of them could be he [DESIGN: dress] |
 | X_GAVADHYAKSHA | The overseer of Virāṭa's cattle | P2 | a stout man of fifty-five in good cotton with a green border, a knotted tally-cord at the belt, a carved staff (4.33.7) [dress DESIGN] |
 | X_MALLA | Wrestlers from every quarter | P2 | hundreds of huge wrestlers with lions' shoulders, waists and necks, scrubbed clean, proud (4.12.13–14); tight cloths in many colours, dust on the hands [DESIGN] |
 | X_WEDDING_KINGS | The kings on their way to the wedding | P2 | eight or ten kings and hill princes in travelling silk and garlands, umbrellas over them (3.248.7; 3.249.6–8): a great bow, a golden chariot, a dark young man, a wide-eyed hill prince [DESIGN: no names on screen] |
