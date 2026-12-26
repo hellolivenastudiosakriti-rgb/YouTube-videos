@@ -614,16 +614,20 @@ UD-08-07 · Title · TAG · CE ref
 - Lines (CE): "The victor breeds enmity; the beaten man lies in pain; the man at peace sleeps well, having given up both victory and defeat" (70.59). "A man who has made an enemy always sleeps badly, with a restless mind, as in a house with a snake" (70.60).
 - The dogs over meat: the tail, the growl, the answer, the backing off, the teeth, the bark, then the fight; the stronger eats; among men it is no different (70.70–72).
 - Film: the thesis of the whole war in its gentlest man's mouth. The dogs can be seen at the edge of the camp while he speaks.
+- Lines (CE), added for C11: Kṛṣṇa 70.5. Yudhiṣṭhira 70.48; 70.72.
+- Film: C11.1.
 
 **UD-08-02 · "I will go to the hall of the Kurus"** · `MAIN` · CE 5.70.79–93
 - Lines (CE): Kṛṣṇa: "For the good of you both I will go to the hall of the Kurus" (70.79, sense). "If I could win peace there without giving up your cause, my merit would be great, king, a deed of great fruit" (70.80, sense). "I would free from the noose of death the angry Kurus and Sṛñjayas, the Pāṇḍavas, the sons of Dhṛtarāṣṭra, and this whole earth" (70.81, sense).
 - Lines (CE): Yudhiṣṭhira: "It is not my wish, Kṛṣṇa, that you go to the Kurus: Suyodhana will not do your word, however well it is spoken" (70.82). Kṛṣṇa: "I know the evil of Dhṛtarāṣṭra's son, great king; but we shall be beyond blame before all the kings of the world" (70.85, sense). If they do him any wrong, he would burn all the Kurus (70.87, sense).
 - Film: he says it himself: he goes to try, and to leave no blame.
+- Film: C11.2.
 
 **UD-08-03 · "A kṣatriya does not beg"** · `MAIN` (short) · CE 5.71
 - Lines (CE): Kṛṣṇa: "Your mind rests on dharma; theirs rests on enmity" (71.2, sense). He was killed the day he lost his shame (71.21, sense). "I will go, king, and cut away the doubt of all the world, of those who are of two minds about Duryodhana" (71.25, sense).
 - What Duryodhana said when they left for the forest: they have nothing of their own now; not even name and clan will be left (71.15–16).
 - He looks for war in every way; the signs say so: beasts and birds cry terribly at nightfall, fire takes on dreadful colours (71.34–35). Make ready (71.36).
+- Film: C11.2 (71.34–36 as pictures).
 
 **UD-08-04 · Bhīma speaks for peace; Kṛṣṇa teases him** · `MAIN` · CE 5.72–5.75
 - Lines (CE): Bhīma: "Speak in such a way, Madhusūdana, that there is peace for the Kurus; do not frighten them with war" (72.1, sense). The eighteen kings who destroyed their own kin (72.11–17). "We will all go low, Kṛṣṇa, and follow Duryodhana; but let the Bharatas not be destroyed" (72.20, sense).
@@ -631,17 +635,22 @@ UD-08-07 · Title · TAG · CE ref
 - Lines (CE): Bhīma: "See these two, heaven and earth … if they rushed together in anger like two rocks, I would hold them apart with my arms" (74.7–8, sense). "It is only friendship, Madhusūdana, it is only pity: I bear all these pains, so that the Bharatas may not be destroyed" (74.18, sense).
 - Lines (CE): Kṛṣṇa: "I spoke from affection, wanting to know your heart; not to blame you, nor from learning, nor from anger" (75.1, sense). "In this war, Bhīmasena, the load is on you; Arjuna must hold up the yoke" (75.18, sense).
 - Film: 73.17, 75.20 use the word *klība*; do not make it a joke (compare 5.157.6; 6.24.3). 73.5–11 can be seen, silent, as flashes from 1B.
+- Lines (CE), added for C11: Bhīma 72.23; 74.17. Kṛṣṇa 73.16; 73.22.
+- ⚠ **The Gītā's opening, rehearsed as a joke:** *kr̥payā* 73.3 / 6.23.28; *nimittāni viparītāni* 73.16 / 6.23.31; *kaśmala* 73.17 / 6.24.2; *uttiṣṭhasva viṣādaṁ mā kr̥thāḥ* 73.22 / 6.24.3 *uttiṣṭha*; *na me sīdanti … na mamodvepate* 74.17 / 6.23.29 *sīdanti … vepathuḥ*; 75.12 / 6.24.48. Arjuna is sitting there, and Bhīma says "great is the pity in Arjuna" (72.23).
+- Film: C11.3.
 
 **UD-08-05 · Arjuna and Kṛṣṇa: the field and the rain** · `MAIN` (short) · CE 5.76–5.77
 - Lines (CE): Arjuna: "When I saw them beaten by adharma and sent out to the forest, that Suyodhana became one whom I must kill, Vārṣṇeya" (76.15, sense). He does not trust him, like seed sown in salt ground (76.19, sense).
 - Lines (CE): Kṛṣṇa: "A field made clean by the farmer's work and full of juice will never bring fruit, son of Kuntī, without rain" (77.2, sense). "I will do all that a man's effort can do; but I can in no way do the work of fate" (77.5, sense).
 - Film: 77.5 is the key to the whole embassy: he speaks as a man.
+- Film: C11.4.
 
 **UD-08-06 · Nakula; Sahadeva: "act so that there is war"** · `MAIN` · CE 5.78–5.79
 - Nakula: men think one way in the forest, another in hiding, another in the open; speak softly first, then of what they should fear (78.6–11).
 - Lines (CE): Sahadeva: "What the king has said is the eternal dharma. But act in such a way, tamer of foes, that there is war" (79.1). "Even if the Kurus wish for peace with the Pāṇḍavas, even so, Dāśārha, join war with them" (79.2). "Having seen Pāñcālī brought so to the hall and tormented, Kṛṣṇa, how could my anger rest without Suyodhana's death?" (79.3). "If Bhīma and Arjuna, Kṛṣṇa, and the Dharma king keep to dharma, I leave dharma and want to fight with him in battle" (79.4).
 - Sātyaki agrees; a lion-roar from all the fighters (79.5–9).
 - Film: the youngest and quietest breaks. Nobody expected it.
+- Film: C11.4.
 
 **UD-08-07 · Draupadī: the hair in her left hand** · `MAIN` · CE 5.80
 - Thin with grief, praising Sahadeva and Sātyaki, cast down to see Bhīma quiet, her eyes full (80.1–3).
@@ -651,38 +660,50 @@ UD-08-07 · Title · TAG · CE ref
 - Lines (CE): "If Bhīma and Arjuna are poor men, Kṛṣṇa, who long for peace, my old father will fight, with his sons, the great chariot-fighters" (80.37). "My five sons, great in courage, will fight the Kurus, Madhusūdana, with Abhimanyu in front" (80.38). "If I do not see Duḥśāsana's dark arm cut off and covered with dust, what peace is there for my heart?" (80.39). "Thirteen years have passed while I waited, holding my anger in my heart like a blazing fire" (80.40). She weeps aloud, shaking (80.42–43).
 - Lines (CE): Kṛṣṇa: "Soon, Kṛṣṇā, you will see the Bharata women weeping" (80.44, sense). "Mount Himavat may move, the earth may split in a hundred pieces, the sky may fall with its stars: my word will not be empty" (80.48). "I promise you the truth, Kṛṣṇā: hold back your tears. You will soon see your husbands with their enemies killed, and with their fortune" (80.49).
 - ⚠ Not CE: the hair "open", unbound since the hall, or to be bound only with blood.
-- Film: **KEY.** 80.26 and 58.21 are the CE's whole witness for the cry: "in my mind". 80.48 = 3.13.117 (B05): the same Hindi. The hair is "softly gathered" (*mṛdusaṃhāra*), not wild.
+- Film: **KEY.** 80.26 and 58.21 are the CE's whole witness for the cry: "in my mind". The last quarter of 80.48 (*na me moghaṁ vaco bhavet*) is that of 3.13.117 (B05): the same Hindi for it; the rest of the two verses differs. The hair is "softly gathered" (*mṛdusaṃhāra*), not wild.
+- Lines (CE), added for C12: Draupadī 80.41. Kṛṣṇa 80.45.
+- Film: C12.1, C12.2.
+- ⚠ *kā śāntir hr̥dayasya me* (80.39) returns: 3.28.12, 16 (Draupadī); 5.88.69 (Kuntī); 5.132.18, 34 (Vidurā); 7.50.33–36 (Arjuna, four times, for Abhimanyu). One Hindi: "मेरे हृदय को कैसी शांति?"
 
 **UD-08-08 · The chariot at the edge of winter** · `MAIN` · CE 5.81.1–29
 - The month of Kaumuda, under Revatī, at autumn's end, when the crops are full (81.6–7). He bathes, worships the sun and the fire, touches a bull's back, goes round the fire (81.8–10). Lines (CE): Kṛṣṇa to Sātyaki: "Put on my chariot the conch, the wheel and the mace, the quivers and the spears, and all the weapons" (81.12, sense). "Duryodhana is wicked, and Karṇa, and Subala's son; even a common enemy is not to be despised by a strong man" (81.13, sense).
 - The chariot: like the fire at the end of time, two wheels like moon and sun, half-moons, moons, fish, beasts, birds, flowers and gems, tiger-skins, Sainya, Sugrīva, Meghapuṣpa and Balāhaka, the king of birds on the banner (81.15–20). Clouds part, the dust lies down, beasts and birds go round to the right (81.22–26); seers circle him (81.27–29).
 - ⚠ Not CE: praise verses from the bards (stars of 5.81).
+- Film: C12.3.
 
 **UD-08-09 · "Tell my mother"; Arjuna's word; Bhīma's roar** · `MAIN` · CE 5.81.30–57
 - They walk with him. Yudhiṣṭhira embraces him (81.36). Lines (CE): Yudhiṣṭhira: "She who raised us from childhood, a woman without strength … ask after her health, Janārdana" (81.37–39, sense). "Embrace her, and tell her of the Pāṇḍavas again and again" (81.41, sense). "Will that time come, Kṛṣṇa, that change of days, when I can put my mother, who is in pain, in happiness?" (81.43, sense). "As we went out she ran after us, poor woman, wanting her sons; we left her weeping and went to the forest" (81.44, sense).
 - Lines (CE): Arjuna: "If he gives it, honouring you and not grudging it, that will be dear to me, long-armed one, and they will be freed from a great fear" (81.51–52, sense); if not, he will make an end of the kṣatriyas (81.53, sense). Bhīma trembles with rage and roars; the bowmen shake; the animals foul themselves (81.54–56).
 - Film: the same Bhīma who asked for peace.
+- Film: C12.3.
 
 **UD-08-10 · The seers on the road; the signs** · `MAIN` (short) · CE 5.81.58–5.82.12
 - Shining seers on both sides of the path (81.60–61). Lines (CE): Jāmadagnya, embracing him: "Gods and gods' seers want to see the kṣatriyas met … and you, the truth, Janārdana" (81.65–67, sense). "Go without hindrance, hero; we shall see you in the hall" (81.72, sense).
 - Thunder from a clear sky; the eastward rivers turn back; fires blaze; the earth shakes; wells and pots overflow; dust and dark; a great sound without a body; a south-west wind breaks trees in Hāstinapura (82.4–10). Where he passes, a kind wind and flowers, a road without thorns (82.11–12).
+- Film: C12.4.
 
 **UD-08-11 · Vṛkasthala in the red evening** · `MAIN` (short) · CE 5.82.13–29
 - Women throw wild scented flowers (82.13–14). Villages rich in cattle, glad people (82.15–17). At Vṛkasthala, in the evening red, he gets down for the evening prayer; Dāruka frees the horses (82.20–22). Lines (CE): Kṛṣṇa: "For Yudhiṣṭhira's work we shall stay here tonight" (82.23, sense). He visits the brahmins' houses and eats with them (82.25–29).
 - Film: Vṛkasthala is one of the five villages asked for (31.19).
+- Film: C13.1.
 
 **UD-08-12 · The gifts, and what they are for** · `MAIN` · CE 5.83–5.85
 - The city talks of nothing else; pavilions on the road; Keśava does not even look at them (83.1–18). Dhṛtarāṣṭra counts the gifts: sixteen golden chariots, eight elephants, slave women and men, woollens, skins from Cīna, a jewel that shines by day and night, a mule-car (84.6–13); all his sons but Duryodhana will go out to meet him (84.14); Duḥśāsana's house for him (84.18–20).
 - Lines (CE): Vidura: "You do not want to give this for the sake of dharma, nor because you love him … this is a trick, a lie, a cover, giver of great gifts" (85.7–8, sense). "The five Pāṇḍavas want only five villages, king; and you do not want to give them those; who then will make peace?" (85.9, sense). "You want to win the long-armed Vārṣṇeya with wealth, and by this means to split him from the Pāṇḍavas" (85.10, sense). "Except for a full pot of water, except for the washing of the feet, except for the asking after his health, Janārdana will want nothing else" (85.13, sense). "You are their father, king; they are your sons; you are old, they are children to you" (85.17, sense).
 - Film: the slave women and men stay a line in a list, as in 2.45–2.48; never shown as a parade.
+- ⚠ **Vṛkasthala, one of the five villages asked for (31.19; 80.7), is where Duryodhana builds the best jewelled hall (83.16);** Kṛṣṇa does not look at it (83.18). And the house chosen for him is Duḥśāsana's (84.19), the day after 80.36.
+- Film: C13.1, C13.2.
 
 **UD-08-13 · "I will bind Janārdana"** · `MAIN` · CE 5.86
 - Duryodhana: Vidura is right; give him nothing; he will think we honour him out of fear (86.1–6). Bhīṣma: honoured or not, he will not be angry; do what he says (86.8–11).
 - Lines (CE): Duryodhana: "There is no way, king, that I could share this whole fortune with them, grandfather, as long as I live" (86.12, sense). "Hear this great work that I have resolved: I will bind Janārdana, the last refuge of the Pāṇḍavas" (86.13, sense). "When he is bound, the Vṛṣṇis will be mine, and the earth, and the Pāṇḍavas; he will be here tomorrow morning" (86.14, sense).
 - Lines (CE): Dhṛtarāṣṭra: "Do not speak so, protector of the people; this is not the eternal dharma" (86.17, sense). "Hṛṣīkeśa is an envoy, and our kinsman, and dear to us; he has done the Kurus no wrong; how can he deserve to be bound?" (86.18, sense). Bhīṣma: "This dull son of yours is caught by ruin, Dhṛtarāṣṭra" (86.19, sense); he gets up in great anger and goes (86.23).
+- ⚠ Duryodhana himself: Kṛṣṇa is the most venerable god of the three worlds, "this I know in every way" (86.5), just before the plan.
+- Film: C13.2.
 
 **UD-08-14 · The city empties its houses** · `MAIN` · CE 5.87
 - Bhīṣma, Droṇa and Dhṛtarāṣṭra's sons except Duryodhana go out (87.3). No one stays at home, not a woman, an old man or a child (87.7); great houses full of women seem to sway with their weight (87.9); his horses can hardly move (87.10). The white house, three courts (87.11–12); the blind king rises (87.13–14); the golden seat; cow, honey-mixture, water (87.18–19); he jokes with the Kurus as kin do (87.20). Then to Vidura's house (87.22–26).
+- Film: C13.3.
 
 **UD-08-15 · Kuntī: "a ball in my hand"** · `MAIN` · CE 5.88
 - She takes him round the neck and cries aloud, thinking of her sons (88.2–4). How did boys used to drums and soft beds sleep to the cries of beasts (88.9–17)? She asks after each (88.18–41). Lines (CE): Kuntī: "Without Nakula for the falling of an eyelash I could not rest, hero; and today, see, I am alive" (88.41, sense). "Draupadī is dearer to me than all my sons, Janārdana" (88.42). "This is the fourteenth year, tamer of foes, that I have not seen Draupadī, truthful of speech, worn out with grief for her sons" (88.46, sense). "Beside Kṛṣṇā, neither Bībhatsu nor Yudhiṣṭhira, neither Bhīmasena nor the twins are dear to me, since I saw her brought to the hall" (88.48, sense). "I had no greater pain before than that" (88.49, sense).
@@ -692,23 +713,34 @@ UD-08-07 · Title · TAG · CE ref
 - Kṛṣṇa consoles her: carried like a lotus from lake to lake (88.91); her sons have conquered sleep and hunger; the strong love the ends, not the middle (88.94–96). She tells him to do what he thinks right, without harm to dharma, without deceit (88.100–101).
 - ⚠ Not CE: a *ṭaṅka* or toy; only "playing, a ball in my hand".
 - Film: the long private scene of the embassy. The ball is a one-second flash of her childhood (compare 1.104).
+- Lines (CE), added for C14: Kuntī 88.9; 88.69; 88.74. Kṛṣṇa 88.90; 88.98.
+- ⚠ *dhanaṁ dhūrtair iva* (88.61): "as rogues (at dice) give away wealth"; Ganguli reads otherwise ("Like a wealthy man … in gift"). *kā śāntir hr̥dayasya me* 88.69 = 80.39. Kṛṣṇa's 88.90 gives Kuntī Draupadī's own sentence of 80.20.
+- Film: C14.1.
 
 **UD-08-16 · "You do not love us, and we are not in need"** · `MAIN` · CE 5.89.1–33
 - Duryodhana's house: three courts, a mansion like a cloud (89.2–3). He rises; Kṛṣṇa sits on a golden couch with many covers (89.6–8), refuses the food (89.11). Duryodhana, soft at first, false at the end, with a word to Karṇa: why do you not take it? (89.12–15)
 - Lines (CE): Kṛṣṇa: "Envoys eat when their purpose is done, and take honour then. When my purpose is done, Bhārata, you shall honour me with my ministers" (89.18). "Food is to be eaten out of love, or in need; and you do not please us, king, nor are we in need" (89.25). "Who hates them hates me; who follows them follows me; know that I am become one self with the Pāṇḍavas, who walk in dharma" (89.28). "All this food, spoiled by the wicked, is not to be eaten by me; only the steward's is to be eaten, so I think" (89.32).
 - Film: he **sits**, he refuses only the food (the old draft P2C07 has him standing).
+- Lines (CE), added for C14: Duryodhana 89.13; 89.14.
+- ⚠ By the rule of guests Duryodhana offers "house and kingdom" (89.9).
+- Film: C14.2.
 
 **UD-08-17 · Vidura's clean food; "the singer among the deaf"** · `MAIN` · CE 5.89.34–5.91.22
 - Droṇa, Kṛpa, Bhīṣma and Bāhlika come and offer their houses (89.35–36); he thanks them (89.37). Vidura brings clean food; the brahmins first (89.39–41).
 - Night. Lines (CE): Vidura: "This coming of yours, Keśava, is not well thought out" (90.1, sense). "Where good words and bad are taken as the same, Madhusūdana, a wise man should not speak there, like a singer among the deaf" (90.12, sense). "Your going down into the middle of all those wicked men sitting together does not please me, Kṛṣṇa" (90.15, sense).
 - Lines (CE): Kṛṣṇa: "Whoever would free this whole earth, going to ruin with its horses, chariots and elephants, from the noose of death, would win the highest dharma" (91.5, sense). "If a man tries with all his power for a work of dharma and cannot do it, he has won its merit; I have no doubt of this" (91.6, sense). "Pulling a friend back from a wrong act, even by the hair, a man is blamed by no one, if he tried as far as he could" (91.11, sense). "Let not the foolish and the unfriendly say: Kṛṣṇa could have held back the angry Kurus and Pāṇḍavas, and he did not" (91.16, sense). He lies down on a soft bed (91.22).
 - ⚠ Not CE: greens, a banana peel, Vidura's wife.
+- ⚠ *ā keśagrahaṇāt* (91.11): the same word as 80.24 *keśagraha*, for the opposite act.
+- Film: C14.3.
 
 **UD-08-18 · Into the hall** · `MAIN` · CE 5.92
 - Bards, conch and drum wake him (92.4–5). Duryodhana and Śakuni come while he is at his prayers (92.7–9). He puts on the Kaustubha (92.13); Vidura gets on his chariot; Duryodhana and Śakuni behind; Sātyaki and Kṛtavarman (92.15–17). The swept road; women on the railings (92.19–25). He enters holding Vidura's hand and Sātyaki's (92.32). The blind king rises, and then the thousands of kings on every side (92.34–36).
 - Standing, he sees the seers in the sky, and says to Bhīṣma: they have come to see the assembly of earth; while they are not seated no one can sit (92.40–43, sense).
 - Seats: Karṇa and Duryodhana on **one** seat, not far from Kṛṣṇa; Vidura on a jewelled stool with white deerskin, touching Kṛṣṇa's seat (92.47–50).
 - He shines in yellow, dark as the flax flower, like a jewel set in gold (92.52). Then everything is silent, every mind gone to Govinda; no man anywhere says anything (92.53).
+- Lines (CE), added for C15: Kṛṣṇa 92.42; 92.43.
+- ⚠ Duḥśāsana gives Sātyaki a seat (92.47).
+- Film: C15.1.
 
 **UD-08-19 · The speech: "peace lies in you, king, and in me"** · `MAIN` · CE 5.93
 - Lines (CE): Kṛṣṇa: "That there may be peace between the Kurus and the Pāṇḍavas, Bhārata, without the striving of heroes: to try for this I have come" (93.3, sense). "Peace lies in you, king, and in me, lord of the earth. Set your sons in the way, Kauravya; I will set the others" (93.13, sense). "In war, great king, a great ruin is seen; in ruin on both sides, king, what dharma do you see?" (93.28). "If the Pāṇḍavas are killed in battle, or your own strong sons, what happiness will you find? Tell me that, bull of the Bhāratas" (93.29). "Save this world, king; let these creatures not perish" (93.33, sense).
@@ -717,6 +749,8 @@ UD-08-07 · Title · TAG · CE ref
 - Lines (CE): to the court: "Where dharma is killed by adharma, and truth by untruth, while they look on, there those who sit in the hall are killed" (93.48). "Where dharma, pierced by adharma, comes to a hall, and they do not cut out its arrow, there those who sit in the hall are pierced" (93.49, sense).
 - Lines (CE): "The Pārthas stand ready to serve you; they stand ready to fight, those tamers of foes. Whatever is best for you, king, stand by that" (93.61). All the kings honoured it in their hearts; no one stepped forward to speak (93.62).
 - Film: the answer to the dice hall, thirteen years late, in the same hall: he looks at the place where she stood. 93.61ab = 29.50ab.
+- ⚠ **93.49 = 2.61.69, letter for letter:** Vidura's verse in the dice hall comes back in the same hall as the Pāṇḍavas' message (93.47). 93.38 begins like Kuntī's 88.9 (*bālā vihīnāḥ pitrā te*).
+- Film: C15.2.
 
 ## Act 9 · The seers' tales; the refusal; the binding plot; the laugh of lightning (CE 5.94–5.129)
 
@@ -724,6 +758,7 @@ UD-08-07 · Title · TAG · CE ref
 - Into the silence Rāma Jāmadagnya tells of a king who asked every morning if anyone was his better in battle (94.5–8). Brahmins name two men on Gandhamādana; he finds them thin, their veins standing out (94.11–18). They offer roots, water, a seat; there is no battle here (94.19–22). Nara takes a fistful of reeds; the sky turns white with them; the king falls at his feet (94.23–30).
 - Lines (CE): Dambhodbhava: "Is there any man, śūdra, vaiśya, kṣatriya or brahmin, who is my better or my equal in battle, bearing arms?" (94.7, sense). Nara: "Be a friend of brahmins, be of dharma; do not do this again" (94.31, sense). Rāma: "So, before the string is laid on Gāṇḍīva, best of bows, leave your pride, king, and go to Dhanaṃjaya" (94.37, sense). Nara and Nārāyaṇa: know them, great king, as Arjuna and Keśava (94.42, sense).
 - Film: thirty seconds are enough. Series: whole, with the names of the weapons and what the struck do (94.38–40).
+- Film: C15.3. Series: S35.
 
 **UD-09-02 · Kaṇva: Mātali goes down to find a husband for his daughter** · `EXT` · CE 5.95–5.97
 - Lines (CE): Kaṇva: "Suyodhana, do not think 'I am strong'; the strong are seen by the stronger, bull among men" (95.9, sense).
@@ -739,11 +774,14 @@ UD-08-07 · Title · TAG · CE ref
 **UD-09-05 · Garuḍa under one arm** · `EXT` with `MENTION` in the film · CE 5.103.1–35
 - Lines (CE): Garuḍa: "With one part of my wing I carry you, and I am not tired: think slowly, friend, who is the strong one here?" (103.17, sense). Viṣṇu: "Garuḍa, you think yourself strong, and you are very weak … bear this one right arm of mine" (103.19–21, sense). He falls, dazed, under it (103.22–25), begs pardon (103.26–29).
 - Lines (CE): Kaṇva: "So you too, son of Gāndhārī, live only as long as you do not come upon Pāṇḍu's sons in battle, little son" (103.31, sense).
+- Film: C15.4 (8 s of inlay).
 
 **UD-09-06 · He slaps his thigh** · `MAIN` · CE 5.103.36–38
 - Duryodhana sighs, knits his brows, looks at Rādheya and laughs aloud; he slaps his thigh, like an elephant's trunk (103.36–37).
 - Lines (CE): Duryodhana: "As the Lord made me, great seer, as it will be and as my way is, so I act; what will talk do?" (103.38, sense).
 - Film: the third time for that thigh: 2.63 (Bhīma's oath), 3.11 (Maitreya's curse), here. One match cut.
+- ⚠ The whole gesture of 2.63.11–12 again: he looks at Rādheya and laughs (103.36), then the thigh "like an elephant's trunk" (103.37).
+- Film: C15.4.
 
 **UD-09-07 · Nārada begins; the vaiśvāmitra test; the black ear** · `EXT` · CE 5.104–5.105
 - Dhṛtarāṣṭra's hall hears what obstinacy does (104.5–7). Dharma tests Viśvāmitra: a hundred years with the hot food on his head (104.8–18). The pupil Gālava presses him about the fee.
@@ -775,6 +813,8 @@ UD-08-07 · Title · TAG · CE ref
 - The four give him their truth; he rises as each speaks (120). Lines (CE): Śibi: "I would give up life and kingdom and joys, king, but never truth; by that truth go to heaven" (120.10, sense).
 - The Grandfather: by pride alone you were thrown down (121.10–16, sense). Nārada, to Duryodhana: leave pride and anger; make peace (121.18–20, sense).
 - ⚠ CE knot: the Ādi's Yayāti (1.81–88) has no Mādhavī and no smoke; both tellings are CE.
+- Lines (CE), added for C15: Nārada 121.19.
+- Film: C15.4 (8 s of inlay).
 
 **UD-09-14 · "I am not my own man"** · `MAIN` (short) · CE 5.122.1–4
 - Lines (CE): Dhṛtarāṣṭra: "Lord, it is as you say, Nārada; I too wish it so, but I am not the master, lord" (122.1). To Kṛṣṇa: "I am not my own man, father; what is done is not dear to me. Try, long-armed Kṛṣṇa, to win over my fool Duryodhana" (122.3–4, sense).

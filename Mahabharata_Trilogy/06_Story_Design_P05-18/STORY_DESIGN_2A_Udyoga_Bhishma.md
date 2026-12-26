@@ -393,7 +393,7 @@ How to read a note:
   - Draupadī: "I, that same woman, seized by the hair, was tormented in the hall while Pāṇḍu's sons looked on, and while you lived, Keśava" (5.80.24); "I longed for you in my mind: 'Save me, Govinda!'" (5.80.26, sense);
   - "This, lotus-eyed one, was dragged by Duḥśāsana's hand; remember it at every moment, when you wish for peace with the enemy" (5.80.36);
   - "If Bhīma and Arjuna are poor men, Kṛṣṇa, who long for peace, my old father will fight, with his sons" (5.80.37, sense); "Thirteen years have passed while I waited, holding my anger in my heart like a blazing fire" (5.80.40);
-  - Kṛṣṇa: "Mount Himavat may move, the earth may split in a hundred pieces, the sky may fall with its stars: my word will not be empty" (5.80.48). **The same Hindi as B05** (3.13.117);
+  - Kṛṣṇa: "Mount Himavat may move, the earth may split in a hundred pieces, the sky may fall with its stars: my word will not be empty" (5.80.48). **The last clause in the same Hindi as B05** (3.13.117: only its last quarter is the same);
   - Yudhiṣṭhira: "As we went out she ran after us, poor woman, wanting her sons" (5.81.44, sense);
   - Arjuna's last word to him (5.81.51–53, sense).
 - **Beats:** HOOK@42: the hair.
