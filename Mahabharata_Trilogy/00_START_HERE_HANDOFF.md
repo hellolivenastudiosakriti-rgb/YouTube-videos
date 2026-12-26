@@ -517,7 +517,7 @@
    - 1B ka poora zip Captain ko diya (`Mahabharata_1B_Complete_25Dec2026.zip`), 1A wale zip ke dhaanche mein.
    - Parva 5–18 ka film-naksha: `00_PLAN_P05-18_FILMS.md` (2A = 5+6, 2B = 7, 3A = 8–10, 3B = 11–18). **Captain ne 26 Dec ko pakka kiya.** Purane naam (Film 2, Film 3, Part 4) ki chaabi usi file mein.
 
-**Ab ka kadam:** Film 1A aur 1B poori; series S01–S31 poori. Parva 5 (Udyoga) ka poora padhna ho gaya: `01_Research/05_Master_Read_P05-18/`; uski master bible: `01_Research/06_Master_Bibles_P05-18/`; uska scene spine (180 cards, har shlok kisi card mein): `01_Research/07_Scene_Spine_P05-18/`. uske design registers: `05_Design_Registers_P05-18/` (112 kirdaar, 25 sets, 28 props; Kuru sabha mein Krishna ke din ka baithne ka naksha pakka); Look Bible mein 10 naye looks ("Film 2A"), Continuity Bible 00–07 mein Udyoga jud gaya. Parva 6 (Bhīṣma) ka bhi poora padhna ho gaya aur uski master bible ban gayi (`MASTER_BIBLE_P06_Bhishma.md`). Bhīṣma ka scene spine bhi ban gaya (197 cards, har shlok kisi card mein: `SCENE_SPINE_P06_Bhishma.md`). Bhīṣma ke registers bhi ho gaye (har register file mein Part II: 76 kirdaar, 7 sets, 28 props), Look Bible mein 11 naye looks aur 7 naye bheed-group, Continuity Bible 00–07 mein Parva 6 jud gaya. Pakka: Pāṇḍava pashchim mein, Kaurava poorab mein. Agla: Film 2A ka Story Design (Parva 5 + 6), phir screenplay C01 se. OTT lines (A12–A36, lagbhag 1,700 shlok; A13 mein 1.127.12–13) Captain ke kehne par hi.
+**Ab ka kadam:** Film 1A aur 1B poori; series S01–S31 poori. Parva 5 (Udyoga) ka poora padhna ho gaya: `01_Research/05_Master_Read_P05-18/`; uski master bible: `01_Research/06_Master_Bibles_P05-18/`; uska scene spine (180 cards, har shlok kisi card mein): `01_Research/07_Scene_Spine_P05-18/`. uske design registers: `05_Design_Registers_P05-18/` (112 kirdaar, 25 sets, 28 props; Kuru sabha mein Krishna ke din ka baithne ka naksha pakka); Look Bible mein 10 naye looks ("Film 2A"), Continuity Bible 00–07 mein Udyoga jud gaya. Parva 6 (Bhīṣma) ka bhi poora padhna ho gaya aur uski master bible ban gayi (`MASTER_BIBLE_P06_Bhishma.md`). Bhīṣma ka scene spine bhi ban gaya (197 cards, har shlok kisi card mein: `SCENE_SPINE_P06_Bhishma.md`). Bhīṣma ke registers bhi ho gaye (har register file mein Part II: 76 kirdaar, 7 sets, 28 props), Look Bible mein 11 naye looks aur 7 naye bheed-group, Continuity Bible 00–07 mein Parva 6 jud gaya. Pakka: Pāṇḍava pashchim mein, Kaurava poorab mein. Film 2A ka Story Design ban gaya: `06_Story_Design_P05-18/` (48 sequences, 3h22, interval 1:47 par, series S32–S43). Agla: screenplay C01 se, `03_Screenplays/2A/` mein. OTT lines (A12–A36, lagbhag 1,700 shlok; A13 mein 1.127.12–13) Captain ke kehne par hi.
 
 **आपकी तरफ़ से अभी बाकी:**
 - CE की उलझनें (दोनों Story Design फ़ाइलों का सेक्शन 7)।
@@ -534,7 +534,7 @@
 1. This file.
 2. `01_Research/04_Scene_Spine_P01-04/README.md` — the card format and the rules. Then the four `SCENE_SPINE_P0x_*.md` files. **These are the working base for everything that follows.**
 3. `05_Design_Registers_P01-04/README.md` — characters, props, sets, creatures, reusable kits, and the seven continuity flags.
-4. `06_Story_Design_P01-04/README.md`, then the two `STORY_DESIGN_*.md` files — the films sequence by sequence. **The screenplay follows these.**
+4. `06_Story_Design_P01-04/README.md`, then the two `STORY_DESIGN_*.md` files — the films sequence by sequence. **The screenplay follows these.** For Film 2A: `06_Story_Design_P05-18/`.
 5. `03_Screenplays/README.md`, then `03_Screenplays/1A/A01_Sarpasatra.md` to `A05_Kashi_aur_Amba.md` — the first CE screenplays and the model for every other sequence.
 6. `01_Research/03_Master_Bibles_P01-04/README.md` — the CE-only story bibles (the spines were cut from Part C of these).
 7. `01_Research/02_Master_Read_P01-04/00_REPORT.md` — what was read, how, and the five Gemini audits (`audit_*_bible.md`).
@@ -692,6 +692,7 @@ The full trailer scene list for both films is in the private file `past_decision
 | Scene spines, 716 cards, every verse covered | `01_Research/04_Scene_Spine_P01-04/` + `check_coverage.py` | Done |
 | Design registers: characters and ages, props/chariots/banners, sets, creatures, reusable kits, generated reuse lists | `05_Design_Registers_P01-04/` + `tools/build_registers.py` | Done |
 | Story Design Document 1A/1B: sequences, beat/drop maps, characters, mirrors, series tables, CE knots, not-shown lists | `06_Story_Design_P01-04/` + `tools/check_story.py` | Done |
+| Story Design Document 2A (धर्मक्षेत्र): 48 sequences, beat/drop map, new faces, series table S32–S43, CE knots, not-shown list | `06_Story_Design_P05-18/` + `tools/check_story.py` | Done |
 | Screenplay | `03_Screenplays/1A/` (new files; the old `Part*` files there are pre-CE, see `03_Screenplays/README.md`) | **1A done:** A01–A36 (0:00–3:15: the first half, then A17–A36). **Series 1A done:** S01–S15 and S00 (`03_Screenplays/Series_1A/`). **1B:** `03_Screenplays/1B/`, **B01–B42 done (complete)**. **Series 1B:** `03_Screenplays/Series_1B/`, S16–S31 done (25 Dec) |
 
 ### 5. Next step: the screenplay
