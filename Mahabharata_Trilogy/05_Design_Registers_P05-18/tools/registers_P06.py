@@ -92,7 +92,7 @@ SETS = [
  ('LOC_HASTINAPURA_CHAMBERS', "Dhṛtarāṣṭra's rooms", 'BH-01-03..BH-01-07, BH-02-01..BH-02-09, BH-03-01..BH-03-04, BH-04-01, BH-08-02, BH-08-07, BH-09-06, BH-10-04, BH-13-01'),
  ('LOC_HIRANVATI_CAMP', 'The Pāṇḍava camp at night', 'BH-06-01, BH-06-02, BH-07-09, BH-09-11, BH-09-21, BH-11-12..BH-11-14, BH-11-17, BH-11-18'),
  ('LOC_KAURAVA_CAMP', 'The Kaurava camp at night; the streets with lamps', 'BH-03-05, BH-07-09, BH-08-06, BH-09-21, BH-10-16, BH-10-17, BH-11-01'),
- ('LOC_BHISHMA_TENT_NEW', "Bhīṣma's tent: four visits of Duryodhana, one of the five and Kṛṣṇa",
+ ('LOC_BHISHMA_TENT', "Bhīṣma's tent: four visits of Duryodhana, one of the five and Kṛṣṇa",
   'BH-08-08, BH-08-10, BH-08-11, BH-09-12, BH-09-13, BH-10-18..BH-10-20, BH-11-15, BH-11-16'),
  ('LOC_NAGA_PALACE', "The Nāga world where Irāvat grew up (told)", 'BH-10-05'),
 ]

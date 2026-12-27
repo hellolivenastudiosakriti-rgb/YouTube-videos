@@ -38,12 +38,12 @@
 | Vidura | look VID_B | 5.85; 5.87.22–26 |
 | Duryodhana | look DUR_D | 5.83.12–17; 5.86 |
 | Bhīṣma | look BHS_C | 5.86.7–23; 5.87.3–15 |
-| Droṇa; Kṛpa | looks DRO_C; KRP_B (silent) | 5.87.3 |
+| Droṇa; Kṛpa | looks DRO_C; KRP_A (silent) | 5.87.3 |
 | Villagers; citizens; women on the balconies | X_CITIZEN | 5.82.14, 25–29; 5.87.4–10 |
 
 | Set | Props |
 |---|---|
-| `LOC_VRIKASTHALA_NEW`: a village street at red evening, ripe rice; behind it an empty pavilion of jewels | wild flowers; four horses let loose |
+| `LOC_VRIKASTHALA`: a village street at red evening, ripe rice; behind it an empty pavilion of jewels | wild flowers; four horses let loose |
 | `LOC_HASTINAPURA_COURT` at night | an open casket: a gem that shines by itself |
 | `LOC_HASTINAPURA_CITY`: the king's road; then the white house, three courts | balconies heavy with people |
 
@@ -59,7 +59,7 @@ The same rules as C01. Two places on one night: every cut goes from something gi
 
 ### C13.1 · वृकस्थल की लाल साँझ
 
-`[UD-08-11] [CE 5.82.13–29, 5.83.1–18] EXT. LOC_VRIKASTHALA_NEW — RED EVENING · 0:45:00`
+`[UD-08-11] [CE 5.82.13–29, 5.83.1–18] EXT. LOC_VRIKASTHALA — RED EVENING · 0:45:00`
 
 **⏱ 0:30 · इंटेंसिटी 5**
 

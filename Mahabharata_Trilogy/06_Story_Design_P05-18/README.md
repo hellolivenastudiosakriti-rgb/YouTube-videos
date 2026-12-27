@@ -53,4 +53,4 @@ It must end with `problems: none`. Every run rewrites `generated/`; do not edit 
 
 ## Next step
 
-The screenplay of 2A, `../03_Screenplays/2A/`, from C01.
+Done 27 Dec: the screenplay of 2A, `../03_Screenplays/2A/` (C01–C48, 202:00), its production (`P2C07`–`P3C03`) and the Continuity Bible. Next: the series episodes S32–S43 (`../03_Screenplays/Series_2A/`), then the Story Design of Film 2B (Parva 7) in this folder.

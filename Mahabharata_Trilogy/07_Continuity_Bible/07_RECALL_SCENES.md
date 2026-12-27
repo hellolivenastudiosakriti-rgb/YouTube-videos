@@ -172,6 +172,40 @@ CE verses in the last column are the later places that speak of the moment.
 | P1C06S43-01…08 | Śiśupāla and the discus | SHP_A, KRS_A | 3.15.3; 5.22.25–28; 5.128.47 |
 | P1C06S45-02…08 | the crystal floor; the pool; the laughter | DUR_C, DUR_F, BHM_D | P1C06S47, S49 (used, warped); P1C06S46 |
 
+### 2.4 Film 2A: locked for Films 2B, 3A and 3B
+
+| SHOT | WHAT IT HOLDS | LOOKS | COMES BACK IN |
+|---|---|---|---|
+| P2C07S11-04 | the head and the feet of the bed; he chooses the feet | ARJ_I, KRS_B | 6.33.41–42: used in C31, `P3C01S11-05` |
+| P2C07S43-03 | a lake by night, hard as glass; one wheel rolling on it | — | **9.29–9.30** (he hides in that water). The same face of the water, no name said here |
+| P2C07S44-05 | a long chest with today's garlands; something inside seems to breathe | — | **8.66.5–6** (the snake-mouthed arrow that lies in sandal powder) |
+| P2C07S44-08 | the bow, the quiver, the sword on the gold floor; feet going away | KRN_D | 6.117 (`P3C03S22-03`, he comes with bare hands); **7.1–7.5** (he takes them up) |
+| P2C07S53-01 | her loose hair in her own left hand | DRP_F | 8.61; 10.16; Parva 11 |
+| P2C07S75-03 | the laugh of lightning, figures as high as a thumb | KRS_K | 6.33 (`P3C01S10-08`): **this one stays the smaller** |
+| P2C08S05-03 | a great plain, empty: wind in grass | — | his list of the sacrifice of weapons (5.139.29–51): each spoon and each cup is a death, a checklist for Parvas 6 to 11 |
+| P2C08S06-05, 06, 07, 08 | the dream without sound: white turbans, a golden dish, a car drawn by camels going south | YUD_G, BHM_G, ARJ_I, KRS_K, ASW_B, KRP_B, KTV_A, BHS_C, DRO_C, DUR_D, KRN_D | 9; 10; 11; 18: who wore white is who lives |
+| P2C08S09-05 | one locked shot: his shade slides away from her | KUN_D, KRN_U | 11.27 (she tells her sons) |
+| P2C08S30-04 | a pupil lays down his bow and walks to his teacher | BHS_W, PRM_A | 6.41 (`P3C02S02-05`, `P3C02S03-01`: the same height of the camera) |
+| P2C08S30-08 | eight hold him in the air, above the ground | BHS_W, X_VASU_VIPRA, GNG_A | 6.114.84 (`P3C03S11-05`: now arrows hold him); 6.114.34 (`P3C03S08-04`: the same faces in the sky) |
+| P2C08S47-03 | "place my car between the two armies" | ARJ_H, KRS_C | the lens of `P2C06S54-01` (B36). The same place on the plain in 11 and 14 |
+| P2C08S48-09, 10 | he sits down in the lap of the car; the bow slides along the wood | ARJ_H | the lens of `P2C06S46-05` (B34). **8.67; 16.8** (the hands that can hardly string the bow) |
+| P3C01S10-08 | "I am Time" | ARJ_H | 11; 16; 18 |
+| P3C02S04-04 | Droṇa tells the king how he can be killed | DRO_D, YUD_NM | **7.164–7.165** (he hears something very bitter from a man he trusts) |
+| P3C02S13-08 | eight names, eight strokes, one breath: ONE take | BHM_H | 7; 8; 9: he is never again as light as here |
+| P3C02S19-04, 05, 06 | eight reins let go; the wheel in his hand; he leaps down | KRS_C | 6.102.53–54 (`P3C02S49-03`, `-04`: again, and only a whip); 7.18 onward |
+| P3C02S20-01…06 | ten steps, a friend dragged along: ONE take | KRS_C, ARJ_H | 6.102.62–65 (`P3C02S50-01`, `-02`) |
+| P3C02S28-01 | a sacrificial post on a banner; one man alone before it | BHU_A, SYK_A | **7.117–7.118** |
+| P3C02S39-08 | a lance caught in the air and broken over a knee | GHT_B | **7.154** (the spear that nobody can break) |
+| P3C02S40-07 | a father who does not yet understand that his son is dead | ARJ_H | **7.50** |
+| P3C02S43-03, 05 | golden lamps on every side; trees of gold | DUR_N, X_SERVANT | **9.28–9.29** (the same man, at night, alone, on foot) |
+| P3C02S46-08 | straight from above: one boy in a ring of great cars, all shooting | ABH_A, X_KING | **7.48** (Film 2B). The SAME lens, height and light; it is also the frame of `P2C06S49-05`. LOCKED |
+| P3C02S56-03 | a small palm print of dust on cloth like milk | ARJ_A, BHS_C | 6.116 (dust on white cloth); 13.153–13.154 |
+| P3C03S07-10 | the silver palm and its five stars go into the dust | SKH_B, BHS_D | the empty place in the east line on every morning of Parvas 7 to 9 |
+| P3C03S11-01, 05, 06 | he is on the car, and then he is not; he stops above the ground; the grass under him moves | BHS_D | 12.47 onward; 13.153–13.154 (the same place, the same height, winter light) |
+| P3C03S15-13 | three shafts, and a white head that comes to rest, from straight above | ARJ_NM, BHS_E | 12.47; 13.153 |
+| P3C03S19-10, 11 | a clear stream out of the earth; it falls on his lips | BHS_E | 13.153–13.154: it still runs at his right side [DESIGN] |
+| P3C03S22-02 | one man on foot, coming across the dark field | KRN_D | 11.27; 12.1 (they learn who he was) |
+
 ## 3. Recalls already built: check these pairs together
 
 | RECALL | WHOSE MEMORY | COMES FROM | RULE |
@@ -192,6 +226,30 @@ CE verses in the last column are the later places that speak of the moment.
 | P2C06S96-06 | Bhīma's and Draupadī's | P2C06S88-05 | the third time: shadows on a wall, the same height and pace; and then the only time that we see the elephants themselves (4.67.23, the words of 4.17.15) |
 | P2C06S97-03 | Draupadī's and Sudeṣṇā's | P2C05S49-11 | the same mirror, the same two faces, the same angle; other clothes (4.8.20–26; 4.67.30) |
 | P2C06S99-02 | the listener | P1C01S01-04 | the same fire, the same seat, the same lens; no words |
+| P2C07S03-09 | Vyāsa and the blind king, in silence | P1C02S22-05 | R1: Ambikā shuts her eyes (6.2.6–7 beside 1.100.5–6) |
+| P2C07S17-03 | the teller's (5.17) | P2C04S16-01 | R1: the litter; Nahuṣa's fall is told once more, not shot once more |
+| P2C07S27-07 | Yudhiṣṭhira | P1C04S21-07 | R1, no sound: a house of fire |
+| P2C07S37-06 | nobody's: the picture is ours, not the blind king's [R6] | P1C07S07-04 | R1: the first time |
+| P2C07S65-04 | the hall's | P1C07S19-02 | R1, half a moment: the thigh |
+| P2C07S69-07 | nobody's: Kṛṣṇa speaks of it (5.126) | P1C03S11-01 | R1, no sound: the green creepers |
+| P2C07S70-08 | nobody's | P1C02S61-04 | R1: the big arms round the new-born |
+| P2C08S04-05 | Karṇa | P1C02S38-03 | R1: Rādhā's face |
+| P2C08S08-04 | Kuntī | P1C02S37-04 | R1: the box on black water |
+| P2C08S23-09 | Yudhiṣṭhira | P1C07S22-08 | R1, no sound: she does not take the third boon |
+| P2C08S29-01 | Bhīṣma | P1C02S06-05 | R1; then the same minute from the other side (new shots, R2) |
+| P2C08S47-03 | nobody's: the same lens | P2C06S54-01 | a new shot in the old frame; the charioteer is another |
+| P2C08S48-09 | nobody's: the same lens | P2C06S46-05 | a new shot in the old frame: "विषाद", "रथ की गोद" |
+| P3C01S02-08 | nobody's | P1C07S07-04 | R1: the second time; there is no third |
+| P3C01S11-03, 04, 05 | Arjuna | P1C05S66-01, P1C05S56-05, P2C07S11-04 | R1, three frames, no sound (6.33.41–42) |
+| P3C02S09-02 | nobody's: a boy who once ran | P2C06S37-03 | R1; Uttara does not run now |
+| P3C02S33-03 | nobody's | P1C07S32-05 | R1: Yudhiṣṭhira's covered face (6.80.8–12 beside 2.71.11) |
+| P3C02S44-06, 07, 10, 11, 12 | Bhīṣma's proofs | P1C06S09-04, P2C04S34-02, P2C06S55-01, P2C06S76-08, P2C04S06-04 | R1, no sound but his voice: "that is proof enough" (6.94.5–10) |
+| P3C02S56-03 | Arjuna | — | R3: a new shot; no film has shown that noon (6.103.86–87) |
+| P3C03S08-03 | Bhīṣma | P1C01S19-04 | R1: the father's boon (6.114.33) |
+| P3C03S18-09 | nobody's | P1C03S18-01 | R1: the row of boys before a teacher (6.116.6, "as before, by age") |
+
+**How often:** 22 finished shots of the first two films come back in the 202 minutes of Film 2A, most of them for two to five seconds. One of them (`P1C07S07-04`) comes twice.
+
 
 ## 4. Stories the CE tells twice
 
@@ -295,6 +353,8 @@ One event, two tellings. **The first telling we film is the master.** The second
 
 Rule R1 or R3 of §1 for all of these. **Each voice gets one frame, never the same frame twice** in the embassy scenes, or the dice hall becomes a rerun.
 
+This table was the plan. **What was really cut in is in §3** (the rows `P2C07` and `P2C08`). A line of this table that has no row there is only words and a face in the finished film.
+
 | SPOKEN IN | BY | OLD MOMENT | WHAT WE CUT IN | RULE |
 |---|---|---|---|---|
 | 5.29.33–37 | Kṛṣṇa to Sañjaya | Duḥśāsana drags her; the kings silent; Vidura alone speaks; the boat; Karṇa's "choose another husband"; the word-arrow in Arjuna's heart | the hall from outside its doors: feet of kings that do not move. He was not there (3.14.1): **no picture he could not have**, only voice over the present [R6] | R6 |
@@ -318,7 +378,7 @@ Rule R1 or R3 of §1 for all of these. **Each voice gets one frame, never the sa
 | 5.162.31–32 | Bhīṣma, on Jayadratha | the shaved head, Śiva's boon | the five tufts under a helmet's edge (`P2C04S58`) | R1 |
 | 5.170–5.171 | Bhīṣma, "I" | Kāśī; Ambā's word | the locked frames of A05 (`P1C02S06`–`S11`), his voice over them | R1; the knot 1.96.48 / 5.171.6 |
 
-**Pictures of Film 2A that later films need (they will be locked when they are shot):**
+**Pictures of Film 2A that later films need.** Their finished shots, with their looks, are in §2.4; this is the list by card:
 
 | MOMENT | CARD | COMES BACK IN |
 |---|---|---|
@@ -337,7 +397,7 @@ Rule R1 or R3 of §1 for all of these. **Each voice gets one frame, never the sa
 
 ## 4B. Film 2A, Parva 6: who remembers what, and which old shot is used
 
-**The rule for the battle days: at most one recall a day.** The old man's death and the last night carry most of them.
+**The rule for the battle days: at most one recall a day.** The old man's death and the last night carry most of them. The plan; what was cut in is in §3 (the rows `P3C01` to `P3C03`).
 
 | SPOKEN IN | BY | OLD MOMENT | WHAT WE CUT IN | RULE |
 |---|---|---|---|---|
@@ -354,7 +414,7 @@ Rule R1 or R3 of §1 for all of these. **Each voice gets one frame, never the sa
 | 6.114.54–60 | Bhīṣma | — | no picture. He knows each arrow by its feel | |
 | 6.117.23–26 | Karṇa | the arena; the signs that were seen and told in the hall | no picture: his face, the old man's hand | R6 |
 
-**Pictures of Parva 6 that later films need (they will be locked when they are shot):**
+**Pictures of Parva 6 that later films need.** Their finished shots are in §2.4; this is the list by card:
 
 | MOMENT | CARD | COMES BACK IN |
 |---|---|---|

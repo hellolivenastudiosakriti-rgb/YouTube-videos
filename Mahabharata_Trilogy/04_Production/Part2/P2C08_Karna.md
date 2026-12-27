@@ -60,7 +60,7 @@
 | 02 | 5 | F2V | KRS_K, KRN_D | he begins from the law-books: an open palm, a small child's height above the floor of the car | (5.138.7–8) | — | — |
 | 03 | 9 | F2V | KRS_K, KRN_D | — | (5.138.9) | L01 | — |
 | 04 | 8 | F2V | KRS_K, KRN_D | — | (5.138.11) | L02 | — |
-| 05 | 5 | F2V | KRN_D | Karṇa's face does not change; only his hand has stopped, on the rail | (bridge) | — | one low flute note, not yet a tune |
+| 05 | 5 | F2V | KRN_D | Karṇa's face does not change; only his hand has stopped, on the rail | (bridge) | — | one low note, not yet a tune |
 | 06 | 6 | F2V | KRS_K | — | (5.138.12, 18) | L03 | — |
 | 07 | 6 | F2V | KRN_D | [DESIGN] golden light, as once before: Karṇa on a tiger skin, wet hair, gold jars | (5.138.14–17) | — | MUS_P2C07_D begins |
 | 08 | 8 | ING | KRN_D, YUD_G, BHM_G, NAK_G, SAH_G, ABH_C | [DESIGN] behind him Yudhiṣṭhira climbs the car with a white fan; a white umbrella, and the staff of it is in Bhīma's fist; the twins, a boy of sixteen; all of them laughing | (5.138.18–23) | — | — |

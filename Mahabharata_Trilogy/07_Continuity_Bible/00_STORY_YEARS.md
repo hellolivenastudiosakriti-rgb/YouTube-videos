@@ -249,12 +249,62 @@ What this file is for: one clock for the whole trilogy. Every age in the Cast & 
 | B40 | 4.62.1 | 4.64.37 | 54 | The return; the die |
 | B41 | 4.65.1 | 4.66.29 | 54 | "This is Yudhiṣṭhira" |
 | B42 | 4.67.1 | 4.67.38 | 54 | The wedding |
+| C01 | 6.1.1 | 6.2.7 | 55 | Cold open: a blind king is offered eyes |
+| C02 | 5.1.1 | 5.6.11 | 54 | Virāṭa's hall: the first council |
+| C03 | 5.7.1 | 5.7.36 | 54 | Dvārakā: the head and the feet |
+| C04 | 5.8.1 | 5.18.12 | 54 | The halls on the road; "it should not be done; do it, uncle" |
+| C05 | 5.19.1 | 5.21.4 | 54 | Rivers into two seas; the priest before the Kurus |
+| C06 | 5.22.3 | 5.32.1 | 54 to 55 | Sañjaya at Upaplavya: lamp-black on white cloth |
+| C07 | 5.32.2 | 5.41.11 | 54 to 55 | The king cannot sleep |
+| C08 | 5.46.1 | 5.50.1 | 54 to 55 | "Then he will repent of this war" |
+| C09 | 5.51.1 | 5.57.17 | 54 to 55 | Father and son: the consecrated beast |
+| C10 | 5.58.1 | 5.69.7 | 54 to 55 | The room of the two dark ones; Karṇa lays down his weapons |
+| C11 | 5.70.1 | 5.79.3 | 54 to 55 | "The time for friends has come" |
+| C12 | 5.80.1 | 5.82.12 | 54 to 55 | Draupadī: the hair in her left hand; the chariot leaves |
+| C13 | 5.82.13 | 5.87.26 | 54 to 55 | The red evening; "I will bind Janārdana"; a city without houses |
+| C14 | 5.88.1 | 5.91.11 | 54 to 55 | Kuntī; the refused meal; Vidura's clean food |
+| C15 | 5.92.1 | 5.121.19 | 54 to 55 | Into the hall: "peace lies in you, king, and in me" |
+| C16 | 5.122.1 | 5.126.8 | 54 to 55 | The peace that never was; the needle's point |
+| C17 | 5.126.33 | 5.129.34 | 54 to 55 | Gāndhārī; the rope; the laugh of lightning |
+| C18 | 5.130.1 | 5.137.3 | 54 to 55 | Kuntī's message; "we two have done our work" |
+| C19 | 5.135.23 | 5.141.49 | 54 to 55 | Karṇa on Kṛṣṇa's chariot |
+| C20 | 5.142.1 | 5.144.14 | 54 to 55 | The shadow of his upper cloth |
+| C21 | 5.145.1 | 5.151.20 | 54 to 55 | The fourth way; the army marches; "how can there be battle with those who must not be killed?" |
+| C22 | 5.152.1 | 5.156.6 | 54 to 55 | Two commanders; the brother who will not watch |
+| C23 | 5.157.1 | 5.161.12 | 54 to 55 | Ulūka: "blameless Kṛṣṇā set you free" |
+| C24 | 5.162.5 | 5.193.61 | 54 to 55 | "Half a ratha"; Ambā |
+| C25 | 5.194.1 | 5.197.21 | 54 to 55 | "In the blink of an eye"; two marches |
+| C26 | 6.1.8 | 6.10.35 | 55 | The covenant; "I too am the world" |
+| C27 | 6.16.11 | 6.22.13 | 55 | The first morning; Yudhiṣṭhira loses heart |
+| C28 | 6.23.1 | 6.23.47 | 55 | Between the two armies; Arjuna sits down |
+| C29 | 6.14.1 | 6.16.10 | 55 | "Bhīṣma is killed" |
+| C30 | 6.24.1 | 6.32.36 | 55 | "I will not fight"; worn clothes; the work alone |
+| C31 | 6.33.1 | 6.33.51 | 55 | Time |
+| C32 | 6.34.1 | 6.40.78 | 55 | "Do as you wish" |
+| C33 | 6.41.1 | 6.41.85 | 55 | He takes off his armour and walks to the enemy |
+| C34 | 6.42.1 | 6.45.63 | 55 | Day one: Uttara |
+| C35 | 6.46.1 | 6.51.43 | 55 | "I shall go to the forest"; day two: the friends |
+| C36 | 6.52.1 | 6.55.132 | 55 | Day three: the wheel |
+| C37 | 6.56.1 | 6.64.18 | 55 | Day four: the first eight brothers; "Make peace" |
+| C38 | 6.65.1 | 6.77.10 | 55 | Days five and six: ten sons; the friend; the herb |
+| C39 | 6.77.11 | 6.82.56 | 55 | Day seven: Yudhiṣṭhira's anger; the night of music |
+| C40 | 6.83.1 | 6.91.81 | 55 | Day eight: Irāvat; Ghaṭotkaca's account |
+| C41 | 6.92.1 | 6.94.20 | 55 | "Shame on wealth"; golden lamps; "proof enough" |
+| C42 | 6.95.1 | 6.102.78 | 55 | Day nine: the whip |
+| C43 | 6.103.1 | 6.103.91 | 55 | The tent |
+| C44 | 6.104.1 | 6.112.88 | 55 | Śikhaṇḍin at the point |
+| C45 | 6.112.98 | 6.114.89 | 55 | The fall |
+| C46 | 6.114.90 | 6.115.65 | 55 | Swans; they weep, they dance; the pillow |
+| C47 | 6.116.1 | 6.116.51 | 55 | The whole family, one last time; "Let the war end with me" |
+| C48 | 6.117.1 | 6.117.34 | 55 | Karṇa |
 
-### Parts 2 and 3 (from the CE intervals; the scenes are written later)
+C01 is a cold open taken from Parva 6 and stands before the Udyoga scenes; the checker reads the sequence of a 2A scene from its screenplay number (`C01` … `C48`), not from the verse.
+
+### After Film 2A (from the CE intervals; the scenes are written later)
 
 | Event | Year | From |
 |---|---|---|
-| Kṛṣṇa's embassy; the war | 54 to 55 | after the thirteenth year |
+| Droṇa, Karṇa, Śalya in command; the night; the last journey of the dead | 55 | after the thirteenth year |
 | Parikṣit is born; the horse sacrifice | 55 to 57 | |
 | Dhṛtarāṣṭra, Gāndhārī, Kuntī and Vidura go to the forest | 70 | CE 31 |
 | The forest fire | 73 | |

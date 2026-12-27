@@ -49,6 +49,8 @@ Yeh **nahi** pakadta: rang, chehra, baithne ki jagah, roshni. Woh aankh se dekhn
 
 ## Abhi kahan tak
 
-**Parva 5 (Udyoga, Film 2A)** ki halat, cheezein, kasam aur yaadein pehle se likhi hui hain: `02` (5.x wali rows), `03` §4A, `04` §3A aur §2.2, `05` §3A, `06` §1A, `07` §4A. Shots abhi nahi likhe gaye.
+**Film 1A, 1B aur 2A poori jaanchi hui hain:** screenplay A01–A36, B01–B42, C01–C48; production `P1C01`–`P1C07`, `P2C01`–`P2C08`, `P3C01`–`P3C03`.
 
-Screenplay A01–A36 aur B01–B42 poore (Film 1A aur 1B poori). Production Part 1 (P1C01–P1C07) aur Part 2 ke P2C01 – P2C06S99 tak jaancha jaata hai. Uske aage ka production abhi purana design hai; jaise jaise Film 2A likhi jayegi, checker ki seema (`P2C06S99`) aage badhani hogi.
+Parva 5 aur 6 kahan hain: `00` (C01–C48 ki rows), `01` (saare looks ki CE window; jaan-boojh kar rakhe apvaad §8 mein), `02` (5.x aur 6.x wali rows), `03` §4A–§4B, `04` §3A–§3B, `05` §3A–§3B, `06` §1A–§1B aur §4A, `07` §2.4 (agli filmon ke liye LOCKED shots), §3 (2A mein kaunsa purana shot kahan laga), §4A–§4B (plan).
+
+`P3C04` se aage ka production abhi purana draft hai (CE se dobara likha jayega: Film 2B, 3A, 3B). Jaise Film 2B likhi jayegi, `tools/check_continuity.py` ki seema (`P3C03`) aage badhani hogi.

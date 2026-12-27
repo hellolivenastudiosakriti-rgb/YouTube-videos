@@ -52,7 +52,7 @@
 |---|---|
 | `LOC_HIRANVATI_CAMP` | one fire; six swords laid on one cloth |
 | `LOC_KURU_PLAIN` by night | the trees that were gold last night |
-| `LOC_BHISHMA_TENT_NEW` | the lamp, the low bed, the stool; the golden seat is gone |
+| `LOC_BHISHMA_TENT` | the lamp, the low bed, the stool; the golden seat is gone |
 | `INL_LAP` | dust; the white cloth; **one small handprint** |
 
 **Music:** `MUS_P3C02_D` ("One lamp"): from the crossing of the field, its low string, and for the first time a second one beside it. `MUS_P3C02_I` (NEW, "Dust"): five notes a child could play; only in the memory. It comes back once, on the tenth day.
@@ -108,7 +108,7 @@ YUDHIṢṬHIRA (YUD_NM) [CE 6.103.43]:
 
 ### C43.3 · बिना शस्त्र, बिना कवच
 
-`[BH-11-14] [CE 6.103.44–53] EXT. LOC_HIRANVATI_CAMP; LOC_KURU_PLAIN; the way to LOC_BHISHMA_TENT_NEW — NIGHT, AFTER THE NINTH DAY · 2:53:00`
+`[BH-11-14] [CE 6.103.44–53] EXT. LOC_HIRANVATI_CAMP; LOC_KURU_PLAIN; the way to LOC_BHISHMA_TENT — NIGHT, AFTER THE NINTH DAY · 2:53:00`
 
 **⏱ 1:00 · QUIET@173 · इंटेंसिटी 4**
 
@@ -126,7 +126,7 @@ ACTION [CE 6.103.52–53; DESIGN]: एक कपड़े पर छह तल�
 
 ### C43.4 · स्वागत है
 
-`[BH-11-15] [CE 6.103.54–59, 66–67] INT. LOC_BHISHMA_TENT_NEW — NIGHT, AFTER THE NINTH DAY · 2:54:00`
+`[BH-11-15] [CE 6.103.54–59, 66–67] INT. LOC_BHISHMA_TENT — NIGHT, AFTER THE NINTH DAY · 2:54:00`
 
 **⏱ 1:00 · इंटेंसिटी 6**
 
@@ -147,7 +147,7 @@ BHĪṢMA (BHS_N) [CE 6.103.66, 67]:
 
 ### C43.5 · उपाय
 
-`[BH-11-16] [CE 6.103.68–71, 75, 77, 79–82] INT. LOC_BHISHMA_TENT_NEW — NIGHT, AFTER THE NINTH DAY · 2:55:00`
+`[BH-11-16] [CE 6.103.68–71, 75, 77, 79–82] INT. LOC_BHISHMA_TENT — NIGHT, AFTER THE NINTH DAY · 2:55:00`
 
 **⏱ 0:50 · HOOK@175 · इंटेंसिटी 7**
 

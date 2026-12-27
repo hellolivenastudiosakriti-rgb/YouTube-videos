@@ -48,7 +48,7 @@
 |---|---|
 | `LOC_KURU_PLAIN` by night | umbrellas, crest jewels, gold-backed bows (6.92.47–74) |
 | `LOC_KAURAVA_CAMP` | golden lamps with scented oil (6.93.30); staffs |
-| `LOC_BHISHMA_TENT_NEW` | the golden *sarvatobhadra* seat with precious cover (6.93.34); the one lamp |
+| `LOC_BHISHMA_TENT` | the golden *sarvatobhadra* seat with precious cover (6.93.34); the one lamp |
 
 **Music:** none under Arjuna. `MUS_P3C02_H` (NEW, "The golden lamps"): slow drums, conches far away, a crowd that hums; the most beautiful cue of the film, and the falsest. It is cut off at the flap of the tent. Inside: nothing, until his last line; then `MUS_P3C02_D` ("One lamp"), its one low string.
 
@@ -119,7 +119,7 @@ ACTION [CE 6.93.33; BRIDGE]: एक सफ़ेद तंबू। एक द�
 
 ### C41.4 · वह प्रमाण पर्याप्त है
 
-`[BH-10-18] [BH-10-19] [BH-10-20] [CE 6.93.34, 39–41, 6.94.1–20] INT. LOC_BHISHMA_TENT_NEW — NIGHT, AFTER THE EIGHTH DAY · 2:43:30`
+`[BH-10-18] [BH-10-19] [BH-10-20] [CE 6.93.34, 39–41, 6.94.1–20] INT. LOC_BHISHMA_TENT — NIGHT, AFTER THE EIGHTH DAY · 2:43:30`
 
 **⏱ 1:30 · HOOK@164 · इंटेंसिटी 7–8**
 

@@ -1930,3 +1930,1133 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 - `LOC_UPAPLAVYA`: the gathering
 - `LOC_UPAPLAVYA`: the wedding
 - `LOC_VIRATA_COURT`: the third day
+
+## C01 · Cold open: a blind king is offered eyes · year 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| DHR_C | Dhritarashtra · Vṛddha | ~78 |
+| VYA_B | Vyasa · Maharṣi | looks ageless (truly 58–189) |
+| JAN_A | Janamejaya · Dīkṣita | ~25 |
+| VAI_A | Vaishampayana · Kathāvācaka | ~58 |
+
+**Places:**
+- `LOC_HASTINAPURA_CHAMBERS`: two old men
+- `LOC_HASTINAPURA_OUTSKIRTS`: an empty earth
+- `LOC_KURU_PLAIN`: the war
+
+## C02 · Virāṭa's hall: the first council · year 54
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| KRS_B | Krishna · Mādhava (forest visits, envoy) | ~52 |
+| ARJ_I | Arjuna · Rāja (Upaplavya / Hastinapura) | ~52 |
+| YUD_G | Yudhishthira · Rāja (Upaplavya / Hastinapura) | ~54 |
+| BHM_G | Bhima · Rāja | ~53 |
+| NAK_G | Nakula · Rāja | ~51 |
+| SAH_G | Sahadeva · Rāja | ~51 |
+| VAI_A | Vaishampayana · Kathāvācaka | ~58 |
+| DRU_C | Drupada · Vṛddha (war) | ~84 |
+| DHD_C | Dhrishtadyumna · The prince of Pañcāla | ~52 |
+| BAL_B | Balarama · Mature | ~54 |
+| ABH_C | Abhimanyu · The wedding | ~16 |
+| UPP_PRA | Prativindhya · — | ~19 |
+| UPP_SUT | Sutasoma · — | ~18 |
+| UPP_SKR | Shrutakarman · — | ~17 |
+| UPP_STN | Shatanika · — | ~16 |
+| UPP_SSN | Shrutasena · — | ~15 |
+| VRT_A | Virata · Rājā | ~71 |
+| UTR_A | Uttara · The young prince | ~17 |
+| SYK_A | Satyaki · — | ~49 |
+| SMB_B | Samba · Vṛṣṇi warrior | ~27 |
+| PDY_B | Pradyumna · At court | ~35 |
+| VRE_A | Vrishni Elder · — | ~92 |
+| DPR_A | Drupada Purohita · Envoy | ~74 |
+
+**Places:**
+- `LOC_VIRATA_COURT`: the council of allies
+
+## C03 · Dvārakā: the head and the feet · year 54
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| KRS_B | Krishna · Mādhava (forest visits, envoy) | ~52 |
+| ARJ_I | Arjuna · Rāja (Upaplavya / Hastinapura) | ~52 |
+| DUR_D | Duryodhana · Rājā (forest years, Udyoga) | ~53 |
+| BAL_B | Balarama · Mature | ~54 |
+| KTV_A | Kritavarman · — | ~51 |
+
+**Places:**
+- `LOC_DVARAKA_CHAMBER`: he is asleep
+- `LOC_DVARAKA_CITY`: at its height
+
+## C04 · The halls on the road; "it should not be done; do it, uncle" · year 54
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| ARJ_I | Arjuna · Rāja (Upaplavya / Hastinapura) | ~52 |
+| YUD_G | Yudhishthira · Rāja (Upaplavya / Hastinapura) | ~54 |
+| BHM_G | Bhima · Rāja | ~53 |
+| NAK_G | Nakula · Rāja | ~51 |
+| SAH_G | Sahadeva · Rāja | ~51 |
+| DUR_D | Duryodhana · Rājā (forest years, Udyoga) | ~53 |
+| SHL_B | Shalya · — | ~72 |
+| NAH_A | Nahusha · King of heaven; freed | ageless |
+
+**Places:**
+- `LOC_SHALYA_ROAD`: the halls of welcome
+- `LOC_UPAPLAVYA`: seven armies
+
+## C05 · Rivers into two seas; the priest before the Kurus · year 54
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_C | Bhishma · Pitāmaha (court) | looks 85–90 (truly 111–151) |
+| KRN_D | Karna · Vaikartana (after the cutting) | ~58 |
+| DUR_D | Duryodhana · Rājā (forest years, Udyoga) | ~53 |
+| DHR_C | Dhritarashtra · Vṛddha | ~77 |
+| VID_B | Vidura · Kṣattā (minister) | ~75 |
+| SNJ_A | Sanjaya · Sūta (court) | ~64 |
+| VAI_A | Vaishampayana · Kathāvācaka | ~58 |
+| SYK_A | Satyaki · — | ~49 |
+| KTV_A | Kritavarman · — | ~51 |
+| DPR_A | Drupada Purohita · Envoy | ~74 |
+
+**Places:**
+- `LOC_HASTINAPURA_COURT`: the embassies
+- `LOC_HASTINAPURA_COURT`: the old priest
+- `LOC_HASTINAPURA_ROAD`: roads of three generations
+- `LOC_KURU_PLAIN`: the war
+- `LOC_UPAPLAVYA`: seven armies
+
+## C06 · Sañjaya at Upaplavya: lamp-black on white cloth · year 54 to 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_C | Bhishma · Pitāmaha (court) | looks 85–90 (truly 111–151) |
+| KRS_B | Krishna · Mādhava (forest visits, envoy) | 52–53 |
+| ARJ_I | Arjuna · Rāja (Upaplavya / Hastinapura) | 52–53 |
+| DRP_F | Draupadi · Udyoga | ~50 |
+| YUD_G | Yudhishthira · Rāja (Upaplavya / Hastinapura) | 54–55 |
+| BHM_G | Bhima · Rāja | 53–54 |
+| NAK_G | Nakula · Rāja | 51–52 |
+| SAH_G | Sahadeva · Rāja | 51–52 |
+| DHR_C | Dhritarashtra · Vṛddha | 77–78 |
+| VID_B | Vidura · Kṣattā (minister) | 75–76 |
+| DRO_C | Drona · Ācārya | ~84 |
+| SNJ_A | Sanjaya · Sūta (court) | 64–65 |
+| KRP_A | Kripa · Ācārya | looks 60 (truly 57–96) |
+| ASW_A | Ashvatthama · Yuvā | looks 18–35 (truly 15–54) |
+| DRU_C | Drupada · Vṛddha (war) | 84–85 |
+| DHD_C | Dhrishtadyumna · The prince of Pañcāla | ~52 |
+| VRT_A | Virata · Rājā | ~71 |
+| SYK_A | Satyaki · — | 49–50 |
+
+**Places:**
+- `LOC_HASTINAPURA_CHAMBERS`: the blind king's rooms
+- `LOC_HASTINAPURA_CITY`: the city without them
+- `LOC_UPAPLAVYA`: seven armies
+
+## C07 · The king cannot sleep · year 54 to 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| YUD_G | Yudhishthira · Rāja (Upaplavya / Hastinapura) | 54–55 |
+| DHR_C | Dhritarashtra · Vṛddha | 77–78 |
+| VID_B | Vidura · Kṣattā (minister) | 75–76 |
+| SNJ_A | Sanjaya · Sūta (court) | 64–65 |
+| SNT_A | Sanatsujata · — | ageless |
+
+**Places:**
+- `LOC_HASTINAPURA_CHAMBERS`: the blind king's rooms
+- `LOC_HASTINAPURA_CHAMBERS`: the night of no sleep
+
+## C08 · "Then he will repent of this war" · year 54 to 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_C | Bhishma · Pitāmaha (court) | looks 85–90 (truly 111–151) |
+| ARJ_I | Arjuna · Rāja (Upaplavya / Hastinapura) | 52–53 |
+| KRN_D | Karna · Vaikartana (after the cutting) | 58–59 |
+| YUD_G | Yudhishthira · Rāja (Upaplavya / Hastinapura) | 54–55 |
+| BHM_G | Bhima · Rāja | 53–54 |
+| NAK_G | Nakula · Rāja | 51–52 |
+| SAH_G | Sahadeva · Rāja | 51–52 |
+| DUR_D | Duryodhana · Rājā (forest years, Udyoga) | ~53 |
+| DHR_C | Dhritarashtra · Vṛddha | 77–78 |
+| SHK_B | Shakuni · Saubala | 74–75 |
+| VID_B | Vidura · Kṣattā (minister) | 75–76 |
+| DRO_C | Drona · Ācārya | ~84 |
+| SNJ_A | Sanjaya · Sūta (court) | 64–65 |
+| DUH_B | Duhshasana · Yuvā / Sabhā | ~53 |
+| KRP_A | Kripa · Ācārya | looks 60 (truly 57–96) |
+| ASW_A | Ashvatthama · Yuvā | looks 18–35 (truly 15–54) |
+| DRU_C | Drupada · Vṛddha (war) | 84–85 |
+| DHD_C | Dhrishtadyumna · The prince of Pañcāla | ~52 |
+| SKH_B | Shikhandi · War | 49–50 |
+| VRT_A | Virata · Rājā | ~71 |
+
+**Places:**
+- `LOC_HASTINAPURA_COURT`: the embassies
+- `LOC_HASTINAPURA_COURT`: Sañjaya's morning
+- `LOC_UPAPLAVYA`: the tent of weapons
+
+## C09 · Father and son: the consecrated beast · year 54 to 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_C | Bhishma · Pitāmaha (court) | looks 85–90 (truly 111–151) |
+| KRN_D | Karna · Vaikartana (after the cutting) | 58–59 |
+| DUR_D | Duryodhana · Rājā (forest years, Udyoga) | ~53 |
+| DHR_C | Dhritarashtra · Vṛddha | 77–78 |
+| VID_B | Vidura · Kṣattā (minister) | 75–76 |
+| DRO_C | Drona · Ācārya | ~84 |
+| SNJ_A | Sanjaya · Sūta (court) | 64–65 |
+| DUH_B | Duhshasana · Yuvā / Sabhā | ~53 |
+
+**Places:**
+- `LOC_HASTINAPURA_COURT`: the embassies
+- `LOC_HASTINAPURA_COURT`: Sañjaya's morning
+- `LOC_KURU_PLAIN`: the war
+
+## C10 · The room of the two dark ones; Karṇa lays down his weapons · year 54 to 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_C | Bhishma · Pitāmaha (court) | looks 85–90 (truly 111–151) |
+| KRS_B | Krishna · Mādhava (forest visits, envoy) | 52–53 |
+| ARJ_I | Arjuna · Rāja (Upaplavya / Hastinapura) | 52–53 |
+| KRN_D | Karna · Vaikartana (after the cutting) | 58–59 |
+| DRP_F | Draupadi · Udyoga | ~50 |
+| DUR_D | Duryodhana · Rājā (forest years, Udyoga) | ~53 |
+| DHR_C | Dhritarashtra · Vṛddha | 77–78 |
+| GAN_B | Gandhari · Rājñī | ~72 |
+| VID_B | Vidura · Kṣattā (minister) | 75–76 |
+| DRO_C | Drona · Ācārya | ~84 |
+| VYA_B | Vyasa · Maharṣi | looks ageless (truly 58–189) |
+| SNJ_A | Sanjaya · Sūta (court) | 64–65 |
+| STB_B | Satyabhama · Rānī, at home in the inner room | ~44 |
+
+**Places:**
+- `LOC_DVAIPAYANA_LAKE`: a boast, one insert
+- `LOC_GANDHAMADANA`: the honey over the abyss
+- `LOC_HASTINAPURA_COURT`: the embassies
+- `LOC_HASTINAPURA_COURT`: Sañjaya's morning
+- `LOC_UPAPLAVYA`: the inner room: the two on one seat
+
+## C11 · "The time for friends has come" · year 54 to 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| KRS_B | Krishna · Mādhava (forest visits, envoy) | 52–53 |
+| ARJ_I | Arjuna · Rāja (Upaplavya / Hastinapura) | 52–53 |
+| DRP_F | Draupadi · Udyoga | ~50 |
+| YUD_G | Yudhishthira · Rāja (Upaplavya / Hastinapura) | 54–55 |
+| BHM_G | Bhima · Rāja | 53–54 |
+| NAK_G | Nakula · Rāja | 51–52 |
+| SAH_G | Sahadeva · Rāja | 51–52 |
+| DUR_D | Duryodhana · Rājā (forest years, Udyoga) | ~53 |
+| SYK_A | Satyaki · — | 49–50 |
+
+**Places:**
+- `LOC_UPAPLAVYA`: Kṛṣṇa's leaving
+
+## C12 · Draupadī: the hair in her left hand; the chariot leaves · year 54 to 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| KRS_B | Krishna · Mādhava (forest visits, envoy) | 52–53 |
+| ARJ_I | Arjuna · Rāja (Upaplavya / Hastinapura) | 52–53 |
+| DRP_F | Draupadi · Udyoga | ~50 |
+| YUD_G | Yudhishthira · Rāja (Upaplavya / Hastinapura) | 54–55 |
+| BHM_G | Bhima · Rāja | 53–54 |
+| NAK_G | Nakula · Rāja | 51–52 |
+| SAH_G | Sahadeva · Rāja | 51–52 |
+| DRU_C | Drupada · Vṛddha (war) | 84–85 |
+| DHD_C | Dhrishtadyumna · The prince of Pañcāla | ~52 |
+| SYK_A | Satyaki · — | 49–50 |
+| PRM_A | Parashurama · — | ancient |
+| DRK_A | Daruka · — | 60–61 |
+
+**Places:**
+- `LOC_HASTINAPURA_ROAD`: roads of three generations
+- `LOC_UPAPLAVYA`: Kṛṣṇa's leaving
+
+## C13 · The red evening; "I will bind Janārdana"; a city without houses · year 54 to 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_C | Bhishma · Pitāmaha (court) | looks 85–90 (truly 111–151) |
+| KRS_B | Krishna · Mādhava (forest visits, envoy) | 52–53 |
+| DUR_D | Duryodhana · Rājā (forest years, Udyoga) | ~53 |
+| DHR_C | Dhritarashtra · Vṛddha | 77–78 |
+| SHK_B | Shakuni · Saubala | 74–75 |
+| VID_B | Vidura · Kṣattā (minister) | 75–76 |
+| DRO_C | Drona · Ācārya | ~84 |
+| KRP_A | Kripa · Ācārya | looks 60 (truly 57–96) |
+| SYK_A | Satyaki · — | 49–50 |
+| DRK_A | Daruka · — | 60–61 |
+
+**Places:**
+- `LOC_HASTINAPURA_CITY`: the city without them
+- `LOC_HASTINAPURA_CITY`: the day everybody is out
+- `LOC_HASTINAPURA_COURT`: the embassies
+- `LOC_VRIKASTHALA`: one night in a village
+
+## C14 · Kuntī; the refused meal; Vidura's clean food · year 54 to 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_C | Bhishma · Pitāmaha (court) | looks 85–90 (truly 111–151) |
+| KRS_B | Krishna · Mādhava (forest visits, envoy) | 52–53 |
+| KRN_D | Karna · Vaikartana (after the cutting) | 58–59 |
+| DUR_D | Duryodhana · Rājā (forest years, Udyoga) | ~53 |
+| KUN_D | Kunti · Rājamātā | 73–74 |
+| SHK_B | Shakuni · Saubala | 74–75 |
+| VID_B | Vidura · Kṣattā (minister) | 75–76 |
+| DRO_C | Drona · Ācārya | ~84 |
+| DUH_B | Duhshasana · Yuvā / Sabhā | ~53 |
+| KRP_A | Kripa · Ācārya | looks 60 (truly 57–96) |
+| SYK_A | Satyaki · — | 49–50 |
+
+**Places:**
+- `LOC_DURYODHANA_PALACE`: the refused meal
+- `LOC_VIDURA_HOUSE`: Kuntī's thirteen years
+- `LOC_VIDURA_HOUSE`: the guest
+
+## C15 · Into the hall: "peace lies in you, king, and in me" · year 54 to 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_C | Bhishma · Pitāmaha (court) | looks 85–90 (truly 111–151) |
+| KRS_K | Krishna · The day in the Kuru hall | ~52 |
+| KRN_D | Karna · Vaikartana (after the cutting) | 58–59 |
+| DUR_D | Duryodhana · Rājā (forest years, Udyoga) | ~53 |
+| DHR_C | Dhritarashtra · Vṛddha | 77–78 |
+| VID_B | Vidura · Kṣattā (minister) | 75–76 |
+| DRO_C | Drona · Ācārya | ~84 |
+| DUH_B | Duhshasana · Yuvā / Sabhā | ~53 |
+| NRD_A | Narada · — | ageless |
+| SYK_A | Satyaki · — | 49–50 |
+| KTV_A | Kritavarman · — | 51–52 |
+| PRM_A | Parashurama · — | ancient |
+
+**Places:**
+- `LOC_HASTINAPURA_COURT`: the embassies
+- `LOC_HASTINAPURA_COURT`: Kṛṣṇa's day
+
+## C16 · The peace that never was; the needle's point · year 54 to 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_C | Bhishma · Pitāmaha (court) | looks 85–90 (truly 111–151) |
+| KRS_K | Krishna · The day in the Kuru hall | ~52 |
+| ARJ_I | Arjuna · Rāja (Upaplavya / Hastinapura) | 52–53 |
+| KRN_D | Karna · Vaikartana (after the cutting) | 58–59 |
+| YUD_G | Yudhishthira · Rāja (Upaplavya / Hastinapura) | 54–55 |
+| BHM_G | Bhima · Rāja | 53–54 |
+| NAK_G | Nakula · Rāja | 51–52 |
+| SAH_G | Sahadeva · Rāja | 51–52 |
+| DUR_D | Duryodhana · Rājā (forest years, Udyoga) | ~53 |
+| DHR_C | Dhritarashtra · Vṛddha | 77–78 |
+| VID_B | Vidura · Kṣattā (minister) | 75–76 |
+| DRO_C | Drona · Ācārya | ~84 |
+| DUH_B | Duhshasana · Yuvā / Sabhā | ~53 |
+
+**Places:**
+- `LOC_HASTINAPURA_COURT`: the embassies
+- `LOC_HASTINAPURA_COURT`: Kṛṣṇa's day
+
+## C17 · Gāndhārī; the rope; the laugh of lightning · year 54 to 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_C | Bhishma · Pitāmaha (court) | looks 85–90 (truly 111–151) |
+| BAH_A | Bahlika · Kuru elder | looks 90 (truly 149–190) |
+| KRS_K | Krishna · The day in the Kuru hall | ~52 |
+| ARJ_I | Arjuna · Rāja (Upaplavya / Hastinapura) | 52–53 |
+| KRN_D | Karna · Vaikartana (after the cutting) | 58–59 |
+| YUD_G | Yudhishthira · Rāja (Upaplavya / Hastinapura) | 54–55 |
+| BHM_G | Bhima · Rāja | 53–54 |
+| NAK_G | Nakula · Rāja | 51–52 |
+| SAH_G | Sahadeva · Rāja | 51–52 |
+| DUR_D | Duryodhana · Rājā (forest years, Udyoga) | ~53 |
+| DHR_C | Dhritarashtra · Vṛddha | 77–78 |
+| GAN_B | Gandhari · Rājñī | ~72 |
+| SHK_B | Shakuni · Saubala | 74–75 |
+| VID_B | Vidura · Kṣattā (minister) | 75–76 |
+| DRO_C | Drona · Ācārya | ~84 |
+| SNJ_A | Sanjaya · Sūta (court) | 64–65 |
+| DUH_B | Duhshasana · Yuvā / Sabhā | ~53 |
+| VIK_A | Vikarna · — | looks 28–40 (truly 21–54) |
+| YUY_C | Yuyutsu · On the steps | ~53 |
+| KRP_A | Kripa · Ācārya | looks 60 (truly 57–96) |
+| ASW_A | Ashvatthama · Yuvā | looks 18–35 (truly 15–54) |
+| BAL_B | Balarama · Mature | 54–55 |
+| SYK_A | Satyaki · — | 49–50 |
+| KTV_A | Kritavarman · — | 51–52 |
+| DRK_A | Daruka · — | 60–61 |
+
+**Places:**
+- `LOC_HASTINAPURA_CHAMBERS`: the blind king's rooms
+- `LOC_HASTINAPURA_COURT`: the embassies
+- `LOC_HASTINAPURA_COURT`: Kṛṣṇa's day
+
+## C18 · Kuntī's message; "we two have done our work" · year 54 to 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_C | Bhishma · Pitāmaha (court) | looks 85–90 (truly 111–151) |
+| KRS_K | Krishna · The day in the Kuru hall | ~52 |
+| DUR_D | Duryodhana · Rājā (forest years, Udyoga) | ~53 |
+| KUN_D | Kunti · Rājamātā | 73–74 |
+| DRO_C | Drona · Ācārya | ~84 |
+
+**Places:**
+- `LOC_HASTINAPURA_COURT`: the embassies
+- `LOC_HASTINAPURA_COURT`: the empty seat
+- `LOC_VIDURA_HOUSE`: Kuntī's thirteen years
+
+## C19 · Karṇa on Kṛṣṇa's chariot · year 54 to 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_C | Bhishma · Pitāmaha (court) | looks 85–90 (truly 111–151) |
+| KRS_K | Krishna · The day in the Kuru hall | ~52 |
+| ARJ_I | Arjuna · Rāja (Upaplavya / Hastinapura) | 52–53 |
+| KRN_D | Karna · Vaikartana (after the cutting) | 58–59 |
+| YUD_G | Yudhishthira · Rāja (Upaplavya / Hastinapura) | 54–55 |
+| BHM_G | Bhima · Rāja | 53–54 |
+| NAK_G | Nakula · Rāja | 51–52 |
+| SAH_G | Sahadeva · Rāja | 51–52 |
+| DUR_D | Duryodhana · Rājā (forest years, Udyoga) | ~53 |
+| DHR_C | Dhritarashtra · Vṛddha | 77–78 |
+| DRO_C | Drona · Ācārya | ~84 |
+| SNJ_A | Sanjaya · Sūta (court) | 64–65 |
+| KRP_B | Kripa · War | looks 80 (truly 96–133) |
+| ASW_B | Ashvatthama · War | 54–55 |
+| ABH_C | Abhimanyu · The wedding | ~16 |
+| SYK_A | Satyaki · — | 49–50 |
+| KTV_A | Kritavarman · — | 51–52 |
+| DRK_A | Daruka · — | 60–61 |
+
+**Places:**
+- `LOC_HASTINAPURA_CHAMBERS`: the blind king's rooms
+- `LOC_HASTINAPURA_CITY`: the city without them
+- `LOC_HASTINAPURA_OUTSKIRTS`: one car, two men
+- `LOC_KURU_PLAIN`: the war
+
+## C20 · The shadow of his upper cloth · year 54 to 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| KRN_U | Karna · At prayer on the Gaṅgā (after the cutting) | ~58 |
+| KUN_D | Kunti · Rājamātā | 73–74 |
+| VID_B | Vidura · Kṣattā (minister) | 75–76 |
+| SUR_A | Surya · — | ageless |
+
+**Places:**
+- `LOC_GANGA_HASTINAPURA`: after the exile
+- `LOC_GANGA_HASTINAPURA`: Kuntī's hour
+- `LOC_VIDURA_HOUSE`: Kuntī's thirteen years
+
+## C21 · The fourth way; the army marches; "how can there be battle with those who must not be killed?" · year 54 to 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_C | Bhishma · Pitāmaha (court) | looks 85–90 (truly 111–151) |
+| KRS_B | Krishna · Mādhava (forest visits, envoy) | 52–53 |
+| KRS_C | Krishna · Pārthasārathi (charioteer) | ~53 |
+| ARJ_H | Arjuna · Kirīṭī (war) | ~53 |
+| ARJ_I | Arjuna · Rāja (Upaplavya / Hastinapura) | 52–53 |
+| KRN_D | Karna · Vaikartana (after the cutting) | 58–59 |
+| DRP_F | Draupadi · Udyoga | ~50 |
+| YUD_G | Yudhishthira · Rāja (Upaplavya / Hastinapura) | 54–55 |
+| YUD_H | Yudhishthira · War | ~55 |
+| BHM_G | Bhima · Rāja | 53–54 |
+| BHM_H | Bhima · War | ~54 |
+| NAK_G | Nakula · Rāja | 51–52 |
+| SAH_G | Sahadeva · Rāja | 51–52 |
+| DUR_D | Duryodhana · Rājā (forest years, Udyoga) | ~53 |
+| DHR_C | Dhritarashtra · Vṛddha | 77–78 |
+| SHK_B | Shakuni · Saubala | 74–75 |
+| VID_B | Vidura · Kṣattā (minister) | 75–76 |
+| DUH_B | Duhshasana · Yuvā / Sabhā | ~53 |
+| DRU_C | Drupada · Vṛddha (war) | 84–85 |
+| DHD_C | Dhrishtadyumna · The prince of Pañcāla | ~52 |
+| SKH_B | Shikhandi · War | 49–50 |
+| VRT_A | Virata · Rājā | ~71 |
+
+**Places:**
+- `LOC_HASTINAPURA_CITY`: the city without them
+- `LOC_HASTINAPURA_CITY`: the sea at moonrise
+- `LOC_HASTINAPURA_COURT`: the embassies
+- `LOC_HIRANVATI_CAMP`: the camp is laid out
+- `LOC_KURU_PLAIN`: the war
+- `LOC_UPAPLAVYA`: the last council and the march
+
+## C22 · Two commanders; the brother who will not watch · year 54 to 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_C | Bhishma · Pitāmaha (court) | looks 85–90 (truly 111–151) |
+| BHS_D | Bhishma · Kurukṣetra (war) | looks 85–90 (truly 152) |
+| KRS_B | Krishna · Mādhava (forest visits, envoy) | 52–53 |
+| ARJ_I | Arjuna · Rāja (Upaplavya / Hastinapura) | 52–53 |
+| KRN_D | Karna · Vaikartana (after the cutting) | 58–59 |
+| YUD_G | Yudhishthira · Rāja (Upaplavya / Hastinapura) | 54–55 |
+| BHM_G | Bhima · Rāja | 53–54 |
+| DUR_D | Duryodhana · Rājā (forest years, Udyoga) | ~53 |
+| DHR_C | Dhritarashtra · Vṛddha | 77–78 |
+| SNJ_A | Sanjaya · Sūta (court) | 64–65 |
+| VAI_A | Vaishampayana · Kathāvācaka | ~58 |
+| DRU_C | Drupada · Vṛddha (war) | 84–85 |
+| DHD_C | Dhrishtadyumna · The prince of Pañcāla | ~52 |
+| SKH_B | Shikhandi · War | 49–50 |
+| BAL_B | Balarama · Mature | 54–55 |
+| VRT_A | Virata · Rājā | ~71 |
+| SYK_A | Satyaki · — | 49–50 |
+| SMB_B | Samba · Vṛṣṇi warrior | ~27 |
+| PDY_B | Pradyumna · At court | ~35 |
+| RKM_A | Rukmin · — | ~51 |
+
+**Places:**
+- `LOC_HASTINAPURA_CHAMBERS`: the blind king's rooms
+- `LOC_HASTINAPURA_OUTSKIRTS`: he takes the command
+- `LOC_HIRANVATI_CAMP`: the camp is laid out
+- `LOC_KAURAVA_CAMP`: the eleven armies, before the march
+
+## C23 · Ulūka: "blameless Kṛṣṇā set you free" · year 54 to 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_D | Bhishma · Kurukṣetra (war) | looks 85–90 (truly 152) |
+| KRS_B | Krishna · Mādhava (forest visits, envoy) | 52–53 |
+| ARJ_I | Arjuna · Rāja (Upaplavya / Hastinapura) | 52–53 |
+| KRN_D | Karna · Vaikartana (after the cutting) | 58–59 |
+| YUD_G | Yudhishthira · Rāja (Upaplavya / Hastinapura) | 54–55 |
+| BHM_G | Bhima · Rāja | 53–54 |
+| NAK_G | Nakula · Rāja | 51–52 |
+| SAH_G | Sahadeva · Rāja | 51–52 |
+| DUR_D | Duryodhana · Rājā (forest years, Udyoga) | ~53 |
+| SHK_B | Shakuni · Saubala | 74–75 |
+| DRO_C | Drona · Ācārya | ~84 |
+| DUH_B | Duhshasana · Yuvā / Sabhā | ~53 |
+| DHD_B | Dhrishtadyumna · Senāpati | ~53 |
+| SKH_B | Shikhandi · War | 49–50 |
+| ULK_A | Uluka · — | ~35 |
+
+**Places:**
+- `LOC_HIRANVATI_CAMP`: the camp is laid out
+- `LOC_KAURAVA_CAMP`: a second Hāstinapura
+
+## C24 · "Half a ratha"; Ambā · year 54 to 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_F | Bhishma · Regent, armed (the road from Kāśī) | looks 60 (truly 66) |
+| BHS_W | Bhishma · All in white (the duel with Rāma) | looks 60 (truly 67) |
+| BHS_D | Bhishma · Kurukṣetra (war) | looks 85–90 (truly 152) |
+| KRN_D | Karna · Vaikartana (after the cutting) | 58–59 |
+| DUR_D | Duryodhana · Rājā (forest years, Udyoga) | ~53 |
+| SHK_B | Shakuni · Saubala | 74–75 |
+| DRO_C | Drona · Ācārya | ~84 |
+| GNG_A | Ganga · Devī | ageless |
+| AMB_A | Amba · Kāśī princess | ~17 |
+| AMB_B | Amba · Tapasvinī | 18–24 |
+| AMK_A | Ambika · The bride | ~16 |
+| AML_A | Ambalika · The bride | ~15 |
+| SLV_A | Shalva · — | ~30 |
+| ASW_B | Ashvatthama · War | 54–55 |
+| SKH_A | Shikhandi · Śikhaṇḍinī | ~18 |
+| SHV_B | Shiva · Mahādeva | ageless |
+| PRM_A | Parashurama · — | ancient |
+| STK_A | Sthunakarna · — | ageless |
+
+**Places:**
+- `LOC_AMBA_RIVER`: her years; the crooked river; the fire
+- `LOC_HASTINAPURA_CHAMBERS`: the blind king's rooms
+- `LOC_KASHI`: the same minute, from her side
+- `LOC_KAURAVA_CAMP`: a second Hāstinapura
+- `LOC_RAMA_DUEL`: two generations earlier
+- `LOC_SHALVA_GATE`: "I do not want you"
+- `LOC_STHUNA_HOUSE`: a house people avoid
+
+## C25 · "In the blink of an eye"; two marches · year 54 to 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_D | Bhishma · Kurukṣetra (war) | looks 85–90 (truly 152) |
+| KRS_B | Krishna · Mādhava (forest visits, envoy) | 52–53 |
+| KRS_C | Krishna · Pārthasārathi (charioteer) | ~53 |
+| ARJ_H | Arjuna · Kirīṭī (war) | ~53 |
+| ARJ_I | Arjuna · Rāja (Upaplavya / Hastinapura) | 52–53 |
+| KRN_D | Karna · Vaikartana (after the cutting) | 58–59 |
+| YUD_G | Yudhishthira · Rāja (Upaplavya / Hastinapura) | 54–55 |
+| YUD_H | Yudhishthira · War | ~55 |
+| BHM_G | Bhima · Rāja | 53–54 |
+| BHM_H | Bhima · War | ~54 |
+| NAK_G | Nakula · Rāja | 51–52 |
+| SAH_G | Sahadeva · Rāja | 51–52 |
+| DUR_D | Duryodhana · Rājā (forest years, Udyoga) | ~53 |
+| DRO_D | Drona · War (85) | 84–85 |
+| VAI_A | Vaishampayana · Kathāvācaka | ~58 |
+| KRP_B | Kripa · War | looks 80 (truly 96–133) |
+| ASW_B | Ashvatthama · War | 54–55 |
+| ABH_A | Abhimanyu · War | ~17 |
+| UPP_PRA | Prativindhya · — | 19–20 |
+| UPP_SUT | Sutasoma · — | 18–19 |
+| UPP_SKR | Shrutakarman · — | 17–18 |
+| UPP_STN | Shatanika · — | 16–17 |
+| UPP_SSN | Shrutasena · — | 15–16 |
+| SYK_A | Satyaki · — | 49–50 |
+
+**Places:**
+- `LOC_HIRANVATI_CAMP`: the camp is laid out
+- `LOC_KAURAVA_CAMP`: a second Hāstinapura
+- `LOC_KURU_PLAIN`: the war
+- `LOC_KURU_PLAIN`: the empty circle
+
+## C26 · The covenant; "I too am the world" · year 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_D | Bhishma · Kurukṣetra (war) | looks 85–90 (truly 152) |
+| KRS_C | Krishna · Pārthasārathi (charioteer) | ~53 |
+| ARJ_H | Arjuna · Kirīṭī (war) | ~53 |
+| YUD_H | Yudhishthira · War | ~55 |
+| BHM_H | Bhima · War | ~54 |
+| DUR_E | Duryodhana · War | ~54 |
+| DHR_C | Dhritarashtra · Vṛddha | ~78 |
+| DRO_D | Drona · War (85) | ~85 |
+| VYA_B | Vyasa · Maharṣi | looks ageless (truly 58–189) |
+| SNJ_A | Sanjaya · Sūta (court) | ~65 |
+
+**Places:**
+- `LOC_HASTINAPURA_CHAMBERS`: two old men
+- `LOC_KURU_PLAIN`: the war
+
+## C27 · The first morning; Yudhiṣṭhira loses heart · year 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_D | Bhishma · Kurukṣetra (war) | looks 85–90 (truly 152) |
+| KRS_C | Krishna · Pārthasārathi (charioteer) | ~53 |
+| ARJ_H | Arjuna · Kirīṭī (war) | ~53 |
+| KRN_D | Karna · Vaikartana (after the cutting) | ~59 |
+| YUD_H | Yudhishthira · War | ~55 |
+| BHM_H | Bhima · War | ~54 |
+| DUR_E | Duryodhana · War | ~54 |
+| SHK_B | Shakuni · Saubala | ~75 |
+| DRO_D | Drona · War (85) | ~85 |
+| DUH_C | Duhshasana · War | ~54 |
+| KRP_B | Kripa · War | looks 80 (truly 96–133) |
+| ASW_B | Ashvatthama · War | ~55 |
+| SKH_B | Shikhandi · War | ~50 |
+| JYD_B | Jayadratha · War | ~53 |
+
+**Places:**
+- `LOC_KAURAVA_CAMP`: before the first dawn
+- `LOC_KURU_PLAIN`: the war
+- `LOC_KURU_PLAIN`: before the first arrow
+
+## C28 · Between the two armies; Arjuna sits down · year 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_D | Bhishma · Kurukṣetra (war) | looks 85–90 (truly 152) |
+| KRS_C | Krishna · Pārthasārathi (charioteer) | ~53 |
+| ARJ_H | Arjuna · Kirīṭī (war) | ~53 |
+| YUD_H | Yudhishthira · War | ~55 |
+| BHM_H | Bhima · War | ~54 |
+| NAK_H | Nakula · War | ~52 |
+| SAH_H | Sahadeva · War | ~52 |
+| DUR_E | Duryodhana · War | ~54 |
+| DHR_C | Dhritarashtra · Vṛddha | ~78 |
+| DRO_D | Drona · War (85) | ~85 |
+| KRP_B | Kripa · War | looks 80 (truly 96–133) |
+| ASW_B | Ashvatthama · War | ~55 |
+| DRU_C | Drupada · Vṛddha (war) | ~85 |
+| DHD_B | Dhrishtadyumna · Senāpati | ~53 |
+| SKH_B | Shikhandi · War | ~50 |
+| SHL_B | Shalya · — | ~73 |
+| ABH_A | Abhimanyu · War | ~17 |
+| UPP_PRA | Prativindhya · — | ~20 |
+| UPP_SUT | Sutasoma · — | ~19 |
+| UPP_SKR | Shrutakarman · — | ~18 |
+| UPP_STN | Shatanika · — | ~17 |
+| UPP_SSN | Shrutasena · — | ~16 |
+| VRT_B | Virata · War | ~72 |
+| SYK_A | Satyaki · — | ~50 |
+
+**Places:**
+- `LOC_KURU_PLAIN`: the war
+- `LOC_KURU_PLAIN`: before the first arrow
+
+## C29 · "Bhīṣma is killed" · year 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| ARJ_H | Arjuna · Kirīṭī (war) | ~53 |
+| DHR_C | Dhritarashtra · Vṛddha | ~78 |
+| SNJ_B | Sanjaya · Divya-dṛṣṭi narrator | ~65 |
+
+**Places:**
+- `LOC_HASTINAPURA_CHAMBERS`: Sañjaya back from the field
+- `LOC_KURU_PLAIN`: the war
+
+## C30 · "I will not fight"; worn clothes; the work alone · year 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_D | Bhishma · Kurukṣetra (war) | looks 85–90 (truly 152) |
+| KRS_C | Krishna · Pārthasārathi (charioteer) | ~53 |
+| ARJ_H | Arjuna · Kirīṭī (war) | ~53 |
+| DRO_D | Drona · War (85) | ~85 |
+
+**Places:**
+- `LOC_KURU_PLAIN`: the war
+- `LOC_KURU_PLAIN`: before the first arrow
+
+## C31 · Time · year 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_D | Bhishma · Kurukṣetra (war) | looks 85–90 (truly 152) |
+| KRS_C | Krishna · Pārthasārathi (charioteer) | ~53 |
+| ARJ_H | Arjuna · Kirīṭī (war) | ~53 |
+| KRN_D | Karna · Vaikartana (after the cutting) | ~59 |
+| DUR_E | Duryodhana · War | ~54 |
+| DRO_D | Drona · War (85) | ~85 |
+| SNJ_B | Sanjaya · Divya-dṛṣṭi narrator | ~65 |
+| DHD_B | Dhrishtadyumna · Senāpati | ~53 |
+| ABH_A | Abhimanyu · War | ~17 |
+| JYD_B | Jayadratha · War | ~53 |
+
+**Places:**
+- `LOC_KURU_PLAIN`: the war
+- `LOC_KURU_PLAIN`: before the first arrow
+
+## C32 · "Do as you wish" · year 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| KRS_C | Krishna · Pārthasārathi (charioteer) | ~53 |
+| ARJ_H | Arjuna · Kirīṭī (war) | ~53 |
+| DUR_E | Duryodhana · War | ~54 |
+| DHR_C | Dhritarashtra · Vṛddha | ~78 |
+| SNJ_B | Sanjaya · Divya-dṛṣṭi narrator | ~65 |
+
+**Places:**
+- `LOC_HASTINAPURA_CHAMBERS`: Sañjaya back from the field
+- `LOC_KURU_PLAIN`: the war
+- `LOC_KURU_PLAIN`: before the first arrow
+
+## C33 · He takes off his armour and walks to the enemy · year 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_D | Bhishma · Kurukṣetra (war) | looks 85–90 (truly 152) |
+| KRS_C | Krishna · Pārthasārathi (charioteer) | ~53 |
+| ARJ_H | Arjuna · Kirīṭī (war) | ~53 |
+| KRN_D | Karna · Vaikartana (after the cutting) | ~59 |
+| YUD_H | Yudhishthira · War | ~55 |
+| YUD_NM | Yudhishthira · War, the mail laid off | ~55 |
+| BHM_H | Bhima · War | ~54 |
+| NAK_H | Nakula · War | ~52 |
+| SAH_H | Sahadeva · War | ~52 |
+| DUR_E | Duryodhana · War | ~54 |
+| DRO_D | Drona · War (85) | ~85 |
+| SNJ_B | Sanjaya · Divya-dṛṣṭi narrator | ~65 |
+| YUY_B | Yuyutsu · War | ~54 |
+| KRP_B | Kripa · War | looks 80 (truly 96–133) |
+| SHL_B | Shalya · — | ~73 |
+
+**Places:**
+- `LOC_KAURAVA_CAMP`: its edge by day
+- `LOC_KURU_PLAIN`: the war
+- `LOC_KURU_PLAIN`: before the first arrow
+
+## C34 · Day one: Uttara · year 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_D | Bhishma · Kurukṣetra (war) | looks 85–90 (truly 152) |
+| KRS_C | Krishna · Pārthasārathi (charioteer) | ~53 |
+| ARJ_H | Arjuna · Kirīṭī (war) | ~53 |
+| YUD_H | Yudhishthira · War | ~55 |
+| BHM_H | Bhima · War | ~54 |
+| NAK_H | Nakula · War | ~52 |
+| SAH_H | Sahadeva · War | ~52 |
+| DUR_E | Duryodhana · War | ~54 |
+| DHR_C | Dhritarashtra · Vṛddha | ~78 |
+| DRO_D | Drona · War (85) | ~85 |
+| SNJ_B | Sanjaya · Divya-dṛṣṭi narrator | ~65 |
+| DUH_C | Duhshasana · War | ~54 |
+| ASW_B | Ashvatthama · War | ~55 |
+| DHD_B | Dhrishtadyumna · Senāpati | ~53 |
+| SKH_B | Shikhandi · War | ~50 |
+| SHL_B | Shalya · — | ~73 |
+| ABH_A | Abhimanyu · War | ~17 |
+| UPP_PRA | Prativindhya · — | ~20 |
+| VRT_B | Virata · War | ~72 |
+| UTR_B | Uttara · Kurukṣetra | ~18 |
+| SYK_A | Satyaki · — | ~50 |
+| KTV_A | Kritavarman · — | ~52 |
+| SNK_A | Shankha · — | ~26 |
+
+**Places:**
+- `LOC_HASTINAPURA_CHAMBERS`: Sañjaya back from the field
+- `LOC_HIRANVATI_CAMP`: nights of the war
+- `LOC_KURU_PLAIN`: the war
+- `LOC_KURU_PLAIN`: before the first arrow
+- `LOC_KURU_PLAIN`: days 1 to 3
+
+## C35 · "I shall go to the forest"; day two: the friends · year 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_D | Bhishma · Kurukṣetra (war) | looks 85–90 (truly 152) |
+| KRS_B | Krishna · Mādhava (forest visits, envoy) | ~53 |
+| KRS_C | Krishna · Pārthasārathi (charioteer) | ~53 |
+| ARJ_H | Arjuna · Kirīṭī (war) | ~53 |
+| ARJ_NM | Arjuna · War, the mail laid off | ~53 |
+| YUD_NM | Yudhishthira · War, the mail laid off | ~55 |
+| BHM_H | Bhima · War | ~54 |
+| BHM_NM | Bhima · War, the mail laid off | ~54 |
+| DUR_E | Duryodhana · War | ~54 |
+| DRO_D | Drona · War (85) | ~85 |
+| SNJ_B | Sanjaya · Divya-dṛṣṭi narrator | ~65 |
+| DHD_B | Dhrishtadyumna · Senāpati | ~53 |
+| SKH_B | Shikhandi · War | ~50 |
+| ABH_A | Abhimanyu · War | ~17 |
+| SYK_A | Satyaki · — | ~50 |
+| LKM_A | Lakshmana K · — | ~19 |
+| VSK_A | Vishoka · — | ~50 |
+
+**Places:**
+- `LOC_HIRANVATI_CAMP`: nights of the war
+- `LOC_KURU_PLAIN`: the war
+- `LOC_KURU_PLAIN`: days 1 to 3
+
+## C36 · Day three: the wheel · year 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_D | Bhishma · Kurukṣetra (war) | looks 85–90 (truly 152) |
+| KRS_C | Krishna · Pārthasārathi (charioteer) | ~53 |
+| ARJ_H | Arjuna · Kirīṭī (war) | ~53 |
+| BHM_H | Bhima · War | ~54 |
+| DUR_E | Duryodhana · War | ~54 |
+| DRO_D | Drona · War (85) | ~85 |
+| SNJ_B | Sanjaya · Divya-dṛṣṭi narrator | ~65 |
+| KRP_B | Kripa · War | looks 80 (truly 96–133) |
+| GHT_B | Ghatotkacha · War | ageless |
+| JYD_B | Jayadratha · War | ~53 |
+| SYK_A | Satyaki · — | ~50 |
+| KTV_A | Kritavarman · — | ~52 |
+| BHU_A | Bhurishravas · — | ~70 |
+
+**Places:**
+- `LOC_KAURAVA_CAMP`: nights and dawns of the war
+- `LOC_KURU_PLAIN`: the war
+- `LOC_KURU_PLAIN`: days 1 to 3
+
+## C37 · Day four: the first eight brothers; "Make peace" · year 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_D | Bhishma · Kurukṣetra (war) | looks 85–90 (truly 152) |
+| BHS_N | Bhishma · At night in his house of the camp | looks 85–90 (truly 152) |
+| ARJ_H | Arjuna · Kirīṭī (war) | ~53 |
+| BHM_H | Bhima · War | ~54 |
+| DUR_E | Duryodhana · War | ~54 |
+| DUR_NM | Duryodhana · War, the mail laid off | ~54 |
+| DHR_C | Dhritarashtra · Vṛddha | ~78 |
+| SNJ_B | Sanjaya · Divya-dṛṣṭi narrator | ~65 |
+| ABH_A | Abhimanyu · War | ~17 |
+| GHT_B | Ghatotkacha · War | ageless |
+| SYK_A | Satyaki · — | ~50 |
+| BHU_A | Bhurishravas · — | ~70 |
+| BGD_A | Bhagadatta · — | ancient |
+| VSK_A | Vishoka · — | ~50 |
+
+**Places:**
+- `LOC_BHISHMA_TENT`: four visits
+- `LOC_HASTINAPURA_CHAMBERS`: Sañjaya back from the field
+- `LOC_KAURAVA_CAMP`: nights and dawns of the war
+- `LOC_KURU_PLAIN`: the war
+- `LOC_KURU_PLAIN`: days 4 to 7
+
+## C38 · Days five and six: ten sons; the friend; the herb · year 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_D | Bhishma · Kurukṣetra (war) | looks 85–90 (truly 152) |
+| BHS_N | Bhishma · At night in his house of the camp | looks 85–90 (truly 152) |
+| KRS_C | Krishna · Pārthasārathi (charioteer) | ~53 |
+| ARJ_H | Arjuna · Kirīṭī (war) | ~53 |
+| YUD_H | Yudhishthira · War | ~55 |
+| BHM_H | Bhima · War | ~54 |
+| DUR_E | Duryodhana · War | ~54 |
+| DUR_NM | Duryodhana · War, the mail laid off | ~54 |
+| DRO_D | Drona · War (85) | ~85 |
+| SNJ_B | Sanjaya · Divya-dṛṣṭi narrator | ~65 |
+| KRP_B | Kripa · War | looks 80 (truly 96–133) |
+| ASW_B | Ashvatthama · War | ~55 |
+| DHD_B | Dhrishtadyumna · Senāpati | ~53 |
+| SKH_B | Shikhandi · War | ~50 |
+| ABH_A | Abhimanyu · War | ~17 |
+| UPP_PRA | Prativindhya · — | ~20 |
+| UPP_SUT | Sutasoma · — | ~19 |
+| UPP_SKR | Shrutakarman · — | ~18 |
+| UPP_STN | Shatanika · — | ~17 |
+| UPP_SSN | Shrutasena · — | ~16 |
+| SYK_A | Satyaki · — | ~50 |
+| BHU_A | Bhurishravas · — | ~70 |
+| VSK_A | Vishoka · — | ~50 |
+
+**Places:**
+- `LOC_BHISHMA_TENT`: four visits
+- `LOC_KURU_PLAIN`: the war
+- `LOC_KURU_PLAIN`: days 4 to 7
+
+## C39 · Day seven: Yudhiṣṭhira's anger; the night of music · year 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_D | Bhishma · Kurukṣetra (war) | looks 85–90 (truly 152) |
+| ARJ_H | Arjuna · Kirīṭī (war) | ~53 |
+| ARJ_NM | Arjuna · War, the mail laid off | ~53 |
+| YUD_H | Yudhishthira · War | ~55 |
+| YUD_NM | Yudhishthira · War, the mail laid off | ~55 |
+| BHM_H | Bhima · War | ~54 |
+| BHM_NM | Bhima · War, the mail laid off | ~54 |
+| NAK_H | Nakula · War | ~52 |
+| NAK_NM | Nakula · War, the mail laid off | ~52 |
+| SAH_H | Sahadeva · War | ~52 |
+| SAH_NM | Sahadeva · War, the mail laid off | ~52 |
+| DRO_D | Drona · War (85) | ~85 |
+| SNJ_B | Sanjaya · Divya-dṛṣṭi narrator | ~65 |
+| SKH_B | Shikhandi · War | ~50 |
+| SHL_B | Shalya · — | ~73 |
+| ABH_A | Abhimanyu · War | ~17 |
+| VRT_B | Virata · War | ~72 |
+| SSM_A | Susharman · — | ~51 |
+| SNK_A | Shankha · — | ~26 |
+| IRV_A | Iravat · — | ~30 |
+
+**Places:**
+- `LOC_HIRANVATI_CAMP`: nights of the war
+- `LOC_KAURAVA_CAMP`: nights and dawns of the war
+- `LOC_KURU_PLAIN`: the war
+- `LOC_KURU_PLAIN`: days 4 to 7
+
+## C40 · Day eight: Irāvat; Ghaṭotkaca's account · year 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_D | Bhishma · Kurukṣetra (war) | looks 85–90 (truly 152) |
+| KRS_C | Krishna · Pārthasārathi (charioteer) | ~53 |
+| ARJ_H | Arjuna · Kirīṭī (war) | ~53 |
+| ARJ_M | Arjuna · Tapasvī (Himavat) | 40–45 |
+| YUD_H | Yudhishthira · War | ~55 |
+| BHM_H | Bhima · War | ~54 |
+| DUR_E | Duryodhana · War | ~54 |
+| DRO_D | Drona · War (85) | ~85 |
+| SNJ_B | Sanjaya · Divya-dṛṣṭi narrator | ~65 |
+| ULP_A | Ulupi · Yuvatī | ~20 |
+| GHT_B | Ghatotkacha · War | ageless |
+| IRV_A | Iravat · — | ~30 |
+| ALM_A | Alambusha · — | ageless |
+| BGD_A | Bhagadatta · — | ancient |
+| VSK_A | Vishoka · — | ~50 |
+
+**Places:**
+- `LOC_AMARAVATI`: a son finds his father
+- `LOC_KURU_PLAIN`: the war
+- `LOC_KURU_PLAIN`: days 8 and 9
+
+## C41 · "Shame on wealth"; golden lamps; "proof enough" · year 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_N | Bhishma · At night in his house of the camp | looks 85–90 (truly 152) |
+| KRS_C | Krishna · Pārthasārathi (charioteer) | ~53 |
+| ARJ_H | Arjuna · Kirīṭī (war) | ~53 |
+| KRN_D | Karna · Vaikartana (after the cutting) | ~59 |
+| BHM_H | Bhima · War | ~54 |
+| DUR_NM | Duryodhana · War, the mail laid off | ~54 |
+| DUR_N | Duryodhana · The ride of golden lamps | ~54 |
+| SHK_B | Shakuni · Saubala | ~75 |
+| DUH_B | Duhshasana · Yuvā / Sabhā | 14–53 |
+
+**Places:**
+- `LOC_BHISHMA_TENT`: four visits
+- `LOC_KAURAVA_CAMP`: nights and dawns of the war
+- `LOC_KURU_PLAIN`: the war
+- `LOC_KURU_PLAIN`: days 8 and 9
+
+## C42 · Day nine: the whip · year 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_D | Bhishma · Kurukṣetra (war) | looks 85–90 (truly 152) |
+| KRS_C | Krishna · Pārthasārathi (charioteer) | ~53 |
+| ARJ_H | Arjuna · Kirīṭī (war) | ~53 |
+| YUD_H | Yudhishthira · War | ~55 |
+| DUR_E | Duryodhana · War | ~54 |
+| DRO_D | Drona · War (85) | ~85 |
+| SNJ_B | Sanjaya · Divya-dṛṣṭi narrator | ~65 |
+| DUH_C | Duhshasana · War | ~54 |
+| DHD_B | Dhrishtadyumna · Senāpati | ~53 |
+| SKH_B | Shikhandi · War | ~50 |
+| SHL_B | Shalya · — | ~73 |
+| ABH_A | Abhimanyu · War | ~17 |
+| SYK_A | Satyaki · — | ~50 |
+| ALM_A | Alambusha · — | ageless |
+
+**Places:**
+- `LOC_KAURAVA_CAMP`: nights and dawns of the war
+- `LOC_KURU_PLAIN`: the war
+- `LOC_KURU_PLAIN`: days 8 and 9
+
+## C43 · The tent · year 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_C | Bhishma · Pitāmaha (court) | looks 85–90 (truly 111–151) |
+| BHS_N | Bhishma · At night in his house of the camp | looks 85–90 (truly 152) |
+| KRS_B | Krishna · Mādhava (forest visits, envoy) | ~53 |
+| ARJ_A | Arjuna · Bālaka | 1–13 |
+| ARJ_NM | Arjuna · War, the mail laid off | ~53 |
+| YUD_NM | Yudhishthira · War, the mail laid off | ~55 |
+| BHM_NM | Bhima · War, the mail laid off | ~54 |
+| NAK_NM | Nakula · War, the mail laid off | ~52 |
+| SAH_NM | Sahadeva · War, the mail laid off | ~52 |
+| DHD_B | Dhrishtadyumna · Senāpati | ~53 |
+| SYK_A | Satyaki · — | ~50 |
+
+**Places:**
+- `LOC_BHISHMA_TENT`: four visits
+- `LOC_HASTINAPURA_CHAMBERS`: Arjuna's memory: the dust
+- `LOC_HIRANVATI_CAMP`: nights of the war
+- `LOC_KAURAVA_CAMP`: nights and dawns of the war
+- `LOC_KURU_PLAIN`: the war
+
+## C44 · Śikhaṇḍin at the point · year 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_D | Bhishma · Kurukṣetra (war) | looks 85–90 (truly 152) |
+| KRS_C | Krishna · Pārthasārathi (charioteer) | ~53 |
+| ARJ_H | Arjuna · Kirīṭī (war) | ~53 |
+| YUD_H | Yudhishthira · War | ~55 |
+| BHM_H | Bhima · War | ~54 |
+| DUR_E | Duryodhana · War | ~54 |
+| DHR_C | Dhritarashtra · Vṛddha | ~78 |
+| DRO_D | Drona · War (85) | ~85 |
+| SNJ_B | Sanjaya · Divya-dṛṣṭi narrator | ~65 |
+| DUH_C | Duhshasana · War | ~54 |
+| ASW_B | Ashvatthama · War | ~55 |
+| DRU_C | Drupada · Vṛddha (war) | ~85 |
+| SKH_B | Shikhandi · War | ~50 |
+| VRT_B | Virata · War | ~72 |
+
+**Places:**
+- `LOC_HASTINAPURA_CHAMBERS`: Sañjaya back from the field
+- `LOC_KURU_PLAIN`: the war
+- `LOC_KURU_PLAIN`: day 10
+
+## C45 · The fall · year 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_D | Bhishma · Kurukṣetra (war) | looks 85–90 (truly 152) |
+| BHS_E | Bhishma · Śaraśayyā | looks 85–90 (truly 152) |
+| KRS_C | Krishna · Pārthasārathi (charioteer) | ~53 |
+| ARJ_H | Arjuna · Kirīṭī (war) | ~53 |
+| BHM_H | Bhima · War | ~54 |
+| DUR_E | Duryodhana · War | ~54 |
+| DRO_D | Drona · War (85) | ~85 |
+| DUH_C | Duhshasana · War | ~54 |
+| VIK_Z | Vikarna · Armed at the lake | looks 28–40 (truly 51) |
+| KRP_B | Kripa · War | looks 80 (truly 96–133) |
+| DRU_C | Drupada · Vṛddha (war) | ~85 |
+| DHD_B | Dhrishtadyumna · Senāpati | ~53 |
+| SKH_B | Shikhandi · War | ~50 |
+| SHL_B | Shalya · — | ~73 |
+| ABH_A | Abhimanyu · War | ~17 |
+| GHT_B | Ghatotkacha · War | ageless |
+| JYD_B | Jayadratha · War | ~53 |
+| VRT_B | Virata · War | ~72 |
+| SYK_A | Satyaki · — | ~50 |
+| KTV_A | Kritavarman · — | ~52 |
+| BHU_A | Bhurishravas · — | ~70 |
+| BGD_A | Bhagadatta · — | ancient |
+
+**Places:**
+- `LOC_KURU_ARROWBED`: the evening
+- `LOC_KURU_PLAIN`: the war
+- `LOC_KURU_PLAIN`: day 10
+
+## C46 · Swans; they weep, they dance; the pillow · year 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_E | Bhishma · Śaraśayyā | looks 85–90 (truly 152) |
+| KRS_B | Krishna · Mādhava (forest visits, envoy) | ~53 |
+| ARJ_H | Arjuna · Kirīṭī (war) | ~53 |
+| ARJ_NM | Arjuna · War, the mail laid off | ~53 |
+| KRN_D | Karna · Vaikartana (after the cutting) | ~59 |
+| YUD_NM | Yudhishthira · War, the mail laid off | ~55 |
+| BHM_H | Bhima · War | ~54 |
+| BHM_NM | Bhima · War, the mail laid off | ~54 |
+| NAK_NM | Nakula · War, the mail laid off | ~52 |
+| SAH_NM | Sahadeva · War, the mail laid off | ~52 |
+| DUR_E | Duryodhana · War | ~54 |
+| DUR_NM | Duryodhana · War, the mail laid off | ~54 |
+| DHR_C | Dhritarashtra · Vṛddha | ~78 |
+| DRO_C | Drona · Ācārya | 45–84 |
+| DRO_D | Drona · War (85) | ~85 |
+| SNJ_B | Sanjaya · Divya-dṛṣṭi narrator | ~65 |
+| DUH_B | Duhshasana · Yuvā / Sabhā | 14–53 |
+| DUH_C | Duhshasana · War | ~54 |
+| KRP_A | Kripa · Ācārya | looks 60 (truly 57–96) |
+| ASW_A | Ashvatthama · Yuvā | looks 18–35 (truly 15–54) |
+
+**Places:**
+- `LOC_HASTINAPURA_CHAMBERS`: Sañjaya back from the field
+- `LOC_HIRANVATI_CAMP`: nights of the war
+- `LOC_KAURAVA_CAMP`: its edge by day
+- `LOC_KURU_ARROWBED`: the evening
+- `LOC_KURU_PLAIN`: the war
+- `LOC_KURU_PLAIN`: day 10
+
+## C47 · The whole family, one last time; "Let the war end with me" · year 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_E | Bhishma · Śaraśayyā | looks 85–90 (truly 152) |
+| ARJ_NM | Arjuna · War, the mail laid off | ~53 |
+| YUD_NM | Yudhishthira · War, the mail laid off | ~55 |
+| BHM_NM | Bhima · War, the mail laid off | ~54 |
+| NAK_NM | Nakula · War, the mail laid off | ~52 |
+| SAH_NM | Sahadeva · War, the mail laid off | ~52 |
+| DUR_NM | Duryodhana · War, the mail laid off | ~54 |
+| DRO_C | Drona · Ācārya | 45–84 |
+| DUH_B | Duhshasana · Yuvā / Sabhā | 14–53 |
+
+**Places:**
+- `LOC_KURU_ARROWBED`: the morning after
+
+## C48 · Karṇa · year 55
+
+| LOOK | WHO | AGE NOW |
+|---|---|---|
+| BHS_E | Bhishma · Śaraśayyā | looks 85–90 (truly 152) |
+| KRN_D | Karna · Vaikartana (after the cutting) | ~59 |
+
+**Places:**
+- `LOC_KURU_ARROWBED`: one man comes
+- `LOC_KURU_PLAIN`: the war

@@ -7,14 +7,14 @@ Every one of the 180 cards has at least one set or told tale (checked). `_NEW` =
 | SET | Set | Cards | Card IDs |
 |---|---|---|---|
 | `LOC_HASTINAPURA_COURT` | The Kuru hall | 43 | UD-03-02, UD-03-03, UD-04-01, UD-07-01, UD-07-02, UD-07-03, UD-07-04, UD-07-05, UD-07-06, UD-07-07, UD-07-08, UD-07-09, UD-07-10, UD-07-11, UD-07-13, UD-07-14, UD-07-15, UD-07-16, UD-07-17, UD-07-18, UD-07-19, UD-08-12, UD-08-13, UD-08-18, UD-08-19, UD-09-01, UD-09-06, UD-09-14, UD-09-15, UD-09-16, UD-09-17, UD-09-18, UD-09-19, UD-09-20, UD-09-21, UD-09-22, UD-09-23, UD-09-24, UD-09-25, UD-09-26, UD-10-07, UD-11-12, UD-11-13 |
-| `LOC_UPAPLAVYA` | Upaplavya: the white town, the camp round it, the council hall, the king's house | 24 | UD-02-02, UD-02-12, UD-03-01, UD-04-02, UD-04-03, UD-04-04, UD-04-05, UD-04-06, UD-04-07, UD-04-08, UD-04-09, UD-04-10, UD-08-01, UD-08-02, UD-08-03, UD-08-04, UD-08-05, UD-08-06, UD-08-07, UD-08-08, UD-08-09, UD-11-11, UD-11-14, UD-11-15 |
+| `LOC_UPAPLAVYA` | Upaplavya: the white town, the camp round it, the council hall, the king's house, the inner room (śuddhānta) | 25 | UD-02-02, UD-02-12, UD-03-01, UD-04-02, UD-04-03, UD-04-04, UD-04-05, UD-04-06, UD-04-07, UD-04-08, UD-04-09, UD-04-10, UD-07-12, UD-08-01, UD-08-02, UD-08-03, UD-08-04, UD-08-05, UD-08-06, UD-08-07, UD-08-08, UD-08-09, UD-11-11, UD-11-14, UD-11-15 |
 | `LOC_HASTINAPURA_CHAMBERS` | Dhṛtarāṣṭra's rooms at night; the inner house | 22 | UD-04-11, UD-05-01, UD-05-02, UD-05-03, UD-05-04, UD-05-05, UD-05-06, UD-05-07, UD-05-08, UD-05-09, UD-05-10, UD-05-11, UD-05-12, UD-06-01, UD-06-02, UD-06-03, UD-06-04, UD-06-05, UD-08-14, UD-12-06, UD-13-02, UD-13-03 |
 | `LOC_KAURAVA_CAMP` | The Kaurava camp, "a second Hāstinapura" | 11 | UD-12-02, UD-12-05, UD-12-07, UD-12-11, UD-12-12, UD-12-13, UD-12-14, UD-13-01, UD-13-19, UD-14-01, UD-14-03 |
 | `LOC_HIRANVATI_CAMP` | The Pāṇḍava camp on the Hiraṇvatī | 10 | UD-11-15, UD-11-17, UD-12-03, UD-12-04, UD-12-05, UD-12-08, UD-12-09, UD-12-10, UD-14-02, UD-14-04 |
 | `LOC_HASTINAPURA_ROAD` | The road between Upaplavya and Hāstinapura | 8 | UD-08-10, UD-10-06, UD-11-01, UD-11-02, UD-11-03, UD-11-04, UD-11-05, UD-11-06 |
 | `LOC_VIRATA_COURT` | Virāṭa's hall, four dawns after the wedding | 7 | UD-01-01, UD-01-02, UD-01-03, UD-01-04, UD-01-05, UD-01-06, UD-01-07 |
 | `LOC_VIDURA_HOUSE` | Vidura's house; Kuntī's room in it | 6 | UD-08-14, UD-08-15, UD-08-17, UD-10-01, UD-10-05, UD-11-07 |
-| `LOC_RAMA_DUEL_NEW` | Kurukṣetra on the Sarasvatī: the ground of the duel | 6 | UD-13-08, UD-13-09, UD-13-10, UD-13-11, UD-13-12, UD-13-13 |
+| `LOC_RAMA_DUEL` | Kurukṣetra on the Sarasvatī: the ground of the duel | 6 | UD-13-08, UD-13-09, UD-13-10, UD-13-11, UD-13-12, UD-13-13 |
 | `LOC_HASTINAPURA_CITY` | The streets, the Vardhamāna gate, the hall door outside | 5 | UD-08-14, UD-08-18, UD-09-24, UD-09-27, UD-11-16 |
 | `LOC_TAPOVANA` | The hermitage of the old ascetics | 4 | UD-13-05, UD-13-06, UD-13-07, UD-13-08 |
 | `LOC_DVARAKA_CHAMBER` | Kṛṣṇa's bedroom at Dvārakā | 3 | UD-01-08, UD-01-09, UD-01-11 |
@@ -23,13 +23,12 @@ Every one of the 180 cards has at least one set or told tale (checked). `_NEW` =
 | `LOC_KAMPILYA` | Drupada's palace at Kāmpilya | 3 | UD-13-16, UD-13-17, UD-13-19 |
 | `LOC_DVARAKA_CITY` | Dvārakā: the streets, Balarāma's house, Kṛtavarman's house | 2 | UD-01-08, UD-01-10 |
 | `LOC_KURU_PLAIN` | Kurukṣetra, the empty circle between the armies | 2 | UD-14-03, UD-14-04 |
-| `LOC_SHALVA_GATE_NEW` | The gate and hall of Śālva's city | 2 | UD-13-04, UD-13-05 |
-| `LOC_AMBA_RIVER_NEW` | The Yamunā bank of her tapas, the crooked river, the pyre | 2 | UD-13-14, UD-13-15 |
-| `LOC_STHUNA_HOUSE_NEW` | Sthūṇa's plastered house in the empty forest | 2 | UD-13-18, UD-13-19 |
+| `LOC_SHALVA_GATE` | The gate and hall of Śālva's city | 2 | UD-13-04, UD-13-05 |
+| `LOC_AMBA_RIVER` | The Yamunā bank of her tapas, the crooked river, the pyre | 2 | UD-13-14, UD-13-15 |
+| `LOC_STHUNA_HOUSE` | Sthūṇa's plastered house in the empty forest | 2 | UD-13-18, UD-13-19 |
 | `LOC_SHALYA_ROAD` | The halls on the road | 1 | UD-02-01 |
-| `LOC_KRISHNA_INNER_ROOM_NEW` | Kṛṣṇa's inner room (śuddhānta) at Upaplavya | 1 | UD-07-12 |
-| `LOC_VRIKASTHALA_NEW` | Vṛkasthala, the village at red sunset | 1 | UD-08-11 |
-| `LOC_DURYODHANA_PALACE_NEW` | Duryodhana's house, three courts, a mansion like a mass of cloud | 1 | UD-08-16 |
+| `LOC_VRIKASTHALA` | Vṛkasthala, the village at red sunset | 1 | UD-08-11 |
+| `LOC_DURYODHANA_PALACE` | Duryodhana's house, three courts, a mansion like a mass of cloud | 1 | UD-08-16 |
 | `LOC_KASHI` | Kāśī, the svayaṃvara and the road (locked shots of A05) | 1 | UD-13-02 |
 | `INL_INDRAVIJAYA` | The Victory of Indra (Triśiras, Vṛtra, Nahuṣa), told by Śalya | 10 | UD-02-03, UD-02-04, UD-02-05, UD-02-06, UD-02-07, UD-02-08, UD-02-09, UD-02-10, UD-02-11, UD-02-12 |
 | `INL_VIDURA_IMAGES` | Pictures inside Vidura's sayings (the river of self, the two trees, the stone boat …) | 7 | UD-05-02, UD-05-04, UD-05-06, UD-05-08, UD-05-09, UD-05-11, UD-05-12 |

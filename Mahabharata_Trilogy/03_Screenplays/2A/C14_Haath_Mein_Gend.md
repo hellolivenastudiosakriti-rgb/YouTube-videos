@@ -39,12 +39,12 @@
 | Kuntī | look KUN_D; as a child: one small hand, no face | 5.88 |
 | Duryodhana; Karṇa; Duḥśāsana; Śakuni | looks DUR_D; KRN_D; DUH_B; SHK_B | 5.89.4–33 |
 | Vidura | look VID_B | 5.89.38–5.91 |
-| Droṇa; Kṛpa; Bhīṣma; Bāhlika | looks DRO_C; KRP_B (silent, a moment at the door) | 5.89.35–37 |
+| Droṇa; Kṛpa; Bhīṣma; Bāhlika | looks DRO_C; KRP_A (silent, a moment at the door) | 5.89.35–37 |
 
 | Set | Props |
 |---|---|
 | `LOC_VIDURA_HOUSE`: Kuntī's room on the courtyard, afternoon; the courtyard with one lamp, night | the ball; leaf plates; a second mat |
-| `LOC_DURYODHANA_PALACE_NEW`: a mansion like a cloud, a golden couch with many covers | dishes in gold |
+| `LOC_DURYODHANA_PALACE`: a mansion like a cloud, a golden couch with many covers | dishes in gold |
 
 **Music:** `MUS_P2C07_I`: one string for Kuntī; no music for the refused meal; the lamp has crickets only.
 
@@ -94,7 +94,7 @@ ACTION [CE 5.88.99–104]: कुंती आँखें पोंछती �
 
 ### C14.2 · बिना भूख के
 
-`[UD-08-16] [CE 5.89.1–14, 18–23, 25, 28, 32–33] INT. LOC_DURYODHANA_PALACE_NEW — LATE AFTERNOON · 0:48:42`
+`[UD-08-16] [CE 5.89.1–14, 18–23, 25, 28, 32–33] INT. LOC_DURYODHANA_PALACE — LATE AFTERNOON · 0:48:42`
 
 **⏱ 1:22 · HOOK@50 · इंटेंसिटी 5–6**
 

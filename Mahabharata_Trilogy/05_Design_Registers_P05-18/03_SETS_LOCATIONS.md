@@ -107,17 +107,17 @@ The fixed plan is §2.2: throne platform in the north, six steps, one lion-foote
 | LOC_KAURAVA_CAMP | level sweet ground; it looks just like Hāstinapura (5.153.34–35; 5.196.12–13); hundreds of forts for the kings (5.196.14); traders, bards, courtesans and people who came to watch, all fed (5.196.18–19) | streets and lamps; people selling garlands. A city that is only a camp |
 | LOC_KURU_PLAIN | the Kauravas in the western half (5.196.11): a CE knot, Parva 6 puts them in the **east** and the film follows it (Part II §8); a circle of five yojanas is left free for the battle (5.196.15) | the empty circle at dawn, with the one thorn tree and the river bend. The last quiet shot before 6.1 |
 
-## 5. NEW sets (7)
+## 5. The seven sets this parva needed first (all in the Location Bible since Film 2A was produced)
 
 | ID | Set | CE facts | [DESIGN] |
 |---|---|---|---|
-| LOC_KRISHNA_INNER_ROOM_NEW | Kṛṣṇa's inner room at Upaplavya (5.58.2–15) | a room where not even Abhimanyu or the twins go (58.4); one big golden seat with many gems and many covers, two men on it (58.6); a golden footstool (58.8) | no window; lamps low on the floor, so that feet are lit first and faces last. Sañjaya, at the door, sees feet before he sees anybody |
-| LOC_VRIKASTHALA_NEW | Vṛkasthala, the village (5.82.13–29; 5.83.15–18) | rice fields, villages full of cattle, people on the road; clear red sunset (82.20); Dāruka lets the horses loose without any harness (82.21–22); brāhmaṇas come and bow; a decorated hall built by Duryodhana's order, which he does not look at (83.16–18) | one well, one great tree, the horses rolling in red dust. Dark, empty, lit-up hall at the edge of the frame |
-| LOC_DURYODHANA_PALACE_NEW | Duryodhana's house (5.89.2–9) | like Indra's house; three courts; a mansion like a mass of clouds, high as a mountain peak (89.2–4); a thousand kings round him; a golden couch | the only house in the city with polished floors: a memory of Maya's hall; he has copied what humiliated him |
-| LOC_SHALVA_GATE_NEW | Śālva's city: hall and gate (5.172; 5.173.1) | he half smiles when he says no (172.4); she goes out of the city alone (173.1) | seen from the inside: a bright gate, one small figure going out |
-| LOC_RAMA_DUEL_NEW | Kurukṣetra on the Sarasvatī (5.177.23–24; 5.179.15) | ascetics on the bank; the Kurus and others standing to watch (183.11); the river goddess comes herself | the same plain as the war, two generations younger: green, river full, one tree a sapling (the thorn tree) |
-| LOC_AMBA_RIVER_NEW | the Yamunā bank of her tapas; the river Ambā in the Vatsa land; the pyre (5.187.18–40; 5.188.16–18) | six months on wind, a year in the water, a year on one leaf…; Gaṅgā rises and curses her: half of her becomes a crooked river, full only in the rains, with bad fords and crocodiles (187.34–40) | seasons go past her while she does not move. The pyre: we see her gather the wood (188.16); at the fire we stay on the seers' faces, then on the river [content card] |
-| LOC_STHUNA_HOUSE_NEW | Sthūṇa's house in the forest that people avoid (5.192.20–23; 5.193.30–33) | plastered with lime and clay, high wall and gate, smoke with the smell of parched rice (192.21); later decked with garlands, flags, canopies (193.31–32) | white walls between black trees; a house where nobody has lived with anybody |
+| LOC_UPAPLAVYA (the inner room) | Kṛṣṇa's inner room at Upaplavya (5.58.2–15) | a room where not even Abhimanyu or the twins go (58.4); one big golden seat with many gems and many covers, two men on it (58.6); a golden footstool (58.8) | no window; lamps low on the floor, so that feet are lit first and faces last. Sañjaya, at the door, sees feet before he sees anybody |
+| LOC_VRIKASTHALA | Vṛkasthala, the village (5.82.13–29; 5.83.15–18) | rice fields, villages full of cattle, people on the road; clear red sunset (82.20); Dāruka lets the horses loose without any harness (82.21–22); brāhmaṇas come and bow; a decorated hall built by Duryodhana's order, which he does not look at (83.16–18) | one well, one great tree, the horses rolling in red dust. Dark, empty, lit-up hall at the edge of the frame |
+| LOC_DURYODHANA_PALACE | Duryodhana's house (5.89.2–9) | like Indra's house; three courts; a mansion like a mass of clouds, high as a mountain peak (89.2–4); a thousand kings round him; a golden couch | the only house in the city with polished floors: a memory of Maya's hall; he has copied what humiliated him |
+| LOC_SHALVA_GATE | Śālva's city: hall and gate (5.172; 5.173.1) | he half smiles when he says no (172.4); she goes out of the city alone (173.1) | seen from the inside: a bright gate, one small figure going out |
+| LOC_RAMA_DUEL | Kurukṣetra on the Sarasvatī (5.177.23–24; 5.179.15) | ascetics on the bank; the Kurus and others standing to watch (183.11); the river goddess comes herself | the same plain as the war, two generations younger: green, river full, one tree a sapling (the thorn tree) |
+| LOC_AMBA_RIVER | the Yamunā bank of her tapas; the river Ambā in the Vatsa land; the pyre (5.187.18–40; 5.188.16–18) | six months on wind, a year in the water, a year on one leaf…; Gaṅgā rises and curses her: half of her becomes a crooked river, full only in the rains, with bad fords and crocodiles (187.34–40) | seasons go past her while she does not move. The pyre: we see her gather the wood (188.16); at the fire we stay on the seers' faces, then on the river [content card] |
+| LOC_STHUNA_HOUSE | Sthūṇa's house in the forest that people avoid (5.192.20–23; 5.193.30–33) | plastered with lime and clay, high wall and gate, smoke with the smell of parched rice (192.21); later decked with garlands, flags, canopies (193.31–32) | white walls between black trees; a house where nobody has lived with anybody |
 
 **Upgrade of old sheets.** LOC_KASHI, LOC_TAPOVANA, LOC_KAMPILYA are used in Bhīṣma's memory exactly as they were in Film 1A (locked shots first; new angles only by rule R2 of `07_RECALL_SCENES.md`).
 
@@ -144,7 +144,7 @@ All cards with their set: `generated/P06_G2_SET_REUSE.md`. Section numbers go on
 |---|---|
 | Sets used by the 197 cards | 7 |
 | …already in the Location Bible | 6 |
-| …new | 1: Bhīṣma's house in the camp (LOC_BHISHMA_TENT_NEW) |
+| …new | 1: Bhīṣma's house in the camp (LOC_BHISHMA_TENT) |
 | Pictures inside speeches (inlay) | 6 |
 
 **One place, ten faces.** 145 of the 197 cards are on the plain. If it looks the same twice, the film is lost. The CE itself changes it: by the hour, by the wind, by the array, and by what lies on the ground.
@@ -198,7 +198,7 @@ What the CE gives, in the order of the film. Everything not marked CE is [DESIGN
 
 **One mark that never moves:** the thorn tree from the last quiet shot of Parva 5. Day 1 a bird sits in it. Day 4 a torn flag hangs in it. Day 8 it is broken in the middle. On the last morning somebody has hung a garland on it.
 
-## 10. The tent: LOC_BHISHMA_TENT_NEW
+## 10. The tent: LOC_BHISHMA_TENT
 
 - CE: Bhīṣma has a "house" (*sadana*) in the camp; the king comes there on the fourth night (6.61.24–26), the sixth (6.76.3–4), again on the eighth afternoon in the field (6.91.1–3), and on the eighth night (6.93.33). In it: a golden *sarvatobhadra* seat with precious covers (6.93.34), and a bed (6.64.17). On the ninth night the five and Kṛṣṇa come (6.103.53–54).
 - [DESIGN]: white cloth walls, one lamp, one low bed, one stool; an empty weapon stand on the left; the flap opens to the west: from his bed he sees the fires of the other camp. The king's golden seat is brought in by the king's servants and taken away again: it is the only gold in the room.

@@ -58,9 +58,9 @@
 | Set | Props |
 |---|---|
 | `LOC_KAURAVA_CAMP`, the king's tent: one lamp | golden armlets on thick arms |
-| `LOC_KASHI`; `LOC_SHALVA_GATE_NEW` | the one chariot |
-| `LOC_RAMA_DUEL_NEW` | the silver car, the white bow, the axe |
-| `LOC_AMBA_RIVER_NEW`; `LOC_STHUNA_HOUSE_NEW` | none; lime-washed walls, smoke of parched rice (5.192.21) |
+| `LOC_KASHI`; `LOC_SHALVA_GATE` | the one chariot |
+| `LOC_RAMA_DUEL` | the silver car, the white bow, the axe |
+| `LOC_AMBA_RIVER`; `LOC_STHUNA_HOUSE` | none; lime-washed walls, smoke of parched rice (5.192.21) |
 
 **Music:** `MUS_P2C08_D` (NEW, "The eldest"): it is `THM_AMBA` of A05, on one plucked string, from C24.4 to C24.7. In C24.6 even that stops, and there is only the river. No music in the tent.
 
@@ -137,7 +137,7 @@ BHĪṢMA (BHS_D) [CE 5.170.3ab]:
 
 ### C24.4 · उसी रथ पर एक चेहरा
 
-`[UD-13-02] [UD-13-03] [UD-13-04] [UD-13-05] [CE 5.170.9–22, 5.171.1–6, 5.172.1–5, 22–23, 5.173.1–2, 7] EXT. LOC_KASHI; INT. LOC_HASTINAPURA_CHAMBERS; EXT. LOC_SHALVA_GATE_NEW — DAY, told by lamplight · 1:29:12`
+`[UD-13-02] [UD-13-03] [UD-13-04] [UD-13-05] [CE 5.170.9–22, 5.171.1–6, 5.172.1–5, 22–23, 5.173.1–2, 7] EXT. LOC_KASHI; INT. LOC_HASTINAPURA_CHAMBERS; EXT. LOC_SHALVA_GATE — DAY, told by lamplight · 1:29:12`
 
 **⏱ 0:48 · इंटेंसिटी 6**
 
@@ -163,7 +163,7 @@ AMBĀ (AMB_A), to herself [CE 5.173.7cd]:
 
 ### C24.5 · गुरु और शिष्य
 
-`[UD-13-07] [UD-13-09] [UD-13-10] [UD-13-11] [UD-13-12] [CE 5.176.5, 5.178.2–17, 5.179.10–14, 5.180.3, 12–14, 16–17, 5.181.1–36, 5.182.1–16, 5.183.8–17] EXT. LOC_RAMA_DUEL_NEW — DAYS, told by lamplight · 1:30:00`
+`[UD-13-07] [UD-13-09] [UD-13-10] [UD-13-11] [UD-13-12] [CE 5.176.5, 5.178.2–17, 5.179.10–14, 5.180.3, 12–14, 16–17, 5.181.1–36, 5.182.1–16, 5.183.8–17] EXT. LOC_RAMA_DUEL — DAYS, told by lamplight · 1:30:00`
 
 **⏱ 0:50 · SET@90 · इंटेंसिटी 8**
 
@@ -187,7 +187,7 @@ ACTION [CE 5.181–182; 5.183.8–17; DESIGN]: भोर, अस्त्र, �
 
 ### C24.6 · नदी किनारे अकेली
 
-`[UD-13-14] [UD-13-15] [CE 5.187.1–14, 18–22, 5.188.3, 12, 18] EXT. LOC_AMBA_RIVER_NEW — DUSK, told by lamplight · 1:30:50`
+`[UD-13-14] [UD-13-15] [CE 5.187.1–14, 18–22, 5.188.3, 12, 18] EXT. LOC_AMBA_RIVER — DUSK, told by lamplight · 1:30:50`
 
 **⏱ 0:42 · QUIET@91 · इंटेंसिटी 8–5**
 
@@ -211,7 +211,7 @@ ACTION [CE 5.188.18; BRIDGE]: उसका चेहरा, शांत। फ�
 
 ### C24.7 · मधु जैसी आँखें
 
-`[UD-13-18] [UD-13-19] [CE 5.189.12–18, 5.190.1, 5.192.19–24, 29, 5.193.2–9, 41–52] INT. LOC_STHUNA_HOUSE_NEW — DUSK, told by lamplight · 1:31:32`
+`[UD-13-18] [UD-13-19] [CE 5.189.12–18, 5.190.1, 5.192.19–24, 29, 5.193.2–9, 41–52] INT. LOC_STHUNA_HOUSE — DUSK, told by lamplight · 1:31:32`
 
 **⏱ 0:26 · इंटेंसिटी 5**
 

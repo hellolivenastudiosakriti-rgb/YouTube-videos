@@ -128,7 +128,7 @@
 | LOC_SHALYA_ROAD | शल्य के मार्ग के मंडप | P2 | roadside pavilions with lavish feasts | night |
 | LOC_VRIKASTHALA | वृकस्थल (पाँच गाँवों में से एक) | P2 | a small village on the road to Hāstinapura, one of the five that Yudhiṣṭhira asked for (5.31.19; 5.82.20–21): low mud houses with thatch, a well, cattle, a few brāhmaṇa houses with clean yards, fields all round; no palace anywhere [the look is DESIGN] | red evening, the sun's rays scattered (5.82.20); one lamp at night |
 | LOC_DURYODHANA_PALACE | दुर्योधन का भवन | P2 | a palace like Indra's house: three courts one behind the other, then a mansion like a heap of cloud, high as a mountain peak, blazing with wealth (5.89.2–4); thousands of kings and Kurus round one high seat; a golden couch with many covers (5.89.6–8) | late afternoon; gold light, steam from full dishes |
-| LOC_TAPOVANA | तपोवन | P1,P2,P3 | a forest of ascetics, fires and huts | day; night; a fire pit |
+| LOC_TAPOVANA | तपोवन | P1,P3 | a forest of ascetics, fires and huts | day; night; a fire pit |
 | LOC_DHARMA_SADANA | धर्म का भवन | P1 | the house of Dharma, where he sits on his seat (1.101.22); always a painted screen of the shadow-puppet inlay | lamp-lit leather screen (added 23 Dec) |
 | LOC_HIRANVATI_CAMP | हिरण्वती तट शिविर | P2,P3 | the Pāṇḍava camp on the Hiraṇvatī: tents, horse lines, smiths, fires | day; night |
 | LOC_KAURAVA_CAMP | कौरव शिविर | P2,P3 | the vast Kaurava camp: richer tents, elephants, banners; later empty and silent | night; dusk with jackals |

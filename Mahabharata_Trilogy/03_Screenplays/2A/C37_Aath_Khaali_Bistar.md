@@ -52,7 +52,7 @@
 |---|---|
 | `LOC_KURU_PLAIN` | Bhīma's mace; the golden lion banner |
 | `LOC_KAURAVA_CAMP` | eight beds, made and not slept in; fires |
-| `LOC_BHISHMA_TENT_NEW` | one lamp; a mat; the bed |
+| `LOC_BHISHMA_TENT` | one lamp; a mat; the bed |
 | `LOC_HASTINAPURA_CHAMBERS` | the king's seat |
 
 **Music:** `MUS_P3C02_B` again: the hand drum of C35, eight beats, slower. `MUS_P3C02_D` (NEW, "One lamp"): the theme of the four nights, one low string.
@@ -124,7 +124,7 @@ SAÑJAYA (SNJ_B) [CE 6.61.20]:
 
 ### C37.4 · किसके सहारे?
 
-`[BH-08-08] [BH-08-09] [CE 6.61.24–25, 28–31, 33, 35, 37–40, 54] INT. LOC_BHISHMA_TENT_NEW — THE SAME NIGHT · 2:24:30`
+`[BH-08-08] [BH-08-09] [CE 6.61.24–25, 28–31, 33, 35, 37–40, 54] INT. LOC_BHISHMA_TENT — THE SAME NIGHT · 2:24:30`
 
 **⏱ 1:20 · HOOK@145 · इंटेंसिटी 4–6**
 
@@ -146,7 +146,7 @@ BHĪṢMA (BHS_N) [CE 6.61.54]:
 
 ### C37.5 · उजली शय्या
 
-`[BH-08-10] [BH-08-11] [CE 6.62.31, 34, 6.63.1–21, 6.64.11–18] INT. LOC_BHISHMA_TENT_NEW; LOC_KAURAVA_CAMP — DEEP NIGHT, AFTER THE FOURTH DAY · 2:25:50`
+`[BH-08-10] [BH-08-11] [CE 6.62.31, 34, 6.63.1–21, 6.64.11–18] INT. LOC_BHISHMA_TENT; LOC_KAURAVA_CAMP — DEEP NIGHT, AFTER THE FOURTH DAY · 2:25:50`
 
 **⏱ 1:10 · इंटेंसिटी 6–5**
 

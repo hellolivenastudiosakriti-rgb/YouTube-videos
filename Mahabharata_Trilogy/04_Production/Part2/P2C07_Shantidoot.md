@@ -290,7 +290,7 @@
 | 10 | 8 | F2V | KRS_B, ARJ_I | he turns to Arjuna: the first choice is the younger's; no word is heard; the question is in the open hand | (5.7.18) | — | MUS_P2C07_B begins |
 | 11 | 7 | ING | X_NARAYANA | through the window: a forest of spears, rank on rank, every man of one height and one build | (5.7.16, 19) | — | — |
 | 12 | 4 | F2V | DUR_D | Duryodhana looks at them as a hungry man looks | (bridge) | — | — |
-| 13 | 8 | F2V | ARJ_I, KRS_B | Arjuna has not once looked out; his hand rises, and goes to the man who will not fight | (5.7.19) | — | the bansuri |
+| 13 | 8 | F2V | ARJ_I, KRS_B | Arjuna has not once looked out; his hand rises, and goes to the man who will not fight | (5.7.19) | — | the one warm note |
 | 14 | 7 | F2V | DUR_D | for one breath he cannot believe it; then his whole face opens: a thousand thousand fighters, and Kṛṣṇa out of the war | (5.7.20) | — | — |
 | 15 | 3 | F2V | KRS_B, ARJ_I | the two friends, very quiet | (bridge) | — | waves |
 
@@ -631,7 +631,7 @@
 | 04 | 6 | F2V | KRS_B, SNJ_A | straight at the envoy | (5.29.35) | L02 | — |
 | 05 | 3 | F2V | SNJ_A | the envoy's eyes go down | (bridge) | — | — |
 | 06 | 5 | F2V | KRS_B, YUD_G | to Yudhiṣṭhira, past the envoy | (5.29.40) | L03 | — |
-| 07 | 6×3 | F2V | KRS_B, YUD_G, SNJ_A | with one finger he draws two trees in the dust between them; trunk, branch, fruit, root; the second tree he draws round the feet of the five | (5.29.45–46) | L04 | the flute |
+| 07 | 6×3 | F2V | KRS_B, YUD_G, SNJ_A | with one finger he draws two trees in the dust between them; trunk, branch, fruit, root; the second tree he draws round the feet of the five | (5.29.45–46) | L04 | the music |
 | 08 | 7 | F2V | KRS_B, SNJ_A | wood and tiger; the wind takes the drawing away; the choice goes home with the envoy | (5.29.47–51) | — | wind |
 
 **DIALOGUE**
@@ -644,7 +644,7 @@
 
 ## P2C07S26 · EXT. THE ROAD THROUGH THE CAMP — AFTERNOON: A GREETING TO A CITY · ⏱ 0:53
 - **LOC:** LOC_UPAPLAVYA (afternoon; the road through the camp), LOC_HASTINAPURA_CITY (its people stand along the same road, in the same light)
-- **CAST:** YUD_G, SNJ_A, BHM_G, BHS_C, DRO_C, KRP_B, ASW_B, VID_B, X_BRAHMIN, X_CITIZEN, X_MAID, X_SERVANT, X_KURU_RANI
+- **CAST:** YUD_G, SNJ_A, BHM_G, BHS_C, DRO_C, KRP_A, ASW_A, VID_B, X_BRAHMIN, X_CITIZEN, X_MAID, X_SERVANT, X_KURU_RANI
 - **CE:** 5.30.1–40 (he walks Sañjaya to his car and greets a city: teachers 5.30.1–13; Duryodhana, Duḥśāsana, Śakuni, Karṇa 5.30.14–28; Vidura is father and mother 5.30.29; old women, wives, daughters, courtesans, slaves, hunchbacks, cripples, dwarfs 5.30.30–38; the blind, the old, the many who live by their hands 5.30.39–40). NOT CE: traders and farmers (*0150–*0153); Gāndhārī and Kuntī by name (*0157). Screenplay: `C06.6` “एक नगर को प्रणाम”
 - **HOOK:** Ek hi lamba shot: shivir ki sadak par poora Hāstinapura khada mil jaata hai.
 - **MUSIC:** MUS_P2C07_D
@@ -653,7 +653,7 @@
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
 | 01 | 5 | F2V | YUD_G, SNJ_A | ONE UNBROKEN SHOT begins: he walks the envoy to his car as slowly as if the road might end | (5.30.1–8) | — | MUS_P2C07_D |
-| 02 | 9 | F2V | YUD_G, KRP_B, ASW_B | those whom he names are standing at the roadside: brāhmaṇas, Droṇa, Aśvatthāman like a gandharva's son; he bends to Kṛpa's feet | (5.30.9–13) | L01 | city birds |
+| 02 | 9 | F2V | YUD_G, KRP_A, ASW_A | those whom he names are standing at the roadside: brāhmaṇas, Droṇa, Aśvatthāman like a gandharva's son; he bends to Kṛpa's feet | (5.30.9–13) | L01 | city birds |
 | 03 | 5 | F2V | YUD_G, BHM_G | on, past the blind king, Duryodhana, Duḥśāsana, Śakuni, Karṇa: ask how they are, too; Bhīma's face heavier at each name | (5.30.14–28) | — | — |
 | 04 | 10 | F2V | YUD_G, VID_B | he stops in front of Vidura, who is not there, and touches his feet | (5.30.29) | L02 | — |
 | 05 | 4 | ING | X_KURU_RANI, X_MAID, X_SERVANT | old women, brides, girls, dancers, a hunchbacked maid, a lame groom: all greeted alike | (5.30.30–38) | — | anklets |
@@ -785,7 +785,7 @@
 
 ## P2C07S31 · INT. THE WHITE HALL — MORNING: WHITE AS LIME · ⏱ 0:34
 - **LOC:** LOC_HASTINAPURA_COURT (morning; new-limed, white as the moon, a golden court sprinkled with scented water; seats of gold, wood, stone and ivory)
-- **CAST:** DHR_C, BHS_C, DRO_C, VID_B, DUR_D, KRN_D, DUH_B, SHK_B, SNJ_A, KRP_B, ASW_B, X_KING, X_SERVANT
+- **CAST:** DHR_C, BHS_C, DRO_C, VID_B, DUR_D, KRN_D, DUH_B, SHK_B, SNJ_A, KRP_A, ASW_A, X_KING, X_SERVANT
 - **CE:** 5.46.1–15 (the night went by in talk 5.46.1; the hall, white with lime, gold courtyard, sandal water, seats 5.46.3–5; the entry of the elders, of Duryodhana's men, of the kings like lions into a mountain cave 5.46.6–12; the car has come back 5.46.13; Sañjaya, earrings swinging, jumps down 5.46.14; "know that I have been to the Pāṇḍavas; they greet all by age" 5.46.15). NOT CE: nothing added beyond the [BRIDGE] and [DESIGN] notes of the screenplay. Screenplay: `C08.1` “चूने-सी सफ़ेद सभा”
 - **HOOK:** Raat bhar ka andhera, aur ek hi cut mein chaand si safed sabha.
 - **MUSIC:** MUS_P2C07_E, as one low string
@@ -871,7 +871,7 @@
 
 ## P2C07S35 · INT. THE WHITE HALL — DAY: ONE BEING, MADE TWO · ⏱ 0:52
 - **LOC:** LOC_HASTINAPURA_COURT (day)
-- **CAST:** BHS_C, DUR_D, KRN_D, DRO_C, DHR_C, SNJ_A, KRP_B, ASW_B, VID_B, X_KING
+- **CAST:** BHS_C, DUR_D, KRN_D, DRO_C, DHR_C, SNJ_A, KRP_A, ASW_A, VID_B, X_KING
 - **CE:** 5.48.1–47 (two ṛṣis pass through Brahmā's hall 5.48.1–19; Kṛṣṇa is Nārāyaṇa, Phalguna is Nara: one being made two 5.48.20; when you see the two Kṛṣṇas on one car 5.48.24; you follow the counsel of three 5.48.27–28; Karṇa: I stand in the kṣatriya's law 5.48.29; Bhīṣma answers the king; Droṇa agrees 5.48.30–45; the king does not heed them; "at that moment all the Kurus gave up hope of life" 5.48.46–47). NOT CE: the caste-word of 5.48.28 is not spoken. Screenplay: `C08.3` “एक सत्त्व, दो किया हुआ”
 - **HOOK:** Jis raja ne nahi suna, uski poori sabha ne usi pal jeene ki aasha chhod di.
 - **MUSIC:** none
@@ -960,13 +960,13 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 6 | F2V | DUR_D, DHR_C | he gets up; not to the kings: to his father; he sits down on the step at his feet | (bridge) | — | the flute |
+| 01 | 6 | F2V | DUR_D, DHR_C | he gets up; not to the kings: to his father; he sits down on the step at his feet | (bridge) | — | the music |
 | 02 | 7 | F2V | DUR_D, DHR_C | looking up into eyes that cannot find him | (5.54.1) | L01 | — |
 | 03 | 7 | F2V | BHS_C, DRO_C | he tells who once took the fear from him; on Bhīṣma and Droṇa: their own words, come back | (5.54.2–22) | — | — |
 | 04 | 7 | F2V | DUR_D, DHR_C | bright | (5.54.29) | L02 | — |
 | 05 | 6 | F2V | SNJ_A, DUR_D | Sañjaya stood beside that car, and saw no fear there; Duryodhana's palm lies on the grip of his mace, as on a dog's head | (5.54.31–35) | — | — |
 | 06 | 8 | F2V | DUR_D | close, eyes shining | (5.54.36) | L03 | — |
-| 07 | 5 | F2V | DHR_C, DUR_D | the father's hand looks for his son's face, and finds a crown | (5.54.62–65) | — | fingers on gold; the flute stops |
+| 07 | 5 | F2V | DHR_C, DUR_D | the father's hand looks for his son's face, and finds a crown | (5.54.62–65) | — | fingers on gold; the music stops |
 
 **DIALOGUE**
 - L01 · DUR_D · VOX_10 · [tender; he means it] मत डरिए, महाराज; हमारे लिए शोक मत कीजिए। प्रभु, हम युद्ध में शत्रुओं को जीतने में समर्थ हैं। {CE 5.54.1}
@@ -1037,7 +1037,7 @@
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
 | 01 | 4 | F2V | SNJ_A, DHR_C | the king asks; the messenger does not answer at once; he looks at his feet | (5.58.1–2) | — | — |
-| 02 | 6×2 | F2V | SNJ_A | close, head bowed; as he speaks his bare feet begin to walk, on another floor | (5.58.3–4) | L01 | the flute |
+| 02 | 6×2 | F2V | SNJ_A | close, head bowed; as he speaks his bare feet begin to walk, on another floor | (5.58.3–4) | L01 | the music |
 
 **DIALOGUE**
 - L01 · SNJ_A · VOX_20 · [half ashamed, half still there] अपने पैरों की उँगलियाँ देखता हुआ, हाथ जोड़े, मैं अंतःपुर में गया। … जहाँ दोनों कृष्ण हों, और कृष्णा, और भामिनी सत्यभामा, वहाँ न अभिमन्यु जाते हैं, न जुड़वाँ भाई। {CE 5.58.3–4}
@@ -1054,12 +1054,12 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | F2V | KRS_B, ARJ_I | a golden seat wide as a bed; two dark men at perfect ease, garlands, sandal, a cup set down | (5.58.5–6) | — | the flute |
+| 01 | 8 | F2V | KRS_B, ARJ_I | a golden seat wide as a bed; two dark men at perfect ease, garlands, sandal, a cup set down | (5.58.5–6) | — | the music |
 | 02 | 5 | F2V | DRP_F, STB_B, ARJ_I | the line of rest: Kṛṣṇa's feet in Arjuna's lap, Arjuna's feet in the laps of two women, who go on talking softly | (5.58.7) | — | bangles |
 | 03 | 5 | F2V | ARJ_I, SNJ_A | with one foot Arjuna pushes a golden stool toward the guest; the guest touches it with his hand, and sits down on the floor | (5.58.8) | — | gold on stone |
 | 04 | 8 | F2V | KRS_B, ARJ_I | from the floor, looking up: two trunks of śāla | (5.58.10) | L01 | — |
 | 05 | 4 | INS | ARJ_I | a hand hard from the bowstring presses a foot, lightly: speak | (5.58.14) | — | — |
-| 06 | 7 | F2V | KRS_B | he sits up; what he begins to say is sweet to hear; the lamplight on his face does not change, and his eyes do | (5.58.15–17) | — | the flute stops |
+| 06 | 7 | F2V | KRS_B | he sits up; what he begins to say is sweet to hear; the lamplight on his face does not change, and his eyes do | (5.58.15–17) | — | the music stops |
 | 07 | 8 | F2V | KRS_B, SNJ_A | close, level | (5.58.21) | L02 | room tone |
 | 08 | 7×1 | F2V | KRS_B, ARJ_I | the two faces in one frame | (5.58.22) | L03 | — |
 
@@ -1461,7 +1461,7 @@
 
 ## P2C07S58 · EXT. THE KING'S ROAD, HĀSTINAPURA — MORNING: EMPTY HOUSES · ⏱ 0:30
 - **LOC:** LOC_HASTINAPURA_CITY (morning; the king's road; then a white house with three courts)
-- **CAST:** KRS_B, BHS_C, DRO_C, KRP_B, DHR_C, DUR_D, VID_B, X_CITIZEN, X_KURU_RANI, CR_HORSE_SAINYA_SUGRIVA
+- **CAST:** KRS_B, BHS_C, DRO_C, KRP_A, DHR_C, DUR_D, VID_B, X_CITIZEN, X_KURU_RANI, CR_HORSE_SAINYA_SUGRIVA
 - **CE:** 5.87.1–26 (all go out to meet him, except Duryodhana 5.87.1–6; no one stays at home, neither woman nor old man nor child 5.87.7; the houses seem to sway with the weight of women 5.87.8–9; horses that were the wind can only creep 5.87.10; the white house, three courts; the king stands up, and all with him 5.87.11–17; he laughs and jokes as a kinsman 5.87.18–20; then he goes to Vidura's house 5.87.21–26). NOT CE: nothing added beyond the [BRIDGE] and [DESIGN] notes of the screenplay. Screenplay: `C13.3` “खाली घर”
 - **HOOK:** Poora nagar sadak par. Sirf ek aadmi nahi aaya.
 - **MUSIC:** MUS_P2C07_H, the same theme, larger
@@ -1469,7 +1469,7 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 4 | ING | BHS_C, DRO_C, KRP_B | the elders and the sons of the king come out to meet him; one is missing | (5.87.1–6) | — | drums |
+| 01 | 4 | ING | BHS_C, DRO_C, KRP_A | the elders and the sons of the king come out to meet him; one is missing | (5.87.1–6) | — | drums |
 | 02 | 5 | ING | — | a lane: doors open, a cradle still swinging, a pot on the fire, and nobody | (5.87.7) | — | the pot |
 | 03 | 6 | ING | X_KURU_RANI, X_CITIZEN | the king's road: the whole city; tall houses seem to sway with the women on their balconies | (5.87.8–9) | — | a sea of voices |
 | 04 | 3 | INS | CR_HORSE_SAINYA_SUGRIVA | the horses that drank the sky go one step at a time | (5.87.10) | — | hooves, slow |
@@ -1545,7 +1545,7 @@
 
 ## P2C07S61 · EXT. THE COURTYARD OF VIDURA'S HOUSE — NIGHT: A SINGER AMONG THE DEAF · ⏱ 0:56
 - **LOC:** LOC_VIDURA_HOUSE (night, one lamp; leaf plates; two mats)
-- **CAST:** KRS_B, VID_B, SYK_A, BHS_C, DRO_C, KRP_B, KUN_D, X_BRAHMIN
+- **CAST:** KRS_B, VID_B, SYK_A, BHS_C, DRO_C, KRP_A, KUN_D, X_BRAHMIN
 - **CE:** 5.89.34–5.91.22 (Bhīṣma, Droṇa, Kṛpa and Bāhlika come to offer houses; he thanks them 5.89.34–38; clean food; brāhmaṇas first, then his men, then he 5.89.39–41; "it was not wise to come" 5.90.1–11; where good and bad advice are the same, a wise man does not speak, like a singer among the deaf 5.90.12; "I do not like your going there" 5.90.15; he who tries with all his strength to hold back a friend is free of blame 5.91.11; "let not fools say: Kṛṣṇa could, and did not hold them back" 5.91.16; he lies down 5.91.22). NOT CE: greens, a banana peel, Vidura's wife; Vidura's speech with the food (*0411). Screenplay: `C14.3` “बहरों के बीच गायक”
 - **HOOK:** "जैसे बहरों के बीच गायक।" Phir bhi kal jaana hai.
 - **MUSIC:** none
@@ -1553,7 +1553,7 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 5 | F2V | BHS_C, DRO_C, KRP_B | at a low door three old men, each with a palace to offer; joined hands send them home | (5.89.34–38) | — | — |
+| 01 | 5 | F2V | BHS_C, DRO_C, KRP_A | at a low door three old men, each with a palace to offer; joined hands send them home | (5.89.34–38) | — | — |
 | 02 | 7 | ING | KRS_B, X_BRAHMIN, VID_B | clean food on leaves; first the brāhmaṇas, then his companions, then he; and here he eats like a hungry man | (5.89.39–41) | — | laughter, water poured |
 | 03 | 5 | F2V | VID_B, KRS_B | one lamp; two mats; Vidura has something on his heart | (5.90.1–11) | — | crickets |
 | 04 | 6×2 | F2V | VID_B, KRS_B | leaning close | (5.90.12, 15) | L01 | — |
@@ -1959,7 +1959,7 @@
 
 ## P2C07S76 · EXT. THE STEPS OF THE HALL — FORENOON: HOW MUCH POWER I HAVE · ⏱ 0:34
 - **LOC:** LOC_HASTINAPURA_COURT (the steps before the hall; a white chariot with tiger skins and small bells)
-- **CAST:** KRS_K, SYK_A, KTV_A, DRK_A, DHR_C, BHS_C, DRO_C, KRP_B, VID_B, BAH_A, ASW_B, VIK_A, YUY_B, CR_HORSE_SAINYA_SUGRIVA, X_KING
+- **CAST:** KRS_K, SYK_A, KTV_A, DRK_A, DHR_C, BHS_C, DRO_C, KRP_A, VID_B, BAH_A, ASW_A, VIK_A, YUY_C, CR_HORSE_SAINYA_SUGRIVA, X_KING
 - **CE:** 5.129.17–34 (hand in hand with Sātyaki and Kṛtavarman he goes out without a thought for all that circle of kings 5.129.17–20; Dāruka, the white car with small bells 5.129.21–23; "you see how much power I have over my sons" 5.129.25; do not suspect me of evil 5.129.26–28; "you have all seen what happened in the assembly of the Kurus; I take leave" 5.129.30–31; the elders follow him, and Vikarṇa and Yuyutsu 5.129.32–33; he goes to see his father's sister 5.129.34). NOT CE: nothing added beyond the [BRIDGE] and [DESIGN] notes of the screenplay. Screenplay: `C17.7` “मेरा कितना बल है”
 - **HOOK:** Raja ki mutthi mein ab bhi woh phool hai.
 - **MUSIC:** none; the small bells of the chariot

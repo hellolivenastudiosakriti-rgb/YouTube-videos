@@ -10,7 +10,7 @@ Every one of the 197 cards has at least one set or told tale (checked). `_NEW` =
 | `LOC_HASTINAPURA_CHAMBERS` | Dhṛtarāṣṭra's rooms | 24 | BH-01-03, BH-01-04, BH-01-05, BH-01-06, BH-01-07, BH-02-01, BH-02-02, BH-02-03, BH-02-04, BH-02-05, BH-02-06, BH-02-07, BH-02-08, BH-02-09, BH-03-01, BH-03-02, BH-03-03, BH-03-04, BH-04-01, BH-08-02, BH-08-07, BH-09-06, BH-10-04, BH-13-01 |
 | `LOC_KURU_ARROWBED` | The place of the arrow bed | 16 | BH-12-20, BH-12-21, BH-12-22, BH-13-01, BH-13-02, BH-13-03, BH-13-04, BH-13-05, BH-13-06, BH-13-07, BH-13-08, BH-13-09, BH-13-10, BH-13-11, BH-13-12, BH-13-13 |
 | `LOC_HIRANVATI_CAMP` | The Pāṇḍava camp at night | 10 | BH-06-01, BH-06-02, BH-07-09, BH-09-11, BH-09-21, BH-11-12, BH-11-13, BH-11-14, BH-11-17, BH-11-18 |
-| `LOC_BHISHMA_TENT_NEW` | Bhīṣma's tent: four visits of Duryodhana, one of the five and Kṛṣṇa | 10 | BH-08-08, BH-08-10, BH-08-11, BH-09-12, BH-09-13, BH-10-18, BH-10-19, BH-10-20, BH-11-15, BH-11-16 |
+| `LOC_BHISHMA_TENT` | Bhīṣma's tent: four visits of Duryodhana, one of the five and Kṛṣṇa | 10 | BH-08-08, BH-08-10, BH-08-11, BH-09-12, BH-09-13, BH-10-18, BH-10-19, BH-10-20, BH-11-15, BH-11-16 |
 | `LOC_KAURAVA_CAMP` | The Kaurava camp at night; the streets with lamps | 7 | BH-03-05, BH-07-09, BH-08-06, BH-09-21, BH-10-16, BH-10-17, BH-11-01 |
 | `LOC_NAGA_PALACE` | The Nāga world where Irāvat grew up (told) | 1 | BH-10-05 |
 | `INL_GITA_IMAGES` | Pictures inside the Gītā: worn clothes, the tortoise, the lamp, the torn cloud, the lotus leaf, pearls on a thread, the leaf and the water, the tree upside down | 14 | BH-04-07, BH-04-10, BH-04-13, BH-04-14, BH-04-15, BH-04-16, BH-04-17, BH-04-18, BH-04-19, BH-04-24, BH-04-25, BH-04-26, BH-04-27, BH-04-28 |

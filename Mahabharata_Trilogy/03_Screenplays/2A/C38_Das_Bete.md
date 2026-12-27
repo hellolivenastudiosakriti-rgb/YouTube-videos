@@ -50,7 +50,7 @@
 | Set | Props |
 |---|---|
 | `LOC_KURU_PLAIN` | ten banners; Bhīma's empty car; the elephant banner of jewels (6.75.13–15) |
-| `LOC_BHISHMA_TENT_NEW` | the same lamp; a leaf with the herb; a bronze bowl |
+| `LOC_BHISHMA_TENT` | the same lamp; a leaf with the herb; a bronze bowl |
 
 **Music:** `MUS_P3C02_E` (NEW, "Joy to our father"): ten small bells, light, for the ten boys; they stop one after the other. No drum under Viśoka's word. In the tent, only the points falling in the bowl.
 
@@ -151,7 +151,7 @@ ACTION [CE 6.75.59]: युधिष्ठिर (YUD_H) धृष्टद्�
 
 ### C38.5 · जड़ी
 
-`[BH-09-12] [BH-09-13] [CE 6.76.1–7, 11–19, 6.77.1–10] INT. LOC_BHISHMA_TENT_NEW — NIGHT, AFTER THE SIXTH DAY · 2:30:50`
+`[BH-09-12] [BH-09-13] [CE 6.76.1–7, 11–19, 6.77.1–10] INT. LOC_BHISHMA_TENT — NIGHT, AFTER THE SIXTH DAY · 2:30:50`
 
 **⏱ 1:10 · QUIET@151 · इंटेंसिटी 6–4**
 

@@ -34,12 +34,12 @@
 
 ## Purane drafts is naksha mein kahan jaate hain
 
-`P2C07`, `P2C08`, `P3C01`–`P3C03` → 2A · `P3C04`, `P3C05` → 2B · `P3C06`–`P3C08` → 3A · `P3C09`, `P3C10` → 3B. Yeh purane design hain; Part 1 ki tarah CE se dobara likhe jaayenge. Film ke naam 26 Dec ko saari files mein badal diye gaye hain.
+`P2C07`, `P2C08`, `P3C01`–`P3C03` → 2A · `P3C04`, `P3C05` → 2B · `P3C06`–`P3C08` → 3A · `P3C09`, `P3C10` → 3B. **2A ke paanchon chapters 27 Dec ko CE se dobara likhe gaye.** Baaki (`P3C04`–`P3C10`) purane design hain; Part 1 ki tarah CE se dobara likhe jaayenge. Film ke naam 26 Dec ko saari files mein badal diye gaye hain.
 
 **Naam ki chaabi (purani files ke liye):**
 - **Part 2 = Film 2A + 2B. Part 3 = Film 3A + 3B.** "Part 4" ab nahi hai; woh Film 3B hai.
 - Purana "Film 2" = 2A. Purana "Film 3" parva se tay hota hai: 5–6 → 2A, 7 → 2B, 8–10 → 3A, 11–18 → 3B.
-- **Dhyan:** `04_Production/Part2/` folder purane batware ka hai: `P2C01`–`P2C06` = Film **1B**; `P2C07`, `P2C08` = Film 2A ke purane drafts. "Part 2" jahan `P2C` ke saath likha hai, wahan matlab yahi folder hai.
+- **Dhyan:** `04_Production/Part2/` folder purane batware ka hai: `P2C01`–`P2C06` = Film **1B**; `P2C07`, `P2C08` = Film 2A ka pehla hissa (interval tak), `P3C01`–`P3C03` = uska doosra hissa. "Part 2" jahan `P2C` ke saath likha hai, wahan matlab yahi folder hai.
 
 ## Kaam ka kram (har parva)
 

@@ -44,11 +44,11 @@
 | Kṛṣṇa | look KRS_K (voice VOX_13) | 5.126.33–49; 5.128.23–29; 5.129 |
 | Dhṛtarāṣṭra; Vidura; Sañjaya | looks DHR_C; VID_B; SNJ_A | 5.127.1–8; 5.128.17–22, 30–52; 5.129.13, 24–28 |
 | Gāndhārī | look GAN_B: the blindfold, always | 5.127.9–53 |
-| Bhīṣma; Droṇa; Kṛpa; Bāhlika | looks BHS_C; DRO_C; KRP_B; BAH_A | 5.129.13, 29, 33 |
+| Bhīṣma; Droṇa; Kṛpa; Bāhlika | looks BHS_C; DRO_C; KRP_A; BAH_A | 5.129.13, 29, 33 |
 | Duryodhana; Karṇa; Śakuni; Duḥśāsana | looks DUR_D; KRN_D; SHK_B; DUH_B | 5.127.17; 5.128.1–8 |
 | Sātyaki; Kṛtavarman; Dāruka | looks SYK_A; KTV_A; DRK_A | 5.128.9–16; 5.129.17–23 |
 | The seers; the kings | X_RISHI; X_KING | 5.128.32; 5.129.12–18 |
-| On the steps: Aśvatthāman, Vikarṇa, Yuyutsu | looks ASW_B; VIK_A; YUY_B, in court cloth, without armour | 5.129.33 |
+| On the steps: Aśvatthāman, Vikarṇa, Yuyutsu | looks ASW_A; VIK_A; YUY_C, in court cloth, without armour | 5.129.33 |
 | In the form: Balarāma, Arjuna and his brothers | looks BAL_B; ARJ_I; YUD_G; BHM_G; NAK_G; SAH_G, all of light | 5.129.7–8 |
 | The Vṛṣṇi guard | X_SOLDIER_VRISHNI, in mail | 5.128.10–11 |
 
