@@ -1340,6 +1340,7 @@ BH-07-08 · Title · TAG · CE ref
 - Bhīṣma goes before the whole Kuru army (104.11). Day by day he has made arrays of asuras, piśācas, rākṣasas (104.16).
 - His bow is always a circle, like Indra's bow (104.35). Your sons wonder and honour the grandfather (104.36). Pṛthā's sons, out of heart, look at your father as he fights and do not hold him back (104.37). He burns Śikhaṇḍin's line of cars like a fire a wood (104.38).
 - Film: ten armies' width of white conches; then one figure in front of everyone. The place at the point is an honour. Shoot it as one.
+- Film: C44.1.
 
 **BH-12-02 · "You will not get away from me alive"** · `MAIN` · CE 6.104.39–48
 - Śikhaṇḍin's three arrows strike him in the chest (104.39). Hit hard, Bhīṣma looks at Śikhaṇḍin and, against his will, angry, laughing, says (104.40):
@@ -1350,11 +1351,14 @@ BH-07-08 · Title · TAG · CE ref
 - ⚠ "Your battle with Jāmadagnya" is all the CE lets this person say of Ambā on the field. No line may add "I am she".
 - ⚠ Care: 104.41 is spoken once, and answered at once in the same words (*kāmam abhyasa vā mā vā*, 104.41 = 104.47). The answer has the last word and the held shot. No one laughs with Bhīṣma.
 - Film: "Look well at this world": he does: one slow look of Bhīṣma's, sun, dust, elephants, faces.
+- Film: C44.1.
 
 **BH-12-03 · "Finish the grandfather"** · `MAIN` · CE 6.104.49–58
 - Savyasācin hears that word and thinks: this is the time (104.49).
 - Lines (CE): Arjuna: "I will follow you, driving the others off with arrows. Go at Bhīṣma in anger, him of terrible valour" (104.50). "For he, great in strength, cannot do you harm in battle. So today, long-armed hero, go at Bhīṣma" (104.51). "If you come away without killing Bhīṣma in battle, you will be laughed at by this world, together with me" (104.52, sense). "So that we may not be laughed at, hero, in the great fight, make your effort in the battle: finish the grandfather" (104.53). "I will guard you in the war, holding back all the car-fighters: finish the grandfather" (104.54, sense). "Droṇa and Droṇa's son, Kṛpa, Suyodhana" (104.55) "I will hold back, as the shore the sea" (104.57). "All the Kurus together I will hold back in the battle: finish the grandfather" (104.58, sense).
 - Film: the refrain *sādhayasva pitāmaham* three times. Each time his eyes go somewhere else. Last night it was "how am I to kill him?".
+- "As the shore the sea" (104.57) is turned round at 106.27, where Duḥśāsana is the shore and Arjuna the sea.
+- Film: C44.2.
 
 **BH-12-04 · "Did his bow split?"; the debt of the rice-ball** · `MAIN` · CE 6.105
 - Lines (CE): Dhṛtarāṣṭra: "I cannot bear it, that Śikhaṇḍin rose against Bhīṣma in battle. Did his car not break? Did his bow not split as he shot?" (105.4, sense).
@@ -1367,21 +1371,27 @@ BH-07-08 · Title · TAG · CE ref
 - ⚠ CE plant: *uttaraṃ mārgam āsthāya*, "the northern road", nine adhyāyas before 114.88–100.
 - ⚠ 105.23 *muhūrtam*: "an hour", "a while". The film can give him the longest silence of the day.
 - Film: he says it like a man paying a bill. He has told Yudhiṣṭhira the way at night; now he tells Duryodhana the other half. He has cheated nobody.
+- Film: C44.2.
 
 **BH-12-05 · "Have no fear of Bhīṣma today"** · `MENTION` · CE 6.106.1–23
 - Lines (CE): Arjuna: "Go at the grandfather" (106.1, sense), to Śikhaṇḍin. "You need have no fear of Bhīṣma today in any way. I will bring him down from the best of cars with sharp arrows" (106.2, sense).
 - All go at Bhīṣma; each is met by one: wishing Bhīṣma's life, wishing his death (106.4–18, sense).
 - Lines (CE): Dhṛṣṭadyumna: "Run in anger at Bhīṣma alone, great in strength" (106.19). "There Arjuna goes at Bhīṣma in battle, the joy of the Kurus. Run at him, do not be afraid: Bhīṣma will not reach you" (106.20, sense).
 - Film: for two shots the whole plain is only pairs.
+- Film: C44.3 (image).
 
 **BH-12-06 · Duḥśāsana's best hour** · `MAIN` (short) · CE 6.106.24–45
 - Duḥśāsana throws off fear and, wanting Bhīṣma's life, runs at Dhanaṃjaya (106.24). "There we saw a wonder": Pārtha reached Duḥśāsana's car and did not get past it (106.26). As the shore holds the shaken sea, your son held the angry Pāṇḍava (106.27).
 - Five arrows in Arjuna's brow (106.32); he shines like Meru with its peaks (106.33), like a *kiṃśuka* in flower (106.34). Arjuna's arrows sink into him like swans into a lake (106.42). He leaves Pārtha and takes refuge on Bhīṣma's car: **sinking in the bottomless water, Bhīṣma was then his island** (106.43). He gets his senses back and holds Arjuna again (106.44–45).
 - Film: the CE gives this man, of all men, one hour of courage, out of love for his grandfather. Play it straight. It makes the smile of 114.54 possible.
+- Narration (CE), exact: "Quickly he took refuge on Bhīṣma's car; for him, sinking in the bottomless water, Bhīṣma was then the island" (106.43).
+- *dvīpa*: Kṛṣṇa's word to Yudhiṣṭhira the night before (103.34).
+- Film: C44.3.
 
 **BH-12-07 · Two old men; "not one step"** · `MENTION` · CE 6.107
 - Pairs, each for Bhīṣma's death or his life. Old Virāṭa and old Drupada against Aśvatthāman: "There we saw a wonder, the great deed of the two old men", that they held off the terrible arrows of Droṇa's son (107.26, sense).
 - Droṇa's car sounds like the rain-god; Yudhiṣṭhira's great army, held by Droṇa, does not move one step from its place (107.47–49).
+- Film: C44.3 (one image).
 
 **BH-12-08 · Droṇa reads the signs; the father who sends his son** · `MAIN` · CE 6.108
 - Droṇa, knower of signs, looks at the signs on every side and speaks to his son (108.3).
@@ -1389,6 +1399,7 @@ BH-07-08 · Title · TAG · CE ref
 - ⚠ His words on Śikhaṇḍin (108.17–19) stay off the screen: they add nothing, and hurt.
 - ⚠ Bhīṣma's body is not dead and the signs are not for him alone: Droṇa counts three causes and is himself the third (108.21).
 - Film: **PLANT for 7.164–165.** The father who says 108.40 will lay down his weapons at one false word about this son. Hold on Aśvatthāman's face, seeing his father's fear for the first time.
+- Film: C44.3.
 
 **BH-12-09 · Bhīma against ten; two lions; the stake** · `MAIN` (short) · CE 6.109, 6.110
 - Bhagadatta, Kṛpa, Śalya, Kṛtavarman, Vinda, Anuvinda, Jayadratha, Citrasena, Vikarṇa, Durmarṣaṇa, ten, against Bhīma (109.1–5, sense). Jayadratha, no car, no horses, climbs on Citrasena's (109.16). Pressed on all sides by the great car-fighters he thinks them no more than straw and moves without pain (109.32).
@@ -1397,6 +1408,8 @@ BH-07-08 · Title · TAG · CE ref
 - **For your men Bhīṣma was the stake in the battle: there the dice game had come, for victory or the other** (110.43).
 - Lines (CE): Dhṛṣṭadyumna: "Run at Gāṅgeya! Do not be afraid, best of men!" (110.44).
 - Film: 110.43 is Sañjaya's narration over a wide shot from above. The two armies stand like two sides of a board, one white car between. No die is shown; the shape is enough.
+- Narration (CE), exact: "For your men Bhīṣma was the stake in the battle, lord of the people: there the dice game had come, for victory or the other" (110.43).
+- Film: C44.3.
 
 **BH-12-10 · "I am very weary of this body": the second asking** · `MAIN` · CE 6.111.1–26
 - They whose names and houses are not even known, brave, none turning back, are killed there by Bhīṣma (111.9).
@@ -1405,12 +1418,14 @@ BH-07-08 · Title · TAG · CE ref
 - The Pāṇḍava, who sees the truth, knows his mind and goes against Bhīṣma (111.16).
 - Lines (CE): Dhṛṣṭadyumna and Yudhiṣṭhira: "Run, fight, win against Bhīṣma in the battle" (111.18, sense). "No fear of Bhīṣma need be felt in the war, Sṛñjayas. We will surely beat Bhīṣma, with Śikhaṇḍin before us" (111.20, sense).
 - Film: car beside car, no shouting, in the middle of the noise: sound drops to two men. "My time has gone in killing": the one line of Bhīṣma's that everyone in the hall should take home.
+- Film: C44.4.
 
 **BH-12-11 · Two hawks for the meat; swords and shields** · `MENTION` · CE 6.111.27–43, 6.112.1–75
 - Pairs: Abhimanyu of the *karṇikāra* banner, Bṛhadbala of the lion banner (111.31). They fight for Bhīṣma's sake like two hawks for meat (111.42).
 - Dhṛṣṭaketu and Paurava, bulls'-hide shields with a hundred moons, swords spotted with a hundred stars, walk in circles, strike each other at the same moment, and fall; Jayatsena takes one off the field, Sahadeva the other (112.18–26).
 - Droṇa and Dhṛṣṭadyumna (112.43–52). Bhagadatta's elephant, like silver (112.57).
 - Lines (CE): Arjuna: "Go, go! At Bhīṣma! Kill him!" (112.58, sense).
+- Film: C44.4 (passing).
 
 **BH-12-12 · The look he did not understand** · `MAIN` · CE 6.112.76–88
 - No great car-fighter goes up against him in battle, except Pāṇḍu's hero son of the white horses, Kṛṣṇa his driver, and Śikhaṇḍin of Pāñcāla, of measureless fire (112.77).
@@ -1418,10 +1433,14 @@ BH-07-08 · Title · TAG · CE ref
 - Lines (CE): Arjuna: "Hurry, be quick, and kill this grandfather" (112.81). "What need have you to speak, hero? Kill Bhīṣma, the great car-fighter. For I see no other in Yudhiṣṭhira's army" (112.82) "who is able to fight Bhīṣma, the grandfather, in battle, except you, tiger among men: this is the truth I tell you" (112.83).
 - ⚠ 112.80 *sa ca taṃ nāvabuddhavān*: "and he did not understand it". The CE leaves it there. So does the film.
 - Film: one long close-up of each, no cut-away. Śikhaṇḍin sees that the great man will not strike, and does not know why; what we know of Ambā we know only from the 5.170s, told by Bhīṣma.
+- Narration (CE), exact: "Bhīṣma did not strike him in the battle; and he did not understand it" (112.80).
+- Film: C44.4.
 
 **BH-12-13 · All the worlds were pleased with Duḥśāsana** · `MENTION` · CE 6.112.89–97
 - "There we saw a wonder, the manhood of your son: he fought Pārtha and guarded him of the firm vow" (112.89). With that deed of great-souled Duḥśāsana all the worlds were pleased (112.90). One man against the Pārthas and all their men (112.91). Beaten, leaning on Bhīṣma's arms, he takes breath again and again and fights (112.97).
 - ⚠ *mahātmanaḥ*, "great-souled", of Duḥśāsana: the CE's own word, once. Say it.
+- Narration (CE), exact: "With that deed in battle of your son the bowman, great-souled Duḥśāsana, king, all the worlds were pleased" (112.90).
+- Film: C44.4.
 
 **BH-12-14 · As a man in the heat takes the rain** · `MAIN` · CE 6.112.98–138
 - Śikhaṇḍin strikes the grandfather with arrows like the thunderbolt to the touch, like snake poison (112.98). They make him no pain. Smiling, Gāṅgeya takes those arrows then (112.99). **As a man hurt by heat takes streams of water, so Gāṅgeya took Śikhaṇḍin's streams of arrows** (112.100).
@@ -1430,6 +1449,8 @@ BH-07-08 · Title · TAG · CE ref
 - The field shines like a red cloud in autumn (112.130); golden garlands and rich banners lifted by the wind, smoking (112.133); white umbrellas by thousands lie about (112.134).
 - Bhīṣma lifts a divine weapon and runs at Kuntī's son, before all the bowmen (112.136). **Śikhaṇḍin in his mail runs at him; Bhīṣma draws that weapon, like fire, back** (112.137).
 - Film: 112.100 decides how he dies: not a target, a man standing in the rain with his face up. One shot, slow, real rain-light and no blood. ⚠ 112.137 is the only moment where Śikhaṇḍin's own body saves Arjuna. Make it read.
+- Narration (CE), exact: "As a man hurt by heat takes streams of water, so Gāṅgeya took Śikhaṇḍin's streams of arrows" (112.100).
+- Film: C45.1, C45.2.
 
 **BH-12-15 · A boat sinking; Śatānīka; "hold him where the army breaks"** · `MAIN` (short) · CE 6.113
 - All have the world of Brahman before them (113.1). The Pāṇḍava army finds no protector, like a boat sinking in water (113.6). As the cold season cuts the vital parts of cows, Bhīṣma cut the sons of Pāṇḍu (113.7).
@@ -1440,11 +1461,15 @@ BH-07-08 · Title · TAG · CE ref
 - **Bhīṣma does not aim at the Pāñcālya, smiling again and again** (113.46). The cry goes up as they run at him, one man (113.47).
 - ⚠ 113.31 *prīyamāṇaḥ*: Kṛṣṇa is glad when he says it, glad of what he sees in the old man.
 - Film: Virāṭa has now lost Uttara, Śaṅkha and Śatānīka. One shot of the old king without a word ([BRIDGE]).
+- The cows in the cold season (113.7: Bhīṣma cuts the sons of Pāṇḍu) come back on him at 114.60 (cows in the month of Māgha).
+- Film: C45.2.
 
 **BH-12-16 · Bow after bow** · `MAIN` · CE 6.114.1–29
 - They put Śikhaṇḍin in front, ring him round and strike (114.1) with every weapon there is (114.2–3). His mail is broken; he does not shake, though his vital parts are cut (114.4). He is the fire of the end of an age: his bow the great flame, the death of heroes its great fuel (114.5–6).
 - Arjuna, Śikhaṇḍin before him, cuts his bow (114.13). Seven come to save him: Droṇa, Kṛtavarman, Jayadratha, Bhūriśravas, Śala, Śalya, Bhagadatta (114.14–15). Seven go to meet them (114.20–21, sense). Śikhaṇḍin cuts down his banner with one arrow (114.23). As he takes up bow after bow, Arjuna cuts them (114.24–25). He licks the corners of his mouth, takes a spear that could split mountains, and throws it; Arjuna cuts it in five; it falls like lightning broken off from a mass of clouds (114.26–29).
 - Film: the palm banner goes down here, at last: ten days we have found him by it.
+- Lines (CE), added for C45: the Kuru cars: "Kill! Bring him! Seize him! Fight! Cut!" (114.18).
+- Film: C45.3.
 
 **BH-12-17 · "So I think my time has come"; the Vasus** · `MAIN` · CE 6.114.30–40
 - He sees the spear cut, and thinks (114.30):
@@ -1456,6 +1481,9 @@ BH-07-08 · Title · TAG · CE ref
 - ⚠ CE knot: 1.94.94 gives only death at his own wish; "not to be killed in battle" is said here only, by himself.
 - ⚠ CE knot: "Śikhaṇḍin's womanhood" is his reason; the film lets it be his, not the film's.
 - Film: **the payoff of A02.** The Vasus who once spoke with Gaṅgā stand in the sky; seven of them were his brothers, let go into the water. Only he and Sañjaya hear. On the field: silence, and one old man looking up. Same faces, same light as 1A.
+- Narration (CE), exact: "No one heard them speaking, king, except long-armed Bhīṣma, and I, by the sage's power" (114.38).
+- "I will not fight with the Pāṇḍavas" (114.32) is the sentence Duryodhana wanted from him on the third day (54.36).
+- Film: C45.4.
 
 **BH-12-18 · "These are not Śikhaṇḍin's arrows"** · `MAIN` · CE 6.114.41–61
 - Śikhaṇḍin's nine arrows in his chest; he does not shake, like a mountain when the earth quakes (114.41–42). Arjuna, stretching Gāṇḍīva, strikes every limb (114.43–44). His bows are cut again and again; he turns no more against Bībhatsu (114.46–49).
@@ -1465,6 +1493,7 @@ BH-07-08 · Title · TAG · CE ref
 - ⚠ 114.43: Bībhatsu shoots *prahasya*, "laughing" (a set phrase of battle). The film does not have to show it; it must not turn it into tears either ([DESIGN]: visor of dust, no face).
 - ⚠ 114.60 "like cows in the month of Māgha": the cold month. Another old reading of this line, a crab cut open by its young, is not the CE text.
 - Film: whole on screen, all six. A teacher's pride: he knows each arrow by its hand. The smile is the CE's. **Second heart of 2A.**
+- Film: C45.5.
 
 **BH-12-19 · Sword and shield; "seize him! drag him!"** · `MAIN` · CE 6.114.62–80
 - As if to burn the Pāṇḍava, he throws a spear with a flaming point, giving off sparks; it is cut in three (114.62–63). He takes a gold-decked shield, and a sword, wanting one of the two, death or victory (114.64). Before he is down from the car the shield goes into a hundred pieces: that was a wonder (114.65).
@@ -1474,6 +1503,8 @@ BH-07-08 · Title · TAG · CE ref
 - **There was not on his limbs a finger's breadth unpierced** (114.80).
 - ⚠ 114.66 names no speaker; Ganguli prints Yudhiṣṭhira. The film leaves it to the crowd.
 - ⚠ No gore: the CE's own picture is a hedge of shafts and light between them.
+- Narration (CE), exact: "There was not on his limbs a finger's breadth unpierced" (114.80).
+- Film: C45.6.
 
 **BH-12-20 · He falls; he does not touch the earth** · `MAIN` · CE 6.114.81–89
 - So your father, broken in pieces by the sharp-pointed arrows of Phalguna, **fell from the car, his head to the east, when a little of the day was left, before the eyes of your sons** (114.81). "Hā! Hā!" in heaven among the gods and among the kings on every side (114.82). **As we saw the great-souled grandfather falling, with Bhīṣma fell the hearts of us all** (114.83).
@@ -1484,6 +1515,9 @@ BH-07-08 · Title · TAG · CE ref
 - ⚠ Payoff of 5.183.11–14 (eight brahmins held him above the ground in the fight with Rāma) and of 6.14 (the death told first).
 - ⚠ 114.86 *kharvitaṃ divākaram*: the sun shrunk, low. The time is the last light.
 - Film: no music from the moment the car is empty. Sañjaya's sentence 114.83 is the only voice. "I am here": the smallest line of the film.
+- Narration (CE), exact: "As we saw the great-souled grandfather falling, with Bhīṣma fell the hearts of us all" (114.83).
+- *sthito 'smi* (114.89) is Arjuna's word at the end of the Gītā (40.73): one Hindi, "मैं खड़ा हूँ".
+- Film: C45.7.
 
 **BH-12-21 · The swans** · `MAIN` · CE 6.114.90–100
 - **Gaṅgā, daughter of Himavat, knowing his mind, sends the great seers there in the shape of swans** (114.90). Swans of lake Mānasa come flying together to see Bhīṣma (114.91). They walk round him, keeping him on the right, the sun in the south (114.93), and say to each other:
@@ -1493,6 +1527,8 @@ BH-07-08 · Title · TAG · CE ref
 - So he speaks to the swans, and lies on the bed of arrows (114.100).
 - ⚠ 114.94: the CE line is a statement or a question; "how" is ours.
 - Film: his mother does not come; she sends. White wings over the red field ([DESIGN]: the same water-light as A02 on the wings). "My own old place": the place of the eighth Vasu.
+- Lines (CE), added for C46: the swans: "How can Bhīṣma, great-souled as he is, make his end in the southern course?" (114.94, sense).
+- Film: C46.1.
 
 **BH-12-22 · They weep, they dance, they blame** · `MAIN` · CE 6.114.101–112
 - The Pāṇḍavas and Sṛñjayas roar (114.101). Your sons do not know what to do (114.102). The kings led by Duryodhana sigh and weep, and stand a long time in despair (114.103). They think, they set no mind on battle; held as if by a grip on the thighs, they do not run at the Pāṇḍavas (114.104).
@@ -1500,6 +1536,8 @@ BH-07-08 · Title · TAG · CE ref
 - In both armies the heroes lay down their weapons and stand in thought on every side (114.109). Some cry out, some fall, others faint; **others blame the kṣatriya's order, and some honour Bhīṣma** (114.110). The seers and the fathers praise him of the great vow (114.111).
 - He takes up the great upaniṣad and yoga, murmuring, and stays, waiting for his time (114.112).
 - Film: no verdict. Dance and weeping in one wide shot, both real. Arjuna is not named by the CE in these verses: we find him in the shot, at the edge, bow on the ground ([BRIDGE]).
+- Narration (CE), exact: "Entering on the great upaniṣad and on yoga, murmuring, the wise son of Śaṃtanu stayed, waiting for his time" (114.112).
+- Film: C46.2.
 
 ## Act 13 · The bed of arrows: pillow, water, Karṇa (CE 6.115–6.117)
 
@@ -1510,16 +1548,20 @@ BH-07-08 · Title · TAG · CE ref
 - Lines (CE): the beings: "This is the best of those who know Brahman" (115.12, sense). "This man long ago, when he knew his father Śaṃtanu sick with love, made himself one whose seed goes upward" (115.13).
 - Your sons stand pale, ashamed, their faces down (115.15–16).
 - ⚠ Pair of 6.15.53 ("Surely my heart is of stone"): one Hindi.
+- Film: C46.3.
 
 **BH-13-02 · Bhīma plays; Droṇa falls from the car** · `MAIN` · CE 6.115.17–26
 - The Pāṇḍavas blow great conches netted with gold (115.17). We see mighty Bhīmasena on the field playing, full of great joy (115.18). Karṇa and Duryodhana sigh again and again (115.20).
 - Duḥśāsana drives at full speed to Droṇa's army; the Kurus crowd round him: what will he say? (115.21–23). **He tells Droṇa that Bhīṣma is struck down. Droṇa hears that unloved word and falls at once from the car** (115.24). When he has his senses back he holds back his own armies (115.25). The Pāṇḍavas, seeing it, call theirs in by messengers on swift horses (115.26).
 - Film: nobody orders the war to stop; it stops man by man. ⚠ Karṇa is near and is seen sighing; he does not go to the bed with the kings (117.1–2).
+- *nyapatad rathāt* (115.24, Droṇa) and *prāpatad rathāt* (114.81, Bhīṣma): two old men fall from their cars on one evening.
+- Film: C46.3.
 
 **BH-13-03 · Both armies bow; "I am glad to see you"** · `MAIN` · CE 6.115.27–31
 - All the kings, their mail taken off, come to Bhīṣma (115.27). Warriors by hundreds of thousands stand by him as the gods by Prajāpati (115.28). **The Pāṇḍavas, together with the Kurus, bow and stand** (115.29).
 - Lines (CE): Bhīṣma: "Welcome to you, you of great fortune; welcome, great car-fighters. I am glad too of the sight of you, you who are like gods" (115.31).
 - Film: he receives them as he received six men the night before (103.55): the same word, *svāgatam*.
+- Film: C46.4.
 
 **BH-13-04 · The pillow** · `MAIN` · CE 6.115.32–47
 - His head hangs.
@@ -1532,6 +1574,8 @@ BH-07-08 · Title · TAG · CE ref
 - "Yes," says Phalguna; takes Gāṇḍīva and arrows, asks the great-souled one's leave, and **with three sharp arrows lifts up his head** (115.41–42). Bhīṣma is glad that his meaning was understood (115.43).
 - Lines (CE): Bhīṣma: "You have brought me what suits my bed, Pāṇḍava. If you had done otherwise I would have cursed you in anger" (115.45, sense). "So, long-armed one, must a kṣatriya who stands in his laws sleep on the field, gone to a bed of arrows" (115.46, sense).
 - Film: Arjuna's only tears in these scenes: the CE puts them here. The hands that made the bed make the pillow. From above: three shafts in the ground, a white head coming to rest.
+- *netrābhyām aśrupūrṇābhyām idaṁ vacanam abravīt* (115.37) stands in only one other place in the CE: Yudhiṣṭhira before the fallen Duryodhana (9.58.18).
+- Film: C46.4.
 
 **BH-13-05 · "Stop the war, throw away your enmities"; the physicians** · `MAIN` · CE 6.115.48–59
 - Lines (CE): Bhīṣma: "I shall lie on this bed until the sun turns" (115.48). "When the sun goes to the quarter where Vaiśravaṇa rules, then I shall let go my breath of life, though it is a friend, and very dear" (115.49, sense). "Let a trench be dug here round my place, princes. So I will sit by Vivasvat, covered with hundreds of arrows. Cease from the battle, kings, throw away your enmities" (115.50, sense).
@@ -1540,6 +1584,8 @@ BH-07-08 · Title · TAG · CE ref
 - Duryodhana sends the physicians away with the honour that is due (115.55). They bow, walk round him, set a guard on every side; in thought, sick at heart, wet with blood, they go to their camps in the evening (115.58–59).
 - ⚠ PLANT for 13.153–154 (Film 3B).
 - Film: he asks for the end of the war for the first time here, lying down. No one answers.
+- The healers draw out arrows (115.51); on the seventh day Bhīṣma himself had made Duryodhana "without arrows" (77.10).
+- Film: C46.5.
 
 **BH-13-06 · "You who kill with the eye"** · `MAIN` (short) · CE 6.115.60–65
 - The Pāṇḍavas in camp, glad at Bhīṣma's fall. The Yādava comes (115.60).
@@ -1548,11 +1594,15 @@ BH-07-08 · Title · TAG · CE ref
 - Janārdana, smiling, answers:
 - Lines (CE): Kṛṣṇa: "Only of you is this word worthy, best of kings" (115.65).
 - Film: Yudhiṣṭhira is not glad on the CE's page by one word of his own. Let him hear "by good fortune" with 103.48 still on his face.
+- *ghoreṇa cakṣuṣā* (115.62) are the two words of 2.71.11, where Yudhiṣṭhira covers his face so as not to burn men with his terrible eye.
+- Film: C46.6.
 
 **BH-13-07 · The whole family sits together** · `MAIN` · CE 6.116.1–8
 - When the night has dawned all the kings, Pāṇḍavas and Dhārtarāṣṭras, come to the grandfather (116.1). Girls scatter sandal powder, parched grain, garlands; women, children, old people, common folk who come to look: they come to Śaṃtanu's son as beings to the sun (116.3). Horns, courtesans, actors, dancers; they dance and sing for the old grandfather of the Kurus (116.4).
 - **They have ceased from fighting, taken off their mail, laid down their weapons; Kurus and Pāṇḍavas together** (116.5) **sit round Devavrata, loving each other, as before, each by his age** (116.6). That assembly of the Bhāratas shines like the sun's disc in the sky (116.7).
 - Film: **the widest and quietest shot of 2A.** "As before, by age" is the staging: Yudhiṣṭhira, Bhīma, Duryodhana, Arjuna … in the order of children in a schoolroom; pair of A11 (1.119–122). ⚠ They will not sit so again. No line says so.
+- Narration (CE), exact: "They sat round Devavrata, hard to withstand, tamer of foes, loving each other, as before, each by his age" (116.6).
+- Film: C47.1.
 
 **BH-13-08 · "Give me water, Arjuna"** · `MAIN` · CE 6.116.9–28
 - He holds down the pain with firmness.
@@ -1567,6 +1617,8 @@ BH-07-08 · Title · TAG · CE ref
 - ⚠ Not CE: Gaṅgā rising to give her son to drink. The CE says water. A [BRIDGE] sound of A02 may recall her; no name is spoken.
 - ⚠ Time: the next morning, not the evening of the fall.
 - Film: three arrows to lift him, one to give him drink. The rain he took with his face up (112.100) comes back as water.
+- "Like cows in the cold" (116.26): said of the Pāṇḍavas before Bhīṣma on day one (45.58), now of the Kurus before Arjuna.
+- Film: C47.2.
 
 **BH-13-09 · "Let the war end with me"** · `MAIN` · CE 6.116.29–51
 - Lines (CE): Bhīṣma: "This is no wonder in you, long-armed joy of the Kauravas. Nārada told me of you, as an ancient seer of measureless light" (116.29). "Those who know, Pārtha, know you as the death of the whole kṣatriya order" (116.31, sense). "Dhṛtarāṣṭra's son did not hear the word, though he was told it by Vidura, by Droṇa, by Rāma, by Janārdana, and again and again by Saṃjaya" (116.34, sense).
@@ -1576,6 +1628,8 @@ BH-07-08 · Title · TAG · CE ref
 - ⚠ The CE gives **no answer of Duryodhana** (star 503 does). The film: silence, and his face.
 - ⚠ 116.33's list of "bests" stays off the screen.
 - Film: the last peace offer of the whole story made by a man who can offer nothing but his own death. Refrain *saṃdhis te tāta yujyatām*: 1A and 1B in it. Hold Duryodhana ten seconds: he almost. Then he looks at Karṇa's empty place ([BRIDGE]).
+- *paryāptam etad* (116.47): the last turn of Duryodhana's own word (23.10; 94.5–10; 105.22).
+- Film: C47.3, C47.4.
 
 **BH-13-10 · "I am Rādheya, always before your eyes"** · `MAIN` · CE 6.117.1–7
 - All the kings go again to their own places, Bhīṣma being silent (117.1). **Rādheya, hearing that Bhīṣma is struck down, a little afraid, comes in haste** (117.2). He sees him on the bed of arrows like the god Kārttikeya on the bed of his birth (117.3). His eyes are closed. Vṛṣa, tears in his throat, comes near and **falls at his feet** (117.4).
@@ -1583,6 +1637,7 @@ BH-07-08 · Title · TAG · CE ref
 - The old man of the Kurus opens his closed eyes with force, slowly, and looks at him with love (117.6). He sees the place empty and sends the guards away. **As a father his son, Gāṅgeya embraces him with one arm** (117.7).
 - ⚠ The CE gives no hour. ([DESIGN]: evening, one lamp, the trench half dug.)
 - Film: he says the name his mother of milk gave him. The first touch between them that we see.
+- Film: C48.1.
 
 **BH-13-11 · "You are Kuntī's son"** · `MAIN` · CE 6.117.8–20
 - Lines (CE): Bhīṣma: "Come, come, my rival, you who measure yourself with me. If you had not come to me, surely it would not have been well with you" (117.8). "You are Kuntī's son, not Rādhā's; I know it from Nārada, and from Kṛṣṇa Dvaipāyana, and from Keśava, no doubt" (117.9). "And I have no hate for you, my child, I tell you the truth. To cut down your fire I spoke hard words" (117.10, sense). "For without cause you hate the Pāṇḍavas: so I think" (117.11, sense). "I know your strength in battle, hard for enemies to bear, and your love of brahmins, and your courage, and your highest way in giving" (117.12). "There is no one like you among men, you who are like an immortal. Fearing a split in the family I always spoke hard words" (117.13, sense). "In the bow and the arrow, in the aim, in the lightness of hand, and in the strength of weapons you are the equal of Phalguna, and of great-souled Kṛṣṇa" (117.14, sense). "The anger I had for you before is gone today. Fate cannot be passed over by man's work" (117.18, sense). "The Pāṇḍava heroes are your brothers of one womb, killer of foes. Go to them, long-armed one, if you wish what is dear to me" (117.19). "Let the enmity be ended with me, son of Āditya. Let all the kings on earth be today free from harm" (117.20, sense).
@@ -1590,13 +1645,19 @@ BH-07-08 · Title · TAG · CE ref
 - ⚠ 117.18cd = 15.16.2cd. 117.19d "if you wish what is dear to me" = 111.15d, the same half-line with which he asked Yudhiṣṭhira, the day before, for his own death.
 - ⚠ CE knot: "of one womb" (*sodarya*) is his word to Karṇa alone, the guards sent away. No verse here says he tells the Pāṇḍavas.
 - Film: Karṇa has been told three times now (5.138 Kṛṣṇa, 5.143 Kuntī, here). Only here does someone hold him.
+- *yadi māṁ nābhigacchethā* (117.8) is, letter for letter, what Droṇa, Kṛpa and Śalya said to Yudhiṣṭhira on the first morning (41.48, 65, 74); Bhīṣma's own words then were *yady evaṁ nābhigacchethāḥ* (41.33).
+- Film: C48.2.
 
 **BH-13-12 · "I know it all"; "give me leave"** · `MAIN` · CE 6.117.21–28
 - Lines (CE): Karṇa: "I know all this, very wise one, no doubt. As you say: I am Kuntī's son, not born of a sūta" (117.21, sense). "But Kuntī cast me off, and the sūta brought me up. I have eaten Duryodhana's wealth: I cannot make it false" (117.22, sense). "Wealth and body and high fame, all is given up by me for Duryodhana's sake" (117.23, sense). "And the thing that must be, it cannot be turned back. Who could turn fate back by man's work?" (117.24). "Signs that tell the ruin of the earth, grandfather, you have found, and told in the hall" (117.25, sense). "The Pāṇḍavas and Vāsudeva are known to me wholly: not to be beaten by other men; and those we dare to meet" (117.26, sense). "Give me leave, father, with a mind always glad, for the war. With your leave, hero, I would fight: so I think" (117.27, sense). "Whatever ill word, or cross, from anger or from lightness, and whatever wrong I have done, forgive me that" (117.28, sense).
 - ⚠ The same answer he gave Kṛṣṇa: "I know it all" (5.139.2), "I have not the heart to make it false" (5.139.17). The verses are not the same word for word, but the Hindi should sound like the same man.
 - ⚠ He gives up wealth, body, fame: the CE names no wife or sons here.
+- 117.24cd = 5.187.17cd: the seers' word to Bhīṣma about Ambā comes back to him from Karṇa.
+- Film: C48.3.
 
 **BH-13-13 · "Fight, wishing for heaven"; he drives to Duryodhana** · `MAIN` (last scene of Film 2A) · CE 6.117.29–34
 - Lines (CE): Bhīṣma: "If this very terrible enmity cannot be let go, I give you leave, Karṇa: fight, wishing for heaven" (117.29). "Without rage, without passion, do the king's work, as you are able, as you have the heart, good in the ways of the good" (117.30, sense). "I give you leave. What you wish, may you get it. You will reach the worlds won by the kṣatriya's law, no doubt" (117.31, sense). "For a long, long time I made my effort for peace, and could not do it. Where dharma is, there is victory" (117.33, sense).
 - **When Gāṅgeya has spoken so, Rādheya bows to him, begs his grace, gets on the car, and drives to your son** (117.34).
 - Film: END of 2A. The embrace, the leave, the car going away along the line of cold fires. Two leaves were asked of this man: Yudhiṣṭhira on the first morning (41), Karṇa now. The last shot of 2A is the first of 2B's hero ([BRIDGE]: his road lies between the two camps; both sets of lamps seen from it).
+- The parva's last verse calls him Rādheya again (117.34), after "you are not Rādheya" (117.9).
+- Film: C48.4.
