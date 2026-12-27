@@ -521,12 +521,16 @@ BH-07-08 · Title · TAG · CE ref
 - Lines (CE): Kṛṣṇa: "I know what he means" (41.16), as if smiling. "He will ask leave of Bhīṣma and Droṇa, Gautama and Śalya, all his elders, and then fight with the enemies" (41.17, sense).
 - ⚠ Not CE: barefoot. *padbhyām* is "on foot".
 - Film: four brothers, four questions, no answer. The camera walks with him; the noise of the army falls away behind.
+- Film: C33.1.
 
 **BH-05-02 · "He comes out of fear"; then the silence of both armies** · `MAIN` · CE 6.41.20–30
 - The Kuru side cries out; others fall silent (41.20). They talk among themselves: he is no lord but a disgrace to his line; he comes, afraid, to beg Bhīṣma for shelter, with his brothers (41.21–24). They praise the Kauravas and wave their cloths (41.25).
 - Then the army is quickly silent again: what will this king say, what will Bhīṣma answer, what Bhīma, proud in battle, what Kṛṣṇa and Arjuna (41.27–28)? A great doubt is in both armies because of Yudhiṣṭhira (41.29).
 - He goes in among the arrows and spears, his brothers round him, straight to Bhīṣma (41.30).
 - Film: the reported words are the crowd's; two or three voices, no more. The cloths waving, then hanging still.
+- Lines (CE), added for C33: Kuru soldiers: "It is plain: this king comes to Bhīṣma as one afraid, with his brothers, to beg for shelter" (41.22).
+- Narration (CE), exact: Sañjaya: "What will this king say, what will Bhīṣma answer?" (41.28) "A great doubt was in both the armies, king, because of Yudhiṣṭhira: what does he want to say?" (41.29).
+- Film: C33.2.
 
 **BH-05-03 · "Man is the slave of wealth"** · `MAIN` · CE 6.41.31–44
 - He presses Bhīṣma's feet with both hands (41.31).
@@ -540,6 +544,7 @@ BH-07-08 · Title · TAG · CE ref
 - Lines (CE): Bhīṣma: "I see no enemy, child, who could beat me in battle. And the time of my death has not come yet. Come again" (41.43).
 - ⚠ 41.33 = 5.180.16 (Rāma to Bhīṣma): the same Hindi and the same framing: the one who asks stands on the ground, the elder on the car.
 - Film: "Come again" is the promise of the ninth night (103.50–82).
+- Film: C33.3.
 
 **BH-05-04 · Droṇa: "when I hear something very bitter"** · `MAIN` · CE 6.41.45–62
 - Through the middle of the armies, all looking on, with his brothers, to the teacher's car; he bows, walks round him (41.45–46).
@@ -548,6 +553,8 @@ BH-07-08 · Title · TAG · CE ref
 - Lines (CE): Yudhiṣṭhira: "How may I win in battle against you, whom no one beats?" (41.56).
 - Lines (CE): Droṇa: "There is no victory for you as long as I fight in the battle. Work for my death quickly, king, with your brothers" (41.57). "I see no enemy, child, who could kill me while I stand in battle and fight, in full anger, pouring streams of arrows" (41.59, sense). "Unless I had sat down to die, king, my weapon laid down, without sense: this is the truth I tell you" (41.60, sense). "I would lay down my weapon in battle if I heard something very bitter from a man whose word is to be trusted: this is the truth I tell you" (41.61).
 - Film: PLANT for 2B (7.164–165). He says it looking at the man whose word he will trust. No music, no look at the camera.
+- The verse of the slave of wealth is the same, letter for letter, in four mouths: 41.36 = 51 = 66 = 77.
+- Film: C33.4.
 
 **BH-05-05 · Kṛpa: the question that cannot be asked** · `MAIN` · CE 6.41.63–71
 - The same greeting, the same words of the slave of wealth (41.63–67).
@@ -555,6 +562,8 @@ BH-07-08 · Title · TAG · CE ref
 - Kṛpa understands what he wanted to say.
 - Lines (CE): Kṛpa: "I cannot be killed, lord of the earth. Fight, win victory" (41.69). "I am pleased by your coming, lord of men. I shall wish you victory always, when I rise: this is the truth I tell you" (41.70).
 - Film: the smallest and best beat of the walk: he can ask it of Bhīṣma and of Droṇa, and here his voice stops.
+- Lines (CE), added for C33: Kṛpa: "Man is the slave of wealth, but wealth is nobody's slave" (41.66).
+- Film: C33.4.
 
 **BH-05-06 · Śalya: "break the sūta's son's fire"** · `MAIN` · CE 6.41.72–83
 - The uncle: the same leave, the same words of the slave of wealth (41.72–78).
@@ -562,12 +571,16 @@ BH-07-08 · Title · TAG · CE ref
 - Lines (CE): Śalya: "This wish of yours will be fulfilled, son of Kuntī, as you want it. Go, fight without fear; I promise your victory" (41.82).
 - He goes out of the great army with his brothers (41.83).
 - ⚠ Same words *tejovadha* in 5.8.27 and in Bhīṣma's mouth in 117.10. One Hindi.
+- Lines (CE), added for C33: Śalya: "That is the truth, great king: I am bound by wealth to the Kauravas" (41.77).
+- Film: C33.4.
 
 **BH-05-07 · Kṛṣṇa to Karṇa: "choose us, until Bhīṣma falls"** · `MAIN` · CE 6.41.84–88
 - Kṛṣṇa goes to Rādheya on the field (41.84).
 - Lines (CE): Kṛṣṇa: "I have heard, Karṇa, that out of hatred for Bhīṣma you will not fight. Choose us, Rādheya, as long as Bhīṣma is not killed" (41.85). "When Bhīṣma is killed, Rādheya, you will come back into the battle to help Dhṛtarāṣṭra's son, if you see it as even" (41.86).
 - Lines (CE): Karṇa: "I will not do what Dhṛtarāṣṭra's son would not like, Keśava. Know that I have given up my life, wishing Duryodhana's good" (41.87).
 - Film: he stands apart, without a weapon ([DESIGN]: at the edge of the camp). Two sentences. Kṛṣṇa turns back.
+- Yudhiṣṭhira has asked leave of "all his elders" (41.17); the one elder he passes by is his own eldest brother, and he does not know it (11.27). Kṛṣṇa, who knows (5.138–141), goes, and tells nobody.
+- Film: C33.5.
 
 **BH-05-08 · "Whoever chooses us": Yuyutsu crosses over** · `MAIN` · CE 6.41.89–104
 - Lines (CE): Yudhiṣṭhira: "Whoever chooses us, him I choose, to help us" (41.89), crying out in the middle of the armies.
@@ -576,29 +589,41 @@ BH-07-08 · Title · TAG · CE ref
 - Yuyutsu leaves Dhṛtarāṣṭra's sons and goes to the Pāṇḍava army with a beating of drums (41.95). Yudhiṣṭhira puts on his shining, gold-bright armour again (41.96). Back to the cars, the array as before (41.97–99).
 - The kings praise what they saw: respect, friendship, pity, kindness to kin (41.100–101). "Good! good!" on every side (41.102). **Mlecchas and Āryas who saw and heard it wept, their voices choking** (41.103). The great drums, the milk-white conches (41.104).
 - Film: "in you we see his rice-ball and his line": the end of the war said at its beginning, kindly.
+- One verb, four times in nine verses: *varaya* (85), *vṛṇoti … varaye* (89), *vṛṇuṣe* (91), *vṛṇomi* (93).
+- Film: C33.5.
 
 **BH-05-09 · The first clash: Bhīma roars** · `MAIN` · CE 6.42
 - Dhṛtarāṣṭra asks who struck first (42.1). Duryodhana's men with Bhīṣma in front, the Pāṇḍavas with Bhīma in front, glad (42.2–3). Bhīma roars like a bull and drowns conches, drums, elephants and horses (42.8–10).
 - Twelve brothers close round him with arrows (42.14–17); Draupadī's sons, Abhimanyu, the twins and Dhṛṣṭadyumna answer (42.18–19). At this first clash no one on either side turns away (42.20).
 - All the other kings stand like people at a show and look at the terrible meeting of kin (42.23). The two armies shine like armies painted on a cloth (42.25). Dust takes the sun (42.28); Bhīṣma outshines all (42.30).
 - Film: the painted cloth: one second of stillness, then motion.
+- Lines (CE), added for C34: Dhṛtarāṣṭra: "When my armies and the others stood so arrayed, who struck there first, the Kurus or the Pāṇḍavas?" (42.1). Sañjaya gives no name; the first arrows he describes are those of the king's own sons on Bhīma (42.14–17).
+- Narration (CE), exact: Sañjaya: "Full of elephants, horses and cars, the armies of Kurus and Pāṇḍavas shone very bright in the battle, like pictures on a cloth" (42.25).
+- Film: C34.1.
 
 **BH-05-10 · The pairs; "for a moment that fight was sweet to look at"** · `MAIN` (short) · CE 6.43
 - The first forenoon in fair pairs: Bhīṣma and Arjuna, neither shakes the other (43.8–10); Sātyaki and Kṛtavarman (43.11–13); Abhimanyu and Bṛhadbala (43.14–16); Bhīma and Duryodhana (43.17–19); Nakula and Duḥśāsana (43.20–22); Sahadeva and Durmukha (43.23–25); Yudhiṣṭhira and Śalya (43.26–28); Dhṛṣṭadyumna and Droṇa (43.29–31); Śaṅkha and Bhūriśravas (43.32–34); Dhṛṣṭaketu and Bāhlīka (43.35–38); Ghaṭotkaca and Alambusa (43.39–42); Śikhaṇḍin and Aśvatthāman (43.43–45); Virāṭa and Bhagadatta (43.46–48); Bṛhatkṣatra and Kṛpa (43.49–51); Drupada and Jayadratha (43.52–54); and more, down to Irāvat (43.55–76).
 - "For a moment that fight was sweet to look at; then, king, it was like madness, and nothing at all could be made out" (43.78, sense).
 - Film: the covenant (1.27–32) lives for exactly this long. Six pairs, five seconds each, clean and beautiful. Then 43.78.
+- Narration (CE), exact: "For a moment that fight was sweet to look at; then, king, it was like madness, and nothing at all could be made out" (43.78).
+- Six of these pairs end in the death of one by the other: Bhīṣma and Arjuna (6.114), Dhṛṣṭadyumna and Droṇa (7.165), Bhīma and Duryodhana (9.57), Yudhiṣṭhira and Śalya (9.16.49–52), Śikhaṇḍin and Aśvatthāman (10.8.60), Sātyaki and Kṛtavarman (16.4.27). Those are the six of the film [DESIGN: the choice].
+- Film: C34.2.
 
 **BH-05-11 · The fight without limits** · `MAIN` · CE 6.44
 - "The son did not know the father, nor the father his own son, nor brother his brother there, nor uncle his nephew" (44.2), "nor friend his friend: as if possessed the Pāṇḍavas fought with the Kurus" (44.3, sense).
 - Cars lock in each other's yokes and cannot move (44.4–6). Men call for their sons, fathers, brothers, uncles (44.35–36). Men who want to live lie thirsty and beg only for water (44.37–38). They blame themselves and Dhṛtarāṣṭra's sons (44.39). Others bite their lips and still threaten (44.40–41); some, in great pain, make no sound (44.42).
 - Bhīṣma under a silver palm with five stars on a high pole, like the moon on Meru (44.48).
 - Film: no gore. Yokes locked, hands, a water-skin, a name called. "Water" is the word that comes back in 116.
+- Narration (CE), exact: "The son did not know the father, nor the father his own son; nor brother his brother, nor uncle his nephew" (44.2), "nor nephew his uncle, nor friend his friend: as if possessed the Pāṇḍavas fought with the Kurus" (44.3).
+- Film: C34.2.
 
 **BH-05-12 · Abhimanyu cuts down Bhīṣma's banner** · `MAIN` · CE 6.45.1–33
 - Most of the forenoon gone (45.1). Bhīṣma, guarded by five, goes through the Cedis, Kāśis, Pāñcālas; his palm banner is seen moving in many places (45.2–4).
 - Abhimanyu, very angry, on tawny horses, a golden *karṇikāra* on his banner, drives at him (45.7–8). Kṛtavarman, Śalya, Kṛpa are hit (45.10–13); he dances on his car; the gods are pleased (45.14); all the cars led by Bhīṣma think him Dhanaṃjaya himself (45.15); his bow whirls like a firebrand and sounds like Gāṇḍīva (45.16).
 - He brings down Bhīṣma's great banner with nine arrows; Bhīma, seeing it fall, roars (45.24–26, sense). Bhīṣma answers with great weapons and arrows by the thousand (45.27–28). Ten come to help the boy (45.29–31). Bhīṣma's arrow fells Bhīma's golden lion banner (45.32–33).
 - Film: great-grandfather and great-grandson on the first morning. *prapitāmaha* is the CE's own word (45.10). Nothing is said between them.
+- Narration (CE), exact: "So sure was the aim of Kṛṣṇa's son that all the car-warriors led by Bhīṣma thought that brave one Dhanaṃjaya himself" (45.15). "Then that hero cut Bhīṣma's banner in the battle with nine arrows" (45.24). "The silver palm, thick of stem, decked with gold, cut by Saubhadra's arrows, fell on the earth" (45.25).
+- Film: C34.3.
 
 **BH-05-13 · Uttara** · `MAIN` · CE 6.45.34–46
 - Uttara, Virāṭa's son, on an elephant with its trunk raised, charges the king of the Madras (45.35). The elephant sets a foot on the yoke and kills the four horses (45.37). Śalya, standing on the horseless car, throws an iron spear like a snake (45.38).
@@ -606,10 +631,15 @@ BH-07-08 · Title · TAG · CE ref
 - Śalya jumps down with a sword and brings the elephant down (45.40–41). His brother Śaṅkha, seeing him killed, blazes up at Śalya (45.42–46).
 - ⚠ Not CE: the long duel of Śveta, "commander of the first day" (App. I no. 4; Ganguli XLVII–XLIX).
 - Film: the boy of 1B, who ran, dies going forward: the first named dead of the war. Hook and lance falling, the elephant alone.
+- Narration (CE), exact: "His mail broken by it, he entered the wide dark and fell from the elephant's shoulder, his hook and his lance let go" (45.39).
+- Lines (CE), added for C34: Arjuna, of Śaṅkha: "Today he must be guarded from Bhīṣma" (45.49).
+- Film: C34.4.
 
 **BH-05-14 · Bhīṣma like the noon sun; the first sunset** · `MAIN` (short) · CE 6.45.47–63
 - Bhīṣma turns on Śaṅkha; Arjuna puts himself in front (45.47–49). Śalya with the mace kills Śaṅkha's four horses; Śaṅkha runs with a sword to Arjuna's car and finds peace there (45.51–52).
 - Bhīṣma burns Drupada's army like woods at the end of winter (45.55–56); no one can look at him, like the noon sun (45.57). The Pāṇḍavas look round for a protector like cows in the cold (45.58). The sun sets; they call the armies back (45.62–63).
+- Narration (CE), exact: "Like the sun at noon, burning with his fire: the Pāṇḍava's fighters could not even look at Bhīṣma" (45.57).
+- Film: C34.5 (Śaṅkha on Arjuna's car already in C34.4).
 
 ## Act 6 · The first night, the second day (CE 6.46–6.51)
 

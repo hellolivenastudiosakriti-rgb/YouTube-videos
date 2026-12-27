@@ -691,7 +691,7 @@ How to read a note:
 - **See:** two armies like armies painted on a cloth (6.42.25): one second of stillness, then motion. Six fair pairs, five seconds each: "for a moment that fight was sweet to look at; then it was like madness" (6.43.78). The son does not know the father (6.44.2). Yokes locked, a name called, "water". Abhimanyu, great-grandson, cuts down the palm of his great-grandfather with nine arrows (6.45.24–25). A boy on an elephant.
 - **Lines:** narration (6.42.25; 6.43.78; 6.44.2–3; 6.45.39: "entered the wide dark", sense).
 - **SET@127** the clash, **SET@129** the palm falls. **TURN@130: Uttara**, the boy of 1B who ran, goes forward; an iron spear; the hook and the lance fall; the elephant stands alone (6.45.35–39). The first named dead of the war.
-- **[BRIDGE]:** in the evening Abhimanyu finds the elephant hook with Uttarā's small red cloth [DESIGN].
+- **[BRIDGE]:** in the evening Abhimanyu finds the elephant hook with a thin strip of yellow cloth from Uttarā's doll (Karṇa's cloth, 4.61.13) [DESIGN].
 - **Cut:** the first sunset. Nobody can look at Bhīṣma, like the noon sun (6.45.57).
 - **Not CE:** Śveta, "commander of the first day" (App. I no. 4; Ganguli's own note calls it an interpolation).
 

@@ -42,7 +42,7 @@ Where the CE is silent, the detail is [DESIGN]. It is still locked.
 | YUD_K | 4.30.22 – 4.32.50 | 54 | ~54 | a brāhmaṇa's hair-knot | white cotton, and a borrowed coat of scales over it (4.30.24) | crown, gold | "their form hidden" (4.30.25). Bow and one plain quiver in the SHOTS only |
 | YUD_G | 4.65.1 – 5 ; 12 – 15 | 54 to 72 | 54–72 | grey-flecked beard, greying more each year | gold diadem, white silk | | He takes the king's seat (4.65); later he rules |
 | YUD_H | 5.149.47 – 11 | 55 | ~55 | grey-flecked beard | bronze-scaled armour, spear, gold diadem | | The war Mail from the march on (5.149.47, 50). When they sit in council in the camp (5.151 – 5.195) they are in the clothes of before: YUD_G |
-| YUD_NM | 6.41.7 – 6.41.95 ; 6.46.1 – 6.46.38 ; 6.82.52 – 6.82.56 ; 6.103.10 – 6.103.101 ; 6.115.27 – 6.116.51 | 55 | ~55 | grey-flecked beard, hair in a plain knot | plain quilted white tunic, belt, bare feet [DESIGN] | mail, weapon, diadem | He takes mail and arms off himself (6.41.7) and puts the bright gold-shining mail on again (6.41.96). The same dress when they ask Bhīṣma how he can be killed (6.103.53) and at the bed (6.115.27; 6.116.5) |
+| YUD_NM | 6.41.7 – 6.41.95 ; 6.46.1 – 6.46.38 ; 6.82.52 – 6.82.56 ; 6.103.10 – 6.103.101 ; 6.115.27 – 6.116.51 | 55 | ~55 | grey-flecked beard, hair in a plain knot | plain quilted white tunic, belt, plain sandals [DESIGN] | mail, weapon, diadem | He takes mail and arms off himself (6.41.7) and puts the bright gold-shining mail on again (6.41.96). The same dress when they ask Bhīṣma how he can be killed (6.103.53) and at the bed (6.115.27; 6.116.5) |
 | YUD_I | 16 – 18 | 91 | ~91 | long white hair and beard | bark cloth, staff | crown | The last journey |
 
 ### Bhīma

@@ -167,7 +167,7 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | the ten deerskins and the muñja grass | 6.16.37 | the ten commanders | black skins over mail; a scrap of the grass stays on the mail until each of them falls [DESIGN] |
 | **the palm banner** | up 6.16.41; down 6.45.24–25; up the next dawn [DESIGN]; down for good 6.114.23 | Bhīṣma's silver car | silver edged with gold, five gold stars |
 | Bhīma's lion | up 6.19; down 6.45.32–33; up; down 6.91.70; up | Bhīma's car | gold |
-| Uttara's goad | 6.45.39 | falls from his hand | an elephant hook with a small red cloth, tied on by Uttarā [DESIGN]. Abhimanyu finds it in the evening [DESIGN] |
+| Uttara's goad | 6.45.39 | falls from his hand | an elephant hook with a thin strip of yellow cloth, tied on by Uttarā: a strip of Karṇa's cloth (4.61.13; 4.64.34) from her doll [DESIGN]. Abhimanyu finds it in the evening [DESIGN] |
 | **the wheel** | 6.55.86 – 6.55.101 | Kṛṣṇa lifts it and takes it back to the car | the discus of 1A, never let go |
 | **the whip** | in his hand every day; at 6.102.54 the only thing in it | Kṛṣṇa | an ordinary horse whip, worn wood and leather [DESIGN] |
 | the reins | dropped twice (6.55.86; 6.102.53) | nobody: the horses stand still by themselves [DESIGN] | white leather |

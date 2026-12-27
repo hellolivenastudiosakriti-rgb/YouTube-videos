@@ -189,7 +189,7 @@ When Yudhiṣṭhira comes back from his walk, the conches are "white as cow's m
 | Bhīma's sword and bull-hide shield, day 2 | a matchless shield with golden stars and half-moons (6.50.25) | hangs inside his car from day one |
 | Dhṛṣṭadyumna's shield and sword, day 1 | broad, shining, a hundred moons (6.49.30) | |
 | Mace, Bhīma's | "terrible, like a gate-bar"; he drags it (6.19.32) | the six-edged mace of Maya's gift (2.3; 5.50.24) |
-| Uttara's goad and lance | they fall from his hands when he falls (6.45.39) | the elephant's hook with a red cloth tied on it, a gift from Uttarā [DESIGN: say so in the script] |
+| Uttara's goad and lance | they fall from his hands when he falls (6.45.39) | the elephant's hook with a thin strip of yellow cloth tied on it, a gift from Uttarā: a strip of Karṇa's cloth from her doll (4.61.13; 4.64.34) [DESIGN] |
 | Śalya's spear | all iron, like a snake (6.45.38) | seen leaving the hand, never arriving |
 | Bhagadatta's spear | gold on the shaft; Ghaṭotkaca catches it in the air and breaks it over his knee (6.91.59–62) | a breakaway copy |
 | Irāvat's axe and sword | he cuts the rākṣasa's body again and again (6.86.61) | |
