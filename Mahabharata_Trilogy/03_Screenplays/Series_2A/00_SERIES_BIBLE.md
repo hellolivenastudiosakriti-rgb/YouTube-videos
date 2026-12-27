@@ -1,0 +1,59 @@
+# Series 2A · the series bible
+
+What is only in the 2A series (S32–S43), not in the films. Everything else comes from `04_Production` (looks, places, voices) and `07_Continuity_Bible`. A look, place or extra already fixed for an earlier series is in `../Series_1A/00_SERIES_BIBLE.md` or `../Series_1B/00_SERIES_BIBLE.md` and is used again as it is. The rule is the same: CE first; **[DESIGN]** where the CE is silent; once fixed, always the same.
+
+## 1. The rules of the series
+
+The seven rules of the 1A series bible hold (the CE sets the length; every verse is heard or seen; only CE lines are spoken; the CE's order; a finished film shot is shown again as the same shot; the frame has its own light; two picture styles). For 2A, four more:
+
+1. **The frame is a room before a war.** In the Udyoga nobody tells a tale to pass the time. Śalya, Vidura, Sanatsujāta, Kaṇva, Nārada, Kuntī and Bhīṣma tell it to someone who has to decide something, that same day. So the listener's face always answers one question: does the tale change the decision? [DESIGN]
+2. **A teller has a reason.** Each tale is told by one person to one person for one purpose, and the CE says which. The episode shows the purpose at the start and the result at the end.
+3. **A film mirror is not repeated as new.** Where Film 2A shows a glimpse of the tale (C04, C08, C09, C15, C17, C22, C29, C38), the episode uses the same faces, the same places and, for the same verse, the same Hindi.
+4. **Build:** `python3 -I ../Series_1A/tools/build_series.py --series 2A [S32 …]`. The hand-written sources are in `src/`; never edit the built files.
+
+## 2. New characters and looks
+
+Ages are for people whose age the story needs. Gods and seers are "ageless".
+
+| LOOK | CHAR | LOOK NAME | AGE | LOOK DNA | IN |
+|---|---|---|---|---|---|
+| TRS_A | CH_TRISHIRAS | Triśiras Viśvarūpa, Tvaṣṭṛ's son (5.9.3–38) | ~25 | one lean young ascetic's body, bark cloth, long matted hair; three faces of one man, one bright as the sun, one pale as the moon, one with eyes like embers (5.9.4); gentle and controlled (5.9.6). Built as three passes of one actor, never as a monster; the camera goes round him, it does not cut [DESIGN] | S32 |
+| TVS_B | CH_TVASHTRI | Tvaṣṭṛ after his son's death (5.9.40–44) | ageless, ~60 | the face of TVS_A, bare arms scarred by sparks; the leather apron laid off, one white cloth, ash on the hands; eyes red with anger (5.9.40) | S32 |
+| VTR_B | CH_VRITRA | Vṛtra from the fire (5.9.43–5.10.38) | one day old, then older | the giant of VTR_A seen near and by name: skin like cooling iron with gold in the cracks; the thin gold chain of VTR_A, which grows with him; clear eyes that know nobody. Seen in parts, eyes, hand, shoulder, or whole only from very far. No horns, no fangs [DESIGN] | S32 |
+| TKN_A | CH_TAKSHAN | The woodcutter, a carpenter by trade (*takṣan*, 5.9.25–39). Not the nāga Takṣaka | ~45 | broad hands, sawdust in the beard, a short work-cloth, bread tied at the waist; a man who looks at his axe before he looks at a king [DESIGN] | S32 |
+| NAH_B | CH_NAHUSHA | The good king on earth (5.11.1–8) | ~55 | the face of NAH_A, silver hair; one plain cotton cloth, a thin gold band, bare feet; the chin is not lifted yet [DESIGN] | S32 |
+| SHC_B | CH_SHACI | In refuge, and on the road (5.12.14–5.18.4) | ageless | the face of SHC_A without one ornament: one plain white cloth, the hair in a single plait, bare feet [DESIGN]. Her body is never the subject of a shot | S32 |
+| IND_F | CH_INDRA | Hidden, "the size of an atom" (5.10.43; 5.14.9–5.16.12) | ageless | the face of IND_B without diadem, light or thunderbolt; one wet cloth; knees drawn to the chest; grain-sized against the fibres of a lotus stalk [DESIGN: posture and cloth] | S32 |
+| UPR_A | CH_UPASHRUTI | Upaśruti, "what is overheard at night" (5.13.24–5.14.10) | ~20 | young and lovely (5.14.1), dark blue-grey cloth like the hour before dawn, no ornament; her voice comes a moment before her lips move and is always close to the ear; no footprints [DESIGN] | S32 |
+| AGN_D | CH_AGNI | Agni in a "wonderful woman's dress" (*strīveṣam adbhutam*, 5.15.27–5.16.12) | ageless | AGN_C's tawny face and voice, copper-red cloth worn as a woman wears it, light on the face from below; where the feet touch, the damp dries [DESIGN]. Never comic | S32 |
+
+## 3. New places
+
+| LOC | WHAT | LOOK | IN |
+|---|---|---|---|
+| LOC_TRISHIRAS_VANA | The wood where Triśiras does his tapas (5.9.6–39) | tall old sāl trees, clean ground, one place worn smooth by sitting; at the edge a woodcutter's clearing with chips and a log [DESIGN] | S32 |
+| LOC_MANDARA_SHIKHARA | The top of Mandara, where the gods sit and think (5.9.52–5.10.4) | bare rock above the clouds; from its edge one sees Vṛtra as another range of mountains [DESIGN] | S32 |
+| LOC_SANDHYA_TATA | The shore of the sea at twilight (5.10.32–41) | a wide flat beach, slow waves; always the minutes when no shadow falls (5.10.33–34) [DESIGN] | S32 |
+| LOC_BRIHASPATI_GRIHA | Bṛhaspati's house in heaven (5.11.16–5.13.25; 5.15.22–5.16.9) | the smallest house in Amarāvatī: whitewashed, one lamp, many palm-leaf books, a sill, a small yard with a hearth, a flat roof; the door has no bolt [DESIGN] | S32 |
+| LOC_INDRA_YAJNA | The hidden shore of the horse sacrifice (5.13.15–18) | an altar of new bricks on an empty beach, smoke, nobody to watch [DESIGN] | S32 |
+| LOC_KAMALA_SARAS | The lake north of Himavat, on a great island in a sea (5.14.5–8; 5.16.10–5.17.19) | a hundred yojanas each way, lotuses in five colours by the thousand, bees, birds of every kind (5.14.7–8) | S32 |
+| LOC_KAMALA_NALA | Inside the lotus stalk (5.14.9–15; 5.15.1–5; 5.16.11) | a tall green passage, pillars of water, ropes of fibre along which light walks [DESIGN, from *bisatantu*, 5.14.9] | S32 |
+
+## 4. New extras and creatures
+
+| ID | WHAT | IN |
+|---|---|---|
+| CR_TRISHIRAS_BIRDS | The birds from the three heads: francolins (*kapiñjala*), partridges (*tittiri*), sparrows (*kalaviṅka*) (5.9.35–38): real birds, brown and speckled, no glow | S32 |
+| CR_JRIMBHIKA | Jṛmbhikā, the Yawn (5.9.47–48): no figure; a slow ripple in the air, like warmth over a road [DESIGN] | S32 |
+| X_RITU | The six seasons in bodily form (5.11.12): six quiet attendants, one with wet hair, one with dust, one with mist, one with ripe corn, one with frost, one with mango blossom [DESIGN] | S32 |
+| X_RISHI_BEARER | The seers under Nahuṣa's litter (5.15.20–21; 5.17.8–14): old men in white and bark, hundreds of shoulders, feet that do not know how to march. The same people as the bearers of film B17 and film C04 | S32 |
+
+## 5. The episodes
+
+Built from `src/` by `tools/build_series.py --series 2A`. The verse range is every verse of the episode's cards.
+
+| Ep | Title | CE | Length |
+|---|---|---|---|
+| S32 | ख़ाली सिंहासन | 5.9–5.18 | 93:10 |
+
+Still to write: S33 to S43. The card ranges are in `06_Story_Design_P05-18/STORY_DESIGN_2A_Udyoga_Bhishma.md`, "Series table".

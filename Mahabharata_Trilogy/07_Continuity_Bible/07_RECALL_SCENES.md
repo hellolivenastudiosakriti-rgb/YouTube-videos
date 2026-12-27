@@ -280,7 +280,9 @@ One event, two tellings. **The first telling we film is the master.** The second
 | Agastya eats Vātāpi | 3.97.5–7 (series S19.14) | 3.287.17; 12.139.67 | an empty golden dish; Kuntibhoja warns Kuntī with it, hungry Viśvāmitra excuses himself with it |
 | Lopāmudrā in bark | 3.95.9–12 (series S19.8–9) | 4.20.11 (film B29) | the same threshold, the ornaments on the floor |
 | Dadhīca's bones | 3.98.20–24 (series S19.22–23) | 9.50.26–33 | the same white cloth; many weapons, not one |
-| Indra hides in a lake | 3.99.15 (series S19.26) | 5.10.42–43; 5.14; 12.329.28 | two eyes above the water; then the lotus stalk; then Nahuṣa |
+| Indra hides in a lake | 3.99.15 (series S19.26) | 5.10.42–43; 5.14 (series S32.23, S32.41); 12.329.28 | two eyes above the water; then the lotus stalk; then Nahuṣa |
+| Vṛtra is killed | 3.99.13–14, the thunderbolt of Dadhīca's bones (series S19.24–26) | 5.10.33–38, foam at twilight (series S32.20–21); 12.273; 12.329.27 | the same giant and the same gold chain (VTR_A, VTR_B); the two deaths stay two tellings |
+| Nahuṣa's foot | 3.178.36–38 (film B17, `P2C04S16-01`) | 5.17.8–15 (film C04, `P2C07S17-02..04`; series S32.53); 13.102–103 | the litter, the jewelled foot, the falling ornaments; S32 goes on down to the head it touches |
 | Sagara gives up Asamañjas | 3.106.10–16 (series S19.54) | 12.57.8–9 | the toy cart on the river; Bhīṣma tells it to Yudhiṣṭhira as the law of kings |
 | Bhagīratha and the Gaṅgā | 3.107–3.108 (series S19.61–66) | 12.29.56–62; 13.27.79 | the small lamp set on the water |
 | Rain comes with Ṛśyaśṛṅga | 3.113.10 (series S20.21) | 4.27.15 (film B31) | the first round drop on dust; where Yudhiṣṭhira lives "the rain falls rightly" |

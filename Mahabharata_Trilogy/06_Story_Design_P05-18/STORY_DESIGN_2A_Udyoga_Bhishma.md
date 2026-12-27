@@ -925,7 +925,7 @@ In the film a told tale appears only at the moment the CE tells it. Two styles a
 
 ### Series table (checked by the script)
 
-These cards are not in the theatrical cut, or appear there only as a mirror. The episode numbers carry on from 1B (S16–S31). None is written yet; their home will be `03_Screenplays/Series_2A/`.
+These cards are not in the theatrical cut, or appear there only as a mirror. The episode numbers carry on from 1B (S16–S31). Their home is `03_Screenplays/Series_2A/`; which of them are written is in section 5 of the series bible there.
 
 | Ep | Episode | Cards |
 |---|---|---|
