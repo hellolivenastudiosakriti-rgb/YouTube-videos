@@ -8,7 +8,7 @@ The seven rules of the 1A series bible hold (the CE sets the length; every verse
 
 1. **The frame is a room before a war.** In the Udyoga nobody tells a tale to pass the time. Śalya, Vidura, Sanatsujāta, Kaṇva, Nārada, Kuntī and Bhīṣma tell it to someone who has to decide something, that same day. So the listener's face always answers one question: does the tale change the decision? [DESIGN]
 2. **A teller has a reason.** Each tale is told by one person to one person for one purpose, and the CE says which. The episode shows the purpose at the start and the result at the end.
-3. **A film mirror is not repeated as new.** Where Film 2A shows a glimpse of the tale (C04, C08, C09, C15, C17, C22, C29, C38), the episode uses the same faces, the same places and, for the same verse, the same Hindi.
+3. **A film mirror is not repeated as new.** Where Film 2A shows a glimpse of the tale (C04, C07, C08, C09, C15, C17, C22, C29, C38), the episode uses the same faces, the same places and, for the same verse, the same Hindi.
 4. **Build:** `python3 -I ../Series_1A/tools/build_series.py --series 2A [S32 …]`. The hand-written sources are in `src/`; never edit the built files.
 
 ## 2. New characters and looks
@@ -26,6 +26,9 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | IND_F | CH_INDRA | Hidden, "the size of an atom" (5.10.43; 5.14.9–5.16.12) | ageless | the face of IND_B without diadem, light or thunderbolt; one wet cloth; knees drawn to the chest; grain-sized against the fibres of a lotus stalk [DESIGN: posture and cloth] | S32 |
 | UPR_A | CH_UPASHRUTI | Upaśruti, "what is overheard at night" (5.13.24–5.14.10) | ~20 | young and lovely (5.14.1), dark blue-grey cloth like the hour before dawn, no ornament; her voice comes a moment before her lips move and is always close to the ear; no footprints [DESIGN] | S32 |
 | AGN_D | CH_AGNI | Agni in a "wonderful woman's dress" (*strīveṣam adbhutam*, 5.15.27–5.16.12) | ageless | AGN_C's tawny face and voice, copper-red cloth worn as a woman wears it, light on the face from below; where the feet touch, the damp dries [DESIGN]. Never comic | S32 |
+| PHL_B | CH_PRAHLADA | Prahlāda as a young father, singing (5.33.84–102) | ~40 | the face of PHL_A thirty years younger, black beard; the heavy crown taken off and set on the floor beside him; one dark cloth, bare arms made for lifting children [DESIGN] | S33 |
+| VRC_B | CH_VIROCANA | Virocana as a child who cannot sleep (5.33.84–98) | 6, then 10, then 17 | the eyes of VRC_A; no gold at six, one thin bangle at ten, bangles that he looks at by seventeen [DESIGN]. Three young actors of one face | S33 |
+| KNI_A | CH_KESHINI | Keśinī, for whom two men stake their lives (5.35.5–31). Not the Keśinī of the Nala story (KSN_A) | ~20 | a straight, unhurried look; undyed cloth with one dark-red border; hair in one plait; sleeps on a mat while the guest has the couch [DESIGN] | S33 |
 
 ## 3. New places
 
@@ -38,6 +41,11 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | LOC_INDRA_YAJNA | The hidden shore of the horse sacrifice (5.13.15–18) | an altar of new bricks on an empty beach, smoke, nobody to watch [DESIGN] | S32 |
 | LOC_KAMALA_SARAS | The lake north of Himavat, on a great island in a sea (5.14.5–8; 5.16.10–5.17.19) | a hundred yojanas each way, lotuses in five colours by the thousand, bees, birds of every kind (5.14.7–8) | S32 |
 | LOC_KAMALA_NALA | Inside the lotus stalk (5.14.9–15; 5.15.1–5; 5.16.11) | a tall green passage, pillars of water, ropes of fibre along which light walks [DESIGN, from *bisatantu*, 5.14.9] | S32 |
+| LOC_HASTINAPURA_UDYANA | The palace garden with a lotus pond and a cow-pen at its edge (5.34.13–38; 5.36.1–21) | mango trees, a flower bed, mossy steps down to the pond, sleeping swans; lit by a low moon [DESIGN] | S33 |
+| LOC_HASTINAPURA_ASHVASHALA | The king's stables (5.34.57–70) | one very long low hall, straw, horses to the end of the dark; the grooms' fire outside [DESIGN] | S33 |
+| LOC_HASTINAPURA_AYUDHAGARA | The armoury (5.34.71–83) | cold; quivers by the thousand, unstrung bows, empty armour on pegs; everything that Film 2A will use, asleep [DESIGN] | S33 |
+| LOC_HASTINAPURA_CHHAT | The palace roof (5.37–5.38; *prāsādam*, 5.38.17) | a low parapet with a creeper, the sleeping city below, the Gaṅgā beyond it, the whole sky [DESIGN] | S33 |
+| LOC_KESHINI_GRIHA | Keśinī's room (5.35.6–15) | a small bright room with one thing too big for it: a couch of gold, a gift [DESIGN] | S33 |
 
 ## 4. New extras and creatures
 
@@ -47,6 +55,8 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | CR_JRIMBHIKA | Jṛmbhikā, the Yawn (5.9.47–48): no figure; a slow ripple in the air, like warmth over a road [DESIGN] | S32 |
 | X_RITU | The six seasons in bodily form (5.11.12): six quiet attendants, one with wet hair, one with dust, one with mist, one with ripe corn, one with frost, one with mango blossom [DESIGN] | S32 |
 | X_RISHI_BEARER | The seers under Nahuṣa's litter (5.15.20–21; 5.17.8–14): old men in white and bark, hundreds of shoulders, feet that do not know how to march. The same people as the bearers of film B17 and film C04 | S32 |
+| CR_HAMSA_RISHI | The great seer, Atri's son, wandering as a swan (5.36.1–21): a very large white swan, real in every feather, with a man's old eyes; his voice is heard and the beak does not move [DESIGN] | S33 |
+| X_SADHYA | The Sādhya gods (5.36.1–3): twelve or so, standing on cloud, made of a light that takes the colour of what is near [DESIGN] | S33 |
 
 ## 5. The episodes
 
@@ -55,5 +65,6 @@ Built from `src/` by `tools/build_series.py --series 2A`. The verse range is eve
 | Ep | Title | CE | Length |
 |---|---|---|---|
 | S32 | ख़ाली सिंहासन | 5.9–5.18 | 93:10 |
+| S33 | सुख से कौन सोता है | 5.33–5.40 | 152:35 |
 
-Still to write: S33 to S43. The card ranges are in `06_Story_Design_P05-18/STORY_DESIGN_2A_Udyoga_Bhishma.md`, "Series table".
+Still to write: S34 to S43. The card ranges are in `06_Story_Design_P05-18/STORY_DESIGN_2A_Udyoga_Bhishma.md`, "Series table".

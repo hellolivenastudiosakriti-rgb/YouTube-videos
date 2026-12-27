@@ -283,6 +283,7 @@ One event, two tellings. **The first telling we film is the master.** The second
 | Indra hides in a lake | 3.99.15 (series S19.26) | 5.10.42–43; 5.14 (series S32.23, S32.41); 12.329.28 | two eyes above the water; then the lotus stalk; then Nahuṣa |
 | Vṛtra is killed | 3.99.13–14, the thunderbolt of Dadhīca's bones (series S19.24–26) | 5.10.33–38, foam at twilight (series S32.20–21); 12.273; 12.329.27 | the same giant and the same gold chain (VTR_A, VTR_B); the two deaths stay two tellings |
 | Nahuṣa's foot | 3.178.36–38 (film B17, `P2C04S16-01`) | 5.17.8–15 (film C04, `P2C07S17-02..04`; series S32.53); 13.102–103 | the litter, the jewelled foot, the falling ornaments; S32 goes on down to the head it touches |
+| Sudhanvan and Virocana | 2.61.58–80, Vidura in the full dicing hall (series S15.13–16) | 5.35.5–31, Vidura in the empty dicing hall (series S33.29–35) | the same three faces (PHL_A, VRC_A, SUD_A), the same black-stone court, the same Hindi for 2.61.78cd = 5.35.29ab; Keśinī (KNI_A) only in the second telling, where the CE gives her lines |
 | Sagara gives up Asamañjas | 3.106.10–16 (series S19.54) | 12.57.8–9 | the toy cart on the river; Bhīṣma tells it to Yudhiṣṭhira as the law of kings |
 | Bhagīratha and the Gaṅgā | 3.107–3.108 (series S19.61–66) | 12.29.56–62; 13.27.79 | the small lamp set on the water |
 | Rain comes with Ṛśyaśṛṅga | 3.113.10 (series S20.21) | 4.27.15 (film B31) | the first round drop on dust; where Yudhiṣṭhira lives "the rain falls rightly" |
