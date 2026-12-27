@@ -417,7 +417,7 @@
 | CKR_A | CH_CHITRANGADA_KURU | — | ~19 | P1 | single | P1C02 | gold diadem, red silk, a richly worked bow and bright arrows (1.95.10) |
 | GCH_A | CH_GANDHARVA_CHITRANGADA | — | ageless | P1 | single | P1C02 | pale misty garments, curved sword |
 | AMB_A | CH_AMBA | Kāśī princess | ~17 | P1,P2 | full | P1C02, P2C08 | red-and-gold bridal silk, gold ornaments, jasmine in the braid |
-| AMB_B | CH_AMBA | Tapasvinī | 18–24 | P2 | full | P2C08 | emaciated, matted hair, bark cloth, ash, burning eyes |
+| AMB_B | CH_AMBA | Tapasvinī | 18–30 | P2 | full | P2C08 | emaciated, matted hair, bark cloth, ash, burning eyes |
 | AMK_A | CH_AMBIKA | The bride | ~16 | P1,P2 | group:GRP_KASHI | P1C02, P2C08 | a princess and a bride: red-and-gold silk, gold ornaments, flowers in dark curling hair, red nails (1.96.54) [the dress is DESIGN] |
 | AMK_B | CH_AMBIKA | Rājamātā | ~61 | P1 | single | P1C03 | an old queen: dusky skin (1.96.54), white widow's silk, grey in the braid, no ornaments [DESIGN; she says "so be it" and goes to the forest, 1.119.11] |
 | AMK_C | CH_AMBIKA | The young widow (niyoga) | ~23 | P1 | group:GRP_KASHI | P1C02 | a young widow: white unbleached silk, no ornaments, dark curling hair drawn back [DESIGN] |

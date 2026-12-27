@@ -61,6 +61,15 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | RMN_A | CH_RUKMINI | Rukmiṇī on the day she is carried away (5.155.11) | under twenty | wedding red silk, a garland only half strung, gold at the wrists, long steady eyes that look ahead; her own hand on the rail of the chariot [DESIGN] | S39 |
 | BMK_A | CH_BHISHMAKA | Bhīṣmaka, "the king with the golden hair", friend of Indra (5.155.1–2) | ~55; ~90 | only a broad back in white and a hand whose hairs shine like gold in the sun; the hand is the same, old, forty years later [DESIGN] | S39 |
 | DRM_A | CH_DRUMA | Druma, lion of the Kiṁpuruṣas, on Gandhamādana (5.155.3, 7) | ageless | very tall, skin the colour of bark, clothed in leaves and bast, so still that birds sleep on his shoulder; one takes him for a tree until he opens his eyes [DESIGN] | S39 |
+| HTV_A | CH_HOTRAVAHANA | Hotravāhana the Sṛñjaya, royal seer, father of Ambā's mother (5.174.14–175.27; 176.21) | very old | thin as a staff, white hair tied in bark, bark cloth, trembling hands that become steady when he takes her on his lap; a coarse brown shawl [DESIGN] | S40 |
+| SKV_A | CH_SHAIKHAVATYA | Śaikhāvatya, old in austerity, teacher of the forest treatises (5.173.10–15) | ~85 | small, bent, bright-eyed, bark cloth; a kid goat asleep in his lap [DESIGN] | S40 |
+| AKR_B | CH_AKRTAVRANA | Akṛtavraṇa, two generations before AKR_A: Rāma's dear friend, and his charioteer in the duel (5.175.6–180.9; 185.14) | ~35 | AKR_A's face without the grey: wiry, black deerskin, an iron-tipped staff; a little afraid of horses [DESIGN] | S40 |
+| DRU_F | CH_DRUPADA | Drupada when his first child is born (5.189.2–17) | ~35 | DRU_B's face, dark beard, thinner; red-gold silk; on the hill a single wet cloth [DESIGN] | S40 |
+| PRS_B | CH_PRISHATI | The queen when Śikhaṇḍin is born (5.189.7–15) | ~25 | PRS_A's face, young; a quick eye for who is standing in the corridor; green silk, few jewels [DESIGN] | S40 |
+| PRS_C | CH_PRISHATI | The queen who answers in public (5.190.2–192.16; 193.10) | ~43 | PRS_A's face, a first white strand; the same green silk, grown darker; she opens doors that others half close [DESIGN] | S40 |
+| SKH_C | CH_SHIKHANDI | Śikhaṇḍinī as a child in a boy's clothes (5.190.1) | ~7 | SKH_A's eyes; a boy's tunic, hair tied up tight, a small bow, chalk on the fingers [DESIGN] | S40 |
+| HVN_A | CH_HIRANYAVARMAN | Hiraṇyavarman, king of Daśārṇa, "golden mail" (5.190.10–193.28) | ~50 | broad, loud and warm-hearted; mail of gold; eyes that fill before he shouts [DESIGN] | S40 |
+| HVD_A | CH_DASHARNA_KANYA | His daughter, Śikhaṇḍin's bride (5.190.8–14; 193.28); the CE gives no name | ~17 | wedding yellow, later plain cotton; a bowl of milk in her hands [DESIGN] | S40 |
 
 ## 3. New places
 
@@ -102,6 +111,9 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | LOC_HARANA_MARGA | The plain by a river, on the road by which Rukmiṇī was carried away (5.155.11–15) | short grass, pale earth, a slow river on one side; on it two wheel-ruts, straight to the horizon. The CE names no river. Here LOC_BHOJAKATA will stand [DESIGN] | S39 |
 | LOC_BHOJAKATA | Bhojakaṭa, "on the very spot where he was beaten" (5.155.15–16; 2.28.40) | a strong new city of brick and dark timber, elephant yards and horse lines inside the walls, a hundred courtyards; in the middle of the paved square two ruts of bare earth that nobody may fill; at the north gate a row of a hundred clay pots, waist-high [DESIGN] | S39 |
 | LOC_MAURAVA_PASHA | The valley of Mura's nooses before Naraka's stronghold (5.155.8; 5.47.74–79) | black rock, and across the valley thousands of black ropes with edges like razors; wind whistles in them; behind them a door in the cliff [DESIGN] | S39 |
+| LOC_TAPASA_VANA | The ascetics' grove outside Śālva's city (5.173.9–177.22) | low huts, one fire in the middle, mats, drying bark cloth, tall quiet trees; from its edge one sees the city gate, small [DESIGN] | S40 |
+| LOC_VATSABHUMI | The land of the Vatsas and the river Ambā (5.187.23–40) | pale plain, villages on high ground; through it a crooked bed, dry sand and stones for eight months, in the rains a brown wall of water with long dark backs in it | S40 |
+| LOC_DASHARNA | The hall of the king of Daśārṇa (5.190.9–191.9) | red stone, elephant pillars, gold wherever the hand falls; a house where people laugh loudly [DESIGN] | S40 |
 
 ## 4. New extras and creatures
 
@@ -129,6 +141,12 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | X_DVARA_STRI | The woman at the last pot [DESIGN]: about forty, a grey shawl, folded arms; she does not count, she listens | S39 |
 | X_GRANTHI_LEKHAKA | The tally-keepers of the two camps [DESIGN]: a thin man on a mat with a thick cord on his knee, one knot for each akṣauhiṇī: seven here, eleven there | S39 |
 | X_NARAKA_STRI | The women behind the door in Naraka's cliff (5.155.9): many ages, plain cloth, eyes narrowed at the light; shown walking out, never as treasure | S39 |
+| X_BHISHMA_SUTA | Bhīṣma's charioteer in the duel, "my friend" (5.179.12; 181.1; 183.3–5): about fifty, brown, small, sure hands, a habit of whispering to horses; he is given no name in the CE | S40 |
+| X_BHRIGU_PITARA | Rāma's fathers, Ṛcīka before them (5.186.9–30): a row of old men with one nose, one brow, one matted knot of hair; each one step farther back in the light [DESIGN] | S40 |
+| X_DHATRI | The nurses of Daśārṇa (5.190.14–15): three stout women in red cotton, always together | S40 |
+| X_DASHARNA_DUTA | The messengers of Daśārṇa: a chamberlain (5.190.19–191.9), then a learned Brahmin, the king's own priest (5.193.13–20) | S40 |
+| X_GUPTACHARA | Bhīṣma's spies in Drupada's city, "like idiots, blind and deaf" (5.187.13; 193.58): a laughing fool, a blind singer, a deaf beggar; ordinary faces one has seen before | S40 |
+| X_YAKSHA_GANA | Kubera's yakṣas (5.193.33–47): many sizes, leaf, bark and bronze; all of them know, and nobody wants to say it [DESIGN] | S40 |
 
 ## 5. The episodes
 
@@ -144,5 +162,6 @@ Built from `src/` by `tools/build_series.py --series 2A`. The verse range is eve
 | S37 | पल भर की लपट | 5.131–5.134 | 65:35 |
 | S38 | जो राजा नहीं बने | 5.145–5.147 | 67:15 |
 | S39 | उन्नीसवीं सेना | 5.155 | 38:55 |
+| S40 | आधी नदी | 5.170–193 | 181:30 |
 
-Still to write: S40 to S43. The card ranges are in `06_Story_Design_P05-18/STORY_DESIGN_2A_Udyoga_Bhishma.md`, "Series table".
+Still to write: S41 to S43. The card ranges are in `06_Story_Design_P05-18/STORY_DESIGN_2A_Udyoga_Bhishma.md`, "Series table".

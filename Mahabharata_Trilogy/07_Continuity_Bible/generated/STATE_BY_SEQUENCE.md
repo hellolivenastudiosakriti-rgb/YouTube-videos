@@ -2463,7 +2463,7 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 | DRO_C | Drona · Ācārya | ~84 |
 | GNG_A | Ganga · Devī | ageless |
 | AMB_A | Amba · Kāśī princess | ~17 |
-| AMB_B | Amba · Tapasvinī | 18–24 |
+| AMB_B | Amba · Tapasvinī | 18–30 |
 | AMK_A | Ambika · The bride | ~16 |
 | AML_A | Ambalika · The bride | ~15 |
 | SLV_A | Shalva · — | ~30 |

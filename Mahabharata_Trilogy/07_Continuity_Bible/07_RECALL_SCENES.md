@@ -298,6 +298,15 @@ One event, two tellings. **The first telling we film is the master.** The second
 | "How should I say: I am afraid" | 5.155.32 (series S39.16), one bell | 6.33.35, 49–50 (film C31) | the same bell; the same friend hears both |
 | Not without killing him | 5.155.12 Rukmin (series S39.7) | 5.188.5 Ambā (series S40); 8.22.32 Karṇa; 8.50.34 Arjuna (film 3A) | the same vow; only Rukmin comes back from it |
 | Seven and three | 5.19.13, 27: seven and eleven armies (film C05); 5.155.38 (series S39.22) | 10.9.47 (film 3A) | the lamps of two camps, and then ten |
+| With his arrow raised | 5.170.1 (film C24.3; series S40.2); 5.178.27 (series S40.29) | 5.187.31 Ambā; 6.114 (film C44–C46); 13.154.30 Kṛṣṇa to Gaṅgā (film 3B) | *udyateṣu*: for his guru he found a rule that lets him strike; for Śikhaṇḍin none |
+| He does not look at her | 5.170–5.187 (series S40: silk, ash, hands, never the face) [DESIGN]; `P2C08S33-08` | 5.193.61; 6.114 (film C44–C46) | "not even for a moment": the vow is older than the war; only with his eyes shut does he turn to her |
+| Held in the air | 5.183.12–13 (`P2C08S30-08`; series S40.44); 5.184.9 | 1.91.18–22 (`P1C01S04-01`); 6.114.34–38, 84 (film C44–C46) | the eight hold up their own body; on the tenth day the arrows do it |
+| The blessing refused, and given | 5.180.12–17 (`P2C08S30-04` to `-06`; series S40.36) | 6.41.33–34 (film C33) | Rāma: "I do not wish you victory"; Bhīṣma to Yudhiṣṭhira: "win" |
+| Marutta's verse | 5.178.24 (series S40.29) | 12.57.7; 12.138.48 (film 3B; series 3B) | "must be punished"; then "may be left" |
+| Like idiots, blind and deaf | 5.187.13; 5.193.58 (series S40.55, S40.80) | 12.69.8 (series 3B) | he teaches Yudhiṣṭhira, as a rule, what he once did about one girl |
+| Asleep or dead, the same | 5.184.16 (series S40.46), Aśvatthāman listening [BRIDGE] | 10.1–10.8 (film 3A) | the night among the sleepers |
+| Sthūṇa gets his form back | 5.193.46 (series S40.78) | 10.8.60 (film 3A) | the curse ends when Śikhaṇḍin is killed in battle; the CE does not show the yakṣa again. One shot, if at all: a white house, a door that opens [DESIGN] |
+| The river mourns | 5.179.22–5.187.36 (series S40.33–S40.57) | 13.154.18–34 (film 3B) | Kāśī and Rāma's duel in his mother's own mouth; "not Śikhaṇḍin: Arjuna" |
 | Duryodhana in Rasātala | 3.239.25–3.240.28 (film B19, `P2C04S38`) | 5.103.38 (film C15, `P2C07S65-05`; series S35.15, S35.36) | "as the Lord made me", the hand on the thigh; he told nobody (3.240.34) |
 | The reed in a boy's hand | 1.57.78; 1.101.24 (film A06, `P1C02S26-01`) | 5.44.4 (series S34.23) | a child's fingers and one thin bright reed; Vidura's palm closes and he does not know why |
 | The person the size of a thumb | 3.281.16 (film B21, `P2C05S09-06`; series S31.37) | 5.45.24 (series S34.36) | the same height, two arms, two legs; there a small flame, here a man of reed |

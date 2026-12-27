@@ -355,7 +355,7 @@ These people have one look, or two far apart. The window is what matters.
 | CKR_A | 1.95.1 – 1.95.11 | -37 | ~19 | |
 | GCH_A | 1.95.6 – 1.95.11 | — | ageless | |
 | AMB_A | 1.96.1 – 1.96.51 ; 5.170.9 – 5.187.17 | -31 | ~17 | |
-| AMB_B | 5.187.10 – 5.188.18 | -30 to -24 | 18–24 | |
+| AMB_B | 5.187.10 – 5.188.18 | -30 to -18 | 18–30 | "twelve years" (5.187.22), then the fords and the river (187.23–40) |
 | AMK_A | 1.96.1 – 1.96.56 ; 5.170.9 – 5.170.13 | -31 | ~16 | Her seven years as a wife end here |
 | AMK_C | 1.96.57 – 1.100.30 | -24 | ~23 | The widow; the niyoga |
 | AMK_B | 1.117.1 – 1.119.12 | 14 | ~61 | |
