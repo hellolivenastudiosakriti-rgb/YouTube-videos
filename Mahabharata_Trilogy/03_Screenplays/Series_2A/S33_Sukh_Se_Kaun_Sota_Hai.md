@@ -2667,7 +2667,7 @@ Many of the best-known "Vidura-nīti" lines are star passages. This table is for
 | ***0240** | Seven faults of students | Star passage |
 | *0166, *0167, *0169, *0171, *0173, *0177, *0182, *0185 to *0189, *0191, *0192, *0199, *0201 to *0203, *0205, *0206, *0211, *0215 to *0219, *0221 to *0223, *0225 to *0230, *0232 to *0236, *0241, *0242 | Link lines, second versions and fillings | Star passages |
 | **App. I, no. 1** | The six doors by which counsel leaks out | Appendix. The CE's lines on counsel are 5.38.15–19 |
-| Known from elsewhere | The answer to the riddle of 5.33.43 as commentators give it; Vidura as Yama under a curse, said aloud on this night; Vidura breaking his bow | None is in 5.33–5.40. (His birth from the curse is CE, 1.101.25–27, series S06) |
+| Known from elsewhere | The answer to the riddle of 5.33.43 as commentators give it; Vidura as Yama under a curse, said aloud on this night; Vidura breaking his bow | None is in 5.33–5.40. (His birth from the curse is CE, 1.101.25–27, series S10) |
 
 ## 7. [BRIDGE] and [DESIGN]
 

@@ -29,6 +29,16 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | PHL_B | CH_PRAHLADA | Prahlāda as a young father, singing (5.33.84–102) | ~40 | the face of PHL_A thirty years younger, black beard; the heavy crown taken off and set on the floor beside him; one dark cloth, bare arms made for lifting children [DESIGN] | S33 |
 | VRC_B | CH_VIROCANA | Virocana as a child who cannot sleep (5.33.84–98) | 6, then 10, then 17 | the eyes of VRC_A; no gold at six, one thin bangle at ten, bangles that he looks at by seventeen [DESIGN]. Three young actors of one face | S33 |
 | KNI_A | CH_KESHINI | Keśinī, for whom two men stake their lives (5.35.5–31). Not the Keśinī of the Nala story (KSN_A) | ~20 | a straight, unhurried look; undyed cloth with one dark-red border; hair in one plait; sleeps on a mat while the guest has the couch [DESIGN] | S33 |
+| DMB_A | CH_DAMBHODBHAVA | The king who asks every morning (5.94.5–35) | ~45 | big, handsome, bored; oiled curls, too many rings, a very good morning voice; at the end the same man without the rings [DESIGN]. The gold-wire king of film C15.3 | S35 |
+| NRA_B | CH_NARA | Nara, the ascetic on Gandhamādana (5.94.17–34) | ageless | the film's Arjuna face, thin with hunger and thirst, veins standing out, dried by cold, wind and sun (5.94.18); bark, matted hair; knees that crack | S35 |
+| NRY_D | CH_NARAYANA | Nārāyaṇa, the ascetic beside him (5.94.18–34) | ageless | the film's Kṛṣṇa face, as thin as his friend; bark, matted hair; says almost nothing | S35 |
+| NRY_E | CH_NARAYANA | Viṣṇu, four-armed, a guest in Indra's hall (5.102.22–5.103.30) | ageless | the arms and voice of NRY_A, yellow silk, the discus at rest; in this episode the face is not shown, only the dark right hand, open on the arm of the seat [DESIGN] | S35 |
+| KNV_C | CH_KANVA | Kaṇva in the Kuru hall (5.95–5.103): the very old seer of film C15.4 | ancient | so old that people think he is asleep; bark cloth; speaks with his eyes shut and points with his chin; very light, very clear eyes, seen only at 5.103.31 [DESIGN] | S35 |
+| SDH_A | CH_SUDHARMA | Sudharmā, Mātali's wife (5.95.19–21) | ageless, ~45 | a calm face, sleeves tied back, flour or straw on her hands [DESIGN] | S35 |
+| GNK_A | CH_GUNAKESHI | Guṇakeśī, Mātali's only daughter (5.95.12–13) | ~20 | beautiful and busy: plain cloth, dust on the forehead, a needle and a rein in her hands, her father's raised eyebrow [DESIGN]. Never shown as an exhibit | S35 |
+| PKR_A | CH_PUSHKARA_VARUNA | Puṣkara, Varuṇa's son (5.96.11–12). Not Nala's brother | ~25 | large lotus eyes, sea-green cloth, courteous, and already chosen | S35 |
+| SUM_A | CH_SUMUKHA | Sumukha of Airāvata's house (5.101.19–5.102.28) | ~22 | a nāga in a man's form with a faint sheen of scales at the temples, pearl at the ear, pale grey silk; very still; holds his grandfather's stick; charcoal on one finger. He does not smile until 5.102.28 [DESIGN] | S35 |
+| ARK_A | CH_ARYAKA | Āryaka, his grandfather (5.101.19–5.102.29) | ~75 | white-haired nāga, stooped, shell ornaments worn thin; a face that can be glad and wretched at once (5.102.12) | S35 |
 
 ## 3. New places
 
@@ -47,6 +57,12 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | LOC_HASTINAPURA_CHHAT | The palace roof (5.37–5.38; *prāsādam*, 5.38.17) | a low parapet with a creeper, the sleeping city below, the Gaṅgā beyond it, the whole sky [DESIGN] | S33 |
 | LOC_KESHINI_GRIHA | Keśinī's room (5.35.6–15) | a small bright room with one thing too big for it: a couch of gold, a gift [DESIGN] | S33 |
 | LOC_YOGI_DARSHANA | What the yogins see: the space of the hymn (5.45.1–21) | no place: one unbroken move of the camera out of a lamp flame, through sun, water, wheel, river, tree and swan, back into the same room. No face, figure or symbol is ever shown for the one who is praised [DESIGN] | S34 |
+| LOC_MATALI_GRIHA | Mātali's house, behind the great houses of heaven (5.95.12–21; 5.102.28) | a charioteer's house: a thousand reins on the wall, straw, a low bench, a window on the stables [DESIGN] | S35 |
+| LOC_VARUNA_KOSHA | Varuṇa's treasury under the water (5.96.14–24) | walls of standing water; racks of the daityas' weapons without an end; the fire awake in the lake; the discus; the knotted bow with gods on guard; the house of the umbrella, where unseen water falls | S35 |
+| LOC_PATALA | Pātāla, at the navel of the nāgas' world (5.97) | under the floor of all the seas, which is its sky; pillars of falling water; a square, a pit of fire, a corner of red dark (the same as LOC_UNDERWORLD of film B19); one still pool | S35 |
+| LOC_SUPARNA_LOKA | The world of Garuḍa's people (5.99) | a sky inside the earth; cliffs with nests as big as villages; a wind that never stops because it comes from wings [DESIGN] | S35 |
+| LOC_RASATALA | Rasātala, the seventh floor (5.100) | knee-high grass, a light without a sun, no wind; a lake of milk ringed with foam like flowers; four hills that are cows | S35 |
+| LOC_BHOGAVATI | Bhogavatī, Vāsuki's city (5.101–5.102) | a city as fine as Amarāvatī, lit by jewels on heads; broad streets; above it Śeṣa and the underside of the earth; Āryaka's old plain house of shell | S35 |
 
 ## 4. New extras and creatures
 
@@ -59,6 +75,10 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | CR_HAMSA_RISHI | The great seer, Atri's son, wandering as a swan (5.36.1–21): a very large white swan, real in every feather, with a man's old eyes; his voice is heard and the beak does not move [DESIGN] | S33 |
 | X_SADHYA | The Sādhya gods (5.36.1–3): twelve or so, standing on cloud, made of a light that takes the colour of what is near [DESIGN] | S33 |
 | CR_APAKSHAKA | The wingless ones who come to the golden-leaved fig tree (5.45.9): small human figures the size of a hand, afraid, arms spread, falling slowly; at the touch of a leaf they become birds, every one a different kind [DESIGN] | S34 |
+| CR_HAYASHIRAS | The golden horse's head that rises at every turn of the moon (5.97.5): as large as a mountain, eyes shut, rivers running from the mane | S35 |
+| CR_ANDA | The egg on the water, whose father and mother nobody knows (5.97.17–19): as large as a house, burning like gold, one slow beat inside | S35 |
+| CR_SURABHI | Surabhi, mother of cows (5.100.1–13), with her four daughters who hold up the quarters: white, lying down, as large as a snow hill, breathing | S35 |
+| X_PHENAPA | The foam-drinkers (5.100.5–6): very light, very cheerful old munis, knee-deep in milk | S35 |
 
 ## 5. The episodes
 
@@ -69,5 +89,6 @@ Built from `src/` by `tools/build_series.py --series 2A`. The verse range is eve
 | S32 | ख़ाली सिंहासन | 5.9–5.18 | 93:10 |
 | S33 | सुख से कौन सोता है | 5.33–5.40 | 152:35 |
 | S34 | घास का बाघ | 5.41–5.45 | 71:35 |
+| S35 | एक भुजा का भार | 5.94–5.103 | 72:45 |
 
-Still to write: S35 to S43. The card ranges are in `06_Story_Design_P05-18/STORY_DESIGN_2A_Udyoga_Bhishma.md`, "Series table".
+Still to write: S36 to S43. The card ranges are in `06_Story_Design_P05-18/STORY_DESIGN_2A_Udyoga_Bhishma.md`, "Series table".
