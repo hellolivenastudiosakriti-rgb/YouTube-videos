@@ -648,6 +648,7 @@ BH-07-08 · Title · TAG · CE ref
 - Lines (CE): Yudhiṣṭhira: "Kṛṣṇa, look at Bhīṣma, the great bowman, burning my army with his arrows like fire the dry grass in summer" (46.4, sense). "Angry Yama can be beaten, and he of the thunderbolt, Varuṇa with his noose, or Kubera with his mace" (46.7), "but not Bhīṣma. So I am sunk in the deep water of Bhīṣma, without a boat" (46.8, sense) "through the weakness of my own mind, having met Bhīṣma. I shall go to the forest, Govinda; it is better for me to live there" (46.9, sense) "than to give these kings to Bhīṣma, to death" (46.10). "For my sake, out of love for a brother, they lost kingdom and joy. I hold life dear; life is hard to get today" (46.13). "With what is left of life I will do hard penance; I will not have these friends killed in battle, Keśava" (46.14). "I see the left-handed archer in this battle as if he stood in the middle" (46.16). "Bhīma alone fights with all his strength, with the might of his arms only, remembering the kṣatriya's law" (46.17). "One man knows the weapons, this friend of yours, and he too overlooks us, burned by Bhīṣma and by great-souled Droṇa" (46.20).
 - He sits long, thinking, his mind turned inward, struck by grief (46.25).
 - Film: Arjuna is in the room. "As if he stood in the middle": the place where he sat down that morning. He does not answer. ⚠ Pair of the ninth night (103.13–24): 46.12ab = 103.21ab, 46.13cd = 103.23ab.
+- Film: C35.1.
 
 **BH-06-02 · "I am the end of Droṇa"** · `MAIN` · CE 6.46.26–40
 - Kṛṣṇa speaks, cheering all the Pāṇḍavas (46.26).
@@ -656,35 +657,42 @@ BH-07-08 · Title · TAG · CE ref
 - Lines (CE): Dhṛṣṭadyumna: "I am the end of Droṇa, Pārtha, made so by Śambhu long ago" (46.36). He rises and they shout (46.38).
 - Yudhiṣṭhira names the array: **Krauñcāruṇa**, told by Bṛhaspati to Indra (46.39–40).
 - ⚠ Not CE: a new consecration that night (*0155). He became general in 5.154.
+- Film: C35.1.
 
 **BH-06-03 · The heron at dawn; the banner on the sun's road** · `MAIN` (image) · CE 6.46.41–56, 6.47
 - At dawn Arjuna stands in front of all; his banner moves on the sun's road, wonderful, made by Viśvakarman at Indra's order, and seems to dance (46.41–44). Head Drupada, eyes Kuntibhoja and the Cedi king, back Yudhiṣṭhira, wings Bhīma and Dhṛṣṭadyumna (46.45–54). They wait for the sun (46.55).
 - Duryodhana goes to the teacher and all the great cars and speaks to cheer them: one by one you could kill Pāṇḍu's sons with their army, how much more together (47.1–5); then the same verse as on the first morning (47.6 = 23.10); let all guard Bhīṣma (47.9). The counter-array (47.10–21).
 - The conches again (47.22–29 = 23.12–19, nearly).
 - Film: the second morning in half the time of the first: the same six conches, no question, no Gītā.
+- Film: C35.2.
 
 **BH-06-04 · "Take care, Dhanaṃjaya"** · `MAIN` (short) · CE 6.48.1–33
 - The array shakes under Bhīṣma's rain (48.7–11).
 - Lines (CE): Arjuna: "Go where the grandfather is" (48.12, sense). "This Bhīṣma, in full anger, will surely destroy my army, Vārṣṇeya, bent on Duryodhana's good" (48.13).
 - Lines (CE): Kṛṣṇa: "Take care, Dhanaṃjaya. Here I bring you, hero, to the grandfather's car" (48.16).
 - White horses like cranes, the great ape (48.18). They pierce him; he stands like a pierced hill (48.23–26). He plays with his bow, making great car-fighters his target (48.33).
+- Film: C35.2.
 
 **BH-06-05 · "Shame on the law of the kṣatriya"** · `MAIN` · CE 6.48.34–47
 - Lines (CE): Duryodhana: "This strong son of Pāṇḍu, with Kṛṣṇa, while all the armies strive, father, cuts our root, though you live, Gāṅgeya, and Droṇa, best of car-fighters" (48.35, sense). "Because of you this Karṇa too, the great car-fighter, has laid down his weapon and does not fight Pārtha in battle, he who always wants my good" (48.36). "So act, Gāṅgeya, that Phalguna is killed" (48.37).
 - Lines (CE): Bhīṣma: "Shame on the law of the kṣatriya" (48.37). He says it and drives at Pārtha's car.
 - Both with white horses; the kings roar like lions (48.38).
 - Film: four words and the whip. Pairs: 92.9 and 103.49, "shame on living by the kṣatriya's trade".
+- Film: C35.2.
 
 **BH-06-06 · Nobody can tell them apart** · `MAIN` · CE 6.48.48–70
 - They play, hitting each other's horses, banners, shafts, wheels (48.48). Bhīṣma strikes Vāsudeva with three arrows between the breasts; he shines like a kiṃśuka in flower (48.49–50). Arjuna hits Bhīṣma's driver with three (48.51). Circles, going and coming back (48.53).
 - No one sees a difference between them. The Kurus know Bhīṣma only by his sign, the Pāṇḍavas know Pārtha only by his (48.57–58); as no one sees a fault in a man who stands in dharma (48.60).
 - The gods and seers say to each other: such a fight there will never be again; Bhīṣma cannot be beaten by Pārtha, nor Pārtha by Bhīṣma (48.62–66).
 - Film: match the two cars, the two white teams, the two bows, frame by frame. Only the palm and the ape tell them apart.
+- Narration (CE), exact: "Nobody saw any difference between the two" (48.57). "The Kauravas knew Bhīṣma only by his sign, and Pāṇḍu's sons knew Pārtha only by his" (48.58).
+- Film: C35.2.
 
 **BH-06-07 · Droṇa and the man born to kill him** · `MAIN` (short) · CE 6.49
 - Dhṛtarāṣṭra: fate is higher than manhood, if Bhīṣma does not get past the Pāṇḍava (49.2). Droṇa kills driver and horses (49.5–6); Dhṛṣṭadyumna, laughing: "Stand! stand!" (49.7). An arrow like Death's rod comes; he stands alone like a hill and cuts it (49.9–12). Spear, mace: cut (49.14–21).
 - Without a car he runs at Droṇa with a bright shield of a hundred moons and a sword, like a lion at a rutting elephant (49.29–31, sense). Arrows hold him; he turns them with the shield (49.33–34). Bhīma takes him on another car (49.35–36). Duryodhana sends the king of the Kaliṅgas at Bhīma (49.37–40).
 - Film: plant of 7.164. Droṇa fights the boy he taught (23.3).
+- Film: C35.3.
 
 **BH-06-08 · Bhīma alone against Kaliṅga: sword and star-shield** · `MAIN` (one minute) · CE 6.50.1–78
 - The Cedis leave him; he stays on the strength of his own arms (50.15–16). Śakradeva kills his horses; from the standing car he throws the mace and kills him (50.18–22).
@@ -692,6 +700,8 @@ BH-07-08 · Title · TAG · CE ref
 - His driver, here called Aśoka, brings him a car (50.64). He kills Śrutāyus, king of the Kaliṅgas, his two wheel-guards Satya and Satyadeva, and Ketumat (50.68–70).
 - ⚠ CE knot: Aśoka only here; Viśoka in 60.8; 73.18; 91.71; 109.23. The film calls him Viśoka.
 - Film: rhythm, dust, shields; the CE's own list of sword figures for the action crew. No gore.
+- Narration (CE), exact: "Bhīmasena was seen moving in many ways": the eight figures of the sword (50.45). Eight, not six: *saṃpāta* and *samudīrya* close the verse.
+- Film: C35.3.
 
 **BH-06-09 · "Except Bhīma and Sātyaki": the friends** · `MAIN` · CE 6.50.79–115
 - Śikhaṇḍin and Yudhiṣṭhira's men come up; Dhṛṣṭadyumna takes his back (50.80–85, sense). To the prince of Pāñcāla nobody in the world is dearer than Bhīma and Sātyaki, except his own breath (50.86, sense).
@@ -700,17 +710,22 @@ BH-07-08 · Title · TAG · CE ref
 - Dhṛṣṭadyumna takes Bhīma on his car (50.109). Bhīma embraces him, then meets Sātyaki (50.110).
 - Lines (CE): Sātyaki: "By good fortune the king of the Kaliṅgas and prince Ketumat, and Śakradeva of Kaliṅga, and the Kaliṅgas are killed in battle" (50.112). "By the strength of your own arms the great array of the Kaliṅgas, full of elephants, horses and cars, was crushed by you alone" (50.113, sense).
 - He runs from car to car and embraces him (50.114).
+- Lines (CE), added for C35: the Kuru soldiers: "This is Time, in Bhīma's form, fighting with the Kaliṅgas" (50.96).
+- These three friends fall out over Droṇa's death: Sātyaki takes up his mace against Dhṛṣṭadyumna, and Bhīma holds him in his arms (7.169.41–45, 60; Film 2B).
+- Film: C35.4.
 
 **BH-06-10 · Two cousins; two fathers; the first sunset Bhīṣma asks for** · `MAIN` (short) · CE 6.51
 - Late afternoon (51.1). Dhṛṣṭadyumna against Aśvatthāman, Śalya, Kṛpa; Abhimanyu comes to him (51.2–7). **Lakṣmaṇa, Duryodhana's son, against Abhimanyu**: "he pierced his brother" (51.8–13). Duryodhana comes for his son; Arjuna for his (51.14–17). Darkness of arrows (51.21–22).
 - Lines (CE): Bhīṣma: "This hero, Pāṇḍu's strong son, together with Kṛṣṇa, does with the armies as Dhanaṃjaya must do" (51.37). "He cannot be beaten today in battle in any way" (51.38, sense). "And here the sun reaches the best of western hills" (51.40, sense). "I think the time has come to call back, bull among men. Our fighters are tired and afraid; they will not fight in any way" (51.41). He says it to Droṇa as if smiling (51.36).
 - Film: PLANT for 7.45, where these two boys meet again.
+- Film: C35.5.
 
 ## Act 7 · The third day; the wheel (CE 6.52–6.55)
 
 **BH-07-01 · Garuḍa and the half-moon** · `MENTION` · CE 6.52, 6.53
 - Dawn. Bhīṣma lays out the Garuḍa: himself the beak, Droṇa and Kṛtavarman the eyes, Duryodhana the back (52.1–9). The Pāṇḍavas answer with the half-moon: Bhīma on the right horn, Arjuna on the left, whose guard is Janārdana, the guard of the whole world (52.10–17).
 - Men fight by guess, by signs, by calling names and clans (53.6). Neither array breaks (53.7–8). Blood lays the dust and all directions become clear (53.22).
+- Film: C36.1 (one image).
 
 **BH-07-02 · Duryodhana faints; "then you should have told me before"** · `MAIN` · CE 6.54
 - Sātyaki loses his car, jumps on Abhimanyu's (54.8–9). Ghaṭotkaca fights better than his father (54.14). Bhīma, laughing, hits Duryodhana in the heart; he sinks down on the seat, senseless; his driver takes him from the field (54.15–17). The army breaks under Bhīṣma's and Droṇa's eyes (54.20–21). Duryodhana turns it, like the sea filling at moonrise (54.27–30).
@@ -718,6 +733,7 @@ BH-07-08 · Title · TAG · CE ref
 - Bhīṣma laughs again and again and rolls his eyes in anger (54.39).
 - Lines (CE): Bhīṣma: "Many times, king, I have told you a true and good word: the Pāṇḍavas cannot be beaten in battle, not even by the gods with Vāsava" (54.40). "But what can be done by me, an old man, today, best of kings, I will do as far as I am able. Look on now, with your kin" (54.41). "Today I will hold back all Pāṇḍu's sons, with their army and their kinsmen, before your eyes, while the whole world looks on" (54.42, sense).
 - Drums and conches, joy (54.43–44).
+- Film: C36.1. He sits down in "the lap of the car" (*niṣasāda rathopasthe*, 54.16), as Arjuna did (23.47).
 
 **BH-07-03 · "They saw only the arrows"** · `MAIN` · CE 6.55.1–39
 - Most of the forenoon is gone; the Pāṇḍavas are glad of having won (55.3).
@@ -725,12 +741,16 @@ BH-07-08 · Title · TAG · CE ref
 - Bhīṣma dances on his car like a whirling firebrand (55.21). They see him in the east and turn, and he is in the west; in the north, and again in the south (55.23–24). No one can look at him; they see only the arrows (55.25). "Whoever came at Bhīṣma, for a moment I saw him; then he is seen lying on the ground" (55.31, sense): Sañjaya.
 - Father killed son and son father (55.37). They run with loosened mail and flying hair (55.38), like a herd of cows gone mad (55.39).
 - Film: one old man in white, by editing alone: four quarters, four appearances, no trick of light.
+- Lines (CE), added for C36: a fallen man: "Father, brother, friend, kinsman, uncle, do not leave me!" (55.17).
+- Narration (CE), exact: Sañjaya: "Whoever came at Bhīṣma, for a moment I saw him; then he is seen lying on the ground" (55.31).
+- Film: C36.2.
 
 **BH-07-04 · "Now the hour has come that you longed for"** · `MAIN` · CE 6.55.40–47
 - Kṛṣṇa holds the car (55.40).
 - Lines (CE): Kṛṣṇa: "This is the time that has come, Pārtha, the one you longed for. Strike him, tiger among men, if you do not lose yourself in confusion" (55.41). "What you said once, hero, at the meeting of the kings: 'Dhṛtarāṣṭra's soldiers, all, led by Bhīṣma and Droṇa'" (55.42) "'and their followers I shall kill, who fight me in battle': make that word true, son of Kuntī" (55.43, sense).
 - Lines (CE): Arjuna: "Drive the horses where Bhīṣma is, plunging into this sea of an army" (55.46).
 - ⚠ Pair: 102.30–34 says it again, almost word for word. Arjuna's answer changes (102.36–37).
+- Film: C36.3.
 
 **BH-07-05 · "Good, Pārtha! I am pleased, my son"** · `MAIN` · CE 6.55.48–72
 - Bhīṣma covers the car with arrows until it cannot be seen (55.49–50). Vāsudeva, not shaken, drives the wounded horses (55.51). Arjuna cuts his bow; in the wink of an eye he strings another; Arjuna cuts that too (55.52–54).
@@ -739,11 +759,13 @@ BH-07-08 · Title · TAG · CE ref
 - **Kṛṣṇa sees Bhīṣma's strength and the softness of Pārtha's fighting** (55.63). He cannot bear it (55.66). He thinks: in one day Bhīṣma could destroy gods and demons (55.67); Arjuna, struck by sharp arrows, does not know in the battle what he must do, out of respect for Bhīṣma (55.70); so today I will kill Bhīṣma for the Pāṇḍavas; I will take this load from them (55.69).
 - Darkness of arrows, smoky winds (55.72).
 - Film: 55.66–70 is thought, not speech: play it on his face and the reins.
+- Film: C36.3.
 
 **BH-07-06 · "Let those who go, go"** · `MAIN` · CE 6.55.73–85
 - Droṇa, Vikarṇa, Jayadratha, Bhūriśravas, Kṛtavarman, Kṛpa and many peoples close on Arjuna at Bhīṣma's order (55.73–75). Sātyaki comes to help him (55.76–77).
 - Lines (CE): Sātyaki: "Where will you go, kṣatriyas? This is not the dharma of good men, told of old by the ancients. Do not leave your own promise, heroes; keep your own hero's law" (55.79, sense).
 - Lines (CE): Kṛṣṇa: "Those who go, let them go, hero of the Śinis; those who stand, let them go too. See Bhīṣma thrown down from his car today, and Droṇa in battle with his people, by me" (55.82, sense). "So I take the fierce wheel and will carry off the breath of him of the great vow" (55.83, sense). "I will kill all Dhṛtarāṣṭra's sons and the chief kings who are on their side, and today, glad, I will give the kingdom to king Ajātaśatru" (55.85, sense).
+- Film: C36.4.
 
 **BH-07-07 · The wheel** · `MAIN` · CE 6.55.86–95
 - He lifts on his arm the wheel with the fair navel, bright as the sun, its edge a razor, lets go the horses and leaps from the car (55.86). The earth shakes under his feet; he runs at Bhīṣma like a lion at an elephant (55.87). The hanging end of his **yellow cloth** shines like lightning in a cloud (55.88). The wheel is a lotus, his arm the stalk (55.89–90). All beings cry out, thinking the end of the Kurus has come (55.91).
@@ -751,6 +773,8 @@ BH-07-08 · Title · TAG · CE ref
 - Lines (CE): Bhīṣma: "Come, come, lord of gods, dwelling of the world! Honour to you, who hold Śārṅga and the wheel. Throw me down by force, lord of the world, from this best of cars, refuge of beings, in battle" (55.94). "If I am killed by you today, Kṛṣṇa, it is my good, in the other world and in this one. I am honoured, lord of the Andhakas and Vṛṣṇis, hero, by the three worlds, by your coming at me" (55.95).
 - ⚠ Not CE: the wheel comes to his hand by a thought (*0201); any argument between the two (*0204); a chariot wheel; "you have broken your vow". The CE says nothing of the vow here; what he said is 5.7.17.
 - Film: the wheel must be the discus. The vow is one look: the audience remembers UD-01-09.
+- "Lord of gods, dwelling of the world" (*deveśa jagannivāsa*, 55.94) are Arjuna's words before the vision (33.25, 45): Bhīṣma needs no divine eye.
+- Film: C36.4.
 
 **BH-07-08 · The tenth step** · `MAIN` · CE 6.55.96–103
 - Arjuna leaps from the car, runs after him and seizes him round both arms (55.96). Kṛṣṇa, in great anger, carries him along as a storm carries a single tree (55.97). With all his strength, holding fast at the feet, he stops him, somehow, at the tenth step (55.98).
@@ -759,10 +783,13 @@ BH-07-08 · Title · TAG · CE ref
 - Janārdana hears the promise and the pact; his mind is glad; he climbs the car again with the wheel (55.101). He takes the reins and blows Pāñcajanya (55.102): neck-chain, armlets, earrings flung about, **dust scattered on the curled lashes of his eyes**; the Kurus cry out at the sight (55.103).
 - ⚠ CE knot: *viṣṭabhya … pādau* (55.98; 102.64): he holds Kṛṣṇa's feet, or plants his own. Stage it so that both are true.
 - Film: ten steps, counted by sound. Pair: 102.62–64.
+- Film: C36.5.
 
 **BH-07-09 · "By the strength of his own arms": the march with torches** · `MAIN` (short) · CE 6.55.104–132
 - Arjuna lets go the Māhendra weapon (55.110–111). A river like Vaitaraṇī (55.121–125). Dusk; the Kurus go back, with thousands of burning brands and shining lamps (55.128, 132). They talk of it all the way: Śrutāyus, Durmarṣaṇa, Citrasena, Droṇa, Kṛpa, Jayadratha, Bāhlīka, Bhūriśravas, Śalya, Śala, and Bhīṣma with them, beaten by Kirīṭin by the strength of his own arms (55.130–131).
 - Film: the river of lights in the dark, and voices.
+- Lines (CE), added for C36: the Kuru soldiers: "Droṇa, Kṛpa, the Saindhava, Bhūriśravas, Śalya, and Bhīṣma with them, all beaten by the strength of Kirīṭin's own arms" (55.131).
+- Film: C36.6.
 
 ## Act 8 · The fourth day; the night story (CE 6.56–6.64)
 
@@ -771,15 +798,18 @@ BH-07-08 · Title · TAG · CE ref
 - Abhimanyu alone against five, like a lion's cub among elephants (57.2). Arjuna sees his son and gives a lion's roar (57.4). Father and son ringed by thirty-five thousand (57.12–14, sense).
 - Dhṛṣṭadyumna kills Damana, the Paurava's son, and then the son of Sāṃyamani, who comes on foot with sword and shield (57.20–31, sense).
 - Film: the father's roar over the noise: he finds the boy by ear.
+- Film: C37.1.
 
 **BH-08-02 · "You always tell of mine as killed"; the mace dances** · `MAIN` (short) · CE 6.58
 - Lines (CE): Dhṛtarāṣṭra: "I think fate is higher even than manhood, Saṃjaya, since my son's army is killed by the army of the Pāṇḍus" (58.1). "Always, my child, you tell of mine as killed; always you tell of the Pāṇḍavas as calm and glad" (58.2). "So I have always heard, my child, the many sharp pains Duryodhana made, so hard to bear" (58.5, sense). "I do not see the way by which the Pāṇḍavas would be beaten, or mine would get victory in the war, Saṃjaya" (58.6).
 - Ten against ten round Śalya (58.15–22, sense). The twins come at their mother's brother (58.27–28, sense). Bhīma takes the mace, wanting to end the quarrel; the sons run (58.29–30, sense). Ten thousand elephants with the king of Magadha (58.31–32, sense). Bhīma on foot among them; Abhimanyu kills the Magadhan's elephant with one arrow (58.42–44, sense). They see him dance with the mace like Śaṃkara (58.56, sense), and drive them like a herdsman with a stick (58.59, sense).
 - ⚠ CE knot: a king of Magadha is named among the living again later. Do not name this one.
+- Film: C37.1.
 
 **BH-08-03 · Like the shore before the sea** · `MENTION` · CE 6.59.1–6.60.5
 - The whole army is sent at Bhīma; he stands like the shore before the sea (59.5, sense), like Meru (59.8, sense). Bhīṣma comes at him (59.21–23). Sātyaki comes to meet Bhīṣma; Bhūriśravas goes to meet Sātyaki (59.28–60.2, sense).
 - Film: PLANT, one glance: Sātyaki and Bhūriśravas. ⚠ The old quarrel of their houses is told in 7.119; do not explain it here.
+- Film: C37.1.
 
 **BH-08-04 · Viśoka; the first eight brothers** · `MAIN` · CE 6.60.6–35
 - Duryodhana and Nandaka hit Bhīma and his driver **Viśoka** (60.6–7, sense). Bhīma climbs his own car.
@@ -788,28 +818,34 @@ BH-07-08 · Title · TAG · CE ref
 - Fourteen of Dhṛtarāṣṭra's sons come at him together (60.24–26). He licks the corners of his mouth, like a wolf among cattle (60.27), and kills eight: **Senāpati, Jalasaṃdha, Suṣeṇa, Ugra, Bhīmabāhu, Bhīma, Bhīmaratha, Sulocana** (60.27–32). The rest run (60.33).
 - Lines (CE): Bhīṣma: "This Bhīma, angry in battle, fells the great car-fighters of Dhṛtarāṣṭra as they come together, the first, the eldest, the bravest" (60.34–35, sense).
 - Film: the first of the hundred. No gore: eight helmets and earrings, one wide, and the count begins. The word of the hall (2.68) is not repeated by anyone here; 84.29 will do it.
+- Narration (CE), exact, names only: "Senāpati", "Jalasaṃdha", "Suṣeṇa", "Ugra", "Bhīmabāhu", "Bhīma, Bhīmaratha", "Sulocana" (60.27–32). A brother of Duryodhana is himself called Bhīma (60.31).
+- Film: C37.1.
 
 **BH-08-05 · Bhagadatta's elephant; the four elephants of the quarters** · `MAIN` (spectacle) · CE 6.60.36–72
 - Bhagadatta drives his elephant at Bhīma; his arrow in the chest: Bhīma faints, leaning on the flagpole (60.45–46, sense). Ghaṭotkaca sees it, vanishes, and in half a wink comes back in a terrible shape, on an **Airāvata made by magic**, followed by the elephants of the quarters **Añjana, Vāmana, Mahāpadma**, ridden by rākṣasas (60.48–51, sense), each with four tusks (60.54, sense). Bhagadatta's elephant, hurt, screams (60.55, sense).
 - Lines (CE): Bhīṣma: "I do not like this fight with Hiḍimbā's evil-minded son; strength and valour have entered him, and he has his helpers now" (60.67). "He cannot be beaten in war even by him who holds the thunderbolt; he hits what he aims at; and our beasts are tired, and we are cut and cut again all day by Pāñcālas and Pāṇḍavas" (60.68, sense). "So I do not like a fight with the Pāṇḍavas, who shine in victory. Let the retreat be called today; tomorrow we will fight the others" (60.69).
 - They obey, by this device, pressed by fear of Ghaṭotkaca (60.70).
 - Film: the four white and black elephants over the dusk clouds are the biggest image before 6.33 comes back. Magic is his birth, not a trick: no sparkle.
+- Film: C37.2.
 
 **BH-08-06 · He does the camp's duties, and broods** · `MAIN` · CE 6.60.73–79
 - The Kurus go to their tents ashamed, beaten, at night (60.73). The Pāṇḍavas, wounded and glad, with Bhīma and Ghaṭotkaca in front, honouring each other, shouting, make the earth shake (60.74–77).
 - Duryodhana, wretched at his brothers' death, thinks for a while, full of tears and grief (60.78). Then he does all the duties of the camp by the rule, and broods, burned by grief (60.79).
 - Film: he walks the guards, checks the fires, sees to the horses, with a wet face. Eight empty beds. No line.
+- Film: C37.3.
 
 **BH-08-07 · "I see no shore": Dhṛtarāṣṭra; "eat this fruit"** · `MAIN` · CE 6.61.1–23
 - Lines (CE): Dhṛtarāṣṭra: "Surely Vidura's words will burn my heart, as all is seen to come by the joining of fate, Saṃjaya" (61.3). "On me alone the rod falls, by fate, most terrible" (61.6). "For I see no shore of this grief at all, like a man who crosses the great ocean with his two arms" (61.8). "Bhīma will kill all my sons, no doubt" (61.9).
 - Lines (CE): Sañjaya: "They do nothing by spells, king, nor any magic of that kind, nor any terror" (61.14, sense). "They fight by the rule, and they have strength in battle" (61.15, sense). "Where dharma is, there is victory" (61.16). "The terrible great fruit has come of the evil deed always being done, like the kiṃpāka fruit. Eat it, great king, with your sons and friends" (61.20, sense). "Many times I held you back, and you do not take the good and wholesome word, as a dying man does not take the wholesome medicine" (61.22, sense).
 - Film: cut from Duryodhana's tears to his father's. ⚠ "swims with his arms" returns in Arjuna's mouth, 92.11.
+- Film: C37.3.
 
 **BH-08-08 · The first of four nights: "Make peace"** · `MAIN` · CE 6.61.24–36
 - At night Duryodhana, his heart confused by grief, goes humbly to the grandfather (61.24–25).
 - Lines (CE): Duryodhana: "You and Droṇa and Śalya, Kṛpa and Droṇa's son" (61.26) "are enough even for the three worlds, so I think; and all together you do not stand before the valour of the Pāṇḍavas" (61.28). "There a doubt has come to me. Tell me, I ask you: on whom do Kuntī's sons lean, that they beat us at every step?" (61.29).
 - Lines (CE): Bhīṣma: "Hear, king, my word, what I shall say to you, Kaurava. Many times I have told you, and you have not done it" (61.30). "Let peace be made with the Pāṇḍavas, best of Bharatas. That I think is good for the earth and for you, lord" (61.31). "Enjoy this earth, king, happy, together with your brothers" (61.32). "I cried out, my child, and you did not hear me before. This is what has now come, because you scorn the Pāṇḍus" (61.33, sense). "There is no being in the worlds, nor was, nor will be, who could beat the Pāṇḍavas in battle, guarded by him of the Śārṅga bow" (61.35).
 - Film: one lamp. Two men who each lost eight boys today: he is their grandfather too.
+- Film: C37.4.
 
 **BH-08-09 · The old song: Brahmā on Gandhamādana** · `EXT` (with `MAIN` image) · CE 6.61.37–6.62.28
 - Long ago all the gods and seers sat round the Grandfather on Gandhamādana (61.37). Brahmā sees a shining car in the sky, joins his hands and bows (61.38–41, sense), and praises Him.
@@ -817,18 +853,23 @@ BH-07-08 · Title · TAG · CE ref
 - "It is known to me by yoga, my child, all this you wish. So it will be", and He vanishes there (62.2, sense). The gods ask who that was (62.4). Those killed in battle, Daityas, Dānavas, rākṣasas, are born among men; to kill them the Lord, with Nara, will take a human birth and walk the earth (62.9–10, sense). Fools do not know those two, the seers Nara and Nārāyaṇa (62.12). Who says "he is only a man" is called the lowest of men (62.19, sense).
 - Bhīṣma heard it from Rāma Jāmadagnya, Mārkaṇḍeya, Vyāsa and Nārada (62.26–27, sense).
 - Film: one image over Bhīṣma's voice: earth, quarters, sky as one body. Pays 23–40 (the reader has just seen it; Duryodhana has not).
+- "Moon and sun your eyes" (61.54) is what Arjuna saw (33.19).
+- Film: C37.4 (one image, one verse); the whole song is S43.
 
 **BH-08-10 · "I think you are a cruel rākṣasa"** · `MAIN` (three lines) · CE 6.62.29–6.64.9
 - Lines (CE): Bhīṣma: "You were held back before, my child, by seers who know the Veda to the end: do not go to war with wise Vāsudeva, nor with the Pāṇḍavas; and in your confusion you do not understand" (62.30, sense). "I think you are a cruel rākṣasa, and wrapped in darkness, since you hate Govinda and the Pāṇḍava Dhanaṃjaya" (62.31). "Where Kṛṣṇa is, there is dharma; where dharma is, there is victory" (62.34).
 - Lines (CE): Duryodhana: "Vāsudeva is told of as a great being in all the worlds. I want to know where he comes from and where he stands, grandfather" (63.1).
 - Bhīṣma tells: He lay on the waters and slept there by yoga (63.4); he killed the fierce asura Madhu, born from the flow of his ear, to honour Brahmā (63.12, sense); so they call him Madhusūdana (63.13). The old praise once told on earth by brahmin seers and gods (64.1–9).
 - `EXT`: the whole *Viśvopākhyāna* (6.61.30–6.64.10) is a series episode.
+- Film: C37.5.
 
 **BH-08-11 · "Let there be peace"; the white bed** · `MAIN` · CE 6.64.10–18
 - He hears it, and thinks highly of Keśava and of the Pāṇḍavas, great car-fighters (64.11).
 - Lines (CE): Bhīṣma: "For Kṛṣṇa is firmly fond of the glorious Pāṇḍavas. So I tell you, king of kings: let there be peace with the Pāṇḍavas" (64.15). "Enjoy the earth, master of yourself, together with your strong brothers. If you scorn the gods Nara and Nārāyaṇa, you will perish" (64.16).
 - Having said so, he was silent; he let the king go and went to his bed (64.17). The king too went to his camp, bowing to the great man, and lay that night on his white bed (64.18).
 - Film: a third door to peace, and he has understood. The CE gives no answer: he bows, he lies down. Open eyes on white cloth; then the drums of day five.
+- "Lay on his white bed" (*śiśye ca śayane śubhre*, 64.18) comes only once more in the CE: Kṛṣṇa, the night after Abhimanyu's death, "thinking of the much there was to do" (7.56.6).
+- Film: C37.5.
 
 ## Act 9 · The fifth, sixth and seventh days (CE 6.65–6.82)
 
@@ -837,11 +878,13 @@ BH-07-08 · Title · TAG · CE ref
 - Lines (CE): Duryodhana: "Teacher, you always want my good, sinless one. Leaning on you, and on Bhīṣma the grandfather" (65.18, sense) "we ask, no doubt, to beat even the gods in battle: what of Pāṇḍu's sons, poor in strength and valour?" (65.19). He has seen his brothers killed and remembers it (65.17).
 - Bhīṣma and Droṇa come on in anger. Śikhaṇḍin goes to meet them, bow sounding like a cloud, and covers the sun with arrows (65.26–27). **The grandfather of the Bharatas, meeting Śikhaṇḍin, leaves him in the battle, remembering that he had been a woman** (65.28). Droṇa runs in to guard Bhīṣma; Śikhaṇḍin leaves Droṇa like the fire at the end of the age (65.29–30).
 - Film: the first time in battle. No words: he lowers the bow, the car turns. Arjuna sees it, and the audience sees that he saw ([DESIGN]; he says it himself in 103.98).
+- Film: C38.1.
 
 **BH-09-02 · The banner that no tree can catch** · `MAIN` (image) · CE 6.66, 6.67
 - Bhīṣma fights all the forenoon to carry Dhṛtarāṣṭra's sons over their fear of Bhīma (66.1, sense). Men wrestle with fists, knees and palms (66.18–19, sense).
 - Arjuna comes with the sound of Pāñcajanya and Gāṇḍīva (67.1–2, sense). His banner, with the mark of the ape, is not caught by trees; it is like a risen comet, many-coloured, divine (67.2–3, sense). The Kurus cling to each other and take shelter with Bhīṣma (67.8–9, sense). Elephants pull locked cars like lotus nets out of a lake (67.40, sense).
 - Film: design note: the banner passes through branches.
+- Film: C38.1 (one image).
 
 **BH-09-03 · "He is my teacher's son"** · `MAIN` (short) · CE 6.68, 6.69
 - Noon (68.12, sense). Bhīṣma cuts Bhīma's bow, kills Sātyaki's driver; the horses bolt (68.20–29, sense).
@@ -849,6 +892,8 @@ BH-07-08 · Title · TAG · CE ref
 - Arjuna thinks: this is my teacher's son, Droṇa's dearest son, and a brahmin, whom I must honour (69.13). He has pity on him, leaves him, and fights the others (69.14–15).
 - Duryodhana's jewel on a gold thread on his chest, among arrows, like the sun among planets (69.19, sense). Abhimanyu beats Lakṣmaṇa again; Kṛpa takes the boy on his car (69.30–36, sense). Men fight with loosened hair, without mail, with their arms (69.39, sense).
 - Film: PLANT for Parva 10. The mercy is in his face only.
+- Lines (CE), added for C38: Arjuna, in his mind: "This is my teacher's son, Droṇa's dearest son" (69.13).
+- Film: C38.1.
 
 **BH-09-04 · Sātyaki's ten sons** · `MAIN` · CE 6.70
 - Sātyaki against ten thousand cars (70.5–6, sense). Bhūriśravas sees his army felled and comes at him; Sātyaki's men run (70.7–10, sense).
@@ -859,14 +904,17 @@ BH-07-08 · Title · TAG · CE ref
 - Vārṣṇeya sees his strong sons killed, roars, and goes at Bhūriśravas (70.25). Both without cars, great swords and fine shields, leaping (70.26–27). Bhīma takes Sātyaki up on his car, Duryodhana takes Bhūriśravas (70.28–29).
 - Sunset; Arjuna, hurrying, has killed twenty-five thousand (70.30–32, sense). Retreat.
 - Film: PLANT for 7.117–118. Without this scene that act has no reason. "And give joy to our father." Keep the boys' faces; keep the deaths off screen: ten banners, one after the other.
+- Film: C38.2.
 
 **BH-09-05 · The makara changes sides** · `MENTION` · CE 6.71
 - Day six. The Pāṇḍavas now make the makara, Bhīṣma the heron (71.4–21, sense). Bhīma kills Droṇa's driver; Droṇa holds the reins himself (71.30–31, sense). Both arrays break up (71.33, sense).
+- Film: C38.3 (one image).
 
 **BH-09-06 · "By your own fault"** · `MAIN` (short) · CE 6.72.1–6.73.3
 - Dhṛtarāṣṭra praises his army: fed, trained, tested, paid (72.1–18, sense).
 - Lines (CE): Dhṛtarāṣṭra: "That it was killed in the battle: this is the old fate" (72.19). "Vidura spoke here, Saṃjaya, what is good and wholesome; and my dull son Duryodhana does not take it" (72.24, sense).
 - Lines (CE): Sañjaya: "By your own fault, king, you came to such ruin" (73.1). "By your fault the dice game happened before, lord of the people; by your fault the war with the Pāṇḍavas began. Eat the fruit yourself today, having done the wrong yourself" (73.2, sense). "For a deed done by oneself is eaten by oneself, here, or after death" (73.3, sense).
+- Film: C38.3.
 
 **BH-09-07 · "Where is Bhīma, dearer to me than my breath?"** · `MAIN` · CE 6.73.4–41
 - Bhīma breaks into the middle of the army and finds the brothers; they plan to take him alive (73.5–9, sense). He leaves the car and takes the mace (73.15, sense).
@@ -877,27 +925,34 @@ BH-07-08 · Title · TAG · CE ref
 - He follows Bhīma's road by the elephants crushed by the mace (73.31). He finds him on foot, cut by arrows, pouring out the poison of his anger, mace in hand, like Death at the hour of death (73.37). He pulls out the arrows, sets him on his own car, holds him hard, and comforts him in the middle of the enemy (73.38).
 - Lines (CE): Duryodhana: "This evil-minded son of Drupada has joined Bhīmasena. Go at him, all together, to kill him" (73.39, sense).
 - Film: the friendship of the war. Echo at 10.8, where nobody comes for Dhṛṣṭadyumna.
+- "Without arrows" (*niḥśalya*, 73.38): the friend draws them out by day; at night Bhīṣma does it for Duryodhana (77.10).
+- Film: C38.3.
 
 **BH-09-08 · The stupefier and the wisdom weapon; the needle** · `MAIN` (short) · CE 6.73.42–71
 - Dhṛṣṭadyumna uses the *pramohana* weapon; Dhṛtarāṣṭra's sons fall into a stupor (73.42–43, sense). Droṇa has just beaten Drupada, who goes back remembering the old enmity (73.44–46, sense); he hears, comes, and breaks it with the *prajñā* weapon (73.47–50, sense).
 - Lines (CE): Yudhiṣṭhira: "Let twelve hero cars in mail, led by Saubhadra, go and learn what happened; for my mind is not clean" (73.52, sense).
 - The needle-mouth at noon (73.53–55, sense). Dhṛṣṭadyumna sees his teacher and gives up killing the brothers (73.60, sense).
 - Film: pair with 4.61 (B39): the same sleep; this time nobody takes cloths.
+- Film: C38.3 (one glance).
 
 **BH-09-09 · "Take him alive"** · `MENTION` · CE 6.74
 - Bhīma and Duryodhana again (74.5–7, sense); the brothers keep to their plan (74.9, sense); Abhimanyu comes and they leave him (74.16, sense). Vikarṇa loses his horses and climbs on Citrasena's car (74.21–22, sense). Afternoon.
+- Film: C38.3 (one glance).
 
 **BH-09-10 · "The hour I longed for through a heap of years"** · `MAIN` · CE 6.75.1–19
 - The sun reddens (75.1).
 - Lines (CE): Bhīma: "This is the time that has come, longed for through a heap of years. Today I will kill you, if you do not leave the field" (75.3). "Today I will wipe out Kuntī's trouble, and the whole life in the forest, and Draupadī's trouble, when you are killed" (75.4). "That you, become a dice-player, scorn the Pāṇḍavas: see, son of Gāndhārī, the ruin that has come of that sin" (75.5). "That in your confusion you scorn Dāśārha when he begs; that you give Ulūka the message, as if glad" (75.7, sense): "today I will kill you, with your people and your kin; I will make even that wrong you did before" (75.8).
 - Bow, driver, four horses, white umbrella, the shining banner of the jewelled elephant are cut down (75.10–16, sense). Duryodhana, hurt, sits down on Kṛpa's car (75.18–19, sense).
 - Film: he answers Ulūka's message (5.157) face to face, in the red light. Not the end: the ledger is longer.
+- The first half-line (75.3a) is Kṛṣṇa's to Arjuna on day three and day nine (55.41; 102.31).
+- Film: C38.4.
 
 **BH-09-11 · Draupadī's sons; an hour after sunset; he smells their heads** · `MAIN` (last beat) · CE 6.75.20–59
 - Abhimanyu and Vikarṇa (75.27–30, sense). Draupadī's sons fight Dhṛtarāṣṭra's sons: Śrutakarman and Durmukha, with Sutasoma taking his brother up; Śrutakīrti and Jayatsena; **Śatānīka kills Duṣkarṇa** (75.33–49, sense).
 - They fight a while after the sun has set (75.56). Bhīṣma breaks the Pāṇḍava line, calls his men back and goes to his tent (75.57–58).
 - Yudhiṣṭhira looks at Dhṛṣṭadyumna and Wolf-belly, smells their heads, and goes to the camp glad (75.59).
 - Film: the names of the five boys are said here, with their faces, because of Parva 10.
+- Film: C38.4.
 
 **BH-09-12 · The second night: "My life is not to be guarded now"** · `MAIN` · CE 6.76
 - They wash, honour each other, and are seen in mail again (76.1–2). Duryodhana, full of care, blood running, asks the grandfather (76.3).
@@ -905,23 +960,29 @@ BH-07-08 · Title · TAG · CE ref
 - Bhīṣma laughs, knowing that anger has come up in him, and answers, not displeased (76.7).
 - Lines (CE): Bhīṣma: "With the greatest effort I plunge into the army, with my whole self, prince; I want to give you victory and joy, and I do not hide myself for your sake" (76.8, sense). "I will fight them, king, with my whole self, giving up life, hero" (76.10, sense). "In the battle, for your sake, great one, my life is not to be guarded now" (76.11, sense).
 - Duryodhana is most glad (76.12), and orders all the armies out (76.13).
+- Film: C38.5.
 
 **BH-09-13 · The herb that draws out arrows** · `MAIN` (one minute) · CE 6.77.1–10
 - Bhīṣma sees him sunk in thought again (77.1) and names those who have risen to fight for him (77.2–7).
 - Lines (CE): Bhīṣma: "But I must always tell you what is good, king: the Pāṇḍavas cannot be beaten, not even by the gods with Vāsava" (77.8). "In any case, king of kings, I will do your word. Either I shall beat the Pāṇḍavas in battle, or the Pāṇḍavas will beat me" (77.9).
 - He gives him the good herb *viśalyakaraṇī*, full of power; and then he was free of arrows (77.10).
 - Film: he puts it on with his own hand ([DESIGN]). The tenderest thing between them in the war. The arrow points in a bowl.
+- On the tenth day the surgeons who draw out arrows come to Bhīṣma; he sends them away, and it is Duryodhana who dismisses them (115.51–55).
+- Film: C38.5.
 
 **BH-09-14 · The great circle; the arrow storm** · `MAIN` (image) · CE 6.77.11–6.78.18
 - Day seven. The *maṇḍala*: by every elephant seven cars, by every car seven horses, by every horse ten bowmen, by every bowman seven shield-men (77.11–14, sense); it faces west (77.20, sense). Yudhiṣṭhira: the Vajra (77.21, sense).
 - Lines (CE): Arjuna: "See, Mādhava, the armies of Dhṛtarāṣṭra's son in the war, drawn up by the great son of Gaṅgā, who knows arrays" (77.33). "Today I will fell them before your eyes, Janārdana" (77.35). The Aindra weapon (77.40, sense).
 - Duryodhana to Suśarman and all: guard the grandfather (78.3–7, sense). Bhīṣma with white horses and white bow, like the white planet risen (78.12, sense).
 - Film: the ring from above: the biggest top shot of the film. It is the CE's own numbers.
+- Narration (CE), exact: "For those who were sinking in the bottomless, Bhīṣma then became the rescuer" (77.43). On the first night the same man was the bottomless water for Yudhiṣṭhira (46.8).
+- Film: C39.1.
 
 **BH-09-15 · Virāṭa's second son** · `MAIN` · CE 6.78.19–57
 - Virāṭa on Śaṅkha's car, father and son together (78.17–20, sense). Droṇa's arrow like a snake goes through Śaṅkha; he lets go bow and arrows and falls from the car, near his father (78.21–22, sense). Virāṭa leaves Droṇa and goes, out of fear (78.23, sense).
 - Śikhaṇḍin and Aśvatthāman: arrows in the brow, sword and shield (78.25–35, sense). Sātyaki drives off Alambusa with the Aindra weapon he got from Arjuna (78.36–42, sense). Dhṛṣṭadyumna unhorses Duryodhana; Śakuni takes him up (78.44–49, sense). Kṛtavarman like a porcupine (78.55, sense).
 - Film: Uttara on the first day, Śaṅkha on the seventh, both beside us since 1B. The old king alone on his son's car.
+- Film: C39.1.
 
 **BH-09-16 · Sweet water in the salt sea; the uncle's joy** · `MAIN` (short) · CE 6.79
 - Lines (CE): Dhṛtarāṣṭra: "You never tell of one of mine as bold, Saṃjaya; you always tell of Pāṇḍu's sons as glad and unbroken" (79.2). "This is fate, no doubt" (79.3).
@@ -929,11 +990,15 @@ BH-07-08 · Title · TAG · CE ref
 - Irāvat, son of the Nāga king's daughter, beats the two of Avanti (79.12–22, sense). Bhagadatta drives off Ghaṭotkaca (79.24–41, sense).
 - The twins against Śalya. **Covered with their arrows he grew gladder; and in the two also there was love without measure, for their mother's sake** (79.44, sense). He laughs and kills Nakula's horses; Nakula jumps on his brother's car (79.45–46). Sahadeva's arrow: Śalya faints and is driven away; the twins blow their conches (79.49–55, sense).
 - Film: Irāvat's face must be known before the eighth day. Mādrī's brother and Mādrī's sons: arrows, laughter.
+- Film: C39.1.
 
 **BH-09-17 · "Today this king will burn the three worlds"** · `MAIN` · CE 6.80.1–19
 - Noon. Śrutāyus hits Yudhiṣṭhira (80.1–7, sense). He blazes with anger, like the fire that burns all beings at the end of the age (80.8). Gods, gandharvas, rākṣasas shake; the world is troubled (80.9). In the mind of all beings: today this king in his anger will burn the three worlds (80.10). Seers and gods make a great rite of peace for the worlds (80.11). He licks the corners of his mouth; his body is terrible, like the sun at the end of the age (80.12). All the Kuru armies lose hope of life (80.13).
 - **Then by his firmness he holds back that anger** (80.14), cuts Śrutāyus's bow at the grip, pierces him, kills his horses and driver; Śrutāyus runs (80.14–17). Duryodhana's whole army turns its face away (80.18).
 - Film: the only place in the war where the CE shows what lies under his patience. The world loses its colour for four seconds, then he breathes out. Payoff: 108.32; 115.62.
+- Narration (CE), exact: "In the mind of all beings: today this king in his anger will burn the three worlds" (80.10).
+- In 1A he covered his face when he left the city, "that I may not burn people, looking with a terrible eye" (2.71.11).
+- Film: C39.2.
 
 **BH-09-18 · Remembering Bhīma's word; Suśarman says nothing** · `MAIN` (short) · CE 6.80.20–6.81.16
 - Cekitāna and Kṛpa fight till both fall fainting on the earth (80.20–32, sense). Abhimanyu unhorses Dhṛtarāṣṭra's sons and does not kill them, remembering Bhīma's word (80.38–40, sense).
@@ -942,22 +1007,28 @@ BH-07-08 · Title · TAG · CE ref
 - Suśarman hears the harsh word and says nothing to him, good or bad (80.48).
 - Arjuna kills the thirty-two behind Suśarman and goes on at Bhīṣma (81.1–16, sense).
 - Film: PLANT: Suśarman's silence ripens into the oath of 7.16.
+- Film: C39.2.
 
 **BH-09-19 · "The colour of your face has no joy": Yudhiṣṭhira to Śikhaṇḍin** · `MAIN` · CE 6.81.17–37
 - Bhīṣma has cut Śikhaṇḍin's bow. Ajātaśatru, angry, speaks to him (81.17).
 - Lines (CE): Yudhiṣṭhira: "So you said to me then before your father: 'I will kill Bhīṣma of the great vow with floods of arrows clean and sun-coloured; I speak the truth', and made a promise" (81.18, sense). "And you do not make it bear fruit, that you do not kill Devavrata in the war. Do not be a man of false promise, hero; guard your dharma, your house and your fame" (81.19). "Now you have seen Bhīṣma of endless valour, and the army broken and running so, you are surely afraid, son of Drupada; for the colour of your face has no joy" (81.22). "How do you make fear of Bhīṣma today, hero, you who are known on the earth?" (81.23, sense).
 - Śikhaṇḍin takes the harsh word as a dismissal and hurries to kill Bhīṣma (81.24, sense). Śalya stops him with a fire weapon; he answers with Varuṇa's (81.25–27, sense). Bhīma's mace crushes Citrasena's empty car (81.33–37, sense).
 - ⚠ Dignity: Yudhiṣṭhira blames a broken promise and fear; he says nothing about birth. Keep it so.
+- Seven verses after "you are surely afraid" (81.22), Bhīma sees Yudhiṣṭhira himself "overcome by fear" (81.29).
+- Film: C39.2.
 
 **BH-09-20 · Yudhiṣṭhira's horses; "thinking of Śikhaṇḍin's womanhood"** · `MAIN` (short) · CE 6.82.1–43
 - Bhīṣma at Yudhiṣṭhira: they think him in the mouth of death (82.3, sense); he kills his horses; Yudhiṣṭhira climbs on Nakula's car (82.11–12, sense). He covers the twins too (82.13). Yudhiṣṭhira tells the kings and friends, all: "Kill Bhīṣma, Śaṃtanu's son!" (82.15, sense). Bhīṣma in the ring of cars (82.16–18, sense).
 - Lines (CE): Śikhaṇḍin: "Stand! Stand!" (82.25). Bhīṣma does not heed him, thinks of Śikhaṇḍin's womanhood, and goes against the Sṛñjayas (82.26).
 - The sun goes down; jackals (82.36–43, sense).
+- Film: C39.2.
 
 **BH-09-21 · "Not one word of the war": the night of music** · `MAIN` · CE 6.82.44–56
 - Arjuna, Yudhiṣṭhira with the twins, Bhīma go to their camp (82.45–47); Duryodhana round Bhīṣma, Droṇa, Aśvatthāman, Kṛpa, Śalya, Kṛtavarman to theirs (82.48–49).
 - Pāṇḍavas and Kurus go to their own tents and honour each other (82.52). They set guards by the rule, draw out the arrows, bathe in many waters (82.53). Blessings are said, bards praise them; they play, with the sound of song and instruments (82.54). **For a little while all that was like heaven; for there the great car-fighters spoke no word of the war** (82.55). Then the two armies sleep, tired men, elephants and horses, lovely to look at (82.56).
 - Film: the still centre of the film. Music from both camps, meeting over the dark field; no speech at all.
+- Narration (CE), exact: "For a little while all that was like heaven; for there the great car-fighters spoke no word of the war" (82.55).
+- Film: C39.3.
 
 ## Act 10 · The eighth day; Irāvat; the night of Karṇa's boast (CE 6.83–6.94)
 
@@ -965,6 +1036,7 @@ BH-07-08 · Title · TAG · CE ref
 - Bhīṣma's array like the ocean, its beasts the waves (83.5–14, sense). Dhṛṣṭadyumna's horn (*śṛṅgāṭaka*): Bhīma and Sātyaki the two horns, the ape banner at the navel, Yudhiṣṭhira in the middle (83.17–22, sense).
 - The heroes look at each other with unwinking eyes; first they fight with their minds, calling one another (83.24–25). Fire with smoke from the tusks of the elephants (83.33).
 - Film: eyes first. Three seconds of two still armies.
+- Film: C40.1.
 
 **BH-10-02 · Eight more brothers; "his word in the hall is true"** · `MAIN` · CE 6.84.12–34
 - Bhīma kills Bhīṣma's driver; the horses bolt with the car (84.12). He kills **Sunābha** (84.12–13); seven brothers cannot bear it and come at him together in bright mail: **Aparājita, Kuṇḍadhāra, Paṇḍitaka, Viśālākṣa, Mahodara, Ādityaketu, Bahvāśin** (84.13–19). He kills them, remembering the old pain (84.20–28).
@@ -972,17 +1044,21 @@ BH-07-08 · Title · TAG · CE ref
 - Lines (CE): Duryodhana: "Kill this Bhīma in the battle" (84.30), worn out by his brothers' ruin.
 - Lines (CE): Sañjaya: "Full of greed and confusion, out of love for your son, lord of men, you do not understand the great true word that was told you before" (84.33).
 - Film: the oath of the dice hall is heard again in the running men's minds. Eight brothers fell on the fourth day (60.27–32); now eight more.
+- Narration (CE), exact: "Then your other sons ran, lord of the people, thinking: what he said in the hall is true" (84.29).
+- Film: C40.1.
 
 **BH-10-03 · "I have climbed on a bad road"; Bhīṣma's tears** · `MAIN` · CE 6.84.35–43
 - Lines (CE): Duryodhana: "My brave brothers are killed in the war by Bhīmasena; and all the other soldiers, though they strive, are killed" (84.36). "And you always overlook us, as one who stands in the middle. So I have climbed on a bad road: see this fate of mine" (84.37).
 - Devavrata hears the cruel word and answers, his eyes full of tears (84.38).
 - Lines (CE): Bhīṣma: "I told you this before, and Droṇa, and Vidura, and glorious Gāndhārī; you did not understand the truth, my child" (84.39). "And I made a pact with you before: I am not to be let off from the war, nor the teacher in any way" (84.40, sense). "Whomever of Dhṛtarāṣṭra's sons Bhīma sees in the battle, him he will kill: this is the truth I tell you" (84.41). "So be firm, king, set your mind firmly on battle, fight Pṛthā's sons and make heaven your goal" (84.42).
 - Film: same word, *madhyastha*, that Yudhiṣṭhira used of Arjuna on the first night (46.16). Both sides say it of the man they lean on.
+- Film: C40.1.
 
 **BH-10-04 · "As a dying man does not take medicine"** · `MENTION` · CE 6.85
 - Lines (CE): Dhṛtarāṣṭra: "Day after day my sons go to their end, Saṃjaya. I think, sūta, we are struck hard by fate in every way" (85.2).
 - Lines (CE): Sañjaya: "This is come, the high word of Vidura" (85.9, sense): "Hold your sons back from the dice; do not wrong the Pāṇḍavas" (85.10, sense). "You do not wish to hear that word, as a dying man does not want the wholesome medicine" (85.11, sense).
 - Noon (85.14). The twins drive into the horse; the field strewn with gold-crested horses (85.30–31, sense).
+- Film: C40.1 (one look).
 
 **BH-10-05 · Who Irāvat is: "I am your son"** · `MAIN` (told in image) · CE 6.86.1–15
 - He comes to the front with bright, gold-decked horses fast as wind, glad (86.5).
@@ -993,12 +1069,14 @@ BH-07-08 · Title · TAG · CE ref
 - ⚠ CE knot: 1.206 names the mother Ulūpī, daughter of Kauravya, and says nothing of a first husband; here she has no name. Keep both as they stand; the film lets the same face be seen for one second (1A) and says no name.
 - ⚠ Not CE: the offering of himself to a goddess; a wedding night with Kṛṣṇa as a woman.
 - Film: the memory is Indra's palace of 1B (B09), light we know. Thirty seconds, then the horses.
+- Film: C40.2.
 
 **BH-10-06 · Swans on the great sea** · `MAIN` · CE 6.86.16–49
 - His horses rise like swans on the great sea and meet the Kuru horse, breast on breast, till both herds are spent (86.16–21, sense).
 - Then six brave horsemen of Subala's house ride out though Śakuni holds them back: **Gaja, Gavākṣa, Vṛṣaka, Carmavat, Ārjava, Śuka** (86.22–26). Lances strike him in the breast, the back, both sides; alone against many, he does not shake (86.32–33). He pulls the lances out of his own body and beats them with those (86.35). On foot, with sword and shield; they cannot find an opening; they close in to take him alive; five fall, only Vṛṣaka, much cut, gets away (86.36–43).
 - Duryodhana, afraid, calls the rākṣasa **Ārśyaśṛṅgi**, enemy of Bhīmasena since the killing of Baka (86.44–45).
 - Lines (CE): Duryodhana: "See, hero, how this strong son of Phalguna, master of magic, has done me terrible harm, the ruin of my army" (86.46). "And you go where you like, my child, and know the weapon of magic, and are Pārtha's enemy: so kill him in the battle" (86.47).
+- Film: C40.3.
 
 **BH-10-07 · Snakes and Suparṇa** · `MAIN` · CE 6.86.50–86
 - Two thousand phantom horsemen (86.52–53). Sword against bow; they rise into the air (86.56–58). Every limb cut grows again; for magic is born with them, and age and shape are as they wish (86.59–60). The rākṣasa takes a great terrible form and tries to seize him, in front of all (86.64).
@@ -1007,12 +1085,16 @@ BH-07-08 · Title · TAG · CE ref
 - The sons of Dhṛtarāṣṭra are free of care (86.71). **Arjuna, not knowing that his own son is killed, goes on killing the brave kings who guard Bhīṣma** (86.75).
 - "I see no one there who guards his life" (86.86, sense): Sañjaya.
 - Film: Suparṇa killed his mother's first husband (86.7); Suparṇa's shape kills him: the CE closes the ring itself. The fall is one crown rolling, then hold on Arjuna, laughing in the fight, a hundred cars away.
+- Narration (CE), exact: "And Arjuna, not knowing that his own son was killed, went on killing in the battle the brave kings who guard Bhīṣma" (86.75).
+- Three times on this day an elder calls "go, guard": Bhīṣma for the king (88.18), Yudhiṣṭhira for Hiḍimbā's son (89.10), Droṇa for the king (90.9). Nobody calls it for Irāvat.
+- Film: C40.3.
 
 **BH-10-08 · "To the end of these insults, today": Ghaṭotkaca's account** · `MAIN` · CE 6.87
 - Ghaṭotkaca sees him killed, and roars: earth, sea, mountains and woods shake; thighs stiffen, men sweat and tremble (87.2–5). He takes a burning spear (87.6). Duryodhana goes at him, with the king of Vaṅga and ten thousand elephants behind (87.9–10), and kills four chief rākṣasas: Vegavat, Mahāraudra, Vidyujjihva, Pramāthin (87.19–20).
 - He comes like Death; Duryodhana does not shake (87.24).
 - Lines (CE): Ghaṭotkaca: "They whom you, most cruel, drove away for so long; and, king, that you beat the Pāṇḍavas in a false game of dice" (87.25); "and that Draupadī Kṛṣṇā, in one cloth, in her month, was brought into the hall, evil-minded one, and hurt by you in many ways" (87.26); "and that she was hurt in her hermitage by the evil-hearted Saindhava, to please you, in scorn of my fathers" (87.27): "of these insults, and of others, worst of your house, I will go to the end today, if you do not leave the field" (87.28).
 - Film: the only one who says the whole list to Duryodhana's face is the son from the forest. "My fathers": all five.
+- Film: C40.4.
 
 **BH-10-09 · He stands like a hill; the king of Vaṅga; "go, guard Hiḍimbā's son"** · `MAIN` · CE 6.88, 6.89
 - His great spear is lifted for Duryodhana; the king of Vaṅga drives his elephant in between; the elephant dies; he leaps off (88.4–10). Duryodhana, his army broken, puts the kṣatriya's law and his own pride before him and, when it was time to go, stands like a hill (88.11–12).
@@ -1021,24 +1103,28 @@ BH-07-08 · Title · TAG · CE ref
 - Ghaṭotkaca against them all; Jayadratha's gold-decked boar banner falls (88.21–38, sense). He flies up like Garuḍa (89.5, sense).
 - Lines (CE): Yudhiṣṭhira: "The rākṣasa is surely fighting with Dhṛtarāṣṭra's great car-fighters, as his voice is heard, roaring its terrible sound; and I see too great a load laid there, my child" (89.8). "And the grandfather in anger is up to kill the Pāñcālas; to guard them Phalguna fights the others" (89.9). "Hear this, long-armed one: two tasks have come. Go, guard Hiḍimbā's son; he has come into the greatest danger" (89.10).
 - Bhīma goes (89.11). Dust the colour of smoke; father does not know son, nor son father (89.22–23). They strike each other as at a svayaṃvara (89.40).
+- Film: C40.4.
 
 **BH-10-10 · Bhīma holds his banner; Droṇa, "old in years"** · `MAIN` (short) · CE 6.90.1–38
 - Duryodhana cuts Bhīma's bow and hits his chest; Bhīma, licking the corners of his mouth, holds on to his gold-decked banner staff (90.3–5).
 - Lines (CE): Droṇa: "Go quickly, good be with you, guard the king; he has come into the greatest danger and sinks in the sea of ruin" (90.9).
 - Bhīma's ten arrows in the left side: Droṇa, hurt, and old in years, loses his senses and sinks on the seat of the car (90.17–18). Duryodhana and Aśvatthāman come at Bhīma; he leaps down with the mace and stands like a hill (90.19–21).
 - **Nīla**, king of Anūpa, Bhīma's dear friend, dark as a rain-cloud, who always measures himself with Droṇa's son, falls senseless on his car (90.27–33).
+- Film: C40.4.
 
 **BH-10-11 · "This is magic! Do not run!": Sañjaya shouts** · `MAIN` · CE 6.90.39–46
 - Ghaṭotkaca makes his great magic (90.39). The Kurus see one another cut down on the ground, writhing, wretched, in blood; Droṇa, Duryodhana, Śalya, Aśvatthāman; all the car-fighters broken (90.40–42). They run for the camp (90.43).
 - Lines (CE): Sañjaya and Bhīṣma: "Fight! Do not run! This is rākṣasa magic in the battle, made by Ghaṭotkaca!" (90.44). Out of their senses, they do not stand; afraid, they do not believe the word of the two (90.44).
 - Sunset; the whole army breaks (90.45–46).
 - Film: Sañjaya is on the field, shouting beside Bhīṣma. Each man sees himself dead. No gore: they see their own faces in the dust.
+- Film: C40.5.
 
 **BH-10-12 · "A king goes against a king"; Bhagadatta sent** · `MAIN` (short) · CE 6.91.1–20
 - Duryodhana goes to Bhīṣma, bows, and tells Ghaṭotkaca's victory and his own defeat, sighing again and again (91.1–3).
 - Lines (CE): Duryodhana: "Leaning on you, as the others on Vāsudeva, lord, I began this terrible quarrel with the Pāṇḍavas" (91.4). "And I, tiger of the Bharatas, was beaten in the war by the Pāṇḍavas led by Bhīmasena, who leaned on Ghaṭotkaca" (91.6, sense). "That burns my limbs as fire a dry tree. So I wish, by your grace, to kill that lowest of rākṣasas myself, grandfather" (91.7–8, sense).
 - Lines (CE): Bhīṣma: "You must guard yourself in battle, my child, in every state. Your fight is always to be with the king of dharma, sinless one" (91.11), "or with Arjuna, with the twins, or with Bhīmasena; putting the law of kings before him, a king goes against a king" (91.12).
 - He sends Bhagadatta, lord of the earth, equal of Indra in war (91.15–19).
+- Film: C40.5 (one image).
 
 **BH-10-13 · Supratīka; the spear broken over his knee** · `MAIN` (spectacle) · CE 6.91.21–81
 - Bhagadatta on **Supratīka**, streaming in seven places like a hill with waters (91.32–33). The king of Daśārṇa's elephant is held as the shore holds the sea (91.42–43); fourteen lances go through its gold mail like snakes into an ant-hill; it turns and tramples its own (91.45–48). Moved by hook and big toe he is like the fire of the end (91.52); the army shrinks like leather laid on fire (91.54).
@@ -1046,6 +1132,7 @@ BH-07-08 · Title · TAG · CE ref
 - Bhagadatta kills Bhīma's horses, cuts his lion banner, hits **Viśoka**, who sinks down (91.69–71). Bhīma jumps off with the mace (91.72). Arjuna comes with Kṛṣṇa driving (91.74–76).
 - **Bhīma tells both, Keśava and Arjuna, how Irāvat was killed** (91.81).
 - Film: the loudest set-piece of the day stops on a face. We do not hear Bhīma's words; the CE gives none.
+- Film: C40.5, C40.6.
 
 **BH-10-14 · Arjuna hears: "Shame on wealth"** · `MAIN` · CE 6.92.1–13
 - Hearing that his son Irāvat is killed, Dhanaṃjaya, full of great grief, breathes like a snake (92.1).
@@ -1054,34 +1141,42 @@ BH-07-08 · Title · TAG · CE ref
 - ⚠ CE reading, 92.10: our e-text prints *mamaibhirucitaṃ* as one word; read as *mama ebhir ucitam* it is "fitting for me". Ganguli's text has the opposite, "is distasteful to me". Keep the CE; look at the printed book before this half-line is locked.
 - ⚠ Kṛṣṇa says no word here.
 - Film: the Gītā's question over his own dead son (pairs 23.32–46; *klaibya* 24.3 and *klībayitum* 92.11). This time no one answers. He answers himself. The heart of the film's second hour. Same Hindi as 23 and 24 where the words are the same.
+- "With my two arms … that far shore" (92.11) is Dhṛtarāṣṭra's picture of the fourth night (61.8), who sees no shore. "No time to be unmanly" is Kṛṣṇa's first word in the Gītā (24.3) given back to him.
+- Film: C41.1.
 
 **BH-10-15 · Mango trees in spring; the field that is like the sky** · `MAIN` · CE 6.92.14–79
 - Afternoon. The sons of Dhṛtarāṣṭra come round Bhīma; he licks the corners of his mouth like a proud tiger (92.19–21) and kills **Vyūḍhoraska, Kuṇḍalin**, then seven more, **Anādhṛṣṭi, Kuṇḍabheda, Vairāṭa, Dīrghalocana, Dīrghabāhu, Subāhu, Kanakadhvaja** (92.22–26). Falling, they are like mango trees spotted with flowers in spring (92.27). Droṇa rains arrows on him all the while; he bears it as a bull bears the falling rain (92.29–32).
 - Abhimanyu and the king of the Ambaṣṭhas (92.37–41). Men fight by the hair, with nails, teeth, fists, knees (92.44). "Father struck down son and son father" (92.46).
 - Dusk. Gold-backed bows, quivers, umbrellas, fans, crest jewels, faces bright as lotus and moon lie about (92.47–74, sense). The earth is covered with men without sound, or with little sound (92.58, sense). It is like the sky dotted with planets and stars (92.75). Night; they do not see the battle any more (92.77–79).
 - Film: the long wide with no sound at all, from the ground up into the first stars: earth and sky the same picture.
+- Film: C41.2.
 
 **BH-10-16 · "Let Bhīṣma lay down his weapon": Karṇa's oath** · `MAIN` · CE 6.93.1–17
 - Night council: Duryodhana, Śakuni, Duḥśāsana, Karṇa (93.1).
 - Lines (CE): Duryodhana: "Droṇa, Bhīṣma, Kṛpa, Śalya and Saumadatti do not press Pṛthā's sons in battle. I do not know the cause of it" (93.4). "And they, not being killed, wear out my army" (93.5, sense).
 - Lines (CE): Karṇa: "Do not grieve, best of Bharatas; I will do what is dear to you" (93.7). "Let Bhīṣma, Śaṃtanu's son, go quickly from the great battle. When Gāṅgeya has turned back from the war and laid down his weapon, bhārata" (93.8), "I will kill Pṛthā's sons together with all the Somakas, before Bhīṣma's eyes in the war; I swear it to you by the truth, king" (93.9). "For Bhīṣma always has pity on the Pāṇḍavas, king, and Bhīṣma is not able to beat these great car-fighters in battle" (93.10). "So go quickly from here to Bhīṣma's tent, ask Bhīṣma's leave with respect and make him lay down his weapon, bhārata" (93.12, sense).
 - Lines (CE): Duryodhana: "When I have asked Bhīṣma's leave, best of men, I will come quickly to you" (93.16–17, sense).
+- Film: C41.2.
 
 **BH-10-17 · The ride of golden lamps** · `MAIN` (image) · CE 6.93.18–33
 - He goes out with all his brothers. Duḥśāsana helps him on to the horse (93.18–19). Armlets, bound crown, rings on his hands (93.20); sandal the colour of the *bhāṇḍī* flower and of gold (93.21); dustless clothes, the walk of a playful lion, like the clean sun in autumn (93.22). Bowmen follow, brothers, friends with weapons in hand, on horses, elephants, cars (93.23–25).
 - On all sides golden lamps, fed with scented oil, burning (93.30–31). Men in tunics and turbans, with staffs, gently move the people aside (93.32). He takes the joined hands raised on every side, and hears the sweet words of people of many lands (93.28).
 - At Bhīṣma's fine house he gets down (93.33).
 - Film: the grandest night procession of the trilogy, every item of it CE. All this gold rides to take an old man's weapon away. The people love him: let it be true.
+- Film: C41.3.
 
 **BH-10-18 · "Then let Karṇa fight"** · `MAIN` · CE 6.93.34–41
 - He bows, sits on a golden seat with a precious cover, joins his hands; his throat full of tears, his eyes wet (93.34).
 - Lines (CE): Duryodhana: "Leaning on you, killer of foes, in battle we have the heart to beat even gods and asuras with Indra" (93.35). "What then of Pāṇḍu's hero sons, with their friends and kin? So have pity on me, lord, son of Gaṅgā: kill Pāṇḍu's hero sons as great Indra the Dānavas" (93.36). "Let your word be true: kill Pṛthā's sons who have come together, and the Somakas, those great bowmen. Be true of speech, bhārata" (93.38, sense). "If out of pity, king, or because you hate me, lord, or by my poor luck, you guard the Pāṇḍavas" (93.39), "give leave to Karṇa, who shines in battle. He will beat Pṛthā's sons in the war, with their friends and kin" (93.40).
 - Having said so much, the king says not one word more to Bhīṣma (93.41).
+- Film: C41.4.
 
 **BH-10-19 · "That is proof enough"** · `MAIN` · CE 6.94.1–11
 - The grandfather, pierced deep by the word-arrows, full of great pain, says nothing unkind, not a grain (94.1). He thinks for a long time, breathing like a snake pricked with a needle (94.2); lifts his eyes in anger, as if burning the world; and speaks gently (94.3).
 - Lines (CE): Bhīṣma: "Why, Duryodhana, do you pierce me so with word-arrows, me who strive as I am able and do what is dear to you, and pour out my life in the battle, for your good alone?" (94.4). "When the brave Pāṇḍava fed Agni in Khāṇḍava, and beat Śakra in battle: that is proof enough" (94.5). "And when Pāṇḍu's son freed you, carried off by the gandharvas by force, long-armed one: that is proof enough" (94.6), "while your brave brothers ran, lord, and the sūta's son, Rādheya: that is proof enough" (94.7). "And that he, one man alone, rose against us all together, then, in Virāṭa's city: that is proof enough" (94.8). "He beat Droṇa, angry in the war, and me, in the battle, and Karṇa, and you, and Droṇa's son, and Kṛpa of the great car, and took the clothes: that is proof enough" (94.9). "The Nivātakavacas, hard to beat even for Vāsava, Pārtha beat in battle: that is proof enough" (94.10).
 - Film: five scenes of 1A and 1B come back in one breath each: A26, B19, B35–B39, B16. The same refrain, six times. ⚠ 94.9 "took the clothes": the prince's cloths of 4.61.
+- *paryāptam* is Duryodhana's word for the armies on the first morning (23.10).
+- Film: C41.4.
 
 **BH-10-20 · "Sees all trees golden"; "Sleep well"** · `MAIN` · CE 6.94.12–20
 - Lines (CE): Bhīṣma: "For a man about to die sees all trees golden; so you too, son of Gāndhārī, see things turned round" (94.12). "You yourself made the great enmity with Pāṇḍavas and Sṛñjayas. Fight them today in battle; let us see; be a man" (94.13). "And I will kill all the Somakas and Pāñcālas who have come, tiger among men, leaving out Śikhaṇḍin" (94.14). "Either I, killed by them in battle, will go to Yama's house, or I will kill them in battle and give you joy" (94.15). "For Śikhaṇḍin was first born a woman in the king's house, and by the gift of a boon became a man: she is the woman Śikhaṇḍinī" (94.16). "Her I will not kill, though I lose my life, bhārata" (94.17). "Sleep well, son of Gāndhārī. Tomorrow I shall make a great battle, that people will tell of as long as the earth stands" (94.18).
@@ -1089,6 +1184,8 @@ BH-07-08 · Title · TAG · CE ref
 - ⚠ "Be a man" (*puruṣo bhava*) = 3.268.15 = 5.157.6: the same Hindi; now it is said to Duryodhana.
 - ⚠ Care: 94.16–17 is Bhīṣma's own rule. The film never adds a sneer; Śikhaṇḍin's own answer is 104.41–47.
 - Film: "Sleep well": the kindest word and the hardest.
+- The gold of the ride (lamps 93.30–31, seat 93.34) is the ground of the proverb: "sees all trees golden" (94.12).
+- Film: C41.4.
 
 ## Act 11 · The ninth day; the whip; "ask Bhīṣma himself" (CE 6.95–6.103)
 
@@ -1098,10 +1195,14 @@ BH-07-08 · Title · TAG · CE ref
 - Lines (CE): Duryodhana: "Duḥśāsana, let the cars that guard Bhīṣma be yoked quickly; send out all the thirty-two divisions" (95.5). "For this has come, that we thought of through a heap of years: the killing of the Pāṇḍavas with their army, and the coming of the kingdom" (95.6). "And he of the clean soul said: 'I may not kill Śikhaṇḍin'" (95.8). "'The world knows that to please my father I gave up a wide kingdom, long-armed one, and women, long ago'" (95.9). "A wolf may kill an unguarded lion in a great forest. Let us not have the tiger killed by Śikhaṇḍin as by a wolf" (95.15, sense).
 - Lines (CE): Arjuna: "Set Śikhaṇḍin before Bhīṣma today, tiger among men, sinless Pāñcāla; and I am his guard" (95.25), to Dhṛṣṭadyumna.
 - ⚠ 95.9: the vow of 1.94, told by Duryodhana as his grandfather's words. Payoff of A04.
+- Narration (CE), exact: "Hearing Duryodhana's long lament in the night, he took it as his own dismissal" (95.2). "In the deepest disgust he blamed the state of being ruled by another, and Śaṃtanu's son thought for a long time" (95.3).
+- Film: C42.1.
 
 **BH-11-02 · Sarvatobhadra; the horses weep** · `MAIN` (image) · CE 6.95.26–53
 - Bhīṣma lays out the *sarvatobhadra* (95.26). The bright sun loses its light (95.45); fierce winds, jackals (95.46); the quarters burn, dust falls, mixed with blood and bones (95.47). **Tears fall from the eyes of the crying horses** (95.48). Meteors strike the sun and fall (95.51).
 - Film: one horse, one tear. Hold the rest to sound.
+- Vyāsa had named the omen before the war (2.33). It comes again on the night after Abhimanyu's death (7.54.7).
+- Film: C42.1 (one horse).
 
 **BH-11-03 · Two Phālgunas; darkness and the sun weapon** · `MAIN` (short) · CE 6.96, 6.97.1–28
 - Abhimanyu on his car with tawny horses (96.1, sense): his arrows go out like bees from a wood in flower (96.13); his bow is a circle like the sun's (96.16). They think this world has two Phālgunas (96.17).
@@ -1109,17 +1210,21 @@ BH-07-08 · Title · TAG · CE ref
 - Alambusa comes. Draupadī's five sons run at him like five planets at the sun (96.35); he unhorses them all (96.45–47). Abhimanyu goes at him (96.48).
 - The rākṣasa makes a magic of darkness: they see neither Abhimanyu, nor their own, nor the others (97.21–22). Abhimanyu brings out the *bhāskara*, the sun weapon; then the whole world is light (97.23–24). Alambusa leaves his car there and runs (97.27).
 - ⚠ *kārṣṇi* (96.22) is "son of Kṛṣṇa": Kṛṣṇa is one of Arjuna's own names. On screen say अर्जुन-पुत्र, or the audience hears the wrong father.
+- Film: C42.2.
 
 **BH-11-04 · Many round one boy** · `MAIN` · CE 6.97.29–57
 - Bhīṣma sees the army run and rings Saubhadra with a great wall of cars (97.29). Making a stockade round him, very many great car-fighters hack at the one boy with arrows (97.30). He does there the deeds of both, his father and his mother's brother (97.31–32).
 - Then Dhanaṃjaya comes through, killing, looking for his son, and reaches Bhīṣma (97.33).
 - Sātyaki and Aśvatthāman; Droṇa comes (97.38–57, sense).
 - Film: PLANT for 7.48: the same ring, the same boy; and this once his father comes. Shoot it so that 2B can repeat the frame without him.
+- *putraprepsuḥ* (97.33): the day after Irāvat fell without his father knowing (86.75), Arjuna comes for the other son.
+- Film: C42.2.
 
 **BH-11-05 · "Droṇa in battle knows no one dear"** · `MENTION` · CE 6.98
 - Lines (CE): Dhṛtarāṣṭra: "For the Pāṇḍava is always dear to wise Bhāradvāja, and the teacher is always dear to Pārtha in battle, Saṃjaya" (98.2). "How did those two meet in the war?" (98.3, sense).
 - Lines (CE): Sañjaya: "Droṇa in battle does not know Pārtha as dear to him, nor Pārtha his teacher; they put the kṣatriya's law before them" (98.4, sense). "Kṣatriyas do not leave each other out in battle, king; without limits they fight with fathers and brothers" (98.5).
 - Arjuna's wind weapon; Droṇa's mountain weapon stills it, and the quarters are clear (98.18–21). Bhīma among the elephants, like Rudra (98.31–36).
+- Film: C42.3.
 
 **BH-11-06 · The river; "by Duryodhana's fault"; "the war made by the dice"** · `MAIN` (short) · CE 6.99
 - Noon. Bhīṣma crushes the army as a herd of cattle treads cut corn (99.3). Śikhaṇḍin shoots the grandfather; he, thinking of him as made of woman, does not strike (99.7).
@@ -1130,16 +1235,19 @@ BH-07-08 · Title · TAG · CE ref
 - Lines (CE): Duryodhana: "Fight without pride! Why do you wait so long?" (99.43), to Bhīṣma, Droṇa, Kṛpa, Śalya.
 - Then the war of Kurus and Pāṇḍavas, made by the throw of the dice (99.44).
 - Film: a river of dust and light, not of blood; the CE's image list for the design team. One die, one second, on 99.44.
+- Film: C42.3.
 
 **BH-11-07 · Duryodhana alone for the Trigarta king; Bāhlika and Bhīma; Śakuni's horse** · `MENTION` · CE 6.100, 6.101
 - Suśarman's men leave horses, cars, elephants and weapons and run (100.4–8). Duryodhana stands alone with his brothers, for the life of the Trigarta king (100.9–11). Noon (100.15).
 - Bhīma roars at king Bāhlika, the great-grandfather (100.18), takes his horses, driver and car; Bāhlika jumps on Lakṣmaṇa's car (100.25–26). Sātyaki dances with his bow before the grandfather; the iron spear, fine as a Nāga girl; Bhīṣma cuts his, laughing (100.27–35).
 - Duryodhana to Duḥśāsana: guard the grandfather (101.1–6, sense). Śakuni with a hundred thousand horse against the twins and Yudhiṣṭhira (101.8–23, sense). Śalya against Yudhiṣṭhira and the twins; Bhīma runs in, thinking the king in the mouth of death (101.28–32). The sun is in the western quarter (101.33).
 - Film: PLANT for Parva 9: Śalya and Yudhiṣṭhira.
+- Film: C42.3 (images).
 
 **BH-11-08 · "No two ran together"** · `MAIN` · CE 6.102.1–29
 - The Bhīṣma-fire: the car its hearth, the bow its flame, swords and maces its fuel, arrows its sparks (102.10). He makes the crowds of cars like groves of palms with their heads cut off (102.12). Fourteen thousand of Cedi, Kāśi and Karūṣa, who do not turn back, go down at Bhīṣma like men into Death's open mouth (102.17–18). The army breaks; **no two run together** (102.25). Father struck down son, and son father, and dear friend his friend, driven by the force of fate (102.27). Loosened mail, flying hair, like a scattered herd (102.28–29).
 - Film: "no two ran together" is the shot: a great plain, thousands running, every man alone.
+- Film: C42.4.
 
 **BH-11-09 · "A kingdom with hell at its end"** · `MAIN` · CE 6.102.30–49
 - Kṛṣṇa holds the car (102.30).
@@ -1150,6 +1258,8 @@ BH-07-08 · Title · TAG · CE ref
 - Lines (CE): Bhīṣma: "Good, Pārtha, long-armed one! Good, son of Kuntī!" (102.46).
 - Vāsudeva drives in circles and makes the arrows useless (102.48). The two shine like two angry bulls marked by horns (102.49).
 - ⚠ Same words as day three where the verse is the same (55.41–43, 52–55). The change is all in 102.35–37.
+- "I will do your word" (102.37, *kariṣye vacanaṁ tava*) is the last thing he says in the Gītā (40.73), letter for letter; now with his face down (102.35).
+- Film: C42.4.
 
 **BH-11-10 · The whip** · `MAIN` · CE 6.102.50–61
 - Vāsudeva sees the softness of Pārtha's fighting, and Bhīṣma like the burning sun between the two armies, making the end of an age in Yudhiṣṭhira's army; Mādhava does not bear it (102.50–52).
@@ -1158,6 +1268,7 @@ BH-07-08 · Title · TAG · CE ref
 - Lines (CE): Bhīṣma: "Come, come, lotus-eyed, god of gods, honour to you. Throw me down today, best of Sātvatas, in the great battle" (102.60). "For if I am killed by you in battle, god, sinless Kṛṣṇa, it is my highest good, in that world and in this one. I am honoured today, Govinda, by the three worlds, in the battle" (102.61, sense).
 - ⚠ Not CE: a chariot wheel; Bhīṣma's boast that he would make him take up a weapon.
 - Film: day three had the wheel and the sky; day nine has a driver's whip and dust. It must be more frightening, because it is a man.
+- Film: C42.5.
 
 **BH-11-11 · "The world will call you a speaker of lies"** · `MAIN` · CE 6.102.62–78
 - Pārtha runs after Keśava and holds him with both arms (102.62). Lotus-eyed Kṛṣṇa goes on, fast, carrying him along (102.63). Pārtha, planting himself with strength at the feet, stops Hṛṣīkeśa somehow at the tenth step (102.64).
@@ -1166,16 +1277,22 @@ BH-07-08 · Title · TAG · CE ref
 - **Mādhava hears the word of great-souled Phalguna; saying nothing, angry, he climbs the car again** (102.70).
 - Bhīṣma rains arrows on the two and takes the breath of fighters, as the sun takes brightness with his rays when the cold is over (102.71–72). The Pāṇḍavas cannot look at him; like cows sunk in mud they find no protector (102.74–76). Sunset (102.78).
 - ⚠ Compare 55.101: there "his mind was glad". Here he says nothing.
+- Narration (CE), exact: "Mādhava heard the word of great-souled Phalguna; saying nothing, angry, he climbed the car again" (102.70).
+- On the third day he swore "by my sons and my brothers" (55.100); now, the day after Irāvat, "by friendship, by truth, by my good deeds" (102.68). The CE gives no reason; the film only lets both be heard.
+- Film: C42.6.
 
 **BH-11-12 · "I have no love for war": Yudhiṣṭhira at the end** · `MAIN` · CE 6.103.1–24
 - The king has the armies called back (103.1–6). The Pāṇḍavas think of what Bhīṣma did and find no peace (103.7); Bhīṣma is honoured and praised (103.8–9). In the terrible mouth of the night Pāṇḍavas, Vṛṣṇis and Sṛñjayas sit down to counsel (103.10).
 - Lines (CE): Yudhiṣṭhira: "Look, Kṛṣṇa, at great-souled Bhīṣma of terrible valour, crushing my army like an elephant the reed-beds" (103.13). "So, Kṛṣṇa, I am sunk in the sea of grief, by the weakness of my own mind, having met Bhīṣma in war" (103.18, sense). "I shall go to the forest; to go there is better for me. I have no love for war, Kṛṣṇa; for Bhīṣma kills us always" (103.19). "As a moth running at a burning fire goes only to death, so I came at Bhīṣma" (103.20). "For my sake, out of love for a brother, they fell from the kingdom, and so Kṛṣṇā was hurt for my sake, Madhusūdana" (103.22). "I hold life dear; life is hard to get today. With what is left of life today I will follow the best dharma" (103.23). "If I with my brothers have your grace, Keśava, tell me that which does not go against my own dharma, Keśava" (103.24, sense).
 - ⚠ Pair of the first night (46.4–14): nine days, and the same sentence. *Kṛṣṇā was hurt* is new.
+- Film: C43.1.
 
 **BH-11-13 · "I would cut my own flesh for Arjuna"** · `MAIN` · CE 6.103.25–43
 - Lines (CE): Kṛṣṇa: "Son of Dharma, do not despair, true to your word" (103.26, sense). "Or set me to it, out of friendship: I will fight with Bhīṣma, Pāṇḍava. For, set on by you, king, what would I not do in the great battle?" (103.28). "I will kill Bhīṣma in battle, calling out the bull among men, before the eyes of Dhṛtarāṣṭra's sons, if Phalguna does not wish it" (103.29). "Who is the enemy of Pāṇḍu's sons is my enemy, no doubt. Those who are for me are for you; those who are mine are yours" (103.32, sense). "Your brother is my friend, my kinsman and my pupil. I would cut out my own flesh and give it for Arjuna's sake, lord of the earth" (103.33). "And this tiger among men too would give up his life for me. This is our pact, my child: let us carry each other across. So set me to it, king of kings, till I am an island" (103.34, sense). "What Pārtha promised before at Upaplavya, 'I will have Gāṅgeya killed', beside Ulūka" (103.35, sense), "that word of wise Pārtha I must guard" (103.36, sense). "Or it is Phalguna's own burden, a small one, in the battle" (103.37, sense).
 - Lines (CE): Yudhiṣṭhira: "But I cannot bear to make you a liar for the weight of my own gain. Without fighting give the help you spoke of, Mādhava" (103.43, sense).
 - Film: the two leaps are over. Now, sitting, quietly, he says why. Arjuna is in the room and hears all of it.
+- "Let us carry each other across … till I am an island" (103.34) answers "without a boat" of the first night (46.8). "I cannot make you a liar" (103.43) is Arjuna's word on the field the same afternoon (102.66).
+- Film: C43.2.
 
 **BH-11-14 · "When we were children without a father, he brought us up"** · `MAIN` · CE 6.103.44–54
 - Lines (CE): Yudhiṣṭhira: "But a certain pact was made with me by Bhīṣma, Mādhava: 'I will give counsel for your good, but I will not fight in any way; for Duryodhana I will fight; that is the truth, lord'" (103.44, sense). "For he is the giver of the kingdom to me, and of counsel, Mādhava. So let us all with you ask Devavrata again the way to kill him, Madhusūdana" (103.45). "Children we were and without a father, and he brought us up" (103.48). "If I want to kill that old grandfather, Mādhava, my father's father, so dear: shame on living by the kṣatriya's trade!" (103.49).
@@ -1183,12 +1300,15 @@ BH-07-08 · Title · TAG · CE ref
 - They go, all of them, with Vāsudeva, without weapons or mail, to Bhīṣma's house (103.53). They go in, lay their heads down to Bhīṣma, and come to him for shelter (103.54).
 - ⚠ 103.49 "shame on living by the kṣatriya's trade" = 92.9, Arjuna's half-line. One Hindi.
 - Film: six men cross the dark field the way he crossed it on the first morning (41.6–8), bare of iron. The guards let them through ([DESIGN]).
+- Film: C43.3.
 
 **BH-11-15 · "Welcome"** · `MAIN` · CE 6.103.55–67
 - Lines (CE): Bhīṣma: "Welcome to you, Vārṣṇeya; welcome to you, Dhanaṃjaya; welcome to the son of Dharma, to Bhīma, and to the twins" (103.55). "What work shall I do for you today, that makes your joy grow? With my whole self I will do it, even if it is very hard" (103.56). He says it again and again, with love (103.57).
 - Lines (CE): Yudhiṣṭhira: "How may we win, you who know dharma? How may we get the kingdom? How may there be no ruin of the people? Tell me that, lord" (103.58). "Tell us yourself the way to kill you. How may we stand against you in battle, king?" (103.59, sense). "For there is not the smallest opening in you, grandfather of the Kurus. With your bow a circle you are always seen in the war" (103.60). "We do not see you take, or set, or draw the bow, long-armed one, standing on the car like the sun" (103.61, sense).
 - Lines (CE): Bhīṣma: "While I live in the war, son of Kuntī, your growth is not seen in any way: this is the truth I tell you" (103.65, sense). "But when I am beaten in the fight you will surely beat the Kauravas. Strike me quickly, if you wish to win in battle. I give you leave, sons of Pṛthā: strike as you please" (103.66). "For this I think well done, that you know me. When I am killed all is killed; so let it be done so" (103.67, sense).
 - Film: the CE has no weeping here except in the words. He is glad they came.
+- "I give you leave" (103.66, *anujānāmi*): the night before, in the same tent, Duryodhana in tears asked "give leave to Karṇa" (93.40, *anujānīhi*) and did not get it.
+- Film: C43.4.
 
 **BH-11-16 · He gives the way** · `MAIN` · CE 6.103.68–82
 - Lines (CE): Yudhiṣṭhira: "Then tell us the way by which we may win against you in the fight, angry in battle, like Death with the rod in his hand" (103.68, sense).
@@ -1196,17 +1316,22 @@ BH-07-08 · Title · TAG · CE ref
 - ⚠ The rest of the list in 103.73–74 and the words on birth in 103.78 stay off the screen without thought (dignity). What he says first, "brave, victor in the fight", stays in.
 - ⚠ Not CE: five golden arrows, the exchange of a crown, Draupadī with a veil at his feet.
 - Film: he speaks as a teacher gives a lesson in arrays; only Arjuna has stopped looking at him.
+- "Laid down his weapon" (103.71) is what Karṇa told Duryodhana to make him do (93.8, 12, 13).
+- Film: C43.5.
 
 **BH-11-17 · "I am not your father, I am your father's father"** · `MAIN` · CE 6.103.83–89
 - They bow and go to their camp (103.83). When Gāṅgeya, **consecrated for the other world**, had spoken so, Arjuna, burning with pain, with shame, says (103.84):
 - Lines (CE): Arjuna: "With the elder, the old man of the house, the wise, the skilled grandfather, how shall I fight in battle, Mādhava?" (103.85). "For when I played as a child, Vāsudeva, my limbs grey with dust, I dirtied the great man, the great-souled one" (103.86). "Climbing on his lap as a child, elder brother of Gada, I called him 'Father', the father of my father, great-souled Pāṇḍu" (103.87). "'I am not your father, bhārata, I am your father's father': he who said this to me in childhood, how am I to kill him?" (103.88, sense). "Let him kill my army as he likes; I will not fight with the great-souled one. Let there be victory for me, or death. Or how do you think, Kṛṣṇa?" (103.89).
 - Film: **the heart of 2A.** Whole, and nothing added. A small boy grey with dust, an old man's white cloth, one handprint ([DESIGN] image; the CE gives the dust and the lap). The handprint is on the same white cloth on the tenth day.
+- "I will not fight with the great-souled one" (103.89): the sentence of 24.9, after the Gītā.
+- Film: C43.6.
 
 **BH-11-18 · "This was seen before by the gods"; the plan is Arjuna's** · `MAIN` · CE 6.103.90–101
 - Lines (CE): Kṛṣṇa: "You promised Bhīṣma's death in the war before, Jiṣṇu. Standing in the kṣatriya's law, Pārtha, how will you not kill him?" (103.90). "Throw him down from the car, Pārtha, like a tree struck by the thunderbolt. Without killing Gāṅgeya in the war there will be no victory for you" (103.91). "This was seen long ago by the gods; it will come to pass, though you do not will it" (103.92, sense). "For no other than you can kill Bhīṣma, so hard to touch, like Death with open mouth, not even he of the thunderbolt himself" (103.93). "This is the everlasting settled law of kṣatriyas, Dhanaṃjaya: to fight, to guard, and to sacrifice, without envy" (103.96).
 - Lines (CE): Arjuna: "Śikhaṇḍin will surely be the death of Bhīṣma, Kṛṣṇa; for always, as soon as he sees the Pāñcāla, Bhīṣma turns away" (103.97). "We will put Śikhaṇḍin before him and throw Gāṅgeya down by this means: so I think" (103.98, sense). "I will hold back the other great bowmen with arrows; and Śikhaṇḍin, best of fighters, shall go at Bhīṣma himself" (103.99, sense).
 - Having so resolved, the Pāṇḍavas with Mādhava go each to his bed (103.101).
 - Film: nobody sleeps; the CE only says they lay down. Intercut: Bhīṣma's house, one lamp, he too lies down.
+- Film: C43.6.
 
 ## Act 12 · The tenth day (CE 6.104–6.114)
 
