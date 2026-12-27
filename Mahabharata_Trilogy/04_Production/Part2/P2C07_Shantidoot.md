@@ -1642,10 +1642,10 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 6 | T2V | X_KING | STY_INLAY: a king on a balcony each morning, one sunrise after another, asking the same thing with both arms | (5.94.4–9) | — | wood, clicking |
-| 02 | 6 | T2V | X_RISHI | STY_INLAY: a high mountain, two hermits so thin that the veins show; a seat, water, roots held out to him; he shakes his head: he wants war | (5.94.10–23) | — | — |
-| 03 | 4 | T2V | X_RISHI | STY_INLAY: one of the two bends down and picks up a handful of reeds | (5.94.24–27) | — | dry reeds |
-| 04 | 8 | T2V | X_KING | STY_INLAY: a rain of arrows; and then the whole sky white with reeds; the king lies at a pair of thin feet | (5.94.27–30) | — | reeds, like snow |
+| 01 | 6 | T2V | X_KING | STY_FLOOR: a king on a balcony each morning, one sunrise after another, asking the same thing with both arms | (5.94.4–9) | — | wood, clicking |
+| 02 | 6 | T2V | X_RISHI | STY_FLOOR: a high mountain, two hermits so thin that the veins show; a seat, water, roots held out to him; he shakes his head: he wants war | (5.94.10–23) | — | — |
+| 03 | 4 | T2V | X_RISHI | STY_FLOOR: one of the two bends down and picks up a handful of reeds | (5.94.24–27) | — | dry reeds |
+| 04 | 8 | T2V | X_KING | STY_FLOOR: a rain of arrows; and then the whole sky white with reeds; the king lies at a pair of thin feet | (5.94.27–30) | — | reeds, like snow |
 | 05 | 8 | F2V | PRM_A, DHR_C | back in the hall: the old man with the axe has told it | (5.94.37) | L01 | — |
 
 **DIALOGUE**
@@ -1663,12 +1663,12 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 5 | T2V | X_RISHI | STY_INLAY: Garuḍa with spread wings, who can lift the three worlds; a dark arm is laid on his shoulder, only laid there; he goes down under the weight of the earth, feathers falling | (5.103.1–30) | — | feathers |
+| 01 | 5 | T2V | X_RISHI | STY_FLOOR: Garuḍa with spread wings, who can lift the three worlds; a dark arm is laid on his shoulder, only laid there; he goes down under the weight of the earth, feathers falling | (5.103.1–30) | — | feathers |
 | 02 | 8 | F2V | X_RISHI, DUR_D | a very old ṛṣi, pointing with his chin | (5.103.31) | L01 | — |
 | 03 | 5 | F2V | DUR_D, KRN_D | a long breath; the brows draw together; then he looks at the man on the same seat, and laughs aloud, and his hand comes down on a thigh like an elephant's trunk | (5.103.32–37) | — | SFX_THIGH_SLAP |
 | 04 | 2 | INS | — | RECALL `P1C07S19-02` (the finished shot), half a moment: the same thigh, the same hall | (bridge) | — | the slap comes back from the pillars |
 | 05 | 10 | F2V | DUR_D | wiping his eyes | (5.103.38) | L02 | — |
-| 06 | 8 | T2V | X_KING | STY_INLAY: in heaven, a king who in his mind thinks all others small; and suddenly nobody there knows him; his light goes out; he falls, and falls, into a river of smoke that runs from earth to heaven | (5.118.12–22; 5.119.1–14) | — | wind |
+| 06 | 8 | T2V | X_KING | STY_FLOOR: in heaven, a king who in his mind thinks all others small; and suddenly nobody there knows him; his light goes out; he falls, and falls, into a river of smoke that runs from earth to heaven | (5.118.12–22; 5.119.1–14) | — | wind |
 | 07 | 8 | F2V | NRD_A, DUR_D | Nārada, vīṇā across his knees | (5.121.19) | L03 | SFX_VINA_STRING |
 | 08 | 2 | ING | X_KING, DHR_C | nobody is laughing now; all heads turn to the king | (bridge) | — | — |
 
@@ -1813,7 +1813,7 @@
 | 01 | 4 | F2V | KRS_K, BHS_C, DRO_C | half a hall of empty seats; he has turned to those who stayed | (5.126.33) | — | — |
 | 02 | 7 | F2V | KRS_K, BHS_C | — | (5.126.33) | L01 | — |
 | 03 | 5 | F2V | KRS_K | he holds up one hand: with this one he killed a tyrant whom all had given up; the Yādavas live well | (5.126.35–40) | — | — |
-| 04 | 5 | T2V | — | the inlaid floor stirs once more: gods and demons drawn up against each other; a cord, a sea; and no war | (5.126.41–46) | — | STY_INLAY: wood, water |
+| 04 | 5 | T2V | — | the inlaid floor stirs once more: gods and demons drawn up against each other; a cord, a sea; and no war | (5.126.41–46) | — | STY_FLOOR: wood, water |
 | 05 | 5 | F2V | KRS_K, DHR_C | four fingers, folded one by one into the other hand, and held out to the king | (5.126.47) | — | — |
 | 06 | 6×2 | F2V | KRS_K, DHR_C, VID_B | — | (5.126.48–49) | L02 | — |
 | 07 | 6 | F2V | VID_B | Vidura's eyes go down: he knows this verse | (bridge) | — | — |

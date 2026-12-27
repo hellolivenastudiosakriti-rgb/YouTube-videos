@@ -43,10 +43,10 @@ Zip kholiye, ya repo branch `ccr-43a322cd-rcdqbs` clone kijiye. Audio zip ko `MB
 * Naam `TRL01S07-04.1.mp4` …, phir `provenance.py` wahi command.
 
 ## Step 5 — on-camera lines ki awaaz (Method A, lip-sync drift 0)
-* 19 lines screen par boli jaati hain: Veo clip mein hothon ke saath Hindi bolti hai. Us clip ki awaaz ko character ki locked voice mein badlein:
+* 18 lines screen par boli jaati hain: Veo clip mein hothon ke saath Hindi bolti hai. Us clip ki awaaz ko character ki locked voice mein badlein:
   `python3 tools/el_generate.py sts MBH/TRL/TRL01/dx VOX_12 MBH/TRL/TRL01/pulls/P1C07S09-06.1.mp4`
   (VOX ID har line ke saath `build/TRL01_vo_pull.csv` mein hai).
-* 6 V.O. lines (aakaashvaani, Dhṛtarāṣṭra ka shlok, Kṛṣṇa ka "कालोऽस्मि", Vaiśampāyana, Śakuni ki phusphusaahat) **seedhe audio zip ki `vo/` files** se.
+* 7 V.O. lines (aakaashvaani, Dhṛtarāṣṭra ka shlok, Kṛṣṇa ki do lines "मैं काल हूँ, …" (nayi record karni hain), Vaiśampāyana, Śakuni ki phusphusaahat) **seedhe audio zip ki `vo/` files** se.
 * Zip ki 25 TTS files on-camera lines ke liye **guide track** bhi hain. Kisi clip ki STS kharab ho to TTS ko hothon par fit karke bhi chala sakte hain.
 * Koi voice pasand na aaye: `Audio/VOICE_CASTING_LIBRARY.csv` mein `ALT_1` / `ALT_2` voice ID daaliye, us line ki file delete kijiye, `python3 tools/el_generate.py vo <dir>` dobara.
 

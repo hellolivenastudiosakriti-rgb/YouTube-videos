@@ -5,16 +5,16 @@ Source: `01_Cast_and_Look_Bible.md` · generator: `tools/mbx.py census`
 
 | | भाग १ | भाग २ | भाग ३ | **पूरी त्रयी (unique)** |
 |---|---|---|---|---|
-| Named characters / beings (on screen) | 99 | 110 | 77 | **179** |
-| …of which speaking (own voice ID) | 76 | 74 | 41 | **121** |
-| Looks (age + costume states) | 200 | 223 | 102 | **430** |
-| **Reference sheets to make** (group sheet = 1) | 189 | 211 | 96 | **406** |
+| Named characters / beings (on screen) | 99 | 113 | 77 | **179** |
+| …of which speaking (own voice ID) | 76 | 76 | 40 | **122** |
+| Looks (age + costume states) | 200 | 231 | 102 | **430** |
+| **Reference sheets to make** (group sheet = 1) | 189 | 218 | 96 | **406** |
 | VFX design boards (no face sheet) | 2 | 2 | 0 | **3** |
 | Extras crowd-type sheets | 33 | 54 | 21 | **76** |
 | Creature / animal / emblem sheets | 23 | 22 | 18 | **43** |
 | Tier T1 characters | 18 | 18 | 18 | **18** |
-| Tier T2 characters | 36 | 36 | 33 | **52** |
-| Tier T3 characters | 45 | 56 | 26 | **109** |
+| Tier T2 characters | 36 | 37 | 33 | **52** |
+| Tier T3 characters | 45 | 58 | 26 | **109** |
 
 **Grand total reference images (characters + extras + creatures): 525** (+ 3 VFX design boards).
 
@@ -23,8 +23,8 @@ Source: `01_Cast_and_Look_Bible.md` · generator: `tools/mbx.py census`
 | Part | New character sheets | Carried over from earlier parts |
 |---|---|---|
 | भाग १ — प्रतिज्ञा और सभा | **189** | 0 |
-| भाग २ — वन और शंख | **168** | 43 |
-| भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | **49** | 47 |
+| भाग २ — वन और शंख | **172** | 46 |
+| भाग ३ — कुरुक्षेत्र और स्वर्गारोहण | **45** | 51 |
 
 Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supporting (full sheet) · **T3** cameo (single sheet or group sheet).
 
@@ -134,11 +134,11 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T3 | `CH_VARUNA` | वरुण | `VRN_A` | — |
 | T3 | `CH_DARUKA` | दारुक | `DRK_A` | VOX_U54 |
 
-### भाग २ — वन और शंख — 110 characters · 223 looks · 211 sheets
+### भाग २ — वन और शंख — 113 characters · 231 looks · 218 sheets
 
 | Tier | CHAR | नाम | Looks in this part | Voice |
 |---|---|---|---|---|
-| T1 | `CH_BHISHMA` | भीष्म (देवव्रत) | `BHS_B` · `BHS_W` · `BHS_C` · `BHS_D` · `BHS_N` · `BHS_V` | VOX_01 |
+| T1 | `CH_BHISHMA` | भीष्म (देवव्रत) | `BHS_B` · `BHS_F` · `BHS_W` · `BHS_C` · `BHS_D` · `BHS_N` · `BHS_V` | VOX_01 |
 | T1 | `CH_KRISHNA` | कृष्ण वासुदेव | `KRS_B` · `KRS_H` · `KRS_S` · `KRS_I` · `KRS_K` · `KRS_C` | VOX_13 |
 | T1 | `CH_ARJUNA` | अर्जुन | `ARJ_E` · `ARJ_F` · `ARJ_Y` · `ARJ_Z` · `ARJ_G` · `ARJ_Q` · `ARJ_H` · `ARJ_NM` · `ARJ_I` · `ARJ_L` · `ARJ_M` · `ARJ_R` · `ARJ_X` · `ARJ_P` | VOX_07 |
 | T1 | `CH_KARNA` | कर्ण (वसुषेण, वैकर्तन) | `KRN_A` · `KRN_C` · `KRN_N` · `KRN_D` · `KRN_U` · `KRN_E` | VOX_09 |
@@ -147,7 +147,7 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T1 | `CH_BHIMA` | भीम (वृकोदर) | `BHM_E` · `BHM_P` · `BHM_Q` · `BHM_U` · `BHM_V` · `BHM_Z` · `BHM_F` · `BHM_Y` · `BHM_W` · `BHM_L` · `BHM_G` · `BHM_H` · `BHM_NM` · `BHM_R` | VOX_06 |
 | T1 | `CH_NAKULA` | नकुल | `NAK_E` · `NAK_P` · `NAK_Z` · `NAK_F` · `NAK_W` · `NAK_J` · `NAK_G` · `NAK_H` · `NAK_NM` · `NAK_R` | VOX_08N |
 | T1 | `CH_SAHADEVA` | सहदेव | `SAH_E` · `SAH_P` · `SAH_Z` · `SAH_F` · `SAH_W` · `SAH_J` · `SAH_G` · `SAH_H` · `SAH_NM` · `SAH_R` | VOX_08S |
-| T1 | `CH_DURYODHANA` | दुर्योधन (सुयोधन) | `DUR_C` · `DUR_D` · `DUR_Z` · `DUR_V` · `DUR_K` · `DUR_NM` · `DUR_N` | VOX_10 |
+| T1 | `CH_DURYODHANA` | दुर्योधन (सुयोधन) | `DUR_C` · `DUR_D` · `DUR_Z` · `DUR_V` · `DUR_K` · `DUR_E` · `DUR_NM` · `DUR_N` | VOX_10 |
 | T1 | `CH_KUNTI` | कुंती (पृथा) | `KUN_A` · `KUN_D` | VOX_04 |
 | T1 | `CH_DHRITARASHTRA` | धृतराष्ट्र | `DHR_B` · `DHR_C` | VOX_02 |
 | T1 | `CH_GANDHARI` | गांधारी | `GAN_B` | VOX_17 |
@@ -158,10 +158,11 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T1 | `CH_SANJAYA` | संजय | `SNJ_A` | VOX_20 |
 | T2 | `CH_JANAMEJAYA` | जनमेजय | `JAN_A` | VOX_19 |
 | T2 | `CH_VAISHAMPAYANA` | वैशंपायन | `VAI_A` | VOX_00 |
+| T2 | `CH_GANGA` | गंगा | `GNG_A` | VOX_23 |
 | T2 | `CH_AMBA` | अंबा | `AMB_A` · `AMB_B` | VOX_25 |
 | T2 | `CH_SURYA` | सूर्य | `SUR_A` · `SUR_B` · `SUR_C` | VOX_42 |
 | T2 | `CH_ADHIRATHA` | अधिरथ | `ADH_A` | VOX_27 |
-| T2 | `CH_DUHSHASANA` | दुःशासन | `DUH_B` · `DUH_Z` | VOX_16 |
+| T2 | `CH_DUHSHASANA` | दुःशासन | `DUH_B` · `DUH_Z` · `DUH_C` | VOX_16 |
 | T2 | `CH_VIKARNA` | विकर्ण | `VIK_A` · `VIK_Z` | VOX_15V |
 | T2 | `CH_YUYUTSU` | युयुत्सु | `YUY_B` | VOX_29 |
 | T2 | `CH_KRIPA` | कृप | `KRP_A` · `KRP_B` · `KRP_X` | VOX_30 |
@@ -182,9 +183,9 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T2 | `CH_MATALI` | मातलि | `MTL_A` | VOX_46 |
 | T2 | `CH_CHITRASENA` | चित्रसेन (गंधर्व) | `CTS_A` · `CTS_B` | VOX_47 |
 | T2 | `CH_HANUMAN` | हनुमान | `HAN_A` · `HAN_B` | VOX_49 |
-| T2 | `CH_JAYADRATHA` | जयद्रथ | `JYD_A` · `JYD_C` · `JYD_D` | VOX_61 |
+| T2 | `CH_JAYADRATHA` | जयद्रथ | `JYD_A` · `JYD_B` · `JYD_C` · `JYD_D` | VOX_61 |
 | T2 | `CH_DHARMA` | धर्म | `DHA_A` · `DHA_B` | VOX_48 |
-| T2 | `CH_VIRATA` | विराट | `VRT_A` · `VRT_C` | VOX_62 |
+| T2 | `CH_VIRATA` | विराट | `VRT_A` · `VRT_C` · `VRT_B` | VOX_62 |
 | T2 | `CH_SUDESHNA` | सुदेष्णा | `SDS_A` | VOX_63 |
 | T2 | `CH_KICHAKA` | कीचक | `KCK_A` | VOX_64 |
 | T2 | `CH_UTTARA` | उत्तर (भूमिंजय) | `UTR_A` · `UTR_C` | VOX_65 |
@@ -196,6 +197,8 @@ Tier key: **T1** hero (full turnaround + expressions, every look) · **T2** supp
 | T3 | `CH_KUNTIBHOJA` | कुंतिभोज | `KBJ_A` | VOX_U94 |
 | T3 | `CH_KUNTI_DHATRI` | कुंती की धाय | `KDH_A` | — |
 | T3 | `CH_BRAHMA` | ब्रह्मा (पितामह) | `BRM_A` | VOX_U56 |
+| T3 | `CH_AMBIKA` | अंबिका | `AMK_A` | VOX_U66 |
+| T3 | `CH_AMBALIKA` | अंबालिका | `AML_A` | VOX_U64 |
 | T3 | `CH_SHALVA` | शाल्व | `SLV_A` | VOX_U05 |
 | T3 | `CH_DURVASAS` | दुर्वासा | `DVS_A` | VOX_U06 |
 | T3 | `CH_RADHA` | राधा | `RDH_A` | — |
@@ -360,7 +363,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: very tall, long-limbed, broad-shouldered man; long oval face, high cheekbones, deep-set steady eyes, strong straight nose, thin firm lips; wheat-brown skin; perfectly upright posture at every age; age 60, black hair and beard heavily streaked with grey, topknot, white cotton garments with a plain gold neck-band. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; bronze conch, fantasy armour, crown of gems.
 ```
-**BHS_F · Regent, armed (the road from Kāśī) · age appears 60 · P1**
+**BHS_F · Regent, armed (the road from Kāśī) · age appears 60 · P1, P2**
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: very tall, long-limbed, broad-shouldered man; long oval face, high cheekbones, deep-set steady eyes, strong straight nose, thin firm lips; wheat-brown skin; perfectly upright posture at every age; age 60, black hair and beard heavily streaked with grey, white turban, a white quilted cotton cuirass with bronze scales over white cotton, a great composite bow, a full quiver. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; bronze conch, fantasy armour, crown of gems.
@@ -1189,7 +1192,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: tall, massively built mace-fighter with heavy shoulders and very thick powerful thighs, handsome hard face, thick black moustache, proud raised chin, hooded intense eyes, a sneer that turns into a laugh; moustache with grey, hair loose, no diadem, no ornament; a rough skirt and shoulder-cloth of kuśa fibre and bark, bare feet, lips closed. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; cartoon villain makeup, horns, black eyeliner.
 ```
-**DUR_E · War · age ~54 · P3**
+**DUR_E · War · age ~54 · P2, P3**
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: tall, massively built mace-fighter with heavy shoulders and very thick powerful thighs, handsome hard face, thick black moustache, proud raised chin, hooded intense eyes, a sneer that turns into a laugh; bronze-scaled armour, huge iron mace on the shoulder, jewelled elephant banner with hundreds of bells. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; cartoon villain makeup, horns, black eyeliner.
@@ -1462,7 +1465,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 
 <details><summary><b>CH_GANGA</b> — गंगा (T2, 1 looks)</summary>
 
-**GNG_A · Devī · age ageless · P1, P3**
+**GNG_A · Devī · age ageless · P1, P2, P3**
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: woman of impossible calm and timeless beauty, river-pale luminous skin with a wet sheen, long black hair always damp, large still eyes; wet unbleached silk, river-pearl ornaments, water dripping, never fully dry. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour; glowing skin, fish tail, crown of lotuses.
@@ -1755,7 +1758,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: thick-set coarse-featured man, low brow, wet grin, small hot eyes; a bronze-scaled cuirass over red-and-black silk, gold ornaments, a full quiver, a bow. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
-**DUH_C · War · age ~54 · P3**
+**DUH_C · War · age ~54 · P2, P3**
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: thick-set coarse-featured man, low brow, wet grin, small hot eyes; bronze armour, sword, mace. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
@@ -2588,7 +2591,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: handsome vain king of Sindhu, oiled curls, weak chin hidden in a beard; royal Sindhu silks, oiled curls, gold armlets. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
-**JYD_B · War · age ~53 · P3**
+**JYD_B · War · age ~53 · P2, P3**
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: handsome vain king of Sindhu, oiled curls, weak chin hidden in a beard; armour, silver boar banner. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
@@ -2639,7 +2642,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: old king of Matsya: florid, boastful, kind at heart; a broad old man with a full white beard, in a heavy gold-faced coat of armour covered with a hundred engraved suns, a hundred whorls, a hundred dots and a hundred eyes, white cloth under it, a plain gold band on the forehead. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
-**VRT_B · War · age ~72 · P3**
+**VRT_B · War · age ~72 · P2, P3**
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: old king of Matsya: florid, boastful, kind at heart; the same armour of a hundred suns, whorls, dots and eyes as VRT_C. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.

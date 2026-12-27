@@ -8,7 +8,7 @@ Har row trailer ka hi shot hai (wahi film clip, wahi VO take) — cut-down ke li
 | 01 | TRL01S01-01 | 1.0 | black, first bounce of the die |
 | 02 | TRL01S01-02 | 2.0 | the whisper "धर्मक्षेत्रे…" begins |
 | 03 | TRL01S01-03 | 1.5 | die stops |
-| 04 | TRL01S01-04 | 3.5 | into Sañjaya's pupil |
+| 04 | TRL01S01-04 | 3.5 | one flame in the dark, becoming the sun over Kurukṣetra |
 | 05 | TRL01S01-05 | 3.0 | the plain; "…किमकुर्वत संजय" |
 | 06 | TRL01S02-01 | 4.0 | the vow |
 | 07 | TRL01S02-03 | 2.0 | flowers; "भीष्म…" |
@@ -23,7 +23,7 @@ Har row trailer ka hi shot hai (wahi film clip, wahi VO take) — cut-down ke li
 | 16 | TRL01S05-07 | 1.5 | the wheel from above |
 | 17 | TRL01S05-10 | 1.0 | the lamps |
 | 18 | TRL01S06-01 | 2.0 | Gāṇḍīva slips — silence |
-| 19 | TRL01S06-04 | 3.0 | thousand suns; "कालोऽस्मि…" |
+| 19 | TRL01S06-04 | 3.0 | thousand suns; "मैं काल हूँ…" |
 | 20 | TRL01S06-07 | 2.0 | the twang |
 | 21 | TRL01S07-01 | 4.0 | महाभारत |
 | 22 | TRL01S07-03 | 2.5 | भाग १ · जल्द |
@@ -39,7 +39,7 @@ Har row trailer ka hi shot hai (wahi film clip, wahi VO take) — cut-down ke li
 | 06 | TRL01S05-09 | 1.0 | the elephant |
 | 07 | TRL01S05-11 | 1.0 | Ghaṭotkaca in the sky |
 | 08 | TRL01S06-01 | 1.5 | Gāṇḍīva slips |
-| 09 | TRL01S06-04 | 3.5 | "कालोऽस्मि…" |
+| 09 | TRL01S06-04 | 3.5 | "मैं काल हूँ…" |
 | 10 | TRL01S06-07 | 1.5 | the twang |
 | 11 | TRL01S07-01 | 4.0 | महाभारत |
 | 12 | TRL01S07-03 | 1.5 | भाग १ · जल्द |
@@ -49,7 +49,7 @@ Har row trailer ka hi shot hai (wahi film clip, wahi VO take) — cut-down ke li
 |---|---|---|---|
 | 01 | TRL01S03-10 | 1.0 | "जितम्!" |
 | 02 | TRL01S03-11 | 5.5 | "…पहले तुमने किसे हारा था — स्वयं को, या मुझे?" |
-| 03 | TRL01S06-04 | 3.0 | "कालोऽस्मि…" |
+| 03 | TRL01S06-04 | 3.0 | "मैं काल हूँ…" |
 | 04 | TRL01S06-07 | 1.5 | the twang |
 | 05 | TRL01S07-01 | 3.0 | महाभारत |
 | 06 | TRL01S07-03 | 1.0 | भाग १ · जल्द |
@@ -57,6 +57,6 @@ Har row trailer ka hi shot hai (wahi film clip, wahi VO take) — cut-down ke li
 ## CUT_06 · 6 s — YouTube bumper · ⏲ 6
 | # | SHOT | DUR | NOTE |
 |---|---|---|---|
-| 01 | TRL01S06-04 | 2.5 | thousand suns; "कालोऽस्मि" |
+| 01 | TRL01S06-04 | 2.5 | thousand suns; "मैं काल हूँ" |
 | 02 | TRL01S06-07 | 1.0 | the twang |
 | 03 | TRL01S07-01 | 2.5 | महाभारत |

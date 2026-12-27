@@ -8,10 +8,10 @@ Paste each block into Google Flow. Attach the listed reference sheets as Ingredi
 **TRL01S01-01** · GFX card — made in the edit over the title plate, not generated · screen 0:00.0–0:02.0
 **TRL01S01-02** · PULL ← `P1C07S01-02` · screen 0:02.0–0:05.0 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: the dice turning between the long fingers; no face
 **TRL01S01-03** · PULL ← `P1C07S02-03` · screen 0:05.0–0:06.5 · generate it from `build/P1C07_prompts.md`, do not regenerate here · use: the die lands and stops
-**TRL01S01-04** · PULL ← `P3C01S02-04` · screen 0:06.5–0:11.0 · generate it from `build/P3C01_prompts.md`, do not regenerate here · use: the whole push into Sañjaya's pupil until it becomes the plain
-**TRL01S01-05** · PULL ← `P3C01S03-01` · screen 0:11.0–0:16.0 · generate it from `build/P3C01_prompts.md`, do not regenerate here · use: two oceans of men at grey dawn; the empty strip between them
-**TRL01S01-06** · PULL ← `P3C01S01-01` · screen 0:16.0–0:18.0 · generate it from `build/P3C01_prompts.md`, do not regenerate here · use: the blind king alone among low lamps, listening
-**TRL01S01-07** · PULL ← `P3C01S01-04` · screen 0:18.0–0:21.0 · generate it from `build/P3C01_prompts.md`, do not regenerate here · use: the last three seconds of his line
+**TRL01S01-04** · PULL ← `P2C08S45-02` · screen 0:06.5–0:11.0 · generate it from `build/P2C08_prompts.md`, do not regenerate here · use: black; far down in it one small flame, standing still
+**TRL01S01-05** · PULL ← `P2C08S45-03` · screen 0:11.0–0:16.0 · generate it from `build/P2C08_prompts.md`, do not regenerate here · use: the flame becomes the sun's edge over a dark line of men
+**TRL01S01-06** · PULL ← `P3C01S01-02` · screen 0:16.0–0:18.0 · generate it from `build/P3C01_prompts.md`, do not regenerate here · use: the same blind king by his one lamp, lost in thought
+**TRL01S01-07** · PULL ← `P3C01S02-11` · screen 0:18.0–0:21.0 · generate it from `build/P3C01_prompts.md`, do not regenerate here · use: the last three seconds of his line
 **TRL01S01-08** · GFX card — made in the edit over the title plate, not generated · screen 0:21.0–0:24.0 · “कलि और द्वापर के संधिकाल में” / At the turn of two ages
 
 ## TRL01S02 · ACT I — प्रतिज्ञा — VOWS AND FACES · 0:35
@@ -59,16 +59,16 @@ Paste each block into Google Flow. Attach the listed reference sheets as Ingredi
 **TRL01S04-04** · PULL ← `P2C07S53-01` · screen 1:38.5–1:39.5 · generate it from `build/P2C07_prompts.md`, do not regenerate here · use: her left hand gathers the hair: blue-black, bright as a great snake
 **TRL01S04-05** · PULL ← `P2C07S53-02` · screen 1:39.5–1:43.5 · generate it from `build/P2C07_prompts.md`, do not regenerate here · use: the take with L01: the hair held out between them; cut out "कमलनयन" and "जब-जब… चाहो"
 **TRL01S04-06** · PULL ← `P2C07S68-08` · screen 1:43.5–1:48.0 · generate it from `build/P2C07_prompts.md`, do not regenerate here · use: very calm, the two fingers beside his eye; L04 without "माधव"
-**TRL01S04-07** · PULL ← `P2C08S04-02` · screen 1:48.0–1:49.0 · generate it from `build/P2C08_prompts.md`, do not regenerate here · use: an old woman in white in the shade of his upper cloth
-**TRL01S04-08** · PULL ← `P2C08S04-10.2` · screen 1:49.0–1:56.0 · generate it from `build/P2C08_prompts.md`, do not regenerate here · use: the second take (L12): from "आपके पाँच पुत्र" to the end
+**TRL01S04-07** · PULL ← `P2C08S09-04` · screen 1:48.0–1:49.0 · generate it from `build/P2C08_prompts.md`, do not regenerate here · use: an old woman in the shade of his upper cloth, waiting behind him
+**TRL01S04-08** · PULL ← `P2C08S11-06` · screen 1:49.0–1:56.0 · generate it from `build/P2C08_prompts.md`, do not regenerate here · use: the whole take (L05)
 
 ## TRL01S05 · ACT III — शंख — KURUKṢETRA · 0:23
 
 **TRL01S05-01** · GFX card — made in the edit over the title plate, not generated · screen 1:56.0–1:57.5 · “अठारह अक्षौहिणी” / Eighteen armies
-**TRL01S05-02** · PULL ← `P2C08S09-01` · screen 1:57.5–1:59.5 · generate it from `build/P2C08_prompts.md`, do not regenerate here · use: two oceans of men in grey pre-dawn light
-**TRL01S05-03** · PULL ← `P2C08S09-02` · screen 1:59.5–2:01.5 · generate it from `build/P2C08_prompts.md`, do not regenerate here · use: ECU → MCU: the lion's roar, then the conch
-**TRL01S05-04** · PULL ← `P2C08S09-04` · screen 2:01.5–2:03.0 · generate it from `build/P2C08_prompts.md`, do not regenerate here · use: the white horses, the two divine conches
-**TRL01S05-05** · PULL ← `P2C08S09-05` · screen 2:03.0–2:04.0 · generate it from `build/P2C08_prompts.md`, do not regenerate here · use: Pauṇḍra
+**TRL01S05-02** · PULL ← `P2C08S43-03` · screen 1:57.5–1:59.5 · generate it from `build/P2C08_prompts.md`, do not regenerate here · use: two oceans of men in grey light, waiting for one and the same sun
+**TRL01S05-03** · PULL ← `P2C08S46-01` · screen 1:59.5–2:01.5 · generate it from `build/P2C08_prompts.md`, do not regenerate here · use: the old man roars like a lion, and lifts the conch
+**TRL01S05-04** · PULL ← `P2C08S46-03` · screen 2:01.5–2:03.0 · generate it from `build/P2C08_prompts.md`, do not regenerate here · use: the great car with white horses; Kṛṣṇa's conch, Arjuna's behind it
+**TRL01S05-05** · PULL ← `P2C08S46-05` · screen 2:03.0–2:04.0 · generate it from `build/P2C08_prompts.md`, do not regenerate here · use: Pauṇḍra
 **TRL01S05-06** · GFX card — made in the edit over the title plate, not generated · screen 2:04.0–2:05.0 · “अठारह दिन” / Eighteen days
 **TRL01S05-07** · PULL ← `P3C04S01-01` · screen 2:05.0–2:07.0 · generate it from `build/P3C04_prompts.md`, do not regenerate here · use: from above — the host turning into a revolving wheel, rim within rim
 **TRL01S05-08** · PULL ← `P3C04S01-03` · screen 2:07.0–2:12.0 · generate it from `build/P3C04_prompts.md`, do not regenerate here · use: the take with L03: from "पिताजी ने" to the end
@@ -82,13 +82,13 @@ Paste each block into Google Flow. Attach the listed reference sheets as Ingredi
 
 ## TRL01S06 · ACT IIIb — काल — "KĀLO 'SMI" · 0:17
 
-**TRL01S06-01** · PULL ← `P2C08S10-06` · screen 2:19.0–2:21.0 · generate it from `build/P2C08_prompts.md`, do not regenerate here · use: 120 fps — Gāṇḍīva slipping from his fingers to the chariot floor
-**TRL01S06-02** · PULL ← `P3C01S04-02.1` · screen 2:21.0–2:25.0 · generate it from `build/P3C01_prompts.md`, do not regenerate here · use: the first take (L01), second sentence only
-**TRL01S06-03** · PULL ← `P2C08S10-08` · screen 2:25.0–2:27.0 · generate it from `build/P2C08_prompts.md`, do not regenerate here · use: Kṛṣṇa turns and looks at him
-**TRL01S06-04** · PULL ← `P3C01S06-03` · screen 2:27.0–2:30.5 · generate it from `build/P3C01_prompts.md`, do not regenerate here · use: the sky fills — light like a thousand suns
-**TRL01S06-05** · PULL ← `P3C01S06-05.1` · screen 2:30.5–2:32.5 · generate it from `build/P3C01_prompts.md`, do not regenerate here · use: the first take (L05): the form speaking, "मैं काल हूँ…"
-**TRL01S06-06** · PULL ← `P3C01S07-03` · screen 2:32.5–2:34.0 · generate it from `build/P3C01_prompts.md`, do not regenerate here · use: 120 fps — he picks up Gāṇḍīva and strings it
-**TRL01S06-07** · PULL ← `P3C01S07-04` · screen 2:34.0–2:36.0 · generate it from `build/P3C01_prompts.md`, do not regenerate here · use: the twang rolling over both armies — SMASH TO BLACK on the echo
+**TRL01S06-01** · PULL ← `P2C08S48-10` · screen 2:19.0–2:21.0 · generate it from `build/P2C08_prompts.md`, do not regenerate here · use: Gāṇḍīva slips from his fingers and slides along the wood
+**TRL01S06-02** · PULL ← `P2C08S48-06` · screen 2:21.0–2:25.0 · generate it from `build/P2C08_prompts.md`, do not regenerate here · use: the take with L03: from "राज्य से हमें क्या" to the end
+**TRL01S06-03** · PULL ← `P2C08S48-07` · screen 2:25.0–2:27.0 · generate it from `build/P2C08_prompts.md`, do not regenerate here · use: Kṛṣṇa listens, the reins in his hands; he does not turn round
+**TRL01S06-04** · PULL ← `P3C01S09-06` · screen 2:27.0–2:30.5 · generate it from `build/P3C01_prompts.md`, do not regenerate here · use: the edges of the horizon rise round one man: plain, armies, river, sky
+**TRL01S06-05** · PULL ← `P3C01S10-08` · screen 2:30.5–2:32.5 · generate it from `build/P3C01_prompts.md`, do not regenerate here · use: one man's face in that light; the voice comes from no side
+**TRL01S06-06** · PULL ← `P3C01S14-07` · screen 2:32.5–2:34.0 · generate it from `build/P3C01_prompts.md`, do not regenerate here · use: the bow is where it fell; he picks it up
+**TRL01S06-07** · PULL ← `P3C01S14-09` · screen 2:34.0–2:36.0 · generate it from `build/P3C01_prompts.md`, do not regenerate here · use: the twang rolling over both armies — SMASH TO BLACK on the echo
 
 ## TRL01S07 · TITLE — "महाभारत" · 0:12
 

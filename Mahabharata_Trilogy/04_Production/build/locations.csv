@@ -14,7 +14,11 @@ LOC_WOMENS_QUARTERS,"अंतःपुर, हस्तिनापुर",P1,"
 LOC_YAMUNA_FERRY,यमुना घाट,P1,"a quiet Yamunā ferry landing: reeds, a long wooden ferry boat, a punting pole, mud steps",late afternoon with mist
 LOC_YAMUNA_DVIPA,यमुना का द्वीप,P1,the island in the Yamunā where Vyāsa was born; always a painted screen of the shadow-puppet inlay,lamp-lit leather screen (added 23 Dec)
 LOC_DASA_SETTLEMENT,दाशों की बस्ती,P1,"a fishermen's settlement on the river: huts of reed and mud, drying nets on poles, smoke, fish-oil lamps, an open assembly ground under a great tree","dusk (the king's visit, 1.94.46–53); day (the assembly of the vow, 1.94.67–90); flower-fall (changed 23 Dec)"
-LOC_KASHI,काशी स्वयंवर,P1,"a crowded royal swayamvara ground of a river city, painted pavilions, kings' chariots",day (montage)
+LOC_KASHI,काशी स्वयंवर,P1 P2,"a crowded royal swayamvara ground of a river city, painted pavilions, kings' chariots",day (montage)
+LOC_SHALVA_GATE,शाल्व नगर का द्वार,P2,"the gate and hall of Śālva's city, mostly seen from the inside: a dark cool hall, a blazing white doorway, one small figure going out into it",noon
+LOC_RAMA_DUEL,राम–भीष्म युद्ध-भूमि (सरस्वती तट),P2,"Kurukṣetra on the Sarasvatī, two generations before the war: the same plain, but green, the river full, ascetics on the bank, people standing to watch; the thorn tree is only a sapling","dawn, noon and night in quick turns"
+LOC_AMBA_RIVER,यमुना तट — अंबा की तपोभूमि,P2,"the bare bank of the Yamunā where she lives on wind, water, one leaf: sand, stones, one leafless bush, a slow dark river; the seasons pass over it and she does not move",dusk; seasons passing
+LOC_STHUNA_HOUSE,स्थूण यक्ष का घर,P2,"the yakṣa's house in a forest that people avoid: a high wall and gate plastered with lime and clay, white rooms where nobody has lived with anybody, thin smoke with the smell of parched rice, black trees all round",dusk
 LOC_NIYOGA_CHAMBER,शयनकक्ष (नियोग),P1,"a royal bedchamber, oil lamps burning, white bed-linen, dark corners",night
 LOC_GANDHARA,गांधार प्रासाद,P1,"a north-western mountain citadel of dressed stone and timber: wool and silk hangings, bronze braziers, snow peaks through tall windows",cold daylight
 LOC_KUNTIBHOJA,कुंतिभोज का प्रासाद,P1 P2,the Bhoja king's palace of carved sandstone and timber with painted walls; an east-facing inner court open to the sunrise; a great assembly court for the svayaṃvara of thousands of kings,dawn; midnight; svayaṃvara day

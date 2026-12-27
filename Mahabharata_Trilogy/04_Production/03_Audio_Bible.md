@@ -36,6 +36,7 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | THM_VAN | वनवास | FLOW | longing forest theme: bansuri and soft strings, monsoon textures, distant birds, slow 66 BPM | 2:30 |
 | THM_ABHIMANYU | अभिमन्यु — बालवीर | FLOW | bright youthful heroic theme: fast strings, ringing horns, war drums, 120 BPM, ends broken on a single note | 2:30 |
 | THM_GANGA | गंगा — माँ | FLOW | flowing harp and jal-tarang arpeggios, wordless female choir, water textures; a river who is also a mother | 2:30 |
+| THM_BHUMI | भूमि — सबकी माँ | FLOW | one bowed low string that moves like slow water, very few notes, answered far away by a second; no drums; the earth who outlasts every king (6.5–6.13) | 2:00 |
 
 ---
 ## 2. SCENE CUES — chapter-wise (MUS_*). TOOL: FLOW = Flow Music · ELM = ElevenLabs Music · SIL = jaan-boojh kar silence (no cue generation)
@@ -266,26 +267,13 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C07_I | The embassy | FLOW | a single drone, minimal, until everybody sits; one string for Kuntī's room | 2:00 |
 | MUS_P2C07_J | The plot and the form | FLOW | low strings; from the laugh (5.129.4) drums that come out of the sky, not out of the orchestra, THM_KALA, wordless men's voices | 2:30 |
 | MUS_P2C07_K | "The time has come" | FLOW | THM_KUNTI on solo flute over a low THM_KARNA pulse; ends unresolved | 1:00 |
-| MUS_P2C08_A | Kṛṣṇa and Karṇa in the chariot | FLOW | THM_KRISHNA and THM_KARNA in dialogue | 3:00 |
-| MUS_P2C08_B | The sacrifice of weapons | FLOW | THM_KALA ritual pulse | 1:00 |
-| MUS_P2C08_C | Omens | FLOW | celestial dread | 1:00 |
-| MUS_P2C08_D | Kuntī and Karṇa | FLOW | THM_KUNTI into the full THM_KARNA for the first time, collapsing into one bansuri | 3:00 |
-| MUS_P2C08_E | Commanders | FLOW | mobilisation montage | 1:30 |
-| MUS_P2C08_F | Ulūka | FLOW | mocking sting | 0:40 |
-| MUS_P2C08_G | Ambā | FLOW | dark tragic inlay cue, fire at the end | 2:00 |
-| MUS_P2C08_H | Rāma vs Bhīṣma, 23 days | FLOW | THM_WAR ancient variant | 1:00 |
-| MUS_P2C08_I | Day One — the conches | FLOW | THM_MAIN building to the conches | 2:00 |
-| MUS_P2C08_J | Gāṇḍīva falls | FLOW | one sting, then silence | 0:30 |
+| MUS_P2C08_A | The two marches | FLOW | begins on the two conches of 5.149.64 and does not stop: marching drums of two armies in two metres, slowly falling into one; wide, like a sea at moonrise | 1:10 |
+| MUS_P2C08_B | The oath of the old man | FLOW | a single low drum under Bhīṣma's terms; breaks off at the first red drop; dry variants: a slow Vṛṣṇi drum for Balarāma, a brass call one note too long for Rukmin | 1:00 |
+| MUS_P2C08_C | "First, Bhīṣma" | FLOW | war drums that begin on Arjuna's vow (5.160.8), grow under the conches (6.23.12–19) and break in the middle of a bar when the wheels stop; later the same broken bar, slower (6.41; day ten) | 2:30 |
+| MUS_P2C08_D | The eldest | FLOW | one plucked string: the figure heard under Ambā in P1C02; warmer for Śikhaṇḍinī; stops at the river | 2:30 |
+| MUS_P2C08_E | The feast before | FLOW | real joy, drums and conches, major and wide, no warning in it; cut in the middle of a beat | 1:10 |
+| MUS_P2C08_F | Before the friend (the form of Time) | FLOW | thirty voices without a word, no language, no melody, a slowly widening chord; from 6.33.12 to 6.33.31, then cut dead: "मैं काल हूँ" is spoken in silence | 1:00 |
 | MUS_P2C08_Z | End credits — Part II | FLOW | THM_KARNA and THM_DRAUPADI suite | 3:00 |
-| MUS_P3C01_A | Sañjaya's report | FLOW | THM_KALA quiet, a blind king's darkness | 1:30 |
-| MUS_P3C01_B | Vyāsa's gift | FLOW | short mystical cue | 0:40 |
-| MUS_P3C01_C | Arjuna's despair | FLOW | THM_ARJUNA broken, strings sagging | 1:30 |
-| MUS_P3C01_D | The teaching | FLOW | THM_KRISHNA long-form, minimal and luminous | 3:00 |
-| MUS_P3C01_E | The form of Time | FLOW | THM_KALA at full scale, orchestra and choir | 2:00 |
-| MUS_P3C01_F | "Kālo'smi" choral | ELM | massive male choir chanting the Sanskrit line "kālo 'smi lokakṣayakṛt pravṛddhaḥ" in slow syllables over sub-bass | 0:40 |
-| MUS_P3C01_G | "Naṣṭo mohaḥ" — Gāṇḍīva lifted | FLOW | THM_MAIN rising | 1:00 |
-| MUS_P3C01_H | Yudhiṣṭhira's barefoot walk | FLOW | THM_DHARMA | 2:30 |
-| MUS_P3C01_I | Yuyutsu crosses | FLOW | single brave phrase | 0:40 |
 | MUS_P3C02_A | Day 1 — the collision | FLOW | THM_WAR full | 2:30 |
 | MUS_P3C02_B | Uttara falls; Śaṅkha rescued | FLOW | short elegy | 1:00 |
 | MUS_P3C02_C | Day 2 — Bhīma and the Kaliṅgas | FLOW | THM_BHIMA as battle percussion | 2:00 |

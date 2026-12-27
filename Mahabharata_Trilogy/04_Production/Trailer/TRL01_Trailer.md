@@ -1,5 +1,5 @@
 # TRL01 · महाभारत — घोषणा ट्रेलर "प्रश्न" (0:00 – 2:54)
-**Logline:** Ek andha raja andhere mein poochhta hai — *"unhone kya kiya, Sañjaya?"* Trailer us prashn ka uttar nahi deta; sirf prashnon ki ek zanjeer dikhata hai — Draupadī ka, Arjuna ka — aur ant mein ek hi uttar: **"कालोऽस्मि"**.
+**Logline:** Ek andha raja andhere mein poochhta hai — *"unhone kya kiya, Sañjaya?"* Trailer us prashn ka uttar nahi deta; sirf prashnon ki ek zanjeer dikhata hai — Draupadī ka, Arjuna ka — aur ant mein ek hi uttar: **"मैं काल हूँ"**.
 
 **Trailer ke teen niyam (compiler har build par jaanchta hai — `tools/mbx.py compile`):**
 1. **Har frame film ka apna clip hai** — `PULL` row = film ka asli clip (SOURCE). Trailer ke liye sirf **do** naye shot generate hote hain (title plate aur ek slow-motion paasa). Koi naya chehra, koi nayi jagah nahi — isliye trailer aur film mein drift = 0, aur trailer ka koi bhi shot film se "gayab" nahi hoga.
@@ -27,7 +27,7 @@ Table columns: `SEC` `=` = film clip ki lambai · `MODE` `PULL` film clip / `GFX
 - **LOC:** = (film clips)
 - **CAST:** = (film clips)
 - **CE:** 6.23.1; 6.15.72; card 1.2.9
-- **HOOK:** Andhere mein ek paasa ludhakta hai; ek andha raja poochhta hai — "unhone kya kiya?" Aur Sañjaya ki aankh ki putli mein Kurukṣetra khul jaata hai.
+- **HOOK:** Andhere mein ek paasa ludhakta hai; ek andha raja poochhta hai — "unhone kya kiya?" Aur andhere mein khadi ek lau Kurukṣetra ka sooraj ban jaati hai.
 - **MUSIC:** MUS_TRL_S1 → MUS_TRL_A (in at 0:06.5)
 - **SFX:** SFX_TRL_DICE_SLOW, SFX_DICE_RATTLE, SFX_DICE_CLACK, SFX_CONCH_FAR, SFX_TRL_WHOOSH, SFX_TRL_BRAAM
 - **AMB:** SFX_AMB_ROOM_TONE, SFX_AMB_PALACE_NIGHT
@@ -37,20 +37,20 @@ Table columns: `SEC` `=` = film clip ki lambai · `MODE` `PULL` film clip / `GFX
 | 01 | — | GFX | — | pure black, 2.39:1 bars | — | — | SFX_TRL_DICE_SLOW — the first bounce only, in total darkness | 0:00.0–0:02.0 | — |
 | 02 | = | PULL | = | the dice turning between the long fingers; no face | — | L01 | SFX_DICE_RATTLE; L01 starts at 0:02.5, a whisper | 0:02.0–0:05.0 | P1C07S01-02 |
 | 03 | = | PULL | = | the die lands and stops | — | L01 | SFX_DICE_CLACK, then the room holds its breath | 0:05.0–0:06.5 | P1C07S02-03 |
-| 04 | = | PULL | = | the whole push into Sañjaya's pupil until it becomes the plain | — | L01 | MUS_TRL_A: first sub pulse | 0:06.5–0:11.0 | P3C01S02-04 |
-| 05 | = | PULL | = | two oceans of men at grey dawn; the empty strip between them | — | L01 | L01 ends ~0:14 on "संजय"; SFX_CONCH_FAR at 0:14.5 | 0:11.0–0:16.0 | P3C01S03-01 |
-| 06 | = | PULL | = | the blind king alone among low lamps, listening | — | — | far rumble | 0:16.0–0:18.0 | P3C01S01-01 |
-| 07 | = | PULL | = | the last three seconds of his line | — | L02 | — | 0:18.0–0:21.0 | P3C01S01-04 |
+| 04 | = | PULL | = | black; far down in it one small flame, standing still | — | L01 | MUS_TRL_A: first sub pulse | 0:06.5–0:11.0 | P2C08S45-02 |
+| 05 | = | PULL | = | the flame becomes the sun's edge over a dark line of men | — | L01 | L01 ends ~0:14 on "संजय"; SFX_CONCH_FAR at 0:14.5 | 0:11.0–0:16.0 | P2C08S45-03 |
+| 06 | = | PULL | = | the same blind king by his one lamp, lost in thought | — | — | far rumble | 0:16.0–0:18.0 | P3C01S01-02 |
+| 07 | = | PULL | = | the last three seconds of his line | — | L02 | — | 0:18.0–0:21.0 | P3C01S02-11 |
 | 08 | — | GFX | — | molten-gold Devanagari over the title plate (see TRAILER_BIBLE §6) | CARD “कलि और द्वापर के संधिकाल में” ‖ EN “At the turn of two ages” | — | SFX_TRL_WHOOSH in, SFX_TRL_BRAAM on the full word | 0:21.0–0:24.0 | — |
 
 **DIALOGUE**
-- L01 · DHR_C (V.O.) · VOX_02 · [whispers, slowly] धर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः। मामकाः पाण्डवाश्चैव किमकुर्वत संजय॥ {CE 6.23.1 · VO = P3C01S03 L01}
-- L02 · DHR_C · VOX_02 · [broken] वहाँ जो कुछ हुआ, संजय — मुझे सब कुछ बताओ। {CE 6.15.72 · VO = P3C01S01 L03}
+- L01 · DHR_C (V.O.) · VOX_02 · [whispers, slowly] धर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः। मामकाः पाण्डवाश्चैव किमकुर्वत संजय॥ {CE 6.23.1 · VO = P2C08S45 L01}
+- L02 · DHR_C · VOX_02 · [broken] संजय, वहाँ जो कुछ हुआ, सब मुझसे कहो। {CE 6.15.72 · VO = P3C01S02 L05}
 
 **SUBTITLES**
 - L01 · EN · On the field of dharma, on the field of the Kurus — my sons and the sons of Pandu, gathered and eager to fight: what did they do, Sanjaya?
 - L01 · HI · धर्मक्षेत्र कुरुक्षेत्र में, युद्ध की इच्छा से इकट्ठे हुए मेरे और पांडु के पुत्रों ने क्या किया, संजय?
-- L02 · EN · Tell me everything that happened there, Sanjaya.
+- L02 · EN · Sanjaya, tell me all that happened there.
 
 ---
 
@@ -165,18 +165,18 @@ Table columns: `SEC` `=` = film clip ki lambai · `MODE` `PULL` film clip / `GFX
 | 04 | = | PULL | = | her left hand gathers the hair: blue-black, bright as a great snake | — | — | — | 1:38.5–1:39.5 | P2C07S53-01 |
 | 05 | = | PULL | = | the take with L01: the hair held out between them; cut out "कमलनयन" and "जब-जब… चाहो" | — | L01 | MUS_TRL_E drops to a single bansuri | 1:39.5–1:43.5 | P2C07S53-02 |
 | 06 | = | PULL | = | very calm, the two fingers beside his eye; L04 without "माधव" | — | L02 | SFX_TRL_SUBDROP after "जाएगी" | 1:43.5–1:48.0 | P2C07S68-08 |
-| 07 | = | PULL | = | an old woman in white in the shade of his upper cloth | — | — | noon heat shimmer | 1:48.0–1:49.0 | P2C08S04-02 |
-| 08 | = | PULL | = | the second take (L12): from "आपके पाँच पुत्र" to the end | — | L03 | MUS_TRL_E: THM_KARNA brass chord held under the last word | 1:49.0–1:56.0 | P2C08S04-10 |
+| 07 | = | PULL | = | an old woman in the shade of his upper cloth, waiting behind him | — | — | noon heat shimmer | 1:48.0–1:49.0 | P2C08S09-04 |
+| 08 | = | PULL | = | the whole take (L05) | — | L03 | MUS_TRL_E: THM_KARNA brass chord held under the last word | 1:49.0–1:56.0 | P2C08S11-06 |
 
 **DIALOGUE**
 - L01 · DRP_F · VOX_12 · [holding out the hair] इन्हें दुःशासन के हाथ ने खींचा था। … इन्हें याद रखना। {CE 5.80.36 · VO = P2C07S53 L01}
 - L02 · DUR_D · VOX_10 · [very calm] तीखी सुई की नोक जितनी भूमि को बेध सके, हमारी उतनी भी भूमि पांडवों के लिए नहीं छोड़ी जाएगी। {CE 5.125.26 · VO = P2C07S68 L04}
-- L03 · KRN_D · VOX_09 · [very quiet] आपके पाँच पुत्र कभी नष्ट नहीं होंगे, यशस्विनी — अर्जुन के बिना, कर्ण के साथ… या अर्जुन के साथ, मेरे मरने पर। {CE 5.144.22 · VO = P2C08S04 L12}
+- L03 · KRN_U · VOX_09 · [very quiet] यशस्विनी, आपके पाँच पुत्र कभी नष्ट नहीं होंगे: अर्जुन के बिना, पर कर्ण समेत; या अर्जुन समेत, और मैं मारा गया। {CE 5.144.22 · VO = P2C08S11 L05}
 
 **SUBTITLES**
 - L01 · EN · Duhshasana's hand dragged this hair… Remember it.
 - L02 · EN · As much earth as the point of a sharp needle can pierce — not even that much will we give up to the Pandavas.
-- L03 · EN · Your five sons will never perish, glorious one — without Arjuna, with Karna… or with Arjuna, when I am slain.
+- L03 · EN · Glorious one, your five sons will never be lost: without Arjuna, but with Karna; or with Arjuna, and I am slain.
 
 ---
 
@@ -192,10 +192,10 @@ Table columns: `SEC` `=` = film clip ki lambai · `MODE` `PULL` film clip / `GFX
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND | TC | SOURCE |
 |---|---|---|---|---|---|---|---|---|---|
 | 01 | — | GFX | — | molten-gold Devanagari over the title plate | CARD “अठारह अक्षौहिणी” ‖ EN “Eighteen armies” | — | SFX_TRL_WHOOSH, SFX_TRL_BRAAM | 1:56.0–1:57.5 | — |
-| 02 | = | PULL | = | two oceans of men in grey pre-dawn light | — | — | SFX_AMB_KURU_DAWN | 1:57.5–1:59.5 | P2C08S09-01 |
-| 03 | = | PULL | = | ECU → MCU: the lion's roar, then the conch | — | — | SFX_CONCH_BHISHMA, then SFX_CONCH_TUMULT_KURU; MUS_TRL_F slams in | 1:59.5–2:01.5 | P2C08S09-02 |
-| 04 | = | PULL | = | the white horses, the two divine conches | — | — | SFX_CONCH_PANCAJANYA, SFX_CONCH_DEVADATTA | 2:01.5–2:03.0 | P2C08S09-04 |
-| 05 | = | PULL | = | Pauṇḍra | — | — | SFX_CONCH_PAUNDRA | 2:03.0–2:04.0 | P2C08S09-05 |
+| 02 | = | PULL | = | two oceans of men in grey light, waiting for one and the same sun | — | — | SFX_AMB_KURU_DAWN | 1:57.5–1:59.5 | P2C08S43-03 |
+| 03 | = | PULL | = | the old man roars like a lion, and lifts the conch | — | — | SFX_CONCH_BHISHMA, then SFX_CONCH_TUMULT_KURU; MUS_TRL_F slams in | 1:59.5–2:01.5 | P2C08S46-01 |
+| 04 | = | PULL | = | the great car with white horses; Kṛṣṇa's conch, Arjuna's behind it | — | — | SFX_CONCH_PANCAJANYA, SFX_CONCH_DEVADATTA | 2:01.5–2:03.0 | P2C08S46-03 |
+| 05 | = | PULL | = | Pauṇḍra | — | — | SFX_CONCH_PAUNDRA | 2:03.0–2:04.0 | P2C08S46-05 |
 | 06 | — | GFX | — | molten-gold Devanagari over the title plate | CARD “अठारह दिन” ‖ EN “Eighteen days” | — | SFX_TRL_SUBDROP | 2:04.0–2:05.0 | — |
 | 07 | = | PULL | = | from above — the host turning into a revolving wheel, rim within rim | — | — | SFX_CHARIOT_ROLL | 2:05.0–2:07.0 | P3C04S01-01 |
 | 08 | = | PULL | = | the take with L03: from "पिताजी ने" to the end | — | L01 | MUS_TRL_F dips to a low pulse under him | 2:07.0–2:12.0 | P3C04S01-03 |
@@ -226,23 +226,23 @@ Table columns: `SEC` `=` = film clip ki lambai · `MODE` `PULL` film clip / `GFX
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND | TC | SOURCE |
 |---|---|---|---|---|---|---|---|---|---|
-| 01 | = | PULL | = | 120 fps — Gāṇḍīva slipping from his fingers to the chariot floor | — | — | silence; the thud of the clip; SFX_HEARTBEAT | 2:19.0–2:21.0 | P2C08S10-06 |
-| 02 | = | PULL | = | the first take (L01), second sentence only | — | L01 | silence under him | 2:21.0–2:25.0 | P3C01S04-02 |
-| 03 | = | PULL | = | Kṛṣṇa turns and looks at him | — | — | silence — the longest held frame of the trailer | 2:25.0–2:27.0 | P2C08S10-08 |
-| 04 | = | PULL | = | the sky fills — light like a thousand suns | — | L02 | SFX_SUN_BLAZE, SFX_VISHVARUPA; MUS_TRL_G bloom on "कालोऽस्मि" | 2:27.0–2:30.5 | P3C01S06-03 |
-| 05 | = | PULL | = | the first take (L05): the form speaking, "मैं काल हूँ…" | — | L03 | MUS_TRL_G choir at full | 2:30.5–2:32.5 | P3C01S06-05 |
-| 06 | = | PULL | = | 120 fps — he picks up Gāṇḍīva and strings it | — | — | SFX_BOW_DRAW; MUS_TRL_G cuts | 2:32.5–2:34.0 | P3C01S07-03 |
-| 07 | = | PULL | = | the twang rolling over both armies — SMASH TO BLACK on the echo | — | — | SFX_GANDIVA_TWANG alone | 2:34.0–2:36.0 | P3C01S07-04 |
+| 01 | = | PULL | = | Gāṇḍīva slips from his fingers and slides along the wood | — | — | silence; wood, one string by itself; SFX_HEARTBEAT | 2:19.0–2:21.0 | P2C08S48-10 |
+| 02 | = | PULL | = | the take with L03: from "राज्य से हमें क्या" to the end | — | L01 | silence under him | 2:21.0–2:25.0 | P2C08S48-06 |
+| 03 | = | PULL | = | Kṛṣṇa listens, the reins in his hands; he does not turn round | — | — | silence — the longest held frame of the trailer | 2:25.0–2:27.0 | P2C08S48-07 |
+| 04 | = | PULL | = | the edges of the horizon rise round one man: plain, armies, river, sky | — | L02 | SFX_SUN_BLAZE, SFX_VISHVARUPA; MUS_TRL_G bloom on "मैं काल हूँ" | 2:27.0–2:30.5 | P3C01S09-06 |
+| 05 | = | PULL | = | one man's face in that light; the voice comes from no side | — | L03 | MUS_TRL_G choir at full | 2:30.5–2:32.5 | P3C01S10-08 |
+| 06 | = | PULL | = | the bow is where it fell; he picks it up | — | — | SFX_BOW_DRAW; MUS_TRL_G cuts | 2:32.5–2:34.0 | P3C01S14-07 |
+| 07 | = | PULL | = | the twang rolling over both armies — SMASH TO BLACK on the echo | — | — | SFX_GANDIVA_TWANG alone | 2:34.0–2:36.0 | P3C01S14-09 |
 
 **DIALOGUE**
-- L01 · ARJ_H · VOX_07 · [broken] ऐसे राज्य का क्या करूँ, गोविंद — ऐसे भोगों का, ऐसे जीवन का? {CE 6.23.32 · VO = P3C01S04 L01}
-- L02 · KRS_C (V.O.) · VOX_13 · [vast, layered] कालोऽस्मि लोकक्षयकृत् प्रवृद्धः — {CE 6.33.32 · VO = P3C01S06 L05}
-- L03 · KRS_C · VOX_13 · [vast, layered] मैं काल हूँ, लोकों का नाश करने वाला, बढ़ा हुआ — {CE 6.33.32 · VO = P3C01S06 L05}
+- L01 · ARJ_H · VOX_07 · [broken] राज्य से हमें क्या, गोविंद? भोगों से क्या, या जीवन से? {CE 6.23.32 · VO = P2C08S48 L03}
+- L02 · KRS_C (V.O.) · VOX_13 · [from no direction; not loud; like a fact] मैं काल हूँ, {CE 6.33.32 · VO = P3C01S10 L04}
+- L03 · KRS_C (V.O.) · VOX_13 · [the same breath, going on] लोकों का नाश करने वाला, बढ़ा हुआ; {CE 6.33.32 · VO = P3C01S10 L04}
 
 **SUBTITLES**
-- L01 · EN · What would I do with such a kingdom, Govinda — such pleasures, such a life?
-- L02 · EN · <i>Kalo'smi lokakshayakrit pravriddhah —</i>
-- L03 · EN · I am Time — the destroyer of worlds, grown to my full —
+- L01 · EN · What is a kingdom to us, Govinda? What are pleasures, or life?
+- L02 · EN · I am Time,
+- L03 · EN · destroyer of worlds, grown…
 
 ---
 
@@ -295,8 +295,8 @@ Table columns: `SEC` `=` = film clip ki lambai · `MODE` `PULL` film clip / `GFX
 ---
 ### TRL01 — Spoiler guardrails (kya trailer mein KABHI nahi aayega)
 * Koi mṛtyu nahi: Bhīṣma ki śaraśayyā, Abhimanyu ka ant, Ghaṭotkaca ka girna (P3C05S02-07/08), Karṇa ka pahiya, Duryodhana ki jaangh, Sauptika raat — sab trailer se bahar. Shot P3C05S02-01 sirf aakaash mein Ghaṭotkaca hai; P3C07S06-05 sirf gadaon ki takkar.
-* Koi "kisne kise" nahi: P3C01S06 L06 (*"द्रोण, भीष्म, जयद्रथ, कर्ण — मेरे मारे हुओं को मारो"*) jaan-boojh kar bahar; L05 ka sirf pehla aadha.
-* P2C08S04 L12 ka pehla vaakya (*"अर्जुन को मारूँ… या सव्यसाची के हाथों मरूँ"*) nahi — sirf "aapke paanch putra…": daav dikhta hai, parinaam nahi.
+* Koi "kisne kise" nahi: P3C01S10 L06 (*"द्रोण, भीष्म, जयद्रथ, कर्ण… मेरे मारे हुए हैं"*) jaan-boojh kar bahar; L04 ka sirf pehla aadha.
+* P2C08S11 L04 (*"…मार सकने पर भी मैं संग्राम में आपके बेटों को नहीं मारूँगा…"*, 5.144.20) nahi — sirf L05 "आपके पाँच पुत्र…" (5.144.22): daav dikhta hai, parinaam nahi.
 * Bhīma ki pratigya aur Duryodhana ki suī = vachan, parinaam nahi.
 
 ### TRL01 — NOT-CE guardrails

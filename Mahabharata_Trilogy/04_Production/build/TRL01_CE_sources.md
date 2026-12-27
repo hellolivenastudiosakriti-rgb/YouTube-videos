@@ -2,8 +2,8 @@
 
 | TC | Kaun | Trailer mein | English subtitle | CE | Film take |
 |---|---|---|---|---|---|
-| 0:02.0 | DHR_C (V.O.) | धर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः। मामकाः पाण्डवाश्चैव किमकुर्वत संजय॥ | On the field of dharma, on the field of the Kurus — my sons and the sons of Pandu, gathered and eager to fight: what did they do, Sanjaya? | CE 6.23.1 | P3C01S03 L01 |
-| 0:18.0 | DHR_C | वहाँ जो कुछ हुआ, संजय — मुझे सब कुछ बताओ। | Tell me everything that happened there, Sanjaya. | CE 6.15.72 | P3C01S01 L03 |
+| 0:02.0 | DHR_C (V.O.) | धर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः। मामकाः पाण्डवाश्चैव किमकुर्वत संजय॥ | On the field of dharma, on the field of the Kurus — my sons and the sons of Pandu, gathered and eager to fight: what did they do, Sanjaya? | CE 6.23.1 | P2C08S45 L01 |
+| 0:18.0 | DHR_C | संजय, वहाँ जो कुछ हुआ, सब मुझसे कहो। | Sanjaya, tell me all that happened there. | CE 6.15.72 | P3C01S02 L05 |
 | 0:21.0 | card | **कलि और द्वापर के संधिकाल में** | At the turn of two ages | see TRAILER_BIBLE §6 | — |
 | 0:24.0 | BHS_A | अद्य प्रभृति मे दाश ब्रह्मचर्यं भविष्यति। | From this day on, fisher-chief, I shall live a celibate. | CE 1.94.88 | P1C01S18 L07 |
 | 0:30.0 | VO (sky) | भीष्म… यह भीष्म है… भीष्म… | Bhishma… He is Bhishma — the Terrible… Bhishma… | CE 1.94.90 | P1C01S18 L10 |
@@ -22,13 +22,13 @@
 | 1:28.5 | BHM_T | यदि युद्ध में इस पापी… की छाती बलपूर्वक चीरकर उसका रक्त न पीऊँ! | …if in battle I do not tear open the chest of this sinner by force, and drink his blood! | CE 2.61.46 | P1C07S15 L04 |
 | 1:39.5 | DRP_F | इन्हें दुःशासन के हाथ ने खींचा था। … इन्हें याद रखना। | Duhshasana's hand dragged this hair… Remember it. | CE 5.80.36 | P2C07S53 L01 |
 | 1:43.5 | DUR_D | तीखी सुई की नोक जितनी भूमि को बेध सके, हमारी उतनी भी भूमि पांडवों के लिए नहीं छोड़ी जाएगी। | As much earth as the point of a sharp needle can pierce — not even that much will we give up to the Pandavas. | CE 5.125.26 | P2C07S68 L04 |
-| 1:49.0 | KRN_D | आपके पाँच पुत्र कभी नष्ट नहीं होंगे, यशस्विनी — अर्जुन के बिना, कर्ण के साथ… या अर्जुन के साथ, मेरे मरने पर। | Your five sons will never perish, glorious one — without Arjuna, with Karna… or with Arjuna, when I am slain. | CE 5.144.22 | P2C08S04 L12 |
+| 1:49.0 | KRN_U | यशस्विनी, आपके पाँच पुत्र कभी नष्ट नहीं होंगे: अर्जुन के बिना, पर कर्ण समेत; या अर्जुन समेत, और मैं मारा गया। | Glorious one, your five sons will never be lost: without Arjuna, but with Karna; or with Arjuna, and I am slain. | CE 5.144.22 | P2C08S11 L05 |
 | 1:56.0 | card | **अठारह अक्षौहिणी** | Eighteen armies | see TRAILER_BIBLE §6 | — |
 | 2:04.0 | card | **अठारह दिन** | Eighteen days | see TRAILER_BIBLE §6 | — |
 | 2:07.0 | ABH_A | पिताजी ने मुझे व्यूह भेदने का उपाय सिखाया है… पर किसी संकट में बाहर निकलना — मैं नहीं जानता। | My father taught me how to break into the formation… but how to get out, if danger comes — that I do not know. | CE 7.34.19 | P3C04S01 L03 |
-| 2:21.0 | ARJ_H | ऐसे राज्य का क्या करूँ, गोविंद — ऐसे भोगों का, ऐसे जीवन का? | What would I do with such a kingdom, Govinda — such pleasures, such a life? | CE 6.23.32 | P3C01S04 L01 |
-| 2:27.0 | KRS_C (V.O.) | कालोऽस्मि लोकक्षयकृत् प्रवृद्धः — | <i>Kalo'smi lokakshayakrit pravriddhah —</i> | CE 6.33.32 | P3C01S06 L05 |
-| 2:30.5 | KRS_C | मैं काल हूँ, लोकों का नाश करने वाला, बढ़ा हुआ — | I am Time — the destroyer of worlds, grown to my full — | CE 6.33.32 | P3C01S06 L05 |
+| 2:21.0 | ARJ_H | राज्य से हमें क्या, गोविंद? भोगों से क्या, या जीवन से? | What is a kingdom to us, Govinda? What are pleasures, or life? | CE 6.23.32 | P2C08S48 L03 |
+| 2:27.0 | KRS_C (V.O.) | मैं काल हूँ, | I am Time, | CE 6.33.32 | P3C01S10 L04 |
+| 2:30.5 | KRS_C (V.O.) | लोकों का नाश करने वाला, बढ़ा हुआ; | destroyer of worlds, grown… | CE 6.33.32 | P3C01S10 L04 |
 | 2:36.0 | card | **महाभारत** | MAHABHARATA | see TRAILER_BIBLE §6 | — |
 | 2:42.0 | VAI_A (V.O.) | जो यहाँ है, वही अन्यत्र है; जो यहाँ नहीं, वह कहीं नहीं। | Whatever is here may be found elsewhere. What is not here is nowhere. | CE 1.56.33 | P1C01S02 L10 |
 | 2:42.0 | card | **तीन भाग। एक महाकाव्य।** | Three parts. One epic. | see TRAILER_BIBLE §6 | — |
