@@ -288,6 +288,8 @@ One event, two tellings. **The first telling we film is the master.** The second
 | The horses with one black ear | 3.115.12–17 (series S21) | 5.104.26–5.117.18 (series S36) | the same thousand: Gādhi's price for Satyavatī; 600 bought by three kings, 400 drowned in the Vitastā; the last of them given away by Aṣṭaka |
 | "A maiden again" | 1.57.63 Satyavatī; 1.190.14 Draupadī; 3.291.16 Kuntī (`P2C05`) | 5.114.11 Mādhavī (series S36.21), told before Karṇa and Kṛṣṇa | nobody in the hall says it |
 | Yayāti falls | 1.83–1.88 (series S09) | 5.118.12–5.121.17 (film C15, `P2C07S65-06`; series S36.31–38) | the same four kings, the same face; there he takes nothing, here he takes from his daughter |
+| "From one lake to another" | 5.88.91 Kṛṣṇa to Kuntī (film C14, seen) | 5.132.14 Vidurā (series S37.11) | the same words; therefore Vidurā has Kuntī's face |
+| Vidurā's words come home | 5.131–5.134 (film C18.1 `P2C07S77-06`, `-07`; series S37) | 15.22.12, 20–22; 15.23.1–18 (film 3B) | "a heart of iron", "not seeing" the son; Yudhiṣṭhira gives the words back to his mother |
 | Duryodhana in Rasātala | 3.239.25–3.240.28 (film B19, `P2C04S38`) | 5.103.38 (film C15, `P2C07S65-05`; series S35.15, S35.36) | "as the Lord made me", the hand on the thigh; he told nobody (3.240.34) |
 | The reed in a boy's hand | 1.57.78; 1.101.24 (film A06, `P1C02S26-01`) | 5.44.4 (series S34.23) | a child's fingers and one thin bright reed; Vidura's palm closes and he does not know why |
 | The person the size of a thumb | 3.281.16 (film B21, `P2C05S09-06`; series S31.37) | 5.45.24 (series S34.36) | the same height, two arms, two legs; there a small flame, here a man of reed |

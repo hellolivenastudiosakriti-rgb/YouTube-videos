@@ -51,6 +51,9 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | KDV_A | CH_DIVODASA_KASHI | Divodāsa of the Kāśis (5.115). Not a king of the Pāñcālas | ~40 | river-blue cotton, short beard, quick to see and quick to say | S36 |
 | PUU_B | CH_PURU | Pūru, grown (5.118.2) | ~26 | PUU_A's open face, a king's white; one hand on the chariot rail | S36 |
 | YDU_B | CH_YADU | Yadu, grown (5.118.2) | ~35 | YDU_A with a fuller beard, dark red | S36 |
+| VDR_A | CH_VIDURA_QUEEN | Vidurā, the mother in Kuntī's tale (5.131–5.134) | ~50 | **the film's Kuntī at fifty**, played by the same actress: the high forehead, grey only at the temples; a red-bordered silk washed too often and never mended carelessly; anklet marks without anklets, small burns on the right hand. Her face is not seen until 5.132.14 [DESIGN; on the ground of 5.132.14 = 5.88.91] | S37 |
+| SMJ_A | CH_SAMJAYA_SAUVIRA | Saṃjaya, her only son, beaten by the king of Sindhu (5.131.4–5.134.15). Not Sañjaya the sūta | ~27 | tall when he stands, which is not before 5.134.11; one eye swollen, a week's beard, a good cloth with mud to the knee; eyes that have been awake all night. His face is not seen until 5.131.36 [DESIGN] | S37 |
+| SMW_A | CH_SAMJAYA_WIFE | His wife (5.132.16) | ~22 | thin wrists, a bangle tied with cloth so that it does not fall off; says nothing and misses nothing [DESIGN] | S37 |
 
 ## 3. New places
 
@@ -86,6 +89,7 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | LOC_BHOJA_NAGARA | Bhoja's city, Uśīnara's (5.116) | caves, falls, gardens, towers, windows like flying cars (5.116.18–19), and from every one of them the forest [DESIGN] | S36 |
 | LOC_SANGAMA_ASHRAMA | The hermitage where Gaṅgā and Yamunā meet (5.118.1–6) | two colours of water with a thin line between; a forest full of kings, seers, nāgas, birds and beasts; one very old tree | S36 |
 | LOC_MADHAVI_VANA | The forest she chose (5.118.6–11) | no lions, no fire, nobody; new grass like beryl shoots, cold clear water, fog at dawn | S36 |
+| LOC_SAUVIRA_KOTHA | A borrowed granary at the foot of the hills, where the beaten house of Sauvīra has taken shelter (5.131.4, 26) | mud walls good for shadows, a roof that drips, one hearth, two mats, a lean-to with one horse; by the door a heap of husks that smokes all night, and under it a trapdoor (5.134.8) [DESIGN] | S37 |
 
 ## 4. New extras and creatures
 
@@ -106,6 +110,7 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | CR_HARINA | The deer of Mādhavī's forest (5.118.7–11), and the fawn of her father's yard [DESIGN] | S36 |
 | X_VIMANAPALA | Heaven's keepers of the flying cars, doors and seats (5.118.21): polite, exact, blank | S36 |
 | X_KSHINAPUNYA | The man whose work it is to throw down those whose merit is spent (5.119.6–7): plain clothes, plain face | S36 |
+| X_SAUVIRA_MITRA | Saṃjaya's friends, "more than a hundred", who do not turn back (5.134.9–10): wet cloaks, held reins, no word | S37 |
 
 ## 5. The episodes
 
@@ -118,5 +123,6 @@ Built from `src/` by `tools/build_series.py --series 2A`. The verse range is eve
 | S34 | घास का बाघ | 5.41–5.45 | 71:35 |
 | S35 | एक भुजा का भार | 5.94–5.103 | 72:45 |
 | S36 | वर की जगह वन | 5.104–5.121 | 96:15 |
+| S37 | पल भर की लपट | 5.131–5.134 | 65:35 |
 
-Still to write: S37 to S43. The card ranges are in `06_Story_Design_P05-18/STORY_DESIGN_2A_Udyoga_Bhishma.md`, "Series table".
+Still to write: S38 to S43. The card ranges are in `06_Story_Design_P05-18/STORY_DESIGN_2A_Udyoga_Bhishma.md`, "Series table".
