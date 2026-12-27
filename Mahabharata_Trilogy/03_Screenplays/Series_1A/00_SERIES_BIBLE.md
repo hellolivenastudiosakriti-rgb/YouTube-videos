@@ -47,7 +47,7 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | SPD_A | CH_SAHASRAPAT | The ṛṣi Sahasrapāt, freed (1.10.7; 1.11.11) | ~75 | thin, supple, laughing eyes, hair like dry grass, bark cloth [DESIGN] | S03 |
 | KHG_A | CH_KHAGAMA | His boyhood friend Khagama (1.11.1) | ~12 | a grave thin boy at his fire, sharp eyebrows [DESIGN] | S03 |
 | JRT_A | CH_JARATKARU | Jaratkāru, best of the Yāyāvaras (1.13.10) | ~55 | dried thin by tapas, hollow cheeks, burning eyes, matted hair to the waist, a torn bark cloth, one water-pot | S04, S06 |
-| VSK_A | CH_VASUKI | Vāsuki, king of the nāgas, in a man's form (1.13.31) | ageless, ~45 | tall, green-gold skin that catches light like scales, a jewel on the brow, dark green silk, a worried elder brother's eyes [DESIGN] | S04, S06, S07, S15 |
+| VKI_A | CH_VASUKI | Vāsuki, king of the nāgas, in a man's form (1.13.31) | ageless, ~45 | tall, green-gold skin that catches light like scales, a jewel on the brow, dark green silk, a worried elder brother's eyes [DESIGN] | S04, S06, S07, S15 |
 | JKN_A | CH_JARATKARU_NAGI | His sister Jaratkāru (1.13.34) | ageless, ~20 → 35 | slender, very quiet, green-gold skin, unbound straight black hair, white silk with a green edge [DESIGN] | S04, S06, S07 |
 | KSY_A | CH_KASHYAPA | Kaśyapa, "like a Prajāpati" (1.14.6) | ageless, ~60 | large calm man, white-brown beard, bark cloth over white cotton, eyes that already know [DESIGN] | S04, S05, S15 |
 | KDR_A | CH_KADRU | Kadrū, mother of the nāgas (1.14.5–8) | ageless, ~30 | sharp beautiful face, black silk with a silver sheen like scales, silver snakes as armlets, quick hands [DESIGN] | S04, S05, S06 |
