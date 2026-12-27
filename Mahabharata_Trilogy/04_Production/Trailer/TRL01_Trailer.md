@@ -199,7 +199,7 @@ Table columns: `SEC` `=` = film clip ki lambai · `MODE` `PULL` film clip / `GFX
 | 06 | — | GFX | — | molten-gold Devanagari over the title plate | CARD “अठारह दिन” ‖ EN “Eighteen days” | — | SFX_TRL_SUBDROP | 2:04.0–2:05.0 | — |
 | 07 | = | PULL | = | from above — the host turning into a revolving wheel, rim within rim | — | — | SFX_CHARIOT_ROLL | 2:05.0–2:07.0 | P3C04S01-01 |
 | 08 | = | PULL | = | the take with L03: from "पिताजी ने" to the end | — | L01 | MUS_TRL_F dips to a low pulse under him | 2:07.0–2:12.0 | P3C04S01-03 |
-| 09 | = | PULL | = | the colossal painted elephant scattering the host | — | — | SFX_ELEPHANT_TRUMPET; MUS_TRL_F slams back | 2:12.0–2:13.5 | P3C03S07-01 |
+| 09 | = | PULL | = | the colossal painted elephant scattering the host | — | — | SFX_ELEPHANT_TRUMPET; MUS_TRL_F slams back | 2:12.0–2:13.5 | P3C02S39-05 |
 | 10 | = | PULL | = | in a moment the whole host lit like a forest on fire | — | — | SFX_TORCH | 2:13.5–2:15.0 | P3C05S01-02 |
 | 11 | = | PULL | = | a giant in the night sky raining rocks | — | — | SFX_RAKSHASA_ROAR | 2:15.0–2:16.0 | P3C05S02-01 |
 | 12 | = | PULL | = | the sky splits: storm and stars on one side, gold over the earth on the other | — | — | SFX_THUNDER_CLEAR | 2:16.0–2:17.0 | P3C06S05-02 |

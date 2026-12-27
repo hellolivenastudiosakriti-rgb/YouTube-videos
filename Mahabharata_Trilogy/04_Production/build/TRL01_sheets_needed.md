@@ -2,7 +2,7 @@
 
 Har character look ki **pehli approved sheet** ko us character ki baaki sheets mein face-reference banaiye (00_PRODUCTION_WORKFLOW.md niyam 2–3). Ek bhi sheet badli to uske saare clips dobara.
 
-**44 character / group sheets · 8 extras · 1 creatures · 21 location plates**
+**44 character / group sheets · 8 extras · 0 creatures · 21 location plates**
 
 
 ### `SHK_B` — शकुनि (सौबल) · Saubala · 43–75
@@ -386,7 +386,7 @@ photoreal character reference sheet, 65mm large-format film still look, Iron Age
 ```
 
 ### `X_SOLDIER_PANDAVA` — extras
-Trailer: TRL01S05-02, TRL01S05-09, TRL01S06-07
+Trailer: TRL01S05-02, TRL01S06-07
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: foot soldiers in white-and-ochre cloth, leather and bronze, spears and bows; six varied individuals, full body.
 ```
@@ -445,12 +445,6 @@ Trailer: TRL01S05-09
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: ancient king of Prāgjyotiṣa, deeply wrinkled, fierce; armour, goad, on the elephant Supratīka. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
-```
-
-### `CR_SUPRATIKA` — creature
-Trailer: TRL01S05-09
-```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Creature sheet: colossal old bull elephant, painted tusks, chain armour.
 ```
 
 ### `GHT_B` — घटोत्कच · War · ageless

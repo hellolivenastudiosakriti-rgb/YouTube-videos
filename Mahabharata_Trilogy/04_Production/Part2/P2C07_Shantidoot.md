@@ -796,8 +796,8 @@
 | 01 | 5 | T2V | — | a dead lamp; match cut: a white hall, a court of gold, water sprinkled on it like dew | (5.46.1–5) | — | water drops |
 | 02 | 4 | ING | X_KING | seats of gold, wood, stone, ivory, filling | (5.46.5) | — | — |
 | 03 | 4 | ING | DHR_C, BHS_C, DRO_C | the king in front; behind him the old men | (5.46.6–8) | — | a staff |
-| 04 | 5 | ING | DUR_D, KRN_D, DUH_B | by the other door: Duryodhana, Karṇa, Duḥśāsana, Śakuni | (5.46.9–10) | — | gold on mail |
-| 05 | 3 | ING | X_KING | kings with arms like clubs, going in as lions go into a hill | (5.46.11–12) | — | — |
+| 04 | 5 | ING | DUR_D, KRN_D, DUH_B | by the other door: Duryodhana, Karṇa, Duḥśāsana, Śakuni | (5.46.8–9) | — | gold on mail |
+| 05 | 3 | ING | X_KING | kings with arms like clubs, going in as lions go into a hill | (5.46.10–11) | — | — |
 | 06 | 5 | F2V | SNJ_A, X_SERVANT | the doorkeeper; and a man with swinging earrings, who jumps from the car before it stands | (5.46.13–14) | — | wheels |
 | 07 | 8 | F2V | SNJ_A, DHR_C | he walks up the gold court into every eye | (5.46.15) | L01 | the string |
 
@@ -837,7 +837,7 @@
 ## P2C07S33 · INT. THE WEAPON TENT, UPAPLAVYA — NIGHT: THE BOW YAWNS · ⏱ 0:20
 - **LOC:** LOC_UPAPLAVYA (night; a tent of weapons; nobody inside; moon through the seams)
 - **CAST:** ARJ_I
-- **CE:** 5.47.96–102 (untouched the bow yawns, unstrung the string trembles, the arrows come out of the quiver wishing to fly 5.47.96–97; the sword slips from its sheath like a snake from its old skin 5.47.97–98; jackals, birds 5.47.99–102). NOT CE: nothing added beyond the [BRIDGE] and [DESIGN] notes of the screenplay. Screenplay: `C08.2` “तब वह पछताएगा”
+- **CE:** 5.47.96–102 (untouched the bow yawns, unstrung the string trembles, the arrows come out of the quiver wishing to fly 5.47.96–97; the sword slips from its sheath like a snake from its old skin 5.47.97–98; jackals, kites, ravens 5.47.98–99). NOT CE: nothing added beyond the [BRIDGE] and [DESIGN] notes of the screenplay. Screenplay: `C08.2` “तब वह पछताएगा”
 - **HOOK:** Kisi ne chhua nahi. Dhanush ne jambhaai li.
 - **MUSIC:** none
 - **AMB:** SFX_AMB_CAMP_NIGHT
@@ -1047,7 +1047,7 @@
 ## P2C07S42 · INT. THE INNER ROOM, UPAPLAVYA — LAMPLIGHT: TWO DARK MEN · ⏱ 0:52
 - **LOC:** LOC_UPAPLAVYA (evening; the inner room: one great golden seat with jewels and many covers; flower garlands; warm lamps)
 - **CAST:** KRS_B, ARJ_I, DRP_F, STB_B, SNJ_A
-- **CE:** 5.58.5–22 (both flushed with honey-drink, sandal, garlands 5.58.5; one golden seat 5.58.6; Kṛṣṇa's feet in Arjuna's lap, Arjuna's in the laps of Draupadī and Satyā 5.58.7; a golden footstool; he touches it and sits on the ground 5.58.8; dark, tall, young, like śāla trunks: great fear went into me 5.58.10; Arjuna presses Kṛṣṇa's feet: speak 5.58.11–17; "this debt has grown and does not leave my heart: that Kṛṣṇā cried 'Govinda!' when I was far away" 5.58.21; "Gāṇḍīva and I as the second: with him you have made your enmity" 5.58.22). NOT CE: that he sent the cloth: no CE verse says so, and it is never implied; one bed, a head in Satyā's lap (*0346–*0347). Screenplay: `C10.1` “दो श्याम”
+- **CE:** 5.58.5–22 (both flushed with honey-drink, sandal, garlands 5.58.5; one golden seat 5.58.6; Kṛṣṇa's feet in Arjuna's lap, Arjuna's in the laps of Draupadī and Satyā 5.58.7; a golden footstool; he touches it and sits on the ground 5.58.8; dark, tall, young, like śāla trunks: great fear went into me 5.58.10; with that hand, hard from the bowstring, Arjuna presses Kṛṣṇa's foot: speak 5.58.14; Kṛṣṇa sits up: a voice sweet to hear, and terrible 5.58.15–17; "this debt has grown and does not leave my heart: that Kṛṣṇā cried 'Govinda!' when I was far away" 5.58.21; "Gāṇḍīva and I as the second: with him you have made your enmity" 5.58.22). NOT CE: that he sent the cloth: no CE verse says so, and it is never implied; one bed, a head in Satyā's lap (*0346–*0347). Screenplay: `C10.1` “दो श्याम”
 - **HOOK:** Kṛṣṇa apne shabdon mein: yeh ek "ṛṇ" hai. Aur jise pukaara tha, woh kamre mein baithi hai.
 - **MUSIC:** MUS_P2C07_B, one flute; it stops before the debt
 - **AMB:** SFX_AMB_PALACE_NIGHT
@@ -1058,8 +1058,8 @@
 | 02 | 5 | F2V | DRP_F, STB_B, ARJ_I | the line of rest: Kṛṣṇa's feet in Arjuna's lap, Arjuna's feet in the laps of two women, who go on talking softly | (5.58.7) | — | bangles |
 | 03 | 5 | F2V | ARJ_I, SNJ_A | with one foot Arjuna pushes a golden stool toward the guest; the guest touches it with his hand, and sits down on the floor | (5.58.8) | — | gold on stone |
 | 04 | 8 | F2V | KRS_B, ARJ_I | from the floor, looking up: two trunks of śāla | (5.58.10) | L01 | — |
-| 05 | 4 | INS | ARJ_I | a hand hard from the bowstring presses a foot, lightly: speak | (5.58.11–12) | — | — |
-| 06 | 7 | F2V | KRS_B | he sits up; what he begins to say is sweet to hear; the lamplight on his face does not change, and his eyes do | (5.58.13–17) | — | the flute stops |
+| 05 | 4 | INS | ARJ_I | a hand hard from the bowstring presses a foot, lightly: speak | (5.58.14) | — | — |
+| 06 | 7 | F2V | KRS_B | he sits up; what he begins to say is sweet to hear; the lamplight on his face does not change, and his eyes do | (5.58.15–17) | — | the flute stops |
 | 07 | 8 | F2V | KRS_B, SNJ_A | close, level | (5.58.21) | L02 | room tone |
 | 08 | 7×1 | F2V | KRS_B, ARJ_I | the two faces in one frame | (5.58.22) | L03 | — |
 
@@ -1124,7 +1124,7 @@
 ## P2C07S45 · INT. THE WHITE HALL — LATE AFTERNOON: THE HONEY AND THE BLIND MAN · ⏱ 0:38
 - **LOC:** LOC_HASTINAPURA_COURT (late afternoon; one seat empty, three weapons on the floor), LOC_GANDHAMADANA (inserts: a bare cliff over a terrible ravine)
 - **CAST:** VID_B, DHR_C, DUR_D, X_KING
-- **CE:** 5.62.1–31 (Duryodhana counts on nobody but himself, Karṇa and Duḥśāsana 5.62.1–5; two birds and one net 5.62.6–18; on Gandhamādana we saw a jar of yellow honey over an abyss, guarded by snakes: a mortal who tastes it becomes immortal, a blind man gets his sight 5.62.19–25; the Kirātas wanted it, and perished 5.62.24–26; so your son wants the earth alone: he sees the honey, not the fall 5.62.27). NOT CE: nothing added beyond the [BRIDGE] and [DESIGN] notes of the screenplay. Screenplay: `C10.4` “अंधे को मधु की कथा”
+- **CE:** 5.62.1–31 (Duryodhana counts on nobody but himself, Karṇa and Duḥśāsana 5.62.1–5; two birds and one net 5.62.6–18; on Gandhamādana we saw a jar of yellow honey over an abyss, guarded by snakes: a mortal who tastes it becomes immortal, a blind man gets his sight 5.62.20–25; the Kirātas wanted it, and perished 5.62.26; so your son wants the earth alone: he sees the honey, not the fall 5.62.27). NOT CE: nothing added beyond the [BRIDGE] and [DESIGN] notes of the screenplay. Screenplay: `C10.4` “अंधे को मधु की कथा”
 - **HOOK:** Andhe raja ko ek kahani: woh madhu, jise chakhkar andha dekhne lagta hai.
 - **MUSIC:** MUS_P2C07_E, one low string
 - **AMB:** SFX_AMB_COURT
@@ -1391,7 +1391,7 @@
 ## P2C07S55 · EXT. THE ROAD THROUGH FULL FIELDS — DAY: RISHIS BY THE WAY · ⏱ 0:30
 - **LOC:** LOC_HASTINAPURA_ROAD (day; far from the city, between full fields)
 - **CAST:** KRS_B, SYK_A, DRK_A, PRM_A, X_RISHI, CR_HORSE_SAINYA_SUGRIVA
-- **CE:** 5.81.58–5.82.12 (horses that drink up the road 5.81.58–59; ṛṣis shining on both sides 5.81.60–64; Rāma Jāmadagnya embraces him: we wish to see that assembly 5.81.65–70; "go in safety; we shall see you there" 5.81.72; thunder without cloud, rivers turned back, wells spilling over, a storm in Hāstinapura 5.82.1–9; where he goes by, a soft wind and no thorn 5.82.10–12). NOT CE: nothing added beyond the [BRIDGE] and [DESIGN] notes of the screenplay. Screenplay: `C12.4` “रास्ते के ऋषि”
+- **CE:** 5.81.58–5.82.12 (horses that drink up the road 5.81.58–59; ṛṣis shining on both sides 5.81.60–64; Rāma Jāmadagnya embraces him: we wish to see that assembly 5.81.65–70; "go in safety; we shall see you there" 5.81.72; thunder without cloud, rivers turned back, wells spilling over, a storm in Hāstinapura 5.82.5–10; where he goes by, a soft wind and no thorn 5.82.11–12). NOT CE: nothing added beyond the [BRIDGE] and [DESIGN] notes of the screenplay. Screenplay: `C12.4` “रास्ते के ऋषि”
 - **HOOK:** Jinhone devon aur asuron ka yuddh dekha tha, ab yeh dekhne aaye hain.
 - **MUSIC:** MUS_P2C07_H
 - **AMB:** SFX_AMB_PASTURE
@@ -1402,8 +1402,8 @@
 | 02 | 5 | ING | X_RISHI, KRS_B | on both sides of the road men who shine; he is already down from the car | (5.81.60–64) | — | the music thins |
 | 03 | 4 | F2V | PRM_A, KRS_B | Rāma Jāmadagnya, axe on his shoulder, takes him in his arms | (5.81.65–66) | — | — |
 | 04 | 6 | F2V | PRM_A, KRS_B | — | (5.81.72) | L01 | — |
-| 05 | 6 | T2V | — | thunder from a clear sky; a great river running backwards; wells and jars spilling over by themselves; in a far city a wind that takes trees out by the root | (5.82.1–9) | — | SFX_THUNDER_CLEAR |
-| 06 | 4 | ING | KRS_B, CR_HORSE_SAINYA_SUGRIVA | and where he passes the air is soft, and on the road there is not one thorn | (5.82.10–12) | — | the music again |
+| 05 | 6 | T2V | — | thunder from a clear sky; a great river running backwards; wells and jars spilling over by themselves; in a far city a wind that takes trees out by the root | (5.82.5–10) | — | SFX_THUNDER_CLEAR |
+| 06 | 4 | ING | KRS_B, CR_HORSE_SAINYA_SUGRIVA | and where he passes the air is soft, and on the road there is not one thorn | (5.82.11–12) | — | the music again |
 
 **DIALOGUE**
 - L01 · PRM_A · VOX_51 · [an old friend of the family of storms] महाबाहो, विदा दो; हम फिर मिलेंगे। वीर, निर्विघ्न जाओ; हम तुम्हें सभा में देखेंगे। {CE 5.81.72}
@@ -1462,7 +1462,7 @@
 ## P2C07S58 · EXT. THE KING'S ROAD, HĀSTINAPURA — MORNING: EMPTY HOUSES · ⏱ 0:30
 - **LOC:** LOC_HASTINAPURA_CITY (morning; the king's road; then a white house with three courts)
 - **CAST:** KRS_B, BHS_C, DRO_C, KRP_B, DHR_C, DUR_D, VID_B, X_CITIZEN, X_KURU_RANI, CR_HORSE_SAINYA_SUGRIVA
-- **CE:** 5.87.1–26 (all go out to meet him, except Duryodhana 5.87.1–6; no one stays at home, neither woman nor old man nor child 5.87.7; the houses seem to sway with the weight of women 5.87.8–9; horses that were the wind can only creep 5.87.10; the white house, three courts; the king stands up, and all with him 5.87.11–17; he laughs and jokes as a kinsman 5.87.18–24; then he goes to Vidura's house 5.87.25–26). NOT CE: nothing added beyond the [BRIDGE] and [DESIGN] notes of the screenplay. Screenplay: `C13.3` “खाली घर”
+- **CE:** 5.87.1–26 (all go out to meet him, except Duryodhana 5.87.1–6; no one stays at home, neither woman nor old man nor child 5.87.7; the houses seem to sway with the weight of women 5.87.8–9; horses that were the wind can only creep 5.87.10; the white house, three courts; the king stands up, and all with him 5.87.11–17; he laughs and jokes as a kinsman 5.87.18–20; then he goes to Vidura's house 5.87.21–26). NOT CE: nothing added beyond the [BRIDGE] and [DESIGN] notes of the screenplay. Screenplay: `C13.3` “खाली घर”
 - **HOOK:** Poora nagar sadak par. Sirf ek aadmi nahi aaya.
 - **MUSIC:** MUS_P2C07_H, the same theme, larger
 - **AMB:** SFX_AMB_CITY
@@ -1473,8 +1473,8 @@
 | 02 | 5 | ING | — | a lane: doors open, a cradle still swinging, a pot on the fire, and nobody | (5.87.7) | — | the pot |
 | 03 | 6 | ING | X_KURU_RANI, X_CITIZEN | the king's road: the whole city; tall houses seem to sway with the women on their balconies | (5.87.8–9) | — | a sea of voices |
 | 04 | 3 | INS | CR_HORSE_SAINYA_SUGRIVA | the horses that drank the sky go one step at a time | (5.87.10) | — | hooves, slow |
-| 05 | 6 | F2V | KRS_B, DHR_C, DUR_D | a white house, three courts; at the sound of the feet the blind king stands up, and all with him; Kṛṣṇa laughs with them like a cousin; by the door Duryodhana is looking at his wrists | (5.87.11–24) | — | — |
-| 06 | 6 | F2V | KRS_B, VID_B | he gets up, passes by the gems, the chariots, Duḥśāsana's house, and goes to another door: Vidura's | (5.87.25–26) | — | the music, small and warm |
+| 05 | 6 | F2V | KRS_B, DHR_C, DUR_D | a white house, three courts; at the sound of the feet the blind king stands up, and all with him; Kṛṣṇa laughs with them like a cousin; by the door Duryodhana is looking at his wrists | (5.87.11–20) | — | — |
+| 06 | 6 | F2V | KRS_B, VID_B | he gets up, passes by the gems, the chariots, Duḥśāsana's house, and goes to another door: Vidura's | (5.87.21–24) | — | the music, small and warm |
 
 ---
 
@@ -1635,7 +1635,7 @@
 ## P2C07S64 · INT. THE GREAT HALL — THE INLAY MOVES: A HANDFUL OF REEDS · ⏱ 0:32
 - **LOC:** LOC_HASTINAPURA_COURT (morning; the pictures of the inlaid floor come alive in ivory, lapis and gold)
 - **CAST:** PRM_A, X_KING, X_RISHI, DHR_C
-- **CE:** 5.94.4–37 (King Dambhodbhava asks every morning who is better than I in battle, or equal 5.94.4–9; Nara and Nārāyaṇa on Gandhamādana, thin, veins showing 5.94.10–17; they offer roots, water, a seat; he wants war 5.94.18–23; Nara takes up a handful of reeds 5.94.24–27; the sky white with reeds; he falls at his feet 5.94.28–30; "before a weapon is laid on Gāṇḍīva, leave your pride and go to Dhanaṃjaya" 5.94.37). NOT CE: the eight weapons explained as desire and the rest (*0434). Screenplay: `C15.3` “मुट्ठी भर सींकें”
+- **CE:** 5.94.4–37 (King Dambhodbhava asks every morning who is better than I in battle, or equal 5.94.4–9; Nara and Nārāyaṇa on Gandhamādana, thin, veins showing 5.94.15–18; they offer roots, a seat, water 5.94.19; he wants war 5.94.20–22; Nara takes up a handful of reeds 5.94.23–27; the sky white with reeds; he falls at his feet 5.94.28–30; "before a weapon is laid on Gāṇḍīva, leave your pride and go to Dhanaṃjaya" 5.94.37). NOT CE: the eight weapons explained as desire and the rest (*0434). Screenplay: `C15.3` “मुट्ठी भर सींकें”
 - **HOOK:** Har subah wahi sawaal: "mujhse badhkar kaun?" Jawab: mutthi bhar seenkein.
 - **MUSIC:** none; the inlay has its own small wooden sounds
 - **AMB:** SFX_AMB_ROOM_TONE
@@ -1643,8 +1643,8 @@
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
 | 01 | 6 | T2V | X_KING | STY_FLOOR: a king on a balcony each morning, one sunrise after another, asking the same thing with both arms | (5.94.4–9) | — | wood, clicking |
-| 02 | 6 | T2V | X_RISHI | STY_FLOOR: a high mountain, two hermits so thin that the veins show; a seat, water, roots held out to him; he shakes his head: he wants war | (5.94.10–23) | — | — |
-| 03 | 4 | T2V | X_RISHI | STY_FLOOR: one of the two bends down and picks up a handful of reeds | (5.94.24–27) | — | dry reeds |
+| 02 | 6 | T2V | X_RISHI | STY_FLOOR: a high mountain, two hermits so thin that the veins show; a seat, water, roots held out to him; he shakes his head: he wants war | (5.94.15–22) | — | — |
+| 03 | 4 | T2V | X_RISHI | STY_FLOOR: one of the two bends down and picks up a handful of reeds | (5.94.23–27) | — | dry reeds |
 | 04 | 8 | T2V | X_KING | STY_FLOOR: a rain of arrows; and then the whole sky white with reeds; the king lies at a pair of thin feet | (5.94.27–30) | — | reeds, like snow |
 | 05 | 8 | F2V | PRM_A, DHR_C | back in the hall: the old man with the axe has told it | (5.94.37) | L01 | — |
 

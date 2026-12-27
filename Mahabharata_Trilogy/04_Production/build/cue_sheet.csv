@@ -616,22 +616,23 @@ P3C01,P3C01S03,MUS_P2C08_C,FLOW,"MUS_P2C08_C in the last ten seconds: the bar th
 P3C01,P3C01S09,MUS_P2C08_F,FLOW,"MUS_P2C08_F: thirty voices without a word, from 6.33.12"
 P3C01,P3C01S10,MUS_P2C08_F,FLOW,"MUS_P2C08_F, cut dead before ""मैं काल हूँ"""
 P3C01,P3C01S15,MUS_P2C08_C,FLOW,MUS_P2C08_C: the broken bar is at last played to its end
-P3C02,P3C02S01,MUS_P3C02_A,FLOW,MUS_P3C02_A → MUS_P3C02_B
-P3C02,P3C02S01,MUS_P3C02_B,FLOW,MUS_P3C02_A → MUS_P3C02_B
-P3C02,P3C02S02,MUS_P3C02_B,FLOW,MUS_P3C02_B (tail)
-P3C02,P3C02S03,MUS_P3C02_C,FLOW,MUS_P3C02_C (THM_BHIMA as battle percussion)
-P3C02,P3C02S03,THM_BHIMA,FLOW,MUS_P3C02_C (THM_BHIMA as battle percussion)
-P3C02,P3C02S04,MUS_P3C02_D,FLOW,"MUS_P3C02_D (THM_KRISHNA furious, then THM_BHISHMA opening its arms)"
-P3C02,P3C02S04,THM_KRISHNA,FLOW,"MUS_P3C02_D (THM_KRISHNA furious, then THM_BHISHMA opening its arms)"
-P3C02,P3C02S04,THM_BHISHMA,FLOW,"MUS_P3C02_D (THM_KRISHNA furious, then THM_BHISHMA opening its arms)"
-P3C02,P3C02S05,MUS_P3C02_E,FLOW,MUS_P3C02_E (THM_WAR variations)
-P3C02,P3C02S05,THM_WAR,FLOW,MUS_P3C02_E (THM_WAR variations)
-P3C02,P3C02S06,MUS_P3C02_F,FLOW,MUS_P3C02_F (young elegy)
-P3C02,P3C02S07,MUS_P3C02_G,FLOW,MUS_P3C02_G (THM_WAR breaking into THM_KRISHNA)
-P3C02,P3C02S07,THM_WAR,FLOW,MUS_P3C02_G (THM_WAR breaking into THM_KRISHNA)
-P3C02,P3C02S07,THM_KRISHNA,FLOW,MUS_P3C02_G (THM_WAR breaking into THM_KRISHNA)
-P3C02,P3C02S08,MUS_P3C02_H,FLOW,"MUS_P3C02_H (THM_BHISHMA intimate, single lamp)"
-P3C02,P3C02S08,THM_BHISHMA,FLOW,"MUS_P3C02_H (THM_BHISHMA intimate, single lamp)"
+P3C02,P3C02S06,MUS_P3C02_A,FLOW,"MUS_P3C02_A: one held chord, broken by Bhīma's roar"
+P3C02,P3C02S13,MUS_P3C02_B,FLOW,MUS_P3C02_B: a hand drum and a spoken count
+P3C02,P3C02S19,MUS_P3C02_C,FLOW,"MUS_P3C02_C ""Ten steps"": stops the moment he lets go the reins"
+P3C02,P3C02S22,MUS_P3C02_B,FLOW,"MUS_P3C02_B again: the hand drum, eight beats, slower"
+P3C02,P3C02S25,MUS_P3C02_D,FLOW,MUS_P3C02_D: one low string
+P3C02,P3C02S26,MUS_P3C02_D,FLOW,"MUS_P3C02_D, to its last note"
+P3C02,P3C02S28,MUS_P3C02_E,FLOW,"MUS_P3C02_E: ten small bells, light; they stop one after the other"
+P3C02,P3C02S34,MUS_P3C02_F,FLOW,"MUS_P3C02_F, played and sung without words by those who are there"
+P3C02,P3C02S36,MUS_P3C02_G,FLOW,"MUS_P3C02_G: four notes, clear, with an answer"
+P3C02,P3C02S37,MUS_P3C02_G,FLOW,"MUS_P3C02_G: the four notes once more, and no answer"
+P3C02,P3C02S40,MUS_P3C02_G,FLOW,MUS_P3C02_G: the four notes; this time they break off in the middle
+P3C02,P3C02S43,MUS_P3C02_H,FLOW,"MUS_P3C02_H: the most beautiful cue of the film, and the falsest; cut off at the flap of the tent"
+P3C02,P3C02S44,MUS_P3C02_D,FLOW,"none until his last line; then MUS_P3C02_D, one low string"
+P3C02,P3C02S48,MUS_P3C02_C,FLOW,"MUS_P3C02_C, only its drum"
+P3C02,P3C02S49,MUS_P3C02_C,FLOW,"MUS_P3C02_C, the drum; it stops at the reins"
+P3C02,P3C02S53,MUS_P3C02_D,FLOW,"MUS_P3C02_D: its low string, and for the first time a second one beside it"
+P3C02,P3C02S56,MUS_P3C02_I,FLOW,MUS_P3C02_I: five notes that a child could play; only in the memory
 P3C03,P3C03S01,MUS_P3C03_A,FLOW,MUS_P3C03_A → MUS_P3C03_B
 P3C03,P3C03S01,MUS_P3C03_B,FLOW,MUS_P3C03_A → MUS_P3C03_B
 P3C03,P3C03S02,MUS_P3C03_C,FLOW,"MUS_P3C03_C (silence, one conch, then THM_GANGA under the wind)"

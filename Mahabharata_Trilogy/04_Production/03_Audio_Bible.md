@@ -274,14 +274,15 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C08_E | The feast before | FLOW | real joy, drums and conches, major and wide, no warning in it; cut in the middle of a beat | 1:10 |
 | MUS_P2C08_F | Before the friend (the form of Time) | FLOW | thirty voices without a word, no language, no melody, a slowly widening chord; from 6.33.12 to 6.33.31, then cut dead: "मैं काल हूँ" is spoken in silence | 1:00 |
 | MUS_P2C08_Z | End credits — Part II | FLOW | THM_KARNA and THM_DRAUPADI suite | 3:00 |
-| MUS_P3C02_A | Day 1 — the collision | FLOW | THM_WAR full | 2:30 |
-| MUS_P3C02_B | Uttara falls; Śaṅkha rescued | FLOW | short elegy | 1:00 |
-| MUS_P3C02_C | Day 2 — Bhīma and the Kaliṅgas | FLOW | THM_BHIMA as battle percussion | 2:00 |
-| MUS_P3C02_D | Day 3 — the discus | FLOW | THM_KRISHNA furious, then THM_BHISHMA opening its arms | 2:00 |
-| MUS_P3C02_E | Days 4–8 | FLOW | THM_WAR variations montage | 3:00 |
-| MUS_P3C02_F | Irāvat | FLOW | young elegy | 1:00 |
-| MUS_P3C02_G | Day 9 — the whip | FLOW | THM_WAR breaking into THM_KRISHNA | 1:00 |
-| MUS_P3C02_H | Night 9 — "How do we kill you?" | FLOW | THM_BHISHMA intimate, single lamp | 2:30 |
+| MUS_P3C02_A | Painted on a cloth | FLOW | one long held chord on strings, for four sounds of the field that are no sound any more; Bhīma's roar breaks it | 0:30 |
+| MUS_P3C02_B | Eight strokes | FLOW | a hand drum and a spoken count, light as a game; stops on each empty seat; the second time slower and without the voice | 2:00 |
+| MUS_P3C02_C | Ten steps | FLOW | low strings and one great drum climbing one step for each step of his feet; it stops the moment he lets go the reins; on day nine only the drum comes back | 2:00 |
+| MUS_P3C02_D | One lamp | FLOW | one low string for the tent, the same note on four nights; on the ninth night a second string beside it | 4:00 |
+| MUS_P3C02_E | Joy to our father | FLOW | ten small bells, one for each son of Sātyaki; they stop one after the other | 0:50 |
+| MUS_P3C02_F | Not one word of the war | FLOW | a small tune begun by one flute in the western camp and answered from the eastern one, played and hummed by those who are there; no orchestra | 1:20 |
+| MUS_P3C02_G | I am your son | FLOW | four clear notes and an answer; the second time no answer; the third time they break off in the middle | 1:30 |
+| MUS_P3C02_H | The golden lamps | FLOW | slow drums, conches far away, a humming crowd: the most beautiful cue of the film and the falsest; cut off at the flap of the tent | 1:10 |
+| MUS_P3C02_I | Dust | FLOW | five notes that a child could play, on one string; heard only in the memory | 0:40 |
 | MUS_P3C03_A | Day 10 — Śikhaṇḍin in front | FLOW | THM_WAR slowing into THM_BHISHMA | 3:00 |
 | MUS_P3C03_B | "Ye Śikhaṇḍī ke bāṇ nahīṁ" | FLOW | refrain-like build under the three lines | 1:30 |
 | MUS_P3C03_C | The fall | FLOW | silence, one conch, then THM_GANGA under the wind | 1:30 |

@@ -67,7 +67,7 @@
 ## P3C01S03 · INT. THE KING'S ROOM; THE STANDING CHARIOT — NO HOUR; MORNING: WHOSE FAULT · ⏱ 0:38
 - **LOC:** LOC_HASTINAPURA_CHAMBERS (no hour; the one lamp); LOC_KURU_PLAIN (morning, the middle)
 - **CAST:** SNJ_B, DHR_C, ARJ_H
-- **CE:** 6.16.1–10 ("this question is worthy of you, great king; but do not lay this fault on Duryodhana" 6.16.1; "a man who meets with evil through his own bad deed must not suspect another for it" 6.16.2; the Pāṇḍavas bore the cheating, looking to you, and forgave long in the forest 6.16.3–4; he bows to Vyāsa, by whose grace he sees and hears from afar 6.16.5–9; "hear it from me at length, this wonderful battle of the Bhāratas, that makes the hair stand" 6.16.10). NOT CE: nothing added beyond the [BRIDGE] and [DESIGN] notes of the screenplay. Screenplay: `C29.3` “किसका दोष”
+- **CE:** 6.16.1–10 ("this question is worthy of you, great king; but do not lay this fault on Duryodhana" 6.16.1; "a man who meets with evil through his own bad deed must not suspect another for it" 6.16.2; the Pāṇḍavas bore the cheating, looking to you, and forgave long in the forest 6.16.4; he bows to Vyāsa, by whose grace he sees and hears from afar 6.16.5–9; "hear it from me at length, this wonderful battle of the Bhāratas, that makes the hair stand" 6.16.10). NOT CE: nothing added beyond the [BRIDGE] and [DESIGN] notes of the screenplay. Screenplay: `C29.3` “किसका दोष”
 - **HOOK:** Lau sthir hoti hai. Uski jagah sooraj. Aur ek rath, jo ab bhi wahin ruka hai.
 - **MUSIC:** MUS_P2C08_C in the last ten seconds: the bar that broke off, still unfinished
 - **AMB:** SFX_AMB_PALACE_NIGHT, then wind over grass

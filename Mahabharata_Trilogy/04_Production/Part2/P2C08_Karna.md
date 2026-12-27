@@ -450,7 +450,7 @@
 ## P2C08S18 · INT. THE COUNCIL TENT ON THE HIRAṆVATĪ — DAY: THE FIRST FIGHT IS WITH GRANDFATHER · ⏱ 0:16
 - **LOC:** LOC_HIRANVATI_CAMP (day; the council tent)
 - **CAST:** YUD_G, DHD_C, DRU_C, VRT_A, SKH_B, SYK_A, ARJ_I, KRS_B
-- **CE:** 5.154.1–14 ("go about among the armies, in mail and careful: your first fight will be with Grandfather" 5.154.7; seven leaders, water poured 5.154.10–12; over them Dhṛṣṭadyumna, risen from the burning fire 5.154.13; over him Arjuna, and of Arjuna's horses the holder is Janārdana 5.154.14). NOT CE: nothing added beyond the [BRIDGE] and [DESIGN] notes of the screenplay. Screenplay: `C22.3` “पहला युद्ध पितामह से”
+- **CE:** 5.154.1–14 ("go about among the armies, in mail and careful: your first fight will be with Grandfather" 5.154.7; seven leaders, water poured 5.154.10–11; over them Dhṛṣṭadyumna, risen from the burning fire 5.154.12; over him Arjuna 5.154.13; and of Arjuna's horses the holder is Janārdana 5.154.14). NOT CE: nothing added beyond the [BRIDGE] and [DESIGN] notes of the screenplay. Screenplay: `C22.3` “पहला युद्ध पितामह से”
 - **HOOK:** Sabse upar Arjuna, aur usse upar woh, jiske haath mein ghodon ki raas hai.
 - **MUSIC:** none
 - **AMB:** SFX_AMB_CAMP_NIGHT, by day: hammers, horses
@@ -459,7 +459,7 @@
 |---|---|---|---|---|---|---|---|
 | 01 | 6 | F2V | YUD_G | — | (5.154.7) | L01 | — |
 | 02 | 4 | ING | DRU_C, VRT_A, SKH_B, SYK_A | seven bent heads, one after another; water | (5.154.10–12) | — | water |
-| 03 | 6 | F2V | DHD_C, ARJ_I, KRS_B | over all of them the one who rose from a burning fire; above him Arjuna; and behind Arjuna, a hand testing a leather rein | (5.154.13–14) | — | leather |
+| 03 | 6 | F2V | DHD_C, ARJ_I, KRS_B | over all of them the one who rose from a burning fire; above him Arjuna; and behind Arjuna, a hand testing a leather rein | (5.154.12–14) | — | leather |
 
 **DIALOGUE**
 - L01 · YUD_G · VOX_05 · [he says the last word lower] सेनाओं में घूमो, कवच पहने, सावधान रहो। तुम्हारा पहला युद्ध पितामह से होगा। {CE 5.154.7}
@@ -626,7 +626,7 @@
 | 01 | 4 | ING | X_SOLDIER_KURU | cars, she-camels, horses: riders run through the dark: stand yoked before sunrise | (5.160.24–29) | — | hooves, calls |
 | 02 | 2 | F2V | ARJ_I, KRN_D | [DESIGN] face against face, black between them: Arjuna and Karṇa | (5.161.5) | — | a drum |
 | 03 | 2 | F2V | BHM_G, DUR_D | [DESIGN] Bhīma and Duryodhana | (5.161.5) | — | a drum |
-| 04 | 2 | F2V | SAH_G, SHK_B | [DESIGN] Sahadeva and Śakuni | (5.161.6) | — | a drum |
+| 04 | 2 | F2V | SAH_G, SHK_B | [DESIGN] Sahadeva and Śakuni | (5.161.7) | — | a drum |
 | 05 | 2 | F2V | SKH_B, BHS_D | [DESIGN] Śikhaṇḍin and Bhīṣma | (5.161.7) | — | a drum |
 | 06 | 4 | F2V | DHD_B, DRO_C | [DESIGN] last, Dhṛṣṭadyumna, the colour of fire; against him no face, only a white beard and a bow | (5.161.10) | — | no drum |
 
@@ -664,14 +664,14 @@
 ## P2C08S27 · INT. THE KING'S TENT, KAURAVA CAMP — NIGHT: ARMS GONE SLACK · ⏱ 0:28
 - **LOC:** LOC_KAURAVA_CAMP (night; the king's tent, one lamp, a ring of kings)
 - **CAST:** BHS_D, DUR_D, DRO_C, X_KING
-- **CE:** 5.166.14–39 (now theirs: Bhīma alone is eight rathas 5.166.18–19; as children they beat you all at running, at the mark, at eating, at throwing dust 5.166.22–23; red-eyed Arjuna, whose helper is Nārāyaṇa 5.166.28–35; "either I could go against Dhanaṃjaya, or the teacher; there is no third in both armies" 5.166.36; he is young; we two are worn out 5.166.37–38; hearing it the kings' thick arms, with gold and sandal, went slack 5.166.39). NOT CE: nothing added beyond the [BRIDGE] and [DESIGN] notes of the screenplay. Screenplay: `C24.2` “बाँहें ढीली”
+- **CE:** 5.166.14–39 (now theirs: Bhīma alone is eight rathas 5.166.17; as children they beat you all at running, at the mark, at eating, at throwing dust 5.166.24; red-eyed Arjuna, whose helper is Nārāyaṇa 5.166.28–35; "either I could go against Dhanaṃjaya, or the teacher; there is no third in both armies" 5.166.36; he is young; we two are worn out 5.166.37–38; hearing it the kings' thick arms, with gold and sandal, went slack 5.166.39). NOT CE: nothing added beyond the [BRIDGE] and [DESIGN] notes of the screenplay. Screenplay: `C24.2` “बाँहें ढीली”
 - **HOOK:** Sone ke kade pehne baanhein, ek ke baad ek, dheeli ho jaati hain.
 - **MUSIC:** none
 - **AMB:** SFX_AMB_CAMP_NIGHT, cloth walls
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 6 | F2V | BHS_D | now the other side; running, aiming, eating, throwing dust: as he says it he almost smiles | (5.166.14–23) | — | — |
+| 01 | 6 | F2V | BHS_D | now the other side; running, aiming, eating, throwing dust: as he says it he almost smiles | (5.166.14–24) | — | — |
 | 02 | 4 | F2V | BHS_D, DUR_D | then one name more, and who sits before him on the car; the smile is gone | (5.166.28–35) | — | — |
 | 03 | 5×2 | F2V | BHS_D, DRO_C | — | (5.166.36) | L01 | — |
 | 04 | 8 | ING | X_KING | round the ring thick arms, rubbed with sandal, with golden rings; one after another they go slack and drop | (5.166.37–39) | — | gold on wood, one after another |
@@ -789,7 +789,7 @@
 ## P2C08S32 · INT. STHŪṆA'S HOUSE IN THE EMPTY FOREST — DUSK, TOLD BY LAMPLIGHT: EYES LIKE HONEY · ⏱ 0:26
 - **LOC:** LOC_STHUNA_HOUSE (dusk; lime-washed walls, smoke of parched rice, no one)
 - **CAST:** SKH_A, STK_A
-- **CE:** 5.189.12–5.193.52 (Drupada's daughter, brought up and dressed as a son, Droṇa's pupil in the bow 5.189.12–18; 5.192; she goes alone into the forest of the yakṣa Sthūṇa 5.192.19–24; honey-coloured eyes 5.192.24; "by your grace, yakṣa, may I become a blameless man" 5.192.29; an exchange, for a time, on a promise 5.193.2–9; Kubera's curse: he stays as he is 5.193.41–48; "I have come, sir": the yakṣa, again and again: I am pleased 5.193.49–52). NOT CE: nothing added beyond the [BRIDGE] and [DESIGN] notes of the screenplay. Screenplay: `C24.7` “मधु जैसी आँखें”
+- **CE:** 5.189.12–5.193.52 (Drupada's daughter, brought up and dressed as a son, Droṇa's pupil in the bow 5.189.12–18; 5.192; she goes alone into the forest of the yakṣa Sthūṇa 5.192.19–24; honey-coloured eyes 5.192.23; "by your grace, yakṣa, may I become a blameless man" 5.192.29; an exchange, for a time, on a promise 5.193.2–9; Kubera's curse: he stays as he is 5.193.41–48; "I have come, sir": the yakṣa, again and again: I am pleased 5.193.49–52). NOT CE: nothing added beyond the [BRIDGE] and [DESIGN] notes of the screenplay. Screenplay: `C24.7` “मधु जैसी आँखें”
 - **HOOK:** Vachan ka din. Woh theek usi din laut aata hai.
 - **MUSIC:** MUS_P2C08_D, one string, warmer
 - **AMB:** evening forest
@@ -797,7 +797,7 @@
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
 | 01 | 5 | F2V | SKH_A | the same eyes, another face: a daughter brought up in a prince's clothes sits alone in an empty house | (5.189.12–18; 5.192.19–23) | — | evening birds |
-| 02 | 4 | F2V | STK_A, SKH_A | in the shadow two eyes open, the colour of honey | (5.192.24) | — | the string, warmer |
+| 02 | 4 | F2V | STK_A, SKH_A | in the shadow two eyes open, the colour of honey | (5.192.23) | — | the string, warmer |
 | 03 | 4 | F2V | SKH_A | — | (5.192.29) | L01 | — |
 | 04 | 5 | F2V | — | [DESIGN] on a white wall two shadows pass each other, and no more | (5.193.2–9) | — | two notes crossing |
 | 05 | 3 | F2V | SKH_A, STK_A | on the very day he is at the door | (5.193.49) | L02 | — |
@@ -893,7 +893,7 @@
 ## P2C08S36 · EXT. KURUKṢETRA — A CLEAR DAWN: BRIGHT MORNING · ⏱ 1:00
 - **LOC:** LOC_KURU_PLAIN (a clear dawn; two rivers of men, a round empty field between them)
 - **CAST:** X_KING, X_CITIZEN, X_SERVANT, DRO_D, DUR_D, ABH_A, UPP_PRA, UPP_SUT, UPP_SKR, UPP_STN, UPP_SSN, BHM_H, SYK_A, ARJ_H, YUD_H, KRS_C, X_SOLDIER_KURU, X_SOLDIER_PANDAVA, VAI_A
-- **CE:** 5.196.1–5.197.21 (a clear dawn; the kings bathe, white clothes, garlands, offerings, weapons 5.196.1–3; "all were of one mind, and trusted each other" 5.196.4; the Kaurava march 5.196.5–11; his camp like a second Hāstinapura 5.196.12–14; traders, bards, those who came to look on 5.196.18–19; the Pāṇḍavas like altar fires fed with ghee 5.197.1–2; Abhimanyu and Draupadī's sons first, then Bhīma, Yuyudhāna, Dhanaṃjaya 5.197.3–6; like the Gaṅgā full and still 5.197.9–10; he changes the order to confuse them 5.197.11; twenty thousand banners 5.197.16; thousands of drums, conches by ten thousands, and all are glad 5.197.20–21). NOT CE: Barbarīka and his three arrows; no direction of the compass is given here (5.196.11 against 6.1.3–5). Screenplay: `C25.3` “उजली भोर”
+- **CE:** 5.196.1–5.197.21 (a clear dawn; the kings bathe, white clothes, garlands, offerings, weapons 5.196.1–3; "all were of one mind, and trusted each other" 5.196.4; the Kaurava march 5.196.5–11; his camp like a second Hāstinapura 5.196.12–14; traders, bards, those who came to look on 5.196.18–19; the Pāṇḍavas like altar fires fed with ghee 5.197.4; Abhimanyu and Draupadī's sons first, then Bhīma, Yuyudhāna, Dhanaṃjaya 5.197.6–7; like the Gaṅgā full and still 5.197.9–10; he changes the order to confuse them 5.197.11; twenty thousand banners 5.197.16; thousands of drums, conches by ten thousands, and all are glad 5.197.20–21). NOT CE: Barbarīka and his three arrows; no direction of the compass is given here (5.196.11 against 6.1.3–5). Screenplay: `C25.3` “उजली भोर”
 - **HOOK:** Pita ke kandhe par tokri, uske andar khaana. Woh dekhne aaya hai.
 - **MUSIC:** MUS_P2C08_E, real joy, major and wide
 - **AMB:** a river; thousands of voices
@@ -901,12 +901,12 @@
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
 | 01 | 8 | ING | X_KING | the mist has lifted; thousands of kings come up out of the river, bathed, in white cloth, garlands on their necks | (5.196.1–3) | — | MUS_P2C08_E begins |
-| 02 | 5 | F2V | X_KING | a spoon of ghee into the fire; two men tie each other's sword-belts and laugh | (5.196.3–4) | L01 | SFX_SACRIFICE_FIRE |
+| 02 | 5 | F2V | X_KING | a spoon of ghee into the fire; two men tie each other's sword-belts and laugh | (5.196.2–4) | L01 | SFX_SACRIFICE_FIRE |
 | 03 | 8 | ING | DRO_D, DUR_D, X_SOLDIER_KURU | the Kaurava army moves: the teacher in front, the king in the middle among his brothers | (5.196.5–11) | — | SFX_LEATHER_ARMY |
 | 04 | 5 | T2V | X_SERVANT | behind the carts: traders, singers, a whole second Hāstinapura of cloth | (5.196.12–19) | — | — |
 | 05 | 6 | F2V | X_CITIZEN | and those who have come to look on: a father, a basket on his shoulder, laughing | (5.196.18–19) | — | a child's question, lost |
-| 06 | 8 | ING | ABH_A, UPP_PRA, UPP_SUT, UPP_SKR, UPP_STN, UPP_SSN | on the other side mail that shines like altar fires fed with ghee; first of all Abhimanyu, and Draupadī's sons | (5.197.1–4) | — | — |
-| 07 | 6 | ING | BHM_H, SYK_A, ARJ_H, X_SOLDIER_PANDAVA | then Bhīma, Sātyaki, Arjuna; the army full and still, like the Gaṅgā flowing | (5.197.5–10) | — | — |
+| 06 | 8 | ING | ABH_A, UPP_PRA, UPP_SUT, UPP_SKR, UPP_STN, UPP_SSN | on the other side mail that shines like altar fires fed with ghee; first of all Abhimanyu, and Draupadī's sons | (5.197.4–6) | — | — |
+| 07 | 6 | ING | BHM_H, SYK_A, ARJ_H, X_SOLDIER_PANDAVA | then Bhīma, Sātyaki, Arjuna; the army full and still, like the Gaṅgā flowing | (5.197.7–10) | — | — |
 | 08 | 6 | ING | YUD_H, KRS_C, ARJ_H | the king changes the order with one hand; twenty thousand banners; in the middle, last of all, one car | (5.197.11–19) | — | — |
 | 09 | 8 | T2V | — | from above: two rivers flowing toward one round, empty field; on that field there is still grass, and dew | (5.197.20–21) | — | thousands of drums, tens of thousands of conches; everybody is glad |
 
@@ -1015,7 +1015,7 @@
 ## P2C08S41 · EXT. THE KAURAVA CAMP — BEFORE DAWN: THE LION AND THE JACKAL · ⏱ 0:46
 - **LOC:** LOC_KAURAVA_CAMP (before dawn, torches; then a paling sky)
 - **CAST:** DUR_E, DUH_C, BHS_D, SHK_B, X_TEN_COMMANDERS, X_SOLDIER_KURU, X_SOLDIER_PANDAVA
-- **CE:** 6.16.11–46 (Duryodhana to Duḥśāsana: yoke the cars that guard Bhīṣma 6.16.11–12; "what I have thought of for rows of years has come: the battle; do not let the jackal Śikhaṇḍin kill the lion, Gaṅgā's son" 6.16.13–18; yoke! yoke! 6.16.21–32; ten lords of ten armies, black deerskins on their mail, girdles of muñja grass, consecrated as for a sacrifice 6.16.33–39; before them all Bhīṣma, white turban, white umbrella, white mail, like the risen moon 6.16.40–43; the Pāṇḍavas shudder like small deer at a yawning lion 6.16.44–46). NOT CE: nothing added beyond the [BRIDGE] and [DESIGN] notes of the screenplay. Screenplay: `C27.1` “सिंह और गीदड़”
+- **CE:** 6.16.11–46 (Duryodhana to Duḥśāsana: yoke the cars that guard Bhīṣma 6.16.11–12; "what I have thought of for rows of years has come: the battle; do not let the jackal Śikhaṇḍin kill the lion, Gaṅgā's son" 6.16.13–18; yoke! yoke! 6.16.21–32; ten lords of ten armies, black deerskins on their mail, girdles of muñja grass, consecrated as for a sacrifice 6.16.33–39; before them all Bhīṣma, white turban, white umbrella, white mail, like the risen moon 6.16.40–41; the Pāṇḍavas shudder like small deer at a yawning lion 6.16.42–43; two armies like two seas at the end of an age 6.16.45). NOT CE: nothing added beyond the [BRIDGE] and [DESIGN] notes of the screenplay. Screenplay: `C27.1` “सिंह और गीदड़”
 - **HOOK:** Kamar mein moonj, kavach par mrigacharm. Yeh yuddh nahi, yajna ki deeksha hai.
 - **MUSIC:** none; harness, bells, breath
 - **AMB:** SFX_AMB_KURU_DAWN; harness
@@ -1037,7 +1037,7 @@
 ## P2C08S42 · EXT. THE KAURAVA CAMP; THE EASTERN SIDE — FIRST LIGHT: WHOSE VICTORY? · ⏱ 0:46
 - **LOC:** LOC_KAURAVA_CAMP (a little earlier; the first light in the east); LOC_KURU_PLAIN (the eastern side)
 - **CAST:** BHS_D, DRO_D, KRN_D, DUR_E, ASW_B, KRP_B, JYD_B, X_KING, X_SOLDIER_KURU
-- **CE:** 6.17.1–6.18.18 (the sun rises as if in two pieces 6.17.1–4; every morning the two old men, risen and restrained, say: "victory to Pāṇḍu's sons!" 6.17.5–6; and fight for you, as they promised 6.17.7; "kṣatriyas, this great door of heaven stands open for you: go by it to Śakra's world" 6.17.8; Karṇa, his arms laid down for Bhīṣma's sake 6.17.13; the banners: a palm with five stars, an altar with a water-pot, a lion's tail, a jewelled elephant, a bull, a silver boar 6.17.18–33; the army a bird 6.17.35–39). NOT CE: nothing added beyond the [BRIDGE] and [DESIGN] notes of the screenplay. Screenplay: `C27.2` “जय किसकी”
+- **CE:** 6.17.1–6.18.18 (the sun rises as if in two pieces 6.17.1–4; every morning the two old men, risen and restrained, say: "victory to Pāṇḍu's sons!" 6.17.5–6; and fight for you, as they promised 6.17.6; "kṣatriyas, this great door of heaven stands open for you: go by it to Śakra's world" 6.17.8; Karṇa, his arms laid down for Bhīṣma's sake 6.17.13; the banners: a palm with five stars, an altar with a water-pot, a lion's tail, a jewelled elephant, a bull, a silver boar 6.17.18–33; the army a bird 6.17.35–39). NOT CE: nothing added beyond the [BRIDGE] and [DESIGN] notes of the screenplay. Screenplay: `C27.2` “जय किसकी”
 - **HOOK:** Har subah yehi hoga: pehle unki jai maangna, phir unhi se ladna.
 - **MUSIC:** none; bells
 - **AMB:** SFX_AMB_KURU_DAWN
@@ -1046,7 +1046,7 @@
 |---|---|---|---|---|---|---|---|
 | 01 | 7 | F2V | BHS_D, DRO_D | two old men, still without weapons, their faces to the east, hands joined; the sun comes up as if in two pieces; nobody is near | (6.17.1–5) | — | — |
 | 02 | 4 | F2V | BHS_D, DRO_D | — | (6.17.6) | L01 | — |
-| 03 | 6 | F2V | BHS_D, DRO_D | then each ties the other's mail | (6.17.7) | — | leather, knots |
+| 03 | 6 | F2V | BHS_D, DRO_D | then each ties the other's mail | (6.17.6) | — | leather, knots |
 | 04 | 8 | F2V | BHS_D, X_KING | — | (6.17.8) | L02 | — |
 | 05 | 6 | F2V | KRN_D, X_SOLDIER_KURU | in the door of a tent Karṇa stands with empty hands; the whole army goes past him | (6.17.13–14) | — | wheels, wheels |
 | 06 | 8 | INS | BHS_D, DRO_D, ASW_B, DUR_E, KRP_B, JYD_B | banner after banner: a golden palm with five stars; an altar and a water-pot; a lion's tail; an elephant of jewels; a bull; a silver boar | (6.17.18–33) | — | bells on the banners |
@@ -1061,7 +1061,7 @@
 ## P2C08S43 · EXT. KURUKṢETRA, THE WESTERN SIDE — SUNRISE: ONE AND THE SAME SUN · ⏱ 0:26
 - **LOC:** LOC_KURU_PLAIN (sunrise; the western line, the light in its eyes)
 - **CAST:** ARJ_H, BHM_H, SKH_B, YUD_H, X_SOLDIER_PANDAVA, X_SOLDIER_KURU
-- **CE:** 6.19.1–6.20.20 (the smaller army, drawn up by Arjuna like the thunderbolt 6.19.1–7; Bhīma at the point, whom no one can look at 6.19.9–14, 32–33; Śikhaṇḍin, guarded by Arjuna 6.19.19; one ape over all the banners 6.19.29; both hosts stand in the dawn and wait for the sun 6.19.36; drops from a cloudless wind, a meteor strikes the rising sun and breaks 6.19.37–39; the bells of the banners like a wood of palms 6.19.42; the Kauravas face west, the sun behind them 6.20.5). NOT CE: the ape roaring and lashing his tail (*0074); the Veda muttered by Dhaumya (*0080). Screenplay: `C27.3` “एक ही सूरज”
+- **CE:** 6.19.1–6.20.20 (the smaller army, drawn up by Arjuna like the thunderbolt 6.19.1–7; Bhīma at the point, whom no one can look at 6.19.9–14, 32–33; Śikhaṇḍin, guarded by Arjuna 6.19.22; one ape over all the banners 6.19.28; both hosts stand in the dawn and wait for the sun 6.19.36; drops from a cloudless wind, a meteor strikes the rising sun and breaks 6.19.36–38; the bells of the banners like a wood of palms 6.19.42; the Kauravas face west, the sun behind them 6.20.5). NOT CE: the ape roaring and lashing his tail (*0074); the Veda muttered by Dhaumya (*0080). Screenplay: `C27.3` “एक ही सूरज”
 - **HOOK:** Laakhon log, dono taraf, ek hi sooraj ki raah dekhte hain.
 - **MUSIC:** none; the bells
 - **AMB:** SFX_AMB_KURU_DAWN
@@ -1069,9 +1069,9 @@
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
 | 01 | 7 | ING | BHM_H, X_SOLDIER_PANDAVA | in the west the smaller army, drawn up like a thunderbolt; at its point one man alone, dragging a mace along the ground; nobody can look at him from near | (6.19.1–14) | — | iron on earth |
-| 02 | 5 | F2V | SKH_B, ARJ_H | behind him Śikhaṇḍin, and with him Arjuna; above all the banners one, quite still: an ape | (6.19.19–29) | — | bells |
+| 02 | 5 | F2V | SKH_B, ARJ_H | behind him Śikhaṇḍin, and with him Arjuna; above all the banners one, quite still: an ape | (6.19.22–28) | — | bells |
 | 03 | 8 | T2V | X_SOLDIER_KURU, X_SOLDIER_PANDAVA | two oceans of men in grey light, and all of them stand still; they wait for one and the same sun; the light is on the Kauravas' backs, and in the Pāṇḍavas' eyes | (6.19.36; 6.20.5) | — | breath of a hundred thousand |
-| 04 | 6 | T2V | — | drops of water in a wind without clouds; a meteor strikes the rising sun and breaks; the bells ring like a wood of palms | (6.19.37–44) | — | SFX_METEOR; bells |
+| 04 | 6 | T2V | — | drops of water in a wind without clouds; a meteor strikes the rising sun and breaks; the bells ring like a wood of palms | (6.19.36–42) | — | SFX_METEOR; bells |
 
 ---
 

@@ -116,7 +116,7 @@ MBH/
 | P2 | C07 | शांतिदूत | 68:00 | "Hum apna kaam kar chuke": khaali sabha, aasmaan se gire phoolon ka chhota dher, do jodi boodhe pair (Film 2A, C01–C18) |
 | P2 | C08 | कर्ण | 39:00 | Gāṇḍīva haath se phisalta hai, ek doori apne aap bajti hai; ooper se: do senaaon ke beech ek aadmi baitha hai → INTERVAL (Film 2A, C19–C28) |
 | P3 | C01 | गीता | 15:00 | "जहाँ योगेश्वर कृष्ण हैं…": us paksh ka pita saamne baitha hai; door ek nagaada (Film 2A, C29–C32) |
-| P3 | C02 | नौ दिन | 21:00 | "Śikhaṇḍī ko aage karo" |
+| P3 | C02 | नौ दिन | 55:00 | Naveen raat: ek hi din dono ne ek doosre se hatyaar chhoda; ab chhah aadmi us ke shivir se nikalte hain, aur Arjuna ko dhool bhare haathon wala ek bachcha yaad aata hai (Film 2A, C33–C43) |
 | P3 | C03 | शरशय्या | 18:15 | Droṇa chakravyūha bichhata hai |
 | P3 | C04 | चक्रव्यूह | 24:15 | sir Vṛddhakṣatra ki god mein — raat ka yuddh shuru |
 | P3 | C05 | रात्रि और द्रोण | 21:00 | Karṇa senāpati |

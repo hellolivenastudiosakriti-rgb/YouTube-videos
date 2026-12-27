@@ -72,7 +72,7 @@ Paste each block into Google Flow. Attach the listed reference sheets as Ingredi
 **TRL01S05-06** · GFX card — made in the edit over the title plate, not generated · screen 2:04.0–2:05.0 · “अठारह दिन” / Eighteen days
 **TRL01S05-07** · PULL ← `P3C04S01-01` · screen 2:05.0–2:07.0 · generate it from `build/P3C04_prompts.md`, do not regenerate here · use: from above — the host turning into a revolving wheel, rim within rim
 **TRL01S05-08** · PULL ← `P3C04S01-03` · screen 2:07.0–2:12.0 · generate it from `build/P3C04_prompts.md`, do not regenerate here · use: the take with L03: from "पिताजी ने" to the end
-**TRL01S05-09** · PULL ← `P3C03S07-01` · screen 2:12.0–2:13.5 · generate it from `build/P3C03_prompts.md`, do not regenerate here · use: the colossal painted elephant scattering the host
+**TRL01S05-09** · PULL ← `P3C02S39-05` · screen 2:12.0–2:13.5 · generate it from `build/P3C02_prompts.md`, do not regenerate here · use: the colossal painted elephant scattering the host
 **TRL01S05-10** · PULL ← `P3C05S01-02` · screen 2:13.5–2:15.0 · generate it from `build/P3C05_prompts.md`, do not regenerate here · use: in a moment the whole host lit like a forest on fire
 **TRL01S05-11** · PULL ← `P3C05S02-01` · screen 2:15.0–2:16.0 · generate it from `build/P3C05_prompts.md`, do not regenerate here · use: a giant in the night sky raining rocks
 **TRL01S05-12** · PULL ← `P3C06S05-02` · screen 2:16.0–2:17.0 · generate it from `build/P3C06_prompts.md`, do not regenerate here · use: the sky splits: storm and stars on one side, gold over the earth on the other
