@@ -934,6 +934,8 @@ UD-08-07 · Title · TAG · CE ref
 **UD-10-06 · Karṇa is taken up on the chariot** · `MAIN` (short) · CE 5.135.23–30
 - He goes out with a lion's playful step (135.23). He lets the others go, takes Karṇa up on the chariot, and drives out with Sātyaki (135.24). The Kurus whisper (135.25–26). Outside the city he talks long with him (135.27); then the horses, as if drinking the sky, bring him to Upaplavya with the sun high (135.28–30).
 - Film: here we only see him lift Karṇa up; the talk comes in act 11, as the CE orders it.
+- Lines (CE), added for C19: the Kurus to each other: "Through Duryodhana's folly the whole earth has lost its senses and is bound in the noose of death; it will not be" (135.26).
+- Film: C19.1.
 
 **UD-10-07 · Bhīṣma and Droṇa: "we two have done our work"** · `MAIN` (short) · CE 5.136–5.137
 - They have heard Kuntī's words (136.2). A second picture of peace (136.11–18). The omens: horses as if weeping, jackals, the city not as it was (136.20–23). Lines (CE): Bhīṣma and Droṇa: "When you hear the great roar of Bhīma in battle, and the sound of Gāṇḍīva, you will remember our words" (136.26, sense).
@@ -949,52 +951,68 @@ UD-08-07 · Title · TAG · CE ref
 - Lines (CE): Kṛṣṇa: "You were born so, Karṇa; you are Pāṇḍu's son by dharma. Come, by the rule of the books of dharma you will be king" (138.9). "On your father's side the Pārthas, and on your mother's side the Vṛṣṇis: know, bull among men, that these two are your sides" (138.10). "Go from here today with me, father; let the Pāṇḍavas know you as Kuntī's son, born before Yudhiṣṭhira" (138.11). "Your five brothers, the Pāṇḍavas, will take hold of your feet, and Draupadī's five sons, and Subhadrā's unbeaten son" (138.12, sense).
 - The dream: consecrated on a tiger-skin; Yudhiṣṭhira behind him with a white fan, Bhīma holding the white umbrella, Arjuna driving, Abhimanyu near, all of them following, and Kṛṣṇa too (138.16–24). Lines (CE): "Circled by the Pārthas, like the moon by the stars, rule the kingdom, son of Kuntī, and gladden Kuntī" (138.27, sense).
 - Film: the second unmade world (see UD-09-17), in the same warm light. 138.15 ("at the sixth time Draupadī will come to you") is CE; suggest it stays in the telling, flat, or is left to the series: the Captain's decision.
+- Lines (CE), added for C19: Dhṛtarāṣṭra to Sañjaya: "What did Govinda say to Rādheya, sitting in the chariot?" (138.2); "Soft or sharp, tell me, Saṁjaya" (138.3). Kṛṣṇa: "Let king Yudhiṣṭhira, Kuntī's son, be your yuvarāja" (138.18).
+- Film: C19.1–C19.2. ⚠ The king asks, and hears the whole secret from Sañjaya, who was there (141.48 *sahāsmābhiḥ*).
 
 **UD-11-02 · Karṇa: "the milk came down in Rādhā"** · `MAIN` · CE 5.139.1–23
 - Lines (CE): Karṇa: "No doubt you say it from affection and love, Keśava, and from friendship, Vārṣṇeya, and wishing me good" (139.1). "I know it all: by dharma I am Pāṇḍu's son, as you think, Kṛṣṇa, by the rule of the books of dharma" (139.2). "The girl conceived me by the Sun, Janārdana, and at the Sun's word she cast me away as soon as I was born" (139.3). "I was so born, Kṛṣṇa; by dharma I am Pāṇḍu's son; but Kuntī cast me out, as if I were not for good" (139.4, sense). "Adhiratha the Sūta, as soon as he saw me, took me home and gave me to Rādhā, out of tenderness, Madhusūdana" (139.5). "And from love of me the milk came down in Rādhā at once; and she took up my urine and my filth, Mādhava" (139.6). "How could one like me take away her rice-ball?" (139.7, sense).
 - Lines (CE): "Not for the whole earth, not for heaps of gold, not from joy or from fear, Govinda, could I make it untrue" (139.12, sense).
 - Lines (CE): "Hold back this counsel here, best of men; that, I think, is good, joy of all the Yādavas" (139.20, sense). "If the king of dharma soul, who keeps his vows, knows me as Kuntī's first-born son, he will not take the kingdom" (139.21). "And if I got that great, rich kingdom, Madhusūdana, I would give it to Duryodhana, tamer of foes" (139.22). "Let Yudhiṣṭhira, whose soul is dharma, be king for ever" (139.23, sense).
 - Film: **KEY** for 3B (11.27), when their mother tells them.
+- Lines (CE), added for C19: Karṇa: "Sons and grandsons were born to me, Janārdana; in them my heart is bound by the bond of love" (139.11).
+- Film: C19.3.
 
 **UD-11-03 · The sacrifice of weapons** · `MAIN` · CE 5.139.24–57
 - Duryodhana's sacrifice of weapons: Kṛṣṇa its overseer, Arjuna the hotṛ, Gāṇḍīva the ladle, men's valour the ghee; Abhimanyu, Bhīma, Yudhiṣṭhira, the twins, each a priest; Ghaṭotkaca the slayer in the over-night rite; Dhṛṣṭadyumna its fee (139.29–44).
 - Lines (CE): Karṇa: "The bitter words I spoke to the Pāṇḍavas, Kṛṣṇa, to please Dhṛtarāṣṭra's son: for that deed I burn today" (139.45, sense). "When you see me killed by Savyasācin, Kṛṣṇa, that will be the piling up again of its fire" (139.46, sense). "When the Pāṇḍava drinks Duḥśāsana's blood, roaring well, that will be the pressing of the soma" (139.47, sense). "When the two Pāñcālas bring down Droṇa and Bhīṣma, that will be the end of the rite, Janārdana" (139.48, sense). "When Bhīmasena of great strength kills Duryodhana, then the sacrifice of Dhṛtarāṣṭra's son will be complete" (139.49, sense). "Daughters-in-law and wives of the grandsons, together, … weeping with Gāndhārī, among dogs, vultures and ospreys: that will be the bath that ends this sacrifice" (139.50–51, sense).
 - Lines (CE): "As long as mountains stand and rivers run, Janārdana, so long the sound of this fame will last" (139.55, sense). "Bring Kuntī's son to battle, Keśava, and keep this counsel hidden always, tamer of foes" (139.57, sense).
 - Film: the whole of 2A–3B told by the man who dies in the middle. Each image returns at its event.
+- Lines (CE), added for C19: Karṇa: "It will be the sacrifice of weapons of Dhṛtarāṣṭra's son, Vārṣṇeya" (139.29). "Its hotṛ will be Bībhatsu in mail, with the ape on his banner; Gāṇḍīva will be the ladle, and the valour of men the ghee" (139.30).
+- Film: C19.4, words over empty places; each place returns in its own film.
 
 **UD-11-04 · "There will be no Kṛta, no Tretā"; the date** · `MAIN` (short) · CE 5.140
 - Kṛṣṇa smiles, then laughs (140.1). Lines (CE): Kṛṣṇa: "Does the getting of a kingdom not touch you, Karṇa? You do not want to rule the earth that I give" (140.2, sense). The banner with the monkey-king, a yojana up and across, does not catch on hills or trees (140.3–5). When you see Arjuna, then Yudhiṣṭhira, then Bhīma who has drunk Duḥśāsana's blood, the twins and the rest in battle: there will be no Tretā, no Kṛta, no Dvāpara (140.6–15).
 - Lines (CE): "Go from here, Karṇa, and tell Droṇa, Śāṃtanava and Kṛpa: this is a mild month, with fodder and fuel easy to find" (140.16, sense). "The forests are full of ripe herbs and fruit, with few flies; no mud, water that tastes good, not too hot, not too cold: a pleasant time" (140.17, sense). "On the seventh day from now it will be new moon; let the battle be joined then; they say Śakra is its god" (140.18, sense).
 - Film: the season of the war: dry, clear, ripe early winter.
+- Film: C19.5.
 
 **UD-11-05 · The omens; the dream of white and red turbans** · `MAIN` · CE 5.141.1–42
 - Lines (CE): Karṇa: "Why do you want to confuse me, long-armed one, when you know?" (141.1, sense). "The ruin that is here for the whole earth: its cause is Śakuni, and I, and Duḥśāsana, and king Duryodhana, Dhṛtarāṣṭra's son" (141.2, sense). The omens in the sky and in the two armies (141.5–26).
 - The dream: Yudhiṣṭhira and his brothers climb a palace of a thousand pillars, all in white (141.27–28); he eats milk-rice from a golden bowl and swallows the earth Kṛṣṇa gives (141.30–31); Bhīma on a mountain; Arjuna on a white elephant with Kṛṣṇa; the twins and Sātyaki under white umbrellas (141.32–36); three in white turbans in Duryodhana's army: Aśvatthāman, Kṛpa, Kṛtavarman; all other kings in red (141.37–39); Bhīṣma, Droṇa, Karṇa and Duryodhana in a cart yoked with camels, going south (141.40–41).
 - Lines (CE): "I and the other kings, and this circle of kṣatriyas, shall enter the fire of Gāṇḍīva: I have no doubt of it" (141.42).
 - Film: the survivors named by colour two books early. No gore: the entrails of 141.29 only as red bands in the dark.
+- Film: C19.5. *nimittam* (141.2) is Kṛṣṇa's word to Arjuna at 6.33.33.
 
 **UD-11-06 · The embrace; "Go, go!"** · `MAIN` · CE 5.141.43–49
 - Lines (CE): Kṛṣṇa: "Surely the ruin of the earth is here today, since my word, Karṇa, does not reach your heart" (141.43). "When the ruin of all beings stands near, father, wrong that looks like right does not leave the heart" (141.44). Karṇa: "Perhaps, Kṛṣṇa, we shall see you again, long-armed one, alive, come through this great battle, the ruin of heroes" (141.45, sense). "Or our meeting, Kṛṣṇa, is sure in heaven; there we shall meet with you again, sinless one" (141.46, sense).
 - He holds Mādhava hard, gets down from the chariot, and goes back on his own, sad at heart (141.47–48). Keśava says again and again to his driver: "Go, go!" (141.49).
 - Film: 141.44cd = 34.79cd = 2.72.9: the same Hindi. The haste is the only sign he gives.
+- Lines (CE), added for C19: Kṛṣṇa to his driver, again and again: "Go, go!" (141.49).
+- Film: C19.6.
 
 **UD-11-07 · Vidura and Kuntī: no sleep** · `MAIN` (short) · CE 5.142.1–25
 - Lines (CE): Vidura: "You know, mother of living sons, that my mind is always for mercy; Suyodhana does not take my word, though I cry out" (142.2, sense).
 - She thinks: curse the wealth for which kin are killed (142.11, sense); Karṇa alone hates the Pāṇḍavas (142.17); Lines (CE): Kuntī (to herself): "How may I do well, and not be to blame?" (142.23, sense): the girl with a boon, called up in memory (142.19–24); why should the child of her girlhood not do what is good for his brothers? (142.25, sense)
+- Lines (CE), added for C20: Vidura: "Thinking of it I get no sleep, by day or by night" (142.9). Kuntī (to herself): "That child of my girlhood, who has come round to me as a son: why should he not do what is good for his brothers?" (142.25).
+- Film: C20.1.
 
 **UD-11-08 · The shadow of his upper cloth** · `MAIN` · CE 5.142.26–30
 - She goes to the Bhāgīrathī; on the bank she hears her son reciting (142.26–27). He faces east, arms raised. She stands behind him, waiting; burnt by the sun, she stands in the shade of Karṇa's upper cloth, withering like a garland of lotuses (142.28–29). He prays until his back is hot; turns; sees her; bows with joined hands (142.30).
 - ⚠ Not CE: Karṇa **smiling** as he greets her (*0533); in the CE he bows with joined hands (142.30) and names himself (143.1).
 - Film: no word for a full minute. The Sun is his father; her shelter is the child she cast out.
+- Film: C20.2, one take. He faces east (142.28), she stands behind him in his cloth (142.29), he prays till his back is hot (142.30): the shade leaves her as the sun goes over.
 
 **UD-11-09 · "You are Kuntī's son"; the voice from the sun** · `MAIN` · CE 5.143–5.144.3
 - Lines (CE): Karṇa: "I am the son of Rādhā and of Adhiratha, Karṇa; I greet you. Why has the lady come? Say what I am to do for you" (143.1). Kuntī: "You are Kuntī's son, not Rādhā's; Adhiratha is not your father; you were not born in a Sūta's house, Karṇa: take this word of mine" (143.2). "You were born of me, a girl, before marriage, first, carried in my womb, in Kuntibhoja's house: you are a Pārtha, little son" (143.3, sense). "Let the Kurus today see Karṇa and Arjuna come together in brotherhood" (143.9, sense). "Do not let the name 'Sūta's son' be yours; you are a Pārtha, a hero" (143.12, sense).
 - A voice comes from the sun, spoken like a father by the Light-maker (144.1). Lines (CE): the Sun: "Pṛthā has spoken the truth; Karṇa, do your mother's word. It will be best for you, tiger of men, if you do it all" (144.2). So told by his mother and by his father the Sun, Karṇa's mind did not move (144.3).
+- Film: C20.3. *putraka* (143.3): the word of 127.19 and 130.5.
 
 **UD-11-10 · "You will never have fewer than five sons"** · `MAIN` · CE 5.144.4–26
 - Lines (CE): Karṇa: "It is not that I do not believe the word you have spoken, kṣatriya lady; to do your bidding would be a door of dharma for me" (144.4). "But you did me a very great wrong, a great danger: I was cast out, and that destroyed my name and my fame" (144.5, sense). "When it was the time to act, you did not show me this pity; and now you urge me, who have lost the time for the rites" (144.7, sense). "You never before did for my good what a mother does; and now you wake me, wanting only what is good for you" (144.8, sense). "Who, seeing Dhanaṃjaya with Kṛṣṇa, would not tremble? Who would not think I had gone to the Pārthas in fear today?" (144.9, sense). "This is the hour for those who live by Dhṛtarāṣṭra's son; I must pay my debt, not guarding my life" (144.15, sense).
 - Lines (CE): "For the sake of Dhṛtarāṣṭra's sons I shall fight your sons with all my force and strength; I do not lie to you" (144.18, sense). "I will not kill your sons, though I could, in battle: Yudhiṣṭhira and Bhīma and the twins, all but Arjuna; for my battle in Yudhiṣṭhira's army is with Arjuna" (144.20–21, sense). "Never will your five sons be lost, famous lady: without Arjuna, but with Karṇa; or with Arjuna, and I killed" (144.22, sense).
 - She trembles with grief and embraces him (144.23). Lines (CE): Kuntī: "So it must be; the Kauravas will go to their ruin, Karṇa, as you say; fate is stronger" (144.24, sense). "You have given safety to four brothers, crusher of enemies; keep that promise in the freeing of arrows" (144.25, sense). "Be well, be blessed," Pṛthā says; pleased, he bows; and the two go apart (144.26).
+- Lines (CE), added for C20: Karṇa: "With me for a boat they want to cross this battle that has no shore: how could I leave them?" (144.14).
+- Film: C20.4. The child of the basket (3.292) calls himself a boat.
 
 **UD-11-11 · The report at Upaplavya: what Bhīṣma and Droṇa said** · `EXT` with `MENTION` in the film · CE 5.145–5.146.16
 - At the evening prayer the five send for him (145.1–6). Kṛṣṇa's telling: Bhīṣma on his own vow, Kālī, Vicitravīrya, the rainless land, the people begging him to be king (145.15–35): Lines (CE): Bhīṣma: "Pāṇḍu was king; his sons are heirs of the kingdom. Child, make no quarrel: give half the kingdom" (145.37, sense).

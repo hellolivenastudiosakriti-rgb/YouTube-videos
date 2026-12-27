@@ -315,6 +315,7 @@ Every spoken line with its verse. The Sanskrit gives only the first words of eac
 - **5.127.52** *na hi śakṣyanti rājānaṁ yudhiṣṭhiram udīkṣitum*: *ud-īkṣ*, "to look up at".
 - **5.128.4** *purāyam asmān gr̥hṇāti*: he acts from fear of being bound (126.22, 47).
 - **5.128.5** Duryodhana gives himself the part of **Indra**, binding Virocana's son.
+- **5.128.16** *paṭenāgnim*, fire in a cloth: Yudhiṣṭhira will say it to Kuntī about Karṇa, *agnim iva vastreṇa* (11.27.15).
 - **5.129.2** *eko 'ham iti*; **129.4** *vidyudrūpāḥ … aṅguṣṭhamātrās tridaśāḥ*.
 - **5.129.13** *prādāt teṣāṁ … divyaṁ cakṣuḥ*.
 - **5.129.31** *vadaty anīśam ātmānam*: Kṛṣṇa says the king's own word (122.3) back before witnesses.
