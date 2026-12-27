@@ -42,7 +42,7 @@
 | Sātyaki; his ten sons | look SYK_A; X_SATYAKI_SONS, bright mail, ten banners | 6.70.11–28 |
 | Bhūriśravas | look BHU_A, the banner of the sacrificial post | 6.70.8–29 |
 | Bhīma; Viśoka; Dhṛṣṭadyumna | looks BHM_H; VSK_A; DHD_B | 6.70.28; 6.73–75 |
-| Duryodhana; Kṛpa | looks DUR_E; KRP_B | 6.75.1–19; 6.76.3–6.77.10 |
+| Duryodhana; Kṛpa | looks DUR_E, DUR_NM (no mail, 6.76–77); KRP_B | 6.75.1–19; 6.76.3–6.77.10 |
 | Yudhiṣṭhira | look YUD_H | 6.75.59 |
 | Draupadī's five sons | with Abhimanyu, look ABH_A | 6.75.27–50 |
 | Dhṛtarāṣṭra; Sañjaya | looks DHR_C; SNJ_B | 6.72.1–6.73.4 |
@@ -157,7 +157,7 @@ ACTION [CE 6.75.59]: युधिष्ठिर (YUD_H) धृष्टद्�
 
 ACTION [CE 6.76.1–5; DESIGN]: वही दीया, वही चटाई। इस बार दुर्योधन द्वार के पास नहीं रुकता; वह शय्या के पास तक आता है। कवच खुला हुआ। शरीर में बाणों की नोकें। भीष्म (BHS_N)।
 
-DURYODHANA (DUR_E) [CE 6.76.6]:
+DURYODHANA (DUR_NM) [CE 6.76.6]:
 "राजन्, उसे क्रोध में देखकर मैं भय से मूर्छित हो गया; आज मुझे शांति नहीं मिलती। सत्य-प्रतिज्ञ, आपकी कृपा से मैं विजय पाना और पांडवों को मारना चाहता हूँ।"
 
 ACTION [CE 6.76.7]: भीष्म हँसते हैं। पर नाराज़ नहीं हैं।

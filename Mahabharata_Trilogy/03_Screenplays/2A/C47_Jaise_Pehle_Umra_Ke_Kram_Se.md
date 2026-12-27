@@ -39,7 +39,7 @@
 |---|---|---|
 | Bhīṣma | look BHS_E | 6.116 |
 | Yudhiṣṭhira, Bhīma, Arjuna, Nakula, Sahadeva | looks YUD_NM, BHM_NM, ARJ_NM, NAK_NM, SAH_NM | 6.116.1–7, 14–24 |
-| Duryodhana; Duḥśāsana; Vikarṇa | looks DUR_E; DUH_B; VIK_Z | 6.116.1–7, 34–51 |
+| Duryodhana; Duḥśāsana; Vikarṇa | looks DUR_NM; DUH_B; VIK_A | 6.116.1–7, 34–51 |
 | Droṇa; Kṛpa; Aśvatthāman; Kṛṣṇa | looks DRO_D; KRP_B; ASW_B; KRS_B | 6.116.1–7 |
 | Girls, women, old people, players | X_MAID; X_CITIZEN | 6.116.3–4 |
 
@@ -72,7 +72,7 @@ ACTION [CE 6.116.5]: और फिर वे आते हैं। बिना
 SAÑJAYA (V.O.) [CE 6.116.6]:
 "शत्रुओं का दमन करने वाले दुर्धर्ष देवव्रत के पास वे बैठे: एक-दूसरे से प्रेम करते हुए, जैसे पहले, उम्र के क्रम से।"
 
-ACTION [CE 6.116.7–8; DESIGN]: ठीक ऊपर से, बहुत ऊँचे से: एक सफ़ेद आदमी, और उसके चारों ओर बैठे हुए लोग, एक घेरा। युधिष्ठिर (YUD_NM)। भीम (BHM_NM)। दुर्योधन (DUR_E), उसके ठीक बग़ल में। अर्जुन (ARJ_NM)। दुःशासन (DUH_B)। जुड़वाँ भाई। किसी ने उन्हें बताया नहीं कि कहाँ बैठना है। उनके घुटने जानते हैं।
+ACTION [CE 6.116.7–8; DESIGN]: ठीक ऊपर से, बहुत ऊँचे से: एक सफ़ेद आदमी, और उसके चारों ओर बैठे हुए लोग, एक घेरा। युधिष्ठिर (YUD_NM)। भीम (BHM_NM)। दुर्योधन (DUR_NM), उसके ठीक बग़ल में। अर्जुन (ARJ_NM)। दुःशासन (DUH_B)। जुड़वाँ भाई। किसी ने उन्हें बताया नहीं कि कहाँ बैठना है। उनके घुटने जानते हैं।
 
 ACTION [BRIDGE]: [RECALL P1C03S18-01: long rows of boys with small bows; before them a lean grey-bearded teacher, name card: कृप; then down the rows: princes of the house, Vṛṣṇis, boys in the dress of far countries] लड़कों की एक लंबी क़तार, गुरु के सामने। भीम का कंधा दुर्योधन के कंधे से लगा हुआ है। दोनों में से कोई नहीं हटता।
 

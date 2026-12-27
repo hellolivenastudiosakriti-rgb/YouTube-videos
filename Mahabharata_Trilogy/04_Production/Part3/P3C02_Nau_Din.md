@@ -629,7 +629,7 @@
 
 ## P3C02S24 · EXT./INT. THE KAURAVA CAMP; THE KING'S ROOM — NIGHT, AFTER THE FOURTH DAY: EIGHT EMPTY BEDS · ⏱ 0:40
 - **LOC:** LOC_KAURAVA_CAMP (night after day four; watch-fires); LOC_HASTINAPURA_CHAMBERS (one lamp)
-- **CAST:** DUR_E, DHR_C, SNJ_B, X_SOLDIER_KURU
+- **CAST:** DUR_NM, DHR_C, SNJ_B, X_SOLDIER_KURU
 - **CE:** 6.60.73–6.61.23 (the Pāṇḍavas go in, glad, with conches and flutes; the earth shakes 6.60.73–77; Duryodhana, wretched for his brothers' death, sat thinking, overcome by tears and grief; having ordered the camp by the rule 6.60.78–79; "nowhere do I see the other shore of this sorrow, like a man who would swim the sea with his arms; Bhīma will surely kill my sons" 6.61.8–9; "this is the dreadful fruit of that evil work, done without a pause, like the kimpāka fruit: taste it, great king, with your sons" 6.61.20). NOT CE: nothing added beyond the [BRIDGE] and [DESIGN] notes of the screenplay. Screenplay: `C37.3` “आठ ख़ाली बिस्तर”
 - **HOOK:** Aath bistar, bichhe hue, khaali.
 - **MUSIC:** none
@@ -638,7 +638,7 @@
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
 | 01 | 6 | T2V | X_SOLDIER_KURU | far off, by the river, the other camp: lights, conches, a flute, laughter | (6.60.73–77) | — | a flute, very far |
-| 02 | 6 | F2V | DUR_E, X_SOLDIER_KURU | he looks to the watch; he looks to the fires; he looks to the horses; all by the rule; his face is wet | (6.60.78–79) | — | fires |
+| 02 | 6 | F2V | DUR_NM, X_SOLDIER_KURU | he looks to the watch; he looks to the fires; he looks to the horses; all by the rule; his face is wet | (6.60.78–79) | — | fires |
 | 03 | 6 | INS | — | in one tent eight beds: made, and empty | (6.60.78) | — | a tent rope |
 | 04 | 6×2 | F2V | DHR_C, SNJ_B | — | (6.61.8–9) | L01 | the lamp |
 | 05 | 5×2 | F2V | SNJ_B, DHR_C | — | (6.61.20) | L02 | — |
@@ -651,7 +651,7 @@
 
 ## P3C02S25 · INT. BHĪṢMA'S TENT — THE SAME NIGHT: ON WHOM DO THEY LEAN? · ⏱ 1:20
 - **LOC:** LOC_BHISHMA_TENT (night after day four; one lamp, a mat, a low bed)
-- **CAST:** BHS_N, DUR_E
+- **CAST:** BHS_N, DUR_NM
 - **CE:** 6.61.24–54 (Duryodhana, in grief for his brothers, goes to grandfather at night with bent head 6.61.24–25; "you all together do not stand before the Pāṇḍavas' valour: a doubt is born in me: leaning on whom do they win at every step?" 6.61.28–29; "many times I told you, and you did not do as I said: make peace with the Pāṇḍavas; for I think that this is good for you and for the earth" 6.61.30–33; "there is no being in the worlds, nor was, nor will be, that could beat them all in battle, guarded by the bowman of Śārṅga" 6.61.35; an old song told by the seers: on Gandhamādana, the gods and seers round Brahmā; he sees a shining car standing in the sky, and joins his hands, and praises 6.61.37–42; "the goddess earth is your two feet, the quarters your arms, heaven your head; I am your body, the gods your limbs, sun and moon your eyes" 6.61.54). NOT CE: nothing added beyond the [BRIDGE] and [DESIGN] notes of the screenplay. Screenplay: `C37.4` “किसके सहारे?”
 - **HOOK:** Dono ne aaj ek hi aath bachche khoye hain. Ek dwaar ke paas baithta hai, ek shayya par.
 - **MUSIC:** MUS_P3C02_D: one low string
@@ -659,20 +659,20 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 7 | F2V | BHS_N, DUR_E | one lamp, one mat; the old man sits on the bed; the king comes in with his head bent, and sits down far away, by the door | (6.61.24–25) | — | the lamp |
-| 02 | 5 | F2V | DUR_E, BHS_N | they have lost the same eight children today | (bridge) | — | — |
-| 03 | 7×2 | F2V | DUR_E, BHS_N | — | (6.61.28–29) | L01 | — |
+| 01 | 7 | F2V | BHS_N, DUR_NM | one lamp, one mat; the old man sits on the bed; the king comes in with his head bent, and sits down far away, by the door | (6.61.24–25) | — | the lamp |
+| 02 | 5 | F2V | DUR_NM, BHS_N | they have lost the same eight children today | (bridge) | — | — |
+| 03 | 7×2 | F2V | DUR_NM, BHS_N | — | (6.61.28–29) | L01 | — |
 | 04 | 4 | F2V | BHS_N | he looks at him for a while | (bridge) | — | the lamp |
-| 05 | 6×2 | F2V | BHS_N, DUR_E | — | (6.61.30–33) | L02 | — |
+| 05 | 6×2 | F2V | BHS_N, DUR_NM | — | (6.61.30–33) | L02 | — |
 | 06 | 8 | F2V | BHS_N | — | (6.61.35) | L03 | — |
-| 07 | 4 | INS | DUR_E | the flame, in the eyes of the younger one | (bridge) | — | — |
+| 07 | 4 | INS | DUR_NM | the flame, in the eyes of the younger one | (bridge) | — | — |
 | 08 | 8 | INS | — | and inside the flame, very small, a mountain; bright ones and seers sitting on it | (6.61.37–38) | — | MUS_P3C02_D |
 | 09 | 6 | INS | — | a burning car that stands still in the sky; and one with joined hands who rises before it | (6.61.39–42) | — | MUS_P3C02_D |
 | 10 | 8 | F2V | BHS_N | — | (6.61.54) | L04 | — |
-| 11 | 4 | F2V | DUR_E | he has come nearer, without noticing it | (bridge) | — | the lamp |
+| 11 | 4 | F2V | DUR_NM | he has come nearer, without noticing it | (bridge) | — | the lamp |
 
 **DIALOGUE**
-- L01 · DUR_E · VOX_10 · [not an accusation tonight; he really wants to know] आप सब मिलकर भी पांडवों के पराक्रम के सामने नहीं टिकते। … मुझे इसमें संदेह हो गया है; मैं पूछता हूँ, मुझे बताइए: कुंती के पुत्र किसके सहारे हर क़दम पर हमें जीत लेते हैं? {CE 6.61.28cd, 29}
+- L01 · DUR_NM · VOX_10 · [not an accusation tonight; he really wants to know] आप सब मिलकर भी पांडवों के पराक्रम के सामने नहीं टिकते। … मुझे इसमें संदेह हो गया है; मैं पूछता हूँ, मुझे बताइए: कुंती के पुत्र किसके सहारे हर क़दम पर हमें जीत लेते हैं? {CE 6.61.28cd, 29}
 - L02 · BHS_N · VOX_01 · [he has said it so often that he is almost gentle] मैंने तुमसे बहुत बार कहा, और तुमने मेरा कहा नहीं किया। … पांडवों के साथ संधि हो जाए, भरतश्रेष्ठ। … तात, मैं पुकारता रहा, और तुमने पहले नहीं सुना। {CE 6.61.30cd, 31ab, 33ab}
 - L03 · BHS_N · VOX_01 · [a plain statement] लोकों में ऐसा कोई प्राणी न है, न था, न होगा, जो शार्ङ्ग-धनुष वाले से रक्षित पांडवों को युद्ध में जीत सके। {CE 6.61.35}
 - L04 · BHS_N · VOX_01 · [a song that he was taught as a boy by the seers] 'पृथ्वी देवी आपके दो चरण हैं, दिशाएँ भुजाएँ, स्वर्ग सिर। मैं आपकी मूर्ति हूँ, देवता शरीर; चाँद और सूरज आपकी आँखें।' {CE 6.61.54}
@@ -681,7 +681,7 @@
 
 ## P3C02S26 · INT. BHĪṢMA'S TENT; THE KAURAVA CAMP — DEEP NIGHT, AFTER THE FOURTH DAY: A BRIGHT BED · ⏱ 1:10
 - **LOC:** LOC_BHISHMA_TENT (deep night, the lamp low); LOC_KAURAVA_CAMP (Duryodhana's own tent; before dawn)
-- **CAST:** BHS_N, DUR_E
+- **CAST:** BHS_N, DUR_NM
 - **CE:** 6.62.1–6.64.18 (who is he? asked the gods; Nara and Nārāyaṇa 6.62.1–25; "I think you a cruel rākṣasa, wrapped in darkness: so you hate Govinda and Dhanaṃjaya; where Kṛṣṇa is there is dharma; where dharma is there is victory" 6.62.31–34; "in all the worlds Vāsudeva is called a great being: his coming and his standing I want to know, grandfather" 6.63.1; what Mārkaṇḍeya, Nārada, Asita, Vyāsa said 6.63.2–6.64.10; hearing this holy story your son thought highly of Keśava and of the great-car Pāṇḍavas 6.64.11; "Kṛṣṇa's love for the glorious Pāṇḍavas is firm; so I say, best of kings: let there be peace with the Pāṇḍavas" 6.64.15–16; so he said, and fell silent, sent the king away, and went to his bed 6.64.17; the king bowed, went to his own camp, and on a bright bed lay down that night 6.64.18). NOT CE: a Duryodhana who mocks Kṛṣṇa this night (the CE says the opposite, 6.64.11). Screenplay: `C37.5` “उजली शय्या”
 - **HOOK:** Duryodhana samajh gaya hai. Aur phir bhi sulah nahi maangta. Safed bistar, do khuli aankhen.
 - **MUSIC:** MUS_P3C02_D, to its last note
@@ -689,19 +689,19 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 7×2 | F2V | BHS_N, DUR_E | — | (6.62.31–34) | L01 | — |
-| 02 | 5×2 | F2V | DUR_E, BHS_N | — | (6.63.1) | L02 | — |
-| 03 | 8 | INS | DUR_E, BHS_N | the flame is small now: the story has gone on the whole night | (6.63.2–6.64.10) | — | MUS_P3C02_D |
-| 04 | 5 | F2V | DUR_E | he has understood; in his eyes there is respect: for the one, and for the five | (6.64.11) | — | — |
-| 05 | 6×2 | F2V | BHS_N, DUR_E | — | (6.64.15–16) | L03 | — |
-| 06 | 5 | F2V | BHS_N, DUR_E | then the old man is silent; he lets the king go, and turns to his bed | (6.64.17) | — | cloth |
-| 07 | 5 | F2V | DUR_E, BHS_N | he bows low before him; he says nothing | (6.64.18) | — | — |
-| 08 | 6 | F2V | DUR_E | his own tent; a white bed; he lies down on it | (6.64.18) | — | — |
-| 09 | 5 | INS | DUR_E | two open eyes | (bridge) | — | outside, the drums of the fifth day |
+| 01 | 7×2 | F2V | BHS_N, DUR_NM | — | (6.62.31–34) | L01 | — |
+| 02 | 5×2 | F2V | DUR_NM, BHS_N | — | (6.63.1) | L02 | — |
+| 03 | 8 | INS | DUR_NM, BHS_N | the flame is small now: the story has gone on the whole night | (6.63.2–6.64.10) | — | MUS_P3C02_D |
+| 04 | 5 | F2V | DUR_NM | he has understood; in his eyes there is respect: for the one, and for the five | (6.64.11) | — | — |
+| 05 | 6×2 | F2V | BHS_N, DUR_NM | — | (6.64.15–16) | L03 | — |
+| 06 | 5 | F2V | BHS_N, DUR_NM | then the old man is silent; he lets the king go, and turns to his bed | (6.64.17) | — | cloth |
+| 07 | 5 | F2V | DUR_NM, BHS_N | he bows low before him; he says nothing | (6.64.18) | — | — |
+| 08 | 6 | F2V | DUR_NM | his own tent; a white bed; he lies down on it | (6.64.18) | — | — |
+| 09 | 5 | INS | DUR_NM | two open eyes | (bridge) | — | outside, the drums of the fifth day |
 
 **DIALOGUE**
 - L01 · BHS_N · VOX_01 · [he has loved him since he was small, and says it to his face] मैं तुम्हें एक क्रूर राक्षस मानता हूँ, अंधकार से ढका हुआ, क्योंकि तुम गोविंद से और पांडव धनंजय से द्वेष करते हो। … जहाँ कृष्ण हैं, वहाँ धर्म है; जहाँ धर्म है, वहाँ जय है। {CE 6.62.31, 34cd}
-- L02 · DUR_E · VOX_10 · [a question, for once, without an edge] सब लोकों में वासुदेव को एक महान सत्त्व कहा जाता है। वे कहाँ से आए, और कहाँ स्थित हैं, यह मैं जानना चाहता हूँ, पितामह। {CE 6.63.1}
+- L02 · DUR_NM · VOX_10 · [a question, for once, without an edge] सब लोकों में वासुदेव को एक महान सत्त्व कहा जाता है। वे कहाँ से आए, और कहाँ स्थित हैं, यह मैं जानना चाहता हूँ, पितामह। {CE 6.63.1}
 - L03 · BHS_N · VOX_01 · [he tries once more, with everything he has] यशस्वी पांडवों से कृष्ण की प्रीति दृढ़ है। इसलिए मैं तुमसे कहता हूँ, राजेंद्र: पांडवों के साथ संधि हो। … नर और नारायण, इन दो देवों का अनादर करके तुम नष्ट हो जाओगे। {CE 6.64.15, 16cd}
 
 ---
@@ -816,7 +816,7 @@
 
 ## P3C02S31 · INT. BHĪṢMA'S TENT — NIGHT, AFTER THE SIXTH DAY: THE HERB · ⏱ 1:10
 - **LOC:** LOC_BHISHMA_TENT (night after day six; the same lamp, the same mat)
-- **CAST:** DUR_E, BHS_N
+- **CAST:** DUR_NM, BHS_N
 - **CE:** 6.76.1–6.77.10 (wet, blood on his limbs, he asks grandfather 6.76.1–5; "king, seeing him in anger, I fainted with fear; I find no peace; by your grace I want to win the victory, and to kill the Pāṇḍavas" 6.76.6; he laughs, and knows that he is in grief 6.76.7; "in battle, for you, high-souled one, my life is not to be saved today" 6.76.11; he is glad at first, and then sinks in thought again 6.76.12–6.77.7; "but, king, what is for your good I must always say: the Pāṇḍavas with Vāsudeva to help them, equal to great Indra, cannot be beaten even by the gods; still, I shall do your word" 6.77.8–9; and he gave him a shining herb that heals wounds; and he was free of his arrow-points 6.77.10). NOT CE: any tale about the herb. Screenplay: `C38.5` “जड़ी”
 - **HOOK:** Kaanse ka katora. Tan. Phir doosri. Tan.
 - **MUSIC:** none
@@ -824,18 +824,18 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 8 | F2V | DUR_E, BHS_N | the same lamp, the same mat; this time he does not stop at the door: he comes as far as the bed; the mail is open; arrow-points still in him | (6.76.1–5) | — | the lamp |
-| 02 | 6×2 | F2V | DUR_E, BHS_N | — | (6.76.6) | L01 | — |
+| 01 | 8 | F2V | DUR_NM, BHS_N | the same lamp, the same mat; this time he does not stop at the door: he comes as far as the bed; the mail is open; arrow-points still in him | (6.76.1–5) | — | the lamp |
+| 02 | 6×2 | F2V | DUR_NM, BHS_N | — | (6.76.6) | L01 | — |
 | 03 | 4 | F2V | BHS_N | he laughs; but he is not angry | (6.76.7) | — | the laugh |
-| 04 | 5 | F2V | BHS_N, DUR_E | — | (6.76.11) | L02 | — |
-| 05 | 5 | F2V | DUR_E, BHS_N | for a moment a child's face opens; then he is lost in thought again; the old man sees it | (6.76.12–6.77.7) | — | — |
-| 06 | 8×2 | F2V | BHS_N, DUR_E | — | (6.77.8–9) | L03 | — |
-| 07 | 7 | F2V | BHS_N, DUR_E | a leaf, and on it a green, shining herb; the old man lays it on the wounds with his own hand; nobody speaks | (6.77.10) | — | cloth |
-| 08 | 6 | INS | DUR_E, BHS_N | an arrow-point comes out by itself, and falls into a bronze bowl | (6.77.10) | — | one clear note |
-| 09 | 7 | F2V | DUR_E, BHS_N | he shuts his eyes; another | (6.77.10) | — | the note, again |
+| 04 | 5 | F2V | BHS_N, DUR_NM | — | (6.76.11) | L02 | — |
+| 05 | 5 | F2V | DUR_NM, BHS_N | for a moment a child's face opens; then he is lost in thought again; the old man sees it | (6.76.12–6.77.7) | — | — |
+| 06 | 8×2 | F2V | BHS_N, DUR_NM | — | (6.77.8–9) | L03 | — |
+| 07 | 7 | F2V | BHS_N, DUR_NM | a leaf, and on it a green, shining herb; the old man lays it on the wounds with his own hand; nobody speaks | (6.77.10) | — | cloth |
+| 08 | 6 | INS | DUR_NM, BHS_N | an arrow-point comes out by itself, and falls into a bronze bowl | (6.77.10) | — | one clear note |
+| 09 | 7 | F2V | DUR_NM, BHS_N | he shuts his eyes; another | (6.77.10) | — | the note, again |
 
 **DIALOGUE**
-- L01 · DUR_E · VOX_10 · [as a child who has been beaten] राजन्, उसे क्रोध में देखकर मैं भय से मूर्छित हो गया; आज मुझे शांति नहीं मिलती। सत्य-प्रतिज्ञ, आपकी कृपा से मैं विजय पाना और पांडवों को मारना चाहता हूँ। {CE 6.76.6}
+- L01 · DUR_NM · VOX_10 · [as a child who has been beaten] राजन्, उसे क्रोध में देखकर मैं भय से मूर्छित हो गया; आज मुझे शांति नहीं मिलती। सत्य-प्रतिज्ञ, आपकी कृपा से मैं विजय पाना और पांडवों को मारना चाहता हूँ। {CE 6.76.6}
 - L02 · BHS_N · VOX_01 · [with a laugh in it; and he means it] रण में तुम्हारे लिए, महानुभाव, आज मेरा जीवन बचाने की चीज़ नहीं है। {CE 6.76.11ab}
 - L03 · BHS_N · VOX_01 · [the good news and the bad, in one breath] पर राजन्, तुम्हारे भले की बात मुझे सदा कहनी ही होगी: पांडवों को इंद्र समेत देवता भी नहीं जीत सकते; वासुदेव उनके साथी हैं। … फिर भी, राजेंद्र, मैं तुम्हारा वचन पूरा करूँगा। या मैं पांडवों को रण में जीतूँगा, या पांडव मुझे जीतेंगे। {CE 6.77.8, 9}
 
@@ -1111,7 +1111,7 @@
 
 ## P3C02S42 · EXT. KURUKṢETRA; INT. THE KING'S TENT — NIGHT, AFTER THE EIGHTH DAY: SKY ON THE GROUND · ⏱ 0:45
 - **LOC:** LOC_KURU_PLAIN (nightfall after day eight); LOC_KAURAVA_CAMP (Duryodhana's tent)
-- **CAST:** DUR_E, KRN_D, SHK_B, DUH_B, BHM_H, X_KING
+- **CAST:** DUR_NM, KRN_D, SHK_B, DUH_B, BHM_H, X_KING
 - **CE:** 6.92.14–6.93.9 (nine more brothers, bending like mango trees in flower in spring 6.92.19–32; father struck son and son father 6.92.46; the earth shone with crowns, earrings, gold-backed bows, gems, like the sky with stars 6.92.47–74; Duryodhana to Karṇa: "Droṇa, Bhīṣma, Kṛpa, Śalya and Saumadatti do not hold back the Pārthas in battle, and I do not know the reason; unhurt, they waste my strength" 6.93.4–5; "let Bhīṣma, Śaṃtanu's son, withdraw quickly from this great battle; when Gāṅgeya has withdrawn and laid his weapon down, I shall kill the Pārthas with all the Somakas, before Bhīṣma's eyes: I swear it by the truth, king" 6.93.8–9). NOT CE: nothing added beyond the [BRIDGE] and [DESIGN] notes of the screenplay. Screenplay: `C41.2` “ज़मीन पर आकाश”
 - **HOOK:** Zameen kahan khatm hui, aur taare kahan shuru hue, pata hi nahi chalta.
 - **MUSIC:** none
@@ -1122,18 +1122,18 @@
 | 01 | 5 | T2V | BHM_H, X_KING | nine more, who bend one after the other like mango trees heavy with spring | (6.92.19–32) | — | SFX_AMB_BATTLE_FAR |
 | 02 | 4 | ING | — | it is getting dark; somebody strikes somebody; nobody knows whom | (6.92.43–46) | — | a shout, cut off |
 | 03 | 5×2 | T2V | — | [DESIGN] no sound; crowns, earrings, gold-backed bows and gems on the dark ground; the camera goes along the ground and slowly rises; and nobody can say where the ground has ended and the stars have begun | (6.92.47–74) | — | crickets |
-| 04 | 6×2 | F2V | DUR_E, KRN_D, SHK_B, DUH_B | a lamp in a tent | (6.93.4–5) | L01 | — |
-| 05 | 7×2 | F2V | KRN_D, DUR_E | — | (6.93.8–9) | L02 | — |
+| 04 | 6×2 | F2V | DUR_NM, KRN_D, SHK_B, DUH_B | a lamp in a tent | (6.93.4–5) | L01 | — |
+| 05 | 7×2 | F2V | KRN_D, DUR_NM | — | (6.93.8–9) | L02 | — |
 
 **DIALOGUE**
-- L01 · DUR_E · VOX_10 · [he has a list, and a doubt] द्रोण, भीष्म, कृप, शल्य और सौमदत्ति पार्थों को युद्ध में नहीं रोकते; मैं इसका कारण नहीं जानता। … वे मारे नहीं जाते, और मेरी सेना को क्षीण करते जाते हैं। {CE 6.93.4, 5ab}
+- L01 · DUR_NM · VOX_10 · [he has a list, and a doubt] द्रोण, भीष्म, कृप, शल्य और सौमदत्ति पार्थों को युद्ध में नहीं रोकते; मैं इसका कारण नहीं जानता। … वे मारे नहीं जाते, और मेरी सेना को क्षीण करते जाते हैं। {CE 6.93.4, 5ab}
 - L02 · KRN_D · VOX_09 · [he has waited eight days to be asked] शांतनु-पुत्र भीष्म शीघ्र इस महायुद्ध से हट जाएँ। गांगेय जब युद्ध से लौट जाएँ और शस्त्र रख दें, … तब मैं सब सोमकों समेत पार्थों को मारूँगा, भीष्म के देखते-देखते। राजन्, मैं सत्य की शपथ खाता हूँ। {CE 6.93.8, 9}
 
 ---
 
 ## P3C02S43 · EXT. THE KAURAVA CAMP — NIGHT, AFTER THE EIGHTH DAY: THE GOLDEN LAMPS · ⏱ 0:30
 - **LOC:** LOC_KAURAVA_CAMP (night after day eight; hundreds of golden lamps)
-- **CAST:** DUH_B, DUR_E, X_SOLDIER_KURU, X_CITIZEN, X_SERVANT
+- **CAST:** DUH_B, DUR_N, X_SOLDIER_KURU, X_CITIZEN, X_SERVANT
 - **CE:** 6.93.17–33 (Duḥśāsana helps his brother up 6.93.18–19; crown, armlets, rings; sandal the colour of gold; dustless clothes; he shone like the clear-rayed sun 6.93.20–22; brothers, bowmen, on elephants, horses, cars 6.93.23–25; receiving the joined hands of people on every side, and hearing the sweet speech of men from many lands 6.93.26–29; golden lamps filled with scented oil round him 6.93.30–31; turbaned men with staffs gently move the people back 6.93.32; he reaches Bhīṣma's house, gets down from his horse 6.93.33). NOT CE: nothing added beyond the [BRIDGE] and [DESIGN] notes of the screenplay. Screenplay: `C41.3` “सोने के दीये”
 - **HOOK:** Log sach mein usse prem karte hain. Aur raaste ke dono or har ped sone ka hai.
 - **MUSIC:** MUS_P3C02_H: the most beautiful cue of the film, and the falsest; cut off at the flap of the tent
@@ -1141,18 +1141,18 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 5 | F2V | DUH_B, DUR_E | one brother helps the other onto a horse: a crown, armlets, golden sandal, clothes without a speck of dust | (6.93.18–22) | — | MUS_P3C02_H |
-| 02 | 5 | T2V | DUR_E, X_SOLDIER_KURU | he is like the sun in autumn; behind him brothers, bowmen, elephants | (6.93.23–25) | — | hooves at a walk |
-| 03 | 7 | T2V | DUR_E, X_SERVANT | golden lamps on every side, filled with scented oil; men in turbans part the crowd with their staffs, gently | (6.93.30–32) | — | the crowd |
-| 04 | 6 | F2V | DUR_E, X_CITIZEN | joined hands from both sides; sweet speech of many countries; he takes those hands in his as he goes; they really love him | (6.93.26–29) | — | many languages |
+| 01 | 5 | F2V | DUH_B, DUR_N | one brother helps the other onto a horse: a crown, armlets, golden sandal, clothes without a speck of dust | (6.93.18–22) | — | MUS_P3C02_H |
+| 02 | 5 | T2V | DUR_N, X_SOLDIER_KURU | he is like the sun in autumn; behind him brothers, bowmen, elephants | (6.93.23–25) | — | hooves at a walk |
+| 03 | 7 | T2V | DUR_N, X_SERVANT | golden lamps on every side, filled with scented oil; men in turbans part the crowd with their staffs, gently | (6.93.30–32) | — | the crowd |
+| 04 | 6 | F2V | DUR_N, X_CITIZEN | joined hands from both sides; sweet speech of many countries; he takes those hands in his as he goes; they really love him | (6.93.26–29) | — | many languages |
 | 05 | 4 | T2V | — | and along the road, in the light of the lamps, all the trees are of gold: trunk, branch, every single leaf | (6.93.30) | — | MUS_P3C02_H |
-| 06 | 3 | F2V | DUR_E | a white tent; one lamp; the flap falls | (6.93.33) | — | the music stays outside |
+| 06 | 3 | F2V | DUR_N | a white tent; one lamp; the flap falls | (6.93.33) | — | the music stays outside |
 
 ---
 
 ## P3C02S44 · INT. BHĪṢMA'S TENT — NIGHT, AFTER THE EIGHTH DAY: THAT IS PROOF ENOUGH · ⏱ 1:30
 - **LOC:** LOC_BHISHMA_TENT (night after day eight; the one lamp; a golden seat has been brought in)
-- **CAST:** DUR_E, BHS_N
+- **CAST:** DUR_N, BHS_N
 - **CE:** 6.93.34–6.94.20 (a golden seat, sarvatobhadra, with a precious cover 6.93.34; hands joined, throat choked, eyes full of tears 6.93.35; "if from pity, king, or from hatred of me, or by my ill luck, you guard the Pāṇḍavas, then give Karṇa leave to fight" 6.93.39–40; he fell silent 6.93.41; the old man, pierced by the darts of words, breathing like a serpent touched with a goad, thought long, his eyes as if they would burn the worlds; and then spoke kindly 6.94.1–3; "Duryodhana, why do you pierce me so with the darts of words? I strive with my strength, I do what you like, I offer up my life in battle, wishing your good" 6.94.4; Khāṇḍava 6.94.5; the Gandharvas 6.94.6–7; "that is proof enough" 6.94.6–10; Virāṭa's city, the clothes for Uttarā 6.94.8–9; the Nivātakavacas 6.94.10; "a man about to die sees all trees golden: so you, son of Gāndhārī, see things the wrong way" 6.94.12; all the Somakas and Pāñcālas, but not Śikhaṇḍin 6.94.14–15; "sleep well, son of Gāndhārī: tomorrow I shall make a great battle" 6.94.18). NOT CE: five golden arrows (popular); more proofs (*0378–*0380). Screenplay: `C41.4` “वह प्रमाण पर्याप्त है”
 - **HOOK:** Paanch baar: "वह प्रमाण पर्याप्त है।" Aur phir sone ke ped.
 - **MUSIC:** none until his last line; then MUS_P3C02_D, one low string
@@ -1160,24 +1160,24 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 3 | F2V | DUR_E, BHS_N | a golden seat, the only gold in the room; he sits on it, hands joined, eyes wet | (6.93.34–35) | — | the lamp |
-| 02 | 6×2 | F2V | DUR_E, BHS_N | — | (6.93.39–40) | L01 | — |
+| 01 | 3 | F2V | DUR_N, BHS_N | a golden seat, the only gold in the room; he sits on it, hands joined, eyes wet | (6.93.34–35) | — | the lamp |
+| 02 | 6×2 | F2V | DUR_N, BHS_N | — | (6.93.39–40) | L01 | — |
 | 03 | 4 | F2V | BHS_N | the old man breathes like a serpent that has been touched with a stick; the eyes come up, as if they would burn the worlds | (6.93.41–6.94.3) | — | his breath |
-| 04 | 6×2 | F2V | BHS_N, DUR_E | — | (6.94.4) | L02 | — |
-| 05 | 7×2 | F2V | BHS_N, DUR_E | — | (6.94.5–6) | L03 | — |
+| 04 | 6×2 | F2V | BHS_N, DUR_N | — | (6.94.4) | L02 | — |
+| 05 | 7×2 | F2V | BHS_N, DUR_N | — | (6.94.5–6) | L03 | — |
 | 06 | 1 | INS | — | RECALL `P1C06S09-04` (the finished shot): a forest on fire | (bridge) | — | no sound |
 | 07 | 1 | INS | — | RECALL `P2C04S34-02` (the finished shot): a bent head | (bridge) | — | no sound |
-| 08 | 6×2 | F2V | BHS_N, DUR_E | — | (6.94.7–8) | L04 | — |
-| 09 | 7×2 | F2V | BHS_N, DUR_E | — | (6.94.9–10) | L05 | — |
+| 08 | 6×2 | F2V | BHS_N, DUR_N | — | (6.94.7–8) | L04 | — |
+| 09 | 7×2 | F2V | BHS_N, DUR_N | — | (6.94.9–10) | L05 | — |
 | 10 | 1 | INS | — | RECALL `P2C06S55-01` (the finished shot): an ape over a shoulder | (bridge) | — | no sound |
 | 11 | 1 | INS | — | RECALL `P2C06S76-08` (the finished shot): a boy, a blue cloth, no breath | (bridge) | — | no sound |
 | 12 | 1 | INS | — | RECALL `P2C04S06-04` (the finished shot): under the sea, the same face a thousand times | (bridge) | — | no sound |
-| 13 | 8 | F2V | BHS_N, DUR_E | he looks at the door: outside, golden trees | (6.94.12–13) | L06 | — |
-| 14 | 4 | F2V | BHS_N, DUR_E | — | (6.94.18) | L07 | MUS_P3C02_D |
+| 13 | 8 | F2V | BHS_N, DUR_N | he looks at the door: outside, golden trees | (6.94.12–13) | L06 | — |
+| 14 | 4 | F2V | BHS_N, DUR_N | — | (6.94.18) | L07 | MUS_P3C02_D |
 | 15 | 2 | T2V | — | outside, lamps are put out; tree after tree turns black | (6.94.19–20) | — | MUS_P3C02_D |
 
 **DIALOGUE**
-- L01 · DUR_E · VOX_10 · [he has brought it like a present, with tears] राजन्, यदि दया से, या मुझसे द्वेष के कारण, या मेरे दुर्भाग्य से आप पांडवों की रक्षा करते हैं, प्रभो, … तो युद्ध में शोभा पाने वाले कर्ण को आज्ञा दीजिए। {CE 6.93.39, 40ab}
+- L01 · DUR_N · VOX_10 · [he has brought it like a present, with tears] राजन्, यदि दया से, या मुझसे द्वेष के कारण, या मेरे दुर्भाग्य से आप पांडवों की रक्षा करते हैं, प्रभो, … तो युद्ध में शोभा पाने वाले कर्ण को आज्ञा दीजिए। {CE 6.93.39, 40ab}
 - L02 · BHS_N · VOX_01 · [when the voice comes, it is soft] दुर्योधन, तुम मुझे शब्दों के बाणों से इस तरह क्यों बींधते हो? मैं शक्ति भर लड़ता हूँ, तुम्हारा प्रिय करता हूँ, तुम्हारे ही भले के लिए युद्ध में प्राण होम रहा हूँ। {CE 6.94.4}
 - L03 · BHS_N · VOX_01 · [he starts to count, on one hand] जब शूर पांडव ने इंद्र को रण में हराकर खांडव में अग्नि को तृप्त किया: वह प्रमाण पर्याप्त है। … जब गंधर्व तुम्हें बल से हर ले गए, और पांडु-पुत्र ने तुम्हें छुड़ाया: वह प्रमाण पर्याप्त है। {CE 6.94.5, 6}
 - L04 · BHS_N · VOX_01 · [the second: and he looks at him] जब तुम्हारे शूर भाई भाग रहे थे, और सूतपुत्र राधेय भी: वह प्रमाण पर्याप्त है। … विराट-नगर में हम सब साथ थे, और वह अकेला चढ़ आया: वह प्रमाण पर्याप्त है। {CE 6.94.7, 8}

@@ -283,15 +283,10 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P3C02_G | I am your son | FLOW | four clear notes and an answer; the second time no answer; the third time they break off in the middle | 1:30 |
 | MUS_P3C02_H | The golden lamps | FLOW | slow drums, conches far away, a humming crowd: the most beautiful cue of the film and the falsest; cut off at the flap of the tent | 1:10 |
 | MUS_P3C02_I | Dust | FLOW | five notes that a child could play, on one string; heard only in the memory | 0:40 |
-| MUS_P3C03_A | Day 10 — Śikhaṇḍin in front | FLOW | THM_WAR slowing into THM_BHISHMA | 3:00 |
-| MUS_P3C03_B | "Ye Śikhaṇḍī ke bāṇ nahīṁ" | FLOW | refrain-like build under the three lines | 1:30 |
-| MUS_P3C03_C | The fall | FLOW | silence, one conch, then THM_GANGA under the wind | 1:30 |
-| MUS_P3C03_D | Pillow and water | FLOW | THM_BHISHMA tender | 2:00 |
-| MUS_P3C03_E | Karṇa at the arrow-bed | FLOW | THM_KARNA with THM_BHISHMA | 2:30 |
-| MUS_P3C03_F | Droṇa's vow | FLOW | martial cue | 1:00 |
-| MUS_P3C03_G | Saṁśaptaka death-oath | FLOW | ritual fire drums | 1:00 |
-| MUS_P3C03_H | Bhagadatta and Supratīka | FLOW | colossal elephant action | 2:30 |
-| MUS_P3C03_I | Vaijayantī | FLOW | THM_KRISHNA sudden softness | 0:40 |
+| MUS_P3C03_A | The tenth day | FLOW | one held low note on bowed gut under everything, that no scene resolves; it stops for the two men who talk between the cars (C44.4) and comes back; gives way to THM_GANGA, very far, when the Vasus stand in the sky (C45.4); ends with the empty car | 6:00 |
+| MUS_P3C03_B | Three arrows | FLOW | three low notes on one string, one for each arrow of the pillow; the shortest cue of the film; silence before and after | 0:12 |
+| MUS_P3C03_C | As before, by age | FLOW | one plucked string, a far echo of MUS_P1C03_D (Droṇa's school); stops when he asks for water | 0:50 |
+| MUS_P3C03_D | The road between two camps | FLOW | comes in with the turning wheel: four notes, unfinished; they are the first four notes of Film 2B | 0:20 |
 | MUS_P3C04_A | The cakravyūha forms | FLOW | THM_ABHIMANYU with turning-wheel percussion | 1:30 |
 | MUS_P3C04_B | The breach | FLOW | THM_ABHIMANYU full | 2:00 |
 | MUS_P3C04_C | Inside the wheel | FLOW | THM_WAR with THM_ABHIMANYU fighting through it | 3:00 |

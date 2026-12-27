@@ -42,7 +42,7 @@
 | Bhīṣma | look BHS_E | 6.114.93–100; 6.115 |
 | The swans (seers) | X_RISHI (voices) | 6.114.90–96 |
 | Bhīma; Arjuna | looks BHM_H; ARJ_H; then ARJ_NM | 6.114.108; 6.115.18, 37–47 |
-| Duryodhana; Karṇa; Duḥśāsana | looks DUR_E; KRN_D; DUH_C, DUH_B | 6.114.103; 6.115.20–24, 55 |
+| Duryodhana; Karṇa; Duḥśāsana | looks DUR_E, DUR_NM (no mail, from 6.115.27); KRN_D; DUH_C, DUH_B | 6.114.103; 6.115.20–24, 55 |
 | Droṇa; Aśvatthāman | looks DRO_D; ASW_B | 6.115.24–25 |
 | Dhṛtarāṣṭra; Sañjaya | looks DHR_C; SNJ_B | 6.115.1–8 |
 | Yudhiṣṭhira; Kṛṣṇa | looks YUD_NM; KRS_C, KRS_B | 6.115.27–31, 60–65 |
