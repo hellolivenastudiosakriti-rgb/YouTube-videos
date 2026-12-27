@@ -324,6 +324,12 @@ One event, two tellings. **The first telling we film is the master.** The second
 | The red thread | series S42.6, S42.28, S42.33, S42.46, S42.88, S42.96 [DESIGN] | films 2B and 3A: two hands in the grass, once, if wanted | two friends, one in each army; no names; both hide it when the drum falls |
 | The king's fist | 6.24.9 closed, 6.40.73 open (series S42.10, S42.95) [DESIGN] | the fistful of earth (series S41); film 3B, 11.2 | hope, held through seven hundred verses, and let go |
 | A leaf, a flower, a fruit, water | 6.31.26 (series S42.51) [DESIGN] | nowhere again | the yellow flower wilts in the horse's mane by late morning |
+| Her words in his mouth | 3.13.43–49 (film B05, `P2C01S20-01`) | 6.64.2–9 (series S43.38, S43.39) | Bhīṣma tells Duryodhana the praise that Draupadī gave Kṛṣṇa in the forest; one sentence in two voices |
+| Someone else behind the eyes | 3.240.11, 34 (film B19, `P2C04S38-06`) | 6.62.9–10, 31 (series S43.23, S43.28); film 2B, if wanted | he looks for an asura in Bhīṣma's eyes; Bhīṣma sees a rākṣasa in his. He never tells anyone |
+| The palm of the sleeper | 5.7.5 (`P2C07S11-02`) | 6.63.4 (series S43.32); 12.200.9–10 (series 3B) | the same open hand, on the sheet and on the water |
+| "He thought highly of them" | 6.61.19 "they do not think highly" (film C37; series S43.40) | 6.64.11; 8.3.9 the father (film 3A) | *bahu man-*: the son for one night, the father too late |
+| The needle's point | 5.125.26 (`P2C07S68-07`, `-09`) | 6.64.18 (series S43.5, S43.44) [DESIGN] | nothing between two fingers; then one grain of earth on a white bed |
+| The bed on the waters | 6.63.4 (series S43.32) | 12.200.8–10 (film 3B; series 3B) | the same question to the same grandfather, by the other king |
 | Duryodhana in Rasātala | 3.239.25–3.240.28 (film B19, `P2C04S38`) | 5.103.38 (film C15, `P2C07S65-05`; series S35.15, S35.36) | "as the Lord made me", the hand on the thigh; he told nobody (3.240.34) |
 | The reed in a boy's hand | 1.57.78; 1.101.24 (film A06, `P1C02S26-01`) | 5.44.4 (series S34.23) | a child's fingers and one thin bright reed; Vidura's palm closes and he does not know why |
 | The person the size of a thumb | 3.281.16 (film B21, `P2C05S09-06`; series S31.37) | 5.45.24 (series S34.36) | the same height, two arms, two legs; there a small flame, here a man of reed |

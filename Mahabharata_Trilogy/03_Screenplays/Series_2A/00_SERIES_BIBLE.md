@@ -70,6 +70,7 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | SKH_C | CH_SHIKHANDI | Śikhaṇḍinī as a child in a boy's clothes (5.190.1) | ~7 | SKH_A's eyes; a boy's tunic, hair tied up tight, a small bow, chalk on the fingers [DESIGN] | S40 |
 | HVN_A | CH_HIRANYAVARMAN | Hiraṇyavarman, king of Daśārṇa, "golden mail" (5.190.10–193.28) | ~50 | broad, loud and warm-hearted; mail of gold; eyes that fill before he shouts [DESIGN] | S40 |
 | HVD_A | CH_DASHARNA_KANYA | His daughter, Śikhaṇḍin's bride (5.190.8–14; 193.28); the CE gives no name | ~17 | wedding yellow, later plain cotton; a bowl of milk in her hands [DESIGN] | S40 |
+| DVL_A | CH_ASITA_DEVALA | Asita Devala, a witness in Bhīṣma's lamp (6.64.6; so also 3.13.43) | ageless, ~70 | dark, thin, black matted locks with one white strand, lowered eyes that look at the ground in front of him; bark cloth; hands folded over a plain staff [DESIGN] | S43 |
 
 ## 3. New places
 
@@ -196,5 +197,6 @@ Built from `src/` by `tools/build_series.py --series 2A`. The verse range is eve
 | S40 | आधी नदी | 5.170–193 | 181:30 |
 | S41 | मुट्ठी भर धरती | 6.5–13 | 124:30 |
 | S42 | चार बार 'उठो' | 6.23–40 | 227:40 |
+| S43 | केवल एक मनुष्य | 6.61.24–6.64.18 | 74:25 |
 
-Still to write: S43. The card ranges are in `06_Story_Design_P05-18/STORY_DESIGN_2A_Udyoga_Bhishma.md`, "Series table".
+The series is complete (S32–S43). The card ranges are in `06_Story_Design_P05-18/STORY_DESIGN_2A_Udyoga_Bhishma.md`, "Series table".
