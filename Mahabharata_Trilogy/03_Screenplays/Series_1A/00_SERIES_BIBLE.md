@@ -111,10 +111,10 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | TRV_A | CH_TURVASU | Turvasu, Devayānī's second son (1.79.8) | ~26 | red and black, rings, scented | S09 |
 | DRY_A | CH_DRUHYU | Druhyu, Śarmiṣṭhā's eldest (1.79.15) | ~23 | green, a rider's belt | S09 |
 | ANU_A | CH_ANU | Anu, Śarmiṣṭhā's second (1.79.20) | ~21 | green and white, careful hands | S09 |
-| ASK_A | CH_ASHTAKA | King Aṣṭaka (1.83.6) | ~40 | royal ṛṣi, white and blue, the one who asks | S09 |
-| PRD_A | CH_PRATARDANA | King Pratardana (1.87.13) | ~38 | white and red, a warrior's arms | S09 |
-| VSN_A | CH_VASUMANAS | King Vasumanas, son of Ruśadaśva (1.88.1) | ~36 | white and yellow, a ready smile | S09 |
-| SIB_A | CH_SHIBI | King Śibi, son of Uśīnara (1.88.6) | ~34 | the plainest of the four, white cotton, no jewel left on him (1.88.18) | S09 |
+| ASK_A | CH_ASHTAKA | King Aṣṭaka (1.83.6) | ~36 | royal ṛṣi, white and blue, the one who asks | S09 |
+| PRD_A | CH_PRATARDANA | King Pratardana (1.87.13) | ~39 | white and red, a warrior's arms | S09 |
+| VSN_A | CH_VASUMANAS | King Vasumanas, son of Ruśadaśva (1.88.1); the eldest of Mādhavī's four (5.114.17) | ~40 | white and yellow, a ready smile | S09 |
+| SIB_A | CH_SHIBI | King Śibi, son of Uśīnara (1.88.6) | ~37 | the plainest of the four, white cotton, no jewel left on him (1.88.18) | S09 |
 | SMV_A | CH_SAMVARANA | King Saṃvaraṇa, son of Ṛkṣa (1.89.30) | ~35 | travel-worn blue and gold; a king who has lost a kingdom once | S09, S12 |
 | VSH_A | CH_VASISHTHA | The ṛṣi Vasiṣṭha (1.89.36) | ~60 | white hair, white bark, a stillness that calms animals; no weapon ever | S09, S12 |
 | KRU_A | CH_KURU | Kuru, son of Saṃvaraṇa and Tapatī (1.89.42) | ~30 | sun-browned, plain ascetic cloth, his mother's light in his skin [DESIGN] | S09 |

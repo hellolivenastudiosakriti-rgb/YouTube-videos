@@ -39,6 +39,18 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | PKR_A | CH_PUSHKARA_VARUNA | Puṣkara, Varuṇa's son (5.96.11–12). Not Nala's brother | ~25 | large lotus eyes, sea-green cloth, courteous, and already chosen | S35 |
 | SUM_A | CH_SUMUKHA | Sumukha of Airāvata's house (5.101.19–5.102.28) | ~22 | a nāga in a man's form with a faint sheen of scales at the temples, pearl at the ear, pale grey silk; very still; holds his grandfather's stick; charcoal on one finger. He does not smile until 5.102.28 [DESIGN] | S35 |
 | ARK_A | CH_ARYAKA | Āryaka, his grandfather (5.101.19–5.102.29) | ~75 | white-haired nāga, stooped, shell ornaments worn thin; a face that can be glad and wretched at once (5.102.12) | S35 |
+| GLV_A | CH_GALAVA | Gālava, Viśvāmitra's pupil (5.104.14–5.119.28) | a boy, ~20, and at the end old | big eyes, big ears, always a little out of breath; bark cloth, a pupil's staff; skin and bone from 5.105.2; white-haired at 5.119.28, the same ears [DESIGN] | S36 |
+| VSM_D | CH_VISHVAMITRA | Viśvāmitra in his hermitage (5.104.8–5.117.19) | ~55, then ageless | VSM_B's man some years on: a king's shoulders trying to be a seer's; ash, matted hair; a short temper kept in with care | S36 |
+| DRV_A | CH_DHARMA | Dharma in Vasiṣṭha's shape (5.104.8–17) | looks ~60 | VSH_A to the last hair; only the shadow on the ground is somebody else's [DESIGN] | S36 |
+| SDL_A | CH_SHANDILI | Śāṇḍilī on mount Ṛṣabha (5.111.1–17) | neither old nor young | a face of stone and sun, faded red bark cloth, hair in one plait; unhurried; laughs with the eyes [DESIGN] | S36 |
+| YAY_D | CH_YAYATI | Yayāti at Pratiṣṭhāna, the king who has given everything (5.112.9–5.118.4) | ~55 | YAY_A's high forehead, silver at the temples, one plain white cloth with a gold border worn thin; proud of what is not on his walls [DESIGN] | S36 |
+| YMD_A | CH_MADHAVI | Mādhavī, Yayāti's daughter (5.113.11–5.117.23) | ~22 to ~26 | her father's forehead, steady eyes that look at things until they are finished; plain undyed cloth, bare feet with earth on them; a queen's silk in each house, always left behind. Always clothed, never an exhibit | S36 |
+| YMD_B | CH_MADHAVI | Mādhavī at her svayaṃvara (5.118.2–6) | ~27 | red and gold, flowers in the hair, a garland in both hands; barefoot again when she gets down | S36 |
+| YMD_C | CH_MADHAVI | Mādhavī who lives as the deer do (5.118.7–11; 5.119.20–25) | ~60 | bark, loose grey hair, feet that make no sound; light; the same steady eyes | S36 |
+| HRY_A | CH_HARYASHVA | Haryaśva of Ayodhyā (5.113.18–5.114.22) | ~45 | a good, anxious king, white and saffron; a man who listens for a child in every room | S36 |
+| KDV_A | CH_DIVODASA_KASHI | Divodāsa of the Kāśis (5.115). Not a king of the Pāñcālas | ~40 | river-blue cotton, short beard, quick to see and quick to say | S36 |
+| PUU_B | CH_PURU | Pūru, grown (5.118.2) | ~26 | PUU_A's open face, a king's white; one hand on the chariot rail | S36 |
+| YDU_B | CH_YADU | Yadu, grown (5.118.2) | ~35 | YDU_A with a fuller beard, dark red | S36 |
 
 ## 3. New places
 
@@ -63,6 +75,17 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | LOC_SUPARNA_LOKA | The world of Garuḍa's people (5.99) | a sky inside the earth; cliffs with nests as big as villages; a wind that never stops because it comes from wings [DESIGN] | S35 |
 | LOC_RASATALA | Rasātala, the seventh floor (5.100) | knee-high grass, a light without a sun, no wind; a lake of milk ringed with foam like flowers; four hills that are cows | S35 |
 | LOC_BHOGAVATI | Bhogavatī, Vāsuki's city (5.101–5.102) | a city as fine as Amarāvatī, lit by jewels on heads; broad streets; above it Śeṣa and the underside of the earth; Āryaka's old plain house of shell | S35 |
+| LOC_VISHVAMITRA_ASHRAMA | Viśvāmitra's hermitage (5.104.8–26; 5.117.10–19) | a clearing by a river: a hearth, two trees that grow up and grow old in one shot, a mat; at the end six hundred white horses everywhere | S36 |
+| LOC_DIK_PURVA | The eastern quarter (5.106) | a door of light standing on the sea; first things: the first rite, the first children, the first Veda | S36 |
+| LOC_DIK_DAKSHINA | The southern quarter (5.107) | colour drained out; a long dim hall where the Fathers eat steam; a river; at the end full black | S36 |
+| LOC_DIK_PASHCHIMA | The western quarter (5.108) | a mountain that takes the sun on its lap; Night and Sleep, two sisters, walking on the water; a girl who was told to stay in the sky | S36 |
+| LOC_DIK_UTTARA | The northern quarter (5.109) | snow light; the whole sky a wheel and its nail here; footprints that grow fainter; four guardians calling | S36 |
+| LOC_RISHABHA_GIRI | Mount Ṛṣabha in the sea (5.110.22–5.111.17) | one peak, one hut that leans on the wind, one lamp | S36 |
+| LOC_PRATISHTHANA | Pratiṣṭhāna, Yayāti's city (5.112.9–5.113.15; 5.117.23) | a great house with nothing left in it: pale squares on the walls, earthen plates; an inner yard with grass and a fawn [DESIGN] | S36 |
+| LOC_KASHI_DIVODASA | Divodāsa's house in Kāśī (5.115) | a plain hall on the river; a long gallery painted with couples; one empty frame at its end [DESIGN] | S36 |
+| LOC_BHOJA_NAGARA | Bhoja's city, Uśīnara's (5.116) | caves, falls, gardens, towers, windows like flying cars (5.116.18–19), and from every one of them the forest [DESIGN] | S36 |
+| LOC_SANGAMA_ASHRAMA | The hermitage where Gaṅgā and Yamunā meet (5.118.1–6) | two colours of water with a thin line between; a forest full of kings, seers, nāgas, birds and beasts; one very old tree | S36 |
+| LOC_MADHAVI_VANA | The forest she chose (5.118.6–11) | no lions, no fire, nobody; new grass like beryl shoots, cold clear water, fog at dawn | S36 |
 
 ## 4. New extras and creatures
 
@@ -79,6 +102,10 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | CR_ANDA | The egg on the water, whose father and mother nobody knows (5.97.17–19): as large as a house, burning like gold, one slow beat inside | S35 |
 | CR_SURABHI | Surabhi, mother of cows (5.100.1–13), with her four daughters who hold up the quarters: white, lying down, as large as a snow hill, breathing | S35 |
 | X_PHENAPA | The foam-drinkers (5.100.5–6): very light, very cheerful old munis, knee-deep in milk | S35 |
+| CR_SHYAMAKARNA | The horses white as the moon with the ear on one side black (5.104.26; 3.115.12). There were a thousand, and then six hundred (5.117.5–8) | S36 |
+| CR_HARINA | The deer of Mādhavī's forest (5.118.7–11), and the fawn of her father's yard [DESIGN] | S36 |
+| X_VIMANAPALA | Heaven's keepers of the flying cars, doors and seats (5.118.21): polite, exact, blank | S36 |
+| X_KSHINAPUNYA | The man whose work it is to throw down those whose merit is spent (5.119.6–7): plain clothes, plain face | S36 |
 
 ## 5. The episodes
 
@@ -90,5 +117,6 @@ Built from `src/` by `tools/build_series.py --series 2A`. The verse range is eve
 | S33 | सुख से कौन सोता है | 5.33–5.40 | 152:35 |
 | S34 | घास का बाघ | 5.41–5.45 | 71:35 |
 | S35 | एक भुजा का भार | 5.94–5.103 | 72:45 |
+| S36 | वर की जगह वन | 5.104–5.121 | 96:15 |
 
-Still to write: S36 to S43. The card ranges are in `06_Story_Design_P05-18/STORY_DESIGN_2A_Udyoga_Bhishma.md`, "Series table".
+Still to write: S37 to S43. The card ranges are in `06_Story_Design_P05-18/STORY_DESIGN_2A_Udyoga_Bhishma.md`, "Series table".
