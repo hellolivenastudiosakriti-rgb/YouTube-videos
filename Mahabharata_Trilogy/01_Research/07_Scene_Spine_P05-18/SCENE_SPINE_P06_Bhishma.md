@@ -121,12 +121,15 @@ BH-07-08 · Title · TAG · CE ref
 - Narration (CE), exact: Janamejaya: 6.1.1. Vaiśaṃpāyana: 6.1.2; 6.1.7.
 - ⚠ *Tapaḥkṣetre* (6.1.2): "on the field of tapas"; the same plain is *dharmakṣetre* in 6.23.1.
 - Film: C01.1 (excerpt); the whole card is C26.
+- Film: the rest of the card opens C26.1.
 
 **BH-01-02 · The covenant** · `MAIN` · CE 6.1.26–34
 - Kurus, Pāṇḍavas and Somakas make an agreement and set the laws of the fight (1.26).
 - The words of the agreement (1.27–32; the CE gives them as reported terms, no speaker is named): when the day's fight is over there shall be love between us, as before, and no trick again; words against words; one who has left the line is not to be killed; car against car, elephant against elephant, horse against horse, foot against foot; by fitness, strength, will and age; call out before you strike; not one who trusts, not one who is shaken; not one busy with another, not one who looks away, not one whose weapon is spent or whose mail is gone; not drivers, not yoke-beasts, not those who bring weapons, not the players of drum and conch.
 - "Having made this agreement they looked at each other in the highest wonder" (1.33). They go to rest, glad (1.34).
 - Film: the measuring stick of 2A, 2B and 3A. Every later wrong is a breach of one of these lines. No speaker is named: give it to both sides together, one line each.
+- Lines (CE), added for C26 (no speaker is named in the CE; four unnamed voices, two from each side [DESIGN]): "When the fight has stopped, let there be love between us, as before, as is fitting; and no trick again" (1.27). "Car-fighter shall fight car-fighter, elephant-rider elephant-rider, horseman horseman, foot foot" (1.29). "Let a man strike only after he has called out; not one who trusts, not one who is shaken" (1.30). "One who is busy with another, one off his guard, one who has turned his face away, one whose weapon is spent, one whose mail is gone: he shall never be killed" (1.31). "Not on drivers, not on yoke-beasts, not on those who bring weapons, not on the players of drum and conch: no blow shall ever fall" (1.32).
+- Film: C26.1.
 
 **BH-01-03 · "I do not like to see the killing of kin"** · `MAIN` · CE 6.2.1–15
 - Vyāsa comes to Dhṛtarāṣṭra in private; the king is grieving over the bad ways of his sons (2.1–3).
@@ -138,11 +141,13 @@ BH-07-08 · Title · TAG · CE ref
 - ⚠ *Pūrvāpare saṃdhye samīkṣya* (6.2.1): he has "looked at both twilights", morning and evening; the CE gives no hour for the visit. The night is [DESIGN].
 - ⚠ Dhṛtarāṣṭra is blind because Ambikā shut her eyes when she saw this same Vyāsa (1.100.5–6, 10; A06). He now offers her son eyes.
 - Film: C01.2 (excerpt, up to 6.2.7); C26 from 6.2.8.
+- Film: C26.2 (2.8–12).
 
 **BH-01-04 · The signs (I)** · `MAIN` (three images) · CE 6.2.16–33
 - Hawks, vultures, crows, herons gather at the edge of the woods (2.17). Herons cry and fly through the middle to the south (2.19). Morning and evening the sun is ringed by headless trunks; three-coloured bars with lightning shut it in (2.20–21). The moon on the full night of Kārttika is lightless, the colour of fire, in a sky of one colour (2.23). A boar and a cat fight in the air at night (2.25).
 - Images of gods shake, laugh, vomit blood, sweat, fall (2.26). Drums sound unstruck; chariots move unyoked (2.27). At first light locusts swarm (2.29). Arundhatī has put Vasiṣṭha behind her (2.31). Saturn presses Rohiṇī; the mark of the moon is turned round (2.32). Thunder in a clear sky; the beasts weep (2.33).
 - Film: choose three that can be shown without words: the unstruck drum, the car that rolls unyoked, the statue that sweats.
+- Film: C26.2: the unstruck drum, the car without horses.
 
 **BH-01-05 · The signs (II): the night with no moon on the thirteenth** · `MAIN` (one line) · CE 6.3.1–43
 - Vyāsa goes on: trees flower out of season, women bear monsters, girls dance, sing and laugh as soon as they are born (3.7); children draw armed pictures, run at each other with sticks, build toy towns and besiege them (3.9); lotuses on trees; Rāhu takes the sun; a comet; Mars and Jupiter turned back (3.10–17); cows give blood (3.19); swords flame (3.20).
@@ -150,18 +155,22 @@ BH-07-08 · Title · TAG · CE ref
 - Rivers run backward with blood; wells foam and bellow like bulls (3.32). Four great meteors stand round the rising sun; seers say the earth will drink the blood of thousands of kings (3.33–34). Vultures on the palace roofs cry "cooked, cooked!" (3.40–41). Horses weep (3.42).
 - Lines (CE): Vyāsa: "Hearing this, do what the hour asks, so that this world does not go to its end, bhārata" (3.43).
 - Film: the children besieging a toy town in the dust of the palace yard is the best image of the whole list. One shot.
+- Film: C26.2: the children and the toy town; the moonless thirteenth.
 
 **BH-01-06 · "This is Time, born to you as a son"** · `MAIN` · CE 6.3.44–46, 6.4.1–13
 - Dhṛtarāṣṭra thinks it was fixed long ago; if the kṣatriyas die by their law they will win the heroes' world (3.44–46). Vyāsa sinks in deep thought (4.1) and speaks again: Time gathers up the world and makes it again; nothing here is for ever (4.2–3).
 - Lines (CE): Vyāsa: "Show them the road of dharma: you are able to stop them. They call the killing of kin low: do not do what I hate" (4.4). "This is Time, born to you in the shape of a son" (4.5). "What is the kingdom to you, by which you have come to sin?" (4.8). "Let the Pāṇḍavas have the kingdom, let the Kauravas have peace" (4.9).
 - Lines (CE): Dhṛtarāṣṭra: "As you know, so I know; being and not-being are known to me as they are. In his own interest, father, the world loses its wits: know that I too am the world" (4.11). "They are not under my rule, great seer; please do not let me fall into sin here" (4.12, sense).
 - Film: father and son. The one man who could still stop it says "I too am the world". Mirror of UD-05-03 and the rest of Vidura's night.
+- Film: C26.3. *Kālo ’yam* (4.5) and *kālo ’smi* (33.32): one Hindi word, काल.
 
 **BH-01-07 · He asks how one wins** · `MAIN` (short) · CE 6.4.14–35
 - Vyāsa offers to cut his doubt (4.14). The king does not ask how to stop it. He asks for the signs of those who will win (4.15).
 - Signs of victory: a clear fire turning right without smoke, a deep good voice of conch and drum, crows behind and not in front, bright faces, garlands that do not wither, wind from behind (4.16–25). The gladness of the fighters is the one sign of victory (4.26). One man who breaks breaks a very great army (4.27–28).
 - Lines (CE): Vyāsa: "Victory by means they call the best, by division the middling; the worst is the victory by battle" (4.32). "Fifty heroes who know each other, glad and firm, crush even a great army; or five, six, seven who do not turn back" (4.33, sense). "Victory is not sure; fate is the last word in it; and even those who win a battle have their losses" (4.35, sense).
 - Film: "even those who win have their losses" could be the motto of all six films, said before the first arrow.
+- Lines (CE), added for C26: Dhṛtarāṣṭra: "The signs that there are, lord, in battle, of those who will win: all of them I want to hear, as they are" (4.15).
+- Film: C26.3.
 
 ## Act 2 · The earth described: Jambūkhaṇḍa and Bhūmi (CE 6.5–6.13)
 
@@ -170,11 +179,13 @@ BH-07-08 · Title · TAG · CE ref
 - Sañjaya: beings that move and do not move; seven animals of the wood and seven of the village (5.12–14); of the village the first is man, of the wood the lion (5.16).
 - Lines (CE): Sañjaya: "Everything is born on the earth, everything perishes in the earth" (5.20, sense). "Whose the earth is, his is the whole world, moving and unmoving. Greedy for it, kings strike each other down" (5.21).
 - Film: this one verse is the reason of the war. It can stand under a high shot of the empty plain.
+- Film: C26.4.
 
 **BH-02-02 · The hare in the moon** · `EXT` with a `MAIN` image · CE 6.6
 - The five elements and what each carries (6.3–8). What is beyond thought should not be tested by reasoning (6.11). The island Sudarśana, round like a wheel (6.12).
 - Lines (CE): Sañjaya: "As a man sees his own face in a mirror, so the island Sudarśana is seen in the disc of the moon" (6.15): two parts a pippala tree, two parts a great hare (6.16).
 - Film: one breath: the moon, and in it the hare: the earth looking at its own face.
+- Film: C26.4, one image.
 
 **BH-02-03 · Meru, the falling Gaṅgā, the birds of one colour** · `EXT` · CE 6.7
 - Six mountain chains; Meru of gold (7.2–10); the four lands round it (7.11). The bird Sumukha leaves Meru because there, all being gold, one cannot tell good, middling and bad birds apart (7.12–13).
@@ -188,6 +199,7 @@ BH-07-08 · Title · TAG · CE ref
 - The lands and their happy people (9.1–14). Hari north of the milk ocean, on a golden car with eight wheels (9.15–18).
 - Hearing this Dhṛtarāṣṭra thinks of his sons (9.18, end) and says Vyāsa's words back: "No doubt Time gathers up the world, and lets it go again; nothing here is for ever" (9.19–20 = 4.2–3). He names Nara and Nārāyaṇa (9.21).
 - Film: same Hindi as 4.2–3.
+- Film: not spoken; 9.20 = 4.2–3.
 
 **BH-02-06 · "The Pāṇḍavas are not greedy for it": the song of the land** · `MAIN` · CE 6.10
 - Lines (CE): Dhṛtarāṣṭra: "This land of Bhārata, where this army has lost its senses, for which this son of mine, Duryodhana, is greedy beyond measure" (10.1) "for which the sons of Pāṇḍu are greedy, to which my own mind clings: tell me the truth of it" (10.2).
@@ -195,6 +207,7 @@ BH-07-08 · Title · TAG · CE ref
 - Seven mountain chains (10.10); the rivers by name, more than a hundred (10.13–35), "all mothers of the world" (10.35); the peoples (10.37–68).
 - Lines (CE): Sañjaya: "The earth, tended by her virtues and strength, is a cow who gives every wish" (10.69, sense). "Kings want to tear at each other for her, as dogs for meat, and to this day no one has ever had enough" (10.71–72, sense). "Father, mother, son, sky and heaven is the earth to beings, if she is rightly looked at" (10.74, sense).
 - Film: half a minute over the rivers and mountains of the CE's own list while a blind man listens. The names chosen must be in 10.10–35.
+- Film: C26.4.
 
 **BH-02-07 · The four ages** · `EXT` · CE 6.11
 - Kṛta, Tretā, Dvāpara, Tiṣya: how long men live and how they are (11.3–14).
@@ -234,12 +247,14 @@ BH-07-08 · Title · TAG · CE ref
 - The arrays stand. Duryodhana to Duḥśāsana: quickly yoke the cars that guard Bhīṣma; hurry all the divisions (16.11–12).
 - Lines (CE): Duryodhana: "What I have thought of through heaps of years has come to me: the meeting of the Pāṇḍavas and the Kurus with their armies" (16.13). "I think no work in battle is greater than guarding Bhīṣma; guarded, he will kill the Pārthas with the Somakas and Sṛñjayas" (16.14). "And he of the clean soul said: 'I will not kill Śikhaṇḍin; one hears he was a woman before; so in battle I must avoid him'" (16.15). "So Bhīṣma must be guarded above all: that is my mind. And let all my men stand ready for the killing of Śikhaṇḍin" (16.16, sense). "A wolf may kill even a strong lion, if he is not guarded. Let us not have the lion killed by a jackal, by Śikhaṇḍin" (16.18). "Yudhāmanyu guards Arjuna's left wheel, Uttamaujas the right; and Arjuna guards Śikhaṇḍin" (16.19, sense).
 - Film: he sees the whole plan of the tenth day on the first morning. ⚠ Same words again on day nine (95.5–15).
+- Film: C27.1.
 
 **BH-03-06 · Dawn; ten armies in deerskin; Bhīṣma like the moon** · `MAIN` · CE 6.16.21–46
 - Night turns to dawn; the great noise "Yoke! Yoke!" (16.21–22). Elephants like clouds with lightning, banners like fire (16.25–31).
 - Ten leaders of ten armies (16.33–35), **all in black antelope skins with girdles of muñja grass, consecrated for the world of Brahmā** (16.37–38). The eleventh, Dhṛtarāṣṭra's own, in front, Bhīṣma at its head (16.39).
 - Bhīṣma: white turban, white horses, white mail, like the risen moon (16.40); a golden palm on his banner, on a silver car, like the sun in a white cloud (16.41). The Pāṇḍava side trembles like small deer before a yawning lion (16.42–43).
 - ⚠ CE knot: his palm is golden here, silver in 44.48, silver decked with gold in 45.25.
+- Film: C27.1.
 
 **BH-03-07 · Every morning: "Victory to the sons of Pāṇḍu"** · `MAIN` · CE 6.17.1–14
 - The kings come together as Vyāsa had said (17.1). The moon stands in Maghā; seven planets burn in the sky; the sun seems cut in two at its rising (17.2–3). Jackals and crows cry (17.4).
@@ -247,37 +262,45 @@ BH-07-08 · Title · TAG · CE ref
 - Lines (CE): Bhīṣma: "This, kṣatriyas, is the great open door to heaven. Go by it to the world of Śakra and of Brahmā" (17.8). "This is your everlasting road, gone by those before you and those before them. Honour yourselves in the battle, with minds not distracted" (17.9, sense). "It is adharma for a kṣatriya, a death by sickness in the house. To go to his end in battle, that is his everlasting dharma" (17.11, sense).
 - Only Karṇa, with his counsellors and kin, has been made to lay down his weapon in the war because of Bhīṣma (17.13); they go out without him (17.14).
 - Film: 17.5–6 can be shown each morning in one shot, wordless after the first time. 24.32 "the open door of heaven" answers 17.8: the same Hindi words for the door.
+- Lines (CE), added for C27: Bhīṣma and Droṇa: "Victory to the sons of Pāṇḍu!" (17.6).
+- Film: C27.2. *Dvāraṁ svargāya* (17.8) = 24.32: "स्वर्ग का खुला द्वार".
 
 **BH-03-08 · The banners of the Kurus** · `MAIN` (images) · CE 6.17.15–39
 - Bhīṣma: a palm with five stars (17.18). Govāsana of the Śibis on a royal elephant (17.19–20). Aśvatthāman: the lion's tail (17.21). Droṇa: a golden altar, a water-pot, a bow (17.24). Duryodhana: an elephant of jewels (17.25). A bull with the king of Magadha (17.27). Jayadratha: a silver boar (17.29). The king of Kaliṅga: a tree (17.34). Ketumat and Bhagadatta on elephants (17.35–36).
 - The array is a bird: cars its body, elephants its head, horses its wings, laid out by Droṇa, Bhīṣma, Aśvatthāman, Bāhlīka and Kṛpa (17.38–39).
 - Film: the banner is how people know each other in this war (48.57–58). Teach six of them here.
+- Film: C27.2, five banners.
 
 **BH-03-09 · The noise; the wall behind Bhīṣma** · `MENTION` · CE 6.18
 - A sound that seems to split the earth (18.1–2). Bhīṣma's back is guarded by the brothers with twenty thousand cars (18.10–12) and by twelve peoples (18.12–14). Eleven armies and seven, like the Gaṅgā met by the Yamunā (18.18, sense).
+- Film: C27.2, sound only.
 
 **BH-03-10 · The Vajra: "Bhīma in front"** · `MAIN` · CE 6.19.1–35
 - Yudhiṣṭhira sees eleven against seven: Bṛhaspati says the few should fight close together, a needle-mouth (19.4–6).
 - Lines (CE): Arjuna: "I draw up for you, king, an array very hard to beat, called Vajra, unmoving, laid down by the thunderbolt-bearer" (19.7). "In front of us will fight Bhīma, best of strikers" (19.8, sense). "There is no man in the world who could bear to look at Wolf-belly angry, at his fierce work" (19.12).
 - Bhīma first with the iron mace, the twins at his wheels, Draupadī's sons and Abhimanyu at his back (19.18–20); Śikhaṇḍin behind, guarded by Arjuna (19.22); Sātyaki guards Arjuna's back (19.23); Yudhiṣṭhira in the middle among elephants (19.24). Above all the golden banners one stands: Arjuna's great ape (19.28).
 - ⚠ Not CE: the ape on the banner stirring, roaring, lashing his tail (*0074 and others).
+- Film: C27.3.
 
 **BH-03-11 · The hour of prayer; a wind with drops of water** · `MAIN` (image) · CE 6.19.36–44, 6.20
 - The armies stand at the twilight prayer, waiting for the sun; a wind with drops of water, thunder in a clear sky (19.36); a meteor strikes the rising sun and breaks with a great noise (19.38, sense); the sun comes up without light (19.39). Banners with nets of bells ring in the wind like a forest of palms (19.41–42).
 - Kurus face west, Pāṇḍavas face east (20.5). The good wind is behind the Pāṇḍavas; beasts of prey howl at the Kurus (20.6). Duryodhana on a lotus-coloured elephant with a gold girth, white umbrella, golden wreath (20.7–8). Bhīṣma: white umbrella, white bow, white turban, white horses, like a white mountain (20.9). Droṇa: red horses, a golden car (20.11).
 - Film: both armies at the same prayer, face to face. The light is on the Kurus' backs, in the Pāṇḍavas' eyes.
+- Film: C27.3.
 
 **BH-03-12 · Yudhiṣṭhira loses heart; Arjuna comforts him** · `MAIN` · CE 6.21
-- He sees Bhīṣma's array and despairs, and says to Arjuna, pale (21.1–2).
+- He sees Bhīṣma's array and sinks in *viṣāda*; so he speaks to Arjuna (21.1–2).
 - Lines (CE): Yudhiṣṭhira: "Dhanaṃjaya, how can we fight in battle with Dhṛtarāṣṭra's sons, long-armed one, whose fighter is the grandfather?" (21.3). "We have come into doubt, with our army. How will there be a way out for us from this great array?" (21.5, sense).
 - Lines (CE): Arjuna: "Those who wish to win do not win so much by strength and courage as by truth and by not being cruel, by dharma and by effort" (21.10). "Giving up adharma and greed and delusion, fight without 'I'. Where dharma is, there is victory" (21.11, sense). "So know it, king: our victory is sure. As Nārada told me: where Kṛṣṇa is, there is victory" (21.12, sense). "I see no cause for you to be shaken, bhārata, for whose victory the Lord of the thirty gods hopes" (21.17, sense).
 - Film: the CE's own irony: a few minutes later the comforter sits down. Nobody shows this. No comment, only the two places on the plain.
+- Film: C27.4. *Viṣāda* comes to Yudhiṣṭhira first (21.1, 2, 6), then to Arjuna (23.28).
 
 **BH-03-13 · "That is Bhīṣma, the banner of the Kuru line"** · `MAIN` · CE 6.22
 - Yudhiṣṭhira's car like Indra's, an ivory-ribbed white umbrella; seers walk round him with prayers; he gives cloths, cows, fruit, flowers, gold (22.5–8). Arjuna's car like a thousand suns, with a hundred bells (22.9). Bhīma: men sink in fear like camels in mud (22.11–13).
 - Lines (CE): Kṛṣṇa: "He who stands burning in the middle of his army, the guardian, and looks at our line like a lion, he is Bhīṣma, the banner of the Kuru line, by whom thirty horse sacrifices were offered" (22.15). "These lines hide him of great might, as clouds hide the sun. Kill them, hero, and seek the fight with the bull of the Bharatas" (22.16).
 - Dhṛtarāṣṭra asks who was glad and who struck first (22.17–19); on both sides the fighters were glad (22.20).
 - ⚠ Not CE: the hymn to Durgā (App. I no. 1).
+- Film: C27.4.
 
 ## Act 4 · Between the two armies; the Gītā (CE 6.23–6.40)
 
@@ -288,11 +311,14 @@ BH-07-08 · Title · TAG · CE ref
 - He names their heroes (23.4–6), and weighs the armies in one verse: ours, guarded by Bhīṣma, is *aparyāpta*; theirs, guarded by Bhīma, is *paryāpta* (23.10): "not enough" or "without limit".
 - ⚠ CE knot: he names Karṇa, who has laid down his weapon and is not on the field (17.13–14).
 - Film: keep 23.10 open: say it so that nobody, not even he, knows which he means. It is the first line of the second morning too (47.6).
+- Lines (CE), added for C28: Duryodhana: "That army of ours, guarded by Bhīṣma, is *aparyāpta*; and this army of theirs, guarded by Bhīma, is *paryāpta*" (23.10): the Hindi keeps the two Sanskrit words.
+- Film: C28.1. When the king asks 23.1 he has already heard 14.3 (Bhīṣma is down): C29 shows it.
 
 **BH-04-02 · The conches** · `MAIN` · CE 6.23.12–19
 - Bhīṣma, to cheer him, roars like a lion and blows his conch (23.12). Then all the conches, kettledrums, drums and horns at once (23.13).
 - On the car with white horses: Pāñcajanya (Kṛṣṇa) and Devadatta (Arjuna); Pauṇḍra (Bhīma); Anantavijaya (Yudhiṣṭhira); Sughoṣa and Maṇipuṣpaka (Nakula, Sahadeva) (23.14–16). Then the king of Kāśi, Śikhaṇḍin, Dhṛṣṭadyumna, Virāṭa, Sātyaki, Drupada, Draupadī's sons, Abhimanyu (23.17–18). The sound tears the hearts of Dhṛtarāṣṭra's men (23.19).
 - Film: one conch, one face, one tone each; the sound design of the war is born here. Same conches, day two (47.22–29).
+- Film: C28.2.
 
 **BH-04-03 · "Put my chariot between the two armies"** · `MAIN` · CE 6.23.20–25
 - The weapons are about to fly. He of the ape banner lifts his bow and speaks to Hṛṣīkeśa (23.20–21).
@@ -300,6 +326,7 @@ BH-07-08 · Title · TAG · CE ref
 - Kṛṣṇa puts the best of cars between the two armies, **in front of Bhīṣma and Droṇa and all the kings** (23.24–25).
 - Lines (CE): Kṛṣṇa: "Pārtha, look at these Kurus come together" (23.25).
 - Film: locked shot P2C06S54-01 of 1B (Uttara between the armies) rhymes with this. The bow is up. The silence begins when the wheels stop.
+- Film: C28.3 (P2C06S54-01).
 
 **BH-04-04 · Arjuna sits down** · `MAIN` (INTERVAL) · CE 6.23.26–47
 - He sees fathers, grandfathers, teachers, uncles, brothers, sons, grandsons, friends, fathers-in-law, in both armies (23.26–27). Filled with the deepest pity, sinking, he speaks (23.28).
@@ -307,6 +334,8 @@ BH-07-08 · Title · TAG · CE ref
 - The ruin of the family, its women, its dead (23.38–44).
 - **"Having said this on the field Arjuna sat down on the seat of the chariot, letting go the bow with its arrow, his mind shaken with grief"** (23.47).
 - Film: 23.47 is the interval image, locked with P2C06S46-05 of 1B. 23.41 (women and the mixing of orders) is not for the screen without thought.
+- Lines (CE), added for C28: Arjuna: "And I see signs turned the wrong way, Keśava" (23.31).
+- Film: C28.4, INTERVAL (P2C06S46-05).
 
 **BH-04-05 · "Do not give way to weakness"** · `MAIN` · CE 6.24.1–3
 - His eyes are full of tears (24.1).

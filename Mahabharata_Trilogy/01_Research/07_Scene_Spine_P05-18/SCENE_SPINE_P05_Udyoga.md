@@ -1247,17 +1247,24 @@ In the film this act is one short told mirror (3–6 minutes): Bhīṣma's voice
 **UD-14-01 · "In how long?" A month, two months, ten nights, five** · `MAIN` · CE 5.194
 - At dawn, in the middle of the army, Duryodhana asks (194.1–7). Lines (CE): Bhīṣma: "If I let go the great weapons that kill by hundreds and thousands, standing in the battle, I would kill them in a month, Bhārata" (194.14, sense). Droṇa, laughing: "I am old, best of the Kurus, my breath and my movements are slow; I would burn the Pāṇḍavas' army with the fire of my weapons" (194.16–17, sense); "like Bhīṣma, Śaṃtanu's son, in a month, I think. That is my highest power, that is my highest strength" (194.18, sense). Kṛpa: two months; Droṇa's son: ten nights; Karṇa: five nights (194.19).
 - The river's son laughs aloud. Lines (CE): Bhīṣma: "You have not yet met Pārtha in battle, Rādheya, with arrows, sword and bow in hand, and Vāsudeva with him, coming on his chariot" (194.21, sense). "That is why you think so; you can say that, and more, as you wish" (194.22, sense).
+- Lines (CE), added for C25: Duryodhana: "In how long, Gāṅgeya of great light, would you bring this army to its end?" (194.5). Bhīṣma: "With plain fighting only must one fight other men" (194.10): the same half verse as Arjuna's 195.15. Droṇa's 194.18 is Rāma's 187.3, word for word.
+- Film: C25.1. The true count (1.2.26–28): Bhīṣma ten days, Droṇa five, Karṇa two.
 
 **UD-14-02 · "In the blink of an eye"; the weapon he will not use** · `MAIN` · CE 5.195
 - Yudhiṣṭhira's spies have brought it (195.2). He asks his brothers; Arjuna looks at Vāsudeva (195.8).
 - Lines (CE): Arjuna: "Let the pain in your mind go; I tell you the truth: on one chariot, with Vāsudeva to help me, I could kill" (195.10, sense) "the three worlds with the immortals, all that moves and does not move, what was, what is and what will be, in the blink of an eye: that is my mind" (195.11, sense). "That terrible great weapon which the lord of creatures gave me in the wrestling with the Kirāta is with me" (195.12, sense). "But it is not right to kill common men in battle with divine weapons; we shall win over our enemies by plain fighting" (195.15).
 - Lines (CE): "The man you look at in anger, bright one, equal to Vāsava, will quickly be no more: so I know you, Kaurava" (195.20, sense).
 - Film: the thesis on power, given on the last night. 195.12 pays off 3.41; 195.20 recalls the covered face of 2.71.
+- Lines (CE), added for C25: Yudhiṣṭhira: "So I too want to hear your word, Arjuna: in how much time could you bring the enemy to an end in battle?" (195.7).
+- Film: C25.2.
 
 **UD-14-03 · The Kauravas march** · `MAIN` · CE 5.196
 - A clear dawn; bathed, garlanded, in white clothes, trusting one another (196.1–4). The order of march (196.5–10). They stand on the western half of Kurukṣetra (196.11). A camp like a second Hāstinapura; five yojanas left free for the battle (196.12–15). Food for all, and for people who had come to look on (196.16–19).
 - Film: one shot of the lookers-on.
+- Narration (CE), exact: "All of them of one mind, and trusting one another" (196.4).
+- Film: C25.3.
 
 **UD-14-04 · The Pāṇḍavas march; thousands of drums** · `MAIN` · CE 5.197
 - Bright armour, golden earrings, like altar fires fed with ghee (197.1–4). Abhimanyu and Draupadī's sons first; then Bhīma, Sātyaki, Arjuna (197.5–7); the sound of glad men touches the sky (197.8). Like Gaṅgā, full, still and flowing (197.10). He changes the order to confuse Dhṛtarāṣṭra's sons (197.11–15): Vāsudeva and Dhanaṃjaya in the middle, behind (197.15). Thousands of drums, ten thousands of conches, full of joy (197.20–21).
 - Film: the parva's last word is **joy**. Cut to 6.1.
+- Film: C25.3.

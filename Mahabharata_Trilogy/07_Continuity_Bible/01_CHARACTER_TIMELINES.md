@@ -249,8 +249,8 @@ His armour is another clock. It is not metal and not worn: it is skin that gleam
 | VID_A | 1.102.1 – 1.115.28 | -9 to 3 | 12–24 | short beard | plain white cotton, a minister's shawl | gold | |
 | VID_B | 1.117.1 – 5 ; 12 – 15.20 | 14 to 70 | 35–91 | greying beard | plain white cotton, brown shawl | gold | |
 | VID_C | 15.21 – 15.44 | 71 | ~92 | matted white | skeleton-thin; a strip of bark cloth | | |
-| SNJ_A | 1.1.1 – 5 | 41 to 54 | 51–64 | | white cotton, no weapon small plain gold earrings (5.46.14), on in every earlier scene too | weapons | |
-| SNJ_B | 6 – 15 | 55 to 73 | 65–83 | | the same dress with battle dust | | |
+| SNJ_A | 1.1.1 – 6.13.50 | 41 to 55 | 51–65 | | white cotton, no weapon small plain gold earrings (5.46.14), on in every earlier scene too | weapons | |
+| SNJ_B | 6.14.1 – 15 | 55 to 73 | 65–83 | | the same dress with battle dust | | |
 | DRO_A | 1.121.8 – 1.121.10 ; 1.122.25 – 1.122.29 | -14 | ~16 | dark, matted hair (1.122.25) | āśrama cotton | | A student |
 | DRO_B | 1.121.10 – 1.122.45 | 9 to 15 | 39–45 | dark, poor | threadbare white cloth | gold | |
 | DRO_C | 1.122.46 – 1.124.16 ; 1.128.1 – 5 ; 6.115.27 – 6.116.51 | 15 to 54 | 45–84 | white hair and beard (1.124.17), dark skin | white cotton, deerskin; a bow when a shot names it | a wealthy man's gold |  |
