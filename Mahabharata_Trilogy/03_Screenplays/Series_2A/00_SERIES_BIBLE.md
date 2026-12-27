@@ -46,6 +46,7 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | LOC_HASTINAPURA_AYUDHAGARA | The armoury (5.34.71–83) | cold; quivers by the thousand, unstrung bows, empty armour on pegs; everything that Film 2A will use, asleep [DESIGN] | S33 |
 | LOC_HASTINAPURA_CHHAT | The palace roof (5.37–5.38; *prāsādam*, 5.38.17) | a low parapet with a creeper, the sleeping city below, the Gaṅgā beyond it, the whole sky [DESIGN] | S33 |
 | LOC_KESHINI_GRIHA | Keśinī's room (5.35.6–15) | a small bright room with one thing too big for it: a couch of gold, a gift [DESIGN] | S33 |
+| LOC_YOGI_DARSHANA | What the yogins see: the space of the hymn (5.45.1–21) | no place: one unbroken move of the camera out of a lamp flame, through sun, water, wheel, river, tree and swan, back into the same room. No face, figure or symbol is ever shown for the one who is praised [DESIGN] | S34 |
 
 ## 4. New extras and creatures
 
@@ -57,6 +58,7 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | X_RISHI_BEARER | The seers under Nahuṣa's litter (5.15.20–21; 5.17.8–14): old men in white and bark, hundreds of shoulders, feet that do not know how to march. The same people as the bearers of film B17 and film C04 | S32 |
 | CR_HAMSA_RISHI | The great seer, Atri's son, wandering as a swan (5.36.1–21): a very large white swan, real in every feather, with a man's old eyes; his voice is heard and the beak does not move [DESIGN] | S33 |
 | X_SADHYA | The Sādhya gods (5.36.1–3): twelve or so, standing on cloud, made of a light that takes the colour of what is near [DESIGN] | S33 |
+| CR_APAKSHAKA | The wingless ones who come to the golden-leaved fig tree (5.45.9): small human figures the size of a hand, afraid, arms spread, falling slowly; at the touch of a leaf they become birds, every one a different kind [DESIGN] | S34 |
 
 ## 5. The episodes
 
@@ -66,5 +68,6 @@ Built from `src/` by `tools/build_series.py --series 2A`. The verse range is eve
 |---|---|---|---|
 | S32 | ख़ाली सिंहासन | 5.9–5.18 | 93:10 |
 | S33 | सुख से कौन सोता है | 5.33–5.40 | 152:35 |
+| S34 | घास का बाघ | 5.41–5.45 | 71:35 |
 
-Still to write: S34 to S43. The card ranges are in `06_Story_Design_P05-18/STORY_DESIGN_2A_Udyoga_Bhishma.md`, "Series table".
+Still to write: S35 to S43. The card ranges are in `06_Story_Design_P05-18/STORY_DESIGN_2A_Udyoga_Bhishma.md`, "Series table".

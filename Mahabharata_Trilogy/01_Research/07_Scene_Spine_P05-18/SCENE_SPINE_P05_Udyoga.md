@@ -465,7 +465,7 @@ UD-08-07 · Title · TAG · CE ref
 **UD-06-05 · "The yogins see him, the eternal Lord"** · `EXT` · CE 5.45
 - The hymn with its refrain (45.1–21): the great light; the wheel of the chariot; the river of twelve streams; the wingless ones on the golden-leaved tree; the full from the full; the swan that does not lift its one foot from the water. Lines (CE): Sanatsujāta: "I am your mother, your father and your son; I am the self of all that is and of all that is not" (45.25–26, sense).
 - The CE gives the king no answer. The next verse is morning (46.1).
-- Film: series S33, second half: light and sound; the seer always a boy.
+- Film: series S34: light and sound; the seer always a boy.
 
 ## Act 7 · Morning: "then he will repent of this war" (CE 5.46–5.69)
 

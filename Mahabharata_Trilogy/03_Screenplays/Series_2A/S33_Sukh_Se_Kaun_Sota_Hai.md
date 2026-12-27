@@ -5,7 +5,7 @@
 - **Series:** the side stories of Film 2A. **Length:** 152:35 (89 scenes, 283 spoken lines, 8302 words; 361 of 530 verses are heard in full or in part, all 530 are used). The CE sets it.
 - **Cards:** UD-05-01 to UD-05-12.
 - **CE:** 5.33.1–5.40.30 (530 verses), every verse. **Ganguli:** Udyoga Parva, his Sections XXXIII to XL.
-- **Source of every line:** the BORI e-text, read verse by verse for this episode, with the star passages *0166 to *0245, and App. I no. 1.
+- **Source of every line:** the BORI e-text, read verse by verse for this episode, with the star passages *0166 to *0242, and App. I no. 1.
 
 ---
 ## कैप्टन के लिए
@@ -2071,7 +2071,7 @@ ACTION [BRIDGE]: [RECALL P2C07S30-08: a hand stays in the air above the oil-jug;
 
 ### S33.89 · फिर पलट जाती है
 
-`[UD-05-12] [CE 5.40.28–30] INT. LOC_HASTINAPURA_CHAMBERS — FIRST GREY · 150:00`
+`[UD-05-12] [CE 5.40.28–30] INT. LOC_HASTINAPURA_CHAMBERS — THE LAST OF THE NIGHT · 150:00`
 
 **⏱ 2:35 · DROP · CLOSE · इंटेंसिटी 10**
 
@@ -2090,7 +2090,7 @@ DHṚTARĀṢṬRA (DHR_C) [CE 5.40.30]:
 
 ACTION [BRIDGE]: **पुरुषार्थ तो बेकार है।** यह वाक्य भी उनका अपना नहीं है; यह उनके बेटे का है, उस दिन का, जब वह पांडवों की सभा देखकर लौटा था और जलकर मरना चाहता था (2.43.32, 34)। पूरी रात एक भाई बोला, और अंत में मुँह से पुत्र का वाक्य निकला।
 
-ACTION [DESIGN]: सेज अब भी बिना सिलवट के है। विदुर धागा फ़र्श से उठाते हैं और राजा की हथेली पर रख देते हैं, सीधा। खिड़की में पहली भूरी रोशनी। नीचे, मिट्टी की देहरी पर एक ख़ाली सकोरा, रसोई के फ़र्श पर आधी रोटी, तालाब पर एक सफ़ेद पंख, अस्तबल में शांत खड़ा वह बिना सधा घोड़ा, और बंद द्यूत-सभा का किवाड़। पूरे नगर की खिड़कियाँ एक-एक करके जलने लगती हैं; और वह एक खिड़की, जो रात भर जली थी, उजाले में दिखना बंद हो जाती है।
+ACTION [DESIGN]: सेज अब भी बिना सिलवट के है। विदुर धागा फ़र्श से उठाते हैं और राजा की हथेली पर रख देते हैं, सीधा। बाहर अब भी रात है। नीचे, मिट्टी की देहरी पर एक ख़ाली सकोरा, रसोई के फ़र्श पर आधी रोटी, तालाब पर एक सफ़ेद पंख, अस्तबल में शांत खड़ा वह बिना सधा घोड़ा, और बंद द्यूत-सभा का किवाड़। पूरा नगर सोया हुआ है, और वह एक खिड़की अब भी जल रही है।
 
 ACTION [BRIDGE]: दोनों भाई बैठे हैं। अब भी थोड़ी रात बाकी है, और राजा के पास एक आख़िरी प्रश्न है। **कड़ी**: अगली कथा, S34, यहीं से, इसी साँस से। CUT TO BLACK.
 
@@ -2665,14 +2665,14 @@ Many of the best-known "Vidura-nīti" lines are star passages. This table is for
 | ***0238** | "**ātmanaḥ pratikūlāni**": what is hateful to oneself | Star passage. The CE says the thing in its own words, 5.39.57 |
 | ***0239** | A slur on the people of Vāhīka | Star passage |
 | ***0240** | Seven faults of students | Star passage |
-| *0166, *0167, *0169, *0171, *0173, *0177, *0182, *0185 to *0189, *0191, *0192, *0199, *0201 to *0203, *0205, *0206, *0211, *0215 to *0219, *0221 to *0223, *0225 to *0230, *0232 to *0236, *0241 to *0245 | Link lines, second versions and fillings | Star passages |
+| *0166, *0167, *0169, *0171, *0173, *0177, *0182, *0185 to *0189, *0191, *0192, *0199, *0201 to *0203, *0205, *0206, *0211, *0215 to *0219, *0221 to *0223, *0225 to *0230, *0232 to *0236, *0241, *0242 | Link lines, second versions and fillings | Star passages |
 | **App. I, no. 1** | The six doors by which counsel leaks out | Appendix. The CE's lines on counsel are 5.38.15–19 |
 | Known from elsewhere | The answer to the riddle of 5.33.43 as commentators give it; Vidura as Yama under a curse, said aloud on this night; Vidura breaking his bow | None is in 5.33–5.40. (His birth from the curse is CE, 1.101.25–27, series S06) |
 
 ## 7. [BRIDGE] and [DESIGN]
 
 - **The walk [DESIGN]:** the CE gives the king's call, the doorkeeper, the chamber and one night, and no other place. The walk is ours: chamber, garden, cow-pen, kitchen, stables, armoury, dicing hall, pond, Vidura's doorstep, the lane, chamber, roof, chamber. The film shots of C07 (the oil a first, a second and a third time) stand at 5.33.12, 5.36.66 and 5.39.1, and each time the two are back in that room.
-- **The hours [DESIGN]:** deep night at 5.33; the moon goes down at 5.36; the last of the night at 5.38.43; first grey at 5.40.28. Film C07 goes on from there to 5.41 and to morning.
+- **The hours [DESIGN]:** deep night at 5.33; the moon goes down at 5.36; the last of the night at 5.38.43; it is still night at 5.40.30, because the boy seer comes in the same night (5.41) and the night ends only at 5.46.1. S34 begins in the same breath.
 - **The thread and the knots [DESIGN]:** the thread with the wooden doll is film C07's, from 5.32.12 and 5.39.1. Ten slip-knots, one for each number of 5.33.44–83, tied by Vidura; they open at 5.40.29.
 - **The servants of 5.33.16–29 [DESIGN]:** each mark of the wise man falls on somebody awake at work. The marks of the fool fall on objects outside closed doors; no face and no name.
 - **The lullaby (S33.14) [DESIGN]:** from *putrārtham asurendreṇa gītam*, 5.33.84. The melody is wordless under the Hindi. Virocana is six, then ten, then twenty.
