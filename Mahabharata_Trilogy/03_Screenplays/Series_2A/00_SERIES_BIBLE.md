@@ -57,6 +57,10 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | DPI_A | CH_DEVAPI | Devāpi, Pratīpa's eldest son (5.147.16–26) | ~32 | **never a face:** two fine strong hands, lighter patches on the backs of them up to the wrists, like islands in dark water; clean, easy, always holding someone's hand; at the end a white back going to the forest. No scar, no sore: the CE says only *tvagdoṣī* [DESIGN] | S38 |
 | BAH_B | CH_BAHLIKA | Bāhlīka, the second brother, young (5.147.16, 20, 27–28) | ~28 | only his hands and his neck: the same heavy old-fashioned gold torque that he wears at ninety (BAH_A) [DESIGN] | S38 |
 | PRT_B | CH_PRATIPA | Pratīpa, old king, on the day of the anointing (5.147.14–26) | ~75 | only his hands: thin skin, an archer's old callus on the thumb, a king's ring that has become too big [DESIGN] | S38 |
+| RKM_B | CH_RUKMIN | Rukmin the boy prince: pupil of Druma, and on the day of the chase (5.155.3, 11–16) | under twenty | the face of RKM_A without its weight: broad shoulders, a jaw still soft, the first down of a beard, the same smile before he speaks; a gold band round the forehead, a plain bow without gold [DESIGN] | S39 |
+| RMN_A | CH_RUKMINI | Rukmiṇī on the day she is carried away (5.155.11) | under twenty | wedding red silk, a garland only half strung, gold at the wrists, long steady eyes that look ahead; her own hand on the rail of the chariot [DESIGN] | S39 |
+| BMK_A | CH_BHISHMAKA | Bhīṣmaka, "the king with the golden hair", friend of Indra (5.155.1–2) | ~55; ~90 | only a broad back in white and a hand whose hairs shine like gold in the sun; the hand is the same, old, forty years later [DESIGN] | S39 |
+| DRM_A | CH_DRUMA | Druma, lion of the Kiṁpuruṣas, on Gandhamādana (5.155.3, 7) | ageless | very tall, skin the colour of bark, clothed in leaves and bast, so still that birds sleep on his shoulder; one takes him for a tree until he opens his eyes [DESIGN] | S39 |
 
 ## 3. New places
 
@@ -95,6 +99,9 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | LOC_SAUVIRA_KOTHA | A borrowed granary at the foot of the hills, where the beaten house of Sauvīra has taken shelter (5.131.4, 26) | mud walls good for shadows, a roof that drips, one hearth, two mats, a lean-to with one horse; by the door a heap of husks that smokes all night, and under it a trapdoor (5.134.8) [DESIGN] | S37 |
 | LOC_GAJA_TILA | The rise above the Gaṅgā where the city called after the elephant will stand, in Yadu's time (5.147.9) | a bare hill of wind and grass over the river; on top one flat stone, fit to sit on; no wall, no roof. The stone is where the throne of LOC_HASTINAPURA_COURT will be [DESIGN] | S38 |
 | LOC_KURU_ABHISHEKA | The palace yard of Pratīpa, made ready for an anointing that does not take place (5.147.21–26) | new timber and new paint; rows of jars of gold, silver, copper and earth, full of water; parched grain, flowers, kuśa, the uḍumbara ladle, a gold-bound conch (after 12.40.10–11); at night stars in the jars [DESIGN] | S38 |
+| LOC_HARANA_MARGA | The plain by a river, on the road by which Rukmiṇī was carried away (5.155.11–15) | short grass, pale earth, a slow river on one side; on it two wheel-ruts, straight to the horizon. The CE names no river. Here LOC_BHOJAKATA will stand [DESIGN] | S39 |
+| LOC_BHOJAKATA | Bhojakaṭa, "on the very spot where he was beaten" (5.155.15–16; 2.28.40) | a strong new city of brick and dark timber, elephant yards and horse lines inside the walls, a hundred courtyards; in the middle of the paved square two ruts of bare earth that nobody may fill; at the north gate a row of a hundred clay pots, waist-high [DESIGN] | S39 |
+| LOC_MAURAVA_PASHA | The valley of Mura's nooses before Naraka's stronghold (5.155.8; 5.47.74–79) | black rock, and across the valley thousands of black ropes with edges like razors; wind whistles in them; behind them a door in the cliff [DESIGN] | S39 |
 
 ## 4. New extras and creatures
 
@@ -117,6 +124,11 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | X_KSHINAPUNYA | The man whose work it is to throw down those whose merit is spent (5.119.6–7): plain clothes, plain face | S36 |
 | X_SAUVIRA_MITRA | Saṃjaya's friends, "more than a hundred", who do not turn back (5.134.9–10): wet cloaks, held reins, no word | S37 |
 | X_ARAJAKA_PRAJA | The people of a land without a king and without rain (5.145.24–31): grey with dust, thin, quiet, whole families walking; no bones and no horror, only tiredness; an old farmer, a mother with a child that does not cry, a young man | S38 |
+| X_BHOJA_SENA | The army of Bhojakaṭa, a full akṣauhiṇī (5.155.13, 16–18, 34): dark blue and brass, elephants, chariots, horse and foot, well fed, well drilled; family men | S39 |
+| X_SHRINGA_BALAK | The boy with the long brass horn [DESIGN]: about sixteen, a helmet too big for him; his last note is always a little too long | S39 |
+| X_DVARA_STRI | The woman at the last pot [DESIGN]: about forty, a grey shawl, folded arms; she does not count, she listens | S39 |
+| X_GRANTHI_LEKHAKA | The tally-keepers of the two camps [DESIGN]: a thin man on a mat with a thick cord on his knee, one knot for each akṣauhiṇī: seven here, eleven there | S39 |
+| X_NARAKA_STRI | The women behind the door in Naraka's cliff (5.155.9): many ages, plain cloth, eyes narrowed at the light; shown walking out, never as treasure | S39 |
 
 ## 5. The episodes
 
@@ -131,5 +143,6 @@ Built from `src/` by `tools/build_series.py --series 2A`. The verse range is eve
 | S36 | वर की जगह वन | 5.104–5.121 | 96:15 |
 | S37 | पल भर की लपट | 5.131–5.134 | 65:35 |
 | S38 | जो राजा नहीं बने | 5.145–5.147 | 67:15 |
+| S39 | उन्नीसवीं सेना | 5.155 | 38:55 |
 
-Still to write: S39 to S43. The card ranges are in `06_Story_Design_P05-18/STORY_DESIGN_2A_Udyoga_Bhishma.md`, "Series table".
+Still to write: S40 to S43. The card ranges are in `06_Story_Design_P05-18/STORY_DESIGN_2A_Udyoga_Bhishma.md`, "Series table".

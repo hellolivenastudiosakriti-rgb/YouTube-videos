@@ -294,6 +294,10 @@ One event, two tellings. **The first telling we film is the master.** The second
 | Gāndhārī's sentence comes true | 5.146.35 (series S38.19) | 12.40.15 (film 3B) | Yudhiṣṭhira anointed, Dhṛtarāṣṭra's hand among those that pour the water |
 | Like a servant | 5.146.6, Vidura with the fan (series S38.12) | 15.35.21 (film 3B) | *preṣyavat*: Vidura, then Yudhiṣṭhira, before the same king |
 | The last of three brothers | 5.147.16–28 (series S38.23–S38.26); the old gold torque of BAH_A | 7.132.11–16 (film 2B) | Bhīma's mace; the torque in the dust, by night |
+| Two brothers of two sisters | 1.212.7–1.213.12 (film A24, `P1C05S57-03`, `P1C05S58-05`, `P1C05S59-04`); 5.155.11 (series S39.6) | 5.155.36 (series S39.20) | the only two who leave the war: each is the brother of a woman carried off by one of the two friends; one was talked round, the other was beaten |
+| "How should I say: I am afraid" | 5.155.32 (series S39.16), one bell | 6.33.35, 49–50 (film C31) | the same bell; the same friend hears both |
+| Not without killing him | 5.155.12 Rukmin (series S39.7) | 5.188.5 Ambā (series S40); 8.22.32 Karṇa; 8.50.34 Arjuna (film 3A) | the same vow; only Rukmin comes back from it |
+| Seven and three | 5.19.13, 27: seven and eleven armies (film C05); 5.155.38 (series S39.22) | 10.9.47 (film 3A) | the lamps of two camps, and then ten |
 | Duryodhana in Rasātala | 3.239.25–3.240.28 (film B19, `P2C04S38`) | 5.103.38 (film C15, `P2C07S65-05`; series S35.15, S35.36) | "as the Lord made me", the hand on the thigh; he told nobody (3.240.34) |
 | The reed in a boy's hand | 1.57.78; 1.101.24 (film A06, `P1C02S26-01`) | 5.44.4 (series S34.23) | a child's fingers and one thin bright reed; Vidura's palm closes and he does not know why |
 | The person the size of a thumb | 3.281.16 (film B21, `P2C05S09-06`; series S31.37) | 5.45.24 (series S34.36) | the same height, two arms, two legs; there a small flame, here a man of reed |
