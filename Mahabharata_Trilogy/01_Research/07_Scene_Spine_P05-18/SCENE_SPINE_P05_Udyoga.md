@@ -1018,39 +1018,51 @@ UD-08-07 · Title · TAG · CE ref
 - At the evening prayer the five send for him (145.1–6). Kṛṣṇa's telling: Bhīṣma on his own vow, Kālī, Vicitravīrya, the rainless land, the people begging him to be king (145.15–35): Lines (CE): Bhīṣma: "Pāṇḍu was king; his sons are heirs of the kingdom. Child, make no quarrel: give half the kingdom" (145.37, sense).
 - Droṇa: how Vidura stood below with the fan (146.2–6); "I eat what Bhīṣma gave, not what you gave, best of kings" (146.13, sense). "Where Bhīṣma is, there is Droṇa; do as Bhīṣma says" (146.14, sense).
 - ⚠ CE knot: these speeches are not those of 5.123; both CE; the film uses the hall.
+- Film: C21.1, as the frame only.
 
 **UD-11-12 · Vidura looks Bhīṣma in the face** · `MAIN` (short, as a flash) · CE 5.146.17–26
 - Lines (CE): Vidura: "Devavrata, hear the words I speak. This house of the Kurus was lost, and you raised it up again" (146.18, sense). "You made me and Dhṛtarāṣṭra as a painter makes a picture; do not destroy it, as the Lord of creatures makes creatures and takes them away" (146.21–22, sense). "Or if your mind is lost today, with the ruin standing near, then go to the forest with me and with Dhṛtarāṣṭra" (146.23, sense). "Or bind this Duryodhana, wicked, skilled in tricks, and let this kingdom be guarded today by the Pāṇḍavas" (146.24, sense). He stops, sad at heart, sighing again and again (146.26).
 - Film: the hardest and truest thing anyone says to Bhīṣma. A flash inside the report, or in the hall itself if the Story Design wants it.
+- Film: C21.1, the flash. Vidura and the king do go to the forest in the end (15.21 ff.), without the painter.
 
 **UD-11-13 · Gāndhārī; Dhṛtarāṣṭra tells his own line** · `EXT` · CE 5.146.27–5.147
 - Gāndhārī before the kings: this kingdom is Pāṇḍu's, and now his sons' (146.27–35, sense). Dhṛtarāṣṭra: Yadu and Pūru; Devāpi, put aside for a skin disease (147.3–28). Lines (CE): Dhṛtarāṣṭra: "So I too, the eldest, was put off the throne by wise Pāṇḍu, after much thought, as lacking an organ" (147.29, sense). "Pāṇḍu, though younger, got the kingdom; … I had no share in the kingdom: how can you want the kingdom?" (147.30, sense).
+- Film: not played; OTT of C21.1; the whole in S38.
 
 **UD-11-14 · "I see only the fourth way"** · `MAIN` (short) · CE 5.148
 - Duryodhana has sent the kings to Kurukṣetra under Puṣya (148.1–6). Peace, then division, then the wonders, then the last gift: five villages (148.7–16). Lines (CE): Kṛṣṇa: "I see only the fourth way, the rod, for these wicked men; there is no other" (148.17, sense). "They will not give you the kingdom without war, Pāṇḍava" (148.19).
 - ⚠ CE knot: Bhīṣma is already called the general here (148.4–5); his consecration is told at 5.153.
+- Film: C21.1. Of Karṇa he reports only that he frightened him (148.11): the secret of 139.20 is kept.
 
 **UD-11-15 · Who will lead? The march** · `MAIN` · CE 5.149
 - Seven armies, seven leaders (149.3–5). Who over all? Sahadeva says Virāṭa, Nakula says Drupada, Arjuna says Dhṛṣṭadyumna, Bhīma says Śikhaṇḍin (149.8–32). Yudhiṣṭhira: let Kṛṣṇa say; the night is passing (149.33–37, sense). Kṛṣṇa: all are able; yoke the army (149.38–43, sense).
 - The march: like Gaṅgā in flood; wagons, stores, machines, physicians (149.47–54). **Draupadī turns back at Upaplavya** with the women (149.55). At Kurukṣetra they blow their conches (149.63–66). The camp on level ground by the Hiraṇvatī, away from cemeteries, gods' houses, hermitages and tīrthas; a moat; tents like palaces of the sky; hills of bowstrings, honey and ghee (149.67–84).
 - ⚠ Not CE: "I too think Dhṛṣṭadyumna" (*0541): he names no one here.
+- Lines (CE), added for C21: Sahadeva: "The Matsya king Virāṭa is strong and skilled in weapons; he will stand up to Bhīṣma in battle" (149.10). Nakula: "Let our father-in-law Drupada lead the army from the front" (149.16). Arjuna: "Dhṛṣṭadyumna, I think, can bear Bhīṣma's arrows" (149.25). Bhīma: "No one but the hero Śikhaṇḍin will hold out against Bhīṣma of the great vow, king; he is the leader I would have" (149.32). Kṛṣṇa: "All of these are able to crush your enemies" (149.39); "Let the army be yoked" (149.43).
+- Film: C21.2.
 
 **UD-11-16 · Hāstinapura arms, like the sea at moonrise** · `MAIN` (short) · CE 5.150
 - Lines (CE): Duryodhana: "Adhokṣaja has gone back to the Pārthas with his work not done; he will surely speak to them in anger" (150.9). "War between me and the Pāṇḍavas is what Vāsudeva wants; and Bhīmasena and Arjuna hold to Dāśārha's mind" (150.10, sense). Camps, roads, banners; cry the march (150.13–16).
 - The kings rise, stroke their arms like iron bars, bind their turbans (150.18–20). The city is like the sea at moonrise (150.24–27).
 - Film: one shot; the mirror of the empty city of book 11.
+- Lines (CE), added for C21: Duryodhana: "Let the march be cried today: tomorrow! Without delay" (150.16).
+- Film: C21.3.
 
 **UD-11-17 · "How can there be battle with those who must not be killed?"** · `MAIN` · CE 5.151
 - Yudhiṣṭhira asks again what is right (151.1–5). Kṛṣṇa: he listened to no one; he even gave the order to bind me (151.7–13, sense). The kings look at the king's face and say nothing (151.16). He gives the order: yoke; the army shouts for joy (151.17–18).
 - He sees the killing of those who must not be killed, and groans (151.19). Lines (CE): Yudhiṣṭhira: "That for which I took living in the forest, and pain: that great evil comes to us all the same, for all our efforts" (151.20, sense). "For how can there be battle with those who must not be killed? How, having killed gurus and the old, will victory be ours?" (151.22).
 - Lines (CE): Arjuna: "They would not say what is not dharma: that is my mind to the end; and it is not fit for us, Kaunteya, to turn back without fighting" (151.25, sense). Kṛṣṇa, smiling: it is so (151.26). They sleep that night in peace (151.27).
 - Film: **plant for the interval:** the Gītā's question (6.23) asked first by the elder; and the one who answers "do not turn back" will sit down.
+- Lines (CE), added for C21: Kṛṣṇa, smiling: "It is so, Pārtha" (151.26).
+- Film: C21.4.
 
 ## Act 12 · Two commanders; Balarāma goes; Ulūka; Bhīṣma counts the warriors (CE 5.152–5.169)
 
 **UD-12-01 · The Kaurava army is sorted** · `MENTION` · CE 5.152
 - At dawn Duryodhana divides eleven armies (152.1–2). The stores: hooks, oil, sand, pots of snakes, bells (152.5–7); chariots like guarded cities (152.12); an elephant with seven men (152.14). Eleven against seven (152.23). Eleven leaders (152.28–29).
 - Film: a texture montage; only 11 : 7 is said.
+- Narration (CE), exact: "Seven akṣauhiṇīs was the Pāṇḍavas' strength, and eleven the Kauravas'" (152.23).
+- Film: C22.1.
 
 **UD-12-02 · Bhīṣma takes the command, on terms** · `MAIN` · CE 5.153
 - Lines (CE): Duryodhana: "Without a leader of the army, even a very great army, when it comes to battle, breaks like a nest of ants" (153.2). The brahmins and the Haihayas (153.4–9).
@@ -1058,61 +1070,78 @@ UD-08-07 · Title · TAG · CE ref
 - Lines (CE): Karṇa: "While Gāṅgeya lives, king, I will not fight at all; when Bhīṣma is killed I shall fight, with the bearer of the Gāṇḍīva" (153.25).
 - He is consecrated (153.26); from a cloudless sky a rain of blood and mud; thunder, earthquake, voices without bodies (153.28–30). The camp, like a second Hāstinapura (153.34–35).
 - Film: Karṇa's vow is heard **once in full, here**.
+- Lines (CE), added for C22: Duryodhana: "Be you our general" (153.11).
+- Film: C22.2. His terms (153.16–22) are said to Duryodhana's face: night nine (6.103) keeps them.
 
 **UD-12-03 · "Your first battle will be with the grandfather"** · `MAIN` (short) · CE 5.154.1–14
 - Lines (CE): Yudhiṣṭhira: "Move among the armies … your first battle will be with the grandfather" (154.7, sense). Seven commanders (154.10–11); over all Dhṛṣṭadyumna, who rose from the lit fire for Droṇa's end (154.12, sense); lord over the commanders Arjuna; his guide and the holder of his horses, Janārdana (154.13–14).
+- Film: C22.3.
 
 **UD-12-04 · Balarāma will not watch** · `MAIN` · CE 5.154.15–34
 - He comes with Akrūra, Gada, Sāmba, Pradyumna: blue silk, like Kailāsa's peak, a playing lion's walk, eyes red at the edges with wine (154.15–18). All rise (154.19). He bows to the two old kings (154.22).
 - Lines (CE): Balarāma: "There will be this very terrible, dreadful ruin of men; I think it is surely fate, it cannot be passed over" (154.24, sense). "In private, king, I said to Vāsudeva again and again: 'Keep to the same conduct with our kin, Madhusūdana'" (154.27, sense). "As the Pāṇḍavas are to us, so is king Duryodhana" (154.28, sense). "Both these heroes are my pupils, both skilled in the fight with the mace; my love is equal for Bhīma and for king Duryodhana" (154.32, sense). "So I shall go to serve the tīrthas of the Sarasvatī; I cannot look on while the Kauravas perish" (154.33, sense).
 - ⚠ Not CE: "Fight, son of Pṛthā, on Bhīma's side" and such partings.
 - Film: plant for 3A (9.33 ff.).
+- Film: C22.4.
 
 **UD-12-05 · Rukmin, whom nobody wants** · `EXT` with a `MAIN` minute · CE 5.155
 - His bow Vijaya, his city Bhojakaṭa, his sun-coloured banner (155.1–18). Lines (CE): Rukmin: "I am here to help you in battle, Pāṇḍava, if you are afraid" (155.21, sense). Arjuna, with a smile like a friend's (155.24): "When I fought the mighty gandharvas at the cattle march, hero, who was my friend and helper then?" (155.25, sense). "How could one like me say 'I am afraid', a word that takes away fame, even to the thunderbolt-bearer himself?" (155.32, sense). Duryodhana refuses him too (155.34–35). Two kept out of this battle: Rohiṇī's son and Rukmin (155.36).
 - Film: light, one minute; the list of Arjuna's single fights recalls 1A and 1B.
+- Lines (CE), added for C22: Arjuna: "I am not afraid, long-armed one, and I need no helper; go elsewhere or stay, as you wish and as it suits" (155.33).
+- Film: C22.5.
 
 **UD-12-06 · "My mind sees the faults, and turns back"** · `MENTION` · CE 5.156
 - Lines (CE): Dhṛtarāṣṭra: "My mind does see the faults, Sūta; but when it comes to Duryodhana it turns back again" (156.6, sense). Sañjaya: a man who comes to harm by his own act has no right to blame fate or time (156.8–9, sense); like a wooden machine, he is pulled in three ways (156.14–15).
 - Film: the frame of book 6 begins here: the blind king and the man who will see for him.
+- Film: C22.6. One Hindi with 39.7: "फिर पलट जाती है".
 
 **UD-12-07 · Ulūka is sent: "be a man"** · `MAIN` · CE 5.157
 - Lines (CE): Duryodhana: "Ulūka, son of the gambler, go to the Pāṇḍavas and the Somakas; go, and say my word in Vāsudeva's hearing" (157.3–4, sense). "Remember your anger, the taking of the kingdom, the living in the forest, and Draupadī's pain, Pāṇḍava, and be a man" (157.6). "That for which a kṣatriya woman bears a child, its time has come" (157.7, sense). To Bhīma: "What you swore in the hall when you had no power: let Duḥśāsana's blood be drunk, if you can" (157.17, sense). "The weapons have been blessed, Kurukṣetra has no mud, your horses are fed, your fighters paid: fight tomorrow, with Keśava" (157.18).
 - Film: 157.7 is **Kuntī's** message (135.9) in the enemy's mouth. "Be a man" here is a plain taunt; no joke is added.
+- Film: C23.1.
 
 **UD-12-08 · Ulūka speaks: "blameless Kṛṣṇā set you free"** · `MAIN` · CE 5.158
 - Lines (CE): Ulūka: "You know the words of envoys: I say what I was told; hearing Duryodhana's message, you should not be angry" (158.2, sense). Yudhiṣṭhira: "You have nothing to fear, Ulūka; speak, free of worry, the mind of greedy, short-sighted Dhṛtarāṣṭra's son" (158.3).
 - Lines (CE): Duryodhana (through Ulūka): "I know you have Vāsudeva for a helper; I know the Gāṇḍīva is as tall as a palm; I know there is no fighter like you; and knowing it, I take your kingdom" (158.25). "Where was your Gāṇḍīva then, when you were won as a slave at dice? Where was Bhīmasena's strength then, Phalguna?" (158.28, sense). "Not by Bhīmasena with his mace, nor by Pārtha with the Gāṇḍīva, were you set free then, but by blameless Kṛṣṇā" (158.29, sense). "A thousand Vāsudevas, a hundred Phalgunas, meeting me, whose arrows do not fail, will run to the ten quarters" (158.36, sense).
 - Film: the CE's plainest witness that Draupadī saved them (2.63), and it comes from Duryodhana.
+- Film: C23.2. The insult of 157.16 and that of 158.31 are not spoken.
 
 **UD-12-09 · The answers: Kṛṣṇa, Arjuna** · `MAIN` · CE 5.159–5.160
 - Pricked like snakes, they cannot stay on their seats (159.1–3). Bhīma looks up at Keśava from under his brows (159.4). Lines (CE): Kṛṣṇa, smiling: "Go quickly, gambler's son, and tell Suyodhana: the word is heard, the meaning is taken; let it be as you think" (159.6, sense). "You think, fool: 'Janārdana will not fight; the Pārthas chose him as a driver'; and you are not afraid" (159.8, sense). "Even that could be, at the last hour: that I should burn all the kings in anger, as fire burns grass" (159.9). "If you fly up through the three worlds, or go into the ground, there and there, at dawn, you will see Arjuna's chariot before you" (159.11, sense). "And what you think, that Bhīmasena roared in vain: take it that Duḥśāsana's blood is drunk today" (159.12, sense).
 - Lines (CE): Arjuna: "You have consecrated for death the wise old man who wants the good of all kings, who has mastered his senses, and you boast" (160.6, sense). "Him on whose strength you boast, Dhṛtarāṣṭra's son, Bhīṣma, I will kill first, while all the bowmen look on" (160.8, sense). "Keśava does not promise a second time; I speak the truth: all of it will come true" (160.23, sense).
 - Duryodhana orders the armies yoked before sunrise; messengers ride (160.26–29).
 - Film: Arjuna vows Bhīṣma's death in public **before** 6.23: the interval gains by it.
+- Lines (CE), added for C23: Arjuna: "We know what is in your mind, stainer of your house: 'The Pāṇḍavas will not kill Gāṅgeya, for pity'" (160.7): Duryodhana's guess, which 6.23 nearly proves right.
+- Film: C23.3; the messengers in C23.4.
 
 **UD-12-10 · Dhṛṣṭadyumna gives each his man** · `MAIN` (short) · CE 5.161
 - Arjuna to the Sūta's son, Bhīma to Duryodhana, Śikhaṇḍin to Bhīṣma, Sahadeva to Śakuni, Droṇa to himself (161.5–10).
 - Film: a graphic of faces. CE knot with 5.56; use this one.
+- Film: C23.4.
 
 **UD-12-11 · Bhīṣma counts our side** · `MENTION` with two `MAIN` beats · CE 5.162–5.164
 - Lines (CE): Bhīṣma: "Having bowed to Kumāra, the general, spear in hand, I shall be your general today: there is no doubt of it" (162.7, sense). He numbers Duryodhana's *ratha*s and *atiratha*s: Kṛtavarman, Śalya, Bhūriśravas, Jayadratha, Bhagadatta and the rest (162.19–164.38); the boys Lakṣmaṇa and Duḥśāsana's son (163.14–16).
 - `MAIN`: Aśvatthāman: "He has one great fault, bull of the Bhāratas, for which I hold him neither a ratha nor an atiratha: life is too dear to him; the brahmin always wants to live" (164.7–8, sense). Droṇa: will never kill Pārtha; he looks on him as more than his son (164.14–17, sense).
 - Film: the first is the plant for book 10.
+- Film: C24.1. "The brahmin always wants to live" (164.8): his curse at the end is three thousand years (10.16.10).
 
 **UD-12-12 · "Half a ratha"** · `MAIN` · CE 5.165.1–5.166.13
 - Lines (CE): Bhīṣma: "This your dear friend, who always spurs you on to fight the Pāṇḍavas, king, harsh, boastful, low" (165.3–4, sense): he has lost his armour and his earrings, and is always soft of heart; for Rāma's curse and the brahmin's word I hold him half a *ratha* (165.5–6, sense). Droṇa: so it is (165.7–8).
 - Lines (CE): Karṇa: "Grandfather, you cut me with arrows of words as you like, though I have done no wrong, out of hatred, at every step" (165.9–10, sense); "and I bear it all for Duryodhana's sake" (165.10, sense). "While Gāṅgeya lives, king, I will not fight at all; when Bhīṣma is killed I shall fight with all the great chariot-fighters" (165.27, sense).
 - Lines (CE): Bhīṣma: "At such a time, one that makes the hair stand, I must make no split between us; that is why you live, Sūta's son" (166.2, sense). "Fight Pārtha in battle, with whom you vie; I shall see you, evil mind, come out of that battle" (166.9, sense). Duryodhana: "Look to me, Gāṅgeya; a great work stands before us" (166.10, sense).
+- Lines (CE), added for C24: Karṇa: "Who, among kings who are his equals, would do such a killing of a man's fire, wanting to split them in the battle, as you do under the name of telling our merits?" (165.13): *tejovadha*, which Bhīṣma owns to at 6.117.10.
+- Film: C24.1.
 
 **UD-12-13 · Bhīṣma counts theirs; the arms sink** · `MAIN` (short) · CE 5.166.14–39
 - The king like fire (166.16); Bhīma worth eight *ratha*s (166.17); the twins; all five like sāla trunks, a span taller than other men (166.20). They beat you all as children at running, at hitting the mark, at eating, at throwing dust (166.24). Arjuna, red-eyed, with Nārāyaṇa beside him: there is none like him in either army (166.28–29).
 - Lines (CE): Bhīṣma: "I could go against Dhanaṃjaya, or the teacher; there is no third chariot-fighter in the two armies, king, who could" (166.36, sense). The kings hear it, and their thick arms with golden bands sink down (166.38–39).
 - Film: a reaction shot written by the CE. 166.24 recalls 1.119.15.
+- Film: C24.2.
 
 **UD-12-14 · "I will not kill Śikhaṇḍin"** · `MAIN` (short) · CE 5.167–5.169
 - Draupadī's five, Uttara, Abhimanyu equal to Arjuna or Vāsudeva (167.1–3); Sātyaki; old Virāṭa and Drupada (167.4–14); Śikhaṇḍin (168.1–3), Dhṛṣṭadyumna (168.4–5) and the rest; Ghaṭotkaca (169.6–7).
 - Lines (CE): Bhīṣma: "I will hold back all these kings wherever I see them, Bhārata" (169.15, sense); "but the Pāñcāla's Śikhaṇḍin I would not kill, long-armed one, though I see him with raised arrow, fighting against me in battle" (169.16, sense). "The world knows how I gave up the kingdom I had got, to do my father's pleasure, firm in brahmacarya" (169.17, sense). "I made my vow as Devavrata known among all kings; I would never kill a woman, nor one who was a woman before" (169.19, sense). "Śikhaṇḍin was a woman before, king; you may have heard it. He was a girl, and became a man, Bhārata; I will not fight with him" (169.20, sense). "All the other kings whom I meet in battle I will kill, bull of the Bhāratas; but not Kuntī's sons, king" (169.21, sense).
+- Film: C24.3.
 
 ## Act 13 · Ambā and Śikhaṇḍin, told by Bhīṣma before all the kings (CE 5.170–5.193)
 
@@ -1120,22 +1149,28 @@ In the film this act is one short told mirror (3–6 minutes): Bhīṣma's voice
 
 **UD-13-01 · "Why will you not kill him?"** · `MAIN` (short) · CE 5.170.1–5
 - Lines (CE): Duryodhana: "Why, best of the Bhāratas, would you not kill Śikhaṇḍin, seeing him with raised arrows, a killer, in the battle?" (170.1, sense). Bhīṣma: "Hear, Duryodhana, with these kings, the story of why I shall not kill Śikhaṇḍin when I see him in the battle" (170.3, sense).
+- Film: C24.3.
 
 **UD-13-02 · The girl on the chariot** · `EXT` with a `MAIN` image · CE 5.170.6–22
 - Three girls of Kāśi (170.9–10); he lifts them onto the one chariot; their price was valour (170.13). Lines (CE): Bhīṣma (then): "Bhīṣma, Śaṃtanu's son, takes the girls; try, all you kings, with all your strength, to free them" (170.13–14, sense). He throws down the banners with single arrows, laughing (170.19–20).
 - Film: 1A's A05 from the other side: the same act, now with **her** face in the frame.
+- Lines (CE), added for C24: Bhīṣma (then): "By force I take them, lords of men, while you look on" (170.14): *miṣatām*, as in Arjuna's vow (160.8).
+- Film: C24.4.
 
 **UD-13-03 · "Before this I had chosen Śālva"** · `EXT` with a `MAIN` line · CE 5.171–5.172.2
 - Lines (CE): Ambā: "Bhīṣma, you know dharma, and are skilled in all the books; hear my word, and do what is dharma here" (171.5, sense). "Before this I had chosen Śālva's lord in my mind as husband, and he chose me before, in secret, not known to my father" (171.6). "How will you make one who wants another live in your house, king, passing over dharma, and you a Kaurava?" (171.7, sense).
 - With Satyavatī's leave and the ministers' he lets her go (172.1–2).
 - ⚠ CE knot: in the Ādi (1.96.48) her father wished it too.
+- Film: C24.4.
 
 **UD-13-04 · Śālva: "I am afraid of Bhīṣma"** · `EXT` with a `MAIN` line · CE 5.172.3–23
 - Lines (CE): Ambā: "I have come, long-armed one, for you, great-minded king" (172.3, sense). Śālva, as if smiling: he does not want for a wife one who was another's before (172.4, sense). Ambā: "Do not say so, protector of the earth; it is not so in any way: I was not glad when Bhīṣma took me, crusher of foes; I was taken by force, weeping" (172.8–9). Śālva: "Go, go … I am afraid of Bhīṣma, fair-hipped one, and you are Bhīṣma's taking" (172.22, sense). She goes out weeping like an osprey (172.23).
+- Film: C24.4.
 
 **UD-13-05 · "The mouth of this wrong is Bhīṣma"** · `EXT` with a `MAIN` line · CE 5.173
 - Lines (CE): Ambā: "On earth there is no young woman worse off than I, without kin, cast off by Śālva" (173.1–2, sense). "Whom shall I blame: myself, or Bhīṣma who is hard to approach, or my foolish father who made my svayaṃvara?" (173.3, sense). "In every way a man gets what is in his share; but the mouth of this wrong is Bhīṣma, Śaṃtanu's son" (173.7, sense). "On him, I see, I must take payment, by tapas or by war" (173.8, sense).
 - Night among ascetics; Śaikhāvatya, the old teacher (173.9–18).
+- Film: C24.4.
 
 **UD-13-06 · Her mother's father takes her on his lap** · `EXT` · CE 5.174–5.175.12
 - The ascetics: go to your father (174.1–10). She cannot: she would be despised among her kin (174.11–13). Hotravāhana, her mother's father, gets up trembling and takes her on his lap (174.17). Lines (CE): Hotravāhana: "Do not go to your father's house, good child; I am your mother's father; I shall cut your pain; stay with me, little daughter" (174.20–21, sense). Go to Rāma Jāmadagnya (174.22–23).
@@ -1143,6 +1178,7 @@ In the film this act is one short told mirror (3–6 minutes): Bhīṣma's voice
 **UD-13-07 · Akṛtavraṇa: "which of the two griefs?"** · `EXT` · CE 5.175.13–5.176.14
 - Akṛtavraṇa: Rāma will be here at dawn (175.13). Which of the two should be paid back? (176.1–3) Lines (CE): Ambā: "I was taken away by Bhīṣma, lord, without his knowing; for Bhīṣma did not know, brahmin, that my mind had gone to Śālva" (176.5).
 - Film: the fairest line of the story, and it is hers.
+- Film: C24.5, one line.
 
 **UD-13-08 · Rāma comes; "kill Bhīṣma"** · `EXT` · CE 5.176.15–5.177.24
 - Burning with light, among pupils, bow, sword and axe (176.16–17). She touches his feet and weeps (176.23–25). Lines (CE): Rāma: "As you are to Sṛñjaya, so you are to me, king's daughter; say what pain is in your mind; I shall do your word" (176.26, sense). Ambā: "While the Bhārata was carrying me off, lord, this resolve came into my heart: I would have the man of the great vow killed" (176.41, sense). Rāma remembers his vow; he will first ask gently (177.12–19). To Kurukṣetra, on the Sarasvatī (177.22–24).
@@ -1151,20 +1187,24 @@ In the film this act is one short told mirror (3–6 minutes): Bhīṣma's voice
 - Bhīṣma goes with joy to meet him (178.2). Lines (CE): Rāma: "With what thought, Bhīṣma, did you bring the Kāśi king's daughter then, who did not want it, and then let her go again?" (178.5, sense). Bhīṣma: "I could not give her to my brother in any way, brahmin" (178.9, sense). "Not from fear, not from pity, not from love of gain, nor of any wish would I leave the dharma of the kṣatriya: that is the vow I have taken" (178.11, sense). "What is the reason that you want to fight with me? As a child the four-fold science of the bow was taught to me by you; I am your pupil, Bhārgava" (178.15–16, sense). Rāma: "You know me for your guru, Bhīṣma, and you do not take this daughter of the Kāśi king to please me, Kaurava" (178.17, sense).
 - Marutta's verse: even a guru gone wrong must be corrected (178.24). "Come to Kurukṣetra" (178.32–34).
 - ⚠ 178.21 is a hard general line about women: in the CE, not for the screen.
+- Film: C24.5, as an image.
 
 **UD-13-10 · All in white; Gaṅgā scolds her son** · `EXT` with a `MAIN` image · CE 5.179
 - The silver chariot, white horses, white armour, white bow, white parasol, white clothes, white turban, white ornaments (179.10–14).
 - His mother comes in her own form. Lines (CE): Gaṅgā: "What is this that you want to do?" (179.22). "Do not, my son, be so stubborn with a brahmin, king: to want to fight with Jāmadagnya in battle", she scolds him (179.24, sense). She begs Rāma too (179.28–29). For two verses the CE has Sañjaya speak (179.30–31).
 - Film: source of Bhīṣma's **white war look** (BHS_D).
+- Film: C24.5, as an image.
 
 **UD-13-11 · "The earth is my chariot"; he asks for a blessing** · `EXT` with a `MAIN` image · CE 5.180
 - Lines (CE): Rāma: "The earth is my chariot, Bhīṣma; the Vedas are my yoke-beasts, like good horses; the wind is my driver; the mothers of the Vedas are my armour" (180.3–4, sense). After three flights of arrows Bhīṣma gets down, lays by his bow, goes to him on foot and bows (180.12–13). Lines (CE): Bhīṣma: "I shall fight with you, Rāma, in battle, you who are greater than I, my guru, of dharma way; wish me victory, lord" (180.14, sense). Rāma: "So must a man do who wants to rise, best of the Kurus" (180.15, sense). "I would have cursed you, if you had not come to me so, lord of the people" (180.16, sense). "But I do not wish you victory; I stand here to beat you. Go, fight by dharma; I am pleased with your conduct" (180.17, sense).
 - Then the arrows; he stops for that day out of pity: shame on war, shame on the kṣatra (180.36–38, sense).
 - Film: **the pair of 6.41**, one generation down: the same framing, the same Hindi.
+- Film: C24.5. Rāma will not wish him victory (180.17); at 6.41.34 Bhīṣma wishes it to Yudhiṣṭhira.
 
 **UD-13-12 · Days of battle; held in the sky by eight** · `EXT` with a `MAIN` image · CE 5.181–5.183
 - Weapon against weapon; he faints, he throws Rāma down; the Kāśi girl runs to hold Rāma (181.14–26). Spears like suns (182). His driver and dear friend is killed (183.3–5). He falls and does not touch the ground: eight brahmins like fire hold him in the sky and sprinkle him with water (183.11–14). His mother stands on his chariot and has held his horses (183.15–16). Lines (CE): the eight: "Do not be afraid; may it be well with you" (183.14, sense). So morning after morning, twenty-three days (183.27).
 - Film: **plant for 6.114**: he falls and does not touch the ground. One image, twice.
+- Film: C24.5.
 
 **UD-13-13 · The sleep-weapon, not used** · `EXT` · CE 5.184–5.186
 - At night he asks the gods (184.1–5). The eight in a dream: "Get up; do not be afraid, Gāṅgeya; you have nothing to fear; we guard you, tiger of men, for you are our own body" (184.9, sense); they remind him of the weapon he knew in an earlier body, the sleep-giver (184.11–12).
@@ -1174,11 +1214,14 @@ In the film this act is one short told mirror (3–6 minutes): Bhīṣma's voice
 **UD-13-14 · She goes alone; the crooked river** · `EXT` with a `MAIN` line · CE 5.187
 - Lines (CE): Rāma: "This is my highest power, this is my highest strength; go where you wish, good lady" (187.3, sense). Ambā: "Lord, it is as you have said: this Bhīṣma, of noble mind, cannot be beaten in battle even by gods" (187.6, sense). "And I shall not go to Bhīṣma again in any way" (187.8, sense). "I shall go there, tapas-rich one, where I myself can bring Bhīṣma down in battle" (187.9, sense).
 - Spies bring him word every day (187.13); he is low and shaken (187.14). Twelve years of tapas on the Yamunā (187.18–22). Gaṅgā rises: "You walk crooked, lady" (187.33): she will be a crooked river, dry for eight months. By her tapas half of her is a river, half a girl (187.39–40).
+- Film: C24.6.
 
 **UD-13-15 · "For Bhīṣma's killing"** · `EXT` with a `MAIN` line · CE 5.188
 - Lines (CE): Ambā: "My vow is for his killing, not for worlds, you whose wealth is tapas; when I have killed Bhīṣma I shall find peace: that is my resolve" (188.3, sense). The trident-bearer: "You will kill him" (188.8, sense). "You will kill Bhīṣma in battle, and you will get manhood; and you will remember all this when you have gone to another body" (188.12, sense). "Born in Drupada's family you will be a great chariot-fighter" (188.13, sense).
 - She says "for Bhīṣma's killing" and goes to the fire (188.16–18).
 - Film: **never shown as an act**: her face, the word, light on the river. A help-line card where the series shows this part.
+- Lines (CE), added for C24: Ambā: "For Bhīṣma's killing" (188.18).
+- Film: C24.6; nothing of the end is shown.
 
 **UD-13-16 · A daughter named a son** · `EXT` · CE 5.189–5.191
 - Drupada asks Śaṃkara for a son to pay back Bhīṣma; he is told: a child who is woman and man (189.3–6). A girl is born; the queen says a son (189.12–14). Lines (CE): Bhīṣma: "I alone knew it, by a spy, and by Nārada's word, by the god's word, and by Ambā's tapas" (189.18, sense). She is Droṇa's pupil in arms (190.1). They ask for the daughter of Daśārṇa's king (190.8–10); the truth comes out; the king threatens to pull Drupada up by the root (190.14–23). Drupada, afraid, tries to look clean (191.10–20).
@@ -1190,12 +1233,14 @@ In the film this act is one short told mirror (3–6 minutes): Bhīṣma's voice
 - "Because of me these two are in pain" (192.17–18, sense). She goes into a forest people avoid; the house of Sthūṇākarṇa, honey-eyed (192.19–23). Lines (CE): Sthūṇa: "I will do it. I am a follower of the lord of wealth, a giver of boons, king's daughter; I will give even what is not to be given: say what you want" (192.25, sense). Śikhaṇḍinī: "By your grace, yakṣa, let me be a man without blame" (192.29, sense).
 - For a time he gives her his manhood and takes her womanhood (193.2–8). Drupada is saved; Daśārṇa's king goes home (193.9–28).
 - Film: no method of self-harm; she sits down in a frightening house and does not leave.
+- Film: C24.7.
 
 **UD-13-19 · He keeps his word; Kubera's curse** · `EXT` with a `MAIN` image · CE 5.193.30–66
 - Kubera, angry, makes the exchange stand until Śikhaṇḍin's death in battle (193.41–46). On the day agreed Śikhaṇḍin comes back. Lines (CE): Śikhaṇḍin: "I have come, lord" (193.49). Sthūṇa: "I am pleased", again and again (193.49), and tells him to go and live as he likes (193.51–52).
 - He learns the four-fold science of the bow from Droṇa, with all of them (193.56–57). Spies who looked like idiots, blind men and deaf men told Bhīṣma (193.58).
 - Lines (CE): Bhīṣma: "The eldest daughter of the Kāśi king, known as Ambā, is born in Drupada's house, bull of the Bhāratas: Śikhaṇḍin" (193.60). "If he comes to me, bow in hand, wanting to fight, I would not look at him even for a moment, nor strike him" (193.61, sense). "If Bhīṣma killed a woman he would kill himself" (193.65, sense). Duryodhana thinks a moment, and finds it fit for Bhīṣma (193.66).
 - Film: he has said aloud how he can be killed.
+- Film: C24.7 and C24.8. "I would not **look** at him even for a moment" (193.61): the film's word.
 
 ## Act 14 · How long? The last night and the march (CE 5.194–5.197)
 

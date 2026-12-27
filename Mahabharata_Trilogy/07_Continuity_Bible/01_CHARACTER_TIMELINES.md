@@ -386,7 +386,7 @@ These people have one look, or two far apart. The window is what matters.
 | DHD_A | 1.155.37 – 1.155.50 | 19 | ~17 | Diadem, armour, sword, bow: out of the fire (1.155.38) |
 | DHD_C | 1.155.51 – 5.195 | 19 to 54 | 17–52 | The prince; no armour at court |
 | DHD_B | 5.149.47 – 10 | 55 | ~53 | The war |
-| SKH_A | 5.189.13 – 5.193.29 | 23 | ~18 | She is dressed as a king's son (5.189.13–17; 5.190.1), never as a princess |
+| SKH_A | 5.189.13 – 5.193.59 | 23 | ~18 | She is dressed as a king's son (5.189.13–17; 5.190.1), never as a princess. After the exchange (5.193.8) the same clothes and the same face, now a man |
 | SKH_B | 4.67.17 – 10 | 54 to 55 | 49–50 | |
 | YAJ_A | 1.155.1 – 1.155.52 | — | 60 | |
 | UPY_A | 1.155.1 – 1.155.52 | — | 50 | |
