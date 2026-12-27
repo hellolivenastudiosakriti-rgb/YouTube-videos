@@ -818,57 +818,74 @@ UD-08-07 · Title · TAG · CE ref
 
 **UD-09-14 · "I am not my own man"** · `MAIN` (short) · CE 5.122.1–4
 - Lines (CE): Dhṛtarāṣṭra: "Lord, it is as you say, Nārada; I too wish it so, but I am not the master, lord" (122.1). To Kṛṣṇa: "I am not my own man, father; what is done is not dear to me. Try, long-armed Kṛṣṇa, to win over my fool Duryodhana" (122.3–4, sense).
+- Film: C16.1.
 
 **UD-09-15 · Kṛṣṇa to Duryodhana: half the kingdom, and you yuvarāja** · `MAIN` · CE 5.122.5–61
 - In a soft voice (122.5). Lines (CE): Kṛṣṇa: "Born of a house of very wise men, you should do well; you are learned, of good conduct, with every good quality" (122.7, sense). "What wonder was heard in Virāṭa's city, of one against many: that is proof enough" (122.53, sense). "Look at your sons, your brothers, your kinsmen: let these best of the Bhāratas not perish because of you" (122.57, sense). "Let the Kauravas be left over; let this house not be beaten down; let them not call you the killer of your house, your fame lost, lord of men" (122.58, sense). "You they will set up as yuvarāja, and your father Dhṛtarāṣṭra, lord of the people, as great king" (122.59, sense). "Do not scorn, friend, the Fortune that is coming, that stands ready; give half to the Pārthas and win great Fortune" (122.60, sense).
 - Film: in the hall the offer is **half**; at 5.148.14–16 Kṛṣṇa tells the brothers he came down to five villages at the end. Both CE.
+- Film: C16.1.
 
 **UD-09-16 · The elders ask; Vidura grieves for the old two** · `MAIN` · CE 5.123
 - Bhīṣma: take Keśava's word; do not be the killer of your house (123.2–8). Droṇa: those who spur you on will hang the enmity on another's neck in the battle (123.13, sense).
 - Lines (CE): Vidura: "Duryodhana, I do not grieve for you, bull of the Bhāratas; I grieve for these two old ones, Gāndhārī and your father" (123.19, sense). "They will wander with no one to care for them, with you, their evil-hearted keeper, their friends killed, their counsellors killed, like two birds with cut wings" (123.20, sense).
 - Dhṛtarāṣṭra: go with Keśava to Yudhiṣṭhira (123.22–27, sense).
+- Film: C16.2.
 
 **UD-09-17 · The peace that never was** · `MAIN` · CE 5.124
 - Bhīṣma and Droṇa, sharing one grief, speak together: while the two Kṛṣṇas are not yet armed, while Gāṇḍīva still lies … **let the slaughter rest** (124.2–11, a refrain).
 - Lines (CE): Bhīṣma and Droṇa: "Let Yudhiṣṭhira, Dharma's king, that elephant of kings, take you in his two arms as you bow your head" (124.12, sense). "Let him lay on your shoulder, for peace, the right arm marked with the signs of banner, goad and flag" (124.13, sense). "Let him stroke your back, as you sit, with that jewelled hand of red fingers" (124.14, sense). "Let long-armed Wolf-belly, broad as a śāla, embrace you and speak to you gently, for peace" (124.15, sense). "When those three, Arjuna and the twins, greet you, smell their heads and speak to them with love, king" (124.16, sense). "When they see you with your brothers, the heroes, Pāṇḍu's sons, let the kings shed tears of joy" (124.17, sense).
 - Film: `[DESIGN]`: shot once, in warm light and silence: the only thing in the film that does not happen. Every gesture is in the verse.
+- Lines (CE), added for C16: 124.2; 124.3 (the refrain).
+- Film: C16.2.
 
 **UD-09-18 · Duryodhana's answer: "one should only stand up"; the needle** · `MAIN` · CE 5.125
-- Lines (CE): Duryodhana: "You blame only me, Madhusūdana, without a cause, speaking with love of the Pārthas" (125.2–3, sense). "I look, and I see no fault of my own, tamer of foes, not even a very small one" (125.5, sense). "We shall not bow for fear of any dreadful deed or word, not even to Indra" (125.12, sense). "This is our first duty as kṣatriyas, Janārdana: that we should lie in battle on a bed of arrows" (125.16, sense). "One should only stand up, never bend; to stand up is manhood; one should rather break where there is no joint than bow here to anyone" (125.19). "As much of our ground, Mādhava, as the point of a sharp needle can pierce, even so much is not to be given up by us to the Pāṇḍavas" (125.26, sense).
+- Lines (CE): Duryodhana: "You blame only me, Madhusūdana, without a cause, speaking with love of the Pārthas" (125.2–3, sense). "I look, and I see no fault of my own, tamer of foes, not even a very small one" (125.5–6, sense). "We shall not bow for fear of any dreadful deed or word, not even to Indra" (125.12, sense). "This is our first duty as kṣatriyas, Janārdana: that we should lie in battle on a bed of arrows" (125.16, sense). "One should only stand up, never bend; to stand up is manhood; one should rather break where there is no joint than bow here to anyone" (125.19). "As much of our ground, Mādhava, as the point of a sharp needle can pierce, even so much is not to be given up by us to the Pāṇḍavas" (125.26, sense).
 - Film: "a bed of arrows" is said in **Bhīṣma's** hearing: plant for 6.114–117.
+- ⚠ Two smallest things: his fault, "not even a very small one" (125.6 *susūkṣmam api*), and the needle's point (125.26).
+- Film: C16.3.
 
 **UD-09-19 · Kṛṣṇa: "you will get the hero's bed"** · `MAIN` · CE 5.126.1–20
 - Laughing, his eyes rolling with anger (126.1). Lines (CE): Kṛṣṇa: "You will get the hero's bed, you will have that wish; be steady, with your counsellors: there will be a great slaughter" (126.2). "What you think, fool, 'I have done no wrong to the Pāṇḍavas': know it all, kings" (126.3, sense).
 - He tells it: the dice planned with Saubala out of envy (126.4–7); Lines (CE): "Who else could so wrong a kinsman's wife, bring her to the hall and speak to Draupadī as you did?" (126.8, sense). Vāraṇāvata: he tried to burn them, children, with their mother (126.12–13); Ekacakrā (126.14); poison, snakes, ropes (126.15).
 - Film: the recap of 1A in the villain's own hall: one-second images from A10, A16, A17, A32–A33.
+- Lines (CE), added for C16: Kṛṣṇa 126.13.
+- Film: C16.4.
 
 **UD-09-20 · Duḥśāsana warns; the walk-out; Bhīṣma: "ripe for Time"** · `MAIN` · CE 5.126.21–32
 - Lines (CE): Duḥśāsana: "If you do not make peace with the Pāṇḍavas by your own wish, king, the Kauravas, I think, will bind you and give you to Kuntī's son" (126.22). "Vaikartana, you and me: these three Bhīṣma will hand over to the Pāṇḍavas, bull among men, and Droṇa, and your father" (126.23). Duryodhana goes out, sighing like a great snake (126.24–25); his brothers, counsellors and all the kings follow (126.26–27).
 - Lines (CE): Bhīṣma: "This whole kṣatriya race, I think, Janārdana, is ripe for Time; for all the kings, with their counsellors, have followed him in their folly" (126.31).
+- ⚠ Bonds: 1.119.34 (creepers round Bhīma), 5.86.13 ("I will bind Janārdana"), 126.22 ("they will bind you"), 126.47 ("bind him").
+- Film: C16.4.
 
 **UD-09-21 · "Bind him": Kaṃsa's precedent** · `MAIN` · CE 5.126.33–49
 - Lines (CE): Kṛṣṇa: "This is the great wrong of all the Kuru elders, that you do not hold down by force this fool of a king in his lordship" (126.33). How the Yādavas left Kaṃsa and he killed him (126.36–39); how Dharma bound the Daityas and gave them to Varuṇa (126.40–46). "So bind Duryodhana, and Karṇa, and Śakuni son of Subala, and Duḥśāsana, and give them to the Pāṇḍavas" (126.47). "For the family one should give up one man, for the village a family; for the land a village, for the self one should give up the earth" (126.48). "Bind Duryodhana, king, and make peace with the Pāṇḍavas; let not the kṣatriyas perish because of you, bull of the kṣatriyas" (126.49).
 - Film: 126.48 = 2.55.10 = 5.37.16 = Vidura at his birth (1.107.32): the same Hindi.
+- Film: C17.1; the birth-night of 1A (1.107.33) comes back for two seconds.
 
 **UD-09-22 · Gāndhārī: "it is you who are most to blame"** · `MAIN` · CE 5.127.1–16
 - Lines (CE): Dhṛtarāṣṭra to Vidura: "Go, father, bring wise, far-seeing Gāndhārī here; with her I will win over the evil-minded one" (127.2, sense).
 - Lines (CE): Gāndhārī: "Bring that sick son of mine, who longs for the kingdom, quickly" (127.9–10, sense). To her husband: "It is you who are much to blame here, Dhṛtarāṣṭra, fond of your son: you know his evil, and you follow his mind" (127.11). "For giving the kingdom to a fool, a child, wicked and greedy, with bad friends, Dhṛtarāṣṭra eats the fruit" (127.13, sense).
+- Film: C17.2.
 
 **UD-09-23 · Gāndhārī to her son: "there is no good in war"** · `MAIN` · CE 5.127.17–53
 - He comes in, wanting his mother's word, his eyes copper with anger, sighing like a snake (127.17).
 - Lines (CE): Gāndhārī: "Duryodhana, my son, little son, hear this word of mine, for the good of you and yours, and for joy in time to come" (127.19, sense). "Desire and anger, king, like two big fish in a net of small holes, tear wisdom to pieces" (127.30, sense). "There is no good in war, child, no dharma and no gain; how then happiness? And victory is not always there: do not set your mind on war" (127.39). "Half the earth is enough for you to live on with your ministers" (127.43, sense). "Enough of this wrong of thirteen years; quench it, wise one; it is fed by desire and anger" (127.46, sense). "You think, fool, 'Bhīṣma, Droṇa, Kṛpa and the others will fight with all their strength': that will not be today" (127.50, sense). "The kingdom, the love, the place are equal for them in you and in the Pāṇḍavas, who have mastered themselves; and dharma is more" (127.51, sense). "From fear for the king's bread they may give up their lives; they will not be able to look king Yudhiṣṭhira in the face" (127.52, sense). "It is not from greed, child, that men are seen to win wealth; enough of greed, child; make peace, bull of the Bhāratas" (127.53, sense).
 - Film: the blindfold woman's one long speech before the war: full scene. It is what makes book 11 hurt.
+- Film: C17.3. *putraka* (127.19) is also Kuntī's word at 130.5: one Hindi, "मेरे बच्चे". 127.30 = 5.34.63 (Vidura's night). 127.52 *rājapiṇḍa* answers Yudhiṣṭhira at 3.37.14.
 
 **UD-09-24 · The plot; Sātyaki reads faces** · `MAIN` · CE 5.128.1–16
 - He slights her word and goes back to the four (128.1–3). Lines (CE): Duryodhana and the others: "Before this quick-acting Janārdana, together with king Dhṛtarāṣṭra and Śāṃtanava, seizes us" (128.4), "we ourselves will hold Hṛṣīkeśa by force today, tiger among men, as Indra held Virocana's son" (128.5, sense). "So here itself we will bind this quick-acting Keśava, though Dhṛtarāṣṭra cries out, and fight our enemies" (128.8).
 - Sātyaki, who reads signs, knows it at once; he goes out with Hārdikya and tells Kṛtavarman to yoke the army and stand mailed at the hall's door (128.9–11). He goes in like a lion into a mountain cave and tells it, almost smiling (128.12–14). Lines (CE): Sātyaki: "These dull-witted men want to seize the lotus-eyed one, as children and idiots would a blazing fire with a cloth" (128.16, sense).
 - Film: **Kṛtavarman guards Kṛṣṇa's door here** and will stand on the other side in the war, and in the night of book 10.
+- Lines (CE), added for C17: Sātyaki to Kṛtavarman: "Yoke the army, quickly. Stand at the hall's door in mail, in battle order, until I tell this to Kṛṣṇa" (128.10–11).
+- Film: C17.4. He has already given Duryodhana an army (5.7.29; 5.19.17).
 
 **UD-09-25 · "The moon is hard to touch with the hand"** · `MAIN` · CE 5.128.17–52
 - Vidura: like moths and a fire (128.20). Lines (CE): Kṛṣṇa: "King, if in their anger they would hold me by force, let these hold me, or I them; give leave, lord of the earth" (128.24). "I could hold all of these in their anger; but I would not do a blamed and evil deed in any way" (128.25). "Let it be, king, as this Duryodhana wishes; I give leave to all of them, Bhārata" (128.29, sense).
 - He is brought in again (128.30–33). Lines (CE): Dhṛtarāṣṭra: "You want, fool, him whom even the gods with Indra could not take by force, as a child wants the moon" (128.37, sense). "The wind is hard to seize with the hand, the moon hard to touch with the hand, the earth hard to carry on the head, Keśava hard to seize by force" (128.39).
 - Vidura's list: Dvivida, Nirmocana, Naraka; Pūtanā, the hill held up for the cows, Kaṃsa, Jarāsaṃdha, Śiśupāla, and more (128.41–52).
 - ⚠ Not CE: any childhood deed not on this list.
+- Film: C17.5.
 
 **UD-09-26 · The laugh of lightning** · `MAIN` · CE 5.129.1–16
 - Lines (CE): Kṛṣṇa: "'I am alone': so you think in your folly, Suyodhana, and so, very foolish, you overpower me and want to seize me" (129.2, sense). "Here are all the Pāṇḍavas, here the Andhakas and Vṛṣṇis; here the Ādityas, the Rudras, the Vasus with the great seers" (129.3, sense).
@@ -876,23 +893,28 @@ UD-08-07 · Title · TAG · CE ref
 - The kings shut their eyes, except Droṇa, Bhīṣma, Vidura, Sañjaya and the seers: to them he gave divine sight (129.12–13). Drums, a rain of flowers; the whole earth moves, the sea is stirred (129.14–15). He draws the form in (129.16).
 - ⚠ Not CE: Dhṛtarāṣṭra asking for and getting his sight (*0495); Karṇa among those who see (not named).
 - Film: **not** the Gītā form. The blind king hears the drums and feels the floor move.
+- Film: C17.6. Sañjaya is given divine sight here by Kṛṣṇa (129.13), before Vyāsa gives it (6.2.9–10).
 
 **UD-09-27 · "You have seen how much power I have over my sons"** · `MAIN` · CE 5.129.17–34
 - Taking Sātyaki and Hārdikya by the hand, he goes out, giving the circle of kings no thought, like a fire with smoke (129.17–20). Dāruka at the door with the white chariot (129.21–22).
 - Lines (CE): Dhṛtarāṣṭra: "You have seen, Janārdana, how much power I have over my sons; it is before your eyes, and nothing is hidden from you, crusher of foes" (129.25, sense). "I have no evil thought towards the Pāṇḍavas, Keśava; you know the word I spoke to Suyodhana" (129.27, sense). Kṛṣṇa, to Droṇa, Bhīṣma, Vidura, Bāhlika and Kṛpa: "This is before your eyes, what happened in the Kurus' assembly" (129.30, sense); the king says he is not the master; he takes his leave to go to Yudhiṣṭhira (129.31, sense).
 - Before the Kurus' eyes he drives to see Pṛthā, his father's sister (129.33–34).
+- Film: C17.7.
 
 ## Act 10 · Kuntī's message; Vidurā and her son; the last warning (CE 5.130–5.137)
 
 **UD-10-01 · Kuntī to Yudhiṣṭhira: "I look to another's rice"** · `MAIN` · CE 5.130
 - He bows at her feet and tells it: they are all ripe for Time (130.1–3); what shall he say in her words (130.4)?
-- Lines (CE): Kuntī: "Tell the king of dharma soul, Yudhiṣṭhira: your dharma is growing much less; do not act in vain, little son" (130.5). "Like a dull reciter of the Veda who does not understand it, your mind is worn out by lessons and looks at one dharma only" (130.6, sense). "Is Time the cause of the king, or the king the cause of Time? Have no doubt of it: the king is the cause of Time" (130.15). "This mind you walk by, neither Pāṇḍu nor I nor the grandfather ever wished for you before" (130.21, sense). "Your father's share is sunk, long-armed one; raise it up again: by peace, by gifts, by division, by the rod, by policy" (130.30, sense). "What is more painful than this, that I, without kin, look to another's rice-ball, after bearing you, joy of your friends?" (130.31). "Fight by the king's dharma; do not drown your grandfathers" (130.32, sense).
+- Lines (CE): Kuntī: "Tell the king of dharma soul, Yudhiṣṭhira: your dharma is growing much less; do not act in vain, little son" (130.5). "Like a dull reciter of the Veda who does not understand it, your mind is worn out by lessons and looks at one dharma only" (130.6, sense). "Is Time the cause of the king, or the king the cause of Time? Have no doubt of it: the king is the cause of Time" (130.15). "This mind you walk by, neither Pāṇḍu nor I nor the grandfather ever wished for you before" (130.21, sense). "Your father's share is sunk, long-armed one; raise it up again: by peace, by gifts, by division, by the rod, by policy" (130.30, sense). "What is more painful than this, that I, without kin, look to another's rice-ball, after bearing you, joy of your enemies?" (130.31). "Fight by the king's dharma; do not drown your grandfathers" (130.32, sense).
 - Film: the key to her thirteen years in Vidura's house. The other's *piṇḍa* here answers Karṇa's *piṇḍa* at 139.7.
+- Film: C18.1. He says "ripe for Time" (130.3); she answers "the king is the cause of Time" (130.15).
+- ⚠ 130.31: the e-text divides *sūtvāmitranandana* as *amitranandana*, "joy of your enemies"; Ganguli reads "of your friends". The film follows the e-text; cf. 131.4, 7.
 
 **UD-10-02 · Vidurā: "flame up, even for a moment"** · `EXT` · CE 5.131
 - An old story (131.1): the prince Saṃjaya, beaten by the Sindhu king, lies down; his mother, well-born and famed, speaks (131.2–4). Lines (CE): Vidurā: "You are not my son, joy of my enemies, nor your father's; where have you come from?" (131.5, sense). "Get up, coward; do not lie so, beaten, giving joy to all your enemies" (131.7, sense). "Flame up, even for a moment, like a brand of tinduka wood; do not smoke like a fire of husks, without a flame, wanting to live" (131.13, sense). "To burn for a moment is better, not to smoke for long" (131.13, sense).
 - Lines (CE): the son: "What is the whole earth to you, if you do not look on me?" (131.36, sense).
 - Film: the name is **Vidurā** in the CE. For the series; the brand of wood is a trailer image.
+- Film: C18.1, one image and 131.13; the tale is S37.
 
 **UD-10-03 · "Saṃjaya by name; I do not see it in you"** · `EXT` · CE 5.132
 - Lines (CE): Vidurā: "You are Saṃjaya, 'victorious', by name; and I do not see it in you. Make your name true, my son; do not carry it in vain" (132.7, sense). "What is called poverty is dying by turns" (132.12–13, sense). "Be a far shore for us who have none, be a boat for us who have none; make a place where there is none; bring us, who are dead, back to life" (132.21, sense). "One should only stand up, never bend; to stand up is manhood; one should rather break where there is no joint than bow here to anyone" (132.38, sense).
@@ -907,6 +929,7 @@ UD-08-07 · Title · TAG · CE ref
 - To Kṛṣṇā: it is fit in her, how she has been to all her sons (135.12, sense). To Mādrī's sons: joys won by valour, even over life (135.13–14, sense).
 - Lines (CE): "The loss of the kingdom is no pain to me, nor the defeat at dice, nor my sons' going into exile" (135.16, sense). "That the tall dark one, weeping in the hall, heard harsh words: that pains me more" (135.17, sense). "Tell Pāṇḍu's hero Arjuna, best of those who bear arms: walk in Draupadī's footsteps" (135.19, sense). "Ask after the Pāṇḍavas with their sons, and Kṛṣṇā; tell them that I am well, Janārdana. Go a safe road, and guard my sons" (135.22, sense).
 - Film: 135.9 returns in **Duryodhana's** mouth at 157.7: one Hindi.
+- Film: C18.1. "Guard my sons" (135.22) stands two verses before he takes Karṇa up on the chariot (135.24).
 
 **UD-10-06 · Karṇa is taken up on the chariot** · `MAIN` (short) · CE 5.135.23–30
 - He goes out with a lion's playful step (135.23). He lets the others go, takes Karṇa up on the chariot, and drives out with Sātyaki (135.24). The Kurus whisper (135.25–26). Outside the city he talks long with him (135.27); then the horses, as if drinking the sky, bring him to Upaplavya with the sun high (135.28–30).
@@ -917,6 +940,7 @@ UD-08-07 · Title · TAG · CE ref
 - He looks sideways, face down, his brows drawn together, and says nothing at all (137.1). The two look at each other (137.2).
 - Lines (CE): Bhīṣma: "Obedient, without envy, a friend of brahmins, true to his word: that Pārtha I shall fight against; what is more painful than this?" (137.3). Droṇa: "As for my son Aśvatthāman, so is my regard for Dhanaṃjaya, king, and more; and the ape-bannered one bows to me" (137.4). "And with him, dearer to me than my son, with Dhanaṃjaya, I shall fight, standing by the kṣatriya's dharma: shame on the kṣatriya's living" (137.5). "We have given, offered, studied, and filled the brahmins with wealth; our life is gone: know that we two have done our work" (137.16, sense).
 - ⚠ CE knot: this follows Kuntī's message; the hall scene (5.123–5.127) is already over.
+- Film: C18.2. 137.3 *ato duḥkhataraṁ nu kim* = Kuntī's 130.31: one Hindi.
 
 ## Act 11 · Karṇa is asked twice; the report; the march (CE 5.138–5.151)
 

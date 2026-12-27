@@ -218,7 +218,7 @@ His armour is another clock. It is not metal and not worn: it is skin that gleam
 | VIK_A | 1.107.34 – 8 | 22 to 55 · looks 28–40 | looks 28–40 (truly 21–54) | clean, boyish | white-and-saffron silk | | Karṇa calls him childish (2.61.30–32) |
 | VIK_Z | 3.230.4 – 3.231.10 ; 4.33.1 – 4.62.11 | 52 · looks 28–40 | looks 28–40 (truly 51) | clean, boyish | bronze cuirass over white-and-saffron silk | | Karṇa escapes on his chariot (3.230.31). On Virāṭa's plain his banner is cut down (4.49.10) |
 | YUY_A | 1.107.36 – 1.123.78 | 14 to 15 | 13–14 | | plain cotton | | |
-| YUY_B | 5.150 – 17 | 55 to 91 | 54–90 | | bronze armour, spear; later an elder | | |
+| YUY_B | 5.129.33 – 17 | 55 to 91 | 54–90 | | court cloth in the hall (5.129.33); from the march bronze armour, spear; later an elder | | |
 | SHK_A | 1.103.9 – 1.103.17 | -2 | ~18 | clean-shaven | Gandhāra wool cloak, silver earrings | dice (none yet) | He brings his sister |
 | SHK_B | 1.192.1 – 5 ; 9 ; 15 | 23 to 55 | 43–75 | grey pointed beard | dark wool shawl, black silk, silver rings, dice pouch | | |
 | DHR_A | 1.102.1 – 1.115.28 | -9 to 3 | 14–26 | black beard; huge; unseeing eyes | white-and-gold silk | | |

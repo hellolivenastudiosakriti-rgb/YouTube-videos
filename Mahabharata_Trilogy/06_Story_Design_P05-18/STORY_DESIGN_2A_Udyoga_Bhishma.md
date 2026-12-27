@@ -455,7 +455,7 @@ How to read a note:
 - **HOOK@59:** Duḥśāsana's warning, "the Kauravas will bind you" (5.126.22, sense). He walks out, and all the kings walk out after him (5.126.24–27).
 
 **C17 · Gāndhārī; the rope; the laugh of lightning (1:00–1:06)**
-- **See:** a half-empty hall. Kṛṣṇa names the elders' fault. A blindfolded queen is brought in, and she blames her husband first, then speaks to her son as a mother (5.127). He goes out to three men in a side room. Sātyaki reads the faces. At the door, an army in mail. Then the envoy laughs.
+- **See:** a half-empty hall. Kṛṣṇa names the elders' fault. A blindfolded queen is brought in, and she blames her husband first, then speaks to her son as a mother (5.127). He goes out to his three men in a side room. Sātyaki reads the faces. At the door, an army in mail. Then the envoy laughs.
 - **Lines:**
   - Kṛṣṇa: "This is the great wrong of all the Kuru elders, that you do not hold down by force this fool of a king" (5.126.33, sense); "For the family one should give up one man, for the village a family; for the land a village, for the self one should give up the earth" (5.126.48; **the same Hindi** as 1.107.32 and 2.55.10);
   - Gāndhārī: "It is you who are much to blame here, Dhṛtarāṣṭra, fond of your son: you know his evil, and you follow his mind" (5.127.11);
@@ -464,7 +464,7 @@ How to read a note:
   - Sātyaki: "as children and idiots would a blazing fire with a cloth" (5.128.16, sense);
   - Dhṛtarāṣṭra: "The wind is hard to seize with the hand, the moon hard to touch with the hand, the earth hard to carry on the head, Keśava hard to seize by force" (5.128.39);
   - Kṛṣṇa: "'I am alone': so you think in your folly, Suyodhana" (5.129.2, sense).
-- **Beats:** HOOK@61: three men in a side room.
+- **Beats:** HOOK@61: a blindfolded queen blames the blind king first; then four heads together in a side room (5.128.3 counts four, Duḥśāsana the fourth).
 - **SET@64: the laugh.** Gods thumb-sized, like lightning; Brahmā on his forehead, Rudra on his chest; from his arms Balarāma with the plough and Arjuna with the bow (5.129.4–9). The kings shut their eyes. Droṇa, Bhīṣma, Vidura, Sañjaya and the seers see (5.129.12–13). The blind king hears the drums and feels the floor move [BRIDGE]. **Smaller than C31 on purpose:** it stays inside the hall and on his body.
 - **QUIET@65:** he goes out holding Sātyaki and Kṛtavarman by the hand (5.129.17–20). Dhṛtarāṣṭra: "You have seen, Janārdana, how much power I have over my sons" (5.129.25, sense).
 - **Remember:** Kṛtavarman stands mailed at Kṛṣṇa's door here, and on the other side in ten days.
@@ -473,7 +473,7 @@ How to read a note:
 **C18 · Kuntī's message; "we two have done our work" (1:06–1:08)**
 - **See:** Vidura's house. A mother who has lived for thirteen years on another's rice. Flash (inlay, 6 s): a queen shakes a son who lies down after defeat (5.131). Then Duryodhana, looking sideways, silent, and two old men who look at each other (5.137.1–2).
 - **Lines:**
-  - Kuntī: "your dharma is growing much less; do not act in vain, little son" (5.130.5, sense); "What is more painful than this, that I, without kin, look to another's rice-ball, after bearing you, joy of your friends?" (5.130.31);
+  - Kuntī: "your dharma is growing much less; do not act in vain, little son" (5.130.5, sense); "What is more painful than this, that I, without kin, look to another's rice-ball, after bearing you, joy of your enemies?" (5.130.31);
   - Kuntī: "That the tall dark one, weeping in the hall, heard harsh words: that pains me more" (5.135.17, sense); "guard my sons" (5.135.22, sense);
   - Vidurā (told): "Flame up, even for a moment" (5.131.13, sense);
   - Bhīṣma: "true to his word: that Pārtha I shall fight against; what is more painful than this?" (5.137.3, sense);
