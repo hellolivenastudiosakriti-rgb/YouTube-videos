@@ -26,7 +26,7 @@
 
 **Teesri khoj: chaar naam, teen filmein.** "Droṇa, Bhīṣma, Jayadratha, Karṇa" (6.33.34): 2A ka ant, 2B ke do ant, 3A ka beech. Darshak ke liye yeh aane wali teen filmon ki soochi hai.
 
-**Chauthi khoj: "तुम" yahan marta hai.** 1B se Arjuna apne dost ko "तुम" kehta aaya hai. Is darr mein pehli baar uske mooh se "**आप**" nikalta hai: *ko bhavān*, "aap kaun hain?" (6.33.31; CE ka apna aadar-shabd). Phir woh har purane "हे सखा" ki maafi maangta hai. Aage se woh "आप" hi kahega.
+**Chauthi khoj: "तुम" yahan marta hai.** 1B se Arjuna apne dost ko "तुम" kehta aaya hai. Is darr mein pehli baar uske mooh se "**आप**" nikalta hai: *ko bhavān*, "aap kaun hain?" (6.33.31; CE ka apna aadar-shabd. Sanskrit mein *bhavat* do baar pehle bhi aata hai, 26.4 aur 32.12; hamara Hindi niyam yahin badalta hai, darr ke pal mein). Phir woh har purane "हे सखा" ki maafi maangta hai. Aage se woh "आप" hi kahega.
 
 **CE ki baatein jo sabse zyada poochhi jaayengi:**
 - **Kitne log dekhte hain?** Bas Arjuna (6.33.47–48). Sena ko ek khada hua rath dikhta hai. (Sañjaya bhi, Vyāsa ke vardaan se: 6.40.77.)

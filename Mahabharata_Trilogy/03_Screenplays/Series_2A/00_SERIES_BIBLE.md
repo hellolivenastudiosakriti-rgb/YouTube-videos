@@ -130,6 +130,7 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | LOC_UTTARA_DVIPA | The islands further north: Kuśa, Śālmali, Krauñca (6.13.1–23) | seas of ghee, whey, wine and heat; a clump of grass in the middle of a country, and a whole people bowing with it | S41 |
 | LOC_PUSHKARA_DVIPA | Puṣkara, where Prajāpati himself is king (6.13.24–31) | a hill of gems, gods sitting like neighbours; food that is simply there | S41 |
 | LOC_DIGGAJA | Samā, the Level, where the four elephants of the quarters stand (6.13.32–37) | a flat square country without grass, wind from everywhere, and at each corner something one takes for a mountain | S41 |
+| LOC_HIRANVATI_KUND | A pool of the Hiraṇvatī at the edge of the Pāṇḍava camp (the river: 5.149.73) [DESIGN] | still water like a mirror, a great pipal on the bank that stands in it upside down (6.37.1), lotus leaves on which water does not stay (6.27.10), a tortoise (6.24.58); morning, then late morning; the same grass as LOC_KURU_PLAIN | S42 |
 
 ## 4. New extras and creatures
 
@@ -172,6 +173,11 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | CR_BHARUNDA | The birds called Bhāruṇḍa (6.8.11): very large, sharp beaks, great strength; they carry the dead away to the caves, gently | S41 |
 | CR_DIGGAJA | The elephants of the quarters: Vāmana, Airāvata, Supratīka and the fourth, whom the verse does not name (6.13.33–37): too large for any frame; old wet kind eyes; trunk-tips like lotuses that take in a storm and let it out as a breath | S41 |
 | CR_RAHU | Rāhu Svarbhānu (6.13.39–45): no face and no anger; a round darkness a little larger than the moon and the sun | S41 |
+| X_NAGADA_WALA | The drummer of the western line (6.23.13) [DESIGN]: about fifty, arms like the roots of a tree, two sticks worn white at the grip; he lifts them at every "stand up" and has to let them down again | S42 |
+| X_DO_SAKHA | Two friends, one in each army ("friends", 6.23.26) [DESIGN]: about thirty; the same red thread on the wrist, cut once from one piece; no names, no word between them | S42 |
+| X_TEEN_PAHAREDAR | The three guards of the Pāṇḍava water cart (6.36.5–18) [DESIGN]: one awake, one who cannot sit still, one asleep; they change places, as the strands do (6.36.10) | S42 |
+| X_BOODHA_SAINIK | The old soldier of the eastern line with his son and grandson (6.23.26; film shot P3C01S05-02) [DESIGN]: past sixty, a worn cloth on the shoulder, careful hands | S42 |
+| CR_KUTTA_RANA | The thin brown dog in the shade of Arjuna's chariot [DESIGN]: nobody's dog; the shade shrinks and he with it. Not CR_DOG_KAMYAKA and not the dog of the last journey | S42 |
 
 ## 5. The episodes
 
@@ -189,5 +195,6 @@ Built from `src/` by `tools/build_series.py --series 2A`. The verse range is eve
 | S39 | उन्नीसवीं सेना | 5.155 | 38:55 |
 | S40 | आधी नदी | 5.170–193 | 181:30 |
 | S41 | मुट्ठी भर धरती | 6.5–13 | 124:30 |
+| S42 | चार बार 'उठो' | 6.23–40 | 227:40 |
 
-Still to write: S42 and S43. The card ranges are in `06_Story_Design_P05-18/STORY_DESIGN_2A_Udyoga_Bhishma.md`, "Series table".
+Still to write: S43. The card ranges are in `06_Story_Design_P05-18/STORY_DESIGN_2A_Udyoga_Bhishma.md`, "Series table".

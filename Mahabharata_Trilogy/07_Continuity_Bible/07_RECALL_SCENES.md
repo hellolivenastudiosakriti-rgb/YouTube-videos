@@ -315,6 +315,15 @@ One event, two tellings. **The first telling we film is the master.** The second
 | The blind man asks for a colour | 5.44.18 (series S34) | 6.12.18 (series S41.53) | first of the undying, then of a people; the answer is Kṛṣṇa's light |
 | Sañjaya goes, and comes back | 6.13.50 (series S41.65) [BRIDGE] | 6.14.1–3 (film C29) | he leaves at dawn with earth on his arms, and returns "from the battle" with one sentence |
 | Time folds up the world | 6.4.2–3 Vyāsa (film C26) | 6.9.20 the king (series S41.34); 1.1.189 Sañjaya, after the war (series S01) | the father says it to the son; the son says it back; the servant says it to him when it has happened |
+| "Stand up" | 6.24.3, 24.37, 26.42, 33.33 (films C28, C30, C31; series S42.9, S42.14, S42.29, S42.62) | 11.2.2 (film 3B) | four times to Arjuna, who stands only when nobody says it (40.73); the fifth time to the blind king on the floor, by Vidura. One Hindi word: उठो |
+| The Gītā is lost | 6.40.73 "I have my memory back" (`P3C01S14-06`; series S42.95) | 14.16.6–11 (film 3B; series 3B) | "it is all gone from me"; "I cannot say it again as it was" |
+| Draupadī's three pictures | 3.31.22–30 (film B06) | 6.29.7; 6.35.1; 6.40.61 (series S42.40, S42.68, S42.92) | the pearl on the thread, the field, the wooden doll: her complaint, his answer. The blind king used the doll as an excuse (5.39.1) |
+| What he shouted at a man who ran | 4.64.25 (film B40) | 6.24.37 (series S42.14) | "killed, heaven; winning, the earth": his own words come back to him |
+| Who else is there like me? | 6.38.13–15 (`P3C01S13-04`; series S42.80) | 9.60.47–49; 9.63.19–25 (film 3A) | no name is said here; dying, he says it himself: "who has had a better end than I?" |
+| The drumsticks | series S42.4 to S42.96 [DESIGN] | film C32.3; series 2B, if wanted | up at every "stand up", down again; they fall after 40.78 |
+| The red thread | series S42.6, S42.28, S42.33, S42.46, S42.88, S42.96 [DESIGN] | films 2B and 3A: two hands in the grass, once, if wanted | two friends, one in each army; no names; both hide it when the drum falls |
+| The king's fist | 6.24.9 closed, 6.40.73 open (series S42.10, S42.95) [DESIGN] | the fistful of earth (series S41); film 3B, 11.2 | hope, held through seven hundred verses, and let go |
+| A leaf, a flower, a fruit, water | 6.31.26 (series S42.51) [DESIGN] | nowhere again | the yellow flower wilts in the horse's mane by late morning |
 | Duryodhana in Rasātala | 3.239.25–3.240.28 (film B19, `P2C04S38`) | 5.103.38 (film C15, `P2C07S65-05`; series S35.15, S35.36) | "as the Lord made me", the hand on the thigh; he told nobody (3.240.34) |
 | The reed in a boy's hand | 1.57.78; 1.101.24 (film A06, `P1C02S26-01`) | 5.44.4 (series S34.23) | a child's fingers and one thin bright reed; Vidura's palm closes and he does not know why |
 | The person the size of a thumb | 3.281.16 (film B21, `P2C05S09-06`; series S31.37) | 5.45.24 (series S34.36) | the same height, two arms, two legs; there a small flame, here a man of reed |
