@@ -56,9 +56,9 @@ Paste each block into Google Flow. Attach the listed reference sheets as Ingredi
 **TRL01S04-01** · PULL ← `P2C02S08-01` · screen 1:34.0–1:35.5 · generate it from `build/P2C02_prompts.md`, do not regenerate here · use: the immense radiant hunter stepping out of the trees
 **TRL01S04-02** · PULL ← `P2C02S09-05` · screen 1:35.5–1:36.5 · generate it from `build/P2C02_prompts.md`, do not regenerate here · use: arrows vanishing into him
 **TRL01S04-03** · PULL ← `P2C03S37-06` · screen 1:36.5–1:38.5 · generate it from `build/P2C03_prompts.md`, do not regenerate here · use: the cloud shadow sweeping the valley — the form that leapt the ocean
-**TRL01S04-04** · PULL ← `P2C07S09-03` · screen 1:38.5–1:39.5 · generate it from `build/P2C07_prompts.md`, do not regenerate here · use: the hair: blue-black, glossy as a great serpent
-**TRL01S04-05** · PULL ← `P2C07S09-04.1` · screen 1:39.5–1:43.5 · generate it from `build/P2C07_prompts.md`, do not regenerate here · use: the first take (L03): the hair held out; cut out "कमलनयन… चाहते हुए"
-**TRL01S04-06** · PULL ← `P2C07S07-02.1` · screen 1:43.5–1:48.0 · generate it from `build/P2C07_prompts.md`, do not regenerate here · use: very calm; the last sentence of L01
+**TRL01S04-04** · PULL ← `P2C07S53-01` · screen 1:38.5–1:39.5 · generate it from `build/P2C07_prompts.md`, do not regenerate here · use: her left hand gathers the hair: blue-black, bright as a great snake
+**TRL01S04-05** · PULL ← `P2C07S53-02` · screen 1:39.5–1:43.5 · generate it from `build/P2C07_prompts.md`, do not regenerate here · use: the take with L01: the hair held out between them; cut out "कमलनयन" and "जब-जब… चाहो"
+**TRL01S04-06** · PULL ← `P2C07S68-08` · screen 1:43.5–1:48.0 · generate it from `build/P2C07_prompts.md`, do not regenerate here · use: very calm, the two fingers beside his eye; L04 without "माधव"
 **TRL01S04-07** · PULL ← `P2C08S04-02` · screen 1:48.0–1:49.0 · generate it from `build/P2C08_prompts.md`, do not regenerate here · use: an old woman in white in the shade of his upper cloth
 **TRL01S04-08** · PULL ← `P2C08S04-10.2` · screen 1:49.0–1:56.0 · generate it from `build/P2C08_prompts.md`, do not regenerate here · use: the second take (L12): from "आपके पाँच पुत्र" to the end
 

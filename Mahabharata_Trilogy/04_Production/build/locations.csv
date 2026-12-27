@@ -27,7 +27,7 @@ LOC_PANDU_ROUTE,पांडु का मार्ग,P1,"the mountains and wat
 LOC_STOREROOM,कोठार (घी के सौ कुंड),P1,"the well-guarded places where the pots are kept, with guards set: a hundred pots full of ghee. a vaulted stone chamber deep in the palace, bronze doors, a lamp for each pot, long rows",lamp light
 LOC_PRAMANAKOTI,प्रमाणकोटि,P1,"on the Gaṅgā: a raised spot of ground on a high bank, with large, varied pavilions of cloth and blankets for water-play and pleasure-houses to sleep in; a cool place on the bank over deep, fearsomely fast water; a feast laid out","day (water-play, the feast); day's end (1.119.31); night, lamps in the pavilions [DESIGN]; under the water, only for Bhīma cutting his bonds (1.119.35): no Nāgaloka (App. I No. 72) (changed 21 Dec)"
 LOC_PALACE_GROUNDS,राजोद्यान / क्रीड़ा-भूमि,P1,"palace grounds with fruit trees, a dusty wrestling and play field",day
-LOC_HASTINAPURA_OUTSKIRTS,हस्तिनापुर के बाहर,P1,"open ground just outside the walls of Hāstinapura, where the princes go out to play; a deep stone-lined well; the great gate and ramparts behind",day
+LOC_HASTINAPURA_OUTSKIRTS,हस्तिनापुर के बाहर,P1 P2,"open ground just outside the walls of Hāstinapura, where the princes go out to play; a deep stone-lined well; the great gate and ramparts behind",day
 LOC_PALACE_KITCHEN,राजकीय रसोई / भोजनशाला,P1,"a big kitchen of clay hearths and copper pots, smoke, servers; a long dining hall of mats",day
 LOC_DRONA_ASHRAMA,द्रोण का आश्रम,P1,"a training ground with a tall tree, target posts, a thatched hut with a clay lamp",dawn; night
 LOC_SAL_FOREST,शाल वन,P1,a dense sal forest with shafts of light,day; morning; dusk
@@ -53,7 +53,7 @@ LOC_TIRTHA_FORDS,पाँच तीर्थ,P1,"five tīrthas on the southern 
 LOC_PRABHASA,प्रभास,P1 P2 P3,a wild western sea-shore with dunes and tall eraka reeds,"day; drunken dusk; day, a ring of four fires on the sand (3.118.17)"
 LOC_RAIVATAKA,रैवतक पर्वत,P1,"Mount Raivataka above Dvārakā: mansions bright with gems all round the hill, lamp-trees everywhere, music, dancers and singers; Vṛṣṇi youths in gold-worked carriages; the road down to Dvārakā",festival day
 LOC_DVARAKA_SUDHARMA,"सुधर्मा सभा, द्वारका",P1,"the Sudharmā, the Yādava assembly hall: a great war-drum worked with river-gold; lion-thrones by the hundred, golden-limbed, richly covered, worked with gems and coral, blazing like fires; carved timber, sea light",day
-LOC_DVARAKA_CITY,द्वारका नगरी,P1 P3,"a coastal city behind sea-walls, white-plastered houses",day; decorated for Arjuna (1.210.16–18); the wedding (1.213.12); the sea swallowing the city
+LOC_DVARAKA_CITY,द्वारका नगरी,P1 P2 P3,"a coastal city behind sea-walls, white-plastered houses",day; decorated for Arjuna (1.210.16–18); the wedding (1.213.12); the sea swallowing the city
 LOC_DVARAKA_CHAMBER,कृष्ण का शयनकक्ष,P2,Kṛṣṇa's chamber: a bed with a seat at its head and space at its foot,dawn
 LOC_YAMUNA_GROVE,यमुना तट उपवन,P1,"a pleasure-ground on the Yamunā: many kinds of fine trees, high and low houses like Indra's, food, drink, garlands and gems laid out; a lovely spot nearby with two costly seats","afternoon; the water's edge, where Varuṇa shows himself (1.216.2)"
 LOC_YAMUNA_BANK,यमुना का तपोवन,P2,"a bank of the Yamunā full of birds and flowering trees; always a memory: sun-bleached, seen from the sky",hard noon light (added 24 Dec)
@@ -102,13 +102,15 @@ LOC_VIRATA_PALACE,विराट का अंतःपुर / रसोई / 
 LOC_VIRATA_PLAINS,मत्स्य के मैदान,P2,open grazing plains with huge herds of cattle; a northern plain with dust from the Kuru host,day
 LOC_UPAPLAVYA,उपप्लव्य,P2 P3,"a town of the Matsya king: a white wall with one gate, the king's house with a court, a council hall, a pavilion of flowers; outside the wall a wide plain",dawn; day; night with lamps
 LOC_SHALYA_ROAD,शल्य के मार्ग के मंडप,P2,roadside pavilions with lavish feasts,night
+LOC_VRIKASTHALA,वृकस्थल (पाँच गाँवों में से एक),P2,"a small village on the road to Hāstinapura, one of the five that Yudhiṣṭhira asked for: low mud houses with thatch, a well, cattle, a few brāhmaṇa houses with clean yards, fields all round; no palace anywhere","red evening, the sun's rays scattered (5.82.20); one lamp at night"
+LOC_DURYODHANA_PALACE,दुर्योधन का भवन,P2,"a palace like Indra's house: three courts one behind the other, then a mansion like a heap of cloud, high as a mountain peak, blazing with wealth; thousands of kings and Kurus round one high seat; a golden couch with many covers","late afternoon; gold light, steam from full dishes"
 LOC_TAPOVANA,तपोवन,P1 P2 P3,"a forest of ascetics, fires and huts",day; night; a fire pit
 LOC_DHARMA_SADANA,धर्म का भवन,P1,"the house of Dharma, where he sits on his seat; always a painted screen of the shadow-puppet inlay",lamp-lit leather screen (added 23 Dec)
 LOC_HIRANVATI_CAMP,हिरण्वती तट शिविर,P2 P3,"the Pāṇḍava camp on the Hiraṇvatī: tents, horse lines, smiths, fires",day; night
 LOC_KAURAVA_CAMP,कौरव शिविर,P2 P3,"the vast Kaurava camp: richer tents, elephants, banners; later empty and silent",night; dusk with jackals
 LOC_BANYAN_NIGHT,वटवृक्ष (रात्रि),P3,"a huge banyan in a forest, thousands of sleeping crows",night
 LOC_PANDAVA_CAMP_NIGHT,पांडव शिविर (सौप्तिक),P3,"the Pāṇḍava camp at night: gate, sleeping tents, horse lines",night; fire; ashes at dawn
-LOC_DVAIPAYANA_LAKE,द्वैपायन सरोवर,P3,"a forest lake with tall reed banks and a muddy shore, its surface unnaturally still and hard-looking where Duryodhana has ""stiffened"" the water, hunters' tracks in the mud",afternoon; the water breaking as he rises
+LOC_DVAIPAYANA_LAKE,द्वैपायन सरोवर,P2 P3,"a forest lake with tall reed banks and a muddy shore, its surface unnaturally still and hard-looking where Duryodhana has ""stiffened"" the water, hunters' tracks in the mud",afternoon; the water breaking as he rises
 LOC_SAMANTAPANCHAKA,समन्तपञ्चक (गदा-युद्ध भूमि),P2 P3,"the holy ground of Kurukṣetra, ""Prajāpati's northern altar"": a vast level field of pale trampled earth for the mace duel, a ring of seated kings and chariots, old trees, five still dark pools beyond","afternoon; dusk; night (Duryodhana alone, beasts circling); grey dawn; late afternoon, years before the war: empty, untrampled grass (3.129)"
 LOC_OGHAVATI,ओघवती नदी का तट,P3,"the bank of the holy Oghavatī river: wide pale sand, a few small fires, unyoked horses, the victors sleeping in the open, far from their camp",night; grey dawn
 LOC_GANGA_VYASA,गंगा तट — व्यास का आश्रम,P3,a Gaṅgā bank near Vyāsa's hermitage,dawn; two suns of fire

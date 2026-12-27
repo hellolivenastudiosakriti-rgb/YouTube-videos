@@ -2,7 +2,7 @@
 
 Har character look ki **pehli approved sheet** ko us character ki baaki sheets mein face-reference banaiye (00_PRODUCTION_WORKFLOW.md niyam 2–3). Ek bhi sheet badli to uske saare clips dobara.
 
-**43 character / group sheets · 8 extras · 3 creatures · 21 location plates**
+**44 character / group sheets · 8 extras · 3 creatures · 21 location plates**
 
 
 ### `SHK_B` — शकुनि (सौबल) · Saubala · 43–75
@@ -337,6 +337,13 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 Trailer: TRL01S04-04, TRL01S04-05
 ```text
 a town of the Matsya king: a white wall with one gate, the king's house with a court, a council hall, a pavilion of flowers; outside the wall a wide plain
+```
+
+### `KRS_B` — कृष्ण वासुदेव · Mādhava (forest visits, envoy) · 39–55
+Trailer: TRL01S04-05
+```text
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: lean medium-tall man with sapphire-dark skin, long almond eyes with a faint permanent half-smile, fine straight nose, full lips, smooth calm brow, black curling shoulder-length hair; thin moustache, close beard shadow, black curls with one gold pin, royal yellow silk with a dark-blue border, gold armlets, a single pearl string. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 
 ### `DUR_D` — दुर्योधन (सुयोधन) · Rājā (forest years, Udyoga) · 51–53

@@ -38,7 +38,7 @@
 | Vidura | look VID_B | 5.85; 5.87.22–26 |
 | Duryodhana | look DUR_D | 5.83.12–17; 5.86 |
 | Bhīṣma | look BHS_C | 5.86.7–23; 5.87.3–15 |
-| Droṇa; Kṛpa | looks DRO_C; KRP_C (silent) | 5.87.3 |
+| Droṇa; Kṛpa | looks DRO_C; KRP_B (silent) | 5.87.3 |
 | Villagers; citizens; women on the balconies | X_CITIZEN | 5.82.14, 25–29; 5.87.4–10 |
 
 | Set | Props |

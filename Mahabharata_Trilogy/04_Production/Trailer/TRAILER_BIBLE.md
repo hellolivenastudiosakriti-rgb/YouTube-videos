@@ -71,7 +71,7 @@ Natija (current build):
 | 0:59–1:18 | Paasa | Śakuni ka vaada · card 3 · sabha · "जितम्" ki taal tez · "स्वयं को" · "प्रिय रानी" · "ऐसी पांचाली से" · gasp · "जितम्!" | 2.44 · 2.54 · 2.58 | dil ki dhadkan |
 | 1:18–1:25.5 | **Sannata 2** | Draupadī, bilkul sthir | "पहले तुमने किसे हारा था — स्वयं को, या मुझे?" | sannata |
 | 1:25.5–1:34 | Kapda aur vachan | kapde ka pahaad; Bhīma | "…रक्त न पीऊँ!" | krodh |
-| 1:34–1:56 | Van se sandhi tak | Kirāta · Hanumān ka roop · Draupadī ke kesh · Duryodhana ki suī · Kuntī, Karṇa ki chhaaya mein | 5.80.36 · 5.57.18 · 5.144.22 | dil toot-na |
+| 1:34–1:56 | Van se sandhi tak | Kirāta · Hanumān ka roop · Draupadī ke kesh · Duryodhana ki suī · Kuntī, Karṇa ki chhaaya mein | 5.80.36 · 5.125.26 · 5.144.22 | dil toot-na |
 | 1:56–2:19 | Shankh | card 4 · 18 akṣauhiṇī · Bhīṣma ka shankh · Pāñcajanya, Devadatta, Pauṇḍra · card 5 · chakravyūha upar se · Abhimanyu · Supratīka · hazaaron deepak · aakaash mein Ghaṭotkaca · phata aakaash · do rath · do gada | 7.34.19 | vishaalta |
 | 2:19–2:27 | **Sannata 3** | Gāṇḍīva haath se phisalta hai (120 fps) · Arjuna · Kṛṣṇa mud kar dekhte hain | "ऐसे राज्य का क्या करूँ, गोविंद…?" | sannata |
 | 2:27–2:36 | **Uttar** | hazaar sooraj · "kālo 'smi" · Gāṇḍīva phir chadhta hai · tankaar dono senaon par → black | 6.33.32 | brahmaand |

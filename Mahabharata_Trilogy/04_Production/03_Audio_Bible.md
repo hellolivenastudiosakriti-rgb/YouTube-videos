@@ -252,17 +252,20 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P2C06_BB | Ten thousand elephants (S95, S96) | FLOW | dawn: one drum at a walk; with every banner one more voice; it stops for a mother and five sons; four bars of THM_KRISHNA; under the shadows the soft bells of MUS_P2C06_K; when they turn round, THM_MAIN, full orchestra and choir | 1:10 |
 | MUS_P2C06_BC | The wedding (S97, S98) | FLOW | joyous wedding song, wordless women's chorus, wooden reed pipes, big drums; one bar of THM_DRAUPADI in major; for the two children everything goes far away, as if under water, and one low string remains | 1:02 |
 | MUS_P2C06_BD | End of Film 1B (S99) | FLOW | the song seen from above, smaller and smaller; it stops for one face; then a single horn begins THM_ABHIMANYU, softly, and breaks off on its last note; silence; one far conch | 0:26 |
-| MUS_P2C07_A | Four dawns later | FLOW | the last bar of the wedding song (MUS_P2C06_BC) from very far away; then one low drone: a council | 0:20 |
-| MUS_P2C07_B | Kṛṣṇa's choice | FLOW | THM_KRISHNA, a small smile in music | 1:30 |
-| MUS_P2C07_C | Śalya trapped | FLOW | ironic feast cue | 1:00 |
-| MUS_P2C07_D | Five villages | FLOW | THM_DHARMA plea | 1:30 |
-| MUS_P2C07_E | A sleepless king | FLOW | night counsel, lamp-light strings | 1:30 |
-| MUS_P2C07_F | The needle's point | FLOW | one cold sting | 0:20 |
-| MUS_P2C07_G | Draupadī's hair | FLOW | THM_DRAUPADI, cut to silence as the chariot leaves | 2:00 |
-| MUS_P2C07_H | Hastinapura welcomes Kṛṣṇa | FLOW | festive city cue | 1:30 |
-| MUS_P2C07_I | The embassy | FLOW | minimal; low strings under the speech | 2:00 |
-| MUS_P2C07_J | The plot and the cosmic form | FLOW | THM_KALA full with roaring choir | 2:30 |
-| MUS_P2C07_K | "The time has come" — Kuntī's message; Karṇa in the chariot | FLOW | THM_KUNTI solo bansuri over a low THM_KARNA pulse, ends unresolved | 1:00 |
+| MUS_P2C07_A | An empty earth | FLOW | wind over an empty plain, one child's wordless hum far away, one low open string; no melody; later the last bar of the wedding song (MUS_P2C06_BC) from very far away | 1:00 |
+| MUS_P2C07_A2 | The first council | FLOW | one low drone, room for speech; a small hand drum enters with Sātyaki (5.3) and stops with Drupada | 3:00 |
+| MUS_P2C07_B | Kṛṣṇa's choice | FLOW | THM_KRISHNA on one bamboo flute, a small smile in music | 1:30 |
+| MUS_P2C07_C | Śalya's feast | FLOW | feast music, a shade too sweet; one wrong note under the promise | 1:00 |
+| MUS_P2C07_C2 | Eleven and seven | FLOW | one more drum for every army that comes in, each of another country; it stops at eleven, and the seventh is only a flute | 1:20 |
+| MUS_P2C07_D | Five villages; the peace that never was | FLOW | THM_DHARMA, small and plain under 5.31.19; once, whole and warm, under 5.124.12–17, cut in the middle of a note | 1:30 |
+| MUS_P2C07_E | A sleepless king | FLOW | one low string, a lamp's length of sound, long rests | 1:30 |
+| MUS_P2C07_F | The sacrifice of battle | FLOW | ritual drum and a dry male hum, no words, under 5.57.12–17 | 0:50 |
+| MUS_P2C07_F2 | A flute that should not be there | FLOW | one warm low flute under a sworn threat; it knows something the hall does not | 0:50 |
+| MUS_P2C07_G | Draupadī's hair | FLOW | THM_DRAUPADI as one held note, then silence | 1:20 |
+| MUS_P2C07_H | The road and the city | FLOW | travelling rhythm of small bells and hand drum; festive city cue, cut off at a closed door | 1:30 |
+| MUS_P2C07_I | The embassy | FLOW | a single drone, minimal, until everybody sits; one string for Kuntī's room | 2:00 |
+| MUS_P2C07_J | The plot and the form | FLOW | low strings; from the laugh (5.129.4) drums that come out of the sky, not out of the orchestra, THM_KALA, wordless men's voices | 2:30 |
+| MUS_P2C07_K | "The time has come" | FLOW | THM_KUNTI on solo flute over a low THM_KARNA pulse; ends unresolved | 1:00 |
 | MUS_P2C08_A | Kṛṣṇa and Karṇa in the chariot | FLOW | THM_KRISHNA and THM_KARNA in dialogue | 3:00 |
 | MUS_P2C08_B | The sacrifice of weapons | FLOW | THM_KALA ritual pulse | 1:00 |
 | MUS_P2C08_C | Omens | FLOW | celestial dread | 1:00 |
@@ -742,6 +745,13 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | VOX_U96 | A spy of Duryodhana | a man of forty; dry, tired, exact, used to speaking low; a little proud at the end (4.24.9–21) | Natural · 0.85 · 0.3 |
 | VOX_U97 | The head cowherd of Virāṭa | a man of forty-five, countryman; out of breath, ashamed that he was beaten (4.30.4–7) | Natural · 0.95 · 0.35 |
 | VOX_U98 | The overseer of Virāṭa's cattle | a stout man of fifty-five, half steward, half poet; panic first, then a flourish he has polished for years (4.33.7–20) | Natural · 1.0 · 0.4 |
+| VOX_U99 | Agastya (in Śalya's story) | an old ṛṣi, dry and unhurried; a curse in the voice of a man closing a book (5.17.14–15) | Natural · 0.85 · 0.25 |
+| VOX_U100 | Rukmin | a prince of forty with a great bow and a great opinion of himself; loud, generous, then stiff with hurt (5.155.20–22) | Natural · 0.9 · 0.35 |
+| VOX_U101 | Śikhaṇḍin (and Śikhaṇḍinī) | a light, firm warrior's voice, neither high nor low, never comic; young and frightened as Śikhaṇḍinī (5.192), steady and hot in the war (6.104.42–46) | Natural · 0.9 · 0.3 |
+| VOX_U102 | Sātyaki's sons | ten young men, one voice after another, bright and respectful (6.70.8–12) | Natural · 0.95 · 0.3 |
+| VOX_U103 | Viśoka, Bhīma's charioteer | a man of forty-five, short of breath from reins and dust, devoted (6.73.21–24) | Natural · 0.95 · 0.3 |
+| VOX_U104 | Irāvat | a very young warrior, courteous, with a faint river-softness; proud of one sentence only: whose son he is (6.86.12–14) | Natural · 0.9 · 0.3 |
+| VOX_U105 | The seers in the form of swans | many old voices as one, high in the air, with no bird sounds (6.114.90–93) | Robust · 0.85 · 0.2 |
 | VOX_CROWD | Crowd lines ("धिक्!", "भीष्म!", "अर्जुन!") | build from 12 different utility voices, each line generated 3× with slight variation, layered and panned | — |
 
 ---

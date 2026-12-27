@@ -207,7 +207,7 @@
 | BHS_F | CH_BHISHMA | Regent, armed (the road from Kāśī) | appears 60 | P1 | full | P1C02 | age 60, black hair and beard heavily streaked with grey, white turban, a white quilted cotton cuirass with bronze scales over white cotton, a great composite bow, a full quiver [CE: he goes armoured, 1.96.4; the rest DESIGN] |
 | BHS_W | CH_BHISHMA | All in white (the duel with Rāma) | appears 60 | P2 | full | Film 2A | age 60, black hair and beard heavily streaked with grey, white turban, a white coat of mail over white cotton, a white bow, every ornament white [CE 5.179.12–14; the cut is DESIGN] |
 | BHS_C | CH_BHISHMA | Pitāmaha (court) | appears 85–90 | P1,P2 | full | P1C02–P1C07, P2C04, P2C06–P2C07 | very old but iron-strong, long white hair in a topknot, long white beard, deep lines, clear eyes; all-white cotton and wild-silk garments, white upper cloth, a plain gold ring |
-| BAH_A | CH_BAHLIKA | Kuru elder | appears 90 | P1 | single | P1C02–P1C03 | white wool and white cotton, a walking staff, an old-fashioned heavy gold torque [DESIGN] |
+| BAH_A | CH_BAHLIKA | Kuru elder | appears 90 | P1,P2 | single | P1C02–P1C03 | white wool and white cotton, a walking staff, an old-fashioned heavy gold torque [DESIGN] |
 | SMD_A | CH_SOMADATTA | Kuru elder | appears 75 | P1 | single | P1C02–P1C03 | white-and-maroon silk, gold armlets, a sheathed sword [DESIGN: worn out of habit] |
 | BHS_D | CH_BHISHMA | Kurukṣetra (war) | appears 85–90 | P2,P3 | full | P2C08, P3C01–P3C03, P3C10 | white turban, white armour of quilted cotton with silvered bronze scales, white upper cloth; white horses; on a silver car a very tall palm-tree banner, silver edged with gold, bearing five gold stars [CE: golden 6.16.41; silver decked with gold 6.44.48, 6.45.25; five stars 6.17.18]; white seashell conch with a copper rim |
 | BHS_N | CH_BHISHMA | At night in his house of the camp | appears 85–90 | P2 | full | Film 2A | very old but iron-strong, long white hair loose on the shoulders, long white beard, a plain white cotton lower cloth and a white shawl, no turban, no ornament, no weapon [DESIGN; CE only: his house 6.93.33, his bed 6.64.17] |
@@ -400,7 +400,7 @@
 | SNJ_A | CH_SANJAYA | Sūta (court) | 51–65 | P1,P2 | full | P1C07, P2C01, P2C03, P2C07 | white cotton, upper cloth, small plain gold earrings (5.46.14), no weapon |
 | SNJ_B | CH_SANJAYA | Divya-dṛṣṭi narrator | 65–83 | P3 | full | P3C01, P3C03, P3C07–P3C10 | same garments, battlefield dust on face and shoulders, eyes that have seen too much |
 | JAN_A | CH_JANAMEJAYA | Dīkṣita | ~25 | P1,P2,P3 | full | P1C01, P2C06, P3C10 | black antelope-skin upper wrap, plain white lower cloth, sacred thread, ash on the forehead |
-| VAI_A | CH_VAISHAMPAYANA | Kathāvācaka | ~58 | P1,P3 | full | P1C01, P3C10 | plain ochre cotton, sacred thread, a string of dark wooden beads, clay ladle |
+| VAI_A | CH_VAISHAMPAYANA | Kathāvācaka | ~58 | P1,P2,P3 | full | P1C01, P3C10 | plain ochre cotton, sacred thread, a string of dark wooden beads, clay ladle |
 | AST_A | CH_ASTIKA | Bāla-muni | ~12 | P3 | single | P3C10 | white cotton, sacred thread, small staff |
 | GNG_A | CH_GANGA | Devī | ageless | P1,P3 | full | P1C01, P3C09 | wet unbleached silk, river-pearl ornaments, water dripping, never fully dry |
 | SHN_A | CH_SHANTANU | Rājā | 28–36 | P1 | full | P1C01 | black beard, gold diadem, white-and-red silk |
@@ -448,10 +448,10 @@
 | DUH_Z | CH_DUHSHASANA | Armed at the lake | 51–53 | P2 | single | P2C04, P2C06 | a bronze-scaled cuirass over red-and-black silk [CE 3.230.4: all armoured; the shape is DESIGN], gold ornaments, a full quiver, a bow |
 | DUH_C | CH_DUHSHASANA | War | ~54 | P3 | full | P3C03, P3C06, P3C10 | bronze armour, sword, mace |
 | DUH_O | CH_DUHSHASANA | Raṅgabhūmi (the arena) | 17–18 | P1 | single | P1C03–P1C04 | a bronze-scaled cuirass over red silk, gold ornaments, tight belt, a full quiver (1.124.21) [the metal is DESIGN] |
-| VIK_A | CH_VIKARNA | — | appears 28–40 | P1 | single | P1C05, P1C07 | white-and-saffron silk |
+| VIK_A | CH_VIKARNA | — | appears 28–40 | P1,P2 | single | P1C05, P1C07 | white-and-saffron silk |
 | VIK_Z | CH_VIKARNA | Armed at the lake | appears 28–40 | P2 | single | P2C04, P2C06 | a plain bronze cuirass over white-and-saffron silk [CE 3.230.4: all armoured; the shape is DESIGN], a quiver, a bow |
 | YUY_A | CH_YUYUTSU | Bālaka | 13–14 | P1 | single | P1C03 | plain cotton |
-| YUY_B | CH_YUYUTSU | Warrior | 54–90 | P3 | single | P3C01, P3C09 | bronze armour, spear |
+| YUY_B | CH_YUYUTSU | Warrior | 54–90 | P2,P3 | single | P3C01, P3C09 | bronze armour, spear; in the hall and on its steps (5.129.33) white court cloth, no armour |
 | KRP_A | CH_KRIPA | Ācārya | appears 60 | P1,P2 | full | P1C03–P1C07, P2C04, P2C06 | grey beard, white cotton, sacred thread |
 | KRP_B | CH_KRIPA | War | appears 80 | P2,P3 | full | P2C06, P2C08, P3C04–P3C08 | white beard, armour; bull banner |
 | KRP_X | CH_KRIPA | In white cotton | appears 80 | P2 | single | P2C06 | white beard, a straight lean old body in plain white cotton, sacred thread, unhurt, almost shining in the clear light (4.52.13–14) [the cotton is DESIGN] |
@@ -723,6 +723,7 @@
 | X_TEN_COMMANDERS | The ten lords of the Kuru armies | P2 | ten great lords in mail, black deerskins bound on over it, garlands of muñja grass, each beside his banner [6.16.33–38]; the faces of the kings who have a sheet |
 | X_SATYAKI_SONS | Sātyaki's ten sons | P2 | ten brothers of one face, sixteen to twenty-five, bright mail and banners of many colours [6.70.11; ages are DESIGN] |
 | X_NAGA_RIDERS | Irāvat's horsemen | P2 | slim riders with a faint sheen on the skin, pearls at the ear, on many-coloured horses with gold crests [6.86.3–16; the riders' look is DESIGN] |
+| X_KIRATA | Two mountain hunters (kirāta) | P2 | in Vidura's true story of the honey (5.62.20–26): hides and rough undyed wool, bows of cane, bare feet on rock; seen only from behind or from far off; they climb down for the honey and do not come back up (never shown falling) [dress is DESIGN] |
 | X_SUBALA_BROTHERS | Six sons of Subala | P2 | six Gāndhāra riders with Śakuni's nose, wool cloaks over leather mail, on fine young horses [6.86.22–24, 37; the look is DESIGN] |
 | X_LAMP_BEARERS | The ride by night | P2 | men with golden lamps of scented oil, bards, men in tunics and turbans with canes who softly part the crowd [6.93.29–32] |
 | X_PHYSICIANS | Army surgeons | P2 | seven old men in clean undyed cotton with covered trays of bronze tools [6.115.51; number and dress are DESIGN] |
@@ -771,7 +772,7 @@
 | CR_IRON_BHIMA | The iron Bhīma | P3 | a life-size statue of dark hammered iron in Bhīma's exact likeness and build, made long ago for Duryodhana's mace practice (9.32.4, 11.11.27) |
 | CR_GATE_BEING | The being at the camp gate | P3 | a colossal figure blocking the camp gate, lit as if by sun and moon at once; a tiger skin dripping blood, a black antelope skin over one shoulder, a living serpent for a sacred thread, great snakes coiled as armlets on long thick arms holding many weapons; a fanged gaping mouth, the face ringed by tongues of real fire, countless eyes over the body; out of its blaze step many dark-skinned men holding conch, discus and mace (10.6.3–9) |
 | CR_APE_BANNER | Ape on Arjuna's banner | P1,P2,P3 | a divine monkey with the marks of a lion and a tiger, at the top of a golden flagstaff, as if roaring (1.216.12–13); great bhūtas on the banner (1.216.14) |
-| CR_GARUDA_BANNER | Kṛṣṇa's Garuḍa banner | P1,P3 | golden Garuḍa emblem on Kṛṣṇa's own chariot |
+| CR_GARUDA_BANNER | Kṛṣṇa's Garuḍa banner | P1,P2,P3 | golden Garuḍa emblem on Kṛṣṇa's own chariot |
 | CR_FISH_TURTLE | Boiling lake life | P1 | dead fish and turtles floating |
 | CR_GARUDA_BIRDS | Garuḍa-birds at Khāṇḍava | P1 | great birds of Garuḍa's kind with vajra-like wings, beaks and claws, diving from the sky (1.218.19–20) |
 | CR_INDRA_CHARIOT | Jarāsaṃdha's chariot, once Indra's | P1 | the chariot Indra gave to Vasu, Vasu to Bṛhadratha, and so to Jarāsaṃdha (2.22.27); Indra and Viṣṇu rode it in the Tārakāmaya war (2.22.16); bright as molten gold, hung with nets of small bells, sounding like a thundercloud (2.22.17); divine horses fast as the wind (2.22.20); a god-made banner that never catches on trees, seen from a yojana, bright as a rainbow (2.22.21, 25) |

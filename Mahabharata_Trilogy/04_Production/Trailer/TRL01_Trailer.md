@@ -151,7 +151,7 @@ Table columns: `SEC` `=` = film clip ki lambai · `MODE` `PULL` film clip / `GFX
 ## TRL01S04 · ACT IIb — वन से संधि तक — "SUĪ KĪ NOK" · ⏱ 0:22
 - **LOC:** = (film clips)
 - **CAST:** = (film clips)
-- **CE:** 3.40 (image only); 3.149 (image only); 5.80.36; 5.57.18; 5.142 (image only); 5.144.22
+- **CE:** 3.40 (image only); 3.149 (image only); 5.80.36; 5.125.26; 5.142 (image only); 5.144.22
 - **HOOK:** Devta se bhidant, pahaad jitna Hanumān — aur phir teen vaakya jo yuddh ko tay kar dete hain: ek kesh, ek suī, ek maa.
 - **MUSIC:** MUS_TRL_E
 - **SFX:** SFX_ARROW_VOLLEY, SFX_EARTH_TREMOR, SFX_TRL_SUBDROP
@@ -162,20 +162,20 @@ Table columns: `SEC` `=` = film clip ki lambai · `MODE` `PULL` film clip / `GFX
 | 01 | = | PULL | = | the immense radiant hunter stepping out of the trees | — | — | SFX_AMB_HIMAVAT_FOREST; MUS_TRL_E strings | 1:34.0–1:35.5 | P2C02S08-01 |
 | 02 | = | PULL | = | arrows vanishing into him | — | — | SFX_ARROW_VOLLEY | 1:35.5–1:36.5 | P2C02S09-05 |
 | 03 | = | PULL | = | the cloud shadow sweeping the valley — the form that leapt the ocean | — | — | SFX_EARTH_TREMOR | 1:36.5–1:38.5 | P2C03S37-06 |
-| 04 | = | PULL | = | the hair: blue-black, glossy as a great serpent | — | — | — | 1:38.5–1:39.5 | P2C07S09-03 |
-| 05 | = | PULL | = | the first take (L03): the hair held out; cut out "कमलनयन… चाहते हुए" | — | L01 | MUS_TRL_E drops to a single bansuri | 1:39.5–1:43.5 | P2C07S09-04 |
-| 06 | = | PULL | = | very calm; the last sentence of L01 | — | L02 | SFX_TRL_SUBDROP after "जाएगी" | 1:43.5–1:48.0 | P2C07S07-02 |
+| 04 | = | PULL | = | her left hand gathers the hair: blue-black, bright as a great snake | — | — | — | 1:38.5–1:39.5 | P2C07S53-01 |
+| 05 | = | PULL | = | the take with L01: the hair held out between them; cut out "कमलनयन" and "जब-जब… चाहो" | — | L01 | MUS_TRL_E drops to a single bansuri | 1:39.5–1:43.5 | P2C07S53-02 |
+| 06 | = | PULL | = | very calm, the two fingers beside his eye; L04 without "माधव" | — | L02 | SFX_TRL_SUBDROP after "जाएगी" | 1:43.5–1:48.0 | P2C07S68-08 |
 | 07 | = | PULL | = | an old woman in white in the shade of his upper cloth | — | — | noon heat shimmer | 1:48.0–1:49.0 | P2C08S04-02 |
 | 08 | = | PULL | = | the second take (L12): from "आपके पाँच पुत्र" to the end | — | L03 | MUS_TRL_E: THM_KARNA brass chord held under the last word | 1:49.0–1:56.0 | P2C08S04-10 |
 
 **DIALOGUE**
-- L01 · DRP_F · VOX_12 · [holding out the hair] यह — दुःशासन के हाथ से खींचा गया — … हर समय इसे याद रखना। {CE 5.80.36 · VO = P2C07S09 L03}
-- L02 · DUR_D · VOX_10 · [very calm] तीखी सुई की नोक जितनी भूमि छेदे — उतनी भी पांडवों को नहीं दी जाएगी। {CE 5.57.18 · VO = P2C07S07 L01}
+- L01 · DRP_F · VOX_12 · [holding out the hair] इन्हें दुःशासन के हाथ ने खींचा था। … इन्हें याद रखना। {CE 5.80.36 · VO = P2C07S53 L01}
+- L02 · DUR_D · VOX_10 · [very calm] तीखी सुई की नोक जितनी भूमि को बेध सके, हमारी उतनी भी भूमि पांडवों के लिए नहीं छोड़ी जाएगी। {CE 5.125.26 · VO = P2C07S68 L04}
 - L03 · KRN_D · VOX_09 · [very quiet] आपके पाँच पुत्र कभी नष्ट नहीं होंगे, यशस्विनी — अर्जुन के बिना, कर्ण के साथ… या अर्जुन के साथ, मेरे मरने पर। {CE 5.144.22 · VO = P2C08S04 L12}
 
 **SUBTITLES**
-- L01 · EN · This — dragged by Duhshasana's hand… remember it, always.
-- L02 · EN · As much earth as the point of a sharp needle can pierce — not even that will go to the Pandavas.
+- L01 · EN · Duhshasana's hand dragged this hair… Remember it.
+- L02 · EN · As much earth as the point of a sharp needle can pierce — not even that much will we give up to the Pandavas.
 - L03 · EN · Your five sons will never perish, glorious one — without Arjuna, with Karna… or with Arjuna, when I am slain.
 
 ---

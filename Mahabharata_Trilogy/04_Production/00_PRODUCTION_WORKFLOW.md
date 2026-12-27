@@ -113,7 +113,7 @@ MBH/
 | P2 | C04 | अजगर, गंधर्व, जयद्रथ | 28:00 | Śiva ka vardaan: "Arjuna ko chhod kar, sab Pāṇḍavon ko yuddh mein rok sakoge" (3.256.25–29 — "ek din" CE mein yahan nahi) |
 | P2 | C05 | कवच और यक्ष | 34:00 | Darpan mein rani ki aankhein sairandhrī ke chehre par |
 | P2 | C06 | कीचक और बृहन्नडा | 76:00 | Mahotsav jaisa nagar, aur uske chaaron or senaon ke alaav: Film 1B ka ant (C01–C06 = 200:00) |
-| P2 | C07 | शांतिदूत | 29:05 | Viśvarūpa — andha raja sab sunta hai, dekhta kuch nahi |
+| P2 | C07 | शांतिदूत | 68:00 | "Hum apna kaam kar chuke": khaali sabha, aasmaan se gire phoolon ka chhota dher, do jodi boodhe pair (Film 2A, C01–C18) |
 | P2 | C08 | कर्ण | 24:15 | Gāṇḍīva haath se girta hai — THUD |
 | P3 | C01 | गीता | 19:25 | "Naṣṭo mohaḥ" — pehla tīr |
 | P3 | C02 | नौ दिन | 21:00 | "Śikhaṇḍī ko aage karo" |

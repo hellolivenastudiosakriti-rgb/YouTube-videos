@@ -20,8 +20,8 @@
 | 1:16.5 | SHK_B | जितम्! | Won! | CE 2.58.43c | P1C07S07 L05 |
 | 1:18.0 | DRP_J | सभा में उस जुआरी से पूछो: …पहले तुमने किसे हारा, अपने को या मुझे? | Ask that gambler in the hall: whom did you lose first — yourself, or me? | CE 2.60.7 | P1C07S09 L06 |
 | 1:28.5 | BHM_T | यदि युद्ध में इस पापी… की छाती बलपूर्वक चीरकर उसका रक्त न पीऊँ! | …if in battle I do not tear open the chest of this sinner by force, and drink his blood! | CE 2.61.46 | P1C07S15 L04 |
-| 1:39.5 | DRP_F | यह — दुःशासन के हाथ से खींचा गया — … हर समय इसे याद रखना। | This — dragged by Duhshasana's hand… remember it, always. | CE 5.80.36 | P2C07S09 L03 |
-| 1:43.5 | DUR_D | तीखी सुई की नोक जितनी भूमि छेदे — उतनी भी पांडवों को नहीं दी जाएगी। | As much earth as the point of a sharp needle can pierce — not even that will go to the Pandavas. | CE 5.57.18 | P2C07S07 L01 |
+| 1:39.5 | DRP_F | इन्हें दुःशासन के हाथ ने खींचा था। … इन्हें याद रखना। | Duhshasana's hand dragged this hair… Remember it. | CE 5.80.36 | P2C07S53 L01 |
+| 1:43.5 | DUR_D | तीखी सुई की नोक जितनी भूमि को बेध सके, हमारी उतनी भी भूमि पांडवों के लिए नहीं छोड़ी जाएगी। | As much earth as the point of a sharp needle can pierce — not even that much will we give up to the Pandavas. | CE 5.125.26 | P2C07S68 L04 |
 | 1:49.0 | KRN_D | आपके पाँच पुत्र कभी नष्ट नहीं होंगे, यशस्विनी — अर्जुन के बिना, कर्ण के साथ… या अर्जुन के साथ, मेरे मरने पर। | Your five sons will never perish, glorious one — without Arjuna, with Karna… or with Arjuna, when I am slain. | CE 5.144.22 | P2C08S04 L12 |
 | 1:56.0 | card | **अठारह अक्षौहिणी** | Eighteen armies | see TRAILER_BIBLE §6 | — |
 | 2:04.0 | card | **अठारह दिन** | Eighteen days | see TRAILER_BIBLE §6 | — |
