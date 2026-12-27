@@ -114,6 +114,22 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | LOC_TAPASA_VANA | The ascetics' grove outside Śālva's city (5.173.9–177.22) | low huts, one fire in the middle, mats, drying bark cloth, tall quiet trees; from its edge one sees the city gate, small [DESIGN] | S40 |
 | LOC_VATSABHUMI | The land of the Vatsas and the river Ambā (5.187.23–40) | pale plain, villages on high ground; through it a crooked bed, dry sand and stones for eight months, in the rains a brown wall of water with long dark backs in it | S40 |
 | LOC_DASHARNA | The hall of the king of Daśārṇa (5.190.9–191.9) | red stone, elephant pillars, gold wherever the hand falls; a house where people laugh loudly [DESIGN] | S40 |
+| LOC_THALI_LOKA | The king's bronze thali as a country (6.6.12–6.10.74) [DESIGN] | a landscape an arm wide: ridges pressed with the side of a hand, water with salt in it, rice, a gold band standing in the middle; filmed from as low as an ant, with real weather | S41 |
+| LOC_MERU_PARSHVA | The sides of Meru: Ketumāla, the Aparagaṇḍikās, Bhadrāśva, Ramaṇaka, Hairaṇvata (6.7.29–34; 6.8.12–17; 6.9.2–7) | four kinds of light: a gold afternoon that does not end, a dark-green shade, a white night, an evening with lamps; villages, fields, no walls | S41 |
+| LOC_BINDUSARAS | The lake Bindusaras beside the Golden Peak (6.7.40–47; 2.3.8–13) | sand of gold, gem stakes, still water; under the water two long hollows where something heavy lay for years [DESIGN] | S41 |
+| LOC_UTTARA_KURU | The land of the Northern Kurus (6.8.2–11) | a morning that stays morning; fine gold sand that is good to bare feet, trees that run with milk, fruits with anklets in them; no mud | S41 |
+| LOC_JAMBU_VRIKSHA | The jambū tree Sudarśana (6.8.18–25) | a trunk with clouds round it; fruit as large as a palace; a river of silver juice | S41 |
+| LOC_MALYAVAT_UTTARA | Mount Mālyavat by Meru (6.8.26–28). Not the Mālyavat of Rāma's story | a black peak at night with one upright flame that burns nothing, and golden people at the edge of the rock | S41 |
+| LOC_SURYA_PATHA | The path before the sun, and the face of the moon (6.8.29–31) | the sun from one side of the frame to the other, and small dark walkers in front of it; then cold grey dust and silence | S41 |
+| LOC_SHRINGAVAT | Śṛṅgavat with its three peaks (6.9.8–9) | one of gems, one of gold, one of every jewel and quite dark until someone in it lifts her head | S41 |
+| LOC_AIRAVATA_VARSHA | The country Airāvata, where the sun gives no heat (6.9.10–14) | a black still sea under so many stars that there is no line between; lotus colours; nobody stirs | S41 |
+| LOC_KSHIRA_TATA | The shore north of the sea of milk (6.9.15–18) | white surf, sand, and the tracks of eight wheels filling with sea | S41 |
+| LOC_BHARATA_BHUMI | The land of Bhārata, told river by river and people by people (6.10.5–73) | real country, no palaces: dawn, noon, night; mouths at water, hands at work, faces that look straight at us | S41 |
+| LOC_LAVANA_SAMUDRA | The salt sea (6.12.6–7) | a night sea that is heard more than seen; far off a hill of coral with a wave breaking on it | S41 |
+| LOC_SHAKADVIPA | Śākadvīpa, where there is no king and no rod (6.12.8–37) | seven hills: one where clouds sleep, one under a star that never moves, one dark and giving light, one of saffron; four villages, one smoke; a throne-stone with goats on it [DESIGN] | S41 |
+| LOC_UTTARA_DVIPA | The islands further north: Kuśa, Śālmali, Krauñca (6.13.1–23) | seas of ghee, whey, wine and heat; a clump of grass in the middle of a country, and a whole people bowing with it | S41 |
+| LOC_PUSHKARA_DVIPA | Puṣkara, where Prajāpati himself is king (6.13.24–31) | a hill of gems, gods sitting like neighbours; food that is simply there | S41 |
+| LOC_DIGGAJA | Samā, the Level, where the four elephants of the quarters stand (6.13.32–37) | a flat square country without grass, wind from everywhere, and at each corner something one takes for a mountain | S41 |
 
 ## 4. New extras and creatures
 
@@ -147,6 +163,15 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | X_DASHARNA_DUTA | The messengers of Daśārṇa: a chamberlain (5.190.19–191.9), then a learned Brahmin, the king's own priest (5.193.13–20) | S40 |
 | X_GUPTACHARA | Bhīṣma's spies in Drupada's city, "like idiots, blind and deaf" (5.187.13; 193.58): a laughing fool, a blind singer, a deaf beggar; ordinary faces one has seen before | S40 |
 | X_YAKSHA_GANA | Kubera's yakṣas (5.193.33–47): many sizes, leaf, bark and bronze; all of them know, and nobody wants to say it [DESIGN] | S40 |
+| X_MERU_JANA | The people of Meru's sides (6.7.29–34; 6.8.12–17; 6.9.2–7): gold, black, white as the night lily; long-lived and in good spirits; all shown with the same dignity, never as exhibits | S41 |
+| X_KURU_MITHUNA | The pairs of the Northern Kurus (6.8.7–10): one couple in three ages, never more than an arm apart; one cloth between them [DESIGN] | S41 |
+| X_ARUNAGRA | The sixty-six thousand who walk before the sun to shield the creatures (6.8.28–31): golden, thin, arms lifted, seen mostly as dark strokes against light | S41 |
+| X_AIRAVATA_JANA | The people of Airāvata (6.9.12–14): lotus-coloured, wide open eyes, no blink; a butterfly can sit on them | S41 |
+| X_JANAPADA | The peoples of the land of Bhārata (6.10.12–68): one real face for each name, every age and trade, own headcloth, own colour, own tools; half a second each, always looking straight into the lens [DESIGN] | S41 |
+| CR_SUMUKHA_PAKSHI | The bird Sumukha, Suparṇa's son (6.7.12–13): broad chest, sharp eye; gold on Meru, plain brown when he has left it [DESIGN]. Not the nāga Sumukha of S35 | S41 |
+| CR_BHARUNDA | The birds called Bhāruṇḍa (6.8.11): very large, sharp beaks, great strength; they carry the dead away to the caves, gently | S41 |
+| CR_DIGGAJA | The elephants of the quarters: Vāmana, Airāvata, Supratīka and the fourth, whom the verse does not name (6.13.33–37): too large for any frame; old wet kind eyes; trunk-tips like lotuses that take in a storm and let it out as a breath | S41 |
+| CR_RAHU | Rāhu Svarbhānu (6.13.39–45): no face and no anger; a round darkness a little larger than the moon and the sun | S41 |
 
 ## 5. The episodes
 
@@ -163,5 +188,6 @@ Built from `src/` by `tools/build_series.py --series 2A`. The verse range is eve
 | S38 | जो राजा नहीं बने | 5.145–5.147 | 67:15 |
 | S39 | उन्नीसवीं सेना | 5.155 | 38:55 |
 | S40 | आधी नदी | 5.170–193 | 181:30 |
+| S41 | मुट्ठी भर धरती | 6.5–13 | 124:30 |
 
-Still to write: S41 to S43. The card ranges are in `06_Story_Design_P05-18/STORY_DESIGN_2A_Udyoga_Bhishma.md`, "Series table".
+Still to write: S42 and S43. The card ranges are in `06_Story_Design_P05-18/STORY_DESIGN_2A_Udyoga_Bhishma.md`, "Series table".

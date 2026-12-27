@@ -307,6 +307,14 @@ One event, two tellings. **The first telling we film is the master.** The second
 | Asleep or dead, the same | 5.184.16 (series S40.46), Aśvatthāman listening [BRIDGE] | 10.1–10.8 (film 3A) | the night among the sleepers |
 | Sthūṇa gets his form back | 5.193.46 (series S40.78) | 10.8.60 (film 3A) | the curse ends when Śikhaṇḍin is killed in battle; the CE does not show the yakṣa again. One shot, if at all: a white house, a door that opens [DESIGN] |
 | The river mourns | 5.179.22–5.187.36 (series S40.33–S40.57) | 13.154.18–34 (film 3B) | Kāśī and Rāma's duel in his mother's own mouth; "not Śikhaṇḍin: Arjuna" |
+| The needle and the fist | 5.125.26 (`P2C07S68-08`, `-09`); 6.5.20–21 (series S41.6, S41.65) [DESIGN] | 15.5.12 (film 3B) | the son gave up not a needle's point; the father keeps a fistful all night and lets go only asleep; at the end he sleeps on the bare ground |
+| The Northern Kurus | 2.25.7–14 (`P1C06S32-02`); 6.8.2–11 (series S41.24–S41.25) | 11.26.17; 15.41.15 (film 3B) | "no fighting here"; "they never leave one another"; then Yudhiṣṭhira tells this same king that some of the dead went there |
+| No king, no rod | 6.12.36 (series S41.56) | 12.59.14–17 (film 3B; series 3B) | what Sañjaya tells of a far island Bhīṣma tells of the first age, nearly word for word |
+| Dogs for meat | 6.10.71 (`P2C08S40`; series S41.45) | 11.4.6; 12.122.21 (series 3B) | *sārameyā ivāmiṣam*: kings; the ills of the body; people when the rod had vanished |
+| The lake where the conch lay | 2.3.2–18 (`P1C06S16-02`, `-03`); 6.7.40–43 (series S41.20) | 6.23.15 (film C28) | the same water, now empty; the next morning Devadatta is blown |
+| The blind man asks for a colour | 5.44.18 (series S34) | 6.12.18 (series S41.53) | first of the undying, then of a people; the answer is Kṛṣṇa's light |
+| Sañjaya goes, and comes back | 6.13.50 (series S41.65) [BRIDGE] | 6.14.1–3 (film C29) | he leaves at dawn with earth on his arms, and returns "from the battle" with one sentence |
+| Time folds up the world | 6.4.2–3 Vyāsa (film C26) | 6.9.20 the king (series S41.34); 1.1.189 Sañjaya, after the war (series S01) | the father says it to the son; the son says it back; the servant says it to him when it has happened |
 | Duryodhana in Rasātala | 3.239.25–3.240.28 (film B19, `P2C04S38`) | 5.103.38 (film C15, `P2C07S65-05`; series S35.15, S35.36) | "as the Lord made me", the hand on the thigh; he told nobody (3.240.34) |
 | The reed in a boy's hand | 1.57.78; 1.101.24 (film A06, `P1C02S26-01`) | 5.44.4 (series S34.23) | a child's fingers and one thin bright reed; Vidura's palm closes and he does not know why |
 | The person the size of a thumb | 3.281.16 (film B21, `P2C05S09-06`; series S31.37) | 5.45.24 (series S34.36) | the same height, two arms, two legs; there a small flame, here a man of reed |
