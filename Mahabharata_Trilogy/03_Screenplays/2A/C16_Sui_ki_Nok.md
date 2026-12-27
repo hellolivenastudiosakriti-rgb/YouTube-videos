@@ -1,12 +1,12 @@
 # Film 2A · C16 · सुई की नोक (a father who is not his own master; a peace shown gesture by gesture that never was; the needle)
 
-**Screenplay · v1 · 26 Dec 2026 · register B (locked)**
+**Screenplay · v1 · 27 Dec 2026 · register B (locked)**
 
 - **Film:** 2A धर्मक्षेत्र (working title). **Sequence:** C16, 0:55–1:00 (5 minutes).
 - **Cards:** UD-09-14..UD-09-20.
 - **CE:** 5.122.1–5.126.32 (164 verses). **Ganguli:** Udyoga Parva, his Sections CXXIV to CXXVIII.
 - **Beats from the Story Design:** intensity per minute 6 6 7 8 8; TURN@58, HOOK@59.
-- **Speech:** 4 scenes, 18 spoken lines, 389 words: about 56% of the time (24 verses heard in full or in part).
+- **Speech:** 4 scenes, 19 spoken lines, 406 words: about 59% of the time (25 verses heard in full or in part).
 - **Source of every line:** the BORI e-text, read verse by verse for this draft, with the star passages *0472 to *0480. Section 4 shows where each verse is used; section 5 lists every spoken line with its verse.
 
 ---
@@ -83,7 +83,12 @@ ACTION [BRIDGE]: **युवराज।** दुर्योधन की आ�
 
 **⏱ 1:24 · इंटेंसिटी 6–7**
 
-ACTION [CE 5.123.1–18]: भीष्म (BHS_C), फिर द्रोण (DRO_C): **केशव की बात मान लो; अपने कुल के हत्यारे मत बनो।** दुर्योधन बार-बार लंबी साँस छोड़ता है। तब विदुर (VID_B), उसे देखते हुए:
+ACTION [CE 5.123.1–16]: भीष्म (BHS_C), फिर द्रोण (DRO_C): **केशव की बात मान लो; अपने कुल के हत्यारे मत बनो।** दुर्योधन बार-बार लंबी साँस छोड़ता है। गुरु उसे देखते हैं, और थक जाते हैं।
+
+DROṆA (DRO_C) [CE 5.123.17cd, 17ef]:
+"यह सब तुमसे कह दिया; जैसा चाहो, वैसा करो। इससे अधिक तुमसे कहने का मुझमें उत्साह नहीं।"
+
+ACTION [CE 5.123.18]: तब विदुर (VID_B), उसे देखते हुए:
 
 VIDURA (VID_B) [CE 5.123.19, 20cd]:
 "दुर्योधन, मुझे तुम्हारा शोक नहीं; शोक इन दो वृद्धों का है, गांधारी और तुम्हारे पिता का। … मित्र मारे गए, मंत्री मारे गए, वे भटकेंगे, पंख कटे दो पक्षियों-से।"
@@ -184,7 +189,9 @@ ACTION [CE 5.126.32; BRIDGE]: कृष्ण उन बूढ़ों की �
 | 5.122.57 | OTT: look at your sons, your brothers, your kinsmen: let them not perish because of you |
 | 5.122.58–60 | C16.1, spoken |
 | 5.122.61 | OTT: look at your sons, your brothers, your kinsmen: let them not perish because of you |
-| 5.123.1–18 | C16.2, seen |
+| 5.123.1–16 | C16.2, seen |
+| 5.123.17 | C16.2, spoken |
+| 5.123.18 | C16.2, seen |
 | 5.123.19–20 | C16.2, spoken |
 | 5.123.21–27 | C16.2, seen |
 | 5.124.1 | C16.2, seen |
@@ -228,21 +235,22 @@ Every spoken line with its verse. The Sanskrit gives only the first words of eac
 | 1 | Dhṛtarāṣṭra | "मैं अपने वश में नहीं…" | 5.122.3, 4ab | *na tv ahaṁ svavaśas tāta*; *anunetuṁ mahābāho* | I am not my own man, friend; what is being done is not dear to me. … Try to win over my fool Duryodhana, who oversteps the teaching, Kṛṣṇa. |
 | 2 | Kṛṣṇa | "कौरवों का कुछ तो बचे;…" | 5.122.58 | *astu śeṣaṁ kauravāṇāṁ* | Let something of the Kauravas be left; let this house not be beaten down. Let them not call you, king, the killer of your house, your fame lost. |
 | 3 | Kṛṣṇa | "वे महारथी युवराज-पद पर आपको…" | 5.122.59ab, 60 | *tvām eva sthāpayiṣyanti*; *mā tāta śriyam āyāntīm* | It is you those great warriors will set up as yuvarāja. … Do not scorn, friend, the Fortune that is coming, that stands ready. Give half to the Pārthas and win great Fortune. |
-| 4 | Vidura | "दुर्योधन, मुझे तुम्हारा शोक नहीं;…" | 5.123.19, 20cd | *duryodhana na śocāmi*; *hatamitrau hatāmātyau* | Duryodhana, I do not grieve for you; I grieve for these two old ones, Gāndhārī and your father. … Their friends killed, their counsellors killed, they will wander like two birds with cut wings. |
-| 5 | Bhīṣma | "जब तक दोनों कृष्ण ने…" | 5.124.2ab, 3d | *yāvat kr̥ṣṇāv asaṁnaddhau*; *hrīniṣedho maheṣvāsas* | While the two Kṛṣṇas are not yet armed, while Gāṇḍīva still lies … let the slaughter rest. |
-| 6 | Droṇa | "तुम सिर झुकाकर प्रणाम करो,…" | 5.124.12, 13cd | *abhivādayamānaṁ tvāṁ*; *skandhe nikṣipatāṁ bāhuṁ* | Bow your head in greeting, and let Yudhiṣṭhira, Dharma's king, elephant among kings, take you in his two hands. … Let him lay his arm on your shoulder, for peace. |
-| 7 | Bhīṣma | "साल जैसे कंधों वाला महाबाहु…" | 5.124.15 | *śālaskandho mahābāhus* | Let long-armed Wolf-belly, with shoulders like a śāla tree, embrace you and speak gently to you, for peace. |
-| 8 | Droṇa | "वीर पांडव भाइयों से तुम्हें…" | 5.124.17 | *dr̥ṣṭvā tvāṁ pāṇḍavair vīrair* | Seeing you joined with your brothers, the Pāṇḍava heroes, let these kings shed tears of joy. |
-| 9 | Duryodhana | "मैं यहाँ अपना कोई दोष…" | 5.125.5ab, 6 | *na cāhaṁ lakṣaye kaṁ cid*; *na cāhaṁ kaṁ cid atyartham* | I see no wrong of my own here. … Even when I think it over, Keśava, I see no great fault of mine, not even a very small one. |
-| 10 | Duryodhana | "हम क्षत्रियों का यही मुख्य…" | 5.125.16 | *mukhyaś caivaiṣa no dharmaḥ* | This is the first dharma of us kṣatriyas, Janārdana: that we should lie in battle on a bed of arrows. |
-| 11 | Duryodhana | "खड़ा ही रहे, झुके नहीं;…" | 5.125.19 | *udyacched eva na named* | One should only stand up, never bend; to stand up is manhood. One should rather break where there is no joint than bow here to anyone. |
-| 12 | Duryodhana | "माधव, तीखी सुई की नोक…" | 5.125.26 | *yāvad dhi sūcyās tīkṣṇāyā* | As much ground, Mādhava, as the point of a sharp needle can pierce: even so much of our land is not to be given up to the Pāṇḍavas. |
-| 13 | Kṛṣṇa | "वीर-शय्या मिलेगी; आपकी यह इच्छा…" | 5.126.2 | *lapsyase vīraśayanaṁ* | You will get the hero's bed; you will have that wish. Be steady, with your ministers: there will be a great slaughter. |
-| 14 | Kṛṣṇa | "और मूढ़, आप जो मानते…" | 5.126.3 | *yac caivaṁ manyase mūḍha* | And what you think, fool, "I have done no wrong to the Pāṇḍavas": kings, hear all of it. |
-| 15 | Kṛṣṇa | "अपने बांधव की पत्नी का…" | 5.126.8 | *kaś cānyo jñātibhāryāṁ vai* | Who else would so wrong a kinsman's wife, bring her to the hall and say what you said to Draupadī? |
-| 16 | Kṛṣṇa | "वारणावत में, माँ के साथ,…" | 5.126.13 | *saha mātrā pradagdhuṁ tān* | At Vāraṇāvata you tried with all your might to burn those children with their mother; and that work of yours did not succeed. |
-| 17 | Duḥśāsana | "राजन्, आप अपनी इच्छा से…" | 5.126.22 | *na cet saṁdhāsyase rājan* | If you do not make peace with the Pāṇḍavas by your own wish, king, the Kauravas will bind you and give you to Kuntī's son. |
-| 18 | Bhīṣma | "जनार्दन, मुझे लगता है, यह…" | 5.126.31 | *kālapakvam idaṁ manye* | Janārdana, I think this whole kṣatriya race is ripe for Time. All the kings, with their ministers, have followed him in their folly. |
+| 4 | Droṇa | "यह सब तुमसे कह दिया;…" | 5.123.17cd, 17ef | *etat te sarvam ākhyātaṁ*; *na hi tvām utsahe vaktuṁ* | All this has been told to you; do as you wish. I have no heart to say more to you. |
+| 5 | Vidura | "दुर्योधन, मुझे तुम्हारा शोक नहीं;…" | 5.123.19, 20cd | *duryodhana na śocāmi*; *hatamitrau hatāmātyau* | Duryodhana, I do not grieve for you; I grieve for these two old ones, Gāndhārī and your father. … Their friends killed, their counsellors killed, they will wander like two birds with cut wings. |
+| 6 | Bhīṣma | "जब तक दोनों कृष्ण ने…" | 5.124.2ab, 3d | *yāvat kr̥ṣṇāv asaṁnaddhau*; *hrīniṣedho maheṣvāsas* | While the two Kṛṣṇas are not yet armed, while Gāṇḍīva still lies … let the slaughter rest. |
+| 7 | Droṇa | "तुम सिर झुकाकर प्रणाम करो,…" | 5.124.12, 13cd | *abhivādayamānaṁ tvāṁ*; *skandhe nikṣipatāṁ bāhuṁ* | Bow your head in greeting, and let Yudhiṣṭhira, Dharma's king, elephant among kings, take you in his two hands. … Let him lay his arm on your shoulder, for peace. |
+| 8 | Bhīṣma | "साल जैसे कंधों वाला महाबाहु…" | 5.124.15 | *śālaskandho mahābāhus* | Let long-armed Wolf-belly, with shoulders like a śāla tree, embrace you and speak gently to you, for peace. |
+| 9 | Droṇa | "वीर पांडव भाइयों से तुम्हें…" | 5.124.17 | *dr̥ṣṭvā tvāṁ pāṇḍavair vīrair* | Seeing you joined with your brothers, the Pāṇḍava heroes, let these kings shed tears of joy. |
+| 10 | Duryodhana | "मैं यहाँ अपना कोई दोष…" | 5.125.5ab, 6 | *na cāhaṁ lakṣaye kaṁ cid*; *na cāhaṁ kaṁ cid atyartham* | I see no wrong of my own here. … Even when I think it over, Keśava, I see no great fault of mine, not even a very small one. |
+| 11 | Duryodhana | "हम क्षत्रियों का यही मुख्य…" | 5.125.16 | *mukhyaś caivaiṣa no dharmaḥ* | This is the first dharma of us kṣatriyas, Janārdana: that we should lie in battle on a bed of arrows. |
+| 12 | Duryodhana | "खड़ा ही रहे, झुके नहीं;…" | 5.125.19 | *udyacched eva na named* | One should only stand up, never bend; to stand up is manhood. One should rather break where there is no joint than bow here to anyone. |
+| 13 | Duryodhana | "माधव, तीखी सुई की नोक…" | 5.125.26 | *yāvad dhi sūcyās tīkṣṇāyā* | As much ground, Mādhava, as the point of a sharp needle can pierce: even so much of our land is not to be given up to the Pāṇḍavas. |
+| 14 | Kṛṣṇa | "वीर-शय्या मिलेगी; आपकी यह इच्छा…" | 5.126.2 | *lapsyase vīraśayanaṁ* | You will get the hero's bed; you will have that wish. Be steady, with your ministers: there will be a great slaughter. |
+| 15 | Kṛṣṇa | "और मूढ़, आप जो मानते…" | 5.126.3 | *yac caivaṁ manyase mūḍha* | And what you think, fool, "I have done no wrong to the Pāṇḍavas": kings, hear all of it. |
+| 16 | Kṛṣṇa | "अपने बांधव की पत्नी का…" | 5.126.8 | *kaś cānyo jñātibhāryāṁ vai* | Who else would so wrong a kinsman's wife, bring her to the hall and say what you said to Draupadī? |
+| 17 | Kṛṣṇa | "वारणावत में, माँ के साथ,…" | 5.126.13 | *saha mātrā pradagdhuṁ tān* | At Vāraṇāvata you tried with all your might to burn those children with their mother; and that work of yours did not succeed. |
+| 18 | Duḥśāsana | "राजन्, आप अपनी इच्छा से…" | 5.126.22 | *na cet saṁdhāsyase rājan* | If you do not make peace with the Pāṇḍavas by your own wish, king, the Kauravas will bind you and give you to Kuntī's son. |
+| 19 | Bhīṣma | "जनार्दन, मुझे लगता है, यह…" | 5.126.31 | *kālapakvam idaṁ manye* | Janārdana, I think this whole kṣatriya race is ripe for Time. All the kings, with their ministers, have followed him in their folly. |
 
 **Words that matter:**
 - **5.122.3** *na tv ahaṁ svavaśaḥ*: "but I am not under my own will". He says it before all the kings.

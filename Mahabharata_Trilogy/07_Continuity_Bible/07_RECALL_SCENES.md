@@ -342,7 +342,7 @@ Rule R1 or R3 of §1 for all of these. **Each voice gets one frame, never the sa
 | SPOKEN IN | BY | OLD MOMENT | WHAT WE CUT IN | RULE |
 |---|---|---|---|---|
 | 6.15.66–68 | Dhṛtarāṣṭra | the dice hall: a game with the bodies of men for the board | his own hand on the arm of the throne that day; no other face | R1, one frame |
-| 6.33.41–42 | Arjuna | "Hey Kṛṣṇa, hey Yādava, hey friend": years of play, bed, seat and meals | three seconds of silent friendship from A24–A26 (a boat, a meal, a joke) | R1, three frames |
+| 6.33.41–42 | Arjuna | "Hey Kṛṣṇa, hey Yādava, hey friend": years of play, bed, seat and meals | three seconds of silent friendship: the hot white sky over the Yamunā (`P1C05S66-01`), the teasing on Raivataka (`P1C05S56-05`), the bed of C03 (C31.3) | R1, three frames |
 | 6.41 | — | a pupil on foot before his teacher's chariot (5.179) | nothing cut in: the same height of the camera as UD-13-11 | match |
 | 6.61–6.62 | Bhīṣma | an old song of Brahmā | inlay | told tale |
 | 6.86.10–14 | Sañjaya | Irāvat in Indra's palace | new shot in the light of `P2C03S01`–`S02` (B09) | R3 |

@@ -228,20 +228,26 @@ BH-07-08 · Title · TAG · CE ref
 - ⚠ CE knot: "killed" is Sañjaya's word; Bhīṣma lies alive on the arrows until Anuśāsana (13.153–154).
 - ⚠ Not CE: Sañjaya going to the field and coming home every day (*0059).
 - Film: the cold open of the war half. The end first, then the story: from here to 6.117 the audience knows. No hour is named.
+- Film: C29.1.
 
 **BH-03-02 · Seventy-five verses of questions** · `MAIN` (short) · CE 6.15.1–59
 - How did he fall from the car, my father like Indra (15.1)? Who followed him, who guarded his wheels, right, left, front, back (15.30–33)? How could they kill him whom Rāma could not? The army is like a woman whose man is killed, like a herd without its cowherd (15.49, sense).
 - Lines (CE): Dhṛtarāṣṭra: "Dharma is weaker than adharma, I am sure of it now, if the Pāṇḍavas want a kingdom having killed their old teacher" (15.42, sense). "Surely my heart is hard, of the very stuff of stone, that it does not break, having heard that Bhīṣma, the tiger among men, is killed" (15.53).
 - Film: he asks as a son. No answer is given in this scene.
+- Lines (CE), added for C29: Dhṛtarāṣṭra: "He lies on the ground like a tree broken by the wind, by my bad counsel, as he did not deserve" (15.15): Sañjaya's own verse 14.13 with "my" for "your". "You tell me that Bhīṣma is killed; what grief is greater than this?" (15.44; cf. 5.130.31, 5.137.3).
+- Film: C29.2.
 
 **BH-03-03 · The battle as a dice hall** · `MAIN` · CE 6.15.60–75
 - Lines (CE): Dhṛtarāṣṭra: "Cruel is this law of the kṣatriyas that the seers have shown, by which the Pāṇḍavas want the kingdom having killed Śaṃtanu's son" (15.60). "Or we want the kingdom, having had the grandfather killed. Pṛthā's sons stand in the kṣatriya's law, they do no wrong" (15.61, sense). "The hall of battle, hard to enter, its floor spread with the bodies of men, elephants and horses, its dice arrows, spears, maces, swords and lances: into it the dull gamblers went, for the terrible stake of life. Who played there?" (15.66–67, sense). "Who won there, who was beaten, who hit the mark, who was thrown down, besides Bhīṣma? Tell me that, Saṃjaya" (15.68, sense). "The grief grown in my heart, the great one that my son made, you make it flare, as if you poured ghee on fire" (15.70). "I will hear those griefs that Duryodhana made. So tell me everything that happened there, Saṃjaya" (15.72).
 - Film: the bridge from 1A's hall to the field. The gaming cloth and the plain in one cut. 110.43 pays it: "Bhīṣma was the stake".
+- Film: C29.2. "Who won there, who was beaten?" (15.68) answers his own "What is won? what is won?" (2.58.41, A32; P1C07S07-04).
 
 **BH-03-04 · "Do not hang this fault on Duryodhana"** · `MAIN` (short) · CE 6.16.1–10
 - Lines (CE): Sañjaya: "This question is right for you, great king, as you deserve; but do not hang this fault on Duryodhana" (16.1). "The man who comes to harm by his own bad deed ought not to suspect another of that wrong" (16.2). "The Pāṇḍavas bore the deceit of clever cheats, with their people, looking to you, and forgave it long in the forest" (16.4, sense).
 - He bows to Vyāsa, by whose grace he has divine sight, hearing from far, knowledge of other men's minds, of past and future, going through the air, and safety from weapons (16.7–9). The heading of the whole tale (16.10).
 - Film: 16.1–3 = 5.156.8–10: the same Hindi (UD-12-05).
+- Lines (CE), added for C29: Sañjaya: "Hear from me at length this strange and most wonderful great war of the Bharatas, as it was, that makes the hair stand on end" (16.10).
+- Film: C29.3.
 
 **BH-03-05 · Duryodhana to Duḥśāsana: guard the lion** · `MAIN` · CE 6.16.11–20
 - The arrays stand. Duryodhana to Duḥśāsana: quickly yoke the cars that guard Bhīṣma; hurry all the divisions (16.11–12).
@@ -341,6 +347,7 @@ BH-07-08 · Title · TAG · CE ref
 - His eyes are full of tears (24.1).
 - Lines (CE): Kṛṣṇa: "From where has this dirt come upon you at such a hard hour, Arjuna? No noble man would have it; it does not lead to heaven; it brings shame" (24.2). "Do not give way to weakness, Pārtha; it does not suit you. Leave this small faintness of the heart and stand up, burner of foes" (24.3).
 - Film: the first word of the Lord is hard. *klaibya* = weakness, being without power; the Hindi uses no word that insults a group of people. The same root comes back from Bhīṣma's, Droṇa's, Kṛpa's and Śalya's own mouths (41.37, 52, 67, 78).
+- Film: C30.1.
 
 **BH-04-06 · "I am your pupil. Teach me." "I will not fight."** · `MAIN` · CE 6.24.4–11
 - Lines (CE): Arjuna: "How shall I fight in battle against Bhīṣma and Droṇa with arrows, Madhusūdana, who deserve my worship?" (24.4). "Better to eat a beggar's food in this world and not kill teachers of great might. If I killed teachers who want my good, here on earth I would eat joys smeared with blood" (24.5, sense). "We do not know which is heavier for us, that we win or that they win over us. Dhṛtarāṣṭra's sons, whom killing we would not wish to live, stand before us" (24.6). "My very nature is struck by the fault of pity; my mind is confused about dharma; I ask you: what is better for certain, tell me that. I am your pupil: teach me, I have come to you" (24.7).
@@ -349,37 +356,45 @@ BH-07-08 · Title · TAG · CE ref
 - Lines (CE): Kṛṣṇa: "You grieve for those who need no grief, and speak words of wisdom. The wise grieve neither for the dead nor for the living" (24.11).
 - ⚠ CE knot: *arthakāmān* (24.5) can be "who want my good" or "who want wealth". Beside 41.36, "man is the slave of wealth", the second is just as near. Choose one Hindi word that can carry both.
 - Film: the friend becomes the pupil in one word, *śiṣyaḥ*. First sequence after the interval.
+- Film: C30.1.
 
 **BH-04-07 · Worn clothes** · `MAIN` · CE 6.24.12–30
 - Lines (CE): Kṛṣṇa: "Never was I not, nor you, nor these lords of men; and never shall we all not be, from now on" (24.12). "As for the one in this body there is childhood, youth, old age, so there is the coming to another body. The steady man is not confused by it" (24.13). "It is not born, it never dies; having been, it will not cease to be. Unborn, always, everlasting, old, it is not killed when the body is killed" (24.20, sense). "As a man throws off worn clothes and takes others that are new, so the one in the body throws off worn bodies and goes to others that are new" (24.22). "Weapons do not cut it, fire does not burn it, water does not wet it, wind does not dry it" (24.23). "For the born, death is certain; and birth is certain for the dead. So, for what cannot be avoided, you should not grieve" (24.27).
 - One sees it as a wonder, one speaks of it as a wonder (24.29).
 - Film: the camera may look for the "worn clothes" on Bhīṣma, Droṇa, Virāṭa: old men in new mail. No frozen time.
+- Film: C30.2.
 
 **BH-04-08 · The open door; what people will say** · `MAIN` (short) · CE 6.24.31–38
 - The kṣatriya's argument: a just war is an open door to heaven (24.32); shame is worse than death for a man who has been honoured (24.34); they will think you left the fight from fear (24.35).
 - Lines (CE): Kṛṣṇa: "Killed you will reach heaven, winning you will enjoy the earth. So stand up, son of Kuntī, resolved to fight" (24.37).
 - Film: 24.32 uses the picture Bhīṣma used at dawn (17.8): the same door for both armies.
+- Lines (CE), added for C30: Kṛṣṇa: "This open door of heaven has come of itself, Pārtha; happy the kṣatriyas who get such a war" (24.32) = "the great open door to heaven" (17.8).
+- Film: C30.2.
 
 **BH-04-09 · "To the work alone you have a right"** · `MAIN` · CE 6.24.39–53
 - Lines (CE): Kṛṣṇa: "To the work alone you have a right, never to its fruits. Let the fruit of work not be your motive, nor cling to doing nothing" (24.47). "Standing in yoga do your works, Dhanaṃjaya, clinging let go; be the same in success and failure. Evenness is called yoga" (24.48). "Yoga is skill in works" (24.50).
 - Film: the most quoted verse of the Gītā: in the CE it is said to a man sitting on the floor of a chariot.
+- Film: C30.3.
 
 **BH-04-10 · The tortoise; the ladder of ruin; the sea** · `MAIN` (short) · CE 6.24.54–72
 - Arjuna asks how a man of steady mind speaks, sits, walks (24.54).
 - The tortoise that draws in its limbs (24.58).
 - Lines (CE): Kṛṣṇa: "A man thinks of things: a tie to them is born. From the tie is born desire; from desire is born anger" (24.62). "From anger comes confusion; from confusion, loss of memory; from loss of memory, the ruin of the mind; from the ruin of the mind he is lost" (24.63). "Of the senses that wander, the one the mind follows carries off his wisdom, as wind a ship on the water" (24.67). "What is night for all beings, in that the restrained one wakes" (24.69, sense). "As waters go into the sea that fills and stands unmoved, so he into whom all desires go, he finds peace, not the one who desires desires" (24.70).
 - Film: 24.62–63 is Yudhiṣṭhira at the dice and Duryodhana all his life. Cut to neither; one look across at the Kuru line is enough.
+- Film: C30.3. *Moha* and *smṛti* lost (24.63) are found again in 40.73: the same Hindi, मोह and स्मृति.
 
 **BH-04-11 · "Why do you set me to a terrible work?"** · `MAIN` (short) · CE 6.25.1–35
 - Lines (CE): Arjuna: "If you think the mind better than the work, Janārdana, why do you set me to a terrible work, Keśava?" (25.1). "With these mixed words you seem to confuse my mind. Tell me one thing, for certain, by which I may reach the better" (25.2).
 - Nobody stays even for a moment without work (25.5). The wheel of sacrifice, rain, food (25.10–16).
 - Lines (CE): Kṛṣṇa: "Whatever the best man does, that and that other people do" (25.21). "There is nothing in the three worlds that I must do, Pārtha, nothing not gained that I must gain; and yet I am at work" (25.22). "Better one's own dharma without merit than another's well done. Death in one's own dharma is better; another's dharma brings fear" (25.35).
 - Film: 25.22 is said by a man holding eight reins.
+- Film: C30.3.
 
 **BH-04-12 · "By what is a man driven to do evil?"** · `MAIN` · CE 6.25.36–43
 - Lines (CE): Arjuna: "Then by what is a man driven to do evil, even unwilling, Vārṣṇeya, as if set to it by force?" (25.36).
 - Lines (CE): Kṛṣṇa: "It is desire, it is anger, born of the strand of passion, the great eater, the great evil. Know it as the enemy here" (25.37). "As fire is covered by smoke and a mirror by dust" (25.38, sense).
 - Film: the question of all six films, asked by the man who will have to kill.
+- Film: C30.4.
 
 **BH-04-13 · "Age after age"** · `MAIN` · CE 6.26
 - The old yoga, told to Vivasvat, by him to Manu, by him to Ikṣvāku, lost in time (26.1–2).
@@ -387,9 +402,11 @@ BH-07-08 · Title · TAG · CE ref
 - Lines (CE): Arjuna: "Your birth is later, Vivasvat's birth was earlier. How am I to understand that you told it in the beginning?" (26.4).
 - Lines (CE): Kṛṣṇa: "Many births of mine are gone, and of yours, Arjuna. I know them all; you do not know them, burner of foes" (26.5). "Whenever dharma grows weak, bhārata, and adharma rises up, then I send myself out" (26.7). "To guard the good, to destroy those who do evil, to set dharma firm, I come to be, age after age" (26.8). "As people come to me, so I receive them" (26.11). "So cut this doubt, born of not knowing, that stands in your heart, with the sword of knowing; go to yoga, stand up, bhārata" (26.42).
 - Film: 26.7cd = 3.187.26cd (S26): the same Hindi.
+- Film: C30.4.
 
 **BH-04-14 · The lotus leaf; the same in all** · `EXT` with a `MAIN` line · CE 6.27
 - Leaving works or doing them? Both lead to the good; doing is better (27.1–3). Not touched, like a lotus leaf by water (27.10). The learned see the same in a brahmin, a cow, an elephant, a dog and one who cooks dogs (27.18). "The friend of all beings" (27.29).
+- Film: C30.5 (the lines there); the rest S42.
 
 **BH-04-15 · The lamp; the torn cloud** · `EXT` with a `MAIN` line · CE 6.28
 - Lines (CE): Kṛṣṇa: "Let a man lift himself by himself, let him not sink himself. He himself is his own friend, he himself is his own enemy" (28.5). The lamp where there is no wind (28.19).
@@ -397,43 +414,52 @@ BH-07-08 · Title · TAG · CE ref
 - Lines (CE): Kṛṣṇa: "No doubt, long-armed one, the mind is restless and hard to hold. But by practice, son of Kuntī, and by letting go, it is held" (28.35).
 - He who falls half way, is he lost like a torn cloud (28.37–38)? No one who does good goes to a bad end, my dear (28.40).
 - ⚠ 28.5cd = 5.34.62cd (Vidura): the same Hindi.
+- Film: C30.5 (the lines there); the rest S42.
 
 **BH-04-16 · Pearls on a thread** · `EXT` with a `MAIN` line · CE 6.29
 - Lines (CE): Kṛṣṇa: "All this is strung on me like pearls on a thread" (29.7). Taste in the waters, light in moon and sun (29.8). The one who knows "Vāsudeva is all" is very rare (29.19).
+- Film: C30.5 (the lines there); the rest S42.
 
 **BH-04-17 · "Think of me, and fight"; the bright road and the dark** · `MAIN` (two lines) · CE 6.30
 - What a man thinks of at the end, to that he goes (30.6).
 - Lines (CE): Kṛṣṇa: "So at all times think of me, and fight" (30.7).
 - The day and night of Brahmā (30.17). The bright road, the six months of the sun's northern going; the dark road, the southern six (30.24–26).
 - Film: PLANT. Bhīṣma will lie waiting for exactly this (114.86–97; 13.153).
+- Film: C30.5 (the lines there); the rest S42.
 
 **BH-04-18 · A leaf, a flower, a fruit, water** · `EXT` with a `MAIN` line · CE 6.31
 - Lines (CE): Kṛṣṇa: "A leaf, a flower, a fruit, water: whoever gives it to me with love, that offering of love I eat" (31.26, sense). "I am the same to all beings; no one is hateful to me, no one dear. But those who love me are in me, and I in them" (31.29, sense).
 - Even a man of very bad conduct, if he turns to him alone (31.30–31).
 - ⚠ 31.32 calls women, vaiśyas and śūdras by a hard word in the same breath as it opens the highest way to them. Do not quote it on screen without thought.
+- Film: C30.5 (the lines there); the rest S42.
 
 **BH-04-19 · "I am the dice game of cheaters"** · `MAIN` (short) · CE 6.32
 - Arjuna asks to hear more; he cannot have enough of it (32.12–18).
 - The list (32.19–40): the sun of lights, the moon, Himālaya, the aśvattha, Garuḍa, Rāma of those who bear arms, the daughter of Jahnu of rivers (32.31).
 - Lines (CE): Kṛṣṇa: "I am the dice game of cheaters, I am the fire of those who have fire" (32.36). "Of the Vṛṣṇis I am Vāsudeva, of the Pāṇḍavas Dhanaṃjaya; of silent seers too I am Vyāsa" (32.37, sense). "Holding up this whole world with one part of me I stand" (32.42).
 - Film: 32.36 to a man whose family was lost at dice; hold on Arjuna.
+- Film: C30.5 (the lines there); the rest S42.
 
 **BH-04-20 · "I give you a divine eye"** · `MAIN` · CE 6.33.1–14
 - Lines (CE): Arjuna: "I wish to see your lordly form, highest of men" (33.3). "If you think, lord, that it can be seen by me, then show me yourself, lord of yoga, the undying" (33.4).
 - Lines (CE): Kṛṣṇa: "But you cannot see me with this eye of your own. I give you a divine eye: see my lordly power" (33.8).
 - What is seen: many mouths and eyes, many wonders, many divine ornaments, many divine weapons raised (33.10); divine garlands and clothes, divine scents (33.11). "If the light of a thousand suns rose at once in the sky, it would be like the light of that great-souled one" (33.12). The whole world standing in one place, divided in many parts, in his body (33.13). His hair on end, his head bowed, his palms joined, he speaks (33.14).
 - Film: the offer of an eye was made once already in this parva, and refused (2.6–7). Only Arjuna sees it: the armies see a car that stands still.
+- Film: C31.1.
+- Narration (CE), exact: Sañjaya: "If the light of a thousand suns rose at once in the sky, it would be like the light of that great-souled one" (33.12).
 
 **BH-04-21 · Time** · `MAIN` · CE 6.33.15–34
 - Brahmā on the lotus, seers, snakes (33.15); no end, no middle, no beginning (33.16); diadem, mace, wheel (33.17); sun and moon for eyes, a mouth of blazing fire (33.19); between heaven and earth all is filled; the three worlds shake (33.20).
 - Lines (CE): Arjuna: "And these sons of Dhṛtarāṣṭra, all, with the crowds of kings, Bhīṣma, Droṇa and that sūta's son, together with our own chief fighters too" (33.26) "hurry into your mouths, terrible with their tusks. Some are seen caught between the teeth, their heads crushed" (33.27). "As the many rushing waters of rivers run towards the sea, so these heroes of the world of men go into your flaming mouths" (33.28, sense). "As moths fly at full speed into a burning fire to be destroyed, so to be destroyed the worlds go into your mouths at full speed" (33.29). "Tell me who you are, with this terrible form. Honour to you, best of gods, be kind. I wish to know you, the first; for I do not understand what you are doing" (33.31).
 - Lines (CE): Kṛṣṇa: "I am Time, who destroys the world, grown great, at work here to gather up the worlds. Even without you they will all cease to be, the fighters who stand in the opposing lines" (33.32). "So stand up, win fame; beat your enemies and enjoy a rich kingdom. By me they are already killed; be only the occasion, left-handed archer" (33.33). "Droṇa and Bhīṣma and Jayadratha and Karṇa, and other hero fighters too, killed by me: kill them, do not tremble; fight, you will beat your rivals in battle" (33.34).
 - Film: Time, not a blue giant. The horror is that **our own side** is between the teeth too. No gore: teeth as mountains, men as moths. The four names are 2A, 2B and 3A.
+- Film: C31.2.
 
 **BH-04-22 · "Hey Kṛṣṇa, hey friend": the apology** · `MAIN` · CE 6.33.35–46
 - He joins his palms, trembles, bows and speaks again, stammering, in fear (33.35).
 - Lines (CE): Arjuna: "What I said rashly, thinking you a friend, 'hey Kṛṣṇa, hey Yādava, hey friend', not knowing this greatness of yours, from carelessness or from love" (33.41) "and that for a joke you were slighted, at play, on the bed, on the seat, at the meal, alone, Acyuta, or before others: for that I ask your forgiveness, who are beyond measure" (33.42). "So I bow, I lay down my body, I ask your grace, lord to be praised. As a father with his son, a friend with a friend, a lover with his love, bear with me, god" (33.44, sense). "I have seen what was not seen before and am thrilled, and my mind shakes with fear. Show me that form again, god" (33.45, sense). "Diadem, mace, wheel in hand, just so I wish to see you" (33.46, sense).
 - Film: the most human verse of the Gītā. It recalls the bed (UD-01-08), the seat (UD-07-12), every meal of the two films before.
+- Film: C31.3.
 
 **BH-04-23 · The gentle form again** · `MAIN` · CE 6.33.47–55
 - No one has seen it but you (33.47–48).
@@ -442,35 +468,44 @@ BH-07-08 · Title · TAG · CE ref
 - Lines (CE): Arjuna: "Seeing this human form of yours, gentle, Janārdana, now I have come to my senses, back to my own nature" (33.51).
 - Lines (CE): Kṛṣṇa: "Who does my work, holds me highest, loves me, clings to nothing, and is without hatred for any being, he comes to me, Pāṇḍava" (33.55).
 - Film: at most one breath of the four arms (33.46), then the friend with the reins, dust on his lashes.
+- Film: C31.4.
 
 **BH-04-24 · The nearer way** · `MAIN` (short) · CE 6.34
 - Which is better, love of a form or the search for the formless (34.1)? The second is harder for those who have a body (34.5). If you cannot fix your mind, practise; if not that, work for me; if not even that, give up the fruits (34.9–11).
 - Lines (CE): Kṛṣṇa: "He from whom the world does not shrink and who does not shrink from the world, free of joy, impatience, fear and worry, he is dear to me" (34.15).
+- Film: C32.1.
 
 **BH-04-25 · The field and its knower; the three strands; the tree upside down** · `EXT` · CE 6.35, 6.36, 6.37
 - "This body is called the field" (35.1). The three strands that bind the one in the body (36.5–18). The aśvattha with roots above and branches below, cut with the hard axe of not clinging (37.1–3). "I have entered into the heart of everyone; from me are memory, knowledge and their loss" (37.15).
 - ⚠ Not CE: Arjuna's question before 35.1 (*0108).
+- Film: C32.1.
 
 **BH-04-26 · "Who else is like me?"** · `MAIN` (short) · CE 6.38
 - The two births, divine and demonic (38.1–8).
 - Lines (CE): Kṛṣṇa: "'This I have got today, this wish I shall reach; this is mine, and this wealth too will be mine'" (38.13) "'that enemy I have killed, and others too I shall kill; I am the lord, I enjoy, I succeed, I am strong and happy'" (38.14) "'I am rich and high-born; who else is like me?' So speak those whom not knowing has confused" (38.15, sense). "Three are the doors of hell that destroy a man: desire, anger and greed. So let him leave these three" (38.21).
 - Film: it is the voice of 2.43–2.51 and 5.60, word for word. Duryodhana can be seen across the field, saying nothing.
+- Film: C32.1.
 
 **BH-04-27 · Three kinds of faith, food, gift, speech** · `EXT` with a `MAIN` line · CE 6.39
 - Lines (CE): Kṛṣṇa: "A man is made of his faith; as his faith is, so is he" (39.3, sense). "Speech that does not hurt, that is true, kind and good" (39.15, sense) is the penance of the voice.
+- Film: C32.1.
 
 **BH-04-28 · The last chapter: the five causes; the four orders; one's own work** · `EXT` · CE 6.40.1–58
 - Leaving and giving up (40.1–12). Five causes of every act: the place, the doer, the tools, the movements, and fate the fifth (40.13–15). Knowledge, act, doer, mind, firmness, joy of three kinds (40.18–39). The works of the four orders (40.41–48). "Better one's own dharma without merit" (40.47 = 25.35ab).
+- Film: C32.2 (OTT, S42).
 
 **BH-04-29 · "Think it over, and then do as you wish"** · `MAIN` · CE 6.40.59–73
 - Lines (CE): Kṛṣṇa: "That, leaning on the 'I', you think 'I will not fight': this resolve of yours is false. Your nature will drive you" (40.59). "The Lord stands in the heart of all beings, Arjuna, turning all beings round by his power, as if set on a machine" (40.61, sense). "So I have told you a knowledge more secret than the secret. Think it over completely, and then do as you wish" (40.63). "You are dear to me, firmly: so I will tell you what is good for you" (40.64, sense). "Leave all dharmas and come to me alone for shelter. I will free you from all sins; do not grieve" (40.66). "Have you heard this, Pārtha, with a mind on one point? Is the confusion of not knowing gone from you, Dhanaṃjaya?" (40.72).
 - Lines (CE): Arjuna: "My confusion is gone. I have my memory back, by your grace, Acyuta. I stand, my doubt is gone. I will do your word" (40.73).
 - Film: "do as you wish": the free choice is the climax, not the order. He stands: *sthito 'smi*. Bhīṣma will answer the sky with the same two words (114.88–89).
+- Same half-verse in 5.123.17 (Droṇa to Duryodhana, C16.2) and 1.224.15; nowhere else in the CE.
+- Film: C32.2.
 
 **BH-04-30 · Sañjaya: "That is my mind"** · `MAIN` · CE 6.40.74–78
 - He heard it by Vyāsa's grace, from Kṛṣṇa's own mouth; he shivers with joy, again and again (40.74–77).
 - Lines (CE): Sañjaya: "Where Kṛṣṇa is, lord of yoga, where Pārtha is, the bowman, there is fortune, victory, wealth, sure right conduct: that is my mind" (40.78).
 - Film: said to the father of the other side. Dhṛtarāṣṭra does not answer; the CE gives him nothing.
+- Film: C32.3.
 
 ## Act 5 · Yudhiṣṭhira walks across; the first noon (CE 6.41–6.45)
 

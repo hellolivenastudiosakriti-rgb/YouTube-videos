@@ -830,6 +830,7 @@ UD-08-07 · Title · TAG · CE ref
 - Lines (CE): Vidura: "Duryodhana, I do not grieve for you, bull of the Bhāratas; I grieve for these two old ones, Gāndhārī and your father" (123.19, sense). "They will wander with no one to care for them, with you, their evil-hearted keeper, their friends killed, their counsellors killed, like two birds with cut wings" (123.20, sense).
 - Dhṛtarāṣṭra: go with Keśava to Yudhiṣṭhira (123.22–27, sense).
 - Film: C16.2.
+- Lines (CE), added for C16/C32: Droṇa: "All this has been told to you; do as you wish. I have no heart to say more to you, best of the Bhāratas" (123.17). The half-verse *yathecchasi tathā kuru* is Kṛṣṇa's to Arjuna in 6.40.63: two teachers, two pupils, one sentence.
 
 **UD-09-17 · The peace that never was** · `MAIN` · CE 5.124
 - Bhīṣma and Droṇa, sharing one grief, speak together: while the two Kṛṣṇas are not yet armed, while Gāṇḍīva still lies … **let the slaughter rest** (124.2–11, a refrain).

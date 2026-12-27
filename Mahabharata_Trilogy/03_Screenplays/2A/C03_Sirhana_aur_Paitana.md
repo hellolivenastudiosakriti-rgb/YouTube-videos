@@ -24,7 +24,7 @@
 
 **Doosri khoj: Arjuna kuch nahi bolte.** CE mein chunaav sirf ek vaakya mein bataaya gaya hai (5.7.19). "Mujhe Nārāyaṇa chahiye" jaisi koi line CE mein nahi. Humne bhi nahi likhi: sirf chehra aur haath.
 
-**Teesri khoj: wajah bhakti nahi, यश hai.** Arjuna kehte hain: tum sabko maar sakte ho; main bhi akela maar sakta hoon; par yash tumhe jaata, aur **yash mujhe bhi chahiye** (5.7.32–33). Kṛṣṇa bura nahi maante: "tum mujhse hod karte ho, yeh tumhe shobha deta hai" (5.7.35). Do dost, barabar. Isi dosti ki maafi Arjuna C32 mein maangenge (6.33.41–42).
+**Teesri khoj: wajah bhakti nahi, यश hai.** Arjuna kehte hain: tum sabko maar sakte ho; main bhi akela maar sakta hoon; par yash tumhe jaata, aur **yash mujhe bhi chahiye** (5.7.32–33). Kṛṣṇa bura nahi maante: "tum mujhse hod karte ho, yeh tumhe shobha deta hai" (5.7.35). Do dost, barabar. Isi dosti ki maafi Arjuna C31 mein maangenge (6.33.41–42).
 
 **Chauthi khoj: teen log, ek hi shabd.** "Hamaara sambandh samaan hai": Kṛṣṇa (5.5.3), ab Duryodhana (5.7.10), ab Balarāma (5.7.24).
 
