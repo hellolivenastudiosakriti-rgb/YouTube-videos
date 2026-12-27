@@ -54,6 +54,9 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | VDR_A | CH_VIDURA_QUEEN | Vidurā, the mother in Kuntī's tale (5.131–5.134) | ~50 | **the film's Kuntī at fifty**, played by the same actress: the high forehead, grey only at the temples; a red-bordered silk washed too often and never mended carelessly; anklet marks without anklets, small burns on the right hand. Her face is not seen until 5.132.14 [DESIGN; on the ground of 5.132.14 = 5.88.91] | S37 |
 | SMJ_A | CH_SAMJAYA_SAUVIRA | Saṃjaya, her only son, beaten by the king of Sindhu (5.131.4–5.134.15). Not Sañjaya the sūta | ~27 | tall when he stands, which is not before 5.134.11; one eye swollen, a week's beard, a good cloth with mud to the knee; eyes that have been awake all night. His face is not seen until 5.131.36 [DESIGN] | S37 |
 | SMW_A | CH_SAMJAYA_WIFE | His wife (5.132.16) | ~22 | thin wrists, a bangle tied with cloth so that it does not fall off; says nothing and misses nothing [DESIGN] | S37 |
+| DPI_A | CH_DEVAPI | Devāpi, Pratīpa's eldest son (5.147.16–26) | ~32 | **never a face:** two fine strong hands, lighter patches on the backs of them up to the wrists, like islands in dark water; clean, easy, always holding someone's hand; at the end a white back going to the forest. No scar, no sore: the CE says only *tvagdoṣī* [DESIGN] | S38 |
+| BAH_B | CH_BAHLIKA | Bāhlīka, the second brother, young (5.147.16, 20, 27–28) | ~28 | only his hands and his neck: the same heavy old-fashioned gold torque that he wears at ninety (BAH_A) [DESIGN] | S38 |
+| PRT_B | CH_PRATIPA | Pratīpa, old king, on the day of the anointing (5.147.14–26) | ~75 | only his hands: thin skin, an archer's old callus on the thumb, a king's ring that has become too big [DESIGN] | S38 |
 
 ## 3. New places
 
@@ -90,6 +93,8 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | LOC_SANGAMA_ASHRAMA | The hermitage where Gaṅgā and Yamunā meet (5.118.1–6) | two colours of water with a thin line between; a forest full of kings, seers, nāgas, birds and beasts; one very old tree | S36 |
 | LOC_MADHAVI_VANA | The forest she chose (5.118.6–11) | no lions, no fire, nobody; new grass like beryl shoots, cold clear water, fog at dawn | S36 |
 | LOC_SAUVIRA_KOTHA | A borrowed granary at the foot of the hills, where the beaten house of Sauvīra has taken shelter (5.131.4, 26) | mud walls good for shadows, a roof that drips, one hearth, two mats, a lean-to with one horse; by the door a heap of husks that smokes all night, and under it a trapdoor (5.134.8) [DESIGN] | S37 |
+| LOC_GAJA_TILA | The rise above the Gaṅgā where the city called after the elephant will stand, in Yadu's time (5.147.9) | a bare hill of wind and grass over the river; on top one flat stone, fit to sit on; no wall, no roof. The stone is where the throne of LOC_HASTINAPURA_COURT will be [DESIGN] | S38 |
+| LOC_KURU_ABHISHEKA | The palace yard of Pratīpa, made ready for an anointing that does not take place (5.147.21–26) | new timber and new paint; rows of jars of gold, silver, copper and earth, full of water; parched grain, flowers, kuśa, the uḍumbara ladle, a gold-bound conch (after 12.40.10–11); at night stars in the jars [DESIGN] | S38 |
 
 ## 4. New extras and creatures
 
@@ -111,6 +116,7 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | X_VIMANAPALA | Heaven's keepers of the flying cars, doors and seats (5.118.21): polite, exact, blank | S36 |
 | X_KSHINAPUNYA | The man whose work it is to throw down those whose merit is spent (5.119.6–7): plain clothes, plain face | S36 |
 | X_SAUVIRA_MITRA | Saṃjaya's friends, "more than a hundred", who do not turn back (5.134.9–10): wet cloaks, held reins, no word | S37 |
+| X_ARAJAKA_PRAJA | The people of a land without a king and without rain (5.145.24–31): grey with dust, thin, quiet, whole families walking; no bones and no horror, only tiredness; an old farmer, a mother with a child that does not cry, a young man | S38 |
 
 ## 5. The episodes
 
@@ -124,5 +130,6 @@ Built from `src/` by `tools/build_series.py --series 2A`. The verse range is eve
 | S35 | एक भुजा का भार | 5.94–5.103 | 72:45 |
 | S36 | वर की जगह वन | 5.104–5.121 | 96:15 |
 | S37 | पल भर की लपट | 5.131–5.134 | 65:35 |
+| S38 | जो राजा नहीं बने | 5.145–5.147 | 67:15 |
 
-Still to write: S38 to S43. The card ranges are in `06_Story_Design_P05-18/STORY_DESIGN_2A_Udyoga_Bhishma.md`, "Series table".
+Still to write: S39 to S43. The card ranges are in `06_Story_Design_P05-18/STORY_DESIGN_2A_Udyoga_Bhishma.md`, "Series table".

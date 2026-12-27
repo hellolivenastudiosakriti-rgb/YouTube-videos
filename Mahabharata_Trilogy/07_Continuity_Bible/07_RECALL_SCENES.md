@@ -290,6 +290,10 @@ One event, two tellings. **The first telling we film is the master.** The second
 | Yayāti falls | 1.83–1.88 (series S09) | 5.118.12–5.121.17 (film C15, `P2C07S65-06`; series S36.31–38) | the same four kings, the same face; there he takes nothing, here he takes from his daughter |
 | "From one lake to another" | 5.88.91 Kṛṣṇa to Kuntī (film C14, seen) | 5.132.14 Vidurā (series S37.11) | the same words; therefore Vidurā has Kuntī's face |
 | Vidurā's words come home | 5.131–5.134 (film C18.1 `P2C07S77-06`, `-07`; series S37) | 15.22.12, 20–22; 15.23.1–18 (film 3B) | "a heart of iron", "not seeing" the son; Yudhiṣṭhira gives the words back to his mother |
+| Gāndhārī remembers the hall | 5.145.31 Bhīṣma; 5.146.18 Vidura (film C21.1 `P2C08S12-03`); 5.147.16–26 Dhṛtarāṣṭra (series S38) | 11.23.17, 20, 24 (film 3B, the bed of arrows) | Devāpi; *ūrdhvaretāḥ*; "the lost line raised again": the same words, in the mouth of the one who only listened |
+| Gāndhārī's sentence comes true | 5.146.35 (series S38.19) | 12.40.15 (film 3B) | Yudhiṣṭhira anointed, Dhṛtarāṣṭra's hand among those that pour the water |
+| Like a servant | 5.146.6, Vidura with the fan (series S38.12) | 15.35.21 (film 3B) | *preṣyavat*: Vidura, then Yudhiṣṭhira, before the same king |
+| The last of three brothers | 5.147.16–28 (series S38.23–S38.26); the old gold torque of BAH_A | 7.132.11–16 (film 2B) | Bhīma's mace; the torque in the dust, by night |
 | Duryodhana in Rasātala | 3.239.25–3.240.28 (film B19, `P2C04S38`) | 5.103.38 (film C15, `P2C07S65-05`; series S35.15, S35.36) | "as the Lord made me", the hand on the thigh; he told nobody (3.240.34) |
 | The reed in a boy's hand | 1.57.78; 1.101.24 (film A06, `P1C02S26-01`) | 5.44.4 (series S34.23) | a child's fingers and one thin bright reed; Vidura's palm closes and he does not know why |
 | The person the size of a thumb | 3.281.16 (film B21, `P2C05S09-06`; series S31.37) | 5.45.24 (series S34.36) | the same height, two arms, two legs; there a small flame, here a man of reed |
