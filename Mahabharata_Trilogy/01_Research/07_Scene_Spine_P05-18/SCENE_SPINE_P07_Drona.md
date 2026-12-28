@@ -467,6 +467,7 @@ DR-10-02 · Title · TAG · CE ref
 - The kṣatriyas see the whole load on the Saindhava; they shout and run (41.20, sense).
 - ⚠ Not CE: "for one day" (*0303).
 - ⚠ CE knot: 3.256.24–29 tells it at Gaṅgādvāra, the god present in person; here it is a dream. Film 1B has shown the first (B20). Here one line over his face, no new picture.
+- Lines (CE), added for the screenplay: 41.8.
 
 **DR-05-02 · One man in the gap** · `MAIN` · CE 7.42
 - Big Sindhu horses that seem to dance; his car like a city in the sky, his banner a great silver boar (42.2–3, sense); white parasol, flags, yak-tail (42.4). **He fills the piece of the array that Arjuna's son had broken** (42.6, sense).
@@ -573,6 +574,7 @@ DR-10-02 · Title · TAG · CE ref
 - Lines (CE): Arjuna: "And know yet another promise of mine: if the sun goes to its setting and this wicked man is not killed, here I shall enter the blazing fire" (51.37, sense). "Demons, gods, men, birds, snakes, the fathers, the night-walkers, the seers: even they cannot guard my enemy" (51.38, sense). "If he goes into Rasātala, if he goes to the sky, to the city of the gods or of the demons, I shall reach him tomorrow with my arrows and take off the head of Abhimanyu's enemy" (51.39, sense).
 - He draws Gāṇḍīva left and right; the sound goes past his voice and touches the sky (51.40, sense). **Janārdana, angry, blows Pāñcajanya; Dhanaṁjaya Devadatta** (51.41, sense). Pāñcajanya, its belly filled with the wind of Acyuta's mouth, shakes the world, with Pātāla, the sky, the quarters and their guardians, as at the end of an age (51.42, sense).
 - Care: 51.37 is said as the CE says it, with no picture of a fire near him and no detail.
+- Lines (CE), added for the screenplay: 51.16, 51.26, 51.32.
 - Film: the interval: cut on 51.42. Two oaths of self-curse stand face to face: the sworn men's (16.29–36) and this one. The film speaks three of the thirteen verses of the list: 51.26 (betrayers of trust), 51.32 (who eats alone), 51.33 (who leaves one who came to him).
 
 **DR-06-04 · "I shall go home, wishing to live"** · `MAIN` · CE 7.52

@@ -192,7 +192,7 @@ The full design is in `../05_Design_Registers_P05-18/02_PROPS_WEAPONS_CHARIOTS.m
 |---|---|---|---|
 | **Karṇa's gold mail** | 7.2.23 – 8 | Karṇa | jewels, laces and edges in clear sight: it is put on, not grown [DESIGN] |
 | **Indra's spear** | on his car from 7.2.25 [DESIGN]; thrown 7.154.51–57 | Karṇa; nobody | wrapped in one cloth, hung on three hooks. After 7.154 the hooks and the cloth stay |
-| the broken sword | 7.13.68 | Jayadratha's, in the gold of Abhimanyu's shield | the point stays in the leaf of gold; the shield is seen again in 7.47.37 with the point still in it [DESIGN] |
+| the broken sword | 7.13.68 | Jayadratha's, in the gold of Abhimanyu's shield | the point falls with a leaf of the gold and is trodden into the earth (E05.2); the nick stays in the rim, and the shield is seen again in 7.47.37 with that nick (E19.4) [DESIGN] |
 | **the garland** | 7.28.16–18 until that evening [DESIGN] | on Kṛṣṇa's breast | flowers of a colour that nobody has seen on this plain; no glow |
 | the red of day 13 | 7.33.13–14 – 7.48 | the princes of the wheel | clothes, ornaments, flags. One strip hangs in the thorn tree from that evening [DESIGN] |
 | **Abhimanyu's six things** | 7.47.31 – 7.48.13 | himself | bow, team, sword, shield, wheel, mace: each lost in one shot |
