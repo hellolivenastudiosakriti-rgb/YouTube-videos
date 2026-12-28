@@ -128,6 +128,14 @@ What this file is for: one clock for the whole trilogy. Every age in the Cast & 
 | CH_GHATOTKACHA | — | CE | He is grown at birth (1.143.28–32) |
 | CH_BABHRUVAHANA | 27 | CE | Arjuna's son at Maṇalūra, inside the twelve years (1.207) |
 | CH_IRAVAT | 25 | [DESIGN] | Ulūpī's son |
+| CH_VRISHASENA | 25 | [DESIGN] | Karṇa's son; old enough to be named among the great cars (5.164.23) |
+| CH_SATYAJIT | -5 | [DESIGN] | a lord of the Pāñcālas |
+| CH_SUMITRA | 5 | [DESIGN] | Abhimanyu's driver |
+| CH_SATYAKI_DRIVER | 4 | [DESIGN] | Dāruka's younger brother (7.87.59) |
+| CH_SHALA | -11 | [DESIGN] | Bhūriśravas's younger brother |
+| CH_SHRUTAYUDHA | 15 | [DESIGN] | son of the river Parṇāśā (7.67.44) |
+| CH_DURJAYA | 1 | 1.107.34, 37 | the hundred were born within one month |
+| CH_DURMUKHA | 1 | 1.107.34, 37 | the same |
 | CH_SANJAYA | -10 | [DESIGN] | |
 | CH_DHAUMYA | -28 | [DESIGN] | |
 | CH_VIRATA | -17 | [DESIGN] | Old, but he fights |
@@ -304,7 +312,8 @@ C01 is a cold open taken from Parva 6 and stands before the Udyoga scenes; the c
 
 | Event | Year | From |
 |---|---|---|
-| Droṇa, Karṇa, Śalya in command; the night; the last journey of the dead | 55 | after the thirteenth year |
+| Droṇa in command, days 11 to 15 (Film 2B): 7.1–7.173. The CE gives no date, only hours; five days and one whole night | 55 | after the thirteenth year; the cold half of the year (7.57.13; 7.61.46; 7.121.15) |
+| Karṇa, Śalya in command; the night; the last journey of the dead | 55 | the same |
 | Parikṣit is born; the horse sacrifice | 55 to 57 | |
 | Dhṛtarāṣṭra, Gāndhārī, Kuntī and Vidura go to the forest | 70 | CE 31 |
 | The forest fire | 73 | |

@@ -672,7 +672,7 @@ How to read a note:
 ### Act VII · The first seven days (2:02–2:35)
 
 **C33 · He takes off his armour and walks to the enemy (2:02–2:07)**
-- **See:** the army roars; the war should begin. The king unbuckles his mail, lays down his weapon, gets down and walks **east**, on foot, palms joined (6.41.6–8). Four brothers, four questions, no answer (6.41.11–15). The other side laughs and waves its cloths; then the cloths hang still (6.41.25–29).
+- **See:** the army roars; the war should begin. The king unties his mail, lays down his weapon, gets down and walks **east**, on foot, palms joined (6.41.6–8). Four brothers, four questions, no answer (6.41.11–15). The other side laughs and waves its cloths; then the cloths hang still (6.41.25–29).
 - **Lines:**
   - Arjuna: "What have you decided, king, that you leave us and go on foot?" (6.41.11, sense); the brothers (6.41.12–14); Kṛṣṇa: "I know what he means" (6.41.16);
   - Yudhiṣṭhira: "I shall fight with you, father. Give me leave, father, and give your blessing" (6.41.32, sense);

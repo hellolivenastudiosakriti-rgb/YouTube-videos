@@ -1,4 +1,4 @@
-# 01 · Characters, ages and looks · Parvas 5–6, Film 2A
+# 01 · Characters, ages and looks · Parvas 5–7, Films 2A and 2B
 
 What this file is for:
 - who is on screen in the 180 cards of the Udyoga, and in which LOOK;
@@ -10,7 +10,7 @@ The full list with every card is `generated/P05_G1_CHARACTER_APPEARANCES.md`. Th
 Marks: **CE** = said by the verse given. **[DESIGN]** = our choice where the CE is silent. **NOT CE** = star or Appendix passage.
 
 
-**Two parts:** Part I is Parva 5 (Udyoga), Part II is Parva 6 (Bhīṣma).
+**Three parts:** Part I is Parva 5 (Udyoga) and Part II is Parva 6 (Bhīṣma): Film 2A. Part III is Parva 7 (Droṇa): Film 2B.
 
 ---
 
@@ -369,3 +369,240 @@ This table goes on from §6. Only what the CE says; the rest of the line stays a
 **Three lions.** Bhīma (whole golden lion), Aśvatthāman (only the tail, 6.17.21), Bṛhadbala (a lion, 6.111.31; keep it small, silver and far away [DESIGN]).
 
 **Śikhaṇḍin's banner.** Do not explain it and do not draw a sign on it. [DESIGN]: a plain dark cloth without any figure, the only one of its kind on the field. The word "inauspicious" is Bhīṣma's and Droṇa's; the film does not take their side.
+
+---
+
+# PART III · Parva 7 (Droṇa), Film 2B
+
+All cards with every name: `generated/P07_G1_CHARACTER_APPEARANCES.md` (249 cards, DR-01-01 to DR-29-10). Section numbers go on from Part II.
+
+## 14. The count
+
+| | Count |
+|---|---|
+| Characters and groups in the 249 cards | 89 |
+| …with a sheet or a crowd entry before this parva | 69 |
+| …new, and now in the Cast and Look Bible | 20 |
+| Only spoken of, never seen in this film | Kuntī (4 cards), Vidura (5), Gāndhārī (1), Jaṭāsura (2), and Bhīṣma after DR-01-03 |
+
+The busiest: Arjuna (150 cards), Droṇa (146), Kṛṣṇa (109), Yudhiṣṭhira (93), Bhīma and Karṇa (88 each), Duryodhana (82), Sātyaki (66), Dhṛtarāṣṭra (52), Dhṛṣṭadyumna and Jayadratha (50 each).
+
+**What this means for the film.**
+
+- **It is a film about a teacher.** Droṇa and Arjuna are almost always in the same card, by name or in person. Everyone who kills in this parva was taught by the man who is killed at the end of it, or by his pupil.
+- **Kṛṣṇa speaks more than anyone** (43 cards with a line). In 2A he taught once, for an hour. Here he works: he drives, feeds horses, pulls out arrows, plans at midnight, dances, and says at the end what he did and why.
+- **Sātyaki becomes a leading man** (66 cards). He had one great day in 2A; here he has a whole reel. Cast for it.
+- **Two old men carry two halves of the war.** Bhīṣma lies still from DR-01-03 on. The camera goes back to him never again in this film; people only say his name.
+
+**The women.** The CE lets us see them twice: the women of the Bharatas who hold the blind king when he falls (7.9.3–5), and Subhadrā, Draupadī and Uttarā on the night of day thirteen (7.54–55). In 5.149.55 the women stay at Upaplavya; in 7.54.11 and 7.55.40 there are inner rooms in "Arjuna's house" in the camp. The CE does not explain it; neither do we. **[DESIGN]:** they come on the evening of day thirteen, before anyone has sent for them, and they are gone when the king's bards sing on the morning after.
+
+## 15. The year, the ages, and who falls
+
+Everything from Sañjaya's ride by night (7.1.6) to Vyāsa's last word (7.173.107) is story year 55: five days, five nights. No date on screen. Ages as in Part II.
+
+**One number is spoken twice in the CE: Droṇa is eighty-five and moves like sixteen** (7.101.69: "past eighty"; 7.165.49: "eighty-five"). Sixteen is the age of the boy he helped to kill on day thirteen. Both words are told by Sañjaya; the film may put them close to each other, and says nothing about it.
+
+| Who falls | Age | Where |
+|---|---|---|
+| Satyajit | ~60 [DESIGN] | day 12 (7.20.16) |
+| Bhagadatta and Supratīka | ancient | day 12 (7.28.37–43) |
+| Vṛṣaka and Acala | ~70 [DESIGN] | day 12 (7.29.10–12): one car, one arrow |
+| Karṇa's three brothers | ~45 to 50 [DESIGN] | day 12 (7.31.58–60) |
+| Lakṣmaṇa | ~19 [DESIGN] | day 13 (7.45.17) |
+| Abhimanyu | ~17 | day 13 (7.48.13) |
+| Śrutāyudha; Sudakṣiṇa; Śrutāyus and Acyutāyus | 40 to 60 [DESIGN] | day 14 (7.67–68) |
+| Vinda and Anuvinda of Avanti | ~55 [DESIGN] | day 14 (7.74.25–29) |
+| Śala | ~66 [DESIGN] | day 14 (7.83.10–11) |
+| Dhṛṣṭaketu, and his son who steps into his place | see 00; ~16 [DESIGN] | day 14 (7.101.35–39) |
+| Durjaya, Durmukha, Vikarṇa | ~54: the hundred were born in one month (1.107.34) | day 14 (7.108.38; 109.20; 112.30) |
+| Bhūriśravas | ~70 | day 14 (7.118.36) |
+| Jayadratha; his father | ~53; ~91 | day 14 (7.121.32–39) |
+| Bāhlīka | the oldest man in the war | night (7.132.15) |
+| Aṅjanaparvan | looks fifteen [DESIGN] | night (7.131.53) |
+| Somadatta | appears 80 [DESIGN] | night (7.137.33) |
+| Ghaṭotkaca | ageless; a son with a father | night (7.154.57–61) |
+| Drupada, Virāṭa | 84, 72 | day 15, before sunrise (7.161.34) |
+| Droṇa | 85 | day 15 (7.165.47) |
+
+## 16. What the CE says about bodies and faces in this parva
+
+| Who | CE facts | Verse |
+|---|---|---|
+| Droṇa | grey to the ears, dark, past eighty, going about in battle like a youth of sixteen | 7.101.69; 7.165.49 |
+| | his eyes go wide with joy when he looks at Abhimanyu fighting | DR-04-07 (7.38) |
+| | "slowly, as if laughing", he tells Karṇa how the boy can be stopped | 7.47.26 |
+| | he honours Arjuna in his mind while they fight, and thinks himself more than all masters because of that pupil | 7.163.31–32 |
+| | with love, smiling, he fends him off: the last duel | 7.163.33 |
+| | after the king's word: he feels like a man who has done wrong; his mind goes; he cannot fight as before | 7.164.109–110 |
+| | body pierced by hundreds of arrows, weapon laid down, blood running, when the sword comes | 7.165.46 |
+| Arjuna | throat tight, limbs that throb and sink, before anyone has told him anything | 7.50.3–4 |
+| | "his heart is two": he cannot choose between two calls | 7.26.12, 16 |
+| | he leans on the banner-pole, badly hurt, senseless; then slowly comes back "as from the city of the dead" | 7.68.14, 19 |
+| Kṛṣṇa | sweating, tired, he cannot see Arjuna in the rain of arrows, and calls | 7.18.21 |
+| | dust on his eyelashes, face running with sweat, blowing the conch | 7.78.37 |
+| | he takes a spear, an arrow or a mace on his own shoulder, breast and brow and does not tremble | 7.28.17–18; 7.67.51–52; 7.74.28 |
+| | he shouts, holds in the reins, and dances, "like a tree shaken by the wind"; slaps his arms; embraces Arjuna | 7.155.2–4 |
+| Yudhiṣṭhira | embraces Arjuna, looks at him with love again and again | 7.16.46 |
+| | tears of joy when they come back alive | DR-19-05 (7.124) |
+| | he sits down on his own car, face full of tears, sighing again and again, when Ghaṭotkaca is dead | 7.158.22 |
+| | sunk in the fear of untruth, and bent on victory | 7.164.106 |
+| Abhimanyu | side-locks over his eyes; a face like the full moon | 7.48.17 |
+| | soft curling hair, the eyes of a young deer; tall like a young śāla | 7.50.28 |
+| | smiles before he speaks; never strikes first | 7.50.29, 32 |
+| | dark as a blue lotus, fine teeth and eyes; broad chest, slim waist | 7.55.3–4 |
+| | mail of gold | 7.35.12 |
+| | grown up in great comfort (his driver's words) | 7.35.4 |
+| | on foot, all his limbs dust-bright from the wheel's rim, the wheel high in his hands | 7.47.38–39 |
+| Lakṣmaṇa | lovely to look at, brought up in great comfort, standing close to his father with bow raised | 7.45.11–12 |
+| Karṇa | like fire, on a car like fire, "like the king of the gods in his sky-car" | 7.2.37 |
+| | trembles and stands because "one must stand" | 7.47.24–25 |
+| | weeps, and walks round Durjaya's body by the right | 7.108.39 |
+| | eyes full of tears over Durmukha; long hot breaths; for a moment he can do nothing | 7.109.22–23 |
+| Bhīma | he licks the corners of his mouth, glad, when he sees another brother sent | 7.109.18 |
+| Sātyaki | after the hero's honey-wine: red, rolling eyes, light doubled | 7.87.61–62 |
+| Duryodhana | face wet with tears; he feels himself a wrongdoer to all the world | 7.125.1, 8 |
+| | laughing, with a boyhood friend, both looking at each other again and again | 7.164.20–21 |
+| Dhṛtarāṣṭra | he falls in a faint; the women hold him, sprinkle him, seat him | 7.9.1–5 |
+| Bhūriśravas | sits down to die, spreads arrows with his left hand, turns his eyes to the sun, his mind to the water | 7.118.16–18 |
+| Ghaṭotkaca | the longest portrait of the parva: see §21 | 7.150.4–16 |
+
+**Three times somebody says that Kṛṣṇa feels like a man.** Arjuna "understands that human feeling of his" (7.18.22). Kṛṣṇa himself: no sleep and no gladness of mind, because of the spear (7.157.37–38). And he weeps with the women: "in great pain himself" (7.55.34). Give the actor these three first, before the dance.
+
+**The faces that look at Abhimanyu.** Droṇa's joy (7.38), Karṇa's fear (7.47.24–25), Duryodhana's hate that begins in a father's grief (7.45.18), Jayadratha's one great hour (7.42). Nobody in the ring is indifferent.
+
+## 17. Which LOOK in which cards
+
+**Nobody takes his mail off between the dawn of day fourteen and the evening of day fifteen.** Two days and the night between them are one dress. Dust, tears in the cloth and arrows grow; nothing is changed or mended. (Droṇa says it as a vow: 7.126.32; 7.160.12.)
+
+### The five and Kṛṣṇa
+
+| Character | LOOK | Cards | Note |
+|---|---|---|---|
+| Arjuna, days 11 to 13 | ARJ_H | DR-01-02 to DR-05-12, DR-06-01 to 06-05 | he hears the news in his mail; the oath is spoken in mail |
+| Arjuna, that night | ARJ_NM | DR-07-01 to 07-07 | no mail; on the bed of green grass (7.56.1–6). The dream has the same dress |
+| **Arjuna, day fourteen on** | **ARJ_HW** | DR-07-10; DR-08-03 to DR-29-10 | gold mail and diadem (7.60.14, 17), and at the gate "bright white mail and clothes" (7.64.17): bright gold mail **over white cloth**, both words true |
+| Kṛṣṇa as driver | KRS_C | all days; the whole of night 14 | |
+| Kṛṣṇa in camp | KRS_B | DR-06-06, 06-07, DR-07-01 to 07-09 | yellow silk; he sprinkles water on three women; he lies on a white bed and does not sleep |
+| Yudhiṣṭhira | YUD_H; YUD_NM | days; DR-05-11, DR-06-01, 06-03 in mail laid off (7.49.1–2: they take off mail and lay down bows) | |
+| **Yudhiṣṭhira, the king's morning** | **YUD_W** | DR-07-08 to 07-10 | bathed in sandal water, yellow sandal, garland, clean cloth, ornaments (7.58.9–25) |
+| Bhīma, Nakula, Sahadeva | BHM_H, NAK_H, SAH_H; `_NM` in DR-05-11 to 06-03 | | |
+
+### The women, one night
+
+| Character | LOOK | Cards | Note |
+|---|---|---|---|
+| **Subhadrā** | **SUB_F** | DR-06-06, 06-07 | she had been dressed for a son's return: a mother's good silk, the ornaments half taken off [DESIGN]. Not yet white: white is 3B |
+| **Uttarā** | **UTA_D** | DR-06-06, 06-07 | bride's red a few months old [DESIGN]; no word in the CE; she only comes and falls. That she is with child is told later (10; 14); here one hand, no more |
+| Draupadī | DRP_F | DR-06-07 | loose hair, as in all of Film 2A. She comes **with** Uttarā (7.55.32) |
+| The women of the Bharatas | X_KURU_RANI | DR-01-07 | hands on an old man's back |
+
+### The Kuru side
+
+| Character | LOOK | Cards | Note |
+|---|---|---|---|
+| Karṇa, before | KRN_D | DR-01-01, 01-02 (first half) | no mail, as in all of 2A |
+| **Karṇa, armed at last** | **KRN_W** | DR-01-02 (second half) to the end of his life in 3A | he calls for each thing by name (7.2.23–29): bright gold mail set with jewels, a helmet like the sun, sixteen quivers, a garland. The earrings of the war are ordinary gold ones: Bhīma's arrow tears one from his ear (7.114.4). **KRN_E stays for Virāṭa's plain only** |
+| Droṇa, days 11 to 13 | DRO_D | DR-01-04 to DR-05-08 | |
+| **Droṇa, white** | **DRO_W** | DR-08-02 to DR-27-05 | white mail, white clothes, white turban (7.63.29). In lamplight "golden mail" (7.138.16): white metal that reads gold by fire |
+| Droṇa, by night in council | DRO_C | DR-02-04, DR-03-11 | |
+| Duryodhana | DUR_E; DUR_NM by night | days 11 to 13 | |
+| **Duryodhana, the tied mail** | **DUR_M** | DR-09-04 to DR-29-02 | golden mail tied on with a thread and a blessing (7.69.35–48); the knot at the breast is seen in every later shot |
+| Jayadratha | JYD_B | days | |
+| **Jayadratha, the night of the oath** | **JYD_E** | DR-06-04 | half dressed for a journey: "I shall go home" (7.52.5) |
+| Duḥśāsana, Śakuni, Kṛpa, Aśvatthāman, Śalya, Kṛtavarman, Vikarṇa, Lakṣmaṇa, Suśarman, Bhagadatta | DUH_C, SHK_B, KRP_B, ASW_B, SHL_B, KTV_A, VIK_Z, LKM_A, SSM_A, BGD_A | as in G1 | |
+| Duḥśāsana's son | DSN_A | DR-05-09 | not named in the CE; so not by us |
+| Bhūriśravas | BHU_A; **BHU_B** | DR-17-05; DR-18-01, 18-02 | BHU_B: sitting, one shoulder covered with a cloth, a strewn place of arrows round him, eyes to the low sun |
+| **Somadatta, armed** | **SMD_B** | DR-20-05, DR-21-01, DR-22-01 | |
+| **Bāhlīka, armed** | **BAH_B** | DR-21-01 | the old gold torque of 1A over the mail |
+| Vṛddhakṣatra | VDK_A | DR-18-05 | |
+| Alambusa | ALM_A | DR-11-05, 11-06 | falls by day (7.84) |
+
+### The Pāṇḍava side
+
+| Character | LOOK | Cards |
+|---|---|---|
+| Abhimanyu | ABH_A (**corrected: mail of gold 7.35.12, side-locks 7.48.17**) | DR-01-12 to DR-05-08 |
+| **Abhimanyu, on foot** | **ABH_D** | DR-05-08, 05-09: no car, no bow, no shield; the wheel; then a mace |
+| Draupadī's five | UPP_PRA … UPP_SSN | DR-11-04 and the crowd of every day |
+| Sātyaki | SYK_A | all days; from DR-12-03 a garland and sandal over the mail, which wear away |
+| Dhṛṣṭadyumna, Śikhaṇḍin, Drupada, Virāṭa, Yuyutsu, Cekitāna, Yudhāmanyu, Uttamaujas, Nīla | DHD_B, SKH_B, DRU_C, VRT_B, YUY_B, CKT_A, YDM_A, UTM_A, NIL_A | as in G1 |
+| Ghaṭotkaca | GHT_B | DR-01-11 to DR-20-06 |
+| **Ghaṭotkaca, the last night** | **GHT_C** | DR-23-07 to DR-24-08 |
+| Dāruka; Viśoka | DRK_A; VSK_A | DR-07-03, DR-19-02; DR-15-03 |
+
+### Not on earth, or not of the day
+
+| Who | LOOK | Cards |
+|---|---|---|
+| Śiva on the mountain | SHV_B | DR-07-06, 07-07 |
+| **The man who walks before** | **SHV_C** | three far shapes on day 14 [DESIGN: DR-08-05, DR-09-01, DR-18-04]; DR-29-06, 29-07, 29-10 |
+| The seers | **X_SEERS_DRONA** | DR-26-10; in DR-27-04 as the light goes |
+| Vyāsa | VYA_B | DR-25-07, DR-29-03 to 29-10 |
+
+## 18. The clothes of day fourteen: who is white, who is red, who is gold
+
+At the gate (DR-08-02 to 08-05) **teacher and pupil stand opposite each other both in white**: Droṇa "in white mail, white clothes, white turban" (7.63.29); Arjuna "in bright white mail and clothes" under his gold diadem (7.64.17). Until day ten white belonged to one man on that field, Bhīṣma (Part II, 02 §11). On day fourteen the old commander's white is worn by the new one, and by the man who felled him.
+
+| Colour | Who | CE |
+|---|---|---|
+| white | Droṇa; Arjuna's cloth; Yudhiṣṭhira's bathers | 7.63.29; 7.64.17; 7.58.8 |
+| red | the princes of the wheel, day thirteen | 7.33.13–14 |
+| gold | Karṇa; Abhimanyu; Arjuna's mail; Duryodhana's tied mail | 7.2.23; 7.35.12; 7.60.14; DR-09-04 |
+| grass-green | Arjuna's bed | 7.56.1 |
+| the colour of kuśa and ghee | the sworn men | 7.16.22–24 |
+
+## 19. The new people of this film
+
+| ID · LOOK | Who | Design (CE first) |
+|---|---|---|
+| CH_VRISHASENA · VRS_A | Karṇa's son | CE: he alone holds up a breaking army, his arrows "like the sun's rays in the hot season" (7.15.1–3); a golden jewelled peacock on the banner (7.80.16–17); his father's darling (7.132.17). Arjuna promises his death before his father's eyes (7.123.16). [DESIGN]: about thirty, his father's height and brow, his mother's narrower mouth; gold mail with a peacock-blue cloth |
+| CH_SATYAJIT · STJ_A | the Pāñcāla whom Arjuna leaves behind to guard the king (7.16.44) | CE: "while the Pāñcāla lives, the teacher will not have his wish" (16.44); bow after bow is cut, he takes another (20.12–15). [DESIGN]: sixty, grey, broad, quiet: the man you do not notice until he does not move |
+| CH_SUMITRA · SMT_A | Abhimanyu's driver | CE: he warns ("too great a load is laid on you", 7.35.3), is laughed at, and drives "with no very glad mind" (35.9). [DESIGN]: fifty, thin, thumbs scarred by reins; he taught the boy to ride |
+| CH_SATYAKI_DRIVER · DRB_A | Dāruka's younger brother: the CE gives no name | CE: Sātyaki's driver and dear friend (7.87.59); "I have never known confusion" (95.17). [DESIGN]: Dāruka's face, ten years younger, one gold ring in the ear |
+| CH_SHALA · SLA_A | Bhūriśravas's younger brother | CE: silver elephant and golden peacocks on the banner (7.80.24); five boys, one deed (83.6–10). [DESIGN]: the family face, clean-shaven |
+| CH_SHRUTAYUDHA · SRY_A | son of the river Parṇāśā and Varuṇa | CE: a mace given with a mantra and a condition: never throw it at one who is not fighting (7.67.49–50); it comes back and kills him (67.52–54); falling, he is "Parṇāśā's dear son" (67.57). [DESIGN]: forty, river-pearls, sea-green cloth |
+| CH_DURJAYA · DJY_A, CH_DURMUKHA · DMK_A | two of the hundred | CE: each is sent with one sentence to save Karṇa, says yes, and goes (7.108.34–38; 109.16–20); Durjaya falls in all his ornaments (108.39). [DESIGN]: Durjaya, the family's joker, still smiling; Durmukha, the one who looks angry and is gentle. **Both must have a face in 2A's crowds and in one night scene here** (Story Design) |
+| CH_ANJANAPARVAN · AJP_A | Ghaṭotkaca's son, Bhīma's grandson | CE: like a heap of broken collyrium (7.131.44); a gold-dotted sword, a mace with gold bands (131.48–49); mail of iron (131.53). [DESIGN]: a giant boy; his father's ears |
+| CH_ALAYUDHA · ALY_A | a rākṣasa, kinsman of Baka, Kirmīra and Hiḍimba (7.151.3, 6) | CE: a car, a size and a banner like Ghaṭotkaca's (7.151.14–19). [DESIGN]: earth-brown, one white eyebrow, always chewing |
+| X_KARNA_BROTHERS | three brothers of Karṇa who fall before his eyes (7.31.58–60); two names are given, Śatruṁjaya and Vipāṭa | [DESIGN]: charioteers' sons, Adhiratha's nose, plain good mail. They call him by his name |
+| X_RED_PRINCES | the princes of the wheel (7.33.13–16) and the hundred of the orchard (7.44.15–28) | CE: all in red clothes, red ornaments, red flags, garlands of gold, sandal and aguru on the limbs; sworn together. [DESIGN]: sixteen to twenty |
+| X_AVANTI_TWO | Vinda and Anuvinda (7.74.17–29) | two brothers who go into battle glad (74.18); the younger takes a mace and strikes Kṛṣṇa's brow (74.28) |
+| X_AYUS_TWO | Śrutāyus and Acyutāyus (7.68.7–24) | the lance, then the spear "like salt in a wound" (68.11–14) |
+| X_KAURAVA_BROTHERS | the hundred, at war | the same faces as X_KAURAVA_YOUTHS (1A), about fifty-four |
+| X_DOOR_YOUTH | the young door-keeper (7.58.30–31) | earrings, sword, mail; he goes down on both knees |
+| X_BATHERS | a hundred and eight young men (7.58.8) | bathed, in white, golden jars |
+| X_SEERS_DRONA | the seers who come (7.164.86–92) | the Fire in front; Viśvāmitra, Jamadagni, Bharadvāja (Droṇa's own father), Gautama, Vasiṣṭha, Kaśyapa, Atri, and the small ones who live on sunbeams. No glow: thin old men in bark standing between burning cars, and nobody runs into them |
+
+**Groups that existed and are now used in the war:** X_SAMSHAPTAKA (the Trigartas of 1B; for the oath they get **a sheet of their own, X_SWORN_MEN**, after the CE: kuśa-grass clothes, bright mail, ghee on the limbs, girdles of bowstring, 7.16.22–24; no ash), X_NARAYANA (they fight against Arjuna as part of the sworn army, 7.17.31; 7.18.7), X_SUBALA_BROTHERS (Vṛṣaka comes back, with Acala: "alike to look at", 7.29.11), X_KUNINDA (**the hill people who gave the five shelter in the Himavat, 3.141.25, now throw stones at Sātyaki**, 7.97.29–45), X_KURU_RANI, X_RAKSHASA, X_BHUTA, X_PHYSICIANS, X_VIVIMSHATI.
+
+## 20. Five who saw
+
+Only five human beings saw Droṇa's spirit go (7.165.42–43): Sañjaya, Arjuna, Kṛpa, Kṛṣṇa, Yudhiṣṭhira. **Five close-ups, the same lens, the same light, no reaction shot of anybody else.** Dhṛṣṭadyumna, a step away, sees nothing (165.41, 44). Kṛpa is the only one of the five on Droṇa's side: he is his wife's brother, and an hour later he has to tell the son (7.165.98–125).
+
+## 21. Ghaṭotkaca on the last night (GHT_C)
+
+CE 7.150.4–16, in the order of the verses: red eyes; a huge body; a copper face; a sunken belly; body-hair on end; a tawny beard; ears like pegs; great jaws; a mouth split to the ears; sharp fangs; long, red tongue and lips; long brows; a thick nose; a blue body; a red neck; **hairless head** (*vikaca*, 150.7: it agrees with his name, the bald pot of 1.143.34). Ornaments on the hands and arms; a gold *niṣka* on the breast; a gleaming crown like a gateway; earrings like the young sun; a gold garland; a great shining bronze mail. The car: a hundred bells, red flags, bearskins, eight wheels, one *nalva* long; horses like elephants; a driver, Virūpākṣa, with a burning mouth and earrings; on the tall banner a red-headed vulture.
+
+**Rule for the film:** the same man the audience has loved since 1A. Every shot that frightens is followed by one where he looks for his father's face. The sentence that holds the picture is Aśvatthāman's: "Go, child" (7.131.57).
+
+## 22. The kings: signs that this parva fixes
+
+Banners, 7.80 (Sañjaya names nine, and Arjuna's as the tenth: 7.80.28–29). The Pāṇḍavas' banners are not listed in the CE; the list you find online is Appendix I no. 5.
+
+| King | The sign | CE |
+|---|---|---|
+| Aśvatthāman | a lion's tail, like the young sun, moving in the wind | 7.80.10–11 |
+| Karṇa | a golden elephant's girth-rope, garland and flags; it seems to dance | 7.80.12–13 |
+| Kṛpa | a bull | 7.80.14–15 |
+| Vṛṣasena | a golden peacock with jewels, as if about to call | 7.80.16–17 |
+| Śalya | a golden furrow, like the goddess of seed | 7.80.18–19 |
+| Jayadratha | a silver boar in a net of gold | 7.80.20–21 |
+| Bhūriśravas | a golden sacrificial post, with a moon | 7.80.22–23 |
+| Śala | a silver elephant with golden peacocks | 7.80.24–25 |
+| Duryodhana | a jewelled elephant with a hundred bells | 7.80.26–27 |
+| Arjuna | the ape, a lion's tail, a fierce face | 7.80.8–9 |
+| Droṇa | an altar, and a black antelope skin | 7.63.30 |
+| Sātyaki | a great lion with a golden mane, golden flags with gems and coral, a gold-handled umbrella | 7.87.57–58 |
+| Ghaṭotkaca | a red-headed vulture | 7.131.28; 7.150.15 |
+
+**A fourth lion.** Bhīma, Aśvatthāman (the tail), Bṛhadbala, and now Sātyaki. Bhīma's lion walks, all gold; Sātyaki's sits, white-bodied with a golden mane [the poses and the white: DESIGN].

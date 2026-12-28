@@ -94,7 +94,7 @@ CE verses in the last column are the later places that speak of the moment.
 | P2C05S12-05 | the light falls on the Sun's face: Karṇa's own, very old | SUR_B, KRN_N | 5.144.1–2 (the voice from the Sun after Kuntī has spoken) |
 | P2C05S16-02 | she whispers into the basket; a tiny fist on the edge of the armour | KUN_A, KRN_A | 5.142–5.143 (she goes to him at the river); 11.27 (she tells her sons) |
 | P2C05S18-01 | noon, a man of gold in the river, before | KRN_N, X_BRAHMIN | 5.142.27–30 (the same river, the same prayer; the gold is gone) |
-| P2C05S20-07 | something golden and wet is put into two old hands | KRN_N, IND_C | 7.155.14–22 (Kṛṣṇa tells Arjuna what that armour would have meant) [check when Film 2B is written] |
+| P2C05S20-07 | something golden and wet is put into two old hands | KRN_N, IND_C | 7.155.14–22 (Kṛṣṇa tells Arjuna what that armour would have meant) [read: Parva 7] |
 | P2C05S28-05 | four men in gold-edged armour on the sand of a beautiful lake | NAK_Z, SAH_Z, ARJ_Z, BHM_Z | 17.2 (they fall one by one on the great road: Draupadī, Sahadeva, Nakula, Arjuna, Bhīma) [check when Film 3B is written] |
 | P2C05S32-03, 09 | he kneels by Nakula in the moonlight, one hand on his chest | YUD_Z, NAK_Z | 17.3.18–19 (Dharma: "once before, in Dvaitavana, I tested you…; you gave up Bhīma and Arjuna and wanted Nakula to live") [check when Film 3B is written] |
 | P2C05S33-04, 05 | an old man in dark blue where the crane stood; "I am your father" | DHA_B, YUD_Z | 17.3.16–17 (the dog; the same old man, the same eye); 15.33.25–31 (Vidura) [check when Film 3B is written] |
@@ -171,6 +171,8 @@ CE verses in the last column are the later places that speak of the moment.
 | P2C05S47-10 | five men look at an empty corner | YUD_F, BHM_F, ARJ_G, SAH_F, NAK_F | 4.18–4.19: not used in the film (B29); free for the long version |
 | P1C06S43-01…08 | Śiśupāla and the discus | SHP_A, KRS_A | 3.15.3; 5.22.25–28; 5.128.47 |
 | P1C06S45-02…08 | the crystal floor; the pool; the laughter | DUR_C, DUR_F, BHM_D | P1C06S47, S49 (used, warped); P1C06S46 |
+| P2C03S30-01 | he kneels and holds out his arm like a stair; she takes her seat on his shoulder | GHT_A, DRP_D | **7.158.27–32** (on the night of his death Yudhiṣṭhira counts up what he did for them) |
+| P2C02S11-08 | the weapon stands beside Arjuna in a body; the mountains shake | ARJ_M, SHV_B | **7.57.78–79** (the dream gives it back to his memory): one frame |
 
 ### 2.4 Film 2A: locked for Films 2B, 3A and 3B
 
@@ -481,6 +483,51 @@ This table was the plan. **What was really cut in is in §3** (the rows `P2C07` 
 | the lap | BH-11-17 | 13.153–13.154 |
 | three arrows; the water | BH-13-04; BH-13-08 | 12.47–; 13.153 |
 | the empty place, one man coming | BH-13-10 | 11.27; 12.1 |
+
+## 4C. Film 2B, Parva 7: who remembers what, and which old shot is used
+
+**The rule: at most one recall for each day, two for day fourteen.** The film has its own mirror already: nearly everything in it is a father and a son. Most returns are therefore **matches** (same lens, same height, new picture), not cut-ins.
+
+| SPOKEN IN | BY | OLD MOMENT | WHAT WE CUT IN | RULE |
+|---|---|---|---|---|
+| 7.1–7.4 | Karṇa | he laid his weapons down (5.61.13) | the locked frame `P2C07S44-08`, one second, before his hands close on the mail | R1 |
+| 7.10 | Dhṛtarāṣṭra | the deeds of Kṛṣṇa, from boyhood to the hall | forty seconds of finished shots in his grade; what we never filmed stays voice | R1; INL_KRISHNA_DEEDS |
+| 7.16.39 | Arjuna | "Called, I will not turn back" (2.53.13) | nothing: the same words. Yudhiṣṭhira stands beside him and hears himself | R6 |
+| 7.41.11–17 | Sañjaya | Jayadratha's tapas (3.256) | `P2C04S60-01`: two seconds | R1 |
+| 7.45.19; 7.46.4; 7.48 | — | six cars in a ring | nothing cut in: the lens, height and light of `P2C06S49-05` and `P3C02S46-08` | match, LOCKED |
+| 7.50 | Arjuna | the boy who runs to meet him | the lens of `P2C06S96-04`: this time the place between his arms stays empty | match |
+| 7.50 | Arjuna | a father who does not know (6.86) | the lens of `P3C02S40-07` | match |
+| 7.55.12 | Subhadrā | "Shame on Bhīma's strength" (3.13.59; 5.80.31) | nothing: Draupadī stands behind her and hears her own words | R6 |
+| 7.57.23–38 | — | his own life from the air | finished sets of 1A and 1B, small, from above: Śataśṛṅga (`P1C02S51-02`), the lake on Kailāsa, Gandhamādana's gold | new flight over old plates [DESIGN] |
+| 7.57.78–79 | Arjuna | the gift in the forest (3.41) | `P2C02S11-08`, one frame | R1 |
+| 7.66.1–5, 31–33 | Arjuna, Droṇa | "do not be angry with us"; going round him (4.53; 4.50) | nothing: two-shot and wheel distance of `P2C06S60-05`; the turn of `P2C06S57-03` | match |
+| 7.88.25–27 | Droṇa, Sātyaki | "your teacher went round me"; "I follow Arjuna's track" | nothing: the shot of that morning, sun lower | match (K33) |
+| 7.117.55–62 | Arjuna | the post on the banner, ten sons (6.70) | the lens of `P3C02S28-01` | match |
+| 7.121.17–39 | Kṛṣṇa | "remember Duḥśalā" (3.255–3.256) | nothing. But Duḥśalā's name is not said: the audience remembers it alone | R6 |
+| 7.123.13; 7.133.14–17 | Arjuna; Kṛpa | "you alone ran" (3.231) | nothing | R6 |
+| 7.148.35–40; 7.154 | — | a spear broken over a knee (6.91) | the lens of `P3C02S39-08`: this time his hands close on nothing | match |
+| 7.158.27–32 | Yudhiṣṭhira | he carried them all | `P2C03S30-01`, three seconds, with its own sound of wind | R1. **The one warm picture of the night** |
+| 7.160.17 | Droṇa | the wrist: taken alive by the Gandharvas (3.231) | nothing; his eyes go to the king's bandaged palms [DESIGN] | R6 |
+| 7.164.18–33 | Duryodhana, Sātyaki | two boys who played (told only here) | nothing: we never filmed it, and the CE has no scene of it | R6 |
+| 7.164.106 | Yudhiṣṭhira | Droṇa: "when I hear something very bitter from a man I trust" (6.41.61) | the lens of `P3C02S04-04`, the two men changed over | match |
+| 7.165.47 | — | the hair (2.60.22) | nothing cut in: size, light and sound of `P1C07S10-06`; a hand, hair, nothing else | match, LOCKED |
+| 7.170.26–36 | Yudhiṣṭhira | the hall; the wheel; the tied mail | nothing: bitter words, dry face | R6 |
+| 7.173.4–8 | Arjuna | the man who walked before him since morning | the three far shapes of light of this same film, one second each | R1. The only recall of 2B inside itself |
+
+**Pictures of Parva 7 that later films need** (their shot numbers come when the production is written):
+
+| MOMENT | CARD | COMES BACK IN |
+|---|---|---|
+| the empty hooks on Karṇa's car | DR-24-08 | 8: he has no spear when he needs it |
+| "I will kill Vṛṣasena before your eyes" | DR-19-03 | 8.62 |
+| pierced palms | DR-10-08 | 9.29–9.57: the hands that lift the mace |
+| the sons of Draupadī asleep among the others | DR-25-08 | 10.8: a second sleeping camp. The SAME long take, the same height; nobody wakes up |
+| a hand in white hair | DR-27-05 | 10.8 (by the hair, by a foot); 11.23 |
+| the first creak of a wheel | DR-26-12 | 18.1–18.3 |
+| Aśvatthāman: "All this is false!" | DR-29-03 | 10.1 |
+| who walks before the car | DR-29-06, 29-10 | 10.6–10.7: this time he stands at the gate, and he is not on their side |
+| the bow in the closed hand | DR-27-04 | 11.23.30–42 |
+| Karṇa turns away and his face changes | DR-16-07; DR-22-04 | 11.27; 12.1 |
 
 ## 5. Before you shoot a return to an old place: the list
 

@@ -232,7 +232,7 @@ photoreal character reference sheet, 65mm large-format film still look, Iron Age
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 
-### `DRO_C` — द्रोण · Ācārya · 45–84
+### `DRO_C` — द्रोण · Ācārya · 45–85
 Trailer: TRL01S03-08
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: dark-skinned (śyāma) wiry brahmin-warrior, gaunt cheeks, piercing eyes under heavy brows, long nose, tight thin mouth; moves with the speed of a sixteen-year-old even in old age; white hair and white beard, white cotton, white sacred thread, dark skin, a deerskin over the shoulder. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
@@ -326,7 +326,7 @@ Trailer: TRL01S04-03
 on the slopes of Gandhamādana, many yojanas of plantains as tall as palmyras, golden, waving over the banks of a very large lake full of lotuses; in the middle one broad stone slab across a narrow path
 ```
 
-### `DRP_F` — द्रौपदी (कृष्णा, याज्ञसेनी) · Udyoga · ~50
+### `DRP_F` — द्रौपदी (कृष्णा, याज्ञसेनी) · Udyoga · 50–51
 Trailer: TRL01S04-04, TRL01S04-05
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: dark-skinned woman with a blue-lotus hue (śyāmā), very large long eyes shaped like lotus petals, strong dark brows, full lips, high forehead, extremely long black curling hair reaching the knees; royal again: dark-blue silk with a gold border, gold ornaments, but her long dark hair loose down her back. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
@@ -436,7 +436,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 ### `ABH_A` — अभिमन्यु · War · ~17
 Trailer: TRL01S05-08
 ```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: fair sixteen-year-old warrior with his father's long eyes and his uncle Kṛṣṇa's half-smile, fearless; bronze-scaled armour, bow, gold earrings. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: fair sixteen-year-old warrior with his father's long eyes and his uncle Kṛṣṇa's half-smile, fearless; first down on the lip, dark side-locks over the eyes, a coat of gold mail, bow, gold earrings. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 
@@ -454,7 +454,7 @@ photoreal character reference sheet, 65mm large-format film still look, Iron Age
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 
-### `KRN_E` — कर्ण (वसुषेण, वैकर्तन) · Senāpati (war) · 58–59
+### `KRN_E` — कर्ण (वसुषेण, वैकर्तन) · Virāṭa's plain · ~58
 Trailer: TRL01S05-13
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: very tall lion-built man (broad chest, narrow waist), warm golden-bronze skin with a natural sheen, large wide eyes, straight heavy brows, strong square jaw, calm proud mouth, long wavy dark hair; beard, hair bound under a bronze helmet-band, ordinary bronze-scaled armour, quiver, a great bow; banner of a golden elephant-girth rope. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.

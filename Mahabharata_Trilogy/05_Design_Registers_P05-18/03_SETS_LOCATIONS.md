@@ -1,9 +1,9 @@
-# 03 · Sets and locations · Parvas 5–6, Film 2A
+# 03 · Sets and locations · Parvas 5–7, Films 2A and 2B
 
 What this file is for: where every card happens, which sets already exist, which are new, and the facts the CE fixes about each. All cards with their set: `generated/P05_G2_SET_REUSE.md`. The master-plate rule and the fixed plans of the big halls are in `../05_Design_Registers_P01-04/03_SETS_LOCATIONS.md` §1 and `../07_Continuity_Bible/04_PLACES_OVER_TIME.md` §2: **the camera may cross the room, the room may not turn.**
 
 
-**Two parts:** Part I is Parva 5 (Udyoga), Part II is Parva 6 (Bhīṣma).
+**Three parts:** Part I is Parva 5 (Udyoga) and Part II is Parva 6 (Bhīṣma): Film 2A. Part III is Parva 7 (Droṇa): Film 2B.
 
 ---
 
@@ -237,3 +237,128 @@ What the CE gives, in the order of the film. Everything not marked CE is [DESIGN
 The boon "when my father married Kālī" (BH-12-17) is a recall of 1A, A04: no new shot.
 
 **Do not fall into the trap of flashbacks.** On day ten three old things come back in ten minutes (the boon, the Vasus, the lap). Only the first two are pictures; the lap has already been seen the night before. On the field show only the dust on a white cloth.
+
+---
+
+# PART III · Parva 7 (Droṇa), Film 2B
+
+All cards with their set: `generated/P07_G2_SET_REUSE.md`. Section numbers go on from Part II.
+
+## 14. The count
+
+| | Count |
+|---|---|
+| Sets used by the 249 cards | 8 |
+| …already in the Location Bible | 5 |
+| …new, now in the Location Bible | 3: the mountain of the dream (LOC_SHIVA_MOUNTAIN), the house of arrows (LOC_ARROW_HOUSE), an old king's place of tapas (LOC_OLD_KING_GROVE) |
+| Tales told inside speeches (inlay) | 7 |
+
+**More than four out of five cards are on one plain.** In 2A the plain changed from day to day. In 2B it must change from **hour to hour**: one day and one night of it fill 127 cards (Acts 8 to 25). The film's production design is the design of light.
+
+## 15. Who stands where
+
+The rule of Part II §8 stays: Pāṇḍavas west, looking east; Kurus east, looking west; north at the top.
+
+**Day fourteen is a road.** For three days the audience has seen two lines that face each other. Now one car goes **through**. The array has a length (twelve *gavyūtis*, 7.63.21) and a width (five, at the back). Everything that happens until sunset lies somewhere on one line from west to east:
+
+```
+ WEST                                                                                     EAST
+ Yudhiṣṭhira   THE GATE                                              THE LOTUS     THE NEEDLE
+ (all day)     |                                                     (half behind) |
+   ◄──────── the cart: twelve gavyūtis long ───────────────────────────────────────────►
+     |         |          |           |             |            |                |
+  Durmarṣaṇa  Duḥśāsana  DROṆA     Kṛtavarman,   the two       the POOL and     Duryodhana    JAYADRATHA
+  1,000 cars  elephants  in white  Śrutāyudha,   brothers      the HOUSE OF     in the tied   behind,
+  64.9–10     65         66        Sudakṣiṇa 67  68            ARROWS 74–75     mail 77–78    at the needle's side
+                                                                                              63.27; 121
+     1st man through: Arjuna, dawn to sunset    ►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►
+     2nd: Sātyaki, afternoon (85–96; 114–117)         ►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►
+     3rd: Bhīma, later (102–103; then Karṇa, 104–114)     ►►►►►►►►►►►►►►►►►►►►►►►
+```
+
+- **Camera rule of the road.** Arjuna's white horses run left to right from DR-08-03 to DR-18-05. When Jayadratha's head has fallen, the car turns, and for the first time in the day the horses run right to left: home (DR-19-02 on).
+- **Sātyaki follows his teacher's road and says so**: the same gate, the same marks (wheel lines in the dust, dead elephants), with the sun lower each time. Shoot the three passages from the same three camera places [DESIGN].
+- **Yudhiṣṭhira never moves in the west.** Every cut back to him has the same frame: he listens. Nobody is beside him any more: first Arjuna gone, then Sātyaki, then Bhīma.
+- **Where the sun is.** Morning: in Arjuna's eyes. Noon: overhead, never very high (cold half of the year: 7.57.13; 61.46; 121.15). Afternoon: behind him, on the faces of Jayadratha's eight guards. Sunset: he looks east, the sun is at his back, and **the shadow of his banner reaches Jayadratha before he does** [DESIGN].
+
+**In the night there is no left and right** until the lamps come (Acts 20 and 21). From DR-22-02 on the rule holds again: Pāṇḍavas west.
+
+**Day fifteen.** At dawn the Kurus are split in two (161.3), and Kṛṣṇa takes the car round them, keeping them on the left (161.4–5): the only time the camera sees the field from the north [DESIGN]. Droṇa's car stands in the middle of the plain, a bowshot north of the bed of arrows: from there he could be heard, and nobody says it [DESIGN].
+
+## 16. The five days: light, air, ground
+
+| Day | Hours the CE gives | Arrays (Kurus / Pāṇḍavas) | What the CE paints | The look [DESIGN] |
+|---|---|---|---|---|
+| 11 | the sun sets behind the dust (15.48) | the cart / the *krauñca*, with Arjuna and Kṛṣṇa at its beak (6.15–16) | his car "like the lifted wheel of Time" (6.20); at the end arrows make a darkness, nobody knows friend from foe (15.47–48); he drives home on a car like the sky with the moon (15.52) | after the grey end of 2A: hard, wide, sunlit; everyone thinks the war is new again because the commander is new |
+| 12 | the sun rests on the western mountain (31.77) | the bird Suparṇa / the half-moon (19.4) | Bhagadatta in its middle on his dark elephant with a white umbrella, "like the moon of a full-moon night" (19.17–19); dry leaves (18.23); flags coming down | wind. Everything that can fly flies |
+| 13 | dawn (32.5); the sun hangs, "like a lotus garland", over the western mountain (48.41); it gathers up the shine of the swords (48.42) | the red wheel | red clothes, red flags, gold garlands (33.13–14) | no wind at all; red against a white sky; from noon on, dust like the inside of a shell |
+| 14 | dawn (63.1); noon (70.4); past it (73.48); the sun turning down (75.28); afternoon (81.2; 101.1); red (120.43); falling (121.16); **set** (123.19) | the cart that is also a wheel, a lotus in its back half, a needle hidden in the lotus (63.21–24) | crows play in thousands before Arjuna, jackals, meteors, hard wind with grit (64.4–7) | the most beautiful day of the war. Clear winter light that shows everything |
+| 14, dusk to the last third of the night | dusk (129.12); midnight (148.21; 150.1); moonrise (159.42–46); "a third left" (161.1) | none for long | see §17 | see §17 |
+| 15 | Aruṇa, the sky like copper (161.2); sun like molten gold (162.2); burnt, thirsty, hungry men (162.5); a third of the day (164.119) | the Kurus in two parts (161.3) | fallen lamps in daylight, sleepers who do not wake | thin, white, too bright, like a morning after no sleep. No colour left in the cloth |
+
+**What lies on the ground** (no gore, as in Part II): day 12 leaves, garlands, a goad; day 13 red cloth; day 14 wheel tracks, three times over; night 14 lamp oil and light on the ground (143); day 15 burnt-out lamps, and weapons laid down **on purpose**: a whole army puts its swords and bows on the earth and gets off its cars and elephants (170.59–171). It is the only time in the war the ground is covered with weapons and nobody is hurt.
+
+**The thorn tree** (Part II §9): broken since day 8, a garland on it since the last morning of 2A. Day 11: the garland is dry. Day 13: a strip of red cloth. Night 14: somebody has hung a lamp in it. Day 15: the lamp is still burning in the sun [DESIGN].
+
+## 17. The night of day fourteen, in five lights
+
+| Light | Cards | CE | Rule |
+|---|---|---|---|
+| 1. Last red | DR-19-04 to 19-07 | the sun sets at 123.19; Arjuna shows Kṛṣṇa's field like a painted cloth; Duryodhana's shame | long lenses, faces against a red edge |
+| 2. **No light** | DR-20-01 to 22-01; again in DR-23-04 and 23-05, when the lamps are thrown down (147.18, 33) | darkness and dust; nothing can be known (129.19); jackals with mouths of flame (129.14); owls (129.15); gold ornaments seen "like clouds with lightning" (129.28); the second time only names, "as at a svayaṁvara" (147.35) | sound leads. The picture is black with single things in it: a bell, a breath, a spark on metal. No blue "movie night" |
+| 3. **The lamps** | DR-22-02 to 24-08 | seven, ten, two (138.25); the gods come to look (138.30–31) | all light from oil: warm, moving, low. The field becomes a festival with the sound turned wrong |
+| 4. After the spear | DR-25-01 to 25-07 | the spear goes up among the stars (154.57); Kṛṣṇa dances (155.3) | many lamps have fallen; the light comes from the ground |
+| 5. **The sleep and the moon** | DR-25-08 to 25-10 | men asleep on elephants, on cars, on the ground, "like a painting on cloth, laid out by a master" (159.35–41); the moon, first a red glow, then gold, slowly, slowly (159.42–46); the army wakes like a wood of lotuses (159.48), like the sea at moonrise (159.49) | no lamp, no music. Breath of elephants "that cools the earth" (159.37). **One long take** of a sleeping world, then four stages of one moon, in real time |
+
+→ The moon of this night is late and small. Do not make it full (Part III note in the master bible: nobody counts days aloud).
+
+## 18. The pool and the house of arrows: LOC_ARROW_HOUSE
+
+- CE: past noon, the horses are tired and hit (74). Arjuna gets off and stands alone on foot, "like a hill" (74.41). Kṛṣṇa: there is no water here for the horses to drink (74.55). "There is": he strikes the earth with a weapon and makes a good pool (74.56); then beams of arrows, posts of arrows, a roof of arrows, "a house of arrows" (74.57). Kṛṣṇa laughs and says "Well done, well done!" (74.58).
+- Inside: he unyokes them, "smiling, as if among women", calm (75.12–13); takes away their tiredness, their trembling, their foam, their wounds, "for he was skilled in the work of horses" (75.14); pulls out the arrows with both hands, rubs them down, lets them roll, lets them drink (75.15); bathed, fed, rested, he yokes them again (75.16).
+- [DESIGN]: a low hall as long as four horses; light falls through ten thousand shafts in thin lines and moves over wet backs. Outside: the whole war, dulled as if under water. Inside: drops, breath, one laugh. **The quietest place of the film is built out of weapons.** One camera that never leaves the house while Kṛṣṇa works; Arjuna is seen only through the gaps, from the feet to the waist, always turning.
+- When they drive out, the house stays standing on the plain. Sātyaki passes it in the late afternoon (DR-13-06 or 17-04) [DESIGN]: some arrows are missing; a bird sits on the roof.
+
+## 19. The dream: LOC_SHIVA_MOUNTAIN
+
+- Where it starts: Arjuna sits on the ground in his own quarters, touches water (57.19); at the hour of Brahmā he sees himself in the sky with Keśava, who holds his **right arm** (57.20–22).
+- The road (57.23–32): the White Mountain; Kubera's garden with its lotus lake; Gaṅgā with banks of crystal, lions and tigers, deer, hermitages, birds; the slopes of Mandara where the Kiṁnaras sing, gold and silver peaks lit by herbs, coral trees in flower; the Black Mountain like smooth collyrium; the foot of Himavat; Maṇimat; Brahmatuṅga, rivers, peoples; Suśṛṅga, **Śataśṛṅga**, Śaryāti's wood; the places of Aśvaśiras and Atharvan; Vṛṣadaṁśa; Great Mandara; then the earth, moon-coloured, garlanded with cities; the seas; Viṣṇu's step.
+- **Three places he knows.** Śataśṛṅga is where he was born (1.114); Kubera's lake and Gandhamādana's gold are 1B; Gaṅgā is everywhere. Fly over the real sets of 1A and 1B, small, from above, without a word [DESIGN]: a man sees his own life from the air the night before he may die.
+- The mountain burning like planets, stars and fire (57.33). On top the god: like a thousand suns, trident, matted locks, fair, in bark and skins; a thousand eyes; with Pārvatī and shining beings; songs, dancing, clapping, scents; praised by seers (57.34–38).
+- **Beside him Arjuna finds his own evening flowers** (57.61).
+- The lake of nectar, like the disc of the sun; in it two serpents, the second with a thousand heads, breathing fire; they praise Rudra with the Śatarudrīya; the serpents become a bow and an arrow (57.68–72).
+- STY_DREAM; the light is that of the hour before dawn, everywhere, also on the mountain; the fire is the only warm thing [DESIGN].
+
+## 20. The old king's place: LOC_OLD_KING_GROVE
+
+- CE: Vṛddhakṣatra gave the kingdom to his son and went to the wood; he burns in terrible tapas **outside Samantapañcaka** (121.23–24). At this hour he sits at the evening prayer (121.35). The head comes into his lap; he does not notice it (121.37). When he has finished his prayer and stands up, it falls (121.38).
+- [DESIGN]: a flat stone on a small river, two trees, a grass hut, no smoke; the sun one hand above the water. **The war can be heard here as a low wind.** The place is at peace, and we have never seen it before, and we never see it again. Wide shot, from behind him; the river goes on.
+
+## 21. The two camps by night
+
+| | Pāṇḍava camp (LOC_HIRANVATI_CAMP) | Kuru camp (LOC_KAURAVA_CAMP) |
+|---|---|---|
+| Night before day 11 | — | Karṇa's name shouted (7.1); a king asks for a commander |
+| Night 11 | — | the shame; the sworn men; one big fire (16.1–37) |
+| Night 12 | praise of Phalguna and of Kṛṣṇa's friendship (32.4) | sunk in thought, dumb, like men accused (32.4) |
+| Night 13 | no drums, no singers; men turn their faces down and go back (50.11–13). Yudhiṣṭhira's people without mail, sitting round him (49.1–2). The oath. Arjuna's house: the women; the green bed; the inner rooms (54.11; 55.40; 56.1). Kṛṣṇa's tent, a white bed (56.6). Nobody sleeps (56.7) | they hear the roar and do not know why (52.1); Jayadratha wants to go home (52.5); Droṇa calms him (DR-06-04) |
+| Morning 14 | bards; the king's bath, fire, gifts, throne (58); the hall of friends: Kṛṣṇa and Sātyaki on **one** seat (59.6); Arjuna comes last (60.1) | — |
+| Night 14 | nobody goes home | nobody goes home |
+
+**What the blind king hears** (DR-07-11): the houses of his city are silent: no singers for Aśvatthāman, no beating of time, no sacrifice at Somadatta's, no bowstring at Droṇa's (61.14–20). Five empty rooms in the morning sun, one second each, in LOC_HASTINAPURA_CHAMBERS and LOC_PALACE_GROUNDS [DESIGN: images; the silence is CE].
+
+## 22. The room of the telling
+
+LOC_HASTINAPURA_CHAMBERS, 23 cards. The lamp of 2A (Part II) has burnt out. In this film the shutters are open: grey day, rain far away, nobody lights anything [DESIGN]. On DR-01-07 women's hands come into the frame of two old men for the first time. On DR-07-11 the king turns his head to a window: he is listening for music.
+
+## 23. Tales told inside speeches (7)
+
+| Inlay | Card | Style |
+|---|---|---|
+| INL_KRISHNA_DEEDS | DR-01-08, the blind king praises Kṛṣṇa | 40 seconds: old finished shots, his grade; what we do not have is left to his voice |
+| INL_NARAKA | DR-03-05, the Earth asks for her son; the four forms (7.28.22–35) | one breath of STY_INLAY in the film; whole in the series |
+| INL_RIVER_MOTHER | DR-08-06, Parṇāśā and Varuṇa (7.67.44–50) | film: real water, one woman's voice; series: whole |
+| INL_INDRA_MAIL | DR-09-05, how the mail came down (7.69.49–67) | series; in the film five hands, one after another, pass on one mail |
+| INL_SHINI | DR-18-03, Śini, Devakī, Somadatta, the kick, the boon (7.119) | series; one line in the film |
+| INL_MAINAKA | DR-29-04, Nārāyaṇa's tapas (7.172.51–89) | series; one line in the film |
+| INL_SHIVA_DEEDS | DR-29-08, 29-09, Dakṣa, the three cities, the child on Umā's lap (7.173.40–98) | series |

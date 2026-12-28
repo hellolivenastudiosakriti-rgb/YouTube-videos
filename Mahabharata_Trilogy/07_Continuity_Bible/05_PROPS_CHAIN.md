@@ -163,7 +163,7 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 
 | PROP | FROM – TO | WHO HOLDS IT | LOCKED LOOK |
 |---|---|---|---|
-| **the mail of Yudhiṣṭhira** | off 6.41.7, on again 6.41.96; off 6.103.53; off 6.115.27 | himself; then a servant [DESIGN] | bright, shining like gold (6.41.96). The same buckle, the same small sound, three times |
+| **the mail of Yudhiṣṭhira** | off 6.41.7, on again 6.41.96; off 6.103.53; off 6.115.27 | himself; then a servant [DESIGN] | bright, shining like gold (6.41.96). The same strap, the same small sound, three times |
 | the ten deerskins and the muñja grass | 6.16.37 | the ten commanders | black skins over mail; a scrap of the grass stays on the mail until each of them falls [DESIGN] |
 | **the palm banner** | up 6.16.41; down 6.45.24–25; up the next dawn [DESIGN]; down for good 6.114.23 | Bhīṣma's silver car | silver edged with gold, five gold stars |
 | Bhīma's lion | up 6.19; down 6.45.32–33; up; down 6.91.70; up | Bhīma's car | gold |
@@ -183,6 +183,42 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | the physicians' trays | 6.115.51–55 | sent away with honour | covered with cloth; never opened |
 | **the water** | 6.116.22–24 | out of the earth on his right | clear, cool, sweet-scented. It still runs in Film 3B [DESIGN] |
 | a garland on the thorn tree | the last morning [DESIGN] | a child | |
+
+## 3C. Things of Film 2B, Parva 7 (Droṇa)
+
+The full design is in `../05_Design_Registers_P05-18/02_PROPS_WEAPONS_CHARIOTS.md`, Part III.
+
+| PROP | FROM – TO | WHO HOLDS IT | LOCKED LOOK |
+|---|---|---|---|
+| **Karṇa's gold mail** | 7.2.23 – 8 | Karṇa | jewels, laces and edges in clear sight: it is put on, not grown [DESIGN] |
+| **Indra's spear** | on his car from 7.2.25 [DESIGN]; thrown 7.154.51–57 | Karṇa; nobody | wrapped in one cloth, hung on three hooks. After 7.154 the hooks and the cloth stay |
+| the broken sword | 7.13.68 | Jayadratha's, in the gold of Abhimanyu's shield | the point stays in the leaf of gold; the shield is seen again in 7.47.37 with the point still in it [DESIGN] |
+| **the garland** | 7.28.16–18 until that evening [DESIGN] | on Kṛṣṇa's breast | flowers of a colour that nobody has seen on this plain; no glow |
+| the red of day 13 | 7.33.13–14 – 7.48 | the princes of the wheel | clothes, ornaments, flags. One strip hangs in the thorn tree from that evening [DESIGN] |
+| **Abhimanyu's six things** | 7.47.31 – 7.48.13 | himself | bow, team, sword, shield, wheel, mace: each lost in one shot |
+| the ten commanders' scraps of muñja | since 6.16.37 | Jayadratha, Sudakṣiṇa, Śrutāyudha, Bṛhadbala … | one close shot each when they fall; no word [DESIGN] |
+| Droṇa's finger | 7.53.54–56 [DESIGN: the drawing] | on Jayadratha's palm | the array of day 14, drawn in lamp-black |
+| **the green bed** | 7.56.1–2 | Kṛṣṇa's hands | darbha "like beryl", garlands, the weapons round it. The one fresh green of the film |
+| **one garland with a broken marigold** | 7.56.3–4 → 7.57.61 | laid down for Tryambaka in the camp; found beside Śiva in the dream | the same garland, the same broken flower [flower: DESIGN] |
+| the king's golden jars | 7.58.8–10 | one hundred and eight bath-men | clean for the last time |
+| one seat | 7.59.6 | Kṛṣṇa and Sātyaki | big, gold and jewels; two friends sit on it |
+| **the tied mail** | on 7.69.39; it never comes off in this film | Droṇa's hands, Duryodhana's breast | gold without a joint, one white cord |
+| Varuṇa's mace | 7.67.49–54 | Śrutāyudha → against Kṛṣṇa → back | sea-green bronze, wet |
+| the pool; the house of arrows | 7.74.56–57 → stands until sunset [DESIGN] | Arjuna's work | `04` §3C |
+| two heaps of arrows | 7.75.15 | Kṛṣṇa pulls them out of the horses | one large; one of broken ones |
+| the arrow for Jayadratha | in its own box since dawn [DESIGN: box]; shot 7.121.31 | Arjuna | kept always in scents and garlands (7.121.30) |
+| **the head** | 7.121.32–39 | the arrows, then a lap, then the earth | dark hair, earrings; far and in silhouette. Never held up by a hand |
+| Bhūriśravas's seat | 7.118.17 | his left hand strews it | arrows, like straw |
+| **the lamps** | taken 7.138.12; thrown down 7.147.18, 33; back from 7.148 | foot-soldiers of both armies | small clay bowls on iron staves [DESIGN]; seven, ten, two |
+| Ghaṭotkaca's gold crown | 7.150.8–9 – 7.154 | himself | like a gateway. It rolls to Yudhiṣṭhira's foot in 7.158 [DESIGN] |
+| the four fingers of air | from the first shot until 7.164.107 | Yudhiṣṭhira's car | no sound of wheels, no track [silence: DESIGN]; then the first creak |
+| the elephant "Aśvatthāman" | seen alive twice before 7.164.71 [DESIGN] | Mālava Indravarman's (7.164.101) | an old cow-bell at its neck [DESIGN], which we hear once more when it falls |
+| **Droṇa's bow** | laid down 7.165.33–35 | nobody | it lies on the seat of the car; the string is still drawn |
+| Droṇa's white hair | 7.165.47 | in Dhṛṣṭadyumna's hand for one breath | the shot of 2.60 in size and light |
+| **all the weapons of one army** | 7.170.59 – 7.171.20 | on the earth | swords, bows, conches; a boy lays his toy-small dagger down too [DESIGN] |
+| the reins of the last evening | 7.173.106 | Kṛṣṇa | white leather, now grey |
+
+**What does not exist in this film:** Kṛṣṇa's discus before the sun · a conch blown over Yudhiṣṭhira's word · "man or elephant" · a cup of water refused to Abhimanyu · the banners' list of an appendix (App. I no. 5) · a peacock feather, a flute.
 
 ## 4. Never on screen in any part (not in the CE)
 

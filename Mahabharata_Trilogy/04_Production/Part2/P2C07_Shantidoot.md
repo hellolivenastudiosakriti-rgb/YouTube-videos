@@ -1084,7 +1084,7 @@
 | 02 | 8 | F2V | DUR_D, DHR_C | he stands up in front of the scales | (5.60.14) | L01 | — |
 | 03 | 5 | INS | — | a lake by night, its face hard as glass; one chariot wheel on it, rolling; underneath, very deep, very lonely water [BRIDGE, a picture to come back in 3A] | (5.60.14) | — | SFX_AMB_UNDERWATER |
 | 04 | 10 | F2V | DUR_D | back in the hall, arms wide | (5.60.23) | L02 | — |
-| 05 | 3 | F2V | KRN_D, DUR_D | somebody behind him has made up his mind | (bridge) | — | a buckle |
+| 05 | 3 | F2V | KRN_D, DUR_D | somebody behind him has made up his mind | (bridge) | — | a strap pulled tight |
 
 **DIALOGUE**
 - L01 · DUR_D · VOX_10 · [patience gone; he shows them something] मेरे थामे हुए जल पर रथ और पैदल सैनिक चलते हैं; देवताओं और असुरों के भावों को चलाने वाला अकेला मैं हूँ। {CE 5.60.14}

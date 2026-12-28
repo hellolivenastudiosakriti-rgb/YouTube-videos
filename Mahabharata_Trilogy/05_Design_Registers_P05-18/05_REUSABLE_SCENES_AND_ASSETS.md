@@ -1,9 +1,9 @@
-# 05 · Reusable scenes and assets · Parvas 5–6, Film 2A
+# 05 · Reusable scenes and assets · Parvas 5–7, Films 2A and 2B
 
 What this file is for: actions, crowds and frames that return. K01–K16 are in `../05_Design_Registers_P01-04/05_REUSABLE_SCENES_AND_ASSETS.md`; the numbers go on here and will go on through Parva 18.
 
 
-**Two parts:** Part I is Parva 5 (Udyoga), Part II is Parva 6 (Bhīṣma).
+**Three parts:** Part I is Parva 5 (Udyoga) and Part II is Parva 6 (Bhīṣma): Film 2A. Part III is Parva 7 (Droṇa): Film 2B.
 
 ---
 
@@ -185,3 +185,140 @@ The plain at dawn, noon, evening, night for days 1, 3, 5, 8, 10 and the last mor
 13. **Irāvat's horses and the Nāgas** (day 8).
 14. **The turning circle** (day 7) as a simulation: one cell is 1 elephant, 7 cars, 49 riders, 490 bowmen and 3,430 shield-men (6.77.14).
 15. **The swans.** Real birds first.
+
+---
+
+# PART III · Parva 7 (Droṇa), Film 2B
+
+## 13. Action kits
+
+### Old kits used in this parva
+
+| Kit | Where (cards) | What changes |
+|---|---|---|
+| K01 Chariot charge | every day | day 14 is the longest charge of the series: it goes on from sunrise to sunset, through |
+| K02–K04 Duel, conch, arrow storm | Droṇa against Arjuna: DR-08-05 (he walks round him and goes on), DR-26-04 (the last, "with love, smiling", 163.31–33) | first a bow to the teacher, then a road past him, then equal beauty |
+| K11 Omen kit | E12–E16 of `04` §T | |
+| K16 The family bows | the king's morning (58–60); Sātyaki and Bhīma take leave (87.60–66; 102) | the same three steps back each time; each time fewer people behind Yudhiṣṭhira |
+| K20 The camp | nights 10, 11, 12, 13 | after night 13 the camps stand empty |
+| K22 Night, one lamp, two people | Duryodhana and Droṇa, by night or in the middle of the day: DR-02-04, 03-11, 09-03, 15-06, 19-06 and 19-07, 25-10; Kṛṣṇa and Dāruka: DR-07-03 | who weeps; who is sharp. The king is always the one who comes |
+| K23 The feet | Arjuna walks round Droṇa (66); Bhūriśravas and Yudhiṣṭhira; the dead teacher | |
+| K24 Dawn, two lines | days 11 to 15 | the same mark; day 15 there are lamps in the picture |
+| K25 The conches | 64.19–25; 78.35–38; 122.42 | two men instead of ten; then one; then one note |
+| K26 Sunset, the retreat | days 11, 12, 13. **Day 14 has no retreat**: the audience waits for it, and it does not come | |
+| K27 The leap | he leaps off the car once more (171.10), this time together with Arjuna, unarmed | same marks, third time: now both |
+| K28 A banner falls | Jayadratha's boar (121.14); Ghaṭotkaca's vulture; Droṇa's altar | small bells first, as always |
+| K29 The cloth on the ground | day 11 the point of a broken sword in a leaf of gold (13.68); day 12 the elephant goad; day 13 one tawny plume; day 14 a tied cord, a lamp; day 15 one conch laid down on purpose [DESIGN] | |
+| K30 The father looks for his son | **the kit of the whole film**, see §14 | |
+
+### New kits
+
+| Kit | Where | What changes each time |
+|---|---|---|
+| **K32 · A vow with other people listening** | Droṇa: "I will take Yudhiṣṭhira alive, if Arjuna is drawn away" (DR-01-10); the sworn men (DR-02-05); "today I shall bring down one of their best" (DR-03-11); Jayadratha's boon (DR-05-01); **Arjuna's oath (DR-06-03)**; Droṇa's "I shall not take off my mail" (DR-19-07); Sātyaki's and Dhṛṣṭadyumna's words over a dead teacher (DR-28-03 to 28-05); Aśvatthāman (DR-27-09) | one low front lens, one bowl of water or one fire. Each vow is heard by somebody it will hurt |
+| **K33 · The gate and the road** | three men through one array (`03` §15) | same three camera places, lower sun |
+| **K34 · The listener** | Yudhiṣṭhira in the west; the blind king in the telling; Jayadratha at the needle | a face hears a conch, a bow, a silence, and builds a wrong story out of it. The CE does it again and again (85.35–38; 102.43–; 103) |
+| **K35 · The eight round one** | the wheel (47–48); Bhūriśravas on his grass (118); Bhīma in the fire (170–171); Droṇa on his seat (165) | camera in the middle, turning with the one; the first time nobody comes; the third time two come |
+| **K36 · "You are no match; go"** | Karṇa and Bhīma (114.68–), Karṇa and Sahadeva (142.13–18), later Nakula and Yudhiṣṭhira (Parva 8) | bow-tip, one line, he turns away and **his face changes only when he is alone**: Kuntī's word (142.17) |
+| **K37 · The lamp-bearer** | one foot-soldier with a lamp, one on each side, Acts 22 to 25 | people look at him only when the light is needed. One of them falls asleep standing (DR-25-08) [DESIGN; the lamps are CE] |
+| **K38 · What the hand does** | Droṇa ties a mail; Kṛṣṇa pulls out arrows; Arjuna weaves a bed; Bhūriśravas lays out grass with the left hand; Dhṛṣṭadyumna takes the hair | extreme close shots, no faces, natural sound. Together they tell the story of the film |
+
+## 14. The film of the fathers and sons (K30)
+
+The CE itself builds Parva 7 on one situation. Use **one slow turn of a head** for all of them, and never tell the audience that it is a pattern.
+
+| Father | Son | Card | What he does |
+|---|---|---|---|
+| Arjuna | Abhimanyu | DR-05-12, 06-01 | he asks for him by describing him |
+| Vṛddhakṣatra | Jayadratha | DR-18-05 | he does not notice; he stands up |
+| Somadatta | Bhūriśravas, Śala | DR-20-05, 21-01, 22-01 | he goes after the man who did it, faints, and dies |
+| Bāhlīka | Somadatta | DR-21-01 | the grandfather of them all comes to help his son |
+| Bhīma | Ghaṭotkaca | DR-24-06 | an hour before the end each saves the other |
+| Yudhiṣṭhira | Ghaṭotkaca | DR-25-06 | he remembers who carried them, and sits down |
+| Ghaṭotkaca | Aṅjanaparvan | DR-20-06 | he comes roaring |
+| Śakuni | Ulūka | DR-23-03 | father and son on one car (146.24–37) |
+| Karṇa | Vṛṣasena | Acts 18, 26 | they stand side by side: the last time |
+| Drupada; Virāṭa | their grandsons, and they themselves | DR-26-01 | they fall in the grey light |
+| **Droṇa** | **Aśvatthāman** | DR-26-09 to 27-04 | the only one whose son is alive |
+| Aśvatthāman | (looks for the father) | DR-27-07 | the shot is turned round |
+| Dhṛtarāṣṭra | a hundred | every act | he counts |
+
+"For this men wish for sons" is said twice, once by Kṛṣṇa to Ghaṭotkaca before the night (148.48), once by Aśvatthāman (166.30): same Hindi, same lens.
+
+## 15. Told twice: one set of frames
+
+| Event | First | Second | What differs |
+|---|---|---|---|
+| Abhimanyu in the wheel | shown (Act 5) | told to Arjuna, who has already guessed it (Act 6) | the second time only faces |
+| Droṇa's death | told in one sentence (7.7–7.8) | shown (Act 27), told again to his son (165.80–) | the audience knows it from the first ten minutes, as with Bhīṣma. The question is not whether but **by what** |
+| "It is Aśvatthāman who has been killed" | Bhīma (164.72–73) | Yudhiṣṭhira (164.106) | loud and shy; then low and unclear |
+| The lake, the bow, Śiva's gift | 1B (3.40–42) | the dream (57) | he remembers it (57.78): one frame of the finished shot |
+| "Where is he, is he alive?" | the sworn men lose Arjuna (18.21) | Yudhiṣṭhira loses Arjuna (85), Sātyaki, Bhīma | the same words from both sides |
+| Kṛṣṇa protects with his body | the garland (28.16–18) | the mace (67), the mace (74.28) | iron on the same place |
+| The bed of arrows | Bhīṣma (6.115) | Bhūriśravas, made by himself (118.16–18) | head down, eyes closed; the same circle of men, now quarrelling |
+| The hair | 2.60 | 165.47 | see `02` §20 |
+| The four fingers of air | from the first shot of 2B: his wheels make no noise and no track [DESIGN] | 164.107 | **the first sound of his wheels** in the whole film |
+
+## 16. Arrays
+
+| Day | Kurus | Pāṇḍavas | CE |
+|---|---|---|---|
+| 11 | *śakaṭa*, the cart | *krauñca*, Arjuna and Kṛṣṇa in front | 6.15–16 |
+| 12 | *suparṇa*, the bird: Droṇa the mouth, Duryodhana the head, Kṛtavarman and Kṛpa the eyes, Bhūriśravas and Śalya's side the right wing, Avanti and Kāmboja the left, Karṇa the tail, Bhagadatta in the middle | half-circle | 19.4–19 |
+| 13 | *cakra*, the wheel, princes in red | they stand before it and cannot open it | 33.12–20; 34 |
+| 14 | cart, wheel, lotus, needle in one | *(Śatānīka and Dhṛṣṭadyumna array them)* | 63.21–33; 64.8 |
+| 14, night | a new array under lamps: Droṇa in front, Śalya behind, Aśvatthāman and Śakuni at the sides, the king himself everywhere | | 138.10–11 |
+| 15 | in two halves | Arjuna goes round | 161.3–5 |
+
+From above in the film: day 12 (the bird, two seconds), day 13 (the wheel closes: **the one overhead shot that does not cut**), day 14 (the whole road, once, at sunrise, with one car at its western end). The finger that draws day 13 is Yudhiṣṭhira's, in the dust; the finger that draws day 14 is Droṇa's, on Jayadratha's palm [DESIGN].
+
+## 17. Crowds
+
+| Kit | CE size and look | Cards |
+|---|---|---|
+| The sworn men | five brothers and their thousands; each his own fire; grass clothes, ghee, bowstring girdles (16.17–28) | DR-02-05 |
+| The red ten thousand | (33.13–15) | DR-04-02, Act 5 |
+| The front of day 14 | everybody shouts: "Where is Arjuna? Where is Govinda? Where is proud Bhīma?" (63.3–9) | DR-08-02 |
+| The bathers, the brahmins | 108; 1,008 (58.8, 15) | DR-07-08 |
+| The hill people with stones | (97.29–45) | DR-14-01 |
+| The lamp-bearers | all the foot-soldiers of both armies (138.12–27) | Act 22 |
+| **The sleepers** | both armies (159.30–41) | DR-25-08 |
+| The army without weapons | (170.59) | DR-28-08 |
+
+## 18. One thing for each stretch of time
+
+| When | The one thing | Action idea [DESIGN on CE facts] |
+|---|---|---|
+| day 11 | Abhimanyu and Jayadratha | a sword sticks in the gold of a shield and breaks (13.66–68): a small duel nobody thinks about any more |
+| day 12, south | men who see Arjuna everywhere | each strikes his neighbour, sure he has won the war (18.11–14) |
+| day 12, north | one elephant | the battle seen from under it |
+| day 13 | the closing | the opening behind him gets narrower: we do not see him look back |
+| day 14, morning | the bow to the teacher | he drives **round** him |
+| day 14, noon | water | see `03` §18 |
+| day 14, afternoon | two men at one gate, twice | K33 |
+| day 14, late | the longest duel | Bhīma has no weapon left and goes on with what lies there |
+| day 14, sunset | one arrow that does not come down | we travel with it, away from the noise |
+| night, dark | nothing at all | one minute of film made of three sparks |
+| night, lamps | an ordinary man with a lamp | he stands between two kings and looks at neither |
+| night, the lamps thrown down | men who call out their own names (147.35) | the herald's voice of A21 is still in our ear |
+| midnight | a hill that leans | |
+| after | everybody sleeps | nothing happens for one minute |
+| day 15 | an old man who fights like sixteen | he is happy: nobody has hurt him yet |
+| day 15 | five words | |
+
+## 19. New establishing plates
+
+The plain at dawn on days 11, 12, 13, 14, 15; the red wheel from above; the array of day 14 from the west at sunrise and from the east at sunset; the pool; the house of arrows with and without the war; the field in the dark; the field of lamps from a hill (once); the field asleep under four stages of the moon; the mountain burning; the old king's river; both camps empty by day; the empty rooms of the city.
+
+## 20. Build order (goes on from §12)
+
+16. **The five looks of day fourteen** (gold over white, white, the tied mail, the king's morning, the lion car): they are on the screen for two thirds of the film.
+17. **The horses of 7.22** as one sheet: one horse, thirty skins.
+18. **The house of arrows and the pool**: one real set, long enough for four horses.
+19. **The lamps**: a real test with one elephant, one car, forty foot-soldiers; exposure decides the whole second half.
+20. **Ghaṭotkaca's last-night form** over the actor of 1B; then his twin Alāyudha.
+21. **The wheel**: the closing as a simulation of ten thousand red riders round one tawny team.
+22. **The dream**: flight over finished sets of 1A and 1B; mountain, lake, serpents, bow.
+23. **The spear's way up**: the vein of light of 1B, awake.
+24. **The weapon that listens** (`04` §R).
+25. **The man of fire**: three far shots first, hidden in finished plates; the close one last.

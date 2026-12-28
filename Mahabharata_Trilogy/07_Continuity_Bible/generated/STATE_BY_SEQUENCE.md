@@ -1733,7 +1733,7 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 | BHS_V | Bhishma · Virāṭa's plain | looks 85–90 (truly 151) |
 | ARJ_G | Arjuna · Bṛhannaḍā | ~52 |
 | ARJ_Q | Arjuna · Bṛhannaḍā in the prince's spare armour | ~52 |
-| KRN_E | Karna · Senāpati (war) | ~58 |
+| KRN_E | Karna · Virāṭa's plain | ~58 |
 | DRP_E | Draupadi · Sairandhrī | ~50 |
 | DUR_V | Duryodhana · On Virāṭa's plain | ~53 |
 | DRO_D | Drona · War (85) | ~84 |
@@ -1755,7 +1755,7 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 | BHS_V | Bhishma · Virāṭa's plain | looks 85–90 (truly 151) |
 | ARJ_Q | Arjuna · Bṛhannaḍā in the prince's spare armour | ~52 |
 | ARJ_X | Arjuna · On Virāṭa's plain | ~52 |
-| KRN_E | Karna · Senāpati (war) | ~58 |
+| KRN_E | Karna · Virāṭa's plain | ~58 |
 | DUR_V | Duryodhana · On Virāṭa's plain | ~53 |
 | DRO_D | Drona · War (85) | ~84 |
 | KRP_B | Kripa · War | looks 80 (truly 96–133) |
@@ -1771,7 +1771,7 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 | LOOK | WHO | AGE NOW |
 |---|---|---|
 | BHS_V | Bhishma · Virāṭa's plain | looks 85–90 (truly 151) |
-| KRN_E | Karna · Senāpati (war) | ~58 |
+| KRN_E | Karna · Virāṭa's plain | ~58 |
 | DUR_V | Duryodhana · On Virāṭa's plain | ~53 |
 | SHK_B | Shakuni · Saubala | ~74 |
 | DRO_D | Drona · War (85) | ~84 |
@@ -1787,7 +1787,7 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 |---|---|---|
 | BHS_V | Bhishma · Virāṭa's plain | looks 85–90 (truly 151) |
 | ARJ_X | Arjuna · On Virāṭa's plain | ~52 |
-| KRN_E | Karna · Senāpati (war) | ~58 |
+| KRN_E | Karna · Virāṭa's plain | ~58 |
 | DUR_V | Duryodhana · On Virāṭa's plain | ~53 |
 | DRO_D | Drona · War (85) | ~84 |
 | VIK_Z | Vikarna · Armed at the lake | looks 28–40 (truly 51) |
@@ -1805,7 +1805,7 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 | LOOK | WHO | AGE NOW |
 |---|---|---|
 | ARJ_X | Arjuna · On Virāṭa's plain | ~52 |
-| KRN_E | Karna · Senāpati (war) | ~58 |
+| KRN_E | Karna · Virāṭa's plain | ~58 |
 | DRO_D | Drona · War (85) | ~84 |
 | KRP_B | Kripa · War | looks 80 (truly 96–133) |
 | KRP_X | Kripa · In white cotton | looks 80 (truly 96) |
@@ -1822,7 +1822,7 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 |---|---|---|
 | BHS_V | Bhishma · Virāṭa's plain | looks 85–90 (truly 151) |
 | ARJ_X | Arjuna · On Virāṭa's plain | ~52 |
-| KRN_E | Karna · Senāpati (war) | ~58 |
+| KRN_E | Karna · Virāṭa's plain | ~58 |
 | DUR_V | Duryodhana · On Virāṭa's plain | ~53 |
 | DRO_D | Drona · War (85) | ~84 |
 | DUH_Z | Duhshasana · Armed at the lake | ~53 |
@@ -1842,7 +1842,7 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 |---|---|---|
 | BHS_V | Bhishma · Virāṭa's plain | looks 85–90 (truly 151) |
 | ARJ_X | Arjuna · On Virāṭa's plain | ~52 |
-| KRN_E | Karna · Senāpati (war) | ~58 |
+| KRN_E | Karna · Virāṭa's plain | ~58 |
 | DUR_V | Duryodhana · On Virāṭa's plain | ~53 |
 | DRO_D | Drona · War (85) | ~84 |
 | DUH_Z | Duhshasana · Armed at the lake | ~53 |
@@ -2036,14 +2036,14 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 | BHS_C | Bhishma · Pitāmaha (court) | looks 85–90 (truly 111–151) |
 | KRS_B | Krishna · Mādhava (forest visits, envoy) | 52–53 |
 | ARJ_I | Arjuna · Rāja (Upaplavya / Hastinapura) | 52–53 |
-| DRP_F | Draupadi · Udyoga | ~50 |
+| DRP_F | Draupadi · Udyoga | 50–51 |
 | YUD_G | Yudhishthira · Rāja (Upaplavya / Hastinapura) | 54–55 |
 | BHM_G | Bhima · Rāja | 53–54 |
 | NAK_G | Nakula · Rāja | 51–52 |
 | SAH_G | Sahadeva · Rāja | 51–52 |
 | DHR_C | Dhritarashtra · Vṛddha | 77–78 |
 | VID_B | Vidura · Kṣattā (minister) | 75–76 |
-| DRO_C | Drona · Ācārya | ~84 |
+| DRO_C | Drona · Ācārya | 84–85 |
 | SNJ_A | Sanjaya · Sūta (court) | 64–65 |
 | KRP_A | Kripa · Ācārya | looks 60 (truly 57–96) |
 | ASW_A | Ashvatthama · Yuvā | looks 18–35 (truly 15–54) |
@@ -2086,7 +2086,7 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 | DHR_C | Dhritarashtra · Vṛddha | 77–78 |
 | SHK_B | Shakuni · Saubala | 74–75 |
 | VID_B | Vidura · Kṣattā (minister) | 75–76 |
-| DRO_C | Drona · Ācārya | ~84 |
+| DRO_C | Drona · Ācārya | 84–85 |
 | SNJ_A | Sanjaya · Sūta (court) | 64–65 |
 | DUH_B | Duhshasana · Yuvā / Sabhā | ~53 |
 | KRP_A | Kripa · Ācārya | looks 60 (truly 57–96) |
@@ -2110,7 +2110,7 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 | DUR_D | Duryodhana · Rājā (forest years, Udyoga) | ~53 |
 | DHR_C | Dhritarashtra · Vṛddha | 77–78 |
 | VID_B | Vidura · Kṣattā (minister) | 75–76 |
-| DRO_C | Drona · Ācārya | ~84 |
+| DRO_C | Drona · Ācārya | 84–85 |
 | SNJ_A | Sanjaya · Sūta (court) | 64–65 |
 | DUH_B | Duhshasana · Yuvā / Sabhā | ~53 |
 
@@ -2127,12 +2127,12 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 | KRS_B | Krishna · Mādhava (forest visits, envoy) | 52–53 |
 | ARJ_I | Arjuna · Rāja (Upaplavya / Hastinapura) | 52–53 |
 | KRN_D | Karna · Vaikartana (after the cutting) | 58–59 |
-| DRP_F | Draupadi · Udyoga | ~50 |
+| DRP_F | Draupadi · Udyoga | 50–51 |
 | DUR_D | Duryodhana · Rājā (forest years, Udyoga) | ~53 |
 | DHR_C | Dhritarashtra · Vṛddha | 77–78 |
 | GAN_B | Gandhari · Rājñī | ~72 |
 | VID_B | Vidura · Kṣattā (minister) | 75–76 |
-| DRO_C | Drona · Ācārya | ~84 |
+| DRO_C | Drona · Ācārya | 84–85 |
 | VYA_B | Vyasa · Maharṣi | looks ageless (truly 58–189) |
 | SNJ_A | Sanjaya · Sūta (court) | 64–65 |
 | STB_B | Satyabhama · Rānī, at home in the inner room | ~44 |
@@ -2150,7 +2150,7 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 |---|---|---|
 | KRS_B | Krishna · Mādhava (forest visits, envoy) | 52–53 |
 | ARJ_I | Arjuna · Rāja (Upaplavya / Hastinapura) | 52–53 |
-| DRP_F | Draupadi · Udyoga | ~50 |
+| DRP_F | Draupadi · Udyoga | 50–51 |
 | YUD_G | Yudhishthira · Rāja (Upaplavya / Hastinapura) | 54–55 |
 | BHM_G | Bhima · Rāja | 53–54 |
 | NAK_G | Nakula · Rāja | 51–52 |
@@ -2167,7 +2167,7 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 |---|---|---|
 | KRS_B | Krishna · Mādhava (forest visits, envoy) | 52–53 |
 | ARJ_I | Arjuna · Rāja (Upaplavya / Hastinapura) | 52–53 |
-| DRP_F | Draupadi · Udyoga | ~50 |
+| DRP_F | Draupadi · Udyoga | 50–51 |
 | YUD_G | Yudhishthira · Rāja (Upaplavya / Hastinapura) | 54–55 |
 | BHM_G | Bhima · Rāja | 53–54 |
 | NAK_G | Nakula · Rāja | 51–52 |
@@ -2192,7 +2192,7 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 | DHR_C | Dhritarashtra · Vṛddha | 77–78 |
 | SHK_B | Shakuni · Saubala | 74–75 |
 | VID_B | Vidura · Kṣattā (minister) | 75–76 |
-| DRO_C | Drona · Ācārya | ~84 |
+| DRO_C | Drona · Ācārya | 84–85 |
 | KRP_A | Kripa · Ācārya | looks 60 (truly 57–96) |
 | SYK_A | Satyaki · — | 49–50 |
 | DRK_A | Daruka · — | 60–61 |
@@ -2214,7 +2214,7 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 | KUN_D | Kunti · Rājamātā | 73–74 |
 | SHK_B | Shakuni · Saubala | 74–75 |
 | VID_B | Vidura · Kṣattā (minister) | 75–76 |
-| DRO_C | Drona · Ācārya | ~84 |
+| DRO_C | Drona · Ācārya | 84–85 |
 | DUH_B | Duhshasana · Yuvā / Sabhā | ~53 |
 | KRP_A | Kripa · Ācārya | looks 60 (truly 57–96) |
 | SYK_A | Satyaki · — | 49–50 |
@@ -2234,7 +2234,7 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 | DUR_D | Duryodhana · Rājā (forest years, Udyoga) | ~53 |
 | DHR_C | Dhritarashtra · Vṛddha | 77–78 |
 | VID_B | Vidura · Kṣattā (minister) | 75–76 |
-| DRO_C | Drona · Ācārya | ~84 |
+| DRO_C | Drona · Ācārya | 84–85 |
 | DUH_B | Duhshasana · Yuvā / Sabhā | ~53 |
 | NRD_A | Narada · — | ageless |
 | SYK_A | Satyaki · — | 49–50 |
@@ -2260,7 +2260,7 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 | DUR_D | Duryodhana · Rājā (forest years, Udyoga) | ~53 |
 | DHR_C | Dhritarashtra · Vṛddha | 77–78 |
 | VID_B | Vidura · Kṣattā (minister) | 75–76 |
-| DRO_C | Drona · Ācārya | ~84 |
+| DRO_C | Drona · Ācārya | 84–85 |
 | DUH_B | Duhshasana · Yuvā / Sabhā | ~53 |
 
 **Places:**
@@ -2285,7 +2285,7 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 | GAN_B | Gandhari · Rājñī | ~72 |
 | SHK_B | Shakuni · Saubala | 74–75 |
 | VID_B | Vidura · Kṣattā (minister) | 75–76 |
-| DRO_C | Drona · Ācārya | ~84 |
+| DRO_C | Drona · Ācārya | 84–85 |
 | SNJ_A | Sanjaya · Sūta (court) | 64–65 |
 | DUH_B | Duhshasana · Yuvā / Sabhā | ~53 |
 | VIK_A | Vikarna · — | looks 28–40 (truly 21–54) |
@@ -2310,7 +2310,7 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 | KRS_K | Krishna · The day in the Kuru hall | ~52 |
 | DUR_D | Duryodhana · Rājā (forest years, Udyoga) | ~53 |
 | KUN_D | Kunti · Rājamātā | 73–74 |
-| DRO_C | Drona · Ācārya | ~84 |
+| DRO_C | Drona · Ācārya | 84–85 |
 
 **Places:**
 - `LOC_HASTINAPURA_COURT`: the embassies
@@ -2331,7 +2331,7 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 | SAH_G | Sahadeva · Rāja | 51–52 |
 | DUR_D | Duryodhana · Rājā (forest years, Udyoga) | ~53 |
 | DHR_C | Dhritarashtra · Vṛddha | 77–78 |
-| DRO_C | Drona · Ācārya | ~84 |
+| DRO_C | Drona · Ācārya | 84–85 |
 | SNJ_A | Sanjaya · Sūta (court) | 64–65 |
 | KRP_B | Kripa · War | looks 80 (truly 96–133) |
 | ASW_B | Ashvatthama · War | 54–55 |
@@ -2370,7 +2370,7 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 | ARJ_H | Arjuna · Kirīṭī (war) | ~53 |
 | ARJ_I | Arjuna · Rāja (Upaplavya / Hastinapura) | 52–53 |
 | KRN_D | Karna · Vaikartana (after the cutting) | 58–59 |
-| DRP_F | Draupadi · Udyoga | ~50 |
+| DRP_F | Draupadi · Udyoga | 50–51 |
 | YUD_G | Yudhishthira · Rāja (Upaplavya / Hastinapura) | 54–55 |
 | YUD_H | Yudhishthira · War | ~55 |
 | BHM_G | Bhima · Rāja | 53–54 |
@@ -2440,7 +2440,7 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 | SAH_G | Sahadeva · Rāja | 51–52 |
 | DUR_D | Duryodhana · Rājā (forest years, Udyoga) | ~53 |
 | SHK_B | Shakuni · Saubala | 74–75 |
-| DRO_C | Drona · Ācārya | ~84 |
+| DRO_C | Drona · Ācārya | 84–85 |
 | DUH_B | Duhshasana · Yuvā / Sabhā | ~53 |
 | DHD_B | Dhrishtadyumna · Senāpati | ~53 |
 | SKH_B | Shikhandi · War | 49–50 |
@@ -2460,7 +2460,7 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 | KRN_D | Karna · Vaikartana (after the cutting) | 58–59 |
 | DUR_D | Duryodhana · Rājā (forest years, Udyoga) | ~53 |
 | SHK_B | Shakuni · Saubala | 74–75 |
-| DRO_C | Drona · Ācārya | ~84 |
+| DRO_C | Drona · Ācārya | 84–85 |
 | GNG_A | Ganga · Devī | ageless |
 | AMB_A | Amba · Kāśī princess | ~17 |
 | AMB_B | Amba · Tapasvinī | 18–30 |
@@ -3017,7 +3017,7 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 | DUR_E | Duryodhana · War | ~54 |
 | DUR_NM | Duryodhana · War, the mail laid off | ~54 |
 | DHR_C | Dhritarashtra · Vṛddha | ~78 |
-| DRO_C | Drona · Ācārya | 45–84 |
+| DRO_C | Drona · Ācārya | ~85 |
 | DRO_D | Drona · War (85) | ~85 |
 | SNJ_B | Sanjaya · Divya-dṛṣṭi narrator | ~65 |
 | DUH_B | Duhshasana · Yuvā / Sabhā | 14–53 |
@@ -3044,7 +3044,7 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 | NAK_NM | Nakula · War, the mail laid off | ~52 |
 | SAH_NM | Sahadeva · War, the mail laid off | ~52 |
 | DUR_NM | Duryodhana · War, the mail laid off | ~54 |
-| DRO_C | Drona · Ācārya | 45–84 |
+| DRO_C | Drona · Ācārya | ~85 |
 | DUH_B | Duhshasana · Yuvā / Sabhā | 14–53 |
 
 **Places:**

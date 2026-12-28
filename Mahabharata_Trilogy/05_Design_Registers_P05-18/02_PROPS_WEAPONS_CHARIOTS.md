@@ -1,11 +1,11 @@
-# 02 · Props, weapons, chariots, banners · Parvas 5–6, Film 2A
+# 02 · Props, weapons, chariots, banners · Parvas 5–7, Films 2A and 2B
 
 What this file is for: every object of the Udyoga that must look the same each time it is on screen. Objects that already have a sheet in `../05_Design_Registers_P01-04/02_PROPS_WEAPONS_CHARIOTS.md` keep it; here only what this parva adds.
 
 Marks: **CE** = said by the verse. **[DESIGN]** = our choice where the CE is silent. **NOT CE** = star or Appendix passage, or later tradition: do not design it. Keyword list of all cards: `generated/P05_G3_PROP_REUSE.md`.
 
 
-**Two parts:** Part I is Parva 5 (Udyoga), Part II is Parva 6 (Bhīṣma).
+**Three parts:** Part I is Parva 5 (Udyoga) and Part II is Parva 6 (Bhīṣma): Film 2A. Part III is Parva 7 (Droṇa): Film 2B.
 
 ---
 
@@ -213,7 +213,7 @@ When Yudhiṣṭhira comes back from his walk, the conches are "white as cow's m
 
 - **Black deerskin and muñja grass** (6.16.37–38): ten great lords dressed like men before a sacrifice. Only on the first morning. When each of them falls in 2B and 3A, a scrap of the grass is still on the mail [DESIGN].
 - **White** belongs to one man on the field. On the first morning he is "like the risen moon" (6.16.40). No other white turban in the Kuru lines [DESIGN].
-- **The mail that comes off.** Yudhiṣṭhira before the war (6.41.7). The five and Kṛṣṇa on the ninth night (6.103.53). Everyone at the bed (6.115.27; 6.116.5). Three times the same small sound of a buckle [DESIGN].
+- **The mail that comes off.** Yudhiṣṭhira before the war (6.41.7). The five and Kṛṣṇa on the ninth night (6.103.53). Everyone at the bed (6.115.27; 6.116.5). Three times the same small sound: a strap being untied [DESIGN].
 - **Upper cloths in the air** when the water rises (6.116.27): the old sign of wonder. The last time both sides do one thing together.
 
 ## 12. What the CE does not have
@@ -223,3 +223,127 @@ When Yudhiṣṭhira comes back from his walk, the conches are "white as cow's m
 - No conch called Gaṅgā's. Bhīṣma's conch has no name in this parva.
 - No Hanumān speaking from the banner in this parva; only the ape as a sign (6.67.3) [the promise is 3.150].
 - No water from Gaṅgā in person when the arrow opens the earth (6.116.22–24).
+
+---
+
+# PART III · Parva 7 (Droṇa), Film 2B
+
+Generated list with every card: `generated/P07_G3_PROP_REUSE.md` (27 props). Section numbers go on from Part II. With this part almost every war slot of Parts I and II is filled: the CE paints the horses in 7.22 and the banners in 7.80.
+
+## 13. War slots now filled
+
+| Slot | What Parva 7 says | Verse |
+|---|---|---|
+| Karṇa's arms | bright gold mail set with jewels; a helmet shining like the sun; bows; **sixteen quivers**; swords, spears, heavy maces; a conch with gold work | 7.2.23–24 |
+| Karṇa's car | a net of gold, jewels like moon and sun; a banner dark as a blue lotus, wiped with soft cloth, hung with a garland; on it the golden girth-rope | 7.2.25, 27; 7.80.12–13 |
+| Karṇa's horses | white like pale clouds, fed, bathed in water made pure by mantras, gold harness | 7.2.26 |
+| Droṇa, day 14 | white mail, white clothes, white turban; red horses; a banner with an altar and a black antelope skin | 7.63.29–30 |
+| Arjuna, day 14 | gold mail and gold diadem; walks round the car keeping it on his right | 7.60.13–17 |
+| Sātyaki, day 14 | a great banner with a lion, golden mane; golden flags with gems and coral, streamers like pale clouds; a gold-handled umbrella; much weaponry | 7.87.57–58 |
+| Duryodhana, day 14 | a shining gold mail that he did not have in the morning (§15) | 7.69.35–40 |
+| Yudhiṣṭhira's car | stands four fingers above the ground until one sentence is spoken | 7.164.107 |
+| Ghaṭotkaca's car | black iron, bearskins, eight wheels, a red-headed vulture on the banner, wet red flags; neither horses nor elephants draw it in the first telling, horses like elephants in the second | 7.131.26–28; 7.150.10–15 |
+| Alāyudha's car | the same in everything, with jackals and *baḍa* carrion birds on the banner | 7.151.14–18 |
+| Vṛṣasena; Śala | the golden peacock; the silver elephant with golden peacocks | 7.80.16–17, 24–25 |
+
+→ **What is still open:** the serpent arrow and Karṇa's last car (Parva 8); the camp things of 9 and 10.
+
+**Two words of the CE that seem to fight each other, and the build that keeps both.**
+
+| Thing | First word | Second word | Our build |
+|---|---|---|---|
+| Arjuna's dress, day 14 | gold mail (60.14, 17) | bright white mail and clothes (64.17) | fine gold scales over white cloth; by noon the dust makes both pale |
+| Droṇa's mail | white (63.29) | gold, by lamplight (138.16) | polished silver-white scales edged with gold: by fire they read gold |
+| Sātyaki's horses | silver (22.2) | "gold-coloured" (87.56) | silver-white horses under so much gold harness that they shine gold when they have been bathed and dressed |
+| Duryodhana's banner | a jewelled *nāga* (80.26) | an elephant (25.13; 92.21) | the elephant, as locked in 1B |
+
+## 14. The conches (nothing new is named)
+
+Pāñcajanya sounds in this film as a **message** four times: the *ṛṣabha* note for Dāruka (told 7.56.36; done 7.122.42), and the cry for the stuck car (7.78.35–38), which reaches Yudhiṣṭhira without the bow and frightens him (7.85.35–38). Let the audience learn the *ṛṣabha* note at midnight, softly, on Kṛṣṇa's lips, in DR-07-03 [DESIGN]; then they know what they hear in DR-19-02.
+
+## 15. The mail tied with a blessing
+
+| | |
+|---|---|
+| CE | gold; "neither arrows nor weapons will bear on you" (69.35); Droṇa touches water, whispers a mantra, ties it on (69.39); a long blessing: Brahmā, brahmins, serpents, old kings, one-footed, many-footed and footless beings, Śacī, Lakṣmī, Arundhatī, the seers, the quarters, Kārttikeya, the sun, the four elephants of the quarters, earth, sky, planets, Śeṣa under the earth (69.41–48) |
+| Before | it came from Śiva to Indra, then Aṅgiras, Bṛhaspati, Agniveśya, Droṇa (69.49–67): series |
+| It holds | Arjuna's arrows fall "like stones that creep"; Arjuna knows the mantra too (78.1–15); Aśvatthāman cuts the arrow that would break it (78.21) |
+| It does not cover | **the palms of both hands** (78.29) |
+| Afterwards | the king who carries it runs with pierced hands; the camera shows him hold a cup, a rein, a sword, **always badly**, from DR-10-08 to the end of the film [DESIGN]. The mace of Film 3A is lifted by these hands |
+
+**The knot.** One hand-spun cord, white, tied on the breastbone. Droṇa ties it in close-up as one ties a child's coat [DESIGN]. It is in frame in every later shot of DUR_M.
+
+## 16. The one spear
+
+| Moment | CE | Film |
+|---|---|---|
+| kept for years for Arjuna, honoured | 7.154.53 | it hangs on his car, wrapped; he touches it when he gets in [DESIGN] |
+| every night: "tomorrow"; every morning forgotten | 7.157.19–27; 7.158.4–6 | nights of days 11, 12, 13: one hand, one cloth, the same gesture |
+| Kṛṣṇa cannot sleep because of it | 7.157.37–38 | DR-07-01: he lies on the white bed with open eyes; the reason is told in DR-25-05 |
+| it licks like a tongue, tied with nooses, like the last night of the Ender, "the sister of Death", like a burning meteor | 7.154.54 | the vein of light of 1B, now awake from end to end |
+| the rākṣasa sees it in the arm and runs, growing as big as a foothill of the Vindhya | 7.154.55 | |
+| through the heart, and **up, burning, into the spaces between the stars** | 7.154.57 | it does not come back. It becomes one star too many |
+| after it | 7.155.27: "today he has become a man" | the empty hooks on the car; the cloth is still there |
+
+→ The picture of the parting is locked since 1B (3.294): the iron dull, one vein alive. Lock `P3C02S39-08` belongs to it.
+
+## 17. Weapons that act once
+
+| Prop | What the CE gives | Rule |
+|---|---|---|
+| PR_GOAD | Bhagadatta speaks a mantra over his elephant goad and throws it at Arjuna's breast; Kṛṣṇa covers him and takes it on his own; **on his breast it is a garland, Vaijayantī** (7.28.16–18) | a worn iron hook with an ivory handle. One cut in the light, no morph: iron arrives, flowers are there [DESIGN]. The garland stays on him until evening |
+| PR_VARUNA_MACE | given with a mantra: not to be thrown at one who does not fight (7.67.49–50); Kṛṣṇa takes it on his shoulder; it turns back | sea-green bronze, wet. When it turns in the air, one drop falls [DESIGN] |
+| PR_ANUVINDA_MACE | strikes Kṛṣṇa's brow, "like Mount Maināka" (74.28) | he goes on holding the reins |
+| PR_SHALYA_LANCE | all iron, gold on it; Abhimanyu leaps, catches it, throws it back (13.72–75) | the same spear family as the one that killed Uttara (6.45.38): he knows it |
+| Jayadratha's sword and shield | a shield with a peacock's great feather and a net of a hundred bells (13.57); his sword breaks in the gold of Abhimanyu's shield (13.66–68) | the audience sees the two men two days before the wheel |
+| Abhimanyu's last things, in order | bow (47.31), horses, drivers (47.32), **sword with a jewelled grip** (cut at the fist by Droṇa, 47.37), **shield** (Karṇa, 47.37), **wheel** (48.3), **mace** (48.3–13) | six props, six losses. The wheel is his own car's |
+| Bhūriśravas and Sātyaki | big bright shields of bull-hide, bare swords, gold on breast and arms (117.33–37), then bare arms | the swords must be seen to be equal |
+| The crescent arrow | takes the arm that holds the sword (DR-17-05; DR-18-01) | we see the sword fall, not the arm |
+| Arjuna's arrow for Jayadratha | kept always in scents and garlands; strong as Indra's thunderbolt (121.30–31) | it has been lying by itself in a small box on the car since DR-07-10 [the box: DESIGN] |
+| Bhīma's club, by night | a new, strong *parigha* (132.8); a mace for Bāhlīka (132.15) | |
+| Elephant as a shield | Bhīma lifts a dead elephant's body and throws limbs, wheels, horses (114.64–67) | he lifts one wheel, one yoke; the elephant as silhouette |
+| **The tip of Karṇa's bow** | touches Bhīma (114.68), touches Sahadeva (142) | the horn tip has a small silver cap: it leaves a clean round mark in the dust of each man's mail [DESIGN]. Nobody asks about it |
+
+## 18. The night on which everybody has a light
+
+| Prop | CE | Rule |
+|---|---|---|
+| The lamps | the king asks the foot-soldiers, kindly, to put away their best weapons and take burning lamps; glad, they take them (138.12–13); torch and oil in their hands (138.15) | terracotta bowls on short iron staves, oil jars at the belt [DESIGN] |
+| How many | seven to an elephant, ten to a car, two to a horse; others on the banners, at the sides, in front and behind (138.25–26) | **count is CE: build it so.** One hero elephant with seven, one car with ten |
+| What they light | gold ornaments, clean mail, yellow-bright weapons give the light back (138.17–21); faces like great lotuses moved by the wind (138.22) | no other source in Acts 22 to 24, except the weapons of the rākṣasa |
+| Before them | dust and dark, nothing can be known (129.19) | black, breath, metal |
+| When they fall | lamps on the ground (143) | the light comes from below for one card |
+| When they are put down | running men throw torches away by thousands (147.18); the king's army drops the lamps and fights "like madmen"; in the dark they fight by name, and names are heard "as at a svayaṁvara" (147.33–35) | the second darkness is made by the men themselves. Black, and only names |
+
+## 19. The bed of grass, the white bed, the house of arrows
+
+| Prop | CE | Rule |
+|---|---|---|
+| PR_DARBHA_BED | on a clean flat place, darbha grass "like beryl"; garlands, parched grain, scents; the best weapons laid round it (56.1–2) | made by Kṛṣṇa's own hands. Green in a brown film: the only fresh green since the first morning |
+| The night offering | to Tryambaka (56.3); he gives garlands to Kṛṣṇa too (56.4); **the same flowers lie beside Śiva in the dream** (57.61) | one garland with one broken marigold: it must be recognisable [the flower: DESIGN] |
+| The white bed | Kṛṣṇa's, in his own tent, where he plans (56.6) | same Hindi as Bhīṣma's bed in 2A (6.64.18) |
+| PR_ARROW_HOUSE | beams, posts and roof of arrows (74.57) | see `03` §18 |
+| The pool | "there is water here", he says, and strikes the earth (74.56) | the crack and the clear water of 6.116: the second time he gives water in five days: first to a dying man, then to four horses |
+| The arrows pulled out | with both hands, from the horses (75.15) | two heaps on the ground, one large, one of broken ones |
+| Kṛṣṇa's armed car | the mace Kaumodakī, the spear, the discus, bow, arrows, umbrella; Garuḍa's place on the banner; Balāhaka, Meghapuṣpa, Sainya, Sugrīva (56.31–35) | CHR_KRISHNA of 2A, dressed for war. **He never fights on it:** Sātyaki does (122.44) |
+| The king's morning | golden jars; sandal water; yellow sandal; fire; a thousand and eight brahmins; the seat *sarvatobhadra* with pearls and beryl; white fans with gold handles (58.8–26) | the last ceremony of the war. Everything is clean once more |
+
+## 20. Things that carry a scene
+
+- **The red** (7.33.13–14): clothes, ornaments, flags. By evening the sky has the same colour (DR-05-10). No other red in Film 2B [DESIGN].
+- **Kuśa and bowstring** (16.22–23): the sworn men's dress. They give away gold, cows and cloth first, and speak to one another once more (16.26).
+- **The banner-pole** Arjuna leans on when he is struck down (68.14); Dhṛṣṭadyumna leans on his in 7.171. The same wood, the same hand.
+- **The dice in a sentence.** Droṇa says three times that they were arrows (98.5; 105.14–18; 126.10–11). In DR-15-06 an arrow with a small bone ring at its neck lies in front of the king's foot [DESIGN]; we never see dice.
+- **Jayadratha's earrings.** The head has dark hair and earrings (121.36); the father does not see it arrive (121.37).
+- **Droṇa's hair.** White since we know him. The hand that takes it is Dhṛṣṭadyumna's (165.47). The Hindi verb is the one of 2.60 (*keśa*), and the shot is the same size as the one of 1A: a hand, hair, nothing else.
+- **The scrap of muñja grass** on the ten commanders' mail (Part II §11): Jayadratha, Sudakṣiṇa, Śrutāyudha, Vinda and Anuvinda, Bṛhadbala fall in this film. One close shot each, no comment [DESIGN].
+- **The five who are given water twice.** 6.116: the arrow in the earth. 7.74: the same. The sound cue is one.
+
+## 21. What the CE does not have
+
+- **No eclipse, no darkness made by Kṛṣṇa** before Jayadratha dies: star \*1009, \*1010, \*1025; Appendix I no. 16. The sun is low and red (120.43; 121.16); it sets after everything (123.19).
+- No conch blown over Yudhiṣṭhira's word, no "man or elephant": he says, not clearly, "the elephant is killed" (164.106).
+- No list of the Pāṇḍavas' banners (Appendix I no. 5).
+- No thirst and no last speech of Abhimanyu (Appendix I no. 7); no story of the birth of Death, no sixteen kings told by Vyāsa that night (Appendix I no. 8).
+- Nobody eats or drinks blood in this parva's human fights. Ghaṭotkaca's flags are told as wet and red (131.27): far, dark, short.
+- Kṛṣṇa has no flute and no peacock feather on any day of the war.

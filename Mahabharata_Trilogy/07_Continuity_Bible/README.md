@@ -53,4 +53,6 @@ Yeh **nahi** pakadta: rang, chehra, baithne ki jagah, roshni. Woh aankh se dekhn
 
 Parva 5 aur 6 kahan hain: `00` (C01–C48 ki rows), `01` (saare looks ki CE window; jaan-boojh kar rakhe apvaad §8 mein), `02` (5.x aur 6.x wali rows), `03` §4A–§4B, `04` §3A–§3B, `05` §3A–§3B, `06` §1A–§1B aur §4A, `07` §2.4 (agli filmon ke liye LOCKED shots), §3 (2A mein kaunsa purana shot kahan laga), §4A–§4B (plan).
 
+**Film 2B (Parva 7) ka design bhi yahan hai, scenes abhi likhne hain:** `01` (24 naye looks, saari CE windows), `02` (Karṇa, Droṇa din 14, bandha hua kavach, Ghaṭotkaca ki aakhri raat), `03` §4C, `04` §3C, `05` §3C, `06` §1C aur §4B, `07` §4C.
+
 `P3C04` se aage ka production abhi purana draft hai (CE se dobara likha jayega: Film 2B, 3A, 3B). Jaise Film 2B likhi jayegi, `tools/check_continuity.py` ki seema (`P3C03`) aage badhani hogi.

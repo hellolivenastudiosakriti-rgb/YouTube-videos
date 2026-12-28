@@ -1,9 +1,9 @@
-# 04 · Horses, divine beings, creatures and omens · Parvas 5–6, Film 2A
+# 04 · Horses, divine beings, creatures and omens · Parvas 5–7, Films 2A and 2B
 
 What this file is for: everything that is not a plain human being, with the CE words that fix its look. Beings that already have a sheet in `../05_Design_Registers_P01-04/04_CREATURES_DIVINE.md` keep it.
 
 
-**Two parts:** Part I is Parva 5 (Udyoga), Part II is Parva 6 (Bhīṣma).
+**Three parts:** Part I is Parva 5 (Udyoga) and Part II is Parva 6 (Bhīṣma): Film 2A. Part III is Parva 7 (Droṇa): Film 2B.
 
 ---
 
@@ -162,3 +162,119 @@ Goes on from E1–E6. Each set belongs to one hour.
 | E11 The fall | 6.114.86; 6.115.8–10 | a rain cloud rains, the earth shakes; darkness over the sky, a sun without light | BH-12-20, BH-13-01 to 13-03 |
 
 **Restraint.** E7 is spoken in a dark room by one old man to another. Only one of its signs is seen, and it is the smallest: **children who build a little town of mud and besiege it with sticks.** E8 fills the screen. E10 is a teacher who looks at his own hands.
+
+---
+
+# PART III · Parva 7 (Droṇa), Film 2B
+
+Section letters go on from Part II; omen sets from E11.
+
+## L. Horses: the CE paints them all (7.22)
+
+One chapter names a colour for every team. Nothing is left to invent. The film shows it once, whole, as a pageant (DR-02-12); afterwards **the horses tell the audience who is coming before any face does.**
+
+| Rider | Colour (CE) | Verse |
+|---|---|---|
+| Bhīma | like the *ṛśya* antelope: brown with a red light | 22.2 |
+| Sātyaki | silver | 22.2 |
+| Nakula | Kāmbojas in cloth of parrot feathers | 22.3 |
+| Sahadeva | black as clouds | 22.4 |
+| Yudhiṣṭhira | gold-coloured, "horses that know dharma", covered in gold, fast as wind; best horses follow him on every side | 22.5, 61 |
+| Drupada | bay, marks on the forehead; a gold parasol | 22.6–7 |
+| Virāṭa | trumpet-flower | 22.9 |
+| the five Kekayas | cochineal red, red banners | 22.11 |
+| Śikhaṇḍin | the colour of an unbaked pot | 22.13 |
+| Dhṛṣṭaketu | dappled, Kāmboja | 22.16 |
+| Bṛhatkṣatra | smoke of straw | 22.17 |
+| Prativindhya · Sutasoma · Śatānīka · Śrutakarman · Śrutakīrti | white with black necks · bean-flower · *śāla* flower, a young sun · peacock's neck with gold traces · the feather of a blue jay | 22.20, 21, 23, 24, 25 |
+| Abhimanyu | tawny; three years old, gold harness (35.9) | 22.26 |
+| Yuyutsu | very big | 22.27 |
+| Dhṛṣṭadyumna | doves | 22.33 |
+| Cekitāna · Kuntibhoja | brown silk · rainbow | 22.38, 39 |
+| Rocamāna | the starry sky | 22.40 |
+| Jarāsaṁdha's son | pied, white feet | 22.41 |
+| three men | Śukla: horses, flag, bow, mail all white; Nīla: all blue; Citra: all pied | 22.49, 55, 56 |
+| Ghaṭotkaca | many colours, many kinds of faces | 22.60 |
+| **Droṇa** | red; outshines them all | 22.63 |
+| **Karṇa** | white like pale clouds, bathed with blessed water, gold harness | 2.26; 108.33 |
+
+**Three whites now.** Arjuna: warm white, bright silver harness. Kṛṣṇa's own car: the four of 2A. **Karṇa: white under gold.** Bhīma kills them on day fourteen (108.33). From then on he drives white horses again, but another team: a shade greyer [DESIGN].
+
+**After a man falls, his horses stay in the film.** Abhimanyu's tawny ones lie dead (47.32). Ghaṭotkaca's run without a driver. Droṇa's red ones stand still, and at the end of the day somebody leads them away on foot (Act 28) [DESIGN].
+
+## M. Elephants
+
+| Elephant | CE | Cards |
+|---|---|---|
+| Supratīka | dark as a heap of collyrium, rutting, like a hill under rain (19.19); his feet on men and cars; one arrow between the temples up to the feathers; he stiffens, goes down on his tusks, cries like a man in pain, and lets go of life (28.37–39) | Act 3. His last cry and his knees; the king falls from him like a *karṇikāra* tree from a hill (28.43) |
+| The elephants that carry the lamps | seven lamps each (138.25) | DR-22-03 |
+| The sleeping ones | breath cools the earth; trunks grey with dust like snakes (159.37–38) | DR-25-08 |
+| **The elephant called Aśvatthāman** | in his own army, the Mālava king's (164.71, 101, 115) | we see him **before** he dies: DR-22-03 (one of the seven-lamp elephants) and DR-25-08 (asleep, with a mahout on his neck) [DESIGN]. The lie then has a body |
+| Bhīma's shield | 114.64–67 | a dead one, silhouette |
+
+## N. Śiva
+
+Three times in one film, each time nearer:
+
+| When | CE | How we show it |
+|---|---|---|
+| the far shape | a man like fire walks before Arjuna's car with a lifted spear; his feet do not touch the earth; the spear never leaves his hand, and thousands of spears fall from it; "people think they were broken by me; I only walk behind and burn what is already burnt" (173.4–7) | in DR-08-05, DR-09-01 and DR-18-04, at the edge of three wide shots, very small: a heat shimmer with a line in it. **Nobody mentions it.** The one place where the film hides something from the audience and pays it back [DESIGN] |
+| the dream | 57.33–81 | a man with matted hair, fair, in bark; fire behind him, not on him. His thousand eyes (57.36) are the lights in the crowd of beings round him [DESIGN]. He smiles when they stand up: "Welcome" (57.46) |
+| the pupil at his side | a *brahmacārin* comes out of his flank, tawny-eyed, strong, blue and red; shows the stance, the string, the fist; shoots the arrow back into the lake and throws the bow after it (57.74–77) | same actor, twenty years younger. **A teacher shows a hand position, without a word.** The hunter of 1B (3.40) in the way he puts his foot |
+| the answer | "He whom you have seen is Śaṁkara" (173.10); "Go, fight. Defeat is not for you, on whose side Janārdana stands" (173.106) | we now see the three shots again, from the other side. This time he is large, and we see only his back |
+
+His companions (173.12–13; 57.36) are of many sizes and shapes: played with dignity and joy; dancers, not monsters.
+
+**Śakra's step.** In the dream the two men fly as men: no wings, no car. Kṛṣṇa holds him by the right arm (57.22). At the lake they stand side by side with folded hands and say the hymn together (57.70–71): no chant on the track but water.
+
+## O. Serpents
+
+| Serpent | CE | Cards |
+|---|---|---|
+| The two in the lake of nectar | one terrible in the water; the other with a thousand heads, breathing flames; by the hymn they leave their shape and become a bow and an arrow (57.68–72) | DR-07-07. The change: a coil goes tight and straight, a string hums. No bright flash |
+| Arrows like serpents | everywhere (28.38; 113.6; 170.16) | a sound, never a picture |
+| The mail's blessing | Śeṣa, who carries the earth (69.48) | words |
+
+## P. The night's people
+
+| Who | CE | Rule |
+|---|---|---|
+| **Ghaṭotkaca on the last night** | red eyes, coppery mouth, body hair on end, tawny beard, ears like pegs, teeth; dark blue body, red neck, big as a hill (150.4–7); arm-rings, a gold breast-plate, "a crown of gold like a gateway" (150.8–9); earrings like the young sun (150.10) | the boy's face of 1A inside it. **He smiles exactly once**, when Kṛṣṇa calls him "my child" (148.40) [DESIGN: the smile] |
+| His deaths' weight | dying he makes himself huge and falls on a part of the army (154.58–61) | a hill leans over; the lamps under it go out one after another; no bodies |
+| Aṅjanaparvan | his son, killed by Aśvatthāman (131.44–53) | young; three shots |
+| Alāyudha | the same car, the same size (151.14–19); kinsman of Baka, Kirmīra and Hiḍimba (151.3, 6) | the two giants must be told apart in the dark: one is dark blue with a red neck (150.6) and gold on the breast; the other stays brown, with the jackal banner [DESIGN] |
+| Alambusa, Alambala | (Acts 14, 24) | ALM_A and one more mask |
+| The rākṣasas in the last fight | the magic burns away at the touch of the spear (154.57) | when it goes out, there is an ordinary night sky behind it, and it is very quiet |
+| The eaters of the field | 48.47–51; 6.26 | sound, eyes at the edge of the light. Never at work |
+
+## Q. Who comes for Droṇa, and who sees it
+
+- Seers come to him in the middle of the battle, Fire in front: Viśvāmitra, Jamadagni, **Bhāradvāja**, Gautama, Vasiṣṭha, Kaśyapa, Atri; the Sikatas, Pṛśnis, Gargas, the tiny Vālakhilyas who drink sunbeams, Bhṛgus, Aṅgirases (164.86–88). "You fight against dharma; it is the hour of your death. Lay down the weapon. You know the Vedas; this is not fitting for you" (164.89–92).
+- → **His own father is among them.** Show seven old men standing in the dust between the cars, a horse walking through the place where one of them stands [DESIGN]. Bhāradvāja says nothing; the camera stays on him for the length of one breath.
+- His going: he sits on the seat of his car, frees all beings from fear (165.35), becomes light, and goes up; "we thought there were two suns" (165.40); it lasts **the blink of an eye** (165.41). Five human beings see it (165.42–43); everybody else sees an old man sitting with closed eyes.
+- → Two versions of one shot: what the five see, what all the others see. The sword falls in the second (165.47). No blood in either.
+- Sweet voices of invisible beings in the last duel (163.36–42) are given to the crowd of soldiers [BRIDGE] where the verse allows; the rest stays unsaid.
+- The gods over the lamps (138.30–31): the audience of the night. A softer second light on the smoke above the field. The dead go up through it (138.31).
+
+## R. The weapon of Nārāyaṇa
+
+- CE: arrows with burning points in the sky, like serpents with burning mouths (170.16); in a moment they fill sky and army like the rays of the sun (170.17); other lights like stars in a clean sky; balls of black iron (170.18); *śataghnīs*; discs with razor edges like suns (170.19). **The more they fight, the more it grows** (170.21). Those who lay their weapons down and get off are not touched (170.38; 171.12). It goes to Bhīma's head alone (170.60); he stands in it like a hill at evening among fireflies (170.56); fire inside fire, sun inside sun (171.3, 7). The two pull him off his car by force (171.13). It is quiet; the quarters are clean; kind winds; birds and deer at rest; the horses glad (171.20–21).
+- [DESIGN]: a second sky full of burning things, very beautiful, that **listens**. It leans towards the noise of a drawn sword. It turns away from an open hand.
+- "Bow down" is the oldest gesture of the series (K16, K23): here a whole army does it at once before a weapon, and lives.
+- It cannot be used a second time (Act 28): the son learns that he, too, had only one.
+
+## S. Animals that carry a scene
+
+A wood of birds at Droṇa's array; crows in thousands who **play** before Arjuna's horses (64.4); a heron, a hawk "that carries off a bird" (121.32–33); cranes under white clouds (Karṇa's arrows, 114); a bird on the roof of arrows; jackals with mouths of flame (129.14), owls (129.15). The dog of 1B's road does not come here.
+
+## T. The omen kit of this parva
+
+| Set | CE | Signs | Card |
+|---|---|---|---|
+| E12 The new commander | 6.24–29 | a dust like brown silk over the sun; a rain without cloud; hawks and crows over the army; jackals go round the army the wrong way; a burning meteor with a tail; a ring with lightning round the sun | DR-01-05 |
+| E13 The oath night | 54.2–8 | hard wind; a bar with a headless shape across the sun; thunderbolts without cloud; the earth moves; **the rivers run backwards**; animals weep | DR-06-06 |
+| E14 Dawn of the fourteenth | 64.4–7 | crows play; jackals on the right; meteors with thunder; the earth trembles; wind with sand from all sides | DR-08-03 |
+| E15 The night begins | 129.14–15, 129.30–32 | jackals, owls; the army is a storm cloud: cars and elephants the clouds, drums the thunder, bows and flags the lightning | DR-20-03 |
+| E16 The camp that does not greet | 50.1–14 | nothing supernatural: no drum, no conch, no lute; men turn away their faces | DR-05-12 |
+
+**Restraint.** Only E13's rivers and E14's crows are seen in full. E16 is the most terrible of them all and has no effect in it at all.

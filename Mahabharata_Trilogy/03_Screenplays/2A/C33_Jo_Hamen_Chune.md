@@ -50,7 +50,7 @@
 |---|---|
 | `LOC_KURU_PLAIN`: the space between the armies, then inside the Kuru front | the king's gold-bright mail; the waving cloths; Yuyutsu's drum |
 
-**Music:** none from the first buckle to "आशीर्वाद दीजिए". The noise of an army falling away behind a man who walks is the score.
+**Music:** none from the first untied strap to "आशीर्वाद दीजिए". The noise of an army falling away behind a man who walks is the score.
 
 ## 2. How to read the screenplay
 

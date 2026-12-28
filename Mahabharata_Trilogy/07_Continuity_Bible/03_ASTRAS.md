@@ -54,13 +54,10 @@ An astra is a weapon released by mantra. The object on the string can be a plain
 | **the Dānavas' crafts** | Nivātakavacas | rains of rock, water, fire, wind, then darkness (3.168) | always from all sides at once, never from one hand: that is how the audience knows māyā from an astra |
 | **the gandharva's māyā** | Aṅgāraparṇa, Citrasena | "melts like foam" before one who knows astras (1.158.24) | a shimmer that goes flat |
 
-## 4. WAR SLOTS (Films 2A, 2B, 3A, to be read in the CE before they are drawn)
+## 4. WAR SLOTS (Film 3A, to be read in the CE before they are drawn)
 
 | ASTRA | BOOK | WHAT WE HOLD NOW |
 |---|---|---|
-| Nārāyaṇa | Parva 7 | only the sound slot `SFX_NARAYANA_ASTRA` |
-| Bhagadatta's Vaiṣṇava weapon | Parva 7 | only the sound slot `SFX_VAIJAYANTI` |
-| the Śakti on Ghaṭotkaca | 7.154 | one throw; after it Karṇa's hand is empty for ever |
 | Karṇa's serpent arrow; the Bhārgava weapon | Parva 8 | only the sound slot `SFX_ARROW_SERPENT` |
 | the last arrow, Añjalika | Parva 8 | only the sound slot `SFX_ARROW_ANJALIKA` |
 | the two Brahmaśiras facing each other | 10.13–10.16 | must grow out of the "seed" of P1C03S40: the same light, let go |
@@ -93,6 +90,30 @@ Only looks the audience already knows. One astra has at most one big picture in 
 | **the wheel** | a thing, not a mantra (6.55.86–101). He goes back to the car with it | the wheel of A26 and A30; it is lifted, never let go | BH-07-07 |
 
 **Arjuna fights softly** (*mṛdu-yuddha*, 6.55.63, 80; 6.102.50): when he faces Bhīṣma no astra leaves his hand that he could not call back. Kṛṣṇa sees it both times, and both times it makes him jump.
+
+## 4C. What the Droṇa Parva shows (Parva 7, read in full)
+
+Three slots are closed here: the Vaiṣṇava weapon, the Śakti, the weapon of Nārāyaṇa. For everything else only looks that the audience already knows.
+
+| WHAT | THE CE SAYS | LOCKED LOOK | LOCKED SOUND | WHERE |
+|---|---|---|---|---|
+| **the tawny weapon of illusion** (Tvāṣṭra) | thousands of forms: the sworn men see Arjuna in each other and strike each other, sure of victory (7.18.11–14) | no copies in the sky: each man turns his head, and beside him stands Arjuna with his neighbour's hands | two hundred joyful shouts, then none | DR-02-08 |
+| **Vāyavya** | the wind carries the sworn men off like dry leaves, cars and all (7.18.22–23) | the look of §2 | the storm, cut to silence | DR-02-08 |
+| **Vaiṣṇava** | Bhagadatta speaks a mantra over his elephant goad and throws it at Arjuna's breast; Kṛṣṇa takes it on his own; there it is a garland (7.28.16–18). Four forms; the Earth asked for it for her son Naraka (7.28.22–35) | one cut in the light, no morph: iron arrives, flowers are there | `SFX_VAIJAYANTI`: the iron hum stops in the middle; one petal lands | DR-03-05 |
+| **Gāndharva** | Abhimanyu's car is seen a hundredfold, a thousandfold, like a wheel of fire (7.44.21–24) | one car on one circle; dust closes and opens, and he is already on the other side | hooves from everywhere | DR-05-04 |
+| **Śiva's bow, remembered** | the serpents of the lake are bow and arrow; a brahmacārin shows him stance, grip, mantra (7.57.68–81); the Pāśupata, already his since 3.41, comes back to his mind (7.57.78–79) | green lake light on scales; one frame of the finished shot of B08 | the lake goes flat, then one breath | DR-07-07 |
+| **water out of the earth** | "There is": he strikes, and a pool stands there (7.74.56) | the crack and the clear water of 6.116; the second time in five days | the same cue as in 2A | DR-10-03 |
+| **the mail against his own mantra-arrow** | Arjuna knows the verse that breaks the mail; Aśvatthāman cuts the arrow in the air; it cannot be used twice (7.78.20–23) | plain arrow, plain iron, both fall between them | two clicks | DR-10-08 |
+| **Āgneya / Vāruṇa** | Droṇa and Sātyaki: fire and water meet while the sun is turning (7.73.44–48) | both looks of §2 | the slap of the water | DR-10-01 |
+| **Yudhiṣṭhira's brahma-weapon** | he answers Droṇa's with his own (7.81.29–31) | two white daylights cancel each other; the smallest picture possible | everything stops; then wind | DR-11-02 |
+| **the arrow for Jayadratha** | kept always in scents and garlands, strong as the thunderbolt (7.121.30–31); it carries the head, and is kept up in the air by more arrows (7.121.32–34) | a plain arrow. We travel with it, away from the war | wind only | DR-18-05 |
+| **Indra's Śakti** | it licks like a tongue, "the sister of Death"; through the heart, and up, burning, among the stars (7.154.51–57) | the vein of light of 1B, now awake from end to end; it goes up and becomes one star too many. **It never comes back** | `SFX_SHAKTI`, once in the whole series; after it an ordinary night | DR-24-08 |
+| **both brahma-weapons** | in the last duel Droṇa throws his; the earth moves, the wind turns uneven, the seas stir; Arjuna answers with the same, and everything is still (7.163.43–46) | the white daylight at the wrong hour, from two sides; small | see §4A | DR-26-04 |
+| **what goes away from Droṇa** | the word about his son: "he could not fight as before" (7.164.110); the astras do not appear to him (7.164.118); four days and one night he has been shooting, and in a third of this day the arrows are finished (7.164.119) | he becomes still, as in rule 1, and nothing comes. His hand goes back to the quiver and finds it empty | the astra's sound without its picture | DR-26-13 onward |
+| **Nārāyaṇa** | arrows with burning mouths, lights like stars in a clean sky, balls of black iron, discs like suns (7.170.16–19); it grows when it is fought (170.21); it passes over whoever puts his weapon down and gets off (170.38; 171.12); it goes to Bhīma alone (170.60); it cannot be sent twice (171.27–28) | CR_NARAYANA_LIGHTS: a second sky, very beautiful, that **listens**. It leans towards a drawn sword and turns away from an open hand | `SFX_NARAYANA_ASTRA`: a long rising chord without a beat; it stops at 7.171.20 in one breath of wind | DR-28-06 to 28-09 |
+| **the last fire weapon** | Aśvatthāman burns a whole army in smoke and dark (7.172.15–34); Arjuna's brahma-weapon makes the dark go out (172.32–33); the two come out without a wound (172.35–39); "All this is false!" (172.42) | the Āgneya of §2 in the largest size of the six films: the horizon is the wall | `SFX_FIRE_INFERNO`; then two conches, one after the other | DR-29-02, 29-03 |
+
+**Two old rules, tested in this film.** Rule 6: nobody shows astras for fun: Droṇa himself breaks it at 7.160.10 ("a small and ugly thing": the unarmed in astras killed by one who knows them) and is called back by the seers (7.164.86–92). And Arjuna's own word of the last night of 2A, "not common men with divine weapons" (5.195.12–15), is the reason why he answers and does not begin.
 
 ## 5. Loss of the astras
 

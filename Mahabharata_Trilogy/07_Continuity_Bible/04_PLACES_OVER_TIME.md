@@ -287,7 +287,7 @@ Designed from the CE in `../05_Design_Registers_P05-18/03_SETS_LOCATIONS.md`. Th
 | LOC_HASTINAPURA_COURT | Sañjaya's morning | 5.46.2 – 5.68 | fresh white lime, a floor sprinkled with the best water, seats of gold, wood, stone and ivory (5.46.4–10); at the end empty, two old men and a blindfolded woman (5.65; 5.67) | §2.2 |
 | LOC_HASTINAPURA_COURT | Kṛṣṇa's day | 5.92.27 – 5.129.18 | packed; the seating above; morning light from the east crosses the floor and is gone by the end; armed men in the south door when Kṛtavarman goes out (5.128.9–12) | §2.2 |
 | LOC_HASTINAPURA_COURT | the empty seat | 5.136 – 5.137 ; 5.153 | the *sarvatobhadra* seat still stands on the axis and nobody sits on it [DESIGN] | §2.2 |
-| LOC_HASTINAPURA_OUTSKIRTS | one car, two men | 5.137.29 – 5.141.49 | open country and ripe fields, clean air, no mud, no flies (5.140.16–17); at the end a fork of the road (`P2C08S03`–`S07`) | the walls far behind |
+| LOC_HASTINAPURA_OUTSKIRTS | one car, two men | 5.138.1 – 5.141.49 | open country and ripe fields, clean air, no mud, no flies (5.140.16–17); at the end a fork of the road (`P2C08S03`–`S07`) | the walls far behind |
 | LOC_HASTINAPURA_OUTSKIRTS | he takes the command | 5.153.1 – 5.153.33 | a plain before the gate at noon, not one cloud; gold and clay jars, a white cloth; then a rain of mud and red out of a clear sky (5.153.28–30) | the gate |
 | LOC_HASTINAPURA_CHAMBERS | the night of no sleep | 5.32 – 5.45 | one lamp for Vidura; for Sanatsujāta the lamp is out and a grey light comes from nowhere [DESIGN]; the doorkeeper at the curtain (5.32.2–6) | the carved screen |
 | LOC_HASTINAPURA_CITY | the day everybody is out | 5.87.1 – 5.87.10 ; 5.92.24 – 5.92.25 | the road heaped with gems; roofs so full of women that the houses seem to sway; the horses cannot go fast (5.87.6–10) | the Vardhamāna gate |
@@ -332,6 +332,34 @@ The design is in `../05_Design_Registers_P05-18/03_SETS_LOCATIONS.md`, Part II. 
 | LOC_KURU_ARROWBED | the evening | 6.114.81 – 6.115.65 | where he fell, on the plain itself; head to the east (6.114.81); sky dark, sun without light (6.115.8–10) | the place; no tree, no hill |
 | LOC_KURU_ARROWBED | the morning after | 6.116.1 – 6.116.51 | a fresh trench (6.115.50), guards, garlands; both families without mail round him (6.116.5–6); the stream on his right (6.116.22–24), the north side | the same |
 | LOC_KURU_ARROWBED | one man comes | 6.117.1 – 6.117.34 | empty; the guards sent away (6.117.7) | the same |
+
+## 3C. The places of Film 2B, Parva 7 (Droṇa)
+
+The design is in `../05_Design_Registers_P05-18/03_SETS_LOCATIONS.md`, Part III: the road of day fourteen (§15), five days of light (§16), the night in five lights (§17). **North at the top; Pāṇḍavas west, Kauravas east.** On day 14 Arjuna goes through from west to east; when Jayadratha has fallen his car turns west for the first time.
+
+| PLACE | STATE | WINDOW (CE) | HOW IT LOOKS NOW | NEVER CHANGES |
+|---|---|---|---|---|
+| LOC_HASTINAPURA_CHAMBERS | the telling, second book | 7.1.1 – 7.1.13 ; 7.8.1 – 7.10.51 ; 7.23.1 – 7.24.61 ; 7.61.1 – 7.62.23 ; 7.89.1 – 7.90.50 ; 7.110.1 – 7.110.24 ; 7.133.1 – 7.133.10 ; 7.157.1 – 7.158.10 | the lamp of 2A has burnt out; shutters open, grey day, rain far away (DESIGN); he falls senseless; servants sprinkle cold water and fan him, the women of the house lift him (7.9.1–5) | the carved screen |
+| LOC_PALACE_GROUNDS | the silent houses | 7.61.14 – 7.61.20 | morning sun in five empty rooms; no singers, no beating of time, no bowstring (DESIGN: images; the silence is CE) | the water stairs |
+| LOC_KAURAVA_CAMP | nights | 7.1.14 – 7.7.10 ; 7.11.1 – 7.12.14 ; 7.16.1 – 7.16.21 ; 7.32.1 – 7.32.20 ; 7.52.1 – 7.53.56 ; 7.125.1 – 7.127.26 | first new torches for a new commander; then the shame; then dumb men "as if accused" (7.32.4); on the thirteenth night they hear a roar and do not know why | the south gate |
+| LOC_KAURAVA_CAMP | the fires of the sworn men | 7.16.22 – 7.16.37 | thousands of small fires, one for each man, in the open south of the tents (7.16.22, 27, 37) | the same |
+| LOC_HIRANVATI_CAMP | the camp that does not greet | 7.50.1 – 7.51.43 ; 7.54.1 – 7.56.41 | no drum, no conch, no lute; men turn away their faces (7.50.9–13); the women's tent; a green bed of darbha (7.56.1); a white one (7.56.6); nobody sleeps | the moat; one coloured edge for each king's tent |
+| LOC_HIRANVATI_CAMP | the king's morning | 7.58.1 – 7.60.34 | everything clean once more: golden jars, white cloth, a throne of pearl and beryl; one seat for two friends (7.59.6) | the same |
+| LOC_BHISHMA_TENT | empty | 7.2.8 – 7.2.22 | Karṇa speaks beside it, not in it: the white cloth is tied shut (DESIGN) | the flap opens to the west |
+| LOC_KURU_ARROWBED | Karṇa takes his leave | 7.3.1 – 7.4.15 | the guards have come back; a dry garland; the stream runs; he comes on his car, gets off, walks (7.3.1–8) | the place; the stream on the north side |
+| LOC_KURU_PLAIN | day 11 | 7.12.15 – 7.15.52 | hard, wide, sunlit; at the end a darkness made of arrows (7.15.47–48) | the thorn tree; the river bend; K24, one tripod mark |
+| LOC_KURU_PLAIN | day 12 | 7.17.1 – 7.31.77 | wind; leaves, garlands, flags coming down; to the south a second small war (7.17–18; 26–27) | the same |
+| LOC_KURU_PLAIN | day 13 | 7.32.21 – 7.48.53 | no wind; red cloth on a white sky; from noon dust like the inside of a shell (DESIGN); at dusk the sun "like a lotus garland" on the hill (7.48.41) | the same |
+| LOC_KURU_PLAIN | day 14, the road | 7.63.1 – 7.124.33 | the clearest day of the war (DESIGN); wheel tracks, three times over; late sun red and low (7.120.43; 7.121.16) | the same |
+| LOC_ARROW_HOUSE | the pool and the house | 7.74.41 – 7.75.36 | a clear pool, a low hall of arrow shafts, light in ten thousand lines; afterwards it stays standing, a bird on the roof (DESIGN) | four horses long |
+| LOC_OLD_KING_GROVE | one evening prayer | 7.121.34 – 7.121.39 | a flat stone, a small river, two trees; the war is a low wind | seen once |
+| LOC_KURU_PLAIN | the night without light | 7.128.1 – 7.137.51 | black; a bell, a breath, a spark on metal (7.129.14–32) | sound: the river is still there |
+| LOC_KURU_PLAIN | the night of lamps | 7.138.1 – 7.154.63 | seven lamps on an elephant, ten on a car, two on a horse (7.138.25); in the middle a second darkness, when the lamps are thrown down (7.147.18, 33) | all light from oil |
+| LOC_KURU_PLAIN | the sleep and the moon | 7.155.1 – 7.159.50 | lamps on the ground; two armies asleep "like a painting" (7.159.35–41); a late, small moon, red then gold (7.159.42–46) | the same |
+| LOC_KURU_PLAIN | day 15 | 7.160.1 – 7.173.107 | thin white light, burnt-out lamps in the sun, sleepers who do not wake; at 7.170.59 every weapon of an army lies on the ground | a lamp still burning in the thorn tree (DESIGN) |
+| LOC_SHIVA_MOUNTAIN | the dream | 7.57.20 – 7.57.81 | the sky road over the places of his life; a mountain that burns; a lake like the sun's disc | the light of the hour before dawn |
+
+**The bed of arrows is near the line of battle all the time.** Never cut to it in Film 2B after 7.4 except in one wide shot of the last day [DESIGN]: a small enclosure, a guard, smoke. Nobody mentions him.
 
 ## 4. Places waiting for their scenes
 

@@ -194,6 +194,16 @@
 | CH_VASUDEVA | वसुदेव | T3 | Kṛṣṇa's father, Śūra's son (*śūrasuta*, 3.22.13), old (*vṛddhaṁ pitaram*, 3.22.29) | — | 3.22.13–29 | — |
 | CH_SHALVA_SAUBHA | शाल्व, सौभपति | T3 | a hard, broad face, a short black beard, eyes that do not blink [DESIGN: face] [Śālva, lord of Saubha (*saubhapati*, 3.17.1), who attacked Dvārakā over Śiśupāla's death (3.15); not the same man as Ambā's Śālva (CH_SHALVA) in the CE's words] | — | 3.15–3.23 | — |
 | CH_KALARATRI | कालरात्रि | T3 | the Night of Death seen in dreams: a black-skinned woman, alone, red mouth and red eyes, hair in a single tuft, a faint smile | many arms, protruding tongue, skull garland, blue skin, any weapon but the noose, glow | 10.8.64–67 | — |
+| CH_VRISHASENA | वृषसेन | T3 | Karṇa's son, about thirty: his father's height and straight brow, a narrower, quieter mouth, a short black beard [DESIGN: face] | — | 7.15.1–3; 7.80.16–17; his father's darling 7.132.17 | — |
+| CH_SATYAJIT | सत्यजित् | T3 | a Pāñcāla lord of about sixty: broad, grey, short-necked, a quiet heavy face that one does not notice until he does not move [DESIGN: face] | — | 7.16.44; 7.20.4–16 | — |
+| CH_SUMITRA | सुमित्र (अभिमन्यु का सारथि) | T3 | a thin charioteer of about fifty, deep lines round the mouth, thumbs scarred by reins, worried eyes [DESIGN: face] | — | 7.35.2–9 | — |
+| CH_SATYAKI_DRIVER | दारुक का छोटा भाई (नाम CE में नहीं) | T3 | Dāruka's face ten years younger: lean, weathered, quicker to smile, one small gold ring in the left ear [DESIGN: face] | — | 7.87.53, 59; 7.95.17 | — |
+| CH_SHALA | शल | T3 | Bhūriśravas's younger brother: the same long nose and heavy eyelids, clean-shaven, a little stout [DESIGN: face] | — | 7.80.24–25; 7.83.1–11 | — |
+| CH_SHRUTAYUDHA | श्रुतायुध | T3 | a king of about forty, son of the river Parṇāśā and Varuṇa: sea-grey eyes, wet-looking dark hair, a proud easy face [DESIGN: face] | — | 7.67.43–58 | — |
+| CH_DURJAYA | दुर्जय | T3 | one of the hundred, the joker of the family: Duryodhana's brow, a broken front tooth, laughter lines [DESIGN: face] | — | 7.108.34–39 | — |
+| CH_DURMUKHA | दुर्मुख | T3 | one of the hundred: a big square face that looks angry and is not, very gentle eyes [DESIGN: face] | — | 7.109.16–23 | — |
+| CH_ANJANAPARVAN | अञ्जनपर्वा | T3 | Ghaṭotkaca's son: a giant boy, dark as a heap of broken collyrium, his father's ears, the first shadow of a tawny beard [CE 7.131.44; the face is DESIGN] | — | 7.131.44–53 | — |
+| CH_ALAYUDHA | अलायुध | T3 | a rākṣasa as huge as Ghaṭotkaca, earth-brown, one white eyebrow, a mouth that is always chewing [DESIGN: face] | — | 7.151.1–19; 7.153.1–36 | — |
 
 
 ---
@@ -208,7 +218,9 @@
 | BHS_W | CH_BHISHMA | All in white (the duel with Rāma) | appears 60 | P2 | full | P2C08 | age 60, black hair and beard heavily streaked with grey, white turban, a white coat of mail over white cotton, a white bow, every ornament white [CE 5.179.12–14; the cut is DESIGN] |
 | BHS_C | CH_BHISHMA | Pitāmaha (court) | appears 85–90 | P1,P2,P3 | full | P1C02–P1C07, P2C04, P2C06–P2C08, P3C02 | very old but iron-strong, long white hair in a topknot, long white beard, deep lines, clear eyes; all-white cotton and wild-silk garments, white upper cloth, a plain gold ring |
 | BAH_A | CH_BAHLIKA | Kuru elder | appears 90 | P1,P2 | single | P1C02–P1C03, P2C07 | white wool and white cotton, a walking staff, an old-fashioned heavy gold torque [DESIGN] |
+| BAH_B | CH_BAHLIKA | Armed (the night) | appears 90 | P3 | single | P3C05 | white hair and beard, a very old plain coat of iron-grey scales over white wool, the same old-fashioned heavy gold torque lying over the mail, a spear [CE 7.132.11–15: the spear; the rest is DESIGN] |
 | SMD_A | CH_SOMADATTA | Kuru elder | appears 75 | P1 | single | P1C02–P1C03 | white-and-maroon silk, gold armlets, a sheathed sword [DESIGN: worn out of habit] |
+| SMD_B | CH_SOMADATTA | Armed (the night) | appears 80 | P3 | single | P3C05 | white-grey beard, eyes red from weeping, a dull bronze cuirass over white-and-maroon silk, a great bow [DESIGN; CE 7.131.1–23; 7.132; 7.137.28–33] |
 | BHS_D | CH_BHISHMA | Kurukṣetra (war) | appears 85–90 | P2,P3 | full | P2C08, P3C01–P3C03, P3C10 | white turban, white armour of quilted cotton with silvered bronze scales, white upper cloth; white horses; on a silver car a very tall palm-tree banner, silver edged with gold, bearing five gold stars [CE: golden 6.16.41; silver decked with gold 6.44.48, 6.45.25; five stars 6.17.18]; white seashell conch with a copper rim |
 | BHS_N | CH_BHISHMA | At night in his house of the camp | appears 85–90 | P3 | full | P3C02 | very old but iron-strong, long white hair loose on the shoulders, long white beard, a plain white cotton lower cloth and a white shawl, no turban, no ornament, no weapon [DESIGN; CE only: his house 6.93.33, his bed 6.64.17] |
 | BHS_V | CH_BHISHMA | Virāṭa's plain | appears 85–90 | P2 | full | P2C06 | white beard, golden helmet, golden armour over white cloth, a great bow; a white umbrella over his chariot, a blue banner with a golden palm tree and five stars (4.50.17–20; 4.56.1) |
@@ -235,6 +247,7 @@
 | ARJ_G | CH_ARJUNA | Bṛhannaḍā | 51–52 | P2 | full | P2C05–P2C06 | in a woman's guise: very long hair, one braid in it and the rest spread loose over the shoulders, large earrings, long conch bangles set with gold, two red garments of a woman (4.2.21–22; 4.10.1–2, 5; 4.36.27), kohl-lined eyes [clean-shaven and the kohl are DESIGN] |
 | ARJ_Q | CH_ARJUNA | Bṛhannaḍā in the prince's spare armour | ~52 | P2 | single | P2C06 | very long loose hair with one braid in it, large earrings, long conch bangles set with gold, a woman's two red garments, and over them a costly coat of gilded armour buckled on by somebody else, a little too narrow (4.35.19; 4.36.27) [the gilding and the fit are DESIGN] |
 | ARJ_H | CH_ARJUNA | Kirīṭī (war) | ~53 | P2,P3 | full | P2C08, P3C01–P3C08 | short beard with first grey at the temples, white cloth tied over the hair under the gold diadem, bronze-scaled armour over quilted cotton, two great quivers, Gāṇḍīva; Devadatta conch |
+| ARJ_HW | CH_ARJUNA | The fourteenth day (gold over white) | ~53 | P3 | full | P3C04–P3C05 | short beard with first grey at the temples, a gold diadem over a white cloth, a fine bright coat of gold scales over spotless white clothes, fine armlets, beautiful earrings, a sword at the side, two great quivers, Gāṇḍīva; Devadatta conch [CE 7.60.13–17; 7.64.17] |
 | ARJ_NM | CH_ARJUNA | War, the mail laid off | ~53 | P3 | full | P3C02–P3C03 | short beard with first grey at the temples, a white cloth tied over the hair, no diadem, a sleeveless quilted white tunic, a saffron-edged lower cloth, bare forearms with the two great marks of the bowstring (4.2.21), no weapon [CE 6.103.53; the dress is DESIGN] |
 | ARJ_I | CH_ARJUNA | Rāja (Upaplavya / Hastinapura) | 52–70 | P2,P3 | full | P2C06–P2C08, P3C09–P3C10 | trimmed beard with grey at the temples, gold diadem, white wild-silk garments with a gold border, gold armlets |
 | ARJ_J | CH_ARJUNA | Vṛddha | ~89 | P3 | full | P3C10 | white beard and hair, lean, slightly stooped, bark-cloth garments |
@@ -258,7 +271,8 @@
 | KRN_N | CH_KARNA | At prayer and asleep | ~57 | P2 | single | P2C05 | short beard, long wavy hair loose on the shoulders, the same born golden armour over chest and back like living gold scales, two gold earrings whose shine lights his face, a plain white lower cloth with a thin crimson border, bare arms, no royal ornament [the cloth is DESIGN; the hour is CE: asleep 3.284.7, in the river at noon 3.293.21] |
 | KRN_D | CH_KARNA | Vaikartana (after the cutting) | 57–59 | P2,P3 | full | P2C05–P2C08, P3C01–P3C03, P3C10 | short beard, bare unscarred chest with a faint sunlit radiance, simple white and saffron garments, no armour, bare whole earlobes |
 | KRN_U | CH_KARNA | At prayer on the Gaṅgā (after the cutting) | ~58 | P2 | single | P2C08 | short beard, long wavy hair loose and wet, bare unscarred chest with a faint sunlit radiance, a plain white lower cloth wet to the knee, a very wide white upper cloth hanging from the shoulders, bare arms, bare whole earlobes, no ornament [CE: the upper cloth 5.142.29; the rest DESIGN] |
-| KRN_E | CH_KARNA | Senāpati (war) | 58–59 | P2,P3 | full | P2C06, P3C04–P3C06, P3C09–P3C10 | beard, hair bound under a bronze helmet-band, ordinary bronze-scaled armour, quiver, a great bow; banner of a golden elephant-girth rope |
+| KRN_E | CH_KARNA | Virāṭa's plain | ~58 | P2,P3 | full | P2C06 (the old drafts P3C04–P3C06 still name it; KRN_W takes its place when they are rewritten) | beard, hair bound under a bronze helmet-band, ordinary bronze-scaled armour, quiver, a great bow; banner of a golden elephant-girth rope |
+| KRN_W | CH_KARNA | Vaikartana armed (the war) | ~59 | P3 | full | P3C04–P3C06, P3C10 | short beard, a polished gold helmet bright as the sun, a bright gold coat of mail set with jewels, its laces and edges clearly visible, over white cloth, plain round earrings of refined gold, a garland of fresh flowers over the mail, two quivers at the back and many more on the car, a great bow; white horses in gold harness, a banner dark as a blue lotus with a golden elephant-girth rope [CE 7.2.23–29; 7.80.12–13; 7.114.4] |
 | KRN_F | CH_KARNA | Aṅgarāja, the first years | 23–28 | P1 | full | P1C05 | light stubble, hair tied back, the same born golden armour over chest and back like living gold scales, two gold earrings whose shine lights his face (1.104.11), crimson-and-gold royal lower garment and upper cloth, gold armlets [the garments are DESIGN] |
 | DRP_A | CH_DRAUPADI | Yājñasenī (fire-born) | ~15 | P1 | full | P1C05 | dark-blue curling hair loose, a single unbleached cotton garment, ash on the shoulders, no jewellery [hair 1.155.41–42; the garment is DESIGN] |
 | DRP_B | CH_DRAUPADI | Samrājñī (Indraprastha) | 19–37 | P1 | full | P1C05–P1C07 | hair in a heavy coiled braid with flowers, indigo-and-gold wild silk, gold ornaments, gold hair ornament at the parting |
@@ -266,7 +280,7 @@
 | DRP_D | CH_DRAUPADI | Vanavāsinī | 37–49 | P2 | full | P2C01–P2C06 | long hair unbound, bark-cloth and deerskin garments, one bead string, sun-darkened face, burning eyes |
 | DRP_M | CH_DRAUPADI | The day of Jayadratha | 48–49 | P2 | full | P2C04 | long hair unbound, bark-cloth and deerskin garments, one bead string, and over her shoulders an old upper cloth of silk [CE 3.250.1] [DESIGN: faded dawn-red, mended at one edge]; sun-darkened face, burning eyes |
 | DRP_E | CH_DRAUPADI | Sairandhrī | 49–50 | P2 | full | P2C05–P2C06 | palace maid: one large black garment, very dirty, her long dark hair gathered to the right side and hidden (4.8.1–2), sandal-paste stains and calluses on the palms, no gold |
-| DRP_F | CH_DRAUPADI | Udyoga | ~50 | P2 | full | P2C06–P2C08 | royal again: dark-blue silk with a gold border, gold ornaments, but her long dark hair loose down her back |
+| DRP_F | CH_DRAUPADI | Udyoga | 50–51 | P2,P3 | full | P2C06–P2C08, P3C04 | royal again: dark-blue silk with a gold border, gold ornaments, but her long dark hair loose down her back |
 | DRP_G | CH_DRAUPADI | Putrahīnā (mourning) | 51–68 | P3 | full | P3C08–P3C10 | white mourning cotton, hair loose and dusted with ash, hollow eyes, no ornaments |
 | DRP_H | CH_DRAUPADI | Mahāprasthāna | ~87 | P3 | full | P3C10 | white hair still long, bark-cloth garments, frail but upright |
 | DRP_I | CH_DRAUPADI | Śrī (svarga) | ageless | P3 | single | P3C10 | young again and ageless, garlands of lotus and blue water-lily, a radiance made only of sunlight on skin and silk (18.4.7, 18.4.9) |
@@ -284,6 +298,7 @@
 | YUD_K | CH_YUDHISHTHIRA | Kaṅka in borrowed armour | ~54 | P2 | single | P2C06 | hair in a brahmin's knot, sacred thread, white cotton, and over them a supple borrowed Matsya coat of small bronze scales with a painted leather collar (4.30.24) [DESIGN] |
 | YUD_G | CH_YUDHISHTHIRA | Rāja (Upaplavya / Hastinapura) | 54–72 | P2,P3 | full | P2C06–P2C08, P3C09–P3C10 | grey-flecked beard, gold diadem, white silk with a gold border |
 | YUD_H | CH_YUDHISHTHIRA | War | ~55 | P2,P3 | full | P2C08, P3C02–P3C08 | grey-flecked beard, bronze-scaled armour, spear, gold diadem |
+| YUD_W | CH_YUDHISHTHIRA | The king's morning | ~55 | P3 | single | P3C04 | grey-flecked beard, freshly bathed, yellow sandal paste on the arms and chest, a garland, clean unworn white cloth, gold diadem and all his ornaments [CE 7.58.9–25] |
 | YUD_NM | CH_YUDHISHTHIRA | War, the mail laid off | ~55 | P3 | full | P3C02–P3C03 | grey-flecked beard, hair in a plain knot, no diadem, a plain quilted white cotton tunic with the marks of straps on it, a white lower cloth, a plain belt, bare forearms, plain sandals, no weapon [CE: mail and arms put off, 6.41.7; 6.103.53; the dress is DESIGN] |
 | YUD_I | CH_YUDHISHTHIRA | Mahāprasthāna | ~91 | P3 | full | P3C10 | long white beard and hair, bark-cloth garments, walking staff, serene |
 | YUD_J | CH_YUDHISHTHIRA | Consecrated for the Rājasūya | ~40 | P1 | full | P1C06 | full neat beard, head bare, a black antelope skin over the shoulders, white linen lower garment, a girdle of muñja grass, no gold [DESIGN from 2.30.43–44 and 2.68.9: the consecrated wear skins] |
@@ -362,6 +377,7 @@
 | DUR_V | CH_DURYODHANA | On Virāṭa's plain | ~53 | P2 | single | P2C06 | moustache with grey, a jewelled crown, a full coat of golden armour over black-and-gold silk (4.50.11; 4.61.27) |
 | DUR_K | CH_DURYODHANA | On the kuśa grass | ~51 | P2 | single | P2C04 | moustache with grey, hair loose, no diadem, no ornament; a rough skirt and shoulder-cloth of kuśa fibre and bark [CE 3.239.17], bare feet, lips closed |
 | DUR_E | CH_DURYODHANA | War | ~54 | P2,P3 | full | P2C08, P3C01–P3C10 | bronze-scaled armour, huge iron mace on the shoulder, jewelled elephant banner with hundreds of bells |
+| DUR_M | CH_DURYODHANA | War, the tied mail | ~54 | P3 | full | P3C04–P3C05 | moustache with grey, jewelled diadem, a shining golden coat of mail, close as a skin and without any joint, tied on the breastbone with one white hand-spun cord in a small knot, black silk under it, huge iron mace, jewelled elephant banner with hundreds of bells [CE 7.69.35–40; the cord's colour and place are DESIGN] |
 | DUR_NM | CH_DURYODHANA | War, the mail laid off | ~54 | P3 | full | P3C02–P3C03 | moustache with grey, hair loose from the helmet, no diadem, a quilted black tunic edged with gold, dark lower cloth, no weapon [DESIGN; CE only: he goes to Bhīṣma at night, 6.61.25; blood on his limbs, 6.76.3; the kings come without mail, 6.115.27] |
 | DUR_N | CH_DURYODHANA | The ride of golden lamps | ~54 | P3 | single | P3C02 | moustache with grey, a bound crown, gold armlets, gold ornaments on the hands, costly sandal paste the colour of bhāṇḍī flowers and of refined gold on chest and arms, a spotless fine cloth without one grain of dust, no weapon [CE 6.93.20–22; the cut is DESIGN] |
 | DUR_F | CH_DURYODHANA | In the clothes given at Indraprastha | ~39 | P1 | single | P1C06 | thick moustache and short beard, wet hair, no diadem, plain fine white garments that are not his own, his jaw set (2.43.6) [the colour is DESIGN] |
@@ -391,8 +407,9 @@
 | VID_C | CH_VIDURA | Mahātmā (forest) | ~92 | P3 | full | P3C10 | skeleton-thin, matted white hair, a pebble in his mouth, smeared with forest dust, leaning on a tree, a strip of bark cloth [the CE says *digvāsā*, 15.33.17; framed with restraint] |
 | DRO_A | CH_DRONA | Young (flashback) | ~16 | P1 | single | P1C03 | dark young brahmacārin with matted hair (*jaṭila*, 1.122.25), āśrama cotton, sacred thread [changed 21 Dec: CE words; the age is DESIGN] |
 | DRO_B | CH_DRONA | Poor brahmin | 39–45 | P1 | full | P1C03 | dark, poor (*dhanacyuta*, 1.122.3), threadbare white cloth, sacred thread [changed 21 Dec to CE words] |
-| DRO_C | CH_DRONA | Ācārya | 45–84 | P1,P2,P3 | full | P1C03–P1C07, P2C04, P2C06–P2C08, P3C03 | white hair and white beard, white cotton, white sacred thread (1.124.17), dark skin, a deerskin over the shoulder [skin and deerskin are DESIGN] |
+| DRO_C | CH_DRONA | Ācārya | 45–85 | P1,P2,P3 | full | P1C03–P1C07, P2C04, P2C06–P2C08, P3C03 | white hair and white beard, white cotton, white sacred thread (1.124.17), dark skin, a deerskin over the shoulder [skin and deerskin are DESIGN] |
 | DRO_D | CH_DRONA | War (85) | 84–85 | P2,P3 | full | P2C06, P2C08, P3C01–P3C05, P3C10 | grey-white hair down to the ears, dark skin, armour over white cotton; banner of a golden altar with a black deerskin; red horses |
+| DRO_W | CH_DRONA | War, all in white | ~85 | P3 | full | P3C04–P3C05 | grey-white hair down to the ears under a white turban, dark skin, a white coat of polished scales thinly edged with gold over white clothes, a bow; red horses; banner of a golden altar with a black deerskin [CE 7.63.29–30; 7.138.16; the gold edge is DESIGN] |
 | DRO_E | CH_DRONA | Raṅgabhūmi (the arena) | ~48 | P1 | full | P1C03–P1C04 | white hair and white beard, white garments, white sacred thread, white garlands, white sandal paste (1.124.17); dark skin [the skin is DESIGN] |
 | VYA_A | CH_VYASA | Niyoga | appears 40 | P1 | full | P1C02 | matted tawny hair piled high, rough tawny beard, bark-cloth lower garment, dark skin (kṛṣṇa, 1.99.14; 1.100.5) |
 | VYA_B | CH_VYASA | Maharṣi | appears ageless | P1,P2,P3 | full | P1C01–P1C03, P1C05–P1C06, P2C01–P2C04, P2C07–P2C08, P3C07–P3C10 | tawny matted locks streaked with white, long tawny-white beard, bark cloth and black deerskin, wooden water-pot, barefoot |
@@ -496,10 +513,12 @@
 | SUB_B | CH_SUBHADRA | Mātā | 38–40 | P3 | full | P3C04, P3C09 | white mourning cotton |
 | SUB_D | CH_SUBHADRA | Rājavadhū | ~24 | P2 | full | P2C01 | royal travelling silk, gold ornaments; she leaves Kāmyaka with Kṛṣṇa (3.23.44) [DESIGN: dress] |
 | SUB_E | CH_SUBHADRA | Mother of the bridegroom | 37–38 | P2 | full | P2C06 | royal silk in saffron and dark blue, gold ornaments, flowers in the hair, the first grey hairs at the temples [DESIGN] |
+| SUB_F | CH_SUBHADRA | The night of the thirteenth day | ~38 | P3 | single | P3C04 | good soft silk in faded saffron, put on for a son's return, half of the gold ornaments already taken off, hair coming loose, the first grey hairs at the temples, a tear-wet face [DESIGN; CE 7.54.11–26; 7.55.1–40] |
 | SUB_C | CH_SUBHADRA | Gopālikā | ~19 | P1 | full | P1C05 | red silk (*raktakauśeya*, 1.213.17) in a cowherd girl's form (*gopālikāvapuḥ*, 1.213.17): the silk tied short and plain as a cowherd girl wears it, flowers in the hair, no crown [DESIGN] |
 | ABH_B | CH_ABHIMANYU | Bāla | ~3 | P2 | full | P2C01 | a small boy in royal silk, his father's long eyes; lifted into Kṛṣṇa's golden chariot (3.23.44) [DESIGN: the CE gives no age here] |
 | ABH_C | CH_ABHIMANYU | The wedding | ~16 | P2 | full | P2C06–P2C08 | a bridegroom in white silk, gold earrings, a garland |
-| ABH_A | CH_ABHIMANYU | War | ~17 | P2,P3 | full | P2C08, P3C01–P3C04, P3C09–P3C10 | bronze-scaled armour, bow, gold earrings |
+| ABH_A | CH_ABHIMANYU | War | ~17 | P2,P3 | full | P2C08, P3C01–P3C04, P3C09–P3C10 | first down on the lip, dark side-locks over the eyes, a coat of gold mail, bow, gold earrings [CE 7.35.12; 7.48.17] |
+| ABH_D | CH_ABHIMANYU | On foot | ~17 | P3 | full | P3C04 | first down on the lip, dark side-locks falling loose over the eyes, a gold coat of mail torn at one shoulder, dust shining on every limb, gold earrings [CE 7.47.33–40; 7.48.1–17] |
 | UPB_PRA | CH_PRATIVINDHYA | Bāla | ~6 | P2 | group:GRP_UPAPANDAVA_BALA | P2C01 | the eldest of five small boys, royal silk [DESIGN: the CE gives no age here] |
 | UPB_SUT | CH_SUTASOMA | Bāla | ~5 | P2 | group:GRP_UPAPANDAVA_BALA | P2C01 | a small boy, royal silk [DESIGN] |
 | UPB_SKR | CH_SHRUTAKARMAN | Bāla | ~4 | P2 | group:GRP_UPAPANDAVA_BALA | P2C01 | a small boy, royal silk [DESIGN] |
@@ -530,6 +549,7 @@
 | HDB_A | CH_HIDIMBI | — | ageless | P1 | full | P1C05 | divine ornaments, every ornament, garlands filling her crest, very fine cloth [CE 1.139.18; 1.140.13–14] |
 | GHT_A | CH_GHATOTKACHA | Born of Hiḍimbā | ageless | P1,P2,P3 | full | P1C05, P2C03–P2C04, P3C10 | black leather and bronze, a huge bow |
 | GHT_B | CH_GHATOTKACHA | War | ageless | P3 | full | P3C02–P3C03, P3C05 | iron armour hung with bells over black leather, a huge bow |
+| GHT_C | CH_GHATOTKACHA | The last night | ageless | P3 | full | P3C05 | huge as a hill, dark blue skin, a red neck, a coppery face, red eyes, a bald head under a gleaming gold crown like a gateway, tawny beard, ears like pegs, long red tongue and lips, gold ornaments on hands and arms, a gold plate on the breast like fire on a mountain, earrings like the young sun, a gold garland, a great shining coat of bronze, a bow of twelve cubits [CE 7.150.4–16] |
 | BAK_A | CH_BAKA | — | ageless | P1 | single | P1C05 | a cloth at the waist [CE 1.151.23] |
 | KRM_A | CH_KIRMIRA | — | ageless | P2 | single | P2C01 | glowing copper-red eyes, lip bitten under fangs, hair blazing upward, huge arms spread, a firebrand in hand (3.12.6–8); garments and ornaments (3.12.67) |
 | MTY_A | CH_MAITREYA | — | ~70 | P2 | single | P2C01 | bark cloth |
@@ -538,6 +558,7 @@
 | IND_C | CH_INDRA | Brāhmaṇa (kavaca) | old | P2 | single | P2C05 | old brahmin, white beard, begging bowl, sly eyes |
 | SHV_A | CH_SHIVA | Kirāta | ageless | P2 | full | P2C02, P2C04 | immense hunter radiant like a golden tree, blazing like a second Meru (3.40.2–3), wild hair bound with vines, hunter's garb, great bow, serpent-like arrows |
 | SHV_B | CH_SHIVA | Mahādeva | ageless | P2,P3 | full | P2C02, P2C04, P2C08, P3C04, P3C08 | calm ancient face, ash-pale skin, matted locks piled high, bow Pināka, a dark throat, a faint vertical mark on the brow (CE: *pinākin, śitikaṇṭha* 3.39.25; *tryakṣa, śūladhara* 3.38.43) |
+| SHV_C | CH_SHIVA | The man who walks before | ageless | P3 | single | P3C04–P3C05 | a tall man bright as fire, seen from behind, matted locks, a strip of bark cloth, a burning spear lifted in the right hand; his feet do not touch the ground [CE 7.173.4–11] |
 | UMA_A | CH_UMA | — | ageless | P2 | single | P2C02, P2C04 | hunter-woman's garb matching the Kirāta |
 | YAM_A | CH_YAMA | — | ageless | P2 | group:GRP_LOKAPALA | P2C02 | the staff (daṇḍa) in hand, on a shining vimāna, with the Pitṛs, "like a second sun" (3.42.9–11); [DESIGN] dark robes |
 | VRN_A | CH_VARUNA | — | ageless | P1,P2 | group:GRP_LOKAPALA | P1C06, P2C02 | dark as a rain-cloud, with a vaidūrya sheen, among water creatures, nāgas and rivers (3.42.5–6, 25); his nooses (3.42.27) |
@@ -568,6 +589,7 @@
 | JYD_B | CH_JAYADRATHA | War | ~53 | P2,P3 | full | P2C08, P3C01–P3C04 | armour, silver boar banner |
 | JYD_C | CH_JAYADRATHA | After Bhīma's razor-arrow | 50–51 | P2 | single | P2C04 | head shaved but for five tufts (3.256.9), torn Sindhu silks, dust |
 | JYD_D | CH_JAYADRATHA | At Gaṅgādvāra | ~51 | P2 | single | P2C04 | very thin, the veins showing [CE 7.41.12], five long tufts standing in short new stubble [DESIGN], a strip of bark cloth, no ornament, lips cracked |
+| JYD_E | CH_JAYADRATHA | The night of the oath | ~53 | P3 | single | P3C04 | oiled curls out of order, a rich dark-red travelling cloak thrown over a plain quilted tunic, sweat on the lip [DESIGN; CE 7.52.1–12] |
 | DHA_A | CH_DHARMA | Yakṣa | ageless | P2 | vfx | P2C05 | palm-tree-tall figure, misshapen eyes, body blazing like fire and sun, standing against a dam of stones |
 | DHA_B | CH_DHARMA | Dharmadeva | ageless | P2,P3 | full | P2C05, P3C10 | calm elder in dark-blue robes, white beard, staff |
 | DHA_C | CH_DHARMA | Yoga-form (at Yudhiṣṭhira's birth) | ageless | P1 | vfx | P1C02 | "bearing a yoga-form" (1.114.3): a still seated figure, a shape inside white noon light, no face, no colour, no ornament [DESIGN beyond the yoga-form] |
@@ -582,10 +604,11 @@
 | UTR_B | CH_UTTARA | Kurukṣetra | ~18 | P3 | single | P3C02 | bronze-scaled armour over a young prince's silks, an elephant-goad and a lance in his hands [CE 6.45.35–39: he rides an elephant] |
 | UTA_A | CH_UTTARAA | Rājakumārī | 14–15 | P2 | full | P2C05–P2C06 | golden-fair princess, Matsya silk, dolls |
 | UTA_C | CH_UTTARAA | Vadhū (the bride) | ~15 | P2 | full | P2C06 | a very young bride, golden-fair, straight-backed and serious; red silk with a broad gold border, covered from neck to foot, a veil over the hair, every ornament (4.67.31) [the colours are DESIGN] |
+| UTA_D | CH_UTTARAA | The night of the thirteenth day | ~16 | P3 | single | P3C04 | golden-fair, a bride's red silk with a broad gold border a few months old, the veil fallen back, one bangle missing, dry wide eyes [DESIGN; CE 7.55.32–33] |
 | UTA_B | CH_UTTARAA | Vidhavā-mātā | ~16 | P3 | full | P3C04, P3C08, P3C09 | white mourning cotton, pregnant |
-| SSM_A | CH_SUSHARMAN | — | 50–51 | P2,P3 | single | P2C06, P3C02 | a broad man with an iron-grey beard and an old white scar from the left ear to the chin, dark bronze-scaled Trigarta armour over hill-wool [DESIGN] |
+| SSM_A | CH_SUSHARMAN | — | 50–51 | P2,P3 | single | P2C06, P3C02, P3C04 | a broad man with an iron-grey beard and an old white scar from the left ear to the chin, dark bronze-scaled Trigarta armour over hill-wool [DESIGN] |
 | SSM_B | CH_SUSHARMAN | Guest in the Kuru hall | ~50 | P2 | single | P2C06 | a broad man with an iron-grey beard and an old white scar from the left ear to the chin, a dark hill-wool cloak over undyed cotton, a heavy plain silver torque [DESIGN] |
-| SYK_A | CH_SATYAKI | — | 35–52 | P2,P3 | full | P2C03, P2C06–P2C08, P3C02–P3C04, P3C07–P3C09 | Vṛṣṇi armour |
+| SYK_A | CH_SATYAKI | — | 35–52 | P2,P3 | full | P2C03, P2C06–P2C08, P3C02–P3C05, P3C07–P3C09 | Vṛṣṇi armour |
 | SYK_B | CH_SATYAKI | Vṛddha | ~86 | P3 | single | P3C10 | drunk, old |
 | KTV_A | CH_KRITAVARMAN | — | 51–54 | P2,P3 | full | P2C06–P2C08, P3C02–P3C04, P3C07–P3C08 | Bhoja armour |
 | KTV_B | CH_KRITAVARMAN | Vṛddha | ~88 | P3 | single | P3C10 | drunk, old |
@@ -596,15 +619,16 @@
 | SNT_A | CH_SANATSUJATA | — | ageless | P2 | single | P2C07 | a boy's body, an old man's eyes, bark cloth |
 | SNK_A | CH_SHANKHA | — | 25–26 | P2,P3 | single | P2C06, P3C02 | a tall young Matsya prince in a strong white coat of armour with an iron core, set all over with a hundred small eyes (4.30.14) |
 | BHU_A | CH_BHURISHRAVAS | — | ~70 | P3 | full | P3C02–P3C04 | armour; banner of a golden sacrificial post |
+| BHU_B | CH_BHURISHRAVAS | Sitting on the arrows | ~70 | P3 | single | P3C04 | long grey hair, bronze mail, one shoulder covered by a cloth, sitting on a seat of strewn arrows, eyes turned to the low sun, a face quite at peace [CE 7.118.16–18, 34; the cloth is DESIGN] |
 | IRV_A | CH_IRAVAT | — | ~30 | P3 | single | P3C02 | handsome, a slim gold crown and earrings (6.86.10, 70), light river-green armour, a sword and an axe (6.86.61) [the colour and the cut are DESIGN] |
-| ALM_A | CH_ALAMBUSHA | — | ageless | P3 | single | P3C02 | black armour |
-| BGD_A | CH_BHAGADATTA | — | ancient | P3 | full | P3C02–P3C03 | armour, goad, on the elephant Supratīka |
+| ALM_A | CH_ALAMBUSHA | — | ageless | P3 | single | P3C02, P3C04 | black armour |
+| BGD_A | CH_BHAGADATTA | — | ancient | P3 | full | P3C02–P3C04 | armour, goad, on the elephant Supratīka |
 | BGD_B | CH_BHAGADATTA | Prāgjyotiṣa (Rājasūya era) | old | P1 | full | P1C06 | a great king of the eastern mountains, laughing, unwearied (2.23.20), grey-streaked beard, heavy gold and ivory ornaments, furs and silk [DESIGN; he is a friend of Indra and of Pāṇḍu, 2.23.22, 25; less old than in the war] |
 | LKM_A | CH_LAKSHMANA_K | — | ~19 | P3 | single | P3C02, P3C04 | gold armour |
 | DSN_A | CH_DAUSHASANI | — | ~20 | P3 | single | P3C04 | bronze armour, mace |
 | VDK_A | CH_VRIDDHAKSHATRA | — | ~91 | P3 | single | P3C04 | white robes, praying |
-| UTM_A | CH_UTTAMAUJAS | — | ~30 | P3 | group:GRP_PANCHALA | P3C08 | armour |
-| YDM_A | CH_YUDHAMANYU | — | ~30 | P3 | group:GRP_PANCHALA | P3C08 | armour |
+| UTM_A | CH_UTTAMAUJAS | — | ~30 | P3 | group:GRP_PANCHALA | P3C04, P3C08 | armour |
+| YDM_A | CH_YUDHAMANYU | — | ~30 | P3 | group:GRP_PANCHALA | P3C04, P3C08 | armour |
 | CRV_A | CH_CHARVAKA | — | ageless | P3 | single | P3C09 | a wandering mendicant's form (12.39.23): ochre rags, a single tuft of hair (śikhī), a triple staff (tridaṇḍa), bold unafraid eyes |
 | PKT_A | CH_PARIKSHIT | Yuvā rājā | ~36 | P3 | single | P3C10 | gold diadem, white silk |
 | BBV_A | CH_BABHRUVAHANA | — | ~29 | P3 | single | P3C09 | Maṇalūra armour |
@@ -615,9 +639,9 @@
 | VRE_A | CH_VRISHNI_ELDER | — | ~92 | P2 | single | P2C07 | dark-blue and white Yādava silk too large for him, a string of old pearls, a staff laid across the knees [DESIGN] |
 | RKM_A | CH_RUKMIN | — | ~51 | P2 | single | P2C08 | a coat of mail, a sword, a full quiver, finger-guards of hide, a great dark bow with gold along its back [CE 5.155.18; the bow Vijaya 5.155.5–10; colours are DESIGN], a heavy gold collar |
 | DPR_A | CH_DRUPADA_PUROHITA | Envoy | ~74 | P2 | single | P2C07 | clean worn white cotton, a white shawl, sacred thread, a wooden staff, dust to the knee [DESIGN] |
-| VSK_A | CH_VISHOKA | — | ~50 | P3 | single | P3C02 | a short leather jerkin over undyed cotton, a red headcloth, leather wrist straps, a whip in the belt [DESIGN] |
-| CKT_A | CH_CEKITANA | — | ~45 | P2 | single | Film 2A | bronze armour over blue-and-yellow Vṛṣṇi cotton, a mace and a sword [CE 6.80.23, 27; colours are DESIGN] |
-| NIL_A | CH_NILA_ANUPA | — | ~60 | P2 | single | Film 2A | dark-blue lacquered armour, a dark cloak, a great bow, a banner with a wave [CE 6.90.27–32: a bow and a banner; colour and figure are DESIGN] |
+| VSK_A | CH_VISHOKA | — | ~50 | P3 | single | P3C02, P3C04–P3C06 | a short leather jerkin over undyed cotton, a red headcloth, leather wrist straps, a whip in the belt [DESIGN] |
+| CKT_A | CH_CEKITANA | — | ~45 | P2,P3 | single | Films 2A, 2B | bronze armour over blue-and-yellow Vṛṣṇi cotton, a mace and a sword [CE 6.80.23, 27; colours are DESIGN] |
+| NIL_A | CH_NILA_ANUPA | — | ~60 | P2,P3 | single | Films 2A, 2B | dark-blue lacquered armour, a dark cloak, a great bow, a banner with a wave [CE 6.90.27–32: a bow and a banner; colour and figure are DESIGN] |
 | VSM_A | CH_VISHVAMITRA | — | ancient | P3 | group:GRP_MAUSALA_SAGES | P3C10 | bark cloth |
 | KNV_A | CH_KANVA | — | ancient | P3 | group:GRP_MAUSALA_SAGES | P3C10 | bark cloth |
 | JRH_A | CH_JARA_HUNTER | — | ~35 | P3 | single | P3C10 | hunter's loincloth, bow |
@@ -633,6 +657,16 @@
 | JMT_A | CH_JIMUTA | The wrestler | ~32 | P2 | single | P2C05 | bare-armed and bare-chested, scrubbed clean (4.12.14), a tight dark-red wrestler's cloth, a cord with one silver bead on the arm [DESIGN] |
 | DTR_A | CH_DHATREYIKA | — | 22–23 | P2 | single | P2C04 | a maid's plain undyed cotton, hair fallen loose, dust and tears on her face |
 | KLR_A | CH_KALARATRI | — | ageless | P3 | full | P3C08 | red garlands and red unguent, red garments, a noose in one hand; men, horses and elephants bound in her nooses, the dead led behind her with loosened hair |
+| VRS_A | CH_VRISHASENA | — | ~30 | P3 | single | P3C03–P3C06 | a gold coat of mail over peacock-blue cloth, a bow, a full quiver; banner of a golden peacock set with jewels [CE 7.80.16–17; the blue is DESIGN] |
+| STJ_A | CH_SATYAJIT | — | ~60 | P3 | single | P3C04 | plain good bronze mail over undyed cotton, a bow, a second and a third bow on the car [CE 7.20.4–16; dress DESIGN] |
+| SMT_A | CH_SUMITRA | — | ~50 | P3 | single | P3C04 | a charioteer's short undyed tunic, leather wrist guards, a whip, a small clay amulet at the neck [DESIGN] |
+| DRB_A | CH_SATYAKI_DRIVER | — | ~51 | P3 | single | P3C04 | Yādava charioteer's short blue cotton tunic, leather wrist-guards, a whip [DESIGN] |
+| SLA_A | CH_SHALA | — | ~66 | P3 | single | P3C04 | silvered bronze mail over maroon silk, a bow; banner of a silver elephant with golden peacocks [CE 7.80.24–25; dress DESIGN] |
+| SRY_A | CH_SHRUTAYUDHA | — | ~40 | P3 | single | P3C04 | bronze mail over sea-green cloth, strings of river pearls, a great sea-green bronze mace that looks wet [CE 7.67.43–58: the mace; the colours are DESIGN] |
+| DJY_A | CH_DURJAYA | — | ~54 | P3 | single | P3C04 | bronze mail over yellow silk, many gold ornaments, a garland, a bow [CE 7.108.39: he falls with all his ornaments; dress DESIGN] |
+| DMK_A | CH_DURMUKHA | — | ~54 | P3 | single | P3C04 | dark iron mail over brown silk, one gold neck-ring, a bow [DESIGN] |
+| AJP_A | CH_ANJANAPARVAN | — | ageless | P3 | single | P3C05 | iron mail over black hide, a sword dotted with gold, a mace with gold bands [CE 7.131.48–53] |
+| ALY_A | CH_ALAYUDHA | — | ageless | P3 | single | P3C05 | a crown, black hide and bronze mail, a long sword, a mace, a plough-shaped weapon; a banner guarded by jackals and carrion birds [CE 7.151.14–19] |
 
 ---
 
@@ -674,10 +708,10 @@
 | X_CHARIOT_WARRIOR | Generic mahārathas | P1 | armoured chariot archers with banners |
 | X_YADAVA | Dvārakā folk | P1,P2,P3 | Yādava men and women in bright coastal silks |
 | X_SOLDIER_VRISHNI | Vṛṣṇi army | P2 | foot soldiers and chariot-men of Dvārakā in blue-and-yellow cloth, leather and bronze, spears and bows [DESIGN: colours] |
-| X_KUNINDA | Hill people of the Himavat | P2 | Kirātas, Taṅgaṇas and Kuṇindas of Subāhu's country (3.141.25): undyed wool and hides, silver and turquoise, mountain horses and elephants [DESIGN: dress] |
+| X_KUNINDA | Hill people of the Himavat | P2,P3 | Kirātas, Taṅgaṇas and Kuṇindas of Subāhu's country (3.141.25): undyed wool and hides, silver and turquoise, mountain horses and elephants [DESIGN: dress] |
 | X_KRODHAVASHA | The Krodhavaśa rākṣasas | P2 | Kubera's guards of the lotus lake, a hundred thousand of them (3.151.10): big, broad, wide-eyed (3.152.14), in bright many-coloured gear with bright weapons: lances and spears (3.152.16), rocks (3.153.29) [DESIGN: painted leather, brass, beryl beads] |
 | X_GANDHARVA_WARRIOR | Gandharva host | P2 | beautiful warriors in silver armour and pale silks |
-| X_RAKSHASA | Rākṣasa host | P1,P2 | huge rākṣasas, bald or wild-haired, hide and iron |
+| X_RAKSHASA | Rākṣasa host | P1,P2,P3 | huge rākṣasas, bald or wild-haired, hide and iron |
 | X_NAGA | Nāga court | P2 | Nāga men and women with a faint scaled sheen, pearl ornaments |
 | X_BHUTA | Śiva's followers | P2,P3 | strange beings of many guises (bhūtas) and hunter-women |
 | X_APSARA | Amarāvatī dancers | P2 | apsaras dancers in sheer silks |
@@ -691,7 +725,7 @@
 | X_MATSYA_KIN | Śatānīka, Madirāśva, Sūryadatta, Viśālākṣa | P2 | fighting men of the king's own house, forty to sixty; Śatānīka, the king's younger brother, in dark iron faced with molten gold; Madirāśva all in iron plates; Sūryadatta in sun-bright gold with a hundred raised lotuses (4.30.10–13; 4.31.15) |
 | X_SOLDIER_MATSYA | The army of the Matsyas | P2 | foot-soldiers, chariot-men, riders and elephant-men of a cattle country, green-and-ochre cotton, leather, bronze, round hide shields (4.30.28) [DESIGN: colours] |
 | X_UPAKICHAKA | Kīcaka's brothers (105) | P2 | big perfumed brutal men resembling Kīcaka |
-| X_SAMSHAPTAKA | Trigarta oath-warriors | P2 | grim warriors with ash-marked foreheads |
+| X_SAMSHAPTAKA | Trigarta warriors, before the oath (Virāṭa Parva) | P2 | grim warriors with ash-marked foreheads |
 | X_KALINGA | Kaliṅga host | P3 | Kaliṅga soldiers with elephants |
 | X_WIDOW | Kuru widows | P3 | women in white with loose hair, searching the field |
 | X_ABHIRA | Cowherd robbers | P3 | rough cowherd raiders with staffs and slings |
@@ -706,9 +740,9 @@
 | X_MUSICIAN | Bards and drummers | P1,P2,P3 | bards, drummers, conch-blowers |
 | X_PRISONER_KING | Jarāsaṁdha's captives | P1 | 86 captive kings in chains |
 | X_KURU_BRIDE | Dhṛtarāṣṭra's daughters-in-law | P1 | young royal wives in silk and gold, gathered around Gāndhārī (2.52.27, 32) |
-| X_KURU_RANI | The Kaurava princes' wives, years later | P2 | queens of about thirty-five to fifty in heavy silk and gold (3.226.20; 3.227.23; 3.228.24; 3.231.8): the same women as X_KURU_BRIDE [DESIGN: the colours of Dhṛtarāṣṭra's house, black, crimson and gold] |
+| X_KURU_RANI | The Kaurava princes' wives, years later | P2,P3 | queens of about thirty-five to fifty in heavy silk and gold (3.226.20; 3.227.23; 3.228.24; 3.231.8): the same women as X_KURU_BRIDE [DESIGN: the colours of Dhṛtarāṣṭra's house, black, crimson and gold] |
 | X_GOPA | The king's cowherds, Samaṅga among them | P2 | herdsmen in short undyed cotton, staffs, flutes, brass bells, garlands on festival days; they sing, dance and play well (3.228.2; 3.229.7–8) |
-| X_NARAYANA | The Nārāyaṇas, Kṛṣṇa's cowherd army | P2 | tall well-made cowherds, all of Kṛṣṇa's build ("my equals in build", 5.7.16), dark-blue cloth, plain bronze helmets, long spears held upright; from behind any one of them could be he [DESIGN: dress] |
+| X_NARAYANA | The Nārāyaṇas, Kṛṣṇa's cowherd army | P2,P3 | tall well-made cowherds, all of Kṛṣṇa's build ("my equals in build", 5.7.16), dark-blue cloth, plain bronze helmets, long spears held upright; from behind any one of them could be he [DESIGN: dress] |
 | X_GAVADHYAKSHA | The overseer of Virāṭa's cattle | P2 | a stout man of fifty-five in good cotton with a green border, a knotted tally-cord at the belt, a carved staff (4.33.7) [dress DESIGN] |
 | X_MALLA | Wrestlers from every quarter | P2 | hundreds of huge wrestlers with lions' shoulders, waists and necks, scrubbed clean, proud (4.12.13–14); tight cloths in many colours, dust on the hands [DESIGN] |
 | X_WEDDING_KINGS | The kings on their way to the wedding | P2 | eight or ten kings and hill princes in travelling silk and garlands, umbrellas over them (3.248.7; 3.249.6–8): a great bow, a golden chariot, a dark young man, a wide-eyed hill prince [DESIGN: no names on screen] |
@@ -725,9 +759,18 @@
 | X_SATYAKI_SONS | Sātyaki's ten sons | P3 | ten brothers of one face, sixteen to twenty-five, bright mail and banners of many colours [6.70.11; ages are DESIGN] |
 | X_NAGA_RIDERS | Irāvat's horsemen | P2 | slim riders with a faint sheen on the skin, pearls at the ear, on many-coloured horses with gold crests [6.86.3–16; the riders' look is DESIGN] |
 | X_KIRATA | Two mountain hunters (kirāta) | P2 | in Vidura's true story of the honey (5.62.20–26): hides and rough undyed wool, bows of cane, bare feet on rock; seen only from behind or from far off; they climb down for the honey and do not come back up (never shown falling) [dress is DESIGN] |
-| X_SUBALA_BROTHERS | Six sons of Subala | P2 | six Gāndhāra riders with Śakuni's nose, wool cloaks over leather mail, on fine young horses [6.86.22–24, 37; the look is DESIGN] |
+| X_SUBALA_BROTHERS | Six sons of Subala | P2,P3 | six Gāndhāra riders with Śakuni's nose, wool cloaks over leather mail, on fine young horses [6.86.22–24, 37; the look is DESIGN] |
 | X_LAMP_BEARERS | The ride by night | P2 | men with golden lamps of scented oil, bards, men in tunics and turbans with canes who softly part the crowd [6.93.29–32] |
 | X_PHYSICIANS | Army surgeons | P3 | seven old men in clean undyed cotton with covered trays of bronze tools [6.115.51; number and dress are DESIGN] |
+| X_SWORN_MEN | The sworn men (saṁśaptakas) | P3 | five brothers and their thousands, each beside his own fire: clothes of kuśa grass, bright mail, limbs rubbed with ghee, girdles made of bowstring [CE 7.16.17–24]; glad, quiet faces; the same men as X_SAMSHAPTAKA, a year older, without ash |
+| X_KARNA_BROTHERS | Three brothers of Karṇa | P3 | charioteer's sons of forty-five to fifty-five, one with greying curls, one bald, one with a boy's face, Adhiratha's broad nose on all three, plain good bronze mail, no crowns [CE 7.31.58–60: they fall before his eyes; the look is DESIGN] |
+| X_RED_PRINCES | The princes of the wheel | P3 | very many princes of sixteen to twenty, all in red clothes with red ornaments and red flags, garlands of gold, sandal and aloe paste on the limbs, gold-worked banners [CE 7.33.13–16; the ages are DESIGN] |
+| X_AVANTI_TWO | Vinda and Anuvinda of Avanti | P3 | two brothers of about fifty-five, glad in battle, golden banners, the younger one with a mace [CE 7.74.17–29; faces DESIGN] |
+| X_AYUS_TWO | Śrutāyus and Acyutāyus | P3 | two brothers of about sixty, one long lance, one spear, dark bronze mail, never more than an arm's length apart [CE 7.68.7–24; the look is DESIGN] |
+| X_KAURAVA_BROTHERS | The hundred, in the war | P3 | the men of X_KAURAVA_YOUTHS at about fifty-four: heavy good-looking princes in many kinds of mail, garlands and gold, all with one family brow |
+| X_DOOR_YOUTH | The young door-keeper | P3 | a youth of eighteen with earrings, a sword at the belt and mail; he goes down on both knees and bows his head to the ground [CE 7.58.30–31] |
+| X_BATHERS | The king's bath-men | P3 | one hundred and eight young men, freshly bathed, in white cloth, golden jars full of water on their shoulders [CE 7.58.8] |
+| X_SEERS_DRONA | The seers who come for Droṇa | P3 | the Fire in front as a lean red-haired man; behind him seven very old men in bark, Bhāradvāja with Droṇa's own nose and brow; at their feet a crowd of tiny ascetics no bigger than a thumb who drink sunbeams; no glow: they stand between burning cars and nobody runs into them [CE 7.164.86–88; the look is DESIGN] |
 | X_MOURNERS | The people at the bed of arrows | P2 | girls with sandal powder, parched grain and garlands, women, children, old men, watchers; musicians, actors, dancers, common people [6.116.3–4] |
 | X_ASHVINS | The Aśvins | P1 | the twin gods who come when Mādrī thinks of them (1.115.16): two identical radiant youths, seen only as two equal dawn lights with the outline of two young men side by side [DESIGN] |
 | X_PRATIPA_QUEEN | Pratīpa's queen | P1 | one old queen in plain white, at tapas beside her husband (1.92.17) |
@@ -741,6 +784,11 @@
 | CR_HORSE_UTTARA | Uttara's horses | P2 | four white horses like silver, garlands of gold on the neck (4.33.17; 4.36.3); from 4.41 on they draw Arjuna |
 | CR_HORSE_SAINYA_SUGRIVA | Kṛṣṇa's horses | P1,P2,P3 | Kṛṣṇa's four chariot horses: in front Sainya, dappled grey, and Sugrīva, pale bay; behind them Meghapuṣpa and Balāhaka, both dark grey; gold harness [all four and their places: 10.13.2; Sainya and Sugrīva alone are named in 2.2.13 and 3.23.45; the same four in every part; the colours are DESIGN] |
 | CR_HORSE_WAR | Generic war horses | P1,P2,P3 | Iron-Age war horses, lean, leather tack |
+| CR_HORSE_KARNA | Karṇa's horses | P3 | four horses white like pale clouds, well fed, freshly bathed, in harness of bright gold [CE 7.2.26]; killed on the fourteenth day (7.108.33) |
+| CR_HORSE_DRONA | Droṇa's red horses | P3 | four blood-bay horses, long black manes, plain old harness [CE 7.63.30; 7.165: the red horses] |
+| CR_HORSE_ABHIMANYU | Abhimanyu's horses | P3 | four tawny horses, three years old, lean and quick, gold harness [CE 7.22.26; 7.35.9] |
+| CR_HORSE_SATYAKI | Sātyaki's horses | P3 | four silver-white Saindhava horses, on the fourteenth day bathed and hung with garlands of gold [CE 7.22.2; 7.87.54–56, 65] |
+| CR_HORSES_722 | The horses of all the kings | P3 | one long row of chariot teams, each in its own colour: antelope-brown, parrot-green cloth, cloud-black, cochineal red, copper, dappled, smoke of straw, white with black necks, peacock-neck, jay-blue, dove-grey, rainbow, starry, pied with white feet [CE 7.22.2–60] |
 | CR_ELEPHANT_WAR | War elephants | P1,P2,P3 | Indian elephants with rope-and-leather howdahs, bells |
 | CR_SUPRATIKA | Bhagadatta's elephant | P3 | colossal old bull elephant, painted tusks, chain armour |
 | CR_DEER_KINDAMA | Kindama and his mate | P1 | a stag and a doe in a spring forest |
@@ -752,6 +800,7 @@
 | CR_DOG_DHARMA | The dog at Mahāprasthāna | P3 | lean patient dog, tawny, intelligent eyes |
 | CR_ASHVASENA | Takṣaka's son | P1,P3 | large dark serpent with a hooded head and gold-flecked eyes |
 | CR_ASHVASENA_MOTHER | Aśvasena's mother | P1 | a great dark she-serpent, rising into the air with her young son half-swallowed, tail last (1.218.6–7) |
+| CR_SERPENT_BOW | The two serpents of the lake | P3 | two great serpents under clear water in a round lake bright as the sun's disc, one dark and terrible, one with a thousand hoods breathing flame; they stretch and tighten into a great bow and one arrow [CE 7.57.64–73] |
 | CR_SNAKES_SATTRA | Falling serpents | P1,P3 | white, black and blue snakes of all sizes |
 | CR_SHARNGAKA | Jaritā's four chicks | P1 | four unfledged chicks in a hollow tree |
 | CR_BOAR_MUKA | Giant boar (Mūka, son of Diti) | P2 | a wondrous boar, dark as a rain-cloud, its body vast and hard as rock (3.40.7, 12, 14); dying, it takes again a terrifying rākṣasa form (3.40.16) |
@@ -760,6 +809,7 @@
 | CR_KUBERA_RATHA | Kubera's chariot | P2 | like a mass of dark cloud, tall as a mountain peak (3.158.23), yoked with gāndharva horses, clear-eyed, covered with many jewels, that seem to swim ahead like arrows (3.158.24–25), dragging the clouds and drinking the wind (3.159.32) |
 | CR_SUPARNA | Suparṇa taking a great nāga | P2 | seen only in parts and never whole: one wing as wide as a valley, a claw, a hooded serpent as long as a river lifted out of a lake (3.157.14) [DESIGN: gold-brown feathers] |
 | CR_RAUDRA_PURUSHA | The being of the Raudra weapon | P2 | a man of light and heat: three heads, three mouths, nine eyes, six arms, hair like the sun and fire, great serpents with flickering tongues about the heads (3.170.39); the same tall dark figure that stood beside Arjuna at P2C02S11 (3.41.20–22); seen only through heat [DESIGN] |
+| CR_NARAYANA_LIGHTS | The lights of Nārāyaṇa's weapon | P3 | a second sky of burning things: thousands of arrows with fire at the point like serpents with flaming mouths, lights like stars in a clean sky, balls of black iron, discs with razor edges like small suns [CE 7.170.16–19] |
 | CR_PYTHON | Nahuṣa as python | P2 | mountain-sized python with turmeric-yellow skin and patterned markings, coils like the discs of sun and moon, a cave-like mouth with four fangs, copper-red blazing eyes, a tongue that licks the corners of the mouth, a hissing breath like a threat [CE 3.175.12–15] |
 | CR_CRANE | The Yakṣa's crane | P2 | a white heron-like crane (*baka*) standing on one leg in clear shallow water among lotuses, perfectly still, a dark calm eye with a bright point in it |
 | CR_DEER_ARANI | Deer with fire-sticks | P2 | a very large, noble deer (*mahāmṛga*, 3.295.9), two pieces of fire-wood and a churning-stick caught in one antler, a dark calm eye with a bright point in it, no fear |
