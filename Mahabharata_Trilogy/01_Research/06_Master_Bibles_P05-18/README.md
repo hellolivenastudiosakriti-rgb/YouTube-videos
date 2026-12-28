@@ -6,7 +6,8 @@ One CE-only story bible for each parva, in the same four parts as `../03_Master_
 |---|---|---|---|
 | `MASTER_BIBLE_P05_Udyoga.md` | 5 Udyoga | 5.1–5.197 | 14 |
 | `MASTER_BIBLE_P06_Bhishma.md` | 6 Bhīṣma | 6.1–6.117 | 13 |
+| `MASTER_BIBLE_P07_Drona.md` | 7 Droṇa | 7.1–7.173 | 29 |
 
 **The four parts:** A · before you write a scene (act map, what is not CE, what is easy to miss, knots, calendar, verses that come twice) · B · corrections to our earlier papers · C · the story, act by act · D · Ganguli compared with the CE.
 
-**How they are made.** `tools/build_bible.py 05` (or `06`; no number builds all) makes the file from the reading notes (`../05_Master_Read_P05-18/notes_P05_Udyoga.md`) and the two hand-written files in `front/`. Do not edit `MASTER_BIBLE_*.md` by hand: correct the notes or the front files, then build again.
+**How they are made.** `tools/build_bible.py 05` (or `06`, `07`; no number builds all) makes the file from the reading notes (`../05_Master_Read_P05-18/notes_P05_Udyoga.md`) and the two hand-written files in `front/`. Do not edit `MASTER_BIBLE_*.md` by hand: correct the notes or the front files, then build again.

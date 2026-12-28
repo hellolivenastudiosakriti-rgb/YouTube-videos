@@ -15,6 +15,11 @@ P = {
                ce="CE 5.1–5.197 (197 adhyāyas, 6,063 verses)", gg="Ganguli Sections I–CXCIX"),
     "06": dict(lab="Bhishma", name="Bhīṣma Parva", film="Film 2A (Parvas 5–6)",
                ce="CE 6.1–6.117 (117 adhyāyas, 5,406 verses)", gg="Ganguli Sections I–CXXIV"),
+    # skip: blocks of the notes that are not CE (they go beside the "NOT in the CE" list);
+    # read: how much of Ganguli was read, where it was not all of it.
+    "07": dict(lab="Drona", name="Droṇa Parva", film="Film 2B (Parva 7)",
+               ce="CE 7.1–7.173 (173 adhyāyas, 8,152 verses)", gg="Ganguli Sections I–CCIII", skip=30,
+               read="48 of his 203 sections and all his footnotes read whole, the rest matched by names; Part D says which"),
 }
 
 
@@ -28,6 +33,16 @@ def build(n):
     m = re.search(r"^## Running table: NOT in the CE[^\n]*\n(.*?)^---\s*$", notes, re.S | re.M)
     notce = m.group(1).strip()
     body, gang = notes.split("\n# Part A ·", 1)[1].split("\n# Part B ·", 1)
+    extra = ""
+    if c.get("skip"):
+        body, tail = re.split(rf"^## Block {c['skip']} · ", body, maxsplit=1, flags=re.M)
+        head, tail = tail.split("\n", 1)
+        extra = f"\n\n### {head}\n\n" + tail.replace("\n---", "").strip()
+        body = "\n" + body
+    common = rd(HERE / "front/common.md").strip()
+    if c.get("read"):
+        assert "Ganguli in full" in common
+        common = common.replace("Ganguli in full", "Ganguli: " + c["read"])
     acts, out = [], []
     for ln in body.split("\n")[1:]:
         h = re.match(r"^## Block (\d+) · (.*)$", ln)
@@ -47,7 +62,7 @@ def build(n):
 - **Source of truth:** BORI Critical Edition constituted text.
 - **Built from:** the full line-by-line reading notes `../05_Master_Read_P05-18/notes_P{n}_{c['lab']}.md`, by `tools/build_bible.py`. Part C and Part D are copied from those notes, not rewritten.
 
-{rd(HERE / 'front/common.md').strip()}
+{common}
 
 ---
 
@@ -63,7 +78,7 @@ def build(n):
 
 ### NOT in the CE (star or Appendix I), although widely told
 
-{notce}
+{notce}{extra}
 
 {rd(HERE / f'front/P{n}_front.md').strip()}
 
