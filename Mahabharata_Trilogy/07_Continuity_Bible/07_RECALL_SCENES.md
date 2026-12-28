@@ -527,7 +527,7 @@ This table was the plan. **What was really cut in is in §3** (the rows `P2C07` 
 | Aśvatthāman: "All this is false!" | DR-29-03 | 10.1 |
 | who walks before the car | DR-29-06, 29-10 | 10.6–10.7: this time he stands at the gate, and he is not on their side |
 | the bow in the closed hand | DR-27-04 | 11.23.30–42 |
-| Karṇa turns away and his face changes | DR-16-07; DR-22-04 | 11.27; 12.1 |
+| Karṇa turns away and his face changes | DR-17-02; DR-22-06 | 11.27; 12.1 |
 
 ## 5. Before you shoot a return to an old place: the list
 

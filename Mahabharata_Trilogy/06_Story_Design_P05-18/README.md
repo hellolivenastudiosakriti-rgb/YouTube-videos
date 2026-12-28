@@ -7,11 +7,12 @@ This folder holds the story design of the later films, sequence by sequence, min
 | File | What it is |
 |---|---|
 | `STORY_DESIGN_2A_Udyoga_Bhishma.md` | Film 2A · धर्मक्षेत्र (working title; Udyoga + Bhīṣma): 48 sequences, 3h22, interval at 1:47 |
+| `STORY_DESIGN_2B_Drona.md` | Film 2B · निमित्त (working title; Droṇa): 57 sequences, 3h22, interval at 1:31 |
 | `tools/check_story.py` | The checker. It reads the files and writes `generated/` |
-| `generated/BEAT_MAP_2A.md` | Minute-by-minute intensity and beats, plus a continuity checklist per sequence (sets and characters from the 05 registers) |
-| `generated/INTENSITY_2A.svg` | The beat/drop chart |
+| `generated/BEAT_MAP_2A.md`, `BEAT_MAP_2B.md` | Minute-by-minute intensity and beats, plus a continuity checklist per sequence (sets and characters from the 05 registers) |
+| `generated/INTENSITY_2A.svg`, `INTENSITY_2B.svg` | The beat/drop charts |
 
-2B (Droṇa), 3A (Karṇa, Śalya, Sauptika) and 3B (Strī to Svargārohaṇa) are added here when their parvas have been read and their spines are ready. Then add the film to `FILMS` in the checker.
+3A (Karṇa, Śalya, Sauptika) and 3B (Strī to Svargārohaṇa) are added here when their parvas have been read and their spines are ready. Then add the film to `FILMS` in the checker.
 
 Each Story Design file has the same ten sections as in `../06_Story_Design_P01-04/README.md`; the overview for the Captain is in Hinglish.
 
@@ -25,8 +26,8 @@ python3 -I tools/check_story.py
 
 It must end with `problems: none`. Every run rewrites `generated/`; do not edit those files by hand. The rules (cards, time, beats, climax) and the table formats are the same as in `../06_Story_Design_P01-04/README.md`, with these differences:
 
-- **Sequence IDs:** `C01`–`C48` for 2A. (`D` is kept for the deferred rows, so the next films go on with E, F, G.)
-- **Series rows** run on from 1B: S32–S43 for 2A.
+- **Sequence IDs:** `C01`–`C48` for 2A, `E01`–`E57` for 2B. (`D` is kept for the deferred rows, so the next films go on with F, G.)
+- **Series rows** run on from 1B: S32–S43 for 2A, S44–S49 for 2B.
 
 ## 2A in numbers
 
@@ -43,7 +44,24 @@ It must end with `problems: none`. Every run rewrites `generated/`; do not edit 
 | Series episodes | S32–S43 |
 | Shorter cut available | 3h08 (−14 min) |
 
+## 2B in numbers
+
+| | 2B · निमित्त |
+|---|---|
+| Running time | 3h22 (202 min) |
+| Interval | 1:31 (45%): Arjuna's oath, the fire before the sunset (7.51.37) |
+| Sequences | 57 |
+| Own cards | 249 (MAIN 207, EXT 7, MENTION 35) |
+| Longest gap between hooks | 4 min |
+| Minutes at 10 | 3: Abhimanyu, the spear, Droṇa |
+| Climax | Day fifteen: Droṇa lays his weapon down |
+| First and last image | A king's wheel that does not touch the ground; a man in front whose feet do not touch it |
+| Series episodes | S44–S49 |
+| Shorter cut available | 3h06 (−16 min) |
+
 ## Open for the Captain
+
+**2A**
 
 1. The title: धर्मक्षेत्र or शरशय्या.
 2. Whether 6.23.1 is the one line spoken in Sanskrit in 2A.
@@ -51,6 +69,15 @@ It must end with `problems: none`. Every run rewrites `generated/`; do not edit 
 4. Whether Kṛṣṇa's words at 5.138.15 stay out of the film.
 5. The CE knots in section 7: each proposed staging stands until the Captain says otherwise.
 
+**2B**
+
+1. The title: निमित्त, सत्य का कवच or चक्रव्यूह.
+2. The length: 3h22, or the 3h06 cut of section 9.
+3. The man of fire as a shimmer three times on day fourteen, and those three shots again in the last scene.
+4. Kṛṣṇa's dance after Ghaṭotkaca's fall: without music, without explanation.
+5. Yudhiṣṭhira's silent wheels, which nobody mentions before the lie.
+6. The CE knots in section 7.
+
 ## Next step
 
-Done 27 Dec: the screenplay of 2A, `../03_Screenplays/2A/` (C01–C48, 202:00), its production (`P2C07`–`P3C03`) and the Continuity Bible. Next: the series episodes S32–S43 (`../03_Screenplays/Series_2A/`), then the Story Design of Film 2B (Parva 7) in this folder.
+2A is complete: screenplay `../03_Screenplays/2A/` (C01–C48), production `P2C07`–`P3C03`, Continuity Bible, series S32–S43. Next: the screenplay of 2B, `../03_Screenplays/2B/` (E01–E57), written from this folder and the spine of Parva 7; then its production, the Continuity Bible and the series episodes S44–S49.

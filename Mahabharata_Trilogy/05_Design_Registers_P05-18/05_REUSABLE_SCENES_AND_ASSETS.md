@@ -215,7 +215,7 @@ The plain at dawn, noon, evening, night for days 1, 3, 5, 8, 10 and the last mor
 
 | Kit | Where | What changes each time |
 |---|---|---|
-| **K32 · A vow with other people listening** | Droṇa: "I will take Yudhiṣṭhira alive, if Arjuna is drawn away" (DR-01-10); the sworn men (DR-02-05); "today I shall bring down one of their best" (DR-03-11); Jayadratha's boon (DR-05-01); **Arjuna's oath (DR-06-03)**; Droṇa's "I shall not take off my mail" (DR-19-07); Sātyaki's and Dhṛṣṭadyumna's words over a dead teacher (DR-28-03 to 28-05); Aśvatthāman (DR-27-09) | one low front lens, one bowl of water or one fire. Each vow is heard by somebody it will hurt |
+| **K32 · A vow with other people listening** | Droṇa: "I will take Yudhiṣṭhira alive, if Arjuna is drawn away" (DR-01-09); the sworn men (DR-02-05); "today I shall bring down one of their best" (DR-03-11); Jayadratha's boon (DR-05-01); **Arjuna's oath (DR-06-03)**; Droṇa's "I shall not take off my mail" (DR-19-07); Sātyaki's and Dhṛṣṭadyumna's words over a dead teacher (DR-28-03 to 28-05); Aśvatthāman (DR-27-09) | one low front lens, one bowl of water or one fire. Each vow is heard by somebody it will hurt |
 | **K33 · The gate and the road** | three men through one array (`03` §15) | same three camera places, lower sun |
 | **K34 · The listener** | Yudhiṣṭhira in the west; the blind king in the telling; Jayadratha at the needle | a face hears a conch, a bow, a silence, and builds a wrong story out of it. The CE does it again and again (85.35–38; 102.43–; 103) |
 | **K35 · The eight round one** | the wheel (47–48); Bhūriśravas on his grass (118); Bhīma in the fire (170–171); Droṇa on his seat (165) | camera in the middle, turning with the one; the first time nobody comes; the third time two come |

@@ -1811,7 +1811,7 @@ DR-10-02 · Title · TAG · CE ref
 **DR-29-06 · "I SEE A MAN WALKING BEFORE ME"** · `MAIN` · CE 7.173.1–8
 - Dhanaṁjaya, Kuntī's son, has seen a very great wonder, that brought him victory; and he asks Vyāsa, who has come by chance (173.2–3, sense): Lines (CE): Arjuna: "**In the battle, while I was killing the enemies with a flood of clean arrows, I saw a man going before me, bright as fire**" (173.4, sense). "**To whatever quarter he goes, his burning spear raised, in that quarter my enemies break, great sage**" (173.5, sense). "**He does not touch the ground with his feet, and he does not let go the spear; from his spear, by its fire, thousands of spears fly out**" (173.6, sense). "**All the enemies he has broken people think broken by me. The armies are burnt by him; I burn them after him, from behind**" (173.7, sense). "**Tell me this, blessed one: who is that highest of men, the spear in his hand, great, Kṛṣṇa, in fire like the sun?**" (173.8, sense).
 - ⚠ 173.8 *kṛṣṇa* is a vocative: he calls Vyāsa (Kṛṣṇa Dvaipāyana) by his name.
-- Plants: three far shapes of light before Arjuna's car in the days 11–14 [DESIGN], seen and passed over.
+- Plants: three far shapes of light before Arjuna's car on day 14 (DR-08-05, 09-01, 18-04) [DESIGN], seen and passed over.
 - Film: **LAST SCENE OF 2B.** The answer to 6.33.33 "be only the occasion": here the occasion himself sees who does it. And: he does not touch the ground with his feet, on the day when Yudhiṣṭhira's car came down to it (164.107).
 
 **DR-29-07 · "He goes before you"** · `MAIN` · CE 7.173.9–39

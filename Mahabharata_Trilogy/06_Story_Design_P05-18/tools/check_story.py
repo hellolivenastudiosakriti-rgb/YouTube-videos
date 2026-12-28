@@ -51,7 +51,7 @@ ID = re.compile(r'~?[A-Z]{2}-\d\d-\d\d(?:\.\.[A-Z]{2}-\d\d-\d\d)?')
 HOOKISH = {'HOOK', 'SET', 'TURN', 'TITLE', 'INTERVAL', 'END'}
 TYPES = HOOKISH | {'QUIET'}
 # Add a film here when its design is written: 2B Droṇa, 3A Karṇa-Śalya-Sauptika, 3B Strī to the end.
-FILMS = {'2A': ('UD', 'BH')}
+FILMS = {'2A': ('UD', 'BH'), '2B': ('DR',)}
 
 problems = []
 
