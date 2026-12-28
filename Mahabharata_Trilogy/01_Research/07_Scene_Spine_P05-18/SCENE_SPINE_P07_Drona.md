@@ -121,6 +121,7 @@ DR-10-02 · Title · TAG · CE ref
 - He has not fought for ten days, he and his people (1.33, 39). Bhīṣma had counted him **half a car, though he is twice one** (1.34). His word then: while you live I do not fight; if you kill the Pāṇḍavas I shall go to the forest; if they kill you I shall kill, on one car, all whom you call cars (1.36–38, sense).
 - They think of him as men who want to cross think of a raft (1.41, sense).
 - ⚠ CE knot: the bed of arrows is told a second time, from the other side (cf. 6.115–116). Film 2A has shown it; do not show it again.
+- Lines (CE), added for the screenplay: 1.10, 1.23, 1.28, 1.33, 1.34, 1.42.
 - Film: the cry goes along a night camp from fire to fire. We do not see him; we see an empty tent flap.
 
 **DR-01-02 · "Who can be sure that the sun will rise?"; Karṇa arms** · `MAIN` · CE 7.2
@@ -131,6 +132,7 @@ DR-10-02 · Title · TAG · CE ref
 - Lines (CE): Karṇa, to his driver: "I cannot bear one who hurts a friend; he who stands by when the army is broken, he is the friend" (2.19, sense). "I shall do this noble deed, or give up my life and follow Bhīṣma" (2.20, sense).
 - **He arms (2.23–29, sense):** gold mail bright with jewels, a helmet like the sun, sixteen quivers, bows, swords, spears, maces, the conch; the banner, a golden elephant's girth-rope on blue like a dark lotus; white horses like pale clouds, bathed in water blessed with mantras; maidens with a full golden cup, a garland, drums.
 - He drives to where Bhīṣma lies (2.35, sense).
+- Lines (CE), added for the screenplay: 2.23.
 - Film: the CE's own hero entrance. The order matters: he weeps first, arms second, bows third.
 
 **DR-01-03 · "I am Karṇa: look at me"; the public blessing** · `MAIN` · CE 7.3, 7.4
@@ -138,7 +140,7 @@ DR-10-02 · Title · TAG · CE ref
 - Lines (CE): Karṇa: "I am Karṇa, good be with you; speak to me today, Bhārata, with a pure and kind word, and look at me with your eyes" (3.9). "Surely nobody here eats the fruit of his good deeds, when you, old, given to dharma, lie on the ground" (3.10).
 - He speaks of Gāṇḍīva's voice, of Pārtha the fire and Kṛṣṇa the wind (3.12–18, sense).
 - Lines (CE): Karṇa: "With your leave I would go today against that Pāṇḍava, to his death or to victory" (3.23, sense).
-- Lines (CE): Bhīṣma, glad: "As the sea to rivers, the sun to lights, the good to truth, rich soil to seeds, rain to creatures: be the ground on which your friends stand" (4.2–3, sense). He counts the peoples Karṇa has beaten for Duryodhana (4.4–8). "You are the same as a grandson to us, as Duryodhana is; and all that is ours is yours by dharma, as it is his" (4.10). "A bond with the good, they say, is better than a bond by birth" (4.11, sense). "So guard the army of the Kurus as your own" (4.12, sense).
+- Lines (CE): Bhīṣma, glad: "As the sea to rivers, the sun to lights, the good to truth, rich soil to seeds, rain to creatures: be the ground on which your friends stand" (4.2–3, sense). He counts the peoples Karṇa has beaten for Duryodhana (4.4–8). "You are like a grandson to us, as Duryodhana is; by dharma we are all yours too, as we are his" (4.10). "A bond with the good, they say, is better than a bond by birth" (4.11, sense). "So guard the army of the Kurus as your own" (4.12, sense).
 - Karṇa touches his feet and goes; the Kurus shout with joy (4.13–15, sense).
 - ⚠ CE knot: 6.117 has the meeting of these two alone, with the secret of his birth. Here, by day before the army, no word of the secret. First in private, then in public.
 - Film: the public answer to "half a car". And one line hidden inside for us alone: 4.11, said by the one man there who knows whose son he is.
@@ -160,6 +162,7 @@ DR-10-02 · Title · TAG · CE ref
 **DR-01-06 · An old man who runs like a youth; the end is told first** · `MAIN` (short) · CE 7.7
 - Droṇa runs about the field like a madman, old and yet like a youth (7.9, 15, sense); his red horses redder with blood (7.10, sense); he calls out his own name as he shoots (7.14, sense).
 - In the same breath Sañjaya tells the end: after hundreds of thousands, he of the golden car was brought down by Pṛṣata's son (7.30). Beings in the sky cry out, "Oh, shame!" (7.34, sense).
+- Lines (CE), added for the screenplay: 7.30.
 - Film: the king's face at the word "brought down". He has just been told, in one sentence, both the victory and the end.
 
 **DR-01-07 · "Nobody dies of another's pain": the king falls; the women hold him** · `MAIN` · CE 7.8, 7.9
@@ -169,6 +172,7 @@ DR-10-02 · Title · TAG · CE ref
 - He falls to the ground; servants sprinkle him with cold, scented water; the women of the Bharatas come from all sides and hold him with their hands; slowly they raise him, tears in their throats, and seat him (9.1–5, sense).
 - Then he asks one name after another: who stood before Yudhiṣṭhira, who burns with his eye; before Bhīma; before Arjuna; before Nakula, Sahadeva, Sātyaki, Dhṛṣṭadyumna, Śikhaṇḍin, Abhimanyu, Draupadī's sons, Ghaṭotkaca? (9.7–69, sense).
 - Lines (CE): Dhṛtarāṣṭra: "In whom every virtue is more than in Dhanaṁjaya" (9.43, sense), of Abhimanyu. "They for whose good the bearer of Śārṅga stands: how should they lose?" (9.71, sense).
+- Lines (CE), added for the screenplay: 9.46.
 - Film: the women are in the room of the telling. Keep them there, silent, for the whole film. The roll-call gives us the enemy's faces, one breath each.
 
 **DR-01-08 · The blind king tells the deeds of Kṛṣṇa** · `EXT` with a `MAIN` line · CE 7.10
@@ -177,6 +181,7 @@ DR-10-02 · Title · TAG · CE ref
 - He says that if the Kurus beat all the Pāṇḍavas, Kṛṣṇa himself would take the weapon for them, kill the kings and give the earth to Kuntī (10.34–35, sense).
 - Lines (CE): Dhṛtarāṣṭra: "Arjuna is Keśava's self, and Kṛṣṇa is the self of the Diademed" (10.38, sense). "When the ripe are to be killed, Sañjaya, even grass turns to thunderbolts" (10.47, sense). "Men think a thing one way, and it goes another: that is fate, I think" (10.50, sense).
 - ⚠ CE knot: he says "I saw Kṛṣṇa the Lord" (10.25); in Udyoga the CE gives him no sight in the hall (5.129; the gift stands there only in a star passage). Not explained, not staged.
+- Lines (CE), added for the screenplay: 10.1.
 - Film: one line only, 10.47, over the first dead of day eleven.
 
 **DR-01-09 · The boon: "Take Yudhiṣṭhira alive"** · `MAIN` · CE 7.11
@@ -187,6 +192,7 @@ DR-10-02 · Title · TAG · CE ref
 - What was always in the other's heart slips out: not even one like Bṛhaspati can hide his face (11.13–14, sense). Lines (CE): Duryodhana: "By killing Kuntī's son there is no victory for me, teacher; if Yudhiṣṭhira is killed, Pārtha will surely kill us all" (11.15). "But if he, true to his word, is brought here and beaten again at dice, the Pāṇḍavas will go to the forest again, following him" (11.17, sense). "That victory of mine will last a long time; so I do not wish Dharmarāja's death in any way" (11.18).
 - **Droṇa sees the crookedness and gives the boon with a gap in it** (11.19, sense). Lines (CE): Droṇa: "If the hero Arjuna does not guard Yudhiṣṭhira in battle, know that the eldest Pāṇḍava is already brought into your power" (11.20). "He is my pupil, and I was his first teacher in weapons; but he is young, famous, wholly given to it" (11.22, sense). "Let him be drawn away from the battle by any means; when Pārtha is gone, Dharmarāja is won by you" (11.24, sense).
 - The fools think him already caught (11.29, sense). And because Duryodhana knows that Droṇa leans to the Pāṇḍavas, he has the promise cried through the whole camp, to hold him to it (11.30–31, sense).
+- Lines (CE), added for the screenplay: 11.11.
 - Film: this is the engine of three days. The joy and the horror are on one face: Droṇa's smile, going out.
 
 **DR-01-10 · "There is a gap in the promise, and the gap is you"** · `MAIN` · CE 7.12
@@ -387,6 +393,7 @@ DR-10-02 · Title · TAG · CE ref
 - Lines (CE): Droṇa, hurt: "Do not think so of me: I am striving for what is dear to you" (32.9, sense). "Where Govinda is, maker of all, and Arjuna leads the army, what strength could pass, but that of the lord Tryambaka?" (32.11, sense). "I tell you a truth today, child, and it will not be otherwise: today I shall bring down one of their best, a great car-fighter" (32.12). "And I shall make an array that even the gods could not break. Only draw Arjuna away by some means, king" (32.13, sense).
 - The sworn men call him again, to the south (32.15, sense).
 - The death is told before the telling: at the word of his father's eldest brother Abhimanyu broke the wheel in many ways (32.18, sense); having done a hard thing and killed heroes by thousands, caught among six, he fell into the power of Duḥśāsana's son (32.19, sense). "We were glad beyond measure; the Pāṇḍavas dragged down by grief" (32.20, sense): Sañjaya.
+- Lines (CE), added for the screenplay: 32.20.
 - Film: 32.12 is the real beginning of the boy's death: a teacher gives "one of their best" as the price of a taunt. He does not know yet which.
 
 ## Act 4 · The thirteenth day, I: the boy goes in (CE 7.32.21–7.40)
