@@ -20,6 +20,9 @@ P = {
     "07": dict(lab="Drona", name="Droṇa Parva", film="Film 2B (Parva 7)",
                ce="CE 7.1–7.173 (173 adhyāyas, 8,152 verses)", gg="Ganguli Sections I–CCIII", skip=30,
                read="48 of his 203 sections and all his footnotes read whole, the rest matched by names; Part D says which"),
+    "08": dict(lab="Karna", name="Karṇa Parva", film="Film 3A (Parvas 8–10)",
+               ce="CE 8.1–8.69 (69 adhyāyas, 3,871 verses)", gg="Ganguli Sections I–XCVI",
+               read="9 of his 96 sections read whole and 4 in large part, the rest matched by names; Part D says which"),
 }
 
 
