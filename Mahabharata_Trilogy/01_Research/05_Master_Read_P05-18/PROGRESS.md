@@ -7,4 +7,4 @@ The same method and columns as `../02_Master_Read_P01-04/PROGRESS.md`. "L1" is t
 | 5 | Udyoga | 5.1–5.197 (all), App. I 1–14 | I–CXCIX (all) | `notes_P05_Udyoga.md` (blocks 1–14, complete) |
 | 6 | Bhīṣma | 6.1–6.117 (all), App. I 1–5 | I–CXXIV (all) | `notes_P06_Bhishma.md` (Part A, blocks 1–13; Part B; complete) |
 | 7 | Droṇa | 7.1–7.173 (all), App. I 1–25 | 48 of 203 sections and all 274 footnotes whole; the rest only mapped to the CE (see Part B of the notes) | `notes_P07_Drona.md` (Part A, blocks 1–30; Part B; complete) |
-| 8 | Karṇa | 8.1–8.69 (all), App. I 1–44 | not yet | `notes_P08_Karna.md` (Part A, blocks 1–9; Part B to come) |
+| 8 | Karṇa | 8.1–8.69 (all), App. I 1–44 | 9 of 96 sections whole, 4 in large part; the rest only mapped to the CE (see Part B of the notes; this copy has no footnotes) | `notes_P08_Karna.md` (Part A, blocks 1–9; Part B; complete) |

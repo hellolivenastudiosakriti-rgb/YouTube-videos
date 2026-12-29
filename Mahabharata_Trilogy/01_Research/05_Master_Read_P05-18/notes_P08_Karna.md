@@ -561,3 +561,83 @@ Files read:
 - Yudhiṣṭhira: "By good fortune! By good fortune! (69.19) This is no wonder in you, son of Devakī …" (69.20). He takes the right arm with its bracelet, speaks to both: **Nārada told, and Kr̥ṣṇa Dvaipāyana many times, that you two are the gods Nara and Nārāyaṇa (69.22–23).** "Victory was sure for us when you became Pārtha's driver" (69.25).
 - ⭐⭐⭐⭐⭐⭐⭐⭐ **He gets on his golden car, horses white as ivory with black tails, talking with the two dear to him, and goes to see the field (69.26–28). *He saw Karṇa lie there, bull among men, torn everywhere by the arrows of Gāṇḍīva (69.29). When he had seen Karṇa dead, with his son, the king praised the two, Mādhava and the Pāṇḍava* (69.30): "*Today I am king of the earth, Govinda, with my brothers*, guarded by you (69.31). … Duryodhana will be without hope today, of life and kingdom (69.32) … by good fortune you win, Govinda; by good fortune Karṇa is fallen" (69.33).** [The elder brother lies at his feet. "Today I am king": 5.139.21: "he will not take the kingdom if he knows". 11.27: Kuntī tells: "he was your elder brother"; then: 12.1.38–42, his feet; 12.7 "shame". ⭐⭐⭐⭐⭐⭐⭐ the cruellest line of the CE because the man who says it is good. In the film: his eye rests a moment too long on the *feet* of the dead man ([BRIDGE]; 12.1.41–42).]
 - All praise him; they go to their camp, glad (69.35–39). "So came this great destruction, by your bad counsel, king. It is past: why do you grieve?" (69.40). **Dhṛtarāṣṭra falls on the ground; and Gāndhārī; Vidura and Sañjaya take hold of him, the women lift up Gāndhārī; the king sits silent, without mind** (69.41–43).
+
+---
+
+# Part B · Ganguli (L2)
+
+# Part B · Ganguli (L2)
+
+Ganguli's Karṇa Parva has **96 sections** (I–XCVI). The copy used here has **no footnotes at all** (the Droṇa volume had 274), so there is nothing of his own judgement to weigh.
+
+**What was read here, exactly:**
+
+* read whole: XLII (the two curses), LXVI, LXVIII, LXIX (the quarrel over the bow), LXXI (the brothers weep), LXXVI (Bhīma and Viśoka), LXXXIII (Duḥśāsana), LXXXVIII (the peace plea), XCI (Karṇa's death);
+* read in large part: LXXIII (Kṛṣṇa's list), LXXXVII (the spectators), XC (the broken strings, the snake, the wheel), XCVI (the evening);
+* the remaining sections were **not read through**. They were laid against the CE chapters by their proper names (the table below) and are used only where a verse is doubtful.
+
+No fact in Part A rests on Ganguli. Every line was taken from the constituted text.
+
+## Concordance
+
+| Ganguli | CE | Ganguli | CE | Ganguli | CE |
+|---|---|---|---|---|---|
+| I, II | 8.1 | XXXIII, XXXIV | 8.24 | LXIX, LXX | 8.49 |
+| III | 8.2 | XXXV | 8.25 | LXXI, LXXII | 8.50 |
+| IV | 8.3 | XXXVI–XXXVIII | 8.26 (XXXVIII also the start of 8.27) | LXXIII | 8.51 |
+| V–VII | 8.4 | XXXIX, XL | 8.27 | LXXIV | 8.52 |
+| VIII, IX | 8.5 | XLI | 8.28 | LXXV | 8.53 |
+| X | 8.6 | XLII | 8.29 | LXXVI | 8.54 |
+| XI | 8.7 | XLIII–XLV | 8.30 | LXXVII | 8.55 |
+| XII | 8.8 | XLVI | 8.31 | LXXVIII | 8.56 |
+| XIII | 8.9 | XLVII, XLVIII | 8.32 | LXXIX | 8.57 |
+| XIV | 8.10 | XLIX | 8.33 | LXXX | 8.58 |
+| XV | 8.11 | L | 8.34 | LXXXI | 8.59 |
+| XVI, XVII | 8.12 | LI | 8.35 | LXXXII | 8.60 |
+| XVIII | 8.13 | LII | 8.36 | LXXXIII | 8.61 |
+| XIX | 8.14 | LIII | 8.37 | LXXXIV, LXXXV | 8.62 |
+| XX | 8.15 | LIV | 8.38 | LXXXVI, LXXXVII | 8.63 |
+| XXI | 8.16 | LV | 8.39 | LXXXVIII | 8.64 |
+| XXII–XXIV | 8.17 | LVI | 8.40 | LXXXIX | 8.65 |
+| XXV, XXVI | 8.18 | LVII, LVIII | 8.41 | XC | 8.66 |
+| XXVII, XXVIII | 8.19 | LIX | 8.42 | XCI | 8.67 |
+| XXIX | 8.20 | LX | 8.43 | XCII–XCIV | 8.68 (and App. I no. 43) |
+| XXX | 8.21 | LXI–LXIII | 8.44 | XCV | 8.68 |
+| XXXI | 8.22 | LXIV, LXV | 8.45 | XCVI | 8.69 |
+| XXXII | 8.23 | LXVI–LXVIII | 8.46–8.48 | | |
+
+## Where he and the CE part company
+
+This is the parva where the popular story and the CE are farthest apart, and nearly every famous extra is already in Ganguli.
+
+| Section | Ganguli | CE | Use |
+|---|---|---|---|
+| XLII | the insect is Indra; two curses; a calf | the same (29.4–7, 31–39) | CE; the knot with 12.2–3 stays |
+| LXVIII | "Deserting Bhima … thou hast rendered Kunti's conception abortive"; "give Gandiva to some other king"; "fie on thy Gandiva" | the king says: a voice in the sky lied, "**the gods too speak untruth**" (48.11); "**give the bow to Keśava** and be his driver" (48.14); better never born (48.15) | only 48.4–15; no "shame on Gāṇḍīva" |
+| LXIX | five sinless untruths, "of enjoying a woman … for a Brahmana" | for life, at a wedding, when all is being robbed, or in play (49.28–29; 49.53) | CE |
+| LXIX | "This best audition was declared by Atharvan and Angiras" | the same (49.69) | CE |
+| LXXI | "If thou dost not slay him today I will cast away my life" | the same (50.17); care: a threat of dying | say "what is life to me?" only (50.17d) |
+| LXXVI | "Are these two ears of thine gone?"; Kaustubha and garland seen from afar | not in the constituted text (*0826, *0830); the banner ape, the jewel in the diadem, the conch Devadatta and the discus are (54.25–28) | CE |
+| LXXXIII | mace throws him ten bows' length; foot on the throat; "Bhima must be a rakshasa!"; "beast, beast!" | mace, ten bows (61.3); foot, sword (61.6); "**this is no man**" (61.10); "**cow, cow!**" (61.11) | CE, and only from the crowd's side |
+| LXXXVII | the castes, the Vedas and the wolves choose sides; **Surya: "let my son win"** | sky, earth, rivers, trees, snakes and gods choose, the Ādityas as a band for Karṇa (63.31–45); Sūrya himself says nothing | ⭐ Sūrya's silence is the CE. He speaks with his hands at 68.38 |
+| LXXXVIII | the same plea; "Thou always honourest me greatly" | the same (64.20–28), with "**shame on war**" | CE |
+| XC | the snake speaks to Karṇa: "Shoot me once again"; he refuses | Śalya warns, Karṇa answers **Śalya**: "Karṇa does not set an arrow twice" (66.7–8) | ⭐ the famous refusal is said to the driver, not to the snake |
+| XC | Karṇa faints; Arjuna will not strike; Kṛṣṇa: "Lose no time" | not in the constituted text (App. 41) | leave out |
+| XC | Kāla, unseen: "The Earth is devouring thy wheel"; the **left** wheel | "his wheel fell to the earth" and "the earth swallowed the wheel" (66.42; 66.59) | never "left" |
+| XC | he pulls the earth up **four fingers, with her seven islands** | not in the constituted text (*1130) | never |
+| XCI | eight or nine "Whither had this virtue gone?", with poison, lac house, **Abhimanyu** | **four**, all four in the dice hall (67.1–5) | ⭐ CE |
+| XCI | Karṇa hangs his head in shame | the CE gives **Arjuna's** anger and Karṇa's next weapon, nothing else (67.6–8) | no bent head |
+| XCI | Arjuna faints; Karṇa jumps down and tugs; Kṛṣṇa: "Cut off his head before he gets upon his car" | not in the constituted text (App. 42). He **fights** and "makes an effort to free the car" at once (67.8) | ⭐⭐ CE |
+| XCI | the light "penetrated the sun" | the light "went deep into the sky" (67.27), seen by **all** the fighting men | sky |
+| XCVI | Karṇa seen by thousands of golden lamps of scented oil; "this night we will sleep"; "regarded himself as reborn" | none of the three (*1208, *1211, *1212) | leave out. Evening light only |
+| XCVI | Dhṛtarāṣṭra and Gāndhārī fall; Vidura and Sañjaya lift him, the women lift her | the same (69.41–43) | CE |
+
+## What the second reading gave
+
+* **Three refusals of one arrow.** Ganguli's fuller text helps to see what the short CE does: Karṇa will not aim twice (66.8), Arjuna's strings break and he aims again and again (66.55), and at the end Arjuna asks truth to aim for him (67.20).
+* **The king's joy and the king's anger stand on the same false news.** LXVI and LXVIII are the same speech turned inside out: first "How did you kill him?", then "Why did you not?". Nobody told him anything in between except the truth (8.47).
+* **Nobody at the wheel says the name Abhimanyu.** The one who does is Kṛṣṇa, before the duel, in the car, to Arjuna alone (51.67–76). He tells the father, not the killer.
+
+## Kumbhakonam (L3)
+
+Not read for this parva. No statement above rests on it.
