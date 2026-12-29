@@ -18,12 +18,16 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | LOOK | CHAR | LOOK NAME | AGE | LOOK DNA | IN |
 |---|---|---|---|---|---|
 | KRS_Y | CH_KRISHNA | The boy among the cowherds (7.10.2–4) | ~7 | bare dusty feet, dark skin, a short yellow cloth wound tight, black curls from behind with dry grass in them; small hands that are not in a hurry. The face is never shown: the man who tells this has never seen it. No flute, no crown, no peacock feather [DESIGN] | S44 |
+| MHI_B | CH_PRITHVI | The Earth as a young mother (7.28.27–32) | ageless | the face of MHI_A before the load: wheat-brown skin, green silk, whole feet, a small clay bell at the ankle; a child in the bend of her arm; the walk of one on whom everyone stands [DESIGN] | S45 |
+| NRK_A | CH_NARAKA | Naraka, a child (7.28.28–31) | 3, then 5, 10, 15 | wheat-brown, round-faced, always a smear of dry earth somewhere; laughs when he falls, because it never hurts [DESIGN] | S45 |
+| NRK_B | CH_NARAKA | Naraka, whom none could bend (7.28.32, 35; 5.47.74) | ~35 | very big, handsome and bored; dark bronze skin, heavy gold flowers at neck and arms; the same surprised eyes as the child. No horns, no fangs [DESIGN] | S45 |
 
 ## 3. New places
 
 | ID | NAME | WHAT | IN |
 |---|---|---|---|
 | LOC_VRAJA_VANA | The Yamunā woods where the cowherds live (7.10.2–4) | dusk; grass higher than a man, hoof-dust, hundreds of cows close together, bells; the river heard and not seen. Known by sound, smell and touch only: there is no wide view of it [DESIGN] | S44 |
+| LOC_BHUMI_ANGAN | The yard where the Earth's son grows up (7.28.32) | a floor of smoothed clay, no wall round it, only the horizon; the ground gives way under him like dough [DESIGN] | S45 |
 
 ## 4. New extras, creatures and props
 
@@ -41,5 +45,6 @@ Built from `src/` by `tools/build_series.py --series 2B`. The verse range is eve
 | Ep | Title | CE | Length |
 |---|---|---|---|
 | S44 | सौ खिलौने | 7.10 | 39:25 |
+| S45 | पृथ्वी का बेटा | 7.28.22–35 | 17:35 |
 
 The card ranges are in `06_Story_Design_P05-18/STORY_DESIGN_2B_Drona.md`, series table.

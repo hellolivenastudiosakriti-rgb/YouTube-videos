@@ -15,7 +15,7 @@
 | Bhaag | Scenes | CE | Kya | Lambaai |
 |---|---|---|---|---|
 | 1, "लकड़ी का घोड़ा" | S44.1–S44.8 | 7.10.1–14 | ek sandook, sau bete, har khilaune par ek nishaan; ghoda, bail, mukut, lattoo | 12:55 |
-| 2, "कंकड़ों का देश" | S44.9–S44.13 | 7.10.15–25 | pachees desh pachees kankad; paani, shankh, sookha phool; "maine dekha" | 8:30 |
+| 2, "कंकड़ों का देश" | S44.9–S44.13 | 7.10.15–25 | attaais naam, attaais kankad; paani, shankh, sookha phool; "maine dekha" | 8:30 |
 | 3, "पहली पाँत" | S44.14–S44.18 | 7.10.26–42 | solah veer, ek qataar mein; ek aatma, do sharir; "woh nahi chaahte" | 8:45 |
 | 4, "घास की तलवार" | S44.19–S44.22 | 7.10.43–51 | sandook band hota hai; ek tinka; "jaisa hua, waisa batao" | 9:15 |
 
