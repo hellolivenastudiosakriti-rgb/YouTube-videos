@@ -24,7 +24,7 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | UDV_A | CH_UDDHAVA | Uddhava "of great mind" (2.46.11) | ~45 | clean-shaven, ink on his fingers, white cotton, a palm-leaf roll at his belt [DESIGN] | S16 |
 | GDD_A | CH_GADA | Gada, Kṛṣṇa's younger brother (*gadāgraja*, 3.19.17) | ~36 | broad, smiling, sleeves tied up, grease on his forearms from the engines [DESIGN] | S16 |
 | KTV_C | CH_KRITAVARMAN | Hṛdika's son, year 41 | ~38 | the face of KTV_A thirteen years younger; Bhoja mail | S16 |
-| VSD_B | CH_VASUDEVA | The real Vasudeva, Ānakadundubhi (3.21.7) | ~65 | the same face as the falling VSD_A, but whole: turban tied with care, white shawl, a slow kind look [DESIGN] | S16 |
+| VSD_B | CH_VASUDEVA | The real Vasudeva, Ānakadundubhi (3.21.7) | ~59 | the same face as the falling VSD_A, but whole: turban tied with care, white shawl, a slow kind look [DESIGN] | S16 |
 | KSV_A | CH_KSHEMAVRIDDHI | Śālva's minister and commander (3.17.11) | ~50 | heavy bronze mail, a grey beard in two points, a face that does not move (3.17.13) [DESIGN] | S16 |
 | VGV_A | CH_VEGAVAT | The daitya Vegavat (3.17.17) | — | very tall, runs bent forward like a wind-pressed tree; dark skin, copper bands; no horns, no fangs [DESIGN] | S16 |
 | VVN_A | CH_VIVINDHYA | The dānava Vivindhya (3.17.22) | — | a mountain of a man, a bow as tall as a door; no horns, no fangs [DESIGN] | S16 |

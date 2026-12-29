@@ -22,6 +22,11 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | NRK_A | CH_NARAKA | Naraka, a child (7.28.28–31) | 3, then 5, 10, 15 | wheat-brown, round-faced, always a smear of dry earth somewhere; laughs when he falls, because it never hurts [DESIGN] | S45 |
 | NRK_B | CH_NARAKA | Naraka, whom none could bend (7.28.32, 35; 5.47.74) | ~35 | very big, handsome and bored; dark bronze skin, heavy gold flowers at neck and arms; the same surprised eyes as the child. No horns, no fangs [DESIGN] | S45 |
 | AGV_A | CH_AGNIVESHYA | Agniveśya, the teacher of Droṇa (7.69.66–67; 1.121.6; 1.122.24) | ~65 | a brāhmaṇa of the forest, smoke-dark hands with short hard nails, grey matted hair, one patched bark cloth; careful with everything he touches, as if it might wake [DESIGN] | S46 |
+| SNI_A | CH_SHINI | Śini, grandfather of Sātyaki (7.119.8–14) | ~38 | broad as a door, a merry sunburnt face, a nose once broken; short beard, plain brown cotton, hard dusty feet like the roots of a tree; no crown, no umbrella over his car [DESIGN] | S47 |
+| SMD_Y | CH_SOMADATTA | Somadatta at the svayaṃvara (7.119.11–18) | appears 50 | the face of SMD_A twenty-five years younger to the eye: iron-dark beard, straight back, white-and-maroon silk, a thin gold circlet; the man who has never been touched by anyone's foot. In the forest: beard to the waist, bark cloth [DESIGN] | S47 |
+| VSD_Y | CH_VASUDEVA | Vasudeva before his wedding (7.119.7, 10) | ~18 | the kind slow look of VSD_B on a thin boy; ears that go red; white cotton, a horse's reins in his hands [DESIGN] | S47 |
+| DVI_A | CH_DEVAKI | Devakī at her svayaṃvara (7.119.9–11) | ~18 | dark, still, long-lidded eyes that will be seen again in KRS_A; cream silk with a deep red border, a garland of white flowers; she looks at things until she has understood them [DESIGN] | S47 |
+| DEK_A | CH_DEVAKA | Devaka, her father (7.119.9) | ~50 | a mild king, grey at the temples, sandal paste, a cream shawl; one hand always near his daughter's elbow [DESIGN] | S47 |
 
 ## 3. New places
 
@@ -30,6 +35,9 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | LOC_VRAJA_VANA | The Yamunā woods where the cowherds live (7.10.2–4) | dusk; grass higher than a man, hoof-dust, hundreds of cows close together, bells; the river heard and not seen. Known by sound, smell and touch only: there is no wide view of it [DESIGN] | S44 |
 | LOC_BHUMI_ANGAN | The yard where the Earth's son grows up (7.28.32) | a floor of smoothed clay, no wall round it, only the horizon; the ground gives way under him like dough [DESIGN] | S45 |
 | LOC_AGNIVESHYA_ASHRAMA | Agniveśya's hermitage (1.122.24–26; 7.69.66) | one hut black with smoke, a fire that is never let out, bows hung in a tree; the place where the poor boy Droṇa learned [DESIGN] | S46 |
+| LOC_DEVAKA_NAGARA | The svayaṃvara ground of Devaka's city (7.119.9–14) | a round field of washed sand among hundreds of coloured umbrellas; a low platform; one wooden peg in the middle, for a sundial [DESIGN] | S47 |
+| LOC_SOMADATTA_VANA | The forest of Somadatta's penance (7.119.15–18) | one flat stone under an old tree, all the seasons over it; crickets [DESIGN] | S47 |
+| LOC_SOMADATTA_GRIHA | Somadatta's house among the Kurus (7.119.19; 7.61.9) | a wide court full of sacrificial posts, more of them every year; a birth room with a small window to the east [DESIGN] | S47 |
 
 ## 4. New extras, creatures and props
 
@@ -49,5 +57,6 @@ Built from `src/` by `tools/build_series.py --series 2B`. The verse range is eve
 | S44 | सौ खिलौने | 7.10 | 39:25 |
 | S45 | पृथ्वी का बेटा | 7.28.22–35 | 17:35 |
 | S46 | पाँच हाथ | 7.69.49–67 | 19:10 |
+| S47 | जीवित रहो | 7.119 | 24:05 |
 
 The card ranges are in `06_Story_Design_P05-18/STORY_DESIGN_2B_Drona.md`, series table.

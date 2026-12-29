@@ -619,8 +619,8 @@
 | STK_A | CH_STHUNAKARNA | — | ageless | P2 | single | P2C08 | forest-yakṣa garb |
 | SNT_A | CH_SANATSUJATA | — | ageless | P2 | single | P2C07 | a boy's body, an old man's eyes, bark cloth |
 | SNK_A | CH_SHANKHA | — | 25–26 | P2,P3 | single | P2C06, P3C02 | a tall young Matsya prince in a strong white coat of armour with an iron core, set all over with a hundred small eyes (4.30.14) |
-| BHU_A | CH_BHURISHRAVAS | — | ~70 | P3 | full | P3C02–P3C05 | armour; banner of a golden sacrificial post |
-| BHU_B | CH_BHURISHRAVAS | Sitting on the arrows | ~70 | P3 | single | P3C05 | long grey hair, bronze mail, one shoulder covered by a cloth, sitting on a seat of strewn arrows, eyes turned to the low sun, a face quite at peace [CE 7.118.16–18, 34; the cloth is DESIGN] |
+| BHU_A | CH_BHURISHRAVAS | — | ~54 | P3 | full | P3C02–P3C05 | long, very dark hair and eyes red as a dove's (7.118.51); bronze mail; banner of a golden sacrificial post |
+| BHU_B | CH_BHURISHRAVAS | Sitting on the arrows | ~54 | P3 | single | P3C05 | long, very dark hair (7.118.51), bronze mail, one shoulder covered by a cloth, sitting on a seat of strewn arrows, eyes turned to the low sun, a face quite at peace [CE 7.118.16–18, 34; the cloth is DESIGN] |
 | IRV_A | CH_IRAVAT | — | ~30 | P3 | single | P3C02 | handsome, a slim gold crown and earrings (6.86.10, 70), light river-green armour, a sword and an axe (6.86.61) [the colour and the cut are DESIGN] |
 | ALM_A | CH_ALAMBUSHA | — | ageless | P3 | single | P3C02, P3C04–P3C05 | black armour |
 | BGD_A | CH_BHAGADATTA | — | ancient | P3 | full | P3C02–P3C04 | armour, goad, on the elephant Supratīka |
@@ -662,7 +662,7 @@
 | STJ_A | CH_SATYAJIT | — | ~60 | P3 | single | P3C04 | plain good bronze mail over undyed cotton, a bow, a second and a third bow on the car [CE 7.20.4–16; dress DESIGN] |
 | SMT_A | CH_SUMITRA | — | ~50 | P3 | single | P3C04 | a charioteer's short undyed tunic, leather wrist guards, a whip, a small clay amulet at the neck [DESIGN] |
 | DRB_A | CH_SATYAKI_DRIVER | — | ~51 | P3 | single | P3C05 | Yādava charioteer's short blue cotton tunic, leather wrist-guards, a whip [DESIGN] |
-| SLA_A | CH_SHALA | — | ~66 | P3 | single | P3C05 | silvered bronze mail over maroon silk, a bow; banner of a silver elephant with golden peacocks [CE 7.80.24–25; dress DESIGN] |
+| SLA_A | CH_SHALA | — | ~52 | P3 | single | P3C05 | silvered bronze mail over maroon silk, a bow; banner of a silver elephant with golden peacocks [CE 7.80.24–25; dress DESIGN] |
 | SRY_A | CH_SHRUTAYUDHA | — | ~40 | P3 | single | P3C05 | bronze mail over sea-green cloth, strings of river pearls, a great sea-green bronze mace that looks wet [CE 7.67.43–58: the mace; the colours are DESIGN] |
 | DJY_A | CH_DURJAYA | — | ~54 | P3 | single | P3C05 | bronze mail over yellow silk, many gold ornaments, a garland, a bow [CE 7.108.39: he falls with all his ornaments; dress DESIGN] |
 | DMK_A | CH_DURMUKHA | — | ~54 | P3 | single | P3C05 | dark iron mail over brown silk, one gold neck-ring, a bow [DESIGN] |

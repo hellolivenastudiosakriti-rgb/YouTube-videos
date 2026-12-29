@@ -81,7 +81,8 @@ What this file is for: one clock for the whole trilogy. Every age in the Cast & 
 | CH_DHRITARASHTRA | -23 | [DESIGN] | A year after the niyoga |
 | CH_PANDU | -22 | [DESIGN] | |
 | CH_VIDURA | -21 | [DESIGN] | |
-| CH_KUNTI | -19 | [DESIGN] | 15 when Karṇa is born |
+| CH_KUNTI | -19 | [DESIGN] | 15 when Karṇa is born. Śūra's first child (1.104.2–3) |
+| CH_VASUDEVA | -18 | CE order | Younger than Kuntī (1.104.2–3); Devakī is won for him (7.119.9–10) before Kṛṣṇa is born, about year -1 |
 | CH_GANDHARI | -18 | [DESIGN] | |
 | CH_SHAKUNI | -20 | [DESIGN] | |
 | CH_MADRI | -15 | [DESIGN] | 29 at the pyre |
@@ -132,7 +133,7 @@ What this file is for: one clock for the whole trilogy. Every age in the Cast & 
 | CH_SATYAJIT | -5 | [DESIGN] | a lord of the Pāñcālas |
 | CH_SUMITRA | 5 | [DESIGN] | Abhimanyu's driver |
 | CH_SATYAKI_DRIVER | 4 | [DESIGN] | Dāruka's younger brother (7.87.59) |
-| CH_SHALA | -11 | [DESIGN] | Bhūriśravas's younger brother |
+| CH_SHALA | 3 | CE order | Bhūriśravas's younger brother (*śalāgraja*, 7.118.29, 32) |
 | CH_SHRUTAYUDHA | 15 | [DESIGN] | son of the river Parṇāśā (7.67.44) |
 | CH_DURJAYA | 1 | 1.107.34, 37 | the hundred were born within one month |
 | CH_DURMUKHA | 1 | 1.107.34, 37 | the same |
@@ -147,7 +148,7 @@ What this file is for: one clock for the whole trilogy. Every age in the Cast & 
 | CH_SUSHARMAN | 4 | [DESIGN] | |
 | CH_JAYADRATHA | 2 | [DESIGN] | Duḥśalā's husband (1.108.18); already a suitor at the svayaṃvara (1.177.19), so a grown man in year 22 |
 | CH_ULUKA | 19 | [DESIGN] | |
-| CH_BHURISHRAVAS | -15 | [DESIGN] | |
+| CH_BHURISHRAVAS | 1 | CE order | Born after Devakī was won for Vasudeva (7.119.9–19), and Vasudeva is younger than Kuntī, the first child of Śūra (1.104.1–3): so he belongs to the generation of the five, not to their fathers'. His hair is very dark (7.118.51) |
 | CH_LAKSHMANA_K | 36 | [DESIGN] | |
 | CH_DAUSHASANI | 35 | [DESIGN] | |
 | CH_VRIDDHAKSHATRA | -36 | [DESIGN] | |

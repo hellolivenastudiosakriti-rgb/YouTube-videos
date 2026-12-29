@@ -504,8 +504,8 @@ These people have one look, or two far apart. The window is what matters.
 | BGD_A | 5 – 7 | — | ancient | |
 | ULK_A | 5 | 54 | ~35 | |
 | ULK_B | 6 – 9 | 55 | ~36 | |
-| BHU_A | 5 – 7.118.16 | 55 | ~70 | |
-| BHU_B | 7.118.16 – 7.118.52 | 55 | ~70 | He strews arrows with his left hand and sits down on them (7.118.16–18) |
+| BHU_A | 5 – 7.118.16 | 55 | ~54 | very dark hair (7.118.51) |
+| BHU_B | 7.118.16 – 7.118.52 | 55 | ~54 | He strews arrows with his left hand and sits down on them (7.118.16–18) |
 | LKM_A | 5 – 7 | 55 | ~19 | |
 | DSN_A | 6 – 7 | 55 | ~20 | |
 | VDK_A | 7 | 55 | ~91 | |
@@ -545,7 +545,7 @@ These people have one look, or two far apart. The window is what matters.
 | STJ_A | 5 – 7.20.16 | 55 | ~60 | He stands between Droṇa and the king and dies there (7.16.44; 7.20.4–16) |
 | SMT_A | 5 – 7.47.40 | 55 | ~50 | Abhimanyu's driver; he asks him to think again (7.35.2–9) |
 | DRB_A | 5 – 7 | 55 | ~51 | Dāruka's younger brother, Sātyaki's driver and dear friend (7.87.59) |
-| SLA_A | 5 – 7.83.11 | 55 | ~66 | Killed by a son of Draupadī on the fourteenth day (7.83.1–11) |
+| SLA_A | 5 – 7.83.11 | 55 | ~52 | Killed by a son of Draupadī on the fourteenth day (7.83.1–11) |
 | SRY_A | 5 – 7.67.58 | 55 | ~40 | His own mace turns back on him (7.67.43–58) |
 | DJY_A | 6 – 7.108.39 | 55 | ~54 | He comes to help Karṇa; Karṇa walks round him in tears (7.108.34–39). Give him a face in an earlier night scene [DESIGN] |
 | DMK_A | 6 – 7.109.23 | 55 | ~54 | The next one (7.109.16–23). The same rule |

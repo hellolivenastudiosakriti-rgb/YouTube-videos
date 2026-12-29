@@ -2889,14 +2889,14 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 
 <details><summary><b>CH_BHURISHRAVAS</b> — भूरिश्रवा (T2, 2 looks)</summary>
 
-**BHU_A · — · age ~70 · P3**
+**BHU_A · — · age ~54 · P3**
 ```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: dignified elder Kuru warrior, grey beard; armour; banner of a golden sacrificial post. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: dignified elder Kuru warrior, grey beard; long, very dark hair and eyes red as a dove's; bronze mail; banner of a golden sacrificial post. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
-**BHU_B · Sitting on the arrows · age ~70 · P3**
+**BHU_B · Sitting on the arrows · age ~54 · P3**
 ```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: dignified elder Kuru warrior, grey beard; long grey hair, bronze mail, one shoulder covered by a cloth, sitting on a seat of strewn arrows, eyes turned to the low sun, a face quite at peace. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: dignified elder Kuru warrior, grey beard; long, very dark hair, bronze mail, one shoulder covered by a cloth, sitting on a seat of strewn arrows, eyes turned to the low sun, a face quite at peace. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 </details>
@@ -3248,7 +3248,7 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 
 <details><summary><b>CH_SHALA</b> — शल (T3, 1 looks)</summary>
 
-**SLA_A · — · age ~66 · P3**
+**SLA_A · — · age ~52 · P3**
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: Bhūriśravas's younger brother: the same long nose and heavy eyelids, clean-shaven, a little stout; silvered bronze mail over maroon silk, a bow; banner of a silver elephant with golden peacocks. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.

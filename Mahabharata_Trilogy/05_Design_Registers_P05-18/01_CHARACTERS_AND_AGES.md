@@ -412,10 +412,10 @@ Everything from Sañjaya's ride by night (7.1.6) to Vyāsa's last word (7.173.10
 | Abhimanyu | ~17 | day 13 (7.48.13) |
 | Śrutāyudha; Sudakṣiṇa; Śrutāyus and Acyutāyus | 40 to 60 [DESIGN] | day 14 (7.67–68) |
 | Vinda and Anuvinda of Avanti | ~55 [DESIGN] | day 14 (7.74.25–29) |
-| Śala | ~66 [DESIGN] | day 14 (7.83.10–11) |
+| Śala | ~52 [DESIGN] | day 14 (7.83.10–11) |
 | Dhṛṣṭaketu, and his son who steps into his place | see 00; ~16 [DESIGN] | day 14 (7.101.35–39) |
 | Durjaya, Durmukha, Vikarṇa | ~54: the hundred were born in one month (1.107.34) | day 14 (7.108.38; 109.20; 112.30) |
-| Bhūriśravas | ~70 | day 14 (7.118.36) |
+| Bhūriśravas | ~54: born after Devakī was won for Vasudeva (7.119), and Vasudeva is younger than Kuntī (1.104.2–3); very dark hair (7.118.51) | day 14 (7.118.36) |
 | Jayadratha; his father | ~53; ~91 | day 14 (7.121.32–39) |
 | Bāhlīka | the oldest man in the war | night (7.132.15) |
 | Aṅjanaparvan | looks fifteen [DESIGN] | night (7.131.53) |

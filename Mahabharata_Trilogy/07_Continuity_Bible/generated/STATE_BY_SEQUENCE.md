@@ -2755,7 +2755,7 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 | JYD_B | Jayadratha · War | ~53 |
 | SYK_A | Satyaki · — | ~50 |
 | KTV_A | Kritavarman · — | ~52 |
-| BHU_A | Bhurishravas · — | ~70 |
+| BHU_A | Bhurishravas · — | ~54 |
 
 **Places:**
 - `LOC_KAURAVA_CAMP`: nights and dawns of the war
@@ -2777,7 +2777,7 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 | ABH_A | Abhimanyu · War | ~17 |
 | GHT_B | Ghatotkacha · War | ageless |
 | SYK_A | Satyaki · — | ~50 |
-| BHU_A | Bhurishravas · — | ~70 |
+| BHU_A | Bhurishravas · — | ~54 |
 | BGD_A | Bhagadatta · — | ancient |
 | VSK_A | Vishoka · — | ~50 |
 
@@ -2813,7 +2813,7 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 | UPP_STN | Shatanika · — | ~17 |
 | UPP_SSN | Shrutasena · — | ~16 |
 | SYK_A | Satyaki · — | ~50 |
-| BHU_A | Bhurishravas · — | ~70 |
+| BHU_A | Bhurishravas · — | ~54 |
 | VSK_A | Vishoka · — | ~50 |
 
 **Places:**
@@ -2992,7 +2992,7 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 | VRT_B | Virata · War | ~72 |
 | SYK_A | Satyaki · — | ~50 |
 | KTV_A | Kritavarman · — | ~52 |
-| BHU_A | Bhurishravas · — | ~70 |
+| BHU_A | Bhurishravas · — | ~54 |
 | BGD_A | Bhagadatta · — | ancient |
 
 **Places:**
@@ -3316,7 +3316,7 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 | SHL_B | Shalya · — | ~73 |
 | ABH_A | Abhimanyu · War | ~17 |
 | JYD_B | Jayadratha · War | ~53 |
-| BHU_A | Bhurishravas · — | ~70 |
+| BHU_A | Bhurishravas · — | ~54 |
 | LKM_A | Lakshmana K · — | ~19 |
 
 **Places:**
@@ -3548,7 +3548,7 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 | DUH_B | Duhshasana · Yuvā / Sabhā | 14–53 |
 | SHL_B | Shalya · — | ~73 |
 | JYD_E | Jayadratha · The night of the oath | ~53 |
-| BHU_A | Bhurishravas · — | ~70 |
+| BHU_A | Bhurishravas · — | ~54 |
 | DJY_A | Durjaya · — | ~54 |
 | DMK_A | Durmukha · — | ~54 |
 
@@ -3705,7 +3705,7 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 | ASW_B | Ashvatthama · War | ~55 |
 | SHL_B | Shalya · — | ~73 |
 | JYD_B | Jayadratha · War | ~53 |
-| BHU_A | Bhurishravas · — | ~70 |
+| BHU_A | Bhurishravas · — | ~54 |
 | VRS_A | Vrishasena · — | ~30 |
 
 **Places:**
@@ -3729,7 +3729,7 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 | GHT_B | Ghatotkacha · War | ageless |
 | SYK_A | Satyaki · — | ~50 |
 | ALM_A | Alambusha · — | ageless |
-| SLA_A | Shala · — | ~66 |
+| SLA_A | Shala · — | ~52 |
 
 **Places:**
 - `LOC_KURU_PLAIN`: the war
@@ -3825,7 +3825,7 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 | SHL_B | Shalya · — | ~73 |
 | JYD_B | Jayadratha · War | ~53 |
 | SYK_A | Satyaki · — | ~50 |
-| BHU_A | Bhurishravas · — | ~70 |
+| BHU_A | Bhurishravas · — | ~54 |
 | VSK_A | Vishoka · — | ~50 |
 | DJY_A | Durjaya · — | ~54 |
 | DMK_A | Durmukha · — | ~54 |
@@ -3849,8 +3849,8 @@ Written by `tools/check_continuity.py`. Do not edit. For each finished sequence:
 | ASW_B | Ashvatthama · War | ~55 |
 | JYD_B | Jayadratha · War | ~53 |
 | SYK_A | Satyaki · — | ~50 |
-| BHU_A | Bhurishravas · — | ~70 |
-| BHU_B | Bhurishravas · Sitting on the arrows | ~70 |
+| BHU_A | Bhurishravas · — | ~54 |
+| BHU_B | Bhurishravas · Sitting on the arrows | ~54 |
 | DRB_A | Satyaki Driver · — | ~51 |
 
 **Places:**
