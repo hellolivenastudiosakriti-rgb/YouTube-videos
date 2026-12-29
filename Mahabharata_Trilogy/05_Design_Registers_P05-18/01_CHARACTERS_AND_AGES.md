@@ -1,4 +1,4 @@
-# 01 · Characters, ages and looks · Parvas 5–7, Films 2A and 2B
+# 01 · Characters, ages and looks · Parvas 5–8, Films 2A, 2B and 3A
 
 What this file is for:
 - who is on screen in the 180 cards of the Udyoga, and in which LOOK;
@@ -10,7 +10,7 @@ The full list with every card is `generated/P05_G1_CHARACTER_APPEARANCES.md`. Th
 Marks: **CE** = said by the verse given. **[DESIGN]** = our choice where the CE is silent. **NOT CE** = star or Appendix passage.
 
 
-**Three parts:** Part I is Parva 5 (Udyoga) and Part II is Parva 6 (Bhīṣma): Film 2A. Part III is Parva 7 (Droṇa): Film 2B.
+**Four parts:** Part I is Parva 5 (Udyoga) and Part II is Parva 6 (Bhīṣma): Film 2A. Part III is Parva 7 (Droṇa): Film 2B. Part IV is Parva 8 (Karṇa): Film 3A.
 
 ---
 
@@ -606,3 +606,163 @@ Banners, 7.80 (Sañjaya names nine, and Arjuna's as the tenth: 7.80.28–29). Th
 | Ghaṭotkaca | a red-headed vulture | 7.131.28; 7.150.15 |
 
 **A fourth lion.** Bhīma, Aśvatthāman (the tail), Bṛhadbala, and now Sātyaki. Bhīma's lion walks, all gold; Sātyaki's sits, white-bodied with a golden mane [the poses and the white: DESIGN].
+
+---
+
+# PART IV · Parva 8 (Karṇa), Film 3A
+
+All cards with every name: `generated/P08_G1_CHARACTER_APPEARANCES.md` (166 cards, KA-01-01 to KA-09-19). Section numbers go on from Part III.
+
+## 23. The count
+
+| | Count |
+|---|---|
+| Characters and groups in the 166 cards | 69 |
+| …with a sheet or a crowd entry before this parva | 58 |
+| …new, and now in the Cast and Look Bible | 7: Suṣeṇa, Satyasena, the king of the Pāṇḍyas, the brāhmaṇa of the calf, the foot-soldiers of the south, Bhīma's elephant, the calf |
+| …only in told tales (series 3A gets the sheets) | 4: the lords of the three cities, the crow and the swans, Balāka, Kauśika |
+| Only spoken of, never seen in this parva | Kuntī, Rādhā, Abhimanyu, Bhīṣma, Droṇa; Draupadī comes back in finished shots only |
+
+The busiest: Karṇa (120 cards), Arjuna (118), Kṛṣṇa (75), Bhīma (56), Duryodhana (52), Yudhiṣṭhira (38), Śalya (36).
+
+**What this means for the film.**
+
+- **It is a film about two cars.** On each car stand two men who talk: Arjuna and Kṛṣṇa, Karṇa and Śalya. Cast the four as two couples and rehearse them as couples. In 63.71–72 the four pairs of eyes meet; everything before is the way to that shot.
+- **Śalya has the best comic part and one of the saddest turns of the war.** He speaks in 17 cards. He begins with three folds on his brow (23.19) and ends on an empty car (67.35).
+- **Kṛṣṇa speaks most often** (25 cards), but to Karṇa only once: at the wheel (67.1–5), and all he says is about the dice hall.
+- **Karṇa has more laughter in this parva than anybody:** at Nakula (17.91), at Yudhiṣṭhira (33.36), with his arrows (66.29), with a smile to Śalya (63.73). He weeps twice (63.1; 66.60).
+- **There is no woman on the field.** The women of the house appear only in the room of the telling (3.2–8; 69.41–43). Draupadī and Kuntī are names in men's mouths. The film should feel this absence: one finished shot of Draupadī in the hall (KA-01-01), and nothing more until 3B.
+
+## 24. The year, the ages, and who falls
+
+Everything from the night after Droṇa's death (8.1.1) to the blind king's fall (8.69.43) is story year 55: two days, two nights. "Today it is seventeen days" is said by Kṛṣṇa (51.2); no other date.
+
+| Who falls | Age | Where |
+|---|---|---|
+| Kṣemadhūrti, king of the Kulūtas, on his elephant | ~50 [DESIGN] | day 16 (8.8.41–44) |
+| Vinda and Anuvinda, two Kekayas on the Kuru side | ~40 [DESIGN] | day 16 (8.9) |
+| Citrasena; Citra | ~45 [DESIGN] | day 16 (8.10) |
+| Daṇḍadhāra; Daṇḍa, his brother | ~50 [DESIGN] | day 16 (8.13) |
+| the king of the Pāṇḍyas | ~45 [DESIGN] | day 16 (8.15.40–42) |
+| Satyasena, a brother of Suśarman (not Karṇa's son) | ~45 [DESIGN] | day 16 (8.19.16) |
+| **Satyasena, Karṇa's son** | ~24 [DESIGN] | day 17, morning (8.32.49–50) |
+| the brothers who come against Bhīma | ~54 | day 17 (8.35.7–17) |
+| Suketu, son of Citraketu | ~35 [DESIGN] | day 17 (8.38) |
+| **Suṣeṇa, Karṇa's son** | ~27 [DESIGN] | day 17, about noon (8.53.10–11) |
+| **Duḥśāsana** | ~54 | day 17, afternoon (8.61) |
+| ten more brothers | ~54 | the same hour (8.62.1–5) |
+| **Vṛṣasena, Karṇa's eldest son** | ~30 | the same hour (8.62.60–61) |
+| **Karṇa** | ~59 | day 17, late afternoon (8.67.24–33) |
+
+**Two men have one name on two sides of a night.** Satyasena of Trigarta throws the spear that makes the goad fall (19.12–14); Satyasena, Karṇa's son, guards his father's wheel (32.40). The film names only the son. The other stays "one of the brothers of Suśarman".
+
+**The CE knot about Suṣeṇa.** He falls at 53.10–11 and is named again at 60.4–6 and 65.28. The film follows chapter 53, where his father looks at him, and gives the later arrows to other men of the line.
+
+## 25. What the CE says about bodies and faces in this parva
+
+| Who | CE facts | Verse |
+|---|---|---|
+| Karṇa | forearms of iron, long arms, a broad chest, very straight; proud, a hero, dear to look at | 8.50.59–60 |
+| | "the best of the givers of the world", swift, strong of body, in no way to be thought little of | 8.50.57–62 |
+| | a face like a lotus, bright as the moon (told when it falls) | 8.67.37; 8.68.51 |
+| | like the best gold, like a burning fire; his gold armlets still bright when he lies on the ground, "like a tree with new shoots"; "splendour does not leave him, though the life is gone" | 8.68.41–43 |
+| | red sandal paste on the limbs, like Arjuna | 8.63.15 |
+| | a thick, wide chest | 8.66.38 |
+| | he presses hand with hand and looks at the king, breathing like a snake | 8.22.7–9 |
+| | in front of Yudhiṣṭhira he laughs, and touches his shoulder with his hand | 8.33.36 |
+| | the feet he will not wash until the day it is done | 3.243.15; 8.5.76; 8.46.38 |
+| Arjuna | on the palms drawn arrows and a bow with an arrow; on the soles arrows and banners | 8.49.95 |
+| | a great sweat, and a great thought: how will this be? | 8.50.47 |
+| | big hands with scars; they do not sweat, do not tremble (Karṇa says so: he is wrong) | 8.57.39 |
+| | hair bound up in a white cloth, without any fear, like the mountain of sunrise with the light on its head | 8.66.19 |
+| Yudhiṣṭhira | eyes red with anger; "Karṇa, Karṇa, you who see in vain" | 8.33.10–11 |
+| | when the mail is off: jewels on the body, "like the night sky without a cloud" | 8.33.30 |
+| | he goes quickly, as if ashamed | 8.33.40 |
+| | he lies on a bed of gold; gets up when he sees their faces | 8.45.70; 8.69.10–11 |
+| Bhīma | an arrow in the middle of the brow, carried like a proud rhinoceros its horn | 8.11 |
+| | with bow, mace, bare feet on the earth, laughing | 8.35.24 |
+| | red to the elbows; people shut their eyes | 8.61.8–10, 17 |
+| Nakula | a bow round his neck: like the moon in its ring; like a white cloud with a rainbow | 8.17.92 |
+| | he goes away in shame, hot with pain, "like a snake put in a jar" | 8.17.96–97 |
+| Duḥśāsana | forearms of iron, long arms, bright as sun and fire, tawny, **good to look at**, on the shoulder of a great elephant | 8.31.19 |
+| Śalya | makes three folds on his brow, shakes his hands again and again, rolls red eyes | 8.23.19–20 |
+| Aśvatthāman | arrows come from his quiver, bow and string, from his fingers, arms and chest, from mouth, nose, eyes, ears, from every pore | 8.12.29–31 |
+| | smiles; thinks about it; gives no answer | 8.39.34 |
+| | presses the king's hand with his hand | 8.64.20 |
+| Duryodhana | eyes full of tears, sighing again and again; he looks into his own wrong way "with his mind"; "Ah Karṇa! Ah Karṇa!" | 8.68.2, 13, 32 |
+| | his mail split, he falls senseless on the seat; Kṛtavarman comes for him | 8.20.30–31 |
+| Satyasena (son) | a face like the moon, good to look at still, like a lotus off its stalk | 8.32.50 |
+| Vṛṣasena | tall as a śāla tree in full flower | 8.62.61 |
+| The Pāṇḍya | long round arms with sandal, gold, pearls; a full-moon face, long copper eyes, a high nose, earrings | 8.15.41–42 |
+| Dhṛtarāṣṭra | falls like an elephant whose mind is gone; "a bird whose wings are cut", that boys let go for fun; at the end he falls again, and sits silent | 8.3.1; 8.5.53–55; 8.69.41–43 |
+| Gāndhārī | falls senseless twice, at the beginning and at the end | 8.3.4; 8.69.41 |
+| the women of the house | tremble like plantain trees in the wind | 8.3.6 |
+
+**Two men have the same arms.** "Forearms of iron" (*ayoratni*) is said of only two people in the whole CE, and both on this day: Duḥśāsana (31.19) and Karṇa (50.60). Both are "good to look at", and both fall between the same noon and the same sunset. The film does not say it; the costume may: one kind of bronze arm-guard, worn by these two only [DESIGN].
+
+**One sentence has no owner.** "He made a human feeling in his heart" (62.16). The CE does not say what it is. Give the actor the two verses before (the king's burden, 62.14; his own son riding into the fire, 62.15) and let him play it without help.
+
+## 26. Which LOOK in which cards
+
+| Who | LOOK | Cards |
+|---|---|---|
+| Karṇa, the night without sleep | **KRN_NM** (new) | KA-01-01, 01-13, 01-14, 03-03, 03-04 |
+| Karṇa, the water of the command | **KRN_S** (new) | KA-01-15 |
+| Karṇa, both days | KRN_W | KA-01-16 to 02-11, 03-01, 03-05 to 09-04 |
+| **Karṇa, after the mail has fallen** | **KRN_X** (new) | KA-09-04 (second half) to 09-18 |
+| **Karṇa, a pupil on Mahendra, year 17** (12.2.8–14: before the arena) | **KRN_R** (new): a black antelope skin over the born armour | KA-04-11, 04-13 |
+| Arjuna, both days | ARJ_H | KA-02-02 to 09-01 |
+| **Arjuna in the white cloth** | **ARJ_WC** (new) | KA-09-02 to 09-18 |
+| Kṛṣṇa | KRS_C | all days; **a clean strip of cloth on the left upper arm from KA-02-15 (19.13), one on the right from KA-05-08 (37.7)** [the cloths: DESIGN] |
+| Yudhiṣṭhira | YUD_H | KA-01-16 to 05-01 |
+| **Yudhiṣṭhira on the golden bed** | **YUD_BD** (new) | KA-06-06 to 07-04, 09-17; for 09-18 he puts a white cloth on and takes his car |
+| Duryodhana | DUR_E on the field; DUR_NM by night | **the tied mail is gone:** on day 16 a spear splits an ordinary mail (20.30). Droṇa's knot was undone on the evening of his death [DESIGN] |
+| Duḥśāsana | DUH_B by night; DUH_C | KA-01-01; KA-04-15, 08-04, 08-05 |
+| Śakuni | SHK_B | all |
+| Śalya | SHL_B; **from KA-03-17 a driver's short upper cloth over the mail, reins and whip** [DESIGN] | KA-03-07 on |
+| Aśvatthāman | ASW_B; **from KA-02-07 the jewelled helmet-ornament is broken (15.37–38); the jewel he was born with is whole** | |
+| Karṇa's sons | VRS_A, SHN_K, STS_K | KA-04-17 to 08-08 |
+| Draupadī's sons | UPP_PRA, UPP_SUT, UPP_SKR, UPP_STN, UPP_SSN | see §28 |
+| Bhīma; Viśoka | BHM_H; VSK_A | |
+| Dhṛtarāṣṭra; Sañjaya; Vidura; Gāndhārī | DHR_C; SNJ_B; VID_B; GAN_B | the telling |
+| Rāma Jāmadagnya | PRM_A | KA-04-11 |
+| Indra; Brahmā; Śiva; the Sun | IND_B; BRM_A; SHV_B; SUR_A | the sky in KA-08-11, 08-12; the Sun also KA-03-17 and 09-14, as light only |
+
+## 27. The new people of this film
+
+| ID · LOOK | Who | Design (CE first) |
+|---|---|---|
+| CH_SUSHENA · SHN_K | Karṇa's son, one of two at his wheels (32.40) | CE: he cuts Bhīma's bow, is called by name ("Ah, Suṣeṇa, you are dead!") and lives, because his father cuts the arrow (32.46–53); at noon Uttamaujas kills him, and Karṇa looks (53.10–11). [DESIGN]: twenty-seven, round quiet face, his father's eyes |
+| CH_SATYASENA · STS_K | the other one | CE: falls in the middle of his friends; "like a lotus off its stalk" (32.49–50). [DESIGN]: twenty-four, lean, a first beard, his father's smile when he gives |
+| CH_PANDYA_KING · PNY_A | lord of Malaya, king of the southern hills | CE: he cannot bear to be compared with Bhīṣma, Droṇa, Karṇa, Arjuna (15.4); "asked with sweet words and a smile" to fight (15.12); on a dead man's elephant he laughs "You are dead!" and breaks the helmet-ornament (15.35–38). [DESIGN]: forty-five, dark, glad |
+| CH_CALF_BRAHMIN · CBR_A | he whose cow's calf Karṇa killed by mistake | CE: elephants, servants, fourteen thousand cows, a rich house, everything: "he does not want it" (29.34–36); then one quiet sentence (29.37–39). [DESIGN]: sixty, thin, a voice that never rises |
+| X_SOUTH_FOOT | the foot-soldiers of the south | CE 8.8.14–18, word for word: broad chests, long arms, tall, good to look at; wreaths; reddened teeth; cloths of many dyes; fragrant powder; swords, nooses; Āndhras with long hair and quivers. **The most beautiful crowd of the war. Dignity and pride, no comedy** |
+| CR_ELEPHANT_BHIMA | the elephant of day 16 | see `04` §V |
+| CR_HOMA_CALF | the calf | see `04` §X |
+
+## 28. Draupadī's five sons get their faces
+
+They die in 10.8, two nights after this parva. Until now they were a row. The CE gives each of them something to do here; use it, one minute each at the most.
+
+| Son | What he does | Card |
+|---|---|---|
+| Prativindhya, son of Yudhiṣṭhira | kills King Citra (10); later calls out to Aśvatthāman (39) | KA-01-19, 05-11 |
+| Sutasoma, son of Bhīma | on bare ground with a sword the colour of beryl and an ivory grip, twenty-four turns; it breaks; he jumps back six steps and throws the half that is left (18.27–35) | KA-02-12 |
+| Śrutakarman, son of Arjuna | kills King Citrasena and then runs at the whole of his force (10.1–16) | KA-01-19 |
+| Śatānīka, son of Nakula | loses his horses, throws a mace, breaks the other's car; both go away on foot, **looking back at each other** (18.12–15); stands against Vṛṣasena, "a youth against a youth" (53.7); is struck beside his father (62.53) | KA-02-12, 07-10, 08-08 |
+| The fifth, son of Sahadeva: in this parva he is called **Śrutakīrti** (Look Bible: CH_SHRUTASENA) | stands beside his brother against Citrasena (10.4); takes Sutasoma on his car (18.36); **takes the beaten king on his car** (33.44) | KA-01-19, 02-12, 05-02 |
+| **All five** | they lift their uncles out of the Karṇa-ocean with cars like boats (60.22) | KA-08-03 |
+
+→ Give each a small sign the audience can keep (Continuity Bible 05): Prativindhya looks before he speaks; Sutasoma hums; Śrutakarman counts his arrows; Śatānīka looks back; the fifth, the youngest, always has room on his car [the signs are DESIGN; his car is CE].
+
+## 29. Those who know
+
+Two men on the field know whose son Karṇa is: he himself and Kṛṣṇa (5.138–144). A third lies on his bed of arrows (6.117.9). In Hāstinapura Sañjaya has told the blind king all that was said on that car (5.138–141), and the king says it without noticing: "his *brother* Bhīmasena" (5.69). Yudhiṣṭhira, Arjuna, Bhīma, the twins do not know; nobody has told Duryodhana or Śalya.
+
+| Moment | What the one who knows does | Card |
+|---|---|---|
+| Karṇa lets Nakula go | "remembering Kuntī's word" (17.95): the CE says so | KA-02-10 |
+| Karṇa touches Yudhiṣṭhira's shoulder and calls him "son of Kuntī" (33.36–39) | the CE gives no reason. **The film gives none either:** the hand stays a moment too long | KA-05-02 |
+| Arjuna: "you will comfort Kuntī, full of joy" (63.82) | Kṛṣṇa: silent, face held | KA-08-14 |
+| "Look at him" (69.18) | Kṛṣṇa looks at Yudhiṣṭhira, not at the dead man | KA-09-17 |
+| The king looks at the dead man (69.29–31) | his eye goes to the feet and stays [BRIDGE; 12.1.41–42] | KA-09-18 |

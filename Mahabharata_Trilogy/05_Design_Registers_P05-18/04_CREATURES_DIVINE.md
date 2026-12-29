@@ -1,9 +1,9 @@
-# 04 · Horses, divine beings, creatures and omens · Parvas 5–7, Films 2A and 2B
+# 04 · Horses, divine beings, creatures and omens · Parvas 5–8, Films 2A, 2B and 3A
 
 What this file is for: everything that is not a plain human being, with the CE words that fix its look. Beings that already have a sheet in `../05_Design_Registers_P01-04/04_CREATURES_DIVINE.md` keep it.
 
 
-**Three parts:** Part I is Parva 5 (Udyoga) and Part II is Parva 6 (Bhīṣma): Film 2A. Part III is Parva 7 (Droṇa): Film 2B.
+**Four parts:** Part I is Parva 5 (Udyoga) and Part II is Parva 6 (Bhīṣma): Film 2A. Part III is Parva 7 (Droṇa): Film 2B. Part IV is Parva 8 (Karṇa): Film 3A.
 
 ---
 
@@ -278,3 +278,74 @@ A wood of birds at Droṇa's array; crows in thousands who **play** before Arjun
 | E16 The camp that does not greet | 50.1–14 | nothing supernatural: no drum, no conch, no lute; men turn away their faces | DR-05-12 |
 
 **Restraint.** Only E13's rivers and E14's crows are seen in full. E16 is the most terrible of them all and has no effect in it at all.
+
+---
+
+# PART IV · Parva 8 (Karṇa), Film 3A
+
+## U. Horses: two white teams
+
+| Team | CE | Rule |
+|---|---|---|
+| Arjuna's | white as snow and conches, nets of gold, pearls, gems (55.3); swift as mind (22.48) | the team of 1A to 2B |
+| Karṇa's | white (26.58; 63.4, 15); swan-white (34.3) | shorter, rounder, dark eyes; Arjuna's have light eyes and long manes [DESIGN]. **In 63.4 even the armies wonder: two suns, four and four white horses** |
+| both | they neigh at each other (63.70) | the only "word" that passes between the two cars before the first arrow |
+| Vṛṣasena against Nakula | Nakula's white Vānāyu horses with gold fall (62.22) | sound and dust only |
+| Dhṛṣṭadyumna's | dove-coloured (32.5) | as in 7.22 |
+| Yudhiṣṭhira's, evening of day 17 | ivory white with black tails (69.26) | his team of 7.22; rested and bathed |
+
+**Horses that kneel.** Three times in one day, one kit (`05` K41):
+1. Sunrise: Karṇa drives out, and his horses fall (26.36).
+2. Late afternoon: Kṛṣṇa's feet press the car down, and Arjuna's horses go on their knees (66.11).
+3. The wheel: Karṇa's horses pull and cannot (66.59) [the pulling: DESIGN].
+
+And one tale: when the Great Lord mounts the car of the gods, the horses "went to the ground with their knees" (24.110): the same words as 66.11. One shot, filmed once, used in the series and in the film.
+
+**Hands on horses.** Kṛṣṇa gets them to roll and rest while the brothers quarrel (50.37). Śalya is the best at what horses think (22.54–56): let him be gentle with them, and only with them [DESIGN].
+
+## V. Elephants
+
+- **CR_ELEPHANT_BHIMA** (8.21–24, 8.38–42): a great elephant, dressed well; Bhīma on him with a lance, a fine crest on his helmet, bright as the noon sun: "like the house of the eastern mountain with the sun on it". Kṣemadhūrti comes on his own. Two hills, circles, raised trunks, flags in the wind, men shouting for joy. Bhīma jumps down before his elephant falls (8.42): cut on the jump.
+- Daṇḍadhāra's elephant, white as the top of a snow mountain, dressed in gold (13): Arjuna is called from the south to meet it.
+- The lordless elephant the Pāṇḍya climbs (15.35): it comes to him by itself, fast, well dressed, with an empty seat. He goes up "as a lion a mountain peak".
+- Duḥśāsana sits on a great elephant at the back of the array (31.19). When we meet him in the afternoon he is on a car.
+- Elephants with *mleccha* riders (17; 31.22): people of the hills and coasts, played with dignity, no names shouted at them.
+- As always: silhouettes, bells, one eye. No wound close.
+
+## W. Divine beings
+
+| Who | CE | Rule |
+|---|---|---|
+| **The Sun, Karṇa's father** | Karṇa stands before him in the morning (26.9); in the sky all the Ādityas are on Karṇa's side (63.39), and the CE gives them **no word**; at the end the lord Vivasvat, "who has pity on his own", touches the body with his red hands and goes to the western sea, wishing to bathe (68.38) | no face, no voice. In the morning the light on his eyelids; in the last shot the light leaves the feet last: legs, breast, face, and then the earth |
+| Indra | in Karṇa's memory: a worm that bores into his thigh (29.4–5); over the duel: he bows to the Grandfather and asks for a **draw** (63.48–49) | IND_B; a father who asks that nobody's son should win |
+| Brahmā and Śiva | "victory is certain, for him whose name is Victory"; "let Karṇa have the best worlds" (63.50–56) | seen from below, small, very far; two voices that finish each other's sentence |
+| The two parties of the world | the sky with its stars and the Ādityas, asuras, birds, small snakes for Karṇa; the earth, rivers, seas, mountains, trees, herbs, gods, seers, the great serpents for Arjuna (63.32–42) | **no crowd scene of gods.** The sky above Karṇa grows a shade darker and shows stars by day; the grass leans towards Arjuna; eight seconds [DESIGN] |
+| "The sky is for Karṇa, the earth is for Arjuna" (63.32) | two hours later the earth takes Karṇa's wheel | the audience should be able to think of it by itself |
+| Voices, flowers | the gods rain flowers (63.60); again at the first weapons, sweet-smelling, on a kind wind (64.18) | one flower on each car |
+
+**The light** (67.27): bright, out of the body, into the sky, seen by **all** men. Not a soul with a shape: a warmth that goes up through dust, and every face on the field, friend or enemy, is lit from above for two seconds. It does **not** go into the sun (star \*1162).
+
+## X. Creatures that carry a scene
+
+| Creature | CE | Rule |
+|---|---|---|
+| **The ape on the banner** | Suśarman hits him: he roars, "frightening", and the whole army stands still without a movement (37.8–10); Viśoka sees him climb the pole and look round (54.26); he leaps on Karṇa's banner with nails and teeth, "like Garuḍa on a snake" (63.68) | cloth and gold until 37.8. The first roar is a sound out of an open painted mouth. In 63.68 a shadow leaps from one pole to the other |
+| **The girth-rope** | "like the noose of Time", made of iron, with bells, it throws itself at the ape (63.69) | the two banners fight before the men do: two shadows on the ground |
+| **CR_ASHVASENA** | a great snake, son of the mother who was killed in Khāṇḍava, in the shape of an arrow (66.21–23); Arjuna: "Who is this who comes by himself into Garuḍa's mouth?" (66.22); he goes up into the sky; six arrows; he falls (66.24) | he does not speak to Karṇa. One sentence only, and to Kṛṣṇa: "Know me, whom he wronged by my mother's death" (66.21, sense). We see: a crooked line in the air, going up from the fallen diadem; Kṛṣṇa turns his head |
+| **CR_HOMA_CALF** | (29.33) | bell, grass, silence. Never hit in the picture, never lying there |
+| The worm | Indra (29.4–5) | one dark leg under a cloth; Karṇa's face, which does not change; a tear of pain that he does not let fall on his teacher |
+| **The crow and the swans** | the Vaiśya's children feed the crow with leftovers; swans like Garuḍa; a hundred and one flights; the sea; "What is the name of this flight, crow, in which your wings touch the water again and again?"; the swan carries him home (28.9–54) | series: real birds, no human faces on them |
+| Birds of the good omen | blue jays, woodpeckers, curlews (50.43) | from left to right round the car, small |
+| Kites, vultures, crows | go before Arjuna's car (50.45); sit in thousands and talk (31.43) | at the edge of the frame |
+| Night on the field | yakṣas, rākṣasas, piśācas, wild beasts (21.42) | eyes and sound |
+
+## Y. The omen kit of this parva
+
+| Set | CE | Signs | Card |
+|---|---|---|---|
+| E17 The car goes out | 26.33–38 | the earth moves and groans; seven planets come out of the sun; meteor; the quarters burn; dry thunderbolts; hard winds; deer and birds go round the army the wrong way; **the horses fall**; a rain of bones; weapons glow; banners shake; the animals weep | KA-03-18 |
+| E18 "There comes that car" | 31.39–44 | dust up to the sky; the earth shakes under wheels; a headless cloud over the sun; herds in all quarters look at the sun; birds of prey in thousands facing them; **Karṇa's own arrows glow and his banner trembles** | KA-04-16 |
+| E19 Clean quarters | 50.43–46 | all the sky without a stain; blue jays, woodpeckers, curlews to the right; male birds, happy, call him to hurry | KA-07-03 |
+| E20 After him | 68.47–50 | rivers stand still; a dim sun goes down; a planet, slanting, the colour of fire and sun, "son of Yama"; the sky cracks; the earth roars; quarters with smoke; the seas stir; Jupiter presses Rohiṇī; no quarter can be known; a meteor | KA-09-15 |
+
+**Restraint.** E17: only the horses and the shaking banners are seen in full. E18 is all in Śalya's words: he is the one who frightens. E19 is the only good omen of the film. E20: **the rivers stand still** in one long shot of the Hiraṇvatī, and one planet nobody has seen before.

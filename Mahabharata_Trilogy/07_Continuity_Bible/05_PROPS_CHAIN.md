@@ -120,7 +120,7 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | two arrows, side by side | 4.48.6, `P2C06S53-03` | the ground before Droṇa's feet | they stay in the earth when the army rolls; nobody pulls them out |
 | Karṇa's arrow in the rail | 4.49.20, `P2C06S56-08` | Uttara's chariot, left of his hand | it stays there until they are home (4.62–4.64; the chariot is not seen in B40) [DESIGN] |
 | Indra's vimāna Sudarśana | 4.51.3–7, `P2C06S58-02` | Indra | a palace on golden pillars, in the sky over the plain until 4.59.39 |
-| the string of Gāṇḍīva | cut 4.54.6, `P2C06S63-04`; a new one 4.54.8, `P2C06S63-07` | Arjuna; Uttara hands him the new one [DESIGN] | cut three times in the whole epic: Aśvatthāman (4.54.6), Droṇa (7.66.12), Karṇa (8.66.53). Always the same close-up and the same silence. Indra's string "does not age" (3.165.14); it can be cut |
+| the string of Gāṇḍīva | cut 4.54.6, `P2C06S63-04`; a new one 4.54.8, `P2C06S63-07` | Arjuna; Uttara hands him the new one [DESIGN] | cut three times in the whole epic: Aśvatthāman (4.54.6), Droṇa (7.66.12), Karṇa (8.66.53); once more it snaps by itself, drawn too far (8.65.32). Always the same close-up and the same silence. Indra's string "does not age" (3.165.14); it can be cut |
 | Kṛpa's armour in pieces | 4.52.13, `P2C06S59-06` | the grass of the north | bronze scales, not one spot of blood; for the war he has a new one [DESIGN] |
 | Droṇa's banner and armour, cut | 4.53.69, `P2C06S62-05` | Droṇa | the golden altar hangs; whole again when he comes back (4.58.1) [DESIGN: a second chariot of the army] |
 | Karṇa's second quiver | 4.55.18–19, `P2C06S65-02`, `-03` | Karṇa | the first drops over the rail when its strap is cut; the arrow that opens Arjuna's fist comes from the second |
@@ -219,6 +219,36 @@ The full design is in `../05_Design_Registers_P05-18/02_PROPS_WEAPONS_CHARIOTS.m
 | the reins of the last evening | 7.173.106 | Kṛṣṇa | white leather, now grey |
 
 **What does not exist in this film:** Kṛṣṇa's discus before the sun · a conch blown over Yudhiṣṭhira's word · "man or elephant" · a cup of water refused to Abhimanyu · the banners' list of an appendix (App. I no. 5) · a peacock feather, a flute.
+
+## 3D. Things of Film 3A, Parva 8 (Karṇa)
+
+The full design is in `../05_Design_Registers_P05-18/02_PROPS_WEAPONS_CHARIOTS.md`, Part IV.
+
+| PROP | FROM – TO | WHO HOLDS IT | LOCKED LOOK |
+|---|---|---|---|
+| the jars of the command | 8.6.36–38 | brāhmaṇas | gold, earth, horns of elephant, rhinoceros and great bull; the linen on the seat. The three jars of 2A and 2B again [DESIGN] |
+| **Karṇa's car** | 8.7.7 – 8.68.7 | Rāma's gift (8.26.56–58) | tiger skin, silent axle, white horses, white flag on day 16; the banner falls at 8.67.14–15; Śalya drives it off |
+| **the spare cars** | asked for 8.22.50–53; promised 8.22.59–60 | nobody | ten empty cars behind him at sunrise, fewer at each return, none in the last hour [DESIGN] |
+| **the gold tube, the sandal powder** | case seen in 2A (`P2C07S44-05`); 8.27.57–58; 8.66.5–6 | Karṇa | he opens it once in the morning; yellow on his fingers all day; in the evening it lies open [DESIGN] |
+| Kṛṣṇa's goad | falls 8.19.14; he takes it up again 8.19.15 | Kṛṣṇa | the plain goad of 2B; from here a little blood-dark cloth round its grip [DESIGN] |
+| the ornament of Aśvatthāman's helmet | 8.15.37–38 | dust | jewels, gold, cloth, garlands; a boy among the soldiers finds one pearl [DESIGN] |
+| **the bow round a neck** | 8.17.91–96 | Karṇa lays it, Nakula takes it off himself [DESIGN] | Nakula's own bow with the three golden suns (4.38.23), strung |
+| Sutasoma's sword | 8.18.27–35 | broken; one half thrown | colour of beryl, ivory grip |
+| Yudhiṣṭhira's gold mail | falls 8.33.29 | the earth | "a cloud with lightning, torn from the sun by the wind". Nobody brings it back; afterwards a plain one [DESIGN] |
+| the bed of gold | 8.45.70 – 8.50; 8.69.10 | the king | see `04` §3D |
+| **the sword in the tent** | drawn 8.49.1; put back, drawn again 8.49.88–91; put away 8.50 | Arjuna | the one of 1.205, plain hilt; nobody outside hears it |
+| the water on the palms | 8.50.47 ↔ 8.57.39 | Arjuna | clear drops along the drawn arrow (8.49.95) |
+| the arrows left on Bhīma's car | 8.54.14–16 | Viśoka counts them | sixty thousand, more than six oxen can draw |
+| **the diadem** | 3.165.13 – 8.66.16 | Arjuna; the ground | falls burning, like the sun from the western hill. The CE does not say who picks it up: we do not go back to it [check Parvas 9 to 18] |
+| **the white cloth** | 8.66.19 – 8.69.43 | round Arjuna's hair | plain, no gold; we do not see where it comes from |
+| **Karṇa's helmet, earrings, mail** | fall 8.66.32–33 | the ground | the same lens as for the diadem. What stays: the armlets (8.68.42) |
+| the new string | 8.65.34; 8.66.54 | Arjuna | see `P2C06S63-07` |
+| **the wheel** | sinks 8.66.42, 59 | one of the two hind wheels of Karṇa's car [hind: DESIGN] | framed so that nobody can say left or right |
+| the banner with the girth-rope | 4.50.15 – 8.67.14–15 | — | falls without a bell |
+| **the last arrow** | 8.67.16–24 | Arjuna | iron, broad head, three cubits, six feathers |
+| two conches in nets of gold | 8.68.55–57 | Kṛṣṇa, Arjuna | white as snow, kissed, blown at the same moment |
+
+**What does not exist in this film:** Karṇa's wheel torn out of the ground with the earth on it · "the left wheel" · lamps on his field · a snake that asks him for a second shot · an unarmed Karṇa · a gold tooth given to a beggar · Kṛṣṇa speaking of Abhimanyu or the lac house at the wheel · Duḥśāsana's arm torn off, a mouth red with blood, Draupadī washing her hair · dice in the picture · a peacock feather, a flute.
 
 ## 4. Never on screen in any part (not in the CE)
 

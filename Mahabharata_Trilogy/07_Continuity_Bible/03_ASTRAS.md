@@ -54,12 +54,10 @@ An astra is a weapon released by mantra. The object on the string can be a plain
 | **the Dānavas' crafts** | Nivātakavacas | rains of rock, water, fire, wind, then darkness (3.168) | always from all sides at once, never from one hand: that is how the audience knows māyā from an astra |
 | **the gandharva's māyā** | Aṅgāraparṇa, Citrasena | "melts like foam" before one who knows astras (1.158.24) | a shimmer that goes flat |
 
-## 4. WAR SLOTS (Film 3A, to be read in the CE before they are drawn)
+## 4. WAR SLOTS (the night of Film 3A, to be read in the CE before they are drawn)
 
 | ASTRA | BOOK | WHAT WE HOLD NOW |
 |---|---|---|
-| Karṇa's serpent arrow; the Bhārgava weapon | Parva 8 | only the sound slot `SFX_ARROW_SERPENT` |
-| the last arrow, Añjalika | Parva 8 | only the sound slot `SFX_ARROW_ANJALIKA` |
 | the two Brahmaśiras facing each other | 10.13–10.16 | must grow out of the "seed" of P1C03S40: the same light, let go |
 
 When a slot is filled, first look here for an astra the audience has already seen. An Āgneya in the war is the same Āgneya that burned the gandharva's chariot.
@@ -114,6 +112,29 @@ Three slots are closed here: the Vaiṣṇava weapon, the Śakti, the weapon of 
 | **the last fire weapon** | Aśvatthāman burns a whole army in smoke and dark (7.172.15–34); Arjuna's brahma-weapon makes the dark go out (172.32–33); the two come out without a wound (172.35–39); "All this is false!" (172.42) | the Āgneya of §2 in the largest size of the six films: the horizon is the wall | `SFX_FIRE_INFERNO`; then two conches, one after the other | DR-29-02, 29-03 |
 
 **Two old rules, tested in this film.** Rule 6: nobody shows astras for fun: Droṇa himself breaks it at 7.160.10 ("a small and ugly thing": the unarmed in astras killed by one who knows them) and is called back by the seers (7.164.86–92). And Arjuna's own word of the last night of 2A, "not common men with divine weapons" (5.195.12–15), is the reason why he answers and does not begin.
+
+## 4D. What the Karṇa Parva shows (Parva 8, read in full)
+
+Two slots are closed here: the Bhārgava weapon and the serpent arrow; and the last arrow gets its look. **Rule of this film: in the last hour we look at hands, eyes, feet, strings and wheels, not at lights.**
+
+| WHAT | THE CE SAYS | LOCKED LOOK | LOCKED SOUND | WHERE |
+|---|---|---|---|---|
+| **Aśvatthāman's arrows out of every pore** | from quiver, bow, string, fingers, arms, chest, mouth, nose, eyes, ears, from every pore (8.12.29–31) | he stands quite still, eyes closed; the air round him grows points | one breath in | KA-02-03 |
+| **Arjuna's Indra-weapon** | against the sworn men (8.19.22; 8.37.31) | the look of §2 | the same | KA-02-15; 05-08, 05-09 |
+| **the serpents on the feet** | he binds their feet with the serpent weapon; they stand "as if made of iron"; Suśarman answers with Suparṇa, and the birds eat the snakes (8.37.21–27) | the grass moves in lines; a whole company cannot lift one heel. Then shadows of birds pass over the ground | feet that pull; then wings, no cry | KA-05-09 |
+| **the Bhārgava weapon** | Karṇa wipes his bow, stops his own men with an oath, and joins it (8.45.33–34); burning arrows with heron and peacock feathers cover the army until nothing can be seen (8.45.35–36). Arjuna: "it cannot be struck back in any way" (8.45.46) | iron rain out of a clear sky, straight down, no clouds; every arrow alike, on each one thin line of fire. He himself stands "like a fire without smoke" (8.45.40) | `SFX_BHARGAVA`: a hum that has no beginning; under it many voices that call two names (8.45.44) | KA-06-04 |
+| **the brahma-weapons** | Karṇa against the king's friends (8.33.24–25); Arjuna, called up with the mind (8.65.23–24); both again (8.66.48, 52); Karṇa while he frees the wheel (8.67.8) | the white daylight of §4A, each time smaller. At 8.67.8 only on the back of one hand | see §4A; at the end nearly nothing | KA-05-01; 08-17; 09-06; 09-09 |
+| **what Rāma gave still works** | with the weapon got from Rāma, an Atharvan one of great power, he blows away Arjuna's burning weapon (8.66.1–3) | Arjuna's lightning on every side, and through the middle of it one calm hand | thunder, cut to silence | KA-09-01 |
+| **what Rāma gave does not shine forth** | "the car turning, by the brāhmaṇa's curse, and the weapon got from Rāma not appearing" (8.66.42) | rule 1 of §1 broken: he becomes still, his lips move, and he goes on waiting one second too long | a wind that should come and does not | KA-09-05 |
+| **the one arrow** | "with a snake's mouth, burning, kept very long for Pārtha", born in Airāvata's line (8.66.5–6); in it a snake whose mother Arjuna killed at Khāṇḍava (8.66.21–24) | an arrow of dark iron, its head slightly open; a small yellow cloud of sandal powder; in flight one bend that no arrow has. Afterwards a crooked line in the air that goes up and falls in six pieces | `SFX_ARROW_SERPENT`: a dry breath | KA-09-01 to 09-03 |
+| **Kṛṣṇa's two feet** | he presses the car into the ground; the horses go on their knees (8.66.10–11) | no astra at all: a foot, a board, mud | eight knees | KA-09-02 |
+| **fire, rain, wind** | Arjuna's fire; Karṇa puts it out with Varuṇa's and makes the day dark; Arjuna's wind takes the clouds away (8.67.9–11) | the looks of §2, seen from the wheel: heat on a cheek, drops on the hub, then sun | the same three cues, in fifteen seconds | KA-09-09 |
+| **the last arrow** (*añjalika*) | three cubits, six feathers, "like a ray, the best, of the sun" (8.67.16–18); he speaks a truth over it: tapas, teachers pleased, gifts, friends heard (8.67.19–20) | plain grey iron, broad head. The low sun runs once along the edge [DESIGN]. No glow, no slow motion | `SFX_ARROW_ANJALIKA`: his quiet voice, then the string, then nothing for eleven seconds [DESIGN] | KA-09-10, 09-11 |
+| **the light** | out of the body, bright, into the sky; all men saw it (8.67.27) | not an astra: a warmth that goes up through dust; every face, friend or enemy, lit from above for two seconds. Not into the sun | everybody's breath | KA-09-11 |
+
+**The turn in between.** At 8.66.3 the gift of Rāma obeys him; at 8.66.42 it does not. Nothing has changed but the wheel. Shoot the two moments alike, forty seconds of film apart: the same hand, the same lips [DESIGN].
+
+**A knot, left open:** after 8.66.42 Karṇa still raises a brahma-weapon at 66.48 and 67.8. The CE says at 66.48 that he steadied himself "by force". On screen: he can still do it, but it costs him everything, and it is small.
 
 ## 5. Loss of the astras
 

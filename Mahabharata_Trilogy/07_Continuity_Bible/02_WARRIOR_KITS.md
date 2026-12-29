@@ -43,6 +43,13 @@ His kit grows in five steps. Never show a later step early.
 - **The weapons stir by themselves** (5.47.96–97): untouched, Gāṇḍīva yawns, its string trembles, arrows come out of the quiver again and again, the sword slides from its sheath like a snake from its old skin, fierce voices speak in the banner. Only here; no hand in the frame.
 - **The armour for the war** (5.166.32): divine mail that cannot be cut (Indra's, 3.165), two endless quivers. Look ARJ_H.
 
+**What the Karṇa Parva adds (Parva 8, read in full):**
+- **The string:** on day 17 it snaps by itself, drawn too far (8.65.32); then Karṇa cuts it (8.66.53) and Arjuna has a new one on before he sees it (8.66.54–55).
+- **The diadem** falls at 8.66.16, burning. The Self-born himself made it for Indra (8.66.12–15). It is not named again in this parva. He binds his hair in a white cloth (8.66.19).
+- **The marks in his skin** (8.49.95): on the palms arrows and a strung bow, on the soles arrows and banners. One close shot, with sweat (8.50.47). They go with the bow-scars of 4.2.21.
+- **The last arrow** (8.67.16–18): *añjalika*, three cubits long, six feathers. See `03` §4D.
+- **The ape** roars on day 17 so that an army stands still (8.37.8–10), and leaps on the other banner (8.63.68). Until then he is cloth and gold.
+
 ## 2. Bhīma
 
 | SINCE | FROM WHOM | WHAT | LOCKED LOOK | UNTIL |
@@ -133,11 +140,16 @@ No weapon, ever. What belongs to her is her hair (`01` §2) and three things she
 | 1.126.36 | king of Aṅga | consecrated that day; he stays in plain white cloth that day; crimson and gold after | |
 | 3.294.24–35 | **Indra's Śakti** | a spear as long as a man, one bright vein of lightning in the iron [DESIGN]; it kills one enemy and goes back to Indra | 7.154.51–57: thrown at Ghaṭotkaca; it burns upward and stays among the stars. Three empty hooks and a folded cloth stay on the car [DESIGN] |
 | 4.50.15; 7.80.12–13 | banner | a bright golden elephant girth-rope at the top; it seems to dance in the wind | |
-| 5.61.10 | **an arrow with a snake's mouth**, honoured always with the best garlands | a long narrow case in his house, fresh flowers on it every day [case: DESIGN]. Bhīṣma names it in open court. **A plant for Film 3A** | WAR SLOT, Parva 8 |
+| 5.61.10 | **an arrow with a snake's mouth**, honoured always with the best garlands | a long narrow case in his house, fresh flowers on it every day [case: DESIGN]. Bhīṣma names it in open court. **A plant for Film 3A** | 8.66.5–24: shot once, at the diadem. On the morning of day 17 he opens the case before Śalya (8.27.57–60): **a long gold tube, yellow sandal powder**; the powder stays on his fingers [DESIGN] |
 | 5.61.13; 5.153.25; 5.165.27 | **he lays his weapons down** | in the hall: "I lay down my weapons"; he goes home. Again before Bhīṣma's consecration, and again before the kings. From UD-07-14 on **no weapon in his hand**; the bow lies wrapped in cloth [cloth: DESIGN] | until 7.2.23 |
-| 7.2.23–29 | **he arms for the war** | he asks for each thing by name: bright gold mail set with jewels, helmet like the sun, bows, **sixteen quivers**, swords, spears, heavy maces, a conch with gold work; white horses in gold harness; the lotus-blue banner with the golden girth rope, hung with a garland. Look KRN_W | 8 |
-| 7.114.68; 7.142.12–17 | **the tip of his bow** | the horn tip has a small silver cap; it leaves a clean round mark in the dust of a mail [DESIGN]: Bhīma first, then Sahadeva | later Nakula and Yudhiṣṭhira (Parva 8, WAR SLOT) |
-| 8.22.36; 8.42.52 (WAR SLOT) | the bow **Vijaya** | | only in Parva 8. Rukmin's bow (5.155.5) has the same name and is another bow |
+| 7.2.23–29 | **he arms for the war** | he asks for each thing by name: bright gold mail set with jewels, helmet like the sun, bows, **sixteen quivers**, swords, spears, heavy maces, a conch with gold work; white horses in gold harness; the lotus-blue banner with the golden girth rope, hung with a garland. Look KRN_W | helmet, earrings and mail fall at 8.66.32–33 |
+| 7.114.68; 7.142.12–17 | **the tip of his bow** | the horn tip has a small silver cap; it leaves a clean round mark in the dust of a mail [DESIGN]: Bhīma first, then Sahadeva | **8.17.91:** not the tip but Nakula's own strung bow, laid round his neck. **8.33.36:** Yudhiṣṭhira gets the bare hand |
+| 8.22.36–46; 8.45.33 | the bow **Vijaya** | made by Viśvakarman for Indra; Indra gave it to Rāma, Rāma to Karṇa; "better than Gāṇḍīva"; gold on its back (8.7.7). The same dark horn bow that we have seen all through 2B: only now it gets a name | only in Parva 8. After 8.67.24 the CE does not speak of it; we leave it lying across the empty car [DESIGN]. Rukmin's bow (5.155.5) has the same name and is another bow |
+| 8.26.56–58 | **his car** | the gift of Rāma: tiger skin, an axle without a sound, three golden cases, three silver bamboos, white horses; on day 16 "with the look of the young sun" (8.7.7) | a wheel sinks (8.66.42, 59); the banner falls (8.67.14–15); Śalya drives it away without the banner (8.68.7) |
+| 8.22.50–60 | **the spare cars** | he asks for carts of arrows and cars with fresh horses behind him all day; the king promises. Ten in the morning, fewer at every return, none in the last hour [DESIGN] | nobody speaks of them again |
+| 8.26.9–12 | **Śalya on the driver's seat** | he gets on first; until noon he never turns round, after 8.57.33 he does [DESIGN] | 8.68.6–7 |
+
+**The three things he kept** hang on his car like one row: Indra's spear (gone at 7.154), the weapon from Rāma (it does not shine forth, 8.66.42), the one arrow (gone at 8.66.16). In the last hour three empty hooks, a folded cloth, an open gold tube [DESIGN].
 
 ## 8. Bhīṣma
 
@@ -167,6 +179,8 @@ Two different armours: golden in the Virāṭa battle, white in the war. Do not 
 
 **Aśvatthāman:** the weapon of Nārāyaṇa comes from his father's hands with a warning (7.166.43–50): not in haste, and it never comes twice (7.171.27–28).
 
+**Aśvatthāman in Parva 8:** the Pāṇḍya breaks the jewelled ornament of his helmet (8.15.37–38). It is not the jewel he was born with. From here on a plain helmet [DESIGN].
+
 **Droṇa's gifts:** all the weapons of Rāma Jāmadagnya with their recall (1.121.20–22). **Ekalavya** gives his right thumb (1.123.35–38): his bow hand is never again as fast.
 
 ## 10. Duryodhana and his side
@@ -183,7 +197,10 @@ Two different armours: golden in the Virāṭa battle, white in the war. Do not 
 | Jayadratha | 6.17.29; 7.80.20 | silver boar banner | from Part 2 he has only five tufts of hair (3.256.9) until it grows |
 | Śalya | 6.45.36–42; 7.80.18 | a golden furrow at the top of the banner, like a flame; day 1: an all-iron spear like a snake, then a sword | the spear that ends Uttara |
 | Duryodhana | 7.69.35–40; 7.78 | **the mail that Droṇa ties** | look DUR_M; no joint, one white cord on the breastbone [cord: DESIGN]. Arjuna's arrows fall off it (7.78.1–8); it does not cover the palms (7.78.29) |
-| Vṛṣasena | 7.80.16–17 | a golden jewelled peacock | look VRS_A |
+| Vṛṣasena | 7.80.16–17; 8.62.19 | a golden jewelled peacock, "bright with crystal": a crystal eye in every feather [DESIGN] | look VRS_A; Nakula cuts it down at 8.62.19 |
+| Duryodhana | 8.20.13, 30 | an ordinary mail again; the king's spear splits it, his banner falls | look DUR_E |
+| Duḥśāsana | 8.61.1–5 | bow, driver, car, mail, ornaments, garland: everything goes from him in one verse after another | look DUH_C |
+| Karṇa's sons | 8.32.40–53; 8.53 | bows, small gold mails | SHN_K, STS_K |
 | Bhūriśravas | 6.70.9, 12; 7.80.22–23 | a golden sacrificial post (*yūpa*); a great bow the colours of the rainbow | |
 | the ten commanders | 6.16.33–38 | black deerskins bound over the mail, garlands of muñja grass, a banner each | only on the first morning |
 | Bṛhadbala of Kosala | 6.111.31 | a lion banner: small and silver [DESIGN], never beside Bhīma's | |
@@ -220,6 +237,11 @@ Two different armours: golden in the Virāṭa battle, white in the war. Do not 
 | Abhimanyu, in the wheel | his things go one by one: bow (7.47.31), horses and drivers (7.47.32), sword (cut at the grip by Droṇa) and shield (Karṇa, 7.47.37), a wheel of his own car (7.48.3), a mace (7.48.3–13) |
 | Sātyaki | **day 14:** a great banner with a golden-maned lion, gold flags with gems and coral, a gold-handled umbrella, horses under garlands of gold (7.87.54–58). Never beside Bhīma's lion in one picture [DESIGN]. Otherwise: silver horses (7.22.2); he holds Yudhiṣṭhira's umbrella at the consecration (2.49.13) |
 | Dhṛṣṭaketu | spotted Kāmboja horses (7.22.15–16) |
+| Sutasoma, day 16 | a sword the colour of beryl, with an ivory grip; it breaks, he throws the half (8.18.27–35) |
+| the king of the Pāṇḍyas | bow, a lance like a ray of the sun; at the end a dead man's elephant (8.15.33–40) |
+| Bhīma, day 16 | on an elephant with a lance (8.8.21–30) |
+| Nakula, day 17 | a shield with eight moons and a thousand stars, a sword like the sky (8.62.23, 28) |
+| Yudhiṣṭhira, evening of day 17 | a gold car, ivory-white horses with black tails (8.69.26) |
 
 **The Udyoga's own details:** Nīla of Māhiṣmatī: blue armour, blue weapons (5.163.4) · the five Kekaya brothers on the Pāṇḍava side: all red banners (5.168.13) · Kuru chariots: four horses, one driver for the yoke pair and two for the side horses, gold garlands, a hundred bows on every car (5.152.10–12) · **a war elephant carries seven men**: two with goads, two archers, two swordsmen, one with a spear and a flag (5.152.13–14). Use this crew for every war elephant of 2A, 2B and 3A.
 
@@ -272,6 +294,7 @@ The checker reads every production shot. If one of these things is named beside 
 | the Pāśupata | anyone | `Pāśupata` | 3.38 – 11 |
 | Karṇa's born armour | CH_KARNA | `(innate¦born¦living golden) armour` | 1.104 – 3.294.38 |
 | Indra's Śakti | CH_KARNA | `\bśakti\b` | 3.284 – 7.154 |
+| Karṇa's one arrow | CH_KARNA | `snake-mouthed arrow¦gold tube` | 5.61 – 8.66.24 |
 | the bow named Vijaya | anyone | `bow Vijaya` | 5.155 – 8 |
 | Pāñcajanya | CH_KRISHNA | `Pāñcajanya` | 3.13 – 16 |
 | a peacock feather | CH_KRISHNA | `peacock` | 99 |

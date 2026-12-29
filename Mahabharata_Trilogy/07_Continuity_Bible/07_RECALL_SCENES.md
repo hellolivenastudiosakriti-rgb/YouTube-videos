@@ -73,6 +73,7 @@ CE verses in the last column are the later places that speak of the moment.
 | P1C04S07 | the old father, the sweat, the tears | ADH_B, KRN_B | 5.139.5–12 |
 | P1C04S09-04 | Kuntī's eyes follow one torch | KUN_C | 11.27.6–11 |
 | P1C04S21, S22 | the lac house burns | BHM_B, KUN_C | 5.49.18–20; 8.61.12 |
+| P1C06S07-02, 03 | a snake-mother swallows her son to save him; a broad arrow; the young one slips away in Indra's wind | CR_ASHVASENA, CR_ASHVASENA_MOTHER, ARJ_N | **8.66.21–24** (the arrow has a name after all). Two seconds, no more |
 | P1C05S14-05, 08 | the prince and the dark maiden from the fire | DHD_A, DRP_A | 2.71.38–42; Parva 7 (Droṇa's fear); `P3C05S111`–`S113` |
 | P1C05S26-04, 05, 06 | Arjuna and the bow | ARJ_C | 3.13.103 |
 | P1C06S03-04, 07 | Gāṇḍīva given and strung | VRN_A, ARJ_N | P2C01S02 (unstrung); P3C01S04, S07; P3C10S07 |
@@ -146,8 +147,8 @@ CE verses in the last column are the later places that speak of the moment.
 | P2C06S57-03 | "go round him": the golden water-pot, a white head | ARJ_X, KRP_B, DRO_D | 7.66.31–33 (he goes round Droṇa: "you are my guru, not my enemy") |
 | P2C06S60-05 | wheel against wheel: "do not be angry with us… you first" | ARJ_X, DRO_D | 7.66.1–5 (the day of Jayadratha: he stops before Droṇa again, with folded hands: "as Aśvatthāman is yours to protect, so am I"). Same two-shot, same distance of the wheels |
 | P2C06S63-04 | the string of Gāṇḍīva springs apart; silence | ARJ_X | **7.66.12** (Droṇa cuts it), **8.66.53** (Karṇa cuts it; the next thing is the wheel, 8.66.59). Same lens, same silence; the laugh comes only the first time. Also 7.47.26–28 (Droṇa teaches Karṇa how to cut Abhimanyu's string) |
-| P2C06S65-06 | his hand goes to the place where there was gold | KRN_E | 8.67 (the last arrow) [check when Film 3A is written] |
-| P2C06S67-03 | the arrow that follows a running back, and sinks | DUH_Z, ARJ_X | 8.61 (Bhīma) [check when Film 3A is written] |
+| P2C06S65-06 | his hand goes to the place where there was gold | KRN_E | 8.66.32–33 (helmet, earrings and mail fall in one moment: the same hand, the same place) |
+| P2C06S67-03 | the arrow that follows a running back, and sinks | DUH_Z, ARJ_X | 8.61.1–5: this time he does not run |
 | P2C06S68-06 | one man after another lowers his bow and only wants to go home | DUR_V, X_SOLDIER_KURU | 4.61.11 (B39, `P2C06S75-04`: under the stupefying weapon, the same word, *śāntiparāḥ*); Parva 5, when he is asked for peace |
 | P2C06S70-09, 10 | "well done, Pārtha!"; a bow falls apart, blink, another one, strung | BHS_V, ARJ_X | **6.55.52–55** and **6.102.43–46** (days 3 and 9 of the war: the same cut, the same blink, and now Bhīṣma says the words himself). Same lens, same hands; the armour is white there |
 | P2C06S71-04 | two old hands on the pole of the chariot | BHS_V | 6.94.8–9 (Bhīṣma tells Duryodhana: "he defeated Droṇa and me"); 6.103.85–88 (Arjuna: "how shall I fight him?… as a child I sat on his lap") |
@@ -584,6 +585,42 @@ This table was the plan. **What was really cut in is in §3** (the rows `P2C07` 
 | 7.173.4–8 | Arjuna | the man who walked before him since morning | the three far shapes of light of this same film, one second each | R1. The only recall of 2B inside itself |
 
 **Pictures of Parva 7 that later films need:** §2.5, with their shot numbers. In short: the empty hooks (`P3C05S89-14`) for 8; "Vṛṣasena before your eyes" (`P3C05S71-05`) for 8.62; the pierced palms (`P3C05S38-12`) for 9; the sleeping field (`P3C05S95`) for 10.8; a hand in white hair (`P3C05S112-06`) for 10.8 and 11.23; "All this is false!" (`P3C05S127-02`) for 10.1; the one who walks before (`P3C05S132-11`) for 10.6–10.7; two times the tip of a bow (`P3C05S61-08`, `P3C05S82-03`) for 11.27 and 12.1; the creak of a wheel (`P3C05S105-11`) for 18.
+
+## 4D. Film 3A, Parva 8: who remembers what, and which old shot is used
+
+*(Made before the scenes are written. What the finished chapters really do will stand in §3, "Film 3A".)*
+
+**The rule: the hall comes back as an angle, not as a flash.** In this parva the CE itself brings the dice hall to the field (8.1.7; 8.61.11; 8.63.25–27; 8.67.1–5). The audience knows these pictures by heart: one cut-in in the first scene, one for the snake, one for the king's thirteen years. Everything else is a match or only words.
+
+| SPOKEN IN | BY | OLD MOMENT | WHAT WE CUT IN | RULE |
+|---|---|---|---|---|
+| 8.1.7–8 | four men who cannot sleep | the woman whom they brought into the hall | `P1C07S10-15`, one second of Karṇa's own laugh; he hears it with open eyes | R1 |
+| 8.5.34–76 | Dhṛtarāṣṭra | the laid-down weapons; the oath of the feet | nothing: his voice; a bowl of water stands beside him (`P2C04S42`) | R6 |
+| 8.6.36–43 | — | water on Karṇa's head | the lens of `P1C04S06-01`; this time nobody embraces him and no old father comes | match |
+| 8.17.91–95 | Karṇa | Kuntī's word (5.144.20–22) | `P2C08S09-05`: only its sound, the river; his face alone | match |
+| 8.18.55–56 | Dhṛṣṭadyumna, very softly, to his driver | "my limbs sink, my skin burns" (6.23.29) | nothing: the same Hindi in another mouth | R6 |
+| 8.27.57–60; 8.66.5–6 | Karṇa | the chest with garlands (5.61.10) | nothing in the morning: he opens the thing itself. In the evening the breathing of `P2C07S44-05` as a sound | match |
+| 8.29.4–7; 8.29.31–39 | Karṇa | the worm; the calf | **new film**, the only new memories of 3A (look KRN_R) | new |
+| 8.33.36–40 | — | the tip of a bow on a shoulder (7.114.67; 7.142.17) | the lens of `P3C05S61-08`; now there is no bow | match, LOCKED |
+| 8.37.8–10 | — | the painted ape | the frame of the banner that we have had since `P2C06S46`: it opens its mouth | match |
+| 8.42.38–45 | Dhṛṣṭadyumna, Aśvatthāman | — | a **seed**: this duel is staged exactly like 10.8.13–21 will be | LOCKED for 10 |
+| 8.46.16–20 | Yudhiṣṭhira | the fear in the forest (3.89.20) | `P2C03S18`: his face at sunrise, two seconds | R1 |
+| 8.46.39; 8.51.77–79 | Yudhiṣṭhira; Kṛṣṇa | "choose another husband" | nothing: the same Hindi as in `P1C07S18` | R6 |
+| 8.49.64–87 | Arjuna | in the hall he himself had stopped Bhīma: who would go beyond the eldest brother? (2.61.7–9) | nothing. The word *tvam* is enough | R6 |
+| 8.51.67–76 | Kṛṣṇa | the boy with the wheel | `P3C04S75-07`, one second, before Arjuna's eyes fill | R1. **The only picture of Abhimanyu in 3A** |
+| 8.57.44–48 | Karṇa | the cloths taken in Virāṭa's plain | nothing: his own hand on his breast (`P2C06S76-06`) | match |
+| 8.61.11–13 | Bhīma | "gaur gaur"; poison, snakes, the lac house, the dice | nothing: the rhythm of `P1C07S29-04` | R6 |
+| 8.62.60–63.2 | Arjuna, Karṇa | "Vṛṣasena before your eyes" | the lens of `P3C05S71-05` on Karṇa | match |
+| 8.63.25–27 | the men of the hall | they looked on | **the angle of `P1C07S10`–`P1C07S15`: behind the shoulders of the seated kings** | match, LOCKED |
+| 8.65.32; 8.66.53 | — | the string of Gāṇḍīva | the lens and silence of `P2C06S63-04`. And 8.65.32 is the mirror of 8.66.60–65 inside the film (K40) | match |
+| 8.66.10–11 | Kṛṣṇa | he takes something meant for Arjuna (7.28) | the height of `P3C04S42-09`: feet instead of a breast | match |
+| 8.66.21–24 | Kṛṣṇa | the snake-mother of Khāṇḍava | `P1C06S07-02`: two seconds | R1 |
+| 8.66.42, 59 | — | a wheel (7.165; 5.61) | the lens of `P3C05S113-02`: this one does not turn any more. Hooks: `P3C05S89-14` | match |
+| 8.67.1–5 | Kṛṣṇa | the hall, four charges | nothing cut in. Karṇa's eyes are enough: he remembers it with us | R6 |
+| 8.67.27; 8.68.38 | — | a man who becomes light (7.165) | nothing: here it is not the same picture. Droṇa went by himself; this light leaves somebody who wanted to stay | contrast |
+| 8.69.29–31 | Yudhiṣṭhira | the feet of an unknown man | his eye goes to the feet and stays [BRIDGE]. He says only in 12.1.41–42 what he saw in the hall | seed for 3B |
+
+**Pictures of Parva 8 that later films need** (shot numbers when they are filmed): the hand on the shoulder and the turned face (11.27; 12.1) · the feet in the dust (12.1.41) · Kṛṣṇa's silent face at 8.63.82 (11.27) · Bhīma before the turned faces (11.14.14–18) · the refused hand of Aśvatthāman (10.1–10.3) · the staging of 8.42.38–45 (10.8.13–21) · the last shot of each son of Draupadī (10.8.44–57; 10.11) · the open wheel hole (11.21; 12.1) · the empty place behind the car · the white cloth.
 
 ## 5. Before you shoot a return to an old place: the list
 

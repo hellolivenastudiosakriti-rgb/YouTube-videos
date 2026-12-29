@@ -129,7 +129,11 @@ What this file is for: one clock for the whole trilogy. Every age in the Cast & 
 | CH_GHATOTKACHA | — | CE | He is grown at birth (1.143.28–32) |
 | CH_BABHRUVAHANA | 27 | CE | Arjuna's son at Maṇalūra, inside the twelve years (1.207) |
 | CH_IRAVAT | 25 | [DESIGN] | Ulūpī's son |
-| CH_VRISHASENA | 25 | [DESIGN] | Karṇa's son; old enough to be named among the great cars (5.164.23) |
+| CH_VRISHASENA | 25 | [DESIGN] | Karṇa's eldest son; old enough to be named among the great cars (5.164.23) |
+| CH_SUSHENA | 28 | [DESIGN] | Karṇa's son; he and Satyasena guard his wheels (8.32.40) |
+| CH_SATYASENA | 31 | [DESIGN] | Karṇa's son, the youngest of the three who fall on day 17 (8.32.49) |
+| CH_PANDYA_KING | 10 | [DESIGN] | the king of the south (8.15) |
+| CH_CALF_BRAHMIN | -43 | [DESIGN] | sixty when Karṇa's arrow flies wrong (8.29.31–39; 12.2.19–29) |
 | CH_SATYAJIT | -5 | [DESIGN] | a lord of the Pāñcālas |
 | CH_SUMITRA | 5 | [DESIGN] | Abhimanyu's driver |
 | CH_SATYAKI_DRIVER | 4 | [DESIGN] | Dāruka's younger brother (7.87.59) |
@@ -371,7 +375,8 @@ C01 is a cold open taken from Parva 6 and stands before the Udyoga scenes; the c
 | Event | Year | From |
 |---|---|---|
 | Droṇa in command, days 11 to 15 (Film 2B): 7.1–7.173. The CE gives no date, only hours; five days and one whole night | 55 | after the thirteenth year; the cold half of the year (7.57.13; 7.61.46; 7.121.15) |
-| Karṇa, Śalya in command; the night; the last journey of the dead | 55 | the same |
+| Karṇa in command, days 16 and 17: 8.1–8.69. Two days and the nights before them. "Today it is seventeen days" (8.51.2); he dies in the late afternoon of day 17 (8.66.40; 8.67.33) | 55 | the same |
+| Śalya in command, day 18; the lake; the night; the last journey of the dead | 55 | the same |
 | Parikṣit is born; the horse sacrifice | 55 to 57 | |
 | Dhṛtarāṣṭra, Gāndhārī, Kuntī and Vidura go to the forest | 70 | CE 31 |
 | The forest fire | 73 | |
@@ -413,3 +418,7 @@ Leave these open. Never "solve" one on screen.
 | "Pārtha has held Gāṇḍīva for sixty-five years" | 4.38.41 | Not used for ages |
 | Parikṣit "ruled sixty years" and died at sixty | 1.45.15, 23 | He looks old in his death scene; no number spoken |
 | Whether the thirteenth year is really over | 4.42.4–6; 4.47.1–6 | The quarrel is the scene (B35): Bhīṣma's count stands |
+| When Karṇa learnt from Rāma, and what his arrow hit | 8.29.31–39 (the calf; elephants, cows, a rich house offered) against 12.2.14–29 (in the teacher's hermitage by the sea; the cow herself) | Both in year 17, before the arena, look KRN_R (12.2.8–14). 3A shows the calf's pasture; no number of cows is spoken; 3B lets Nārada tell it his way |
+| Karṇa's son Suṣeṇa falls at noon and is named again in the afternoon | 8.53.10–11 against 8.60.4–6; 8.65.28 | Chapter 53 stands. The later arrows go to other men of the line |
+| Which son of Draupadī has which name | Arjuna's son: Śrutakarman 1.213.76, Śrutakīrti 1.57.102; Sahadeva's: Śrutasena 1.57.103, 1.213.73; in Parva 8 the fifth is Śrutakīrti (8.18.36; 8.33.44) | One face each, no name spoken on the field: "Nakula's son", "Arjuna's son" |
+| Did Bhīma drink? | Sañjaya and Bhīma's own shout: 8.61.6–10. Bhīma to Gāndhārī: it did not pass his teeth: 11.14.15 | 3A shows only the faces of the men who look; 3B lets him say it |

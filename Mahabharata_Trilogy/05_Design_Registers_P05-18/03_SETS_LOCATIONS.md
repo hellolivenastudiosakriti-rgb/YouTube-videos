@@ -1,9 +1,9 @@
-# 03 · Sets and locations · Parvas 5–7, Films 2A and 2B
+# 03 · Sets and locations · Parvas 5–8, Films 2A, 2B and 3A
 
 What this file is for: where every card happens, which sets already exist, which are new, and the facts the CE fixes about each. All cards with their set: `generated/P05_G2_SET_REUSE.md`. The master-plate rule and the fixed plans of the big halls are in `../05_Design_Registers_P01-04/03_SETS_LOCATIONS.md` §1 and `../07_Continuity_Bible/04_PLACES_OVER_TIME.md` §2: **the camera may cross the room, the room may not turn.**
 
 
-**Three parts:** Part I is Parva 5 (Udyoga) and Part II is Parva 6 (Bhīṣma): Film 2A. Part III is Parva 7 (Droṇa): Film 2B.
+**Four parts:** Part I is Parva 5 (Udyoga) and Part II is Parva 6 (Bhīṣma): Film 2A. Part III is Parva 7 (Droṇa): Film 2B. Part IV is Parva 8 (Karṇa): Film 3A.
 
 ---
 
@@ -362,3 +362,123 @@ LOC_HASTINAPURA_CHAMBERS, 23 cards. The lamp of 2A (Part II) has burnt out. In t
 | INL_SHINI | DR-18-03, Śini, Devakī, Somadatta, the kick, the boon (7.119) | series; one line in the film |
 | INL_MAINAKA | DR-29-04, Nārāyaṇa's tapas (7.172.51–89) | series; one line in the film |
 | INL_SHIVA_DEEDS | DR-29-08, 29-09, Dakṣa, the three cities, the child on Umā's lap (7.173.40–98) | series |
+
+---
+
+# PART IV · Parva 8 (Karṇa), Film 3A
+
+All cards with their set: `generated/P08_G2_SET_REUSE.md`. Section numbers go on from Part III.
+
+## 24. The count
+
+| | Count |
+|---|---|
+| Sets used by the 166 cards | 9 |
+| …already in the Location Bible before this parva | 7 |
+| …new, now in the Location Bible | 2: the place where Karṇa falls (LOC_KARNA_GROUND), the lonely pasture (LOC_CALF_PASTURE) |
+| Tales told inside speeches (inlay) | 5 |
+
+**The plain once more: 121 of 166 cards** (105 on LOC_KURU_PLAIN, 16 on LOC_KARNA_GROUND, which is a corner of it). In 2A it changed from day to day, in 2B from hour to hour. **In 3A it must become empty.** Day 16: still two armies. Day 17, morning: gaps. Day 17, evening: two cars and a circle of people who only look. "Few are left: you think of them as straw" (7.24). The film ends on a lake (9) and a camp (10).
+
+## 25. Who stands where
+
+The rule of Part II §8 stays: Pāṇḍavas west, looking east; Kurus east, looking west; north at the top.
+
+**Day sixteen** is a normal battle: two lines, the war-order of 7.14–30 (`05` §25).
+
+**Day seventeen has two wars at the same time.** The CE says it three times: the sworn men call Arjuna away, and Karṇa goes to the king (31.8; 32.1–3; 51). The film builds the plain with a hinge:
+
+```
+                              NORTH
+                 the river bend · the bed of arrows (an old man listens) [DESIGN]
+                                  |
+   WEST                           |                                        EAST
+   Pāṇḍava camp        the middle ground                      Kuru camp
+   (golden bed)   ◄── the king flees ── KARṆA ◄── out at sunrise
+        |          33.40; 45.70          |  32–34; 40; 45; 56
+        |                                |
+        |                        LOC_KARNA_GROUND [DESIGN: west of the middle,
+        |                          soft ground near an old river arm]
+        |                                |
+        |          THE LAST SWORN MEN: ARJUNA, morning
+        |          32.7–; 37; 40.79; "there he comes" 43
+                              SOUTH
+```
+
+- **Arjuna's day is a triangle:** south (the sworn men) → north-west to the camp, because he does not see the king's banner (45.50–70) → back east to the middle ground. **Three drives, three talks with Kṛṣṇa** (43; 50–51; 57): morning light from the right, noon light from above, afternoon light from behind.
+- **Karṇa's day is a line:** always west. He never goes back, not even for his sons.
+- **Camera rule of the last hour.** Karṇa faces west: **the low red sun is full on his face**, and Arjuna is a dark shape with a rim of light. It is the picture of Bhīṣma's last evening (Part II §8) with other people. The audience may remember it; nobody says it.
+- **The first time the two cars stand in one picture without anybody between** is 63.3–7. From there to 67.33 no cut to another part of the field except the people who watch.
+
+## 26. The two days: light, air, ground
+
+| Day | Hours the CE gives | What the CE paints | The look [DESIGN] |
+|---|---|---|---|
+| 16 | last watch (7.4); sunrise (7.2; 7.7); noon (17.100, 120); afternoon (19.75); sunset, dust, nothing to be seen, "afraid of a battle by night" (21.35–37) | a car like the young sun; men with wreaths; an elephant duel with flags in the wind (8.25–30); a field of gold: bows, umbrellas, bells, combs, "as if they lived" (14.26–49); wheels sink to the nave (19.31–33) | **gold and clean.** The most beautiful day of the war to look at. The first cool wind since the ninth day |
+| night 16 | evening alone (22); the field belongs to others (21.42) | hands pressed (22.7) | one lamp, two men, a map of nobody |
+| 17, morning | the night passed (22.29); dust, a headless cloud on the sun (31.39–41) | the car like a city of gandharvas (26.7); horses fall; a rain of bones; the banners shake (26.33–37) | clear sky, wind from the wrong side; banners pulled forwards |
+| 17, noon | (35.51; 40.43) | two armies like two seas that become one (35–36) | white light, no shadows; and in the tent, brown and gold |
+| 17, after noon | all quarters clean, birds to the right (50.43–44) | blue jays, woodpeckers, curlews | the cleanest hour of the film: **the audience breathes** |
+| 17, afternoon | (56.7) | elephants like clouds, a jewel like the sun, a discus (54.25–28) | long shadows begin; colours come back |
+| 17, late | "like the red sun before its setting" (66.40) | arrows that make a roof; a dark sky from his own rain weapon (67.10–11) | red from the west; dust like powder in it |
+| 17, sunset | (67.24–37; 68.36–50) | a light that goes up; rivers stand still; a dim red sun; an unknown planet | **ten seconds of a sky with two lights,** then grey |
+
+**What lies on the ground** (no gore, as before): day 16 Kṛṣṇa's list (14.28–49): gold-backed bows, oiled arrows "like snakes that left their skins", ivory grips, elephant bells, goads with beryl handles, whips, jewelled combs, fallen umbrellas and fans. **Things, not bodies:** he shows Arjuna a field of beautiful things that nobody needs.
+Day 17: a gold tube, yellow powder, a crown, two earrings, one garland.
+
+**The thorn tree** (Part II §9): day 16: a wreath of the southern foot hangs on it. Day 17, morning: the wind takes the wreath. Evening: the lamp of night 14 has gone out long ago; behind the tree the sky after the light [DESIGN].
+
+## 27. Where Karṇa falls: LOC_KARNA_GROUND
+
+- CE: the earth takes the wheel because of a brāhmaṇa's word (66.42; 29.31–39). Arjuna's wheels sank the day before in the mud of the battle up to the nave, and tired horses pulled them out (19.31–33). The CE does not describe the place.
+- [DESIGN]: flat, open, a little lower than the plain: an old arm of the river, dry crust on top, dark and soft below. No tree, no stone, nothing to hold on to. **The crust breaks with one sound,** the sound we know from the calf's pasture (KA-04-13).
+- Two states: the duel (dust, red light); after (the same place, no wind, a circle of people at a distance of thirty steps, the car gone, only its lines leading away east).
+- It returns in 9 (they pass by), 11.21 (the women find him), 12.1. Leave the wheel hole open: in 3B grass stands in it.
+- The marks on the ground must be mapped: Arjuna's car **stands** from 66.60 to 67.23. Karṇa's wheel lines end in the hole.
+
+## 28. The tent with the golden bed: LOC_HIRANVATI_CAMP
+
+Acts 6 and 7 are chamber theatre: 14 cards in one room (KA-06-06 to 07-02), then the open place in front of it.
+
+- CE: the king lies **alone** on a bed of gold (45.70; 69.10). They come on one car, get off, take his feet (45.71–73).
+- [DESIGN]: a large tent, brown cloth, one opening to the east: the war is a strip of white light and a noise. The bed in the middle; bowls, a cloth with the arrow-heads they took out. Nobody else: no physician, no guard inside.
+- **Four places in the room:** the bed (the king); the opening (Arjuna, with his back to the light when he draws the sword, 49.1–2); the foot of the bed (Kṛṣṇa sits, then stands between them); the floor (all three will have been on it by the end: Arjuna 50, Kṛṣṇa 49.106–111, the king who lifts them 49.112; 50).
+- The sword: from its sound nobody outside turns round. The war is louder.
+- Told tales (Balāka, Kauśika) may be shown as shadows on the east wall of the tent, made by Kṛṣṇa's hand in the strip of light [DESIGN].
+- The same room at sunset (KA-09-17): the strip of light is red and lies on the bed.
+
+## 29. The Kuru camp
+
+| When | Place in it | Cards |
+|---|---|---|
+| Night after Droṇa | Duryodhana's house: four men, one mat, one lamp; a night "like a hundred years" (1.6–8) | KA-01-01 |
+| The council; the anointing | the same house by day; then the open place before it: udumbara seat, linen, jars | KA-01-13 to 01-15 |
+| Dawn 16 | "Yoke! Yoke!" before light (7.4–6) | KA-01-16 |
+| Evening 16 | the house again: Karṇa presses his hands | KA-03-04 |
+| Dawn 17 | Karṇa goes to the king; the honest list; Śalya is asked, gets up to go, is held | KA-03-05 to 03-16 |
+| Sunrise 17 | the car waits, blessed; he walks round it; he greets the sun | KA-03-17 |
+| Evening 17 | men who run home looking back at a red sun (68.36) | KA-09-13 |
+
+The seat of the anointing is the same place where Droṇa got his water in 2B and where Śalya will get his in 9.6: **same three jars, each time one fewer man in the front row** [DESIGN].
+
+## 30. The room of the telling
+
+LOC_HASTINAPURA_CHAMBERS, 16 cards. In 2B the shutters stood open to a grey day. Now it is night again: Sañjaya has ridden "with horses like the wind" after Karṇa's death (1.25). No lamp is lit for a blind man; Sañjaya carries his own [DESIGN]. Women fall and are held (3.2–6); Vidura sprinkles water (3.7). On the last card (KA-09-19) the same picture without sound: Vidura and Sañjaya hold him, women lift Gāndhārī, he sits and says nothing (69.41–43).
+
+## 31. Tales told inside speeches (5)
+
+| Inlay | Card | Style |
+|---|---|---|
+| INL_TRIPURA | KA-03-10 to 03-13, Duryodhana to Śalya (8.24.1–128) | series 3A, whole. Film: **one image:** the Creator of the world with reins in his hand (24.108) |
+| INL_RAMA_WEAPONS | KA-03-14, how Rāma got the weapons (8.24.129–156) | series |
+| INL_CROW_SWANS | KA-04-08, 04-09, Śalya to Karṇa (8.28.9–54) | series, whole, as a story for children told by a bitter man. Film: a wet crow on a swan's back over the sea, and "What is the name of this flight?" |
+| INL_BALAKA | KA-06-13 (8.49.34–40) | film: one shadow image; series: whole, together with 12.110 |
+| INL_KAUSHIKA | KA-06-14 (8.49.41–46) | the same |
+
+Not inlays but **memories** in full film style: Karṇa's teacher's house, the worm (LOC_MAHENDRA, KA-04-11); the pasture (LOC_CALF_PASTURE, KA-04-13).
+
+## 32. The pasture: LOC_CALF_PASTURE
+
+- CE: an arrow let go without care; the calf of a brāhmaṇa's sacrificial cow, grazing where nobody is (29.33). "May your wheel fall into a pit, when fear comes to you in the fight and there is one way only" (29.31, sense). He offered everything he had; the brāhmaṇa did not want it (29.34–36).
+- [DESIGN]: high dry grass, a flat place, one cow far away, a small bell. The bow sings; the grass closes; **the bell is not heard any more**. We see neither arrow nor calf. Then a thin old man walks out of the grass with nothing in his hands.
+- The ground under Karṇa's foot gives a little: the same crust, the same sound as LOC_KARNA_GROUND.

@@ -1,9 +1,9 @@
-# 05 · Reusable scenes and assets · Parvas 5–7, Films 2A and 2B
+# 05 · Reusable scenes and assets · Parvas 5–8, Films 2A, 2B and 3A
 
 What this file is for: actions, crowds and frames that return. K01–K16 are in `../05_Design_Registers_P01-04/05_REUSABLE_SCENES_AND_ASSETS.md`; the numbers go on here and will go on through Parva 18.
 
 
-**Three parts:** Part I is Parva 5 (Udyoga) and Part II is Parva 6 (Bhīṣma): Film 2A. Part III is Parva 7 (Droṇa): Film 2B.
+**Four parts:** Part I is Parva 5 (Udyoga) and Part II is Parva 6 (Bhīṣma): Film 2A. Part III is Parva 7 (Droṇa): Film 2B. Part IV is Parva 8 (Karṇa): Film 3A.
 
 ---
 
@@ -322,3 +322,144 @@ The plain at dawn on days 11, 12, 13, 14, 15; the red wheel from above; the arra
 23. **The spear's way up**: the vein of light of 1B, awake.
 24. **The weapon that listens** (`04` §R).
 25. **The man of fire**: three far shots first, hidden in finished plates; the close one last.
+
+---
+
+# PART IV · Parva 8 (Karṇa), Film 3A
+
+## 21. Action kits
+
+### Old kits used in this parva
+
+| Kit | Where (cards) | What changes |
+|---|---|---|
+| K01 Chariot charge | both days | day 17: two charges at the same time (`03` §25) |
+| K02–K04 Duel, conch, arrow storm | KA-02-02, 02-03; 04-16 on; Act 9 | Aśvatthāman's: arrows out of the whole man; the last duel: **we see hands, eyes, feet, strings, wheels**, not arrows |
+| K11 Omen kit | E17–E20 of `04` §Y | |
+| K16 The family bows | the king's tent (49.106–112; 50.8–34); the evening (69.10) | this time everybody bows: the younger brother, the older one, and God |
+| K20 The camp | nights 15, 16; dawn 16, 17 | fewer fires each time |
+| K22 Night, one lamp, two people | Karṇa and Duryodhana (KA-03-04, 03-05) | the king does not weep and does not ask. For the first time he is with a friend |
+| K23 The feet | see `02` §27 | |
+| K24 Dawn, two lines | days 16, 17 | the lines are short: both ends are in the picture |
+| K25 The conches | 27.13; 63.10–12, 62; 68.55–57 | day 17: first all together, at the end two, kissed |
+| K26 Sunset, the retreat | day 16 (21.35–41): glad on both sides; day 17: men run | |
+| K28 A banner falls | Yuyutsu's, Duryodhana's, Yudhiṣṭhira's; **Karṇa's (67.12–15)** | with it "fame, dharma, victory, and the hearts of the Kurus" fall (67.15). No sound of bells: they fell off before |
+| K30 The father looks for his son | Karṇa and Satyasena, Suṣeṇa, Vṛṣasena | §22 |
+| K31 The bed of arrows seen from the field | 6 on | it lies in the north; on day 17 one shot: an old man's open eyes in the noise |
+| K34 The listener | Yudhiṣṭhira on his bed (46.1–2) hears two cars and thinks Karṇa is dead | the wrong story costs almost everything |
+| K36 "You are no match; go" | Nakula: the bow round his neck (17.91–95); Yudhiṣṭhira: **a hand** (33.36–39) | day 14 a bow-tip, day 16 a bow, day 17 the bare hand: he comes nearer each time |
+| K38 What the hand does | Karṇa presses hand on hand; wipes his bow; opens a gold tube; one hand on the bow, one on the wheel; Aśvatthāman takes the king's hand; the Sun's hands | the hands of the film tell its story, as in 2B |
+
+### New kits
+
+| Kit | Where | What changes each time |
+|---|---|---|
+| **K39 · Two on one car** | Karṇa and Śalya, Arjuna and Kṛṣṇa | same lens, same height, mirrored. Driver in front, low; warrior behind, high. **In the morning Śalya never turns round; Kṛṣṇa always does.** From 57.33 Śalya turns too |
+| **K40 · "Give me one moment"** | the string (65.32) and the wheel (66.60) | same lens, same length, no comment, no music. The first time nobody asks and nobody waits; the second time he asks |
+| **K41 · Horses on their knees** | 26.36; 66.11; (24.110) | sunrise, late sun, a tale. Sound of eight knees |
+| **K42 · Wheels in the ground** | 19.31–33 (Arjuna, day 16; the horses pull it out); 66.42, 59 (Karṇa) | the same close shot of a nave touching mud. On day 16 nobody looks at it |
+| **K43 · One man against the quarters** | "the directions are empty" (65.44–45): he looks round, and sees that nobody is with him | one slow full turn of the camera with him, ending on Arjuna |
+| **K44 · The faces that turn** | Duḥśāsana's end (61.8–10) | we stand among the soldiers. Weapons fall out of hands; eyes close; somebody says: this is not a man. **We never see what they see** |
+| **K45 · You and thou** | the tent (49.64–87) | one word (*tvam*) as a weapon: the actor says तुम once, and the cut is on the king's face |
+| **K46 · Four pairs of eyes** | 63.71–72 | Kṛṣṇa on Śalya, Śalya on Kṛṣṇa, Arjuna on Karṇa, Karṇa on Arjuna: "with the arrows of the eyes" Vāsudeva beats Śalya, and Arjuna Karṇa. Eight seconds, no sound but harness |
+
+## 22. The film of Karṇa's sons (K30 goes on)
+
+| Son | Where he stands | What the father does | Card |
+|---|---|---|---|
+| Satyasena | at the wheel (32.40) | falls "in the middle of his friends"; the father fights on: the CE gives him no word | KA-04-18 |
+| Suṣeṇa | at the other wheel | "Ah, Suṣeṇa, you are dead!" cries Bhīma, and Karṇa cuts the arrow (32.53): **he saves him once**. At noon he does not (53.10–11) | KA-04-18, 07-10 |
+| Vṛṣasena | at his back (32.41), then alone in front (62) | he sees it "with his own eyes"; water from both eyes; he calls Arjuna (62.62; 63.1–2) | KA-08-07 to 08-09 |
+
+Arjuna's oath behind it: "give me the word on Vṛṣasena" (7.123.16–18); and the older thing behind that: Abhimanyu. Two fathers have now done it to each other. The film shows Arjuna's face once, before he shoots, and it is not glad [BRIDGE].
+
+## 23. The hall comes back
+
+The CE itself puts the dice hall on the field in this parva. One camera, one frame, taken from 1A.
+
+| In 1A | In 3A | Card |
+|---|---|---|
+| four men laugh (2.60–62) | four men sit awake (1.4–8) | KA-01-01 |
+| "the dice" | "arrows are the dice, Gāṇḍīva the dice-box, my car the board" (52.13) | KA-07-09 |
+| the elders on their seats, looking | "the very same men of the hall were there, and they were the lookers-on" (63.26) | KA-08-10 |
+| Draupadī, the stake | "Karṇa was the stake for yours" (63.25) | KA-08-10 |
+| "Gaur! Gaur!" (2.68.19) | "to those who danced for us: gaur, gaur!" (61.11; 9.58) | KA-08-05 |
+| Vidura asks them to speak | "Where had your dharma gone then?" (67.1–5) | KA-09-08 |
+
+→ **The angle:** in 2.60–62 the camera stood behind the seated kings, at the height of their shoulders, and looked between them at one person. In 63.25–27 it stands behind the kings on their cars and looks between them at one person. The person is Karṇa. No flash of the hall is cut in.
+
+## 24. Told twice: one set of frames
+
+| Event | First | Second | What differs |
+|---|---|---|---|
+| Karṇa's death | told in one sentence (1.16) | shown (Act 9), told again to Yudhiṣṭhira (69.12) | as with Bhīṣma and Droṇa: the audience knows it. The question is **who will say the word** |
+| The two curses | Karṇa tells them to Śalya (29) | they come true (66.42) | later Nārada tells them otherwise (12.2–3): 3B shows the difference |
+| "The doe and the tiger" | Duryodhana (1.127.15) | Duryodhana to Śalya (24.160) | then he defended a friend; now he sells him |
+| Seven steps | 29.21 (Karṇa to Śalya: "you are a friend because of seven steps") | 63.73 ("friend") | first with contempt, then with a smile |
+| Karṇa's question to Śalya / Arjuna's to Kṛṣṇa: "What will you do if I fall?" | 63.73–74 | 63.75–79 | the same question at the same moment on two cars. Śalya: "alone with one car I shall kill them both." Kṛṣṇa laughs: "the sun may fall from its place…" |
+| The sweat | 50.47 | 57.39 | the audience knows more than the speaker |
+| The beaten king | 33 shown | 46.10–24 told by himself | **how he tells it:** "hard words", "let go alive" (46.14, 21). He does not mention the hand |
+| Knees | 24.110 | 66.11 | |
+| Embrace | 50.17–34 | 69.20 | |
+
+## 25. Arrays
+
+| Day | Kurus | Pāṇḍavas | CE |
+|---|---|---|---|
+| 16 | *makara*, the sea-beast: Karṇa the mouth; Śakuni and Ulūka the eyes; Aśvatthāman the head; the brothers the neck; Duryodhana in the middle; Kṛtavarman the left forefoot with the cowherds; Kṛpa the right with Trigarta and the south; Śalya and Suṣeṇa the hind feet; Citrasena and Citra the tail | half-moon: Bhīma left, Dhṛṣṭadyumna right, Arjuna in the middle, the twins and the king behind him, Yudhāmanyu and Uttamaujas at his wheels | 8.7.14–30 |
+| 17 | after the rule of **Bṛhaspati**, "it seems to dance": right wing Kṛpa, the Magadhas, Kṛtavarman, beyond them Śakuni and Ulūka with riders; left wing 34,000 cars of the sworn men with Kāmbojas, Śakas, Yavanas; **Karṇa in the middle in front, his sons round him**; Duḥśāsana at the back on an elephant; behind him Duryodhana; Aśvatthāman and elephants behind | Dhṛṣṭadyumna in front with Draupadī's sons round him, "like the moon with its stars" | 8.31.11–26; 32.3–6 |
+
+From above in the film: day 16 (the beast opens its mouth: Karṇa is the mouth), one time. Day 17: never from above. The camera stays on the two cars.
+
+## 26. Crowds
+
+| Kit | CE size and look | Cards |
+|---|---|---|
+| The southern foot | wreaths, dyed cloths, red teeth, powder, nooses (8.14–18) | KA-01-17 |
+| The sworn men, the last of them | they climb on Arjuna's car, hang on Kṛṣṇa's arms; he throws them off "like a bad elephant its riders" (37.12–16) | KA-05-08 |
+| The men with serpents on their feet | Arjuna's weapon binds the feet; they stand "as if made of iron" (37.21–25) | KA-05-09 |
+| The hall on wheels | the kings round the duel (63.8–12, 25–27) | KA-08-10 |
+| The faces that turn | (61.8–10) | KA-08-05 |
+| The dancers | the Somakas with cloths (67.28) | KA-09-11 |
+| Those who go home looking back | "Ah Karṇa!" (68.36) | KA-09-13 |
+| The circle | "they stood round him to see him, as if the sun had come to the ground" (68.3) | KA-09-12 |
+
+## 27. One thing for each stretch of time
+
+| When | The one thing | Action idea [DESIGN on CE facts] |
+|---|---|---|
+| night 15 | four men do not sleep | one of them hears a woman's voice from 1A |
+| day 16, sunrise | a gold car | everybody forgets two dead men in one second (7.12) |
+| day 16, morning | an elephant duel | the last time war is a festival |
+| day 16, before noon | a guest | "give me the hospitality of war": two men who like each other |
+| day 16, noon | a bow round a neck | |
+| day 16, afternoon | things on the ground; a goad falls; wheels sink | nobody understands the signs |
+| day 16, evening | two hands pressed | |
+| day 17, dawn | an honest list | he says what he does **not** have |
+| day 17, sunrise | horses fall; "nothing here is certain" | |
+| day 17, morning | a quarrel on a moving car | the most entertaining ten minutes of the film |
+| day 17, before noon | a hand on a shoulder | |
+| day 17, noon | a tent; a sword; one word | no battle for twenty-five minutes |
+| day 17, after noon | a palm; a jewel seen from far | |
+| day 17, afternoon | nobody looks | Duḥśāsana |
+| day 17, later | a young tree | Vṛṣasena |
+| day 17, late | a hand in a hand: "shame on war" | the last chance of all |
+| day 17, last hour | a string, a crown, a wheel, a light | |
+| day 17, sunset | the sun's hands | |
+
+## 28. New establishing plates
+
+The plain at sunrise on days 16 and 17; the sea-beast from above; the field of beautiful things (14); the plain with a hinge at noon from the bed of arrows; the tent with a strip of light at noon and at sunset; the pasture; the sea of the crow and the swan at four hours; the low ground before, during and after; the Hiraṇvatī standing still; both camps at night with half of their fires.
+
+## 29. Build order (goes on from §20)
+
+26. **The two cars** together (`02` §22): the film stands on them. Real, drivable, with a tilting floor for 66.10.
+27. **KRN_W → KRN_X** and **ARJ_H → ARJ_WC**: four looks, one shared lighting test in low red sun.
+28. **The low ground** with a wheel hole that can be reset: real mud under a real crust.
+29. **The tent** as a theatre set with one opening; rehearse fourteen cards in order, like a play.
+30. **Four people on two cars**: K39 as a rehearsal of two weeks before any shooting.
+31. **The gold tube, the arrow, the diadem, the white cloth**: hero props.
+32. **The faces that turn** (K44): casting of forty soldiers, one take each.
+33. **The southern foot**: costume of three hundred, one morning.
+34. **The light** (67.27) and **the Sun's hands** (68.38): one real sunset, shot on many evenings with a body-double from above; no effect before that is tried.
+35. **The horses' knees** (K41): trained animals or none; never forced.

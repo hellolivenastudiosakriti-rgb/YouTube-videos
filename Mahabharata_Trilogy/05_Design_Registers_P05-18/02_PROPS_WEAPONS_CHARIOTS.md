@@ -1,11 +1,11 @@
-# 02 · Props, weapons, chariots, banners · Parvas 5–7, Films 2A and 2B
+# 02 · Props, weapons, chariots, banners · Parvas 5–8, Films 2A, 2B and 3A
 
 What this file is for: every object of the Udyoga that must look the same each time it is on screen. Objects that already have a sheet in `../05_Design_Registers_P01-04/02_PROPS_WEAPONS_CHARIOTS.md` keep it; here only what this parva adds.
 
 Marks: **CE** = said by the verse. **[DESIGN]** = our choice where the CE is silent. **NOT CE** = star or Appendix passage, or later tradition: do not design it. Keyword list of all cards: `generated/P05_G3_PROP_REUSE.md`.
 
 
-**Three parts:** Part I is Parva 5 (Udyoga) and Part II is Parva 6 (Bhīṣma): Film 2A. Part III is Parva 7 (Droṇa): Film 2B.
+**Four parts:** Part I is Parva 5 (Udyoga) and Part II is Parva 6 (Bhīṣma): Film 2A. Part III is Parva 7 (Droṇa): Film 2B. Part IV is Parva 8 (Karṇa): Film 3A.
 
 ---
 
@@ -346,4 +346,109 @@ Pāñcajanya sounds in this film as a **message** four times: the *ṛṣabha* n
 - No list of the Pāṇḍavas' banners (Appendix I no. 5).
 - No thirst and no last speech of Abhimanyu (Appendix I no. 7); no story of the birth of Death, no sixteen kings told by Vyāsa that night (Appendix I no. 8).
 - Nobody eats or drinks blood in this parva's human fights. Ghaṭotkaca's flags are told as wet and red (131.27): far, dark, short.
+- Kṛṣṇa has no flute and no peacock feather on any day of the war.
+
+---
+
+# PART IV · Parva 8 (Karṇa), Film 3A
+
+Generated list with every card: `generated/P08_G3_PROP_REUSE.md` (27 props). Section numbers go on from Part III. This parva is about **two cars**: build them side by side, in the same week, by the same hands.
+
+## 22. The two cars
+
+| | Karṇa's car | Arjuna's car |
+|---|---|---|
+| ID | CHR_KARNA, dressed for days 16 and 17 | CHR_ARJUNA (Kapidhvaja), as in 2A and 2B |
+| Given by | **Rāma Jāmadagnya** ("Rāma gave me this", 26.58) | Agni and Varuṇa (1A, A26) |
+| Body | "like a city of gandharvas" (26.7); covered with tiger skin; an axle that makes no sound; three golden cases; three silver bamboos (26.56) | covered with tiger skin too (50.39; 63.15); gold ornament; it cannot be cut (22.48) |
+| Horses | white (26.58; 63.15); swan-white (34.3); on day 16 "with the look of the young sun" (7.7) | white like snow and conches, in nets of gold, pearls, gems (55.3) |
+| Banner | the elephant's girth-rope: firm, made of iron, with little bells, a core of jewels, "like the bow of Indra", like the noose of Time (63.65, 69) | the ape: open mouth, teeth, hard to look at as the sun; he roars (63.66–67) |
+| Flag | white (7.7) | flags with gold moons, stars and suns, and bells (31.50) |
+| Paste | red sandal on car and men | red sandal on car and men (63.15) |
+| Garland on the pole | taken off for the duel | taken off for the duel (63.64) |
+| Driver | Śalya: he gets on **first** (26.9–10) | Kṛṣṇa |
+| What stands ready | many bows, the banner, a mace, fierce arrows, a bright sword, a loud white conch (26.57) | all weapons made ready anew at noon (50.36) |
+| What does not come | the carts with arrows and the spare cars with good horses that must follow him all day (22.51–52); Duryodhana: "they shall follow" (22.59–60) | nothing: Dāruka stands there (50.38–39) |
+| How it ends | a wheel sinks (66.42, 59); the banner falls (67.14–15); Śalya drives it away empty, with the cut pole (67.35; 68.7) | it stays whole until 9.61 |
+
+**The build that keeps both words about Karṇa's horses.** Snow-white horses filmed on day 16 only in the first ten minutes after sunrise: they are the colour of the young sun because the young sun is on them. No second team, no colour change in the computer.
+
+**The spare cars.** The CE lets Karṇa ask for them in one breath with Śalya (22.50–53), lets the king promise (22.59–60), and never mentions them again. When Karṇa's wheel sinks there is no second car. Do not explain it. **In the morning the audience sees ten empty cars with fresh horses waiting behind him; at every return to him there are fewer; in the last hour the place behind him is flat ground with wheel lines** [DESIGN].
+
+## 23. War slots now filled
+
+| Slot | What Parva 8 says | Verse |
+|---|---|---|
+| The seat and the water of the command | jars of gold and jars of earth, blessed; horns of elephant, rhinoceros and great bull, full of water; jewels and pearls; pure scents and herbs; **a seat of udumbara wood under a cloth of linen** | 8.6.36–38 |
+| Karṇa's bow | **Vijaya**: made by Viśvakarman for Indra, given to Rāma, given by Rāma to Karṇa; "better than Gāṇḍīva"; gold on its back | 8.22.36–46; 8.7.7; 8.45.33 |
+| Karṇa's conch | "born in the sea", with a fine sound (27.13), white and loud (26.57), in a net of gold (7.10) | |
+| Karṇa's helmet and earrings | gold with jewels and diamonds; the best earrings | 8.66.32 |
+| Karṇa's mail | of great price, bright, made with care over a very long time by the best craftsmen: **destroyed in a moment** | 8.66.33 |
+| Arjuna's diadem | like sun, moon, fire, planets; nets of gold, pearls, jewels; made by the Self-born himself with tapas for Indra; Indra gave it to him, glad; lovely to wear, sweet-smelling; Śiva, Varuṇa, Indra, Kubera could not harm it with their weapons | 8.66.12–15 |
+| Yudhiṣṭhira's mail | gold; "a cloud with lightning, torn from the sun by the wind" | 8.33.29 |
+| Yudhiṣṭhira's car after the victory | gold; horses white as ivory with black tails | 8.69.26 |
+| Aśvatthāman's helmet-ornament | jewels, diamonds, gold, cloth, garlands, pearls: broken into dust | 8.15.37–38 |
+| Sutasoma's sword | the colour of beryl and lotus, an ivory grip | 8.18.27 |
+| Nakula's sword and shield | a shield with eight moons, with a thousand stars; a sword like the sky | 8.62.23, 28 |
+| Vṛṣasena's banner | bright with crystal; with the golden peacock of 7.80.16: **a crystal eye in every feather** [DESIGN] | 8.62.19 |
+| Yuyutsu's banner | gold; it falls | 8.18.6–10 |
+
+## 24. The arrow in sandal powder: PR_SNAKE_ARROW
+
+| Moment | CE | Film |
+|---|---|---|
+| He has told of it | "one arrow lies alone in a quiver, in sandal powder, honoured for many years; I will not shoot it at anybody but Arjuna or Kṛṣṇa" (27.57–60) | morning of day 17: he opens a long gold tube, looks, closes it. **Yellow powder stays on his fingers** [DESIGN] |
+| It is laid on the string | "with a snake's mouth, burning, well washed, kept very long for Pārtha"; "lying in sandal powder, lying in a golden tube" (66.5–6) | the same powder in the air when he draws it out: a small yellow cloud in red light |
+| Śalya | "Karṇa, this arrow will not reach the neck; look, and set one that cuts off the head" (66.7) | he says it low, as a driver, not as an enemy |
+| Karṇa | "Karṇa does not set an arrow twice, Śalya. Men like me are not made of tricks" (66.8) | **this is the only place of the sentence.** No talking snake |
+| Kṛṣṇa | he sees it on the string, steps hard on the car with both feet; it goes into the ground; the horses go down on their knees (66.10–11) | from the side: two feet, one board, eight knees |
+| It strikes | not the head but the diadem (66.11–17) | |
+| Who is in it | a great snake whose mother died in Khāṇḍava (66.21–23) | one finished shot of 1A (A26), Kṛṣṇa's voice, and a shape in the sky that falls in pieces (66.24) |
+
+→ The three "kept" weapons of Karṇa are one line of props: **the one spear** (2B, gone), **the Brahmā weapon** (the curse), **the one arrow** (gone). Three cloths and a gold tube hang on his car in the morning; in the evening the hooks are empty.
+
+## 25. What falls from whom
+
+The CE undresses the kings in this parva. One prop department, one table:
+
+| Who | What falls | Verse | What stays |
+|---|---|---|---|
+| Duryodhana | banner; mail split by a spear | 20.13; 20.30 | the diadem (9.31) |
+| Aśvatthāman | helmet-ornament | 15.37–38 | the jewel he was born with, under the cloth |
+| Kṛṣṇa | the goad and the reins, out of his hand | 19.14 | he picks them up again (19.15) |
+| Nakula | sword, shield, car; a bow round his neck that is not his defeat but a mercy | 17.91–95 | |
+| Yudhiṣṭhira | bow, mail, banner, quivers, car | 33.27–35 | the jewels on his body (33.30) |
+| Duḥśāsana | bow, driver, horses, car; mail, ornaments, clothes, garland | 61.1–5 | nothing is shown |
+| Vṛṣasena | | 62.60–61 | "a śāla tree in flower" |
+| **Arjuna** | the diadem | 66.16 | **a white cloth** (66.19) |
+| **Karṇa** | helmet, earrings, mail | 66.32–33 | the armlets (68.42); the banner until 67.14 |
+
+→ Arjuna loses the crown of a god and ties up his hair himself. Karṇa loses what goldsmiths made him in place of what he was born with (3.294). **Shoot the two falls with one lens:** a bright thing turning in the air, the same number of turns, the same dust. No music on either.
+
+→ Who picks up the diadem is not said. It lies there; the film does not go back to it.
+
+## 26. Sweat, sandal, powder, cloth
+
+- **PR_SWEAT.** Arjuna, driving out at noon: a great sweat (50.47). His palms carry an arrow and a strung bow in their lines (49.95). One close shot: water runs along the drawn arrow. Two acts later Karṇa says: "the prince's hands do not sweat" (57.39).
+- **The string wiped.** Arjuna wipes it twice (52.2; 66.54), Karṇa wipes his bow again and again (45.33). Same cloth sound.
+- **Red sandal** on both men and both cars (63.15): at the first look nobody can say whose hand it is. Use it once, in the shot of the four eyes.
+- **PR_WHITE_CLOTH.** White, plain, no gold, torn from nothing: he has it ready [the source is not said; do not show a tearing]. It stays on his head until KA-09-18. In 3B a white cloth lies on every head of the family.
+- **The waved cloths.** The Somakas wave their clothes and arms, embrace, dance (67.28). Colours for the first time since day 13. Karṇa's place is in the middle of it, quiet.
+
+## 27. Things that carry a scene
+
+- **The goad.** Kṛṣṇa's falls when the spear goes through his left arm (19.13–14); he bends down for it (19.15). Śalya's lies on the car's floor all through his quarrel with Karṇa: he takes it up when they become friends (57.33) [DESIGN].
+- **The bow round the neck.** Karṇa hangs Nakula's own strung bow round his neck (17.91): "like the moon in its ring" (17.92). The bow must be long enough to hang to the knee; the string leaves no mark.
+- **Feet.** They appear in this film more than in any other: soles with banners in their lines (49.95); feet on a car's floor (66.10); Arjuna and Kṛṣṇa at the king's feet (50; 69); the unwashed ones (5.76; 46.38; 69.29).
+- **Two conches in nets of gold, white as snow,** kissed and blown at the same moment (68.55–57). Before that sound, eleven seconds without any [DESIGN].
+- **The gold bed of the king** (PR_BED). He lies on it alone when he should be fighting (45.70), gets up from it wrongly glad (46.2–4), wrongly angry (48), and at last to embrace (69.10–12).
+- **The dice** are words only: "the end of the dice" (22.19), "arrows are the dice" (52.13), Karṇa "the stake" (63.25). No dice in the picture.
+
+## 28. What the CE does not have
+
+- **No lamps** on Karṇa's field: star \*1208, \*1227. The king drives out before the night.
+- **No chariot wheel lifted "four fingers with the earth"** (star \*1130); no "left wheel" (\*1122–\*1124): he says "a wheel in the middle" (66.61).
+- No finger-sized dwarf, no begging brāhmaṇa, no gold tooth, no pyre on a palm.
+- No necklace of Kuntī, no letter, no sign by which anybody could know him. The feet are Yudhiṣṭhira's own thought, told later (12.1.41–42).
+- No armour of birth and no scar on his ears: whole and bare since 3.294.31–32. The earrings of this parva are gold and hang on the ear like anybody's.
 - Kṛṣṇa has no flute and no peacock feather on any day of the war.

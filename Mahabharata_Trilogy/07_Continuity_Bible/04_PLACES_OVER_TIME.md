@@ -363,6 +363,26 @@ The design is in `../05_Design_Registers_P05-18/03_SETS_LOCATIONS.md`, Part III:
 
 **The bed of arrows is near the line of battle all the time.** Never cut to it in Film 2B after 7.4 except in one wide shot of the last day [DESIGN]: a small enclosure, a guard, smoke. Nobody mentions him.
 
+## 3D. The places of Film 3A, Parva 8 (Karṇa)
+
+The design is in `../05_Design_Registers_P05-18/03_SETS_LOCATIONS.md`, Part IV. **North at the top; Pāṇḍavas west, Kauravas east.** Day 17 has two wars at once: the last sworn men in the south, Karṇa in the middle. Karṇa always faces west: in the last hour the low sun is full on his face.
+
+| PLACE | STATE | WINDOW (CE) | HOW IT LOOKS NOW | NEVER CHANGES |
+|---|---|---|---|---|
+| LOC_KAURAVA_CAMP | the night without sleep | 8.1.1 – 8.1.13 | Duryodhana's house: four men, one lamp; a night "like a hundred years" (8.1.8) | the south gate |
+| LOC_KAURAVA_CAMP | the council; the water of the command | 8.6.1 – 8.7.6 | by lamp and first grey; before the house a seat of udumbara wood, linen, jars of gold and of earth (8.6.36–38) | the same three jars as for Bhīṣma and Droṇa; one man fewer in the front row [DESIGN] |
+| LOC_KAURAVA_CAMP | evening 16, dawn 17 | 8.22.1 – 8.26.23 | hands pressed in the evening; at dawn the honest list, Śalya's anger, the blessed car (8.26.8–12) | the same |
+| LOC_HASTINAPURA_CHAMBERS | the telling, third book | 8.1.25 – 8.5.110 ; 8.22.1 – 8.22.28 ; 8.69.40 – 8.69.43 | night again; Sañjaya has ridden "with horses like the wind" (8.1.25) and carries his own lamp [DESIGN]; the king and the queen fall (8.3.1–4) | the carved screen |
+| LOC_KURU_PLAIN | day 16 | 8.7.7 – 8.21.42 | gold and clean: a car like the young sun, men with wreaths, a field of beautiful things (8.14.26–49); wheels sink to the nave (8.19.31–33); a dusk in which nothing can be seen (8.21.36) | the thorn tree; the river bend |
+| LOC_KURU_PLAIN | day 17, morning to noon | 8.26.24 – 8.45.69 | wind from the wrong side; a headless cloud before the sun (8.31.41); gaps in both lines; two battles | the same |
+| LOC_KURU_PLAIN | day 17, after noon | 8.50.42 – 8.65.45 | every quarter without a stain, birds on the right (8.50.43–44); then long shadows; at the end a ring of cars that only look on (8.63.8–12, 25–27) | the same |
+| LOC_HIRANVATI_CAMP | the king's tent, noon | 8.45.70 – 8.50.41 | one brown tent, one opening to the east, a bed of gold; outside the war as a strip of white light [DESIGN]; at the end Dāruka brings the car (8.50.38–40) | the moat |
+| LOC_HIRANVATI_CAMP | the king's tent, sunset | 8.69.9 – 8.69.25 | the same strip of light, red, lying on the bed [DESIGN] | the same |
+| LOC_KARNA_GROUND | the duel | 8.66.1 – 8.67.34 | a little lower than the plain, dry crust over soft dark ground: an old river arm [DESIGN]; low red sun; "a wheel", never "the left wheel" | nothing to hold on to: no tree, no stone |
+| LOC_KARNA_GROUND | after | 8.67.35 – 8.68.63 ; 8.69.26 – 8.69.39 | no wind; people stand round him "to look at him" (8.68.3); wheel lines lead away to the east; a sun that touches him and goes (8.68.38) | the open wheel hole: it stays until 3B |
+| LOC_MAHENDRA | the teacher's lap | 8.29.4 – 8.29.7 | a memory of year 17: a tree, an old man asleep, a young man who does not move | the same old trees as in 1B and 2A |
+| LOC_CALF_PASTURE | the bell | 8.29.31 – 8.29.39 | high pale grass, one small bell; then no bell [DESIGN] | the crust under his foot gives with the sound of LOC_KARNA_GROUND |
+
 ## 4. Places waiting for their scenes
 
 These places have a design in the Location Bible. Their state row is written when their scene is written from the CE.

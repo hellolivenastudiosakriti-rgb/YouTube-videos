@@ -2,21 +2,21 @@
 
 These registers go on from `../05_Design_Registers_P01-04/`. Same idea: each person, thing, place and creature is designed once, locked, and used as the reference image every time it returns. They are filled parva by parva, after the scene spine of the parva is finished.
 
-**State:** Parvas 5 (Udyoga) and 6 (Bhīṣma), Film 2A, and Parva 7 (Droṇa), Film 2B, are in. Each file has Part I (Parva 5), Part II (Parva 6) and Part III (Parva 7). Parvas 8–18 follow.
+**State:** Parvas 5 (Udyoga) and 6 (Bhīṣma), Film 2A, Parva 7 (Droṇa), Film 2B, and Parva 8 (Karṇa), first third of Film 3A, are in. Each file has Part I (Parva 5), Part II (Parva 6), Part III (Parva 7) and Part IV (Parva 8). Parvas 9–18 follow.
 
 ## Files
 
 | File | What it holds |
 |---|---|
-| `01_CHARACTERS_AND_AGES.md` | The count; the year of the parva and the ages; CE bodies and faces; which LOOK in which cards; new people; one sign for each king of the two armies; people of the told tales. **Part II:** the war looks with and without mail, the new people, the kings' signs. **Part III:** who falls, the clothes of day fourteen, the five who saw Droṇa go, the banners of 7.80 |
-| `02_PROPS_WEAPONS_CHARIOTS.md` | Chariots, banners, one horse team per hero, weapons and armour, regalia and gifts, small things that carry a scene; NOT-CE list. **Part II:** the war slots filled, the conches, the bed, the pillow, the water. **Part III:** all war slots closed, the tied mail, the one spear, the lamps, the bed of grass, what the CE does not have (no eclipse, no conch over the king's word) |
-| `03_SETS_LOCATIONS.md` | The road of the film place by place with its hours; the Kuru hall on Kṛṣṇa's day (seating plan); what old sets gain; seven new sets; the style of told tales. **Part II:** who stands where (Pāṇḍavas west, Kurus east), the ten days, the tent, the two camps, the bed of arrows. **Part III:** day fourteen as a road (map), the night in five lights, the house of arrows, the dream, the old king's river |
-| `04_CREATURES_DIVINE.md` | Horses, divine beings, non-humans, animals, six omen sets. **Part II:** the form of Time, the swans, the magic of the rākṣasas, elephants, omen sets E7–E11. **Part III:** the horses of 7.22, Śiva seen three times from far, the serpents that become a bow, the night's people, the seers who come for Droṇa, the weapon of Nārāyaṇa, omen sets E12–E16 |
-| `05_REUSABLE_SCENES_AND_ASSETS.md` | Action kits K17–K23; events told twice; crowds; plates; build order for Film 2A. **Part II:** kits K24–K31, the arrays, one thing for each day. **Part III:** kits K32–K38, the film of the fathers and sons, build order 16–25 |
-| `generated/P05_G1_…`, `P06_G1_…`, `P07_G1_CHARACTER_APPEARANCES.md` | Every character: cards, speaking cards, first and last card |
-| `generated/P05_G2_…`, `P06_G2_…`, `P07_G2_SET_REUSE.md` | Every set and told tale with all its cards |
-| `generated/P05_G3_…`, `P06_G3_…`, `P07_G3_PROP_REUSE.md` | Prop families with their cards |
-| `tools/build_registers.py`, `tools/registers_P05.py`, `tools/registers_P06.py`, `tools/registers_P07.py` | The builder, and the hand-made data of the parva |
+| `01_CHARACTERS_AND_AGES.md` | The count; the year of the parva and the ages; CE bodies and faces; which LOOK in which cards; new people; one sign for each king of the two armies; people of the told tales. **Part II:** the war looks with and without mail, the new people, the kings' signs. **Part III:** who falls, the clothes of day fourteen, the five who saw Droṇa go, the banners of 7.80. **Part IV:** two days, who falls, the last hour of Karṇa and the white cloth of Arjuna, Draupadī's five sons get faces, those who know |
+| `02_PROPS_WEAPONS_CHARIOTS.md` | Chariots, banners, one horse team per hero, weapons and armour, regalia and gifts, small things that carry a scene; NOT-CE list. **Part II:** the war slots filled, the conches, the bed, the pillow, the water. **Part III:** all war slots closed, the tied mail, the one spear, the lamps, the bed of grass, what the CE does not have (no eclipse, no conch over the king's word). **Part IV:** the two cars side by side, the arrow in sandal powder, what falls from whom, sweat and cloth |
+| `03_SETS_LOCATIONS.md` | The road of the film place by place with its hours; the Kuru hall on Kṛṣṇa's day (seating plan); what old sets gain; seven new sets; the style of told tales. **Part II:** who stands where (Pāṇḍavas west, Kurus east), the ten days, the tent, the two camps, the bed of arrows. **Part III:** day fourteen as a road (map), the night in five lights, the house of arrows, the dream, the old king's river. **Part IV:** the plain with a hinge (two wars on one day), the low ground where Karṇa falls, the tent with the golden bed as a stage, the lonely pasture |
+| `04_CREATURES_DIVINE.md` | Horses, divine beings, non-humans, animals, six omen sets. **Part II:** the form of Time, the swans, the magic of the rākṣasas, elephants, omen sets E7–E11. **Part III:** the horses of 7.22, Śiva seen three times from far, the serpents that become a bow, the night's people, the seers who come for Droṇa, the weapon of Nārāyaṇa, omen sets E12–E16. **Part IV:** two white teams, horses that kneel, the Sun without a face, the ape and the girth, omen sets E17–E20 |
+| `05_REUSABLE_SCENES_AND_ASSETS.md` | Action kits K17–K23; events told twice; crowds; plates; build order for Film 2A. **Part II:** kits K24–K31, the arrays, one thing for each day. **Part III:** kits K32–K38, the film of the fathers and sons, build order 16–25. **Part IV:** kits K39–K46, Karṇa's sons, the hall comes back, build order 26–35 |
+| `generated/P05_G1_…`, `P06_G1_…`, `P07_G1_…`, `P08_G1_CHARACTER_APPEARANCES.md` | Every character: cards, speaking cards, first and last card |
+| `generated/P05_G2_…`, `P06_G2_…`, `P07_G2_…`, `P08_G2_SET_REUSE.md` | Every set and told tale with all its cards |
+| `generated/P05_G3_…`, `P06_G3_…`, `P07_G3_…`, `P08_G3_PROP_REUSE.md` | Prop families with their cards |
+| `tools/build_registers.py`, `tools/registers_P05.py`, `tools/registers_P06.py`, `tools/registers_P07.py`, `tools/registers_P08.py` | The builder, and the hand-made data of the parva |
 
 ## Legend
 
@@ -29,12 +29,12 @@ IDs (`CH_`, `CHR_`, `BNR_`, `PR_`, `LOC_`, `INL_`, `K…`) are the same as in Pa
 
 ## Counts
 
-| | Parva 5 | Parva 6 | Parva 7 |
-|---|---|---|---|
-| Spine cards | 180 | 197 | 249 |
-| Characters and groups | 112 | 76 | 89 |
-| Sets | 25 (7 NEW) | 7 (1 NEW) | 8 (3 NEW) |
-| Told tales and pictures inside speeches | 15 | 6 | 7 |
+| | Parva 5 | Parva 6 | Parva 7 | Parva 8 |
+|---|---|---|---|---|
+| Spine cards | 180 | 197 | 249 | 166 |
+| Characters and groups | 112 | 76 | 89 | 69 |
+| Sets | 25 (7 NEW) | 7 (1 NEW) | 8 (3 NEW) | 9 (2 NEW) |
+| Told tales and pictures inside speeches | 15 | 6 | 7 | 5 |
 
 ## How to rebuild
 

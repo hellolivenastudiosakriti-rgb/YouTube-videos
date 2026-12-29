@@ -55,4 +55,6 @@ Parva 5 aur 6 kahan hain: `00` (C01–C48 ki rows), `01` (saare looks ki CE wind
 
 **Parva 7 (Film 2B) kahan hai:** `00` (E01–E57 ki rows), `01` (naye looks; jaan-boojh kar rakhe apvaad §8), `02` (Karṇa, Droṇa din 14, bandha hua kavach, Ghaṭotkaca ki aakhri raat), `03` §4C, `04` §3C, `05` §3C, `06` §1C aur §4B, `07` §2.5 (3A aur 3B ke liye 33 LOCKED shots), §3 "Film 2B" (kaunsa purana shot kahan laga), §4C (plan).
 
+**Parva 8 (Film 3A ka pehla hissa) kahan hai:** `00` (din 16–17, naye janm-varsh, §5 mein chaar nayi gaanthein), `01` (naye looks: KRN_R, KRN_NM, KRN_S, KRN_X, ARJ_WC, YUD_BD, SHN_K, STS_K, PNY_A, CBR_A), `02` (Karṇa ka rath, dhanush Vijaya, sone ki nali wala baan, khaali rath), `03` §4D, `04` §3D, `05` §3D, `06` §1D aur §4C, `07` §4D (plan). Scenes abhi likhe jaane baaki hain.
+
 `P3C06` se aage ka production abhi purana draft hai (CE se dobara likha jayega: Film 3A, 3B). Jaise Film 3A likhi jayegi, `tools/check_continuity.py` ki seema (`P3C05`) aage badhani hogi.
