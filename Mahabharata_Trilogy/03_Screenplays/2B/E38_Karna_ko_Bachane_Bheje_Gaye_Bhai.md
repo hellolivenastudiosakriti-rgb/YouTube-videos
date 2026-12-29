@@ -24,7 +24,7 @@
 
 **Doosri khoj: "APNE KO APRAADHI JAISA".** *āgaskṛtam ivātmānam*: poore CE mein **do hi aadmi** apne ko aisa maante hain: **Karṇa** aaj (7.111.2), aur **Droṇa** kal, jhooth sunne ke baad (7.164.109). Dono jagah wahi Hindi.
 
-**Teesri khoj: SABHA KE DO AADMI.** Juye ki sabha mein Draupadī ke liye do hi log bole the: **Vidura** (2.61.51–) aur **Vikarṇa** (2.61.11–24). Aaj 7.112.43 mein CE un dono ko **ek hi saans mein** rakhti hai: "Vidura bahut roye, par aapse shaanti nahi paayi… **Vikarṇa maara gaya, rājendra**." Bas itna. Yahi Vikarṇa ki vidaai hai; ek hi line, aur usme koi vishеshan nahi.
+**Teesri khoj: SABHA KE DO AADMI.** Juye ki sabha mein Kaurava-paksh se Draupadī ke liye do hi log khade hue the: **Vidura** (2.61.51–) aur **Vikarṇa** (2.61.11–24). Aaj 7.112.43 mein CE un dono ko **ek hi saans mein** rakhti hai: "Vidura bahut roye, par aapse shaanti nahi paayi… **Vikarṇa maara gaya, rājendra**." Bas itna. Yahi Vikarṇa ki vidaai hai; ek hi line, aur usme koi visheshan nahi.
 
 **Chauthi khoj: "JEEVAN SE OOB GAYA".** Bhīṣma (6.111.10), aur aaj **Bhīma** (7.107.16) aur **Karṇa** (7.111.1), phir raat ko Sahadeva (7.142.18). Aaj aamne-saamne khade dono aadmi jeevan se oob chuke hain.
 
