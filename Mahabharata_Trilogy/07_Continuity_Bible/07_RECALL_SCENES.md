@@ -73,7 +73,7 @@ CE verses in the last column are the later places that speak of the moment.
 | P1C04S07 | the old father, the sweat, the tears | ADH_B, KRN_B | 5.139.5–12 |
 | P1C04S09-04 | Kuntī's eyes follow one torch | KUN_C | 11.27.6–11 |
 | P1C04S21, S22 | the lac house burns | BHM_B, KUN_C | 5.49.18–20; 8.61.12 |
-| P1C05S14-05, 08 | the prince and the dark maiden from the fire | DHD_A, DRP_A | 2.71.38–42; Parva 7 (Droṇa's fear); P3C05S06 |
+| P1C05S14-05, 08 | the prince and the dark maiden from the fire | DHD_A, DRP_A | 2.71.38–42; Parva 7 (Droṇa's fear); `P3C05S111`–`S113` |
 | P1C05S26-04, 05, 06 | Arjuna and the bow | ARJ_C | 3.13.103 |
 | P1C06S03-04, 07 | Gāṇḍīva given and strung | VRN_A, ARJ_N | P2C01S02 (unstrung); P3C01S04, S07; P3C10S07 |
 | P2C04S20-02, 03, 04 | the child on the banyan; the mouth with the world in it; the blue foot, the half smile | NRB_A, MRK_A | 5.92.52 (Kṛṣṇa in the Kuru hall, the same flax blue); 6.26.7 (the same verse); 6.33 (the mouths) |
@@ -208,6 +208,44 @@ CE verses in the last column are the later places that speak of the moment.
 | P3C03S19-10, 11 | a clear stream out of the earth; it falls on his lips | BHS_E | 13.153–13.154: it still runs at his right side [DESIGN] |
 | P3C03S22-02 | one man on foot, coming across the dark field | KRN_D | 11.27; 12.1 (they learn who he was) |
 
+### 2.5 Film 2B: locked for Films 3A and 3B
+
+| SHOT | WHAT IT HOLDS | LOOKS | COMES BACK IN |
+|---|---|---|---|
+| P3C04S01-05, 06, 07, 08 | a wheel that makes no sound; four fingers of air under it; the title in that strip | — | `P3C04S15-01`; `P3C05S105-11` (it touches the ground) |
+| P3C04S17-11 | the point of a sword in the dust, a leaf of gold caught in it | — | 10.8 (a sword and gold again, by night) [DESIGN] |
+| P3C04S19-07 | two maces strike together, two men fall at once | BHM_H, SHL_B | **9.11** (the same two, the same duel) |
+| P3C04S42-09, 10, 11, 12 | a goad that becomes a garland on his breast | KRS_C, ARJ_H | 8.66 (once more he takes something meant for Arjuna: he presses the car down) |
+| P3C04S50-07, 08 | from above: a red wheel, a golden hub; it turns once, and closes | — | the trailer; no other film |
+| P3C04S51-03 | a finger draws a round line in the dust | YUD_H | 11.27; 12.1 (the same hand) [DESIGN] |
+| P3C04S71-01 | straight from above: six cars, one boy | DRO_D, KRP_B, KRN_W, ASW_B, KTV_A, ABH_A | 8.67.3–5 and 9.60.46 (they are asked about it, one after another) |
+| P3C04S75-07 | a boy with a wheel lifted high; an old man looks on | ABH_D, DRO_D | `P3C05S121-05`; 8.51.67–73 (Kṛṣṇa speaks of it) |
+| P3C04S77-09 | his hair comes down over his eyes | ABH_D | **11.20.15** (Uttarā lifts just that hair with her hand, and lays his face in her lap) |
+| P3C04S80-01 | the sun on the western hill, like a crown of lotuses | — | `P3C05S72-01` (used); 8.68; 9.28; 13.153 (the sun turns north) |
+| P3C04S85-11 | the place between them is empty | — | 10.10; 11.27 [DESIGN] |
+| P3C05S25-10 | white horses go in at the gate; an upright line of hot air before them | ARJ_HW, KRS_C | `P3C05S131-01` (used) |
+| P3C05S27-04 | the first thing his opening eyes see: the same line | ARJ_HW | `P3C05S131-02` (used) |
+| P3C05S66-09 | red dust, and the line for the third time | ARJ_HW, KRS_C | `P3C05S131-03` (used) |
+| P3C05S29-07 | a white cord drawn tight on a breast-bone, an old hand pats it | DRO_W, DUR_M | `P3C05S121-08` (used); 9.31.52–55 (he puts on mail for the last time) |
+| P3C05S31-08 | the empty yoke; two seconds longer than it need | CR_HORSE_DRONA | `P3C05S107-02` (used) |
+| P3C05S38-12 | two arrows, in both palms | DUR_M | `P3C05S73-06`, `P3C05S101-06`; **9.29–9.57**: the hands that lift the mace |
+| P3C05S41-06 | a king without a weapon, both arms lifted | YUD_H | `P3C05S112-03` (the same gesture, Arjuna) |
+| P3C05S61-07, 08 | an arrow that is not shot; the tip of a bow on a shoulder | KRN_W, BHM_H | **11.27; 12.1–12.2** (they learn why) |
+| P3C05S71-05 | "I will kill Vṛṣasena before your eyes" | ARJ_HW | **8.62** |
+| P3C05S82-05 | he turns away; two fingers bend into the palm, as if he counted | KRN_W | 11.27; 12.1–12.2 |
+| P3C05S89-14 | his car, empty: three hooks, and nothing on them | — | **8.66–8.67** (he looks for a weapon) |
+| P3C05S95-01…10 | two armies asleep on one field, one long move from above; the moon | X_SOLDIER_KURU, X_SOLDIER_PANDAVA, X_DO_SAKHA, KRS_C, ARJ_HW, KRN_W | **10.8**: a second sleeping camp. The SAME move, the same height; nobody wakes up |
+| P3C05S105-02 | he asks something; one sees only the lips. His voice is recorded with the words of 12.27.15 and mixed out | DRO_W, YUD_H | **12.27.13–17**: there one hears it |
+| P3C05S105-11 | four hooves and two wheels come down to the ground; the first creak | YUD_H | 18.1–18.3. From this shot on, every shot of his car in 3A and 3B has THIS sound |
+| P3C05S111-06 | he becomes light, and all sounds are gone | DRO_W | 16.4; 18.5 (men who go back to what they were) [DESIGN] |
+| P3C05S112-06 | a hand in white hair | DRO_W | **10.8.16** (the man whose hand it is, seized by the hair); 11.23.30–42 |
+| P3C05S113-02…06 | an empty car, a wheel that slows down, a red sun behind its spokes | CR_HORSE_DRONA | 8.67 (another wheel, another red sun) |
+| P3C05S123-06 | eight seconds in which nobody holds anything | X_SOLDIER_PANDAVA, BHM_H | 9.61; 10.10 [DESIGN] |
+| P3C05S127-02, 03 | "All this is false!"; his bow falls into the ash | ASW_B, VYA_B | **10.1; 10.15** (Vyāsa stands before him once more) |
+| P3C05S128-03 | "you too are Rudra's": a key without a lock | VYA_B, ASW_B | **10.6–10.7** (the lock) |
+| P3C05S132-11 | a back of light, four fingers above the earth, going east | SHV_C | **10.6–10.7**: he stands at the gate of the camp, and now he is not before *their* car; 12.330.69–70 |
+| P3C05S132-12 | the lens on the earth; a wheel that cuts the clay | YUD_H | the first sound of Film 3A |
+
 ## 3. Recalls already built: check these pairs together
 
 | RECALL | WHOSE MEMORY | COMES FROM | RULE |
@@ -249,6 +287,35 @@ CE verses in the last column are the later places that speak of the moment.
 | P3C02S56-03 | Arjuna | — | R3: a new shot; no film has shown that noon (6.103.86–87) |
 | P3C03S08-03 | Bhīṣma | P1C01S19-04 | R1: the father's boon (6.114.33) |
 | P3C03S18-09 | nobody's | P1C03S18-01 | R1: the row of boys before a teacher (6.116.6, "as before, by age") |
+
+**Film 2B** (all cut-ins without sound unless it is said):
+
+| RECALL | WHOSE MEMORY | COMES FROM | RULE |
+|---|---|---|---|
+| P3C04S05-02 | Karṇa | P2C07S44-08 | R1, one second |
+| P3C04S12-04, 05, 06, 08 | Dhṛtarāṣṭra, who only heard it | P1C06S43-06, P2C01S23-04, P2C08S46-03, P2C07S75-03 | R1 with R6: almost without colour, as a blind man keeps things |
+| P3C04S65-04 | Sañjaya tells it | P2C04S60-01 | R1, three seconds |
+| P3C04S71-01 | nobody's: the same lens | P2C06S49-05, P3C02S46-08 | a new shot in the old frame: this time the middle is not empty |
+| P3C04S75-07 | nobody's: the same height, dust and sun | P3C02S19-08 | a new shot: a nephew with a wheel, as his uncle on day three |
+| P3C04S85-09 | nobody's: the same lens | P2C06S96-04 | a new shot: nobody runs to meet him |
+| P3C05S15-06 | Arjuna | P2C02S11-08 | R1 |
+| P3C05S56-04 | nobody's: dice | P1C07S05-11 | R1, sound of bone |
+| P3C05S57-06, 07, 08, 09 | Bhīma | P1C07S05-11, P1C04S21-07, P2C06S05-04, P1C07S18-01 | R1, cut on the beat of hooves (7.107.9–12); the two voices of the hall are the old recordings (R4) |
+| P3C05S60-06 | the seventh man, and we | P1C07S13-02 | R1: the only one who spoke for her |
+| P3C05S62-08 | nobody's: the same lens | P3C02S28-01 | a new shot: a post on a banner, for the second time |
+| P3C05S68-04 | nobody's: the same frame | P1C02S62-02 | a new shot: somebody gets up, and forgets what lies in the lap |
+| P3C05S89-11 | nobody's: the same lens | P3C02S39-08 | a new shot: his fingers close on nothing |
+| P3C05S91-06 | Kṛṣṇa speaks of him | P1C03S35-02 | R1, one second: the whole hand |
+| P3C05S93-05 | Yudhiṣṭhira | P2C03S30-01 | R1, with its own wind: the one warm picture of the night |
+| P3C05S97-06 | Duryodhana | P1C03S20-01 | R1, one second |
+| P3C05S105-04 | nobody's: the same two men, changed over | P3C02S04-04 | a new shot in the old frame |
+| P3C05S111-04 | nobody's: the same lens | P2C08S48-09 | a new shot: the teacher sits down where his pupil sat down |
+| P3C05S112-06 | nobody's: size and light | P1C07S10-06 | a new shot: the hair is white now |
+| P3C05S121-05, 07, 08 | Yudhiṣṭhira counts | P3C04S75-07, P1C07S13-03, P3C05S29-07 | R1, two seconds each |
+| P3C05S131-01, 02, 03 | Arjuna | P3C05S25-10, P3C05S27-04, P3C05S66-09 | the finished takes, with one figure added: `SHV_C`, from behind |
+| P3C05S132-07 | nobody's: his old hunter | P2C02S09-05 | R1 |
+
+In the 202 minutes of Film 2B, 17 finished shots of the earlier films come back as cut-ins (one of them, `P1C07S05-11`, twice), and five of its own.
 
 **How often:** 22 finished shots of the first two films come back in the 202 minutes of Film 2A, most of them for two to five seconds. One of them (`P1C07S07-04`) comes twice.
 
@@ -486,7 +553,9 @@ This table was the plan. **What was really cut in is in §3** (the rows `P2C07` 
 
 ## 4C. Film 2B, Parva 7: who remembers what, and which old shot is used
 
-**The rule: at most one recall for each day, two for day fourteen.** The film has its own mirror already: nearly everything in it is a father and a son. Most returns are therefore **matches** (same lens, same height, new picture), not cut-ins.
+*(This table was made before the scenes were written. What the finished chapters really do is in §3, "Film 2B".)*
+
+**The rule: at most one recall for each day, two for day fourteen.** Where a verse itself counts old things (7.10; 7.107.9–12; 7.170.29–35), the scene cuts them in one after another, one or two seconds each. The film has its own mirror already: nearly everything in it is a father and a son. Most returns are therefore **matches** (same lens, same height, new picture), not cut-ins.
 
 | SPOKEN IN | BY | OLD MOMENT | WHAT WE CUT IN | RULE |
 |---|---|---|---|---|
@@ -514,20 +583,7 @@ This table was the plan. **What was really cut in is in §3** (the rows `P2C07` 
 | 7.170.26–36 | Yudhiṣṭhira | the hall; the wheel; the tied mail | nothing: bitter words, dry face | R6 |
 | 7.173.4–8 | Arjuna | the man who walked before him since morning | the three far shapes of light of this same film, one second each | R1. The only recall of 2B inside itself |
 
-**Pictures of Parva 7 that later films need** (their shot numbers come when the production is written):
-
-| MOMENT | CARD | COMES BACK IN |
-|---|---|---|
-| the empty hooks on Karṇa's car | DR-24-08 | 8: he has no spear when he needs it |
-| "I will kill Vṛṣasena before your eyes" | DR-19-03 | 8.62 |
-| pierced palms | DR-10-08 | 9.29–9.57: the hands that lift the mace |
-| the sons of Draupadī asleep among the others | DR-25-08 | 10.8: a second sleeping camp. The SAME long take, the same height; nobody wakes up |
-| a hand in white hair | DR-27-05 | 10.8 (by the hair, by a foot); 11.23 |
-| the first creak of a wheel | DR-26-12 | 18.1–18.3 |
-| Aśvatthāman: "All this is false!" | DR-29-03 | 10.1 |
-| who walks before the car | DR-29-06, 29-10 | 10.6–10.7: this time he stands at the gate, and he is not on their side |
-| the bow in the closed hand | DR-27-04 | 11.23.30–42 |
-| Karṇa turns away and his face changes | DR-17-02; DR-22-06 | 11.27; 12.1 |
+**Pictures of Parva 7 that later films need:** §2.5, with their shot numbers. In short: the empty hooks (`P3C05S89-14`) for 8; "Vṛṣasena before your eyes" (`P3C05S71-05`) for 8.62; the pierced palms (`P3C05S38-12`) for 9; the sleeping field (`P3C05S95`) for 10.8; a hand in white hair (`P3C05S112-06`) for 10.8 and 11.23; "All this is false!" (`P3C05S127-02`) for 10.1; the one who walks before (`P3C05S132-11`) for 10.6–10.7; two times the tip of a bow (`P3C05S61-08`, `P3C05S82-03`) for 11.27 and 12.1; the creak of a wheel (`P3C05S105-11`) for 18.
 
 ## 5. Before you shoot a return to an old place: the list
 

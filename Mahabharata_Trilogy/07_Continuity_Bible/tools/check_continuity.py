@@ -72,11 +72,11 @@ born, seqs = {}, collections.OrderedDict()
 for l in T0.split('\n'):
     if l.startswith('| CH_'):
         c = cells(l); born[c[0]] = None if c[1] == '—' else int(c[1])
-    m = re.match(r'\| ([ABC]\d\d) \|', l)
+    m = re.match(r'\| ([ABCE]\d\d) \|', l)
     if m:
         c = cells(l); y = [int(x) for x in re.findall(r'-?\d+', c[3])]
         seqs[c[0]] = dict(a=ref(c[1]), b=ref(c[2], True), y=(y[0], y[-1]), what=c[4])
-if len(seqs) != 36 + 42 + 48: bad(f'00: {len(seqs)} sequences, expected 126')
+if len(seqs) != 36 + 42 + 48 + 57: bad(f'00: {len(seqs)} sequences, expected 183')
 
 # ---------- Look Bible ----------
 lb = rd(LOOKBOOK).split('\n'); looks = {}
@@ -97,7 +97,7 @@ for n, l in enumerate(t1):
     if head is None: head = c; continue
     if set(''.join(c)) <= set('-'): continue
     if section8 and head[0] == 'WHERE':
-        for w in re.findall(r'P\dC\d\dS\d\d|[ABC]\d\d(?:\.\d+)?', c[0]):
+        for w in re.findall(r'P\dC\d\dS\d{2,3}|[ABCE]\d\d(?:\.\d+)?', c[0]):
             for k in LOOK_RE.findall(c[1]): exc.add((w, k))
         continue
     if head[0] != 'LOOK': continue
@@ -168,13 +168,13 @@ for f in sorted(glob.glob(os.path.join(ROOT, '03_Screenplays', '1[AB]', '[AB]*.m
             sp = scene_span(' ; '.join(re.findall(r'\[CE ([^\]]*)\]', b)))
             scenes.append(dict(id=sid, seq=s, kind='S', span=sp or (seqs[s]['a'], seqs[s]['b']), looks=set(LOOK_RE.findall(b)) & set(looks),
                                shots=[], locs=set(re.findall(r'LOC_[A-Z0-9_]+', b))))
-# Film 2A: every paragraph carries its own [CE ...]; a paragraph without one belongs to the verse before it
-for f in sorted(glob.glob(os.path.join(ROOT, '03_Screenplays', '2A', 'C*.md'))):
+# Films 2A and 2B: every paragraph carries its own [CE ...]; a paragraph without one belongs to the verse before it
+for f in sorted(glob.glob(os.path.join(ROOT, '03_Screenplays', '2[AB]', '[CE]*.md'))):
     s = os.path.basename(f)[:3]; t = rd(f)
     m = re.search(r'^## 3\..*?(?=^## 4\.)', t, re.S | re.M)
     if not m: bad(f'{s}: no section 3'); continue
-    for sc in re.split(r'(?m)^(?=### C\d\d\.)', m[0])[1:]:
-        sid = re.match(r'### (C\d\d\.\d+)', sc)[1]; cur = (seqs[s]['a'], seqs[s]['b'])
+    for sc in re.split(r'(?m)^(?=### [CE]\d\d\.)', m[0])[1:]:
+        sid = re.match(r'### ([CE]\d\d\.\d+)', sc)[1]; cur = (seqs[s]['a'], seqs[s]['b'])
         sl = re.search(r'(?m)^`\[.*`$', sc); first = True
         for b in re.split(r'\n\s*\n', sc):
             sp = scene_span(' ; '.join(re.findall(r'\[CE ([^\]]*)\]', b)))
@@ -185,16 +185,16 @@ for f in sorted(glob.glob(os.path.join(ROOT, '03_Screenplays', '2A', 'C*.md'))):
 last = None
 for f in sorted(glob.glob(os.path.join(ROOT, '04_Production', 'Part[123]', 'P[123]C*.md'))):
     t = rd(f)
-    for m in re.finditer(r'^## (P\dC\d\dS\d\d) · (.*?)\n(.*?)(?=^## P|\Z)', t, re.S | re.M):
-        if m[1][:5] > 'P3C03': continue          # Films 2B, 3A, 3B are still the old design
+    for m in re.finditer(r'^## (P\dC\d\dS\d{2,3}) · (.*?)\n(.*?)(?=^## P|\Z)', t, re.S | re.M):
+        if m[1][:5] > 'P3C05': continue          # Films 3A, 3B are still the old design
         body = m[3]; g = lambda k: (re.search(rf'\*\*{k}:\*\* *(.*)', body) or [None, ''])[1]
         sp = scene_span(g('CE'))
         if not sp: bad(f'{m[1]}: no CE range'); continue
         shots = [cells(l) for l in body.split('\n') if re.match(r'\| \d', l)]
         ids = set(LOOK_RE.findall(g('CAST') + ' ' + ' '.join(c[3] for c in shots if len(c) > 3))) & set(looks)
         seq = next((s for s, v in seqs.items() if v['a'] <= sp[0] <= v['b'] and s != 'B01'), None)
-        c2a = re.search(r'Screenplay: `(C\d\d)', body)
-        if c2a: seq = c2a[1]                    # Film 2A names its screenplay scene
+        c2a = re.search(r'Screenplay: `([CE]\d\d)', body)
+        if c2a: seq = c2a[1]                    # Films 2A, 2B name their screenplay scene
         elif m[1] == 'P1C01S01': seq = 'A01'    # the invocation, 1.1.0
         elif not seq: seq = last                # a memory told inside the running sequence
         last = seq
@@ -252,7 +252,7 @@ if os.path.exists(P7):
     for f in glob.glob(os.path.join(ROOT, '04_Production', 'Part[123]', '*.md')):
         cur = None
         for l in rd(f).split('\n'):
-            m = re.match(r'## (P\dC\d\dS\d\d)', l)
+            m = re.match(r'## (P\dC\d\dS\d{2,3})', l)
             if m: cur = m[1]; allshots[cur] = {}; continue
             if cur and re.match(r'\| \d\d \|', l): allshots[cur][cells(l)[0]] = set(LOOK_RE.findall(cells(l)[3]))
     head = None
@@ -260,11 +260,11 @@ if os.path.exists(P7):
         if not l.startswith('|'): head = None; continue
         c = cells(l)
         if head is None: head = c; continue
-        for s, n in re.findall(r'(P\dC\d\dS\d\d)((?:-[\d, …]+)?)', l):
+        for s, n in re.findall(r'(P\dC\d\dS\d{2,3})((?:-[\d, …]+)?)', l):
             if s not in allshots: bad(f'07: {s} does not exist'); continue
             for k in re.findall(r'\d\d', n):
                 if k not in allshots[s]: bad(f'07: {s}-{k} does not exist')
-        m = re.match(r'(P\dC\d\dS\d\d)', c[0])
+        m = re.match(r'(P\dC\d\dS\d{2,3})', c[0])
         if head[0] == 'SHOT' and m and m[1] in allshots:
             locked += 1
             have = set().union(*allshots[m[1]].values()) if allshots[m[1]] else set()

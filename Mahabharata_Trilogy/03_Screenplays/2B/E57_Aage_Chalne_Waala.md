@@ -45,7 +45,7 @@
 | Vyāsa | look VYA_B | 7.173.3: "come by chance" |
 | The man who walks before | look SHV_C, only from behind | 7.173.4–8 |
 | Dhṛtarāṣṭra | look DHR_C, voice | 7.173.1 |
-| A child on a mother's lap | UMA_A, seen from behind; a child's hand | 7.173.59–60 |
+| A child on a mother's lap | UMA_B, seen from behind; a child's hand | 7.173.59–60 |
 | Yudhiṣṭhira | look YUD_H, only his car's wheel | the wheel of 7.164.107 |
 
 | Set | Props |
@@ -132,7 +132,7 @@ VYĀSA (VYA_B) [CE 7.173.14cdef]:
 ACTION [CE 7.173.15–17]: **द्रोण, कर्ण और कृप से रक्षित उस सेना पर, उनके सिवा, मन से भी कौन चढ़ सकता था?** अर्जुन के घुटने अपने आप मुड़ जाते हैं। वह हाथ जोड़ता है, उस ओर, जहाँ कोई नहीं है।
 
 
-ACTION [CE 7.173.59–63; DESIGN]: तीन सेकंड: एक माँ की गोद (UMA_A, पीछे से), और पाँच चोटियों वाला एक बच्चा, जो अपना छोटा-सा हाथ उठाता है; और ऊपर, एक देव की वज्र वाली बाँह हवा में रुक जाती है।
+ACTION [CE 7.173.59–63; DESIGN]: तीन सेकंड: एक माँ की गोद (UMA_B, पीछे से), और पाँच चोटियों वाला एक बच्चा, जो अपना छोटा-सा हाथ उठाता है; और ऊपर, एक देव की वज्र वाली बाँह हवा में रुक जाती है।
 
 
 VYĀSA (VYA_B) [CE 7.173.67ab]:

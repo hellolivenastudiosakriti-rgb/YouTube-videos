@@ -55,7 +55,7 @@ def main(a):
             p = os.path.join(d, fn)
             if fn == 'ledger.csv' or fn in done or not os.path.isfile(p):
                 continue
-            m = re.match(r'^((?:P[123]C\d\dS\d\d|TRL\d\dS\d\d)-\d\d[a-z]?(?:\.\d+|\.alt\d+)?|(?:MUS|THM)_[A-Z0-9_]+)', fn)
+            m = re.match(r'^((?:P[123]C\d\dS\d{2,3}|TRL\d\dS\d\d)-\d\d[a-z]?(?:\.\d+|\.alt\d+)?|(?:MUS|THM)_[A-Z0-9_]+)', fn)
             aid = m.group(1) if m else ''
             prompt = pr.get(aid, '')
             if not prompt:

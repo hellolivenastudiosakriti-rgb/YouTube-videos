@@ -305,8 +305,65 @@ What this file is for: one clock for the whole trilogy. Every age in the Cast & 
 | C46 | 6.114.90 | 6.115.65 | 55 | Swans; they weep, they dance; the pillow |
 | C47 | 6.116.1 | 6.116.51 | 55 | The whole family, one last time; "Let the war end with me" |
 | C48 | 6.117.1 | 6.117.34 | 55 | Karṇa |
+| E01 | 7.1.1 | 7.1.49 | 55 | Cold open: a wheel that makes no sound; an army that calls one name |
+| E02 | 7.2.1 | 7.4.15 | 55 | He weeps first, arms second, bows third |
+| E03 | 7.5.1 | 7.9.73 | 55 | A boat without a helmsman; and the end, told first |
+| E04 | 7.10.1 | 7.13.44 | 55 | The boon with a gap in it |
+| E05 | 7.13.45 | 7.15.17 | 55 | A sword sticks in the gold of a shield |
+| E06 | 7.15.18 | 7.16.21 | 55 | "The king is taken!" |
+| E07 | 7.16.22 | 7.16.49 | 55 | The oath in the fire |
+| E08 | 7.17.1 | 7.18.39 | 55 | "Where are you, Pārtha? Are you alive?" |
+| E09 | 7.19.1 | 7.23.19 | 55 | The bird; Satyajit falls; the king runs |
+| E10 | 7.24.1 | 7.27.14 | 55 | One elephant; a heart made two |
+| E11 | 7.27.15 | 7.29.1 | 55 | The goad and the garland |
+| E12 | 7.29.2 | 7.31.77 | 55 | Brothers |
+| E13 | 7.32.1 | 7.33.20 | 55 | "Today I shall bring down one of their best" |
+| E14 | 7.34.1 | 7.35.15 | 55 | "My father taught me" |
+| E15 | 7.35.16 | 7.38.30 | 55 | The door opens |
+| E16 | 7.39.1 | 7.40.24 | 55 | Only one man stood |
+| E17 | 7.41.1 | 7.42.19 | 55 | One man in the gap |
+| E18 | 7.43.1 | 7.45.26 | 55 | The mango orchard; Lakṣmaṇa |
+| E19 | 7.46.1 | 7.47.40 | 55 | Six around one |
+| E20 | 7.48.1 | 7.48.53 | 55 | The two cousins |
+| E21 | 7.49.1 | 7.49.21 | 55 | "I wanted honey, and did not see the fall" |
+| E22 | 7.50.1 | 7.50.60 | 55 | The camp that does not greet |
+| E23 | 7.50.61 | 7.51.43 | 55 | The oath |
+| E24 | 7.52.1 | 7.53.56 | 55 | "I shall go home, wishing to live" |
+| E25 | 7.54.1 | 7.55.40 | 55 | Three women |
+| E26 | 7.56.1 | 7.56.41 | 55 | The green bed; the secret |
+| E27 | 7.57.1 | 7.57.81 | 55 | The dream |
+| E28 | 7.58.1 | 7.61.42 | 55 | Be our boat; guard the king alone |
+| E29 | 7.61.43 | 7.65.32 | 55 | Walls inside walls |
+| E30 | 7.66.1 | 7.68.66 | 55 | "think well of me, brahmin"; the river's son |
+| E31 | 7.69.1 | 7.71.31 | 55 | A razor smeared with honey; a mail tied with a thread |
+| E32 | 7.72.1 | 7.76.42 | 55 | On the yoke; a lake and a house of arrows |
+| E33 | 7.77.1 | 7.80.38 | 55 | "here is your game of dice"; the palms; the conch |
+| E34 | 7.81.1 | 7.85.101 | 55 | The conch without the bow |
+| E35 | 7.86.1 | 7.90.50 | 55 | "you are a pledge, left with me" |
+| E36 | 7.91.1 | 7.101.74 | 55 | "we are only the occasion here, driver" |
+| E37 | 7.102.1 | 7.106.20 | 55 | "I am not Arjuna, Droṇa" |
+| E38 | 7.106.21 | 7.112.45 | 55 | The brothers who are sent to save Karṇa |
+| E39 | 7.113.1 | 7.119.28 | 55 | The tip of a bow; the arm; the sword |
+| E40 | 7.120.1 | 7.121.49 | 55 | The sun does not hide |
+| E41 | 7.122.1 | 7.124.33 | 55 | It sets now |
+| E42 | 7.125.1 | 7.132.22 | 55 | Shame; the dark; the oldest man in the war |
+| E43 | 7.132.23 | 7.137.51 | 55 | Swords drawn between generals; a day is named |
+| E44 | 7.138.1 | 7.143.42 | 55 | The lamps; the second brother he lets live |
+| E45 | 7.144.1 | 7.148.20 | 55 | Names called in the dark, as at a svayaṃvara |
+| E46 | 7.148.21 | 7.154.63 | 55 | Ghaṭotkaca; the spear |
+| E47 | 7.155.1 | 7.158.62 | 55 | Kṛṣṇa dances; a king wipes his eyes |
+| E48 | 7.159.1 | 7.160.37 | 55 | The sleep; the moon |
+| E49 | 7.161.1 | 7.164.17 | 55 | Teacher and pupil, the last time |
+| E50 | 7.164.18 | 7.164.85 | 55 | Two boyhood friends; "leaving dharma" |
+| E51 | 7.164.86 | 7.164.151 | 55 | The seers at the bedside; the word; his weapons do not come |
+| E52 | 7.164.152 | 7.165.57 | 55 | Droṇa lays his weapon down; the hand in the white hair |
+| E53 | 7.165.58 | 7.167.50 | 55 | A question nobody can answer; the mail of truth |
+| E54 | 7.168.1 | 7.169.62 | 55 | Six men on one side quarrel over a dead teacher |
+| E55 | 7.170.1 | 7.171.69 | 55 | The sky full of lights; a hundred thousand men get down |
+| E56 | 7.172.1 | 7.172.94 | 55 | The last fire; a son lays down his bow |
+| E57 | 7.173.1 | 7.173.107 | 55 | The man who walks before; the end of Film 2B |
 
-C01 is a cold open taken from Parva 6 and stands before the Udyoga scenes; the checker reads the sequence of a 2A scene from its screenplay number (`C01` … `C48`), not from the verse.
+C01 is a cold open taken from Parva 6 and stands before the Udyoga scenes; the checker reads the sequence of a 2A scene from its screenplay number (`C01` … `C48`), not from the verse. It does the same for Film 2B (`E01` … `E57`), because some of its scenes quote a verse out of order.
 
 ### After Film 2A (from the CE intervals; the scenes are written later)
 

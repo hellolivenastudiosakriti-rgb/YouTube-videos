@@ -34,7 +34,7 @@
 
 ## Purane drafts is naksha mein kahan jaate hain
 
-`P2C07`, `P2C08`, `P3C01`–`P3C03` → 2A · `P3C04`, `P3C05` → 2B · `P3C06`–`P3C08` → 3A · `P3C09`, `P3C10` → 3B. **2A ke paanchon chapters 27 Dec ko CE se dobara likhe gaye.** Baaki (`P3C04`–`P3C10`) purane design hain; Part 1 ki tarah CE se dobara likhe jaayenge. Film ke naam 26 Dec ko saari files mein badal diye gaye hain.
+`P2C07`, `P2C08`, `P3C01`–`P3C03` → 2A · `P3C04`, `P3C05` → 2B · `P3C06`–`P3C08` → 3A · `P3C09`, `P3C10` → 3B. **2A ke paanchon chapters 27 Dec ko aur 2B ke dono chapters 29 Dec ko CE se dobara likhe gaye.** Baaki (`P3C06`–`P3C10`) purane design hain; Part 1 ki tarah CE se dobara likhe jaayenge. Film ke naam 26 Dec ko saari files mein badal diye gaye hain.
 
 **Naam ki chaabi (purani files ke liye):**
 - **Part 2 = Film 2A + 2B. Part 3 = Film 3A + 3B.** "Part 4" ab nahi hai; woh Film 3B hai.

@@ -1,6 +1,6 @@
 # AD BREAKS — AUTO-GENERATED from `05_Scene_Index_GENERATED.md` (`tools/ad_breaks.py`)
 
-**66 breaks in 25 chapters.** Placed by rule; the Brain strengthens any weak hook in the script pass.
+**97 breaks in 25 chapters.** Placed by rule; the Brain strengthens any weak hook in the script pass.
 
 **YouTube facts (checked 5 Dec 2026):**
 - Mid-rolls are possible only on monetized videos of 8 minutes or more. Every chapter qualifies (17:30–32:15).
@@ -120,54 +120,85 @@
 | 8 | 61:00 | P2C06S71 EXT. THE NORTHERN PLAIN — NOON: THE POLE OF THE CHARIOT | Mahābhārata ka sabse bada yoddha girta nahi. Woh bas rath ka dand pakad leta hai. | P2C06S72 EXT. THE NORTHERN PLAIN — NOON: A GARLAND OF GOLDEN FLOWERS |
 | 9 | 68:22 | P2C06S84 INT. VIRĀṬA'S HALL — LATE AFTERNOON: WHO HAS DONE THIS? | Poore hall mein sirf ek ladka jaanta hai ki zameen par kaun baitha hai. | P2C06S85 INT. VIRĀṬA'S HALL — LATE AFTERNOON: SOME SON OF A GOD |
 
-## P2C07 · शांतिदूत (29:05) — 3 breaks
+## P2C07 · शांतिदूत (68:00) — 8 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 7:20 | P2C07S04 EXT. THE ROAD TO UPAPLAVYA — ŚALYA TRAPPED | Mama Pāṇḍavon ki or ja rahe the — ek daawat ne unhe Kauravon ka bana diya. Par woh Karṇa ke liye ek zeher ki sui chhupa lete hain. | P2C07S05 EXT. UPAPLAVYA — SAÑJAYA AND THE FIVE VILLAGES |
-| 2 | 14:35 | P2C07S08 INT. UPAPLAVYA — "BHĪMA? ŚĀNTI?" | Jo Bhīma gada chhoo kar kasam khaata tha — aaj shaanti ki baat karta hai. Kṛṣṇa use waise bhadkaate hain jaise hawa aag ko. | P2C07S09 INT. UPAPLAVYA — DRAUPADĪ'S HAIR — EMOTIONAL ELEVATION |
-| 3 | 23:20 | P2C07S11 INT. THE GREAT HALL — THE EMBASSY — ELEVATION #6 | Shaanti ka aakhri prastaav — aur pehli baar Kṛṣṇa ki aawaaz mein aag: "kul ke liye ek purush ko tyag do." | P2C07S12 INT. THE GREAT HALL — GĀNDHĀRĪ |
+| 1 | 8:00 | P2C07S11 INT. KṚṢṆA'S BEDCHAMBER, DVĀRAKĀ — DAY: A SLEEPING MAN | Do raaste, ek kamra, ek soya hua aadmi. Kaun kahan baithega? | P2C07S12 INT. KṚṢṆA'S BEDCHAMBER, DVĀRAKĀ — DAY: WHO WAS FIRST |
+| 2 | 14:47 | P2C07S19 EXT. THE ROADS TO HĀSTINAPURA — DAY: ELEVEN | Gyarah senaon ke beech se ek boodha paidal guzarta hai. | P2C07S20 INT. THE HALL AT HĀSTINAPURA — DAY: A SHARP WORD |
+| 3 | 22:50 | P2C07S28 INT. THE BLIND KING'S ROOM — NIGHT: AT THE DOOR | Doot aata hai, raja ko dosh deta hai, aur sandesh bataye bina so jaata hai. | P2C07S29 INT. THE BLIND KING'S ROOM — DEEP NIGHT: WHO CANNOT SLEEP |
+| 4 | 30:28 | P2C07S38 INT. THE WHITE HALL — NOON: DO NOT BE AFRAID | Beta baap ke pairon ke paas baithta hai, aur poori film mein ek hi baar narm hota hai. | P2C07S39 INT. THE WHITE HALL — AFTERNOON: BANNERS AND HORSES |
+| 5 | 38:02 | P2C07S48 EXT. THE EDGE OF THE CAMP — SUNSET: DOGS OVER A PIECE OF MEAT | Vishva ka sabse bada raja do kutton ko dekh kar rajneeti samjhata hai. | P2C07S49 EXT. THE OPEN HALL, UPAPLAVYA — NIGHTFALL: I WILL GO |
+| 6 | 45:30 | P2C07S56 EXT. VṚKASTHALA — RED EVENING: ONE OF THE FIVE | Un paanch gaon mein se ek. Unhe chhodkar ratnon ke mahal ko dekhta kaun hai? | P2C07S57 INT. THE HALL AT HĀSTINAPURA — NIGHT: TO BIND |
+| 7 | 53:40 | P2C07S63 INT. THE GREAT HALL — MORNING: THE PEACE IS IN YOUR POWER | Vidura ke shabd, jo terah baras pehle kisi ne nahi sune, aaj Kṛṣṇa ke munh se laut aate hain. | P2C07S64 INT. THE GREAT HALL — THE INLAY MOVES: A HANDFUL OF REEDS |
+| 8 | 60:46 | P2C07S70 INT. THE HALF-EMPTY HALL — FORENOON: BIND HIM | "इसे बाँध दीजिए": Kṛṣṇa boodhon ko woh karne ko kehte hain jo unhone kabhi nahi kiya. | P2C07S71 INT. THE HALF-EMPTY HALL — FORENOON: IT IS YOU WHO ARE TO BLAME |
 
-## P2C08 · कर्ण (24:15) — 2 breaks
-
-| # | at | after scene | why they wait (hook) | back with |
-|---|---|---|---|---|
-| 1 | 7:00 | P2C08S03 EXT. KṚṢṆA'S CHARIOT — OMENS AND FAREWELL | "Jahan dharma hai, wahin jay hai" — yeh vaakya Karṇa ke munh se. | P2C08S04 EXT. GAṄGĀ BANK — NOON — KUNTĪ AND KARṆA — EMOTIONAL PEAK OF PART II |
-| 2 | 15:15 | P2C08S06 EXT. HIRAṆVATĪ CAMP — ULŪKA | Ek dūt, ek apmaan — "bina tel ke til". Aur Arjuna ka jawab: "kal suryoday par." | P2C08S07 INLAY — AMBĀ (I) — THE REJECTED BRIDE; RĀMA AGAINST BHĪṢMA |
-
-## P3C01 · गीता (19:25) — 2 breaks
+## P2C08 · कर्ण (39:00) — 4 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 5:55 | P3C01S04 EXT. BETWEEN THE ARMIES — THE CHARIOT — "MAIN NAHI LADOONGA" | Jahan Part II khatm hua tha — Gāṇḍīva rath ke farsh par. Aur Kṛṣṇa ka pehla vaakya thappad jaisa. | P3C01S05 EXT. THE CHARIOT — THE TEACHING |
-| 2 | 12:25 | P3C01S06 EXT. THE CHARIOT — THE FORM OF TIME — ELEVATION #1 OF PART III | Trilogy ki sabse badi chhavi — neela devta nahi, **Kaal**. | P3C01S07 EXT. THE CHARIOT — "NAṢṬO MOHAḤ" — GĀṆḌĪVA LIFTED |
+| 1 | 7:44 | P2C08S09 EXT. THE GAṄGĀ — MORNING TO AFTERNOON: THE SHADE OF HIS CLOTH | Ek shabd nahi. Chhaaya chhoti hoti jaati hai. | P2C08S10 EXT. THE GAṄGĀ — AFTERNOON: RĀDHEYA |
+| 2 | 15:24 | P2C08S19 INT. THE COUNCIL TENT ON THE HIRAṆVATĪ — AFTERNOON: BLUE SILK | Do shishya, ek guru. Guru chala jaata hai. | P2C08S20 EXT. THE CAMP ON THE HIRAṆVATĪ — LATE AFTERNOON: NOBODY WANTS HIM |
+| 3 | 23:32 | P2C08S31 EXT. THE BANK OF THE YAMUNĀ — DUSK, TOLD BY LAMPLIGHT: ALONE BY THE RIVER | Kisi se kuch nahi maangti. | P2C08S32 INT. STHŪṆA'S HOUSE IN THE EMPTY FOREST — DUSK, TOLD BY LAMPLIGHT: EYES LIKE HONEY |
+| 4 | 31:00 | P2C08S40 INT. THE KING'S ROOM; THE LAND FROM ABOVE — NIGHT INTO DAY: THE EARTH | "ये सब विश्व की माताएँ हैं।" Aur unke beech ek chhota sa gol maidaan. | P2C08S41 EXT. THE KAURAVA CAMP — BEFORE DAWN: THE LION AND THE JACKAL |
 
-## P3C02 · नौ दिन (21:00) — 2 breaks
-
-| # | at | after scene | why they wait (hook) | back with |
-|---|---|---|---|---|
-| 1 | 6:30 | P3C02S03 EXT. KURUKṢETRA — DAY TWO — BHĪMA AND THE KALIṄGAS | Film ka sabse shareerik drishya — gada chhod kar talwaar, aur haathi ke daanton par chadh kar ek rajkumar ke do tukde. | P3C02S04 EXT. KURUKṢETRA — DAY THREE — THE DISCUS — ELEVATION #2 OF PART III |
-| 2 | 14:45 | P3C02S06 EXT. KURUKṢETRA — DAY EIGHT — IRĀVAT | Ek ladka jo Indralok mein pita se pehli baar mila tha — aaj pita ko pata bhi nahi ki woh gir gaya. | P3C02S07 EXT. KURUKṢETRA — DAY NINE — THE WHIP |
-
-## P3C03 · शरशय्या (18:15) — 1 break
+## P3C01 · गीता (15:00) — 1 break
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 8:30 | P3C03S03 EXT. THE ARROW-BED — DUSK — THE PILLOW AND THE WATER | Raja makhmal ke takiye laate hain — pitamah muskurate hain: "veer ki shayya par yeh shobha nahi dete." | P3C03S04 EXT. THE ARROW-BED — NIGHT — KARṆA |
+| 1 | 8:00 | P3C01S08 EXT. KURUKṢETRA, THE MIDDLE — LATER MORNING: TO HOLD THE WIND | "छलने वालों का जुआ मैं हूँ।" Yeh shabd sunkar Arjuna pehli baar apne dost se darta hai. | P3C01S09 EXT. KURUKṢETRA, THE MIDDLE — MORNING: SHOW ME |
 
-## P3C04 · चक्रव्यूह (24:15) — 2 breaks
-
-| # | at | after scene | why they wait (hook) | back with |
-|---|---|---|---|---|
-| 1 | 7:30 | P3C04S03 INSIDE THE WHEEL — LAKṢMAṆA; "HIS BOW — THEN FROM BEHIND" | Droṇa ko ladke par garv hai — aur wahi batate hain use kaise maarna hai. | P3C04S04 INSIDE THE WHEEL — SWORD, WHEEL AND MACE |
-| 2 | 16:45 | P3C04S07 EXT. KURUKṢETRA — DAY FOURTEEN — AROUND THE GURU | Guru ko haraana nahi — unki pradakshina kar ke aage nikal jaana. | P3C04S08 EXT. MID-BATTLE — THE HORSES BATHED |
-
-## P3C05 · रात्रि और द्रोण (21:00) — 2 breaks
+## P3C02 · नौ दिन (55:00) — 6 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 8:00 | P3C05S03 EXT. PĀṆḌAVA LINES — KṚṢṆA DANCES | Sab ro rahe hain — aur Kṛṣṇa hans rahe hain, naach rahe hain. | P3C05S04 EXT. KURUKṢETRA — DAY FIFTEEN — DRUPADA AND VIRĀṬA FALL |
-| 2 | 13:00 | P3C05S05 EXT. KURUKṢETRA — DAY FIFTEEN — "AŚVATTHĀMĀ HATAḤ" | Jisne kabhi jhooth nahi bola — uske munh se aadha sach. Aur rath, jo chaar angul upar chalta tha, zameen chhoo leta hai. | P3C05S06 EXT. DROṆA'S CHARIOT — DROṆA IN YOGA — THE HEAD TAKEN |
+| 1 | 7:42 | P3C02S08 EXT. KURUKṢETRA — AFTER NOON: THE PALM FALLS | Parpota pardaada ki dhvaja gira deta hai. Pardaada ke chehre par gussa nahi. | P3C02S09 EXT. KURUKṢETRA — AFTERNOON: UTTARA |
+| 2 | 15:45 | P3C02S17 EXT. KURUKṢETRA — AFTER NOON, THE THIRD DAY: ONE MAN ON FOUR SIDES | Ek aadmi, chaaron dishaaon mein. Na jaadu, na roshni: sirf raftaar. | P3C02S18 EXT. KURUKṢETRA — AFTERNOON, THE THIRD DAY: WELL DONE, PĀRTHA |
+| 3 | 23:50 | P3C02S25 INT. BHĪṢMA'S TENT — THE SAME NIGHT: ON WHOM DO THEY LEAN? | Dono ne aaj ek hi aath bachche khoye hain. Ek dwaar ke paas baithta hai, ek shayya par. | P3C02S26 INT. BHĪṢMA'S TENT; THE KAURAVA CAMP — DEEP NIGHT, AFTER THE FOURTH DAY: A BRIGHT BED |
+| 4 | 31:00 | P3C02S32 EXT. KURUKṢETRA — MORNING, THE SEVENTH DAY: THE RING | Ek phool, jo dheere-dheere ghoom raha hai. Beech mein ek safed bindu: Bhīṣma. | P3C02S33 EXT. KURUKṢETRA — NOON TO SUNSET, THE SEVENTH DAY: THE OPEN EYE |
+| 5 | 39:00 | P3C02S40 EXT. KURUKṢETRA — EVENING, THE EIGHTH DAY: TWO MEN, ONE CAR | Bhīma kuch kehte hain. Shabd sunaai nahi dete. Arjuna ab bhi aadha muskura rahe hain. | P3C02S41 EXT. KURUKṢETRA — LATE AFTERNOON, THE EIGHTH DAY: A CURSE ON WEALTH |
+| 6 | 47:00 | P3C02S48 EXT. KURUKṢETRA — LATE AFTERNOON, THE NINTH DAY: A KINGDOM THAT ENDS IN HELL | Us din woh turant bola tha. Aaj nazar pher leta hai. | P3C02S49 EXT. KURUKṢETRA — LATE AFTERNOON, THE NINTH DAY: THE WHIP |
+
+## P3C03 · शरशय्या (25:00) — 2 breaks
+
+| # | at | after scene | why they wait (hook) | back with |
+|---|---|---|---|---|
+| 1 | 8:00 | P3C03S08 EXT. KURUKṢETRA; THE SKY — LATE AFTERNOON, THE TENTH DAY: SEVEN FACES | Aakaash mein saat chehre, jo pehli film mein nadi ke kinaare the. Aathvaan neeche hai. | P3C03S09 EXT. KURUKṢETRA — LATE AFTERNOON, THE TENTH DAY: THESE ARROWS ARE NOT ŚIKHAṆḌIN'S |
+| 2 | 16:20 | P3C03S16 EXT. THE BED OF ARROWS — THE SAME EVENING: THE SURGEONS | "युद्ध से रुक जाओ, राजाओ।" Koi uttar nahi deta. | P3C03S17 EXT. THE PĀṆḌAVA CAMP — NIGHT, AFTER THE TENTH DAY: THE EYE |
+
+## P3C04 · चक्रव्यूह (91:00) — 11 breaks
+
+| # | at | after scene | why they wait (hook) | back with |
+|---|---|---|---|---|
+| 1 | 7:55 | P3C04S08 EXT. THE KAURAVA CAMP, then KURUKṢETRA — MORNING: THE GARLAND | Yeh Droṇa ki sabse khush subah hai. | P3C04S09 EXT. KURUKṢETRA; INT. DHṚTARĀṢṬRA'S CHAMBERS — DAY; NIGHT: THE END, FIRST |
+| 2 | 14:45 | P3C04S16 EXT. KURUKṢETRA — AFTERNOON, THE ELEVENTH DAY: THE LAUGH | Dhanush toot gaya: woh kandhe uchkaata hai aur talwaar utha leta hai. | P3C04S17 EXT. KURUKṢETRA — THE SAME MINUTES: THE SWORD THAT STUCK |
+| 3 | 23:00 | P3C04S26 EXT. THE KAURAVA CAMP — THE HOUR BEFORE DAWN: INTO THOSE WORLDS | Shapath aadhi ek aadmi bolta hai, aadhi doosra. | P3C04S27 EXT. KURUKṢETRA — DAWN, THE TWELFTH DAY: WHEN I AM CALLED |
+| 4 | 30:30 | P3C04S34 EXT. KURUKṢETRA — BEFORE NOON: THE KING RUNS | Raja bhaagta hai. Darr se nahi: vachan se. | P3C04S35 EXT. KURUKṢETRA — NOON: POISON, FIRE, DICE |
+| 5 | 37:15 | P3C04S41 EXT. KURUKṢETRA — EVENING LIGHT, THE TWELFTH DAY: THE SHOT THAT WAS NOT SHOT | Nishaana saaf hai. Dushman ki peeth saamne hai. Aur Arjuna dori dheeli chhod deta hai. | P3C04S42 EXT. KURUKṢETRA — EVENING LIGHT: THE GARLAND |
+| 6 | 45:25 | P3C04S48 EXT. THE KAURAVA CAMP — DAWN, THE THIRTEENTH DAY: A TAUNT | "आप बाद में बदल गए।" Is ek taane ki keemat ek ladka chukayega. | P3C04S49 INT. DHṚTARĀṢṬRA'S CHAMBERS — NIGHT: HOW DID HE PLAY? |
+| 7 | 53:10 | P3C04S56 EXT. KURUKṢETRA — INSIDE THE WHEEL: A MORSEL FROM THE MOUTH | Raja haath se nikal jaata hai, aur ek pal ko uska chehra bacche ka ho jaata hai. | P3C04S57 EXT. KURUKṢETRA — INSIDE THE WHEEL: A HILL SHAKES |
+| 8 | 60:50 | P3C04S64 INT. DHṚTARĀṢṬRA'S CHAMBERS; EXT. KURUKṢETRA — NIGHT; NOON: THEY ALL RAN | Sab bhaage. Sab hans rahe hain. Woh pahunch jayenge. | P3C04S65 INT. DHṚTARĀṢṬRA'S CHAMBERS; EXT. KURUKṢETRA — NIGHT; NOON: EXCEPT PĀRTHA |
+| 9 | 68:10 | P3C04S71 EXT. KURUKṢETRA — AFTERNOON, INSIDE THE WHEEL: THE RING | Upar se: chhe rath, juye andar ki taraf. Beech mein ek. | P3C04S72 EXT. KURUKṢETRA — INSIDE THE RING: ONE AFTER ANOTHER |
+| 10 | 76:00 | P3C04S80 EXT. KURUKṢETRA; THE WESTERN MOUNTAIN — SUNSET: THE SUN TAKES ITS LIGHT BACK | Yahi pahaad, yahi lens: kal isi waqt yeh phir dikhega. | P3C04S81 EXT. THE PĀṆḌAVA CAMP — DUSK, THE THIRTEENTH DAY: MEN WHO SIT |
+| 11 | 83:50 | P3C04S87 INT. THE PĀṆḌAVA CAMP, THE KING'S TENT — NIGHT: WHAT PEACE FOR MY HEART? | Haath hawa mein ek oonchai naapta hai: itna. | P3C04S88 INT. THE PĀṆḌAVA CAMP, THE KING'S TENT — NIGHT: HE WOULD NOT SAY THAT |
+
+## P3C05 · रात्रि और द्रोण (111:00) — 13 breaks
+
+| # | at | after scene | why they wait (hook) | back with |
+|---|---|---|---|---|
+| 1 | 8:00 | P3C05S09 INT. THE PĀṆḌAVA CAMP, ARJUNA'S QUARTER — DEEP NIGHT: A FRIEND MAKES A BED | Jise duniya bhagwan maanti hai, woh dost ke liye ghaas bichha raha hai. | P3C05S10 EXT. THE PĀṆḌAVA CAMP, SMALL FIRES — THE SAME NIGHT: IF WE HAVE EVER DONE ANY GOOD |
+| 2 | 16:10 | P3C05S18 INT./EXT. THE PĀṆḌAVA CAMP — MORNING: ONLY GUARD THE KING | Arjuna apne sabse acche yoddha ko jaane nahi deta: "bas raja ki raksha." | P3C05S19 INT. DHṚTARĀṢṬRA'S CHAMBERS; HĀSTINAPURA, THE GROUNDS — A GREY MORNING: THE SILENT HOUSES |
+| 3 | 23:45 | P3C05S29 EXT. KURUKṢETRA, BEHIND THE GATE — FORENOON: THE KNOT | Shishya ne "swasti" maangi thi, nahi mili. Uske dushman ko mil gayi. | P3C05S30 EXT. KURUKṢETRA, THE WEST SIDE — FORENOON: A WITNESS |
+| 4 | 31:45 | P3C05S41 EXT. KURUKṢETRA, THE WEST SIDE — LATE AFTERNOON: LIFTED ARMS | Raja zameen par, bina shastra, dono baanhein upar. Yahi frame kal phir aayega. | P3C05S42 EXT. KURUKṢETRA, THE WEST SIDE — LATE AFTERNOON: FIVE FINGERS |
+| 5 | 40:00 | P3C05S52 EXT. KURUKṢETRA, THE GATE; THE CORRIDOR — LATE AFTERNOON: EIGHTY-FIVE, AND SIXTEEN | Pachaasi baras ka aadmi solah baras ke ladke ki tarah naachta hai. | P3C05S53 EXT. KURUKṢETRA, THE KING'S PLACE — LATE AFTERNOON: WHOM SHALL I SEND NOW? |
+| 6 | 48:00 | P3C05S60 EXT. KURUKṢETRA; INT. DHṚTARĀṢṬRA'S CHAMBERS — LATE AFTERNOON: THE SEVENTH NAME | Saat aadmi, saat baan. Saatwaan mudta hai: yeh woh aadmi hai jo sabha mein bola tha. | P3C05S61 EXT. KURUKṢETRA, AN EMPTY RING OF GROUND — LATE AFTERNOON: THE TIP OF A BOW |
+| 7 | 56:00 | P3C05S68 EXT. THE OLD KING'S GROVE; THE FIELD — SUNSET LIGHT: HE GETS UP | Ek boodha aadmi sandhya kar raha hai. Use pata nahi ki uski god mein kya hai. | P3C05S69 EXT. KURUKṢETRA, WEST — THE SUN ONE FINGER HIGH: "DO NOT STRIKE YOUR TEACHER" |
+| 8 | 63:30 | P3C05S78 EXT. KURUKṢETRA — NIGHT, NO LAMP: TWO ENEMIES IN THE DARK | Woh jiske mama ko abhi gaali di gayi, ussi se raja kehta hai: dost, bacha lo. | P3C05S79 EXT. KURUKṢETRA — NIGHT, NO LAMP: "TOMORROW" |
+| 9 | 71:00 | P3C05S86 EXT. KURUKṢETRA — MIDNIGHT: WHAT HE WAS LIKE | Andha raja poochhta hai: uske ghode kitne bade the? | P3C05S87 EXT. KURUKṢETRA; THE SKY — MIDNIGHT: THE EIGHT-WHEELED THUNDERBOLT |
+| 10 | 78:45 | P3C05S94 EXT. KURUKṢETRA — THE THIRD WATCH: "STOP" | Arjuna sirf apni sena se nahi kehta: "so jaao." Woh dono senaon se kehta hai. | P3C05S95 EXT. KURUKṢETRA, from above — THE THIRD WATCH; MOONRISE: THE SLEEPING ARMY |
+| 11 | 87:00 | P3C05S103 EXT. KURUKṢETRA — NOON: ASHAMED | "अश्वत्थामा मारा गया!" Bhīma ki aankhein pahiye par hain. | P3C05S104 EXT. KURUKṢETRA, the burnt round — AFTERNOON: AT THE HEAD OF THE BED |
+| 12 | 95:10 | P3C05S112 EXT. KURUKṢETRA — the same moment: A MAN WHO RUNS | Arjuna is yuddh mein har jagah samay par pahuncha hai. Aaj nahi. | P3C05S113 EXT. KURUKṢETRA — TOWARDS EVENING: A RED SUN |
+| 13 | 102:50 | P3C05S120 EXT. KURUKṢETRA — DUSK: LIGHTS | Jitna ladoge, utna badhega. Ek teer se do, do se chaar. | P3C05S121 EXT. KURUKṢETRA, under the lights — DUSK: IN A COW'S HOOFPRINT |
 
 ## P3C06 · सूर्यपुत्र (21:25) — 2 breaks
 

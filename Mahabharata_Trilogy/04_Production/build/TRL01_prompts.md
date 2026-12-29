@@ -70,11 +70,11 @@ Paste each block into Google Flow. Attach the listed reference sheets as Ingredi
 **TRL01S05-04** · PULL ← `P2C08S46-03` · screen 2:01.5–2:03.0 · generate it from `build/P2C08_prompts.md`, do not regenerate here · use: the great car with white horses; Kṛṣṇa's conch, Arjuna's behind it
 **TRL01S05-05** · PULL ← `P2C08S46-05` · screen 2:03.0–2:04.0 · generate it from `build/P2C08_prompts.md`, do not regenerate here · use: Pauṇḍra
 **TRL01S05-06** · GFX card — made in the edit over the title plate, not generated · screen 2:04.0–2:05.0 · “अठारह दिन” / Eighteen days
-**TRL01S05-07** · PULL ← `P3C04S01-01` · screen 2:05.0–2:07.0 · generate it from `build/P3C04_prompts.md`, do not regenerate here · use: from above — the host turning into a revolving wheel, rim within rim
-**TRL01S05-08** · PULL ← `P3C04S01-03` · screen 2:07.0–2:12.0 · generate it from `build/P3C04_prompts.md`, do not regenerate here · use: the take with L03: from "पिताजी ने" to the end
+**TRL01S05-07** · PULL ← `P3C04S50-07` · screen 2:05.0–2:07.0 · generate it from `build/P3C04_prompts.md`, do not regenerate here · use: from above it is plain: a red wheel, a golden hub, a thousand spokes
+**TRL01S05-08** · PULL ← `P3C04S52-02` · screen 2:07.0–2:12.0 · generate it from `build/P3C04_prompts.md`, do not regenerate here · use: the whole take (L01); on camera from "मेरे पिता ने" to the end
 **TRL01S05-09** · PULL ← `P3C02S39-05` · screen 2:12.0–2:13.5 · generate it from `build/P3C02_prompts.md`, do not regenerate here · use: the colossal painted elephant scattering the host
-**TRL01S05-10** · PULL ← `P3C05S01-02` · screen 2:13.5–2:15.0 · generate it from `build/P3C05_prompts.md`, do not regenerate here · use: in a moment the whole host lit like a forest on fire
-**TRL01S05-11** · PULL ← `P3C05S02-01` · screen 2:15.0–2:16.0 · generate it from `build/P3C05_prompts.md`, do not regenerate here · use: a giant in the night sky raining rocks
+**TRL01S05-10** · PULL ← `P3C05S80-08` · screen 2:13.5–2:15.0 · generate it from `build/P3C05_prompts.md`, do not regenerate here · use: lamps on elephants, cars and horses; two lights spread towards each other, and meet; one sees the edge of the earth
+**TRL01S05-11** · PULL ← `P3C05S87-04` · screen 2:15.0–2:16.0 · generate it from `build/P3C05_prompts.md`, do not regenerate here · use: a giant in the night, up like a wave of the sea
 **TRL01S05-12** · PULL ← `P3C06S05-02` · screen 2:16.0–2:17.0 · generate it from `build/P3C06_prompts.md`, do not regenerate here · use: the sky splits: storm and stars on one side, gold over the earth on the other
 **TRL01S05-13** · PULL ← `P3C06S05-03` · screen 2:17.0–2:17.5 · generate it from `build/P3C06_prompts.md`, do not regenerate here · use: his chariot
 **TRL01S05-14** · PULL ← `P3C06S05-04` · screen 2:17.5–2:18.0 · generate it from `build/P3C06_prompts.md`, do not regenerate here · use: their chariot

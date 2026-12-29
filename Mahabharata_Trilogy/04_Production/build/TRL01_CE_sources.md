@@ -25,7 +25,7 @@
 | 1:49.0 | KRN_U | यशस्विनी, आपके पाँच पुत्र कभी नष्ट नहीं होंगे: अर्जुन के बिना, पर कर्ण समेत; या अर्जुन समेत, और मैं मारा गया। | Glorious one, your five sons will never be lost: without Arjuna, but with Karna; or with Arjuna, and I am slain. | CE 5.144.22 | P2C08S11 L05 |
 | 1:56.0 | card | **अठारह अक्षौहिणी** | Eighteen armies | see TRAILER_BIBLE §6 | — |
 | 2:04.0 | card | **अठारह दिन** | Eighteen days | see TRAILER_BIBLE §6 | — |
-| 2:07.0 | ABH_A | पिताजी ने मुझे व्यूह भेदने का उपाय सिखाया है… पर किसी संकट में बाहर निकलना — मैं नहीं जानता। | My father taught me how to break into the formation… but how to get out, if danger comes — that I do not know. | CE 7.34.19 | P3C04S01 L03 |
+| 2:07.0 | ABH_A | व्यूह तोड़ने का उपाय मेरे पिता ने मुझे सिखाया है। पर किसी आपत्ति में मैं बाहर नहीं निकल सकता। | My father taught me how to break into the formation. But if danger comes, I cannot get out. | CE 7.34.19 | P3C04S52 L01 |
 | 2:21.0 | ARJ_H | राज्य से हमें क्या, गोविंद? भोगों से क्या, या जीवन से? | What is a kingdom to us, Govinda? What are pleasures, or life? | CE 6.23.32 | P2C08S48 L03 |
 | 2:27.0 | KRS_C (V.O.) | मैं काल हूँ, | I am Time, | CE 6.33.32 | P3C01S10 L04 |
 | 2:30.5 | KRS_C (V.O.) | लोकों का नाश करने वाला, बढ़ा हुआ; | destroyer of worlds, grown… | CE 6.33.32 | P3C01S10 L04 |

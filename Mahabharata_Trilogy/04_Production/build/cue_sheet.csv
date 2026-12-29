@@ -648,35 +648,105 @@ P3C03,P3C03S15,MUS_P3C03_B,FLOW,"MUS_P3C03_B: three low notes, one for each arro
 P3C03,P3C03S18,MUS_P3C03_C,FLOW,"MUS_P3C03_C: one plucked string; far off, the cue of Droṇa's school"
 P3C03,P3C03S19,MUS_P3C03_C,FLOW,MUS_P3C03_C stops when he asks for water; from then on only the stream
 P3C03,P3C03S25,MUS_P3C03_D,FLOW,none under the words; MUS_P3C03_D comes in with the wheel
-P3C04,P3C04S01,MUS_P3C04_A,FLOW,MUS_P3C04_A (THM_ABHIMANYU with turning-wheel percussion)
-P3C04,P3C04S01,THM_ABHIMANYU,FLOW,MUS_P3C04_A (THM_ABHIMANYU with turning-wheel percussion)
-P3C04,P3C04S02,MUS_P3C04_B,FLOW,MUS_P3C04_B (THM_ABHIMANYU full)
-P3C04,P3C04S02,THM_ABHIMANYU,FLOW,MUS_P3C04_B (THM_ABHIMANYU full)
-P3C04,P3C04S03,MUS_P3C04_C,FLOW,MUS_P3C04_C (THM_WAR with THM_ABHIMANYU fighting through it)
-P3C04,P3C04S03,THM_WAR,FLOW,MUS_P3C04_C (THM_WAR with THM_ABHIMANYU fighting through it)
-P3C04,P3C04S03,THM_ABHIMANYU,FLOW,MUS_P3C04_C (THM_WAR with THM_ABHIMANYU fighting through it)
-P3C04,P3C04S04,MUS_P3C04_D,FLOW,"MUS_P3C04_D → MUS_P3C04_E (four seconds of silence, one bird, then a strings elegy)"
-P3C04,P3C04S04,MUS_P3C04_E,FLOW,"MUS_P3C04_D → MUS_P3C04_E (four seconds of silence, one bird, then a strings elegy)"
-P3C04,P3C04S05,MUS_P3C04_F,FLOW,"MUS_P3C04_F (THM_ARJUNA turned dark, conches)"
-P3C04,P3C04S05,THM_ARJUNA,FLOW,"MUS_P3C04_F (THM_ARJUNA turned dark, conches)"
-P3C04,P3C04S06,MUS_P3C04_G,FLOW,"MUS_P3C04_G (dream cue, distant choir)"
-P3C04,P3C04S07,MUS_P3C04_H,FLOW,MUS_P3C04_H (THM_WAR driving)
-P3C04,P3C04S07,THM_WAR,FLOW,MUS_P3C04_H (THM_WAR driving)
-P3C04,P3C04S08,MUS_P3C04_I,FLOW,MUS_P3C04_I (calm island in chaos)
-P3C04,P3C04S09,MUS_P3C04_J,FLOW,MUS_P3C04_J (tension and shame)
-P3C04,P3C04S10,MUS_P3C04_K,FLOW,"MUS_P3C04_K (THM_KALA with THM_ARJUNA, racing the sun)"
-P3C04,P3C04S10,THM_KALA,FLOW,"MUS_P3C04_K (THM_KALA with THM_ARJUNA, racing the sun)"
-P3C04,P3C04S10,THM_ARJUNA,FLOW,"MUS_P3C04_K (THM_KALA with THM_ARJUNA, racing the sun)"
-P3C05,P3C05S01,MUS_P3C05_A,FLOW,"MUS_P3C05_A (THM_WAR in darkness, torches)"
-P3C05,P3C05S01,THM_WAR,FLOW,"MUS_P3C05_A (THM_WAR in darkness, torches)"
-P3C05,P3C05S02,MUS_P3C05_B,FLOW,MUS_P3C05_B → MUS_P3C05_C (meteor rise then crushing fall)
-P3C05,P3C05S02,MUS_P3C05_C,FLOW,MUS_P3C05_B → MUS_P3C05_C (meteor rise then crushing fall)
-P3C05,P3C05S03,MUS_P3C05_D,FLOW,MUS_P3C05_D (strange joyous music turning dissonant)
-P3C05,P3C05S04,MUS_P3C05_E,FLOW,MUS_P3C05_E (elegy)
-P3C05,P3C05S05,MUS_P3C05_F,FLOW,MUS_P3C05_F (sub-drone under the lie)
-P3C05,P3C05S06,MUS_P3C05_G,FLOW,"MUS_P3C05_G (THM_KALA, the head taken)"
-P3C05,P3C05S06,THM_KALA,FLOW,"MUS_P3C05_G (THM_KALA, the head taken)"
-P3C05,P3C05S08,MUS_P3C05_H,FLOW,MUS_P3C05_H (fire-choir onslaught)
+P3C04,P3C04S01,MUS_P3C04_A,FLOW,"MUS_P3C04_A, once, over the title; then only wheels"
+P3C04,P3C04S05,MUS_P3C04_B,FLOW,MUS_P3C04_B; drums only from 7.2.29
+P3C04,P3C04S08,MUS_P3C04_C,FLOW,MUS_P3C04_C
+P3C04,P3C04S09,MUS_P3C04_C,FLOW,"MUS_P3C04_C, cut in the middle of a bar"
+P3C04,P3C04S16,MUS_P3C04_D,FLOW,"MUS_P3C04_D, quick, light, three beats"
+P3C04,P3C04S17,MUS_P3C04_D,FLOW,"MUS_P3C04_D, cut by the sword"
+P3C04,P3C04S19,MUS_P3C04_D,FLOW,"MUS_P3C04_D, once, on the outstretched arms"
+P3C04,P3C04S24,MUS_P3C04_E,FLOW,"MUS_P3C04_E, a hum of men, no words"
+P3C04,P3C04S25,MUS_P3C04_E,FLOW,"MUS_P3C04_E, thinner"
+P3C04,P3C04S26,MUS_P3C04_E,FLOW,"MUS_P3C04_E, one breath deeper"
+P3C04,P3C04S38,MUS_P3C04_F,FLOW,"MUS_P3C04_F: no tune, only weight in the ground"
+P3C04,P3C04S42,MUS_P3C04_G,FLOW,"MUS_P3C04_G, one held voice without words"
+P3C04,P3C04S50,MUS_P3C04_H,FLOW,"MUS_P3C04_H, one low drum; it stops before the wheel does"
+P3C04,P3C04S53,MUS_P3C04_D,FLOW,"MUS_P3C04_D, one light drum"
+P3C04,P3C04S54,MUS_P3C04_D,FLOW,"MUS_P3C04_D, light; it runs with the horses"
+P3C04,P3C04S55,MUS_P3C04_I,FLOW,"MUS_P3C04_I, the one glad battle: hand-drums, a young wordless voice"
+P3C04,P3C04S56,MUS_P3C04_I,FLOW,MUS_P3C04_I
+P3C04,P3C04S57,MUS_P3C04_I,FLOW,MUS_P3C04_I
+P3C04,P3C04S58,MUS_P3C04_I,FLOW,"MUS_P3C04_I; one low instrument, from here on, is out of step"
+P3C04,P3C04S59,MUS_P3C04_I,FLOW,MUS_P3C04_I with the low string under it
+P3C04,P3C04S60,MUS_P3C04_I,FLOW,"MUS_P3C04_I, higher"
+P3C04,P3C04S61,MUS_P3C04_I,FLOW,MUS_P3C04_I
+P3C04,P3C04S62,MUS_P3C04_I,FLOW,MUS_P3C04_I; at the fall it stops for four seconds
+P3C04,P3C04S64,MUS_P3C04_I,FLOW,"the glad drum of MUS_P3C04_I, from inside, a little softer every ten seconds"
+P3C04,P3C04S65,MUS_P2C04_J,FLOW,"MUS_P2C04_J, on one string"
+P3C04,P3C04S78,MUS_P3C04_J,FLOW,"none; after the word of the sky one low string, MUS_P3C04_J"
+P3C04,P3C04S79,MUS_P3C04_J,FLOW,MUS_P3C04_J
+P3C04,P3C04S80,MUS_P3C04_J,FLOW,"MUS_P3C04_J, into the wind"
+P3C04,P3C04S94,MUS_P3C04_K,FLOW,"MUS_P3C04_K: two conchs, the first music since the word of the sky"
+P3C05,P3C05S02,MUS_P3C05_A,FLOW,"MUS_P3C05_A, one low string, from the palm on"
+P3C05,P3C05S03,MUS_P3C05_A,FLOW,MUS_P3C05_A
+P3C05,P3C05S07,MUS_P3C05_B,FLOW,"MUS_P3C05_B, one woman's voice, humming, no words"
+P3C05,P3C05S11,MUS_P3C05_E,FLOW,"MUS_P3C05_E: one note, the ṛṣabha, almost not heard"
+P3C05,P3C05S12,MUS_P3C05_C,FLOW,"MUS_P3C05_C, its first note"
+P3C05,P3C05S13,MUS_P3C05_C,FLOW,"MUS_P3C05_C, one long line that never comes back to its first note"
+P3C05,P3C05S14,MUS_P3C05_C,FLOW,MUS_P3C05_C; at the flowers it stops
+P3C05,P3C05S16,MUS_P3C05_D,FLOW,"MUS_P3C05_D, a full court at dawn, for the last time in this film"
+P3C05,P3C05S17,MUS_P3C05_D,FLOW,"MUS_P3C05_D, softly"
+P3C05,P3C05S18,MUS_P3C05_D,FLOW,"MUS_P3C05_D, thinner; it ends in the open air"
+P3C05,P3C05S19,MUS_P3C05_D,FLOW,"MUS_P3C05_D, cut off by the first empty room; it does not come back"
+P3C05,P3C05S21,MUS_P3C05_F,FLOW,"MUS_P3C05_F, one drum that counts: one, two, three, four"
+P3C05,P3C05S22,MUS_P3C05_F,FLOW,"MUS_P3C05_F: at the end, one"
+P3C05,P3C05S23,MUS_P3C05_F,FLOW,MUS_P3C05_F
+P3C05,P3C05S24,MUS_P3C05_G,FLOW,"MUS_P3C05_G, the melody of the arrow lessons, low strings"
+P3C05,P3C05S25,MUS_P3C05_G,FLOW,MUS_P3C05_G; at the end the drum: two
+P3C05,P3C05S29,MUS_P3C05_H,FLOW,"MUS_P3C05_H, one low voice, the breath of morning prayers, no words"
+P3C05,P3C05S31,MUS_P3C05_I,FLOW,"MUS_P3C05_I, drums; they stop at the yoke"
+P3C05,P3C05S32,MUS_P3C05_I,FLOW,MUS_P3C05_I; it stops with the drums of the armies
+P3C05,P3C05S36,MUS_P3C05_J,FLOW,"MUS_P3C05_J, the first instrument, with the first white hoof; at the end the drum: three"
+P3C05,P3C05S37,MUS_P3C05_K,FLOW,"MUS_P3C05_K: two dice on a wooden board, once"
+P3C05,P3C05S38,MUS_P3C05_H,FLOW,"MUS_P3C05_H, the knot's low voice, when the arrows slide down"
+P3C05,P3C05S39,MUS_P3C05_L,FLOW,all instruments stop; MUS_P3C05_L is one breath and one note
+P3C05,P3C05S40,MUS_P3C05_L,FLOW,"MUS_P3C05_L, its echo"
+P3C05,P3C05S41,MUS_P3C05_I,FLOW,"MUS_P3C05_I, drums"
+P3C05,P3C05S42,MUS_P3C05_I,FLOW,"MUS_P3C05_I, light"
+P3C05,P3C05S43,MUS_P3C05_L,FLOW,"MUS_P3C05_L, the same recording, far away, thin, wind in it; nothing under it"
+P3C05,P3C05S46,MUS_P3C05_M,FLOW,"MUS_P3C05_M: one flat hand-drum, and a girl's laugh"
+P3C05,P3C05S47,MUS_P3C05_G,FLOW,"MUS_P3C05_G, one step faster"
+P3C05,P3C05S49,MUS_P3C05_M,FLOW,"MUS_P3C05_M, the hand-drum"
+P3C05,P3C05S50,MUS_P3C05_M,FLOW,"MUS_P3C05_M goes on under the word, unchanged; a second late MUS_P3C05_N, one low note"
+P3C05,P3C05S50,MUS_P3C05_N,FLOW,"MUS_P3C05_M goes on under the word, unchanged; a second late MUS_P3C05_N, one low note"
+P3C05,P3C05S52,MUS_P3C04_D,FLOW,"MUS_P3C04_D, the boy's theme of the thirteenth day, on one old low string"
+P3C05,P3C05S53,MUS_P3C05_L,FLOW,"MUS_P3C05_L, twice, far away"
+P3C05,P3C05S56,MUS_P3C05_K,FLOW,"MUS_P3C05_K, two dice, bone on bone"
+P3C05,P3C05S57,MUS_P3C05_O,FLOW,"MUS_P3C05_O, low drums; cut four times by hooves"
+P3C05,P3C05S58,MUS_P3C05_O,FLOW,MUS_P3C05_O; it stops at the circle
+P3C05,P3C05S60,MUS_P3C05_O,FLOW,MUS_P3C05_O; then one second without any sound at all
+P3C05,P3C05S62,MUS_P3C05_M,FLOW,"MUS_P3C05_M, three beats; it stops at Arjuna's words"
+P3C05,P3C05S64,MUS_P3C05_P,FLOW,"MUS_P3C05_P, one held note; it stops when the sword goes up"
+P3C05,P3C05S65,MUS_P3C05_Q,FLOW,"MUS_P3C05_Q, one drum"
+P3C05,P3C05S66,MUS_P3C05_Q,FLOW,"MUS_P3C05_Q, faster"
+P3C05,P3C05S67,MUS_P3C05_Q,FLOW,MUS_P3C05_Q; at the arrow it stops
+P3C05,P3C05S70,MUS_P3C05_E,FLOW,"MUS_P3C05_E, now aloud: one conch, one note"
+P3C05,P3C05S72,MUS_P3C05_R,FLOW,"MUS_P3C05_R, low strings at walking pace"
+P3C05,P3C05S74,MUS_P3C05_S,FLOW,"MUS_P3C05_S, one low string, like an instrument that is put away"
+P3C05,P3C05S79,MUS_P3C05_T,FLOW,"MUS_P3C05_T, one beat of a big drum, far off, late"
+P3C05,P3C05S80,MUS_P3C05_U,FLOW,"MUS_P3C05_U, only when the light is as wide as the plain: one held chord of men's voices; it stops when the first man falls"
+P3C05,P3C05S85,MUS_P3C05_V,FLOW,"MUS_P3C05_V, his own small wooden tune of the mountain, at ""यह रहा मैं""; never grand"
+P3C05,P3C05S86,MUS_P3C05_V,FLOW,"MUS_P3C05_V, one phrase, while a father ties a strap"
+P3C05,P3C05S87,MUS_P3C05_W,FLOW,"MUS_P3C05_W, drums, quick, almost merry"
+P3C05,P3C05S89,MUS_P3C05_X,FLOW,"MUS_P3C05_X, drums without a tune, a thousand; when the spear leaves the hand: nothing; then, far off, only the Kurus' drums"
+P3C05,P3C05S92,MUS_P3C05_Y,FLOW,"MUS_P3C05_Y, one low held string"
+P3C05,P3C05S93,MUS_P3C05_V,FLOW,"MUS_P3C05_V, three notes of it, at the recall, and never again in these films"
+P3C05,P3C05S95,MUS_P3C05_Z,FLOW,"none, until the moon is gold; then one note: a night-bird or a string (MUS_P3C05_Z)"
+P3C05,P3C05S97,MUS_P3C05_AA,FLOW,"MUS_P3C05_AA, a single conch that does not call to war"
+P3C05,P3C05S98,MUS_P3C05_AA,FLOW,"MUS_P3C05_AA, its last breath"
+P3C05,P3C05S99,MUS_P3C05_G,FLOW,"MUS_P3C05_G, four notes of the lesson field: on one string; then on two, that answer each other; when the two weapons meet: silence"
+P3C05,P3C05S106,MUS_P3C05_G,FLOW,"MUS_P3C05_G, four notes begin, and stop at three"
+P3C05,P3C05S107,MUS_P3C05_I,FLOW,"MUS_P3C05_I, drums without a tune, until the yoke; then hooves only"
+P3C05,P3C05S114,MUS_P3C05_AB,FLOW,"MUS_P3C05_AB, the wedding drum of film 1B, far off, and wrong; it stops when he comes"
+P3C05,P3C05S115,MUS_P3C05_AC,FLOW,"MUS_P3C05_AC, one low note that grows until he touches water"
+P3C05,P3C05S120,MUS_P3C05_AD,FLOW,"MUS_P3C05_AD, a hum that takes on one more voice with every light; no drums"
+P3C05,P3C05S121,MUS_P3C05_AD,FLOW,"MUS_P3C05_AD, held, far away"
+P3C05,P3C05S122,MUS_P3C05_AD,FLOW,MUS_P3C05_AD; it stops when the first sword touches the ground
+P3C05,P3C05S126,MUS_P3C05_AE,FLOW,"MUS_P3C05_AE, a low roar without a tune, as if the air itself were a drum; then, cut, nothing"
+P3C05,P3C05S128,MUS_P3C05_E,FLOW,"MUS_P3C05_E, the note of the dream, very low, hummed"
+P3C05,P3C05S130,MUS_P3C04_A,FLOW,"MUS_P3C04_A, the hum of the first morning, one note, under his voice"
+P3C05,P3C05S131,MUS_P3C05_AF,FLOW,"MUS_P3C05_AF, one deep drum, like a step; over it each shot brings its own old sound back"
+P3C05,P3C05S132,MUS_P3C04_A,FLOW,"MUS_P3C04_A, the four notes with which the film began; the fourth is not played"
 P3C06,P3C06S01,MUS_P3C06_A,FLOW,MUS_P3C06_A (THM_KARNA martial)
 P3C06,P3C06S01,THM_KARNA,FLOW,MUS_P3C06_A (THM_KARNA martial)
 P3C06,P3C06S02,MUS_P3C06_B,FLOW,"MUS_P3C06_B (THM_KARNA memory, Paraśurāma motif)"

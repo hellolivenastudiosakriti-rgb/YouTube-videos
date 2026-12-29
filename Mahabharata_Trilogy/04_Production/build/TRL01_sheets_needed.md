@@ -2,7 +2,7 @@
 
 Har character look ki **pehli approved sheet** ko us character ki baaki sheets mein face-reference banaiye (00_PRODUCTION_WORKFLOW.md niyam 2–3). Ek bhi sheet badli to uske saare clips dobara.
 
-**44 character / group sheets · 8 extras · 0 creatures · 21 location plates**
+**43 character / group sheets · 8 extras · 0 creatures · 21 location plates**
 
 
 ### `SHK_B` — शकुनि (सौबल) · Saubala · 43–75
@@ -380,13 +380,13 @@ a broad grey-green Gaṅgā with black river-stones, sand bars, reed beds and ba
 ```
 
 ### `X_SOLDIER_KURU` — extras
-Trailer: TRL01S05-02, TRL01S05-07, TRL01S05-10, TRL01S05-11, TRL01S06-07
+Trailer: TRL01S05-02, TRL01S05-10, TRL01S06-07
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: foot soldiers in red-and-black cloth, leather and bronze, spears and shields; six varied individuals, full body.
 ```
 
 ### `X_SOLDIER_PANDAVA` — extras
-Trailer: TRL01S05-02, TRL01S06-07
+Trailer: TRL01S05-02, TRL01S05-10, TRL01S06-07
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Crowd type sheet: foot soldiers in white-and-ochre cloth, leather and bronze, spears and bows; six varied individuals, full body.
 ```
@@ -420,16 +420,9 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 ```
 
 ### `BHM_H` — भीम (वृकोदर) · War · ~54
-Trailer: TRL01S05-05, TRL01S05-15
+Trailer: TRL01S05-05, TRL01S05-11, TRL01S05-15
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: giant man with warm sun-browned golden skin, enormously broad shoulders, very thick long arms, barrel chest, thick neck, wide open face with laughing eyes that turn terrifying in rage, broad nose, thick curly hair; heavy rolling gait like a rutting elephant; beard, bronze-scaled armour on a colossal frame, iron mace, golden lion banner. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
-Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
-```
-
-### `DRO_D` — द्रोण · War (85) · 84–85
-Trailer: TRL01S05-07
-```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: dark-skinned (śyāma) wiry brahmin-warrior, gaunt cheeks, piercing eyes under heavy brows, long nose, tight thin mouth; moves with the speed of a sixteen-year-old even in old age; grey-white hair down to the ears, dark skin, armour over white cotton; banner of a golden altar with a black deerskin; red horses. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 
@@ -447,10 +440,10 @@ photoreal character reference sheet, 65mm large-format film still look, Iron Age
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 
-### `GHT_B` — घटोत्कच · War · ageless
+### `GHT_C` — घटोत्कच · The last night · ageless
 Trailer: TRL01S05-11
 ```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: giant rākṣasa: bald pot-shaped shining head, misshapen fierce eyes, huge mouth, spike-like pointed ears; terrifying but loving; iron armour hung with bells over black leather, a huge bow. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: giant rākṣasa: bald pot-shaped shining head, misshapen fierce eyes, huge mouth, spike-like pointed ears; terrifying but loving; huge as a hill, dark blue skin, a red neck, a coppery face, red eyes, a bald head under a gleaming gold crown like a gateway, tawny beard, ears like pegs, long red tongue and lips, gold ornaments on hands and arms, a gold plate on the breast like fire on a mountain, earrings like the young sun, a gold garland, a great shining coat of bronze, a bow of twelve cubits. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 

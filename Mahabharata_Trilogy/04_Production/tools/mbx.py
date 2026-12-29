@@ -334,13 +334,13 @@ def load_audio():
 
 
 # ---------------------------------------------------------------- shooting scripts
-SCENE_RE = re.compile(r'^##\s+((?:P[123]C|TRL)\d\dS\d\d)\s*·\s*(.+?)\s*·\s*⏱\s*(\d+):(\d\d)\s*$')
+SCENE_RE = re.compile(r'^##\s+((?:P[123]C|TRL)\d\dS\d{2,3})\s*·\s*(.+?)\s*·\s*⏱\s*(\d+):(\d\d)\s*$')
 CH_RE = re.compile(r'^#\s+((?:P[123]C|TRL)\d\d)\s*·\s*(.+)$')
 LINE_RE = re.compile(r'^-\s*(L\d{2,3})\s*·\s*([A-Z0-9_]+|VO|SFX)\s*(?:\(([^)]*)\))?\s*·\s*(VOX_[A-Z0-9_]+|—)\s*·\s*((?:\[[^\]]*\]\s*)*)(.*)$')
 META_RE = re.compile(r'^-\s*\*\*(LOC|CAST|CE|HOOK|MUSIC|AMB|SFX|NOTE|BEAT|NOT CE)\s*:?\s*\*\*\s*:?\s*(.*)$')
 CE_TAG_RE = re.compile(r'\s*\{((?:CE|CREATIVE|NOT CE)[^}]*)\}\s*$')
 SUB_RE = re.compile(r'^-\s*(L\d{2,3})\s*·\s*(EN|HI)\s*·\s*(.+)$')
-VO_REF_RE = re.compile(r'VO\s*=\s*(P[123]C\d\dS\d\d)\s+(L\d{2,3})')
+VO_REF_RE = re.compile(r'VO\s*=\s*(P[123]C\d\dS\d{2,3})\s+(L\d{2,3})')
 TC_RE = re.compile(r'^(\d+):(\d\d(?:\.\d+)?)\s*[–-]\s*(\d+):(\d\d(?:\.\d+)?)$')
 SHOT_HDR = ['SHOT', 'SEC', 'MODE', 'CAST', 'CAMERA', 'ACTION', 'LINES', 'SOUND']
 

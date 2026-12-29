@@ -287,25 +287,49 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P3C03_B | Three arrows | FLOW | three low notes on one string, one for each arrow of the pillow; the shortest cue of the film; silence before and after | 0:12 |
 | MUS_P3C03_C | As before, by age | FLOW | one plucked string, a far echo of MUS_P1C03_D (Droṇa's school); stops when he asks for water | 0:50 |
 | MUS_P3C03_D | The road between two camps | FLOW | comes in with the turning wheel: four notes, unfinished; they are the first four notes of Film 2B | 0:20 |
-| MUS_P3C04_A | The cakravyūha forms | FLOW | THM_ABHIMANYU with turning-wheel percussion | 1:30 |
-| MUS_P3C04_B | The breach | FLOW | THM_ABHIMANYU full | 2:00 |
-| MUS_P3C04_C | Inside the wheel | FLOW | THM_WAR with THM_ABHIMANYU fighting through it | 3:00 |
-| MUS_P3C04_D | Wheel and mace | FLOW | THM_ABHIMANYU breaking apart | 1:30 |
-| MUS_P3C04_E | After the boy | FLOW | four seconds of silence, one bird, then a strings elegy | 1:30 |
-| MUS_P3C04_F | Arjuna's vow | FLOW | THM_ARJUNA turned dark, conches | 2:00 |
-| MUS_P3C04_G | Dream of the white mountain | FLOW | dream cue, distant choir | 1:30 |
-| MUS_P3C04_H | Day 14 — the charge | FLOW | THM_WAR driving | 2:30 |
-| MUS_P3C04_I | Horses bathed mid-battle | FLOW | calm island in chaos | 1:00 |
-| MUS_P3C04_J | Sātyaki and Bhūriśravas | FLOW | tension and shame | 1:30 |
-| MUS_P3C04_K | Sunset — the flying head | FLOW | THM_KALA with THM_ARJUNA, racing the sun | 2:30 |
-| MUS_P3C05_A | The night battle | FLOW | THM_WAR in darkness, torches | 2:30 |
-| MUS_P3C05_B | Ghaṭotkaca's terror | FLOW | rākṣasa drums and roars | 2:00 |
-| MUS_P3C05_C | The Śakti, the giant's fall | FLOW | meteor rise then crushing fall | 1:30 |
-| MUS_P3C05_D | Kṛṣṇa dances | FLOW | strange joyous music turning dissonant | 1:00 |
-| MUS_P3C05_E | Drupada and Virāṭa fall | FLOW | elegy | 1:00 |
-| MUS_P3C05_F | The half-truth | FLOW | sub-drone under the lie | 1:30 |
-| MUS_P3C05_G | Droṇa in yoga | FLOW | THM_KALA, the head taken | 1:30 |
-| MUS_P3C05_H | Nārāyaṇa weapon | FLOW | fire-choir onslaught | 2:00 |
+| MUS_P3C04_A | Four notes | FLOW | four unfinished notes, once, over the title in the strip of air under the silent wheel; one note of them hummed under Arjuna's question (E57.2); at the end of the film three of the four are played | 0:40 |
+| MUS_P3C04_B | Karṇa's laces | FLOW | one low string while his mail is laced; from 7.2.29 only drums | 1:20 |
+| MUS_P3C04_C | A command | FLOW | the only glad music Droṇa has: his consecration; it is cut in the middle of a bar | 1:00 |
+| MUS_P3C04_D | The boy | FLOW | THM_ABHIMANYU made small: quick, light, three beats; at his first duel it is cut by a sword; it comes back on the thirteenth morning, and once more, on one old low string, the next day in Yudhiṣṭhira's mind (E36.4) | 2:30 |
+| MUS_P3C04_E | The oath | FLOW | the hum of thousands of men round their fires, no words; thinner each time fewer of them hum it; a woman hums its rhythm in the camp the next night | 1:40 |
+| MUS_P3C04_F | The elephant | FLOW | no tune: weight in the ground, a skin drum so large that one feels it before one hears it | 2:00 |
+| MUS_P3C04_G | The garland | FLOW | one wordless voice that holds one note while a weapon becomes a wreath of flowers on Kṛṣṇa's breast | 0:30 |
+| MUS_P3C04_H | The red wheel | FLOW | one low drum at the pace of a turning axle; it stops before the wheel does | 1:00 |
+| MUS_P3C04_I | The one glad battle | FLOW | hand-drums and a young wordless voice; from E15.4 one low instrument is out of step; every ten seconds a little softer, until only the low one is left; at the boy's fall there is nothing | 8:00 |
+| MUS_P3C04_J | The word of the sky | FLOW | one low string after the voice from heaven (7.48.21–22); it goes over into the evening wind | 1:10 |
+| MUS_P3C04_K | Two conchs | FLOW | Pāñcajanya and Devadatta after the vow: the first music since the word of the sky; cut to the interval | 0:30 |
+| MUS_P3C05_A | The palm | FLOW | one low string from the moment Arjuna's finger draws the sun in his palm | 1:30 |
+| MUS_P3C05_B | A woman hums | FLOW | one woman's voice, humming, no words, in the rhythm of the oath of the sworn men | 0:40 |
+| MUS_P3C05_C | The flight | FLOW | one long line that never comes back to its first note; high voices without words; it stops at last night's flowers | 2:40 |
+| MUS_P3C05_D | A court at dawn | FLOW | a full court with drums, cymbals and singers, for the last time in this film (7.58.2–5); softer from room to room; cut off by the first empty room | 3:00 |
+| MUS_P3C05_E | The ṛṣabha | FLOW | one note, the ṛṣabha (7.56.36; 7.122.42), as Kṛṣṇa promised it to Dāruka: at midnight almost not heard; the next evening aloud on the conch; two days later hummed, very low | 0:40 |
+| MUS_P3C05_F | The drum that counts | FLOW | one drum: one at the gate, two after Droṇa, three at the horses, four at the arrow | 0:40 |
+| MUS_P3C05_G | The lesson field | FLOW | the melody of the arrow lessons of film 1A, on low strings; one step faster for the second pupil at the same gate; on the last morning four notes on one string, then on two that answer each other; in the afternoon three notes, and the fourth does not come | 4:00 |
+| MUS_P3C05_H | The knot | FLOW | one low voice, the breath of morning prayers, no words; once more when the arrows slide down from that mail | 1:20 |
+| MUS_P3C05_I | The gate drums | FLOW | drums without a tune; they stop at the yoke, both times | 2:30 |
+| MUS_P3C05_J | Water | FLOW | the first instrument after five minutes without: it comes in with the first white hoof that touches water | 0:50 |
+| MUS_P3C05_K | Two dice | FLOW | two bone dice on a wooden board, once | 0:05 |
+| MUS_P3C05_L | One breath | FLOW | Pāñcajanya alone: one breath, one note; later the same recording, far away and thin, with wind in it | 0:40 |
+| MUS_P3C05_M | The hand-drum | FLOW | one flat hand-drum, light, three beats, and a girl's laugh, once: Sātyaki | 2:30 |
+| MUS_P3C05_N | A late note | FLOW | one low note from the first morning's song, a second after the word *nimitta* | 0:10 |
+| MUS_P3C05_O | Hooves | FLOW | low drums, cut four times by the hooves of a man who runs away; at the end one second without any sound | 2:20 |
+| MUS_P3C05_P | A held note | FLOW | one held note for a man who sits down on arrows; it stops when the sword goes up | 1:00 |
+| MUS_P3C05_Q | The sinking sun | FLOW | one drum, faster each time the sun is shown; at the arrow it stops: that is the fourth beat | 4:00 |
+| MUS_P3C05_R | Down the field | FLOW | low strings at walking pace: a ride home through the day's dead | 1:20 |
+| MUS_P3C05_S | Put away | FLOW | one low string, like an instrument that is laid into its box | 0:30 |
+| MUS_P3C05_T | Tomorrow | FLOW | one beat of a big drum, far off, late, after the word *kal* | 0:05 |
+| MUS_P3C05_U | As wide as the plain | FLOW | one held chord of men's voices when the last lamp is lit; it stops when the first man falls | 0:40 |
+| MUS_P3C05_V | His own tune | FLOW | Ghaṭotkaca's small wooden tune from the mountain of film 1B, never grand; one phrase while a father ties a strap; three notes of it in Yudhiṣṭhira's memory, and never again | 1:30 |
+| MUS_P3C05_W | Almost merry | FLOW | quick drums, almost a dance: a giant plays | 1:20 |
+| MUS_P3C05_X | A thousand drums | FLOW | drums without a tune, a thousand; when the spear leaves the hand, nothing; then, far off, only the Kurus' drums | 1:20 |
+| MUS_P3C05_Y | No sleep, no joy | FLOW | one low held string under Kṛṣṇa's words to Sātyaki | 0:30 |
+| MUS_P3C05_Z | The golden moon | FLOW | one note, a night-bird or a string: nobody will be sure which | 0:15 |
+| MUS_P3C05_AA | Copper | FLOW | a single conch at dawn that does not call to war; its last breath under the prayer to the sun | 0:40 |
+| MUS_P3C05_AB | The wrong drum | FLOW | the wedding drum of the end of film 1B, far off, and out of tune with the picture; it stops when the son drives in | 0:15 |
+| MUS_P3C05_AC | Until he touches water | FLOW | one low note that grows while an uncle speaks; it stops at the water | 1:20 |
+| MUS_P3C05_AD | A light, a voice | FLOW | a hum that takes on one more voice with every light in the sky; held, far away; it stops when the first sword touches the ground | 2:30 |
+| MUS_P3C05_AE | The air itself | FLOW | a low roar without a tune, as if the air were a drum; then, cut, nothing | 0:20 |
+| MUS_P3C05_AF | A step | FLOW | one deep drum, slow, like a step, under three old shots | 0:40 |
 | MUS_P3C06_A | Karṇa commander, Śalya's condition | FLOW | THM_KARNA martial | 1:30 |
 | MUS_P3C06_B | The ride and the two curses | FLOW | THM_KARNA memory, Paraśurāma motif | 2:00 |
 | MUS_P3C06_C | Brothers' quarrel | FLOW | THM_DHARMA under strain | 2:00 |
@@ -736,6 +760,14 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | VOX_U103 | Viśoka, Bhīma's charioteer | a man of forty-five, short of breath from reins and dust, devoted (6.73.21–24) | Natural · 0.95 · 0.3 |
 | VOX_U104 | Irāvat | a very young warrior, courteous, with a faint river-softness; proud of one sentence only: whose son he is (6.86.12–14) | Natural · 0.9 · 0.3 |
 | VOX_U105 | The seers in the form of swans | many old voices as one, high in the air, with no bird sounds (6.114.90–93) | Robust · 0.85 · 0.2 |
+| VOX_U106 | Sumitra, Abhimanyu's charioteer | a man of fifty, hoarse from reins and dust, careful, afraid for another man's child (7.35.2–4) | Natural · 0.95 · 0.3 |
+| VOX_U107 | Rukmaratha | a prince of eighteen, bright and loud: he boasts to the others because they are afraid (7.44.10) | Natural · 0.95 · 0.35 |
+| VOX_U108 | Vṛddhakṣatra, Jayadratha's father | a dry old voice in the middle of a prayer; he curses as other men bless (7.121.18–24) | Robust · 0.85 · 0.2 |
+| VOX_U109 | Sātyaki's charioteer | a man of fifty, dry; he asks terrible things politely and does not laugh himself (7.95.17–19) | Natural · 1.0 · 0.35 |
+| VOX_U110 | The seers who come for Droṇa | seven very old voices as one, close by, without echo; no scolding (7.164.89–92) | Robust · 0.8 · 0.2 |
+| VOX_U111 | An old soldier | low, in the dark, to nobody; he has seen many oaths (7.56.15) | Natural · 0.9 · 0.25 |
+| VOX_U112 | Durmarṣaṇa | a Kaurava brother of fifty, broad and sure of himself (7.64.11) | Natural · 0.95 · 0.3 |
+| VOX_U113 | The sworn men | thousands of men's voices, one sentence, not shouted; glad and quiet (7.16.29–36) | Robust · 0.85 · 0.25 |
 | VOX_CROWD | Crowd lines ("धिक्!", "भीष्म!", "अर्जुन!") | build from 12 different utility voices, each line generated 3× with slight variation, layered and panned | — |
 
 ---

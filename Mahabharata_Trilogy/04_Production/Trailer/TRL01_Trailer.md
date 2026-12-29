@@ -183,7 +183,7 @@ Table columns: `SEC` `=` = film clip ki lambai · `MODE` `PULL` film clip / `GFX
 ## TRL01S05 · ACT III — शंख — KURUKṢETRA · ⏱ 0:23
 - **LOC:** = (film clips)
 - **CAST:** = (film clips)
-- **CE:** cards 1.2.10, 11.13.8 / 15.16.3; 6.23.12–15 (image only); 7.34.19; 7.28 (image only); 7.138.12–14 (image only); 7.154 (image only); 8.63.31–34 (image only); 9.55–57 (image only)
+- **CE:** cards 1.2.10, 11.13.8 / 15.16.3; 6.23.12–15 (image only); 7.34.19; 7.28 (image only); 7.138.26–29 (image only); 7.150.59 (image only); 8.63.31–34 (image only); 9.55–57 (image only)
 - **HOOK:** Shankh. Aur phir woh sab jo is dharti ne kabhi ek saath nahi dekha — chakravyūha upar se, parvat jaisa haathi, raat mein hazaaron deepak, aakaash mein ek rākṣasa, do rath aamne-saamne.
 - **MUSIC:** MUS_TRL_F
 - **SFX:** SFX_CONCH_BHISHMA, SFX_CONCH_TUMULT_KURU, SFX_CONCH_PANCAJANYA, SFX_CONCH_DEVADATTA, SFX_CONCH_PAUNDRA, SFX_CHARIOT_ROLL, SFX_ELEPHANT_TRUMPET, SFX_TORCH, SFX_RAKSHASA_ROAR, SFX_THUNDER_CLEAR, SFX_MACE_CLASH, SFX_TRL_BRAAM, SFX_TRL_SUBDROP, SFX_TRL_WHOOSH, SFX_TRL_RISER
@@ -197,21 +197,21 @@ Table columns: `SEC` `=` = film clip ki lambai · `MODE` `PULL` film clip / `GFX
 | 04 | = | PULL | = | the great car with white horses; Kṛṣṇa's conch, Arjuna's behind it | — | — | SFX_CONCH_PANCAJANYA, SFX_CONCH_DEVADATTA | 2:01.5–2:03.0 | P2C08S46-03 |
 | 05 | = | PULL | = | Pauṇḍra | — | — | SFX_CONCH_PAUNDRA | 2:03.0–2:04.0 | P2C08S46-05 |
 | 06 | — | GFX | — | molten-gold Devanagari over the title plate | CARD “अठारह दिन” ‖ EN “Eighteen days” | — | SFX_TRL_SUBDROP | 2:04.0–2:05.0 | — |
-| 07 | = | PULL | = | from above — the host turning into a revolving wheel, rim within rim | — | — | SFX_CHARIOT_ROLL | 2:05.0–2:07.0 | P3C04S01-01 |
-| 08 | = | PULL | = | the take with L03: from "पिताजी ने" to the end | — | L01 | MUS_TRL_F dips to a low pulse under him | 2:07.0–2:12.0 | P3C04S01-03 |
+| 07 | = | PULL | = | from above it is plain: a red wheel, a golden hub, a thousand spokes | — | — | SFX_CHARIOT_ROLL; J-cut: the voice of L01 begins here, its first four words lie over the wheel | 2:05.0–2:07.0 | P3C04S50-07 |
+| 08 | = | PULL | = | the whole take (L01); on camera from "मेरे पिता ने" to the end | — | L01 | MUS_TRL_F dips to a low pulse under him | 2:07.0–2:12.0 | P3C04S52-02 |
 | 09 | = | PULL | = | the colossal painted elephant scattering the host | — | — | SFX_ELEPHANT_TRUMPET; MUS_TRL_F slams back | 2:12.0–2:13.5 | P3C02S39-05 |
-| 10 | = | PULL | = | in a moment the whole host lit like a forest on fire | — | — | SFX_TORCH | 2:13.5–2:15.0 | P3C05S01-02 |
-| 11 | = | PULL | = | a giant in the night sky raining rocks | — | — | SFX_RAKSHASA_ROAR | 2:15.0–2:16.0 | P3C05S02-01 |
+| 10 | = | PULL | = | lamps on elephants, cars and horses; two lights spread towards each other, and meet; one sees the edge of the earth | — | — | SFX_TORCH | 2:13.5–2:15.0 | P3C05S80-08 |
+| 11 | = | PULL | = | a giant in the night, up like a wave of the sea | — | — | SFX_RAKSHASA_ROAR | 2:15.0–2:16.0 | P3C05S87-04 |
 | 12 | = | PULL | = | the sky splits: storm and stars on one side, gold over the earth on the other | — | — | SFX_THUNDER_CLEAR | 2:16.0–2:17.0 | P3C06S05-02 |
 | 13 | = | PULL | = | his chariot | — | — | SFX_TRL_RISER starts | 2:17.0–2:17.5 | P3C06S05-03 |
 | 14 | = | PULL | = | their chariot | — | — | riser | 2:17.5–2:18.0 | P3C06S05-04 |
 | 15 | = | PULL | = | two maces meeting, sparks — cut on the spark | — | — | SFX_MACE_CLASH; riser peaks → HARD CUT | 2:18.0–2:19.0 | P3C07S06-05 |
 
 **DIALOGUE**
-- L01 · ABH_A · VOX_41 · [eager, then honest] पिताजी ने मुझे व्यूह भेदने का उपाय सिखाया है… पर किसी संकट में बाहर निकलना — मैं नहीं जानता। {CE 7.34.19 · VO = P3C04S01 L03}
+- L01 · ABH_A · VOX_41 · [quite simply; he does not hide it, he does not dwell on it] व्यूह तोड़ने का उपाय मेरे पिता ने मुझे सिखाया है। पर किसी आपत्ति में मैं बाहर नहीं निकल सकता। {CE 7.34.19 · VO = P3C04S52 L01}
 
 **SUBTITLES**
-- L01 · EN · My father taught me how to break into the formation… but how to get out, if danger comes — that I do not know.
+- L01 · EN · My father taught me how to break into the formation. But if danger comes, I cannot get out.
 
 ---
 
@@ -294,7 +294,7 @@ Table columns: `SEC` `=` = film clip ki lambai · `MODE` `PULL` film clip / `GFX
 
 ---
 ### TRL01 — Spoiler guardrails (kya trailer mein KABHI nahi aayega)
-* Koi mṛtyu nahi: Bhīṣma ki śaraśayyā, Abhimanyu ka ant, Ghaṭotkaca ka girna (P3C05S02-07/08), Karṇa ka pahiya, Duryodhana ki jaangh, Sauptika raat — sab trailer se bahar. Shot P3C05S02-01 sirf aakaash mein Ghaṭotkaca hai; P3C07S06-05 sirf gadaon ki takkar.
+* Koi mṛtyu nahi: Bhīṣma ki śaraśayyā, Abhimanyu ka ant, Ghaṭotkaca ka girna (P3C05S89-09 se -13), Karṇa ka pahiya, Duryodhana ki jaangh, Sauptika raat — sab trailer se bahar. Shot P3C05S87-04 sirf khel mein bada hota Ghaṭotkaca hai; P3C07S06-05 sirf gadaon ki takkar.
 * Koi "kisne kise" nahi: P3C01S10 L06 (*"द्रोण, भीष्म, जयद्रथ, कर्ण… मेरे मारे हुए हैं"*) jaan-boojh kar bahar; L04 ka sirf pehla aadha.
 * P2C08S11 L04 (*"…मार सकने पर भी मैं संग्राम में आपके बेटों को नहीं मारूँगा…"*, 5.144.20) nahi — sirf L05 "आपके पाँच पुत्र…" (5.144.22): daav dikhta hai, parinaam nahi.
 * Bhīma ki pratigya aur Duryodhana ki suī = vachan, parinaam nahi.

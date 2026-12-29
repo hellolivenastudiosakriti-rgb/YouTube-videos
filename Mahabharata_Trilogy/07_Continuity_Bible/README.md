@@ -49,10 +49,10 @@ Yeh **nahi** pakadta: rang, chehra, baithne ki jagah, roshni. Woh aankh se dekhn
 
 ## Abhi kahan tak
 
-**Film 1A, 1B aur 2A poori jaanchi hui hain:** screenplay A01–A36, B01–B42, C01–C48; production `P1C01`–`P1C07`, `P2C01`–`P2C08`, `P3C01`–`P3C03`.
+**Film 1A, 1B, 2A aur 2B poori jaanchi hui hain:** screenplay A01–A36, B01–B42, C01–C48, E01–E57; production `P1C01`–`P1C07`, `P2C01`–`P2C08`, `P3C01`–`P3C05`.
 
 Parva 5 aur 6 kahan hain: `00` (C01–C48 ki rows), `01` (saare looks ki CE window; jaan-boojh kar rakhe apvaad §8 mein), `02` (5.x aur 6.x wali rows), `03` §4A–§4B, `04` §3A–§3B, `05` §3A–§3B, `06` §1A–§1B aur §4A, `07` §2.4 (agli filmon ke liye LOCKED shots), §3 (2A mein kaunsa purana shot kahan laga), §4A–§4B (plan).
 
-**Film 2B (Parva 7) ka design bhi yahan hai, scenes abhi likhne hain:** `01` (24 naye looks, saari CE windows), `02` (Karṇa, Droṇa din 14, bandha hua kavach, Ghaṭotkaca ki aakhri raat), `03` §4C, `04` §3C, `05` §3C, `06` §1C aur §4B, `07` §4C.
+**Parva 7 (Film 2B) kahan hai:** `00` (E01–E57 ki rows), `01` (naye looks; jaan-boojh kar rakhe apvaad §8), `02` (Karṇa, Droṇa din 14, bandha hua kavach, Ghaṭotkaca ki aakhri raat), `03` §4C, `04` §3C, `05` §3C, `06` §1C aur §4B, `07` §2.5 (3A aur 3B ke liye 33 LOCKED shots), §3 "Film 2B" (kaunsa purana shot kahan laga), §4C (plan).
 
-`P3C04` se aage ka production abhi purana draft hai (CE se dobara likha jayega: Film 2B, 3A, 3B). Jaise Film 2B likhi jayegi, `tools/check_continuity.py` ki seema (`P3C03`) aage badhani hogi.
+`P3C06` se aage ka production abhi purana draft hai (CE se dobara likha jayega: Film 3A, 3B). Jaise Film 3A likhi jayegi, `tools/check_continuity.py` ki seema (`P3C05`) aage badhani hogi.
