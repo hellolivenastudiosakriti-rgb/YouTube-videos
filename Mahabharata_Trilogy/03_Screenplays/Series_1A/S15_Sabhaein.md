@@ -40,7 +40,7 @@
 | Indra; Śacī; Hariścandra | looks IND_B; SHC_A; HRC_A | 2.7.4, 11 |
 | Yama; the dead kings; Śaṃtanu; Pāṇḍu | look YAM_A; extra X_DEAD_KINGS; looks SHN_B; PAN_A | 2.8.7–25 |
 | Varuṇa; Vāruṇī; the serpents, the asuras and the rivers of his hall | look VRN_A; look VRY_A; extras X_NAGA, X_SEA_ASURAS, X_RIVERS | 2.9.6–24 |
-| Kubera; the guhyakas; Vargā and her friends; Śiva and Umā; his host | look KUB_A; extra X_GUHYAKA; look VRG_A, extra X_VARGA_FRIENDS; looks SHV_B, UMA_B; extra X_BHUTA | 2.10.3–22 |
+| Kubera; the guhyakas; Vargā and her friends; Śiva and Umā; his host | look KUB_A; extra X_GUHYAKA; look VRG_A, extra X_VARGA_FRIENDS; looks SHV_B, UMA_D; extra X_BHUTA | 2.10.3–22 |
 | The Sun; Brahmā; the powers of his hall | looks SUR_A; BRM_A; extra X_HALL_POWERS | 2.11.1–34 |
 | Kṛṣṇa, telling | look KRS_A | 2.16.11 |
 | Bṛhadratha; his twin queens; Caṇḍakauśika; the nurses | look BRR_A; extra X_KASHI_TWINS; look CKS_A; extra X_NURSES | 2.16.12–37 |
@@ -232,7 +232,7 @@ ACTION [CE 2.10.13–18]: दिन-रात बाजों, नाच और 
 NĀRADA (NRD_A, V.O.) [CE 2.10.19]:
 "मैं भी उसमें बहुत बार रहा हूँ, और मेरे जैसे और भी; आचार्य वहाँ थे, और दूसरे देवर्षि भी।"
 
-ACTION [CE 2.10.20–22]: और लाखों भूतों (X_BHUTA) से घिरे भगवान: उमा के पति, पशुपति, शूल वाले, भग की आँख हरने वाले, तीन आँखों वाले (SHV_B), और थकान से दूर देवी (UMA_B)। बौने, टेढ़े, कुबड़े, लहू जैसी आँखों वाले, मन की गति वाले, मांस-मेद-चर्बी खाने वाले, सुनने और देखने में भयानक, तरह-तरह के हथियारों वाले, आँधी जैसे वेग वाले भूत; और उनके बीच वे, अपने मित्र धनद के पास, सदा। नाच के बीच वे भूत भी ताल दे रहे हैं, थोड़ी ग़लत [DESIGN]।
+ACTION [CE 2.10.20–22]: और लाखों भूतों (X_BHUTA) से घिरे भगवान: उमा के पति, पशुपति, शूल वाले, भग की आँख हरने वाले, तीन आँखों वाले (SHV_B), और थकान से दूर देवी (UMA_D)। बौने, टेढ़े, कुबड़े, लहू जैसी आँखों वाले, मन की गति वाले, मांस-मेद-चर्बी खाने वाले, सुनने और देखने में भयानक, तरह-तरह के हथियारों वाले, आँधी जैसे वेग वाले भूत; और उनके बीच वे, अपने मित्र धनद के पास, सदा। नाच के बीच वे भूत भी ताल दे रहे हैं, थोड़ी ग़लत [DESIGN]।
 
 NĀRADA (NRD_A, V.O.) [CE 2.10.23]:
 "राजन्, आकाश में चलने वाली वैसी वह सभा मैंने देखी है। अब पितामह की सभा कहूँगा, जहाँ थकान मिट जाती है।"

@@ -16,7 +16,7 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 
 | LOOK | CHAR | LOOK NAME | AGE | LOOK DNA | IN |
 |---|---|---|---|---|---|
-| PDY_B | CH_PRADYUMNA | On the makara chariot, year 41 | ~22 | the face of PDY_A six years younger: tall and dark like his father, long eyes, a quick proud smile; gold mail over yellow silk, a quiver, a sword, finger-guards of iguana skin (3.18.1–3); after 3.18.21 a white bandage at the collarbone [DESIGN] | S16 |
+| PDY_Y | CH_PRADYUMNA | On the makara chariot, year 41 | ~22 | the face of PDY_A six years younger: tall and dark like his father, long eyes, a quick proud smile; gold mail over yellow silk, a quiver, a sword, finger-guards of iguana skin (3.18.1–3); after 3.18.21 a white bandage at the collarbone [DESIGN] | S16 |
 | SMB_C | CH_SAMBA | Before Dvārakā, year 41 | ~21 | the face of SMB_B six years younger: thickset, long stout arms (3.120.13), short curls, blue-and-yellow silk under mail, a bow and a mace (3.17.11, 19) | S16 |
 | CDS_A | CH_CHARUDESHNA | Rukmiṇī's younger son in our count | ~20 | lean, quiet, his mother's light skin [DESIGN]; mail, a bow; he calls out to his enemy before he shoots, even in anger (3.17.25–26) | S16 |
 | DKI_A | CH_DARUKI | Dāruka's son, the trained charioteer (3.19.3; 3.20.6) | ~22 | his father's square face; Yādava charioteer's short cotton tunic, leather wrist-guards, a goad; eyes always on the horses [DESIGN] | S16 |
@@ -44,7 +44,7 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | KLI_A | CH_KALI | Kali (3.55.1–3.59.25; 3.70.27–34) | — | a heavy-shouldered man in a good dark cloth, the upper half of his face always in the shade of its fold; no horns, no red eyes; he walks a little behind other people [DESIGN]. The CE makes Duryodhana his portion later (1.61.80); nobody says so here | S17 |
 | DVP_A | CH_DVAPARA | Dvāpara (3.55.1–13) | — | thin, pale, fingers that never stop counting; he enters the dice (3.55.13). The CE makes Śakuni his portion later (1.61.72) [DESIGN] | S17 |
 | PSK_A | CH_PUSHKARA | Nala's brother (3.56.4) | ~32 | Nala's face drawn a little too small; too many rings; laughs before the joke [DESIGN] | S17 |
-| VRS_A | CH_VARSHNEYA | Nala's charioteer (3.57.8–23), later Ṛtuparṇa's | ~38 | lean, brown, a driver's squint; looks first at a man's hands [DESIGN] | S17 |
+| VSY_A | CH_VARSHNEYA | Nala's charioteer (3.57.8–23), later Ṛtuparṇa's | ~38 | lean, brown, a driver's squint; looks first at a man's hands [DESIGN] | S17 |
 | BTS_A | CH_BRIHATSENA | The nurse Bṛhatsenā (3.57.3) | ~60 | a broad old woman, keys at her waist, never runs and is never late [DESIGN] | S17 |
 | HNT_A | CH_HUNTER_NALA | The hunter (3.60.25) | ~35 | bark-brown, strong, a short blade; kind until he looks up [DESIGN] | S17 |
 | SCI_A | CH_SHUCI | The caravan leader, named Śuci (3.61.121) | ~50 | a merchant's wrapped head, a scale at the belt, honest worried eyes [DESIGN] | S17 |
@@ -117,7 +117,7 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | CYV_A | CH_CYAVANA | Cyavana the Bhārgava, son of Bhṛgu (3.122.1–4; born in 1.6.2), before the anthill | ~28 | tall, fine-boned, copper skin like his father BHG_A, matted hair; stands like a post [DESIGN] | S22 |
 | CYV_B | CH_CYAVANA | The same, "old in tapas and old in years" (3.122.20–3.123.16) | ~80 | the same bones under white hair and earth; closed eyelids, then a strip of cloth over them; a face that forgets how to be angry [DESIGN] | S22 |
 | CYV_C | CH_CYAVANA | The same after the lake (3.123.17–3.125.10): "heavenly form, young, with burnished earrings". For one scene three times over, the other two being the Aśvins | ~25 | the face of CYV_A with a light in it, open eyes, bright earrings | S22 |
-| SRY_A | CH_SHARYATI | King Śaryāti (3.122.5–25; 3.124.1–3.125.9); elsewhere a son of Manu (1.70.13; 13.31.6) | ~50 | broad chest, open loud face, white and saffron silk; looks away when he is ashamed [DESIGN] | S22 |
+| SYT_A | CH_SHARYATI | King Śaryāti (3.122.5–25; 3.124.1–3.125.9); elsewhere a son of Manu (1.70.13; 13.31.6) | ~50 | broad chest, open loud face, white and saffron silk; looks away when he is ashamed [DESIGN] | S22 |
 | SUK_A | CH_SUKANYA | Sukanyā, his only daughter, "decked with every ornament" (3.122.6–25) | ~20, a grown woman | quick bright walk "like lightning" (3.122.10), one long flame-red cloth, bangles, gold [DESIGN: colours] | S22 |
 | SUK_B | CH_SUKANYA | The same in the forest (3.122.26–3.125.10) | ~21–24 | one coarse undyed cloth, wrapped to the throat; mud on her feet (3.123.7); bare wrists; a strip of cloth in her hand or hair [DESIGN]. Never shown uncovered | S22 |
 | YVN_A | CH_YUVANASHVA | Yuvanāśva of Ikṣvāku's line, "Saudyumni" (3.126.5–26) | ~50, then a hundred years more | broad, tired, kindly; bark cloth; under his left ribs a light that grows from a glow-worm to a lamp [DESIGN] | S23 |
@@ -172,7 +172,7 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | SSB_A | CH_SUSHOBHANA | Suśobhanā, the frog king's daughter (3.190.10–41) | ~20 | long hair that never looks quite dry, pale green silk without a crease, a throat that beats very lightly when she is still; she blinks slowly [DESIGN]. Nothing in her dress or bearing is a dancer's | S27 |
 | AYU_A | CH_AYU_MANDUKARAJA | Āyu, king of the frogs, "in the dress of an ascetic" (3.190.32–42) | ~60 | short, broad, bark cloth damp at the hem, a wide mouth, large round eyes that close one after the other [DESIGN] | S27 |
 | MTP_A | CH_PRADHANAMATYA | The chief minister of Ayodhyā (3.190.21–23); no name in the CE | ~58 | grey, exact, a palm-leaf list always in his hand; the only man in the palace who is afraid of nobody [DESIGN] | S27 |
-| SLA_A | CH_SHALA | Śala, eldest son of Parikṣit and Suśobhanā (3.190.43–69) | ~30 | his father's quick hands, his mother's wide eyes; gold at ears and wrists, a whip he does not need [DESIGN] | S27 |
+| SLP_A | CH_SHALA | Śala, eldest son of Parikṣit and Suśobhanā (3.190.43–69) | ~30 | his father's quick hands, his mother's wide eyes; gold at ears and wrists, a whip he does not need [DESIGN] | S27 |
 | DLA_A | CH_DALA | Dala, the second son (3.190.68–82) | ~28 | the same eyes, softer mouth; the crown is his brother's and too large for him [DESIGN] | S27 |
 | DLR_A | CH_DALA_MAHISHI | Dala's queen, "daughter of a king" (3.190.78–82); no name in the CE | ~27 | plain cream cotton, one thin gold thread, bare feet; the steadiest face in the house [DESIGN] | S27 |
 | SYJ_A | CH_SHYENAJIT | Śyenajit, Dala's son, ten years old (3.190.73–74) | 10 | a wooden horse in his hand, ink on his chin [DESIGN]. His death is not shown | S27 |
@@ -259,7 +259,7 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | TAR_A | CH_TARA_VANARI | Tārā, moon-faced, who knows the speech of all creatures (3.264.16–25, 38–39; 3.275.57) | — | silver-white fur, a listening tilt of the head [DESIGN]. Not CH_TARA, Bṛhaspati's wife | S30 |
 | AGD_A | CH_ANGADA_VALIPUTRA | Aṅgada, Vālin's son (3.266.27; 3.268.7–22; 3.272.14–18; 3.275.57) | young | his father's gold, his mother's ears; he speaks Rāma's words in Rāma's own cadence (3.268.10–16) [DESIGN]. Not ANG_A | S30 |
 | JBV_A | CH_JAMBAVAN | Jāmbavān, king of bears (3.264.23; 3.267.8; 3.274.3) | old | black, a pale mark on the brow (3.267.8), slow [DESIGN] | S30 |
-| NIL_A | CH_NILA_VANARA | Nīla, who kills Pramāthin with a rock (3.267.19; 3.271.25) | — | blue-grey fur, broad [DESIGN]. Not King Nīla of Māhiṣmatī | S30 |
+| NVN_A | CH_NILA_VANARA | Nīla, who kills Pramāthin with a rock (3.267.19; 3.271.25) | — | blue-grey fur, broad [DESIGN]. Not King Nīla of Māhiṣmatī | S30 |
 | NAL_A | CH_NALA_VANARA | Nala, son of Tvaṣṭṛ, who builds the bridge (3.267.41–45) | young | small, easily overlooked, his father's spark-scarred hands [DESIGN]. Not King Nala (NLA_*) | S30 |
 | TRI_A | CH_TRIJATA | Trijaṭā, the rākṣasī who knows dharma (3.264.53–73; 3.265.30; 3.275.39) | ~50 | three thin plaits, a rough palm, downcast eyes [DESIGN] | S30 |
 | AVI_A | CH_AVINDHYA | Avindhya, an old and wise rākṣasa, minister of Laṅkā (3.264.55–57; 3.266.65; 3.273.28–32; 3.275.6–7, 39) | ~80 | bent, a stick, a steady voice and fingers that shake [DESIGN] | S30 |

@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Build and check the side-story series of Films 1A, 1B and 2A.
+"""Build and check the side-story series of Films 1A, 1B, 2A and 2B.
 
   python3 -I tools/build_series.py S01 [S02 ...]              (no name = every episode in Series_1A/src/)
   python3 -I tools/build_series.py --series 1B [S16 ...]      (the same for ../Series_1B/)
   python3 -I tools/build_series.py --series 2A [S32 ...]      (the same for ../Series_2A/)
+  python3 -I tools/build_series.py --series 2B [S44 ...]      (the same for ../Series_2B/)
 
 src/S01.md is written by hand; this script writes S01_*.md next to it:
   - the clock of every scene: spoken words at 138 a minute, plus the seconds of pure picture ("pic")
@@ -14,7 +15,8 @@ It then checks:
   3. ACTION never quotes: no quotation marks, no first person, no direct imperative
   4. every spoken line has a CE verse and an English gloss
   5. every LOOK, LOC_, CR_ and X_ is in the film's bibles or in 00_SERIES_BIBLE.md (a later series may also use the bibles of the earlier ones)
-  6. every [RECALL shot] is a finished shot of the films (1A; for the 1B series also 1B; for the 2A series also 2A); its description is written in from 04_Production/build
+  5b. no LOOK has two rows: one ID is one picture, in the films and in every series together
+  6. every [RECALL shot] is a finished shot of the films (1A; for the 1B series also 1B; for the 2A series also 2A; for the 2B series also 2B); its description is written in from 04_Production/build
 Verses are read from the e-text in the folder given by BORI_CE (default /opt/bori_ce).
 """
 import re, os, sys, glob, csv, collections
@@ -24,9 +26,9 @@ SER = os.path.join(os.path.dirname(os.path.dirname(HERE)), 'Series_' + SET); ROO
 BORI = os.environ.get('BORI_CE', '/opt/bori_ce')
 WPS = 2.3
 rd = lambda p: open(p, encoding='utf-8').read()
-ORDER = ['1A', '1B', '2A']; UPTO = ORDER[:ORDER.index(SET) + 1]
+ORDER = ['1A', '1B', '2A', '2B']; UPTO = ORDER[:ORDER.index(SET) + 1]
 CE = collections.OrderedDict()
-for pv in (1, 2, 3, 5, 6) if SET == '2A' else (1, 2, 3):
+for pv in {'2A': (1, 2, 3, 5, 6), '2B': (1, 2, 3, 5, 6, 7)}.get(SET, (1, 2, 3)):
     for l in open(os.path.join(BORI, f'MBh{pv:02d}_UR.txt'), encoding='utf-8'):
         m = re.match(r'^(\d\d)(\d{3})(\d{3})([a-zA-Z]?)\s+(.*)$', l.rstrip('\n'))
         if m: CE.setdefault((int(m[1]), int(m[2]), int(m[3])), {})[(m[4] or 'a').lower()] = m[5]
@@ -38,8 +40,11 @@ for b in [os.path.join(os.path.dirname(SER), 'Series_' + s, '00_SERIES_BIBLE.md'
     if os.path.exists(b): known += rd(b)
 IDS = set(re.findall(r'\b(?:[A-Z]{3}_[A-Z]|LOC_[A-Z0-9_]+|CR_[A-Z0-9_]+|X_[A-Z0-9_]+)\b', known))
 
+ROWS = collections.Counter(re.findall(r'(?m)^\| ([A-Z]{3}_[A-Z]) \| CH_', rd(os.path.join(ROOT, '04_Production', '01_Cast_and_Look_Bible.md')) + ''.join(rd(b) for b in sorted(glob.glob(os.path.join(os.path.dirname(SER), 'Series_*', '00_SERIES_BIBLE.md'))))))
+TWICE = sorted(i for i, n in ROWS.items() if n > 1)
+
 SHOT = {}
-for f in glob.glob(os.path.join(ROOT, '04_Production', 'build', {'1A': 'P1C*', '1B': 'P[12]C*', '2A': 'P[123]C*'}[SET] + '_shots.csv')):
+for f in glob.glob(os.path.join(ROOT, '04_Production', 'build', {'1A': 'P1C*', '1B': 'P[12]C*', '2A': 'P[123]C*', '2B': 'P[123]C*'}[SET] + '_shots.csv')):
     for r in csv.reader(open(f, encoding='utf-8')): SHOT.setdefault(re.sub(r'\.\w+$', '', r[0]), r[5].strip())
 
 def refs(s):
@@ -191,7 +196,7 @@ def build(ep):
     length = f"{mmss(t)} ({len(scenes)} scenes, {len(idx)} spoken lines, {words_all} words; {sp} of {len(want)} verses are heard in full or in part, all {len(want)} are used)"
     times = '| Scene | Title | Starts | Length | Words |\n|---|---|---|---|---|\n' + '\n'.join(tab)
     full = (pre + '\n'.join(out) + post).replace('{{LENGTH}}', length).replace('{{SCENES}}', times).replace('{{VERSES}}', sec4).replace('{{INDEX}}', sec5)
-    full = full.replace('<S01>', 'S01_Naimisha.md' if SET == '1A' else '../Series_1A/S01_Naimisha.md').replace('<FILMS>', {'1A': 'Film 1A', '1B': 'the films (P1C… = 1A, P2C… = 1B)', '2A': 'the films (P1C… = 1A; P2C01–P2C06 = 1B; P2C07–P2C08 and P3C01–P3C03 = 2A)'}[SET])
+    full = full.replace('<S01>', 'S01_Naimisha.md' if SET == '1A' else '../Series_1A/S01_Naimisha.md').replace('<FILMS>', {'1A': 'Film 1A', '1B': 'the films (P1C… = 1A, P2C… = 1B)', '2A': 'the films (P1C… = 1A; P2C01–P2C06 = 1B; P2C07–P2C08 and P3C01–P3C03 = 2A)', '2B': 'the films (P1C… = 1A; P2C01–P2C06 = 1B; P2C07–P2C08 and P3C01–P3C03 = 2A; P3C04–P3C05 = 2B)'}[SET])
     if '{{' in full: bad.append('unfilled marker')
     open(os.path.join(SER, meta['file']), 'w', encoding='utf-8').write(full.lstrip('\n'))
     b = rd(SB); nb = re.sub(rf'(?m)^(\| {ep} \|.*\| )[\d:]+ \|$', lambda m: m[1] + mmss(t) + ' |', b)
@@ -202,4 +207,5 @@ def build(ep):
     return len(bad)
 
 eps = ARGS or sorted(os.path.basename(p)[:-3] for p in glob.glob(os.path.join(SER, 'src', 'S*.md')))
-sys.exit(1 if sum(build(e) for e in eps) else 0)
+if TWICE: print('one look ID, two pictures:', ', '.join(TWICE))
+sys.exit(1 if sum([build(e) for e in eps]) or TWICE else 0)

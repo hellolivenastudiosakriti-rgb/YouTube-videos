@@ -84,7 +84,7 @@
 | Gāndhārī | look GAN_B | 5.146.27–35 |
 | Dhṛtarāṣṭra, in the hall and young | looks DHR_C (not seen until S38.27); DHR_A | 5.147; 5.146.4–5 |
 | Duryodhana, Duḥśāsana | looks DUR_D, DUH_B | 5.145.14; 5.147.34 |
-| Old Bāhlīka; young Bāhlīka | looks BAH_A; BAH_B (hands and torque only) | 5.147.16, 20, 27–28 |
+| Old Bāhlīka; young Bāhlīka | looks BAH_A; BAH_Y (hands and torque only) | 5.147.16, 20, 27–28 |
 | Vicitravīrya as a boy king | look VCV_Y (feet only) | 5.145.20–21 |
 | Mother Kālī, that is Satyavatī | look SVT_B | 5.145.18, 29–33 |
 | Pāṇḍu | look PAN_A | 5.146.3–8 |
@@ -758,7 +758,7 @@ DHṚTARĀṢṬRA (DHR_C, V.O.) [CE 5.147.19]:
 DHṚTARĀṢṬRA (DHR_C, V.O.) [CE 5.147.20]:
 "बाह्लीक के प्यारे भाई, और महात्मा शांतनु के। वे महात्मा साथ रहते थे, और उनमें भाईचारा बहुत गहरा था।"
 
-ACTION [DESIGN]: तीन हाथ एक-दूसरे पर रखे हुए, खेल में: नीचे चकत्तों वाला, बीच में सोने के कड़े की छाया वाला (BAH_B), सबसे ऊपर सबसे छोटा (SHN_Y)। नीचे वाला निकलकर ऊपर आ जाता है। हँसी सुनाई देती है, तीन तरह की।
+ACTION [DESIGN]: तीन हाथ एक-दूसरे पर रखे हुए, खेल में: नीचे चकत्तों वाला, बीच में सोने के कड़े की छाया वाला (BAH_Y), सबसे ऊपर सबसे छोटा (SHN_Y)। नीचे वाला निकलकर ऊपर आ जाता है। हँसी सुनाई देती है, तीन तरह की।
 
 ACTION [BRIDGE]: आग के पास नकुल और सहदेव, बिना देखे, कंधे से कंधा टिका लेते हैं।
 

@@ -101,8 +101,8 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | KAC_A | CH_KACA | Kaca, Bṛhaspati's eldest son (1.71.10–17) | ~20 for a thousand years | handsome (1.71.38), clean-shaven, white cotton, a flute in his sash; his father's calm mouth | S09 |
 | DVY_A | CH_DEVAYANI | Devayānī in her father's house (1.71.23) | ~18 | dark, copper-red nails, polished jewelled earrings (1.73.17); a saffron upper cloth; she looks straight at people | S09 |
 | DVY_B | CH_DEVAYANI | Devayānī, Yayāti's queen (1.77.1) | ~30 | the same earrings, deep red silk and gold; the right hand often closed [DESIGN] | S09 |
-| SMT_A | CH_SHARMISHTHA | Śarmiṣṭhā, Vṛṣaparvan's daughter (1.73.6) | ~18 | tall, sweet laugh (1.77.11), green silk and copper crown-band, a small sword at her side (1.73.11) | S09 |
-| SMT_B | CH_SHARMISHTHA | Śarmiṣṭhā as Devayānī's slave (1.75.18) | ~18, later ~28 | the same straight back in undyed cotton, no jewels, barefoot | S09 |
+| SRM_A | CH_SHARMISHTHA | Śarmiṣṭhā, Vṛṣaparvan's daughter (1.73.6) | ~18 | tall, sweet laugh (1.77.11), green silk and copper crown-band, a small sword at her side (1.73.11) | S09 |
+| SRM_B | CH_SHARMISHTHA | Śarmiṣṭhā as Devayānī's slave (1.75.18) | ~18, later ~28 | the same straight back in undyed cotton, no jewels, barefoot | S09 |
 | VPV_A | CH_VRISHAPARVAN | Vṛṣaparvan, king of the asuras (1.75.1) | ~50 | broad, copper crown, deep green and bronze, a heavy ring; a king who has to swallow his pride [DESIGN] | S09 |
 | GHN_A | CH_GHURNIKA | Ghūrṇikā, the maid (1.73.24) | ~20 | plain rust cotton, quick feet, hair coming loose | S09 |
 | YAY_A | CH_YAYATI | Yayāti, young king (1.73.14) | ~25 | calm, strong, famed (1.73.21); ivory and gold hunting dress, a light beard; Nahuṣa's high forehead | S09 |
@@ -150,7 +150,7 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | PLS_A | CH_PULASTYA | Pulastya, forefather of the rākṣasas (1.172.9–12) | ageless, ~65 | dark, heavy-browed, grey beard, brown bark cloth, a gentle voice [DESIGN] | S12 |
 | BRN_A | CH_ANGIRASI | The brāhmaṇī of the forest spring, of Aṅgiras' line (1.173.8, 20) | ~20 | green cotton, wet hair, one flower | S12 |
 | SRI_B | CH_SHRI | The weeping woman in the Gaṅgā, who is Śrī (1.189.10–13, 29) | ageless | bright as fire (1.189.10), wet hair over half her face, tears that turn to gold; full face seen only at 1.189.29, and it is Draupadī's [DESIGN] | S13 |
-| SHV_C | CH_SHIVA | Giriśa as a handsome youth at dice (1.189.14–26) | ageless, seems ~20 | ash-pale skin, dark throat, loose black hair, a tiger-skin on a throne of rock, a lazy smile [DESIGN] | S13 |
+| SHV_G | CH_SHIVA | Giriśa as a handsome youth at dice (1.189.14–26) | ageless, seems ~20 | ash-pale skin, dark throat, loose black hair, a tiger-skin on a throne of rock, a lazy smile [DESIGN] | S13 |
 | RSK_A | CH_RISHI_KANYA | The ṛṣi's daughter who asked five times (1.189.41–46) | ~18 | bark cloth, one long braid, thin from tapas; Draupadī's eyes [DESIGN] | S13 |
 | SND_A | CH_SUNDA | Sunda at tapas on the Vindhya (1.201.7–8) | ~30 | matted hair, bark cloth, caked dirt, arms raised, on the tips of his toes | S13 |
 | UPS_A | CH_UPASUNDA | Upasunda at tapas on the Vindhya (1.201.7–8) | ~30 | the same; one shadow with his brother's [DESIGN] | S13 |
@@ -171,7 +171,7 @@ What is only in the series, not in the films. Everything else comes from `04_Pro
 | PHL_A | CH_PRAHLADA | Prahlāda, king of the daityas (2.61.59–78) | ~60 | tall, dark, grey-bearded, a heavy plain crown, a gentle voice [DESIGN] | S15 |
 | VRC_A | CH_VIROCHANA | Virocana, his son (2.61.59) | ~22 | handsome, over-dressed, gold to the elbow [DESIGN] | S15 |
 | SUD_A | CH_SUDHANVAN | Sudhanvan, son of Aṅgiras (2.61.59) | ~22 | white cotton, black deerskin, a face that burns when angry (2.61.62) [DESIGN] | S15 |
-| UMA_B | CH_UMA | The Devī beside Śiva in Kubera's hall (2.10.21) | ageless | red silk, snow-white shawl, few ornaments, unwearied (2.10.21) [DESIGN: dress] | S15 |
+| UMA_D | CH_UMA | The Devī beside Śiva in Kubera's hall (2.10.21) | ageless | red silk, snow-white shawl, few ornaments, unwearied (2.10.21) [DESIGN: dress] | S15 |
 | DSL_A | CH_DUHSHALA | Duḥśalā, the one sister, on her wedding day (1.108.18) | ~21 | the family's wide brow, red silk, Hāstinapura gold, a steady look [DESIGN] | S00 |
 | JYD_Y | CH_JAYADRATHA | Jayadratha, the young king of Sindhu, at his wedding (1.108.18) | ~20 | the face of the film's JYD_A, twenty years old: first beard, oiled curls, pale Sindhu silk, gold armlets [DESIGN] | S00 |
 | UDL_A | CH_UDDALAKA | The great ṛṣi Uddālaka (1.113.9) | ~62 | the face of ARN_A grown old [DESIGN]: lean, white beard, calm eyes, bark cloth | S00; 1B S24 |

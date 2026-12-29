@@ -1,0 +1,45 @@
+# Series 2B · the series bible
+
+What is only in the 2B series (S44–S49), not in the films. Everything else comes from `04_Production` (looks, places, voices) and `07_Continuity_Bible`. A look, place or extra already fixed for an earlier series is in `../Series_1A/`, `../Series_1B/` or `../Series_2A/00_SERIES_BIBLE.md` and is used again as it is. The rule is the same: CE first; **[DESIGN]** where the CE is silent; once fixed, always the same.
+
+## 1. The rules of the series
+
+The seven rules of the 1A series bible hold (the CE sets the length; every verse is heard or seen; only CE lines are spoken; the CE's order; a finished film shot is shown again as the same shot; the frame has its own light; two picture styles), and the four of 2A. For 2B, four more:
+
+1. **A tale told in the middle of a battle is a breath.** In the Droṇa Parva a tale comes when something has just happened that nobody can bear: the news of Droṇa's death, a weapon caught on a chest, a son and a teacher killed in one day. The episode begins with that minute, and ends in the same minute. [DESIGN]
+2. **Short verses, short episodes.** The CE gives these tales 14, 19 and 28 verses. They stay short: a tale of nineteen verses is not made into an hour.
+3. **The god is not described by us.** S48 and S49 say what the CE says of Mahādeva: many forms, a few of them terrible, one of them a child on a lap. The words about the *liṅga* (7.172.86–90; 7.173.83–94) are heard, with dignity, and never made into a picture; his companions (7.173.12–13) are never a joke.
+4. **Build:** `python3 -I ../Series_1A/tools/build_series.py --series 2B [S44 …]`. The hand-written sources are in `src/`; never edit the built files.
+
+## 2. New characters and looks
+
+Ages are for people whose age the story needs. Gods and seers are "ageless".
+
+| LOOK | CHAR | LOOK NAME | AGE | LOOK DNA | IN |
+|---|---|---|---|---|---|
+| KRS_Y | CH_KRISHNA | The boy among the cowherds (7.10.2–4) | ~7 | bare dusty feet, dark skin, a short yellow cloth wound tight, black curls from behind with dry grass in them; small hands that are not in a hurry. The face is never shown: the man who tells this has never seen it. No flute, no crown, no peacock feather [DESIGN] | S44 |
+
+## 3. New places
+
+| ID | NAME | WHAT | IN |
+|---|---|---|---|
+| LOC_VRAJA_VANA | The Yamunā woods where the cowherds live (7.10.2–4) | dusk; grass higher than a man, hoof-dust, hundreds of cows close together, bells; the river heard and not seen. Known by sound, smell and touch only: there is no wide view of it [DESIGN] | S44 |
+
+## 4. New extras, creatures and props
+
+| ID | WHAT | IN |
+|---|---|---|
+| CR_HAYARAJA | The horse king of the Yamunā woods (7.10.3): never whole; two nostrils with steam, a wet mane, one hoof that fills the frame [DESIGN] | S44 |
+| CR_VRISHA_DANAVA | The dānava in a bull's shape (7.10.4): two horns as wide as a cart above a herd of cows, a shoulder, four hooves [DESIGN] | S44 |
+
+**The chest of a hundred sons [DESIGN], S44:** a long wooden chest, its rim worn low by small hands. In it the toys of a hundred boys; under each toy a mark cut with a knife, which the blind king reads with his thumb: horse with a bitten ear, clay bull, five painted demons, gilt crown, bowl, chariot with two wooden kings in the yoke, a wrestler that comes apart, a spinning top, a hollow ball on a thread, a bag of river pebbles, a shell, soldiers, a plough, a wooden charioteer; a dry flower put there by the one sister; a sword folded from one blade of grass, without a mark. It may be seen again, closed, in Film 3B.
+
+## 5. The episodes
+
+Built from `src/` by `tools/build_series.py --series 2B`. The verse range is every verse of the episode's cards.
+
+| Ep | Title | CE | Length |
+|---|---|---|---|
+| S44 | सौ खिलौने | 7.10 | 39:25 |
+
+The card ranges are in `06_Story_Design_P05-18/STORY_DESIGN_2B_Drona.md`, series table.
