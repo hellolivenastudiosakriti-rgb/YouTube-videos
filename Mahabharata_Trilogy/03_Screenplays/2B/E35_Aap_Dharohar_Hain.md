@@ -4,7 +4,7 @@
 
 - **Film:** 2B निमित्त (working title). **Sequence:** E35, 2:05–2:08 (3 minutes).
 - **Cards:** DR-12-01..DR-12-06.
-- **CE:** 7.86.1–7.90.50 (268 verses). **Ganguli:** Droṇa Parva, his Sections CX to CXIII.
+- **CE:** 7.86.1–7.90.50 (277 verses). **Ganguli:** Droṇa Parva, his Sections CX to CXIII.
 - **Beats from the Story Design:** intensity per minute 6 4 6; HOOK@125, QUIET@126, HOOK@127.
 - **Speech:** 4 scenes, 11 spoken lines, 216 words: about 52% of the time (11 verses heard in full or in part).
 - **Source of every line:** the BORI e-text, read verse by verse for this draft, with the star passages *0602 to *0633. Section 4 shows where each verse is used; section 5 lists every spoken line with its verse.
