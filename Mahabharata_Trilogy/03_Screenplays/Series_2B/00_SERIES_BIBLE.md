@@ -21,6 +21,7 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | MHI_B | CH_PRITHVI | The Earth as a young mother (7.28.27–32) | ageless | the face of MHI_A before the load: wheat-brown skin, green silk, whole feet, a small clay bell at the ankle; a child in the bend of her arm; the walk of one on whom everyone stands [DESIGN] | S45 |
 | NRK_A | CH_NARAKA | Naraka, a child (7.28.28–31) | 3, then 5, 10, 15 | wheat-brown, round-faced, always a smear of dry earth somewhere; laughs when he falls, because it never hurts [DESIGN] | S45 |
 | NRK_B | CH_NARAKA | Naraka, whom none could bend (7.28.32, 35; 5.47.74) | ~35 | very big, handsome and bored; dark bronze skin, heavy gold flowers at neck and arms; the same surprised eyes as the child. No horns, no fangs [DESIGN] | S45 |
+| AGV_A | CH_AGNIVESHYA | Agniveśya, the teacher of Droṇa (7.69.66–67; 1.121.6; 1.122.24) | ~65 | a brāhmaṇa of the forest, smoke-dark hands with short hard nails, grey matted hair, one patched bark cloth; careful with everything he touches, as if it might wake [DESIGN] | S46 |
 
 ## 3. New places
 
@@ -28,6 +29,7 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 |---|---|---|---|
 | LOC_VRAJA_VANA | The Yamunā woods where the cowherds live (7.10.2–4) | dusk; grass higher than a man, hoof-dust, hundreds of cows close together, bells; the river heard and not seen. Known by sound, smell and touch only: there is no wide view of it [DESIGN] | S44 |
 | LOC_BHUMI_ANGAN | The yard where the Earth's son grows up (7.28.32) | a floor of smoothed clay, no wall round it, only the horizon; the ground gives way under him like dough [DESIGN] | S45 |
+| LOC_AGNIVESHYA_ASHRAMA | Agniveśya's hermitage (1.122.24–26; 7.69.66) | one hut black with smoke, a fire that is never let out, bows hung in a tree; the place where the poor boy Droṇa learned [DESIGN] | S46 |
 
 ## 4. New extras, creatures and props
 
@@ -46,5 +48,6 @@ Built from `src/` by `tools/build_series.py --series 2B`. The verse range is eve
 |---|---|---|---|
 | S44 | सौ खिलौने | 7.10 | 39:25 |
 | S45 | पृथ्वी का बेटा | 7.28.22–35 | 17:35 |
+| S46 | पाँच हाथ | 7.69.49–67 | 19:10 |
 
 The card ranges are in `06_Story_Design_P05-18/STORY_DESIGN_2B_Drona.md`, series table.
