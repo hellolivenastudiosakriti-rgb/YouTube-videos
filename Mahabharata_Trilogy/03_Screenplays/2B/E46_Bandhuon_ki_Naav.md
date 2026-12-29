@@ -7,7 +7,7 @@
 - **CE:** 7.148.21–7.154.63 (356 verses). **Ganguli:** Droṇa Parva, his Sections CLXXIII to CLXXIX.
 - **Beats from the Story Design:** intensity per minute 6 7 8 10 4; HOOK@160, SET@163, QUIET@164.
 - **Speech:** 5 scenes, 10 spoken lines, 222 words: about 32% of the time (13 verses heard in full or in part).
-- **Source of every line:** the BORI e-text, read verse by verse for this draft, with the star passages *1214 to *1241. Section 4 shows where each verse is used; section 5 lists every spoken line with its verse.
+- **Source of every line:** the BORI e-text, read verse by verse for this draft, with the star passages *1204 to *1241. Section 4 shows where each verse is used; section 5 lists every spoken line with its verse.
 
 ---
 

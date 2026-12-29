@@ -43,7 +43,7 @@
 
 ## 2. How to read the screenplay
 
-As E01. **The elephant is alive in this film three times** (here, and twice in passing, with a cow-bell, before E51): it is never a monster. It is a very old animal who obeys a very old man.
+As E01. **The elephant is never a monster:** it is a very old animal who obeys a very old man. He speaks to it with his toes and with the goad (7.25.48).
 
 **Locked words, to be used again:** *dvidhā / dvaidham* = "दो हिस्से"; 7.26.3 "यह वही आवाज़ है"; 7.27.5 "आप जानते हैं, मैं क्या सोचता हूँ".
 

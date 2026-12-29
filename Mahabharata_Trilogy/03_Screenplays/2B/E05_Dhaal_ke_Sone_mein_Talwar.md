@@ -165,7 +165,7 @@ Every spoken line with its verse. The Sanskrit gives only the first words of eac
 - **7.13.67** *rukmapakṣāntare saktaḥ … so 'bhajyata mahān asiḥ*.
 - **7.14.1** *spr̥hayāmi sacakṣuṣām*: "I envy those who have eyes".
 - **7.14.6** *ehy ehīty abravīc chalyaṁ yatnād bhīmena vāritaḥ*.
-- **7.14.29** *yugapat petatur vīrau kṣitāv indradhvajāv iva* = 9.11.22.
+- **7.14.29** *yugapat petatur vīrau kṣitāv indradhvajāv iva* = 9.11.23.
 
 ## 6. Not CE: deliberately not used
 

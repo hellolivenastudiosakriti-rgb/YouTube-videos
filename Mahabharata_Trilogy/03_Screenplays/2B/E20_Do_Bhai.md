@@ -35,7 +35,7 @@
 |---|---|---|
 | Abhimanyu | look ABH_D | 7.48.1–24, 53 |
 | Duḥśāsana's son | look DSN_A | 7.48.9–12 |
-| The six (five left); Śakuni's men | looks DRO_D; ASW_B; KRP_B; KRN_W; KTV_A | 7.48.3–21 |
+| The six; Śakuni's men | looks DRO_D; ASW_B; KRP_B; KRN_W; KTV_A | 7.48.3–21 |
 | The beings in the sky (voices) | X_DEVA_HOST | 7.48.20–21 |
 | Yudhiṣṭhira; the Pāṇḍava line | looks YUD_H; X_SOLDIER_PANDAVA | 7.48.32–40 |
 

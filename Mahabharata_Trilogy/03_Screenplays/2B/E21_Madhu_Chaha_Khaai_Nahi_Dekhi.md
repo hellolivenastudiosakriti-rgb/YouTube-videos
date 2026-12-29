@@ -135,7 +135,7 @@ Every spoken line with its verse. The Sanskrit gives only the first words of eac
 
 | Passage | What it adds | Why not |
 |---|---|---|
-| App. I no. 8 | Vyāsa comes at night; the birth of Death; sixteen kings | Appendix (over a thousand lines); not CE here |
+| App. I no. 8 | Vyāsa comes at night; the birth of Death; sixteen kings | a long Appendix; not CE here |
 | *0337–*0341 | more lament | star passages |
 
 ## 7. Every [BRIDGE] and [DESIGN]

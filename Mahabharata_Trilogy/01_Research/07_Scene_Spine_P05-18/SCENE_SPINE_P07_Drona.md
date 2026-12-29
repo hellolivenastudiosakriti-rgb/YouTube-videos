@@ -1626,6 +1626,7 @@ DR-10-02 · Title · TAG · CE ref
 - **Burning, in pain, he asks Yudhiṣṭhira, Kuntī's son, whether his own son is killed or not killed** (164.94, sense). **For Droṇa's mind is firm: Pārtha will not say an untruth, not for the lordship even of the three worlds, in any way** (164.95, sense). **So he asks him, and no one else; for in that Pāṇḍava, from childhood on, he had hoped for truth** (164.96, sense).
 - Govinda, knowing that Droṇa will make the earth without Pāṇḍavas, is troubled, and says to Dharmarāja (164.97, sense): Lines (CE): Govinda: "If Droṇa fights for half a day in his anger, I tell you truly, your army goes to its ruin" (164.98, sense). "Save us from Droṇa. **Untruth may be better than truth. He who speaks an untruth for life's sake is not touched by untruths**" (164.99, sense).
 - ⚠ Not CE: "no sin in untruth to women, in marriage…" (*1310).
+- Lines (CE), added for the screenplay: 164.96.
 - Film: the question is not given in words: only that he asks. A lip-reading close-up, the battle's noise over it (BRIDGE).
 
 **DR-26-12 · "AN ELEPHANT IS DEAD"** · `MAIN` · CE 7.164.100–110
@@ -1645,7 +1646,7 @@ DR-10-02 · Title · TAG · CE ref
 - Droṇa kills the dove-coloured horses one by one with a car-spear (164.142, sense); **the red ones get free of the car's bindings** (164.143, sense). On foot with the sword, as Vinatā's son on a snake (164.145, sense); his form like Viṣṇu's highest at Hiraṇyakaśipu's killing (164.146, sense). Twenty-one ways he goes (164.147, sense): the turning, the turning up, the whirled, the leapt, the spread, the run (164.147, sense); the round, the back, the falling, the rising (164.148, sense).
 - With a thousand arrows the brahmin brings down sword and shield (164.149, sense); with arrows a span long, for close fighting, that others do not have (164.150, sense), but Kṛpa, Pārtha, Aśvatthāman, Karṇa, Pradyumna, Yuyudhāna, Abhimanyu (164.151, sense).
 - Lock: Abhimanyu had them too: a name in the list, one glance.
-- Film: a stunt without wire tricks: a man running on a chariot pole. The red horses run off without a car.
+- Film: a stunt without wire tricks: a man running on a chariot pole. The red horses are free of the tangled bindings and stay (they weep before his car, 165.12).
 
 ## Act 27 · DROṆA'S DEATH; the son who does not know; "You put on the mail of truth" (CE 7.164.152–7.167)
 
@@ -1810,6 +1811,7 @@ DR-10-02 · Title · TAG · CE ref
 - **Droṇa's son sees the two great souls set free, very unhappy; for a while he thinks: "What is this?"** (172.40, sense). Sunk in thought and grief, sighing long and hot, he is low in mind (172.41, sense). **Then Droṇa's son lays down his bow, leaps in haste from the car, and says: "Shame! Shame! All this is false!", and runs away from the battle** (172.42, sense).
 - **He sees Vyāsa, who divided the Vedas, bright as a soft cloud, without stain, the house of Sarasvatī** (172.43, sense), standing before him; he bows; his throat sinking, very low, he says (172.44, sense): Lines (CE): Aśvatthāman: "**Sir, sir! Is it illusion, or chance? We do not know what this may be. How is this weapon false? And what is my fault?**" (172.45, sense). "**Is the world turned upside down, or is it the end of the worlds, that these two Kṛṣṇas live? Time is hard to pass over**" (172.46, sense). "Neither Asuras, gods, Gandharvas, nor Piśācas, nor Rākṣasas, nor men in any way" (172.47, sense) "are able to make this weapon, sent by me, other. And, burning, it killed only an akṣauhiṇī" (172.48, sense). "**Why did it not kill these two, who have the nature of mortals, Keśava and Arjuna? Tell me that, blessed one, as it is: I ask you**" (172.49, sense).
 - Lines (CE): Vyāsa: "This great matter that you ask me in your wonder, I shall tell you all: make your mind firm and listen" (172.50, sense).
+- Lines (CE), added for the screenplay: 172.42.
 - Film: the third man of this day to lay his weapon down: the father (165.34), an army (170.59), the son (172.42). His is the only one laid down in despair.
 
 **DR-29-04 · Nārāyaṇa on Mount Maināka** · `EXT` (with a `MAIN` line) · CE 7.172.51–85
@@ -1845,6 +1847,7 @@ DR-10-02 · Title · TAG · CE ref
 **DR-29-09 · What his names mean** · `EXT` (with a `MAIN` line) · CE 7.173.64–98
 - He is Fire, Indra, Wind, the Aśvins, the lightning (173.65, sense), moon, sun, Varuṇa (173.66, sense); "**he is Time, he the Ender, Death; he Yama, night and days; half-months, months, seasons, the two twilights, the year**" (173.67, sense). He gives, and takes back again (173.72, sense). He lives always in burning grounds; people worship him there as the lord in the heroes' place (173.76, sense). The Hundred-Rudra hymn in the Veda (173.79, sense).
 - Names: Paśupati (173.82, sense), Maheśvara (173.83, sense), Bahurūpa (173.86, sense), Śarva (173.87, sense), Dhūrjaṭi, Viśvarūpa (173.88, sense), Tryambaka: three goddesses are his, sky, waters, earth (173.89, sense), **Śiva: he makes all men's work prosper, wishing them well** (173.90, sense), Mahādeva (173.91, sense), Sthāṇu (173.92, sense), Rudra (173.98, sense). Half his body is fire, half moon (173.95, sense).
+- Lines (CE), added for the screenplay: 173.67.
 
 **DR-29-10 · "At your side stands Janārdana"** · `MAIN` · CE 7.173.99–107
 - Lines (CE): Vyāsa: "**This is the god, Mahādeva, whom you saw before you, Pārtha, killing the enemies in battle, the Pināka in his hand**" (173.99, sense). "**This blessed god goes before you in battle: he by whom the weapons were given you with which you killed the Dānavas**" (173.100, sense). (The fruit of the hymn, 173.101–105, not in the film.) "**Go, fight, Kaunteya. There is no defeat for you, who have for counsellor and guard, at your side, Janārdana**" (173.106, sense).
