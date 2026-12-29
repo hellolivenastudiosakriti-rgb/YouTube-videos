@@ -28,6 +28,7 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | DVI_A | CH_DEVAKI | Devakī at her svayaṃvara (7.119.9–11) | ~18 | dark, still, long-lidded eyes that will be seen again in KRS_A; cream silk with a deep red border, a garland of white flowers; she looks at things until she has understood them [DESIGN] | S47 |
 | DEK_A | CH_DEVAKA | Devaka, her father (7.119.9) | ~50 | a mild king, grey at the temples, sandal paste, a cream shawl; one hand always near his daughter's elbow [DESIGN] | S47 |
 | ASW_P | CH_ASHVATTHAMA | In an earlier birth (7.172.82–85) | ~14 | the eyes of ASW_A in a thin boy of the river bank; one cotton cloth, wet clay to the elbows, a bare forehead without a jewel [DESIGN] | S48 |
+| PUH_A | CH_PUSHAN | Pūṣan at the sacrifice (7.173.48) | ageless, looks ~70 | round and kind, white eyebrows, a gold thread, crumbs on his chest; good strong teeth until the scene [DESIGN] | S49 |
 
 ## 3. New places
 
@@ -41,6 +42,9 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | LOC_SOMADATTA_GRIHA | Somadatta's house among the Kurus (7.119.19; 7.61.9) | a wide court full of sacrificial posts, more of them every year; a birth room with a small window to the east [DESIGN] | S47 |
 | LOC_MAINAKA | The top of Mount Maināka, north of Kailāsa (7.172.52; 6.7.40) | one bare white summit above all others; wind, frost, stars that draw lines; later the same place with two seats in the snow, near as in a courtyard; and at dusk a fig tree hanging from the sky [DESIGN] | S48 |
 | LOC_NADI_KUTI | A hut on a river bank in another birth (7.172.83–85) | reeds, wet clay, one oil lamp; a figure as high as a boy [DESIGN] | S48 |
+| LOC_DEVA_YAJNA | The gods' place of sacrifice (7.173.42–51) | golden bricks, a long row of seats with a leaf plate before each, all but the last; a roof that can be leapt through; later no light at all [DESIGN] | S49 |
+| LOC_TRIPURA | The three cities in the sky (7.173.52–58) | iron, silver, gold: three turning wheels at three heights above the clouds; below them one bare hill with a man who does not move [DESIGN] | S49 |
+| LOC_VIRASTHANA | The burning-ground of the plain, "the place of heroes" (7.173.76) | hundreds of pyres to the horizon, a burnt trunk among them, a thatched shed for the dying at its edge; no moon [DESIGN] | S49 |
 
 ## 4. New extras, creatures and props
 
@@ -49,6 +53,10 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | CR_HAYARAJA | The horse king of the Yamunā woods (7.10.3): never whole; two nostrils with steam, a wet mane, one hoof that fills the frame [DESIGN] | S44 |
 | CR_VRISHA_DANAVA | The dānava in a bull's shape (7.10.4): two horns as wide as a cart above a herd of cows, a shoulder, four hooves [DESIGN] | S44 |
 | X_SUPARNA | The two birds of the mind (7.172.70): side by side on the lowest branch of the hanging fig tree, one dark, one bright, as big as cranes, long quiet necks; they do not eat; one calls and the other answers [DESIGN] | S48 |
+| CR_YAJNA_MRIGA | The sacrifice as it runs (7.173.43; as a deer, 10.18.13–14): a deer made of flame, an arrow in its breast; it leaps over the gods and through the stars, comes back limping, and lies down as fire | S49 |
+| CR_VRISHABHA | The oldest and whitest ox of the carts (for 7.173.30–31): when it stands the camp looks small; a flame upright in its eye [DESIGN] | S49 |
+| X_TRIPURA_LORDS | Tārakākṣa, Kamalākṣa, Vidyunmālin (7.173.53): three brothers of one face in iron, silver and gold, each on his own highest tower; they wave to one another [DESIGN] | S49 |
+| X_SHIBIR_JAN | The people of the camp nobody looks at (for 7.173.12–28): a dwarf who counts horseshoes, a big-eared water-carrier, a woman with a turned foot and the bandages, a shaven lean old man who carries the hurt over a stream, a lamplighter in a turban, a walking stack of branches, a groom's boy of nine without one tooth; always with dignity [DESIGN] | S49 |
 
 **The chest of a hundred sons [DESIGN], S44:** a long wooden chest, its rim worn low by small hands. In it the toys of a hundred boys; under each toy a mark cut with a knife, which the blind king reads with his thumb: horse with a bitten ear, clay bull, five painted demons, gilt crown, bowl, chariot with two wooden kings in the yoke, a wrestler that comes apart, a spinning top, a hollow ball on a thread, a bag of river pebbles, a shell, soldiers, a plough, a wooden charioteer; a dry flower put there by the one sister; a sword folded from one blade of grass, without a mark. It may be seen again, closed, in Film 3B.
 
@@ -63,5 +71,6 @@ Built from `src/` by `tools/build_series.py --series 2B`. The verse range is eve
 | S46 | पाँच हाथ | 7.69.49–67 | 19:10 |
 | S47 | जीवित रहो | 7.119 | 24:05 |
 | S48 | पीपल के दो पंछी | 7.172.51–90 | 31:30 |
+| S49 | आगे चलने वाला | 7.57.48–59; 7.173 | 55:40 |
 
 The card ranges are in `06_Story_Design_P05-18/STORY_DESIGN_2B_Drona.md`, series table.
