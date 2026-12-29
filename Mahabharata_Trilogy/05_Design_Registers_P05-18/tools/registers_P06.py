@@ -57,7 +57,7 @@ CHARS = [
  ('CH_KRITAVARMAN', 'Kṛtavarman', 'BIBLE', A, 'Kṛtavarman', ''),
  ('CH_BHURISHRAVAS', 'Bhūriśravas', 'BIBLE', A, 'Bhūriśravas Saumadatti', ''),
  ('CH_BAHLIKA', 'Bāhlīka', 'BIBLE', A, 'Bāhlīka Bāhlika', ''),
- ('CH_SHALA', "Śala, Bhūriśravas's brother", 'NEW', L, 'BH-07-09, BH-12-16', ''),
+ ('CH_SHALA', "Śala, Bhūriśravas's brother", 'BIBLE', L, 'BH-07-09, BH-12-16', ''),
  ('CH_LAKSHMANA_K', "Lakṣmaṇa, Duryodhana's son", 'BIBLE', A, 'Lakṣmaṇa', ''),
  ('CH_SUSHARMAN', 'Suśarman', 'BIBLE', A, 'Suśarman', ''),
  ('CH_CHITRASENA_K', 'Citrasena, brother of Duryodhana', 'NEW', A, 'Citrasena', ''),

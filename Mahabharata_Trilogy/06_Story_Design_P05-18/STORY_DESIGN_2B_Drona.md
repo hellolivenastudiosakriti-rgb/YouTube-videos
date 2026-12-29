@@ -1012,10 +1012,11 @@ These cards are not in the theatrical cut, or appear there only as a mirror. The
 | S45 | The Earth's son: the goad of Vaiṣṇava (7.28.22–35) | DR-03-05 |
 | S46 | The mail that passed through five hands (7.69.49–67) | DR-09-05 |
 | S47 | Śini and Somadatta: one svayaṃvara, two generations (7.119) | DR-18-03 |
-| S48 | Two birds on a fig tree: Nārāyaṇa on Mount Maināka (7.172.51–85) | DR-29-04 |
-| S49 | The man who walks before: Śiva's deeds and names (7.173.40–98) | DR-29-08, DR-29-09 |
+| S48 | Two birds on a fig tree: Nārāyaṇa on Mount Maināka (7.172.51–90) | DR-29-04 |
+| S49 | The man who walks before: the hymn of the thirteenth night, Śiva's names and deeds (7.57.48–59; 7.173, whole) | DR-29-08, DR-29-09 |
 
 - The CE decides the length: these are short tales, so the episodes are short.
+- **As written (29 Dec):** S44 39:25, S45 17:35, S46 19:10, S47 24:05, S48 31:30 (it goes on to 7.172.90), S49 55:40 (it opens with the hymn that E27 leaves without words, and has the whole of 7.173). Together 187:25.
 - S48 and S49 come out only **after** the film: they tell what its last scene shows.
 - S47 is best released just before the film. The audience then knows, when a foot strikes a chest in E39, what it is.
 

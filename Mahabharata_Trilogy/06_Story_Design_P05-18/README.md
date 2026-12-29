@@ -80,4 +80,4 @@ It must end with `problems: none`. Every run rewrites `generated/`; do not edit 
 
 ## Next step
 
-2A is complete: screenplay `../03_Screenplays/2A/` (C01–C48), production `P2C07`–`P3C03`, Continuity Bible, series S32–S43. 2B is complete too (29 Dec): screenplay `../03_Screenplays/2B/` (E01–E57), production `P3C04` and `P3C05`, Continuity Bible. Next: the series episodes S44–S49, then the full reading of Parva 8 for Film 3A.
+2A is complete: screenplay `../03_Screenplays/2A/` (C01–C48), production `P2C07`–`P3C03`, Continuity Bible, series S32–S43. 2B is complete too (29 Dec): screenplay `../03_Screenplays/2B/` (E01–E57), production `P3C04` and `P3C05`, Continuity Bible. The series episodes S44–S49 are written as well (29 Dec, 187:25). Next: the full reading of Parva 8 for Film 3A.
