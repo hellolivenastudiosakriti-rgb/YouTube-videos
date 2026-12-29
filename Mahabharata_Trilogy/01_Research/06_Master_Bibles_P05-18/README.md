@@ -8,6 +8,7 @@ One CE-only story bible for each parva, in the same four parts as `../03_Master_
 | `MASTER_BIBLE_P06_Bhishma.md` | 6 Bhīṣma | 6.1–6.117 | 13 |
 | `MASTER_BIBLE_P07_Drona.md` | 7 Droṇa | 7.1–7.173 | 29 |
 | `MASTER_BIBLE_P08_Karna.md` | 8 Karṇa | 8.1–8.69 | 9 |
+| `MASTER_BIBLE_P09_Shalya.md` | 9 Śalya | 9.1–9.64 | 4 |
 
 **The four parts:** A · before you write a scene (act map, what is not CE, what is easy to miss, knots, calendar, verses that come twice) · B · corrections to our earlier papers · C · the story, act by act · D · Ganguli compared with the CE.
 
