@@ -320,7 +320,7 @@ Pāñcajanya sounds in this film as a **message** four times: the *ṛṣabha* n
 | Prop | CE | Rule |
 |---|---|---|
 | PR_DARBHA_BED | on a clean flat place, darbha grass "like beryl"; garlands, parched grain, scents; the best weapons laid round it (56.1–2) | made by Kṛṣṇa's own hands. Green in a brown film: the only fresh green since the first morning |
-| The night offering | to Tryambaka (56.3); he gives garlands to Kṛṣṇa too (56.4); **the same flowers lie beside Śiva in the dream** (57.61) | one garland with one broken marigold: it must be recognisable [the flower: DESIGN] |
+| The night offering | to Tryambaka (56.3); he gives garlands to Kṛṣṇa too (56.4); **the same flowers lie beside Śiva in the dream** (57.61) | one garland with one bent oleander (*karavīra*) petal: it must be recognisable [the flower: DESIGN] |
 | The white bed | Kṛṣṇa's, in his own tent, where he plans (56.6) | same Hindi as Bhīṣma's bed in 2A (6.64.18) |
 | PR_ARROW_HOUSE | beams, posts and roof of arrows (74.57) | see `03` §18 |
 | The pool | "there is water here", he says, and strikes the earth (74.56) | the crack and the clear water of 6.116: the second time he gives water in five days: first to a dying man, then to four horses |

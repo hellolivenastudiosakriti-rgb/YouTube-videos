@@ -143,7 +143,7 @@ One staging for all of them (kit K32): one low lens from the front, one bowl of 
 | Droṇa | "today I shall bring down one of their best" (7.32.12) | DR-03-11 | 7.48 | he says it to end a quarrel |
 | Abhimanyu | he can open the array; if something goes wrong he cannot come out (7.34.19) | DR-04-03 | 7.47–7.48 | they all say "we shall follow you" (34.21–23); nobody can |
 | **Arjuna** | tomorrow he will kill Jayadratha; or, if the sun sets first, walk into the fire (7.51.20–37) | DR-06-03, **INTERVAL** | 7.121, with the sun still up | nobody hides the sun |
-| Sātyaki | he has promised Arjuna to guard the king: "I am a pledge, left with you" (7.86) | DR-07-10 (the promise: 7.60.29–33); DR-12-01 | the king himself sends him away (7.85–7.87) | he asks "who will guard you?" (86.36) |
+| Sātyaki | he has promised Arjuna to guard the king: "You are a pledge, left with me" (7.86) | DR-07-10 (the promise: 7.60.29–33); DR-12-01 | the king himself sends him away (7.85–7.87) | he asks "who will guard you?" (86.36) |
 | Sātyaki | whoever kicks him while he lives will die, be he a hermit (7.118.44) | DR-18-02 | that same hour | an old family debt (7.119) |
 | Bhūriśravas | he sits down to die (7.118.16–18) | DR-18-01 | interrupted | "Not to be killed, not to be killed!" (118.42), as for Droṇa (165.51, 121) |
 | **Arjuna** | Karṇa's son Vṛṣasena will die before his father's eyes (7.123.16) | DR-19-03 | Parva 8 (WAR SLOT) | "behind my back you killed my son" (123.13) |

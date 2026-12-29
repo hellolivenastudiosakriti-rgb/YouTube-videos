@@ -119,7 +119,7 @@ Yaani film ek pahiye se shuru hoti hai jo oopar tha aur neeche aa gaya, aur ek i
 | Droṇa | "today I shall bring down one of their best" | Abhimanyu | 7.32.12 |
 | Yudhiṣṭhira and Bhīma | "by the road you go we shall follow you" | they cannot | 7.34.20, 22 |
 | Arjuna | "tomorrow I shall kill Jayadratha" | a day against the sun | 7.51.20 |
-| Sātyaki | "I am a pledge, left with you" | the king sends the pledge away | 7.86.21 |
+| Sātyaki | "You are a pledge, left with me" | the pledge himself sends his keeper away | 7.86.21 |
 | Bhīma | Duḥśāsana is mine | Sātyaki lowers his bow, twice | 7.99.26; 7.122.68–69 |
 | Karṇa | four of Kuntī's sons will live | he touches two of them with the tip of his bow | 7.114.67–68; 7.142.15–17 |
 | Kṛṣṇa | "I will not fight, I will hold the horses" (as Arjuna repeats it) | he stands up into a weapon; his own armed car carries another man | 7.28.17–19; 7.122.42–46 |
@@ -217,8 +217,8 @@ An ID written with `~` is an excerpt: E01 shows a piece of E04 in advance and is
 | E32 | 115 | 119 | On the yoke; a lake and a house of arrows | DR-09-07, DR-09-08, DR-10-01..DR-10-05 | 8 6 7 4 | SET@115, HOOK@117, QUIET@118 |
 | E33 | 119 | 122 | "Here is your game of dice" | DR-10-06..DR-10-08, DR-11-01 | 7 8 5 | HOOK@119, SET@120, QUIET@121 |
 | E34 | 122 | 125 | The conch without the bow | DR-11-02..DR-11-08 | 7 6 7 | SET@122, HOOK@123, TURN@124 |
-| E35 | 125 | 128 | "I am a pledge, left with you" | DR-12-01..DR-12-06 | 6 4 6 | HOOK@125, QUIET@126, HOOK@127 |
-| E36 | 128 | 131 | "We are only the occasion here, driver" | DR-13-01..DR-13-06, DR-14-01..DR-14-06 | 6 7 5 | HOOK@128, SET@129, QUIET@130 |
+| E35 | 125 | 128 | "You are a pledge, left with me" | DR-12-01..DR-12-06 | 6 4 6 | HOOK@125, QUIET@126, HOOK@127 |
+| E36 | 128 | 131 | "We are only the occasion here, driver" | DR-13-01..DR-13-06, DR-14-01..DR-14-06 | 6 5 7 | HOOK@128, QUIET@129, SET@130 |
 | E37 | 131 | 135 | "I am not Arjuna, Droṇa" | DR-15-01..DR-15-07 | 6 8 5 6 | HOOK@131, SET@132, QUIET@133, HOOK@134 |
 | E38 | 135 | 139 | The brothers who are sent to save Karṇa | DR-16-01..DR-16-07 | 8 7 5 8 | SET@135, HOOK@136, QUIET@137, HOOK@138 |
 | E39 | 139 | 143 | The tip of a bow; the arm; the sword | DR-17-01..DR-17-05, DR-18-01..DR-18-03 | 7 6 8 5 | TURN@139, HOOK@140, HOOK@141, QUIET@142 |
@@ -556,7 +556,7 @@ How to read a note:
 - **Not CE:** Kṛṣṇa telling Subhadrā of a rebirth; a blame laid on her for falling asleep.
 
 **E26 · The green bed; the secret (1:38–1:41)**
-- **See:** a man makes a bed for his friend: level ground, **darbha grass green as beryl** (7.56.1): the one fresh green of the film. Garlands, parched grain, the best weapons round it. Arjuna gives him the night offering meant for the god; one marigold is broken [DESIGN]. Fires where nobody sleeps. In the middle of the night a man wakes, remembers a promise, and speaks to his driver. A horse breathes.
+- **See:** a man makes a bed for his friend: level ground, **darbha grass green as beryl** (7.56.1): the one fresh green of the film. Garlands, parched grain, the best weapons round it. Arjuna gives him the night offering meant for the god; one white oleander (*karavīra*) has a bent petal [DESIGN]. Fires where nobody sleeps. In the middle of the night a man wakes, remembers a promise, and speaks to his driver. A horse breathes.
 - **Lines:**
   - Kṛṣṇa, smiling: "Sleep, Pārtha, good be with you; I go, for your good" (7.56.5, sense);
   - a fighter at a fire: "If any good was done by us, if anything was given, if anything was offered in the fire, by the fruit of it all may Savyasācin beat his enemies" (7.56.15, sense);
@@ -568,7 +568,7 @@ How to read a note:
 - **Not CE:** Kṛṣṇa saying that he will break his vow.
 
 **E27 · The dream (1:41–1:45)**
-- **See:** the body on the grass does not move; the dreamer stands up, because in every state he had always risen before Kṛṣṇa (7.57.3–4). Then the flight, **held by the right arm**: over a white mountain, a lotus lake, a city of cities, seas, and over the hill where he was born (7.57.22–32). Ninety seconds without a word. A mountain burning like stars. A god who laughs. And **beside him, his own evening flowers** (7.57.60), one marigold broken. The lake like the sun's disc, two serpents that become a bow and an arrow; a tawny-eyed student who draws it once while Arjuna watches hands, feet, string (7.57.74–76).
+- **See:** the body on the grass does not move; the dreamer stands up, because in every state he had always risen before Kṛṣṇa (7.57.3–4). Then the flight, **held by the right arm**: over a white mountain, a lotus lake, a city of cities, seas, and over the hill where he was born (7.57.22–32). Ninety seconds without a word. A mountain burning like stars. A god who laughs. And **beside him, his own evening flowers** (7.57.60), one oleander with the same bent petal. The lake like the sun's disc, two serpents that become a bow and an arrow; a tawny-eyed student who draws it once while Arjuna watches hands, feet, string (7.57.74–76).
 - **Lines:**
   - Kṛṣṇa: "What is this despair for? Say it, best of men. One must not grieve; grief destroys the work" (7.57.7, sense);
   - Arjuna: "When the promise is broken, how should one like me live, Acyuta?" (7.57.12, sense);
@@ -658,10 +658,10 @@ How to read a note:
 - **He is wrong, and every word is love.**
 - **Plant:** the five sons of Draupadī; the elephant "Aśvatthāman" goes past behind Bhīma, alive, a cow-bell at its neck [DESIGN; 164.71, 101].
 
-**E35 · "I am a pledge, left with you" (2:05–2:08)**
+**E35 · "You are a pledge, left with me" (2:05–2:08)**
 - **See:** a man argues for the king against the king. Then the second feeding of horses of the day: four men unharness, water, honey-wine, a lion banner; two brothers, two drivers, Dāruka and his younger brother. The gate again, the sun lower. The old man makes his best joke. The pupil's pupil goes round him too.
 - **Lines:**
-  - Sātyaki: "**I have been left with you as a pledge today by Savyasācin, lord**" (7.86.21, sense); "Who will be your guardian when I am gone?" (7.86.26, sense);
+  - Sātyaki: "**You are a pledge, left with me today by Savyasācin, lord**" (7.86.21, sense); "Who will be your guardian when I am gone?" (7.86.26, sense);
   - Yudhiṣṭhira: "Dhṛṣṭadyumna will hold Droṇa in his anger, as the shore the sea" (7.86.47, sense); "He was born from the fire for Droṇa's destruction" (7.86.49, sense);
   - Sātyaki: "Let people not say of me: 'he was afraid'" (7.87.2, sense); to Bhīma: "You, Bhīma, guard the king: that is your greatest work" (7.87.66, sense);
   - Droṇa: "**Your teacher left the battle and went off like a coward: while I was fighting him, he went round me by the right**" (7.88.25, sense); Sātyaki: "Blessing to you, brahmin. Let the time not pass me by" (7.88.27, sense);
@@ -677,7 +677,7 @@ How to read a note:
   - the driver: "Whom does King Vaivasvata remember today, great-armed one?" (7.95.19, sense);
   - Droṇa to Duḥśāsana: "Is it well with the king? Is the Saindhava alive?" (7.98.2, sense); "**Did you not know before, when you took the dice at the game, that these would become arrows, terrible as snakes?**" (7.98.5, sense); "Make peace with the Pāṇḍavas" (7.98.15, 16, 18, sense).
 - **HOOK@128** *nimitta*: the word of 6.33.33, said on the field by a man who never heard it said. **Same Hindi.** The film's middle.
-- **SET@129 (7)** the second leap. **QUIET@130** the last offer of peace in the war, made by the enemy's own commander.
+- **QUIET@129** the last offer of peace in the war, made by the enemy's own commander. **SET@130 (7)** the second leap (CE order: 7.98.1–24, then 98.43–52).
 - **A vow keeps a man alive:** Sātyaki lowers his bow before Duḥśāsana, "remembering Bhīmasena's word" (7.99.26): one frame of 2.61.
 - **Care:** no peoples called by their birth (87.36–37; 95.20), no caricature.
 - **Not CE:** Sātyaki knowing the Gītā.

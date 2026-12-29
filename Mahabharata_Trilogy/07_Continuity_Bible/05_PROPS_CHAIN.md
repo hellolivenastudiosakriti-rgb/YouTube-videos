@@ -197,9 +197,9 @@ The full design is in `../05_Design_Registers_P05-18/02_PROPS_WEAPONS_CHARIOTS.m
 | the red of day 13 | 7.33.13–14 – 7.48 | the princes of the wheel | clothes, ornaments, flags. One strip hangs in the thorn tree from that evening [DESIGN] |
 | **Abhimanyu's six things** | 7.47.31 – 7.48.13 | himself | bow, team, sword, shield, wheel, mace: each lost in one shot |
 | the ten commanders' scraps of muñja | since 6.16.37 | Jayadratha, Sudakṣiṇa, Śrutāyudha, Bṛhadbala … | one close shot each when they fall; no word [DESIGN] |
-| Droṇa's finger | 7.53.54–56 [DESIGN: the drawing] | on Jayadratha's palm | the array of day 14, drawn in lamp-black |
+| Droṇa's finger | 7.52.25–27 [DESIGN: the drawing] | on Jayadratha's palm | the array of day 14, drawn in lamp-black |
 | **the green bed** | 7.56.1–2 | Kṛṣṇa's hands | darbha "like beryl", garlands, the weapons round it. The one fresh green of the film |
-| **one garland with a broken marigold** | 7.56.3–4 → 7.57.61 | laid down for Tryambaka in the camp; found beside Śiva in the dream | the same garland, the same broken flower [flower: DESIGN] |
+| **one garland with a bent oleander (*karavīra*) petal** | 7.56.3–4 → 7.57.61 | laid down for Tryambaka in the camp; found beside Śiva in the dream | the same garland, the same bent petal [flower: DESIGN] |
 | the king's golden jars | 7.58.8–10 | one hundred and eight bath-men | clean for the last time |
 | one seat | 7.59.6 | Kṛṣṇa and Sātyaki | big, gold and jewels; two friends sit on it |
 | **the tied mail** | on 7.69.39; it never comes off in this film | Droṇa's hands, Duryodhana's breast | gold without a joint, one white cord |

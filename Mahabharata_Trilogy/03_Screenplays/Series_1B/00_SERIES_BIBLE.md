@@ -49,7 +49,7 @@ Year 41 is the year of the Rājasūya and the dice (`07_Continuity_Bible/00_STOR
 | HNT_A | CH_HUNTER_NALA | The hunter (3.60.25) | ~35 | bark-brown, strong, a short blade; kind until he looks up [DESIGN] | S17 |
 | SCI_A | CH_SHUCI | The caravan leader, named Śuci (3.61.121) | ~50 | a merchant's wrapped head, a scale at the belt, honest worried eyes [DESIGN] | S17 |
 | RJM_A | CH_CEDI_QUEEN_MOTHER | The king's mother at Cedi, Vīrabāhu's wife, Sudāman's daughter (3.62.21; 3.66.12–13) | ~52 | the Vidarbha queen's sister: the same eyes in a stricter face; white silk, one string of pearls [DESIGN] | S17 |
-| SNN_A | CH_SUNANDA | Her daughter (3.62.42) | ~18 | lively, barefoot indoors, marigold-yellow; watches before she speaks [DESIGN] | S17 |
+| SNN_A | CH_SUNANDA | Her daughter (3.62.42) | ~18 | lively, barefoot indoors, turmeric-yellow; watches before she speaks [DESIGN] | S17 |
 | KKT_A | CH_KARKOTAKA | The nāga Karkoṭaka (3.63.4) | ageless | a great hooded serpent, black and old gold, with a crown jewel; under the hood a tired man's face and two joined hands [DESIGN]; once thumb-sized (3.63.8) | S17 |
 | JVL_A | CH_JIVALA | The groom Jīvala (3.64.7) | ~20 | straw in his hair, cannot leave a question alone [DESIGN] | S17 |
 | RTP_A | CH_RITUPARNA | Ṛtuparṇa, son of Bhaṅgasvara, king of Ayodhyā (3.64.1; 3.68.2) | ~45 | tall, impatient, generous; lips always moving a little, because he counts everything; leaf-green silk, an upper cloth that never stays on [DESIGN] | S17 |
