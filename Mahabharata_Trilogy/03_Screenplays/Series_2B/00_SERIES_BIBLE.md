@@ -27,6 +27,7 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | VSD_Y | CH_VASUDEVA | Vasudeva before his wedding (7.119.7, 10) | ~18 | the kind slow look of VSD_B on a thin boy; ears that go red; white cotton, a horse's reins in his hands [DESIGN] | S47 |
 | DVI_A | CH_DEVAKI | Devakī at her svayaṃvara (7.119.9–11) | ~18 | dark, still, long-lidded eyes that will be seen again in KRS_A; cream silk with a deep red border, a garland of white flowers; she looks at things until she has understood them [DESIGN] | S47 |
 | DEK_A | CH_DEVAKA | Devaka, her father (7.119.9) | ~50 | a mild king, grey at the temples, sandal paste, a cream shawl; one hand always near his daughter's elbow [DESIGN] | S47 |
+| ASW_P | CH_ASHVATTHAMA | In an earlier birth (7.172.82–85) | ~14 | the eyes of ASW_A in a thin boy of the river bank; one cotton cloth, wet clay to the elbows, a bare forehead without a jewel [DESIGN] | S48 |
 
 ## 3. New places
 
@@ -38,6 +39,8 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | LOC_DEVAKA_NAGARA | The svayaṃvara ground of Devaka's city (7.119.9–14) | a round field of washed sand among hundreds of coloured umbrellas; a low platform; one wooden peg in the middle, for a sundial [DESIGN] | S47 |
 | LOC_SOMADATTA_VANA | The forest of Somadatta's penance (7.119.15–18) | one flat stone under an old tree, all the seasons over it; crickets [DESIGN] | S47 |
 | LOC_SOMADATTA_GRIHA | Somadatta's house among the Kurus (7.119.19; 7.61.9) | a wide court full of sacrificial posts, more of them every year; a birth room with a small window to the east [DESIGN] | S47 |
+| LOC_MAINAKA | The top of Mount Maināka, north of Kailāsa (7.172.52; 6.7.40) | one bare white summit above all others; wind, frost, stars that draw lines; later the same place with two seats in the snow, near as in a courtyard; and at dusk a fig tree hanging from the sky [DESIGN] | S48 |
+| LOC_NADI_KUTI | A hut on a river bank in another birth (7.172.83–85) | reeds, wet clay, one oil lamp; a figure as high as a boy [DESIGN] | S48 |
 
 ## 4. New extras, creatures and props
 
@@ -45,6 +48,7 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 |---|---|---|
 | CR_HAYARAJA | The horse king of the Yamunā woods (7.10.3): never whole; two nostrils with steam, a wet mane, one hoof that fills the frame [DESIGN] | S44 |
 | CR_VRISHA_DANAVA | The dānava in a bull's shape (7.10.4): two horns as wide as a cart above a herd of cows, a shoulder, four hooves [DESIGN] | S44 |
+| X_SUPARNA | The two birds of the mind (7.172.70): side by side on the lowest branch of the hanging fig tree, one dark, one bright, as big as cranes, long quiet necks; they do not eat; one calls and the other answers [DESIGN] | S48 |
 
 **The chest of a hundred sons [DESIGN], S44:** a long wooden chest, its rim worn low by small hands. In it the toys of a hundred boys; under each toy a mark cut with a knife, which the blind king reads with his thumb: horse with a bitten ear, clay bull, five painted demons, gilt crown, bowl, chariot with two wooden kings in the yoke, a wrestler that comes apart, a spinning top, a hollow ball on a thread, a bag of river pebbles, a shell, soldiers, a plough, a wooden charioteer; a dry flower put there by the one sister; a sword folded from one blade of grass, without a mark. It may be seen again, closed, in Film 3B.
 
@@ -58,5 +62,6 @@ Built from `src/` by `tools/build_series.py --series 2B`. The verse range is eve
 | S45 | पृथ्वी का बेटा | 7.28.22–35 | 17:35 |
 | S46 | पाँच हाथ | 7.69.49–67 | 19:10 |
 | S47 | जीवित रहो | 7.119 | 24:05 |
+| S48 | पीपल के दो पंछी | 7.172.51–90 | 31:30 |
 
 The card ranges are in `06_Story_Design_P05-18/STORY_DESIGN_2B_Drona.md`, series table.
