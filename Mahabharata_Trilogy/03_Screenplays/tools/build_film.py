@@ -137,7 +137,7 @@ TOP = '''# Film {film} · {ep} · {title}
 ---
 
 '''
-NAME = {'2A': '2A धर्मक्षेत्र (working title)', '2B': '2B निमित्त (working title)'}
+NAME = {'2A': '2A धर्मक्षेत्र (working title)', '2B': '2B निमित्त (working title)', '3A': '3A शेष (working title)'}
 
 def build(ep):
     src = rd(os.path.join(SER, 'src', ep + '.md')); bad = []; d = DESIGN[ep]

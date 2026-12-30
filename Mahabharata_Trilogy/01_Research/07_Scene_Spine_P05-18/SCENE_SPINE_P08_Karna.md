@@ -114,6 +114,7 @@ KA-09-07 · Title · TAG · CE ref
 - **The charioteer's son, king Suyodhana, Duḥśāsana and Śakuni find no sleep** (1.4). They are together that night in Duryodhana's quarters (1.6). They remember Kṛṣṇā, worn out by the dice, whom they had brought into the hall; "remembering it they burned", their minds deeply shaken (1.7, sense). They think of the pains the dice had made for the Pārthas, and pass the night with difficulty; it is as long as a hundred years (1.8, sense).
 - Morning: they do what must be done, "standing under the command of fate" (1.9, sense). Karṇa is made commander; brāhmaṇas with bowls of curds, ghee, unbroken rice, gold, cows, cloths (1.11–12, sense); the others likewise (1.13).
 - Narration (CE): "Two days was the battle of the Kuru and the Pāṇḍava armies, king, with Karṇa as commander, wonderful to see" (1.15). "Then, when he had made a very great destruction of enemies in the battle, Vṛṣa was brought down by Phalguna while the Dhārtarāṣṭras looked on" (1.16).
+- Lines (CE), added for the screenplay: 1.7, 1.8.
 - Film: **the cold open of 3A.** Nobody speaks in the CE. Four men, one lamp, one memory: they are the four whom Karṇa himself named to Kṛṣṇa (5.141.2). In three days and one night all four are dead. No flashback of her: a sound from the hall is enough (P1C07).
 
 **KA-01-02 · "Hard to die, I think, are men"** · `MENTION` · CE 8.1.17–24
@@ -155,6 +156,7 @@ KA-09-07 · Title · TAG · CE ref
 **KA-01-08 · Who still stands; the promise to kill a fire** · `MENTION` · CE 8.4.88–108
 - Each verse ends: "he stands, wanting to fight for you." **Śalya, who left the Pāṇḍaveyas, his own sister's sons, "to make true what he promised Ajātaśatru before: to kill the fire of the charioteer's son in the battle"** (4.94–95, sense). Duryodhana on a car the colour of fire and sun (4.97, sense), like a fire with little smoke (4.99, sense). Karṇa's son Satyasena and two more sons of Karṇa (4.104, sense).
 - Lines (CE): Dhṛtarāṣṭra: "Stay a moment, Sañjaya. My mind is confused, friend, when I hear this great pain" (4.108, sense). He is senseless again.
+- Lines (CE), added for the screenplay: 4.108.
 - Film: the bargain of 5.8 and 5.18, said aloud to the blind king: he knows it before the battle is told.
 
 **KA-01-09 · The lament of a blind king** · `MAIN` (short) · CE 8.5.1–45
@@ -179,6 +181,7 @@ KA-09-07 · Title · TAG · CE ref
 - Lines (CE): "If his car did not stick, or his bow did not break, or his weapons were not lost: how was he killed by the enemies?" (5.73, sense). **"Surely his bow was cut, or his car went into the earth, or his weapons were lost, since you tell me that he is dead. I see no other cause of his ruin" (5.75, sense).**
 - Lines (CE): "'As long as I have not killed Arjuna I shall not wash my feet': that was the great man's terrible vow" (5.76, sense; = 3.243.15).
 - For fear of him Yudhiṣṭhira, bull among men, did not find sleep in the forest for thirteen years (5.77, sense).
+- Lines (CE), added for the screenplay: 5.72.
 - Film: the word *bhrātaram* slips out. Sañjaya does not correct him; they both know (5.138–141). Nobody has told the Pāṇḍavas.
 
 **KA-01-12 · "What did Duryodhana say?"** · `MENTION` · CE 8.5.78–110
@@ -266,6 +269,7 @@ KA-09-07 · Title · TAG · CE ref
 - **Lines (CE): Kṛṣṇa: "This great, terrible end of the Bharatas goes on, Pārtha, and of the kings on the earth, for Duryodhana's sake" (14.27, sense).** Look at the gold-backed bows, the mail, the swords with ivory hilts, umbrellas, fans, conchs, maces (14.28–34, sense). "They hold weapons of many kinds, wanting to win; without life they look as if they lived" (14.35, sense). The earth with fallen faces like the sky with moon and stars (14.45–48, sense).
 - **Lines (CE): "See the living, Pārtha, lying there and moaning on every side, served by many who have laid down their weapons, by their kinsmen, weeping again and again" (14.51–52, sense). "Others cover the dead and go back into the fight" (14.52, sense). "Some run about here and there, asked for water by kinsmen, heroes who have fallen" (14.53, sense). "They went for water, Arjuna, and many lost their breath; the heroes came back and saw them without sense" (14.54, sense); "when they see water they run, crying to one another. See those who drank and died, and others who are drinking" (14.55, sense).**
 - "This deed fits only you, Arjuna, in the great battle, or the king of the gods in heaven" (14.58, sense). So showing it to him they go, and hear a great noise in Duryodhana's army (14.59–60, sense): the Pāṇḍya is breaking it (14.61–64, sense).
+- Lines (CE), added for the screenplay: 14.58.
 - Film: ⭐⭐ no hero shot has this. A man runs with a helmet full of water. Pair: water for Bhīṣma (6.116), water for the horses (7.75). Kṛṣṇa praises and shows at once; both stay in the scene.
 
 **KA-02-07 · The king of the south; the ornament that broke** · `MAIN` (short) · CE 8.15
@@ -289,6 +293,7 @@ KA-09-07 · Title · TAG · CE ref
 - Bow for bow. The air is full, as with swarms of fireflies (17.68, sense); both armies stand off from the fall of the arrows and stand there like people at a play (17.75, sense). Then his bow, his driver, his horses, car, flag, wheel-guards, mace, sword, shield are gone (17.84–86, sense); he lifts a club, and that is broken (17.87–88, sense). He is struck, without a weapon, but not hurt much (17.89, sense). He runs (17.90, sense).
 - **Rādheya runs after him, laughing again and again, and lays his strung bow round his neck** (17.91). With the great bow on his neck he looks like the moon in the sky when a halo has come round it (17.92, sense). Lines (CE): Karṇa: "You spoke in vain. Say it again now, gladly, that you will kill me" (17.93, sense). **"Do not fight with your elders, nor with the strong, Pāṇḍava. Fight with your equals, child. Do not be ashamed, Pāṇḍava. Go home, son of Mādrī, or to where Kṛṣṇa and Phalguna are" (17.94, sense).** So he lets him go. Narration (CE): "He had come to his death, king, and the charioteer's son did not kill him: he remembered Kuntī's word, king, and so he let him go" (17.95, sense).
 - Nakula goes, as if ashamed, to Yudhiṣṭhira's car (17.96, sense); he climbs up, burning with pain, sighing like a snake thrown into a jar (17.97, sense).
+- Lines (CE), added for the screenplay: 17.51.
 - Film: ⭐⭐⭐ the third of the four he spares. *gurubhiḥ*, "with your elders", is the nearest he ever comes to telling a brother. Nakula does not hear it; the audience does. The bow is a halo, not a noose.
 
 **KA-02-11 · Noon under Karṇa** · `MENTION` · CE 8.17.98–120
@@ -304,6 +309,7 @@ KA-09-07 · Title · TAG · CE ref
 - He finds nothing to do (18.51, sense). Lines (CE): his driver: "Is all well with you, Pārṣata? I never saw such trouble of yours in battle" (18.52, sense). "It is by the gods' doing that the arrows did not fall on your joints" (18.53, sense). "A brāhmaṇa is not to be killed, I think; by him your courage has been killed" (18.54, sense).
 - **Lines (CE): Dhṛṣṭadyumna, slowly: "My mind is confused, friend; sweat comes on my limbs; see, charioteer, there is trembling in my body, and my hair stands on end. Leave the brāhmaṇa in the battle, and go, slowly, to where Acyuta is" (18.55–56, sense).** "Only when I have reached Arjuna or Bhīmasena in the battle will there be safety, charioteer: that is my fixed mind" (18.57, sense).
 - Kṛpa follows and blows his conch again and again (18.60, sense).
+- Lines (CE), added for the screenplay: 18.52, 18.55, 18.56.
 - Film: **same Hindi as 6.23.29**, for the trembling and the hair. Arjuna had them before he struck a teacher; this man the day after he killed one.
 
 **KA-02-14 · Śikhaṇḍin holds the banner-pole** · `MENTION` · CE 8.18.61–76
@@ -353,22 +359,26 @@ KA-09-07 · Title · TAG · CE ref
 - **The bow:** Lines (CE): "Vijaya is the name of that bow, greatest of all weapons, made by Viśvakarman for Indra, out of love" (22.36, sense); by its sound the ten directions went astray for the Daityas (22.37, sense). Indra gave it to Bhārgava; "that divine, best of bows Bhārgava gave to me" (22.38, sense). "Terrible, the gift of Rāma, it is better than Gāṇḍīva. Three times seven times the earth was won with it" (22.39, sense).
 - "Today, Duryodhana, I shall make you glad, you and your kin" (22.41, sense).
 - ⚠ Knot: Indra's bow Vijaya is Rukmin's at 5.155.5, 10. No line compares them.
+- Lines (CE), added for the screenplay: 22.36, 22.38, 22.39.
 - Film: the bow's name is Victory.
 
 **KA-03-06 · The honest list** · `MAIN` · CE 8.22.44–61
 - **Lines (CE): Karṇa: "But I must also say in what I am less than Phalguna" (22.44). "The string of his bow is divine, and his two great quivers have no end" (22.45, sense). "Vijaya too, great and divine, is my best of bows: there, by that bow, I am more than Pārtha" (22.46, sense). "In what the Pāṇḍava hero is more than I, hear from me: his rein-holder is the Dāśārha, to whom all the world bows" (22.47, sense); "his car, the gift of Agni, is divine, adorned with gold, not to be cut anywhere, hero, and his horses are swift as mind" (22.48, sense); "and the shining divine banner, the ape that makes one wonder" (22.48, sense); "and Kṛṣṇa, the maker of the world, guards that car. Without these things I want to fight the Pāṇḍava" (22.49).**
 - "But this hero Śalya, who makes battles shine, is his equal. If he would be my driver, victory is certain for you" (22.50, sense). **"Let carts carry arrows for me" (22.51, sense), "and let the best of cars, yoked with the best horses, always come behind me" (22.52, sense).** "Śalya is more than Kṛṣṇa, and I am more than Arjuna" (22.53, sense). "As the Dāśārha knows the heart of horses, so does Śalya" (22.54, sense).
 - Lines (CE): Duryodhana: "All this I shall do, as you think, Karṇa. Cars with quivers and horses will follow you, son of the charioteer" (22.59). "Carts shall carry your arrows, and we shall follow you, Karṇa, and all the kings" (22.60, sense).
+- Lines (CE), added for the screenplay: 22.50, 22.52.
 - Film: ⭐⭐ a man of fifty-nine says before a battle what he does not have. And the promise of 22.59: on the evening of the wheel no second car comes, and the CE says nothing of it. [BRIDGE] The cars are seen behind him in the morning; in the evening the place behind him is empty.
 
 **KA-03-07 · "Of drivers you are the best"** · `MAIN` (short) · CE 8.23.1–18
 - Your son goes to the king of the Madras, bowed, and speaks with love (23.1, sense). Lines (CE): Duryodhana: "You whose vow is truth, lord of the Madras" (23.2, sense), "for Pārtha's destruction and for my good be kind and do the driving, best of car-warriors" (23.4, sense). "As Brahmā Śaṁkara, so guard Karṇa on every side" (23.5, sense). "As Kṛṣṇa, best of rein-holders, is Pārtha's friend, so you too guard Rādheya on every side" (23.6, sense).
 - The army was shared in nine; Bhīṣma's and Droṇa's shares are gone (23.7–8, sense). "Both, old, were killed by a trick" (23.9, sense). "Before, Arjuna did not kill enemies like this in battle: day after day one sees him, lord of Madra, driving them" (23.13, sense). "As the dark dies when it sees the sun and Aruṇa, so let the Kaunteyas die" (23.15, sense). **"Of car-warriors Karṇa is the best, of drivers you" (23.16).**
+- Lines (CE), added for the screenplay: 23.16.
 
 **KA-03-08 · Three folds on a brow** · `MAIN` · CE 8.23.19–40
 - **Śalya hears it, full of anger; he makes three points on his brow, shakes his hands again and again** (23.19), rolls his great eyes, red with anger (23.20, sense), and speaks. Lines (CE): "You despise me, son of Gāndhārī; you surely distrust me, when you say to me so calmly: 'Be a driver'" (23.21). "You think Karṇa more than us, and praise him; and I do not count Rādheya as equal to myself in battle" (23.22, sense). "Let a greater share be given to me, lord of the earth: I shall kill it in battle and go as I came" (23.23, sense). "Look at my two arms, hard as the vajra" (23.26, sense), "look at my car, yoked with good horses swift as the wind" (23.27, sense). "I could tear the earth in anger, scatter mountains, dry up the seas with my own fire, king" (23.28, sense). "Knowing that I am such a one, why do you yoke me, king, to drive for a lesser man, Adhiratha's son?" (23.29, sense).
 - ⚠ Care: 23.30–38 (the classes; what a sūta is) are not spoken. One half-line may stand: "A better man, I do not wish to become the servant of a worse" (23.30, sense): the audience knows whose son Karṇa is, he does not.
 - Lines (CE): "I have been insulted, and I shall not fight at all. I take leave of you today, son of Gāndhārī, and go as I came" (23.39, sense). He gets up quickly from the middle of the kings and goes (23.40, sense).
+- Lines (CE), added for the screenplay: 23.29.
 - Film: Karṇa stands there the whole time. In the CE nobody looks at him.
 
 **KA-03-09 · Better than Devakī's son; the condition** · `MAIN` · CE 8.23.41–54
@@ -424,6 +434,7 @@ KA-09-07 · Title · TAG · CE ref
 - Duryodhana to both (26.1–5, sense). Karṇa, glad: "Make my car ready", again and again, in haste (26.6, sense). Śalya brings it, like a city of the Gandharvas, and says "Win!" (26.7, sense).
 - **Karṇa honours the car by the rule** (26.8, sense), **walks round it by the right, stands before the Sun, and has the king of the Madras, who stands near, climb up first** (26.9, sense). Śalya climbs like a lion on a mountain (26.10, sense); Karṇa stands on it as the sun on a cloud with lightning (26.11, sense). On one car, like sun and fire together on a cloud in the sky (26.12, sense).
 - Lines (CE): Duryodhana: "The hard deed that Droṇa and Bhīṣma did not do in battle" (26.17, sense), "do that deed, Rādheya, like a second bearer of the vajra" (26.19, sense). "Take the Dharma king, or kill Dhanaṁjaya, and Bhīmasena, Rādheya, and Mādrī's two sons" (26.20, sense). "Victory be yours, and good; go forth, bull among men" (26.21, sense). Drums like clouds (26.22, sense).
+- Lines (CE), added for the screenplay: 26.18.
 - Film: he bows to his father and does not know that he is looked at. His own sun-prayer: 1B (B22), 2A (5.142). This is the last.
 
 **KA-03-18 · The horses fall** · `MAIN` (short) · CE 8.26.24–39
@@ -438,6 +449,7 @@ KA-09-07 · Title · TAG · CE ref
 - **"Nothing here is certain, however one thinks" (26.47, sense). "Who, his doubts gone, would be proud at sunrise today, when the guru has been struck down?" (26.47, sense). "Not weapons, not strength, not courage, not the deed, not good counsel, not the best arms are enough for a man to live in happiness: for so the guru was killed in battle by the others" (26.48, sense).**
 - "The women and children cry aloud, the manhood of the Dhārtarāṣṭras is beaten: this is mine to do, I know it, Śalya. So drive to the army of the enemies" (26.50, sense). "Either I shall kill them, meeting them in battle, or I shall go, I think, to where Droṇa has his face" (26.52, sense). **"Do not think, Śalya, that I shall not go into the middle of those heroes. This betraying of a friend I cannot bear; I shall leave my breath and follow Droṇa" (26.53, sense).** "For the wise man and the fool, when life ends, there is no freeing of the breath from Death's mouth" (26.54, sense). "Vicitravīrya's grandson, king, was always good in his conduct to me: for his purpose I give up dear pleasures, and life, that is hard to give up" (26.55, sense).
 - **"This best of cars, with tiger skins, with an axle that does not sing, with three golden cases and three silver bamboos, yoked with the best horses, Rāma gave to me" (26.56, sense).** "Look, Śalya, at the bows, the banner, the mace, the arrows, the bright sword, the white conch with its fierce voice" (26.57, sense). "If Death himself, who takes all, guards Pāṇḍu's son in battle, never careless, I shall meet him and kill him, or go to Yama with my face to Bhīṣma" (26.59, sense).
+- Lines (CE), added for the screenplay: 26.47, 26.53.
 - Film: ⭐⭐⭐ the great speech of the morning: fear said aloud, then gone into. 26.53 has the half-line of 7.2.19: **same Hindi.**
 
 **KA-03-20 · "Do you remember?"; "Let it be"** · `MAIN` · CE 8.26.62–74
@@ -467,6 +479,7 @@ KA-09-07 · Title · TAG · CE ref
 - **"And there is this arrow, Śalya, well feathered, eater of blood, lying alone in one quiver, washed, adorned" (27.57). "It lies in sandal powder, worshipped for many years, a snake's, poisonous, fierce" (27.58, sense). "I shall never shoot it at another than Phalguna, or Kṛṣṇa, Devakī's son: hear this truth from me" (27.60).**
 - **"Of all the Vāsudevas, fortune stands firm in Kṛṣṇa; of all the sons of Pāṇḍu, victory stands firm in Pārtha" (27.62, sense). "These two tigers among men, standing together on one car, come at me alone: see, Śalya, how well I am born" (27.63). "Sons of a father's sister and a mother's brother, two unconquered brothers, like two gems strung on a thread: you will see them killed by me" (27.64, sense).** "Gāṇḍīva in Arjuna, the discus in Kṛṣṇa, the banners of Garuḍa and the ape: they frighten the timid, Śalya; they make me glad" (27.65, sense). "Having been a friend, why do you, an enemy, frighten me with the two Kṛṣṇas?" (27.68, sense). "Either those two will kill me today, or I shall kill them" (27.69, sense). "A thousand Vāsudevas, hundreds of Phalgunas, I alone shall kill them; sit still" (27.70, sense).
 - ⚠ Care: the words on Śalya's "bad country" (27.67, 68, 70) are left out.
+- Lines (CE), added for the screenplay: 27.57, 27.58, 27.60, 27.63, 27.64.
 - Film: ⭐⭐ the arrow of 66.5 is shown in the morning: a long case, sandal powder. "How well I am born" (*sujātam*): he knows how well. First cousins: he says it as if of strangers.
 
 **KA-04-05 · What the film does not say** · `MENTION` · CE 8.27.71–91
@@ -488,6 +501,7 @@ KA-09-07 · Title · TAG · CE ref
 - Lines (CE): the crow: "A hundred flights and one I shall fly, no doubt, each a hundred yojanas, each different and wonderful" (28.23, sense). **"Flying up, flying down, flying forward, simple flying, flying low, flying together, flying crosswise" (28.24, sense)** and more names (28.25–26, sense). "I shall do it today while you look on; then you will see my strength" (28.26, sense).
 - Lines (CE): one swan, laughing: "A hundred flights and one you will surely fly, crow. But the one flight that all birds know" (28.28, sense), **"that I shall fly, crow; I know no other. Fly you too, red-eyed one, in whatever way you think" (28.29, sense).** Lines (CE): the crows laugh: "How shall the swan win with one flight against a hundred?" (28.30, sense).
 - They fly up in rivalry (28.32, sense). The crow shows his tricks and tells them as he does them (28.33, sense). The crows cheer from treetops and the ground, fly up and down, and wish him victory (28.34–36, sense).
+- Lines (CE), added for the screenplay: 28.28, 28.29.
 
 **KA-04-09 · "What is the name of this flight?"** · `EXT` with a `MAIN` line · CE 8.28.37–54
 - The swan begins gently and for a moment falls behind the crow (28.37, sense). Lines (CE): the crows: "The swan that flew up there is losing!" (28.38, sense). **The swan hears it and flies to the west, higher and higher, swiftly over the sea, the house of Varuṇa** (28.39, sense).
@@ -495,6 +509,7 @@ KA-09-07 · Title · TAG · CE ref
 - The swan passes him; looks back at the crow, and cannot fly on (28.43, sense). **Seeing him fail he speaks, wanting to lift up the one who sinks, remembering the vow of good men** (28.44, sense). **Lines (CE): the swan: "You told us again and again of many flights; but you fly this one without naming it, and do not tell us its secret" (28.45, sense). "What is the name of the flight, crow, that you are flying now? You touch the water with your two wings and your beak, again and again" (28.46).**
 - The crow, worn out, falls (28.47, sense). Lines (CE): the swan: "The hundred flights and one that you spoke of, crow, of many kinds: that is untrue of you here today" (28.48, sense). **Lines (CE): the crow: "Proud of leavings, swan, I thought myself like Suparṇa, and despised many crows and other birds. With my breath I come to you: bring me to the shore of an island" (28.49, sense). "If I come safe, swan, to my own land again, I shall despise no one: lift me out of this distress" (28.50, sense).** Crying "*kāka, kāka*" he sinks in the great sea (28.51, sense).
 - **The swan comes to the crow, wet with water, pitiful to see, lifts him with its two feet, trembling, and slowly sets him on its back** (28.52, sense). It brings him to the island they had flown from in rivalry (28.53, sense), sets him down, comforts him, and goes to the land it wishes, quick as the mind (28.54, sense).
+- Lines (CE), added for the screenplay: 28.45, 28.46.
 - Film: 60–90 seconds, told over real birds above real water: the vultures and swans of KA-04-15 are over them anyway. Told by one driver about the other: the one who carries his passenger home on his back is Kṛṣṇa.
 
 **KA-04-10 · "Why did you not kill him then?"** · `MAIN` (short) · CE 8.28.55–66
@@ -505,6 +520,7 @@ KA-09-07 · Title · TAG · CE ref
 - **"In the disguise of a brāhmaṇa I lived with Rāma once, wanting the divine weapon. There too the king of the gods made me a hindrance, who wanted the good of Phalguna, Śalya" (29.4, sense): "he came to my thigh, having entered the ugly body of an insect, and split it" (29.5, sense). "And for fear of my guru I did not move; and when he awoke, the brāhmaṇa saw it" (29.5, sense). "Asked, I told the great seer: 'I am a charioteer'; he cursed me: 'This weapon you got by a charioteer's trick; at the time of the deed it will not shine before you' (29.6), 'except at the hour of your death; for in one who is no brāhmaṇa the Brahman is not lasting'" (29.7, sense).**
 - "The lord of the waters, swift, without measure, drowns crowds of creatures; and the shore holds him, who is without measure" (29.8, sense). "Like the shore I shall withstand Pārtha with arrows, like the sea, hard to reach, with his flood of arrows, drowning the kings" (29.10, sense). **"I think there is no other man who holds a bow his equal" (29.11, sense).** Like a cloud the sun, like rain the fire, like Himavat the wind (29.13–15, sense). "Who, that guards his life, wants to fight with him, what man but me?" (29.18, sense). **"I would gladly tell of that Pāṇḍava's manhood in a meeting of warriors. Why did you, fool, tell me of Arjuna's manhood?" (29.19, sense).**
 - ⚠ Knot: 12.3 tells the insect otherwise (an asura under a curse; no Indra). The film follows Karṇa's own mouth and shows no insect: a head in a lap, a thigh, a line of blood, an eye that opens. Rāma's words there, "this steadiness is a warrior's" (12.3.25), belong to 3B only.
+- Lines (CE), added for the screenplay: 29.6.
 - Film: ⭐⭐⭐ heart of the first half. He says "I am a charioteer" to Rāma, and was cursed; he says it here to the audience that knows.
 
 **KA-04-12 · Seven steps make a friend** · `MAIN` (short) · CE 8.29.20–26
@@ -517,6 +533,7 @@ KA-09-07 · Title · TAG · CE ref
 - **"Then he said to me, who begged with all my might for my fault: 'What I have said, charioteer, will be so, and not otherwise (29.37). An untrue word would kill creatures, and one would come to evil; therefore, to guard dharma, I cannot speak an untruth (29.38, sense). … You have done your penance. Nobody in the world can make my word untrue: take it'" (29.39, sense).**
 - "This I have told you, though you revile me, out of friendship. I know that you revile me: sit still, and hear the rest" (29.40, sense).
 - ⚠ Knot: 12.2 has the cow herself. ⚠ Care: 29.34 "servants" left out. The calf is not shown hit: a bell, grass, an arrow gone from a string, no bell.
+- Lines (CE), added for the screenplay: 29.27, 29.31, 29.37, 29.40.
 - Film: ⭐⭐⭐ the list of 27.2–12 once more; one evening long ago he offered all of it for one word. From here every pit on the field is seen.
 
 **KA-04-14 · "Everywhere there are good people"** · `MAIN` (short) · CE 8.30
@@ -524,12 +541,14 @@ KA-09-07 · Title · TAG · CE ref
 - ⚠⚠ Care: 30.7–82, a longer abuse of whole peoples of the five rivers, told as something heard from brāhmaṇas before Dhṛtarāṣṭra: **not one word, in no film and no episode.** (Neutral: the five rivers Śatadru, Vipāśā, Irāvatī, Candrabhāgā, Vitastā, and the Sindhu the sixth, 30.35.)
 - 30.83 (abuse back, of the Aṅgas) not spoken. Lines (CE): Śalya: "Know the faults that Bhīṣma told you, at the counting of cars and great cars, as your own, and be without anger" (30.84, sense). **"Everywhere there are brāhmaṇas, everywhere there are kṣatriyas, vaiśyas and śūdras too, Karṇa, and good women, true to their vows" (30.85, sense). "Every man is always clever at the faults of others; his own fault he does not know, or, though he knows it, he is confused" (30.87, sense).**
 - Karṇa gives no answer; Śalya turns to the enemy; laughing, Rādheya urges him again: "Drive!" (30.88, sense).
+- Lines (CE), added for the screenplay: 30.85, 30.87.
 - Film: one of the finest answers of the Parva, and nobody quotes it. From here on the two are quiet for a while.
 
 **KA-04-15 · The array; "Then you, Rādheya"** · `MAIN` (short) · CE 8.31.1–36
 - Karṇa sees the Pārthas' array guarded by Dhṛṣṭadyumna (31.1, sense), sets his own against it, shaking the earth with the sound of his car, trembling as if with anger (31.2–3, sense).
 - Right wing Kṛpa, the Māgadha, Kṛtavarman (31.11, sense), beyond them Śakuni and Ulūka with the horsemen of Gāndhāra and the hills (31.12–13, sense); left the thirty-four thousand cars of the sworn men, Kāmbojas, Śakas, Yavanas, calling Arjuna and Keśava (31.14–16, sense). **In the front Karṇa, mailed, with bright mail, armlets, a garland** (31.17, sense), guarded by his sons (31.18, sense). **Duḥśāsana on the shoulder of a great elephant, brown-eyed, good to look at, at the back** (31.19, sense). Duryodhana with his brothers (31.20–21, sense), Aśvatthāman, the elephants like raining clouds (31.22, sense). By Bṛhaspati's rule; the great array seems to dance (31.26, sense).
 - Lines (CE): Yudhiṣṭhira: "See, Arjuna, the great array that Karṇa has made for the battle" (31.29, sense). Lines (CE): Arjuna, his hands joined: "As you say, so it all is, and not otherwise" (31.31, sense). "What is laid down as its death, that I shall do, Bhārata: the killing of its head is its end" (31.32, sense). **Lines (CE): Yudhiṣṭhira: "Then you, Rādheya; Bhīmasena, Suyodhana; Nakula, Vṛṣasena; Sahadeva, Saubala (31.33, sense); Śatānīka, Duḥśāsana; the bull of the Śinis, Hārdikya; Dhṛṣṭadyumna, Drauṇi; I myself shall go at Kṛpa" (31.34, sense);** the sons of Draupadī with Śikhaṇḍin at the rest (31.35, sense). "So be it", says Dhanaṁjaya (31.36, sense).
+- Lines (CE), added for the screenplay: 31.33, 31.34.
 - Film: seven pairs, seven faces; almost every pair comes true otherwise.
 
 **KA-04-16 · "There comes that car"** · `MAIN` · CE 8.31.37–68
@@ -538,6 +557,7 @@ KA-09-07 · Title · TAG · CE ref
 - **Lines (CE): Śalya: "Who could kill Varuṇa with water, and fire with fuel? Who could hold the wind, or drink the great sea?" (31.58). "Or be content with that; say it with your voice and be glad. He cannot be won in battle; make yourself another wish" (31.60, sense). "He could lift the earth with his two arms, burn these creatures in anger, throw the gods from heaven, who could win Arjuna in battle" (31.61).**
 - He shows the others: Bhīma, never forgiving, always angry, remembering the long enmity (31.63, sense); Yudhiṣṭhira (31.64, sense); the twins like the Aśvins (31.65, sense); the five sons of Kṛṣṇā like five mountains (31.66, sense); Drupada's sons, left without Satyajit (31.67, sense).
 - **While the two lions among men still talk, the two armies meet, like Gaṅgā and Yamunā** (31.68, sense).
+- Lines (CE), added for the screenplay: 31.38.
 - Film: "you shall be our king" from a king's mouth to a "charioteer's son", three hours before the end; Kṛṣṇa said the same (5.138). 31.61 is Kṛṣṇa's own sentence (5.58.24; 5.122.56): **same Hindi.**
 
 **KA-04-17 · Arjuna in the whirlpool; Karṇa goes in** · `MAIN` (short) · CE 8.32.1–39
