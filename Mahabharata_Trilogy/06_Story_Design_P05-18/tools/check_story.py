@@ -11,13 +11,14 @@ and set registers. Writes, for each film:
   generated/INTENSITY_<film>.svg   the beat/drop chart
 
 Checks (each failure is printed and counted):
-  cards     every MAIN, MENTION and FRAME card of the film's two parvas is placed
+  cards     every MAIN, MENTION and FRAME card of the film's parvas is placed
             exactly once (a sequence, the series table or the deferred table;
             MAIN never series-only); every EXT card is in the series table exactly
             once and in at most one sequence (as a short mirror); no unknown IDs.
             A deferred card must be staged in exactly one sequence of the film
             its row names ("staged in" starts with the film, e.g. 2B); no other card of
-            the other film may appear.
+            the other film may appear. A card deferred to a film in PLANNED is accepted
+            and printed as waiting; it is checked once that film is in FILMS.
             An ID written ~XX-00-00 is an excerpt (a flash-forward) and is not counted.
   time      sequences run back to back from minute 0; one intensity value per
             minute, each 1-10; at most four 10s per film.
@@ -50,8 +51,10 @@ CARD = re.compile(r'^\*\*([A-Z]{2}-\d\d-\d\d) · (.*?)\*\* · `([^`]*)`')
 ID = re.compile(r'~?[A-Z]{2}-\d\d-\d\d(?:\.\.[A-Z]{2}-\d\d-\d\d)?')
 HOOKISH = {'HOOK', 'SET', 'TURN', 'TITLE', 'INTERVAL', 'END'}
 TYPES = HOOKISH | {'QUIET'}
-# Add a film here when its design is written: 2B Droṇa, 3A Karṇa-Śalya-Sauptika, 3B Strī to the end.
-FILMS = {'2A': ('UD', 'BH'), '2B': ('DR',)}
+# Add a film here when its design is written (3B: Strī to the end).
+FILMS = {'2A': ('UD', 'BH'), '2B': ('DR',), '3A': ('KA', 'SH', 'SP')}
+# Films planned but not designed yet: a card may be deferred to one. Move it to FILMS when its design is written.
+PLANNED = ('3B',)
 
 problems = []
 
@@ -318,11 +321,15 @@ def main():
         parsed[film] = (docs[0],) + parse_doc(docs[0], film)
     # A card one film defers must be staged by another film, in exactly one sequence.
     received = {film: set() for film in FILMS}
+    waiting = []
     for film, (_, _, _, deferred) in parsed.items():
         for d in deferred:
             to = re.match(r'\s*([1-3][AB])\b', d['where'])
+            if to and to.group(1) in PLANNED:
+                waiting.append(f"{film} {d['id']}: {len(d['cards'])} cards wait for {to.group(1)}")
+                continue
             if not to or to.group(1) == film or to.group(1) not in FILMS:
-                problem(film, f"{d['id']}: 'staged in' must start with the other film (one of FILMS)")
+                problem(film, f"{d['id']}: 'staged in' must start with the other film (one of FILMS or PLANNED)")
                 continue
             received[to.group(1)].update(d['cards'])
             if to.group(1) in parsed:
@@ -389,7 +396,7 @@ def main():
             tags[CARDS[c][1]] = tags.get(CARDS[c][1], 0) + 1
         summary.append(f'{film}: {runtime} min ({hm(runtime)}) | interval {hm(interval) if interval else "?"} | '
                        f'{len(seqs)} sequences | own cards {len(own)} {tags} | longest hook gap {worst}')
-    for s in summary:
+    for s in summary + waiting:
         print(s)
     for p in problems:
         print('PROBLEM', p)

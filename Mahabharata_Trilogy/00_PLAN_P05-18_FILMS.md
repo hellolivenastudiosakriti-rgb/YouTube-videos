@@ -10,7 +10,7 @@
 | 1B ✅ | 3 Vana, 4 Virāṭa | 12,140 | 3:20 | sarovar par chaar bhai | Uttarā ka vivaah |
 | **2A** | 5 Udyoga, 6 Bhīṣma | 11,469 | ~3:20 | Arjuna dhanush rakhkar rath mein baith jaata hai (6.23.47) | Bhīṣma sharashayya par (6.114.81–84); sab rajaon ke lautne ke baad Karṇa unke charanon mein (6.117.1–6, 21) |
 | **2B** | 7 Droṇa | 8,152 | 3:22 (Story Design, 28 Dec; 3:06 tak chhoti ho sakti hai) | Abhimanyu ke baad Arjuna ki saugandh: suraj dooba to main aag mein (7.51.37) | Droṇa ki mrityu (7.165.39–47) aur Nārāyaṇa astra (7.170.38) |
-| **3A** | 8 Karṇa, 9 Śalya, 10 Sauptika | 7,958 | ~3:15 | Karṇa ka sir "laal suraj ki tarah" girta hai (8.67.24) | raat ka hamla; Duryodhana ke praan, Sañjaya ki divya drishti gayi (10.9.55–58); maṇi (10.16.33–35) |
+| **3A** | 8 Karṇa, 9 Śalya, 10 Sauptika | 7,958 | 3:22 (design; plan ~3:15, chhota cut 3:06) | Karṇa ka sir "laal suraj ki tarah" girta hai, aur ek roshni aasmaan mein jaati hai (8.67.24–27) | raat ka hamla; Duryodhana ke praan, Sañjaya ki divya drishti gayi (10.9.55–58); maṇi (10.16.33–35) |
 | **3B** | 11 Strī se 18 Svargārohaṇa | 24,510, jismein katha ~5,800 | ~3:10 | Bhīṣma ka jaana, Gaṅgā jal se uthkar roti hain (13.154.2–6, 18–25) | uthi hui bhujaayein (18.5.49); A01 ka sarpa-satra frame band |
 
 **Lambaai kaise nikli:** 1A mein ek minute par ~49 shlok hain, 1B mein ~61. Isi naap se 2A ~57, 2B ~40, 3A ~41. Yaani chhah film CE par bhaari nahi padti; sabse ghani 2A hai.
@@ -27,7 +27,7 @@
 | Film | Kahaniyan | Shlok |
 |---|---|---|
 | 2A | Vṛtra aur Nahuṣa (5.9–18); Vidura aur Sanatsujāta (5.33–45); Dambhodbhava, Mātali, Gālava (5.94–121); Vidurā (5.131–134); Ambā (5.170–193; film mein bhi chhota aaina) | ~2,420 |
-| 3A | Tripura (8.24); Balarāma ki tīrtha-yātrā (9.34–53) | ~1,160 |
+| 3A | Tripura (8.24); Balarāma ki tīrtha-yātrā (9.34–53); saath mein kauwa-hans (8.28), Balāka-Kauśika (8.49), Dakṣa ka yajña (10.17–18): S50–S65 | ~1,160 |
 | 3B | Bhīṣma ka updesh: Śānti 12.56–353 aur Anuśāsana 13.1–151; Anugītā (14.16–50); Uttaṅka (14.51–57) | ~18,720 |
 
 12 aur 13 ka updesh ~17,470 shlok hai. Film mein sirf kuch line; baaki apni alag series ("sharashayya ki raatein"), kyunki uske andar bhi darjanon kathayein hain.
