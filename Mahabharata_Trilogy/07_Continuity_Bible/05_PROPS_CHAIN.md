@@ -22,7 +22,7 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | **Karṇa's basket** `PR_KARNA_BASKET` | 1.104.13; in full 3.292.6–7 | wicker, spread inside, sealed with wax, smooth, with a lid → Aśvanadī → Carmaṇvatī → Yamunā → Gaṅgā → Campā (3.292.25–26) → Rādhā | 3.293 | the same basket in both tellings (`P1C02S37`; `P2C05S16`–`P2C05S17`), with the same saffron thread round it: the protecting threads are CE (3.293.3), the colour is [DESIGN] |
 | **Aśvatthāman's jewel** | birth | in his forehead all his life → asked for (10.15.27) and given up (10.16.19) → Bhīma hands it to Draupadī (10.16.25) → by her word Yudhiṣṭhira wears it on his head (10.16.33–35) | Film 3A | a clear oval stone set in the skin, no gold round it [DESIGN]; after it a plain wound |
 | **Varuṇa's conch of the consecration** | 2.49.14 | Kṛṣṇa pours from it; hundreds of conches answer; kings fall (2.49.15–18) | 2.49 | larger than any war conch, gold-washed inside |
-| **the iron Bhīma** | WAR SLOT 11.11.15–23 | made ready by Kṛṣṇa; crushed in the blind king's arms | 11.11 | same height as BHM in the war looks |
+| **the iron man (Bhīma)** | made for Duryodhana (11.11.27) in the thirteen years | he strikes it every day (9.32.4; 9.57.16) → told by Kṛṣṇa at the lake (9.32.4) → put into the blind king's arms by Kṛṣṇa, crushed (11.11.15–23) | 11.11 | same height as BHM in the war looks; the dents of thirteen years are on it when the father closes his arms round it. **His son had it made; the CE says so in Kṛṣṇa's own words (11.11.27)** |
 
 ## 2. Things of Film 1A
 
@@ -85,7 +85,7 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | Mātali's golden goad | 3.168.15 | Mātali; it falls in the darkness | a slim gold rod; the CE does not say he found it again, so after `P2C04S06` he drives with bare hands [DESIGN] |
 | the one-day altar at Dvaitavana | 3.229.14 – 3.235.18 | Yudhiṣṭhira, with Draupadī | a small brick-and-earth fire, forest things only; he does not leave it while the others fight (3.232.14) |
 | the seat of kuśa and darbha; the bark dress | 3.239.16 – 3.240.40 | Duryodhana | left on the ground when he gets up; the CE says no more of it |
-| the petal | [DESIGN], `P2C04S38`, `P2C04S39` | Duryodhana's palm | one pale petal from the edge of his cloth; he closes his hand on it and shows it to nobody. It comes back once: 9.57 |
+| the petal | [DESIGN], `P2C04S38`, `P2C04S39` | Duryodhana's palm | one pale petal from the edge of his cloth; he closes his hand on it and shows it to nobody. It comes back once: 9.57: the flowers that fell on him (9.56.65) and the thighs that were made of flowers (3.240.6–8) |
 | the plough of gold `PR_GOLDEN_PLOUGH` | 3.241.29 – 3.242.2 | the craftsmen; the priests | a real ploughshare shape, all gold, made from the kings' tribute; earth sticks to it |
 | the water-bowl at Karṇa's feet | [DESIGN], `P2C04S42` | a maid | plain bronze, full, never used. A bowl like it stands near his seat in later scenes, always dry |
 | the old silk upper cloth | 3.250.1 – 3.252.23 | Draupadī | from the bundles on Indrasena's chariot (3.24.4) [DESIGN]; a hand takes it by the end; she tears it out of his hand with one turn. It never comes off her |
@@ -130,7 +130,7 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | the map of sand | [DESIGN], `P2C06S22-02`–`S25-08` | the floor of the Kuru hall | coloured sand, clay seals for the kingdoms, white pebbles where the spies have looked; at the end two lines, both to the seal of Matsya |
 | the water-clock `PR_WATER_CLOCK` | [DESIGN], `P2C06S23-01`, `S24-10`, `S25-09` | beside the steps of the Kuru hall | a copper bowl with a pin-hole in a stone basin, a small bronze gong; its rhythm comes back when Bhīṣma counts the time (4.47.4, `P2C06S52-01`): a water-skin that drips on a shield |
 | the five cloths | asked for in 4.35.22–23, `P2C06S35-06`; taken 4.61.13–15, `P2C06S76-05` to `-08`; in Uttara's lap `P2C06S78-06`; given 4.64.34, `P2C06S86-01` | Uttara; Uttarā's dolls | two white (Droṇa, Kṛpa), one bright yellow (Karṇa), two blue (Aśvatthāman, Duryodhana). Thin upper cloths, knotted at the left shoulder over the armour, clean, no blood on them [DESIGN]. After `P2C06S76` the five men are without them |
-| Duryodhana's jewelled crown | 4.61.27, `P2C06S78-03` | the grass of the north | gold with many jewels, cut through by one arrow. He wears another one at home [DESIGN]; Bhīma's foot touches his crowned head in 9.58.5 |
+| Duryodhana's jewelled crown | 4.61.27, `P2C06S78-03` | the grass of the north | gold with many jewels, cut through by one arrow. He wears another one at home [DESIGN]. In 9.58.5 Bhīma's foot touches his *mauli*: by then there is no crown any more, only the hair he has tied up himself (9.31.52–55) [our reading] |
 | the bronze vessel of blood | 4.63.47, `P2C06S83-03`; `P2C06S84-06` | Draupadī | gold-bright bronze, full of water; the twin of the wine vessel of 4.14.17 (`P2C06S03-06`), without a lid [DESIGN] |
 | the rod and two keys | 4.66.21, `P2C06S92-03` | Virāṭa, to Yudhiṣṭhira | "with the rod, the treasury and the city": a plain gilded rod with a bull's head, a small key and a great one [DESIGN]. The CE does not say that they are taken; in Film 2A Virāṭa is still king |
 | the garland of forest flowers | 4.67.20, `P2C06S96-03` | Kṛṣṇa | long, to the knees, wild flowers and leaves; only in B42 (KRS_H). In 1.212.20 the word belongs to Balarāma |
@@ -239,8 +239,8 @@ The full design is in `../05_Design_Registers_P05-18/02_PROPS_WEAPONS_CHARIOTS.m
 | **the sword in the tent** | drawn 8.49.1; put back, drawn again 8.49.88–91; put away 8.50 | Arjuna | the one of 1.205, plain hilt; nobody outside hears it |
 | the water on the palms | 8.50.47 ↔ 8.57.39 | Arjuna | clear drops along the drawn arrow (8.49.95) |
 | the arrows left on Bhīma's car | 8.54.14–16 | Viśoka counts them | sixty thousand, more than six oxen can draw |
-| **the diadem** | 3.165.13 – 8.66.16 | Arjuna; the ground | falls burning, like the sun from the western hill. The CE does not say who picks it up: we do not go back to it [check Parvas 9 to 18] |
-| **the white cloth** | 8.66.19 – 8.69.43 | round Arjuna's hair | plain, no gold; we do not see where it comes from |
+| **the diadem** | 3.165.13 – 8.66.16 | Arjuna; the ground | falls burning, like the sun from the western hill. The CE does not say who picks it up, and no later verse sets it on his head again (checked to the end of the CE: only the name *kirīṭin* goes on). We do not go back to it |
+| **the white cloth** | 8.66.19 – the end of the war films [DESIGN after 8.69] | round Arjuna's hair | plain, no gold; we do not see where it comes from |
 | **Karṇa's helmet, earrings, mail** | fall 8.66.32–33 | the ground | the same lens as for the diadem. What stays: the armlets (8.68.42) |
 | the new string | 8.65.34; 8.66.54 | Arjuna | see `P2C06S63-07` |
 | **the wheel** | sinks 8.66.42, 59 | one of the two hind wheels of Karṇa's car [hind: DESIGN] | framed so that nobody can say left or right |
@@ -249,6 +249,33 @@ The full design is in `../05_Design_Registers_P05-18/02_PROPS_WEAPONS_CHARIOTS.m
 | two conches in nets of gold | 8.68.55–57 | Kṛṣṇa, Arjuna | white as snow, kissed, blown at the same moment |
 
 **What does not exist in this film:** Karṇa's wheel torn out of the ground with the earth on it · "the left wheel" · lamps on his field · a snake that asks him for a second shot · an unarmed Karṇa · a gold tooth given to a beggar · Kṛṣṇa speaking of Abhimanyu or the lac house at the wheel · Duḥśāsana's arm torn off, a mouth red with blood, Draupadī washing her hair · dice in the picture · a peacock feather, a flute.
+
+## 3E. Things of Film 3A, Parva 9 (Śalya)
+
+The full design is in `../05_Design_Registers_P05-18/02_PROPS_WEAPONS_CHARIOTS.md`, Part V.
+
+| PROP | FROM – TO | WHO HOLDS IT | LOCKED LOOK |
+|---|---|---|---|
+| **three maces** | 9.10–9.11; 9.31–9.57 | Bhīma; Śalya; Duryodhana | gold bands, a hundred bells, eight worn edges; all iron with gold bands; dark mountain iron with gold rings. Three sounds |
+| Śalya's banner, the golden furrow | 6.17 – 9.11.56–57 | the ground | the top is shot off by Yudhiṣṭhira; it falls like the peak of a mountain |
+| **the spear of Tvaṣṭṛ** | on the best seat in the tent since 1B [DESIGN] – 9.16.49 | Yudhiṣṭhira; the earth | slim, gold staff, coral, beryl, small bells, pennons |
+| the shield with a thousand stars, the sword | 9.16.29–31 | Śalya | cut by Bhīma. The cousin of Nakula's shield (8.62.23) |
+| the king's umbrella | 9.17.2; 9.23.4; 9.26.7; asked for in 9.64.17 | a bearer on an elephant; a bearer who runs; nobody | white like the full moon; each time lower, then only the sky |
+| Sañjaya's coat and sword | 9.24.46–51 | Sātyaki takes them away | too big; out of an old man's chest [DESIGN] |
+| the rope | 9.24.51 – 9.28.38 [DESIGN] | Sātyaki ties and unties it | the marks stay on both wrists |
+| **the mace that goes into the water** | 9.28.25 – 9.57.45 | Duryodhana | the only thing he keeps; it lies beside him in 9.63–9.64 |
+| loads of meat on a pole | 9.29.22–43 | the hunters | "this dry, wearying meat": they put it down for the money and at last carry it off too [DESIGN] |
+| **the enemy's gold mail, the helmet** | 9.31.52–54 – death | from Yudhiṣṭhira's side to Duryodhana's body | bright, many-patterned, a hand too narrow; later grey. It is never taken off him: the women will see him in it (11.17) [DESIGN] |
+| the plough | 9.59.6–7 | Rāma | on the ground beside him; he lifts it with one arm |
+| the cloths in the air | 9.60.4 | the winners | the Somakas' cloths of 8.67.28; this time Kṛṣṇa says that it is enough (9.60.18–22, sense) |
+| flowers | 9.56.65; 9.60.51 | they fall for the loser, twice | the same flowers, the same slow lens. Nobody picks one up |
+| **the car of Khāṇḍava** | 1.216 – 9.61.14 | ash | see `02` §1; eight seconds for the empty car before it burns |
+| the treasure | 9.61.31–33 | the winners | only the sound of chests |
+| the bowl of water | 9.62.37 | Kṛṣṇa washes his eyes, sips by the rule | plain, in the blind king's room |
+| the second cloth | 9.62.64 | Gāndhārī, before her bound face | the end of her garment over the bandage |
+| **one jar of water** | 9.64.36–40 | Kṛpa | clay, a crack in the rim. The fifth consecration: the three jars of gold and earth are gone |
+
+**What does not exist in this film:** dice, or a hand that throws them · a lamp, a cave or a ladder in the lake · Kṛṣṇa slapping his own thigh · the words "the left thigh" at 9.57.18 · Gāndhārī opening her cloth to harden her son's body, a banana leaf · Śakuni's limp, dice made of bones · a crown on the man who comes out of the lake · a crown on Arjuna.
 
 ## 4. Never on screen in any part (not in the CE)
 

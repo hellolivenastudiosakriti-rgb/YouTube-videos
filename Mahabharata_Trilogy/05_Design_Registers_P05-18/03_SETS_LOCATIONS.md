@@ -1,9 +1,9 @@
-# 03 · Sets and locations · Parvas 5–8, Films 2A, 2B and 3A
+# 03 · Sets and locations · Parvas 5–9, Films 2A, 2B and 3A
 
 What this file is for: where every card happens, which sets already exist, which are new, and the facts the CE fixes about each. All cards with their set: `generated/P05_G2_SET_REUSE.md`. The master-plate rule and the fixed plans of the big halls are in `../05_Design_Registers_P01-04/03_SETS_LOCATIONS.md` §1 and `../07_Continuity_Bible/04_PLACES_OVER_TIME.md` §2: **the camera may cross the room, the room may not turn.**
 
 
-**Four parts:** Part I is Parva 5 (Udyoga) and Part II is Parva 6 (Bhīṣma): Film 2A. Part III is Parva 7 (Droṇa): Film 2B. Part IV is Parva 8 (Karṇa): Film 3A.
+**Five parts:** Part I is Parva 5 (Udyoga) and Part II is Parva 6 (Bhīṣma): Film 2A. Part III is Parva 7 (Droṇa): Film 2B. Part IV is Parva 8 (Karṇa) and Part V is Parva 9 (Śalya): Film 3A.
 
 ---
 
@@ -482,3 +482,128 @@ Not inlays but **memories** in full film style: Karṇa's teacher's house, the w
 - CE: an arrow let go without care; the calf of a brāhmaṇa's sacrificial cow, grazing where nobody is (29.33). "May your wheel fall into a pit, when fear comes to you in the fight and there is one way only" (29.31, sense). He offered everything he had; the brāhmaṇa did not want it (29.34–36).
 - [DESIGN]: high dry grass, a flat place, one cow far away, a small bell. The bow sings; the grass closes; **the bell is not heard any more**. We see neither arrow nor calf. Then a thin old man walks out of the grass with nothing in his hands.
 - The ground under Karṇa's foot gives a little: the same crust, the same sound as LOC_KARNA_GROUND.
+
+---
+
+# PART V · Parva 9 (Śalya), Film 3A
+
+All cards with their set: `generated/P09_G2_SET_REUSE.md`. Section numbers go on from Part IV.
+
+## 33. The count
+
+| | Count |
+|---|---|
+| Sets used by the 122 cards | 13 |
+| …already in the Location Bible before this parva | 11 |
+| …new, now in the Location Bible | 2: the treeless slope on the red Sarasvatī (LOC_ARUNA_SLOPE); Rāma's river road (LOC_BALARAMA_ROAD) |
+| Tales told on the river road (inlay, series 3A) | 20 |
+
+**The film leaves the plain.** 37 of the 122 cards are on LOC_KURU_PLAIN, and the last of them ends in the early afternoon. After that: water, a ring, a road, an empty camp, a river bank, a room. In 2A there was one battlefield for ten days. **Now every place holds fewer people than the one before:** eleven armies on a slope → a field → a lake with one man in it → a ring of kings → one man in the dust.
+
+## 34. Where everything lies
+
+The rule of Part II §8 stays: Pāṇḍavas west, Kurus east, north at the top.
+
+```
+                                   NORTH (Himavat, far)
+     LOC_ARUNA_SLOPE  · "a little less than two yojanas" from the field (4.48) · the red Sarasvatī
+                                      |
+  ── ─ ─ ─ ─ ─ ─ ─ ─ ─ THE SARASVATĪ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─
+                                      |
+  SAMANTAPAÑCAKA  ◄── they walk west ──  THE LAKE  ◄── one krośa ── THE FIELD
+  south of the Sarasvatī,   (54.7–13)    DVAIPĀYANA    on foot, "his face to the east" (28.24–25, 40)
+  ground that is not salt (54.13)             |                  |
+         |                                a banyan, far off      Kuru camp (half empty)
+         |                                (29.63) SOUTH          |
+     THE OGHAVATĪ (61.37)                                     road ──► HĀSTINAPURA
+     Pāṇḍava camp (LOC_HIRANVATI_CAMP)
+```
+
+- **The CE gives:** he runs with his face to the east (28.24); one *krośa* from the field Sañjaya meets him (28.40); the lake is there (28.52). To the duel they walk facing west, to a ford on the south bank of the Sarasvatī, on ground without salt (54.12–13). The rest of the map is [DESIGN] and must never contradict these four facts.
+- **Follow the light:** he flees away from the sun with his own shadow long before him; he comes back into the sun, in gold.
+- The Pāṇḍavas sleep on the Oghavatī (61.37); their men sleep in the Pāṇḍava camp. How the camp and the Kuru camp lie to each other matters in 10.8: leave a clear path between them.
+- **Two banyans or one?** Here three men sit under a banyan by day (29.63); at 10.1.21 they come to one with a thousand branches in the evening. The CE does not say that it is the same. The film plants the tree here, in a wide shot, and does not say so either.
+
+## 35. The day in light
+
+| Hour the CE gives | What the CE paints | The look [DESIGN] | Cards |
+|---|---|---|---|
+| evening, day 17 (3; 4.48–5.4) | Kṛpa's plea; no tree; red water | cold, open, wind; a slope the colour of ash; one red river | SH-01-06 to 01-11 |
+| night (6.39–41) | "that night the army slept well"; the king asleep "like the elephant from whom the dart was drawn" | both camps quiet: **the only quiet night of the war**; the audience does not trust it | SH-01-11, 01-14 |
+| first twilight (7.43) | the armies meet | grey-pink, breath in the air: it is winter | SH-01-12 |
+| morning | meteors that fall "striking the sun's disc"; beasts pass on the left side (10.14–16) | clear and thin: far more ground than men | SH-01-15 to 01-20 |
+| **noon** (1.10; 13.43; 18.4) | Śalya falls | white, no shadows; a spear goes into the earth | SH-01-23 |
+| the same noon (21.39–43) | dust "red-grey like evening clouds" covers the sun, then "in a moment" it is gone; mails shine | red fog, three minutes of only shapes and sound; then everything too clear | SH-01-28 |
+| after noon | the umbrella "like the full moon" (23.4) | one white circle over a brown field | SH-02-01 |
+| afternoon (1.12; 56.34) | the lake; "when the day was turned" | low, warm; black water; long reeds | SH-02-14 to 04-09 |
+| the day's end | "like moon and sun together in the sky" (59.10) | both really in the sky: the white one and the dark one between them | SH-04-13 |
+| sunset (28.62, 82) | the women on the road | red dust, a long line | SH-02-18, 02-19 |
+| evening (60.63) | "it is evening; let us go to our rest" | blue; the first fires of the wrong camp | SH-04-20 to 04-24 |
+| night (62.31–33, 73; 64.42) | "the night, which brings fear to all beings" | no moon named; one small fire far off; then nothing | SH-04-25 to 04-32 |
+
+⚠ **The CE knot of the evening.** The women leave at sunset (28.62) and Yuyutsu enters the city at sunset (28.82), before the book has told the duel, which happens in the afternoon of the same day (1.12). The film orders by light: duel (afternoon) → women on the road and the ash of the car (sunset) → Hāstinapura (night). So **28.62–92 is cut after 60**, and the news on the road is the news of his fall [DESIGN of order; the CE tells each thread to its end].
+
+## 36. The slope: LOC_ARUNA_SLOPE (4.48–5.4)
+
+- CE: they go a little less than two *yojanas*; **under the open sky, without trees, a holy, fair plateau of Himavat**; they reach the Aruṇā Sarasvatī, drink the water and bathe (4.48–49).
+- [DESIGN]: short grey grass, flat stones, the river in a shallow bed over red rock: water like thin blood, and perfectly clean. Behind it the mountain, very far, last light on the snow.
+- Eleven armies are 11,000 cars and 3 *koṭis* of foot (7.37–38): on this slope they still look like the largest crowd in the world. **This is the last time.**
+- Used once (four cards). In 9.43.51 the gods anoint Skanda on the same river: series 3A may use the same place, in flower.
+
+## 37. The lake: LOC_DVAIPAYANA_LAKE
+
+| State | CE | What we see | Cards |
+|---|---|---|---|
+| Alive | cool, clear water, dear to the heart, like a second ocean (29.54) | wind, reeds, birds | first look, SH-02-14 |
+| **Stiff** | "he made the water stiff by māyā" (28.52; 29.54, 61) | the wind stops on the water and goes on in the reeds; a leaf that lay on it does not move; the sky in it like in black stone | SH-02-17 to 02-26 |
+| Whispered to | the three stand on the shore and talk to the water (29.6–21) | three men who speak to a mirror | SH-02-20 |
+| Listened to | the hunters behind the reeds (29.24) | meat on a pole, a hand over a mouth | SH-02-21 |
+| Besieged | an army round one man (30.1 on) | hundreds of reflections, upside down | SH-02-23 on |
+| **Broken** | he shakes his arms in the water again and again; the surface breaks as he rises, the mace on his shoulder (31.8, 34–36) | one crack like ice, and then all the birds | SH-02-27 to 02-28 |
+| Empty | | rings that take long to die; the leaf moves | SH-02-32, last frame |
+
+- **We are under the water only once:** SH-02-20, his face, eyes open, a green light, voices from above. No air bubbles, no breathing trick: "I wanted to breathe" (30.36) is said about the rest, not about air.
+- It has been on screen before: `P2C07S43-03` (2A) points here.
+
+## 38. The ring: LOC_SAMANTAPANCHAKA
+
+- CE: Prajāpati's northern altar (54.5; 52.1); "whoever finds his end here in battle will surely have heaven" (54.6); south of the Sarasvatī, a good ford, ground without salt (54.13). King Kuru ploughed it (52.2).
+- [DESIGN]: a flat meadow above a river, with an old furrow, grown over, that runs across it. Everybody steps over it. **The three tales of this ground lie on top of each other:** a king who ploughed it (52), a boy the gods anointed here (43.50–52), a king who falls here.
+- ⚠ The Location Bible text of 1A said "five pools, old trees". They stay on the horizon, outside the ring.
+
+| State | Cards |
+|---|---|
+| Empty grass, low sun; they arrive on foot (54.7–13) | SH-04-01 |
+| **The ring** (54.40–42): kings sitting, not standing; in the middle a white man in blue | SH-04-02 to 04-09 |
+| Things fall from the sky: flowers (56.65), dust (57.46), a sound under the ground (57.52), flowers again (60.51) | SH-04-06, 04-10, 04-19 |
+| Trodden: dances, cloths, conches (58–60) | SH-04-11 to 04-20 |
+| **Emptied:** he alone; grass, flowers, dust; eyes at the edge | SH-04-29 to 04-32 |
+
+- **The ring of the hall and the ring of the field.** 1A: kings on seats, one person in the middle. 8.63: kings on cars. 9.54: kings on the grass. **Third time, same angle, same height (seated eye), and now we see all the way round.** The one empty place in the ring is where Draupadī stood in 1A: nobody sits there [DESIGN].
+
+## 39. Two camps in one evening
+
+| | The Kuru camp | The Pāṇḍava camp |
+|---|---|---|
+| Before | tents, umbrellas, elephants (1A to 3A) | fewer fires each night |
+| Now | "like a stage when the people have left; like a city after its feast; like a lake whose elephant is gone" (61.4–5) | songs |
+| Who is there | old ministers, women, servants in dirty ochre who join their hands (61.5–6) | the hunters, who come in although the guards stop them (29.40) |
+| What happens | the car burns; the treasure is taken (61.31–33); seven men walk out "for good luck" (61.35–36) | the Somakas and Pāñcālas go to sleep |
+
+→ **Whose tents do the winners sleep in?** 61.3 says they "went to our tents", and in 10.8 the camp that is attacked is the camp of the Pāñcālas and Pāṇḍavas. The film keeps them near each other, and shows Draupadī's five sons going in at a tent door in the evening light: the door of 10.8.
+
+## 40. The road of the women
+
+LOC_HASTINAPURA_ROAD: the road of processions, brides, embassies (1A, 2A). In 9.28.63–74: mule-cars, women on foot whose faces "not even the sun had seen", door-keepers carrying beds, cowherds and shepherds who run past them. One long travelling shot against the direction of all the older ones: **everybody used to ride out to the right; now they go home to the left.**
+
+## 41. The rooms
+
+- LOC_HASTINAPURA_CHAMBERS by lamplight: the telling (SH-01-02 to 01-05; the king falls and lies "like a great story on a cloth", 1.40), and then **the frame story steps into the film:** 62.34–70 happens in the same room. The chair where Sañjaya sat is empty: he is still on the road.
+- LOC_DURYODHANA_PALACE: one picture, the courtyard with the iron man (32.4), dawn, a boy oils it.
+
+## 42. The river road (series 3A): LOC_BALARAMA_ROAD
+
+- CE: "that road shone, a joy to all, like heaven, for the people who went there" (34.27): markets, trees, food heaped up, beds with covers, cars for the tired, water for the thirsty (34.20–28). Forty-two days (33.5). Against the stream, from the sea to the spring at the Plakṣa tree (34.18; 53.11).
+- [DESIGN]: one river in twenty stations: salt flats → sand where the river is lost (36.1) → bowers → pools → snow light. Each tale is told at its own ford, by the people who live there. Between the tales always the same three things: awnings, water-jars, a white-haired giant who gives children to drink.
+- **While he walks, the war goes on without him.** At every tenth station one sound from far away. He hears it, and walks on. At the last station he throws one look back at the river, "again and again" (53.36), and drives to the ring.
+- In the film: ten seconds (SH-03-01).

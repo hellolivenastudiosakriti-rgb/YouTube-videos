@@ -1,9 +1,9 @@
-# 05 · Reusable scenes and assets · Parvas 5–8, Films 2A, 2B and 3A
+# 05 · Reusable scenes and assets · Parvas 5–9, Films 2A, 2B and 3A
 
 What this file is for: actions, crowds and frames that return. K01–K16 are in `../05_Design_Registers_P01-04/05_REUSABLE_SCENES_AND_ASSETS.md`; the numbers go on here and will go on through Parva 18.
 
 
-**Four parts:** Part I is Parva 5 (Udyoga) and Part II is Parva 6 (Bhīṣma): Film 2A. Part III is Parva 7 (Droṇa): Film 2B. Part IV is Parva 8 (Karṇa): Film 3A.
+**Five parts:** Part I is Parva 5 (Udyoga) and Part II is Parva 6 (Bhīṣma): Film 2A. Part III is Parva 7 (Droṇa): Film 2B. Part IV is Parva 8 (Karṇa) and Part V is Parva 9 (Śalya): Film 3A.
 
 ---
 
@@ -463,3 +463,143 @@ The plain at sunrise on days 16 and 17; the sea-beast from above; the field of b
 33. **The southern foot**: costume of three hundred, one morning.
 34. **The light** (67.27) and **the Sun's hands** (68.38): one real sunset, shot on many evenings with a body-double from above; no effect before that is tried.
 35. **The horses' knees** (K41): trained animals or none; never forced.
+
+---
+
+# PART V · Parva 9 (Śalya), Film 3A
+
+## 30. Action kits
+
+### Old kits used in this parva
+
+| Kit | Where (cards) | What changes |
+|---|---|---|
+| K01 Chariot charge | SH-01-15 on | at noon the last one of the whole war |
+| K07 Mace duel | SH-01-17 (Śalya and Bhīma), 04-05 to 04-09 | see `02` §29: the first teaches, the second kills |
+| K11 Omen kit | E21–E25 of `04` §DD | |
+| K16 The family bows | Rāma goes round (33.6–13) | everybody bows once more; the last time all are alive |
+| K20 The camp | the slope; the empty camp (61.4–6) | no fires |
+| K22 Night, one lamp, two people | Kṛpa and Duryodhana (SH-01-06 to 01-08) | open sky instead of a tent; he does not shout |
+| K23 The feet | **58.5, 58.12** | the foot on the head. In 3A's Karṇa the king looked at a dead man's feet; here a foot does the talking |
+| K25 The conches | 60.65 | blown over a living man |
+| K26 Retreat | "let us go to our rest" (60.63) | the last retreat |
+| K28 A banner falls | the furrow (11.56–57), the lion that rings (15.38–39), **the ape that is suddenly not there** (61.12) | the third one does not fall |
+| K30 The father looks for his son | Śakuni and Ulūka (27.29–32) | he sees it, weeps, and remembers what Vidura said |
+| K34 The listener | the blind king interrupts (2; 29.1; 32.1; 55.1–5; 63.1–2) | he is now hearing about the last one |
+| K35–K36 "Go" | Sātyaki unties Sañjaya (28.38); **the winner lets the loser choose** (31.24–26, 53) | the last gift of the war is a weapon |
+| K38 What the hand does | the open hand of the spear-throw (16.47); the king's hand on Sañjaya's shoulder (28.47); a hand on a thigh (57.18); two arms that hold a brother (59.9); **the blind king's hand** (62.36); two hands that wipe eyes (64.21) | hands again tell the film |
+| K40 "Give me one moment" | **57.37–38: he does not strike** | same length as the string and the wheel (8.65.32; 8.66.60). Here the one who could end it waits by mistake |
+| K43 One man against the quarters | 28.14–16: he looks to all sides and sees the earth empty | the same slow full turn as Karṇa's (8.65.44–45), now from the place where he stood in 2A (C27) with eleven armies |
+| K46 Four pairs of eyes | 57.18: Arjuna – Bhīma – Duryodhana, who sees it (60.28) – Kṛṣṇa | six seconds, no sound |
+
+### New kits
+
+| Kit | Where | What changes each time |
+|---|---|---|
+| **K47 · The thigh** | 2.63.12 (1A); 3.11.28 (1B); 5.103.37 (2A); 9.57.18; 9.57.44 (3A) | same lens, same height, same length: a hand on a thigh. Three times his own hand; the fourth time Arjuna's; the fifth time iron, and we see only his face |
+| **K48 · Palms** | 3.227.24 (Karṇa, Śakuni and Duryodhana laugh and strike palms over the plan of the cattle march, 1B); 9.31.41 (the Pāṇḍavas and Pāñcālas laugh and clap when he rises) | the sound comes back to him |
+| **K49 · Flowers for the wrong man** | 56.65; 60.51 | two rains, one flower, one lens. First the enemies look up; the second time they look down |
+| **K50 · Eight small pictures** | 24.6–12 | nobody named, no word, ninety seconds, eight people: a son lifted on a horse; a man who drinks; mail put on again; a brother set down in the shade |
+| **K51 · "And still the slaughter did not stop"** | 23.23–30, eight times | one breath of black between, one dead face each, in the order of the text: Droṇa and Karṇa; Karṇa's sons; Jalasaṁdha; Bhūriśravas and Śalya; Jayadratha; Bhagadatta and Duḥśāsana; kings without names; the brothers |
+| **K52 · He counts what is left** | 7.36–40; 26.15; 28.14–23; 29 | the same high camera, always the same height above the field: fewer each time |
+| **K53 · The man who comes too late** | Rāma (33); the three (64.2–10); Kṛṣṇa in the night (62.73) | arriving on fast horses at something that is over |
+
+## 31. The film of what is left
+
+| Hour | Kurus | Pāṇḍavas | CE |
+|---|---|---|---|
+| morning | 11,000 cars · 10,700 elephants · 200,000 horses · 3 *koṭis* of foot | 6,000 · 6,000 · 10,000 · 1 *koṭi* | 7.37–39 |
+| after noon, on foot | 21,000 | | 18.37 |
+| afternoon, in Arjuna's mouth | 500 horses, 200 cars, 100 elephants, 3,000 foot; Aśvatthāman, Kṛpa, Suśarman, Ulūka, Śakuni, Kṛtavarman | | 26.15–17 |
+| an hour later | **one man, and three who do not find him** | 2,000 cars, 700 elephants, 5,000 horses, 10,000 foot | 28.14–23 |
+| evening | Aśvatthāman, Kṛpa, Kṛtavarman | seven who sleep by a river, and a camp | 61.36–37; 64.2 |
+
+No numbers on screen. **One frame, five times** (K52), and the audience counts by itself.
+
+## 32. Two sleeps
+
+| | CE | Film |
+|---|---|---|
+| The Kurus, night 17 | they slept well "that night", glad of their new commander (6.18–20) | a slope full of quiet men |
+| The Pāṇḍavas, the same night | "glad at Karṇa's death"; the king like the elephant without the dart (6.39–41) | his open hand on the blanket |
+| Night 18 | "Duryodhana entered that night, which brings fear to all beings" (64.42) | the third sleep belongs to 10.8 |
+
+Cut 6.18–20 against 6.39–41 with the same breath. **Nobody in the audience will trust sleep again.**
+
+## 33. Told twice: one set of frames
+
+| Event | First | Second | What differs |
+|---|---|---|---|
+| Duryodhana's fall | one line at the start (1.12–13) | the whole of Act 4 | the question is not *if* but *how, and what they will say* |
+| The mace fight | 7.14 (2B, E05), Śalya and Bhīma | 9.11: again both fall at once; 9.56–57 | the third time only one falls |
+| Bhīma's reckoning | 32.29–44 at the lake | 55.15–34 at the ring (half in the same words) | one speech in the film, at the ring; at the lake one line |
+| "I have stood on the heads of my enemies" | to Kṛṣṇa (60.47) | to Sañjaya (63.18) | the first time proud, the second time as a message to his parents |
+| "Who has a better end than I?" | 60.47–49 | 63.19–25 | same Hindi |
+| "Without killing all the Pāñcālas I shall not take off my mail" | Droṇa, 7.126.32 (2B, E42) | his son, 9.29.21 | same Hindi; same clasp of the same kind of mail |
+| "Below the navel" | Rāma (59.5–6) | Duryodhana (60.27–28) | |
+| Ten deaths | shown in 2A, 2B, 3A | the king's list (60.29–37) | silent finished shots |
+| Dharma and victory | Gāndhārī in the hall (2A) | Kṛṣṇa says it back to her (62.58) | she answers "So it is" |
+
+## 34. Arrays and pacts
+
+| When | Kurus | Pāṇḍavas | CE |
+|---|---|---|---|
+| morning | *sarvatobhadra* ("good on all sides"): Śalya the mouth with the Madras and Karṇa's sons; Kṛtavarman left with Trigarta; Gautama right with Śakas and Yavanas; Aśvatthāman behind with Kāmbojas; Duryodhana in the middle; Śakuni with the horse | three parts: Dhṛṣṭadyumna, Śikhaṇḍin and Sātyaki run at Śalya's army; the king himself at Śalya | 7.17–32 |
+| the pact | "nobody fights the Pāṇḍavas alone … whoever does, or leaves one who fights, has the five sins" (7.8–9) | | broken before noon: 700 Madras run out against the king's order (17) |
+| the second pact | | "each of us alone; if one falls, the kingdom is yours" (31.25–26, 53) | 31–32 |
+
+## 35. Crowds
+
+| Kit | CE | Cards |
+|---|---|---|
+| Eleven armies bathe in red water | 4.49 | SH-01-09 |
+| The seven hundred Madras: "What will become of us?" | 17 | SH-01-24 |
+| The twenty-one thousand on foot, in the clothes of all lands | 18.37–47 | SH-01-26 |
+| Men who fight with fists and feet, because the weapons are used up | 22.85 | SH-01-31 |
+| Badly hurt men who say what they think of kings | 24.38–39 | SH-02-06 |
+| The ring of seated kings | 54.40–42 | SH-04-02 |
+| The dancers with cloths | 60.4 | SH-04-16 |
+| Women, beds, shepherds | 28.63–74 | SH-02-18 |
+| Those who hear the lament and run "to the ten quarters" | 63.40 | SH-04-30 |
+
+## 36. One thing for each stretch of time
+
+| When | The one thing | Action idea [DESIGN on CE facts] |
+|---|---|---|
+| evening 17 | a road somebody else has built | he answers an old teacher without shouting |
+| night | red water; two sleeps | |
+| dawn | a furrow on a banner | a sower's sign in front of the last army |
+| morning | two maces fall at once | the lesson |
+| **noon** | **a hand that lets go** | |
+| after noon | an elephant, an open field, men on foot | |
+| the red dust | shapes | three minutes: only voices call names |
+| early afternoon | one sentence said eight times | he is not proud; he is tired |
+| | eight small pictures | |
+| afternoon | an uncle remembers Vidura | no music |
+| | a man with a mace walks away | Sañjaya cannot speak |
+| | a lake like stone | |
+| later | "Is he a king? He hides!" – "I wanted to breathe" | the best talk of the film |
+| | a gold mail, tied by himself | |
+| late | a white giant asks everybody how they are | |
+| the day's end | a hand on a thigh | |
+| | flowers, twice | |
+| | a white one and a dark one, arms round each other | |
+| sunset | a car sits down as ash; women on the road | |
+| night | a hand; a cloth; "Guard the Pāṇḍavas!" | |
+| | a jar | |
+
+## 37. New establishing plates
+
+The treeless slope at evening with the whole army; the red river; the plain at first twilight with gaps; the plain at noon with one spear hole; the plain under red dust; K52 at five hours; the lake alive, stiff, broken, empty; the walk to the west against the sun; the ring from above (once); the ring from the ground, all the way round; the Oghavatī standing still and turning; the empty camp; the road of the women; Hāstinapura by night with one car going in; the river road at three stations (film: one).
+
+## 38. Build order (goes on from §29)
+
+36. **The lake** (`03` §37): a real, dark, shallow lake; the stiff surface is a sheet of black glass on a tank of ten by ten metres, the break is real water and one shot.
+37. **Three maces** and their doubles (steel, wood, rubber): two actors train eight months; the names of the ways (56.17–19) are the choreographer's list.
+38. **DUR_L → DUR_G → DUR_X**: three looks, one day of light, shot in order.
+39. **The spear** and the ring in the dust.
+40. **The ring**: thirty kings with faces; everybody sits. One day only for K47 (the thigh), with the lens and height of the 1A plate.
+41. **The ash of the car**: a second CHR_ARJUNA of thin burnt wood that sinks by its own weight; no effect before that is tried.
+42. **The hand of the blind king** (62.36): two old hands, one dark and one pale; rehearse without words.
+43. **K52**: one crane point, marked on the ground, used from 2A to 3B.
+44. The river road: a real river, twenty stations, for the series; ten seconds for the film.

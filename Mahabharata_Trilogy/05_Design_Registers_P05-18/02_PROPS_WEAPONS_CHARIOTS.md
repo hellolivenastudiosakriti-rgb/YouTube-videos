@@ -1,11 +1,11 @@
-# 02 · Props, weapons, chariots, banners · Parvas 5–8, Films 2A, 2B and 3A
+# 02 · Props, weapons, chariots, banners · Parvas 5–9, Films 2A, 2B and 3A
 
 What this file is for: every object of the Udyoga that must look the same each time it is on screen. Objects that already have a sheet in `../05_Design_Registers_P01-04/02_PROPS_WEAPONS_CHARIOTS.md` keep it; here only what this parva adds.
 
 Marks: **CE** = said by the verse. **[DESIGN]** = our choice where the CE is silent. **NOT CE** = star or Appendix passage, or later tradition: do not design it. Keyword list of all cards: `generated/P05_G3_PROP_REUSE.md`.
 
 
-**Four parts:** Part I is Parva 5 (Udyoga) and Part II is Parva 6 (Bhīṣma): Film 2A. Part III is Parva 7 (Droṇa): Film 2B. Part IV is Parva 8 (Karṇa): Film 3A.
+**Five parts:** Part I is Parva 5 (Udyoga) and Part II is Parva 6 (Bhīṣma): Film 2A. Part III is Parva 7 (Droṇa): Film 2B. Part IV is Parva 8 (Karṇa) and Part V is Parva 9 (Śalya): Film 3A.
 
 ---
 
@@ -452,3 +452,109 @@ The CE undresses the kings in this parva. One prop department, one table:
 - No necklace of Kuntī, no letter, no sign by which anybody could know him. The feet are Yudhiṣṭhira's own thought, told later (12.1.41–42).
 - No armour of birth and no scar on his ears: whole and bare since 3.294.31–32. The earrings of this parva are gold and hang on the ear like anybody's.
 - Kṛṣṇa has no flute and no peacock feather on any day of the war.
+
+---
+
+# PART V · Parva 9 (Śalya), Film 3A
+
+Generated list with every card: `generated/P09_G3_PROP_REUSE.md` (28 props). Section numbers go on from Part IV. Part IV was about two cars. **This parva is about what is left when the cars are gone: three maces, one spear, a borrowed coat of gold, a jar.**
+
+## 29. The three maces
+
+| | Bhīma's | Śalya's | Duryodhana's |
+|---|---|---|---|
+| Kept until now as | the mace of Maya's hall (2.3), the lotus lake and Kubera (3.157–158) | the mace of day eleven (7.14; 2B, E05) | on his shoulder in 2A and 2B |
+| What the CE says here | like Yama's rod, like the lifted night of death; bound with gold bands; in a sling; all iron, hard as vajra; smeared with sandal and aloe; **a hundred bells**; like a snake that has cast its skin; vajra, jewels, gems; **eight edges** (10.42–50); heavier than his enemy's by half (32.17) | all iron (11.1), bands of gold like fire (11.10) | **mountain-iron**, gold rings, heavy (31.35–37) |
+| Its story | he challenged Kubera with it on Kailāsa; with it he killed Guhyakas for the mandāra flowers, "to please Draupadī" (10.48–49) | nobody but Rāma and Bhīma can bear it (11.6–7) | **thirteen years of practice on a man of iron** (32.4; 57.16) |
+| How it sounds [DESIGN] | bells, then iron | iron alone, low | nothing before the blow: he oils the rings |
+| Its last blow | the thighs (57.43–44) | day eighteen, morning: both fall at once (11.23) | Bhīma's temple (56.57–59), chest, mail (56.64); then it lies beside him |
+
+**The knot of the edges.** Six edges at 5.50.24, 28 and 7.109.10, eight at 10.50. The prop has eight flat faces of which two are worn smooth: anyone who counts finds six or eight [DESIGN]. Nobody counts aloud.
+
+**How to film iron.** Three rules: (1) a mace is never swung fast at the start: the man goes round it, not it round the man; (2) after every blow the hands hurt: we see it in the fingers; (3) the big sound comes half a second late, from the ground.
+
+**What the two maces do before the duel** is taught by the first fight (11): distance, circle, both can fall, both can get up. Ninety seconds. The audience must understand the last duel without one word of explanation.
+
+## 30. The spear: PR_TVASHTRI_SPEAR (16.38–49)
+
+| Moment | CE | Film |
+|---|---|---|
+| Where it was | the sons of Pāṇḍu honoured it "with care", with scents, garlands, **the best seat, drink and food** (16.43, sense) | in 1B and 2A a long thing in cloth lay on the best seat of their tent: a bowl of food before it. **We never asked** [DESIGN; plant it in the re-edit, or show it once in SH-01-11] |
+| Who made it | Tvaṣṭṛ, with vows, for Īśāna (16.44–45) | Śalya's own word for it does not exist: nobody explains it on the field |
+| Look | a jewelled gold staff, coral and gems, bells, pennons, beryl (16.38, 40, 45) | slim, not big. In his fine hand it looks like something from a shrine |
+| Its nature | like the night of death with a noose in her hand; like Yama's nurse; it ends the haters of Brahman (16.42, 45) | the bells ring once when he lifts it, and then no more |
+| The throw | "You there, you are killed!"; the arm out, the fine hand open, as if dancing with anger (16.47) | from the side; the hand stays open in the air after the spear has gone |
+| The end | through the mail and the white broad breast, **into the earth as if into water, without sticking** (16.49) | it goes under and is not seen again. A ring runs through the dust as on a pond |
+
+## 31. The coat of an enemy: PR_GOLD_MAIL (31.52–55)
+
+"Put on armour, hero, and tie up your hair; and whatever else you do not have, take that too" (31.52). He takes a gold mail and a fine helmet worked with gold (31.54), and shines "like the golden king of mountains" (31.55; 54.15).
+
+- **Whose is it?** The CE does not say. [DESIGN]: Yudhiṣṭhira's own second mail, brought by a servant: his first gold mail lies on the field of day 17 (8.33.29). For one hour the two cousins have worn the same gold.
+- It is a hand too narrow for him. He breathes in and laces it himself: no Droṇa ties it any more (7.69.35–40; the white cord of 2B).
+- **The coats of Duryodhana, one shelf:** the jewelled mail that turns arrows (7.69) → Droṇa's knot undone, an ordinary mail, split by a spear (8.20.30) → bronze, dropped on the way to the lake → nothing → **gold from Yudhiṣṭhira** → the same gold, grey with dust.
+
+## 32. Three umbrellas
+
+| When | CE | What we see |
+|---|---|---|
+| After noon | on an elephant like a mountain, an umbrella over him, yak tails (17.2) | white, high, clean; he calls "Do not go!", and nobody listens |
+| Afternoon | "where that great umbrella shines like the full moon" (23.4); on a horse, the umbrella held over him, looking about again and again (26.7) | one bearer on foot, out of breath, runs beside the horse |
+| Night | **"Where is your spotless umbrella, where is the fan, king?"** (64.17) | nothing over him. The sky |
+
+Between the second and the third the bearer is gone. Not shown how.
+
+## 33. Banners and cars
+
+| Whose | CE | Verse |
+|---|---|---|
+| Śalya's | **the furrow** (*sītā*) stands on the car and makes it beautiful; Sindhu horses; a many-coloured bow | 9.7.20–21 |
+| its fall | Yudhiṣṭhira shoots the top of the banner off: it falls like the peak of a mountain | 9.11.56–57 |
+| Bhīma's | the gold lion with its net of bells falls **ringing** | 9.15.38–39 |
+| Yudhiṣṭhira's car | he drives the ivory-white horses himself; his driver falls (Kṛpa's arrow), then the four horses (Śalya's); he stands on a car that does not move and wishes for a spear | 9.15.46; 9.16.23–24, 36 |
+| Aśvatthāman's | white horses, as Arjuna's; taken from him; he climbs on the car of the dead Suratha | 9.13.21–27, 41 |
+| Duryodhana's | driver, horses run away with the car (morning); four horses and driver killed (afternoon): **car → horse → feet** | 9.15.42–43; 9.24.20–21; 9.28.24–25 |
+| **Arjuna's car** | Gāṇḍīva and the two quivers are taken down first; Arjuna gets down before Kṛṣṇa, for the first time; the reins are let go; **the ape is gone**; it blazes up and falls to ash with yoke and pole | 9.61.9–14 |
+| Kṛṣṇa's own car | Sainya and Sugrīva, Dāruka: to Hāstinapura and back in one night | 9.61.38–39; 9.62.29–32, 70–72 |
+
+→ **CHR_ARJUNA ends here.** Built for 1A (Khāṇḍava), it has been on screen in five films. Give it eight seconds of its own before: the empty seats, the scratched rail where Kṛṣṇa's foot stood, the place where the diadem fell. After the fire: a grey car-shaped heap, which the evening wind levels.
+→ The four white horses. The CE says the car fell "with its horses" (61.14); Arjuna drives white horses again at 10.12.25 and 14.72. In the film Kṛṣṇa takes the harness off the four before he gets down and lays his hand on each neck [BRIDGE]. The fire takes wood, leather, cloth. No animal burns.
+
+## 34. Water
+
+| Water | CE | Film |
+|---|---|---|
+| the red Sarasvatī | they drink, they bathe (4.49) | eleven armies' last bath: red water on tired faces |
+| water for horses and men between two battles | 24.11–12 | wordless, SH-02-04 |
+| **the lake made stiff** | 28.52; 29.7, 54, 61 | black glass; nobody touches it but he |
+| what runs from him | blood and water: "a mountain that runs with streams" (31.46) | drops on the gold rings of the mace |
+| sprinkled, sipped | Kṛṣṇa washes his eyes and sips by the rule (62.37) | in the king's room, from a plain bowl |
+| **one jar** | "Teacher, quickly bring a jar full of water" (64.36) | clay; a crack in the rim; Kṛpa goes out of the picture and comes back |
+
+**The five consecrations:** jars of gold and earth, horns, gems (Bhīṣma 5.153; Droṇa 7.5; Karṇa 8.6); Śalya "by the rule, with joy" (9.6.5) on the bare slope; Aśvatthāman from one jar (9.64.40). Same lens, same height every time. **Behind the head we see fewer people each time: at the fifth, night.**
+
+## 35. Small things that carry a scene
+
+| Thing | CE | Where |
+|---|---|---|
+| Loads of meat on a pole | "this dry, wearying meat" (29.22, 33–34) | SH-02-21: they first say it is not worth carrying, then pick it up and take it along |
+| Sañjaya's sword, his old mail | he fights "with four others" (24.47) | SH-02-07: a coat too big, out of an old man's chest [DESIGN] |
+| The rope | "took me alive" (24.51); "he has caught Sañjaya" (26.3) | tied behind Sātyaki's car [DESIGN]; at 28.38 Sātyaki unties it himself |
+| The white beds of the queens | carried by door-keepers with canes (28.69) | on the road: beds that walk |
+| The upper cloths | the winners wave them (60.4) | the Somakas' cloths of 67.28 (8), the same movement: this time Kṛṣṇa says "enough" (60.18–22) |
+| Rāma's plough | (59.7) | on the ground beside him as he sits; he lifts it with one arm |
+| The treasure of the camp | silver, gold, gems, cloths, slaves (61.31–33) | sound of chests in the next tent, while four men look at the ash |
+| The cloth before Gāndhārī's face | (62.64) | a second cloth over the bandage: **she shuts out even what she cannot see** |
+| Dust | hair, arms, face (63.4–6; 64.7, 12) | the last costume |
+
+## 36. Told in this parva, not in the picture
+
+| Thing | CE | Rule |
+|---|---|---|
+| The dice | Sahadeva: "how you were glad, fool, when you played" (27.47); Kṛṣṇa: "this is the dice game again" (32.7) | no dice are shown in the whole parva. Śakuni's pouch is closed |
+| The needle | "what the point of a needle holds up of the ground" (30.59–60) | words only; 2A (C16) has given the picture |
+| Ten shots of older films | Duryodhana's charge-sheet (60.27–38) | one silent finished shot for each item: Bhīṣma, Droṇa, Ghaṭotkaca, Bhūriśravas, Karṇa |
+
+## 37. NOT CE for this parva
+
+A lamp, a cave, a ladder in the lake · Śakuni's limp, dice of bones, a family starved in prison · Kṛṣṇa slapping his thigh · "the left thigh" at 57.18 (the CE says *his thigh*) · Gāndhārī opening her cloth to make her son's body hard, a leaf round his waist · Yudhiṣṭhira's spear given by Śiva himself · Rāma choosing the place (*0313) · the covered sun in the king's list (*0364) · Jayantī (*0380) · "tonight the Pāṇḍavas" (*0401) · Sahadeva finding the hour of death for Duryodhana · a wreath of victory from Draupadī.

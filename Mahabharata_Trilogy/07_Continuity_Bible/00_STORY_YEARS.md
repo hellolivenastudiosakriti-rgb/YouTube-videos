@@ -376,7 +376,8 @@ C01 is a cold open taken from Parva 6 and stands before the Udyoga scenes; the c
 |---|---|---|
 | Droṇa in command, days 11 to 15 (Film 2B): 7.1–7.173. The CE gives no date, only hours; five days and one whole night | 55 | after the thirteenth year; the cold half of the year (7.57.13; 7.61.46; 7.121.15) |
 | Karṇa in command, days 16 and 17: 8.1–8.69. Two days and the nights before them. "Today it is seventeen days" (8.51.2); he dies in the late afternoon of day 17 (8.66.40; 8.67.33) | 55 | the same |
-| Śalya in command, day 18; the lake; the night; the last journey of the dead | 55 | the same |
+| Śalya in command, day 18: 9.1–9.64. The evening before on the red river (9.3–9.6); Śalya falls at noon (9.1.10; 9.18.4); the lake; the duel in the afternoon (9.1.12; 9.56.34); evening (9.60.63); one jar of water at night (9.64.36–43). Rāma was away forty-two days (9.33.5) | 55 | the same |
+| the night of the raid; the last journey of the dead | 55 | the same |
 | Parikṣit is born; the horse sacrifice | 55 to 57 | |
 | Dhṛtarāṣṭra, Gāndhārī, Kuntī and Vidura go to the forest | 70 | CE 31 |
 | The forest fire | 73 | |
@@ -422,3 +423,11 @@ Leave these open. Never "solve" one on screen.
 | Karṇa's son Suṣeṇa falls at noon and is named again in the afternoon | 8.53.10–11 against 8.60.4–6; 8.65.28 | Chapter 53 stands. The later arrows go to other men of the line |
 | Which son of Draupadī has which name | Arjuna's son: Śrutakarman 1.213.76, Śrutakīrti 1.57.102; Sahadeva's: Śrutasena 1.57.103, 1.213.73; in Parva 8 the fifth is Śrutakīrti (8.18.36; 8.33.44) | One face each, no name spoken on the field: "Nakula's son", "Arjuna's son" |
 | Did Bhīma drink? | Sañjaya and Bhīma's own shout: 8.61.6–10. Bhīma to Gāndhārī: it did not pass his teeth: 11.14.15 | 3A shows only the faces of the men who look; 3B lets him say it |
+| Karṇa's sons die twice | 8.32.49–50 and 8.53.10–11 (Satyasena, Suṣeṇa) against 9.9.17–49 (Citrasena, Satyasena, Suṣeṇa, killed by Nakula) | The faces SHN_K and STS_K are gone after day 17. On day 18 Nakula fights three young men "of Karṇa's line": no name, no face |
+| Men who fall again on day 18 | Durmarṣaṇa 7.110 and 8.5.88 against 9.25; Sudarśana 7.102.99 against 9.25–9.26 | No name is called on the field on day 18. Bhīma says only a number |
+| Sunset before the afternoon | the women leave and Yuyutsu enters the city at sunset (9.28.62, 82); the duel is "when the day was turned" (9.1.12; 9.56.34) and is told later | The film orders by light: duel, then the road, then the city. 9.28.62–92 is cut after 9.60 |
+| How many edges has Bhīma's mace? | six: 5.50.24, 28; 7.109.10. Eight: 9.10.50 | One prop with eight faces, two of them worn smooth. Nobody counts aloud |
+| Is it the same banyan? | three men rest under one by day (9.29.63); at evening they come to one with a thousand branches (10.1.21) | The tree is planted in a wide shot; nobody says that it is the same |
+| The seer sees everything and is taken prisoner | Vyāsa's gift (6.2.10–12) against 9.24.46–51 and 9.28.35–40 | Both stay: Vyāsa had also said "he will come out of this war alive" (6.2.12), and at 9.28.37 he comes himself to keep his word. He sees what others cannot, and he is a man whom somebody can bind. After the king's death the gift is gone (10.9.58) |
+| Under which star did Rāma leave? | Maitra (9.33.5: Puṣya going, Śravaṇa coming back) against 9.34.12 | No star is named in the picture; only "forty-two days" |
+| Arjuna's white horses after the fire | the car burns "with its horses" (9.61.14, sense); he drives white horses at 10.12 and 14.72 | Kṛṣṇa takes the harness off before he gets down; no animal burns [BRIDGE] |

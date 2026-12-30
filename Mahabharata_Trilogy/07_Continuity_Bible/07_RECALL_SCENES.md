@@ -141,7 +141,7 @@ CE verses in the last column are the later places that speak of the moment.
 | P2C06S41-05 | a hand with bangles on the back of Gāṇḍīva | ARJ_Q | 17.1.36–40 (Agni asks for the bow back) |
 | P2C06S45-04 | the bow strung in one pull | ARJ_X, UTR_C | 16.8 (it will hardly bend) |
 | P2C06S49-05 | from straight above: six chariots in a ring, a round piece of empty ground in the middle | DRO_D, DUR_V, BHS_V, KRN_E, ASW_B, KRP_B | **7.45.19; 7.46.4** (Film 2B: six chariots round Abhimanyu; Droṇa, Kṛpa, Karṇa, Aśvatthāman are the same men). The SAME lens, height and ring; only the middle is not empty |
-| P2C06S50-04 | "Gāṇḍīva does not throw dice"; fingers stop in the pouch | ASW_B, SHK_B | 5.140.7–15 (Kṛṣṇa to Karṇa: "no tretā, no kṛta, no dvāpara"); 9.27 (Śakuni's last day) |
+| P2C06S50-04 | "Gāṇḍīva does not throw dice"; fingers stop in the pouch | ASW_B, SHK_B | 5.140.7–15 (Kṛṣṇa to Karṇa: "no tretā, no kṛta, no dvāpara"); 9.27.47 (Sahadeva: "when you were glad, fool, throwing the dice in the hall"; the pouch stays shut) |
 | P2C06S52-04 | "I will not give the kingdom" | DUR_V | 5.125.24–26 (the needle's point) |
 | P2C06S54-01 | from behind two men on a chariot, between the horses' ears: the whole Kuru army; "hold the horses, while I look" | ARJ_X, UTR_C | **6.23.21–22** (Film 2A: "place my chariot between the two armies"). The SAME lens, height and place of the two men; only the charioteer is another |
 | P2C06S57-03 | "go round him": the golden water-pot, a white head | ARJ_X, KRP_B, DRO_D | 7.66.31–33 (he goes round Droṇa: "you are my guru, not my enemy") |
@@ -157,7 +157,7 @@ CE verses in the last column are the later places that speak of the moment.
 | P2C06S76-07 | Aśvatthāman, asleep on his feet, empty-handed; the jewel on his brow; a hand that takes only a cloth | UTR_C, ASW_B | **10.5.9** (Kṛpa: "to kill the sleeping is not honoured in this world") and **10.8** (he does it). Same lens, same side of his face |
 | P2C06S77-02 | "bind him!" | DUR_V, BHS_V | 5.128.4–8 (he wants to bind Kṛṣṇa); same voice, same hand |
 | P2C06S77-03 | "Bībhatsu is not able to do a cruel thing" | BHS_V, ARJ_X | 6.94.9 (Bhīṣma tells Duryodhana of this day, and of the cloths); **9.30.31** (Yudhiṣṭhira at the lake: "where has that manliness of yours gone?", *kva te… kva ca*: the question of 4.61.20) |
-| P2C06S78-03 | a crown jumps off, turns in the sun, falls in flowers | DUR_V | 9.58.5 (Bhīma's foot) |
+| P2C06S78-03 | a crown jumps off, turns in the sun, falls in flowers | DUR_V | 9.56.65 (flowers fall on him, and he has no crown any more); 9.58.5 (Bhīma's foot on the hair he tied up himself) |
 | P2C06S82-02 | "you have heard of, or seen, the Pāṇḍava Yudhiṣṭhira" | YUD_F, VRT_A | 4.65.7–21 (B41, `P2C06S88-03`: the king is told who it is) |
 | P2C06S83-02 | one look, and she knows his mind | YUD_F, DRP_E | the answer to 4.15.34 (B28, "you do not know the time"); 4.65 (B41); Film 2A, whenever the two decide something without a word. LOCKED |
 | P2C06S84-07 | kohl-lined eyes stop at a vessel of pink water | ARJ_G, YUD_F | 4.65–4.66 (B41, `P2C06S88-02`: he smiles) |
@@ -621,6 +621,50 @@ This table was the plan. **What was really cut in is in §3** (the rows `P2C07` 
 | 8.69.29–31 | Yudhiṣṭhira | the feet of an unknown man | his eye goes to the feet and stays [BRIDGE]. He says only in 12.1.41–42 what he saw in the hall | seed for 3B |
 
 **Pictures of Parva 8 that later films need** (shot numbers when they are filmed): the hand on the shoulder and the turned face (11.27; 12.1) · the feet in the dust (12.1.41) · Kṛṣṇa's silent face at 8.63.82 (11.27) · Bhīma before the turned faces (11.14.14–18) · the refused hand of Aśvatthāman (10.1–10.3) · the staging of 8.42.38–45 (10.8.13–21) · the last shot of each son of Draupadī (10.8.44–57; 10.11) · the open wheel hole (11.21; 12.1) · the empty place behind the car · the white cloth.
+
+## 4E. Film 3A, Parva 9: who remembers what, and which old shot is used
+
+*(Made before the scenes are written. What the finished chapters really do will stand in §3, "Film 3A".)*
+
+**The rule: this parva is the bill, and the CE itself reads it out** (9.4.7–20; 9.31.51; 9.32.29–44; 9.55.15–34; 9.60.27–46). So we do not remind anybody. Three places only get old pictures: the charge-sheet of the man in the dust (9.60.27–38, silent finished shots), the opened eyes at noon (one close-up), and the empty plain. Everything else is a match, or only the same Hindi.
+
+| SPOKEN IN | BY | OLD MOMENT | WHAT WE CUT IN | RULE |
+|---|---|---|---|---|
+| 9.4.7–19 | Duryodhana | the dice; the envoy deceived; what Kṛṣṇā wailed in the hall | nothing: his calm face. Then new: a woman's hand on bare earth | R6 |
+| 9.4.42; 9.60.47 | Duryodhana | those who went before him | nothing | R6 |
+| 9.6.5 | — | the water of the command (5.153; 7.5; 8.6) | the lens of `P1C04S06-01`, as in 8.6: behind this head there is only sky | match |
+| 9.11.1–24 | — | the mace fight of day eleven (7.14) | the lens of `P3C04S19-07`: again both fall in one moment | match, LOCKED |
+| **9.16.38–39** | — | the king who covered his face so that he should not burn the people (2.71.3, 11) | `P1C07S32-05`, one second; then the same size and height, and the lids go up | **R1 + match, LOCKED. The strongest cut of the parva** |
+| 9.23.23–30 | Sañjaya | the men because of whom it could have stopped | one dead face for each of the eight verses, a finished still | R1, one second each |
+| 9.27.31–32 | Śakuni | Vidura's word in the hall (2.55–2.57) | nothing: `P1C07S08` only as a voice that he does not finish hearing [DESIGN] | R6 |
+| 9.27.44–49 | Sahadeva | the raised arm (2.68.37–41) | the lens and height of `P1C07S30-02`; the arm | match |
+| 9.28.14–16 | — | eleven armies on this plain (6.17–6.23) | the place and height of `P2C08S42-07` and `P2C08S47-07`: nothing in them. One turn of the camera | match, LOCKED |
+| 9.28.24–25 | — | golden lamps on every side (6.93) | nothing: his own shadow. `P3C02S43-03` is the other half of this walk | contrast |
+| 9.28.52; 9.29.7; 9.30.2–6 | — | the wheel on the water (5.60.14) | the framing of `P2C07S43-03`: he has made his boast true, and it hides him | match, LOCKED |
+| 9.29.21 | Aśvatthāman | his father: "without killing all the Pāñcālas I shall not loosen my mail" (7.126.32) | nothing: the same Hindi, the same hand on the same clasp (`P3C05S74`) | R6 |
+| 9.30.59–60 | Yudhiṣṭhira | the point of a needle (5.125.26) | nothing: the same two fingers beside the eye as in `P2C07S68-08`, now his | match |
+| 9.31.41 | — | palm strikes palm (3.227.24) | the sound of `P2C04S25-06`, dry like dice; this time he hears it from the water | match |
+| 9.31.51 | Yudhiṣṭhira | many killed Abhimanyu | nothing: one breath between two sentences | R6 |
+| 9.31.52–55 | — | Droṇa ties the white cord (7.69) | the lens of `P3C05S29-07`: his own two hands | match |
+| 9.32.4 | Kṛṣṇa | — | **new film:** the iron man in the courtyard, a boy with oil. It returns at 11.11.15–27 | new, LOCKED for 3B |
+| 9.32.7 | Kṛṣṇa | "this is the dice game again" | nothing. Yudhiṣṭhira's hand closes [BRIDGE] | R6 |
+| 9.32.37–44; 9.55.28–34 | Bhīma | everything, from the poison on | nothing: a list, spoken low; at the ring, once | R6 |
+| 9.54.40–42 | — | the ring of kings (2.60; 8.63.25–27) | the height of the seated eye, `P1C07S10`–`P1C07S15`; this time all the way round, and one empty place | match, LOCKED |
+| 9.56.65; 9.60.51 | — | the petal in the palm (3.240) | nothing at the first rain; at the second a petal lies in his open hand (`P2C04S38-05`) [DESIGN] | match |
+| **9.57.18** | — | a hand on a thigh (2.63.12; 3.11.28; 5.103.37) | the lens, height and length of `P1C07S19-02`, `P2C01S12-03`, `P2C07S65-03`. **No recall: the hand is Arjuna's** | match, LOCKED |
+| 9.57.44 | — | Maitreya's word (3.11.34); the vow (2.63.14) | nothing: his face, then a sound that comes half a second late | — |
+| 9.58.4–7 | Bhīma | "Cow! Cow!" (2.68.19) | nothing: the rhythm of `P1C07S29-04`; it is not funny | R6 |
+| 9.58.5, 12 | — | his foot on the head, sworn at the door (2.68.28) | nothing: `P1C07S30-02` is the promise, this is the thing | contrast |
+| 9.58.18 | — | "two eyes full of tears" (6.115.37) | nothing: the same Hindi in the narration | R6 |
+| **9.60.27–38** | Duryodhana | Bhīṣma, Droṇa, Ghaṭotkaca, Bhūriśravas, Karṇa | one silent finished shot for each, in his order: Bhīṣma `P3C03S11-05`; Droṇa `P3C05S112-06`; the spear `P3C05S89-10`; Bhūriśravas `P3C05S64-05`; Karṇa's is from 3A itself. **Not the sun: his CE list does not name it (*0364)** | R1 |
+| 9.60.39–46 | Kṛṣṇa | poison, the lac house, the hall; one boy, many men | `P3C04S78-01`: the boy from above, small. Two seconds; the only one in the answer | R1 |
+| 9.61.8–14 | — | the car given at Khāṇḍava (1.216) | nothing: eight seconds for the empty seats | — |
+| 9.61.23–24 | Kṛṣṇa | "he is to be guarded" | nothing: we never filmed that hour; Yudhiṣṭhira remembers it with his hair on end | R6 |
+| 9.62.36 | — | the blind king's hand | the nearness of `P3C02S56-03`: a hand in a hand | match |
+| 9.62.58 | Kṛṣṇa to Gāndhārī | her own sentence in the hall (5.146.16; told again 11.13.9; 11.17.6) | nothing: the same Hindi, given back to her | R6 |
+| 9.64.36–40 | — | the four consecrations | the lens of 9.6.5 once more; clay, night, three men | match |
+
+**Pictures of Parva 9 that later films need** (shot numbers when they are filmed): the iron man (11.11) · the man in gold and dust (10.9; 11.17) · the boys at the tent door in the evening light (10.8) · seven people going out of the light of the fires (10.10) · Kṛṣṇa's face turned to the dark camp (10.8; 14; 16) · the blind king's hand (11.11) · Rāma driving away (16.4) · the ash in the shape of a car (16.8: the bow that can hardly be strung) · the queens' road (11.9–11.10) · Yudhiṣṭhira's opened eyes (11.15; 12.1) · the cracked jar.
 
 ## 5. Before you shoot a return to an old place: the list
 

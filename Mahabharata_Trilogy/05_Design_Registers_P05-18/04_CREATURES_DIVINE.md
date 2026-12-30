@@ -1,9 +1,9 @@
-# 04 · Horses, divine beings, creatures and omens · Parvas 5–8, Films 2A, 2B and 3A
+# 04 · Horses, divine beings, creatures and omens · Parvas 5–9, Films 2A, 2B and 3A
 
 What this file is for: everything that is not a plain human being, with the CE words that fix its look. Beings that already have a sheet in `../05_Design_Registers_P01-04/04_CREATURES_DIVINE.md` keep it.
 
 
-**Four parts:** Part I is Parva 5 (Udyoga) and Part II is Parva 6 (Bhīṣma): Film 2A. Part III is Parva 7 (Droṇa): Film 2B. Part IV is Parva 8 (Karṇa): Film 3A.
+**Five parts:** Part I is Parva 5 (Udyoga) and Part II is Parva 6 (Bhīṣma): Film 2A. Part III is Parva 7 (Droṇa): Film 2B. Part IV is Parva 8 (Karṇa) and Part V is Parva 9 (Śalya): Film 3A.
 
 ---
 
@@ -349,3 +349,63 @@ And one tale: when the Great Lord mounts the car of the gods, the horses "went t
 | E20 After him | 68.47–50 | rivers stand still; a dim sun goes down; a planet, slanting, the colour of fire and sun, "son of Yama"; the sky cracks; the earth roars; quarters with smoke; the seas stir; Jupiter presses Rohiṇī; no quarter can be known; a meteor | KA-09-15 |
 
 **Restraint.** E17: only the horses and the shaking banners are seen in full. E18 is all in Śalya's words: he is the one who frightens. E19 is the only good omen of the film. E20: **the rivers stand still** in one long shot of the Hiraṇvatī, and one planet nobody has seen before.
+
+---
+
+# PART V · Parva 9 (Śalya), Film 3A
+
+## Z. Horses
+
+| Team | CE | Rule |
+|---|---|---|
+| **Yudhiṣṭhira's: CR_HORSE_YUDHISHTHIRA** | ivory-white, "swift as mind" (9.15.46); ivory-white with black tails (8.69.26); in 7.22 "gold-covered" | he drives them himself against Śalya. They fall at 16.24, with the driver. **Four horses the audience has known since 2B: give each a name before noon** [the names: DESIGN] |
+| Śalya's | of Sindhu (7.21), fast as Garuḍa or the wind (16.4) | dark bay, small heads. The man who knows horses best (8.22.54–56) looks at them last |
+| Arjuna's white four | (9.23.52; 61.8–14) | see `02` §33: no animal burns |
+| Aśvatthāman's | white too (13.21) | "white horses here, white horses there": the last fight of two pupils |
+| Śakuni's riders' | ten thousand (22.29), six thousand (22.55), seven hundred (23.1) | one herd, thinner each time |
+| Duryodhana's last horse | he climbs on it when the car is lost (24.21), leaves it dead (28.24) | no harness of a king: a rider's horse from Gāndhāra [DESIGN] |
+| Sainya and Sugrīva | Kṛṣṇa's (61.39) | to Hāstinapura and back in a night; the only fast ride of the last hour |
+| The horses of the three | unharnessed under the banyan (29.66) | they stand with their heads down; at night they will be needed once more |
+| Mules | the women's cars (28.70) | bells taken off [DESIGN] |
+
+**Water for horses.** 24.11: some, between two attacks, give the beasts water and speak to them. Three seconds, close, in the wordless scene. It answers 7.75 (the pool of arrows).
+
+## AA. Elephants
+
+- **CR_ELEPHANT_SHALVA** (19.1–25): "of the great Bhadra breed", like Airāvata, like a mountain, dressed by men who know the books, always honoured by Duryodhana, always ridden in battle (19.2–3). He lifts a car with its horses in his trunk and breaks it on the ground (19.17). He falls "like a mountain peak struck by the bolt". [DESIGN]: very old, one tusk short, a gold net. **He is the last great elephant of the six films:** in 2A we counted thousands.
+- Duryodhana's, "like a mountain" (17.2). Three thousand round the five (24.23–33): "like planets in clouds": silhouettes, bells, dust.
+- No wound in close-up (17; 19; 24.29–31).
+
+## BB. Gods and voices
+
+| Who | CE | Rule |
+|---|---|---|
+| The crowds in the sky | praise the king as he walks (54.9); look on (56.8–9); **two rains of flowers, both for Duryodhana** (56.65; 60.51); go home talking about the battle (57.58–59) | never seen: flowers, a low murmur, a smell of rain. The petals of 56 and of 60 are the same flower, white, shot with the same lens |
+| "Good! Good!" | (60.52) | many voices, very soft, from no direction |
+| Vyāsa | comes, says one sentence, is gone (28.37); sits in the king's house (62.34, 71) | VYA_B; no light, no magic: an old man who is suddenly there |
+| Maheśvara | in the oath of the spear: made "for Īśāna" (16.44) | nothing shown. Tomorrow night he stands at the gate (10.6) |
+| The Moon, Skanda, the Mothers, Varuṇa, Agni, Indra | Balarāma's road (34–53) | series 3A; sheets there |
+
+## CC. The people of the edges
+
+| Who | CE | Rule |
+|---|---|---|
+| Flesh-eaters | round the fallen king "as round the best of kings servants who want money" (64.7) | eyes in the grass, nothing else. The simile is said, not shown |
+| Jackals, birds | 17; 22; 55.12; 57.50 | far, one at a time |
+| Headless dancers (*kabandha*) | 57.53 | not shown |
+| Rākṣasas of the Sarasvatī, Śaṅkha-tree people, the companions of Skanda | 36.21–24; 42; 44–45 | series, with dignity: they are hungry, shy or proud, never ugly for a laugh |
+| Cārvāka | only a name (63.38) | plant: a wandering monk with three staves passes on the road of the women, asks nothing [DESIGN; he acts at 12.39] |
+
+## DD. The omen kit of this parva
+
+| Set | CE | Signs | Card |
+|---|---|---|---|
+| E21 Before Śalya's last fight | 10.14–16 | the earth moves with its hills and groans; meteors with staves and points "striking the sun's disc"; deer, buffaloes and birds pass the army on the left | SH-01-16 |
+| E22 When the Madras go | 17.30 | a great meteor through the middle of the sun's disc | SH-01-24 |
+| E23 Before Śakuni's end | 22.20–23 | the earth shakes; burning meteors; low winds full of gravel; **the elephants weep and tremble**; "not minding these signs, wishing to go to heaven, they stood" | SH-01-29 |
+| E24 As he calls Bhīma | 55.7–14 | wind and thunder; dust; darkness; bolts; **Rāhu swallows the sun out of season**; mountain tops fall; the wells rise; sounds without bodies | SH-04-03 |
+| E25 When he falls | 57.46–57 | a burning meteor; **rivers run against their stream**; a sound from inside the earth; "women were like men, and men like women"; the winners are troubled | SH-04-10 |
+
+**Restraint.** The sun is struck three times by meteors in one day and swallowed once. The film takes **one** thing from each set: E21 the animals that pass on the left; E22 nothing; E23 one elephant that weeps; E24 the wells that rise (a bucket that floats up by itself); E25 the river that stands still and turns. ⚠ E24's dark sun: a brown dimness for ten seconds, no black disc: the audience would think of the sun trick that the CE does not have.
+
+**The river pair.** E20: the rivers stand still for Karṇa (8.68.47). E25: they flow back for Duryodhana (57.55). Same bend of the same river, same camera, one evening later.

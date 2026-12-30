@@ -470,7 +470,7 @@ a forest lake with tall reed banks and a muddy shore, its surface unnaturally st
 ### `LOC_SAMANTAPANCHAKA` — location plate
 Trailer: TRL01S05-15
 ```text
-the holy ground of Kurukṣetra, "Prajāpati's northern altar": a vast level field of pale trampled earth for the mace duel, a ring of seated kings and chariots, old trees, five still dark pools beyond
+the holy ground of Kurukṣetra, "Prajāpati's northern altar", on the south bank of the Sarasvatī at a good ford, ground without salt: a level meadow of short grass with one very old, grown-over furrow across it, trampled pale by the mace duel; a ring of seated kings; old trees and five still dark pools far beyond
 ```
 
 ### `DHR_B` — धृतराष्ट्र · Rājā · 37–70

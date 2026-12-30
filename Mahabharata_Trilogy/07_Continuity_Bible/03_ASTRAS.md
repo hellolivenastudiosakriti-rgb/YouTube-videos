@@ -136,6 +136,22 @@ Two slots are closed here: the Bhārgava weapon and the serpent arrow; and the l
 
 **A knot, left open:** after 8.66.42 Karṇa still raises a brahma-weapon at 66.48 and 67.8. The CE says at 66.48 that he steadied himself "by force". On screen: he can still do it, but it costs him everything, and it is small.
 
+## 4E. What the Śalya Parva shows (Parva 9, read in full)
+
+**The parva almost without astras.** Three things only are more than iron, and none of them is thrown by a mantra into the sky. The words "brahma-weapon" are said once more, and only as an answer to the question why a car has burned.
+
+| WHAT | THE CE SAYS | LOCKED LOOK | LOCKED SOUND | WHERE |
+|---|---|---|---|---|
+| **the spear of Tvaṣṭṛ** | made with vows for Īśāna, honoured with food and drink; like the night of death with a noose in her hand (9.16.42–45); dreadful mantras spoken over it (16.46); through the white broad breast "into the earth as into water" (16.49) | slim, gold staff, coral, small bells. No fire on it [DESIGN; the CE says sparks, 16.41: we see them only in the eyes of the men who look]. It goes under without a mark; one ring runs through the dust as on a pond | the bells ring once, when he takes it from its cloth; then none | SH-01-22 |
+| **the water made stiff** | "he made the water stiff by *māyā*" (9.28.52; 9.29.54, 61); Kṛṣṇa: kill the man of māyā with māyā (9.30.6, sense) | the wind stops at the edge of the water and goes on in the reeds; a leaf that does not move; the hard face of `P2C07S43-03` | the sound of the shore without the water in it | SH-02-14 to 02-28 |
+| **the burning of the car** | burnt long ago by the weapons of Droṇa and Karṇa; it held because Kṛṣṇa sat on it; he lets it go (9.61.13, 18–19) | no explosion: a glow from inside the wood, as if it had been there for days; eight seconds; ash in the shape of a car | the bells of its nets, softer and softer; then the wind | SH-04-22 |
+
+**What this explains backwards.** Every brahma-weapon that met the car in 2B and 3A left a dark line in the wood that nobody looked at: from `P3C05` on keep one more black stripe on the rail after each of them [DESIGN; check when the shots are rendered]. **Not a trick of the last minute: the audience has seen the stripes.**
+
+**Rivers:** at Karṇa's death they stand still (8.68.47); when Duryodhana falls they run backwards (9.57.55). Same bend, same camera place. Neither of them is an astra.
+
+**The next one is the last.** At 9.64.35 a man without a chariot says "by every means". The two Brahmaśiras of §4 are one night away.
+
 ## 5. Loss of the astras
 
 At Dvārakā's end Arjuna can hardly string Gāṇḍīva and does not remember the astras (16.8.52–54, 63). Show this with the rules of §1 broken: he becomes still, and nothing comes. The quivers that never emptied are empty (16.8.59).

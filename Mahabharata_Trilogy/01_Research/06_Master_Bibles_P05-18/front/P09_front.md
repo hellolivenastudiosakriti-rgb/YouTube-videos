@@ -53,7 +53,7 @@
 **Lines to remember**
 - "**Medicine does not please a dying man**" (9.4.5 = 5.132.3).
 - "**They have built this road; it will be hard to walk later, when the crowd is on it**" (9.4.41).
-- "**And still the slaughter did not stop**" (9.23.23–30): Arjuna, nine times.
+- "**And still the slaughter did not stop**" (9.23.23–30): Arjuna, eight times.
 - "**It is like the cry of a bird**" (9.30.51): *śakuni*, bird, the uncle's name.
 - "**What a needle's point holds of the ground you would not give. How do you give the whole earth?**" (9.30.59–60).
 - "**The earth rose to meet him, as if from love**" (9.16.53): Śalya.

@@ -50,13 +50,18 @@ His kit grows in five steps. Never show a later step early.
 - **The last arrow** (8.67.16–18): *añjalika*, three cubits long, six feathers. See `03` §4D.
 - **The ape** roars on day 17 so that an army stands still (8.37.8–10), and leaps on the other banner (8.63.68). Until then he is cloth and gold.
 
+**What the Śalya Parva adds (Parva 9, read in full):**
+- **The hand on the thigh** (9.57.18): the sign to Bhīma is his, with his own hand, and only "his thigh" is said, not which. Kṛṣṇa's hands stay still.
+- **The end of the car** (9.61.8–19): bow and two quivers are lifted off first; he gets down, then Kṛṣṇa lets go the reins and gets down; the ape is no longer there; the car blazes up and is ash. He has other cars later (10.12; 14.72): **never this one, never this ape** (`CHR_ARJUNA` ends).
+- **What he still has:** Gāṇḍīva, the two quivers, Devadatta, the white cloth. The next time he is without a car of his own he will understand 9.61.18–19: it had held together only because Kṛṣṇa sat on it.
+
 ## 2. Bhīma
 
 | SINCE | FROM WHOM | WHAT | LOCKED LOOK | UNTIL |
 |---|---|---|---|---|
 | 1.123.40 | Droṇa's school | a plain training mace | wood and iron, short | 1.143 |
 | 1.190 | — | a plain iron mace | no gold [DESIGN] | 2.3.18 |
-| 2.3.18 | Maya, from Bindusaras | **the gold-dotted mace** | once King Yauvanāśva's; heavy, strong, "equal to a hundred thousand", dotted with gold (2.3.5–6) and bound with gold plates (3.152.15; [DESIGN] three broad bands: the same in every part); taller than a boy, a SIX-edged head (5.50.24, 28: iron and golden, four *kiṣku* long, *ṣaḍaśri*; the earlier "eight-sided" was our own design and is withdrawn); a low bell-like ring when it lands [DESIGN] | war |
+| 2.3.18 | Maya, from Bindusaras | **the gold-dotted mace** | once King Yauvanāśva's; heavy, strong, "equal to a hundred thousand", dotted with gold (2.3.5–6) and bound with gold plates (3.152.15; [DESIGN] three broad bands: the same in every part); taller than a boy, a head with edges: six by 5.50.24, 28 (iron and golden, four *kiṣku* long, *ṣaḍaśri*) and 7.109.10, **eight by 9.10.50** (*aṣṭāśri*): one prop with eight faces, two of them worn smooth [DESIGN]; nobody counts aloud. On day 18 a hundred bells hang on it (9.10.45–46, sense); a low bell-like ring when it lands [DESIGN] | war |
 | 4.38.21 | — | his bow | golden elephants on the back, gold grip | war |
 | 4.38.28 | — | arrows | seven hundred, broad, long, all iron, half-moon heads | war |
 | 4.38.55 | — | a great sword | tiger-skin sheath | war |
@@ -73,6 +78,8 @@ His kit grows in five steps. Never show a later step early.
 
 **Horses in the war:** the colour of *ṛśya* antelopes, dark brown, equal to the wind in speed (5.55.13; 7.22.2).
 
+**Day 18.** The gold lion falls ringing with its net of bells, cut by Duryodhana (9.15.38–39); after that his car has no banner. The mace has the weight of half a mace more than Duryodhana's (9.32.17, sense). His mail is broken over the breast (9.56.64). The two duels of this book are fought with the same three rules (register `02` §29).
+
 ## 3. Yudhiṣṭhira
 
 | SINCE | WHAT | LOCKED LOOK |
@@ -83,6 +90,10 @@ His kit grows in five steps. Never show a later step early.
 | 4.38.31, 56 | his sword | fine blade, many-coloured sheath, gold hilt |
 | 3.254.6 | **his banner** | two sweet-sounding drums at the top, **Nanda and Upananda**: small bronze-bound mṛdaṅgas that beat by themselves in the wind [how: DESIGN] |
 | 6.23.16 | the conch **Anantavijaya** | white with a gold lip [DESIGN] |
+
+**The spear of Tvaṣṭṛ** (9.16.38–49): not his weapon of every day. The brothers kept it with scents, garlands, the best seat, food and drink (9.16.43): **a long thing in a cloth on the best seat of their tent, in 1B, 2A and 2B** [DESIGN: plant]. One throw: through mail and breast "and into the earth as into water". Nobody has it afterwards.
+
+**His cars on days 17 and 18:** the gold car and the ivory-white horses (8.69.26); on day 18 his driver falls and he takes the reins himself (9.15.46, sense), then his four horses fall (9.16.24) and he throws from a car that does not move. **His mails:** the first gold one lies on the field (8.33.29); grey and plain for the rest of day 17; the second gold one he gives to Duryodhana (9.31.52–54) [whose it was: DESIGN].
 
 **Charioteer:** Indrasena (2.30.30; 3.255.15). **Horses in the war:** big, ivory-white (5.55.13), covered in the best gold, swift as wind (7.22.5): one team. **A mace in his hand:** no. A spear in the arena is a star passage; not used.
 
@@ -190,15 +201,20 @@ Two different armours: golden in the Virāṭa battle, white in the war. Do not 
 | Duryodhana | 1.123.40; 1.124.30 | training mace | wood and iron, the twin of Bhīma's |
 | Maṇimat (B15 only) | 3.157.52–66 | a mace like lightning, an iron spear with a gold shaft, a burning trident | each is thrown once and lost: the mace misses, the spear goes through Bhīma's right arm, the trident breaks on his mace |
 | Duryodhana | 4.50.11 | golden armour in the Virāṭa battle | look DUR_V, first seen in `P2C06S32-02`; gold scales; the elephant banner; the jewelled crown is shot off (4.61.27, `P2C06S78-03`) |
-| Duryodhana | 6.20.7–8 | on the first morning he rides a lotus-coloured elephant with a gold girth, under a moon-white umbrella | later days a car |
+| Duryodhana | 6.20.7–8 | on the first morning he rides a lotus-coloured elephant with a gold girth, under a moon-white umbrella | later days a car. **On day 18 he comes down step by step: elephant with umbrella (9.17.2) → car → horse (9.24.21) → feet (9.28.24–25)** |
 | Duryodhana | 4.50.12; 6.17.25; 6.75.13–14 (cut down on day 6); 7.80.26 | **the elephant banner** | a jewelled elephant, gold-covered, with a hundred small bells. *Nāga* here is the elephant, not the serpent: read with 7.80.25, where Śala's silver elephant banner is like Indra's white elephant. [our reading; locked] |
 | Duḥśāsana | — | sword, bow | plain, rich hilt [DESIGN]. The hand that pulled the hair (2.60.22) is a prop: show it |
 | Śakuni | 2.44–2.67 | **the dice** | see `05_PROPS_CHAIN.md`. No sword on screen in Part 1 |
 | Jayadratha | 6.17.29; 7.80.20 | silver boar banner | from Part 2 he has only five tufts of hair (3.256.9) until it grows |
-| Śalya | 6.45.36–42; 7.80.18 | a golden furrow at the top of the banner, like a flame; day 1: an all-iron spear like a snake, then a sword | the spear that ends Uttara |
+| Śalya | 6.45.36–42; 7.80.18 | a golden furrow at the top of the banner, like a flame; day 1: an all-iron spear like a snake, then a sword | the spear that ends Uttara. **Day 18:** Sindhu horses, the furrow, a bow of many colours (9.7.20–21); the mace of day 11 again (9.11.1–24); at the end a shield with a thousand stars and a sword (9.16.29) |
 | Duryodhana | 7.69.35–40; 7.78 | **the mail that Droṇa ties** | look DUR_M; no joint, one white cord on the breastbone [cord: DESIGN]. Arjuna's arrows fall off it (7.78.1–8); it does not cover the palms (7.78.29) |
 | Vṛṣasena | 7.80.16–17; 8.62.19 | a golden jewelled peacock, "bright with crystal": a crystal eye in every feather [DESIGN] | look VRS_A; Nakula cuts it down at 8.62.19 |
 | Duryodhana | 8.20.13, 30 | an ordinary mail again; the king's spear splits it, his banner falls | look DUR_E |
+| Duryodhana | 9.24–9.27 | a lance: Cekitāna falls to it (9.11.30–31), Sahadeva is struck on the head (9.26.30–31) | on day 18 he fights better than ever before; the CE says so (9.21) |
+| **Duryodhana** | 9.28.25 – 9.57 | **the mace of mountain iron with gold rings** (9.31.35–37). Thirteen years long he has practised with it on a man of iron (9.32.4; 9.57.16) | dark, heavy, no gold but the rings; it is the only thing he takes with him into the water. It lies beside him to the end |
+| **Duryodhana** | 9.31.54 | **the enemy's gold mail and helmet** | look DUR_G; laces he ties himself; see `05` §3E |
+| Śakuni | 9.27.33–58 | sword, mace, a spear, a lance with gold: Sahadeva cuts each of them | for the first time we see him with weapons in his hands; the pouch hangs flat at his belt [DESIGN] |
+| Ulūka | 9.27.27–29 | bow, car | one arrow |
 | Duḥśāsana | 8.61.1–5 | bow, driver, car, mail, ornaments, garland: everything goes from him in one verse after another | look DUH_C |
 | Karṇa's sons | 8.32.40–53; 8.53 | bows, small gold mails | SHN_K, STS_K |
 | Bhūriśravas | 6.70.9, 12; 7.80.22–23 | a golden sacrificial post (*yūpa*); a great bow the colours of the rainbow | |
@@ -221,7 +237,9 @@ Two different armours: golden in the Virāṭa battle, white in the war. Do not 
 | Drupada | golden umbrella; bay horses with forehead marks (7.22.6–7) |
 | Virāṭa | armour of a hundred suns, a hundred whorls, dots and eyes (4.30.12), first worn on screen in B32, `P2C06S26-07`; a standard like sun and moon on a car plated with gold (4.30.17); horses the colour of pāṭala flowers (7.22.9) |
 | Śatānīka, Madirāśva, Sūryadatta, Śaṅkha (Matsyas) | their armours, 4.30.10–14: see `05_PROPS_CHAIN.md`, `PR_ARMOUR_MATSYA` |
-| Suśarman of Trigarta | a golden chariot (4.31.18), a mace (4.32.5); a younger brother beside him (4.32.4) |
+| Suśarman of Trigarta | a golden chariot (4.31.18), a mace (4.32.5); a younger brother beside him (4.32.4). Falls to one arrow (9.26.42–44) |
+| Sañjaya, one hour | an old mail, a sword, a car with tired horses (9.24.46–51); he comes out of it with nothing (9.28.39) |
+| Śālva, lord of the mlecchas, day 18 | an elephant like Airāvata, of the great Bhadra breed (9.19.2–4): it, not he, is the danger; Dhṛṣṭadyumna's mace stops it |
 | the four brothers under other names | borrowed coats of scales, "strong and supple" (4.30.24), bows of the Matsya armoury; nothing of their own: their weapons are in the śamī (4.5) |
 | Uttara | golden LION banner, white silver-like horses (4.33.17). The lion is left at the foot of the śamī (4.41.2, `P2C06S46-01`); it is the same chariot under Arjuna's ape. His own armour is like sunbeams (4.35.20), look UTR_C; the spare one he buckles on Bṛhannaḍā (4.35.19), look ARJ_Q. The bow he throws away (4.36.25) lies in the plain |
 | Prativindhya | white horses with black necks (7.22.20) |
@@ -252,7 +270,7 @@ Two different armours: golden in the Virāṭa battle, white in the war. Do not 
 | Rāma Jāmadagnya | axe, bow; gives all his weapons to Droṇa and his body to no one (1.121.16–23) | 1.121; told in 5.178–5.187 |
 | — in Bhīṣma's memory | matted hair, bark, bow, sword, axe (5.176.16–17); then "the earth is my chariot, the Vedas are my horses" (5.180.3–4) and a chariot made by his mind, wide as a city, moon on the banner, Akṛtavraṇa driving (5.180.6–9); quiver, lizard-skin guards (5.180.8) | 5.176–5.187 |
 | Rukmin | mail, sword, arrows, bow, finger-guards, chariot (5.155.18); a banner the colour of the sun (5.155.18); the bow **Vijaya, Indra's**, from Druma, one of three divine bows with Gāṇḍīva and Śārṅga (5.155.4–10): it sounds like a cloud. Nobody takes his help; he goes home | 5.155 only |
-| Balarāma | no weapon: he comes to the camp, sits, and goes to the tīrthas (5.154.15–34) | 5.154; then 9 |
+| Balarāma | no weapon: he comes to the camp, sits, and goes to the tīrthas (5.154.15–34). He comes back on foot after forty-two days (9.33.2–5). **He lifts the plough once, against Bhīma; Kṛṣṇa holds him round with both arms (9.59.6–10)** | 5.154; 9.33–9.59 |
 | Jarāsaṃdha | no weapon in our film: he chooses the fight with bare arms (2.21) | dies 2.22 |
 | Śiśupāla | crown and jewels; no sword drawn; he only shouts | dies 2.42.21–24 |
 | Bhagadatta | the elephant Supratīka, streaming at seven places (6.17.36; 6.91.32–33), a spear with a gold shaft that Ghaṭotkaca breaks over his knee (6.91.59–62); in Part 1 he fights Arjuna for eight days and laughs (2.23.18–20) | 2.23; war |
@@ -284,13 +302,13 @@ The checker reads every production shot. If one of these things is named beside 
 | WATCH | LOOKS OF | WORDS | WINDOW (CE) |
 |---|---|---|---|
 | Gāṇḍīva | anyone | `Gāṇḍīva` | 1.216.1 – 17.1.40 |
-| the ape banner | anyone | `CR_APE_BANNER¦ape banner¦monkey banner` | 1.216.8 – 2.72 ; 3.1 – 3.1.10 ; 4.41 – 11 |
+| the ape banner | anyone | `CR_APE_BANNER¦ape banner¦monkey banner` | 1.216.8 – 2.72 ; 3.1 – 3.1.10 ; 4.41 – 9.61.12 |
 | the inexhaustible quivers | CH_ARJUNA | `inexhaustible` | 1.216.7 – 17.1.40 |
 | Kṛṣṇa's discus | CH_KRISHNA | `discus` | 1.216.21 – 17.1.38 |
 | Kaumodakī | anyone | `Kaumodak` | 1.216.25 – 16 |
 | Devadatta | CH_ARJUNA | `Devadatta` | 2.3.7 – 11 |
 | Maya's mace | CH_BHIMA | `Maya('s¦ gave)¦gold-dotted mace` | 2.3.5 – 11 |
-| the diadem kirīṭa on Arjuna | CH_ARJUNA | `kirīṭa` | 3.165.13 – 15 |
+| the diadem kirīṭa on Arjuna | CH_ARJUNA | `kirīṭa` | 3.165.13 – 8.66.16 |
 | the Pāśupata | anyone | `Pāśupata` | 3.38 – 11 |
 | Karṇa's born armour | CH_KARNA | `(innate¦born¦living golden) armour` | 1.104 – 3.294.38 |
 | Indra's Śakti | CH_KARNA | `\bśakti\b` | 3.284 – 7.154 |
@@ -298,8 +316,9 @@ The checker reads every production shot. If one of these things is named beside 
 | the bow named Vijaya | anyone | `bow Vijaya` | 5.155 – 8 |
 | Pāñcajanya | CH_KRISHNA | `Pāñcajanya` | 3.13 – 16 |
 | a peacock feather | CH_KRISHNA | `peacock` | 99 |
+| Duryodhana's gold helmet | CH_DURYODHANA | `gold(-worked)? helmet` | 9.31 – 9.57 |
 | a flute | CH_KRISHNA | `flute¦bansuri` | 99 |
-| Bhīma's lion banner | CH_BHIMA | `lion banner¦banner of a lion` | 5.150 – 11 |
+| Bhīma's lion banner | CH_BHIMA | `lion banner¦banner of a lion` | 5.150 – 9.15.39 |
 | Karṇa armed while Bhīṣma stands | CH_KARNA | `(bow¦sword¦arrow) in (his¦Karṇa's) hand` | 1.104 – 5.61.12 ; 7 – 8 |
 | a snake badge on Duryodhana | CH_DURYODHANA | `serpent (banner¦armlet)¦snake (banner¦armlet)` | 99 |
 | dice | CH_SHAKUNI | `\bdice\b¦\bdie\b` | 2.43 – 5 |

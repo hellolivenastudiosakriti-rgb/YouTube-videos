@@ -383,9 +383,34 @@ The design is in `../05_Design_Registers_P05-18/03_SETS_LOCATIONS.md`, Part IV. 
 | LOC_MAHENDRA | the teacher's lap | 8.29.4 – 8.29.7 | a memory of year 17: a tree, an old man asleep, a young man who does not move | the same old trees as in 1B and 2A |
 | LOC_CALF_PASTURE | the bell | 8.29.31 – 8.29.39 | high pale grass, one small bell; then no bell [DESIGN] | the crust under his foot gives with the sound of LOC_KARNA_GROUND |
 
+## 3E. The places of Film 3A, Parva 9 (Śalya)
+
+The design is in `../05_Design_Registers_P05-18/03_SETS_LOCATIONS.md`, Part V. **Every place holds fewer people than the one before.** He runs away with his face to the east (9.28.24), his own shadow long before him; to the duel they walk facing west (9.54.12–13), into the sun.
+
+| PLACE | STATE | WINDOW (CE) | HOW IT LOOKS NOW | NEVER CHANGES |
+|---|---|---|---|---|
+| LOC_HASTINAPURA_CHAMBERS | the telling, fourth book | 9.1.14 – 9.2.65 | forenoon this time (9.1.14, sense): the only daylight telling. The king falls "like a great story on a cloth" (9.1.40) | the carved screen |
+| LOC_ARUNA_SLOPE | the evening of day 17 | 9.4.48 – 9.6.21 | a treeless holy slope, grey grass, a shallow red river; the last of the eleven armies, still the largest crowd in the world [the colours: DESIGN] | the snow far behind it |
+| LOC_HIRANVATI_CAMP | the quiet night | 9.6.22 – 9.6.41 | few fires, everybody asleep; the long thing in cloth on the best seat [DESIGN] | the moat |
+| LOC_KURU_PLAIN | day 18, dawn to noon | 9.7.1 – 9.18.65 | grey-pink, then thin and clear: more ground than men. At noon no shadows | the thorn tree; the river bend |
+| LOC_KURU_PLAIN | day 18, after noon | 9.19.1 – 9.28.23 | red dust over the sun, then in a moment gone (9.21.39–43); at the end one full turn of the camera and nobody in it (9.28.16) | the same; the camera place of `P3C01` (the eleven armies) |
+| LOC_KURU_PLAIN | one krośa outside | 9.28.24 – 9.28.52 | two men in empty grass, one with a mace, one with rope marks | the same |
+| LOC_DVAIPAYANA_LAKE | alive, then stiff | 9.28.52 – 9.30.67 | wind, reeds, birds; then the wind stops on the water and goes on in the reeds. The black face of `P2C07S43-03` | the reeds; that hard still face |
+| LOC_DVAIPAYANA_LAKE | broken, then empty | 9.31.1 – 9.33.18 | hundreds of men upside down in it; one crack like ice, all the birds; rings that take long to die | the reeds |
+| LOC_BANYAN_NIGHT | by day, far off | 9.29.62 – 9.29.66 | afternoon; three cars, horses without harness, three men who sit and think of a fourth | the crown of the tree against the sky: we shall know it again in 10.1 [DESIGN: the CE does not say that it is the same tree] |
+| LOC_BALARAMA_ROAD | the way of forty-two days | 9.34.13 – 9.53.37 | awnings, water-jars, one river in twenty stations. Ten seconds in the film, the rest in the series | the river on his right hand going up [DESIGN] |
+| LOC_SAMANTAPANCHAKA | the ring | 9.54.7 – 9.57.59 | a meadow south of the Sarasvatī, ground without salt (9.54.12–13), an old furrow across it; kings sitting in a circle, a white man in blue among them (9.54.40–42) | the furrow; far off the pools and trees of the earlier films |
+| LOC_SAMANTAPANCHAKA | trodden | 9.58.1 – 9.60.65 | the ring is broken, cloths in the air, conches; flowers fall a second time on the man who lies there (9.60.51) | the furrow |
+| LOC_SAMANTAPANCHAKA | emptied | 9.63.1 – 9.64.43 | he, dust, grass, eyes at the edge; three men come; at the end not one light | the furrow |
+| LOC_KAURAVA_CAMP | like a stage when the people have gone | 9.61.1 – 9.61.33 | women, old men, servants in dirty ochre with joined hands (9.61.4–6); a heap of ash in the shape of a car; the sound of chests in the next tent | the south gate |
+| LOC_OGHAVATI | outside the camp | 9.61.34 – 9.61.40 | seven people on a river bank, "for good luck"; the fires of the camp behind them | the bend: it is seen again in 10.10 and 12.50 |
+| LOC_HASTINAPURA_ROAD | the women go home | 9.28.62 – 9.28.92 | red dust, one long line from right to left; beds that walk; herdsmen running past. Cut after 9.60 | the gate at its end |
+| LOC_HASTINAPURA_CHAMBERS | the frame story steps into the film | 9.62.33 – 9.62.72 | night; the same room, and Sañjaya's place is empty: he is still on the road [DESIGN] | the carved screen; a plain bowl of water |
+| LOC_DURYODHANA_PALACE | the courtyard with the iron man | 9.32.4 – 9.32.4 | dawn, a boy rubs oil on an iron man as tall as BHM; hollows in his thigh and breast from thirteen years of blows [DESIGN] | — |
+
 ## 4. Places waiting for their scenes
 
 These places have a design in the Location Bible. Their state row is written when their scene is written from the CE.
 
 - **Before the war:** nothing waits any more; the rows are in §3A.
-- **The war and after:** `LOC_KURU_ARROWBED` (again from 12.47 to 13.154), `LOC_BANYAN_NIGHT`, `LOC_PANDAVA_CAMP_NIGHT`, `LOC_DVAIPAYANA_LAKE`, `LOC_SAMANTAPANCHAKA` (already seen empty in B11), `LOC_OGHAVATI`, `LOC_GANGA_VYASA`, `LOC_STRI_FIELD`, `LOC_GANGA_TIRTHA`, `LOC_FOREST_HERMITAGE`, `LOC_KRISHNA_FOREST`, `LOC_WEST_ROAD`, `LOC_SEA_SHORE`, `LOC_HIMALAYA_SNOW`, `LOC_SVARGA`, `LOC_NARAKA_ROAD`.
+- **The war and after:** `LOC_KURU_ARROWBED` (again from 12.47 to 13.154), `LOC_BANYAN_NIGHT` (by night), `LOC_PANDAVA_CAMP_NIGHT`, `LOC_GANGA_VYASA`, `LOC_STRI_FIELD`, `LOC_GANGA_TIRTHA`, `LOC_FOREST_HERMITAGE`, `LOC_KRISHNA_FOREST`, `LOC_WEST_ROAD`, `LOC_SEA_SHORE`, `LOC_HIMALAYA_SNOW`, `LOC_SVARGA`, `LOC_NARAKA_ROAD`.

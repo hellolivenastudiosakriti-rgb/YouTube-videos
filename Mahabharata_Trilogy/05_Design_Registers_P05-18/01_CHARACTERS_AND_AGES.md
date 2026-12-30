@@ -1,4 +1,4 @@
-# 01 · Characters, ages and looks · Parvas 5–8, Films 2A, 2B and 3A
+# 01 · Characters, ages and looks · Parvas 5–9, Films 2A, 2B and 3A
 
 What this file is for:
 - who is on screen in the 180 cards of the Udyoga, and in which LOOK;
@@ -10,7 +10,7 @@ The full list with every card is `generated/P05_G1_CHARACTER_APPEARANCES.md`. Th
 Marks: **CE** = said by the verse given. **[DESIGN]** = our choice where the CE is silent. **NOT CE** = star or Appendix passage.
 
 
-**Four parts:** Part I is Parva 5 (Udyoga) and Part II is Parva 6 (Bhīṣma): Film 2A. Part III is Parva 7 (Droṇa): Film 2B. Part IV is Parva 8 (Karṇa): Film 3A.
+**Five parts:** Part I is Parva 5 (Udyoga) and Part II is Parva 6 (Bhīṣma): Film 2A. Part III is Parva 7 (Droṇa): Film 2B. Part IV is Parva 8 (Karṇa) and Part V is Parva 9 (Śalya): Film 3A.
 
 ---
 
@@ -766,3 +766,163 @@ Two men on the field know whose son Karṇa is: he himself and Kṛṣṇa (5.13
 | Arjuna: "you will comfort Kuntī, full of joy" (63.82) | Kṛṣṇa: silent, face held | KA-08-14 |
 | "Look at him" (69.18) | Kṛṣṇa looks at Yudhiṣṭhira, not at the dead man | KA-09-17 |
 | The king looks at the dead man (69.29–31) | his eye goes to the feet and stays [BRIDGE; 12.1.41–42] | KA-09-18 |
+
+---
+
+# PART V · Parva 9 (Śalya), Film 3A
+
+All cards with every name: `generated/P09_G1_CHARACTER_APPEARANCES.md` (122 cards, SH-01-01 to SH-04-32). Section numbers go on from Part IV.
+
+## 30. The count
+
+| | Count |
+|---|---|
+| Characters and groups in the 122 cards | 73 |
+| …with a sheet or a crowd entry before this parva | 48 |
+| …new, and now in the Cast and Look Bible | 8: the hunters, Śakuni's riders, the twenty-one thousand on foot, the old men who guard the women, Śalya's younger brother, the last king of Śālva, his elephant, Yudhiṣṭhira's ivory-white team |
+| …only in told tales (series 3A gets the sheets) | 17 |
+| Only spoken of, never seen in this parva | Karṇa, Bhīṣma, Droṇa, Abhimanyu, Duḥśāsana, Draupadī, Kuntī, Duḥśalā, Cārvāka |
+
+**What this means for the film.**
+
+- **It is Duryodhana's film.** For three films he was the man who says no. Here he is alone, wounded, courteous, bitter, brave and beaten, and the CE gives him the best verses: "They have built this road" (4.41), "I wanted to breathe" (30.36), "Who has a better end than I?" (60.47–49), "like a traveller who has lost his caravan" (63.34). Cast him in 1A for this last hour.
+- **The man who tells becomes a man who is there.** Sañjaya fights (24.46–51), is bound, is nearly killed (28.36), and is the only one to whom the king says goodbye (28.47–51; 63.1–29).
+- **Everybody weeps who was never seen weeping:** Śakuni (27.31–32), Duryodhana (28.41; 63.5; 64.21, 30), Yudhiṣṭhira for his enemy (58.18, 24), Kṛṣṇa aloud (62.36), Gāndhārī (62.64).
+- **Yudhiṣṭhira is a warrior for one noon** (15.15 – 16.58), and a gambler once more in the afternoon (31.25; 32.7).
+- **Women come back into the picture:** the king's wives on the road (28.63–74), Gāndhārī at night (62.55–64). Draupadī is only named. She is at Upaplavya (10.11.5); the film does not show her until then.
+
+## 31. The year, the ages, and who falls
+
+From the evening after Karṇa's death (9.1.5; 3.1) to the night after the last duel (9.64.42): one night, one day, one evening. Story year 55. "Eighteen days it is today", says Arjuna (23.16).
+
+| Who falls on day eighteen | Age | Where |
+|---|---|---|
+| Citrasena, "sons of Karṇa" | ~25 [DESIGN] | morning (9.9). The film shows one and gives him no name: §32 |
+| Śalya's son | ~40 [DESIGN] | morning, by Sahadeva (9.10.38) |
+| **Cekitāna** | ~45 | by Duryodhana's lance (9.11.30–31) |
+| Candrasena, Drumasena, who guard Śalya's wheels | ~40 [DESIGN] | by Yudhiṣṭhira (9.11.52) |
+| Suratha the Pāñcāla | ~40 [DESIGN] | about noon, by Aśvatthāman (9.13.35–40) |
+| **Śalya** | ~73 | **noon, by Yudhiṣṭhira's spear (9.16.46–56)** |
+| **his younger brother** | ~50 [DESIGN; CE: "young"] | the same moment (9.16.59–63) |
+| seven hundred cars of the Madras | | after noon (9.17) |
+| twenty-one thousand on foot | | by Bhīma's mace (9.18.37–47) |
+| the king of Śālva, and his elephant | ~45 [DESIGN] | (9.19.22–26) |
+| the brothers who are left, Śrutarvan the last of them | ~54 | (9.25) |
+| **Suśarman of Trigarta**, his sons | ~51 | by Arjuna (9.26.40–46) |
+| Sudarśana, the very last brother | ~53 | by Bhīma (9.26.47–48) |
+| **Ulūka** | ~36 | before his father's eyes (9.27.29) |
+| **Śakuni** | ~75 | by Sahadeva (9.27.44–59) |
+| **Duryodhana** | ~54 | falls in the late afternoon (9.57.44–45) and is alive when the book ends |
+
+**The CE knot about Karṇa's sons.** Suṣeṇa and Satyasena fell on day 17 (8.53.10–11; 8.32.49–50) and fall again on day 18 before Nakula (9.9.21–48). The film lets each die once, on day 17. In 9.9 Nakula meets "a son of Karṇa": from behind, no face, no name.
+
+**The CE knot about the brothers.** Some of the names of 9.25 were struck down before (Durmarṣaṇa 7.110; 8.5.88). In the film: "the brothers who are left": X_KAURAVA_BROTHERS, and one face for the last of them.
+
+## 32. What the CE says about bodies and faces in this parva
+
+| Who | CE facts | Verse |
+|---|---|---|
+| **Aśvatthāman** | the one full portrait the CE gives him: well-made limbs, **his head covered**, a neck like a shell; he speaks kindly; a face like an opened lotus, a tiger's mouth; shoulder, eyes, gait, voice like Sthāṇu's bull; full, well-joined long arms, a broad hard chest; limbs like slabs of gold; good feet, good fingers and nails; "made by the Maker with care, remembering virtue after virtue" | 9.5.7–16 |
+| Śalya | a white, broad breast; "though he was at rest, his beauty did not leave him" | 9.16.49, 56 |
+| | on a new car he smiles | 9.15.66–67 |
+| **Yudhiṣṭhira** | "soft before, and held in; then dreadful"; eyes wide, he trembles with anger | 9.15.47–48 |
+| | he opens wide his burning eyes | 9.16.38 |
+| | a firm arm, **a fine hand**, stretched out "as if dancing with anger" | 9.16.47 |
+| | asleep "like an elephant from whom the dart has been drawn" | 9.6.39 |
+| | two eyes full of tears; he weeps long | 9.58.18, 24 |
+| Duryodhana | on an elephant like a mountain, under an umbrella, fanned with yak tails | 9.17.2 |
+| | on a horse's back, the umbrella over him, looking about again and again | 9.24.21; 9.26.7 |
+| | on foot, his face to the east | 9.28.24–25 |
+| | eyes full of tears; he cannot look at Sañjaya | 9.28.41 |
+| | in the water he shakes both arms again and again | 9.31.8 |
+| | the mace on his shoulder, "burning like the sun"; three lines on the brow; he bites his lip | 9.31.36, 43 |
+| | wet with blood and water: a mountain that runs with streams | 9.31.45–46 |
+| | he licks the corners of his mouth, red-eyed | 9.54.19 |
+| | thighs "lovely to look at" | 9.57.44 |
+| | half raised on his two arms: a snake whose tail is cut off | 9.60.24–25 |
+| | he binds his loose hair with effort, shakes it loose again, grinds his arms on the earth | 9.63.4–6 |
+| | grey with dust; the full moon with mist on its disc | 9.64.6–7 |
+| | wipes his eyes with both hands | 9.64.21 |
+| Bhīma | pulls a javelin out of his own chest and breaks with it another man's heart | 9.10.52–53 |
+| | gets up "in the wink of an eye, like a drunken man" | 9.11.26 |
+| | his mail broken by the last blow he takes | 9.56.64 |
+| | he dances much | 9.58.14 |
+| Sahadeva | struck hard on the head twice in one hour, he sits down dazed on his car | 9.26.30–31; 9.27.15 |
+| Śakuni | his throat full of tears; he thinks for a while, breathing, his eyes full | 9.27.31–32 |
+| **Rāma** | white of light, in blue clothes, "like the moon among crowds of stars" | 9.33.17; 9.54.42 |
+| | arms raised: the White Mountain, coloured by many minerals | 9.59.8 |
+| Kṛṣṇa | two round, thick arms, and he needs them | 9.59.9 |
+| | he smiles a little and embraces the king; an hour later he holds the blind king's hand and weeps aloud | 9.61.20; 9.62.36 |
+| Sañjaya | faints and is taken alive; walks away without mail, without weapons, wet with blood | 9.24.51; 9.28.39 |
+| | before the king: his arms lifted, weeping in the streets | 9.1.15 |
+| Yuyutsu | eyes and throat full of tears, with the widows behind him, as the sun goes down | 9.28.82 |
+| Gāndhārī | thin with grief; she covers her face with her cloth and weeps | 9.62.55, 64 |
+| Dhṛtarāṣṭra | shakes his hands; lies "like a great story laid down on a cloth" | 9.2.2; 9.1.40 |
+| the women of the house | "whom not even the sun had seen" | 9.28.71 |
+
+**"His head covered."** The CE says it of Aśvatthāman once (5.8) and gives no reason. The jewel he was born with is named only in the next book (10.11.20; 10.16). In the film he wears a dark cloth over the brow from the morning of day 17 on, since his helmet lost its ornament (8.15.37–38). **The audience has seen the jewel in 1A, 2A, 2B: now it is under a cloth, and one hand goes there now and then** [DESIGN].
+
+**A hand opens.** In 2.60 and 2.65 we saw Yudhiṣṭhira's hand let the dice go. In 16.47 the CE calls the same hand "fine". Same actor, same hand, same lens: this time it lets go a spear.
+
+## 33. Which LOOK in which cards
+
+| Who | LOOK | Cards |
+|---|---|---|
+| Duryodhana by night | DUR_NM | SH-01-06 to 01-08; for 01-10, 01-11 a dark shawl over it [DESIGN] |
+| Duryodhana in the battle | DUR_E | SH-01-12 to 02-14 (first half) |
+| **Duryodhana at the lake** | **DUR_L** (new): no mail, no crown, wet, the mace | SH-02-14 (second half) to 02-29 (first half) |
+| **Duryodhana in his enemy's gold** | **DUR_G** (new) | SH-02-29 (second half) to 04-09 |
+| **Duryodhana in the dust** | **DUR_X** (new) | SH-04-11 to 04-32 |
+| Śalya, the water of the command | **SHL_S** (new) | SH-01-11 |
+| Śalya, commander for half a day | SHL_B, without the driver's cloth of day 17 | SH-01-12 to 01-23 |
+| Yudhiṣṭhira | YUD_H; at night YUD_NM | SH-01-13 to 04-25; SH-01-11 |
+| **Arjuna, day 18** | **ARJ_WC**: the white cloth stays | all of day 18 |
+| Kṛṣṇa | KRS_C (both cloths on the arms); **KRS_B for the drive to Hāstinapura** | SH-01-14 to 04-24; SH-04-25 to 04-28 |
+| Bhīma | BHM_H, a cloth round the brow; from 56.64 the mail hangs open | SH-01-15 to 04-24 |
+| Nakula, Sahadeva | NAK_H, SAH_H; from 26.30 a cloth round Sahadeva's head [DESIGN] | |
+| Aśvatthāman, Kṛpa, Kṛtavarman | ASW_B, KRP_B, KTV_A | SH-01-10 to 04-32 |
+| Śakuni, Ulūka | SHK_B, ULK_B; **the pouch at his belt is empty and closed** [DESIGN] | SH-01-25 to 02-12 |
+| **Sañjaya with a sword** | **SNJ_W** (new) | SH-02-07, 02-09 (tied), 02-15 |
+| **Sañjaya set free** | **SNJ_X** (new) | SH-02-16, 02-17, 04-29 |
+| Sañjaya who tells | SNJ_B | the king's room |
+| Rāma | BAL_B | Act 3; SH-02-32 to 04-14 |
+| Yuyutsu | YUY_B | SH-02-19, 04-21 |
+| Vyāsa | VYA_B | SH-02-15, 04-26 to 04-28 |
+| Dhṛtarāṣṭra, Gāndhārī, Vidura | DHR_C, GAN_B, VID_B | the room; the last wine-red of Gāndhārī is the night of 62 |
+| Draupadī's five sons | UPP_PRA, UPP_SUT, UPP_SKR, UPP_STN, UPP_SSN | SH-01-30; 02-32; 04-24 |
+
+**Six clothes in one day.** Duryodhana begins under an umbrella in a king's mail and ends in dust. Nobody undresses him: he loses, takes off, is given. **Bronze (his own) → nothing (the lake) → gold (his enemy's) → dust.** The gold mail stays on him in the dust: he dies in what Yudhiṣṭhira gave him [the staying: DESIGN; the giving: 31.52–55].
+
+**Hair is the thread.** Yudhiṣṭhira: "tie up your hair" (31.52). He ties it. Bhīma's foot touches his *mauli* (58.5): the crown, or the bound hair; there is no crown any more, so it is the hair, and it comes loose. In the dust he binds it again "with effort", looking to all ten sides (63.4–5), and shakes it loose (63.6). A woman's hair was opened in his hall (2.60.22). The CE does not put the two side by side in words. The film does not either: **same lens as `P1C07S10-06`**.
+
+## 34. The new people of this film
+
+| ID · LOOK | Who | Design (CE first) |
+|---|---|---|
+| X_MEAT_HUNTERS | the hunters who bring meat for Bhīma | CE: every day, with the highest devotion; tired by the load; they come for water, "by chance"; hidden, they hear every word; "what do we want with this dry, wearying meat?" (29.22–33); the guards hold them back, they go in all the same (29.39–40). [DESIGN]: four men: an old one who does not want to, a father, his son of fifteen, a talker. **No villains.** They have fed Bhīma in this war: he knows each by name |
+| X_GANDHARA_RIDERS | Śakuni's horsemen | CE: ten thousand with bright lances (22.29), six thousand (22.55), seven hundred (23.1), a few at the end (28.1). [DESIGN]: men of the north-west, wool cloaks, lean horses; the same men as X_SUBALA_BROTHERS' followers, with fewer faces each time |
+| X_LAST_FOOT | the twenty-one thousand | CE: without elephants, horses, cars; they have given themselves up; born in many lands, in clothes of many dyes, wishing for great fame (18.37–38). [DESIGN]: every dress we have seen in seventeen days in one line: southern wreaths, eastern leather, hill wool. **The whole earth on foot** |
+| X_CAMP_ELDERS | the old men who guard the women; the ministers | CE: they take the king's wives to the city (28.63, 68); the door-keepers carry the white beds (28.69); in the evening the ministers keep an empty camp, and servants stand in dirty ochre with joined hands (61.5–6). [DESIGN]: canes, thin necks, court manners |
+| X_KURU_RANI | the wives on the road | the queens of 1A, 1B: now afoot and on mule-cars; no jewels described |
+| X_SHALYA_BROTHER | Śalya's younger brother | CE: young, "equal to his brother in all virtues"; he comes "to pay the dead man honour" (16.59–60). [DESIGN]: Śalya's nose, no moustache. Eight seconds |
+| X_SHALVA_LORD, CR_ELEPHANT_SHALVA | the last king of Śālva and his elephant | CE: an elephant of the great Bhadra breed, like Airāvata, honoured by the king for years, always ridden in battle; on it he is like the sun on the eastern hill (19.2–4). One minute |
+| X_MUSICIAN | the bards of the field (*cāraṇa*, *vātika*) | they are glad when he walks past in gold (54.9); after his fall they tell Bhīma that the hair on their skin still stands up (60.16); then the fallen king speaks to them (63.30–39), and they carry the news to the three (63.42–43): **the same mouths for both sides** |
+
+## 35. The two who know, and the one who is told
+
+| Moment | Who knows what | Card |
+|---|---|---|
+| "Kill the man of māyā with māyā" | Kṛṣṇa, before the duel is agreed, says how it will end (30.6–13) | SH-02-23 |
+| "If he fights by dharma he will not win" | Kṛṣṇa tells it to Arjuna alone (57.3–8) | SH-04-07 |
+| the thigh | Arjuna gives the sign, Bhīma takes it (57.18–19), **and Duryodhana has seen it** ("do you think I did not see?", 60.28) | SH-04-08, 04-17 |
+| "These means were devised by me" | Kṛṣṇa tells all of them (60.58) | SH-04-20 |
+| the night to come | Kṛṣṇa knows it in the blind king's house (62.66–68), and tells the Pāṇḍavas (62.73). Nobody goes to the camp. **The CE gives no reason: the film gives none** | SH-04-28 |
+
+## 36. Teachers and pupils on the last day
+
+| Teacher | Pupils | What happens |
+|---|---|---|
+| **Rāma** | Bhīma and Duryodhana (33.3; 54.23) | he embraces everybody (33.11–13), sits in the middle (54.41), and at the end runs at one of them with his plough (59.7) |
+| Droṇa | Arjuna and Aśvatthāman | "gently at first" (13.27): the last softness between them |
+| Kṛpa | Duryodhana | pleads (3.9–50), is refused, stays, and is called "teacher" once more when he must bring the jar (64.36) |
+| Vyāsa | Sañjaya | "Let Sañjaya be set free alive" (28.37): a teller is saved, not a warrior |
