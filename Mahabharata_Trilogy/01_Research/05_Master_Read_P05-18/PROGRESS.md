@@ -9,3 +9,4 @@ The same method and columns as `../02_Master_Read_P01-04/PROGRESS.md`. "L1" is t
 | 7 | Droṇa | 7.1–7.173 (all), App. I 1–25 | 48 of 203 sections and all 274 footnotes whole; the rest only mapped to the CE (see Part B of the notes) | `notes_P07_Drona.md` (Part A, blocks 1–30; Part B; complete) |
 | 8 | Karṇa | 8.1–8.69 (all), App. I 1–44 | 9 of 96 sections whole, 4 in large part; the rest only mapped to the CE (see Part B of the notes; this copy has no footnotes) | `notes_P08_Karna.md` (Part A, blocks 1–9; Part B; complete) |
 | 9 | Śalya | 9.1–9.64 (all), App. I 1–5 | 8 of 65 sections whole, 3 in part; the rest only mapped to the CE (see Part B of the notes; this copy has no footnotes) | `notes_P09_Shalya.md` (Part A, blocks 1–4; Part B; complete) |
+| 10 | Sauptika | 10.1–10.18 (all), App. I 1 | I–XVIII (all; this copy has no footnotes) | `notes_P10_Sauptika.md` (Part A, blocks 1–3; Part B; complete) |
