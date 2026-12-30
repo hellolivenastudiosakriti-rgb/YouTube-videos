@@ -926,3 +926,141 @@ From the evening after Karṇa's death (9.1.5; 3.1) to the night after the last 
 | Droṇa | Arjuna and Aśvatthāman | "gently at first" (13.27): the last softness between them |
 | Kṛpa | Duryodhana | pleads (3.9–50), is refused, stays, and is called "teacher" once more when he must bring the jar (64.36) |
 | Vyāsa | Sañjaya | "Let Sañjaya be set free alive" (28.37): a teller is saved, not a warrior |
+
+---
+
+# PART VI · Parva 10 (Sauptika), Film 3A
+
+All cards with every name: `generated/P10_G1_CHARACTER_APPEARANCES.md` (65 cards, SP-01-01 to SP-03-04). Section numbers go on from Part V.
+
+## 37. The count
+
+| | Count |
+|---|---|
+| Characters and groups in the 65 cards | 42 |
+| …with a sheet or a crowd entry before this parva | 34 |
+| …new, and now in the Cast and Look Bible | 7: Dhṛṣṭadyumna's charioteer, the sleepers, the guards, the women of the house, Śiva's companions by night, the two fires, the deer among the stars |
+| …only in a told tale (series 3A gets the sheet) | 1: Dakṣa and the first creatures |
+| New looks of old faces | 12: nine people as they are at night, without iron; Aśvatthāman by the sea; Draupadī on the morning of the news; the king with the jewel. One old look corrected (ASW_D: a whole brow, no wound) |
+
+**What this means for the film.**
+
+- **Three men walk in, three walk out, and nobody is a monster.** Aśvatthāman is ashamed before he speaks (1.55), says himself why he should not be believed (3.1–17), knows the list of those who must not be killed (6.21–22), and laughs with the others at the end (8.141). Kṛpa is right for four chapters and then ties his armour on (5.29–36). Kṛtavarman has two verses in the whole book, and he says them together with Kṛpa (5.29–30).
+- **The killed get faces before, not wounds after.** In 3A's Karṇa and Śalya parts Draupadī's five sons, Dhṛṣṭadyumna, Śikhaṇḍin, Uttamaujas and Yudhāmanyu are on screen as people who eat, laugh and quarrel. Here each has between one second and one shot, awake.
+- **Three narrators.** Sañjaya until 9.58. Then black. Then Vaiśampāyana, the voice of A01.
+- **One woman stands at the end.** Draupadī has twelve verses in this book (11.10–15, 20, 22–25; 16.33). They finish the war.
+
+## 38. The year, the ages, and who falls
+
+From sunset of day eighteen (10.1.1, 24) to about noon of the next day. Story year 55. Told inside it: a morning by the sea in the years of the forest (12.11), story year ~48 [DESIGN].
+
+| Who falls | Age | Where |
+|---|---|---|
+| **Dhṛṣṭadyumna** | ~53 | in his own house (10.8.14–21) |
+| Uttamaujas | ~30 [DESIGN] | in his bed near by (10.8.32–33) |
+| Yudhāmanyu | ~30 [DESIGN] | with a mace in his hand (10.8.34–36) |
+| **Prativindhya, Sutasoma, Śatānīka, Śrutakarman, and the fifth** | ~20, 19, 17, 18, 16 | standing, armed, facing him, one after another (10.8.50–58) |
+| **Śikhaṇḍin** | ~50 | with a bow, among the Prabhadrakas (10.8.59–60) |
+| the Pāñcālas, the Somakas, the rest of the Matsyas, sons and grandsons of Drupada | | by half of the night (10.8.62, 125) |
+| **Duryodhana** | ~54 | at dawn, on the field, among three men who weep (10.9.55) |
+
+**Who lives.** Seven here, three there; Aśvatthāman says the names himself (9.47–48). They are the same seven and three whom Karṇa saw in white in his dream (5.141.27–39; 2A, C19). And one charioteer (10.6).
+
+**The order of the five.** CE order in the night: Prativindhya, Sutasoma, Śatānīka, Śrutakarman, Śrutakīrti (8.50–58). Elsewhere the last is Śrutasena (1.57.102–103; 1.213.72–76). One face for both names; no name is called in the night.
+
+## 39. What the CE says about bodies and faces in this parva
+
+| Who | CE facts | Verse |
+|---|---|---|
+| **Aśvatthāman** | he hisses like a snake and does not sleep | 10.1.32 |
+| | "covered with shame … choked with tears" | 10.1.55 |
+| | turns up his eyes in anger | 10.4.20 |
+| | bow in hand, finger-guards of lizard skin | 10.7.50 |
+| | arms raised, without movement, in the fire | 10.7.59 |
+| | after the god: a great body, blazing; "like the Lord himself, seen with eyes" | 10.7.65–66 |
+| | tall, of more than human courage: the women take him for a ghost | 10.8.23 |
+| | "three times red"; "as if not human" | 10.8.40–41 |
+| | the hilt grown to his hand | 10.8.136 |
+| | smeared with ghee, in a rag of kuśa grass, his hair grey with dust | 10.13.14 |
+| | a jewel on his head, born with him | 10.11.20; 10.15.27–31 |
+| Aśvatthāman, years before | "as if laughing"; hands joined; the left hand first | 10.12.12, 16, 21 |
+| **The being at the gate** | huge, light like moon and sun; a dripping tiger skin, a black deer skin, a snake for the sacred thread; long thick arms, snakes for bracelets; tusks; thousands of eyes; fire out of mouth, nose, ears and eyes | 10.6.3–9 |
+| **Kālarātri** | black, red mouth and eyes, red garlands, red paste, one red cloth, alone, a noose, a crest; **smiling** | 10.8.64–65 |
+| Dhṛṣṭadyumna | on a bed white with linen, with the best garlands, sweet with incense | 10.8.12–13 |
+| Duryodhana | thighs broken, his breath hard, blood from the mouth; he keeps off the beasts with difficulty | 10.9.3–5 |
+| | "like an altar with its three fires" | 10.9.7 |
+| **Draupadī** | she trembles like a plantain in the wind; eyes like petals of an open lotus; her face "suddenly wasted by grief, like the sun covered with darkness" | 10.11.6–7 |
+| | "in pain", and the men who come to her "in greater pain" | 10.16.23 |
+| | sore with grief, strong of mind: **she gets up** | 10.16.36 |
+| Yudhiṣṭhira | falls twice in one morning, senseless | 10.10.7–8, 30 |
+| | eyes full of tears, trembling | 10.11.3 |
+| | with the jewel: "a mountain with the moon" | 10.16.35 |
+| Nakula | goes, fetches, drives; no word of him is told | 10.10.26–27; 10.11.4, 28 |
+| Kṛṣṇa | "glad" | 10.16.1 |
+| The two old men | like two lit fires between two fires | 10.14.14 |
+
+## 40. Which LOOK in which cards
+
+| Who | LOOK | Cards |
+|---|---|---|
+| Aśvatthāman in the night | ASW_B, the dark cloth over his brow from day 17 on; **it slips off at the altar (SP-01-19) and the jewel is seen for the first time since day 16** [DESIGN] | SP-01-01 to 01-37 |
+| **Aśvatthāman by the sea** | **ASW_S** (new) | SP-02-10, 02-11 |
+| Aśvatthāman by the Gaṅgā | ASW_C | SP-02-13 to 02-19 |
+| **Aśvatthāman without the jewel** | **ASW_D** (corrected): the brow whole and bare | SP-02-21 |
+| Kṛpa, Kṛtavarman | KRP_B, KTV_A: mail off at 1.30, on again at 5.35–36 | SP-01-01 to 01-37 |
+| Duryodhana | DUR_X | SP-01-32 to 01-37 |
+| Dhṛṣṭadyumna | **DHD_N** (new) | SP-01-21 |
+| Uttamaujas, Yudhāmanyu | **UTM_N, YDM_N** (new) | SP-01-22 |
+| Draupadī's sons | **UPN_PRA, UPN_SUT, UPN_STN, UPN_SKR, UPN_SSN** (new) | SP-01-23 |
+| Śikhaṇḍin | **SKH_N** (new) | SP-01-24 |
+| The Night of Time | KLR_A | SP-01-25; one shot each in the nights of 2A and 2B, if the Captain agrees |
+| The god who smiles | SHV_B | SP-01-19 |
+| Sañjaya | SNJ_X; in the room SNJ_B | SP-01-38 |
+| The charioteer | **DSU_A** (new) | SP-02-01 |
+| Yudhiṣṭhira in the morning | YUD_NM: he slept by a river without mail | SP-02-01 to 02-22 |
+| **Yudhiṣṭhira with the jewel** | **YUD_MN** (new) | SP-02-23, 03-01, 03-04 |
+| Bhīma, Nakula, Sahadeva, Sātyaki | BHM_H (the broken mail hangs open), NAK_H, SAH_H (a band round the head), SYK_A | SP-02-01 to 03-04 |
+| Arjuna | ARJ_WC | SP-02-01 to 03-04 |
+| Kṛṣṇa | KRS_B, as he came back from Hāstinapura in the night | SP-02-01 to 03-04 |
+| **Draupadī** | **DRP_N** (new) | SP-02-05 to 03-04 |
+| Vyāsa, Nārada | VYA_B, NRD_A | SP-02-13 to 02-22 |
+
+**Night takes the iron off.** Kṛpa says it first: "their armour off, trusting, without sense like the dead" (5.11). Every one of the killed is seen in a white cloth. In eighteen days the audience has learnt to read men by banner, horse and mail: **now there is no sign on anybody, only faces.** That is why the faces must be known before.
+
+**White at night, white in the dream.** Karṇa's dream: ten people in white turbans will live (5.141.28, 38). Here all who die are in white too. Nobody says it. [DESIGN]
+
+## 41. The new people of this film
+
+| ID · LOOK | Who | Design (CE first) |
+|---|---|---|
+| CH_DHD_DRIVER · DSU_A | the one who came out | CE: he "got free somehow, from Kṛtavarman, who was busy" (10.6); he speaks five verses. [DESIGN]: planted early: in 2B and 3A he is the man who holds Dhṛṣṭadyumna's reins and hums. In the morning he does not hum |
+| X_CAMP_SLEEPERS | the camp | CE: trusting, victorious, yokes and armour off, tired from work (3.25). [DESIGN]: filmed once, slowly, forty seconds, as a victory: the audience must want to let them sleep |
+| X_CAMP_GUARDS | the men at the gate | CE: they leave the gate and run where they can (8.95). [DESIGN]: two of them, old and young, leaning on one spear |
+| X_DHD_WOMEN | the women | CE: they take him for a ghost and do not speak, from fear (8.23); then: "a rākṣasa or a man, we do not know him" (8.30). They are the camera of SP-01-21 |
+| X_PARISHADA | the companions | see `04` §FF |
+| ASW_S | the guest | CE: "highly honoured by the Vṛṣṇis" (12.11), alone with Kṛṣṇa (12.12). [DESIGN]: he has shells in his hand that he throws one by one into the water |
+
+## 42. Three lists of those who must not be killed
+
+| | Kṛpa (5.9–10) | Aśvatthāman (6.21–22) | the dying, of Arjuna (8.118) |
+|---|---|---|---|
+| the sleeping | ✔ | ✔ | ✔ |
+| who has laid his weapon down | ✔ | | ✔ |
+| car and horses loosed, mount killed | ✔ | | |
+| "I am yours"; who comes for shelter; joined hands | ✔ | | ✔ |
+| loose hair | ✔ | | ✔ |
+| who runs, who is frightened | | ✔ | ✔ |
+| the careless, the drunk, the mad | | ✔ | ✔ (the careless) |
+| cows, brāhmaṇas, kings, women, a friend, a mother, **a teacher**; the old, children, the simple, the blind; those just risen | | ✔ | |
+
+Three speakers, one Hindi: the items that come back must be the same words. The first two break the list within the hour. The third is said of a man who is not there.
+
+## 43. The fathers of this parva
+
+| Father | Son | What is said |
+|---|---|---|
+| Droṇa | Aśvatthāman | "You will never stand on the road of good men" (12.9), told by Kṛṣṇa to people who have just lost their sons. And the son has said all night long that he does it for his father |
+| Dhṛtarāṣṭra | Duryodhana | "Why did he not do it before?" (8.144–145) |
+| Kṛṣṇa | Pradyumna | "not even by him was it asked" (12.29–31) |
+| Yudhiṣṭhira and four brothers | five sons, and Abhimanyu | "How were they killed by a man who had done no great deed?" (17.2) |
+| Arjuna | the child who is not yet born | he hears where the reed will fall (15.31), and the CE gives him no word. **Neither do we** |

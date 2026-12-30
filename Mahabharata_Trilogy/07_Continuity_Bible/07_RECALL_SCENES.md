@@ -666,6 +666,47 @@ This table was the plan. **What was really cut in is in §3** (the rows `P2C07` 
 
 **Pictures of Parva 9 that later films need** (shot numbers when they are filmed): the iron man (11.11) · the man in gold and dust (10.9; 11.17) · the boys at the tent door in the evening light (10.8) · seven people going out of the light of the fires (10.10) · Kṛṣṇa's face turned to the dark camp (10.8; 14; 16) · the blind king's hand (11.11) · Rāma driving away (16.4) · the ash in the shape of a car (16.8: the bow that can hardly be strung) · the queens' road (11.9–11.10) · Yudhiṣṭhira's opened eyes (11.15; 12.1) · the cracked jar.
 
+## 4F. Film 3A, Parva 10: who remembers what, and which old shot is used
+
+*(Made before the scenes are written. What the finished chapters really do will stand in §3, "Film 3A".)*
+
+**The rule: in the night nobody has a memory.** No old picture between 10.1 and 10.9.56, except two voices. In the morning there is one old Hindi sentence (3.13.112) and one empty hand. The matches must be so exact that nobody needs a recall.
+
+| SPOKEN IN | BY | OLD MOMENT | WHAT WE CUT IN | RULE |
+|---|---|---|---|---|
+| 10.1.21–32 | — | Bhīma awake under a banyan (1.138) | the framing of `P1C05S01-01`; now the one who sits awake hates | match, LOCKED |
+| 10.1.36–42 | — | — | **new film:** the owl. Its branches are lit like the lanes of the camp | new |
+| 10.4.21–22 | Aśvatthāman | "where is sleep?" (5.33; series S33) | nothing: the same Hindi | R6 |
+| 10.5.9 | Kṛpa | he himself, among sleeping men, with a hand that takes only a cloth (4.61) | the lens and side of the face of `P2C06S76-07`; the sentence is spoken over it | match, LOCKED |
+| 10.5.16–25 | Aśvatthāman | Bhīṣma, Droṇa, Karṇa, Bhūriśravas, the king | nothing: he lists what he believes (knot: `00` §5) | R6 |
+| 10.6.3–17 | — | the man who walks before Arjuna (7.173.4–8) | nothing: the same gesture of the hand as in `P3C05S132-11` | match, LOCKED |
+| 10.6.1 (the sleeping camp) | — | the armies asleep on day 14 (7.159) | the same move and height as `P3C05S95-01` to `-10` | match, LOCKED |
+| 10.7.1–12 | Aśvatthāman | Arjuna's hymn (7.57.48–58) and Vyāsa's (7.173): the same names | nothing: the Hindi of S49 and `P3C05S132` | R6 |
+| **10.8.16** | — | hair in a hand: Draupadī's (2.60), Droṇa's (7.165.47) | the lens and distance of `P1C07S10-06` and `P3C05S112-06`. No recall | match, LOCKED |
+| 10.8.13–21 | — | his duel with the same man (8.42.38–45) | nothing: staged alike | match, LOCKED |
+| **10.8.53** | — | Abhimanyu with the wheel (7.47.38) | the lens and angle of `P3C04S75-06`, `-07`. One lamp for the low sun | match, LOCKED |
+| 10.8.64–69 | Sañjaya | dreams of the sleepers since the first night | if the Captain agrees: one shot each from 2A and 2B; else nothing | R1 |
+| 10.8.96–97 | — | names called in the dark | voices only, each once, out of the finished mixes of 1A, 1B, 2A, 2B: fathers and sons who called each other | voice |
+| 10.8.117–118 | the dying | Arjuna, who does not kill the sleeping, the one with joined hands | nothing: a face that says it | R6 |
+| 10.9.29 | Aśvatthāman, over the king | "two beggars" (5.123.19–21, Vidura) | nothing: the Hindi of C16 | R6 |
+| **10.9.47–48** | Aśvatthāman | Karṇa's dream of ten in white (5.141.27–39) | `P2C08S06-05` and `-07`, silent, two seconds each: seven, and three. **The only old pictures of the night** | R1, LOCKED |
+| 10.9.55 | Duryodhana | "I shall see you again" (3.236.9; 5.141.46) | nothing: the same Hindi | R6 |
+| 10.10.19 | Yudhiṣṭhira | "carelessness is death" (5.42.4; series S34) | nothing: the word "असावधानी" | R6 |
+| 10.11.7–8 | — | her fall in the hall (2.60–2.62) | nothing: this time somebody holds her | contrast |
+| 10.11.10–12 | Draupadī | "by good luck!" out of the mouth of the murderers (10.8.148) | nothing: the same word three times | R6 |
+| 10.11.23–24 | Draupadī | the lac house, Hiḍimba, Kīcaka | nothing: her voice low, his hands | R6 |
+| 10.12.12–23 | Kṛṣṇa | — | **new film:** the shore, the discus | new |
+| **10.13.5–9** | — | Kṛṣṇa's car at the gate of Indraprastha: Yudhiṣṭhira puts Dāruka aside and drives his friend (2.2.12–16) | the low angle of `P1C06S15-03`. **Now the friend drives the king** | match, LOCKED |
+| **10.13.17** | — | the reeds of the well (1.122.16–17) | the lens and closeness of `P1C03S25-07` to `-09`. No recall | match, LOCKED |
+| 10.13.20 | — | the seed of light in the hand (1.123.74) | the size and colour of `P1C03S40-12`, then larger | match, LOCKED |
+| 10.14.5 | Arjuna | his two arrows at the teacher's feet (4.48) | nothing: "Svasti", for a man whose father taught him | R6 |
+| **10.16.28** | Bhīma | "No husbands, no sons…" (3.13.112) | nothing: her Hindi of `P2C01S20-07`, now in his mouth; her face | R6 |
+| 10.16.33–35 | — | the consecration in the first hall (2.49) | the lens of the water over the head, dry this time: a strip of cloth | match |
+| 10.17.2–5 | Yudhiṣṭhira | — | nothing | — |
+| 10.18.13–14 | Kṛṣṇa | the deer of the sacrifice (series S49) | **new film:** one deer among the stars, ten seconds; the same leap as in S49 | new |
+
+**Pictures of Parva 10 that later films need** (shot numbers when they are filmed): the three on the road before sunrise (11.10) · Duryodhana's face at dawn, wiped clean (11.17) · Dhṛṣṭadyumna's garland (11.23; 18.5) · Draupadī getting up (11.15) · the two old men between two lights (12; 14) · the reed on the sand (14.65–14.69) · the shore with the ring (16.4; 16.8) · Kṛtavarman in the gate with fire behind him (16.4.16–28: Sātyaki throws it in his face).
+
 ## 5. Before you shoot a return to an old place: the list
 
 1. `04` §2: the floor plan. Who sits where? From which side does the light come?

@@ -607,3 +607,88 @@ LOC_HASTINAPURA_ROAD: the road of processions, brides, embassies (1A, 2A). In 9.
 - [DESIGN]: one river in twenty stations: salt flats → sand where the river is lost (36.1) → bowers → pools → snow light. Each tale is told at its own ford, by the people who live there. Between the tales always the same three things: awnings, water-jars, a white-haired giant who gives children to drink.
 - **While he walks, the war goes on without him.** At every tenth station one sound from far away. He hears it, and walks on. At the last station he throws one look back at the river, "again and again" (53.36), and drives to the ring.
 - In the film: ten seconds (SH-03-01).
+
+---
+
+# PART VI · Parva 10 (Sauptika), Film 3A
+
+All cards with their set: `generated/P10_G2_SET_REUSE.md`. Section numbers go on from Part V.
+
+## 43. The count
+
+| | Count |
+|---|---|
+| Sets used by the 65 cards | 9 |
+| …already in the Location Bible before this parva | 7 (three of them were empty names: now they are described from the CE) |
+| …new, now in the Location Bible | 2: Dhṛṣṭadyumna's house (LOC_DHD_HOUSE); the shore below Dvārakā (LOC_DVARAKA_SHORE) |
+| Told tales | 3: the discus (film), the Eldest under the water and the forgotten share (series 3A; one image in the film) |
+
+**The film becomes narrow.** From here on the camera has one tree, one gate, one bed, one face on the ground, one river bank. After nine parvas of plains and armies nothing is wide except the sky: at the beginning (1.25), at the gate, where the sky disappears (6.17), and at the end (18.14).
+
+## 44. One night on the map
+
+```
+                         NORTH
+   LOC_GANGA_VYASA (Bhāgīrathī, "the marsh")   ◄── wheel tracks from the camp (11.30; 13.12)
+                                                    a car with fast horses comes there before noon
+        LOC_OGHAVATI ── LOC_PANDAVA_CAMP_NIGHT ◄───── from the EAST ───── LOC_BANYAN_NIGHT
+        (the seven sleep)    one gate; a fence                             a great forest, lotus pools
+                                   │
+        LOC_SAMANTAPANCHAKA  (the king lies here)          LOC_HASTINAPURA, east, a few hours by car
+```
+
+- **The CE gives:** the three go south, come near the camp before sunset (1.1–2), hear the winners' noise, run to the east (1.4–5), rest near a forest (1.17–18). The winners' wheels and shouts are heard "on the eastern side" (1.62): nobody points in a direction in the film. At the camp there is one gate (*dvāra*) and a way over the fence (8.9). At dawn they reach the king (9.1). Sañjaya runs to the city at dawn (9.57). The seven are not in the camp (9.61.35–37). The rest is [DESIGN].
+- **Hāstinapura is a door that stays open.** "Let us go to Dhṛtarāṣṭra, Gāndhārī and Vidura and ask them" (2.31–32): we see for four seconds the road that leads there, white in the starlight, empty [DESIGN]. At SP-01-38 a man runs on it.
+
+## 45. The night in light
+
+| Hour | What the CE paints | The look [DESIGN] | Cards |
+|---|---|---|---|
+| before sunset (1.1) | fear, bushes | dirty gold, three men lying in it | SP-01-01 |
+| sunset, evening prayer (1.18–23) | lotuses, blue lilies, a thousand branches | water, lilac; three men with wet hands | SP-01-03 |
+| **night, "the nurse of the whole world"** (1.24–25) | "the sky, strewn with planets and stars, like a fine cloth" | no moon is named: only stars, and so many that they throw a shadow. **The most beautiful frame of the film** | SP-01-03 |
+| deep night | the owl; talk (1.36–5.27) | black tree, faces from one side; no fire: they are hiding | SP-01-04 to 01-15 |
+| at the gate (6) | "a light like moon and sun" | light from the wrong height: it comes from the gate and goes out over the plain | SP-01-16, 01-17 |
+| the altar (7) | gold; "the sky, the quarters and the space between" full of flames | gold without heat; behind it the companions like a feast day | SP-01-18, 01-19 |
+| the camp (8.10–8.69) | sleep, incense | one lamp in each picture, never two | SP-01-21 to 01-25 |
+| **the black dust** (8.90–98) | "the dust made the darkness twice as dark" | a black frame; only sound. After eleven seconds the eye believes it sees something | SP-01-26 |
+| fire (8.103–104) | three places | red from the side and from below; the first time in the night that one sees too much | SP-01-27 |
+| the still (8.120–121) | the dust lies down | grey smoke, crickets | SP-01-28 |
+| dawn (8.136; 9.57) | the hour of dawn | cold, green-grey; breath is seen | SP-01-30 to 01-38 |
+| the first sun (10.1) | "when that night had passed" | low gold over water; seven happy men | SP-02-01 |
+| **morning** (11.4) | "a car with the light of the sun" | against the light: she comes out of the sun | SP-02-05 |
+| towards noon (13–15) | two fires; the sky full of garlands of flame | the sun itself goes pale: the faces have two shadows each | SP-02-13 to 02-19 |
+| after noon (16.20–36) | | plain daylight: nothing beautiful in it | SP-02-22, 02-23 |
+| the last image | (18.13–14) | by day the stars are not seen: Kṛṣṇa's voice brings the night back over the same place | SP-03-03, 03-04 |
+
+## 46. The banyan: LOC_BANYAN_NIGHT
+
+- CE: near a forest thick with trees and creepers, water, lotus pools, lilies, "a banyan covered with a thousand branches" (1.17–21).
+- It is the third banyan of the six films in which somebody watches while others sleep: Bhīma over his mother and brothers (1.138; `P1C05S01`), the three by day (9.29.63), this one. **Same framing as `P1C05S01-01`: hanging roots, sleepers, one who sits awake.** There love kept him awake.
+- Zones: the root where Aśvatthāman sits; the two sleepers; **above, the tree as a town: thousands of sleepers each on its own perch.** The lanes of the camp are lit and framed like the branches: the audience recognises them without a word.
+
+## 47. The camp: LOC_PANDAVA_CAMP_NIGHT
+
+| State | CE | What we see | Cards |
+|---|---|---|---|
+| Asleep | tired, victorious, trusting (3.25; 5.38; 8.11) | forty seconds, a slow travelling shot through the lanes, faces, one by one: we know many of them. The wheel, the shield, the lance, the iron club, the bow lean at a tent door: **the five things of SP-01-23, seen before they are needed** | SP-01-15 |
+| Guarded | 6.3–17 | the gate, the being, and behind it the same sleepers in its light, who do not wake | SP-01-16 to 01-19 |
+| Entered | "where there was no gate" (8.9) | a fence, a shadow, no sound | SP-01-20 |
+| Awake | 8.70–98 | black | SP-01-26 |
+| Burning | 8.103–104 | three fires, two men in front of one gate | SP-01-27 |
+| Still | 8.120, 139 | "just as he had come" | SP-01-28, 01-30 |
+| **Morning** | 10.28–30; 11–12; 16.20–36 | **never from the front.** At SP-02-04 the camera goes backwards into the camp before the seven faces. After that only one piece of trodden ground with a piece of tent cloth, where a woman sits | SP-02-04 to 02-08, 02-22, 02-23 |
+
+**The rule of this set.** What was done there is heard, or read in faces. Only four things lie on the ground in the morning, and each was seen whole in the evening: a car wheel, a lamp, a garland, one sandal [DESIGN].
+
+## 48. The other places
+
+| Set | CE | Look and use |
+|---|---|---|
+| LOC_DHD_HOUSE | bed, linen, spread, garlands, incense (8.12–13); women in the house (8.22) | the only rich room of the night. The camera stands **with the women behind the curtain**. What it sees: a shadow, a lamp that rolls |
+| LOC_SAMANTAPANCHAKA | beasts all round (9.4), earth, a mace | the ring of 9.54 with nobody in it. The furrow. Light comes up during his last speech: at "Svasti" his face has colour, at "again" the sun is not yet there. **He does not see it rise** |
+| LOC_OGHAVATI | the seven went there "for good luck" (9.61.35–36) | water, sand, unyoked horses; a man comes running along the bank |
+| LOC_UPAPLAVYA | Nakula drives there; "where the wives of the Pāñcāla king are" (10.27); she had already heard (11.5) | one picture through an open door: she is standing. She has been standing for a while |
+| LOC_DVARAKA_SHORE | "by Dvāravatī, at the edge of the sea, alone" (12.12) | wet sand like a mirror: the only wide, bright, clean picture between two horrors. It lasts ninety seconds |
+| LOC_GANGA_VYASA | "the marsh of the Bhāgīrathī" (13.12); Vyāsa "sitting with ṛṣis at the water's edge" (13.13) | flat, reeds, old men on mats who do not stand up. The first shot of `P1C01` with Vyāsa on a river may answer here |
+| LOC_HASTINAPURA_CHAMBERS | the old king's questions (6.1; 8.1–4; 8.144–145) and his silence (9.59) | one lamp; after 9.58 none: "breathed long and hot, and sank in thought" |

@@ -55,6 +55,11 @@ His kit grows in five steps. Never show a later step early.
 - **The end of the car** (9.61.8–19): bow and two quivers are lifted off first; he gets down, then Kṛṣṇa lets go the reins and gets down; the ape is no longer there; the car blazes up and is ash. He has other cars later (10.12; 14.72): **never this one, never this ape** (`CHR_ARJUNA` ends).
 - **What he still has:** Gāṇḍīva, the two quivers, Devadatta, the white cloth. The next time he is without a car of his own he will understand 9.61.18–19: it had held together only because Kṛṣṇa sat on it.
 
+**What the Sauptika Parva adds (Parva 10, read in full):**
+- **On another man's car:** he has none of his own that morning; he sits beside Kṛṣṇa (10.13.5–6). Nobody mentions the ash of 9.61.
+- **The last divine weapon of the war** (10.14.5–6): he gets down quickly, bow and arrow in hand; first a "Svasti" for the teacher's son, then for himself and his brothers; a bow to gods and teachers; "may the weapon be stilled by the weapon". See `03` §4F.
+- **He calls it back twice in the text** (10.15.1, 5): only he can, because he has kept the vows (10.15.6–10). After 10.15.31 the CE gives him no word: his grandchild is in one of those wombs.
+
 ## 2. Bhīma
 
 | SINCE | FROM WHOM | WHAT | LOCKED LOOK | UNTIL |
@@ -79,6 +84,8 @@ His kit grows in five steps. Never show a later step early.
 **Horses in the war:** the colour of *ṛśya* antelopes, dark brown, equal to the wind in speed (5.55.13; 7.22.2).
 
 **Day 18.** The gold lion falls ringing with its net of bells, cut by Duryodhana (9.15.38–39); after that his car has no banner. The mace has the weight of half a mace more than Duryodhana's (9.32.17, sense). His mail is broken over the breast (9.56.64). The two duels of this book are fought with the same three rules (register `02` §29).
+
+**What the Sauptika Parva adds (Parva 10):** he goes first and alone, with Nakula at the reins and a bow with arrows (10.11.27–30); he runs at the man by the river with "Stay! Stay!" (10.13.15). He gives her the jewel and makes the only speech (10.16.25–32). The broken mail of 9.56.64 still hangs open.
 
 ## 3. Yudhiṣṭhira
 
@@ -142,6 +149,8 @@ No weapon, ever. What belongs to her is her hair (`01` §2) and three things she
 
 **At the Rājasūya:** he guards the rite holding bow, discus and mace (2.42.34); the discus is in his hand only when Śiśupāla falls (2.42.21). **After it:** he drives home in his own chariot (2.42.54). The chariot he took from Magadha is another one (§14).
 
+**What the Sauptika Parva adds (Parva 10):** his own car, described at last (10.13.1–9): four horses with their places (Sainya right, Sugrīva left, Meghapuṣpa and Balāhaka at the flanks), gold garlands, a flagpole by Viśvakarman, Garuḍa in a ring of light. He drives it himself (10.13.7). The discus: nave of vajra, a thousand spokes, iron (10.12.20); lent once, for as long as a man could try to lift it (10.12.17–23). It was won by twelve years on the side of the Himālaya (10.12.28).
+
 ## 7. Karṇa
 
 | SINCE | WHAT | LOCKED LOOK | UNTIL |
@@ -184,13 +193,17 @@ Two different armours: golden in the Virāṭa battle, white in the war. Do not 
 |---|---|---|---|
 | Droṇa | golden water-pot banner (4.50.6); golden altar on a golden staff, with flags (4.53.1); **red horses with copper faces, like coral** (4.53.2) | golden altar with water-pot and bow (6.17.24); golden car, red horses (6.20.11) | one banner that shows all three: a gold altar, a water-pot on it, a bow behind |
 | Kṛpa | blue flag, chariot covered with tiger skin (4.50.4) | a bull (7.80.14–15) | two banners, one per battle |
-| Aśvatthāman | a bow on the banner (4.50.9) | a lion's tail, like the young sun (6.17.21; 7.80.10–11) | the jewel in his forehead from birth to 10.16.32 |
+| Aśvatthāman | a bow on the banner (4.50.9) | a lion's tail, like the young sun (6.17.21; 7.80.10–11) | the jewel in his forehead from birth to 10.16.19 |
 
 **Droṇa, day 14 and 15 (DRO_W):** white mail, white clothes, white turban (7.63.29), red horses, a banner with the altar and a black antelope skin (7.63.30). By lamplight the mail looks golden (7.138.16): silver-white scales with a thin gold edge [the join: DESIGN]. On day 15 he lays the bow down on the car (7.165.33–35); nobody ever picks it up again on screen [DESIGN].
 
 **Aśvatthāman:** the weapon of Nārāyaṇa comes from his father's hands with a warning (7.166.43–50): not in haste, and it never comes twice (7.171.27–28).
 
 **Aśvatthāman in Parva 8:** the Pāṇḍya breaks the jewelled ornament of his helmet (8.15.37–38). It is not the jewel he was born with. From here on a plain helmet [DESIGN].
+
+**Aśvatthāman in Parva 10:** at the gate he throws everything he has, and it is gone: arrows, the spear of his car, a sword with a golden hilt "of the colour of the sky", the mace (10.6.10–16). What he carries into the camp was given to him an hour later: **one spotless sword** (10.7.64). At dawn its hilt has grown to his hand (10.8.136); at the king's side his hand is free again (10.9.9) and the sword is never named after that. By the Gaṅgā he has no weapon at all but a reed (10.13.17). His father had given him the Brahmaśiras "as if not very glad": even in the greatest danger never on men (10.12.6–8). **He knows how to send it and not how to call it back** (10.15.11–18, sense).
+
+**Kṛpa and Kṛtavarman in Parva 10:** armour off when he asks them to sleep (10.4.2), on again when they follow him (10.5.35–36). At the gate with bows and swords (10.8.99–102); they light the three fires (10.8.103).
 
 **Droṇa's gifts:** all the weapons of Rāma Jāmadagnya with their recall (1.121.20–22). **Ekalavya** gives his right thumb (1.123.35–38): his bow hand is never again as fast.
 

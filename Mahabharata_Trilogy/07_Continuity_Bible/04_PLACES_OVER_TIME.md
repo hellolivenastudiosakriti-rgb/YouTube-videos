@@ -408,9 +408,28 @@ The design is in `../05_Design_Registers_P05-18/03_SETS_LOCATIONS.md`, Part V. *
 | LOC_HASTINAPURA_CHAMBERS | the frame story steps into the film | 9.62.33 – 9.62.72 | night; the same room, and Sañjaya's place is empty: he is still on the road [DESIGN] | the carved screen; a plain bowl of water |
 | LOC_DURYODHANA_PALACE | the courtyard with the iron man | 9.32.4 – 9.32.4 | dawn, a boy rubs oil on an iron man as tall as BHM; hollows in his thigh and breast from thirteen years of blows [DESIGN] | — |
 
+## 3F. The places of Film 3A, Parva 10 (Sauptika)
+
+The design is in `../05_Design_Registers_P05-18/03_SETS_LOCATIONS.md`, Part VI. **From wide to narrow:** a sky, a tree, a gate, a bed, a black frame; in the morning a river, a piece of ground, a tent pole's shadow.
+
+| PLACE | STATE | WINDOW (CE) | HOW IT LOOKS NOW | NEVER CHANGES |
+|---|---|---|---|---|
+| LOC_BANYAN_NIGHT | sunset, then the most beautiful night | 10.1.18 – 10.5.38 | water, lotus and lily pools; a thousand branches; stars like a fine cloth (10.1.25). No fire: they are hiding | the crown of the tree of 9.29; the framing of `P1C05S01-01` |
+| LOC_PANDAVA_CAMP_NIGHT | asleep, seen by nobody | 10.5.37 – 10.6.2 | one travelling shot of forty seconds; at a door lean a wheel, a shield, a lance, an iron club, a great bow [DESIGN] | one gate, a fence |
+| LOC_PANDAVA_CAMP_NIGHT | the gate is full | 10.6.3 – 10.7.66 | a light like moon and sun out of the gate; behind it people who do not wake; later an altar in the open ground before it | the gate |
+| LOC_DHD_HOUSE | one lamp | 10.8.10 – 10.8.31 | white linen, garlands, incense (10.8.12–13); seen from behind the women's curtain | the curtain |
+| LOC_PANDAVA_CAMP_NIGHT | awake, black, burning, still | 10.8.32 – 10.8.139 | one lamp in a picture; then nothing at all (the double darkness, 10.8.90); three fires (10.8.103–104); half of the night, silence (10.8.120–125) | the gate, two men in it |
+| LOC_SAMANTAPANCHAKA | dawn | 10.8.136 – 10.9.59 | grey-green, dew on the mace, breath in the air; beasts at the edge; the light comes up while he speaks | the furrow |
+| LOC_HASTINAPURA_CHAMBERS | the telling ends | 10.6.1 ; 10.8.1 – 10.8.151 ; 10.9.57 – 10.9.59 | one lamp; after 10.9.58 none | the carved screen |
+| LOC_OGHAVATI | the first sun | 10.10.1 – 10.10.30 | seven rested men, unyoked horses, water; a man runs along the bank | the bend of 9.61 |
+| LOC_UPAPLAVYA | one open door | 10.10.26 – 10.11.5 | she is standing | the door of 5.1 [DESIGN] |
+| LOC_PANDAVA_CAMP_NIGHT | morning, seen only in faces | 10.10.28 – 10.11.30 ; 10.16.20 – 10.18.26 | a piece of trodden ground, a piece of tent cloth; the shadow of a pole that has moved; four things on the ground: a wheel, a lamp, a garland, one sandal [DESIGN] | what is behind the camera |
+| LOC_DVARAKA_SHORE | years ago | 10.12.11 – 10.12.40 | wet sand like a mirror, early light, two men, an iron ring | the sea on the left [DESIGN]: it will come at 16.8 |
+| LOC_GANGA_VYASA | before noon | 10.13.12 – 10.16.19 | a marsh, reeds, old men sitting at the water; then two suns; then one reed on wet sand | reeds of the same kind as at the well of `P1C03S25` |
+
 ## 4. Places waiting for their scenes
 
 These places have a design in the Location Bible. Their state row is written when their scene is written from the CE.
 
 - **Before the war:** nothing waits any more; the rows are in §3A.
-- **The war and after:** `LOC_KURU_ARROWBED` (again from 12.47 to 13.154), `LOC_BANYAN_NIGHT` (by night), `LOC_PANDAVA_CAMP_NIGHT`, `LOC_GANGA_VYASA`, `LOC_STRI_FIELD`, `LOC_GANGA_TIRTHA`, `LOC_FOREST_HERMITAGE`, `LOC_KRISHNA_FOREST`, `LOC_WEST_ROAD`, `LOC_SEA_SHORE`, `LOC_HIMALAYA_SNOW`, `LOC_SVARGA`, `LOC_NARAKA_ROAD`.
+- **The war and after:** `LOC_KURU_ARROWBED` (again from 12.47 to 13.154), `LOC_STRI_FIELD`, `LOC_GANGA_TIRTHA`, `LOC_FOREST_HERMITAGE`, `LOC_KRISHNA_FOREST`, `LOC_WEST_ROAD`, `LOC_SEA_SHORE`, `LOC_HIMALAYA_SNOW`, `LOC_SVARGA`, `LOC_NARAKA_ROAD`.

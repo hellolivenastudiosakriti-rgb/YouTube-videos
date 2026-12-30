@@ -41,10 +41,11 @@ Where the CE is silent, the detail is [DESIGN]. It is still locked.
 | YUD_F | 4.6.1 – 4.30.21 ; 4.63.1 – 4.64.37 | 53 to 54 | 53–54 | a brāhmaṇa's hair-knot | white cotton; golden, beryl-like dice wrapped in cloth under the arm (4.6.1) | weapons, crown | Kaṅka. After 4.63.44 (`P2C06S82-09`) his nose is bruised and a little swollen; the white cotton is wet with blood until the evening (4.64.2) |
 | YUD_K | 4.30.22 – 4.32.50 | 54 | ~54 | a brāhmaṇa's hair-knot | white cotton, and a borrowed coat of scales over it (4.30.24) | crown, gold | "their form hidden" (4.30.25). Bow and one plain quiver in the SHOTS only |
 | YUD_G | 4.65.1 – 5 ; 12 – 15 | 54 to 72 | 54–72 | grey-flecked beard, greying more each year | gold diadem, white silk | | He takes the king's seat (4.65); later he rules |
-| YUD_H | 5.149.47 – 7.48.53 ; 7.61.1 – 8.45.49 ; 9 – 11 | 55 | ~55 | grey-flecked beard | bronze-scaled armour, spear, gold diadem | | The war Mail from the march on (5.149.47, 50). When they sit in council in the camp (5.151 – 5.195) they are in the clothes of before: YUD_G . **Day 17:** the gold mail falls from him at 8.33.29. He goes on another man's car (8.33.44) and fights again before noon (8.38.14; 8.39; 8.44.12): then a plain grey spare mail without gold, and no diadem [DESIGN] **Day 18:** the same grey spare mail; at noon he drives his own horses (9.15.46), then stands on a car that does not move (9.16.36). At the lake he has his second gold mail brought, and gives it away (9.31.52–54) [whose mail it is: DESIGN] |
+| YUD_H | 5.149.47 – 7.48.53 ; 7.61.1 – 8.45.49 ; 9.1.1 – 9.62.73 | 55 | ~55 | grey-flecked beard | bronze-scaled armour, spear, gold diadem | | The war Mail from the march on (5.149.47, 50). When they sit in council in the camp (5.151 – 5.195) they are in the clothes of before: YUD_G . **Day 17:** the gold mail falls from him at 8.33.29. He goes on another man's car (8.33.44) and fights again before noon (8.38.14; 8.39; 8.44.12): then a plain grey spare mail without gold, and no diadem [DESIGN] **Day 18:** the same grey spare mail; at noon he drives his own horses (9.15.46), then stands on a car that does not move (9.16.36). At the lake he has his second gold mail brought, and gives it away (9.31.52–54) [whose mail it is: DESIGN] |
 | YUD_W | 7.58.1 – 7.60.34 | 55 | ~55 | grey-flecked beard, freshly bathed; gold diadem | yellow sandal, a garland, clean unworn white cloth, all his ornaments (7.58.9–25) | mail, weapon | One morning only. The last time the audience sees him clean |
 | YUD_BD | 8.45.50 – 8.50.47 ; 8.69.9 – 8.69.43 | 55 | ~55 | grey-flecked beard, hair undone | white cloth, clean bandages on arms, brow and breast [DESIGN], his jewels still on (8.33.30), a bed of gold (8.45.70; 8.69.10) | mail, diadem, weapon | Twice in one day the same bed: at noon he thinks that Karṇa is dead, at sunset it is true. For 8.69.26 a white upper cloth over the bandages |
-| YUD_NM | 6.41.7 – 6.41.95 ; 6.46.1 – 6.46.38 ; 6.82.52 – 6.82.56 ; 6.103.10 – 6.103.101 ; 6.115.27 – 6.116.51 ; 7.49.1 – 7.55.40 ; 9.6.1 – 9.6.41 | 55 | ~55 | grey-flecked beard, hair in a plain knot | plain quilted white tunic, belt, plain sandals [DESIGN] | mail, weapon, diadem | He takes mail and arms off himself (6.41.7) and puts the bright gold-shining mail on again (6.41.96). The same dress when they ask Bhīṣma how he can be killed (6.103.53) and at the bed (6.115.27; 6.116.5) **The evening of day 17 (9.6.22–41):** Kṛṣṇa tells him that Śalya is his share; he sleeps like an elephant from whom the dart has been drawn (9.6.39) |
+| YUD_NM | 6.41.7 – 6.41.95 ; 6.46.1 – 6.46.38 ; 6.82.52 – 6.82.56 ; 6.103.10 – 6.103.101 ; 6.115.27 – 6.116.51 ; 7.49.1 – 7.55.40 ; 9.6.1 – 9.6.41 ; 10.10.1 – 10.16.33 | 55 | ~55 | grey-flecked beard, hair in a plain knot | plain quilted white tunic, belt, plain sandals [DESIGN] | mail, weapon, diadem | He takes mail and arms off himself (6.41.7) and puts the bright gold-shining mail on again (6.41.96). The same dress when they ask Bhīṣma how he can be killed (6.103.53) and at the bed (6.115.27; 6.116.5) **The evening of day 17 (9.6.22–41):** Kṛṣṇa tells him that Śalya is his share; he sleeps like an elephant from whom the dart has been drawn (9.6.39) |
+| YUD_MN | 10.16.34 – 10.18.26 | 55 | ~55 | grey-flecked beard, hair in a plain knot | the same tunic with the marks of straps and dust; the jewel tied over his brow with a strip of white cloth | diadem, mail | "Like a mountain with the moon" (10.16.35). It is his teacher's son's, he takes it as what a teacher left over (10.16.34). No later verse shows him with it |
 | YUD_I | 16 – 18 | 91 | ~91 | long white hair and beard | bark cloth, staff | crown | The last journey |
 
 ### Bhīma
@@ -174,7 +175,8 @@ Her hair is a clock. Coiled and flowered while she is queen; loose from the mome
 | DRP_M | 3.248.1 – 3.256.30 | 52 to 53 | 48–49 | loose, sun-darkened face | as DRP_D, and over it an old silk upper cloth (3.250.1), taken from the bundles on Indrasena's chariot (3.24.4) [DESIGN] | braid, gold | He takes hold of the end of this cloth (3.252.23). She does not wear it again [DESIGN] |
 | DRP_E | 4.8.1 – 4.15.35 ; 4.15.36 – 4.64.37 | 53 to 54 | 49–50 | curled ends gathered and **hidden on the right side** (4.8.1); **loose again after the kick** (4.15.36) | ONE large, black, very dirty garment (4.8.2) | gold, ochre cloth, a neat braid | The sairandhrī |
 | DRP_F | 4.65.1 – 5 ; 7.54.1 – 7.55.40 | 54 to 55 | 50–51 | long hair, loose; in 5.80.33–34 she takes it in her left hand (that is the shot, not the look) | dark-blue silk, gold | | |
-| DRP_G | 10 – 15 | 55 to 72 | 51–68 | loose | white mourning cotton | ornaments | Her five sons are dead (10.8) |
+| DRP_N | 10.10.26 – 10.18.26 | 55 | ~51 | long hair, loose, unbraided since the hall | dark-blue silk, gold border, creased from the car, dust on one shoulder | ornaments, white cotton | She has heard it already in Upaplavya (10.11.5). She falls, Bhīma holds her (10.11.8); she sits down in fast (10.11.16); at 10.16.36 she gets up. White comes only with Parva 11 |
+| DRP_G | 11 – 15 | 55 to 72 | 51–68 | loose | white mourning cotton | ornaments | Her five sons are dead (10.8) |
 | DRP_H | 16 – 17 | 91 | ~87 | white, long | bark cloth | | |
 | DRP_I | 18 | — | ageless | | lotus garlands, sunlight | | Śrī |
 
@@ -268,7 +270,7 @@ His armour is another clock. It is not metal and not worn: it is skin that gleam
 | SNJ_A | 1.1.1 – 6.13.50 | 41 to 55 | 51–65 | | white cotton, no weapon small plain gold earrings (5.46.14), on in every earlier scene too | weapons | |
 | SNJ_B | 6.14.1 – 9.1.24 ; 9.2.1 – 9.24.45 ; 9.29.1 – 15 | 55 to 73 | 65–83 | | the same dress with battle dust | | |
 | SNJ_W | 9.24.46 – 9.28.37 | 55 | ~65 | | an old mail-coat too large over white cotton, a sword | the clean dress | The narrator fights, with four others, beside Kṛpa's men (9.24.46–51), and is taken alive by Sātyaki. Tied behind a car until 9.28.38 [the rope: DESIGN] |
-| SNJ_X | 9.28.38 – 9.28.61 ; 9.63.1 – 9.63.43 | 55 | ~65 | | torn white cotton with red spots, small plain gold earrings, a rope mark on both wrists | iron, a sword | Vyāsa: "Let Sañjaya go alive" (9.28.36–37). The king's hand on his shoulder (9.28.47). He carries both messages: from the lake (9.28.49–52) and from the dust (9.63) |
+| SNJ_X | 9.28.38 – 9.28.61 ; 9.63.1 – 9.63.43 ; 10.9.57 – 10.9.58 | 55 | ~65 | | torn white cotton with red spots, small plain gold earrings, a rope mark on both wrists | iron, a sword | Vyāsa: "Let Sañjaya go alive" (9.28.36–37). The king's hand on his shoulder (9.28.47). He carries both messages: from the lake (9.28.49–52) and from the dust (9.63) |
 | DRO_A | 1.121.8 – 1.121.10 ; 1.122.25 – 1.122.29 | -14 | ~16 | dark, matted hair (1.122.25) | āśrama cotton | | A student |
 | DRO_B | 1.121.10 – 1.122.45 | 9 to 15 | 39–45 | dark, poor | threadbare white cloth | gold | |
 | DRO_C | 1.122.46 – 1.124.16 ; 1.128.1 – 5 ; 6.115.27 – 6.116.51 ; 7.16.1 – 7.16.21 ; 7.32.1 – 7.32.20 ; 7.52.20 – 7.52.33 | 15 to 55 | 45–85 | white hair and beard (1.124.17), dark skin | white cotton, deerskin; a bow when a shot names it | a wealthy man's gold |  |
@@ -280,9 +282,10 @@ His armour is another clock. It is not metal and not worn: it is skin that gleam
 | KRP_X | 4.52.14 – 4.52.28 | 54 · looks 80 | looks 80 (truly 96) | white beard | white cotton, sacred thread; bow after bow, a spear, a mace are in the shots | the armour (4.52.13) | From the moment the armour is off until they carry him away; at 4.58.1 he is KRP_B again |
 | KPI_A | 1.121.11 – 1.121.23 | 15 | ~23 | | coarse white cotton | gold | |
 | ASW_A | 1.121.12 – 5 ; 6.115.27 – 6.116.51 | 15 to 54 · looks 18–35 | looks 18–35 (truly 15–54) | | white cotton, bow, **the jewel in his forehead** | a bare forehead | |
-| ASW_B | 4.24.1 – 4.62.11 ; 5.150 – 10.13 | 54 to 55 | 54–55 | the jewel | bronze armour; a bow on his banner in the Virāṭa (4.50.9), a lion's tail in the war (6.17.21) | | From 8.15.37–38 the jewelled ornament of his helmet is broken; the jewel he was born with is whole until 10.16 |
-| ASW_C | 10.10 – 10.16.31 | 55 | ~55 | the jewel | kuśa garment, ghee, dust |  |  |
-| ASW_D | 10.16.32 – 10.18 ; 11 | 55 | ~55 | a raw open mark where the jewel was | kuśa garment, dust | **the jewel, ever again** | Bhīma takes it to Draupadī (10.16.32–34) |
+| ASW_S | 10.12.11 – 10.12.40 | 48 | ~48 | the jewel; long black hair in the wind | fine white cotton, wet at the hem | iron | Told by Kṛṣṇa. A guest in Dvārakā while the five are in the forest (10.12.11). He asks for the discus "as if laughing" |
+| ASW_B | 4.24.1 – 4.62.11 ; 5.150 – 10.9.59 ; 11.10 | 54 to 55 | 54–55 | the jewel | bronze armour; a bow on his banner in the Virāṭa (4.50.9), a lion's tail in the war (6.17.21) | | From 8.15.37–38 the jewelled ornament of his helmet is broken; the jewel he was born with is his until 10.16.19. The dark cloth over his brow from day 17 slips at the altar (10.7) [DESIGN] |
+| ASW_C | 10.13.14 – 10.16.18 | 55 | ~55 | the jewel | kuśa garment, ghee, dust |  |  |
+| ASW_D | 10.16.19 – 10.18.26 | 55 | ~55 | a brow smooth, whole and bare | kuśa garment, dust | **the jewel, ever again**; a wound, a scar, a bandage | He gives it himself (10.15.31; 10.16.19) and goes to the forest while they all look on. The CE names no wound |
 | KUN_A | 1.104.1 – 1.104.14 ; 3.287 – 3.293 | -4 | ~15 | long braid | plain palace cotton | | |
 | KUN_B | 1.105.1 – 1.110.35 | -3 to -1 | 16–18 | coiled braid | red-and-gold cotton, ornaments | bark | The queen |
 | KUN_F | 1.110.36 – 1.116.31 | -1 to 14 | 18–33 | a plain coil | bark cloth and deerskin [DESIGN] | ornaments: given away (1.110.36) | In the hills |
@@ -406,9 +409,11 @@ These people have one look, or two far apart. The window is what matters.
 | DRU_C | 4.67.1 – 7 | 54 to 55 | 84–85 | |
 | DHD_A | 1.155.37 – 1.155.50 | 19 | ~17 | Diadem, armour, sword, bow: out of the fire (1.155.38) |
 | DHD_C | 1.155.51 – 5.195 | 19 to 54 | 17–52 | The prince; no armour at court |
-| DHD_B | 5.149.47 – 10 | 55 | ~53 | The war |
+| DHD_B | 5.149.47 – 9 | 55 | ~53 | The war |
+| DHD_N | 10.8.12 – 10.8.21 | 55 | ~53 | Asleep on white linen (10.8.12–13). He wakes from a foot, and knows him (10.8.14–15) |
 | SKH_A | 5.189.13 – 5.193.59 | 23 | ~18 | She is dressed as a king's son (5.189.13–17; 5.190.1), never as a princess. After the exchange (5.193.8) the same clothes and the same face, now a man |
-| SKH_B | 4.67.17 – 10 | 54 to 55 | 49–50 | |
+| SKH_B | 4.67.17 – 9 | 54 to 55 | 49–50 | |
+| SKH_N | 10.8.59 – 10.8.60 | 55 | ~50 | With a bow, among the Prabhadrakas (10.8.59). With him Sthūṇa's exchange ends (5.193.46–48) |
 | YAJ_A | 1.155.1 – 1.155.52 | — | 60 | |
 | UPY_A | 1.155.1 – 1.155.52 | — | 50 | |
 | PRS_A | 1.155.34 – 1.155.36 | 19 | ~39 | |
@@ -521,8 +526,10 @@ These people have one look, or two far apart. The window is what matters.
 | LKM_A | 5 – 7 | 55 | ~19 | |
 | DSN_A | 6 – 7 | 55 | ~20 | |
 | VDK_A | 7 | 55 | ~91 | |
-| UTM_A | 5 – 10 | 55 | ~30 | |
-| YDM_A | 5 – 10 | 55 | ~30 | |
+| UTM_A | 5 – 9 | 55 | ~30 | |
+| UTM_N | 10.8.32 – 10.8.33 | 55 | ~30 | He had guarded Arjuna's right wheel [see 2B] for a whole war |
+| YDM_A | 5 – 9 | 55 | ~30 | |
+| YDM_N | 10.8.34 – 10.8.36 | 55 | ~30 | He thinks: a rākṣasa has killed my brother (10.8.34) |
 | ALM_A | 6 – 7.84.30 | — | ageless | Ghaṭotkaca throws him down like a full pot on a stone (7.84.22). The two others of the night, another Alambusa (7.142.34) and Alambala, Jaṭāsura's son (7.149), are other men: `X_RAKSHASA` |
 | STK_A | 5.189.12 – 5.193 | — | ageless | |
 | VRE_A | 5.1.1 – 5.5.18 | 54 | ~92 | The honoured old man who sits in front with the two kings (5.1.3). The CE gives no name: nor do we |
@@ -530,6 +537,7 @@ These people have one look, or two far apart. The window is what matters.
 | RKM_A | 5.155.1 – 5.155.38 | 55 | ~51 | He comes in mail to both camps and goes home from both |
 | VSK_A | 5.149.47 – 11 | 55 | ~50 | Bhīma's charioteer; the man who waits beside an empty car (6.73.18–22). Hit on day 8 (6.91.71) |
 | CKT_A | 5.149.47 – 9.11.31 | 55 | ~45 | Day 7: he and Kṛpa fall senseless together (6.80.20–32) Falls to Duryodhana's lance (9.11.30–31) |
+| DSU_A | 10.10.1 – 10.10.8 | 55 | ~50 | Dhṛṣṭadyumna's charioteer: he got away from Kṛtavarman (10.10.6). In 2B and earlier in 3A he drives, in clean cotton [DESIGN] |
 | NIL_A | 5.149.47 – 7 | 55 | ~60 | Day 8 (6.90.27–33). Not the Nīla of Māhiṣmatī (5.163.4) |
 | SNT_A | 5.41.8 – 5.45 | — | ageless | |
 | IDS_A | 2.30 – 5 | 40 to 54 | 28–42 | He takes the empty chariots to Dvārakā (4.4.3) and comes back (4.67) |
@@ -541,11 +549,16 @@ These people have one look, or two far apart. The window is what matters.
 | UPB_SKR | 3.13.1 – 3.23.51 | 41 | ~4 | |
 | UPB_STN | 3.13.1 – 3.23.51 | 41 | ~3 | |
 | UPB_SSN | 3.13.1 – 3.23.51 | 41 | ~2 | |
-| UPP_PRA | 4.67 – 11 ; 15 ; 18 | 54 to 55 | 19–20 | Day 16: he kills King Citra (8.10); a spear through his right arm (8.10.27) |
-| UPP_SUT | 4.67 – 11 ; 15 ; 18 | 54 to 55 | 18–19 | Day 16: he fights Śakuni on foot with a broken sword (8.18.27–36) |
-| UPP_SKR | 4.67 – 11 ; 15 ; 18 | 54 to 55 | 17–18 | Day 16: he kills King Citrasena (8.10) |
-| UPP_STN | 4.67 – 11 ; 15 ; 18 | 54 to 55 | 16–17 | Day 16: he walks away looking back (8.18.15); day 17: hit by Vṛṣasena (8.62.53) |
-| UPP_SSN | 4.67 – 11 ; 15 ; 18 | 54 to 55 | 15–16 | In Parva 8 he is called Śrutakīrti: he takes his brother (8.18.36) and the beaten king (8.33.44) on his car |
+| UPP_PRA | 4.67 – 9 ; 15 ; 18 | 54 to 55 | 19–20 | Day 16: he kills King Citra (8.10); a spear through his right arm (8.10.27) |
+| UPN_PRA | 10.8.44 – 10.8.50 | 55 | ~20 | He knows him by nothing but the shout "Dhṛṣṭadyumna is killed" (10.8.44–45) |
+| UPP_SUT | 4.67 – 9 ; 15 ; 18 | 54 to 55 | 18–19 | Day 16: he fights Śakuni on foot with a broken sword (8.18.27–36) |
+| UPN_SUT | 10.8.44 – 10.8.52 | 55 | ~19 | With a lance, then with the sword (10.8.51) |
+| UPP_SKR | 4.67 – 9 ; 15 ; 18 | 54 to 55 | 17–18 | Day 16: he kills King Citrasena (8.10) |
+| UPN_SKR | 10.8.44 – 10.8.56 | 55 | ~18 | With an iron club (10.8.55) |
+| UPP_STN | 4.67 – 9 ; 15 ; 18 | 54 to 55 | 16–17 | Day 16: he walks away looking back (8.18.15); day 17: hit by Vṛṣasena (8.62.53) |
+| UPN_STN | 10.8.44 – 10.8.54 | 55 | ~17 | A car wheel in both arms (10.8.53): Abhimanyu's gesture (7.47.38) |
+| UPP_SSN | 4.67 – 9 ; 15 ; 18 | 54 to 55 | 15–16 | In Parva 8 he is called Śrutakīrti: he takes his brother (8.18.36) and the beaten king (8.33.44) on his car |
+| UPN_SSN | 10.8.44 – 10.8.58 | 55 | ~16 | Called Śrutakīrti here (10.8.57). His arrows hold him off for a moment |
 | CRV_A | 12 | — | ageless | |
 | PKT_A | 1.36 – 1.46 ; 14 – 18 | 91 | ~36 | |
 | VSM_A | 16 | — | ancient | |
@@ -617,6 +630,6 @@ Only the looks in this list may have a weapon or armour inside their description
 - **The Kauravas:** DUR_O, DUR_Z, DUR_V, DUR_E, DUH_O, DUH_Z, DUH_C, VIK_Z, YUY_B, LKM_A, DSN_A, DUR_M, DUR_L, DUR_G, DUR_X, DJY_A, DMK_A
 - **The elders:** BHS_F, BHS_W, BHS_V, BHS_D, BHS_E, PAN_C, SMD_A, DRO_D, KRP_B, ASW_B, BHU_A, DRO_W, SMD_B, BAH_B, BHU_B
 - **Kṛṣṇa and the Vṛṣṇis:** KRS_F, KRS_C, SYK_A, KTV_A, ABH_A, SMB_B, PDY_A, ABH_D
-- **Kings and allies:** CKR_A, SLV_A, DRU_C, DHD_A, DHD_B, SKH_B, SHL_B, JYD_B, VRT_B, VRT_C, UTR_B, UTR_C, SNK_A, SSM_A, ULK_B, BGD_A, DKT_A, CKT_A, NIL_A, SBP_A, UTM_A, YDM_A, UPP_PRA, UPP_SUT, UPP_SKR, UPP_STN, UPP_SSN, EKL_A, BBV_A, IRV_A, JRH_A, RKM_A, STJ_A, SLA_A, SRY_A, PNY_A
+- **Kings and allies:** CKR_A, SLV_A, DRU_C, DHD_A, DHD_B, SKH_B, SHL_B, JYD_B, VRT_B, VRT_C, UTR_B, UTR_C, SNK_A, SSM_A, ULK_B, BGD_A, DKT_A, CKT_A, NIL_A, SBP_A, UTM_A, YDM_A, UPP_PRA, UPP_SUT, UPP_SKR, UPP_STN, UPP_SSN, UPN_PRA, UPN_SUT, UPN_SSN, YDM_N, SKH_N, EKL_A, BBV_A, IRV_A, JRH_A, RKM_A, STJ_A, SLA_A, SRY_A, PNY_A
 - **The narrator, one hour long:** SNJ_W
 - **Gods, gandharvas, rākṣasas, Rāma Jāmadagnya:** SUR_C, SHV_A, SHV_B, GCH_A, ANG_A, CTS_B, GHT_A, GHT_B, ALM_A, PRM_A, SHV_C, GHT_C, AJP_A, ALY_A

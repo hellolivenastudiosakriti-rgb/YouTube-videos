@@ -137,6 +137,7 @@ What this file is for: one clock for the whole trilogy. Every age in the Cast & 
 | CH_SATYAJIT | -5 | [DESIGN] | a lord of the Pāñcālas |
 | CH_SUMITRA | 5 | [DESIGN] | Abhimanyu's driver |
 | CH_SATYAKI_DRIVER | 4 | [DESIGN] | Dāruka's younger brother (7.87.59) |
+| CH_DHD_DRIVER | 5 | [DESIGN] | Dhṛṣṭadyumna's charioteer: the one who came out (10.10.1–6) |
 | CH_SHALA | 3 | CE order | Bhūriśravas's younger brother (*śalāgraja*, 7.118.29, 32) |
 | CH_SHRUTAYUDHA | 15 | [DESIGN] | son of the river Parṇāśā (7.67.44) |
 | CH_DURJAYA | 1 | 1.107.34, 37 | the hundred were born within one month |
@@ -377,7 +378,10 @@ C01 is a cold open taken from Parva 6 and stands before the Udyoga scenes; the c
 | Droṇa in command, days 11 to 15 (Film 2B): 7.1–7.173. The CE gives no date, only hours; five days and one whole night | 55 | after the thirteenth year; the cold half of the year (7.57.13; 7.61.46; 7.121.15) |
 | Karṇa in command, days 16 and 17: 8.1–8.69. Two days and the nights before them. "Today it is seventeen days" (8.51.2); he dies in the late afternoon of day 17 (8.66.40; 8.67.33) | 55 | the same |
 | Śalya in command, day 18: 9.1–9.64. The evening before on the red river (9.3–9.6); Śalya falls at noon (9.1.10; 9.18.4); the lake; the duel in the afternoon (9.1.12; 9.56.34); evening (9.60.63); one jar of water at night (9.64.36–43). Rāma was away forty-two days (9.33.5) | 55 | the same |
-| the night of the raid; the last journey of the dead | 55 | the same |
+| The night after day 18: 10.1–10.9. Sunset under the banyan (10.1.24); half of the night, and the camp is still (10.8.125); dawn (10.8.136; 10.9.57: the king dies, Sañjaya's sight goes) | 55 | the same |
+| The morning after: 10.10–10.18. The charioteer; Nakula fetches Draupadī "at daybreak" (10.11.4); the Bhāgīrathī; the jewel; two answers of Kṛṣṇa (10.17–10.18). All of it before noon [DESIGN]. The three had met the blind king before sunrise (11.10.10, 23) | 55 | the same |
+| Told inside it: a morning by the sea below Dvārakā, while the five are in the forest (10.12.11) | ~48 [DESIGN] | in the forest years of Film 1B |
+| the last journey of the dead (Parva 11) | 55 | the same |
 | Parikṣit is born; the horse sacrifice | 55 to 57 | |
 | Dhṛtarāṣṭra, Gāndhārī, Kuntī and Vidura go to the forest | 70 | CE 31 |
 | The forest fire | 73 | |
@@ -431,3 +435,14 @@ Leave these open. Never "solve" one on screen.
 | The seer sees everything and is taken prisoner | Vyāsa's gift (6.2.10–12) against 9.24.46–51 and 9.28.35–40 | Both stay: Vyāsa had also said "he will come out of this war alive" (6.2.12), and at 9.28.37 he comes himself to keep his word. He sees what others cannot, and he is a man whom somebody can bind. After the king's death the gift is gone (10.9.58) |
 | Under which star did Rāma leave? | Maitra (9.33.5: Puṣya going, Śravaṇa coming back) against 9.34.12 | No star is named in the picture; only "forty-two days" |
 | Arjuna's white horses after the fire | the car burns "with its horses" (9.61.14, sense); he drives white horses at 10.12 and 14.72 | Kṛṣṇa takes the harness off before he gets down; no animal burns [BRIDGE] |
+| Can the camp be warned? | Kṛṣṇa knows it that night, says it aloud, and goes to the five on the river (9.62.66–73); the camp is not warned (10.8) | Both stay, with no reason given. His face only |
+| One gate or many? | the being stands at "the gate" (10.6.3; 10.7) and he goes in "where there was no gate" (10.8.9); the two wait at the gate (10.8.6, 99) | One gate. He climbs the fence beside it |
+| Who guarded the Pāñcālas? | the god says that he did it out of regard for Kṛṣṇa, "their time is up" (10.7.62–63); Kṛṣṇa says that the god gave the man his strength (10.17.6; 10.18.26); Yudhiṣṭhira says: carelessness (10.10.16–23) | Three answers, three voices. Nobody weighs them |
+| Did Vyāsa allow it? | "Do so … let it go into the wombs, and stop" (10.15.32) | He says it. The camera stays on his face, and Arjuna's |
+| Is there a promise about the child? | in Parva 10 Kṛṣṇa says that Parikṣit will live (10.16.2–3, 8, 14–15); the full promise "I will bring him to life" stands only in star lines here (*0068, *0070), and yet Uttarā's people quote it (14.65.17; 14.66.11) | 3A: only what 10.16 says. 3B: the quotation, without a flashback |
+| Is Drupada still alive? | killed in the night of day 14/15 (7.161); "her old father, the Pāñcāla king" stands beside her brother in Yudhiṣṭhira's grief (10.10.24) | The half-line is not spoken |
+| The fifth son's name | Śrutakīrti in the night (10.8.57–58), Śrutasena elsewhere (1.57.103; 1.213.73) | One face. No name is called in the dark |
+| How did Karṇa die? | "when the wheel of his car had fallen" (10.5.18), Kṛpa being answered by Aśvatthāman, against 8.67.8–11 (bow in his hand) | He says what he believes. No old picture under his words |
+| "No husbands, no sons" | said to Kṛṣṇa in Kāmyaka (3.13.112); Bhīma places it "when the king wanted peace" (10.16.26–28) | Her Hindi of B05, word for word. Nobody corrects him |
+| Two cars back | they go out on Bhīma's car and Kṛṣṇa's (10.11.27–30; 10.13.1–7) and come back "from the two cars" (10.16.23) | Kṛṣṇa, Arjuna, Yudhiṣṭhira on one; Bhīma, Nakula on the other. Sahadeva has stayed with her [DESIGN; 10.16.24 says "the Pāṇḍavas"] |
+| Sañjaya's sight | it leaves him when the king dies (10.9.58); the blind king had asked "tell me" until then (10.8.144) | The picture itself goes black. After it another voice tells |

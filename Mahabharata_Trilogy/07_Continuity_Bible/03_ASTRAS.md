@@ -36,7 +36,7 @@ An astra is a weapon released by mantra. The object on the string can be a plain
 | **Vajra astra** | from Indra, dear to him (3.169.12–13) | iron arrows that feel like the thunderbolt; the great shells fall in heaps (3.169.14–18) | plain iron arrows; each hit cracks like a struck cliff | a dry crack, no roll | the same |
 | **Sthūṇākarṇa, Indrajāla, Saura, Saumya** | Arjuna (3.163.32; 3.234.17) | only the names | Sthūṇākarṇa: arrows standing like posts. Indrajāla: a net of thin shadows on the ground. Saura: heat and glare. Saumya: cold white mist [all DESIGN] | by the picture | the gandharva fight 3.234 |
 | **Brahmāstra** | Arjuna; Pradyumna (3.20.17); others in the war | against the hunter: blazing arrows on every side, the four directions and the sky lit in one instant (3.163.33–34) | white daylight at the wrong hour, with no source | everything stops; then a wind | 3.163; WAR SLOT |
-| **Brahmaśiras** | Droṇa → Arjuna (1.123.74–78) | never on men: thrown at one of small power it would burn the world (1.123.75) | in the hand: a light no bigger than a seed, and the river round them goes flat (P1C03S40 12). Released: WAR SLOT (10.13–10.16) | `SFX_BRAHMASHIRAS` only when released; at the gift, silence | P1C03S40; Film 3A |
+| **Brahmaśiras** | Droṇa → Arjuna (1.123.74–78) | never on men: thrown at one of small power it would burn the world (1.123.75) | in the hand: a light no bigger than a seed, and the river round them goes flat (P1C03S40 12). Released: §4F (10.13–10.15) | `SFX_BRAHMASHIRAS` only when released; at the gift, silence | P1C03S40; Film 3A |
 | **Pāśupata / Raudra** | Śiva → Arjuna (3.41.7–22; 3.163.48–50) | made to end a world at the age's end; thousands of spears, clubs and serpent arrows come out of it; sent by mind, eye, word or bow. It stands beside him in a body, blazing like Death. Released once in our books: a man with three heads, nine eyes, six arms, hair like sun and fire, great serpents round the heads (3.170.39), then beasts of every kind fill the world (3.170.42–47) | **the same body both times**: tall, dark, standing at Arjuna's right shoulder, seen through heat; serpents move on the three heads. At the release the beasts pour out of his shadow | mountains shake; conches and drums far away; one crack without cloud (3.41.20–21) | P2C02S11; Hiraṇyapura 3.170 (`P2C04S07`); WAR SLOT |
 | **Yama's staff** | Yama → Arjuna (3.42.23–24) | cannot be turned back | a plain black staff given with both hands; in use WAR SLOT | the birds stop | P2C02S12; 4.59.21 (Yāmya) |
 | **Varuṇa's nooses** | Varuṇa → Arjuna (3.42.27–30) | they bound thousands of Daityas | ropes of moving dark water | a rope under strain, wet | P2C02S12 |
@@ -56,9 +56,7 @@ An astra is a weapon released by mantra. The object on the string can be a plain
 
 ## 4. WAR SLOTS (the night of Film 3A, to be read in the CE before they are drawn)
 
-| ASTRA | BOOK | WHAT WE HOLD NOW |
-|---|---|---|
-| the two Brahmaśiras facing each other | 10.13–10.16 | must grow out of the "seed" of P1C03S40: the same light, let go |
+Filled: the two Brahmaśiras are in §4F (Parva 10, read in full). No slot is open any more.
 
 When a slot is filled, first look here for an astra the audience has already seen. An Āgneya in the war is the same Āgneya that burned the gandharva's chariot.
 
@@ -151,6 +149,26 @@ Two slots are closed here: the Bhārgava weapon and the serpent arrow; and the l
 **Rivers:** at Karṇa's death they stand still (8.68.47); when Duryodhana falls they run backwards (9.57.55). Same bend, same camera place. Neither of them is an astra.
 
 **The next one is the last.** At 9.64.35 a man without a chariot says "by every means". The two Brahmaśiras of §4 are one night away.
+
+## 4F. What the Sauptika Parva shows (Parva 10, read in full)
+
+**One weapon, let go twice, by two pupils of one teacher.** Both have it from Droṇa (10.12.4–6; 1.123.74). Everything else of this parva is a sword, a noose, a voice.
+
+| WHAT | THE CE SAYS | LOCKED LOOK | LOCKED SOUND | WHERE |
+|---|---|---|---|---|
+| **the being at the gate eats his weapons** | arrows go in like rivers into the mare's fire under the sea; the spear breaks on him like a meteor on the sun; the sword dissolves like cotton; the mace is swallowed (10.6.10–16) | four things, four ways to vanish; no spark, no sound of a hit | the sound stops when the thing arrives | SP-01-16 |
+| **the altar and the offering** | a golden altar appears, fire on it fills sky and quarters (10.7.13–14); he goes into it with raised arms, "as himself the offering" (10.7.52–59); the god enters him (10.7.65) | gold without heat. He stands. No burning body, no pain on the face; the light goes out of the fire and into his eyes | drums far off, then one breath | SP-01-18, 01-19 |
+| **the reed** | fire is born in the reed, "as if to burn the three worlds, like Time and Death at the end" (10.13.20) | the seed of light of `P1C03S40`, now let go: it does not fly. It stands in the marsh and grows, hard white, without a shadow of its own | the two-word sentence "for no Pāṇḍava!", then a plucked string out of tune | SP-02-13 |
+| **the arrow of blessing** | after "Svasti" (10.14.5): it blazes with great flames like the fire at the end of an age (10.14.7) | the same light, warmer, round, from the other side; **every face has two shadows** | the same string, in tune | SP-02-14 |
+| **two old men between them** | "they stood between the two weapons, like two lit fires" (10.14.13–14) | no shield, no beam; two men with their hands hanging down | silence between two roars | SP-02-15 |
+| **called back** | Arjuna, at once (10.15.1, 5); no one but him can, not even Indra (10.15.6); whoever has not kept the vow and tries loses his own head (10.15.8) | the light goes back into a point on his arrow; one dark line stays on his palm [DESIGN] | everything he hears for a second is his own heart | SP-02-16 |
+| **not called back** | "this I cannot": it is let go on the wombs (10.15.31–33) | **not shown.** The light in the marsh is simply no longer there. Two faces: Vyāsa, Arjuna. One reed on wet sand | wind in reeds | SP-02-19 |
+
+**Rules.** No beams that push against each other; no explosion; no picture of a woman, a womb, a child. The signs in the sky are those of the CE: thunderclaps, meteors by thousands, the shaking earth (10.14.9–10; omen set E26).
+
+**What a land pays** where a Brahmaśiras is struck down by another highest weapon: twelve years without rain (10.15.23). That is why Arjuna does not fight on: keep one shot of a dry field ready [DESIGN], no more.
+
+**The discus on the sand** (10.12.17–23) is not an astra: a thing nobody else can lift. See `02` §6.
 
 ## 5. Loss of the astras
 

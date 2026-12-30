@@ -151,7 +151,7 @@ One staging for all of them (kit K32): one low lens from the front, one bowl of 
 | Droṇa | he will not take off his mail before all the Pāñcālas are dead (7.126.32; again 160.12) | DR-19-07; DR-25-10 | he takes nothing off; he lays the bow down (7.165.35) | |
 | Karṇa | every night "tomorrow I will throw it at Arjuna" (7.157.19–27) | DR-25-04 | never: thrown at Ghaṭotkaca (7.154) | in the morning he does not think of it (158.4–6) |
 | Karṇa | Kuntī's word: only one of the five (5.144.20–22) | — | kept with Bhīma (7.114.67) and Sahadeva (7.142.17) | bow-tip, one line, his face alone |
-| **Aśvatthāman** | the end of the Pāñcālas, and Dhṛṣṭadyumna first (7.166.26–28) | DR-27-09 | 10 (WAR SLOT) | his father's own last wish for him was mildness (7.126.34–36) |
+| **Aśvatthāman** | the end of the Pāñcālas, and Dhṛṣṭadyumna first (7.166.26–28) | DR-27-09 | 10.8.14–21, 58–62 | his father's own last wish for him was mildness (7.126.34–36) |
 | Yudhiṣṭhira | truth | 7.164.106 | broken once, low and unclear | 18.3: he must see hell for it (WAR SLOT) |
 
 ### 1D. Sworn, broken or paid in Parva 8 (Karṇa), Film 3A
@@ -192,6 +192,20 @@ One staging for all of them (kit K32): one low lens from the front, one bowl of 
 
 **The four oaths of the hall are all paid when Parva 9 ends** (Karṇa 8.67; Duḥśāsana 8.61; Śakuni 9.27; the thigh and the foot 9.57–9.58). From here on nobody in the family has an oath to hold on to. That is the silence of 9.61.
 
+### 1F. Sworn, broken or paid in Parva 10 (Sauptika), Film 3A
+
+| WHO | WHAT | WHERE | PAID AT | THE PAYOFF REPEATS |
+|---|---|---|---|---|
+| **Aśvatthāman** | "Without killing the killers of my father there is no sleep for me" (10.4.21–33, sense); then he will take off his mail (10.5.34, sense) | SP-01-12, 01-14 | 10.8; at 10.8.149–151 he runs to tell the king | the vow of 9.29.19–21, his father's of 7.126.32 |
+| **Aśvatthāman, to the god** | himself (10.7.54–57) | SP-01-19 | at once: the god enters him | the last "I offer" of the war; the first was arrows |
+| the three, each other | "We are one caravan" (10.5.30) | SP-01-15 | 10.9; they part after 11.10 | Duryodhana's lost caravan (9.63.34) |
+| **to Duryodhana** | "I have paid" (*ānṛṇya*): the debt to the king and the father | SP-01-31, 01-36 | 10.9.47–54 | the word is in his mouth before the duel (9.31.21) and last in Draupadī's (10.16.33) |
+| **Draupadī** | she sits down to fast to death unless Droṇa's son is paid; or: the jewel on the king's head, and she will live (10.11.14–15, 20) | SP-02-06, 02-07 | 10.16.33–36 | she keeps the second half. Nobody has to die for it |
+| Droṇa to his son | never on men, even in the greatest danger (10.12.8) | SP-02-09 | broken 10.13.18–19 | Arjuna's "except to counter weapons" (3.164.26), kept 10.14.6 |
+| **Arjuna** | no divine weapon on human beings (3.164.26) | — | **kept to the last** (10.15.2, 19–24): "sent not in anger, nor to kill you" | |
+| **Kṛṣṇa** | Parikṣit will live, hold the earth, learn the bow from Kṛpa (10.16.2–3, 8, 14–15) | SP-02-20, 02-21 | 14.65–14.69 | see the knot in `00` §5 |
+| Kṛṣṇa to Draupadī (5.80.44–49; 3.13.114–117) | the wives of those she is angry with will weep | — | 11; and she has to weep first | no picture |
+
 ## 2. Curses and boons
 
 | ON WHOM | BY WHOM | WHERE | COMES TRUE | NOTE |
@@ -203,6 +217,8 @@ One staging for all of them (kit K32): one low lens from the front, one bowl of 
 | Kubera, Maṇimat and his army | Agastya: they will be killed by a man; Kubera will be free when he sees that man (3.158.55–58) | B15, `P2C03S54` | already done by Bhīma (3.157) | told only after it has come true: Kubera is relieved, not cruel |
 | Karṇa | a brāhmaṇa: the earth will swallow the wheel (12.2.24) | KA-04-13 (told 8.29.31–39) | 8.66.42, 59 | the CE tells it only later: Karṇa to Śalya (8.29.31–39), Nārada (12.2). Do not show or hint at it before Film 3A |
 | Karṇa | Rāma Jāmadagnya: the Brahmāstra will not come at the hour of death (12.3.30–31) | KA-04-11 (told 8.29.3–7) | 8.66.42 (at 8.66.3 it still obeys him) | Karṇa himself says it first in open court, in Part 2 (5.61.2–4); then to Śalya (8.29.3–7), then Nārada (12.2–12.3). In 1A and 1B nobody speaks of it, not even Karṇa's face |
+| **Aśvatthāman** | Kṛṣṇa: three thousand years on this earth, alone, without anybody to speak to, in empty places, smell of pus and blood, no place among men (10.16.9–12) | SP-02-21 | from 10.16.19 on | Vyāsa: "it will be so" (10.16.16–17, sense). Aśvatthāman: "I shall stay among men, together with you" (10.16.18). Three thousand years: no "for ever", no Kali yuga |
+| the camp | "their time is up" (10.7.63) | SP-01-19 | 10.8 | said by the one who had guarded it |
 | Kṛṣṇa and the Vṛṣṇis | Gāndhārī (11.25.39–42) | WAR SLOT | Parva 16 | he half smiles (11.25.43): he already knows |
 | Jayadratha | Śiva: he may hold back all the Pāṇḍavas but Arjuna, once (3.256.28; told again 7.41.11–17) | B20; DR-05-01 | 7.41–7.42 | two tellings: one line now, no new picture |
 | whoever makes Jayadratha's head fall to the ground | his father Vṛddhakṣatra: his own head will burst (7.121.17–25) | DR-18-05 | 7.121.38–39: the father himself | Kṛṣṇa tells it in one breath, while the sun is going |
@@ -259,7 +275,19 @@ Before every scene ask: does this face know it yet?
 | Karṇa is Kuntī's son | as in Parva 8; Sañjaya knows, the king in the dust does not | the five, Duryodhana to his death | in the dust he still names him among his protectors: "Karṇa, best of all who bear weapons" (9.63.7) |
 | the car was already burnt | Kṛṣṇa | Arjuna | 9.61.18–19 |
 
-## 4. Wounds, scars and lost things## 4. Wounds, scars and lost things
+**Parva 10, who knows what:**
+
+| SECRET | WHO KNOWS | WHO DOES NOT | ON SCREEN |
+|---|---|---|---|
+| what will happen this night | Kṛṣṇa, the five, Sātyaki were told so by the river (9.62.73, sense) | the camp | nobody on the river speaks of it at 10.10. **No reason, no reproach** |
+| who is in the house | the women: "a ghost" (10.8.23), "a rākṣasa or a man, we do not know" (10.8.30) | the camp, to the end | nobody calls his name in the dark |
+| **who stood at the gate** | the audience; Aśvatthāman | Kṛpa and Kṛtavarman see only that he throws his weapons away [DESIGN]; the five learn from Kṛṣṇa: "the god of gods" (10.17.6) | the same gesture of a hand |
+| what the king dies knowing | "seven here, three there" (10.9.47–48); his enemies' sons are dead | that Karṇa was their brother | he dies "at rest" (10.9.52–56, sense) |
+| his hidden thought about the discus | Kṛṣṇa: "even he never said" what Aśvatthāman said (10.12.24–40) | the five, until this morning | the five hear that the man they hunt once wanted to fight Kṛṣṇa (10.12.36–37) |
+| **where the reed goes** | Vyāsa, Nārada, Aśvatthāman, Kṛṣṇa, the five | Uttarā, Draupadī [her not being told: the CE is silent] | nobody tells her in 10.16 |
+| Karṇa is Kuntī's son | Kṛṣṇa, Vyāsa, Sañjaya, the blind king | the five, Draupadī | not touched in this parva |
+
+## 4. Wounds, scars and lost things
 
 | WHO | WHAT | SINCE | STAYS? | WHERE IT SHOWS |
 |---|---|---|---|---|
@@ -285,7 +313,7 @@ Before every scene ask: does this face know it yet?
 | Duḥśāsana | five arrows in the chest (4.56.22, `P2C06S67-02`) | 4.56 | no scar told | — |
 | Duryodhana | an arrow in the chest (4.60.12, `P2C06S72-07`) | 4.60 | no scar told | he sits stiffly in the next court scene; nobody asks why [DESIGN] |
 | Jayadratha | head shaved in five tufts (3.256.9) | 3.256 | until it grows | covered by a helmet later |
-| Aśvatthāman | the jewel (10.16) | 10.16 | always | an open wound under a cloth |
+| Aśvatthāman | the jewel, given by himself (10.16.19) | 10.16 | always | a bare, whole brow (ASW_D). No wound: the CE names none |
 | Duryodhana | both thighs (9.57.44) | 9.57 | until death (10.9.55) | never shown: a dark cloth lies over his legs (look DUR_X); we see it in his arms |
 
 ### 4A. Wounds of Parva 6 (Film 2A): seen as cloth, light and gait, never as gore
@@ -356,6 +384,19 @@ Before every scene ask: does this face know it yet?
 | Dhṛtarāṣṭra | he falls senseless (9.1.38–40) | the morning after | always | "like a great story on a cloth" |
 | **Yudhiṣṭhira** | what he said to the man in the dust and what he did not stop (9.58.13–24; 9.59.28–34) | evening | until 12 | he speaks to him with wet eyes (9.58.18) |
 
+### 4E. Wounds of Parva 10 (Film 3A): the same rule
+
+| WHO | WHAT | SINCE | STAYS? | WHERE IT SHOWS |
+|---|---|---|---|---|
+| the camp | — | the night after day 18 | always | faces, four things on the ground, voices in the dark. No wound, no body |
+| Aśvatthāman | "three times red" (10.8.40); arrows of Draupadī's sons; one of Śikhaṇḍin's **between the brows** (10.8.59), a finger away from the jewel "whose wearer has no fear of weapons" (10.15.29) | that night | until he washes [by the river: DESIGN] | a dark coat, no face in light |
+| Duryodhana | (10.9.3–5) | since 9.57 | until dawn | three hands wipe his face |
+| **Yudhiṣṭhira** | falls senseless twice (10.10.7–8, 30) | the morning | the headache of the jewel [DESIGN: his hand goes to the strip] | the others hold him: Sātyaki, Bhīma, Arjuna, the twins (10.10.8) |
+| **Draupadī** | five sons, two brothers | the morning | always | she falls, Bhīma holds her in both arms (10.11.8) |
+| **Uttarā** | (10.15.33) | noon | until 14.69 | **never shown, never said in 10.16 before her** |
+| Aśvatthāman | the jewel | noon | always | he goes away while they all look (10.16.19) |
+| Arjuna | nothing on the body | noon | | one dark line on the palm that called the weapon back [DESIGN] |
+
 ## 5. Debts and gifts that must be remembered
 
 - **Karṇa's head, wet with the consecration and then with his father's tears** (1.127.2–4): whenever Karṇa is offered a crown, his hand goes to his hair. [DESIGN]
@@ -373,3 +414,6 @@ Before every scene ask: does this face know it yet?
 - **"He is to be guarded"** (9.61.23–24): Yudhiṣṭhira had put his brother into Kṛṣṇa's hands with honey-milk at Upaplavya. The debt is paid beside a heap of ash. In the same night his five sons have nobody to guard them (10.8).
 - **A traveller without his caravan** (9.63.34): the king says it of himself, the last one, walking behind all his dead. In 10.1 three men walk through a wood in the dark: the same picture, without his words [DESIGN].
 - **Sātyaki, pupil of Arjuna; Arjuna, pupil of Droṇa:** at one gate on one day all three stand opposite each other (7.66; 7.73; 7.88). Droṇa says it bitterly: "your teacher left the fight like a coward and went round me" (7.88.25); Sātyaki answers that he follows Arjuna's track on the king's order, wishes him well, and goes round him too (88.27–28).
+- **"She was angry then, and we have paid"**: Draupadī's own word is *ānṛṇya*, freedom from debt (10.16.33). Duryodhana wanted it (9.31.21), Aśvatthāman thought he had it (10.8; 10.9). She is the last who says it, and the only one who can stop.
+- **"The teacher's son is my teacher"** (10.16.33): she owes Droṇa's house respect, she gives it at the end of the worst morning; Kuntī's daughter-in-law remembers it when Gāndhārī stands before her (11.15) [DESIGN].
+- **Sthūṇa's loan** (5.193): given until Śikhaṇḍin falls in battle; free since 10.8.60. The film does not say so.

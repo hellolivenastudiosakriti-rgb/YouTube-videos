@@ -20,7 +20,7 @@ Weapons, armour, conches, banners and chariots have their own file (`02_WARRIOR_
 | **the one garment** `PR_DRAUPADI_ONE_CLOTH` | 2.60.15 | the same kind of cloth appears again and again (2.61.41): same colour, same weave → the heap in the middle of the hall → she leaves in one blood-stained garment (2.70.9) | 2.71 | plain white cotton, no border [DESIGN, looks DRP_J, DRP_C, DRP_L]; every garment in the heap is identical |
 | **Gāndhārī's cloth** `PR_GANDHARI_CLOTH` | 1.103.13 | folded many times, tied by herself → one glimpse from under its edge after the war: the tips of Yudhiṣṭhira's toes, and his nails lose their beauty (11.15.6–7, WAR SLOT) [toes, not fingers: our reading, he is bowing to her feet] | 15.45 | dark cloth, folded many times [the colour is DESIGN, set in P1C02S33]; older and thinner each time, never changed for a new one |
 | **Karṇa's basket** `PR_KARNA_BASKET` | 1.104.13; in full 3.292.6–7 | wicker, spread inside, sealed with wax, smooth, with a lid → Aśvanadī → Carmaṇvatī → Yamunā → Gaṅgā → Campā (3.292.25–26) → Rādhā | 3.293 | the same basket in both tellings (`P1C02S37`; `P2C05S16`–`P2C05S17`), with the same saffron thread round it: the protecting threads are CE (3.293.3), the colour is [DESIGN] |
-| **Aśvatthāman's jewel** | birth | in his forehead all his life → asked for (10.15.27) and given up (10.16.19) → Bhīma hands it to Draupadī (10.16.25) → by her word Yudhiṣṭhira wears it on his head (10.16.33–35) | Film 3A | a clear oval stone set in the skin, no gold round it [DESIGN]; after it a plain wound |
+| **Aśvatthāman's jewel** | birth | in his forehead all his life → asked for by Draupadī (10.11.20) and by Vyāsa (10.15.27), given by himself, with open hands (10.15.31; 10.16.19) → Bhīma hands it to Draupadī (10.16.25) → by her word Yudhiṣṭhira wears it on his head (10.16.33–35) | Film 3A | a clear oval stone set in the skin, no gold round it [DESIGN]; after it a whole, bare brow: no wound (the CE names none) |
 | **Varuṇa's conch of the consecration** | 2.49.14 | Kṛṣṇa pours from it; hundreds of conches answer; kings fall (2.49.15–18) | 2.49 | larger than any war conch, gold-washed inside |
 | **the iron man (Bhīma)** | made for Duryodhana (11.11.27) in the thirteen years | he strikes it every day (9.32.4; 9.57.16) → told by Kṛṣṇa at the lake (9.32.4) → put into the blind king's arms by Kṛṣṇa, crushed (11.11.15–23) | 11.11 | same height as BHM in the war looks; the dents of thirteen years are on it when the father closes his arms round it. **His son had it made; the CE says so in Kṛṣṇa's own words (11.11.27)** |
 
@@ -276,6 +276,28 @@ The full design is in `../05_Design_Registers_P05-18/02_PROPS_WEAPONS_CHARIOTS.m
 | **one jar of water** | 9.64.36–40 | Kṛpa | clay, a crack in the rim. The fifth consecration: the three jars of gold and earth are gone |
 
 **What does not exist in this film:** dice, or a hand that throws them · a lamp, a cave or a ladder in the lake · Kṛṣṇa slapping his own thigh · the words "the left thigh" at 9.57.18 · Gāndhārī opening her cloth to harden her son's body, a banana leaf · Śakuni's limp, dice made of bones · a crown on the man who comes out of the lake · a crown on Arjuna.
+
+## 3F. Things of Film 3A, Parva 10 (Sauptika)
+
+The full design is in `../05_Design_Registers_P05-18/02_PROPS_WEAPONS_CHARIOTS.md`, Part VI.
+
+| PROP | FROM – TO | WHO HOLDS IT | LOCKED LOOK |
+|---|---|---|---|
+| his own weapons | – 10.6.16 | Aśvatthāman; the being at the gate | arrows, car-spear, the sword with the golden hilt, the mace: gone |
+| **the sword of the god** | 10.7.64 – 10.8.139 | Aśvatthāman | long, plain, spotless; the hilt grows to his hand (10.8.136); by 10.9.9 his hand is open |
+| the shield with a thousand moons | 10.8.49 – 10.8.80 | Aśvatthāman | round, catches the one light |
+| white linen, garlands | 10.8.12–13 | Dhṛṣṭadyumna's bed | in the morning one garland on the ground [DESIGN] |
+| five weapons at a tent door | [planted 10.6.1] – 10.8.58 | Draupadī's sons | a bow, a lance, a car wheel, an iron club, a great bow |
+| **the noose** | 10.8.64–65 | Kālarātri | a real rope |
+| the mace beside the king | 9.31 – 10.9.13 | nobody | "like a loving wife on the bed of dharma"; dew on its rings |
+| **the discus** | 10.12.17–23, told | Kṛṣṇa; nobody else | thin, dark, iron; upright in wet sand |
+| a guest's gifts | 10.12.39, told | Aśvatthāman | two horses, wealth, jewels |
+| Kṛṣṇa's own car | 10.13.1–12; 10.16.22 | Kṛṣṇa drives | four horses, Garuḍa, a sound of birds |
+| **the reed** | 10.13.17 – 10.15.33 | the left hand of Aśvatthāman | from the bed of the reeds of 1.122.16–17 |
+| the arrow with "Svasti" | 10.14.4 – 10.15.5 | Arjuna | goes back into the quiver, whole |
+| **the jewel** | birth – 10.16.35 | Aśvatthāman; Bhīma; Draupadī; Yudhiṣṭhira | one strip of white cloth ties it on |
+
+**What does not exist in this film:** five heads · a bowstring as a noose for Dhṛṣṭadyumna (*0030) · a knife, tongs or oil for the jewel, a hole in a brow · a rope on Aśvatthāman's hands, or him led before Draupadī · a heavenly car for Duryodhana (*0046–*0048) · a torch in Aśvatthāman's hand · skulls or a hanging tongue on Kālarātri.
 
 ## 4. Never on screen in any part (not in the CE)
 

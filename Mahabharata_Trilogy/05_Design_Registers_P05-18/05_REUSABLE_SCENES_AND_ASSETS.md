@@ -603,3 +603,98 @@ The treeless slope at evening with the whole army; the red river; the plain at f
 42. **The hand of the blind king** (62.36): two old hands, one dark and one pale; rehearse without words.
 43. **K52**: one crane point, marked on the ground, used from 2A to 3B.
 44. The river road: a real river, twenty stations, for the series; ten seconds for the film.
+
+---
+
+# PART VI · Parva 10 (Sauptika), Film 3A
+
+## 39. Action kits
+
+### Old kits used in this parva
+
+| Kit | Where (cards) | What changes |
+|---|---|---|
+| K20 The camp | SP-01-15, 01-26, 02-04 | asleep, black, seen only in faces |
+| K22 Night, one lamp, two people | the talk under the tree (SP-01-06 to 01-14) | no lamp: they are hiding |
+| K11 The omen kit | none before the raid; E26 at noon | the night gives no sign |
+| K23 The feet | 1.58 (told); **8.14, 8.18**; 9.24 (told) | the foot he complains of is the foot he uses |
+| K34 The listener | 1.7–16; 6.1; 8.1–4; 8.144–145; 9.59 | he asks for the last time |
+| K38 What the hand does | the left hand and the discus (12.21); the left hand and the reed (13.17); the hilt (8.136); three hands on one face (9.9); two open palms (16.19) | the film of hands ends here |
+| K40 "Give me one moment" | Dhṛṣṭadyumna: "Teacher's son, kill me with a weapon, do not be long" (8.19) | here a man asks not for time but for haste |
+| K43 One man against the quarters | 6.17: he looks to all sides | and sees one face everywhere |
+| K46 Pairs of eyes | 16.23: she and they, "themselves in greater pain" | no word |
+| K52 He counts what is left | 9.47–48 | no crane this time: ten names whispered into an ear |
+
+### New kits
+
+| Kit | Where | What changes each time |
+|---|---|---|
+| **K54 · The one who sits awake** | Bhīma under the banyan (1.138, 1A); Arjuna on night 13 (7.55–57, 2B); four men on the night after Droṇa (8.1.4–8, 3A cold open); Aśvatthāman (10.1.32) | same size, same side of the face, the sleepers out of focus behind him |
+| **K55 · Hair in a hand** | Draupadī (2.60; `P1C07S10-06`); Droṇa (7.165.47; `P3C05S112-06`); Dhṛṣṭadyumna (10.8.16) | same distance, same length, three colours of hair. Black, white, copper |
+| **K56 · The wheel in both arms** | Abhimanyu (7.47.38); Śatānīka (10.8.53); [Karṇa pulls his out of the earth: 8.66.59] | three boys of one house, of whom one is an old man |
+| **K57 · The one who came out** | Sañjaya with lifted arms (9.1.15); Yuyutsu as the sun goes down (9.28.82); Sañjaya, running at dawn (10.9.57); **the charioteer (10.10.1)** | each time one man fewer has to be told |
+| **K58 · Forty seconds of trust** | the lanes of the camp (SP-01-15) | the same shot in the morning, backwards, with only faces (SP-02-04) |
+| **K59 · Old men between two weapons** | Nārada, the Vasus and the dead fathers stop Bhīṣma and Rāma (5.186.2–24; series S40); Nārada and Vyāsa between Arjuna and Droṇa's son (10.14.11–15) | **Nārada does it twice.** The first time both men listen and both can stop; the second time only one can |
+
+## 40. One night in eleven breaths
+
+| Breath | What | Length [DESIGN] | Sound |
+|---|---|---|---|
+| 1 | a sky | 0:20 | the insects wake (1.26) |
+| 2 | an owl | 1:10 | no music; a soft "hu" |
+| 3 | three men argue | 4:30 | leaves |
+| 4 | a camp sleeps | 0:40 | a thousand people breathe |
+| 5 | a gate | 2:10 | what he throws makes no sound when it arrives |
+| 6 | an altar | 2:40 | drums, from far, glad |
+| 7 | one house | 1:20 | two sentences; a lamp rolls |
+| 8 | five boys, one man with a bow | 1:30 | five weapons that fall |
+| 9 | she | 0:40 | nothing at all |
+| 10 | black | 0:50 | names |
+| 11 | the gate again; then crickets | 1:10 | the insects of breath 1 |
+
+Seventeen minutes between the first star and the hilt. **There is no minute without somebody who could still turn back**, up to breath 6.
+
+## 41. Told twice: one set of frames
+
+| Event | First | Second | What differs |
+|---|---|---|---|
+| The killing of the sleepers | the owl (1.36–42) | the camp (8) | the first is shown, the second is not |
+| Seven and three | Karṇa's dream (5.141.27–39; `P2C08S06`) | "seven are left, and we three" (9.47–48) | |
+| Bhīma's foot | 9.58.5 | 1.58; 9.24 | in his mouth |
+| Reeds | 1.122.16–17 | 13.17–20 | |
+| "By good luck" | 8.148 | 11.10–12 | same word "अहोभाग्य" |
+| "Svasti" | 9.55, a dying man to his friends | 14.5, a father to the killer of his son | |
+| "Caravan" | 5.30 | 9.38; 9.63.34 | same Hindi |
+| "Where is sleep?" | 5.33 (2A, S33) | 4.21–22 | |
+| The massacre | shown (8) | the charioteer (10.1–6), Yudhiṣṭhira (17.2–5), Aśvatthāman to the king (9.47–51) | five verses, four verses, five verses: each knows something else |
+| Droṇa's gift | 1.123.74 (1A): to Arjuna, glad | 12.5–9: to his son, not glad | |
+
+## 42. Crowds
+
+| Kit | CE | Cards |
+|---|---|---|
+| The winners, far: conches, drums, laughter | 1.4, 1.59–62 | SP-01-01, 01-06: only sound |
+| The sleepers | 3.25; 8.11 | SP-01-15 |
+| The companions | 7.15–48 | SP-01-18 |
+| The Hṛṣīkeśas | 6.9, 17 | SP-01-16 |
+| "Father!" "Son!": names in the dark | 8.96–97 | SP-01-26: **voices of all three films, each once** |
+| Those with joined hands | 8.100–102 | SP-01-27 |
+| Old ṛṣis by the water | 13.13 | SP-02-13 |
+
+## 43. New establishing plates
+
+The evening pools with lilies; the banyan against the stars; the road to Hāstinapura by starlight; the lanes of the camp asleep; the gate dark, the gate full of light; the sky without sky; the black dust (sound plate); three fires; the camp's fence at dawn; the ring of 9.54 at dawn; the Oghavatī in the first sun; the door at Upaplavya; the shore below Dvārakā; wheel tracks in ash, sand and grass; the marsh of the Bhāgīrathī; the river with two suns; one reed on wet sand; the stars with the deer.
+
+## 44. Build order (goes on from §38)
+
+45. **The sky of 1.25**: real night photography, weeks before the shoot.
+46. **The tree**: one banyan with its crows (real birds, one evening) and the same framing as `P1C05S01-01`.
+47. **The sleepers' forty seconds**: one take, rehearsed like a dance; all the actors of the killed are in it.
+48. **The gate**: a real gate, a light behind it on a crane, forty plates of Kṛṣṇa's actor. The being itself is built as a statue in parts: hand, eye, tusk, skin; never shown whole.
+49. **The altar**: a floor of brass that is lit from below; warm light, no gas flame near the actor.
+50. **Sound of the black dust**: recorded in the dark with thirty actors who know only one name each.
+51. **The hilt**: wax and resin; the actor's real effort.
+52. **Five boys, five weapons**: one shot each, one day, the last day of their work on the film.
+53. **The shore**: early, one morning, two men and an iron ring.
+54. **The river with two suns**: two real lamps on two cranes; the double shadows are made in the picture, not afterwards.
+55. **The jewel**: glass and one small battery light; it must look poorer in the hand than on the brow.

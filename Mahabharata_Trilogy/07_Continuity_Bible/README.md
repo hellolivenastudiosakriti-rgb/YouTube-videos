@@ -59,4 +59,6 @@ Parva 5 aur 6 kahan hain: `00` (C01–C48 ki rows), `01` (saare looks ki CE wind
 
 **Parva 9 (Film 3A ka doosra hissa) kahan hai:** `00` (din 18, §5 mein aath nayi gaanthein), `01` (naye looks: DUR_L jheel se bahar, DUR_G dushman ke sone mein, DUR_X dhool mein, SHL_S, SNJ_W, SNJ_X; Arjuna din 18 bhar ARJ_WC mein), `02` (teen gadaayein, Tvaṣṭṛ ka bhaala, Khāṇḍava wale rath ka ant), `03` §4E, `04` §3E, `05` §3E, `06` §1E aur §4D, `07` §4E (plan). Scenes abhi likhe jaane baaki hain.
 
+**Parva 10 (Film 3A ka teesra hissa) kahan hai:** `00` (raat aur subah, §5 mein gyarah nayi gaanthein), `01` (raat ke looks bina kavach ke: DHD_N, SKH_N, UTM_N, YDM_N, UPN_*; DRP_N, YUD_MN, ASW_S, DSU_A; ASW_D theek kiya gaya: maathe par koi ghaav nahi), `02` (Aśvatthāman ke haath se kya gaya aur kya mila; Kṛṣṇa ka apna rath), `03` §4F (do Brahmaśiras aamne-saamne), `04` §3F, `05` §3F (mani ka raasta), `06` §1F, §3, §4E, `07` §4F (plan). Scenes abhi likhe jaane baaki hain.
+
 `P3C06` se aage ka production abhi purana draft hai (CE se dobara likha jayega: Film 3A, 3B). Jaise Film 3A likhi jayegi, `tools/check_continuity.py` ki seema (`P3C05`) aage badhani hogi.

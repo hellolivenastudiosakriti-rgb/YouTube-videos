@@ -558,3 +558,97 @@ Between the second and the third the bearer is gone. Not shown how.
 ## 37. NOT CE for this parva
 
 A lamp, a cave, a ladder in the lake · Śakuni's limp, dice of bones, a family starved in prison · Kṛṣṇa slapping his thigh · "the left thigh" at 57.18 (the CE says *his thigh*) · Gāndhārī opening her cloth to make her son's body hard, a leaf round his waist · Yudhiṣṭhira's spear given by Śiva himself · Rāma choosing the place (*0313) · the covered sun in the king's list (*0364) · Jayantī (*0380) · "tonight the Pāṇḍavas" (*0401) · Sahadeva finding the hour of death for Duryodhana · a wreath of victory from Draupadī.
+
+---
+
+# PART VI · Parva 10 (Sauptika), Film 3A
+
+Generated list with every card: `generated/P10_G3_PROP_REUSE.md` (19 props). Section numbers go on from Part V. **This parva has very few things. Each of them has been on screen before, in another hand.**
+
+## 38. The jewel: PR_JEWEL
+
+| Moment | CE | Film |
+|---|---|---|
+| What it is | born with him (11.20; 16.21); who wears it has no fear from weapon, sickness, hunger, gods, Dānavas, Nāgas, rākṣasas, thieves (15.29–30) | in his forehead since 1A (P1C03). In 3A under a dark cloth from day 17 on |
+| Seen again | — | SP-01-19: at the altar the cloth slips [DESIGN]. A cool, clear light, not a lamp |
+| Asked for | Draupadī: "Kill that sinful man, and let me see the jewel. When I have put it on your head, king, I will live" (11.20) | she looks at a bare head |
+| Given | Vyāsa: "Give them this jewel" (15.27); "Here is the jewel, here am I" (15.31); "he gives the jewel" (16.19) | two open hands. **Nobody touches his head. No blood, no wound, no tool.** The CE does not describe how it comes away: the film cuts from the brow to the open palm |
+| Carried | the five hurry to Draupadī with it (16.21) | in Bhīma's fist |
+| Tied | "Let the king tie this jewel on his head" (16.33); "thinking it was what his teacher had left over, and because of Draupadī's word" (16.34) | a strip torn from a white cloth [DESIGN] |
+| Worn | "a mountain with the moon" (16.35) | YUD_MN: the last image but one |
+| Afterwards | no verse shows it again | 3B does not show it either [checked: the anointing in 12.40 does not name it] |
+
+**The same gem, three owners in one morning:** a man who has lost everything, a man who has won and does not want it, and between them a woman's open hand. She does not wear it for a second.
+
+## 39. The reed: PR_REED
+
+| | Father | Son |
+|---|---|---|
+| CE | 1.122.16–17: a handful of reeds, charged with a mantra, to bring a children's ball out of a well | 10.13.17–20: one reed, with the left hand; "for no Pāṇḍava!" |
+| Old shot | `P1C03S25-07` to `-09` | the same length, the same closeness, the same plucked string, out of tune |
+| Number | many reeds, one after the other, make a rod | one is enough |
+| Who looks | a boy, Arjuna | the same man, forty years on |
+
+The word of the CE for both is *iṣīkā*. Real reeds from the same bed. The end that burns stays dark afterwards: one last picture of a reed on wet sand (SP-02-19).
+
+## 40. What the CE counts as the weapon Brahmaśiras
+
+- Given by Agastya to Droṇa's line (12.13; 1.123.74: Droṇa to Arjuna "with use and withdrawal"); given to Aśvatthāman "as if not very glad" (12.6), with the words "even in the greatest danger, never on men" (12.8).
+- Only a brahmacārin can call it back; who is not one and tries, it cuts off his own head (15.7–8).
+- Where it is struck down by another highest weapon there is no rain for twelve years (15.23).
+- How it looks and sounds: `../07_Continuity_Bible/03_ASTRAS.md` §4.
+
+## 41. The sword of the sky, and three others
+
+| Thing | CE | Film |
+|---|---|---|
+| His own weapons, thrown at the gate one after the other: arrows, car-spear, a sword with a golden hilt "of the colour of the sky", a mace | 6.10–16 | swallowed like water by the fire under the sea; the spear breaks like a meteor on the sun; **the sword "dissolved like cotton"** (6.15); the mace is eaten. Each has its own way to disappear, no repetition |
+| **The god's sword** | "a spotless, highest sword" (7.64) | plain, long, no jewel, no sound when drawn. It is seen three times: given; far off in the lanes as a line of light; stuck to a hand |
+| The shield with a thousand moons | 8.49; "a hundred moons" 8.80 | the round thing that catches the only light |
+| **The hilt** | "as if they had become one" (8.136) | the hand of an actor and a hilt of wax; he tries to open it finger by finger |
+
+After 8.136 the CE never mentions the sword again. At 9.9 his hand is free: he wipes the king's face with it. [We show the fingers opening there: DESIGN.]
+
+## 42. The car wheel
+
+7.47.38–39: Abhimanyu, the wheel held high, runs at Droṇa. 10.8.53: Śatānīka lifts a car wheel with both arms and strikes Droṇa's son on the chest. Same wheel size, same lens (`P3C04S75-06`, `-07`), same low angle; there low sun and dust, here one lamp. The third wheel of the war is Karṇa's (8.66–67).
+
+## 43. The discus on the sand: PR_DISCUS
+
+- CE: a good nave, a thousand spokes, nave of vajra, of iron (12.20); he takes it with the left hand, cannot move it, then with both, cannot lift nor shake it (12.21–23).
+- [DESIGN]: as in 1A (Khāṇḍava, P1C06): thin, dark, hardly bigger than a plate. It stands in wet sand and leaves no mark. The small waves go round it. He is a strong man: we see it in his neck. **Nobody laughs.**
+- What he takes home: "a pair of horses, wealth, many kinds of jewels" (12.39): gifts for a guest.
+
+## 44. Two cars
+
+| Whose | CE | Film |
+|---|---|---|
+| **Kṛṣṇa's own** | four horses with names and places: Sainya right pole, Sugrīva left, Meghapuṣpa and Balāhaka at the flanks (13.2); garlands of gold; a flagpole by Viśvakarman "like a piece of māyā" (13.3); Garuḍa in a ring of light (13.4); a sound as of birds in flight (13.9) | seen in 1A, 1B, 2A at the gate or far off. **Here we ride on it.** Kṛṣṇa in the middle, Arjuna and Yudhiṣṭhira at his sides "as the Aśvins at Vāsava's" (13.6). Dāruka is not on it: "he makes them get on, and drives the horses himself" (13.7, sense) |
+| Bhīma's | limbs bright with gold; Nakula drives (11.27–28) | the only car that is left of the five brothers' war cars [DESIGN] |
+| The way back | "from the two cars" (16.23) | the five brothers, Kṛṣṇa, two sages: nobody speaks on the way |
+| The three cars of the night | the horses let loose, water, unyoked (1.2, 18, 23); he yokes his alone "to one side" (5.28); "like three fed fires" (5.37) | dark, no bells, cloth round the wheels [DESIGN] |
+
+## 45. Small things that carry a scene
+
+| Thing | CE | Where |
+|---|---|---|
+| The white bed | linen, a rich spread, garlands, incense (8.13) | SP-01-21: afterwards one garland on the ground |
+| The women's lamp | — [DESIGN] | the only light in the house; a hand puts it out in fear |
+| The wiped face | they wipe the blood from the king's face with their hands (9.9) | nobody has a cloth |
+| **The mace** | "it does not leave the hero … like a loving wife on the bed of dharma" (9.12–13) | dew on the gold rings. 3B: the wives come to him at 11.17–11.20 |
+| Red on white | "it would be like red put on white" (5.15) | a cloth, one drop |
+| The noose | (8.64–65) | a real rope, dyed; she holds it like somebody who leads cattle home |
+| The wheel tracks | "from his own camp he takes the track of the car of Droṇa's son" (11.30) | ash, sand, grass |
+| Draupadī's place on the ground | she sits down in fast before the king (11.15–16) and sits there still (16.21, 23) | the same piece of ground all morning: the shadow of a tent pole has moved |
+
+## 46. Told in this parva, not in the picture
+
+| Thing | CE | Rule |
+|---|---|---|
+| Ropes for boys who are sold a lie | Bhīma's "drinking" (16.30) | not spoken here; 3B tells the truth of it (11.14.14–18) |
+| "No husbands, no sons, no brothers, and not you" | 3.13.112, quoted 16.28 | same Hindi as `P2C01S20-07`, L04; her face, no old shot |
+| The house of lac, Hiḍimba, Kīcaka | Draupadī to Bhīma (11.23–24) | words only |
+
+## 47. NOT CE for this parva
+
+Five heads in a cloth, on a spear, in Duryodhana's hands · a bowstring round Dhṛṣṭadyumna's neck (*0030) · a knife, tongs or sword at the jewel; a hole in the forehead; oil · a rope round Aśvatthāman's hands before Draupadī · a chariot of flowers for Duryodhana (*0046–*0048) · a lamp or torch in Aśvatthāman's hand · a garland of skulls or a tongue on Kālarātri · a second arrow from Kṛṣṇa's discus round the womb.

@@ -409,3 +409,65 @@ And one tale: when the Great Lord mounts the car of the gods, the horses "went t
 **Restraint.** The sun is struck three times by meteors in one day and swallowed once. The film takes **one** thing from each set: E21 the animals that pass on the left; E22 nothing; E23 one elephant that weeps; E24 the wells that rise (a bucket that floats up by itself); E25 the river that stands still and turns. ⚠ E24's dark sun: a brown dimness for ten seconds, no black disc: the audience would think of the sun trick that the CE does not have.
 
 **The river pair.** E20: the rivers stand still for Karṇa (8.68.47). E25: they flow back for Duryodhana (57.55). Same bend of the same river, same camera, one evening later.
+
+---
+
+# PART VI · Parva 10 (Sauptika), Film 3A
+
+## EE. The being at the gate, the god at the altar
+
+| | At the gate (6.3–17) | At the altar (7.59–66) |
+|---|---|---|
+| Form | CR_GATE_BEING: skin of a tiger, black deer skin, snakes, thousands of eyes, flame out of every opening | SHV_B: calm, "as if smiling" |
+| Voice | none | the only words of the god in this book |
+| Name | nobody says one: "I do not know it, however I think" (6.29) | "the holy Mahādeva himself" (7.59) |
+| Scale | the gate of the camp is under his arm | a man's size |
+| Light | "like moon and sun" | gold, from the altar |
+| What he does | takes every weapon and gives nothing back | takes a man, and gives a sword |
+
+- **It is the same one; the film does not say so.** The CE lets the god say it himself: "I guarded the Pāñcālas at once, and made many illusions" (7.62). Match: one gesture of the hand, seen big at the gate, small at the altar [DESIGN].
+- **S49 has already told this watch** ("Kurukṣetra mein Arjuna ke aage kaun chal raha tha?"): same design, same lens; the film shows it from the other side, from outside the gate.
+- **The Hṛṣīkeśas** (6.9, 17): out of the rays, by hundreds and thousands, with conch, discus and mace. Each has the calm face of KRS_B, made of light, none of them looks at him. "He saw the sky made no sky, by Janārdanas." **Of all pictures of this parva this one must not look like a computer:** real faces, one actor, many plates, the oldest trick of the cinema.
+- What the god says of Kṛṣṇa: "nobody else is dearer to me" (7.61). What Kṛṣṇa says of the god: "I know him as he is" (17.8). They do not meet in this book.
+
+## FF. The companions: X_PARISHADA
+
+- CE, thirty-four verses long (7.15–48), and full of joy: heads of many animals; many arms, none; faces like conches, ears like conches, garlands of conches, voices like conches (7.23); crests, shaven heads, matted hair, crowns, turbans (7.23–25); lotus wreaths (7.26); bells, banners, drums (7.27–31); **dusty and muddy, all in white cloths and white garlands** (7.30); they sing, dance, leap, jump (7.32); "always glad, without envy" (7.40); "at whose deeds the Lord himself is always astonished" (7.41); "he guards them as his own sons" (7.42).
+- **They are not frightening because of how they look. They are frightening because they are glad.** "They would make fear in the three worlds by being seen. The strong one looked at them and felt no pain" (7.49): the first sign that this man is no longer afraid of anything.
+- Casting: the camp's unseen people of S49 (X_SHIBIR_JAN) stand among them with their own faces. Masks by one hand, from wood, cloth and shell. Nobody is a joke; no actor's body is used as a fright.
+
+## GG. Kālarātri
+
+| | CE | Rule |
+|---|---|---|
+| Look | black, red mouth and eyes, red garlands, red paste, one red cloth, alone, a crest, a noose (8.64) | KLR_A. No tongue, no skulls, two arms |
+| What she does | she has bound men, horses, elephants, and sets out, leading them (8.65) | she walks as if she took cattle home in the evening |
+| Face | **smiling** (8.65) | kind. That is the terror of it |
+| Before | in dreams, on other nights since the war began (8.66–67) | one shot each in the nights of 2A (C27–C47) and 2B (E43–E50), four seconds, a sleeper's eyelids and a red cloth that goes by [DESIGN: for the Captain to decide] |
+| "This is that" | (8.69) | a man wakes, sees her, and is not surprised |
+
+Series: she is close to *mṛtyu* (Death, a woman in red who weeps, only in the Appendix of the CE: not used).
+
+## HH. Animals
+
+| Who | CE | Rule |
+|---|---|---|
+| **The crows** | thousands, asleep, happy, each on its own perch (1.34–35) | real birds for the wide shot; soft breathing of the whole tree |
+| **The owl** | loud-voiced, great, yellow-green eyes, tawny; he makes a soft sound like a bird about to settle (1.36–38); glad at the end (1.42) | one trained eagle-owl and one shadow. No blood, no close-up of a dead bird: feathers come down on a sleeping man |
+| Kṛṣṇa's four | Sainya, Sugrīva, Meghapuṣpa, Balāhaka (13.2) | dappled, pale bay, two dark; "a sound as of birds in flight" (13.9): the opposite of the owl |
+| Horses and elephants of the camp | tear their ropes, run loose, tread on people (8.85–92) | sound in the black dust. In the morning one horse stands and waits |
+| Jackals | round the king (9.4) | eyes; an arm that moves |
+| The deer | the sacrifice, pierced, "with the fire" (18.13) | CR_STAR_DEER; in S49 it was made of flame. Here of stars: **the same leap** |
+
+## II. The last two astras of the war
+
+See `../07_Continuity_Bible/03_ASTRAS.md` §4 and §4F. In short: the first is a word of hate and one reed; the second a word of blessing and one arrow; both are the same weapon (12.4–6), and both are the same fire. The one that is called back leaves a mark on the man who calls it. The other one goes where nobody films it.
+
+## JJ. The omen kit of this parva
+
+| Set | CE | Signs | Card |
+|---|---|---|---|
+| E26 When the two weapons stand | 14.9–10 | many thunderclaps, meteors fall by thousands, great fear comes to all beings; the sky is full of sound and garlands of flame; the whole earth shakes with mountains, woods and trees | SP-02-14 |
+| E27 When the god takes up the bow (told) | 18.9–12, 15 | the earth shakes, mountains tremble; the wind does not blow, fire that is fed does not burn, the ring of stars reels, the sun does not shine; the gods lose their sense | SP-03-03 |
+
+**Restraint.** Before the raid the CE gives no sign at all. The night is beautiful (1.24–26). Do not add any. E26: the film takes the thunder without cloud and the leaves of one tree that stand still. E27 is for the series; the film keeps "the fire, though fed, did not burn": the small fire beside the seven goes pale.
