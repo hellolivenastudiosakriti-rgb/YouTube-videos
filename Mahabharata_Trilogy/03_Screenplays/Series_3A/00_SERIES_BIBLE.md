@@ -46,6 +46,12 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | SRW_D | CH_SARASVATI | Sarasvatī as a mother (9.50.9–24, 36–37) | — | the face of SRW_A to C, full and calm; green-brown cloth heavy with water, sleeves rolled up; a child on her hip whom she never puts down in the first years [DESIGN] | S63 |
 | SRS_B | CH_SARASVATA | Sārasvata as an infant and a small boy (9.50.11–24) | newborn to ~6 | SRS_A's clear grey-brown eyes; always wet; laughs without a sound under water [DESIGN] | S63 |
 | ALU_A | CH_ALAMBUSA | Alambuṣā, the Apsaras whom Indra sent (9.50.7–8) | ageless | grey-gold cloth from throat to foot, a face that is sorry to be here [DESIGN]; not CH_ALAMBUSHA, the rākṣasa | S63 |
+| VKN_A | CH_VRIDDHA_KANYA | Kuṇi Gārgya's daughter, called the Old Maiden (9.51.3–16) | ~20 to ~80 | fine brows (*subhrū*), eyes like white lotuses (9.51.5); grey cotton; by the end white hair to the knee, bent, a stick, the same eyes [DESIGN] | S64 |
+| VKN_B | CH_VRIDDHA_KANYA | The Old Maiden for one night (9.51.17–21) | seems ~20 | heavenly clothes, garland and jewels (9.51.17); a light of her own (9.51.18); the hands move like an old woman's, slow and sure [DESIGN] | S64 |
+| SGT_A | CH_SHRINGAVAT | Śṛṅgavat, Gālava's son (9.51.14–23) | ~35 | thin, dark, honest, a borrowed upper cloth; he has never been looked at like that [DESIGN] | S64 |
+| KNY_A | CH_KUNI | Kuṇi Gārgya (9.51.3–4) | ~70 | a small bright old man with ink-black eyes who made one thing in his life and is content [DESIGN] | S64 |
+| KRU_B | CH_KURU | Kuru behind the plough, "many years" (9.52.2–14) | ~60 | KRU_A's face, burnt almost black, white stubble, a loincloth, a crown hung on the plough handle [DESIGN] | S64 |
+| SNL_A | CH_SHANDILI | Śāṇḍilya's daughter, chaste from childhood (9.53.6–8) | ~30 | white cotton, short hair, a broom; looks up once, as if somebody had called her from a roof [DESIGN] | S64 |
 
 ## 3. New places
 
@@ -89,6 +95,11 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | LOC_LOKA_SEEDHI | The worlds one above another (9.49.24–49) | each world a floor of light with its own fire, its own smell and its own sound; between them dark blue air [DESIGN] | S62 |
 | LOC_SARASVATA_TIRTHA | Sārasvata's ford (9.50.2–51) | a green bend of the river with one old fig tree; in the great drought a crack of water no wider than a boat between white banks [DESIGN] | S63 |
 | LOC_INDRA_SHASTRA | Indra's armoury (9.50.25–27, 30) | a hall where every weapon hangs in order, and none is right [DESIGN] | S63 |
+| LOC_VRIDDHAKANYA | The Old Maiden's ford (9.51) | a lonely wood above a bend; a stone step worn hollow by one pair of feet; later, for one night, a mat of jasmine and four lamps [DESIGN] | S63, S64 |
+| LOC_KURU_KHET | The field before it was a field (9.52.2–14) | hard red earth from edge to edge of the sky, one furrow, then a thousand; the same plain as LOC_SAMANTAPANCHAKA | S64 |
+| LOC_VISHNU_ASHRAMA | The great hermitage below the mountain (9.53.1–8) | mango and madhūka, plakṣa and banyan, jackfruit and arjuna (9.53.2) | S64 |
+| LOC_PLAKSHA_SROTA | The spring under the plakṣa, source of the Sarasvatī (9.53.10–11, 33) | a cleft no wider than two hands under the roots of one tree; the water comes out without a sound [DESIGN] | S64 |
+| LOC_KARAPACHANA | Kārapacana, and the hermitage of Mitra and Varuṇa on the Yamunā (9.53.11–31) | cold blue water, white stones, a ring of flat seats for people who tell stories [DESIGN] | S64 |
 
 ## 4. New extras, creatures and props
 
@@ -161,5 +172,6 @@ Built from `src/` by `tools/build_series.py --series 3A`. The verse range is eve
 | S61 | बारह बरस, एक दिन | 9.46.1–29; 9.47.1–61; 9.48.1–23 | 43:00 |
 | S62 | चुप मेहमान | 9.49.1–65 | 32:10 |
 | S63 | साठ हज़ार बूढ़े, एक बच्चा | 9.50.1–51 | 32:05 |
+| S64 | एक रात, एक हल, एक गीत | 9.51.1–26; 9.52.1–21; 9.53.1–37 | 48:20 |
 
 The card ranges are in `06_Story_Design_P05-18/STORY_DESIGN_3A_Karna_Shalya_Sauptika.md`, series table.
