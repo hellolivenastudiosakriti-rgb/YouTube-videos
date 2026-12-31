@@ -333,6 +333,7 @@ SH-04-09 · Title · TAG · CE ref
 - **"If he had made peace when Bhīṣma was killed, it would have been well here, Mādhava. The fool of a Dhārtarāṣṭra, a child, did not do it (23.19, sense). … And I do not know for what reason the battle went on, when Śaṁtanu's son had been felled to the ground (23.21, sense). Then Droṇa was killed, best of those who know Brahman, and Karṇa Vikartana: and still the slaughter did not stop" (23.23, sense).** Eight times (23.23–30): for the charioteer's son with his sons; for Śrutāyus and Jalasaṁdha; for Bhūriśravas, Śalya, Śālva; Jayadratha, Alāyudha, Bāhlīka, Somadatta; Bhagadatta, Sudakṣiṇa, Duḥśāsana; kings of many lands; the brothers killed by Bhīmasena.
 - "Who born in a family, and born a Kaurava too, would make so great an enmity for nothing?" (23.31, sense). "He who refused Bhīṣma, Śaṁtanu's son, Droṇa and Vidura when they spoke for peace: what medicine is there for him today? (23.34, sense). From folly he turned back his old father, Janārdana, and his mother, who spoke what was good for him, with no honour" (23.35, sense). **"Vidura, the great soul, told me many times: 'Never, while he lives, will Dhṛtarāṣṭra's son give you your share, my dear' (23.37, sense). 'As long as breath is in him he will do evil to you, who do no evil'" (23.38, sense).** When he was born the siddhas said many times: "Reaching this bad-souled one, the kṣatra will go to its end" (23.42, sense).
 - **"Today I shall kill all the fighters, Mādhava (23.44, sense) … Today, Mādhava, I shall make it safe for the Dharma king, when I have killed this weak host, before the eyes of Dhṛtarāṣṭra's son" (23.48, sense).**
+- Lines (CE), added for the screenplay: 23.15, 23.16, 23.21, 23.23, 23.26, 23.27, 23.28.
 - Film: ⭐ the refrain cut on the faces of the dead, one breath each. He is not proud. He is tired: *eighteen days*.
 
 **SH-02-03 · The second arrow is not needed** · `MENTION` · CE 9.23.49–64
@@ -351,11 +352,13 @@ SH-04-09 · Title · TAG · CE ref
 **SH-02-06 · "What will the king do for you?"** · `MAIN` (short) · CE 9.24.34–45, 9.24.52–56
 - **Aśvatthāman, Kṛpa and Kṛtavarman do not see king Duryodhana in the army of cars, and ask the kṣatriyas: "Where has Duryodhana gone?" (24.36, sense).** They think him killed, and ask with fallen faces (24.37, sense). Some say: "When his driver was killed he went where Saubala is" (24.38, sense). **Others there, badly wounded: "What do you want with Duryodhana? See if he lives! Fight, all of you together! What will the king do for you?" (24.38–39, sense).** They, their limbs cut, their beasts dead, say softly: "Let us kill this whole army that surrounds us; for here come all the Pāṇḍavas, who have killed the elephants" (24.40–41, sense). Hearing this, Aśvatthāman breaks the Pāñcāla king's army and goes with Kṛpa and Kṛtavarman to Saubala, to look for Duryodhana (24.42–43, sense). The Pāṇḍavas come on; our army is pale and without hope for its life (24.44–45, sense).
 - Bhīma has destroyed the army of elephants with his mace (24.52, sense). The three ask again: where has the king gone (24.55–56, sense).
+- Lines (CE), added for the screenplay: 24.39.
 - Film: an old man's voice, a leg gone: said without hatred.
 
 **SH-02-07 · The narrator is taken** · `MAIN` · CE 9.24.46–51
 - **Narration (CE), Sañjaya: "Seeing them surrounded, their weapons mostly used up, king, I too laid down my own life (24.46, sense) and, with four others, fought the Pāñcāla's army, standing where Śāradvata stood" (24.47, sense).** "We five, hard pressed by the Kirīṭin's arrows, had a great battle there with Dhṛṣṭadyumna … beaten by him, we all went from that battle" (24.48, sense). **"Then I saw Sātyaki, the great car-warrior, coming; with four hundred cars the hero ran at me in the fight (24.49, sense). Freed with difficulty from Dhṛṣṭadyumna, whose beasts were tired, I fell into Mādhava's host, as an evil-doer into hell" (24.50, sense).** For a while a dreadful fight. **"Long-armed Sātyaki killed all that I had round me, and took me alive, fainted and fallen on the ground" (24.51, sense).**
 - ⚠ CE knot: he has the divine sight by Vyāsa's gift (6.2.9–13), and "will come free from this battle" (6.16.9–10): the text keeps both, the seer and the prisoner.
+- Lines (CE), added for the screenplay: 24.46, 24.47, 24.49.
 - Film: ⭐⭐ the voice of three films stops in the middle of a sentence. We see from outside, for the first time in battle, the man who tells: dust, an old mail coat, a hand that holds a sword badly. Then a rope.
 
 **SH-02-08 · "My birth has borne fruit"** · `MENTION` · CE 9.25
@@ -367,6 +370,7 @@ SH-04-09 · Title · TAG · CE ref
 - Only Duryodhana and Sudarśana are left of your sons, in the middle of the horses (26.1, sense).
 - **Lines (CE): Kṛṣṇa to Arjuna: "Most of the enemies are dead, the kinsmen are safe. There comes the bull of the Śinis back: he has caught Sañjaya (26.2–3, sense). Nakula and Sahadeva are tired, Bhārata, from fighting the wicked Dhārtarāṣṭras with their men (26.4, sense). … There stands Duryodhana in the middle of the horses, Pārtha, the umbrella held over him, looking about again and again (26.7, sense). … Kill him, and your work will be done" (26.8, sense).**
 - Arjuna: "Bhīma has killed all of Dhṛtarāṣṭra's sons, giver of honour; and those two that stand, they will not be today, Kṛṣṇa (26.13, sense). … **Five hundred horses are left of Śakuni Saubala; two hundred cars, Janārdana, a hundred elephants, and three thousand on foot (26.15, sense). Aśvatthāman and Kṛpa, the lord of Trigarta, Ulūka and Śakuni, and Kṛtavarman of the Sātvatas (26.16, sense): that is all the army that is left to Dhṛtarāṣṭra's son (26.17, sense).** Nobody on earth is free from Time (26.17–18, sense). **Today the great king will be without an enemy (26.18, sense). … Today I shall take away the king's long wakefulness, when I have felled the Gāndhāra with sharp arrows (26.20, sense). I shall take back those jewels which bad Saubala took by a trick when he played in the hall (26.21, sense). Today all the women of the City of the Elephant will know it, when they hear that their husbands and sons are killed by the Pāṇḍavas (26.22, sense). Today, Kṛṣṇa, the whole work will be done" (26.23, sense).** "Drive on, hero: I shall kill" (26.26–27, sense).
+- Lines (CE), added for the screenplay: 26.7, 26.8, 26.13, 26.20.
 - Film: "those two that stand" and, cut in, a prisoner tied behind Sātyaki's car, who sees everything.
 
 **SH-02-10 · The end of the sworn men** · `MAIN` (short) · CE 9.26.29–54
@@ -382,6 +386,7 @@ SH-04-09 · Title · TAG · CE ref
 - **"But Śakuni, when he saw his son killed there, Bhārata, his throat full of tears, sighed, and remembered the word of the steward (27.31). He thought for a while, his eyes full of tears, breathing" (27.32, sense)**, and goes at Sahadeva with three arrows.
 - ⚠ Not CE: the limp, the dice of bones, the revenge for a family starved in prison: nowhere in the CE or its apparatus.
 - ⚠ Pair: Vidura's word in the hall (2.55–57). Two men remember him within an hour (28.26).
+- Lines (CE), added for the screenplay: 27.19.
 - Film: ⭐⭐⭐ the face we have hated since 1A in a full close-up; no music; no flashback of the dice. Only the sound of the hall far away, Vidura's voice without words.
 
 **SH-02-12 · "Be a man!"** · `MAIN` · CE 9.27.33–63
@@ -391,6 +396,7 @@ SH-04-09 · Title · TAG · CE ref
 - Yours run to all sides, their mouths dry (27.61, sense). The Pāṇḍavas blow conches, Keśava with them, glad (27.62, sense); they honour Sahadeva: **"By good luck, hero, you have killed the cheat, the evil soul, with his son" (27.63, sense).**
 - ⚠ Pair: his vow in the hall was a sentence with a condition: "if you stand in the battle by the kṣatriya law, son of Subala" (2.68.41). Today he gives him the chance to fulfil it.
 - ⚠ Care: 27.56–60 off screen: dust; a hand that opens; a lance falls.
+- Lines (CE), added for the screenplay: 27.46, 27.47.
 - Film: Sahadeva speaks low. His own mother's brother has been dead since noon.
 
 **SH-02-13 · "He looked in all directions: the earth was empty"** · `MAIN` · CE 9.28.1–23
@@ -398,6 +404,7 @@ SH-04-09 · Title · TAG · CE ref
 - **Narration (CE): "Eleven full armies had come together for your son, Bhārata: they were killed in battle by the Pāṇḍus and Sṛñjayas, lord (28.14). Among those thousands of great kings of yours only Duryodhana was seen, king, badly wounded (28.15, sense). Then he looked to all sides and saw the earth empty, bare of all fighters (28.16, sense); and the Pāṇḍavas glad, roaring, all their purpose reached; he heard the sound of the arrows of those great souls (28.17, sense). And darkness came on Duryodhana, great king; and he set his mind on going away, without army and without beasts" (28.18, sense).**
 - What is left to the Pāṇḍavas (28.19–23): two thousand cars, seven hundred elephants, five thousand horses, ten thousand on foot, with Dhṛṣṭadyumna.
 - ⚠ Care: "badly wounded" shown by his walk.
+- Lines (CE), added for the screenplay: 28.13, 28.14, 28.16.
 - Film: ⭐⭐⭐ one full turn of the camera with his eyes: from the same camera place where eleven armies stood in 2A (C27). Same light, same drum on the ground, broken.
 
 **SH-02-14 · On foot** · `MAIN` · CE 9.28.24–30
@@ -410,6 +417,7 @@ SH-04-09 · Title · TAG · CE ref
 - The army that is left is killed (28.31–32, sense). **"In the army of Dhṛtarāṣṭra's son, great king, no car-warrior was seen alive (28.33, sense) but the heroic son of Droṇa, and Kṛtavarman, and Gautama Kṛpa, king, and the king, your son" (28.34, sense).**
 - **Lines (CE): Dhṛṣṭadyumna, when he saw me, laughing, to Sātyaki: "What use is this captive? Nothing is gained if he lives" (28.35, sense).** Śini's grandson, hearing it, lifts his sharp sword and makes ready to kill me (28.36, sense). **Then Kṛṣṇa Dvaipāyana comes, of great wisdom: "Let Sañjaya be set free alive. He must not be killed in any way" (28.37, sense).** Śini's grandson hears Dvaipāyana's word, joins his hands, sets me free: **"Svasti, Sañjaya. Go!" (28.38, sense).** "Sent away by him, without mail, without weapons, I set out in the evening for the city, wet with blood" (28.39, sense).
 - ⚠ Pair with the first scene of 2A (C01): "this son of Gavalgaṇa will come out of this war alive" (6.2.12). He comes himself, to keep his word.
+- Lines (CE), added for the screenplay: 28.35, 28.37, 28.38.
 - Film: Vyāsa stands there as he stands at the beginnings: dust does not lie on him. He needs one teller alive.
 
 **SH-02-16 · "He touched my shoulder with his hand"** · `MAIN` · CE 9.28.40–52
@@ -417,6 +425,7 @@ SH-04-09 · Title · TAG · CE ref
 - He thinks for a while, comes to himself, and asks about his brothers and all the armies (28.44, sense). I told him all, as one who had seen it with his eyes: all brothers killed, the army felled (28.45, sense). **"'Three car-warriors, it is said, are left to yours, lord of men': so Kṛṣṇa Dvaipāyana told me when I set out" (28.46, sense).**
 - **He sighs long, looks at me again and again, touches my shoulder with his hand, and says (28.47, sense): "No one else lives in this war but you, Sañjaya. I see no second man here; and the Pāṇḍavas have their friends (28.48, sense). Tell the king, Sañjaya, the lord whose eye is wisdom: 'Your son Duryodhana has gone into the lake (28.49, sense), without such friends, without sons and brothers, his kingdom taken by the Pāṇḍavas: who like me would live?' (28.50, sense). Tell him all this; and that I am free from the great battle, asleep in this lake of water, badly wounded, alive" (28.51, sense).**
 - **So he spoke, great king, and went into that great lake; and the lord of men made its water stiff by his māyā** (28.52, sense).
+- Lines (CE), added for the screenplay: 28.48, 28.49, 28.50.
 - Film: ⭐⭐⭐⭐ two men who have never been alone together: the king and the servant who always told his father the truth about him. The hand on the shoulder is held long. (The same gesture: Karṇa on Yudhiṣṭhira, 8.33.36.) The water closes without a splash and becomes glass.
 
 **SH-02-17 · "The king does not know that we are alive"** · `MAIN` (short) · CE 9.28.53–61
@@ -441,11 +450,13 @@ SH-04-09 · Title · TAG · CE ref
 - **Lines (CE): Duryodhana: "By good luck I see you, bulls of men, free out of such a slaughter of men, out of the battle of the Pāṇḍus and Kauravas, alive (29.14, sense). We shall win, all of us, when we have rested, our weariness gone. You are tired, and we are badly wounded; and their host is high: so I do not want the battle (29.15, sense). It is no wonder, heroes, that your mind is so great, and your love for us the highest; but it is not the hour for valour (29.16, sense). When I have rested this one night, tomorrow with you I shall fight the enemies in battle: I have no doubt of it" (29.17, sense).**
 - **Droṇa's son: "Get up, king, good luck to you: we shall beat the enemies in battle. By my sacrifices and gifts, by truth and by prayer I swear, king: today I shall kill the Somakas (29.18–19, sense). May I not have the joy that sacrifice gives, the joy of good men, if, when this night has turned to dawn, I do not kill the enemies in battle (29.20, sense). Without killing all the Pāñcālas I shall not take off my armour, lord: I tell you this truly; hear me, lord of men" (29.21, sense).**
 - ⚠ Same words as his father's, night fourteen (7.126.32; 2B, E42): the Hindi is the same.
+- Lines (CE), added for the screenplay: 29.14, 29.17, 29.21.
 - Film: they speak to a sheet of black glass; the answer comes from below without a ripple.
 
 **SH-02-21 · The hunters** · `MAIN` · CE 9.29.22–43
 - While they talk so, hunters come to that place, tired by the load of meat, by chance, for water (29.22, sense). **They always bring loads of meat to Bhīmasena, day after day, with the highest devotion** (29.23, sense). They stand there hidden and hear every word (29.24, sense): that the Kaurava does not want the battle, that the three press him (29.25, sense). They see the car-warriors, and know the king is in the water (29.26–27, sense). **They had been asked before by Pāṇḍu's son, as he looked for your son (29.28, sense). They remember the word of the Pāṇḍava, and say to one another softly (29.29, sense): "Let us tell of Duryodhana: the Pāṇḍava will give us money. It is plain that here in this lake is king Duryodhana (29.30, sense). So let us all go where king Yudhiṣṭhira is, to tell that Duryodhana sleeps in the water, the unforgiving (29.31, sense). … What do we want with this dry, wearying meat?" (29.33, sense).**
 - They pick up their loads of meat and go to the camp, glad, wishing for wealth (29.34, sense). The Pāṇḍavas had sent spies to all sides (29.35–36, sense); they all come back: "king Duryodhana has vanished" (29.37, sense). A hard care comes on the king, he sighs (29.38, sense). **The hunters come to the camp, glad that they have seen king Duryodhana; though they are held back they go in, before Bhīmasena's eyes** (29.39–40, sense). They tell him all that was, all they heard (29.41, sense). Wolf-belly gives them great wealth, and tells it all to the Dharma king (29.42, sense): **"There is that Duryodhana, king, found by my hunters: he has made the water stiff and sleeps, he for whose sake you suffer" (29.43, sense).**
+- Lines (CE), added for the screenplay: 29.30, 29.33, 29.43.
 - Film: ⭐⭐ eighteen armies ended; four thirsty men with meat on a pole decide the rest. No villainy: wet hands, a whisper, a price.
 
 **SH-02-22 · The lake; "give us leave"** · `MAIN` (short) · CE 9.29.44–66
@@ -453,22 +464,26 @@ SH-04-09 · Title · TAG · CE ref
 - **The lake Dvaipāyana, famous, where Duryodhana was (29.53, sense), of cool clear water, dear to the heart, like a second ocean; there your son stood, the water made stiff by māyā** (29.54, sense), hard to see for any man, mace in his hand (29.55, sense). He hears a noise like the sound of clouds (29.56, sense). Yudhiṣṭhira comes with his brothers to that lake, with the noise of conches and wheels, throwing up dust (29.57–58, sense).
 - The three to the king (29.59, sense): **"Here come the Pāṇḍavas, glad, with the look of victory. We shall go away now; give us leave, lord" (29.60, sense).** He says: "So be it" (29.61, sense), and makes the water stiff. They take leave of him, full of grief, and go far away (29.62, sense). **They go a long way, see a banyan, sit down there, very tired, thinking about the king** (29.63, sense): "The mighty son of Dhṛtarāṣṭra sleeps in the stiffened water, and the Pāṇḍavas have come to that place for battle (29.64, sense). **How will the battle be? How will it be with the king? What will the Pāṇḍavas do with king Kaurava?" (29.65, sense).** Thinking so, they unharness the horses from the cars, and sit there, Kṛpa and the others (29.66, sense).
 - ⚠ CE knot: a banyan here; a banyan with a thousand branches at 10.1.21. The CE does not say it is one tree.
+- Lines (CE), added for the screenplay: 29.60.
 - Film: plant the tree.
 
 **SH-02-23 · "Kill the man of māyā with māyā"** · `MAIN` (short) · CE 9.30.1–14
 - They reach the lake Dvaipāyana where Duryodhana is hidden (30.1–2, sense). **Lines (CE): Yudhiṣṭhira to Vāsudeva: "See this māyā that Dhṛtarāṣṭra's son has used on the water. He has made the water stiff and sleeps, with no fear from any man (30.3, sense). … By cheating he, wise in cheating, will not come free from me alive (30.4, sense), even if the bearer of the vajra himself gives him help in battle, Mādhava" (30.5, sense).**
 - **Lines (CE): Vāsudeva: "Destroy with māyā, Bhārata, this māyā of the man of māyā. A man of māyā must be killed by māyā: that is true, Yudhiṣṭhira (30.6, sense). With many doings and means, … kill Suyodhana, best of the Bharatas (30.7, sense). By doings and means Indra killed the Daityas and Dānavas; by many doings and means Bali was bound by that great soul (30.8, sense); … Hiraṇyākṣa and Hiraṇyakaśipu, by doing alone; and Vṛtra was killed, king, by doing alone, no doubt (30.9, sense); and so the son of Pulastya's line, the rākṣasa named Rāvaṇa, was killed by Rāma with his kin and followers (30.10, sense). … By doings and means I killed, king, long ago, the great Daitya Tāraka, and Vipracitti (30.11, sense). … Doing is strong, king, and nothing else, Yudhiṣṭhira" (30.13, sense).**
+- Lines (CE), added for the screenplay: 30.3, 30.6, 30.13.
 - Film: Kṛṣṇa's list is quiet, almost dry. The word "means" is heard again at 57 and 60.
 
 **SH-02-24 · The voice from the shore** · `MAIN` · CE 9.30.15–34
 - **Kuntī's son says to the strong one who stands in the water, as if laughing (30.15): "Suyodhana, why have you begun this in the water, lord of the people, when you had all the kṣatra killed, and your own family? (30.16, sense) You have gone into a lake of water today, wishing to save your life. Get up, king; fight with us, Suyodhana (30.17, sense). Where has that pride gone, best of men, and that high mind, that you have made the water stiff and stand there afraid, king? (30.18, sense) All men in the assembly call you a hero: in vain, I think, is your heroism, when you lie in water (30.19, sense). Get up, king, fight; you are a kṣatriya, born of a family, and a Kaurava above all: remember your family and your birth (30.20, sense). … How, not having gone to the end of the battle, do you want to live, when you see these sons, brothers, fathers fallen (30.23, sense), kinsmen, friends, mother's brothers, relatives: how do you stand in a lake today, having had them killed? (30.24, sense) … Relying on Karṇa, and on Śakuni Saubala, you thought yourself like an immortal, in your folly, and did not know yourself (30.29, sense). … Beat us and rule this earth; or, killed by us, sleep on the ground, Bhārata" (30.33, sense).** "This is the highest dharma, made by the great Maker: do it as it is; be a king, great car-warrior" (30.34, sense).
 - ⚠ 30.33 gives him back his own message through Ulūka (5.157.12): the Hindi is the same.
+- Lines (CE), added for the screenplay: 30.16, 30.17, 30.33.
 
 **SH-02-25 · "I wanted to breathe"** · `MAIN` · CE 9.30.35–50
 - **Lines (CE): Duryodhana: "It is no wonder, great king, that fear enters a living being. But I did not go away from fear for my life, Bhārata (30.35, sense). Without a car, without a quiver, my side drivers killed, alone, without any men in battle, I wanted to breathe (30.36, sense). Not for my life, not from fear, not from despair, lord of the people, did I go into this water; from weariness I did this (30.37, sense). And you too, breathe, son of Kuntī, and those who follow you. I shall get up and fight you all in battle" (30.38, sense).**
 - Yudhiṣṭhira: "We all have breathed. We have been looking for you a long time. So get up now, and fight here, Suyodhana (30.39, sense). Kill the Pārthas in battle and get the rich kingdom, or, killed by us in battle, reach the world of heroes" (30.40, sense).
 - **Lines (CE): Duryodhana: "Those for whose sake I wished for the kingdom of the Kurus, joy of the Kurus, all those brothers of mine are killed, lord of men (30.41). I have no wish to enjoy an earth whose jewels are lost, whose best kṣatriyas are killed (30.42, sense). Even today I hope to beat you, Yudhiṣṭhira, when I have broken the will of the Pāñcālas and Pāṇḍus, bull of the Bharatas (30.43, sense); but now I think there is no use in battle at all, when Droṇa and Karṇa are at rest, and the grandfather is killed (30.44, sense). Let this empty earth be yours now, king: for what king would wish to rule a kingdom without companions? (30.45, sense) … I shall go to the forest, dressed in deerskins. For I have no love for a kingdom whose side is dead, Bhārata (30.47, sense). This earth, most of whose kinsmen are dead, whose horses are dead, whose elephants are dead, is yours, king; enjoy it without fever" (30.48, sense).**
 - ⚠ Care: the comparison with a widowed woman (30.42) is left out.
+- Lines (CE), added for the screenplay: 30.36, 30.37, 30.38, 30.41, 30.44, 30.45, 30.47.
 - Film: a tired voice; and in "breathe, son of Kuntī, and those who follow you" for a second the host at his own table. ⚠ This is what he had: 13 years earlier the forest was the other's.
 
 **SH-02-26 · "It is like the cry of a bird"** · `MAIN` · CE 9.30.51–68
@@ -476,6 +491,7 @@ SH-04-09 · Title · TAG · CE ref
 - **"What the point of a needle holds up of the ground, Bhārata, so little of the earth you would not give me before (30.59, sense). How do you give the earth now, lord of the people? Before, you would not leave ground for a needle's point: how do you leave the earth? (30.60, sense) … Your life, bad doer, is in my power now. I could let you live, if I liked; but you must not live (30.65, sense). For you made an effort to burn us, above all; and with snakes, with poison, and with drowning in water. We were cheated by you, king, by taking the kingdom (30.66, sense). For this reason, sinner, there is no life for you. Get up! Get up! Fight! That will be better for you" (30.67, sense).** So, many times, the heroes speak there again and again (30.68, sense).
 - ⚠ *śakuni* means bird: "the cry of a *śakuni*". The Hindi: "पंछी की पुकार"; the word is not explained.
 - ⚠ Pair: the needle, 5.125.26 (2A, C16).
+- Lines (CE), added for the screenplay: 30.51, 30.59, 30.60.
 
 **SH-02-27 · "By good luck you too know the law of the kṣatriya"** · `MAIN` · CE 9.31.1–32
 - The blind king: "By nature he was a man of anger (31.1, sense); never had he heard threats before; as a king he was honoured by all the world (31.2, sense). How was he, when he heard those bitter words?" (31.5, sense).
@@ -484,12 +500,14 @@ SH-04-09 · Title · TAG · CE ref
 - **Lines (CE): Yudhiṣṭhira: "By good luck you too know the law of the kṣatriya, Suyodhana. By good luck your mind is on battle, long-armed one (31.22, sense). By good luck you are a hero, Kauravya, and know how to fight, that alone you wish to fight with us all in battle (31.23, sense). Take the weapon that you like, and with it fight, one with one: we shall stand and look on (31.24, sense). And this wish, hero, I give you besides: kill one of us, and be king; or, killed, reach heaven" (31.25, sense).**
 - Duryodhana: "If one hero is given me to fight today, then of weapons, with your leave, this mace is chosen (31.26, sense). Of you brothers, whoever thinks himself able, on foot, with a mace, let him fight with me in battle (31.27, sense). **Many wonderful chariot battles have been, step by step; let there be today this one great wonder, a battle of maces (31.28, sense). Men wish to change even their food; let there be a change of battle too, with your leave" (31.29, sense).**
 - **"Get up! Get up, son of Gāndhārī! Fight with me, Suyodhana! Alone with one, strong one, with the mace in battle! (31.31, sense) Be a man! Fight, son of Gāndhārī, well prepared! Today you have no life, even if you were quick as thought" (31.32, sense).**
+- Lines (CE), added for the screenplay: 31.16, 31.18, 31.22, 31.24, 31.25, 31.26, 31.28.
 - Film: the gambler puts the whole earth on one throw, and everyone at the shore hears it. Bhīma's jaw; Kṛṣṇa's eyes shut for a second: [BRIDGE].
 
 **SH-02-28 · Out of the lake** · `MAIN` · CE 9.31.33–46
 - **He could not bear it, the tiger among men, your son, lying in the water, breathing like a great snake in its hole** (31.33, sense). Struck again and again by the goad of words, he could not bear it, as a fine horse the whip (31.34, sense). **He stirs the water with speed, takes the heavy mace of mountain-iron with gold rings, and rises from the middle of the water, breathing, like a lord of elephants** (31.35, sense). **He breaks the stiffened water, lays the iron mace on his shoulder, and comes up, your son, burning like the sun** (31.36, sense). He touches the heavy iron mace bound with gold (31.37, sense). Seeing him, mace in hand, like a mountain with a peak, like the angry bearer of the trident among creatures (31.38, sense), the beings think he is Death with the rod (31.39, sense).
 - **All the Pāñcālas and the Pāṇḍavas, when they see him come up, are glad, and give each other the palms of their hands** (31.41, sense). **He takes it for mockery, your son Duryodhana; he rolls his eyes in anger, as if to burn the Pāṇḍavas** (31.42, sense), makes three lines on his brow, bites his lip, and says to them with Keśava (31.43, sense): **"For this mockery I shall give you the answer today, Pāṇḍavas. Killed, you will go at once to Yama's house, with the Pāñcālas" (31.44, sense).** Risen from that water, he stands, mace in hand, his limbs wet with blood (31.45, sense): **his body, wet with blood and with water, looks like a mountain that runs with streams** (31.46, sense).
 - ⚠ Pair: palms struck together only twice in the CE: Duryodhana, Karṇa and Śakuni over the plan of the cattle march (3.227.24; 1B, B19); and here.
+- Lines (CE), added for the screenplay: 31.44.
 - Film: ⭐⭐⭐⭐ glass breaks from below. The iron first, then the shoulder, then the face, eyes open under water.
 
 **SH-02-29 · "Tie up your hair"** · `MAIN` · CE 9.31.47–60
@@ -497,6 +515,7 @@ SH-04-09 · Title · TAG · CE ref
 - **Lines (CE): Yudhiṣṭhira: "You did not have this insight, Suyodhana, when many great car-warriors killed Abhimanyu in battle: how was that? (31.51, sense) Put on armour, hero, and tie up your hair; and whatever else you do not have, take that too, Bhārata. And this one wish, hero, I give you again (31.52, sense): with whichever of the five Pāṇḍavas you wish to fight: kill him, and be king; or, killed, reach heaven. Except your life, hero, what kindness can we do you in battle?" (31.53, sense).**
 - Your son takes gold armour, and a fine helmet worked with gold (31.54, sense). The helmet tied, in his fair gold mail, he shines, king, like the golden king of mountains (31.55, sense). In mail, mace in hand, ready in the front of battle, he says to all the Pāṇḍavas (31.56, sense): **"Among you brothers let one fight with me, with the mace. With Sahadeva I shall fight, or with Bhīma, or Nakula (31.57, sense), or with Phalguna, or with you today, bull of the Bharatas. Having reached the battle I shall fight, and win on the field of battle (31.58, sense). Today I shall go to the end of the enmity, hard to reach (31.59, sense). … Let him take the mace who will fight with me today" (31.60, sense).**
 - ⚠ Pair: 7.48.13: "one killed by many".
+- Lines (CE), added for the screenplay: 31.49, 31.50, 31.51, 31.52, 31.53, 31.59, 31.60.
 - Film: ⭐⭐⭐ the bitterest line and the most courteous follow each other in one breath. An enemy's servant holds out gold mail to him; he ties his wet hair himself. Draupadī's hair, ten years: not mentioned.
 
 **SH-02-30 · "So this is the dice game again"** · `MAIN` · CE 9.32.1–27
@@ -505,6 +524,7 @@ SH-04-09 · Title · TAG · CE ref
 - **Bhīma: "Do not be sad, slayer of Madhu, joy of the Yadus. Today I shall go to the other shore of the enmity, very hard to reach (32.15, sense). I shall kill Suyodhana in battle, no doubt. The victory of the Dharma king is seen, Kṛṣṇa, sure (32.16, sense). This mace of mine is heavier by half than Dhārtarāṣṭra's: do not be troubled, Mādhava" (32.17, sense).** "All the worlds with the immortals, with their many weapons, I would fight: how much more Suyodhana" (32.18, sense).
 - Vāsudeva is glad and honours him (32.19, sense): "By leaning on you, long-armed one, the Dharma king Yudhiṣṭhira has killed his enemies and reached his own shining luck: no doubt (32.20, sense) … You have reached him; the bad Dhārtarāṣṭra will be destroyed; **you will break his two thighs and keep your promise (32.24, sense). But always with care, Pārtha, you must fight him: he is skilled and strong, and always loves battle" (32.25, sense).** Sātyaki honours the Pāṇḍava (32.26, sense), the Pāñcālas and Pāṇḍavas too (32.27, sense).
 - ⚠ Pair: the iron man comes back in 11.11.15–27: Kṛṣṇa pushes it into the blind father's arms.
+- Lines (CE), added for the screenplay: 32.3, 32.4, 32.7, 32.15.
 - Film: ⭐⭐⭐ plant the iron man here as a picture: night, a courtyard, the same blow thirteen years long, rust where the face is.
 
 **SH-02-31 · "Today I shall draw out the dart"** · `MAIN` · CE 9.32.28–52
@@ -515,6 +535,7 @@ SH-04-09 · Title · TAG · CE ref
 - **All the Pāñcālas with the Sṛñjayas, who wish to win, honour that word (32.50, sense). As men excite a rutting elephant with the clapping of their palms, so they cheer king Duryodhana again** (32.51, sense). The elephants trumpet, the horses neigh again and again; the weapons of the Pāṇḍavas shine (32.52, sense).
 - ⚠ Care: 32.38 "in her time" is left out.
 - ⚠ CE knot: Bhīṣma "lies killed" (32.40): he is alive on the bed until 13.154.
+- Lines (CE), added for the screenplay: 32.31, 32.49.
 - Film: his enemies applaud him. He does not look at them, but he hears it.
 
 **SH-02-32 · A white-haired man from the river** · `MAIN` · CE 9.33

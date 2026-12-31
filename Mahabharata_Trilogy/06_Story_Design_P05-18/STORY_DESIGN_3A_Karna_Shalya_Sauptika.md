@@ -873,7 +873,7 @@ How to read a note:
 - **Knot:** Sudarśana, "your son", who fell on day fourteen (7.102.99), falls here again: no name.
 
 **F46 · He looked in all directions (2:08–2:11)**
-- **See:** a hundred cars are left; he sends them. Then **the camera makes one full turn with his eyes, from the very place from which film 2A showed eleven armies** (C27). The same light, the same drum, broken on the ground. Nothing. His horse is dead. The lord of eleven armies goes on foot; he has never walked; the crown is still on his head. On the other side a sword is lifted over the narrator, and an old man stands there whom the dust does not touch. "Not him." Then two men who have never been alone together stand opposite each other on a road.
+- **See:** a hundred cars are left; he sends them. Then **the camera makes one full turn with his eyes, from the very place from which film 2A showed eleven armies** (C27). The same light, the same drum, broken on the ground. Nothing. His horse is dead. The lord of eleven armies goes on foot; he has never walked; he takes off his mail and his crown and leaves them on the dead horse, and keeps only the mace. On the other side a sword is lifted over the narrator, and an old man stands there whom the dust does not touch. "Not him." Then two men who have never been alone together stand opposite each other on a road.
 - **Lines:**
   - narration, back again: "Eleven full armies had come together for your son. … **Then he looked to all sides and saw the earth empty**" (9.28.14–16, sense);
   - Dhṛṣṭadyumna: "What use is this captive? Nothing is gained if he lives" (9.28.35, sense); Vyāsa: "**Let Sañjaya be set free alive**" (9.28.37, sense); Sātyaki: "Svasti, Sañjaya. Go!" (9.28.38, sense);
