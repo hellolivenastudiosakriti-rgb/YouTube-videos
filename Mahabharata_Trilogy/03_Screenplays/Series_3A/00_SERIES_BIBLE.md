@@ -26,6 +26,12 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | TRT_A | CH_TRITA | Trita, "the third", the youngest and the best (9.35.3–51) | ~28 | the nose; a face that is easily pleased; one patched cloth, bare feet; he sings the Veda under his breath as others hum; in the well covered with dust, only eyes and teeth bright [DESIGN] | S54 |
 | GTM_A | CH_GAUTAMA_TRITA | Gautama, father of the three (9.35.9–11) | ~80 | the nose, white; a hand on each of two heads and his eyes on the third [DESIGN]. Not GTA_A (S26); the CE gives only the name | S54 |
 | GRG_A | CH_GARGA | Old Garga, who knew the way of Time (9.36.15–17) | ~90 | almost blind, white brows down to the eyes, his face always turned up; one finger that writes on the air [DESIGN] | S55 |
+| MHD_A | CH_MAHODARA_MUNI | The great sage Mahodara with the head on his leg (9.38.5, 11–20) | ~60 | big soft belly gone slack with walking, a kind ashamed face, a staff worn smooth; the thing on his shin is always wrapped in clean cloth [DESIGN] | S56 |
+| RUS_A | CH_RUSHANGU | Old Ruṣaṅgu, always at his penance (9.38.23–29) | ~95 | almost weightless, skin like a dry leaf with light behind it, eyes that are still amused [DESIGN] | S56 |
+| ATN_A | CH_ARSHTISHENA_VIPRA | Ārṣṭiṣeṇa of the first age, who could not finish his studies (9.39.3–9). Not the royal seer of 3.155 (ARS_A) | ~14 to ~55 | the oldest pupil in the class: knees too long for the mat, ink on the fingers, a patient, beaten smile [DESIGN] | S56 |
+| SDP_A | CH_SINDHUDVIPA | The royal seer Sindhudvīpa (9.38.32; 9.39.10) | ~60 | a king's back, bark cloth, a crown-mark still pale on the brow; silent [DESIGN] | S56 |
+| DPI_B | CH_DEVAPI | Devāpi, years after S38 (9.38.32; 9.39.10) | ~70 | **never a face:** the hands of DPI_A grown old: the same light patches like islands in dark water, now wet with river water, holding a ladle | S56 |
+| GDH_B | CH_GADHI | Gādhi, about to leave his kingdom (9.39.12–16) | ~72 | the broad shoulders of GDH_A stooped, white beard, a face that has stopped being embarrassed [DESIGN] | S56 |
 
 ## 3. New places
 
@@ -44,6 +50,10 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | LOC_NAGADHANVAN | Nāgadhanvan, where Vāsuki was made king (9.36.29–32) | red ground between roots, thousands of holes, a flat stone worn by coils, bowls of milk; snakes sleep on the path and people step over them [DESIGN] | S55 |
 | LOC_NAIMISHA_KUNJA | Naimiṣeya Kuñja, where the river turned (9.36.34–56) | a white sand plain, on one side a bank crowded with altars like a town; on the sand a net of threads and small fires; later many small bowers of green with water winding between them [DESIGN] | S55 |
 | LOC_SAPTASARASVATA | Saptasārasvata, wood and hermitage (9.36.57–63; 9.37) | jujube, fig, pīpal, plantain, coral-tree; deer by hundreds; seven streams of seven lights that run into one pool. The valley of S18.26–27 seen from the other bank | S55 |
+| LOC_AUSHANASA | The ford of Uśanas, Kapālamocana (9.38.4–20) | a deep green bend under a red bank, flat stones worn by one man's sitting, the water without a sound [DESIGN] | S56 |
+| LOC_PRITHUDAKA | Pṛthūdaka on the north bank (9.38.23–33) | the narrow deep stream of S18.28, one tree with little lamps at its root, white gravel [DESIGN] | S56 |
+| LOC_ARSHTISHENA_GURUKULA | The teacher's house of the first age (9.39.3–4) | a long thatched verandah, rows of mats, a pillar with notches for every pupil who has finished [DESIGN] | S56 |
+| LOC_KANYAKUBJA | Kanyakubja, Gādhi's capital (3.115.9; 1.165.3) | a river city of warm brick; one broad stair going down from the palace into the crowd [DESIGN] | S56 |
 
 ## 4. New extras, creatures and props
 
@@ -74,6 +84,8 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | X_DER_SE_AAYE | The seers who came too late (9.36.48–51): three hundred, dusty from very far, old and young, each with a bundle of wood on the head [DESIGN] | S55 |
 | X_SAPTA_SARASVATI | The seven comings of Sarasvatī (9.37.4–28): never women, always water: gold-lit, honey-brown, wide and green, clear as thought, grey flood, reed-voiced, colourless; an eighth, her own colour, when they are one [DESIGN] | S55 |
 | X_SAPTA_VAYU | Seven winds born in a pot (9.37.31–32): seven little whirls of dust and leaf, each with its own way of moving, like boys [DESIGN] | S55 |
+| X_LANGDA_BOODHA | The lame old man at the tail of the pilgrimage (S55.8), once a foot-soldier; an arrowhead has stayed in his shin for thirty years [DESIGN] | S55, S56 |
+| X_GADHI_PRAJA | The people of Gādhi's city (9.39.14): potters, porters, children on shoulders, foreheads on the ground [DESIGN] | S56 |
 
 **The three tops [DESIGN], S50:** iron, silver, gilt, each with its own humming note; toys of the boy Duryodhana, from the chest of S44.
 
@@ -91,5 +103,6 @@ Built from `src/` by `tools/build_series.py --series 3A`. The verse range is eve
 | S53 | सत्ताईस द्वार, एक दीया | 9.34.1–81 | 28:50 |
 | S54 | एक, दो, तीन | 9.35.1–53 | 25:10 |
 | S55 | देर से आए हुए लोग | 9.36.1–63; 9.37.1–50 | 36:55 |
+| S56 | जो पाँव में अटक गया | 9.38.1–33; 9.39.1–32 | 28:25 |
 
 The card ranges are in `06_Story_Design_P05-18/STORY_DESIGN_3A_Karna_Shalya_Sauptika.md`, series table.
