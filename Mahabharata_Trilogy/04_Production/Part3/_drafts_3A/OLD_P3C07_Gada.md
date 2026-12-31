@@ -1,4 +1,20 @@
-# P3C07 · गदा — भाग ३, अध्याय ७ (≈125:20 – 153:50)
+# Old draft of P3C07 (not a chapter, not read by the tools)
+
+This chapter was written before the CE screenplays of Film 3A. It is kept only as a note. The valid chapter is `../P3C07_Gada.md`, written from `03_Screenplays/3A/`. `IDs`, times and lines here are not valid any more, and some of its lines and pictures come from star passages or popular versions, not from the CE.
+
+**The music cues that went with it** (taken out of the Audio Bible on 31 Dec 2026):
+
+| MUS_P3C07_A | Śalya and Śakuni fall | FLOW | THM_WAR | 1:30 |
+| MUS_P3C07_B | The lake | FLOW | suspense on water | 1:30 |
+| MUS_P3C07_C | The mace duel | FLOW | THM_BHIMA against THM_DURYODHANA | 3:00 |
+| MUS_P3C07_D | Balarāma's fury | FLOW | angry brass | 1:00 |
+| MUS_P3C07_E | "Mujhse achchhā ant kiska?" | FLOW | THM_DURYODHANA as a noble requiem, heavenly voices | 2:00 |
+| MUS_P3C07_F | The chariot burns | FLOW | THM_KALA | 1:00 |
+| MUS_P3C07_G | Aśvatthāman anointed | FLOW | dark low cue | 0:40 |
+| MUS_P3C07_H | Gāndhārī; Kṛṣṇa senses the night | FLOW | THM_KRISHNA low and slow, a hummed female line for Gāndhārī's grief, ends on one THM_KALA pulse | 1:00 |
+
+---
+## (old title) P3C07 · गदा — भाग ३, अध्याय ७ (≈125:20 – 153:50)
 **Logline:** Aṭhārahvāṁ din. Śalya aur Śakuni girte hain; hamara sutradhaar Sañjaya khud talwaar ke neeche aata hai; Duryodhana jheel ka paani thaam kar chhip jaata hai — aur Yudhiṣṭhira ek vachan se jeeta hua yuddh phir juye par rakh dete hain. Gadā-yuddh, Arjuna ki ek thapki, tooti jaangh, Balarāma ka krodh, haare hue raja ke aarop — aur aasmaan se phool. Kṛṣṇa maante hain: "ye upaay maine hi rache." Raat ko teen bache yoddha aate hain; ek brāhmaṇ senāpati banta hai.
 **Chapter hook (end):** Khoon mein lipta raja akela pada hai, siyaar ek kadam aur paas aate hain — aur andhere mein Aśvatthāmā ka siṁhanād dishaon mein goonjta hai.
 > **CE note:** Gadā-yuddh jheel par nahi, **Samantapañcaka** mein hua — Duryodhana ke kehne par (9.54.4–7). Jaangh par prahaar ka ishaara **Arjuna ne apni jaangh thapthapa kar** diya (9.57.18), Kṛṣṇa ki baat sunkar. Haare hue Duryodhana par aasmaan se phool barse (9.60.51), aur Kṛṣṇa ne khud kaha — "ye upaay maine hi rache, warna Pāṇḍavon ki kahin jeet na hoti" (9.60.58). Gāndhārī ko dheeraj dete hue hi Kṛṣṇa ko Aśvatthāmā ki raat wali yojana ka aabhaas hua (9.62.66–68).

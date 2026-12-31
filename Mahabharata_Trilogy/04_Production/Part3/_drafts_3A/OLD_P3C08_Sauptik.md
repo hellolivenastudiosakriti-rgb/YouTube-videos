@@ -1,4 +1,19 @@
-# P3C08 · सौप्तिक — भाग ३, अध्याय ८ (≈153:50 – 183:05)
+# Old draft of P3C08 (not a chapter, not read by the tools)
+
+This chapter was written before the CE screenplays of Film 3A. It is kept only as a note. The valid chapter is `../P3C08_Sauptik.md`, written from `03_Screenplays/3A/`. `IDs`, times and lines here are not valid any more, and some of its lines and pictures come from star passages or popular versions, not from the CE.
+
+**The music cues that went with it** (taken out of the Audio Bible on 31 Dec 2026):
+
+| MUS_P3C08_A | The owl and the massacre | SIL | NO MUSIC — breath, cloth, bodies | 0:00 |
+| MUS_P3C08_B | Śiva at the gate | FLOW | THM_KALA | 1:00 |
+| MUS_P3C08_C | Duryodhana's last breath; Sañjaya's sight goes dark | FLOW | THM_DURYODHANA on one lone reed over low strings, dissolving into dawn wind | 0:50 |
+| MUS_P3C08_D | Draupadī's fast | FLOW | THM_DRAUPADI | 1:00 |
+| MUS_P3C08_E | Brahmaśiras over the Gaṅgā | FLOW | THM_KALA with choir, two suns | 2:00 |
+| MUS_P3C08_F | The curse | FLOW | judgement cue | 1:00 |
+| MUS_P3C08_G | The jewel on Yudhiṣṭhira's head | FLOW | THM_DRAUPADI sarangi resolving into the THM_DHARMA ālāp, ends on a single tanpura note | 1:00 |
+
+---
+## (old title) P3C08 · सौप्तिक — भाग ३, अध्याय ८ (≈153:50 – 183:05)
 **Logline:** Ek ullū sote kauvon ko maarta hai, aur Aśvatthāmā ko raasta mil jaata hai. Kṛpa dharma ki aakhri deewar bante hain; shivir ke dwaar par ek aisa jeev khada hai jo har shastra nigal jaata hai; Aśvatthāmā khud ko aag mein home karta hai — aur Mahādev uske sharir mein utar aate hain. Phir raat: Dhṛṣṭadyumna, Draupadī ke paanch bete, Śikhaṇḍin — aur woh Kālarātri jise yoddha aṭhāraha raaton se sapne mein dekh rahe the. Bhor mein Duryodhana muskura kar marta hai, aur hamare sutradhaar Sañjaya ki divya-drishti chali jaati hai. Draupadī anshan par baithti hai; Gaṅgā ke kinare do Brahmaśiras aamne-saamne — aur ek shaap: teen hazaar varsh.
 **Chapter hook (end):** Ek maa badla nahi leti — sirf rin chukaati hai: "Guru-putra mera guru hai." Maṇi Yudhiṣṭhira ke maathe par — jaise chaand wala parvat.
 > **CE note:** Sauptika (10.1–10.16) ke 10.1–10.9 Sañjaya sunaate hain; Duryodhana ki mṛtyu ke saath **Sañjaya ki divya-drishti nasht ho jaati hai** (10.9.58), aur 10.10 se katha **Vaiśampāyana** sunaate hain — isliye S10 se narrator VAI_A. Dwaar ka **bhūta** (10.6) aur **Mahādeva** (10.7) CE mein alag hain. Maṇi kisi ne kaati nahi — **Aśvatthāmā ne khud di** (10.15.27, 10.16.19). Draupadī ka vachan: **"guruputro gurur mama"** (10.16.33).

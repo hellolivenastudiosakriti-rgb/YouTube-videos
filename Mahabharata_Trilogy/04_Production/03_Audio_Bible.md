@@ -330,31 +330,6 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P3C05_AD | A light, a voice | FLOW | a hum that takes on one more voice with every light in the sky; held, far away; it stops when the first sword touches the ground | 2:30 |
 | MUS_P3C05_AE | The air itself | FLOW | a low roar without a tune, as if the air were a drum; then, cut, nothing | 0:20 |
 | MUS_P3C05_AF | A step | FLOW | one deep drum, slow, like a step, under three old shots | 0:40 |
-| MUS_P3C06_A | Karṇa commander, Śalya's condition | FLOW | THM_KARNA martial | 1:30 |
-| MUS_P3C06_B | The ride and the two curses | FLOW | THM_KARNA memory, Paraśurāma motif | 2:00 |
-| MUS_P3C06_C | Brothers' quarrel | FLOW | THM_DHARMA under strain | 2:00 |
-| MUS_P3C06_D | Duḥśāsana | FLOW | horror drums | 1:30 |
-| MUS_P3C06_E | The field clears | FLOW | THM_MAIN suspended | 1:00 |
-| MUS_P3C06_F | Karṇa vs Arjuna | FLOW | THM_WAR with THM_KARNA and THM_ARJUNA interlocked | 4:00 |
-| MUS_P3C06_G | The serpent arrow | FLOW | hiss-like strings, sub-boom | 0:40 |
-| MUS_P3C06_H | "Tab dharma kahāṁ gayā thā?" | FLOW | drums only, each question a hit | 1:30 |
-| MUS_P3C06_I | The añjalika | FLOW | THM_KARNA bansuri alone, then silence | 1:30 |
-| MUS_P3C06_J | Kuntī knows | FLOW | one drone note | 0:40 |
-| MUS_P3C07_A | Śalya and Śakuni fall | FLOW | THM_WAR | 1:30 |
-| MUS_P3C07_B | The lake | FLOW | suspense on water | 1:30 |
-| MUS_P3C07_C | The mace duel | FLOW | THM_BHIMA against THM_DURYODHANA | 3:00 |
-| MUS_P3C07_D | Balarāma's fury | FLOW | angry brass | 1:00 |
-| MUS_P3C07_E | "Mujhse achchhā ant kiska?" | FLOW | THM_DURYODHANA as a noble requiem, heavenly voices | 2:00 |
-| MUS_P3C07_F | The chariot burns | FLOW | THM_KALA | 1:00 |
-| MUS_P3C07_G | Aśvatthāman anointed | FLOW | dark low cue | 0:40 |
-| MUS_P3C07_H | Gāndhārī; Kṛṣṇa senses the night | FLOW | THM_KRISHNA low and slow, a hummed female line for Gāndhārī's grief, ends on one THM_KALA pulse | 1:00 |
-| MUS_P3C08_A | The owl and the massacre | SIL | NO MUSIC — breath, cloth, bodies | 0:00 |
-| MUS_P3C08_B | Śiva at the gate | FLOW | THM_KALA | 1:00 |
-| MUS_P3C08_C | Duryodhana's last breath; Sañjaya's sight goes dark | FLOW | THM_DURYODHANA on one lone reed over low strings, dissolving into dawn wind | 0:50 |
-| MUS_P3C08_D | Draupadī's fast | FLOW | THM_DRAUPADI | 1:00 |
-| MUS_P3C08_E | Brahmaśiras over the Gaṅgā | FLOW | THM_KALA with choir, two suns | 2:00 |
-| MUS_P3C08_F | The curse | FLOW | judgement cue | 1:00 |
-| MUS_P3C08_G | The jewel on Yudhiṣṭhira's head | FLOW | THM_DRAUPADI sarangi resolving into the THM_DHARMA ālāp, ends on a single tanpura note | 1:00 |
 | MUS_P3C09_A | The iron Bhīma | FLOW | short dread cue | 0:40 |
 | MUS_P3C09_B | Field of women | FLOW | wordless female choir lament | 3:00 |
 | MUS_P3C09_C | "Karṇa ko bhī jal do" | FLOW | THM_KUNTI into THM_KARNA | 1:30 |
