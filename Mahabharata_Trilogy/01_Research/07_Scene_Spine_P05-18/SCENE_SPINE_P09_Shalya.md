@@ -146,6 +146,7 @@ SH-04-09 · Title · TAG · CE ref
 - **"The word that Bhīma said in the middle of the hall, lord of the people, he has done it whole, and will do more" (3.37). "You did to good men what is not good, without any cause: the fruit of it has come to you" (3.39).** "You gathered the whole world with effort for your own sake; it is in danger, my son, and you yourself" (3.40, sense). **"Guard yourself, Duryodhana. The self is the vessel of everything; for when the vessel is broken, my son, what was in it runs to all sides" (3.41).** Bṛhaspati's rule: who grows less seeks peace, who is equal too; who grows makes war (3.42, sense).
 - **"If we bow to the king and get the kingdom, that is better, king, than to go to defeat from folly" (3.45, sense). "Yudhiṣṭhira is compassionate by nature; at the word of Vicitravīrya's son, and at Govinda's word, he would set you in the kingdom" (3.46). "I do not tell you this from weakness, nor to save my breath. I tell you, king, what is good for you. When you are dying you will remember it" (3.49).** The old man laments so, sighs long and hot, grieves and faints (3.50).
 - ⚠ Care: "sinless one" to Duryodhana (3.9, 14) is courtesy; it stands.
+- Lines (CE), added for the screenplay: 3.13, 3.14, 3.27, 3.37, 3.41, 3.45, 3.46, 3.49.
 - Film: the last of the five pleas for peace (Vidura, Kṛṣṇa, Bhīṣma, Aśvatthāman, Kṛpa). An old man who speaks to one he saw as a child.
 
 **SH-01-07 · The honest answer** · `MAIN` · CE 9.4.1–25
@@ -156,6 +157,7 @@ SH-04-09 · Title · TAG · CE ref
 - **"And how, when I have enjoyed this earth whose dress is the sea, should I enjoy a small kingdom by the grace of the Pāṇḍavas? (4.21) When I have blazed above kings like the sun, how should I walk behind Yudhiṣṭhira, like a servant?" (4.22).** "I find no fault with your word: it is loving, it is good. But I do not think that it is in any way the time for peace" (4.24). "This is not the time to be weak: it is our time to fight" (4.25, sense).
 - ⚠ Not CE: the vow of the unbound hair. The CE vow is the bare ground (4.18).
 - ⚠ Care: 4.16–17 (the hall; two words about her body and cloth) are not spoken. "What Kṛṣṇā wailed" (4.9) carries it.
+- Lines (CE), added for the screenplay: 4.3, 4.5, 4.7, 4.11, 4.18, 4.22, 4.24.
 - Film: four reasons, and each is a thing he did. He knows it. No anger in the voice. Cut once to a woman's hand on bare earth, and another woman's hand that brings water (4.18–19): the two are silent.
 
 **SH-01-08 · "They have built this road"** · `MAIN` · CE 9.4.26–47
@@ -163,6 +165,7 @@ SH-04-09 · Title · TAG · CE ref
 - "For a kṣatriya to die in the house is blamed" (4.30, sense). **"He who dies lamenting wretchedly, in pain, soaked in old age, in the middle of weeping kinsmen, he is no man" (4.32).** "Those who have reached the last bath of weapons surely live in heaven" (4.35, sense).
 - **"With the old grandfather, and the wise teacher, with Jayadratha, with Karṇa, and with Duḥśāsana (4.38) … They have built this road; it will be hard to walk again, when they fly along it with great speed, going from here to the good way (4.41). I remember what the heroes did who were killed for my sake; I am paying that debt, and do not set my mind on the kingdom (4.42).** **If I had friends and brothers felled, and grandfathers, and saved my life, the world would surely blame me (4.43). And what sort of kingdom would it be for me, without kinsmen, without companions, without friends, bowing to the Pāṇḍava?" (4.44).** "So I, who have done such a hurt to this world, shall win heaven by a good fight, and not otherwise" (4.45, sense).
 - All kṣatriyas honour the word: "Good, good!" (4.46). They do not mourn the defeat, their minds are high (4.47).
+- Lines (CE), added for the screenplay: 4.38, 4.41, 4.42, 4.44, 4.46.
 
 **SH-01-09 · The red river** · `MAIN` · CE 9.4.48–50, 9.5.1–4
 - They comfort their animals; all are glad of the battle; they go a little less than two yojanas, and halt (4.48). **Under the open sky, where no tree is, on a holy fair slope of Himavat, they come to the red Sarasvatī, drink her water and bathe in it** (4.49). They steady themselves and one another, and turn back, driven by Time (4.50).
@@ -175,6 +178,7 @@ SH-04-09 · Title · TAG · CE ref
 - **Lines (CE): Duryodhana: "The teacher's son is today the last refuge of us all. By your order, therefore: who shall be the lord of my army?" (5.17, sense).** Aśvatthāman: **"This man, in family, in valour, in splendour, in fame, in luck, has all virtues: let Śalya be the lord of our army (5.18). He left his own sister's sons, and came to us, grateful: of a great army, long-armed, like another Mahāsena" (5.19).** All stand round Śalya and cry victory (5.21).
 - **Duryodhana stands on the ground, hands joined, before Śalya on his car** (5.22): **"This is that hour come, for friends, O you who love your friends, in which wise men test who is a friend and who is not (5.23, sense). Be you our hero, the leader at the mouth of the army" (5.24, sense).** Śalya: "What you wish of me, king, Kuru king, I do; for all that is mine is for your pleasure: breath, kingdom, wealth" (5.25). Duryodhana: "I choose you for commander, mother's brother without equal. Guard us, best of fighters, as Skanda the gods" (5.26, sense).
 - ⚠ CE knot: "his head covered" (*pracchannaśirasam*, 5.8): the text does not say why. The jewel he was born with is spoken of only at 10.11.20 and 10.16.
+- Lines (CE), added for the screenplay: 5.17, 5.18, 5.19, 5.23, 5.25.
 - Film: a proud hand touches the cloth on his head for a moment: [BRIDGE]. Second time that he is asked and names another (first 8.6). The third time nobody will be left to name.
 
 **SH-01-11 · Two armies sleep, for the same dead man** · `MAIN` · CE 9.6.1–41
@@ -183,6 +187,7 @@ SH-04-09 · Title · TAG · CE ref
 - **Yudhiṣṭhira hears the noise and speaks to Kṛṣṇa, all the kṣatriyas listening** (6.21): "The king of the Madras, Śalya, is made commander by Dhṛtarāṣṭra's son, Mādhava" (6.22, sense). "Knowing this as it is, do, Mādhava, what is fitting. You are our leader and our protector" (6.23, sense).
 - **Lines (CE): Kṛṣṇa: "I know Ārtāyani, Bhārata, just as he is (6.24, sense). As Bhīṣma, as Droṇa, and as Karṇa in battle, such is he, or better than they: so I think of the king of the Madras (6.26, sense). I think and think, Bhārata, and find no warrior to match him when he fights, lord of men (6.27, sense). I see no one today to go against him but you, tiger among men (6.30, sense). And here no pity must be shown, thinking 'he is my mother's brother'. Set the kṣatriya law before you, and kill the lord of the Madras (6.35). You have crossed the ocean of Bhīṣma and Droṇa, with Karṇa for its deep: do not go down now with your people, when you come to Śalya, in the footprint of a cow (6.36). And what force of tapas is yours, and what strength of a kṣatriya, show it all in battle; and kill this great car-warrior" (6.37).**
 - Kṛṣṇa goes to his tent (6.38). **When Keśava has gone, the Dharma king sends away all his brothers, the Pāñcālas, the Somakas; and he sleeps that night like an elephant from whom the dart has been drawn** (*viśalya*, 6.39). They all sleep, glad of Karṇa's death (6.40–41).
+- Lines (CE), added for the screenplay: 6.18, 6.20, 6.27, 6.30, 6.35, 6.36, 6.39.
 - Film: ⭐ one cut across two camps, both asleep, both at peace: the same dead man between them. The word *śalya* is never explained; the Hindi keeps it: "शल्य" is the dart and the name. Yudhiṣṭhira's face asleep: the first sleep since 1B (8.46.16).
 
 **SH-01-12 · "Nobody fights alone"; the last muster** · `MAIN` (short) · CE 9.7.1–44
@@ -192,6 +197,7 @@ SH-04-09 · Title · TAG · CE ref
 - The array *sarvatobhadra* (7.19). Śalya: a many-coloured bow, Sindhu horses; **his furrow stands on the car and adorns it** (7.21). He stands at the mouth with the Madrakas and with sons of Karṇa (7.23); left Kṛtavarman, right Kṛpa, behind Aśvatthāman, Duryodhana in the middle guarded by the Kurus (7.24–25); Śakuni and his son with the horse (7.26).
 - The Pāṇḍavas come in three parts (7.27): Dhṛṣṭadyumna, Śikhaṇḍin, Sātyaki against Śalya's army (7.28); **Yudhiṣṭhira himself, his own host round him, against Śalya** (7.29); Arjuna against Kṛtavarman and the sworn men (7.30); Bhīma and the Somakas against Kṛpa (7.31); the twins against Śakuni and Ulūka (7.32). The king asks what was left (7.34–35).
 - **What is left** (7.36–40): of ours eleven thousand cars, ten thousand seven hundred elephants, two hundred thousand horses, three koṭis of men; of theirs six thousand cars, six thousand elephants, ten thousand horses, a koṭi of men. They meet at the first twilight (7.43).
+- Lines (CE), added for the screenplay: 7.8, 7.16, 7.17.
 - Film: the pact is said by all together, hands on one shaft [BRIDGE]. It will be broken before the noon meal. The numbers as a caption, beside eleven and seven armies.
 
 **SH-01-13 · The first hour** · `MENTION` · CE 9.8
@@ -216,16 +222,19 @@ SH-04-09 · Title · TAG · CE ref
 - They circle roaring like two bulls (11.8). Śalya's mace with bands of gold like fire (11.10), Bhīma's like lightning in clouds (11.11). Struck, the maces spit fire (11.12). Like two elephants, like two great bulls (11.14–16); they do not move from their place, like mountains (11.17–18). They go eight steps, and come on again (11.20). **They strike each other at the same time, and fall at the same moment, like two banners of Indra** (11.23). A cry of both armies (11.24).
 - Kṛpa lifts Śalya, quickly, onto his own car (11.25). **Bhīmasena gets up in the wink of an eye, like a drunken man, mace in hand, and calls the lord of the Madras** (11.26). The battle closes again (11.27–29).
 - ⚠ The same fight stood on day eleven in Droṇa (7.14.11–29), nearly word for word. 2B has it as a seed (E05).
+- Lines (CE), added for the screenplay: 11.6, 11.7.
 - Film: here the audience learns the maces: circle, distance, the sound of iron, and that both can fall. All that is needed for the last duel is taught in ninety seconds.
 
 **SH-01-17 · Dust; the marks on the breast** · `MENTION` · CE 9.11.30–63, 9.12
 - **Duryodhana drives a lance into Cekitāna's heart** (11.30); he falls on his car (11.31). A cloud of dust: "we knew each other by hearing the names, by the calling of names" (11.40, sense); blood lays the dust (11.41). They fight to be free of their lord's lump of rice (11.44, sense).
 - Śalya and Yudhiṣṭhira: fourteen arrows, "as if laughing" (11.48, sense). Yudhiṣṭhira kills Candrasena and Drumasena, who guard his wheels (11.52), and shoots the banner's top from the car: it falls "like the peak of a mountain" (11.56–57). A net of arrows on the Pāṇḍava's breast (11.61); he loses his step (11.62–63, sense).
 - The five round Śalya; the siddhas are glad, the sages speak of a wonder (12.2). **Bhīma pierces Śalya, "who had become a dart"** (12.3). Five weapons at once, lance, arrows, spear, mace, and the Dharma king a *śataghnī* (12.19–20): Śalya cuts them all (12.21–24). Again and again (12.25–34). **Yudhiṣṭhira thinks: "How might that great word of Mādhava be true? If only the king does not destroy my army in his anger!" (12.35, sense).** Nothing is seen for arrows (12.41). Gods and Gandharvas are astonished (12.44–45).
+- Lines (CE), added for the screenplay: 12.35.
 
 **SH-01-18 · Arjuna and Aśvatthāman, both with white horses** · `MAIN` (short) · CE 9.13
 - Droṇa's son and the men of Trigarta shoot Arjuna's car so full of arrows that its like was never seen or heard (13.6–8): it shines "like a heavenly car on the ground, lit by hundreds of meteors" (13.9, sense). **Killed by arrows marked with Pārtha's name they think everything is made of Pārtha** (13.11). He burns two thousand cars (13.18), and stands like fire without smoke (13.19).
 - Droṇa's son comes against him; both on cars with white horses (13.21). Arjuna laughs, cuts his bow, **honours the teacher's son for a while** (13.26), then takes his horses and driver, **and shoots him, gently at first, with three arrows** (13.27). A pestle, a bar: he cuts them (13.28–34). **The Pāñcāla Suratha comes against Droṇa's son** (13.35–37) and falls, his heart broken by an arrow like the rod of death (13.38–40). Droṇa's son quickly climbs that very car (13.41). The sun has come to the middle of the day (13.43).
+- Lines (CE), added for the screenplay: 13.27.
 - Film: "gently at first": the last tenderness between the two. Aśvatthāman notices it, and hates it more than an arrow: [BRIDGE], a face.
 
 **SH-01-19 · A mother's brother** · `MAIN` (short) · CE 9.14, 9.15.1–14
@@ -238,6 +247,7 @@ SH-04-09 · Title · TAG · CE ref
 - **Lines (CE): Yudhiṣṭhira: "Bhīṣma, Droṇa and Karṇa, and other kings who fought for the Kaurava with valour, have gone to their end in battle (15.16, sense). You have done manly deeds, each his share, each with all his strength. One share is left, and it is mine: Śalya, the great car-warrior (15.17). Today I hope to beat the lord of the Madras in battle; and what is in my mind I tell you all (15.18, sense). … Either Śalya will kill me in battle today, or I him: good luck to you. Know this for my true word, heroes of the world (15.21).** I shall fight today with my mother's brother, by the kṣatriya law, for victory or for the other thing" (15.22, sense). "Let them give me more weapons, and all that belongs to a car, as the book says" (15.23, sense). "Śaineya the right wheel, Dhṛṣṭadyumna the left, my back today Pārtha Dhanañjaya (15.24, sense), and before me today Bhīma, best of all who bear weapons: so I shall be more than Śalya in the great battle" (15.25, sense).
 - They do as the king wishes (15.26). Joy comes back to the army (15.27). Conches, drums, a hundred lotus-like conches (15.28–30). Śalya and Yudhiṣṭhira rain arrows (15.31–32).
 - ⚠ CE knot: in one speech the twins guard the wheels (15.19–20), and Sātyaki and Dhṛṣṭadyumna (15.24). The film shows four riders near him and names no wheel.
+- Lines (CE), added for the screenplay: 15.16, 15.17, 15.21, 15.22.
 - Film: Bhīma, Arjuna, the twins look at the eldest brother as if they saw him for the first time.
 
 **SH-01-21 · He drives his own horses** · `MAIN` · CE 9.15.33–67
@@ -245,6 +255,7 @@ SH-04-09 · Title · TAG · CE ref
 - **Then Yudhiṣṭhira, on his own, drives his horses, white as ivory, swift as thought, against the lord of the Madras** (15.46). **"There we saw a wonder in Kuntī's son Yudhiṣṭhira: he who had been soft before, and held in, was then dreadful" (15.47). "His eyes wide, Kuntī's son trembled with anger"** and cuts down fighters by hundreds and thousands (15.48, sense). Like Rudra among cattle (15.51). "Stand, Śalya!" (15.52, sense).
 - Both blow their conches, call and abuse each other (15.53–54). The armies cannot tell who will win (15.57): **"Today Pārtha kills the lord of the Madras and will enjoy the earth; or Śalya kills the Pāṇḍava and gives the earth to Duryodhana" (15.58–59, sense).** All things are on the right hand of the Dharma king as he fights (15.60).
 - Bows cut; Śalya's four horses and his two side drivers, his banner (15.61–64). Droṇa's son lifts him on his car (15.65). After a while, while Yudhiṣṭhira roars, the lord of the Madras stands on another car, smiling, well fitted (15.66–67, sense).
+- Lines (CE), added for the screenplay: 15.47, 15.48.
 - Film: hands that threw dice hold reins. No music under 15.46: hoofs only.
 
 **SH-01-22 · The spear; the eyes that open** · `MAIN` · CE 9.16.1–50
@@ -254,12 +265,14 @@ SH-04-09 · Title · TAG · CE ref
 - **"'You there, you are killed!' the Dharma king roared, stretching out his firm arm with the fine hand, as if dancing with anger, like Rudra when he sent the arrow of the end at Antaka" (16.47, sense).** Śalya roars and springs to catch it, as fire takes the stream of butter well poured (16.48). It splits his vital parts, the white broad breast, the mail, **and goes into the earth as if into water, without sticking** (16.49).
 - ⚠ Care: 16.50 (blood) not shown.
 - ⚠ Pair with 1A's end (A36): there he goes with covered face and does not open his eyes, that he may not burn the people (2.71.3, 9–11).
+- Lines (CE), added for the screenplay: 16.47.
 - Film: ⭐⭐⭐ the first shot is A36's last close-up again: the same face, the cloth gone, the lids closed; then they open. No line. The gambling hand opens too: the fine hand of 16.47.
 
 **SH-01-23 · The earth rises, as if from love** · `MAIN` · CE 9.16.51–67
 - **He stretches out his two arms and falls from the car to the ground, his face to the Dharma king** (16.51–52, sense). **Narration (CE): "Broken in all his limbs, wet with blood, the bull of men was met by the earth, risen as if from love (16.53, sense), as a dear woman meets the dear man who falls on her breast; long had the lord enjoyed the earth like a dear wife; with all his limbs he embraced her, and was as if asleep" (16.54, sense). "Killed by the son of Dharma, a man of dharma, in a fight by dharma: like a fire well fed and well offered to, gone to rest at a sacrifice" (16.55, sense). "His heart was torn by the spear, his weapons and banner were scattered; and yet, though he was at rest, his beauty did not leave the lord of the Madras" (16.56).**
 - Yudhiṣṭhira takes his bow and scatters the enemy (16.57–58). **Śalya's younger brother, young, his brother's equal in all virtues, comes in his car against the Pāṇḍava, to pay the dead man honour** (16.59–60, sense); his head falls, with its earrings (16.61–63, sense). The Kurus run (16.64–67).
 - ⚠ Care: 16.61–65 the head off screen.
+- Lines (CE), added for the screenplay: 16.53, 16.54, 16.56.
 - Film: the gentlest death of the war. Silence; grass. Yudhiṣṭhira's face when he hears that it was his mother's brother who fell: nobody says it.
 
 **SH-01-24 · "So was the remainder"** · `MENTION` · CE 9.16.68–87
@@ -269,16 +282,19 @@ SH-04-09 · Title · TAG · CE ref
 - Seven hundred cars of the king of the Madras ride out (17.1). **Duryodhana on an elephant like a mountain, an umbrella held over him, fanned with yak tails: "Do not go! Do not go!": he holds the Madras back** (17.2, sense). Again and again; they go, wishing to kill Yudhiṣṭhira (17.3). They fight the army (17.4–11): **"Where is that king Yudhiṣṭhira? And his brothers, the heroes? They are not seen here" (17.12–13, sense).** They are cut down; your son, trying, holds them with gentle words; none does his word (17.17–18, sense).
 - **Śakuni: "Why, while we look on, is the army of the Madras killed? This is not right, Bhārata, while you stand here (17.19, sense). 'We must fight together': so the pact was made. Why then do you bear it, king, that the enemy kills them?" (17.20, sense).** Duryodhana: "I held them back before, and they did not do my word; so they are killed" (17.21, sense). Śakuni: "Men who are angry do not do their lord's order in battle. Enough of anger with them; it is not the time to look away (17.22, sense). Let us all go together, and guard each other" (17.23–24, sense).
 - They go; too late: "in a moment, hand to hand, the Madrakas were seen killed" (17.28, sense). Headless trunks rise; a great meteor falls from the disc of the sun (17.30). Horses drag broken cars to ten sides (17.31–34). The Pārthas come on with conches; the Dhārtarāṣṭra's army breaks (17.35–39).
+- Lines (CE), added for the screenplay: 17.2, 17.20.
 - Film: the pact of the dawn is broken by love for a dead king, before noon is over.
 
 **SH-01-26 · "Today the king who keeps the truth has no enemy"** · `MAIN` (short) · CE 9.18.1–28
 - The army of your sons turns away, like merchants whose ship is broken in a deep sea without a raft (18.1–2, sense). "At midday we went back, beaten by Dharma's son" (18.4, sense). "Where fear came on us when Bhīṣma, Droṇa and the charioteer's son were killed, that fear, that grief came again, king" (18.5–6, sense). They run on horses, elephants, cars, on foot (18.7–12).
 - **The Pāñcālas and Pāṇḍavas say to one another: "Today the king who holds to the truth, Yudhiṣṭhira, has no enemy; today Duryodhana has lost his shining royal luck (18.14, sense). Today let the lord of men, Dhṛtarāṣṭra, hear that his son is killed, and fall on the ground, senseless, in pain (18.15, sense). Today let him know that Kuntī's son is strong among all archers; today let the bad-minded man blame himself, and remember the true word of the steward (18.16, sense). From today let him serve the Pārthas like a servant, and learn what pain the Pāṇḍu sons have had" (18.17, sense).** They praise Arjuna, Bhīma, Kṛṣṇa (18.18–24): "How should victory not be theirs whose protector is Kṛṣṇa Janārdana, lord of the world, and whose refuge is dharma?" (18.25–26, sense).
+- Lines (CE), added for the screenplay: 18.14.
 
 **SH-01-27 · Twenty-one thousand on foot** · `MAIN` (short) · CE 9.18.29–65
 - Dhanañjaya comes at the car-army, the twins and Sātyaki at Śakuni (18.29–30, sense). **Duryodhana to his driver, as if smiling: "Dhanañjaya does not pass me while I stand with the bow in my hand. Take my horses to the back of the whole army (18.31–32, sense). … When the Pāṇḍavas see me standing and holding them, my army will turn back" (18.34–35, sense).**
 - **Without elephants, horses, cars, twenty-one thousand on foot, who have given up themselves, take their stand** (18.37, sense), born in many lands, in coloured clothes, wishing for great fame (18.38, sense). They stand before Bhīma and Dhṛṣṭadyumna (18.39–40), ring them (18.41–43). **Bhīma is angry, gets down quickly from the car, and stands on foot** (18.45, sense); with the great mace bound in gold he strikes them down like Antaka with his rod (18.46, sense): twenty-one thousand (18.47, sense). They lie like karṇikāras in full flower that the wind has broken (18.49, sense).
 - The great archers come with Yudhiṣṭhira against Duryodhana (18.51–53): he holds them as the shore the sea. **Lines (CE): Duryodhana, to his men who have not yet run far: "I do not see that place on the earth or in the mountains where, if you go, the Pāṇḍavas would not kill you. What use is running? (18.56, sense) Their army is small, and the two Kṛṣṇas are badly wounded. If all of us stand here, victory would be sure (18.57, sense). … Death always kills the brave man and the coward. Which man who calls himself a kṣatriya would not fight? What fool? (18.59, sense) Our good is to stand before angry Bhīmasena. Sweet is death in battle, for one who fights by the kṣatriya law" (18.60, sense).** They honour his word and turn against the Pāṇḍavas again (18.62, sense). Dhanañjaya comes on his car, drawing Gāṇḍīva (18.64); the twins and Sātyaki against Śakuni (18.65).
+- Lines (CE), added for the screenplay: 18.56, 18.59.
 - Film: he does not lie to them. That is why they turn.
 
 **SH-01-28 · The king on the elephant** · `MAIN` (short) · CE 9.19
@@ -294,6 +310,7 @@ SH-04-09 · Title · TAG · CE ref
 - **"There was no man of the Pāṇḍavas, no horse, elephant or car, in that battle that was not hit by his arrows" (21.3, sense).** "Whatever warrior I saw, each one was covered with your son's arrows" (21.4, sense). The earth becomes one thing of arrows (21.6, sense). **"There, among thousands of fighters, yours and the others', one man there was: Duryodhana: so I thought" (21.7, sense). "There we saw a wonder in your son's valour: that the Pārthas all together did not pass the one" (21.8, sense).** He strikes Yudhiṣṭhira with a hundred, Bhīma with seventy, Sahadeva with seven (21.9, sense), Nakula, Dhṛṣṭadyumna, Draupadī's sons, Sātyaki (21.10–11), cuts Sahadeva's bow (21.12). They all look at him (21.14–16, sense).
 - The Dhārtarāṣṭras come back (21.17). Aśvatthāman and Bhīma (21.19–20, sense). Śakuni kills Yudhiṣṭhira's four horses; Sahadeva takes the king away on his car (21.21–23, sense). Ulūka and Nakula; Sātyaki and Kṛtavarman; Dhṛṣṭadyumna and Duryodhana (21.25–31, sense). **Gautama and Draupadī's five sons: like a man's fight with his five senses** (21.32–35, sense).
 - Dust red as the clouds of evening goes to the path of the sun (21.39–40, sense); wet with the heroes' blood the earth lays it (21.42, sense). At midday they fight (21.43, sense); the noise like a great forest of bamboo burning (21.44, sense).
+- Lines (CE), added for the screenplay: 21.7.
 - Film: the CE lets him be the best man on the field for one hour, just before it takes everything from him. Draupadī's five sons again: faces, names, one joke.
 
 **SH-01-31 · Without limits** · `MAIN` (short) · CE 9.22
@@ -303,6 +320,7 @@ SH-04-09 · Title · TAG · CE ref
 - A battle of riders (22.40–54): **the sound of bowstrings is silent; the car-warriors become lookers-on** (22.42, sense). Lances fly like stars in the sky, like locusts (22.43–45, sense). They pull each other from the horses' backs by the hair (22.49–50, sense). Nobody can go far on a horse, the ground is covered (22.53, sense). Śakuni goes off with six thousand (22.55); so do the Pāṇḍavas (22.56). Sahadeva goes alone to king Yudhiṣṭhira (22.61, sense); Śakuni falls on Dhṛṣṭadyumna's army at the side (22.62, sense).
 - "I first! I first!" (22.68, sense). Men drunk with the smell of blood kill those who come, their own too (22.73, sense). Jackals, crows (22.76–77). Weapons gone, they fight with fists (22.85, sense). **"So the battle was without limits" (22.88, sense).**
 - ⚠ Care: 22.19, 22.77–85: no detail.
+- Lines (CE), added for the screenplay: 22.24, 22.88.
 - Film: the hands: every man fights with his hands now.
 
 ## Act 2 · "And still the slaughter did not stop"; Śakuni; one man of eleven armies; the lake (CE 9.23–9.33)

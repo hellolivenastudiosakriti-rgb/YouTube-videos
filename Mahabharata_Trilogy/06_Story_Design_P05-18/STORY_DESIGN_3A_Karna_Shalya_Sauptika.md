@@ -163,7 +163,7 @@ Yaani film chaar jaagte hue mardon se shuru hoti hai, aur ek uthti hui maa par k
 - **Opening:** one lamp, four men, no sleep.
 - **Ending:** a bank in the morning, a woman who gets up from the ash; then the stars.
 - **With 2B:** 2B ends with a man who walks in front of Arjuna, his feet above the ground. 3A begins the same night in the other camp (8.1.1–8); three nights later that man stands at a gate (10.6.3–6).
-- **With 1A:** the hand that threw the dice throws a spear; the covered face opens its eyes (2.71.3, 9–11 ↔ 9.16.38–39). The dance "cow! cow!" is danced back (2.68.19 ↔ 9.58.4). Droṇa's reeds (1.122.16–17) become his son's reed (10.13.17).
+- **With 1A:** the hand that put down the stakes throws a spear; the covered face opens its eyes (2.71.3, 9–11 ↔ 9.16.38–39). The dance "cow! cow!" is danced back (2.68.19 ↔ 9.58.4). Droṇa's reeds (1.122.16–17) become his son's reed (10.13.17).
 - **With 3B:** the hand on the shoulder, "today I am king", the king's look at a dead man's feet, the iron man, the truth about 8.61: all are paid there (11.11; 11.14; 11.27; 12.1).
 
 **Kṛṣṇa's thread (3A):** he says "do not leave a disease untreated" of the very man who will do the night (KA-02-03). He bows down before a king on a bed (KA-06-20). He hears "and in your joy you will comfort Kuntī" (8.63.82, sense), and says nothing (KA-08-14). He treads a car down with two feet (KA-09-02). He holds Balarāma with two arms (SH-04-13). He says "I devised these means" (SH-04-20). He weeps (SH-04-26). He turns his face towards a dark camp (SH-04-28). He knew, he said so, and nobody in the CE asks him why it was not enough. The film does not explain it either.
@@ -827,7 +827,7 @@ How to read a note:
   - Yudhiṣṭhira: "You there, **you are killed!**" (9.16.47, sense);
   - narration: "The bull of men was met by the earth, risen **as if from love**, as a dear woman meets the dear man who falls on her breast; long had the lord enjoyed her" (9.16.53–54, sense): "as if fallen asleep".
 - **HOOK@116**, **HOOK@117**: the counting; the reins.
-- **SET@118 (9):** the hand. "The fine hand" (9.16.47) that threw the dice opens in the same lens as in A32.
+- **SET@118 (9):** the hand. "The fine hand" (9.16.47) that put down the stakes opens in the same lens as in A32.
 - **QUIET@119:** grass. The gentlest death of the war. Nobody says "mother's brother".
 - **Why this is our picture and no one else's:** the CE keeps this man's eyes shut for sixteen years of story, and opens them once.
 - **Care:** 9.16.50 not shown; the younger brother's end (9.16.59–65) off screen.
