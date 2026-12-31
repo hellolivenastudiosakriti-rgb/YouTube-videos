@@ -21,6 +21,10 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | SMA_B | CH_SOMA | Soma wasting (9.34.55–69) | ageless, looks old | the face of SMA_A, the silver under the skin going out from one side: half the face lit, half in shadow, each night less; thin wrists, a white cloth held close at the neck; no wound, no blood [DESIGN] | S53 |
 | RHN_A | CH_ROHINI_NAKSHATRA | Rohiṇī, the star, wife of Soma (9.34.42–54) | ageless, ~22 | dark, large-eyed, plain deep-red cotton, one red lamp in her hand; she does not speak in the whole tale; not Rohiṇī the mother of Balarāma [DESIGN] | S53 |
 | DKS_A | CH_DAKSHA | Dakṣa Prajāpati, father of the twenty-seven (9.34.40–73) | very old | white hair to the waist, bark cloth, a face used to counting children; hands that stop in the middle of a gesture when he is angry [DESIGN] | S53 |
+| EKT_A | CH_EKATA | Ekata, "the first", eldest of three brothers (9.35.7–51) | ~38 | broad, careful, a counting-string with knots at the belt; the same straight nose in all three; a good patched shawl; bright as the sun like his brothers, but he does not look at people when he speaks [DESIGN] | S54 |
+| DVT_A | CH_DVITA | Dvita, "the second" (9.35.7–51) | ~34 | thin, quick, always half a step behind Ekata and always half a sentence before him; the nose; a driving-stick for cattle [DESIGN] | S54 |
+| TRT_A | CH_TRITA | Trita, "the third", the youngest and the best (9.35.3–51) | ~28 | the nose; a face that is easily pleased; one patched cloth, bare feet; he sings the Veda under his breath as others hum; in the well covered with dust, only eyes and teeth bright [DESIGN] | S54 |
+| GTM_A | CH_GAUTAMA_TRITA | Gautama, father of the three (9.35.9–11) | ~80 | the nose, white; a hand on each of two heads and his eyes on the third [DESIGN]. Not GTA_A (S26); the CE gives only the name | S54 |
 
 ## 3. New places
 
@@ -33,6 +37,7 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | LOC_NAKSHATRA_VITHI | The street of the star-houses (9.34.40–57) | a ring-shaped street in the night sky, paved with dark blue stone that keeps the day's cold; twenty-seven doors on its inner side, each with a lamp-stand pierced with as many holes as her stars; between two of them one empty doorway without a lamp (Abhijit's, 3.219.8); at one door the lamp is red [DESIGN] | S53 |
 | LOC_DAKSHA_ASHRAMA | Dakṣa's hermitage (9.34.45–73) | a wide court under one tree so large that it has several shades; many small footprints in the dust, all of daughters [DESIGN] | S53 |
 | LOC_CHAMASODBHEDA | Camasodbheda (9.34.78–79) | "where the cup breaks out": a shallow stone basin in dry ground in which water stands up from below, no wider than a bowl; night fires far apart [DESIGN] | S53 |
+| LOC_UDAPANA | Udapāna, Trita's well on the bank of the Sarasvatī (9.35.1–3, 24–53) | outside: thorn, dry grass, a black mouth in the ground with creepers hanging over it. Inside: a deep round shaft of cracked earth, dust to the ankle, pebbles, one creeper hanging down; the only light is the disc of sky. From the fall to the river (35.25–46) the camera never leaves it [DESIGN]. In Balarāma's time the same mouth, full to the brim | S54 |
 
 ## 4. New extras, creatures and props
 
@@ -54,6 +59,10 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | X_SATTAIS_TARA | The other twenty-six wives of Soma (9.34.40–54): all ages between twenty and fifty, all skin colours, each in one plain colour, each with her own lamp; they walk together and nobody leads [DESIGN] | S53 |
 | X_YATRA_JAN | The people of Balarāma's pilgrimage (9.34.12–32): Yādavas, priests, old people, women, children, cooks, drivers of donkeys and camels; barefoot from Prabhāsa on [DESIGN] | S53 |
 | X_DO_BALAK | Two small boys on the road, who want the same sweet (S53.4) [DESIGN] | S53 |
+| X_TRITA_YAJMAN | The kings who sacrifice with Gautama's sons (9.35.11–18): five courts, five sorts of turbans, one sort of respect, always given to the third brother [DESIGN] | S54 |
+| CR_TRITA_GAU | The herd (9.35.17–27): two hundred cows of every colour with wooden bells; one old white one who always walks behind Trita [DESIGN] | S54 |
+| CR_VRIKA_TRITA | The wolf on the road (9.35.24–27): grey, thin, alone, standing still; it does nothing [DESIGN] | S54 |
+| X_TEESRA_BALAK | A third child on the road, a very small girl who has seen two boys get a sweet each; from S54 on she walks with the pilgrimage [DESIGN] | S54 |
 
 **The three tops [DESIGN], S50:** iron, silver, gilt, each with its own humming note; toys of the boy Duryodhana, from the chest of S44.
 
@@ -69,5 +78,6 @@ Built from `src/` by `tools/build_series.py --series 3A`. The verse range is eve
 | S51 | एक सौ एक, और एक | 8.28.9–54 | 23:55 |
 | S52 | कौशिक की उँगली | 8.49.30–56 | 23:10 |
 | S53 | सत्ताईस द्वार, एक दीया | 9.34.1–81 | 28:50 |
+| S54 | एक, दो, तीन | 9.35.1–53 | 25:10 |
 
 The card ranges are in `06_Story_Design_P05-18/STORY_DESIGN_3A_Karna_Shalya_Sauptika.md`, series table.
