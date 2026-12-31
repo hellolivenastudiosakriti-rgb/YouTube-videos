@@ -63,6 +63,8 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | LOC_ARUNA_SANGAM | Where the river brings her red body (9.42.24–25, 34–37) | two waters side by side in one bed, one clear, one the red of dawn, with a line between them; above it a bare white slope [DESIGN] | S58 |
 | LOC_NAMUCI_KIRAN | Inside a ray of the sun (9.42.29) | a slanting beam in a dark wood, as thick as a tree; dust that glitters; warm [DESIGN] | S58 |
 | LOC_SOMA_TIRTHA | Soma's great ford, by the king of fig trees (9.42.38–41) | white sand, one plakṣa tree that is a whole grove, silver light under the water even by day [DESIGN] | S58, S59 |
+| LOC_SHARASTAMBA | The clump of reeds on Himavat (9.43.9–40) | a high ledge above the snow line where everything has turned to gold: reeds as fine as wire, stones, dew; a stream runs past it [DESIGN] | S59 |
+| LOC_ABHISHEKA_TATA | The bank of the Sarasvatī at Samantapañcaka where Skanda was anointed (9.43.51–52; 9.44) | the meadow of LOC_SAMANTAPANCHAKA before any war: long grass in flower, a seat of gems, the river full to the lip; so wide that nobody can see the last of the guests [DESIGN] | S59, S60 |
 
 ## 4. New extras, creatures and props
 
@@ -99,6 +101,9 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | X_ANDHA_RAJA_BALAK | A small boy of the palace, ~8, whose shoulder the king holds when he walks; he tells the king what he sees until he no longer wants to [DESIGN] | S57 |
 | CR_IKKIS_BACHHDE | The twenty-one strong young bulls of the Pāñcālas (9.40.4): white, brown, brindled, with bells | S57 |
 | X_BHOOKHE_RAKSHASA | The hungry ones at the red ford (9.42.2–25): large, bent, long arms round their own bellies, eyes of people who have not slept; no fangs, no horns [DESIGN] | S58 |
+| X_CHAR_SKANDA | Four of him: Skanda, Śākha, Viśākha, Naigameṣa (9.43.36–40): four golden children, alike to the last curl, each with one face; nobody in the film can tell which is the first [DESIGN] | S59 |
+| X_SKANDA_PARSHADA | Skanda's companions (9.44.21–110): young, small and old; faces of tortoise, cock, dog, lion, parrot, peacock; bellies, long arms, short arms, many tongues; bells all over them; a glad crowd in which nobody is a joke | S59, S60 |
+| X_SAB_AAYE | All who came (9.44.4–16): rivers in bodies, seasons, days and nights, trees and herbs, oceans and lakes, mountains; each one drawn as a person who has walked a long way with a gift [DESIGN] | S59, S60 |
 
 **The three tops [DESIGN], S50:** iron, silver, gilt, each with its own humming note; toys of the boy Duryodhana, from the chest of S44.
 
@@ -119,5 +124,6 @@ Built from `src/` by `tools/build_series.py --series 3A`. The verse range is eve
 | S56 | जो पाँव में अटक गया | 9.38.1–33; 9.39.1–32 | 28:25 |
 | S57 | आग में राज्य | 9.40.1–35 | 20:55 |
 | S58 | दो क्रोध के बीच एक नदी | 9.41.1–39; 9.42.1–41 | 36:25 |
+| S59 | वह पहले किसके पास जाएगा? | 9.43.1–52; 9.44.1–110 | 45:35 |
 
 The card ranges are in `06_Story_Design_P05-18/STORY_DESIGN_3A_Karna_Shalya_Sauptika.md`, series table.
