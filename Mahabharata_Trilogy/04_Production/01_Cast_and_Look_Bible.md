@@ -503,7 +503,7 @@
 | KRP_B | CH_KRIPA | War | appears 80 | P2,P3 | full | P2C06, P2C08, P3C02–P3C08 | white beard, armour; bull banner |
 | KRP_X | CH_KRIPA | In white cotton | appears 80 | P2 | single | P2C06 | white beard, a straight lean old body in plain white cotton, sacred thread, unhurt, almost shining in the clear light (4.52.13–14) [the cotton is DESIGN] |
 | KPI_A | CH_KRIPI | — | ~23 | P1 | single | P1C03 | coarse white cotton |
-| KPI_B | CH_KRIPI | In front of everybody | appears 75 | P3 | single | P3C09 | coarse white cotton, thin white hair matted with ash and loose, head bowed, very straight back, bare feet [CE 11.23.34–42] |
+| KPI_B | CH_KRIPI | In front of everybody | ~63 | P3 | single | P3C09 | coarse white cotton, thin white hair matted with ash and loose, head bowed, very straight back, bare feet [CE 11.23.34–42] |
 | ASW_A | CH_ASHVATTHAMA | Yuvā | appears 18–35 | P1,P2,P3 | single | P1C03–P1C05, P2C07, P3C03, P3C08 | white cotton, the forehead jewel |
 | ASW_B | CH_ASHVATTHAMA | War | 54–55 | P2,P3 | full | P2C06, P2C08, P3C02–P3C08 | bronze armour, the jewel on the forehead catching light, lion's-tail banner |
 | ASW_S | CH_ASHVATTHAMA | The guest by the sea | ~48 | P3 | single | P3C08 | a handsome man in fine white cotton girded for a walk on wet sand, the jewel in his forehead bright in the morning sun, wind in his long black hair, a laugh that stays too long [CE 10.12.11–23, 39: Kṛṣṇa calls him "boy"; the dress is DESIGN] |
@@ -526,7 +526,7 @@
 | UPY_A | CH_UPAYAJA | — | ~50 | P1 | group:GRP_YAJA | P1C05 | bark and white cotton, ash |
 | PRS_A | CH_PRISHATI | Rājñī | ~39 | P1 | single | P1C05 | her face anointed with fragrant paste [CE 1.155.35: *avaliptaṁ me mukham … puṇyān gandhān*]; a queen's silk and gold ornaments [DESIGN] |
 | DHM_A | CH_DHAUMYA | — | appears 50–60 | P1,P2,P3 | full | P1C05–P1C07, P2C01–P2C05, P3C09 | white cotton, sacred thread, kuśa grass in hand |
-| SDM_A | CH_SUDHARMAN | — | ~70 | P3 | single | P3C09 | white cotton with a black border, sacred thread, kuśa grass in hand, ash on the forearms [CE 11.26.24–30] |
+| SDM_A | CH_SUDHARMAN | — | 70–71 | P3 | single | P3C09 | white cotton with a black border, sacred thread, kuśa grass in hand, ash on the forearms [CE 11.26.24–30] |
 | ANG_A | CH_ANGARAPARNA | — | ageless | P1 | group:GRP_GANDHARVA | P1C05 | garlands in his hair [CE 1.158.30], a great bow [CE 1.158.6]; silver-edged silks [DESIGN] |
 | KMB_A | CH_KUMBHINASI | — | ageless | P1 | group:GRP_GANDHARVA | P1C05 | pale silks |
 | BAL_A | CH_BALARAMA | Yuvā | 22–47 | P1,P2 | full | P1C05, P2C03 | dark-blue garments (*nīlavāsā*, 1.212.20), a forest-flower garland (*vanamālī*, 1.212.20), plough-weapon (hala), gold armlets |

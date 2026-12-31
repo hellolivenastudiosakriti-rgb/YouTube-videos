@@ -543,8 +543,8 @@ These people have one look, or two far apart. The window is what matters.
 | DSL_W | 11.22.14 – 11.27.5 | 55 | ~54 | Duḥśalā searches (11.22.16). The next time the CE shows her she has her grandson on her arm (14.77.22) |
 | VKW_A | 11.19.4 | 55 | ~20 | she waves the birds away |
 | BMO_A | 11.24.3 – 11.24.10 | 55 | ~80 | "Luckily you do not see this" |
-| KPI_B | 11.23.34 – 11.23.42 | 55 | ~63 (appears 75) | Kṛpī goes in front of the pupils to the Gaṅgā |
-| SDM_A | 11.26.24 – 12.44.14 | 55 to 56 | ~70 | the Kauravas' priest burns their dead; then he stands at the anointing (12.40.5) |
+| KPI_B | 11.23.34 – 11.23.42 | 55 | ~63 | Kṛpī goes in front of the pupils to the Gaṅgā |
+| SDM_A | 11.26.24 – 12.44.14 | 55 to 56 | 70–71 | the Kauravas' priest burns their dead; then he stands at the anointing (12.40.5) |
 | NIL_A | 5.149.47 – 7 | 55 | ~60 | Day 8 (6.90.27–33). Not the Nīla of Māhiṣmatī (5.163.4) |
 | SNT_A | 5.41.8 – 5.45 | — | ageless | |
 | IDS_A | 2.30 – 5 | 40 to 54 | 28–42 | He takes the empty chariots to Dvārakā (4.4.3) and comes back (4.67) |
