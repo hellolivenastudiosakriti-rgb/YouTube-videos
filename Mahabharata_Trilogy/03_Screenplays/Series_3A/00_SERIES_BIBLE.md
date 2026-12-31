@@ -41,6 +41,8 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | SRC_A | CH_SRUCAVATI | Srucāvatī, daughter of Bharadvāja (9.47.2–61) | ~20, later ~30 | a clear, stubborn face; white cotton, hair in one knot, nothing in her ears; kind words and a straight back; soot on her hands [DESIGN] | S61 |
 | IND_G | CH_INDRA | Indra in the shape of Vasiṣṭha (9.47.6–23) | looks ~60 | VSH_A to the last white hair; only the wind from the river does not move his beard [DESIGN] | S61 |
 | SHV_D | CH_SHIVA | Mahādeva as a hungry brāhmaṇa (9.47.33–37) | looks ~50 | thin, sunburnt, a cracked bowl, a voice that is made for stories; the dark throat hidden by a twist of cloth [DESIGN] | S61 |
+| DVL_B | CH_ASITA_DEVALA | Asita Devala as a householder, "of old" (9.49.1–61) | ~45 | dark and thin like DVL_A, black hair in a knot without the white strand, earth under his nails, a ladle in his belt, the eyes of a careful host [DESIGN] | S62 |
+| JGS_A | CH_JAIGISHAVYA | Jaigīṣavya, the wandering monk (9.49.5–64) | no age to be seen | shaven, dark, very still; one faded cloth, a wooden bowl; a face without hurry; he blinks so seldom that one waits for it [DESIGN] | S62 |
 
 ## 3. New places
 
@@ -80,6 +82,8 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | LOC_INDRA_TIRTHA | Indra's ford and Rāma's ford (9.47.17; 9.48.1–10) | a hundred old altars in a row, grass on them; beyond, a bare hill where the whole earth was given away [DESIGN] | S61 |
 | LOC_YAMUNA_TIRTHA | The Yamunā's ford, where Varuṇa held a rājasūya (9.48.10–15) | posts of a sacrifice standing in shallow water, white with age [DESIGN] | S61 |
 | LOC_ADITYA_TIRTHA | The Sun's ford (9.48.16–23) | a bank of warm stones; the light comes from the water [DESIGN] | S61, S62 |
+| LOC_DEVALA_ASHRAMA | Asita Devala's hermitage at the Sun's ford (9.49.1–6) | a swept yard, a kitchen fire, a mat for guests, and behind the hut the best vegetable garden on the river [DESIGN] | S62 |
+| LOC_LOKA_SEEDHI | The worlds one above another (9.49.24–49) | each world a floor of light with its own fire, its own smell and its own sound; between them dark blue air [DESIGN] | S62 |
 
 ## 4. New extras, creatures and props
 
@@ -123,6 +127,9 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | CR_TAMRACHUDA | Aruṇa's cock, red-crested, who fights with his feet (9.45.46) | S60 |
 | X_TARAKA_HOST | The Daityas of Tāraka, Mahiṣa, Tripāda, Hradodara (9.45.59–79): a host seen from far, all metal and dust; near, only backs that run [DESIGN] | S60 |
 | X_THANDE_CHULHE | People of the bank with cold wood in their hands, on the morning when no fire will light [DESIGN, for 9.46.13–14] | S61 |
+| X_BAGEECHA | The holy fruits and roots, the flowers and the herbs that weep by thousands (9.49.57–58) | real plants, no faces: dew that runs upward along the leaves, stems that lean together [DESIGN] | S62 |
+| X_SAAJHE_WALE | All beings and the fathers who weep: "Who will share with us?" (9.49.55) | crows, ants, a dog, a cow, a beggar woman; behind them old faces of smoke [DESIGN] | S62 |
+| X_CHUP_ATITHI | The shaven man at Balarāma's fire, in the days of the war [DESIGN] | seen from behind or in half light; whether he is JGS_A is never said | S61, S62 |
 
 **The three tops [DESIGN], S50:** iron, silver, gilt, each with its own humming note; toys of the boy Duryodhana, from the chest of S44.
 
@@ -146,5 +153,6 @@ Built from `src/` by `tools/build_series.py --series 3A`. The verse range is eve
 | S59 | वह पहले किसके पास जाएगा? | 9.43.1–52; 9.44.1–110 | 45:35 |
 | S60 | माँओं की सेना | 9.45.1–95 | 38:15 |
 | S61 | बारह बरस, एक दिन | 9.46.1–29; 9.47.1–61; 9.48.1–23 | 43:00 |
+| S62 | चुप मेहमान | 9.49.1–65 | 32:10 |
 
 The card ranges are in `06_Story_Design_P05-18/STORY_DESIGN_3A_Karna_Shalya_Sauptika.md`, series table.
