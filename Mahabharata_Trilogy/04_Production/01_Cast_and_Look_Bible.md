@@ -31,6 +31,12 @@
 | CH_KUNTI_DHATRI | कुंती की धाय | T3 | a small, strong elderly nurse, square face, quick worried eyes, grey hair under a dark cloth [DESIGN: the CE gives no look] | — | 3.292.4, 7, 23 (1.104.13) | — |
 | CH_DHRITARASHTRA | धृतराष्ट्र | T1 | huge immensely strong man, broad heavy face, eyes open but unseeing (pale, unfocused, drifting), heavy brows, deep lines around the mouth, head always tilted to listen | dark glasses, closed sewn eyes | crushes the iron Bhīma 11.12 | VOX_02 |
 | CH_GANDHARI | गांधारी | T1 | tall regal woman with sharp high cheekbones, fine straight nose, composed lips, pale north-western complexion; eyes always covered by a dark cloth band folded many times | thin or transparent blindfold, visible eyes | blindfold "paṭṭa folded many times" 1.103.13 | VOX_17 |
+| CH_DUHSHALA | दुःशला | T3 | a tall woman with the family's wide brow, Gāndhārī's sharp cheekbones and Duryodhana's heavy eyebrows, a quick way of turning her head, pale north-western skin gone brown by the Sindhu sun [DESIGN: face] | — | 1.107.37; 1.108.18; 11.22.12–16; 14.77.22 | — |
+| CH_LAKSHMANA_MOTHER | लक्ष्मण की माता (नाम CE में नहीं) | T2 | a proud, straight woman of about forty-five, long eyes, a face of pale gold, a very still mouth [CE 11.17.23, 27–29: "like an altar of gold", "the proud one", "of the long eyes"] | any name for her | 11.17.23–29; 11.18.6 | — |
+| CH_KARNA_WIFE | वृषसेन की माता (नाम CE में नहीं) | T2 | a broad-shouldered, warm-brown woman of about fifty-five from the charioteers' streets, strong forearms, thick grey-streaked hair, eyes that were always ready to laugh [DESIGN: face; CE 11.21.10–14] | any name for her | 11.21.10–14; 11.27.23 | — |
+| CH_VIKARNA_WIFE | विकर्ण की युवा पत्नी (नाम CE में नहीं) | T3 | a slight girl of about twenty with a round chin and thin wrists [DESIGN: face; CE 11.19.4: young] | — | 11.19.4 | — |
+| CH_BHURI_MOTHER | भूरिश्रवा की माता (नाम CE में नहीं) | T3 | a small old woman of about eighty, dark, neat, a face full of fine lines, a voice made for singing children to sleep [DESIGN: face; CE 11.24.3] | — | 11.24.3–10 | — |
+| CH_SUDHARMAN | सुधर्मा, कौरवों के पुरोहित | T4 | a stout brāhmaṇa of about seventy, shaven head with a white tuft, tired eyelids, careful hands [DESIGN: face] | — | 11.26.24, 27; 12.40.5; 12.44.14 | — |
 | CH_SUBALA | सुबल | T3 | an elderly mountain king of the north-west: tall, thin, hooked nose, pale weathered skin, deep doubtful eyes, short grey beard, a heavy ring he turns when he thinks; Gāndhārī's cheekbones, Śakuni's eyes [DESIGN: the CE gives no look] | — | 1.103.9–12 (his doubt, "eyeless", 1.103.11) | — |
 | CH_SHAKUNI | शकुनि (सौबल) | T1 | lean sharp-featured man from Gandhāra: pale skin, narrow clever light-brown eyes, hooked nose, thin lips with a habitual slight smile, thin pointed beard, long fingers; walks normally | limp, walking stick, bone dice, cartoon villain | portion of Dvāpara 1.61.72; dice-master 2.44 | VOX_11 |
 | CH_VIDURA | विदुर | T1 | slender man of medium height, calm intelligent face, deep-set kind eyes, prominent cheekbones, thin beard; always dressed simply | royal crown | son of a maidservant 1.100.23 | VOX_03 |
@@ -279,6 +285,7 @@
 | KRN_D | CH_KARNA | Vaikartana (after the cutting) | 57–59 | P2,P3 | full | P2C05–P2C08, P3C01–P3C04, P3C10 | short beard, bare unscarred chest with a faint sunlit radiance, simple white and saffron garments, no armour, bare whole earlobes |
 | KRN_U | CH_KARNA | At prayer on the Gaṅgā (after the cutting) | ~58 | P2 | single | P2C08 | short beard, long wavy hair loose and wet, bare unscarred chest with a faint sunlit radiance, a plain white lower cloth wet to the knee, a very wide white upper cloth hanging from the shoulders, bare arms, bare whole earlobes, no ornament [CE: the upper cloth 5.142.29; the rest DESIGN] |
 | KRN_E | CH_KARNA | Virāṭa's plain | ~58 | P2,P3 | full | P2C06, P3C09–P3C10 | beard, hair bound under a bronze helmet-band, ordinary bronze-scaled armour, quiver, a great bow; banner of a golden elephant-girth rope |
+| KRW_A | CH_KARNA_WIFE | The mother of Vṛṣasena | ~55 | P3 | single | P3C09 | one plain white cotton cloth, thick grey-streaked hair loose, dust on brow and forearms, no ornament [CE 11.21.10–14] |
 | KRN_W | CH_KARNA | Vaikartana armed (the war) | ~59 | P3 | full | P3C04–P3C06 | short beard, a polished gold helmet bright as the sun, a bright gold coat of mail set with jewels, its laces and edges clearly visible, over white cloth, plain round earrings of refined gold, a garland of fresh flowers over the mail, two quivers at the back and many more on the car, a great bow; white horses in gold harness, a banner dark as a blue lotus with a golden elephant-girth rope [CE 7.2.23–29; 7.80.12–13; 7.114.4] |
 | KRN_S | CH_KARNA | The water of the command | ~59 | P3 | single | P3C06 | short beard, long wavy hair wet and loose on the shoulders, plain round earrings of refined gold, bare unscarred chest with a faint sunlit radiance, nothing on him but one new white linen cloth; dusty unwashed feet on a seat of udumbara wood [CE 8.6.36–43: the seat, the linen on it, the jars; the feet 8.5.76; the cloth is DESIGN] |
 | KRN_NM | CH_KARNA | War, the mail laid off | ~59 | P3 | full | P3C06 | short beard, long wavy hair tied back, plain round earrings of refined gold, a sleeveless quilted tunic of undyed cotton over the unscarred chest, a white lower cloth with a thin saffron edge, no weapon, dusty unwashed feet [DESIGN; CE 8.1.4–8: only that he sits awake] |
@@ -415,6 +422,10 @@
 | GAN_B | CH_GANDHARI | Rājñī | 17–73 | P1,P2,P3 | full | P1C02–P1C04, P1C06–P1C07, P2C07, P3C04, P3C06–P3C07 | dark wine-red silk, gold ornaments, the folded dark blindfold |
 | SBL_A | CH_SUBALA | King of Gāndhāra | ~55 | P1 | single | P1C02 | thick Gandhāra wool robe over silk, silver-and-lapis ornaments, a plain gold diadem [DESIGN] |
 | GAN_C | CH_GANDHARI | Mother of the dead | 73–91 | P3 | full | P3C09–P3C10 | plain white mourning cotton with no ornaments, the folded dark blindfold, faded with age, grey hair [she is never a widow: she dies together with Dhṛtarāṣṭra in the forest fire] |
+| DSL_W | CH_DUHSHALA | The widow of Sindhu | ~54 | P3 | single | P3C09 | one plain white cotton cloth like all the others, grey hair come loose, no ornament, the marks of heavy ankle rings on both feet, eyes on the ground [CE 11.22.14–16] |
+| LKW_A | CH_LAKSHMANA_MOTHER | Between husband and son | ~45 | P3 | single | P3C09 | one plain white cotton cloth, long black hair loose to the knees, no ornament, both hands stained to the wrist, dry eyes [CE 11.17.23–29] |
+| VKW_A | CH_VIKARNA_WIFE | She waves her cloth | ~20 | P3 | single | P3C09 | one plain white cotton cloth, its loose end torn and held in the fist like a flag, short hair fallen over the face [CE 11.19.4; the cloth is DESIGN] |
+| BMO_A | CH_BHURI_MOTHER | "Luckily you do not see this" | ~80 | P3 | single | P3C09 | an old widow's plain white cotton, shawl over the head, thin silver hair, dry folded hands [CE 11.24.3–10] |
 | SHK_A | CH_SHAKUNI | Yuvā | ~18 | P1 | full | P1C02 | Gandhāra wool cloak over a silk tunic, silver earrings, clean-shaven |
 | SHK_B | CH_SHAKUNI | Saubala | 43–75 | P1,P2,P3 | full | P1C05–P1C07, P2C01, P2C04, P2C06–P2C08, P3C02, P3C04–P3C07, P3C10 | grey pointed beard, dark wool shawl over black silk, silver rings, dice pouch at the belt |
 | VID_A | CH_VIDURA | Yuvā | 12–24 | P1 | full | P1C02 | plain white cotton, short beard, a minister's simple shawl |
@@ -492,6 +503,7 @@
 | KRP_B | CH_KRIPA | War | appears 80 | P2,P3 | full | P2C06, P2C08, P3C02–P3C08 | white beard, armour; bull banner |
 | KRP_X | CH_KRIPA | In white cotton | appears 80 | P2 | single | P2C06 | white beard, a straight lean old body in plain white cotton, sacred thread, unhurt, almost shining in the clear light (4.52.13–14) [the cotton is DESIGN] |
 | KPI_A | CH_KRIPI | — | ~23 | P1 | single | P1C03 | coarse white cotton |
+| KPI_B | CH_KRIPI | In front of everybody | appears 75 | P3 | single | P3C09 | coarse white cotton, thin white hair matted with ash and loose, head bowed, very straight back, bare feet [CE 11.23.34–42] |
 | ASW_A | CH_ASHVATTHAMA | Yuvā | appears 18–35 | P1,P2,P3 | single | P1C03–P1C05, P2C07, P3C03, P3C08 | white cotton, the forehead jewel |
 | ASW_B | CH_ASHVATTHAMA | War | 54–55 | P2,P3 | full | P2C06, P2C08, P3C02–P3C08 | bronze armour, the jewel on the forehead catching light, lion's-tail banner |
 | ASW_S | CH_ASHVATTHAMA | The guest by the sea | ~48 | P3 | single | P3C08 | a handsome man in fine white cotton girded for a walk on wet sand, the jewel in his forehead bright in the morning sun, wind in his long black hair, a laugh that stays too long [CE 10.12.11–23, 39: Kṛṣṇa calls him "boy"; the dress is DESIGN] |
@@ -514,6 +526,7 @@
 | UPY_A | CH_UPAYAJA | — | ~50 | P1 | group:GRP_YAJA | P1C05 | bark and white cotton, ash |
 | PRS_A | CH_PRISHATI | Rājñī | ~39 | P1 | single | P1C05 | her face anointed with fragrant paste [CE 1.155.35: *avaliptaṁ me mukham … puṇyān gandhān*]; a queen's silk and gold ornaments [DESIGN] |
 | DHM_A | CH_DHAUMYA | — | appears 50–60 | P1,P2,P3 | full | P1C05–P1C07, P2C01–P2C05, P3C09 | white cotton, sacred thread, kuśa grass in hand |
+| SDM_A | CH_SUDHARMAN | — | ~70 | P3 | single | P3C09 | white cotton with a black border, sacred thread, kuśa grass in hand, ash on the forearms [CE 11.26.24–30] |
 | ANG_A | CH_ANGARAPARNA | — | ageless | P1 | group:GRP_GANDHARVA | P1C05 | garlands in his hair [CE 1.158.30], a great bow [CE 1.158.6]; silver-edged silks [DESIGN] |
 | KMB_A | CH_KUMBHINASI | — | ageless | P1 | group:GRP_GANDHARVA | P1C05 | pale silks |
 | BAL_A | CH_BALARAMA | Yuvā | 22–47 | P1,P2 | full | P1C05, P2C03 | dark-blue garments (*nīlavāsā*, 1.212.20), a forest-flower garland (*vanamālī*, 1.212.20), plough-weapon (hala), gold armlets |
@@ -762,7 +775,10 @@
 | X_UPAKICHAKA | Kīcaka's brothers (105) | P2 | big perfumed brutal men resembling Kīcaka |
 | X_SAMSHAPTAKA | Trigarta warriors, before the oath (Virāṭa Parva) | P2 | grim warriors with ash-marked foreheads |
 | X_KALINGA | Kaliṅga host | P3 | Kaliṅga soldiers with elephants |
-| X_WIDOW | Kuru widows | P3 | women in white with loose hair, searching the field |
+| X_WIDOW | The women of the Kurus | P3 | women of every age, sixteen to eighty, each in one single white cloth, hair loose, no ornaments, bare feet, faces burnt by one day's sun; they were never seen in the street before [CE 11.9.9–10; 11.18.2–3, 15]; the same faces as X_KURU_RANI |
+| X_PANCHALA_WOMEN | The women of the Pāñcālas | P3 | twenty women of the south Pāñcāla houses in single white cloths with a thin red border, taller and browner than the Kuru women, copper in their hair; they come with Draupadī [CE 11.11.5; 11.16.15] |
+| X_KARNA_WIVES | The women of Karṇa's house | P3 | seven or eight women between twenty and sixty in single white cloths, among them two old women of the charioteers' streets; they stand apart until somebody comes to fetch them [CE 11.21.6; 11.27.23] |
+| X_DRONA_PUPILS | Droṇa's last pupils | P3 | young brāhmaṇas with matted hair and singed eyebrows, short white cotton girded high; they carry broken wheels, bows and lances on their shoulders and sing [CE 11.23.38–42] |
 | X_ABHIRA | Cowherd robbers | P3 | rough cowherd raiders with staffs and slings |
 | X_KAURAVA_BOYS | The hundred boys | P1 | many boys of 10–13 in fine cotton, adorned with varied ornaments (bhūṣitā bhūṣaṇaiś citraiḥ, 1.117.15; added 20 Dec) |
 | X_KAURAVA_YOUTHS | The hundred, grown | P1 | many young men of about 16–20, Duryodhana's brothers, in fine cotton with gold ornaments, bows in hand (from the school montage of 1.123.7–8 on; added 21 Dec) |
@@ -871,6 +887,7 @@
 | CR_OWL_CROWS | Owl and crows | P3 | thousands of crows asleep in a banyan with a thousand branches, each on its own perch; one great owl, tawny brown, yellow-green eyes, long beak and claws, that makes itself soft like a bird about to settle; at the end only feathers coming down [CE 10.1.34–42] |
 | CR_JACKAL | Jackals | P1,P2,P3 | jackals (omen) |
 | CR_VULTURE | Vultures and crows | P2,P3 | vultures and crows (omen and battlefield) |
+| CR_CARRION_BIRDS | Birds over the field | P3 | only wings: shadows that go over white cloth, a slow beating of air above a face, a far ring in a grey sky; never on the ground, never near a body [CE 11.17.13; 11.24.22: "fans of wings"] |
 | CR_COW | Cattle | P1,P2,P3 | humped zebu cattle |
 | CR_HOMA_CALF | The calf of the sacrificial cow | P3 | a small white calf with a string and a bronze bell round the neck, grazing alone at the edge of grass; never shown hit, never shown lying [CE 8.29.33; the colour and the bell are DESIGN] |
 | CR_WHITE_SERPENT | Serpent leaving Balarāma | P3 | great white serpent sliding into the sea |

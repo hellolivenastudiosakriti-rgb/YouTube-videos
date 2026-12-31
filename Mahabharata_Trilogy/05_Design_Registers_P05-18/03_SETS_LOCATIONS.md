@@ -692,3 +692,68 @@ All cards with their set: `generated/P10_G2_SET_REUSE.md`. Section numbers go on
 | LOC_DVARAKA_SHORE | "by Dvāravatī, at the edge of the sea, alone" (12.12) | wet sand like a mirror: the only wide, bright, clean picture between two horrors. It lasts ninety seconds |
 | LOC_GANGA_VYASA | "the marsh of the Bhāgīrathī" (13.12); Vyāsa "sitting with ṛṣis at the water's edge" (13.13) | flat, reeds, old men on mats who do not stand up. The first shot of `P1C01` with Vyāsa on a river may answer here |
 | LOC_HASTINAPURA_CHAMBERS | the old king's questions (6.1; 8.1–4; 8.144–145) and his silence (9.59) | one lamp; after 9.58 none: "breathed long and hot, and sank in thought" |
+
+# PART VII · Parva 11 (Strī), Film 3B
+
+All cards with their set: `generated/P11_G2_SET_REUSE.md`. Section numbers go on from Part VI.
+
+## 49. The count
+
+| | Count |
+|---|---|
+| Sets used by the 62 cards | 5, all in the Location Bible (LOC_STRI_FIELD and LOC_GANGA_TIRTHA are now described from the CE) |
+| Told tales | 5: the well, the pots, the road of one man, the Earth in the hall, eighteen mornings |
+
+## 50. From a floor to a river
+
+| Place | Light | Height of the camera | Sound |
+|---|---|---|---|
+| the king's room | one lamp that has gone out; grey from a high window | the floor | a water clock that nobody turns [DESIGN: a dripping bowl] |
+| the city | before sunrise | a child's | doors; then a cry from house to house (9.8) |
+| the road | grey, then the first sun | a man's shoulder | wheels, many women, far geese |
+| the bank where they meet | morning | very near: hands, cloth, iron | the river |
+| **the field, as she sees it** | noon | high and gliding, then a face | nothing; then one voice |
+| **the field, as they see it** | noon, dust | the hip of a walking woman | the hum of a thousand voices without words (16.46) |
+| the field at evening | red dust | the ground, where she sits | she speaks quietly |
+| the field at night | many small fires | very high (26.41) | sāmans, weeping (26.40) |
+| the river | early light over water | water level | the river, one voice |
+
+The film goes from the darkest set of the six films to the widest water.
+
+## 51. The gate, for the second time
+
+`P1C07` (2.70–71): one woman in one cloth, hair loose, goes out of this gate, and the women of the city scream. She says: in the fourteenth year their wives will go so. **ST-02-02 is that sentence as a picture:** same gate, same lens, same place of the camera, same hour. In 1A the road was empty before her. Now it is full to the horizon. The shutters that were closed then are open: "women whom not even the companies of the gods had seen before were seen by any common man" (9.9).
+
+## 52. The bank of the Gaṅgā where they meet
+
+- CE: the king and the women come from the city, the Pāṇḍavas from the camp "along the Gaṅgā" (11.5). Everything from 11.11 to 11.15 happens in one place, in one hour.
+- Stage: a lane of women with raised arms; an open round; on one side a covered cart; on the other a car with a small step, where Gāndhārī sits. Kuntī stands behind her, half hidden by the wheel.
+- Three circles that do not touch until 15.15: the king and Bhīma; the queen and Yudhiṣṭhira; Kuntī and Draupadī on the ground. **At 15.15–20 all women are for the first time in one frame.**
+
+## 53. The field: LOC_STRI_FIELD
+
+**Map (only what the CE lets us say, with the camps' sides from 2A: Pāṇḍavas west, Kauravas east):** the king's party comes from the east. First the hundred (17–19), near the ring of Samantapañcaka Duryodhana with Lakṣmaṇa's body laid beside him (17.25–27; how it came there the CE does not say); then Abhimanyu, Virāṭa, Uttara (20); **at the western edge Karṇa (21)**; Bāhlika, Jayadratha (22); Śalya; far on its own mound the living Bhīṣma (23); Droṇa and the pyre (23.34–42); Bhūriśravas (24); Śakuni (24.21); the kings of the east, Drupada (25).
+
+**The two ways of seeing**
+
+| | As the women see it | As she sees it |
+|---|---|---|
+| CE | 16.10–16 | 16.1–4: "from afar as if from near" |
+| Lens | near, short, dust on the glass | long, clear, no dust |
+| Movement | they stumble, run, turn | it glides and never stops until 21 and 25 |
+| Sound | hum | none, then her voice |
+| Limits | they see what hands uncover | **no wound, no beast, ever:** the cloth lets through light, gold, faces |
+| Colour | grey, white, brown | brighter than life: this is what the CE calls "a wonder" (16.4) |
+
+Kṛṣṇa walks beside her and sees both. She speaks to him for ten chapters, and he does not say one word until 25.44.
+
+## 54. The night of the fires
+
+26.40–43. One helicopter-high plate: a black plain with many hundred smokeless points of light, thin mist over them: "like planets veiled in thin cloud". Then a cut to the ground: rows of white cloth without a name, one old man with wood on his shoulder. It is the third night sky of the story in a row: 10.1.25 (over the banyan), 10.18.14 (the deer), this one, and here the sky lies on the ground.
+
+## 55. The river: LOC_GANGA_TIRTHA
+
+- CE: "kind, loved by good people, with pools, high banks, great marshes, great woods" (27.1). "The Gaṅgā became easy to go down to, and spread wide again" (27.4).
+- No steps of stone. A high earthen bank with roots. An old woman stands above it and cannot go down. In the next shot there is a slope of wet sand under her foot. **One shot, no light, no music. Only the river's sound becomes lower.**
+- The same river has carried the box of 3.292 (`P1C02S37-02` to `-04`, KUN_A). One frame may answer: a girl's feet at the water, an old woman's feet at the water.
+- The place stays: 12.1–12.38 (a month in tents outside the city), 14.1.

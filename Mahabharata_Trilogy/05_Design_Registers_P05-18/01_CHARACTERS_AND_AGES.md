@@ -1064,3 +1064,126 @@ Three speakers, one Hindi: the items that come back must be the same words. The 
 | Kṛṣṇa | Pradyumna | "not even by him was it asked" (12.29–31) |
 | Yudhiṣṭhira and four brothers | five sons, and Abhimanyu | "How were they killed by a man who had done no great deed?" (17.2) |
 | Arjuna | the child who is not yet born | he hears where the reed will fall (15.31), and the CE gives him no word. **Neither do we** |
+
+# PART VII · Parva 11 (Strī), Film 3B
+
+All cards with every name: `generated/P11_G1_CHARACTER_APPEARANCES.md` (62 cards, ST-01-01 to ST-05-11). Section numbers go on from Part VI.
+
+## 44. The count
+
+| | Count |
+|---|---|
+| Characters and groups in the 62 cards | 41 |
+| …with a sheet or a crowd entry before this parva | 29 |
+| …new, and now in the Cast and Look Bible | 10: Duḥśalā, Lakṣmaṇa's mother, Karṇa's wife, Vikarṇa's young wife, Bhūriśravas's mother, Sudharman; the Pāñcāla women, the women of Karṇa's house, Droṇa's pupils; the birds that are only wings |
+| …only in a told tale (series) | 2: the man in the well; the Earth in the gods' hall |
+| New looks of old faces | 1: Kṛpī, old (KPI_B) |
+
+**What this means for the film.**
+
+- **The people of this parva are women of whom the CE gives no name.** "Lakṣmaṇa's mother", "Vṛṣasena's mother", "Bhūriśravas's mother". The film gives them none either: on the call sheet, in the credits and in the QR video they are called exactly as the CE calls them. **That is a choice of dignity, not a gap:** each has a face, a gesture and a reason.
+- **Four people are silent and hold the film:** Kuntī (until 27.7), Yuyutsu (always), Draupadī (one sentence, 15.13), Subhadrā (nothing). The camera list names them in every wide shot.
+- **Two old people do everything.** He: falls, listens, wants to save a stranger, breaks iron, asks a number, asks for the nameless. She: wants to curse, is stopped, sees, curses, is silent.
+
+## 45. The year, the ages, and the hours
+
+Story year 55, the day after the last night. The CE order: dawn (Sañjaya tells), forenoon (Vidura, Vyāsa), the road "when the sun was not yet up" (10.23: CE knot), the meeting on the Gaṅgā (11.5), the field, night (26.40), the river (27).
+
+| Who | Age | Note |
+|---|---|---|
+| Dhṛtarāṣṭra | ~78 | strength of ten thousand elephants, still (11.18) |
+| **Gāndhārī** | ~73 | under the cloth since ~16: fifty-seven years |
+| Kuntī | ~74 | the box on the river was fifty-nine years ago |
+| Vidura | ~76 | lifts wood himself (26.42–43) |
+| Lakṣmaṇa's mother | ~45 [DESIGN] | her son was ~19 |
+| Karṇa's wife | ~55 [DESIGN] | sons in the war since the first days |
+| Duḥśalā | ~54 | born within the month of the hundred (1.107.37); in the CE "a girl" (*bālā*) in her mother's mouth (22.14–15) |
+| Uttarā | ~16 | six months married (20.26), with child |
+| Kṛpī | appears 75 | Kṛpa's twin (1.120); same knot of years as his (`../07_Continuity_Bible/00`) |
+| Bhūriśravas's mother | ~80 [DESIGN] | |
+| Yuyutsu | ~54 | the hundred and first |
+
+**How long is six months?** 4.67 (the wedding) → 7.47–48 (the thirteenth day): "in the seventh month you went to your end" (20.26). Our calendar gives the same.
+
+## 46. What the CE says about bodies and faces in this parva
+
+| Who | CE facts | Verse |
+|---|---|---|
+| **Dhṛtarāṣṭra** | "like a tree with its branches cut off" | 11.1.4 |
+| | falls like a tree struck by the wind | 11.1.8–9 |
+| | chest crushed, blood from the mouth; "like a pārijāta in flower at the tip of its top" | 11.11.18–19 |
+| | touches four men on their limbs with his limbs, weeping | 11.12.15 |
+| **Gāndhārī** | breathes very hard and says nothing | 11.15.5 |
+| | sees finger-tips "from under the edge of her cloth" | 11.15.6 |
+| | falls like a cut plantain | 11.17.1 |
+| | anger all round her limbs; senses shaken | 11.25.35 |
+| | at the end silent, eyes confused by grief | 11.26.6 |
+| Yudhiṣṭhira | trembling, hands folded; nails once good to look at, then spoiled | 11.15.2, 7 |
+| | breathes like a snake | 11.27.13 |
+| Bhīma | "like one afraid" | 11.14.1 |
+| Kṛṣṇa | "as if smiling a little" | 11.25.43 |
+| **Kuntī** | covers her face with her cloth and weeps; touches her sons one by one | 11.15.10, 12 |
+| | a slow voice | 11.27.6 |
+| The Kuru women | one cloth, hair strewn, no ornaments; never seen before by common people | 11.9.9–10 |
+| | faces sun-coloured, red with weeping, burnt by the sun | 11.16.45; 11.18.15 |
+| Lakṣmaṇa's mother | "like an altar of gold"; the proud one; long eyes | 11.17.23, 27–28 |
+| Duryodhana | face to the enemy; on the bed that heroes use | 11.17.11 |
+| Vikarṇa | like the autumn sun among blue clouds; beauty does not leave him | 11.19.2, 6 |
+| Viviṁśati | a very white face with a smile | 11.19.17 |
+| **Abhimanyu** | his light does not go out though he is killed; eyes like Kṛṣṇa's; golden bands; hands hard from the string | 11.20.3, 9, 12 |
+| Bāhlika | "the colour of his face, like the full moon rising" | 11.22.6 |
+| Bhagadatta | a golden garland on his head | 11.23.11 |
+| Droṇa | the grip on the bow has not loosened: "it looks as if he lived" | 11.23.31 |
+| Kṛpī | hair loosed, face down; matted, in chastity | 11.23.35–36 |
+
+## 47. Which LOOK in which cards
+
+| Who | LOOK | Cards |
+|---|---|---|
+| Dhṛtarāṣṭra | DHR_C, stained at 11.18 and washed at 12.1 | all |
+| **Gāndhārī** | GAN_B until 9.5; **GAN_C** from the road on (white, no ornaments: her own choice, she is no widow) | all |
+| Kuntī | KUN_D | ST-02-01 to 05-11 |
+| Draupadī | **DRP_G**, first time; between 10.18 and 11.4 she has taken off the blue silk [DESIGN] | ST-02-05 to 05-08 |
+| Uttarā, Subhadrā | UTA_B, SUB_B | ST-04-10 to 05-08 |
+| Vidura, Sañjaya, Yuyutsu | VID_B, SNJ_X until 1.37 then SNJ_B, YUY_C (white court cloth: he has no mail on) [DESIGN] | |
+| Yudhiṣṭhira | YUD_MN has put the jewel away: YUD_NM without it, then YUD_G only after the river | ST-02-05 to 05-11 |
+| Bhīma | BHM_H | ST-02-06 to 05-10 |
+| Arjuna, Nakula, Sahadeva, Sātyaki | ARJ_WC, NAK_H, SAH_H, SYK_A | |
+| Kṛṣṇa | KRS_B | ST-02-05 to 05-03 |
+| The three on the road | ASW_B, KRP_B, KTV_A | ST-02-03, 02-04 |
+| Bhīṣma | BHS_E, only from far | ST-04-16 |
+| Lakṣmaṇa's mother; Karṇa's wife; Duḥśalā; Vikarṇa's wife; the old mother; Kṛpī | **LKW_A, KRW_A, DSL_W, VKW_A, BMO_A, KPI_B** (new) | see §48 |
+
+**No colour is left.** Every woman of both armies is in one white cloth. The audience knows them by what the hands do. Gold lies on the ground, and at the river in heaps on the bank (27.2).
+
+## 48. One gesture for each woman
+
+| Woman | CE | The gesture |
+|---|---|---|
+| Lakṣmaṇa's mother | wipes her son's face and her husband's (17.26–29) | the same hand, left, right, left |
+| Vikarṇa's wife | drives the birds off "without rest, and she cannot" (19.4) | a torn cloth waved at the sky |
+| Uttarā | lifts his hair, lays his head in her lap, speaks "as if he lived" (20.15) | she counts six on his fingers [DESIGN] |
+| The Kosala women | pull out the arrows (25.11) | one arrow after the other, laid side by side like flutes of reed [DESIGN: only arrows] |
+| Karṇa's wife | gets up, turns, falls again (21.14) | nobody holds her; one woman (Kuntī) moves half a step and stops |
+| **Duḥśalā** | "she has not found her husband's head, and runs here and there" (22.16) | the only one who runs, eyes on the ground |
+| Kṛpī | strives with what is to be done for the dead (23.37); goes in front of the pupils (23.42) | carries fire in a pot, does not weep now |
+| The old mother | comforts her husband: "luckily you do not see this" (24.3–10) | her hand over the eyes of a dead man, as if he might look |
+| Bhūriśravas's wife | lays an arm in her lap (24.16) | wrapped in cloth, rocked |
+| Gāndhārī | "see" | her face never turns to what she speaks of: she sees it through the cloth |
+| **Kuntī** | nothing (21) | draws her cloth closer |
+
+## 49. Who is guilty? Seven answers in one day
+
+| Speaker | Answer | Verse |
+|---|---|---|
+| Dhṛtarāṣṭra | "I remember no evil deed of mine": fate | 1.17–18 |
+| Sañjaya | you: you covered fire with a cloth | 1.32 |
+| Vyāsa | the gods: the Earth asked for it | 8.20–27 |
+| Gāndhārī | Duryodhana, Śakuni, Karṇa, Duḥśāsana | 13.14 |
+| Yudhiṣṭhira | "I am he, the cruel one" | 15.3 |
+| Gāndhārī again | "by my fault alone" | 15.20 |
+| Gāndhārī at evening | Kṛṣṇa, who looked away | 25.36–38 |
+| Kṛṣṇa | "by your fault alone" | 26.1 |
+| Yudhiṣṭhira at the river | his mother, who hid a word | 27.17 |
+
+Nine sentences, and the CE lets all of them stand. **So does the film.**

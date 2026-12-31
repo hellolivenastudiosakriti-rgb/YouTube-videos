@@ -138,6 +138,12 @@ What this file is for: one clock for the whole trilogy. Every age in the Cast & 
 | CH_SUMITRA | 5 | [DESIGN] | Abhimanyu's driver |
 | CH_SATYAKI_DRIVER | 4 | [DESIGN] | Dāruka's younger brother (7.87.59) |
 | CH_DHD_DRIVER | 5 | [DESIGN] | Dhṛṣṭadyumna's charioteer: the one who came out (10.10.1–6) |
+| CH_DUHSHALA | 1 | 1.107.34, 37 | the one sister: born within the same month as the hundred |
+| CH_LAKSHMANA_MOTHER | 10 | [DESIGN] | Duryodhana's wife; no name in the CE (11.17.23) |
+| CH_KARNA_WIFE | 0 | [DESIGN] | mother of Vṛṣasena and Suṣeṇa; no name in the CE (11.21.10–12) |
+| CH_VIKARNA_WIFE | 35 | [DESIGN] | "young" (11.19.4) |
+| CH_BHURI_MOTHER | -25 | [DESIGN] | Somadatta's wife (11.24.3) |
+| CH_SUDHARMAN | -15 | [DESIGN] | the Kauravas' priest (11.26.24; 12.40.5) |
 | CH_SHALA | 3 | CE order | Bhūriśravas's younger brother (*śalāgraja*, 7.118.29, 32) |
 | CH_SHRUTAYUDHA | 15 | [DESIGN] | son of the river Parṇāśā (7.67.44) |
 | CH_DURJAYA | 1 | 1.107.34, 37 | the hundred were born within one month |

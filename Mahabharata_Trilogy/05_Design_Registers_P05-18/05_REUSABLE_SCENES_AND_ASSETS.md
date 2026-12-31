@@ -698,3 +698,71 @@ The evening pools with lilies; the banyan against the stars; the road to Hāstin
 53. **The shore**: early, one morning, two men and an iron ring.
 54. **The river with two suns**: two real lamps on two cranes; the double shadows are made in the picture, not afterwards.
 55. **The jewel**: glass and one small battery light; it must look poorer in the hand than on the brow.
+
+# PART VII · Parva 11 (Strī), Film 3B
+
+## 45. Action kits
+
+### Old kits used in this parva
+
+| Kit | Where (cards) | What changes |
+|---|---|---|
+| K34 The listener | ST-01-01 to 01-13 | he listens to the end for the first time, and asks for help for somebody else (6.1–3) |
+| K46 Pairs of eyes | ST-02-04 (three men), ST-03-07 (two mothers with cloth before their eyes) | |
+| K38 What the hand does | ST-02-06 (both arms), 02-09 (a blind man's hands), 03-06 (finger-tips), 03-07 (wounds) | the hands of the old |
+| K57 The one who came out | ST-02-03: three | they tell it themselves, and to the wrong mother |
+| K55 Hair in a hand | ST-04-11: Uttarā lifts his hair (20.15) | the fourth time it is love |
+| K23 The feet | ST-04-07 (ankle rings), ST-05-08 (an old foot on wet sand) | |
+
+### New kits
+
+| Kit | Where | What changes each time |
+|---|---|---|
+| **K60 · "Not so" (*maivam*)** | Yudhiṣṭhira to Bhīma in the hall (2.64.16); Kṛṣṇa to Arjuna (7.50.61); **Sañjaya to the king (11.11.20)**; Vyāsa to Gāndhārī (11.13.11); **Gāndhārī to Draupadī (11.15.16)**; later 12.27.26; 14.1.3; 15.7.9 | "ऐसा नहीं।" and a hand on somebody who falls. Same size, same length, always from behind the one who comforts |
+| **K61 · Eighteen mornings** | ST-03-01, ST-04-04 | one doorway, one lens, one sentence; the light goes from gold to grey, the crowd behind him from thousands to one |
+| **K62 · One cloth** | 2.60 / 2.70 (Draupadī); ST-02-02 (ten thousand) | same gate, same lens |
+| **K63 · "See" (*paśya*)** | ST-04-02 to 04-21 | she speaks, he looks. We cut to what she means only once in each card |
+| **K64 · As if she had nobody (*anāthavat*)** | 2.60.24; 9.55.4; 9.10; 20.18; **26.26** | the word is the picture: a person alone in a crowd. The last time it is an order against it |
+
+## 46. The film of the comforters
+
+Everybody in this parva comforts somebody and is in greater pain than the one he comforts. The CE has one formula for it, *ārtām ārtatarā svayam*, "her in pain, himself (herself) in greater pain", and three of its eight places are here: Vidura and the women (9.7), Kuntī going to Gāndhārī (15.15), the Matsya women and Uttarā (20.28). Before: Vidura leading Kuntī into his house on the day of the exile (2.70.22), the king's mother and Damayantī (3.62.34), Indrasena and the nurse (3.253.10), the men who come to Draupadī (10.16.23). After: **Arjuna at Vasudeva's feet (16.7.2)**. One Hindi for all: "दुखी के पास, स्वयं उससे भी दुखी". **Casting rule: in every two-shot the one who holds must look worse than the one who is held.**
+
+## 47. Told twice: one set of frames
+
+| Event | First | Second | What differs |
+|---|---|---|---|
+| Women in one cloth at the gate | 2.71.18–20, said | 9.9–16, seen; 27.1–3, the water | the sentence of 1A is full, but for one line (12.38: they go **into** the city) |
+| Bhīma drinks | 8.61.6–10 | 14.12–19; 18.28 | "it did not pass my teeth and lips" |
+| "Mother, wish me victory" | never told before | 13.8–9; 17.5–7 | Vyāsa knows it, she tells it herself |
+| Do not kill him, for Duḥśalā | 3.255.43; 3.256.6 | 22.12–13 | "why did they not honour her today?" |
+| The pillow of three arrows | 6.115.32–45 | 23.19 | |
+| Bībhatsu | 4.39.16 | 24.13 | the name turned round |
+| The Pāṇḍavas say their names | 1.124 (the show), 4.66 | 11.11 | now to a man who has lost a hundred |
+| Your fault | 15.20, she herself | 26.1, he | the same sentence hurts only from outside |
+
+## 48. Crowds
+
+| Kit | CE | Cards |
+|---|---|---|
+| The women of the city go out | 9.9–16: thousands | ST-02-02: 400 women, real, three rows deep; the rest is dust |
+| The people of the city | 9.18: craftsmen, traders, vaiśyas | ST-02-02 |
+| The lane of raised arms | 11.5–6 | ST-02-05: 60 |
+| The women on the field | 16.13–16, 44–48 | ST-04-01 to 04-20: 100, always the same faces |
+| The servants and drivers | 26.25–30 | ST-05-05, 05-06 |
+| The bank | 27.3–5, 22 | ST-05-08 to 05-11: all of them together, once |
+
+## 49. New establishing plates
+
+The palace corridor empty at dawn (goes with `P3C08S18-09`); the city wall with open shutters; the road with cars and walking women from very high; three roads that part; the Gaṅgā in the first sun; the field through a weave (macro plate of real cloth); banners on the ground; Drupada's white parasol; the plain with fires by night, from above; the high earthen bank; the bank sunk into sand.
+
+## 50. Build order (goes on from §44)
+
+56. **The cloth**: three weights of old hand-woven cotton, filmed with a macro lens against the sun; this decides the look of twenty-one cards.
+57. **The iron man**: a real one, hinged at the ribs, to be broken once in one take; a second for the ground.
+58. **Eighteen mornings**: one doorway, one night, eighteen lamps on a rail; Duryodhana's and Gāndhārī's actors, one hour.
+59. **The voices**: a hundred women recorded in a hall, each in her own language, softly; the hum of 16.46.
+60. **The gate**: the same set as `P1C07`, the same lens case.
+61. **The field**: one plain, broken cars in long lines, cloth, brass, dust. No bodies made by the props department: people who lie still, seen from far, and hands.
+62. **The night of the fires**: three hundred real small fires, one drone, mist from the river.
+63. **The bank**: a slope of sand under a board of earth that is lowered by a hand winch.

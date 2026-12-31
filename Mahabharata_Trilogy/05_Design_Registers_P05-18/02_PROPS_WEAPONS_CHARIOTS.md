@@ -652,3 +652,72 @@ After 8.136 the CE never mentions the sword again. At 9.9 his hand is free: he w
 ## 47. NOT CE for this parva
 
 Five heads in a cloth, on a spear, in Duryodhana's hands · a bowstring round Dhṛṣṭadyumna's neck (*0030) · a knife, tongs or sword at the jewel; a hole in the forehead; oil · a rope round Aśvatthāman's hands before Draupadī · a chariot of flowers for Duryodhana (*0046–*0048) · a lamp or torch in Aśvatthāman's hand · a garland of skulls or a tongue on Kālarātri · a second arrow from Kṛṣṇa's discus round the womb.
+
+# PART VII · Parva 11 (Strī), Film 3B
+
+Generated list with every card: `generated/P11_G3_PROP_REUSE.md` (19 props). Section numbers go on from Part VI. **In this parva weapons become firewood.**
+
+## 48. The man of iron: PR_IRON_BHIMA
+
+| Moment | CE | Film |
+|---|---|---|
+| Before | thirteen years long Duryodhana trained with the mace "for the killing of Bhīma, on a man of iron" (9.32.4) | 3A, F49: a courtyard, a boy with an oil pot (`07` §9.32.4: LOCKED for this film) |
+| Brought | Kṛṣṇa "had made his arrangement there" (11.16); "that image which your son had made, of iron, I brought to you" (11.27) | at ST-02-05 a covered cart stands at the edge of a shot. Nobody explains it |
+| Given | he pushes Bhīma away with both hands and gives him the iron one (11.15) | one shot: a push, a cloth that slides, two arms that close |
+| Broken | "in both his arms the strong king broke it" (11.17) | plates and rivets, a hollow chest: it folds, it does not burst. A sound like a bell that cracks |
+| Lying there | — | the iron face in the dust, its left cheek polished by thirteen years of blows [DESIGN] |
+
+**Look:** a man of plates, a head taller than a man, one plain face without likeness; dents, all below the ribs on the left and on the left thigh [DESIGN: he had trained the very blow]. The boy's oil has made dark tears under the rivets.
+
+## 49. A fire in a cloth
+
+Two sentences with the same picture stand at the two ends of the parva: Sañjaya to the father who hid what his son was (1.32), Yudhiṣṭhira to the mother who hid whose son he was (27.15). The film has **one prop** for it, never explained: a small clay fire pot wrapped in cloth, as it is carried from house to house. Seen three times: in the corner of the king's room (ST-01-03), in Kṛpī's hands (ST-04-17), and standing on the bank in the last scene, where someone has forgotten it (ST-05-10) [DESIGN].
+
+## 50. Her cloth: PR_BLINDFOLD
+
+| State | CE | Look |
+|---|---|---|
+| Day one | 1.103.13 | dark, new, many folds (GAN_A) |
+| This day | under its edge half a finger of light (15.6) | faded grey-brown with age, soft; the knot has worn a groove in her hair |
+| The seeing | "with the divine eye" (16.1–4) | we go **through the weave**: threads as big as ropes, then the field behind them, bright and far. The cloth is never lifted, not by wind, not by a hand |
+
+## 51. The things that lie on the field
+
+| Thing | CE | Use |
+|---|---|---|
+| Golden mail, coins, armbands, garlands | 16.22; 18.17 | light without a source: "like fires well fed" (18.18) |
+| Bows, swords, clean maces, held "as if alive" | 16.35, 37 | a hand and a grip; never a face with it |
+| The white parasol of Drupada | 25.16, "like the sun in autumn" | whole, standing at a slant: the one round white thing in a grey field |
+| The golden parasol of Bhūriśravas | 24.10 | in the seat of a broken car |
+| Head-guards of the hundred | 18.18 | one row. A child tries one on, a woman takes it from him gently [DESIGN] |
+| Duryodhana's mace | 17.15 (Bhīma's is named); his own: 10.9.12–13 | it still leans at his side, as in F62 |
+| The arrows of Abhimanyu | 25.11 | thinner than other men's, one kind of feather: the feather of 2B |
+
+## 52. What is burnt
+
+- Kṛpī's pyre for Droṇa: bows, lances, boxes of cars, wheels (23.39–40).
+- By the king's order: sandal, aloe, *kālīyaka*, ghee, oil, scents, linen, costly wood; **"the crushed cars there, and weapons of many kinds"** (26.28–29).
+- For the nameless: much wood "warm with oil" (26.43).
+- Arjuna's own car is ash since 9.61. Karṇa's car stands empty in the west (8.68). **One wheel is not burnt:** it sticks in the earth at LOC_KARNA_GROUND [DESIGN; the CE says he pulled it and it did not come: 8.66.59–60].
+
+## 53. Water
+
+| Water | CE | Film |
+|---|---|---|
+| on a king's face | servants clean him (12.1) | a bowl that turns pink |
+| in Vyāsa's hand | he touches the Gaṅgā's water and is there "quick as thought" (13.4) | wet finger-tips |
+| **the offering** | 27.2–4 | two hollow hands; water falls back into water |
+| a mother's sentence | 27.6–11 | she stands in it |
+
+## 54. Told in this parva, not in the picture
+
+| Thing | CE | Rule |
+|---|---|---|
+| The pole with two loads; the honey-taker over the precipice | 1.27–30 | words; honey is never shown before the well |
+| Pots | 3.9–13 | one potter's yard, fifteen seconds; whole in the series |
+| The car and its three horses | 7.13–20 | words; series |
+| "That man said to Pāñcālī…" | 18.21–22 | only in the QR video; not in Sabhā |
+
+## 55. NOT CE for this parva
+
+A spark, a ray or smoke from Gāndhārī's eyes · a black toe · an iron man with Bhīma's face, or made by Kṛṣṇa by magic · a lotus or fire at the curse · a mango, a stone, a heap of sons to climb on · earrings on the dead Karṇa · a mirror, sindūr wiped from the brow, bangles broken on a stone (later custom, not in the CE) · coffins, black clothes · carved stone steps at the river.

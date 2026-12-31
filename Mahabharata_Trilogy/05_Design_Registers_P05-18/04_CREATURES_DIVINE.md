@@ -471,3 +471,38 @@ See `../07_Continuity_Bible/03_ASTRAS.md` §4 and §4F. In short: the first is a
 | E27 When the god takes up the bow (told) | 18.9–12, 15 | the earth shakes, mountains tremble; the wind does not blow, fire that is fed does not burn, the ring of stars reels, the sun does not shine; the gods lose their sense | SP-03-03 |
 
 **Restraint.** Before the raid the CE gives no sign at all. The night is beautiful (1.24–26). Do not add any. E26: the film takes the thunder without cloud and the leaves of one tree that stand still. E27 is for the series; the film keeps "the fire, though fed, did not burn": the small fire beside the seven goes pale.
+
+# PART VII · Parva 11 (Strī), Film 3B
+
+## KK. Animals of the field
+
+The CE names jackals, crows, vultures, *baḍa* birds and *rākṣasas* on the field in many verses (16.5–8, 24, 29, 34, 49–55; 18.10; 19.8; 22.2–3; 25.21). **The film shows none of them near a body.** It takes two verses instead:
+
+| CE | What we see |
+|---|---|
+| "He whom women used to fan with the best of fans: today birds fan him with fans of wings" (17.13) | CR_CARRION_BIRDS: a shadow of wings goes over a white cloth; the cloth moves |
+| "Birds sit round Śakuni on all sides" (24.25; *śakunta* / *śakuni*) | a ring of birds, standing, quite still, from far; the camera does not go nearer, and nor does she |
+
+Living animals of the parva: the horses of the women's cars; a horse without a rider that follows Yuyutsu [DESIGN]; geese and cranes on the river ("like cranes over the sea", 24.6).
+
+## LL. The seer who comes quick as thought
+
+Vyāsa comes three times: he sits in the king's room and tells what he heard in Indra's hall (8.20–27), he stands suddenly on the river bank with wet fingers (13.3–6), and his gift opens the field (16.3). No light, no smoke, no fade: **somebody turns round and he is there** (as in 1A).
+
+## MM. The Earth in the gods' hall (told)
+
+- CE: the Earth comes to the gods in Indra's hall: "What you promised in Brahmā's seat, do it quickly" (8.21–22). **Viṣṇu laughs** and says: Dhṛtarāṣṭra's eldest, Duryodhana, will do your work; when you have him as king you will have done what was to be done (8.23–24); he is "a part of Kali, born in Gāndhārī's womb" (8.27).
+- The Earth has a face since S07 (MHI_A), S45 (MHI_B): the same actress, now tired. In the film one shot, no god's face; a laugh.
+- Series: this is the other half of 1.58–61 (S07) and of S41. **The one tale in which the war is an order that was placed.**
+
+## NN. The well (told)
+
+The beings of 11.5 are named one by one in 11.6: the wood itself = the thicket of the round of births (6.5); the big woman with a horrible shape, her arms round the wood = old age (5.8; 6.6); the beasts = diseases (6.6); the well = the body (6.7); the great snake below = Time (6.7); the creeper = the hope of life (6.8); the six-faced, twelve-footed elephant at the rim = the year, six seasons, twelve months (5.14; 6.9); the mice, white and black = nights and days (6.10); the bees = desires (6.11); the streams of honey = the tastes of desire, "in which men drown" (6.11). Design in the inlay style (one brush, one colour), **upside down, as he hangs**. Honey is the only thing in it with a warm colour.
+
+## OO. Astras and vows
+
+No astra is thrown in this parva. The strongest force in it is a word: the curse of 25.39–42, paid with "whatever austerity I have earned by serving my husband" (25.39). It has **no** sign in nature in the CE. Do not add one. It is fulfilled in Parva 16, in the thirty-sixth year (16.1.1).
+
+## PP. The omen kit of this parva
+
+None. For the first time since Parva 5 the CE gives no omen at all. The river's bank (27.4) is not an omen; it is a kindness.

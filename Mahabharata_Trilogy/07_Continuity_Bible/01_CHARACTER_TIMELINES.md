@@ -538,6 +538,13 @@ These people have one look, or two far apart. The window is what matters.
 | VSK_A | 5.149.47 – 11 | 55 | ~50 | Bhīma's charioteer; the man who waits beside an empty car (6.73.18–22). Hit on day 8 (6.91.71) |
 | CKT_A | 5.149.47 – 9.11.31 | 55 | ~45 | Day 7: he and Kṛpa fall senseless together (6.80.20–32) Falls to Duryodhana's lance (9.11.30–31) |
 | DSU_A | 10.10.1 – 10.10.8 | 55 | ~50 | Dhṛṣṭadyumna's charioteer: he got away from Kṛtavarman (10.10.6). In 2B and earlier in 3A he drives, in clean cotton [DESIGN] |
+| LKW_A | 11.17.22 – 11.18.6 | 55 | ~45 | Lakṣmaṇa's mother, between husband and son. No name is ever said or printed |
+| KRW_A | 11.21.6 – 11.27.24 | 55 | ~55 | the mother of Vṛṣasena and Suṣeṇa; fetched to the river for love of a brother (11.27.23) |
+| DSL_W | 11.22.14 – 11.27.5 | 55 | ~54 | Duḥśalā searches (11.22.16). The next time the CE shows her she has her grandson on her arm (14.77.22) |
+| VKW_A | 11.19.4 | 55 | ~20 | she waves the birds away |
+| BMO_A | 11.24.3 – 11.24.10 | 55 | ~80 | "Luckily you do not see this" |
+| KPI_B | 11.23.34 – 11.23.42 | 55 | ~63 (appears 75) | Kṛpī goes in front of the pupils to the Gaṅgā |
+| SDM_A | 11.26.24 – 12.44.14 | 55 to 56 | ~70 | the Kauravas' priest burns their dead; then he stands at the anointing (12.40.5) |
 | NIL_A | 5.149.47 – 7 | 55 | ~60 | Day 8 (6.90.27–33). Not the Nīla of Māhiṣmatī (5.163.4) |
 | SNT_A | 5.41.8 – 5.45 | — | ageless | |
 | IDS_A | 2.30 – 5 | 40 to 54 | 28–42 | He takes the empty chariots to Dvārakā (4.4.3) and comes back (4.67) |
