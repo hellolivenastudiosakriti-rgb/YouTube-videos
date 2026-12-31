@@ -85,10 +85,10 @@ Har PULL row film ka asli clip hai (SOURCE = film clip ID + take). Trailer ke li
 | 2:12.0–2:13.5 | 1.5 | TRL01S05-09 | `P3C02S39-05` | [DESIGN] an elephant like a mountain with waterfalls, painted, colossal; men scatter from its feet — (6.91.20–54) · **use:** the colossal painted elephant scattering the host | — | SFX_ELEPHANT_TRUMPET; MUS_TRL_F slams back |
 | 2:13.5–2:15.0 | 1.5 | TRL01S05-10 | `P3C05S80-08` | seven on every elephant, ten on every car, two on every horse; two lights spread towards each other, and meet; so high that one sees the edge of the earth — (7.138.26–29) · **use:** lamps on elephants, cars and horses; two lights spread towards each other, and meet; one sees the edge of the earth | — | SFX_TORCH |
 | 2:15.0–2:16.0 | 1.0 | TRL01S05-11 | `P3C05S87-04` | then up like a wave of the sea; then on his car again; a glance at his father: **did you see?** — (7.150.59–61) · **use:** a giant in the night, up like a wave of the sea | — | SFX_RAKSHASA_ROAR |
-| 2:16.0–2:17.0 | 1.0 | TRL01S05-12 | `P3C06S05-02` | STY_DIVINE — the sky splits: one side storm-dark with stars, one side gold over the earth (cloud-banks, no figures) · **use:** the sky splits: storm and stars on one side, gold over the earth on the other | — | SFX_THUNDER_CLEAR |
-| 2:17.0–2:17.5 | 0.5 | TRL01S05-13 | `P3C06S05-03` | MS · **use:** his chariot | — | SFX_TRL_RISER starts |
-| 2:17.5–2:18.0 | 0.5 | TRL01S05-14 | `P3C06S05-04` | MS · **use:** their chariot | — | riser |
-| 2:18.0–2:19.0 | 1.0 | TRL01S05-15 | `P3C07S06-05` | STY_ACTION — two bulls circling, maces swinging in looping arcs, sparks where iron meets iron · **use:** two maces meeting, sparks — cut on the spark | — | SFX_MACE_CLASH; riser peaks → HARD CUT |
+| 2:16.0–2:17.0 | 1.0 | TRL01S05-12 | `P3C06S90-01` | the sky takes sides: a flock of birds turns one way; grass bends the other way, toward white horses, **like a mother toward a son** — (8.63.30–38) · **use:** the sky takes sides: a flock of birds turns one way, the grass bends the other way, toward white horses | — | SFX_THUNDER_CLEAR |
+| 2:17.0–2:17.5 | 0.5 | TRL01S05-13 | `P3C06S88-05` | two cars like suns; **on both a tiger's skin; at both white horses**; an elephant's rope on one flag, an ape on the other: as if one man walked toward a mirror — (8.63.3–8) · **use:** two chariots like suns, at both white horses | — | SFX_TRL_RISER starts |
+| 2:17.5–2:18.0 | 0.5 | TRL01S05-14 | `P3C06S90-10` | then those two — (8.63.72) · **use:** the two men look at each other | — | riser |
+| 2:18.0–2:19.0 | 1.0 | TRL01S05-15 | `P3C07S37-01` | [LOCKED: from above, the circle of F41.1] two maces meet once; sparks go up, **like a sky full of fireflies**; two pairs of feet on a ring of grass — (9.56.1–5) · **use:** two maces meeting, sparks — cut on the spark | — | SFX_MACE_CLASH; riser peaks → HARD CUT |
 
 ## TRL01S06 · ACT IIIb — काल — "KĀLO 'SMI" · ⏱ 0:17 · MUSIC MUS_TRL_S3 (2:19–2:27) → MUS_TRL_G
 

@@ -1307,7 +1307,7 @@
 | 08 | 4 | F2V | DRU_C, DRO_W | from far off Drupada watches the man who was his friend as a child | (7.101.70–74) | — | — |
 
 **DIALOGUE**
-- L01 · SNJ_B (V.O.) · VOX_20 · [; he cannot help admiring it] कानों तक सफ़ेद बाल, साँवला रंग, अस्सी बरस के पार: बूढ़े द्रोण रण में ऐसे घूम रहे थे जैसे सोलह बरस के हों। {CE 7.101.69}
+- L01 · SNJ_B (V.O.) · VOX_20 · [he cannot help admiring it] कानों तक सफ़ेद बाल, साँवला रंग, अस्सी बरस के पार: बूढ़े द्रोण रण में ऐसे घूम रहे थे जैसे सोलह बरस के हों। {CE 7.101.69}
 
 ---
 
@@ -1450,7 +1450,7 @@
 | 14 | 3×3 | F2V | KRS_C, ARJ_HW | on their car two men watch; both think it is **a very great load** | (7.107.33–39) | — | MUS_P3C05_O |
 
 **DIALOGUE**
-- L01 · SNJ_B (V.O.) · VOX_20 · [; he says what nobody saw] राधेय भीम से नरमी से लड़ रहे थे; और भीम, पुराना वैर याद करते हुए, क्रोध से। {CE 7.106.38}
+- L01 · SNJ_B (V.O.) · VOX_20 · [he says what nobody saw] राधेय भीम से नरमी से लड़ रहे थे; और भीम, पुराना वैर याद करते हुए, क्रोध से। {CE 7.106.38}
 - L02 · KRN_C (O.S.) · VOX_09 · [O.S., as he said it in the hall] दूसरा पति चुन लो; तुम्हारे पति अब नहीं रहे। {CE 7.107.12ab}
 - L03 · DUH_B (O.S.) · VOX_16 · [O.S., laughing, as then] सब के सब पार्थ नरक में गिर गए, थोथे तिलों जैसे। {CE 7.107.12cd}
 
@@ -3373,7 +3373,7 @@
 
 **DIALOGUE**
 - L01 · ARJ_HW (V.O.) · VOX_07 · [quite low; he describes, he does not explain] उनके पाँव धरती को नहीं छूते, और वे शूल को छोड़ते नहीं; उनके तेज से उस एक शूल से हज़ारों शूल निकलते हैं। {CE 7.173.6}
-- L02 · ARJ_HW (V.O.) · VOX_07 · [; he gives something back that never belonged to him] सब शत्रु उनके तोड़े हुए हैं; लोग मानते हैं कि मेरे तोड़े हुए हैं। सेनाएँ उनकी जलाई हुई हैं; मैं पीछे-पीछे जलाता हूँ। {CE 7.173.7}
+- L02 · ARJ_HW (V.O.) · VOX_07 · [he gives something back that never belonged to him] सब शत्रु उनके तोड़े हुए हैं; लोग मानते हैं कि मेरे तोड़े हुए हैं। सेनाएँ उनकी जलाई हुई हैं; मैं पीछे-पीछे जलाता हूँ। {CE 7.173.7}
 - L03 · ARJ_HW · VOX_07 · [he asks him like a child] भगवन्, मुझे यह बताइए: हाथ में शूल लिए, महान, सूर्य जैसे तेज वाले वे उत्तम पुरुष कौन हैं? {CE 7.173.8}
 
 ---

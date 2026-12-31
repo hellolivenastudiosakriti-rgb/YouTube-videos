@@ -372,12 +372,14 @@ The design is in `../05_Design_Registers_P05-18/03_SETS_LOCATIONS.md`, Part IV. 
 | LOC_KAURAVA_CAMP | the night without sleep | 8.1.1 – 8.1.13 | Duryodhana's house: four men, one lamp; a night "like a hundred years" (8.1.8) | the south gate |
 | LOC_KAURAVA_CAMP | the council; the water of the command | 8.6.1 – 8.7.6 | by lamp and first grey; before the house a seat of udumbara wood, linen, jars of gold and of earth (8.6.36–38) | the same three jars as for Bhīṣma and Droṇa; one man fewer in the front row [DESIGN] |
 | LOC_KAURAVA_CAMP | evening 16, dawn 17 | 8.22.1 – 8.26.23 | hands pressed in the evening; at dawn the honest list, Śalya's anger, the blessed car (8.26.8–12) | the same |
-| LOC_HASTINAPURA_CHAMBERS | the telling, third book | 8.1.25 – 8.5.110 ; 8.22.1 – 8.22.28 ; 8.69.40 – 8.69.43 | night again; Sañjaya has ridden "with horses like the wind" (8.1.25) and carries his own lamp [DESIGN]; the king and the queen fall (8.3.1–4) | the carved screen |
+| LOC_HASTINAPURA_CHAMBERS | the telling, third book | 8.1.17 – 8.5.110 ; 8.22.1 – 8.22.28 ; 8.35.1 – 8.35.6 ; 8.69.40 – 8.69.43 | night again; Sañjaya has ridden "with horses like the wind" (8.1.25) and carries his own lamp [DESIGN]; the king and the queen fall (8.3.1–4) | the carved screen |
+| LOC_HASTINAPURA_ROAD | a rider by night | 8.1.25 – 8.1.25 | one man, horses "like the wind", his own lamp at the car [DESIGN]; the avenue goes by in pieces | the gate at its end |
 | LOC_KURU_PLAIN | day 16 | 8.7.7 – 8.21.42 | gold and clean: a car like the young sun, men with wreaths, a field of beautiful things (8.14.26–49); wheels sink to the nave (8.19.31–33); a dusk in which nothing can be seen (8.21.36) | the thorn tree; the river bend |
 | LOC_KURU_PLAIN | day 17, morning to noon | 8.26.24 – 8.45.69 | wind from the wrong side; a headless cloud before the sun (8.31.41); gaps in both lines; two battles | the same |
 | LOC_KURU_PLAIN | day 17, after noon | 8.50.42 – 8.65.45 | every quarter without a stain, birds on the right (8.50.43–44); then long shadows; at the end a ring of cars that only look on (8.63.8–12, 25–27) | the same |
 | LOC_HIRANVATI_CAMP | the king's tent, noon | 8.45.70 – 8.50.41 | one brown tent, one opening to the east, a bed of gold; outside the war as a strip of white light [DESIGN]; at the end Dāruka brings the car (8.50.38–40) | the moat |
 | LOC_HIRANVATI_CAMP | the king's tent, sunset | 8.69.9 – 8.69.25 | the same strip of light, red, lying on the bed [DESIGN] | the same |
+| LOC_KARNA_GROUND | the whole of day 17, before anyone looks at the ground | 8.26.24 – 8.65.45 | the same low strip, full of men and cars: here Śalya tells of the crow, here the song of the unseen cars is heard, here Bhīma keeps his vow, here the ring forms. Nobody notices that the crust is thin; twice a wheel leaves a dark line in it [DESIGN] | low ground, no tree, no stone; the western sky open |
 | LOC_KARNA_GROUND | the duel | 8.66.1 – 8.67.34 | a little lower than the plain, dry crust over soft dark ground: an old river arm [DESIGN]; low red sun; "a wheel", never "the left wheel" | nothing to hold on to: no tree, no stone |
 | LOC_KARNA_GROUND | after | 8.67.35 – 8.68.63 ; 8.69.26 – 8.69.39 | no wind; people stand round him "to look at him" (8.68.3); wheel lines lead away to the east; a sun that touches him and goes (8.68.38) | the open wheel hole: it stays until 3B |
 | LOC_MAHENDRA | the teacher's lap | 8.29.4 – 8.29.7 | a memory of year 17: a tree, an old man asleep, a young man who does not move | the same old trees as in 1B and 2A |
@@ -390,20 +392,23 @@ The design is in `../05_Design_Registers_P05-18/03_SETS_LOCATIONS.md`, Part V. *
 | PLACE | STATE | WINDOW (CE) | HOW IT LOOKS NOW | NEVER CHANGES |
 |---|---|---|---|---|
 | LOC_HASTINAPURA_CHAMBERS | the telling, fourth book | 9.1.14 – 9.2.65 | forenoon this time (9.1.14, sense): the only daylight telling. The king falls "like a great story on a cloth" (9.1.40) | the carved screen |
-| LOC_ARUNA_SLOPE | the evening of day 17 | 9.4.48 – 9.6.21 | a treeless holy slope, grey grass, a shallow red river; the last of the eleven armies, still the largest crowd in the world [the colours: DESIGN] | the snow far behind it |
+| LOC_KAURAVA_CAMP | "What is left?" | 9.1.1 – 9.4.47 | the night of day 17: voices on a black road, half the tents without a lamp; two stools, one of them empty [DESIGN] | the south gate |
+| LOC_ARUNA_SLOPE | the evening of day 17, and the grey morning after | 9.4.48 – 9.7.8 | a treeless holy slope, grey grass, a shallow red river; the last of the eleven armies, still the largest crowd in the world [the colours: DESIGN] | the snow far behind it |
+| LOC_HIRANVATI_CAMP | "Why does he not come out?" | 9.29.1 – 9.29.66 | late afternoon of day 18: tired scouts, bent faces, "he is nowhere"; four men with meat are held back by the guard, then let in (9.29.34–43) | the moat |
 | LOC_HIRANVATI_CAMP | the quiet night | 9.6.22 – 9.6.41 | few fires, everybody asleep; the long thing in cloth on the best seat [DESIGN] | the moat |
 | LOC_KURU_PLAIN | day 18, dawn to noon | 9.7.1 – 9.18.65 | grey-pink, then thin and clear: more ground than men. At noon no shadows | the thorn tree; the river bend |
 | LOC_KURU_PLAIN | day 18, after noon | 9.19.1 – 9.28.23 | red dust over the sun, then in a moment gone (9.21.39–43); at the end one full turn of the camera and nobody in it (9.28.16) | the same; the camera place of `P3C01` (the eleven armies) |
 | LOC_KURU_PLAIN | one krośa outside | 9.28.24 – 9.28.52 | two men in empty grass, one with a mace, one with rope marks | the same |
 | LOC_DVAIPAYANA_LAKE | alive, then stiff | 9.28.52 – 9.30.67 | wind, reeds, birds; then the wind stops on the water and goes on in the reeds. The black face of `P2C07S43-03` | the reeds; that hard still face |
-| LOC_DVAIPAYANA_LAKE | broken, then empty | 9.31.1 – 9.33.18 | hundreds of men upside down in it; one crack like ice, all the birds; rings that take long to die | the reeds |
+| LOC_DVAIPAYANA_LAKE | broken, then empty | 9.31.1 – 9.33.18 ; 9.52.1 – 9.54.6 | hundreds of men upside down in it; one crack like ice, all the birds; rings that take long to die | the reeds |
 | LOC_BANYAN_NIGHT | by day, far off | 9.29.62 – 9.29.66 | afternoon; three cars, horses without harness, three men who sit and think of a fourth | the crown of the tree against the sky: we shall know it again in 10.1 [DESIGN: the CE does not say that it is the same tree] |
-| LOC_BALARAMA_ROAD | the way of forty-two days | 9.34.13 – 9.53.37 | awnings, water-jars, one river in twenty stations. Ten seconds in the film, the rest in the series | the river on his right hand going up [DESIGN] |
-| LOC_SAMANTAPANCHAKA | the ring | 9.54.7 – 9.57.59 | a meadow south of the Sarasvatī, ground without salt (9.54.12–13), an old furrow across it; kings sitting in a circle, a white man in blue among them (9.54.40–42) | the furrow; far off the pools and trees of the earlier films |
+| LOC_BALARAMA_ROAD | the way of forty-two days | 9.33.1 – 9.53.37 | awnings, water-jars, one river in twenty stations. Ten seconds in the film, the rest in the series | the river on his right hand going up [DESIGN] |
+| LOC_SAMANTAPANCHAKA | the ring | 9.52.1 – 9.57.59 | a meadow south of the Sarasvatī, ground without salt (9.54.12–13), an old furrow across it; kings sitting in a circle, a white man in blue among them (9.54.40–42) | the furrow; far off the pools and trees of the earlier films |
 | LOC_SAMANTAPANCHAKA | trodden | 9.58.1 – 9.60.65 | the ring is broken, cloths in the air, conches; flowers fall a second time on the man who lies there (9.60.51) | the furrow |
 | LOC_SAMANTAPANCHAKA | emptied | 9.63.1 – 9.64.43 | he, dust, grass, eyes at the edge; three men come; at the end not one light | the furrow |
 | LOC_KAURAVA_CAMP | like a stage when the people have gone | 9.61.1 – 9.61.33 | women, old men, servants in dirty ochre with joined hands (9.61.4–6); a heap of ash in the shape of a car; the sound of chests in the next tent | the south gate |
-| LOC_OGHAVATI | outside the camp | 9.61.34 – 9.61.40 | seven people on a river bank, "for good luck"; the fires of the camp behind them | the bend: it is seen again in 10.10 and 12.50 |
+| LOC_HASTINAPURA_CHAMBERS | "Lord of the world, and like an orphan" | 9.55.1 – 9.55.5 | the king alone with a voice; one sentence, then he is silent (9.55.4–5) | the carved screen |
+| LOC_OGHAVATI | outside the camp | 9.61.20 – 9.62.33 ; 9.62.62 – 9.62.73 | seven people on a river bank, "for good luck"; the fires of the camp behind them | the bend: it is seen again in 10.10 and 12.50 |
 | LOC_HASTINAPURA_ROAD | the women go home | 9.28.62 – 9.28.92 | red dust, one long line from right to left; beds that walk; herdsmen running past. Cut after 9.60 | the gate at its end |
 | LOC_HASTINAPURA_CHAMBERS | the frame story steps into the film | 9.62.33 – 9.62.72 | night; the same room, and Sañjaya's place is empty: he is still on the road [DESIGN] | the carved screen; a plain bowl of water |
 | LOC_DURYODHANA_PALACE | the courtyard with the iron man | 9.32.4 – 9.32.4 | dawn, a boy rubs oil on an iron man as tall as BHM; hollows in his thigh and breast from thirteen years of blows [DESIGN] | — |
@@ -414,16 +419,18 @@ The design is in `../05_Design_Registers_P05-18/03_SETS_LOCATIONS.md`, Part VI. 
 
 | PLACE | STATE | WINDOW (CE) | HOW IT LOOKS NOW | NEVER CHANGES |
 |---|---|---|---|---|
-| LOC_BANYAN_NIGHT | sunset, then the most beautiful night | 10.1.18 – 10.5.38 | water, lotus and lily pools; a thousand branches; stars like a fine cloth (10.1.25). No fire: they are hiding | the crown of the tree of 9.29; the framing of `P1C05S01-01` |
+| LOC_BANYAN_NIGHT | sunset, then the most beautiful night | 10.1.1 – 10.5.38 | water, lotus and lily pools; a thousand branches; stars like a fine cloth (10.1.25). No fire: they are hiding | the crown of the tree of 9.29; the framing of `P1C05S01-01` |
 | LOC_PANDAVA_CAMP_NIGHT | asleep, seen by nobody | 10.5.37 – 10.6.2 | one travelling shot of forty seconds; at a door lean a wheel, a shield, a lance, an iron club, a great bow [DESIGN] | one gate, a fence |
 | LOC_PANDAVA_CAMP_NIGHT | the gate is full | 10.6.3 – 10.7.66 | a light like moon and sun out of the gate; behind it people who do not wake; later an altar in the open ground before it | the gate |
 | LOC_DHD_HOUSE | one lamp | 10.8.10 – 10.8.31 | white linen, garlands, incense (10.8.12–13); seen from behind the women's curtain | the curtain |
+| LOC_PANDAVA_CAMP_NIGHT | he goes in, not by the gate | 10.8.1 – 10.8.31 | the owl's sound at a fence; tents with a coloured edge; men who sleep because they have won | the gate, two men in it |
 | LOC_PANDAVA_CAMP_NIGHT | awake, black, burning, still | 10.8.32 – 10.8.139 | one lamp in a picture; then nothing at all (the double darkness, 10.8.90); three fires (10.8.103–104); half of the night, silence (10.8.120–125) | the gate, two men in it |
 | LOC_SAMANTAPANCHAKA | dawn | 10.8.136 – 10.9.59 | grey-green, dew on the mace, breath in the air; beasts at the edge; the light comes up while he speaks | the furrow |
-| LOC_HASTINAPURA_CHAMBERS | the telling ends | 10.6.1 ; 10.8.1 – 10.8.151 ; 10.9.57 – 10.9.59 | one lamp; after 10.9.58 none | the carved screen |
+| LOC_HASTINAPURA_ROAD | the last message | 10.9.57 – 10.9.58 | a white road, pink walls far off, one man who runs; first the sound goes, then the colours, then the picture | the gate at its end |
+| LOC_HASTINAPURA_CHAMBERS | the telling ends | 10.1.1 – 10.1.17 ; 10.6.1 ; 10.8.1 – 10.8.151 ; 10.9.57 – 10.9.59 | one lamp; after 10.9.58 none | the carved screen |
 | LOC_OGHAVATI | the first sun | 10.10.1 – 10.10.30 | seven rested men, unyoked horses, water; a man runs along the bank | the bend of 9.61 |
 | LOC_UPAPLAVYA | one open door | 10.10.26 – 10.11.5 | she is standing | the door of 5.1 [DESIGN] |
-| LOC_PANDAVA_CAMP_NIGHT | morning, seen only in faces | 10.10.28 – 10.11.30 ; 10.16.20 – 10.18.26 | a piece of trodden ground, a piece of tent cloth; the shadow of a pole that has moved; four things on the ground: a wheel, a lamp, a garland, one sandal [DESIGN] | what is behind the camera |
+| LOC_PANDAVA_CAMP_NIGHT | morning, seen only in faces | 10.10.28 – 10.13.9 ; 10.16.20 – 10.18.26 | a piece of trodden ground, a piece of tent cloth; the shadow of a pole that has moved; four things on the ground: a wheel, a lamp, a garland, one sandal [DESIGN] | what is behind the camera |
 | LOC_DVARAKA_SHORE | years ago | 10.12.11 – 10.12.40 | wet sand like a mirror, early light, two men, an iron ring | the sea on the left [DESIGN]: it will come at 16.8 |
 | LOC_GANGA_VYASA | before noon | 10.13.12 – 10.16.19 | a marsh, reeds, old men sitting at the water; then two suns; then one reed on wet sand | reeds of the same kind as at the well of `P1C03S25` |
 

@@ -368,8 +368,76 @@ What this file is for: one clock for the whole trilogy. Every age in the Cast & 
 | E55 | 7.170.1 | 7.171.69 | 55 | The sky full of lights; a hundred thousand men get down |
 | E56 | 7.172.1 | 7.172.94 | 55 | The last fire; a son lays down his bow |
 | E57 | 7.173.1 | 7.173.107 | 55 | The man who walks before; the end of Film 2B |
+| F01 | 8.1.1 | 8.1.16 | 55 | The cold open: one lamp, four men, no sleep |
+| F02 | 8.1.17 | 8.5.110 | 55 | A blind king guesses the end |
+| F03 | 8.2.1 | 8.6.46 | 55 | The third man in this seat |
+| F04 | 8.7.1 | 8.11.41 | 55 | I hold it equal to straw |
+| F05 | 8.12.1 | 8.14.25 | 55 | The hospitality of war |
+| F06 | 8.14.26 | 8.14.64 | 55 | Look at this field |
+| F07 | 8.15.1 | 8.18.40 | 55 | A bow round a brother's neck |
+| F08 | 8.18.41 | 8.22.28 | 55 | The goad falls |
+| F09 | 8.22.7 | 8.22.61 | 55 | In what I am less than Phalguna |
+| F10 | 8.23.1 | 8.25.6 | 55 | Who will drive? |
+| F11 | 8.25.7 | 8.26.60 | 55 | He climbs up second |
+| F12 | 8.26.61 | 8.28.8 | 55 | Whoever shows me Dhanaṁjaya |
+| F13 | 8.28.9 | 8.28.66 | 55 | What is the name of this flight? |
+| F14 | 8.29.1 | 8.30.88 | 55 | Two curses, told by himself |
+| F15 | 8.31.1 | 8.32.84 | 55 | There comes that car |
+| F16 | 8.33.1 | 8.33.70 | 55 | The hand on the shoulder |
+| F17 | 8.34.1 | 8.36.40 | 55 | "I give you the king in trust" |
+| F18 | 8.37.1 | 8.38.42 | 55 | Hands on Kṛṣṇa's arms |
+| F19 | 8.39.1 | 8.41.7 | 55 | A smile without an answer |
+| F20 | 8.42.1 | 8.42.57 | 55 | The first try |
+| F21 | 8.43.1 | 8.45.69 | 55 | Weariness is a weapon |
+| F22 | 8.45.70 | 8.47.14 | 55 | This world has become Karṇa |
+| F23 | 8.48.1 | 8.49.33 | 55 | The sword |
+| F24 | 8.49.34 | 8.49.63 | 55 | The hunter and the man who spoke the truth |
+| F25 | 8.49.64 | 8.49.100 | 55 | आप becomes तुम |
+| F26 | 8.49.101 | 8.50.34 | 55 | One bowl of water |
+| F27 | 8.50.35 | 8.52.33 | 55 | A great sweat |
+| F28 | 8.53.1 | 8.55.42 | 55 | Fourteen villages |
+| F29 | 8.55.43 | 8.57.69 | 55 | The prince's two hands do not sweat |
+| F30 | 8.58.1 | 8.61.17 | 55 | A game with life for the stake |
+| F31 | 8.62.1 | 8.63.24 | 55 | A tree in flower |
+| F32 | 8.63.25 | 8.64.32 | 55 | The very men of the hall |
+| F33 | 8.65.1 | 8.65.45 | 55 | The string breaks |
+| F34 | 8.66.1 | 8.66.41 | 55 | With his two feet |
+| F35 | 8.66.42 | 8.67.34 | 55 | "Wait a moment, Pāṇḍava" |
+| F36 | 8.67.35 | 8.68.63 | 55 | The sun goes to bathe |
+| F37 | 8.69.1 | 8.69.43 | 55 | "Today I am king" |
+| F38 | 9.1.1 | 9.4.25 | 55 | The honest answer |
+| F39 | 9.4.26 | 9.5.27 | 55 | "They have built this road" |
+| F40 | 9.6.1 | 9.7.44 | 55 | Two armies sleep, for the same dead man |
+| F41 | 9.8.1 | 9.15.14 | 55 | Two maces |
+| F42 | 9.15.15 | 9.16.67 | 55 | The eyes that open |
+| F43 | 9.16.68 | 9.22.88 | 55 | "Do not go! Do not go!" |
+| F44 | 9.23.1 | 9.24.56 | 55 | The narrator is taken |
+| F45 | 9.25.1 | 9.27.63 | 55 | Śakuni weeps |
+| F46 | 9.28.1 | 9.28.61 | 55 | He looked in all directions |
+| F47 | 9.29.1 | 9.29.66 | 55 | Men with loads of meat |
+| F48 | 9.30.1 | 9.31.32 | 55 | A voice out of the water |
+| F49 | 9.31.33 | 9.32.52 | 55 | Out of the lake |
+| F50 | 9.33.1 | 9.54.44 | 55 | A white-haired man from the river |
+| F51 | 9.55.1 | 9.56.67 | 55 | Flowers for the wrong man |
+| F52 | 9.57.1 | 9.57.59 | 55 | The sign |
+| F53 | 9.58.1 | 9.59.44 | 55 | The foot; the plough |
+| F54 | 9.60.1 | 9.60.65 | 55 | Who has a better end than I? |
+| F55 | 9.61.1 | 9.61.40 | 55 | The car that was already ash |
+| F56 | 9.28.62 | 9.62.73 | 55 | He takes the blind king's hand |
+| F57 | 9.63.1 | 9.64.43 | 55 | One jar of water |
+| F58 | 10.1.1 | 10.1.66 | 55 | The owl |
+| F59 | 10.2.1 | 10.5.38 | 55 | Sleep just this night, child |
+| F60 | 10.6.1 | 10.7.66 | 55 | Someone stands at the gate |
+| F61 | 10.8.1 | 10.8.151 | 55 | The camp |
+| F62 | 10.9.1 | 10.9.59 | 55 | A king between three fires |
+| F63 | 10.10.1 | 10.10.30 | 55 | This victory has the face of a defeat |
+| F64 | 10.11.1 | 10.11.30 | 55 | "By good luck", three times |
+| F65 | 10.12.1 | 10.13.12 | 55 | A young man by the sea |
+| F66 | 10.13.13 | 10.15.4 | 55 | Two suns over a river |
+| F67 | 10.15.5 | 10.16.19 | 55 | A king without a place |
+| F68 | 10.16.20 | 10.18.26 | 55 | The jewel; a deer among the stars |
 
-C01 is a cold open taken from Parva 6 and stands before the Udyoga scenes; the checker reads the sequence of a 2A scene from its screenplay number (`C01` … `C48`), not from the verse. It does the same for Film 2B (`E01` … `E57`), because some of its scenes quote a verse out of order.
+C01 is a cold open taken from Parva 6 and stands before the Udyoga scenes; the checker reads the sequence of a 2A scene from its screenplay number (`C01` … `C48`), not from the verse. It does the same for Films 2B (`E01` … `E57`) and 3A (`F01` … `F68`), because some of their scenes quote a verse out of order.
 
 ### After Film 2A (from the CE intervals; the scenes are written later)
 

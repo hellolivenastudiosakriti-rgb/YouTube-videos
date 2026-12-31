@@ -1,6 +1,6 @@
 # AD BREAKS — AUTO-GENERATED from `05_Scene_Index_GENERATED.md` (`tools/ad_breaks.py`)
 
-**97 breaks in 25 chapters.** Placed by rule; the Brain strengthens any weak hook in the script pass.
+**112 breaks in 25 chapters.** Placed by rule; the Brain strengthens any weak hook in the script pass.
 
 **YouTube facts (checked 5 Dec 2026):**
 - Mid-rolls are possible only on monetized videos of 8 minutes or more. Every chapter qualifies (17:30–32:15).
@@ -200,28 +200,43 @@
 | 12 | 95:10 | P3C05S112 EXT. KURUKṢETRA — the same moment: A MAN WHO RUNS | Arjuna is yuddh mein har jagah samay par pahuncha hai. Aaj nahi. | P3C05S113 EXT. KURUKṢETRA — TOWARDS EVENING: A RED SUN |
 | 13 | 102:50 | P3C05S120 EXT. KURUKṢETRA — DUSK: LIGHTS | Jitna ladoge, utna badhega. Ek teer se do, do se chaar. | P3C05S121 EXT. KURUKṢETRA, under the lights — DUSK: IN A COW'S HOOFPRINT |
 
-## P3C06 · सूर्यपुत्र (21:25) — 2 breaks
+## P3C06 · सूर्यपुत्र (108:00) — 13 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 8:30 | P3C06S03 INT. YUDHIṢṬHIRA'S TENT — THE BROTHERS' QUARREL | Wo drishya jo koi serial nahi dikhata — Arjuna apne bade bhai par talwaar uthata hai. | P3C06S04 EXT. KURUKṢETRA — DAY SEVENTEEN — DUḤŚĀSANA — HORROR ELEVATION |
-| 2 | 15:15 | P3C06S06 EXT. KURUKṢETRA — KARṆA AND ARJUNA — THE SERPENT | Ek baan jo sir ke liye tha — Kṛṣṇa ke pairon ne rath ko dharti mein dhansa diya. | P3C06S07 EXT. KURUKṢETRA — THE WHEEL — "TAB DHARMA KAHĀN GAYĀ THĀ?" |
+| 1 | 8:00 | P3C06S07 INT. THE KAURAVA CAMP, THE GREAT TENT — NIGHT, DAY FIFTEEN: FIRST SPEAKS THE MAN WHOSE FATHER IS DEAD | Har doosra aasan khaali hai. Pehla shabd uska hai jiska pita aaj mara. | P3C06S08 INT. THE KAURAVA CAMP, THE GREAT TENT — NIGHT, DAY FIFTEEN: JARS OF GOLD, JARS OF CLAY |
+| 2 | 15:15 | P3C06S14 EXT. KURUKṢETRA — BEFORE NOON, DAY SIXTEEN: WATER | Ek aadmi helmet mein paani laata hai. Bhaai ab nahi hai. Paas mein dushman pyaasa hai. | P3C06S15 EXT. KURUKṢETRA — BEFORE NOON, DAY SIXTEEN: "WORTHY OF YOU ALONE" |
+| 3 | 22:50 | P3C06S22 INT. THE KAURAVA CAMP, DURYODHANA'S TENT — NIGHT, DAY SIXTEEN: HAND ON HAND | Doosri raat. Is baar ek aadmi so jaata hai: Karṇa. | P3C06S23 EXT. THE KAURAVA CAMP, THE HORSE LINES — DAWN, DAY SEVENTEEN: "EITHER I HIM, OR HE ME" |
+| 4 | 30:40 | P3C06S30 EXT. THE KAURAVA CAMP, THE GATE TO THE FIELD — SUNRISE, DAY SEVENTEEN: THE HORSES' KNEES | Das hazaar log "jay" bol rahe hain. Aur ghode ghutnon par gir jaate hain. | P3C06S31 EXT. WHERE KARṆA FELL — MORNING, DAY SEVENTEEN: "I TOO AM AFRAID" |
+| 5 | 39:00 | P3C06S39 EXT. WHERE KARṆA FELL; memory THE LONELY PASTURE — MORNING: A BELL THAT STOPPED | Ghaas mein ek chhoti ghanti: tan, tan. Aur phir nahi. | P3C06S40 EXT. WHERE KARṆA FELL, THE CAR STANDING STILL — MORNING: "GOOD PEOPLE ARE EVERYWHERE" |
+| 6 | 46:00 | P3C06S47 EXT. WHERE KARṆA FELL, FROM VERY HIGH — FORENOON, DAY SEVENTEEN: FIVE SENSES, ONE SORROW | Upar se geet aata hai, aur use sun kar neeche ke log aur tez daudte hain. | P3C06S48 EXT. WHERE KARṆA FELL — LATE FORENOON, DAY SEVENTEEN: A DEPOSIT |
+| 7 | 54:00 | P3C06S56 EXT. WHERE KARṆA FELL — AFTERNOON, DAY SEVENTEEN: BARE HANDS | Woh dhanush chhod deta hai. Chaar kadam. Dono haath baalon mein. Teen kadam ghaseet-ta hai. Yeh lamha yaad rakhna. | P3C06S57 EXT. WHERE KARṆA FELL, FROM THE DRIVER'S SEAT — AFTERNOON, DAY SEVENTEEN: A VOICE THAT SEES MORE THAN IT SAYS |
+| 8 | 62:00 | P3C06S63 INT. THE PĀṆḌAVA CAMP, THE KING'S TENT — AFTERNOON, DAY SEVENTEEN: THE SHEATH | Us kamre ki sabse oonchi awaaz: chamde se nikalta loha. | P3C06S64 INT. THE PĀṆḌAVA CAMP, THE KING'S TENT — AFTERNOON, DAY SEVENTEEN: "YOU HAVE NOT SAT WITH THE OLD" |
+| 9 | 69:00 | P3C06S71 INT. THE PĀṆḌAVA CAMP, THE KING'S TENT — AFTERNOON, DAY SEVENTEEN: "I AM GOING TO THE WOODS" | Ek raja khadaaun dhoondh raha hai. Aur jiske saamne sab jhukte hain, woh raaste mein jhuka hua hai. | P3C06S72 INT. THE PĀṆḌAVA CAMP, THE KING'S TENT — AFTERNOON, DAY SEVENTEEN: ONE BOWL, TWO PAIRS OF HANDS |
+| 10 | 77:00 | P3C06S79 EXT. WHERE KARṆA FELL, BHĪMA'S CAR — AFTERNOON, DAY SEVENTEEN: FOURTEEN VILLAGES | "Yeh pyaari khabar sunaai, chaudah gaanv tumhare!" Kaunse gaanv? Rajya toh abhi hai hi nahi. | P3C06S80 EXT. WHERE KARṆA FELL — AFTERNOON, DAY SEVENTEEN: LIFTING HIS UNCLE |
+| 11 | 85:00 | P3C06S87 EXT. WHERE KARṆA FELL — AFTERNOON, DAY SEVENTEEN: THIRTY STEPS | Beta mud kar pita ko dekhta hai: dekha? Phir pahaad par phoolon se lada ek ped girta hai. | P3C06S88 EXT. WHERE KARṆA FELL — AFTERNOON, DAY SEVENTEEN: WATER OF TWO EYES |
+| 12 | 93:00 | P3C06S95 EXT. WHERE KARṆA FELL — AFTERNOON, DAY SEVENTEEN: EMPTY QUARTERS | Karṇa chaaron or dekhta hai: dishayein khaali. Rathon ki qataar jahan honi thi, wahan ghaas hai. | P3C06S96 EXT. WHERE KARṆA FELL, KARṆA'S CAR — AFTERNOON, DAY SEVENTEEN: THE CASE OF SANDAL |
+| 13 | 100:00 | P3C06S102 EXT. WHERE KARṆA FELL — AFTERNOON, DAY SEVENTEEN: "WHERE WAS YOUR DHARMA THEN?" | Kṛṣṇa chaar baatein kehte hain. Chaaron ek hi sabha ki hain. Karṇa sir bhi nahi jhukaata. | P3C06S103 EXT. WHERE KARṆA FELL — AFTERNOON, DAY SEVENTEEN: ONE HAND ON THE BOW, ONE HAND ON THE WHEEL |
 
-## P3C07 · गदा (28:30) — 3 breaks
+## P3C07 · गदा (56:00) — 6 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 8:25 | P3C07S04 EXT. DVAIPĀYANA LAKE — "PAANI KE NEECHE EK RAJA" | Sab kuch jeet chuka raja — ek vachan se sab phir daanv par laga deta hai. | P3C07S05 EXT. DVAIPĀYANA LAKE — "PHIR SE WAHI JUAA" |
-| 2 | 14:00 | P3C07S07 EXT. SAMANTAPAÑCAKA — THE THIGH | Ek kshan — aur dharti kaanp uthti hai. | P3C07S08 EXT. SAMANTAPAÑCAKA — "GĀY! GĀY!" |
-| 3 | 21:40 | P3C07S10 EXT. SAMANTAPAÑCAKA — DUSK — "MUJHSE ACHCHHA ANT KISKA?" | Haara hua raja jeetne walon ko unka sach sunaata hai — aur aasmaan uske paksh mein phool barsaata hai. | P3C07S11 EXT. THE EMPTY KAURAVA CAMP → THE OGHAVATĪ — THE CHARIOT BURNS |
+| 1 | 8:00 | P3C07S08 EXT. KURUKṢETRA — FORENOON, DAY EIGHTEEN: FIRST GENTLY | Arjuna guru ke bete ko teen baan maarte hain, "narmi se". Aśvatthāman samajh jaata hai. Yahi ghaav hai. | P3C07S09 EXT. KURUKṢETRA — FORENOON, DAY EIGHTEEN: "ONE SHARE IS LEFT" |
+| 2 | 16:00 | P3C07S16 EXT. KURUKṢETRA; THE EDGE OF THE FIELD — AFTERNOON, DAY EIGHTEEN: WATER FOR HORSES | Jung ke beech mein ek aadmi apne ghode ko paani pilaata hai, phir bacha hua khud peeta hai. | P3C07S17 EXT. KURUKṢETRA — AFTERNOON, DAY EIGHTEEN: THE VOICE STOPS |
+| 3 | 24:00 | P3C07S24 EXT. THE LAKE — LATE AFTERNOON, DAY EIGHTEEN: AN OATH ON BLACK WATER | Teen aadmi ek talaab se baat kar rahe hain. Aur sarkandon ke peeche koi sun raha hai. | P3C07S25 EXT. THE LAKE; THE PĀṆḌAVA CAMP — LATE AFTERNOON, DAY EIGHTEEN: "GIVE US LEAVE" |
+| 4 | 32:00 | P3C07S32 EXT. THE LAKE, THE SHORE; EXT. DURYODHANA'S PALACE, THE COURTYARD — LATE AFTERNOON; A MORNING LONG AGO: THE MAN OF IRON | Terah saal se woh har subah lohe ke ek aadmi ko maarta raha hai. Uska kad Bhīma ka hai. Jahan chehra hona chaahiye, wahan zang hai. | P3C07S33 EXT. THE LAKE; BALARĀMA'S ROAD — LATE AFTERNOON; THAT MORNING: THE ROAD OF THE RIVER |
+| 5 | 40:00 | P3C07S40 EXT. SAMANTAPAÑCAKA, THE RING — LATE AFTERNOON: THREE SECONDS | Jaangh par haath Kṛṣṇa ne nahi maara. Arjuna ne maara. Ek baar. | P3C07S41 EXT. SAMANTAPAÑCAKA, THE RING — LATE AFTERNOON: THE BLOW HE DID NOT STRIKE |
+| 6 | 48:00 | P3C07S48 EXT. SAMANTAPAÑCAKA — SUNSET TO DUSK: "I USED THESE DEVICES" | Jeetne waale phoolon ke neeche zameen ko dekh rahe hain. Aur Kṛṣṇa khud kehte hain: yeh upaay maine kiye. | P3C07S49 EXT. THE KAURAVA CAMP — DUSK, DAY EIGHTEEN: THE CAR |
 
-## P3C08 · सौप्तिक (29:15) — 3 breaks
+## P3C08 · सौप्तिक (38:00) — 4 breaks
 
 | # | at | after scene | why they wait (hook) | back with |
 |---|---|---|---|---|
-| 1 | 8:15 | P3C08S04 EXT. THE GATE — THE GOLDEN ALTAR — MAHĀDEVA | Ek manushya khud ko aag mein home karta hai — aur Mahādev muskura kar uske sharir mein utar aate hain. | P3C08S05 INT. PĀṆḌAVA CAMP — DHṚṢṬADYUMNA'S TENT |
-| 2 | 15:15 | P3C08S08 EXT. THE CAMP GATE — FIRE — "SAUBHĀGYA!" | Dwaar par do boodhe — aur koi bhi zinda bahar nahi nikalta. | P3C08S09 EXT. SAMANTAPAÑCAKA — GREY DAWN — "MAIN INDRA KE BARABAR" |
-| 3 | 22:45 | P3C08S12 EXT. THE BURNT CAMP — "WOH BRAHMAŚIRAS JAANTA HAI" | Woh aadmi jisne Kṛṣṇa se Sudarśana maanga tha — aur use hila bhi na saka. | P3C08S13 EXT. THE GAṄGĀ — "APĀṆḌAVĀYA!" |
+| 1 | 8:00 | P3C08S08 EXT. THE SLEEPING CAMP, THE GATE — NIGHT: THE RULE HE KNOWS BY HEART | Use niyam ka ek-ek shabd yaad hai: kis par shastra nahi uthaaya jaata. Woh bolta hai, aur phir bhi khada rehta hai. | P3C08S09 EXT. THE SLEEPING CAMP, BEFORE THE GATE — NIGHT: THE OFFERING |
+| 2 | 15:00 | P3C08S15 EXT. SAMANTAPAÑCAKA — FIRST GREY LIGHT, DAY NINETEEN: THE MACE THAT DOES NOT LEAVE HIM | Aśvatthāman ki band mutthi raja ka chehra pochhte pochhte khul jaati hai. | P3C08S16 EXT. SAMANTAPAÑCAKA — DAWN: SEVEN, AND WE THREE |
+| 3 | 23:00 | P3C08S23 EXT. THE SLEEPING CAMP, BY DAY — MORNING: THE JEWEL | Woh raakh mein seedhi peeth se baith jaati hai. Aur ek cheez maangti hai. | P3C08S24 EXT. THE SLEEPING CAMP, BY DAY — MORNING: AN ISLAND |
+| 4 | 30:00 | P3C08S30 EXT. VYĀSA'S BANK OF THE GAṄGĀ — BETWEEN THE TWO LIGHTS: TWO OLD MEN | Do sooraj ke beech, ghutnon tak paani mein, do boodhe. Khaali haath. | P3C08S31 EXT. VYĀSA'S BANK OF THE GAṄGĀ — BETWEEN THE TWO LIGHTS: TO TAKE IT BACK |
 
 ## P3C09 · शान्त (22:45) — 2 breaks
 

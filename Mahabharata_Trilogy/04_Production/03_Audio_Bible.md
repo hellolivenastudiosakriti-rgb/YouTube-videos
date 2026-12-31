@@ -330,6 +330,43 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | MUS_P3C05_AD | A light, a voice | FLOW | a hum that takes on one more voice with every light in the sky; held, far away; it stops when the first sword touches the ground | 2:30 |
 | MUS_P3C05_AE | The air itself | FLOW | a low roar without a tune, as if the air were a drum; then, cut, nothing | 0:20 |
 | MUS_P3C05_AF | A step | FLOW | one deep drum, slow, like a step, under three old shots | 0:40 |
+| MUS_P3C06_A | The strip | FLOW | one low string under the title that does not resolve; it is heard again only in the last black of the film | 0:20 |
+| MUS_P3C06_B | Three notes | FLOW | three low notes, one for each guess of a blind king: a bow, a wheel, a weapon; they come true the next day, and then there is no music | 0:20 |
+| MUS_P3C06_C | The praisers | FLOW | two notes and the voices of praisers at a consecration at night; no music before the water | 0:30 |
+| MUS_P3C06_D | A rough conch | FLOW | Karṇa's conch in its net of gold, one rough note; the next night only breathed into, not blown | 0:20 |
+| MUS_P3C06_E | Men of the south | FLOW | a southern drum and men who laugh as they go into battle | 0:40 |
+| MUS_P3C06_F | Four notes | FLOW | the four notes of the arena of film 1A: two boys, one crown; nobody but they two hears them | 0:20 |
+| MUS_P3C06_G | I am afraid too | FLOW | one held string, very low; nothing that asks for pity | 1:00 |
+| MUS_P3C06_H | Who shows me Arjuna? | FLOW | a marching song on three notes, one more drum with every gift he promises; it stops where nobody answers | 1:20 |
+| MUS_P3C06_I | A hundred ways to fly | FLOW | one small comic drum, faster and faster; over the sea it is gone | 0:40 |
+| MUS_P3C06_J | The array | FLOW | drums of an army drawn up; at each name one beat | 1:30 |
+| MUS_P3C06_K | The unseen cars | FLOW | bells of cars and high voices without words, thin, beautiful, terrible: they come for the dead, and those below run faster | 0:40 |
+| MUS_P3C06_L | He is too calm | FLOW | Bhīma's low drum; it does not stop until the arrow leaves the string | 1:30 |
+| MUS_P3C06_M | Wheels | FLOW | no instrument: the turning of a wheel is the rhythm | 1:20 |
+| MUS_P3C06_N | Four to the bar | FLOW | low skins, four to the bar; they stop when he sees that his own hand is wet, and come back with the string | 2:00 |
+| MUS_P3C06_O | Two sticks | FLOW | two sticks on the rail of a car, between a man and his driver; when white horses are seen the whole brass | 2:10 |
+| MUS_P3C06_P | Praise | FLOW | one low string under a praise of an enemy; it stops at the last word | 0:45 |
+| MUS_P3C06_Q | The sea of Karṇa | FLOW | drums like surf; five small cars in the waves; it stops when a mace flies | 1:30 |
+| MUS_P3C06_R | Mānuṣya | FLOW | a single low voice without words, from the word "मनुष्य का भाव" on; it breaks off when a young tree falls | 1:20 |
+| MUS_P3C06_S | A draw | FLOW | one very high held note under two voices in a cloud | 0:40 |
+| MUS_P3C06_T | Two mountains | FLOW | drums of both sides; they stop when a bowstring breaks, and until the light leaves him there is no music any more | 1:00 |
+| MUS_P3C06_U | Whose name? | FLOW | one long note that belongs to nobody, while a king looks at two feet | 0:30 |
+| MUS_P3C07_A | Gently | FLOW | one low string after the third arrow: he has been spared | 0:20 |
+| MUS_P3C07_B | Two stones | FLOW | a pebble falls on a stone: the two notes of the throw of film 1A; no instrument | 0:05 |
+| MUS_P3C07_C | The glass breaks | FLOW | one note of the lowest drum, the only one between the red river and the ring | 0:08 |
+| MUS_P3C07_D | A river song | FLOW | one string of a vīṇā and a man who sings two lines to a river, not for anybody | 0:50 |
+| MUS_P3C07_E | Six men walk | FLOW | conchs and drums far behind; in front only feet in grass | 0:30 |
+| MUS_P3C07_F | The sky says yes | FLOW | a far chord of voices without words and one vīṇā, after "whose end is better than mine?" | 0:30 |
+| MUS_P3C07_G | Too loud | FLOW | hundreds of conchs, hard and near, over a man who still lives; cut off by black | 0:12 |
+| MUS_P3C08_A | Again the first note | FLOW | the long low note of the first scene of the film, once, after a breath has stopped | 0:15 |
+| MUS_P3C08_B | The wheels go | FLOW | the lowest drum, once, and wheels on ash | 0:10 |
+| MUS_P3C08_C | By the sea | FLOW | one high voice of a child, far, without words, over wet sand; it stops when a hand closes on a discus | 1:10 |
+| MUS_P3C08_D | His own car | FLOW | the theme of the Yādavas, full, for the first and only time in this film; cut | 0:20 |
+| MUS_P3C08_E | The seers | FLOW | a recitation as a wordless hum; it breaks off in the middle of a bar | 0:20 |
+| MUS_P3C08_F | Two suns | FLOW | one single high tone from two sides, not quite in tune with itself; when one light goes it is one voice; it ends when a reed falls | 3:20 |
+| MUS_P3C08_G | A name | FLOW | three notes of the birth theme of film 1A, at the name of an unborn child | 0:08 |
+| MUS_P3C08_H | From the ash | FLOW | the theme of the birth from the altar (film 1A), one voice, without words, eight bars: she gets up alone | 0:20 |
+| MUS_P3C08_I | The first note of the last film | FLOW | in black: one breath, and a woman's voice, very far; film 3B begins with it | 0:07 |
 | MUS_P3C09_A | The iron Bhīma | FLOW | short dread cue | 0:40 |
 | MUS_P3C09_B | Field of women | FLOW | wordless female choir lament | 3:00 |
 | MUS_P3C09_C | "Karṇa ko bhī jal do" | FLOW | THM_KUNTI into THM_KARNA | 1:30 |
@@ -467,7 +504,6 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | SFX_JACKAL | Jackal | EL | a jackal howling at night, answered by others | 5s |
 | SFX_DONKEY | Donkeys | EL | many donkeys braying from all sides | 4s |
 | SFX_CROWS_VULTURES | Carrion birds | EL | crows and vultures screaming over a battlefield | 10s LOOP |
-| SFX_OWL_ATTACK | The owl | EL | an owl's silent wing-beat then crows waking in panic and dying | 6s |
 | SFX_DOG_ARROWS | The dog | EL | a dog's whimper muffled by something filling its mouth, running back | 3s |
 | SFX_CHICKS | Four chicks | EL | four tiny chicks chirping in a burning forest | 6s |
 | SFX_BOAR | Giant boar | EL | a huge boar charging through a mountain forest, crashing undergrowth, a deep grunt and squeal | 3s |
@@ -515,7 +551,64 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | SFX_LAUGH_SOLDIERS | Some soldiers laugh (4.36.28) | EL | rough laughter of a few dozen men outdoors, that thins out man by man into silence, wind | 5s |
 | SFX_HOOVES_GROUND | Chariot touches the earth | EL | a sound like a bone breaking under the earth, then hooves hitting ground | 3s |
 | SFX_WATER_RISE | Duryodhana rises from the lake | EL | a big armoured man rising slowly out of a still lake, water pouring off bronze and a heavy iron mace, a long angry breath | 5s |
-| SFX_JEWEL_TEAR | The jewel given up | EL | a small wet tearing of skin and a click of stone, very close, then a held breath let out | 3s |
+| SFX_CONCH_KARNA | Karṇa's conch (8.7.10–12) | EL | one rough, low seashell conch note from a conch netted with gold wire, a slight rattle on it, outdoors at dawn | 5s |
+| SFX_BARE_HANDS_TRACK | The bare-handed fight in eight steps (8.42.38–47; the same recording in 10.8.18–21) | EL | a bow dropped in dust, four running steps, two hands gripping cloth and hair, a turn, a body going down, a knee, three dragging steps on earth, then an arrow; no cries, no blows on flesh; deliver the eighth sound, the arrow, as a separate file | 8s |
+| SFX_APE_ROAR_WOOD | The carved ape on the banner roars (8.37.8–9) | EL | dry carved wood cracking open, then a colossal animal roar with a wooden, hollow body, echo over a plain | 6s |
+| SFX_WING_BEAT | Great wings (8.37.27–28) | EL | slow beats of enormous wings overhead, air pushed down on dry grass | 4s |
+| SFX_ARROW_NET_HUM | A roof of arrows (8.39.1–8) | EL | thousands of feathered arrows in the air at once, a steady soft hum like bees in shade | 10s LOOP |
+| SFX_WHITE_SOUND | The hour without colour (8.45.37–48) | EL | a flat, white, hollow air tone, all battle sounds very far and dull, thousands of voices calling two names from a great distance | 20s LOOP |
+| SFX_SWORD_DRAW_SLOW | A sword drawn inside a tent (8.49.1) | EL | an iron sword drawn very slowly from a leather scabbard in a quiet cloth tent, long, no ring at the end | 5s |
+| SFX_SWORD_SHEATHE | A sword put away | EL | an iron sword slid back into a leather scabbard, a soft stop | 2s |
+| SFX_DICE_STOP | Dice that stop rolling | EL | two bone dice rolling on wood and coming to rest, far away, dry | 2s |
+| SFX_BRAHMASTRA_SOFT | A great weapon, met by another (8.66.49–51; 8.67.8) | EL | two rushes of bright air that meet and take each other away, no explosion, then ordinary wind | 4s |
+| SFX_FIRE_WALL | A wall of fire (8.67.9; 10.8.99) | EL | a wide sheet of fire catching in dry grass and rope, close, steady | 10s LOOP |
+| SFX_RIVER_KARNA | The river of his morning prayer (5.142.27–30; 8.68.38) | EL | a broad slow river at sunrise, small waves on sand, no birds, one man's hands pouring water back | 30s LOOP |
+| SFX_HORN_MADRA | The horn of the Madras (9.16.68 ff.) | EL | one curved cow-horn call, three rising notes, repeated; deliver near, far and farther | 6s |
+| SFX_ANKLET_HUNDRED | The hundred bells of a mace (9.10.43) | EL | a hundred small bronze bells on an iron shaft, moving slowly, heavy step by step | 5s |
+| SFX_ARMOUR_BREAK | A mail that has never broken (9.56.64) | EL | a thick bronze scale mail cracking open under a blow, plates sliding, leather tearing | 3s |
+| SFX_ARROW_SKIM | An arrow slides on water as on ice (9.30.2) | EL | an arrow striking a lake surface and sliding across it with a long thin glassy whistle, never a splash | 4s |
+| SFX_CLAPPING_ARMY | Enemies clap (9.32.50–51) | EL | thousands of soldiers clapping, slowly at first, on an open lake shore, no shouting | 8s |
+| SFX_COINS_BAG | A bag of gold (9.29.42) | EL | a heavy leather bag of gold pieces put into two small hands and slipping | 2s |
+| SFX_CRICKETS_NIGHT18 | The crickets of the eighteenth night (one recording for P3C07S55, S56 and P3C08S01–S14) | EL | a wide warm plain at night, crickets near and far, no wind, no dogs; keep one file: it stops and returns | 30s LOOP |
+| SFX_DANCE_FEET | The steps of a dance of insult (film 1A, P1C07S29; 9.58.5) | EL | a heavy barefoot dance step on earth: one step on, half a turn, a stamp of the heel, four times, no voice | 6s |
+| SFX_DRUMSKIN_WIND | A torn war drum in the wind (9.28.15) | EL | wind over a plain moving the loose skin of a big torn kettledrum, one accidental low beat | 6s |
+| SFX_EARTH_VOICE | A voice inside the earth (9.57.49) | EL | an extremely low rumble from deep under the ground, felt more than heard, dust trembling | 8s |
+| SFX_EAR_RING | The ears ring | EL | a long thin ringing in the ears after a scream, all other sound dull | 6s |
+| SFX_FAR_LAUGH | People who have won, far away | EL | a few tired soldiers laughing beside fires, far away at night, friendly | 10s LOOP |
+| SFX_FEET_GRASS | Six men walk (9.54.8–13) | EL | six barefoot and sandalled men walking through long dry grass, falling into one slow step | 20s LOOP |
+| SFX_GLASS_WATER_BREAK | The lake breaks from below (9.31.35–37) | EL | a sheet of water breaking upward like thick glass, a big man rising, then water falling in streams | 5s |
+| SFX_WATER_CRACK | A crack in still water (9.31.6–8) | EL | a single crack running through thin ice, though it is a warm evening | 2s |
+| SFX_WATER_GLASS_CLOSE | The water closes (9.28.52) | EL | a lake closing over a man without a splash; one small wave; then all outside sound goes dull as behind glass; one sleeping breath | 6s |
+| SFX_WHEELS_UNDERWATER | An army heard from under the water (9.29.56–59) | EL | hundreds of chariot wheels and conches heard from deep under a lake, like slow clouds coming nearer | 8s |
+| SFX_HALL_1A_FAR | The hall of film 1A, very far (9.27.31–32) | EL | the hum of a large full hall and one old man explaining something, words not to be made out, as in memory | 10s |
+| SFX_HAND_ON_CLOTH | One hand on a thigh (9.57.18) | EL | one open hand striking a cloth-covered thigh once, plain, dry, near; no reverb, no accent | 1s |
+| SFX_IRON_MAN_BLOWS | Thirteen years of mornings (9.32.4) | EL | a mace striking a standing man of iron in an empty courtyard, no echo; thirteen blows, each softer than the last | 10s |
+| SFX_MACE_HUM | A whirling mace (9.55–9.57) | EL | an iron mace as long as a man whirled in slow circles, a very low hum that rises and falls with the turn | 8s LOOP |
+| SFX_PALMS_STRUCK | Palms struck together in joy | EL | men striking each other's open palms and laughing, a dozen, outdoors | 3s |
+| SFX_PLOUGH_EARTH | A plough torn out of the ground (9.59.7) | EL | a heavy ploughshare pulled out of dry earth with one heave, clods falling | 2s |
+| SFX_RIVER_BACK | A river turns round (9.57.55) | EL | a river falling silent for one breath and then flowing the other way, first a trickle, then the whole width | 8s |
+| SFX_SANDALS_DUST | Women on a road (9.28.62–74) | EL | many women walking in thin sandals and bare feet on a dusty road, unused to it, no talk | 20s LOOP |
+| SFX_VINA_ONE | Nārada's vīṇā (9.53.19) | EL | one gut string of a gourd vīṇā plucked beside a mountain spring, sweet, left to ring | 4s |
+| SFX_VO_HUM_SANJAYA | The hum under Sañjaya's voice (films 2A–3A) | EL | an almost inaudible warm low hum, the air of a room at night; lay it under every Sañjaya voice-over from film 2A on; it stops with him in P3C07S17 | 30s LOOP |
+| SFX_WATER_POUR | Water poured | EL | water poured slowly from a clay jar, close, into hands or onto earth | 4s |
+| SFX_WELL_RISING | A well fills by itself (9.55.12) | EL | water climbing in a deep stone well, gurgling, and standing at the rim | 4s |
+| SFX_ASH_FALL | Ash | EL | the almost inaudible sound of ash settling on cloth and ground, close | 4s |
+| SFX_BIRDS_DAWN | First birds | EL | a few small birds at first light on an open plain near a river | 20s LOOP |
+| SFX_DISCUS_HUM | The discus stands (10.12.21) | EL | a thin metal ring standing in wet sand, a barely audible steady tone, like a glass rim | 6s |
+| SFX_DRY_EARTH | Earth runs through fingers (10.2.1–4) | EL | a handful of dry earth running out between fingers onto leaves | 4s |
+| SFX_FEATHERS_FALL | Feathers (10.1.40–42) | EL | hundreds of feathers falling through leaves at night, soft, for a long time, no cries | 8s |
+| SFX_FEET_ASH | Seven pairs of feet on ash (10.10.28) | EL | seven people walking slowly over cold ash and burnt wood in the morning, nobody speaks | 10s LOOP |
+| SFX_FEET_REEDS | Feet in wet reeds (10.16.19) | EL | one man walking away barefoot through high wet reeds and shallow water, for a very long time, slowly fainter | 30s |
+| SFX_LEATHER_YOKE | Leather and a yoke | EL | a leather strap pulled through a wooden yoke and knotted, a horse breathing | 4s |
+| SFX_LIGHT_GROWS | A grain of light (10.13.19) | EL | a tiny steady tone like a lamp wick catching, growing slowly wider without getting louder | 8s |
+| SFX_NAMES_ELEVEN | Eleven seconds of names (10.8.96–98) | EL | NOT generated: edited from the finished mixes of films 1A to 2B: every name once called, each in its own voice, once, overlapping, dry, then going away | 11s |
+| SFX_OWL_SOFT | The owl (10.1.38; the same sound at the fence, 10.8.10) | EL | one large bird landing almost without sound, like cloth laid on wood | 2s |
+| SFX_PARISHADA_FEAST | The glad crowd before the gate (10.7.15–49) | EL | drums, conches, small bells, clapping and laughter of a strange, friendly crowd, coming out of nowhere, far then all round | 10s |
+| SFX_REED_FALL | A reed falls on sand (10.15.33) | EL | one dry reed dropped on wet sand; then a river | 2s |
+| SFX_REED_PLUCK | One reed is plucked (10.13.17) | EL | one reed torn out of a wet bank with one short pull | 1s |
+| SFX_THOUSAND_BIRDS | A car starts (10.13.9) | EL | four horses going from standing into a gallop, the wheels like a thousand birds flying up together | 4s |
+| SFX_WEAPON_SWALLOWED | A weapon arrives, and the sound stops (10.6.10–16) | EL | a rushing weapon whose sound is cut off cleanly in the air, as if a mouth had closed; then nothing | 2s |
+| SFX_WHEEL_SPIN_DOWN | A wheel that still turns (10.8.52–54) | EL | a chariot wheel lying on its hub, turning slower and slower, a dry tick at each spoke, until it stands | 10s |
 | SFX_AMB_KURU_DAWN | Kurukṣetra waiting | EL | endless plain at pre-dawn, wind, distant horses, armour creak of a huge army | 30s LOOP |
 | SFX_AMB_BATTLE_NEAR | Battle — close | EL | close battle: clashing bronze, screams, hooves, chariots | 30s LOOP |
 | SFX_AMB_BATTLE_FAR | Battle — distant | EL | a huge battle heard from far away, rumble | 30s LOOP |
@@ -544,6 +637,8 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | SFX_DEVARATHA | Indra's chariot (3.43.3) | EL | a divine chariot coming down through cloud: rolling thunder like a great rain-cloud, wind tearing the clouds, thousands of hooves like heavy rain, a deep resonant hum | 6s |
 | SFX_AMB_HELL | Hell road | EL | low groans, boiling liquid, flies, wind in razor leaves | 30s LOOP |
 | SFX_AMB_CAMP_NIGHT | Army camp night | EL | army camp at night, fires, horses, low voices | 30s LOOP |
+| SFX_AMB_TENT_DAY | Inside a war tent by day (8.45.70) | EL | inside a large cloth tent at noon: cloth moving, a lamp, a battle very far and dull | 30s LOOP |
+| SFX_AMB_NIGHT_OPEN | Open plain at night | EL | a wide plain at night without wind or insects, only distance | 30s LOOP |
 | SFX_AMB_VEDA_BOW | Veda and bowstrings at Dvaitavana (3.27.3–4) | EL | many voices reciting in a wordless, chant-like murmur by a lake, and under it bowstrings drawn and thrumming, birds at dusk | 20s LOOP |
 | SFX_AMB_LAKE_STILL | Dead-still lake | EL | unnatural silence by a lake, a faint wind, no birds | 30s LOOP |
 | SFX_AMB_CREMATION | Cremation ground | EL | cremation ground at dusk, pyre crackle, jackals far off | 30s LOOP |
@@ -743,6 +838,10 @@ Har theme ka **ek approved master (2:30–3:00)** banega. Har scene-cue usi mast
 | VOX_U111 | An old soldier | low, in the dark, to nobody; he has seen many oaths (7.56.15) | Natural · 0.9 · 0.25 |
 | VOX_U112 | Durmarṣaṇa | a Kaurava brother of fifty, broad and sure of himself (7.64.11) | Natural · 0.95 · 0.3 |
 | VOX_U113 | The sworn men | thousands of men's voices, one sentence, not shouted; glad and quiet (7.16.29–36) | Robust · 0.85 · 0.25 |
+| VOX_U114 | Aśvasena, the snake | young, dry and quick, hardly more than a hiss with words in it; he has waited since a fire in his childhood (8.66.21) | Creative · 0.9 · 0.35 |
+| VOX_U115 | The old hunter | a man of the forest of sixty, whispering, tired of dry meat; he reckons, and means no harm (9.29.30–33) | Natural · 0.9 · 0.3 |
+| VOX_U116 | Dhṛṣṭadyumna's charioteer | a man of fifty, hoarse with smoke, flat; he gives a message and does not weep until it is given (10.10.2–6) | Natural · 0.85 · 0.25 |
+| VOX_U117 | The women of Dhṛṣṭadyumna's house | six or seven women as one, without voice, out of breath (10.8.30) | Natural · 0.9 · 0.3 |
 | VOX_CROWD | Crowd lines ("धिक्!", "भीष्म!", "अर्जुन!") | build from 12 different utility voices, each line generated 3× with slight variation, layered and panned | — |
 
 ---

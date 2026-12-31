@@ -75,10 +75,10 @@ Paste each block into Google Flow. Attach the listed reference sheets as Ingredi
 **TRL01S05-09** · PULL ← `P3C02S39-05` · screen 2:12.0–2:13.5 · generate it from `build/P3C02_prompts.md`, do not regenerate here · use: the colossal painted elephant scattering the host
 **TRL01S05-10** · PULL ← `P3C05S80-08` · screen 2:13.5–2:15.0 · generate it from `build/P3C05_prompts.md`, do not regenerate here · use: lamps on elephants, cars and horses; two lights spread towards each other, and meet; one sees the edge of the earth
 **TRL01S05-11** · PULL ← `P3C05S87-04` · screen 2:15.0–2:16.0 · generate it from `build/P3C05_prompts.md`, do not regenerate here · use: a giant in the night, up like a wave of the sea
-**TRL01S05-12** · PULL ← `P3C06S05-02` · screen 2:16.0–2:17.0 · generate it from `build/P3C06_prompts.md`, do not regenerate here · use: the sky splits: storm and stars on one side, gold over the earth on the other
-**TRL01S05-13** · PULL ← `P3C06S05-03` · screen 2:17.0–2:17.5 · generate it from `build/P3C06_prompts.md`, do not regenerate here · use: his chariot
-**TRL01S05-14** · PULL ← `P3C06S05-04` · screen 2:17.5–2:18.0 · generate it from `build/P3C06_prompts.md`, do not regenerate here · use: their chariot
-**TRL01S05-15** · PULL ← `P3C07S06-05` · screen 2:18.0–2:19.0 · generate it from `build/P3C07_prompts.md`, do not regenerate here · use: two maces meeting, sparks — cut on the spark
+**TRL01S05-12** · PULL ← `P3C06S90-01` · screen 2:16.0–2:17.0 · generate it from `build/P3C06_prompts.md`, do not regenerate here · use: the sky takes sides: a flock of birds turns one way, the grass bends the other way, toward white horses
+**TRL01S05-13** · PULL ← `P3C06S88-05` · screen 2:17.0–2:17.5 · generate it from `build/P3C06_prompts.md`, do not regenerate here · use: two chariots like suns, at both white horses
+**TRL01S05-14** · PULL ← `P3C06S90-10` · screen 2:17.5–2:18.0 · generate it from `build/P3C06_prompts.md`, do not regenerate here · use: the two men look at each other
+**TRL01S05-15** · PULL ← `P3C07S37-01` · screen 2:18.0–2:19.0 · generate it from `build/P3C07_prompts.md`, do not regenerate here · use: two maces meeting, sparks — cut on the spark
 
 ## TRL01S06 · ACT IIIb — काल — "KĀLO 'SMI" · 0:17
 

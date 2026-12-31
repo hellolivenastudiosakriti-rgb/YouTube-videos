@@ -52,11 +52,11 @@ def scene_span(ce):
     """main CE range of a scene: from its first reference on, as long as the refs run forward"""
     ce = re.split(r'NOT CE', ce)[0]
     refs = [(tuple(int(x) for x in m.group(1, 2, 3)), int(m[4]) if m[4] else int(m[3]))
-            for m in re.finditer(r'(?<![\d.])(\d{1,2})\.(\d{1,3})\.(\d{1,3})(?:[a-f]{1,2})?(?:–(\d{1,3})(?![\d.]))?', ce)]
+            for m in re.finditer(r'(?<![\d.])(\d{1,2})\.(\d{1,3})\.(\d{1,3})(?:[a-f]{1,2})?(?:–(\d{1,3})(?!\d|\.\d))?', ce)]
     if not refs: return None
     # a range written across adhyāyas (3.121–3.128; 3.114.13–3.117.18) is one unbroken stretch
     wide = []
-    for m in re.finditer(r'(?<![\d.])(\d{1,2}(?:\.\d{1,3}){1,2})–(\d{1,2}(?:\.\d{1,3}){1,2})(?![\d.])', ce):
+    for m in re.finditer(r'(?<![\d.])(\d{1,2}(?:\.\d{1,3}){1,2})–(\d{1,2}(?:\.\d{1,3}){1,2})(?!\d|\.\d)', ce):
         u, v = ref(m[1]), ref(m[2], True)
         if u[0] == v[0] and v > u: wide.append((u, v))
     lo = refs[0][0]; hi = (lo[0], lo[1], max(refs[0][1], lo[2]))
@@ -72,11 +72,11 @@ born, seqs = {}, collections.OrderedDict()
 for l in T0.split('\n'):
     if l.startswith('| CH_'):
         c = cells(l); born[c[0]] = None if c[1] == '—' else int(c[1])
-    m = re.match(r'\| ([ABCE]\d\d) \|', l)
+    m = re.match(r'\| ([ABCEF]\d\d) \|', l)
     if m:
         c = cells(l); y = [int(x) for x in re.findall(r'-?\d+', c[3])]
         seqs[c[0]] = dict(a=ref(c[1]), b=ref(c[2], True), y=(y[0], y[-1]), what=c[4])
-if len(seqs) != 36 + 42 + 48 + 57: bad(f'00: {len(seqs)} sequences, expected 183')
+if len(seqs) != 36 + 42 + 48 + 57 + 68: bad(f'00: {len(seqs)} sequences, expected 251')
 
 # ---------- Look Bible ----------
 lb = rd(LOOKBOOK).split('\n'); looks = {}
@@ -97,7 +97,7 @@ for n, l in enumerate(t1):
     if head is None: head = c; continue
     if set(''.join(c)) <= set('-'): continue
     if section8 and head[0] == 'WHERE':
-        for w in re.findall(r'P\dC\d\dS\d{2,3}|[ABCE]\d\d(?:\.\d+)?', c[0]):
+        for w in re.findall(r'P\dC\d\dS\d{2,3}|[ABCEF]\d\d(?:\.\d+)?', c[0]):
             for k in LOOK_RE.findall(c[1]): exc.add((w, k))
         continue
     if head[0] != 'LOOK': continue
@@ -168,13 +168,13 @@ for f in sorted(glob.glob(os.path.join(ROOT, '03_Screenplays', '1[AB]', '[AB]*.m
             sp = scene_span(' ; '.join(re.findall(r'\[CE ([^\]]*)\]', b)))
             scenes.append(dict(id=sid, seq=s, kind='S', span=sp or (seqs[s]['a'], seqs[s]['b']), looks=set(LOOK_RE.findall(b)) & set(looks),
                                shots=[], locs=set(re.findall(r'LOC_[A-Z0-9_]+', b))))
-# Films 2A and 2B: every paragraph carries its own [CE ...]; a paragraph without one belongs to the verse before it
-for f in sorted(glob.glob(os.path.join(ROOT, '03_Screenplays', '2[AB]', '[CE]*.md'))):
+# Films 2A, 2B and 3A: every paragraph carries its own [CE ...]; a paragraph without one belongs to the verse before it
+for f in sorted(glob.glob(os.path.join(ROOT, '03_Screenplays', '[23][AB]', '[CEF]*.md'))):
     s = os.path.basename(f)[:3]; t = rd(f)
     m = re.search(r'^## 3\..*?(?=^## 4\.)', t, re.S | re.M)
     if not m: bad(f'{s}: no section 3'); continue
-    for sc in re.split(r'(?m)^(?=### [CE]\d\d\.)', m[0])[1:]:
-        sid = re.match(r'### ([CE]\d\d\.\d+)', sc)[1]; cur = (seqs[s]['a'], seqs[s]['b'])
+    for sc in re.split(r'(?m)^(?=### [CEF]\d\d\.)', m[0])[1:]:
+        sid = re.match(r'### ([CEF]\d\d\.\d+)', sc)[1]; cur = (seqs[s]['a'], seqs[s]['b'])
         sl = re.search(r'(?m)^`\[.*`$', sc); first = True
         for b in re.split(r'\n\s*\n', sc):
             sp = scene_span(' ; '.join(re.findall(r'\[CE ([^\]]*)\]', b)))
@@ -186,15 +186,15 @@ last = None
 for f in sorted(glob.glob(os.path.join(ROOT, '04_Production', 'Part[123]', 'P[123]C*.md'))):
     t = rd(f)
     for m in re.finditer(r'^## (P\dC\d\dS\d{2,3}) · (.*?)\n(.*?)(?=^## P|\Z)', t, re.S | re.M):
-        if m[1][:5] > 'P3C05': continue          # Films 3A, 3B are still the old design
+        if m[1][:5] > 'P3C08': continue          # Film 3B is still the old design
         body = m[3]; g = lambda k: (re.search(rf'\*\*{k}:\*\* *(.*)', body) or [None, ''])[1]
         sp = scene_span(g('CE'))
         if not sp: bad(f'{m[1]}: no CE range'); continue
         shots = [cells(l) for l in body.split('\n') if re.match(r'\| \d', l)]
         ids = set(LOOK_RE.findall(g('CAST') + ' ' + ' '.join(c[3] for c in shots if len(c) > 3))) & set(looks)
         seq = next((s for s, v in seqs.items() if v['a'] <= sp[0] <= v['b'] and s != 'B01'), None)
-        c2a = re.search(r'Screenplay: `([CE]\d\d)', body)
-        if c2a: seq = c2a[1]                    # Films 2A, 2B name their screenplay scene
+        c2a = re.search(r'Screenplay: `([CEF]\d\d)', body)
+        if c2a: seq = c2a[1]                    # Films 2A, 2B, 3A name their screenplay scene
         elif m[1] == 'P1C01S01': seq = 'A01'    # the invocation, 1.1.0
         elif not seq: seq = last                # a memory told inside the running sequence
         last = seq

@@ -2,7 +2,7 @@
 
 Har character look ki **pehli approved sheet** ko us character ki baaki sheets mein face-reference banaiye (00_PRODUCTION_WORKFLOW.md niyam 2–3). Ek bhi sheet badli to uske saare clips dobara.
 
-**43 character / group sheets · 8 extras · 0 creatures · 21 location plates**
+**44 character / group sheets · 8 extras · 2 creatures · 21 location plates**
 
 
 ### `SHK_B` — शकुनि (सौबल) · Saubala · 43–75
@@ -19,7 +19,7 @@ the new hall Dhṛtarāṣṭra ordered: a thousand pillars worked with gold and
 ```
 
 ### `LOC_KURU_PLAIN` — location plate
-Trailer: TRL01S01-04, TRL01S01-05, TRL01S05-02, TRL01S05-03, TRL01S05-04, TRL01S05-05, TRL01S05-07, TRL01S05-08, TRL01S05-09, TRL01S05-10, TRL01S05-11, TRL01S05-12, TRL01S05-13, TRL01S05-14, TRL01S06-01, TRL01S06-02, TRL01S06-03, TRL01S06-04, TRL01S06-05, TRL01S06-06, TRL01S06-07
+Trailer: TRL01S01-04, TRL01S01-05, TRL01S05-02, TRL01S05-03, TRL01S05-04, TRL01S05-05, TRL01S05-07, TRL01S05-08, TRL01S05-09, TRL01S05-10, TRL01S05-11, TRL01S06-01, TRL01S06-02, TRL01S06-03, TRL01S06-04, TRL01S06-05, TRL01S06-06, TRL01S06-07
 ```text
 an endless flat plain of red-brown earth beside the small Hiraṇvatī river, scattered thorn trees, two vast armies of chariots, elephants and infantry facing each other across an empty strip, forests of banner poles, dust
 ```
@@ -399,21 +399,21 @@ Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glow
 ```
 
 ### `DUR_E` — दुर्योधन (सुयोधन) · War · ~54
-Trailer: TRL01S05-03, TRL01S05-15
+Trailer: TRL01S05-03
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: tall, massively built mace-fighter with heavy shoulders and very thick powerful thighs, handsome hard face, thick black moustache, proud raised chin, hooded intense eyes, a sneer that turns into a laugh; bronze-scaled armour, huge iron mace on the shoulder, jewelled elephant banner with hundreds of bells. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 
 ### `KRS_C` — कृष्ण वासुदेव · Pārthasārathi (charioteer) · ~53
-Trailer: TRL01S05-04, TRL01S05-14, TRL01S06-02, TRL01S06-03
+Trailer: TRL01S05-04, TRL01S05-13, TRL01S06-02, TRL01S06-03
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: lean medium-tall man with sapphire-dark skin, long almond eyes with a faint permanent half-smile, fine straight nose, full lips, smooth calm brow, black curling shoulder-length hair; black curls tied back, dust on cheekbones, yellow silk girded tight for driving, light leather-and-bronze cuirass, leather wrist guards, white leather reins, braided whip; Pāñcajanya (white seashell conch) at the belt. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 
 ### `ARJ_H` — अर्जुन · Kirīṭī (war) · ~53
-Trailer: TRL01S05-04, TRL01S05-14, TRL01S06-01, TRL01S06-02, TRL01S06-04, TRL01S06-05, TRL01S06-06
+Trailer: TRL01S05-04, TRL01S05-13, TRL01S05-14, TRL01S06-01, TRL01S06-02, TRL01S06-04, TRL01S06-05, TRL01S06-06
 ```text
 photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: dark-skinned (śyāma) lean man with high lion-like shoulders and long arms, long lotus-shaped eyes with intense focus, sharp straight nose, firm jaw; hard bowstring calluses and thin scars on both forearms; short beard with first grey at the temples, white cloth tied over the hair under the gold diadem, bronze-scaled armour over quilted cotton, two great quivers, Gāṇḍīva; Devadatta conch. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
@@ -447,10 +447,22 @@ photoreal character reference sheet, 65mm large-format film still look, Iron Age
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 
-### `KRN_E` — कर्ण (वसुषेण, वैकर्तन) · Virāṭa's plain · ~58
-Trailer: TRL01S05-13
+### `CR_HORSE_WHITE_ARJUNA` — creature
+Trailer: TRL01S05-12, TRL01S05-13
 ```text
-photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: very tall lion-built man (broad chest, narrow waist), warm golden-bronze skin with a natural sheen, large wide eyes, straight heavy brows, strong square jaw, calm proud mouth, long wavy dark hair; beard, hair bound under a bronze helmet-band, ordinary bronze-scaled armour, quiver, a great bow; banner of a golden elephant-girth rope. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Creature sheet: four silver-white horses with golden garlands, like white clouds, swift.
+```
+
+### `LOC_KARNA_GROUND` — location plate
+Trailer: TRL01S05-12, TRL01S05-13, TRL01S05-14
+```text
+one open piece of the plain of Kurukṣetra toward its western edge, red-brown earth turned dark by two days of wheels; nothing grows on it and nothing stands on it but one car with a wheel sunk to the axle; the armies are two dark lines far to the left and to the right, the whole western sky is open
+```
+
+### `KRN_W` — कर्ण (वसुषेण, वैकर्तन) · Vaikartana armed (the war) · ~59
+Trailer: TRL01S05-13, TRL01S05-14
+```text
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: very tall lion-built man (broad chest, narrow waist), warm golden-bronze skin with a natural sheen, large wide eyes, straight heavy brows, strong square jaw, calm proud mouth, long wavy dark hair; short beard, a polished gold helmet bright as the sun, a bright gold coat of mail set with jewels, its laces and edges clearly visible, over white cloth, plain round earrings of refined gold, a garland of fresh flowers over the mail, two quivers at the back and many more on the car, a great bow; white horses in gold harness, a banner dark as a blue lotus with a golden elephant-girth rope. layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 
@@ -461,10 +473,17 @@ photoreal character reference sheet, 65mm large-format film still look, Iron Age
 Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 
-### `LOC_DVAIPAYANA_LAKE` — location plate
+### `CR_HORSE_KARNA` — creature
+Trailer: TRL01S05-13
+```text
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Creature sheet: four horses white like pale clouds, well fed, freshly bathed, in harness of bright gold; killed on the fourteenth day.
+```
+
+### `DUR_G` — दुर्योधन (सुयोधन) · In his enemy's gold · ~54
 Trailer: TRL01S05-15
 ```text
-a forest lake with tall reed banks and a muddy shore, its surface unnaturally still and hard-looking where Duryodhana has "stiffened" the water, hunters' tracks in the mud
+photoreal character reference sheet, 65mm large-format film still look, Iron Age India c. 1000 BCE (hand-loom cotton, wild silk, deerskin, bark cloth, bronze and iron, gold worked by hand), real skin texture with pores, natural soft studio light, plain mid-grey seamless background. Subject: tall, massively built mace-fighter with heavy shoulders and very thick powerful thighs, handsome hard face, thick black moustache, proud raised chin, hooded intense eyes, a sneer that turns into a laugh; moustache with grey, wet hair tied up tight under a fine helmet worked with gold, a bright many-patterned coat of gold mail a hand too narrow for him, one black cloth, the mace of dark mountain-iron with gold rings; "like the golden king of mountains". layout: full-body front, three-quarter, profile and back views in one row; below them head close-ups with neutral, rage and grief expressions; identical face, body and costume in every view.
+Avoid: text, captions, watermark, logo, modern clothing, plastic jewellery, glowing aura, halo, fantasy armour.
 ```
 
 ### `LOC_SAMANTAPANCHAKA` — location plate

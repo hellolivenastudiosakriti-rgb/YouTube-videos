@@ -265,7 +265,7 @@
 
 ## P3C06S10 · EXT. KURUKṢETRA — FORENOON, DAY SIXTEEN: A SEAT FULL OF STARS · ⏱ 1:00
 - **LOC:** LOC_KURU_PLAIN (forenoon, day sixteen)
-- **CAST:** SYK_A, X_SOLDIER_PANDAVA, BHM_H, CR_ELEPHANT_BHIMA, CR_ELEPHANT_WAR, X_KING, NAK_H, DUR_E, YUD_H, UPP_PRA, SKH_B, ASW_B, X_CHARIOTEER
+- **CAST:** SYK_A, X_SOLDIER_PANDAVA, BHM_H, CR_ELEPHANT_BHIMA, CR_ELEPHANT_WAR, X_KING, NAK_H, DUR_E, YUD_H, UPP_PRA, SKH_B, ASW_B, X_CHARIOTEER, X_SOUTH_FOOT
 - **CE:** 8.8.1–45; 8.9.1–35; 8.10.1–36; 8.11.1–41. NOT CE: nothing added beyond the [BRIDGE] and [DESIGN] notes of the screenplay. Screenplay: `F04.2` “तारों वाला हौदा”
 - **HOOK:** Haathi ke girne se pehle hi Bhīma zameen par khade hain.
 - **MUSIC:** MUS_P3C06_E, a southern drum, and men who laugh
@@ -275,8 +275,8 @@
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
 | 01 | 4 | T2V | X_SOLDIER_PANDAVA | the clash, only as shadows on the other side of the dust | (8.8.1–13) | — | SFX_AMB_BATTLE_NEAR |
-| 02 | 3 | T2V | SYK_A | and from behind his car somebody sings | (8.8.14) | — | MUS_P3C06_E |
-| 03 | 7 | T2V | X_SOLDIER_PANDAVA | men of the south, tall, broad, fine-looking: crowns of flowers, red teeth, cloth of all colours, sweet powder; sword at the hip, noose in the hand; they come laughing, and do not leave each other's side | (8.8.15–20) | — | laughter in time |
+| 02 | 3 | T2V | SYK_A, X_SOUTH_FOOT | and from behind his car somebody sings | (8.8.14) | — | MUS_P3C06_E |
+| 03 | 7 | T2V | X_SOUTH_FOOT | men of the south, tall, broad, fine-looking: crowns of flowers, red teeth, cloth of all colours, sweet powder; sword at the hip, noose in the hand; they come laughing, and do not leave each other's side | (8.8.15–20) | — | laughter in time |
 | 04 | 6 | T2V | BHM_H, CR_ELEPHANT_BHIMA | a hill gets up among them; the iron seat set with jewels, in the sun: **an autumn sky with stars in it** | (8.8.21–24) | — | SFX_ELEPHANT_TRUMPET |
 | 05 | 6 | T2V | BHM_H, X_KING, CR_ELEPHANT_WAR | another hill comes; they meet before the sun, and for a moment the sun is gone; two clouds; two trunks, wrestling | (8.8.25–40) | — | two weights |
 | 06 | 6 | ING | BHM_H, CR_ELEPHANT_BHIMA | an arrow; the elephant shivers; **before it falls he stands on the ground**; the mace goes round once; the other hill sits down | (8.8.41–43) | — | SFX_ELEPHANT_FALL |
@@ -436,7 +436,7 @@
 
 ## P3C06S16 · EXT. KURUKṢETRA — NOON, DAY SIXTEEN: THE BROKEN ORNAMENT · ⏱ 0:45
 - **LOC:** LOC_KURU_PLAIN (noon, day sixteen)
-- **CAST:** X_KING, ASW_B, CR_ELEPHANT_WAR, DUR_E, KRN_W, X_SOLDIER_KURU
+- **CAST:** PNY_A, ASW_B, CR_ELEPHANT_WAR, DUR_E, KRN_W, X_SOLDIER_KURU
 - **CE:** 8.15.1–43; 8.16.1–38 ("King with eyes like lotus petals, … as you rain arrows on your enemies I see no hero who is a match for you in battle but me. … Fight with me alone, as Andhaka with Tryambaka" 8.15.13ab, 15, 18cd). NOT CE: nothing added beyond the [BRIDGE] and [DESIGN] notes of the screenplay. Screenplay: `F07.1` “टूटा गहना”
 - **HOOK:** Uske sir ka gehna toot-ta hai. Haath seedha uske neeche kuch tatolta hai.
 - **MUSIC:** a small bell, once, when it breaks
@@ -445,11 +445,11 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 4 | T2V | X_KING | a king who cannot bear to be compared with anybody; alone in a wheel of enemies, and glad | (8.15.1–10) | — | — |
+| 01 | 4 | T2V | PNY_A | a king who cannot bear to be compared with anybody; alone in a wheel of enemies, and glad | (8.15.1–10) | — | — |
 | 02 | 4 | F2V | ASW_B | he comes without hurry, as if he danced, and smiles; on his head jewels, gold, pearls, a garland | (8.15.11–12) | — | — |
 | 03 | 7×2 | F2V | ASW_B | — | (8.15.13, 15, 18) | L01 | — |
-| 04 | 5 | ING | X_KING, ASW_B | **so be it; strike**; as many weapons as eight carts with eight oxen each could carry are in the air within a part of an hour; a flag with a mountain falls | (8.15.14–33) | — | SFX_ARROW_VOLLEY |
-| 05 | 5 | T2V | X_KING, CR_ELEPHANT_WAR | he spares him: he likes this fight; a masterless elephant comes, and the king is up, like a lion on a hill; a lance like a ray of the sun: **take that!** | (8.15.34–36) | — | SFX_ELEPHANT_TRUMPET |
+| 04 | 5 | ING | PNY_A, ASW_B | **so be it; strike**; as many weapons as eight carts with eight oxen each could carry are in the air within a part of an hour; a flag with a mountain falls | (8.15.14–33) | — | SFX_ARROW_VOLLEY |
+| 05 | 5 | T2V | PNY_A, CR_ELEPHANT_WAR | he spares him: he likes this fight; a masterless elephant comes, and the king is up, like a lion on a hill; a lance like a ray of the sun: **take that!** | (8.15.34–36) | — | SFX_ELEPHANT_TRUMPET |
 | 06 | 4 | INS | ASW_B | it strikes the ornament of his head: jewel, diamond, gold, cloth, garland, pearls, all in the air at once, and then in the dust | (8.15.37–38) | — | SFX_CROWN_FALL; a bell |
 | 07 | 4 | F2V | ASW_B | [DESIGN] his hand goes to his bare hair: not for the ornament; it feels for something **under** it; it stays there and covers it | (bridge) | — | silence |
 | 08 | 2 | T2V | CR_ELEPHANT_WAR | fourteen arrows; a flag goes down behind an elephant | (8.15.39–43) | — | SFX_ARROW_WHISTLE |
@@ -462,7 +462,7 @@
 
 ## P3C06S17 · EXT. KURUKṢETRA — EARLY AFTERNOON, DAY SIXTEEN: A BOW ROUND A BROTHER'S NECK · ⏱ 1:25
 - **LOC:** LOC_KURU_PLAIN (early afternoon, day sixteen)
-- **CAST:** SAH_H, DUH_C, NAK_H, KRN_W, X_SOLDIER_KURU, X_SOLDIER_PANDAVA
+- **CAST:** SAH_H, DUH_C, NAK_H, KRN_W, X_SOLDIER_KURU, X_SOLDIER_PANDAVA, X_KALINGA
 - **CE:** 8.17.1–92, 94 ("After so long the gods look on me with a kind eye, since you, sinner, have come before my eyes in battle. You are the root of these misfortunes, of the hatred and the quarrel; by your fault the Kurus have met one another and wasted away. Today, when I have killed you, my work will be done and my fever gone" 8.17.49cd, 50, 51; "Strike, child; let us see your manhood. First do a deed in battle, hero, and then boast" 8.17.53; "Do not fight with your elders, Pāṇḍava, nor with the strong. Fight with your equals, child. Do not be ashamed, Pāṇḍava. Go home, son of Mādrī, or go where Kṛṣṇa and Phalguna are" 8.17.94). NOT CE: nothing added beyond the [BRIDGE] and [DESIGN] notes of the screenplay. Screenplay: `F07.2` “भाई के गले में धनुष”
 - **HOOK:** Woh jaanta hai yeh kaun hai. Jise dhanush pehnaya gaya, woh nahi jaanta.
 - **MUSIC:** drums that stop when the armies stop; then one long note of a string that nobody plucks
@@ -471,7 +471,7 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 4 | T2V | SAH_H, DUH_C | a wall of elephants breaks; a man is thrown down, his driver flees with him; an army like an ant-hill that somebody has kicked | (8.17.1–47) | — | SFX_AMB_BATTLE_NEAR |
+| 01 | 4 | T2V | SAH_H, DUH_C, X_KALINGA | a wall of elephants breaks; a man is thrown down, his driver flees with him; an army like an ant-hill that somebody has kicked | (8.17.1–47) | — | SFX_AMB_BATTLE_NEAR |
 | 02 | 4 | T2V | NAK_H, KRN_W | at full speed; a white flag stands in his way; he laughs | (8.17.48) | — | SFX_CHARIOT_ROLL |
 | 03 | 7×3 | F2V | NAK_H | — | (8.17.49–51) | L01 | — |
 | 04 | 3 | F2V | KRN_W, NAK_H | he ought to answer; for a moment he only looks: a fine face, and on its brow a line that is on another brow too | (8.17.52) | — | — |
@@ -1048,7 +1048,7 @@
 
 ## P3C06S39 · EXT. WHERE KARṆA FELL; memory THE LONELY PASTURE — MORNING: A BELL THAT STOPPED · ⏱ 1:05
 - **LOC:** LOC_KARNA_GROUND; memory LOC_CALF_PASTURE
-- **CAST:** KRN_W, SHL_B, KRN_R, X_BRAHMIN
+- **CAST:** KRN_W, SHL_B, KRN_R, CBR_A, CR_HOMA_CALF
 - **CE:** 8.29.19–37 ("I shall throw at Pārtha, with my mind, the Brahmā weapon that none can beat. Not even from that would he be freed in battle, if my wheel does not fall today into uneven ground. … "May your wheel fall into a pit", a brāhmaṇa said to me, "when, fighting in battle, you have come to the one danger."" 8.29.27, 31; "I went on begging with all my might, for I had done wrong; and then he told me: "What I have said, charioteer, will be so, and not otherwise."" 8.29.37). NOT CE: nothing added beyond the [BRIDGE] and [DESIGN] notes of the screenplay. Screenplay: `F14.2` “एक घंटी, जो बंद हो गई”
 - **HOOK:** Ghaas mein ek chhoti ghanti: tan, tan. Aur phir nahi.
 - **MUSIC:** none; a small bronze bell
@@ -1059,11 +1059,11 @@
 | 01 | 5 | F2V | SHL_B, KRN_W | the old man looks at him as if for the first time since this morning | (8.29.19–21) | — | — |
 | 02 | 4 | INS | SHL_B, KRN_W | **friendship comes from walking seven steps together**; and both begin to count hoofbeats | (8.29.22–26) | — | SFX_HOOVES_GROUND, seven |
 | 03 | 6×3 | F2V | KRN_W, SHL_B | — | (8.29.27, 31) | L01 | — |
-| 04 | 6 | T2V | KRN_R | [memory] long grass, nobody; a small bell somewhere near, walking: ting, ting | (8.29.28–30) | — | the bell |
+| 04 | 6 | T2V | CR_HOMA_CALF | [memory] long grass, nobody; far off, at its edge, something small and white; a small bell, walking: ting, ting | (8.29.28–30) | — | the bell |
 | 05 | 5 | F2V | KRN_R | [memory] a young man, not thinking of anything, draws a string, and lets it go at nothing, at grass | (8.29.32) | — | SFX_BOW_RELEASE; ting |
 | 06 | 5 | F2V | KRN_R | [memory] **no bell**; his face; the wind shuts the grass; nothing is seen | (8.29.33) | — | silence |
-| 07 | 6 | T2V | X_BRAHMIN, KRN_R | [memory] a thin man, an empty rope in his hand; before him the same young man, hands joined; and behind him, as far as the sky: elephants, a thousand black cows with white calves, a furnished house: **all I had** | (8.29.34–36) | — | cows, far |
-| 08 | 6 | INS | X_BRAHMIN | [memory] he does not look at any of it; he looks at the rope | (8.29.36) | — | — |
+| 07 | 6 | T2V | CBR_A, KRN_R | [memory] a thin man, an empty rope in his hand; before him the same young man, hands joined; and behind him, as far as the sky: elephants, a thousand black cows with white calves, a furnished house: **all I had** | (8.29.34–36) | — | cows, far |
+| 08 | 6 | INS | CBR_A | [memory] he does not look at any of it; he looks at the rope | (8.29.36) | — | — |
 | 09 | 5×2 | F2V | KRN_W | — | (8.29.37) | L02 | — |
 
 **DIALOGUE**
@@ -1965,7 +1965,7 @@
 
 ## P3C06S74 · EXT. THE PĀṆḌAVA CAMP, BEFORE THE KING'S TENT — AFTERNOON, DAY SEVENTEEN: SWEAT · ⏱ 1:00
 - **LOC:** LOC_HIRANVATI_CAMP (BEFORE THE KING'S TENT, afternoon, day seventeen)
-- **CAST:** X_CHARIOTEER, YUD_BD, ARJ_H, KRS_C, CR_HORSE_WHITE_ARJUNA
+- **CAST:** DRK_A, YUD_BD, ARJ_H, KRS_C, CR_HORSE_WHITE_ARJUNA
 - **CE:** 8.50.35–65 ("But I must tell you what is wholesome for you, Pāṇḍava: do not think little of Karṇa. Karṇa is strong, bold, master of weapons, a great car-warrior, skilled, a fighter of many ways, who knows place and time" 8.50.57, 58; "By all, even by the gods with Vāsava, Rādheya is not to be killed, except by you: such is my mind. Kill the son of the charioteer today" 8.50.62). NOT CE: nothing added beyond the [BRIDGE] and [DESIGN] notes of the screenplay. Screenplay: `F27.1` “पसीना”
 - **HOOK:** Arjuna haath pochhta hai. Haath phir bheeg jaata hai. Kṛṣṇa bina mude jaante hain.
 - **MUSIC:** MUS_P3C06_N, low skins, four to the bar; they stop when he sees his own hand
@@ -1973,7 +1973,7 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 5 | T2V | X_CHARIOTEER, CR_HORSE_WHITE_ARJUNA | the flap opens: light, dust, noise; horses that have rolled on the ground and are fresh; a car with a tiger's skin is harnessed | (8.50.35–38) | — | MUS_P3C06_N |
+| 01 | 5 | T2V | DRK_A, CR_HORSE_WHITE_ARJUNA | the flap opens: light, dust, noise; horses that have rolled on the ground and are fresh; a car with a tiger's skin is harnessed | (8.50.35–38) | — | MUS_P3C06_N |
 | 02 | 5 | T2V | YUD_BD, ARJ_H, KRS_C | one hand lifted in a doorway; one man climbs up, one takes the reins | (8.50.39–41) | — | SFX_CHARIOT_ROLL |
 | 03 | 6 | T2V | CR_HORSE_WHITE_ARJUNA, ARJ_H, KRS_C | washed quarters of the sky; blue jays and cranes go round them; vultures ahead, who know their meal | (8.50.42–46) | — | birds, in a hurry |
 | 04 | 8 | INS | ARJ_H | [LOCKED: 85 mm] the hand with an arrow in its lines: **it is wet**; brow, throat, much sweat | (8.50.47) | — | the skins stop |
@@ -2067,7 +2067,7 @@
 
 ## P3C06S78 · EXT. WHERE KARṆA FELL, BHĪMA'S CAR — AFTERNOON, DAY SEVENTEEN: COUNTING · ⏱ 1:15
 - **LOC:** LOC_KARNA_GROUND (BHĪMA'S CAR, afternoon, day seventeen)
-- **CAST:** BHM_H, X_CHARIOTEER
+- **CAST:** BHM_H, VSK_A
 - **CE:** 8.54.1–19 ("Charioteer, tell apart the others' cars and banners from our own. When I fight I know nothing. Let me not cover our own army with arrows" 8.54.10cdef; "The king is hurt, and the Diademed one has not come; I have come into many pains, charioteer. This is my pain, that the Dharma king left me and went, in the midst of enemies. I do not know if he lives or does not live, nor Bībhatsu" 8.54.11cd, 12; "Look over all the quivers: how much of my arrows would be left in my car? What kinds, and how many of each? Find it out clearly, and tell me, charioteer" 8.54.14; "Sixty thousand arrows, hero; razors and broad-heads, ten thousand each; of iron arrows two thousand; and of pradaras three thousand, son of Pṛthā. … Knowing this, let go, by thousands even; and you have the mace, the sword, your arms for wealth" 8.54.15, 16cd). NOT CE: nothing added beyond the [BRIDGE] and [DESIGN] notes of the screenplay. Screenplay: `F28.2` “गिनती”
 - **HOOK:** Bhīma rath ulat raha hai aur beech mein kehta hai: "Raja ghaayal hain, main bahut dukhi hoon."
 - **MUSIC:** MUS_P3C06_O, two sticks on the rail of a car
@@ -2077,26 +2077,26 @@
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
 | 01 | 6 | T2V | BHM_H | alone; they climb at him from all sides, like birds at a tree in flower; he shakes them off | (8.54.1–5) | — | MUS_P3C06_O |
-| 02 | 4 | F2V | X_CHARIOTEER | a driver, his head between his shoulders | (8.54.6–9) | — | SFX_ARROW_WHISTLE |
-| 03 | 6×2 | F2V | BHM_H, X_CHARIOTEER | — | (8.54.10) | L01 | MUS_P3C06_O |
+| 02 | 4 | F2V | VSK_A | a driver, his head between his shoulders | (8.54.6–9) | — | SFX_ARROW_WHISTLE |
+| 03 | 6×2 | F2V | BHM_H, VSK_A | — | (8.54.10) | L01 | MUS_P3C06_O |
 | 04 | 5 | ING | BHM_H | he turns over a car; then another; and then, his back turned: | (bridge) | — | SFX_CHARIOT_CRASH |
-| 05 | 5×3 | F2V | BHM_H, X_CHARIOTEER | — | (8.54.11–12) | L02 | the sticks stop |
-| 06 | 5 | F2V | X_CHARIOTEER, BHM_H | he looks at that broad back; what shall he say; the other sniffs, and takes up his mace | (8.54.13) | — | — |
+| 05 | 5×3 | F2V | BHM_H, VSK_A | — | (8.54.11–12) | L02 | the sticks stop |
+| 06 | 5 | F2V | VSK_A, BHM_H | he looks at that broad back; what shall he say; the other sniffs, and takes up his mace | (8.54.13) | — | — |
 | 07 | 8 | F2V | BHM_H | — | (8.54.14) | L03 | MUS_P3C06_O |
-| 08 | 5 | F2V | X_CHARIOTEER | and he really counts; reins in his teeth, a finger along the quivers; a spear flies over his head, and he goes on from the same number | (bridge) | — | SFX_SPEAR_THROW |
-| 09 | 5×3 | F2V | X_CHARIOTEER, BHM_H | — | (8.54.15–16) | L04 | — |
+| 08 | 5 | F2V | VSK_A | and he really counts; reins in his teeth, a finger along the quivers; a spear flies over his head, and he goes on from the same number | (bridge) | — | SFX_SPEAR_THROW |
+| 09 | 5×3 | F2V | VSK_A, BHM_H | — | (8.54.15–16) | L04 | — |
 
 **DIALOGUE**
 - L01 · BHM_H · VOX_06 · [a shout over his shoulder] सूत, पहचानते रहो, रथ और झंडे दूसरों के हैं या अपने। लड़ते समय मुझे कुछ पता नहीं चलता; कहीं मैं अपनी ही सेना को बाणों से न ढक दूँ। {CE 8.54.10cdef}
 - L02 · BHM_H · VOX_06 · [another voice altogether, his back to him] राजा घायल हैं, और किरीटी नहीं आया; सूत, मैं बहुत दुखों में पड़ा हूँ। दुख यह है, सारथि, कि धर्मराज मुझे शत्रुओं के बीच छोड़कर चले गए। वे जीते हैं या नहीं जीते, मैं नहीं जानता; न बीभत्सु को जानता हूँ। {CE 8.54.11cd, 12}
 - L03 · BHM_H · VOX_06 · [rough; practical] सारे तरकश देख लो: मेरे रथ में कितने बाण बचे होंगे? किस जाति के, और कितने-कितने? ठीक से जानकर मुझे बताओ, सूत। {CE 8.54.14}
-- L04 · X_CHARIOTEER · VOX_U103 · [with the reins in his teeth; a proud bookkeeper] साठ हज़ार बाण हैं, वीर; क्षुर और भल्ल दस-दस हज़ार; नाराच दो हज़ार, और प्रदर तीन हज़ार, पार्थ। … यह जानकर हज़ारों छोड़िए; और गदा, तलवार और बाँहों का धन तो आपके पास है ही। {CE 8.54.15, 16cd}
+- L04 · VSK_A · VOX_U103 · [with the reins in his teeth; a proud bookkeeper] साठ हज़ार बाण हैं, वीर; क्षुर और भल्ल दस-दस हज़ार; नाराच दो हज़ार, और प्रदर तीन हज़ार, पार्थ। … यह जानकर हज़ारों छोड़िए; और गदा, तलवार और बाँहों का धन तो आपके पास है ही। {CE 8.54.15, 16cd}
 
 ---
 
 ## P3C06S79 · EXT. WHERE KARṆA FELL, BHĪMA'S CAR — AFTERNOON, DAY SEVENTEEN: FOURTEEN VILLAGES · ⏱ 1:00
 - **LOC:** LOC_KARNA_GROUND (BHĪMA'S CAR, afternoon, day seventeen)
-- **CAST:** BHM_H, X_CHARIOTEER, ARJ_H, KRS_C, CR_HORSE_WHITE_ARJUNA, CR_ELEPHANT_WAR
+- **CAST:** BHM_H, VSK_A, ARJ_H, KRS_C, CR_HORSE_WHITE_ARJUNA, CR_ELEPHANT_WAR
 - **CE:** 8.54.20–29; 8.55.1–42 ("All your wishes are fulfilled, Pāṇḍava: the ape banner is seen in the elephant army! … One sees the ape, looking all round, as he has climbed to the top of Dhanaṁjaya's banner" 8.54.25ab, 26ab; "I give you fourteen of the best villages, charioteer, well pleased with you for telling me dear news, … because you make Arjuna known to me, Viśoka" 8.54.29abd; "Drive the horses quickly" 8.55.1d). NOT CE: nothing added beyond the [BRIDGE] and [DESIGN] notes of the screenplay. Screenplay: `F28.3` “चौदह गाँव”
 - **HOOK:** "Yeh pyaari khabar sunaai, chaudah gaanv tumhare!" Kaunse gaanv? Rajya toh abhi hai hi nahi.
 - **MUSIC:** MUS_P3C06_O; at the white horses the whole brass
@@ -2106,18 +2106,18 @@
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
 | 01 | 5 | T2V | BHM_H, CR_ELEPHANT_WAR | a corner of the other army tears like cloth; elephants run the wrong way: **why are these kings running?** | (8.54.20–22) | — | SFX_ELEPHANT_TRUMPET |
-| 02 | 4 | F2V | X_CHARIOTEER | he stands up on the board, a hand on his brow | (8.54.23–24) | — | — |
-| 03 | 6×2 | F2V | X_CHARIOTEER, BHM_H | — | (8.54.25–26) | L01 | — |
+| 02 | 4 | F2V | VSK_A | he stands up on the board, a hand on his brow | (8.54.23–24) | — | — |
+| 03 | 6×2 | F2V | VSK_A, BHM_H | — | (8.54.25–26) | L01 | — |
 | 04 | 8 | INS | ARJ_H, KRS_C | what he sees, one after another out of the dust: a bow like lightning; a jewel like a sun; a conch like a bright cloud; **and beside the driver, shining, silent: a discus**; it will not be lifted in this war | (8.54.25–28) | — | MUS_P3C06_O swells |
-| 05 | 5×2 | F2V | BHM_H, X_CHARIOTEER | — | (8.54.29) | L02 | — |
-| 06 | 5 | F2V | X_CHARIOTEER, BHM_H | he laughs; which villages? the other laughs too, and wipes his eyes with his elbow | (bridge) | — | two men who laugh |
+| 05 | 5×2 | F2V | BHM_H, VSK_A | — | (8.54.29) | L02 | — |
+| 06 | 5 | F2V | VSK_A, BHM_H | he laughs; which villages? the other laughs too, and wipes his eyes with his elbow | (bridge) | — | two men who laugh |
 | 07 | 2 | F2V | ARJ_H, KRS_C | — | (8.55.1) | L03 | — |
 | 08 | 6 | T2V | CR_HORSE_WHITE_ARJUNA, ARJ_H, KRS_C | four horses the colour of snow and conchs, in nets of pearl and gold, go into an army as a crocodile into the sea | (8.55.2–22) | — | the whole brass |
 | 09 | 4 | F2V | BHM_H | he hears that sound; his face changes; **now nothing stops him** | (8.55.23–30) | — | — |
 | 10 | 4 | T2V | BHM_H, ARJ_H | like the wind, his father, he goes into them; two white flashes in the dust, toward each other | (8.55.31–42) | — | SFX_CHARIOT_ROLL |
 
 **DIALOGUE**
-- L01 · X_CHARIOTEER · VOX_U103 · [his voice breaks for joy] पांडव, आपकी सारी इच्छाएँ पूरी हुईं: हाथियों की सेना में वानर वाला झंडा दिख रहा है! … वह वानर धनंजय के झंडे की चोटी पर चढ़कर चारों ओर देख रहा है। {CE 8.54.25ab, 26ab}
+- L01 · VSK_A · VOX_U103 · [his voice breaks for joy] पांडव, आपकी सारी इच्छाएँ पूरी हुईं: हाथियों की सेना में वानर वाला झंडा दिख रहा है! … वह वानर धनंजय के झंडे की चोटी पर चढ़कर चारों ओर देख रहा है। {CE 8.54.25ab, 26ab}
 - L02 · BHM_H · VOX_06 · [generous, at once, out of nothing] सारथि, यह प्यारी ख़बर सुनाई, इससे मैं बहुत प्रसन्न हूँ: तुम्हें चौदह अच्छे गाँव देता हूँ, और … कि तुमने मुझे अर्जुन को दिखा दिया, विशोक! {CE 8.54.29abd}
 - L03 · ARJ_H · VOX_07 · [short] घोड़ों को जल्दी हाँकिए। {CE 8.55.1d}
 
@@ -2185,7 +2185,7 @@
 
 ## P3C06S82 · EXT. WHERE KARṆA FELL — AFTERNOON, DAY SEVENTEEN: TWO MOUTHS THAT MOVE · ⏱ 1:00
 - **LOC:** LOC_KARNA_GROUND (afternoon, day seventeen)
-- **CAST:** BHM_H, ARJ_H, KRS_C, X_CHARIOTEER, CR_HORSE_WHITE_ARJUNA, X_SOLDIER_KURU
+- **CAST:** BHM_H, ARJ_H, KRS_C, VSK_A, CR_HORSE_WHITE_ARJUNA, X_SOLDIER_KURU
 - **CE:** 8.58.1–28. NOT CE: nothing added beyond the [BRIDGE] and [DESIGN] notes of the screenplay. Screenplay: `F30.1` “दो मुँह, जो हिलते हैं”
 - **HOOK:** Arjuna bhaai se kuch kehta hai. Shor mein ek shabd sunaai nahi deta. Bhīma hans padte hain.
 - **MUSIC:** drums, far
@@ -2199,7 +2199,7 @@
 | 04 | 8 | F2V | ARJ_H, BHM_H | a hand on an elder brother's shoulder; his lips move; **one does not hear a word** | (8.58.21) | — | noise, and no voice |
 | 05 | 8 | F2V | BHM_H, ARJ_H | first stone; then something goes from that face, like a load from a back; he asks something; the other nods: yes | (8.58.21) | — | no voice |
 | 06 | 7 | T2V | BHM_H, ARJ_H | he laughs up at the sky; he takes his brother's head in both hands, and shakes it | (bridge) | — | a laugh, half heard |
-| 07 | 4 | F2V | X_CHARIOTEER | the driver counts something on his fingers: fourteen | (bridge) | — | — |
+| 07 | 4 | F2V | VSK_A | the driver counts something on his fingers: fourteen | (bridge) | — | — |
 | 08 | 6 | T2V | ARJ_H, KRS_C, BHM_H, CR_HORSE_WHITE_ARJUNA | a push, as in childhood; the car drives off, and earth and sky ring with it | (8.58.22) | — | SFX_CHARIOT_ROLL |
 | 09 | 6 | F2V | KRS_C, BHM_H | the driver looks back: he still stands there laughing; alone; then the laugh stops, and he looks ahead | (bridge) | — | — |
 | 10 | 5 | T2V | ARJ_H | far, far off ten cars close round one; ten cars stand still; nobody says a name | (8.58.23–28) | — | SFX_AMB_BATTLE_FAR |
@@ -2230,13 +2230,13 @@
 **DIALOGUE**
 - L01 · KRN_W · VOX_09 · [he says it as one opens a door] डरो मत। मेरे पास आ जाओ। {CE 8.59.41cd}
 - L02 · KRS_C · VOX_13 · [low, to the man behind him] सब कुछ पांचालों से ख़ाली किया जा रहा है। चलो, पार्थ, कर्ण को मार दो। {CE 8.60.10cd}
-- L03 · SNJ_B (V.O.) · VOX_20 · [; he sees boats] कर्ण के सागर में वे डूब रहे थे, जैसे समुद्र में टूटी नाव के व्यापारी; और द्रौपदी के बेटों ने अपने सजे हुए रथों से, जैसे नावों से, अपने मामाओं को निकाल लिया। {CE 8.60.22}
+- L03 · SNJ_B (V.O.) · VOX_20 · [he sees boats] कर्ण के सागर में वे डूब रहे थे, जैसे समुद्र में टूटी नाव के व्यापारी; और द्रौपदी के बेटों ने अपने सजे हुए रथों से, जैसे नावों से, अपने मामाओं को निकाल लिया। {CE 8.60.22}
 
 ---
 
 ## P3C06S84 · EXT. WHERE KARṆA FELL — AFTERNOON, DAY SEVENTEEN: LIFE FOR A STAKE · ⏱ 0:45
 - **LOC:** LOC_KARNA_GROUND (afternoon, day seventeen)
-- **CAST:** DUH_C, BHM_H, X_CHARIOTEER
+- **CAST:** DUH_C, BHM_H, VSK_A
 - **CE:** 8.60.23–33; 8.61.1–4 ("Then the fight of the two was beyond men: they played, with life for the stake" 8.60.30ab). NOT CE: nothing added beyond the [BRIDGE] and [DESIGN] notes of the screenplay. Screenplay: `F30.3` “प्राणों का दाँव”
 - **HOOK:** Duḥśāsana akela aata hai. Bina dare. Ek pal ke liye woh jeet raha hai.
 - **MUSIC:** MUS_P3C06_Q; it stops when a mace flies
@@ -2261,7 +2261,7 @@
 
 ## P3C06S85 · EXT. WHERE KARṆA FELL — AFTERNOON, DAY SEVENTEEN: "THIS IS NO MAN" · ⏱ 1:15
 - **LOC:** LOC_KARNA_GROUND (afternoon, day seventeen)
-- **CAST:** BHM_H, DUH_C, X_SOLDIER_KURU, X_SOLDIER_PANDAVA, X_KING, KRS_C, ARJ_H, X_CHARIOTEER
+- **CAST:** BHM_H, DUH_C, X_SOLDIER_KURU, X_SOLDIER_PANDAVA, X_KING, KRS_C, ARJ_H, VSK_A
 - **CE:** 8.61.5–17 ("This is not a man" 8.61.10d; "Say now, in fury, again: "Cow! Cow!"" 8.61.11ef; "The bed at Pramāṇakoṭi, the meal of poison, the painful bite of snakes, and the burning in the house of lac … these sorrows we know, never any joys, from the bad heart of Dhṛtarāṣṭra and his son, always" 8.61.12, 14). NOT CE: nothing added beyond the [BRIDGE] and [DESIGN] notes of the screenplay. Screenplay: `F30.4` “यह मनुष्य नहीं है”
 - **HOOK:** Aath second. Koi aawaaz nahi. Camera us taraf nahi dekhta; woh dekhne waalon ko dekhta hai.
 - **MUSIC:** none
@@ -2367,7 +2367,7 @@
 | 10 | 4 | T2V | KRN_W, ARJ_H, X_SOLDIER_KURU, X_SOLDIER_PANDAVA | **nobody says anything**; behind them two armies draw up | (bridge) | — | SFX_LEATHER_ARMY |
 
 **DIALOGUE**
-- L01 · SNJ_B (V.O.) · VOX_20 · [; he is astonished himself] दोनों देवताओं के बेटे, देवताओं के बराबर, रूप में भी देवताओं जैसे: उन दोनों पुरुष-सिंहों, कर्ण और धनंजय को, लोगों ने आमने-सामने देखा। {CE 8.63.17}
+- L01 · SNJ_B (V.O.) · VOX_20 · [he is astonished himself] दोनों देवताओं के बेटे, देवताओं के बराबर, रूप में भी देवताओं जैसे: उन दोनों पुरुष-सिंहों, कर्ण और धनंजय को, लोगों ने आमने-सामने देखा। {CE 8.63.17}
 
 ---
 
@@ -2392,7 +2392,7 @@
 | 09 | 5 | T2V | KRN_W, ARJ_H | the ring from above, quite still | (bridge) | — | SFX_DICE_STOP, very far |
 
 **DIALOGUE**
-- L01 · SNJ_B (V.O.) · VOX_20 · [; he has seen both halls] सभा के वही लोग वहाँ थे, और वही देखने वाले थे। … जीत के लिए या हार के लिए, सारा जुआ उन्हीं दोनों पर टिका था। {CE 8.63.26ab, 27ab}
+- L01 · SNJ_B (V.O.) · VOX_20 · [he has seen both halls] सभा के वही लोग वहाँ थे, और वही देखने वाले थे। … जीत के लिए या हार के लिए, सारा जुआ उन्हीं दोनों पर टिका था। {CE 8.63.26ab, 27ab}
 
 ---
 
@@ -2563,11 +2563,11 @@
 - **HOOK:** "Śalya, Karṇa do baar baan nahi chadhaata." Woh sach tha, aur woh galat aadmi ne kaha tha.
 - **MUSIC:** none; white powder makes no sound
 - **AMB:** lightning far off; one car
-- **SFX:** SFX_THUNDER, SFX_COBRA
+- **SFX:** SFX_THUNDER_CLEAR, SFX_COBRA
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 6 | T2V | X_SOLDIER_KURU, KRN_W | an army has stopped a bowshot away; all round, lightning | (8.66.1–2) | — | SFX_THUNDER |
+| 01 | 6 | T2V | X_SOLDIER_KURU, KRN_W | an army has stopped a bowshot away; all round, lightning | (8.66.1–2) | — | SFX_THUNDER_CLEAR |
 | 02 | 6 | F2V | KRN_W | with the weapon that he has from Rāma he puts it out; **he still remembers it** | (8.66.3–4) | — | — |
 | 03 | 8 | INS | KRN_W | a long case; he has touched it once this morning; the lid; **white powder flies up** | (8.66.5) | — | a lid; no sound |
 | 04 | 7 | INS | — | in it, in a sheath of gold, one arrow with a snake's mouth: hidden for years, worshipped for years, for one man only | (8.66.5–6) | — | SFX_COBRA, one breath |
@@ -2746,7 +2746,7 @@
 - **HOOK:** "Ruko" ke baad pehla astra Karṇa ka hai. Baarish hoti hai. Mitti naram hoti hai. Pahiya hilta hai.
 - **MUSIC:** none
 - **AMB:** fire; rain; wind
-- **SFX:** SFX_BRAHMASTRA_SOFT, SFX_FIRE_WALL, SFX_RAIN_SUDDEN
+- **SFX:** SFX_BRAHMASTRA_SOFT, SFX_FIRE_WALL, SFX_RAIN_CLEAR_SKY
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
@@ -2754,7 +2754,7 @@
 | 02 | 8 | F2V | KRN_X | **one hand on the bow, one hand on the wheel**; a shoulder against wood, a string drawn with the teeth; the wheel does not move by a finger | (8.67.8) | — | four horses' breath [F08] |
 | 03 | 5 | T2V | ARJ_WC, KRN_X | the other sends fire: a wall of it | (8.67.9) | — | SFX_FIRE_WALL |
 | 04 | 5 | F2V | KRN_X | he does not let go the wheel; he calls Varuṇa | (8.67.10) | — | — |
-| 05 | 7 | T2V | KRN_X, CR_HORSE_KARNA | **water**; the fire sits down; clouds run in from four sides; dark by day, and rain | (8.67.10) | — | SFX_RAIN_SUDDEN |
+| 05 | 7 | T2V | KRN_X, CR_HORSE_KARNA | **water**; the fire sits down; clouds run in from four sides; dark by day, and rain | (8.67.10) | — | SFX_RAIN_CLEAR_SKY |
 | 06 | 8 | F2V | KRN_X | [DESIGN] his face in the rain, turned up; ten breaths; the earth is getting soft | (bridge) | — | rain |
 | 07 | 4 | INS | — | **the wheel moves**; a very little | (bridge) | — | a wet sound |
 | 08 | 4 | F2V | KRN_X, SHL_B | he has felt it; he looks at his driver | (bridge) | — | — |
@@ -2841,7 +2841,7 @@
 | 07 | 3 | INS | KRN_X | an open hand | (bridge) | — | water |
 
 **DIALOGUE**
-- L01 · SNJ_B (V.O.) · VOX_20 · [; slowly; there is no hurry any more] माँगने वालों ने जब भी माँगा, वह यही बोला: ‘देता हूँ’; यह कभी नहीं: ‘नहीं है’। … उसके पास अपने लिए कुछ नहीं था; ब्राह्मणों को न देने योग्य कुछ नहीं था, अपना जीवन भी नहीं। सदा लोगों का प्यारा, दाता, जिसे देना प्रिय था, वह स्वर्ग चला गया; और आपके बेटों की जीत की आशा, उनका आसरा और उनका कवच साथ ले गया। {CE 8.68.44ab, 45bcd, 46}
+- L01 · SNJ_B (V.O.) · VOX_20 · [slowly; there is no hurry any more] माँगने वालों ने जब भी माँगा, वह यही बोला: ‘देता हूँ’; यह कभी नहीं: ‘नहीं है’। … उसके पास अपने लिए कुछ नहीं था; ब्राह्मणों को न देने योग्य कुछ नहीं था, अपना जीवन भी नहीं। सदा लोगों का प्यारा, दाता, जिसे देना प्रिय था, वह स्वर्ग चला गया; और आपके बेटों की जीत की आशा, उनका आसरा और उनका कवच साथ ले गया। {CE 8.68.44ab, 45bcd, 46}
 
 ---
 
@@ -2896,7 +2896,7 @@
 
 ## P3C06S109 · EXT. WHERE KARṆA FELL — NIGHT, DAY SEVENTEEN: "TODAY I AM KING" · ⏱ 1:00
 - **LOC:** LOC_KARNA_GROUND (night, day seventeen)
-- **CAST:** YUD_BD, KRS_C, ARJ_WC, KRN_X, VRS_A, BHM_H, NAK_H, SAH_H, SYK_A, DHD_B, SKH_B, X_SERVANT
+- **CAST:** YUD_BD, KRS_C, ARJ_WC, KRN_X, VRS_A, BHM_H, NAK_H, SAH_H, SYK_A, DHD_B, SKH_B, X_SERVANT, CR_HORSE_YUDHISHTHIRA
 - **CE:** 8.69.26–39 ("Govinda, today I am king on the earth, with my brothers, guarded by such a lord as you, a hero, one who knows. … By your grace, best of men, our work is done" 8.69.31, 33ab). NOT CE: nothing added beyond the [BRIDGE] and [DESIGN] notes of the screenplay. Screenplay: `F37.2` “आज मैं राजा हूँ”
 - **HOOK:** Yudhiṣṭhira apne sabse bade bhaai ke pairon ke paas khade hokar kehte hain: "Aaj main raja hoon."
 - **MUSIC:** MUS_P3C06_U, one long note that belongs to nobody
@@ -2904,7 +2904,7 @@
 
 | # | SEC | MODE | CAST | CAMERA | ACTION | LINES | SOUND |
 |---|---|---|---|---|---|---|---|
-| 01 | 6 | T2V | YUD_BD, KRS_C, ARJ_WC, X_SERVANT | horses white as ivory with black tails; lamps in many hands; a king, a white sheet over his bandages, one of them on each side of him; they talk | (8.69.26–28) | — | SFX_TORCH; voices |
+| 01 | 6 | T2V | YUD_BD, KRS_C, ARJ_WC, X_SERVANT, CR_HORSE_YUDHISHTHIRA | horses white as ivory with black tails; lamps in many hands; a king, a white sheet over his bandages, one of them on each side of him; they talk | (8.69.26–28) | — | SFX_TORCH; voices |
 | 02 | 6 | T2V | X_SERVANT, KRN_X, VRS_A | the lamps come forward: **him**; close by, a son, a tree full of flowers | (8.69.29–30) | — | the talk stops |
 | 03 | 7 | F2V | YUD_BD, KRN_X | he gets down; so near he has never come to him, but once, today; **on the cloth of his shoulder the mark is still there** | (bridge) | — | silence |
 | 04 | 6×2 | F2V | YUD_BD, KRS_C | — | (8.69.31, 33) | L01 | — |

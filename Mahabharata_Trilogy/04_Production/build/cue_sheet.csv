@@ -747,60 +747,54 @@ P3C05,P3C05S128,MUS_P3C05_E,FLOW,"MUS_P3C05_E, the note of the dream, very low, 
 P3C05,P3C05S130,MUS_P3C04_A,FLOW,"MUS_P3C04_A, the hum of the first morning, one note, under his voice"
 P3C05,P3C05S131,MUS_P3C05_AF,FLOW,"MUS_P3C05_AF, one deep drum, like a step; over it each shot brings its own old sound back"
 P3C05,P3C05S132,MUS_P3C04_A,FLOW,"MUS_P3C04_A, the four notes with which the film began; the fourth is not played"
-P3C06,P3C06S01,MUS_P3C06_A,FLOW,MUS_P3C06_A (THM_KARNA martial)
-P3C06,P3C06S01,THM_KARNA,FLOW,MUS_P3C06_A (THM_KARNA martial)
-P3C06,P3C06S02,MUS_P3C06_B,FLOW,"MUS_P3C06_B (THM_KARNA memory, Paraśurāma motif)"
-P3C06,P3C06S02,THM_KARNA,FLOW,"MUS_P3C06_B (THM_KARNA memory, Paraśurāma motif)"
-P3C06,P3C06S03,MUS_P3C06_C,FLOW,MUS_P3C06_C (THM_DHARMA under strain)
-P3C06,P3C06S03,THM_DHARMA,FLOW,MUS_P3C06_C (THM_DHARMA under strain)
-P3C06,P3C06S04,MUS_P3C06_D,FLOW,MUS_P3C06_D (horror drums)
-P3C06,P3C06S05,MUS_P3C06_E,FLOW,MUS_P3C06_E (THM_MAIN suspended)
-P3C06,P3C06S05,THM_MAIN,FLOW,MUS_P3C06_E (THM_MAIN suspended)
-P3C06,P3C06S06,MUS_P3C06_F,FLOW,"MUS_P3C06_F → MUS_P3C06_G (hiss-like strings, sub-boom)"
-P3C06,P3C06S06,MUS_P3C06_G,FLOW,"MUS_P3C06_F → MUS_P3C06_G (hiss-like strings, sub-boom)"
-P3C06,P3C06S07,MUS_P3C06_H,FLOW,"MUS_P3C06_H (drums only, each question a hit)"
-P3C06,P3C06S08,MUS_P3C06_I,FLOW,"MUS_P3C06_I (THM_KARNA bansuri alone, then silence)"
-P3C06,P3C06S08,THM_KARNA,FLOW,"MUS_P3C06_I (THM_KARNA bansuri alone, then silence)"
-P3C06,P3C06S09,MUS_P3C06_J,FLOW,MUS_P3C06_J (one drone note)
-P3C07,P3C07S01,MUS_P3C07_A,FLOW,MUS_P3C07_A (THM_WAR)
-P3C07,P3C07S01,THM_WAR,FLOW,MUS_P3C07_A (THM_WAR)
-P3C07,P3C07S02,MUS_P3C07_A,FLOW,MUS_P3C07_A (continues); THM_SHAKUNI dry clicks under L01
-P3C07,P3C07S02,THM_SHAKUNI,FLOW,MUS_P3C07_A (continues); THM_SHAKUNI dry clicks under L01
-P3C07,P3C07S03,MUS_P3C07_B,FLOW,"MUS_P3C07_B (low, from shot 05)"
-P3C07,P3C07S04,MUS_P3C07_B,FLOW,MUS_P3C07_B (suspense on water)
-P3C07,P3C07S05,THM_SHAKUNI,FLOW,THM_SHAKUNI (dice texture under Kṛṣṇa's anger) → THM_BHIMA
-P3C07,P3C07S05,THM_BHIMA,FLOW,THM_SHAKUNI (dice texture under Kṛṣṇa's anger) → THM_BHIMA
-P3C07,P3C07S06,MUS_P3C07_C,FLOW,MUS_P3C07_C (THM_BHIMA against THM_DURYODHANA)
-P3C07,P3C07S06,THM_BHIMA,FLOW,MUS_P3C07_C (THM_BHIMA against THM_DURYODHANA)
-P3C07,P3C07S06,THM_DURYODHANA,FLOW,MUS_P3C07_C (THM_BHIMA against THM_DURYODHANA)
-P3C07,P3C07S07,MUS_P3C07_C,FLOW,"MUS_P3C07_C (to the blow, then cut dead)"
-P3C07,P3C07S08,THM_DHARMA,FLOW,none — wind; then THM_DHARMA solo under L04
-P3C07,P3C07S09,MUS_P3C07_D,FLOW,MUS_P3C07_D (angry brass)
-P3C07,P3C07S10,MUS_P3C07_E,FLOW,"MUS_P3C07_E (THM_DURYODHANA as a noble requiem, heavenly voices)"
-P3C07,P3C07S10,THM_DURYODHANA,FLOW,"MUS_P3C07_E (THM_DURYODHANA as a noble requiem, heavenly voices)"
-P3C07,P3C07S11,MUS_P3C07_F,FLOW,MUS_P3C07_F (THM_KALA)
-P3C07,P3C07S11,THM_KALA,FLOW,MUS_P3C07_F (THM_KALA)
-P3C07,P3C07S12,MUS_P3C07_H,FLOW,MUS_P3C07_H (THM_KRISHNA low; one THM_KALA pulse at shot 09)
-P3C07,P3C07S12,THM_KRISHNA,FLOW,MUS_P3C07_H (THM_KRISHNA low; one THM_KALA pulse at shot 09)
-P3C07,P3C07S12,THM_KALA,FLOW,MUS_P3C07_H (THM_KRISHNA low; one THM_KALA pulse at shot 09)
-P3C07,P3C07S13,MUS_P3C07_G,FLOW,MUS_P3C07_G (dark low cue)
-P3C08,P3C08S01,MUS_P3C08_A,SIL,"MUS_P3C08_A (SIL — no music: breath, wings, wind)"
-P3C08,P3C08S02,MUS_P3C08_A,SIL,none (the silence of MUS_P3C08_A continues)
-P3C08,P3C08S03,MUS_P3C08_B,FLOW,MUS_P3C08_B (THM_KALA) from shot 02
-P3C08,P3C08S03,THM_KALA,FLOW,MUS_P3C08_B (THM_KALA) from shot 02
-P3C08,P3C08S04,MUS_P3C08_B,FLOW,MUS_P3C08_B
-P3C08,P3C08S05,MUS_P3C08_A,SIL,MUS_P3C08_A (SIL)
-P3C08,P3C08S06,MUS_P3C08_A,SIL,"MUS_P3C08_A (SIL — breath, cloth, bodies)"
-P3C08,P3C08S07,MUS_P3C08_A,SIL,MUS_P3C08_A (SIL)
-P3C08,P3C08S08,MUS_P3C08_A,SIL,MUS_P3C08_A (SIL)
-P3C08,P3C08S09,MUS_P3C08_C,FLOW,MUS_P3C08_C
-P3C08,P3C08S11,MUS_P3C08_D,FLOW,MUS_P3C08_D (THM_DRAUPADI)
-P3C08,P3C08S11,THM_DRAUPADI,FLOW,MUS_P3C08_D (THM_DRAUPADI)
-P3C08,P3C08S12,THM_KRISHNA,FLOW,THM_KRISHNA (low) under the inlay
-P3C08,P3C08S13,MUS_P3C08_E,FLOW,"MUS_P3C08_E (THM_KALA with choir, two suns)"
-P3C08,P3C08S13,THM_KALA,FLOW,"MUS_P3C08_E (THM_KALA with choir, two suns)"
-P3C08,P3C08S14,MUS_P3C08_F,FLOW,MUS_P3C08_F (judgement cue)
-P3C08,P3C08S15,MUS_P3C08_G,FLOW,MUS_P3C08_G
+P3C06,P3C06S02,MUS_P3C06_A,FLOW,"MUS_P3C06_A, under the title"
+P3C06,P3C06S05,MUS_P3C06_B,FLOW,"MUS_P3C06_B, three low notes under the third guess"
+P3C06,P3C06S08,MUS_P3C06_C,FLOW,"MUS_P3C06_C, two notes, voices of praisers; no music before the water"
+P3C06,P3C06S09,MUS_P3C06_D,FLOW,"MUS_P3C06_D, his conch, one rough note"
+P3C06,P3C06S10,MUS_P3C06_E,FLOW,"MUS_P3C06_E, a southern drum, and men who laugh"
+P3C06,P3C06S23,MUS_P3C06_D,FLOW,"MUS_P3C06_D, breathed into, not blown"
+P3C06,P3C06S28,MUS_P3C06_F,FLOW,"MUS_P3C06_F, the four notes of the arena of film 1A"
+P3C06,P3C06S31,MUS_P3C06_G,FLOW,"MUS_P3C06_G, one held string, very low; nothing that asks for pity"
+P3C06,P3C06S33,MUS_P3C06_H,FLOW,"MUS_P3C06_H, three notes of an army, one more drum with each offer; it stops where nobody answers"
+P3C06,P3C06S35,MUS_P3C06_I,FLOW,"MUS_P3C06_I, one small drum, faster and faster, comic"
+P3C06,P3C06S41,MUS_P3C06_J,FLOW,"MUS_P3C06_J, drums of the array"
+P3C06,P3C06S47,MUS_P3C06_K,FLOW,"MUS_P3C06_K, the song of the unseen cars, thin, beautiful, terrible"
+P3C06,P3C06S48,MUS_P3C06_L,FLOW,"MUS_P3C06_L, Bhīma's low drum; it does not stop until the arrow leaves the string"
+P3C06,P3C06S49,MUS_P3C06_L,FLOW,MUS_P3C06_L; it stops when the string is drawn
+P3C06,P3C06S57,MUS_P3C06_M,FLOW,"MUS_P3C06_M, the wheels are the rhythm"
+P3C06,P3C06S74,MUS_P3C06_N,FLOW,"MUS_P3C06_N, low skins, four to the bar; they stop when he sees his own hand"
+P3C06,P3C06S75,MUS_P3C06_N,FLOW,"MUS_P3C06_N, under it"
+P3C06,P3C06S76,MUS_P3C06_N,FLOW,MUS_P3C06_N; it comes back with the string
+P3C06,P3C06S78,MUS_P3C06_O,FLOW,"MUS_P3C06_O, two sticks on the rail of a car"
+P3C06,P3C06S79,MUS_P3C06_O,FLOW,MUS_P3C06_O; at the white horses the whole brass
+P3C06,P3C06S81,MUS_P3C06_P,FLOW,"MUS_P3C06_P, one low string under the praise; it stops at the last word"
+P3C06,P3C06S83,MUS_P3C06_Q,FLOW,"MUS_P3C06_Q, drums for the sea of Karṇa"
+P3C06,P3C06S84,MUS_P3C06_Q,FLOW,MUS_P3C06_Q; it stops when a mace flies
+P3C06,P3C06S86,MUS_P3C06_R,FLOW,"MUS_P3C06_R, a single low voice without words, from ""मनुष्य का भाव"""
+P3C06,P3C06S87,MUS_P3C06_R,FLOW,MUS_P3C06_R; it breaks off when the tree falls
+P3C06,P3C06S90,MUS_P3C06_S,FLOW,"MUS_P3C06_S, one held note under two voices, very high"
+P3C06,P3C06S93,MUS_P3C06_T,FLOW,"MUS_P3C06_T, drums of both sides"
+P3C06,P3C06S109,MUS_P3C06_U,FLOW,"MUS_P3C06_U, one long note that belongs to nobody"
+P3C07,P3C07S08,MUS_P3C07_A,FLOW,"MUS_P3C07_A, one low string after the third arrow"
+P3C07,P3C07S29,MUS_P3C07_B,FLOW,"MUS_P3C07_B: two stones on a shore, the two notes of the throw of film 1A"
+P3C07,P3C07S30,MUS_P3C07_C,FLOW,"MUS_P3C07_C: one note of the lowest drum, as the glass breaks"
+P3C07,P3C07S33,MUS_P3C07_D,FLOW,"MUS_P3C07_D: one string of a vīṇā, and the river"
+P3C07,P3C07S35,MUS_P3C07_E,FLOW,MUS_P3C07_E: conchs and drums far behind; under them feet in grass
+P3C07,P3C07S47,MUS_P3C07_F,FLOW,"MUS_P3C07_F, a far chord of voices without words and one vīṇā, after the last word"
+P3C07,P3C07S48,MUS_P3C07_G,FLOW,"MUS_P3C07_G: conchs, hard and near, cut off by black"
+P3C08,P3C08S17,MUS_P3C08_A,FLOW,"MUS_P3C08_A, the long low note of the first scene, once, after the breath stops"
+P3C08,P3C08S24,MUS_P3C08_B,FLOW,"MUS_P3C08_B: the lowest drum, once, and the wheels"
+P3C08,P3C08S25,MUS_P3C08_C,FLOW,"MUS_P3C08_C, one high voice of a child, far, without words, from the sea on"
+P3C08,P3C08S26,MUS_P3C08_C,FLOW,MUS_P3C08_C; it stops when the hand closes
+P3C08,P3C08S27,MUS_P3C08_D,FLOW,"MUS_P3C08_D, the theme of the Yādavas, full, for the first time in this film, from the whip on"
+P3C08,P3C08S28,MUS_P3C08_E,FLOW,"MUS_P3C08_E, the seers' recitation as a wordless hum; it stops in the middle"
+P3C08,P3C08S29,MUS_P3C08_F,FLOW,"MUS_P3C08_F, one single high tone from two sides, not quite in tune with itself"
+P3C08,P3C08S30,MUS_P3C08_F,FLOW,MUS_P3C08_F; under it two human breaths
+P3C08,P3C08S31,MUS_P3C08_F,FLOW,MUS_P3C08_F; it falls out of tune when one light goes: now it is one voice
+P3C08,P3C08S32,MUS_P3C08_F,FLOW,"MUS_P3C08_F, one voice"
+P3C08,P3C08S33,MUS_P3C08_G,FLOW,"none; MUS_P3C08_G, three notes of the birth theme of film 1A, at one name"
+P3C08,P3C08S37,MUS_P3C08_H,FLOW,"MUS_P3C08_H, the theme of the birth from the altar (film 1A), one voice, no words, eight bars"
+P3C08,P3C08S38,MUS_P3C08_I,FLOW,"none; under the last sentence nothing; in black one breath, and MUS_P3C08_I"
 P3C09,P3C09S01,MUS_P3C09_A,FLOW,MUS_P3C09_A (short dread cue)
 P3C09,P3C09S02,THM_DRAUPADI,FLOW,THM_DRAUPADI (low) under shots 06–07
 P3C09,P3C09S03,MUS_P3C09_B,FLOW,MUS_P3C09_B (wordless female choir lament)

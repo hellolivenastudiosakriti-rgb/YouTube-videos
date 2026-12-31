@@ -247,6 +247,42 @@ CE verses in the last column are the later places that speak of the moment.
 | P3C05S132-11 | a back of light, four fingers above the earth, going east | SHV_C | **10.6–10.7**: he stands at the gate of the camp, and now he is not before *their* car; 12.330.69–70 |
 | P3C05S132-12 | the lens on the earth; a wheel that cuts the clay | YUD_H | the first sound of Film 3A |
 
+### 2.6 Film 3A: locked for Film 3B and the series
+
+Shoot these with the return in mind. Everything else that is locked inside Film 3A itself (the lamp, the goad and the wheel, the mace seen from above, the hand on a shoulder) stands in §3 and in the last line of each chapter's guard rails.
+
+| SHOT | WHAT IT HOLDS | LOOKS | COMES BACK IN |
+|---|---|---|---|
+| P3C06S60-06 | waking and sleeping, one face: "this world has become Karṇa" | YUD_BD | **12.1.41–42**: the same words when he knows who it was |
+| P3C06S73-06 | a hand on a younger brother's shoulder, without a thought | YUD_BD, ARJ_H | 12.1: whose hand it was that lay on his own |
+| P3C06S88-01 | water falls from both his eyes at once; he does not wipe it | KRN_W | 11.21 (his wife); 12.1 |
+| P3C06S107-10 | a wheel in the earth to its axle; on its rim five marks of clay | — | **11.21.11**; 12.1.43; 12.2–12.3 (the two curses told again, by Nārada) |
+| P3C06S109-06 | two feet, full of dust | KRN_X | **11.27; 12.1.41–42**: "his feet are like Kuntī's feet". The same lens |
+| P3C06S109-07 | brows that draw together, as if a name were on his tongue | YUD_BD | the same two places |
+| P3C06S110-08, 09 | two hands on a floor, the breadth of a hand between them | DHR_C | **15.21.9**: her hand on Kuntī's shoulder, his hand on hers, and so they walk to the forest |
+| P3C07S14-02 | two lions of one house; one looks at the other from above, one second too long | SYK_A, KTV_A | **16.4.16–33**: the quarrel about the sleepers and about Bhūriśravas |
+| P3C07S20-07 | an old hand with silver rings, open, and nothing in it | SHK_B | 11.24.24–25 (Gāndhārī before her brother) |
+| P3C07S32-02, 03 | a man of iron in a courtyard at dawn; hollows of thirteen years | X_SERVANT | **11.11.15–29**: the blind king breaks him. The same figure, the same hollows |
+| P3C07S35-03 | he on foot, and all five on foot round him | DUR_G, YUD_H, BHM_H, ARJ_WC, NAK_H, SAH_H | 11.27 (they walk to the water); 17.1 (they walk for the last time, and a dog) |
+| P3C07S41-03 | he stands; the eyes are open, and there is nobody inside | BHM_H | 11.14.1–18: he himself tells Gāndhārī why he struck so |
+| P3C07S44-06 | fair and dark, a moon and a sun in one sky | KRS_C, BAL_B | 14.65; **16.5** (the elder sits under a tree) |
+| P3C07S49-06 | a car stands one moment more in its own form, and then it is ash | — | 16.7–16.8 (the arrows are used up, the hands have no strength) [DESIGN] |
+| P3C07S51-01 | a hand that used to hold a curtain | X_KURU_RANI | **11.9.9–10; 11.10**: "women whom even the sun had not seen before" |
+| P3C07S52-06, 07 | an old hand in his; he weeps aloud | KRS_B, DHR_C | **11.25.36–42** (her curse, and his smile); 16.6 |
+| P3C08S03-08 | a black feather falls out of an open palm | ASW_B, KRP_B | 11.11 (the three men part); no other place |
+| P3C08S18-09 | a man runs through an empty corridor, both arms raised | SNJ_X | **THE FIRST SHOT OF FILM 3B** (9.1.14–24, held back from this film) |
+| P3C08S23-07 | a bare head, a flake of ash on it | YUD_NM | 12.40 (water on it) |
+| P3C08S25-07 | morning, and the sea; one line of footprints | KRS_B | Series S65; 14.51 (he goes home); **16.3; 16.8** (the sea comes in) |
+| P3C08S26-04, 07 | a discus in wet sand, leaning on nothing | — | Series S65; 16.4.3 (it goes up into the sky, before their eyes) |
+| P3C08S33-03 | twelve dry years on one side, one unborn on the other | VYA_B | **14.65–69** |
+| P3C08S34-06 | both hands go up to his brow, and he takes the jewel off himself | ASW_C | Series S65; 11.11. No later picture of him with it |
+| P3C08S34-09 | he goes into the reeds: to the hips, the shoulders, then only reeds that move | ASW_D | nowhere: **he is never seen again.** In 3B at most reeds that move, once [DESIGN] |
+| P3C08S36-02 | in a jewel five small lights; and then one | DRP_N | 17.2 (she is the first to fall) [DESIGN] |
+| P3C08S36-07 | two hands lay a jewel on a head where water fell once | DRP_N, YUD_NM | 12.40: the second crowning. The CE does not name the jewel there: do not show it unless the Captain wants it |
+| P3C08S37-03 | she gets up alone; ash falls from her dress and shines | DRP_N | 17.2 (the same height of the lens; this time nobody gets up) |
+| P3C08S38-03 | a deer of stars, in the leap; an archer of stars | — | Series S65; 18.3 [DESIGN] |
+| P3C08S38-07 | behind him, very far, on the road from Hāstinapura, women; one; then many | YUD_MN, X_KURU_RANI | **11.10–11.11**: the same road, now from near |
+
 ## 3. Recalls already built: check these pairs together
 
 | RECALL | WHOSE MEMORY | COMES FROM | RULE |
@@ -315,6 +351,50 @@ CE verses in the last column are the later places that speak of the moment.
 | P3C05S121-05, 07, 08 | Yudhiṣṭhira counts | P3C04S75-07, P1C07S13-03, P3C05S29-07 | R1, two seconds each |
 | P3C05S131-01, 02, 03 | Arjuna | P3C05S25-10, P3C05S27-04, P3C05S66-09 | the finished takes, with one figure added: `SHV_C`, from behind |
 | P3C05S132-07 | nobody's: his old hunter | P2C02S09-05 | R1 |
+
+**Film 3A.** The first group are finished shots of the earlier films, cut in; the second are new shots that repeat an older frame.
+
+| RECALL | WHOSE MEMORY | COMES FROM | RULE |
+|---|---|---|---|
+| P3C06S05-10 | Dhṛtarāṣṭra asks for him | P2C06S48-02 | R1, four seconds, sound of feet |
+| P3C06S26-10 | Śalya | P2C07S16-09 | R1, four seconds |
+| P3C06S42-06 | Karṇa; it is his answer | P2C08S03-07 | R1, two seconds: "Come, you shall be king" |
+| P3C06S52-08 | nobody's: the same ground | P2C08S48-09 | R1, four seconds |
+| P3C06S62-06 | Yudhiṣṭhira | P1C02S63-06 | R1, seven seconds, with the finished mix of the voice |
+| P3C06S76-04 | Bhīma | P3C04S78-01 | R1, four seconds |
+| P3C06S98-06 | the snake | P1C06S07-02 | R1, three seconds |
+| P3C07S11-06 | nobody but we | P1C07S32-05 | R1, five seconds: the covered face, then in this film the open one |
+| P3C07S28-04, 07 | Yudhiṣṭhira; then all | P1C07S28-01, P2C07S68-08 | R1, four and two seconds, silence |
+| P3C07S30-06 | Duryodhana, on the shore, hears them clap | P2C04S25-06 | R1, three seconds: his friends struck palms once |
+| P3C07S34-04 | Balarāma | P2C08S19-04 | R1, three seconds |
+| P3C07S35-09 | nobody's | P1C07S01-01 | R1, three seconds |
+| P3C07S40-06 | Bhīma | P1C07S19-02 | R1, three seconds: the first hand that struck a thigh |
+| P3C07S43-04 | Bhīma | P1C07S29-04 | R1, three seconds, with the steps of that dance |
+| P3C07S46-05, 06, 07, 08 | Duryodhana counts; Kṛṣṇa hears | P3C03S11-05, P3C05S112-06, P3C05S89-10, P3C05S64-05 | R1, two seconds each, no sound. **The sun is not among them** (star passage *0364) |
+| P3C07S47-03 | Kṛṣṇa's answer | P3C04S78-01 | R1, two seconds; the second use |
+| P3C08S16-07, 08 | nobody's: Duryodhana speaks of heaven | P2C08S06-05, P2C08S06-07 | R1, two seconds each; the only old pictures of the whole night |
+| P3C06S22-01 | nobody's: the same frame | P3C06S01-04 | the lamp a finger lower |
+| P3C06S89-01 | nobody's: height and lens | P1C07S01-01 | a new shot: the board is two cars |
+| P3C06S95-08 | nobody's: the same strip | P3C06S24-08 | without the row |
+| P3C06S27-05, S30-06, S97-02 | nobody's: one lens, 40 mm | each other | Rudra's bull and horses, Karṇa's horses, Arjuna's horses: knees |
+| P3C06S20-10, S99-01, S100-09 | nobody's: 40 mm, a hand above the ground | each other | Arjuna's wheel first, then Karṇa's |
+| P3C06S46-03, S73-06, P3C07S23-03 | nobody's: 50 mm, chest height, five seconds | each other | three hands on three shoulders; no music, no reason given |
+| P3C06S94-06, S101-04 | nobody's: one frame, seven seconds | each other | two empty hands, and an army that does not know which |
+| P3C06S74-04, S76-07, S81-10 | nobody's: 85 mm | each other | a wet hand, a wiped string, a dry hand whose thumb shakes |
+| P3C06S107-01, P3C07S42-04 | the river | each other | the same bend: it stops; it turns |
+| P3C07S07-08, S37-01 | nobody's: from above | each other | two circles; P3C07S37-01 is also in the trailer |
+| P3C07S26-04, S29-05 | Kṛṣṇa | each other | a pebble kept, a pebble let fall: the sound of dice |
+| P3C07S38-08, S47-06 | nobody's: the same lens | each other | flowers on him twice; the winners look away |
+| P3C08S02-01 | nobody's: the same frame | P1C05S01-01 | a new shot: one watches, two sleep |
+| P3C08S10-04 | nobody's: the same lenses | P3C05S95-01…10 | a new shot: nobody wakes up |
+| P3C08S10-08 | nobody's: lens and distance | P3C05S112-06 | a new shot: the man whose hand it was |
+| P3C08S12-05 | nobody's: angle and distance | P3C04S75-06 | a new shot: his cousin with a wheel |
+| P3C08S26-04 | nobody's: size and colour | P1C03S40-12 | a new shot |
+| P3C08S27-09 | nobody's: the same low angle | P1C06S15-03 | a new shot: he drives himself |
+| P3C08S28-06 | nobody's: lens and distance | P1C03S25-07, 08, 09 | a new shot: the father's reeds, the son's reed |
+| P3C08S36-07 | nobody's: the same lens | P1C04S06-01 | a new shot, dry |
+
+In the 202 minutes of Film 3A, 22 cut-ins bring back 21 finished shots of the earlier films (`P3C04S78-01` twice), for two to seven seconds each: 68 seconds in all. In the night of Parva 10 there are only two (§4F).
 
 In the 202 minutes of Film 2B, 17 finished shots of the earlier films come back as cut-ins (one of them, `P1C07S05-11`, twice), and five of its own.
 
