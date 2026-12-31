@@ -1155,7 +1155,7 @@ How to read a note:
   - the two old men: "The great car-warriors who have gone before … never in any way used this weapon on men" (10.14.16, sense).
 - **HOOK@191 (8):** the reed. Father: to get a ball out of a well for children. Son: this.
 - **SET@192 (10):** the two suns. The second and last 10 of the film. The water boils without a sound; birds fall silent; shadows double.
-- **HOOK@193:** Arjuna's first word goes to the man who has killed his sons.
+- **HOOK@193:** two old men between the lights, and Arjuna's question: "if I draw mine back, he will burn us all" (10.15.3). (His first word, "svasti", went to the man who has killed his sons.) He ends the gesture in F67 (10.15.5–10).
 - **Camera:** no sides. The two lights stand left and right of two thin old men, seen from the river.
 - **Not CE:** a chase; weapons that meet; a voice from the sky.
 

@@ -7,7 +7,7 @@
 - **CE:** 8.58 to 8.61 (123 verses). **Ganguli:** Karṇa Parva, his Sections LXXX to LXXXIII.
 - **Beats from the Story Design:** intensity per minute 6 7 7 9; HOOK@79, HOOK@80, HOOK@81, SET@82.
 - **Speech:** 4 scenes, 7 spoken lines, 117 words: about 21% of the time (8 verses heard in full or in part).
-- **Source of every line:** the BORI e-text, read verse by verse for this draft, with the star passages about *0851 to *0925. Section 4 shows where each verse is used; section 5 lists every spoken line with its verse.
+- **Source of every line:** the BORI e-text, read verse by verse for this draft, with the star passages *0898 to *0952. Section 4 shows where each verse is used; section 5 lists every spoken line with its verse.
 
 ---
 
@@ -189,7 +189,7 @@ Every spoken line with its verse. The Sanskrit gives only the first words of eac
 
 | Passage | What it adds | Why not |
 |---|---|---|
-| about *0851 to *0925 | more names; more words of Bhīma to the crowd | stars |
+| *0898 to *0952 | more names; more words of Bhīma to the crowd | stars |
 | popular versions | the arm torn off; Draupadī brought to the field; her hair washed in blood | not in the CE: she is at Upaplavya (10.11.5) |
 
 ## 7. Every [BRIDGE] and [DESIGN]

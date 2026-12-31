@@ -7,7 +7,7 @@
 - **CE:** 8.55.43–73; 8.56; 8.57 (158 verses). **Ganguli:** Karṇa Parva, his Sections LXXVII to LXXIX.
 - **Beats from the Story Design:** intensity per minute 6 7; HOOK@77, HOOK@78.
 - **Speech:** 2 scenes, 6 spoken lines, 133 words: about 48% of the time (7 verses heard in full or in part).
-- **Source of every line:** the BORI e-text, read verse by verse for this draft, with the star passages about *0816 to *0850. Section 4 shows where each verse is used; section 5 lists every spoken line with its verse.
+- **Source of every line:** the BORI e-text, read verse by verse for this draft, with the star passages *0846 to *0897. Section 4 shows where each verse is used; section 5 lists every spoken line with its verse.
 
 ---
 
@@ -157,7 +157,7 @@ Every spoken line with its verse. The Sanskrit gives only the first words of eac
 
 | Passage | What it adds | Why not |
 |---|---|---|
-| about *0816 to *0850 | more names, more similes | stars |
+| *0846 to *0897 | more names, more similes | stars |
 | popular versions | Śalya goes on mocking to the end; Kṛṣṇa praises Karṇa's shot that moves the car back | the second is not in the CE at all |
 
 ## 7. Every [BRIDGE] and [DESIGN]

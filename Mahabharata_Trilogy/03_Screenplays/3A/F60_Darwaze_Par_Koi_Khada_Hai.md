@@ -31,7 +31,7 @@
 
 | On screen | ID and look | CE marker |
 |---|---|---|
-| Aśvatthāman | look ASW_B; at the end ASW_S | 10.6.2–34; 10.7 |
+| Aśvatthāman | look ASW_B | 10.6.2–34; 10.7 |
 | The being at the gate | CR_GATE_BEING | 10.6.3–17 |
 | Śiva's companions | X_PARISHADA | 10.7.15–49 |
 | Mahādeva | only his voice: SHV_B | 10.7.59–64 |

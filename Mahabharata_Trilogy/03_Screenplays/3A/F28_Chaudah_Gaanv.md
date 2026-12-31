@@ -7,7 +7,7 @@
 - **CE:** 8.53; 8.54; 8.55.1–42 (85 verses). **Ganguli:** Karṇa Parva, his Sections LXXV to LXXVII.
 - **Beats from the Story Design:** intensity per minute 7 4 6; HOOK@74, QUIET@75, HOOK@76.
 - **Speech:** 3 scenes, 7 spoken lines, 188 words: about 45% of the time (10 verses heard in full or in part).
-- **Source of every line:** the BORI e-text, read verse by verse for this draft, with the star passages about *0791 to *0815. Section 4 shows where each verse is used; section 5 lists every spoken line with its verse.
+- **Source of every line:** the BORI e-text, read verse by verse for this draft, with the star passages *0807 to *0845. Section 4 shows where each verse is used; section 5 lists every spoken line with its verse.
 
 ---
 

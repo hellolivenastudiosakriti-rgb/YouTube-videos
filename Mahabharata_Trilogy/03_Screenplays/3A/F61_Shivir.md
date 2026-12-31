@@ -37,7 +37,7 @@
 
 | On screen | ID and look | CE marker |
 |---|---|---|
-| Aśvatthāman | look ASW_S | whole sequence |
+| Aśvatthāman | look ASW_B | whole sequence |
 | Dhṛṣṭadyumna | look DHD_N | 10.8.12–21 |
 | The women of his house | X_DHD_WOMEN | 10.8.22–30 |
 | Uttamaujas; Yudhāmanyu | looks UTM_N; YDM_N | 10.8.32–35 |
@@ -69,9 +69,9 @@ As F01. **The camera is always with somebody who does not understand what is hap
 **⏱ 1:00 · HOOK@173 · इंटेंसिटी 7**
 
 
-ACTION [CE 10.8.5–7; BRIDGE]: फाटक की छाया में कृप (KRP_B) और कृतवर्मा (KTV_A)। अश्वत्थामा (ASW_S), अब जैसे कुछ लंबा, ख़ुश। वह **धीरे** बोलता है।
+ACTION [CE 10.8.5–7; BRIDGE]: फाटक की छाया में कृप (KRP_B) और कृतवर्मा (KTV_A)। अश्वत्थामा (ASW_B), अब जैसे कुछ लंबा, ख़ुश। वह **धीरे** बोलता है।
 
-AŚVATTHĀMAN (ASW_S), softly [CE 10.8.8]:
+AŚVATTHĀMAN (ASW_B), softly [CE 10.8.8]:
 "मैं शिविर में जाऊँगा, और काल की तरह चलूँगा, ताकि एक भी आदमी मुझसे जीता न छूटे।"
 
 ACTION [CE 10.8.9–11; BRIDGE]: वह फाटक से नहीं जाता। जहाँ फाटक नहीं है, वहाँ बाड़ के ऊपर एक परछाईं; और **वही धीमी आवाज़, जो बरगद पर थी।** गली। दोनों ओर सोए हुए लोग, ढीले कवच, खुले मुँह, एक का हाथ दूसरे के कंधे पर। वे जीतकर सोए हैं।
@@ -91,7 +91,7 @@ ACTION [CE 10.8.18, 19ab; BRIDGE]: कैमरा बाहर है। तं
 DHṚṢṬADYUMNA (DHD_N, V.O.) [CE 10.8.19cdef]:
 "आचार्य के बेटे, मुझे शस्त्र से मार; देर मत कर। तेरे हाथों मैं पुण्यवानों के लोकों को जाऊँ।"
 
-AŚVATTHĀMAN (ASW_S, V.O.) [CE 10.8.20cdef]:
+AŚVATTHĀMAN (ASW_B, V.O.) [CE 10.8.20cdef]:
 "कुलकलंक, आचार्य के हत्यारों के लिए कोई लोक नहीं होते। इसलिए, दुर्बुद्धि, तू शस्त्र से मरने योग्य नहीं।"
 
 ACTION [CE 10.8.21–29; BRIDGE]: फिर कुछ नहीं। तंबू के पीछे से स्त्रियाँ (X_DHD_WOMEN) आई हैं, दीया हाथ में। **एक लंबी परछाईं उनके सामने से निकलती है।** सबके हाथ अपने-अपने मुँह पर। वे चीख़ भी नहीं पातीं। दीये की लौ झुकती है और सीधी हो जाती है। दूर कोई पूछता है, क्या हुआ।
@@ -174,7 +174,7 @@ SAÑJAYA (V.O.) [CE 10.8.146]:
 "निश्चय ही उनके डर से उसने नहीं किया, कुरुनंदन। पार्थ पास नहीं थे, और न बुद्धिमान केशव।"
 
 
-THE THREE (ASW_S, KRP_B, KTV_A) [CE 10.8.148f]:
+THE THREE (ASW_B, KRP_B, KTV_A) [CE 10.8.148f]:
 "अहोभाग्य! अहोभाग्य!"
 
 ACTION [CE 10.8.148abcde, 149–151; BRIDGE]: वे एक-दूसरे को गले लगाते हैं, हँसते हैं, ताली बजाते हैं। उसकी मुट्ठी अब भी बंद है। **यदि राजा जीवित हो, तो चलो, उसे यह प्रिय बात सुनाएँ।** तीन रथ, सुबह की ओर।
@@ -236,7 +236,7 @@ Every spoken line with its verse. The Sanskrit gives only the first words of eac
 
 | # | Speaker | Hindi (start) | CE | Sanskrit (first words of each verse) | English gloss |
 |---|---|---|---|---|---|
-| 1 | Aśvatthāman (Asw_S), Softly | "मैं शिविर में जाऊँगा, और…" | 10.8.8 | *ahaṁ pravekṣye śibiraṁ* | I shall enter the camp and walk like Time, so that not one man gets away from me alive. |
+| 1 | Aśvatthāman (Asw_B), Softly | "मैं शिविर में जाऊँगा, और…" | 10.8.8 | *ahaṁ pravekṣye śibiraṁ* | I shall enter the camp and walk like Time, so that not one man gets away from me alive. |
 | 2 | Dhṛṣṭadyumna | "आचार्य के बेटे, मुझे शस्त्र…" | 10.8.19cdef | *ācāryaputra śastreṇa* | Teacher's son, kill me with a weapon; do not be long. By your deed let me go to the worlds of those who did well. |
 | 3 | Aśvatthāman | "कुलकलंक, आचार्य के हत्यारों के…" | 10.8.20cdef | *ācāryaghātināṁ lokā* | Stain of your line, for killers of a teacher there are no worlds. Therefore, evil mind, you do not deserve to die by a weapon. |
 | 4 | The Women | "राक्षस है या मनुष्य, हम…" | 10.8.30 | *rākṣaso vā manuṣyo vā* | A rākṣasa or a man: we do not know him. He has killed the king of the Pāñcālas, and stands there on his car. |
