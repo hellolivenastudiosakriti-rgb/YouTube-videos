@@ -43,6 +43,9 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | SHV_D | CH_SHIVA | Mahādeva as a hungry brāhmaṇa (9.47.33–37) | looks ~50 | thin, sunburnt, a cracked bowl, a voice that is made for stories; the dark throat hidden by a twist of cloth [DESIGN] | S61 |
 | DVL_B | CH_ASITA_DEVALA | Asita Devala as a householder, "of old" (9.49.1–61) | ~45 | dark and thin like DVL_A, black hair in a knot without the white strand, earth under his nails, a ladle in his belt, the eyes of a careful host [DESIGN] | S62 |
 | JGS_A | CH_JAIGISHAVYA | Jaigīṣavya, the wandering monk (9.49.5–64) | no age to be seen | shaven, dark, very still; one faded cloth, a wooden bowl; a face without hurry; he blinks so seldom that one waits for it [DESIGN] | S62 |
+| SRW_D | CH_SARASVATI | Sarasvatī as a mother (9.50.9–24, 36–37) | — | the face of SRW_A to C, full and calm; green-brown cloth heavy with water, sleeves rolled up; a child on her hip whom she never puts down in the first years [DESIGN] | S63 |
+| SRS_B | CH_SARASVATA | Sārasvata as an infant and a small boy (9.50.11–24) | newborn to ~6 | SRS_A's clear grey-brown eyes; always wet; laughs without a sound under water [DESIGN] | S63 |
+| ALU_A | CH_ALAMBUSA | Alambuṣā, the Apsaras whom Indra sent (9.50.7–8) | ageless | grey-gold cloth from throat to foot, a face that is sorry to be here [DESIGN]; not CH_ALAMBUSHA, the rākṣasa | S63 |
 
 ## 3. New places
 
@@ -84,6 +87,8 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | LOC_ADITYA_TIRTHA | The Sun's ford (9.48.16–23) | a bank of warm stones; the light comes from the water [DESIGN] | S61, S62 |
 | LOC_DEVALA_ASHRAMA | Asita Devala's hermitage at the Sun's ford (9.49.1–6) | a swept yard, a kitchen fire, a mat for guests, and behind the hut the best vegetable garden on the river [DESIGN] | S62 |
 | LOC_LOKA_SEEDHI | The worlds one above another (9.49.24–49) | each world a floor of light with its own fire, its own smell and its own sound; between them dark blue air [DESIGN] | S62 |
+| LOC_SARASVATA_TIRTHA | Sārasvata's ford (9.50.2–51) | a green bend of the river with one old fig tree; in the great drought a crack of water no wider than a boat between white banks [DESIGN] | S63 |
+| LOC_INDRA_SHASTRA | Indra's armoury (9.50.25–27, 30) | a hall where every weapon hangs in order, and none is right [DESIGN] | S63 |
 
 ## 4. New extras, creatures and props
 
@@ -130,6 +135,7 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | X_BAGEECHA | The holy fruits and roots, the flowers and the herbs that weep by thousands (9.49.57–58) | real plants, no faces: dew that runs upward along the leaves, stems that lean together [DESIGN] | S62 |
 | X_SAAJHE_WALE | All beings and the fathers who weep: "Who will share with us?" (9.49.55) | crows, ants, a dog, a cow, a beggar woman; behind them old faces of smoke [DESIGN] | S62 |
 | X_CHUP_ATITHI | The shaven man at Balarāma's fire, in the days of the war [DESIGN] | seen from behind or in half light; whether he is JGS_A is never said | S61, S62 |
+| X_VRIDDHA_SHISHYA | The old seers who had forgotten; sixty thousand (9.50.35–50) | lean, white, sunburnt, dignified; each with a fistful of darbha grass | S63 |
 
 **The three tops [DESIGN], S50:** iron, silver, gilt, each with its own humming note; toys of the boy Duryodhana, from the chest of S44.
 
@@ -154,5 +160,6 @@ Built from `src/` by `tools/build_series.py --series 3A`. The verse range is eve
 | S60 | माँओं की सेना | 9.45.1–95 | 38:15 |
 | S61 | बारह बरस, एक दिन | 9.46.1–29; 9.47.1–61; 9.48.1–23 | 43:00 |
 | S62 | चुप मेहमान | 9.49.1–65 | 32:10 |
+| S63 | साठ हज़ार बूढ़े, एक बच्चा | 9.50.1–51 | 32:05 |
 
 The card ranges are in `06_Story_Design_P05-18/STORY_DESIGN_3A_Karna_Shalya_Sauptika.md`, series table.
