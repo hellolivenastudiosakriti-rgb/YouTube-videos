@@ -25,6 +25,7 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | DVT_A | CH_DVITA | Dvita, "the second" (9.35.7–51) | ~34 | thin, quick, always half a step behind Ekata and always half a sentence before him; the nose; a driving-stick for cattle [DESIGN] | S54 |
 | TRT_A | CH_TRITA | Trita, "the third", the youngest and the best (9.35.3–51) | ~28 | the nose; a face that is easily pleased; one patched cloth, bare feet; he sings the Veda under his breath as others hum; in the well covered with dust, only eyes and teeth bright [DESIGN] | S54 |
 | GTM_A | CH_GAUTAMA_TRITA | Gautama, father of the three (9.35.9–11) | ~80 | the nose, white; a hand on each of two heads and his eyes on the third [DESIGN]. Not GTA_A (S26); the CE gives only the name | S54 |
+| GRG_A | CH_GARGA | Old Garga, who knew the way of Time (9.36.15–17) | ~90 | almost blind, white brows down to the eyes, his face always turned up; one finger that writes on the air [DESIGN] | S55 |
 
 ## 3. New places
 
@@ -38,6 +39,11 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | LOC_DAKSHA_ASHRAMA | Dakṣa's hermitage (9.34.45–73) | a wide court under one tree so large that it has several shades; many small footprints in the dust, all of daughters [DESIGN] | S53 |
 | LOC_CHAMASODBHEDA | Camasodbheda (9.34.78–79) | "where the cup breaks out": a shallow stone basin in dry ground in which water stands up from below, no wider than a bowl; night fires far apart [DESIGN] | S53 |
 | LOC_UDAPANA | Udapāna, Trita's well on the bank of the Sarasvatī (9.35.1–3, 24–53) | outside: thorn, dry grass, a black mouth in the ground with creepers hanging over it. Inside: a deep round shaft of cracked earth, dust to the ankle, pebbles, one creeper hanging down; the only light is the disc of sky. From the fall to the river (35.25–46) the camera never leaves it [DESIGN]. In Balarāma's time the same mouth, full to the brim | S54 |
+| LOC_SUBHUMIKA | Subhūmikā and the ford of the Gandharvas (9.36.3–13) | a lawn on the river bank that nobody mows; swings of creepers that move without anyone on them; broad shadows on the grass with no one to throw them; music from no side [DESIGN] | S55 |
+| LOC_GARGASROTA | Gargasrotas (9.36.14–18) | a black pool without wind, a ring of low stones for sitting, stars in it by day as in a deep well [DESIGN] | S55 |
+| LOC_NAGADHANVAN | Nāgadhanvan, where Vāsuki was made king (9.36.29–32) | red ground between roots, thousands of holes, a flat stone worn by coils, bowls of milk; snakes sleep on the path and people step over them [DESIGN] | S55 |
+| LOC_NAIMISHA_KUNJA | Naimiṣeya Kuñja, where the river turned (9.36.34–56) | a white sand plain, on one side a bank crowded with altars like a town; on the sand a net of threads and small fires; later many small bowers of green with water winding between them [DESIGN] | S55 |
+| LOC_SAPTASARASVATA | Saptasārasvata, wood and hermitage (9.36.57–63; 9.37) | jujube, fig, pīpal, plantain, coral-tree; deer by hundreds; seven streams of seven lights that run into one pool. The valley of S18.26–27 seen from the other bank | S55 |
 
 ## 4. New extras, creatures and props
 
@@ -63,6 +69,11 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | CR_TRITA_GAU | The herd (9.35.17–27): two hundred cows of every colour with wooden bells; one old white one who always walks behind Trita [DESIGN] | S54 |
 | CR_VRIKA_TRITA | The wolf on the road (9.35.24–27): grey, thin, alone, standing still; it does nothing [DESIGN] | S54 |
 | X_TEESRA_BALAK | A third child on the road, a very small girl who has seen two boys get a sweet each; from S54 on she walks with the pilgrimage [DESIGN] | S54 |
+| X_ABHIRA_KANYA | A herd-girl of the Ābhīras by the dry river bed (9.36.1), ~10: dark, bright-eyed, silver bangle, knows where to dig [DESIGN] | S55 |
+| X_MAHASHANKHA | The great white tree at Śaṅkhatīrtha (9.36.20–25): bark like the inside of a shell, crown in the clouds; its fruits vanish from the twigs one at a time, eaten by eaters nobody sees [DESIGN for the vanishing] | S55 |
+| X_DER_SE_AAYE | The seers who came too late (9.36.48–51): three hundred, dusty from very far, old and young, each with a bundle of wood on the head [DESIGN] | S55 |
+| X_SAPTA_SARASVATI | The seven comings of Sarasvatī (9.37.4–28): never women, always water: gold-lit, honey-brown, wide and green, clear as thought, grey flood, reed-voiced, colourless; an eighth, her own colour, when they are one [DESIGN] | S55 |
+| X_SAPTA_VAYU | Seven winds born in a pot (9.37.31–32): seven little whirls of dust and leaf, each with its own way of moving, like boys [DESIGN] | S55 |
 
 **The three tops [DESIGN], S50:** iron, silver, gilt, each with its own humming note; toys of the boy Duryodhana, from the chest of S44.
 
@@ -79,5 +90,6 @@ Built from `src/` by `tools/build_series.py --series 3A`. The verse range is eve
 | S52 | कौशिक की उँगली | 8.49.30–56 | 23:10 |
 | S53 | सत्ताईस द्वार, एक दीया | 9.34.1–81 | 28:50 |
 | S54 | एक, दो, तीन | 9.35.1–53 | 25:10 |
+| S55 | देर से आए हुए लोग | 9.36.1–63; 9.37.1–50 | 36:55 |
 
 The card ranges are in `06_Story_Design_P05-18/STORY_DESIGN_3A_Karna_Shalya_Sauptika.md`, series table.

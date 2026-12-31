@@ -641,6 +641,7 @@ Every spoken line with its verse. The Sanskrit gives only the first words of eac
 - **16.3.16–17; 16.4.9–14 (film 3B):** the night of no moon that came on the thirteenth; Prabhāsa.
 - **1.61.86:** Abhimanyu was Soma's son. The moon that rises late over a sleeping army is 7.159.42–49 (film E48).
 - **13.26.51:** one night at Prabhāsa, on the night of no moon.
+- **3.13.14 (film B05):** Arjuna to Kṛṣṇa: "at Prabhāsa you once stood on one foot for a thousand years of the gods".
 - **12.329.45–46:** Nārāyaṇa's own shorter version: there the place is a lake in the western sea.
 
 ## 6. Not CE: deliberately not used
