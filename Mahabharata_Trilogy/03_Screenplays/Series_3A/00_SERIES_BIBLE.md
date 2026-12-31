@@ -35,6 +35,9 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | BKD_A | CH_BAKA_DALBHYA | Baka Dālbhya, the old (9.40.5) | ~80 | a very thin tall man with a heron's long still neck and pale unblinking eyes; one patched white cloth; hands that have shared out everything they ever held [DESIGN] | S57 |
 | SRW_C | CH_SARASVATI | Sarasvatī when two men call her (9.41.13–34; 9.42.10, 24) | — | the face of SRW_A and SRW_B, pale and thin, eyes like white lotuses (9.41.17); grey-green cloth that is always running, joined hands; where she stands the ground is wet. Fear and a quick mind in the same eyes [DESIGN] | S58 |
 | NMC_A | CH_NAMUCI | Namuci, best of asuras, whom Indra called friend (9.42.28–37) | ageless, ~45 | a broad, trusting, sun-brown face, copper beard, a yellow cloth with dust of light in it; after the fog only the face, dignified, dry, no wound shown, speaking [DESIGN] | S58 |
+| SKD_C | CH_SKANDA | Skanda the child commander (9.45.41–90) | looks ~8 | the face and curls of SKD_A, one face and two arms while the camera is at rest; two cloths bright as the sun and without a speck, the Vaijayantī garland to the knees, a white spear taller than he is with great bells on it; rides the peacock or goes on foot, holding somebody's finger [DESIGN] | S60 |
+| TRK_A | CH_TARAKA | Tāraka, lord of Daityas (9.45.64) | — | a tall, handsome, weary conqueror in blue-black mail, silver hair, a star of white gold on the brow; he laughs when he sees who has come [DESIGN] | S60 |
+| BNA_A | CH_BANA | Bāṇa, son of Bali (9.45.71–79) | ~30 | lean, quick, dust-red cloth, one hand always on the rock; seen only inside the mountain [DESIGN] | S60 |
 
 ## 3. New places
 
@@ -65,6 +68,8 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | LOC_SOMA_TIRTHA | Soma's great ford, by the king of fig trees (9.42.38–41) | white sand, one plakṣa tree that is a whole grove, silver light under the water even by day [DESIGN] | S58, S59 |
 | LOC_SHARASTAMBA | The clump of reeds on Himavat (9.43.9–40) | a high ledge above the snow line where everything has turned to gold: reeds as fine as wire, stones, dew; a stream runs past it [DESIGN] | S59 |
 | LOC_ABHISHEKA_TATA | The bank of the Sarasvatī at Samantapañcaka where Skanda was anointed (9.43.51–52; 9.44) | the meadow of LOC_SAMANTAPANCHAKA before any war: long grass in flower, a seat of gems, the river full to the lip; so wide that nobody can see the last of the guests [DESIGN] | S59, S60 |
+| LOC_KRAUNCHA | The mountain Krauñca (9.45.71–81) | a white mountain full of cries: śāla trees, sandbanks, caves; a mountain with a face one nearly sees [DESIGN] | S60 |
+| LOC_MATRI_STHANA | Where the Mothers live (9.45.38): trees, open squares, crossroads, caves, burning-grounds, hills and springs | ten small places in ten countries, no temple, no image: a tree with a thread, a stone with a lamp, a well [DESIGN] | S60 |
 
 ## 4. New extras, creatures and props
 
@@ -104,6 +109,9 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | X_CHAR_SKANDA | Four of him: Skanda, Śākha, Viśākha, Naigameṣa (9.43.36–40): four golden children, alike to the last curl, each with one face; nobody in the film can tell which is the first [DESIGN] | S59 |
 | X_SKANDA_PARSHADA | Skanda's companions (9.44.21–110): young, small and old; faces of tortoise, cock, dog, lion, parrot, peacock; bellies, long arms, short arms, many tongues; bells all over them; a glad crowd in which nobody is a joke | S59, S60 |
 | X_SAB_AAYE | All who came (9.44.4–16): rivers in bodies, seasons, days and nights, trees and herbs, oceans and lakes, mountains; each one drawn as a person who has walked a long way with a gift [DESIGN] | S59, S60 |
+| CR_MAYURA | Garuḍa's dear son, the peacock with the many-coloured tail (9.45.46) | S60 |
+| CR_TAMRACHUDA | Aruṇa's cock, red-crested, who fights with his feet (9.45.46) | S60 |
+| X_TARAKA_HOST | The Daityas of Tāraka, Mahiṣa, Tripāda, Hradodara (9.45.59–79): a host seen from far, all metal and dust; near, only backs that run [DESIGN] | S60 |
 
 **The three tops [DESIGN], S50:** iron, silver, gilt, each with its own humming note; toys of the boy Duryodhana, from the chest of S44.
 
@@ -125,5 +133,6 @@ Built from `src/` by `tools/build_series.py --series 3A`. The verse range is eve
 | S57 | आग में राज्य | 9.40.1–35 | 20:55 |
 | S58 | दो क्रोध के बीच एक नदी | 9.41.1–39; 9.42.1–41 | 36:25 |
 | S59 | वह पहले किसके पास जाएगा? | 9.43.1–52; 9.44.1–110 | 45:35 |
+| S60 | माँओं की सेना | 9.45.1–95 | 38:15 |
 
 The card ranges are in `06_Story_Design_P05-18/STORY_DESIGN_3A_Karna_Shalya_Sauptika.md`, series table.
