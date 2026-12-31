@@ -7,7 +7,7 @@
 - **CE:** 8.50.35–65; 8.51; 8.52 (174 verses). **Ganguli:** Karṇa Parva, his Sections LXXII to LXXIV.
 - **Beats from the Story Design:** intensity per minute 5 6 7; HOOK@71, HOOK@72, HOOK@73.
 - **Speech:** 3 scenes, 7 spoken lines, 205 words: about 50% of the time (12 verses heard in full or in part).
-- **Source of every line:** the BORI e-text, read verse by verse for this draft, with the star passages about *0746 to *0790. Section 4 shows where each verse is used; section 5 lists every spoken line with its verse.
+- **Source of every line:** the BORI e-text, read verse by verse for this draft, with the star passages *0740 to *0806. Section 4 shows where each verse is used; section 5 lists every spoken line with its verse.
 
 ---
 
@@ -30,7 +30,7 @@
 | On screen | ID and look | CE marker |
 |---|---|---|
 | Arjuna, Kṛṣṇa | looks ARJ_H, KRS_C | 8.50.35–8.52 |
-| Yudhiṣṭhira | look YUD_H without mail | 8.50.35–41 |
+| Yudhiṣṭhira | look YUD_BD, without mail | 8.50.35–41 |
 | Dāruka | X_CHARIOTEER | 8.50.38–40 |
 
 | Set | Props |
@@ -55,7 +55,7 @@ As F01. **Light like a blow** after fifteen minutes of lamp. Kṛṣṇa talks f
 
 **⏱ 1:00 · HOOK@71 · इंटेंसिटी 5**
 
-ACTION [CE 8.50.35–41]: परदा उठता है: रोशनी, धूल, शोर। घोड़े ज़मीन पर लोट चुके हैं और ताज़े हैं। दारुक (X_CHARIOTEER) बाघ की खाल वाला रथ जोतता है। दरवाज़े पर युधिष्ठिर (YUD_H), एक हाथ उठा हुआ। अर्जुन (ARJ_H) चढ़ता है। कृष्ण (KRS_C) रास थाम लेते हैं।
+ACTION [CE 8.50.35–41]: परदा उठता है: रोशनी, धूल, शोर। घोड़े ज़मीन पर लोट चुके हैं और ताज़े हैं। दारुक (X_CHARIOTEER) बाघ की खाल वाला रथ जोतता है। दरवाज़े पर युधिष्ठिर (YUD_BD), एक हाथ उठा हुआ। अर्जुन (ARJ_H) चढ़ता है। कृष्ण (KRS_C) रास थाम लेते हैं।
 
 ACTION [CE 8.50.42–46]: दिशाएँ धुली हुई हैं। नीलकंठ और क्रौंच दाईं ओर से उनका चक्कर लगाते हैं; पंछी ऐसे बोल रहे हैं, जैसे जल्दी मचा रहे हों। आगे-आगे गिद्ध, जिन्हें अपना भोजन मालूम है। **चारों ओर सब कह रहे हैं: जीत।**
 
@@ -176,7 +176,7 @@ Every spoken line with its verse. The Sanskrit gives only the first words of eac
 
 | Passage | What it adds | Why not |
 |---|---|---|
-| about *0746 to *0790 | more praise, more names | stars |
+| *0740 to *0806 | more praise, more names | stars |
 | popular versions | Hanumān speaks from the banner; Kṛṣṇa reminds him of the Gītā | not in the CE |
 
 ## 7. Every [BRIDGE] and [DESIGN]

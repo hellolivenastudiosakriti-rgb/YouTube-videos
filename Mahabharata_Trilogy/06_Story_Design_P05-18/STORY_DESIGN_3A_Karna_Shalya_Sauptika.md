@@ -166,7 +166,7 @@ Yaani film chaar jaagte hue mardon se shuru hoti hai, aur ek uthti hui maa par k
 - **With 1A:** the hand that threw the dice throws a spear; the covered face opens its eyes (2.71.3, 9–11 ↔ 9.16.38–39). The dance "cow! cow!" is danced back (2.68.19 ↔ 9.58.4). Droṇa's reeds (1.122.16–17) become his son's reed (10.13.17).
 - **With 3B:** the hand on the shoulder, "today I am king", the king's look at a dead man's feet, the iron man, the truth about 8.61: all are paid there (11.11; 11.14; 11.27; 12.1).
 
-**Kṛṣṇa's thread (3A):** he says "do not leave a disease untreated" of the very man who will do the night (KA-02-03). He bows down before a king on a bed (KA-06-20). He hears "and you will comfort Kuntī, full of joy", and says nothing (KA-08-14). He treads a car down with two feet (KA-09-02). He holds Balarāma with two arms (SH-04-13). He says "I devised these means" (SH-04-20). He weeps (SH-04-26). He turns his face towards a dark camp (SH-04-28). He knew, he said so, and nobody in the CE asks him why it was not enough. The film does not explain it either.
+**Kṛṣṇa's thread (3A):** he says "do not leave a disease untreated" of the very man who will do the night (KA-02-03). He bows down before a king on a bed (KA-06-20). He hears "and in your joy you will comfort Kuntī" (8.63.82, sense), and says nothing (KA-08-14). He treads a car down with two feet (KA-09-02). He holds Balarāma with two arms (SH-04-13). He says "I devised these means" (SH-04-20). He weeps (SH-04-26). He turns his face towards a dark camp (SH-04-28). He knew, he said so, and nobody in the CE asks him why it was not enough. The film does not explain it either.
 
 **The camera of this war** (kept from 2A and 2B): the Pāṇḍavas in the west, left to right; the Kurus in the east, right to left. In Karṇa's last hour he faces west, and the low sun is in his eyes. At the lake the rule ends: a man comes up alone in the middle of the frame. In the night there are no sides.
 
@@ -697,11 +697,11 @@ How to read a note:
   - narration: "The very same men of the hall were there, and were the lookers-on. … On these two hung the dice" (8.63.26–27, sense);
   - Indra's voice: "Let the victory of these two be equal" (8.63.49, sense); Brahmā's: "Let the victory be the two Kṛṣṇas'" (8.63.55, sense);
   - Karṇa: "If Pārtha should somehow kill me here today, what would you do after it? Tell me the truth, friend" (8.63.73, sense);
-  - Arjuna: "Today you will comfort Abhimanyu's mother, free of your debt, **and Kuntī, your father's sister, full of joy**" (8.63.82, sense);
+  - Arjuna: "Today you will comfort Abhimanyu's mother, free of your debt, **and, in your joy, Kuntī, your father's sister**" (8.63.82, sense; *samprahr̥ṣṭaḥ* belongs to Kṛṣṇa: "you, full of joy, will comfort Kuntī too");
   - Aśvatthāman: "Be kind, Duryodhana; make peace with the Pāṇḍavas. **Enough of enmity; shame on war!**" (8.64.20); Duryodhana: "As you have said, friend, so it is. … This Wolf-belly said many things: that stands in my heart. How should there be peace?" (8.64.29–30, sense).
 - **HOOK@86:** the ring seen from above.
 - **QUIET@87:** two voices; no figures. In the CE it is Indra, Arjuna's father, who begs for a draw. The Sun says nothing.
-- **HOOK@88:** Kṛṣṇa hears "and Kuntī, full of joy", and **looks at the horses.** He laughed a moment ago. The silent shot of the film.
+- **HOOK@88:** Kṛṣṇa hears that this evening he will comfort Kuntī, "full of joy", and **looks at the horses.** He laughed a moment ago. The silent shot of the film.
 - **TURN@89: the first open door.** For five verses it is possible. Duryodhana's face opens, and closes at one name. Cut to Bhīma's hands.
 - **Double floor:** the last man in the war to beg for peace is the man of F61.
 - **Not CE:** the Sun and Indra quarrelling about their sons; a painted ape that really bites [the cloths snap; BRIDGE].

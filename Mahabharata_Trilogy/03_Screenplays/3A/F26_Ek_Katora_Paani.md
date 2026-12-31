@@ -7,7 +7,7 @@
 - **CE:** 8.49.101–116; 8.50.1–34 (50 verses). **Ganguli:** Karṇa Parva, his Sections LXX (end) and LXXI.
 - **Beats from the Story Design:** intensity per minute 5 4 5; HOOK@68, QUIET@69.
 - **Speech:** 3 scenes, 8 spoken lines, 175 words: about 42% of the time (9 verses heard in full or in part).
-- **Source of every line:** the BORI e-text, read verse by verse for this draft, with the star passages the last of *0687 to *0732; *0733 to about *0745. Section 4 shows where each verse is used; section 5 lists every spoken line with its verse.
+- **Source of every line:** the BORI e-text, read verse by verse for this draft, with the star passages the last of *0687 to *0732; *0733 to *0739. Section 4 shows where each verse is used; section 5 lists every spoken line with its verse.
 
 ---
 
@@ -31,7 +31,7 @@
 
 | On screen | ID and look | CE marker |
 |---|---|---|
-| Yudhiṣṭhira | look YUD_H without mail | 8.49.101–8.50.30 |
+| Yudhiṣṭhira | look YUD_BD, without mail | 8.49.101–8.50.30 |
 | Kṛṣṇa | look KRS_C | 8.49.106–8.50.25 |
 | Arjuna | look ARJ_H | 8.50.1–34 |
 
@@ -55,9 +55,9 @@ As F01. **The voices are worn out and gentle.** Yudhiṣṭhira is reasonable, a
 
 **⏱ 1:00 · HOOK@68 · इंटेंसिटी 5**
 
-ACTION [CE 8.49.101–103; BRIDGE]: युधिष्ठिर (YUD_H) बिस्तर से उठते हैं। पट्टियाँ खिंचती हैं। चेहरे पर क्रोध नहीं है; वहाँ एक अजीब-सी साफ़ शांति है। **पार्थ, मैंने जो किया, अच्छा नहीं किया।** उनके पैर ज़मीन पर कुछ टटोल रहे हैं: खड़ाऊँ।
+ACTION [CE 8.49.101–103; BRIDGE]: युधिष्ठिर (YUD_BD) बिस्तर से उठते हैं। पट्टियाँ खिंचती हैं। चेहरे पर क्रोध नहीं है; वहाँ एक अजीब-सी साफ़ शांति है। **पार्थ, मैंने जो किया, अच्छा नहीं किया।** उनके पैर ज़मीन पर कुछ टटोल रहे हैं: खड़ाऊँ।
 
-YUDHIṢṬHIRA (YUD_H) [CE 8.49.104]:
+YUDHIṢṬHIRA (YUD_BD) [CE 8.49.104]:
 "मैं आज ही वन जाता हूँ। तुम मेरे बिना सुख से रहो। महात्मा भीमसेन योग्य राजा है; मुझ जैसे निर्बल को राज्य से क्या काम?"
 
 ACTION [CE 8.49.105–108]: वे परदे की ओर चल पड़ते हैं। एक खड़ाऊँ पैर में, एक हाथ में। और रास्ते में कोई है। **कृष्ण (KRS_C) उनके सामने झुक गए हैं।** दोनों हाथ जुड़े, सिर नीचे, पीला दुपट्टा धूल में। वह, जिसके आगे सब झुकते हैं।
@@ -67,7 +67,7 @@ KṚṢṆA (KRS_C) [CE 8.49.109cd, 111]:
 
 ACTION [CE 8.49.110, 112–115]: और वे झुके रहते हैं। एक साँस; दो; तीन। युधिष्ठिर घबरा जाते हैं। खड़ाऊँ हाथ से गिर जाती है। वे जल्दी से झुककर उन्हें दोनों बाँहों से उठाते हैं, और अपने हाथ जोड़ देते हैं। **वह भूल मेरी थी।**
 
-YUDHIṢṬHIRA (YUD_H) [CE 8.49.116]:
+YUDHIṢṬHIRA (YUD_BD) [CE 8.49.116]:
 "तुम्हारी बुद्धि की नाव पाकर, अच्युत, हम आज अपनों समेत दुख और शोक के समुद्र से पार उतर गए। तुम हो, तो हम अनाथ नहीं।"
 
 ACTION [BRIDGE]: दोनों के माथे लगभग छू रहे हैं।
@@ -100,10 +100,10 @@ ACTION [CE 8.50.13]: [ऊपर से, हिले बिना] ज़मी�
 
 ACTION [CE 8.50.14–25]: वे छोटे भाई का सिर सूँघते हैं। **कर्ण ने मेरा कवच काट दिया, झंडा, धनुष, घोड़े; सारी सेना देखती रही।** अब यह शिकायत नहीं है; वह उसे बता रहे हैं, जैसे घर लौटे आदमी को बताया जाता है। अर्जुन हथियार छूकर क़सम खाता है। **अहोभाग्य, कि आप पकड़े नहीं गए,** कृष्ण कहते हैं, **अब इसे जीत का आशीर्वाद दीजिए।**
 
-YUDHIṢṬHIRA (YUD_H) [CE 8.50.26]:
+YUDHIṢṬHIRA (YUD_BD) [CE 8.50.26]:
 "आओ, आओ, पार्थ बीभत्सु; मुझे गले लगाओ, पांडव। कहने की बात थी, अप्रिय सही, तुमने मुझसे कही; और मैंने उसे क्षमा कर दिया।"
 
-YUDHIṢṬHIRA (YUD_H) [CE 8.50.27]:
+YUDHIṢṬHIRA (YUD_BD) [CE 8.50.27]:
 "मैं तुम्हें आज्ञा देता हूँ, धनंजय: कर्ण को मार दो। और मैंने तुमसे जो कठोर कहा, पार्थ, उस पर क्रोध मत करना।"
 
 ACTION [CE 8.50.28–33]: अर्जुन दोनों हाथों से उनके पैर पकड़ता है। युधिष्ठिर उसे फिर उठाते हैं; उनका हाथ, सोचे बिना, छोटे भाई के कंधे पर ठहर जाता है: उसी जगह, जहाँ आज सुबह किसी ने उनके अपने कंधे पर हाथ रखा था। वे अपने हाथ को देखते हैं।
@@ -165,7 +165,7 @@ Every spoken line with its verse. The Sanskrit gives only the first words of eac
 
 | Passage | What it adds | Why not |
 |---|---|---|
-| last of *0687 ff.; *0733 to about *0745 | more vows and blessings | stars |
+| last of *0687 ff.; *0733 to *0739 | more vows and blessings | stars |
 | popular versions | Yudhiṣṭhira curses; Draupadī makes peace | not in the CE |
 
 ## 7. Every [BRIDGE] and [DESIGN]
