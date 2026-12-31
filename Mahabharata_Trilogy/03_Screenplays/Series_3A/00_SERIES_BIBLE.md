@@ -33,6 +33,8 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | DPI_B | CH_DEVAPI | Devāpi, years after S38 (9.38.32; 9.39.10) | ~70 | **never a face:** the hands of DPI_A grown old: the same light patches like islands in dark water, now wet with river water, holding a ladle | S56 |
 | GDH_B | CH_GADHI | Gādhi, about to leave his kingdom (9.39.12–16) | ~72 | the broad shoulders of GDH_A stooped, white beard, a face that has stopped being embarrassed [DESIGN] | S56 |
 | BKD_A | CH_BAKA_DALBHYA | Baka Dālbhya, the old (9.40.5) | ~80 | a very thin tall man with a heron's long still neck and pale unblinking eyes; one patched white cloth; hands that have shared out everything they ever held [DESIGN] | S57 |
+| SRW_C | CH_SARASVATI | Sarasvatī when two men call her (9.41.13–34; 9.42.10, 24) | — | the face of SRW_A and SRW_B, pale and thin, eyes like white lotuses (9.41.17); grey-green cloth that is always running, joined hands; where she stands the ground is wet. Fear and a quick mind in the same eyes [DESIGN] | S58 |
+| NMC_A | CH_NAMUCI | Namuci, best of asuras, whom Indra called friend (9.42.28–37) | ageless, ~45 | a broad, trusting, sun-brown face, copper beard, a yellow cloth with dust of light in it; after the fog only the face, dignified, dry, no wound shown, speaking [DESIGN] | S58 |
 
 ## 3. New places
 
@@ -57,6 +59,10 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | LOC_KANYAKUBJA | Kanyakubja, Gādhi's capital (3.115.9; 1.165.3) | a river city of warm brick; one broad stair going down from the palace into the crowd [DESIGN] | S56 |
 | LOC_AVAKIRNA | The ford where the fire was heaped (9.40.12, 19): a bower of waters on the Sarasvatī | willow and cane shut round a small round pool; one great ring of ash; heat without flame [DESIGN] | S56, S57 |
 | LOC_YAYATA | Yāyāta, the ford of Yayāti's sacrifice (9.40.29–34) | a broad bank under white canopies; the river itself runs white and gold between the seats [DESIGN] | S57 |
+| LOC_STHANU_TIRTHA | Sthāṇu's ford: Vasiṣṭha's hermitage on the east bank, Viśvāmitra's on the west (9.41.4–9) | one river, two straight pillars of smoke that look at each other all day; a black standing stone in the shallows [DESIGN] | S58 |
+| LOC_ARUNA_SANGAM | Where the river brings her red body (9.42.24–25, 34–37) | two waters side by side in one bed, one clear, one the red of dawn, with a line between them; above it a bare white slope [DESIGN] | S58 |
+| LOC_NAMUCI_KIRAN | Inside a ray of the sun (9.42.29) | a slanting beam in a dark wood, as thick as a tree; dust that glitters; warm [DESIGN] | S58 |
+| LOC_SOMA_TIRTHA | Soma's great ford, by the king of fig trees (9.42.38–41) | white sand, one plakṣa tree that is a whole grove, silver light under the water even by day [DESIGN] | S58, S59 |
 
 ## 4. New extras, creatures and props
 
@@ -92,6 +98,7 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | X_VAIPRASHNIKA | The answerers of questions (9.40.17–18): three old readers of signs with cowries and a lamp, who do not like what they see [DESIGN] | S57 |
 | X_ANDHA_RAJA_BALAK | A small boy of the palace, ~8, whose shoulder the king holds when he walks; he tells the king what he sees until he no longer wants to [DESIGN] | S57 |
 | CR_IKKIS_BACHHDE | The twenty-one strong young bulls of the Pāñcālas (9.40.4): white, brown, brindled, with bells | S57 |
+| X_BHOOKHE_RAKSHASA | The hungry ones at the red ford (9.42.2–25): large, bent, long arms round their own bellies, eyes of people who have not slept; no fangs, no horns [DESIGN] | S58 |
 
 **The three tops [DESIGN], S50:** iron, silver, gilt, each with its own humming note; toys of the boy Duryodhana, from the chest of S44.
 
@@ -111,5 +118,6 @@ Built from `src/` by `tools/build_series.py --series 3A`. The verse range is eve
 | S55 | देर से आए हुए लोग | 9.36.1–63; 9.37.1–50 | 36:55 |
 | S56 | जो पाँव में अटक गया | 9.38.1–33; 9.39.1–32 | 28:25 |
 | S57 | आग में राज्य | 9.40.1–35 | 20:55 |
+| S58 | दो क्रोध के बीच एक नदी | 9.41.1–39; 9.42.1–41 | 36:25 |
 
 The card ranges are in `06_Story_Design_P05-18/STORY_DESIGN_3A_Karna_Shalya_Sauptika.md`, series table.
