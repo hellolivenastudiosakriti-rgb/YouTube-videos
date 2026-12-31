@@ -28,6 +28,8 @@ P = {
                read="8 of his 65 sections read whole and 3 in part, the rest matched by names; Part D says which"),
     "10": dict(lab="Sauptika", name="Sauptika Parva", film="Film 3A (Parvas 8–10)",
                ce="CE 10.1–10.18 (18 adhyāyas, 772 verses)", gg="Ganguli Sections I–XVIII"),
+    "11": dict(lab="Stri", name="Strī Parva", film="Film 3B (Parvas 11–18)",
+               ce="CE 11.1–11.27 (27 adhyāyas, 730 verses)", gg="Ganguli Sections I–XXVII"),
 }
 
 
