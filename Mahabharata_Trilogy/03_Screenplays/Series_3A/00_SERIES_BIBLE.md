@@ -25,6 +25,7 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 |---|---|---|---|
 | LOC_MRITA_VAPI | The pool that brings back the dead (8.24.24–27) | in the lowest court of the golden city: a round stepped well of dark stone, black water without a wave, no lamp; those who come out stand in line on the stairs, dripping [DESIGN] | S50 |
 | LOC_LOKA_SHILPA | The empty field where the gods build the car (8.24.66–114) | a plain as wide as the sky, with nothing on it; later the earth rolled out on it like a carpet, sun and moon leaning against nothing, four white horses, evening light that does not end [DESIGN] | S50 |
+| INL_KAKA_HAMSA | The shell-coloured sea of Śalya's tale (8.28.9–54; film F13) | a beach, a house whose every door opens to the sea, one island with three trees; colours of the inside of a shell: rose, green, milk; over the open sea the shell colours go and it is only blue [DESIGN, as in the film] | S51 |
 
 ## 4. New extras, creatures and props
 
@@ -32,6 +33,12 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 |---|---|---|
 | CR_LOKAPALA_ASHVA | The four guardians of the world as horses (8.24.74; as the four Vedas, 24.103): four white horses; one strikes lightning from its heels, one has wet heels that never dry, one has no shadow, one leaves gold dust where it treads; in the wind one sees letters in their manes [DESIGN]. Their knees are the finished shot `P3C06S27-05` | S50 |
 | CR_DASHA_NAGA | Ten lords of snakes, Dhṛtarāṣṭra first (8.24.72): they twist into one straight pole like a rope [DESIGN] | S50 |
+| CR_KAKA | The crow of the leavings (8.28.11–54): glossy black, red-eyed (28.29), so fat that he must lean back to sit; walks with his toes out like a minister; wet and thin at the end [DESIGN] | S51 |
+| CR_HAMSA_MANASA | The one swan who does not laugh (8.28.27–54): white, long-necked, a little weed on one foot; listens with his head on one side [DESIGN] | S51 |
+| CR_HAMSA_GANA | The swans from Mānasa (8.28.14–21): splinters of frost on their wings; they laugh with their faces under water [DESIGN] | S51 |
+| CR_KAKA_GANA | The crows in the trees (8.28.30–38): the noisiest public in the world [DESIGN] | S51 |
+| X_VAISHYA_DANI | The merchant by the sea (8.28.9–10): round, clean, steps over ants [DESIGN] | S51 |
+| X_VAISHYA_PUTRA | His small sons (8.28.11–16): one smaller than the other; the youngest carries the dented brass bowl [DESIGN] | S51 |
 
 **The three tops [DESIGN], S50:** iron, silver, gilt, each with its own humming note; toys of the boy Duryodhana, from the chest of S44.
 
@@ -44,5 +51,6 @@ Built from `src/` by `tools/build_series.py --series 3A`. The verse range is eve
 | Ep | Title | CE | Length |
 |---|---|---|---|
 | S50 | तीन नगर, एक बाण | 8.24.1–156 | 61:30 |
+| S51 | एक सौ एक, और एक | 8.28.9–54 | 23:55 |
 
 The card ranges are in `06_Story_Design_P05-18/STORY_DESIGN_3A_Karna_Shalya_Sauptika.md`, series table.

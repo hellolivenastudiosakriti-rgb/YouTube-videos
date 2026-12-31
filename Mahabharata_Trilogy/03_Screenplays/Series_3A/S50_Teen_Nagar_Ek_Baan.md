@@ -14,9 +14,9 @@
 
 | Bhaag | Scenes | CE | Kya | Lambaai |
 |---|---|---|---|---|
-| ek | S50.1–S50.8 | 8.24.1–43 | teen bhai, teen nagar, ek var jismein ek chhed hai | 14:30 |
-| do | S50.9–S50.16 | 8.24.44–124 | duniya se bana rath; "रथ कौन हाँकेगा?"; ek baan | 21:20 |
-| teen | S50.17–S50.21 | 8.24.125–156 | Rāma ko astra kaise mile: dard ke badle | 11:00 |
+| ek | S50.1–S50.8 | 8.24.1–43 | teen bhai, teen nagar, ek var jismein ek chhed hai | 19:30 |
+| do | S50.9–S50.16 | 8.24.44–124 | duniya se bana rath; "रथ कौन हाँकेगा?"; ek baan | 28:00 |
+| teen | S50.17–S50.21 | 8.24.125–156 | Rāma ko astra kaise mile: dard ke badle | 14:00 |
 
 **Dekhne ka tareeka [DESIGN]:** Duryodhana khud kehta hai ki yeh kahani **Mārkaṇḍeya ne uske pita ko** sunaayi thi (24.2). Yaani woh wahan tha: ek chhota ladka, andhe pita ke ghutne ke paas, farsh par. Uske haath mein us din jo khilaune the, kahani unhi ki shakal le leti hai: **teen lattu**, lohe ka, chaandi ka, sone ka. Teen lattu, teen alag sur mein goonjte hue. Pita dekh nahi sakte, par **sun** sakte hain ki teeno kahan hain. Aur jab teen nagar ek seedh mein aate hain, teeno sur ek ho jaate hain. (Khilaunon ka sandook S44 ka hai.)
 
@@ -26,9 +26,9 @@
 
 **Teesri khoj ⭐⭐⭐⭐⭐⭐: MAYA KA NAAM.** Teen nagar kaun banaata hai? Maya, asuron ka Viśvakarman (24.13). Wahi Maya jisne Yudhiṣṭhira ki sabhā banayi (2.1–2.3). Duryodhana yeh naam pehle do baar bol chuka hai, dono baar jalte hue: Śakuni se (2.44.7) aur pita se (2.46.26). Us sabhā mein woh **kapdon samet paani mein gira** tha (2.43.5), aur sab hanse the. Aur ab woh sunaata hai: nagar mein ek **vāpī** thi; jo us mein daala jaaye, woh **usi roop aur unhi kapdon mein** phir nikalta hai, aur zyada taaqatvar (24.24–26). Kal shaam woh khud ek jheel mein utrega aur usse nikal kar ladega (9.28.52; 9.31.35–36). S50.6 mein yeh teen paani ek ke baad ek; koi kuch nahi bolta.
 
-**Chauthi khoj ⭐⭐⭐⭐⭐: APNI KAHANI MEIN WOH KAUN HAI?** Duryodhana ke hisaab se: Karṇa Rudra jaisa, Śalya Brahmā jaisa, dushman asura (24.127). Par CE uske mooh mein asuron ke liye jo shabd rakhta hai, woh yeh hain: "lobh aur moh se dabe hue, behosh, **nirlajj**, unhone har baandhi hui maryaada tod di" (24.28). Aur 3.240 mein uska apna shareer daityon ka diya hua hai. Isliye S50.1 mein ladka teen lattuon mein se **sone wala** uthaata hai; uski ungli Śiva ki taraf kabhi nahi jaati. Koi nahi kehta.
+**Chauthi khoj ⭐⭐⭐⭐⭐: APNI KAHANI MEIN WOH KAUN HAI?** Duryodhana ke hisaab se: Karṇa Rudra jaisa, Śalya Brahmā jaisa, dushman asura (24.127). Par CE uske mooh mein asuron ke liye jo shabd rakhta hai, woh yeh hain: "lobh aur moh se dabe hue, behosh, **nirlajj**, unhone har baandhi hui maryaada tod di" (24.28). Aur 3.240 mein uska apna shareer daityon ka diya hua hai. Isliye S50.16 mein ladka teen lattuon mein se **sone wala** uthaata hai; uski ungli Śiva ki taraf kabhi nahi jaati. Koi nahi kehta.
 
-**Paanchvi khoj ⭐⭐⭐⭐⭐: BAAN KAUN HAI?** Duryodhana abhi-abhi Śalya se keh chuka hai: "aap Vāsudeva se bhi badhkar hain" (8.23.48). Aur agle hi pal, usi ke mooh se: "**baan Viṣṇu the**, Agni aur Soma; **saara jagat Vaiṣṇava kehlaata hai**" (24.84). Jiske khilaaf woh yeh rath taiyaar kar raha hai, us rath ka saarathi wahi hai.
+**Paanchvi khoj ⭐⭐⭐⭐⭐: BAAN KAUN HAI?** Duryodhana abhi-abhi Śalya se keh chuka hai: "aap Vāsudeva se bhi badhkar hain" (8.23.48). Aur agle hi pal, usi ke mooh se: "**baan Viṣṇu the**, aur Agni, aur Soma; **saara jagat Vaiṣṇava kehlaata hai**" (24.84). Jiske khilaaf woh yeh rath taiyaar kar raha hai, us rath ka saarathi wahi hai.
 
 **Chhathi khoj ⭐⭐⭐⭐: "MAHĀDEVA" naam kahan se aaya.** Akele woh in asuron ko nahi maar sakte (24.57). Devata unka aadha tej nahi utha sakte (24.61). To woh **sabka aadha** le lete hain, aur us din se Śaṁkara "Mahādeva" kehlaate hain (24.63). Sabse bada devta woh, jismein sabka aadha hai. Poore CE mein "tab se Mahādeva" sirf yahin hai.
 
