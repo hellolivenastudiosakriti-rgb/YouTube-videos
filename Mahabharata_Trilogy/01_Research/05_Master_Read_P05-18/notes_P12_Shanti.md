@@ -24,9 +24,10 @@ Files read:
 | 3.6–23 vs 8.29.4–5 | the worm: the asura Gṛtsa (Nārada) or Indra himself (Karṇa) |
 | 14.8–12 | Yudhiṣṭhira's promise at Dvaitavana: no such speech is told in Parva 3 |
 | 24.10 | half of Śaṅkha's order is worded as what Likhita is to say to the king |
-| 40.15 | who pours first is not said: the subject of "anointed" is the priest of 40.12–14; then the blind king, then the people |
+| 40.15 | who pours first is not named: the verb stands without a subject after Dhaumya's offering (40.12–14), then "and Dhṛtarāṣṭra the royal sage, and all the subjects" |
 | 29.28–34 | the king is called both Bṛhadratha and Aṅga |
-| 34.17 / 1.71.26 | *śālāvṛka*: here brāhmaṇas on the Dānavas' side; elsewhere jackals or wolves |
+| 34.17 | *śālāvṛka*: here eighty-eight thousand brāhmaṇas on the Dānavas' side; elsewhere the word means wild dogs or jackals (1.71.26; 3.253.8; 10.9.4) |
+| 46.14 = 5.183.27 | **no knot**: "twenty-three nights" with Rāma; Bhīṣma himself says "twenty days, and three more" |
 
 ## Running table: NOT in the CE (star, Appendix or Ganguli only), although widely told
 
@@ -412,17 +413,16 @@ Ganguli's Śānti Parva has 365 sections (363 blocks in the copy used here: two 
 | LI | 50 and 51 |
 | LII–LV | 52–55 |
 
-**What was read of him for stage 1.** Read whole: his sections for CE 1, 5, 6, 14, 27, 32, 33–34, 38, 39, 40, 50, 51, 52, 54, 55 (all the chapters the film leans on). The others (mainly the brothers' arguments, the penances, the sixteen kings, the hymn) were **not** read line by line in his English for this stage; there the notes stand on the Sanskrit alone. No fact in Part A rests on Ganguli.
+**What was read of him for stage 1.** Read whole: his sections for CE 1, 5, 6, 14, 27, 32, 33–34, 38, 39, 40, 50, 51, 52, 54, 55 (and the opening of 53) (all the chapters the film leans on). The others (mainly the brothers' arguments, the penances, the sixteen kings, the hymn) were **not** read line by line in his English for this stage; there the notes stand on the Sanskrit alone. His **footnotes 1–147** (all those of these chapters up to the hymn), and 156, were read whole. No fact in Part A rests on Ganguli.
 
 ## Where he and the CE part company
 
 | CE | Ganguli | The constituted text | Use |
 |---|---|---|---|
-| 1.22 | Kuntī put the boy in a basket on the Gaṅgā; she spoke of him at the water-rite | two verses only: "Kuntī's son, born in secret, our brother of one womb" | CE (basket: 3.292; water-rite: 11.27) |
+| 1.22 | "in a **basket** … to the current of **Ganga**" | she named him at the water-rite as the Sun's son, "thrown into the water of old"; no basket, no river named here (that half-line is *0004) | CE (box and river Aśvanadī: 3.292) |
 | 1.33 | "If Karna be slain **with Arjuna**, thou shalt have five" (a slip) | "with Karṇa if Pārtha is killed, or with Arjuna if I am" | ⭐ CE |
 | 1.38 | "I could have vanquished **Vasudeva** himself" | "even **Vāsava**" (Indra) | ⭐⭐ CE; his reading would be a slander on the king |
 | 6.8 | "I myself gave up the attempt" | "so I **looked away** from him" (*upekṣitaḥ*) | ⭐ CE: the word matters |
-| 14.5 | "that lady of large hips … shooting and sweet words" | "very gentle, sweet words" | CE |
 | 14.35 | "though I am bereaved of my children" | "so wronged by enemies" | ⭐⭐⭐ CE |
 | 27.4 | "slain by me … on whose breast and limbs I used to roll" | "in whose **lap** I rolled as a child" | CE |
 | 27.16 | "By **silently** uttering the word elephant" | "putting an elephant **in between**" | ⭐⭐ CE. The whisper is his (and the TV's) |
@@ -433,17 +433,22 @@ Ganguli's Śānti Parva has 365 sections (363 blocks in the copy used here: two 
 | 38.34 | "his brother Bhima took the reins" | the same | same |
 | 39.23 | "With a **rosary**" | "a **Sāṃkhya**" | CE |
 | 39.30 | "I shall **soon lay down my life**" | "I have **fallen into misery**" | ⭐ CE |
-| 40.4 | "a white throne of ivory" | a couch-seat of ivory with gold | same |
+| 40.4 | "a white throne of ivory, decked with gold" for Kuntī and the twins | the same | same |
 | 40.14–15 | "he of Dasaratha's race, rising from his seat, took up the sanctified **conch**, poured the water" | no such verse | ⭐⭐⭐⭐ CE |
-| 40.17 | he "accepted the gifts … honoured his subjects" | he accepted it all by dharma | CE |
 | 50.14 | "From mental grief also the body becomes weak" | "**pain of the body is stronger even than pain of the mind**" | ⭐⭐ CE; Kṛṣṇa says the opposite of what one expects |
 | 50.15 | "I myself have not that merit in consequence of which thou hast obtained this boon" | "but that (boon) is **no cause of peace**" | ⭐ CE |
-| 50.16 | "Surely, pain cannot be said to afflict thee" | not there | CE |
+| 50.17 | "Surely, pain cannot be said to afflict thee" | "granted, this need not be told to **you**" (that beings come and go) | CE |
 | 53.1 | "Awaking when half a Yama was wanting to usher in the day" | when **one watch** was left | CE |
-| 54.17 | the pains "have all left me in a **single day**" | "**at once**" | CE |
+| 54.17 | the pains "have all left me in a **single day**" | *sadyaḥ*: "at once" (it can also mean "on the same day") | "at once" |
 | 54.26 | "who will wonder if I were described as one possessed of the full measure of fame" | the same | same |
 | 55.3 | "all the **Vrishnis** were filled with joy" at Yudhiṣṭhira's birth | "all the **ṛṣis**" | CE |
 | 55.15 | a kṣatriya "should slay sires and grandsires … that may engage with him in unjust battle"; then a river-of-blood verse | "fathers, grandfathers, sons, teachers … **who go wrong**"; no river | CE (*0121) |
+
+## His footnotes: three to remember
+
+* Note 46 (to 16.25): "Draupadi had kept her locks dishevelled since the day they had been seized by Duhsasana. After the slaughter of the Kurus, those locks were bound up." ⚠ This is the popular vow. The CE verse says only: "luckily you have come to the end of the path of Draupadī's hair". No CE verse speaks of a vow or of the binding.
+* Note 122 (to 39.30): he sees that Nīlakaṇṭha's explanation is "very fanciful" and puts his own guess in the text ("I shall soon lay down my life"). Neither is needed.
+* Note 133 (to 44.14): he asks how Dhaumya, the Pāṇḍavas' priest, has a house of his own in the Kaurava capital. The text does not say.
 
 ## Kumbhakonam (L3)
 Not read for this part.
