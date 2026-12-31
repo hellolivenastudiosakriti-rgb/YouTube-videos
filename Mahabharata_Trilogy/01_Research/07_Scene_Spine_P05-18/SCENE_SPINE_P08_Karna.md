@@ -583,6 +583,7 @@ KA-09-07 · Title · TAG · CE ref
 - **In the twinkling of an eye ninety arrows: he splits the king's mail** (33.28, sense). **The mail, worked in gold, shines as it falls, like a cloud with lightning, struck by the wind, that leaves the sun** (33.29, sense); **the king's body, its mail gone, shines, adorned with jewels, like the sky at night without a cloud** (33.30, sense).
 - He throws an iron spear, that seems to burn in the air; seven arrows cut it (33.31–32, sense). Four lances strike Karṇa in both arms, on the brow, in the heart (33.33, sense). Karṇa cuts his banner, his quivers, his car (33.34, sense). Pārtha goes away, not able to stand before Karṇa, sad (33.35, sense).
 - ⚠ Knot: "the Pāṇḍya" fights here (33.21), whom Aśvatthāman killed at 15.41–43: not named.
+- Lines (CE), added for the screenplay: 33.11.
 - Film: the king who says to his eldest brother "you who see in vain" does not see. The two stand face to face, car against car.
 
 **KA-05-02 · The hand on the shoulder** · `MAIN` · CE 8.33.36–45
@@ -590,6 +591,7 @@ KA-09-07 · Title · TAG · CE ref
 - **So he speaks, and lets Pārtha go, the very strong one** (33.40, sense). **Then the lord of men goes away quickly, as if ashamed** (33.40, sense).
 - His men go after him; Karṇa follows with the Kurus; conches, drums, lion-cries (33.41–43, sense). Yudhiṣṭhira climbs quickly on Śrutakīrti's car and sees Karṇa's courage (33.44, sense). To his fighters, angry (33.45, sense).
 - ⚠ Not CE: that he "remembers Kuntī's word" here (*0449, *0451; CE only at 17.94, for Nakula), and that Śalya warns him the king could burn him.
+- Lines (CE), added for the screenplay: 33.37, 33.38, 33.39.
 - Film: ⭐⭐⭐⭐ the longest five seconds of the film. One hand, one shoulder; the audience knows (5.144.20), Karṇa knows, Yudhiṣṭhira does not. "Son of Kuntī", he says. No music. The film gives no reason: a face. He, too, is Kuntī's son, and a hand is the only thing he can give. Returns in 3B when Kuntī speaks (11.27).
 
 **KA-05-03 · Heaven in cars** · `MAIN` (short) · CE 8.33.46–70
@@ -598,6 +600,7 @@ KA-09-07 · Title · TAG · CE ref
 - In the dust their own kill their own (33.59, sense).
 - **By the smell of the blood, its touch, its taste, its colour beyond measure, and its sound as it creeps, a very great sadness comes on most of the army** (33.66, sense). Bhīma and Sātyaki; your sons' army turns away (33.67–70, sense).
 - ⚠ Care: 33.50–54, 33.60–65: no picture; the earth from high above, red dust.
+- Lines (CE), added for the screenplay: 33.66.
 - Film: ⭐ 33.66 is a line for the sound designer: five senses, one word, *viṣāda*.
 
 **KA-05-04 · "I give you the king in trust"** · `MAIN` · CE 8.34.1–27
@@ -605,6 +608,7 @@ KA-09-07 · Title · TAG · CE ref
 - **Lines (CE): Bhīma to Sātyaki and Dhṛṣṭadyumna: "Guard this king Yudhiṣṭhira, whose soul is dharma, who got free of a great danger, I do not know how, before my eyes" (34.6, sense). "Before me all that was about the king was cut away by Rādheya, to please Duryodhana" (34.7, sense). "Today I shall make an end of that pain, son of Pṛṣata: either I shall kill Karṇa in battle, or he will kill me; this is the truth I tell you" (34.8, sense). "I give you the king today as a thing left in trust. In guarding him strive all of you, without fever" (34.9, sense).**
 - **Lines (CE): Śalya: "See, Karṇa, the long-armed, angry joy of the Pāṇḍavas: he surely wants to let go on you the anger he has gathered in a long time" (34.12, sense). "I never saw his look like this before, Karṇa, not when Abhimanyu was killed, nor the rākṣasa Ghaṭotkaca" (34.13, sense).**
 - **Lines (CE): Karṇa: "What you said to me today of Bhīmasena, king of the Madra people, is true, no doubt" (34.17, sense). "When he lived hidden in Virāṭa's city, wanting to please Draupadī, trusting in his arms alone, he killed Kīcaka with his people, in secret" (34.19, sense). "But this is my heart's wish, longed for since a long time: that I kill Arjuna in battle, or that Dhanaṁjaya kill me" (34.21, sense). "Perhaps it will come to me today, from this meeting with Bhīma" (34.21, sense). "If Bhīmasena is killed or loses his car, Pārtha will come at me: that will be good for me" (34.22, sense).** Lines (CE): Śalya: "First push Bhīmasena aside; then you will reach Phalguna" (34.24, sense). "The wish that you have longed for, that has lain in your heart for a long time, will be fulfilled, Karṇa: I tell you this truth" (34.25, sense). Karṇa: "Drive, drive!" (34.26, sense).
+- Lines (CE), added for the screenplay: 34.6, 34.8, 34.9, 34.12, 34.13, 34.21, 34.22.
 - Film: "I never saw his look like this": plant for Duḥśāsana, the same afternoon. *Nyāsa*, a thing left in trust: the king is a deposit; the CE uses the word again when a blind king gives back a people (15.14.13).
 
 **KA-05-05 · Karṇa sinks down** · `MAIN` · CE 8.34.28–42
@@ -619,6 +623,7 @@ KA-09-07 · Title · TAG · CE ref
 - Karṇa comes back, with swan-coloured horses (35.19, sense). Lines (CE): Sañjaya: "Seeing those two great car-warriors meet I had the thought: how will this be today?" (35.22, sense). Without much trouble, as if laughing, he takes Bhīma's car from him (35.23, sense).
 - **Bhīma, without a car, laughing, like the wind, jumps down, his mace in his hand** (35.24, sense): seven hundred elephants (35.25–28, sense), fifty-two of Subala's son's (35.29, sense). **Scorched by the sun and by great-souled Bhīma your army shrinks like a skin on the fire** (35.31, sense). Five hundred cars (35.33–34, sense); three thousand of Śakuni's horsemen, with a sound like reeds that are cut (35.35–38, sense). He climbs another car and goes at Rādheya (35.38, sense).
 - ⚠ Care: elephants fall far off, in dust.
+- Lines (CE), added for the screenplay: 35.5.
 
 **KA-05-07 · Noon: two armies become one** · `MENTION` · CE 8.35.39–60, 8.36
 - Karṇa on the Dharma king again: the driver falls, the car runs away, he runs after it with arrows (35.39–40, sense); Bhīma covers him (35.41–42, sense). Karṇa and Sātyaki: a net of arrows red-brown like a curlew's back (35.45, sense); at noon the sun's great light is taken away (35.47, sense).
@@ -631,6 +636,7 @@ KA-09-07 · Title · TAG · CE ref
 - The great sound of Gāṇḍīva, where the Pāṇḍava fights the sworn men, the Kosalas, the Nārāyaṇa force (37.1–2, sense). Suśarman strikes Pārtha, strikes Janārdana in the right arm with three arrows, and then the banner (37.7, sense). **The great, excellent ape, made by Viśvakarman, roars a very great roar, and frightens them** (37.8, sense). **Hearing the ape's cry your army stands terrified, motionless** (37.9, sense), **like the wood Caitraratha, covered with many flowers** (37.10, sense).
 - They come to their senses (37.11, sense). **They seize the horses, the wheels, the pole of the car, and shout** (37.12, sense). **Some take hold of Keśava's two great arms; others, glad, take hold of Pārtha standing on the car** (37.13, sense). **Keśava shakes his arms and throws them all down, as a wild elephant its riders** (37.14, sense). Pārtha, angry, throws down the many who have climbed on the car (37.15, sense), strikes those close by with arrows for close fighting (37.16, sense).
 - **Lines (CE): Arjuna: "See, long-armed Kṛṣṇa, the crowds of the sworn men, doing a terrible deed, killed by thousands" (37.17, sense). "This dreadful binding of the car: there is no man on earth who could bear it, other than I, best of the Yadus" (37.18, sense).** Devadatta; Pāñcajanya, as if filling heaven and earth (37.19, sense).
+- Lines (CE), added for the screenplay: 37.18, 37.17.
 - Film: ⭐⭐⭐ hands on Kṛṣṇa's arms. In 5.128–129 one man wanted to bind him and could not; here for one breath they hold him. Hands, not weapons: they are glad. Set piece.
 
 **KA-05-09 · Feet of iron** · `MAIN` (short) · CE 8.37.21–38
@@ -649,6 +655,7 @@ KA-09-07 · Title · TAG · CE ref
 - The son of Droṇa fills the sky with arrows (39.3, sense): the net, adorned with gold, stands in the sky like a canopy (39.5, sense), like the shadow of a cloud (39.6, sense). All the kings cannot look at him, as at the burning sun (39.8, sense). Sātyaki, the king, Draupadī's five sons: Prativindhya, Śrutakarman, Śrutakīrti, Sutasoma, Śatānīka (39.9–16, sense). He burns the army like dry grass (39.27, sense).
 - **Yudhiṣṭhira comes close to Drauṇi, full of anger and impatience. Lines (CE): "There is no love in you, and there is no gratitude in you, tiger among men, that you want to kill me today" (39.31, sense). "A brāhmaṇa should do tapas, give, and study; a kṣatriya should bend the bow: you are a brāhmaṇa in name" (39.32, sense). "Before your eyes, long-armed one, I shall win against the Kauravas in battle. Do your deed in the battle: you are a mere kinsman of brāhmaṇas, surely" (39.33, sense).**
 - **Droṇa's son, as if smiling, thinks that it is fitting and true, and gives no answer at all** (39.34, sense). **Without having said anything he covers the Pāṇḍava with a rain of arrows, like angry Death the creatures** (39.35, sense). Pārtha goes away quickly (39.36, sense).
+- Lines (CE), added for the screenplay: 39.31, 39.32.
 - Film: ⭐⭐⭐ cut with KA-05-02. Karṇa tells a king that he is a brāhmaṇa; the king tells a brāhmaṇa that he is a warrior. Both are silent. And the king says "no gratitude" to the man whose father he killed with one sentence, two days ago: Aśvatthāman's smile.
 
 **KA-05-12 · Three fires** · `MAIN` (short) · CE 8.40.1–78
@@ -664,6 +671,7 @@ KA-09-07 · Title · TAG · CE ref
 - **The Pāṇḍava, quick to act and firm of hand, falls into the greatest confusion and looks at Droṇa's son** (40.119, sense). **He thinks that his courage has been taken away by that great soul** (40.120, sense). **Droṇa's son grows, Kuntī's son sinks; anger comes over Kṛṣṇa** (40.121, sense). **Breathing hard with anger, as if burning with his eye, he looks at Drauṇi and at Phalguna, again and again** (40.122, sense). **Lines (CE): "This is most strange, Pārtha, what I see of you in this battle: Droṇa's son does better than you today, Bhārata" (40.123, sense). "Is Gāṇḍīva in your hand? Do you stand on the car, Arjuna? Are your two arms well? Is your strength the same?" (40.124, sense).**
 - Arjuna throws fourteen arrows: bow, banner, umbrella, flag, car, spear, mace (40.125, sense); Drauṇi, faint, leans on his flagstaff (40.126, sense); his driver takes him out (40.127, sense).
 - ⚠ 40.84 (weariness; "avoiding") is a hard verse and is not quoted.
+- Lines (CE), added for the screenplay: 40.81, 40.83, 40.123, 40.124, 40.82.
 - Film: ⭐⭐⭐ said with affection (*sapraṇayam*) and with anger. The same confusion as before Bhīṣma and Droṇa: this is the guru's son. Kṛṣṇa's four questions have the rhythm of a man who feels for broken bones.
 
 **KA-05-14 · "Look at Karṇa on the great stage"** · `MENTION` · CE 8.41
@@ -674,12 +682,14 @@ KA-09-07 · Title · TAG · CE ref
 - **Droṇa's son comes, when Dhanaṁjaya is far. Lines (CE): "Stand, stand today, killer of a brāhmaṇa! You will not get free of me alive" (42.19, sense). As Drauṇi looks at Pārṣata, so Pārṣata, not very glad, sees Drauṇi and takes him for his own death** (42.21, sense). Lines (CE): "Lowest of the Pāñcālas, today I shall send you to death" (42.23, sense). "The evil deed that you did before, when you killed Droṇa: today it will fall on you" (42.24, sense), **"if you stand in the battle unguarded by Pārtha, fool, and do not run away: this is the truth I tell you" (42.25, sense).**
 - **Lines (CE): Dhṛṣṭadyumna: "The answer this same sword of mine will give you, that gave it to your father, when he strove in battle" (42.26, sense). "If I have killed Droṇa, a brāhmaṇa in name, how should I not kill you now in battle with my courage?" (42.27, sense).**
 - The sky is gone (42.30, sense). Drauṇi takes bow, spear, mace, banner, horses, driver, car in the twinkling of an eye (42.34, sense); the sword, the shield of a hundred moons (42.35–36, sense).
+- Lines (CE), added for the screenplay: 42.23, 42.24, 42.25, 42.26.
 - Film: "unguarded by Pārtha": in 10.8 Arjuna is not there.
 
 **KA-05-16 · The first try** · `MAIN` · CE 8.42.38–57
 - **When Drauṇi cannot reach his end with arrows, he leaves the bow, and goes quickly after Pārṣata** (42.38, sense), **as Garuḍa falls, wanting to seize a great snake** (42.39, sense). **Lines (CE): Kṛṣṇa: "See, Pārtha, how Drauṇi makes a great effort to kill Pārṣata: he would kill him, no doubt" (42.40, sense). "Free him, long-armed one: he has come into Drauṇi's mouth, as into the mouth of Death" (42.41, sense).** The horses, like the moon, go as if they drank the sky (42.43, sense).
 - **Seeing Dhṛṣṭadyumna dragged about, Pārtha throws arrows at Drauṇi** (42.45, sense); they go in like snakes into an anthill (42.46, sense). Droṇa's son climbs on his car and takes his bow (42.47, sense). Sahadeva carries Pārṣata away on his car (42.48, sense). An arrow like another staff of Time in the brāhmaṇa's shoulder: he sits down, faint, on the floor of the car (42.50–51, sense). **Karṇa draws the bow Vijaya, looking at Arjuna again and again, angry, wanting the duel with Pārtha** (42.52, sense). The driver takes Drauṇi out (42.53, sense). The Pāñcālas cry out, seeing Pārṣata freed (42.54, sense).
 - Lines (CE): Arjuna: "Go to the sworn men, Kṛṣṇa: this is my highest task" (42.56, sense).
+- Lines (CE), added for the screenplay: 42.40, 42.41.
 - Film: ⭐⭐⭐ bare hands, dragging: the staging of 10.8.13–21, at noon, with a rescuer. One choreography, filmed twice.
 
 ## Act 6 · "The king is not alive, I think"; the tent; the sword of Arjuna (CE 8.43–8.49)
