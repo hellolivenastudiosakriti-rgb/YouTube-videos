@@ -52,6 +52,8 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | KNY_A | CH_KUNI | Kuṇi Gārgya (9.51.3–4) | ~70 | a small bright old man with ink-black eyes who made one thing in his life and is content [DESIGN] | S64 |
 | KRU_B | CH_KURU | Kuru behind the plough, "many years" (9.52.2–14) | ~60 | KRU_A's face, burnt almost black, white stubble, a loincloth, a crown hung on the plough handle [DESIGN] | S64 |
 | SNL_A | CH_SHANDILI | Śāṇḍilya's daughter, chaste from childhood (9.53.6–8) | ~30 | white cotton, short hair, a broom; looks up once, as if somebody had called her from a roof [DESIGN] | S64 |
+| SHV_H | CH_SHIVA | The Eldest under the water, Sthāṇu (10.17.11–26) | ageless | the face of SHV_B; eyes shut, tawny-gold hair (*harikeśa*) standing round him in the water like weed in a slow stream, a skin round the hips, hands open on the knees; when he comes out he is not wet for long [DESIGN] | S65 |
+| PRJ_A | CH_PRAJAPATI | The other maker (10.17.12–18) | seems ~25 | new, clay still under his nails, quick, warm, a man who has been given a task and is delighted; careful with his fingers [DESIGN] | S65 |
 
 ## 3. New places
 
@@ -100,6 +102,8 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | LOC_VISHNU_ASHRAMA | The great hermitage below the mountain (9.53.1–8) | mango and madhūka, plakṣa and banyan, jackfruit and arjuna (9.53.2) | S64 |
 | LOC_PLAKSHA_SROTA | The spring under the plakṣa, source of the Sarasvatī (9.53.10–11, 33) | a cleft no wider than two hands under the roots of one tree; the water comes out without a sound [DESIGN] | S64 |
 | LOC_KARAPACHANA | Kārapacana, and the hermitage of Mitra and Varuṇa on the Yamunā (9.53.11–31) | cold blue water, white stones, a ring of flat seats for people who tell stories [DESIGN] | S64 |
+| LOC_PRATHAMA_JALA | The first water (10.17.10–25) | water without a shore, no sky yet, light that comes from no side; later the same water with a bank, reeds, voices [DESIGN] | S65 |
+| LOC_MUNJAVAT | The foot of the mountain Muñjavat (10.17.26) | a bare slope of yellow reed-grass under snow, one flat stone, no path [DESIGN] | S65 |
 
 ## 4. New extras, creatures and props
 
@@ -147,6 +151,9 @@ Ages are for people whose age the story needs. Gods and seers are "ageless".
 | X_SAAJHE_WALE | All beings and the fathers who weep: "Who will share with us?" (9.49.55) | crows, ants, a dog, a cow, a beggar woman; behind them old faces of smoke [DESIGN] | S62 |
 | X_CHUP_ATITHI | The shaven man at Balarāma's fire, in the days of the war [DESIGN] | seen from behind or in half light; whether he is JGS_A is never said | S61, S62 |
 | X_VRIDDHA_SHISHYA | The old seers who had forgotten; sixty thousand (9.50.35–50) | lean, white, sunburnt, dignified; each with a fistful of darbha grass | S63 |
+| X_PEHLE_JEEV | The first creatures (10.17.15–20): small, wet, all eyes and mouths, of four kinds; they run at the one who made them because he is the only thing there is; later deer, birds, grass, people, each with its young [DESIGN] | S65 |
+| X_SAAT_PRAJAPATI | The seven Prajāpatis, Dakṣa (DKS_A) the first (10.17.15): seven men with clay to the elbow, each busy with one kind [DESIGN] | S65 |
+| CR_AGNI_JALA | Mahādeva's anger, thrown into a lake (10.18.21): a fire that has become water's guest; a small steady light on the bed, a thread of steam above it, day and night [DESIGN] | S65 |
 
 **The three tops [DESIGN], S50:** iron, silver, gilt, each with its own humming note; toys of the boy Duryodhana, from the chest of S44.
 
@@ -173,5 +180,6 @@ Built from `src/` by `tools/build_series.py --series 3A`. The verse range is eve
 | S62 | चुप मेहमान | 9.49.1–65 | 32:10 |
 | S63 | साठ हज़ार बूढ़े, एक बच्चा | 9.50.1–51 | 32:05 |
 | S64 | एक रात, एक हल, एक गीत | 9.51.1–26; 9.52.1–21; 9.53.1–37 | 48:20 |
+| S65 | भूला हुआ हिस्सा | 10.17.1–26; 10.18.1–26 | 37:30 |
 
 The card ranges are in `06_Story_Design_P05-18/STORY_DESIGN_3A_Karna_Shalya_Sauptika.md`, series table.

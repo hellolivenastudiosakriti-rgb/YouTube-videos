@@ -39,7 +39,7 @@
 - **Bhaala kisne diya?** 45.41 mein Indra; 45.73 mein "**अग्नि का दिया**" bhaala. CE dono kehta hai.
 - **Mahiṣa** ko yahan bhi Skanda maarte hain (45.65), jaise S28 mein. Durgā ki katha CE mein nahi hai.
 - **Krauñca** ko woh S28 mein bhi teeron se todta hai (3.214.31). Yahan bhaale se.
-- **Taijasa / Aujasa:** jahan Varuṇa ka abhishek hua (45.92). Agla episode.
+- **Aujasa:** jahan Varuṇa ka abhishek hua (45.92). Agla episode.
 - **45.16** ke beech ka ek naam pothiyon mein uljha hai; hum use "चुर्व्युटि" padhte hain.
 - **45.33** ka ek deh-varnan hum nahi bolte ("…").
 
